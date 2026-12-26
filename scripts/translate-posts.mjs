@@ -38,6 +38,7 @@ import { REGISTER } from './lib/register.mjs';
 import { localizeEnglishDates } from './lib/localize-dates.mjs';
 import { localizeClock } from './lib/localize-clock.mjs';
 import { metricUnits } from './lib/metric-units.mjs';
+import { plainHours } from './lib/plain-hours.mjs';
 import { reflow } from '../src/lib/paragraphs.mjs';
 import { koMangledSyllables } from './lib/ko-syllables.mjs';
 // The nightly audit and this write gate judge wrong-language output by the
@@ -761,16 +762,18 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
   // beside it does (lib/localize-clock, 11-04). And miles, feet or acres left alone
   // become kilometres, metres and hectares (lib/metric-units, 12-26).
   const D = (t) => (typeof t === 'string' ? metricUnits(localizeClock(localizeEnglishDates(t, langCode), langCode), langCode, data.title) : t);
+  // "현재는 매일 …", 「目前每天…」: hours are said without the word (lib/plain-hours, 12-26).
+  const plain = (t) => (data.event ? t : plainHours(t, langCode));
   out.title = D(out.title);
-  out.description = D(out.description);
-  out.quickAnswer = D(out.quickAnswer);
-  out.body = D(out.body);
+  out.description = plain(D(out.description));
+  out.quickAnswer = plain(D(out.quickAnswer));
+  out.body = plain(D(out.body));
   const region = REGION_OF.get(srcId);
   const turned = region
     ? unreverseGuideTitle(out.title, langCode, cityNamesFor(region, langCode), '', { aboutCity: isAboutCity(data.title, region) })
     : null;
   if (turned) { console.log(`     ⇄ ${langCode}/${srcId} — city was in front of the title, turned round`); out.title = turned; }
-  if (Array.isArray(out.faq)) out.faq = out.faq.map((f) => (f && typeof f === 'object' ? { ...f, q: D(f.q), a: D(f.a) } : f));
+  if (Array.isArray(out.faq)) out.faq = out.faq.map((f) => (f && typeof f === 'object' ? { ...f, q: D(f.q), a: plain(D(f.a)) } : f));
   // These fields are printed as plain text: a *title* there shows its stars.
   Object.assign(out, unstarFields(out, langCode));
   // A long dash carried over from English sentence-building is not how these

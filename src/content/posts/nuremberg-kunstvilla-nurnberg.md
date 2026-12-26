@@ -58,18 +58,18 @@ place:
 tags:
   - "nuremberg"
   - "art gallery"
-quickAnswer: "Kunstvilla Nürnberg is a small art museum at Blumenstraße 17 in Nuremberg, just south of the old town walls, showing regional art from 1900 to today plus events and workshops. Plan on 1–1.5 hours. It is currently closed Mondays and stays open until 8pm on Wednesdays, and weekdays from 6pm–7pm are usually the quietest, which only fits the Wednesday late opening."
+quickAnswer: Kunstvilla Nürnberg is a small art museum at Blumenstraße 17 in Nuremberg, just south of the old town walls, showing regional art from 1900 to today plus events and workshops. Plan on 1–1.5 hours. It is closed Mondays and stays open until 8pm on Wednesdays, and weekdays from 6pm–7pm are usually the quietest, which only fits the Wednesday late opening.
 faq:
-  - q: "When is the quietest time to visit Kunstvilla Nürnberg?"
-    a: "Weekdays are usually quietest between 6pm and 7pm. Since the museum currently closes at 6pm on other days, that window only works on Wednesday, when it stays open until 8pm. Weekends tend to be busy for the whole 11am–6pm opening."
-  - q: "Is Kunstvilla Nürnberg open on Mondays?"
-    a: "No. On the current schedule it is closed on Mondays. Tuesday to Sunday it opens at 11am and closes at 6pm, except Wednesday, when it closes at 8pm. Check the official site before you go, since hours can change on holidays."
-  - q: "How do I get to Kunstvilla by public transport?"
-    a: "Take the U2 or U3 to Opernhaus station, then walk a short distance to Blumenstraße 17. You can also walk from Nürnberg Hauptbahnhof or from the southern side of the old town."
-  - q: "How long should I spend at Kunstvilla?"
-    a: "About 1–1.5 hours covers the collection and a temporary exhibition. Allow longer if you are attending one of the museum's workshops or events."
-  - q: "What else can I see nearby?"
-    a: "The Germanisches Nationalmuseum, the Neues Museum Nürnberg and the Staatstheater opera house are all within easy walking distance, along with the southern stretch of the city walls."
+  - q: When is the quietest time to visit Kunstvilla Nürnberg?
+    a: Weekdays are usually quietest between 6pm and 7pm. Since the museum closes at 6pm on other days, that window only works on Wednesday, when it stays open until 8pm. Weekends tend to be busy for the whole 11am–6pm opening.
+  - q: Is Kunstvilla Nürnberg open on Mondays?
+    a: No. On the current schedule it is closed on Mondays. Tuesday to Sunday it opens at 11am and closes at 6pm, except Wednesday, when it closes at 8pm. Check the official site before you go, since hours can change on holidays.
+  - q: How do I get to Kunstvilla by public transport?
+    a: Take the U2 or U3 to Opernhaus station, then walk a short distance to Blumenstraße 17. You can also walk from Nürnberg Hauptbahnhof or from the southern side of the old town.
+  - q: How long should I spend at Kunstvilla?
+    a: About 1–1.5 hours covers the collection and a temporary exhibition. Allow longer if you are attending one of the museum's workshops or events.
+  - q: What else can I see nearby?
+    a: The Germanisches Nationalmuseum, the Neues Museum Nürnberg and the Staatstheater opera house are all within easy walking distance, along with the southern stretch of the city walls.
 aiGenerated: true
 draft: false
 ---
@@ -99,7 +99,7 @@ What's on display rotates, so check the museum's website for the current show be
 
 ## Wednesday until eight
 
-Here is the scheduling quirk worth planning around. At the moment, Kunstvilla opens 11am–6pm Tuesday to Sunday, but on Wednesday it stays open until 8pm.
+Here is the scheduling quirk worth planning around. Kunstvilla opens 11am–6pm Tuesday to Sunday, but on Wednesday it stays open until 8pm.
 
 That late evening matters. Weekdays are usually quietest between 6pm and 7pm. On most days the doors are already shut by then, so Wednesday is the only day you can actually use that window.
 

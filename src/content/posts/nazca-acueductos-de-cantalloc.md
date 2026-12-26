@@ -57,16 +57,16 @@ tags:
   - "Cantalloc Aqueducts"
 quickAnswer: "Acueductos de Cantalloc is an archaeological site about 4 km east of Nazca town, where dozens of spiral stone shafts drop down to underground water channels built by the Nazca culture. Plan on about an hour and go early. It is quietest from 8am–10am on weekdays and 8am–9am on weekends, and busiest on weekend afternoons from 1pm–6pm."
 faq:
-  - q: "How do I get to the Acueductos de Cantalloc from Nazca town?"
-    a: "The site is roughly 4 km east of the centre, about a 10–15 minute drive. Take a taxi and agree the fare first, then ask the driver to wait. You can also join a short tour, which often combines Cantalloc with the Los Paredones ruins."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's calmest from 8am–10am and from 5pm–6pm. The evening window only works on Tuesdays and Thursdays, which currently close at 6pm; Monday, Wednesday and Friday close at 5pm. On weekends, go from 8am–9am and avoid 1pm–6pm, the busiest period."
-  - q: "How long should I spend there?"
-    a: "About an hour is enough to walk the line of spiral ojos and look at the open channel sections. Add about 30 minutes if you also stop at Los Paredones on the way."
-  - q: "Can I go down into the spirals?"
-    a: "Some ojos have ramps that reach the water, but access depends on the site's current rules. Follow the signs and any instructions from staff, and never climb on the dry-stone walls."
-  - q: "Can I combine it with a Nazca Lines flight on the same day?"
-    a: "Yes. Many visitors take an overflight in the morning and visit Cantalloc afterwards. For a quieter visit, go to the aqueducts at 8am and fly later in the day."
+  - q: How do I get to the Acueductos de Cantalloc from Nazca town?
+    a: The site is roughly 4 km east of the centre, about a 10–15 minute drive. Take a taxi and agree the fare first, then ask the driver to wait. You can also join a short tour, which often combines Cantalloc with the Los Paredones ruins.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's calmest from 8am–10am and from 5pm–6pm. The evening window only works on Tuesdays and Thursdays, which close at 6pm; Monday, Wednesday and Friday close at 5pm. On weekends, go from 8am–9am and avoid 1pm–6pm, the busiest period.
+  - q: How long should I spend there?
+    a: About an hour is enough to walk the line of spiral ojos and look at the open channel sections. Add about 30 minutes if you also stop at Los Paredones on the way.
+  - q: Can I go down into the spirals?
+    a: Some ojos have ramps that reach the water, but access depends on the site's current rules. Follow the signs and any instructions from staff, and never climb on the dry-stone walls.
+  - q: Can I combine it with a Nazca Lines flight on the same day?
+    a: Yes. Many visitors take an overflight in the morning and visit Cantalloc afterwards. For a quieter visit, go to the aqueducts at 8am and fly later in the day.
 aiGenerated: true
 draft: false
 ---
@@ -106,7 +106,7 @@ The best hours here are the early ones. Typical foot traffic shows Cantalloc is 
 
 Try not to arrive on a weekend afternoon. From **1pm–6pm on Saturdays and Sundays** the site is at its busiest. It is also when the sun is hardest on an open site with almost no shade.
 
-Weekday evenings have a quiet spell from 5pm–6pm, with one catch. At the moment, Monday, Wednesday and Friday closing is 5pm, so that window only works on Tuesdays and Thursdays, when it stays open until 6pm. On weekends it currently opens 8am–6pm.
+Weekday evenings have a quiet spell from 5pm–6pm, with one catch. Monday, Wednesday and Friday closing is 5pm, so that window only works on Tuesdays and Thursdays, when it stays open until 6pm. On weekends it opens 8am–6pm.
 
 Like most archaeological sites in Peru, its hours can shift through the year and on public holidays. Check the posted schedule before you go.
 

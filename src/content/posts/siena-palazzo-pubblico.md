@@ -41,18 +41,18 @@ place:
 tags:
   - "siena"
   - "old quarter"
-quickAnswer: "Palazzo Pubblico is Siena's Gothic town hall at the low end of Piazza del Campo, home to the Museo Civico and the Torre del Mangia. Give it 1.5–2 hours: the Lorenzetti and Simone Martini frescoes upstairs, then the tower climb if you've booked a slot. At the moment it opens 10am–6pm, but hours change through the year, so check the official site before you go."
+quickAnswer: 'Palazzo Pubblico is Siena''s Gothic town hall at the low end of Piazza del Campo, home to the Museo Civico and the Torre del Mangia. Give it 1.5–2 hours: the Lorenzetti and Simone Martini frescoes upstairs, then the tower climb if you''ve booked a slot. It opens 10am–6pm, but hours change through the year, so check the official site before you go.'
 faq:
-  - q: "How long should I spend at the Palazzo Pubblico?"
-    a: "Allow about 1.5–2 hours: roughly an hour for the Museo Civico frescoes and 30–45 minutes for the Torre del Mangia climb. If you only have time for the museum, put the Sala dei Nove with Lorenzetti's Good and Bad Government first."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–6pm. Hours change through the year and on holidays, so check the official Museo Civico site for this month's times."
-  - q: "Do I need to book the Torre del Mangia?"
-    a: "It's a good idea. Only a small group can climb at once, so entry is in timed slots that can sell out. Book online or at the courtyard ticket desk, then fit the museum around your slot."
-  - q: "How hard is the tower climb?"
-    a: "It's about 400 steps up a narrow brick stairway, and it gets tight near the top. It isn't suitable if you have mobility problems or struggle in confined spaces."
-  - q: "What else is nearby?"
-    a: "Everything in the Campo: the Fonte Gaia, the Cappella di Piazza and the cafés around the square. The Duomo and Santa Maria della Scala, which holds Jacopo della Quercia's original Fonte Gaia panels, are under ten minutes' walk uphill."
+  - q: How long should I spend at the Palazzo Pubblico?
+    a: 'Allow about 1.5–2 hours: roughly an hour for the Museo Civico frescoes and 30–45 minutes for the Torre del Mangia climb. If you only have time for the museum, put the Sala dei Nove with Lorenzetti''s Good and Bad Government first.'
+  - q: What are the opening hours?
+    a: It opens 10am–6pm. Hours change through the year and on holidays, so check the official Museo Civico site for this month's times.
+  - q: Do I need to book the Torre del Mangia?
+    a: It's a good idea. Only a small group can climb at once, so entry is in timed slots that can sell out. Book online or at the courtyard ticket desk, then fit the museum around your slot.
+  - q: How hard is the tower climb?
+    a: It's about 400 steps up a narrow brick stairway, and it gets tight near the top. It isn't suitable if you have mobility problems or struggle in confined spaces.
+  - q: What else is nearby?
+    a: 'Everything in the Campo: the Fonte Gaia, the Cappella di Piazza and the cafés around the square. The Duomo and Santa Maria della Scala, which holds Jacopo della Quercia''s original Fonte Gaia panels, are under ten minutes'' walk uphill.'
 aiGenerated: true
 draft: false
 ---
@@ -114,7 +114,7 @@ A few more things to know:
 - Large bags may have to go into storage before you climb, so pack light.
 - The stairs are steep and narrow, which makes the tower a poor choice if you're uneasy in tight spaces.
 - Photography rules can vary by room. If staff ask you to put the camera away, do it.
-- Doors currently open at 10am. Opening hours change with the season and on holidays, so check before you go.
+- Doors open at 10am. Opening hours change with the season and on holidays, so check before you go.
 
 A sensible order is the tower first, while your legs are fresh. Then do the frescoes at your own pace and finish in the loggia.
 

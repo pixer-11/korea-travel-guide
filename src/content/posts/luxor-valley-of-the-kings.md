@@ -1,6 +1,6 @@
 ---
 title: 'Valley of the Kings: Luxor Travel Guide (4.8★)'
-description: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It's currently open 6am–5pm. 4.8★ (23,784 reviews). What visitors say, hours, and tips.
+description: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It's open 6am–5pm. 4.8★ (23,784 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction
@@ -59,12 +59,7 @@ place:
 tags:
   - luxor
   - Valley of the Kings
-quickAnswer: >-
-  The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the
-  pyramid-shaped peak of al-Qurn where 63 tombs have been found, including
-  Tutankhamun's. It's currently open 6am–5pm. The quietest window is usually
-  3pm–5pm on weekdays and 2pm–5pm at weekends, while weekend mornings from 7am
-  to 12pm are the busiest.
+quickAnswer: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It's open 6am–5pm. The quietest window is usually 3pm–5pm on weekdays and 2pm–5pm at weekends, while weekend mornings from 7am to 12pm are the busiest.
 faq:
   - q: When is the quietest time to visit the Valley of the Kings?
     a: It's usually calmest from 3pm to 5pm on weekdays and from 2pm to 5pm at weekends. Avoid weekend mornings from 7am to 12pm, which are the busiest. Arrive early enough in the afternoon that the ticket office is still selling tickets.
@@ -112,7 +107,7 @@ Taxis can be hired for the morning or the whole day, and drivers will wait while
 
 ## Getting past the tour-bus wave
 
-Timing matters more here than at almost any other site in Luxor. The site currently opens 6am–5pm, though hours on the West Bank shift through the year, so confirm on the official Egyptian tourism site before you go. Weekend mornings from 7am to 12pm are the busiest stretch, when coach groups fill the corridors and queues build at the most popular doors.
+Timing matters more here than at almost any other site in Luxor. The site opens 6am–5pm, though hours on the West Bank shift through the year, so confirm on the official Egyptian tourism site before you go. Weekend mornings from 7am to 12pm are the busiest stretch, when coach groups fill the corridors and queues build at the most popular doors.
 
 It's usually calmest between 3pm and 5pm on weekdays and from 2pm to 5pm at weekends. The catch is the afternoon heat, which is fierce in summer. Ticket sales and individual tombs may stop before the gate closes, so don't leave it until the last hour.
 

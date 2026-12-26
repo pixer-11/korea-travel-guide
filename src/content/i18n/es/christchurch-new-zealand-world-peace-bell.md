@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-new-zealand-world-peace-bell
-srcHash: 'c629bb0c4f08'
+srcHash: 'd5ff1a018054'
 title: 'Campana de la Paz Mundial de Nueva Zelanda: guía de viaje de Christchurch'
 description: En el borde occidental del centro de Christchurch (Christchurch Central City), dentro del Jardín Botánico, se encuentra la Campana de la Paz Mundial de Nueva Zelanda, a pocos pasos de Rolleston Avenue y del Arts Centre.
 quickAnswer: En el borde occidental del centro de Christchurch (Christchurch Central City), dentro del Jardín Botánico de Christchurch (Christchurch Botanic Gardens), se encuentra la Campana de la Paz Mundial de Nueva Zelanda (New Zealand World Peace Bell), a pocos pasos de Rolleston Avenue y del Arts Centre. Los fines de semana, las horas más tranquilas van de 7am a 9am y de 3pm a 5pm. La campana en sí requiere entre 15 y 20 minutos; después, lo ideal es incluirla en un recorrido más largo por los jardines y Hagley Park.

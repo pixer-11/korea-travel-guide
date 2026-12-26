@@ -90,4 +90,4 @@ Most day-trip tours reach Gergeti around midday. Hiking up at first light, or af
 
 At Gergeti, dress for an active Orthodox church: women cover their heads and wear skirts, and men wear long trousers. Wraps are usually available at the entrance. Talk quietly inside and don't take photos during services.
 
-Carry Georgian lari in cash. Mountain taxis and small shops don't always take cards, and the ATMs are on the main square. Google currently lists Kazbegi View as open 24 hours, but on a road with no name, message the property with your arrival time and ask for a map pin. Weather at this altitude turns fast, so pack a warm layer even in August.
+Carry Georgian lari in cash. Mountain taxis and small shops don't always take cards, and the ATMs are on the main square. Google lists Kazbegi View as open 24 hours, but on a road with no name, message the property with your arrival time and ask for a map pin. Weather at this altitude turns fast, so pack a warm layer even in August.

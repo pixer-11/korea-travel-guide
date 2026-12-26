@@ -53,18 +53,18 @@ place:
 tags:
   - "sentosa"
   - "night view"
-quickAnswer: "The Southernmost Point of Continental Asia sits on a tiny islet off Palawan Beach on Sentosa, Singapore, reached by a rope suspension bridge and topped by two wooden viewing towers. Go on a weekday between 9am and 12pm, or on a weekend between 9am and 10am, before the crowds arrive. It is currently open 9am–6:30pm, and you need about 30–45 minutes on the islet itself."
+quickAnswer: The Southernmost Point of Continental Asia sits on a tiny islet off Palawan Beach on Sentosa, Singapore, reached by a rope suspension bridge and topped by two wooden viewing towers. Go on a weekday between 9am and 12pm, or on a weekend between 9am and 10am, before the crowds arrive. It is open 9am–6:30pm, and you need about 30–45 minutes on the islet itself.
 faq:
-  - q: "When is the quietest time to visit the Southernmost Point of Continental Asia?"
-    a: "On weekdays it's usually calmest between 9am and 12pm. On weekends, aim for 9am–10am. Avoid weekends from 12pm to 6pm, when queues build on the bridge and tower stairs."
-  - q: "How do I get there from central Singapore?"
-    a: "Take the MRT to HarbourFront (North East Line or Circle Line) and go up into VivoCity. Ride the Sentosa Express to Beach Station, then walk east to Palawan Beach. The suspension bridge starts from the sand there."
-  - q: "Is it really the southernmost point of Asia?"
-    a: "The claim rests on Sentosa being linked by causeway to Singapore, and Singapore to Peninsular Malaysia. Counting only the mainland itself, the southernmost tip is Tanjung Piai in Johor, Malaysia."
-  - q: "How long should I spend there?"
-    a: "About 30–45 minutes covers crossing the bridge, climbing both towers and taking photos. Combine it with Palawan, Siloso or Tanjong Beach for a half-day."
-  - q: "What are the opening hours?"
-    a: "Currently it is open 9am–6:30pm every day. Hours on Sentosa can change, so check Sentosa's official website before you go."
+  - q: When is the quietest time to visit the Southernmost Point of Continental Asia?
+    a: On weekdays it's usually calmest between 9am and 12pm. On weekends, aim for 9am–10am. Avoid weekends from 12pm to 6pm, when queues build on the bridge and tower stairs.
+  - q: How do I get there from central Singapore?
+    a: Take the MRT to HarbourFront (North East Line or Circle Line) and go up into VivoCity. Ride the Sentosa Express to Beach Station, then walk east to Palawan Beach. The suspension bridge starts from the sand there.
+  - q: Is it really the southernmost point of Asia?
+    a: The claim rests on Sentosa being linked by causeway to Singapore, and Singapore to Peninsular Malaysia. Counting only the mainland itself, the southernmost tip is Tanjung Piai in Johor, Malaysia.
+  - q: How long should I spend there?
+    a: About 30–45 minutes covers crossing the bridge, climbing both towers and taking photos. Combine it with Palawan, Siloso or Tanjong Beach for a half-day.
+  - q: What are the opening hours?
+    a: It is open 9am–6:30pm every day. Hours on Sentosa can change, so check Sentosa's official website before you go.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

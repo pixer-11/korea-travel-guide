@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: victoria-art-gallery-of-greater-victoria
-srcHash: '069c44bc627c'
+srcHash: '4ac894629408'
 title: 'Galería de Arte del Gran Victoria (Art Gallery of Greater Victoria): guía de viaje (4.6★)'
 description: 'En el barrio de Rockland, en el 1040 Moss St, a un breve paseo cuesta arriba desde el centro de Victoria y cerca del castillo de Craigdarroch, se encuentra la Galería de Arte del Gran Victoria. 4.6★ (692 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'La Galería de Arte del Gran Victoria (Art Gallery of Greater Victoria) se encuentra en el 1040 Moss St, en el barrio de Rockland, a un breve paseo cuesta arriba desde el centro y cerca del castillo de Craigdarroch. Conviene reservar entre 1.5 y 2 horas para recorrer sus colecciones de arte canadiense y asiático, así como el jardín, donde hay un santuario sintoísta japonés. El mejor momento es el jueves por la tarde: la franja más tranquila suele ser de 5pm a 6pm, y actualmente el jueves es el único día en que cierra a las 9pm.'
+quickAnswer: 'La Galería de Arte del Gran Victoria (Art Gallery of Greater Victoria) se encuentra en el 1040 Moss St, en el barrio de Rockland, a un breve paseo cuesta arriba desde el centro y cerca del castillo de Craigdarroch. Conviene reservar entre 1.5 y 2 horas para recorrer sus colecciones de arte canadiense y asiático, así como el jardín, donde hay un santuario sintoísta japonés. El mejor momento es el jueves por la tarde: la franja más tranquila suele ser de 5pm a 6pm, y el jueves es el único día en que cierra a las 9pm.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Galería de Arte del Gran Victoria?
-    a: Entre semana, la franja más tranquila suele ser de 5pm a 6pm. Actualmente, el jueves es el único día laborable en que permanece abierta después de las 5pm (hasta las 9pm), así que lo más recomendable es ir un jueves hacia las 5pm. Evite los fines de semana entre las 10am y las 4pm, que es cuando hay más gente.
+    a: Entre semana, la franja más tranquila suele ser de 5pm a 6pm. El jueves es el único día laborable en que permanece abierta después de las 5pm (hasta las 9pm), así que lo más recomendable es ir un jueves hacia las 5pm. Evite los fines de semana entre las 10am y las 4pm, que es cuando hay más gente.
   - q: ¿Abre la galería los lunes?
-    a: No. Actualmente cierra los lunes. Abre de 10am a 5pm de martes a sábado (el jueves, hasta las 9pm) y de mediodía a 5pm el domingo. Los horarios pueden cambiar, por lo que conviene consultar la web oficial.
+    a: No. Cierra los lunes. Abre de 10am a 5pm de martes a sábado (el jueves, hasta las 9pm) y de mediodía a 5pm el domingo. Los horarios pueden cambiar, por lo que conviene consultar la web oficial.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1.5 y 2 horas para ver las salas de arte canadiense y asiático y pasar un rato en el jardín del santuario sintoísta. Si además visita el cercano castillo de Craigdarroch, añada una hora o más.
   - q: ¿Cómo se llega desde el centro de Victoria?
@@ -45,7 +45,7 @@ Trátelo como lo que es, un santuario, y no como un decorado para fotos. Hable e
 
 ## Organice la visita en torno al jueves
 
-El jueves es el día clave. Actualmente, la galería abre de 10am a 5pm de martes a sábado y de mediodía a 5pm el domingo, y el jueves prolonga su horario hasta las 9pm. Los lunes permanece cerrada.
+El jueves es el día clave. La galería abre de 10am a 5pm de martes a sábado y de mediodía a 5pm el domingo, y el jueves prolonga su horario hasta las 9pm. Los lunes permanece cerrada.
 
 Entre semana, la franja más tranquila suele ser de 5pm a 6pm. Como hoy en día el jueves es el único día laborable en que sigue abierta a esa hora, llegar hacia las 5pm de un jueves le garantiza las salas más vacías. Evite los fines de semana entre las 10am y las 4pm, cuando acude la mayoría del público. El domingo, al abrir más tarde, a mediodía, concentra esa afluencia en menos horas.
 

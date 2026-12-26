@@ -75,25 +75,15 @@ quickAnswer: >-
   between 11am and 7pm, when it's at its busiest.
 faq:
   - q: When is the quietest time to visit Riverside Market?
-    a: >-
-      8am to 10am is quietest every day. On Thursday, Friday and Saturday, 8pm
-      to 9pm is also quiet. Weekends from 11am to 7pm are busiest.
+    a: 8am to 10am is quietest every day. On Thursday, Friday and Saturday, 8pm to 9pm is also quiet. Weekends from 11am to 7pm are busiest.
   - q: What are Riverside Market's opening hours?
-    a: >-
-      At the moment it opens at 7:30am daily. It closes at 8pm Sunday to
-      Wednesday and at 9pm Thursday to Saturday. Check the official site before
-      you go, as hours can change.
+    a: It opens at 7:30am daily. It closes at 8pm Sunday to Wednesday and at 9pm Thursday to Saturday. Check the official site before you go, as hours can change.
   - q: Where is Riverside Market and how do I get there?
-    a: >-
-      It's at 96 Oxford Terrace in Christchurch Central City, beside the Avon
-      River. It's a short walk from the Bus Interchange on Lichfield Street and
-      from the Bridge of Remembrance.
+    a: It's at 96 Oxford Terrace in Christchurch Central City, beside the Avon River. It's a short walk from the Bus Interchange on Lichfield Street and from the Bridge of Remembrance.
   - q: How long should I spend at Riverside Market?
-    a: 'About 30 minutes to walk around, or 1–2 hours with a meal or drinks.'
+    a: About 30 minutes to walk around, or 1–2 hours with a meal or drinks.
   - q: What's near Riverside Market?
-    a: >-
-      The Bridge of Remembrance, Cashel Street and Cathedral Square are all a
-      short walk away. The Botanic Gardens are further west along the river.
+    a: The Bridge of Remembrance, Cashel Street and Cathedral Square are all a short walk away. The Botanic Gardens are further west along the river.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-05'
@@ -106,7 +96,7 @@ That mix sets the day's pattern. In the morning people come for coffee and groce
 
 ## Timing it around the crowds
 
-The doors currently open at 7:30am every day. The building closes at 8pm Sunday to Wednesday and at 9pm Thursday to Saturday. Hours can change, so check the market's official site before a late visit.
+The doors open at 7:30am every day. The building closes at 8pm Sunday to Wednesday and at 9pm Thursday to Saturday. Hours can change, so check the market's official site before a late visit.
 
 - **Quietest:** 8am–10am, weekdays and weekends alike.
 - **Also quiet:** 8pm–9pm on Thursday, Friday and Saturday, when the building stays open later.

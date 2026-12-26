@@ -53,18 +53,18 @@ place:
 tags:
   - "canberra"
   - "bookshop"
-quickAnswer: "Paperchain Bookstore is an independent bookshop at 34 Franklin St, Griffith, in the Manuka shopping village of Canberra's inner south, trading since 1982. It currently opens 9am–7pm Monday to Saturday and 9am–5pm on Sunday. It's usually calmest from 12pm to 3pm on weekdays; on weekends, avoid 2pm–3pm and come late on Saturday afternoon instead."
+quickAnswer: Paperchain Bookstore is an independent bookshop at 34 Franklin St, Griffith, in the Manuka shopping village of Canberra's inner south, trading since 1982. It opens 9am–7pm Monday to Saturday and 9am–5pm on Sunday. It's usually calmest from 12pm to 3pm on weekdays; on weekends, avoid 2pm–3pm and come late on Saturday afternoon instead.
 faq:
-  - q: "Where exactly is Paperchain Bookstore?"
-    a: "It's at 34 Franklin St, Griffith ACT 2603, in the Manuka shopping village in Canberra's inner south. Manuka Oval is a short walk away."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's usually quietest between 12pm and 3pm. On weekends the quietest window is 4pm–6pm, which works best on Saturday because the shop currently closes at 5pm on Sunday. Avoid 2pm–3pm on weekends, when it's typically busiest."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–7pm Monday to Saturday and 9am–5pm on Sunday. Hours can change around public holidays, so check the shop's listing before you go."
-  - q: "How do I find out about author events?"
-    a: "Check Paperchain's website or ask staff in store about upcoming events and how to reserve a place. Book early for well-known authors."
-  - q: "How long should I spend there, and what's nearby?"
-    a: "Allow 30–45 minutes to browse. Afterwards, the cafés on Franklin and Bougainville streets, Manuka Oval, Manuka Pool and the Kingston foreshore are all close by."
+  - q: Where exactly is Paperchain Bookstore?
+    a: It's at 34 Franklin St, Griffith ACT 2603, in the Manuka shopping village in Canberra's inner south. Manuka Oval is a short walk away.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's usually quietest between 12pm and 3pm. On weekends the quietest window is 4pm–6pm, which works best on Saturday because the shop closes at 5pm on Sunday. Avoid 2pm–3pm on weekends, when it's typically busiest.
+  - q: What are the opening hours?
+    a: It opens 9am–7pm Monday to Saturday and 9am–5pm on Sunday. Hours can change around public holidays, so check the shop's listing before you go.
+  - q: How do I find out about author events?
+    a: Check Paperchain's website or ask staff in store about upcoming events and how to reserve a place. Book early for well-known authors.
+  - q: How long should I spend there, and what's nearby?
+    a: Allow 30–45 minutes to browse. Afterwards, the cafés on Franklin and Bougainville streets, Manuka Oval, Manuka Pool and the Kingston foreshore are all close by.
 aiGenerated: true
 draft: false
 ---
@@ -87,7 +87,7 @@ Manuka sits in the inner south, across Lake Burley Griffin from Civic. Canberra'
 
 It stays small and under the radar, but weekend afternoons still get busy. On weekdays the quietest stretch is usually 12pm–3pm, which suits a lunch-break browse. Try not to arrive between 2pm and 3pm on weekends. That's typically the peak, when the aisles fill with people killing time before or after a Manuka lunch.
 
-The calmest weekend window is 4pm–6pm. That works fully only on Saturday, when the shop currently stays open until 7pm. On Sunday it closes at 5pm, so a 4pm Sunday visit gives you just an hour. Saturday evening is the better choice.
+The calmest weekend window is 4pm–6pm. That works fully only on Saturday, when the shop stays open until 7pm. On Sunday it closes at 5pm, so a 4pm Sunday visit gives you just an hour. Saturday evening is the better choice.
 
 Opening hours can shift around public holidays. Check the shop's own listing before you make a special trip.
 

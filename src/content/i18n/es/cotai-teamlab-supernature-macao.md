@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cotai-teamlab-supernature-macao
-srcHash: 'c67d5b064b8c'
+srcHash: 'd1ab01822abc'
 title: 'teamLab SuperNature Macao: guía de viaje de Cotai (4.5★)'
 description: En la planta 3 de The Venetian Macao, en Cotai, se encuentra teamLab SuperNature Macao, con una valoración de 4.5★ (694 reseñas). Le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
-quickAnswer: teamLab SuperNature Macao ocupa la planta 3 de The Venetian Macao, en Cotai. Se trata de un museo de arte digital en penumbra que se recorre a pie y cuyas proyecciones reaccionan al movimiento de los visitantes por las salas. Actualmente abre de 11am–6:15pm y cierra los miércoles. Calcule entre una y dos horas de visita y reserve franja horaria en la web oficial antes de ir.
+quickAnswer: teamLab SuperNature Macao ocupa la planta 3 de The Venetian Macao, en Cotai. Se trata de un museo de arte digital en penumbra que se recorre a pie y cuyas proyecciones reaccionan al movimiento de los visitantes por las salas. Abre de 11am–6:15pm y cierra los miércoles. Calcule entre una y dos horas de visita y reserve franja horaria en la web oficial antes de ir.
 faq:
   - q: ¿Dónde se encuentra exactamente teamLab SuperNature Macao?
     a: Está en la planta 3 de The Venetian Macao, en Cotai, sobre la Estrada da Baía de Nossa Senhora da Esperança. Una vez dentro del complejo, suba siguiendo las indicaciones a través de las Grand Canal Shoppes.
   - q: ¿Qué día cierra?
-    a: Por ahora, los miércoles. El resto de la semana abre actualmente de 11am–6:15pm. Como el horario puede variar en festivos y según la temporada, consulte la web oficial antes de la visita.
+    a: Los miércoles. El resto de la semana abre de 11am–6:15pm. Como el horario puede variar en festivos y según la temporada, consulte la web oficial antes de la visita.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de los visitantes pasa entre una y dos horas dentro. Cuente además con algo de margen para recorrer The Venetian, que es inmenso.
   - q: ¿Hace falta comprar las entradas con antelación?
@@ -51,7 +51,7 @@ Ya en el interior, suba siguiendo las indicaciones por las Grand Canal Shoppes. 
 
 Evite el miércoles: ese día el museo está cerrado, y encontrarse la puerta cerrada después de atravesar Cotai supone perder media jornada.
 
-Actualmente abre de 11am–6:15pm el resto de los días de la semana. En los museos con entrada por franja horaria como este, el último acceso suele ser bastante anterior al cierre. Si reserva una franja tardía, confirme la hora de la última entrada en la web oficial, donde también se anuncian los cambios por festivos o temporada.
+Abre de 11am–6:15pm el resto de los días de la semana. En los museos con entrada por franja horaria como este, el último acceso suele ser bastante anterior al cierre. Si reserva una franja tardía, confirme la hora de la última entrada en la web oficial, donde también se anuncian los cambios por festivos o temporada.
 
 Al tratarse de un espacio cubierto y climatizado, es un buen refugio en una tarde húmeda de verano o en un día de lluvia, cuando los atractivos al aire libre de Macao resultan poco apetecibles.
 

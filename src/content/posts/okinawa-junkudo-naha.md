@@ -46,37 +46,18 @@ place:
 tags:
   - okinawa
   - bookshop
-quickAnswer: >-
-  JUNKUDO Naha is a large multi-floor bookstore on Kokusai-dori in Naha's
-  Makishi district, filling basement 1 to the 3rd floor of the D-NAHA building,
-  a short walk from Makishi Station on the Yui Rail monorail. At the moment it
-  opens 10am–9pm every day of the week, so it makes an easy evening stop or a
-  cool, dry break from the street. Go for its Okinawa books, maps and Japanese
-  stationery, and give yourself an hour.
+quickAnswer: JUNKUDO Naha is a large multi-floor bookstore on Kokusai-dori in Naha's Makishi district, filling basement 1 to the 3rd floor of the D-NAHA building, a short walk from Makishi Station on the Yui Rail monorail. It opens 10am–9pm every day of the week, so it makes an easy evening stop or a cool, dry break from the street. Go for its Okinawa books, maps and Japanese stationery, and give yourself an hour.
 faq:
   - q: How do I get to JUNKUDO Naha?
-    a: >-
-      Take the Yui Rail monorail to Makishi Station, then walk to the D-NAHA
-      building at Makishi 1-chome by Kokusai-dori. The store fills basement 1 to
-      the 3rd floor. The monorail runs direct from Naha Airport.
+    a: Take the Yui Rail monorail to Makishi Station, then walk to the D-NAHA building at Makishi 1-chome by Kokusai-dori. The store fills basement 1 to the 3rd floor. The monorail runs direct from Naha Airport.
   - q: What are the opening hours?
-    a: >-
-      At the moment it is open 10am–9pm every day, Monday to Sunday. Hours can
-      change around holidays, so check before a late visit.
+    a: It is open 10am–9pm every day, Monday to Sunday. Hours can change around holidays, so check before a late visit.
   - q: Are there books in English or about Okinawa?
-    a: >-
-      Most stock is in Japanese, but the Okinawa section is the highlight:
-      Ryukyu history, war history, local cooking, island guides and photo books.
-      Maps, art books and manga are enjoyable without reading Japanese.
+    a: 'Most stock is in Japanese, but the Okinawa section is the highlight: Ryukyu history, war history, local cooking, island guides and photo books. Maps, art books and manga are enjoyable without reading Japanese.'
   - q: How long should I spend there?
-    a: >-
-      An hour is enough to browse the Okinawa shelves and a couple of floors.
-      Allow longer if you're hunting for manga or stationery.
+    a: An hour is enough to browse the Okinawa shelves and a couple of floors. Allow longer if you're hunting for manga or stationery.
   - q: What is nearby?
-    a: >-
-      Kokusai-dori is right outside. The Heiwa-dori and Ichiba-hondori arcades
-      lead to the Makishi Public Market, and the Tsuboya pottery district is a
-      short walk beyond.
+    a: Kokusai-dori is right outside. The Heiwa-dori and Ichiba-hondori arcades lead to the Makishi Public Market, and the Tsuboya pottery district is a short walk beyond.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-08'
@@ -135,7 +116,7 @@ If you're carrying bags from the market, staff may ask you to leave large luggag
 
 ## Fitting it into a Kokusai-dori day
 
-At the moment the store opens 10am–9pm every day, including Sundays. That schedule fits most plans:
+The store opens 10am–9pm every day, including Sundays. That schedule fits most plans:
 
 - **Rainy or very hot afternoon:** spend an hour indoors before going back to the arcades.
 - **Evening:** come after dinner, when most sightseeing has wound down but the shelves are still open.

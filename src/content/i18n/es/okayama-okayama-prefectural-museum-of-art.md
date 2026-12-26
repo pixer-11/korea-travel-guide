@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: okayama-okayama-prefectural-museum-of-art
-srcHash: 'ef63838c827c'
+srcHash: '83e32422e61a'
 title: 'Museo de Arte de la Prefectura de Okayama: guía de viaje (4.1★)'
 description: 'A pocos pasos del Castillo de Okayama y del jardín Kōrakuen, en el barrio de Tenjinchō (distrito de Kita), el Museo de Arte de la Prefectura de Okayama reúne el arte vinculado a la prefectura: pintura a tinta de Sesshū y Miyamoto Musashi junto a obra japonesa y de estilo occidental más tardía. 4.1★ (1,564 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'A pocos pasos del Castillo de Okayama y del jardín Kōrakuen, en el barrio de Tenjinchō (distrito de Kita), se encuentra el Museo de Arte de la Prefectura de Okayama (Okayama Prefectural Museum of Art). Es el lugar indicado para conocer el arte ligado a la prefectura: la pintura a tinta de Sesshū y Miyamoto Musashi convive con obra japonesa y de estilo occidental de épocas posteriores. Actualmente abre de martes a domingo, en horario de 9am–5pm, y cierra los lunes. Los fines de semana hay mucha afluencia de 9am a 5pm, así que entre semana tendrá más posibilidades de recorrer salas tranquilas.'
+quickAnswer: 'A pocos pasos del Castillo de Okayama y del jardín Kōrakuen, en el barrio de Tenjinchō (distrito de Kita), se encuentra el Museo de Arte de la Prefectura de Okayama (Okayama Prefectural Museum of Art). Es el lugar indicado para conocer el arte ligado a la prefectura: la pintura a tinta de Sesshū y Miyamoto Musashi convive con obra japonesa y de estilo occidental de épocas posteriores. Abre de martes a domingo, en horario de 9am–5pm, y cierra los lunes. Los fines de semana hay mucha afluencia de 9am a 5pm, así que entre semana tendrá más posibilidades de recorrer salas tranquilas.'
 faq:
   - q: ¿Cómo se llega al Museo de Arte de la Prefectura de Okayama desde la estación de Okayama?
     a: A pie, saliendo por la salida Este y siguiendo hacia el este por la avenida Momotarō-Ōdōri, se tarda unos 15–20 minutos. Otra opción es tomar el tranvía de Okayama (Okayama Electric Tramway), línea Higashiyama, hasta Shiroshita y caminar después unos cinco minutos.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Los fines de semana hay mucha afluencia durante todo el horario de apertura, de 9am–5pm, así que es preferible ir entre semana. De martes a viernes abre actualmente de 9am–5pm. Cierra los lunes, y los horarios pueden variar con motivo de exposiciones y festivos, por lo que conviene consultar la web oficial.
+    a: Los fines de semana hay mucha afluencia durante todo el horario de apertura, de 9am–5pm, así que es preferible ir entre semana. De martes a viernes abre de 9am–5pm. Cierra los lunes, y los horarios pueden variar con motivo de exposiciones y festivos, por lo que conviene consultar la web oficial.
   - q: ¿Podré ver con seguridad pinturas de Sesshū o de Musashi?
     a: No necesariamente. Las obras a tinta son sensibles a la luz y se exponen de forma rotatoria, así que antes de ir consulte en la web oficial qué se muestra en ese momento en la exposición de la colección.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -58,7 +58,7 @@ Con el calor del verano o si lleva equipaje, el tranvía es la opción más cóm
 
 La afluencia habitual no deja lugar a dudas sobre los fines de semana: sábados y domingos hay mucha gente durante todo el horario de apertura, de 9am a 5pm. Ninguna franja del fin de semana garantiza librarse del público que acude a una exposición temporal de éxito.
 
-Si su agenda lo permite, vaya de martes a viernes. Actualmente el museo abre esos días de 9am–5pm y permanece cerrado todo el lunes. Los horarios pueden variar por cambios de exposición y días festivos, por lo que conviene consultar en la web oficial el calendario del mes. Reserve 1.5–2 horas para ver una exposición temporal y las salas de la colección.
+Si su agenda lo permite, vaya de martes a viernes. El museo abre esos días de 9am–5pm y permanece cerrado todo el lunes. Los horarios pueden variar por cambios de exposición y días festivos, por lo que conviene consultar en la web oficial el calendario del mes. Reserve 1.5–2 horas para ver una exposición temporal y las salas de la colección.
 
 ## Taquillas, salas en silencio y carteles sobre fotografía
 

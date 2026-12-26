@@ -58,36 +58,18 @@ place:
 tags:
   - bursa
   - old quarter
-quickAnswer: >-
-  The Muradiye Complex in Bursa's Muradiye district, west of the city centre, is
-  Sultan Murad II's 15th-century mosque, madrasa and walled garden of royal
-  tombs, and you need 1–1.5 hours for it. The site currently opens 8am–6pm. It
-  is usually quietest from 8am to 11am on any day, so avoid weekend afternoons
-  between 1pm and 6pm.
+quickAnswer: The Muradiye Complex in Bursa's Muradiye district, west of the city centre, is Sultan Murad II's 15th-century mosque, madrasa and walled garden of royal tombs, and you need 1–1.5 hours for it. The site opens 8am–6pm. It is usually quietest from 8am to 11am on any day, so avoid weekend afternoons between 1pm and 6pm.
 faq:
   - q: When is the quietest time to visit the Muradiye Complex?
-    a: >-
-      It is usually quietest from 8am to 11am on both weekdays and weekends.
-      Avoid weekend afternoons from 1pm to 6pm, which are typically the busiest.
+    a: It is usually quietest from 8am to 11am on both weekdays and weekends. Avoid weekend afternoons from 1pm to 6pm, which are typically the busiest.
   - q: What are the opening hours?
-    a: >-
-      At the moment the site opens 8am–6pm every day. Hours at historic sites
-      can change with the season and on holidays, so check the official listing
-      for the current month. The mosque also pauses for prayer times.
+    a: The site opens 8am–6pm every day. Hours at historic sites can change with the season and on holidays, so check the official listing for the current month. The mosque also pauses for prayer times.
   - q: How long should I spend there?
-    a: >-
-      Allow 1–1.5 hours to see the mosque and the main tombs of Murad II,
-      Şehzade Mustafa, Cem Sultan and Şehzade Ahmed. Add another hour if you
-      visit the Ottoman House Museum across the square.
+    a: Allow 1–1.5 hours to see the mosque and the main tombs of Murad II, Şehzade Mustafa, Cem Sultan and Şehzade Ahmed. Add another hour if you visit the Ottoman House Museum across the square.
   - q: How do I get to Muradiye from central Bursa?
-    a: >-
-      Walk about 20–25 minutes west from the Tophane area, where the tombs of
-      Osman and Orhan are, or take a short taxi ride. City buses and dolmuş
-      minibuses marked Muradiye also go up the hill.
+    a: Walk about 20–25 minutes west from the Tophane area, where the tombs of Osman and Orhan are, or take a short taxi ride. City buses and dolmuş minibuses marked Muradiye also go up the hill.
   - q: Is there a dress code?
-    a: >-
-      Yes. Cover your shoulders and knees, women should cover their hair, and
-      you remove your shoes before entering the mosque or any tomb.
+    a: Yes. Cover your shoulders and knees, women should cover their hair, and you remove your shoes before entering the mosque or any tomb.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

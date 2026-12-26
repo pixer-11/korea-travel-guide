@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: orchard-road-yang-gallery
-srcHash: '5d7d0491b5b4'
+srcHash: 'd1487add8ad2'
 title: YANG Gallery：乌节路旅行指南
 description: YANG Gallery位于新加坡乌节路，具体在乌节voco酒店（Voco Orchard，581 Orchard Rd）底层的#01-11单位。
-quickAnswer: YANG Gallery位于新加坡乌节路，具体在乌节voco酒店（Voco Orchard，581 Orchard Rd）底层的#01-11单位。画廊目前每天上午10点至晚上7点开放，一周七天无休，逛一圈需要20–40分钟。搭乘地铁可在乌节站（Orchard）或乌节林荫道站（Orchard Boulevard）下车，再沿大道向西步行即可到达。
+quickAnswer: YANG Gallery位于新加坡乌节路，具体在乌节voco酒店（Voco Orchard，581 Orchard Rd）底层的#01-11单位。画廊每天上午10点至晚上7点开放，一周七天无休，逛一圈需要20–40分钟。搭乘地铁可在乌节站（Orchard）或乌节林荫道站（Orchard Boulevard）下车，再沿大道向西步行即可到达。
 faq:
   - q: YANG Gallery在乌节路的具体位置在哪里？
     a: 画廊地址为581 Orchard Rd，#01-11单位，位于乌节路西端乌节voco酒店（Voco Orchard）的底层，对面是福临购物中心（Forum The Shopping Mall）和远东购物中心（Far East Shopping Centre）。
   - q: 最近的地铁站是哪一站？
     a: 从乌节地铁站（南北线、汤申—东海岸线）出发，向西经过威洛克广场（Wheelock Place），步行约8–10分钟即到。汤申—东海岸线上的乌节林荫道站离得也很近。
   - q: 开放时间是怎样的？
-    a: 目前为周一至周日上午10点至晚上7点。开放时间可能调整，专程前往前请先确认。
+    a: 周一至周日上午10点至晚上7点。开放时间可能调整，专程前往前请先确认。
   - q: 在这里需要待多久？
     a: 大多数游客需要20–40分钟。画廊只有底层一个展厅，很适合与购物或新加坡植物园之行搭配安排。
   - q: 馆内可以拍照吗？

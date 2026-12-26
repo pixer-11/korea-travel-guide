@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ulaanbaatar-mongolian-military-museum
-srcHash: 'bbab4b0a2b8c'
+srcHash: '450b2e52c5f8'
 title: 'Museo Militar de Mongolia: guía de viaje de Ulán Bator (4.3★)'
 description: En el distrito de Bayanzurkh, al este de Ulán Bator, se encuentra el Museo Militar de Mongolia, sobre la carretera que sale hacia Terelj. Con una valoración de 4.3★ (223 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: Quien salga de Ulán Bator hacia el Parque Nacional Gorkhi-Terelj pasará junto al Museo Militar de Mongolia, situado en el distrito de Bayanzurkh, en el este de la ciudad. Actualmente abre todos los días de 10am–5pm, salvo los martes. Calcule entre una y dos horas para la visita. Recibe menos público que los grandes museos del centro.
+quickAnswer: Quien salga de Ulán Bator hacia el Parque Nacional Gorkhi-Terelj pasará junto al Museo Militar de Mongolia, situado en el distrito de Bayanzurkh, en el este de la ciudad. Abre todos los días de 10am–5pm, salvo los martes. Calcule entre una y dos horas para la visita. Recibe menos público que los grandes museos del centro.
 faq:
   - q: ¿A qué distancia está el Museo Militar de Mongolia de Terelj?
     a: El museo se encuentra en el distrito de Bayanzurkh, al este de Ulán Bator, justo en la zona por la que se sale de la ciudad hacia el Parque Nacional Gorkhi-Terelj. Aunque el parque queda todavía a un largo trayecto en coche hacia el noreste, resulta muy sencillo detenerse en el museo por el camino.
   - q: ¿Cuál es su horario?
-    a: Actualmente abre lunes y de miércoles a domingo, de 10am–5pm. Los martes permanece cerrado. Como el horario puede variar según la temporada y en festividades como el Naadam o el Tsagaan Sar, conviene confirmarlo antes de ir.
+    a: Abre lunes y de miércoles a domingo, de 10am–5pm. Los martes permanece cerrado. Como el horario puede variar según la temporada y en festividades como el Naadam o el Tsagaan Sar, conviene confirmarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Basta con una o dos horas para recorrer sus salas, que abarcan desde los imperios de la estepa y Gengis Kan hasta la revolución de 1921 y la batalla de Khalkhin Gol de 1939.
   - q: ¿Cómo se llega en taxi?
@@ -32,7 +32,7 @@ Su planteamiento es el clásico de un museo estatal: sala tras sala, en orden cr
 
 ## Horarios y acceso
 
-El horario actual es el siguiente:
+El horario es el siguiente:
 
 - **Lunes y de miércoles a domingo:** 10am–5pm
 - **Martes:** cerrado

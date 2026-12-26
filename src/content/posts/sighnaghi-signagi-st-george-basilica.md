@@ -36,18 +36,18 @@ place:
 tags:
   - "sighnaghi"
   - "historic site"
-quickAnswer: "Signagi St. George basilica is a small, consistently well-rated Georgian Orthodox church in the hilltop town of Sighnaghi in Kakheti, and it sees far fewer visitors than nearby Bodbe Monastery. At the moment it opens 10am–4:30pm on weekdays, 10am–5:30pm on Saturdays and 9am–5pm on Sundays. Give it 20–30 minutes, dress modestly, and pair it with a walk on the town walls."
+quickAnswer: Signagi St. George basilica is a small, consistently well-rated Georgian Orthodox church in the hilltop town of Sighnaghi in Kakheti, and it sees far fewer visitors than nearby Bodbe Monastery. It opens 10am–4:30pm on weekdays, 10am–5:30pm on Saturdays and 9am–5pm on Sundays. Give it 20–30 minutes, dress modestly, and pair it with a walk on the town walls.
 faq:
-  - q: "What are the opening hours of Signagi St. George basilica?"
-    a: "Currently it opens 10am–4:30pm Monday to Friday, 10am–5:30pm on Saturday and 9am–5pm on Sunday. Church hours shift through the year and around religious holidays, so check before you travel."
-  - q: "How do I get to Sighnaghi from Tbilisi?"
-    a: "Sighnaghi is roughly a two-hour drive east of Tbilisi. Marshrutkas leave from the Samgori bus station area near Samgori metro (Line 1). Many visitors come by private driver or on a Kakheti wine tour instead."
-  - q: "What should I wear to visit the church?"
-    a: "Women should cover their hair and wear a skirt below the knee. Men should wear long trousers and remove hats. Everyone should cover their shoulders. Bring your own scarf rather than relying on loaners."
-  - q: "How long should I spend there?"
-    a: "About 20–30 minutes is enough for the church itself, longer if a service is underway. Combine it with the town walls and Bodbe Monastery for a full day."
-  - q: "What is nearby?"
-    a: "Bodbe Monastery, the burial place of St. Nino, lies about 2 km away and is walkable. In town you have the 18th-century walls with views over the Alazani Valley, the Sighnaghi Museum and plenty of wine tasting rooms."
+  - q: What are the opening hours of Signagi St. George basilica?
+    a: It opens 10am–4:30pm Monday to Friday, 10am–5:30pm on Saturday and 9am–5pm on Sunday. Church hours shift through the year and around religious holidays, so check before you travel.
+  - q: How do I get to Sighnaghi from Tbilisi?
+    a: Sighnaghi is roughly a two-hour drive east of Tbilisi. Marshrutkas leave from the Samgori bus station area near Samgori metro (Line 1). Many visitors come by private driver or on a Kakheti wine tour instead.
+  - q: What should I wear to visit the church?
+    a: Women should cover their hair and wear a skirt below the knee. Men should wear long trousers and remove hats. Everyone should cover their shoulders. Bring your own scarf rather than relying on loaners.
+  - q: How long should I spend there?
+    a: About 20–30 minutes is enough for the church itself, longer if a service is underway. Combine it with the town walls and Bodbe Monastery for a full day.
+  - q: What is nearby?
+    a: Bodbe Monastery, the burial place of St. Nino, lies about 2 km away and is walkable. In town you have the 18th-century walls with views over the Alazani Valley, the Sighnaghi Museum and plenty of wine tasting rooms.
 aiGenerated: true
 draft: false
 ---
@@ -91,7 +91,7 @@ During a service, don't photograph worshippers or the priest. Stand toward the b
 
 ## Timing your visit
 
-The hours change across the week. At the moment the church opens 10am–4:30pm Monday to Friday. Saturday runs later, until 5:30pm, and Sunday opens earlier at 9am and closes at 5pm.
+The hours change across the week. The church opens 10am–4:30pm Monday to Friday. Saturday runs later, until 5:30pm, and Sunday opens earlier at 9am and closes at 5pm.
 
 Sunday morning is when you're most likely to hear the liturgy, with its unaccompanied chanting. That is the most atmospheric time to come, and also when you should be most discreet. On weekdays, arriving soon after 10am puts you ahead of the day-trip tours from Tbilisi, which tend to reach town later in the morning.
 

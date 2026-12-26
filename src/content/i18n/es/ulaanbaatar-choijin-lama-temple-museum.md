@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ulaanbaatar-choijin-lama-temple-museum
-srcHash: 'b068e0484834'
+srcHash: '8eccdb27e863'
 title: 'Museo del Templo de Choijin Lama: guía de viaje de Ulán Bator (4.4★)'
 description: El Museo del Templo de Choijin Lama está en la calle Genden, en el distrito de Sükhbaatar, en pleno centro de Ulán Bator y a pocos minutos a pie al sur de la plaza Sükhbaatar. Tiene una valoración de 4.4★ (867 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: El Museo del Templo de Choijin Lama está en la calle Genden (Genden St), en el distrito de Sükhbaatar, en pleno centro de Ulán Bator. Desde la plaza Sükhbaatar se llega caminando hacia el sur en pocos minutos. Este antiguo recinto monástico de principios del siglo XX es hoy un museo, y en sus salas se conservan esculturas budistas, pinturas en rollo y máscaras rituales tsam. Conviene reservar entre 1 y 1,5 horas para la visita. En la actualidad abre todos los días de 9:00 a 18:00, aunque el horario puede variar según la temporada, así que consulte la información oficial antes de ir.
+quickAnswer: El Museo del Templo de Choijin Lama está en la calle Genden (Genden St), en el distrito de Sükhbaatar, en pleno centro de Ulán Bator. Desde la plaza Sükhbaatar se llega caminando hacia el sur en pocos minutos. Este antiguo recinto monástico de principios del siglo XX es hoy un museo, y en sus salas se conservan esculturas budistas, pinturas en rollo y máscaras rituales tsam. Conviene reservar entre 1 y 1,5 horas para la visita. Abre todos los días de 9:00 a 18:00, aunque el horario puede variar según la temporada, así que consulte la información oficial antes de ir.
 faq:
   - q: ¿Dónde está el Museo del Templo de Choijin Lama y cómo se llega?
     a: Se encuentra en la calle Genden, en el distrito de Sükhbaatar, en el centro de Ulán Bator, a pocos minutos a pie al sur de la plaza Sükhbaatar. Lo más sencillo es ir caminando. Si toma un taxi, pida que le lleven a Choijin Lamyn Süm.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con 1 o 1,5 horas podrá ver sin prisas todas las salas del templo y la colección de máscaras tsam. Para completar media jornada, añada una visita al cercano Museo Nacional de Mongolia o al Museo de Bellas Artes Zanabazar.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de 9:00 a 18:00. El horario puede cambiar según la temporada y en los días festivos, así que consulte la información oficial antes de ir, sobre todo en invierno.
+    a: Abre todos los días de 9:00 a 18:00. El horario puede cambiar según la temporada y en los días festivos, así que consulte la información oficial antes de ir, sobre todo en invierno.
   - q: ¿Sigue siendo un monasterio en activo?
     a: 'No. Se clausuró en 1938, durante las purgas, y desde 1942 es un museo. Aun así, compórtese como lo haría en un templo: camine en el sentido de las agujas del reloj, quítese el sombrero y guarde silencio.'
   - q: ¿Se pueden hacer fotos en el interior?
@@ -64,7 +64,7 @@ Ulán Bator no tiene metro, y la mejor forma de moverse por el centro es a pie. 
 
 Si va en taxi, indique al conductor el nombre de Choijin Lamyn Süm, que cualquier vecino reconocerá. A última hora de la tarde el tráfico de Ulán Bator suele colapsarse. Si viene desde más lejos, salir por la mañana le ahorrará nervios y le dejará más tiempo para las salas.
 
-En la actualidad abre todos los días de la semana de 9:00 a 18:00. Los horarios de los museos de Ulán Bator pueden variar según la temporada y en los días festivos, de modo que consulte la información oficial antes de ir, sobre todo en invierno.
+Abre todos los días de la semana de 9:00 a 18:00. Los horarios de los museos de Ulán Bator pueden variar según la temporada y en los días festivos, de modo que consulte la información oficial antes de ir, sobre todo en invierno.
 
 ## Qué más ver en el centro
 

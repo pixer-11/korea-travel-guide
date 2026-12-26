@@ -42,16 +42,16 @@ tags:
   - "Prince of Wales Northern Heritage Centre"
 quickAnswer: "The Prince of Wales Northern Heritage Centre is the territorial museum of the Northwest Territories. It sits at 4750 48 St on the shore of Frame Lake, a short walk from downtown Yellowknife and next door to the Legislative Assembly. Plan on 1.5–2 hours. It is closed Mondays and stays open until 8:30pm on Thursdays, so that evening is the easy one to pair with a night out chasing the aurora."
 faq:
-  - q: "Where is the Prince of Wales Northern Heritage Centre and how do I get there?"
-    a: "It is at 4750 48 St on the shore of Frame Lake, next to the NWT Legislative Assembly. From downtown Yellowknife it is a short, flat walk, and the Frame Lake Trail passes close by. There is parking on site."
-  - q: "What days is it closed?"
-    a: "It is currently closed on Mondays and opens 10am–5pm Tuesday to Sunday, with a late opening until 8:30pm on Thursdays. Hours can change with the season and on holidays, so check the official site before you go."
-  - q: "How long should I spend there?"
-    a: "Most visitors need 1.5–2 hours for the permanent galleries. Allow more if a temporary exhibition interests you or you plan to walk part of the Frame Lake Trail afterwards."
-  - q: "Can I see the NWT Archives as a visitor?"
-    a: "The archives are a research collection housed in the building. Contact them before your visit if you want to see photographs or documents. Don't expect to walk in and browse."
-  - q: "What else is nearby?"
-    a: "The Legislative Assembly is next door and runs public tours. City Hall sits across Frame Lake on the trail, and Old Town with the Bush Pilot's Monument is a short drive north."
+  - q: Where is the Prince of Wales Northern Heritage Centre and how do I get there?
+    a: It is at 4750 48 St on the shore of Frame Lake, next to the NWT Legislative Assembly. From downtown Yellowknife it is a short, flat walk, and the Frame Lake Trail passes close by. There is parking on site.
+  - q: What days is it closed?
+    a: It is closed on Mondays and opens 10am–5pm Tuesday to Sunday, with a late opening until 8:30pm on Thursdays. Hours can change with the season and on holidays, so check the official site before you go.
+  - q: How long should I spend there?
+    a: Most visitors need 1.5–2 hours for the permanent galleries. Allow more if a temporary exhibition interests you or you plan to walk part of the Frame Lake Trail afterwards.
+  - q: Can I see the NWT Archives as a visitor?
+    a: The archives are a research collection housed in the building. Contact them before your visit if you want to see photographs or documents. Don't expect to walk in and browse.
+  - q: What else is nearby?
+    a: The Legislative Assembly is next door and runs public tours. City Hall sits across Frame Lake on the trail, and Old Town with the Bush Pilot's Monument is a short drive north.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
@@ -84,7 +84,7 @@ The Frame Lake Trail loops around the lake past the building. In summer that mak
 
 ## Timing your visit
 
-At the moment it opens 10am–5pm Tuesday to Sunday and is closed Mondays. Thursday is the exception, running until 8:30pm. Museum hours often shift with the seasons and around holidays, so check the official site for this month's schedule before you set out.
+It opens 10am–5pm Tuesday to Sunday and is closed Mondays. Thursday is the exception, running until 8:30pm. Museum hours often shift with the seasons and around holidays, so check the official site for this month's schedule before you set out.
 
 The Thursday late opening matters in aurora season. Night tours usually leave late in the evening, which gives your afternoon and early evening a warm indoor stop. Most visitors take 1.5–2 hours. Allow longer if a temporary exhibition catches your interest.
 

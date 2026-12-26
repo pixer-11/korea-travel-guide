@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: borjomi-borjomi-central-park
-srcHash: 'cf6982d88839'
+srcHash: 'b79f5375d1b3'
 title: 'Parque Central de Borjomi: guía de viaje (4.5★)'
 description: En pleno desfiladero boscoso de Borjomi (Georgia), sobre la calle 9 de Abril (9 April Street), el Parque Central, también conocido como Parque del Agua Mineral de Borjomi, permite beber directamente del manantial la célebre agua mineral de la ciudad. Con una valoración de 4.5★ (15,746 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: 'En la calle 9 de Abril (9 April Street) de Borjomi, en Georgia, se extiende un parque boscoso encajado en un desfiladero: el Parque Central, también llamado Parque del Agua Mineral de Borjomi. Allí puede beberse directamente del manantial la famosa agua mineral de la ciudad. Actualmente abre todos los días de 9am–8pm. Si piensa subir en teleférico y caminar hasta las piscinas de azufre, reserve entre 2 y 4 horas.'
+quickAnswer: 'En la calle 9 de Abril (9 April Street) de Borjomi, en Georgia, se extiende un parque boscoso encajado en un desfiladero: el Parque Central, también llamado Parque del Agua Mineral de Borjomi. Allí puede beberse directamente del manantial la famosa agua mineral de la ciudad. Abre todos los días de 9am–8pm. Si piensa subir en teleférico y caminar hasta las piscinas de azufre, reserve entre 2 y 4 horas.'
 faq:
   - q: ¿Se puede beber el agua en el Parque Central de Borjomi?
     a: Sí. Junto a la entrada, el pabellón del manantial dispone de grifos de agua mineral natural de Borjomi, tibia, salada y ligeramente sulfurosa. Lleve una botella para llenarla.
   - q: ¿Cuál es el horario?
-    a: Actualmente el parque abre todos los días de 9am–8pm. Como el horario puede cambiar según la temporada, conviene confirmarlo allí antes de ir.
+    a: El parque abre todos los días de 9am–8pm. Como el horario puede cambiar según la temporada, conviene confirmarlo allí antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para ver el manantial y dar un paseo corto basta con una hora. Si además quiere subir en teleférico, montar en la noria y caminar hasta las piscinas de azufre, reserve entre 2 y 4 horas.
   - q: ¿Cómo se llega a Borjomi desde Tiflis?
@@ -43,7 +43,7 @@ Pocos lugares de esta zona de Georgia acumulan tantas reseñas como el Parque Ce
 - **Lleve una botella vacía.** Los vecinos la llenan en los grifos del manantial y van bebiendo a lo largo del día. La primera vez no beba demasiado: es un agua muy mineralizada.
 - **Pague en la puerta.** La entrada es de pago y el precio vigente figura en el acceso. El teleférico y las piscinas de azufre tienen cada uno su propia taquilla.
 - **Lleve algunos laris en efectivo** para los puestos de café y los pequeños vendedores del camino.
-- **Tenga en cuenta el cierre de las 8pm.** Es el horario que figura actualmente, pero puede variar según la temporada, de modo que conviene confirmarlo allí mismo antes de planear una visita al atardecer.
+- **Tenga en cuenta el cierre de las 8pm.** Es el horario que figura, pero puede variar según la temporada, de modo que conviene confirmarlo allí mismo antes de planear una visita al atardecer.
 
 ## Cómo llegar y qué ver en los alrededores
 

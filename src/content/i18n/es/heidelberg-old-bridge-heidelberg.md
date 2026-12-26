@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: heidelberg-old-bridge-heidelberg
-srcHash: '577413167730'
+srcHash: 'c682ccc7f4b8'
 title: 'Puente Viejo: guía de viaje de Heidelberg (4.8★)'
 description: El Puente Viejo de Heidelberg cruza el Neckar y une el casco antiguo con Neuenheim. Tiene una valoración de 4.8★ (18,517 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El Puente Viejo (Alte Brücke) de Heidelberg cruza el Neckar para unir el casco antiguo (Altstadt) con el barrio de Neuenheim. Esta pasarela peatonal de arenisca roja data de 1788 y ofrece vistas directas al Castillo de Heidelberg, en lo alto. Según Google, está abierto las 24 horas. Si busca la travesía más tranquila, venga a primera hora de la mañana o ya entrada la noche. Después suba por el Camino de la Serpiente (Schlangenweg) hasta el Camino de los Filósofos (Philosophenweg), desde donde se contempla el puente a sus pies.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Puente Viejo desde la estación central de Heidelberg (Hauptbahnhof)?
     a: Tome un tranvía o un autobús hasta Bismarckplatz. Desde allí, camine hacia el este por la Hauptstraße hasta la plaza del Mercado (Marktplatz) y luego baje por la Steingasse hasta la puerta del puente.
   - q: ¿Se puede visitar el Puente Viejo de noche?
-    a: Sí. Es un paso peatonal público, y Google indica actualmente que está abierto las 24 horas. Al caer la noche, el castillo iluminado se refleja en las aguas del Neckar.
+    a: Sí. Es un paso peatonal público, y Google indica que está abierto las 24 horas. Al caer la noche, el castillo iluminado se refleja en las aguas del Neckar.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer el puente y ver la puerta y la estatua del mono bastan entre 20 y 30 minutos. Si además sube por el Camino de la Serpiente hasta el mirador del Camino de los Filósofos, calcule unas dos horas.
   - q: ¿Qué es la estatua del mono que hay junto al puente?

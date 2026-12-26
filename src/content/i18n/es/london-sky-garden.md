@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-sky-garden
-srcHash: '1d37a06a72d6'
+srcHash: 'a35be3796097'
 title: 'Sky Garden: guía de viaje de Londres (4.6★)'
 description: 'En lo alto de la torre Walkie Talkie, en 1 Sky Garden Walk (City de Londres) y a pocos minutos a pie de la estación de Monument, se encuentra Sky Garden. Para entrar al jardín público hay que reservar con antelación una entrada gratuita con horario en la web oficial. 4.6★ (79,363 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de la torre Walkie Talkie, en 1 Sky Garden Walk (City de Londres) y a pocos minutos a pie de la estación de Monument, se encuentra Sky Garden. Para acceder al jardín público hay que reservar con antelación una entrada gratuita con horario en la web oficial. Entre semana, las horas más tranquilas suelen ser de 8am–9am y de 9pm–11pm; los fines de semana, de 8am–11am o de 9pm–11pm. Calcule entre 45–90 minutos para la visita.
@@ -48,7 +48,7 @@ En la práctica, esto significa lo siguiente:
 - **Turno a última hora de la noche:** la ciudad iluminada y menos gente agolpada contra los ventanales.
 - **Mediodía y puesta de sol:** cuente con tres filas de personas a lo largo del lado sur y con esperas para salir a la terraza.
 
-Según Google, el edificio abre actualmente de 8am a medianoche, y hasta la 1am los viernes y sábados. Ese horario corresponde a los bares y restaurantes. El del jardín público es distinto y varía a lo largo del año, de modo que antes de reservar conviene consultar en la web oficial el calendario del mes.
+Según Google, el edificio abre de 8am a medianoche, y hasta la 1am los viernes y sábados. Ese horario corresponde a los bares y restaurantes. El del jardín público es distinto y varía a lo largo del año, de modo que antes de reservar conviene consultar en la web oficial el calendario del mes.
 
 ## Cómo llegar a Sky Garden Walk
 

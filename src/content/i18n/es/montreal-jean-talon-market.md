@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: montreal-jean-talon-market
-srcHash: '24540805814c'
+srcHash: '894e11946d22'
 title: 'Mercado Jean-Talon: guía de viaje de Montreal (4.6★)'
 description: El Mercado Jean-Talon es el gran mercado de productores al aire libre de Montreal. Se encuentra en la Pequeña Italia, a pocos minutos a pie de la estación de metro De Castelnau (línea azul). Tiene una valoración de 4.6★ (34,131 reseñas). Aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En plena Pequeña Italia, a pocos minutos a pie de la estación de metro De Castelnau (línea azul), se encuentra el Mercado Jean-Talon (Marché Jean-Talon), el gran mercado de productores al aire libre de Montreal. Entre semana conviene ir de 8 a 11 de la mañana. Los fines de semana, lo mejor es llegar de 8 a 9 de la mañana. Evite los sábados y domingos a partir de las 11 de la mañana, porque los pasillos permanecen abarrotados hasta el cierre. Actualmente abre de lunes a sábado de 8 de la mañana a 6 de la tarde, y los domingos de 8 de la mañana a 5 de la tarde.
+quickAnswer: En plena Pequeña Italia, a pocos minutos a pie de la estación de metro De Castelnau (línea azul), se encuentra el Mercado Jean-Talon (Marché Jean-Talon), el gran mercado de productores al aire libre de Montreal. Entre semana conviene ir de 8 a 11 de la mañana. Los fines de semana, lo mejor es llegar de 8 a 9 de la mañana. Evite los sábados y domingos a partir de las 11 de la mañana, porque los pasillos permanecen abarrotados hasta el cierre. Abre de lunes a sábado de 8 de la mañana a 6 de la tarde, y los domingos de 8 de la mañana a 5 de la tarde.
 faq:
   - q: ¿Cuándo hay menos gente en el Mercado Jean-Talon?
     a: Entre semana, la franja más tranquila va de 8 a 11 de la mañana. Los fines de semana, solo hay calma de 8 a 9 de la mañana. Los sábados y domingos, de 11 de la mañana a 6 de la tarde, se concentra la mayor afluencia, así que es mejor evitar esas horas.
@@ -40,7 +40,7 @@ Para ver todos los puestos con calma, calcule de 1–2 horas. Si piensa ir comie
 
 Los datos de afluencia no dejan lugar a dudas. Entre semana, el momento más tranquilo va de 8 a 11 de la mañana. Los fines de semana, la calma se reduce a la franja de 8 a 9 de la mañana. Los sábados y domingos, de 11 de la mañana a 6 de la tarde, la gente avanza hombro con hombro por los pasillos y los carritos de bebé apenas pueden moverse. Por eso, la visita que conviene evitar es la de media mañana en fin de semana.
 
-Actualmente abre todos los días a las 8 de la mañana. De lunes a sábado cierra a las 6 de la tarde, y los domingos una hora antes, a las 5 de la tarde. Como los horarios pueden variar a lo largo del año, consulte la web oficial si piensa ir por la tarde. Llegar a la hora de apertura tiene además otra ventaja: podrá hacerse con las mejores bayas y bollerías antes de que se agoten.
+Abre todos los días a las 8 de la mañana. De lunes a sábado cierra a las 6 de la tarde, y los domingos una hora antes, a las 5 de la tarde. Como los horarios pueden variar a lo largo del año, consulte la web oficial si piensa ir por la tarde. Llegar a la hora de apertura tiene además otra ventaja: podrá hacerse con las mejores bayas y bollerías antes de que se agoten.
 
 ## Cómo comprar en los puestos
 

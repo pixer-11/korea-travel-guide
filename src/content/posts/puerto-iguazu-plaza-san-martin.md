@@ -1,6 +1,6 @@
 ---
 title: 'Plaza San Martin: Puerto Iguazu Travel Guide (4.3★)'
-description: Plaza San Martin sits on Avenida Victoria Aguirre, the main road through central Puerto Iguazu, and Google currently lists it as open 24 hours. 4.3★ (3,736 reviews). What visitors say, hours, and tips.
+description: Plaza San Martin sits on Avenida Victoria Aguirre, the main road through central Puerto Iguazu, and Google lists it as open 24 hours. 4.3★ (3,736 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Puerto Iguazu
 category: hidden-gem
@@ -45,40 +45,18 @@ place:
 tags:
   - puerto iguazu
   - local market
-quickAnswer: >-
-  Plaza San Martin sits on Avenida Victoria Aguirre, the main road through
-  central Puerto Iguazu, and Google currently lists it as open 24 hours. It's a
-  public town square with benches and shade, not a sight in its own right. Use
-  it as a 20–40 minute pause between the bus terminal, the town's restaurants
-  and the walk to the Hito Tres Fronteras. Late afternoon and early evening are
-  the best times to go, once the subtropical heat drops.
+quickAnswer: Plaza San Martin sits on Avenida Victoria Aguirre, the main road through central Puerto Iguazu, and Google lists it as open 24 hours. It's a public town square with benches and shade, not a sight in its own right. Use it as a 20–40 minute pause between the bus terminal, the town's restaurants and the walk to the Hito Tres Fronteras. Late afternoon and early evening are the best times to go, once the subtropical heat drops.
 faq:
   - q: Where exactly is Plaza San Martin in Puerto Iguazu?
-    a: >-
-      It's at Av. Victoria Aguirre 201-249, on the town's main avenue in central
-      Puerto Iguazu. It's a few blocks from the bus terminal and surrounded by
-      the main shopping and restaurant streets.
+    a: It's at Av. Victoria Aguirre 201-249, on the town's main avenue in central Puerto Iguazu. It's a few blocks from the bus terminal and surrounded by the main shopping and restaurant streets.
   - q: Is Plaza San Martin open at night?
-    a: >-
-      Google currently lists it as open 24 hours, and it's a public square with
-      no gate. The surrounding streets are the busiest part of town in the
-      evening. Still, stay in the lit areas late at night.
+    a: Google lists it as open 24 hours, and it's a public square with no gate. The surrounding streets are the busiest part of town in the evening. Still, stay in the lit areas late at night.
   - q: How long should I spend at Plaza San Martin?
-    a: >-
-      About 20–40 minutes. It works best as a shaded rest between the bus
-      terminal, dinner and the walk to the Hito Tres Fronteras, not as a sight
-      on its own.
+    a: About 20–40 minutes. It works best as a shaded rest between the bus terminal, dinner and the walk to the Hito Tres Fronteras, not as a sight on its own.
   - q: What is the best time of day to visit?
-    a: >-
-      Late afternoon into early evening, once the subtropical heat eases and
-      shops reopen after the midday break. Early afternoon in summer is hot and
-      the surrounding streets are quiet.
+    a: Late afternoon into early evening, once the subtropical heat eases and shops reopen after the midday break. Early afternoon in summer is hot and the surrounding streets are quiet.
   - q: What can I walk to from the plaza?
-    a: >-
-      The Hito Tres Fronteras, where Argentina, Brazil and Paraguay meet at the
-      joining of the Iguazú and Paraná rivers, is roughly a half-hour walk
-      northwest along Avenida Tres Fronteras. The town's bus terminal, which has
-      buses to Parque Nacional Iguazú, is a few blocks away.
+    a: The Hito Tres Fronteras, where Argentina, Brazil and Paraguay meet at the joining of the Iguazú and Paraná rivers, is roughly a half-hour walk northwest along Avenida Tres Fronteras. The town's bus terminal, which has buses to Parque Nacional Iguazú, is a few blocks away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-06'
@@ -131,6 +109,6 @@ Don't plan a day around the plaza. Plan it into the gaps. Most visitors spend on
 
 ## Before you go
 
-Google currently lists Plaza San Martin as open 24 hours. As a public square it has no gate and no ticket. Nearby shops keep their own hours and some close in the afternoon, so check individual businesses if you're counting on one.
+Google lists Plaza San Martin as open 24 hours. As a public square it has no gate and no ticket. Nearby shops keep their own hours and some close in the afternoon, so check individual businesses if you're counting on one.
 
 In the hottest months, aim for the morning or the hours after the afternoon break. Carry insect repellent, which you'll want everywhere in this part of Misiones. Late at night, take the usual town-centre precautions: stay on the lit, busy side of the square and keep your phone out of sight on quiet benches.

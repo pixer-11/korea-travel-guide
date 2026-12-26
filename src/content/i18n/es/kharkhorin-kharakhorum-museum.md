@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kharkhorin-kharakhorum-museum
-srcHash: '6044c848d71a'
+srcHash: 'b3fe426db157'
 title: 'Museo de Karakórum: guía de viaje de Kharkhorin (4.5★)'
 description: En Kharkhorin, provincia de Övörkhangai, este pequeño y moderno museo permite imaginar cómo era en el siglo XIII la capital del Imperio mongol gracias a los hallazgos de las excavaciones y a una gran maqueta de la ciudad amurallada. Con una valoración de 4.5★ (741 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En Kharkhorin, provincia de Övörkhangai, el Museo de Karakórum es un espacio moderno y de dimensiones reducidas que permite imaginar cómo era en el siglo XIII la capital del Imperio mongol. Para ello se vale de los objetos hallados en las excavaciones y de una gran maqueta de la ciudad amurallada. Conviene reservarle entre 1 y 1,5 horas y completar la visita con el cercano monasterio de Erdene Zuu. Actualmente abre todos los días de 9am a 6pm, aunque el horario varía a lo largo del año, por lo que es aconsejable comprobarlo antes de salir.
+quickAnswer: En Kharkhorin, provincia de Övörkhangai, el Museo de Karakórum es un espacio moderno y de dimensiones reducidas que permite imaginar cómo era en el siglo XIII la capital del Imperio mongol. Para ello se vale de los objetos hallados en las excavaciones y de una gran maqueta de la ciudad amurallada. Conviene reservarle entre 1 y 1,5 horas y completar la visita con el cercano monasterio de Erdene Zuu. Abre todos los días de 9am a 6pm, aunque el horario varía a lo largo del año, por lo que es aconsejable comprobarlo antes de salir.
 faq:
   - q: ¿Cuánto tiempo hace falta para visitar el Museo de Karakórum?
     a: Con 1 o 1,5 horas se recorren sin prisas las salas y la maqueta. Si además piensa visitar el cercano monasterio de Erdene Zuu, como hace la mayoría, calcule entre 1 y 2 horas más.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de lunes a domingo, de 9am a 6pm. Como el horario puede cambiar según la época del año y los días festivos, conviene confirmarlo antes del viaje, sobre todo fuera del verano.
+    a: Abre de lunes a domingo, de 9am a 6pm. Como el horario puede cambiar según la época del año y los días festivos, conviene confirmarlo antes del viaje, sobre todo fuera del verano.
   - q: ¿Cómo se llega a Kharkhorin desde Ulán Bator?
     a: La localidad está unos 360 km al oeste por carretera asfaltada, a unas 6–7 horas de trayecto. Desde la estación de autobuses Dragon de Ulán Bator salen autobuses, aunque muchos viajeros prefieren llegar en un circuito por el valle del Orjón con conductor y guía. En el pueblo, todos los conductores conocen el museo.
   - q: ¿Es mejor visitar el museo antes o después de Erdene Zuu?
@@ -78,4 +78,4 @@ En los alrededores hay otros lugares que merecen una hora:
 
 La temporada alta es el verano: las carreteras son más transitables y el valle se cubre de verde. Los inviernos aquí son muy fríos, pero el museo es un espacio cubierto que abre todo el año, lo que lo convierte en una buena parada en una ruta invernal. Eso sí, compruebe el horario correspondiente al mes de su viaje.
 
-Actualmente abre todos los días de la semana, de 9am a 6pm. Un buen plan sería el siguiente: el museo a primera hora, Erdene Zuu a media mañana, el almuerzo en el pueblo y, por la tarde, la colina del monumento con la luz del atardecer. Si viaja desde Ulán Bator ese mismo día, lo más probable es que llegue tarde. En ese caso, más vale dejar el museo para la mañana siguiente que verlo a toda prisa antes de las 6pm.
+Abre todos los días de la semana, de 9am a 6pm. Un buen plan sería el siguiente: el museo a primera hora, Erdene Zuu a media mañana, el almuerzo en el pueblo y, por la tarde, la colina del monumento con la luz del atardecer. Si viaja desde Ulán Bator ese mismo día, lo más probable es que llegue tarde. En ese caso, más vale dejar el museo para la mañana siguiente que verlo a toda prisa antes de las 6pm.

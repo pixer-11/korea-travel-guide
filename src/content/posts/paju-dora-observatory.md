@@ -54,18 +54,18 @@ place:
 tags:
   - "paju"
   - "night view"
-quickAnswer: "Dora Observatory in Paju is a hilltop viewing post inside the Civilian Control Zone that looks across the DMZ into North Korea. You can only get there on an organised DMZ security tour from Imjingak, and you must bring your passport. It is currently open 9am–5pm Tuesday to Sunday and closed Monday; 9am–10am is usually the calmest window, and weekends from 11am–4pm are the busiest."
+quickAnswer: Dora Observatory in Paju is a hilltop viewing post inside the Civilian Control Zone that looks across the DMZ into North Korea. You can only get there on an organised DMZ security tour from Imjingak, and you must bring your passport. It is open 9am–5pm Tuesday to Sunday and closed Monday; 9am–10am is usually the calmest window, and weekends from 11am–4pm are the busiest.
 faq:
-  - q: "Can I visit Dora Observatory without a tour?"
-    a: "No. It lies inside the Civilian Control Zone beyond the Unification Bridge checkpoint, so you need a registered DMZ security tour. These leave from Imjingak in Paju or run as day tours from Seoul. Bring your passport, because it is checked at the checkpoint."
-  - q: "When is the quietest time to visit Dora Observatory?"
-    a: "It is usually calmest between 9am and 10am, on weekdays and weekends alike. Avoid weekends from 11am to 4pm, when the deck is at its busiest. It is currently closed on Mondays."
-  - q: "Can you actually see North Korea from Dora Observatory?"
-    a: "Yes. Through the pay binoculars you can see Kijong-dong and its huge flagpole, the closed Kaesong Industrial Complex and, on clear days, Kaesong city. Haze can cut the view a lot, so a clear morning is best."
-  - q: "Can I take photos at Dora Observatory?"
-    a: "Photography is controlled by the military, and the rules have changed over time. Follow the instructions from soldiers and your guide on the day, and expect close-up shots of military positions to be off limits."
-  - q: "What else is nearby?"
-    a: "Most tours combine the observatory with the Third Infiltration Tunnel, Dorasan Station and Imjingak with Peace Nuri Park. Plan on roughly half a day from Imjingak, or a full day if you start in Seoul."
+  - q: Can I visit Dora Observatory without a tour?
+    a: No. It lies inside the Civilian Control Zone beyond the Unification Bridge checkpoint, so you need a registered DMZ security tour. These leave from Imjingak in Paju or run as day tours from Seoul. Bring your passport, because it is checked at the checkpoint.
+  - q: When is the quietest time to visit Dora Observatory?
+    a: It is usually calmest between 9am and 10am, on weekdays and weekends alike. Avoid weekends from 11am to 4pm, when the deck is at its busiest. It is closed on Mondays.
+  - q: Can you actually see North Korea from Dora Observatory?
+    a: Yes. Through the pay binoculars you can see Kijong-dong and its huge flagpole, the closed Kaesong Industrial Complex and, on clear days, Kaesong city. Haze can cut the view a lot, so a clear morning is best.
+  - q: Can I take photos at Dora Observatory?
+    a: Photography is controlled by the military, and the rules have changed over time. Follow the instructions from soldiers and your guide on the day, and expect close-up shots of military positions to be off limits.
+  - q: What else is nearby?
+    a: Most tours combine the observatory with the Third Infiltration Tunnel, Dorasan Station and Imjingak with Peace Nuri Park. Plan on roughly half a day from Imjingak, or a full day if you start in Seoul.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -107,7 +107,7 @@ Bring your **passport**. Soldiers check it at the checkpoint, and without it you
 
 ## Timing the hill
 
-The hours set the limits for any tour. At the moment the observatory opens 9:00am–5:00pm Tuesday to Sunday and is **closed on Monday**. Border sites change their schedules with the seasons and on some holidays, so check the current month's hours with your tour operator.
+The hours set the limits for any tour. The observatory opens 9:00am–5:00pm Tuesday to Sunday and is **closed on Monday**. Border sites change their schedules with the seasons and on some holidays, so check the current month's hours with your tour operator.
 
 Crowd forecasts make the choice simple. The calmest time is usually **9am–10am**, on weekdays and weekends alike. Avoid weekends from **11am–4pm**, when tour coaches overlap and the binocular row fills. An early weekday tour gives you the most room at the railing.
 

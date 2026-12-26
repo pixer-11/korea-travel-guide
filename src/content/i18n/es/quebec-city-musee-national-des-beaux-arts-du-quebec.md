@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: quebec-city-musee-national-des-beaux-arts-du-quebec
-srcHash: 'c50ffbb23f7c'
+srcHash: 'b3606ee3a89f'
 title: 'Musée national des beaux-arts du Québec: guía de viaje de la ciudad de Quebec'
 description: En el 179 Grande Allée Ouest de la ciudad de Quebec, junto a las Llanuras de Abraham (Plaines d'Abraham) y a unos 20 minutos a pie de las puertas del casco antiguo, se encuentra el Musée national des beaux-arts du Québec. Con una valoración de 4.6★ (4,687 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y varios consejos.
-quickAnswer: En el 179 Grande Allée Ouest de la ciudad de Quebec, en el límite de las Llanuras de Abraham (Plaines d'Abraham), se alza el Musée national des beaux-arts du Québec, a unos 20 minutos a pie de las puertas del casco antiguo. Por ahora abre de martes a domingo, de 10am–5pm, y cierra los lunes. Las mañanas de entre semana, de 10am a 11am, son el momento más tranquilo; los fines de semana, de 11am a 5pm, el de mayor afluencia.
+quickAnswer: En el 179 Grande Allée Ouest de la ciudad de Quebec, en el límite de las Llanuras de Abraham (Plaines d'Abraham), se alza el Musée national des beaux-arts du Québec, a unos 20 minutos a pie de las puertas del casco antiguo. Abre de martes a domingo, de 10am–5pm, y cierra los lunes. Las mañanas de entre semana, de 10am a 11am, son el momento más tranquilo; los fines de semana, de 11am a 5pm, el de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Musée national des beaux-arts du Québec?
     a: Entre semana, de 10am a 11am, justo después de la apertura. Los fines de semana entre las 11am y las 5pm, cuando hay más gente, conviene evitarlos.
@@ -51,7 +51,7 @@ Buena parte del Pabellón Lassonde está dedicada a exposiciones temporales e it
 
 ## Cómo esquivar la avalancha del fin de semana
 
-El lunes es el día que más sorprende a los visitantes. Por ahora, el museo cierra ese día y abre de 10am–5pm el resto de la semana. Como ocurre en la mayoría de los museos, el horario varía en ciertas épocas del año y en torno a los días festivos, así que confírmelo en la web oficial para el mes de su visita.
+El lunes es el día que más sorprende a los visitantes. El museo cierra ese día y abre de 10am–5pm el resto de la semana. Como ocurre en la mayoría de los museos, el horario varía en ciertas épocas del año y en torno a los días festivos, así que confírmelo en la web oficial para el mes de su visita.
 
 Según nuestros datos de afluencia, la franja más tranquila es la de 10am a 11am entre semana. Si le es posible, preséntese a la hora de apertura un día de martes a viernes: durante la primera hora tendrá las salas de Riopelle y Pellan prácticamente para usted.
 

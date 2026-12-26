@@ -45,36 +45,18 @@ place:
 tags:
   - frankfurt
   - old quarter
-quickAnswer: >-
-  Historical Museum Frankfurt (Historisches Museum) stands at Saalhof 1 in
-  Frankfurt's Innenstadt, between the Römerberg and the Main riverbank, a short
-  walk from Dom/Römer U-Bahn station (U4, U5). It covers the city from medieval
-  times to today, and most visitors need 2–3 hours. It currently opens Tuesday
-  to Sunday from 11am, stays open until 9pm on Thursdays and is closed on
-  Mondays.
+quickAnswer: Historical Museum Frankfurt (Historisches Museum) stands at Saalhof 1 in Frankfurt's Innenstadt, between the Römerberg and the Main riverbank, a short walk from Dom/Römer U-Bahn station (U4, U5). It covers the city from medieval times to today, and most visitors need 2–3 hours. It opens Tuesday to Sunday from 11am, stays open until 9pm on Thursdays and is closed on Mondays.
 faq:
   - q: How do I get to Historical Museum Frankfurt?
-    a: >-
-      Take the U4 or U5 to Dom/Römer station and walk a few minutes south toward
-      the river. The address is Saalhof 1, between the Römerberg and the Main.
+    a: Take the U4 or U5 to Dom/Römer station and walk a few minutes south toward the river. The address is Saalhof 1, between the Römerberg and the Main.
   - q: When is the museum open?
-    a: >-
-      Currently Tuesday to Sunday from 11am to 6pm, with Thursdays open until
-      9pm. It is closed on Mondays. Hours can change on holidays and between
-      seasons, so check the official site before you go.
+    a: Tuesday to Sunday from 11am to 6pm, with Thursdays open until 9pm. It is closed on Mondays. Hours can change on holidays and between seasons, so check the official site before you go.
   - q: How long should I plan for?
-    a: >-
-      Allow 2–3 hours for the main exhibitions. With 90 minutes, focus on the
-      old town models and the Frankfurt Einst? galleries.
+    a: Allow 2–3 hours for the main exhibitions. With 90 minutes, focus on the old town models and the Frankfurt Einst? galleries.
   - q: How can I avoid the crowds?
-    a: >-
-      It sits on the busy Römerberg, so arriving at the 11am opening or visiting
-      on a Thursday evening usually beats the tour-group spillover.
+    a: It sits on the busy Römerberg, so arriving at the 11am opening or visiting on a Thursday evening usually beats the tour-group spillover.
   - q: What is nearby?
-    a: >-
-      The Römer, Frankfurt Cathedral, the rebuilt DomRömer old town, the Schirn
-      Kunsthalle and the Eiserner Steg footbridge to the Museumsufer are all
-      within a few minutes' walk.
+    a: The Römer, Frankfurt Cathedral, the rebuilt DomRömer old town, the Schirn Kunsthalle and the Eiserner Steg footbridge to the Museumsufer are all within a few minutes' walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-17'
@@ -106,7 +88,7 @@ On foot, the museum is the last block before the Main on the south side of the R
 
 ## Timing your visit around the Römer
 
-At the moment the museum opens at 11am Tuesday to Sunday. It closes at 6pm on most days and at 9pm on Thursdays. **It is closed on Mondays.** Museum hours change on public holidays and between seasons, so check the official site for this month's schedule before you go.
+The museum opens at 11am Tuesday to Sunday. It closes at 6pm on most days and at 9pm on Thursdays. **It is closed on Mondays.** Museum hours change on public holidays and between seasons, so check the official site for this month's schedule before you go.
 
 This is a well-known museum on the city's busiest square. Tour groups come for the Römer, Frankfurt Cathedral and the rebuilt DomRömer quarter, and the museum gets their spillover. Arriving at 11am usually puts you ahead of them.
 

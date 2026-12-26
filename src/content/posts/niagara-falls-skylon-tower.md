@@ -132,7 +132,7 @@ The lifts carry a limited number of people, so the line at the base is the real 
 - **Weekdays:** 9am–11am and 9pm–11pm
 - **Weekends:** 9am–11am and 10pm–11pm
 
-Try not to arrive on a weekend between 12pm and 10pm, because that's when the lines build. Right now the tower opens at 9am and closes at 11pm, staying open to midnight on Saturdays. Observation decks change their hours with the seasons, so check this month's times on the official site.
+Try not to arrive on a weekend between 12pm and 10pm, because that's when the lines build. The tower opens at 9am and closes at 11pm, staying open to midnight on Saturdays. Observation decks change their hours with the seasons, so check this month's times on the official site.
 
 The late slot pays off. The falls are lit with coloured lights every night after dark, and in summer there are scheduled fireworks over the gorge. Both look best from directly above.
 

@@ -53,18 +53,18 @@ place:
 tags:
   - "kaikoura"
   - "hidden gem"
-quickAnswer: "Fyffe House is Kaikōura's oldest surviving building, a small timber whaling-era cottage at 62 Avoca Street on the road out to the Kaikōura Peninsula, run as a museum by Heritage New Zealand. It currently opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Weekends are its busiest days right across those hours, so a Wednesday to Friday visit gives you the rooms with fewer people."
+quickAnswer: Fyffe House is Kaikōura's oldest surviving building, a small timber whaling-era cottage at 62 Avoca Street on the road out to the Kaikōura Peninsula, run as a museum by Heritage New Zealand. It opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Weekends are its busiest days right across those hours, so a Wednesday to Friday visit gives you the rooms with fewer people.
 faq:
-  - q: "When is the quietest time to visit Fyffe House?"
-    a: "Weekends are busiest across the whole 10am–5pm opening, so aim for Wednesday, Thursday or Friday. The house is currently closed Monday and Tuesday."
-  - q: "What days is Fyffe House open?"
-    a: "It currently opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Hours can change with the season and around holidays, so check Heritage New Zealand's website before you go."
-  - q: "How do I get to Fyffe House from Kaikōura town?"
-    a: "It's at 62 Avoca Street, where the Esplanade continues toward Point Kean. You can walk along the waterfront from the town centre or drive and park on the street."
-  - q: "How long should I spend at Fyffe House?"
-    a: "Most visitors spend 45 minutes to an hour. Add more time if you plan to walk on to the Point Kean seal colony and the Kaikōura Peninsula Walkway."
-  - q: "What is special about Fyffe House?"
-    a: "It's Kaikōura's oldest surviving building. It dates back to the Waiopuka whaling station founded in 1842, and part of it stands on piles made from whale vertebrae."
+  - q: When is the quietest time to visit Fyffe House?
+    a: Weekends are busiest across the whole 10am–5pm opening, so aim for Wednesday, Thursday or Friday. The house is closed Monday and Tuesday.
+  - q: What days is Fyffe House open?
+    a: It opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Hours can change with the season and around holidays, so check Heritage New Zealand's website before you go.
+  - q: How do I get to Fyffe House from Kaikōura town?
+    a: It's at 62 Avoca Street, where the Esplanade continues toward Point Kean. You can walk along the waterfront from the town centre or drive and park on the street.
+  - q: How long should I spend at Fyffe House?
+    a: Most visitors spend 45 minutes to an hour. Add more time if you plan to walk on to the Point Kean seal colony and the Kaikōura Peninsula Walkway.
+  - q: What is special about Fyffe House?
+    a: It's Kaikōura's oldest surviving building. It dates back to the Waiopuka whaling station founded in 1842, and part of it stands on piles made from whale vertebrae.
 aiGenerated: true
 draft: false
 ---
@@ -93,7 +93,7 @@ Kaikōura itself is on State Highway 1, around two and a half hours' drive north
 
 Fyffe House is a heritage building, not a big gallery. Visiting takes a little patience.
 
-- **Timing:** It currently opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Hours can change with the season and around holidays, so check the Heritage New Zealand website for this month's times.
+- **Timing:** It opens Wednesday to Sunday, 10am–5pm, and is closed Monday and Tuesday. Hours can change with the season and around holidays, so check the Heritage New Zealand website for this month's times.
 - **Avoiding the crowds:** Weekends are busiest for the whole 10am–5pm opening. Come Wednesday to Friday if you want the small rooms mostly to yourself.
 - **Admission:** Prices are posted at the entrance and on the Heritage New Zealand site.
 - **Pace:** An unhurried visit takes 45 minutes to an hour. Allow longer if you read every panel and walk round the garden.

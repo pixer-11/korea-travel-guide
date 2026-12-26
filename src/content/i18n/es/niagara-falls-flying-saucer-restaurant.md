@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-flying-saucer-restaurant
-srcHash: '40376ffc97e3'
+srcHash: 'ccc0ca6fd1cc'
 title: 'Flying Saucer Restaurant: dónde comer en Niagara Falls'
 description: 'En el 6768 de Lundy''s Lane, en Niagara Falls (Ontario), a pocos minutos en coche al oeste de las cataratas y de Clifton Hill, se alza Flying Saucer Restaurant, un diner americano con forma de ovni. Valoración de 4.4★ (9,783 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 6768 de Lundy's Lane, en Niagara Falls (Ontario), a pocos minutos en coche al oeste de las cataratas y de Clifton Hill, se encuentra Flying Saucer Restaurant, un diner americano con forma de ovni. Abre todos los días de 7am a 10pm. Si no quiere hacer cola, vaya entre semana de 7am a 9am o a partir de las 8pm. Los fines de semana, la franja de 9am a 9pm es la de mayor afluencia y conviene evitarla.
@@ -47,7 +47,7 @@ Hay además una ventaja práctica: si termina de desayunar hacia las 8am, puede 
 
 ## Cena tardía después de las luces
 
-El otro momento de calma llega al final del día. Ahora mismo el restaurante cierra a las 10pm, y entre semana el ambiente es tranquilo de 8pm a 10pm. El fin de semana, en cambio, no se calma de verdad hasta la franja de 9pm a 10pm.
+El otro momento de calma llega al final del día. El restaurante cierra a las 10pm, y entre semana el ambiente es tranquilo de 8pm a 10pm. El fin de semana, en cambio, no se calma de verdad hasta la franja de 9pm a 10pm.
 
 Este horario encaja con una velada típica en Niágara: contemplar la iluminación de las cataratas o pasear por Clifton Hill y, después, volver en coche por Lundy's Lane para cenar tarde. Eso sí, no apure demasiado. Procure sentarse con margen suficiente antes del cierre para que en la cocina no le metan prisa.
 

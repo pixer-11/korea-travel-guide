@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: aswan-king-jamaica-restaurant-cafe-best-restaurant-in-aswan
-srcHash: '158428820626'
+srcHash: 'fed58d5342af'
 title: 'King Jamaica Restaurant & Café, «el mejor restaurante de Asuán»: guía de viaje'
 description: En la isla Elefantina, a un breve trayecto en barca desde la Corniche de Asuán, se encuentra King Jamaica Restaurant & Café, que se presenta como «el mejor restaurante de Asuán». Con 4.7★ (1,729 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos prácticos.
-quickAnswer: King Jamaica Restaurant & Café, que se anuncia como «el mejor restaurante de Asuán», está en la isla Elefantina, a un breve trayecto en barca desde la Corniche de Asuán, al otro lado del Nilo. Actualmente abre todos los días de 8am–3am. Los momentos más tranquilos son entre semana de 8am–10am y los fines de semana de 8am–12pm. La mayor afluencia se concentra los fines de semana de 6pm–11pm.
+quickAnswer: King Jamaica Restaurant & Café, que se anuncia como «el mejor restaurante de Asuán», está en la isla Elefantina, a un breve trayecto en barca desde la Corniche de Asuán, al otro lado del Nilo. Abre todos los días de 8am–3am. Los momentos más tranquilos son entre semana de 8am–10am y los fines de semana de 8am–12pm. La mayor afluencia se concentra los fines de semana de 6pm–11pm.
 faq:
   - q: ¿Cómo se llega a King Jamaica Restaurant & Café?
     a: Al estar en la isla Elefantina, hay que cruzar el Nilo desde la Corniche de Asuán. Puede tomar el transbordador público, cuyo billete se paga en libras egipcias y conviene abonar con billetes pequeños, o bien contratar una faluca tras acordar antes el precio. Desde el embarcadero se llega a pie por las callejuelas del pueblo, así que guarde la dirección como punto en el mapa antes de cruzar.
   - q: ¿Cuál es el mejor momento para ir con tranquilidad?
     a: Entre semana, la franja más tranquila va de 8am–10am; los fines de semana, de 8am–12pm. Conviene evitar los fines de semana entre las 6pm y las 11pm, cuando se registra la mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre actualmente todos los días de la semana de 8am–3am. Consulte la ficha antes de ir y, si piensa quedarse hasta tarde, pregunte a qué hora sale el último transbordador de regreso a la Corniche.
+    a: Según Google, abre todos los días de la semana de 8am–3am. Consulte la ficha antes de ir y, si piensa quedarse hasta tarde, pregunte a qué hora sale el último transbordador de regreso a la Corniche.
   - q: ¿Cuánto tiempo conviene reservar?
     a: Calcule alrededor de una hora para comer. La mayoría de los visitantes lo incluye en una media jornada en Elefantina, junto con las ruinas de Abu o los pueblos nubios.
   - q: ¿Qué más se puede ver cerca, en la isla Elefantina?
@@ -36,7 +36,7 @@ La comida puede combinarse con una visita a las ruinas de Abu y al nilómetro, e
 
 ## Cuándo sentarse a la mesa
 
-El local cierra tarde. Según Google, abre actualmente todos los días de la semana de 8am–3am, aunque los horarios pueden variar, de modo que conviene consultar la ficha antes de ir.
+El local cierra tarde. Según Google, abre todos los días de la semana de 8am–3am, aunque los horarios pueden variar, de modo que conviene consultar la ficha antes de ir.
 
 Los momentos de mayor calma son entre semana de 8am a 10am y los fines de semana de 8am a 12pm. Procure no llegar los fines de semana entre las 6pm y las 11pm, ya que es entonces cuando suele llenarse.
 

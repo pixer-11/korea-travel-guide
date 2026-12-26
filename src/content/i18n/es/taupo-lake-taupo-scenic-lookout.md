@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-lake-taupo-scenic-lookout
-srcHash: '0738edf768c2'
+srcHash: '49f290eb5edf'
 title: 'Lake Taupo Scenic Lookout: guía de viaje (4.5★)'
 description: El mirador Lake Taupo Scenic Lookout se encuentra en Wharewaka, en el extremo sur de Taupō, y ofrece vistas sobre el mayor lago de Nueva Zelanda, con los volcanes del Parque Nacional de Tongariro al fondo. Tiene una valoración de 4.5★ (290 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En Wharewaka, en el extremo sur de Taupō, el mirador Lake Taupo Scenic Lookout se asoma al mayor lago de Nueva Zelanda, con los volcanes del Parque Nacional de Tongariro al fondo. Está abierto las 24 horas. Entre semana suele haber menos gente de 10am a 11am, y los fines de semana, de 7am a 9am o de 8pm a 11pm. La visita dura entre 15 y 30 minutos, aunque puede alargarse si decide esperar a que las nubes dejen ver las cumbres.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de la gente se queda entre 15 y 30 minutos. Calcule algo más si quiere esperar a que se despejen las montañas o si piensa acercarse también a la playa de Five Mile Bay, que está justo al sur.
   - q: ¿El mirador está abierto por la noche?
-    a: Actualmente figura como abierto las 24 horas, y las noches de fin de semana, de 8pm a 11pm, son de los momentos más tranquilos. Lleve una linterna y ropa de abrigo, porque junto al lago refresca mucho por la noche.
+    a: Figura como abierto las 24 horas, y las noches de fin de semana, de 8pm a 11pm, son de los momentos más tranquilos. Lleve una linterna y ropa de abrigo, porque junto al lago refresca mucho por la noche.
 ---
 
 ## Agua hasta donde alcanza la vista
@@ -44,7 +44,7 @@ Casi todos los visitantes llegan en coche y aprovechan para hacer aquí una brev
 
 ## Cuándo hay menos gente
 
-Como de momento abre las 24 horas, el horario nunca será un problema; las aglomeraciones, en cambio, sí pueden serlo. Según la previsión de afluencia habitual de BestTime, entre semana la franja más tranquila es de **10am–11am**. Los fines de semana, la calma llega a primera o a última hora: de **7am–9am** y, de nuevo, de **8pm–11pm**.
+Como abre las 24 horas, el horario nunca será un problema; las aglomeraciones, en cambio, sí pueden serlo. Según la previsión de afluencia habitual de BestTime, entre semana la franja más tranquila es de **10am–11am**. Los fines de semana, la calma llega a primera o a última hora: de **7am–9am** y, de nuevo, de **8pm–11pm**.
 
 Los fines de semana es cuando más se llena. Procure no llegar entre las **9am y 3pm** de un sábado o un domingo, ya que a esas horas no deja de parar gente que ha salido de excursión o que va de ruta por carretera. La franja de **5pm–7pm** del fin de semana también está concurrida, porque muchos se detienen a disfrutar de la luz del atardecer cuando regresan al pueblo.
 

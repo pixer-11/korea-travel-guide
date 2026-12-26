@@ -56,38 +56,18 @@ place:
 tags:
   - ottawa
   - National Gallery of Canada
-quickAnswer: >-
-  The National Gallery of Canada stands at 380 Sussex Drive in Ottawa, a short
-  walk from the ByWard Market and Parliament Hill. It is currently open Tuesday
-  to Sunday from 9:30am, closed Mondays, and stays open until 8pm on Thursdays.
-  The calmest times are Saturday or Sunday 10am–11am, or Thursday after 5pm;
-  weekends from 1pm–4pm are the busiest.
+quickAnswer: The National Gallery of Canada stands at 380 Sussex Drive in Ottawa, a short walk from the ByWard Market and Parliament Hill. It is open Tuesday to Sunday from 9:30am, closed Mondays, and stays open until 8pm on Thursdays. The calmest times are Saturday or Sunday 10am–11am, or Thursday after 5pm; weekends from 1pm–4pm are the busiest.
 faq:
   - q: When is the quietest time to visit the National Gallery of Canada?
-    a: >-
-      On weekends it's calmest 10am–11am. On weekdays the quietest hour is
-      5pm–6pm, which only works on Thursdays, when the gallery stays open until
-      8pm. Avoid weekends between 1pm and 4pm, the busiest stretch.
+    a: On weekends it's calmest 10am–11am. On weekdays the quietest hour is 5pm–6pm, which only works on Thursdays, when the gallery stays open until 8pm. Avoid weekends between 1pm and 4pm, the busiest stretch.
   - q: Is the National Gallery of Canada open on Mondays?
-    a: >-
-      No. It is currently closed Mondays and opens 9:30am Tuesday to Sunday. It
-      closes at 5pm on most days and 8pm on Thursdays. Hours can change around
-      holidays, so check the official site first.
+    a: No. It is closed Mondays and opens 9:30am Tuesday to Sunday. It closes at 5pm on most days and 8pm on Thursdays. Hours can change around holidays, so check the official site first.
   - q: How do I get to the National Gallery by public transit?
-    a: >-
-      Take O-Train Line 1 (Confederation Line) to Rideau Station, then walk
-      about 10–15 minutes north through the ByWard Market to 380 Sussex Drive.
+    a: Take O-Train Line 1 (Confederation Line) to Rideau Station, then walk about 10–15 minutes north through the ByWard Market to 380 Sussex Drive.
   - q: How long should I spend at the gallery?
-    a: >-
-      Allow two to three hours to see the Canadian and Indigenous galleries, the
-      international collection and the Rideau Chapel. Add more time for a major
-      temporary exhibition or a stop at one of the two cafés.
+    a: Allow two to three hours to see the Canadian and Indigenous galleries, the international collection and the Rideau Chapel. Add more time for a major temporary exhibition or a stop at one of the two cafés.
   - q: What is there to see nearby?
-    a: >-
-      Directly nearby: the Notre-Dame Cathedral Basilica across Sussex Drive,
-      the Royal Canadian Mint next door, Nepean Point and Major's Hill Park
-      behind the gallery, and the ByWard Market a few minutes' walk south.
-      Parliament Hill is under 20 minutes on foot.
+    a: 'Directly nearby: the Notre-Dame Cathedral Basilica across Sussex Drive, the Royal Canadian Mint next door, Nepean Point and Major''s Hill Park behind the gallery, and the ByWard Market a few minutes'' walk south. Parliament Hill is under 20 minutes on foot.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -122,7 +102,7 @@ One room catches almost everyone off guard. The Rideau Chapel is a nineteenth-ce
 
 ## Thursday's Long Evening
 
-The hours have a twist worth planning around. At the moment the gallery opens at 9:30am Tuesday to Sunday and is closed on Mondays. Most days it closes at 5pm, but on Thursdays it stays open until 8pm.
+The hours have a twist worth planning around. The gallery opens at 9:30am Tuesday to Sunday and is closed on Mondays. Most days it closes at 5pm, but on Thursdays it stays open until 8pm.
 
 That Thursday evening matters. The quietest weekday window is 5pm–6pm, and Thursday is the only weekday the doors are still open then. The daytime crowds thin out and the light over the river changes through the Colonnade glass. It's the best time for a slow walk through the Canadian galleries.
 

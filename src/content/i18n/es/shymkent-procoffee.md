@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: shymkent-procoffee
-srcHash: '229eca8e1fcf'
+srcHash: '4bf74c49b189'
 title: 'PROCOFFEE: guía de viaje de Shymkent (4.6★)'
 description: PROCOFFEE es una cafetería situada en G. Ilyaev St 3, en Shymkent (Kazajistán), con una valoración de 4.6★ sobre 764 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: PROCOFFEE es una cafetería de Shymkent (Kazajistán) que se encuentra en G. Ilyaev St 3. En la actualidad abre todos los días de 7am a 3am. Tanto entre semana como en fin de semana, el momento más tranquilo va de 7am a 12pm. Conviene evitar las tardes y noches del fin de semana (12pm–11pm), cuando suele haber más gente.
+quickAnswer: PROCOFFEE es una cafetería de Shymkent (Kazajistán) que se encuentra en G. Ilyaev St 3. Abre todos los días de 7am a 3am. Tanto entre semana como en fin de semana, el momento más tranquilo va de 7am a 12pm. Conviene evitar las tardes y noches del fin de semana (12pm–11pm), cuando suele haber más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir a PROCOFFEE?
     a: Lo habitual es que haya menos gente entre las 7am y las 12pm, tanto entre semana como en fin de semana. Los sábados y domingos conviene evitar la franja de 12pm a 11pm, que suele ser la de mayor afluencia.
   - q: ¿Qué horario tiene PROCOFFEE?
-    a: Actualmente abre todos los días de 7am a 3am. Como el horario puede variar, le recomendamos consultar su ficha en Google o en 2GIS si piensa ir a altas horas de la noche.
+    a: Abre todos los días de 7am a 3am. Como el horario puede variar, le recomendamos consultar su ficha en Google o en 2GIS si piensa ir a altas horas de la noche.
   - q: ¿Cómo se llega a PROCOFFEE en Shymkent?
     a: La cafetería está en G. Ilyaev St 3 (en ruso, улица Ильяева). Shymkent no tiene metro, así que lo más práctico es pedir un taxi por Yandex Go o tomar un autobús urbano. Las rutas y la ubicación más precisas las ofrece 2GIS.
   - q: ¿Se puede pagar con tarjeta?
@@ -20,7 +20,7 @@ faq:
 
 ## Un café que no cierra temprano
 
-La mayoría de las cafeterías bajan la persiana a la hora de cenar, pero esta no. Hoy por hoy, PROCOFFEE abre a las 7am y no cierra hasta las 3am, los siete días de la semana. En Shymkent esto es importante: en verano se superan con frecuencia los 35 °C, y buena parte de la vida en la calle se traslada a las últimas horas de la tarde y a la noche.
+La mayoría de las cafeterías bajan la persiana a la hora de cenar, pero esta no. PROCOFFEE abre a las 7am y no cierra hasta las 3am, los siete días de la semana. En Shymkent esto es importante: en verano se superan con frecuencia los 35 °C, y buena parte de la vida en la calle se traslada a las últimas horas de la tarde y a la noche.
 
 Se trata de una cafetería de precio medio en la calle G. Ilyaev. Sus valoraciones son buenas de forma constante, aunque acumula muchas menos reseñas que los grandes nombres del centro. Por eso resulta un hallazgo más tranquilo para el viajero que busque un buen café y un asiento lejos de los circuitos turísticos.
 

@@ -50,7 +50,7 @@ quickAnswer: >-
   more if you linger over food.
 faq:
   - q: What are the French Market's hours?
-    a: It's open daily from 10:00 AM to 6:00 PM, seven days a week, with no variation by day currently listed. Plan your visit inside that window.
+    a: It's open daily from 10:00 AM to 6:00 PM, seven days a week, with no variation by day listed. Plan your visit inside that window.
   - q: Is the French Market free to visit?
     a: Yes, there's no admission charge. It's an open public market, so you only pay for what you eat or buy.
   - q: When is the quietest time to go?

@@ -41,18 +41,18 @@ place:
 tags:
   - "yogyakarta"
   - "viewpoint"
-quickAnswer: "HeHa Sky View sits on the Bukit Patuk ridge in Patuk, Gunungkidul, roughly an hour's drive east of central Yogyakarta: a hillside complex of restaurant, café and street food stalls over three floors, looking down on the city and countryside. Currently it opens 10am–9pm on weekdays and 8am–9pm on weekends, so go late afternoon to see the plain in daylight and then the city lights. Arrange your ride back before you go up."
+quickAnswer: 'HeHa Sky View sits on the Bukit Patuk ridge in Patuk, Gunungkidul, roughly an hour''s drive east of central Yogyakarta: a hillside complex of restaurant, café and street food stalls over three floors, looking down on the city and countryside. It opens 10am–9pm on weekdays and 8am–9pm on weekends, so go late afternoon to see the plain in daylight and then the city lights. Arrange your ride back before you go up.'
 faq:
-  - q: "How far is HeHa Sky View from central Yogyakarta?"
-    a: "It is in Patuk, Gunungkidul, on the hills east of the city. Coming out on Jl. Wonosari, the drive usually takes around an hour, depending on traffic."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–9pm Monday to Friday and 8am–9pm on Saturday and Sunday. Hours can change, so check before you go."
-  - q: "When is the best time to visit for views?"
-    a: "Come in late afternoon to see the plain in daylight, then the city lights after sunset. The dry season, roughly May to September, gives the clearest skies. Weekend mornings from 8am are a cooler, calmer alternative."
-  - q: "How long should I spend there?"
-    a: "Two to three hours is enough to eat, walk the three floors and wait for the lights to come on."
-  - q: "What else is nearby?"
-    a: "Gunung Api Purba Nglanggeran in Patuk, plus Hutan Pinus Mangunan and Kebun Buah Mangunan in Dlingo. The Bukit Bintang viewpoints are on the road up from the city."
+  - q: How far is HeHa Sky View from central Yogyakarta?
+    a: It is in Patuk, Gunungkidul, on the hills east of the city. Coming out on Jl. Wonosari, the drive usually takes around an hour, depending on traffic.
+  - q: What are the opening hours?
+    a: It opens 10am–9pm Monday to Friday and 8am–9pm on Saturday and Sunday. Hours can change, so check before you go.
+  - q: When is the best time to visit for views?
+    a: Come in late afternoon to see the plain in daylight, then the city lights after sunset. The dry season, roughly May to September, gives the clearest skies. Weekend mornings from 8am are a cooler, calmer alternative.
+  - q: How long should I spend there?
+    a: Two to three hours is enough to eat, walk the three floors and wait for the lights to come on.
+  - q: What else is nearby?
+    a: Gunung Api Purba Nglanggeran in Patuk, plus Hutan Pinus Mangunan and Kebun Buah Mangunan in Dlingo. The Bukit Bintang viewpoints are on the road up from the city.
 aiGenerated: true
 draft: false
 ---
@@ -65,7 +65,7 @@ It is one of the most-reviewed attractions in the Yogyakarta region and is consi
 
 ## Timing the light
 
-The schedule shapes the visit. At the moment, opening hours are:
+The schedule shapes the visit. Opening hours are:
 
 - **Monday–Friday:** 10am–9pm
 - **Saturday–Sunday:** 8am–9pm

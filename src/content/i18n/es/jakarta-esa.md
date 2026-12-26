@@ -39,7 +39,7 @@ Para quien visita la ciudad, esto se traduce en una razón clara para reservar: 
 Hay que tratar a Esa como a cualquier restaurante de menú degustación reconocido con premios: conviene reservar con antelación en lugar de presentarse sin avisar.
 
 - Reserve en línea o por teléfono antes de viajar; las plazas del menú degustación se agotan más rápido en cuanto se publica una lista de "los mejores".
-- Confirme directamente con el restaurante los días de apertura y los horarios de las sesiones actuales. Tanto los días como los horarios pueden cambiar.
+- Confirme directamente con el restaurante los días de apertura y los horarios de las sesiones. Tanto los días como los horarios pueden cambiar.
 - Pregunte por el precio vigente del menú degustación y por el número de tiempos al hacer la reserva. El precio varía según el menú de temporada.
 - Indique cualquier restricción alimentaria en el momento de reservar, no en la mesa. El menú degustación sigue una secuencia fija y es más difícil de modificar sobre la marcha.
 

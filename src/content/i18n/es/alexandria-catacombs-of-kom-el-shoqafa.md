@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: alexandria-catacombs-of-kom-el-shoqafa
-srcHash: 'a22e3f8e4d1f'
+srcHash: 'ba5a1f796348'
 title: 'Catacumbas de Kom el Shoqafa: guía de viaje de Alejandría (4.5★)'
 description: En el barrio alejandrino de Karmouz, a pocos minutos a pie de la Columna de Pompeyo, se encuentran las Catacumbas de Kom el Shoqafa. Con una valoración de 4.5★ (6,648 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: A pocos minutos a pie de la Columna de Pompeyo, en el barrio alejandrino de Karmouz, se encuentran las Catacumbas de Kom el Shoqafa. Este conjunto funerario romano del siglo II, excavado en la roca, muestra a dioses egipcios vestidos con armadura romana. Actualmente abre de 9am–4pm. Basta con dedicarle una hora aproximadamente, y conviene llegar a la hora de apertura, antes de que aparezcan los grupos que vienen de excursión desde El Cairo.
+quickAnswer: A pocos minutos a pie de la Columna de Pompeyo, en el barrio alejandrino de Karmouz, se encuentran las Catacumbas de Kom el Shoqafa. Este conjunto funerario romano del siglo II, excavado en la roca, muestra a dioses egipcios vestidos con armadura romana. Abre de 9am–4pm. Basta con dedicarle una hora aproximadamente, y conviene llegar a la hora de apertura, antes de que aparezcan los grupos que vienen de excursión desde El Cairo.
 faq:
   - q: ¿Dónde se encuentran exactamente las Catacumbas de Kom el Shoqafa?
     a: Están en la zona de Karmouz, al suroeste del centro de Alejandría y a pocos minutos a pie de la Columna de Pompeyo. Lo más cómodo es llegar en taxi, Uber o Careem desde la estación de Raml o desde la Corniche.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre todos los días de la semana de 9am–4pm. Como los horarios de los yacimientos arqueológicos egipcios varían a lo largo del año y en los días festivos, le recomendamos consultar la información oficial antes de ir.
+    a: Abre todos los días de la semana de 9am–4pm. Como los horarios de los yacimientos arqueológicos egipcios varían a lo largo del año y en los días festivos, le recomendamos consultar la información oficial antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: La visita a las catacumbas dura alrededor de una hora. Si además quiere ver la Columna de Pompeyo y el Serapeo, situados justo al lado, calcule otros 45 minutos.
   - q: ¿Qué es lo más destacado del interior?
@@ -46,7 +46,7 @@ Con una hora hay tiempo de sobra para recorrer las catacumbas; la colina del Ser
 - **Pago en la entrada:** el precio vigente figura en la taquilla. Lleve libras egipcias en billetes pequeños, porque no conviene confiar en que funcione el datáfono.
 - **Normas sobre fotografía:** como las reglas para fotografiar las cámaras funerarias han ido cambiando con los años, pregunte en la entrada.
 - **Vigilantes que ofrecen «algo especial»:** puede que un vigilante le invite a acercarse a un nicho o le ilumine un relieve con una linterna, y después esperará una pequeña propina en efectivo. Antes de seguirle, decida si acepta o no, y en ambos casos responda con cortesía.
-- **Horarios:** por ahora el recinto abre todos los días de 9am–4pm, pero los yacimientos arqueológicos modifican su horario a lo largo del año y cierran en algunos festivos. Consulte la información del Ministerio de Turismo y Antigüedades correspondiente al mes de su visita. Procure llegar como muy tarde a primera hora de la tarde para que el cierre no le obligue a salir con prisas.
+- **Horarios:** el recinto abre todos los días de 9am–4pm, pero los yacimientos arqueológicos modifican su horario a lo largo del año y cierran en algunos festivos. Consulte la información del Ministerio de Turismo y Antigüedades correspondiente al mes de su visita. Procure llegar como muy tarde a primera hora de la tarde para que el cierre no le obligue a salir con prisas.
 - **Adelántese a los grupos:** este es uno de los lugares más conocidos de Alejandría, y muchos visitantes llegan en excursiones de un día desde El Cairo. Si entra justo a la hora de apertura, lo normal es que ya esté bajo tierra cuando lleguen los autocares.
 
 A un breve trayecto en taxi hacia el norte se encuentran el Anfiteatro Romano de Kom el Dikka y la Bibliotheca Alexandrina; si los suma a la visita, tendrá una jornada completa dedicada a la Alejandría grecorromana.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: marina-bay-spectra-a-light-water-show
-srcHash: 'e0e390738980'
+srcHash: '6b0d027dea00'
 title: 'Spectra - A Light & Water Show: guía de viaje de Marina Bay'
 description: Frente al Marina Bay Sands, en la Event Plaza, se representa Spectra - A Light & Water Show. Con 4.7★ (6,167 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: Spectra - A Light & Water Show se representa en la Event Plaza, situada frente al Marina Bay Sands. Por ahora hay funciones todas las noches a las 8 p. m. y a las 9 p. m., y los viernes y sábados se añade una tercera a las 10 p. m. Cada una dura unos 15 minutos. Para llegar, tome el MRT hasta Bayfront (líneas Circle y Downtown), cruce The Shoppes hasta las gradas junto al agua y, si quiere sentarse en primera fila, llegue con 20–30 minutos de antelación.
+quickAnswer: Spectra - A Light & Water Show se representa en la Event Plaza, situada frente al Marina Bay Sands. Hay funciones todas las noches a las 8 p. m. y a las 9 p. m., y los viernes y sábados se añade una tercera a las 10 p. m. Cada una dura unos 15 minutos. Para llegar, tome el MRT hasta Bayfront (líneas Circle y Downtown), cruce The Shoppes hasta las gradas junto al agua y, si quiere sentarse en primera fila, llegue con 20–30 minutos de antelación.
 faq:
   - q: ¿A qué hora es Spectra en el Marina Bay Sands?
-    a: Actualmente hay funciones todas las noches a las 8 p. m. y a las 9 p. m.; los viernes y sábados se suma otra a las 10 p. m. Cada una dura unos 15 minutos. Como el horario puede variar por eventos, tareas de mantenimiento o mal tiempo, conviene consultar la web del Marina Bay Sands el mismo día.
+    a: Hay funciones todas las noches a las 8 p. m. y a las 9 p. m.; los viernes y sábados se suma otra a las 10 p. m. Cada una dura unos 15 minutos. Como el horario puede variar por eventos, tareas de mantenimiento o mal tiempo, conviene consultar la web del Marina Bay Sands el mismo día.
   - q: ¿Cómo se llega a la Event Plaza?
     a: Tome el MRT hasta la estación Bayfront (líneas Circle y Downtown) y siga la señalización hacia The Shoppes at Marina Bay Sands; después, salga por el lado que da al agua. La Event Plaza es el paseo escalonado que mira a la bahía. También puede llegar a pie bordeando el litoral desde el parque Merlion (Merlion Park) o desde la Esplanade, cruzando el puente Helix (Helix Bridge).
   - q: ¿Cuál es el mejor sitio para ver Spectra?
@@ -30,7 +30,7 @@ El espectáculo está pensado para verse desde las gradas de la plaza. Allí las
 
 ## Las 8, las 9 y las 10 de los viernes
 
-Conviene organizarse en función del horario, que por ahora es el siguiente:
+Conviene organizarse en función del horario, que es el siguiente:
 
 - **De domingo a jueves:** 8 p. m. y 9 p. m.
 - **Viernes y sábado:** 8 p. m., 9 p. m. y 10 p. m.

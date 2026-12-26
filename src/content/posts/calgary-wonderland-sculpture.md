@@ -56,18 +56,18 @@ place:
 tags:
   - "calgary"
   - "hidden gem"
-quickAnswer: "Wonderland Sculpture stands on the plaza of The Bow tower at 110 6 Ave SE in downtown Calgary. Jaume Plensa's 12-metre wire-mesh head of a girl is outdoors and currently listed as open 24 hours, with no gate or ticket. Weekends are calmest from 7am–11am and busiest from 4pm–11pm."
+quickAnswer: Wonderland Sculpture stands on the plaza of The Bow tower at 110 6 Ave SE in downtown Calgary. Jaume Plensa's 12-metre wire-mesh head of a girl is outdoors and listed as open 24 hours, with no gate or ticket. Weekends are calmest from 7am–11am and busiest from 4pm–11pm.
 faq:
-  - q: "When is the quietest time to visit Wonderland Sculpture?"
-    a: "On weekends, the quietest window is 7am–11am. Try not to arrive between 4pm and 11pm on weekends, when the plaza is busiest and people line up for photos inside the head. The forecast has no weekday data."
-  - q: "How do I get to Wonderland Sculpture by public transit?"
-    a: "Take the CTrain Red or Blue Line to City Hall / Bow Valley College station on 7 Ave SE. From there it's a short walk north to the plaza of The Bow tower at 110 6 Ave SE."
-  - q: "Can you go inside the Wonderland sculpture?"
-    a: "Yes. There are openings at the base, so you can step into the hollow wire head and look up through the mesh at The Bow tower. Take your turn and move on so others can get the shot too."
-  - q: "How long should I spend at Wonderland?"
-    a: "Usually 15–30 minutes is enough to walk around it, step inside and take photos. Pair it with Stephen Avenue, the Calgary Tower or Chinatown, which are all within walking distance."
-  - q: "Is Wonderland open at night?"
-    a: "It's an outdoor sculpture on a public plaza, and it's currently listed as open 24 hours. Weekend evenings are the busiest time, so for a calm visit, go early on a weekend morning."
+  - q: When is the quietest time to visit Wonderland Sculpture?
+    a: On weekends, the quietest window is 7am–11am. Try not to arrive between 4pm and 11pm on weekends, when the plaza is busiest and people line up for photos inside the head. The forecast has no weekday data.
+  - q: How do I get to Wonderland Sculpture by public transit?
+    a: Take the CTrain Red or Blue Line to City Hall / Bow Valley College station on 7 Ave SE. From there it's a short walk north to the plaza of The Bow tower at 110 6 Ave SE.
+  - q: Can you go inside the Wonderland sculpture?
+    a: Yes. There are openings at the base, so you can step into the hollow wire head and look up through the mesh at The Bow tower. Take your turn and move on so others can get the shot too.
+  - q: How long should I spend at Wonderland?
+    a: Usually 15–30 minutes is enough to walk around it, step inside and take photos. Pair it with Stephen Avenue, the Calgary Tower or Chinatown, which are all within walking distance.
+  - q: Is Wonderland open at night?
+    a: It's an outdoor sculpture on a public plaza, and it's listed as open 24 hours. Weekend evenings are the busiest time, so for a calm visit, go early on a weekend morning.
 aiGenerated: true
 draft: false
 ---
@@ -100,7 +100,7 @@ Inside, sound changes very little because the head is mostly air. You still feel
 
 ## Light, snow and the hour you choose
 
-The plaza is outdoors and currently listed as open 24 hours, so timing is up to you. Each part of the day suits a different visit.
+The plaza is outdoors and listed as open 24 hours, so timing is up to you. Each part of the day suits a different visit.
 
 - **Morning:** low sun throws the shadow of the mesh across the paving. On weekends, 7am–11am is the quietest window, and you may get the inside of the head to yourself.
 - **Late afternoon into evening:** on weekends, 4pm–11pm is the busiest stretch. Expect queues of people waiting for their turn inside the frame.

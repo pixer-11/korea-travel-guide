@@ -40,18 +40,18 @@ place:
 tags:
   - "inverness"
   - "park"
-quickAnswer: "Ness Islands in Inverness are a chain of wooded islands in the River Ness, linked to both banks by Victorian footbridges, about a 15–20 minute walk south of the city centre along Ness Bank or Ness Walk. There's no ticket or gate, and Google currently lists it as open 24 hours. Allow about an hour for a riverside loop, and longer if you add the miniature railway in nearby Whin Park."
+quickAnswer: Ness Islands in Inverness are a chain of wooded islands in the River Ness, linked to both banks by Victorian footbridges, about a 15–20 minute walk south of the city centre along Ness Bank or Ness Walk. There's no ticket or gate, and Google lists it as open 24 hours. Allow about an hour for a riverside loop, and longer if you add the miniature railway in nearby Whin Park.
 faq:
-  - q: "How do I get to Ness Islands from Inverness city centre?"
-    a: "Walk south from Ness Bridge along either riverbank: Ness Bank on the east side or Ness Walk on the west, past Inverness Cathedral and Eden Court Theatre. It takes about 15–20 minutes at an easy pace."
-  - q: "How long should I spend at Ness Islands?"
-    a: "A loop from Ness Bridge across the islands and back takes about an hour. Add time for Whin Park and the miniature railway, or extend the walk to the Caledonian Canal for a half day."
-  - q: "Is there a train at Ness Islands?"
-    a: "Yes. The Ness Islands Railway is a miniature railway in Whin Park on the west bank, just south of the islands. It runs seasonally, so check its current operating dates before you go."
-  - q: "Do I need a ticket to visit Ness Islands?"
-    a: "No. It's a public park with no gate, and you can walk on from either bank. Google currently lists it as open 24 hours, but the paths are wooded, so daylight visits are the practical choice."
-  - q: "What can I see nearby?"
-    a: "Inverness Cathedral and Eden Court Theatre are on the walk out. Whin Park and Bught Park are beside the islands, and the Caledonian Canal at Tomnahurich Bridge is a short walk further west."
+  - q: How do I get to Ness Islands from Inverness city centre?
+    a: 'Walk south from Ness Bridge along either riverbank: Ness Bank on the east side or Ness Walk on the west, past Inverness Cathedral and Eden Court Theatre. It takes about 15–20 minutes at an easy pace.'
+  - q: How long should I spend at Ness Islands?
+    a: A loop from Ness Bridge across the islands and back takes about an hour. Add time for Whin Park and the miniature railway, or extend the walk to the Caledonian Canal for a half day.
+  - q: Is there a train at Ness Islands?
+    a: Yes. The Ness Islands Railway is a miniature railway in Whin Park on the west bank, just south of the islands. It runs seasonally, so check its current operating dates before you go.
+  - q: Do I need a ticket to visit Ness Islands?
+    a: No. It's a public park with no gate, and you can walk on from either bank. Google lists it as open 24 hours, but the paths are wooded, so daylight visits are the practical choice.
+  - q: What can I see nearby?
+    a: Inverness Cathedral and Eden Court Theatre are on the walk out. Whin Park and Bught Park are beside the islands, and the Caledonian Canal at Tomnahurich Bridge is a short walk further west.
 aiGenerated: true
 draft: false
 ---

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: niagara-falls-ripley-s-believe-it-or-not
-srcHash: '70f81633d3b4'
+srcHash: 'ff0c1539b0a9'
 title: ナイアガラの滝「リプリーズ・ビリーブ・イット・オア・ノット！」旅行ガイド
 description: 「リプリーズ・ビリーブ・イット・オア・ノット！」の所在地は4960 Clifton Hill, Niagara Falls。川と滝から坂を少し上った観光街にあります。評価は4.4★（3,312件のレビュー）。訪れた人の感想や営業時間、楽しみ方のコツをまとめました。
 quickAnswer: 「リプリーズ・ビリーブ・イット・オア・ノット！」（Ripley's Believe It or Not!）の所在地は4960 Clifton Hill, Niagara Falls。川と滝から坂を少し上がった観光街の一角にあります。干し首や珍しい動物の骨格標本など、奇妙なものばかりを集めた博物館で、順路に沿って自由に見学できます。所要時間はたいてい1時間ほどです。営業時間は毎日午前10時から午後11時までなので、滝を見たあと夜に立ち寄るのにぴったりです。

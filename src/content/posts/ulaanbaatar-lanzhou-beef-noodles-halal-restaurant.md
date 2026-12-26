@@ -33,14 +33,14 @@ place:
 tags:
   - ulaanbaatar
   - noodles
-quickAnswer: Lanzhou Beef Noodles (Halal restaurant) is a moderately priced halal noodle spot at Peace Bridge in Ulaanbaatar's Khan-Uul District (HUD 1st khoroo), about a 20-minute walk south of Sükhbaatar Square along Chinggis Avenue. At the moment it opens 9am–11pm Monday to Saturday and closes on Sunday. That makes it a good warm breakfast or late supper in a city where winter does not let up.
+quickAnswer: Lanzhou Beef Noodles (Halal restaurant) is a moderately priced halal noodle spot at Peace Bridge in Ulaanbaatar's Khan-Uul District (HUD 1st khoroo), about a 20-minute walk south of Sükhbaatar Square along Chinggis Avenue. It opens 9am–11pm Monday to Saturday and closes on Sunday. That makes it a good warm breakfast or late supper in a city where winter does not let up.
 faq:
   - q: Where exactly is Lanzhou Beef Noodles (Halal restaurant) in Ulaanbaatar?
     a: It is at Peace Bridge, on the Khan-Uul (HUD 1st khoroo) side, plus code WW46+4H9. From Sükhbaatar Square, walk south down Chinggis Avenue and cross the bridge over the railway, which takes roughly 20 minutes.
   - q: Is it open on Sundays?
-    a: No. At the moment it opens 9am–11pm Monday to Saturday and is closed on Sunday. Check before you go, as hours can change.
+    a: No. It opens 9am–11pm Monday to Saturday and is closed on Sunday. Check before you go, as hours can change.
   - q: Can I eat breakfast there?
-    a: Yes. Doors currently open at 9am, so a bowl of beef noodle soup works as a warm breakfast. Noodles in the morning are completely normal in Lanzhou itself.
+    a: Yes. Doors open at 9am, so a bowl of beef noodle soup works as a warm breakfast. Noodles in the morning are completely normal in Lanzhou itself.
   - q: Do I need to speak Mongolian or Chinese to order?
     a: It helps, but it isn't essential. Pointing at menu photos works, and the words 'goimon' (noodles) and 'lamian' (hand-pulled noodles) are useful. Tipping is not expected in Mongolia.
   - q: What else can I see nearby?
@@ -113,7 +113,7 @@ Because the kitchen is halal, don't bring outside food, especially anything with
 
 ## A 9am bowl, and the Sunday problem
 
-The opening hours are the useful quirk here. At the moment the restaurant opens at 9am and closes at 11pm, Monday through Saturday. That means hot broth for breakfast, a time when much of the city's dining scene is still shut.
+The opening hours are the useful quirk here. The restaurant opens at 9am and closes at 11pm, Monday through Saturday. That means hot broth for breakfast, a time when much of the city's dining scene is still shut.
 
 Eating noodle soup in the morning is completely normal in Lanzhou itself, and it makes sense in a capital with long, cold winters. At the other end of the day, an 11pm close catches you after a late performance or a long day trip.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stepantsminda-gergeti-trinity-church
-srcHash: '1c0fe6f980eb'
+srcHash: '64c8d839eef3'
 title: 'Iglesia de la Trinidad de Gergeti: guía de viaje de Stepantsminda (4.8★)'
 description: Sobre una loma de hierba, a unos 2,170 metros de altitud, la iglesia de la Trinidad de Gergeti domina la localidad de Stepantsminda (Kazbegi), en el norte de Georgia. Con una valoración de 4.8★ (10,519 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 2,170 metros de altitud, sobre una loma de hierba que domina la localidad de Stepantsminda (Kazbegi), en el norte de Georgia, se alza la iglesia de la Trinidad de Gergeti. Desde el pueblo se sube a pie en aproximadamente 1.5–2 horas, aunque también puede tomar un taxi 4x4 por la carretera asfaltada. Como recibe muchísimos visitantes, conviene hacer noche en Stepantsminda y llegar a la apertura de las 9am, antes de que aparezcan las excursiones de un día desde Tiflis.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué ropa conviene llevar para la visita?
     a: Se trata de una iglesia ortodoxa en uso. Las mujeres deben cubrirse la cabeza y los hombros y llevar falda; en la entrada suele haber prendas para cubrirse. Los hombres deben vestir pantalón largo y quitarse el gorro o sombrero en el interior. Lleve también varias capas de ropa, ya que la loma está a unos 2,170 metros de altitud.
   - q: ¿Cuál es la mejor época para visitarla?
-    a: Actualmente abre todos los días de 9am a 6pm, aunque el horario cambia a lo largo del año y con las festividades religiosas, así que conviene confirmarlo allí mismo. Las excursiones de un día desde Tiflis suelen llegar hacia el mediodía, por lo que lo ideal es alojarse en Stepantsminda y subir temprano. En verano la caminata es más sencilla y las laderas están verdes.
+    a: Abre todos los días de 9am a 6pm, aunque el horario cambia a lo largo del año y con las festividades religiosas, así que conviene confirmarlo allí mismo. Las excursiones de un día desde Tiflis suelen llegar hacia el mediodía, por lo que lo ideal es alojarse en Stepantsminda y subir temprano. En verano la caminata es más sencilla y las laderas están verdes.
   - q: ¿Qué más se puede ver cerca de la iglesia de la Trinidad de Gergeti?
     a: Desde allí, varios senderos siguen subiendo hacia el glaciar de Gergeti y el monte Kazbek. Partiendo de Stepantsminda, los valles de Truso y Juta y el desfiladero de Dariali son buenas excursiones de un día. Por la carretera desde Tiflis se pasa por la fortaleza de Ananuri, por Gudauri y por el Monumento a la Amistad entre Rusia y Georgia, cerca del paso de Jvari.
 ---
@@ -63,7 +63,7 @@ El propio trayecto ya justifica la visita. Primero se pasa por la fortaleza de A
 
 Se trata de uno de los lugares más visitados del país, así que no espere estar solo. La mayoría de las excursiones de un día salen de Tiflis por la mañana y alcanzan la loma hacia el mediodía. Es lógico según sus horarios, y precisamente por eso lo más aconsejable es dormir en Stepantsminda.
 
-Actualmente la iglesia abre todos los días de 9am a 6pm. En el alto Cáucaso, los horarios de los lugares religiosos varían a lo largo del año y con las festividades eclesiásticas, por lo que conviene confirmarlos allí mismo antes de ponerse en marcha. Si emprende el sendero poco después del desayuno, llegará a la loma antes que las furgonetas y disfrutará un buen rato de la explanada para usted solo.
+La iglesia abre todos los días de 9am a 6pm. En el alto Cáucaso, los horarios de los lugares religiosos varían a lo largo del año y con las festividades eclesiásticas, por lo que conviene confirmarlos allí mismo antes de ponerse en marcha. Si emprende el sendero poco después del desayuno, llegará a la loma antes que las furgonetas y disfrutará un buen rato de la explanada para usted solo.
 
 El tiempo cuenta tanto como el horario. El Kazbek suele esconderse entre las nubes, y madrugar en un día despejado ofrece a menudo la mejor ocasión de verlo entero. En invierno puede haber nieve en el sendero, y la carretera puede estar cortada o exigir cadenas. En verano, con las laderas verdes, la caminata resulta más sencilla.
 

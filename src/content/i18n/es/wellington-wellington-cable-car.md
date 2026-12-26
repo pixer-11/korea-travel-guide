@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-wellington-cable-car
-srcHash: '3332a3be472e'
+srcHash: 'b18563116380'
 title: 'Funicular de Wellington (Wellington Cable Car): guía de viaje (4.6★)'
 description: El funicular de Wellington sale de Cable Car Lane, junto al 280 de Lambton Quay, en el centro de la ciudad, y sube hasta Kelburn en unos cinco minutos. Con 4.6★ (7,586 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El funicular de Wellington (Wellington Cable Car) parte de Cable Car Lane, un callejón junto al 280 de Lambton Quay, en el centro de Wellington, y en unos cinco minutos llega a Kelburn. Arriba le esperan el mirador sobre el puerto, el Museo del Funicular (Cable Car Museum) y la entrada del Jardín Botánico de Wellington. Entre semana, las horas más tranquilas van de 8am–9am y de 7pm hasta el cierre. El fin de semana conviene subir antes de las 11am o después de las 5pm para evitar la hora punta de 11am–5pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se toma el funicular de Wellington?
     a: La estación inferior se encuentra en Cable Car Lane, junto al 280 de Lambton Quay, en el centro de Wellington. Como se trata de un callejón estrecho encajado entre escaparates, lo mejor es buscar en Lambton Quay los carteles del funicular. El trayecto termina en Kelburn, donde están el mirador, el Museo del Funicular y el Jardín Botánico.
   - q: ¿Cuál es el momento más tranquilo para subir?
-    a: Entre semana hay menos gente de 8am–9am y de 7pm hasta el cierre, que actualmente es a las 8pm de lunes a jueves y a las 9pm los viernes. Los fines de semana, lo ideal es ir entre las 9am–11am o a partir de las 5pm. Conviene evitar la franja de 11am–5pm del fin de semana, cuando se forman colas.
+    a: Entre semana hay menos gente de 8am–9am y de 7pm hasta el cierre, que es a las 8pm de lunes a jueves y a las 9pm los viernes. Los fines de semana, lo ideal es ir entre las 9am–11am o a partir de las 5pm. Conviene evitar la franja de 11am–5pm del fin de semana, cuando se forman colas.
   - q: ¿Cuánto dura el trayecto?
     a: El viaje en sí dura unos cinco minutos. Para el trayecto y el mirador bastan 45 minutos; si además visita el Museo del Funicular y baja a pie por el Jardín Botánico, calcule entre dos y tres horas.
   - q: ¿Conviene comprar billete de ida y vuelta o solo de ida?
@@ -67,8 +67,8 @@ A paso tranquilo, el paseo dura entre 30–45 minutos y termina cerca del Parlam
 
 El funicular tiene muchísimo éxito entre los visitantes y, los fines de semana de buen tiempo, la fila de la estación inferior puede llegar a ocupar buena parte de Cable Car Lane. La solución está en elegir bien la hora:
 
-- **Entre semana:** las franjas más tranquilas son de 8am–9am y de 7pm–9pm. De lunes a jueves el servicio termina actualmente a las 8pm, por lo que la franja de la tarde se reduce en la práctica a 7pm–8pm. Los viernes funciona hasta las 9pm.
-- **Fines de semana:** hay menos gente de 9am–11am y de 5pm–9pm. Conviene evitar la franja de 11am–5pm, cuando se forman las colas. Los domingos el servicio termina actualmente a las 7pm, así que la franja de la tarde queda en 5pm–7pm.
+- **Entre semana:** las franjas más tranquilas son de 8am–9am y de 7pm–9pm. De lunes a jueves el servicio termina a las 8pm, por lo que la franja de la tarde se reduce en la práctica a 7pm–8pm. Los viernes funciona hasta las 9pm.
+- **Fines de semana:** hay menos gente de 9am–11am y de 5pm–9pm. Conviene evitar la franja de 11am–5pm, cuando se forman las colas. Los domingos el servicio termina a las 7pm, así que la franja de la tarde queda en 5pm–7pm.
 
 Compre el billete en la estación de Lambton Quay antes de ponerse en la fila de embarque. Las tarifas vigentes y las formas de pago figuran en la web oficial del funicular de Wellington; los usuarios habituales validan con una tarjeta de transporte. Si piensa bajar a pie, pida un billete sencillo.
 

@@ -54,18 +54,18 @@ place:
 tags:
   - "cordoba"
   - "art gallery"
-quickAnswer: "Palacio de Viana is a Renaissance palace on Plaza de Don Gome in Córdoba's Santa Marina area, north of the Mezquita, and it is known for its twelve courtyards and a formal garden. Allow 1.5–2 hours. It is quietest between 10am and 11am on weekdays, so try not to arrive between 11am and 3pm on a weekend. It is closed on Mondays, and on Sundays it currently shuts at 3pm."
+quickAnswer: Palacio de Viana is a Renaissance palace on Plaza de Don Gome in Córdoba's Santa Marina area, north of the Mezquita, and it is known for its twelve courtyards and a formal garden. Allow 1.5–2 hours. It is quietest between 10am and 11am on weekdays, so try not to arrive between 11am and 3pm on a weekend. It is closed on Mondays, and on Sundays it shuts at 3pm.
 faq:
-  - q: "When is the quietest time to visit Palacio de Viana?"
-    a: "On weekdays it's usually quietest from 10am to 11am, just after opening. At weekends, try Saturday between 3pm and 4pm. Avoid 11am–3pm and 5pm–6pm on weekends, which are the busiest times. On Sunday it currently closes at 3pm."
-  - q: "Is Palacio de Viana open on Mondays?"
-    a: "No. It's currently closed on Mondays. Tuesday to Saturday it opens 10am–7pm, and on Sunday 10am–3pm. Hours change through the year, especially in summer, so check the official site before you go."
-  - q: "How long do I need at Palacio de Viana?"
-    a: "Allow about an hour for the twelve courtyards and the garden. Allow 1.5–2 hours if you add the guided tour of the house interior."
-  - q: "How do I get to Palacio de Viana from the Mezquita?"
-    a: "It's about a 20-minute walk north to Plaza de Don Gome in the Santa Marina neighbourhood. Taxis can drop you at the square."
-  - q: "What else is near Palacio de Viana?"
-    a: "Plaza de Capuchinos and its Cristo de los Faroles, the Iglesia de Santa Marina and the Torre de la Malmuerta are all a short walk away."
+  - q: When is the quietest time to visit Palacio de Viana?
+    a: On weekdays it's usually quietest from 10am to 11am, just after opening. At weekends, try Saturday between 3pm and 4pm. Avoid 11am–3pm and 5pm–6pm on weekends, which are the busiest times. On Sunday it closes at 3pm.
+  - q: Is Palacio de Viana open on Mondays?
+    a: No. It's closed on Mondays. Tuesday to Saturday it opens 10am–7pm, and on Sunday 10am–3pm. Hours change through the year, especially in summer, so check the official site before you go.
+  - q: How long do I need at Palacio de Viana?
+    a: Allow about an hour for the twelve courtyards and the garden. Allow 1.5–2 hours if you add the guided tour of the house interior.
+  - q: How do I get to Palacio de Viana from the Mezquita?
+    a: It's about a 20-minute walk north to Plaza de Don Gome in the Santa Marina neighbourhood. Taxis can drop you at the square.
+  - q: What else is near Palacio de Viana?
+    a: Plaza de Capuchinos and its Cristo de los Faroles, the Iglesia de Santa Marina and the Torre de la Malmuerta are all a short walk away.
 aiGenerated: true
 draft: false
 ---
@@ -104,9 +104,9 @@ Some practical points:
 
 It's busy here, especially at weekends. The calmest time is 10am–11am on weekdays, right at opening. You'll have the courtyards nearly to yourself before the groups arrive.
 
-At weekends, try not to come between 11am and 3pm, or between 5pm and 6pm. That's when the patios fill and photos get harder. On Saturday the quieter window falls between those two busy periods, roughly 3pm–5pm. That doesn't work on Sunday, because the palace currently closes at 3pm.
+At weekends, try not to come between 11am and 3pm, or between 5pm and 6pm. That's when the patios fill and photos get harder. On Saturday the quieter window falls between those two busy periods, roughly 3pm–5pm. That doesn't work on Sunday, because the palace closes at 3pm.
 
-At the moment it opens 10am–7pm from Tuesday to Saturday and 10am–3pm on Sunday, and it's closed on Mondays. Like many Andalusian sights, it changes its hours through the year, especially in the hottest summer months. The official site has this month's times.
+It opens 10am–7pm from Tuesday to Saturday and 10am–3pm on Sunday, and it's closed on Mondays. Like many Andalusian sights, it changes its hours through the year, especially in the hottest summer months. The official site has this month's times.
 
 ## Seasons and the May Patios
 

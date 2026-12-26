@@ -43,37 +43,18 @@ place:
 tags:
   - alanya
   - old quarter
-quickAnswer: >-
-  Alanya Lighthouse stands on the rocky western tip of the castle peninsula in
-  Alanya. It's an easy coastal walk from Damlataş Cave and Cleopatra Beach, and
-  it currently opens 9am–5pm. Plan on an hour for the walk out, the views of the
-  cliffs and a stop on the rocks, and go in the morning before the midday heat.
+quickAnswer: Alanya Lighthouse stands on the rocky western tip of the castle peninsula in Alanya. It's an easy coastal walk from Damlataş Cave and Cleopatra Beach, and it opens 9am–5pm. Plan on an hour for the walk out, the views of the cliffs and a stop on the rocks, and go in the morning before the midday heat.
 faq:
   - q: How do I get to Alanya Lighthouse?
-    a: >-
-      Walk the coastal road around the western base of the castle peninsula,
-      starting near Damlataş Cave at the end of Cleopatra Beach. It's flat and
-      paved. Taxis and dolmuş minibuses run to the Damlataş area if you want a
-      shorter walk.
+    a: Walk the coastal road around the western base of the castle peninsula, starting near Damlataş Cave at the end of Cleopatra Beach. It's flat and paved. Taxis and dolmuş minibuses run to the Damlataş area if you want a shorter walk.
   - q: What are the opening hours?
-    a: >-
-      It's currently listed as open 9am–5pm every day. Hours can change with the
-      season, so check Google or ask locally before you go.
+    a: It's listed as open 9am–5pm every day. Hours can change with the season, so check Google or ask locally before you go.
   - q: How long should I spend there?
-    a: >-
-      About an hour covers the walk from Damlataş, time on the rocks and the
-      return. If you add Damlataş Cave and the castle, make it half a day.
+    a: About an hour covers the walk from Damlataş, time on the rocks and the return. If you add Damlataş Cave and the castle, make it half a day.
   - q: What is the best time of day to visit?
-    a: >-
-      Go in the morning, soon after opening. The route and the point have little
-      shade, and in summer the rocks get very hot by afternoon. Spring and
-      autumn are the most comfortable seasons.
+    a: Go in the morning, soon after opening. The route and the point have little shade, and in summer the rocks get very hot by afternoon. Spring and autumn are the most comfortable seasons.
   - q: What else is nearby?
-    a: >-
-      Damlataş Cave and Cleopatra Beach are at the start of the walk, and Alanya
-      Castle sits on the ridge above. Kızılkule and the harbour are on the
-      peninsula's east side, and boat trips from there pass the sea caves on the
-      headland.
+    a: Damlataş Cave and Cleopatra Beach are at the start of the walk, and Alanya Castle sits on the ridge above. Kızılkule and the harbour are on the peninsula's east side, and boat trips from there pass the sea caves on the headland.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-06'
@@ -109,7 +90,7 @@ Google lists the site as a museum-type venue with set hours. Whether anything in
 
 ## Timing your visit
 
-At the moment Alanya Lighthouse is listed as open 9am–5pm every day of the week. Hours at sites like this can shift with the season, so check locally or on Google before you set out.
+Alanya Lighthouse is listed as open 9am–5pm every day of the week. Hours at sites like this can shift with the season, so check locally or on Google before you set out.
 
 Morning is the smart choice in summer. The walk out is fully exposed, and the rock holds heat by the afternoon. Arriving soon after 9am usually beats the people who come after a beach morning.
 

@@ -57,18 +57,18 @@ place:
 tags:
   - "ottawa"
   - "park"
-quickAnswer: "Major's Hill Park sits on a bluff in central Ottawa, between the ByWard Market, the Rideau Canal locks and the Fairmont Château Laurier, with some of the best open views of Parliament Hill and the Ottawa River. Google currently lists it as open 24 hours. It's quietest at 7am–8am on weekdays and weekends, and on weekends you'll want to avoid 12pm–9pm, when it's busiest."
+quickAnswer: Major's Hill Park sits on a bluff in central Ottawa, between the ByWard Market, the Rideau Canal locks and the Fairmont Château Laurier, with some of the best open views of Parliament Hill and the Ottawa River. Google lists it as open 24 hours. It's quietest at 7am–8am on weekdays and weekends, and on weekends you'll want to avoid 12pm–9pm, when it's busiest.
 faq:
-  - q: "When is the quietest time to visit Major's Hill Park?"
-    a: "BestTime's forecast puts the quietest window at 7am–8am on both weekdays and weekends. Weekends between 12pm and 9pm are usually busiest."
-  - q: "How do I get to Major's Hill Park by transit?"
-    a: "Take the O-Train Confederation Line (Line 1) to Rideau Station, then walk a few minutes north past the Fairmont Château Laurier to the park on Mackenzie Avenue."
-  - q: "How long should I spend at Major's Hill Park?"
-    a: "30 minutes to an hour covers the views, the Colonel By statue and the house foundations. Allow longer for a picnic or a festival."
-  - q: "What is near Major's Hill Park?"
-    a: "The National Gallery of Canada, Notre-Dame Cathedral Basilica, the ByWard Market, the Rideau Canal locks and Parliament Hill are all within about a ten-minute walk."
-  - q: "Is Major's Hill Park open at night?"
-    a: "Google currently lists it as open 24 hours. Event days can close off sections, so check the NCC site if you're planning around a festival."
+  - q: When is the quietest time to visit Major's Hill Park?
+    a: BestTime's forecast puts the quietest window at 7am–8am on both weekdays and weekends. Weekends between 12pm and 9pm are usually busiest.
+  - q: How do I get to Major's Hill Park by transit?
+    a: Take the O-Train Confederation Line (Line 1) to Rideau Station, then walk a few minutes north past the Fairmont Château Laurier to the park on Mackenzie Avenue.
+  - q: How long should I spend at Major's Hill Park?
+    a: 30 minutes to an hour covers the views, the Colonel By statue and the house foundations. Allow longer for a picnic or a festival.
+  - q: What is near Major's Hill Park?
+    a: The National Gallery of Canada, Notre-Dame Cathedral Basilica, the ByWard Market, the Rideau Canal locks and Parliament Hill are all within about a ten-minute walk.
+  - q: Is Major's Hill Park open at night?
+    a: Google lists it as open 24 hours. Event days can close off sections, so check the NCC site if you're planning around a festival.
 aiGenerated: true
 draft: false
 ---
@@ -129,4 +129,4 @@ A few habits that help:
 - **Sunset faces the river.** The western edge looks toward Parliament and the Ottawa River. Find your spot a little early in summer.
 - **Use the bins.** NCC parks are kept tidy, and you're expected to pack out or bin your rubbish.
 
-Google currently lists the park as open 24 hours. Paths are lit in places, but if you plan an after-dark walk, stick to the main routes near Mackenzie Avenue and the Château Laurier.
+Google lists the park as open 24 hours. Paths are lit in places, but if you plan an after-dark walk, stick to the main routes near Mackenzie Avenue and the Château Laurier.

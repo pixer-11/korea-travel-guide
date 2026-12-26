@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: canberra-old-bus-depot-markets
-srcHash: 'b6b62d8159d8'
+srcHash: '88f287f48d32'
 title: 'Old Bus Depot Markets: guía de viaje de Canberra (4.2★)'
 description: En una antigua cochera de autobuses situada en 21 Wentworth Ave, Kingston (Canberra), el Old Bus Depot Markets reúne cada domingo puestos de comida, ropa, regalos y arte. Tiene una valoración de 4.2★ con 2,983 reseñas; aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: El Old Bus Depot Markets es un mercado dominical que ocupa una antigua cochera de autobuses en 21 Wentworth Ave, Kingston (Canberra), con puestos de comida, ropa, regalos y arte. Actualmente solo abre los domingos, de 9:30am a 2:30pm, así que conviene organizar el fin de semana en función de ese horario y consultar la web oficial antes de ir. Puede completar la visita con un paseo por el Kingston Foreshore o acercarse a Canberra Glassworks, a dos pasos de allí.
+quickAnswer: El Old Bus Depot Markets es un mercado dominical que ocupa una antigua cochera de autobuses en 21 Wentworth Ave, Kingston (Canberra), con puestos de comida, ropa, regalos y arte. Solo abre los domingos, de 9:30am a 2:30pm, así que conviene organizar el fin de semana en función de ese horario y consultar la web oficial antes de ir. Puede completar la visita con un paseo por el Kingston Foreshore o acercarse a Canberra Glassworks, a dos pasos de allí.
 faq:
   - q: ¿Qué días abre el Old Bus Depot Markets?
-    a: Por ahora abre únicamente los domingos, de 9:30am a 2:30pm, y permanece cerrado de lunes a sábado. Como el horario puede variar en festivos y con motivo de eventos especiales, es recomendable consultar la web oficial del mercado antes de ir.
+    a: Abre únicamente los domingos, de 9:30am a 2:30pm, y permanece cerrado de lunes a sábado. Como el horario puede variar en festivos y con motivo de eventos especiales, es recomendable consultar la web oficial del mercado antes de ir.
   - q: ¿Dónde está el Old Bus Depot Markets y cómo se llega?
     a: Se encuentra en 21 Wentworth Ave, Kingston, en la zona sur del centro de Canberra, cerca del extremo oriental del lago Burley Griffin. La mayoría de la gente va en coche o pide un VTC desde Civic, que queda cerca. La zona también tiene servicio de autobuses de Transport Canberra, aunque los domingos pasan con menos frecuencia. El tren ligero no llega a Kingston.
   - q: ¿Cuánto tiempo hay que dedicar al mercado?
@@ -39,7 +39,7 @@ Los puestos cambian de una semana a otra, de modo que cada domingo la combinaci�
 
 ## Solo los domingos
 
-Acertar con el horario es lo más importante. Por ahora, el mercado abre únicamente los domingos, de 9:30am a 2:30pm. Google indica que de lunes a sábado está cerrado, así que si se presenta un sábado encontrará las puertas cerradas.
+Acertar con el horario es lo más importante. El mercado abre únicamente los domingos, de 9:30am a 2:30pm. Google indica que de lunes a sábado está cerrado, así que si se presenta un sábado encontrará las puertas cerradas.
 
 Esas cinco horas condicionan toda la visita. A primera hora, los vendedores todavía están colocando la mercancía y las mejores piezas artesanales siguen sobre las mesas. A media mañana llega la hora de comer y se forman colas en los puestos de comida. Los artículos más solicitados pueden agotarse a primera hora de la tarde, y algunos vendedores empiezan a recoger cuando se acercan las 2:30pm.
 

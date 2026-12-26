@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-mount-royal-park
-srcHash: '4f3c4fdc64a7'
+srcHash: 'c17dfb964b2b'
 title: 'Parque del Monte Real: guía de viaje de Montreal (4.8★)'
 description: El Parque del Monte Real (Parc du Mont-Royal) es la montaña boscosa que domina el centro de Montreal; se sube a pie por la escalera de la calle Peel o en el autobús 11 desde la estación de metro Mont-Royal (línea naranja). Con 4.8★ (26,717 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Sobre el centro de Montreal se alza el Parque del Monte Real (Parc du Mont-Royal), una montaña cubierta de bosque a la que se llega a pie por la escalera de la calle Peel o en el autobús 11 desde la estación de metro Mont-Royal (línea naranja). Cualquier día de la semana, la mayor tranquilidad se da entre las 7am y las 9am. Los fines de semana conviene no llegar entre las 11am y las 9pm, que es cuando los miradores y el lago de los Castores reciben más gente.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al mirador Kondiaronk desde el centro?
     a: Camine hacia el norte por la calle Peel hasta la avenida des Pins y suba la escalera hasta el Chemin Olmsted. Desde allí, cuente con 20–30 minutos cuesta arriba hasta el Chalet y el mirador. Si no quiere subir a pie, tome la línea naranja hasta Mont-Royal y luego el autobús 11.
   - q: ¿Qué horario tiene el parque?
-    a: Actualmente abre todos los días de 6am a medianoche. Los horarios y servicios pueden cambiar según la temporada, por lo que conviene consultar la página oficial del parque en la web municipal antes de una visita a última hora.
+    a: Abre todos los días de 6am a medianoche. Los horarios y servicios pueden cambiar según la temporada, por lo que conviene consultar la página oficial del parque en la web municipal antes de una visita a última hora.
   - q: ¿Cuánto tiempo hay que dedicar al Monte Real?
     a: Para la subida y el mirador, calcule entre 2–3 horas. Si quiere incluir el lago de los Castores, la cruz y el descenso hacia el Plateau, reserve media jornada.
   - q: ¿Hay aparcamiento en el Parque del Monte Real?
@@ -40,7 +40,7 @@ Desde el centro, camine hacia el norte por la calle Peel hasta su final, en la a
 
 Junto al lago de los Castores y la Maison Smith hay aparcamientos de pago, con las tarifas indicadas en los parquímetros. Los fines de semana de mucha afluencia se llenan, así que el transporte público resulta más cómodo.
 
-Actualmente el parque abre de 6am a medianoche. Como los horarios y servicios pueden variar según la temporada, consulte la página oficial del parque en la web municipal si piensa ir tarde.
+El parque abre de 6am a medianoche. Como los horarios y servicios pueden variar según la temporada, consulte la página oficial del parque en la web municipal si piensa ir tarde.
 
 ## La montaña al estilo montrealés
 

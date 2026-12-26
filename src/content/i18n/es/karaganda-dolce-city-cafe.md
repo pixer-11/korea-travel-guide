@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: karaganda-dolce-city-cafe
-srcHash: '822c5e2fc49f'
+srcHash: '4b620bcc5ab5'
 title: 'Dolce City Cafe: guía de viaje de Karagandá (4.6★)'
 description: En Buqar-Jyrau Ave 66, sobre la gran avenida que atraviesa el centro de Karagandá, se encuentra Dolce City Cafe, un café de precio medio con una valoración de 4.6★ (768 reseñas). Le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
-quickAnswer: Dolce City Cafe es un café de precio medio situado en Buqar-Jyrau Ave 66, sobre la gran avenida que cruza el centro de Karagandá. Actualmente abre todos los días de 12:00 PM a 2:00 AM, de modo que resulta útil tanto para un almuerzo tardío como para alargar la noche. Las reseñas son buenas de forma constante y, pese a su amplio horario, los visitantes le prestan mucha menos atención de la que cabría esperar.
+quickAnswer: Dolce City Cafe es un café de precio medio situado en Buqar-Jyrau Ave 66, sobre la gran avenida que cruza el centro de Karagandá. Abre todos los días de 12:00 PM a 2:00 AM, de modo que resulta útil tanto para un almuerzo tardío como para alargar la noche. Las reseñas son buenas de forma constante y, pese a su amplio horario, los visitantes le prestan mucha menos atención de la que cabría esperar.
 faq:
   - q: ¿Dónde se encuentra exactamente Dolce City Cafe en Karagandá?
     a: En Buqar-Jyrau Ave 66 (Бухар-Жырау 66), sobre la gran avenida que atraviesa el centro de Karagandá. Tanto los taxistas como Yandex Go reconocen la dirección.
   - q: ¿Cuál es el horario de Dolce City Cafe?
-    a: Actualmente abre todos los días de 12:00 PM a 2:00 AM. Como el horario puede cambiar, consulte su ficha en el mapa antes de ir a última hora.
+    a: Abre todos los días de 12:00 PM a 2:00 AM. Como el horario puede cambiar, consulte su ficha en el mapa antes de ir a última hora.
   - q: ¿Es caro?
     a: 'No. Tiene precios intermedios para Karagandá: más caro que un comedor popular y más barato que un restaurante de hotel. Los precios actualizados figuran en la carta del local.'
   - q: ¿Hace falta hablar ruso?
@@ -22,7 +22,7 @@ faq:
 
 Lo más probable es que sus noches en Karagandá transcurran por la avenida Bukhar-Zhyrau, el gran eje norte-sur de la ciudad. Este amplio bulevar de trazado soviético debe su nombre a Bukhar Zhyrau Kalkamanuly, poeta kazajo del siglo XVIII y consejero de Ablai Khan. En el número 66, entre los escaparates y los bloques de viviendas que lo flanquean, se encuentra Dolce City Cafe.
 
-Su gran ventaja es el horario. Por ahora abre a mediodía y no cierra hasta las 2:00 AM, los siete días de la semana. Buena parte del centro se queda en silencio después de la cena, así que es un destino cómodo tras un concierto, después de llegar en un largo viaje en tren o al final de un paseo por la avenida.
+Su gran ventaja es el horario. Abre a mediodía y no cierra hasta las 2:00 AM, los siete días de la semana. Buena parte del centro se queda en silencio después de la cena, así que es un destino cómodo tras un concierto, después de llegar en un largo viaje en tren o al final de un paseo por la avenida.
 
 ## Qué va a encontrar
 

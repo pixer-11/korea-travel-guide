@@ -41,18 +41,18 @@ place:
 tags:
   - "taraz"
   - "Aisha Bibi Mausoleum"
-quickAnswer: "Aisha Bibi Mausoleum sits in Aisha Bibi village, about 18 km west of central Taraz, and is easiest to reach by taxi. It is a small medieval Karakhanid tomb with walls made entirely of carved terracotta tiles. It currently opens 9am–6pm every day, and an hour is enough to see it with the neighbouring Babaji Khatun Mausoleum."
+quickAnswer: Aisha Bibi Mausoleum sits in Aisha Bibi village, about 18 km west of central Taraz, and is easiest to reach by taxi. It is a small medieval Karakhanid tomb with walls made entirely of carved terracotta tiles. It opens 9am–6pm every day, and an hour is enough to see it with the neighbouring Babaji Khatun Mausoleum.
 faq:
-  - q: "How do I get to Aisha Bibi Mausoleum from Taraz?"
-    a: "It is in Aisha Bibi village, about 18 km west of central Taraz on the road toward Shymkent. A taxi or ride-hailing car is easiest. Agree a return trip or a waiting time with the driver, because cars can be scarce in the village."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–6pm every day of the week. Hours can change with the season or on holidays, so confirm locally before a special trip."
-  - q: "How long should I spend there?"
-    a: "About an hour covers Aisha Bibi, the neighbouring Babaji Khatun Mausoleum and the rose gardens. Allow longer if you want to study or photograph the carved terracotta closely."
-  - q: "Is there a dress code?"
-    a: "It is a place of pilgrimage, so dress modestly with shoulders and knees covered. Women may want a scarf. Stay quiet and wait for anyone praying to finish before you take photos."
-  - q: "What else is nearby?"
-    a: "Babaji Khatun Mausoleum stands on the same grounds. Back in Taraz you can visit the Karakhan and Dauitbek mausoleums, the ancient Taraz settlement and the Zhambyl Regional Museum."
+  - q: How do I get to Aisha Bibi Mausoleum from Taraz?
+    a: It is in Aisha Bibi village, about 18 km west of central Taraz on the road toward Shymkent. A taxi or ride-hailing car is easiest. Agree a return trip or a waiting time with the driver, because cars can be scarce in the village.
+  - q: What are the opening hours?
+    a: It opens 9am–6pm every day of the week. Hours can change with the season or on holidays, so confirm locally before a special trip.
+  - q: How long should I spend there?
+    a: About an hour covers Aisha Bibi, the neighbouring Babaji Khatun Mausoleum and the rose gardens. Allow longer if you want to study or photograph the carved terracotta closely.
+  - q: Is there a dress code?
+    a: It is a place of pilgrimage, so dress modestly with shoulders and knees covered. Women may want a scarf. Stay quiet and wait for anyone praying to finish before you take photos.
+  - q: What else is nearby?
+    a: Babaji Khatun Mausoleum stands on the same grounds. Back in Taraz you can visit the Karakhan and Dauitbek mausoleums, the ancient Taraz settlement and the Zhambyl Regional Museum.
 aiGenerated: true
 draft: false
 ---
@@ -109,7 +109,7 @@ A guide or caretaker may offer to tell the legend in Russian or Kazakh. Learning
 
 ## Timing the visit
 
-The site currently opens 9am–6pm every day of the week. Hours at heritage sites can shift with the season or on holidays, so check before you make a special trip.
+The site opens 9am–6pm every day of the week. Hours at heritage sites can shift with the season or on holidays, so check before you make a special trip.
 
 You need about an hour for both mausoleums and the gardens, or longer if you sketch or photograph the tiles carefully. The rose beds are at their fullest in late spring and early summer.
 

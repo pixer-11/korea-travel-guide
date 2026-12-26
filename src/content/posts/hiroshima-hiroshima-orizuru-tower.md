@@ -63,28 +63,15 @@ quickAnswer: >-
   weekdays and weekends alike. On weekends, try to avoid 1pm–5pm.
 faq:
   - q: When is the quietest time to visit Hiroshima Orizuru Tower?
-    a: >-
-      Usually 10am–11am, on weekdays and weekends. Avoid weekend afternoons from
-      1pm to 5pm, which are the busiest hours.
+    a: Usually 10am–11am, on weekdays and weekends. Avoid weekend afternoons from 1pm to 5pm, which are the busiest hours.
   - q: How do I get to Orizuru Tower from Hiroshima Station?
-    a: >-
-      Take a Hiroden streetcar on line 2 or 6 to Genbaku Dome-mae, which takes
-      about 15 minutes. The tower is across the road from the stop, next to the
-      Atomic Bomb Dome.
+    a: Take a Hiroden streetcar on line 2 or 6 to Genbaku Dome-mae, which takes about 15 minutes. The tower is across the road from the stop, next to the Atomic Bomb Dome.
   - q: How long should I spend there?
-    a: >-
-      Allow 60–90 minutes. That covers the rooftop deck, folding a paper crane
-      and a stop at the first-floor café.
+    a: Allow 60–90 minutes. That covers the rooftop deck, folding a paper crane and a stop at the first-floor café.
   - q: What are the opening hours?
-    a: >-
-      Right now it opens 10am–6pm. Hours change through the year, so check the
-      official site before you go.
+    a: It opens 10am–6pm. Hours change through the year, so check the official site before you go.
   - q: What is nearby?
-    a: >-
-      The Atomic Bomb Dome is next door. Peace Memorial Park is across the Aioi
-      Bridge, and the Peace Memorial Museum is about 10 minutes' walk away.
-      Hondōri arcade and Hiroshima Castle are both within about 15 minutes on
-      foot.
+    a: The Atomic Bomb Dome is next door. Peace Memorial Park is across the Aioi Bridge, and the Peace Memorial Museum is about 10 minutes' walk away. Hondōri arcade and Hiroshima Castle are both within about 15 minutes on foot.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -123,7 +110,7 @@ Everything nearby is walkable:
 
 ## Timing the deck around the crowds
 
-Go up first, then walk the park. At the moment the tower opens at 10am and closes at 6pm. Observation decks change their hours with the seasons, so check the official site for this month's times.
+Go up first, then walk the park. The tower opens at 10am and closes at 6pm. Observation decks change their hours with the seasons, so check the official site for this month's times.
 
 The 10am–11am slot is usually the calmest, on weekdays and weekends. Try not to arrive between 1pm and 5pm on a weekend. That is when the deck and lifts are busiest, and the crane tables fill with families. If you start at 10am, you can catch the view in morning light and still reach the Peace Memorial Museum before midday.
 

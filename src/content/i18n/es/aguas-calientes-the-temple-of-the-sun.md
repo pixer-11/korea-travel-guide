@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: aguas-calientes-the-temple-of-the-sun
-srcHash: '3403c43bdd86'
+srcHash: '4a6b5d45cb11'
 title: 'El Templo del Sol: guía de viaje desde Aguas Calientes'
 description: También conocido como el Torreón, el Templo del Sol se encuentra dentro de la ciudadela de Machu Picchu, por encima de Aguas Calientes.
-quickAnswer: También conocido como el Torreón, el Templo del Sol se encuentra dentro de la ciudadela de Machu Picchu, por encima de Aguas Calientes. Es la única construcción curva de toda la ciudad, y su ventana oriental se asocia con la salida del sol en el solsticio de junio. Para llegar hasta él necesita una entrada a Machu Picchu con horario asignado; desde Aguas Calientes puede subir en autobús o a pie. Según Google, abre actualmente de 7:00 AM a 5:00 PM. Antes de comprar la entrada, compruebe que el circuito que le corresponde pasa por el templo.
+quickAnswer: También conocido como el Torreón, el Templo del Sol se encuentra dentro de la ciudadela de Machu Picchu, por encima de Aguas Calientes. Es la única construcción curva de toda la ciudad, y su ventana oriental se asocia con la salida del sol en el solsticio de junio. Para llegar hasta él necesita una entrada a Machu Picchu con horario asignado; desde Aguas Calientes puede subir en autobús o a pie. Según Google, abre de 7:00 AM a 5:00 PM. Antes de comprar la entrada, compruebe que el circuito que le corresponde pasa por el templo.
 faq:
   - q: ¿Dónde se encuentra exactamente el Templo del Sol?
     a: Está dentro de la ciudadela de Machu Picchu, cuesta arriba desde Aguas Calientes. Se ubica en el sector urbano bajo, junto a la Residencia Real, y también recibe el nombre de Torreón.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega desde Aguas Calientes?
     a: Hay dos opciones. El autobús lanzadera sube por la carretera Hiram Bingham en unos 25 minutos. La otra es subir a pie por las escaleras de piedra que parten de Puente Ruinas, lo que lleva alrededor de una hora y media. En ambos casos necesitará una entrada a Machu Picchu con horario asignado y su pasaporte.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, actualmente abre de 7:00 AM a 5:00 PM. Como los horarios de Machu Picchu y de sus circuitos cambian a lo largo del año, conviene consultar la web oficial antes de la visita.
+    a: Según Google, abre de 7:00 AM a 5:00 PM. Como los horarios de Machu Picchu y de sus circuitos cambian a lo largo del año, conviene consultar la web oficial antes de la visita.
   - q: ¿Es posible ver el amanecer del solsticio a través de la ventana?
     a: Lo más probable es que no. La alineación se produce al amanecer en torno al solsticio de junio, las entradas tienen horario asignado y la cámara está cerrada. Pídale a su guía que le señale qué ventana y qué borde de la roca quedan alineados.
 ---
@@ -81,6 +81,6 @@ Buena parte de la mejor cantería de la ciudadela está a pocos pasos de la curv
 
 ## Cuándo subir
 
-Según Google, el templo abre actualmente de **7:00 AM a 5:00 PM**. En lugares como Machu Picchu, los horarios de apertura y de los circuitos varían a lo largo del año, de modo que conviene consultar en la web oficial el calendario del mes.
+Según Google, el templo abre de **7:00 AM a 5:00 PM**. En lugares como Machu Picchu, los horarios de apertura y de los circuitos varían a lo largo del año, de modo que conviene consultar en la web oficial el calendario del mes.
 
 Los turnos de primera hora tienen ventajas prácticas: la cola del autobús es más corta, la piedra está más fresca y los guías llegan descansados. Por la tarde, en cambio, la luz que cruza el cañón realza las aristas de la mampostería. Según el circuito, una visita completa a la ciudadela dura entre dos y cuatro horas. Reserve tiempo suficiente para bajar en autobús y tomar el tren que tenga reservado para salir de Aguas Calientes.

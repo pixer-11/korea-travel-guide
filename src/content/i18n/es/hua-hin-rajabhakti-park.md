@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hua-hin-rajabhakti-park
-srcHash: '55e639b06d19'
+srcHash: '9a8bacf7b577'
 title: 'Parque Rajabhakti: guía de viaje de Hua Hin (4,4★)'
 description: 'El Parque Rajabhakti es un monumento construido por el ejército al sur del centro de Hua Hin, con siete imponentes estatuas de bronce de reyes tailandeses, un pequeño museo y una plaza costera muy ventilada. 4,4★ (11.183 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Rajabhakti es un monumento construido por el ejército al sur del centro de Hua Hin, con siete imponentes estatuas de bronce de reyes tailandeses, un pequeño museo y una plaza costera muy ventilada. Abre todos los días de 8:00 a 18:00, la entrada es gratuita y conviene dedicarle entre 1 y 1,5 horas. Los fines de semana hay mucho movimiento de 9:00 a 18:00, así que, si puedes, ve un día entre semana temprano por la mañana.
@@ -44,7 +44,7 @@ Más allá de la plaza, el terreno desciende hacia la costa, ofreciendo una vist
 
 ## Cuándo ir
 
-El parque abre todos los días de 8:00 a 18:00 y, por ahora, no figura ningún día de cierre semanal, aunque conviene confirmarlo antes de ir, ya que el horario puede variar en días festivos.
+El parque abre todos los días de 8:00 a 18:00 y no figura ningún día de cierre semanal, aunque conviene confirmarlo antes de ir, ya que el horario puede variar en días festivos.
 
 Los fines de semana hay bastante movimiento desde las 9:00 hasta las 18:00, con autobuses turísticos y grupos familiares que llenan la plaza. Si vas a visitarlo un sábado o domingo, llega justo a las 8:00 para adelantarte a las multitudes y al calor.
 

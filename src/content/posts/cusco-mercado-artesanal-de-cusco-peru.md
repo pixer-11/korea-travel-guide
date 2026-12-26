@@ -29,35 +29,18 @@ place:
 tags:
   - cusco
   - local market
-quickAnswer: >-
-  MERCADO ARTESANAL DE CUSCO PERÚ is a crafts market at Av. El Sol 1226, near
-  the lower end of Avenida El Sol in Cusco, about a 15–20 minute walk downhill
-  from the Plaza de Armas. At the moment it opens 8am–8pm every day, which makes
-  it an easy morning or late-afternoon stop. You get a calmer place to compare
-  alpaca, textiles and souvenirs than the shops around the main square.
+quickAnswer: MERCADO ARTESANAL DE CUSCO PERÚ is a crafts market at Av. El Sol 1226, near the lower end of Avenida El Sol in Cusco, about a 15–20 minute walk downhill from the Plaza de Armas. It opens 8am–8pm every day, which makes it an easy morning or late-afternoon stop. You get a calmer place to compare alpaca, textiles and souvenirs than the shops around the main square.
 faq:
   - q: Where is Mercado Artesanal de Cusco Perú?
-    a: >-
-      At Av. El Sol 1226, near the lower end of Avenida El Sol towards Wanchaq.
-      It's about a 15–20 minute walk downhill from the Plaza de Armas, passing
-      Qorikancha on the way.
+    a: At Av. El Sol 1226, near the lower end of Avenida El Sol towards Wanchaq. It's about a 15–20 minute walk downhill from the Plaza de Armas, passing Qorikancha on the way.
   - q: What are the opening hours?
-    a: >-
-      Currently 8am–8pm every day of the week. Hours can change, so check before
-      you make a special trip.
+    a: 8am–8pm every day of the week. Hours can change, so check before you make a special trip.
   - q: Can I bargain at the market?
-    a: >-
-      Yes. Haggling is normal at Cusco craft stalls. Pay in soles, carry small
-      notes, and ask whether an item is alpaca or acrylic before you negotiate.
+    a: Yes. Haggling is normal at Cusco craft stalls. Pay in soles, carry small notes, and ask whether an item is alpaca or acrylic before you negotiate.
   - q: How long should I spend there?
-    a: >-
-      Allow 45 minutes to an hour and a half. Add time for the walk back uphill
-      to the centre, or take a taxi if the altitude is still bothering you.
+    a: Allow 45 minutes to an hour and a half. Add time for the walk back uphill to the centre, or take a taxi if the altitude is still bothering you.
   - q: Is it busier than the markets near the Plaza de Armas?
-    a: >-
-      Generally it's quieter. It's far enough down Avenida El Sol that fewer
-      visitors walk to it, so you can browse and compare stalls at an easier
-      pace.
+    a: Generally it's quieter. It's far enough down Avenida El Sol that fewer visitors walk to it, so you can browse and compare stalls at an easier pace.
 aiGenerated: true
 draft: false
 photoless: true
@@ -92,7 +75,7 @@ Haggling is expected in Cusco's craft markets, and polite back-and-forth is part
 
 ## Fitting it into your Cusco day
 
-At the moment the market opens 8am–8pm daily, so you can visit before or after your other sightseeing. The easiest pairing is Qorikancha, the Inca sun temple under the Santo Domingo convent. It stands further up Avenida El Sol, so you pass it on the walk down.
+The market opens 8am–8pm daily, so you can visit before or after your other sightseeing. The easiest pairing is Qorikancha, the Inca sun temple under the Santo Domingo convent. It stands further up Avenida El Sol, so you pass it on the walk down.
 
 Allow 45 minutes to an hour and a half, depending on how seriously you shop. Remember the city sits at roughly 3,400 metres. The walk down is easy, but the climb back to the centre with full bags is slow work. If you're still adjusting to the altitude, take a taxi back.
 

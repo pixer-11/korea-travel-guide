@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: naoshima-naoshima-new-museum-of-art
-srcHash: '891870082ae9'
+srcHash: '1ba0da25940b'
 title: 'Nuevo Museo de Arte de Naoshima: guía de viaje (4.5★)'
 description: En el distrito de Honmura, en Naoshima, se encuentra el Nuevo Museo de Arte de Naoshima. Con 4.5★ (557 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
-quickAnswer: El Nuevo Museo de Arte de Naoshima se encuentra en Honmura, uno de los distritos de la isla. Es el edificio más reciente de Tadao Ando en Naoshima y está dedicado al arte contemporáneo de Japón y del resto de Asia. Actualmente abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. Conviene combinar la visita con el Art House Project de Honmura y consultar la web oficial de Benesse Art Site Naoshima para las entradas antes de subir al ferri.
+quickAnswer: El Nuevo Museo de Arte de Naoshima se encuentra en Honmura, uno de los distritos de la isla. Es el edificio más reciente de Tadao Ando en Naoshima y está dedicado al arte contemporáneo de Japón y del resto de Asia. Abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. Conviene combinar la visita con el Art House Project de Honmura y consultar la web oficial de Benesse Art Site Naoshima para las entradas antes de subir al ferri.
 faq:
   - q: ¿Cómo se llega al Nuevo Museo de Arte de Naoshima?
     a: Desde el puerto de Uno (Okayama) o el de Takamatsu sale el ferri a Miyanoura, en Naoshima. Allí se toma el autobús municipal hasta Honmura. Algunas embarcaciones de pasajeros procedentes de Uno llegan directamente al puerto de Honmura.
   - q: ¿Qué días abre?
-    a: Actualmente abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. Como el horario puede variar en torno a los festivos, consulte la web oficial de Benesse Art Site Naoshima antes de ir.
+    a: Abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. Como el horario puede variar en torno a los festivos, consulte la web oficial de Benesse Art Site Naoshima antes de ir.
   - q: ¿Hay que reservar las entradas con antelación?
     a: Las entradas se venden por internet y en el propio museo. En temporada alta es más seguro comprarlas en la web oficial de Benesse Art Site, donde también figura el precio vigente.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -44,7 +44,7 @@ Los horarios de los ferris son reducidos y varían según la temporada. Antes de
 
 ## Cómo organizar la visita según el horario
 
-El horario actual es de 10am a 4:30pm, de martes a domingo, y el museo cierra los lunes. Cuando el lunes es festivo, los espacios artísticos de Naoshima suelen trasladar su día de cierre, y durante los festivales los horarios también cambian. Confirme en la web oficial el calendario del mes.
+El horario es de 10am a 4:30pm, de martes a domingo, y el museo cierra los lunes. Cuando el lunes es festivo, los espacios artísticos de Naoshima suelen trasladar su día de cierre, y durante los festivales los horarios también cambian. Confirme en la web oficial el calendario del mes.
 
 Como la última entrada suele ser anterior a la hora de cierre, no conviene llegar a las 4pm. Reserve:
 

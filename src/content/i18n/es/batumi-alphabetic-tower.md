@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: batumi-alphabetic-tower
-srcHash: 'e2b92e97bdc1'
+srcHash: 'd97b4ca8a4a8'
 title: 'Torre del Alfabeto: guía de viaje de Batumi (4.3★)'
 description: 'La Torre del Alfabeto se alza en el Parque de los Milagros, en el extremo norte del bulevar de Batumi, frente al mar (Georgia). 4.3★ (5,404 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Torre del Alfabeto (Alphabetic Tower) se alza en el Parque de los Milagros (Miracle Park), en el extremo norte del bulevar de Batumi, junto al paseo marítimo de esta ciudad georgiana. Se trata de una doble hélice de acero en la que se enroscan las 33 letras del alfabeto georgiano. En lo alto hay un mirador y un restaurante giratorio. Actualmente abre de 11am–10pm, de modo que, si sube poco antes del anochecer, contemplará el mar Negro con luz de día y verá las letras ya iluminadas al bajar.
+quickAnswer: La Torre del Alfabeto (Alphabetic Tower) se alza en el Parque de los Milagros (Miracle Park), en el extremo norte del bulevar de Batumi, junto al paseo marítimo de esta ciudad georgiana. Se trata de una doble hélice de acero en la que se enroscan las 33 letras del alfabeto georgiano. En lo alto hay un mirador y un restaurante giratorio. Abre de 11am–10pm, de modo que, si sube poco antes del anochecer, contemplará el mar Negro con luz de día y verá las letras ya iluminadas al bajar.
 faq:
   - q: ¿Dónde se encuentra exactamente la Torre del Alfabeto de Batumi?
     a: En el Parque de los Milagros, en el extremo norte del bulevar de Batumi, junto al mar, al lado de la estatua de Ali y Nino y del faro de Batumi. Desde la plaza de Europa se llega en una media hora caminando hacia el norte por el paseo marítimo.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 11am–10pm todos los días de la semana. Como los miradores suelen cambiar de horario según la temporada, consulte la información oficial antes de ir a última hora.
+    a: Abre de 11am–10pm todos los días de la semana. Como los miradores suelen cambiar de horario según la temporada, consulte la información oficial antes de ir a última hora.
   - q: ¿Cuál es el mejor momento para subir?
     a: La última hora de luz del día. Verá con claridad el mar y la ciudad, y al bajar encontrará las letras LED ya encendidas. Las mañanas de entre semana, recién abierta, suelen estar más tranquilas que la puesta de sol.
   - q: ¿Cuánto tiempo conviene dedicarle?

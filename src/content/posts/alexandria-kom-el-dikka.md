@@ -40,18 +40,18 @@ place:
 tags:
   - "alexandria"
   - "old quarter"
-quickAnswer: "Kom el Dikka is a sunken Roman archaeological site in central Alexandria, a short walk from Misr railway station and Horreya Road. It holds a small marble theatre, late-Roman lecture halls, baths and the bird mosaics of the Villa of the Birds. It is currently open 8am–5pm daily, and 1.5–2 hours covers it comfortably."
+quickAnswer: Kom el Dikka is a sunken Roman archaeological site in central Alexandria, a short walk from Misr railway station and Horreya Road. It holds a small marble theatre, late-Roman lecture halls, baths and the bird mosaics of the Villa of the Birds. It is open 8am–5pm daily, and 1.5–2 hours covers it comfortably.
 faq:
-  - q: "Where is Kom el Dikka and how do I get there?"
-    a: "It is in the Al Attarin district of central Alexandria, just off Horreya Road and a short walk from Misr railway station. Taxis and ride-hail apps know it by name. From the Corniche, it is about fifteen minutes on foot up Nabi Daniel Street."
-  - q: "What are the opening hours?"
-    a: "Currently 8am–5pm every day. Hours at Egyptian archaeological sites can change around holidays and Ramadan, so check before you go."
-  - q: "How long should I spend at Kom el Dikka?"
-    a: "Allow 1.5–2 hours to see the theatre, lecture halls, baths, the Villa of the Birds mosaics and the garden of statues raised from the harbour."
-  - q: "Is the Villa of the Birds included in the ticket?"
-    a: "It has been ticketed separately in the past, so ask at the gate when you buy. Current prices are posted at the ticket window."
-  - q: "What else can I see nearby?"
-    a: "The Alexandria National Museum is a short walk away on Horreya Road, and the Attarine market is right next door. Pompey's Pillar and the Catacombs of Kom el Shoqafa are a short taxi ride southwest."
+  - q: Where is Kom el Dikka and how do I get there?
+    a: It is in the Al Attarin district of central Alexandria, just off Horreya Road and a short walk from Misr railway station. Taxis and ride-hail apps know it by name. From the Corniche, it is about fifteen minutes on foot up Nabi Daniel Street.
+  - q: What are the opening hours?
+    a: 8am–5pm every day. Hours at Egyptian archaeological sites can change around holidays and Ramadan, so check before you go.
+  - q: How long should I spend at Kom el Dikka?
+    a: Allow 1.5–2 hours to see the theatre, lecture halls, baths, the Villa of the Birds mosaics and the garden of statues raised from the harbour.
+  - q: Is the Villa of the Birds included in the ticket?
+    a: It has been ticketed separately in the past, so ask at the gate when you buy. Current prices are posted at the ticket window.
+  - q: What else can I see nearby?
+    a: The Alexandria National Museum is a short walk away on Horreya Road, and the Attarine market is right next door. Pompey's Pillar and the Catacombs of Kom el Shoqafa are a short taxi ride southwest.
 aiGenerated: true
 draft: false
 ---
@@ -84,7 +84,7 @@ Near the entrance, an open-air garden holds granite and limestone pieces raised 
 
 ## Walking the site well
 
-The site rewards a slow pace and a little planning. It is currently open 8am–5pm every day, but archaeological sites in Egypt can shift hours around holidays and Ramadan, so check before you set out. Arriving near opening usually beats any tour groups and the midday glare off the pale stone.
+The site rewards a slow pace and a little planning. It is open 8am–5pm every day, but archaeological sites in Egypt can shift hours around holidays and Ramadan, so check before you set out. Arriving near opening usually beats any tour groups and the midday glare off the pale stone.
 
 - **Tickets:** buy at the gate; current prices are posted there
 - **Payment:** carry Egyptian pounds in small notes in case card payment is unavailable

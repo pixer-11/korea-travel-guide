@@ -48,7 +48,7 @@ quickAnswer: >-
   come on.
 faq:
   - q: What are the opening hours for Magic City Park?
-    a: It's open every day of the week from 10:00 AM to 11:00 PM, with no shorter days currently listed.
+    a: It's open every day of the week from 10:00 AM to 11:00 PM, with no shorter days listed.
   - q: How do I get to Magic City Park in Tashkent?
     a: It's located on Bobur Street. A taxi or ride-hailing app is the easiest way in from central Tashkent; public buses also run along Bobur Street.
   - q: How long should I plan to spend there?

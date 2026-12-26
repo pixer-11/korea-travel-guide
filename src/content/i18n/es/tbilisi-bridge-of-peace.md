@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-bridge-of-peace
-srcHash: '0140cc74b00a'
+srcHash: 'e3a76fda2ef4'
 title: 'Puente de la Paz: guía de viaje de Tiflis (4.7★)'
 description: En pleno casco antiguo de Tiflis, el Puente de la Paz es una pasarela peatonal de acero y vidrio que cruza el río Mtkvari (Kurá) y une la orilla de las calles Baratashvili y Erekle II con el parque Rike. Con una valoración de 4.7★ (18,834 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno casco antiguo de Tiflis, el Puente de la Paz es una pasarela peatonal de acero y vidrio sobre el río Mtkvari (Kurá) que une la orilla de las calles Baratashvili y Erekle II con el parque Rike. Según Google, permanece abierto las 24 horas y no hace falta entrada. Lo ideal es ir al atardecer, cuando se enciende la iluminación LED. Reserve entre 20 y 30 minutos, o algo más si desde el extremo del parque Rike piensa subir en el teleférico de Narikala.

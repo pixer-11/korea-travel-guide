@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: melbourne-queen-victoria-market
-srcHash: '38f7112d4a1f'
+srcHash: '84767804033f'
 title: 'Mercado de la Reina Victoria (Queen Victoria Market): guía de viaje de Melbourne (4.5★)'
 description: El Mercado de la Reina Victoria se encuentra en Queen St, en el extremo norte del centro de Melbourne y dentro de la Zona de Tranvía Gratuito. Con 4.5★ (61,035 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: El Mercado de la Reina Victoria (Queen Victoria Market) se encuentra en Queen St, en el extremo norte del centro de Melbourne y dentro de la Zona de Tranvía Gratuito (Free Tram Zone). Actualmente abre martes, jueves y viernes de 6am a 3pm, los sábados de 6am a 4pm y los domingos de 9am a 4pm; lunes y miércoles permanece cerrado. Como los fines de semana se llena de 9am a 4pm, conviene ir entre semana o llegar el sábado antes de las 9am.
+quickAnswer: El Mercado de la Reina Victoria (Queen Victoria Market) se encuentra en Queen St, en el extremo norte del centro de Melbourne y dentro de la Zona de Tranvía Gratuito (Free Tram Zone). Abre martes, jueves y viernes de 6am a 3pm, los sábados de 6am a 4pm y los domingos de 9am a 4pm; lunes y miércoles permanece cerrado. Como los fines de semana se llena de 9am a 4pm, conviene ir entre semana o llegar el sábado antes de las 9am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Mercado de la Reina Victoria?
     a: Los fines de semana hay mucha gente de 9am a 4pm, lo que abarca todo el horario de apertura del domingo. Es preferible ir una mañana de martes, jueves o viernes. Si no le queda más remedio que ir el sábado, llegue poco después de la apertura de las 6am y antes de las 9am.
   - q: ¿Qué días cierra el Mercado de la Reina Victoria?
-    a: Actualmente cierra los lunes y los miércoles. Abre de 6am a 3pm los martes, jueves y viernes; de 6am a 4pm los sábados, y de 9am a 4pm los domingos. Los mercados nocturnos de temporada tienen su propio horario, por lo que conviene consultar la página web oficial.
+    a: Cierra los lunes y los miércoles. Abre de 6am a 3pm los martes, jueves y viernes; de 6am a 4pm los sábados, y de 9am a 4pm los domingos. Los mercados nocturnos de temporada tienen su propio horario, por lo que conviene consultar la página web oficial.
   - q: ¿Cómo se llega al Mercado de la Reina Victoria en transporte público?
     a: Tome un tranvía de Elizabeth Street hasta la parada Queen Victoria Market. El mercado se encuentra dentro de la Zona de Tranvía Gratuito. La estación de Flagstaff, en el City Loop, también queda a poca distancia a pie.
   - q: ¿Cuánto tiempo conviene dedicar al Mercado de la Reina Victoria?
@@ -59,7 +59,7 @@ En las carnicerías y charcuterías, indique con exactitud cuánto quiere, ya se
 
 ## Días, horarios y aglomeraciones del fin de semana
 
-Lo primero es comprobar el día, porque el mercado cierra los lunes y los miércoles. Actualmente abre martes, jueves y viernes de 6am a 3pm, los sábados de 6am a 4pm y los domingos de 9am a 4pm. Los mercados nocturnos de temporada y los eventos especiales siguen su propio calendario, así que consulte la página web oficial antes de ir.
+Lo primero es comprobar el día, porque el mercado cierra los lunes y los miércoles. Abre martes, jueves y viernes de 6am a 3pm, los sábados de 6am a 4pm y los domingos de 9am a 4pm. Los mercados nocturnos de temporada y los eventos especiales siguen su propio calendario, así que consulte la página web oficial antes de ir.
 
 Los fines de semana, la afluencia se mantiene de 9am a 4pm, es decir, durante todo el horario de apertura. Si el sábado es su único día disponible, madrugue: las puertas abren a las 6am y, antes de las 9am, podrá recorrer los pasillos sin que la multitud le arrastre.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: downtown-dubai-sky-views-observatory
-srcHash: '4ad7402209dd'
+srcHash: '33095efd0b47'
 title: 'Mirador Sky Views: guía de viaje de Downtown Dubai (4.5★)'
 description: En lo alto de las torres Address Sky View de Downtown Dubai, a pocos pasos del Dubai Mall y de la estación de metro Burj Khalifa/Dubai Mall (línea Roja), se encuentra el mirador Sky Views. Con 4.5★ (3,951 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador Sky Views ocupa la parte más alta de las torres Address Sky View, en Downtown Dubai, a poca distancia a pie del Dubai Mall y de la estación de metro Burj Khalifa/Dubai Mall, en la línea Roja. Los momentos más tranquilos son de 10am a 11am entre semana y de 10am a 2pm los fines de semana. Conviene evitar los fines de semana entre las 4pm y las 8pm, cuando hay más afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al mirador Sky Views?
     a: Tome la línea Roja del metro de Dubái hasta la estación Burj Khalifa/Dubai Mall y atraviese a pie el Dubai Mall hasta llegar a las torres Address Sky View, situadas en su extremo norte. Se accede por el complejo hotelero, no por la taquilla del Burj Khalifa.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10:00am a 8:00pm. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
+    a: Abre todos los días de 10:00am a 8:00pm. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
   - q: ¿La entrada general incluye el Edge Walk?
     a: No. El Edge Walk se reserva aparte y tiene sus propios requisitos de edad, altura y salud. Los encontrará en la web oficial junto con los precios vigentes.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -44,7 +44,7 @@ Se reserva aparte de la entrada general y tiene sus propios requisitos de edad, 
 
 ## Cuándo subir
 
-Actualmente el mirador abre de 10:00am a 8:00pm todos los días de la semana. El horario puede cambiar a lo largo del año y en días festivos, por lo que conviene consultar en la web oficial el de este mes.
+El mirador abre de 10:00am a 8:00pm todos los días de la semana. El horario puede cambiar a lo largo del año y en días festivos, por lo que conviene consultar en la web oficial el de este mes.
 
 Las previsiones de afluencia siguen un patrón muy claro:
 

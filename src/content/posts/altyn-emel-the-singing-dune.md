@@ -38,16 +38,16 @@ tags:
   - "hidden gem"
 quickAnswer: "The Singing Dune sits inside Altyn-Emel National Park in Kazakhstan's Almaty Region, roughly 4–5 hours' drive northeast of Almaty, and you need a park permit from the office in Basshi village before you go. The best time is a dry day in spring or autumn: get to the dune soon after the park's current 9am opening, climb before the heat builds, and slide the sand down the crest to hear it hum."
 faq:
-  - q: "How do I get to the Singing Dune from Almaty?"
-    a: "Drive roughly 250 km (about 4–5 hours) to Basshi village, buy your Altyn-Emel park permit at the administration office, then continue on dirt roads to the dune. A 4x4 or a hired driver-guide is recommended."
-  - q: "Does the dune always sing?"
-    a: "No. It only hums when the sand is dry. After rain or heavy dew it stays silent, so a dry spell in spring or autumn gives you the best chance."
-  - q: "How long should I plan for the visit?"
-    a: "Allow 2–3 hours at the dune, including a 30–60 minute climb. With the drive, it fills most of a day, and most visitors spend two days in the park so they can also see Aktau and Katutau."
-  - q: "What are the opening hours?"
-    a: "The park is currently open 9am–6pm every day, but hours can change with the season. Confirm with the park office in Basshi before you travel."
-  - q: "What else is nearby?"
-    a: "In the same park you'll find the colourful Aktau Mountains, the volcanic Katutau formations and the Saka-era Besshatyr burial mounds. You might also spot gazelles and kulans on the plains."
+  - q: How do I get to the Singing Dune from Almaty?
+    a: Drive roughly 250 km (about 4–5 hours) to Basshi village, buy your Altyn-Emel park permit at the administration office, then continue on dirt roads to the dune. A 4x4 or a hired driver-guide is recommended.
+  - q: Does the dune always sing?
+    a: No. It only hums when the sand is dry. After rain or heavy dew it stays silent, so a dry spell in spring or autumn gives you the best chance.
+  - q: How long should I plan for the visit?
+    a: Allow 2–3 hours at the dune, including a 30–60 minute climb. With the drive, it fills most of a day, and most visitors spend two days in the park so they can also see Aktau and Katutau.
+  - q: What are the opening hours?
+    a: The park is open 9am–6pm every day, but hours can change with the season. Confirm with the park office in Basshi before you travel.
+  - q: What else is nearby?
+    a: In the same park you'll find the colourful Aktau Mountains, the volcanic Katutau formations and the Saka-era Besshatyr burial mounds. You might also spot gazelles and kulans on the plains.
 aiGenerated: true
 draft: false
 ---
@@ -78,7 +78,7 @@ From the top you look across the Ili valley and the Kapchagay reservoir side of 
 
 ## Reading the desert before you go
 
-The park's hours are currently 9am–6pm every day. Treat that as this season's schedule, not a permanent one, and check with the park office before setting out. Allow roughly 2–3 hours at the dune itself, plus the long drive in and out.
+The park's hours are 9am–6pm every day. Treat that as this season's schedule, not a permanent one, and check with the park office before setting out. Allow roughly 2–3 hours at the dune itself, plus the long drive in and out.
 
 - **Spring (April–May) and autumn (September–October)** are the comfortable months. Summer sand gets hot enough to burn bare feet.
 - **Bring:** a wide-brimmed hat, sunglasses, plenty of water and closed shoes or socks for the climb.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-gastown-steam-clock
-srcHash: '8467708f0120'
+srcHash: 'feebf255ebac'
 title: 'Reloj de vapor de Gastown: guía de viaje de Vancouver (4.5★)'
 description: En pleno Gastown, a pocos pasos al este de la estación Waterfront, se alza el reloj de vapor de Vancouver, en el 305 Water St. Con una valoración de 4.5★ (29,313 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
 quickAnswer: El reloj de vapor de Gastown se encuentra en el 305 Water St, en el barrio de Gastown (Vancouver), a un breve paseo al este de la estación Waterfront (Waterfront Station). Como está en plena calle, puede contemplarse a cualquier hora del día o de la noche, y cada 15 minutos hace sonar sus silbatos. Los momentos más tranquilos son, entre semana, de 7am–8am y de 10pm–11pm. Conviene evitar los fines de semana entre las 11am y las 9pm, cuando la esquina se llena de gente.

@@ -45,39 +45,18 @@ place:
 tags:
   - fremantle
   - museum
-quickAnswer: >-
-  The WA Maritime Museum sits on Victoria Quay at the mouth of the Swan River in
-  Fremantle, a short walk from Fremantle train station. Plan 2–3 hours: about
-  half for the galleries and Australia II, the yacht that won the 1983 America's
-  Cup, and the rest for a guided tour of the submarine HMAS Ovens. It currently
-  opens 9:30am–5pm, but check the official site for holiday closures and tour
-  times.
+quickAnswer: 'The WA Maritime Museum sits on Victoria Quay at the mouth of the Swan River in Fremantle, a short walk from Fremantle train station. Plan 2–3 hours: about half for the galleries and Australia II, the yacht that won the 1983 America''s Cup, and the rest for a guided tour of the submarine HMAS Ovens. It opens 9:30am–5pm, but check the official site for holiday closures and tour times.'
 faq:
   - q: How do I get to the WA Maritime Museum from Perth?
-    a: >-
-      Take the Fremantle line train from Perth to Fremantle station, the last
-      stop on the line. Then walk west along Victoria Quay for about 10–15
-      minutes. There is also parking on the quay near the museum.
+    a: Take the Fremantle line train from Perth to Fremantle station, the last stop on the line. Then walk west along Victoria Quay for about 10–15 minutes. There is also parking on the quay near the museum.
   - q: How long should I spend at the WA Maritime Museum?
-    a: >-
-      Allow 2–3 hours if you're doing the galleries and the HMAS Ovens submarine
-      tour. With only the galleries and Australia II, about 90 minutes is
-      enough.
+    a: Allow 2–3 hours if you're doing the galleries and the HMAS Ovens submarine tour. With only the galleries and Australia II, about 90 minutes is enough.
   - q: Is the HMAS Ovens submarine tour suitable for everyone?
-    a: >-
-      No. The guided tour goes through narrow compartments, round hatches and
-      ladders. It isn't suitable for anyone with limited mobility or
-      claustrophobia. Wear flat, closed shoes and bring as little as you can.
+    a: No. The guided tour goes through narrow compartments, round hatches and ladders. It isn't suitable for anyone with limited mobility or claustrophobia. Wear flat, closed shoes and bring as little as you can.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 9:30am–5pm every day. Hours can change on public
-      holidays and through the year, so check the official site before you
-      visit, along with the submarine tour times.
+    a: It opens 9:30am–5pm every day. Hours can change on public holidays and through the year, so check the official site before you visit, along with the submarine tour times.
   - q: What is near the museum?
-    a: >-
-      The Shipwreck Galleries, the Round House, Bathers Beach and the Fishing
-      Boat Harbour are all a short walk away. Fremantle Prison is a bit further
-      uphill. Rottnest Island ferries leave from Victoria Quay.
+    a: The Shipwreck Galleries, the Round House, Bathers Beach and the Fishing Boat Harbour are all a short walk away. Fremantle Prison is a bit further uphill. Rottnest Island ferries leave from Victoria Quay.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-17'
@@ -125,7 +104,7 @@ Fremantle's weather follows a pattern. On summer afternoons a strong south-weste
 
 That makes the museum a good afternoon plan in hot months. Do your beach or outdoor walking in the still morning. Then go inside when the breeze arrives. On a clear day, the museum's big harbour-facing windows show the ships moving in and out of the port.
 
-At the moment the museum opens 9:30am–5pm every day of the week. Hours can change on public holidays and through the year, so check the official site before you go. The last submarine tour leaves well before closing, so don't turn up late in the afternoon if Ovens is the point of your trip.
+The museum opens 9:30am–5pm every day of the week. Hours can change on public holidays and through the year, so check the official site before you go. The last submarine tour leaves well before closing, so don't turn up late in the afternoon if Ovens is the point of your trip.
 
 ## Reading the Welcome Walls
 

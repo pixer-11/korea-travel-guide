@@ -39,31 +39,15 @@ quickAnswer: >-
   sunset for the best light, and plan on 30–60 minutes.
 faq:
   - q: Where exactly is Viewpoint in Tbilisi?
-    a: >-
-      Its plus code is MQW2+XR. That puts it on the hills on the western edge of
-      the city above Vake, in the same area as Turtle Lake. Search the plus
-      code, not the word "viewpoint", or your map may send you to a different
-      lookout.
+    a: Its plus code is MQW2+XR. That puts it on the hills on the western edge of the city above Vake, in the same area as Turtle Lake. Search the plus code, not the word "viewpoint", or your map may send you to a different lookout.
   - q: How do I get there?
-    a: >-
-      The simplest way is a ride-hailing app such as Bolt with a pin dropped on
-      MQW2+XR. You could also walk up through the Vake Park and Turtle Lake
-      area. Expect a short walk from where a car can stop.
+    a: The simplest way is a ride-hailing app such as Bolt with a pin dropped on MQW2+XR. You could also walk up through the Vake Park and Turtle Lake area. Expect a short walk from where a car can stop.
   - q: What is the best time to visit?
-    a: >-
-      Late afternoon into sunset, because you're looking east and the light
-      falls on the city in front of you. Clear days in spring and autumn give
-      the sharpest views.
+    a: Late afternoon into sunset, because you're looking east and the light falls on the city in front of you. Clear days in spring and autumn give the sharpest views.
   - q: Is it open at night?
-    a: >-
-      Google currently lists it as open 24 hours. It's an open hillside, though,
-      so don't assume there's lighting. Bring a torch if you stay after dark and
-      plan your way down in advance.
+    a: Google lists it as open 24 hours. It's an open hillside, though, so don't assume there's lighting. Bring a torch if you stay after dark and plan your way down in advance.
   - q: What else is nearby?
-    a: >-
-      Vake Park, Turtle Lake with its cable car, and the Open Air Museum of
-      Ethnography are all on the same western hills. The restaurants along
-      Chavchavadze Avenue in Vake are close by for dinner afterwards.
+    a: Vake Park, Turtle Lake with its cable car, and the Open Air Museum of Ethnography are all on the same western hills. The restaurants along Chavchavadze Avenue in Vake are close by for dinner afterwards.
 aiGenerated: true
 draft: false
 photoless: true

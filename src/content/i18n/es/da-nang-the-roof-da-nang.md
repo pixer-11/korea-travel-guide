@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-the-roof-da-nang
-srcHash: 'ba32fb607790'
+srcHash: 'dfdb2bcc23f0'
 title: 'The Roof: guía de viaje de Da Nang (4.8★)'
 description: The Roof - Da Nang es un bar de cócteles de precio medio situado en 1a Võ Nguyên Giáp, en An Hải, sobre la avenida de playa que bordea el mar del Este. Con 4.8★ (2,091 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: The Roof - Da Nang es un bar de cócteles de precio medio situado en 1a Võ Nguyên Giáp, en An Hải, sobre la avenida de playa que bordea el mar del Este. Tanto entre semana como en fin de semana, la franja más tranquila va de 2pm a 5pm. Conviene evitar los fines de semana de 8pm a 11pm, que es cuando hay más afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar The Roof en Da Nang?
     a: Tanto entre semana como en fin de semana, hay más calma de 2pm a 5pm. La mayor afluencia suele concentrarse los fines de semana entre las 8pm y las 11pm.
   - q: ¿Qué horario tiene The Roof?
-    a: Actualmente abre todos los días a las 2pm. De domingo a jueves cierra a la 1am, y los viernes y sábados, a la 1:30am. No abre por la mañana ni a mediodía.
+    a: Abre todos los días a las 2pm. De domingo a jueves cierra a la 1am, y los viernes y sábados, a la 1:30am. No abre por la mañana ni a mediodía.
   - q: ¿Cómo se llega a The Roof?
     a: Pida un coche o una mototaxi de Grab hasta 1a Võ Nguyên Giáp, An Hải. El bar está en la avenida de playa, en la orilla del río Hàn correspondiente a Sơn Trà. Como Võ Nguyên Giáp es una vía muy larga, indique la dirección completa. En Da Nang no hay metro.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -30,7 +30,7 @@ Lo ideal es planificar la visita en función de la afluencia. Tanto entre semana
 
 Si es posible, evite las noches de fin de semana entre las 8pm y las 11pm. Es entonces cuando el bar suele estar más lleno, y quien llegue sin reserva puede tener que esperar o acabar en un rincón del borde.
 
-Actualmente el bar abre todos los días a las 2pm. De domingo a jueves cierra a la 1am, y los viernes y sábados, a la 1:30am. Algunas buenas opciones:
+El bar abre todos los días a las 2pm. De domingo a jueves cierra a la 1am, y los viernes y sábados, a la 1:30am. Algunas buenas opciones:
 
 - **Al final de la tarde:** llegue hacia las 4pm un día laborable para aprovechar la franja tranquila y quedarse hasta el anochecer.
 - **Pasada la medianoche:** para entonces el gentío del fin de semana ya se ha dispersado, y los viernes y sábados se dispone de media hora más.

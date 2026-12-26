@@ -41,39 +41,18 @@ place:
 tags:
   - akhaltsikhe
   - historic site
-quickAnswer: >-
-  Vardzia is a 12th-century cave monastery cut into the cliffs of Erusheti
-  Mountain above the Mtkvari River, roughly 1–1.5 hours' drive south of
-  Akhaltsikhe via Aspindza. At the moment it opens 10am–7pm daily, but hours
-  shift through the year, so check the official listing before you set off.
-  Allow 2–3 hours on the cliff, and arrive near opening to get ahead of the tour
-  groups.
+quickAnswer: Vardzia is a 12th-century cave monastery cut into the cliffs of Erusheti Mountain above the Mtkvari River, roughly 1–1.5 hours' drive south of Akhaltsikhe via Aspindza. It opens 10am–7pm daily, but hours shift through the year, so check the official listing before you set off. Allow 2–3 hours on the cliff, and arrive near opening to get ahead of the tour groups.
 faq:
   - q: How do I get to Vardzia from Akhaltsikhe?
-    a: >-
-      Drive or take a taxi south through Aspindza along the Mtkvari gorge,
-      roughly 1–1.5 hours. Marshrutkas leave from Akhaltsikhe bus station, but
-      departures are few, so confirm the return time before you set off.
+    a: Drive or take a taxi south through Aspindza along the Mtkvari gorge, roughly 1–1.5 hours. Marshrutkas leave from Akhaltsikhe bus station, but departures are few, so confirm the return time before you set off.
   - q: When is the best time of day to visit Vardzia?
-    a: >-
-      Arrive close to the 10am opening. Day tours from Tbilisi and Borjomi
-      usually arrive later in the morning, and late afternoon tends to thin out
-      as they leave. Hours currently run 10am–7pm daily but change with the
-      season, so check before you go.
+    a: Arrive close to the 10am opening. Day tours from Tbilisi and Borjomi usually arrive later in the morning, and late afternoon tends to thin out as they leave. Hours run 10am–7pm daily but change with the season, so check before you go.
   - q: How long should I spend at Vardzia?
-    a: >-
-      Allow 2–3 hours for the cliff route, the Church of the Dormition and the
-      tunnel descent. Add about 45 minutes if you stop at Khertvisi Fortress on
-      the way.
+    a: Allow 2–3 hours for the cliff route, the Church of the Dormition and the tunnel descent. Add about 45 minutes if you stop at Khertvisi Fortress on the way.
   - q: Is there a dress code at Vardzia?
-    a: >-
-      Yes. It is still a working monastery. Cover your shoulders and knees, and
-      women should bring a scarf to cover their heads inside the church.
+    a: Yes. It is still a working monastery. Cover your shoulders and knees, and women should bring a scarf to cover their heads inside the church.
   - q: Is Vardzia physically demanding?
-    a: >-
-      Moderately. Expect steep, uneven stairs, little shade on the cliff face
-      and a narrow, dark tunnel near the end. Wear shoes with grip, carry water
-      and keep a torch handy.
+    a: Moderately. Expect steep, uneven stairs, little shade on the cliff face and a narrow, dark tunnel near the end. Wear shoes with grip, carry water and keep a torch handy.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-24'
@@ -133,7 +112,7 @@ Vardzia is one of the most-visited sites in southern Georgia and consistently we
 
 ## Timing your day
 
-The site is currently open 10am–7pm every day of the week. Cliff sites like this adjust their hours by season and on some holidays, so check the official listing for this month's times before you drive out.
+The site is open 10am–7pm every day of the week. Cliff sites like this adjust their hours by season and on some holidays, so check the official listing for this month's times before you drive out.
 
 Allow 2–3 hours to walk the full route, step into the church and come down without rushing. Add travel time and a stop on the way, and Vardzia fills most of a day from Akhaltsikhe.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: adelaide-adelaide-gaol
-srcHash: '3d898f1cf707'
+srcHash: '17c1408395c9'
 title: 'Cárcel de Adelaida (Adelaide Gaol): guía de viaje (4.6★)'
 description: En el 18 Gaol Rd, en el extremo occidental de los Adelaide Park Lands y a poca distancia del centro, se alza la antigua cárcel de Adelaida. Con 4.6★ (185 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En el 18 Gaol Rd, en el extremo occidental de los Adelaide Park Lands y a poca distancia del centro, se encuentra la cárcel de Adelaida (Adelaide Gaol). Acogió presos desde 1841 hasta 1988, lo que la sitúa entre las prisiones australianas que más tiempo funcionaron sin interrupción. Hoy es un museo que ofrece visitas históricas y recorridos de fantasmas. Actualmente abre de 10am–4pm. Conviene reservarle unas dos horas y llegar antes de las 2pm para recorrerla sin prisas.
+quickAnswer: En el 18 Gaol Rd, en el extremo occidental de los Adelaide Park Lands y a poca distancia del centro, se encuentra la cárcel de Adelaida (Adelaide Gaol). Acogió presos desde 1841 hasta 1988, lo que la sitúa entre las prisiones australianas que más tiempo funcionaron sin interrupción. Hoy es un museo que ofrece visitas históricas y recorridos de fantasmas. Abre de 10am–4pm. Conviene reservarle unas dos horas y llegar antes de las 2pm para recorrerla sin prisas.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar a la cárcel de Adelaida?
     a: Para recorrer por libre los pabellones de celdas, los patios y el museo, calcule entre 90 minutos y dos horas. Si se apunta a una visita guiada de historia, necesitará algo más.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 10am–4pm todos los días. El horario cambia a lo largo del año y en días festivos, por lo que es recomendable consultar la web oficial antes de ir y no llegar más tarde de media tarde.
+    a: Abre de 10am–4pm todos los días. El horario cambia a lo largo del año y en días festivos, por lo que es recomendable consultar la web oficial antes de ir y no llegar más tarde de media tarde.
   - q: ¿Cómo se llega desde el centro de la ciudad?
     a: A pie, siguiendo hacia el oeste el sendero del río Torrens desde North Terrace, se tarda unos 30 minutos. Otra opción es tomar el tranvía por Port Road en dirección al Entertainment Centre y recorrer andando el último tramo hasta el 18 Gaol Rd.
   - q: ¿Merecen la pena los recorridos de fantasmas? ¿Hay que reservar?
@@ -47,7 +47,7 @@ Después de la visita, los amplios céspedes de Bonython Park, junto al río, in
 
 ## Horarios y visitas guiadas
 
-Actualmente la cárcel abre de 10am–4pm, los siete días de la semana. El horario del museo varía a lo largo del año y en días festivos, así que consulte la web oficial antes de ir. La última entrada se admite antes del cierre, de modo que llegar demasiado cerca de la hora de cierre impide verla como merece.
+La cárcel abre de 10am–4pm, los siete días de la semana. El horario del museo varía a lo largo del año y en días festivos, así que consulte la web oficial antes de ir. La última entrada se admite antes del cierre, de modo que llegar demasiado cerca de la hora de cierre impide verla como merece.
 
 Para una visita por libre, calcule entre 90 minutos y dos horas. Lo ideal es ir por la mañana o, como tarde, a primera hora de la tarde. Quien llega en cuanto abren suele adelantarse a los grupos escolares y turísticos que aparecen más tarde.
 

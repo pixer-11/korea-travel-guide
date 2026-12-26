@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: paihia-paihia-wharf
-srcHash: '8f9b58573560'
+srcHash: '47b0f92a0150'
 title: 'Muelle de Paihia (Paihia Wharf): guía de viaje (4.6★)'
 description: 'El muelle de Paihia es el principal punto de salida de barcos en Paihia, en la Bahía de las Islas: de aquí zarpan los ferris de pasajeros a Russell y la mayoría de los cruceros a Hole in the Rock, para ver delfines o recorrer las islas. Con 4.6★ (2,611 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.'
-quickAnswer: El muelle de Paihia es el principal punto de salida de barcos en Paihia, en la Bahía de las Islas. De aquí zarpan los ferris de pasajeros a Russell y la mayoría de los cruceros a Hole in the Rock, para ver delfines o recorrer las islas. Actualmente figura como abierto las 24 horas, aunque cada salida se rige por el horario de su propio operador. En verano conviene reservar plaza con antelación y llegar al embarcadero antes de la hora de embarque.
+quickAnswer: El muelle de Paihia es el principal punto de salida de barcos en Paihia, en la Bahía de las Islas. De aquí zarpan los ferris de pasajeros a Russell y la mayoría de los cruceros a Hole in the Rock, para ver delfines o recorrer las islas. Figura como abierto las 24 horas, aunque cada salida se rige por el horario de su propio operador. En verano conviene reservar plaza con antelación y llegar al embarcadero antes de la hora de embarque.
 faq:
   - q: ¿Cómo se llega a Russell desde el muelle de Paihia?
     a: En el ferri de pasajeros que sale del propio muelle. La travesía dura apenas unos minutos y termina en The Strand, en Russell. Si viaja con coche, deberá tomar en su lugar el ferri de vehículos que une Opua con Okiato.

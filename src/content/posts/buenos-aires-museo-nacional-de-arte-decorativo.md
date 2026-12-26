@@ -63,35 +63,18 @@ place:
 tags:
   - buenos aires
   - museum
-quickAnswer: >-
-  The Museo Nacional de Arte Decorativo sits at Av. del Libertador 1902 in
-  Buenos Aires, where Recoleta meets Palermo Chico, inside the French-style
-  Palacio Errázuriz. It currently opens Wednesday to Sunday, 1–7pm, and is
-  closed Monday and Tuesday. Weekends are busy for the whole 1pm–7pm opening, so
-  come Wednesday to Friday if you can.
+quickAnswer: The Museo Nacional de Arte Decorativo sits at Av. del Libertador 1902 in Buenos Aires, where Recoleta meets Palermo Chico, inside the French-style Palacio Errázuriz. It opens Wednesday to Sunday, 1–7pm, and is closed Monday and Tuesday. Weekends are busy for the whole 1pm–7pm opening, so come Wednesday to Friday if you can.
 faq:
   - q: When is the quietest time to visit the Museo Nacional de Arte Decorativo?
-    a: >-
-      Weekends are busy for the whole 1pm–7pm opening, so the way to avoid
-      crowds is a weekday visit, Wednesday to Friday.
+    a: Weekends are busy for the whole 1pm–7pm opening, so the way to avoid crowds is a weekday visit, Wednesday to Friday.
   - q: Is the museum open on Monday or Tuesday?
-    a: >-
-      No. It is currently closed on Monday and Tuesday and opens 1–7pm Wednesday
-      to Sunday. Hours can change with the season and on holidays, so check the
-      official site before you go.
+    a: No. It is closed on Monday and Tuesday and opens 1–7pm Wednesday to Sunday. Hours can change with the season and on holidays, so check the official site before you go.
   - q: How do I get there?
-    a: >-
-      It is at Av. del Libertador 1902, on the Recoleta–Palermo Chico border.
-      Buses along Libertador stop nearby, and Las Heras station on Subte Line H
-      is about 15 minutes away on foot.
+    a: It is at Av. del Libertador 1902, on the Recoleta–Palermo Chico border. Buses along Libertador stop nearby, and Las Heras station on Subte Line H is about 15 minutes away on foot.
   - q: How long should I spend inside?
-    a: >-
-      Plan on 60–90 minutes for the salons and garden, and longer if you join a
-      guided tour.
+    a: Plan on 60–90 minutes for the salons and garden, and longer if you join a guided tour.
   - q: What else is nearby?
-    a: >-
-      The Museo Nacional de Bellas Artes, Floralis Genérica, Recoleta Cemetery
-      and MALBA are all within walking distance or a short ride away.
+    a: The Museo Nacional de Bellas Artes, Floralis Genérica, Recoleta Cemetery and MALBA are all within walking distance or a short ride away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-26'
@@ -118,8 +101,8 @@ Allow 60–90 minutes for the interior. A guided tour adds context that the wall
 
 Weekends are busy across the whole 1pm–7pm opening. If you have a choice, plan on Wednesday, Thursday or Friday instead. Saturday and Sunday afternoons fill the salons, and those rooms are not large.
 
-- **Hours:** at the moment it opens 1–7pm, Wednesday to Sunday. Museum schedules change through the year and on holidays, so check the official site for this month's hours.
-- **Monday and Tuesday:** currently closed. This catches many visitors planning a start-of-week museum day.
+- **Hours:** it opens 1–7pm, Wednesday to Sunday. Museum schedules change through the year and on holidays, so check the official site for this month's hours.
+- **Monday and Tuesday:** closed. This catches many visitors planning a start-of-week museum day.
 - **Tickets:** bought at the entrance. The current price is posted there and on the museum's website.
 - **Tours:** guided visits run mainly in Spanish. Ask at the desk about English-language times before you go.
 - **Etiquette:** keep bags close and hands off the furniture. Many pieces sit unroped in rooms that were built as living spaces.

@@ -51,18 +51,18 @@ place:
 tags:
   - "wellington"
   - "historic site"
-quickAnswer: "Old St Paul's is a timber Gothic Revival church from the 1860s at 34 Mulgrave Street in Pipitea, Wellington, a short walk from Parliament and Wellington Railway Station. It currently opens 10am–4pm, and weekends are calmest between 10am and 1pm. Allow 30–60 minutes, or longer if you join a guided tour."
+quickAnswer: Old St Paul's is a timber Gothic Revival church from the 1860s at 34 Mulgrave Street in Pipitea, Wellington, a short walk from Parliament and Wellington Railway Station. It opens 10am–4pm, and weekends are calmest between 10am and 1pm. Allow 30–60 minutes, or longer if you join a guided tour.
 faq:
-  - q: "When is the quietest time to visit Old St Paul's?"
-    a: "On weekends it is quietest between 10am and 1pm. Arriving at opening is the best way to have the nave mostly to yourself."
-  - q: "How do I get to Old St Paul's in Wellington?"
-    a: "It is at 34 Mulgrave Street, Pipitea. That is a few minutes' walk from Wellington Railway Station and a short walk north of Parliament and the Beehive. Parking nearby is limited, so walking or taking the train is easier."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–4pm every day. Hours can change with the season, and the building can close for weddings, funerals or events, so check the Heritage New Zealand Old St Paul's page before you go."
-  - q: "How long should I spend there?"
-    a: "About 30 minutes for a self-guided look, or up to an hour if you join a guided tour or read the memorial windows and plaques in detail."
-  - q: "What else is nearby?"
-    a: "Parliament and the Beehive, Wellington Cathedral of St Paul and the National Library on Molesworth Street, Katherine Mansfield House & Garden in Thorndon, and the waterfront beyond the railway station."
+  - q: When is the quietest time to visit Old St Paul's?
+    a: On weekends it is quietest between 10am and 1pm. Arriving at opening is the best way to have the nave mostly to yourself.
+  - q: How do I get to Old St Paul's in Wellington?
+    a: It is at 34 Mulgrave Street, Pipitea. That is a few minutes' walk from Wellington Railway Station and a short walk north of Parliament and the Beehive. Parking nearby is limited, so walking or taking the train is easier.
+  - q: What are the opening hours?
+    a: It opens 10am–4pm every day. Hours can change with the season, and the building can close for weddings, funerals or events, so check the Heritage New Zealand Old St Paul's page before you go.
+  - q: How long should I spend there?
+    a: About 30 minutes for a self-guided look, or up to an hour if you join a guided tour or read the memorial windows and plaques in detail.
+  - q: What else is nearby?
+    a: Parliament and the Beehive, Wellington Cathedral of St Paul and the National Library on Molesworth Street, Katherine Mansfield House & Garden in Thorndon, and the waterfront beyond the railway station.
 aiGenerated: true
 draft: false
 ---
@@ -91,7 +91,7 @@ Parking in the government district is limited. Walking or arriving by train is t
 
 Thirty minutes is enough to walk the nave, read the windows and sit for a while. If you join a guided tour, or want to read the memorials and learn the building's history properly, plan on an hour.
 
-At the moment it opens 10am–4pm every day of the week. Heritage buildings change their hours through the year and close on some holidays. Because this is a working church, private weddings or funerals can also close it to visitors, so check the Heritage New Zealand Old St Paul's page on the day you plan to go.
+It opens 10am–4pm every day of the week. Heritage buildings change their hours through the year and close on some holidays. Because this is a working church, private weddings or funerals can also close it to visitors, so check the Heritage New Zealand Old St Paul's page on the day you plan to go.
 
 On weekends it is calmest between 10am and 1pm. Arriving at opening gives you the best chance of having the nave nearly to yourself. Afternoon light through the windows on the western side is a good reason to come back later, as long as you arrive well before the 4pm close.
 

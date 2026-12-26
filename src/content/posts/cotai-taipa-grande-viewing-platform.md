@@ -37,7 +37,7 @@ place:
 tags:
   - "cotai"
   - "viewpoint"
-quickAnswer: "The Taipa Grande Viewing Platform is a lookout on Taipa Grande, the larger hill on Taipa island just north of Cotai, Macau. From it you look over the airport runway, the bridges to the Macau Peninsula and the Cotai skyline. Google currently lists it as open 24 hours. It's a quiet, free-feeling break from the casinos, and it pairs well with an afternoon in Taipa Village."
+quickAnswer: The Taipa Grande Viewing Platform is a lookout on Taipa Grande, the larger hill on Taipa island just north of Cotai, Macau. From it you look over the airport runway, the bridges to the Macau Peninsula and the Cotai skyline. Google lists it as open 24 hours. It's a quiet, free-feeling break from the casinos, and it pairs well with an afternoon in Taipa Village.
 faq:
   - q: "Where exactly is the Taipa Grande Viewing Platform?"
     a: "It's near the top of Taipa Grande, the larger hill on the eastern side of Taipa island, just north of the Cotai Strip. Search for the plus code 5H46+5H6, Macao in Google Maps to land on the platform itself rather than elsewhere on the hill."

@@ -41,18 +41,18 @@ place:
 tags:
   - "ulaanbaatar"
   - "Choijin Lama Temple Museum"
-quickAnswer: "Choijin Lama Temple Museum is on Genden St in central Ulaanbaatar's Sükhbaatar district, a few minutes' walk south of Sükhbaatar Square. It is an early-1900s monastery compound turned museum, and its temple halls hold Buddhist sculpture, painted scrolls and tsam ritual masks. Plan on 1–1.5 hours. It is currently open 9am–6pm every day, but check the official listing before you go, because hours can change with the season."
+quickAnswer: Choijin Lama Temple Museum is on Genden St in central Ulaanbaatar's Sükhbaatar district, a few minutes' walk south of Sükhbaatar Square. It is an early-1900s monastery compound turned museum, and its temple halls hold Buddhist sculpture, painted scrolls and tsam ritual masks. Plan on 1–1.5 hours. It is open 9am–6pm every day, but check the official listing before you go, because hours can change with the season.
 faq:
-  - q: "Where is Choijin Lama Temple Museum and how do I get there?"
-    a: "It is on Genden St in the Sükhbaatar district of central Ulaanbaatar, a few minutes' walk south of Sükhbaatar Square. Walking is the easiest way. If you take a taxi, ask for Choijin Lamyn Süm."
-  - q: "How long should I spend there?"
-    a: "About 1–1.5 hours lets you see all the temple halls and the tsam mask collection without rushing. Add the National Museum of Mongolia or the Zanabazar Museum of Fine Arts nearby for a half-day."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–6pm every day. Hours can change with the season and on holidays, so check the official listing before you go, particularly in winter."
-  - q: "Is it still an active monastery?"
-    a: "No. It was closed in 1938 during the purges and has been a museum since 1942. Behave as you would in a temple anyway: walk clockwise, remove your hat and keep quiet."
-  - q: "Can I take photos inside?"
-    a: "Photography inside the halls has traditionally needed a separate permit. Ask at the ticket desk at the entrance for the current rule. Any price is posted there."
+  - q: Where is Choijin Lama Temple Museum and how do I get there?
+    a: It is on Genden St in the Sükhbaatar district of central Ulaanbaatar, a few minutes' walk south of Sükhbaatar Square. Walking is the easiest way. If you take a taxi, ask for Choijin Lamyn Süm.
+  - q: How long should I spend there?
+    a: About 1–1.5 hours lets you see all the temple halls and the tsam mask collection without rushing. Add the National Museum of Mongolia or the Zanabazar Museum of Fine Arts nearby for a half-day.
+  - q: What are the opening hours?
+    a: It opens 9am–6pm every day. Hours can change with the season and on holidays, so check the official listing before you go, particularly in winter.
+  - q: Is it still an active monastery?
+    a: 'No. It was closed in 1938 during the purges and has been a museum since 1942. Behave as you would in a temple anyway: walk clockwise, remove your hat and keep quiet.'
+  - q: Can I take photos inside?
+    a: Photography inside the halls has traditionally needed a separate permit. Ask at the ticket desk at the entrance for the current rule. Any price is posted there.
 aiGenerated: true
 draft: false
 ---
@@ -103,7 +103,7 @@ Ulaanbaatar has no metro, and the city centre is best covered on foot. From the 
 
 If you take a taxi, give the driver the name Choijin Lamyn Süm, which locals will recognise. Ulaanbaatar traffic often jams in the late afternoon. If you are coming from farther out, a morning start is easier on your nerves and leaves more of the day for the halls.
 
-It is currently open 9am–6pm every day of the week. Museum hours in Ulaanbaatar can change with the season and on public holidays, so check the official listing before you go, especially in winter.
+It is open 9am–6pm every day of the week. Museum hours in Ulaanbaatar can change with the season and on public holidays, so check the official listing before you go, especially in winter.
 
 ## Pairing it with the rest of the centre
 

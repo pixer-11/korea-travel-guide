@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kurashiki-shinkeien
-srcHash: '5719eb4840ab'
+srcHash: '1ace4744efd9'
 title: 'Shinkeien: guía de viaje de Kurashiki (4.4★)'
 description: En pleno barrio histórico de Bikan, en Kurashiki, Shinkeien reúne un pequeño jardín japonés y una villa de la era Meiji. Con una valoración de 4.4★ (240 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Shinkeien es un pequeño jardín japonés con una villa de la era Meiji, situado en el barrio histórico de Bikan, en Kurashiki. Está justo al lado del Museo de Arte Ohara (Ohara Museum of Art), a unos 15 minutos a pie de la estación JR de Kurashiki. Actualmente abre todos los días de 9:00 AM–5:15 PM y basta con 20–40 minutos para recorrerlo. Por eso resulta un respiro fácil y tranquilo lejos del gentío del canal.
+quickAnswer: Shinkeien es un pequeño jardín japonés con una villa de la era Meiji, situado en el barrio histórico de Bikan, en Kurashiki. Está justo al lado del Museo de Arte Ohara (Ohara Museum of Art), a unos 15 minutos a pie de la estación JR de Kurashiki. Abre todos los días de 9:00 AM–5:15 PM y basta con 20–40 minutos para recorrerlo. Por eso resulta un respiro fácil y tranquilo lejos del gentío del canal.
 faq:
   - q: ¿Dónde se encuentra Shinkeien en Kurashiki?
     a: Está en el barrio histórico de Bikan, en el 1-1-20 Chūō, justo al lado del Museo de Arte Ohara y junto al canal del río Kurashiki.
   - q: ¿Cómo se llega a Shinkeien desde la estación de Kurashiki?
     a: Salga de la estación JR de Kurashiki por la salida sur y camine hacia el sur por Chūō-dōri durante unos 15 minutos, hasta llegar al canal. El jardín está al lado del Museo de Arte Ohara.
   - q: ¿Cuál es el horario de Shinkeien?
-    a: Según Google, actualmente abre todos los días de 9:00 AM–5:15 PM. Como el horario del jardín puede variar según la temporada y en días festivos, consulte la información oficial de la ciudad de Kurashiki antes de ir.
+    a: Según Google, abre todos los días de 9:00 AM–5:15 PM. Como el horario del jardín puede variar según la temporada y en días festivos, consulte la información oficial de la ciudad de Kurashiki antes de ir.
   - q: ¿Cuánto tiempo conviene dedicar a Shinkeien?
     a: Con unos 20–40 minutos basta para recorrer el jardín y ver la villa. Si desea sentarse a disfrutar de las vistas desde la casa, quédese más tiempo.
   - q: ¿Qué más hay cerca de Shinkeien?
@@ -82,6 +82,6 @@ Calcule entre 20–40 minutos de visita, o algo más si desea sentarse un rato. 
 - **El santuario Achi (Achi Shrine)**, en la colina que se alza detrás del barrio, con vistas a los tejados de teja
 - **El Museo de Artesanía Popular de Kurashiki (Kurashiki Museum of Folkcraft)**, instalado en antiguos graneros de arroz junto al canal
 
-Actualmente el jardín abre de 9:00 AM–5:15 PM todos los días de la semana. Como el horario puede variar según la época del año y en días festivos, consulte la información oficial de la ciudad de Kurashiki antes de organizar su visita.
+El jardín abre de 9:00 AM–5:15 PM todos los días de la semana. Como el horario puede variar según la época del año y en días festivos, consulte la información oficial de la ciudad de Kurashiki antes de organizar su visita.
 
 Los excursionistas de un día suelen llegar a media mañana y repartirse a lo largo del canal. Si llega temprano, o si reserva Shinkeien como parada tranquila entre el museo y las barcas, lo normal es que lo comparta con muy poca gente.

@@ -48,7 +48,7 @@ El Registán es uno de los lugares más visitados de Uzbekistán, así que no es
 
 - **Entradas**: se compran en la taquilla de la entrada; suelen aceptarse tanto tarjeta como efectivo, pero conviene llevar algo de moneda local (som) como respaldo.
 - **Vestimenta**: no hay un código de vestimenta estricto para la plaza, pero se agradece ropa modesta al tratarse de un antiguo complejo de escuelas religiosas.
-- **Espectáculo nocturno**: suele haber un espectáculo de luz y sonido por la noche; conviene preguntar in situ por el horario actual, ya que cambia según la temporada.
+- **Espectáculo nocturno**: suele haber un espectáculo de luz y sonido por la noche; conviene preguntar in situ por el horario, ya que cambia según la temporada.
 - **Guías**: hay guías con licencia esperando cerca de la entrada; acordar el precio de antemano evita regateos incómodos más tarde.
 - **Error habitual**: recorrer todo en 20 minutos solo para hacer una foto, dejando de lado los patios laterales, donde la gente se dispersa rápido y donde mejor se aprecian de cerca los detalles del mosaico.
 

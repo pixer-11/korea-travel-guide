@@ -43,41 +43,18 @@ place:
 tags:
   - kutaisi
   - top attraction
-quickAnswer: >-
-  Bagrati Cathedral stands on Ukimerioni Hill above the Rioni River in Kutaisi,
-  a short uphill walk from the city centre. It is an 11th-century cathedral of
-  King Bagrat III, wrecked in 1692 and rebuilt in 2012. At the moment it is open
-  10am–8pm daily, so plan about an hour, dress for an active Orthodox church,
-  and pair it with Gelati Monastery the same day.
+quickAnswer: Bagrati Cathedral stands on Ukimerioni Hill above the Rioni River in Kutaisi, a short uphill walk from the city centre. It is an 11th-century cathedral of King Bagrat III, wrecked in 1692 and rebuilt in 2012. It is open 10am–8pm daily, so plan about an hour, dress for an active Orthodox church, and pair it with Gelati Monastery the same day.
 faq:
   - q: How do I get to Bagrati Cathedral from central Kutaisi?
-    a: >-
-      Walk from Davit Aghmashenebeli Square and the Colchis Fountain, cross the
-      Rioni and climb to Bagrati Street on Ukimerioni Hill. It takes about 15–20
-      minutes and the last part is steep. A taxi or ride-hailing app will drop
-      you at the gate.
+    a: Walk from Davit Aghmashenebeli Square and the Colchis Fountain, cross the Rioni and climb to Bagrati Street on Ukimerioni Hill. It takes about 15–20 minutes and the last part is steep. A taxi or ride-hailing app will drop you at the gate.
   - q: What are the opening hours?
-    a: >-
-      At the moment it is listed as open 10am–8pm every day. As a working
-      church, its hours can change around religious holidays and with the
-      season, so check before you go early or late.
+    a: It is listed as open 10am–8pm every day. As a working church, its hours can change around religious holidays and with the season, so check before you go early or late.
   - q: Is there a dress code?
-    a: >-
-      Yes. It is an active Orthodox church: women usually cover their hair and
-      wear a skirt, and men should avoid shorts. Wraps are often available at
-      the entrance.
+    a: 'Yes. It is an active Orthodox church: women usually cover their hair and wear a skirt, and men should avoid shorts. Wraps are often available at the entrance.'
   - q: Why was Bagrati removed from the UNESCO list?
-    a: >-
-      The cathedral had been a ruin since Ottoman troops blew it up in 1692.
-      UNESCO decided the reconstruction finished in 2012 compromised its
-      authenticity and delisted it in 2017. Gelati Monastery is still on the
-      list.
-  - q: 'How long should I spend there, and what''s nearby?'
-    a: >-
-      About 45 minutes to an hour, including the grounds and the viewpoint over
-      the city. Gelati Monastery (about 11 km away) and Motsameta Monastery make
-      a good half-day loop, and the White Bridge and Green Bazaar are downhill
-      in the centre.
+    a: The cathedral had been a ruin since Ottoman troops blew it up in 1692. UNESCO decided the reconstruction finished in 2012 compromised its authenticity and delisted it in 2017. Gelati Monastery is still on the list.
+  - q: How long should I spend there, and what's nearby?
+    a: About 45 minutes to an hour, including the grounds and the viewpoint over the city. Gelati Monastery (about 11 km away) and Motsameta Monastery make a good half-day loop, and the White Bridge and Green Bazaar are downhill in the centre.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-19'
@@ -124,7 +101,7 @@ The interior is spacious and plainer than the outside suggests. Most of the orig
 
 This is one of the most-visited sights in western Georgia and it is consistently well rated. Don't expect it to yourself. Day-trip groups heading to Gelati and the Prometheus and Sataplia caves often stop here too, so arriving soon after opening usually beats them.
 
-Currently the cathedral is listed as open 10am–8pm every day. Church hours can change around feast days and through the year, so check before an early or late visit. In summer, the evening light on the stone and the view over the Rioni make a late visit worth it. Spring and autumn are the most comfortable months for the climb.
+The cathedral is listed as open 10am–8pm every day. Church hours can change around feast days and through the year, so check before an early or late visit. In summer, the evening light on the stone and the view over the Rioni make a late visit worth it. Spring and autumn are the most comfortable months for the climb.
 
 Plan on 45 minutes to an hour, including a walk round the grounds. Low remains of Bagrat's palace and the Ukimerioni citadel lie around the church. The terrace at the edge gives the clearest view across Kutaisi's rooftops to the hills beyond.
 

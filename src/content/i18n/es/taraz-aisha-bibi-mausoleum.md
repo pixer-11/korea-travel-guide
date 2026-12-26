@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: taraz-aisha-bibi-mausoleum
-srcHash: '399ed59caf5e'
+srcHash: 'd987856b41c8'
 title: 'Mausoleo de Aisha Bibi: guía de viaje de Taraz (4.7★)'
 description: El mausoleo de Aisha Bibi se encuentra en la aldea homónima, a unos 18 km al oeste del centro de Taraz, y la forma más cómoda de llegar es en taxi. Con 4.7★ (1,300 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: A unos 18 km al oeste del centro de Taraz, en la aldea de Aisha Bibi, se alza este mausoleo, al que se llega con mayor comodidad en taxi. Se trata de una pequeña tumba medieval de época karajánida cuyos muros están revestidos por completo de placas de terracota tallada. En la actualidad abre todos los días de 9am–6pm, y basta una hora para recorrerlo junto con el vecino mausoleo de Babaji Khatun.
+quickAnswer: A unos 18 km al oeste del centro de Taraz, en la aldea de Aisha Bibi, se alza este mausoleo, al que se llega con mayor comodidad en taxi. Se trata de una pequeña tumba medieval de época karajánida cuyos muros están revestidos por completo de placas de terracota tallada. Abre todos los días de 9am–6pm, y basta una hora para recorrerlo junto con el vecino mausoleo de Babaji Khatun.
 faq:
   - q: ¿Cómo se llega al mausoleo de Aisha Bibi desde Taraz?
     a: Se encuentra en la aldea de Aisha Bibi, a unos 18 km al oeste del centro de Taraz, en la carretera que va hacia Shymkent. Lo más sencillo es tomar un taxi o pedir un coche por aplicación. Como en la aldea escasean los vehículos, conviene acordar con el conductor el viaje de vuelta o un tiempo de espera.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de 9am–6pm todos los días de la semana. Dado que el horario puede variar según la temporada o en días festivos, es recomendable confirmarlo allí mismo antes de desplazarse expresamente.
+    a: Abre de 9am–6pm todos los días de la semana. Dado que el horario puede variar según la temporada o en días festivos, es recomendable confirmarlo allí mismo antes de desplazarse expresamente.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una hora aproximadamente se pueden ver Aisha Bibi, el vecino mausoleo de Babaji Khatun y los rosales. Si desea estudiar o fotografiar con detenimiento la terracota tallada, reserve más tiempo.
   - q: ¿Hay que respetar alguna norma de vestimenta?
@@ -70,7 +70,7 @@ Es posible que un guía o un guarda se ofrezca a narrarle la leyenda en ruso o e
 
 ## Cuándo ir
 
-Actualmente el recinto abre todos los días de la semana de 9am–6pm. Como el horario de los lugares patrimoniales puede variar según la temporada o en días festivos, compruébelo antes de desplazarse expresamente.
+El recinto abre todos los días de la semana de 9am–6pm. Como el horario de los lugares patrimoniales puede variar según la temporada o en días festivos, compruébelo antes de desplazarse expresamente.
 
 Para ver los dos mausoleos y los jardines se necesita alrededor de una hora, o algo más si piensa dibujar o fotografiar las placas con detenimiento. Los rosales lucen en todo su esplendor a finales de primavera y principios de verano.
 

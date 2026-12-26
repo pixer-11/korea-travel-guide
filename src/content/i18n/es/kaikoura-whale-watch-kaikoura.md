@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaikoura-whale-watch-kaikoura
-srcHash: '742620260b37'
+srcHash: '49de6dc8d29b'
 title: 'Whale Watch Kaikoura: guía de viaje (4.7★)'
 description: Whale Watch Kaikoura zarpa desde Whaleway Station Road, en Kaikōura, a unas dos horas y media en coche al norte de Christchurch por la State Highway 1. Con una valoración de 4.7★ (4,940 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: Whale Watch Kaikoura zarpa desde Whaleway Station Road, en Kaikōura, a unas dos horas y media en coche al norte de Christchurch por la State Highway 1. Sus catamaranes se adentran sobre el cañón de Kaikōura en busca de cachalotes, y no es raro avistar también delfines oscuros y lobos marinos. Conviene reservar con antelación, tomar una pastilla contra el mareo antes de embarcar y dejar libre otra mañana por si el estado del mar obliga a cancelar la salida.
@@ -38,7 +38,7 @@ Calcule unas tres horas y media para la excursión completa, desde que se presen
 
 ## Reservas, embarque y oleaje
 
-La base ocupa el antiguo edificio de la estación de ferrocarril, en Whaleway Station Road, de modo que quien llega en el tren Coastal Pacific se baja prácticamente en la puerta. Actualmente la oficina abre la mayoría de los días de 8:30am–5pm y los lunes cierra a las 4:30pm. Los horarios de salida varían según la temporada, por lo que es mejor consultar en la web oficial el calendario del mes.
+La base ocupa el antiguo edificio de la estación de ferrocarril, en Whaleway Station Road, de modo que quien llega en el tren Coastal Pacific se baja prácticamente en la puerta. La oficina abre la mayoría de los días de 8:30am–5pm y los lunes cierra a las 4:30pm. Los horarios de salida varían según la temporada, por lo que es mejor consultar en la web oficial el calendario del mes.
 
 - **Reserve con antelación** en verano y en vacaciones escolares, porque las salidas se llenan.
 - **Preséntese con tiempo.** La confirmación indica la hora exacta, y quien llega tarde puede perder su plaza.

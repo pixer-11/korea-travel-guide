@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: queenstown-kiwi-park-queenstown
-srcHash: '66d897b0281b'
+srcHash: 'dddb1dcfb955'
 title: 'Kiwi Park: guía de viaje de Queenstown (4.5★)'
 description: En el número 51 de Brecon Street, a un breve paseo cuesta arriba desde el centro de Queenstown y junto a la base del Skyline Gondola, se encuentra Kiwi Park Queenstown. Tiene una valoración de 4.5★ (2,125 reseñas). Aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: Kiwi Park Queenstown está en el número 51 de Brecon Street, junto a la base del Skyline Gondola y a un breve paseo cuesta arriba desde el centro de Queenstown. Este centro de fauna se dedica a especies autóctonas en peligro de extinción, y en su casa nocturna, sumida en la penumbra, es posible ver un kiwi vivo. Si busca tranquilidad, vaya entre semana de 5pm a 6pm o el fin de semana de 10am a 11am. Los sábados y domingos conviene evitar la franja de 11am a 3pm.
@@ -56,7 +56,7 @@ Nuestros datos de afluencia no dejan lugar a dudas sobre cuándo ir. Entre seman
 
 Procure no llegar un sábado o un domingo entre 11am y 3pm. Es la hora punta y también el momento en que la oscura casa nocturna está más concurrida, y ese es el peor lugar del parque para compartir con una multitud.
 
-Actualmente abre de 9:30am a 6:30pm todos los días de la semana. Aun así, los parques de fauna ajustan su horario según la estación y algunos festivos, por lo que es recomendable consultar en la web oficial el horario de este mes. Si piensa ir en la franja de 5pm a 6pm, compruebe a qué hora es el último acceso para poder hacer el recorrido con calma.
+Abre de 9:30am a 6:30pm todos los días de la semana. Aun así, los parques de fauna ajustan su horario según la estación y algunos festivos, por lo que es recomendable consultar en la web oficial el horario de este mes. Si piensa ir en la franja de 5pm a 6pm, compruebe a qué hora es el último acceso para poder hacer el recorrido con calma.
 
 ## Buenos modales en la oscuridad
 

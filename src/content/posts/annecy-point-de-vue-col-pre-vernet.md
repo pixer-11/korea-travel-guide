@@ -80,7 +80,7 @@ Lake Annecy lies below you. Across the water, the Semnoz ridge runs along the we
 
 ## When the light and the crowds line up
 
-It's an outdoor landmark, and Google currently lists it as open 24 hours. Mountain roads can still be affected by snow or roadworks, so check road conditions in winter.
+It's an outdoor landmark, and Google lists it as open 24 hours. Mountain roads can still be affected by snow or roadworks, so check road conditions in winter.
 
 Timing matters more than access. Usually:
 

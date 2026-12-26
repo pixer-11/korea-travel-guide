@@ -61,18 +61,18 @@ place:
 tags:
   - "cusco"
   - "viewpoint"
-quickAnswer: "Mirador de Sán Cristobal is a free-standing viewpoint on the San Cristóbal hillside of Cusco (address F2PC+J52, Don Bosco), looking down over the red tile roofs to the Plaza de Armas. Google currently lists it as open 24 hours. It is quietest between 7am and 8am on both weekdays and weekends; on weekends try to avoid 10am–11pm, the busiest stretch."
+quickAnswer: Mirador de Sán Cristobal is a free-standing viewpoint on the San Cristóbal hillside of Cusco (address F2PC+J52, Don Bosco), looking down over the red tile roofs to the Plaza de Armas. Google lists it as open 24 hours. It is quietest between 7am and 8am on both weekdays and weekends; on weekends try to avoid 10am–11pm, the busiest stretch.
 faq:
-  - q: "How do I get to Mirador de Sán Cristobal from the Plaza de Armas?"
-    a: "Walk north and uphill on the steep lanes and stairways toward the Iglesia de San Cristóbal. Most people take 15–20 minutes because of the stairs and the altitude. You can also take a taxi to the church and walk the final stretch. The plus code F2PC+J52 works in map apps."
-  - q: "When is the quietest time to visit?"
-    a: "Between 7am and 8am, on both weekdays and weekends. On weekends the busiest stretch runs from 10am to 11pm, so avoid that window if you want space at the rail."
-  - q: "Is the mirador open at night?"
-    a: "Google currently lists it as open 24 hours, and it is an open-air public space. After dark you see the Plaza de Armas lit up below. Go with company, stay on lit lanes, and consider a taxi back."
-  - q: "How long should I spend there?"
-    a: "Around 20–40 minutes for the view itself. Allow a full morning if you continue uphill to Sacsayhuamán and Cristo Blanco, or across to the San Blas quarter."
-  - q: "Will the altitude be a problem on the climb?"
-    a: "Cusco is at roughly 3,400 metres and the stairs are steep, so go slowly, rest on the landings and carry water. If you only landed today, save it for your second morning."
+  - q: How do I get to Mirador de Sán Cristobal from the Plaza de Armas?
+    a: Walk north and uphill on the steep lanes and stairways toward the Iglesia de San Cristóbal. Most people take 15–20 minutes because of the stairs and the altitude. You can also take a taxi to the church and walk the final stretch. The plus code F2PC+J52 works in map apps.
+  - q: When is the quietest time to visit?
+    a: Between 7am and 8am, on both weekdays and weekends. On weekends the busiest stretch runs from 10am to 11pm, so avoid that window if you want space at the rail.
+  - q: Is the mirador open at night?
+    a: Google lists it as open 24 hours, and it is an open-air public space. After dark you see the Plaza de Armas lit up below. Go with company, stay on lit lanes, and consider a taxi back.
+  - q: How long should I spend there?
+    a: Around 20–40 minutes for the view itself. Allow a full morning if you continue uphill to Sacsayhuamán and Cristo Blanco, or across to the San Blas quarter.
+  - q: Will the altitude be a problem on the climb?
+    a: Cusco is at roughly 3,400 metres and the stairs are steep, so go slowly, rest on the landings and carry water. If you only landed today, save it for your second morning.
 aiGenerated: true
 draft: false
 ---
@@ -106,7 +106,7 @@ This terrace has one easy timing rule. It is quietest **between 7am and 8am, on 
 
 On weekends, try not to arrive during the late morning and early afternoon. That long stretch is the busiest, when walking groups and photo-takers fill the front rail. If a Saturday is your only chance, go early. That one hour makes all the difference.
 
-Google currently lists the mirador as open 24 hours. It is an open-air public space, and after dark the Plaza de Armas lights up below you. If you come at night, bring company, stick to the lit lanes and take a taxi back if the stairs feel too quiet.
+Google lists the mirador as open 24 hours. It is an open-air public space, and after dark the Plaza de Armas lights up below you. If you come at night, bring company, stick to the lit lanes and take a taxi back if the stairs feel too quiet.
 
 ## Breathing on the Stairs
 

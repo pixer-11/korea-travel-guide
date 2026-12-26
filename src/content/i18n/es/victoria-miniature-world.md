@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: victoria-miniature-world
-srcHash: 'b2dbf9d6d13a'
+srcHash: '1764c97d42cb'
 title: 'Miniature World: guía de viaje de Victoria (4.6★)'
 description: En el edificio del Fairmont Empress, junto al Inner Harbour del centro de Victoria, Miniature World (649 Humboldt St) reúne dioramas y maquetas ferroviarias construidos a mano. Con una valoración de 4.6★ en 3,687 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: Miniature World es un museo de dioramas y maquetas ferroviarias hechos a mano. Ocupa parte del edificio del Fairmont Empress, en el 649 Humboldt St, frente al Inner Harbour del centro de Victoria. Calcule entre 1–1.5 horas de visita. Los fines de semana entre las 12pm y las 5pm hay más gente que nunca, así que conviene llegar cerca de la apertura, que actualmente es a las 10am.
+quickAnswer: Miniature World es un museo de dioramas y maquetas ferroviarias hechos a mano. Ocupa parte del edificio del Fairmont Empress, en el 649 Humboldt St, frente al Inner Harbour del centro de Victoria. Calcule entre 1–1.5 horas de visita. Los fines de semana entre las 12pm y las 5pm hay más gente que nunca, así que conviene llegar cerca de la apertura, que es a las 10am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Miniature World?
     a: Los fines de semana, la mayor afluencia se concentra entre las 12pm y las 5pm. Por eso, si va en fin de semana, lo más tranquilo es la mañana, idealmente a la hora de apertura, que ahora es a las 10am. No hay datos sobre las horas de menor afluencia entre semana.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué hay cerca de Miniature World?
     a: A pocos pasos hacia el sur están el Royal BC Museum y el Parlamento de la Columbia Británica (BC Parliament Buildings). El Inner Harbour queda a la vuelta de la esquina, y el parque Beacon Hill, a unos diez minutos a pie.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días de 10am–5:15pm. Como el horario puede cambiar según la temporada y los días festivos, compruébelo en la web oficial antes de ir.
+    a: Abre todos los días de 10am–5:15pm. Como el horario puede cambiar según la temporada y los días festivos, compruébelo en la web oficial antes de ir.
 ---
 
 ## Salas pequeñas, escenas con mucho fondo
@@ -47,7 +47,7 @@ En el centro solo hay aparcamiento con parquímetro o en estacionamientos de pag
 
 Como el edificio es pequeño, en cuanto llega gente se nota. Según nuestros datos de afluencia, la franja de más público son los fines de semana de 12pm a 5pm. Evítela si puede: los pasillos estrechos se atascan y delante de las vitrinas con pulsadores se forman colas de niños.
 
-Ahora mismo abre de 10am–5:15pm todos los días de la semana. El horario puede variar según la temporada y en los festivos, de modo que consulte en la web oficial el calendario de este mes. Llegue al menos una hora antes del cierre, porque ir con prisas no tiene sentido en un lugar cuyo encanto está en el detalle.
+Abre de 10am–5:15pm todos los días de la semana. El horario puede variar según la temporada y en los festivos, de modo que consulte en la web oficial el calendario de este mes. Llegue al menos una hora antes del cierre, porque ir con prisas no tiene sentido en un lugar cuyo encanto está en el detalle.
 
 ## Cómo avanzar sin atascos
 

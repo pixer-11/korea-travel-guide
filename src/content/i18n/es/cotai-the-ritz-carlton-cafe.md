@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-the-ritz-carlton-cafe
-srcHash: 'e81cf2a087e6'
+srcHash: 'a32f38aa9018'
 title: 'The Ritz-Carlton Cafe: guía de viaje de Cotai (4.3★)'
 description: 'En la planta baja de The Ritz-Carlton Macau, dentro del complejo Galaxy Macau, en Cotai, se encuentra The Ritz-Carlton Cafe, que abre todos los días de 7am a 10:30pm. 4.3★ (136 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la planta baja de The Ritz-Carlton Macau, dentro del complejo Galaxy Macau, en Cotai, se encuentra The Ritz-Carlton Cafe, que abre todos los días de 7am a 10:30pm. Sus famosos vecinos acaparan casi toda la atención, de modo que resulta ideal para comer con calma sentado a la mesa o para tomar un café entre los casinos y los centros comerciales de Cotai. La carta vigente y las reservas pueden consultarse en la web oficial del hotel.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega en transporte público?
     a: La parada más próxima a Galaxy Macau es la estación Cotai West, en la línea de Taipa del metro ligero de Macao. También puede utilizar los autobuses lanzadera gratuitos de Galaxy, que salen de puntos como la Terminal Marítima de Taipa (Taipa Ferry Terminal) y las Portas do Cerco (Border Gate); los recorridos vigentes figuran en la web de Galaxy.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre de 7am a 10:30pm todos los días de la semana. Como puede variar en festivos y durante eventos, conviene consultar la web oficial del hotel antes de ir y, si se trata de una cena tardía, llegar con bastante margen antes del cierre.
+    a: Abre de 7am a 10:30pm todos los días de la semana. Como puede variar en festivos y durante eventos, conviene consultar la web oficial del hotel antes de ir y, si se trata de una cena tardía, llegar con bastante margen antes del cierre.
   - q: ¿Es necesario reservar?
     a: Para cenar y los fines de semana es recomendable reservar, ya sea en la web del hotel o mediante el servicio de reservas gastronómicas de Galaxy Macau. En el desayuno y por la tarde es más fácil conseguir mesa sin reserva.
   - q: ¿Qué más hay en los alrededores?
@@ -38,7 +38,7 @@ Una vez en Galaxy, calcule unos diez minutos a pie. El complejo es enorme y los 
 
 ## De las siete de la mañana a las diez y media de la noche
 
-El horario es muy amplio: ahora mismo abre a las 7am y cierra a las 10:30pm, igual todos los días de la semana. Por eso su papel cambia a lo largo de la jornada.
+El horario es muy amplio: abre a las 7am y cierra a las 10:30pm, igual todos los días de la semana. Por eso su papel cambia a lo largo de la jornada.
 
 - **A primera hora (desde las 7am):** un desayuno en condiciones antes de que Cotai despierte. La mayoría de las tiendas y atracciones del complejo abren mucho más tarde, así que es el momento más tranquilo del día.
 - **A mediodía:** un almuerzo sentado a la mesa, lejos de los patios de comida y de las colas del centro comercial.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: quebec-city-bistro-l-orygine
-srcHash: 'c42281658194'
+srcHash: '33a7d0dc0d91'
 title: 'Bistro L''Orygine: dónde comer en la ciudad de Quebec (4.7★)'
 description: Bistro L'Orygine es un restaurante de cenas de estilo rústico chic en el 36 ½ Rue Saint-Pierre, en el Viejo Puerto (Ciudad Baja) de Quebec. Con 4.7★ (963 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En el 36 ½ Rue Saint-Pierre, en pleno Viejo Puerto (Ciudad Baja) de Quebec, se encuentra Bistro L'Orygine, un restaurante de cenas con estética rústica chic. Su cocina es refinada, ecológica y basada en productos locales, y cuenta con terraza. Los precios son algo elevados y, por ahora, solo abre para cenar, de 5–10pm todos los días. Conviene reservar con antelación y bajar directamente desde el Château Frontenac en el funicular o por la Côte de la Montagne.
+quickAnswer: En el 36 ½ Rue Saint-Pierre, en pleno Viejo Puerto (Ciudad Baja) de Quebec, se encuentra Bistro L'Orygine, un restaurante de cenas con estética rústica chic. Su cocina es refinada, ecológica y basada en productos locales, y cuenta con terraza. Los precios son algo elevados y solo abre para cenar, de 5–10pm todos los días. Conviene reservar con antelación y bajar directamente desde el Château Frontenac en el funicular o por la Côte de la Montagne.
 faq:
   - q: ¿Dónde se encuentra exactamente Bistro L'Orygine?
     a: En el 36 ½ Rue Saint-Pierre, en la Ciudad Baja de Quebec (Vieux-Port), a pocos minutos a pie de la Place Royale y del Musée de la civilisation. El ½ indica que su puerta está junto a la del número 36, así que, una vez en la manzana, fíjese bien en la fachada.
   - q: ¿Abre para comer a mediodía?
-    a: No. Por ahora solo sirve cenas, de 5pm a 10pm, de lunes a domingo. Como los horarios pueden cambiar, consulte el calendario vigente antes de ir.
+    a: No. Solo sirve cenas, de 5pm a 10pm, de lunes a domingo. Como los horarios pueden cambiar, consulte el calendario vigente antes de ir.
   - q: ¿Hace falta reservar?
     a: Es muy recomendable. Solo hay un servicio de cena por noche y las mesas se agotan enseguida los fines de semana de verano y durante el Carnaval de Invierno. Si prefiere la terraza, pídala al hacer la reserva.
   - q: ¿Cómo se llega desde el Château Frontenac?
@@ -44,7 +44,7 @@ Las reseñas de sus clientes son excelentes de forma constante: figura entre las
 
 ## Solo cenas, los siete días de la semana
 
-L'Orygine funciona con un único turno. Actualmente abre a las 5pm y cierra a las 10pm, de lunes a domingo, y no sirve comidas a mediodía. No lo incluya, pues, como parada de mediodía tras visitar el museo: encontrará la puerta cerrada.
+L'Orygine funciona con un único turno. Abre a las 5pm y cierra a las 10pm, de lunes a domingo, y no sirve comidas a mediodía. No lo incluya, pues, como parada de mediodía tras visitar el museo: encontrará la puerta cerrada.
 
 Conviene saber que abre los domingos y lunes por la noche. En muchas ciudades, esas son las noches en que las buenas cocinas descansan, y aquí, por ahora, abre ambas. Los horarios pueden variar a lo largo del año, de modo que consulte el calendario vigente antes de organizar la velada en torno a él.
 

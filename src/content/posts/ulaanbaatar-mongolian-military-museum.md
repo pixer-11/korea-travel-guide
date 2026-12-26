@@ -36,18 +36,18 @@ place:
 tags:
   - "ulaanbaatar"
   - "museum"
-quickAnswer: "The Mongolian Military Museum is in Bayanzurkh District on the east side of Ulaanbaatar, on the road out of the city toward Gorkhi-Terelj National Park. It's open 10am–5pm every day except Tuesday at the moment, so plan on one to two hours there. It's a quieter stop than the big central museums."
+quickAnswer: The Mongolian Military Museum is in Bayanzurkh District on the east side of Ulaanbaatar, on the road out of the city toward Gorkhi-Terelj National Park. It's open 10am–5pm every day except Tuesday, so plan on one to two hours there. It's a quieter stop than the big central museums.
 faq:
-  - q: "How far is the Mongolian Military Museum from Terelj?"
-    a: "It's in Bayanzurkh District, eastern Ulaanbaatar, on the side of the city you leave through for Gorkhi-Terelj National Park. The park is still a long drive northeast, so the museum is an easy stop on the way."
-  - q: "When is it open?"
-    a: "Currently 10am–5pm Monday and Wednesday to Sunday. It's closed on Tuesdays. Hours can change with the season and on holidays like Naadam and Tsagaan Sar, so check before you go."
-  - q: "How long should I spend there?"
-    a: "One to two hours covers the galleries, which run from the steppe empires and Chinggis Khaan to the 1921 revolution and Khalkhin Gol in 1939."
-  - q: "How do I get there by taxi?"
-    a: "Use a ride-hailing app like UBCab, and show the driver the Cyrillic name Монгол цэргийн музей or the plus code WXC2+WQW. Street addresses mean little to most drivers."
-  - q: "What can I combine it with?"
-    a: "A day trip to Gorkhi-Terelj National Park, with Turtle Rock and Aryabal Meditation Temple. Many drivers also add the Chinggis Khaan Equestrian Statue at Tsonjin Boldog, east of the city."
+  - q: How far is the Mongolian Military Museum from Terelj?
+    a: It's in Bayanzurkh District, eastern Ulaanbaatar, on the side of the city you leave through for Gorkhi-Terelj National Park. The park is still a long drive northeast, so the museum is an easy stop on the way.
+  - q: When is it open?
+    a: 10am–5pm Monday and Wednesday to Sunday. It's closed on Tuesdays. Hours can change with the season and on holidays like Naadam and Tsagaan Sar, so check before you go.
+  - q: How long should I spend there?
+    a: One to two hours covers the galleries, which run from the steppe empires and Chinggis Khaan to the 1921 revolution and Khalkhin Gol in 1939.
+  - q: How do I get there by taxi?
+    a: Use a ride-hailing app like UBCab, and show the driver the Cyrillic name Монгол цэргийн музей or the plus code WXC2+WQW. Street addresses mean little to most drivers.
+  - q: What can I combine it with?
+    a: A day trip to Gorkhi-Terelj National Park, with Turtle Rock and Aryabal Meditation Temple. Many drivers also add the Chinggis Khaan Equestrian Statue at Tsonjin Boldog, east of the city.
 aiGenerated: true
 draft: false
 ---
@@ -66,7 +66,7 @@ Expect the format of a state museum: uniforms, weapons, maps, medals and photogr
 
 ## Timing and the door
 
-Opening hours are currently:
+Opening hours are:
 
 - **Monday, Wednesday–Sunday:** 10am–5pm
 - **Tuesday:** closed

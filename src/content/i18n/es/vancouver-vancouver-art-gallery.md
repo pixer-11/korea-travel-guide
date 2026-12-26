@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: vancouver-vancouver-art-gallery
-srcHash: '7fe6a8ae3eb1'
+srcHash: '7b5caee42250'
 title: 'Galería de Arte de Vancouver: guía de viaje (4.3★)'
 description: En el antiguo tribunal provincial, entre Robson Square y West Georgia Street, se encuentra la Galería de Arte de Vancouver (750 Hornby St, centro de Vancouver). Con 4.3★ en 9,445 reseñas, reunimos aquí las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: En pleno centro de Vancouver, en el 750 Hornby St, la Galería de Arte de Vancouver (Vancouver Art Gallery) ocupa el antiguo tribunal provincial, entre Robson Square y West Georgia Street. Es el lugar indicado para contemplar las pinturas de Emily Carr, además de exposiciones itinerantes y una destacada colección de fotografía. Actualmente cierra los martes, y los viernes abre hasta las 8pm. Las salas están más tranquilas los viernes entre las 5pm y las 6pm; conviene evitar, en cambio, las tardes de fin de semana entre las 12pm y las 5pm.
+quickAnswer: En pleno centro de Vancouver, en el 750 Hornby St, la Galería de Arte de Vancouver (Vancouver Art Gallery) ocupa el antiguo tribunal provincial, entre Robson Square y West Georgia Street. Es el lugar indicado para contemplar las pinturas de Emily Carr, además de exposiciones itinerantes y una destacada colección de fotografía. Cierra los martes, y los viernes abre hasta las 8pm. Las salas están más tranquilas los viernes entre las 5pm y las 6pm; conviene evitar, en cambio, las tardes de fin de semana entre las 12pm y las 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Galería de Arte de Vancouver?
-    a: Según la previsión de BestTime, la franja más tranquila entre semana es de 5pm a 6pm. Actualmente la galería solo abre después de las 5pm los viernes (hasta las 8pm), así que la media tarde del viernes es el momento más sosegado. Evite los fines de semana entre las 12pm y las 5pm, cuando suele concentrarse la mayor afluencia.
+    a: Según la previsión de BestTime, la franja más tranquila entre semana es de 5pm a 6pm. La galería solo abre después de las 5pm los viernes (hasta las 8pm), así que la media tarde del viernes es el momento más sosegado. Evite los fines de semana entre las 12pm y las 5pm, cuando suele concentrarse la mayor afluencia.
   - q: ¿Qué días abre la Galería de Arte de Vancouver?
-    a: Por ahora abre de 10am a 5pm los lunes, miércoles, jueves, sábados y domingos, y de 10am a 8pm los viernes. Los martes permanece cerrada. El horario cambia en días festivos y con motivo de las exposiciones, por lo que conviene consultar el sitio oficial antes de ir.
+    a: Abre de 10am a 5pm los lunes, miércoles, jueves, sábados y domingos, y de 10am a 8pm los viernes. Los martes permanece cerrada. El horario cambia en días festivos y con motivo de las exposiciones, por lo que conviene consultar el sitio oficial antes de ir.
   - q: ¿Cómo se llega a la Galería de Arte de Vancouver en transporte público?
     a: Tome la Canada Line hasta Vancouver City Centre Station, a unas dos manzanas, o la Expo Line hasta Granville Station o Burrard Station. La entrada está en el 750 Hornby St.
   - q: ¿Cuánto tiempo conviene dedicar a la Galería de Arte de Vancouver?
@@ -54,11 +54,11 @@ Desde la terminal de cruceros de Canada Place se llega en unos 15 minutos de pas
 
 Lo primero es elegir bien el momento. Se trata de uno de los espacios culturales más visitados de la ciudad, y según la previsión de BestTime la afluencia del fin de semana suele alcanzar su máximo entre las 12pm y las 5pm. Esa franja abarca prácticamente toda la tarde del sábado y del domingo, de modo que quien acude a mediodía en fin de semana suele recorrer la gran muestra itinerante a paso lento y detrás de otros visitantes.
 
-Entre semana, la franja más tranquila suele ser de 5pm a 6pm. Por ahora, la galería solo abre después de las 5pm los viernes, día en que cierra a las 8pm. Por eso, la mejor manera de tener las salas casi para uno mismo es ir un viernes a partir de media tarde. En fin de semana, llegar a la apertura de las 10am suele ser mejor que toparse con la avalancha de la hora del almuerzo.
+Entre semana, la franja más tranquila suele ser de 5pm a 6pm. La galería solo abre después de las 5pm los viernes, día en que cierra a las 8pm. Por eso, la mejor manera de tener las salas casi para uno mismo es ir un viernes a partir de media tarde. En fin de semana, llegar a la apertura de las 10am suele ser mejor que toparse con la avalancha de la hora del almuerzo.
 
 Otras costumbres útiles:
 
-- **Actualmente cierra los martes.** Los lunes sí abre, algo que sorprende a quienes cuentan con el habitual cierre de los museos ese día.
+- **Cierra los martes.** Los lunes sí abre, algo que sorprende a quienes cuentan con el habitual cierre de los museos ese día.
 - **Compre la entrada por internet** cuando haya una exposición de gran éxito; así evitará la taquilla. Los precios vigentes figuran en el sitio oficial.
 - **Empiece por la planta superior y vaya bajando.** Como casi todo el mundo comienza por la planta baja, el recorrido inverso le mantendrá al margen del flujo principal.
 - **El pago con tarjeta es lo habitual** en Vancouver, incluido el pago sin contacto en la taquilla y en la tienda.

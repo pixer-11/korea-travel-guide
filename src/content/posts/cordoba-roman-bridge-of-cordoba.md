@@ -63,18 +63,18 @@ place:
 tags:
   - "cordoba"
   - "night view"
-quickAnswer: "The Roman Bridge of Córdoba crosses the Guadalquivir between the Mezquita-Catedral and the Torre de la Calahorra in central Córdoba, and the best time to walk it is 7am–9am, its quietest window on both weekdays and weekends. It is pedestrian-only and currently listed as open 24 hours. Avoid weekends from 12pm to 10pm, when it is usually at its busiest."
+quickAnswer: The Roman Bridge of Córdoba crosses the Guadalquivir between the Mezquita-Catedral and the Torre de la Calahorra in central Córdoba, and the best time to walk it is 7am–9am, its quietest window on both weekdays and weekends. It is pedestrian-only and listed as open 24 hours. Avoid weekends from 12pm to 10pm, when it is usually at its busiest.
 faq:
-  - q: "When is the quietest time to visit the Roman Bridge of Córdoba?"
-    a: "7am–9am, both on weekdays and at weekends. Avoid weekends from 12pm to 10pm, when it is usually at its busiest."
-  - q: "Is the Roman Bridge open at night?"
-    a: "Google currently lists it as open 24 hours. It is a pedestrian bridge, and in the evening the arches and the Mezquita-Catedral walls are floodlit."
-  - q: "How long does it take to walk across?"
-    a: "The bridge is about 250 metres long, so crossing takes around ten minutes. Allow 30–45 minutes to stop at the San Rafael statue and look at the views from both banks."
-  - q: "What is near the Roman Bridge?"
-    a: "The Puerta del Puente, the Triunfo de San Rafael and the Mezquita-Catedral are at the north end, with the Alcázar de los Reyes Cristianos close by. The Torre de la Calahorra and its museum of al-Andalus stand at the south end."
-  - q: "Where is the best photo spot?"
-    a: "Go to the south bank near the Torre de la Calahorra and look back north. From there the full run of arches lines up with the Mezquita-Catedral behind."
+  - q: When is the quietest time to visit the Roman Bridge of Córdoba?
+    a: 7am–9am, both on weekdays and at weekends. Avoid weekends from 12pm to 10pm, when it is usually at its busiest.
+  - q: Is the Roman Bridge open at night?
+    a: Google lists it as open 24 hours. It is a pedestrian bridge, and in the evening the arches and the Mezquita-Catedral walls are floodlit.
+  - q: How long does it take to walk across?
+    a: The bridge is about 250 metres long, so crossing takes around ten minutes. Allow 30–45 minutes to stop at the San Rafael statue and look at the views from both banks.
+  - q: What is near the Roman Bridge?
+    a: The Puerta del Puente, the Triunfo de San Rafael and the Mezquita-Catedral are at the north end, with the Alcázar de los Reyes Cristianos close by. The Torre de la Calahorra and its museum of al-Andalus stand at the south end.
+  - q: Where is the best photo spot?
+    a: Go to the south bank near the Torre de la Calahorra and look back north. From there the full run of arches lines up with the Mezquita-Catedral behind.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'

@@ -37,12 +37,12 @@ place:
 tags:
   - "bremen"
   - "historic site"
-quickAnswer: Bremen Cathedral (St. Petri Dom) stands on the Marktplatz in Bremen's old town, right beside the Town Hall and the Roland statue, and it's a two-minute walk from the Domsheide tram stop. Give it 1–2 hours to see the nave, the Romanesque crypts, the cathedral museum, the Bleikeller mummies and the south tower. The last two close for winter. At the moment it opens 10am–5pm Monday to Saturday and 11:30am–5pm on Sunday, after morning worship.
+quickAnswer: Bremen Cathedral (St. Petri Dom) stands on the Marktplatz in Bremen's old town, right beside the Town Hall and the Roland statue, and it's a two-minute walk from the Domsheide tram stop. Give it 1–2 hours to see the nave, the Romanesque crypts, the cathedral museum, the Bleikeller mummies and the south tower. The last two close for winter. It opens 10am–5pm Monday to Saturday and 11:30am–5pm on Sunday, after morning worship.
 faq:
   - q: How do I get to Bremen Cathedral by public transport?
     a: Take a tram to Domsheide, a short walk from the cathedral's south side. From Bremen Hauptbahnhof you can also walk south through the old town in about 15 minutes. The address is Sandstraße 10-12, on the Marktplatz.
   - q: What are the opening hours of Bremen Cathedral?
-    a: At the moment it opens 10am–5pm Monday to Saturday and 11:30am–5pm on Sunday, after morning worship. Hours change with the season and on church holidays. The museum keeps separate hours. The tower and Bleikeller close on Mondays and Tuesdays and have a winter break from December 24, 2026 through March 31, 2027.
+    a: It opens 10am–5pm Monday to Saturday and 11:30am–5pm on Sunday, after morning worship. Hours change with the season and on church holidays. The museum keeps separate hours. The tower and Bleikeller close on Mondays and Tuesdays and have a winter break from December 24, 2026 through March 31, 2027.
   - q: Can you climb the towers of Bremen Cathedral?
     a: Yes. The south tower has a narrow spiral stair of about 265 steps and no lift, and the top looks over the Marktplatz, the Weser and the Schnoor. The tower closes for winter and may also close in bad weather, so check before you go.
   - q: What is the Bleikeller?
@@ -98,7 +98,7 @@ There's a corresponding custom for women. Unmarried women turning 30 polish the 
 
 ## Visiting a working church
 
-The cathedral is a place of worship first, and the hours follow that. At the moment it opens 10am–5pm Monday to Saturday. On Sunday the doors open at 11:30am, once the morning service is over. These hours change with the season and around church holidays, so the official site is the best place to check this week's times.
+The cathedral is a place of worship first, and the hours follow that. It opens 10am–5pm Monday to Saturday. On Sunday the doors open at 11:30am, once the morning service is over. These hours change with the season and around church holidays, so the official site is the best place to check this week's times.
 
 How a visit works:
 

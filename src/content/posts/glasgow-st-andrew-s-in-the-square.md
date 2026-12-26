@@ -41,10 +41,10 @@ place:
 tags:
   - "glasgow"
   - "old quarter"
-quickAnswer: "St Andrew's in the Square is a restored 18th-century church a few minutes' walk from Glasgow Cross in the Merchant City. It is now a cultural centre that hosts concerts, ceilidhs and weddings. At the moment it opens 10am–4pm Monday to Friday and is closed at weekends, so plan a weekday daytime look inside and book a ticketed event if you want to hear the hall in use."
+quickAnswer: St Andrew's in the Square is a restored 18th-century church a few minutes' walk from Glasgow Cross in the Merchant City. It is now a cultural centre that hosts concerts, ceilidhs and weddings. It opens 10am–4pm Monday to Friday and is closed at weekends, so plan a weekday daytime look inside and book a ticketed event if you want to hear the hall in use.
 faq:
   - q: When can I go inside St Andrew's in the Square?
-    a: At the moment it opens 10am–4pm Monday to Friday and is closed on Saturday and Sunday. Concerts and ceilidhs run on their own schedule, and private hires can close the hall, so check the venue's listings before a special trip.
+    a: It opens 10am–4pm Monday to Friday and is closed on Saturday and Sunday. Concerts and ceilidhs run on their own schedule, and private hires can close the hall, so check the venue's listings before a special trip.
   - q: How do I get there by public transport?
     a: Argyle Street station (low level) is about ten minutes' walk away via Argyle Street and the Trongate. St Enoch subway station and High Street station are also within walking distance. The square is just east of the Saltmarket, south of Glasgow Cross.
   - q: How long should I spend there?

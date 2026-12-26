@@ -39,18 +39,18 @@ place:
 tags:
   - "dalanzadgad"
   - "historic site"
-quickAnswer: "Ongi Monastery sits on the Ongi River in Saikhan-Ovoo district, Dundgovi Province, and is a regular overnight stop on Gobi tours going to or from Dalanzadgad. You come for the ruins of a 17th-century monastic complex destroyed in 1939 and the small temple rebuilt beside them. At the moment the temple opens 9am–5pm every day; give it one to two hours, and longer if you sleep at a nearby ger camp to catch the evening light."
+quickAnswer: Ongi Monastery sits on the Ongi River in Saikhan-Ovoo district, Dundgovi Province, and is a regular overnight stop on Gobi tours going to or from Dalanzadgad. You come for the ruins of a 17th-century monastic complex destroyed in 1939 and the small temple rebuilt beside them. The temple opens 9am–5pm every day; give it one to two hours, and longer if you sleep at a nearby ger camp to catch the evening light.
 faq:
-  - q: "How do I get to Ongi Monastery from Dalanzadgad?"
-    a: "By road, with a driver. Ongi is in Dundgovi Province, several hours north-west of Dalanzadgad on a mix of tarmac and dirt track. No public transport goes there, so most visitors come by 4x4 or UAZ van as part of a multi-day Gobi tour."
-  - q: "What are the opening hours?"
-    a: "The temple and museum currently open 9am–5pm every day. Hours at places of worship can shift with the season and on religious holidays, so check with your ger camp or driver before you go."
-  - q: "How long should I spend at Ongi Monastery?"
-    a: "Allow one to two hours for the ruins on both banks, the rebuilt temple and the small museum. A lot of travellers stay overnight at a nearby ger camp to see the ruins in morning or evening light."
-  - q: "What happened to Ongi Monastery?"
-    a: "It was founded in the 17th century as two monasteries facing each other across the Ongi River, and it grew into one of Mongolia's largest Buddhist centres. It was destroyed in 1939 during the communist purges. Monks returned after 1990 and built a small temple among the ruins."
-  - q: "Is there etiquette I should follow?"
-    a: "Yes. Walk clockwise around the temple, stupas and ovoo cairns. Take off your hat indoors, don't point your feet at the altar or at monks, and ask before taking photos inside the temple."
+  - q: How do I get to Ongi Monastery from Dalanzadgad?
+    a: By road, with a driver. Ongi is in Dundgovi Province, several hours north-west of Dalanzadgad on a mix of tarmac and dirt track. No public transport goes there, so most visitors come by 4x4 or UAZ van as part of a multi-day Gobi tour.
+  - q: What are the opening hours?
+    a: The temple and museum open 9am–5pm every day. Hours at places of worship can shift with the season and on religious holidays, so check with your ger camp or driver before you go.
+  - q: How long should I spend at Ongi Monastery?
+    a: Allow one to two hours for the ruins on both banks, the rebuilt temple and the small museum. A lot of travellers stay overnight at a nearby ger camp to see the ruins in morning or evening light.
+  - q: What happened to Ongi Monastery?
+    a: It was founded in the 17th century as two monasteries facing each other across the Ongi River, and it grew into one of Mongolia's largest Buddhist centres. It was destroyed in 1939 during the communist purges. Monks returned after 1990 and built a small temple among the ruins.
+  - q: Is there etiquette I should follow?
+    a: Yes. Walk clockwise around the temple, stupas and ovoo cairns. Take off your hat indoors, don't point your feet at the altar or at monks, and ask before taking photos inside the temple.
 aiGenerated: true
 draft: false
 ---
@@ -82,7 +82,7 @@ The ruins are spread out, so you'll be on uneven ground. Here's how to see them 
 
 The temple is small, and you'll get round it in minutes. Inside you'll find the usual furnishings of a Mongolian Buddhist temple: butter lamps, painted images and offerings laid out in front of the altar. If monks are present, you may arrive during chanting.
 
-The temple and museum keep the listed hours, which are currently 9am–5pm every day. As at most places of worship, those hours can change through the year and on religious holidays. Ask at your ger camp or check with your driver before you go. Plan to reach the temple well before 5pm so you aren't standing at a closed door.
+The temple and museum keep the listed hours, which are 9am–5pm every day. As at most places of worship, those hours can change through the year and on religious holidays. Ask at your ger camp or check with your driver before you go. Plan to reach the temple well before 5pm so you aren't standing at a closed door.
 
 ## Temple Manners on the Ongi River
 

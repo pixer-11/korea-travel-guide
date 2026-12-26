@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-southern-fuegian-railway
-srcHash: 'db0e43b05d42'
+srcHash: '924bfc5468ee'
 title: 'Tren del Fin del Mundo (Ferrocarril Austral Fueguino): guía de viaje de Ushuaia (4.5★)'
 description: 'El Tren del Fin del Mundo (Ferrocarril Austral Fueguino) sale de su propia estación en la RN3, a unos 8 km al oeste del centro de Ushuaia. Su recorrido de 1.5 horas por una vía de trocha angosta se adentra en el Parque Nacional Tierra del Fuego. 4.5★ (29,378 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Tren del Fin del Mundo (Ferrocarril Austral Fueguino) tiene estación propia en la RN3, a unos 8 km al oeste del centro de Ushuaia. Desde allí, una vía de trocha angosta lo lleva en 1.5 horas hasta el interior del Parque Nacional Tierra del Fuego. Conviene reservar con antelación y llegar a la estación en taxi o con el traslado de una agencia. Entre semana, la franja más tranquila va de 4pm a 5pm. Los fines de semana, en cambio, la mayor afluencia se concentra entre las 11am y las 5pm, de modo que, si piensa ir un sábado o un domingo, lo mejor es reservar la primera salida.
@@ -60,7 +60,7 @@ Esta atracción es muy concurrida, así que la planificación consiste sobre tod
 
 - **Reserve con antelación.** Durante la temporada de noviembre a marzo, las salidas se agotan, sobre todo los días en que hay cruceros en puerto y los grupos organizados ocupan bloques enteros de asientos. Puede reservar en el sitio web oficial del ferrocarril o en una agencia del centro.
 - **Cuidado con el fin de semana.** Los sábados y domingos, la estación registra su mayor afluencia de 11am a 5pm, es decir, durante casi toda la jornada de funcionamiento. Si solo puede ir el fin de semana, reserve la primera salida después de la apertura de las 8:30am. Si le es posible, vaya entre semana.
-- **Vaya tarde en un día laborable.** Actualmente, entre semana la estación está más tranquila de 4pm a 5pm. Consulte antes el horario: la estación cierra a las 5pm y el recorrido dura 1.5 horas, por lo que una visita a última hora quizá solo le permita hacer un tramo o aprovechar las instalaciones de la estación.
+- **Vaya tarde en un día laborable.** Entre semana la estación está más tranquila de 4pm a 5pm. Consulte antes el horario: la estación cierra a las 5pm y el recorrido dura 1.5 horas, por lo que una visita a última hora quizá solo le permita hacer un tramo o aprovechar las instalaciones de la estación.
 - **Elija la categoría.** Hay varias categorías de asiento; las superiores ofrecen más espacio y servicio a bordo. En el sitio oficial se detalla qué incluye cada una.
 - **Siéntese del lado de las vistas.** Pregunte en la boletería qué lado da al valle del río según su sentido de marcha.
 
@@ -70,7 +70,7 @@ La mayoría paga con tarjeta, tanto en la boletería como en el sitio web. En el
 
 El tren funciona todo el año, pero la experiencia cambia mucho según la estación. En el verano austral hay largas horas de luz, las turberas lucen verdes y las salidas van más llenas. En invierno, la nieve cubre el valle, los vagones tienen calefacción y el vapor resalta sobre las colinas blancas.
 
-Los horarios de salida varían a lo largo del año. Por ahora, la estación abre de 8:30am a 5pm todos los días de la semana. Tan al sur, el tiempo cambia con rapidez, así que lleve una prenda cortavientos incluso en enero, además de algo de abrigo para la parada al aire libre en La Macarena.
+Los horarios de salida varían a lo largo del año. La estación abre de 8:30am a 5pm todos los días de la semana. Tan al sur, el tiempo cambia con rapidez, así que lleve una prenda cortavientos incluso en enero, además de algo de abrigo para la parada al aire libre en La Macarena.
 
 ## Después de la última estación: Lapataia y la costa
 

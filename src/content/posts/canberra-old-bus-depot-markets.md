@@ -41,18 +41,18 @@ place:
 tags:
   - "canberra"
   - "local market"
-quickAnswer: "Old Bus Depot Markets is a Sunday market inside a former bus depot at 21 Wentworth Ave, Kingston, Canberra, with stalls selling food, clothing, gifts and art. At the moment it trades only on Sundays, 9:30am–2:30pm, so plan your weekend around that window and check the official site before you go. Pair it with a walk along the Kingston Foreshore or a visit to Canberra Glassworks just up the road."
+quickAnswer: Old Bus Depot Markets is a Sunday market inside a former bus depot at 21 Wentworth Ave, Kingston, Canberra, with stalls selling food, clothing, gifts and art. It trades only on Sundays, 9:30am–2:30pm, so plan your weekend around that window and check the official site before you go. Pair it with a walk along the Kingston Foreshore or a visit to Canberra Glassworks just up the road.
 faq:
-  - q: "What days is the Old Bus Depot Markets open?"
-    a: "At the moment it opens on Sundays only, from 9:30am to 2:30pm, and is closed Monday to Saturday. Hours can change around holidays and special events, so check the market's official site before you go."
-  - q: "Where is the Old Bus Depot Markets and how do I get there?"
-    a: "It's at 21 Wentworth Ave, Kingston, in Canberra's inner south near the eastern end of Lake Burley Griffin. Most people drive or take a short rideshare from Civic. Transport Canberra buses also serve the area, but Sunday services run less often. The light rail doesn't reach Kingston."
-  - q: "How long should I spend at the market?"
-    a: "Allow one to two hours to walk the aisles and eat something. Add time if you're pairing it with Canberra Glassworks next door or a walk along the Kingston Foreshore."
-  - q: "Is it worth visiting if it's raining or cold?"
-    a: "Yes. The market is inside the former bus depot building, so you shop under one roof whatever the weather. That helps on cold Canberra winter mornings."
-  - q: "What else is nearby?"
-    a: "Canberra Glassworks, in the old Kingston Powerhouse, is a few steps along Wentworth Avenue. The Kingston Foreshore at East Basin has lakeside cafés and restaurants. The Green Square and Manuka shopping areas are also close."
+  - q: What days is the Old Bus Depot Markets open?
+    a: It opens on Sundays only, from 9:30am to 2:30pm, and is closed Monday to Saturday. Hours can change around holidays and special events, so check the market's official site before you go.
+  - q: Where is the Old Bus Depot Markets and how do I get there?
+    a: It's at 21 Wentworth Ave, Kingston, in Canberra's inner south near the eastern end of Lake Burley Griffin. Most people drive or take a short rideshare from Civic. Transport Canberra buses also serve the area, but Sunday services run less often. The light rail doesn't reach Kingston.
+  - q: How long should I spend at the market?
+    a: Allow one to two hours to walk the aisles and eat something. Add time if you're pairing it with Canberra Glassworks next door or a walk along the Kingston Foreshore.
+  - q: Is it worth visiting if it's raining or cold?
+    a: Yes. The market is inside the former bus depot building, so you shop under one roof whatever the weather. That helps on cold Canberra winter mornings.
+  - q: What else is nearby?
+    a: Canberra Glassworks, in the old Kingston Powerhouse, is a few steps along Wentworth Avenue. The Kingston Foreshore at East Basin has lakeside cafés and restaurants. The Green Square and Manuka shopping areas are also close.
 aiGenerated: true
 draft: false
 ---
@@ -78,7 +78,7 @@ The stallholders change from week to week, so expect a slightly different mix ea
 
 ## The Sunday-only clock
 
-Timing is the single most important thing to get right here. At the moment the market opens only on Sundays, from 9:30am to 2:30pm. Google lists Monday to Saturday as closed. Turn up on a Saturday and you'll find locked doors.
+Timing is the single most important thing to get right here. The market opens only on Sundays, from 9:30am to 2:30pm. Google lists Monday to Saturday as closed. Turn up on a Saturday and you'll find locked doors.
 
 That five-hour window shapes the whole visit. Come early and stallholders are still setting out stock, with the best handmade pieces still on the tables. Late morning is lunch time, so food stalls will have queues. Popular items can sell out by early afternoon, and some sellers start packing up as 2:30pm gets close.
 

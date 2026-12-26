@@ -43,37 +43,18 @@ place:
 tags:
   - oxford
   - historic site
-quickAnswer: >-
-  Oxford Castle Prison sits on New Road in central Oxford, about a 10-minute
-  walk from Oxford railway station, and is seen on a guided tour led by costumed
-  guides through the Saxon tower, the 900-year-old crypt and the old prison
-  wing. It currently opens 10am–5:30pm, though hours change through the year, so
-  check the official site and book ahead. Allow about two hours if you also
-  climb the castle mound.
+quickAnswer: Oxford Castle Prison sits on New Road in central Oxford, about a 10-minute walk from Oxford railway station, and is seen on a guided tour led by costumed guides through the Saxon tower, the 900-year-old crypt and the old prison wing. It opens 10am–5:30pm, though hours change through the year, so check the official site and book ahead. Allow about two hours if you also climb the castle mound.
 faq:
   - q: How do I get to Oxford Castle Prison from the train station?
-    a: >-
-      Walk east from Oxford railway station along Park End Street to New Road.
-      It takes about 10 minutes on flat ground. Gloucester Green coach station
-      is a similar distance away.
+    a: Walk east from Oxford railway station along Park End Street to New Road. It takes about 10 minutes on flat ground. Gloucester Green coach station is a similar distance away.
   - q: Do I need to book in advance?
-    a: >-
-      Yes, it's sensible. Entry is by guided tour and slots fill up, especially
-      on weekends and in school holidays. Book a timed tour on the official
-      website.
+    a: Yes, it's sensible. Entry is by guided tour and slots fill up, especially on weekends and in school holidays. Book a timed tour on the official website.
   - q: How long does a visit take?
-    a: >-
-      The guided tour lasts roughly an hour. Allow about two hours in total if
-      you also climb the castle mound and look around the exhibition.
+    a: The guided tour lasts roughly an hour. Allow about two hours in total if you also climb the castle mound and look around the exhibition.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 10am–5:30pm. Hours change through the year and on
-      some holidays, so check the official site for this month's times.
+    a: It opens 10am–5:30pm. Hours change through the year and on some holidays, so check the official site for this month's times.
   - q: Is it suitable for people with limited mobility?
-    a: >-
-      Parts are hard going. St George's Tower has narrow, steep stairs, the
-      crypt is down steps and the mound path is steep. Contact the venue before
-      booking to ask about step-free options.
+    a: Parts are hard going. St George's Tower has narrow, steep stairs, the crypt is down steps and the mound path is steep. Contact the venue before booking to ask about step-free options.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-21'
@@ -100,7 +81,7 @@ Afterwards you can climb the mound on your own. It's a short, steep path, and fr
 
 It's one of Oxford's most-visited attractions, so tours sell out. Book a timed slot on the official website rather than queueing at the desk. That matters most on weekends and in school holidays.
 
-- **Hours:** at the moment it opens 10am–5:30pm, but times change with the season and on some holidays. Check this month's schedule online.
+- **Hours:** it opens 10am–5:30pm, but times change with the season and on some holidays. Check this month's schedule online.
 - **Length:** the tour runs roughly an hour. Allow extra time for the mound and the exhibition rooms.
 - **Access:** the tower stairs and crypt steps are tight. Ask the desk about step-free options before you book if you need them.
 - **Early start:** first-slot tours usually come before the day-trip coach groups that arrive from London.

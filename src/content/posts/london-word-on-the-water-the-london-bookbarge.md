@@ -41,7 +41,7 @@ place:
 tags:
   - "london"
   - "bookshop"
-quickAnswer: "Word On The Water - The London Bookbarge is a bookshop on a canal barge moored on the Regent's Canal towpath at King's Cross (London N1C), a short walk from King's Cross St Pancras station by Granary Square. At the moment it opens 12pm–7pm every day of the week, so plan an afternoon visit. Allow 30–45 minutes to browse, then walk on along the canal."
+quickAnswer: Word On The Water - The London Bookbarge is a bookshop on a canal barge moored on the Regent's Canal towpath at King's Cross (London N1C), a short walk from King's Cross St Pancras station by Granary Square. It opens 12pm–7pm every day of the week, so plan an afternoon visit. Allow 30–45 minutes to browse, then walk on along the canal.
 faq:
   - q: "How do I get to Word On The Water from King's Cross station?"
     a: "Leave King's Cross St Pancras station and walk north up King's Boulevard to Granary Square, about 10 minutes. Take the wide steps down to the Regent's Canal towpath; the barge is moored along the bank there (London N1C 4LW)."
@@ -105,7 +105,7 @@ Sitting on the Granary Square steps with a new paperback is a very King's Cross 
 
 ## When to go
 
-Right now the shop opens at 12pm and closes at 7pm, every day of the week. Mornings are therefore out: arriving at 10am finds the boat shut, however nice the towpath looks. Hours on a boat business can change, so check the latest listing before a special trip.
+The shop opens at 12pm and closes at 7pm, every day of the week. Mornings are therefore out: arriving at 10am finds the boat shut, however nice the towpath looks. Hours on a boat business can change, so check the latest listing before a special trip.
 
 Weekday afternoons tend to be easier than weekends. King's Cross fills with weekend visitors to Coal Drops Yard, and the towpath gets busier with them. If you can't avoid a Saturday, come soon after noon.
 

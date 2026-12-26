@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cusco-qorikancha
-srcHash: '3dac3e851d61'
+srcHash: '01beca6f7e1f'
 title: 'Qorikancha: guía de viaje de Cusco (4.7★)'
 description: El Templo del Sol de los incas se alza en la calle Santo Domingo, a pocos minutos cuesta abajo de la Plaza de Armas, y sobre él se levanta el convento colonial de Santo Domingo. Tiene 4.7★ (20,721 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Qorikancha, Templo del Sol de los incas en Cusco, se encuentra en la calle Santo Domingo, a pocos minutos cuesta abajo de la Plaza de Armas, y sobre sus muros se construyó el convento colonial de Santo Domingo. Reserve entre 1 y 1.5 horas para la visita. Los momentos más tranquilos son de 9am a 10am, tanto entre semana como los sábados. Conviene evitar las tardes del fin de semana, de 12pm a 3pm. Tenga en cuenta, además, que actualmente los domingos solo abre de 2pm a 5pm.
+quickAnswer: El Qorikancha, Templo del Sol de los incas en Cusco, se encuentra en la calle Santo Domingo, a pocos minutos cuesta abajo de la Plaza de Armas, y sobre sus muros se construyó el convento colonial de Santo Domingo. Reserve entre 1 y 1.5 horas para la visita. Los momentos más tranquilos son de 9am a 10am, tanto entre semana como los sábados. Conviene evitar las tardes del fin de semana, de 12pm a 3pm. Tenga en cuenta, además, que los domingos solo abre de 2pm a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Qorikancha?
-    a: De 9am a 10am, entre semana y los sábados. La franja de mayor afluencia es la de 12pm a 3pm durante el fin de semana, así que es mejor evitarla. Actualmente, los domingos solo abre de 2pm a 5pm.
+    a: De 9am a 10am, entre semana y los sábados. La franja de mayor afluencia es la de 12pm a 3pm durante el fin de semana, así que es mejor evitarla. Los domingos solo abre de 2pm a 5pm.
   - q: ¿Cómo se llega al Qorikancha desde la Plaza de Armas?
     a: Baje a pie por la calle Loreto en dirección a la avenida El Sol. El trayecto dura entre 5 y 10 minutos y discurre junto a muros incas originales. La entrada está en la calle Santo Domingo.
   - q: ¿Está incluido el Qorikancha en el boleto turístico de Cusco?
@@ -39,7 +39,7 @@ Al pie de la pendiente, bajo la iglesia, se extienden unos jardines en terrazas 
 
 Nuestros datos de afluencia no dejan lugar a dudas: lo mejor es madrugar. La franja más tranquila va de 9am a 10am entre semana, y lo mismo ocurre los sábados. A esa hora podrá detenerse ante las hornacinas sin tener un grupo organizado a su espalda.
 
-Procure no llegar entre las 12pm y las 3pm del fin de semana. Son las horas de mayor afluencia y en las estrechas portadas de los recintos enseguida se forman colas. El horario actual es de 8:30am a 5:30pm de lunes a sábado. Los domingos abre menos tiempo, solo de 2pm a 5pm, por lo que una visita en domingo coincide de lleno con la hora punta del fin de semana.
+Procure no llegar entre las 12pm y las 3pm del fin de semana. Son las horas de mayor afluencia y en las estrechas portadas de los recintos enseguida se forman colas. El horario es de 8:30am a 5:30pm de lunes a sábado. Los domingos abre menos tiempo, solo de 2pm a 5pm, por lo que una visita en domingo coincide de lleno con la hora punta del fin de semana.
 
 Como el horario varía a lo largo del año y en las festividades religiosas, consulte la información oficial del mes antes de ir.
 

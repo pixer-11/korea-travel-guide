@@ -40,18 +40,18 @@ place:
 tags:
   - "perth"
   - "art gallery"
-quickAnswer: "Lawrence Wilson Art Gallery is the University of Western Australia's public art museum, at 35 Stirling Hwy in Crawley, a short bus ride from the Perth CBD. It's currently open Tuesday to Saturday, 11am–4pm, and closed Sunday and Monday. Allow about an hour, then walk down to Matilda Bay."
+quickAnswer: Lawrence Wilson Art Gallery is the University of Western Australia's public art museum, at 35 Stirling Hwy in Crawley, a short bus ride from the Perth CBD. It's open Tuesday to Saturday, 11am–4pm, and closed Sunday and Monday. Allow about an hour, then walk down to Matilda Bay.
 faq:
-  - q: "Where exactly is Lawrence Wilson Art Gallery?"
-    a: "It's at 35 Stirling Hwy, Crawley, on the University of Western Australia campus, about 5km west of the Perth CBD between Kings Park and the Swan River."
-  - q: "What days is it open?"
-    a: "It's currently open Tuesday to Saturday, 11am–4pm, and closed Sunday and Monday. Hours can change between exhibitions and during university breaks, so check the official UWA site before you go."
-  - q: "How do I get there by public transport?"
-    a: "Take a Transperth bus towards UWA. The high-frequency 950 serves the campus, and other CBD routes stop on Stirling Highway or Mounts Bay Road. You can tap on with a SmartRider or a contactless bank card."
-  - q: "How long should I spend there?"
-    a: "About an hour covers the current exhibitions. Add an hour or two if you want to walk the campus grounds and Matilda Bay, including the Crawley Edge Boatshed."
-  - q: "What else is nearby?"
-    a: "Winthrop Hall and the Sunken Garden are on campus. Below campus you'll find Matilda Bay Reserve and the Crawley Edge Boatshed, and Kings Park and the Botanic Garden are a short way uphill."
+  - q: Where exactly is Lawrence Wilson Art Gallery?
+    a: It's at 35 Stirling Hwy, Crawley, on the University of Western Australia campus, about 5km west of the Perth CBD between Kings Park and the Swan River.
+  - q: What days is it open?
+    a: It's open Tuesday to Saturday, 11am–4pm, and closed Sunday and Monday. Hours can change between exhibitions and during university breaks, so check the official UWA site before you go.
+  - q: How do I get there by public transport?
+    a: Take a Transperth bus towards UWA. The high-frequency 950 serves the campus, and other CBD routes stop on Stirling Highway or Mounts Bay Road. You can tap on with a SmartRider or a contactless bank card.
+  - q: How long should I spend there?
+    a: About an hour covers the current exhibitions. Add an hour or two if you want to walk the campus grounds and Matilda Bay, including the Crawley Edge Boatshed.
+  - q: What else is nearby?
+    a: Winthrop Hall and the Sunken Garden are on campus. Below campus you'll find Matilda Bay Reserve and the Crawley Edge Boatshed, and Kings Park and the Botanic Garden are a short way uphill.
 aiGenerated: true
 draft: false
 ---
@@ -76,7 +76,7 @@ Once you're on campus, follow the gallery signage or ask at any building recepti
 
 ## Timing a visit to the UWA gallery
 
-The hours are short, so plan around them. At the moment the gallery opens 11am–4pm, Tuesday to Saturday, and is closed Sundays and Mondays. Weekend plans therefore have to use Saturday.
+The hours are short, so plan around them. The gallery opens 11am–4pm, Tuesday to Saturday, and is closed Sundays and Mondays. Weekend plans therefore have to use Saturday.
 
 University galleries often change their hours between exhibitions and over the summer and midyear breaks. Check the official UWA gallery site for this month's times before you make the trip.
 
@@ -97,4 +97,4 @@ Then head downhill to Matilda Bay Reserve on the Swan River:
 - **Matilda Bay foreshore:** shaded lawns and river views east to the city skyline.
 - **Kings Park:** the park's western edge is a short walk or ride uphill from campus. It has bushland trails and the Western Australian Botanic Garden.
 
-A sensible half day runs like this: gallery from opening at 11am, lunch around campus or the bay, then the boatshed and the foreshore in the afternoon light. It works on any weekday from Tuesday or on Saturday, the days the doors are currently open.
+A sensible half day runs like this: gallery from opening at 11am, lunch around campus or the bay, then the boatshed and the foreshore in the afternoon light. It works on any weekday from Tuesday or on Saturday, the days the doors are open.

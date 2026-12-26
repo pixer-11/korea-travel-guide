@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-ark-of-bukhara
-srcHash: 'db3fad03158a'
+srcHash: '5510e4a8c987'
 title: 'Ark de Bujará: Guía de viaje (4,6★)'
 description: 'El Ark de Bujará (Ark of Bukhara) abre todos los días de 9:00 a 18:00, y el momento más tranquilo para explorar sus polvorientas murallas es justo a la apertura, entre las 9:00 y las 10:00. 4,6★ (5.285 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Ark de Bujará abre todos los días de 9:00 a 18:00, y el momento más tranquilo para explorar sus polvorientas murallas es justo a la apertura, entre las 9:00 y las 10:00. Calcula entre 1,5 y 2 horas para recorrer las murallas de la fortaleza, el patio del trono y los pequeños museos del interior. Evita llegar entre las 17:00 y las 18:00 los fines de semana, cuando los grupos turísticos se acumulan antes del cierre.
@@ -42,7 +42,7 @@ Reserva entre 90 minutos y dos horas. El recinto es compacto, pero los caminos d
 
 ## Cuándo ir
 
-La fortaleza mantiene un horario estable toda la semana, de 9:00 a 18:00, sin día de cierre semanal indicado por el momento; aun así, conviene confirmarlo localmente antes de ir, ya que los horarios pueden variar en torno a festividades.
+La fortaleza mantiene un horario estable toda la semana, de 9:00 a 18:00, sin día de cierre semanal indicado; aun así, conviene confirmarlo localmente antes de ir, ya que los horarios pueden variar en torno a festividades.
 
 Los datos de afluencia muestran que la franja más tranquila es de 9:00 a 10:00, tanto en días de semana como en fines de semana: llega justo a la apertura para disfrutar de patios casi vacíos y de la luz suave sobre los muros de arcilla. Los fines de semana se nota bastante más movimiento por la tarde, y de 17:00 a 18:00 se produce la mayor aglomeración antes del cierre. Si solo puedes ir un sábado o domingo, considera evitar esa última hora.
 

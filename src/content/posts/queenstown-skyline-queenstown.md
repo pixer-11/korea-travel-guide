@@ -134,7 +134,7 @@ Locals and fit visitors often skip the uphill gondola and walk the Tiki Trail. I
 
 ## Hours, weather and timing
 
-At the moment the gondola runs from 9:30am to 9pm every day of the week. Alpine attractions adjust their hours through the year and around holidays, so check Skyline's official site for this month's times before you go.
+The gondola runs from 9:30am to 9pm every day of the week. Alpine attractions adjust their hours through the year and around holidays, so check Skyline's official site for this month's times before you go.
 
 Weather matters more than the clock. Low cloud can sit on Bob's Peak and swallow the view, while the lake below stays clear. The luge can close in heavy rain or ice. Look up at the hill from town before you buy: if you cannot see the complex from Brecon Street, you won't see much from it either.
 

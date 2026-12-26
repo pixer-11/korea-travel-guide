@@ -55,16 +55,16 @@ tags:
   - "museum"
 quickAnswer: "Casa Loma is a 1914 castle on the hill above Toronto's Annex, at 1 Austin Terrace, a short walk and a climb up the Baldwin Steps from Dupont Station on Line 1. Plan on 2 to 3 hours to cover the rooms, the towers, the tunnel and the stables. It is usually calmest between 10am and 11am, and weekend afternoons from 12pm to 5pm are the time to avoid."
 faq:
-  - q: "How do I get to Casa Loma by subway?"
-    a: "Take Line 1 (Yonge–University) to Dupont Station, walk north on Spadina Road and climb the Baldwin Steps. It takes about 10 minutes. If you'd rather avoid the stairs, follow Spadina Road as it curves up the hill, or walk downhill from St. Clair West Station."
-  - q: "When is the quietest time to visit Casa Loma?"
-    a: "It is usually calmest between 10am and 11am, on weekdays and weekends. Try not to arrive between 12pm and 5pm on a weekend, when it is typically busiest."
-  - q: "How long should I spend at Casa Loma?"
-    a: "Plan on 2 to 3 hours. That covers the main rooms, the climb up the towers, the tunnel to the stables and, in season, the gardens."
-  - q: "Are the Casa Loma gardens open all year?"
-    a: "No. The gardens are only open in season, so they can be closed even when the castle is open. Check the official website before you go if the gardens are a priority."
-  - q: "What are Casa Loma's opening hours?"
-    a: "At the moment it opens daily from 9:30am to 5pm. Hours change through the year and around holidays and events, so check the official site for this month's schedule."
+  - q: How do I get to Casa Loma by subway?
+    a: Take Line 1 (Yonge–University) to Dupont Station, walk north on Spadina Road and climb the Baldwin Steps. It takes about 10 minutes. If you'd rather avoid the stairs, follow Spadina Road as it curves up the hill, or walk downhill from St. Clair West Station.
+  - q: When is the quietest time to visit Casa Loma?
+    a: It is usually calmest between 10am and 11am, on weekdays and weekends. Try not to arrive between 12pm and 5pm on a weekend, when it is typically busiest.
+  - q: How long should I spend at Casa Loma?
+    a: Plan on 2 to 3 hours. That covers the main rooms, the climb up the towers, the tunnel to the stables and, in season, the gardens.
+  - q: Are the Casa Loma gardens open all year?
+    a: No. The gardens are only open in season, so they can be closed even when the castle is open. Check the official website before you go if the gardens are a priority.
+  - q: What are Casa Loma's opening hours?
+    a: It opens daily from 9:30am to 5pm. Hours change through the year and around holidays and events, so check the official site for this month's schedule.
 aiGenerated: true
 draft: false
 ---
@@ -118,7 +118,7 @@ The rooms are grand, but the corridors and tower stairs aren't, and that decides
 
 - **Book ahead:** Buy tickets on the official Casa Loma website, where the current prices are posted. That saves you queueing at the desk.
 - **Go top-down:** Head up to the towers first while the stairs are clear, then work your way down to the tunnel and stables.
-- **Watch the clock:** Opening hours are currently 9:30am to 5pm every day, but they change through the year and around holidays and private events. The official site has this month's times.
+- **Watch the clock:** Opening hours are 9:30am to 5pm every day, but they change through the year and around holidays and private events. The official site has this month's times.
 - **Allow time:** Give yourself 2 to 3 hours. If you arrive late in the afternoon, you'll rush the stables, which are at the far end.
 
 ## Pairing It With the Neighbourhood

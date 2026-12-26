@@ -42,7 +42,7 @@ place:
 tags:
   - "glasgow"
   - "bakery"
-quickAnswer: "SugarFall Patisserie is a cosy pastry café at 153 Byres Road in Glasgow's West End, between Hillhead and Kelvinhall subway stations. It does fancy pastries, chocolates, special-occasion cakes and afternoon tea, and is currently open 11am–6pm Monday to Sunday. Go mid-afternoon after the University of Glasgow or Kelvingrove, and arrange afternoon tea or a celebration cake with the shop in advance."
+quickAnswer: SugarFall Patisserie is a cosy pastry café at 153 Byres Road in Glasgow's West End, between Hillhead and Kelvinhall subway stations. It does fancy pastries, chocolates, special-occasion cakes and afternoon tea, and is open 11am–6pm Monday to Sunday. Go mid-afternoon after the University of Glasgow or Kelvingrove, and arrange afternoon tea or a celebration cake with the shop in advance.
 faq:
   - q: What are SugarFall Patisserie's opening hours?
     a: It's open 11am–6pm, Monday through Sunday. Small shops change their hours, so check before making a special trip.
@@ -79,7 +79,7 @@ Full postcode for maps: G12 8TS.
 
 ## Fitting it into a West End afternoon
 
-Opening hours are currently 11am–6pm, Monday through Sunday, so this is a lunch-onwards stop rather than breakfast. Check before you set out, because small shops change their hours.
+Opening hours are 11am–6pm, Monday through Sunday, so this is a lunch-onwards stop rather than breakfast. Check before you set out, because small shops change their hours.
 
 SugarFall makes an easy pause between the West End's free sights:
 

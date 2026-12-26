@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: cotai-eiffel-tower
-srcHash: '995dc70148f7'
+srcHash: '7064cd243cd9'
 title: 'Torre Eiffel de Cotai: guía de viaje (4.6★)'
 description: Frente a The Parisian Macao, en el Cotai Strip de Macao, se alza una réplica de la Torre Eiffel a mitad de escala. Sus dos miradores dominan todo el distrito de resorts. Con una valoración de 4.6★ (1,534 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: La Torre Eiffel de Cotai es una réplica a mitad de escala del monumento parisino. Se levanta ante The Parisian Macao, en pleno Cotai Strip de Macao, y sus dos miradores ofrecen vistas de todo el distrito de resorts. Actualmente abre a diario de 12:00–9:15 PM. Como el horario varía a lo largo del año, conviene consultar antes la web oficial de The Parisian. Si quiere disfrutar de las vistas con luz natural y ver después la torre iluminada, vaya a última hora de la tarde.
+quickAnswer: La Torre Eiffel de Cotai es una réplica a mitad de escala del monumento parisino. Se levanta ante The Parisian Macao, en pleno Cotai Strip de Macao, y sus dos miradores ofrecen vistas de todo el distrito de resorts. Abre a diario de 12:00–9:15 PM. Como el horario varía a lo largo del año, conviene consultar antes la web oficial de The Parisian. Si quiere disfrutar de las vistas con luz natural y ver después la torre iluminada, vaya a última hora de la tarde.
 faq:
   - q: ¿Dónde se encuentra exactamente la Torre Eiffel de Macao?
     a: Está en el Cotai Strip, delante de The Parisian Macao (巴黎人酒店) y al otro lado de la calle de The Venetian Macao. A los miradores se accede desde el interior del hotel.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, actualmente abre todos los días de 12:00–9:15 PM. El horario puede cambiar durante el año y en días festivos, así que le recomendamos consultar la web oficial de The Parisian antes de ir.
+    a: Según Google, abre todos los días de 12:00–9:15 PM. El horario puede cambiar durante el año y en días festivos, así que le recomendamos consultar la web oficial de The Parisian antes de ir.
   - q: ¿Cómo se llega?
     a: Todos los taxistas conocen The Parisian. Los resorts de Sands ofrecen autobuses lanzadera gratuitos desde puntos como las terminales de ferri o la zona de las Portas do Cerco (Border Gate); consulte las rutas vigentes en la web oficial. Además, la línea de Taipa del metro ligero tiene estaciones en Cotai a poca distancia a pie.
   - q: ¿Cuánto tiempo hay que dedicar a la torre?
     a: Basta con una hora aproximadamente para encontrar la entrada, esperar el ascensor y recorrer los miradores. Si desea quedarse hasta el atardecer y ver la torre iluminada, cuente con más tiempo.
   - q: ¿Merece la pena visitarla de noche?
-    a: Sí, siempre que calcule bien la hora. Al caer la noche la torre se ilumina y, por ahora, los miradores permanecen abiertos hasta las 9:15 PM. Si llega a última hora de la tarde, podrá ver el paisaje con luz de día, contemplar el anochecer y fotografiar después la torre iluminada.
+    a: Sí, siempre que calcule bien la hora. Al caer la noche la torre se ilumina y los miradores permanecen abiertos hasta las 9:15 PM. Si llega a última hora de la tarde, podrá ver el paisaje con luz de día, contemplar el anochecer y fotografiar después la torre iluminada.
 ---
 
 ## La mitad de alta, pero con todas sus vigas
@@ -45,7 +45,7 @@ En cambio, desde aquí no verá de cerca el perfil urbano de la península de Ma
 
 Cuando se pone el sol, la torre se transforma. Se ilumina al anochecer y su celosía de bronce se convierte en un armazón de luz que cierra el Strip. Muchos visitantes la fotografían desde la explanada o desde la acera de enfrente, a la salida de The Venetian. Desde ese punto se abarca la torre entera sin tener que forzar el cuello.
 
-Como el cierre es actualmente a las 9:15 PM, es posible subir a los miradores por la tarde-noche. Puede hacerlo aún con luz de día, ver cómo se encienden las luces de los resorts y bajar después a fotografiar la propia torre. En Macao el sol se pone antes en invierno que en verano, así que consulte la hora del ocaso el día de su visita y llegue con margen suficiente para disfrutar de ambas cosas.
+Como el cierre es a las 9:15 PM, es posible subir a los miradores por la tarde-noche. Puede hacerlo aún con luz de día, ver cómo se encienden las luces de los resorts y bajar después a fotografiar la propia torre. En Macao el sol se pone antes en invierno que en verano, así que consulte la hora del ocaso el día de su visita y llegue con margen suficiente para disfrutar de ambas cosas.
 
 ## Cómo llegar a The Parisian
 

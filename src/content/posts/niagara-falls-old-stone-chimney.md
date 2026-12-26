@@ -41,16 +41,16 @@ tags:
   - "old quarter"
 quickAnswer: "The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, you need a passport and a trip over the Rainbow Bridge. It's an open-air monument listed as open 24 hours. You'll need 15–20 minutes, and it's best seen in daylight so you can read the marker, then paired with Niagara Falls State Park."
 faq:
-  - q: "Is the Old Stone Chimney in Canada or the US?"
-    a: "It's in the US, in Niagara Falls, New York (NY 14303). From Niagara Falls, Canada, cross the Rainbow Bridge with your passport and any US entry authorisation your nationality requires."
-  - q: "When can I visit?"
-    a: "Google currently lists it as open 24 hours, since it's an open-air monument. Daylight is best, because you can read the historical marker and see the stonework properly."
-  - q: "How long should I spend there?"
-    a: "About 10–20 minutes. It's one freestanding chimney with a marker, so pair it with Niagara Falls State Park or Old Fort Niagara."
-  - q: "Why is it significant?"
-    a: "It's generally described as the oldest standing structure in western New York. The French built it around 1750 on the portage route around the falls. It survived the burning of 1759, became part of a British-era house linked to John Stedman, and was moved twice in the twentieth century."
-  - q: "What else is nearby?"
-    a: "Niagara Falls State Park, with Prospect Point and Goat Island, is a short drive away. Old Fort Niagara in Youngstown is roughly half an hour north along the river."
+  - q: Is the Old Stone Chimney in Canada or the US?
+    a: It's in the US, in Niagara Falls, New York (NY 14303). From Niagara Falls, Canada, cross the Rainbow Bridge with your passport and any US entry authorisation your nationality requires.
+  - q: When can I visit?
+    a: Google lists it as open 24 hours, since it's an open-air monument. Daylight is best, because you can read the historical marker and see the stonework properly.
+  - q: How long should I spend there?
+    a: About 10–20 minutes. It's one freestanding chimney with a marker, so pair it with Niagara Falls State Park or Old Fort Niagara.
+  - q: Why is it significant?
+    a: It's generally described as the oldest standing structure in western New York. The French built it around 1750 on the portage route around the falls. It survived the burning of 1759, became part of a British-era house linked to John Stedman, and was moved twice in the twentieth century.
+  - q: What else is nearby?
+    a: Niagara Falls State Park, with Prospect Point and Goat Island, is a short drive away. Old Fort Niagara in Youngstown is roughly half an hour north along the river.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'

@@ -54,18 +54,18 @@ place:
 tags:
   - "melbourne"
   - "old quarter"
-quickAnswer: "Old Melbourne Gaol sits at 377 Russell St in the Melbourne CBD, a short walk from Melbourne Central station. It is a bluestone prison museum where Ned Kelly was hanged in 1880, and you can tour it on your own or with a guide. It's currently open 10am–5pm. The quietest times are 4pm–5pm on weekdays and 10am–11am or 3pm–5pm on weekends, so avoid weekends between 12pm and 3pm."
+quickAnswer: Old Melbourne Gaol sits at 377 Russell St in the Melbourne CBD, a short walk from Melbourne Central station. It is a bluestone prison museum where Ned Kelly was hanged in 1880, and you can tour it on your own or with a guide. It's open 10am–5pm. The quietest times are 4pm–5pm on weekdays and 10am–11am or 3pm–5pm on weekends, so avoid weekends between 12pm and 3pm.
 faq:
-  - q: "When is the quietest time to visit Old Melbourne Gaol?"
-    a: "On weekdays it's calmest from 4pm to 5pm. On weekends the quiet windows are 10am–11am and 3pm–5pm. Avoid weekends between 12pm and 3pm, when the narrow cell walkways get crowded."
-  - q: "How do I get to Old Melbourne Gaol?"
-    a: "It's at 377 Russell St in the CBD. Melbourne Central station on the City Loop is about two blocks west. Trams along La Trobe Street, including the free City Circle tram, stop near Russell Street."
-  - q: "How long should I spend there?"
-    a: "Allow about two hours to see the three-tier cell block, the Ned Kelly displays and death masks, and the City Watch House next door."
-  - q: "What are the opening hours?"
-    a: "It's currently open 10am–5pm daily. Hours can change with the season and on holidays, so check the National Trust of Australia (Victoria) website before you go."
-  - q: "What can I see nearby?"
-    a: "State Library Victoria, which displays Ned Kelly's armour, is a short walk west along La Trobe Street. Melbourne Central and the former Magistrates' Court are also close by, and Queen Victoria Market is a short trip northwest."
+  - q: When is the quietest time to visit Old Melbourne Gaol?
+    a: On weekdays it's calmest from 4pm to 5pm. On weekends the quiet windows are 10am–11am and 3pm–5pm. Avoid weekends between 12pm and 3pm, when the narrow cell walkways get crowded.
+  - q: How do I get to Old Melbourne Gaol?
+    a: It's at 377 Russell St in the CBD. Melbourne Central station on the City Loop is about two blocks west. Trams along La Trobe Street, including the free City Circle tram, stop near Russell Street.
+  - q: How long should I spend there?
+    a: Allow about two hours to see the three-tier cell block, the Ned Kelly displays and death masks, and the City Watch House next door.
+  - q: What are the opening hours?
+    a: It's open 10am–5pm daily. Hours can change with the season and on holidays, so check the National Trust of Australia (Victoria) website before you go.
+  - q: What can I see nearby?
+    a: State Library Victoria, which displays Ned Kelly's armour, is a short walk west along La Trobe Street. Melbourne Central and the former Magistrates' Court are also close by, and Queen Victoria Market is a short trip northwest.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

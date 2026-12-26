@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: vancouver-granville-island-public-market
-srcHash: '31a3f8b2f7a8'
+srcHash: '570ee588f847'
 title: 'Mercado Público de Granville Island: guía de viaje de Vancouver'
-description: Bajo el extremo sur del puente de Granville Street, en Granville Island (Vancouver), se encuentra el Mercado Público, que actualmente abre todos los días de 9am a 6pm. Con una valoración de 4.6★ (25,377 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: Bajo el extremo sur del puente de Granville Street, en Granville Island (Vancouver), se encuentra el Mercado Público (Granville Island Public Market), que actualmente abre todos los días de la semana de 9am a 6pm. Lo más cómodo es llegar desde el centro en los pequeños transbordadores de False Creek. Calcule entre 1–2 horas para la visita. Al ser uno de los lugares más concurridos de la ciudad, conviene ir temprano y, si es posible, entre semana.
+description: Bajo el extremo sur del puente de Granville Street, en Granville Island (Vancouver), se encuentra el Mercado Público, que abre todos los días de 9am a 6pm. Con una valoración de 4.6★ (25,377 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
+quickAnswer: Bajo el extremo sur del puente de Granville Street, en Granville Island (Vancouver), se encuentra el Mercado Público (Granville Island Public Market), que abre todos los días de la semana de 9am a 6pm. Lo más cómodo es llegar desde el centro en los pequeños transbordadores de False Creek. Calcule entre 1–2 horas para la visita. Al ser uno de los lugares más concurridos de la ciudad, conviene ir temprano y, si es posible, entre semana.
 faq:
   - q: ¿Cómo se llega al Mercado Público de Granville Island desde el centro de Vancouver?
     a: Dos compañías distintas llevan pequeñas embarcaciones desde el centro hasta los muelles junto al mercado. False Creek Ferries (los barquitos azules) sale de Sunset Beach, al final de Thurlow Street, y Aquabus sale del final de Hornby Street. También puede tomar el autobús 50, que para cerca de la entrada de la isla, o ir por el paseo marítimo, que se recorre fácilmente a pie o en bicicleta.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días de 9am a 6pm. En días festivos el horario puede cambiar, por lo que conviene consultar la web oficial de Granville Island antes de ir.
+    a: Abre todos los días de 9am a 6pm. En días festivos el horario puede cambiar, por lo que conviene consultar la web oficial de Granville Island antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para el mercado bastan entre 1–2 horas. Si además quiere ver los murales de los silos, la cervecería, las galerías y el Kids Market, reserve media jornada.
   - q: ¿Es fácil aparcar en Granville Island?
@@ -35,7 +35,7 @@ Ir en coche es la opción más complicada, ya que en la isla hay pocas plazas de
 - El **autobús 50** para cerca de la entrada de la isla, en Anderson Street.
 - **A pie o en bicicleta** se puede llegar bordeando el agua por el paseo marítimo (seawall) desde Kitsilano o desde Olympic Village.
 
-El horario actual es de 9am a 6pm todos los días. Como puede variar en días festivos, consulte la web oficial de Granville Island antes de ir.
+El horario es de 9am a 6pm todos los días. Como puede variar en días festivos, consulte la web oficial de Granville Island antes de ir.
 
 ## Para pasar media jornada
 

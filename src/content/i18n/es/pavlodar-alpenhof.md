@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: pavlodar-alpenhof
-srcHash: '72f2640f8f98'
+srcHash: '8dc139e8ec16'
 title: 'Alpenhof: dónde comer en Pavlodar (4.7★)'
 description: En la Ulitsa Kudaybergena Suraganova 19 de Pavlodar se encuentra Alpenhof, una cervecería con elaboración propia y precios moderados que figura entre los locales mejor valorados de la ciudad, tanto para comer como para beber.
-quickAnswer: En la Ulitsa Kudaybergena Suraganova 19 de Pavlodar se encuentra Alpenhof, una cervecería con elaboración propia y precios moderados que figura de forma constante entre los locales mejor valorados de la ciudad, tanto para comer como para beber. Actualmente abre todos los días de 12 del mediodía a medianoche. La franja más tranquila suele ser la de 12pm–1pm. Si no ha reservado, evite el fin de semana entre las 5pm–11pm.
+quickAnswer: En la Ulitsa Kudaybergena Suraganova 19 de Pavlodar se encuentra Alpenhof, una cervecería con elaboración propia y precios moderados que figura de forma constante entre los locales mejor valorados de la ciudad, tanto para comer como para beber. Abre todos los días de 12 del mediodía a medianoche. La franja más tranquila suele ser la de 12pm–1pm. Si no ha reservado, evite el fin de semana entre las 5pm–11pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir a Alpenhof?
     a: Por lo general, de 12pm–1pm, tanto entre semana como el fin de semana. La franja de más afluencia suele ser la de 5pm–11pm del fin de semana, así que conviene evitarla.
   - q: ¿Qué horario tiene Alpenhof?
-    a: Por ahora abre todos los días de 12:00 PM a 12:00 AM. Como los horarios pueden cambiar, compruébelo antes de ir.
+    a: Abre todos los días de 12:00 PM a 12:00 AM. Como los horarios pueden cambiar, compruébelo antes de ir.
   - q: ¿Hace falta reservar mesa?
     a: Al mediodía rara vez es necesario. En cambio, para una noche de fin de semana entre las 5pm y las 11pm es prudente reservar con antelación. Si usted no habla ruso, el recepcionista del hotel puede llamar por usted.
   - q: ¿Cómo se llega a Alpenhof?
@@ -26,7 +26,7 @@ En Pavlodar goza de buena fama, con bastante más de mil reseñas y una puntuaci
 
 ## Cuándo conseguir mesa
 
-Abre sus puertas a mediodía y la cocina funciona hasta la medianoche. Por ahora, este horario se aplica todos los días de la semana, sin jornada de descanso.
+Abre sus puertas a mediodía y la cocina funciona hasta la medianoche. Este horario se aplica todos los días de la semana, sin jornada de descanso.
 
 - **Lo más tranquilo:** de 12pm–1pm, tanto entre semana como el fin de semana. Es el momento ideal para encontrar mesa sin problemas y disfrutar de un servicio sin prisas.
 - **Mejor evitar:** el fin de semana de 5pm–11pm. Es la hora punta habitual, cuando los grupos llegan para pasar la velada.

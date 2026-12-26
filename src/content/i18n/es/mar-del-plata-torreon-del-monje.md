@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mar-del-plata-torreon-del-monje
-srcHash: 'daadc258c965'
+srcHash: 'a08cca07617e'
 title: 'Torreón del Monje: guía de viaje de Mar del Plata (4.4★)'
 description: Sobre los acantilados del Paseo Jesús de Galíndez, en Mar del Plata, se alza el Torreón del Monje, una torre almenada entre las playas del Bristol y Playa Varese. Con 4.4★ (25,501 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: Sobre los acantilados del Paseo Jesús de Galíndez, en la costa de Mar del Plata, entre las playas del Bristol y Playa Varese, se alza el Torreón del Monje, una torre de almenas. Puede visitarse para recorrer su pasarela de piedra y contemplar el mar, o bien para sentarse en su café-restaurante. Actualmente abre todos los días a las 7am; cierra a las 7pm de lunes a jueves y a las 8pm de viernes a domingo. Si busca un hueco libre junto a las barandas, lo más recomendable es ir temprano por la mañana y evitar enero y febrero.
+quickAnswer: Sobre los acantilados del Paseo Jesús de Galíndez, en la costa de Mar del Plata, entre las playas del Bristol y Playa Varese, se alza el Torreón del Monje, una torre de almenas. Puede visitarse para recorrer su pasarela de piedra y contemplar el mar, o bien para sentarse en su café-restaurante. Abre todos los días a las 7am; cierra a las 7pm de lunes a jueves y a las 8pm de viernes a domingo. Si busca un hueco libre junto a las barandas, lo más recomendable es ir temprano por la mañana y evitar enero y febrero.
 faq:
   - q: ¿Dónde se encuentra exactamente el Torreón del Monje?
     a: En el Paseo Jesús de Galíndez, frente al mar de Mar del Plata. Ocupa un promontorio rocoso situado entre Playa Varese y las playas del Bristol, junto al Casino. Una pasarela de piedra tendida sobre la avenida costera lo une con la Loma Stella Maris.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre todos los días a las 7am. De lunes a jueves cierra a las 7pm, y de viernes a domingo, a las 8pm. Como los horarios pueden variar a lo largo del año, conviene consultarlos antes de ir.
+    a: Abre todos los días a las 7am. De lunes a jueves cierra a las 7pm, y de viernes a domingo, a las 8pm. Como los horarios pueden variar a lo largo del año, conviene consultarlos antes de ir.
   - q: ¿Se puede visitar sin comer en el restaurante?
     a: Sí. Muchos visitantes se limitan a cruzar la pasarela, sacar fotos y pasear por la rambla costera. Los precios del café-restaurante son moderados, y tanto la carta como las tarifas están expuestas en el propio local.
   - q: ¿Cuál es el mejor momento para ir?
@@ -32,11 +32,11 @@ Es en este puente donde se toman la mayoría de las fotografías. Desde el centr
 
 ## Amanecer en una costa que mira al este
 
-La geografía depara aquí una curiosidad. Como Mar del Plata está orientada al este, el sol no se pone en el océano, sino que emerge de él. En la actualidad, la torre abre todos los días a las 7am; en los meses fríos, cuando amanece más tarde, eso permite estar en la terraza con las primeras luces.
+La geografía depara aquí una curiosidad. Como Mar del Plata está orientada al este, el sol no se pone en el océano, sino que emerge de él. La torre abre todos los días a las 7am; en los meses fríos, cuando amanece más tarde, eso permite estar en la terraza con las primeras luces.
 
 En verano, el sol sale bastante antes de que se abran las puertas, pero el amanecer puede contemplarse igualmente desde el puente y desde la rambla exterior. Dado que los horarios varían a lo largo del año, consulte los vigentes antes de organizar una visita al alba.
 
-El final de la tarde tiene también su encanto. Con la luz a sus espaldas, la piedra adquiere tonos cálidos y la bahía se tiñe de dorado en dirección al Casino. Por ahora, el cierre es a las 7pm de lunes a jueves y a las 8pm de viernes a domingo, así que los fines de semana se dispone de una hora más.
+El final de la tarde tiene también su encanto. Con la luz a sus espaldas, la piedra adquiere tonos cálidos y la bahía se tiñe de dorado en dirección al Casino. El cierre es a las 7pm de lunes a jueves y a las 8pm de viernes a domingo, así que los fines de semana se dispone de una hora más.
 
 ## Un café con vistas: el café-restaurante
 

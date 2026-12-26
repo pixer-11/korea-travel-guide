@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sukhothai-wat-mahathat
-srcHash: '47e37f0109e0'
+srcHash: '5d59e7285d3f'
 title: 'Wat Mahathat: guía de viaje de Sukhothai (4.8★)'
 description: En el Viejo Sukhothai (Mueang Kao), a unos 12 km al oeste de la ciudad moderna, se alza Wat Mahathat, el mayor templo de la Zona Central del Parque Histórico de Sukhothai. Con una valoración de 4.8★ (3,847 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Wat Mahathat es el mayor templo de la Zona Central del Parque Histórico de Sukhothai y se encuentra en el Viejo Sukhothai (Mueang Kao), a unos 12 km al oeste de la ciudad moderna. Para recorrer solo las ruinas bastan de 1 a 1.5 horas. Conviene llevar ropa que cubra hombros y rodillas y consultar el horario vigente del parque antes de ir, ya que el que figura en Google no siempre coincide con el de cada temporada.

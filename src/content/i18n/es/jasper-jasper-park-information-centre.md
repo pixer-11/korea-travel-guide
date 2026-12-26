@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jasper-jasper-park-information-centre
-srcHash: '3404947f640b'
+srcHash: '0012ee30d4d4'
 title: 'Centro de Información del Parque de Jasper: guía de viaje (4.6★)'
 description: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se alza un edificio de piedra y madera donde el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y entrega mapas y pases para el Parque Nacional de Jasper. Con una valoración de 4.6★ (3,066 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
-quickAnswer: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se encuentra el Centro de Información del Parque de Jasper (Jasper Park Information Centre). En este edificio de piedra y madera, el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y proporciona mapas y pases para el Parque Nacional de Jasper. Tanto entre semana como en fin de semana, la franja más tranquila va de 9am a 10am, mientras que conviene evitar las tardes de los fines de semana, de 12pm a 5pm. Actualmente abre de 9am–5pm, aunque el horario varía según la temporada, así que le recomendamos consultar el sitio oficial de Parques de Canadá antes de ir.
+quickAnswer: En el centro de Jasper (Alberta), en el número 500 de Connaught Drive, se encuentra el Centro de Información del Parque de Jasper (Jasper Park Information Centre). En este edificio de piedra y madera, el personal de Parques de Canadá y de la oficina de turismo local informa sobre el estado de los senderos y proporciona mapas y pases para el Parque Nacional de Jasper. Tanto entre semana como en fin de semana, la franja más tranquila va de 9am a 10am, mientras que conviene evitar las tardes de los fines de semana, de 12pm a 5pm. Abre de 9am–5pm, aunque el horario varía según la temporada, así que le recomendamos consultar el sitio oficial de Parques de Canadá antes de ir.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Centro de Información del Parque de Jasper?
     a: Tanto entre semana como en fin de semana, la hora con menos gente suele ser de 9am–10am. Las tardes de los fines de semana, de 12pm a 5pm, son normalmente las de mayor afluencia, por lo que es mejor evitarlas.
@@ -40,7 +40,7 @@ Explíqueles de cuántas horas dispone, qué forma física tiene su grupo y si c
 
 ## Cómo evitar la cola del mostrador
 
-Tanto entre semana como en fin de semana, la hora más tranquila es de 9am–10am. Ahora mismo las puertas se abren a las 9am, así que llegar justo a esa hora es la forma más cómoda de entrar. Lo que sí debe evitar son las tardes de fin de semana: de 12pm a 5pm el edificio registra su máxima afluencia y la cola puede llegar casi hasta la puerta.
+Tanto entre semana como en fin de semana, la hora más tranquila es de 9am–10am. Las puertas se abren a las 9am, así que llegar justo a esa hora es la forma más cómoda de entrar. Lo que sí debe evitar son las tardes de fin de semana: de 12pm a 5pm el edificio registra su máxima afluencia y la cola puede llegar casi hasta la puerta.
 
 Algunas costumbres agilizan la visita:
 
@@ -73,6 +73,6 @@ Desde aquí resulta muy fácil utilizar el pueblo como campamento base:
 
 ## Cuándo ir según la época del año
 
-El horario cambia con las estaciones. Google indica actualmente de 9am–5pm todos los días, pero los centros de visitantes de los parques de montaña modifican su horario a lo largo del año y pueden cerrar algunos festivos. Antes de organizar su plan, consulte el horario de este mes en el sitio oficial de Parques de Canadá.
+El horario cambia con las estaciones. Google indica de 9am–5pm todos los días, pero los centros de visitantes de los parques de montaña modifican su horario a lo largo del año y pueden cerrar algunos festivos. Antes de organizar su plan, consulte el horario de este mes en el sitio oficial de Parques de Canadá.
 
 Jasper es, además, una reserva de cielo oscuro. El personal puede orientarle sobre los mejores lugares para observar las estrellas y sobre los programas nocturnos de la temporada. Vale la pena preguntar si va a pasar la noche aquí y no solo de paso.

@@ -30,36 +30,18 @@ place:
 tags:
   - kolkata
   - seafood
-quickAnswer: >-
-  Kolkata Rajbari is a large, easygoing Bengali restaurant on Jatin Das Road in
-  Kalighat, south Kolkata, serving curries, rice dishes and other traditional
-  food at mid-range prices. It currently opens 12pm–11pm every day. It's very
-  popular, so turn up close to noon or book ahead if they take reservations.
+quickAnswer: Kolkata Rajbari is a large, easygoing Bengali restaurant on Jatin Das Road in Kalighat, south Kolkata, serving curries, rice dishes and other traditional food at mid-range prices. It opens 12pm–11pm every day. It's very popular, so turn up close to noon or book ahead if they take reservations.
 faq:
   - q: Where exactly is Kolkata Rajbari?
-    a: >-
-      At 56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029, in south
-      Kolkata near Rabindra Sarobar. The nearest metro is Jatin Das Park on Line
-      1 (Blue Line), and Kalighat station is also close.
+    a: At 56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029, in south Kolkata near Rabindra Sarobar. The nearest metro is Jatin Das Park on Line 1 (Blue Line), and Kalighat station is also close.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 12pm–11pm every day of the week. Hours can change,
-      so check Google or call before a special trip.
+    a: It opens 12pm–11pm every day of the week. Hours can change, so check Google or call before a special trip.
   - q: What kind of food does it serve?
-    a: >-
-      Traditional Bengali food: curries, rice dishes and other classic plates,
-      in a large, easygoing dining room. Check the current menu for fish and
-      mutton dishes and for anything seasonal, such as hilsa.
+    a: 'Traditional Bengali food: curries, rice dishes and other classic plates, in a large, easygoing dining room. Check the current menu for fish and mutton dishes and for anything seasonal, such as hilsa.'
   - q: Will I have to wait for a table?
-    a: >-
-      Quite possibly. It's one of the most-reviewed restaurants in Kolkata.
-      Arriving right at the noon opening usually beats the lunch rush. Groups
-      should ask whether bookings are taken.
+    a: Quite possibly. It's one of the most-reviewed restaurants in Kolkata. Arriving right at the noon opening usually beats the lunch rush. Groups should ask whether bookings are taken.
   - q: What can I combine it with nearby?
-    a: >-
-      Kalighat Kali Temple is about a kilometre away and best visited in the
-      morning. Rabindra Sarobar lake and Lake Market are close by for a walk
-      after the meal.
+    a: Kalighat Kali Temple is about a kilometre away and best visited in the morning. Rabindra Sarobar lake and Lake Market are close by for a walk after the meal.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-15'
@@ -97,7 +79,7 @@ On paying, UPI QR codes and cards are standard at mid-range Kolkata restaurants.
 
 ## Timing your table
 
-At the moment the doors open at 12pm and close at 11pm, seven days a week. Hours can change, so check Google or call ahead before a special trip.
+The doors open at 12pm and close at 11pm, seven days a week. Hours can change, so check Google or call ahead before a special trip.
 
 Because it's so popular, a wait at peak meal times is likely. Turning up right at noon opening usually beats the main lunch crowd. Weekend evenings are the obvious time families and groups go out, so a later weekday dinner is the safer bet. If you're a large party, ask whether they take bookings.
 

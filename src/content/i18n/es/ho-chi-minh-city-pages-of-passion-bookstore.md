@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ho-chi-minh-city-pages-of-passion-bookstore
-srcHash: '7cbdc23a2536'
+srcHash: 'f5f267e43a4a'
 title: 'Librería Pages of PASSION: guía de viaje de Ciudad Ho Chi Minh'
 description: 'La librería Pages of PASSION ocupa el sexto piso (Lầu 6) de un edificio de viviendas situado en 35 Nguyễn Văn Tráng, en el barrio de Bến Thành (Distrito 1 de Ciudad Ho Chi Minh), a poca distancia a pie del mercado Ben Thanh. 4.9★ (382 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La librería Pages of PASSION ocupa el sexto piso (Lầu 6) de un edificio de viviendas situado en 35 Nguyễn Văn Tráng, en el barrio de Bến Thành (Distrito 1 de Ciudad Ho Chi Minh), a poca distancia a pie del mercado Ben Thanh. Actualmente abre todos los días de 9am–10pm. Entre semana, la franja más tranquila suele ser de 9am a 10am; los fines de semana conviene evitar las de 9am–10am, 12pm–2pm y 6pm–9pm.
+quickAnswer: La librería Pages of PASSION ocupa el sexto piso (Lầu 6) de un edificio de viviendas situado en 35 Nguyễn Văn Tráng, en el barrio de Bến Thành (Distrito 1 de Ciudad Ho Chi Minh), a poca distancia a pie del mercado Ben Thanh. Abre todos los días de 9am–10pm. Entre semana, la franja más tranquila suele ser de 9am a 10am; los fines de semana conviene evitar las de 9am–10am, 12pm–2pm y 6pm–9pm.
 faq:
   - q: ¿Dónde se encuentra exactamente la librería Pages of PASSION?
     a: Ocupa el sexto piso (Lầu 6) del edificio de apartamentos situado en 35 Nguyễn Văn Tráng, barrio de Bến Thành, Distrito 1, Ciudad Ho Chi Minh. Como no tiene local a pie de calle, hay que acceder por la entrada de las viviendas.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, la franja más tranquila suele ser de 9am a 10am. Los fines de semana conviene evitar las de 9am–10am, 12pm–2pm y 6pm–9pm, que normalmente son las de mayor afluencia.
   - q: ¿Qué horario tiene?
-    a: Actualmente abre todos los días de 9am–10pm. Consulte su ficha antes de ir, ya que las tiendas pequeñas pueden cambiar de horario.
+    a: Abre todos los días de 9am–10pm. Consulte su ficha antes de ir, ya que las tiendas pequeñas pueden cambiar de horario.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Entre 30 y 60 minutos bastan para curiosear sin prisas. Añada unos minutos más para localizar la entrada y subir hasta el sexto piso.
   - q: ¿Qué más hay cerca?
@@ -47,7 +47,7 @@ Reserve entre 30 y 60 minutos: tiempo suficiente para curiosear con calma sin qu
 
 ## Cuándo subir
 
-El horario actual es de 9am–10pm todos los días de la semana, lo que la convierte en un buen plan para la noche, cuando ya ha cedido el calor del mediodía.
+El horario es de 9am–10pm todos los días de la semana, lo que la convierte en un buen plan para la noche, cuando ya ha cedido el calor del mediodía.
 
 Entre semana, el momento más tranquilo suele ser de 9am a 10am; si madruga, tendrá las estanterías prácticamente para usted. Los fines de semana la cosa cambia: procure no llegar entre las 9am y las 10am, las 12pm y las 2pm ni las 6pm y las 9pm. Son las franjas de mayor afluencia, y una sala pequeña en un piso alto se llena enseguida. Si solo dispone del sábado o del domingo, intente ir en los huecos que quedan entre esos tramos.
 

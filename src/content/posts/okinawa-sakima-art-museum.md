@@ -36,18 +36,18 @@ place:
 tags:
   - "okinawa"
   - "art gallery"
-quickAnswer: "Sakima Art Museum is a small private museum in Uehara, Ginowan, in central Okinawa, built on land returned from the edge of US Marine Corps Air Station Futenma. It holds the Maruki couple's huge Battle of Okinawa mural. Allow 1–1.5 hours, and remember it is currently closed on Tuesdays and opens 9:30am–5pm on other days."
+quickAnswer: Sakima Art Museum is a small private museum in Uehara, Ginowan, in central Okinawa, built on land returned from the edge of US Marine Corps Air Station Futenma. It holds the Maruki couple's huge Battle of Okinawa mural. Allow 1–1.5 hours, and remember it is closed on Tuesdays and opens 9:30am–5pm on other days.
 faq:
-  - q: "How long should I spend at Sakima Art Museum?"
-    a: "Most visitors spend 1–1.5 hours. That gives you time for the Battle of Okinawa mural, the smaller galleries and the rooftop overlooking Futenma Air Station."
-  - q: "Is Sakima Art Museum open on Mondays?"
-    a: "Yes. It currently opens 9:30am–5pm Monday and Wednesday through Sunday, and it is closed on Tuesdays. Hours can change, so check the official site before you go."
-  - q: "How do I get to Sakima Art Museum from Naha?"
-    a: "There's no train to Ginowan. Driving takes roughly 30–45 minutes, depending on traffic. Local buses run from Naha Bus Terminal toward Ginowan and Futenma; check the current route and nearest stop before you leave."
-  - q: "What is the museum best known for?"
-    a: "It is best known for Iri and Toshi Maruki's large mural The Battle of Okinawa. It also holds works by Käthe Kollwitz and Georges Rouault, and the rooftop staircase is aligned with the sunset on June 23, Okinawa Memorial Day."
-  - q: "What else can I see nearby?"
-    a: "Kakazu Takadai Park, a 1945 battle site with a viewpoint over the Futenma runway, and Futenma Shrine are both in Ginowan and easy to combine with the museum."
+  - q: How long should I spend at Sakima Art Museum?
+    a: Most visitors spend 1–1.5 hours. That gives you time for the Battle of Okinawa mural, the smaller galleries and the rooftop overlooking Futenma Air Station.
+  - q: Is Sakima Art Museum open on Mondays?
+    a: Yes. It opens 9:30am–5pm Monday and Wednesday through Sunday, and it is closed on Tuesdays. Hours can change, so check the official site before you go.
+  - q: How do I get to Sakima Art Museum from Naha?
+    a: There's no train to Ginowan. Driving takes roughly 30–45 minutes, depending on traffic. Local buses run from Naha Bus Terminal toward Ginowan and Futenma; check the current route and nearest stop before you leave.
+  - q: What is the museum best known for?
+    a: It is best known for Iri and Toshi Maruki's large mural The Battle of Okinawa. It also holds works by Käthe Kollwitz and Georges Rouault, and the rooftop staircase is aligned with the sunset on June 23, Okinawa Memorial Day.
+  - q: What else can I see nearby?
+    a: Kakazu Takadai Park, a 1945 battle site with a viewpoint over the Futenma runway, and Futenma Shrine are both in Ginowan and easy to combine with the museum.
 aiGenerated: true
 draft: false
 ---
@@ -92,7 +92,7 @@ Okinawa's only railway, the Yui Rail monorail, stays within the Naha area and do
 
 This is a quiet, privately run museum, and visitors behave accordingly. Here is how a visit usually goes:
 
-- **Tuesdays:** at the moment the museum is closed on Tuesdays. It currently opens 9:30am–5pm on every other day, including Mondays, when many Japanese museums are shut. That makes Monday a useful day to come.
+- **Tuesdays:** the museum is closed on Tuesdays. It opens 9:30am–5pm on every other day, including Mondays, when many Japanese museums are shut. That makes Monday a useful day to come.
 - **Tickets:** you buy admission at the reception desk. Fees are posted there and on the official site. If you rely on a card, ask whether they take one before you queue.
 - **Photos:** rules can vary by room and by artwork. Ask at the desk before you raise your phone, and look for signs.
 - **Volume:** keep your voice low in front of the mural. Some visitors are Okinawans with family connections to the battle.

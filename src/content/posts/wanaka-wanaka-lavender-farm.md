@@ -55,18 +55,18 @@ place:
 tags:
   - "wanaka"
   - "park"
-quickAnswer: "Wānaka Lavender Farm is a working lavender farm at 36 Morris Road on the rural edge of Wanaka, New Zealand, with landscaped gardens, alpacas, a café and a shop selling lavender oil, honey and soaps. It is currently open 9am–5pm every day. It's calmest from 10am–11am and 4pm–5pm on weekdays, so try to avoid weekends between 12pm and 3pm."
+quickAnswer: Wānaka Lavender Farm is a working lavender farm at 36 Morris Road on the rural edge of Wanaka, New Zealand, with landscaped gardens, alpacas, a café and a shop selling lavender oil, honey and soaps. It is open 9am–5pm every day. It's calmest from 10am–11am and 4pm–5pm on weekdays, so try to avoid weekends between 12pm and 3pm.
 faq:
-  - q: "When is the quietest time to visit Wānaka Lavender Farm?"
-    a: "On weekdays it's calmest from 10am–11am and from 4pm–5pm. On weekends the quiet windows are 10am–12pm and 4pm–5pm. Try not to arrive between 12pm and 3pm on weekends, which is the busiest stretch."
-  - q: "When is the lavender in bloom?"
-    a: "Lavender in Central Otago generally flowers from around December into February, and January is usually the peak. Outside summer you can still visit the gardens, alpacas, café and shop, but the rows won't be purple."
-  - q: "How do I get to Wānaka Lavender Farm?"
-    a: "Drive to 36 Morris Road, a few minutes from Wanaka town centre. From Queenstown it's roughly an hour over the Crown Range Road. Use the street address in your map app."
-  - q: "How long should I spend there?"
-    a: "Allow an hour to an hour and a half for the rows, gardens, alpacas, café and shop. Families who spend time with the animals often stay longer."
-  - q: "What are the opening hours?"
-    a: "At the moment it's open 9am–5pm every day. Hours can change through the year, so check the official website for the month you're visiting."
+  - q: When is the quietest time to visit Wānaka Lavender Farm?
+    a: On weekdays it's calmest from 10am–11am and from 4pm–5pm. On weekends the quiet windows are 10am–12pm and 4pm–5pm. Try not to arrive between 12pm and 3pm on weekends, which is the busiest stretch.
+  - q: When is the lavender in bloom?
+    a: Lavender in Central Otago generally flowers from around December into February, and January is usually the peak. Outside summer you can still visit the gardens, alpacas, café and shop, but the rows won't be purple.
+  - q: How do I get to Wānaka Lavender Farm?
+    a: Drive to 36 Morris Road, a few minutes from Wanaka town centre. From Queenstown it's roughly an hour over the Crown Range Road. Use the street address in your map app.
+  - q: How long should I spend there?
+    a: Allow an hour to an hour and a half for the rows, gardens, alpacas, café and shop. Families who spend time with the animals often stay longer.
+  - q: What are the opening hours?
+    a: It's open 9am–5pm every day. Hours can change through the year, so check the official website for the month you're visiting.
 aiGenerated: true
 draft: false
 ---
@@ -118,7 +118,7 @@ Paying is easy. Cards and contactless are standard across New Zealand, and tippi
 
 ## Timing your visit around the crowds
 
-The farm is currently open 9am–5pm every day of the week. Gardens and farms often adjust their hours through the year, so check the official site for the month you're travelling.
+The farm is open 9am–5pm every day of the week. Gardens and farms often adjust their hours through the year, so check the official site for the month you're travelling.
 
 Foot-traffic data for the farm shows a clear pattern:
 

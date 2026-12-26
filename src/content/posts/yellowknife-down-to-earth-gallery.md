@@ -42,18 +42,18 @@ place:
 tags:
   - "yellowknife"
   - "art gallery"
-quickAnswer: "Down to Earth Gallery is a small art gallery at 5007 Bryson Drive in Yellowknife's Old Town, a short drive or downhill walk from downtown along Franklin Avenue. At the moment it opens 12pm–5pm on weekdays, 11am–5pm on Saturday and 12pm–4pm on Sunday, so plan an afternoon visit and pair it with Pilot's Monument and the Old Town waterfront nearby."
+quickAnswer: Down to Earth Gallery is a small art gallery at 5007 Bryson Drive in Yellowknife's Old Town, a short drive or downhill walk from downtown along Franklin Avenue. It opens 12pm–5pm on weekdays, 11am–5pm on Saturday and 12pm–4pm on Sunday, so plan an afternoon visit and pair it with Pilot's Monument and the Old Town waterfront nearby.
 faq:
-  - q: "Where exactly is Down to Earth Gallery in Yellowknife?"
-    a: "It's at 5007 Bryson Dr in Old Town, the rocky neighbourhood beside Yellowknife Bay. From downtown, head downhill along Franklin Avenue. The walk is roughly 20–30 minutes, or a short taxi ride."
-  - q: "What are the opening hours?"
-    a: "At the moment the hours are 12pm–5pm Monday to Friday, 11am–5pm on Saturday and 12pm–4pm on Sunday. Hours can change with the season and on holidays, so check before a special trip."
-  - q: "How long should I spend there?"
-    a: "Allow 20–40 minutes for a careful browse. Add an hour or two if you're combining it with Bush Pilot's Monument and lunch in Old Town."
-  - q: "Can I buy the artwork?"
-    a: "Yes, it's a selling gallery. Prices are on the tags or available at the counter. Ask about payment methods, packing and shipping if you're travelling with fragile or large pieces."
-  - q: "What else is nearby?"
-    a: "Bush Pilot's Monument, Wildcat Cafe, Bullocks Bistro and Ragged Ass Road are all within a short walk in Old Town. The Prince of Wales Northern Heritage Centre is back uphill near downtown."
+  - q: Where exactly is Down to Earth Gallery in Yellowknife?
+    a: It's at 5007 Bryson Dr in Old Town, the rocky neighbourhood beside Yellowknife Bay. From downtown, head downhill along Franklin Avenue. The walk is roughly 20–30 minutes, or a short taxi ride.
+  - q: What are the opening hours?
+    a: The hours are 12pm–5pm Monday to Friday, 11am–5pm on Saturday and 12pm–4pm on Sunday. Hours can change with the season and on holidays, so check before a special trip.
+  - q: How long should I spend there?
+    a: Allow 20–40 minutes for a careful browse. Add an hour or two if you're combining it with Bush Pilot's Monument and lunch in Old Town.
+  - q: Can I buy the artwork?
+    a: Yes, it's a selling gallery. Prices are on the tags or available at the counter. Ask about payment methods, packing and shipping if you're travelling with fragile or large pieces.
+  - q: What else is nearby?
+    a: Bush Pilot's Monument, Wildcat Cafe, Bullocks Bistro and Ragged Ass Road are all within a short walk in Old Town. The Prince of Wales Northern Heritage Centre is back uphill near downtown.
 aiGenerated: true
 draft: false
 ---
@@ -78,7 +78,7 @@ Before you go, read the labels and cards beside each piece. They tell you who ma
 
 ## Timing your afternoon
 
-The gallery runs on afternoon hours. At the moment it opens 12pm–5pm Monday to Friday and 11am–5pm on Saturday. Sunday is shorter, 12pm–4pm, so don't leave it until late in the day.
+The gallery runs on afternoon hours. It opens 12pm–5pm Monday to Friday and 11am–5pm on Saturday. Sunday is shorter, 12pm–4pm, so don't leave it until late in the day.
 
 Saturday is the only day you can get in before noon. It also suits a morning that starts in Old Town with breakfast. Galleries in small northern cities can adjust their hours with the season and around holidays, so check the current schedule before you make a special trip.
 

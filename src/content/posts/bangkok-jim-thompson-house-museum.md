@@ -55,12 +55,7 @@ place:
 tags:
   - bangkok
   - Jim Thompson House
-quickAnswer: >-
-  Jim Thompson House Museum is a compound of traditional teak houses on Soi
-  Kasem San 2 in Bangkok's Pathum Wan district, a short walk from BTS National
-  Stadium (Exit 1). It is currently open 10am–5pm, and it is usually calmest
-  between 10am and 11am on both weekdays and weekends. You see the houses on a
-  guided tour that takes about an hour.
+quickAnswer: Jim Thompson House Museum is a compound of traditional teak houses on Soi Kasem San 2 in Bangkok's Pathum Wan district, a short walk from BTS National Stadium (Exit 1). It is open 10am–5pm, and it is usually calmest between 10am and 11am on both weekdays and weekends. You see the houses on a guided tour that takes about an hour.
 faq:
   - q: When is the quietest time to visit Jim Thompson House Museum?
     a: >-

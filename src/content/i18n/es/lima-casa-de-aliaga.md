@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: lima-casa-de-aliaga
-srcHash: '72759db443d9'
+srcHash: '832f41c1d14e'
 title: 'Casa de Aliaga: guía de viaje de Lima (4.4★)'
 description: A media cuadra de la Plaza de Armas, en el Jr. de la Unión 224 del centro histórico de Lima, se alza la Casa de Aliaga, una mansión colonial levantada sobre el solar que Francisco Pizarro otorgó en 1535. Con 4.4★ (832 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En el Jr. de la Unión 224, en pleno centro histórico de Lima y a media cuadra de la Plaza de Armas, se encuentra la Casa de Aliaga, mansión colonial construida sobre el solar que Francisco Pizarro otorgó en 1535. Solo se recorre en visitas guiadas que deben concertarse con antelación, y Google indica actualmente un horario de 10am–4pm. Calcule alrededor de una hora y, al terminar, acérquese a pie a la Catedral y al Palacio de Gobierno, que quedan a la vuelta de la esquina.
+quickAnswer: En el Jr. de la Unión 224, en pleno centro histórico de Lima y a media cuadra de la Plaza de Armas, se encuentra la Casa de Aliaga, mansión colonial construida sobre el solar que Francisco Pizarro otorgó en 1535. Solo se recorre en visitas guiadas que deben concertarse con antelación, y Google indica un horario de 10am–4pm. Calcule alrededor de una hora y, al terminar, acérquese a pie a la Catedral y al Palacio de Gobierno, que quedan a la vuelta de la esquina.
 faq:
   - q: ¿Se puede entrar en la Casa de Aliaga sin reserva?
     a: Mejor no contar con ello. Las visitas son guiadas, así que conviene reservar con antelación a través de los canales oficiales de la casa o de algún operador turístico de Lima que la incluya.
   - q: ¿Cuál es el horario?
-    a: Según Google, actualmente abre todos los días de 10am–4pm. Como las casas históricas pueden cambiar sus horarios, confirme la hora al reservar y procure empezar bastante antes de las 4pm.
+    a: Según Google, abre todos los días de 10am–4pm. Como las casas históricas pueden cambiar sus horarios, confirme la hora al reservar y procure empezar bastante antes de las 4pm.
   - q: ¿Cuánto dura la visita?
     a: El recorrido guiado dura aproximadamente una hora. La mayoría de los visitantes lo combina con la Plaza de Armas, la Catedral y San Francisco para pasar media jornada o un día entero en el centro.
   - q: ¿Dónde se encuentra exactamente?
@@ -43,7 +43,7 @@ No es posible entrar sin más desde la calle. Las visitas son siempre guiadas, p
 
 - **Reserve con tiempo.** Hágalo a través de los canales oficiales de la casa o de algún operador turístico de Lima que la incluya. No confíe en presentarse en la puerta y conseguir entrar.
 - **Consulte el precio al reservar.** La tarifa depende de quien organice la visita, de modo que conviene confirmarla en ese momento y no al llegar.
-- **Ajústese al horario.** Según Google, actualmente abre todos los días de 10am–4pm. Como las casas históricas pueden modificar sus horarios, confírmelo al hacer la reserva y procure empezar bastante antes de las 4pm.
+- **Ajústese al horario.** Según Google, abre todos los días de 10am–4pm. Como las casas históricas pueden modificar sus horarios, confírmelo al hacer la reserva y procure empezar bastante antes de las 4pm.
 - **Compórtese como en una casa ajena.** Pida permiso antes de hacer fotos en cada sala y no toque los muebles. Por respeto a la intimidad de la familia, no todas las habitaciones son accesibles.
 - **Lleve algo de sencillo en soles.** Cada vez más tiendas y cafés del Jirón de la Unión aceptan tarjeta, pero las compras pequeñas y las propinas a los guías suelen pagarse todavía en efectivo.
 

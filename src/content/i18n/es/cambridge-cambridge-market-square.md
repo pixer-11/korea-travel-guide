@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cambridge-cambridge-market-square
-srcHash: 'ffdac5272820'
+srcHash: '7fcf58df8fbf'
 title: 'Cambridge Market Square: guía de viaje (4.5★)'
-description: 'En pleno centro de Cambridge, sobre Market Hill, junto a la iglesia de Great St Mary''s y a pocos minutos a pie del King''s College, se encuentra Cambridge Market Square, cuyos puestos abren actualmente todos los días de 10am a 4pm. Valoración de 4.5★ (4,052 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Cambridge, sobre Market Hill, junto a la iglesia de Great St Mary's y a pocos minutos a pie del King's College, se encuentra Cambridge Market Square, cuyos puestos abren actualmente todos los días de 10am a 4pm. Los días laborables, entre las 10am y las 11am, es cuando hay más tranquilidad. Conviene evitar el fin de semana entre las 11am y las 4pm, que es cuando la plaza está más llena.
+description: 'En pleno centro de Cambridge, sobre Market Hill, junto a la iglesia de Great St Mary''s y a pocos minutos a pie del King''s College, se encuentra Cambridge Market Square, cuyos puestos abren todos los días de 10am a 4pm. Valoración de 4.5★ (4,052 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En pleno centro de Cambridge, sobre Market Hill, junto a la iglesia de Great St Mary's y a pocos minutos a pie del King's College, se encuentra Cambridge Market Square, cuyos puestos abren todos los días de 10am a 4pm. Los días laborables, entre las 10am y las 11am, es cuando hay más tranquilidad. Conviene evitar el fin de semana entre las 11am y las 4pm, que es cuando la plaza está más llena.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cambridge Market Square?
     a: La franja más tranquila es la de los días laborables entre las 10am y las 11am. Los fines de semana, lo mejor es no llegar entre las 11am y las 4pm, cuando la plaza registra su mayor afluencia.
   - q: ¿Qué horario tiene el mercado?
-    a: Por ahora, los puestos abren de 10am a 4pm todos los días de la semana. Como cada comerciante elige sus propios días, no todos los puestos están presentes a diario.
+    a: Los puestos abren de 10am a 4pm todos los días de la semana. Como cada comerciante elige sus propios días, no todos los puestos están presentes a diario.
   - q: ¿Cómo se llega a Market Hill desde la estación de Cambridge?
     a: Caminando hacia el noroeste por Hills Road y Regent Street se tarda unos 25 minutos; también puede tomarse un autobús hasta el centro, que es un trayecto corto. A quienes vayan en coche les conviene más dejarlo en uno de los aparcamientos disuasorios Park & Ride.
   - q: ¿Cuánto tiempo conviene dedicar al mercado?
@@ -41,7 +41,7 @@ Lo ideal es llegar temprano un día laborable. Según la afluencia habitual, la 
 
 El fin de semana la situación cambia por completo. Los sábados y domingos, entre las 11am y las 4pm, los pasillos se llenan, las colas para la comida se alargan y cuesta encontrar un hueco en los escalones de la fuente. Si solo puede ir en fin de semana, llegue a las 10am y termine la visita antes de que empiece el bullicio.
 
-Tenga en cuenta que el cierre es temprano. Actualmente el mercado funciona de 10am a 4pm, de modo que si se acerca a última hora de la tarde, después de un paseo en batea, lo normal es que encuentre los puestos recogiendo.
+Tenga en cuenta que el cierre es temprano. El mercado funciona de 10am a 4pm, de modo que si se acerca a última hora de la tarde, después de un paseo en batea, lo normal es que encuentre los puestos recogiendo.
 
 ## Comer al estilo de Cambridge
 

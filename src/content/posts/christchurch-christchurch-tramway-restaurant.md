@@ -42,18 +42,18 @@ place:
 tags:
   - "christchurch"
   - "street food"
-quickAnswer: "Christchurch Tramway Restaurant is an evening dining tram that boards at 111 Worcester Street in Christchurch Central City, serving a fine-dining meal while the heritage tram loops the inner city. At the moment it runs 7:30–10:00 PM every night of the week, sits at the pricier end of Christchurch dining, and needs booking ahead because seating is a single tram car."
+quickAnswer: Christchurch Tramway Restaurant is an evening dining tram that boards at 111 Worcester Street in Christchurch Central City, serving a fine-dining meal while the heritage tram loops the inner city. It runs 7:30–10:00 PM every night of the week, sits at the pricier end of Christchurch dining, and needs booking ahead because seating is a single tram car.
 faq:
-  - q: "Do I need to book the Christchurch Tramway Restaurant in advance?"
-    a: "Yes. Seating is a single tram car, so tables are limited. Book ahead through the official Christchurch Tramway website, and earlier for weekends or special occasions."
-  - q: "What time does the dinner tram run?"
-    a: "At the moment it runs 7:30–10:00 PM every night of the week. Confirm your departure time when booking, because the tram leaves on schedule."
-  - q: "Where do I board?"
-    a: "At 111 Worcester Street in Christchurch Central City, a short walk from Cathedral Square. The central Bus Interchange on Lichfield Street is a few blocks south."
-  - q: "What will I see from the tram?"
-    a: "The central city heritage loop: Cathedral Square, New Regent Street, Worcester Boulevard with the Art Gallery and Arts Centre, and the area around Canterbury Museum and the Botanic Gardens."
-  - q: "Is tipping expected?"
-    a: "No. Tipping is not customary in New Zealand. Contactless card payment is the norm, and a tip for excellent service is optional."
+  - q: Do I need to book the Christchurch Tramway Restaurant in advance?
+    a: Yes. Seating is a single tram car, so tables are limited. Book ahead through the official Christchurch Tramway website, and earlier for weekends or special occasions.
+  - q: What time does the dinner tram run?
+    a: It runs 7:30–10:00 PM every night of the week. Confirm your departure time when booking, because the tram leaves on schedule.
+  - q: Where do I board?
+    a: At 111 Worcester Street in Christchurch Central City, a short walk from Cathedral Square. The central Bus Interchange on Lichfield Street is a few blocks south.
+  - q: What will I see from the tram?
+    a: 'The central city heritage loop: Cathedral Square, New Regent Street, Worcester Boulevard with the Art Gallery and Arts Centre, and the area around Canterbury Museum and the Botanic Gardens.'
+  - q: Is tipping expected?
+    a: No. Tipping is not customary in New Zealand. Contactless card payment is the norm, and a tip for excellent service is optional.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -97,7 +97,7 @@ Check the current menu and price on the official Christchurch Tramway website be
 
 ## Timing Your Evening
 
-At the moment service runs 7:30–10:00 PM every night, Monday through Sunday. That gives you roughly two and a half hours aboard, so plan the night around it rather than squeezing it in.
+Service runs 7:30–10:00 PM every night, Monday through Sunday. That gives you roughly two and a half hours aboard, so plan the night around it rather than squeezing it in.
 
 The season changes the view. Christchurch summer evenings stay light late, so a December or January booking catches daylight on the first stretch of the loop. In winter you ride through the lit-up streets from the start. Both are worth doing; they are simply different dinners.
 

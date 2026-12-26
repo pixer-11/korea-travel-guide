@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: provence-chateau-des-baux-de-provence
-srcHash: 'f31556ea5413'
+srcHash: 'eee19d0a1185'
 title: 'Château des Baux-de-Provence: guía de viaje (4.6★)'
 description: En lo alto del pueblo encaramado de Les Baux-de-Provence, en los montes Alpilles, entre Arlés y Saint-Rémy-de-Provence, se alzan las ruinas de la fortaleza medieval del Château des Baux-de-Provence. Con una valoración de 4.6★ (17,237 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Las ruinas de la fortaleza medieval del Château des Baux-de-Provence coronan el pueblo de Les Baux-de-Provence, en los montes Alpilles, entre Arlés y Saint-Rémy-de-Provence. Todos los días, la franja más tranquila va de 10am a 11am; la de mayor afluencia, los fines de semana de 12pm a 5pm. Calcule entre 1.5–2 horas de visita y consulte en la web oficial el horario de este mes, ya que varía según la temporada.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se hacen demostraciones de las máquinas de asedio todos los días?
     a: La réplica del trabuquete y las demás máquinas se exhiben en la meseta. Las demostraciones en directo y los espectáculos con figurantes vestidos de época se celebran en verano, así que le recomendamos consultar fechas y horarios en el programa oficial.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente el castillo abre todos los días de 10am a 5pm. Como el horario cambia a lo largo del año, consulte en la web oficial el del mes en curso antes de ir.
+    a: El castillo abre todos los días de 10am a 5pm. Como el horario cambia a lo largo del año, consulte en la web oficial el del mes en curso antes de ir.
 ---
 
 ## Una fortaleza tallada en la roca
@@ -43,7 +43,7 @@ En verano, el castillo organiza espectáculos con figurantes vestidos de época 
 
 ## Cuándo subir
 
-Actualmente el castillo abre todos los días de 10am a 5pm. Este horario varía a lo largo del año, por lo que conviene consultar la web oficial antes de ir. La hora que sigue a la apertura es la mejor ocasión para encontrar la torre del homenaje sin aglomeraciones: suele haber menos gente de 10am a 11am, tanto entre semana como en fin de semana.
+El castillo abre todos los días de 10am a 5pm. Este horario varía a lo largo del año, por lo que conviene consultar la web oficial antes de ir. La hora que sigue a la apertura es la mejor ocasión para encontrar la torre del homenaje sin aglomeraciones: suele haber menos gente de 10am a 11am, tanto entre semana como en fin de semana.
 
 Los fines de semana, procure no llegar después del mediodía. De 12pm a 5pm, las estrechas callejuelas que suben hasta la entrada se llenan de gente y en las escaleras de la torre se forman colas. Dentro, calcule entre 1.5–2 horas, o algo más si se queda a ver una demostración.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: batumi-batumi-botanical-garden
-srcHash: '79f58d4beb1e'
+srcHash: '5b6cee46e3aa'
 title: 'Jardín Botánico de Batumi: guía de viaje (4.7★)'
 description: En el Cabo Verde (Mtsvane Kontskhi), a unos 9 km al norte del centro de Batumi, el Jardín Botánico desciende por una ladera empinada hasta el mar Negro. Con una valoración de 4.7★ (20,677 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
-quickAnswer: 'En el Cabo Verde (Mtsvane Kontskhi), a unos 9 km al norte del centro de Batumi, el Jardín Botánico desciende por una ladera empinada hasta el mar Negro. Conviene reservarle al menos tres horas. Organice el recorrido en función de las cuestas: llegue poco después de la apertura de las 9:00, entre por la parte alta y vaya bajando. Por ahora el horario publicado es de 9:00 a 20:00 todos los días, pero varía según la temporada, así que consulte la web oficial antes de ir.'
+quickAnswer: 'En el Cabo Verde (Mtsvane Kontskhi), a unos 9 km al norte del centro de Batumi, el Jardín Botánico desciende por una ladera empinada hasta el mar Negro. Conviene reservarle al menos tres horas. Organice el recorrido en función de las cuestas: llegue poco después de la apertura de las 9:00, entre por la parte alta y vaya bajando. El horario publicado es de 9:00 a 20:00 todos los días, pero varía según la temporada, así que consulte la web oficial antes de ir.'
 faq:
   - q: ¿A qué distancia del centro de la ciudad está el Jardín Botánico de Batumi?
     a: Se encuentra en el Cabo Verde (Mtsvane Kontskhi), a unos 9 km al norte del centro de Batumi. Lo más rápido es ir en taxi o con Bolt. Por la carretera de la costa también circulan autobuses y microbuses, y el apeadero de Mtsvane Kontskhi queda al pie del jardín.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor época del año para visitarlo?
     a: En primavera, de marzo a mayo, florecen las magnolias, las camelias y los rododendros. El otoño regala buenos colores y un tiempo más templado. En verano hace calor, hay mucha humedad y el jardín está muy concurrido.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora figura abierto de 9:00 a 20:00 todos los días. Como el horario cambia a lo largo del año, consulte en la web oficial el del mes en curso antes de ir.
+    a: Figura abierto de 9:00 a 20:00 todos los días. Como el horario cambia a lo largo del año, consulte en la web oficial el del mes en curso antes de ir.
 ---
 
 ## Un jardín sobre un acantilado
@@ -63,7 +63,7 @@ La primavera es la estación estrella. Entre marzo y mayo florecen, una tras otr
 
 El verano ofrece una vegetación exuberante, aunque con calor y humedad. Coincide además con la temporada alta de playa, cuando Batumi se llena de visitantes. Dado que el jardín es muy concurrido, si llega justo a la apertura de las 9:00 lo normal es que se adelante a los grupos organizados y al calor del mediodía.
 
-Por ahora abre de 9:00 a 20:00 todos los días. Aun así, los jardines de este tipo modifican su horario a lo largo del año, de modo que, si piensa ir a última hora de la tarde, consulte antes en la web oficial el horario del mes en curso.
+Abre de 9:00 a 20:00 todos los días. Aun así, los jardines de este tipo modifican su horario a lo largo del año, de modo que, si piensa ir a última hora de la tarde, consulte antes en la web oficial el horario del mes en curso.
 
 ## Al final del recorrido
 

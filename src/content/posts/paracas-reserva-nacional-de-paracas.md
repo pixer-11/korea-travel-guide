@@ -44,37 +44,18 @@ place:
 tags:
   - paracas
   - park
-quickAnswer: >-
-  Reserva Nacional de Paracas is the coastal desert reserve just south of
-  Paracas town on Peru's south coast. Most visitors see it in half a day: Playa
-  Roja, the La Catedral viewpoint and lunch at Lagunillas. Get there early in
-  the morning, because the Paracas wind usually builds through the afternoon,
-  and Google currently lists the reserve as open 9:00 AM–4:00 PM.
+quickAnswer: 'Reserva Nacional de Paracas is the coastal desert reserve just south of Paracas town on Peru''s south coast. Most visitors see it in half a day: Playa Roja, the La Catedral viewpoint and lunch at Lagunillas. Get there early in the morning, because the Paracas wind usually builds through the afternoon, and Google lists the reserve as open 9:00 AM–4:00 PM.'
 faq:
   - q: How do I get to Reserva Nacional de Paracas from Lima?
-    a: >-
-      Take a bus south on the Panamericana Sur with Cruz del Sur, Oltursa or
-      Peru Hop. It takes roughly 3.5–4 hours to Paracas town. From there, the
-      reserve entrance is a short drive by tour van, taxi or rented bike.
+    a: Take a bus south on the Panamericana Sur with Cruz del Sur, Oltursa or Peru Hop. It takes roughly 3.5–4 hours to Paracas town. From there, the reserve entrance is a short drive by tour van, taxi or rented bike.
   - q: What are the opening hours?
-    a: >-
-      Google currently lists 9:00 AM–4:00 PM daily. Hours at protected areas can
-      change with the season, so check SERNANP's official channels before you
-      go.
+    a: Google lists 9:00 AM–4:00 PM daily. Hours at protected areas can change with the season, so check SERNANP's official channels before you go.
   - q: How long should I spend in the reserve?
-    a: >-
-      Three to four hours covers the main viewpoints (the museum, La Catedral,
-      Playa Roja) and a seafood lunch at Lagunillas. Allow most of a day if you
-      want time on the beaches.
+    a: Three to four hours covers the main viewpoints (the museum, La Catedral, Playa Roja) and a seafood lunch at Lagunillas. Allow most of a day if you want time on the beaches.
   - q: What is the best time of day to visit?
-    a: >-
-      Morning, starting near the 9:00 AM opening. The Paracas wind usually picks
-      up after midday and brings blowing sand. Many tour vans also arrive later,
-      after the Ballestas boat trips.
+    a: Morning, starting near the 9:00 AM opening. The Paracas wind usually picks up after midday and brings blowing sand. Many tour vans also arrive later, after the Ballestas boat trips.
   - q: Can I do the Ballestas Islands and the reserve on the same day?
-    a: >-
-      Yes, and that's the usual plan. Take a morning boat from El Chaco pier to
-      the Ballestas Islands, then drive into the reserve afterwards.
+    a: Yes, and that's the usual plan. Take a morning boat from El Chaco pier to the Ballestas Islands, then drive into the reserve afterwards.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

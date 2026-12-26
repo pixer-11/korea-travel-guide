@@ -45,12 +45,7 @@ place:
 tags:
   - paihia
   - top attraction
-quickAnswer: >-
-  Paihia Wharf is the main boat departure point in Paihia, Bay of Islands:
-  passenger ferries to Russell and most Hole in the Rock, dolphin and island
-  cruises leave from here. Currently it shows as open 24 hours, but each sailing
-  runs to its own operator's timetable. Book a seat ahead in summer and be at
-  the pier before boarding time.
+quickAnswer: 'Paihia Wharf is the main boat departure point in Paihia, Bay of Islands: passenger ferries to Russell and most Hole in the Rock, dolphin and island cruises leave from here. It shows as open 24 hours, but each sailing runs to its own operator''s timetable. Book a seat ahead in summer and be at the pier before boarding time.'
 faq:
   - q: How do I get from Paihia Wharf to Russell?
     a: >-

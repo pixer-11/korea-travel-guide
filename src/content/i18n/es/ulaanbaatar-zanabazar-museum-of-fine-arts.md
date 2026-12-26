@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-zanabazar-museum-of-fine-arts
-srcHash: '8c1043151331'
+srcHash: '6bef784e30bf'
 title: 'Museo de Bellas Artes Zanabazar: guía de viaje de Ulán Bator'
 description: A pocos minutos a pie al oeste de la plaza Sükhbaatar, en pleno centro de Ulán Bator, se encuentra el Museo de Bellas Artes Zanabazar. Con una valoración de 4.4★ (480 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: A pocos minutos a pie al oeste de la plaza Sükhbaatar, en el centro de Ulán Bator, el Museo de Bellas Artes Zanabazar custodia los budas y las taras de bronce dorado de Zanabazar, el monje escultor mongol del siglo XVII, además de un amplio recorrido por la pintura mongola y los thangkas. Lo ideal es acudir entre las 9am y las 11am entre semana, o entre las 9am y las 12pm el fin de semana. Conviene evitar las tardes del sábado y el domingo, de 1pm a 3pm, cuando registra la mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Bellas Artes Zanabazar?
     a: Entre semana, la franja más tranquila va de 9am a 11am; los fines de semana, de 9am a 12pm. Es mejor evitar el sábado y el domingo entre 1pm y 3pm, que es cuando más gente hay.
   - q: ¿Qué horario tiene?
-    a: Actualmente abre de lunes a viernes de 9am a 6pm, y sábados y domingos de 9am a 4:30pm. Como el horario puede variar a lo largo del año y en días festivos, conviene confirmarlo antes de ir.
+    a: Abre de lunes a viernes de 9am a 6pm, y sábados y domingos de 9am a 4:30pm. Como el horario puede variar a lo largo del año y en días festivos, conviene confirmarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para ver toda la colección, calcule entre 60 y 90 minutos. Si se centra en los bronces de Zanabazar y en el cuadro Un día en Mongolia de B. Sharav, bastan unos 45 minutos.
   - q: ¿Cómo se llega desde la plaza Sükhbaatar?
@@ -64,7 +64,7 @@ Algunos consejos para que la visita resulte más fluida:
 
 Elegir el momento es sencillo. Las horas más tranquilas son de 9am a 11am entre semana y de 9am a 12pm los fines de semana. En esas franjas se puede contemplar las taras sin tener a nadie pegado al hombro.
 
-Procure no llegar entre 1pm y 3pm un sábado o un domingo. Es el momento de mayor afluencia, y en salas de este tamaño bastan unos pocos grupos para llenarlas. Además, el fin de semana el museo cierra antes: actualmente a las 4:30pm el sábado y el domingo, frente a las 6pm de los días laborables. Si empieza la visita a media tarde de un fin de semana, tendrá que ir con prisas.
+Procure no llegar entre 1pm y 3pm un sábado o un domingo. Es el momento de mayor afluencia, y en salas de este tamaño bastan unos pocos grupos para llenarlas. Además, el fin de semana el museo cierra antes: a las 4:30pm el sábado y el domingo, frente a las 6pm de los días laborables. Si empieza la visita a media tarde de un fin de semana, tendrá que ir con prisas.
 
 El horario puede variar a lo largo del año y en los días festivos, sobre todo en torno al Tsagaan Sar y al Naadam. Consulte el horario publicado antes de ir.
 

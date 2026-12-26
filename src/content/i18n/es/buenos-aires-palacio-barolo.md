@@ -40,7 +40,7 @@ Es uno de los monumentos con más reseñas de la ciudad, y las visitas se agotan
 
 - **Días laborables más tranquilos:** de martes a viernes, 9am–10am. Los lunes se abre a las 10am, de modo que esa franja no existe.
 - **Fines de semana más tranquilos:** los sábados, 10am–5pm y 8pm–10pm. Los domingos se cierra a las 9pm, por lo que la franja de la noche termina a esa hora.
-- **Horario actual:** martes a viernes 9am–10pm, lunes 10am–10pm, sábado 10am–11pm, domingo 10am–9pm. Puede variar, así que consulte el sitio antes de ir.
+- **Horario:** martes a viernes 9am–10pm, lunes 10am–10pm, sábado 10am–11pm, domingo 10am–9pm. Puede variar, así que consulte el sitio antes de ir.
 
 Hay visitas en español y en inglés; indique el idioma que prefiera al hacer la reserva. La escalera de caracol que sube a la cúpula es empinada y angosta. Si le dan miedo las alturas, avise al guía desde el principio. En la ciudad el pasaje se conoce como «Pasaje Barolo», y ese es el nombre que conviene dar al taxista.
 

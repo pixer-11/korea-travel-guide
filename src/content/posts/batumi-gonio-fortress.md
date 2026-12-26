@@ -45,12 +45,7 @@ place:
 tags:
   - batumi
   - Gonio Fortress
-quickAnswer: >-
-  Gonio Fortress sits in Gonio, about 12 km south of central Batumi on the coast
-  road to the Turkish border at Sarpi, and makes an easy half-day trip by
-  minibus, taxi or Bolt. Plan on 1–1.5 hours inside the walls. It currently
-  opens 10am–5pm, but hours shift through the year, so check the official site
-  before you go.
+quickAnswer: Gonio Fortress sits in Gonio, about 12 km south of central Batumi on the coast road to the Turkish border at Sarpi, and makes an easy half-day trip by minibus, taxi or Bolt. Plan on 1–1.5 hours inside the walls. It opens 10am–5pm, but hours shift through the year, so check the official site before you go.
 faq:
   - q: How do I get to Gonio Fortress from Batumi?
     a: It is about 12 km south of central Batumi on the coast road to Sarpi. Southbound minibuses marked Gonio or Sarpi stop nearby, and a taxi or Bolt takes about 20–30 minutes.

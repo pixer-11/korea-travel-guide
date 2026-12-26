@@ -56,18 +56,18 @@ place:
 tags:
   - "tbilisi"
   - "art gallery"
-quickAnswer: "The National Gallery sits at 11 Shota Rustaveli Avenue in central Tbilisi, right beside Kashveti Church. It's the place to see Niko Pirosmani and Georgia's twentieth-century painters in one visit. It currently opens 10am–6pm Tuesday to Sunday and is closed Mondays. Weekends get busiest from 12pm to 6pm, so a weekday morning is the easier visit."
+quickAnswer: The National Gallery sits at 11 Shota Rustaveli Avenue in central Tbilisi, right beside Kashveti Church. It's the place to see Niko Pirosmani and Georgia's twentieth-century painters in one visit. It opens 10am–6pm Tuesday to Sunday and is closed Mondays. Weekends get busiest from 12pm to 6pm, so a weekday morning is the easier visit.
 faq:
-  - q: "When is the quietest time to visit the National Gallery in Tbilisi?"
-    a: "Crowd forecasts show weekends at their busiest from 12pm to 6pm, so avoid Saturday and Sunday afternoons. A weekday morning soon after the 10am opening is the more relaxed choice. The gallery is currently closed on Mondays."
-  - q: "How do I get to the National Gallery?"
-    a: "It's at 11 Shota Rustaveli Avenue, right beside Kashveti Church and across from the Parliament building. The nearest metro stop is Liberty Square (Line 1), and from there it's roughly a 10-minute walk north along Rustaveli."
-  - q: "What is the National Gallery known for?"
-    a: "It holds one of the largest collections of Niko Pirosmani's paintings. It also has works by leading twentieth-century Georgian artists such as Lado Gudiashvili, David Kakabadze and Elene Akhvlediani."
-  - q: "How long should I spend there?"
-    a: "Most visitors need about one to two hours. That covers the Pirosmani rooms, the twentieth-century collection and any temporary exhibition."
-  - q: "What else is nearby?"
-    a: "Kashveti Church is next door, and Gudiashvili helped paint its frescoes. Along Rustaveli Avenue you'll also find the Rustaveli Theatre, the Opera House and the Georgian National Museum. The Dry Bridge flea market is a short walk away."
+  - q: When is the quietest time to visit the National Gallery in Tbilisi?
+    a: Crowd forecasts show weekends at their busiest from 12pm to 6pm, so avoid Saturday and Sunday afternoons. A weekday morning soon after the 10am opening is the more relaxed choice. The gallery is closed on Mondays.
+  - q: How do I get to the National Gallery?
+    a: It's at 11 Shota Rustaveli Avenue, right beside Kashveti Church and across from the Parliament building. The nearest metro stop is Liberty Square (Line 1), and from there it's roughly a 10-minute walk north along Rustaveli.
+  - q: What is the National Gallery known for?
+    a: It holds one of the largest collections of Niko Pirosmani's paintings. It also has works by leading twentieth-century Georgian artists such as Lado Gudiashvili, David Kakabadze and Elene Akhvlediani.
+  - q: How long should I spend there?
+    a: Most visitors need about one to two hours. That covers the Pirosmani rooms, the twentieth-century collection and any temporary exhibition.
+  - q: What else is nearby?
+    a: Kashveti Church is next door, and Gudiashvili helped paint its frescoes. Along Rustaveli Avenue you'll also find the Rustaveli Theatre, the Opera House and the Georgian National Museum. The Dry Bridge flea market is a short walk away.
 aiGenerated: true
 draft: false
 ---
@@ -88,7 +88,7 @@ The gallery stands on Tbilisi's main boulevard, between Kashveti Church and the 
 
 ## Hours and the weekend crush
 
-Right now the gallery opens 10am–6pm from Tuesday to Sunday and closes all day Monday. Museum hours in Tbilisi can shift for holidays and temporary exhibitions. Check the Georgian National Museum's official site before you build a day around it.
+The gallery opens 10am–6pm from Tuesday to Sunday and closes all day Monday. Museum hours in Tbilisi can shift for holidays and temporary exhibitions. Check the Georgian National Museum's official site before you build a day around it.
 
 Weekends are the problem. From 12pm to 6pm on Saturdays and Sundays, crowd forecasts show it at its busiest, and the Pirosmani rooms are where people bunch up. If you can only come at the weekend, aim for the first couple of hours after opening. On weekdays, an arrival soon after 10am gives you the main rooms before school groups and afternoon tour traffic.
 

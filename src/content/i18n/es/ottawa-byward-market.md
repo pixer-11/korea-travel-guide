@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ottawa-byward-market
-srcHash: '20d1cc562479'
+srcHash: '2ef997c8edbb'
 title: 'Mercado ByWard: guía de viaje de Ottawa (4.4★)'
 description: Desde 1826, el mercado ByWard (ByWard Market) es el mercado público más antiguo de Ottawa. Se encuentra en Lowertown, a pocos minutos a pie de la estación Rideau (línea 1 del O-Train). Con una valoración de 4.4★ (8,653 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Desde 1826, el mercado ByWard (ByWard Market) es el mercado público más antiguo de Ottawa. Está en el barrio de Lowertown, a poca distancia a pie de la estación Rideau (Rideau Station), en la línea 1 del O-Train. El edificio del mercado, situado en 55 Byward Market Square, abre todos los días de 10am–6pm. Si busca pasillos tranquilos, vaya entre semana de 10am a 12pm o de 5pm a 6pm. Los fines de semana conviene evitar la franja de 12pm a 6pm.
@@ -41,7 +41,7 @@ Calcule entre 1 y 2 horas para el mercado. Si añade la basílica y la galería,
 
 ## Cuándo ir para evitar las aglomeraciones
 
-Pocos lugares de Ottawa reciben tantos visitantes como el mercado, que se llena enseguida. Actualmente, el edificio abre todos los días de 10am–6pm. Compruebe el horario antes de ir, porque puede cambiar en festivos y según la temporada.
+Pocos lugares de Ottawa reciben tantos visitantes como el mercado, que se llena enseguida. El edificio abre todos los días de 10am–6pm. Compruebe el horario antes de ir, porque puede cambiar en festivos y según la temporada.
 
 Entre semana, la mayor tranquilidad se da de 10am a 12pm y, de nuevo, de 5pm a 6pm. Los fines de semana son otra historia. Procure no llegar entre las 12pm y las 6pm del sábado o del domingo, que es la franja más concurrida de la semana. A esas horas los pasillos están abarrotados y se forman colas en los mostradores de comida.
 

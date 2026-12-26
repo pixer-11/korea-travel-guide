@@ -55,16 +55,16 @@ tags:
   - "art gallery"
 quickAnswer: "The National Gallery of Australia sits on Parkes Place East in Parkes, Canberra's Parliamentary Triangle beside Lake Burley Griffin. It holds Australian and international art and one of the largest First Nations collections anywhere. Entry to the permanent collection is free, and the quietest window is usually 4pm–5pm every day. Avoid weekends between 12pm and 4pm, when it is busiest."
 faq:
-  - q: "When is the quietest time to visit the National Gallery of Australia?"
-    a: "Typically 4pm–5pm, both on weekdays and weekends. Avoid weekends between 12pm and 4pm, the busiest stretch. Since the gallery currently closes at 5pm, use that quiet hour to focus on one or two rooms."
-  - q: "How long should I spend there?"
-    a: "Allow two to three hours for the permanent collection and Sculpture Garden. Add another hour or more if you're seeing a ticketed touring exhibition."
-  - q: "How do I get there from Canberra's city centre?"
-    a: "It's at Parkes Place East in the Parliamentary Triangle, about a 30–40 minute flat walk south from Civic over the Commonwealth Avenue Bridge. Transport Canberra buses also serve the area, and there are visitor car parks nearby. Check the journey planner for routes and the signs at the car park entry for current parking rates."
-  - q: "What are the must-see works?"
-    a: "Start with The Aboriginal Memorial, the 200 painted hollow log coffins near the entrance. Then see Jackson Pollock's Blue Poles, Monet's Waterlilies and Sidney Nolan's Ned Kelly series. Outside, visit James Turrell's Skyspace and Fujiko Nakaya's fog sculpture. Displays rotate, so check the website if you're coming for one work."
-  - q: "What else is nearby?"
-    a: "The High Court of Australia is next door, and the National Portrait Gallery is just across the lawn. Questacon is a short walk along Lake Burley Griffin. Old Parliament House and Parliament House are a little further south."
+  - q: When is the quietest time to visit the National Gallery of Australia?
+    a: Typically 4pm–5pm, both on weekdays and weekends. Avoid weekends between 12pm and 4pm, the busiest stretch. Since the gallery closes at 5pm, use that quiet hour to focus on one or two rooms.
+  - q: How long should I spend there?
+    a: Allow two to three hours for the permanent collection and Sculpture Garden. Add another hour or more if you're seeing a ticketed touring exhibition.
+  - q: How do I get there from Canberra's city centre?
+    a: It's at Parkes Place East in the Parliamentary Triangle, about a 30–40 minute flat walk south from Civic over the Commonwealth Avenue Bridge. Transport Canberra buses also serve the area, and there are visitor car parks nearby. Check the journey planner for routes and the signs at the car park entry for current parking rates.
+  - q: What are the must-see works?
+    a: Start with The Aboriginal Memorial, the 200 painted hollow log coffins near the entrance. Then see Jackson Pollock's Blue Poles, Monet's Waterlilies and Sidney Nolan's Ned Kelly series. Outside, visit James Turrell's Skyspace and Fujiko Nakaya's fog sculpture. Displays rotate, so check the website if you're coming for one work.
+  - q: What else is nearby?
+    a: The High Court of Australia is next door, and the National Portrait Gallery is just across the lawn. Questacon is a short walk along Lake Burley Griffin. Old Parliament House and Parliament House are a little further south.
 aiGenerated: true
 draft: false
 ---
@@ -119,7 +119,7 @@ There are visitor car parks around the Triangle, and some are paid. Signs at the
 
 ## Beating the weekend crush
 
-The gallery is currently open 10am–5pm daily. Museum hours shift with holidays and special events, so confirm on the official site for the week you visit.
+The gallery is open 10am–5pm daily. Museum hours shift with holidays and special events, so confirm on the official site for the week you visit.
 
 Typical crowd patterns are clear. Weekends between 12pm and 4pm are the busiest stretch, when school-holiday families and touring exhibition crowds overlap. The calmest hour is 4pm–5pm, weekdays and weekends alike. That hour is a good time for one wing, not the whole building.
 

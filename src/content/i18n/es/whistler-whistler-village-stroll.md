@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whistler-whistler-village-stroll
-srcHash: '07512643cbbb'
+srcHash: '81338971018e'
 title: 'Whistler Village Stroll: guía de viaje'
 description: El Whistler Village Stroll es el paseo peatonal que articula todo Whistler Village. Parte de la zona de autobuses de Gateway Loop, pasa por Village Square y Mountain Square hasta llegar a Olympic Plaza y, tras cruzar el arroyo Fitzsimmons (Fitzsimmons Creek), continúa hacia el Upper Village.
 quickAnswer: El Whistler Village Stroll es el paseo peatonal que articula todo Whistler Village. Parte de la zona de autobuses de Gateway Loop, pasa por Village Square y Mountain Square hasta llegar a Olympic Plaza y, tras cruzar el arroyo Fitzsimmons, continúa hacia el Upper Village. Al tratarse de una vía pública, puede recorrerse a cualquier hora, y una vuelta completa con algunas paradas ocupa sin esfuerzo una o dos horas. A primera hora de la mañana reina la calma; al caer la tarde, las terrazas se llenan de vida.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto se tarda en recorrer el Village Stroll?
     a: Una vuelta sin prisas lleva alrededor de una hora. Conviene reservar más tiempo si piensa detenerse en Olympic Plaza, curiosear por las tiendas o sentarse en alguna terraza.
   - q: ¿El Village Stroll está abierto por la noche?
-    a: Sí. Es una vía peatonal pública y, según la información actual, permanece abierta las 24 horas. Las tiendas y los restaurantes tienen sus propios horarios, por lo que es mejor consultarlos uno a uno.
+    a: Sí. Es una vía peatonal pública y, según la información publicada, permanece abierta las 24 horas. Las tiendas y los restaurantes tienen sus propios horarios, por lo que es mejor consultarlos uno a uno.
   - q: ¿Dónde se puede aparcar para visitar el Village Stroll?
     a: La mayoría de quienes vienen a pasar el día dejan el coche en los aparcamientos públicos de Blackcomb Way, a pocos minutos a pie del pueblo. Las tarifas y normas vigentes figuran en los propios aparcamientos y en el sitio web del Resort Municipality of Whistler.
   - q: ¿Qué se puede hacer cerca del Village Stroll?

@@ -41,18 +41,18 @@ place:
 tags:
   - "fremantle"
   - "bookshop"
-quickAnswer: "New Edition is an independent bookshop at 41 High St in Fremantle's West End, a short walk from Fremantle train station and the Round House. It's currently open 9am–9pm every day of the week, so you can browse after dinner as well as by day. Check the hours before a late visit, and give yourself 30–60 minutes for a proper look."
+quickAnswer: New Edition is an independent bookshop at 41 High St in Fremantle's West End, a short walk from Fremantle train station and the Round House. It's open 9am–9pm every day of the week, so you can browse after dinner as well as by day. Check the hours before a late visit, and give yourself 30–60 minutes for a proper look.
 faq:
-  - q: "How do I get to New Edition from Perth?"
-    a: "Take the Fremantle line train to its last stop, Fremantle station. From there, walk under 15 minutes into the West End to 41 High St. The free CAT bus also loops the town centre."
-  - q: "What are New Edition's opening hours?"
-    a: "At the moment it's listed as open 9am–9pm, Monday to Sunday. Hours can change, so check the current listing before you go, especially for an evening visit."
-  - q: "How long should I spend there?"
-    a: "Allow about 30 minutes for a quick look and an hour for a proper browse. It fits easily into a walk around the West End."
-  - q: "What's near New Edition in Fremantle?"
-    a: "The Round House and Bathers Beach are at the western end of High Street. The WA Shipwrecks Museum is on nearby Cliff Street. Fremantle Markets and the cafés of South Terrace are a short walk east."
-  - q: "Is there parking near 41 High St?"
-    a: "Street parking in the West End is short-stay and enforced. A paid town-centre car park is usually easier. Arriving by train avoids parking altogether."
+  - q: How do I get to New Edition from Perth?
+    a: Take the Fremantle line train to its last stop, Fremantle station. From there, walk under 15 minutes into the West End to 41 High St. The free CAT bus also loops the town centre.
+  - q: What are New Edition's opening hours?
+    a: It's listed as open 9am–9pm, Monday to Sunday. Hours can change, so check the current listing before you go, especially for an evening visit.
+  - q: How long should I spend there?
+    a: Allow about 30 minutes for a quick look and an hour for a proper browse. It fits easily into a walk around the West End.
+  - q: What's near New Edition in Fremantle?
+    a: The Round House and Bathers Beach are at the western end of High Street. The WA Shipwrecks Museum is on nearby Cliff Street. Fremantle Markets and the cafés of South Terrace are a short walk east.
+  - q: Is there parking near 41 High St?
+    a: Street parking in the West End is short-stay and enforced. A paid town-centre car park is usually easier. Arriving by train avoids parking altogether.
 aiGenerated: true
 draft: false
 ---
@@ -77,7 +77,7 @@ As you walk west along High Street, the numbers climb toward the ocean end. If y
 
 ## Nine o'clock on High Street
 
-The opening hours are this shop's quirk. At the moment New Edition opens 9am–9pm, seven days a week. For a bookshop in a heritage shopping district, those are long hours. Many shops nearby close in the late afternoon, and a 9pm close on a Monday or Tuesday is unusual.
+The opening hours are this shop's quirk. New Edition opens 9am–9pm, seven days a week. For a bookshop in a heritage shopping district, those are long hours. Many shops nearby close in the late afternoon, and a 9pm close on a Monday or Tuesday is unusual.
 
 That changes how you can use it. You don't have to squeeze it into a sightseeing day. Have fish and chips by the harbour or eat on South Terrace, then walk up to High Street afterwards.
 

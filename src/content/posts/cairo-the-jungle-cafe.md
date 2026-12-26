@@ -63,18 +63,18 @@ place:
 tags:
   - "cairo"
   - "trendy cafe"
-quickAnswer: "The Jungle café is a budget-friendly coffee shop at 7 Emad El-Deen Street in downtown Cairo's Azbakeya district, a short walk from Orabi metro station (Line 1). It currently opens 9am–midnight every day except Friday, when it opens at noon. It's usually calmest between 9am and 1pm, so skip weekend evenings from 8pm–11pm if you want a quiet table."
+quickAnswer: The Jungle café is a budget-friendly coffee shop at 7 Emad El-Deen Street in downtown Cairo's Azbakeya district, a short walk from Orabi metro station (Line 1). It opens 9am–midnight every day except Friday, when it opens at noon. It's usually calmest between 9am and 1pm, so skip weekend evenings from 8pm–11pm if you want a quiet table.
 faq:
-  - q: "When is the quietest time to visit The Jungle café?"
-    a: "It's usually calmest between 9am and 1pm, on weekdays and weekends alike. Weekend evenings from 8pm to 11pm are typically the busiest."
-  - q: "Is The Jungle café open on Fridays?"
-    a: "Yes, but it opens later. At the moment it opens at 12pm on Fridays rather than 9am, and it closes at midnight. Check the current listing before you go, as hours can change."
-  - q: "How do I get to The Jungle café by metro?"
-    a: "Take Line 1 to Orabi station, which is a short walk from 7 Emad El-Deen Street. Nasser station (Lines 1 and 3) is also within walking distance."
-  - q: "How long should I spend there?"
-    a: "Allow 30 minutes to an hour for a coffee and a break. That leaves plenty of time to visit nearby Azbakeya Gardens, the Sour al-Azbakeya book market or Tahrir Square."
-  - q: "Can I pay by card?"
-    a: "Don't count on it. Small downtown Cairo cafés often prefer cash in Egyptian pounds, so ask before you order if you want to use a card."
+  - q: When is the quietest time to visit The Jungle café?
+    a: It's usually calmest between 9am and 1pm, on weekdays and weekends alike. Weekend evenings from 8pm to 11pm are typically the busiest.
+  - q: Is The Jungle café open on Fridays?
+    a: Yes, but it opens later. It opens at 12pm on Fridays rather than 9am, and it closes at midnight. Check the current listing before you go, as hours can change.
+  - q: How do I get to The Jungle café by metro?
+    a: Take Line 1 to Orabi station, which is a short walk from 7 Emad El-Deen Street. Nasser station (Lines 1 and 3) is also within walking distance.
+  - q: How long should I spend there?
+    a: Allow 30 minutes to an hour for a coffee and a break. That leaves plenty of time to visit nearby Azbakeya Gardens, the Sour al-Azbakeya book market or Tahrir Square.
+  - q: Can I pay by card?
+    a: Don't count on it. Small downtown Cairo cafés often prefer cash in Egyptian pounds, so ask before you order if you want to use a card.
 aiGenerated: true
 draft: false
 ---
@@ -99,7 +99,7 @@ Taxi and ride-hail drivers know Emad El-Din Street by name. Giving them "Emad El
 
 ## Friday starts at noon
 
-The weekly schedule has one quirk. At the moment, the café opens at 9am Saturday through Thursday and stays open until midnight. On Friday it opens at 12pm instead.
+The weekly schedule has one quirk. The café opens at 9am Saturday through Thursday and stays open until midnight. On Friday it opens at 12pm instead.
 
 That fits the rhythm of the city. Friday is the main day of congregational prayer in Egypt, and much of downtown starts late that morning. If you plan a Friday breakfast here, you'll find the door shut. Come for a late lunch-hour coffee instead, or move your morning visit to Thursday or Saturday.
 

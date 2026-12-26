@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: lake-tekapo-university-of-canterbury-mt-john-observatory
-srcHash: '9ad1ec357ef6'
+srcHash: '3ef1fe8dea58'
 title: 'Observatorio Mt John de la Universidad de Canterbury: guía de viaje del lago Tekapo'
 description: En la cima del monte John, sobre el pueblo de Lake Tekapo y dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie, se alza el Observatorio Mt John de la Universidad de Canterbury. Con una valoración de 4.7★ (1,933 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
-quickAnswer: El Observatorio Mt John de la Universidad de Canterbury (University of Canterbury Mt John Observatory) corona el monte John, por encima del pueblo de Lake Tekapo, dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie (Aoraki Mackenzie International Dark Sky Reserve). Durante el día se puede subir en coche por la carretera de peaje o a pie por el sendero de la cumbre. Según Google, el horario de visita es actualmente de 10am–4pm, aunque varía según la estación. Quien quiera contemplar el cielo nocturno desde lo alto deberá reservar una visita guiada de observación de estrellas.
+quickAnswer: El Observatorio Mt John de la Universidad de Canterbury (University of Canterbury Mt John Observatory) corona el monte John, por encima del pueblo de Lake Tekapo, dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie (Aoraki Mackenzie International Dark Sky Reserve). Durante el día se puede subir en coche por la carretera de peaje o a pie por el sendero de la cumbre. Según Google, el horario de visita es de 10am–4pm, aunque varía según la estación. Quien quiera contemplar el cielo nocturno desde lo alto deberá reservar una visita guiada de observación de estrellas.
 faq:
   - q: ¿Se puede visitar el Observatorio Mt John de noche?
     a: Por libre, no. Para proteger el observatorio de la luz, la carretera de la cumbre cierra a última hora de la tarde. Si quiere estar en la cima después del anochecer, tendrá que unirse a una visita guiada de observación de estrellas, que sale del paseo junto al lago del pueblo de Tekapo. En temporada alta, reserve con antelación.
   - q: ¿Cuál es el horario de apertura de la cumbre del monte John?
-    a: Según Google, actualmente es de 10am–4pm todos los días. Como el horario varía con la estación, consulte en la web oficial el del mes en curso antes de ir.
+    a: Según Google, es de 10am–4pm todos los días. Como el horario varía con la estación, consulte en la web oficial el del mes en curso antes de ir.
   - q: ¿Cómo se llega a la cima del monte John?
     a: En coche, por la carretera de peaje que sale de Godley Peaks Road justo al oeste del pueblo de Lake Tekapo. El trayecto dura unos 15 minutos y la tarifa figura en la barrera. También puede subir a pie por el sendero de la cumbre del monte John (Mt John Summit Track), que parte cerca de Tekapo Springs; la subida lleva aproximadamente entre 1 y 1.5 horas.
   - q: ¿Se puede entrar en los telescopios?
@@ -42,7 +42,7 @@ Varios paneles informativos explican la labor del observatorio. No se permite en
 
 Desde Christchurch hasta Lake Tekapo hay unas tres horas en coche por la carretera estatal 8 (State Highway 8). La carretera de la cumbre arranca justo al oeste del pueblo, desde Godley Peaks Road, y en unos 15 minutos alcanza la cima tras una sucesión de curvas.
 
-Su gestión es privada y en la base hay una barrera de peaje. La tarifa figura en la propia barrera, que además determina cuándo está abierta la carretera. Google indica actualmente un horario de 10am–4pm todos los días. Como cambia a lo largo del año, consulte en la web oficial el horario del mes en curso antes de ir.
+Su gestión es privada y en la base hay una barrera de peaje. La tarifa figura en la propia barrera, que además determina cuándo está abierta la carretera. Google indica un horario de 10am–4pm todos los días. Como cambia a lo largo del año, consulte en la web oficial el horario del mes en curso antes de ir.
 
 Si prefiere caminar, el **sendero de la cumbre del monte John (Mt John Summit Track)** parte cerca de Tekapo Springs, al pie de la colina. Asciende en zigzag por un bosque de coníferas hasta desembocar, ya cerca de la cima, en un terreno abierto de pastizal. Calcule entre una hora y hora y media de subida, y reserve tiempo suficiente para bajar antes de que anochezca.
 

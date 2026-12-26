@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tokyo-tsutaya-books-daikanyama
-srcHash: '46a8f7408641'
+srcHash: '1c50988a7df1'
 title: 'Tsutaya Books Daikanyama: guía de viaje de Tokio (4.5★)'
 description: 'En Daikanyama (Shibuya), a unos cinco minutos a pie de la estación de Daikanyama de la línea Tokyu Toyoko, Tsutaya Books Daikanyama reúne librería y cafetería en tres edificios. Valoración de 4.5★ (10,041 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Daikanyama, dentro del distrito de Shibuya, Tsutaya Books Daikanyama ocupa tres edificios donde conviven librería y cafetería. Se llega en unos cinco minutos a pie desde la estación de Daikanyama, en la línea Tokyu Toyoko. El horario actual es de 9am–10pm. Para recorrer sus estanterías con calma, lo mejor es ir a primera hora, antes de que llegue la multitud de compradores del fin de semana. Reserve entre 1–2 horas para la visita, o algo más si piensa instalarse en la cafetería con un montón de revistas.
+quickAnswer: En Daikanyama, dentro del distrito de Shibuya, Tsutaya Books Daikanyama ocupa tres edificios donde conviven librería y cafetería. Se llega en unos cinco minutos a pie desde la estación de Daikanyama, en la línea Tokyu Toyoko. El horario es de 9am–10pm. Para recorrer sus estanterías con calma, lo mejor es ir a primera hora, antes de que llegue la multitud de compradores del fin de semana. Reserve entre 1–2 horas para la visita, o algo más si piensa instalarse en la cafetería con un montón de revistas.
 faq:
   - q: ¿Cómo se llega a Tsutaya Books Daikanyama?
     a: 'Desde Shibuya, la estación de Daikanyama queda a una sola parada en la línea Tokyu Toyoko. Al salir, basta con caminar unos cinco minutos por Kyu-Yamate-dori. También puede ir a pie desde la estación de Ebisu (línea JR Yamanote) o desde la de Nakameguro: desde cualquiera de las dos se tarda aproximadamente entre 15–20 minutos.'
@@ -60,7 +60,7 @@ En la caja, conviene tener en cuenta lo siguiente:
 
 Aunque no existen previsiones de afluencia para esta librería, la lógica es sencilla. Abre a las 9am, antes que la mayoría de las tiendas de Daikanyama. Si llega durante la primera hora, lo normal es encontrar pasillos tranquilos y mesa libre en la cafetería sin problema. Las tardes de fin de semana atraen a quienes salen de compras desde Shibuya y Nakameguro, de modo que entonces habrá más gente.
 
-El cierre tardío juega a su favor: actualmente permanece abierta hasta las 10pm todos los días de la semana. Si las mañanas no le encajan, una buena alternativa es acercarse por la noche después de cenar por la zona. De noche, con las paredes de cristal iluminadas, el paseo desde la estación resulta muy agradable.
+El cierre tardío juega a su favor: permanece abierta hasta las 10pm todos los días de la semana. Si las mañanas no le encajan, una buena alternativa es acercarse por la noche después de cenar por la zona. De noche, con las paredes de cristal iluminadas, el paseo desde la estación resulta muy agradable.
 
 ## Cómo llegar a Daikanyama
 

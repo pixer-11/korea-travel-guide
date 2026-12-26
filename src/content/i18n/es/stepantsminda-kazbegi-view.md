@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stepantsminda-kazbegi-view
-srcHash: '98f974fa7e0d'
+srcHash: '1b3e09aec5ec'
 title: 'Kazbegi View: guía de viaje de Stepantsminda (4.3★)'
 description: 'En una calle sin nombre de Stepantsminda, la localidad de montaña georgiana a los pies del monte Kazbek y de la iglesia de la Trinidad de Gergeti, se encuentra Kazbegi View, un alojamiento pequeño y tranquilo. Valoración de 4.3★ (264 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: 'En una calle sin nombre de Stepantsminda, la localidad de montaña georgiana a los pies del monte Kazbek y de la iglesia de la Trinidad de Gergeti, se encuentra Kazbegi View, un alojamiento pequeño y tranquilo. Lo ideal es usarlo como campamento base: suba a Gergeti a primera hora, ya sea a pie o en todoterreno 4x4, y consulte el estado de la carretera del paso de Jvari antes de salir de Tiflis.'
@@ -51,4 +51,4 @@ La mayoría de las excursiones de un día llegan a Gergeti hacia el mediodía. S
 
 Gergeti es una iglesia ortodoxa en activo, y la vestimenta debe estar a la altura: las mujeres se cubren la cabeza y llevan falda, y los hombres, pantalón largo. En la entrada suele haber pañuelos y telas para cubrirse. En el interior hay que hablar en voz baja y no hacer fotos durante los oficios.
 
-Lleve lari georgianos en efectivo, porque los taxis de montaña y las tiendas pequeñas no siempre aceptan tarjeta, y los cajeros automáticos están en la plaza principal. Según Google, Kazbegi View abre actualmente las 24 horas; aun así, como la calle no tiene nombre, escriba al alojamiento para indicar su hora de llegada y pida que le envíen la ubicación en el mapa. A esta altitud el tiempo cambia en un momento, así que no olvide una prenda de abrigo, incluso en agosto.
+Lleve lari georgianos en efectivo, porque los taxis de montaña y las tiendas pequeñas no siempre aceptan tarjeta, y los cajeros automáticos están en la plaza principal. Según Google, Kazbegi View abre las 24 horas; aun así, como la calle no tiene nombre, escriba al alojamiento para indicar su hora de llegada y pida que le envíen la ubicación en el mapa. A esta altitud el tiempo cambia en un momento, así que no olvide una prenda de abrigo, incluso en agosto.

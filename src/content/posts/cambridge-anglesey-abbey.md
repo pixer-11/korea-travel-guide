@@ -69,30 +69,15 @@ quickAnswer: >-
   come for the last hour, 4pm–5pm.
 faq:
   - q: When is the quietest time to visit Anglesey Abbey?
-    a: >-
-      On weekdays it's quietest from 10am to 11am and from 4pm to 5pm. On
-      weekends the only quiet window is 4pm–5pm. Avoid weekends between 11am and
-      4pm, which is the busiest stretch.
+    a: On weekdays it's quietest from 10am to 11am and from 4pm to 5pm. On weekends the only quiet window is 4pm–5pm. Avoid weekends between 11am and 4pm, which is the busiest stretch.
   - q: How do I get to Anglesey Abbey from Cambridge?
-    a: >-
-      It's about six miles northeast of the city in Lode, off the B1102 via Quy.
-      The drive takes roughly 20 minutes and there's an on-site car park at CB25
-      9EJ. Buses run from central Cambridge, but check the current timetable
-      first.
+    a: It's about six miles northeast of the city in Lode, off the B1102 via Quy. The drive takes roughly 20 minutes and there's an on-site car park at CB25 9EJ. Buses run from central Cambridge, but check the current timetable first.
   - q: How long should I spend there?
-    a: >-
-      Allow three to four hours to see the house, Lode Mill and a full loop of
-      the 98-acre gardens.
+    a: Allow three to four hours to see the house, Lode Mill and a full loop of the 98-acre gardens.
   - q: What is the best season to visit?
-    a: >-
-      Winter is the most famous season, for the Winter Garden's birch grove and
-      February's snowdrops. Spring brings the Hyacinth Garden and late summer
-      the Dahlia Garden. February weekends are the most crowded, so book ahead.
+    a: Winter is the most famous season, for the Winter Garden's birch grove and February's snowdrops. Spring brings the Hyacinth Garden and late summer the Dahlia Garden. February weekends are the most crowded, so book ahead.
   - q: Are the house and gardens open the same hours?
-    a: >-
-      Not always. The grounds currently open 9:30am–5pm, but the house and mill
-      often keep shorter or seasonal hours. Check the National Trust website for
-      the current month's times.
+    a: Not always. The grounds open 9:30am–5pm, but the house and mill often keep shorter or seasonal hours. Check the National Trust website for the current month's times.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-29'
@@ -123,7 +108,7 @@ On the northern edge stands Lode Mill, a restored watermill on the River Lode. W
 
 This is a very popular property, so when you arrive shapes the visit. On weekdays the grounds are calmest from 10am to 11am and again from 4pm to 5pm. On Saturdays and Sundays, try not to arrive between 11am and 4pm, the busiest stretch, when the car park, café and paths fill up.
 
-The only quiet weekend window is 4pm–5pm, which suits a short garden walk more than a full visit. At the moment the site opens 9:30am–5pm every day of the week. Opening times change through the year, and the house and mill often keep shorter hours than the grounds, so check the National Trust website for this month's times. Give yourself three to four hours to see the house, the mill and a full lap of the gardens.
+The only quiet weekend window is 4pm–5pm, which suits a short garden walk more than a full visit. The site opens 9:30am–5pm every day of the week. Opening times change through the year, and the house and mill often keep shorter hours than the grounds, so check the National Trust website for this month's times. Give yourself three to four hours to see the house, the mill and a full lap of the gardens.
 
 ## Getting in, the National Trust way
 

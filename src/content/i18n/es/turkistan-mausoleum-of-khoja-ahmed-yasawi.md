@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: turkistan-mausoleum-of-khoja-ahmed-yasawi
-srcHash: 'd9d85b3873a8'
+srcHash: '600eb28e9d3c'
 title: 'Mausoleo de Hoja Ahmed Yasawi: guía de viaje de Turkestán'
 description: 'En Turkestán (Kazajistán) se alza el Mausoleo de Hoja Ahmed Yasawi, el santuario timúrida inacabado del siglo XIV que guarda los restos de un poeta sufí del siglo XII y que constituye el principal lugar de peregrinación de Asia Central. Valoración de 4.8★ (11,713 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Turkestán (Kazajistán) se alza el Mausoleo de Hoja Ahmed Yasawi, un santuario timúrida del siglo XIV que nunca llegó a terminarse. Está dedicado a un poeta sufí del siglo XII y es el lugar de peregrinación más importante de Asia Central. Conviene reservar entre 1–2 horas para la visita. Para evitar las aglomeraciones de los fines de semana, que se concentran de 12pm a 7pm, lo ideal es llegar entre las 9am y las 11am si es día laborable, o entre las 9am y las 10am si es fin de semana. Por ahora abre de lunes a sábado de 9am–6pm y el domingo hasta las 8pm, aunque el horario puede variar a lo largo del año.
+quickAnswer: En Turkestán (Kazajistán) se alza el Mausoleo de Hoja Ahmed Yasawi, un santuario timúrida del siglo XIV que nunca llegó a terminarse. Está dedicado a un poeta sufí del siglo XII y es el lugar de peregrinación más importante de Asia Central. Conviene reservar entre 1–2 horas para la visita. Para evitar las aglomeraciones de los fines de semana, que se concentran de 12pm a 7pm, lo ideal es llegar entre las 9am y las 11am si es día laborable, o entre las 9am y las 10am si es fin de semana. Abre de lunes a sábado de 9am–6pm y el domingo hasta las 8pm, aunque el horario puede variar a lo largo del año.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Mausoleo de Hoja Ahmed Yasawi?
     a: Los días laborables suele haber más calma entre las 9am y las 11am; los fines de semana, entre las 9am y las 10am. Es mejor no acudir el fin de semana entre las 12pm y las 7pm, que es cuando hay más gente.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de lunes a sábado de 9am–6pm y el domingo de 9am–8pm. Como el horario puede cambiar según la temporada, conviene consultar la web oficial antes de ir.
+    a: Abre de lunes a sábado de 9am–6pm y el domingo de 9am–8pm. Como el horario puede cambiar según la temporada, conviene consultar la web oficial antes de ir.
   - q: ¿Cuánto tiempo hace falta para la visita?
     a: Calcule entre 1–2 horas para el interior del mausoleo y aproximadamente una hora más para recorrer el recinto, el mausoleo de Rabiga Sultan Begim y la mezquita subterránea de Khilvet.
   - q: ¿Hay que respetar alguna norma de vestimenta?
@@ -52,7 +52,7 @@ Como se trata de un santuario en uso, compórtese igual que en una mezquita. Est
 
 El lugar goza de gran popularidad, algo que se nota sobre todo los fines de semana. Procure no llegar el sábado o el domingo entre las 12pm y las 7pm, cuando las salas se llenan de grupos organizados y familias numerosas.
 
-Los días laborables hay más calma de 9am a 11am, y los fines de semana, de 9am a 10am. Además, por la mañana la luz incide sobre el pórtico principal, de modo que temprano es el mejor momento para fotografiar la fachada. Actualmente el domingo es el día con horario más amplio, ya que cierra a las 8pm, y esa franja tardía permite contemplar el atardecer sobre las cúpulas. Dado que el horario cambia a lo largo del año, consulte en la web oficial el correspondiente a este mes.
+Los días laborables hay más calma de 9am a 11am, y los fines de semana, de 9am a 10am. Además, por la mañana la luz incide sobre el pórtico principal, de modo que temprano es el mejor momento para fotografiar la fachada. El domingo es el día con horario más amplio, ya que cierra a las 8pm, y esa franja tardía permite contemplar el atardecer sobre las cúpulas. Dado que el horario cambia a lo largo del año, consulte en la web oficial el correspondiente a este mes.
 
 ## Alrededores del complejo
 

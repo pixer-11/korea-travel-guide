@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-anglesey-abbey
-srcHash: 'cb952061b2bc'
+srcHash: '02c6c34238f7'
 title: 'Anglesey Abbey: guía de viaje de Cambridge (4.7★)'
 description: 'En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 40 hectáreas de jardines escultóricos. 4.7★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 40 hectáreas de jardines escultóricos. Entre semana, los momentos más tranquilos son de 10am a 11am y de 4pm a 5pm. Los fines de semana conviene evitar la franja de 11am–4pm y acudir en la última hora, de 4pm a 5pm.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor época para visitarla?
     a: La estación más célebre es el invierno, por la arboleda de abedules del Jardín de Invierno y las campanillas de febrero. En primavera destaca el Jardín de los Jacintos y, al final del verano, el Jardín de las Dalias. Los fines de semana de febrero son los más concurridos, así que reserve con antelación.
   - q: ¿La casa y los jardines tienen el mismo horario?
-    a: No siempre. Actualmente los jardines abren de 9:30am a 5pm, pero la casa y el molino suelen tener un horario más reducido o de temporada. Consulte en la web del National Trust los horarios del mes en curso.
+    a: No siempre. Los jardines abren de 9:30am a 5pm, pero la casa y el molino suelen tener un horario más reducido o de temporada. Consulte en la web del National Trust los horarios del mes en curso.
 ---
 
 ## De priorato a casa de coleccionista
@@ -43,7 +43,7 @@ En el extremo norte se alza Lode Mill, un molino de agua restaurado a orillas de
 
 Se trata de una propiedad muy concurrida, de modo que la hora de llegada condiciona la visita. Entre semana, los jardines están más tranquilos de 10am a 11am y, de nuevo, de 4pm a 5pm. Los sábados y domingos procure no llegar entre las 11am y las 4pm: es la franja de mayor afluencia y el aparcamiento, la cafetería y los senderos se llenan.
 
-El único momento tranquilo del fin de semana es de 4pm a 5pm, más adecuado para un breve paseo por los jardines que para una visita completa. Actualmente el recinto abre de 9:30am a 5pm todos los días de la semana. Los horarios varían a lo largo del año y la casa y el molino suelen abrir menos horas que los jardines, así que consulte en la web del National Trust los horarios de este mes. Para recorrer la casa, el molino y el circuito completo de los jardines, reserve de tres a cuatro horas.
+El único momento tranquilo del fin de semana es de 4pm a 5pm, más adecuado para un breve paseo por los jardines que para una visita completa. El recinto abre de 9:30am a 5pm todos los días de la semana. Los horarios varían a lo largo del año y la casa y el molino suelen abrir menos horas que los jardines, así que consulte en la web del National Trust los horarios de este mes. Para recorrer la casa, el molino y el circuito completo de los jardines, reserve de tres a cuatro horas.
 
 ## La entrada, al estilo del National Trust
 

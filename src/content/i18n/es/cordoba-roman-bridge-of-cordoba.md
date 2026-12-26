@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cordoba-roman-bridge-of-cordoba
-srcHash: '39cc027862b8'
+srcHash: '64667e25821f'
 title: 'Puente Romano de Córdoba: guía de viaje de Córdoba (4.7★)'
 description: 'En pleno centro de Córdoba, el Puente Romano salva el Guadalquivir entre la Mezquita-Catedral y la Torre de la Calahorra. La mejor franja para recorrerlo es de 7am–9am, cuando hay menos gente tanto entre semana como en fin de semana. 4.7★ (33,499 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Córdoba, el Puente Romano salva el Guadalquivir entre la Mezquita-Catedral y la Torre de la Calahorra. Conviene recorrerlo de 7am–9am, que es cuando menos gente hay, tanto entre semana como en fin de semana. Es exclusivamente peatonal y, según la información actual, permanece abierto las 24 horas. Lo más aconsejable es evitar los fines de semana entre las 12pm y las 10pm, la franja en la que suele registrar mayor afluencia.
+quickAnswer: En pleno centro de Córdoba, el Puente Romano salva el Guadalquivir entre la Mezquita-Catedral y la Torre de la Calahorra. Conviene recorrerlo de 7am–9am, que es cuando menos gente hay, tanto entre semana como en fin de semana. Es exclusivamente peatonal y, según la información publicada, permanece abierto las 24 horas. Lo más aconsejable es evitar los fines de semana entre las 12pm y las 10pm, la franja en la que suele registrar mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Puente Romano de Córdoba?
     a: De 7am a 9am, tanto entre semana como en fin de semana. Conviene evitar los fines de semana entre las 12pm y las 10pm, que es cuando suele haber más gente.
   - q: ¿Se puede visitar el Puente Romano de noche?
-    a: Según Google, actualmente está abierto las 24 horas. Se trata de un puente peatonal y, al caer la tarde, se iluminan tanto sus arcos como los muros de la Mezquita-Catedral.
+    a: Según Google, está abierto las 24 horas. Se trata de un puente peatonal y, al caer la tarde, se iluminan tanto sus arcos como los muros de la Mezquita-Catedral.
   - q: ¿Cuánto se tarda en cruzarlo a pie?
     a: Con unos 250 metros de longitud, el puente se cruza en unos diez minutos. Si piensa detenerse ante la estatua de San Rafael y contemplar las vistas desde ambas orillas, reserve entre 30 y 45 minutos.
   - q: ¿Qué hay cerca del Puente Romano?

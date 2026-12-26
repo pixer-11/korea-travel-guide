@@ -78,16 +78,16 @@ tags:
   - "night view"
 quickAnswer: "The View Rooftop Bar is on the 9th floor of Duc Vuong Hotel at 195 Bùi Viện, in Ho Chi Minh City's Bến Thành ward (District 1), right above the backpacker street. It's usually calmest between 7am and 4pm every day. Avoid weekends from 7pm to 11pm if you want a table at the rail."
 faq:
-  - q: "Where exactly is The View Rooftop Bar?"
-    a: "It's on the 9th floor of Duc Vuong Hotel at 195 Bùi Viện, Bến Thành ward, District 1, Ho Chi Minh City. Go in through the hotel and head up to the ninth floor."
-  - q: "When is the quietest time to visit?"
-    a: "It's usually quietest between 7am and 4pm, on both weekdays and weekends. The busiest stretch is weekends from 7pm to 11pm, so avoid that window if you want a rail-side seat."
-  - q: "What are the opening hours?"
-    a: "It's currently open 7am to 2am every day of the week. Hours can change, so check the latest listing before a late-night visit."
-  - q: "How do I get there at night?"
-    a: "Walk in from the Phạm Ngũ Lão area, or take a Grab and ask to be dropped on a nearby corner. Bùi Viện gets packed with people in the evening and traffic barely moves."
-  - q: "What else is nearby?"
-    a: "23/9 Park and Bến Thành Market are within walking distance. Nguyễn Huệ walking street is a longer walk or a short ride northeast, and Bùi Viện's street bars and food are right downstairs."
+  - q: Where exactly is The View Rooftop Bar?
+    a: It's on the 9th floor of Duc Vuong Hotel at 195 Bùi Viện, Bến Thành ward, District 1, Ho Chi Minh City. Go in through the hotel and head up to the ninth floor.
+  - q: When is the quietest time to visit?
+    a: It's usually quietest between 7am and 4pm, on both weekdays and weekends. The busiest stretch is weekends from 7pm to 11pm, so avoid that window if you want a rail-side seat.
+  - q: What are the opening hours?
+    a: It's open 7am to 2am every day of the week. Hours can change, so check the latest listing before a late-night visit.
+  - q: How do I get there at night?
+    a: Walk in from the Phạm Ngũ Lão area, or take a Grab and ask to be dropped on a nearby corner. Bùi Viện gets packed with people in the evening and traffic barely moves.
+  - q: What else is nearby?
+    a: 23/9 Park and Bến Thành Market are within walking distance. Nguyễn Huệ walking street is a longer walk or a short ride northeast, and Bùi Viện's street bars and food are right downstairs.
 aiGenerated: true
 draft: false
 ---
@@ -110,7 +110,7 @@ Most visitors arrive one of these ways:
 
 ## The 4pm turn
 
-The opening hours are unusual for a rooftop bar. It's currently open 7am to 2am every day of the week. That gives the place two moods, and the change comes in the late afternoon.
+The opening hours are unusual for a rooftop bar. It's open 7am to 2am every day of the week. That gives the place two moods, and the change comes in the late afternoon.
 
 From 7am to 4pm, weekdays and weekends alike, it is usually at its quietest. That's the window for picking any seat, taking photos without other people's elbows in them, and seeing the rooftops of District 1 in daylight. Even a mid-morning drink here can feel like you've slipped past the crowd.
 

@@ -46,7 +46,7 @@ Los fines de semana, la franja más tranquila suele ser entre las 9pm y las 10pm
 
 Por carretera, Fox Glacier está a unos 23 km al sur de Franz Josef: aproximadamente 25 minutos de coche por los tramos de montaña, llenos de curvas, de la State Highway 6. Si está cansado, no haga el trayecto de vuelta de noche; mucha gente pasa una noche en Fox para hacer el paseo nocturno con calma.
 
-Según la información actual, el sendero está abierto las 24 horas. Aun así, los temporales de la Costa Oeste obligan a veces a cerrar caminos, por lo que, tras lluvias intensas, conviene consultar la web del Departamento de Conservación (Department of Conservation, DOC) o la oficina de información turística de Fox Glacier antes de salir.
+Según la información publicada, el sendero está abierto las 24 horas. Aun así, los temporales de la Costa Oeste obligan a veces a cerrar caminos, por lo que, tras lluvias intensas, conviene consultar la web del Departamento de Conservación (Department of Conservation, DOC) o la oficina de información turística de Fox Glacier antes de salir.
 
 Buenas combinaciones en los alrededores:
 

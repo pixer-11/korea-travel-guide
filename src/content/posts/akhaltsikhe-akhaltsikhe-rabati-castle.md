@@ -36,18 +36,18 @@ place:
 tags:
   - "akhaltsikhe"
   - "top attraction"
-quickAnswer: "Akhaltsikhe (Rabati) Castle sits on a hill above the Potskhovi River in Akhaltsikhe, southern Georgia, and you need 2–3 hours to cover the walls, the gilded-dome mosque and the history museum inside. At the moment it opens 9am–8pm every day, but hours shift through the year, so check the official site before you go. Arriving near opening usually puts you ahead of the day-trip groups heading on to Vardzia."
+quickAnswer: Akhaltsikhe (Rabati) Castle sits on a hill above the Potskhovi River in Akhaltsikhe, southern Georgia, and you need 2–3 hours to cover the walls, the gilded-dome mosque and the history museum inside. It opens 9am–8pm every day, but hours shift through the year, so check the official site before you go. Arriving near opening usually puts you ahead of the day-trip groups heading on to Vardzia.
 faq:
-  - q: "How long should I spend at Rabati Castle?"
-    a: "Plan 2–3 hours if you want the ramparts, the mosque, the palace courtyards and the history museum. A quick walk through the lower grounds takes under an hour."
-  - q: "What are the opening hours?"
-    a: "At the moment it's open 9am–8pm every day. Hours change through the year, so check the official site before you go."
-  - q: "How do I get to Akhaltsikhe from Tbilisi?"
-    a: "Take a marshrutka from Didube bus station. The trip is about three hours. From Akhaltsikhe bus station, the castle is a short taxi ride or a walk uphill."
-  - q: "Is the castle original or rebuilt?"
-    a: "The fort dates back to the 9th century, but most of what you see now is the result of a major government reconstruction in 2012. It looks complete and polished rather than ruined."
-  - q: "Can I combine it with Vardzia in one day?"
-    a: "Yes. Vardzia is about an hour and a half south. Visit Rabati in the morning and go on to the cave monastery in the afternoon, or stay overnight in Akhaltsikhe and see the castle floodlit."
+  - q: How long should I spend at Rabati Castle?
+    a: Plan 2–3 hours if you want the ramparts, the mosque, the palace courtyards and the history museum. A quick walk through the lower grounds takes under an hour.
+  - q: What are the opening hours?
+    a: It's open 9am–8pm every day. Hours change through the year, so check the official site before you go.
+  - q: How do I get to Akhaltsikhe from Tbilisi?
+    a: Take a marshrutka from Didube bus station. The trip is about three hours. From Akhaltsikhe bus station, the castle is a short taxi ride or a walk uphill.
+  - q: Is the castle original or rebuilt?
+    a: The fort dates back to the 9th century, but most of what you see now is the result of a major government reconstruction in 2012. It looks complete and polished rather than ruined.
+  - q: Can I combine it with Vardzia in one day?
+    a: Yes. Vardzia is about an hour and a half south. Visit Rabati in the morning and go on to the cave monastery in the afternoon, or stay overnight in Akhaltsikhe and see the castle floodlit.
 aiGenerated: true
 draft: false
 ---
@@ -73,7 +73,7 @@ Some visitors love how complete it looks, and others find it too polished. Know 
 
 This is one of the most visited sights in southern Georgia, so plan around the tour traffic.
 
-- **Timing:** it currently opens at 9am. Most organised tours fit Rabati in alongside Vardzia and Borjomi, so arriving at opening, or going in the late afternoon, usually beats the main wave.
+- **Timing:** it opens at 9am. Most organised tours fit Rabati in alongside Vardzia and Borjomi, so arriving at opening, or going in the late afternoon, usually beats the main wave.
 - **Tickets:** the lower grounds are open to wander. The citadel and museum need a ticket, sold at the inner gate, where the current price is posted.
 - **Footwear:** the stairs on the ramparts are steep and uneven in places. Some sections have no railings.
 - **Dress:** the church and mosque are religious buildings. Cover your shoulders and knees, and women should carry a scarf for the church.

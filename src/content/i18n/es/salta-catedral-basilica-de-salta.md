@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: salta-catedral-basilica-de-salta
-srcHash: '7aaa28eb5f34'
+srcHash: '339e12266e0f'
 title: 'Catedral Basílica de Salta: guía de viaje (4.8★)'
 description: En el lado norte de la Plaza 9 de Julio, la plaza principal del centro de Salta, se alza la Catedral Basílica de Salta, en España 558. Con 4.8★ (9,211 reseñas), aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: La Catedral Basílica de Salta ocupa el lado norte de la Plaza 9 de Julio, la plaza principal del centro de Salta, en España 558. Es una catedral en pleno culto, de fachada rosada e interior dorado, y cierra al mediodía. Los fines de semana hay menos gente de 8am a 9am y de 5pm a 6pm. Conviene evitar las franjas de 10am a 12pm y de 7pm a 9pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Catedral Basílica de Salta?
     a: Los fines de semana, las horas más tranquilas son de 8am a 9am y de 5pm a 6pm. Como el domingo la catedral vuelve a abrir a las 5:30pm, esa franja es más corta. Las horas de mayor afluencia del fin de semana, que conviene evitar, son de 10am a 12pm y de 7pm a 9pm.
   - q: ¿La catedral abre todo el día?
-    a: No. Actualmente cierra al mediodía desde la 1:30pm (la 1pm los domingos) hasta la reapertura de la tarde, que es a las 4:30pm la mayoría de los días, a las 5pm los miércoles y viernes y a las 5:30pm los domingos. Los horarios pueden variar en feriados y durante la fiesta de septiembre.
+    a: No. Cierra al mediodía desde la 1:30pm (la 1pm los domingos) hasta la reapertura de la tarde, que es a las 4:30pm la mayoría de los días, a las 5pm los miércoles y viernes y a las 5:30pm los domingos. Los horarios pueden variar en feriados y durante la fiesta de septiembre.
   - q: ¿Cuánto tiempo se necesita para recorrer el interior?
     a: Para recorrer la nave y las capillas laterales y ver el Panteón de las Glorias del Norte, calcule entre 30 y 45 minutos. Un vistazo rápido desde el fondo lleva unos diez.
   - q: ¿Qué es la Fiesta del Milagro?

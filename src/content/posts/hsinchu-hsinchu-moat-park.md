@@ -62,16 +62,16 @@ tags:
   - "night view"
 quickAnswer: "Hsinchu Moat Park is a long, narrow green strip that follows the old Qing-era city moat through Hsinchu's East District, a short walk from Hsinchu Station and Yingxi Gate (the East Gate). It is listed as open 24 hours. On weekends it's calmest between 7am and 8am and busiest from 11am to 10pm, so go early if you want the paths to yourself."
 faq:
-  - q: "When is the quietest time to visit Hsinchu Moat Park?"
-    a: "On weekends it's typically calmest between 7am and 8am. Avoid 11am–10pm on Saturdays and Sundays, which is usually the busiest stretch."
-  - q: "How do I get to Hsinchu Moat Park?"
-    a: "Take the TRA to Hsinchu Station and walk up Zhongzheng Road toward Yingxi Gate (the East Gate), roughly ten minutes. From the High Speed Rail, transfer at HSR Hsinchu Station to the TRA Liujia Line into Hsinchu Station."
-  - q: "Is the park open at night?"
-    a: "Google currently lists it as open 24 hours. Sections can still close for maintenance or events, so check before a late visit."
-  - q: "How long should I spend there?"
-    a: "About 45 minutes to an hour for a walk along the moat. Plan half a day if you add Yingxi Gate, the City God Temple food lanes and the Hsinchu Image Museum."
-  - q: "What can I eat nearby?"
-    a: "Walk a few minutes to the lanes around the Hsinchu City God Temple for the city's specialities: rice vermicelli (mifen) and pork meatball soup (gongwan). Most stalls take cash."
+  - q: When is the quietest time to visit Hsinchu Moat Park?
+    a: On weekends it's typically calmest between 7am and 8am. Avoid 11am–10pm on Saturdays and Sundays, which is usually the busiest stretch.
+  - q: How do I get to Hsinchu Moat Park?
+    a: Take the TRA to Hsinchu Station and walk up Zhongzheng Road toward Yingxi Gate (the East Gate), roughly ten minutes. From the High Speed Rail, transfer at HSR Hsinchu Station to the TRA Liujia Line into Hsinchu Station.
+  - q: Is the park open at night?
+    a: Google lists it as open 24 hours. Sections can still close for maintenance or events, so check before a late visit.
+  - q: How long should I spend there?
+    a: About 45 minutes to an hour for a walk along the moat. Plan half a day if you add Yingxi Gate, the City God Temple food lanes and the Hsinchu Image Museum.
+  - q: What can I eat nearby?
+    a: 'Walk a few minutes to the lanes around the Hsinchu City God Temple for the city''s specialities: rice vermicelli (mifen) and pork meatball soup (gongwan). Most stalls take cash.'
 aiGenerated: true
 draft: false
 ---
@@ -107,7 +107,7 @@ Timing is everything on weekends. BestTime's forecast of typical foot traffic pu
 
 The busy stretch is long. From 11am to 10pm on Saturdays and Sundays the paths usually fill with families, couples and people cutting through town. If you only have a weekend afternoon, expect to share the banks and move at the crowd's pace.
 
-Google currently lists the park as open 24 hours. Parks can close sections for maintenance or events, though, so check before planning a late walk.
+Google lists the park as open 24 hours. Parks can close sections for maintenance or events, though, so check before planning a late walk.
 
 ## Sharing the banks with Hsinchu
 

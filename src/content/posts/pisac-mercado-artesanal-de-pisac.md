@@ -45,34 +45,18 @@ place:
 tags:
   - pisac
   - Pisac Market
-quickAnswer: >-
-  Mercado Artesanal de Písac fills the streets around the main plaza of Pisac, a
-  Sacred Valley town about an hour's drive from Cusco, with stalls of alpaca
-  knitwear, ceramics and silver. At the moment it trades 9am–5pm every day. Pair
-  it with the Inca ruins on the ridge above town for a half-day trip.
+quickAnswer: Mercado Artesanal de Písac fills the streets around the main plaza of Pisac, a Sacred Valley town about an hour's drive from Cusco, with stalls of alpaca knitwear, ceramics and silver. It trades 9am–5pm every day. Pair it with the Inca ruins on the ridge above town for a half-day trip.
 faq:
   - q: What are the market's opening hours?
-    a: >-
-      At the moment it is listed as open 9am–5pm every day of the week.
-      Individual stalls set their own pace, so some may pack up early.
+    a: It is listed as open 9am–5pm every day of the week. Individual stalls set their own pace, so some may pack up early.
   - q: How do I get to Pisac from Cusco?
-    a: >-
-      Pisac is about 33 km from Cusco along the Sacred Valley road. Shared
-      colectivos and vans run there, taxis can be hired, and most Sacred Valley
-      day tours stop in town.
+    a: Pisac is about 33 km from Cusco along the Sacred Valley road. Shared colectivos and vans run there, taxis can be hired, and most Sacred Valley day tours stop in town.
   - q: Is Sunday the best day to visit?
-    a: >-
-      Sunday has traditionally been the biggest market day, with more produce
-      and more villagers from the hills. It also draws the most tour groups. A
-      weekday morning is calmer if you want space to browse.
+    a: Sunday has traditionally been the biggest market day, with more produce and more villagers from the hills. It also draws the most tour groups. A weekday morning is calmer if you want space to browse.
   - q: How long should I spend there?
-    a: >-
-      One to two hours covers the market. Add two to three hours if you're also
-      visiting the Pisac Archaeological Park above town.
+    a: One to two hours covers the market. Add two to three hours if you're also visiting the Pisac Archaeological Park above town.
   - q: Can I pay by card?
-    a: >-
-      Plan on cash in Peruvian soles. Small notes help, because many stalls
-      struggle to break large ones.
+    a: Plan on cash in Peruvian soles. Small notes help, because many stalls struggle to break large ones.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-02'

@@ -40,18 +40,18 @@ place:
 tags:
   - "wanaka"
   - "Puzzling World"
-quickAnswer: "Puzzling World in Wanaka is a puzzle and illusion attraction about 2 km east of the town centre on the Wanaka-Luggate Highway. It has a two-level outdoor maze, a run of optical illusion rooms and a café with puzzles on every table. At the moment it opens 9am–5pm every day; give it 2–3 hours, and keep it in mind as Wanaka's go-to plan when the weather turns."
+quickAnswer: Puzzling World in Wanaka is a puzzle and illusion attraction about 2 km east of the town centre on the Wanaka-Luggate Highway. It has a two-level outdoor maze, a run of optical illusion rooms and a café with puzzles on every table. It opens 9am–5pm every day; give it 2–3 hours, and keep it in mind as Wanaka's go-to plan when the weather turns.
 faq:
-  - q: "How long should I spend at Puzzling World?"
-    a: "Plan on 2–3 hours for everything. The Great Maze usually takes 30–60 minutes, the illusion rooms 45–60 minutes, and you'll want time at the café puzzle tables and in the shop."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–5pm every day. Hours can change on holidays, so check the official website before you go, and don't arrive too late in the afternoon or you'll be rushing."
-  - q: "How do I get to Puzzling World from Wanaka town centre?"
-    a: "It's at 188 Wanaka-Luggate Highway, about 2 km east of the lakefront towards Luggate and the airport. It's a few minutes by car with parking on site, or a 25–30 minute walk."
-  - q: "Is it a good rainy-day option?"
-    a: "Yes, the illusion rooms, café and shop are all indoors. The maze is outdoors, though, so bring a jacket. It also gets busier on wet days because so many visitors have the same idea."
-  - q: "What else is nearby?"
-    a: "Warbirds & Wheels and the National Transport and Toy Museum are further along the same highway near Wanaka Airport. Back in town you have the Lake Wānaka lakefront, That Wanaka Tree and the Roys Peak track."
+  - q: How long should I spend at Puzzling World?
+    a: Plan on 2–3 hours for everything. The Great Maze usually takes 30–60 minutes, the illusion rooms 45–60 minutes, and you'll want time at the café puzzle tables and in the shop.
+  - q: What are the opening hours?
+    a: It opens 9am–5pm every day. Hours can change on holidays, so check the official website before you go, and don't arrive too late in the afternoon or you'll be rushing.
+  - q: How do I get to Puzzling World from Wanaka town centre?
+    a: It's at 188 Wanaka-Luggate Highway, about 2 km east of the lakefront towards Luggate and the airport. It's a few minutes by car with parking on site, or a 25–30 minute walk.
+  - q: Is it a good rainy-day option?
+    a: Yes, the illusion rooms, café and shop are all indoors. The maze is outdoors, though, so bring a jacket. It also gets busier on wet days because so many visitors have the same idea.
+  - q: What else is nearby?
+    a: Warbirds & Wheels and the National Transport and Toy Museum are further along the same highway near Wanaka Airport. Back in town you have the Lake Wānaka lakefront, That Wanaka Tree and the Roys Peak track.
 aiGenerated: true
 draft: false
 ---
@@ -99,7 +99,7 @@ Puzzling World is well known, not a quiet find, so a little planning helps. A fe
 
 - **Do the maze first.** It's outdoors and the most tiring part. Get it done while you have energy, then go inside for the rooms.
 - **Mind the weather.** The maze is open to the sky, so pack a jacket. When it rains in Wanaka, everyone suddenly wants an indoor plan, and the illusion rooms get busier as a result.
-- **Arrive early or come later.** Opening is currently 9am. Turning up then usually beats the families and tour groups who come after a morning on the lake.
+- **Arrive early or come later.** Opening is 9am. Turning up then usually beats the families and tour groups who come after a morning on the lake.
 - **Pick your ticket at the desk.** You can usually choose the maze, the illusion rooms or both. Current options and prices are posted at the entrance and on the official website.
 - **Paying is easy.** Cards and EFTPOS are standard in New Zealand. Tipping at the café isn't expected.
 

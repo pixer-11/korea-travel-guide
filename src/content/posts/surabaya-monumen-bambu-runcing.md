@@ -40,18 +40,18 @@ place:
 tags:
   - "surabaya"
   - "viewpoint"
-quickAnswer: "Monumen Bambu Runcing stands on Jalan Panglima Sudirman in Surabaya's central Genteng district: a cluster of giant concrete bamboo spears set among a fountain and flower beds. The grounds are currently listed as open 24 hours and there is no ticket, so 20–30 minutes in the cooler early morning or late afternoon covers it. Pair it with Tugu Pahlawan and the 10 November Museum for a half-day on Surabaya's independence history."
+quickAnswer: 'Monumen Bambu Runcing stands on Jalan Panglima Sudirman in Surabaya''s central Genteng district: a cluster of giant concrete bamboo spears set among a fountain and flower beds. The grounds are listed as open 24 hours and there is no ticket, so 20–30 minutes in the cooler early morning or late afternoon covers it. Pair it with Tugu Pahlawan and the 10 November Museum for a half-day on Surabaya''s independence history.'
 faq:
-  - q: "Where exactly is Monumen Bambu Runcing?"
-    a: "It stands on a planted island in the middle of Jalan Panglima Sudirman, in Embong Kaliasin, Genteng district, central Surabaya. Setting your Grab or Gojek pickup on Jalan Panglima Sudirman beside the monument works well."
-  - q: "When is the best time to visit?"
-    a: "Google currently lists the grounds as open 24 hours, but check before you go. Early morning or late afternoon is most comfortable, because the island has little shade in Surabaya's midday heat. Around 10 November (Heroes' Day), commemorations can change traffic and access."
-  - q: "How long should I spend there?"
-    a: "About 20–30 minutes is enough to walk round the spears, see the fountain and take photographs. Allow longer if you combine it with Tugu Pahlawan and the 10 November Museum."
-  - q: "What does the monument represent?"
-    a: "The concrete spears stand for the sharpened bamboo poles (bambu runcing) that Indonesian fighters carried during the independence struggle, including the Battle of Surabaya that began on 10 November 1945."
-  - q: "What else is nearby?"
-    a: "Tugu Pahlawan and the 10 November Museum, the Monumen Kapal Selam submarine museum, and the colonial-era Jalan Tunjungan are all a short ride away and make an easy half-day loop."
+  - q: Where exactly is Monumen Bambu Runcing?
+    a: It stands on a planted island in the middle of Jalan Panglima Sudirman, in Embong Kaliasin, Genteng district, central Surabaya. Setting your Grab or Gojek pickup on Jalan Panglima Sudirman beside the monument works well.
+  - q: When is the best time to visit?
+    a: Google lists the grounds as open 24 hours, but check before you go. Early morning or late afternoon is most comfortable, because the island has little shade in Surabaya's midday heat. Around 10 November (Heroes' Day), commemorations can change traffic and access.
+  - q: How long should I spend there?
+    a: About 20–30 minutes is enough to walk round the spears, see the fountain and take photographs. Allow longer if you combine it with Tugu Pahlawan and the 10 November Museum.
+  - q: What does the monument represent?
+    a: The concrete spears stand for the sharpened bamboo poles (bambu runcing) that Indonesian fighters carried during the independence struggle, including the Battle of Surabaya that began on 10 November 1945.
+  - q: What else is nearby?
+    a: Tugu Pahlawan and the 10 November Museum, the Monumen Kapal Selam submarine museum, and the colonial-era Jalan Tunjungan are all a short ride away and make an easy half-day loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

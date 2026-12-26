@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: wellington-old-st-paul-s
-srcHash: '0a64f1c7e825'
+srcHash: '1a81f91133da'
 title: 'Old St Paul''s: guía de viaje de Wellington (4.7★)'
 description: 'En el número 34 de Mulgrave Street, en el barrio de Pipitea (Wellington), se alza Old St Paul''s, una iglesia neogótica de madera de la década de 1860, a pocos pasos del Parlamento y de la estación de ferrocarril. Valoración de 4.7★ (834 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Old St Paul's es una iglesia neogótica de madera levantada en la década de 1860. Se encuentra en el 34 de Mulgrave Street, en el barrio de Pipitea (Wellington), a poca distancia a pie del Parlamento y de la estación de ferrocarril de Wellington (Wellington Railway Station). Actualmente abre de 10am–4pm y, los fines de semana, la franja más tranquila va de las 10am a la 1pm. Calcule entre 30 y 60 minutos de visita, algo más si se suma a una visita guiada.
+quickAnswer: Old St Paul's es una iglesia neogótica de madera levantada en la década de 1860. Se encuentra en el 34 de Mulgrave Street, en el barrio de Pipitea (Wellington), a poca distancia a pie del Parlamento y de la estación de ferrocarril de Wellington (Wellington Railway Station). Abre de 10am–4pm y, los fines de semana, la franja más tranquila va de las 10am a la 1pm. Calcule entre 30 y 60 minutos de visita, algo más si se suma a una visita guiada.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Old St Paul's?
     a: Los fines de semana, la calma es mayor entre las 10am y la 1pm. Si llega a la hora de apertura, tendrá muchas posibilidades de disfrutar de la nave prácticamente en solitario.
   - q: ¿Cómo se llega a Old St Paul's, en Wellington?
     a: La iglesia está en el 34 de Mulgrave Street, en Pipitea. Desde la estación de ferrocarril de Wellington se tarda unos pocos minutos a pie, y el Parlamento y el Beehive quedan a un breve paseo hacia el sur. Como en los alrededores apenas hay aparcamiento, resulta más cómodo ir andando o en tren.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre todos los días de 10am–4pm. El horario puede variar según la temporada, y el edificio a veces cierra por bodas, funerales o actos, así que conviene consultar la página de Old St Paul's en el sitio de Heritage New Zealand antes de ir.
+    a: Abre todos los días de 10am–4pm. El horario puede variar según la temporada, y el edificio a veces cierra por bodas, funerales o actos, así que conviene consultar la página de Old St Paul's en el sitio de Heritage New Zealand antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrerla por libre bastan unos 30 minutos. Si se suma a una visita guiada o quiere leer con calma las vidrieras conmemorativas y las placas, cuente con hasta una hora.
   - q: ¿Qué más hay cerca?
@@ -42,7 +42,7 @@ En el barrio gubernamental hay poco aparcamiento, por lo que es preferible llega
 
 Con media hora tendrá suficiente para recorrer la nave, contemplar las vidrieras y sentarse un rato. Si se apunta a una visita guiada, o si desea leer las placas conmemorativas y conocer a fondo la historia del edificio, reserve una hora.
 
-Por ahora abre de 10am–4pm todos los días de la semana. Los edificios históricos modifican su horario a lo largo del año y cierran algunos festivos. Además, al tratarse de una iglesia en activo, puede cerrar al público por bodas o funerales privados. Le recomendamos consultar la página de Old St Paul's en el sitio de Heritage New Zealand el mismo día de la visita.
+Abre de 10am–4pm todos los días de la semana. Los edificios históricos modifican su horario a lo largo del año y cierran algunos festivos. Además, al tratarse de una iglesia en activo, puede cerrar al público por bodas o funerales privados. Le recomendamos consultar la página de Old St Paul's en el sitio de Heritage New Zealand el mismo día de la visita.
 
 Los fines de semana, el momento más tranquilo es entre las 10am y la 1pm, y llegar a la apertura es la mejor manera de tener la nave casi para usted solo. Aun así, la luz de la tarde que entra por las ventanas del lado oeste justifica una segunda visita, siempre que llegue con margen suficiente antes del cierre de las 4pm.
 

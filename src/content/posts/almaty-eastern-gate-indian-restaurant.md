@@ -58,18 +58,18 @@ place:
 tags:
   - "almaty"
   - "local restaurant"
-quickAnswer: "Eastern Gate Indian restaurant is at Shevchenko St 75 in central Almaty. It's a consistently well-rated, mid-range Indian kitchen that currently opens 11am–11pm every day. For an easy table, come between 11am and 4pm at the weekend or after 10pm on any day, which are its typically quietest hours."
+quickAnswer: Eastern Gate Indian restaurant is at Shevchenko St 75 in central Almaty. It's a consistently well-rated, mid-range Indian kitchen that opens 11am–11pm every day. For an easy table, come between 11am and 4pm at the weekend or after 10pm on any day, which are its typically quietest hours.
 faq:
-  - q: "When is the quietest time to visit Eastern Gate Indian restaurant?"
-    a: "It's typically calmest between 10pm and 11pm on weekdays. At weekends, both 11am–4pm and 10pm–11pm are usually quiet. These are typical patterns, not live counts."
-  - q: "What are the opening hours?"
-    a: "It's currently open 11am–11pm every day of the week. Hours can change, so check the current listing before you go, and ask about last orders if you arrive late."
-  - q: "How do I get to Eastern Gate in Almaty?"
-    a: "The restaurant is at Shevchenko St 75 in central Almaty. The simplest option is a Yandex Go ride to \"Shevchenko 75\" (Шевченко 75). The metro line runs a few blocks away, but the stations are spread out."
-  - q: "Is it good for vegetarians?"
-    a: "Yes, more than most Almaty restaurants. Indian menus normally include lentil, paneer and vegetable dishes, while Kazakh cooking centres on meat. Check the menu at the table for specific dishes."
-  - q: "Do I need to book?"
-    a: "For weekend lunch or a late table you can usually just walk in. For dinner, especially Friday or Saturday or with a group, it's worth contacting the restaurant ahead."
+  - q: When is the quietest time to visit Eastern Gate Indian restaurant?
+    a: It's typically calmest between 10pm and 11pm on weekdays. At weekends, both 11am–4pm and 10pm–11pm are usually quiet. These are typical patterns, not live counts.
+  - q: What are the opening hours?
+    a: It's open 11am–11pm every day of the week. Hours can change, so check the current listing before you go, and ask about last orders if you arrive late.
+  - q: How do I get to Eastern Gate in Almaty?
+    a: The restaurant is at Shevchenko St 75 in central Almaty. The simplest option is a Yandex Go ride to "Shevchenko 75" (Шевченко 75). The metro line runs a few blocks away, but the stations are spread out.
+  - q: Is it good for vegetarians?
+    a: Yes, more than most Almaty restaurants. Indian menus normally include lentil, paneer and vegetable dishes, while Kazakh cooking centres on meat. Check the menu at the table for specific dishes.
+  - q: Do I need to book?
+    a: For weekend lunch or a late table you can usually just walk in. For dinner, especially Friday or Saturday or with a group, it's worth contacting the restaurant ahead.
 aiGenerated: true
 draft: false
 ---
@@ -98,7 +98,7 @@ For vegetarians, this matters more than it would in most cities. Kazakh cooking 
 
 ## The weekend lunch window
 
-The restaurant's timing quirk shows up at the weekend. At the moment it opens at 11am, and on Saturdays and Sundays the quietest stretch typically runs from 11am to 4pm. That's a long, unhurried block when most Almaty restaurants are gearing up for their busiest day.
+The restaurant's timing quirk shows up at the weekend. It opens at 11am, and on Saturdays and Sundays the quietest stretch typically runs from 11am to 4pm. That's a long, unhurried block when most Almaty restaurants are gearing up for their busiest day.
 
 Use it. A late weekend lunch here, after a morning at the Green Bazaar or a cable-car ride up Kok-Tobe, means a table without waiting. You can order slowly and share several dishes.
 

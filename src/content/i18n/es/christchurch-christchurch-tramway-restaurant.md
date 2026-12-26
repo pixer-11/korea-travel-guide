@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: christchurch-christchurch-tramway-restaurant
-srcHash: '298c9257a6e9'
+srcHash: '42ffc7312e19'
 title: 'Christchurch Tramway Restaurant: dónde comer (4.7★)'
 description: El Christchurch Tramway Restaurant es un tranvía histórico que ofrece cenas de alta cocina mientras recorre en circuito el centro de Christchurch. El embarque se hace en 111 Worcester Street, en el Christchurch Central City. Con una valoración de 4.7★ (177 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el Christchurch Tramway Restaurant se cena de noche a bordo de un tranvía histórico. Mientras el vehículo recorre en circuito el centro de la ciudad, se sirve un menú de alta cocina. El embarque se hace en 111 Worcester Street, en el Christchurch Central City. Actualmente funciona todas las noches de la semana, de 7:30–10:00 PM, y figura entre las opciones más caras de Christchurch. Conviene reservar con antelación, ya que todas las mesas caben en un único vagón.
+quickAnswer: En el Christchurch Tramway Restaurant se cena de noche a bordo de un tranvía histórico. Mientras el vehículo recorre en circuito el centro de la ciudad, se sirve un menú de alta cocina. El embarque se hace en 111 Worcester Street, en el Christchurch Central City. Funciona todas las noches de la semana, de 7:30–10:00 PM, y figura entre las opciones más caras de Christchurch. Conviene reservar con antelación, ya que todas las mesas caben en un único vagón.
 faq:
   - q: ¿Es necesario reservar con antelación en el Christchurch Tramway Restaurant?
     a: Sí. Todas las mesas están en un único vagón, por lo que las plazas son limitadas. Reserve con antelación en la web oficial de Christchurch Tramway, y con más margen aún si se trata de un fin de semana o de una ocasión especial.
   - q: ¿En qué horario funciona el tranvía con cena?
-    a: Actualmente funciona todas las noches de la semana, de 7:30–10:00 PM. Confirme la hora de salida al reservar, ya que el tranvía sale puntual.
+    a: Funciona todas las noches de la semana, de 7:30–10:00 PM. Confirme la hora de salida al reservar, ya que el tranvía sale puntual.
   - q: ¿Dónde se sube al tranvía?
     a: En 111 Worcester Street, en el Christchurch Central City, a pocos minutos a pie de Cathedral Square. El intercambiador central de autobuses (Bus Interchange), en Lichfield Street, queda unas pocas manzanas al sur.
   - q: ¿Qué se ve desde el tranvía?
@@ -56,7 +56,7 @@ Antes de reservar, consulte el menú y el precio vigentes en la web oficial de C
 
 ## Cómo organizar la velada
 
-Actualmente el servicio funciona todas las noches, de lunes a domingo, de 7:30–10:00 PM. Son unas dos horas y media a bordo, así que es mejor planificar la noche en torno a la cena que intentar encajarla entre otros planes.
+El servicio funciona todas las noches, de lunes a domingo, de 7:30–10:00 PM. Son unas dos horas y media a bordo, así que es mejor planificar la noche en torno a la cena que intentar encajarla entre otros planes.
 
 La estación del año cambia el paisaje. En verano anochece tarde en Christchurch, de modo que si reserva en diciembre o enero verá con luz natural el primer tramo del recorrido. En invierno, en cambio, las calles ya están iluminadas desde el principio. Ambas opciones merecen la pena; simplemente son cenas distintas.
 

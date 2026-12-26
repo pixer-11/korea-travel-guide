@@ -54,16 +54,16 @@ tags:
   - "top attraction"
 quickAnswer: "Wellington Museum stands at 3 Jervois Quay on the Wellington Central waterfront, inside the 1892 Bond Store at the entrance to Queens Wharf. It tells the story of the city and its harbour over several floors, and most visitors spend 1–2 hours there. On weekdays the quietest window is 4pm–5pm. Try to avoid weekends between 11am and 4pm, the museum's busiest stretch."
 faq:
-  - q: "When is the quietest time to visit Wellington Museum?"
-    a: "On weekdays, 4pm–5pm is the quietest hour, though that's the last hour before closing. Try to avoid weekends between 11am and 4pm, the busiest stretch. On a weekend, arriving at the 10am opening is your best bet."
-  - q: "How long should I spend at Wellington Museum?"
-    a: "Plan for 1–2 hours. Allow longer if you want to watch both the Māori legends presentation and the Wahine film in full."
-  - q: "Where is Wellington Museum and how do I get there?"
-    a: "It's at 3 Jervois Quay, Wellington Central, in the 1892 Bond Store at the entrance to Queens Wharf. It's an easy walk along the waterfront from Wellington Railway Station or Lambton Quay, and buses run along Jervois Quay."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–5pm every day. Hours can change through the year and on holidays, so check the official Wellington Museum website before you go."
-  - q: "What else is nearby?"
-    a: "Te Papa Tongarewa is about 15 minutes' walk south along the waterfront, past Frank Kitts Park. Lambton Quay and the Wellington Cable Car to Kelburn and the Botanic Garden are a few minutes inland."
+  - q: When is the quietest time to visit Wellington Museum?
+    a: On weekdays, 4pm–5pm is the quietest hour, though that's the last hour before closing. Try to avoid weekends between 11am and 4pm, the busiest stretch. On a weekend, arriving at the 10am opening is your best bet.
+  - q: How long should I spend at Wellington Museum?
+    a: Plan for 1–2 hours. Allow longer if you want to watch both the Māori legends presentation and the Wahine film in full.
+  - q: Where is Wellington Museum and how do I get there?
+    a: It's at 3 Jervois Quay, Wellington Central, in the 1892 Bond Store at the entrance to Queens Wharf. It's an easy walk along the waterfront from Wellington Railway Station or Lambton Quay, and buses run along Jervois Quay.
+  - q: What are the opening hours?
+    a: It opens 10am–5pm every day. Hours can change through the year and on holidays, so check the official Wellington Museum website before you go.
+  - q: What else is nearby?
+    a: Te Papa Tongarewa is about 15 minutes' walk south along the waterfront, past Frank Kitts Park. Lambton Quay and the Wellington Cable Car to Kelburn and the Botanic Garden are a few minutes inland.
 aiGenerated: true
 draft: false
 ---
@@ -96,7 +96,7 @@ Give this room time and don't rush the screening. Visitors with children may wan
 
 ## Timing your visit around the crowds
 
-The timing here is fairly predictable. At the moment the museum opens 10am–5pm all week. Hours can change through the year and on public holidays, so check the official Wellington Museum site for this month's times before you set off.
+The timing here is fairly predictable. The museum opens 10am–5pm all week. Hours can change through the year and on public holidays, so check the official Wellington Museum site for this month's times before you set off.
 
 On weekdays, 4pm–5pm is the quietest hour. That's useful if you want the Wahine room to yourself, but it's only one hour before closing. Either arrive earlier and save the top floors for the final stretch, or come back on another day for that last hour.
 

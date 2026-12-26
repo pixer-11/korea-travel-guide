@@ -62,38 +62,18 @@ place:
 tags:
   - osaka
   - viewpoint
-quickAnswer: >-
-  Umeda Sky Building in Osaka's Umeda district (Kita Ward) is two 40-storey
-  towers joined at the top by an observatory, with an open-air rooftop deck
-  about 10 minutes' walk from JR Osaka Station. At the moment it opens
-  9:30am–10pm. The quietest times are usually 9pm–10pm on weekdays and 10am–11am
-  or 8pm–10pm on weekends, so avoid weekend afternoons from 1pm to 4pm.
+quickAnswer: Umeda Sky Building in Osaka's Umeda district (Kita Ward) is two 40-storey towers joined at the top by an observatory, with an open-air rooftop deck about 10 minutes' walk from JR Osaka Station. It opens 9:30am–10pm. The quietest times are usually 9pm–10pm on weekdays and 10am–11am or 8pm–10pm on weekends, so avoid weekend afternoons from 1pm to 4pm.
 faq:
   - q: When is the quietest time to visit Umeda Sky Building?
-    a: >-
-      It is usually quietest from 9pm to 10pm on weekdays. At weekends, the calm
-      windows are 10am–11am and 8pm–10pm. Avoid weekends between 1pm and 4pm,
-      when it's busiest.
+    a: It is usually quietest from 9pm to 10pm on weekdays. At weekends, the calm windows are 10am–11am and 8pm–10pm. Avoid weekends between 1pm and 4pm, when it's busiest.
   - q: How do I get there from JR Osaka Station?
-    a: >-
-      Leave from the north side of JR Osaka Station and follow the Sky Building
-      signs. It's about 10 minutes on foot, partly through an underground
-      passage beneath the tracks to Ōyodonaka.
+    a: Leave from the north side of JR Osaka Station and follow the Sky Building signs. It's about 10 minutes on foot, partly through an underground passage beneath the tracks to Ōyodonaka.
   - q: How long should I spend there?
-    a: >-
-      Allow 60–90 minutes. That covers the lift and glass escalator, the
-      enclosed observatory and a full loop of the open-air rooftop. Add time if
-      you plan to eat at Takimi Koji in the basement.
+    a: Allow 60–90 minutes. That covers the lift and glass escalator, the enclosed observatory and a full loop of the open-air rooftop. Add time if you plan to eat at Takimi Koji in the basement.
   - q: Is it open in the evening?
-    a: >-
-      Google currently lists 9:30am–10pm daily. Observatory hours and last entry
-      can change by season and on holidays, so check the official site before a
-      late visit.
+    a: Google lists 9:30am–10pm daily. Observatory hours and last entry can change by season and on holidays, so check the official site before a late visit.
   - q: What is nearby?
-    a: >-
-      Takimi Koji's restaurant lane is in the building's basement. Grand Front
-      Osaka, the Umeda station complex and the HEP Five Ferris wheel are all
-      within walking distance.
+    a: Takimi Koji's restaurant lane is in the building's basement. Grand Front Osaka, the Umeda station complex and the HEP Five Ferris wheel are all within walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-12'
@@ -119,7 +99,7 @@ The ticket price is posted at the counter upstairs and on the official site. All
 
 The building is very popular, and the escalator tube becomes a queue when crowds peak. At weekends, try not to arrive between 1pm and 4pm, when lines are longest. On weekend mornings it's calmest from 10am to 11am, and again from 8pm to 10pm.
 
-On weekdays the quietest stretch is 9pm–10pm. That's also when the city below is fully lit and the rooftop's circular walkway gives an unbroken night panorama. Google currently lists 9:30am–10pm every day, but observatory hours and last entry change through the year and on holidays. Check the official site for this month's times before planning a late visit.
+On weekdays the quietest stretch is 9pm–10pm. That's also when the city below is fully lit and the rooftop's circular walkway gives an unbroken night panorama. Google lists 9:30am–10pm every day, but observatory hours and last entry change through the year and on holidays. Check the official site for this month's times before planning a late visit.
 
 ## Riding up without the scrum
 

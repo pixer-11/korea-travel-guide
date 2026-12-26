@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: byron-bay-bangalow-heritage-house-museum
-srcHash: 'c904d5c11ebe'
+srcHash: 'b7bad8228dfc'
 title: 'Museo Bangalow Heritage House: guía de viaje de Byron Bay'
 description: En el número 4 de Ashton St, en Bangalow, se encuentra el Bangalow Heritage House Museum, dedicado a la historia del pueblo y su comarca. Bangalow es una localidad del interior situada a unos 15–20 minutos en coche de Byron Bay.
-quickAnswer: 'En el número 4 de Ashton St, en Bangalow, se encuentra el Bangalow Heritage House Museum, dedicado a la historia del pueblo y su comarca. Esta localidad del interior queda a unos 15–20 minutos en coche de Byron Bay. El museo solo abre algunos días a la semana: actualmente, de miércoles a viernes de 10am a 2pm y los sábados de 10am a 1pm. De domingo a martes permanece cerrado. Calcule una hora de visita y aproveche después para pasear junto a las fachadas con porche de Byron Street.'
+quickAnswer: 'En el número 4 de Ashton St, en Bangalow, se encuentra el Bangalow Heritage House Museum, dedicado a la historia del pueblo y su comarca. Esta localidad del interior queda a unos 15–20 minutos en coche de Byron Bay. El museo solo abre algunos días a la semana: de miércoles a viernes de 10am a 2pm y los sábados de 10am a 1pm. De domingo a martes permanece cerrado. Calcule una hora de visita y aproveche después para pasear junto a las fachadas con porche de Byron Street.'
 faq:
   - q: ¿Qué horario tiene el Bangalow Heritage House Museum?
-    a: Actualmente abre de miércoles a viernes de 10am a 2pm y los sábados de 10am a 1pm. Domingos, lunes y martes está cerrado. Como el horario puede variar según la temporada y en días festivos, conviene comprobarlo antes de ir.
+    a: Abre de miércoles a viernes de 10am a 2pm y los sábados de 10am a 1pm. Domingos, lunes y martes está cerrado. Como el horario puede variar según la temporada y en días festivos, conviene comprobarlo antes de ir.
   - q: ¿A qué distancia está Bangalow de Byron Bay?
     a: Se encuentra a unos 14 km al suroeste, es decir, a unos 15–20 minutos en coche por Bangalow Road. El transporte público es escaso, así que, si no va a conducir, consulte el planificador de rutas de Transport for NSW.
   - q: ¿Cuánto tiempo hay que dedicar al museo?
     a: A la mayoría de los visitantes les basta con una hora. Si desea conversar con el personal de turno, cuente con algo más de tiempo, y reserve un rato para pasear después por Byron Street.
   - q: ¿Puedo visitarlo el día del mercado de Bangalow?
-    a: El mercado se celebra en domingo, día en que el museo está cerrado actualmente. Si quiere ir en fin de semana, hágalo el sábado por la mañana, entre las 10am y la 1pm.
+    a: El mercado se celebra en domingo, día en que el museo está cerrado. Si quiere ir en fin de semana, hágalo el sábado por la mañana, entre las 10am y la 1pm.
   - q: ¿Dónde se puede aparcar?
     a: El museo está en el 4 de Ashton St, a poca distancia a pie de Byron Street. Entre semana no suele ser difícil aparcar en la calle en el centro del pueblo.
 ---
@@ -38,7 +38,7 @@ Como las exposiciones de los museos pequeños cambian, tómese estos temas como 
 
 ## Cómo organizar la visita en un horario reducido
 
-Los días de apertura sorprenden a casi todo el mundo. Por ahora, el museo abre los miércoles, jueves y viernes de 10am a 2pm, y los sábados de 10am a 1pm. Domingos, lunes y martes permanece cerrado.
+Los días de apertura sorprenden a casi todo el mundo. El museo abre los miércoles, jueves y viernes de 10am a 2pm, y los sábados de 10am a 1pm. Domingos, lunes y martes permanece cerrado.
 
 Esto significa que el concurrido mercado de Bangalow (Bangalow Market), que se celebra un domingo al mes en el recinto ferial, coincide con un día de cierre. En fin de semana, la mejor opción es el sábado por la mañana. Llegue antes del mediodía, ya que ese día se cierra una hora antes que entre semana.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sighnaghi-signagi-st-george-basilica
-srcHash: '19aafae56239'
+srcHash: '0c23aec9489f'
 title: 'Basílica de San Jorge de Signagi: guía de viaje de Sighnaghi'
 description: En lo alto de la colina de Sighnaghi, en Kajetia, se alza la basílica de San Jorge, una pequeña iglesia ortodoxa georgiana que goza de valoraciones excelentes de forma constante y recibe muchos menos visitantes que el cercano monasterio de Bodbe.
-quickAnswer: En lo alto de la colina de Sighnaghi, en Kajetia, se alza la basílica de San Jorge, una pequeña iglesia ortodoxa georgiana que goza de valoraciones excelentes de forma constante y recibe muchos menos visitantes que el cercano monasterio de Bodbe. Su horario actual es de 10am–4:30pm entre semana, de 10am–5:30pm los sábados y de 9am–5pm los domingos. Basta con dedicarle entre 20 y 30 minutos. Conviene acudir con ropa recatada y aprovechar para recorrer las murallas de la ciudad.
+quickAnswer: En lo alto de la colina de Sighnaghi, en Kajetia, se alza la basílica de San Jorge, una pequeña iglesia ortodoxa georgiana que goza de valoraciones excelentes de forma constante y recibe muchos menos visitantes que el cercano monasterio de Bodbe. Su horario es de 10am–4:30pm entre semana, de 10am–5:30pm los sábados y de 9am–5pm los domingos. Basta con dedicarle entre 20 y 30 minutos. Conviene acudir con ropa recatada y aprovechar para recorrer las murallas de la ciudad.
 faq:
   - q: ¿Cuál es el horario de la basílica de San Jorge de Signagi?
-    a: Por ahora abre de lunes a viernes de 10am–4:30pm, el sábado de 10am–5:30pm y el domingo de 9am–5pm. Como el horario de las iglesias cambia a lo largo del año y en torno a las festividades religiosas, conviene confirmarlo antes del viaje.
+    a: Abre de lunes a viernes de 10am–4:30pm, el sábado de 10am–5:30pm y el domingo de 9am–5pm. Como el horario de las iglesias cambia a lo largo del año y en torno a las festividades religiosas, conviene confirmarlo antes del viaje.
   - q: ¿Cómo se llega a Sighnaghi desde Tiflis?
     a: Sighnaghi está a unas dos horas en coche al este de Tiflis. Las marshrutkas salen de la zona de la estación de autobuses de Samgori, junto a la estación de metro del mismo nombre (Línea 1). Muchos visitantes optan, en cambio, por contratar un conductor privado o por apuntarse a una ruta de vinos por Kajetia.
   - q: ¿Qué ropa debo llevar para visitar la iglesia?
@@ -57,7 +57,7 @@ Durante los oficios no deben tomarse fotografías de los fieles ni del sacerdote
 
 ## Cuándo ir
 
-El horario varía según el día de la semana. Por ahora, la iglesia abre de lunes a viernes de 10am–4:30pm. El sábado cierra más tarde, a las 5:30pm, mientras que el domingo abre antes, a las 9am, y cierra a las 5pm.
+El horario varía según el día de la semana. La iglesia abre de lunes a viernes de 10am–4:30pm. El sábado cierra más tarde, a las 5:30pm, mientras que el domingo abre antes, a las 9am, y cierra a las 5pm.
 
 El domingo por la mañana es cuando hay más posibilidades de asistir a la liturgia y escuchar sus cantos sin acompañamiento instrumental. Es el momento de mayor recogimiento y, por eso mismo, el que exige más discreción. Entre semana, si llega poco después de las 10am, se adelantará a las excursiones de un día desde Tiflis, que suelen alcanzar la ciudad más avanzada la mañana.
 

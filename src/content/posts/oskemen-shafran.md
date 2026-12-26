@@ -1,6 +1,6 @@
 ---
 title: "Shafran: Where to Eat in Oskemen (4.5★)"
-description: "Shafran is a mid-range, consistently well-rated restaurant at Protozanov St 129/1 in Oskemen (Ust-Kamenogorsk), East Kazakhstan, and it currently stays open from noon until 1am, or 2am on Fridays and Saturdays."
+description: Shafran is a mid-range, consistently well-rated restaurant at Protozanov St 129/1 in Oskemen (Ust-Kamenogorsk), East Kazakhstan, and it stays open from noon until 1am, or 2am on Fridays and Saturdays.
 country: "Kazakhstan"
 region: "Oskemen"
 category: "restaurant"
@@ -60,18 +60,18 @@ place:
 tags:
   - "oskemen"
   - "local restaurant"
-quickAnswer: "Shafran is a mid-range, consistently well-rated restaurant at Protozanov St 129/1 in Oskemen (Ust-Kamenogorsk), East Kazakhstan, and it currently stays open from noon until 1am, or 2am on Fridays and Saturdays. It's usually calmest between 12pm and 1pm and again between 10pm and 11pm. On weekends, try to avoid 4pm–7pm."
+quickAnswer: Shafran is a mid-range, consistently well-rated restaurant at Protozanov St 129/1 in Oskemen (Ust-Kamenogorsk), East Kazakhstan, and it stays open from noon until 1am, or 2am on Fridays and Saturdays. It's usually calmest between 12pm and 1pm and again between 10pm and 11pm. On weekends, try to avoid 4pm–7pm.
 faq:
-  - q: "When is the quietest time to visit Shafran?"
-    a: "It's typically calmest between 12pm and 1pm and between 10pm and 11pm, on both weekdays and weekends. Try not to arrive on a weekend between 4pm and 7pm, which is the busiest stretch."
-  - q: "What are Shafran's opening hours?"
-    a: "At the moment it opens at noon every day and closes at 1am, or at 2am on Fridays and Saturdays. Check Google Maps or 2GIS before a holiday visit."
-  - q: "How do I get to Shafran in Oskemen?"
-    a: "Search Protozanov St 129/1 in 2GIS or order a Yandex Go taxi. Give the driver the full building number, including the \"/1\"."
-  - q: "Is the menu in English, and can I pay by card?"
-    a: "Expect Russian or Kazakh, so a translation app's camera mode helps. Cards are widely accepted in Kazakhstan, but keep some tenge as a backup, and check the bill for a service charge before tipping."
-  - q: "What can I combine with a meal at Shafran?"
-    a: "Walk the Irtysh embankment near where the Ulba River joins it, or visit the East Kazakhstan Regional Ethnographic Museum earlier in the day."
+  - q: When is the quietest time to visit Shafran?
+    a: It's typically calmest between 12pm and 1pm and between 10pm and 11pm, on both weekdays and weekends. Try not to arrive on a weekend between 4pm and 7pm, which is the busiest stretch.
+  - q: What are Shafran's opening hours?
+    a: It opens at noon every day and closes at 1am, or at 2am on Fridays and Saturdays. Check Google Maps or 2GIS before a holiday visit.
+  - q: How do I get to Shafran in Oskemen?
+    a: Search Protozanov St 129/1 in 2GIS or order a Yandex Go taxi. Give the driver the full building number, including the "/1".
+  - q: Is the menu in English, and can I pay by card?
+    a: Expect Russian or Kazakh, so a translation app's camera mode helps. Cards are widely accepted in Kazakhstan, but keep some tenge as a backup, and check the bill for a service charge before tipping.
+  - q: What can I combine with a meal at Shafran?
+    a: Walk the Irtysh embankment near where the Ulba River joins it, or visit the East Kazakhstan Regional Ethnographic Museum earlier in the day.
 aiGenerated: true
 draft: false
 ---
@@ -84,7 +84,7 @@ Few visitors know about it. Oskemen gets few international travellers, and most 
 
 ## Timing your table
 
-The opening hours are generous. At the moment Shafran opens at noon every day and closes at 1am. On Fridays and Saturdays it stays open until 2am. Before you go on a public holiday, check the hours on Google Maps or 2GIS, because schedules can change.
+The opening hours are generous. Shafran opens at noon every day and closes at 1am. On Fridays and Saturdays it stays open until 2am. Before you go on a public holiday, check the hours on Google Maps or 2GIS, because schedules can change.
 
 According to the typical crowd forecast:
 

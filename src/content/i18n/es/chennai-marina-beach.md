@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chennai-marina-beach
-srcHash: 'b5b2125ce6c1'
+srcHash: '3abea57e4011'
 title: 'Playa Marina: guía de viaje de Chennai (4.4★)'
 description: La playa Marina (Marina Beach) se extiende a lo largo de Kamarajar Salai, en el barrio de Triplicane, en Chennai. Con una valoración de 4.4★ (24,567 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: La playa Marina (Marina Beach) se extiende a lo largo de Kamarajar Salai, en el barrio de Triplicane, en Chennai. Es un arenal amplio y llano junto al golfo de Bengala. La gente no acude a bañarse, sino a disfrutar de la brisa marina, de los carritos de comida y de los monumentos conmemorativos del paseo. Según Google, el horario actual es de 7am–7pm, así que lo ideal es venir en las primeras horas tras la apertura, cuando hace más fresco, o a última hora de la tarde. No se meta en el agua, porque aquí las corrientes son muy fuertes.
+quickAnswer: La playa Marina (Marina Beach) se extiende a lo largo de Kamarajar Salai, en el barrio de Triplicane, en Chennai. Es un arenal amplio y llano junto al golfo de Bengala. La gente no acude a bañarse, sino a disfrutar de la brisa marina, de los carritos de comida y de los monumentos conmemorativos del paseo. Según Google, el horario es de 7am–7pm, así que lo ideal es venir en las primeras horas tras la apertura, cuando hace más fresco, o a última hora de la tarde. No se meta en el agua, porque aquí las corrientes son muy fuertes.
 faq:
   - q: ¿Se puede nadar en la playa Marina?
     a: No. Las fuertes corrientes de resaca hacen que el mar sea peligroso, por lo que el baño está prohibido. La policía y los socorristas vigilan la orilla. Los vecinos, como mucho, se mojan los pies donde rompen las olas.
   - q: ¿Cuál es el horario de la playa Marina?
-    a: Según Google, actualmente abre todos los días de 7am–7pm. Como el horario de los espacios públicos puede variar, conviene confirmarlo en el lugar si piensa ir cerca de la hora de apertura o de cierre.
+    a: Según Google, abre todos los días de 7am–7pm. Como el horario de los espacios públicos puede variar, conviene confirmarlo en el lugar si piensa ir cerca de la hora de apertura o de cierre.
   - q: ¿Cómo se llega a la playa Marina en tren?
     a: Tome la línea de cercanías MRTS hasta la estación de Chepauk, de Thiruvallikeni (Triplicane) o de Light House. Desde cualquiera de ellas se tarda entre 10–15 minutos a pie hacia el este hasta la arena, según la parte de la playa que quiera visitar.
   - q: ¿Cuánto tiempo conviene dedicar a la playa Marina?
@@ -77,7 +77,7 @@ Puede aprovechar la excursión para visitar el templo de Parthasarathy, en Tripl
 
 ## Cuándo ir
 
-Según Google, la playa abre actualmente todos los días de 7am–7pm. Como los horarios de espacios públicos como este pueden cambiar, confírmelos en el lugar si piensa ir justo a la apertura o al cierre. Dentro de ese horario, las primeras horas de la mañana son las más frescas; es entonces cuando corredores y paseantes recorren el paseo antes de que apriete el calor.
+Según Google, la playa abre todos los días de 7am–7pm. Como los horarios de espacios públicos como este pueden cambiar, confírmelos en el lugar si piensa ir justo a la apertura o al cierre. Dentro de ese horario, las primeras horas de la mañana son las más frescas; es entonces cuando corredores y paseantes recorren el paseo antes de que apriete el calor.
 
 A última hora de la tarde sopla la brisa marina y los carritos funcionan a pleno rendimiento. Entre abril y junio, los meses más calurosos, el mediodía en la arena descubierta resulta agotador. El monzón del nordeste, aproximadamente de octubre a diciembre, puede traer lluvias intensas y mar agitado.
 

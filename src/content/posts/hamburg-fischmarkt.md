@@ -1,6 +1,6 @@
 ---
 title: "Fischmarkt: Hamburg Travel Guide (4.5★)"
-description: Fischmarkt in Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only, currently from 5:00 to 9:30 AM, and it is closed the rest of the week. 4.5★ (2,542 reviews). What visitors say, hours, and tips.
+description: Fischmarkt in Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only, from 5:00 to 9:30 AM, and it is closed the rest of the week. 4.5★ (2,542 reviews). What visitors say, hours, and tips.
 country: "Germany"
 region: "Hamburg"
 category: "hidden-gem"
@@ -41,18 +41,18 @@ place:
 tags:
   - "hamburg"
   - "local market"
-quickAnswer: "Fischmarkt in Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only, currently from 5:00 to 9:30 AM, and it is closed the rest of the week. Get there by 7am for a fish roll, a look at the stalls and the brick auction hall, then walk off along the Elbe before the stalls pack up."
+quickAnswer: Fischmarkt in Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only, from 5:00 to 9:30 AM, and it is closed the rest of the week. Get there by 7am for a fish roll, a look at the stalls and the brick auction hall, then walk off along the Elbe before the stalls pack up.
 faq:
-  - q: "When is Hamburg's Fischmarkt open?"
-    a: "Only on Sundays. At the moment it runs from 5:00 to 9:30 AM and is closed Monday to Saturday. In past years the winter start has been later than the summer one, so check the official Hamburg site for this month's hours."
-  - q: "How do I get to the Fischmarkt by public transport?"
-    a: "Take the S-Bahn to Reeperbahn or Königstraße and walk about 10 minutes downhill. Or take the U3 to Landungsbrücken and walk 15 minutes west along the Elbe. HADAG ferry line 62 also stops at the Altona (Fischmarkt) pier."
-  - q: "What should I eat there?"
-    a: "A Fischbrötchen, a bread roll filled with fish. Choose Bismarckhering, Matjes, Backfisch or North Sea shrimp. Smoked eel is the traditional thing to take home."
-  - q: "How long should I plan to spend?"
-    a: "About two hours. That's enough for the stalls, a fish roll, the market criers and a look inside the 1896 Fischauktionshalle."
-  - q: "What's nearby afterwards?"
-    a: "Walk east to the Landungsbrücken piers and the Old Elbe Tunnel, or west along the river to Övelgönne's beach. The Reeperbahn is a few minutes uphill."
+  - q: When is Hamburg's Fischmarkt open?
+    a: Only on Sundays. It runs from 5:00 to 9:30 AM and is closed Monday to Saturday. In past years the winter start has been later than the summer one, so check the official Hamburg site for this month's hours.
+  - q: How do I get to the Fischmarkt by public transport?
+    a: Take the S-Bahn to Reeperbahn or Königstraße and walk about 10 minutes downhill. Or take the U3 to Landungsbrücken and walk 15 minutes west along the Elbe. HADAG ferry line 62 also stops at the Altona (Fischmarkt) pier.
+  - q: What should I eat there?
+    a: A Fischbrötchen, a bread roll filled with fish. Choose Bismarckhering, Matjes, Backfisch or North Sea shrimp. Smoked eel is the traditional thing to take home.
+  - q: How long should I plan to spend?
+    a: About two hours. That's enough for the stalls, a fish roll, the market criers and a look inside the 1896 Fischauktionshalle.
+  - q: What's nearby afterwards?
+    a: Walk east to the Landungsbrücken piers and the Old Elbe Tunnel, or west along the river to Övelgönne's beach. The Reeperbahn is a few minutes uphill.
 aiGenerated: true
 draft: false
 ---
@@ -90,7 +90,7 @@ Early hours and loud sellers: how to keep up.
 
 ## Getting there and onwards
 
-Plan around a Sunday-only, early-morning slot. Google currently lists Sunday 5:00–9:30 AM. In past years the winter start has been later than the summer one, so check the official Hamburg site for this month's hours.
+Plan around a Sunday-only, early-morning slot. Google lists Sunday 5:00–9:30 AM. In past years the winter start has been later than the summer one, so check the official Hamburg site for this month's hours.
 
 - **S-Bahn:** Reeperbahn or Königstraße stations, each about a 10-minute walk downhill to the water.
 - **U-Bahn:** Landungsbrücken (U3), then a 15-minute walk west along the Elbe promenade.

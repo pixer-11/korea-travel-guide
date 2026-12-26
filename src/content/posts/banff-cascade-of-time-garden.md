@@ -45,39 +45,18 @@ place:
 tags:
   - banff
   - park
-quickAnswer: >-
-  Cascade of Time Garden sits at the south end of Banff Avenue in Banff, just
-  across the Bow River Bridge behind the stone Park Administration Building,
-  about a 10-minute walk from downtown. It is currently open 8am–11pm, but hours
-  can shift with the season, so check before a late visit. Give it 30–60
-  minutes, ideally in summer when the terraces are in bloom.
+quickAnswer: Cascade of Time Garden sits at the south end of Banff Avenue in Banff, just across the Bow River Bridge behind the stone Park Administration Building, about a 10-minute walk from downtown. It is open 8am–11pm, but hours can shift with the season, so check before a late visit. Give it 30–60 minutes, ideally in summer when the terraces are in bloom.
 faq:
   - q: Where exactly is Cascade of Time Garden in Banff?
-    a: >-
-      It's on Cave Avenue at the south end of Banff Avenue, just across the Bow
-      River Bridge. It surrounds the stone Banff Park Administration Building,
-      about a 10–15 minute walk from downtown.
+    a: It's on Cave Avenue at the south end of Banff Avenue, just across the Bow River Bridge. It surrounds the stone Banff Park Administration Building, about a 10–15 minute walk from downtown.
   - q: What are the opening hours?
-    a: >-
-      Right now it's listed as open 8am–11pm daily. Garden hours can change with
-      the season, so check the Parks Canada site before planning a very early or
-      late visit.
+    a: It's listed as open 8am–11pm daily. Garden hours can change with the season, so check the Parks Canada site before planning a very early or late visit.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30–60 minutes walking the terraces and sitting by the
-      water. Leave more time if you're adding Cave and Basin or the Bow River
-      trail nearby.
+    a: Most visitors spend 30–60 minutes walking the terraces and sitting by the water. Leave more time if you're adding Cave and Basin or the Bow River trail nearby.
   - q: When is the best time of year to visit?
-    a: >-
-      July and August are best for flowers, and September brings autumn colour
-      and clear mountain views. In winter the garden is under snow, though the
-      stone terraces and Cascade Mountain view are still there.
+    a: July and August are best for flowers, and September brings autumn colour and clear mountain views. In winter the garden is under snow, though the stone terraces and Cascade Mountain view are still there.
   - q: Can I park near the garden?
-    a: >-
-      Parking near downtown Banff is limited in summer, and the rules change, so
-      check the Town of Banff website or the signs at each lot. Walking from
-      Banff Avenue or taking Roam Transit is usually easier. You need a Parks
-      Canada pass to stop anywhere in the park.
+    a: Parking near downtown Banff is limited in summer, and the rules change, so check the Town of Banff website or the signs at each lot. Walking from Banff Avenue or taking Roam Transit is usually easier. You need a Parks Canada pass to stop anywhere in the park.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-23'

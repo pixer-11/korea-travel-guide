@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hurghada-hurghada-museum
-srcHash: 'a2b8c4a5edf2'
+srcHash: '47786c2789de'
 title: 'Museo de Hurghada: guía de viaje (4.4★)'
 description: El Museo de Hurghada, situado en El-Nasr, es el museo de antigüedades de esta ciudad turística y reúne piezas egipcias que abarcan desde la época faraónica hasta la islámica. Con una valoración de 4.4★ (1,962 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En El-Nasr, en Hurghada, se encuentra el museo de antigüedades de esta ciudad turística, cuyas piezas recorren la historia de Egipto desde la época faraónica hasta la islámica. Actualmente abre en dos turnos diarios, de 10am a 1pm y de 5 a 10pm. Los fines de semana, la franja más tranquila es la de 9pm a 10pm.
+quickAnswer: En El-Nasr, en Hurghada, se encuentra el museo de antigüedades de esta ciudad turística, cuyas piezas recorren la historia de Egipto desde la época faraónica hasta la islámica. Abre en dos turnos diarios, de 10am a 1pm y de 5 a 10pm. Los fines de semana, la franja más tranquila es la de 9pm a 10pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Hurghada?
     a: Los fines de semana suele haber menos gente entre las 9pm y las 10pm. Conviene evitar las franjas de 11am a 1pm y de 5pm a 8pm, que suelen ser las de mayor afluencia. No hay previsiones disponibles para los días laborables.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días en dos turnos, de 10am a 1pm y de 5pm a 10pm, y permanece cerrado entre la 1pm y las 5pm. Como el horario puede variar según la temporada y en días festivos, consulte la información oficial antes de ir.
+    a: Abre todos los días en dos turnos, de 10am a 1pm y de 5pm a 10pm, y permanece cerrado entre la 1pm y las 5pm. Como el horario puede variar según la temporada y en días festivos, consulte la información oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con 1–1.5 horas aproximadamente podrá recorrer las salas con calma.
   - q: ¿Cómo se llega al Museo de Hurghada?
@@ -34,7 +34,7 @@ La dirección es El-Nasr, Hurghada 1. El museo no está en la franja de complejo
 - Mediante una aplicación de transporte, con la que se evita regatear
 - Con un paquete contratado en el mostrador de excursiones, a menudo combinado con una visita por la ciudad
 
-El horario es lo que más sorprende a los visitantes. Según Google, el museo abre actualmente todos los días en dos turnos, **de 10am a 1pm y de 5pm a 10pm**, y entre uno y otro permanece cerrado. Si llega fuera de esas franjas, podría tener que esperar varias horas hasta la siguiente apertura.
+El horario es lo que más sorprende a los visitantes. Según Google, el museo abre todos los días en dos turnos, **de 10am a 1pm y de 5pm a 10pm**, y entre uno y otro permanece cerrado. Si llega fuera de esas franjas, podría tener que esperar varias horas hasta la siguiente apertura.
 
 Los horarios de los museos pueden cambiar según la temporada y en días festivos, por lo que le recomendamos consultar la información oficial del mes en curso antes de ir.
 

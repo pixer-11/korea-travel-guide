@@ -39,16 +39,16 @@ tags:
   - "top attraction"
 quickAnswer: SOHO Square Sharm El Sheikh is an open-air entertainment plaza in the hotel strip north of Naama Bay, close to the airport, with fountains, restaurants, lounges and an ice rink. It opens 1pm–3am every day, and it's at its best after sunset, when the fountains and lit restaurant terraces take over. Plan on two to three hours and take a taxi or your hotel shuttle.
 faq:
-  - q: "What are SOHO Square's opening hours?"
-    a: "At the moment it opens 1pm–3am every day of the week. Hours can change, so check before a late visit."
-  - q: "When is the best time to visit SOHO Square?"
-    a: "After sunset. The fountains are lit and set to music in the evening, and the restaurant terraces are at their liveliest. Ask your hotel or the square for current show times."
-  - q: "How do I get to SOHO Square from Naama Bay?"
-    a: "Take a taxi and agree the fare before you get in, or use your hotel's evening shuttle if it runs one. It's north of Naama Bay in the resort strip towards Sharks Bay and the airport."
-  - q: "How long should I spend at SOHO Square?"
-    a: "Two to three hours covers dinner, the fountain show and a walk around. Add time if you plan to use the ice rink."
-  - q: "Is SOHO Square good for families?"
-    a: "Yes. The ice rink, the fountains and the open plaza make it a popular family evening out. The main square stays relaxed and casual."
+  - q: What are SOHO Square's opening hours?
+    a: It opens 1pm–3am every day of the week. Hours can change, so check before a late visit.
+  - q: When is the best time to visit SOHO Square?
+    a: After sunset. The fountains are lit and set to music in the evening, and the restaurant terraces are at their liveliest. Ask your hotel or the square for current show times.
+  - q: How do I get to SOHO Square from Naama Bay?
+    a: Take a taxi and agree the fare before you get in, or use your hotel's evening shuttle if it runs one. It's north of Naama Bay in the resort strip towards Sharks Bay and the airport.
+  - q: How long should I spend at SOHO Square?
+    a: Two to three hours covers dinner, the fountain show and a walk around. Add time if you plan to use the ice rink.
+  - q: Is SOHO Square good for families?
+    a: Yes. The ice rink, the fountains and the open plaza make it a popular family evening out. The main square stays relaxed and casual.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -56,7 +56,7 @@ updatedDate: '2026-12-25'
 
 ## A square that wakes up late
 
-SOHO Square opens when the beach crowd is still under parasols. At the moment the gates open at 1pm and stay open until 3am, every day of the week. That schedule tells you what the place is for. It's an evening destination that happens to be open in the afternoon.
+SOHO Square opens when the beach crowd is still under parasols. The gates open at 1pm and stay open until 3am, every day of the week. That schedule tells you what the place is for. It's an evening destination that happens to be open in the afternoon.
 
 The layout is simple. A paved central plaza with fountains sits at the middle. Restaurants, cafés and lounges ring it with outdoor seating facing the water. The Sinai mountains stand behind the low buildings, and the whole thing was planned as a resort leisure complex rather than a town square that grew up over centuries.
 

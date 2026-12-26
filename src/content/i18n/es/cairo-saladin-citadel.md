@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cairo-saladin-citadel
-srcHash: '4eb0ca5bd297'
+srcHash: 'd1fe1a9803a9'
 title: 'Ciudadela de Saladino: guía de viaje de El Cairo (4.6★)'
-description: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Su horario actual es de 8am–5pm. Con 4.6★ y 37,076 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Su horario actual es de 8am–5pm. Lo más tranquilo suele ser la franja de 8am–9am y la de 4pm–5pm. Conviene evitar los fines de semana entre las 10am y las 3pm. Para recorrer la Mezquita de Muhammad Ali, las mezquitas más antiguas y las murallas occidentales, calcule unas 2–3 horas.
+description: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Su horario es de 8am–5pm. Con 4.6★ y 37,076 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
+quickAnswer: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Su horario es de 8am–5pm. Lo más tranquilo suele ser la franja de 8am–9am y la de 4pm–5pm. Conviene evitar los fines de semana entre las 10am y las 3pm. Para recorrer la Mezquita de Muhammad Ali, las mezquitas más antiguas y las murallas occidentales, calcule unas 2–3 horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Ciudadela de Saladino?
     a: Tanto entre semana como en fin de semana, las horas más tranquilas suelen ser de 8am–9am y de 4pm–5pm. Procure no llegar un fin de semana entre las 10am y las 3pm, cuando se concentra la mayor afluencia.
@@ -57,7 +57,7 @@ Ninguna estación de metro queda a una distancia cómoda a pie, y la subida desd
 
 Si ya está recorriendo El Cairo islámico, lo ideal es subir en coche y bajar después a pie. Desde la Mezquita del Sultán Hasán, un conductor le dejará en la puerta en pocos minutos. En hora punta el tráfico de Salah Salem puede volverse muy lento, así que calcule margen suficiente antes del cierre.
 
-Actualmente el recinto abre de 8am–5pm todos los días de la semana. Los horarios de los monumentos egipcios cambian según la temporada y en algunos días festivos, por lo que conviene consultar los de este mes en la web oficial del Ministerio de Turismo y Antigüedades.
+El recinto abre de 8am–5pm todos los días de la semana. Los horarios de los monumentos egipcios cambian según la temporada y en algunos días festivos, por lo que conviene consultar los de este mes en la web oficial del Ministerio de Turismo y Antigüedades.
 
 ## Zapatos, pañuelos y la apertura de las 8am
 

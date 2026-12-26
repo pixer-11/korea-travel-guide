@@ -36,18 +36,18 @@ place:
 tags:
   - "hurghada"
   - "historic site"
-quickAnswer: "Saint Shenouda Coptic Orthodox Church is a working Coptic church on El-Lewaa Salman Mazhar street in Hurghada, a short taxi ride from the resort strip and often paired with Al Mina Mosque on city tours. At the moment it opens from 7am to midnight on most days but closes at noon on Thursdays. Allow 30–45 minutes, dress modestly, and come outside service times if you want to look around quietly."
+quickAnswer: Saint Shenouda Coptic Orthodox Church is a working Coptic church on El-Lewaa Salman Mazhar street in Hurghada, a short taxi ride from the resort strip and often paired with Al Mina Mosque on city tours. It opens from 7am to midnight on most days but closes at noon on Thursdays. Allow 30–45 minutes, dress modestly, and come outside service times if you want to look around quietly.
 faq:
-  - q: "What are the opening hours of Saint Shenouda Coptic Orthodox Church?"
-    a: "It currently opens 7am to midnight Friday through Wednesday and closes at 12pm (noon) on Thursdays. Hours can shift around feasts and Holy Week, so check before going."
-  - q: "What should I wear to visit?"
-    a: "Cover your shoulders and knees, and avoid beachwear. A light scarf is useful. Women can cover their hair if they wish, but visitors aren't required to."
-  - q: "How long should I spend there?"
-    a: "30–45 minutes is enough to see the icons and the iconostasis. Stay longer if you join a liturgy, which happens mainly on Friday and Sunday mornings."
-  - q: "How do I get there from the Hurghada resorts?"
-    a: "Take a taxi or a ride-hailing app and give the driver the plus code 7R38+P98, El-Lewaa Salman Mazhar. Many half-day city tours also stop here with Al Mina Mosque."
-  - q: "Can I take photos inside?"
-    a: "Usually you can, but ask first, never use flash, and don't photograph people praying. During services, follow whatever the parish staff tell you."
+  - q: What are the opening hours of Saint Shenouda Coptic Orthodox Church?
+    a: It opens 7am to midnight Friday through Wednesday and closes at 12pm (noon) on Thursdays. Hours can shift around feasts and Holy Week, so check before going.
+  - q: What should I wear to visit?
+    a: Cover your shoulders and knees, and avoid beachwear. A light scarf is useful. Women can cover their hair if they wish, but visitors aren't required to.
+  - q: How long should I spend there?
+    a: 30–45 minutes is enough to see the icons and the iconostasis. Stay longer if you join a liturgy, which happens mainly on Friday and Sunday mornings.
+  - q: How do I get there from the Hurghada resorts?
+    a: Take a taxi or a ride-hailing app and give the driver the plus code 7R38+P98, El-Lewaa Salman Mazhar. Many half-day city tours also stop here with Al Mina Mosque.
+  - q: Can I take photos inside?
+    a: Usually you can, but ask first, never use flash, and don't photograph people praying. During services, follow whatever the parish staff tell you.
 aiGenerated: true
 draft: false
 ---
@@ -83,7 +83,7 @@ From the hotels along Sheraton Road or further south, a local taxi or a ride-hai
 
 Check today's hours first. They are short on one day of the week.
 
-According to the schedule Google currently shows, it opens 7am to midnight Friday through Wednesday. On Thursdays it closes at 12pm (noon). Hours can change around major feasts, Holy Week and Christmas (7 January in the Coptic calendar), so check on the day if your dates fall near one.
+According to the schedule Google shows, it opens 7am to midnight Friday through Wednesday. On Thursdays it closes at 12pm (noon). Hours can change around major feasts, Holy Week and Christmas (7 January in the Coptic calendar), so check on the day if your dates fall near one.
 
 In Egypt, Friday and Sunday are the main liturgy days, with services in the morning. If you'd like to look around rather than worship, a weekday morning or late afternoon usually gives you more room. If you'd like to experience a liturgy, a Friday or Sunday morning is when one is most likely. Stand quietly at the back and stay as long as you like.
 

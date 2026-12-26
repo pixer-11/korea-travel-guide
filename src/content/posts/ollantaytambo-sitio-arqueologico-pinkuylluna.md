@@ -45,36 +45,18 @@ place:
 tags:
   - ollantaytambo
   - top attraction
-quickAnswer: >-
-  Sitio arqueológico Pinkuylluna is the Inca storehouse ruin on the mountain
-  right above Ollantaytambo town, reached by a steep stone path that starts off
-  Calle Lares near the main plaza. It's currently open 7:30am–4:30pm, so start
-  your climb by mid-afternoon at the latest. Allow 1–2 hours return to walk up,
-  look across at the fortress and come back down.
+quickAnswer: Sitio arqueológico Pinkuylluna is the Inca storehouse ruin on the mountain right above Ollantaytambo town, reached by a steep stone path that starts off Calle Lares near the main plaza. It's open 7:30am–4:30pm, so start your climb by mid-afternoon at the latest. Allow 1–2 hours return to walk up, look across at the fortress and come back down.
 faq:
   - q: Where does the Pinkuylluna trail start?
-    a: >-
-      On Calle Lares, a narrow street running up from Ollantaytambo's Plaza de
-      Armas, near Pottery Eduardo Huaman at number 659. Look for a small gate
-      between the houses.
+    a: On Calle Lares, a narrow street running up from Ollantaytambo's Plaza de Armas, near Pottery Eduardo Huaman at number 659. Look for a small gate between the houses.
   - q: How long does the Pinkuylluna hike take?
-    a: >-
-      Allow 1–2 hours return. Most people reach the main storehouse terraces in
-      20–40 minutes of steep climbing, and the way down takes almost as long.
+    a: Allow 1–2 hours return. Most people reach the main storehouse terraces in 20–40 minutes of steep climbing, and the way down takes almost as long.
   - q: What are the opening hours?
-    a: >-
-      Currently 7:30am–4:30pm every day, but hours can change with the season.
-      Check at the gate before you go, and don't start after mid-afternoon.
+    a: 7:30am–4:30pm every day, but hours can change with the season. Check at the gate before you go, and don't start after mid-afternoon.
   - q: Is the hike difficult?
-    a: >-
-      It's short but steep, with uneven stone steps, exposed drops and altitude
-      of roughly 2,800 metres. Shoes with good grip and an acclimatisation day
-      help a lot.
+    a: It's short but steep, with uneven stone steps, exposed drops and altitude of roughly 2,800 metres. Shoes with good grip and an acclimatisation day help a lot.
   - q: What else can I see nearby?
-    a: >-
-      The Ollantaytambo fortress and Temple of the Sun are directly across the
-      valley. The town's Inca street grid and water channels are around the
-      plaza, and the train station for Machu Picchu is a short walk away.
+    a: The Ollantaytambo fortress and Temple of the Sun are directly across the valley. The town's Inca street grid and water channels are around the plaza, and the train station for Machu Picchu is a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

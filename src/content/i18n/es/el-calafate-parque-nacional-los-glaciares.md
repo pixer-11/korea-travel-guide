@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: el-calafate-parque-nacional-los-glaciares
-srcHash: 'fbc8c8006e6b'
+srcHash: 'a849e2b3543a'
 title: 'Parque Nacional Los Glaciares: guía de viaje desde El Calafate'
 description: A las puertas de El Calafate se extiende el Parque Nacional Los Glaciares, con una valoración de 4.9★ (6,478 reseñas). Opiniones de los visitantes, horarios y consejos prácticos.
-quickAnswer: El Parque Nacional Los Glaciares empieza prácticamente a las puertas de El Calafate. Su atractivo más visitado es el glaciar Perito Moreno, que se encuentra a unos 80 km al oeste de la ciudad por la Ruta Provincial 11. En coche o en autobús se llega en unos 90 minutos. Conviene reservar un día entero para el Perito Moreno y organizar aparte una excursión al norte, hasta El Chaltén, para recorrer los senderos del Fitz Roy. Por ahora, la entrada del parque indica un horario de 8am–6pm, aunque varía según la temporada; consulte la web oficial antes de ir.
+quickAnswer: El Parque Nacional Los Glaciares empieza prácticamente a las puertas de El Calafate. Su atractivo más visitado es el glaciar Perito Moreno, que se encuentra a unos 80 km al oeste de la ciudad por la Ruta Provincial 11. En coche o en autobús se llega en unos 90 minutos. Conviene reservar un día entero para el Perito Moreno y organizar aparte una excursión al norte, hasta El Chaltén, para recorrer los senderos del Fitz Roy. La entrada del parque indica un horario de 8am–6pm, aunque varía según la temporada; consulte la web oficial antes de ir.
 faq:
   - q: ¿Cómo se llega desde El Calafate hasta el glaciar Perito Moreno?
     a: El glaciar queda a unos 80 km al oeste por la Ruta Provincial 11, a aproximadamente 90 minutos. Puede ir en coche propio, en los autobuses regulares que salen de la terminal de El Calafate o con una excursión organizada.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor época para visitarlo?
     a: Entre noviembre y marzo los días son más largos y hay más salidas en barco. En invierno hay menos gente y el glaciar se sigue viendo perfectamente desde las pasarelas. Lo ideal es llegar temprano para adelantarse a los autobuses turísticos.
   - q: ¿Qué horario tiene el parque?
-    a: Según Google, actualmente abre todos los días de 8am–6pm. Como el horario cambia con la temporada, consulte en la web de Parques Nacionales el correspondiente al mes de su visita.
+    a: Según Google, abre todos los días de 8am–6pm. Como el horario cambia con la temporada, consulte en la web de Parques Nacionales el correspondiente al mes de su visita.
   - q: ¿Se puede caminar sobre el glaciar?
     a: Sí, pero únicamente en una caminata guiada sobre el hielo con un operador habilitado, que se contrata en El Calafate. Los crampones están incluidos. En verano es recomendable reservar con antelación.
 ---
@@ -45,7 +45,7 @@ Aquí el viento nunca falta. Sopla desde el hielo y atraviesa cualquier prenda q
 - gafas de sol, porque el hielo refleja una luz muy intensa
 - comida y agua, ya que dentro del parque la oferta es escasa y algo cara
 
-Según Google, el parque abre actualmente todos los días de 8am–6pm. Como el horario varía a lo largo del año, consulte el del mes en curso en la web de Parques Nacionales.
+Según Google, el parque abre todos los días de 8am–6pm. Como el horario varía a lo largo del año, consulte el del mes en curso en la web de Parques Nacionales.
 
 ## Cómo sortear la entrada y las multitudes
 

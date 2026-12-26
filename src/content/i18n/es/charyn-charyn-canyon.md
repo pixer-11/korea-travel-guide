@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: charyn-charyn-canyon
-srcHash: 'f5bc137946ab'
+srcHash: '8e9122442dbc'
 title: 'Cañón de Charyn: guía de viaje (4.8★)'
 description: A unos 200 km al este de Almaty, en la región de Almaty (Kazajistán), se encuentra el cañón de Charyn. Con una valoración de 4.8★ (355 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El cañón de Charyn se encuentra en la región de Almaty, en Kazajistán, a unos 200 km al este de la ciudad de Almaty. Conviene visitarlo en primavera o en otoño, cuando el calor del verano no impide bajar a pie por el Valle de los Castillos hasta el río Charyn. Desde Almaty, la excursión ocupa un día entero. Actualmente el parque abre de 9am–6pm, aunque el horario varía según la temporada, de modo que es aconsejable confirmarlo antes de salir.
+quickAnswer: El cañón de Charyn se encuentra en la región de Almaty, en Kazajistán, a unos 200 km al este de la ciudad de Almaty. Conviene visitarlo en primavera o en otoño, cuando el calor del verano no impide bajar a pie por el Valle de los Castillos hasta el río Charyn. Desde Almaty, la excursión ocupa un día entero. El parque abre de 9am–6pm, aunque el horario varía según la temporada, de modo que es aconsejable confirmarlo antes de salir.
 faq:
   - q: ¿Cómo se llega al cañón de Charyn desde Almaty?
     a: Puede contratar un conductor, apuntarse a una excursión organizada o ir en su propio coche, ya que no hay transporte público práctico. La carretera se dirige hacia el este pasando por Shelek; el trayecto dura unas tres o cuatro horas en cada sentido y el último tramo, cerca del parque, está en peor estado.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor época del año para visitarlo?
     a: De abril a mayo y de septiembre a octubre. En verano, el calor en el fondo del cañón, donde no hay sombra, hace muy dura la subida de regreso, y en invierno el sendero puede estar helado.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente el parque abre todos los días de 9am–6pm, pero el horario cambia según la temporada y puede variar en días festivos. Antes de viajar, confírmelo con el parque nacional o con su agencia.
+    a: El parque abre todos los días de 9am–6pm, pero el horario cambia según la temporada y puede variar en días festivos. Antes de viajar, confírmelo con el parque nacional o con su agencia.
   - q: ¿Es difícil la caminata por el Valle de los Castillos?
     a: La bajada, de unos dos o tres kilómetros, es suave. La vuelta, en cambio, es una subida constante por terreno suelto y con poca sombra. Lleve agua en abundancia, un sombrero y calzado con buen agarre.
 ---
@@ -53,7 +53,7 @@ Las excursiones de un día parten temprano de Almaty y suelen combinar Charyn co
 
 ## Cómo organizarse según el horario de apertura
 
-Actualmente el parque abre de 9am–6pm todos los días de la semana. En una excursión de ida y vuelta desde Almaty, solo la conducción puede consumir siete horas de esa franja. Como es habitual en los espacios protegidos, el horario cambia a lo largo del año y el parque puede cerrar en días festivos, así que confirme el de este mes con el propio parque nacional o con su agencia.
+El parque abre de 9am–6pm todos los días de la semana. En una excursión de ida y vuelta desde Almaty, solo la conducción puede consumir siete horas de esa franja. Como es habitual en los espacios protegidos, el horario cambia a lo largo del año y el parque puede cerrar en días festivos, así que confirme el de este mes con el propio parque nacional o con su agencia.
 
 Llegar justo a la hora de apertura exige salir de Almaty antes del amanecer o pasar la noche en los alrededores, pero merece la pena. Por la mañana, la luz ilumina las caras orientales de los castillos y la dura subida de regreso queda hecha antes del mediodía. Además, las furgonetas de excursionistas procedentes de la ciudad suelen alcanzar el borde a media mañana, de modo que madrugar casi siempre permite adelantarse a ellas.
 

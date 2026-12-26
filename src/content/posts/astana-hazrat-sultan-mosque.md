@@ -44,16 +44,16 @@ tags:
   - "Hazrat Sultan Mosque"
 quickAnswer: "Hazrat Sultan Mosque stands at Tauelsizdik Ave 48 on the right bank of Astana, a short walk from Independence Square and the Palace of Peace and Reconciliation. Plan 45 minutes to an hour inside. Dress modestly, take your shoes off at the door, and come between prayer times, avoiding Friday midday when the hall fills for congregational prayer."
 faq:
-  - q: "Can non-Muslims visit Hazrat Sultan Mosque?"
-    a: "Yes. Visitors are welcome outside prayer times. Dress modestly (women cover hair, arms and legs), remove shoes before the carpet, and avoid Friday midday prayers."
-  - q: "How do I get to Hazrat Sultan Mosque?"
-    a: "It is at Tauelsizdik Ave 48 on Astana's right bank. Most visitors take a Yandex Go taxi; city buses also run along the avenue, and the 2GIS app shows current routes."
-  - q: "How long should I spend there?"
-    a: "About 45 minutes to an hour for the prayer hall and exterior. Add the Palace of Peace and Reconciliation, Independence Square and the National Museum for a half-day."
-  - q: "What are the opening hours?"
-    a: "Google currently lists it as open 24 hours every day, but visitors should come in daylight between the five daily prayers. Avoid Friday around midday, when the congregational prayer fills the hall."
-  - q: "What is nearby?"
-    a: "The Palace of Peace and Reconciliation pyramid, Independence Square with the Kazakh Eli monument, the National Museum of Kazakhstan and the Shabyt Palace of Arts are all a short walk away."
+  - q: Can non-Muslims visit Hazrat Sultan Mosque?
+    a: Yes. Visitors are welcome outside prayer times. Dress modestly (women cover hair, arms and legs), remove shoes before the carpet, and avoid Friday midday prayers.
+  - q: How do I get to Hazrat Sultan Mosque?
+    a: It is at Tauelsizdik Ave 48 on Astana's right bank. Most visitors take a Yandex Go taxi; city buses also run along the avenue, and the 2GIS app shows current routes.
+  - q: How long should I spend there?
+    a: About 45 minutes to an hour for the prayer hall and exterior. Add the Palace of Peace and Reconciliation, Independence Square and the National Museum for a half-day.
+  - q: What are the opening hours?
+    a: Google lists it as open 24 hours every day, but visitors should come in daylight between the five daily prayers. Avoid Friday around midday, when the congregational prayer fills the hall.
+  - q: What is nearby?
+    a: The Palace of Peace and Reconciliation pyramid, Independence Square with the Kazakh Eli monument, the National Museum of Kazakhstan and the Shabyt Palace of Arts are all a short walk away.
 aiGenerated: true
 draft: false
 ---
@@ -80,7 +80,7 @@ This is a working mosque, one of the largest in Central Asia, and visitors are w
 - **Avoid Friday midday.** Jumu'ah, the congregational prayer, brings the biggest crowd of the week, and it is the wrong moment to sightsee.
 - **Ask before photographing people.** The architecture is fair game; worshippers are not.
 
-Google currently lists the mosque as open 24 hours. Treat that as the building's status, not an invitation at 3am. Daylight hours between prayers suit visitors best.
+Google lists the mosque as open 24 hours. Treat that as the building's status, not an invitation at 3am. Daylight hours between prayers suit visitors best.
 
 ## Getting to Tauelsizdik Avenue
 

@@ -63,16 +63,16 @@ tags:
   - "park"
 quickAnswer: "Orellana Pumaqchupan Park sits at Av. El Sol 954 in Cusco, at the lower end of the avenue in the Pumaqchupan area, an easy walk downhill from Qorikancha and the Plaza de Armas. It's a small, rarely visited public park listed as open 24 hours. Weekdays it's quietest at 7am–8am; avoid weekends 8am–11am and 4pm–11pm, when it's busiest."
 faq:
-  - q: "Where exactly is Orellana Pumaqchupan Park?"
-    a: "It's at Av. El Sol 954, Cusco 08002, in the Pumaqchupan area at the lower end of Avenida El Sol, south of Qorikancha."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's quietest between 7am and 8am. Avoid weekends between 8am and 11am and from 4pm to 11pm, which are the busiest windows."
-  - q: "How do I get there from the Plaza de Armas?"
-    a: "Walk south down Avenida El Sol past Qorikancha to number 954. It's all downhill. Coming back is uphill at altitude, so many people take a taxi."
-  - q: "How long should I spend there?"
-    a: "About 20–40 minutes. It's a short rest stop that pairs well with a visit to Qorikancha on the same avenue."
-  - q: "Is it open at night?"
-    a: "Google currently lists it as open 24 hours. Daylight is the better time to visit, though, and after dark a taxi back to the centre is the safer choice."
+  - q: Where exactly is Orellana Pumaqchupan Park?
+    a: It's at Av. El Sol 954, Cusco 08002, in the Pumaqchupan area at the lower end of Avenida El Sol, south of Qorikancha.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's quietest between 7am and 8am. Avoid weekends between 8am and 11am and from 4pm to 11pm, which are the busiest windows.
+  - q: How do I get there from the Plaza de Armas?
+    a: Walk south down Avenida El Sol past Qorikancha to number 954. It's all downhill. Coming back is uphill at altitude, so many people take a taxi.
+  - q: How long should I spend there?
+    a: About 20–40 minutes. It's a short rest stop that pairs well with a visit to Qorikancha on the same avenue.
+  - q: Is it open at night?
+    a: Google lists it as open 24 hours. Daylight is the better time to visit, though, and after dark a taxi back to the centre is the safer choice.
 aiGenerated: true
 draft: false
 ---
@@ -97,7 +97,7 @@ Pair it with Qorikancha, or with the walk down from San Blas. It works as a shor
 
 Timing makes the biggest difference. On weekdays it's calmest between 7am and 8am. That's when the avenue is waking up and you can sit without company.
 
-Try not to show up on weekends between 8am and 11am, or from 4pm to 11pm. Those are the busiest windows, with families and groups filling the space. Google lists the park as open 24 hours at the moment. Even so, daylight is the sensible time for a visitor to come, and Cusco mornings are usually the clearest part of the day.
+Try not to show up on weekends between 8am and 11am, or from 4pm to 11pm. Those are the busiest windows, with families and groups filling the space. Google lists the park as open 24 hours. Even so, daylight is the sensible time for a visitor to come, and Cusco mornings are usually the clearest part of the day.
 
 ## Using a Cusco public park
 

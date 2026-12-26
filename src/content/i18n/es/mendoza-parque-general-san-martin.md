@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-parque-general-san-martin
-srcHash: 'b8d4b04e4392'
+srcHash: '26ee6d1c00ea'
 title: 'Parque General San Martín: guía de viaje de Mendoza (4.8★)'
 description: 'El Parque General San Martín es el enorme parque de Mendoza diseñado por Charles Thays, al que se accede por unos portones de hierro forjado en la avenida Emilio Civit. 4.8★ (62,813 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque General San Martín, enorme espacio verde diseñado por Charles Thays, se encuentra a unos 2 km al oeste del centro de Mendoza y se entra por los portones de hierro forjado de la Av. Emilio Civit. Conviene dedicarle medio día: primero el lago y el rosedal, y después la subida al Cerro de la Gloria, donde esperan el monumento al Ejército de los Andes y una buena vista de la ciudad. Es mejor ir de día. La primavera y el otoño son las estaciones más agradables.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor época para visitarlo?
     a: Las estaciones más agradables son la primavera (octubre–noviembre) y el otoño (marzo–abril). En verano las tardes son calurosas y el camino del cerro apenas tiene sombra. Vaya siempre de día, porque al anochecer los senderos se quedan vacíos.
   - q: ¿El parque abre de noche?
-    a: Según Google, el parque está abierto actualmente las 24 horas. Aun así, el Ecoparque y las demás instalaciones tienen sus propios horarios, y lo más recomendable es visitarlo de día o a primera hora de la noche.
+    a: Según Google, el parque está abierto las 24 horas. Aun así, el Ecoparque y las demás instalaciones tienen sus propios horarios, y lo más recomendable es visitarlo de día o a primera hora de la noche.
   - q: ¿Qué más hay dentro del parque o en sus alrededores?
     a: Dentro del parque se encuentran el lago con su club de remo, el Rosedal, el anfiteatro Teatro Griego Frank Romero Day, el Ecoparque, dedicado a la fauna, y el Cerro de la Gloria, coronado por el Monumento al Ejército de los Andes.
 ---
@@ -42,7 +42,7 @@ Desde la Plaza Independencia, camine hacia el oeste por la Av. Sarmiento y conti
 
 Para los portones, el lago y el Rosedal bastan dos horas; si suma el cerro, reserve medio día. En verano, las tardes son calurosas y el sol pega fuerte. Octubre–noviembre y marzo–abril resultan más templados, y en abril el follaje se tiñe de dorado.
 
-Según Google, el parque está abierto actualmente las 24 horas. Los servicios del parque y el Ecoparque, sin embargo, tienen horarios propios, así que conviene consultarlos antes de ir. Es un lugar para disfrutar de día y a primera hora de la noche: cuando oscurece, los senderos y el cerro se quedan desiertos.
+Según Google, el parque está abierto las 24 horas. Los servicios del parque y el Ecoparque, sin embargo, tienen horarios propios, así que conviene consultarlos antes de ir. Es un lugar para disfrutar de día y a primera hora de la noche: cuando oscurece, los senderos y el cerro se quedan desiertos.
 
 ## El parque a la manera mendocina
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bursa-muradiye-complex
-srcHash: 'b9a38bf97fec'
+srcHash: '2507870de903'
 title: 'Complejo de Muradiye: guía de viaje de Bursa (4.9★)'
 description: En el barrio de Muradiye, al oeste del centro de Bursa, el sultán Murad II levantó en el siglo XV una mezquita y una madrasa junto a un jardín amurallado de tumbas reales. La visita requiere 1–1.5 horas. Con una valoración de 4.9★ (3,920 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En el barrio de Muradiye, al oeste del centro de Bursa, se encuentra el complejo que el sultán Murad II mandó construir en el siglo XV. Reúne una mezquita, una madrasa y un jardín amurallado con tumbas reales, y su visita requiere 1–1.5 horas. Actualmente abre de 8am–6pm. Cualquier día de la semana, la franja más tranquila suele ser de 8am a 11am. Conviene evitar las tardes de fin de semana, entre 1pm y 6pm.
+quickAnswer: En el barrio de Muradiye, al oeste del centro de Bursa, se encuentra el complejo que el sultán Murad II mandó construir en el siglo XV. Reúne una mezquita, una madrasa y un jardín amurallado con tumbas reales, y su visita requiere 1–1.5 horas. Abre de 8am–6pm. Cualquier día de la semana, la franja más tranquila suele ser de 8am a 11am. Conviene evitar las tardes de fin de semana, entre 1pm y 6pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Complejo de Muradiye?
     a: Tanto entre semana como en fin de semana, la mayor calma suele darse de 8am a 11am. Las tardes de fin de semana, de 1pm a 6pm, son por lo general las más concurridas, así que conviene evitarlas.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora el recinto abre todos los días de 8am–6pm. Como en los lugares históricos el horario puede variar según la temporada y los días festivos, consulte la información oficial del mes en curso. Tenga en cuenta, además, que la mezquita interrumpe las visitas durante los rezos.
+    a: El recinto abre todos los días de 8am–6pm. Como en los lugares históricos el horario puede variar según la temporada y los días festivos, consulte la información oficial del mes en curso. Tenga en cuenta, además, que la mezquita interrumpe las visitas durante los rezos.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: 'Calcule 1–1.5 horas para recorrer la mezquita y las tumbas principales: las de Murad II, Şehzade Mustafa, Cem Sultan y Şehzade Ahmed. Si además quiere ver el Museo de la Casa Otomana, situado al otro lado de la plaza, añada una hora más.'
   - q: ¿Cómo se llega a Muradiye desde el centro de Bursa?

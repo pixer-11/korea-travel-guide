@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: oxford-ashmolean-museum
-srcHash: '64f89fe0f1ae'
+srcHash: '0a87f5cfe6fe'
 title: 'Museo Ashmolean: guía de viaje de Oxford (4.7★)'
 description: 'En pleno centro de Oxford, sobre Beaumont Street, se alza el Museo Ashmolean, a pocos minutos a pie de la estación de tren y de la terminal de autobuses de Gloucester Green, con entrada general gratuita. 4.7★ (12,236 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Oxford, sobre Beaumont Street, se alza el Museo Ashmolean, a pocos minutos a pie de la estación de tren y de la terminal de autobuses de Gloucester Green. La entrada general es gratuita. Actualmente abre todos los días de 10am a 5pm, aunque el horario puede variar, por lo que conviene consultar la web oficial antes de ir. Reserve entre dos y tres horas para la visita. Si llega a la hora de apertura y empieza por las plantas superiores, normalmente se adelantará a los grupos escolares.
+quickAnswer: En pleno centro de Oxford, sobre Beaumont Street, se alza el Museo Ashmolean, a pocos minutos a pie de la estación de tren y de la terminal de autobuses de Gloucester Green. La entrada general es gratuita. Abre todos los días de 10am a 5pm, aunque el horario puede variar, por lo que conviene consultar la web oficial antes de ir. Reserve entre dos y tres horas para la visita. Si llega a la hora de apertura y empieza por las plantas superiores, normalmente se adelantará a los grupos escolares.
 faq:
   - q: ¿La entrada al Museo Ashmolean es gratuita?
     a: Sí. La entrada general a la colección permanente no cuesta nada, y junto a la puerta hay huchas para donativos. Las exposiciones temporales suelen ser de pago. En la web oficial del Ashmolean encontrará los precios vigentes y la reserva de pases con hora.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al Ashmolean desde la estación de Oxford?
     a: Desde la estación de tren de Oxford hay un paseo de unos 10–15 minutos hacia el este por Hythe Bridge Street y George Street hasta Beaumont Street. La terminal de autocares de Gloucester Green queda todavía más cerca. Es mejor no ir en coche, porque en el centro apenas hay aparcamiento; utilice en su lugar los autobuses Park & Ride.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am a 5pm. El horario puede variar en festivos y con motivo de eventos, por lo que conviene consultar la web oficial antes de la visita.
+    a: Abre todos los días de 10am a 5pm. El horario puede variar en festivos y con motivo de eventos, por lo que conviene consultar la web oficial antes de la visita.
   - q: ¿Qué más hay cerca del Ashmolean?
     a: Justo a la salida se encuentran el Martyrs' Memorial y St Giles', y enfrente está el Randolph Hotel. A pocos minutos a pie quedan Broad Street, la Biblioteca Bodleiana y la Radcliffe Camera. Subiendo por Parks Road se llega al Pitt Rivers Museum y al Museo de Historia Natural.
 ---
@@ -63,7 +63,7 @@ La entrada general es gratuita, y cerca de la puerta hay huchas para donativos; 
 
 La dirección es Beaumont St, Oxford OX1 2PH. Desde la estación de tren de Oxford hay un paseo de unos diez a quince minutos hacia el este por Hythe Bridge Street y George Street. Aún más cerca queda la terminal de autocares de Gloucester Green, donde paran los que llegan de Londres.
 
-No se recomienda entrar en coche al centro, porque escasean las plazas de aparcamiento. La ciudad dispone de aparcamientos disuasorios (Park & Ride) en la circunvalación, con autobuses que llevan al centro. Por ahora, el museo abre a diario de 10am a 5pm. No obstante, el horario cambia en festivos y con motivo de eventos, así que confírmelo en la web oficial, sobre todo en torno a la Navidad.
+No se recomienda entrar en coche al centro, porque escasean las plazas de aparcamiento. La ciudad dispone de aparcamientos disuasorios (Park & Ride) en la circunvalación, con autobuses que llevan al centro. El museo abre a diario de 10am a 5pm. No obstante, el horario cambia en festivos y con motivo de eventos, así que confírmelo en la web oficial, sobre todo en torno a la Navidad.
 
 En dos o tres horas se ven las piezas más destacadas y se recorren a fondo una o dos plantas. Con una pausa para comer, se puede pasar cómodamente el día entero. El museo cuenta con una cafetería y, en la última planta del edificio de Mather, con un restaurante.
 

@@ -39,39 +39,18 @@ place:
 tags:
   - okayama
   - Okayama Orient Museum
-quickAnswer: >-
-  Okayama Orient Museum sits in Tenjinchō, Kita Ward, a short walk from the
-  Shiroshita tram stop and on the same street as the Okayama Prefectural Museum
-  of Art. It holds thousands of historical artworks from the Middle East, and
-  you can see it properly in about 60–90 minutes. At the moment it opens Tuesday
-  to Sunday, 9am–5pm, and closes on Mondays, but check the official site before
-  you go.
+quickAnswer: Okayama Orient Museum sits in Tenjinchō, Kita Ward, a short walk from the Shiroshita tram stop and on the same street as the Okayama Prefectural Museum of Art. It holds thousands of historical artworks from the Middle East, and you can see it properly in about 60–90 minutes. It opens Tuesday to Sunday, 9am–5pm, and closes on Mondays, but check the official site before you go.
 faq:
   - q: How do I get to Okayama Orient Museum from Okayama Station?
-    a: >-
-      Take the Okayama Electric Tramway Higashiyama line from the stop outside
-      the station's east exit, get off at Shiroshita, and walk a few minutes
-      north to 9-31 Tenjinchō. Walking the whole way along Momotaro-dori takes
-      about 15–20 minutes.
+    a: Take the Okayama Electric Tramway Higashiyama line from the stop outside the station's east exit, get off at Shiroshita, and walk a few minutes north to 9-31 Tenjinchō. Walking the whole way along Momotaro-dori takes about 15–20 minutes.
   - q: What days is the museum open?
-    a: >-
-      At the moment it opens Tuesday to Sunday, 9am–5pm, and is closed on
-      Mondays. Hours can change for holidays and exhibition changeovers, so
-      check the official site before you go.
+    a: It opens Tuesday to Sunday, 9am–5pm, and is closed on Mondays. Hours can change for holidays and exhibition changeovers, so check the official site before you go.
   - q: How long should I spend there?
-    a: >-
-      Allow 60–90 minutes for the permanent collection, and more if a special
-      exhibition is on.
+    a: Allow 60–90 minutes for the permanent collection, and more if a special exhibition is on.
   - q: Is there English information?
-    a: >-
-      Labels are mainly in Japanese and English support varies by display. A
-      translation app and some background reading on the ancient Near East help
-      a lot.
+    a: Labels are mainly in Japanese and English support varies by display. A translation app and some background reading on the ancient Near East help a lot.
   - q: What else is nearby?
-    a: >-
-      The Okayama Prefectural Museum of Art is next door, the Hayashibara Museum
-      of Art is a short walk away, and Okayama Castle and Korakuen garden are
-      both within walking distance.
+    a: The Okayama Prefectural Museum of Art is next door, the Hayashibara Museum of Art is a short walk away, and Okayama Castle and Korakuen garden are both within walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-14'

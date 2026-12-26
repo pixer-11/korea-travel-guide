@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: york-the-little-apple-bookshop
-srcHash: '3e8e59cf738e'
+srcHash: '38f5bf343318'
 title: 'The Little Apple Bookshop: guía de viaje de York (4.8★)'
 description: Pequeña librería independiente situada en el 13 de High Petergate, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster) y de Bootham Bar. Con una valoración de 4.8★ en 195 reseñas, aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: En el número 13 de High Petergate, en el centro de York, se encuentra The Little Apple Bookshop, una pequeña librería independiente a pocos minutos a pie de la catedral (York Minster) y de Bootham Bar. Además de libros para niños y adultos, vende artículos de regalo. Actualmente abre de lunes a sábado de 9am–5:30pm y los domingos de 10am–5pm. Conviene ir a primera hora, antes de que la calle que rodea la catedral se llene de gente.
+quickAnswer: En el número 13 de High Petergate, en el centro de York, se encuentra The Little Apple Bookshop, una pequeña librería independiente a pocos minutos a pie de la catedral (York Minster) y de Bootham Bar. Además de libros para niños y adultos, vende artículos de regalo. Abre de lunes a sábado de 9am–5:30pm y los domingos de 10am–5pm. Conviene ir a primera hora, antes de que la calle que rodea la catedral se llene de gente.
 faq:
   - q: ¿Dónde está exactamente The Little Apple Bookshop en York?
     a: Su dirección es 13 High Petergate, York YO1 7EN. Esta calle une Bootham Bar con la fachada oeste de la catedral, que queda a un par de minutos a pie.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de lunes a sábado de 9am–5:30pm y los domingos de 10am–5pm. En torno a los días festivos el horario puede variar, así que le recomendamos confirmarlo si va expresamente.
+    a: Abre de lunes a sábado de 9am–5:30pm y los domingos de 10am–5pm. En torno a los días festivos el horario puede variar, así que le recomendamos confirmarlo si va expresamente.
   - q: ¿Cómo se llega desde la estación de York?
     a: Lo más cómodo es ir caminando; el trayecto dura entre 10 y 15 minutos. Hay que cruzar el puente Lendal (Lendal Bridge), seguir por Museum Street en dirección a la catedral y girar después hacia High Petergate. Como no resulta práctico entrar en coche al centro, es preferible dejarlo en un aparcamiento o recurrir al servicio de aparcamiento disuasorio con autobús lanzadera (Park & Ride).
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -59,7 +59,7 @@ En cuanto al momento de la visita, basta con el sentido común. Las calles que r
 
 ## Horario y cómo llegar
 
-Actualmente la librería abre de lunes a sábado de 9am–5:30pm y los domingos de 10am–5pm. Tenga en cuenta que el domingo abre una hora más tarde y cierra media hora antes, un detalle importante si piensa acercarse a última hora de la tarde. El horario puede variar en torno a los días festivos, así que le recomendamos confirmarlo antes de ir.
+La librería abre de lunes a sábado de 9am–5:30pm y los domingos de 10am–5pm. Tenga en cuenta que el domingo abre una hora más tarde y cierra media hora antes, un detalle importante si piensa acercarse a última hora de la tarde. El horario puede variar en torno a los días festivos, así que le recomendamos confirmarlo antes de ir.
 
 Desde la estación de ferrocarril de York se tarda entre 10 y 15 minutos a pie. Cruce el río por el puente Lendal (Lendal Bridge), siga por Museum Street en dirección a la catedral y gire después hacia High Petergate. El centro de York se recorre mejor caminando: dentro de la muralla, muchas calles son peatonales durante buena parte del día y apenas hay plazas de aparcamiento cerca de la catedral.
 

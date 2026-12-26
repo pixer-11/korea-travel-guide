@@ -128,7 +128,7 @@ There's also a raised walkway on the upper level. From it you look over the tile
 
 Timing matters more here than at most sights. The quietest window is 9am–10am, on weekdays and weekends alike. On weekends, 4pm–5pm is quiet too.
 
-Don't arrive on a weekend between 12pm and 2pm. That's when the entrance area and the best-known lanes are at their fullest, and the slow photo queues on Calle Córdoba get longer. Right now the monastery opens at 9am and closes at 5pm, so the late weekend window gives you only an hour.
+Don't arrive on a weekend between 12pm and 2pm. That's when the entrance area and the best-known lanes are at their fullest, and the slow photo queues on Calle Córdoba get longer. The monastery opens at 9am and closes at 5pm, so the late weekend window gives you only an hour.
 
 Hours at museums like this one shift through the year, and the monastery has held evening openings on some nights. Check the official site for this month's schedule, last entry included. Morning light is softer on the white stone. Late-afternoon sun brings out the reds and blues.
 

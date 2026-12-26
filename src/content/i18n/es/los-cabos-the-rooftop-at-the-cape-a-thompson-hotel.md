@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: los-cabos-the-rooftop-at-the-cape-a-thompson-hotel
-srcHash: '47586ba1f901'
+srcHash: '528a4180c1c8'
 title: 'The Rooftop at The Cape, a Thompson Hotel: guía de viaje de Los Cabos'
 description: En el km 5 del Corredor Turístico, a pocos minutos en coche al este del centro de Cabo San Lucas, The Rooftop at The Cape, a Thompson Hotel, es un restaurante y bar en azotea que solo abre por la tarde y la noche. Tiene 4.5★ (206 reseñas). Le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En el km 5 del Corredor Turístico, a pocos minutos en coche al este del centro de Cabo San Lucas, se encuentra The Rooftop at The Cape, a Thompson Hotel, un restaurante y bar en azotea que solo abre por la tarde y la noche. Desde allí se contempla el Pacífico con las rocas de Finisterra (Land's End) al fondo. Actualmente abre todos los días a las 5pm; si quiere un buen sitio para ver el atardecer, llegue a la hora de apertura. Los precios son elevados.
+quickAnswer: En el km 5 del Corredor Turístico, a pocos minutos en coche al este del centro de Cabo San Lucas, se encuentra The Rooftop at The Cape, a Thompson Hotel, un restaurante y bar en azotea que solo abre por la tarde y la noche. Desde allí se contempla el Pacífico con las rocas de Finisterra (Land's End) al fondo. Abre todos los días a las 5pm; si quiere un buen sitio para ver el atardecer, llegue a la hora de apertura. Los precios son elevados.
 faq:
   - q: ¿Dónde se encuentra The Rooftop at The Cape?
     a: Ocupa la azotea de The Cape, a Thompson Hotel, en el km 5 de la Carretera Transpeninsular, dentro del Corredor Turístico. El hotel se alza sobre Playa Monumentos (Monuments Beach), a unos 10 minutos en coche al este del centro de Cabo San Lucas.
   - q: ¿A qué hora abre?
-    a: Por ahora abre todos los días a las 5pm. De domingo a jueves cierra a las 11pm, y los viernes y sábados, a la 1am. Como el horario puede variar según la temporada, conviene confirmarlo en la web oficial del hotel.
+    a: Abre todos los días a las 5pm. De domingo a jueves cierra a las 11pm, y los viernes y sábados, a la 1am. Como el horario puede variar según la temporada, conviene confirmarlo en la web oficial del hotel.
   - q: ¿Se ve El Arco desde la azotea?
     a: Sí. La terraza está orientada al oeste y mira, al otro lado de la bahía, hacia Cabo San Lucas y Finisterra, donde se encuentra El Arco. Al reservar, pida una mesa junto a la barandilla de ese lado.
   - q: ¿Hace falta reservar?
@@ -26,7 +26,7 @@ Esa vista justifica por sí sola la subida, porque la bahía, el pueblo y El Arc
 
 ## Cuándo ir para aprovechar la luz
 
-Por ahora abre todos los días a las 5:00pm. De domingo a jueves cierra a las 11:00pm, y los viernes y sábados alarga el horario hasta la 1:00am. Los establecimientos de hotel suelen modificar sus horarios según la temporada, de modo que le recomendamos consultar la web oficial de The Cape antes de ir.
+Abre todos los días a las 5:00pm. De domingo a jueves cierra a las 11:00pm, y los viernes y sábados alarga el horario hasta la 1:00am. Los establecimientos de hotel suelen modificar sus horarios según la temporada, de modo que le recomendamos consultar la web oficial de The Cape antes de ir.
 
 En Los Cabos, el sol se pone antes de las 6pm en pleno invierno y después de las 7pm en pleno verano. En invierno, por tanto, el margen entre la apertura y el ocaso es muy corto, así que conviene llegar a las 5pm en punto. En verano dispondrá de más horas de luz para instalarse con calma.
 

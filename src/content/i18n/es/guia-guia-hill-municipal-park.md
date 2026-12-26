@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: guia-guia-hill-municipal-park
-srcHash: '982144569a89'
+srcHash: '22fc7301a4a0'
 title: 'Parque Municipal de la Colina de Guia: guía de viaje (4.3★)'
 description: 'En lo alto de Guia, el punto más elevado de la península de Macao, se extiende este parque arbolado que acoge la Fortaleza de Guia, su capilla y el faro de 1865. 4.3★ (533 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de Guia, el punto más elevado de la península de Macao, se extiende el Parque Municipal de la Colina de Guia (Guia Hill Municipal Park), un parque arbolado que acoge la Fortaleza de Guia, su capilla y el faro de 1865. Para subir puede tomar el breve teleférico de Guia desde el Jardín de la Flora o recorrer a pie el sendero circular, protegido por la sombra de los árboles. Calcule entre 1.5–2 horas de visita. Según la información actual, el recinto del parque abre las 24 horas, aunque conviene consultar en la web oficial los horarios de la fortaleza y del teleférico.
+quickAnswer: En lo alto de Guia, el punto más elevado de la península de Macao, se extiende el Parque Municipal de la Colina de Guia (Guia Hill Municipal Park), un parque arbolado que acoge la Fortaleza de Guia, su capilla y el faro de 1865. Para subir puede tomar el breve teleférico de Guia desde el Jardín de la Flora o recorrer a pie el sendero circular, protegido por la sombra de los árboles. Calcule entre 1.5–2 horas de visita. Según la información publicada, el recinto del parque abre las 24 horas, aunque conviene consultar en la web oficial los horarios de la fortaleza y del teleférico.
 faq:
   - q: ¿Cómo se llega a la cima de la Colina de Guia?
     a: Lo más cómodo es tomar el teleférico de Guia, cuya estación inferior se encuentra dentro del Jardín de la Flora, en la Avenida de Sidónio Pais. También puede subir a pie por los senderos sombreados que parten del Jardín de la Flora o ir en taxi hasta la cumbre por la Estrada da Guia.
   - q: ¿Cuánto tiempo conviene dedicar al Parque Municipal de la Colina de Guia?
     a: Calcule entre 1.5–2 horas para ver la fortaleza, la capilla, el faro y los túneles, y recorrer parte del sendero circular. Si piensa combinar la visita con el Jardín de la Flora o el Jardín Lou Lim Ieoc, necesitará más tiempo.
   - q: ¿El parque abre por la noche?
-    a: Según la información actual, el recinto del parque abre las 24 horas. Sin embargo, la fortaleza, la capilla, los túneles y el teleférico tienen horarios propios que cambian a lo largo del año, por lo que conviene consultar antes la web oficial de turismo de Macao.
+    a: Según la información publicada, el recinto del parque abre las 24 horas. Sin embargo, la fortaleza, la capilla, los túneles y el teleférico tienen horarios propios que cambian a lo largo del año, por lo que conviene consultar antes la web oficial de turismo de Macao.
   - q: ¿Cuál es la mejor época del año para visitarlo?
     a: De octubre a diciembre el tiempo suele ser más despejado y seco, y las vistas son mejores. El verano es caluroso y húmedo, con mosquitos bajo los árboles; en esa época, es preferible ir a primera o a última hora del día.
   - q: ¿La Colina de Guia forma parte del sitio de la UNESCO?
@@ -60,7 +60,7 @@ Unas cuantas costumbres sencillas mejoran mucho la visita.
 - **En verano, vaya temprano o a última hora.** De junio a septiembre la humedad es agobiante y los mosquitos abundan bajo los árboles. Merece la pena llevar repelente.
 - **Esté atento a las señales de tifón.** Cuando se iza una señal alta, las instalaciones al aire libre y el teleférico pueden cerrar, aunque el parque figure como abierto las 24 horas.
 - **Suba por un camino y baje por otro.** Tome el teleférico para subir y descienda a pie a través del bosque. Así conocerá las dos caras de la colina sin desandar lo andado.
-- **Consulte por separado los lugares del interior.** Según la información actual, el recinto del parque abre las 24 horas, pero la fortaleza, los túneles y el teleférico tienen horarios propios que varían a lo largo del año. Revise la web oficial de turismo de Macao antes de ir.
+- **Consulte por separado los lugares del interior.** Según la información publicada, el recinto del parque abre las 24 horas, pero la fortaleza, los túneles y el teleférico tienen horarios propios que varían a lo largo del año. Revise la web oficial de turismo de Macao antes de ir.
 
 De octubre a diciembre suele darse la temporada más despejada y seca, la mejor para contemplar vistas lejanas desde la terraza del faro.
 

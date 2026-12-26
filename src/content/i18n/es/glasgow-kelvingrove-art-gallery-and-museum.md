@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: glasgow-kelvingrove-art-gallery-and-museum
-srcHash: '93531936180d'
+srcHash: 'f061a44c85dc'
 title: 'Kelvingrove Art Gallery and Museum: guía de viaje de Glasgow'
 description: En Argyle Street, en pleno West End de Glasgow, el Kelvingrove Art Gallery and Museum linda con Kelvingrove Park y queda a pocos pasos de la estación de metro de Kelvinhall. Con una valoración de 4.7★ (25,984 reseñas), recogemos aquí la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Kelvingrove Art Gallery and Museum se encuentra en Argyle Street, en el West End de Glasgow, junto a Kelvingrove Park y a un corto paseo de la estación de metro de Kelvinhall. La entrada general es gratuita. Entre semana, los momentos más tranquilos van de 10:00 a 12:00 y de 16:00 a 17:00; las tardes del fin de semana, de 12:00 a 17:00, son la franja de mayor afluencia. Conviene reservarle entre dos y tres horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Kelvingrove Art Gallery and Museum?
-    a: Entre semana, las franjas más tranquilas son de 10:00 a 12:00 y de 16:00 a 17:00. Las tardes del fin de semana, de 12:00 a 17:00, son las de mayor afluencia. Tenga en cuenta que actualmente los viernes y domingos abre a las 11:00.
+    a: Entre semana, las franjas más tranquilas son de 10:00 a 12:00 y de 16:00 a 17:00. Las tardes del fin de semana, de 12:00 a 17:00, son las de mayor afluencia. Tenga en cuenta que los viernes y domingos abre a las 11:00.
   - q: ¿Cómo se llega a Kelvingrove en transporte público?
     a: Tome el metro de Glasgow hasta Kelvinhall y camine unos minutos hacia el este por Argyle Street. La estación de Partick, con servicio de metro y de ScotRail, queda algo más lejos a pie.
   - q: ¿Cuánto tiempo hay que dedicar a Kelvingrove?
@@ -38,7 +38,7 @@ La colección combina arte e historia natural de forma deliberada, de modo que l
 
 Aquí el momento de la visita marca una gran diferencia, y la afluencia habitual sigue un patrón claro. Entre semana, la calma reina de 10:00 a 12:00 y, de nuevo, de 16:00 a 17:00. Es preferible no llegar un sábado o un domingo después de las 12:00: desde esa hora y hasta el cierre de las 17:00, las salas se llenan de familias y la sala de Dalí se abarrota.
 
-Preste atención también a los horarios de apertura. Actualmente, el museo abre a las 10:00 de lunes a jueves y los sábados, pero a las 11:00 los viernes y domingos. Por eso, la mejor opción para ver el Centre Hall vacío es un martes o un miércoles a las 10:00. Como los horarios pueden variar en torno a los festivos, consulte la web oficial de Glasgow Life antes de ir.
+Preste atención también a los horarios de apertura. El museo abre a las 10:00 de lunes a jueves y los sábados, pero a las 11:00 los viernes y domingos. Por eso, la mejor opción para ver el Centre Hall vacío es un martes o un miércoles a las 10:00. Como los horarios pueden variar en torno a los festivos, consulte la web oficial de Glasgow Life antes de ir.
 
 ## Moverse por Kelvingrove como un habitual
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pamukkale-necropolis-of-hierapolis
-srcHash: '7782c7f5bf62'
+srcHash: 'caf0fa22a311'
 title: 'Necrópolis de Hierápolis: guía de viaje de Pamukkale (4.7★)'
 description: 'La necrópolis de Hierápolis, en Pamukkale, fue el cementerio de la antigua ciudad. Más de un millar de sarcófagos, túmulos y tumbas en forma de casa se suceden a lo largo de la vía que entra en las ruinas desde la Puerta Norte. Valoración de 4.7★ (615 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La necrópolis de Hierápolis, en Pamukkale, fue el cementerio de la antigua ciudad. Sus más de mil sarcófagos, túmulos y tumbas en forma de casa forman una larga franja junto a la vía que entra en las ruinas desde la Puerta Norte. Calcule entre 1–2 horas a pie. Si entra por el norte, verá primero las tumbas y después podrá seguir hasta la Puerta de Frontino, el teatro y las terrazas de travertino.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la necrópolis?
     a: El cementerio en sí requiere entre 1–2 horas. Si después continúa por la Puerta de Frontino hacia el teatro, el museo y las terrazas de travertino, reserve medio día o más.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 8am a 9pm. Como el horario varía según la temporada, antes de ir conviene consultar en la web oficial de Türkiye Müze el del mes en curso.
+    a: Abre todos los días de 8am a 9pm. Como el horario varía según la temporada, antes de ir conviene consultar en la web oficial de Türkiye Müze el del mes en curso.
   - q: ¿La entrada de Pamukkale incluye la necrópolis?
     a: Sí, la entrada general de Hierápolis–Pamukkale da acceso a ella. Se paga en la puerta, donde figura el precio vigente. La Piscina Antigua (Antique Pool) se abona aparte.
   - q: ¿Qué conviene llevar?
@@ -65,7 +65,7 @@ Para disfrutar del cementerio prácticamente en solitario, vaya temprano. Llegar
 
 ## Luz, calor y horarios
 
-Por ahora, el yacimiento abre todos los días de 8am a 9pm. Aun así, los horarios de los lugares patrimoniales de Turquía varían según la temporada, por lo que es recomendable consultar los del mes en curso en la web oficial de Türkiye Müze antes de ir.
+El yacimiento abre todos los días de 8am a 9pm. Aun así, los horarios de los lugares patrimoniales de Turquía varían según la temporada, por lo que es recomendable consultar los del mes en curso en la web oficial de Türkiye Müze antes de ir.
 
 La necrópolis luce mejor con el sol bajo. La luz rasante de primera hora de la mañana o de última hora de la tarde realza las inscripciones y los frontones tallados, mientras que a mediodía todo se aplana en el mismo gris pálido. Dedíquele entre 1–2 horas por sí sola. Si quiere ver Hierápolis entera y además las terrazas, reserve medio día o más.
 

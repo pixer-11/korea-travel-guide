@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: altyn-emel-the-singing-dune
-srcHash: 'ac3ddd3b2468'
+srcHash: '547819320bf9'
 title: 'La Duna Cantante: guía de viaje de Altyn-Emel (4.8★)'
 description: 'La Duna Cantante se encuentra en el Parque Nacional de Altyn-Emel, en la región kazaja de Almaty, a unas 4–5 horas en coche al noreste de Almaty. Antes de ir, hay que comprar un permiso en la oficina del parque en la aldea de Basshi. Valoración de 4.8★ (287 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Duna Cantante se encuentra en el Parque Nacional de Altyn-Emel, en la región kazaja de Almaty, a unas 4–5 horas en coche al noreste de Almaty. Antes de ir, hay que comprar un permiso en la oficina del parque en la aldea de Basshi. Lo ideal es elegir un día seco de primavera o de otoño. Conviene llegar a la duna poco después de que abra el parque, que actualmente lo hace a las 9am, y subir antes de que apriete el calor. Una vez en la cresta, basta con hacer resbalar la arena pendiente abajo para oír su zumbido.
+quickAnswer: La Duna Cantante se encuentra en el Parque Nacional de Altyn-Emel, en la región kazaja de Almaty, a unas 4–5 horas en coche al noreste de Almaty. Antes de ir, hay que comprar un permiso en la oficina del parque en la aldea de Basshi. Lo ideal es elegir un día seco de primavera o de otoño. Conviene llegar a la duna poco después de que abra el parque, que lo hace a las 9am, y subir antes de que apriete el calor. Una vez en la cresta, basta con hacer resbalar la arena pendiente abajo para oír su zumbido.
 faq:
   - q: ¿Cómo se llega a la Duna Cantante desde Almaty?
     a: Hay que recorrer en coche unos 250 km (alrededor de 4–5 horas) hasta la aldea de Basshi y comprar el permiso del parque de Altyn-Emel en la oficina de la administración. Desde allí se continúa por pistas de tierra hasta la duna. Se recomienda ir en un 4x4 o contratar un conductor que haga también de guía.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Calcule unas 2–3 horas en la duna, incluidos entre 30 y 60 minutos de subida. Con el trayecto, la visita ocupa casi un día entero. La mayoría de los viajeros pasa dos días en el parque para conocer también Aktau y Katutau.
   - q: ¿Cuál es el horario?
-    a: Actualmente el parque abre todos los días de 9am–6pm, aunque el horario puede variar según la temporada. Confírmelo con la oficina del parque en Basshi antes del viaje.
+    a: El parque abre todos los días de 9am–6pm, aunque el horario puede variar según la temporada. Confírmelo con la oficina del parque en Basshi antes del viaje.
   - q: ¿Qué más se puede ver en los alrededores?
     a: En el mismo parque se encuentran los coloridos montes Aktau, las formaciones volcánicas de Katutau y los túmulos funerarios de Besshatyr, de la época de los sakas. En las llanuras también es posible avistar gacelas y kulanes.
 ---
@@ -44,7 +44,7 @@ Desde lo alto se domina el valle del Ili y la parte de la estepa que mira al emb
 
 ## Conocer el desierto antes de ir
 
-Actualmente el parque abre todos los días de 9am–6pm. Este horario corresponde a la temporada actual y no es definitivo, así que conviene confirmarlo con la oficina del parque antes de ponerse en camino. En la duna se necesitan unas 2–3 horas, a las que hay que sumar el largo trayecto de ida y vuelta.
+El parque abre todos los días de 9am–6pm. Este horario corresponde a la temporada actual y no es definitivo, así que conviene confirmarlo con la oficina del parque antes de ponerse en camino. En la duna se necesitan unas 2–3 horas, a las que hay que sumar el largo trayecto de ida y vuelta.
 
 - **La primavera (abril–mayo) y el otoño (septiembre–octubre)** son los meses más agradables. En verano la arena llega a quemar los pies descalzos.
 - **Qué llevar:** sombrero de ala ancha, gafas de sol, agua en abundancia y, para la subida, calzado cerrado o calcetines.

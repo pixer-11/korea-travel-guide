@@ -37,18 +37,18 @@ place:
 tags:
   - "york"
   - "bookshop"
-quickAnswer: "The Little Apple Bookshop is a small independent bookshop at 13 High Petergate in central York, a few minutes' walk from York Minster and Bootham Bar. It stocks books for children and adults plus gifts. At the moment it opens 9am–5:30pm Monday to Saturday and 10am–5pm on Sunday, so go early in the day before the street around the Minster fills up."
+quickAnswer: The Little Apple Bookshop is a small independent bookshop at 13 High Petergate in central York, a few minutes' walk from York Minster and Bootham Bar. It stocks books for children and adults plus gifts. It opens 9am–5:30pm Monday to Saturday and 10am–5pm on Sunday, so go early in the day before the street around the Minster fills up.
 faq:
-  - q: "Where exactly is The Little Apple Bookshop in York?"
-    a: "At 13 High Petergate, York YO1 7EN. That's on the street running between Bootham Bar and York Minster's west end, a couple of minutes' walk from the cathedral."
-  - q: "What are the opening hours?"
-    a: "Currently 9am–5:30pm Monday to Saturday and 10am–5pm on Sunday. Hours can change around holidays, so check before a special trip."
-  - q: "How do I get there from York station?"
-    a: "Walk it, which takes roughly 10–15 minutes. Cross Lendal Bridge, follow Museum Street toward the Minster and turn onto High Petergate. Driving into the centre isn't practical, so use a car park or Park & Ride."
-  - q: "How long should I spend there?"
-    a: "Allow 15–30 minutes. It's a compact independent shop, best treated as a stop on a walk that also takes in York Minster, Bootham Bar and the city walls."
-  - q: "Is it good for children?"
-    a: "Yes. The shop stocks books for kids as well as adults, plus gifts. That makes it an easy family stop near the Minster and Dean's Park."
+  - q: Where exactly is The Little Apple Bookshop in York?
+    a: At 13 High Petergate, York YO1 7EN. That's on the street running between Bootham Bar and York Minster's west end, a couple of minutes' walk from the cathedral.
+  - q: What are the opening hours?
+    a: 9am–5:30pm Monday to Saturday and 10am–5pm on Sunday. Hours can change around holidays, so check before a special trip.
+  - q: How do I get there from York station?
+    a: Walk it, which takes roughly 10–15 minutes. Cross Lendal Bridge, follow Museum Street toward the Minster and turn onto High Petergate. Driving into the centre isn't practical, so use a car park or Park & Ride.
+  - q: How long should I spend there?
+    a: Allow 15–30 minutes. It's a compact independent shop, best treated as a stop on a walk that also takes in York Minster, Bootham Bar and the city walls.
+  - q: Is it good for children?
+    a: Yes. The shop stocks books for kids as well as adults, plus gifts. That makes it an easy family stop near the Minster and Dean's Park.
 aiGenerated: true
 draft: false
 ---
@@ -94,7 +94,7 @@ Timing is mostly common sense. The streets around the Minster get busier as the 
 
 ## Hours and getting there
 
-At the moment the shop opens 9am–5:30pm Monday to Saturday and 10am–5pm on Sunday. Sunday starts an hour later and ends half an hour earlier, which matters if you're planning a late-afternoon browse. Hours can change around holidays, so check before you go.
+The shop opens 9am–5:30pm Monday to Saturday and 10am–5pm on Sunday. Sunday starts an hour later and ends half an hour earlier, which matters if you're planning a late-afternoon browse. Hours can change around holidays, so check before you go.
 
 From York railway station, walking takes roughly 10–15 minutes. Cross the river on Lendal Bridge, follow Museum Street toward the Minster, then turn onto High Petergate. Central York is best done on foot. Many streets inside the walls are pedestrian footstreets for much of the day, and parking near the Minster is limited, so drivers should use a car park or Park & Ride outside the centre.
 

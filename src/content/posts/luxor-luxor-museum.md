@@ -60,39 +60,18 @@ place:
 tags:
   - luxor
   - hidden gem
-quickAnswer: >-
-  Luxor Museum sits on the Corniche in Luxor City, between Luxor Temple and
-  Karnak. It shows a tightly curated collection of statues, temple reliefs and
-  two royal mummies in dim, spotlit halls, and most visitors need 1.5–2 hours.
-  At the moment it opens 9am–2pm and again 5pm–8pm, so try to avoid weekends
-  between 11am–2pm and 5pm–8pm, which are its usual busiest hours.
+quickAnswer: Luxor Museum sits on the Corniche in Luxor City, between Luxor Temple and Karnak. It shows a tightly curated collection of statues, temple reliefs and two royal mummies in dim, spotlit halls, and most visitors need 1.5–2 hours. It opens 9am–2pm and again 5pm–8pm, so try to avoid weekends between 11am–2pm and 5pm–8pm, which are its usual busiest hours.
 faq:
   - q: When is the quietest time to visit Luxor Museum?
-    a: >-
-      The forecast doesn't name a specific quiet window. It does flag weekends
-      11am–2pm and 5pm–8pm as the busiest hours. On weekends, go in the first
-      couple of hours after the 9am opening. Weekdays avoid those weekend peaks
-      altogether.
+    a: The forecast doesn't name a specific quiet window. It does flag weekends 11am–2pm and 5pm–8pm as the busiest hours. On weekends, go in the first couple of hours after the 9am opening. Weekdays avoid those weekend peaks altogether.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens in two sessions, 9am–2pm and 5pm–8pm, with a
-      closure in between. Hours change with the season and around holidays, so
-      check the official Egyptian antiquities site before you go.
+    a: It opens in two sessions, 9am–2pm and 5pm–8pm, with a closure in between. Hours change with the season and around holidays, so check the official Egyptian antiquities site before you go.
   - q: How long should I spend at Luxor Museum?
-    a: >-
-      Allow about 1.5–2 hours. Give the most time to the cachette hall with its
-      Luxor Temple statues and to the royal mummies hall.
+    a: Allow about 1.5–2 hours. Give the most time to the cachette hall with its Luxor Temple statues and to the royal mummies hall.
   - q: How do I get there from Luxor Temple?
-    a: >-
-      Walk north along the Corniche (Kornish Al Nile) with the Nile on your
-      left. The museum is on the riverside road between Luxor Temple and Karnak.
-      You can also take a caleche or a taxi. Agree the caleche fare before you
-      set off.
+    a: Walk north along the Corniche (Kornish Al Nile) with the Nile on your left. The museum is on the riverside road between Luxor Temple and Karnak. You can also take a caleche or a taxi. Agree the caleche fare before you set off.
   - q: What should I not miss inside?
-    a: >-
-      Don't miss the red quartzite statue of Amenhotep III in the cachette hall,
-      the Thutmose III statue, the calcite statue of Amenhotep III with Sobek,
-      the reconstructed Akhenaten talatat wall, and the two royal mummies.
+    a: Don't miss the red quartzite statue of Amenhotep III in the cachette hall, the Thutmose III statue, the calcite statue of Amenhotep III with Sobek, the reconstructed Akhenaten talatat wall, and the two royal mummies.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-11'
@@ -127,7 +106,7 @@ The surrounding displays cover the military campaigns of the early New Kingdom, 
 
 ## The split-shift day
 
-The museum runs two sessions. At the moment it opens 9am–2pm, closes through the hottest part of the afternoon, and reopens 5pm–8pm. Museum hours in Egypt shift with the season and around holidays, so confirm this month's times on the official Egyptian antiquities site before you plan around them.
+The museum runs two sessions. It opens 9am–2pm, closes through the hottest part of the afternoon, and reopens 5pm–8pm. Museum hours in Egypt shift with the season and around holidays, so confirm this month's times on the official Egyptian antiquities site before you plan around them.
 
 That afternoon gap works in your favour. You can spend a morning on the West Bank tombs, rest through the heat, and visit here once the sun is low. In the evening the Corniche fills with walkers and horse carriages, so an evening visit fits neatly before dinner by the river.
 

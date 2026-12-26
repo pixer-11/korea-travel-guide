@@ -61,38 +61,18 @@ place:
 tags:
   - kyoto
   - art gallery
-quickAnswer: >-
-  Kyoto City KYOCERA Museum of Art sits in Okazaki Park in Sakyo Ward, facing
-  the giant vermilion torii of Heian Shrine, about a 10-minute walk from
-  Higashiyama Station on the Tozai Line. It is currently open Tuesday to Sunday,
-  10am–6pm, and closed Monday. Weekends are busiest from 11am–5pm, so plan on
-  arriving at the 10am opening.
+quickAnswer: Kyoto City KYOCERA Museum of Art sits in Okazaki Park in Sakyo Ward, facing the giant vermilion torii of Heian Shrine, about a 10-minute walk from Higashiyama Station on the Tozai Line. It is open Tuesday to Sunday, 10am–6pm, and closed Monday. Weekends are busiest from 11am–5pm, so plan on arriving at the 10am opening.
 faq:
   - q: When is the quietest time to visit Kyoto City KYOCERA Museum of Art?
-    a: >-
-      Weekends are usually busiest from 11am to 5pm, so get there for the 10am
-      opening on Saturday or Sunday. A weekday visit (Tuesday to Friday) is a
-      better bet if your schedule allows.
+    a: Weekends are usually busiest from 11am to 5pm, so get there for the 10am opening on Saturday or Sunday. A weekday visit (Tuesday to Friday) is a better bet if your schedule allows.
   - q: How do I get there from Kyoto Station?
-    a: >-
-      Take the Karasuma Line to Karasuma Oike, change to the Tozai Line for
-      Higashiyama Station, leave by Exit 1 and walk north for about 8–10
-      minutes. Some city buses also stop at Okazaki Kōen Bijutsukan/Heian
-      Jingū-mae, right beside the museum.
+    a: Take the Karasuma Line to Karasuma Oike, change to the Tozai Line for Higashiyama Station, leave by Exit 1 and walk north for about 8–10 minutes. Some city buses also stop at Okazaki Kōen Bijutsukan/Heian Jingū-mae, right beside the museum.
   - q: Is the museum open on Mondays?
-    a: >-
-      It is currently listed as closed on Monday and open Tuesday to Sunday,
-      10am–6pm. Like many Japanese museums, it may open on a Monday public
-      holiday and close the next day, so check the official calendar.
+    a: It is listed as closed on Monday and open Tuesday to Sunday, 10am–6pm. Like many Japanese museums, it may open on a Monday public holiday and close the next day, so check the official calendar.
   - q: How long should I spend there?
-    a: >-
-      Allow 1.5–2 hours for one major special exhibition plus the collection
-      rooms. Plan on half a day if you want to see two shows.
+    a: Allow 1.5–2 hours for one major special exhibition plus the collection rooms. Plan on half a day if you want to see two shows.
   - q: What else is nearby?
-    a: >-
-      The National Museum of Modern Art, Kyoto is directly opposite. Heian
-      Shrine, the Lake Biwa Canal, ROHM Theatre Kyoto, Kyoto City Zoo and
-      Nanzen-ji are all within about a 15-minute walk.
+    a: The National Museum of Modern Art, Kyoto is directly opposite. Heian Shrine, the Lake Biwa Canal, ROHM Theatre Kyoto, Kyoto City Zoo and Nanzen-ji are all within about a 15-minute walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-15'

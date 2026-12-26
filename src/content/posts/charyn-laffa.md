@@ -60,16 +60,16 @@ tags:
   - "trendy cafe"
 quickAnswer: "Laffa is a mid-range café in Chundzha, the village east of Charyn Canyon, and its current schedule runs 10am to midnight all week. Avoid weekends between 1pm and 3pm, when it is usually busiest; it is typically calmest on weekend mornings from 10am to 12pm and in the late evening, from 10pm to 11pm on weekdays."
 faq:
-  - q: "When is the quietest time to visit Laffa?"
-    a: "On weekdays, it is typically calmest from 10pm to 11pm. On weekends, the quiet windows are usually 10am–12pm and 9pm–11pm. Avoid weekends between 1pm and 3pm, the usual peak."
-  - q: "What are Laffa's opening hours?"
-    a: "At the moment it opens 10am to midnight every day of the week. Hours can change, so check the current listing before a late-night drive."
-  - q: "How far is Laffa from Charyn Canyon?"
-    a: "Laffa is in Chundzha village, east of the canyon. Typically, it is about an hour's drive to the main canyon areas such as the Valley of Castles, depending on the section."
-  - q: "Can I pay by card at Laffa?"
-    a: "Card and Kaspi QR payments are widespread in Kazakhstan, but village connections can drop. Carry some tenge as a backup, and check the bill for a service charge before tipping."
-  - q: "What else is near Laffa in Chundzha?"
-    a: "Chundzha is known for its thermal hot springs, and Charyn Canyon is to the west. The village is also a common stop on routes towards Kolsai Lakes and back to Almaty."
+  - q: When is the quietest time to visit Laffa?
+    a: On weekdays, it is typically calmest from 10pm to 11pm. On weekends, the quiet windows are usually 10am–12pm and 9pm–11pm. Avoid weekends between 1pm and 3pm, the usual peak.
+  - q: What are Laffa's opening hours?
+    a: It opens 10am to midnight every day of the week. Hours can change, so check the current listing before a late-night drive.
+  - q: How far is Laffa from Charyn Canyon?
+    a: Laffa is in Chundzha village, east of the canyon. Typically, it is about an hour's drive to the main canyon areas such as the Valley of Castles, depending on the section.
+  - q: Can I pay by card at Laffa?
+    a: Card and Kaspi QR payments are widespread in Kazakhstan, but village connections can drop. Carry some tenge as a backup, and check the bill for a service charge before tipping.
+  - q: What else is near Laffa in Chundzha?
+    a: Chundzha is known for its thermal hot springs, and Charyn Canyon is to the west. The village is also a common stop on routes towards Kolsai Lakes and back to Almaty.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -79,7 +79,7 @@ updatedDate: '2026-12-25'
 
 Chundzha is the last real village on most Charyn itineraries. It is the administrative centre of the Uyghur District in Almaty Region, and Laffa sits on its grid of low houses and wide streets. The plus code GFP7+QF9 drops you on the right spot in any maps app.
 
-What sets it apart out here is the clock. At the moment it opens at 10am and keeps serving until midnight, seven days a week. In a region where roadside kitchens shut early, that matters to anyone returning from the canyon after dark.
+What sets it apart out here is the clock. It opens at 10am and keeps serving until midnight, seven days a week. In a region where roadside kitchens shut early, that matters to anyone returning from the canyon after dark.
 
 Reviews are numerous for a village café and the overall verdict is solid rather than glowing. Prices sit in the mid-range, not budget.
 

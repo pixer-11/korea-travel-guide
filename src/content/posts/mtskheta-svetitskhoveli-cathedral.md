@@ -44,42 +44,18 @@ place:
 tags:
   - mtskheta
   - top attraction
-quickAnswer: >-
-  Svetitskhoveli Cathedral stands in the old centre of Mtskheta, Georgia's
-  ancient capital, about 20 km north of Tbilisi. It is an 11th-century Orthodox
-  cathedral that still holds services, and it is currently open from 8am to 7pm
-  most days, with Monday opening at 9am and Saturday closing early at 4:45pm.
-  Bring shoulder and knee cover (women also need a headscarf) and allow about an
-  hour inside, or half a day if you add Jvari Monastery.
+quickAnswer: Svetitskhoveli Cathedral stands in the old centre of Mtskheta, Georgia's ancient capital, about 20 km north of Tbilisi. It is an 11th-century Orthodox cathedral that still holds services, and it is open from 8am to 7pm most days, with Monday opening at 9am and Saturday closing early at 4:45pm. Bring shoulder and knee cover (women also need a headscarf) and allow about an hour inside, or half a day if you add Jvari Monastery.
 faq:
   - q: How do I get to Svetitskhoveli Cathedral from Tbilisi?
-    a: >-
-      Take a marshrutka (minibus) from Didube bus station, next to Didube metro
-      on Line 1. They run frequently and take about half an hour to reach
-      Mtskheta, and the cathedral is a short walk from the drop-off. A taxi or a
-      Bolt ride is quicker door to door.
-  - q: 'What are the opening hours, and is any day different?'
-    a: >-
-      At the moment it opens at 8am Tuesday to Sunday and at 9am on Monday. It
-      closes at 7pm every day except Saturday, when it shuts at 4:45pm. Hours
-      can change around services and feast days, so check on the day if you plan
-      to arrive late.
+    a: Take a marshrutka (minibus) from Didube bus station, next to Didube metro on Line 1. They run frequently and take about half an hour to reach Mtskheta, and the cathedral is a short walk from the drop-off. A taxi or a Bolt ride is quicker door to door.
+  - q: What are the opening hours, and is any day different?
+    a: It opens at 8am Tuesday to Sunday and at 9am on Monday. It closes at 7pm every day except Saturday, when it shuts at 4:45pm. Hours can change around services and feast days, so check on the day if you plan to arrive late.
   - q: What should I wear?
-    a: >-
-      Cover your shoulders and knees. Women should wear a skirt and cover their
-      hair, and men should wear long trousers. Wraps are often available at the
-      entrance, but bringing your own scarf avoids the wait.
+    a: Cover your shoulders and knees. Women should wear a skirt and cover their hair, and men should wear long trousers. Wraps are often available at the entrance, but bringing your own scarf avoids the wait.
   - q: How long should I spend there?
-    a: >-
-      Allow 45 minutes to an hour for the cathedral and its walled courtyard.
-      Make it half a day if you add Jvari Monastery on the hill and Samtavro
-      Monastery in town.
+    a: Allow 45 minutes to an hour for the cathedral and its walled courtyard. Make it half a day if you add Jvari Monastery on the hill and Samtavro Monastery in town.
   - q: What else is near Svetitskhoveli?
-    a: >-
-      Samtavro Monastery is a short walk away, and Jvari Monastery is a quick
-      taxi ride up the hill across the river. Jvari has views over the meeting
-      of the Aragvi and Mtkvari rivers. The old-town streets around the
-      cathedral have places to eat Georgian food.
+    a: Samtavro Monastery is a short walk away, and Jvari Monastery is a quick taxi ride up the hill across the river. Jvari has views over the meeting of the Aragvi and Mtkvari rivers. The old-town streets around the cathedral have places to eat Georgian food.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-20'
@@ -121,7 +97,7 @@ During a service, move to the back or the sides and put your camera away. Photog
 
 ## Saturday closes early
 
-Check the day before you go. At the moment the cathedral opens at 8am Tuesday to Sunday and at 9am on Monday. It closes at 7pm every day except Saturday, when the doors shut at 4:45pm.
+Check the day before you go. The cathedral opens at 8am Tuesday to Sunday and at 9am on Monday. It closes at 7pm every day except Saturday, when the doors shut at 4:45pm.
 
 That Saturday cut-off catches a lot of day-trippers who come late after Jvari or lunch in town. Church hours can also change for feast days and services, so confirm on the day if your plan depends on a late visit.
 

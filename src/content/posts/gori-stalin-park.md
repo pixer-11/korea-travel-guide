@@ -40,30 +40,15 @@ tags:
 quickAnswer: Stalin Park in Gori, Georgia, is the landscaped ground on Stalin Avenue that surrounds the Joseph Stalin Museum, his birth house under a columned pavilion and his green railway carriage. It opens 10am–6pm every day, but hours can shift through the year, so check before you travel. Give it 1.5–2 hours with the museum, and pair it with Gori Fortress or Uplistsikhe for a full day trip from Tbilisi.
 faq:
   - q: What is there to see at Stalin Park in Gori?
-    a: >-
-      The park holds three things: the small house where Stalin was born in
-      1878, now under a columned pavilion; his green personal railway carriage;
-      and the Joseph Stalin Museum, the large building the grounds lead up to.
+    a: 'The park holds three things: the small house where Stalin was born in 1878, now under a columned pavilion; his green personal railway carriage; and the Joseph Stalin Museum, the large building the grounds lead up to.'
   - q: What are Stalin Park's opening hours?
-    a: >-
-      At the moment it opens 10am–6pm every day of the week. Hours can change
-      through the year and on holidays, so check the current schedule before you
-      travel from Tbilisi.
+    a: It opens 10am–6pm every day of the week. Hours can change through the year and on holidays, so check the current schedule before you travel from Tbilisi.
   - q: How long should I spend there?
-    a: >-
-      Plan on 1.5–2 hours. That's about an hour for the guided museum tour and
-      30–45 minutes for the birth house, the carriage and the grounds.
+    a: Plan on 1.5–2 hours. That's about an hour for the guided museum tour and 30–45 minutes for the birth house, the carriage and the grounds.
   - q: How do I get to Gori from Tbilisi?
-    a: >-
-      Marshrutkas leave frequently from Didube bus station (Didube metro, Line
-      1) and take around an hour. Regional trains also run from Tbilisi Central
-      Station. The museum is on Stalin Avenue, a walk or a short taxi ride from
-      either station.
+    a: Marshrutkas leave frequently from Didube bus station (Didube metro, Line 1) and take around an hour. Regional trains also run from Tbilisi Central Station. The museum is on Stalin Avenue, a walk or a short taxi ride from either station.
   - q: What else is near Stalin Park?
-    a: >-
-      Gori Fortress and the 2008 war memorial are in the town centre. The cave
-      town of Uplistsikhe is about 10 km east, a short taxi ride, and works well
-      as an afternoon add-on.
+    a: Gori Fortress and the 2008 war memorial are in the town centre. The cave town of Uplistsikhe is about 10 km east, a short taxi ride, and works well as an afternoon add-on.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -108,7 +93,7 @@ A few habits make the visit smoother and more respectful.
 - **Mind the conversation.** Opinions on Stalin in Georgia range from bitter to nostalgic, and Gori's own history makes the subject raw. Russian forces bombed and occupied the town during the 2008 war. Ask questions, but don't assume what anyone around you thinks.
 - **Check the price at the ticket office.** Fees are posted at the museum entrance, and there may be separate tickets for the carriage or a tour.
 
-On timing, arriving soon after the 10am opening usually puts you ahead of the minibus tours that leave Tbilisi in the morning. The schedule shown right now runs until 6pm on every day of the week. Times can change with the season and on holidays, so confirm on the day.
+On timing, arriving soon after the 10am opening usually puts you ahead of the minibus tours that leave Tbilisi in the morning. The schedule shown runs until 6pm on every day of the week. Times can change with the season and on holidays, so confirm on the day.
 
 ## Getting to Gori from Tbilisi
 

@@ -64,16 +64,16 @@ tags:
   - "viewpoint"
 quickAnswer: "South Mole Lighthouse sits at the far end of the breakwater on the south side of Fremantle Harbour's entrance, reached from Fleet St in Fremantle's West End by car or on foot. On weekends it's usually calmest between 12pm and 2pm. Avoid 7am–9am and 2pm–11pm, when traffic along the mole peaks."
 faq:
-  - q: "How do I get to South Mole Lighthouse?"
-    a: "Head to 1 Fleet St in Fremantle's West End, near the WA Maritime Museum. From there you can drive or walk the road along the breakwater to the light at the tip. Fremantle Station, at the end of the Fremantle Line from Perth, is within walking distance of the West End."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's usually quietest between 12pm and 2pm. The busiest weekend periods are 7am–9am and 2pm–11pm, so avoid those if you want the mole to yourself."
-  - q: "Can I go inside the lighthouse?"
-    a: "No. It's a working navigation light marking the harbour entrance, so you view it from outside. The appeal is the walk out and the views over the ocean, the shipping channel and Rottnest Island."
-  - q: "Is it good for sunset?"
-    a: "Yes. The mole faces west over the Indian Ocean. Google currently lists the site as open 24 hours, but obey any port gates or signs, and expect weekend evenings to be the busiest time."
-  - q: "What else is nearby?"
-    a: "The WA Maritime Museum is close to the start of the mole. Bathers Beach, the Round House, Fishing Boat Harbour and the Rottnest ferry terminal at Victoria Quay are all a short walk from there."
+  - q: How do I get to South Mole Lighthouse?
+    a: Head to 1 Fleet St in Fremantle's West End, near the WA Maritime Museum. From there you can drive or walk the road along the breakwater to the light at the tip. Fremantle Station, at the end of the Fremantle Line from Perth, is within walking distance of the West End.
+  - q: When is the quietest time to visit?
+    a: On weekends it's usually quietest between 12pm and 2pm. The busiest weekend periods are 7am–9am and 2pm–11pm, so avoid those if you want the mole to yourself.
+  - q: Can I go inside the lighthouse?
+    a: No. It's a working navigation light marking the harbour entrance, so you view it from outside. The appeal is the walk out and the views over the ocean, the shipping channel and Rottnest Island.
+  - q: Is it good for sunset?
+    a: Yes. The mole faces west over the Indian Ocean. Google lists the site as open 24 hours, but obey any port gates or signs, and expect weekend evenings to be the busiest time.
+  - q: What else is nearby?
+    a: The WA Maritime Museum is close to the start of the mole. Bathers Beach, the Round House, Fishing Boat Harbour and the Rottnest ferry terminal at Victoria Quay are all a short walk from there.
 aiGenerated: true
 draft: false
 ---
@@ -109,7 +109,7 @@ Between ships, the view is all water. Watch for the swell breaking on the seawar
 
 ## Sunset, the Doctor and the weekend rush
 
-The mole faces west, so sunset drops straight into the ocean ahead of you. Google lists the site as open 24 hours at the moment. Port access can still change, so obey any gates or signage on the day.
+The mole faces west, so sunset drops straight into the ocean ahead of you. Google lists the site as open 24 hours. Port access can still change, so obey any gates or signage on the day.
 
 Weekends have a clear pattern. It's usually quietest between 12pm and 2pm. Try not to arrive between 7am and 9am, when early fishers and walkers fill the road. Also avoid 2pm–11pm, the long afternoon and evening stretch when most people drive out for sunset and stay into the night.
 

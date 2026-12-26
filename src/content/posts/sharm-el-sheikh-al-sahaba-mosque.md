@@ -60,7 +60,7 @@ place:
 tags:
   - "sharm el sheikh"
   - "old quarter"
-quickAnswer: "Al-Sahaba Mosque stands beside the Old Market in Sharm El Sheikh's Sharm El Maya district, and its pale stone domes and twin minarets are the main landmark of Old Sharm. At the moment it is listed as open 10am–10pm. The calmest times are usually 10am–2pm and 9pm–10pm; try to avoid 6pm–9pm on weekends, when it is at its busiest."
+quickAnswer: Al-Sahaba Mosque stands beside the Old Market in Sharm El Sheikh's Sharm El Maya district, and its pale stone domes and twin minarets are the main landmark of Old Sharm. It is listed as open 10am–10pm. The calmest times are usually 10am–2pm and 9pm–10pm; try to avoid 6pm–9pm on weekends, when it is at its busiest.
 faq:
   - q: "When is the quietest time to visit Al-Sahaba Mosque?"
     a: "Foot traffic is usually lowest from 10am to 2pm and from 9pm to 10pm, on weekdays and weekends alike. The busiest stretch is 6pm–9pm on weekends."
@@ -116,7 +116,7 @@ Agree the taxi fare before you get in. Drivers here often don't use the meter, a
 
 ## Timing your visit around the crowds
 
-At the moment the mosque is listed as open 10am–10pm daily. Mosques adjust visitor access around prayers and religious holidays, so check locally before making a special trip.
+The mosque is listed as open 10am–10pm daily. Mosques adjust visitor access around prayers and religious holidays, so check locally before making a special trip.
 
 BestTime's forecast of typical foot traffic points to two quiet windows. The first is 10am–2pm, any day of the week. The second is 9pm–10pm, when the lights are on but the evening rush has passed.
 

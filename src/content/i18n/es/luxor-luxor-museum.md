@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: luxor-luxor-museum
-srcHash: 'ad5472f686c1'
+srcHash: 'e0fe6b827bb3'
 title: 'Museo de Luxor: guía de viaje (4.6★)'
 description: A orillas del Nilo, en la Corniche de Luxor, el Museo de Luxor se encuentra entre el templo de Luxor y Karnak. Con una valoración de 4.6★ (8,256 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Museo de Luxor está en la Corniche de la ciudad de Luxor, entre el templo de Luxor y Karnak. Reúne una colección muy cuidada de estatuas, relieves de templos y dos momias reales, expuestas en salas en penumbra e iluminadas con focos. A la mayoría de los visitantes les bastan entre 1.5 y 2 horas. Actualmente abre de 9am a 2pm y de nuevo de 5pm a 8pm. Conviene evitar los fines de semana de 11am a 2pm y de 5pm a 8pm, que suelen ser sus horas de mayor afluencia.
+quickAnswer: El Museo de Luxor está en la Corniche de la ciudad de Luxor, entre el templo de Luxor y Karnak. Reúne una colección muy cuidada de estatuas, relieves de templos y dos momias reales, expuestas en salas en penumbra e iluminadas con focos. A la mayoría de los visitantes les bastan entre 1.5 y 2 horas. Abre de 9am a 2pm y de nuevo de 5pm a 8pm. Conviene evitar los fines de semana de 11am a 2pm y de 5pm a 8pm, que suelen ser sus horas de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Luxor?
     a: La previsión no señala ninguna franja tranquila concreta, pero sí indica que las horas de mayor afluencia son los fines de semana de 11am a 2pm y de 5pm a 8pm. Si va en fin de semana, llegue en las dos primeras horas tras la apertura de las 9am. Entre semana se evitan por completo esos picos.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre en dos sesiones, de 9am a 2pm y de 5pm a 8pm, con un cierre entre ambas. El horario cambia según la temporada y en torno a los días festivos, así que consulte la web oficial de antigüedades egipcias antes de ir.
+    a: Abre en dos sesiones, de 9am a 2pm y de 5pm a 8pm, con un cierre entre ambas. El horario cambia según la temporada y en torno a los días festivos, así que consulte la web oficial de antigüedades egipcias antes de ir.
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Luxor?
     a: Calcule entre 1.5 y 2 horas. Reserve la mayor parte del tiempo para la sala del escondite, con las estatuas del templo de Luxor, y para la sala de las momias reales.
   - q: ¿Cómo se llega desde el templo de Luxor?
@@ -47,7 +47,7 @@ Las vitrinas que las rodean, con armas y otros objetos afines, abordan las campa
 
 ## Una jornada en dos turnos
 
-El museo funciona en dos sesiones. Actualmente abre de 9am a 2pm, cierra durante las horas más calurosas de la tarde y vuelve a abrir de 5pm a 8pm. En Egipto, el horario de los museos varía según la temporada y en torno a los días festivos, así que confirme el de este mes en la web oficial de antigüedades egipcias antes de organizar su visita.
+El museo funciona en dos sesiones. Abre de 9am a 2pm, cierra durante las horas más calurosas de la tarde y vuelve a abrir de 5pm a 8pm. En Egipto, el horario de los museos varía según la temporada y en torno a los días festivos, así que confirme el de este mes en la web oficial de antigüedades egipcias antes de organizar su visita.
 
 Esa pausa de mediodía juega a su favor. Puede dedicar la mañana a las tumbas de la orilla occidental, descansar durante el calor y venir aquí cuando el sol ya esté bajo. Al caer la tarde, la Corniche se llena de paseantes y de coches de caballos, por lo que una visita vespertina encaja a la perfección antes de cenar junto al río.
 

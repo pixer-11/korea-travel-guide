@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: toronto-baps-shri-swaminarayan-mandir-toronto
-srcHash: '03f2d121fa4c'
+srcHash: '84d17605b6a8'
 title: 'BAPS Shri Swaminarayan Mandir: guía de viaje de Toronto (4.8★)'
 description: El BAPS Shri Swaminarayan Mandir de Toronto se encuentra en 61 Claireville Dr, en Etobicoke, junto a la autopista 427, en el extremo noroeste de la ciudad. Según Google, abre de 9am a 7pm. Con 4.8★ (8,740 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el extremo noroeste de Toronto, junto a la autopista 427, se alza el BAPS Shri Swaminarayan Mandir, en 61 Claireville Dr (Etobicoke). Google indica actualmente un horario de 9am a 7pm. Como las tardes de fin de semana, de 2pm a 7pm, suelen ser las de mayor afluencia, conviene ir entre semana o una mañana de sábado o domingo. Hay que llevar hombros y rodillas cubiertos, y lo habitual es descalzarse.
+quickAnswer: En el extremo noroeste de Toronto, junto a la autopista 427, se alza el BAPS Shri Swaminarayan Mandir, en 61 Claireville Dr (Etobicoke). Google indica un horario de 9am a 7pm. Como las tardes de fin de semana, de 2pm a 7pm, suelen ser las de mayor afluencia, conviene ir entre semana o una mañana de sábado o domingo. Hay que llevar hombros y rodillas cubiertos, y lo habitual es descalzarse.
 faq:
   - q: ¿Cuál es el horario?
     a: Según Google, abre todos los días de 9am a 7pm. Durante las festividades el horario puede variar, así que le recomendamos consultar la web oficial de BAPS Toronto antes de ir.
@@ -52,6 +52,6 @@ Se accede por el complejo principal, donde normalmente unos voluntarios le indic
 
 El momento que conviene evitar son las tardes de fin de semana. Los sábados y domingos, de 2pm a 7pm, llegan familias y grupos organizados, y tanto la zona del calzado como el santuario se llenan. Si solo puede ir en fin de semana, llegue poco después de la apertura de las 9am: así se marchará justo cuando empiece la afluencia.
 
-Entre semana no hay visitas familiares como las del fin de semana, de modo que el ambiente suele ser más tranquilo, sobre todo por la mañana. Aunque Google indica actualmente un horario de 9am a 7pm todos los días, el del templo puede cambiar durante las festividades. Consulte la web oficial de BAPS Toronto antes de ir.
+Entre semana no hay visitas familiares como las del fin de semana, de modo que el ambiente suele ser más tranquilo, sobre todo por la mañana. Aunque Google indica un horario de 9am a 7pm todos los días, el del templo puede cambiar durante las festividades. Consulte la web oficial de BAPS Toronto antes de ir.
 
 Con Diwali y el Año Nuevo hindú (Annakut) llegan grandes multitudes y vistosas exposiciones de ofrendas de comida. Es la ocasión ideal para ver el mandir en su momento de mayor animación y con la decoración más espléndida, aunque deberá armarse de paciencia para una larga espera.

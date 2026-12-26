@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-place-royale
-srcHash: '24d45aa4514a'
+srcHash: 'b7fcf9b34d02'
 title: 'Place Royale: guía de viaje de la ciudad de Quebec (4.7★)'
 description: En la Ciudad Baja (Basse-Ville) del Viejo Quebec, sobre el terreno donde Samuel de Champlain fundó la ciudad en 1608, se encuentra Place Royale, una pequeña plaza empedrada. Con una valoración de 4.7★ (2,756 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y varios consejos.
 quickAnswer: Place Royale es una pequeña plaza empedrada de la Ciudad Baja (Basse-Ville) del Viejo Quebec. Ocupa el terreno donde Samuel de Champlain fundó la ciudad en 1608. Permanece abierta a todas horas, y los fines de semana los momentos más tranquilos son de 7am–8am y de 10pm–11pm. Conviene evitar la franja de 11am–8pm del fin de semana, cuando se llena de gente.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Place Royale?
     a: Calcule entre 30 y 45 minutos para recorrer la plaza, ver el exterior de la iglesia y contemplar el mural de la Fresque des Québécois. Necesitará más tiempo si entra en la iglesia o si aprovecha para visitar también el Quartier Petit Champlain.
   - q: ¿Está abierta Place Royale por la noche?
-    a: Sí. Al tratarse de una plaza pública, actualmente figura como abierta las 24 horas. De hecho, la franja de 10pm–11pm del fin de semana es una de las más tranquilas.
+    a: Sí. Al tratarse de una plaza pública, figura como abierta las 24 horas. De hecho, la franja de 10pm–11pm del fin de semana es una de las más tranquilas.
 ---
 
 ## Donde nació Quebec

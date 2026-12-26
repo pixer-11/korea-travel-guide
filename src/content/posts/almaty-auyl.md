@@ -63,16 +63,16 @@ tags:
   - "local restaurant"
 quickAnswer: "AUYL is a restaurant in Almaty on Kerey-Zhanibek Khandar street, well rated by diners, on the pricier side and still fairly under the radar. It's usually calmest from 9pm to 11pm on any day of the week. On weekends, try not to come between 12pm and 8pm, when it's at its busiest."
 faq:
-  - q: "When is the quietest time to visit AUYL?"
-    a: "It's usually calmest from 9pm to 11pm, on weekdays and weekends. On Saturdays and Sundays, avoid 12pm to 8pm, the busiest stretch."
-  - q: "What are AUYL's opening hours?"
-    a: "At the moment it opens 12pm to midnight Monday to Friday, 11am to midnight on Saturday, and 11am to 11pm on Sunday. Check before you go, since hours can change."
-  - q: "How do I get to AUYL?"
-    a: "Book a Yandex Go taxi and paste the Cyrillic address, улица Керей-Жанибек хандар 586, Almaty 050020. Check the pin lands on number 586."
-  - q: "Do I need a reservation?"
-    a: "For weekend afternoons and early evenings, yes, it's wise. Your hotel can book by phone. Late weekday tables are usually easier to get without one."
-  - q: "Should I tip at AUYL?"
-    a: "Check the bill for a service charge (обслуживание) first. If one is included, no extra tip is expected. If not, around ten percent is customary in Almaty."
+  - q: When is the quietest time to visit AUYL?
+    a: It's usually calmest from 9pm to 11pm, on weekdays and weekends. On Saturdays and Sundays, avoid 12pm to 8pm, the busiest stretch.
+  - q: What are AUYL's opening hours?
+    a: It opens 12pm to midnight Monday to Friday, 11am to midnight on Saturday, and 11am to 11pm on Sunday. Check before you go, since hours can change.
+  - q: How do I get to AUYL?
+    a: Book a Yandex Go taxi and paste the Cyrillic address, улица Керей-Жанибек хандар 586, Almaty 050020. Check the pin lands on number 586.
+  - q: Do I need a reservation?
+    a: For weekend afternoons and early evenings, yes, it's wise. Your hotel can book by phone. Late weekday tables are usually easier to get without one.
+  - q: Should I tip at AUYL?
+    a: Check the bill for a service charge (обслуживание) first. If one is included, no extra tip is expected. If not, around ten percent is customary in Almaty.
 aiGenerated: true
 draft: false
 ---

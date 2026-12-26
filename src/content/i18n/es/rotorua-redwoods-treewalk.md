@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: rotorua-redwoods-treewalk
-srcHash: 'fb3de8c3cfad'
+srcHash: '4ea6a565a35b'
 title: 'Redwoods Treewalk: guía de viaje de Rotorua (4.6★)'
 description: A pocos minutos en coche del centro de Rotorua, en Whakarewarewa, el Redwoods Treewalk es una pasarela elevada de 28 puentes colgantes tendidos entre secuoyas de California de más de 120 años. Con una valoración de 4.6★ (14,666 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En Whakarewarewa, a pocos minutos en coche del centro de Rotorua, el Redwoods Treewalk recorre a gran altura 28 puentes colgantes tendidos entre secuoyas de California de más de 120 años. Actualmente abre de 9am a 11pm (los sábados, hasta las 11:30pm) y, al caer la noche, unos faroles iluminan el recorrido. Entre semana suele haber menos gente de 9am a 10am o de 9pm a 11pm; los fines de semana conviene evitar la franja de 10am a 8pm e ir a partir de las 8pm.
+quickAnswer: En Whakarewarewa, a pocos minutos en coche del centro de Rotorua, el Redwoods Treewalk recorre a gran altura 28 puentes colgantes tendidos entre secuoyas de California de más de 120 años. Abre de 9am a 11pm (los sábados, hasta las 11:30pm) y, al caer la noche, unos faroles iluminan el recorrido. Entre semana suele haber menos gente de 9am a 10am o de 9pm a 11pm; los fines de semana conviene evitar la franja de 10am a 8pm e ir a partir de las 8pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Redwoods Treewalk?
     a: Entre semana, las horas más tranquilas suelen ser de 9am a 10am y de 9pm a 11pm. Los fines de semana, lo mejor es ir a partir de las 8pm y evitar la franja de mayor afluencia, de 10am a 8pm.
   - q: ¿Es mejor ir de día o de noche?
-    a: Son dos experiencias distintas. De día se aprecian con detalle los árboles y el sotobosque, mientras que de noche los faroles iluminan las secuoyas y el recorrido. Por ahora el horario se extiende hasta las 11pm, o hasta las 11:30pm los sábados.
+    a: Son dos experiencias distintas. De día se aprecian con detalle los árboles y el sotobosque, mientras que de noche los faroles iluminan las secuoyas y el recorrido. El horario se extiende hasta las 11pm, o hasta las 11:30pm los sábados.
   - q: ¿Cuánto se tarda en hacer el recorrido?
     a: La mayoría de los visitantes cruza los 28 puentes en unos 30–45 minutos. Si además quiere recorrer los senderos gratuitos a pie de suelo del bosque de Whakarewarewa, calcule algo más de tiempo.
   - q: ¿Cómo se llega desde el centro de Rotorua?
@@ -28,7 +28,7 @@ Son 28 puentes en total. Cada uno cede ligeramente bajo el peso de quien lo atra
 
 En realidad se trata de dos paseos distintos. Con luz natural, la atención se va a la textura de la corteza, al musgo y a los rayos que se cuelan entre las copas. Cuando oscurece, los faroles colgados de los troncos bañan el bosque de un resplandor cálido y los puentes pasan a ser lo más luminoso entre los árboles.
 
-Actualmente se abre todos los días a las 9am y se cierra a las 11pm, salvo los sábados, en que el cierre es a las 11:30pm. Como estos horarios pueden variar, consulte la web oficial antes de planear una visita tardía. El paseo nocturno encaja sin problema después de cenar en la ciudad.
+Se abre todos los días a las 9am y se cierra a las 11pm, salvo los sábados, en que el cierre es a las 11:30pm. Como estos horarios pueden variar, consulte la web oficial antes de planear una visita tardía. El paseo nocturno encaja sin problema después de cenar en la ciudad.
 
 ## Cómo evitar las aglomeraciones en los puentes
 

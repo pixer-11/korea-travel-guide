@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está Cobarde en Ciudad de México?
     a: La apertura en Ciudad de México es muy reciente, así que le recomendamos confirmar la dirección y la colonia en su página web oficial o en sus redes sociales antes de salir. El restaurante original se encuentra en Oaxaca.
   - q: ¿Hace falta reservar en Cobarde?
-    a: Es muy aconsejable. Al tratarse de una apertura nueva y con un Bib Gourmand de Michelin, las mesas pueden agotarse enseguida. En los canales oficiales de Cobarde encontrará cómo reservar y el horario actual.
+    a: Es muy aconsejable. Al tratarse de una apertura nueva y con un Bib Gourmand de Michelin, las mesas pueden agotarse enseguida. En los canales oficiales de Cobarde encontrará cómo reservar y el horario.
   - q: ¿Qué tipo de cocina ofrece Cobarde?
     a: Alta cocina con espíritu pop. El chef Pako Cortés parte de una base mexicana y oaxaqueña a la que incorpora sabores de Asia, de Oriente Medio y de Europa del Este. Lo mejor es descubrir la carta en el propio restaurante, ya que los platos de un local recién inaugurado pueden cambiar.
   - q: ¿Es Cobarde un buen sitio para probar mezcal?

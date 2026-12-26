@@ -112,7 +112,7 @@ The NMEC is very popular, so timing matters more than almost anything else. Best
 - **Weekends:** quietest 9am–11am
 - **Avoid:** weekends from 1pm–3pm, when school groups and families usually fill the mummy hall
 
-At the moment Google lists the museum as open 9am–5pm every day of the week. Museum hours in Egypt shift around holidays and Ramadan, so check the official NMEC site for this month's schedule. Going at opening also gets you to the mummies before the tour coaches arrive. That's the difference between a quiet room and a shuffling line past the glass.
+Google lists the museum as open 9am–5pm every day of the week. Museum hours in Egypt shift around holidays and Ramadan, so check the official NMEC site for this month's schedule. Going at opening also gets you to the mummies before the tour coaches arrive. That's the difference between a quiet room and a shuffling line past the glass.
 
 ## Inside the gates: tickets, cameras, guides
 

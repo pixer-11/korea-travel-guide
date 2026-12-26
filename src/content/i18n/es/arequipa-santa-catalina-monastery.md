@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: arequipa-santa-catalina-monastery
-srcHash: '5e663491a0df'
+srcHash: '2436eb1e2b56'
 title: 'Monasterio de Santa Catalina: guía de viaje de Arequipa (4.7★)'
 description: El Monasterio de Santa Catalina se encuentra en Santa Catalina 301, en el centro histórico de Arequipa y a pocos pasos al norte de la Plaza de Armas. Tiene una valoración de 4.7★ con 10,618 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Monasterio de Santa Catalina se encuentra en Santa Catalina 301, en pleno centro histórico de Arequipa y a pocos pasos al norte de la Plaza de Armas. Este convento dominico del siglo XVI funciona como una pequeña ciudad amurallada, y para recorrerlo con calma hacen falta entre dos y tres horas. Los mejores momentos son de 9am a 10am cualquier día y, los fines de semana, de 4pm a 5pm. Conviene evitar los fines de semana entre las 12pm y las 2pm.
@@ -53,7 +53,7 @@ En el nivel superior hay además una pasarela elevada. Desde allí la vista se e
 
 Aquí el horario importa más que en la mayoría de los monumentos. Tanto entre semana como en fin de semana, la franja más tranquila es la de 9am a 10am. Los fines de semana también hay calma de 4pm a 5pm.
 
-No llegue un fin de semana entre las 12pm y las 2pm. A esas horas la zona de entrada y las calles más conocidas están en su momento de mayor afluencia, y en la calle Córdoba se alargan las ya lentas colas para hacer fotos. Actualmente el monasterio abre a las 9am y cierra a las 5pm, de modo que la franja de la tarde del fin de semana se reduce a una sola hora.
+No llegue un fin de semana entre las 12pm y las 2pm. A esas horas la zona de entrada y las calles más conocidas están en su momento de mayor afluencia, y en la calle Córdoba se alargan las ya lentas colas para hacer fotos. El monasterio abre a las 9am y cierra a las 5pm, de modo que la franja de la tarde del fin de semana se reduce a una sola hora.
 
 Como en otros museos de este tipo, el horario varía a lo largo del año, y algunas noches el monasterio ha abierto en horario nocturno. Consulte en la web oficial el horario del mes en curso, incluida la hora del último acceso. Por la mañana, la luz se posa con más suavidad sobre la piedra blanca, mientras que el sol de última hora de la tarde realza los rojos y los azules.
 

@@ -53,7 +53,7 @@ place:
 tags:
   - "jasper"
   - "old quarter"
-quickAnswer: "The Jasper Park Information Centre is the stone-and-timber building at 500 Connaught Drive in downtown Jasper, Alberta, where Parks Canada and local tourism staff give out trail conditions, maps and passes for Jasper National Park. Go between 9am and 10am, its quietest hour on both weekdays and weekends, and avoid weekend afternoons from 12pm to 5pm. It currently opens 9am–5pm, but hours change with the season, so check the official Parks Canada site before you go."
+quickAnswer: The Jasper Park Information Centre is the stone-and-timber building at 500 Connaught Drive in downtown Jasper, Alberta, where Parks Canada and local tourism staff give out trail conditions, maps and passes for Jasper National Park. Go between 9am and 10am, its quietest hour on both weekdays and weekends, and avoid weekend afternoons from 12pm to 5pm. It opens 9am–5pm, but hours change with the season, so check the official Parks Canada site before you go.
 faq:
   - q: "When is the quietest time to visit the Jasper Park Information Centre?"
     a: "9am–10am is usually the quietest hour on both weekdays and weekends. Avoid weekend afternoons from 12pm to 5pm, when it's typically busiest."
@@ -91,7 +91,7 @@ Tell them how many hours you have, how fit your group is and whether you have a 
 
 ## Beating the line at the counter
 
-The quietest hour is 9am–10am, on weekdays and weekends alike. At the moment the doors open at 9am, so arriving right then is the cleanest way in. Weekend afternoons are the time to avoid. From 12pm to 5pm the building is at its busiest, and the line can stretch back toward the door.
+The quietest hour is 9am–10am, on weekdays and weekends alike. The doors open at 9am, so arriving right then is the cleanest way in. Weekend afternoons are the time to avoid. From 12pm to 5pm the building is at its busiest, and the line can stretch back toward the door.
 
 A few habits make the visit quicker:
 
@@ -124,6 +124,6 @@ From here the town is easy to use as a base:
 
 ## Timing your visit through the year
 
-The schedule depends on the season. Google currently shows 9am–5pm every day, but visitor centres in mountain parks change their hours through the year and can close on some holidays. Check the official Parks Canada site for this month's hours before you plan around them.
+The schedule depends on the season. Google shows 9am–5pm every day, but visitor centres in mountain parks change their hours through the year and can close on some holidays. Check the official Parks Canada site for this month's hours before you plan around them.
 
 Jasper is also a dark sky preserve. Staff can tell you about stargazing spots and any evening programs running that season. That's worth asking if you're staying overnight rather than driving through.

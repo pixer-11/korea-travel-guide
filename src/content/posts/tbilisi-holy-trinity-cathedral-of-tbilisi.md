@@ -41,18 +41,18 @@ place:
 tags:
   - "tbilisi"
   - "top attraction"
-quickAnswer: "Holy Trinity Cathedral of Tbilisi, known locally as Sameba, stands on Elia Hill in the Avlabari district, about a 10-minute uphill walk from Avlabari metro station (Line 1). It currently opens 7am–10pm Monday to Friday and 7am–9pm at weekends. Plan on 45–90 minutes, and cover shoulders and knees before you go in."
+quickAnswer: Holy Trinity Cathedral of Tbilisi, known locally as Sameba, stands on Elia Hill in the Avlabari district, about a 10-minute uphill walk from Avlabari metro station (Line 1). It opens 7am–10pm Monday to Friday and 7am–9pm at weekends. Plan on 45–90 minutes, and cover shoulders and knees before you go in.
 faq:
-  - q: "How do I get to Holy Trinity Cathedral by metro?"
-    a: "Take Line 1 to Avlabari station, then walk uphill for about 10 minutes. From the Old Town you can instead cross the Bridge of Peace and climb through Rike Park, which takes 20–30 minutes."
-  - q: "What should I wear to visit Sameba Cathedral?"
-    a: "Women should cover their heads and wear a skirt below the knee. Men should not wear shorts and should take off their hats inside. Everyone should cover their shoulders. Wraps are often available at the entrance, but bringing your own scarf is safer."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 7am–10pm Monday to Friday and 7am–9pm on Saturday and Sunday. Hours can change on religious holidays, so check before a late visit."
-  - q: "How long should I spend there?"
-    a: "45–90 minutes covers the cathedral, the lower chapels when they're open, the bell tower and the grounds. Add an hour or two if you're combining it with Metekhi Church and Rike Park."
-  - q: "When is the best time to avoid crowds?"
-    a: "Weekday mornings close to the 7am opening usually come before the tour groups. Sunday mornings and major feast days are the busiest because of services."
+  - q: How do I get to Holy Trinity Cathedral by metro?
+    a: Take Line 1 to Avlabari station, then walk uphill for about 10 minutes. From the Old Town you can instead cross the Bridge of Peace and climb through Rike Park, which takes 20–30 minutes.
+  - q: What should I wear to visit Sameba Cathedral?
+    a: Women should cover their heads and wear a skirt below the knee. Men should not wear shorts and should take off their hats inside. Everyone should cover their shoulders. Wraps are often available at the entrance, but bringing your own scarf is safer.
+  - q: What are the opening hours?
+    a: It opens 7am–10pm Monday to Friday and 7am–9pm on Saturday and Sunday. Hours can change on religious holidays, so check before a late visit.
+  - q: How long should I spend there?
+    a: 45–90 minutes covers the cathedral, the lower chapels when they're open, the bell tower and the grounds. Add an hour or two if you're combining it with Metekhi Church and Rike Park.
+  - q: When is the best time to avoid crowds?
+    a: Weekday mornings close to the 7am opening usually come before the tour groups. Sunday mornings and major feast days are the busiest because of services.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -102,7 +102,7 @@ Sameba is very popular, with both pilgrims and tour groups. On Sunday mornings a
 
 Morning sun hits the facade facing the Old Town, which makes it the sharper time for photos of the steps. Late in the day, the grounds look back across the river toward Narikala and the Old Town as the light drops.
 
-At the moment the gates close at 10pm on weekdays and 9pm at weekends, so an evening visit is possible. Church schedules change on feast days, though, so check before planning a late trip around them. On Orthodox Christmas (7 January) and at Easter, expect big crowds and services running late into the night.
+The gates close at 10pm on weekdays and 9pm at weekends, so an evening visit is possible. Church schedules change on feast days, though, so check before planning a late trip around them. On Orthodox Christmas (7 January) and at Easter, expect big crowds and services running late into the night.
 
 ## Pairing it with the rest of Avlabari
 

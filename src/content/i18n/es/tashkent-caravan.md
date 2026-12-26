@@ -49,4 +49,4 @@ Caravan se encuentra dentro del propio Taskent y, como la mayoría de los restau
 
 Una vez dentro, hay que esperar una comida completa y sentada, no un bocado rápido: varios platos, un servicio sin prisas y un menú construido alrededor de los clásicos uzbekos, más allá del plov. Conviene llegar con apetito y, si es posible, en grupo para compartir, ya que gran parte de la cultura gastronómica uzbeka, y el formato de Caravan en particular, se basa en fuentes comunitarias antes que en platos individuales.
 
-El código de vestimenta es informal-elegante, no formal, acorde con un restaurante que recibe de todo, desde celebraciones familiares hasta visitas de dignatarios. Ante cualquier duda sobre horarios actuales, precios o política de reservas, una llamada previa evita cualquier contratiempo en la puerta.
+El código de vestimenta es informal-elegante, no formal, acorde con un restaurante que recibe de todo, desde celebraciones familiares hasta visitas de dignatarios. Ante cualquier duda sobre horarios, precios o política de reservas, una llamada previa evita cualquier contratiempo en la puerta.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bath-mr-b-s-emporium-of-reading-delights
-srcHash: '42bc3d929241'
+srcHash: '2f81e782c914'
 title: 'Mr B''s Emporium of Reading Delights: guía de viaje de Bath'
 description: En el número 14-15 de John St, en pleno centro de Bath y a pocos pasos de Milsom Street y Queen Square, se encuentra Mr B's Emporium of Reading Delights, una librería independiente con 4.9★ (1,298 reseñas). Descubra qué opinan los visitantes, los horarios y algunos consejos para su visita.
-quickAnswer: 'Mr B''s Emporium of Reading Delights es una librería independiente del centro de Bath, situada en el 14-15 de John St, a pocos pasos de Milsom Street y Queen Square. Lo que de verdad merece la pena es conversar con los libreros: cuénteles cuál fue el último libro que le encantó y le pondrán en las manos alguno del que nunca había oído hablar. En la actualidad abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 5pm.'
+quickAnswer: 'Mr B''s Emporium of Reading Delights es una librería independiente del centro de Bath, situada en el 14-15 de John St, a pocos pasos de Milsom Street y Queen Square. Lo que de verdad merece la pena es conversar con los libreros: cuénteles cuál fue el último libro que le encantó y le pondrán en las manos alguno del que nunca había oído hablar. Abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 5pm.'
 faq:
   - q: ¿Dónde se encuentra exactamente Mr B's Emporium en Bath?
     a: En el 14-15 de John St, Bath BA1 2JL. Es una calle lateral situada justo al oeste de Milsom Street y cerca de Queen Square, a unos 15 minutos a pie de la estación de Bath Spa.
   - q: ¿Cuál es el horario de apertura?
-    a: En la actualidad abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 5pm. En días festivos conviene comprobarlo antes de ir.
+    a: Abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 5pm. En días festivos conviene comprobarlo antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para curiosear bastan unos 45 minutos. Si desea charlar con calma con los libreros para que le recomienden algo, o tomar una bebida en una de las butacas, cuente con una hora o más.
   - q: ¿Qué son la cabina de lectura y el «Reading Spa»?
@@ -39,7 +39,7 @@ En caja se aceptan tarjetas con normalidad. Las suscripciones de regalo, en las 
 
 ## Cómo encajarla en un día en Bath
 
-Actualmente, la librería abre de lunes a sábado de 9:30am a 5:30pm. Los domingos el horario es más corto, de 11am a 5pm, así que no conviene dejar la visita para última hora de la tarde. En días festivos los horarios pueden variar, por lo que es aconsejable comprobarlos antes de desplazarse expresamente.
+La librería abre de lunes a sábado de 9:30am a 5:30pm. Los domingos el horario es más corto, de 11am a 5pm, así que no conviene dejar la visita para última hora de la tarde. En días festivos los horarios pueden variar, por lo que es aconsejable comprobarlos antes de desplazarse expresamente.
 
 Una mañana lluviosa es el momento ideal, y las bebidas gratuitas y las butacas parecen hechas a propósito para ello. Si el día está seco, puede intercalarla entre las termas romanas (Roman Baths) y la subida a pie hasta el Royal Crescent, ya que John Street queda más o menos a mitad de camino. Si llega poco después de la apertura, antes de que el centro se llene de gente, tendrá más posibilidades de contar con toda la atención de un librero.
 

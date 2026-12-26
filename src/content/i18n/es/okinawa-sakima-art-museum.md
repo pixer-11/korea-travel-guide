@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: okinawa-sakima-art-museum
-srcHash: '5b8d266efb47'
+srcHash: '1d0313d1235d'
 title: 'Museo de Arte Sakima: guía de viaje de Okinawa (4.4★)'
 description: 'En Uehara (Ginowan), en el centro de Okinawa, el pequeño Museo de Arte Sakima es de titularidad privada y ocupa unos terrenos devueltos del borde de la Estación Aérea del Cuerpo de Marines de Estados Unidos en Futenma. 4.4★ (344 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Uehara (Ginowan), en el centro de Okinawa, se encuentra el Museo de Arte Sakima, un pequeño museo privado levantado sobre terrenos devueltos del borde de la Estación Aérea del Cuerpo de Marines de Estados Unidos en Futenma. Allí se conserva el enorme mural sobre la Batalla de Okinawa pintado por el matrimonio Maruki. Conviene reservar entre 1 y 1,5 horas para la visita. Tenga en cuenta que actualmente cierra los martes y que el resto de los días abre de 9:30am a 5pm.
+quickAnswer: En Uehara (Ginowan), en el centro de Okinawa, se encuentra el Museo de Arte Sakima, un pequeño museo privado levantado sobre terrenos devueltos del borde de la Estación Aérea del Cuerpo de Marines de Estados Unidos en Futenma. Allí se conserva el enorme mural sobre la Batalla de Okinawa pintado por el matrimonio Maruki. Conviene reservar entre 1 y 1,5 horas para la visita. Tenga en cuenta que cierra los martes y que el resto de los días abre de 9:30am a 5pm.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Arte Sakima?
     a: La mayoría de los visitantes pasa allí entre 1 y 1,5 horas. Es tiempo suficiente para contemplar el mural de la Batalla de Okinawa, recorrer las salas más pequeñas y subir a la azotea, desde la que se domina la Estación Aérea de Futenma.
   - q: ¿Abre el Museo de Arte Sakima los lunes?
-    a: Sí. Actualmente abre de 9:30am a 5pm los lunes y de miércoles a domingo, y cierra los martes. Como los horarios pueden cambiar, consulte la web oficial antes de ir.
+    a: Sí. Abre de 9:30am a 5pm los lunes y de miércoles a domingo, y cierra los martes. Como los horarios pueden cambiar, consulte la web oficial antes de ir.
   - q: ¿Cómo se llega al Museo de Arte Sakima desde Naha?
     a: Ningún tren llega a Ginowan. En coche se tarda aproximadamente entre 30 y 45 minutos, según el tráfico. Desde la terminal de autobuses de Naha salen autobuses locales hacia Ginowan y Futenma; antes de salir, compruebe la ruta vigente y la parada más cercana.
   - q: ¿Por qué es conocido sobre todo el museo?
@@ -58,7 +58,7 @@ El único ferrocarril de Okinawa, el monorraíl Yui Rail, no sale del área de N
 
 Este museo de gestión privada es un lugar tranquilo, y los visitantes se comportan en consecuencia. Una visita suele desarrollarse así:
 
-- **Martes:** por ahora, el museo cierra los martes. El resto de la semana abre de 9:30am a 5pm, incluidos los lunes, día en que muchos museos japoneses permanecen cerrados. Por eso el lunes es una buena opción para visitarlo.
+- **Martes:** el museo cierra los martes. El resto de la semana abre de 9:30am a 5pm, incluidos los lunes, día en que muchos museos japoneses permanecen cerrados. Por eso el lunes es una buena opción para visitarlo.
 - **Entradas:** se compran en la recepción, donde están expuestas las tarifas, que también figuran en la web oficial. Si piensa pagar con tarjeta, pregunte si la aceptan antes de hacer cola.
 - **Fotografías:** las normas pueden variar según la sala y la obra. Pregunte en recepción antes de sacar el móvil y fíjese en los carteles.
 - **Volumen:** hable en voz baja delante del mural. Algunos visitantes son okinawenses cuyas familias vivieron la batalla.

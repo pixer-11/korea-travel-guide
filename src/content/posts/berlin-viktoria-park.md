@@ -132,7 +132,7 @@ The best way to see it is from the bottom. Start at the pool on Kreuzbergstraße
 
 ## The 7am window
 
-Viktoria Park is one of the most-visited green spaces in Kreuzberg. Google currently lists it as open 24 hours, but the hours you choose make a big difference.
+Viktoria Park is one of the most-visited green spaces in Kreuzberg. Google lists it as open 24 hours, but the hours you choose make a big difference.
 
 BestTime's forecast of typical foot traffic puts the calmest stretch at **7am–8am on weekdays** and **7am–9am on weekends**. At those hours the summit terrace is mostly joggers and dog walkers, and you can photograph the monument without anyone in the frame.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: berlin-alte-nationalgalerie
-srcHash: '645e29ca6d3a'
+srcHash: 'a23af090bb37'
 title: 'Alte Nationalgalerie: guía de viaje de Berlín (4.5★)'
 description: En la Isla de los Museos, en el distrito berlinés de Mitte, se alza la Alte Nationalgalerie, un museo de arte con forma de templo que alberga obras de Caspar David Friedrich, Adolph Menzel y una notable selección de impresionistas franceses. Con 4.5★ (10,303 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la Isla de los Museos, dentro del distrito berlinés de Mitte, se levanta la Alte Nationalgalerie, un museo de arte con forma de templo que custodia obras de Caspar David Friedrich, Adolph Menzel y una notable selección de impresionistas franceses. Actualmente abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Como los fines de semana entre las 11:00 y las 18:00 suelen ser las horas de mayor afluencia, conviene ir entre semana o presentarse en la puerta a las 10:00.
+quickAnswer: En la Isla de los Museos, dentro del distrito berlinés de Mitte, se levanta la Alte Nationalgalerie, un museo de arte con forma de templo que custodia obras de Caspar David Friedrich, Adolph Menzel y una notable selección de impresionistas franceses. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Como los fines de semana entre las 11:00 y las 18:00 suelen ser las horas de mayor afluencia, conviene ir entre semana o presentarse en la puerta a las 10:00.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Alte Nationalgalerie?
     a: Según las previsiones de BestTime, los fines de semana entre las 11:00 y las 18:00 son las horas de mayor afluencia. Para evitarlas, lo mejor es ir entre semana. Si va en fin de semana, llegue a las 10:00, hora de apertura, antes de la oleada de media mañana.
   - q: ¿Abre la Alte Nationalgalerie los lunes?
-    a: No. Por ahora cierra los lunes y abre de martes a domingo, de 10:00 a 18:00. Como el horario puede cambiar según la temporada y en días festivos, consulte smb.museum antes de ir.
+    a: No. Cierra los lunes y abre de martes a domingo, de 10:00 a 18:00. Como el horario puede cambiar según la temporada y en días festivos, consulte smb.museum antes de ir.
   - q: ¿Cómo se llega a la Alte Nationalgalerie?
     a: Puede tomar el S-Bahn hasta Hackescher Markt (S3, S5, S7, S9) y cruzar el Spree a pie. Otra opción es la U5 hasta Museumsinsel, o bien los tranvías M1 o 12 hasta Am Kupfergraben. La entrada está en Bodestraße 1-3.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -54,7 +54,7 @@ Calcule entre 1.5 y 2.5 horas para la visita, y algo más si después quiere sen
 
 Al tratarse de uno de los museos más conocidos de Berlín, merece la pena organizar la visita teniendo en cuenta la afluencia de público. Según las previsiones de BestTime, las horas de mayor afluencia se concentran los fines de semana entre las 11:00 y las 18:00. Procure no llegar a media tarde de un sábado, cuando la sala de Friedrich se llena y se forma una larga cola en el guardarropa.
 
-Lo más cómodo es ir entre semana. Si solo puede acudir en fin de semana, preséntese en la puerta a las 10:00, a la hora de apertura: quien llega antes de la oleada de media mañana suele contemplar a los románticos antes que los grupos organizados. Tenga presente que, por ahora, el museo cierra los lunes. Como el horario puede variar a lo largo del año y en días festivos, consulte smb.museum antes de ir.
+Lo más cómodo es ir entre semana. Si solo puede acudir en fin de semana, preséntese en la puerta a las 10:00, a la hora de apertura: quien llega antes de la oleada de media mañana suele contemplar a los románticos antes que los grupos organizados. Tenga presente que el museo cierra los lunes. Como el horario puede variar a lo largo del año y en días festivos, consulte smb.museum antes de ir.
 
 ## Entradas, bolsos y normas de comportamiento
 

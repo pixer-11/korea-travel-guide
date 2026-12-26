@@ -42,18 +42,18 @@ place:
 tags:
   - "orchard road"
   - "art gallery"
-quickAnswer: "YANG Gallery sits on Orchard Road, Singapore, at unit #01-11 on the ground floor of Voco Orchard (581 Orchard Rd). It currently opens 10am–7pm every day of the week, and a walk-through takes 20–40 minutes. Get off at Orchard MRT or Orchard Boulevard MRT and walk west along the boulevard."
+quickAnswer: 'YANG Gallery sits on Orchard Road, Singapore, at unit #01-11 on the ground floor of Voco Orchard (581 Orchard Rd). It opens 10am–7pm every day of the week, and a walk-through takes 20–40 minutes. Get off at Orchard MRT or Orchard Boulevard MRT and walk west along the boulevard.'
 faq:
-  - q: "Where exactly is YANG Gallery on Orchard Road?"
-    a: "It's at 581 Orchard Rd, unit #01-11, on the ground floor of Voco Orchard, opposite Forum The Shopping Mall and Far East Shopping Centre, at the western end of Orchard Road."
-  - q: "What is the nearest MRT station?"
-    a: "Orchard MRT (North-South and Thomson-East Coast lines) is roughly an 8–10 minute walk west past Wheelock Place. Orchard Boulevard MRT on the Thomson-East Coast Line is also close."
-  - q: "What are the opening hours?"
-    a: "Currently 10am–7pm, Monday through Sunday. Hours can change, so check before a special trip."
-  - q: "How long should I spend there?"
-    a: "Most visitors need 20–40 minutes. It's a single ground-floor gallery, so it pairs well with shopping or a trip to the Botanic Gardens."
-  - q: "Can I take photos inside?"
-    a: "Ask the staff first. Photo rules can vary by artist and exhibition."
+  - q: Where exactly is YANG Gallery on Orchard Road?
+    a: 'It''s at 581 Orchard Rd, unit #01-11, on the ground floor of Voco Orchard, opposite Forum The Shopping Mall and Far East Shopping Centre, at the western end of Orchard Road.'
+  - q: What is the nearest MRT station?
+    a: Orchard MRT (North-South and Thomson-East Coast lines) is roughly an 8–10 minute walk west past Wheelock Place. Orchard Boulevard MRT on the Thomson-East Coast Line is also close.
+  - q: What are the opening hours?
+    a: 10am–7pm, Monday through Sunday. Hours can change, so check before a special trip.
+  - q: How long should I spend there?
+    a: Most visitors need 20–40 minutes. It's a single ground-floor gallery, so it pairs well with shopping or a trip to the Botanic Gardens.
+  - q: Can I take photos inside?
+    a: Ask the staff first. Photo rules can vary by artist and exhibition.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

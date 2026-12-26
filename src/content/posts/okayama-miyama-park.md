@@ -62,11 +62,7 @@ place:
 tags:
   - okayama
   - park
-quickAnswer: >-
-  Miyama Park is a large hillside park in Tai, Tamano, south of Okayama city,
-  with a duck pond, a playground and tree-lined walking paths. The grounds are
-  currently open 24 hours. Weekends are busy from 8am to 5pm, so come on a
-  weekday for a calmer daytime walk.
+quickAnswer: Miyama Park is a large hillside park in Tai, Tamano, south of Okayama city, with a duck pond, a playground and tree-lined walking paths. The grounds are open 24 hours. Weekends are busy from 8am to 5pm, so come on a weekday for a calmer daytime walk.
 faq:
   - q: When is the quietest time to visit Miyama Park?
     a: Try a weekday before 10am, as the park tends to be busiest from 10am to 3pm on weekdays. Weekends are busy from 8am to 5pm, so for a calm walk in daylight, go on a weekday.

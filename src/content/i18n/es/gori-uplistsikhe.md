@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: gori-uplistsikhe
-srcHash: '78cad3c2b870'
+srcHash: '9136542d893a'
 title: 'Uplistsije: guía de viaje desde Gori (4.7★)'
 description: 'Sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), se alza Uplistsije, una ciudad excavada en la roca y uno de los yacimientos arqueológicos más conocidos del país. 4.7★ (12,415 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Uplistsije es una ciudad troglodita excavada en la roca sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), y figura entre los yacimientos arqueológicos más conocidos del país. Actualmente abre todos los días de 10am a 7pm, aunque el horario varía según la temporada, por lo que conviene consultar la web oficial antes de ir. Calcule entre 1.5 y 2 horas de visita y procure llegar poco después de la apertura para adelantarse a las furgonetas de excursiones que vienen de Tiflis.
+quickAnswer: Uplistsije es una ciudad troglodita excavada en la roca sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), y figura entre los yacimientos arqueológicos más conocidos del país. Abre todos los días de 10am a 7pm, aunque el horario varía según la temporada, por lo que conviene consultar la web oficial antes de ir. Calcule entre 1.5 y 2 horas de visita y procure llegar poco después de la apertura para adelantarse a las furgonetas de excursiones que vienen de Tiflis.
 faq:
   - q: ¿Cómo se llega a Uplistsije desde Gori?
     a: Lo más práctico es tomar un taxi en Gori. El yacimiento queda a unos 10–15 km al este, junto al pueblo de Kvakhvreli. Como los taxis no esperan allí, acuerde con el conductor un tiempo de espera o el viaje de vuelta.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a Uplistsije?
     a: Reserve entre 1.5 y 2 horas para subir por el camino principal, ver la Sala de la Reina Tamar y la Iglesia del Príncipe y bajar por el túnel hasta el río. Si quiere recorrer el centro de visitantes, necesitará algo más de tiempo.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am a 7pm. Como el horario cambia a lo largo del año y en algunos festivos, consulte en la web oficial el de este mes.
+    a: Abre todos los días de 10am a 7pm. Como el horario cambia a lo largo del año y en algunos festivos, consulte en la web oficial el de este mes.
   - q: ¿Cuál es el mejor momento para la visita?
     a: 'Lo ideal es llegar justo a la apertura de las 10am o bien a última hora de la tarde, porque así se suelen evitar los grupos que llegan de Tiflis. Si puede, no vaya en días de lluvia: la arenisca, pulida por el uso, se vuelve resbaladiza.'
 ---

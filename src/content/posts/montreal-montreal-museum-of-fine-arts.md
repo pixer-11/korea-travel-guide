@@ -57,37 +57,18 @@ place:
 tags:
   - montreal
   - museum
-quickAnswer: >-
-  The Montreal Museum of Fine Arts sits on Rue Sherbrooke Ouest in Montreal's
-  Golden Square Mile, a short walk from Guy-Concordia metro on the Green Line.
-  Give it 2–4 hours. On weekdays it's calmest from 10am to 11am, and on
-  Wednesdays, when it currently stays open until 9pm, also from 5pm to 6pm. On
-  weekends, try not to arrive between 12pm and 5pm.
+quickAnswer: The Montreal Museum of Fine Arts sits on Rue Sherbrooke Ouest in Montreal's Golden Square Mile, a short walk from Guy-Concordia metro on the Green Line. Give it 2–4 hours. On weekdays it's calmest from 10am to 11am, and on Wednesdays, when it stays open until 9pm, also from 5pm to 6pm. On weekends, try not to arrive between 12pm and 5pm.
 faq:
   - q: When is the quietest time to visit the Montreal Museum of Fine Arts?
-    a: >-
-      On weekdays, 10am–11am and 5pm–6pm are the quietest windows. The 5pm–6pm
-      slot only exists on Wednesday, when the museum currently stays open until
-      9pm. Avoid weekends between 12pm and 5pm, the busiest stretch.
+    a: On weekdays, 10am–11am and 5pm–6pm are the quietest windows. The 5pm–6pm slot only exists on Wednesday, when the museum stays open until 9pm. Avoid weekends between 12pm and 5pm, the busiest stretch.
   - q: Which metro station is closest?
-    a: >-
-      Guy-Concordia on the Green Line is about a five-minute walk south of the
-      museum. Peel, also on the Green Line, is a similar walk away.
+    a: Guy-Concordia on the Green Line is about a five-minute walk south of the museum. Peel, also on the Green Line, is a similar walk away.
   - q: Is the museum open on Mondays?
-    a: >-
-      No, it's currently closed on Mondays. It opens 10am–5pm Tuesday to Sunday,
-      with a late opening to 9pm on Wednesdays. Hours change around holidays, so
-      check the official site before you go.
+    a: No, it's closed on Mondays. It opens 10am–5pm Tuesday to Sunday, with a late opening to 9pm on Wednesdays. Hours change around holidays, so check the official site before you go.
   - q: How long should I spend there?
-    a: >-
-      About three hours covers the Québec and Canadian galleries plus one other
-      pavilion. Allow most of a day if you also want to see a major temporary
-      exhibition.
+    a: About three hours covers the Québec and Canadian galleries plus one other pavilion. Allow most of a day if you also want to see a major temporary exhibition.
   - q: What's nearby to pair with a visit?
-    a: >-
-      McGill University and the mansions of the Golden Square Mile are a short
-      walk away. Rue Crescent's cafés are a few blocks south. Mount Royal park
-      starts up the hill to the north.
+    a: McGill University and the mansions of the Golden Square Mile are a short walk away. Rue Crescent's cafés are a few blocks south. Mount Royal park starts up the hill to the north.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-22'
@@ -123,7 +104,7 @@ Three hours covers the highlights at a steady walk. A full day is realistic if a
 
 ## Wednesday after dark
 
-The museum's late night is its timing quirk. At the moment it's open 10am–5pm Tuesday to Sunday and closed Mondays. On Wednesdays it stays open until 9pm.
+The museum's late night is its timing quirk. It's open 10am–5pm Tuesday to Sunday and closed Mondays. On Wednesdays it stays open until 9pm.
 
 That evening is the best slot of the week. The weekday window from 5pm to 6pm is one of the two quietest times we have data for, and only Wednesday opening reaches it. Office workers drift in later in the evening. If you arrive straight after 5pm, the first stretch is often yours.
 

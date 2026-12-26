@@ -57,12 +57,7 @@ place:
 tags:
   - luxor
   - Ramesseum
-quickAnswer: >-
-  The Ramesseum is the mortuary temple of Ramesses II at Al Qarna on Luxor's
-  West Bank. It sees far fewer visitors than the Valley of the Kings, and it
-  holds the fallen colossus behind Shelley's "Ozymandias" and carved scenes of
-  the Battle of Qadesh. It currently opens 6am–5pm, so plan 60–90 minutes and
-  avoid weekends between 10am and 3pm, when it usually gets busiest.
+quickAnswer: The Ramesseum is the mortuary temple of Ramesses II at Al Qarna on Luxor's West Bank. It sees far fewer visitors than the Valley of the Kings, and it holds the fallen colossus behind Shelley's "Ozymandias" and carved scenes of the Battle of Qadesh. It opens 6am–5pm, so plan 60–90 minutes and avoid weekends between 10am and 3pm, when it usually gets busiest.
 faq:
   - q: When is the quietest time to visit the Ramesseum?
     a: >-
@@ -143,7 +138,7 @@ The guardians decide how much you see. Uniformed guards, called ghaffirs, watch 
 
 A polite "la, shukran" (no, thank you) works if you'd rather wander alone. Say it once, smile, and keep walking. Don't climb on the fallen statue or the pillars, however tempting the photo.
 
-Timing is the other half. The site currently opens at 6am and closes at 5pm. Hours across Luxor's temples move with the season, so check the official Egyptian antiquities site for this month's times. Try not to arrive on a weekend between 10am and 3pm, which is when it usually gets busiest. On top of that, the midday sun on open stone is punishing.
+Timing is the other half. The site opens at 6am and closes at 5pm. Hours across Luxor's temples move with the season, so check the official Egyptian antiquities site for this month's times. Try not to arrive on a weekend between 10am and 3pm, which is when it usually gets busiest. On top of that, the midday sun on open stone is punishing.
 
 The easy win is to go early, before 10am, when the low light shows up the reliefs. There's very little shade outside the hypostyle hall, so bring water and a hat. Allow 60–90 minutes, longer if you want to read the Qadesh walls properly.
 

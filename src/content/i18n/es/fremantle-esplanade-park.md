@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: fremantle-esplanade-park
-srcHash: '4badec07efa1'
+srcHash: '9b0c0de63635'
 title: 'Esplanade Park: guía de viaje de Fremantle (4.5★)'
 description: 'En Marine Terrace, entre el centro de Fremantle y Fishing Boat Harbour, Esplanade Park ofrece una gran explanada de césped a la sombra de altos pinos de la isla Norfolk, además de una noria panorámica, un parque infantil y una cafetería. 4.5★ (2,729 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Marine Terrace, entre el centro de Fremantle y Fishing Boat Harbour, Esplanade Park ofrece una gran explanada de césped a la sombra de altos pinos de la isla Norfolk, además de una noria panorámica, un parque infantil y una cafetería. Según Google, el parque está abierto actualmente las 24 horas. Basta con dedicarle una hora, aunque conviene reservar más tiempo si se combina la visita con Bathers Beach y el puerto.
+quickAnswer: En Marine Terrace, entre el centro de Fremantle y Fishing Boat Harbour, Esplanade Park ofrece una gran explanada de césped a la sombra de altos pinos de la isla Norfolk, además de una noria panorámica, un parque infantil y una cafetería. Según Google, el parque está abierto las 24 horas. Basta con dedicarle una hora, aunque conviene reservar más tiempo si se combina la visita con Bathers Beach y el puerto.
 faq:
   - q: ¿Dónde se encuentra exactamente Esplanade Park en Fremantle?
     a: En Marine Terrace, Fremantle WA 6160, entre el West End de la ciudad y Fishing Boat Harbour. Bathers Beach y la Round House quedan a pocos minutos a pie.
   - q: ¿Cómo se llega desde Perth?
     a: Lo más cómodo es tomar el tren hasta la estación de Fremantle, final de la línea, y caminar hacia el sur atravesando el centro durante unos 10–15 minutos. Otra opción son los autobuses gratuitos CAT de Fremantle, que recorren el centro en circuito.
   - q: ¿El parque abre por la noche?
-    a: Según Google, el parque en sí está abierto actualmente las 24 horas. La noria, la cafetería y el parque infantil tienen sus propios horarios, por lo que conviene consultarlos aparte.
+    a: Según Google, el parque en sí está abierto las 24 horas. La noria, la cafetería y el parque infantil tienen sus propios horarios, por lo que conviene consultarlos aparte.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una hora basta para un pícnic o una vuelta en la noria. Si además quiere visitar Fishing Boat Harbour, Bathers Beach, la Round House y el WA Shipwrecks Museum, todos muy cerca, reserve media jornada.
   - q: ¿Es un buen lugar para ir con niños?
@@ -34,7 +34,7 @@ El parque da a Marine Terrace, en el lado del antiguo West End de Fremantle que 
 - **A pie desde la zona de cafés:** el Cappuccino Strip de South Terrace queda a pocas manzanas hacia el interior.
 
 ## Cómo aprovechar el parque
-Según Google, el parque está abierto actualmente las 24 horas. La noria, la cafetería y el parque infantil se rigen por horarios propios, así que conviene consultarlos antes de planear una vuelta nocturna. Los precios de las entradas de la noria están expuestos en la taquilla.
+Según Google, el parque está abierto las 24 horas. La noria, la cafetería y el parque infantil se rigen por horarios propios, así que conviene consultarlos antes de planear una vuelta nocturna. Los precios de las entradas de la noria están expuestos en la taquilla.
 
 Muchas tardes de verano sopla con fuerza la brisa marina del suroeste conocida como el «Fremantle Doctor». Merece la pena ir preparado:
 

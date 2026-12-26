@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: oxford-oxford-castle-prison
-srcHash: '506ccbc19020'
+srcHash: '2871882a1451'
 title: 'Prisión del Castillo de Oxford (Oxford Castle Prison): guía de viaje (4.4★)'
 description: 'En pleno centro de Oxford, sobre New Road y a unos 10 minutos a pie de la estación de tren, se encuentra la Prisión del Castillo de Oxford. La visita se hace con guías disfrazados que recorren la torre sajona, la cripta de 900 años y el antiguo pabellón penitenciario. 4.4★ (7,660 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Oxford, sobre New Road y a unos 10 minutos a pie de la estación de tren, se encuentra la Prisión del Castillo de Oxford. Solo se visita con guías disfrazados, que acompañan al grupo por la torre sajona, la cripta de 900 años y el antiguo pabellón penitenciario. Actualmente abre de 10am–5:30pm, aunque el horario varía a lo largo del año, de modo que conviene consultar la web oficial y reservar con antelación. Si además piensa subir al montículo del castillo, calcule unas dos horas.
+quickAnswer: En pleno centro de Oxford, sobre New Road y a unos 10 minutos a pie de la estación de tren, se encuentra la Prisión del Castillo de Oxford. Solo se visita con guías disfrazados, que acompañan al grupo por la torre sajona, la cripta de 900 años y el antiguo pabellón penitenciario. Abre de 10am–5:30pm, aunque el horario varía a lo largo del año, de modo que conviene consultar la web oficial y reservar con antelación. Si además piensa subir al montículo del castillo, calcule unas dos horas.
 faq:
   - q: ¿Cómo se llega a la Prisión del Castillo de Oxford desde la estación de tren?
     a: Desde la estación de tren de Oxford, camine hacia el este por Park End Street hasta New Road. Son unos 10 minutos por terreno llano. La estación de autobuses de Gloucester Green está más o menos a la misma distancia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto dura la visita?
     a: La visita guiada dura alrededor de una hora. Si además quiere subir al montículo del castillo y ver la exposición, calcule unas dos horas en total.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de 10am–5:30pm. El horario varía a lo largo del año y en algunos festivos, así que consulte en la web oficial el de este mes.
+    a: Abre de 10am–5:30pm. El horario varía a lo largo del año y en algunos festivos, así que consulte en la web oficial el de este mes.
   - q: ¿Es apta para personas con movilidad reducida?
     a: Algunas zonas resultan difíciles. La torre de San Jorge tiene una escalera estrecha y empinada, a la cripta se baja por escalones y el sendero del montículo es muy pendiente. Antes de reservar, póngase en contacto con el recinto para informarse sobre alternativas sin escalones.
 ---
@@ -39,7 +39,7 @@ Al terminar, puede subir al montículo por su cuenta. El sendero es corto pero e
 
 Al tratarse de una de las atracciones más visitadas de Oxford, las visitas se agotan. En lugar de hacer cola en taquilla, reserve un turno con hora en la web oficial, sobre todo si va en fin de semana o en vacaciones escolares.
 
-- **Horario:** por ahora abre de 10am–5:30pm, pero cambia según la temporada y en algunos festivos. Consulte en internet el calendario de este mes.
+- **Horario:** abre de 10am–5:30pm, pero cambia según la temporada y en algunos festivos. Consulte en internet el calendario de este mes.
 - **Duración:** la visita dura alrededor de una hora. Reserve tiempo adicional para el montículo y las salas de exposición.
 - **Accesibilidad:** tanto la escalera de la torre como los escalones de la cripta son estrechos. Si necesita alternativas sin escalones, pregunte en taquilla antes de reservar.
 - **A primera hora:** las visitas del primer turno suelen adelantarse a los autocares de excursionistas que llegan desde Londres.

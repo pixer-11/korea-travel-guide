@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: da-lat-bao-dai-palace-3
-srcHash: '8ec9db7c7cc2'
+srcHash: '56527b62b19e'
 title: 'Palacio de Bao Dai III: guía de viaje de Da Lat (4.2★)'
 description: En lo alto de una colina cubierta de pinos, en el 1 de Triệu Việt Vương, se alza el Palacio de Bao Dai III, residencia de verano del último emperador de Vietnam, terminada en 1938 y situada a poca distancia al suroeste del lago Xuan Huong, en Da Lat. Con 4.2★ (9,726 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Terminado en 1938, el Palacio de Bao Dai III fue la residencia de verano del último emperador de Vietnam. Se encuentra en una colina poblada de pinos, en el 1 de Triệu Việt Vương, a un breve trayecto al suroeste del lago Xuan Huong, en Da Lat. Para recorrer con calma las estancias de sus dos plantas y los jardines, calcule entre 60 y 90 minutos. Actualmente abre de 7:00am–5:30pm, y la visita más tranquila es a primera hora de la mañana, antes de que lleguen los autocares turísticos.
+quickAnswer: Terminado en 1938, el Palacio de Bao Dai III fue la residencia de verano del último emperador de Vietnam. Se encuentra en una colina poblada de pinos, en el 1 de Triệu Việt Vương, a un breve trayecto al suroeste del lago Xuan Huong, en Da Lat. Para recorrer con calma las estancias de sus dos plantas y los jardines, calcule entre 60 y 90 minutos. Abre de 7:00am–5:30pm, y la visita más tranquila es a primera hora de la mañana, antes de que lleguen los autocares turísticos.
 faq:
   - q: ¿Cuánto tiempo hace falta para visitar el Palacio de Bao Dai III?
     a: Calcule entre 60 y 90 minutos. Es tiempo suficiente para recorrer sin prisa las estancias de ambas plantas y pasear por los jardines. Si quiere hacerse fotos con trajes de época en el jardín, reserve algo más.
   - q: ¿A qué hora abre el Palacio de Bao Dai III?
-    a: Actualmente abre todos los días de la semana de 7:00am–5:30pm. Como los horarios de los lugares patrimoniales pueden variar según la temporada y en los días festivos, conviene consultar la información oficial antes de ir, sobre todo si piensa visitarlo a última hora.
+    a: Abre todos los días de la semana de 7:00am–5:30pm. Como los horarios de los lugares patrimoniales pueden variar según la temporada y en los días festivos, conviene consultar la información oficial antes de ir, sobre todo si piensa visitarlo a última hora.
   - q: ¿Cómo se llega al Palacio de Bao Dai III desde el centro de Da Lat?
     a: El palacio está en el 1 de Triệu Việt Vương, sobre una colina al suroeste del lago Xuan Huong. Desde el lago o desde el mercado de Da Lat, un Grab o un taxi tarda unos diez minutos. Los conductores lo conocen como Dinh Bảo Đại. También se puede ir a pie, aunque el último tramo de subida es empinado.
   - q: ¿Hay algo que deba saber antes de entrar?
@@ -63,7 +63,7 @@ Si llega en avión, tenga en cuenta que el aeropuerto de Liên Khương queda a 
 
 En Da Lat hace fresco todo el año y las mañanas en la colina pueden ser frías, de modo que lleve una prenda ligera de abrigo aunque en la costa haya pasado calor. Entre diciembre y marzo, aproximadamente, son los meses más secos y los que ofrecen la luz más nítida sobre los jardines y los pinos.
 
-De mayo a octubre, más o menos, los chubascos de tarde son frecuentes. Es otra razón para ir por la mañana: aunque las estancias interiores sirven de buen refugio, lo mejor de la visita son los jardines en un día seco. Actualmente abre todos los días de 7:00am a 5:30pm. Los horarios de los lugares patrimoniales pueden cambiar a lo largo del año y en festivos, así que consulte la información oficial si piensa ir a última hora de la tarde.
+De mayo a octubre, más o menos, los chubascos de tarde son frecuentes. Es otra razón para ir por la mañana: aunque las estancias interiores sirven de buen refugio, lo mejor de la visita son los jardines en un día seco. Abre todos los días de 7:00am a 5:30pm. Los horarios de los lugares patrimoniales pueden cambiar a lo largo del año y en festivos, así que consulte la información oficial si piensa ir a última hora de la tarde.
 
 ## Qué combinar en el sur de Da Lat
 

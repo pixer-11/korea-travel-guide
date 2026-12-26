@@ -43,10 +43,10 @@ place:
 tags:
   - glasgow
   - local market
-quickAnswer: Barras Market is Glasgow's long-running weekend market on the Gallowgate in the East End, selling bric-a-brac, vintage goods and antiques. It currently trades on Saturdays and Sundays from 10am to 4pm and is closed Monday to Friday, so plan a weekend visit and check before you go. Give it one to two hours, then walk on to Glasgow Green. The People's Palace museum there is closed, with reopening planned for December 2029.
+quickAnswer: Barras Market is Glasgow's long-running weekend market on the Gallowgate in the East End, selling bric-a-brac, vintage goods and antiques. It trades on Saturdays and Sundays from 10am to 4pm and is closed Monday to Friday, so plan a weekend visit and check before you go. Give it one to two hours, then walk on to Glasgow Green. The People's Palace museum there is closed, with reopening planned for December 2029.
 faq:
   - q: When is Barras Market open?
-    a: Currently it trades on Saturdays and Sundays from 10am to 4pm and is closed Monday to Friday. Hours can change around holidays, so check before you go.
+    a: It trades on Saturdays and Sundays from 10am to 4pm and is closed Monday to Friday. Hours can change around holidays, so check before you go.
   - q: How do I get to Barras Market?
     a: It is at 244 Gallowgate, a short walk east of Glasgow Cross. High Street and Argyle Street train stations are both walkable, and several buses run along the Gallowgate. Parking nearby is limited on market days.
   - q: Can I pay by card at the Barras?
@@ -64,7 +64,7 @@ Start at the arched gateway on the Gallowgate with "The Barras" painted across i
 
 ## A market that only exists at weekends
 
-The timing matters most here. At the moment Barras Market trades only on Saturday and Sunday, 10am to 4pm, and is closed Monday to Friday. Turn up on a Wednesday and you will find shutters and an empty street.
+The timing matters most here. Barras Market trades only on Saturday and Sunday, 10am to 4pm, and is closed Monday to Friday. Turn up on a Wednesday and you will find shutters and an empty street.
 
 Market hours can shift around holidays and through the year, so check the current schedule before you travel across the city. Within the weekend window, the better stock tends to go early. Arriving near the 10am start gives you first look at the tables before the regulars have picked them over.
 

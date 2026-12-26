@@ -42,16 +42,16 @@ tags:
   - "night view"
 quickAnswer: "White Bridge in Kutaisi is a short, pale metal footbridge over the Rioni River in the old centre, a few minutes' walk from Colchis Fountain and the Green Bazaar. It's open around the clock, so you can cross it any time, and 15–20 minutes is enough unless you then follow the river. Pair it with Bagrati Cathedral on the hill above for an easy half-day on foot."
 faq:
-  - q: "How long do I need at White Bridge in Kutaisi?"
-    a: "About 15–20 minutes for the bridge itself, including photos on the glass panels. Allow an extra hour if you walk up to Bagrati Cathedral on the far side."
-  - q: "Is White Bridge open at night?"
-    a: "Yes. It's a public bridge and currently listed as open 24 hours. It's lit after dark, and evening is a good time to cross with fewer people around."
-  - q: "How do I get to White Bridge from the city centre?"
-    a: "Walk. It's a short stroll from Colchis Fountain on David Aghmashenebeli Square and close to the Green Bazaar. Ride-hailing apps like Bolt can drop you nearby if you're coming from further out."
-  - q: "Is it safe to stand on the glass panels?"
-    a: "The glass panels are built into the deck for people to walk and stand on, and visitors do it constantly. Take turns, because others will be waiting for the same photo."
-  - q: "What else is near White Bridge?"
-    a: "Bagrati Cathedral on Ukimerioni Hill, the Green Bazaar, Colchis Fountain, the city cable car and Kutaisi Botanical Garden are all close. Gelati Monastery and Motsameta make an easy half-day trip by car."
+  - q: How long do I need at White Bridge in Kutaisi?
+    a: About 15–20 minutes for the bridge itself, including photos on the glass panels. Allow an extra hour if you walk up to Bagrati Cathedral on the far side.
+  - q: Is White Bridge open at night?
+    a: Yes. It's a public bridge and listed as open 24 hours. It's lit after dark, and evening is a good time to cross with fewer people around.
+  - q: How do I get to White Bridge from the city centre?
+    a: Walk. It's a short stroll from Colchis Fountain on David Aghmashenebeli Square and close to the Green Bazaar. Ride-hailing apps like Bolt can drop you nearby if you're coming from further out.
+  - q: Is it safe to stand on the glass panels?
+    a: The glass panels are built into the deck for people to walk and stand on, and visitors do it constantly. Take turns, because others will be waiting for the same photo.
+  - q: What else is near White Bridge?
+    a: Bagrati Cathedral on Ukimerioni Hill, the Green Bazaar, Colchis Fountain, the city cable car and Kutaisi Botanical Garden are all close. Gelati Monastery and Motsameta make an easy half-day trip by car.
 aiGenerated: true
 draft: false
 ---

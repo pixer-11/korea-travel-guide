@@ -45,37 +45,18 @@ place:
 tags:
   - inverness
   - historic site
-quickAnswer: >-
-  Clava Cairns is a Bronze Age burial site about 6 miles east of Inverness, a
-  short drive from Culloden Battlefield. It has three stone cairns, each ringed
-  by standing stones, and it is currently listed as open 24 hours. Plan on 45
-  minutes to an hour, and go early or late in the day if you want to beat the
-  tour coaches.
+quickAnswer: Clava Cairns is a Bronze Age burial site about 6 miles east of Inverness, a short drive from Culloden Battlefield. It has three stone cairns, each ringed by standing stones, and it is listed as open 24 hours. Plan on 45 minutes to an hour, and go early or late in the day if you want to beat the tour coaches.
 faq:
   - q: How do I get to Clava Cairns from Inverness without a car?
-    a: >-
-      There is no direct bus. You can take a bus to Culloden and then walk about
-      20–30 minutes down narrow country lanes with no pavements, or get a taxi.
-      Many Highland and Outlander day tours from Inverness also stop here.
+    a: There is no direct bus. You can take a bus to Culloden and then walk about 20–30 minutes down narrow country lanes with no pavements, or get a taxi. Many Highland and Outlander day tours from Inverness also stop here.
   - q: Is Clava Cairns open at any time of day?
-    a: >-
-      Google currently lists it as open 24 hours, and there is no gate. Opening
-      arrangements can change, so check Historic Environment Scotland's official
-      site before an early-morning or evening visit.
+    a: Google lists it as open 24 hours, and there is no gate. Opening arrangements can change, so check Historic Environment Scotland's official site before an early-morning or evening visit.
   - q: How long do I need at Clava Cairns?
-    a: >-
-      Most visitors spend 45 minutes to an hour walking around the three cairns
-      and reading the panels. Add an hour or two if you're also visiting
-      Culloden Battlefield, about a mile away.
+    a: Most visitors spend 45 minutes to an hour walking around the three cairns and reading the panels. Add an hour or two if you're also visiting Culloden Battlefield, about a mile away.
   - q: Are there toilets or a café at Clava Cairns?
-    a: >-
-      No. There is just a small parking area. The closest facilities are at the
-      Culloden Battlefield visitor centre.
+    a: No. There is just a small parking area. The closest facilities are at the Culloden Battlefield visitor centre.
   - q: What is the connection between Clava Cairns and Outlander?
-    a: >-
-      Stone circles like Clava's are widely seen as the inspiration for the
-      Craigh na Dun stones in Outlander. That is one reason the site gets busy
-      with tour groups in the middle of the day.
+    a: Stone circles like Clava's are widely seen as the inspiration for the Craigh na Dun stones in Outlander. That is one reason the site gets busy with tour groups in the middle of the day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-17'
@@ -109,7 +90,7 @@ The car park is just a small lay-by. Once it fills, cars end up lining the lane.
 
 ## Getting the stones to yourself
 
-Clava is very popular, partly because of Outlander: the books' Craigh na Dun stones were inspired by sites like this one. Tour coaches tend to stop here in the middle of the day, often straight after Culloden. Arriving early in the morning or in the evening usually means sharing the circles with far fewer people. Google currently lists the site as open 24 hours, but check Historic Environment Scotland's site before planning a dawn or dusk visit.
+Clava is very popular, partly because of Outlander: the books' Craigh na Dun stones were inspired by sites like this one. Tour coaches tend to stop here in the middle of the day, often straight after Culloden. Arriving early in the morning or in the evening usually means sharing the circles with far fewer people. Google lists the site as open 24 hours, but check Historic Environment Scotland's site before planning a dawn or dusk visit.
 
 A few habits help here:
 

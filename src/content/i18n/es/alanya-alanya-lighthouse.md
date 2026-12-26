@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: alanya-alanya-lighthouse
-srcHash: 'b58a55b23d3c'
+srcHash: 'd328212bc60c'
 title: 'Faro de Alanya: guía de viaje (4.7★)'
 description: En el extremo occidental de la península del castillo de Alanya, sobre un saliente rocoso, se alza el Faro de Alanya. Con 4.7★ (1,623 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos prácticos.
-quickAnswer: En el extremo occidental de la península del castillo de Alanya, sobre un saliente rocoso, se alza el Faro de Alanya. Se llega con un sencillo paseo por la costa desde la cueva de Damlataş y la playa de Cleopatra, y actualmente abre de 9am–5pm. Reserve una hora para la caminata de ida, la contemplación de los acantilados y un descanso sobre las rocas. Lo ideal es ir por la mañana, antes de que apriete el calor del mediodía.
+quickAnswer: En el extremo occidental de la península del castillo de Alanya, sobre un saliente rocoso, se alza el Faro de Alanya. Se llega con un sencillo paseo por la costa desde la cueva de Damlataş y la playa de Cleopatra, y abre de 9am–5pm. Reserve una hora para la caminata de ida, la contemplación de los acantilados y un descanso sobre las rocas. Lo ideal es ir por la mañana, antes de que apriete el calor del mediodía.
 faq:
   - q: ¿Cómo se llega al Faro de Alanya?
     a: A pie, por la carretera costera que rodea la base occidental de la península del castillo. El paseo empieza cerca de la cueva de Damlataş, al final de la playa de Cleopatra, y es llano y asfaltado. Si quiere acortar la caminata, los taxis y los dolmuş (microbuses) llegan hasta la zona de Damlataş.
   - q: ¿Cuál es el horario?
-    a: Según la información actual, abre todos los días de 9am–5pm. Como el horario puede variar según la temporada, compruébelo en Google o pregunte en la zona antes de ir.
+    a: Según la información publicada, abre todos los días de 9am–5pm. Como el horario puede variar según la temporada, compruébelo en Google o pregunte en la zona antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una hora aproximadamente le bastará para el paseo desde Damlataş, un rato en las rocas y la vuelta. Si además visita la cueva de Damlataş y el castillo, cuente con media jornada.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
@@ -48,7 +48,7 @@ Google clasifica el lugar como un recinto de tipo museo con horario fijo. Antes 
 
 ## Cuándo ir
 
-Según la información actual, el Faro de Alanya abre de 9am–5pm todos los días de la semana. En lugares como este el horario puede variar según la temporada, de modo que le recomendamos comprobarlo en Google o preguntar en la zona antes de salir.
+Según la información publicada, el Faro de Alanya abre de 9am–5pm todos los días de la semana. En lugares como este el horario puede variar según la temporada, de modo que le recomendamos comprobarlo en Google o preguntar en la zona antes de salir.
 
 En verano, lo más sensato es ir por la mañana. El camino no ofrece ninguna protección del sol y, a primera hora de la tarde, la roca ya acumula mucho calor. Si llega poco después de las 9am, normalmente se adelantará a quienes vienen tras pasar la mañana en la playa.
 

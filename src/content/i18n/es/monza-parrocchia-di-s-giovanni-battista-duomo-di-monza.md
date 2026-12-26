@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: monza-parrocchia-di-s-giovanni-battista-duomo-di-monza
-srcHash: 'f0fba0d659b3'
+srcHash: 'cffc19335a99'
 title: 'Parrocchia di S. Giovanni Battista Duomo di Monza: guía de viaje'
 description: 'Catedral de Monza, situada en la Piazza Duomo del casco antiguo y a 15 minutos a pie de la estación, la Parrocchia di S. Giovanni Battista Duomo di Monza custodia la Corona Férrea de Lombardía. Valoración de 4.7★ (6,385 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Parrocchia di S. Giovanni Battista Duomo di Monza es la catedral de Monza. Se alza en la Piazza Duomo, en pleno casco antiguo, a 15 minutos a pie de la estación, y en ella se conserva la Corona Férrea de Lombardía. Actualmente abre de 7:30am a 12pm y de 3pm a 6pm, con cierre a mediodía. Los fines de semana, las horas de mayor afluencia van de 9am a 12pm y de 3pm a 6pm; por eso, si va en sábado o domingo, lo más tranquilo es llegar a la apertura de las 7:30am.
+quickAnswer: La Parrocchia di S. Giovanni Battista Duomo di Monza es la catedral de Monza. Se alza en la Piazza Duomo, en pleno casco antiguo, a 15 minutos a pie de la estación, y en ella se conserva la Corona Férrea de Lombardía. Abre de 7:30am a 12pm y de 3pm a 6pm, con cierre a mediodía. Los fines de semana, las horas de mayor afluencia van de 9am a 12pm y de 3pm a 6pm; por eso, si va en sábado o domingo, lo más tranquilo es llegar a la apertura de las 7:30am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la catedral de Monza?
     a: Los fines de semana suele haber más gente de 9am a 12pm y de 3pm a 6pm. Si va en sábado o domingo, preséntese a las 7:30am, cuando abre la iglesia y aún no ha empezado la afluencia. Por lo general, entre semana la visita resulta más cómoda.
   - q: ¿Se puede ver la Corona Férrea de Lombardía?
     a: Sí. Se guarda en el altar de la capilla de Teodolinda, que normalmente se visita con las visitas guiadas organizadas junto con el museo de la catedral. La reserva se hace en la web oficial del museo, donde figuran los horarios y las entradas vigentes.
   - q: ¿Abre la catedral a la hora de comer?
-    a: No. Por ahora abre de 7:30am a 12pm y de 3pm a 6pm, y entre ambas franjas permanece cerrada. En días festivos y fiestas religiosas el horario puede variar, así que conviene comprobarlo antes de ir.
+    a: No. Abre de 7:30am a 12pm y de 3pm a 6pm, y entre ambas franjas permanece cerrada. En días festivos y fiestas religiosas el horario puede variar, así que conviene comprobarlo antes de ir.
   - q: ¿Cómo se llega al Duomo desde Milán?
     a: Desde Milano Centrale o Porta Garibaldi salen trenes regionales y de cercanías hacia Monza; el trayecto dura unos 15 minutos. Después basta con caminar hacia el norte por la Via Italia hasta la Piazza Duomo, un paseo de unos 15 minutos.
   - q: ¿Cuánto tiempo hay que dedicarle y qué hay cerca?
@@ -54,7 +54,7 @@ No tiene sentido entrar en coche al casco antiguo, ya que es zona de tráfico re
 
 ## El cierre de mediodía y la afluencia del fin de semana
 
-Organice la visita teniendo en cuenta la pausa del mediodía. Por ahora, la iglesia abre de 7:30am a 12pm, cierra hasta las 3pm y vuelve a abrir hasta las 6pm. Este horario partido se aplica todos los días de la semana. Si llega a las 11:45, le pedirán que salga enseguida.
+Organice la visita teniendo en cuenta la pausa del mediodía. La iglesia abre de 7:30am a 12pm, cierra hasta las 3pm y vuelve a abrir hasta las 6pm. Este horario partido se aplica todos los días de la semana. Si llega a las 11:45, le pedirán que salga enseguida.
 
 El verdadero inconveniente son los fines de semana. Los sábados y domingos, la mayor afluencia suele darse de 9am a 12pm y de 3pm a 6pm; es decir, ambas franjas de apertura completas salvo los primeros 90 minutos. Si solo puede ir en fin de semana, acuda a las 7:30am, cuando normalmente aún no se han formado las aglomeraciones. Si dispone de un día laborable, la visita será más relajada.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: berlin-dussmann-das-kulturkaufhaus
-srcHash: '9a6b9ea0115c'
+srcHash: 'aa44e3a0c7f9'
 title: 'Dussmann das KulturKaufhaus: guía de viaje de Berlín (4.8★)'
 description: En el número 90 de Friedrichstraße, en el distrito berlinés de Mitte y a pocos pasos de la estación S+U Friedrichstraße, Dussmann das KulturKaufhaus reparte libros, música y cine en varias plantas. Con 4.8★ (22,930 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos prácticos.
-quickAnswer: Dussmann das KulturKaufhaus es una gran tienda de libros, música y cine repartida en varias plantas. Se encuentra en Friedrichstraße 90, en el distrito berlinés de Mitte, a pocos pasos de la estación S+U Friedrichstraße. Actualmente abre de lunes a viernes hasta medianoche, y la hora más tranquila para visitarla es entre las 9 a. m. y las 10 a. m. de los días laborables. Conviene evitar los fines de semana entre las 11 a. m. y las 9 p. m., cuando suele registrar la mayor afluencia.
+quickAnswer: Dussmann das KulturKaufhaus es una gran tienda de libros, música y cine repartida en varias plantas. Se encuentra en Friedrichstraße 90, en el distrito berlinés de Mitte, a pocos pasos de la estación S+U Friedrichstraße. Abre de lunes a viernes hasta medianoche, y la hora más tranquila para visitarla es entre las 9 a. m. y las 10 a. m. de los días laborables. Conviene evitar los fines de semana entre las 11 a. m. y las 9 p. m., cuando suele registrar la mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Dussmann das KulturKaufhaus?
     a: Según la previsión de BestTime, la franja más tranquila es entre las 9 a. m. y las 10 a. m. de los días laborables. Procure evitar los fines de semana entre las 11 a. m. y las 9 p. m., cuando suele haber más gente.
   - q: ¿Cómo se llega a Dussmann das KulturKaufhaus?
     a: Tome la U6 o el S-Bahn (S3, S5, S7, S9, entre otras líneas) hasta la estación de Friedrichstraße y, desde allí, camine unos minutos hacia el sur hasta Friedrichstraße 90. La parada de U-Bahn Unter den Linden queda también a una manzana.
   - q: ¿Abre Dussmann hasta tarde o los domingos?
-    a: Actualmente abre de lunes a viernes de 9 a. m. a medianoche, los sábados de 9 a. m. a 11:30 p. m. y los domingos de 1 p. m. a 8 p. m. Consulte el horario antes de ir, sobre todo en fechas cercanas a días festivos.
+    a: Abre de lunes a viernes de 9 a. m. a medianoche, los sábados de 9 a. m. a 11:30 p. m. y los domingos de 1 p. m. a 8 p. m. Consulte el horario antes de ir, sobre todo en fechas cercanas a días festivos.
   - q: ¿Vende Dussmann libros en inglés?
     a: Sí. Dispone de una sección dedicada a los libros en inglés, además de música, cine, regalos, papelería y una cafetería.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -32,7 +32,7 @@ Obsérvelo primero desde abajo y vuelva a mirarlo desde cada planta mientras sub
 
 ## Medianoche en Friedrichstraße
 
-El horario es la gran peculiaridad de este edificio. Ahora mismo abre de lunes a viernes de 9 a. m. a medianoche, y los sábados de 9 a. m. a 11:30 p. m. El domingo la jornada es más corta, de 1 p. m. a 8 p. m., algo nada desdeñable en un país donde la mayoría de los comercios permanecen cerrados todo el domingo.
+El horario es la gran peculiaridad de este edificio. Abre de lunes a viernes de 9 a. m. a medianoche, y los sábados de 9 a. m. a 11:30 p. m. El domingo la jornada es más corta, de 1 p. m. a 8 p. m., algo nada desdeñable en un país donde la mayoría de los comercios permanecen cerrados todo el domingo.
 
 Por eso constituye una de las pocas opciones para la noche en el centro de Berlín. Puede asistir a un espectáculo en la zona, cenar y después curiosear entre las novelas a las 10:30 p. m. Antes de una visita nocturna, consulte el horario vigente, ya que puede variar en torno a los días festivos.
 

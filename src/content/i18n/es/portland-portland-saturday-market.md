@@ -63,7 +63,7 @@ Si se viene desde el lado este de la ciudad, cruzar a pie el puente Burnside dej
 
 ## Sábado significa sábado
 
-Conviene no dejarse engañar por información desactualizada. El nombre del mercado siempre incluyó la palabra "sábado", pero durante años también abrió los domingos, y todavía muchas fuentes lo indican así. El horario actual es únicamente los sábados, de 10:00 a 17:00, y el resto de los días figura como cerrado.
+Conviene no dejarse engañar por información desactualizada. El nombre del mercado siempre incluyó la palabra "sábado", pero durante años también abrió los domingos, y todavía muchas fuentes lo indican así. El horario es únicamente los sábados, de 10:00 a 17:00, y el resto de los días figura como cerrado.
 
 Antes de reservar un domingo para la visita, conviene confirmar en el sitio oficial del mercado. Además, es un mercado de temporada que tradicionalmente funciona desde la primavera hasta las fiestas de fin de año, cerrando durante el invierno, así que quien visite en enero o febrero debería verificar las fechas.
 

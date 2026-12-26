@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: perth-lawrence-wilson-art-gallery
-srcHash: '3acc0d5c7c46'
+srcHash: 'fdc4524f6831'
 title: 'Lawrence Wilson Art Gallery: guía de viaje de Perth'
 description: La Lawrence Wilson Art Gallery es el museo público de arte de la Universidad de Australia Occidental (University of Western Australia). Se encuentra en 35 Stirling Hwy, en Crawley, a un breve trayecto en autobús del centro de Perth.
-quickAnswer: La Lawrence Wilson Art Gallery es el museo público de arte de la Universidad de Australia Occidental (University of Western Australia) y se encuentra en 35 Stirling Hwy, en Crawley, a un breve trayecto en autobús del centro de Perth. Actualmente abre de martes a sábado, de 11am–4pm, y cierra los domingos y los lunes. La visita lleva aproximadamente una hora; después merece la pena bajar dando un paseo hasta Matilda Bay.
+quickAnswer: La Lawrence Wilson Art Gallery es el museo público de arte de la Universidad de Australia Occidental (University of Western Australia) y se encuentra en 35 Stirling Hwy, en Crawley, a un breve trayecto en autobús del centro de Perth. Abre de martes a sábado, de 11am–4pm, y cierra los domingos y los lunes. La visita lleva aproximadamente una hora; después merece la pena bajar dando un paseo hasta Matilda Bay.
 faq:
   - q: ¿Dónde se encuentra exactamente la Lawrence Wilson Art Gallery?
     a: En 35 Stirling Hwy, Crawley, dentro del campus de la Universidad de Australia Occidental, a unos 5km al oeste del centro de Perth, entre Kings Park y el río Swan.
   - q: ¿Qué días abre?
-    a: Actualmente abre de martes a sábado, de 11am–4pm, y cierra los domingos y los lunes. El horario puede variar entre exposiciones y durante las vacaciones universitarias, por lo que conviene consultar la web oficial de la UWA antes de ir.
+    a: Abre de martes a sábado, de 11am–4pm, y cierra los domingos y los lunes. El horario puede variar entre exposiciones y durante las vacaciones universitarias, por lo que conviene consultar la web oficial de la UWA antes de ir.
   - q: ¿Cómo se llega en transporte público?
     a: En cualquier autobús de Transperth con dirección a la UWA. La línea 950, de alta frecuencia, da servicio al campus, y otras líneas procedentes del centro paran en Stirling Highway o en Mounts Bay Road. Para validar el viaje sirven la tarjeta SmartRider o una tarjeta bancaria sin contacto.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -38,7 +38,7 @@ Ya en el campus, basta con seguir la señalización de la galería o preguntar e
 
 ## Cuándo visitar la galería de la UWA
 
-El horario es reducido, así que conviene organizarse en función de él. Por ahora, la galería abre de martes a sábado, de 11am–4pm, y permanece cerrada los domingos y los lunes. Quien quiera visitarla en fin de semana tendrá que hacerlo, por tanto, en sábado.
+El horario es reducido, así que conviene organizarse en función de él. La galería abre de martes a sábado, de 11am–4pm, y permanece cerrada los domingos y los lunes. Quien quiera visitarla en fin de semana tendrá que hacerlo, por tanto, en sábado.
 
 Es frecuente que las galerías universitarias modifiquen su horario entre una exposición y otra, así como durante las vacaciones de verano y de mitad de año. Antes de desplazarse, consulte en la web oficial de la galería de la UWA el horario del mes en curso.
 
@@ -59,4 +59,4 @@ Después, baje hasta la Reserva de Matilda Bay (Matilda Bay Reserve), a orillas 
 - **Ribera de Matilda Bay:** praderas con sombra y vistas del río hacia el este, con el perfil urbano al fondo.
 - **Kings Park:** su extremo occidental queda a un corto paseo cuesta arriba, a pie o en bicicleta, desde el campus. Cuenta con senderos entre vegetación autóctona y con el Jardín Botánico de Australia Occidental (Western Australian Botanic Garden).
 
-Una media jornada bien aprovechada podría ser así: la galería nada más abrir, a las 11am; el almuerzo en el campus o junto a la bahía, y por la tarde la caseta de botes y la ribera, con la luz del atardecer. El plan sirve para cualquier día entre semana a partir del martes y también para el sábado, que son los días en que la galería abre actualmente.
+Una media jornada bien aprovechada podría ser así: la galería nada más abrir, a las 11am; el almuerzo en el campus o junto a la bahía, y por la tarde la caseta de botes y la ribera, con la luz del atardecer. El plan sirve para cualquier día entre semana a partir del martes y también para el sábado, que son los días en que la galería abre.

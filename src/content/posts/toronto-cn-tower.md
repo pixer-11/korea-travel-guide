@@ -61,16 +61,16 @@ tags:
   - "top attraction"
 quickAnswer: "The CN Tower stands at the foot of downtown Toronto at 290 Bremner Blvd, a short covered walk from Union Station via the SkyWalk. It's calmest from 9am to 11am on weekdays and from 9am to 10am on weekends, and weekends get crowded from 12pm to 9pm. Book a timed ticket on the official site and plan on 90 minutes to two hours."
 faq:
-  - q: "When is the quietest time to visit the CN Tower?"
-    a: "On weekdays it's quietest from 9am to 11am, and on weekends from 9am to 10am. Avoid weekends from 12pm to 9pm, when it is busiest."
-  - q: "How do I get to the CN Tower by subway?"
-    a: "Take Line 1 (Yonge–University) to Union Station. From there, follow signs to the SkyWalk, an enclosed walkway that brings you out at the tower's base on Bremner Blvd."
-  - q: "How long should I spend at the CN Tower?"
-    a: "Plan on 90 minutes to two hours for the LookOut Level, Glass Floor and outdoor terrace. Allow more time if you add the SkyPod, EdgeWalk or a meal at the 360 Restaurant."
-  - q: "What are the CN Tower's opening hours?"
-    a: "Google currently lists 9am to 9:30pm every day. Hours can change with the season and for events, so check the official CN Tower website before you go."
-  - q: "What else is near the CN Tower?"
-    a: "Ripley's Aquarium of Canada and Rogers Centre are right beside it, and Roundhouse Park is across the plaza. The Queens Quay waterfront and the ferries to the Toronto Islands are a short walk south."
+  - q: When is the quietest time to visit the CN Tower?
+    a: On weekdays it's quietest from 9am to 11am, and on weekends from 9am to 10am. Avoid weekends from 12pm to 9pm, when it is busiest.
+  - q: How do I get to the CN Tower by subway?
+    a: Take Line 1 (Yonge–University) to Union Station. From there, follow signs to the SkyWalk, an enclosed walkway that brings you out at the tower's base on Bremner Blvd.
+  - q: How long should I spend at the CN Tower?
+    a: Plan on 90 minutes to two hours for the LookOut Level, Glass Floor and outdoor terrace. Allow more time if you add the SkyPod, EdgeWalk or a meal at the 360 Restaurant.
+  - q: What are the CN Tower's opening hours?
+    a: Google lists 9am to 9:30pm every day. Hours can change with the season and for events, so check the official CN Tower website before you go.
+  - q: What else is near the CN Tower?
+    a: Ripley's Aquarium of Canada and Rogers Centre are right beside it, and Roundhouse Park is across the plaza. The Queens Quay waterfront and the ferries to the Toronto Islands are a short walk south.
 aiGenerated: true
 draft: false
 ---
@@ -123,7 +123,7 @@ Paying by card or tap is standard everywhere in the building. In Canada, sit-dow
 
 ## Timing your visit around the light
 
-At the moment, Google shows the tower open from 9am to 9:30pm every day of the week. Observation hours change with the season and for special events, so check this month's schedule on the official site before you go.
+Google shows the tower open from 9am to 9:30pm every day of the week. Observation hours change with the season and for special events, so check this month's schedule on the official site before you go.
 
 Allow 90 minutes to two hours for the LookOut and glass floor. Add time for the SkyPod or a meal. Many visitors arrive in daylight and stay into the evening to watch the city lights come on.
 

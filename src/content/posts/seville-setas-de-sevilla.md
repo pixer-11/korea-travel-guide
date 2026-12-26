@@ -64,16 +64,16 @@ tags:
   - "viewpoint"
 quickAnswer: "Setas de Sevilla is the huge wooden parasol over Plaza de la Encarnación in Seville's Casco Antiguo. It has Roman and Moorish ruins underneath and a winding rooftop walkway with views over the old town. The quietest time to go is usually 10am–12pm on any day, and it's best to skip weekends from 3pm–11pm, when the queues build."
 faq:
-  - q: "When is the quietest time to visit Setas de Sevilla?"
-    a: "BestTime's forecast puts the quietest window at 10am–12pm, on both weekdays and weekends. Avoid weekends between 3pm and 11pm, which is usually the busiest stretch, with long lines for the lift."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens at 9:30am and closes at 11:45pm every day. Hours change with the season and on holidays, so check the official site for this month's schedule before you go."
-  - q: "How long should I spend there?"
-    a: "Allow 45–90 minutes. That covers the Antiquarium's Roman and Moorish ruins and an unhurried loop of the rooftop walkway. Add time if you want to browse the Mercado de la Encarnación at street level."
-  - q: "How do I get to Setas de Sevilla?"
-    a: "It's on Plaza de la Encarnación in the Casco Antiguo. It's about a 15-minute walk north of Seville Cathedral and about 10 minutes from the Plaza Nueva tram stop. Walking is usually the easiest option in the old town."
-  - q: "Where do I buy tickets for the rooftop?"
-    a: "Tickets are sold at the lower level, where the lifts to the walkway leave from, and on the official website. The current price is posted on the official site and at the ticket office. Booking ahead helps at sunset and on weekend afternoons."
+  - q: When is the quietest time to visit Setas de Sevilla?
+    a: BestTime's forecast puts the quietest window at 10am–12pm, on both weekdays and weekends. Avoid weekends between 3pm and 11pm, which is usually the busiest stretch, with long lines for the lift.
+  - q: What are the opening hours?
+    a: It opens at 9:30am and closes at 11:45pm every day. Hours change with the season and on holidays, so check the official site for this month's schedule before you go.
+  - q: How long should I spend there?
+    a: Allow 45–90 minutes. That covers the Antiquarium's Roman and Moorish ruins and an unhurried loop of the rooftop walkway. Add time if you want to browse the Mercado de la Encarnación at street level.
+  - q: How do I get to Setas de Sevilla?
+    a: It's on Plaza de la Encarnación in the Casco Antiguo. It's about a 15-minute walk north of Seville Cathedral and about 10 minutes from the Plaza Nueva tram stop. Walking is usually the easiest option in the old town.
+  - q: Where do I buy tickets for the rooftop?
+    a: Tickets are sold at the lower level, where the lifts to the walkway leave from, and on the official website. The current price is posted on the official site and at the ticket office. Booking ahead helps at sunset and on weekend afternoons.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'
@@ -111,7 +111,7 @@ Timing matters here more than at most sights. BestTime's forecast puts the quiet
 
 Try not to arrive on a weekend between **3pm and 11pm**, the busiest stretch. Sunset is when everyone wants to be up top, so on Saturdays and Sundays expect a crowded rail. If you want golden hour, a weekday gives you a better chance of space.
 
-At the moment it opens at 9:30am and closes at 11:45pm every day. Hours for landmarks like this change with the season and on holidays, so check the official site for this month's times. After dark the old town is lit up below you and the timber glows under its own lights.
+It opens at 9:30am and closes at 11:45pm every day. Hours for landmarks like this change with the season and on holidays, so check the official site for this month's times. After dark the old town is lit up below you and the timber glows under its own lights.
 
 ## Getting to Plaza de la Encarnación
 

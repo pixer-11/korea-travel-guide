@@ -37,18 +37,18 @@ place:
 tags:
   - "arequipa"
   - "viewpoint"
-quickAnswer: "Mirador de Sachaca is a white volcanic-stone lookout tower in the Sachaca district, a short taxi ride southwest of central Arequipa. From the top you see El Misti, Chachani and Pichu Pichu above the green terraced farmland of the campiña. At the moment it opens 10am–5pm daily, so go in the late morning for the clearest volcano views, and allow 30–45 minutes."
+quickAnswer: Mirador de Sachaca is a white volcanic-stone lookout tower in the Sachaca district, a short taxi ride southwest of central Arequipa. From the top you see El Misti, Chachani and Pichu Pichu above the green terraced farmland of the campiña. It opens 10am–5pm daily, so go in the late morning for the clearest volcano views, and allow 30–45 minutes.
 faq:
-  - q: "How do I get to Mirador de Sachaca from central Arequipa?"
-    a: "The easiest way is a taxi from the Plaza de Armas. Agree the fare before you get in, because taxis are generally unmetered. Colectivos marked 'Sachaca' also run from the centre, and some campiña sightseeing buses stop here."
-  - q: "When is the best time to visit for volcano views?"
-    a: "The dry season, roughly May to October, has the clearest skies. Mornings are usually better than afternoons, because cloud tends to gather over the peaks later in the day. At the moment the tower opens 10am–5pm, but hours can change with the season, so check before you go."
-  - q: "How long should I spend at the mirador?"
-    a: "About 30–45 minutes is enough for the climb and the view. Most visitors combine it with Mansión del Fundador, Molino de Sabandía and a picantería lunch for a half-day trip into the campiña."
-  - q: "Is the climb difficult?"
-    a: "The stairs inside the sillar tower are steep and narrow in places. Arequipa is also at roughly 2,300 metres, so take it slowly, especially if you have only just arrived from the coast."
-  - q: "Which volcanoes can I see from the top?"
-    a: "On a clear day you can see all three: El Misti (the symmetrical cone), Chachani (the broad massif to the left) and Pichu Pichu (the jagged ridge to the right). The terraced campiña farmland lies below them."
+  - q: How do I get to Mirador de Sachaca from central Arequipa?
+    a: The easiest way is a taxi from the Plaza de Armas. Agree the fare before you get in, because taxis are generally unmetered. Colectivos marked 'Sachaca' also run from the centre, and some campiña sightseeing buses stop here.
+  - q: When is the best time to visit for volcano views?
+    a: The dry season, roughly May to October, has the clearest skies. Mornings are usually better than afternoons, because cloud tends to gather over the peaks later in the day. The tower opens 10am–5pm, but hours can change with the season, so check before you go.
+  - q: How long should I spend at the mirador?
+    a: About 30–45 minutes is enough for the climb and the view. Most visitors combine it with Mansión del Fundador, Molino de Sabandía and a picantería lunch for a half-day trip into the campiña.
+  - q: Is the climb difficult?
+    a: The stairs inside the sillar tower are steep and narrow in places. Arequipa is also at roughly 2,300 metres, so take it slowly, especially if you have only just arrived from the coast.
+  - q: Which volcanoes can I see from the top?
+    a: 'On a clear day you can see all three: El Misti (the symmetrical cone), Chachani (the broad massif to the left) and Pichu Pichu (the jagged ridge to the right). The terraced campiña farmland lies below them.'
 aiGenerated: true
 draft: false
 ---
@@ -75,7 +75,7 @@ Below them lies the **campiña**, the irrigated farmland of terraces and stone w
 
 ## Timing the clear-sky window
 
-The tower currently opens 10am–5pm every day. Opening hours at viewpoints like this one can change with the seasons and on holidays. Check before you set out, especially if you plan a late-afternoon visit.
+The tower opens 10am–5pm every day. Opening hours at viewpoints like this one can change with the seasons and on holidays. Check before you set out, especially if you plan a late-afternoon visit.
 
 Season matters more than the hour. From roughly May to October, during the dry season, the skies over Arequipa are usually clear and the volcanoes stand out sharply. From December to March, rainy-season cloud often hides the peaks by midday. The fields are greenest then, but you may not see the summits.
 

@@ -36,18 +36,18 @@ place:
 tags:
   - "victoria"
   - "viewpoint"
-quickAnswer: "Split Rock Lookout is a rocky viewpoint in the Cowichan Valley, north of Victoria. You reach it by car up the Trans-Canada Highway (Highway 1) over the Malahat. Google currently lists it as open 24 hours, so you can plan around daylight and weather. Check the route and the conditions before you set out."
+quickAnswer: Split Rock Lookout is a rocky viewpoint in the Cowichan Valley, north of Victoria. You reach it by car up the Trans-Canada Highway (Highway 1) over the Malahat. Google lists it as open 24 hours, so you can plan around daylight and weather. Check the route and the conditions before you set out.
 faq:
-  - q: "How do I get to Split Rock Lookout from Victoria?"
-    a: "Drive north out of Victoria on the Trans-Canada Highway (Highway 1) and over the Malahat into the Cowichan Valley. Search for the lookout by name in your map app as well as the address (Cowichan Valley, BC V8H 1B7). Download offline maps first, because signal can drop in the hills."
-  - q: "Is Split Rock Lookout open at night?"
-    a: "Google currently lists it as open 24 hours. It's an exposed rock viewpoint, though, so plan your visit for daylight and check the weather and any local notices before you go."
-  - q: "How long should I spend there?"
-    a: "Allow about 1–2 hours at the lookout, plus the drive from Victoria each way. You can combine it with other Cowichan Valley stops to make a full day."
-  - q: "What should I bring?"
-    a: "Bring shoes with good grip for bare and possibly wet rock, a warm layer, water and a bag for your rubbish. There are no on-site services to count on."
-  - q: "When is the best time to go?"
-    a: "Go on a clear, dry day for the widest views and the safest footing. In the wetter months from November to March, the rock can be slippery and fog can hide the view."
+  - q: How do I get to Split Rock Lookout from Victoria?
+    a: Drive north out of Victoria on the Trans-Canada Highway (Highway 1) and over the Malahat into the Cowichan Valley. Search for the lookout by name in your map app as well as the address (Cowichan Valley, BC V8H 1B7). Download offline maps first, because signal can drop in the hills.
+  - q: Is Split Rock Lookout open at night?
+    a: Google lists it as open 24 hours. It's an exposed rock viewpoint, though, so plan your visit for daylight and check the weather and any local notices before you go.
+  - q: How long should I spend there?
+    a: Allow about 1–2 hours at the lookout, plus the drive from Victoria each way. You can combine it with other Cowichan Valley stops to make a full day.
+  - q: What should I bring?
+    a: Bring shoes with good grip for bare and possibly wet rock, a warm layer, water and a bag for your rubbish. There are no on-site services to count on.
+  - q: When is the best time to go?
+    a: Go on a clear, dry day for the widest views and the safest footing. In the wetter months from November to March, the rock can be slippery and fog can hide the view.
 aiGenerated: true
 draft: false
 ---
@@ -71,7 +71,7 @@ The Malahat stretch has steep grades and sharp curves. Use the official pull-out
 
 ## Picking your light and your weather
 
-Google currently shows the lookout as open 24 hours every day. In practice, daylight is your real schedule. There is no point being on an exposed rock after dark.
+Google shows the lookout as open 24 hours every day. In practice, daylight is your real schedule. There is no point being on an exposed rock after dark.
 
 - **Clear days** give you the long view. Coastal fog and low cloud can sit on the ridge and hide everything below.
 - **Wet rock** gets slippery, especially from November to March, when the island gets most of its rain.

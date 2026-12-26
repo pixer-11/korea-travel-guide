@@ -61,18 +61,18 @@ place:
 tags:
   - "matamata"
   - "night view"
-quickAnswer: "Kaimai Mamaku Lookout is a free roadside viewpoint at 3159 State Highway 29 in Lower Kaimai, on the Bay of Plenty side of the range that separates Matamata from Tauranga. It works as a 10–20 minute stop on the drive over the Kaimai, and it's currently listed as open 24 hours. Weekends are typically busy from 10am–9pm, so a weekday stop, or a weekend one before 10am, usually gives you more room at the rail."
+quickAnswer: Kaimai Mamaku Lookout is a free roadside viewpoint at 3159 State Highway 29 in Lower Kaimai, on the Bay of Plenty side of the range that separates Matamata from Tauranga. It works as a 10–20 minute stop on the drive over the Kaimai, and it's listed as open 24 hours. Weekends are typically busy from 10am–9pm, so a weekday stop, or a weekend one before 10am, usually gives you more room at the rail.
 faq:
-  - q: "Where exactly is Kaimai Mamaku Lookout?"
-    a: "It's at 3159 State Highway 29, Lower Kaimai, on the Bay of Plenty side of the Kaimai Range, the road that links Matamata and the Waikato with Tauranga. You need a car to get there."
-  - q: "When is the quietest time to visit?"
-    a: "Weekends are typically busiest from 10am to 9pm. A weekday stop, or a weekend one before 10am, usually means fewer cars in the pull-off."
-  - q: "Is it open all the time?"
-    a: "It's currently listed as open 24 hours, as it's a roadside lookout. Daylight is still the better time to go, both for the view and for turning safely on and off SH29."
-  - q: "How long should I spend there?"
-    a: "About 10 to 20 minutes is enough. Most people treat it as a pause while driving between Matamata and Tauranga."
-  - q: "What's nearby worth combining it with?"
-    a: "On the Matamata side, Hobbiton Movie Set and Wairere Falls. Heading toward Tauranga, McLaren Falls Park is just off SH29, and Mount Maunganui is on the coast beyond."
+  - q: Where exactly is Kaimai Mamaku Lookout?
+    a: It's at 3159 State Highway 29, Lower Kaimai, on the Bay of Plenty side of the Kaimai Range, the road that links Matamata and the Waikato with Tauranga. You need a car to get there.
+  - q: When is the quietest time to visit?
+    a: Weekends are typically busiest from 10am to 9pm. A weekday stop, or a weekend one before 10am, usually means fewer cars in the pull-off.
+  - q: Is it open all the time?
+    a: It's listed as open 24 hours, as it's a roadside lookout. Daylight is still the better time to go, both for the view and for turning safely on and off SH29.
+  - q: How long should I spend there?
+    a: About 10 to 20 minutes is enough. Most people treat it as a pause while driving between Matamata and Tauranga.
+  - q: What's nearby worth combining it with?
+    a: On the Matamata side, Hobbiton Movie Set and Wairere Falls. Heading toward Tauranga, McLaren Falls Park is just off SH29, and Mount Maunganui is on the coast beyond.
 aiGenerated: true
 draft: false
 ---
@@ -106,7 +106,7 @@ Locals who cross the range often never stop here at all. That's part of why the 
 
 ## When to stop
 
-**Light and cloud matter more than the clock here.** The place is currently listed as open 24 hours, since it's a roadside pull-off and not a gated site. Early morning often brings mist lying in the valleys below, which looks good until it lifts. Late afternoon puts the sun behind you as you face east.
+**Light and cloud matter more than the clock here.** The place is listed as open 24 hours, since it's a roadside pull-off and not a gated site. Early morning often brings mist lying in the valleys below, which looks good until it lifts. Late afternoon puts the sun behind you as you face east.
 
 Weekends are the time to avoid if you want the rail to yourself. On Saturdays and Sundays it's typically busiest from 10am to 9pm, when weekend traffic between the Waikato and the Bay of Plenty is at its heaviest. Stopping on a weekday, or on a weekend before 10am, usually means fewer cars sharing the space.
 

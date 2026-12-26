@@ -31,7 +31,7 @@ No es un sitio para presentarse sin más, sino para una velada planeada. Una est
 Antes de reservar, consulte con el restaurante lo siguiente:
 
 - Si ofrece servicio a la carta, menú degustación o ambas opciones
-- Qué días abre y en qué horarios sirve actualmente
+- Qué días abre y en qué horarios sirve
 - Cómo atiende las restricciones alimentarias y con cuánta antelación hay que avisar
 - Si se espera algún código de vestimenta
 

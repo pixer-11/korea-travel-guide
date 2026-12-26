@@ -1,6 +1,6 @@
 ---
 title: "Karakhan Mausoleum: Taraz Travel Guide"
-description: "Karakhan Mausoleum in Taraz is the domed brick tomb of the ruler who gave the city its old name, Aulie-Ata, and it currently opens 9am–6pm."
+description: Karakhan Mausoleum in Taraz is the domed brick tomb of the ruler who gave the city its old name, Aulie-Ata, and it opens 9am–6pm.
 country: "Kazakhstan"
 region: "Taraz"
 category: "hidden-gem"
@@ -40,18 +40,18 @@ place:
 tags:
   - "taraz"
   - "Karakhan Mausoleum"
-quickAnswer: "Karakhan Mausoleum in Taraz is the domed brick tomb of the ruler who gave the city its old name, Aulie-Ata, and it currently opens 9am–6pm. Pair it with the Dauytbek Mausoleum beside it, allow 30–45 minutes, and dress as you would for a working shrine."
+quickAnswer: Karakhan Mausoleum in Taraz is the domed brick tomb of the ruler who gave the city its old name, Aulie-Ata, and it opens 9am–6pm. Pair it with the Dauytbek Mausoleum beside it, allow 30–45 minutes, and dress as you would for a working shrine.
 faq:
-  - q: "How long should I spend at Karakhan Mausoleum?"
-    a: "Allow 30–45 minutes to see both Karakhan and the neighbouring Dauytbek Mausoleum, or longer if you read the information plaques."
-  - q: "What are the opening hours?"
-    a: "It is currently open 9am–6pm every day of the week. Hours at religious sites can change for holidays and seasons, so check locally before visiting late in the day."
-  - q: "Is the mausoleum original?"
-    a: "Karakhan was buried here in the 11th century, but the building you see is mostly a 1906 reconstruction on the original site. The neighbouring Dauytbek Mausoleum dates from the 13th century."
-  - q: "What should I wear?"
-    a: "Cover your shoulders and knees, and women should bring a scarf for inside the tomb chamber. It is an active pilgrimage site."
-  - q: "What else can I see nearby?"
-    a: "Aisha Bibi and Babaji Khatun mausoleums are about 18 km west of Taraz. In the city itself are the ancient Taraz settlement and the Zhambyl Regional Museum of Local History."
+  - q: How long should I spend at Karakhan Mausoleum?
+    a: Allow 30–45 minutes to see both Karakhan and the neighbouring Dauytbek Mausoleum, or longer if you read the information plaques.
+  - q: What are the opening hours?
+    a: It is open 9am–6pm every day of the week. Hours at religious sites can change for holidays and seasons, so check locally before visiting late in the day.
+  - q: Is the mausoleum original?
+    a: Karakhan was buried here in the 11th century, but the building you see is mostly a 1906 reconstruction on the original site. The neighbouring Dauytbek Mausoleum dates from the 13th century.
+  - q: What should I wear?
+    a: Cover your shoulders and knees, and women should bring a scarf for inside the tomb chamber. It is an active pilgrimage site.
+  - q: What else can I see nearby?
+    a: Aisha Bibi and Babaji Khatun mausoleums are about 18 km west of Taraz. In the city itself are the ancient Taraz settlement and the Zhambyl Regional Museum of Local History.
 aiGenerated: true
 draft: false
 ---
@@ -81,7 +81,7 @@ Kazakh families still come here to pray, so treat it as a sacred place, not a ru
 - **Hands:** visitors often stroke their face with both palms after a prayer ("omin"). Copying it quietly is welcome, not expected.
 - **Donations:** a box may be by the door. Giving is voluntary, and any fee for entry is posted on site.
 
-At the moment the mausoleum opens 9am–6pm every day of the week. Religious sites adjust their hours for holidays and seasons, so check locally before a late visit. Morning light falls well on the brick facade.
+The mausoleum opens 9am–6pm every day of the week. Religious sites adjust their hours for holidays and seasons, so check locally before a late visit. Morning light falls well on the brick facade.
 
 ## Getting there and what's nearby
 

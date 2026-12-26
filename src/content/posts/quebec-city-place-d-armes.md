@@ -42,16 +42,16 @@ tags:
   - "old quarter"
 quickAnswer: "Place d'Armes is the small leafy square directly in front of the Château Frontenac in Old Québec's Upper Town, and it's free to walk into. Most visitors cross it on their way to Dufferin Terrace without stopping. Give it 20–30 minutes around the Monument de la Foi, Rue du Trésor and the old buildings that frame it, and check the city's hours before an early or late visit."
 faq:
-  - q: "Where exactly is Place d'Armes?"
-    a: "It's in Upper Town in Old Québec, directly in front of the Château Frontenac. Rue Saint-Louis and Rue Sainte-Anne both lead into it, and Dufferin Terrace is right next door."
-  - q: "How long should I spend at Place d'Armes?"
-    a: "20–30 minutes covers the Monument de la Foi, the buildings around the square and a walk down Rue du Trésor. It works well as the start of a half-day loop with Dufferin Terrace and Lower Town."
-  - q: "Is Place d'Armes open at night?"
-    a: "Google currently lists it from 6am to 11pm. City park hours can change with the season, so check the city's posted hours before a very early or late visit."
-  - q: "How do I get from Place d'Armes to Lower Town?"
-    a: "Walk a minute to Dufferin Terrace and take the Funicular down to Rue du Petit-Champlain, or use the Breakneck Stairs nearby."
-  - q: "What is the monument in the middle of the square?"
-    a: "It's the neo-Gothic Monument de la Foi, put up in 1916 to mark 300 years since the Récollet friars arrived in New France in 1615."
+  - q: Where exactly is Place d'Armes?
+    a: It's in Upper Town in Old Québec, directly in front of the Château Frontenac. Rue Saint-Louis and Rue Sainte-Anne both lead into it, and Dufferin Terrace is right next door.
+  - q: How long should I spend at Place d'Armes?
+    a: 20–30 minutes covers the Monument de la Foi, the buildings around the square and a walk down Rue du Trésor. It works well as the start of a half-day loop with Dufferin Terrace and Lower Town.
+  - q: Is Place d'Armes open at night?
+    a: Google lists it from 6am to 11pm. City park hours can change with the season, so check the city's posted hours before a very early or late visit.
+  - q: How do I get from Place d'Armes to Lower Town?
+    a: Walk a minute to Dufferin Terrace and take the Funicular down to Rue du Petit-Champlain, or use the Breakneck Stairs nearby.
+  - q: What is the monument in the middle of the square?
+    a: It's the neo-Gothic Monument de la Foi, put up in 1916 to mark 300 years since the Récollet friars arrived in New France in 1615.
 aiGenerated: true
 draft: false
 ---
@@ -95,7 +95,7 @@ Driving into the old town is slow and parking is tight. RTC buses stop near Plac
 
 ## Sitting it out on the square
 
-This is a place for lingering, so here's how to do it well. Google currently lists the square from 6am to 11pm. City park hours can change with the season, so check the city's posted hours if you're planning a dawn or late-night visit.
+This is a place for lingering, so here's how to do it well. Google lists the square from 6am to 11pm. City park hours can change with the season, so check the city's posted hours if you're planning a dawn or late-night visit.
 
 - **Go early for the light.** Soon after opening, the morning sun hits the Château's façade and the tour groups haven't come up from the buses yet.
 - **Speak a little French.** Québec is French-speaking. A "bonjour" before you ask a question goes a long way with the calèche drivers and the artists on Rue du Trésor.

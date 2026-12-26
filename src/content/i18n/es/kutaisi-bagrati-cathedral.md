@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kutaisi-bagrati-cathedral
-srcHash: '4a3d939b590e'
+srcHash: '2aa335542a42'
 title: 'Catedral de Bagrati: guía de viaje de Kutaisi (4.7★)'
 description: 'Sobre la colina Ukimerioni, a orillas del Rioni, se alza la catedral de Bagrati, a un breve paseo cuesta arriba desde el centro de Kutaisi. 4.7★ (6,102 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A un breve paseo cuesta arriba desde el centro de Kutaisi, la catedral de Bagrati corona la colina Ukimerioni, por encima del río Rioni. Mandada construir en el siglo XI por el rey Bagrat III, quedó en ruinas en 1692 y se reconstruyó en 2012. Actualmente abre todos los días de 10am–8pm. Conviene reservar alrededor de una hora, vestir de forma adecuada para una iglesia ortodoxa en activo y combinar la visita con el monasterio de Gelati en la misma jornada.
+quickAnswer: A un breve paseo cuesta arriba desde el centro de Kutaisi, la catedral de Bagrati corona la colina Ukimerioni, por encima del río Rioni. Mandada construir en el siglo XI por el rey Bagrat III, quedó en ruinas en 1692 y se reconstruyó en 2012. Abre todos los días de 10am–8pm. Conviene reservar alrededor de una hora, vestir de forma adecuada para una iglesia ortodoxa en activo y combinar la visita con el monasterio de Gelati en la misma jornada.
 faq:
   - q: ¿Cómo se llega a la catedral de Bagrati desde el centro de Kutaisi?
     a: 'A pie, desde la plaza Davit Aghmashenebeli y la Fuente de la Cólquida: hay que cruzar el Rioni y subir hasta la calle Bagrati, en la colina Ukimerioni. Se tarda entre 15–20 minutos y el último tramo tiene bastante pendiente. Un taxi o una aplicación de transporte con conductor le dejarán en la entrada.'
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente figura como abierta todos los días de 10am–8pm. Al tratarse de una iglesia en uso, el horario puede cambiar en las fiestas religiosas y según la temporada, así que conviene comprobarlo antes de ir a primera o a última hora.
+    a: Figura como abierta todos los días de 10am–8pm. Al tratarse de una iglesia en uso, el horario puede cambiar en las fiestas religiosas y según la temporada, así que conviene comprobarlo antes de ir a primera o a última hora.
   - q: ¿Hay que respetar alguna norma de vestimenta?
     a: Sí, porque es una iglesia ortodoxa en activo. Lo habitual es que las mujeres se cubran el pelo y lleven falda, y los hombres deben evitar el pantalón corto. En la entrada suele haber prendas para cubrirse.
   - q: ¿Por qué se retiró Bagrati de la lista de la UNESCO?
@@ -59,7 +59,7 @@ El interior es amplio y más sobrio de lo que hace pensar el exterior. Como la m
 
 Se trata de uno de los lugares más visitados del oeste de Georgia, y las valoraciones de los visitantes son siempre excelentes. No espere tenerlo para usted solo. Muchas excursiones de un día con destino a Gelati y a las cuevas de Prometeo y Sataplia también hacen parada aquí, por lo que llegar poco después de la apertura suele ser la mejor manera de adelantarse a los grupos.
 
-Actualmente, la catedral figura como abierta todos los días de 10am–8pm. Dado que el horario de las iglesias puede variar en las fiestas religiosas y según la época del año, compruébelo antes si piensa ir a primera o a última hora. En verano, la visita al atardecer merece la pena por la luz que baña la piedra y por las vistas sobre el Rioni. La primavera y el otoño son las estaciones más agradables para la subida.
+La catedral figura como abierta todos los días de 10am–8pm. Dado que el horario de las iglesias puede variar en las fiestas religiosas y según la época del año, compruébelo antes si piensa ir a primera o a última hora. En verano, la visita al atardecer merece la pena por la luz que baña la piedra y por las vistas sobre el Rioni. La primavera y el otoño son las estaciones más agradables para la subida.
 
 Calcule entre 45 minutos y una hora, contando el paseo por el recinto. Alrededor de la iglesia se conservan restos de escasa altura del palacio de Bagrat y de la ciudadela de Ukimerioni. Desde la terraza situada en el borde de la colina se obtiene la vista más nítida sobre los tejados de Kutaisi y las colinas del horizonte.
 

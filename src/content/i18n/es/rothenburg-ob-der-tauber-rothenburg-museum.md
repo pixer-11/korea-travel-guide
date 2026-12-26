@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: rothenburg-ob-der-tauber-rothenburg-museum
-srcHash: '75ef0d7d3786'
+srcHash: 'ae733a7839ac'
 title: 'Museo de Rothenburg: guía de viaje de Rothenburg ob der Tauber'
 description: Instalado en un antiguo convento dominico en Klosterhof 5, el Museo de Rothenburg queda a pocos minutos a pie de la Plaza del Mercado (Marktplatz), en el casco antiguo de Rothenburg ob der Tauber. Con 4.7★ (477 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
-quickAnswer: En el casco antiguo de Rothenburg ob der Tauber, a pocos minutos a pie de la Plaza del Mercado (Marktplatz), un antiguo convento dominico situado en Klosterhof 5 acoge el Museo de Rothenburg. Entre sus piezas más destacadas figuran la cocina medieval del convento, las tablas de la Pasión de Rothenburg y la jarra vinculada a la leyenda del Meistertrunk. Calcule entre 1.5–2 horas para la visita. El horario actual es de 10am–6pm, pero varía según la temporada, así que consulte la web oficial antes de ir.
+quickAnswer: En el casco antiguo de Rothenburg ob der Tauber, a pocos minutos a pie de la Plaza del Mercado (Marktplatz), un antiguo convento dominico situado en Klosterhof 5 acoge el Museo de Rothenburg. Entre sus piezas más destacadas figuran la cocina medieval del convento, las tablas de la Pasión de Rothenburg y la jarra vinculada a la leyenda del Meistertrunk. Calcule entre 1.5–2 horas para la visita. El horario es de 10am–6pm, pero varía según la temporada, así que consulte la web oficial antes de ir.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Rothenburg?
     a: Entre 1.5–2 horas. Es tiempo suficiente para recorrer sin prisas la cocina del convento, las tablas de la Pasión de Rothenburg, la jarra del Meistertrunk y la colección de armas.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am–6pm. Como el horario cambia según la temporada y en los días festivos, le recomendamos consultar la web oficial del museo antes de la visita.
+    a: Abre todos los días de 10am–6pm. Como el horario cambia según la temporada y en los días festivos, le recomendamos consultar la web oficial del museo antes de la visita.
   - q: ¿Cómo se llega desde la estación de Rothenburg?
     a: 'A pie: se cruza la Puerta de Röder (Rödertor) para entrar en el casco antiguo y se continúa hasta la Plaza del Mercado, en unos 15–20 minutos. El museo se encuentra en Klosterhof 5, justo detrás de la iglesia de Santiago (St. Jakob).'
   - q: ¿Suele haber mucha gente?
@@ -37,7 +37,7 @@ Después, diríjase a las piezas más célebres de la colección:
 
 ## Cuándo ir
 
-Para verlo con calma, reserve entre 1.5–2 horas, y algo más si piensa leer todas las cartelas de las tablas de la Pasión. Por ahora, el museo abre todos los días de la semana de 10am–6pm. Como ocurre en la mayoría de los museos alemanes, el horario varía a lo largo del año y es posible que cierre algunos festivos; consulte en la web oficial el horario del mes en curso.
+Para verlo con calma, reserve entre 1.5–2 horas, y algo más si piensa leer todas las cartelas de las tablas de la Pasión. El museo abre todos los días de la semana de 10am–6pm. Como ocurre en la mayoría de los museos alemanes, el horario varía a lo largo del año y es posible que cierre algunos festivos; consulte en la web oficial el horario del mes en curso.
 
 A partir de media mañana, con la llegada de los autocares turísticos, el casco antiguo se llena de gente. Por eso la visita al museo encaja bien en las horas centrales del día, cuando la Plaza del Mercado y el Plönlein están más concurridos: mientras usted descubre la historia de la ciudad a cubierto, los rincones más fotografiados se van despejando un poco. Vuelva a salir a última hora de la tarde, cuando la luz sobre las casas de entramado de madera se vuelve más suave.
 

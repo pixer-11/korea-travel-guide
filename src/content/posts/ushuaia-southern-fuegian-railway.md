@@ -110,7 +110,7 @@ This is a very popular attraction. Most of the planning is about avoiding the cr
 
 - **Book ahead.** Departures fill up in the November–March season, especially on days when cruise ships are in port and tour groups take whole blocks of seats. Reserve through the railway's official website or a downtown agency.
 - **Watch the weekend.** On Saturdays and Sundays the station is busiest from 11am to 5pm, which covers most of the operating day. If weekends are your only option, book the first departure after the 8:30am opening. If you can, go on a weekday.
-- **Go late on a weekday.** Currently the station is quietest between 4pm and 5pm on weekdays. Check the timetable first, because the station closes at 5pm and the ride takes 1.5 hours. A late visit may only work for one direction or the station facilities.
+- **Go late on a weekday.** The station is quietest between 4pm and 5pm on weekdays. Check the timetable first, because the station closes at 5pm and the ride takes 1.5 hours. A late visit may only work for one direction or the station facilities.
 - **Choose your class.** There are several classes of seat. Higher classes get more space and on-board service. The official site lists what each one includes.
 - **Sit for the view.** Ask at the ticket desk which side faces the river valley on your direction of travel.
 
@@ -120,7 +120,7 @@ Most people pay by card at the ticket hall and on the website. Tipping isn't exp
 
 The train runs year-round, but it changes a lot with the season. In the southern summer you'll get long daylight, green bog and the busiest departures. In winter the valley is under snow, the carriages are heated, and the steam stands out against the white hills.
 
-Departure times change through the year. At the moment the station opens 8:30am–5pm every day of the week. Weather this far south changes fast, so pack a windproof layer even in January. Have something warm for the open-air stop at La Macarena.
+Departure times change through the year. The station opens 8:30am–5pm every day of the week. Weather this far south changes fast, so pack a windproof layer even in January. Have something warm for the open-air stop at La Macarena.
 
 ## After the last station: Lapataia and the coast
 

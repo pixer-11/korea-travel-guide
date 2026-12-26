@@ -60,18 +60,18 @@ place:
 tags:
   - "cambridge"
   - "viewpoint"
-quickAnswer: "Castle Mound is a grassy hill with steps on Castle St in Cambridge, just north of the River Cam, and it gives you a wide view over the city's spires in about 15 minutes. It is currently listed as open 24 hours. On weekends it's calmest from 7am to 9am; avoid 11am–12pm and 1pm–10pm, when it's usually busiest."
+quickAnswer: Castle Mound is a grassy hill with steps on Castle St in Cambridge, just north of the River Cam, and it gives you a wide view over the city's spires in about 15 minutes. It is listed as open 24 hours. On weekends it's calmest from 7am to 9am; avoid 11am–12pm and 1pm–10pm, when it's usually busiest.
 faq:
-  - q: "Where is Castle Mound in Cambridge?"
-    a: "It's on Castle St, Cambridge CB3 0RG, at the top of Castle Hill on the north side of the River Cam. From the Market Square, walk over Magdalene Bridge and up Castle Street, which takes about 10–15 minutes."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's usually calmest from 7am to 9am. Avoid 11am–12pm and 1pm–10pm, which are typically the busiest weekend hours."
-  - q: "How long do I need at Castle Mound?"
-    a: "The climb up the steps takes a few minutes. Most visitors spend 15–30 minutes in total, enjoying the view and picking out the college buildings."
-  - q: "Is Castle Mound open at night?"
-    a: "Google currently lists it as open 24 hours. Because it's an outdoor public site and access can change, check locally before making a late visit."
-  - q: "What is near Castle Mound?"
-    a: "Kettle's Yard is on Castle Street, and the Museum of Cambridge is at the bottom of the hill. Magdalene Bridge and Quayside, where punts set off, are a short walk downhill."
+  - q: Where is Castle Mound in Cambridge?
+    a: It's on Castle St, Cambridge CB3 0RG, at the top of Castle Hill on the north side of the River Cam. From the Market Square, walk over Magdalene Bridge and up Castle Street, which takes about 10–15 minutes.
+  - q: When is the quietest time to visit?
+    a: On weekends it's usually calmest from 7am to 9am. Avoid 11am–12pm and 1pm–10pm, which are typically the busiest weekend hours.
+  - q: How long do I need at Castle Mound?
+    a: The climb up the steps takes a few minutes. Most visitors spend 15–30 minutes in total, enjoying the view and picking out the college buildings.
+  - q: Is Castle Mound open at night?
+    a: Google lists it as open 24 hours. Because it's an outdoor public site and access can change, check locally before making a late visit.
+  - q: What is near Castle Mound?
+    a: Kettle's Yard is on Castle Street, and the Museum of Cambridge is at the bottom of the hill. Magdalene Bridge and Quayside, where punts set off, are a short walk downhill.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
@@ -91,7 +91,7 @@ The mound sits back from the road behind the old Shire Hall site. Look for the p
 
 ## Timing the climb
 
-The climb itself takes a few minutes. Most people stay 15–30 minutes, longer if they bring something to eat. Google currently lists it as open 24 hours, but it's an outdoor public space and access can change, so check before planning a late visit.
+The climb itself takes a few minutes. Most people stay 15–30 minutes, longer if they bring something to eat. Google lists it as open 24 hours, but it's an outdoor public space and access can change, so check before planning a late visit.
 
 - **Quietest:** weekends 7am–9am, when the views are clear and you'll often have the top to yourself.
 - **Busiest:** weekends 11am–12pm and 1pm–10pm. Skip these if you want photos without strangers in them.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: canberra-national-gallery-of-australia
-srcHash: '5ce232394814'
+srcHash: 'fb33c8f3d2fc'
 title: 'Galería Nacional de Australia: guía de viaje de Canberra (4.6★)'
 description: Junto al lago Burley Griffin, en Parkes Place East (Parkes), dentro del Triángulo Parlamentario de Canberra, se levanta la Galería Nacional de Australia. Con 4.6★ (7,349 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En Parkes Place East (Parkes), dentro del Triángulo Parlamentario de Canberra y a orillas del lago Burley Griffin, se encuentra la Galería Nacional de Australia (National Gallery of Australia). Reúne arte australiano e internacional, además de una de las mayores colecciones de arte de las Primeras Naciones del mundo. La colección permanente es de acceso gratuito. La franja de 4pm–5pm suele ser la más tranquila todos los días, mientras que los fines de semana entre las 12pm y las 4pm conviene evitarla, porque es cuando más gente hay.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Galería Nacional de Australia?
-    a: Por lo general, de 4pm–5pm, tanto entre semana como los fines de semana. Los fines de semana, la franja de 12pm a 4pm es la de mayor afluencia y conviene evitarla. Como la galería cierra actualmente a las 5pm, lo mejor es dedicar esa hora tranquila a una o dos salas.
+    a: Por lo general, de 4pm–5pm, tanto entre semana como los fines de semana. Los fines de semana, la franja de 12pm a 4pm es la de mayor afluencia y conviene evitarla. Como la galería cierra a las 5pm, lo mejor es dedicar esa hora tranquila a una o dos salas.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para la colección permanente y el Jardín de Esculturas, calcule entre dos y tres horas. Si además piensa ver alguna exposición itinerante de pago, añada al menos una hora más.
   - q: ¿Cómo se llega desde el centro de Canberra?
@@ -68,7 +68,7 @@ Alrededor del Triángulo hay varios aparcamientos para visitantes, algunos de el
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-Actualmente, la galería abre todos los días de 10am–5pm. Como el horario de los museos varía en festivos y con motivo de eventos especiales, compruébelo en el sitio oficial para la semana de su visita.
+La galería abre todos los días de 10am–5pm. Como el horario de los museos varía en festivos y con motivo de eventos especiales, compruébelo en el sitio oficial para la semana de su visita.
 
 La afluencia sigue unas pautas muy claras. Los fines de semana, la franja de 12pm a 4pm es la más concurrida, porque en ella coinciden las familias en vacaciones escolares con el público de las exposiciones itinerantes. Tanto entre semana como en fin de semana, la hora más tranquila es la de 4pm–5pm. Da para recorrer un ala, pero no el edificio entero.
 

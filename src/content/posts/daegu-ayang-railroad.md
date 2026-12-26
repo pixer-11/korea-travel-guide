@@ -68,16 +68,16 @@ tags:
   - "night view"
 quickAnswer: "Ayang railroad is a former railway bridge over the Geumho River in Jijeo-dong, Dong-gu, Daegu, and today it is a pedestrian walkway. It's calmest between 7am and 9am on both weekdays and weekends. Avoid weekends from 3pm to 11pm, when crowds are heaviest. Plan on 30–60 minutes, and add more if you walk the riverbank."
 faq:
-  - q: "When is the quietest time to visit Ayang railroad?"
-    a: "Between 7am and 9am, on weekdays and weekends alike. Avoid weekends from 3pm to 11pm, which is usually the busiest stretch."
-  - q: "How do I get to Ayang railroad by subway?"
-    a: "Take Daegu Metro Line 1 to Ayanggyo Station, then walk a short way to the Geumho River in Jijeo-dong, Dong-gu. If you're getting a taxi, show the driver 아양기찻길."
-  - q: "Is Ayang railroad open at night?"
-    a: "Google currently lists the bridge as open 24 hours, and evenings are popular. Facilities on the deck keep their own, shorter hours, so check those locally."
-  - q: "How long should I spend there?"
-    a: "Allow 30–60 minutes for the bridge itself. Allow a couple of hours if you also walk the Geumho riverside paths."
-  - q: "What else is nearby?"
-    a: "Dongchon Resort and Dongchon Amusement Park are downstream on the same river. Palgongsan's temples are further east in Dong-gu."
+  - q: When is the quietest time to visit Ayang railroad?
+    a: Between 7am and 9am, on weekdays and weekends alike. Avoid weekends from 3pm to 11pm, which is usually the busiest stretch.
+  - q: How do I get to Ayang railroad by subway?
+    a: Take Daegu Metro Line 1 to Ayanggyo Station, then walk a short way to the Geumho River in Jijeo-dong, Dong-gu. If you're getting a taxi, show the driver 아양기찻길.
+  - q: Is Ayang railroad open at night?
+    a: Google lists the bridge as open 24 hours, and evenings are popular. Facilities on the deck keep their own, shorter hours, so check those locally.
+  - q: How long should I spend there?
+    a: Allow 30–60 minutes for the bridge itself. Allow a couple of hours if you also walk the Geumho riverside paths.
+  - q: What else is nearby?
+    a: Dongchon Resort and Dongchon Amusement Park are downstream on the same river. Palgongsan's temples are further east in Dong-gu.
 aiGenerated: true
 draft: false
 ---
@@ -96,7 +96,7 @@ The bridge sits at 930 Jijeo-dong, Dong-gu, on the northeast side of the city ce
 - **Taxi:** show the driver 아양기찻길 (Ayang Gichatgil). It's the quickest option from Dongdaegu Station, the KTX hub.
 - **Time needed:** 30–60 minutes for the crossing, photos and a sit by the water.
 
-Google currently lists the bridge as open 24 hours. Facilities on the deck keep their own, shorter hours, so check those locally before you plan around them.
+Google lists the bridge as open 24 hours. Facilities on the deck keep their own, shorter hours, so check those locally before you plan around them.
 
 ## Getting the deck to yourself
 

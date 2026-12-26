@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ottawa-canadian-museum-of-history
-srcHash: '626ce8db0a06'
+srcHash: 'c968c5cfb202'
 title: 'Museo Canadiense de Historia: guía de viaje de Ottawa (4.7★)'
 description: Frente a la Colina del Parlamento, en la otra orilla del río Ottawa, se alza en Gatineau (Quebec) el Museo Canadiense de Historia, al que casi todos llegan a pie desde el centro de Ottawa por el puente Alexandra. Con una valoración de 4.7★ (14,925 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En Gatineau (Quebec), justo enfrente de la Colina del Parlamento y al otro lado del río Ottawa, se encuentra el Museo Canadiense de Historia (Canadian Museum of History). La mayoría de los visitantes llega cruzando a pie el puente Alexandra desde el centro de Ottawa. Conviene reservar entre tres y cuatro horas para recorrer los tótems del Gran Salón, la Sala de la Historia Canadiense y la Sala de los Primeros Pueblos. Actualmente abre todos los días a las 9am, y los jueves el cierre se retrasa hasta las 7pm.
+quickAnswer: En Gatineau (Quebec), justo enfrente de la Colina del Parlamento y al otro lado del río Ottawa, se encuentra el Museo Canadiense de Historia (Canadian Museum of History). La mayoría de los visitantes llega cruzando a pie el puente Alexandra desde el centro de Ottawa. Conviene reservar entre tres y cuatro horas para recorrer los tótems del Gran Salón, la Sala de la Historia Canadiense y la Sala de los Primeros Pueblos. Abre todos los días a las 9am, y los jueves el cierre se retrasa hasta las 7pm.
 faq:
   - q: ¿Cómo se llega al Museo Canadiense de Historia desde el centro de Ottawa?
     a: Lo más sencillo es cruzar a pie el puente Alexandra, que arranca cerca de la Galería Nacional de Canadá. Desde la Colina del Parlamento se tarda unos 20 minutos. También los autobuses de la STO cruzan a Gatineau, y el museo dispone de aparcamiento subterráneo.
   - q: ¿Cuánto tiempo conviene dedicar al museo?
     a: Entre tres y cuatro horas bastan para ver el Gran Salón, la Sala de la Historia Canadiense y la Sala de los Primeros Pueblos. Si va con niños al Museo de los Niños, calcule algo más.
   - q: ¿Cuál es el horario actual?
-    a: Por ahora abre todos los días a las 9am y cierra a las 5pm, excepto los jueves, cuando cierra a las 7pm. El horario varía según la temporada y en días festivos, por lo que conviene consultar la web oficial antes de ir.
+    a: Abre todos los días a las 9am y cierra a las 5pm, excepto los jueves, cuando cierra a las 7pm. El horario varía según la temporada y en días festivos, por lo que conviene consultar la web oficial antes de ir.
   - q: ¿Por qué es famoso el museo?
     a: Sobre todo por el Gran Salón, que alberga la mayor exposición de tótems bajo techo del mundo, bajo un enorme ventanal con vistas a la Colina del Parlamento al otro lado del río. El sinuoso edificio de piedra caliza diseñado por Douglas Cardinal es otro gran atractivo.
   - q: ¿El museo está en Ottawa o en Gatineau?
@@ -45,7 +45,7 @@ Al otro lado del puente ya se está en Quebec, aunque la hora sigue siendo la mi
 
 ## Cómo organizar las horas de visita
 
-Por ahora, el museo abre todos los días a las 9am y cierra a las 5pm, salvo los jueves, cuando permanece abierto hasta las 7pm. Como los horarios varían según la temporada y en torno a los días festivos, compruebe los de este mes en la web oficial antes de salir.
+El museo abre todos los días a las 9am y cierra a las 5pm, salvo los jueves, cuando permanece abierto hasta las 7pm. Como los horarios varían según la temporada y en torno a los días festivos, compruebe los de este mes en la web oficial antes de salir.
 
 Con tres o cuatro horas se recorren las salas principales sin prisas. Las familias que piensen visitar el Museo de los Niños deberían calcular algo más, porque a los pequeños rara vez les apetece marcharse. Los precios de las entradas aparecen en la web oficial y en la taquilla.
 

@@ -60,18 +60,18 @@ place:
 tags:
   - "astana"
   - "Astana Opera"
-quickAnswer: "Astana Opera stands at Dinmukhamed Qonayev St 1 on the Left Bank of Astana, and the best way to experience it is with an evening performance ticket booked ahead on the theatre's official site. Its building is currently listed as open 10am–7pm. Skip weekend afternoons between 2pm and 7pm, which are forecast as the busiest time."
+quickAnswer: Astana Opera stands at Dinmukhamed Qonayev St 1 on the Left Bank of Astana, and the best way to experience it is with an evening performance ticket booked ahead on the theatre's official site. Its building is listed as open 10am–7pm. Skip weekend afternoons between 2pm and 7pm, which are forecast as the busiest time.
 faq:
-  - q: "When is the quietest time to visit Astana Opera?"
-    a: "There's no forecast quiet window, but the busiest time is clear: weekend afternoons from 2pm to 7pm. Go on a weekday or outside those hours for a calmer daytime visit."
-  - q: "What are the opening hours?"
-    a: "The building is currently listed as open 10am–7pm, and that can shift through the season. Evening performances run past this time, so your ticket shows the start time."
-  - q: "How do I get tickets?"
-    a: "Buy through the official Astana Opera website, which lists current prices and the season calendar. Book early for popular ballets."
-  - q: "Is there a dress code?"
-    a: "There's no strict code, but locals dress smartly for performances. Coats must go to the cloakroom before you enter the hall."
-  - q: "What's nearby?"
-    a: "Bayterek Tower and Khan Shatyr are short taxi rides away on the Left Bank, so you can see both before an evening show."
+  - q: When is the quietest time to visit Astana Opera?
+    a: 'There''s no forecast quiet window, but the busiest time is clear: weekend afternoons from 2pm to 7pm. Go on a weekday or outside those hours for a calmer daytime visit.'
+  - q: What are the opening hours?
+    a: The building is listed as open 10am–7pm, and that can shift through the season. Evening performances run past this time, so your ticket shows the start time.
+  - q: How do I get tickets?
+    a: Buy through the official Astana Opera website, which lists current prices and the season calendar. Book early for popular ballets.
+  - q: Is there a dress code?
+    a: There's no strict code, but locals dress smartly for performances. Coats must go to the cloakroom before you enter the hall.
+  - q: What's nearby?
+    a: Bayterek Tower and Khan Shatyr are short taxi rides away on the Left Bank, so you can see both before an evening show.
 aiGenerated: true
 draft: false
 ---
@@ -103,7 +103,7 @@ Astana Opera runs on post-Soviet theatre etiquette, and following it makes the n
 - **Phones:** photographing the foyer is normal. Photography and filming during the performance are not allowed.
 - **Language:** staff speak Russian and Kazakh. Have your e-ticket ready on your phone.
 
-The building's listed hours are currently 10am–7pm, and they may shift through the season. These cover the box office and tours. Evening performances run later, so check your ticket for the start time. If you're visiting the building by day, avoid weekend afternoons from 2pm to 7pm, which are forecast as the busiest window.
+The building's listed hours are 10am–7pm, and they may shift through the season. These cover the box office and tours. Evening performances run later, so check your ticket for the start time. If you're visiting the building by day, avoid weekend afternoons from 2pm to 7pm, which are forecast as the busiest window.
 
 ## Getting There and Around
 

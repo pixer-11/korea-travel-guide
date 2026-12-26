@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: central-sky-terrace-428
-srcHash: 'ecba08b246f0'
+srcHash: 'f0b4b637c437'
 title: 'Sky Terrace 428: guía de viaje desde Central (4.5★)'
 description: En lo alto de la Peak Tower, en The Peak, sobre el barrio de Central de Hong Kong, se encuentra Sky Terrace 428, un mirador al aire libre situado a 428 metros sobre el nivel del mar. Con una valoración de 4.5★ (4,241 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: 'Sky Terrace 428 es el mirador al aire libre que corona la Peak Tower, en The Peak. Se alza sobre el barrio de Central de Hong Kong, a 428 metros sobre el nivel del mar. Actualmente abre de 8:30am a 10pm. Lo ideal es llegar a última hora de la tarde: así contemplará el puerto con luz natural y verá después cómo se enciende la ciudad. Desde Central puede subir en el Peak Tram, que sale de Garden Road, o en el autobús 15 si la cola del funicular es muy larga. Antes de ir, consulte en la web oficial las entradas y el horario de este mes.'
+quickAnswer: 'Sky Terrace 428 es el mirador al aire libre que corona la Peak Tower, en The Peak. Se alza sobre el barrio de Central de Hong Kong, a 428 metros sobre el nivel del mar. Abre de 8:30am a 10pm. Lo ideal es llegar a última hora de la tarde: así contemplará el puerto con luz natural y verá después cómo se enciende la ciudad. Desde Central puede subir en el Peak Tram, que sale de Garden Road, o en el autobús 15 si la cola del funicular es muy larga. Antes de ir, consulte en la web oficial las entradas y el horario de este mes.'
 faq:
   - q: ¿Cómo se llega a Sky Terrace 428 desde Central?
     a: Lo más sencillo es tomar el Peak Tram en la estación de Garden Road. Desde la salida J2 de la estación Central del MTR se llega a pie en unos 10–15 minutos atravesando Chater Garden. La estación superior del funicular está dentro de la propia Peak Tower. Otra opción es el autobús 15, que sale de la terminal de autobuses de Central (Exchange Square), o el minibús verde 1, que para frente a la estación de Hong Kong.
   - q: ¿A qué hora abre Sky Terrace 428?
-    a: Por ahora abre todos los días de 8:30am a 10pm. Como el horario de los miradores varía según la temporada y los días festivos, conviene consultar en la web oficial el del mes en curso antes de ir.
+    a: Abre todos los días de 8:30am a 10pm. Como el horario de los miradores varía según la temporada y los días festivos, conviene consultar en la web oficial el del mes en curso antes de ir.
   - q: ¿Cuál es el mejor momento para subir?
     a: A última hora de la tarde. Así podrá ver el puerto de día, la puesta de sol sobre las islas del oeste y, ya de noche, el perfil iluminado de los rascacielos. Antes de subir, compruebe si hay bruma o nubes bajas. El aire suele estar más limpio en otoño y a principios del invierno.
   - q: ¿Cuánto tiempo hay que dedicar a The Peak?

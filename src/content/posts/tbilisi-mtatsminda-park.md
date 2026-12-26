@@ -45,7 +45,7 @@ faq:
   - q: How do I get to Mtatsminda Park?
     a: Take the funicular from the lower station at the top of Daniel Chonkadze Street in Sololaki, a short walk or taxi from Liberty Square. You can also take a Bolt taxi straight up the hill road to the park.
   - q: What are the opening hours?
-    a: At the moment the park is listed as open 11:30am–11pm every day. Hours change through the year, so check the official site for this month's schedule and the last funicular down.
+    a: The park is listed as open 11:30am–11pm every day. Hours change through the year, so check the official site for this month's schedule and the last funicular down.
   - q: Is it worth going at night?
     a: Yes. Evening is when the lit-up Old Town, Narikala Fortress and the bridges look best from the summit. Bring a layer, as the hilltop is usually cooler and windier than the city below.
   - q: How long should I spend there?

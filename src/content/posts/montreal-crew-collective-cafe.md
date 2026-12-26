@@ -54,18 +54,18 @@ place:
 tags:
   - "montreal"
   - "trendy cafe"
-quickAnswer: "Crew Collective & Cafe is a coffee bar and coworking space inside the old Royal Bank of Canada banking hall at 360 Rue Saint-Jacques in Old Montreal, a short walk from Square-Victoria–OACI metro. Currently it opens at 8am every day and closes at 8pm Tuesday to Saturday, but at 6pm on Sunday and Monday. It's very popular, so come early in the morning if you want a table and a clean photo of the ceiling."
+quickAnswer: Crew Collective & Cafe is a coffee bar and coworking space inside the old Royal Bank of Canada banking hall at 360 Rue Saint-Jacques in Old Montreal, a short walk from Square-Victoria–OACI metro. It opens at 8am every day and closes at 8pm Tuesday to Saturday, but at 6pm on Sunday and Monday. It's very popular, so come early in the morning if you want a table and a clean photo of the ceiling.
 faq:
-  - q: "How do I get to Crew Collective & Cafe by metro?"
-    a: "Take the Orange Line (Line 2) to Square-Victoria–OACI and walk a few minutes east along Rue Saint-Jacques to number 360. Place-d'Armes station, also on the Orange Line, is about as close."
-  - q: "What are the opening hours?"
-    a: "Currently it opens at 8am every day. It closes at 8pm Tuesday to Saturday and at 6pm on Sunday and Monday. Check before you go, as hours can change."
-  - q: "When is the best time to visit for photos and a seat?"
-    a: "Try to arrive close to the 8am opening. It's a very popular stop, and you'll beat most of the walking-tour traffic that builds later in the morning."
-  - q: "Can I visit without working there?"
-    a: "Yes. The café is open to anyone. Order at the counter and sit in the public seating, and leave areas set aside for coworking members alone. Be discreet with photos, as many people are working."
-  - q: "How long should I spend there, and what's nearby?"
-    a: "For a coffee and a look at the ceiling, 30–45 minutes is enough. Notre-Dame Basilica on Place d'Armes is a short walk east, and Place Jacques-Cartier and the Old Port are a few blocks south."
+  - q: How do I get to Crew Collective & Cafe by metro?
+    a: Take the Orange Line (Line 2) to Square-Victoria–OACI and walk a few minutes east along Rue Saint-Jacques to number 360. Place-d'Armes station, also on the Orange Line, is about as close.
+  - q: What are the opening hours?
+    a: It opens at 8am every day. It closes at 8pm Tuesday to Saturday and at 6pm on Sunday and Monday. Check before you go, as hours can change.
+  - q: When is the best time to visit for photos and a seat?
+    a: Try to arrive close to the 8am opening. It's a very popular stop, and you'll beat most of the walking-tour traffic that builds later in the morning.
+  - q: Can I visit without working there?
+    a: Yes. The café is open to anyone. Order at the counter and sit in the public seating, and leave areas set aside for coworking members alone. Be discreet with photos, as many people are working.
+  - q: How long should I spend there, and what's nearby?
+    a: For a coffee and a look at the ceiling, 30–45 minutes is enough. Notre-Dame Basilica on Place d'Armes is a short walk east, and Place Jacques-Cartier and the Old Port are a few blocks south.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'
@@ -108,7 +108,7 @@ The coworking members have their own areas. If a space looks set apart or marked
 
 ## Timing your visit
 
-At the moment the hall opens at 8am every day. It closes at 8pm Tuesday through Saturday, and earlier, at 6pm, on Sunday and Monday. If you're planning an evening coffee, avoid those two days.
+The hall opens at 8am every day. It closes at 8pm Tuesday through Saturday, and earlier, at 6pm, on Sunday and Monday. If you're planning an evening coffee, avoid those two days.
 
 This is one of Montreal's most photographed interiors, so you won't have it to yourself. Arriving close to the 8am opening usually beats the tourist flow, because most walking tours of Old Montreal start later in the morning. Light through the tall windows also helps photos earlier in the day.
 

@@ -62,16 +62,16 @@ tags:
   - "night view"
 quickAnswer: "The Roof - Da Nang is a mid-range cocktail bar at 1a Võ Nguyên Giáp in An Hải, on the beach road that runs along the East Sea. It's calmest between 2pm and 5pm on weekdays and weekends. Try to avoid weekends from 8pm to 11pm, when it's at its busiest."
 faq:
-  - q: "When is the quietest time to visit The Roof in Da Nang?"
-    a: "It's calmest from 2pm to 5pm on both weekdays and weekends. It's usually busiest on weekends between 8pm and 11pm."
-  - q: "What are The Roof's opening hours?"
-    a: "At the moment it opens at 2pm every day. It closes at 1am Sunday to Thursday and at 1:30am on Friday and Saturday. It isn't open in the morning or for lunch."
-  - q: "How do I get to The Roof?"
-    a: "Take a Grab car or motorbike to 1a Võ Nguyên Giáp, An Hải, on the beach road on the Sơn Trà side of the Hàn River. Use the full address, because Võ Nguyên Giáp is a long road. Da Nang has no metro."
-  - q: "How long should I spend there?"
-    a: "Most visits last one to two hours. Arrive late afternoon on a weekday to see the coast in daylight and stay into dusk before the evening crowd arrives."
-  - q: "What's nearby to combine with a visit?"
-    a: "My Khe Beach is along the same road. Linh Ứng Pagoda and its Lady Buddha statue are on the Sơn Trà Peninsula to the north. The Dragon Bridge fire and water show runs at 9pm on Saturday and Sunday nights."
+  - q: When is the quietest time to visit The Roof in Da Nang?
+    a: It's calmest from 2pm to 5pm on both weekdays and weekends. It's usually busiest on weekends between 8pm and 11pm.
+  - q: What are The Roof's opening hours?
+    a: It opens at 2pm every day. It closes at 1am Sunday to Thursday and at 1:30am on Friday and Saturday. It isn't open in the morning or for lunch.
+  - q: How do I get to The Roof?
+    a: Take a Grab car or motorbike to 1a Võ Nguyên Giáp, An Hải, on the beach road on the Sơn Trà side of the Hàn River. Use the full address, because Võ Nguyên Giáp is a long road. Da Nang has no metro.
+  - q: How long should I spend there?
+    a: Most visits last one to two hours. Arrive late afternoon on a weekday to see the coast in daylight and stay into dusk before the evening crowd arrives.
+  - q: What's nearby to combine with a visit?
+    a: My Khe Beach is along the same road. Linh Ứng Pagoda and its Lady Buddha statue are on the Sơn Trà Peninsula to the north. The Dragon Bridge fire and water show runs at 9pm on Saturday and Sunday nights.
 aiGenerated: true
 draft: false
 ---
@@ -88,7 +88,7 @@ Time your visit around the crowds. It's calmest between 2pm and 5pm, on weekdays
 
 Avoid weekend evenings from 8pm to 11pm if you can. That's when the bar is usually busiest, and a walk-in can mean a wait or a spot at the edge.
 
-At the moment the bar opens at 2pm every day. It closes at 1am Sunday to Thursday and at 1:30am on Friday and Saturday. Good options:
+The bar opens at 2pm every day. It closes at 1am Sunday to Thursday and at 1:30am on Friday and Saturday. Good options:
 
 - **Late afternoon:** arrive around 4pm on a weekday to catch the quiet window and stay into dusk.
 - **After midnight:** the weekend rush has thinned by then, with an extra half hour on Fridays and Saturdays.

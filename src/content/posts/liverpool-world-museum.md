@@ -45,39 +45,18 @@ place:
 tags:
   - liverpool
   - museum
-quickAnswer: >-
-  World Museum sits on William Brown Street in Liverpool city centre, a few
-  minutes' walk from Lime Street station, with five floors of natural history,
-  science and world cultures exhibits plus a planetarium. General admission is
-  free. At the moment it opens 10am–5pm Tuesday to Sunday and is closed Mondays,
-  so plan two to three hours and check the official site for this month's hours
-  and planetarium tickets.
+quickAnswer: World Museum sits on William Brown Street in Liverpool city centre, a few minutes' walk from Lime Street station, with five floors of natural history, science and world cultures exhibits plus a planetarium. General admission is free. It opens 10am–5pm Tuesday to Sunday and is closed Mondays, so plan two to three hours and check the official site for this month's hours and planetarium tickets.
 faq:
   - q: How do I get to World Museum from Liverpool Lime Street station?
-    a: >-
-      Walk out towards St George's Hall, cross the road and head up William
-      Brown Street. The museum is on the right, next to the Central Library and
-      the Walker Art Gallery. It's a walk of a few minutes.
+    a: Walk out towards St George's Hall, cross the road and head up William Brown Street. The museum is on the right, next to the Central Library and the Walker Art Gallery. It's a walk of a few minutes.
   - q: Is World Museum open on Mondays?
-    a: >-
-      Not at the moment. It currently opens 10am–5pm Tuesday to Sunday and is
-      closed on Mondays. Hours can change for holidays and through the year, so
-      check the National Museums Liverpool website before you go.
+    a: Not at the moment. It opens 10am–5pm Tuesday to Sunday and is closed on Mondays. Hours can change for holidays and through the year, so check the National Museums Liverpool website before you go.
   - q: Do I need to book tickets?
-    a: >-
-      Not for general entry, which is free and needs no booking. Planetarium
-      shows run at set times with limited seats, so check the official website
-      or the front desk when you arrive to see whether a show needs a ticket.
+    a: Not for general entry, which is free and needs no booking. Planetarium shows run at set times with limited seats, so check the official website or the front desk when you arrive to see whether a show needs a ticket.
   - q: How long should I spend at World Museum?
-    a: >-
-      Give it two to three hours to see the highlights and one planetarium show.
-      Families who use the hands-on natural history areas and the aquarium often
-      stay most of the day.
+    a: Give it two to three hours to see the highlights and one planetarium show. Families who use the hands-on natural history areas and the aquarium often stay most of the day.
   - q: What else is nearby?
-    a: >-
-      The Walker Art Gallery and the Central Library, with its Picton Reading
-      Room, are next door. St George's Hall and St John's Gardens are across the
-      road, and the Royal Albert Dock is about a 20-minute walk away.
+    a: The Walker Art Gallery and the Central Library, with its Picton Reading Room, are next door. St George's Hall and St John's Gardens are across the road, and the Royal Albert Dock is about a 20-minute walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -125,7 +104,7 @@ You don't need a ticket for general entry. Walk in, pick up a map and go. A dona
 
 The museum is very popular, so the useful skill here is timing. On term-time weekdays, school trips tend to come in the mornings and leave by mid-afternoon. A later weekday start often means emptier galleries. Weekends and school holidays bring families all day.
 
-At the moment the doors open at 10am Tuesday to Sunday, and the museum is closed on Mondays. Hours can change around holidays and through the year, so check the National Museums Liverpool website before you go. Plan to be in the galleries you care about most before the 5pm close. The upper floors empty out first as staff start winding down.
+The doors open at 10am Tuesday to Sunday, and the museum is closed on Mondays. Hours can change around holidays and through the year, so check the National Museums Liverpool website before you go. Plan to be in the galleries you care about most before the 5pm close. The upper floors empty out first as staff start winding down.
 
 - Head straight up to the top floor and work down. Most visitors start at the bottom, so you'll be moving against the crowd.
 - Visit the Egyptian gallery early if mummies are the reason you came. It's the busiest room.

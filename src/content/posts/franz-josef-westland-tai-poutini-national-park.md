@@ -89,7 +89,7 @@ You can only stand on the ice itself on a guided heli-hike, booked through opera
 
 ## Timing it against the crowds
 
-Google currently lists the park's hours as 8am–8pm Monday to Saturday and 8:30am–5pm on Sunday. Hours shift through the year, so check the Department of Conservation (DOC) site for this month's times.
+Google lists the park's hours as 8am–8pm Monday to Saturday and 8:30am–5pm on Sunday. Hours shift through the year, so check the Department of Conservation (DOC) site for this month's times.
 
 Weekends are calmest from 8am to 9am and from 4pm to 5pm. On Sunday that morning window starts at 8:30. Try not to turn up between 9am and 4pm on a Saturday or Sunday, when the valley car parks fill and the tracks get busy. No weekday quiet hours are forecast, but going early is still a sensible default.
 

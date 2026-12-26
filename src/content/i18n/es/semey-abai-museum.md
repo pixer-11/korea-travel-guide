@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: semey-abai-museum
-srcHash: '843b1c91c26d'
+srcHash: 'e56c033d0798'
 title: 'Museo de Abái en Semey: guía de viaje (4.7★)'
 description: En Internatsionalnaya St 29, en la ciudad kazaja de Semey, el Museo de Abái recorre la vida de Abái Kunanbáyev, poeta y pensador del siglo XIX que dio forma al kazajo escrito. Con una valoración de 4.7★ (544 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En Internatsionalnaya St 29, en la ciudad kazaja de Semey, el Museo de Abái recorre la vida de Abái Kunanbáyev, poeta y pensador del siglo XIX que dio forma al kazajo escrito. Actualmente abre de martes a domingo, de 10am–6pm, y cierra los lunes. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 6pm, así que conviene ir entre semana o llegar a la apertura de las 10am.
+quickAnswer: En Internatsionalnaya St 29, en la ciudad kazaja de Semey, el Museo de Abái recorre la vida de Abái Kunanbáyev, poeta y pensador del siglo XIX que dio forma al kazajo escrito. Abre de martes a domingo, de 10am–6pm, y cierra los lunes. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 6pm, así que conviene ir entre semana o llegar a la apertura de las 10am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Abái?
     a: Los fines de semana suele haber más gente entre las 11am y las 6pm. Para evitarla, vaya entre semana, de martes a viernes, o llegue a la apertura de las 10am si solo puede ir el sábado o el domingo.
   - q: ¿Abre el Museo de Abái los lunes?
-    a: No. Actualmente cierra los lunes y abre de martes a domingo, de 10am–6pm. Como el horario puede variar en días festivos y según la temporada, consulte las páginas oficiales antes de ir.
+    a: No. Cierra los lunes y abre de martes a domingo, de 10am–6pm. Como el horario puede variar en días festivos y según la temporada, consulte las páginas oficiales antes de ir.
   - q: ¿Cuánto tiempo conviene dedicar al museo?
     a: Calcule entre 1 y 2 horas. Reserve algo más si desea leer con calma las vitrinas dedicadas a las traducciones y los manuscritos, o si se apunta a una visita guiada.
   - q: ¿Están las exposiciones en inglés?
@@ -47,7 +47,7 @@ Sus poemas, por lo general, estaban pensados para cantarse. También compuso mel
 
 ## Cuándo ir
 
-En la actualidad, el museo abre de martes a domingo, de 10am–6pm, y cierra los lunes. Como el horario puede variar en días festivos y según la temporada, consulte las páginas oficiales del museo-reserva antes de organizar el desplazamiento.
+El museo abre de martes a domingo, de 10am–6pm, y cierra los lunes. Como el horario puede variar en días festivos y según la temporada, consulte las páginas oficiales del museo-reserva antes de organizar el desplazamiento.
 
 Los fines de semana, la mayor afluencia se registra de 11am a 6pm; es decir, prácticamente toda la jornada a partir de la primera hora. Si solo puede ir en sábado o domingo, preséntese en la puerta a las 10am. Si le es posible, elija en cambio un día laborable, de martes a viernes.
 

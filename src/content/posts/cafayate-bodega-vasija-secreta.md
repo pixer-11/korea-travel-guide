@@ -74,7 +74,7 @@ Coming from Salta city, the drive south on RN68 through the Quebrada de las Conc
 
 ## Tasting without the tour-group crush
 
-At the moment the winery opens 9:00 AM–5:30 PM every day, Sunday included. That matters in a town where many shops shut for the afternoon siesta. Hours can change, so check before you set off.
+The winery opens 9:00 AM–5:30 PM every day, Sunday included. That matters in a town where many shops shut for the afternoon siesta. Hours can change, so check before you set off.
 
 - **Ask for a *degustación*.** That's the tasting. Start with Torrontés, the aromatic white the high-altitude Cafayate valley is known for, then move to the reds.
 - **Go early.** Arriving soon after 9:00 AM usually beats the minibus day trips from Salta, which reach Cafayate later in the day.

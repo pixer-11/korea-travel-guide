@@ -40,18 +40,18 @@ place:
 tags:
   - "canberra"
   - "old quarter"
-quickAnswer: "Lanyon Homestead sits on Tharwa Drive near the village of Tharwa, about half an hour's drive south of central Canberra, beside the Murrumbidgee River. It is a 19th-century homestead with lawns, gardens, a café and guided tours of the house. It currently opens Wednesday to Sunday, 10am–3pm, and is closed Monday and Tuesday, so arrive by late morning to fit in a tour and lunch."
+quickAnswer: Lanyon Homestead sits on Tharwa Drive near the village of Tharwa, about half an hour's drive south of central Canberra, beside the Murrumbidgee River. It is a 19th-century homestead with lawns, gardens, a café and guided tours of the house. It opens Wednesday to Sunday, 10am–3pm, and is closed Monday and Tuesday, so arrive by late morning to fit in a tour and lunch.
 faq:
-  - q: "How do I get to Lanyon Homestead from central Canberra?"
-    a: "Drive south through Tuggeranong on Tharwa Drive. The homestead is signposted just before Tharwa village and the trip takes about 30 minutes. Public transport out this far is limited, so a car is the practical choice."
-  - q: "What days is Lanyon Homestead open?"
-    a: "It currently opens Wednesday to Sunday, 10am–3pm, and is closed Monday and Tuesday. Hours can change through the year and on public holidays, so check the ACT Historic Places website before you go."
-  - q: "How long should I spend at Lanyon Homestead?"
-    a: "Allow about two hours for a guided tour of the house, a walk through the gardens and outbuildings, and lunch at the café. Arrive by mid-morning because it closes at 3pm."
-  - q: "Can I see inside the house without a tour?"
-    a: "The interiors are mainly shown on guided tours. Ask about the next tour time when you arrive, or check the official site for the current schedule."
-  - q: "What else is near Lanyon Homestead?"
-    a: "Tharwa village and its bridge over the Murrumbidgee River are a few minutes away. Namadgi National Park's visitor centre on the Naas Road, south of Tharwa, is the base for walks into the Brindabella Ranges."
+  - q: How do I get to Lanyon Homestead from central Canberra?
+    a: Drive south through Tuggeranong on Tharwa Drive. The homestead is signposted just before Tharwa village and the trip takes about 30 minutes. Public transport out this far is limited, so a car is the practical choice.
+  - q: What days is Lanyon Homestead open?
+    a: It opens Wednesday to Sunday, 10am–3pm, and is closed Monday and Tuesday. Hours can change through the year and on public holidays, so check the ACT Historic Places website before you go.
+  - q: How long should I spend at Lanyon Homestead?
+    a: Allow about two hours for a guided tour of the house, a walk through the gardens and outbuildings, and lunch at the café. Arrive by mid-morning because it closes at 3pm.
+  - q: Can I see inside the house without a tour?
+    a: The interiors are mainly shown on guided tours. Ask about the next tour time when you arrive, or check the official site for the current schedule.
+  - q: What else is near Lanyon Homestead?
+    a: Tharwa village and its bridge over the Murrumbidgee River are a few minutes away. Namadgi National Park's visitor centre on the Naas Road, south of Tharwa, is the base for walks into the Brindabella Ranges.
 aiGenerated: true
 draft: false
 ---
@@ -83,7 +83,7 @@ Plan on about two hours. Allow longer if you take a tour and eat at the café.
 
 ## Timing a visit around short hours
 
-Lanyon keeps short hours. At the moment it opens Wednesday to Sunday from 10am to 3pm and is closed Monday and Tuesday. Like most heritage properties, its hours can change through the year and over public holidays, so check the official site for the current month.
+Lanyon keeps short hours. It opens Wednesday to Sunday from 10am to 3pm and is closed Monday and Tuesday. Like most heritage properties, its hours can change through the year and over public holidays, so check the official site for the current month.
 
 The 3pm close catches people out. If you arrive at 2pm, you get a rushed lap and probably no tour. Get there by about 10:30am, take a tour, then eat lunch at the café. That covers everything without watching the clock.
 

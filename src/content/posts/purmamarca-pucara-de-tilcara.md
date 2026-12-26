@@ -38,40 +38,18 @@ place:
 tags:
   - purmamarca
   - museum
-quickAnswer: >-
-  Pucará de Tilcara is a partly rebuilt pre-Hispanic hilltop town on the edge of
-  Tilcara, about 25 km north of Purmamarca on Ruta Nacional 9 in Jujuy's
-  Quebrada de Humahuaca. It currently opens Tuesday to Sunday, 9am–6:30pm, and
-  is closed Mondays. Allow two hours for the ruins and the botanical garden, and
-  another 45 minutes for the archaeological museum on Tilcara's main plaza.
+quickAnswer: Pucará de Tilcara is a partly rebuilt pre-Hispanic hilltop town on the edge of Tilcara, about 25 km north of Purmamarca on Ruta Nacional 9 in Jujuy's Quebrada de Humahuaca. It opens Tuesday to Sunday, 9am–6:30pm, and is closed Mondays. Allow two hours for the ruins and the botanical garden, and another 45 minutes for the archaeological museum on Tilcara's main plaza.
 faq:
   - q: How do I get to Pucará de Tilcara from Purmamarca?
-    a: >-
-      Drive or take a regional bus about 25 km north on Ruta Nacional 9 to
-      Tilcara, roughly half an hour. From the town centre it's about a 1 km
-      walk: cross the bridge over the Río Huasamayo and follow the road uphill
-      to the entrance.
+    a: 'Drive or take a regional bus about 25 km north on Ruta Nacional 9 to Tilcara, roughly half an hour. From the town centre it''s about a 1 km walk: cross the bridge over the Río Huasamayo and follow the road uphill to the entrance.'
   - q: Is Pucará de Tilcara open on Mondays?
-    a: >-
-      No. It is currently closed on Mondays and opens 9am–6:30pm from Tuesday to
-      Sunday. Hours can change with the season and on holidays, so check the
-      official page before you go.
+    a: No. It is closed on Mondays and opens 9am–6:30pm from Tuesday to Sunday. Hours can change with the season and on holidays, so check the official page before you go.
   - q: How long should I spend there?
-    a: >-
-      Allow 1.5–2 hours to walk the ruins, the summit monument and the botanical
-      garden, then around 45 minutes for the archaeological museum on Tilcara's
-      plaza.
+    a: Allow 1.5–2 hours to walk the ruins, the summit monument and the botanical garden, then around 45 minutes for the archaeological museum on Tilcara's plaza.
   - q: When is the best time to visit?
-    a: >-
-      Arrive soon after 9am. You'll usually get there before the day-tour vans,
-      and between December and March you'll be down before the afternoon storms
-      start. In the dry winter months the skies are clear, but bring a layer for
-      the wind on top.
+    a: Arrive soon after 9am. You'll usually get there before the day-tour vans, and between December and March you'll be down before the afternoon storms start. In the dry winter months the skies are clear, but bring a layer for the wind on top.
   - q: Is the altitude a problem?
-    a: >-
-      Tilcara is at about 2,460 m and the site involves climbing uphill on
-      gravel. Walk slowly, drink water and take sun protection, because there's
-      very little shade.
+    a: Tilcara is at about 2,460 m and the site involves climbing uphill on gravel. Walk slowly, drink water and take sun protection, because there's very little shade.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-06'
@@ -103,7 +81,7 @@ From Tilcara's centre the pucará is about a kilometre's walk. You head south-we
 
 ## Timing your climb
 
-Plan on 1.5–2 hours to walk the hill without hurrying. At the moment the site opens 9am–6:30pm from Tuesday to Sunday and closes on Mondays. Times can change with the season and on holidays, so check the official page before you set out.
+Plan on 1.5–2 hours to walk the hill without hurrying. The site opens 9am–6:30pm from Tuesday to Sunday and closes on Mondays. Times can change with the season and on holidays, so check the official page before you set out.
 
 The Monday closure catches out a lot of people on a Quebrada road trip. If you're staying in Purmamarca, give Monday to the Cerro de los Siete Colores or the Salinas Grandes and visit Tilcara on another day.
 

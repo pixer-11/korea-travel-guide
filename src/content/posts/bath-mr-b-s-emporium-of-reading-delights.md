@@ -40,18 +40,18 @@ place:
 tags:
   - "bath"
   - "bookshop"
-quickAnswer: "Mr B's Emporium of Reading Delights is an independent bookshop at 14-15 John St in central Bath, a short walk from Milsom Street and Queen Square. Go to talk to the booksellers: tell them what you last loved and they will hand you something you hadn't heard of. At the moment it opens 9:30am–5:30pm Monday to Saturday and 11am–5pm on Sunday."
+quickAnswer: 'Mr B''s Emporium of Reading Delights is an independent bookshop at 14-15 John St in central Bath, a short walk from Milsom Street and Queen Square. Go to talk to the booksellers: tell them what you last loved and they will hand you something you hadn''t heard of. It opens 9:30am–5:30pm Monday to Saturday and 11am–5pm on Sunday.'
 faq:
-  - q: "Where exactly is Mr B's Emporium in Bath?"
-    a: "At 14-15 John St, Bath BA1 2JL. That's a side street just west of Milsom Street and close to Queen Square, about a 15-minute walk from Bath Spa station."
-  - q: "What are the opening hours?"
-    a: "Currently 9:30am–5:30pm Monday to Saturday and 11am–5pm on Sunday. Check before visiting on bank holidays."
-  - q: "How long should I spend there?"
-    a: "About 45 minutes to browse. Allow an hour or more if you want a proper recommendation chat with the booksellers or a drink in one of the armchairs."
-  - q: "What is the reading booth or Reading Spa?"
-    a: "The shop rents a private reading booth and offers booked reading consultations, often bought as gifts. Booking details and current prices are on the shop's official website."
-  - q: "What else is nearby?"
-    a: "Queen Square, Milsom Street, the Jane Austen Centre on Gay Street, the Assembly Rooms, and the Circus and Royal Crescent are all within about ten minutes on foot."
+  - q: Where exactly is Mr B's Emporium in Bath?
+    a: At 14-15 John St, Bath BA1 2JL. That's a side street just west of Milsom Street and close to Queen Square, about a 15-minute walk from Bath Spa station.
+  - q: What are the opening hours?
+    a: 9:30am–5:30pm Monday to Saturday and 11am–5pm on Sunday. Check before visiting on bank holidays.
+  - q: How long should I spend there?
+    a: About 45 minutes to browse. Allow an hour or more if you want a proper recommendation chat with the booksellers or a drink in one of the armchairs.
+  - q: What is the reading booth or Reading Spa?
+    a: The shop rents a private reading booth and offers booked reading consultations, often bought as gifts. Booking details and current prices are on the shop's official website.
+  - q: What else is nearby?
+    a: Queen Square, Milsom Street, the Jane Austen Centre on Gay Street, the Assembly Rooms, and the Circus and Royal Crescent are all within about ten minutes on foot.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
@@ -78,7 +78,7 @@ Cards are taken at the till as normal. Gift subscriptions, where the shop picks 
 
 ## Fitting it into a Bath day
 
-Currently the shop opens 9:30am–5:30pm Monday to Saturday. Sunday hours are shorter, 11am–5pm, so don't leave it until late on a Sunday afternoon. Hours can change around holidays, so check before a special trip.
+The shop opens 9:30am–5:30pm Monday to Saturday. Sunday hours are shorter, 11am–5pm, so don't leave it until late on a Sunday afternoon. Hours can change around holidays, so check before a special trip.
 
 A rainy morning is the obvious time to come, and the free drinks and armchairs are made for it. On a dry day, slot it between the Roman Baths and the uphill walk to the Royal Crescent, since John Street sits roughly halfway. If you arrive soon after opening, you are more likely to get a bookseller's full attention before the town centre gets busy.
 

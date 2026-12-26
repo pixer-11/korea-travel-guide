@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-mosque-of-ibn-tulun
-srcHash: '4c742f664060'
+srcHash: '3131e564e201'
 title: 'Mezquita de Ibn Tulun: guía de viaje de El Cairo (4.7★)'
 description: En el barrio cairota de Sayyida Zeinab, a pocos minutos en taxi de la Ciudadela, se alza la Mezquita de Ibn Tulun. Tiene una valoración de 4.7★ (5,375 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el barrio cairota de Sayyida Zeinab, a pocos minutos en taxi de la Ciudadela, se encuentra la Mezquita de Ibn Tulun. Del siglo IX conserva un inmenso patio de ladrillo y un alminar en espiral al que se sube por una escalera exterior. Abre todos los días de 9am a 4pm. Conviene evitar la oración del mediodía del viernes y reservar entre 1 y 2 horas para la visita, que puede completarse con el contiguo Museo Gayer-Anderson.
@@ -39,7 +39,7 @@ De vuelta abajo, recorra las arcadas sin prisa, porque la belleza de este lugar 
 - **Friso de madera:** bajo el techo discurre una larga banda de madera de sicómoro con versículos coránicos tallados en escritura cúfica.
 - **El pabellón de la fuente:** la fuente de abluciones con cúpula que ocupa el centro fue añadida por el sultán Lajin durante la restauración de 1296.
 
-A última hora de la tarde, la luz rasante incide sobre el estuco y realza la talla. Aun así, la mezquita cierra actualmente a las 4pm, así que procure llegar con margen suficiente.
+A última hora de la tarde, la luz rasante incide sobre el estuco y realza la talla. Aun así, la mezquita cierra a las 4pm, así que procure llegar con margen suficiente.
 
 ## Calzado, pañuelos y horas de oración
 

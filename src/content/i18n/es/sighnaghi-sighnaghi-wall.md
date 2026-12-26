@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sighnaghi-sighnaghi-wall
-srcHash: '551a7170a9e9'
+srcHash: '9fb16b7ca939'
 title: 'Muralla de Sighnaghi: guía de viaje (4.7★)'
 description: Construida en el siglo XVIII, la muralla defensiva de Sighnaghi rodea esta localidad encaramada en una colina de la región georgiana de Kajetia. Con 4.7★ (4,127 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En el siglo XVIII se levantó la muralla defensiva que todavía hoy rodea Sighnaghi, una localidad situada en lo alto de una colina en la región georgiana de Kajetia. Pueden recorrerse a pie algunos de sus tramos y subir a varias torres, desde donde la vista se extiende sobre el valle del Alazani hasta el Gran Cáucaso. Aunque Google la indica actualmente como abierta las 24 horas, conviene visitarla de día, a ser posible a primera hora de la mañana o al final de la tarde, porque sus escaleras son empinadas e irregulares.
+quickAnswer: En el siglo XVIII se levantó la muralla defensiva que todavía hoy rodea Sighnaghi, una localidad situada en lo alto de una colina en la región georgiana de Kajetia. Pueden recorrerse a pie algunos de sus tramos y subir a varias torres, desde donde la vista se extiende sobre el valle del Alazani hasta el Gran Cáucaso. Aunque Google la indica como abierta las 24 horas, conviene visitarla de día, a ser posible a primera hora de la mañana o al final de la tarde, porque sus escaleras son empinadas e irregulares.
 faq:
   - q: ¿Cómo se llega a la muralla de Sighnaghi desde Tiflis?
     a: Sighnaghi está a unos 110 km al este de Tiflis, a unas dos horas por carretera. Las marshrutkas salen de la estación de autobuses de Samgori, situada junto a la estación de metro de Samgori, en la Línea 1. También puede contratar un conductor y añadir paradas en bodegas de Kajetia. Una vez en la ciudad, la muralla queda a un breve paseo cuesta abajo desde el centro.
   - q: ¿Se puede visitar la muralla de Sighnaghi de noche?
-    a: Al ser una estructura al aire libre integrada en la ciudad, Google la indica actualmente como abierta las 24 horas. Sin embargo, el adarve está mal iluminado y las escaleras son empinadas e irregulares, de modo que es mucho más seguro ir de día. El acceso a cada torre puede variar.
+    a: Al ser una estructura al aire libre integrada en la ciudad, Google la indica como abierta las 24 horas. Sin embargo, el adarve está mal iluminado y las escaleras son empinadas e irregulares, de modo que es mucho más seguro ir de día. El acceso a cada torre puede variar.
   - q: ¿Cuánto tiempo conviene dedicar a la muralla?
     a: Calcule entre una y dos horas para recorrer el tramo oriental principal, subir a una o dos torres y detenerse a fotografiar el valle del Alazani. Si también quiere visitar el monasterio de Bodbe y el casco antiguo, añada unas cuantas horas más.
   - q: ¿Cuál es el mejor momento del día para recorrer la muralla?
@@ -39,7 +39,7 @@ Aquí, más que en la mayoría de los cascos históricos, es importante llevar c
 
 ## Cuándo merece la pena la luz
 
-Al tratarse de una estructura al aire libre integrada en la ciudad, es lógico que Google la indique actualmente como abierta las 24 horas. Aun así, lo sensato es ir de día: el adarve apenas tiene iluminación y abundan los tramos de suelo irregular. El acceso al interior de las torres puede variar, así que no se extrañe si encuentra alguna puerta cerrada.
+Al tratarse de una estructura al aire libre integrada en la ciudad, es lógico que Google la indique como abierta las 24 horas. Aun así, lo sensato es ir de día: el adarve apenas tiene iluminación y abundan los tramos de suelo irregular. El acceso al interior de las torres puede variar, así que no se extrañe si encuentra alguna puerta cerrada.
 
 A primera hora de la mañana, antes de que se forme la bruma sobre el valle, suele verse el Cáucaso con mayor nitidez. Al final de la tarde, en cambio, una luz cálida baña la piedra y los viñedos que se extienden abajo. La primavera y el otoño son estaciones agradables para la subida. Durante la vendimia otoñal, la *rtveli*, el valle se viste de sus colores más célebres.
 

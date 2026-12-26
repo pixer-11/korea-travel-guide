@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: puno-sillustani
-srcHash: 'b7f8a4afa678'
+srcHash: '178bf6cb11f8'
 title: 'Sillustani: guía de viaje de Puno (4.7★)'
 description: A unos 34 km al noroeste de Puno, en una península de la laguna Umayo, se alzan las chullpas de Sillustani, torres funerarias de piedra levantadas antes de los incas. Con una valoración de 4.7★ (2,138 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En una península de la laguna Umayo, a unos 34 km al noroeste de Puno, se encuentra Sillustani, un cementerio preincaico formado por torres funerarias de piedra llamadas chullpas. La mayoría de los visitantes llega en una excursión de medio día desde Puno o hace una parada camino del aeropuerto de Juliaca. Conviene reservar entre 1.5 y 2 horas para recorrer el sitio. Actualmente abre de 8am a 5pm, aunque es recomendable consultar el horario oficial antes de ir.
+quickAnswer: En una península de la laguna Umayo, a unos 34 km al noroeste de Puno, se encuentra Sillustani, un cementerio preincaico formado por torres funerarias de piedra llamadas chullpas. La mayoría de los visitantes llega en una excursión de medio día desde Puno o hace una parada camino del aeropuerto de Juliaca. Conviene reservar entre 1.5 y 2 horas para recorrer el sitio. Abre de 8am a 5pm, aunque es recomendable consultar el horario oficial antes de ir.
 faq:
   - q: ¿A qué distancia de Puno está Sillustani?
     a: Se encuentra a unos 34 km al noroeste, lo que supone alrededor de 45 minutos por carretera. Como también queda cerca del aeropuerto de Juliaca, muchos viajeros aprovechan para visitarlo antes de tomar su vuelo.
   - q: ¿Cuánto tiempo hay que dedicar a Sillustani?
     a: Para recorrer la loma y ver las torres principales hacen falta entre 1.5 y 2 horas. Si se sale desde Puno, la excursión completa lleva de 3 a 4 horas.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de la semana de 8am a 5pm. Sin embargo, los horarios de los sitios arqueológicos varían a lo largo del año y en algunos feriados, por lo que conviene consultar el horario oficial antes de la visita.
+    a: Abre todos los días de la semana de 8am a 5pm. Sin embargo, los horarios de los sitios arqueológicos varían a lo largo del año y en algunos feriados, por lo que conviene consultar el horario oficial antes de la visita.
   - q: ¿Supone un problema la altitud?
     a: El sitio está a casi 3,900 metros y para llegar a la loma hay que subir un breve tramo de escalones de piedra. Camine despacio, sobre todo si acaba de llegar al altiplano.
   - q: ¿Hace falta un guía?

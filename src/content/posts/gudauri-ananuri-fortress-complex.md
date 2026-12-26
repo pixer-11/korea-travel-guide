@@ -65,35 +65,18 @@ place:
 tags:
   - gudauri
   - historic site
-quickAnswer: >-
-  Ananuri Fortress Complex sits on the Georgian Military Road above the Zhinvali
-  Reservoir, roughly 45 km south of Gudauri and about 72 km north of Tbilisi, so
-  it makes an easy stop between the two. Plan on 45–90 minutes. It is currently
-  open 9am–8pm, and it's quietest on weekdays from 3pm to 8pm; avoid weekends
-  between 10am and 3pm, when the tour groups arrive.
+quickAnswer: Ananuri Fortress Complex sits on the Georgian Military Road above the Zhinvali Reservoir, roughly 45 km south of Gudauri and about 72 km north of Tbilisi, so it makes an easy stop between the two. Plan on 45–90 minutes. It is open 9am–8pm, and it's quietest on weekdays from 3pm to 8pm; avoid weekends between 10am and 3pm, when the tour groups arrive.
 faq:
   - q: How far is Ananuri Fortress Complex from Gudauri?
-    a: >-
-      About 45 km south along the Georgian Military Road, roughly an hour by
-      car. It's around 72 km from Tbilisi, so it works as a stop either way.
+    a: About 45 km south along the Georgian Military Road, roughly an hour by car. It's around 72 km from Tbilisi, so it works as a stop either way.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays from 3pm to 8pm, and weekends from 6pm to 8pm. Avoid weekends
-      between 10am and 3pm, the busiest window, when Tbilisi day tours arrive.
+    a: Weekdays from 3pm to 8pm, and weekends from 6pm to 8pm. Avoid weekends between 10am and 3pm, the busiest window, when Tbilisi day tours arrive.
   - q: What are the opening hours?
-    a: >-
-      Currently 9am–8pm every day of the week. Hours can change with the season
-      and for church holidays, so check before planning a late visit.
+    a: 9am–8pm every day of the week. Hours can change with the season and for church holidays, so check before planning a late visit.
   - q: Is there a dress code?
-    a: >-
-      Yes. Both churches are active Orthodox churches. Women should cover their
-      hair and wear a skirt, and men should wear long trousers. Wraps are
-      usually available near the door, but bring your own to be sure.
+    a: Yes. Both churches are active Orthodox churches. Women should cover their hair and wear a skirt, and men should wear long trousers. Wraps are usually available near the door, but bring your own to be sure.
   - q: How long should I spend there?
-    a: >-
-      45–90 minutes covers the Church of the Assumption's carved façades, the
-      smaller church, the climb up Sheupovari tower and a walk down to the
-      reservoir.
+    a: 45–90 minutes covers the Church of the Assumption's carved façades, the smaller church, the climb up Sheupovari tower and a walk down to the reservoir.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-24'
@@ -137,7 +120,7 @@ The quiet windows we have:
 - **Weekdays:** 3pm–8pm
 - **Weekends:** 6pm–8pm
 
-At the moment it opens 9am–8pm every day of the week. Historic sites in Georgia can change their hours with the season or for church holidays, so check before planning a late visit. If you're staying in Gudauri, a late-afternoon weekday stop on the drive back south fits the quiet window well. Low sun also lights the south façade.
+It opens 9am–8pm every day of the week. Historic sites in Georgia can change their hours with the season or for church holidays, so check before planning a late visit. If you're staying in Gudauri, a late-afternoon weekday stop on the drive back south fits the quiet window well. Low sun also lights the south façade.
 
 ## Headscarves, candles and the church door
 

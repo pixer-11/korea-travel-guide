@@ -124,7 +124,7 @@ The crowds come in predictable waves. On weekdays the corner is quietest 7am–8
 
 Try not to arrive on a weekend between 11am and 9pm. That is the busiest stretch, when tour groups and day-trippers stand three or four deep on the sidewalk. It is hard to get a clean photo without strangers' phones in it.
 
-The early slot gets you empty brick streets and soft light on the clock face. The late slot gets you the clock lit up against the dark buildings, with Gastown's restaurants and bars still busy nearby. Google currently lists it as viewable 24 hours a day, but it's still a city street, so construction or events can change that.
+The early slot gets you empty brick streets and soft light on the clock face. The late slot gets you the clock lit up against the dark buildings, with Gastown's restaurants and bars still busy nearby. Google lists it as viewable 24 hours a day, but it's still a city street, so construction or events can change that.
 
 ## Sharing the sidewalk at the whistle
 

@@ -89,7 +89,7 @@ It's consistently well rated, and it's still under the radar. The review count i
 
 ## When the room is yours
 
-The hours are long. At the moment Ma Famille opens 9am–10pm every day, which makes it as useful for breakfast as for a late coffee. Hours can change, so check its listing before a special trip.
+The hours are long. Ma Famille opens 9am–10pm every day, which makes it as useful for breakfast as for a late coffee. Hours can change, so check its listing before a special trip.
 
 The crowd forecast shows two clear patterns:
 

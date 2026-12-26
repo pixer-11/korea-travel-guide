@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-golden-rider
-srcHash: '50b665c21dc4'
+srcHash: 'baeb854ce0ca'
 title: 'Jinete Dorado: guía de viaje de Dresde (4.6★)'
 description: En plena Neustadt de Dresde, sobre la Neustädter Markt y en el extremo norte del puente de Augusto (Augustusbrücke), se alza el Jinete Dorado (Goldener Reiter). Con una valoración de 4.6★ (13,589 reseñas), repasamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: El Jinete Dorado (Goldener Reiter) se encuentra en la Neustädter Markt, en la Neustadt de Dresde, justo donde termina por el norte el puente de Augusto (Augustusbrücke). Esta estatua ecuestre dorada de Augusto el Fuerte ocupa una plaza abierta a la que se puede acudir a cualquier hora. Los momentos más tranquilos son de 7am–8am entre semana y de 7am–9am los fines de semana. Conviene evitar en cambio los fines de semana de 12pm–9pm, cuando la plaza alcanza su máxima afluencia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la estatua?
     a: La mayoría de los visitantes se queda entre 15–30 minutos, suficiente para rodear el pedestal, hacer fotos y leer sobre su historia. Si continúa por la Hauptstraße o baja hasta las praderas del Elba, añada una o dos horas.
   - q: ¿Se puede visitar el Jinete Dorado de noche?
-    a: Sí. Se encuentra en una plaza pública abierta que, según la información actual, está accesible las 24 horas, así que puede pasar por delante a cualquier hora de camino a la Neustadt o de vuelta.
+    a: Sí. Se encuentra en una plaza pública abierta que, según la información publicada, está accesible las 24 horas, así que puede pasar por delante a cualquier hora de camino a la Neustadt o de vuelta.
   - q: ¿A quién representa el Jinete Dorado?
     a: A Augusto el Fuerte, elector de Sajonia y rey Augusto II de Polonia, representado a caballo como un césar romano. La estatua de cobre dorado data de 1736 y recibió un nuevo dorado en una restauración concluida en 2003.
 ---
@@ -52,7 +52,7 @@ Las cifras de afluencia reflejan el paso habitual de peatones, y no dejan dudas 
 
 Esa franja del fin de semana es larga. Abarca la hora de comer, el paseo vespertino por el puente y el gentío que por la noche se dirige a los bares de la Neustadt. Si puede, no planee una parada fotográfica en fin de semana después del mediodía. Delante del pedestal se agolpan quienes se hacen selfis, y los grupos organizados se reúnen al pie mientras el guía habla del rey.
 
-La plaza es un espacio abierto que, según la información actual, está accesible las 24 horas, así que madrugar no le hará toparse con ninguna verja cerrada. Además, antes de que abran las tiendas tendrá la avenida de la Hauptstraße prácticamente para usted.
+La plaza es un espacio abierto que, según la información publicada, está accesible las 24 horas, así que madrugar no le hará toparse con ninguna verja cerrada. Además, antes de que abran las tiendas tendrá la avenida de la Hauptstraße prácticamente para usted.
 
 ## Junto al pedestal: billetes, bicicletas y buenas maneras
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: mtskheta-jvari-monastery
-srcHash: '312321ec192b'
+srcHash: 'da3918f374d8'
 title: 'Monasterio de Jvari: guía de viaje de Mtsjeta (4.8★)'
 description: Sobre una colina rocosa que domina Mtsjeta, a unos 20 km al norte de Tiflis y junto a la confluencia de los ríos Aragvi y Mtkvari, se alza el monasterio de Jvari. Con 4.8★ (12,035 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El monasterio de Jvari corona una colina rocosa sobre Mtsjeta, a unos 20 km al norte de Tiflis, justo donde confluyen los ríos Aragvi y Mtkvari. Su horario actual es de 9:30am–5:30pm. Calcule entre 30 y 60 minutos de visita y vístase como corresponde a una iglesia ortodoxa en activo. Si quiere adelantarse a los grupos organizados que llegan desde Tiflis, procure estar allí poco después de la apertura.
+quickAnswer: El monasterio de Jvari corona una colina rocosa sobre Mtsjeta, a unos 20 km al norte de Tiflis, justo donde confluyen los ríos Aragvi y Mtkvari. Su horario es de 9:30am–5:30pm. Calcule entre 30 y 60 minutos de visita y vístase como corresponde a una iglesia ortodoxa en activo. Si quiere adelantarse a los grupos organizados que llegan desde Tiflis, procure estar allí poco después de la apertura.
 faq:
   - q: ¿Cómo se llega al monasterio de Jvari desde Tiflis?
     a: Lo más sencillo es tomar un taxi o pedir un coche por Bolt que le lleve directamente a la cima. Pida al conductor que le espere, ya que no siempre es fácil encontrar transporte para bajar. También puede ir en marshrutka desde la estación de autobuses de Didube hasta Mtsjeta y, una vez allí, subir en un breve trayecto en taxi. La mayoría de las excursiones de un día a Mtsjeta incluyen además la visita a Jvari.
   - q: ¿Se puede subir a pie a Jvari desde el pueblo de Mtsjeta?
     a: Lo más práctico es subir en coche. Aunque desde el pueblo el monasterio parece cercano, la carretera da un rodeo, vuelve a cruzar el río y pasa por la autopista, y ningún autobús de línea llega hasta la cima. En Mtsjeta hay taxis esperando para hacer el trayecto.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de la semana de 9:30am–5:30pm. El horario de la iglesia puede variar según las festividades religiosas y la estación del año, así que conviene comprobarlo antes de la visita.
+    a: Abre todos los días de la semana de 9:30am–5:30pm. El horario de la iglesia puede variar según las festividades religiosas y la estación del año, así que conviene comprobarlo antes de la visita.
   - q: ¿Qué ropa conviene llevar?
     a: Las mujeres deben cubrirse el cabello y llevar una falda por debajo de la rodilla. Aunque suele haber pañuelos y faldas a la entrada, es aconsejable llevar un pañuelo propio por si no quedara ninguno. Los hombres deben vestir pantalón largo y quitarse el sombrero en el interior. Lleve también algo de abrigo, porque en la cima sopla el viento.
   - q: ¿Cuánto tiempo hay que dedicarle y qué más se puede ver en los alrededores?
@@ -54,7 +54,7 @@ Los microbuses turísticos procedentes de Tiflis suelen llegar a media mañana, 
 
 ## Cuándo ir
 
-Actualmente, Jvari abre todos los días de la semana de 9:30am–5:30pm. El horario de la iglesia varía según las festividades religiosas y la estación del año, por lo que conviene comprobarlo antes de ir, sobre todo en torno a la Pascua ortodoxa y a la Navidad, que se celebra el 7 de enero.
+Jvari abre todos los días de la semana de 9:30am–5:30pm. El horario de la iglesia varía según las festividades religiosas y la estación del año, por lo que conviene comprobarlo antes de ir, sobre todo en torno a la Pascua ortodoxa y a la Navidad, que se celebra el 7 de enero.
 
 Con media hora basta para ver la iglesia y el paisaje. Si dispone de una hora, podrá recorrer todo el muro exterior y contemplar los relieves con calma. La cima está muy expuesta, así que lleve algo de abrigo aunque abajo, en Mtsjeta, haga calor. La primavera y el otoño suelen ofrecer las vistas más nítidas del valle del Aragvi.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: amritsar-gobindgarh-fort
-srcHash: '4b1602232f0e'
+srcHash: '5426e3add684'
 title: 'Fuerte Gobindgarh: guía de viaje de Amritsar (4.3★)'
 description: El Fuerte Gobindgarh (Gobindgarh Fort) es una fortaleza de ladrillo del siglo XVIII situada en Old Cantt Road, en Amritsar, a poca distancia del Templo Dorado en e-rickshaw. Dentro de sus murallas hay un museo de guerra, espectáculos en directo y puestos de comida punyabí. Tiene una valoración de 4.3★ (15,558 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: El Fuerte Gobindgarh, en Amritsar, es una fortaleza de ladrillo del siglo XVIII que se alza en Old Cantt Road, a un breve trayecto en e-rickshaw del Templo Dorado. Sus murallas albergan un museo de guerra, espectáculos en directo y puestos de comida punyabí. Actualmente abre de 10am a 10pm. Entre semana, los momentos más tranquilos son de 10am a 12pm y de 9pm a 10pm. En fin de semana conviene llegar a las 10am, porque entre la 1pm y las 2pm y a partir de las 5pm ya hay mucha gente.
+quickAnswer: El Fuerte Gobindgarh, en Amritsar, es una fortaleza de ladrillo del siglo XVIII que se alza en Old Cantt Road, a un breve trayecto en e-rickshaw del Templo Dorado. Sus murallas albergan un museo de guerra, espectáculos en directo y puestos de comida punyabí. Abre de 10am a 10pm. Entre semana, los momentos más tranquilos son de 10am a 12pm y de 9pm a 10pm. En fin de semana conviene llegar a las 10am, porque entre la 1pm y las 2pm y a partir de las 5pm ya hay mucha gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Fuerte Gobindgarh?
     a: Entre semana, las franjas más tranquilas son de 10am a 12pm y de 9pm a 10pm. En fin de semana solo hay calma de 10am a 11am. Evite la franja de 1pm a 2pm y la de 5pm a 10pm del fin de semana, que son las de mayor afluencia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al Fuerte Gobindgarh?
     a: Para ver el museo de guerra, el Toshakhana y las murallas, calcule entre dos y tres horas. Necesitará más tiempo si piensa quedarse a algún espectáculo nocturno y cenar en los puestos de comida.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 10am a 10pm. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de la visita.
+    a: Abre de 10am a 10pm. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de la visita.
   - q: ¿Se puede combinar con la ceremonia de la frontera de Wagah?
     a: Sí. La ceremonia tiene lugar a última hora de la tarde, así que puede visitar el fuerte entre semana en la franja tranquila de 10am a 12pm y dirigirse después a la frontera.
 ---
@@ -43,7 +43,7 @@ La mayoría de los visitantes acude por la tarde-noche, y en fin de semana eso s
 
 Entre semana la situación es más amable. De 10am a 12pm tendrá el museo prácticamente para usted solo. Entre las 9pm y las 10pm, en cambio, podrá contemplar las murallas iluminadas cuando ya queda menos gente.
 
-Actualmente abre de 10am a 10pm. En los lugares históricos los horarios cambian según la temporada y en torno a los días festivos, así que le recomendamos consultar la web oficial antes de ir.
+Abre de 10am a 10pm. En los lugares históricos los horarios cambian según la temporada y en torno a los días festivos, así que le recomendamos consultar la web oficial antes de ir.
 
 ## Consejos para visitar el fuerte como un habitual
 

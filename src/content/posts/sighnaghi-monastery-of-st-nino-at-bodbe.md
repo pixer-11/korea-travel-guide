@@ -36,18 +36,18 @@ place:
 tags:
   - "sighnaghi"
   - "Bodbe Monastery"
-quickAnswer: "The Monastery of St. Nino at Bodbe sits on a hillside about 2 km south of Sighnaghi, in Georgia's Kakheti region, and holds the grave of St. Nino, who brought Christianity to Georgia. Allow 1–2 hours for the church, the gardens, the Alazani Valley views and the long stairway down to St. Nino's spring. At the moment it opens 10am–6pm. It is very popular, so arriving right at opening on a weekday usually beats the tour groups."
+quickAnswer: The Monastery of St. Nino at Bodbe sits on a hillside about 2 km south of Sighnaghi, in Georgia's Kakheti region, and holds the grave of St. Nino, who brought Christianity to Georgia. Allow 1–2 hours for the church, the gardens, the Alazani Valley views and the long stairway down to St. Nino's spring. It opens 10am–6pm. It is very popular, so arriving right at opening on a weekday usually beats the tour groups.
 faq:
-  - q: "How far is Bodbe Monastery from Sighnaghi?"
-    a: "About 2 km south of the town centre. You can walk it along the road (the return is uphill) or take a taxi from near the central square."
-  - q: "When is the best time to visit Bodbe to avoid crowds?"
-    a: "It is a very popular pilgrimage and tour stop. Arriving right at opening on a weekday usually beats the tour groups. Hours are currently 10am–6pm, but they can change on feast days, so check before going."
-  - q: "Is there a dress code?"
-    a: "Yes, and it is enforced. Women need a head covering and a knee-length or longer skirt; wraps are usually available at the entrance. Men should wear long trousers and remove hats inside the church."
-  - q: "How long should I spend there?"
-    a: "Allow 1–2 hours: around 30 minutes for the church and gardens, plus 40 minutes or more for the steep stairway down to St. Nino's spring and back up."
-  - q: "Can you bathe at St. Nino's spring?"
-    a: "Many pilgrims do, in a small bathhouse at the bottom of the stairway. Bathing shirts are sold on site. Expect a queue at busy times."
+  - q: How far is Bodbe Monastery from Sighnaghi?
+    a: About 2 km south of the town centre. You can walk it along the road (the return is uphill) or take a taxi from near the central square.
+  - q: When is the best time to visit Bodbe to avoid crowds?
+    a: It is a very popular pilgrimage and tour stop. Arriving right at opening on a weekday usually beats the tour groups. Hours are 10am–6pm, but they can change on feast days, so check before going.
+  - q: Is there a dress code?
+    a: Yes, and it is enforced. Women need a head covering and a knee-length or longer skirt; wraps are usually available at the entrance. Men should wear long trousers and remove hats inside the church.
+  - q: How long should I spend there?
+    a: 'Allow 1–2 hours: around 30 minutes for the church and gardens, plus 40 minutes or more for the steep stairway down to St. Nino''s spring and back up.'
+  - q: Can you bathe at St. Nino's spring?
+    a: Many pilgrims do, in a small bathhouse at the bottom of the stairway. Bathing shirts are sold on site. Expect a queue at busy times.
 aiGenerated: true
 draft: false
 ---
@@ -89,4 +89,4 @@ Most visitors base themselves in Sighnaghi, about two hours' drive east of Tbili
 - **Taxi:** drivers wait near Sighnaghi's central square. Agree a return trip and waiting time before you set off.
 - **Drive:** there is parking by the gate, which fills up on weekends.
 
-Opening hours are currently 10am–6pm daily, but religious sites change their schedules for feast days and the seasons. Check before you go, especially around Orthodox holidays such as St. Nino's Day in January. Combine the visit with Sighnaghi's 18th-century town walls and a Kakhetian wine cellar to fill the day.
+Opening hours are 10am–6pm daily, but religious sites change their schedules for feast days and the seasons. Check before you go, especially around Orthodox holidays such as St. Nino's Day in January. Combine the visit with Sighnaghi's 18th-century town walls and a Kakhetian wine cellar to fill the day.

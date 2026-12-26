@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: ollantaytambo-templo-del-sol
-srcHash: 'a791e6212274'
+srcHash: 'c1475b111764'
 title: 'Templo del Sol de Ollantaytambo: guía de viaje (4.8★)'
 description: En lo alto de los andenes incas del complejo arqueológico de Ollantaytambo, en el Valle Sagrado del Perú, se alza el Templo del Sol, a poca distancia a pie de la plaza principal del pueblo. Con una valoración de 4.8★ (1,018 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
-quickAnswer: En lo alto de los andenes incas del complejo arqueológico de Ollantaytambo, en el Valle Sagrado del Perú, se alza el Templo del Sol, a poca distancia a pie de la plaza principal del pueblo. Lo que más fama le da es un muro formado por seis enormes monolitos de piedra rosada. Actualmente el recinto abre de 8:00 AM a 5:00 PM, aunque el horario varía a lo largo del año. Quien llega a la hora de apertura suele alcanzar la cima antes que los tours de un día procedentes de Cusco.
+quickAnswer: En lo alto de los andenes incas del complejo arqueológico de Ollantaytambo, en el Valle Sagrado del Perú, se alza el Templo del Sol, a poca distancia a pie de la plaza principal del pueblo. Lo que más fama le da es un muro formado por seis enormes monolitos de piedra rosada. El recinto abre de 8:00 AM a 5:00 PM, aunque el horario varía a lo largo del año. Quien llega a la hora de apertura suele alcanzar la cima antes que los tours de un día procedentes de Cusco.
 faq:
   - q: ¿Cuál es el horario del Templo del Sol de Ollantaytambo?
-    a: Según la información actual, el complejo arqueológico abre de 8:00 AM a 5:00 PM. En la región de Cusco, los sitios arqueológicos cambian de horario según la época del año y en algunos días festivos, por lo que conviene consultar la web oficial o preguntar en la entrada antes de ir.
+    a: Según la información publicada, el complejo arqueológico abre de 8:00 AM a 5:00 PM. En la región de Cusco, los sitios arqueológicos cambian de horario según la época del año y en algunos días festivos, por lo que conviene consultar la web oficial o preguntar en la entrada antes de ir.
   - q: ¿Cuánto tiempo se necesita para visitar el Templo del Sol?
     a: Para recorrer todo el complejo hay que reservar entre dos y tres horas. A paso constante, la subida por los andenes hasta el templo lleva unos 20–30 minutos, y la altitud, de aproximadamente 2,800 metros, hace que la mayoría de la gente avance más despacio.
   - q: ¿Hace falta una entrada especial?
     a: Ollantaytambo forma parte del Boleto Turístico del Cusco, la entrada conjunta que da acceso a diversos sitios de Cusco y del Valle Sagrado. Los precios vigentes y los circuitos disponibles se publican en la boletería y en la web oficial.
   - q: ¿Cuál es el mejor momento para la visita?
-    a: 'Lo ideal es ir a primera hora, justo cuando abren a las 8:00 AM según el horario actual: así se suele llegar antes que los tours de un día desde Cusco y se disfruta de la luz matinal sobre el valle. Si le interesa relacionar la visita con las alineaciones solsticiales, tenga en cuenta que el solsticio de junio era el más ligado a las ceremonias incas.'
+    a: 'Lo ideal es ir a primera hora, justo cuando abren a las 8:00 AM según el horario: así se suele llegar antes que los tours de un día desde Cusco y se disfruta de la luz matinal sobre el valle. Si le interesa relacionar la visita con las alineaciones solsticiales, tenga en cuenta que el solsticio de junio era el más ligado a las ceremonias incas.'
   - q: ¿Qué más se puede ver en los alrededores?
     a: Al otro lado del río se divisa la cantera de Kachiqhata, de donde procede la piedra rosada. En la ladera opuesta se encuentran los depósitos de Pinkuylluna, y el trazado urbano inca del pueblo de Ollantaytambo queda a pocos pasos. Desde la estación de Ollantaytambo salen trenes hacia Aguas Calientes, punto de acceso a Machu Picchu.
 ---
@@ -55,12 +55,12 @@ No hace falta acudir en pleno solsticio para comprenderlo. Basta con situarse en
 
 ## Antes de que lleguen los autobuses turísticos
 
-Los tours de un día desde Cusco suelen incluir Ollantaytambo como una parada más dentro de un largo circuito por el Valle Sagrado, de modo que acostumbran a llegar a los andenes a media mañana y por la tarde. Si pasa la noche en el pueblo, lo más sencillo para disfrutar de los monolitos casi en solitario es presentarse en la entrada a las 8:00 AM, la hora de apertura actual.
+Los tours de un día desde Cusco suelen incluir Ollantaytambo como una parada más dentro de un largo circuito por el Valle Sagrado, de modo que acostumbran a llegar a los andenes a media mañana y por la tarde. Si pasa la noche en el pueblo, lo más sencillo para disfrutar de los monolitos casi en solitario es presentarse en la entrada a las 8:00 AM, la hora de apertura.
 
 Así funciona el acceso:
 
 - **Entradas:** Ollantaytambo forma parte del Boleto Turístico del Cusco, la entrada conjunta para diversos sitios de Cusco y del Valle Sagrado. Consulte en la boletería o en la web oficial los precios vigentes y qué circuitos lo incluyen.
-- **Horario:** según la información actual, el recinto abre de 8:00 AM a 5:00 PM. Los sitios arqueológicos de la zona modifican su horario según la temporada y en algunos días festivos, así que confírmelo el mismo día.
+- **Horario:** según la información publicada, el recinto abre de 8:00 AM a 5:00 PM. Los sitios arqueológicos de la zona modifican su horario según la temporada y en algunos días festivos, así que confírmelo el mismo día.
 - **Guías:** los guías acreditados suelen esperar cerca de la entrada. Acuerde la tarifa y la duración del recorrido antes de echar a andar.
 - **Sobre las piedras:** no se suba a los muros ni a los bloques sueltos, y no se salga de los senderos señalizados. Si traspasa los cordones, el personal le llamará la atención.
 

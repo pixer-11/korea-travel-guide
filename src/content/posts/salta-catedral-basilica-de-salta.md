@@ -70,31 +70,15 @@ quickAnswer: >-
   7pm–9pm.
 faq:
   - q: When is the quietest time to visit the Catedral Basílica de Salta?
-    a: >-
-      On weekends it's quietest between 8am and 9am and between 5pm and 6pm. On
-      Sunday it reopens at 5:30pm, so that window is shorter. Avoid 10am–12pm
-      and 7pm–9pm on weekends, the busiest hours.
+    a: On weekends it's quietest between 8am and 9am and between 5pm and 6pm. On Sunday it reopens at 5:30pm, so that window is shorter. Avoid 10am–12pm and 7pm–9pm on weekends, the busiest hours.
   - q: Is the cathedral open all day?
-    a: >-
-      No. At the moment it closes at midday, from 1:30pm (1pm on Sunday) until
-      the afternoon reopening. That's 4:30pm on most days, 5pm on Wednesday and
-      Friday, and 5:30pm on Sunday. Times can change on holidays and during the
-      September festival.
+    a: No. It closes at midday, from 1:30pm (1pm on Sunday) until the afternoon reopening. That's 4:30pm on most days, 5pm on Wednesday and Friday, and 5:30pm on Sunday. Times can change on holidays and during the September festival.
   - q: How long do I need inside?
-    a: >-
-      Allow 30–45 minutes to walk the nave and side chapels and see the Panteón
-      de las Glorias del Norte. A quick look from the back takes about ten.
+    a: Allow 30–45 minutes to walk the nave and side chapels and see the Panteón de las Glorias del Norte. A quick look from the back takes about ten.
   - q: What is the Fiesta del Milagro?
-    a: >-
-      It's Salta's biggest religious festival, held each September. It honours
-      the Señor and Virgen del Milagro, whose images are kept in the cathedral.
-      It peaks on 15 September with a procession around Plaza 9 de Julio. Expect
-      big crowds and book your accommodation early.
+    a: It's Salta's biggest religious festival, held each September. It honours the Señor and Virgen del Milagro, whose images are kept in the cathedral. It peaks on 15 September with a procession around Plaza 9 de Julio. Expect big crowds and book your accommodation early.
   - q: What else is near the cathedral?
-    a: >-
-      The Cabildo de Salta and MAAM are both on Plaza 9 de Julio. Iglesia San
-      Francisco is a couple of blocks east, and the Teleférico San Bernardo is a
-      short walk away.
+    a: The Cabildo de Salta and MAAM are both on Plaza 9 de Julio. Iglesia San Francisco is a couple of blocks east, and the Teleférico San Bernardo is a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

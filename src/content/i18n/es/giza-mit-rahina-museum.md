@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-mit-rahina-museum
-srcHash: '5ecebade88a4'
+srcHash: 'e3ba18dad26d'
 title: 'Museo de Mit Rahina: guía de viaje de Guiza (4.5★)'
 description: El Museo de Mit Rahina se encuentra en la aldea de Mit Rahinah, en Badrshein (gobernación de Guiza), a unos 20 km al sur del centro de El Cairo, sobre el emplazamiento de la antigua Menfis. Con una valoración de 4.5★ (4,617 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En la aldea de Mit Rahinah, dentro del distrito de Badrshein (gobernación de Guiza), se alza el Museo de Mit Rahina, a unos 20 km al sur del centro de El Cairo y sobre lo que fue la antigua Menfis. Sus grandes atractivos son el coloso yacente de Ramsés II y la esfinge de calcita. Calcule alrededor de una hora de visita y procure llegar entre las 8am y las 10am, la franja en la que suele haber menos gente. Se combina bien con Saqqara, situada a poca distancia en coche hacia el oeste.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hace falta para ver el museo?
     a: Entre 45 minutos y una hora bastan para recorrer la sala del coloso de Ramsés II y el jardín exterior donde se encuentra la esfinge de calcita.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 8am a 4pm. El horario puede variar según la temporada y los días festivos, por lo que conviene comprobarlo en la web del Ministerio de Turismo y Antigüedades antes de ir.
+    a: Abre todos los días de 8am a 4pm. El horario puede variar según la temporada y los días festivos, por lo que conviene comprobarlo en la web del Ministerio de Turismo y Antigüedades antes de ir.
   - q: ¿Qué hay cerca?
     a: A pocos kilómetros al oeste se encuentra Saqqara, con la pirámide escalonada de Zoser. Algo más al sur, en Dahshur, están la pirámide acodada y la pirámide roja, que pueden incluirse en la misma excursión de un día.
 ---
@@ -41,7 +41,7 @@ La mayoría de los visitantes termina el recorrido en un plazo de entre 45 minut
 
 Lo mejor es madrugar. Tanto entre semana como los fines de semana, la mayor tranquilidad se da entre las 8am y las 10am. Conviene evitar los fines de semana de 11am a 3pm, porque a esas horas llegan desde Saqqara los microbuses de las excursiones de un día y la galería de la sala de Ramsés se llena de gente.
 
-Actualmente el museo abre todos los días de 8am a 4pm. Los sitios patrimoniales egipcios modifican sus horarios según la temporada y los días festivos, de modo que es aconsejable consultar la web del Ministerio de Turismo y Antigüedades antes de salir. Si termina aquí la visita a primera hora de la tarde, aún le quedará luz para Saqqara o Dahshur.
+El museo abre todos los días de 8am a 4pm. Los sitios patrimoniales egipcios modifican sus horarios según la temporada y los días festivos, de modo que es aconsejable consultar la web del Ministerio de Turismo y Antigüedades antes de salir. Si termina aquí la visita a primera hora de la tarde, aún le quedará luz para Saqqara o Dahshur.
 
 No hay metro. Casi todo el mundo llega desde El Cairo o Guiza en taxi, en un coche de una aplicación de transporte o con un conductor contratado, normalmente como una parada más de un circuito por Menfis, Saqqara y Dahshur. La pirámide escalonada de Zoser, en Saqqara, queda a solo unos kilómetros al oeste.
 

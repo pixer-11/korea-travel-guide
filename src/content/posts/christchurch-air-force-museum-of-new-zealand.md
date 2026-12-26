@@ -40,18 +40,18 @@ place:
 tags:
   - "christchurch"
   - "museum"
-quickAnswer: "The Air Force Museum of New Zealand sits at 45 Harvard Avenue in Wigram, Christchurch, on the old airfield where the country's military aviation began. Give it two to three hours to see the aircraft halls and try the flight simulator, and book a behind-the-scenes tour if you can. Right now it opens 9:30am–4:30pm, and getting there right at opening usually puts you ahead of school groups and families."
+quickAnswer: The Air Force Museum of New Zealand sits at 45 Harvard Avenue in Wigram, Christchurch, on the old airfield where the country's military aviation began. Give it two to three hours to see the aircraft halls and try the flight simulator, and book a behind-the-scenes tour if you can. It opens 9:30am–4:30pm, and getting there right at opening usually puts you ahead of school groups and families.
 faq:
-  - q: "Where is the Air Force Museum of New Zealand?"
-    a: "It's at 45 Harvard Avenue, Wigram, in Christchurch's southwest suburbs. That's about a 15–20 minute drive from the city centre, on the old RNZAF Base Wigram airfield."
-  - q: "How long should I spend at the museum?"
-    a: "Plan on two to three hours. Allow more if you book a behind-the-scenes tour or want a go on the flight simulator."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9:30am–4:30pm every day. Hours can change around public holidays, so check the official website before you visit."
-  - q: "Do I need to book the behind-the-scenes tour?"
-    a: "Spaces are limited, so booking ahead through the museum's official website is a good idea, especially in school holidays. Current tour times are listed there."
-  - q: "Can I get there without a car?"
-    a: "Yes. Christchurch Metro buses serve Wigram, and the Metroinfo journey planner shows the current route. A taxi or rideshare from the city centre is also quick."
+  - q: Where is the Air Force Museum of New Zealand?
+    a: It's at 45 Harvard Avenue, Wigram, in Christchurch's southwest suburbs. That's about a 15–20 minute drive from the city centre, on the old RNZAF Base Wigram airfield.
+  - q: How long should I spend at the museum?
+    a: Plan on two to three hours. Allow more if you book a behind-the-scenes tour or want a go on the flight simulator.
+  - q: What are the opening hours?
+    a: It opens 9:30am–4:30pm every day. Hours can change around public holidays, so check the official website before you visit.
+  - q: Do I need to book the behind-the-scenes tour?
+    a: Spaces are limited, so booking ahead through the museum's official website is a good idea, especially in school holidays. Current tour times are listed there.
+  - q: Can I get there without a car?
+    a: Yes. Christchurch Metro buses serve Wigram, and the Metroinfo journey planner shows the current route. A taxi or rideshare from the city centre is also quick.
 aiGenerated: true
 draft: false
 ---
@@ -95,7 +95,7 @@ Without a car, Christchurch's Metro buses run through Wigram. Use the Metroinfo 
 A little planning pays off here. These habits make the visit go more smoothly:
 
 - **Book the tour first, then plan around it.** Do the halls before or after your set tour time, not in a rush between.
-- **Arrive at 9:30am if you can.** It currently opens 9:30am–4:30pm daily. Turning up at opening usually beats the school groups and family crowds that build later.
+- **Arrive at 9:30am if you can.** It opens 9:30am–4:30pm daily. Turning up at opening usually beats the school groups and family crowds that build later.
 - **Allow at least two hours.** If you arrive after 2pm, you'll be hurrying past the archive and medal displays.
 - **Treat the memorial material with respect.** Parts of the collection honour aircrew who died. Visitors keep their voices down there, and so should you.
 - **Ask before touching.** Some exhibits invite it and most aircraft don't. The volunteers and staff on the floor, many with a real air force background, are happy to say which is which.

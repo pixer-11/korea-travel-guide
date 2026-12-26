@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: teshima-teshima-art-museum
-srcHash: 'e5dccf53e567'
+srcHash: '002a480c7fa6'
 title: 'Museo de Arte de Teshima: guía de viaje (4.6★)'
 description: El Museo de Arte de Teshima (Teshima Art Museum) se encuentra en el distrito de Karato, en la isla de Teshima. Para llegar hay que tomar un breve ferri desde el puerto de Miyanoura, en Naoshima, hasta el de Ieura, en Teshima, y subir después en autobús o en bicicleta eléctrica. Tiene una valoración de 4.6★ (2,456 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Museo de Arte de Teshima (Teshima Art Museum) se encuentra en el distrito de Karato, en la isla de Teshima. Para llegar hay que tomar un breve ferri desde el puerto de Miyanoura, en Naoshima, hasta el de Ieura, en Teshima, y subir después en autobús o en bicicleta eléctrica. Conviene reservar una entrada con horario en la web oficial de Benesse Art Site y evitar los fines de semana, cuando hay mucha afluencia de 10am a 4pm. Tenga en cuenta que actualmente cierra los martes.
+quickAnswer: El Museo de Arte de Teshima (Teshima Art Museum) se encuentra en el distrito de Karato, en la isla de Teshima. Para llegar hay que tomar un breve ferri desde el puerto de Miyanoura, en Naoshima, hasta el de Ieura, en Teshima, y subir después en autobús o en bicicleta eléctrica. Conviene reservar una entrada con horario en la web oficial de Benesse Art Site y evitar los fines de semana, cuando hay mucha afluencia de 10am a 4pm. Tenga en cuenta que cierra los martes.
 faq:
   - q: ¿El Museo de Arte de Teshima está en Naoshima?
     a: No. Está en Teshima, la isla vecina. Desde el puerto de Miyanoura, en Naoshima, sale un ferri hasta Ieura, en Teshima; allí se toma un autobús o una bicicleta eléctrica hasta la zona de Karato.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los fines de semana hay mucha gente durante toda la jornada, de 10am a 4pm. Para disfrutar de más espacio, lo mejor es ir entre semana. Actualmente cierra los martes.
+    a: Los fines de semana hay mucha gente durante toda la jornada, de 10am a 4pm. Para disfrutar de más espacio, lo mejor es ir entre semana. Cierra los martes.
   - q: ¿Hay que reservar las entradas?
     a: Sí, se recomienda encarecidamente. Las entradas, con hora asignada, se venden en la web oficial de Benesse Art Site, donde también figura el precio vigente.
   - q: ¿Cuánto tiempo conviene dedicarle?

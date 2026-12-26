@@ -121,7 +121,7 @@ A few habits regulars stick to:
 - **Give way on the stairs.** People climbing up are working harder, so step aside for them on narrow sections.
 - **Leave drones at home.** Flying in national parks generally needs a permit.
 
-There's no gate or ticket booth, and Google currently lists the park as open 24 hours. Treat it as a daylight walk all the same. The forest track goes dark early under the canopy, and the base of the falls is no place to be fumbling with a phone torch.
+There's no gate or ticket booth, and Google lists the park as open 24 hours. Treat it as a daylight walk all the same. The forest track goes dark early under the canopy, and the base of the falls is no place to be fumbling with a phone torch.
 
 ## Pairing it with Montville and Maleny
 

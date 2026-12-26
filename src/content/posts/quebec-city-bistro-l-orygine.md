@@ -43,18 +43,18 @@ place:
 tags:
   - "quebec city"
   - "vegetarian"
-quickAnswer: "Bistro L'Orygine is a rustic-chic dinner restaurant at 36 ½ Rue Saint-Pierre in Quebec City's Old Port (Lower Town). It serves refined, locally sourced organic cooking and has a terrace. It's on the pricier side and currently opens for dinner only, 5–10pm every night, so book ahead and come straight down from the Château Frontenac by the funicular or the Côte de la Montagne."
+quickAnswer: Bistro L'Orygine is a rustic-chic dinner restaurant at 36 ½ Rue Saint-Pierre in Quebec City's Old Port (Lower Town). It serves refined, locally sourced organic cooking and has a terrace. It's on the pricier side and opens for dinner only, 5–10pm every night, so book ahead and come straight down from the Château Frontenac by the funicular or the Côte de la Montagne.
 faq:
-  - q: "Where exactly is Bistro L'Orygine?"
-    a: "At 36 ½ Rue Saint-Pierre in Quebec City's Lower Town (Vieux-Port), a few minutes' walk from Place Royale and the Musée de la civilisation. The ½ number means its door sits beside number 36, so look closely at the frontage once you're on the block."
-  - q: "Is it open for lunch?"
-    a: "No. It currently serves dinner only, from 5pm to 10pm, Monday through Sunday. Hours can change, so check the current schedule before you go."
-  - q: "Do I need a reservation?"
-    a: "It's strongly advised. There's one dinner service a night and tables fill quickly on summer weekends and during Winter Carnival. If you want the terrace, ask for it when you book."
-  - q: "How do I get there from the Château Frontenac?"
-    a: "Take the Funiculaire du Vieux-Québec from Dufferin Terrace down to the Lower Town and walk a few minutes north-east to Rue Saint-Pierre. You can also walk down the Côte de la Montagne in about ten minutes."
-  - q: "What's nearby for before or after dinner?"
-    a: "Place Royale and the Notre-Dame-des-Victoires church, the Fresque des Québécois mural, the antique shops on Rue Saint-Paul, Rue du Petit-Champlain, and the Québec–Lévis ferry, which gives you a night view of the lit-up old town."
+  - q: Where exactly is Bistro L'Orygine?
+    a: At 36 ½ Rue Saint-Pierre in Quebec City's Lower Town (Vieux-Port), a few minutes' walk from Place Royale and the Musée de la civilisation. The ½ number means its door sits beside number 36, so look closely at the frontage once you're on the block.
+  - q: Is it open for lunch?
+    a: No. It serves dinner only, from 5pm to 10pm, Monday through Sunday. Hours can change, so check the current schedule before you go.
+  - q: Do I need a reservation?
+    a: It's strongly advised. There's one dinner service a night and tables fill quickly on summer weekends and during Winter Carnival. If you want the terrace, ask for it when you book.
+  - q: How do I get there from the Château Frontenac?
+    a: Take the Funiculaire du Vieux-Québec from Dufferin Terrace down to the Lower Town and walk a few minutes north-east to Rue Saint-Pierre. You can also walk down the Côte de la Montagne in about ten minutes.
+  - q: What's nearby for before or after dinner?
+    a: Place Royale and the Notre-Dame-des-Victoires church, the Fresque des Québécois mural, the antique shops on Rue Saint-Paul, Rue du Petit-Champlain, and the Québec–Lévis ferry, which gives you a night view of the lit-up old town.
 aiGenerated: true
 draft: false
 ---
@@ -85,7 +85,7 @@ Its guest reviews are consistently strong, and it's one of the better-rated tabl
 
 ## Dinner only, seven nights a week
 
-L'Orygine works on one shift. At the moment it opens at 5pm and closes at 10pm, Monday through Sunday, with no lunch service. So don't plan it as a midday stop after the museum, because the door will be locked.
+L'Orygine works on one shift. It opens at 5pm and closes at 10pm, Monday through Sunday, with no lunch service. So don't plan it as a midday stop after the museum, because the door will be locked.
 
 Sunday and Monday dinners are useful to know about. In many cities those are the nights good kitchens go dark, and here it's currently open both nights. Hours can change through the year, so check the current schedule before you set your evening around it.
 

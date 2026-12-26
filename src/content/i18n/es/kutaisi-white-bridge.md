@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kutaisi-white-bridge
-srcHash: '881078f6d0fc'
+srcHash: '192845ebe37c'
 title: 'Puente Blanco de Kutaisi: guía de viaje (4.5★)'
 description: En el casco antiguo de Kutaisi, el Puente Blanco es una breve pasarela de metal claro sobre el río Rioni, a pocos minutos a pie de la Fuente de la Cólquida y del Bazar Verde. Con 4.5★ y 1,635 reseñas, aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'En pleno casco antiguo de Kutaisi, una breve pasarela de metal claro salva el río Rioni: es el Puente Blanco, a pocos minutos a pie de la Fuente de la Cólquida y del Bazar Verde. Como permanece abierto día y noche, puede cruzarlo a cualquier hora. Bastan 15–20 minutos, salvo que después quiera seguir el curso del río. Si lo combina con la Catedral de Bagrati, que se alza en la colina de enfrente, tendrá un paseo cómodo de media jornada.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo hace falta para visitar el Puente Blanco de Kutaisi?
     a: El puente en sí requiere unos 15–20 minutos, incluidas las fotos sobre los paneles de cristal. Si desea subir a pie hasta la Catedral de Bagrati, en la otra orilla, cuente con una hora más.
   - q: ¿Se puede visitar el Puente Blanco de noche?
-    a: Sí. Al tratarse de un puente público, figura actualmente como abierto las 24 horas. Cuando oscurece se ilumina, y al atardecer hay menos gente, por lo que es un buen momento para cruzarlo.
+    a: Sí. Al tratarse de un puente público, figura como abierto las 24 horas. Cuando oscurece se ilumina, y al atardecer hay menos gente, por lo que es un buen momento para cruzarlo.
   - q: ¿Cómo se llega al Puente Blanco desde el centro?
     a: A pie. Desde la Fuente de la Cólquida, en la plaza David Aghmashenebeli, el paseo es corto, y el Bazar Verde queda muy cerca. Si viene de más lejos, puede pedir un coche mediante aplicaciones como Bolt, que lo dejarán en las inmediaciones.
   - q: ¿Es seguro pisar los paneles de cristal?

@@ -42,18 +42,18 @@ place:
 tags:
   - "mar del plata"
   - "Torreon del Monje"
-quickAnswer: "Torreón del Monje is the crenellated clifftop tower on Paseo Jesús de Galíndez in Mar del Plata, on the coast between the Bristol beaches and Playa Varese. You can visit for the stone footbridge and sea views, or sit down at its café-restaurant. It currently opens at 7am every day, closing at 7pm Monday to Thursday and 8pm Friday to Sunday. Early mornings outside January and February are your best bet for space at the railings."
+quickAnswer: Torreón del Monje is the crenellated clifftop tower on Paseo Jesús de Galíndez in Mar del Plata, on the coast between the Bristol beaches and Playa Varese. You can visit for the stone footbridge and sea views, or sit down at its café-restaurant. It opens at 7am every day, closing at 7pm Monday to Thursday and 8pm Friday to Sunday. Early mornings outside January and February are your best bet for space at the railings.
 faq:
-  - q: "Where exactly is Torreón del Monje?"
-    a: "It's on Paseo Jesús de Galíndez, on the Mar del Plata seafront. It sits on a rocky outcrop between the Bristol beaches by the Casino and Playa Varese, and a stone footbridge connects it over the coast road to Loma Stella Maris."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens at 7am every day. It closes at 7pm Monday to Thursday and at 8pm Friday to Sunday. Hours can shift through the year, so check the current schedule before you go."
-  - q: "Can I visit without eating at the restaurant?"
-    a: "Yes. Many visitors just cross the footbridge, take photos and walk the coastal promenade. The café-restaurant is mid-range, and its menu and prices are posted at the venue."
-  - q: "When is the best time to go?"
-    a: "Early morning, outside the January–February summer peak. Mar del Plata faces east, so in the cooler months, when sunrise comes later, you can watch the sun rise over the ocean right after the 7am opening."
-  - q: "What else is nearby?"
-    a: "Playa Varese is right next door. The Casino and Bristol beaches are a flat walk north, and Cabo Corrientes and Playa Grande are to the south. Uphill on Loma Stella Maris you'll find the Stella Maris church and the Torre Tanque lookout."
+  - q: Where exactly is Torreón del Monje?
+    a: It's on Paseo Jesús de Galíndez, on the Mar del Plata seafront. It sits on a rocky outcrop between the Bristol beaches by the Casino and Playa Varese, and a stone footbridge connects it over the coast road to Loma Stella Maris.
+  - q: What are the opening hours?
+    a: It opens at 7am every day. It closes at 7pm Monday to Thursday and at 8pm Friday to Sunday. Hours can shift through the year, so check the current schedule before you go.
+  - q: Can I visit without eating at the restaurant?
+    a: Yes. Many visitors just cross the footbridge, take photos and walk the coastal promenade. The café-restaurant is mid-range, and its menu and prices are posted at the venue.
+  - q: When is the best time to go?
+    a: Early morning, outside the January–February summer peak. Mar del Plata faces east, so in the cooler months, when sunrise comes later, you can watch the sun rise over the ocean right after the 7am opening.
+  - q: What else is nearby?
+    a: Playa Varese is right next door. The Casino and Bristol beaches are a flat walk north, and Cabo Corrientes and Playa Grande are to the south. Uphill on Loma Stella Maris you'll find the Stella Maris church and the Torre Tanque lookout.
 aiGenerated: true
 draft: false
 ---
@@ -72,11 +72,11 @@ That bridge is where most of the photographs get taken. Stand at its middle to f
 
 ## Sunrise on an east-facing shore
 
-There's a quirk of geography here. Mar del Plata faces east, so the sun comes up out of the ocean, not down into it. The tower currently opens at 7am every day, and in the colder months, when sunrise is later, that means you can be on the terrace for first light.
+There's a quirk of geography here. Mar del Plata faces east, so the sun comes up out of the ocean, not down into it. The tower opens at 7am every day, and in the colder months, when sunrise is later, that means you can be on the terrace for first light.
 
 In summer the sun rises well before the doors open. You can still watch it from the bridge and the coastal walkway outside. Opening hours change through the year, so check the current schedule before you plan a dawn visit around them.
 
-Late afternoon has its own pull. The light swings behind you and turns the stone warm, and the bay goes gold toward the Casino. Closing time is currently 7pm Monday to Thursday and 8pm Friday to Sunday, so weekends give you an extra hour.
+Late afternoon has its own pull. The light swings behind you and turns the stone warm, and the bay goes gold toward the Casino. Closing time is 7pm Monday to Thursday and 8pm Friday to Sunday, so weekends give you an extra hour.
 
 ## Coffee with a view: the café-restaurant
 

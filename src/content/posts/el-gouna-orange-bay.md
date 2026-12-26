@@ -37,18 +37,18 @@ place:
 tags:
   - "el gouna"
   - "hidden gem"
-quickAnswer: "Orange Bay is a sand beach on Giftun Island, a boat ride off the coast between El Gouna and Hurghada, known for clear, shallow water, snorkeling and lunch on the sand. You get there on an organised boat day trip, usually booked through your El Gouna hotel or a dive or tour operator. The beach is currently open 6am–6pm, so an early boat gives you the most time on the island."
+quickAnswer: Orange Bay is a sand beach on Giftun Island, a boat ride off the coast between El Gouna and Hurghada, known for clear, shallow water, snorkeling and lunch on the sand. You get there on an organised boat day trip, usually booked through your El Gouna hotel or a dive or tour operator. The beach is open 6am–6pm, so an early boat gives you the most time on the island.
 faq:
-  - q: "How do I get to Orange Bay from El Gouna?"
-    a: "Orange Bay is on Giftun Island, so you can only get there by boat. Most visitors book an organised day trip through their El Gouna hotel or a tour operator. Trips often include hotel pickup and leave from Hurghada or El Gouna's marinas."
-  - q: "What are Orange Bay's opening hours?"
-    a: "At the moment it is listed as open 6am–6pm every day of the week. Your actual time on the beach depends on your boat's schedule, and hours can change, so confirm with your operator."
-  - q: "How long should I plan for an Orange Bay trip?"
-    a: "Plan on a full day. A typical trip includes the crossing, a reef snorkel stop, several hours on the beach with lunch, and a return in the late afternoon."
-  - q: "Is Orange Bay good for non-swimmers and children?"
-    a: "Yes. The sand slopes gently into a long stretch of shallow water. Boats usually carry life jackets. Take one at the reef stops, where currents can be stronger than in the bay."
-  - q: "Is Orange Bay quiet or crowded?"
-    a: "It is a very popular day trip, and several boats land through the day. To get more time before it fills up, book an early departure on a weekday."
+  - q: How do I get to Orange Bay from El Gouna?
+    a: Orange Bay is on Giftun Island, so you can only get there by boat. Most visitors book an organised day trip through their El Gouna hotel or a tour operator. Trips often include hotel pickup and leave from Hurghada or El Gouna's marinas.
+  - q: What are Orange Bay's opening hours?
+    a: It is listed as open 6am–6pm every day of the week. Your actual time on the beach depends on your boat's schedule, and hours can change, so confirm with your operator.
+  - q: How long should I plan for an Orange Bay trip?
+    a: Plan on a full day. A typical trip includes the crossing, a reef snorkel stop, several hours on the beach with lunch, and a return in the late afternoon.
+  - q: Is Orange Bay good for non-swimmers and children?
+    a: Yes. The sand slopes gently into a long stretch of shallow water. Boats usually carry life jackets. Take one at the reef stops, where currents can be stronger than in the bay.
+  - q: Is Orange Bay quiet or crowded?
+    a: It is a very popular day trip, and several boats land through the day. To get more time before it fills up, book an early departure on a weekday.
 aiGenerated: true
 draft: false
 ---
@@ -76,7 +76,7 @@ The operator or your hotel desk will give you current prices. They change with t
 
 ## The boat clock: how an Orange Bay day runs
 
-Your day runs on the boat's timetable. The beach is currently open 6am–6pm, but your time on the sand is set by when the boat lands and when it leaves. A typical trip has a morning departure, a reef stop, several hours on the beach and a return in the late afternoon.
+Your day runs on the boat's timetable. The beach is open 6am–6pm, but your time on the sand is set by when the boat lands and when it leaves. A typical trip has a morning departure, a reef stop, several hours on the beach and a return in the late afternoon.
 
 Because of that, the early departures are worth the alarm. They land you on the island before the later boats arrive. You also have the shallows to yourself for longer.
 

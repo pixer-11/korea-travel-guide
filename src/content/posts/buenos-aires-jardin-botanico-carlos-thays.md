@@ -63,34 +63,18 @@ place:
 tags:
   - buenos aires
   - hidden gem
-quickAnswer: >-
-  Jardín Botánico Carlos Thays sits on Av. Santa Fe 3957 in Palermo, Buenos
-  Aires, right next to Plaza Italia station on Subte Line D. On weekends it's
-  calmest between 10am and 11am, and it gets busiest from 2pm to 6pm. It's
-  closed on Mondays and currently opens at 8am on weekdays and 9:30am on
-  weekends.
+quickAnswer: Jardín Botánico Carlos Thays sits on Av. Santa Fe 3957 in Palermo, Buenos Aires, right next to Plaza Italia station on Subte Line D. On weekends it's calmest between 10am and 11am, and it gets busiest from 2pm to 6pm. It's closed on Mondays and opens at 8am on weekdays and 9:30am on weekends.
 faq:
   - q: When is the quietest time to visit Jardín Botánico Carlos Thays?
-    a: >-
-      On weekends it is calmest between 10am and 11am. Avoid 2pm–6pm on
-      Saturdays and Sundays, when it is busiest.
+    a: On weekends it is calmest between 10am and 11am. Avoid 2pm–6pm on Saturdays and Sundays, when it is busiest.
   - q: Is the botanical garden open on Mondays?
-    a: >-
-      No, it is closed on Mondays. It currently opens 8am–6pm Tuesday to Friday
-      and 9:30am–6pm on weekends, but hours can change by season and on
-      holidays, so check the official city site first.
+    a: No, it is closed on Mondays. It opens 8am–6pm Tuesday to Friday and 9:30am–6pm on weekends, but hours can change by season and on holidays, so check the official city site first.
   - q: How do I get there by Subte?
-    a: >-
-      Take Line D to Plaza Italia. The main entrance is at Av. Santa Fe 3957, a
-      short walk from the station exits on Santa Fe.
+    a: Take Line D to Plaza Italia. The main entrance is at Av. Santa Fe 3957, a short walk from the station exits on Santa Fe.
   - q: How long should I spend there?
-    a: >-
-      One to two hours covers the 7 hectares, the greenhouse, the themed garden
-      sections and the sculptures at a relaxed pace.
+    a: One to two hours covers the 7 hectares, the greenhouse, the themed garden sections and the sculptures at a relaxed pace.
   - q: What else is nearby?
-    a: >-
-      Ecoparque is across Plaza Italia, Jardín Japonés and the Bosques de
-      Palermo are a walk north, and Palermo Soho begins a few blocks west.
+    a: Ecoparque is across Plaza Italia, Jardín Japonés and the Bosques de Palermo are a walk north, and Palermo Soho begins a few blocks west.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-27'
@@ -125,7 +109,7 @@ The garden works well as part of a longer Palermo walk:
 
 ## Hours and when the crowds arrive
 
-The garden is closed on Mondays. Don't plan a long weekend that ends with a Monday visit. At the moment it opens 8am–6pm Tuesday to Friday and 9:30am–6pm on Saturday and Sunday.
+The garden is closed on Mondays. Don't plan a long weekend that ends with a Monday visit. It opens 8am–6pm Tuesday to Friday and 9:30am–6pm on Saturday and Sunday.
 
 Like most parks and gardens, the hours can change through the year and on public holidays. Check the City of Buenos Aires official site for this month's schedule before you go.
 

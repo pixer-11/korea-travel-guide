@@ -41,14 +41,14 @@ place:
 tags:
   - "auckland"
   - "Auckland War Memorial Museum"
-quickAnswer: Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 10-minute walk from Parnell Station or 15 minutes from Grafton Station. Give it 2–3 hours for the Māori and Pacific galleries, the volcano displays and the war memorial halls. At the moment it opens 10am–5pm on weekdays, stays open until 8:30pm on Tuesdays and opens at 9am on weekends. Hours change through the year, so check the official site before you go.
+quickAnswer: Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 10-minute walk from Parnell Station or 15 minutes from Grafton Station. Give it 2–3 hours for the Māori and Pacific galleries, the volcano displays and the war memorial halls. It opens 10am–5pm on weekdays, stays open until 8:30pm on Tuesdays and opens at 9am on weekends. Hours change through the year, so check the official site before you go.
 faq:
   - q: How do I get to Auckland Museum by public transport?
     a: Take a train to Grafton or Parnell station. The walk through the Auckland Domain to the museum takes about 10 minutes from Parnell Station or 15 minutes from Grafton Station.
   - q: How long should I spend at Auckland Museum?
     a: Plan on 2–3 hours to cover the Māori and Pacific galleries, the natural history floor and the war memorial halls. Allow more if you book the cultural performance.
   - q: Is Auckland Museum open in the evening?
-    a: At the moment it stays open until 8:30pm on Tuesdays and closes at 5pm on other days. Hours change through the year, so check the official site.
+    a: It stays open until 8:30pm on Tuesdays and closes at 5pm on other days. Hours change through the year, so check the official site.
   - q: Is Auckland Museum free?
     a: Entry is free for New Zealand residents, and international visitors pay admission. The current price is listed on the museum's official website.
   - q: What is near Auckland Museum?
@@ -80,7 +80,7 @@ The museum is very popular, so a little planning pays off. These are the things 
 
 - **Book ahead.** Admission is free for New Zealand residents. International visitors pay, and the current price is posted on the official site. Buying online saves time at the desk, and card payment is standard.
 - **Treat taonga with respect.** The Māori collection is made up of ancestral treasures. Follow the signs at Hotunui, don't touch the carvings, and keep food and drink out of the galleries.
-- **Use the late night.** Tuesday is currently the one evening it stays open until 8:30pm. Weekend days start an hour earlier, at 9am, so arriving at opening gives you the ground floor before families and school groups fill it.
+- **Use the late night.** Tuesday is the one evening it stays open until 8:30pm. Weekend days start an hour earlier, at 9am, so arriving at opening gives you the ground floor before families and school groups fill it.
 - **See the cultural performance.** The museum runs a Māori cultural performance that is ticketed separately, so check its session times when you book.
 - **Plan for the top floor.** People walk the memorial halls quietly, and many visitors leave them until last.
 

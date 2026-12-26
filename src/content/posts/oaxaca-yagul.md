@@ -39,18 +39,18 @@ place:
 tags:
   - "oaxaca"
   - "old quarter"
-quickAnswer: "Yagul is a Zapotec archaeological zone in the Tlacolula Valley, roughly 35 km southeast of Oaxaca city off Highway 190, with a huge ball court, a maze-like palace and a hilltop fortress. It currently opens 10am–4pm every day, but hours at archaeological sites shift, so check INAH before you go. Plan on 1.5–2 hours, and pair it with Mitla or the Tlacolula market."
+quickAnswer: Yagul is a Zapotec archaeological zone in the Tlacolula Valley, roughly 35 km southeast of Oaxaca city off Highway 190, with a huge ball court, a maze-like palace and a hilltop fortress. It opens 10am–4pm every day, but hours at archaeological sites shift, so check INAH before you go. Plan on 1.5–2 hours, and pair it with Mitla or the Tlacolula market.
 faq:
-  - q: "How do I get to Yagul from Oaxaca city without a car?"
-    a: "Take a Mitla-bound bus or colectivo along Highway 190 and ask for the 'crucero de Yagul.' From the turnoff, walk about 1.5 km uphill to the gate, or catch a taxi from Tlacolula de Matamoros."
-  - q: "What are Yagul's opening hours?"
-    a: "Google currently lists 10am–4pm every day. Archaeological sites change their hours through the year and close on some holidays, so check INAH's official site before you go."
-  - q: "How long should I spend at Yagul?"
-    a: "Allow 1.5–2 hours. That covers the ball court, the Palace of the Six Patios, the tombs and the climb to the fortress."
-  - q: "Is the climb to the fortress difficult?"
-    a: "It's short but steep, over loose rock with no shade. Wear sturdy shoes and bring water. The view across the Tlacolula Valley from the summit is the payoff."
-  - q: "What can I combine with Yagul?"
-    a: "Mitla's ruins are a short drive further east. Tlacolula de Matamoros, just west of the turnoff, holds a large Sunday market."
+  - q: How do I get to Yagul from Oaxaca city without a car?
+    a: Take a Mitla-bound bus or colectivo along Highway 190 and ask for the 'crucero de Yagul.' From the turnoff, walk about 1.5 km uphill to the gate, or catch a taxi from Tlacolula de Matamoros.
+  - q: What are Yagul's opening hours?
+    a: Google lists 10am–4pm every day. Archaeological sites change their hours through the year and close on some holidays, so check INAH's official site before you go.
+  - q: How long should I spend at Yagul?
+    a: Allow 1.5–2 hours. That covers the ball court, the Palace of the Six Patios, the tombs and the climb to the fortress.
+  - q: Is the climb to the fortress difficult?
+    a: It's short but steep, over loose rock with no shade. Wear sturdy shoes and bring water. The view across the Tlacolula Valley from the summit is the payoff.
+  - q: What can I combine with Yagul?
+    a: Mitla's ruins are a short drive further east. Tlacolula de Matamoros, just west of the turnoff, holds a large Sunday market.
 aiGenerated: true
 draft: false
 ---
@@ -82,7 +82,7 @@ Take Highway 190 east toward Mitla. Yagul's signed turnoff is a few kilometres p
 
 ## Timing your Yagul morning
 
-Google currently lists 10am–4pm daily. Opening hours at archaeological sites change with the season and close on some holidays, so confirm on INAH's site that week.
+Google lists 10am–4pm daily. Opening hours at archaeological sites change with the season and close on some holidays, so confirm on INAH's site that week.
 
 - **Arrive close to 10am.** You'll do the fortress climb before the valley heats up, and you'll have time left for a second stop.
 - **Pay at the booth.** The ticket price is posted at the entrance. Carry pesos in cash, because card payment can't be relied on at small rural sites.

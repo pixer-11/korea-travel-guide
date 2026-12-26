@@ -41,18 +41,18 @@ place:
 tags:
   - "heidelberg"
   - "park"
-quickAnswer: "The Schlossgarten Heidelberg is the terraced garden on the hillside around Heidelberg Castle, above the Altstadt. You reach it by the Bergbahn funicular from Kornmarkt or by a steep 15-minute walk up the Burgweg. Plan an hour or two for the Scheffel Terrace view over the Neckar. It currently opens 8am–6pm, but times change with the season, so check the official site before you go."
+quickAnswer: The Schlossgarten Heidelberg is the terraced garden on the hillside around Heidelberg Castle, above the Altstadt. You reach it by the Bergbahn funicular from Kornmarkt or by a steep 15-minute walk up the Burgweg. Plan an hour or two for the Scheffel Terrace view over the Neckar. It opens 8am–6pm, but times change with the season, so check the official site before you go.
 faq:
-  - q: "How do I get to the Schlossgarten Heidelberg?"
-    a: "Take the Bergbahn funicular from Kornmarkt station in the Altstadt to the Schloss stop, or walk up the steep, cobbled Burgweg from Kornmarkt in about 15 minutes."
-  - q: "What are the opening hours?"
-    a: "Right now it opens 8am–6pm every day. Garden hours shift with the seasons, so check the official Schloss Heidelberg site for this month's times."
-  - q: "How long should I spend there?"
-    a: "Give the garden about an hour. Allow two to three hours if you add the castle courtyard and the Great Vat."
-  - q: "Where is the best view?"
-    a: "Go to the Scheffel Terrace, the long terrace on the garden's eastern side. It looks back at the castle and down over the Altstadt, the Old Bridge and the Neckar."
-  - q: "What is nearby?"
-    a: "Heidelberg Castle itself, Kornmarkt and the Hauptstraße at the bottom of the hill, and the Philosophenweg across the Old Bridge for the reverse view."
+  - q: How do I get to the Schlossgarten Heidelberg?
+    a: Take the Bergbahn funicular from Kornmarkt station in the Altstadt to the Schloss stop, or walk up the steep, cobbled Burgweg from Kornmarkt in about 15 minutes.
+  - q: What are the opening hours?
+    a: It opens 8am–6pm every day. Garden hours shift with the seasons, so check the official Schloss Heidelberg site for this month's times.
+  - q: How long should I spend there?
+    a: Give the garden about an hour. Allow two to three hours if you add the castle courtyard and the Great Vat.
+  - q: Where is the best view?
+    a: Go to the Scheffel Terrace, the long terrace on the garden's eastern side. It looks back at the castle and down over the Altstadt, the Old Bridge and the Neckar.
+  - q: What is nearby?
+    a: Heidelberg Castle itself, Kornmarkt and the Hauptstraße at the bottom of the hill, and the Philosophenweg across the Old Bridge for the reverse view.
 aiGenerated: true
 draft: false
 ---
@@ -97,7 +97,7 @@ Ticket rules for the castle courtyard and funicular change, and so do the rules 
 
 ## Timing the climb
 
-At the moment the garden opens 8am–6pm every day of the week. Treat that as this season's schedule, not a permanent one. Hours here follow the seasons, so look up this month's times before planning an evening visit.
+The garden opens 8am–6pm every day of the week. Treat that as this season's schedule, not a permanent one. Hours here follow the seasons, so look up this month's times before planning an evening visit.
 
 Most people come up for a few hours at most. Give the garden itself an hour, or two if you are pairing it with the courtyard and the Great Vat (Großes Fass) in the cellar. Spring blossom and autumn colour on the slopes make those the most rewarding seasons. Summer brings the longest daylight.
 

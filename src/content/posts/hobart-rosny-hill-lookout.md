@@ -73,7 +73,7 @@ place:
 tags:
   - "hobart"
   - "viewpoint"
-quickAnswer: "Rosny Hill Lookout is a free-to-roam hilltop on Hobart's eastern shore in Rosny, looking west across the Derwent River to the city, the Tasman Bridge and kunanyi/Mount Wellington. Google currently lists it as open 24 hours. It's usually quietest 7am–8am on weekdays and 7am–11am on weekends, and weekends get busy from 11am–11pm."
+quickAnswer: Rosny Hill Lookout is a free-to-roam hilltop on Hobart's eastern shore in Rosny, looking west across the Derwent River to the city, the Tasman Bridge and kunanyi/Mount Wellington. Google lists it as open 24 hours. It's usually quietest 7am–8am on weekdays and 7am–11am on weekends, and weekends get busy from 11am–11pm.
 faq:
   - q: "When is the quietest time to visit Rosny Hill Lookout?"
     a: "BestTime's typical foot-traffic forecast puts the quietest windows at 7am–8am on weekdays and 7am–11am on weekends. Weekends are usually busiest from 11am–11pm."
@@ -112,7 +112,7 @@ Without a car, take a Metro Tasmania bus to the Rosny Park interchange beside Ea
 
 Timing changes this view more than anything else. The lookout faces west across the river, so mornings put the sun behind you. Low light falls straight onto the city and the mountain, and photos come out sharp and evenly lit.
 
-In the evening the sun drops behind kunanyi. The mountain turns into a dark outline and the sky behind it takes the colour. After dark the city lights and the lit-up bridge show across the water. Google currently lists the lookout as open 24 hours, but check conditions before a night visit, and remember the hill can be windy and cold at any time of year.
+In the evening the sun drops behind kunanyi. The mountain turns into a dark outline and the sky behind it takes the colour. After dark the city lights and the lit-up bridge show across the water. Google lists the lookout as open 24 hours, but check conditions before a night visit, and remember the hill can be windy and cold at any time of year.
 
 ## The hill's quiet hours
 

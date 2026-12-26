@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sighnaghi-monastery-of-st-nino-at-bodbe
-srcHash: '0d05ddf9e9f8'
+srcHash: '607ed5081b69'
 title: 'Monasterio de Santa Nino de Bodbe: guía de viaje de Sighnaghi'
 description: 'A unos 2 km al sur de Sighnaghi, en la región georgiana de Kajetia, el Monasterio de Santa Nino de Bodbe se asienta en una ladera y alberga la tumba de la santa que llevó el cristianismo a Georgia. 4.8★ (7,232 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En una ladera situada a unos 2 km al sur de Sighnaghi, en la región georgiana de Kajetia, se alza el Monasterio de Santa Nino de Bodbe, donde reposa la santa que llevó el cristianismo a Georgia. Conviene reservar entre 1 y 2 horas para recorrer la iglesia y los jardines, contemplar el valle del Alazani y bajar la larga escalinata que conduce al manantial de Santa Nino. Actualmente abre de 10am a 6pm. Al ser un lugar muy concurrido, lo mejor suele ser llegar a la hora de apertura un día laborable, antes que los grupos organizados.
+quickAnswer: En una ladera situada a unos 2 km al sur de Sighnaghi, en la región georgiana de Kajetia, se alza el Monasterio de Santa Nino de Bodbe, donde reposa la santa que llevó el cristianismo a Georgia. Conviene reservar entre 1 y 2 horas para recorrer la iglesia y los jardines, contemplar el valle del Alazani y bajar la larga escalinata que conduce al manantial de Santa Nino. Abre de 10am a 6pm. Al ser un lugar muy concurrido, lo mejor suele ser llegar a la hora de apertura un día laborable, antes que los grupos organizados.
 faq:
   - q: ¿A qué distancia está el Monasterio de Bodbe de Sighnaghi?
     a: Se encuentra a unos 2 km al sur del centro. Puede recorrerse a pie por la carretera, aunque la vuelta es cuesta arriba, o en taxi desde las inmediaciones de la plaza central.
   - q: ¿Cuál es el mejor momento para visitar Bodbe sin aglomeraciones?
-    a: Es una parada muy frecuentada por peregrinos y excursiones. Lo habitual es que, llegando a la hora de apertura un día laborable, se adelante usted a los grupos organizados. El horario actual es de 10am a 6pm, pero puede variar en las festividades religiosas, así que conviene comprobarlo antes de ir.
+    a: Es una parada muy frecuentada por peregrinos y excursiones. Lo habitual es que, llegando a la hora de apertura un día laborable, se adelante usted a los grupos organizados. El horario es de 10am a 6pm, pero puede variar en las festividades religiosas, así que conviene comprobarlo antes de ir.
   - q: ¿Hay que respetar alguna norma de vestimenta?
     a: Sí, y se hace cumplir. Las mujeres deben cubrirse la cabeza y llevar una falda que llegue al menos hasta la rodilla; en la entrada suele haber prendas para cubrirse. Los hombres deben vestir pantalón largo y quitarse el sombrero dentro de la iglesia.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -55,4 +55,4 @@ La mayoría de los visitantes se aloja en Sighnaghi, a unas dos horas en coche a
 - **En taxi:** los conductores esperan cerca de la plaza central de Sighnaghi. Antes de salir, acuerde el viaje de ida y vuelta y el tiempo de espera.
 - **En coche:** junto a la entrada hay un aparcamiento que se llena los fines de semana.
 
-El horario actual es de 10am a 6pm todos los días, pero los lugares religiosos modifican sus horarios según las festividades y la temporada. Compruébelo antes de ir, sobre todo en torno a celebraciones ortodoxas como el Día de Santa Nino, en enero. Para completar la jornada, combine la visita con las murallas del siglo XVIII de Sighnaghi y una bodega de vino de Kajetia.
+El horario es de 10am a 6pm todos los días, pero los lugares religiosos modifican sus horarios según las festividades y la temporada. Compruébelo antes de ir, sobre todo en torno a celebraciones ortodoxas como el Día de Santa Nino, en enero. Para completar la jornada, combine la visita con las murallas del siglo XVIII de Sighnaghi y una bodega de vino de Kajetia.

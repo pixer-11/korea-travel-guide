@@ -40,18 +40,18 @@ place:
 tags:
   - "sighnaghi"
   - "top attraction"
-quickAnswer: "The Sighnaghi Wall is the 18th-century defensive wall that rings the hilltop town of Sighnaghi in Georgia's Kakheti region. You can walk sections of it and climb some towers for views across the Alazani Valley to the Greater Caucasus. Google currently lists it as open 24 hours, but come in daylight, ideally early morning or late afternoon, because the stairs are steep and uneven."
+quickAnswer: The Sighnaghi Wall is the 18th-century defensive wall that rings the hilltop town of Sighnaghi in Georgia's Kakheti region. You can walk sections of it and climb some towers for views across the Alazani Valley to the Greater Caucasus. Google lists it as open 24 hours, but come in daylight, ideally early morning or late afternoon, because the stairs are steep and uneven.
 faq:
-  - q: "How do I get to the Sighnaghi Wall from Tbilisi?"
-    a: "Sighnaghi is about 110 km east of Tbilisi, roughly two hours by road. Marshrutkas leave from Samgori bus station, next to Samgori metro on Line 1, or you can hire a driver and add winery stops in Kakheti. Once you're in town, the wall is a short walk downhill from the centre."
-  - q: "Is the Sighnaghi Wall open at night?"
-    a: "Google currently lists it as open 24 hours, because it's an outdoor structure built into the town. The walkway is poorly lit, though, and the stairs are steep and uneven, so daylight is much safer. Access to individual towers can vary."
-  - q: "How long should I spend on the wall?"
-    a: "Allow one to two hours to walk the main eastern stretch, climb a tower or two and stop for photos of the Alazani Valley. Add a few hours if you're also visiting Bodbe Monastery and the old town."
-  - q: "What is the best time of day to walk the wall?"
-    a: "Early morning usually gives the clearest view of the Caucasus. Late afternoon brings warm light on the stone. Staying overnight in Sighnaghi lets you walk it before or after the midday tour groups."
-  - q: "What else is near the Sighnaghi Wall?"
-    a: "Bodbe Monastery, with the grave of St Nino, is about 2 km away. In town you'll find the Sighnaghi National Museum, which has works by Niko Pirosmani, and plenty of wine bars and terrace restaurants looking over the valley."
+  - q: How do I get to the Sighnaghi Wall from Tbilisi?
+    a: Sighnaghi is about 110 km east of Tbilisi, roughly two hours by road. Marshrutkas leave from Samgori bus station, next to Samgori metro on Line 1, or you can hire a driver and add winery stops in Kakheti. Once you're in town, the wall is a short walk downhill from the centre.
+  - q: Is the Sighnaghi Wall open at night?
+    a: Google lists it as open 24 hours, because it's an outdoor structure built into the town. The walkway is poorly lit, though, and the stairs are steep and uneven, so daylight is much safer. Access to individual towers can vary.
+  - q: How long should I spend on the wall?
+    a: Allow one to two hours to walk the main eastern stretch, climb a tower or two and stop for photos of the Alazani Valley. Add a few hours if you're also visiting Bodbe Monastery and the old town.
+  - q: What is the best time of day to walk the wall?
+    a: Early morning usually gives the clearest view of the Caucasus. Late afternoon brings warm light on the stone. Staying overnight in Sighnaghi lets you walk it before or after the midday tour groups.
+  - q: What else is near the Sighnaghi Wall?
+    a: Bodbe Monastery, with the grave of St Nino, is about 2 km away. In town you'll find the Sighnaghi National Museum, which has works by Niko Pirosmani, and plenty of wine bars and terrace restaurants looking over the valley.
 aiGenerated: true
 draft: false
 ---
@@ -77,7 +77,7 @@ Shoes with grip matter more here than in most old towns. Families with small chi
 
 ## When the light is worth it
 
-Google currently lists the wall as open 24 hours, which makes sense for an outdoor structure built into a town. Daylight is still the sensible window, because the walkway has little lighting and plenty of uneven footing. Access to individual tower interiors can change, so treat any closed door as normal.
+Google lists the wall as open 24 hours, which makes sense for an outdoor structure built into a town. Daylight is still the sensible window, because the walkway has little lighting and plenty of uneven footing. Access to individual tower interiors can change, so treat any closed door as normal.
 
 Early morning tends to bring the clearest view of the Caucasus, before haze builds over the valley. Late afternoon puts warm light on the stone and the vineyards below. Spring and autumn are comfortable for climbing. The autumn harvest, the *rtveli*, gives the valley its most famous colours.
 

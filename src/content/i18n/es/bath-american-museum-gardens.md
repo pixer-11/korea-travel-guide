@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bath-american-museum-gardens
-srcHash: '4aee18fc8a0c'
+srcHash: '200e075d0d31'
 title: 'American Museum & Gardens: guía de viaje de Bath (4.5★)'
 description: En Claverton Manor, sobre el valle de Limpley Stoke y a unos 4 km al sureste del centro de Bath, se encuentra el American Museum & Gardens. Con una valoración de 4.5★ (1,343 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: El American Museum & Gardens ocupa Claverton Manor, en Claverton Down. Está a unos 4 km al sureste del centro de Bath y domina desde lo alto el valle de Limpley Stoke. Actualmente abre de 10am–5pm, aunque la temporada y el horario cambian a lo largo del año, por lo que conviene consultar la web oficial antes de ir. Reserve media jornada para recorrer las salas de época, la colección de colchas y los jardines.
+quickAnswer: El American Museum & Gardens ocupa Claverton Manor, en Claverton Down. Está a unos 4 km al sureste del centro de Bath y domina desde lo alto el valle de Limpley Stoke. Abre de 10am–5pm, aunque la temporada y el horario cambian a lo largo del año, por lo que conviene consultar la web oficial antes de ir. Reserve media jornada para recorrer las salas de época, la colección de colchas y los jardines.
 faq:
   - q: ¿Dónde se encuentra el American Museum & Gardens de Bath?
     a: Su dirección es Claverton Manor, Claverton Down, Bath BA2 7BD. Se halla a unos 4 km al sureste del centro, cerca de la Universidad de Bath (University of Bath), en una loma que domina el valle de Limpley Stoke.
   - q: ¿Abre el museo todo el año?
-    a: No. Funciona por temporadas y tanto el horario como los periodos de cierre varían durante el año; además, en Navidad ofrece una programación propia. Actualmente abre de 10am–5pm. Antes de ir, consulte en la web oficial las fechas del mes en curso.
+    a: No. Funciona por temporadas y tanto el horario como los periodos de cierre varían durante el año; además, en Navidad ofrece una programación propia. Abre de 10am–5pm. Antes de ir, consulte en la web oficial las fechas del mes en curso.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule media jornada. Así podrá ver con calma las salas de época, la colección de colchas y la exposición temporal que haya, además de pasear por el jardín de Mount Vernon y el arboreto.
   - q: ¿Cómo se llega sin coche?
@@ -55,7 +55,7 @@ Quien prefiera caminar encontrará abajo, en el fondo del valle, el camino de si
 
 ## Cómo aprovechar al máximo un día en Claverton
 
-El museo tiene fechas de apertura por temporadas, con una programación aparte en Navidad. Actualmente abre de 10am–5pm, pero las fechas del mes en curso figuran en la web oficial. Consúltela antes de organizar una excursión en torno a la visita.
+El museo tiene fechas de apertura por temporadas, con una programación aparte en Navidad. Abre de 10am–5pm, pero las fechas del mes en curso figuran en la web oficial. Consúltela antes de organizar una excursión en torno a la visita.
 
 Algunos consejos para disfrutar más del día:
 

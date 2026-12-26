@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: edinburgh-national-museum-of-scotland
-srcHash: 'ac541c5ba61a'
+srcHash: 'fd25bffbef8c'
 title: 'Museo Nacional de Escocia: guía de viaje de Edimburgo (4.8★)'
 description: En Chambers Street, en plena Ciudad Vieja de Edimburgo y a pocos pasos de la Royal Mile, se encuentra el Museo Nacional de Escocia, cuya entrada general es gratuita. Con una valoración de 4.8★ (60,143 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En Chambers Street, en plena Ciudad Vieja (Old Town) de Edimburgo y a pocos pasos de la Royal Mile, se encuentra el Museo Nacional de Escocia, cuya entrada general es gratuita. Lo ideal es llegar a las 10am, porque la franja de 10am–11am es la más tranquila todos los días. Los fines de semana, en cambio, se llena de 12pm a 4pm. Calcule entre dos y tres horas para la visita. El horario actual es de 10am–5pm, aunque conviene consultar la web oficial antes de ir.
+quickAnswer: En Chambers Street, en plena Ciudad Vieja (Old Town) de Edimburgo y a pocos pasos de la Royal Mile, se encuentra el Museo Nacional de Escocia, cuya entrada general es gratuita. Lo ideal es llegar a las 10am, porque la franja de 10am–11am es la más tranquila todos los días. Los fines de semana, en cambio, se llena de 12pm a 4pm. Calcule entre dos y tres horas para la visita. El horario es de 10am–5pm, aunque conviene consultar la web oficial antes de ir.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Nacional de Escocia?
     a: Tanto entre semana como en fin de semana, la franja más tranquila es la de 10am–11am. Los fines de semana, la mayor afluencia se concentra entre las 12pm y las 4pm, así que, si puede, llegue a la hora de apertura.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega desde la estación de Edinburgh Waverley?
     a: Hasta Chambers Street (EH1 1JF) hay unos 15 minutos a pie, cuesta arriba a través de la Ciudad Vieja. Los autobuses de Lothian también paran cerca, en South Bridge y en George IV Bridge.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am–5pm. Como el horario puede cambiar en torno a los días festivos, consulte la web oficial antes de su visita.
+    a: Abre todos los días de 10am–5pm. Como el horario puede cambiar en torno a los días festivos, consulte la web oficial antes de su visita.
   - q: ¿Qué hay en los alrededores?
     a: A la vuelta de la esquina se encuentran la estatua de Greyfriars Bobby y el cementerio de Greyfriars. La Royal Mile queda a pocos minutos al norte, y el Grassmarket, justo cuesta abajo, a los pies del castillo de Edimburgo.
 ---
@@ -44,7 +44,7 @@ Al tratarse de uno de los lugares más visitados de Edimburgo, importa más la h
 - Empiece por las salas más alejadas, como la de historia de Escocia en la planta superior o el ala de historia natural, y deje la Gran Galería para el final.
 - Cerca de las entradas hay huchas para donativos. Colaborar es voluntario, y la mayoría de la gente paga con tarjeta en los terminales sin contacto.
 - Pregunte en el mostrador de recepción por la terraza de la azotea. Cuando está abierta, ofrece vistas sobre los tejados de la Ciudad Vieja hasta el castillo de Edimburgo.
-- Actualmente, el museo abre de 10am–5pm todos los días de la semana. Como el horario puede variar en torno a los días festivos, consulte la web oficial esa misma semana.
+- El museo abre de 10am–5pm todos los días de la semana. Como el horario puede variar en torno a los días festivos, consulte la web oficial esa misma semana.
 
 Si viene un sábado después de comer, comience por las plantas superiores, porque el público suele quedarse en las inferiores.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: calgary-devonian-gardens
-srcHash: 'e6f8ff269ff9'
+srcHash: 'f1e2da98ef5e'
 title: 'Devonian Gardens: guía de viaje de Calgary (4.6★)'
 description: En la cuarta planta del centro comercial CORE, en pleno centro de Calgary (317 7 Ave SW), Devonian Gardens es un jardín tropical cubierto donde palmeras, estanques con peces y una zona de juegos infantil se reúnen bajo un techo de cristal. Con una valoración de 4.6★ (4,049 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: En la cuarta planta del centro comercial CORE (CORE Shopping Centre), en pleno centro de Calgary (317 7 Ave SW), se encuentra Devonian Gardens, un jardín tropical cubierto donde palmeras, estanques con peces y una zona de juegos infantil conviven bajo un techo de cristal. Actualmente abre de lunes a sábado de 10am–6pm y los domingos de 12–5pm. La visita lleva entre 30 y 60 minutos, y conviene reservarla para un día frío o gris, cuando caminar por las calles del centro se hace cuesta arriba.
+quickAnswer: En la cuarta planta del centro comercial CORE (CORE Shopping Centre), en pleno centro de Calgary (317 7 Ave SW), se encuentra Devonian Gardens, un jardín tropical cubierto donde palmeras, estanques con peces y una zona de juegos infantil conviven bajo un techo de cristal. Abre de lunes a sábado de 10am–6pm y los domingos de 12–5pm. La visita lleva entre 30 y 60 minutos, y conviene reservarla para un día frío o gris, cuando caminar por las calles del centro se hace cuesta arriba.
 faq:
   - q: ¿Dónde se encuentra exactamente Devonian Gardens en Calgary?
     a: Está en la cuarta planta del centro comercial CORE, en el 317 7 Ave SW, en pleno centro. Para llegar a la planta 4 basta con subir por las escaleras mecánicas o los ascensores del centro comercial. También se puede acceder sin salir a la calle a través de la red de pasarelas elevadas Plus 15.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de lunes a sábado de 10am–6pm y los domingos de 12–5pm. En torno a los días festivos el horario puede variar, así que conviene consultar la web del Ayuntamiento de Calgary (City of Calgary) antes de ir.
+    a: Abre de lunes a sábado de 10am–6pm y los domingos de 12–5pm. En torno a los días festivos el horario puede variar, así que conviene consultar la web del Ayuntamiento de Calgary (City of Calgary) antes de ir.
   - q: ¿Cómo se llega en transporte público?
     a: Lo más cómodo es tomar el CTrain por 7 Avenue. La estación 3 Street SW queda a pocos pasos de CORE, y ese tramo céntrico de 7 Avenue pertenece a la zona de tarifa gratuita (Free Fare Zone).
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -67,7 +67,7 @@ Lo mejor es tratarlo como un parque público que, sencillamente, tiene techo. Al
 - **No se salga de los senderos.** Las plantas crecen muy cerca de los caminos y es fácil pisarlas.
 - **Deje tranquilos a los peces.** No les dé de comer ni arroje monedas a los estanques.
 - **Hable en voz baja junto a los bancos.** Mucha gente sube desde las oficinas cercanas para disfrutar de una pausa tranquila a mediodía, y el techo de cristal amplifica el sonido.
-- **Tenga en cuenta el horario del domingo.** Actualmente ese día el jardín abre más tarde y cierra antes, de 12–5pm, mientras que el resto de la semana el horario es de 10am–6pm. Es posible que el centro comercial tenga un horario distinto, así que no dé por hecho que coinciden.
+- **Tenga en cuenta el horario del domingo.** Ese día el jardín abre más tarde y cierra antes, de 12–5pm, mientras que el resto de la semana el horario es de 10am–6pm. Es posible que el centro comercial tenga un horario distinto, así que no dé por hecho que coinciden.
 - **Infórmese antes de ir en un día festivo.** Los horarios pueden variar, y la web del Ayuntamiento de Calgary ofrece información actualizada.
 
 A la hora de comer, entre semana, los trabajadores del centro suben desde las torres de oficinas, algo que se explica por el propio horario laboral. Si prefiere encontrar bancos libres, vaya a media mañana, poco después de la apertura de las 10am.

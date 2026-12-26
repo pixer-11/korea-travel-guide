@@ -54,18 +54,18 @@ place:
 tags:
   - "auckland"
   - "museum"
-quickAnswer: "Auckland Art Gallery (Toi o Tāmaki) sits on Kitchener Street in Auckland CBD, at the edge of Albert Park. It holds New Zealand's largest public art collection, including major Māori portraiture, and it is currently open 10am–5pm. Arrive 10am–11am any day, or 4pm–5pm on a weekday, to miss the weekend crush between 12pm and 4pm."
+quickAnswer: Auckland Art Gallery (Toi o Tāmaki) sits on Kitchener Street in Auckland CBD, at the edge of Albert Park. It holds New Zealand's largest public art collection, including major Māori portraiture, and it is open 10am–5pm. Arrive 10am–11am any day, or 4pm–5pm on a weekday, to miss the weekend crush between 12pm and 4pm.
 faq:
-  - q: "When is the quietest time to visit Auckland Art Gallery?"
-    a: "On weekdays it's quietest 10am–11am and 4pm–5pm. At weekends, come 10am–11am. Avoid 12pm–4pm on Saturdays and Sundays, which are the busiest hours."
-  - q: "How do I get to Auckland Art Gallery from Britomart?"
-    a: "Walk up through the CBD to the corner of Kitchener Street and Wellesley Street East. It takes roughly 10–15 minutes, mostly uphill. Buses on Queen Street and Wellesley Street also stop nearby."
-  - q: "How long should I spend at the gallery?"
-    a: "Allow two to three hours for the permanent collection and one exhibition. An hour covers the highlights: the Goldie and Lindauer Māori portraits and the award-winning timber atrium."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–5pm daily. Hours can change for holidays and events, so check the official website before you go."
-  - q: "What is near Auckland Art Gallery?"
-    a: "Albert Park is right outside, and Auckland Central City Library is next door on Lorne Street. Queen Street is a block west, and the Sky Tower is about a 10-minute walk away."
+  - q: When is the quietest time to visit Auckland Art Gallery?
+    a: On weekdays it's quietest 10am–11am and 4pm–5pm. At weekends, come 10am–11am. Avoid 12pm–4pm on Saturdays and Sundays, which are the busiest hours.
+  - q: How do I get to Auckland Art Gallery from Britomart?
+    a: Walk up through the CBD to the corner of Kitchener Street and Wellesley Street East. It takes roughly 10–15 minutes, mostly uphill. Buses on Queen Street and Wellesley Street also stop nearby.
+  - q: How long should I spend at the gallery?
+    a: 'Allow two to three hours for the permanent collection and one exhibition. An hour covers the highlights: the Goldie and Lindauer Māori portraits and the award-winning timber atrium.'
+  - q: What are the opening hours?
+    a: It opens 10am–5pm daily. Hours can change for holidays and events, so check the official website before you go.
+  - q: What is near Auckland Art Gallery?
+    a: Albert Park is right outside, and Auckland Central City Library is next door on Lorne Street. Queen Street is a block west, and the Sky Tower is about a 10-minute walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -98,7 +98,7 @@ Buses along Queen Street and Wellesley Street stop within a few minutes' walk. P
 
 ## Timing Your Visit
 
-At the moment the gallery opens 10am–5pm every day. Hours can change for holidays and special events, so check the official site before you set out.
+The gallery opens 10am–5pm every day. Hours can change for holidays and special events, so check the official site before you set out.
 
 The numbers on crowds are clear. On weekdays it's calmest from 10am to 11am and again from 4pm to 5pm. At weekends, the only quiet window is 10am–11am. Avoid arriving between 12pm and 4pm on a Saturday or Sunday. That's when the popular exhibitions fill up and the timber-roofed atrium gets loud.
 

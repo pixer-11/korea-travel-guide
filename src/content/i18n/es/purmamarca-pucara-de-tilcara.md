@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: purmamarca-pucara-de-tilcara
-srcHash: '0cfc2d707b2c'
+srcHash: '3e79d1ad576d'
 title: 'Pucará de Tilcara: guía de viaje desde Purmamarca (4.7★)'
 description: En las afueras de Tilcara, a unos 25 km al norte de Purmamarca por la Ruta Nacional 9, en la Quebrada de Humahuaca (Jujuy), se alza el Pucará de Tilcara, un poblado prehispánico en lo alto de un cerro, reconstruido en parte. Con 4.7★ (17,578 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En las afueras de Tilcara, a unos 25 km al norte de Purmamarca por la Ruta Nacional 9, en la Quebrada de Humahuaca (Jujuy), se encuentra el Pucará de Tilcara, un poblado prehispánico parcialmente reconstruido sobre un cerro. Actualmente abre de martes a domingo, de 9am a 6:30pm, y permanece cerrado los lunes. Calcule dos horas para recorrer las ruinas y el jardín botánico, y otros 45 minutos para el museo arqueológico de la plaza principal de Tilcara.
+quickAnswer: En las afueras de Tilcara, a unos 25 km al norte de Purmamarca por la Ruta Nacional 9, en la Quebrada de Humahuaca (Jujuy), se encuentra el Pucará de Tilcara, un poblado prehispánico parcialmente reconstruido sobre un cerro. Abre de martes a domingo, de 9am a 6:30pm, y permanece cerrado los lunes. Calcule dos horas para recorrer las ruinas y el jardín botánico, y otros 45 minutos para el museo arqueológico de la plaza principal de Tilcara.
 faq:
   - q: ¿Cómo se llega al Pucará de Tilcara desde Purmamarca?
     a: 'Tilcara queda a unos 25 km al norte por la Ruta Nacional 9, a una media hora en coche o en autobús regional. Desde el centro del pueblo hay que caminar alrededor de 1 km: se cruza el puente sobre el río Huasamayo y se sigue cuesta arriba por el camino hasta la entrada.'
   - q: ¿Abre el Pucará de Tilcara los lunes?
-    a: No. Por ahora cierra los lunes y abre de martes a domingo, de 9am a 6:30pm. Como los horarios pueden variar según la temporada y en días festivos, conviene consultar la página oficial antes de ir.
+    a: No. Cierra los lunes y abre de martes a domingo, de 9am a 6:30pm. Como los horarios pueden variar según la temporada y en días festivos, conviene consultar la página oficial antes de ir.
   - q: ¿Cuánto tiempo hace falta para la visita?
     a: Recorrer las ruinas, el monumento de la cima y el jardín botánico lleva entre 1.5 y 2 horas. Al museo arqueológico de la plaza de Tilcara habrá que dedicarle después unos 45 minutos más.
   - q: ¿Cuál es la mejor época para visitarlo?
@@ -44,7 +44,7 @@ Desde el centro de Tilcara hasta el pucará hay alrededor de un kilómetro a pie
 
 ## Cuándo subir
 
-Para recorrer el cerro sin prisas, cuente con 1.5 a 2 horas. Actualmente el sitio abre de martes a domingo, de 9am a 6:30pm, y cierra los lunes. Los horarios pueden variar según la temporada y en días festivos, por lo que es recomendable consultar la página oficial antes de salir.
+Para recorrer el cerro sin prisas, cuente con 1.5 a 2 horas. El sitio abre de martes a domingo, de 9am a 6:30pm, y cierra los lunes. Los horarios pueden variar según la temporada y en días festivos, por lo que es recomendable consultar la página oficial antes de salir.
 
 El cierre de los lunes sorprende a muchos viajeros que recorren la Quebrada. Si se aloja en Purmamarca, reserve ese día para el Cerro de los Siete Colores o las Salinas Grandes y deje Tilcara para otra jornada.
 

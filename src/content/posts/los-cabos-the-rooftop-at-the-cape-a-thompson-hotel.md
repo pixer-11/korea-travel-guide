@@ -43,18 +43,18 @@ place:
 tags:
   - "los cabos"
   - "night view"
-quickAnswer: "The Rooftop at The Cape, a Thompson Hotel, is an evening-only rooftop restaurant and bar at Km 5 of the Tourist Corridor, a short drive east of central Cabo San Lucas. It looks out over the Pacific toward the rocks at Land's End. Doors currently open at 5pm daily, so arrive at opening to get a seat for sunset, and expect prices on the high end."
+quickAnswer: The Rooftop at The Cape, a Thompson Hotel, is an evening-only rooftop restaurant and bar at Km 5 of the Tourist Corridor, a short drive east of central Cabo San Lucas. It looks out over the Pacific toward the rocks at Land's End. Doors open at 5pm daily, so arrive at opening to get a seat for sunset, and expect prices on the high end.
 faq:
-  - q: "Where is The Rooftop at The Cape?"
-    a: "It is on top of The Cape, a Thompson Hotel, at Km 5 of the Carretera Transpeninsular in the Tourist Corridor. That is about 10 minutes' drive east of central Cabo San Lucas, above Monuments Beach."
-  - q: "What time does it open?"
-    a: "At the moment it opens at 5pm every day. It closes at 11pm Sunday to Thursday and at 1am on Friday and Saturday. Hours can change with the season, so confirm on the hotel's official site."
-  - q: "Can you see El Arco from the rooftop?"
-    a: "Yes. The rooftop faces west across the bay toward Cabo San Lucas and Land's End, where El Arco sits. Ask for a rail table on that side when you book."
-  - q: "Do I need a reservation?"
-    a: "It is wise, especially at sunset during the December–April high season. Book through The Cape and ask for a west-facing table."
-  - q: "How do I get there from the airport?"
-    a: "From Los Cabos International Airport (SJD), take a taxi or a pre-booked transfer for roughly 40–45 minutes along the Tourist Corridor to the hotel entrance at Km 5."
+  - q: Where is The Rooftop at The Cape?
+    a: It is on top of The Cape, a Thompson Hotel, at Km 5 of the Carretera Transpeninsular in the Tourist Corridor. That is about 10 minutes' drive east of central Cabo San Lucas, above Monuments Beach.
+  - q: What time does it open?
+    a: It opens at 5pm every day. It closes at 11pm Sunday to Thursday and at 1am on Friday and Saturday. Hours can change with the season, so confirm on the hotel's official site.
+  - q: Can you see El Arco from the rooftop?
+    a: Yes. The rooftop faces west across the bay toward Cabo San Lucas and Land's End, where El Arco sits. Ask for a rail table on that side when you book.
+  - q: Do I need a reservation?
+    a: It is wise, especially at sunset during the December–April high season. Book through The Cape and ask for a west-facing table.
+  - q: How do I get there from the airport?
+    a: From Los Cabos International Airport (SJD), take a taxi or a pre-booked transfer for roughly 40–45 minutes along the Tourist Corridor to the hotel entrance at Km 5.
 aiGenerated: true
 draft: false
 ---
@@ -67,7 +67,7 @@ That view is the reason to come up here. The bay, the town and the Arch all sit 
 
 ## Timing the light
 
-At the moment it opens at 5:00pm every day. It closes at 11:00pm Sunday to Thursday and stays open until 1:00am on Friday and Saturday. Hotel venues change their hours with the season, so check The Cape's official site before you go.
+It opens at 5:00pm every day. It closes at 11:00pm Sunday to Thursday and stays open until 1:00am on Friday and Saturday. Hotel venues change their hours with the season, so check The Cape's official site before you go.
 
 Sunset in Los Cabos comes before 6pm in midwinter and after 7pm in midsummer. In winter that leaves you very little time between the doors opening and the sun dropping, so get there right at 5pm. In summer you have a longer stretch of daylight to settle in first.
 

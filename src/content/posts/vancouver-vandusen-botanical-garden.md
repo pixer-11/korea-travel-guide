@@ -49,18 +49,18 @@ place:
 tags:
   - "vancouver"
   - "hidden gem"
-quickAnswer: "VanDusen Botanical Garden sits at 5251 Oak St in Vancouver's Shaughnessy area, about a 15–20 minute walk from Canada Line's Oakridge–41st Avenue station, or right beside the Oak Street bus. Right now it opens 10am–2pm daily. Weekdays between 10am and 11am are usually the quietest, while weekends from 11am to 2pm are the busiest and best avoided."
+quickAnswer: VanDusen Botanical Garden sits at 5251 Oak St in Vancouver's Shaughnessy area, about a 15–20 minute walk from Canada Line's Oakridge–41st Avenue station, or right beside the Oak Street bus. It opens 10am–2pm daily. Weekdays between 10am and 11am are usually the quietest, while weekends from 11am to 2pm are the busiest and best avoided.
 faq:
-  - q: "When is the quietest time to visit VanDusen Botanical Garden?"
-    a: "Weekdays between 10am and 11am are typically the calmest. On weekends, the busiest stretch is 11am–2pm, so arrive right at the 10am opening if you can only come on a Saturday or Sunday."
-  - q: "What are VanDusen's opening hours?"
-    a: "Google currently lists 10am–2pm every day, but hours change through the year and the Festival of Lights runs on its own evening schedule. Check the official VanDusen website for this month's times."
-  - q: "How do I get to VanDusen without a car?"
-    a: "Take the 17 Oak bus, which stops close to the entrance at 5251 Oak St. Or ride the Canada Line to Oakridge–41st Avenue and walk about 15–20 minutes west and north."
-  - q: "How long should I spend at VanDusen?"
-    a: "Plan on two to three hours. That's enough for the main loop, the Elizabethan hedge maze and a café stop within the current four-hour opening window."
-  - q: "What else is nearby?"
-    a: "Queen Elizabeth Park and the Bloedel Conservatory are a short walk east along 33rd Avenue. Visit VanDusen first because of its early closing time."
+  - q: When is the quietest time to visit VanDusen Botanical Garden?
+    a: Weekdays between 10am and 11am are typically the calmest. On weekends, the busiest stretch is 11am–2pm, so arrive right at the 10am opening if you can only come on a Saturday or Sunday.
+  - q: What are VanDusen's opening hours?
+    a: Google lists 10am–2pm every day, but hours change through the year and the Festival of Lights runs on its own evening schedule. Check the official VanDusen website for this month's times.
+  - q: How do I get to VanDusen without a car?
+    a: Take the 17 Oak bus, which stops close to the entrance at 5251 Oak St. Or ride the Canada Line to Oakridge–41st Avenue and walk about 15–20 minutes west and north.
+  - q: How long should I spend at VanDusen?
+    a: Plan on two to three hours. That's enough for the main loop, the Elizabethan hedge maze and a café stop within the current four-hour opening window.
+  - q: What else is nearby?
+    a: Queen Elizabeth Park and the Bloedel Conservatory are a short walk east along 33rd Avenue. Visit VanDusen first because of its early closing time.
 aiGenerated: true
 draft: false
 ---
@@ -73,7 +73,7 @@ Today it covers roughly 55 acres at the corner of Oak Street and West 37th Avenu
 
 ## Working with a four-hour window
 
-The schedule shapes the whole visit. At the moment Google lists the garden as open 10am–2pm every day of the week. That is a short window, and it usually reflects the darker months, so hours shift through the year. Check the official VanDusen site for this month's times before you set out.
+The schedule shapes the whole visit. Google lists the garden as open 10am–2pm every day of the week. That is a short window, and it usually reflects the darker months, so hours shift through the year. Check the official VanDusen site for this month's times before you set out.
 
 With four hours, arrive close to opening. It's calmest between 10am and 11am on weekdays, which also gives you the full stretch before the gates close. On weekends, try not to arrive after 11am; from then until the 2pm close is when the paths, café and maze fill up.
 

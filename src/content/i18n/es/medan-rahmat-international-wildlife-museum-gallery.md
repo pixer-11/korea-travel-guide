@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: medan-rahmat-international-wildlife-museum-gallery
-srcHash: '858b8290e2d8'
+srcHash: 'e6174e2f0f71'
 title: 'Rahmat International Wildlife Museum & Gallery: guía de viaje de Medan'
 description: El Rahmat International Wildlife Museum & Gallery se encuentra en Jl. S. Parman, en Petisah Hulu (Medan Baru), a poca distancia del centro de Medan. Con una valoración de 4.6★ (3,052 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: El Rahmat International Wildlife Museum & Gallery se encuentra en Jl. S. Parman, en Petisah Hulu (Medan Baru), a poca distancia del centro de Medan. Alberga una amplia colección de animales disecados que se exhiben en dioramas que recrean su hábitat, y cuenta además con cafetería y tienda de recuerdos. En la actualidad abre de 9am a 5pm. Los fines de semana conviene llegar entre las 9am y las 10am, ya que la franja de 10am a 1pm suele ser la de mayor afluencia.
+quickAnswer: El Rahmat International Wildlife Museum & Gallery se encuentra en Jl. S. Parman, en Petisah Hulu (Medan Baru), a poca distancia del centro de Medan. Alberga una amplia colección de animales disecados que se exhiben en dioramas que recrean su hábitat, y cuenta además con cafetería y tienda de recuerdos. Abre de 9am a 5pm. Los fines de semana conviene llegar entre las 9am y las 10am, ya que la franja de 10am a 1pm suele ser la de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Rahmat International Wildlife Museum & Gallery?
     a: Los fines de semana, la calma suele reinar de 9am a 10am. Es preferible evitar la franja de 10am a 1pm los sábados y domingos, que normalmente es la más concurrida.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de la semana de 9am a 5pm. Como el horario puede variar en torno a festivos como el Lebaran, le recomendamos consultarlo antes de ir.
+    a: Abre todos los días de la semana de 9am a 5pm. Como el horario puede variar en torno a festivos como el Lebaran, le recomendamos consultarlo antes de ir.
   - q: ¿Cómo se llega?
     a: El museo está en Jl. S. Parman No.309, Petisah Hulu, Medan Baru. Lo más cómodo es ir en Grab, en Gojek o en becak motor. Desde el aeropuerto de Kualanamu, tome el tren Railink hasta la estación de Medan y, desde allí, un trayecto corto en un vehículo de transporte con conductor.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -55,7 +55,7 @@ Algunas costumbres facilitan la visita:
 - **Hable en voz baja cerca de los grupos escolares.** Suelen recorrer el museo acompañados por el personal y avanzan en bloque, así que es mejor dejarlos pasar que intentar colarse delante.
 - **Vístase pensando en el aire acondicionado.** Tras el calor de Medan, las salas interiores pueden parecer frescas.
 
-Actualmente el museo abre todos los días de la semana de 9am a 5pm. Dado que el horario cambia en torno a los festivos, compruébelo antes de ir durante el Lebaran o las vacaciones de fin de año.
+El museo abre todos los días de la semana de 9am a 5pm. Dado que el horario cambia en torno a los festivos, compruébelo antes de ir durante el Lebaran o las vacaciones de fin de año.
 
 ## Cómo llegar a Petisah Hulu
 

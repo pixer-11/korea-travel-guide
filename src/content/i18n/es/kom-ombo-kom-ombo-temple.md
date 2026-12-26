@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kom-ombo-kom-ombo-temple
-srcHash: 'cb221c5ab953'
+srcHash: '7cae51020509'
 title: 'Templo de Kom Ombo: guía de viaje (4.7★)'
 description: 'A unos 45 km al norte de Asuán, en un meandro del Nilo, se alza el templo de Kom Ombo, el único gran templo egipcio formado por dos mitades simétricas: una consagrada a Sobek, el dios cocodrilo, y la otra a Haroeris, el dios halcón. Con una valoración de 4.7★ (6,123 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.'
-quickAnswer: 'A unos 45 km al norte de Asuán, en un meandro del Nilo, se alza el templo de Kom Ombo. Es el único gran templo egipcio formado por dos mitades simétricas: una está consagrada a Sobek, el dios cocodrilo, y la otra a Haroeris, el dios halcón. Actualmente abre de 7am a 9pm. Los días laborables, los momentos más tranquilos son de 7am a 9am y de 11am a 1pm. Conviene evitar las tardes del fin de semana, de 4pm a 9pm, cuando atracan los cruceros.'
+quickAnswer: 'A unos 45 km al norte de Asuán, en un meandro del Nilo, se alza el templo de Kom Ombo. Es el único gran templo egipcio formado por dos mitades simétricas: una está consagrada a Sobek, el dios cocodrilo, y la otra a Haroeris, el dios halcón. Abre de 7am a 9pm. Los días laborables, los momentos más tranquilos son de 7am a 9am y de 11am a 1pm. Conviene evitar las tardes del fin de semana, de 4pm a 9pm, cuando atracan los cruceros.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el templo de Kom Ombo?
     a: Los días laborables suele haber más calma de 7am a 9am y de 11am a 1pm. Los fines de semana el ambiente es tranquilo de 7am a 4pm. De 4pm a 9pm llegan los grupos de los cruceros y es cuando más gente hay.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al templo de Kom Ombo desde Asuán?
     a: Se encuentra a unos 45 km al norte de Asuán, aproximadamente a una hora en coche o en taxi. La mayoría de los visitantes llega en crucero por el Nilo, ya que los barcos atracan justo debajo del templo, o bien en una excursión por carretera que incluye también Edfu.
   - q: ¿Se puede visitar el templo de Kom Ombo de noche?
-    a: Actualmente permanece abierto hasta las 9pm y, al anochecer, se ilumina con focos. Como el horario cambia a lo largo del año, compruébelo en la web oficial de antigüedades antes de organizar una visita nocturna.
+    a: Permanece abierto hasta las 9pm y, al anochecer, se ilumina con focos. Como el horario cambia a lo largo del año, compruébelo en la web oficial de antigüedades antes de organizar una visita nocturna.
   - q: ¿Por qué es famoso el templo?
     a: Se trata de un templo doble y simétrico consagrado a Sobek y a Haroeris. Es célebre por un relieve que suele interpretarse como una representación de instrumentos quirúrgicos, por su nilómetro y por los cocodrilos sagrados momificados que se exponen en el museo contiguo.
 ---
@@ -42,7 +42,7 @@ La mayoría de los visitantes llega en alguno de los cruceros por el Nilo que un
 
 El templo se halla a pocos kilómetros de la localidad de Kom Ombo, rodeado de campos de caña de azúcar. Si viaja por su cuenta, le resultará más sencillo tomar un taxi en Asuán o contratar un conductor con antelación que recurrir al transporte local. Algo más al norte se encuentra el templo de Horus de Edfu, que se combina con este de forma natural en una misma jornada.
 
-Según Google, el horario actual es de 7am a 9pm todos los días. Como los horarios de los yacimientos arqueológicos egipcios varían según la temporada y en torno a los días festivos, consulte en la web del Ministerio de Turismo y Antigüedades los de este mes.
+Según Google, el horario es de 7am a 9pm todos los días. Como los horarios de los yacimientos arqueológicos egipcios varían según la temporada y en torno a los días festivos, consulte en la web del Ministerio de Turismo y Antigüedades los de este mes.
 
 ## Cómo esquivar la marea de cruceristas
 

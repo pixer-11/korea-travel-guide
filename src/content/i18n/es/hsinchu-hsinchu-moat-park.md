@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-moat-park
-srcHash: '2c96ff1ec1ab'
+srcHash: 'd3bf47e85484'
 title: 'Parque del Foso de Hsinchu: guía de viaje (4.3★)'
 description: Entre la estación de Hsinchu y la Puerta Yingxi (la Puerta Este), en el distrito Este de la ciudad, se extiende el Parque del Foso de Hsinchu, una larga y estrecha franja verde que sigue el antiguo foso de la dinastía Qing. Con una valoración de 4.3★ (3,300 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: A pocos pasos de la estación de Hsinchu y de la Puerta Yingxi (la Puerta Este), el Parque del Foso de Hsinchu (Hsinchu Moat Park) recorre el distrito Este de la ciudad como una larga y estrecha franja verde trazada sobre el antiguo foso de la época Qing. Figura como abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que la mayor afluencia se concentra entre las 11am y las 10pm; si desea pasear sin apenas gente, conviene madrugar.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Parque del Foso de Hsinchu?
     a: Tome el tren de la TRA hasta la estación de Hsinchu y suba a pie por la calle Zhongzheng (Zhongzheng Road) en dirección a la Puerta Yingxi (la Puerta Este); son unos diez minutos. Si llega en tren de alta velocidad, haga transbordo en la estación de alta velocidad de Hsinchu a la línea Liujia de la TRA, que termina en la estación de Hsinchu.
   - q: ¿El parque está abierto por la noche?
-    a: Según Google, actualmente abre las 24 horas. Aun así, algunos tramos pueden cerrarse por obras de mantenimiento o por eventos, de modo que es mejor comprobarlo antes de una visita nocturna.
+    a: Según Google, abre las 24 horas. Aun así, algunos tramos pueden cerrarse por obras de mantenimiento o por eventos, de modo que es mejor comprobarlo antes de una visita nocturna.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Un paseo junto al foso lleva entre 45 minutos y una hora. Si además quiere ver la Puerta Yingxi, los callejones gastronómicos del Templo del Dios de la Ciudad y el Museo de la Imagen de Hsinchu, reserve media jornada.
   - q: ¿Dónde se puede comer cerca?
@@ -49,7 +49,7 @@ Los fines de semana, elegir bien la hora lo es todo. Según la previsión de afl
 
 La franja de mayor afluencia, en cambio, es larga. Los sábados y domingos, de 11am a 10pm, los senderos suelen llenarse de familias, parejas y gente que atraviesa la ciudad. Si solo dispone de una tarde de fin de semana, cuente con compartir las orillas y avanzar al ritmo de la multitud.
 
-Según Google, el parque abre actualmente las 24 horas. No obstante, los parques pueden cerrar algunos tramos por mantenimiento o por eventos, así que compruébelo antes de planear un paseo nocturno.
+Según Google, el parque abre las 24 horas. No obstante, los parques pueden cerrar algunos tramos por mantenimiento o por eventos, así que compruébelo antes de planear un paseo nocturno.
 
 ## Compartir las orillas con los vecinos de Hsinchu
 

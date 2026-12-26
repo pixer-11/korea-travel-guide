@@ -52,7 +52,7 @@ place:
 tags:
   - "sheung wan"
   - "night view"
-quickAnswer: "Lugard Road Lookout is a railed viewpoint at about 1,300 ft on Victoria Peak, looking down over Sheung Wan, Central and the harbour. It's a flat 15–20 minute walk from the Peak Tower, it's free, and Google currently lists it as open 24 hours. For the best time, go at dusk on a weekday or a clear autumn evening, and avoid weekends at 8am–9am, 11am–2pm and 9pm–10pm, which are usually the busiest hours."
+quickAnswer: Lugard Road Lookout is a railed viewpoint at about 1,300 ft on Victoria Peak, looking down over Sheung Wan, Central and the harbour. It's a flat 15–20 minute walk from the Peak Tower, it's free, and Google lists it as open 24 hours. For the best time, go at dusk on a weekday or a clear autumn evening, and avoid weekends at 8am–9am, 11am–2pm and 9pm–10pm, which are usually the busiest hours.
 faq:
   - q: "How do I get to Lugard Road Lookout from Central or Sheung Wan?"
     a: "Take the Peak Tram from Garden Road in Central, bus 15 from Exchange Square, or green minibus 1 from near Hong Kong Station up to The Peak. From the Peak Tower, follow Lugard Road for about 15–20 minutes on the flat. Hikers can also come up Old Peak Road or Hatton Road."
@@ -116,7 +116,7 @@ The lookout itself is small: a railing, a slight widening of the road, and the s
 - **Carry a light for the walk back.** After dark, your phone torch helps on the shadowy stretches under the trees.
 - **Expect mosquitoes** in the warmer months, given all the vegetation.
 
-The site is currently listed as open 24 hours. Late at night it's quiet and calm, but bring company or at least a charged phone.
+The site is listed as open 24 hours. Late at night it's quiet and calm, but bring company or at least a charged phone.
 
 ## Carrying on around the loop
 

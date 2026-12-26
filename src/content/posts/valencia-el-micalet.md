@@ -40,18 +40,18 @@ place:
 tags:
   - "valencia"
   - "old quarter"
-quickAnswer: "El Micalet is the Gothic octagonal bell tower of Valencia Cathedral, standing on Plaça de la Reina in the Ciutat Vella old town, and you can climb its spiral staircase of roughly 207 steps for a full view over the city's rooftops. At the moment it opens 10am–5:45pm, but hours shift through the year, so check the cathedral's official site before you go. It's a well-visited landmark, so arrive at opening to beat the tour groups."
+quickAnswer: El Micalet is the Gothic octagonal bell tower of Valencia Cathedral, standing on Plaça de la Reina in the Ciutat Vella old town, and you can climb its spiral staircase of roughly 207 steps for a full view over the city's rooftops. It opens 10am–5:45pm, but hours shift through the year, so check the cathedral's official site before you go. It's a well-visited landmark, so arrive at opening to beat the tour groups.
 faq:
-  - q: "How many steps are there up El Micalet, and is there a lift?"
-    a: "There are roughly 207 steps on a single narrow spiral staircase, and there is no lift. Climbers going up and coming down share the same stair, so expect to pause and let people pass."
-  - q: "What are El Micalet's opening hours?"
-    a: "At the moment it opens 10am–5:45pm every day, but tower hours shift through the year and around religious holidays. Check the cathedral's official site for this month's hours and the last entry time before you go."
-  - q: "How long does a visit take?"
-    a: "Allow about an hour: 10–15 minutes to climb, 20–30 minutes on the terrace and time to come down. Add more if you're also visiting the cathedral interior."
-  - q: "How do I get to El Micalet?"
-    a: "It's on Plaça de la Reina in the Ciutat Vella. The nearest metro is Colón (Lines 3, 5, 7 and 9), about a 15-minute walk away, and many EMT buses stop near the square. It's under ten minutes on foot from the Mercado Central."
-  - q: "What else is right next to the tower?"
-    a: "Valencia Cathedral with its Holy Grail chapel, Plaça de la Mare de Déu and its basilica, and the Apostles' Door, where the Water Tribunal meets on Thursdays at noon. The Mercado Central and La Llotja de la Seda are a short walk away."
+  - q: How many steps are there up El Micalet, and is there a lift?
+    a: There are roughly 207 steps on a single narrow spiral staircase, and there is no lift. Climbers going up and coming down share the same stair, so expect to pause and let people pass.
+  - q: What are El Micalet's opening hours?
+    a: It opens 10am–5:45pm every day, but tower hours shift through the year and around religious holidays. Check the cathedral's official site for this month's hours and the last entry time before you go.
+  - q: How long does a visit take?
+    a: 'Allow about an hour: 10–15 minutes to climb, 20–30 minutes on the terrace and time to come down. Add more if you''re also visiting the cathedral interior.'
+  - q: How do I get to El Micalet?
+    a: It's on Plaça de la Reina in the Ciutat Vella. The nearest metro is Colón (Lines 3, 5, 7 and 9), about a 15-minute walk away, and many EMT buses stop near the square. It's under ten minutes on foot from the Mercado Central.
+  - q: What else is right next to the tower?
+    a: Valencia Cathedral with its Holy Grail chapel, Plaça de la Mare de Déu and its basilica, and the Apostles' Door, where the Water Tribunal meets on Thursdays at noon. The Mercado Central and La Llotja de la Seda are a short walk away.
 aiGenerated: true
 draft: false
 ---

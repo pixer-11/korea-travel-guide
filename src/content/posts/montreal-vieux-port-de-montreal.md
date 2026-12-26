@@ -129,7 +129,7 @@ The port is very popular, and the crowds come at predictable times. On weekends,
 
 The quietest window every day is 7am–9am. Early morning suits the place well: the promenades are mostly runners and cyclists, the river is calm, and the Clock Tower quay is close to empty. On weekdays, 10pm–11pm is quiet too. It's a good time for a stroll by the lit-up bridge after dinner in Old Montreal.
 
-Google currently lists the grounds as open 6am to midnight. Attractions on the piers keep their own seasonal hours, so check each one before you go.
+Google lists the grounds as open 6am to midnight. Attractions on the piers keep their own seasonal hours, so check each one before you go.
 
 ## Paying, tipping and saying bonjour
 

@@ -40,18 +40,18 @@ place:
 tags:
   - "cardiff"
   - "museum"
-quickAnswer: "National Museum Cardiff sits in Cathays Park, Cardiff's civic centre, beside City Hall and a short walk north of Cardiff Castle. General admission is free. Give it two to three hours: Impressionist paintings upstairs, the Evolution of Wales natural history galleries downstairs. It is currently open Tuesday to Sunday, 10am–5pm, and closed Mondays, but check the official Amgueddfa Cymru site before you go because hours shift around holidays."
+quickAnswer: 'National Museum Cardiff sits in Cathays Park, Cardiff''s civic centre, beside City Hall and a short walk north of Cardiff Castle. General admission is free. Give it two to three hours: Impressionist paintings upstairs, the Evolution of Wales natural history galleries downstairs. It is open Tuesday to Sunday, 10am–5pm, and closed Mondays, but check the official Amgueddfa Cymru site before you go because hours shift around holidays.'
 faq:
-  - q: "How long should I spend at National Museum Cardiff?"
-    a: "Two to three hours covers the Impressionist galleries upstairs and the Evolution of Wales natural history walk downstairs. Since general admission is free, you can also split it over two shorter visits."
-  - q: "Is National Museum Cardiff open on Mondays?"
-    a: "No. At the moment it is closed on Mondays and open Tuesday to Sunday, 10am–5pm. Hours can change around holidays, so check the official Amgueddfa Cymru website before you go."
-  - q: "What is the nearest train station?"
-    a: "Cathays station is the closest. Cardiff Queen Street is about a 10–15 minute walk, and Cardiff Central is about 20 minutes on foot."
-  - q: "What are the highlights of the collection?"
-    a: "Renoir's La Parisienne, Monet's water lilies, Van Gogh's Rain at Auvers and other paintings left by the Davies sisters. Downstairs are dinosaur and mammoth displays and the giant leatherback turtle found on Harlech beach in 1988."
-  - q: "What else is nearby?"
-    a: "City Hall and the Gorsedd Gardens are next door, the Welsh National War Memorial is in Alexandra Gardens behind them, and Cardiff Castle and Bute Park are a short walk south."
+  - q: How long should I spend at National Museum Cardiff?
+    a: Two to three hours covers the Impressionist galleries upstairs and the Evolution of Wales natural history walk downstairs. Since general admission is free, you can also split it over two shorter visits.
+  - q: Is National Museum Cardiff open on Mondays?
+    a: No. It is closed on Mondays and open Tuesday to Sunday, 10am–5pm. Hours can change around holidays, so check the official Amgueddfa Cymru website before you go.
+  - q: What is the nearest train station?
+    a: Cathays station is the closest. Cardiff Queen Street is about a 10–15 minute walk, and Cardiff Central is about 20 minutes on foot.
+  - q: What are the highlights of the collection?
+    a: Renoir's La Parisienne, Monet's water lilies, Van Gogh's Rain at Auvers and other paintings left by the Davies sisters. Downstairs are dinosaur and mammoth displays and the giant leatherback turtle found on Harlech beach in 1988.
+  - q: What else is nearby?
+    a: City Hall and the Gorsedd Gardens are next door, the Welsh National War Memorial is in Alexandra Gardens behind them, and Cardiff Castle and Bute Park are a short walk south.
 aiGenerated: true
 draft: false
 ---
@@ -105,9 +105,9 @@ Practical habits that help:
 - Ask at the front desk for a floor plan. The galleries loop in ways that are easy to get lost in.
 - Large bags may need to go in the cloakroom. Travelling light makes the stairs and lifts easier.
 - In term time, school groups use the natural history floors, so the art galleries are often the calmer place to start.
-- Last-minute arrivals lose out. The doors currently close at 5pm, so arriving after 3:30pm leaves too little time for both floors.
+- Last-minute arrivals lose out. The doors close at 5pm, so arriving after 3:30pm leaves too little time for both floors.
 
-The museum is currently closed on Mondays, which catches visitors out. Opening hours can change on bank holidays and in some seasons, so check Amgueddfa Cymru's website for this month's times.
+The museum is closed on Mondays, which catches visitors out. Opening hours can change on bank holidays and in some seasons, so check Amgueddfa Cymru's website for this month's times.
 
 ## After the museum: the rest of the civic centre
 

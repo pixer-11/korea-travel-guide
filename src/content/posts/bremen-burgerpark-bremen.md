@@ -32,12 +32,12 @@ place:
 tags:
   - bremen
   - park
-quickAnswer: Bürgerpark in Bremen is the city's big 19th-century landscape park, roughly a ten-minute walk north of the Hauptbahnhof across the Bürgerweide. Google currently lists it as open 24 hours. Give it two to three hours for the Emmasee, the Meierei and the Hollersee, or half a day if you carry on into the Stadtwald.
+quickAnswer: Bürgerpark in Bremen is the city's big 19th-century landscape park, roughly a ten-minute walk north of the Hauptbahnhof across the Bürgerweide. Google lists it as open 24 hours. Give it two to three hours for the Emmasee, the Meierei and the Hollersee, or half a day if you carry on into the Stadtwald.
 faq:
   - q: How do I get to Bürgerpark from Bremen Hauptbahnhof?
     a: Leave the station by the north exit and cross the Bürgerweide square. The park's southern edge, near the Hollersee and the Parkhotel Bremen, is about a ten-minute walk away.
   - q: Is Bürgerpark open at night?
-    a: Google currently lists it as open 24 hours. Much of it is unlit woodland after dark, though, so stay on the main paths. The cafés and the Meierei restaurant keep their own seasonal hours.
+    a: Google lists it as open 24 hours. Much of it is unlit woodland after dark, though, so stay on the main paths. The cafés and the Meierei restaurant keep their own seasonal hours.
   - q: How long should I spend in Bürgerpark?
     a: Two to three hours covers the Emmasee, the Hollersee, the Meierei and the small animal enclosure. Allow half a day if you continue north through the Stadtwald to the Unisee.
   - q: Can I go boating or swimming?

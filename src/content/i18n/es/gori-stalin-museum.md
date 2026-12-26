@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: gori-stalin-museum
-srcHash: '3b44a73824b5'
+srcHash: '661fe6e5eb13'
 title: 'Museo de Stalin: guía de viaje de Gori (4.1★)'
 description: En el número 32 de la avenida Stalin de Gori (Georgia), a una hora al oeste de Tiflis, el Museo de Stalin repasa la vida del dictador con fotografías, obras de arte y objetos personales. En el exterior se conservan su casa natal y su vagón blindado. Con una valoración de 4.1★ (7,951 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el número 32 de la avenida Stalin de Gori (Georgia), a una hora al oeste de Tiflis, el Museo de Stalin repasa la vida del dictador con fotografías, obras de arte y objetos personales. En el exterior pueden verse también su casa natal y su vagón de tren blindado. Calcule entre 1.5 y 2 horas para la visita. Actualmente abre todos los días de 10:00 a 18:00, aunque el horario varía a lo largo del año, por lo que conviene consultar la información oficial antes de viajar.
+quickAnswer: En el número 32 de la avenida Stalin de Gori (Georgia), a una hora al oeste de Tiflis, el Museo de Stalin repasa la vida del dictador con fotografías, obras de arte y objetos personales. En el exterior pueden verse también su casa natal y su vagón de tren blindado. Calcule entre 1.5 y 2 horas para la visita. Abre todos los días de 10:00 a 18:00, aunque el horario varía a lo largo del año, por lo que conviene consultar la información oficial antes de viajar.
 faq:
   - q: ¿Cómo se llega desde Tiflis al Museo de Stalin de Gori?
     a: Puede tomar una marshrutka en la estación de autobuses de Didube o un tren en la Estación Central de Tiflis. En ambos casos el trayecto dura alrededor de una hora. El museo está en el número 32 de la avenida Stalin y se puede llegar a pie desde el centro de Gori.
   - q: ¿Cuánto tiempo hay que dedicar al Museo de Stalin?
     a: Calcule entre 1.5 y 2 horas. Es tiempo suficiente para la visita guiada por las salas principales, la casa natal y el vagón de tren de Stalin.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10:00 a 18:00. El horario puede variar a lo largo del año y en días festivos, así que conviene consultar la información oficial antes de ir.
+    a: Abre todos los días de 10:00 a 18:00. El horario puede variar a lo largo del año y en días festivos, así que conviene consultar la información oficial antes de ir.
   - q: ¿Aborda el museo los crímenes de Stalin?
     a: Muy poco. La exposición principal se mantiene prácticamente igual que en la época soviética. Se ha añadido una pequeña sala sobre la represión; pida al personal que le indique dónde está.
   - q: ¿Qué más se puede ver cerca de Gori?

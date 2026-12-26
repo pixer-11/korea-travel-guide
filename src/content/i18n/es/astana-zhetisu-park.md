@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: astana-zhetisu-park
-srcHash: 'c84400a56759'
+srcHash: '87242f595a3f'
 title: 'Parque Zhetisu: guía de viaje de Astaná (4.7★)'
-description: El parque Zhetisu, en Astaná, es un parque urbano muy concurrido que recibe valoraciones excelentes de forma constante. Según la información actual, abre las 24 horas.
-quickAnswer: El parque Zhetisu, en Astaná, es un parque urbano muy concurrido que recibe valoraciones excelentes de forma constante. Según la información actual, abre las 24 horas. Si va en fin de semana, los senderos están más tranquilos entre las 7am y las 9am. Conviene evitar la franja de 2pm a 9pm, cuando suele llenarse. Para llegar, introduzca el código plus 4CPQ+8J8 en su aplicación de taxi o de mapas.
+description: El parque Zhetisu, en Astaná, es un parque urbano muy concurrido que recibe valoraciones excelentes de forma constante. Según la información publicada, abre las 24 horas.
+quickAnswer: El parque Zhetisu, en Astaná, es un parque urbano muy concurrido que recibe valoraciones excelentes de forma constante. Según la información publicada, abre las 24 horas. Si va en fin de semana, los senderos están más tranquilos entre las 7am y las 9am. Conviene evitar la franja de 2pm a 9pm, cuando suele llenarse. Para llegar, introduzca el código plus 4CPQ+8J8 en su aplicación de taxi o de mapas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el parque Zhetisu?
     a: En fin de semana, la franja más tranquila suele ser de 7am a 9am. Los sábados y domingos es mejor evitar el horario de 2pm a 9pm, que es cuando más gente suele haber.
   - q: ¿El parque Zhetisu abre por la noche?
-    a: Según Google, actualmente abre las 24 horas todos los días. No obstante, los horarios de los parques pueden variar según la temporada, así que antes de ir a última hora conviene consultar los avisos locales.
+    a: Según Google, abre las 24 horas todos los días. No obstante, los horarios de los parques pueden variar según la temporada, así que antes de ir a última hora conviene consultar los avisos locales.
   - q: ¿Cómo se llega al parque Zhetisu?
     a: Si quiere pedir un taxi, introduzca el código plus 4CPQ+8J8 en Yandex Go. En 2GIS, ese mismo código le servirá para consultar las líneas de autobús urbano y localizar las paradas más cercanas.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -36,7 +36,7 @@ La dirección es un código plus: **4CPQ+8J8, Astana 020000**. Es la forma más 
 
 Las horas más tranquilas son las de las mañanas de fin de semana, entre las 7am y las 9am. A esa hora pocos vecinos han salido de casa, los senderos están despejados y el sol, todavía bajo, ofrece una luz muy agradable para las fotos. En cambio, procure no llegar entre las 2pm y las 9pm del sábado o del domingo. En esa franja el parque suele estar en su momento de mayor afluencia: los bancos se llenan y las familias abarrotan los paseos principales.
 
-Según Google, el parque abre actualmente las 24 horas. Sin embargo, los horarios pueden cambiar con la temporada, así que consulte los avisos municipales si piensa pasear a altas horas de la noche.
+Según Google, el parque abre las 24 horas. Sin embargo, los horarios pueden cambiar con la temporada, así que consulte los avisos municipales si piensa pasear a altas horas de la noche.
 
 En Astaná, la estación del año influye más que la hora del día. Los inviernos son largos y de un frío intenso, y el viento barre esta ciudad levantada en plena estepa. En esos meses, el paseo por el parque se reduce a una salida breve y bien abrigada. Es a finales de la primavera y en verano, cuando las tardes conservan la luz durante horas, cuando el parque cobra vida.
 

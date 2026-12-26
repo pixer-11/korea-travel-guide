@@ -61,16 +61,16 @@ tags:
   - "viewpoint"
 quickAnswer: "Tegallalang Rice Terrace sits on Jl. Raya Tegallalang, roughly a 20–30 minute drive north of central Ubud, and the best time to go is 8am–10am, its quietest window every day of the week. Avoid weekends between 11am and 4pm, when crowds usually peak, and allow 1.5–2 hours to walk down into the valley and back up."
 faq:
-  - q: "When is the quietest time to visit Tegallalang Rice Terrace?"
-    a: "8am–10am is typically the quietest window on both weekdays and weekends. Avoid weekends between 11am and 4pm, the usual busiest period."
-  - q: "How far is Tegallalang from central Ubud?"
-    a: "It's roughly a 20–30 minute drive north on Jl. Raya Tegallalang. Most people go by hired driver, Grab/Gojek or scooter. Arrange your return ride in advance, since pickups can be scarce."
-  - q: "What are the opening hours?"
-    a: "At the moment it is open 8am–6pm every day. Hours can change with the season, so check before going late in the day."
-  - q: "Are the swings and donations included in the entry ticket?"
-    a: "No. The jungle swings and zip lines are run by private operators and charged separately. Farmers at some bridges also ask for small donations. Entry prices are posted at the gate."
-  - q: "How long should I spend there?"
-    a: "Allow 1.5–2 hours to walk down to the stream and back up, longer if you plan to use the swing or stop at a ridge café."
+  - q: When is the quietest time to visit Tegallalang Rice Terrace?
+    a: 8am–10am is typically the quietest window on both weekdays and weekends. Avoid weekends between 11am and 4pm, the usual busiest period.
+  - q: How far is Tegallalang from central Ubud?
+    a: It's roughly a 20–30 minute drive north on Jl. Raya Tegallalang. Most people go by hired driver, Grab/Gojek or scooter. Arrange your return ride in advance, since pickups can be scarce.
+  - q: What are the opening hours?
+    a: It is open 8am–6pm every day. Hours can change with the season, so check before going late in the day.
+  - q: Are the swings and donations included in the entry ticket?
+    a: No. The jungle swings and zip lines are run by private operators and charged separately. Farmers at some bridges also ask for small donations. Entry prices are posted at the gate.
+  - q: How long should I spend there?
+    a: Allow 1.5–2 hours to walk down to the stream and back up, longer if you plan to use the swing or stop at a ridge café.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
@@ -99,7 +99,7 @@ A loop down to the stream and back takes about an hour at a steady pace. Add tim
 
 The site is very popular, and from late morning the main paths fill with tour vans' worth of visitors and queues for the swings. The calmest stretch is 8am–10am, on weekdays and weekends alike. Try not to arrive between 11am and 4pm on a weekend: that's when the paths clog and every photo spot has a line.
 
-Currently it opens at 8am and closes at 6pm. Hours can shift with the season, so confirm before you set out for an evening visit. Arriving right at opening also means you climb back up before the midday heat, which matters on that final ascent.
+It opens at 8am and closes at 6pm. Hours can shift with the season, so confirm before you set out for an evening visit. Arriving right at opening also means you climb back up before the midday heat, which matters on that final ascent.
 
 How locals expect you to behave:
 

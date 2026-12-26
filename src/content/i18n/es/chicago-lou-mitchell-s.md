@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chicago-lou-mitchell-s
-srcHash: '5f0e3a377fae'
+srcHash: '876fb44c3621'
 title: 'Lou Mitchell''s: dónde comer en Chicago (4.6★)'
 description: En el 565 W Jackson Blvd, en el West Loop de Chicago y a pocos pasos de Union Station, Lou Mitchell's sirve desayunos y almuerzos desde 1923. Tiene una valoración de 4.6★ (4,991 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En el 565 W Jackson Blvd, en pleno West Loop de Chicago y a un corto paseo de Union Station, se encuentra Lou Mitchell's, un clásico diner que sirve desayunos y almuerzos desde 1923. Actualmente solo abre de miércoles a domingo. Entre semana empieza a servir a las 6am y el fin de semana a las 7am, y todos los días cierra a las 2pm. Los sábados y domingos hay mucha gente durante toda la franja de 7am–2pm, así que lo más sensato es ir una mañana de miércoles a viernes.
+quickAnswer: En el 565 W Jackson Blvd, en pleno West Loop de Chicago y a un corto paseo de Union Station, se encuentra Lou Mitchell's, un clásico diner que sirve desayunos y almuerzos desde 1923. Solo abre de miércoles a domingo. Entre semana empieza a servir a las 6am y el fin de semana a las 7am, y todos los días cierra a las 2pm. Los sábados y domingos hay mucha gente durante toda la franja de 7am–2pm, así que lo más sensato es ir una mañana de miércoles a viernes.
 faq:
   - q: ¿Cuándo hay menos gente en Lou Mitchell's?
     a: Durante todo el horario de 7am–2pm, el fin de semana es cuando más se llena. Si quiere ahorrarse la cola, evite el sábado y el domingo. Lo más recomendable suele ser ir una mañana de miércoles a viernes, una vez pasada la avalancha de trabajadores de las 6am.
   - q: ¿Qué días abre Lou Mitchell's?
-    a: Por ahora cierra los lunes y los martes. De miércoles a viernes abre de 6am–2pm, y los sábados y domingos, de 7am–2pm. Conviene comprobarlo antes de ir, ya que los horarios pueden cambiar.
+    a: Cierra los lunes y los martes. De miércoles a viernes abre de 6am–2pm, y los sábados y domingos, de 7am–2pm. Conviene comprobarlo antes de ir, ya que los horarios pueden cambiar.
   - q: ¿Cómo se llega a Lou Mitchell's?
     a: El local está en el 565 W Jackson Blvd, a unos cinco minutos a pie de Union Station. La parada Clinton de la línea Azul de la CTA queda unas cuadras al sur, y la Willis Tower está justo al otro lado del río.
   - q: ¿Hace falta reservar?
@@ -37,7 +37,7 @@ Las raciones son generosas. Entre dos personas que no tengan mucho apetito se pu
 
 ## Cómo afrontar la cola de Jackson Boulevard
 
-El horario marcará su mañana. De momento, el local cierra los lunes y los martes. Abre de 6am–2pm de miércoles a viernes, y de 7am–2pm los sábados y domingos. No deje el almuerzo para muy tarde, porque la cocina deja de servir a las 2pm todos los días de apertura.
+El horario marcará su mañana. El local cierra los lunes y los martes. Abre de 6am–2pm de miércoles a viernes, y de 7am–2pm los sábados y domingos. No deje el almuerzo para muy tarde, porque la cocina deja de servir a las 2pm todos los días de apertura.
 
 Según la afluencia habitual, el fin de semana es cuando más se llena, y eso durante toda la franja de 7am–2pm. Los sábados y domingos no hay ningún momento tranquilo que aprovechar, y la cola llega a salir por la puerta hasta la acera. Tendrá más suerte un día laborable. A las 6am, con la apertura, los trabajadores llenan la barra, pero las mesas suelen quedar libres enseguida.
 

@@ -55,38 +55,18 @@ place:
 tags:
   - luxor
   - Karnak Temple
-quickAnswer: >-
-  Karnak, on the east bank of Luxor about 3 km north of Luxor Temple, is a huge
-  temple complex: more than 200 structures grouped around the Temple of Amun-Ra
-  and its Great Hypostyle Hall. It currently opens 6am–5pm, and it is usually
-  quietest from 7am to 8am. Plan on 3–4 hours, and try to be inside before the
-  weekend coach crowds that tend to build between 9am and 1pm.
+quickAnswer: 'Karnak, on the east bank of Luxor about 3 km north of Luxor Temple, is a huge temple complex: more than 200 structures grouped around the Temple of Amun-Ra and its Great Hypostyle Hall. It opens 6am–5pm, and it is usually quietest from 7am to 8am. Plan on 3–4 hours, and try to be inside before the weekend coach crowds that tend to build between 9am and 1pm.'
 faq:
   - q: When is the quietest time to visit Karnak?
-    a: >-
-      It's usually calmest between 7am and 8am, on weekdays and weekends alike.
-      Try not to arrive between 9am and 1pm or 3pm and 4pm on weekends, which
-      are the busiest windows.
+    a: It's usually calmest between 7am and 8am, on weekdays and weekends alike. Try not to arrive between 9am and 1pm or 3pm and 4pm on weekends, which are the busiest windows.
   - q: What are Karnak's opening hours?
-    a: >-
-      At the moment it opens 6am–5pm. Hours change through the year and on some
-      holidays, so check the official Egyptian antiquities website for this
-      month's times.
+    a: It opens 6am–5pm. Hours change through the year and on some holidays, so check the official Egyptian antiquities website for this month's times.
   - q: How long do I need at Karnak?
-    a: >-
-      Allow 3–4 hours for the Precinct of Amun-Ra, including the Great Hypostyle
-      Hall, Hatshepsut's obelisk and the Sacred Lake. Add more time for the Open
-      Air Museum or the Temple of Khonsu.
+    a: Allow 3–4 hours for the Precinct of Amun-Ra, including the Great Hypostyle Hall, Hatshepsut's obelisk and the Sacred Lake. Add more time for the Open Air Museum or the Temple of Khonsu.
   - q: How do I get to Karnak from Luxor Temple?
-    a: >-
-      It's about 3 km north along the Nile Corniche on the east bank. Take a
-      taxi or calèche and agree the fare first, or walk part of the sphinx-lined
-      avenue between the two temples early in the day.
+    a: It's about 3 km north along the Nile Corniche on the east bank. Take a taxi or calèche and agree the fare first, or walk part of the sphinx-lined avenue between the two temples early in the day.
   - q: Is there shade at Karnak?
-    a: >-
-      Not much. The Hypostyle Hall and the gateways give some cover, but most of
-      the site is open stone. Bring plenty of water and a hat, and visit in the
-      morning.
+    a: Not much. The Hypostyle Hall and the gateways give some cover, but most of the site is open stone. Bring plenty of water and a hat, and visit in the morning.
 aiGenerated: true
 updatedDate: '2026-11-11'
 ---
@@ -117,7 +97,7 @@ To the south is the rectangular Sacred Lake, where priests purified themselves. 
 
 ## Beating the 9am coaches
 
-Timing matters more here than at almost any other site in Luxor. It's calmest from 7am to 8am on weekdays and weekends alike. At the moment the gates open at 6am, so arriving at opening gives you a quiet first hour in the Hypostyle Hall.
+Timing matters more here than at almost any other site in Luxor. It's calmest from 7am to 8am on weekdays and weekends alike. The gates open at 6am, so arriving at opening gives you a quiet first hour in the Hypostyle Hall.
 
 Try not to arrive between 9am and 1pm on weekends. That's when the tour groups fill the main axis. A second peak usually comes between 3pm and 4pm. Opening hours shift through the year, so check the official Egyptian antiquities website for this month's times before you go.
 

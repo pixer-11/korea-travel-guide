@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-hazrat-sultan-mosque
-srcHash: 'b4cb2c62a72d'
+srcHash: 'd705fbfe4017'
 title: 'Mezquita Hazrat Sultan: guía de viaje de Astaná (4.9★)'
 description: En Tauelsizdik Ave 48, en la orilla derecha de Astaná, se alza la mezquita Hazrat Sultan, a pocos minutos a pie de la plaza de la Independencia y del Palacio de la Paz y la Reconciliación. 4.9★ (9,645 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En Tauelsizdik Ave 48, en la orilla derecha de Astaná, se alza la mezquita Hazrat Sultan, a pocos minutos a pie de la plaza de la Independencia y del Palacio de la Paz y la Reconciliación. Para recorrer el interior bastan entre 45 minutos y una hora. Conviene vestir con recato y descalzarse en la puerta. Lo ideal es acudir entre dos rezos y evitar el mediodía del viernes, cuando la oración comunitaria llena la sala.
@@ -40,7 +40,7 @@ Esta mezquita, una de las mayores de Asia Central, sigue en pleno funcionamiento
 - **Evitar el mediodía del viernes.** La Jumu'ah, la oración comunitaria, reúne a la mayor concurrencia de la semana y no es momento para hacer turismo.
 - **Pedir permiso antes de fotografiar a las personas.** La arquitectura puede fotografiarse libremente; a los fieles, no.
 
-Google indica actualmente que la mezquita abre las 24 horas. Debe entenderse como una descripción del edificio, no como una invitación a presentarse a las 3 de la madrugada. Las horas de luz entre oraciones son las más adecuadas para los visitantes.
+Google indica que la mezquita abre las 24 horas. Debe entenderse como una descripción del edificio, no como una invitación a presentarse a las 3 de la madrugada. Las horas de luz entre oraciones son las más adecuadas para los visitantes.
 
 ## Cómo llegar a la avenida Tauelsizdik
 

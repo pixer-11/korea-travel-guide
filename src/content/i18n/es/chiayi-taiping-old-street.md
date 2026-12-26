@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-taiping-old-street
-srcHash: '4039ed722d24'
+srcHash: '8866b64aeef3'
 title: 'Calle Vieja de Taiping (Taiping Old Street): guía de viaje de Chiayi (4.2★)'
 description: 'En lo alto del municipio de Meishan, entre las colinas del condado de Chiayi, la aldea de Taiping alberga su célebre Calle Vieja, a la que se sube desde Meishan por la famosa carretera de las 36 Curvas. 4.2★ (10,002 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Calle Vieja de Taiping se encuentra en la aldea del mismo nombre, en lo alto del municipio de Meishan, entre las colinas del condado de Chiayi. Se llega por la famosa carretera de las 36 Curvas, que asciende desde Meishan. Este breve callejón de edificios de la época colonial japonesa y puestos de comida se complementa de forma natural con el cercano Puente Colgante de Taiping, así que conviene reservar media jornada para la excursión completa. Recibe muchos visitantes, sobre todo los fines de semana, por lo que lo mejor es llegar temprano y conducir con prudencia por la carretera de montaña.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a la Calle Vieja de Taiping desde la ciudad de Chiayi?
     a: Lo habitual es ir en coche o en moto atravesando el municipio de Meishan y subir después por la carretera de las 36 Curvas hasta la aldea de Taiping. El transporte público hacia las colinas es limitado, así que antes de salir consulte los horarios vigentes de los autobuses del condado de Chiayi o de las lanzaderas turísticas a Meishan y Taiping.
   - q: ¿La Calle Vieja de Taiping está abierta por la noche?
-    a: Se trata de una vía pública y, según Google, actualmente está abierta las 24 horas. Sin embargo, los puestos y las tiendas fijan su propio horario y muchos cierran al anochecer. Es durante el día cuando realmente hay algo que ver y comer.
+    a: Se trata de una vía pública y, según Google, está abierta las 24 horas. Sin embargo, los puestos y las tiendas fijan su propio horario y muchos cierran al anochecer. Es durante el día cuando realmente hay algo que ver y comer.
   - q: ¿El Puente Colgante de Taiping forma parte de la calle vieja?
     a: Está cerca, pero funciona de forma independiente. El puente tiene su propio horario y sus propias condiciones de acceso, y puede cerrar por mal tiempo. Antes de ir, consulte los horarios de este mes en la información turística oficial del condado de Chiayi.
   - q: ¿Cuánto tiempo conviene dedicar a Taiping?
@@ -28,7 +28,7 @@ La calle vieja es corta y se recorre a pie sin dificultad. La mayoría de los vi
 
 En la zona la calle se conoce como Calle Vieja de Taiping. Su carácter procede de los edificios levantados durante el periodo colonial japonés: fachadas bajas, detalles de madera y yeso y plantas bajas que se abren directamente al callejón. Hoy en día, la mayoría de ellos venden comida, té y recuerdos.
 
-La calle en sí no tiene puerta ni exige entrada. Puede recorrerse a cualquier hora y, según Google, actualmente está abierta las 24 horas. Ahora bien, eso solo vale para la vía pública. Cada puesto fija su propio horario, de modo que, si llega de noche, encontrará sobre todo persianas bajadas y una carretera de montaña silenciosa.
+La calle en sí no tiene puerta ni exige entrada. Puede recorrerse a cualquier hora y, según Google, está abierta las 24 horas. Ahora bien, eso solo vale para la vía pública. Cada puesto fija su propio horario, de modo que, si llega de noche, encontrará sobre todo persianas bajadas y una carretera de montaña silenciosa.
 
 Camine sin prisa hasta un extremo y vuelva. Por encima de los rótulos de las tiendas asoman los pisos superiores más antiguos, que pasan fácilmente desapercibidos cuando la atención se centra en la comida. Después, tome alguno de los senderos laterales para disfrutar de las vistas del valle.
 

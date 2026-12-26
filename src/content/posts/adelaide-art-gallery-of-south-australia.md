@@ -53,18 +53,18 @@ place:
 tags:
   - "adelaide"
   - "art gallery"
-quickAnswer: "The Art Gallery of South Australia sits at 490 North Terrace in Adelaide's city centre, beside the South Australian Museum and a short walk from the Botanic Garden. It currently opens 10am–5pm every day, and it's usually quietest from 10am–11am and 4pm–5pm, so try to avoid weekends between 12pm and 3pm. Allow two to three hours for the Australian and Aboriginal collections."
+quickAnswer: The Art Gallery of South Australia sits at 490 North Terrace in Adelaide's city centre, beside the South Australian Museum and a short walk from the Botanic Garden. It opens 10am–5pm every day, and it's usually quietest from 10am–11am and 4pm–5pm, so try to avoid weekends between 12pm and 3pm. Allow two to three hours for the Australian and Aboriginal collections.
 faq:
-  - q: "When is the quietest time to visit the Art Gallery of South Australia?"
-    a: "BestTime's forecast shows the quietest periods are 10am–11am and 4pm–5pm on both weekdays and weekends. Avoid weekends between 12pm and 3pm, when it's usually busiest."
-  - q: "How do I get to the Art Gallery of South Australia?"
-    a: "It's at 490 North Terrace, about a ten-minute walk north of Rundle Mall. The free city tram runs along North Terrace, and Adelaide Railway Station is roughly 15 minutes' walk west."
-  - q: "How long should I spend there?"
-    a: "Allow two to three hours to see the Australian and Aboriginal collections properly. Allow more if there's a special exhibition or Tarnanthi is on."
-  - q: "What are the opening hours?"
-    a: "It currently opens 10am–5pm daily. Hours can change for holidays and events, so check the official website before you go."
-  - q: "What else is nearby?"
-    a: "The South Australian Museum is next door. The State Library of South Australia is a short walk west, and the Adelaide Botanic Garden is at the eastern end of North Terrace."
+  - q: When is the quietest time to visit the Art Gallery of South Australia?
+    a: BestTime's forecast shows the quietest periods are 10am–11am and 4pm–5pm on both weekdays and weekends. Avoid weekends between 12pm and 3pm, when it's usually busiest.
+  - q: How do I get to the Art Gallery of South Australia?
+    a: It's at 490 North Terrace, about a ten-minute walk north of Rundle Mall. The free city tram runs along North Terrace, and Adelaide Railway Station is roughly 15 minutes' walk west.
+  - q: How long should I spend there?
+    a: Allow two to three hours to see the Australian and Aboriginal collections properly. Allow more if there's a special exhibition or Tarnanthi is on.
+  - q: What are the opening hours?
+    a: It opens 10am–5pm daily. Hours can change for holidays and events, so check the official website before you go.
+  - q: What else is nearby?
+    a: The South Australian Museum is next door. The State Library of South Australia is a short walk west, and the Adelaide Botanic Garden is at the eastern end of North Terrace.
 aiGenerated: true
 draft: false
 ---
@@ -112,7 +112,7 @@ The gallery's busy hours follow a clear pattern. BestTime's forecast puts the qu
 
 Try not to arrive on a weekend between **12pm and 3pm**. That's when foot traffic usually peaks, the popular rooms fill and ticketed exhibitions slow to a shuffle.
 
-Opening hours are currently 10am–5pm daily. Gallery hours can shift for public holidays and special events, so confirm on the official site on the day.
+Opening hours are 10am–5pm daily. Gallery hours can shift for public holidays and special events, so confirm on the official site on the day.
 
 ## Moving Through the Galleries
 

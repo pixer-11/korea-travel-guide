@@ -52,18 +52,18 @@ place:
 tags:
   - "monza"
   - "night view"
-quickAnswer: "The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. It currently opens 7:30am–12pm and 3pm–6pm, with a midday closure. Weekends are busiest from 9am–12pm and 3pm–6pm, so on a Saturday or Sunday the 7:30am opening is the calmer time to go."
+quickAnswer: The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. It opens 7:30am–12pm and 3pm–6pm, with a midday closure. Weekends are busiest from 9am–12pm and 3pm–6pm, so on a Saturday or Sunday the 7:30am opening is the calmer time to go.
 faq:
-  - q: "When is the quietest time to visit Monza Cathedral?"
-    a: "Weekends are typically busiest from 9am–12pm and 3pm–6pm. On a Saturday or Sunday, arrive when the church opens at 7:30am, before those busy hours begin. Weekdays are generally the easier choice."
-  - q: "Can I see the Iron Crown of Lombardy?"
-    a: "Yes. It's kept in the altar of Theodelinda's Chapel, and the chapel is normally seen on guided visits run with the cathedral museum. Book through the museum's official site, where current times and tickets are listed."
-  - q: "Is the cathedral open at lunchtime?"
-    a: "No. At the moment it opens 7:30am–12pm and 3pm–6pm and closes in between. Hours can change on holidays and feast days, so check before you go."
-  - q: "How do I get to the Duomo from Milan?"
-    a: "Take a regional or suburban train from Milano Centrale or Porta Garibaldi to Monza; the ride takes about 15 minutes. Then walk north along Via Italia to Piazza Duomo, which takes around 15 minutes."
-  - q: "How long should I spend there, and what's nearby?"
-    a: "Allow 30–45 minutes for the church, or about 1.5 hours if you add Theodelinda's Chapel and the treasury. The Arengario is a short walk away, and the Villa Reale and Parco di Monza are further north."
+  - q: When is the quietest time to visit Monza Cathedral?
+    a: Weekends are typically busiest from 9am–12pm and 3pm–6pm. On a Saturday or Sunday, arrive when the church opens at 7:30am, before those busy hours begin. Weekdays are generally the easier choice.
+  - q: Can I see the Iron Crown of Lombardy?
+    a: Yes. It's kept in the altar of Theodelinda's Chapel, and the chapel is normally seen on guided visits run with the cathedral museum. Book through the museum's official site, where current times and tickets are listed.
+  - q: Is the cathedral open at lunchtime?
+    a: No. It opens 7:30am–12pm and 3pm–6pm and closes in between. Hours can change on holidays and feast days, so check before you go.
+  - q: How do I get to the Duomo from Milan?
+    a: Take a regional or suburban train from Milano Centrale or Porta Garibaldi to Monza; the ride takes about 15 minutes. Then walk north along Via Italia to Piazza Duomo, which takes around 15 minutes.
+  - q: How long should I spend there, and what's nearby?
+    a: Allow 30–45 minutes for the church, or about 1.5 hours if you add Theodelinda's Chapel and the treasury. The Arengario is a short walk away, and the Villa Reale and Parco di Monza are further north.
 aiGenerated: true
 draft: false
 ---
@@ -104,7 +104,7 @@ Driving into the old centre is not practical because of the limited-traffic zone
 
 ## The Midday Gap and the Weekend Rush
 
-Plan around the lunch break. At the moment the church opens 7:30am–12pm, then closes until 3pm and reopens until 6pm. This split applies every day of the week. Arrive at 11:45 and you'll be walked straight back out.
+Plan around the lunch break. The church opens 7:30am–12pm, then closes until 3pm and reopens until 6pm. This split applies every day of the week. Arrive at 11:45 and you'll be walked straight back out.
 
 Weekends are the problem. Saturdays and Sundays are typically busiest from 9am–12pm and from 3pm–6pm, which is the whole of both opening blocks after the first 90 minutes. If a weekend is your only option, come at 7:30am, when weekend crowds have usually not built yet. A weekday is the more relaxed choice if you have one.
 

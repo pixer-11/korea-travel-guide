@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cafayate-bodega-vasija-secreta
-srcHash: '288bccf6f18b'
+srcHash: 'a16fc7c8a957'
 title: 'Bodega Vasija Secreta: guía de viaje de Cafayate (4.5★)'
 description: 'En la entrada norte de Cafayate, sobre la Ruta 40, se encuentra Bodega Vasija Secreta, una bodega de larga trayectoria en la provincia argentina de Salta, a poca distancia en taxi o bicicleta de la plaza del pueblo. 4.5★ (2,933 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la entrada norte de Cafayate, sobre la Ruta 40, se encuentra Bodega Vasija Secreta, una bodega de larga trayectoria en la provincia argentina de Salta. Desde la plaza del pueblo se llega en pocos minutos en taxi o bicicleta. Abre todos los días de 9:00 AM a 5:30 PM. Le conviene ir por la mañana para degustar un Torrontés antes de recorrer las demás bodegas de ese mismo tramo de la ruta.
@@ -36,7 +36,7 @@ Desde la ciudad de Salta, el viaje hacia el sur por la RN68, atravesando la Queb
 
 ## Una degustación sin aglomeraciones
 
-Actualmente la bodega abre todos los días de 9:00 AM a 5:30 PM, también los domingos. En un pueblo donde muchos comercios cierran a la hora de la siesta, es un detalle importante. El horario puede cambiar, así que compruébelo antes de salir.
+La bodega abre todos los días de 9:00 AM a 5:30 PM, también los domingos. En un pueblo donde muchos comercios cierran a la hora de la siesta, es un detalle importante. El horario puede cambiar, así que compruébelo antes de salir.
 
 - **Pida una *degustación*.** Empiece por el Torrontés, el blanco aromático por el que es conocido el valle de altura de Cafayate, y continúe luego con los tintos.
 - **Vaya temprano.** Si llega poco después de las 9:00 AM, normalmente se adelantará a las excursiones en minibús desde Salta, que alcanzan Cafayate más tarde.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: montreal-montreal-museum-of-fine-arts
-srcHash: 'c72c64f75cb2'
+srcHash: '004923d9edef'
 title: 'Museo de Bellas Artes de Montreal: guía de viaje (4.7★)'
 description: En plena Golden Square Mile de Montreal, sobre la Rue Sherbrooke Ouest, el Museo de Bellas Artes queda a pocos minutos a pie de la estación de metro Guy-Concordia, en la línea verde. Con una valoración de 4.7★ (17,999 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
-quickAnswer: En plena Golden Square Mile de Montreal, sobre la Rue Sherbrooke Ouest, se encuentra el Museo de Bellas Artes, a pocos minutos a pie de la estación de metro Guy-Concordia, en la línea verde. Conviene reservarle entre 2 y 4 horas. Entre semana, la franja más tranquila va de 10am a 11am. Los miércoles, día en que actualmente cierra a las 9pm, también hay calma de 5pm a 6pm. El fin de semana es mejor no llegar entre las 12pm y las 5pm.
+quickAnswer: En plena Golden Square Mile de Montreal, sobre la Rue Sherbrooke Ouest, se encuentra el Museo de Bellas Artes, a pocos minutos a pie de la estación de metro Guy-Concordia, en la línea verde. Conviene reservarle entre 2 y 4 horas. Entre semana, la franja más tranquila va de 10am a 11am. Los miércoles, día en que cierra a las 9pm, también hay calma de 5pm a 6pm. El fin de semana es mejor no llegar entre las 12pm y las 5pm.
 faq:
   - q: ¿Cuándo hay menos gente en el Museo de Bellas Artes de Montreal?
-    a: Entre semana, las franjas más tranquilas son de 10am a 11am y de 5pm a 6pm. Esta última solo es posible los miércoles, ya que ese día el museo abre actualmente hasta las 9pm. Los fines de semana, evite el intervalo de 12pm a 5pm, que es el de mayor afluencia.
+    a: Entre semana, las franjas más tranquilas son de 10am a 11am y de 5pm a 6pm. Esta última solo es posible los miércoles, ya que ese día el museo abre hasta las 9pm. Los fines de semana, evite el intervalo de 12pm a 5pm, que es el de mayor afluencia.
   - q: ¿Cuál es la estación de metro más cercana?
     a: La estación Guy-Concordia, de la línea verde, queda a unos cinco minutos a pie al sur del museo. Peel, en la misma línea, está a una distancia parecida.
   - q: ¿Abre el museo los lunes?
-    a: No. Actualmente los lunes permanece cerrado. De martes a domingo abre de 10am a 5pm, y los miércoles prolonga el horario hasta las 9pm. Como el horario varía en los días festivos, consulte la web oficial antes de ir.
+    a: No. Los lunes permanece cerrado. De martes a domingo abre de 10am a 5pm, y los miércoles prolonga el horario hasta las 9pm. Como el horario varía en los días festivos, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con unas tres horas se recorren las salas de arte quebequense y canadiense, además de otro pabellón. Si también quiere ver una gran exposición temporal, cuente con casi todo el día.
   - q: ¿Qué se puede visitar cerca?
@@ -48,7 +48,7 @@ A paso tranquilo, tres horas bastan para ver lo esencial. Si hay en cartel una g
 
 ## Los miércoles, de noche
 
-La apertura nocturna es la gran particularidad del horario. Por ahora, el museo abre de martes a domingo de 10am a 5pm y cierra los lunes. Los miércoles, en cambio, permanece abierto hasta las 9pm.
+La apertura nocturna es la gran particularidad del horario. El museo abre de martes a domingo de 10am a 5pm y cierra los lunes. Los miércoles, en cambio, permanece abierto hasta las 9pm.
 
 Esa tarde es el mejor momento de la semana. Según nuestros datos, la franja de 5pm a 6pm es una de las dos más tranquilas entre semana, y solo el horario del miércoles permite aprovecharla. Los oficinistas van llegando a medida que avanza la tarde, así que, si entra justo después de las 5pm, es probable que tenga las salas casi para usted durante el primer rato.
 

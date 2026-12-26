@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ulaanbaatar-national-museum-of-mongolia
-srcHash: '6a62874dd8b4'
+srcHash: '336fdbc32d3c'
 title: 'Museo Nacional de Mongolia: guía de viaje de Ulán Bator (4.4★)'
 description: 'En pleno centro de Ulán Bator, sobre la calle Travel (Juulchin), a una manzana de la esquina noroeste de la plaza Sükhbaatar, se alza el Museo Nacional de Mongolia. Valoración de 4.4★ (1,693 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A una manzana de la esquina noroeste de la plaza Sükhbaatar, en la calle Travel (Juulchin) del centro de Ulán Bator, se encuentra el Museo Nacional de Mongolia. Su recorrido arranca con las herramientas de la Edad de Piedra y continúa con el Imperio mongol y la vida nómada hasta llegar a la revolución democrática de 1990. La mayoría de los visitantes le dedica entre 1.5 y 2 horas. Abre actualmente de martes a domingo, de 9am–6pm, y cierra los lunes. Los fines de semana hay poca afluencia durante todo el horario de 9am–6pm.
+quickAnswer: A una manzana de la esquina noroeste de la plaza Sükhbaatar, en la calle Travel (Juulchin) del centro de Ulán Bator, se encuentra el Museo Nacional de Mongolia. Su recorrido arranca con las herramientas de la Edad de Piedra y continúa con el Imperio mongol y la vida nómada hasta llegar a la revolución democrática de 1990. La mayoría de los visitantes le dedica entre 1.5 y 2 horas. Abre de martes a domingo, de 9am–6pm, y cierra los lunes. Los fines de semana hay poca afluencia durante todo el horario de 9am–6pm.
 faq:
   - q: ¿Dónde está exactamente el Museo Nacional de Mongolia?
     a: Su dirección es Travel St 1 (calle Juulchin), distrito de Chingeltei, Ulaanbaatar 15160. Queda a una manzana de la esquina noroeste de la plaza Sükhbaatar, a un paseo cómodo desde la mayoría de los hoteles céntricos.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana hay poca gente durante todo el horario de apertura, de 9am–6pm. Si llega a las 9am un sábado o un domingo, tendrá más espacio en las concurridas salas de indumentaria.
   - q: ¿Qué días abre?
-    a: Actualmente abre de martes a domingo, de 9am–6pm, y cierra los lunes. Como el horario puede variar según la temporada y en días festivos, consulte la información oficial antes de ir.
+    a: Abre de martes a domingo, de 9am–6pm, y cierra los lunes. Como el horario puede variar según la temporada y en días festivos, consulte la información oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1.5 y 2 horas para recorrer las tres plantas. Si lo que más le interesa son los trajes tradicionales, las joyas o la historia del Imperio mongol, reserve algo más de tiempo.
   - q: ¿Se pueden hacer fotos?
@@ -56,7 +56,7 @@ Hable en voz baja cerca de los vigilantes y no toque los trajes. Muchos son teji
 
 ## Qué día elegir
 
-Actualmente el museo abre de martes a domingo, de 9am–6pm, y cierra los lunes. Asegúrese de que el lunes no sea su único día libre en la ciudad. Los horarios pueden variar según la temporada y en días festivos, por lo que conviene consultar la información oficial antes de ir.
+El museo abre de martes a domingo, de 9am–6pm, y cierra los lunes. Asegúrese de que el lunes no sea su único día libre en la ciudad. Los horarios pueden variar según la temporada y en días festivos, por lo que conviene consultar la información oficial antes de ir.
 
 El fin de semana es la opción más cómoda. Según los datos de afluencia, sábados y domingos son tranquilos durante todo el horario de 9am–6pm. Aun así, llegar a las 9am le permitirá disfrutar de las salas de indumentaria con más espacio. Entre al menos dos horas antes del cierre de las 6pm para no tener que recorrer con prisas las salas del siglo XX.
 

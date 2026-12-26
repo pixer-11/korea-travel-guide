@@ -60,16 +60,16 @@ tags:
   - "waterfront"
 quickAnswer: "Dock Sabena is a small Nile marina in Abu al-Rish Qibli, on the east bank just south of central Aswan, and Google lists it as open 24 hours. It's quietest between 7am and 10am on both weekdays and weekends. Avoid weekend evenings from 9pm to 11pm, when it's usually at its busiest."
 faq:
-  - q: "When is the quietest time to visit Dock Sabena?"
-    a: "It's usually quietest between 7am and 10am, on weekdays and weekends alike. The busiest stretch is weekend evenings from 9pm to 11pm, so avoid those hours if you can."
-  - q: "How do I get to Dock Sabena from central Aswan?"
-    a: "Take a taxi south from the Corniche to Abu al-Rish Qibli. Show the driver the address or the plus code 4V4X+9VQ, and agree the fare before you set off."
-  - q: "Is Dock Sabena open at night?"
-    a: "Google currently lists it as open 24 hours. In practice, access depends on the gate staff and on boat schedules, so carry your passport and know which boat you're going to."
-  - q: "What can I see near Dock Sabena?"
-    a: "Philae Temple, the Old Aswan Dam and the Unfinished Obelisk are all a short drive away. The Nubian Museum and the Corniche are back toward the city centre."
-  - q: "How long should I plan to spend there?"
-    a: "Allow 30 to 60 minutes if you're just watching the river or boarding a boat. Combine it with Philae or the Old Dam to fill a morning."
+  - q: When is the quietest time to visit Dock Sabena?
+    a: It's usually quietest between 7am and 10am, on weekdays and weekends alike. The busiest stretch is weekend evenings from 9pm to 11pm, so avoid those hours if you can.
+  - q: How do I get to Dock Sabena from central Aswan?
+    a: Take a taxi south from the Corniche to Abu al-Rish Qibli. Show the driver the address or the plus code 4V4X+9VQ, and agree the fare before you set off.
+  - q: Is Dock Sabena open at night?
+    a: Google lists it as open 24 hours. In practice, access depends on the gate staff and on boat schedules, so carry your passport and know which boat you're going to.
+  - q: What can I see near Dock Sabena?
+    a: Philae Temple, the Old Aswan Dam and the Unfinished Obelisk are all a short drive away. The Nubian Museum and the Corniche are back toward the city centre.
+  - q: How long should I plan to spend there?
+    a: Allow 30 to 60 minutes if you're just watching the river or boarding a boat. Combine it with Philae or the Old Dam to fill a morning.
 aiGenerated: true
 draft: false
 ---

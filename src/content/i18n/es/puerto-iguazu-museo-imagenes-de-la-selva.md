@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: puerto-iguazu-museo-imagenes-de-la-selva
-srcHash: 'e611f0c4acf9'
+srcHash: '36bb07647579'
 title: 'Museo Imágenes de la Selva: guía de viaje de Puerto Iguazú'
 description: En Puerto Iguazú (Argentina), el Museo Imágenes de la Selva es un museo pequeño y con pocas reseñas, dedicado a la selva misionera que rodea la ciudad.
-quickAnswer: En Puerto Iguazú (Argentina), el Museo Imágenes de la Selva es un museo pequeño y con pocas reseñas, dedicado a la selva misionera que rodea la ciudad. Actualmente abre todos los días, de 9am a 5pm. Lo ideal es reservarle una visita breve en una jornada que no vaya a dedicar por completo a las Cataratas del Iguazú.
+quickAnswer: En Puerto Iguazú (Argentina), el Museo Imágenes de la Selva es un museo pequeño y con pocas reseñas, dedicado a la selva misionera que rodea la ciudad. Abre todos los días, de 9am a 5pm. Lo ideal es reservarle una visita breve en una jornada que no vaya a dedicar por completo a las Cataratas del Iguazú.
 faq:
   - q: ¿Qué horario tiene el Museo Imágenes de la Selva?
-    a: Por ahora abre de lunes a domingo, de 9am a 5pm. Como los museos pequeños suelen modificar su horario en los días festivos, conviene consultarlo antes de ir.
+    a: Abre de lunes a domingo, de 9am a 5pm. Como los museos pequeños suelen modificar su horario en los días festivos, conviene consultarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Basta con alrededor de una hora. Así resulta fácil encajarlo junto a media jornada en las Cataratas del Iguazú, o bien el día de llegada o de salida.
   - q: ¿Suele haber mucha gente?
@@ -33,7 +33,7 @@ Más que la distancia, lo que cuenta es elegir bien el momento. Puerto Iguazú e
 Los mejores momentos para visitar el museo:
 
 - **El día de llegada o de salida**, cuando no da tiempo a recorrer el parque entero.
-- **La tarde que sigue a una mañana en las cataratas**. Como de momento cierra a las 5pm, procure llegar a media tarde como muy tarde.
+- **La tarde que sigue a una mañana en las cataratas**. Como cierra a las 5pm, procure llegar a media tarde como muy tarde.
 - **Un día de lluvia**, cuando los senderos al aire libre del parque resultan menos atractivos.
 
 Puede combinarlo con otras visitas en la orilla de la ciudad:

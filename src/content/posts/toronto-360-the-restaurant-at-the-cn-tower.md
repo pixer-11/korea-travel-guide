@@ -59,7 +59,7 @@ place:
 tags:
   - "toronto"
   - "CN Tower"
-quickAnswer: "360 The Restaurant at the CN Tower is a revolving restaurant 350 metres above downtown Toronto, at 290 Bremner Blvd next to Union Station. It serves regional Canadian food and currently opens 11:30am–10:30pm. Book ahead, and pick a weekday between 12pm and 4pm if you want the quietest room."
+quickAnswer: 360 The Restaurant at the CN Tower is a revolving restaurant 350 metres above downtown Toronto, at 290 Bremner Blvd next to Union Station. It serves regional Canadian food and opens 11:30am–10:30pm. Book ahead, and pick a weekday between 12pm and 4pm if you want the quietest room.
 faq:
   - q: "When is the quietest time to visit 360 The Restaurant?"
     a: "Weekdays between 12pm and 4pm are the calmest. Try not to book on weekends between 5pm and 10pm, which is the busiest window."

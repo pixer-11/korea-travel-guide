@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-princes-street-gardens
-srcHash: 'e98c6a84a36f'
+srcHash: 'ba0416bb0d88'
 title: 'Jardines de Princes Street: guía de viaje de Edimburgo (4.7★)'
 description: En pleno centro de Edimburgo, los Jardines de Princes Street (Princes Street Gardens) ocupan un largo valle verde entre Princes Street, en la Ciudad Nueva, y la roca sobre la que se alza el castillo, a pocos pasos de la estación de Waverley. Con 4.7★ (27,301 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno centro de Edimburgo, los Jardines de Princes Street (Princes Street Gardens) ocupan un largo valle verde entre Princes Street, en la Ciudad Nueva, y la Castle Rock, la roca que sostiene el castillo de Edimburgo. La estación de Waverley queda a pocos pasos. Las horas más tranquilas son de 7am–10am cualquier día y, entre semana, también de 8pm–9pm. Los fines de semana conviene evitar la franja de 12pm–8pm, cuando el césped se llena de gente.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a los Jardines de Princes Street?
     a: La estación de Waverley da directamente a los Jardines del Este, y el tranvía tiene paradas a lo largo de Princes Street. Desde la Ciudad Vieja, se puede bajar a pie por el Mound o por las escaleras situadas bajo el castillo.
   - q: ¿Cuál es el horario?
-    a: Actualmente las puertas abren de 7am–9:35pm, pero el horario varía según la estación y algunas zonas cierran durante los eventos. Antes de ir, consulte la web del Ayuntamiento de Edimburgo (City of Edinburgh Council).
+    a: Las puertas abren de 7am–9:35pm, pero el horario varía según la estación y algunas zonas cierran durante los eventos. Antes de ir, consulte la web del Ayuntamiento de Edimburgo (City of Edinburgh Council).
   - q: ¿Cuánto tiempo conviene dedicarles?
     a: Reserve 1–2 horas para recorrer los Jardines del Este y los del Oeste. Necesitará más tiempo si sube los 287 peldaños del monumento a Scott o visita la Scottish National Gallery, en el Mound.
   - q: ¿Qué hay cerca?
@@ -45,7 +45,7 @@ Este es uno de los espacios verdes más visitados de Escocia, de modo que el mom
 
 Los fines de semana, evite el horario de 12pm–8pm. Es el periodo de mayor afluencia: no queda un banco libre y el césped bajo el castillo se llena de gente de pícnic.
 
-Actualmente las puertas abren de 7am–9:35pm, aunque el horario del parque cambia según la estación. Consulte en la web del Ayuntamiento de Edimburgo (City of Edinburgh Council) el horario del mes en curso. En invierno, los Jardines del Este acogen el mercado navideño. Por Hogmanay, la Nochevieja escocesa, los Jardines del Oeste se convierten en recinto de conciertos con entrada, por lo que algunas zonas se cierran.
+Las puertas abren de 7am–9:35pm, aunque el horario del parque cambia según la estación. Consulte en la web del Ayuntamiento de Edimburgo (City of Edinburgh Council) el horario del mes en curso. En invierno, los Jardines del Este acogen el mercado navideño. Por Hogmanay, la Nochevieja escocesa, los Jardines del Oeste se convierten en recinto de conciertos con entrada, por lo que algunas zonas se cierran.
 
 ## Disfrutar de los jardines como un edimburgués
 

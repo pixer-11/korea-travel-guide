@@ -69,30 +69,15 @@ quickAnswer: >-
   7am–11am convoy rush is the time to avoid.
 faq:
   - q: How do I get to Abu Simbel Temples from Aswan?
-    a: >-
-      Most people take a road transfer, about 280 km and roughly 3.5–4 hours
-      each way, usually arranged through an Aswan hotel or agency. You can also
-      fly to Abu Simbel Airport, a short drive from the site, or arrive on a
-      Lake Nasser cruise.
+    a: Most people take a road transfer, about 280 km and roughly 3.5–4 hours each way, usually arranged through an Aswan hotel or agency. You can also fly to Abu Simbel Airport, a short drive from the site, or arrive on a Lake Nasser cruise.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays it's typically calmest from 3pm to 5pm. On weekends the
-      quieter window is 12pm to 5pm. Avoid 7am to 11am on weekends, when the
-      morning tour convoys usually arrive.
+    a: On weekdays it's typically calmest from 3pm to 5pm. On weekends the quieter window is 12pm to 5pm. Avoid 7am to 11am on weekends, when the morning tour convoys usually arrive.
   - q: What are the opening hours?
-    a: >-
-      At the moment the site opens 6am–5pm. Hours change with the season and on
-      some holidays, so check the official site before you travel.
+    a: The site opens 6am–5pm. Hours change with the season and on some holidays, so check the official site before you travel.
   - q: How long should I spend at the temples?
-    a: >-
-      Allow about two hours to see the Great Temple of Ramesses II and the Small
-      Temple of Nefertari without rushing. Add more time if you want to walk
-      down to the lakeshore for the full view.
+    a: Allow about two hours to see the Great Temple of Ramesses II and the Small Temple of Nefertari without rushing. Add more time if you want to walk down to the lakeshore for the full view.
   - q: When does the sun festival happen?
-    a: >-
-      Around 22 February and 22 October each year, the rising sun reaches the
-      inner sanctuary and lights three of the four seated statues. Those
-      mornings are far busier than a normal day.
+    a: Around 22 February and 22 October each year, the rising sun reaches the inner sanctuary and lights three of the four seated statues. Those mornings are far busier than a normal day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-09'
@@ -138,7 +123,7 @@ The faster option is a flight to Abu Simbel Airport, a short drive from the site
 
 The Aswan buses shape the whole day here. Try not to arrive between 7am and 11am on a weekend. That is the usual peak, and the doorway to the Great Temple gets jammed with groups.
 
-The site currently opens 6am–5pm. Hours shift with the season, so check the official site for this month's times.
+The site opens 6am–5pm. Hours shift with the season, so check the official site for this month's times.
 
 - **Weekdays:** usually calmest 3pm–5pm, when the day-trippers have left for Aswan.
 - **Weekends:** quieter from 12pm to 5pm.

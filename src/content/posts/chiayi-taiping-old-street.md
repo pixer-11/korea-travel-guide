@@ -30,16 +30,16 @@ tags:
   - "old quarter"
 quickAnswer: "Taiping Old Street sits in Taiping Village, high in Meishan Township in the Chiayi County hills. You reach it by the famous 36 Bends road up from Meishan. The short lane of Japanese colonial-era buildings and food stalls pairs naturally with the Taiping Suspension Bridge nearby, so give the whole outing half a day. It's well visited, especially at weekends, so the trick is to arrive early and drive the mountain road with care."
 faq:
-  - q: "How do I get to Taiping Old Street from Chiayi city?"
-    a: "The usual route is by car or scooter through Meishan Township, then up the 36 Bends road to Taiping Village. Public transport into the hills is limited. Check current Chiayi County bus or tourist shuttle timetables for Meishan and Taiping before you set off."
-  - q: "Is Taiping Old Street open at night?"
-    a: "The street is a public lane, and Google currently lists it as open 24 hours. Stalls and shops set their own hours, though, and many close after dark. Daytime is when there's actually something to see and eat."
-  - q: "Is the Taiping Suspension Bridge part of the old street?"
-    a: "It's nearby, but it runs separately. The bridge has its own hours and entry arrangements, and it can close for weather. Check the official Chiayi County tourism information for this month's times before you go."
-  - q: "How long should I spend at Taiping?"
-    a: "Two to three hours covers the old street, a snack stop and the suspension bridge. Add driving time up and down the 36 Bends, which most people combine with a stop in Meishan town."
-  - q: "Is it very crowded?"
-    a: "It's a popular day trip, particularly at weekends and on holidays. Arriving in the early morning usually makes parking and walking the lane easier."
+  - q: How do I get to Taiping Old Street from Chiayi city?
+    a: The usual route is by car or scooter through Meishan Township, then up the 36 Bends road to Taiping Village. Public transport into the hills is limited. Check current Chiayi County bus or tourist shuttle timetables for Meishan and Taiping before you set off.
+  - q: Is Taiping Old Street open at night?
+    a: The street is a public lane, and Google lists it as open 24 hours. Stalls and shops set their own hours, though, and many close after dark. Daytime is when there's actually something to see and eat.
+  - q: Is the Taiping Suspension Bridge part of the old street?
+    a: It's nearby, but it runs separately. The bridge has its own hours and entry arrangements, and it can close for weather. Check the official Chiayi County tourism information for this month's times before you go.
+  - q: How long should I spend at Taiping?
+    a: Two to three hours covers the old street, a snack stop and the suspension bridge. Add driving time up and down the 36 Bends, which most people combine with a stop in Meishan town.
+  - q: Is it very crowded?
+    a: It's a popular day trip, particularly at weekends and on holidays. Arriving in the early morning usually makes parking and walking the lane easier.
 aiGenerated: true
 draft: false
 photoless: true
@@ -54,7 +54,7 @@ The old street is short and walkable. Most people come for three things together
 
 The street is known locally as Taiping Old Street. Its character comes from buildings put up during the Japanese colonial period. You'll see low facades, timber and plaster details, and ground floors opening straight onto the lane. Today most of them sell food, tea and souvenirs.
 
-The street itself has no gate and no ticket. You can walk it any time, and Google currently lists it as open 24 hours. That only applies to the public lane, though. Each stall keeps its own hours, so arriving after dark mostly means shuttered fronts and a quiet mountain road.
+The street itself has no gate and no ticket. You can walk it any time, and Google lists it as open 24 hours. That only applies to the public lane, though. Each stall keeps its own hours, so arriving after dark mostly means shuttered fronts and a quiet mountain road.
 
 Walk to one end and back slowly. Look up above the shop signs at the older upper storeys, which are easy to miss when you're watching the food. Then step off onto the side paths for views down the valley.
 

@@ -64,16 +64,16 @@ tags:
   - "top attraction"
 quickAnswer: "Lovers Park in Astana is a small, well-rated public park on the city's Left Bank, a short walk from the Khan Shatyr tent. It is currently listed as open around the clock with no ticket. On weekends it's calmest between 7am and 11am, and busiest from 3pm to 9pm."
 faq:
-  - q: "When is the quietest time to visit Lovers Park in Astana?"
-    a: "On weekends it's calmest between 7am and 11am. Try to avoid 3pm to 9pm on Saturdays and Sundays, when the benches and photo spots are busiest."
-  - q: "How do I get to Lovers Park?"
-    a: "It's on the Left Bank, a few minutes' walk east of Khan Shatyr. Take a Yandex Go taxi using the Kazakh name Ғашықтар саябағы, the Russian Парк Влюблённых, or the plus code 4CJ5+JRJ. You can also walk west from Bayterek along Nurzhol Boulevard."
-  - q: "How long should I spend there?"
-    a: "A loop of the paths takes 30–45 minutes. It fits best as one stop on a half-day walk between Khan Shatyr and Bayterek."
-  - q: "Is it open at night?"
-    a: "Google currently lists it as open 24 hours, which suits an evening stroll. Opening can shift with seasons or city events, so check your map app before a very late visit."
-  - q: "What's the best season to go?"
-    a: "Late May to early September, when evenings are long and mild. Winter in Astana is severely cold and windy, so keep any winter visit short and combine it with indoor time at Khan Shatyr."
+  - q: When is the quietest time to visit Lovers Park in Astana?
+    a: On weekends it's calmest between 7am and 11am. Try to avoid 3pm to 9pm on Saturdays and Sundays, when the benches and photo spots are busiest.
+  - q: How do I get to Lovers Park?
+    a: It's on the Left Bank, a few minutes' walk east of Khan Shatyr. Take a Yandex Go taxi using the Kazakh name Ғашықтар саябағы, the Russian Парк Влюблённых, or the plus code 4CJ5+JRJ. You can also walk west from Bayterek along Nurzhol Boulevard.
+  - q: How long should I spend there?
+    a: A loop of the paths takes 30–45 minutes. It fits best as one stop on a half-day walk between Khan Shatyr and Bayterek.
+  - q: Is it open at night?
+    a: Google lists it as open 24 hours, which suits an evening stroll. Opening can shift with seasons or city events, so check your map app before a very late visit.
+  - q: What's the best season to go?
+    a: Late May to early September, when evenings are long and mild. Winter in Astana is severely cold and windy, so keep any winter visit short and combine it with indoor time at Khan Shatyr.
 aiGenerated: true
 draft: false
 ---
@@ -104,7 +104,7 @@ The romantic theme draws couples and, in season, wedding parties doing photo rou
 
 On weekends the calm window is 7am to 11am. In the morning you share the paths with dog walkers and joggers, and the light comes low across the boulevard. Avoid weekend afternoons if you want quiet. From 3pm to 9pm on Saturdays and Sundays the benches fill and the photo spots get queues.
 
-Google currently lists the park as open 24 hours. Opening patterns for public spaces can still shift with the seasons or city events, so a quick check with the city or your map app before a late-night visit is sensible.
+Google lists the park as open 24 hours. Opening patterns for public spaces can still shift with the seasons or city events, so a quick check with the city or your map app before a late-night visit is sensible.
 
 Season matters more than hour here. Astana is one of the coldest capitals in the world. January routinely sits well below freezing, and the steppe wind cuts across the open Left Bank. Late May to early September is the comfortable window. Long northern evenings mean daylight runs late in June.
 

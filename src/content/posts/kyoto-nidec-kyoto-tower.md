@@ -59,16 +59,16 @@ tags:
   - "viewpoint"
 quickAnswer: "Nidec Kyoto Tower stands directly across from Kyoto Station in Shimogyo Ward, and its observation deck at 100 metres is the quickest way to see the whole Kyoto basin in one sweep. Go between 10am and 12pm on weekdays, or 10am–11am at weekends, and avoid weekend afternoons from 1pm to 8pm, when it is usually busiest. Allow 45–90 minutes, and check the official site for this month's hours before you go."
 faq:
-  - q: "How do I get to Nidec Kyoto Tower from Kyoto Station?"
-    a: "Leave by the Karasuma Central Exit on the north side of Kyoto Station. The tower is directly opposite, across Shiokōji-dōri, about a two-minute walk. It's also beside the main city bus terminal and the Karasuma subway line's Kyoto Station stop."
-  - q: "When is the quietest time to visit?"
-    a: "It's usually calmest from 10am to 12pm on weekdays and from 10am to 11am at weekends. Try to avoid weekend afternoons and evenings from 1pm to 8pm, when it's typically busiest."
-  - q: "Is it open in the evening?"
-    a: "At the moment it opens 10am–9pm every day, so evening visits are possible. Observation deck hours change with the season and around holidays, so check the official site for current times and last entry."
-  - q: "How long should I spend at Kyoto Tower?"
-    a: "Plan on 45–90 minutes including the lift queue. That gives you time to walk the whole deck, use the binoculars and touch-screen guides, and pick out landmarks like Higashi Hongan-ji, Kiyomizu-dera and Tō-ji."
-  - q: "What is near Kyoto Tower?"
-    a: "Higashi Hongan-ji is about five minutes' walk north, and its Shōsei-en garden is a little further east. Nishi Hongan-ji and Tō-ji are also close by. Across the road, Kyoto Station has Kyoto Ramen Kōji and a rooftop terrace with a free, lower view."
+  - q: How do I get to Nidec Kyoto Tower from Kyoto Station?
+    a: Leave by the Karasuma Central Exit on the north side of Kyoto Station. The tower is directly opposite, across Shiokōji-dōri, about a two-minute walk. It's also beside the main city bus terminal and the Karasuma subway line's Kyoto Station stop.
+  - q: When is the quietest time to visit?
+    a: It's usually calmest from 10am to 12pm on weekdays and from 10am to 11am at weekends. Try to avoid weekend afternoons and evenings from 1pm to 8pm, when it's typically busiest.
+  - q: Is it open in the evening?
+    a: It opens 10am–9pm every day, so evening visits are possible. Observation deck hours change with the season and around holidays, so check the official site for current times and last entry.
+  - q: How long should I spend at Kyoto Tower?
+    a: Plan on 45–90 minutes including the lift queue. That gives you time to walk the whole deck, use the binoculars and touch-screen guides, and pick out landmarks like Higashi Hongan-ji, Kiyomizu-dera and Tō-ji.
+  - q: What is near Kyoto Tower?
+    a: Higashi Hongan-ji is about five minutes' walk north, and its Shōsei-en garden is a little further east. Nishi Hongan-ji and Tō-ji are also close by. Across the road, Kyoto Station has Kyoto Ramen Kōji and a rooftop terrace with a free, lower view.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'
@@ -106,7 +106,7 @@ That grid is the real lesson. From above you can see how Kyoto was laid out as a
 
 Crowds here follow a clear pattern. It's usually calmest from **10am to 12pm on weekdays** and **10am to 11am at weekends**. Weekend crowds usually build from **1pm to 8pm**. Turn up then and you will likely queue for the lift and wait your turn at the best windows.
 
-At the moment the tower opens 10am–9pm every day of the week. Observation decks change their hours with the season and around holidays, though, so check the official site for this month's times and the last entry.
+The tower opens 10am–9pm every day of the week. Observation decks change their hours with the season and around holidays, though, so check the official site for this month's times and the last entry.
 
 Sunset and the first hour of darkness are the most popular times. At night the street grid shows up in lines of lights, and the temple roofs turn into dark gaps between them. On a weekend, sunset falls inside the busy 1pm–8pm window. If dusk is what you want, a weekday evening is the better bet.
 

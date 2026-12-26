@@ -65,16 +65,16 @@ tags:
   - "night view"
 quickAnswer: "Lake Taupo Scenic Lookout is in Wharewaka, on the southern edge of Taupō, and it looks across New Zealand's largest lake toward the volcanoes of Tongariro National Park. It's open 24 hours, and the quietest times are usually 10am–11am on weekdays and 7am–9am or 8pm–11pm at weekends. Allow 15–30 minutes, or longer if you're waiting for the peaks to come out from behind cloud."
 faq:
-  - q: "When is the quietest time to visit Lake Taupo Scenic Lookout?"
-    a: "BestTime's forecast of typical visits puts the quietest weekday window at 10am–11am. At weekends it's quietest from 7am–9am and 8pm–11pm. Avoid 9am–3pm and 5pm–7pm on weekends, which are usually the busiest periods."
-  - q: "Where exactly is the lookout and how do I get there?"
-    a: "It's in Wharewaka, a lakeside suburb a few minutes' drive south of central Taupō, toward Five Mile Bay. Search for 'Lake Taupo Scenic Lookout' in a maps app and drive there; most visitors stop on the way to or from the road south toward Tūrangi."
-  - q: "Can I see the volcanoes from the lookout?"
-    a: "On clear days, yes. Ruapehu, Ngāuruhoe and Tongariro line up across the southern end of the lake. Cloud often hides them, and early mornings usually give the best chance of a clear view."
-  - q: "How long should I spend there?"
-    a: "Most people stay 15–30 minutes. Allow longer if you're waiting for cloud to lift off the mountains, or if you're adding Five Mile Bay beach just to the south."
-  - q: "Is the lookout open at night?"
-    a: "It's currently listed as open 24 hours, and weekend evenings from 8pm–11pm are among the quietest times. Bring a light and warm layers, because nights by the lake get cold."
+  - q: When is the quietest time to visit Lake Taupo Scenic Lookout?
+    a: BestTime's forecast of typical visits puts the quietest weekday window at 10am–11am. At weekends it's quietest from 7am–9am and 8pm–11pm. Avoid 9am–3pm and 5pm–7pm on weekends, which are usually the busiest periods.
+  - q: Where exactly is the lookout and how do I get there?
+    a: It's in Wharewaka, a lakeside suburb a few minutes' drive south of central Taupō, toward Five Mile Bay. Search for 'Lake Taupo Scenic Lookout' in a maps app and drive there; most visitors stop on the way to or from the road south toward Tūrangi.
+  - q: Can I see the volcanoes from the lookout?
+    a: On clear days, yes. Ruapehu, Ngāuruhoe and Tongariro line up across the southern end of the lake. Cloud often hides them, and early mornings usually give the best chance of a clear view.
+  - q: How long should I spend there?
+    a: Most people stay 15–30 minutes. Allow longer if you're waiting for cloud to lift off the mountains, or if you're adding Five Mile Bay beach just to the south.
+  - q: Is the lookout open at night?
+    a: It's listed as open 24 hours, and weekend evenings from 8pm–11pm are among the quietest times. Bring a light and warm layers, because nights by the lake get cold.
 aiGenerated: true
 draft: false
 ---
@@ -105,7 +105,7 @@ Most people arrive by car, often as a quick stop between the town and the road s
 
 ## When the lookout is quietest
 
-It's open 24 hours at the moment, so the clock never stops you, but the crowds can. BestTime's forecast of typical foot traffic puts the calmest weekday window at **10am–11am**. At weekends the quiet comes early or late: **7am–9am**, and again from **8pm–11pm**.
+It's open 24 hours, so the clock never stops you, but the crowds can. BestTime's forecast of typical foot traffic puts the calmest weekday window at **10am–11am**. At weekends the quiet comes early or late: **7am–9am**, and again from **8pm–11pm**.
 
 Weekends are when it fills up. Try not to arrive between **9am and 3pm** on a Saturday or Sunday, when day-trippers and road-trippers stop in a steady stream. The **5pm–7pm** weekend slot is busy too, as people pull in for evening light on their way back to town.
 

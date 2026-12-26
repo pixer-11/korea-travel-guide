@@ -64,16 +64,16 @@ tags:
   - "top attraction"
 quickAnswer: "Stanley Park is Vancouver's largest urban park. It sits at the tip of the downtown peninsula, past the West End, and a seawall of roughly 9 km loops right around it. Come between 7am and 10am on weekdays or 7am–9am on weekends to have the path mostly to yourself, and avoid weekend afternoons from 11am–8pm."
 faq:
-  - q: "When is the quietest time to visit Stanley Park?"
-    a: "On weekdays it's calmest 7am–10am and 9pm–10pm. On weekends, go 7am–9am. Avoid weekends between 11am and 8pm, which is the busiest stretch."
-  - q: "How long does it take to go around the Stanley Park seawall?"
-    a: "The loop is roughly 9 km. Walking it takes about 2.5–3 hours with stops, and cycling takes around an hour."
-  - q: "Which direction do you bike the seawall?"
-    a: "Cyclists and skaters must ride counter-clockwise, in the marked wheeled lane. Pedestrians use the separate inner path."
-  - q: "How do I get to Stanley Park without a car?"
-    a: "Walk 15–20 minutes from downtown along Georgia or Denman Street, or take TransLink bus 19 to Stanley Park Loop. Bike rentals cluster on Denman Street near the entrance."
-  - q: "What are the park's opening hours?"
-    a: "At the moment it's listed as open 6am–10pm. Attractions inside, like the Vancouver Aquarium, set their own seasonal hours, so check their official sites before going."
+  - q: When is the quietest time to visit Stanley Park?
+    a: On weekdays it's calmest 7am–10am and 9pm–10pm. On weekends, go 7am–9am. Avoid weekends between 11am and 8pm, which is the busiest stretch.
+  - q: How long does it take to go around the Stanley Park seawall?
+    a: The loop is roughly 9 km. Walking it takes about 2.5–3 hours with stops, and cycling takes around an hour.
+  - q: Which direction do you bike the seawall?
+    a: Cyclists and skaters must ride counter-clockwise, in the marked wheeled lane. Pedestrians use the separate inner path.
+  - q: How do I get to Stanley Park without a car?
+    a: Walk 15–20 minutes from downtown along Georgia or Denman Street, or take TransLink bus 19 to Stanley Park Loop. Bike rentals cluster on Denman Street near the entrance.
+  - q: What are the park's opening hours?
+    a: It's listed as open 6am–10pm. Attractions inside, like the Vancouver Aquarium, set their own seasonal hours, so check their official sites before going.
 aiGenerated: true
 draft: false
 ---
@@ -100,7 +100,7 @@ Walking the full loop takes about 2.5–3 hours with stops. By bike it takes aro
 
 From downtown you can walk in 15–20 minutes along Georgia Street or Denman Street. TransLink bus 19 runs from downtown into the park, ending at the Stanley Park Loop near the totem poles. Bike rental shops line Denman Street, a block from the entrance.
 
-Parking inside is pay-by-zone. The current rates are posted on the machines and on the Vancouver Park Board site. Park Drive runs counter-clockwise only. At the moment the park is open 6am–10pm. Seasonal hours for the aquarium, the concessions and the attractions inside are on their own official sites.
+Parking inside is pay-by-zone. The current rates are posted on the machines and on the Vancouver Park Board site. Park Drive runs counter-clockwise only. The park is open 6am–10pm. Seasonal hours for the aquarium, the concessions and the attractions inside are on their own official sites.
 
 ## Seawall rules and timing
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: makassar-gravity-sky-lounge
-srcHash: 'be65d57e68b9'
+srcHash: '6068456e5264'
 title: 'Gravity Sky Lounge: guía de viaje de Makassar (4.6★)'
 description: En pleno centro de Makassar, sobre la calle Jl. Ujung Pandang, se encuentra el lounge bar Gravity Sky Lounge, a poca distancia a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Tiene una valoración de 4.6★ (972 reseñas); aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la calle Jl. Ujung Pandang, en el centro de Makassar, se encuentra el lounge bar Gravity Sky Lounge, a pocos minutos a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Actualmente abre todos los días de 3pm a 1am. Las horas más tranquilas van de 3pm a 5pm, así que conviene llegar entonces para conseguir mesa sin agobios antes del atardecer. Los fines de semana, entre las 7pm y las 11pm, es mejor evitarlo, porque es cuando más gente hay.
+quickAnswer: En la calle Jl. Ujung Pandang, en el centro de Makassar, se encuentra el lounge bar Gravity Sky Lounge, a pocos minutos a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Abre todos los días de 3pm a 1am. Las horas más tranquilas van de 3pm a 5pm, así que conviene llegar entonces para conseguir mesa sin agobios antes del atardecer. Los fines de semana, entre las 7pm y las 11pm, es mejor evitarlo, porque es cuando más gente hay.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Gravity Sky Lounge?
     a: Por lo general, la franja más tranquila va de 3pm a 5pm, tanto entre semana como en fin de semana. La de más afluencia es de 7pm a 11pm los fines de semana.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 3pm a 1am todos los días de la semana. El horario puede variar, sobre todo durante el Ramadán y los días festivos, así que conviene comprobarlo antes de ir.
+    a: Abre de 3pm a 1am todos los días de la semana. El horario puede variar, sobre todo durante el Ramadán y los días festivos, así que conviene comprobarlo antes de ir.
   - q: ¿Cómo se llega a Gravity Sky Lounge?
     a: Se encuentra en Jl. Ujung Pandang No.8, en el centro de Makassar, a pocos minutos a pie del Fuerte Rotterdam. Lo más cómodo es ir en Grab o Gojek; desde el Aeropuerto Sultan Hasanuddin, calcule entre 30 y 45 minutos aproximadamente.
   - q: ¿Cuál es la mejor hora para ver el atardecer?
@@ -28,7 +28,7 @@ Además, sigue siendo un lugar poco conocido. Su valoración es alta, aunque pro
 
 ## Cuándo venir y cuándo no
 
-Aquí todo depende del momento. Actualmente el local abre a las 3pm y cierra a la 1am, los siete días de la semana. Como el horario puede cambiar, conviene comprobarlo antes de ir.
+Aquí todo depende del momento. El local abre a las 3pm y cierra a la 1am, los siete días de la semana. Como el horario puede cambiar, conviene comprobarlo antes de ir.
 
 La afluencia prevista sigue un patrón sencillo:
 

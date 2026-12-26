@@ -38,18 +38,18 @@ place:
 tags:
   - "akhaltsikhe"
   - "night view"
-quickAnswer: "Old Rabati is a restaurant at Tsikhisdziri 6 in Akhaltsikhe's Rabati quarter, on the street that runs along the foot of Rabati Castle. At the moment it opens from 8am to midnight every day, so you can eat there before or after a castle visit. Pair it with a walk through the fortress. Check the menu on site for what's being served and the current prices."
+quickAnswer: Old Rabati is a restaurant at Tsikhisdziri 6 in Akhaltsikhe's Rabati quarter, on the street that runs along the foot of Rabati Castle. It opens from 8am to midnight every day, so you can eat there before or after a castle visit. Pair it with a walk through the fortress. Check the menu on site for what's being served and the current prices.
 faq:
-  - q: "Where exactly is Old Rabati in Akhaltsikhe?"
-    a: "It's at Tsikhisdziri 6 in the Rabati quarter, on the street that runs along the foot of Rabati Castle. You can walk to it from the castle entrance."
-  - q: "What are Old Rabati's opening hours?"
-    a: "At the moment it opens 8am to midnight every day of the week. Hours can change, so check its current listing before a late visit."
-  - q: "How long should I allow for Rabati Castle and a meal?"
-    a: "Allow two to three hours for the castle grounds and the Samtskhe-Javakheti History Museum, plus a long meal afterwards. Georgian meals tend to be unhurried and shared, so an evening dinner can easily take two hours."
-  - q: "How do I get to Akhaltsikhe from Tbilisi or Borjomi?"
-    a: "Marshrutkas leave from Tbilisi's Didube station and take about three and a half hours. From Borjomi the trip takes around an hour. The castle is a short walk or taxi ride from Akhaltsikhe bus station."
-  - q: "What can I visit near Old Rabati?"
-    a: "Rabati Castle is right above it. The Vardzia cave monastery is about an hour and a half south, and Sapara Monastery is around 12 km southeast of town."
+  - q: Where exactly is Old Rabati in Akhaltsikhe?
+    a: It's at Tsikhisdziri 6 in the Rabati quarter, on the street that runs along the foot of Rabati Castle. You can walk to it from the castle entrance.
+  - q: What are Old Rabati's opening hours?
+    a: It opens 8am to midnight every day of the week. Hours can change, so check its current listing before a late visit.
+  - q: How long should I allow for Rabati Castle and a meal?
+    a: Allow two to three hours for the castle grounds and the Samtskhe-Javakheti History Museum, plus a long meal afterwards. Georgian meals tend to be unhurried and shared, so an evening dinner can easily take two hours.
+  - q: How do I get to Akhaltsikhe from Tbilisi or Borjomi?
+    a: Marshrutkas leave from Tbilisi's Didube station and take about three and a half hours. From Borjomi the trip takes around an hour. The castle is a short walk or taxi ride from Akhaltsikhe bus station.
+  - q: What can I visit near Old Rabati?
+    a: Rabati Castle is right above it. The Vardzia cave monastery is about an hour and a half south, and Sapara Monastery is around 12 km southeast of town.
 aiGenerated: true
 draft: false
 ---
@@ -76,7 +76,7 @@ The castle was heavily restored, and the result divides visitors: some love the 
 
 ## Supper at the foot of Tsikhisdziri
 
-This is where Old Rabati's long opening day matters. Currently it opens at 8am and stays open until midnight every day of the week. That gives you room to choose your own pace.
+This is where Old Rabati's long opening day matters. It opens at 8am and stays open until midnight every day of the week. That gives you room to choose your own pace.
 
 The castle grounds and museum keep their own schedules, and these change with the season. Check the castle's official listings before you plan around a particular closing time. The restaurant's late hours mean you won't miss dinner, even if you leave the ramparts late on a long summer evening.
 

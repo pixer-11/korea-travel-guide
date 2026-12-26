@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-mount-ainslie-lookout
-srcHash: '9a2106973293'
+srcHash: '341bcf208461'
 title: 'Mirador del monte Ainslie (Mount Ainslie Lookout): guía de viaje de Canberra (4.7★)'
 description: El mirador del monte Ainslie es el punto panorámico más conocido de Canberra. Se sube en coche por Mount Ainslie Drive, que termina en un aparcamiento junto a la cumbre, o a pie por el Kokoda Track Memorial Walk, que parte de detrás del Australian War Memorial. Con una valoración de 4.7★ (5,847 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador del monte Ainslie (Mount Ainslie Lookout) es el punto panorámico más conocido de Canberra. Puede llegar en coche por Mount Ainslie Drive, que desemboca en un aparcamiento situado en la misma cumbre, o a pie por el Kokoda Track Memorial Walk, que arranca detrás del Australian War Memorial. Los mejores momentos son el amanecer y el atardecer, cuando la perspectiva que baja en línea recta por Anzac Parade hasta Parliament House se ve con mayor nitidez. En coche bastan 30 minutos; si sube y baja andando, calcule unas dos horas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: El amanecer y el atardecer ofrecen la vista más nítida e impactante de Anzac Parade hasta Parliament House. También son muy apreciadas las vistas nocturnas de la ciudad iluminada. En marzo, durante el Canberra Balloon Spectacular, al alba pueden verse globos aerostáticos.
   - q: ¿El mirador está abierto de noche?
-    a: Según Google, actualmente abre las 24 horas. El acceso puede cambiar por obras en la carretera o por riesgo de incendio, de modo que conviene consultar ACT Parks antes de ir.
+    a: Según Google, abre las 24 horas. El acceso puede cambiar por obras en la carretera o por riesgo de incendio, de modo que conviene consultar ACT Parks antes de ir.
   - q: ¿Qué más hay cerca?
     a: El Australian War Memorial se encuentra al pie del sendero. Anzac Parade, el lago Burley Griffin y el triángulo parlamentario quedan a poca distancia en coche.
 ---

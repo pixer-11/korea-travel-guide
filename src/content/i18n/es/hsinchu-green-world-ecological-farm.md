@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-green-world-ecological-farm
-srcHash: '2e33538a0aec'
+srcHash: 'c161608f2595'
 title: 'Granja Ecológica Green World: guía de viaje de Hsinchu (4.5★)'
 description: En el municipio de Beipu, a unos 40–50 minutos en coche de la ciudad de Hsinchu, la Granja Ecológica Green World combina un amplio parque de fauna al aire libre con un jardín botánico. Con 4.5★ (31,145 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: A unos 40–50 minutos en coche de la ciudad de Hsinchu, en el municipio de Beipu, se extiende la Granja Ecológica Green World (Green World Ecological Farm), un amplio parque de fauna al aire libre que es también jardín botánico. Para ver los espectáculos con animales, recorrer los aviarios transitables y pasear por los senderos junto al lago conviene reservar entre 3 y 4 horas. Entre semana, de 9am a 5pm, el ambiente es bastante más tranquilo que los fines de semana, cuando la afluencia no deja de crecer a partir de las 10am.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Merece la pena combinar la visita con algún otro lugar cercano?
     a: Sí. A poca distancia en coche se encuentra la Calle Antigua de Beipu (Beipu Old Street), famosa por el té lei cha hakka y los pasteles de caqui, un complemento perfecto para la visita a la granja.
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información actual, la granja abre todos los días del año de 8:30am a 5:30pm. Aun así, compruebe el horario antes de ir, ya que puede variar según la temporada.
+    a: Según la información publicada, la granja abre todos los días del año de 8:30am a 5:30pm. Aun así, compruebe el horario antes de ir, ya que puede variar según la temporada.
 ---
 
 ## Por qué ir
@@ -43,7 +43,7 @@ Lleve calzado adecuado. Aunque los caminos están casi todos pavimentados, suben
 
 ## Cuándo ir
 
-La granja abre todos los días de 8:30am a 5:30pm y, por ahora, no figura ningún día de cierre semanal. Aun así, confírmelo antes de ponerse en camino, porque los horarios cambian según la temporada.
+La granja abre todos los días de 8:30am a 5:30pm y no figura ningún día de cierre semanal. Aun así, confírmelo antes de ponerse en camino, porque los horarios cambian según la temporada.
 
 Si busca espacio para moverse con holgura, lo mejor es ir entre semana: la tranquilidad se mantiene durante toda la franja de 9am–5pm. Los fines de semana la situación cambia por completo, ya que la afluencia crece sin parar desde las 10am y sigue siendo intensa toda la tarde, sobre todo en los festivos nacionales.
 

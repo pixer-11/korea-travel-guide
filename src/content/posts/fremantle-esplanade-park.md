@@ -32,14 +32,14 @@ place:
 tags:
   - fremantle
   - park
-quickAnswer: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel, a playground and a cafe. Google currently lists the park as open 24 hours. Give it an hour, longer if you combine it with Bathers Beach and the harbour.
+quickAnswer: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel, a playground and a cafe. Google lists the park as open 24 hours. Give it an hour, longer if you combine it with Bathers Beach and the harbour.
 faq:
   - q: Where exactly is Esplanade Park in Fremantle?
     a: On Marine Terrace, Fremantle WA 6160, between the town's West End and Fishing Boat Harbour. Bathers Beach and the Round House are a short walk away.
   - q: How do I get there from Perth?
     a: Take the train to Fremantle Station, the end of the line, then walk south through the town centre for roughly 10–15 minutes. Fremantle's free CAT buses also loop the centre.
   - q: Is the park open at night?
-    a: Google currently lists the park itself as open 24 hours. The observation wheel, cafe and playground keep their own hours, so check those separately.
+    a: Google lists the park itself as open 24 hours. The observation wheel, cafe and playground keep their own hours, so check those separately.
   - q: How long should I spend there?
     a: An hour covers a picnic or a wheel ride. Allow half a day if you add Fishing Boat Harbour, Bathers Beach, the Round House and the WA Shipwrecks Museum, all close by.
   - q: Is it good for kids?
@@ -72,7 +72,7 @@ The park fronts Marine Terrace, on the seaward side of Fremantle's old West End.
 - **On foot from the cafe strip:** South Terrace's Cappuccino Strip is a few blocks inland.
 
 ## Using the park well
-Google currently lists the park as open 24 hours. The wheel, cafe and playground run on their own schedules, so check them before planning a night ride. Ticket prices for the wheel are posted at the booth.
+Google lists the park as open 24 hours. The wheel, cafe and playground run on their own schedules, so check them before planning a night ride. Ticket prices for the wheel are posted at the booth.
 
 Expect a strong southwesterly sea breeze, the "Fremantle Doctor", on many summer afternoons. Come prepared:
 

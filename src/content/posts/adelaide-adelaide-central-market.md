@@ -45,40 +45,18 @@ place:
 tags:
   - adelaide
   - local market
-quickAnswer: >-
-  Adelaide Central Market sits at 44/60 Gouger St in Adelaide's CBD, beside
-  Chinatown and a short walk from Victoria Square, with 80+ vendors under one
-  roof. At the moment it trades Tuesday to Saturday: Friday runs late until 9pm,
-  Saturday wraps up at 3pm, and Monday and Sunday are closed. Allow 1–2 hours,
-  bring your own bags, and arrive early in the day if you want the stalls at
-  their fullest.
+quickAnswer: 'Adelaide Central Market sits at 44/60 Gouger St in Adelaide''s CBD, beside Chinatown and a short walk from Victoria Square, with 80+ vendors under one roof. It trades Tuesday to Saturday: Friday runs late until 9pm, Saturday wraps up at 3pm, and Monday and Sunday are closed. Allow 1–2 hours, bring your own bags, and arrive early in the day if you want the stalls at their fullest.'
 faq:
   - q: What days is Adelaide Central Market closed?
-    a: >-
-      Currently it is closed Monday and Sunday. It trades Tuesday 7am–5:30pm,
-      Wednesday and Thursday 9am–5:30pm, Friday 7am–9pm and Saturday 7am–3pm.
-      Public holidays can change these hours, so check the official site before
-      you go.
+    a: It is closed Monday and Sunday. It trades Tuesday 7am–5:30pm, Wednesday and Thursday 9am–5:30pm, Friday 7am–9pm and Saturday 7am–3pm. Public holidays can change these hours, so check the official site before you go.
   - q: How do I get to Adelaide Central Market by public transport?
-    a: >-
-      Take the Glenelg tram to the Victoria Square stop and walk a few minutes
-      west to Gouger Street. From most CBD hotels it's an easy walk on the flat
-      city grid.
+    a: Take the Glenelg tram to the Victoria Square stop and walk a few minutes west to Gouger Street. From most CBD hotels it's an easy walk on the flat city grid.
   - q: When is the best time to visit?
-    a: >-
-      Come early on Tuesday, Friday or Saturday, when it opens at 7am, to see
-      the stalls at their fullest. Friday is the only evening opening, until
-      9pm. Saturday closes at 3pm, so don't plan a late Saturday visit.
+    a: Come early on Tuesday, Friday or Saturday, when it opens at 7am, to see the stalls at their fullest. Friday is the only evening opening, until 9pm. Saturday closes at 3pm, so don't plan a late Saturday visit.
   - q: How long should I spend there?
-    a: >-
-      Allow about an hour to browse and up to two hours to eat and shop
-      properly. With Chinatown next door and Victoria Square nearby, it can
-      easily fill half a day.
+    a: Allow about an hour to browse and up to two hours to eat and shop properly. With Chinatown next door and Victoria Square nearby, it can easily fill half a day.
   - q: What's near Adelaide Central Market?
-    a: >-
-      Adelaide's Chinatown and the Moonta Street mall are right beside it.
-      Gouger Street's restaurant strip is out the front door, and Victoria
-      Square is a short walk east.
+    a: Adelaide's Chinatown and the Moonta Street mall are right beside it. Gouger Street's restaurant strip is out the front door, and Victoria Square is a short walk east.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-13'
@@ -94,7 +72,7 @@ The pleasure is in the variety. The editorial summary puts it plainly: organic f
 
 ## Reading the trading week
 
-The schedule catches visitors out. At the moment Google lists these hours:
+The schedule catches visitors out. Google lists these hours:
 
 - **Monday:** closed
 - **Tuesday:** 7am–5:30pm

@@ -55,7 +55,7 @@ faq:
   - q: How do I get to Kharkhorin from Ulaanbaatar?
     a: It's roughly 360km west, a full day's drive. Buses run from Ulaanbaatar's Dragon bus station, but most visitors come with a tour or a private driver and stay overnight.
   - q: What are the opening hours?
-    a: At the moment it opens 9am–6pm daily. Hours shift with the season, so confirm before you go.
+    a: It opens 9am–6pm daily. Hours shift with the season, so confirm before you go.
   - q: Is it still an active monastery?
     a: Yes. Monks hold services in Lavrin Süm. Walk clockwise, dress modestly and ask before taking photos inside.
 aiGenerated: true
@@ -82,7 +82,7 @@ Give yourself 1.5–2 hours. Add another hour if you also visit the Kharakhorum 
 
 Kharkhorin is roughly 360km west of Ulaanbaatar, a full day's drive on paved road. Buses leave from the capital's Dragon bus station. Most visitors come with a tour or a hired driver and stay overnight in a ger camp.
 
-At the moment the monastery is open 9am–6pm daily. Temple hours change with the season, so check before you plan around a late visit.
+The monastery is open 9am–6pm daily. Temple hours change with the season, so check before you plan around a late visit.
 
 Go when it opens. The quietest window is 9am–10am on both weekdays and weekends. Try not to arrive between 11am and 2pm on a weekend, when tour groups fill the small temple interiors. Summer brings the most visitors overall, and the steppe wind is cold for much of the rest of the year.
 

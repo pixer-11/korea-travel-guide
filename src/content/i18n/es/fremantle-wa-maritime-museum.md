@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fremantle-wa-maritime-museum
-srcHash: '2d5aba69a4d1'
+srcHash: 'aff86be976f6'
 title: 'Museo Marítimo de Australia Occidental (WA Maritime Museum): guía de viaje de Fremantle (4.5★)'
 description: En Fremantle, sobre el muelle Victoria (Victoria Quay) y frente a la desembocadura del río Swan, se alza el Museo Marítimo de Australia Occidental, a poca distancia a pie de la estación de tren. Con 4.5★ (3,628 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En Fremantle, sobre el muelle Victoria y frente a la desembocadura del río Swan, se alza el Museo Marítimo de Australia Occidental (WA Maritime Museum), a poca distancia a pie de la estación de tren de Fremantle. Calcule entre 2 y 3 horas. Más o menos la mitad del tiempo se va en las salas y en el Australia II, el yate que ganó la Copa América en 1983; el resto, en la visita guiada al submarino HMAS Ovens. Actualmente abre de 9:30am a 5pm, aunque conviene consultar en la web oficial los cierres por festivos y los horarios de las visitas.
+quickAnswer: En Fremantle, sobre el muelle Victoria y frente a la desembocadura del río Swan, se alza el Museo Marítimo de Australia Occidental (WA Maritime Museum), a poca distancia a pie de la estación de tren de Fremantle. Calcule entre 2 y 3 horas. Más o menos la mitad del tiempo se va en las salas y en el Australia II, el yate que ganó la Copa América en 1983; el resto, en la visita guiada al submarino HMAS Ovens. Abre de 9:30am a 5pm, aunque conviene consultar en la web oficial los cierres por festivos y los horarios de las visitas.
 faq:
   - q: ¿Cómo se llega al Museo Marítimo de Australia Occidental desde Perth?
     a: Desde Perth sale el tren de la línea de Fremantle, cuya última parada es la estación de Fremantle. Al bajar, camine hacia el oeste por el muelle Victoria durante unos 10–15 minutos. Junto al museo, en el propio muelle, también hay aparcamiento.
@@ -13,7 +13,7 @@ faq:
   - q: ¿La visita al submarino HMAS Ovens es apta para todo el mundo?
     a: No. El recorrido guiado atraviesa compartimentos estrechos, escotillas redondas y escalerillas, por lo que no se recomienda a personas con movilidad reducida ni a quienes sufran claustrofobia. Lleve calzado plano y cerrado, y cargue con lo mínimo posible.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de 9:30am a 5pm. Como el horario puede variar en festivos y según la época del año, antes de ir consulte en la web oficial tanto la apertura como los horarios de las visitas al submarino.
+    a: Abre todos los días de 9:30am a 5pm. Como el horario puede variar en festivos y según la época del año, antes de ir consulte en la web oficial tanto la apertura como los horarios de las visitas al submarino.
   - q: ¿Qué hay cerca del museo?
     a: A pocos minutos a pie se encuentran las Shipwreck Galleries, la Round House, la playa de Bathers Beach y el puerto pesquero (Fishing Boat Harbour). La antigua prisión de Fremantle queda algo más lejos, cuesta arriba. Del muelle Victoria zarpan los ferris a la isla de Rottnest.
 ---
@@ -60,7 +60,7 @@ El tiempo en Fremantle sigue una pauta. Las tardes de verano suele entrar una fu
 
 Por eso, en los meses de calor el museo es un buen plan de tarde. Aproveche la calma de la mañana para la playa o los paseos al aire libre, y entre en el museo cuando llegue la brisa. Los días despejados, sus grandes ventanales orientados al puerto permiten ver los barcos que entran y salen.
 
-Por ahora, el museo abre todos los días de la semana de 9:30am a 5pm. El horario puede variar en festivos y según la época del año, de modo que conviene consultar la web oficial antes de ir. La última visita al submarino sale bastante antes del cierre: si el Ovens es el motivo de su viaje, no llegue a última hora de la tarde.
+El museo abre todos los días de la semana de 9:30am a 5pm. El horario puede variar en festivos y según la época del año, de modo que conviene consultar la web oficial antes de ir. La última visita al submarino sale bastante antes del cierre: si el Ovens es el motivo de su viaje, no llegue a última hora de la tarde.
 
 ## Los Welcome Walls
 

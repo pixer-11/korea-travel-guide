@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tbilisi-dry-bridge-market
-srcHash: '1d35e3fda2c8'
+srcHash: '349c0f95c31b'
 title: 'Mercado del Puente Seco: guía de viaje de Tiflis (4.4★)'
 description: El mercado del Puente Seco (Dry Bridge Market) es el rastro al aire libre de Tiflis. Ocupa el propio Puente Seco (Mshrali Khidi), sus alrededores y el parque Dedaena, a pocos minutos a pie de la plaza de la Libertad. Tiene una valoración de 4.4★ con 10,424 reseñas. Aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: El mercado del Puente Seco (Dry Bridge Market) es el rastro al aire libre de Tiflis. Los puestos se reparten por el Puente Seco (Mshrali Khidi), sus alrededores y el parque Dedaena, a pocos minutos a pie de la plaza de la Libertad. Actualmente abre todos los días de 11:00 AM–6:00 PM. Entre las 11am y las 12pm hay menos gente, mientras que los fines de semana de 1pm a 6pm se concentra la mayor afluencia. Lo mejor es llegar a la hora de apertura.
+quickAnswer: El mercado del Puente Seco (Dry Bridge Market) es el rastro al aire libre de Tiflis. Los puestos se reparten por el Puente Seco (Mshrali Khidi), sus alrededores y el parque Dedaena, a pocos minutos a pie de la plaza de la Libertad. Abre todos los días de 11:00 AM–6:00 PM. Entre las 11am y las 12pm hay menos gente, mientras que los fines de semana de 1pm a 6pm se concentra la mayor afluencia. Lo mejor es llegar a la hora de apertura.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mercado del Puente Seco?
     a: De 11am a 12pm, tanto entre semana como en fin de semana. Conviene evitar los fines de semana de 1pm a 6pm, cuando hay más gente.
   - q: ¿Cómo se llega al mercado del Puente Seco?
     a: Tome la línea 1 del metro hasta la estación Plaza de la Libertad (Tavisupleba) y baje a pie hacia el río Kurá (Mtkvari). El paseo dura unos 15 minutos. Otra opción es llegar caminando por el paseo fluvial desde el Puente de la Paz.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de 11:00 AM–6:00 PM. Con mal tiempo o fuera de temporada puede haber menos puestos, así que le recomendamos comprobarlo antes de ir en invierno o en un día de lluvia.
+    a: Abre todos los días de 11:00 AM–6:00 PM. Con mal tiempo o fuera de temporada puede haber menos puestos, así que le recomendamos comprobarlo antes de ir en invierno o en un día de lluvia.
   - q: ¿Se puede pagar con tarjeta?
     a: En muy pocos casos. La mayoría de los vendedores exponen sobre mantas y mesas y cobran en efectivo, en laris georgianos. Regatear es lo habitual.
   - q: ¿Se pueden sacar antigüedades de Georgia?
@@ -50,7 +50,7 @@ Aquí se da por hecho que se regatea, aunque siempre en tono amable. Pregunte el
 
 ## Cómo evitar las aglomeraciones de la tarde
 
-Elegir bien la hora marca la diferencia. Actualmente el mercado abre todos los días de 11:00 AM–6:00 PM. Al tratarse de un mercado al aire libre, sin embargo, el tiempo y la época del año pueden reducir el número de puestos o hacer que los vendedores recojan antes. Si hace frío o llueve, compruébelo antes de salir.
+Elegir bien la hora marca la diferencia. El mercado abre todos los días de 11:00 AM–6:00 PM. Al tratarse de un mercado al aire libre, sin embargo, el tiempo y la época del año pueden reducir el número de puestos o hacer que los vendedores recojan antes. Si hace frío o llueve, compruébelo antes de salir.
 
 La franja más tranquila va de 11am a 12pm, tanto entre semana como en fin de semana. A esa hora hay espacio para moverse entre las mesas y los vendedores tienen tiempo para charlar. Procure no llegar un fin de semana entre las 1pm y las 6pm: es entonces cuando el puente se llena de gente y las mejores piezas ya suelen haber volado.
 

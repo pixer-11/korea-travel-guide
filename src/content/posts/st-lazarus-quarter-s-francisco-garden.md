@@ -36,18 +36,18 @@ place:
 tags:
   - "st. lazarus quarter"
   - "park"
-quickAnswer: "S. Francisco Garden is a small public garden on Estrada Nova in Macau's St. Lazarus Quarter, described as the city's oldest garden, with roots in the 1500s. It currently shows as open 24 hours and is free to walk into. It has a small library, a bar and a playground, so plan 30–60 minutes as a quiet break between the old-town sights."
+quickAnswer: S. Francisco Garden is a small public garden on Estrada Nova in Macau's St. Lazarus Quarter, described as the city's oldest garden, with roots in the 1500s. It shows as open 24 hours and is free to walk into. It has a small library, a bar and a playground, so plan 30–60 minutes as a quiet break between the old-town sights.
 faq:
-  - q: "Where exactly is S. Francisco Garden?"
-    a: "Its listed address is Estrada Nova, Macao, on the edge of the St. Lazarus Quarter on the Macau peninsula. Search for 'Jardim de S. Francisco', the Portuguese name, which taxi drivers recognise most readily."
-  - q: "Is S. Francisco Garden open at night?"
-    a: "Google currently lists the garden as open 24 hours. The library and bar inside run on their own, shorter hours, and park schedules can change for maintenance or holidays, so check on the day."
-  - q: "How long should I spend there?"
-    a: "Allow 30–60 minutes. It's a small garden, best treated as a shaded break while walking the St. Lazarus Quarter and the old town."
-  - q: "Is it good for families?"
-    a: "Yes. There's a playground, and the bar and small library give adults something to do while children play."
-  - q: "What's nearby?"
-    a: "The lanes of the St. Lazarus Quarter and the Church of St. Lazarus are close by. Senado Square and the Ruins of St. Paul's are within walking distance across the old town."
+  - q: Where exactly is S. Francisco Garden?
+    a: Its listed address is Estrada Nova, Macao, on the edge of the St. Lazarus Quarter on the Macau peninsula. Search for 'Jardim de S. Francisco', the Portuguese name, which taxi drivers recognise most readily.
+  - q: Is S. Francisco Garden open at night?
+    a: Google lists the garden as open 24 hours. The library and bar inside run on their own, shorter hours, and park schedules can change for maintenance or holidays, so check on the day.
+  - q: How long should I spend there?
+    a: Allow 30–60 minutes. It's a small garden, best treated as a shaded break while walking the St. Lazarus Quarter and the old town.
+  - q: Is it good for families?
+    a: Yes. There's a playground, and the bar and small library give adults something to do while children play.
+  - q: What's nearby?
+    a: The lanes of the St. Lazarus Quarter and the Church of St. Lazarus are close by. Senado Square and the Ruins of St. Paul's are within walking distance across the old town.
 aiGenerated: true
 draft: false
 ---
@@ -78,7 +78,7 @@ Practical pointers:
 
 This is a neighbourhood space first, so the etiquette is simple. Share benches and keep voices down near the library. The playground belongs to the children, so don't use it as a photo backdrop when kids are playing. Bins are provided; Macau enforces its littering rules.
 
-Google currently lists the garden as open 24 hours. Treat that as the gate, not the facilities. The library and bar each have shorter opening hours. Check their hours on the day before planning your visit around them. Park hours in Macau can also change for maintenance or public holidays.
+Google lists the garden as open 24 hours. Treat that as the gate, not the facilities. The library and bar each have shorter opening hours. Check their hours on the day before planning your visit around them. Park hours in Macau can also change for maintenance or public holidays.
 
 On payment: the bar is likely to take Macau patacas or Hong Kong dollars, which circulate side by side. Many small Macau businesses also take mobile payment such as MPay. Carry a little cash for small purchases anyway. Prices are posted at the counter, and tipping isn't expected.
 

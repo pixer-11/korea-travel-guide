@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paihia-bay-of-islands-vintage-railway
-srcHash: 'ae79aa771387'
+srcHash: '9521ee9f3147'
 title: 'Bay of Islands Vintage Railway: guía de viaje desde Paihia (4.6★)'
 description: 'El Bay of Islands Vintage Railway sale del número 102 de Gillies Street, en Kawakawa, a pocos minutos en coche de Paihia hacia el interior. Su fama se debe a que los trenes circulan por el centro mismo de la calle principal del pueblo. 4.6★ (558 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Bay of Islands Vintage Railway sale del número 102 de Gillies Street, en Kawakawa, a pocos minutos en coche de Paihia hacia el interior. Su fama se debe a que los trenes circulan por el centro mismo de la calle principal del pueblo. Actualmente el recinto abre de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm. Los trenes, sin embargo, tienen su propio horario de salidas, así que conviene consultar la web oficial del ferrocarril antes de ponerse en camino. Reserve media jornada y aproveche para conocer los baños Hundertwasser (Hundertwasser Toilets), que quedan a dos pasos.
+quickAnswer: El Bay of Islands Vintage Railway sale del número 102 de Gillies Street, en Kawakawa, a pocos minutos en coche de Paihia hacia el interior. Su fama se debe a que los trenes circulan por el centro mismo de la calle principal del pueblo. El recinto abre de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm. Los trenes, sin embargo, tienen su propio horario de salidas, así que conviene consultar la web oficial del ferrocarril antes de ponerse en camino. Reserve media jornada y aproveche para conocer los baños Hundertwasser (Hundertwasser Toilets), que quedan a dos pasos.
 faq:
   - q: ¿Cómo se llega al Bay of Islands Vintage Railway desde Paihia?
     a: Hay que conducir unos 20 minutos hacia el interior por la carretera estatal 11 (State Highway 11) hasta Kawakawa, donde enlaza con la carretera estatal 1 (State Highway 1). La estación se encuentra en el 102 de Gillies Street, la calle principal. Lo más práctico es ir en coche o contratar una excursión con recogida.
   - q: ¿Cuándo funciona el tren?
-    a: Actualmente el recinto abre de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm. Las salidas de los trenes siguen un horario aparte que puede variar según la temporada, por lo que es aconsejable consultar la web oficial el mismo día.
+    a: El recinto abre de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm. Las salidas de los trenes siguen un horario aparte que puede variar según la temporada, por lo que es aconsejable consultar la web oficial el mismo día.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: El trayecto en sí es breve. Si además quiere visitar los baños Hundertwasser y Te Hononga, a un corto paseo por Gillies Street, y las cercanas cuevas de gusanos luminosos de Kawiti (Kawiti Glowworm Caves), calcule media jornada.
   - q: ¿Suele haber mucha gente?
@@ -46,7 +46,7 @@ Otras formas de llegar:
 
 ## Cómo interpretar el horario antes de ir
 
-El horario de apertura de la estación no coincide con el de salida de los trenes. Actualmente, el recinto figura como abierto de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm; es decir, el fin de semana la jornada es más corta.
+El horario de apertura de la estación no coincide con el de salida de los trenes. El recinto figura como abierto de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm; es decir, el fin de semana la jornada es más corta.
 
 Las líneas históricas como esta suelen modificar sus días de servicio según la temporada. Además, los trayectos dependen de la disponibilidad de los equipos de voluntarios y del material rodante. En la web oficial del ferrocarril se publican los horarios de salida, las tarifas y los recorridos especiales. Consúltela el mismo día de la visita, no la semana anterior.
 

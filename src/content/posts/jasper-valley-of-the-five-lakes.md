@@ -75,7 +75,7 @@ A few things to sort before you leave town:
 - **Trail status:** the 2024 Jasper wildfire burned large areas of forest around the townsite. Check Parks Canada's trail conditions page for closures or changes before you drive out.
 - **Fuel and food:** buy both in Jasper. There's nothing to buy at the trailhead.
 
-Google currently lists the site as open 24 hours. That means the trail itself, though, not any staffed facility. Daylight and conditions decide when it's sensible to go.
+Google lists the site as open 24 hours. That means the trail itself, though, not any staffed facility. Daylight and conditions decide when it's sensible to go.
 
 ## Reading the colours
 

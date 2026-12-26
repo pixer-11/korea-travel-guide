@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bandung-vesper-sky-bar-lounge
-srcHash: '534962a1f55a'
+srcHash: 'aa4bf6496d53'
 title: 'Vesper Sky Bar & Lounge: guía de viaje de Bandung (4.5★)'
 description: Vesper Sky Bar & Lounge es un bar al aire libre situado en la azotea de un hotel de Jl. L. L. R.E. Martadinata. Con 4.5★ (383 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En el distrito de Bandung Wetan, sobre Jl. L. L. R.E. Martadinata (la popular Jalan Riau), se encuentra Vesper Sky Bar & Lounge, un bar al aire libre en una azotea que ofrece tapas y picoteo a la parrilla con vistas a la ciudad. Actualmente abre todos los días de 3pm a medianoche. Los momentos más tranquilos suelen ser de 3pm–4pm entre semana y de 3pm–7pm los fines de semana; la mayor afluencia se concentra de 8pm–9pm los fines de semana.
+quickAnswer: En el distrito de Bandung Wetan, sobre Jl. L. L. R.E. Martadinata (la popular Jalan Riau), se encuentra Vesper Sky Bar & Lounge, un bar al aire libre en una azotea que ofrece tapas y picoteo a la parrilla con vistas a la ciudad. Abre todos los días de 3pm a medianoche. Los momentos más tranquilos suelen ser de 3pm–4pm entre semana y de 3pm–7pm los fines de semana; la mayor afluencia se concentra de 8pm–9pm los fines de semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Vesper Sky Bar & Lounge?
     a: Por lo general, de 3pm–4pm entre semana y de 3pm–7pm los fines de semana. La hora punta llega los fines de semana de 8pm–9pm, así que, si desea conseguir un buen sitio, conviene no llegar en esa franja.
   - q: ¿Cuál es el horario de apertura?
-    a: Ahora mismo abre de 3pm a medianoche los siete días de la semana. Como los horarios pueden variar, le recomendamos confirmarlo con el hotel antes de desplazarse expresamente.
+    a: Abre de 3pm a medianoche los siete días de la semana. Como los horarios pueden variar, le recomendamos confirmarlo con el hotel antes de desplazarse expresamente.
   - q: ¿Es un buen sitio para ver la puesta de sol?
     a: Sí. En Bandung el sol se pone hacia las 6pm durante todo el año y el bar abre a las 3pm. Los fines de semana, la calma se prolonga hasta las 7pm, de modo que abarca el atardecer.
   - q: ¿Vesper es un restaurante o un bar?
@@ -36,7 +36,7 @@ Como el bar está dentro del hotel, se accede por el vestíbulo y se sube en asc
 
 ## La cita de las seis
 
-Por su cercanía al ecuador, en Bandung el sol se pone casi a la misma hora temprana durante todo el año, hacia las 6pm. Dado que el bar abre actualmente a las 3pm, dispone de una tarde larga y pausada para hacerse con un sitio antes de que cambie la luz.
+Por su cercanía al ecuador, en Bandung el sol se pone casi a la misma hora temprana durante todo el año, hacia las 6pm. Dado que el bar abre a las 3pm, dispone de una tarde larga y pausada para hacerse con un sitio antes de que cambie la luz.
 
 Aquí la afluencia juega a su favor. Entre semana, lo más tranquilo suele ser la franja de 3pm–4pm. Los fines de semana, la calma se mantiene de 3pm–7pm, así que un sábado o un domingo puede llegar a media tarde, contemplar el atardecer y seguir teniendo espacio de sobra.
 
@@ -78,4 +78,4 @@ Gracias a su ubicación, el bar se integra con facilidad en una jornada por el c
 - **Gedung Sate:** la sede del gobierno de Java Occidental, construida en los años veinte y reconocible por el remate en forma de brocheta de su tejado, está a un corto trayecto, en Jl. Diponegoro. Enfrente, el campo de Gasibu se llena de corredores y puestos de comida los domingos por la mañana.
 - **Jalan Braga:** la calle de época colonial más conocida de Bandung, con fachadas comerciales art déco y cafeterías, queda hacia el sur, en dirección al centro, y resulta ideal para pasear después del anochecer.
 
-Calcule entre una y dos horas en la azotea: tiempo suficiente para ver cómo cambia la luz, compartir unos cuantos platos y contemplar cómo se encienden las luces de la ciudad. Como de momento cierra a medianoche, al salir aún podrá bajar hasta Braga para tomar un café tardío.
+Calcule entre una y dos horas en la azotea: tiempo suficiente para ver cómo cambia la luz, compartir unos cuantos platos y contemplar cómo se encienden las luces de la ciudad. Como cierra a medianoche, al salir aún podrá bajar hasta Braga para tomar un café tardío.

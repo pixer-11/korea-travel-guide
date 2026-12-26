@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: glasgow-barras-market
-srcHash: '9436b186e32a'
+srcHash: 'fff68d8d1b67'
 title: 'Barras Market: guía de viaje de Glasgow (4.0★)'
 description: 'En el East End de Glasgow, sobre la Gallowgate, el Barras Market lleva décadas abriendo los fines de semana con su oferta de cachivaches, artículos vintage y antigüedades. 4.0★ (3,424 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el East End de Glasgow, sobre la Gallowgate, el Barras Market lleva décadas abriendo los fines de semana con su oferta de cachivaches, artículos vintage y antigüedades. En la actualidad funciona sábados y domingos de 10 a. m. a 4 p. m. y cierra de lunes a viernes, así que conviene organizar la visita en fin de semana y confirmar el horario antes de ir. Con una o dos horas basta; después puede seguir a pie hasta Glasgow Green. El museo People's Palace, en el parque, está cerrado, con la reapertura prevista para diciembre de 2029.
+quickAnswer: En el East End de Glasgow, sobre la Gallowgate, el Barras Market lleva décadas abriendo los fines de semana con su oferta de cachivaches, artículos vintage y antigüedades. Funciona sábados y domingos de 10 a. m. a 4 p. m. y cierra de lunes a viernes, así que conviene organizar la visita en fin de semana y confirmar el horario antes de ir. Con una o dos horas basta; después puede seguir a pie hasta Glasgow Green. El museo People's Palace, en el parque, está cerrado, con la reapertura prevista para diciembre de 2029.
 faq:
   - q: ¿Cuándo abre el Barras Market?
-    a: En la actualidad abre los sábados y domingos de 10 a. m. a 4 p. m. y cierra de lunes a viernes. Como el horario puede cambiar en torno a los festivos, conviene confirmarlo antes de ir.
+    a: Abre los sábados y domingos de 10 a. m. a 4 p. m. y cierra de lunes a viernes. Como el horario puede cambiar en torno a los festivos, conviene confirmarlo antes de ir.
   - q: ¿Cómo se llega al Barras Market?
     a: Se encuentra en 244 Gallowgate, a poca distancia a pie al este de Glasgow Cross. Las estaciones de tren de High Street y Argyle Street quedan a un paseo, y varias líneas de autobús recorren la Gallowgate. Los días de mercado hay poco aparcamiento en los alrededores.
   - q: ¿Se puede pagar con tarjeta en el Barras?
@@ -22,7 +22,7 @@ La ciudad cambia de tono en cuanto se cruza el portal en arco de la Gallowgate q
 
 ## Un mercado que solo existe los fines de semana
 
-Aquí lo más importante es el calendario. Por ahora, el Barras Market solo abre los sábados y domingos, de 10 a. m. a 4 p. m., y permanece cerrado de lunes a viernes. Quien se acerque un miércoles se encontrará con persianas bajadas y una calle vacía.
+Aquí lo más importante es el calendario. El Barras Market solo abre los sábados y domingos, de 10 a. m. a 4 p. m., y permanece cerrado de lunes a viernes. Quien se acerque un miércoles se encontrará con persianas bajadas y una calle vacía.
 
 Como el horario puede variar en festivos y según la época del año, es recomendable consultarlo antes de cruzar la ciudad. Dentro de esas horas de fin de semana, lo mejor suele desaparecer pronto. Si llega cerca de la apertura de las 10 a. m., podrá examinar las mesas antes de que los habituales se lleven las mejores piezas.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: luxor-ramesseum
-srcHash: '550ee859ca23'
+srcHash: 'c89b71501b80'
 title: 'Rameseum: guía de viaje de Luxor (4.7★)'
 description: En Al Qarna, en la orilla occidental de Luxor, se levanta el Rameseum, templo funerario de Ramsés II. Con una valoración de 4.7★ (969 reseñas), reunimos la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: 'En Al Qarna, en la orilla occidental de Luxor, se encuentra el Rameseum (Ramesseum), templo funerario de Ramsés II. Recibe muchos menos visitantes que el Valle de los Reyes y guarda dos tesoros: el coloso derribado que inspiró el «Ozymandias» de Shelley y los relieves de la batalla de Qadesh. Su horario actual es de 6am–5pm. Calcule entre 60–90 minutos de visita y evite los fines de semana de 10am a 3pm, que es cuando suele haber más gente.'
+quickAnswer: 'En Al Qarna, en la orilla occidental de Luxor, se encuentra el Rameseum (Ramesseum), templo funerario de Ramsés II. Recibe muchos menos visitantes que el Valle de los Reyes y guarda dos tesoros: el coloso derribado que inspiró el «Ozymandias» de Shelley y los relieves de la batalla de Qadesh. Su horario es de 6am–5pm. Calcule entre 60–90 minutos de visita y evite los fines de semana de 10am a 3pm, que es cuando suele haber más gente.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Rameseum?
     a: La previsión de afluencia no señala una franja concreta de calma. Sí indica que los fines de semana entre las 10am y las 3pm suele concentrarse más gente, así que conviene evitar esas horas. Si llega temprano, poco después de la apertura actual a las 6am, disfrutará de un aire más fresco y de una luz más favorable para los relieves.
@@ -66,7 +66,7 @@ De los guardas depende cuánto llegue a ver. El recinto está vigilado por guard
 
 Si prefiere recorrerlo solo, basta con un amable «la, shukran» («no, gracias»). Dígalo una vez, sonría y siga caminando. Por muy tentadora que sea la foto, no se suba a la estatua derribada ni a los pilares.
 
-La otra mitad del éxito está en el horario. Actualmente el recinto abre a las 6am y cierra a las 5pm. Como los horarios de los templos de Luxor varían según la temporada, consulte en la web oficial de antigüedades egipcias los de este mes. Procure no llegar en fin de semana entre las 10am y las 3pm, que es cuando suele haber más afluencia. A ello se suma un sol de mediodía implacable sobre la piedra al descubierto.
+La otra mitad del éxito está en el horario. El recinto abre a las 6am y cierra a las 5pm. Como los horarios de los templos de Luxor varían según la temporada, consulte en la web oficial de antigüedades egipcias los de este mes. Procure no llegar en fin de semana entre las 10am y las 3pm, que es cuando suele haber más afluencia. A ello se suma un sol de mediodía implacable sobre la piedra al descubierto.
 
 Lo más sencillo es ir temprano, antes de las 10am, cuando la luz rasante realza los relieves. Fuera de la sala hipóstila apenas hay sombra, así que lleve agua y sombrero. Calcule entre 60–90 minutos, o más si quiere leer con calma los muros de Qadesh.
 

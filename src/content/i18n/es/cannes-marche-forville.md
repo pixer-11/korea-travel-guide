@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cannes-marche-forville
-srcHash: 'ca333c8ebb71'
+srcHash: '836aeb314746'
 title: 'Marché Forville: guía de viaje de Cannes (4.4★)'
 description: A los pies de Le Suquet y a pocos minutos a pie del Puerto Viejo (Vieux Port), el Marché Forville es el principal mercado cubierto de alimentación de Cannes, con productos locales, flores, pescado y marisco, y quesos. Con 4.4★ (8,391 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
-quickAnswer: El principal mercado cubierto de alimentación de Cannes es el Marché Forville. Se encuentra a los pies de Le Suquet, a pocos minutos a pie del Puerto Viejo (Vieux Port), y en sus puestos se venden productos locales, flores, pescado y marisco, y quesos. Actualmente abre todos los días a las 8am. De martes a viernes cierra a las 12:30pm, los fines de semana a la 1:30pm y los lunes a las 4pm. Entre semana, la franja más tranquila va de 8am a 9am. Los fines de semana conviene no llegar entre las 10am y la 1pm.
+quickAnswer: El principal mercado cubierto de alimentación de Cannes es el Marché Forville. Se encuentra a los pies de Le Suquet, a pocos minutos a pie del Puerto Viejo (Vieux Port), y en sus puestos se venden productos locales, flores, pescado y marisco, y quesos. Abre todos los días a las 8am. De martes a viernes cierra a las 12:30pm, los fines de semana a la 1:30pm y los lunes a las 4pm. Entre semana, la franja más tranquila va de 8am a 9am. Los fines de semana conviene no llegar entre las 10am y la 1pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Marché Forville?
     a: Entre semana, el mercado está más tranquilo de 8am a 9am. Los lunes son el único día en que abre por la tarde, y entonces la franja de 1pm a 2pm también resulta sosegada. Los fines de semana es mejor evitar el intervalo de 10am a 1pm, que es cuando hay más gente.
   - q: ¿Qué horario tiene el Marché Forville?
-    a: Actualmente abre todos los días a las 8am. Cierra a las 12:30pm de martes a viernes, a la 1:30pm los sábados y domingos y a las 4pm los lunes. Como el horario puede variar, le recomendamos comprobarlo antes de ir.
+    a: Abre todos los días a las 8am. Cierra a las 12:30pm de martes a viernes, a la 1:30pm los sábados y domingos y a las 4pm los lunes. Como el horario puede variar, le recomendamos comprobarlo antes de ir.
   - q: ¿Cómo se llega al Marché Forville desde la estación de tren de Cannes?
     a: Basta con caminar hacia el oeste por el centro de la ciudad durante unos 10–15 minutos. El mercado está en la Rue du Marché Forville, a los pies de Le Suquet y justo por encima del Puerto Viejo.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -26,7 +26,7 @@ Las verduras, las frutas y las flores son las grandes protagonistas. A su alrede
 
 ## Cómo organizar la mañana
 
-Conviene planificar la visita en función de la hora de comer, porque es entonces cuando el mercado recoge. Este es el horario actual:
+Conviene planificar la visita en función de la hora de comer, porque es entonces cuando el mercado recoge. Este es el horario:
 
 - **Lunes:** 8am–4pm
 - **De martes a viernes:** 8am–12:30pm

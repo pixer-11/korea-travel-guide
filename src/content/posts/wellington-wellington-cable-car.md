@@ -69,16 +69,16 @@ tags:
   - "Wellington Cable Car"
 quickAnswer: "The Wellington Cable Car leaves from Cable Car Lane off 280 Lambton Quay in Wellington Central and climbs to Kelburn in about five minutes. At the top you get the harbour lookout, the Cable Car Museum and the gates of the Wellington Botanic Garden. It's quietest on weekdays from 8am–9am and from 7pm until closing. On weekends, ride before 11am or after 5pm and skip the 11am–5pm peak."
 faq:
-  - q: "Where do I catch the Wellington Cable Car?"
-    a: "The bottom terminal is in Cable Car Lane, off 280 Lambton Quay in Wellington Central. The lane is narrow and runs between shopfronts, so look for the Cable Car signage on Lambton Quay. The car runs up to Kelburn, where you'll find the lookout, the Cable Car Museum and the Botanic Garden."
-  - q: "When is the quietest time to ride?"
-    a: "On weekdays it's calmest from 8am–9am and from 7pm until closing, which is currently 8pm Monday to Thursday and 9pm on Friday. On weekends, go between 9am–11am or after 5pm. Avoid 11am–5pm on weekends, when queues build."
-  - q: "How long does the trip take?"
-    a: "The ride itself takes about five minutes. Allow 45 minutes for the ride and the lookout, or two to three hours if you visit the Cable Car Museum and walk down through the Botanic Garden."
-  - q: "Should I buy a return or ride one way?"
-    a: "Many visitors ride up and walk down through the Wellington Botanic Garden. It's downhill the whole way and takes 30–45 minutes, and you come out near Parliament in Thorndon. Current ticket types and fares are listed at the Lambton Quay terminal and on the official site."
-  - q: "What else is near the top station?"
-    a: "The Cable Car Museum is right beside the Kelburn terminal. Space Place at Carter Observatory and the Wellington Botanic Garden are a short walk away. The Lady Norwood Rose Garden and Bolton Street Cemetery are on the walk back down to the city."
+  - q: Where do I catch the Wellington Cable Car?
+    a: The bottom terminal is in Cable Car Lane, off 280 Lambton Quay in Wellington Central. The lane is narrow and runs between shopfronts, so look for the Cable Car signage on Lambton Quay. The car runs up to Kelburn, where you'll find the lookout, the Cable Car Museum and the Botanic Garden.
+  - q: When is the quietest time to ride?
+    a: On weekdays it's calmest from 8am–9am and from 7pm until closing, which is 8pm Monday to Thursday and 9pm on Friday. On weekends, go between 9am–11am or after 5pm. Avoid 11am–5pm on weekends, when queues build.
+  - q: How long does the trip take?
+    a: The ride itself takes about five minutes. Allow 45 minutes for the ride and the lookout, or two to three hours if you visit the Cable Car Museum and walk down through the Botanic Garden.
+  - q: Should I buy a return or ride one way?
+    a: Many visitors ride up and walk down through the Wellington Botanic Garden. It's downhill the whole way and takes 30–45 minutes, and you come out near Parliament in Thorndon. Current ticket types and fares are listed at the Lambton Quay terminal and on the official site.
+  - q: What else is near the top station?
+    a: The Cable Car Museum is right beside the Kelburn terminal. Space Place at Carter Observatory and the Wellington Botanic Garden are a short walk away. The Lady Norwood Rose Garden and Bolton Street Cemetery are on the walk back down to the city.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -133,8 +133,8 @@ At an easy pace the walk takes 30–45 minutes. You come out near Parliament and
 
 The ride is very popular with visitors, and on fine weekends the line at the bottom station can stretch down Cable Car Lane. The fix is timing:
 
-- **Weekdays:** quietest from 8am–9am and 7pm–9pm. From Monday to Thursday the car currently stops at 8pm, so the evening window is really 7pm–8pm. Friday runs until 9pm.
-- **Weekends:** quietest from 9am–11am and 5pm–9pm. Avoid 11am–5pm, when the queues form. On Sundays the car currently finishes at 7pm, so the late window is 5pm–7pm.
+- **Weekdays:** quietest from 8am–9am and 7pm–9pm. From Monday to Thursday the car stops at 8pm, so the evening window is really 7pm–8pm. Friday runs until 9pm.
+- **Weekends:** quietest from 9am–11am and 5pm–9pm. Avoid 11am–5pm, when the queues form. On Sundays the car finishes at 7pm, so the late window is 5pm–7pm.
 
 Buy your ticket at the Lambton Quay terminal before you join the boarding line. Check the official Wellington Cable Car site for current fares and payment options; regular riders tap on with a transport card. If you plan to walk down, ask for a single.
 

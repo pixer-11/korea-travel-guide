@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: melbourne-old-melbourne-gaol
-srcHash: '233d207bffac'
+srcHash: 'd5cd9c24cf45'
 title: 'Antigua cárcel de Melbourne (Old Melbourne Gaol): guía de viaje (4.5★)'
 description: En el 377 de Russell St, en pleno centro de Melbourne y a poca distancia de la estación Melbourne Central, se encuentra la antigua cárcel de Melbourne (Old Melbourne Gaol). Con una valoración de 4.5★ (3,835 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: La antigua cárcel de Melbourne (Old Melbourne Gaol) se encuentra en el 377 de Russell St, en el centro de la ciudad (CBD), a pocos minutos a pie de la estación Melbourne Central. Este museo penitenciario de piedra azul fue el escenario de la ejecución de Ned Kelly, ahorcado en 1880, y puede recorrerse por libre o con guía. Actualmente abre de 10am–5pm. Entre semana, la franja más tranquila es de 4pm–5pm; los fines de semana, de 10am–11am o de 3pm–5pm. Conviene evitar los fines de semana entre las 12pm y las 3pm.
+quickAnswer: La antigua cárcel de Melbourne (Old Melbourne Gaol) se encuentra en el 377 de Russell St, en el centro de la ciudad (CBD), a pocos minutos a pie de la estación Melbourne Central. Este museo penitenciario de piedra azul fue el escenario de la ejecución de Ned Kelly, ahorcado en 1880, y puede recorrerse por libre o con guía. Abre de 10am–5pm. Entre semana, la franja más tranquila es de 4pm–5pm; los fines de semana, de 10am–11am o de 3pm–5pm. Conviene evitar los fines de semana entre las 12pm y las 3pm.
 faq:
   - q: ¿Cuál es el mejor momento para visitar la antigua cárcel de Melbourne sin aglomeraciones?
     a: 'Entre semana, la hora más tranquila va de 4pm a 5pm. Los fines de semana hay dos franjas despejadas: de 10am–11am y de 3pm–5pm. Es mejor evitar los fines de semana entre las 12pm y las 3pm, cuando las estrechas pasarelas de las celdas se llenan de gente.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hace falta para la visita?
     a: Calcule unas dos horas para recorrer el pabellón de celdas de tres plantas, las exposiciones sobre Ned Kelly con sus máscaras mortuorias y la comisaría contigua, la City Watch House.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am–5pm. Como el horario puede variar según la temporada y en días festivos, consulte la web del National Trust of Australia (Victoria) antes de ir.
+    a: Abre todos los días de 10am–5pm. Como el horario puede variar según la temporada y en días festivos, consulte la web del National Trust of Australia (Victoria) antes de ir.
   - q: ¿Qué hay para ver en los alrededores?
     a: A pocos minutos a pie hacia el oeste por La Trobe Street se encuentra la Biblioteca Estatal de Victoria (State Library Victoria), donde se expone la armadura de Ned Kelly. También quedan cerca el centro comercial Melbourne Central y el antiguo Tribunal de Magistrados (Magistrates' Court). El mercado Queen Victoria está a un corto trayecto en dirección noroeste.
 ---

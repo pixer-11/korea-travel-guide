@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tskaltubo-prometheus-cave-natural-monument
-srcHash: '0b74c6eb53ca'
+srcHash: 'afe3f17d9131'
 title: 'Monumento Natural Cueva de Prometeo: guía de viaje de Tskaltubo'
 description: Junto a la aldea de Kumistavi, a pocos minutos en coche de Tskaltubo y a unos 20 km al noroeste de Kutaisi, se encuentra el Monumento Natural Cueva de Prometeo. Con una valoración de 4.6★ (13,898 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: 'El Monumento Natural Cueva de Prometeo se encuentra junto a la aldea de Kumistavi, a pocos minutos en coche de Tskaltubo y a unos 20 km al noroeste de Kutaisi. Solo se accede con visita guiada: durante aproximadamente una hora se recorren senderos iluminados y escaleras entre estalactitas, estalagmitas y grandes salas bañadas por luces LED de colores. Actualmente abre de 10am a 5pm. Como el horario varía según la temporada, conviene consultar la web oficial y apuntarse a las primeras visitas del día para adelantarse a los grupos que llegan en autocar.'
+quickAnswer: 'El Monumento Natural Cueva de Prometeo se encuentra junto a la aldea de Kumistavi, a pocos minutos en coche de Tskaltubo y a unos 20 km al noroeste de Kutaisi. Solo se accede con visita guiada: durante aproximadamente una hora se recorren senderos iluminados y escaleras entre estalactitas, estalagmitas y grandes salas bañadas por luces LED de colores. Abre de 10am a 5pm. Como el horario varía según la temporada, conviene consultar la web oficial y apuntarse a las primeras visitas del día para adelantarse a los grupos que llegan en autocar.'
 faq:
   - q: ¿Cómo se llega a la Cueva de Prometeo desde Kutaisi?
     a: En taxi o con Bolt, el trayecto desde Kutaisi dura aproximadamente media hora. Si quiere ahorrar, tome una marshrutka de Kutaisi a Tskaltubo y, desde allí, un taxi corto hasta la cueva, situada junto a la aldea de Kumistavi. Algunos microbuses llegan más cerca; pregunte en la estación de autobuses de Kutaisi.
   - q: ¿Cuánto dura la visita a la Cueva de Prometeo?
     a: Cuente con aproximadamente una hora bajo tierra. La visita guiada recorre más de un kilómetro de senderos iluminados y escaleras. A ese tiempo hay que sumar la compra de las entradas, el traslado de vuelta a la entrada y el paseo en barca, si está en funcionamiento.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente la cueva abre de 10am a 5pm. Las áreas protegidas de Georgia modifican su horario según la temporada, así que consulte la web oficial de la Agencia de Áreas Protegidas antes de ir. Llegar a la hora de apertura es la mejor forma de adelantarse a los grupos organizados.
+    a: La cueva abre de 10am a 5pm. Las áreas protegidas de Georgia modifican su horario según la temporada, así que consulte la web oficial de la Agencia de Áreas Protegidas antes de ir. Llegar a la hora de apertura es la mejor forma de adelantarse a los grupos organizados.
   - q: ¿Se puede hacer un paseo en barca dentro de la cueva?
     a: Al final del recorrido se ofrece un paseo opcional en barca por el río subterráneo. Depende del nivel del agua y de la temporada, y se vende aparte, así que pregunte en la taquilla al llegar.
   - q: ¿Qué ropa conviene llevar?
@@ -64,7 +64,7 @@ Como la visita termina a cierta distancia del punto de partida, cuente con un br
 
 Se trata de uno de los espacios naturales más visitados del oeste de Georgia, así que no estará solo.
 
-- **Llegue a la hora de apertura.** Las excursiones de un día desde Kutaisi y otros lugares más lejanos suelen llegar a media mañana o más tarde. Actualmente las primeras visitas salen a partir de las 10am, y estar en la taquilla a esa hora es la mejor manera de conseguir un grupo reducido.
+- **Llegue a la hora de apertura.** Las excursiones de un día desde Kutaisi y otros lugares más lejanos suelen llegar a media mañana o más tarde. Las primeras visitas salen a partir de las 10am, y estar en la taquilla a esa hora es la mejor manera de conseguir un grupo reducido.
 - **Compre las entradas en el centro de visitantes.** No se permite entrar por libre: las entradas corresponden a visitas en grupo con horario fijo. Los precios vigentes figuran en la taquilla y en la web oficial de la Agencia de Áreas Protegidas.
 - **Pida la visita en su idioma.** Hay recorridos en georgiano, inglés y ruso. Si la prefiere en inglés, indíquelo al comprar la entrada, ya que quizá tenga que esperar un poco al siguiente grupo en ese idioma.
 - **No toque las formaciones.** La grasa de la piel impide que sigan creciendo, y los guías le llamarán la atención si alarga la mano. No se salga del sendero.
@@ -72,7 +72,7 @@ Se trata de uno de los espacios naturales más visitados del oeste de Georgia, a
 - **Lleve una prenda de abrigo y calzado que agarre bien.** Bajo tierra hace fresco y hay humedad incluso en julio, cuando en el exterior Imericia puede alcanzar temperaturas muy altas.
 - **Lleve algunos laris encima.** Le servirán para taxis, marshrutkas y puestos de carretera. Deje organizado el viaje de vuelta antes de bajar.
 
-El horario actual es de 10am a 5pm, aunque, como en la mayoría de las áreas protegidas de Georgia, cambia a lo largo del año. Si piensa ir a última hora de la tarde, consulte antes la web oficial.
+El horario es de 10am a 5pm, aunque, como en la mayoría de las áreas protegidas de Georgia, cambia a lo largo del año. Si piensa ir a última hora de la tarde, consulte antes la web oficial.
 
 ## Cómo combinarla con Sataplia y Kutaisi
 

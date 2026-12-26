@@ -40,18 +40,18 @@ place:
 tags:
   - "akhaltsikhe"
   - "museum"
-quickAnswer: "The Samtskhe-Javakheti History Museum sits inside the restored Rabati Castle complex in Akhaltsikhe. It covers the region from Bronze Age finds to the Jakeli rulers and the Ottoman centuries. At the moment it opens Tuesday to Sunday, 10am–6pm, and closes on Mondays, so allow 1–1.5 hours and pair it with a walk around Rabati's walls."
+quickAnswer: The Samtskhe-Javakheti History Museum sits inside the restored Rabati Castle complex in Akhaltsikhe. It covers the region from Bronze Age finds to the Jakeli rulers and the Ottoman centuries. It opens Tuesday to Sunday, 10am–6pm, and closes on Mondays, so allow 1–1.5 hours and pair it with a walk around Rabati's walls.
 faq:
-  - q: "Where exactly is the Samtskhe-Javakheti History Museum?"
-    a: "It is inside the Rabati Castle complex in Akhaltsikhe, on raised ground above the Potskhovi River. The map address is JXRG+V9V, but searching for Rabati Castle is the easiest way to find it."
-  - q: "Is the museum open on Mondays?"
-    a: "No. At the moment it is closed on Monday and open Tuesday to Sunday, 10am–6pm. Hours can change with the season and on holidays, so check the official listing before you go."
-  - q: "How long should I spend there?"
-    a: "Plan on about an hour for the galleries, or up to 90 minutes if you read closely. Add another one to two hours for the rest of Rabati: the ramparts, the citadel and the Ahmed Pasha mosque courtyard."
-  - q: "How do I get to Akhaltsikhe from Tbilisi?"
-    a: "Marshrutkas leave from Didube bus station in Tbilisi and take roughly three to four hours. Many travellers stop in Borjomi on the way, which is less than an hour from Akhaltsikhe."
-  - q: "What else is nearby?"
-    a: "Inside the complex there are the Rabati walls, citadel and mosque. Sapara Monastery is a short drive out of town. Vardzia's cave monastery is about an hour and a half south and makes an easy day trip from Akhaltsikhe."
+  - q: Where exactly is the Samtskhe-Javakheti History Museum?
+    a: It is inside the Rabati Castle complex in Akhaltsikhe, on raised ground above the Potskhovi River. The map address is JXRG+V9V, but searching for Rabati Castle is the easiest way to find it.
+  - q: Is the museum open on Mondays?
+    a: No. It is closed on Monday and open Tuesday to Sunday, 10am–6pm. Hours can change with the season and on holidays, so check the official listing before you go.
+  - q: How long should I spend there?
+    a: 'Plan on about an hour for the galleries, or up to 90 minutes if you read closely. Add another one to two hours for the rest of Rabati: the ramparts, the citadel and the Ahmed Pasha mosque courtyard.'
+  - q: How do I get to Akhaltsikhe from Tbilisi?
+    a: Marshrutkas leave from Didube bus station in Tbilisi and take roughly three to four hours. Many travellers stop in Borjomi on the way, which is less than an hour from Akhaltsikhe.
+  - q: What else is nearby?
+    a: Inside the complex there are the Rabati walls, citadel and mosque. Sapara Monastery is a short drive out of town. Vardzia's cave monastery is about an hour and a half south and makes an easy day trip from Akhaltsikhe.
 aiGenerated: true
 draft: false
 ---
@@ -82,7 +82,7 @@ Labelling and translation can be uneven in regional Georgian museums. A little b
 
 ## Timing your visit around the castle
 
-There is one rule to remember: Mondays are out. At the moment the museum is closed on Monday and open 10am–6pm every other day. Museum hours in Georgia can shift with the season and on public holidays. Check the official Rabati or museum listing in the week you travel.
+There is one rule to remember: Mondays are out. The museum is closed on Monday and open 10am–6pm every other day. Museum hours in Georgia can shift with the season and on public holidays. Check the official Rabati or museum listing in the week you travel.
 
 The galleries take about an hour, or 90 minutes if you read closely. Add another hour or two for the ramparts, the mosque courtyard and the citadel. Do the museum first, while you are fresh, then climb the walls. The views from the ramparts over the town and river make a good finish.
 

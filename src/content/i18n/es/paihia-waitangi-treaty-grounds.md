@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: paihia-waitangi-treaty-grounds
-srcHash: 'e268b72cbde3'
+srcHash: 'ff7176b66ecb'
 title: 'Terrenos del Tratado de Waitangi: guía de viaje de Paihia (4.7★)'
 description: Al norte de Paihia, en la Bahía de las Islas, se encuentran los Terrenos del Tratado de Waitangi, a unos 30 minutos a pie por el paseo marítimo tras cruzar el puente del río Waitangi. Con una valoración de 4.7★ (4,217 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Los Terrenos del Tratado de Waitangi (Waitangi Treaty Grounds) quedan justo al norte de Paihia, en la Bahía de las Islas. Desde el centro se llega en unos 30 minutos caminando junto al mar y cruzando el puente del río Waitangi. Aquí se firmó por primera vez el Tratado de Waitangi, el 6 de febrero de 1840. Reserve entre tres y cuatro horas para recorrer los dos museos, la Casa del Tratado, la casa de reuniones tallada y la gran canoa ceremonial. El horario actual es de 9am–5pm, aunque varía a lo largo del año, así que conviene consultar en la web oficial el de este mes.
+quickAnswer: Los Terrenos del Tratado de Waitangi (Waitangi Treaty Grounds) quedan justo al norte de Paihia, en la Bahía de las Islas. Desde el centro se llega en unos 30 minutos caminando junto al mar y cruzando el puente del río Waitangi. Aquí se firmó por primera vez el Tratado de Waitangi, el 6 de febrero de 1840. Reserve entre tres y cuatro horas para recorrer los dos museos, la Casa del Tratado, la casa de reuniones tallada y la gran canoa ceremonial. El horario es de 9am–5pm, aunque varía a lo largo del año, así que conviene consultar en la web oficial el de este mes.
 faq:
   - q: ¿Cómo se llega a los Terrenos del Tratado de Waitangi desde Paihia?
     a: Desde el muelle de Paihia, camine hacia el norte por el paseo marítimo de Marsden Road. Tras cruzar el puente del río Waitangi, suba por Tau Henare Drive. Son unos 2km y se tarda aproximadamente media hora. Quien vaya en coche dispone de aparcamiento junto al centro de visitantes.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Calcule entre tres y cuatro horas. Ese tiempo basta para ver el Museo Te Kōngahu, hacer la visita guiada, asistir al espectáculo cultural y conocer la Casa del Tratado y la canoa. Si añade el museo Te Rau Aroha, puede ocupar sin problema buena parte del día.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 9am–5pm. Como el horario cambia según la época del año y en determinadas fechas señaladas, consulte la web oficial de los Terrenos del Tratado de Waitangi antes de ir.
+    a: Abre de 9am–5pm. Como el horario cambia según la época del año y en determinadas fechas señaladas, consulte la web oficial de los Terrenos del Tratado de Waitangi antes de ir.
   - q: ¿Merece la pena ir el Día de Waitangi?
     a: Sí, siempre que le interese presenciar los actos conmemorativos nacionales y ver la canoa Ngātokimatawhaorua navegando por la bahía el 6 de febrero. Habrá muchísima gente y discursos. Si prefiere recorrer los museos con calma, elija otro día.
   - q: ¿Qué más se puede ver en los alrededores?

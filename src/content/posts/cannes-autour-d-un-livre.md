@@ -41,18 +41,18 @@ place:
 tags:
   - "cannes"
   - "bookshop"
-quickAnswer: "Autour d'un livre... is an independent bookshop at 17 Rue Jean Jaures in central Cannes, on the same street as Cannes train station and one block north of Rue d'Antibes. It currently opens Tuesday to Saturday with a lunch break from 12:30 to 1:30pm, Monday afternoons only, and stays closed on Sunday. Give yourself 30–45 minutes and pair it with a walk west towards Marché Forville and Le Suquet."
+quickAnswer: Autour d'un livre... is an independent bookshop at 17 Rue Jean Jaures in central Cannes, on the same street as Cannes train station and one block north of Rue d'Antibes. It opens Tuesday to Saturday with a lunch break from 12:30 to 1:30pm, Monday afternoons only, and stays closed on Sunday. Give yourself 30–45 minutes and pair it with a walk west towards Marché Forville and Le Suquet.
 faq:
-  - q: "Where exactly is Autour d'un livre... in Cannes?"
-    a: "It's at 17 Rue Jean Jaures, 06400 Cannes. That's the street in front of Gare de Cannes, one block north of Rue d'Antibes and a short walk from the Croisette."
-  - q: "What are the opening hours?"
-    a: "Currently it's open Tuesday to Saturday from 10am to 12:30pm and 1:30 to 6:30pm, on Monday from 2 to 6:30pm, and closed on Sunday. It shuts for lunch, so don't plan to visit between 12:30 and 1:30pm. Check the current listing before you go."
-  - q: "Does it sell English-language books?"
-    a: "Like most French bookshops, French-language books are the default. Ask the bookseller what they have in English or can order before you start looking."
-  - q: "How long should I spend there?"
-    a: "Allow 30–45 minutes to browse and chat with the bookseller. Combine it with Marché Forville, Rue Meynadier and Le Suquet for a half-day walk."
-  - q: "Can I walk there from the train station?"
-    a: "Yes. Gare de Cannes opens onto Rue Jean Jaures, so the shop is a few minutes' walk from the station. That makes it an easy stop if you're arriving or leaving by train."
+  - q: Where exactly is Autour d'un livre... in Cannes?
+    a: It's at 17 Rue Jean Jaures, 06400 Cannes. That's the street in front of Gare de Cannes, one block north of Rue d'Antibes and a short walk from the Croisette.
+  - q: What are the opening hours?
+    a: It's open Tuesday to Saturday from 10am to 12:30pm and 1:30 to 6:30pm, on Monday from 2 to 6:30pm, and closed on Sunday. It shuts for lunch, so don't plan to visit between 12:30 and 1:30pm. Check the current listing before you go.
+  - q: Does it sell English-language books?
+    a: Like most French bookshops, French-language books are the default. Ask the bookseller what they have in English or can order before you start looking.
+  - q: How long should I spend there?
+    a: Allow 30–45 minutes to browse and chat with the bookseller. Combine it with Marché Forville, Rue Meynadier and Le Suquet for a half-day walk.
+  - q: Can I walk there from the train station?
+    a: Yes. Gare de Cannes opens onto Rue Jean Jaures, so the shop is a few minutes' walk from the station. That makes it an easy stop if you're arriving or leaving by train.
 aiGenerated: true
 draft: false
 ---
@@ -75,7 +75,7 @@ From the seafront, walk north from the Palais des Festivals through any of the c
 
 ## Timing around the French lunch break
 
-This shop keeps traditional French hours, and they catch people out. At the moment it opens Tuesday to Saturday from 10am to 12:30pm, then again from 1:30 to 6:30pm. Turn up at 12:45 and you'll find the door locked.
+This shop keeps traditional French hours, and they catch people out. It opens Tuesday to Saturday from 10am to 12:30pm, then again from 1:30 to 6:30pm. Turn up at 12:45 and you'll find the door locked.
 
 Monday is afternoon only, from 2 to 6:30pm. Sunday it's closed. Hours can change, so check the current listing before you make a special trip.
 

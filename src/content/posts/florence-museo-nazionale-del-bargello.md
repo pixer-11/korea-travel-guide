@@ -58,18 +58,18 @@ place:
 tags:
   - "florence"
   - "art gallery"
-quickAnswer: "Museo Nazionale del Bargello stands on Via del Proconsolo in central Florence, a few minutes' walk from Piazza della Signoria and the Duomo. It holds the city's finest Renaissance sculpture, with work by Michelangelo and Donatello inside a 13th-century palace. At the moment it opens Tuesday to Sunday, 8:15am–6:50pm, and closes Mondays. Weekends between 10am and 6pm are typically busiest, so arrive at opening or come on a weekday, and allow about two hours."
+quickAnswer: Museo Nazionale del Bargello stands on Via del Proconsolo in central Florence, a few minutes' walk from Piazza della Signoria and the Duomo. It holds the city's finest Renaissance sculpture, with work by Michelangelo and Donatello inside a 13th-century palace. It opens Tuesday to Sunday, 8:15am–6:50pm, and closes Mondays. Weekends between 10am and 6pm are typically busiest, so arrive at opening or come on a weekday, and allow about two hours.
 faq:
-  - q: "When is the quietest time to visit the Bargello?"
-    a: "BestTime's forecast doesn't name a single quietest hour. It does show weekends from 10am to 6pm as typically the busiest time, so avoid that window. Come on a weekday, or arrive at the 8:15am opening on a Saturday or Sunday, before the usual peak."
-  - q: "Is the Bargello open on Mondays?"
-    a: "No. It's currently closed on Mondays and open Tuesday to Sunday, 8:15am–6:50pm. State museum hours change through the year and around holidays, so check the official Musei del Bargello site for this month's times."
-  - q: "How long do I need at the Bargello?"
-    a: "About two hours covers the courtyard, the ground-floor Michelangelo room and Donatello's hall on the first floor. Sculpture enthusiasts can easily spend longer upstairs with the della Robbia terracottas and the chapel frescoes."
-  - q: "What are the must-see works at the Bargello?"
-    a: "Start with Michelangelo's Bacchus and Pitti Tondo, then Donatello's bronze David and the original St George. Also see Brunelleschi's and Ghiberti's 1401 competition panels for the Baptistery doors, Giambologna's Mercury and Verrocchio's David."
-  - q: "How do I get to the Bargello from the Duomo?"
-    a: "Walk south along Via del Proconsolo for about five minutes. The entrance is at number 4, opposite the Badia Fiorentina. From Santa Maria Novella train station, allow 15–20 minutes on foot."
+  - q: When is the quietest time to visit the Bargello?
+    a: BestTime's forecast doesn't name a single quietest hour. It does show weekends from 10am to 6pm as typically the busiest time, so avoid that window. Come on a weekday, or arrive at the 8:15am opening on a Saturday or Sunday, before the usual peak.
+  - q: Is the Bargello open on Mondays?
+    a: No. It's closed on Mondays and open Tuesday to Sunday, 8:15am–6:50pm. State museum hours change through the year and around holidays, so check the official Musei del Bargello site for this month's times.
+  - q: How long do I need at the Bargello?
+    a: About two hours covers the courtyard, the ground-floor Michelangelo room and Donatello's hall on the first floor. Sculpture enthusiasts can easily spend longer upstairs with the della Robbia terracottas and the chapel frescoes.
+  - q: What are the must-see works at the Bargello?
+    a: Start with Michelangelo's Bacchus and Pitti Tondo, then Donatello's bronze David and the original St George. Also see Brunelleschi's and Ghiberti's 1401 competition panels for the Baptistery doors, Giambologna's Mercury and Verrocchio's David.
+  - q: How do I get to the Bargello from the Duomo?
+    a: Walk south along Via del Proconsolo for about five minutes. The entrance is at number 4, opposite the Badia Fiorentina. From Santa Maria Novella train station, allow 15–20 minutes on foot.
 aiGenerated: true
 draft: false
 ---
@@ -127,7 +127,7 @@ The entrance is at Via del Proconsolo 4, across the street from the Badia Fioren
 
 The forecast pattern here is simple. Weekends from 10am to 6pm are typically the busiest stretch, so try not to arrive in that window on a Saturday or Sunday.
 
-On a weekend, come right at the 8:15am opening, which falls before the peak. Better still, come on a weekday. The museum is currently closed on Mondays, which catches out many visitors on short trips.
+On a weekend, come right at the 8:15am opening, which falls before the peak. Better still, come on a weekday. The museum is closed on Mondays, which catches out many visitors on short trips.
 
 Opening times at Italian state museums change through the year and around holidays. Check this month's hours on the official Musei del Bargello site before you set out. That site also lists current ticket prices and lets you book a timed slot.
 

@@ -43,36 +43,18 @@ place:
 tags:
   - cardiff
   - local market
-quickAnswer: >-
-  The Cardiff Market is the covered Victorian market in Cardiff city centre,
-  running between St Mary Street and Trinity Street, about a five-minute walk
-  from Cardiff Castle. It currently opens Monday to Saturday from 8am to 5pm and
-  is closed on Sundays. Plan on 45 minutes to an hour, and come hungry, because
-  the food stalls are the main reason people go.
+quickAnswer: The Cardiff Market is the covered Victorian market in Cardiff city centre, running between St Mary Street and Trinity Street, about a five-minute walk from Cardiff Castle. It opens Monday to Saturday from 8am to 5pm and is closed on Sundays. Plan on 45 minutes to an hour, and come hungry, because the food stalls are the main reason people go.
 faq:
   - q: What are the Cardiff Market opening hours?
-    a: >-
-      At the moment it opens 8am to 5pm Monday to Saturday and is closed on
-      Sundays. Check the official listing around bank holidays, and arrive well
-      before 5pm, as some stalls pack up early.
+    a: It opens 8am to 5pm Monday to Saturday and is closed on Sundays. Check the official listing around bank holidays, and arrive well before 5pm, as some stalls pack up early.
   - q: How do I get to Cardiff Market from the train station?
-    a: >-
-      Cardiff Central station is roughly a ten-minute walk away and Queen Street
-      station is a similar distance. You can enter from St Mary Street or from
-      Trinity Street, opposite St John the Baptist Church.
+    a: Cardiff Central station is roughly a ten-minute walk away and Queen Street station is a similar distance. You can enter from St Mary Street or from Trinity Street, opposite St John the Baptist Church.
   - q: How long should I spend at Cardiff Market?
-    a: >-
-      Allow 45 minutes to an hour to walk both floors and eat something. Stay
-      longer if you want a proper sit-down lunch at one of the food counters.
+    a: Allow 45 minutes to an hour to walk both floors and eat something. Stay longer if you want a proper sit-down lunch at one of the food counters.
   - q: What should I eat at Cardiff Market?
-    a: >-
-      Try fresh Welsh cakes from the griddle. Cockles and laverbread are
-      traditional South Wales seafood you'll find at the fish stalls, and the
-      hot food counters cover lunch.
+    a: Try fresh Welsh cakes from the griddle. Cockles and laverbread are traditional South Wales seafood you'll find at the fish stalls, and the hot food counters cover lunch.
   - q: What is near Cardiff Market?
-    a: >-
-      Cardiff Castle is about five minutes north, the Castle, Morgan and Royal
-      Arcades are close by, and Principality Stadium is a short walk west.
+    a: Cardiff Castle is about five minutes north, the Castle, Morgan and Royal Arcades are close by, and Principality Stadium is a short walk west.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-30'
@@ -120,7 +102,7 @@ There is no booking, ticket or entry charge to walk through.
 
 ## Timing Your Visit
 
-At the moment it opens 8am to 5pm, Monday to Saturday, and it is closed on Sundays. Hours can shift around public holidays, so check the official listing if you're visiting over a bank holiday.
+It opens 8am to 5pm, Monday to Saturday, and it is closed on Sundays. Hours can shift around public holidays, so check the official listing if you're visiting over a bank holiday.
 
 Weekday mornings, soon after opening, usually suit visitors best. Stalls are freshly stocked, and the city-centre lunch rush has not yet arrived. Saturday is the liveliest day, with weekend shoppers on top of the regulars.
 

@@ -51,18 +51,18 @@ place:
 tags:
   - "medan"
   - "art gallery"
-quickAnswer: "Rahmat International Wildlife Museum & Gallery is on Jl. S. Parman in Petisah Hulu, Medan Baru, a short ride from central Medan. It's a large collection of taxidermied animals shown in habitat dioramas, with a cafe and gift shop. It currently opens 9am–5pm. On weekends, arrive between 9am and 10am, because 10am–1pm is usually the busiest stretch."
+quickAnswer: Rahmat International Wildlife Museum & Gallery is on Jl. S. Parman in Petisah Hulu, Medan Baru, a short ride from central Medan. It's a large collection of taxidermied animals shown in habitat dioramas, with a cafe and gift shop. It opens 9am–5pm. On weekends, arrive between 9am and 10am, because 10am–1pm is usually the busiest stretch.
 faq:
-  - q: "When is the quietest time to visit Rahmat International Wildlife Museum & Gallery?"
-    a: "On weekends it's usually calmest from 9am to 10am. Avoid 10am–1pm on Saturdays and Sundays, which is typically the busiest stretch."
-  - q: "What are the opening hours?"
-    a: "It currently opens 9am–5pm every day of the week. Hours can change around public holidays such as Lebaran, so check before you go."
-  - q: "How do I get there?"
-    a: "The museum is at Jl. S. Parman No.309, Petisah Hulu, Medan Baru. Grab, Gojek or a becak motor are the easiest options. From Kualanamu Airport, take the Railink train to Medan Station, then a short ride-hailing trip."
-  - q: "How long should I spend there?"
-    a: "Allow 1–2 hours to see the dioramas properly, plus extra time for the cafe and gift shop."
-  - q: "What else can I see nearby?"
-    a: "Maimun Palace, Masjid Raya Al-Mashun (the Grand Mosque) and Tjong A Fie Mansion in the Kesawan area are all a short ride away and make an easy half-day together."
+  - q: When is the quietest time to visit Rahmat International Wildlife Museum & Gallery?
+    a: On weekends it's usually calmest from 9am to 10am. Avoid 10am–1pm on Saturdays and Sundays, which is typically the busiest stretch.
+  - q: What are the opening hours?
+    a: It opens 9am–5pm every day of the week. Hours can change around public holidays such as Lebaran, so check before you go.
+  - q: How do I get there?
+    a: The museum is at Jl. S. Parman No.309, Petisah Hulu, Medan Baru. Grab, Gojek or a becak motor are the easiest options. From Kualanamu Airport, take the Railink train to Medan Station, then a short ride-hailing trip.
+  - q: How long should I spend there?
+    a: Allow 1–2 hours to see the dioramas properly, plus extra time for the cafe and gift shop.
+  - q: What else can I see nearby?
+    a: Maimun Palace, Masjid Raya Al-Mashun (the Grand Mosque) and Tjong A Fie Mansion in the Kesawan area are all a short ride away and make an easy half-day together.
 aiGenerated: true
 draft: false
 ---
@@ -104,7 +104,7 @@ A few habits make the visit smoother:
 - **Keep your voice down near school groups.** Staff often guide them through, and they move as a block, so let them pass rather than squeezing in front.
 - **Dress for air-conditioning.** Coming in from Medan's heat, the indoor rooms can feel cool.
 
-At the moment the museum opens 9am–5pm every day of the week. Museum hours shift around public holidays, so check before you go during Lebaran or year-end holidays.
+The museum opens 9am–5pm every day of the week. Museum hours shift around public holidays, so check before you go during Lebaran or year-end holidays.
 
 ## Getting to Petisah Hulu
 

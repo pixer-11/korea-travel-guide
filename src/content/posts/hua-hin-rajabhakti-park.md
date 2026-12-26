@@ -109,7 +109,7 @@ Beyond the plaza, the grounds slope toward the coastline, giving you a stretch o
 
 ## When to go
 
-The park is open daily from 8am to 6pm, with no weekly closing day currently listed, worth a quick check before you head out, since hours can shift around public holidays.
+The park is open daily from 8am to 6pm, with no weekly closing day listed, worth a quick check before you head out, since hours can shift around public holidays.
 
 Weekends get busy from 9am straight through to 6pm, with tour buses and family groups filling the plaza. If you're visiting on a Saturday or Sunday, arrive right at 8am to beat the crowds and the heat.
 

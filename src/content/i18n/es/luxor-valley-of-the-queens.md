@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: luxor-valley-of-the-queens
-srcHash: 'e961cde83dec'
+srcHash: '496e45057bc1'
 title: 'Valle de las Reinas: guía de viaje de Luxor (4.5★)'
 description: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Valoración de 4.5★ (2,414 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Alberga unas 90 tumbas de esposas reales y príncipes. La joya del conjunto es la tumba de Nefertari, para la que se necesita una entrada aparte. Conviene madrugar: actualmente abre a las 6am, y una visita matinal de 1.5–2 horas le ahorrará el calor de la tarde.'
+quickAnswer: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Alberga unas 90 tumbas de esposas reales y príncipes. La joya del conjunto es la tumba de Nefertari, para la que se necesita una entrada aparte. Conviene madrugar: abre a las 6am, y una visita matinal de 1.5–2 horas le ahorrará el calor de la tarde.'
 faq:
   - q: ¿Cómo se llega al Valle de las Reinas desde Luxor?
     a: Para pasar a la orilla occidental, puede cruzar en taxi el puente situado al sur de la ciudad o tomar el transbordador público en el paseo ribereño de la orilla oriental y buscar allí un taxi. El valle queda a pocos minutos de los Colosos de Memnón. Como no hay transporte público hasta el uadi, acuerde con su conductor que le espere.
   - q: ¿Está incluida la tumba de Nefertari en la entrada estándar?
     a: No. Para la tumba de Nefertari (QV66) se necesita una entrada especial aparte, y el tiempo en el interior está estrictamente limitado. Los precios vigentes se publican en la taquilla y en la web oficial de venta de entradas de las antigüedades egipcias.
   - q: ¿Cuál es el horario y cuándo conviene ir?
-    a: Actualmente abre de 6am a 5pm, pero los horarios de la orilla occidental varían a lo largo del año, así que consulte los de este mes en la web oficial. Si llega temprano, disfrutará de un aire más fresco y normalmente se adelantará a los grupos que vienen del Valle de los Reyes.
+    a: Abre de 6am a 5pm, pero los horarios de la orilla occidental varían a lo largo del año, así que consulte los de este mes en la web oficial. Si llega temprano, disfrutará de un aire más fresco y normalmente se adelantará a los grupos que vienen del Valle de los Reyes.
   - q: ¿Cuánto tiempo hace falta para ver el Valle de las Reinas?
     a: Calcule entre 1.5 y 2 horas para recorrer las tumbas abiertas, y algo más si incluye a Nefertari. Con Medinet Habu y Deir el-Medina tan cerca, encaja sin problema en una media jornada.
   - q: ¿Qué tumbas se pueden visitar?

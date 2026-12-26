@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: almaty-eastern-gate-indian-restaurant
-srcHash: '34cca14a5912'
+srcHash: '71541bad693b'
 title: 'Restaurante indio Eastern Gate: dónde comer en Almaty'
 description: En la calle Shevchenko 75, en pleno centro de Almaty, se encuentra el restaurante indio Eastern Gate. 4.8★ (2,005 reseñas). Opiniones de los visitantes, horario y consejos.
-quickAnswer: 'El restaurante indio Eastern Gate se encuentra en la calle Shevchenko 75 (Shevchenko St 75), en el centro de Almaty. Esta cocina india de precio medio recibe valoraciones excelentes de forma constante y actualmente abre todos los días de 11:00 a 23:00. Para conseguir mesa sin complicaciones, vaya el fin de semana entre las 11:00 y las 16:00, o cualquier día a partir de las 22:00: son sus horas de menor afluencia habitual.'
+quickAnswer: 'El restaurante indio Eastern Gate se encuentra en la calle Shevchenko 75 (Shevchenko St 75), en el centro de Almaty. Esta cocina india de precio medio recibe valoraciones excelentes de forma constante y abre todos los días de 11:00 a 23:00. Para conseguir mesa sin complicaciones, vaya el fin de semana entre las 11:00 y las 16:00, o cualquier día a partir de las 22:00: son sus horas de menor afluencia habitual.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el restaurante indio Eastern Gate?
     a: Entre semana, la franja más tranquila suele ser de 22:00 a 23:00. El fin de semana hay poca gente tanto de 11:00 a 16:00 como de 22:00 a 23:00. Se trata de pautas habituales, no de datos en tiempo real.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días de la semana de 11:00 a 23:00. Como el horario puede cambiar, conviene consultar la información actualizada antes de ir y, si llega tarde, preguntar hasta qué hora admiten pedidos.
+    a: Abre todos los días de la semana de 11:00 a 23:00. Como el horario puede cambiar, conviene consultar la información actualizada antes de ir y, si llega tarde, preguntar hasta qué hora admiten pedidos.
   - q: ¿Cómo se llega a Eastern Gate en Almaty?
     a: El restaurante está en la calle Shevchenko 75, en el centro de Almaty. Lo más sencillo es pedir un coche con Yandex Go indicando la dirección «Shevchenko 75» (Шевченко 75). La línea de metro pasa a pocas manzanas, pero sus estaciones quedan bastante separadas entre sí.
   - q: ¿Es buena opción para vegetarianos?
@@ -42,7 +42,7 @@ Para los vegetarianos, esto cobra aquí más importancia que en la mayoría de l
 
 ## La franja tranquila del mediodía en fin de semana
 
-La peculiaridad horaria del restaurante se aprecia el fin de semana. Por ahora abre a las 11:00, y los sábados y domingos su tramo más tranquilo suele ir de 11:00 a 16:00. Es un bloque largo y sin prisas, justo cuando la mayoría de los restaurantes de Almaty se preparan para su día de más trabajo.
+La peculiaridad horaria del restaurante se aprecia el fin de semana. Abre a las 11:00, y los sábados y domingos su tramo más tranquilo suele ir de 11:00 a 16:00. Es un bloque largo y sin prisas, justo cuando la mayoría de los restaurantes de Almaty se preparan para su día de más trabajo.
 
 Aprovéchelo. Si viene a comer tarde un fin de semana, después de una mañana en el Bazar Verde (Green Bazaar) o de subir en teleférico a Kok-Tobe, tendrá mesa sin esperar. Podrá pedir con calma y compartir varios platos.
 
@@ -70,7 +70,7 @@ Si viene en grupo, o a cenar un viernes o un sábado, llame o envíe un mensaje 
 
 ## Cómo encajarlo en un día en Almaty
 
-Como abre a las 11:00 y no cierra hasta las 23:00, Eastern Gate se adapta a casi cualquier plan. Ese es el horario que indica actualmente para todos los días de la semana, pero puede cambiar, así que consúltelo antes de desplazarse expresamente.
+Como abre a las 11:00 y no cierra hasta las 23:00, Eastern Gate se adapta a casi cualquier plan. Ese es el horario que indica para todos los días de la semana, pero puede cambiar, así que consúltelo antes de desplazarse expresamente.
 
 Hay dos momentos especialmente acertados:
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: wanaka-puzzling-world
-srcHash: 'f54b808c5488'
+srcHash: 'bf85f53f6c69'
 title: 'Puzzling World: guía de viaje de Wanaka (4.5★)'
 description: A unos 2 km al este del centro de Wanaka, junto a la Wanaka-Luggate Highway, Puzzling World reúne rompecabezas e ilusiones ópticas. Con 4.5★ (6,135 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos prácticos.
-quickAnswer: A unos 2 km al este del centro de Wanaka, junto a la Wanaka-Luggate Highway, se encuentra Puzzling World, una atracción dedicada a los rompecabezas y las ilusiones ópticas. Cuenta con un laberinto exterior de dos niveles, una serie de salas de ilusiones ópticas y una cafetería con rompecabezas en todas las mesas. Actualmente abre todos los días de 9am–5pm. Conviene reservarle entre 2–3 horas, y es el plan más socorrido de Wanaka cuando el tiempo se estropea.
+quickAnswer: A unos 2 km al este del centro de Wanaka, junto a la Wanaka-Luggate Highway, se encuentra Puzzling World, una atracción dedicada a los rompecabezas y las ilusiones ópticas. Cuenta con un laberinto exterior de dos niveles, una serie de salas de ilusiones ópticas y una cafetería con rompecabezas en todas las mesas. Abre todos los días de 9am–5pm. Conviene reservarle entre 2–3 horas, y es el plan más socorrido de Wanaka cuando el tiempo se estropea.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar a Puzzling World?
     a: Para verlo todo, calcule entre 2–3 horas. El Gran Laberinto suele llevar de 30 a 60 minutos y las salas de ilusiones, de 45 a 60 minutos. Además, querrá reservar algo de tiempo para las mesas de rompecabezas de la cafetería y para la tienda.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días de 9am–5pm. Como el horario puede variar en días festivos, consulte la página web oficial antes de ir. Tampoco llegue demasiado tarde por la tarde, o tendrá que hacer la visita con prisas.
+    a: Abre todos los días de 9am–5pm. Como el horario puede variar en días festivos, consulte la página web oficial antes de ir. Tampoco llegue demasiado tarde por la tarde, o tendrá que hacer la visita con prisas.
   - q: ¿Cómo se llega a Puzzling World desde el centro de Wanaka?
     a: Está en 188 Wanaka-Luggate Highway, a unos 2 km al este de la orilla del lago, en dirección a Luggate y al aeropuerto. En coche se tarda pocos minutos y hay aparcamiento en el propio recinto. A pie, el trayecto dura entre 25–30 minutos.
   - q: ¿Es una buena opción para un día de lluvia?
@@ -61,7 +61,7 @@ Puzzling World es un lugar muy conocido, no un rincón tranquilo por descubrir, 
 
 - **Empiece por el laberinto.** Al estar al aire libre, es la parte más agotadora. Recórralo mientras le queden fuerzas y después pase al interior para ver las salas.
 - **Tenga en cuenta el tiempo.** El laberinto no tiene techo, así que lleve una chaqueta. Cuando llueve en Wanaka, todo el mundo busca de repente un plan bajo techo, y las salas de ilusiones se llenan más de lo habitual.
-- **Llegue temprano o más tarde.** Actualmente abre a las 9am. Si llega a esa hora, normalmente se adelantará a las familias y a los grupos organizados que acuden tras pasar la mañana en el lago.
+- **Llegue temprano o más tarde.** Abre a las 9am. Si llega a esa hora, normalmente se adelantará a las familias y a los grupos organizados que acuden tras pasar la mañana en el lago.
 - **Elija su entrada en taquilla.** Por lo general puede optar por el laberinto, por las salas de ilusiones o por ambos. Las modalidades y los precios vigentes se anuncian en la entrada y en la página web oficial.
 - **Pagar es sencillo.** En Nueva Zelanda se aceptan con normalidad las tarjetas y el sistema EFTPOS. En la cafetería no se espera propina.
 

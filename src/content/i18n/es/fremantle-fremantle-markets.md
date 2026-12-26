@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fremantle-fremantle-markets
-srcHash: '1aca68a5e680'
+srcHash: '1696bbeba75f'
 title: 'Fremantle Markets: guía de viaje (4.4★)'
 description: En la esquina de South Terrace con Henderson Street, a 10 minutos a pie de la estación de Fremantle, el mercado Fremantle Markets ocupa una nave en pie desde 1897. Con 4.4★ (17,841 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: El mercado Fremantle Markets ocupa una nave que se mantiene en pie desde 1897, en la esquina de South Terrace con Henderson Street, en Fremantle. Desde la estación de Fremantle se llega en 10 minutos a pie. Actualmente abre de viernes a domingo, de 9am–6pm, y permanece cerrado de lunes a jueves. Conviene reservarle entre una y dos horas y combinar la visita con la prisión de Fremantle (Fremantle Prison) o con los cafés de South Terrace.
+quickAnswer: El mercado Fremantle Markets ocupa una nave que se mantiene en pie desde 1897, en la esquina de South Terrace con Henderson Street, en Fremantle. Desde la estación de Fremantle se llega en 10 minutos a pie. Abre de viernes a domingo, de 9am–6pm, y permanece cerrado de lunes a jueves. Conviene reservarle entre una y dos horas y combinar la visita con la prisión de Fremantle (Fremantle Prison) o con los cafés de South Terrace.
 faq:
   - q: ¿Qué días abre Fremantle Markets?
-    a: Actualmente abre los viernes, sábados y domingos, de 9am–6pm, y cierra de lunes a jueves. Como los días festivos pueden alterar el horario, consulte la web oficial antes de ir.
+    a: Abre los viernes, sábados y domingos, de 9am–6pm, y cierra de lunes a jueves. Como los días festivos pueden alterar el horario, consulte la web oficial antes de ir.
   - q: ¿Cómo se llega a Fremantle Markets desde Perth?
     a: Tome la línea de Fremantle de Transperth hasta la estación de Fremantle, que es la última parada. Desde allí, camine unos 10 minutos por Market Street hasta la esquina de South Terrace con Henderson Street. El autobús gratuito Fremantle CAT también pasa cerca.
   - q: ¿Cuánto tiempo hay que dedicar a Fremantle Markets?
@@ -45,7 +45,7 @@ Así funcionan los puestos:
 - **Precios:** los precios marcados son fijos. Regatear no forma parte de la cultura de los mercados australianos, aunque algunos vendedores le harán un descuento si se lleva varios artículos.
 - **Propinas:** en los puestos de comida no se esperan.
 - **Bolsas:** traiga las suyas. En Australia Occidental se eliminaron progresivamente las bolsas de plástico ligeras, y tendrá que cargar con lo que compre.
-- **Horario:** actualmente abre de viernes a domingo, de 9am–6pm. Los días festivos pueden alterarlo, de modo que consulte la web oficial si va a ir durante un puente.
+- **Horario:** abre de viernes a domingo, de 9am–6pm. Los días festivos pueden alterarlo, de modo que consulte la web oficial si va a ir durante un puente.
 
 Si piensa comprar productos frescos, empiece por la nave de artesanía y deje la fruta y la verdura para el final. Así no tendrá que pasear una bolsa de mangos entre los puestos de joyería.
 

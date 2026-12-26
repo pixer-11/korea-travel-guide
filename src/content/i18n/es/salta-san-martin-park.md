@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: salta-san-martin-park
-srcHash: 'b4260d3649f5'
+srcHash: '61035e3c3d6d'
 title: 'Parque San Martín de Salta: guía de viaje (4.3★)'
 description: El Parque San Martín se encuentra sobre la Av. San Martín, en el borde sureste del centro de Salta. Con una valoración de 4.3★ (27,182 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El Parque San Martín se encuentra sobre la Av. San Martín, en el borde sureste del centro de Salta. Alrededor de su lago bordeado de palmeras se alquilan botes a pedal. También alberga una estatua de José de San Martín y la estación de partida del teleférico al cerro San Bernardo. Conviene reservarle entre 1–2 horas. En la actualidad abre de 7am–10pm. Como figura entre los lugares más concurridos de Salta, lo ideal es ir temprano, cuando el lago está más tranquilo.
+quickAnswer: El Parque San Martín se encuentra sobre la Av. San Martín, en el borde sureste del centro de Salta. Alrededor de su lago bordeado de palmeras se alquilan botes a pedal. También alberga una estatua de José de San Martín y la estación de partida del teleférico al cerro San Bernardo. Conviene reservarle entre 1–2 horas. Abre de 7am–10pm. Como figura entre los lugares más concurridos de Salta, lo ideal es ir temprano, cuando el lago está más tranquilo.
 faq:
   - q: ¿Cómo se llega al Parque San Martín desde la Plaza 9 de Julio?
     a: Camine unos 15 minutos en dirección sureste, hacia el cerro San Bernardo. El parque está en Av. San Martín 27. Los taxis y las aplicaciones de transporte lo conocen como Parque San Martín.
   - q: ¿Cuál es el horario del parque?
-    a: Por el momento abre todos los días de 7am–10pm. El horario puede cambiar a lo largo del año, y los botes a pedal, el teleférico y el museo tienen cada uno el suyo, así que conviene consultarlo antes de ir.
+    a: Abre todos los días de 7am–10pm. El horario puede cambiar a lo largo del año, y los botes a pedal, el teleférico y el museo tienen cada uno el suyo, así que conviene consultarlo antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Alrededor de una hora basta para ver el lago y dar un paseo en bote a pedal. Reserve dos o más si además quiere subir en el teleférico San Bernardo o visitar el museo de ciencias naturales.
   - q: ¿Se puede llegar al mirador del San Bernardo desde el parque?
@@ -41,7 +41,7 @@ Si sube en teleférico, calcule una hora más. Muchas personas prefieren bajar a
 
 La dirección es Av. San Martín 27, a unos 15 minutos a pie en dirección sureste desde la Plaza 9 de Julio y la catedral. Basta con seguir las calles peatonales hacia el cerro para dar con él sin dificultad. Tanto los taxis como los conductores de aplicaciones lo conocen como «Parque San Martín».
 
-Actualmente el parque abre todos los días de 7am–10pm. Como el horario puede variar a lo largo del año, compruébelo antes de planear una visita a última hora. El puesto de botes, el teleférico y el museo tienen cada uno su propio horario.
+El parque abre todos los días de 7am–10pm. Como el horario puede variar a lo largo del año, compruébelo antes de planear una visita a última hora. El puesto de botes, el teleférico y el museo tienen cada uno su propio horario.
 
 Salta está a más de 1,100 metros de altitud. Incluso en invierno, el sol del mediodía pega con fuerza, de modo que vale la pena organizarse para disfrutar de la sombra matinal bajo las palmeras.
 

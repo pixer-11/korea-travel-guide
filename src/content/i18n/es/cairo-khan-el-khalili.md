@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cairo-khan-el-khalili
-srcHash: 'a398c59343c3'
+srcHash: 'b4e9f8b9c1d6'
 title: 'Khan el-Khalili: guía de viaje de El Cairo (4.4★)'
 description: El gran bazar de El Cairo se encuentra en el barrio de El Gamaliya, en el Cairo islámico, junto a la mezquita de Al-Hussein y frente a la mezquita de Al-Azhar. Tiene una valoración de 4.4★ (76,541 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Khan el-Khalili, el gran bazar de El Cairo, se encuentra en el barrio de El Gamaliya, dentro del Cairo islámico. Queda junto a la mezquita de Al-Hussein y al otro lado de la calle de la mezquita de Al-Azhar. Actualmente, las tiendas abren de 11am a 11pm. Los momentos más tranquilos son de 11am a 3pm entre semana y de 11am a 2pm los fines de semana. Las tardes del fin de semana, de 4pm a 10pm, son las de mayor afluencia.
+quickAnswer: Khan el-Khalili, el gran bazar de El Cairo, se encuentra en el barrio de El Gamaliya, dentro del Cairo islámico. Queda junto a la mezquita de Al-Hussein y al otro lado de la calle de la mezquita de Al-Azhar. Las tiendas abren de 11am a 11pm. Los momentos más tranquilos son de 11am a 3pm entre semana y de 11am a 2pm los fines de semana. Las tardes del fin de semana, de 4pm a 10pm, son las de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Khan el-Khalili?
     a: Por lo general, de 11am a 3pm entre semana y de 11am a 2pm los fines de semana. Conviene evitar los fines de semana de 4pm a 10pm, que suelen ser las horas de mayor afluencia.
   - q: ¿Cuál es el horario de Khan el-Khalili?
-    a: Según Google, actualmente abre todos los días de 11am a 11pm. Cada tienda fija su propio horario, que además varía durante el Ramadán y en torno a la oración del mediodía del viernes, así que tómelo solo como referencia.
+    a: Según Google, abre todos los días de 11am a 11pm. Cada tienda fija su propio horario, que además varía durante el Ramadán y en torno a la oración del mediodía del viernes, así que tómelo solo como referencia.
   - q: ¿Cómo se llega a Khan el-Khalili?
     a: Pida al taxista o al conductor de la aplicación que le lleve a la mezquita de Al-Hussein, situada en la entrada principal. En metro, la estación de Bab El Shaaria, en la Line 3, queda a unos 15 minutos a pie. Desde la mezquita de Al-Azhar, cruce la calle Al-Azhar por el paso subterráneo peatonal.
   - q: ¿Cuánto tiempo conviene dedicarle?

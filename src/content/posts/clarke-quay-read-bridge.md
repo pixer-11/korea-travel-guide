@@ -57,16 +57,16 @@ tags:
   - "viewpoint"
 quickAnswer: "Read Bridge in Clarke Quay, Singapore, is a 19th-century pedestrian bridge over the Singapore River. It links the Clarke Quay warehouses with the Riverside Point side and is open around the clock. It's usually calmest 9am–10am and 11am–12pm on weekdays; avoid weekends 12pm–2pm and 9pm–11pm, when the riverside is busiest."
 faq:
-  - q: "How do I get to Read Bridge by MRT?"
-    a: "Clarke Quay MRT Station on the North East Line is the nearest. Follow the signs to the river and the bridge is a few minutes' walk away on the Clarke Quay waterfront. Fort Canning MRT Station on the Downtown Line is another option."
-  - q: "When is the quietest time to visit Read Bridge?"
-    a: "BestTime's forecast of typical foot traffic puts the quietest weekday windows at 9am–10am and 11am–12pm. At weekends it's 8am–10am, 2pm–3pm and 4pm–5pm. Avoid weekends 12pm–2pm and 9pm–11pm, the busiest times."
-  - q: "Is Read Bridge open at night?"
-    a: "Yes. It's a public pedestrian bridge and Google lists it as currently open 24 hours. Late on weekend evenings it gets busy with people from the Clarke Quay nightlife."
-  - q: "How long should I spend at Read Bridge?"
-    a: "Ten to fifteen minutes is enough for the bridge itself. It works best as one stop on a river walk to Boat Quay and Marina Bay downstream, or to Robertson Quay upstream."
-  - q: "What is there to see near Read Bridge?"
-    a: "The Clarke Quay warehouses, Coleman, Ord and Elgin Bridges, Boat Quay, Fort Canning Park and the river cruise jetty at Clarke Quay are all within easy walking distance."
+  - q: How do I get to Read Bridge by MRT?
+    a: Clarke Quay MRT Station on the North East Line is the nearest. Follow the signs to the river and the bridge is a few minutes' walk away on the Clarke Quay waterfront. Fort Canning MRT Station on the Downtown Line is another option.
+  - q: When is the quietest time to visit Read Bridge?
+    a: BestTime's forecast of typical foot traffic puts the quietest weekday windows at 9am–10am and 11am–12pm. At weekends it's 8am–10am, 2pm–3pm and 4pm–5pm. Avoid weekends 12pm–2pm and 9pm–11pm, the busiest times.
+  - q: Is Read Bridge open at night?
+    a: Yes. It's a public pedestrian bridge and Google lists it as open 24 hours. Late on weekend evenings it gets busy with people from the Clarke Quay nightlife.
+  - q: How long should I spend at Read Bridge?
+    a: Ten to fifteen minutes is enough for the bridge itself. It works best as one stop on a river walk to Boat Quay and Marina Bay downstream, or to Robertson Quay upstream.
+  - q: What is there to see near Read Bridge?
+    a: The Clarke Quay warehouses, Coleman, Ord and Elgin Bridges, Boat Quay, Fort Canning Park and the river cruise jetty at Clarke Quay are all within easy walking distance.
 aiGenerated: true
 draft: false
 ---

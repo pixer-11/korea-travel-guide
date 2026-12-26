@@ -53,18 +53,18 @@ place:
 tags:
   - "stuttgart"
   - "local market"
-quickAnswer: "Markthalle Stuttgart is the city-centre food hall at Dorotheenstraße 4, a short walk from Schillerplatz and the Altes Schloss, with cheese, meat and international stalls under an early-1900s art nouveau roof. Saturday from 9am to 5pm is its busiest stretch, so go on a weekday or get there soon after the 7am Saturday opening. At the moment it opens Monday to Friday 7:30am–6:30pm and Saturday 7am–5pm, and it is closed on Sundays."
+quickAnswer: Markthalle Stuttgart is the city-centre food hall at Dorotheenstraße 4, a short walk from Schillerplatz and the Altes Schloss, with cheese, meat and international stalls under an early-1900s art nouveau roof. Saturday from 9am to 5pm is its busiest stretch, so go on a weekday or get there soon after the 7am Saturday opening. It opens Monday to Friday 7:30am–6:30pm and Saturday 7am–5pm, and it is closed on Sundays.
 faq:
-  - q: "When is the quietest time to visit Markthalle Stuttgart?"
-    a: "Skip Saturday between 9am and 5pm, when the hall is at its busiest. Your best options are a weekday visit or arriving soon after the 7am Saturday opening, before 9am."
-  - q: "What are the opening hours, and is it open on Sunday?"
-    a: "At the moment it opens 7:30am–6:30pm Monday to Friday and 7am–5pm on Saturday. It is closed on Sunday. Hours can change around public holidays, so check before you go."
-  - q: "How do I get to Markthalle Stuttgart?"
-    a: "It's at Dorotheenstraße 4 in the city centre, near Schillerplatz. You can walk there from the Hauptbahnhof along Königstraße in about 15 minutes. You can also take the Stadtbahn to Charlottenplatz or Rathaus and walk a few minutes."
-  - q: "How long should I spend there?"
-    a: "For a browse and a snack, allow 45 minutes to an hour. Allow more if you're shopping for picnic supplies or going up to the upper gallery."
-  - q: "What is nearby?"
-    a: "Within a few minutes' walk you'll find Schillerplatz and its open-air market, the Stiftskirche, the Altes Schloss with the Landesmuseum Württemberg, Schlossplatz and Marktplatz."
+  - q: When is the quietest time to visit Markthalle Stuttgart?
+    a: Skip Saturday between 9am and 5pm, when the hall is at its busiest. Your best options are a weekday visit or arriving soon after the 7am Saturday opening, before 9am.
+  - q: What are the opening hours, and is it open on Sunday?
+    a: It opens 7:30am–6:30pm Monday to Friday and 7am–5pm on Saturday. It is closed on Sunday. Hours can change around public holidays, so check before you go.
+  - q: How do I get to Markthalle Stuttgart?
+    a: It's at Dorotheenstraße 4 in the city centre, near Schillerplatz. You can walk there from the Hauptbahnhof along Königstraße in about 15 minutes. You can also take the Stadtbahn to Charlottenplatz or Rathaus and walk a few minutes.
+  - q: How long should I spend there?
+    a: For a browse and a snack, allow 45 minutes to an hour. Allow more if you're shopping for picnic supplies or going up to the upper gallery.
+  - q: What is nearby?
+    a: Within a few minutes' walk you'll find Schillerplatz and its open-air market, the Stiftskirche, the Altes Schloss with the Landesmuseum Württemberg, Schlossplatz and Marktplatz.
 aiGenerated: true
 draft: false
 ---
@@ -104,7 +104,7 @@ Prices are posted at each counter, so check the sign or ask before you order a l
 
 Saturday is when the hall fills up. The busiest weekend window is 9am to 5pm, which is almost the whole Saturday opening. Arrive after 9am and you'll be squeezing through the aisles behind shopping bags and prams.
 
-The fix is simple. On Saturday the doors currently open at 7am, so you get about two hours before the main rush. A weekday visit is the other option: the hall currently opens 7:30am–6:30pm Monday to Friday. Saturday closes earlier, at 5pm, and Sunday is closed. Hours can change around public holidays, so check before a special trip.
+The fix is simple. On Saturday the doors open at 7am, so you get about two hours before the main rush. A weekday visit is the other option: the hall opens 7:30am–6:30pm Monday to Friday. Saturday closes earlier, at 5pm, and Sunday is closed. Hours can change around public holidays, so check before a special trip.
 
 ## Finding Dorotheenstraße 4
 

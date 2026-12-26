@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-mosque-madrasa-of-sultan-hassan
-srcHash: '02da7582b09f'
+srcHash: '230c04b4a2df'
 title: 'Mezquita-madrasa del Sultán Hasán: guía de viaje de El Cairo (4.7★)'
 description: En la plaza de Midan Salah al-Din, dentro del distrito cairota de El Khalifa, se alza la Mezquita-madrasa del Sultán Hasán, justo a los pies de la Ciudadela y frente a la Mezquita de Al-Rifa'i. Con 4.7★ y 11,261 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: La Mezquita-madrasa del Sultán Hasán se encuentra en la plaza de Midan Salah al-Din, en el distrito de El Khalifa de El Cairo, justo debajo de la Ciudadela y frente a la Mezquita de Al-Rifa'i. Hoy en día abre de 9am–5pm. Al tratarse de una mezquita en activo, sin embargo, el horario varía con los rezos y las festividades, por lo que conviene confirmarlo antes de ir. Calcule alrededor de una hora de visita y lleve los hombros y las rodillas cubiertos. Merece la pena completar la visita con la Mezquita de Al-Rifa'i, al otro lado de la calle.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a la Mezquita-madrasa del Sultán Hasán?
     a: Lo más práctico es ir en taxi o en un coche de una aplicación de transporte hasta Midan Salah al-Din (Midan al-Qal'a), la plaza situada debajo de la Ciudadela. No hay ninguna estación de metro cómodamente cerca. Si prefiere caminar, puede ir hacia el sur desde Bab Zuwayla por Darb al-Ahmar.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, actualmente abre de 9am–5pm. El horario varía con las horas de oración, el Ramadán y las festividades religiosas. Además, se pide a los visitantes que interrumpan la visita durante los rezos, sobre todo durante el rezo del mediodía del viernes. Confírmelo antes de ir.
+    a: Según Google, abre de 9am–5pm. El horario varía con las horas de oración, el Ramadán y las festividades religiosas. Además, se pide a los visitantes que interrumpan la visita durante los rezos, sobre todo durante el rezo del mediodía del viernes. Confírmelo antes de ir.
   - q: ¿Qué ropa conviene llevar?
     a: Hay que llevar los hombros y las rodillas cubiertos, y las mujeres deben traer un pañuelo para la cabeza. Antes de pisar el enlosado del patio tendrá que descalzarse o ponerse unas fundas de tela.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -61,7 +61,7 @@ Ante todo, este es un lugar de oración; solo después es un monumento. Si lo ti
 - **Entradas:** se compran en la taquilla de la entrada, donde figura el precio vigente. Con frecuencia la entrada ha incluido también la Mezquita de Al-Rifa'i, así que pregunte.
 - **Encargados:** es posible que algún guarda se ofrezca a enseñarle el eco de un iwan o a señalarle algunos detalles a cambio de una propina. Si prefiere recorrer el lugar por su cuenta, basta con un amable «la, shukran» («no, gracias»).
 
-Según Google, el horario actual es de 9am–5pm. Aun así, cambia a lo largo del año, durante el Ramadán y en las festividades religiosas. Llegar poco después de la apertura suele permitir adelantarse a los grupos organizados, que hacen el circuito de la Ciudadela a media mañana.
+Según Google, el horario es de 9am–5pm. Aun así, cambia a lo largo del año, durante el Ramadán y en las festividades religiosas. Llegar poco después de la apertura suele permitir adelantarse a los grupos organizados, que hacen el circuito de la Ciudadela a media mañana.
 
 ## Al otro lado de la plaza y cuesta arriba
 

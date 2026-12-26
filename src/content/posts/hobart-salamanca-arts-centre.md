@@ -40,18 +40,18 @@ place:
 tags:
   - "hobart"
   - "art gallery"
-quickAnswer: "Salamanca Arts Centre is a set of 19th-century sandstone warehouses at 77 Salamanca Place in Battery Point, Hobart, now filled with galleries, artist studios, theatres and small shops. At the moment it's open 9am–5pm daily, so plan an hour or two in daylight. Pair it with the Saturday Salamanca Market outside or a walk up Kelly's Steps into Battery Point."
+quickAnswer: Salamanca Arts Centre is a set of 19th-century sandstone warehouses at 77 Salamanca Place in Battery Point, Hobart, now filled with galleries, artist studios, theatres and small shops. It's open 9am–5pm daily, so plan an hour or two in daylight. Pair it with the Saturday Salamanca Market outside or a walk up Kelly's Steps into Battery Point.
 faq:
-  - q: "Where exactly is Salamanca Arts Centre?"
-    a: "It's at 77 Salamanca Pl, Battery Point, on Hobart's southern waterfront. It occupies a run of the old sandstone warehouses on Salamanca Place, a short walk from the city centre and from Brooke Street Pier."
-  - q: "What are the opening hours?"
-    a: "At the moment the building is open 9am–5pm every day. Individual studios, shops and theatre events keep their own times, so check the official website for that week's program before you go."
-  - q: "How long should I spend there?"
-    a: "One to two hours covers the galleries, studios and shops at an unhurried pace. Allow longer if you're seeing a performance or pairing it with Salamanca Market and a walk up Kelly's Steps into Battery Point."
-  - q: "Is it better to visit on a Saturday or a weekday?"
-    a: "It depends what you want. On Saturdays, Salamanca Market fills the street outside, so the centre is livelier and works as a break from the crowd. Weekdays are the better choice if you want the galleries and studios mostly to yourself."
-  - q: "What else is nearby?"
-    a: "Salamanca Market runs outside on Saturdays. Kelly's Steps lead up into Battery Point and Arthur Circus, Princes Park is at the southern end of Salamanca Place, and Constitution Dock and the MONA ferry at Brooke Street Pier are a few minutes' walk north."
+  - q: Where exactly is Salamanca Arts Centre?
+    a: It's at 77 Salamanca Pl, Battery Point, on Hobart's southern waterfront. It occupies a run of the old sandstone warehouses on Salamanca Place, a short walk from the city centre and from Brooke Street Pier.
+  - q: What are the opening hours?
+    a: The building is open 9am–5pm every day. Individual studios, shops and theatre events keep their own times, so check the official website for that week's program before you go.
+  - q: How long should I spend there?
+    a: One to two hours covers the galleries, studios and shops at an unhurried pace. Allow longer if you're seeing a performance or pairing it with Salamanca Market and a walk up Kelly's Steps into Battery Point.
+  - q: Is it better to visit on a Saturday or a weekday?
+    a: It depends what you want. On Saturdays, Salamanca Market fills the street outside, so the centre is livelier and works as a break from the crowd. Weekdays are the better choice if you want the galleries and studios mostly to yourself.
+  - q: What else is nearby?
+    a: Salamanca Market runs outside on Saturdays. Kelly's Steps lead up into Battery Point and Arthur Circus, Princes Park is at the southern end of Salamanca Place, and Constitution Dock and the MONA ferry at Brooke Street Pier are a few minutes' walk north.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'

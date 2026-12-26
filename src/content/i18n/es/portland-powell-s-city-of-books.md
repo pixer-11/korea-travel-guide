@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: portland-powell-s-city-of-books
-srcHash: '411519a666fc'
+srcHash: '123c5d8ef286'
 title: 'Powell''s City of Books: guía de viaje de Portland (4.9★)'
 description: En el número 1005 de W Burnside St, donde el centro de Portland se encuentra con el Pearl District, Powell's City of Books ocupa una manzana entera y reúne libros nuevos y usados en las mismas estanterías. Con 4.9★ (39,524 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos prácticos.
-quickAnswer: En el número 1005 de W Burnside St, donde el centro de Portland se encuentra con el Pearl District, Powell's City of Books ocupa una manzana entera y reúne libros nuevos y usados en las mismas estanterías. En la actualidad abre todos los días de 10am–9pm. Entre semana, las franjas más tranquilas son de 10am–11am y de 8pm–9pm; el fin de semana, la de 8pm–9pm. Conviene evitar los sábados y domingos entre las 11am y las 7pm, que es cuando más gente hay.
+quickAnswer: En el número 1005 de W Burnside St, donde el centro de Portland se encuentra con el Pearl District, Powell's City of Books ocupa una manzana entera y reúne libros nuevos y usados en las mismas estanterías. Abre todos los días de 10am–9pm. Entre semana, las franjas más tranquilas son de 10am–11am y de 8pm–9pm; el fin de semana, la de 8pm–9pm. Conviene evitar los sábados y domingos entre las 11am y las 7pm, que es cuando más gente hay.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Powell's City of Books?
     a: Entre semana suele haber menos gente de 10am–11am y de 8pm–9pm. Los fines de semana, la franja tranquila es de 8pm–9pm. La mayor afluencia se concentra los sábados y domingos entre las 11am y las 7pm.
   - q: ¿Qué horario tiene Powell's?
-    a: Por ahora abre de 10am–9pm todos los días de la semana. Antes de ir, consulte la web oficial, sobre todo en temporada de festivos.
+    a: Abre de 10am–9pm todos los días de la semana. Antes de ir, consulte la web oficial, sobre todo en temporada de festivos.
   - q: ¿Cómo se llega a Powell's sin coche?
     a: La opción más cómoda es la línea NS del tranvía de Portland (Portland Streetcar), que para en NW 10th Avenue y NW 11th Avenue, a una manzana de la librería. Desde Pioneer Courthouse Square, en el centro, hay unos diez minutos a pie en dirección norte.
   - q: ¿Cuánto tiempo conviene dedicarle a Powell's?
@@ -32,7 +32,7 @@ Venir en coche es un engorro. En el Pearl District el aparcamiento en la calle e
 
 ## Cuándo ir
 
-En la actualidad, Powell's abre de 10am–9pm los siete días de la semana. Entre semana, las horas más tranquilas suelen ser de 10am–11am y de 8pm–9pm. El fin de semana, la única franja de calma asegurada es la de 8pm–9pm.
+Powell's abre de 10am–9pm los siete días de la semana. Entre semana, las horas más tranquilas suelen ser de 10am–11am y de 8pm–9pm. El fin de semana, la única franja de calma asegurada es la de 8pm–9pm.
 
 Evite los sábados y domingos entre las 11am y las 7pm. A esas horas los pasillos se abarrotan, se forman colas en las cajas y las secciones más estrechas resultan agobiantes. Cuente con un mínimo de 90 minutos; quien venga a explorar a fondo puede pasar aquí media jornada sin darse cuenta. En una tarde tranquila entre semana, la última hora antes del cierre es la más cómoda para moverse.
 

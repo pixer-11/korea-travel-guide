@@ -66,16 +66,16 @@ tags:
   - "top attraction"
 quickAnswer: "The Olympic Rings in Whistler stand in Whistler Olympic Plaza at 4163 Village Stroll, a short walk from the Village and Blackcomb gondolas. The site is open 24 hours. On weekends it is quietest from 7am to 8am and from 12pm to 1pm, and it is busiest from 1pm to 11pm, so photograph it early or over lunch."
 faq:
-  - q: "When is the quietest time to visit the Olympic Rings in Whistler?"
-    a: "On weekends it is quietest from 7am to 8am and from 12pm to 1pm. Avoid 1pm to 11pm on weekends, the busiest stretch, when people queue for photos."
-  - q: "Are the Olympic Rings open at night?"
-    a: "Yes. The sculpture stands in open-air Whistler Olympic Plaza and is currently listed as open 24 hours, with no gate or ticket."
-  - q: "Where exactly are the rings?"
-    a: "In Whistler Olympic Plaza at 4163 Village Stroll, inside the pedestrian-only Whistler Village and a few minutes' walk from the Whistler and Blackcomb gondola bases."
-  - q: "Where do I park to see the Olympic Rings?"
-    a: "Use the municipal Day Lots on the edge of Whistler Village and walk in along Village Stroll. Current rates are posted at the lot pay stations."
-  - q: "How long should I spend there?"
-    a: "About 15–30 minutes for photos. Add time for the winter skating rink or a summer event, or for the nearby Audain Art Museum and Whistler Public Library."
+  - q: When is the quietest time to visit the Olympic Rings in Whistler?
+    a: On weekends it is quietest from 7am to 8am and from 12pm to 1pm. Avoid 1pm to 11pm on weekends, the busiest stretch, when people queue for photos.
+  - q: Are the Olympic Rings open at night?
+    a: Yes. The sculpture stands in open-air Whistler Olympic Plaza and is listed as open 24 hours, with no gate or ticket.
+  - q: Where exactly are the rings?
+    a: In Whistler Olympic Plaza at 4163 Village Stroll, inside the pedestrian-only Whistler Village and a few minutes' walk from the Whistler and Blackcomb gondola bases.
+  - q: Where do I park to see the Olympic Rings?
+    a: Use the municipal Day Lots on the edge of Whistler Village and walk in along Village Stroll. Current rates are posted at the lot pay stations.
+  - q: How long should I spend there?
+    a: About 15–30 minutes for photos. Add time for the winter skating rink or a summer event, or for the nearby Audain Art Museum and Whistler Public Library.
 aiGenerated: true
 draft: false
 ---

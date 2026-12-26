@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sapa-sa-pa-stone-church
-srcHash: '4264983c514b'
+srcHash: 'd760de18b0b4'
 title: 'Iglesia de Piedra de Sa Pa: guía de viaje de Sapa (4.4★)'
 description: 'En la plaza principal de Sa Pa se alza la Iglesia de Piedra, un templo de estilo gótico romano levantado por los franceses en 1895 con piedra gris, que puede contemplarse por fuera de forma gratuita. Valoración de 4.4★ (9,104 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la plaza principal de Sa Pa se alza la Iglesia de Piedra, un templo de estilo gótico romano levantado por los franceses en 1895 con piedra gris, que puede contemplarse por fuera de forma gratuita. Actualmente el recinto abre de 6am a 9pm. Para encontrarla con más calma, conviene ir un día laborable entre las 7am y las 8am. Es mejor evitar los fines de semana de 4pm a 9pm, cuando la plaza se llena de gente.
+quickAnswer: En la plaza principal de Sa Pa se alza la Iglesia de Piedra, un templo de estilo gótico romano levantado por los franceses en 1895 con piedra gris, que puede contemplarse por fuera de forma gratuita. El recinto abre de 6am a 9pm. Para encontrarla con más calma, conviene ir un día laborable entre las 7am y las 8am. Es mejor evitar los fines de semana de 4pm a 9pm, cuando la plaza se llena de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Iglesia de Piedra de Sa Pa?
     a: La mayor tranquilidad se encuentra entre las 7am y las 8am de los días laborables. En cambio, los fines de semana de 4pm a 9pm son las horas de mayor afluencia en la plaza, así que es mejor evitarlas.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora, el recinto abre todos los días de 6am a 9pm. Como el acceso puede variar por los oficios religiosos y los días festivos, se recomienda comprobarlo antes de ir.
+    a: El recinto abre todos los días de 6am a 9pm. Como el acceso puede variar por los oficios religiosos y los días festivos, se recomienda comprobarlo antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con 20–40 minutos basta para ver la fachada y el recinto, además del interior si está abierto. Si también piensa visitar el lago de Sa Pa o el monte Hàm Rồng, que están al lado, calcule una hora más como mínimo.
   - q: ¿Se puede entrar?
@@ -28,7 +28,7 @@ El edificio está en P. Hàm Rồng, de cara a la amplia plaza que ocupa el cent
 
 Las primeras horas de la mañana de los días laborables son las más tranquilas. Entre las 7am y las 8am la plaza está casi vacía, y la fachada de piedra recibe una luz temprana y limpia que la recorta contra las colinas del fondo.
 
-Es preferible evitar los fines de semana de 4pm a 9pm. En esa franja, la de mayor afluencia, la plaza se llena de grupos organizados, fotógrafos, vendedores ambulantes y familias que salen a pasear al caer la tarde. Por ahora, el recinto abre todos los días de 6am a 9pm. Al tratarse de una iglesia en activo, el horario puede cambiar por los oficios religiosos y los días festivos, así que conviene comprobarlo antes de ir.
+Es preferible evitar los fines de semana de 4pm a 9pm. En esa franja, la de mayor afluencia, la plaza se llena de grupos organizados, fotógrafos, vendedores ambulantes y familias que salen a pasear al caer la tarde. El recinto abre todos los días de 6am a 9pm. Al tratarse de una iglesia en activo, el horario puede cambiar por los oficios religiosos y los días festivos, así que conviene comprobarlo antes de ir.
 
 - **Tiempo necesario:** 20–40 minutos para ver el exterior y el recinto, y para echar un vistazo al interior si las puertas están abiertas
 - **Mejores fotos:** las que se toman desde el extremo opuesto de la plaza, donde el campanario cabe entero en el encuadre

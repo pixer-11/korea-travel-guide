@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: iquitos-casa-de-fierro
-srcHash: '224542bfb9ee'
+srcHash: 'a6d5433c1577'
 title: 'Casa de Fierro: guía de viaje de Iquitos (4.5★)'
 description: En pleno centro de Iquitos, en la esquina de la Plaza de Armas (Jirón Putumayo 182), se levanta la Casa de Fierro, una casa prefabricada de hierro que suele atribuirse a Gustave Eiffel. Con 4.5★ (1,191 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En la esquina de la Plaza de Armas, en el centro de Iquitos, se encuentra la Casa de Fierro (Jirón Putumayo 182). Esta casa prefabricada de hierro se atribuye por lo general a Gustave Eiffel. Su fachada metálica atornillada puede contemplarse desde la plaza a cualquier hora. En su interior funciona hoy un restaurante, que actualmente abre de lunes a sábado de 11am a 10pm y cierra los domingos. Para ver el exterior bastan unos 20 minutos, aunque la visita se alarga si decide comer en la planta alta.
+quickAnswer: En la esquina de la Plaza de Armas, en el centro de Iquitos, se encuentra la Casa de Fierro (Jirón Putumayo 182). Esta casa prefabricada de hierro se atribuye por lo general a Gustave Eiffel. Su fachada metálica atornillada puede contemplarse desde la plaza a cualquier hora. En su interior funciona hoy un restaurante, que abre de lunes a sábado de 11am a 10pm y cierra los domingos. Para ver el exterior bastan unos 20 minutos, aunque la visita se alarga si decide comer en la planta alta.
 faq:
   - q: ¿Dónde se encuentra exactamente la Casa de Fierro en Iquitos?
     a: Se halla en el Jirón Putumayo 182, en la esquina de la Plaza de Armas, en el centro de Iquitos. Queda a una cuadra del Malecón Tarapacá, junto al río, y la catedral, la Iglesia Matriz, se alza al otro lado de la plaza.
   - q: ¿Se puede entrar en la Casa de Fierro?
-    a: Como el edificio alberga hoy un restaurante, entrar suele implicar comer o tomar algo. Actualmente abre de lunes a sábado, de 11am a 10pm, y cierra los domingos. La fachada de hierro, en cambio, puede verse desde la plaza en cualquier momento.
+    a: Como el edificio alberga hoy un restaurante, entrar suele implicar comer o tomar algo. Abre de lunes a sábado, de 11am a 10pm, y cierra los domingos. La fachada de hierro, en cambio, puede verse desde la plaza en cualquier momento.
   - q: ¿De verdad la diseñó Gustave Eiffel?
     a: La autoría se atribuye con frecuencia a Eiffel, y así lo cuenta la tradición local. Sin embargo, los historiadores la han puesto en duda y no existe ningún documento fiable que lo vincule personalmente con esta casa. Lo más prudente es describirla como un edificio prefabricado de hierro de la época del caucho cuya autoría se atribuye a Eiffel.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -47,7 +47,7 @@ Este último detalle no es menor. En Iquitos hace calor y humedad todo el año, 
 
 ## Comer en la Casa de Fierro
 
-Hoy el edificio alberga un restaurante, así que para conocer el interior lo habitual es sentarse a comer o a tomar algo. Por ahora abre de lunes a sábado de 11am a 10pm. Como cierra los domingos, quien la visite en fin de semana debería ir el sábado.
+Hoy el edificio alberga un restaurante, así que para conocer el interior lo habitual es sentarse a comer o a tomar algo. Abre de lunes a sábado de 11am a 10pm. Como cierra los domingos, quien la visite en fin de semana debería ir el sábado.
 
 El almuerzo encaja de forma natural tras una mañana recorriendo la plaza y la ribera. También es buena opción cenar temprano, cuando ya ha pasado lo peor del calor. La carta puede cambiar. Consulte la carta expuesta en la puerta antes de sentarse y no espere encontrar un museo. Tenga presente que lo que le trae es el edificio y la vista de la plaza, y valore la comida por sus propios méritos.
 

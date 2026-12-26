@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: vancouver-lonsdale-quay-market
-srcHash: '9ffec224767e'
+srcHash: '8fcc332b3718'
 title: 'Lonsdale Quay Market: guía de viaje de Vancouver (4.4★)'
 description: Junto a la terminal del SeaBus de Lonsdale Quay, en el frente marítimo de North Vancouver, se encuentra Lonsdale Quay Market, a un breve trayecto en ferri por la ensenada de Burrard desde Waterfront Station, en el centro. Con 4.4★ (7,841 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
-quickAnswer: En el frente marítimo de North Vancouver, pegado a la terminal del SeaBus de Lonsdale Quay, se alza Lonsdale Quay Market. Para llegar basta con un breve trayecto en ferri por la ensenada de Burrard desde Waterfront Station, en el centro de la ciudad. Actualmente abre todos los días de 9am a 7pm. La franja más tranquila suele ser de 9am a 11am; en cambio, conviene evitar los fines de semana de 12pm a 7pm, cuando se concentra la mayor afluencia.
+quickAnswer: En el frente marítimo de North Vancouver, pegado a la terminal del SeaBus de Lonsdale Quay, se alza Lonsdale Quay Market. Para llegar basta con un breve trayecto en ferri por la ensenada de Burrard desde Waterfront Station, en el centro de la ciudad. Abre todos los días de 9am a 7pm. La franja más tranquila suele ser de 9am a 11am; en cambio, conviene evitar los fines de semana de 12pm a 7pm, cuando se concentra la mayor afluencia.
 faq:
   - q: ¿Cómo se llega a Lonsdale Quay Market desde el centro de Vancouver?
     a: En Waterfront Station se toma el SeaBus, que cruza la ensenada de Burrard en unos quince minutos y atraca justo enfrente del mercado. En los torniquetes puede pagar con la tarjeta Compass o acercando una tarjeta bancaria sin contacto.
   - q: ¿Cuál es el momento más tranquilo para visitar Lonsdale Quay Market?
     a: Tanto entre semana como en fin de semana, la calma suele reinar de 9am a 11am. Procure no ir un fin de semana entre las 12pm y las 7pm, que es cuando hay más gente.
   - q: ¿Cuál es el horario?
-    a: Por ahora, el mercado abre de 9am a 7pm los siete días de la semana. Como el horario puede variar, compruébelo antes si piensa ir a última hora.
+    a: El mercado abre de 9am a 7pm los siete días de la semana. Como el horario puede variar, compruébelo antes si piensa ir a última hora.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre una hora y una hora y media para recorrer la planta de comida, las tiendas del piso superior y el paseo marítimo. Si suma el Shipyards District y Lower Lonsdale, tendrá plan para media jornada.
   - q: ¿Qué hay cerca?
@@ -58,7 +58,7 @@ Algunas costumbres que facilitan la visita:
 - **Pague con tarjeta.** En Canadá se aceptan tarjetas y pagos sin contacto casi en todas partes, también en los mostradores del mercado.
 - **La propina en el mostrador es opcional.** Es posible que el datáfono le sugiera dejarla. En el servicio de mostrador queda a su criterio; en el servicio de mesa, lo habitual en Canadá es un 15–20%.
 - **Valide el billete del SeaBus.** En los torniquetes puede usar la tarjeta Compass o acercar una tarjeta bancaria sin contacto. La tarifa vigente aparece en la web de TransLink y en la propia terminal.
-- **Tenga presente la hora de cierre.** Actualmente el mercado cierra a las 7pm, así que, si cruza a última hora de la tarde, es posible que encuentre las persianas bajadas.
+- **Tenga presente la hora de cierre.** El mercado cierra a las 7pm, así que, si cruza a última hora de la tarde, es posible que encuentre las persianas bajadas.
 
 ## El SeaBus, parte de la excursión
 

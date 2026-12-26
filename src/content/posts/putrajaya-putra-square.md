@@ -62,36 +62,18 @@ place:
 tags:
   - putrajaya
   - old quarter
-quickAnswer: >-
-  Putra Square (Dataran Putra) is the circular ceremonial plaza in Presint 1,
-  Putrajaya, set between the pink-domed Putra Mosque and Perdana Putra, the
-  Prime Minister's office. It is usually quietest between 7am and 9am on any
-  day, while weekends get crowded from 2pm to 10pm. The square currently opens
-  6am–10pm, so an early visit gets you soft light and space for photos.
+quickAnswer: Putra Square (Dataran Putra) is the circular ceremonial plaza in Presint 1, Putrajaya, set between the pink-domed Putra Mosque and Perdana Putra, the Prime Minister's office. It is usually quietest between 7am and 9am on any day, while weekends get crowded from 2pm to 10pm. The square opens 6am–10pm, so an early visit gets you soft light and space for photos.
 faq:
   - q: When is the quietest time to visit Putra Square?
-    a: >-
-      Usually between 7am and 9am, on weekdays and weekends alike. Avoid weekend
-      afternoons and evenings: 2pm–10pm is typically the busiest stretch.
+    a: 'Usually between 7am and 9am, on weekdays and weekends alike. Avoid weekend afternoons and evenings: 2pm–10pm is typically the busiest stretch.'
   - q: What are Putra Square's opening hours?
-    a: >-
-      At the moment the square opens 6am–10pm every day of the week. Hours can
-      change, so check before a late visit. Putra Mosque has its own separate
-      visiting times and closes to tourists during prayers.
+    a: The square opens 6am–10pm every day of the week. Hours can change, so check before a late visit. Putra Mosque has its own separate visiting times and closes to tourists during prayers.
   - q: How do I get to Putra Square from Kuala Lumpur?
-    a: >-
-      Take the KLIA Transit from KL Sentral to Putrajaya & Cyberjaya station,
-      then a short Grab ride to Presint 1. Or take a Grab directly from the
-      city, about 25km to the north.
+    a: Take the KLIA Transit from KL Sentral to Putrajaya & Cyberjaya station, then a short Grab ride to Presint 1. Or take a Grab directly from the city, about 25km to the north.
   - q: How long should I spend there?
-    a: >-
-      Allow 30–45 minutes for the square itself. With Putra Mosque and a walk
-      along Putrajaya Lake, plan for half a day.
+    a: Allow 30–45 minutes for the square itself. With Putra Mosque and a walk along Putrajaya Lake, plan for half a day.
   - q: Is there a dress code?
-    a: >-
-      The square has no formal rule, but modest clothing is respectful next to
-      the mosque. To enter Putra Mosque, non-Muslim visitors are given robes,
-      women cover their hair, and shoes come off.
+    a: The square has no formal rule, but modest clothing is respectful next to the mosque. To enter Putra Mosque, non-Muslim visitors are given robes, women cover their hair, and shoes come off.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

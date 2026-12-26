@@ -36,18 +36,18 @@ place:
 tags:
   - "borjomi"
   - "hidden gem"
-quickAnswer: "Gogia Fortress is a medieval hilltop ruin above Borjomi, Georgia, reached on foot from Giorgi Saakadze Street. Google currently lists it as open 24 hours, and you get stone walls and a view down over the town and the Mtkvari valley. Allow 1–2 hours for the round trip, go in daylight with water and decent footing, and put plus code R9RG+HH7 into your maps app."
+quickAnswer: Gogia Fortress is a medieval hilltop ruin above Borjomi, Georgia, reached on foot from Giorgi Saakadze Street. Google lists it as open 24 hours, and you get stone walls and a view down over the town and the Mtkvari valley. Allow 1–2 hours for the round trip, go in daylight with water and decent footing, and put plus code R9RG+HH7 into your maps app.
 faq:
-  - q: "How do I find Gogia Fortress in Borjomi?"
-    a: "It's listed on Giorgi Saakadze Street at plus code R9RG+HH7. Paste that code into Google Maps before you set off, because signs on the ground are limited. From the town centre you reach it on foot by an uphill walk."
-  - q: "How long does a visit take?"
-    a: "Allow one to two hours for the climb, a look around the walls and the walk back down. Fit walkers in a hurry can do it faster."
-  - q: "When is the best time to go?"
-    a: "Google currently lists the site as open 24 hours because it's an ungated ruin, but go in daylight. Morning and late afternoon are cooler, and the light is better for photos. Late spring to early autumn gives you the driest paths. Ice and snow can make the climb risky in winter."
-  - q: "What should I expect at the fortress?"
-    a: "A medieval ruin with fragmentary stone walls and views over Borjomi and the Mtkvari valley. There are no facilities, so bring water, wear shoes with grip and carry your rubbish back down."
-  - q: "What else is nearby?"
-    a: "Borjomi Central Park and its mineral-water spring are down in town. The Romanov Palace at Likani is a short trip away, and Borjomi-Kharagauli National Park and the narrow-gauge railway to Bakuriani are both easy to reach from Borjomi."
+  - q: How do I find Gogia Fortress in Borjomi?
+    a: It's listed on Giorgi Saakadze Street at plus code R9RG+HH7. Paste that code into Google Maps before you set off, because signs on the ground are limited. From the town centre you reach it on foot by an uphill walk.
+  - q: How long does a visit take?
+    a: Allow one to two hours for the climb, a look around the walls and the walk back down. Fit walkers in a hurry can do it faster.
+  - q: When is the best time to go?
+    a: Google lists the site as open 24 hours because it's an ungated ruin, but go in daylight. Morning and late afternoon are cooler, and the light is better for photos. Late spring to early autumn gives you the driest paths. Ice and snow can make the climb risky in winter.
+  - q: What should I expect at the fortress?
+    a: A medieval ruin with fragmentary stone walls and views over Borjomi and the Mtkvari valley. There are no facilities, so bring water, wear shoes with grip and carry your rubbish back down.
+  - q: What else is nearby?
+    a: Borjomi Central Park and its mineral-water spring are down in town. The Romanov Palace at Likani is a short trip away, and Borjomi-Kharagauli National Park and the narrow-gauge railway to Bakuriani are both easy to reach from Borjomi.
 aiGenerated: true
 draft: false
 ---
@@ -77,7 +77,7 @@ Most people manage the climb, a slow look around and the walk back in one to two
 
 ## When the hill works best
 
-Google currently shows the site as open 24 hours. In practice that just means it's an open ruin with no gate. Opening hours aren't really the question here. Light and weather are.
+Google shows the site as open 24 hours. In practice that just means it's an open ruin with no gate. Opening hours aren't really the question here. Light and weather are.
 
 Morning and late afternoon are the gentlest times to climb. The slope isn't baking in the midday sun then, and the low light picks out the texture of the stone. Late spring through early autumn gives you dry paths and green slopes. In winter, snow and ice can make the final stretch treacherous, so judge the ground on the day and don't push it.
 

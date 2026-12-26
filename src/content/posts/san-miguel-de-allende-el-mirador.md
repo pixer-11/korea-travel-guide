@@ -67,18 +67,18 @@ place:
 tags:
   - "san miguel de allende"
   - "night view"
-quickAnswer: "El Mirador is the hillside lookout on Salida Real a Querétaro, above San Miguel de Allende's Zona Centro, with a view across the whole town to the pink spires of the Parroquia. It is currently listed as open 24 hours, and it is usually calmest from 7am to 8am on any day of the week. Try not to come on weekends between 11am and 10pm, when it is at its busiest."
+quickAnswer: El Mirador is the hillside lookout on Salida Real a Querétaro, above San Miguel de Allende's Zona Centro, with a view across the whole town to the pink spires of the Parroquia. It is listed as open 24 hours, and it is usually calmest from 7am to 8am on any day of the week. Try not to come on weekends between 11am and 10pm, when it is at its busiest.
 faq:
-  - q: "When is the quietest time to visit El Mirador?"
-    a: "It's usually calmest from 7am to 8am, on weekdays and weekends alike. Weekends from 11am to 10pm are the busiest hours, so avoid them if you want space at the railing."
-  - q: "How do I get to El Mirador from the Jardín Principal?"
-    a: "Walk east on Calle Correo and keep going up Salida Real a Querétaro. It's about 15–20 minutes, mostly steep and cobbled. You can also take a taxi up, ask for \"el Mirador\", and walk back down."
-  - q: "Is El Mirador open at night?"
-    a: "It's currently listed as open 24 hours. The lit Parroquia looks good after dark, but take a taxi back because the road is steep and poorly lit."
-  - q: "How long should I spend there?"
-    a: "Most visitors stay 20–40 minutes. Add more time if you're waiting for sunset or carrying on uphill to El Charco del Ingenio botanical garden."
-  - q: "What can I see from the lookout?"
-    a: "You can see the whole historic centre of San Miguel de Allende: the Parroquia de San Miguel Arcángel's spires, church domes and the town's coloured rooftops. On clear days the view reaches the plain and the Presa Allende reservoir."
+  - q: When is the quietest time to visit El Mirador?
+    a: It's usually calmest from 7am to 8am, on weekdays and weekends alike. Weekends from 11am to 10pm are the busiest hours, so avoid them if you want space at the railing.
+  - q: How do I get to El Mirador from the Jardín Principal?
+    a: Walk east on Calle Correo and keep going up Salida Real a Querétaro. It's about 15–20 minutes, mostly steep and cobbled. You can also take a taxi up, ask for "el Mirador", and walk back down.
+  - q: Is El Mirador open at night?
+    a: It's listed as open 24 hours. The lit Parroquia looks good after dark, but take a taxi back because the road is steep and poorly lit.
+  - q: How long should I spend there?
+    a: Most visitors stay 20–40 minutes. Add more time if you're waiting for sunset or carrying on uphill to El Charco del Ingenio botanical garden.
+  - q: What can I see from the lookout?
+    a: 'You can see the whole historic centre of San Miguel de Allende: the Parroquia de San Miguel Arcángel''s spires, church domes and the town''s coloured rooftops. On clear days the view reaches the plain and the Presa Allende reservoir.'
 aiGenerated: true
 draft: false
 ---
@@ -97,7 +97,7 @@ The easier option is a taxi. Ask for "el Mirador" and every driver will know it.
 
 ## Timing the view
 
-The overlook is currently listed as open 24 hours, so the time you come is about light and crowds, not opening times.
+The overlook is listed as open 24 hours, so the time you come is about light and crowds, not opening times.
 
 - **Quietest:** 7am–8am, weekdays and weekends alike. Early sun lights the façades and you get the railing to yourself.
 - **Busiest:** weekends from 11am to 10pm. Through those hours you'll be waiting for gaps between groups to get a clear shot.

@@ -54,18 +54,18 @@ place:
 tags:
   - "tbilisi"
   - "local market"
-quickAnswer: "Dry Bridge Market is Tbilisi's open-air flea market, laid out on and around the Dry Bridge (Mshrali Khidi) and in Dedaena Park, a short walk from Liberty Square. It is currently open 11:00 AM–6:00 PM every day. It's calmest from 11am to 12pm, and weekend afternoons from 1pm to 6pm are the busiest stretch, so arrive at opening."
+quickAnswer: Dry Bridge Market is Tbilisi's open-air flea market, laid out on and around the Dry Bridge (Mshrali Khidi) and in Dedaena Park, a short walk from Liberty Square. It is open 11:00 AM–6:00 PM every day. It's calmest from 11am to 12pm, and weekend afternoons from 1pm to 6pm are the busiest stretch, so arrive at opening.
 faq:
-  - q: "When is the quietest time to visit Dry Bridge Market?"
-    a: "Between 11am and 12pm, on weekdays and weekends alike. Avoid weekends from 1pm to 6pm, which is the busiest period."
-  - q: "How do I get to Dry Bridge Market?"
-    a: "Take metro Line 1 to Liberty Square (Tavisupleba), then walk downhill toward the Mtkvari River. It takes about 15 minutes. You can also walk along the embankment from the Bridge of Peace."
-  - q: "What are the opening hours?"
-    a: "At the moment it is open 11:00 AM–6:00 PM every day. Stalls can thin out in bad weather or out of season, so check before a winter or rainy-day visit."
-  - q: "Can I pay by card?"
-    a: "Rarely. Most sellers work from blankets and tables and expect cash in Georgian lari. Bargaining is normal."
-  - q: "Can I take antiques out of Georgia?"
-    a: "Genuine antiques and cultural items are subject to export restrictions. Ask the seller about the required documents before you buy anything that is truly old."
+  - q: When is the quietest time to visit Dry Bridge Market?
+    a: Between 11am and 12pm, on weekdays and weekends alike. Avoid weekends from 1pm to 6pm, which is the busiest period.
+  - q: How do I get to Dry Bridge Market?
+    a: Take metro Line 1 to Liberty Square (Tavisupleba), then walk downhill toward the Mtkvari River. It takes about 15 minutes. You can also walk along the embankment from the Bridge of Peace.
+  - q: What are the opening hours?
+    a: It is open 11:00 AM–6:00 PM every day. Stalls can thin out in bad weather or out of season, so check before a winter or rainy-day visit.
+  - q: Can I pay by card?
+    a: Rarely. Most sellers work from blankets and tables and expect cash in Georgian lari. Bargaining is normal.
+  - q: Can I take antiques out of Georgia?
+    a: Genuine antiques and cultural items are subject to export restrictions. Ask the seller about the required documents before you buy anything that is truly old.
 aiGenerated: true
 draft: false
 ---
@@ -102,7 +102,7 @@ Haggling is expected, but keep it friendly. Ask the price, offer lower, and let 
 
 ## Beating the afternoon crowd
 
-Time it well. The market currently opens 11:00 AM–6:00 PM every day. It is an outdoor market, though, so weather and the season can thin out the stalls or send sellers home early. On a cold or rainy day, check before you go.
+Time it well. The market opens 11:00 AM–6:00 PM every day. It is an outdoor market, though, so weather and the season can thin out the stalls or send sellers home early. On a cold or rainy day, check before you go.
 
 The calm window is 11am–12pm on both weekdays and weekends. That hour gives you room at the tables and sellers who have time to talk. Try not to arrive between 1pm and 6pm on a weekend. That is when the bridge gets crowded and the best pieces have usually been picked over.
 

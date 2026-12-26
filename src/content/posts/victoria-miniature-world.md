@@ -52,16 +52,16 @@ tags:
   - "museum"
 quickAnswer: "Miniature World is a museum of hand-built dioramas and model railways at 649 Humboldt St, set in the Fairmont Empress building on Victoria's Inner Harbour in downtown Victoria. Plan on 1–1.5 hours. Weekends between 12pm and 5pm are the busiest stretch, so arrive closer to the current 10am opening."
 faq:
-  - q: "When is the quietest time to visit Miniature World?"
-    a: "Weekends from 12pm to 5pm are the busiest period, so a weekend visit is calmest before noon, ideally right at the current 10am opening. No quiet-window data is available for weekdays."
-  - q: "How long does Miniature World take?"
-    a: "Most visitors spend 1–1.5 hours. Allow longer if you plan to press every animated display or study the battle dioramas closely."
-  - q: "Where is the entrance?"
-    a: "At 649 Humboldt St, on the side of the Fairmont Empress building, across from the Victoria Conference Centre. It is not through the hotel's main harbour lobby."
-  - q: "What is near Miniature World?"
-    a: "The Royal BC Museum and BC Parliament Buildings are a short walk south, the Inner Harbour is around the corner, and Beacon Hill Park is about ten minutes away on foot."
-  - q: "What are the opening hours?"
-    a: "Currently 10am–5:15pm daily. Hours can shift with the season and holidays, so confirm on the official site before you go."
+  - q: When is the quietest time to visit Miniature World?
+    a: Weekends from 12pm to 5pm are the busiest period, so a weekend visit is calmest before noon, ideally right at the current 10am opening. No quiet-window data is available for weekdays.
+  - q: How long does Miniature World take?
+    a: Most visitors spend 1–1.5 hours. Allow longer if you plan to press every animated display or study the battle dioramas closely.
+  - q: Where is the entrance?
+    a: At 649 Humboldt St, on the side of the Fairmont Empress building, across from the Victoria Conference Centre. It is not through the hotel's main harbour lobby.
+  - q: What is near Miniature World?
+    a: The Royal BC Museum and BC Parliament Buildings are a short walk south, the Inner Harbour is around the corner, and Beacon Hill Park is about ten minutes away on foot.
+  - q: What are the opening hours?
+    a: 10am–5:15pm daily. Hours can shift with the season and holidays, so confirm on the official site before you go.
 aiGenerated: true
 draft: false
 ---
@@ -95,7 +95,7 @@ Downtown parking is metered or in paid lots. Most visitors staying in the core s
 
 The building is compact, so crowds are felt fast. Our foot-traffic data marks weekends from 12pm to 5pm as the busiest window. Avoid that slot if you can; the narrow aisles back up and the push-button cases draw queues of children.
 
-At the moment it opens 10am–5:15pm every day of the week. Hours can change seasonally and over holidays, so check the official site for this month's schedule. Give yourself at least an hour before closing. Rushing defeats the point of a place built on small detail.
+It opens 10am–5:15pm every day of the week. Hours can change seasonally and over holidays, so check the official site for this month's schedule. Give yourself at least an hour before closing. Rushing defeats the point of a place built on small detail.
 
 ## Moving through without the jam
 

@@ -54,18 +54,18 @@ place:
 tags:
   - "darwin"
   - "night view"
-quickAnswer: "Stokes Hill Wharf sits on the Darwin Waterfront at 45 Stokes Hill Rd in Darwin City. It's a historic working wharf with a fishing platform, casual restaurants, a tourist facility and wide harbour views, and it's currently open 11am–9pm. Go on a weekday between 11am and 12pm for the calmest visit, and avoid weekend evenings from 5pm to 9pm, when it's at its busiest."
+quickAnswer: Stokes Hill Wharf sits on the Darwin Waterfront at 45 Stokes Hill Rd in Darwin City. It's a historic working wharf with a fishing platform, casual restaurants, a tourist facility and wide harbour views, and it's open 11am–9pm. Go on a weekday between 11am and 12pm for the calmest visit, and avoid weekend evenings from 5pm to 9pm, when it's at its busiest.
 faq:
-  - q: "When is the quietest time to visit Stokes Hill Wharf?"
-    a: "BestTime's forecast of typical foot traffic shows weekdays between 11am and 12pm are usually the calmest. Weekend evenings from 5pm to 9pm are normally the busiest, so avoid them if you want a table without waiting."
-  - q: "How do I get to Stokes Hill Wharf from Darwin city centre?"
-    a: "Walk from Smith Street Mall towards the Darwin Waterfront, using the elevated walkway and lift down the escarpment. Then carry on past the Wave Lagoon and the Convention Centre. It takes roughly 15–20 minutes. The Waterfront also has parking, and taxis can drop you on Stokes Hill Road."
-  - q: "What are the opening hours?"
-    a: "At the moment the wharf is listed as open 11am–9pm every day. Hours for individual outlets and the tourist facility can change, so check before you go, especially on public holidays."
-  - q: "Can I swim or fish at Stokes Hill Wharf?"
-    a: "Fishing from the wharf is popular, and there's a fishing platform. Swimming in the harbour is not safe because of saltwater crocodiles and box jellyfish. Use the Wave Lagoon or Recreation Lagoon at the nearby Waterfront instead."
-  - q: "What else is nearby?"
-    a: "The Royal Flying Doctor Service Tourist Facility is on the wharf itself. The WWII Oil Storage Tunnels and the Darwin Waterfront lagoons are a short walk away, and Smith Street Mall is about 15–20 minutes on foot."
+  - q: When is the quietest time to visit Stokes Hill Wharf?
+    a: BestTime's forecast of typical foot traffic shows weekdays between 11am and 12pm are usually the calmest. Weekend evenings from 5pm to 9pm are normally the busiest, so avoid them if you want a table without waiting.
+  - q: How do I get to Stokes Hill Wharf from Darwin city centre?
+    a: Walk from Smith Street Mall towards the Darwin Waterfront, using the elevated walkway and lift down the escarpment. Then carry on past the Wave Lagoon and the Convention Centre. It takes roughly 15–20 minutes. The Waterfront also has parking, and taxis can drop you on Stokes Hill Road.
+  - q: What are the opening hours?
+    a: The wharf is listed as open 11am–9pm every day. Hours for individual outlets and the tourist facility can change, so check before you go, especially on public holidays.
+  - q: Can I swim or fish at Stokes Hill Wharf?
+    a: Fishing from the wharf is popular, and there's a fishing platform. Swimming in the harbour is not safe because of saltwater crocodiles and box jellyfish. Use the Wave Lagoon or Recreation Lagoon at the nearby Waterfront instead.
+  - q: What else is nearby?
+    a: The Royal Flying Doctor Service Tourist Facility is on the wharf itself. The WWII Oil Storage Tunnels and the Darwin Waterfront lagoons are a short walk away, and Smith Street Mall is about 15–20 minutes on foot.
 aiGenerated: true
 draft: false
 ---
@@ -109,7 +109,7 @@ Sit at the western edge of the tables if you want the sunset across the harbour.
 
 ## Beating the crowd to the rail
 
-Timing makes more difference here than anything else. At the moment the wharf area is open 11am–9pm daily. BestTime's forecast of typical foot traffic shows that weekdays from 11am to 12pm are usually the calmest. That's the window for a quiet look at the history displays and a free spot at the railing.
+Timing makes more difference here than anything else. The wharf area is open 11am–9pm daily. BestTime's forecast of typical foot traffic shows that weekdays from 11am to 12pm are usually the calmest. That's the window for a quiet look at the history displays and a free spot at the railing.
 
 Avoid weekend evenings from 5pm to 9pm if you can. That's usually the peak, when sunset, dinner and cruise departures all happen at once. Tables fill up and the queues at the counters get long.
 

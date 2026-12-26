@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-hiroshima-orizuru-tower
-srcHash: 'b7c57f7af63d'
+srcHash: '1ee25479a813'
 title: 'Torre Orizuru de Hiroshima: guía de viaje (4.0★)'
 description: 'Junto a la Cúpula de la Bomba Atómica, en la avenida Aioi-dori del barrio de Ōtemachi (distrito de Naka), se alza la Torre Orizuru de Hiroshima, cuya azotea al aire libre se asoma directamente sobre la Cúpula y el Parque Conmemorativo de la Paz. 4.0★ (4,638 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Junto a la Cúpula de la Bomba Atómica, en la avenida Aioi-dori del barrio de Ōtemachi (distrito de Naka), se alza la Torre Orizuru de Hiroshima (Hiroshima Orizuru Tower). Desde su azotea al aire libre se contemplan a vista de pájaro la Cúpula y el Parque Conmemorativo de la Paz. Tanto entre semana como en fin de semana, la franja más tranquila es la de 10am a 11am. Los sábados y domingos conviene evitar el intervalo de 1pm–5pm.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 60 y 90 minutos. Es tiempo suficiente para subir a la azotea, plegar una grulla de papel y hacer una pausa en la cafetería de la primera planta.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 10am a 6pm. Como el horario varía a lo largo del año, consulte la web oficial antes de ir.
+    a: Abre de 10am a 6pm. Como el horario varía a lo largo del año, consulte la web oficial antes de ir.
   - q: ¿Qué hay en los alrededores?
     a: La Cúpula de la Bomba Atómica está justo al lado. Cruzando el puente Aioi se llega al Parque Conmemorativo de la Paz, y el Museo Conmemorativo de la Paz queda a unos 10 minutos a pie. Tanto la galería comercial Hondōri como el Castillo de Hiroshima están a menos de unos 15 minutos andando.
 ---
@@ -50,7 +50,7 @@ Todo lo que hay en las inmediaciones puede recorrerse a pie:
 
 ## Cómo esquivar las aglomeraciones en el mirador
 
-Lo ideal es subir primero a la torre y recorrer el parque después. Actualmente abre a las 10am y cierra a las 6pm, pero los miradores ajustan su horario según la temporada, de modo que conviene consultar en la web oficial el horario del mes en curso.
+Lo ideal es subir primero a la torre y recorrer el parque después. Abre a las 10am y cierra a las 6pm, pero los miradores ajustan su horario según la temporada, de modo que conviene consultar en la web oficial el horario del mes en curso.
 
 La franja de 10am a 11am suele ser la más tranquila, tanto entre semana como en fin de semana. Procure no llegar entre la 1pm y las 5pm de un sábado o domingo: son las horas en que el mirador y los ascensores registran más afluencia y las familias ocupan las mesas de plegado. Si empieza a las 10am, disfrutará de las vistas con la luz de la mañana y aún llegará al Museo Conmemorativo de la Paz antes del mediodía.
 

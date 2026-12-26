@@ -46,36 +46,18 @@ place:
 tags:
   - borjomi
   - top attraction
-quickAnswer: >-
-  Borjomi Central Park, also called Borjomi Mineral Water Park, is the wooded
-  gorge park on 9 April Street in Borjomi, Georgia, where you can drink the
-  town's famous mineral water straight from the spring. At the moment it opens
-  9am–8pm daily. Allow 2–4 hours if you add the cable car and the walk up to the
-  sulphur pools.
+quickAnswer: Borjomi Central Park, also called Borjomi Mineral Water Park, is the wooded gorge park on 9 April Street in Borjomi, Georgia, where you can drink the town's famous mineral water straight from the spring. It opens 9am–8pm daily. Allow 2–4 hours if you add the cable car and the walk up to the sulphur pools.
 faq:
   - q: Can you drink the water at Borjomi Central Park?
-    a: >-
-      Yes. The spring pavilion near the entrance has taps of natural Borjomi
-      mineral water. It's lukewarm, salty and slightly sulphurous. Bring a
-      bottle to fill.
+    a: Yes. The spring pavilion near the entrance has taps of natural Borjomi mineral water. It's lukewarm, salty and slightly sulphurous. Bring a bottle to fill.
   - q: What are the opening hours?
-    a: >-
-      At the moment the park opens 9am–8pm every day. Hours can change with the
-      season, so check locally before you go.
+    a: The park opens 9am–8pm every day. Hours can change with the season, so check locally before you go.
   - q: How long should I spend there?
-    a: >-
-      An hour is enough for the spring and a short stroll. Allow 2–4 hours if
-      you add the cable car, the Ferris wheel and the walk up to the sulphur
-      pools.
+    a: An hour is enough for the spring and a short stroll. Allow 2–4 hours if you add the cable car, the Ferris wheel and the walk up to the sulphur pools.
   - q: How do I get to Borjomi from Tbilisi?
-    a: >-
-      Take a marshrutka from Didube bus station, which takes about two and a
-      half to three hours, or the slower scenic train to Borjomi Park station.
-      Either way, the park is a short walk from the centre on 9 April Street.
+    a: Take a marshrutka from Didube bus station, which takes about two and a half to three hours, or the slower scenic train to Borjomi Park station. Either way, the park is a short walk from the centre on 9 April Street.
   - q: What else is near the park?
-    a: >-
-      Likani Palace, the trails of Borjomi-Kharagauli National Park, the Green
-      Monastery and the mountain resort of Bakuriani are all close by.
+    a: Likani Palace, the trails of Borjomi-Kharagauli National Park, the Green Monastery and the mountain resort of Bakuriani are all close by.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-19'

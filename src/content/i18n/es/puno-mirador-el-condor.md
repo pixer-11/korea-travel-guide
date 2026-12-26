@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: puno-mirador-el-condor
-srcHash: 'b4b9e36ecda0'
+srcHash: 'cc8f6daff152'
 title: 'Mirador El Cóndor: guía de viaje de Puno (4.3★)'
 description: 'En el kilómetro 6 de la carretera a Laraqueri, el Mirador El Cóndor domina Puno y ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. 4.3★ (1,247 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el kilómetro 6 de la carretera a Laraqueri, por encima de Puno, el Mirador El Cóndor ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. Según Google, actualmente abre las 24 horas. Suele haber más calma entre semana, de 9am a 1pm. Conviene evitar las noches de fin de semana, de 7pm a 11pm, cuando se concentra más gente.
+quickAnswer: En el kilómetro 6 de la carretera a Laraqueri, por encima de Puno, el Mirador El Cóndor ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. Según Google, abre las 24 horas. Suele haber más calma entre semana, de 9am a 1pm. Conviene evitar las noches de fin de semana, de 7pm a 11pm, cuando se concentra más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Mirador El Cóndor?
     a: Por lo general, hay más calma entre semana, de 9am a 1pm. Procure evitar las noches de fin de semana, de 7pm a 11pm, que suelen ser las de mayor afluencia.
   - q: ¿Cómo se llega al Mirador El Cóndor desde el centro de Puno?
     a: Lo más sencillo es tomar un taxi. Indíquele al conductor la dirección «kilómetro 6, carretera a Laraqueri», acuerde la tarifa antes de salir y pídale que lo espere. En Puno hay más de un mirador dedicado al cóndor, así que es importante dar la dirección exacta.
   - q: ¿Está abierto por la noche?
-    a: 'Según Google, actualmente abre las 24 horas, y las noches de fin de semana son el momento de mayor afluencia gracias a las luces de la ciudad. Después del anochecer, vaya en taxi y abríguese bien: a esta altitud, la temperatura puede bajar de cero.'
+    a: 'Según Google, abre las 24 horas, y las noches de fin de semana son el momento de mayor afluencia gracias a las luces de la ciudad. Después del anochecer, vaya en taxi y abríguese bien: a esta altitud, la temperatura puede bajar de cero.'
   - q: ¿Cuánto tiempo conviene quedarse?
     a: Entre treinta y cuarenta y cinco minutos bastan para disfrutar de la vista y hacer fotos. La visita encaja sin problema en media jornada junto con un paseo en barco a las islas flotantes de los Uros.
   - q: ¿Puede afectarme la altitud?
@@ -36,7 +36,7 @@ Puede combinar la visita con una mañana en las islas flotantes de los Uros. Las
 
 ## Cuándo ir
 
-Según Google, el mirador abre actualmente las 24 horas. Cada momento del día ofrece algo distinto.
+Según Google, el mirador abre las 24 horas. Cada momento del día ofrece algo distinto.
 
 - **Mañanas entre semana, de 9am a 1pm:** suele ser la franja más tranquila. La luz matinal ilumina la bahía de manera uniforme y se distinguen los totorales que rodean a los Uros.
 - **Noches de fin de semana, de 7pm a 11pm:** normalmente es el momento de mayor afluencia, así que es mejor evitarlo si quiere un hueco junto a la baranda. La gente sube para ver las luces de la ciudad que bordean la bahía.

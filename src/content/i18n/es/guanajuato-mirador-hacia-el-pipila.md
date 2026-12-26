@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guanajuato-mirador-hacia-el-pipila
-srcHash: 'e6b991271d24'
+srcHash: '97bf689aad7c'
 title: 'Mirador Hacia El Pipila: guía de viaje de Guanajuato (4.7★)'
 description: 'En la ladera que domina la Zona Centro de Guanajuato se alza el Mirador Hacia El Pipila, donde la gigantesca estatua de piedra del héroe de la Independencia contempla desde lo alto las casas de colores y las cúpulas de la ciudad. 4.7★ (876 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la ladera que domina la Zona Centro de Guanajuato se alza el Mirador Hacia El Pipila, donde la gigantesca estatua de piedra de El Pípila, héroe de la Independencia, contempla desde lo alto las casas de colores y las cúpulas de la ciudad. Los fines de semana, los momentos más tranquilos son de 7am–9am y de 3pm–4pm. Conviene evitar la franja de 9am–1pm, así como las horas de mayor afluencia por la tarde y la noche: de 7pm–8pm y de 10pm–11pm.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Los fines de semana hay más calma de 7am–9am y, de nuevo, de 3pm–4pm. Conviene evitar las franjas de 9am–1pm, 7pm–8pm y 10pm–11pm, que suelen ser las de mayor afluencia.
   - q: ¿Se puede visitar de noche?
-    a: Sí. Según la información actual, el mirador está abierto las 24 horas, y la ciudad iluminada luce muy bien. El funicular tiene su propio horario, expuesto en la estación, así que compruébelo antes de contar con él para bajar.
+    a: Sí. Según la información publicada, el mirador está abierto las 24 horas, y la ciudad iluminada luce muy bien. El funicular tiene su propio horario, expuesto en la estación, así que compruébelo antes de contar con él para bajar.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Unos 30–45 minutos para disfrutar de las vistas y tomar fotos. Si sube o baja a pie, añada unos 20 minutos.
   - q: ¿Qué hay cerca?
@@ -37,7 +37,7 @@ La opción gratuita es a pie. Desde las inmediaciones del teatro parten callejon
 
 ## Cuándo ir: la luz y la afluencia
 
-Según la información actual, el mirador está abierto las 24 horas. Los fines de semana, el momento más tranquilo es de 7am–9am: el valle aún recibe una luz suave y la terraza está casi vacía. Hay un segundo periodo de calma de 3pm–4pm.
+Según la información publicada, el mirador está abierto las 24 horas. Los fines de semana, el momento más tranquilo es de 7am–9am: el valle aún recibe una luz suave y la terraza está casi vacía. Hay un segundo periodo de calma de 3pm–4pm.
 
 Procure no llegar entre las 9am y la 1pm un fin de semana, pues a esas horas se forman tres filas de gente junto a la barandilla. Por la tarde y la noche la afluencia vuelve a dispararse dos veces, de 7pm–8pm y de 10pm–11pm, cuando el público sube a ver las cúpulas iluminadas. Si le interesa la vista nocturna, llegue poco antes de las 7pm y márchese antes de la segunda oleada.
 

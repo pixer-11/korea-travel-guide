@@ -66,7 +66,7 @@ Una vez en el pueblo, todo queda cerca. El edificio está a orillas del lago, ju
 
 ## Cuándo visitar el edificio
 
-Actualmente abre de 9:00am a 11:30pm todos los días de la semana. Como los horarios pueden variar, conviene comprobarlos en la web oficial poco antes de la fecha. Los momentos más tranquilos suelen ser entre semana de 9am a 10am y cualquier noche de 8pm a 11pm.
+Abre de 9:00am a 11:30pm todos los días de la semana. Como los horarios pueden variar, conviene comprobarlos en la web oficial poco antes de la fecha. Los momentos más tranquilos suelen ser entre semana de 9am a 10am y cualquier noche de 8pm a 11pm.
 
 Procure no acudir un fin de semana entre las 10am y las 5pm, que es cuando los autocares y los excursionistas de un día suelen llenar el lugar. Una mañana entre semana le permitirá recorrer las exposiciones y contemplar el telescopio Brashear con espacio para verlo como es debido.
 

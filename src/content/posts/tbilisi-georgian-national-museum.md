@@ -40,18 +40,18 @@ place:
 tags:
   - "tbilisi"
   - "Georgian National Museum"
-quickAnswer: "The Georgian National Museum sits at 3 Shota Rustaveli Ave in central Tbilisi, a short walk from Liberty Square metro (Line 1). Plan two to three hours for the Archaeological Treasury's ancient gold, the Dmanisi hominid fossils and the Soviet Occupation Hall. It is currently open Tuesday to Sunday, 10am–6pm, and closed on Mondays."
+quickAnswer: The Georgian National Museum sits at 3 Shota Rustaveli Ave in central Tbilisi, a short walk from Liberty Square metro (Line 1). Plan two to three hours for the Archaeological Treasury's ancient gold, the Dmanisi hominid fossils and the Soviet Occupation Hall. It is open Tuesday to Sunday, 10am–6pm, and closed on Mondays.
 faq:
-  - q: "How do I get to the Georgian National Museum by metro?"
-    a: "Take Line 1 to Liberty Square (Tavisuplebis Moedani) station. From there it is a few minutes' walk to 3 Shota Rustaveli Ave, just off the square."
-  - q: "Is the Georgian National Museum open on Mondays?"
-    a: "Not at the moment. It currently opens Tuesday to Sunday, 10am–6pm, and closes on Mondays. Hours can change by season and on holidays, so check the official site before you go."
-  - q: "How long should I spend at the museum?"
-    a: "Plan on two to three hours. The Archaeological Treasury alone can take an hour, and temporary exhibitions add more."
-  - q: "What are the highlights?"
-    a: "The Archaeological Treasury's Colchian and Trialeti gold, the Dmanisi hominid fossils (some of the oldest human remains found outside Africa) and the Soviet Occupation Hall."
-  - q: "What is near the museum?"
-    a: "Liberty Square, Kashveti Church, the Parliament building and the National Gallery are all on or beside Rustaveli Avenue. Old Tbilisi and Sololaki are a downhill walk away."
+  - q: How do I get to the Georgian National Museum by metro?
+    a: Take Line 1 to Liberty Square (Tavisuplebis Moedani) station. From there it is a few minutes' walk to 3 Shota Rustaveli Ave, just off the square.
+  - q: Is the Georgian National Museum open on Mondays?
+    a: Not at the moment. It opens Tuesday to Sunday, 10am–6pm, and closes on Mondays. Hours can change by season and on holidays, so check the official site before you go.
+  - q: How long should I spend at the museum?
+    a: Plan on two to three hours. The Archaeological Treasury alone can take an hour, and temporary exhibitions add more.
+  - q: What are the highlights?
+    a: The Archaeological Treasury's Colchian and Trialeti gold, the Dmanisi hominid fossils (some of the oldest human remains found outside Africa) and the Soviet Occupation Hall.
+  - q: What is near the museum?
+    a: Liberty Square, Kashveti Church, the Parliament building and the National Gallery are all on or beside Rustaveli Avenue. Old Tbilisi and Sololaki are a downhill walk away.
 aiGenerated: true
 draft: false
 ---
@@ -100,7 +100,7 @@ Prices are on the official Georgian National Museum website and posted at the ti
 
 Two to three hours covers the highlights without rushing. Allow an hour for the Treasury alone if you read the labels. Temporary exhibitions in the upper halls can add another hour.
 
-At the moment the museum opens Tuesday to Sunday, 10am–6pm, and is closed on Mondays. Museum hours can change with the season and on public holidays, so check the official site for the current month before you plan around a closing time. Tbilisi summers get hot, which makes the air-conditioned galleries a sensible midday choice.
+The museum opens Tuesday to Sunday, 10am–6pm, and is closed on Mondays. Museum hours can change with the season and on public holidays, so check the official site for the current month before you plan around a closing time. Tbilisi summers get hot, which makes the air-conditioned galleries a sensible midday choice.
 
 ## Along the Avenue Afterwards
 

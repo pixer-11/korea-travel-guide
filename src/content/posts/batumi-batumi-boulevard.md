@@ -75,16 +75,16 @@ tags:
   - "old quarter"
 quickAnswer: "Batumi Boulevard is the long seafront park along Batumi's Black Sea shore. It runs from the old town near Nikoloz Baratashvili Street out past the Alphabet Tower and the Ali and Nino sculpture. It's usually calmest from 7am to 9am on weekdays and 7am to 10am at weekends. Avoid weekend afternoons and evenings, from 12pm to 11pm, when the paths are at their fullest."
 faq:
-  - q: "When is the quietest time to visit Batumi Boulevard?"
-    a: "It's usually calmest from 7am to 9am on weekdays and 7am to 10am at weekends. Avoid weekends between 12pm and 11pm, when it's typically at its busiest."
-  - q: "Is Batumi Boulevard open at night?"
-    a: "Google currently lists the park as open 24 hours. The cafés and bars along it keep their own hours, so check those separately. The port end, with the Ali and Nino sculpture and the Alphabet Tower, is lit after dark."
-  - q: "How long does it take to walk Batumi Boulevard?"
-    a: "The boulevard is roughly seven kilometres long, so walking all of it one way takes a couple of hours. Two to three hours is enough for the Old Boulevard and the port end. Public bikes are a faster way to cover it."
-  - q: "Can you swim off Batumi Boulevard?"
-    a: "Yes. The beach is pebble, so bring water shoes and a thick towel or mat. The sea is warmest from roughly June to September, and the seabed drops away quickly near the shore."
-  - q: "What is near Batumi Boulevard?"
-    a: "The Ali and Nino sculpture, the Alphabet Tower, the Batumi Lighthouse and a Ferris wheel are at the port end. Europe Square, Piazza and the Chacha Clock Tower are a short walk inland in the old town."
+  - q: When is the quietest time to visit Batumi Boulevard?
+    a: It's usually calmest from 7am to 9am on weekdays and 7am to 10am at weekends. Avoid weekends between 12pm and 11pm, when it's typically at its busiest.
+  - q: Is Batumi Boulevard open at night?
+    a: Google lists the park as open 24 hours. The cafés and bars along it keep their own hours, so check those separately. The port end, with the Ali and Nino sculpture and the Alphabet Tower, is lit after dark.
+  - q: How long does it take to walk Batumi Boulevard?
+    a: The boulevard is roughly seven kilometres long, so walking all of it one way takes a couple of hours. Two to three hours is enough for the Old Boulevard and the port end. Public bikes are a faster way to cover it.
+  - q: Can you swim off Batumi Boulevard?
+    a: Yes. The beach is pebble, so bring water shoes and a thick towel or mat. The sea is warmest from roughly June to September, and the seabed drops away quickly near the shore.
+  - q: What is near Batumi Boulevard?
+    a: The Ali and Nino sculpture, the Alphabet Tower, the Batumi Lighthouse and a Ferris wheel are at the port end. Europe Square, Piazza and the Chacha Clock Tower are a short walk inland in the old town.
 aiGenerated: true
 draft: false
 ---
@@ -135,7 +135,7 @@ A few habits make the visit easier:
 - **Check prices before you sit.** Seafront menus are on the pricier side compared with places a few streets inland, so look at the menu first.
 - **Rent a bike** from the city's public bike stations along the route to cover the full length.
 
-Google currently lists the park as open 24 hours a day. The cafés and bars along the route keep their own hours, so check any you plan to visit.
+Google lists the park as open 24 hours a day. The cafés and bars along the route keep their own hours, so check any you plan to visit.
 
 ## Getting there and moving along it
 

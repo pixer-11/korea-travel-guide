@@ -41,18 +41,18 @@ place:
 tags:
   - "buenos aires"
   - "San Telmo Market"
-quickAnswer: "Mercado San Telmo is a covered 1897 iron-and-glass market at Bolívar 970 in the San Telmo neighbourhood of Buenos Aires, mixing produce stalls, antique dealers and casual food counters. At the moment it opens 9am–8pm every day, though individual stalls keep their own hours. Sunday is the busiest day because the Feria de San Pedro Telmo fills Defensa outside, so come on a weekday morning if you want to browse slowly."
+quickAnswer: Mercado San Telmo is a covered 1897 iron-and-glass market at Bolívar 970 in the San Telmo neighbourhood of Buenos Aires, mixing produce stalls, antique dealers and casual food counters. It opens 9am–8pm every day, though individual stalls keep their own hours. Sunday is the busiest day because the Feria de San Pedro Telmo fills Defensa outside, so come on a weekday morning if you want to browse slowly.
 faq:
-  - q: "What are Mercado San Telmo's opening hours?"
-    a: "At the moment the market lists 9am–8pm every day. Individual stalls, especially antique dealers, set their own hours, so some may be shut even while the building is open."
-  - q: "How do I get to Mercado San Telmo by subte?"
-    a: "The nearest stations are Independencia (Lines C and E), about ten minutes' walk, and Belgrano (Line E). You can also walk about 15 minutes south from Plaza de Mayo along Defensa."
-  - q: "Is Sunday a good day to visit?"
-    a: "It's the liveliest day, because the Feria de San Pedro Telmo runs along Defensa and Plaza Dorrego next door. It's also the most crowded. For relaxed browsing, a weekday morning soon after opening is easier."
-  - q: "How long should I spend there?"
-    a: "Allow 45 minutes to an hour for the market. Plan half a day if you add lunch and a walk around Plaza Dorrego and Defensa."
-  - q: "Can I pay by card?"
-    a: "Some stalls take cards, and many accept bank transfers or Mercado Pago QR payments. Carry pesos in small notes as a backup, and check prices at each stall before you buy."
+  - q: What are Mercado San Telmo's opening hours?
+    a: The market lists 9am–8pm every day. Individual stalls, especially antique dealers, set their own hours, so some may be shut even while the building is open.
+  - q: How do I get to Mercado San Telmo by subte?
+    a: The nearest stations are Independencia (Lines C and E), about ten minutes' walk, and Belgrano (Line E). You can also walk about 15 minutes south from Plaza de Mayo along Defensa.
+  - q: Is Sunday a good day to visit?
+    a: It's the liveliest day, because the Feria de San Pedro Telmo runs along Defensa and Plaza Dorrego next door. It's also the most crowded. For relaxed browsing, a weekday morning soon after opening is easier.
+  - q: How long should I spend there?
+    a: Allow 45 minutes to an hour for the market. Plan half a day if you add lunch and a walk around Plaza Dorrego and Defensa.
+  - q: Can I pay by card?
+    a: Some stalls take cards, and many accept bank transfers or Mercado Pago QR payments. Carry pesos in small notes as a backup, and check prices at each stall before you buy.
 aiGenerated: true
 draft: false
 ---
@@ -87,7 +87,7 @@ Taxis and ride-hailing cars can drop you on Bolívar. Defensa is pedestrian-heav
 
 ## Haggling, paying and the Sunday crush
 
-The market's hours are currently 9am–8pm every day of the week. Each vendor sets their own schedule, though, so some antique stalls open late or skip quiet days. Check before making a special trip for one dealer.
+The market's hours are 9am–8pm every day of the week. Each vendor sets their own schedule, though, so some antique stalls open late or skip quiet days. Check before making a special trip for one dealer.
 
 On Sundays the Feria de San Pedro Telmo takes over Defensa and Plaza Dorrego, and much of that crowd flows into the market. If you want room to look properly, come on a weekday morning soon after opening. If you're here for the Sunday atmosphere, do the market first and the street fair second.
 

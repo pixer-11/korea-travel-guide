@@ -64,18 +64,18 @@ place:
 tags:
   - "cusco"
   - "art gallery"
-quickAnswer: "Museo Maximo Laura is a small museum of contemporary Peruvian woven wall hangings at Santa Catalina Ancha 304 in central Cusco, a short walk from the Plaza de Armas. It's quietest at 1pm–2pm and 6pm–7pm. On weekends, try not to arrive between 2pm and 6pm. Most visitors need 45 minutes to an hour, and at the moment it stays open until 8pm Monday to Saturday."
+quickAnswer: Museo Maximo Laura is a small museum of contemporary Peruvian woven wall hangings at Santa Catalina Ancha 304 in central Cusco, a short walk from the Plaza de Armas. It's quietest at 1pm–2pm and 6pm–7pm. On weekends, try not to arrive between 2pm and 6pm. Most visitors need 45 minutes to an hour, and it stays open until 8pm Monday to Saturday.
 faq:
-  - q: "When is the quietest time to visit Museo Maximo Laura?"
-    a: "The forecast quiet windows are 1pm–2pm and 6pm–7pm on both weekdays and weekends. The museum currently closes at 6pm on Sundays, so the evening slot only works Monday to Saturday. Try to avoid weekends from 2pm to 6pm, when it's busiest."
-  - q: "Where exactly is the museum?"
-    a: "It's at Sta. Catalina Ancha 304 in Cusco's historic centre, a few minutes' walk from the Plaza de Armas and near the Santa Catalina convent."
-  - q: "How long does a visit take?"
-    a: "Most people spend 45 minutes to an hour, which is longer than you'd expect for a small museum. Allow more time if a temporary exhibition is running."
-  - q: "What are the opening hours?"
-    a: "At the moment it's open 9am–8pm Monday to Friday, 10am–8pm on Saturday and 9am–6pm on Sunday. Hours can change, so check before you go."
-  - q: "What else is nearby?"
-    a: "The Plaza de Armas and the cathedral, the Convento de Santa Catalina, the twelve-angled stone on Hatun Rumiyoc and Qorikancha are all within a short walk."
+  - q: When is the quietest time to visit Museo Maximo Laura?
+    a: The forecast quiet windows are 1pm–2pm and 6pm–7pm on both weekdays and weekends. The museum closes at 6pm on Sundays, so the evening slot only works Monday to Saturday. Try to avoid weekends from 2pm to 6pm, when it's busiest.
+  - q: Where exactly is the museum?
+    a: It's at Sta. Catalina Ancha 304 in Cusco's historic centre, a few minutes' walk from the Plaza de Armas and near the Santa Catalina convent.
+  - q: How long does a visit take?
+    a: Most people spend 45 minutes to an hour, which is longer than you'd expect for a small museum. Allow more time if a temporary exhibition is running.
+  - q: What are the opening hours?
+    a: It's open 9am–8pm Monday to Friday, 10am–8pm on Saturday and 9am–6pm on Sunday. Hours can change, so check before you go.
+  - q: What else is nearby?
+    a: The Plaza de Armas and the cathedral, the Convento de Santa Catalina, the twelve-angled stone on Hatun Rumiyoc and Qorikancha are all within a short walk.
 aiGenerated: true
 draft: false
 ---

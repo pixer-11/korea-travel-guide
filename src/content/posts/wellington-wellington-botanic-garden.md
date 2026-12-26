@@ -103,7 +103,7 @@ You need about an hour to walk from the cable car down to the rose garden. Allow
 
 The garden draws very large numbers, so when you go matters more than where you walk. It's calmest from 7am to 8am every day. At that hour you'll mostly meet joggers and dog walkers, and the rose beds are empty. Weekends are usually busiest from 10am to 10pm, so if Saturday is your only day, go early.
 
-At the moment Google lists the grounds as open 24 hours. The Begonia House and any café keep shorter hours of their own, and these change with the seasons. Check this month's times on the Wellington City Council's garden page before you plan around them.
+Google lists the grounds as open 24 hours. The Begonia House and any café keep shorter hours of their own, and these change with the seasons. Check this month's times on the Wellington City Council's garden page before you plan around them.
 
 Some practical points:
 

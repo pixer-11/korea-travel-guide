@@ -70,16 +70,16 @@ tags:
   - "breakfast"
 quickAnswer: Roastery coffee house ! Kolkata is a very popular, mid-range café inside the South India Club at 70B Hindustan Park, in the Golpark–Gariahat area of south Kolkata. It opens 8am–11pm every day. For a calm table, go between 8am and 2pm on weekdays or 8am and 11am on weekends, and avoid weekends from 3pm to 10pm, when it's usually at its busiest.
 faq:
-  - q: "When is the quietest time to visit Roastery coffee house ! in Kolkata?"
-    a: "It's usually calmest from 8am to 2pm on weekdays and from 8am to 11am on weekends. Try to avoid weekends between 3pm and 10pm, which is typically the busiest stretch."
-  - q: "Where exactly is it, and how do I find it?"
-    a: "It's at 70B, inside the South India Club in Hindustan Park, Golpark (Gariahat), Kolkata 700029. It's within the club's premises, not on the street front, so ask your driver for the South India Club, Hindustan Park."
-  - q: "How do I get there by public transport?"
-    a: "The nearest Metro stations are Kalighat and Rabindra Sarobar on the Blue Line (Line 1). From either one, take a short auto-rickshaw or cab ride to Golpark. Ballygunge suburban station is also nearby."
-  - q: "What are the opening hours?"
-    a: "At the moment it's open 8am–11pm every day of the week. Hours can change, so check the café's Google listing before you go."
-  - q: "What else is nearby?"
-    a: "Gariahat Market and the shopping streets around Gariahat crossing, the Ramakrishna Mission Institute of Culture at the Golpark roundabout, Rabindra Sarobar lake, and Dakshinapan Shopping Complex in Dhakuria are all close by."
+  - q: When is the quietest time to visit Roastery coffee house ! in Kolkata?
+    a: It's usually calmest from 8am to 2pm on weekdays and from 8am to 11am on weekends. Try to avoid weekends between 3pm and 10pm, which is typically the busiest stretch.
+  - q: Where exactly is it, and how do I find it?
+    a: It's at 70B, inside the South India Club in Hindustan Park, Golpark (Gariahat), Kolkata 700029. It's within the club's premises, not on the street front, so ask your driver for the South India Club, Hindustan Park.
+  - q: How do I get there by public transport?
+    a: The nearest Metro stations are Kalighat and Rabindra Sarobar on the Blue Line (Line 1). From either one, take a short auto-rickshaw or cab ride to Golpark. Ballygunge suburban station is also nearby.
+  - q: What are the opening hours?
+    a: It's open 8am–11pm every day of the week. Hours can change, so check the café's Google listing before you go.
+  - q: What else is nearby?
+    a: Gariahat Market and the shopping streets around Gariahat crossing, the Ramakrishna Mission Institute of Culture at the Golpark roundabout, Rabindra Sarobar lake, and Dakshinapan Shopping Complex in Dhakuria are all close by.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

@@ -57,16 +57,16 @@ tags:
   - "vegetarian"
 quickAnswer: "The Naam is a long-running vegetarian restaurant at 2724 W 4th Ave in Vancouver's Kitsilano neighbourhood, with a garden patio, local art on the walls and live music every night. Go on a weekday between 11am and 12pm, or 9am–10am on a weekend, to skip the queue. Avoid weekend lunch from 12pm–1pm and the long 2pm–10pm stretch, when it's at its busiest."
 faq:
-  - q: "When is the quietest time to visit The Naam?"
-    a: "Going by BestTime's forecast of typical foot traffic, weekdays are calmest from 11am to 12pm and weekends from 9am to 10am. Avoid weekends between 12pm–1pm and 2pm–10pm, when it's usually at its busiest."
-  - q: "How do I get to The Naam from downtown Vancouver?"
-    a: "Take TransLink's #4 or #7 bus west along West 4th Avenue to Kitsilano. The restaurant is at 2724 W 4th Ave, between Macdonald and Stephens streets, and the ride takes about 20 minutes."
-  - q: "Is The Naam fully vegetarian?"
-    a: "Yes. The menu is entirely vegetarian, and many dishes are vegan or can be made vegan. Ask your server about specific ingredients."
-  - q: "Does The Naam serve breakfast?"
-    a: "Weekend breakfast starts at 9am on Saturday and Sunday. On weekdays the restaurant currently opens at 11am, and it closes at 11pm every day. Check current hours before you go."
-  - q: "What's near The Naam?"
-    a: "Kitsilano Beach and Kits Pool are about a 15–20 minute walk away, and Jericho Beach is roughly 25 minutes west on foot. West 4th Avenue itself is lined with shops and cafés."
+  - q: When is the quietest time to visit The Naam?
+    a: Going by BestTime's forecast of typical foot traffic, weekdays are calmest from 11am to 12pm and weekends from 9am to 10am. Avoid weekends between 12pm–1pm and 2pm–10pm, when it's usually at its busiest.
+  - q: How do I get to The Naam from downtown Vancouver?
+    a: 'Take TransLink''s #4 or #7 bus west along West 4th Avenue to Kitsilano. The restaurant is at 2724 W 4th Ave, between Macdonald and Stephens streets, and the ride takes about 20 minutes.'
+  - q: Is The Naam fully vegetarian?
+    a: Yes. The menu is entirely vegetarian, and many dishes are vegan or can be made vegan. Ask your server about specific ingredients.
+  - q: Does The Naam serve breakfast?
+    a: Weekend breakfast starts at 9am on Saturday and Sunday. On weekdays the restaurant opens at 11am, and it closes at 11pm every day. Check current hours before you go.
+  - q: What's near The Naam?
+    a: Kitsilano Beach and Kits Pool are about a 15–20 minute walk away, and Jericho Beach is roughly 25 minutes west on foot. West 4th Avenue itself is lined with shops and cafés.
 aiGenerated: true
 draft: false
 ---
@@ -98,7 +98,7 @@ Out back, the garden patio is where people head in the warmer months. Then there
 
 The weekend queue is the real cost of eating here. BestTime's forecast of typical foot traffic puts the quietest weekday window at 11am–12pm, which is just after opening. If you're going on a weekend, come at 9am–10am, the first hour of breakfast service.
 
-Avoid weekends from 12pm–1pm, and especially the long 2pm–10pm stretch. That's when the busy periods usually stack up and a wait at the door is likely. At the moment The Naam closes at 11pm every day. A late weekday dinner around 9pm still gets you the music without the peak crowd.
+Avoid weekends from 12pm–1pm, and especially the long 2pm–10pm stretch. That's when the busy periods usually stack up and a wait at the door is likely. The Naam closes at 11pm every day. A late weekday dinner around 9pm still gets you the music without the peak crowd.
 
 ## Getting seated and settling up
 

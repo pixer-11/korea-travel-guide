@@ -57,18 +57,18 @@ place:
 tags:
   - "portland"
   - "bookshop"
-quickAnswer: "Powell's City of Books fills an entire city block at 1005 W Burnside St, where downtown Portland meets the Pearl District, and new and used books share the same shelves. It's currently open 10am–9pm every day. Weekdays are calmest from 10am–11am and 8pm–9pm, and weekends are quietest from 8pm–9pm. Avoid weekends between 11am and 7pm, when it's busiest."
+quickAnswer: Powell's City of Books fills an entire city block at 1005 W Burnside St, where downtown Portland meets the Pearl District, and new and used books share the same shelves. It's open 10am–9pm every day. Weekdays are calmest from 10am–11am and 8pm–9pm, and weekends are quietest from 8pm–9pm. Avoid weekends between 11am and 7pm, when it's busiest.
 faq:
-  - q: "When is the quietest time to visit Powell's City of Books?"
-    a: "On weekdays it's usually quietest from 10am–11am and from 8pm–9pm. On weekends the calm window is 8pm–9pm. It's busiest on weekends from 11am to 7pm."
-  - q: "What are Powell's opening hours?"
-    a: "At the moment it's open 10am–9pm every day of the week. Check the official website before you go, especially around holidays."
-  - q: "How do I get to Powell's without a car?"
-    a: "Take the Portland Streetcar NS Line. It stops on NW 10th and NW 11th Avenues, about a block from the store. From Pioneer Courthouse Square downtown it's roughly a ten-minute walk north."
-  - q: "How long should I spend at Powell's?"
-    a: "Allow at least 90 minutes to get around the colour-coded rooms and the rare book room upstairs. Keen readers often stay half a day."
-  - q: "What's near Powell's City of Books?"
-    a: "The Pearl District's galleries and Jamison Square are a few blocks north. Lan Su Chinese Garden in Old Town Chinatown is about fifteen minutes' walk east, and Pioneer Courthouse Square is about ten minutes south."
+  - q: When is the quietest time to visit Powell's City of Books?
+    a: On weekdays it's usually quietest from 10am–11am and from 8pm–9pm. On weekends the calm window is 8pm–9pm. It's busiest on weekends from 11am to 7pm.
+  - q: What are Powell's opening hours?
+    a: It's open 10am–9pm every day of the week. Check the official website before you go, especially around holidays.
+  - q: How do I get to Powell's without a car?
+    a: Take the Portland Streetcar NS Line. It stops on NW 10th and NW 11th Avenues, about a block from the store. From Pioneer Courthouse Square downtown it's roughly a ten-minute walk north.
+  - q: How long should I spend at Powell's?
+    a: Allow at least 90 minutes to get around the colour-coded rooms and the rare book room upstairs. Keen readers often stay half a day.
+  - q: What's near Powell's City of Books?
+    a: The Pearl District's galleries and Jamison Square are a few blocks north. Lan Su Chinese Garden in Old Town Chinatown is about fifteen minutes' walk east, and Pioneer Courthouse Square is about ten minutes south.
 aiGenerated: true
 draft: false
 ---
@@ -87,7 +87,7 @@ Driving here is a hassle. Street parking in the Pearl District is metered and fi
 
 ## When to walk in
 
-At the moment Powell's is open 10am–9pm seven days a week. On weekdays the quietest times are usually 10am–11am and 8pm–9pm. On weekends only 8pm–9pm is reliably calm.
+Powell's is open 10am–9pm seven days a week. On weekdays the quietest times are usually 10am–11am and 8pm–9pm. On weekends only 8pm–9pm is reliably calm.
 
 Don't go between 11am and 7pm on a Saturday or Sunday. That's when the aisles fill up, the registers back up and the narrow sections get crowded. Give yourself at least 90 minutes. Serious browsers can easily spend half a day, and on a quiet weekday evening the last hour before close is the easiest time to move around.
 

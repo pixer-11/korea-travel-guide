@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: konya-karatay-madrasa
-srcHash: 'bae379037949'
+srcHash: 'fdca1168f23b'
 title: 'Madrasa de Karatay: guía de viaje de Konya (4.6★)'
 description: 'En el barrio de Ferhuniye, al pie de la colina de Alaeddin, se alza la madrasa de Karatay, un colegio selyúcida del siglo XIII que hoy acoge un museo de cerámica histórica. 4.6★ (2,391 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Ferhuniye de Konya, al pie de la colina de Alaeddin, se alza la madrasa de Karatay (Karatay Medresesi), un colegio selyúcida del siglo XIII convertido hoy en museo de cerámica histórica. Actualmente abre de 9am a 4:40pm (los lunes, desde las 10am), y basta con dedicarle entre 45 minutos y una hora. Conviene combinar la visita con la mezquita de Alaeddin, situada justo enfrente, y con la madrasa de İnce Minareli, en la otra ladera de la colina.
+quickAnswer: En el barrio de Ferhuniye de Konya, al pie de la colina de Alaeddin, se alza la madrasa de Karatay (Karatay Medresesi), un colegio selyúcida del siglo XIII convertido hoy en museo de cerámica histórica. Abre de 9am a 4:40pm (los lunes, desde las 10am), y basta con dedicarle entre 45 minutos y una hora. Conviene combinar la visita con la mezquita de Alaeddin, situada justo enfrente, y con la madrasa de İnce Minareli, en la otra ladera de la colina.
 faq:
   - q: ¿Dónde está la madrasa de Karatay y cómo se llega?
     a: Se encuentra en el barrio de Ferhuniye, en el distrito de Selçuklu (Konya), en la ladera norte de la colina de Alaeddin y frente a la mezquita de Alaeddin. El tranvía de Konya para en Alaaddin, a poca distancia a pie, y el Museo Mevlana queda a unos 20 minutos andando hacia el este por Mevlana Caddesi.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de martes a domingo de 9am a 4:40pm, y los lunes de 10am a 4:40pm. Los horarios de los museos estatales turcos varían según la temporada y en algunas festividades, así que conviene comprobarlos en la web oficial de museos del Ministerio de Cultura antes de ir.
+    a: Abre de martes a domingo de 9am a 4:40pm, y los lunes de 10am a 4:40pm. Los horarios de los museos estatales turcos varían según la temporada y en algunas festividades, así que conviene comprobarlos en la web oficial de museos del Ministerio de Cultura antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
     a: Calcule entre 45 minutos y una hora, tiempo suficiente para contemplar la cúpula de cerámica y recorrer las vitrinas con los azulejos del palacio de Kubadabad. Si además quiere ver la mezquita de Alaeddin y la madrasa de İnce Minareli, en la misma colina, añada un par de horas.
   - q: ¿Por qué es famosa la madrasa de Karatay?
@@ -67,7 +67,7 @@ El tranvía de Konya rodea la colina y tiene una parada en Alaaddin, a poca dist
 
 Se trata de una visita muy conocida, y los grupos organizados que hacen la ruta selyúcida suelen incluirla junto con el Museo Mevlana. Como la sala principal es un único espacio, un grupo de treinta personas la llena enseguida. Si llega justo a la hora de apertura, lo normal es que se adelante a los autobuses que empiezan la jornada en Mevlana.
 
-Por ahora abre de martes a domingo a las 9am y los lunes a las 10am, y cierra a las 4:40pm. Los museos estatales de Turquía modifican sus horarios según la temporada y en algunas festividades religiosas. Antes de organizar una visita a última hora de la tarde, consulte el horario del mes en la web oficial de museos del Ministerio de Cultura.
+Abre de martes a domingo a las 9am y los lunes a las 10am, y cierra a las 4:40pm. Los museos estatales de Turquía modifican sus horarios según la temporada y en algunas festividades religiosas. Antes de organizar una visita a última hora de la tarde, consulte el horario del mes en la web oficial de museos del Ministerio de Cultura.
 
 Algunos consejos para que la visita resulte más cómoda:
 

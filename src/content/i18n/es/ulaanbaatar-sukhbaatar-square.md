@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-sukhbaatar-square
-srcHash: '2c3ee79b53db'
+srcHash: 'fb17ecad909c'
 title: 'Plaza Sükhbaatar: guía de viaje de Ulán Bator (4.6★)'
 description: La plaza Sükhbaatar es la gran plaza pública del centro de Ulán Bator y se extiende junto a la avenida de la Paz, entre el Palacio de Gobierno y el Teatro Estatal de Ópera y Ballet. Con una valoración de 4.6★ (972 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno centro de Ulán Bator, junto a la avenida de la Paz y entre el Palacio de Gobierno y el Teatro Estatal de Ópera y Ballet, se abre la plaza Sükhbaatar, la principal plaza pública de la ciudad. Al tratarse de un espacio abierto, puede visitarse a cualquier hora. Bastan entre 30–60 minutos para recorrerla; después, a pocos minutos a pie hacia el noroeste, le espera el Museo Nacional de Mongolia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente la plaza Sükhbaatar?
     a: Se halla en el distrito de Sükhbaatar, en el centro de Ulán Bator, en el lado norte de la avenida de la Paz. Al norte la cierra el Palacio de Gobierno y al este, el Teatro Estatal de Ópera y Ballet. Como Ulán Bator no tiene metro, puede llegar a pie desde los hoteles céntricos o pedir al taxista que le lleve a «Sükhbaatar talbai».
   - q: ¿Se puede visitar la plaza de noche?
-    a: Sí. Al ser una plaza pública, actualmente figura como abierta las 24 horas, todos los días. No obstante, el acceso puede restringirse durante las ceremonias de Estado o los grandes acontecimientos.
+    a: Sí. Al ser una plaza pública, figura como abierta las 24 horas, todos los días. No obstante, el acceso puede restringirse durante las ceremonias de Estado o los grandes acontecimientos.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule 30 minutos para ver los monumentos a Sükhbaatar y a Gengis Kan, o alrededor de una hora si quiere contemplar también los edificios que la rodean. Si después continúa hasta el vecino Museo Nacional de Mongolia, añada un par de horas.
   - q: ¿Es el mismo lugar que la plaza Chinggis?

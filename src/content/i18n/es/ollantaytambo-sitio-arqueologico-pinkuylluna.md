@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ollantaytambo-sitio-arqueologico-pinkuylluna
-srcHash: '042f003b719c'
+srcHash: 'b418058b3b93'
 title: 'Sitio arqueológico Pinkuylluna: guía de viaje de Ollantaytambo'
 description: 'En la montaña que domina el pueblo de Ollantaytambo se alzan las ruinas de los almacenes incas de Pinkuylluna, a las que se sube por un empinado sendero de piedra que arranca de la calle Lares, junto a la plaza principal. 4.7★ (862 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la montaña que se levanta justo encima del pueblo de Ollantaytambo se encuentran las ruinas de Pinkuylluna, unos antiguos almacenes incas. Se llega a ellas por un empinado sendero de piedra que sale de la calle Lares, muy cerca de la plaza principal. El horario actual es de 7:30am–4:30pm, así que conviene empezar la subida a media tarde como muy tarde. Entre subir, contemplar la fortaleza de enfrente y volver a bajar, calcule de 1–2 horas en total.
+quickAnswer: En la montaña que se levanta justo encima del pueblo de Ollantaytambo se encuentran las ruinas de Pinkuylluna, unos antiguos almacenes incas. Se llega a ellas por un empinado sendero de piedra que sale de la calle Lares, muy cerca de la plaza principal. El horario es de 7:30am–4:30pm, así que conviene empezar la subida a media tarde como muy tarde. Entre subir, contemplar la fortaleza de enfrente y volver a bajar, calcule de 1–2 horas en total.
 faq:
   - q: ¿Dónde empieza el sendero de Pinkuylluna?
     a: En la calle Lares, una vía estrecha que sube desde la Plaza de Armas de Ollantaytambo, cerca del taller de cerámica Pottery Eduardo Huaman, en el número 659. Busque una pequeña verja entre las casas.
   - q: ¿Cuánto se tarda en hacer la subida a Pinkuylluna?
     a: Calcule de 1–2 horas entre ida y vuelta. La mayoría de la gente llega a las terrazas principales de los almacenes tras 20–40 minutos de fuerte pendiente, y la bajada lleva casi el mismo tiempo.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días de 7:30am–4:30pm, aunque el horario puede variar según la temporada. Confírmelo en la entrada antes de ir y no empiece la subida después de media tarde.
+    a: Abre todos los días de 7:30am–4:30pm, aunque el horario puede variar según la temporada. Confírmelo en la entrada antes de ir y no empiece la subida después de media tarde.
   - q: ¿Es difícil la subida?
     a: Es corta pero empinada, con escalones de piedra irregulares, tramos junto a precipicios y una altitud de unos 2,800 metros. Ayudan mucho un calzado con buen agarre y un día previo de aclimatación.
   - q: ¿Qué más se puede ver en los alrededores?

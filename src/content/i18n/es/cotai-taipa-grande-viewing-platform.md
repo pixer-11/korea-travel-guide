@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-taipa-grande-viewing-platform
-srcHash: '2db70cce2743'
+srcHash: '172bbde2d877'
 title: 'Mirador de Taipa Grande: guía de viaje de Cotai (4.7★)'
 description: 'En Taipa Grande, la mayor de las colinas de la isla de Taipa, justo al norte de Cotai (Macao), se alza este mirador. Valoración de 4.7★ (176 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: En Taipa Grande, la mayor de las colinas de la isla de Taipa, situada justo al norte de Cotai (Macao), se encuentra este mirador (Taipa Grande Viewing Platform). Desde allí se domina la pista del aeropuerto, junto con los puentes que llevan a la península de Macao y el perfil de rascacielos de Cotai. Según Google, permanece abierto las 24 horas. Es un respiro tranquilo, y aparentemente gratuito, lejos de los casinos que combina muy bien con una tarde por el casco antiguo de Taipa.

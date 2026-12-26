@@ -44,36 +44,18 @@ place:
 tags:
   - gori
   - Joseph Stalin Museum
-quickAnswer: >-
-  The Stalin Museum in Gori, Georgia, sits at 32 Stalin Ave, about an hour west
-  of Tbilisi, and covers the dictator's life through photos, art and
-  memorabilia, plus his birth house and armoured railway carriage outside. Allow
-  1.5–2 hours. At the moment it opens 10am–6pm every day, but hours shift
-  through the year, so check the official listing before you travel.
+quickAnswer: The Stalin Museum in Gori, Georgia, sits at 32 Stalin Ave, about an hour west of Tbilisi, and covers the dictator's life through photos, art and memorabilia, plus his birth house and armoured railway carriage outside. Allow 1.5–2 hours. It opens 10am–6pm every day, but hours shift through the year, so check the official listing before you travel.
 faq:
   - q: How do I get from Tbilisi to the Stalin Museum in Gori?
-    a: >-
-      Take a marshrutka from Didube bus station or a train from Tbilisi Central
-      Station. Either takes about an hour. The museum is at 32 Stalin Ave,
-      walkable from Gori's centre.
+    a: Take a marshrutka from Didube bus station or a train from Tbilisi Central Station. Either takes about an hour. The museum is at 32 Stalin Ave, walkable from Gori's centre.
   - q: How long should I spend at the Stalin Museum?
-    a: >-
-      Plan on 1.5–2 hours. That covers the guided tour of the main halls, the
-      birth house and Stalin's railway carriage.
+    a: Plan on 1.5–2 hours. That covers the guided tour of the main halls, the birth house and Stalin's railway carriage.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 10am–6pm every day. Hours can change through the
-      year and on holidays, so check the official listing before you go.
+    a: It opens 10am–6pm every day. Hours can change through the year and on holidays, so check the official listing before you go.
   - q: Does the museum cover Stalin's crimes?
-    a: >-
-      Only a little. The main exhibition is largely unchanged since Soviet
-      times. A small room on repression has been added; ask staff to point you
-      to it.
+    a: Only a little. The main exhibition is largely unchanged since Soviet times. A small room on repression has been added; ask staff to point you to it.
   - q: What else can I see near Gori?
-    a: >-
-      Gori Fortress sits on the hill above town. The cave town of Uplistsikhe is
-      about 10 km east, and most visitors combine the two in one day trip from
-      Tbilisi.
+    a: Gori Fortress sits on the hill above town. The cave town of Uplistsikhe is about 10 km east, and most visitors combine the two in one day trip from Tbilisi.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-19'

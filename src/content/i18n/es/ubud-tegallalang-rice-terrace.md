@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ubud-tegallalang-rice-terrace
-srcHash: 'f0b38eaf0c42'
+srcHash: '52ae4df0a96a'
 title: 'Terrazas de arroz de Tegallalang: guía de viaje de Ubud (4.4★)'
 description: Las terrazas de arroz de Tegallalang se encuentran en Jl. Raya Tegallalang, a unos 20–30 minutos en coche al norte del centro de Ubud. Todos los días de la semana, la franja más tranquila y el mejor momento para visitarlas es de 8am a 10am. Con 4.4★ (55,725 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Las terrazas de arroz de Tegallalang se encuentran en Jl. Raya Tegallalang, a unos 20–30 minutos en coche al norte del centro de Ubud. Lo ideal es ir entre las 8am y las 10am, que es la franja más tranquila cualquier día de la semana. Conviene evitar los fines de semana entre las 11am y las 4pm, cuando suele haber más gente. Reserve entre 1.5 y 2 horas para bajar al valle y volver a subir.
@@ -11,7 +11,7 @@ faq:
   - q: ¿A qué distancia está Tegallalang del centro de Ubud?
     a: Se llega en unos 20–30 minutos en coche hacia el norte por Jl. Raya Tegallalang. La mayoría de los visitantes va con conductor contratado, con Grab o Gojek o en scooter. Como puede costar encontrar transporte para volver, conviene acordar el regreso de antemano.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 8am a 6pm. El horario puede variar según la temporada, así que confírmelo si piensa ir a última hora del día.
+    a: Abre todos los días de 8am a 6pm. El horario puede variar según la temporada, así que confírmelo si piensa ir a última hora del día.
   - q: ¿La entrada incluye los columpios y los donativos?
     a: No. Los columpios de la selva y las tirolinas pertenecen a operadores privados y se pagan aparte. Además, en algunos puentes los agricultores piden pequeños donativos. Los precios de la entrada están expuestos en la taquilla.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -41,7 +41,7 @@ A paso constante, bajar hasta el arroyo y volver lleva aproximadamente una hora,
 
 El lugar goza de enorme popularidad. A partir de media mañana, los grupos que llegan en furgonetas turísticas abarrotan los senderos principales y se forman colas para los columpios. Tanto entre semana como en fin de semana, la franja más tranquila es de 8am a 10am. Si va en fin de semana, intente no llegar entre las 11am y las 4pm, cuando los senderos se atascan y hay que hacer cola en cada rincón fotogénico.
 
-Actualmente abre a las 8am y cierra a las 6pm. Como el horario puede variar según la temporada, confírmelo antes de salir si piensa ir al atardecer. Llegar justo a la hora de apertura tiene otra ventaja: la subida de vuelta se hace antes del calor del mediodía, algo que se agradece en ese último ascenso.
+Abre a las 8am y cierra a las 6pm. Como el horario puede variar según la temporada, confírmelo antes de salir si piensa ir al atardecer. Llegar justo a la hora de apertura tiene otra ventaja: la subida de vuelta se hace antes del calor del mediodía, algo que se agradece en ese último ascenso.
 
 Normas de comportamiento que esperan los lugareños:
 

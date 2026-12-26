@@ -69,7 +69,7 @@ Once you reach the far side, the road runs west through farmland toward:
 - **The Ramesseum** and **Deir el-Bahari** (Hatshepsut's temple) further on
 - **Valley of the Kings**, up in the hills at the end of the route
 
-Google currently lists the bridge as open 24 hours. Early starts for the tombs mean crossing at first light, when the hills turn pink and the river is usually flat and calm.
+Google lists the bridge as open 24 hours. Early starts for the tombs mean crossing at first light, when the hills turn pink and the river is usually flat and calm.
 
 ## Riding over without the hassle
 

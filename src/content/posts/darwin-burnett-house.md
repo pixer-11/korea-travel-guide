@@ -41,18 +41,18 @@ place:
 tags:
   - "darwin"
   - "old quarter"
-quickAnswer: "Burnett House is a restored 1938 home in Larrakeyah, Darwin, on Myilly Point above Mindil Beach, and the only two-storey house by architect Beni Burnett still standing. Tours currently run Monday to Saturday from 10am to 1pm, and it is closed on Sundays. Go mid-morning, give it about an hour, then walk down to Mindil Beach."
+quickAnswer: Burnett House is a restored 1938 home in Larrakeyah, Darwin, on Myilly Point above Mindil Beach, and the only two-storey house by architect Beni Burnett still standing. Tours run Monday to Saturday from 10am to 1pm, and it is closed on Sundays. Go mid-morning, give it about an hour, then walk down to Mindil Beach.
 faq:
-  - q: "Where is Burnett House and how do I get there?"
-    a: "It is at 4 Burnett Place in Larrakeyah, on the Myilly Point headland between Darwin's city centre and Mindil Beach. It is a short drive or taxi ride from the CBD. In the dry season you can also walk there along the edge of the city."
-  - q: "When is Burnett House open?"
-    a: "At the moment, tours run Monday to Saturday from 10am to 1pm, and it is closed on Sundays. Heritage hours can change with the season and on public holidays, so check the National Trust NT website before you go."
-  - q: "How long should I spend there?"
-    a: "Allow about an hour for the tour and the grounds. Arrive close to 10am so you are not rushed before the 1pm close."
-  - q: "Why is Burnett House significant?"
-    a: "It is a restored 1938 home and the only remaining two-storey house by architect Beni Burnett. It shows how pre-war Darwin homes used raised floors, louvres and deep eaves to stay cool. It also survived the city's wartime bombing and Cyclone Tracy."
-  - q: "What is nearby?"
-    a: "Mindil Beach is just below the headland. The Mindil Beach Sunset Market runs on Thursday evenings in the dry season. The George Brown Darwin Botanic Gardens are also close by."
+  - q: Where is Burnett House and how do I get there?
+    a: It is at 4 Burnett Place in Larrakeyah, on the Myilly Point headland between Darwin's city centre and Mindil Beach. It is a short drive or taxi ride from the CBD. In the dry season you can also walk there along the edge of the city.
+  - q: When is Burnett House open?
+    a: Tours run Monday to Saturday from 10am to 1pm, and it is closed on Sundays. Heritage hours can change with the season and on public holidays, so check the National Trust NT website before you go.
+  - q: How long should I spend there?
+    a: Allow about an hour for the tour and the grounds. Arrive close to 10am so you are not rushed before the 1pm close.
+  - q: Why is Burnett House significant?
+    a: It is a restored 1938 home and the only remaining two-storey house by architect Beni Burnett. It shows how pre-war Darwin homes used raised floors, louvres and deep eaves to stay cool. It also survived the city's wartime bombing and Cyclone Tracy.
+  - q: What is nearby?
+    a: Mindil Beach is just below the headland. The Mindil Beach Sunset Market runs on Thursday evenings in the dry season. The George Brown Darwin Botanic Gardens are also close by.
 aiGenerated: true
 draft: false
 ---
@@ -82,7 +82,7 @@ Myilly Point is now a heritage precinct. Burnett House is its anchor, and the Na
 
 ## Timing your tour around the morning-only hours
 
-The hours are tight, so plan around them. At the moment, the house opens Monday to Saturday from 10am to 1pm and is **closed on Sundays**. Heritage houses change their hours with the season and close on some public holidays, so check the National Trust NT site for this month's times before you go.
+The hours are tight, so plan around them. The house opens Monday to Saturday from 10am to 1pm and is **closed on Sundays**. Heritage houses change their hours with the season and close on some public holidays, so check the National Trust NT site for this month's times before you go.
 
 These are things locals know and visitors often miss:
 

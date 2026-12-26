@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mangystau-barashka-dine-drink
-srcHash: '87522c900aa2'
+srcHash: '58c45f98895c'
 title: 'Barashka Dine & Drink: dónde comer en Mangystau (4.6★)'
 description: Con valoraciones altas y constantes y precios moderados, Barashka Dine & Drink se encuentra en el microdistrito 21 de Aktau (edificio 4) y es la opción más cómoda para sentarse a comer con calma en Mangystau.
-quickAnswer: Con valoraciones altas y constantes y precios moderados, Barashka Dine & Drink se encuentra en el microdistrito 21 de Aktau (edificio 4) y es la opción más cómoda para sentarse a comer con calma en Mangystau. Por ahora abre todos los días a mediodía y cierra a medianoche, salvo los viernes y sábados, cuando lo hace a la 1am. La franja más tranquila suele ser entre las 10pm y las 11pm; conviene evitar los fines de semana entre la 1pm y las 10pm, que es cuando más se llena.
+quickAnswer: Con valoraciones altas y constantes y precios moderados, Barashka Dine & Drink se encuentra en el microdistrito 21 de Aktau (edificio 4) y es la opción más cómoda para sentarse a comer con calma en Mangystau. Abre todos los días a mediodía y cierra a medianoche, salvo los viernes y sábados, cuando lo hace a la 1am. La franja más tranquila suele ser entre las 10pm y las 11pm; conviene evitar los fines de semana entre la 1pm y las 10pm, que es cuando más se llena.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir a Barashka Dine & Drink?
     a: Tanto entre semana como en fin de semana, la calma suele llegar entre las 10pm y las 11pm. Es mejor no acudir un fin de semana entre la 1pm y las 10pm, ya que en esas horas se concentra normalmente la mayor afluencia.
   - q: ¿Qué horario tiene Barashka?
-    a: Actualmente abre todos los días a las 12pm. De domingo a jueves cierra a medianoche, y los viernes y sábados, a la 1am. Como el horario puede variar, compruébelo antes de ir a última hora.
+    a: Abre todos los días a las 12pm. De domingo a jueves cierra a medianoche, y los viernes y sábados, a la 1am. Como el horario puede variar, compruébelo antes de ir a última hora.
   - q: ¿Cómo se llega a Barashka en Aktau?
     a: Se encuentra en el edificio 4 del microdistrito 21 (21 микрорайон, здание 4). En Aktau las direcciones se rigen por números de microdistrito y no por nombres de calle, así que lo más sencillo es pedir un taxi por Yandex Go escribiendo la dirección en ruso.
   - q: ¿Hace falta reservar mesa?
@@ -36,7 +36,7 @@ Este sistema desconcierta a quien llega por primera vez y se mueve a pie, pero l
 
 ## Cuándo reservar mesa
 
-El horario es amplio. Por ahora abre todos los días a las 12pm y cierra a medianoche; los viernes y sábados alarga una hora más, hasta la 1am. Por eso es una de las pocas alternativas para cenar como es debido cuando una excursión por el desierto le devuelve tarde a la ciudad.
+El horario es amplio. Abre todos los días a las 12pm y cierra a medianoche; los viernes y sábados alarga una hora más, hasta la 1am. Por eso es una de las pocas alternativas para cenar como es debido cuando una excursión por el desierto le devuelve tarde a la ciudad.
 
 Las previsiones de afluencia habitual de BestTime dibujan una pauta muy clara. Tanto entre semana como en fin de semana, el tramo más tranquilo suele ser el de las **10pm–11pm**. Procure no presentarse un fin de semana entre la **1pm y las 10pm**: durante esa larga franja el comedor suele estar en su momento de mayor ocupación y el servicio se ralentiza.
 

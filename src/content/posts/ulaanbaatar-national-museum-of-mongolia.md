@@ -57,14 +57,14 @@ place:
 tags:
   - ulaanbaatar
   - museum
-quickAnswer: The National Museum of Mongolia stands on Travel Street (Juulchin Street) in central Ulaanbaatar, about a block from the northwest corner of Sükhbaatar Square. It walks you from Stone Age tools through the Mongol Empire, nomadic life and the 1990 democratic revolution, and most people spend 1.5–2 hours inside. It currently opens 9am–6pm Tuesday to Sunday and is closed Mondays, and weekend visits are calm for the whole of that 9am–6pm window.
+quickAnswer: The National Museum of Mongolia stands on Travel Street (Juulchin Street) in central Ulaanbaatar, about a block from the northwest corner of Sükhbaatar Square. It walks you from Stone Age tools through the Mongol Empire, nomadic life and the 1990 democratic revolution, and most people spend 1.5–2 hours inside. It opens 9am–6pm Tuesday to Sunday and is closed Mondays, and weekend visits are calm for the whole of that 9am–6pm window.
 faq:
   - q: Where exactly is the National Museum of Mongolia?
     a: It's at Travel St 1 (Juulchin Street), Chingeltei district, Ulaanbaatar 15160. That's about a block from the northwest corner of Sükhbaatar Square, an easy walk from most central hotels.
   - q: When is the quietest time to visit?
     a: Weekends are quiet across the whole 9am–6pm opening window. Arriving at 9am on Saturday or Sunday gives you the most space in the popular costume galleries.
   - q: What days is it open?
-    a: Currently it opens 9am–6pm Tuesday through Sunday and is closed on Mondays. Hours can change with the season and on public holidays, so check the official listing before you go.
+    a: It opens 9am–6pm Tuesday through Sunday and is closed on Mondays. Hours can change with the season and on public holidays, so check the official listing before you go.
   - q: How long should I spend inside?
     a: Plan for 1.5–2 hours to cover all three floors. Leave extra time if traditional dress, jewellery or Mongol Empire history are your main interests.
   - q: Can I take photos?
@@ -110,7 +110,7 @@ Keep your voice down near the attendants and don't touch the costumes. Many are 
 
 ## Choosing your day
 
-Currently the museum opens 9am–6pm Tuesday to Sunday and is closed on Mondays. Make sure Monday isn't your only free day in the city. Museum hours can shift with the season and over public holidays, so check the official listing before you go.
+The museum opens 9am–6pm Tuesday to Sunday and is closed on Mondays. Make sure Monday isn't your only free day in the city. Museum hours can shift with the season and over public holidays, so check the official listing before you go.
 
 Weekends are the easy choice. The visitor-traffic forecast shows Saturday and Sunday are quiet across the full 9am–6pm window. Arriving at 9am still gives you the costume galleries with the most room. Leave at least two hours before the 6pm close so you don't rush the 20th-century rooms.
 

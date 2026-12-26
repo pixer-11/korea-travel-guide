@@ -7,7 +7,7 @@ description: 'El templo de Prambanan, el complejo hindú del siglo IX situado a 
 quickAnswer: El templo de Prambanan, el complejo hindú del siglo IX situado a las afueras de Yogyakarta, abre a diario de 6:00 a 16:30. El momento de mayor calma es justo a la apertura, de 7:00 a 9:00 entre semana o de 7:00 a 8:00 los fines de semana; conviene llegar entonces para adelantarse a las multitudes que se acumulan de 9:00 a 16:00 los fines de semana. Calcule entre dos y tres horas para recorrer el recinto principal y subir al santuario central de Shiva.
 faq:
   - q: ¿Cuál es el horario de apertura del templo de Prambanan?
-    a: Abre a diario de 6:00 a 16:30, sin variaciones a lo largo de la semana según la información disponible actualmente; aun así, conviene confirmarlo antes de ir, ya que en días festivos el horario puede cambiar.
+    a: Abre a diario de 6:00 a 16:30, sin variaciones a lo largo de la semana según la información disponible; aun así, conviene confirmarlo antes de ir, ya que en días festivos el horario puede cambiar.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, de 7:00 a 9:00 es el tramo más tranquilo; los fines de semana esa ventana es más corta, solo de 7:00 a 8:00, antes de que lleguen los grupos turísticos.
   - q: ¿Cómo se llega a Prambanan desde el centro de Yogyakarta?

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: akhaltsikhe-akhaltsikhe-rabati-castle
-srcHash: '6a0a88e67b18'
+srcHash: '00443f0e763d'
 title: 'Castillo de Ajaltsije (Rabati): guía de viaje (4.7★)'
 description: 'En lo alto de una colina sobre el río Potskhovi, en Ajaltsije (sur de Georgia), el castillo de Rabati merece entre 2 y 3 horas para recorrer sus murallas, la mezquita de cúpula dorada y el museo de historia. Valoración de 4.7★ (8,232 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de una colina sobre el río Potskhovi, en Ajaltsije (sur de Georgia), se alza el castillo de Rabati. Para recorrer con calma las murallas, la mezquita de cúpula dorada y el museo de historia que alberga, conviene reservar entre 2 y 3 horas. Actualmente abre todos los días de 9am a 8pm, aunque el horario varía a lo largo del año, por lo que es recomendable consultar la web oficial antes de ir. Si llega poco después de la apertura, normalmente se adelantará a los grupos de excursionistas que continúan luego hacia Vardzia.
+quickAnswer: En lo alto de una colina sobre el río Potskhovi, en Ajaltsije (sur de Georgia), se alza el castillo de Rabati. Para recorrer con calma las murallas, la mezquita de cúpula dorada y el museo de historia que alberga, conviene reservar entre 2 y 3 horas. Abre todos los días de 9am a 8pm, aunque el horario varía a lo largo del año, por lo que es recomendable consultar la web oficial antes de ir. Si llega poco después de la apertura, normalmente se adelantará a los grupos de excursionistas que continúan luego hacia Vardzia.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al castillo de Rabati?
     a: Si quiere ver las murallas, la mezquita, los patios del palacio y el museo de historia, calcule entre 2 y 3 horas. Un paseo rápido por la parte baja del recinto lleva menos de una hora.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 9am a 8pm. Como el horario cambia a lo largo del año, es recomendable consultar la web oficial antes de ir.
+    a: Abre todos los días de 9am a 8pm. Como el horario cambia a lo largo del año, es recomendable consultar la web oficial antes de ir.
   - q: ¿Cómo se llega a Ajaltsije desde Tiflis?
     a: En marshrutka desde la estación de autobuses de Didube; el trayecto dura unas tres horas. Desde la estación de autobuses de Ajaltsije, el castillo queda a un breve trayecto en taxi o a una subida a pie.
   - q: ¿El castillo es original o está reconstruido?
@@ -39,7 +39,7 @@ Hay visitantes a quienes encanta lo completo que se ve el conjunto; a otros, en 
 
 Al tratarse de uno de los monumentos más visitados del sur de Georgia, conviene organizar la visita teniendo en cuenta el flujo de excursiones.
 
-- **Horario:** actualmente abre a las 9am. Como la mayoría de los circuitos organizados combinan Rabati con Vardzia y Borjomi, llegar a la hora de apertura o a última hora de la tarde suele permitir esquivar la gran oleada de visitantes.
+- **Horario:** abre a las 9am. Como la mayoría de los circuitos organizados combinan Rabati con Vardzia y Borjomi, llegar a la hora de apertura o a última hora de la tarde suele permitir esquivar la gran oleada de visitantes.
 - **Entradas:** por la parte baja se puede pasear libremente. Para acceder a la ciudadela y al museo hace falta una entrada, que se vende en la puerta interior; allí figura el precio vigente.
 - **Calzado:** las escaleras de las murallas son empinadas y, en algunos tramos, irregulares. Ciertas secciones carecen de barandilla.
 - **Vestimenta:** la iglesia y la mezquita son lugares de culto. Hay que llevar hombros y rodillas cubiertos, y las mujeres deberían llevar un pañuelo para entrar en la iglesia.

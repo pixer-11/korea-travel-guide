@@ -39,40 +39,18 @@ place:
 tags:
   - mtskheta
   - historic site
-quickAnswer: >-
-  Shiomgvime Monastery sits in a limestone gorge above the Mtkvari River near
-  Dzegvi, roughly a half-hour drive from Mtskheta. It's a working 6th-century
-  monastery with two churches and the cave of its founder, Saint Shio. Plan on
-  1–2 hours, go by taxi or car, and dress for an active place of worship. At the
-  moment the gate opens 10am–7pm on weekdays and 11am–7pm at weekends.
+quickAnswer: Shiomgvime Monastery sits in a limestone gorge above the Mtkvari River near Dzegvi, roughly a half-hour drive from Mtskheta. It's a working 6th-century monastery with two churches and the cave of its founder, Saint Shio. Plan on 1–2 hours, go by taxi or car, and dress for an active place of worship. The gate opens 10am–7pm on weekdays and 11am–7pm at weekends.
 faq:
   - q: How do I get to Shiomgvime Monastery from Mtskheta?
-    a: >-
-      Take a taxi, ride-hail or your own car northwest along the Mtkvari River,
-      past the village of Dzegvi, then into the gorge on a narrow, winding road.
-      Public transport doesn't usefully reach the gate, so agree on a return
-      ride before you go.
+    a: Take a taxi, ride-hail or your own car northwest along the Mtkvari River, past the village of Dzegvi, then into the gorge on a narrow, winding road. Public transport doesn't usefully reach the gate, so agree on a return ride before you go.
   - q: What are the opening hours?
-    a: >-
-      At the moment it's open 10:00am–7:00pm Monday to Friday and 11:00am–7:00pm
-      on Saturday and Sunday. Hours can change for feast days and with the
-      seasons, so check before you set off.
+    a: It's open 10:00am–7:00pm Monday to Friday and 11:00am–7:00pm on Saturday and Sunday. Hours can change for feast days and with the seasons, so check before you set off.
   - q: How long should I spend there?
-    a: >-
-      Give it 1–2 hours. That covers the 6th-century Church of Saint John the
-      Baptist, the Cathedral of the Assumption, the walk down to Saint Shio's
-      cave and time to look up at the monks' cells in the cliffs.
+    a: Give it 1–2 hours. That covers the 6th-century Church of Saint John the Baptist, the Cathedral of the Assumption, the walk down to Saint Shio's cave and time to look up at the monks' cells in the cliffs.
   - q: Is there a dress code?
-    a: >-
-      Yes. Women should cover their heads and wear a skirt below the knee. Men
-      need long trousers. Everyone should cover their shoulders and skip shorts.
-      Wraps are often provided, but it's safer to bring your own scarf.
+    a: Yes. Women should cover their heads and wear a skirt below the knee. Men need long trousers. Everyone should cover their shoulders and skip shorts. Wraps are often provided, but it's safer to bring your own scarf.
   - q: What else can I see nearby?
-    a: >-
-      In Mtskheta, see Svetitskhoveli Cathedral, Samtavro Monastery and the
-      hilltop Jvari Monastery. Zedazeni Monastery is on a ridge across the
-      valley. It was founded by another of the Thirteen Assyrian Fathers, so it
-      pairs naturally with Shiomgvime.
+    a: In Mtskheta, see Svetitskhoveli Cathedral, Samtavro Monastery and the hilltop Jvari Monastery. Zedazeni Monastery is on a ridge across the valley. It was founded by another of the Thirteen Assyrian Fathers, so it pairs naturally with Shiomgvime.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-20'
@@ -125,7 +103,7 @@ Inside the churches, speak quietly. Don't stand with your back to the altar to p
 
 ## Hours, timing and how long to stay
 
-At the moment the gate is open 10:00am–7:00pm Monday to Friday, and 11:00am–7:00pm on Saturday and Sunday. Remember the late weekend start if you're planning an early Saturday. Hours at religious sites can change for feast days and with the seasons. Check the current listing before you drive out.
+The gate is open 10:00am–7:00pm Monday to Friday, and 11:00am–7:00pm on Saturday and Sunday. Remember the late weekend start if you're planning an early Saturday. Hours at religious sites can change for feast days and with the seasons. Check the current listing before you drive out.
 
 Give it 1–2 hours. That's time to see both churches, go down to the cave and stand looking up at the cliff cells. Weekdays generally suit sightseers better, since Sundays and Orthodox feast days bring worshippers in for services.
 

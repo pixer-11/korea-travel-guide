@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tigre-sarmiento-house
-srcHash: '3d625d9aade0'
+srcHash: '4356e320f0c3'
 title: 'Casa de Sarmiento: guía de viaje de Tigre (4.5★)'
 description: En una isla del Delta del Tigre se encuentra la Casa de Sarmiento, un pequeño museo con una valoración de 4.5★ (1,378 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: En una isla del Delta del Tigre se encuentra la Casa de Sarmiento, un pequeño museo que conserva la cabaña ribereña de Domingo Faustino Sarmiento, presidente argentino del siglo XIX. Solo se llega en lancha de pasajeros desde la Estación Fluvial de Tigre. Por ahora abre de miércoles a domingo, de 10am a 6pm, y cierra lunes y martes. Conviene reservar media jornada y organizarla en función de los horarios de la lancha.
+quickAnswer: En una isla del Delta del Tigre se encuentra la Casa de Sarmiento, un pequeño museo que conserva la cabaña ribereña de Domingo Faustino Sarmiento, presidente argentino del siglo XIX. Solo se llega en lancha de pasajeros desde la Estación Fluvial de Tigre. Abre de miércoles a domingo, de 10am a 6pm, y cierra lunes y martes. Conviene reservar media jornada y organizarla en función de los horarios de la lancha.
 faq:
   - q: ¿Cómo se llega a la Casa de Sarmiento desde Buenos Aires?
     a: Primero hay que tomar en Retiro el tren de la línea Mitre hasta Tigre. Desde allí se va a pie hasta la Estación Fluvial, donde sale la lancha colectiva (embarcación compartida de pasajeros) que remonta el Río Sarmiento. Pídale a la tripulación que pare en la Casa de Sarmiento.
   - q: ¿Qué días abre la Casa de Sarmiento?
-    a: Por ahora abre de miércoles a domingo, de 10am a 6pm, y cierra lunes y martes. Como el horario puede variar según la temporada y en los días festivos, consulte la información oficial antes de ir.
+    a: Abre de miércoles a domingo, de 10am a 6pm, y cierra lunes y martes. Como el horario puede variar según la temporada y en los días festivos, consulte la información oficial antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
     a: En el lugar se pasan unas dos horas. Si se suman el tren y la lancha de ida y de vuelta, la excursión desde Buenos Aires ocupa fácilmente media jornada.
   - q: ¿Qué se puede ver allí?
@@ -36,7 +36,7 @@ El recorrido atraviesa la primera sección del delta, entre casas sobre pilotes,
 
 ## Cuándo ir
 
-Por ahora abre de miércoles a domingo, de 10am a 6pm, y cierra lunes y martes. El horario del museo cambia a lo largo del año y en los días festivos, de modo que antes de subir a la lancha conviene consultar la información oficial del mes en curso.
+Abre de miércoles a domingo, de 10am a 6pm, y cierra lunes y martes. El horario del museo cambia a lo largo del año y en los días festivos, de modo que antes de subir a la lancha conviene consultar la información oficial del mes en curso.
 
 Antes de salir de Tigre, pregunte en la boletería por los horarios de regreso, ya que por la tarde las lanchas pasan con menos frecuencia que durante el día. Los fines de semana y los feriados suelen ser los días de más afluencia, porque muchos porteños aprovechan para hacer una escapada río arriba. Entre semana el viaje resulta más cómodo. En enero y febrero, con el calor del verano, la mañana es el mejor momento para recorrer la estructura de vidrio y el parque sombreado.
 

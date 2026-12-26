@@ -37,37 +37,18 @@ place:
 tags:
   - naoshima
   - old quarter
-quickAnswer: >-
-  The Naoshima New Museum of Art sits in the Honmura district of Naoshima. It is
-  Tadao Ando's newest building on the island, and it shows contemporary art from
-  Japan and across Asia. At the moment it opens Tuesday to Sunday, 10am–4:30pm,
-  and is closed Mondays, so pair it with Honmura's Art House Project and check
-  the official Benesse Art Site Naoshima site for tickets before you take the
-  ferry.
+quickAnswer: The Naoshima New Museum of Art sits in the Honmura district of Naoshima. It is Tadao Ando's newest building on the island, and it shows contemporary art from Japan and across Asia. It opens Tuesday to Sunday, 10am–4:30pm, and is closed Mondays, so pair it with Honmura's Art House Project and check the official Benesse Art Site Naoshima site for tickets before you take the ferry.
 faq:
   - q: How do I get to the Naoshima New Museum of Art?
-    a: >-
-      Take a ferry from Uno Port (Okayama) or Takamatsu Port to Miyanoura on
-      Naoshima. Then ride the town bus to Honmura. Some passenger boats from Uno
-      go straight to Honmura Port.
+    a: Take a ferry from Uno Port (Okayama) or Takamatsu Port to Miyanoura on Naoshima. Then ride the town bus to Honmura. Some passenger boats from Uno go straight to Honmura Port.
   - q: What days is it open?
-    a: >-
-      At the moment it opens Tuesday to Sunday, 10am–4:30pm, and is closed on
-      Mondays. The schedule can change around public holidays, so check the
-      official Benesse Art Site Naoshima site before you go.
+    a: It opens Tuesday to Sunday, 10am–4:30pm, and is closed on Mondays. The schedule can change around public holidays, so check the official Benesse Art Site Naoshima site before you go.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Tickets are sold online and at the museum. Buying online on the official
-      Benesse Art Site site is the safer choice in busy seasons; the site also
-      lists the current price.
+    a: Tickets are sold online and at the museum. Buying online on the official Benesse Art Site site is the safer choice in busy seasons; the site also lists the current price.
   - q: How long should I spend there?
-    a: >-
-      Plan 1.5–2 hours for the museum. Add a few more hours for the nearby Art
-      House Project, Minamidera and the Ando Museum in Honmura.
+    a: Plan 1.5–2 hours for the museum. Add a few more hours for the nearby Art House Project, Minamidera and the Ando Museum in Honmura.
   - q: What is the museum known for?
-    a: >-
-      It opened in 2025 and is Tadao Ando's tenth building on Naoshima. It
-      focuses on contemporary art from Japan and across Asia.
+    a: It opened in 2025 and is Tadao Ando's tenth building on Naoshima. It focuses on contemporary art from Japan and across Asia.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-12'

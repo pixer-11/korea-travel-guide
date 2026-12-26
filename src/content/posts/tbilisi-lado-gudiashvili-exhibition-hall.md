@@ -38,18 +38,18 @@ place:
 tags:
   - "tbilisi"
   - "art gallery"
-quickAnswer: "Lado Gudiashvili Exhibition Hall is a small art gallery at 11 Lado Gudiashvili Street in Old Tbilisi, a short walk downhill from Freedom Square and Liberty Square metro station. At the moment it opens Tuesday to Sunday, 11am–7pm, and it is closed on Mondays. Give it 30–60 minutes and pair it with Gudiashvili's frescoes at Kashveti Church on Rustaveli Avenue."
+quickAnswer: Lado Gudiashvili Exhibition Hall is a small art gallery at 11 Lado Gudiashvili Street in Old Tbilisi, a short walk downhill from Freedom Square and Liberty Square metro station. It opens Tuesday to Sunday, 11am–7pm, and it is closed on Mondays. Give it 30–60 minutes and pair it with Gudiashvili's frescoes at Kashveti Church on Rustaveli Avenue.
 faq:
-  - q: "What are the opening hours of Lado Gudiashvili Exhibition Hall?"
-    a: "At the moment it opens Tuesday to Sunday, 11am–7pm, and is closed on Mondays. Hours can change around holidays and between exhibitions, so check the hall's current listings before you go."
-  - q: "How do I get to Lado Gudiashvili Exhibition Hall?"
-    a: "Take metro Line 1 to Liberty Square (Tavisuplebis Moedani). From Freedom Square, walk a few minutes downhill to 11 Lado Gudiashvili Street in Old Tbilisi."
-  - q: "How long should I spend there?"
-    a: "Most visitors need 30 minutes to an hour. To see more of Gudiashvili's work, add Kashveti Church and the National Gallery on Rustaveli Avenue for a half-day walk."
-  - q: "Where can I see more of Lado Gudiashvili's work in Tbilisi?"
-    a: "Kashveti Church on Rustaveli Avenue has the frescoes he painted in the late 1940s. The Dimitri Shevardnadze National Gallery on Rustaveli shows Georgian modernists alongside Niko Pirosmani."
-  - q: "Is it busy?"
-    a: "It is a small, quiet gallery that many visitors to Tbilisi walk past, so crowds are rarely a problem. The more common mistake is arriving on a Monday, when it is closed."
+  - q: What are the opening hours of Lado Gudiashvili Exhibition Hall?
+    a: It opens Tuesday to Sunday, 11am–7pm, and is closed on Mondays. Hours can change around holidays and between exhibitions, so check the hall's current listings before you go.
+  - q: How do I get to Lado Gudiashvili Exhibition Hall?
+    a: Take metro Line 1 to Liberty Square (Tavisuplebis Moedani). From Freedom Square, walk a few minutes downhill to 11 Lado Gudiashvili Street in Old Tbilisi.
+  - q: How long should I spend there?
+    a: Most visitors need 30 minutes to an hour. To see more of Gudiashvili's work, add Kashveti Church and the National Gallery on Rustaveli Avenue for a half-day walk.
+  - q: Where can I see more of Lado Gudiashvili's work in Tbilisi?
+    a: Kashveti Church on Rustaveli Avenue has the frescoes he painted in the late 1940s. The Dimitri Shevardnadze National Gallery on Rustaveli shows Georgian modernists alongside Niko Pirosmani.
+  - q: Is it busy?
+    a: It is a small, quiet gallery that many visitors to Tbilisi walk past, so crowds are rarely a problem. The more common mistake is arriving on a Monday, when it is closed.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -81,7 +81,7 @@ A few practical pointers:
 
 ## Timing your visit around a closed Monday
 
-Monday is the day that catches people out. At the moment the hall is closed on Mondays and open Tuesday to Sunday from 11am to 7pm. Gallery hours in Tbilisi can shift around holidays and between exhibitions, so confirm before you make a special trip.
+Monday is the day that catches people out. The hall is closed on Mondays and open Tuesday to Sunday from 11am to 7pm. Gallery hours in Tbilisi can shift around holidays and between exhibitions, so confirm before you make a special trip.
 
 The 11am opening suits a slow morning. Have breakfast in Sololaki, wander down Gudiashvili Street, and arrive as the doors open. If you prefer late afternoon, aim to be inside well before 7pm so you are not rushed out halfway round. Thirty minutes to an hour is plenty for most visitors.
 

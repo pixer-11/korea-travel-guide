@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: banff-cascade-of-time-garden
-srcHash: '9ed489ef7359'
+srcHash: 'a42f68e5a52d'
 title: 'Cascade of Time Garden: guía de viaje de Banff (4.7★)'
 description: En el extremo sur de Banff Avenue, nada más cruzar el puente del río Bow (Bow River Bridge), el Cascade of Time Garden rodea el edificio de piedra de la Administración del Parque, a unos 10 minutos a pie del centro de Banff. Con una valoración de 4.7★ (3,981 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el extremo sur de Banff Avenue, nada más cruzar el puente del río Bow (Bow River Bridge), el Cascade of Time Garden se extiende detrás del edificio de piedra de la Administración del Parque, a unos 10 minutos a pie del centro de Banff. Su horario actual es de 8am–11pm. Como puede variar según la temporada, conviene comprobarlo antes de acudir a última hora. Reserve entre 30 y 60 minutos para la visita, a ser posible en verano, cuando las terrazas están en flor.
+quickAnswer: En el extremo sur de Banff Avenue, nada más cruzar el puente del río Bow (Bow River Bridge), el Cascade of Time Garden se extiende detrás del edificio de piedra de la Administración del Parque, a unos 10 minutos a pie del centro de Banff. Su horario es de 8am–11pm. Como puede variar según la temporada, conviene comprobarlo antes de acudir a última hora. Reserve entre 30 y 60 minutos para la visita, a ser posible en verano, cuando las terrazas están en flor.
 faq:
   - q: ¿Dónde se encuentra exactamente el Cascade of Time Garden en Banff?
     a: Está en Cave Avenue, en el extremo sur de Banff Avenue, nada más cruzar el puente del río Bow (Bow River Bridge). Rodea el edificio de piedra de la Administración del Parque de Banff y queda a unos 10–15 minutos a pie del centro.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente figura abierto todos los días de 8am–11pm. Como el horario del jardín puede variar según la temporada, consulte el sitio de Parks Canada si piensa ir muy temprano o muy tarde.
+    a: Figura abierto todos los días de 8am–11pm. Como el horario del jardín puede variar según la temporada, consulte el sitio de Parks Canada si piensa ir muy temprano o muy tarde.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 30 y 60 minutos recorriendo las terrazas y descansando junto al agua. Si quiere añadir Cave and Basin o el cercano sendero del río Bow, reserve más tiempo.
   - q: ¿Cuál es la mejor época del año para visitarlo?

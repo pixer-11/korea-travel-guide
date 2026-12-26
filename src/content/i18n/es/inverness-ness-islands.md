@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: inverness-ness-islands
-srcHash: 'e68d91c827bc'
+srcHash: '79d7619027eb'
 title: 'Ness Islands: guía de viaje de Inverness (4,8★)'
 description: 'Las Ness Islands forman una cadena de islas arboladas en mitad del río Ness, en Inverness. Unas pasarelas victorianas las unen con ambas orillas, y se llega en unos 15–20 minutos a pie desde el centro, hacia el sur, por Ness Bank o Ness Walk. Valoración de 4,8★ (1307 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno río Ness, a su paso por Inverness, se encadenan las Ness Islands, unas islas cubiertas de bosque que unas pasarelas victorianas conectan con las dos orillas. Desde el centro de la ciudad se tarda unos 15–20 minutos en llegar a pie, siempre hacia el sur, por Ness Bank o por Ness Walk. La entrada es libre, sin taquilla ni verjas, y Google indica actualmente que el lugar está abierto las 24 horas. Para recorrer el circuito junto al río conviene reservar aproximadamente una hora; si quiere subir además al tren en miniatura del cercano Whin Park, necesitará algo más.
+quickAnswer: En pleno río Ness, a su paso por Inverness, se encadenan las Ness Islands, unas islas cubiertas de bosque que unas pasarelas victorianas conectan con las dos orillas. Desde el centro de la ciudad se tarda unos 15–20 minutos en llegar a pie, siempre hacia el sur, por Ness Bank o por Ness Walk. La entrada es libre, sin taquilla ni verjas, y Google indica que el lugar está abierto las 24 horas. Para recorrer el circuito junto al río conviene reservar aproximadamente una hora; si quiere subir además al tren en miniatura del cercano Whin Park, necesitará algo más.
 faq:
   - q: ¿Cómo se llega a las Ness Islands desde el centro de Inverness?
     a: 'Desde el Ness Bridge, camine hacia el sur por cualquiera de las dos orillas: Ness Bank por el lado este o Ness Walk por el oeste. Por el camino verá la catedral de Inverness y el teatro Eden Court. A paso tranquilo, se llega en unos 15–20 minutos.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay un tren en las Ness Islands?
     a: Sí. Se trata del Ness Islands Railway, un ferrocarril en miniatura instalado en Whin Park, en la orilla oeste y muy cerca de las islas, al sur. Como solo funciona por temporadas, compruebe sus fechas de servicio antes de ir.
   - q: ¿Hace falta entrada para visitar las Ness Islands?
-    a: No. Es un parque público sin verjas al que se accede libremente desde cualquiera de las dos orillas. Aunque Google lo da actualmente como abierto las 24 horas, los senderos discurren entre árboles y lo más sensato es visitarlo con luz natural.
+    a: No. Es un parque público sin verjas al que se accede libremente desde cualquiera de las dos orillas. Aunque Google lo da como abierto las 24 horas, los senderos discurren entre árboles y lo más sensato es visitarlo con luz natural.
   - q: ¿Qué más se puede ver en los alrededores?
     a: De camino a las islas pasará junto a la catedral de Inverness y el teatro Eden Court. Whin Park y Bught Park quedan justo al lado de las islas. Un poco más al oeste, a escasa distancia a pie, se encuentra el Canal de Caledonia, a la altura del Tomnahurich Bridge.
 ---

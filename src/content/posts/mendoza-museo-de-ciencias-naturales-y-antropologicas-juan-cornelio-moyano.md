@@ -42,38 +42,18 @@ place:
 tags:
   - mendoza
   - museum
-quickAnswer: >-
-  The Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano sits on
-  Av. las Tipas inside Parque General San Martín, on the western edge of central
-  Mendoza, beside the park's lake. At the moment it opens Tuesday to Saturday
-  9am–7pm and Sunday 2–7pm, and it is closed Mondays. Allow 1.5–2 hours, then
-  walk on to the Rosedal or up to Cerro de la Gloria.
+quickAnswer: The Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano sits on Av. las Tipas inside Parque General San Martín, on the western edge of central Mendoza, beside the park's lake. It opens Tuesday to Saturday 9am–7pm and Sunday 2–7pm, and it is closed Mondays. Allow 1.5–2 hours, then walk on to the Rosedal or up to Cerro de la Gloria.
 faq:
   - q: Where exactly is the Museo Moyano in Mendoza?
-    a: >-
-      It is on Av. las Tipas inside Parque General San Martín, beside the park
-      lake and close to the Rosedal. It is about 3–4 km west of Plaza
-      Independencia, a short taxi ride or roughly a 45-minute walk.
+    a: It is on Av. las Tipas inside Parque General San Martín, beside the park lake and close to the Rosedal. It is about 3–4 km west of Plaza Independencia, a short taxi ride or roughly a 45-minute walk.
   - q: Is the museum open on Mondays?
-    a: >-
-      No. At the moment it is closed on Mondays and open Tuesday to Saturday
-      9am–7pm, and Sunday 2–7pm. Hours can change with the season and on
-      holidays, so check the official site before you go.
+    a: No. It is closed on Mondays and open Tuesday to Saturday 9am–7pm, and Sunday 2–7pm. Hours can change with the season and on holidays, so check the official site before you go.
   - q: How long should I spend there?
-    a: >-
-      Allow 1.5–2 hours for the natural science and anthropology galleries. Add
-      a few more hours if you want to walk the lake, see the Rosedal or go up to
-      Cerro de la Gloria.
+    a: Allow 1.5–2 hours for the natural science and anthropology galleries. Add a few more hours if you want to walk the lake, see the Rosedal or go up to Cerro de la Gloria.
   - q: Are the exhibits in English?
-    a: >-
-      Expect most labels to be in Spanish. A translation app with camera mode
-      helps, and the fossils and animal displays are easy to follow without much
-      text.
+    a: Expect most labels to be in Spanish. A translation app with camera mode helps, and the fossils and animal displays are easy to follow without much text.
   - q: What else is nearby?
-    a: >-
-      The park lake and Rosedal are right beside the museum. Cerro de la Gloria
-      with the Monumento al Ejército de los Andes, the Ecoparque and the
-      Portones del Parque gates are all within Parque General San Martín.
+    a: The park lake and Rosedal are right beside the museum. Cerro de la Gloria with the Monumento al Ejército de los Andes, the Ecoparque and the Portones del Parque gates are all within Parque General San Martín.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-26'
@@ -106,7 +86,7 @@ The museum is about 3–4 km west of Plaza Independencia, past the park's ornate
 
 ## Timing your visit
 
-Check the day before you set off. The museum is currently closed on Mondays, and on Sunday it opens only at 2pm, so a Sunday morning plan won't work. Tuesday to Saturday it runs 9am–7pm.
+Check the day before you set off. The museum is closed on Mondays, and on Sunday it opens only at 2pm, so a Sunday morning plan won't work. Tuesday to Saturday it runs 9am–7pm.
 
 Museum hours shift through the year and on public holidays, so look at the official site for this month's schedule. Weekday mornings are when school trips usually come through. Arriving at 9am or in the mid-afternoon often means fewer groups in the galleries.
 

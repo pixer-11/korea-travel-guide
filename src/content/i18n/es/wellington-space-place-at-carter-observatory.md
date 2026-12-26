@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-space-place-at-carter-observatory
-srcHash: 'e4b2f01e75f7'
+srcHash: 'fc70e9882d23'
 title: 'Space Place en el Observatorio Carter: guía de viaje de Wellington'
 description: En lo alto del Jardín Botánico de Wellington, en el barrio de Kelburn y a pocos pasos de la estación superior del funicular, se encuentra Space Place en el Observatorio Carter. Con 4.6★ (1,720 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En lo alto del Jardín Botánico de Wellington, en Kelburn, se encuentra Space Place en el Observatorio Carter (Space Place at Carter Observatory), a pocos minutos a pie de la estación superior del funicular de Wellington (Wellington Cable Car). Ofrece sesiones de planetario, exposiciones interactivas y observación con telescopio bajo el cielo austral. Lo más recomendable es ir un martes, miércoles o jueves por la noche. Conviene evitar los fines de semana entre las 10am y las 8pm, que es cuando más gente hay.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuándo hay más afluencia?
     a: Los fines de semana entre las 10am y las 8pm son los momentos de mayor afluencia. Para una visita más tranquila, es preferible ir un martes, miércoles o jueves por la noche.
   - q: ¿Abre por la noche?
-    a: Actualmente cierra a las 10:30pm de martes a jueves y a las 11pm los viernes y sábados. Los domingos cierra a las 5pm y los lunes no abre. Como los horarios varían según la temporada, conviene consultar la web oficial.
+    a: Cierra a las 10:30pm de martes a jueves y a las 11pm los viernes y sábados. Los domingos cierra a las 5pm y los lunes no abre. Como los horarios varían según la temporada, conviene consultar la web oficial.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 1.5 y 2 horas para recorrer las exposiciones, asistir a una sesión de planetario y, si la noche está despejada, mirar por el telescopio Thomas Cooke.
   - q: ¿Hace falta reservar?
@@ -36,7 +36,7 @@ En la sala de exposiciones hay paneles interactivos dedicados al sistema solar, 
 
 ## Cómo planificar la noche bajo el cielo austral
 
-Lo que da sentido a este lugar son las noches. Actualmente, Space Place abre de 5pm a 10:30pm los martes y miércoles, de 10am a 10:30pm los jueves y de 10am a 11pm los viernes y sábados. Los domingos cierra antes, a las 5pm, por lo que no hay observación nocturna. Los lunes permanece cerrado. El horario del museo cambia a lo largo del año y en días festivos, así que consulte en la web oficial el de este mes.
+Lo que da sentido a este lugar son las noches. Space Place abre de 5pm a 10:30pm los martes y miércoles, de 10am a 10:30pm los jueves y de 10am a 11pm los viernes y sábados. Los domingos cierra antes, a las 5pm, por lo que no hay observación nocturna. Los lunes permanece cerrado. El horario del museo cambia a lo largo del año y en días festivos, así que consulte en la web oficial el de este mes.
 
 Según la afluencia habitual, los fines de semana entre las 10am y las 8pm son las horas de mayor concurrencia. Si quiere recorrer las exposiciones sin prisas, procure no llegar en esa franja. Una tarde-noche entre semana le garantiza tanto la oscuridad como el telescopio.
 

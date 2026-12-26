@@ -1,6 +1,6 @@
 ---
 title: "Granville Island Public Market: Vancouver Travel Guide"
-description: Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is currently open 9am–6pm every day of the week. 4.6★ (25,377 reviews). What visitors say, hours, and tips.
+description: Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is open 9am–6pm every day of the week. 4.6★ (25,377 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "attraction"
@@ -40,18 +40,18 @@ place:
 tags:
   - "vancouver"
   - "Granville Island"
-quickAnswer: "Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is currently open 9am–6pm every day of the week. The easiest way to arrive is by one of the small ferries that cross False Creek from downtown. Give it 1–2 hours, and come early on a weekday if you can, because it is one of the city's busiest attractions."
+quickAnswer: Granville Island Public Market sits on Granville Island in Vancouver, under the south end of the Granville Street Bridge, and is open 9am–6pm every day of the week. The easiest way to arrive is by one of the small ferries that cross False Creek from downtown. Give it 1–2 hours, and come early on a weekday if you can, because it is one of the city's busiest attractions.
 faq:
-  - q: "How do I get to Granville Island Public Market from downtown Vancouver?"
-    a: "Two different companies run small ferries from downtown to docks beside the market. False Creek Ferries (the little blue boats) leave from Sunset Beach at the foot of Thurlow Street, and Aquabus leaves from the foot of Hornby Street. Bus 50 also stops near the island entrance, and the seawall is an easy walk or bike ride."
-  - q: "What are the opening hours?"
-    a: "At the moment it's open 9am–6pm every day. Holiday hours can be different, so check the official Granville Island site before you go."
-  - q: "How long should I spend there?"
-    a: "Allow 1–2 hours for the market itself, or half a day if you want to see the silo murals, the brewery, galleries and the Kids Market too."
-  - q: "Is parking easy on Granville Island?"
-    a: "No. Parking is limited and fills quickly on weekends. Arriving by ferry, bus or bike is usually faster."
-  - q: "Can I eat outside?"
-    a: "Yes. There's waterfront seating on the dock facing False Creek, but keep your food covered because the gulls will grab it."
+  - q: How do I get to Granville Island Public Market from downtown Vancouver?
+    a: Two different companies run small ferries from downtown to docks beside the market. False Creek Ferries (the little blue boats) leave from Sunset Beach at the foot of Thurlow Street, and Aquabus leaves from the foot of Hornby Street. Bus 50 also stops near the island entrance, and the seawall is an easy walk or bike ride.
+  - q: What are the opening hours?
+    a: It's open 9am–6pm every day. Holiday hours can be different, so check the official Granville Island site before you go.
+  - q: How long should I spend there?
+    a: Allow 1–2 hours for the market itself, or half a day if you want to see the silo murals, the brewery, galleries and the Kids Market too.
+  - q: Is parking easy on Granville Island?
+    a: No. Parking is limited and fills quickly on weekends. Arriving by ferry, bus or bike is usually faster.
+  - q: Can I eat outside?
+    a: Yes. There's waterfront seating on the dock facing False Creek, but keep your food covered because the gulls will grab it.
 aiGenerated: true
 draft: false
 ---
@@ -73,7 +73,7 @@ Driving here is the hard way. Parking on the island is limited and fills quickly
 - **Bus 50** stops near the island entrance on Anderson Street.
 - **On foot or by bike**, the seawall from Kitsilano or Olympic Village brings you in along the water.
 
-Opening hours are currently 9am–6pm every day, but check the official Granville Island site before you go, since holiday hours can be different.
+Opening hours are 9am–6pm every day, but check the official Granville Island site before you go, since holiday hours can be different.
 
 ## Making a half day of it
 

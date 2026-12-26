@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: burabay-nature-museum
-srcHash: '4189c229f2ea'
+srcHash: '0a830f372146'
 title: 'Museo de la Naturaleza de Burabay: guía de viaje (4.4★)'
 description: A orillas del lago Burabay, en la región de Akmola, el Museo de la Naturaleza del pueblo de Burabay reúne la fauna y los paisajes del parque nacional, y conviene dedicarle una hora antes de salir hacia los lagos. Con 4.4★ (2,892 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A orillas del lago Burabay, en la región de Akmola, el Museo de la Naturaleza del pueblo de Burabay está dedicado a la fauna y los paisajes del parque nacional. Lo ideal es dedicarle una hora antes de salir hacia los lagos. Tanto entre semana como en fin de semana, la franja más tranquila va de las 9:00 a las 11:00. Los sábados y domingos, procure no ir entre las 12:00 y las 18:00.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar el Museo de la Naturaleza de Burabay sin aglomeraciones?
     a: De 9:00 a 11:00, tanto entre semana como en fin de semana. Los sábados y domingos, la franja de 12:00 a 18:00 suele ser la más concurrida, así que conviene evitarla.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 9:00 a 18:00. Como el horario del museo puede variar según la temporada, consulte la web oficial antes de ir.
+    a: Abre todos los días de 9:00 a 18:00. Como el horario del museo puede variar según la temporada, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo lleva la visita?
     a: Entre 45 minutos y una hora, aproximadamente. Así le queda el resto del día libre para el lago Burabay, Okzhetpes o el monte Kokshe.
   - q: ¿Cómo se llega desde Astaná?
@@ -26,7 +26,7 @@ En otras vitrinas se explica la geología de los afloramientos de granito de Bur
 
 ## Cuándo ir
 
-Como el horario cambia a lo largo del año, consulte la web oficial antes de ir. Actualmente el museo abre todos los días, domingos incluidos, de 9:00 a 18:00.
+Como el horario cambia a lo largo del año, consulte la web oficial antes de ir. El museo abre todos los días, domingos incluidos, de 9:00 a 18:00.
 
 - **Horas más tranquilas:** de 9:00 a 11:00, tanto entre semana como en fin de semana.
 - **Mejor evitar:** los fines de semana de 12:00 a 18:00, cuando las salas se llenan de excursionistas llegados de Astaná.

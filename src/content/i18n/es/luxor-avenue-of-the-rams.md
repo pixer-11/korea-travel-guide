@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: luxor-avenue-of-the-rams
-srcHash: '166d11f7127e'
+srcHash: 'c7f159b3f4b2'
 title: 'Avenida de los Carneros: guía de viaje de Luxor (4.8★)'
 description: Flanqueada de esfinges, la Avenida de los Carneros es la antigua vía procesional de Luxor que recorre unos 2,7 km de la ciudad moderna, entre el templo de Luxor y el de Karnak. Con 4.8★ (371 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Flanqueada de esfinges, la Avenida de los Carneros es la antigua vía procesional de Luxor que atraviesa la ciudad moderna a lo largo de unos 2,7 km, entre el templo de Luxor y el de Karnak. Actualmente abre de 6:00 AM–5:00 PM. Conviene recorrerla nada más abrir, antes de que el calor apriete sobre una piedra que casi no ofrece sombra.
+quickAnswer: Flanqueada de esfinges, la Avenida de los Carneros es la antigua vía procesional de Luxor que atraviesa la ciudad moderna a lo largo de unos 2,7 km, entre el templo de Luxor y el de Karnak. Abre de 6:00 AM–5:00 PM. Conviene recorrerla nada más abrir, antes de que el calor apriete sobre una piedra que casi no ofrece sombra.
 faq:
   - q: ¿Cómo se llega a la Avenida de los Carneros?
     a: Se extiende entre el templo de Luxor, situado en la Corniche, en el centro de la ciudad, y el templo de Karnak, unos 2,7 km al norte. La mayoría de la gente va a pie de un templo al otro. A cualquiera de los dos extremos se puede llegar en taxi o en calesa (coche de caballos), pero pacte el precio antes de ponerse en marcha.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 6:00 AM–5:00 PM todos los días de la semana. Los horarios de los recintos egipcios pueden variar, así que antes de ir consulte la web oficial de antigüedades o pregunte en la entrada.
+    a: Abre de 6:00 AM–5:00 PM todos los días de la semana. Los horarios de los recintos egipcios pueden variar, así que antes de ir consulte la web oficial de antigüedades o pregunte en la entrada.
   - q: ¿Cuál es el mejor momento del día para recorrerla?
     a: A primera hora, justo cuando abre. Apenas hay sombra en todo el recorrido y, a partir de media mañana, el calor aumenta rápidamente, sobre todo en verano. La temporada más agradable va de octubre a abril.
   - q: ¿Cuánto tiempo se tarda?
@@ -48,7 +48,7 @@ Por eso es también una buena manera de conocer el propio Luxor. Se pasa junto a
 
 Más que una parada, este es un paseo con rumbo. Algunas costumbres lo mejoran mucho:
 
-- **Empiece a primera hora.** Actualmente el recinto abre a las 6:00 AM, y las primeras horas son las más frescas. A media mañana, la piedra y la arena devuelven el calor hacia arriba, y apenas hay sombra.
+- **Empiece a primera hora.** El recinto abre a las 6:00 AM, y las primeras horas son las más frescas. A media mañana, la piedra y la arena devuelven el calor hacia arriba, y apenas hay sombra.
 - **Haga el trayecto en un solo sentido.** Vaya del templo de Luxor hacia el norte, hasta Karnak, o al revés, y regrese en taxi o en calesa. Desandar el camino a pie bajo el sol convierte el paseo en una penitencia.
 - **Lleve agua y protéjase del sol.** En este caso, no hay consejo más útil. En un recorrido tan expuesto, un sombrero y unas mangas largas y ligeras protegen más que la crema solar.
 - **Billetes pequeños para el bakshish.** A veces los vigilantes del recinto señalan un relieve o un buen ángulo y esperan una pequeña propina. Lleve libras egipcias de poco valor para estos casos.
@@ -65,7 +65,7 @@ La avenida cobra todo su sentido como enlace entre ambos templos. Esta es una se
 2. Recorra la avenida hacia el sur, en dirección al templo de Luxor, y calcule aproximadamente una hora o más con las paradas.
 3. Termine en el templo de Luxor, situado en la Corniche, junto al Nilo, en pleno centro.
 
-El templo de Luxor es famoso por su iluminación nocturna, pero la avenida cierra actualmente a las 5:00 PM. Haga, por tanto, el paseo a la luz del día y reserve para el templo cualquier visita al atardecer. Si le apetece una pausa más fresca bajo techo, el Museo de Luxor también se encuentra en la Corniche, entre ambos recintos.
+El templo de Luxor es famoso por su iluminación nocturna, pero la avenida cierra a las 5:00 PM. Haga, por tanto, el paseo a la luz del día y reserve para el templo cualquier visita al atardecer. Si le apetece una pausa más fresca bajo techo, el Museo de Luxor también se encuentra en la Corniche, entre ambos recintos.
 
 ## Cuándo ir y cuánto tiempo dedicarle
 

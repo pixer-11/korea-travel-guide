@@ -40,18 +40,18 @@ place:
 tags:
   - "chennai"
   - "night view"
-quickAnswer: "Marina Beach runs along Kamarajar Salai in Triplicane, Chennai. It is a wide, flat stretch of sand on the Bay of Bengal, where people come for the sea breeze, snack carts and promenade memorials rather than for swimming. Google currently lists it as open 7am–7pm, so aim for the cooler first hours after opening or the late afternoon. Stay out of the surf, because the currents here are strong."
+quickAnswer: Marina Beach runs along Kamarajar Salai in Triplicane, Chennai. It is a wide, flat stretch of sand on the Bay of Bengal, where people come for the sea breeze, snack carts and promenade memorials rather than for swimming. Google lists it as open 7am–7pm, so aim for the cooler first hours after opening or the late afternoon. Stay out of the surf, because the currents here are strong.
 faq:
-  - q: "Can you swim at Marina Beach?"
-    a: "No. Strong rip currents make the sea dangerous, and bathing is prohibited. Police and lifeguards patrol the shore. Paddling at the water's edge is as far as locals go."
-  - q: "What are the opening hours of Marina Beach?"
-    a: "Google currently lists it as open 7am–7pm every day. Hours for public spaces can change, so check locally before planning a visit near opening or closing."
-  - q: "How do I get to Marina Beach by train?"
-    a: "Take the MRTS suburban line to Chepauk, Thiruvallikeni (Triplicane) or Light House station. Each is a 10–15 minute walk east to the sand, depending on which part of the beach you want."
-  - q: "How long should I spend at Marina Beach?"
-    a: "One to two hours is enough for a walk along the promenade and a snack from the carts. Allow longer if you plan to visit the memorials, Vivekanandar Illam or the lighthouse."
-  - q: "What is near Marina Beach?"
-    a: "Along Kamarajar Salai you will find the Anna, MGR and Jayalalithaa memorials, Presidency College, Vivekanandar Illam and the Chennai Lighthouse. San Thome Basilica is at the southern end, and the Parthasarathy Temple is a short ride inland in Triplicane."
+  - q: Can you swim at Marina Beach?
+    a: No. Strong rip currents make the sea dangerous, and bathing is prohibited. Police and lifeguards patrol the shore. Paddling at the water's edge is as far as locals go.
+  - q: What are the opening hours of Marina Beach?
+    a: Google lists it as open 7am–7pm every day. Hours for public spaces can change, so check locally before planning a visit near opening or closing.
+  - q: How do I get to Marina Beach by train?
+    a: Take the MRTS suburban line to Chepauk, Thiruvallikeni (Triplicane) or Light House station. Each is a 10–15 minute walk east to the sand, depending on which part of the beach you want.
+  - q: How long should I spend at Marina Beach?
+    a: One to two hours is enough for a walk along the promenade and a snack from the carts. Allow longer if you plan to visit the memorials, Vivekanandar Illam or the lighthouse.
+  - q: What is near Marina Beach?
+    a: Along Kamarajar Salai you will find the Anna, MGR and Jayalalithaa memorials, Presidency College, Vivekanandar Illam and the Chennai Lighthouse. San Thome Basilica is at the southern end, and the Parthasarathy Temple is a short ride inland in Triplicane.
 aiGenerated: true
 draft: false
 ---
@@ -115,7 +115,7 @@ Combine the trip with the Parthasarathy Temple in Triplicane, a short ride inlan
 
 ## Timing your visit
 
-Google currently lists the beach as open 7am–7pm every day. Public spaces like this can change their hours, so check locally before planning around the edges. Within those hours, the early morning is the coolest. That is when joggers and walkers use the promenade before the heat sets in.
+Google lists the beach as open 7am–7pm every day. Public spaces like this can change their hours, so check locally before planning around the edges. Within those hours, the early morning is the coolest. That is when joggers and walkers use the promenade before the heat sets in.
 
 Late afternoon brings the sea breeze and the snack carts at full strength. Between April and June, the hottest months, midday on the open sand is punishing. The northeast monsoon, roughly October to December, can bring heavy rain and rough seas.
 

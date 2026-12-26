@@ -53,18 +53,18 @@ place:
 tags:
   - "central"
   - "art gallery"
-quickAnswer: "PMQ is a design and craft hub on Aberdeen Street in Central, Hong Kong, set in two former police quarters blocks between Hollywood Road and Staunton Street. It currently opens 12pm–10pm daily, and weekdays between 9pm and 10pm are usually the quietest time. Avoid weekends between 1pm and 7pm, the forecast busiest stretch."
+quickAnswer: PMQ is a design and craft hub on Aberdeen Street in Central, Hong Kong, set in two former police quarters blocks between Hollywood Road and Staunton Street. It opens 12pm–10pm daily, and weekdays between 9pm and 10pm are usually the quietest time. Avoid weekends between 1pm and 7pm, the forecast busiest stretch.
 faq:
-  - q: "When is the quietest time to visit PMQ?"
-    a: "Weekdays between 9pm and 10pm are typically the quietest. On weekends, avoid 1pm–7pm, the forecast busiest window."
-  - q: "How do I get to PMQ by MTR?"
-    a: "Take Exit D2 at Central Station and ride the Central–Mid-Levels Escalator up to Hollywood Road or Staunton Street. From there it's a short walk west to Aberdeen Street. Sheung Wan Station is the other option, with a steeper walk along Hollywood Road."
-  - q: "What are PMQ's opening hours?"
-    a: "The complex currently opens 12pm–10pm daily. Individual studios set their own hours, so some open later or close earlier. Check the official site before you go."
-  - q: "How long should I spend at PMQ?"
-    a: "One to two hours covers both blocks and the courtyard. Allow longer if there's an exhibition or market on."
-  - q: "What is near PMQ?"
-    a: "Tai Kwun is a short walk east. Man Mo Temple and the antique shops are along Hollywood Road, and SoHo's restaurants are right outside."
+  - q: When is the quietest time to visit PMQ?
+    a: Weekdays between 9pm and 10pm are typically the quietest. On weekends, avoid 1pm–7pm, the forecast busiest window.
+  - q: How do I get to PMQ by MTR?
+    a: Take Exit D2 at Central Station and ride the Central–Mid-Levels Escalator up to Hollywood Road or Staunton Street. From there it's a short walk west to Aberdeen Street. Sheung Wan Station is the other option, with a steeper walk along Hollywood Road.
+  - q: What are PMQ's opening hours?
+    a: The complex opens 12pm–10pm daily. Individual studios set their own hours, so some open later or close earlier. Check the official site before you go.
+  - q: How long should I spend at PMQ?
+    a: One to two hours covers both blocks and the courtyard. Allow longer if there's an exhibition or market on.
+  - q: What is near PMQ?
+    a: Tai Kwun is a short walk east. Man Mo Temple and the antique shops are along Hollywood Road, and SoHo's restaurants are right outside.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
@@ -97,7 +97,7 @@ From Sheung Wan Station (Island Line), the walk is steeper but takes you along H
 
 ## Timing your loop of the floors
 
-PMQ currently opens 12pm–10pm every day, but individual studios set their own hours. Many shopfronts open later than the gates or close earlier. A visit right at noon may find some shutters still down.
+PMQ opens 12pm–10pm every day, but individual studios set their own hours. Many shopfronts open later than the gates or close earlier. A visit right at noon may find some shutters still down.
 
 On weekends, don't arrive between 1pm and 7pm unless you want to share narrow corridors with a crowd. This is one of the city's best-known design spots, and those are its busiest hours. Weekdays between 9pm and 10pm are typically the calmest. The courtyard is quieter and the lit corridors are easy to photograph, though some shops will already be closing.
 

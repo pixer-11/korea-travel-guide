@@ -35,7 +35,7 @@ tags:
 quickAnswer: 'Plaza de Armas de Chivay is the main square of Chivay, the market town at the head of the Colca Canyon in Peru''s Arequipa region, and it is open to walk through at any hour. Give it 30–60 minutes: see the church, watch daily life, then walk to the market or the La Calera hot springs. Most Colca tours from Arequipa stop here, so expect company when the buses come in.'
 faq:
   - q: When can I visit the Plaza de Armas de Chivay?
-    a: It is a public square and Google currently lists it as open 24 hours. Mornings usually have the clearest mountain views. Evenings are cold at this altitude.
+    a: It is a public square and Google lists it as open 24 hours. Mornings usually have the clearest mountain views. Evenings are cold at this altitude.
   - q: How long should I spend at the plaza?
     a: 30–60 minutes covers the church and a slow loop of the square. Add an hour or two for the nearby market and the La Calera hot springs.
   - q: How do I get to Chivay from Arequipa?

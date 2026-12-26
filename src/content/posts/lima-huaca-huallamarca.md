@@ -39,18 +39,18 @@ place:
 tags:
   - "lima"
   - "historic site"
-quickAnswer: "Huaca Huallamarca is a restored adobe pyramid with a small site museum on the corner of Avenida Nicolás de Ribera and Avenida El Rosario in San Isidro, Lima. It's currently open Tuesday to Saturday, 9am–5pm, and closed Sunday and Monday. Allow 45 minutes to an hour, and pair it with a walk through the nearby El Olivar olive grove."
+quickAnswer: Huaca Huallamarca is a restored adobe pyramid with a small site museum on the corner of Avenida Nicolás de Ribera and Avenida El Rosario in San Isidro, Lima. It's open Tuesday to Saturday, 9am–5pm, and closed Sunday and Monday. Allow 45 minutes to an hour, and pair it with a walk through the nearby El Olivar olive grove.
 faq:
-  - q: "What days is Huaca Huallamarca open?"
-    a: "At the moment it opens Tuesday to Saturday, 9am–5pm, and is closed on Sunday and Monday. Hours can change with the season and on public holidays, so check the Ministry of Culture listings before you go."
-  - q: "How long do I need at Huaca Huallamarca?"
-    a: "Plan on 45 minutes to an hour to see the site museum, with its mummies and funerary bundles, and to walk the ramp to the top of the pyramid. Arrive well before the 5pm close."
-  - q: "How do I get to Huaca Huallamarca?"
-    a: "It's at Avenida Nicolás de Ribera 201, on the corner with Avenida El Rosario in San Isidro. A taxi or ride-hailing app is the easiest option from Miraflores or the city centre. If you're near Bosque El Olivar, it's a short walk."
-  - q: "What can I see at the site?"
-    a: "There's a restored stepped adobe pyramid, sometimes called Pan de Azúcar, which you can climb by ramp. A small museum displays burials found on the mound, including mummies, funerary bundles, textiles and ceramics."
-  - q: "What else is nearby?"
-    a: "Bosque El Olivar, a historic olive grove, is a few minutes' walk away. Huaca Pucllana, a much larger adobe complex in Miraflores, is a short taxi ride and makes a good second stop."
+  - q: What days is Huaca Huallamarca open?
+    a: It opens Tuesday to Saturday, 9am–5pm, and is closed on Sunday and Monday. Hours can change with the season and on public holidays, so check the Ministry of Culture listings before you go.
+  - q: How long do I need at Huaca Huallamarca?
+    a: Plan on 45 minutes to an hour to see the site museum, with its mummies and funerary bundles, and to walk the ramp to the top of the pyramid. Arrive well before the 5pm close.
+  - q: How do I get to Huaca Huallamarca?
+    a: It's at Avenida Nicolás de Ribera 201, on the corner with Avenida El Rosario in San Isidro. A taxi or ride-hailing app is the easiest option from Miraflores or the city centre. If you're near Bosque El Olivar, it's a short walk.
+  - q: What can I see at the site?
+    a: There's a restored stepped adobe pyramid, sometimes called Pan de Azúcar, which you can climb by ramp. A small museum displays burials found on the mound, including mummies, funerary bundles, textiles and ceramics.
+  - q: What else is nearby?
+    a: Bosque El Olivar, a historic olive grove, is a few minutes' walk away. Huaca Pucllana, a much larger adobe complex in Miraflores, is a short taxi ride and makes a good second stop.
 aiGenerated: true
 draft: false
 ---
@@ -92,7 +92,7 @@ There's little shade up there. From roughly December to April, Lima's summer sun
 
 ## Getting in without wasting a trip
 
-Opening days catch more visitors out than anything else here. At the moment the site opens **Tuesday to Saturday, 9am–5pm**, and it's **closed on both Sunday and Monday**. That makes it different from a lot of Lima sightseeing, which is built around weekends. Museum hours shift through the year and on public holidays, so check the Ministry of Culture listings before you go.
+Opening days catch more visitors out than anything else here. The site opens **Tuesday to Saturday, 9am–5pm**, and it's **closed on both Sunday and Monday**. That makes it different from a lot of Lima sightseeing, which is built around weekends. Museum hours shift through the year and on public holidays, so check the Ministry of Culture listings before you go.
 
 A few practical habits help:
 

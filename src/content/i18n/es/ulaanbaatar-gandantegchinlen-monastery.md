@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-gandantegchinlen-monastery
-srcHash: '6e04bb88612b'
+srcHash: '2f1b77f17698'
 title: 'Monasterio de Gandantegchinlen: guía de viaje de Ulán Bator (4.4★)'
 description: 'Sobre una suave colina del distrito de Bayangol, a unos 2km al oeste de la plaza Sükhbaatar, se alza el monasterio de Gandantegchinlen (Gandan), cuyo gran atractivo es la estatua dorada de Megjid Janraisig, de 25 metros. 4.4★ (3,587 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El monasterio de Gandantegchinlen (Gandan) ocupa una suave colina del distrito de Bayangol, en Ulán Bator, a unos 2km al oeste de la plaza Sükhbaatar. Su gran atractivo es la estatua dorada de Megjid Janraisig, de 25 metros de altura. Los momentos más tranquilos son entre las 9am y las 11am entre semana, y de 9am–10am los fines de semana. Calcule entre 1–1.5 horas de visita y consulte el horario oficial antes de ir, ya que el de los templos varía a lo largo del año.
@@ -52,7 +52,7 @@ Mientras se desarrollan los cantos, puede quedarse en silencio al fondo. Muchos 
 
 ## Cuándo ir
 
-Conviene llegar temprano. Actualmente Gandan abre todos los días de 9am–5pm, pero el horario de los templos cambia según la estación y en torno a las festividades religiosas, así que compruébelo en la web oficial antes de ir.
+Conviene llegar temprano. Gandan abre todos los días de 9am–5pm, pero el horario de los templos cambia según la estación y en torno a las festividades religiosas, así que compruébelo en la web oficial antes de ir.
 
 La mayor tranquilidad se da entre las 9am y las 11am entre semana, y los fines de semana entre las 9am y las 10am. Procure no llegar después del mediodía un sábado o un domingo: de 12pm a 5pm la sala de Janraisig se llena y acercarse a la base de la estatua se convierte en un lento avance a pasitos.
 

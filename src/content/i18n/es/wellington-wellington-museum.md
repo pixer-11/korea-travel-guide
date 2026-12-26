@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-wellington-museum
-srcHash: 'bbd12b4f2baa'
+srcHash: 'ad9f883dab71'
 title: 'Museo de Wellington: guía de viaje (4.6★)'
 description: El Museo de Wellington ocupa el antiguo Bond Store de 1892, en el 3 Jervois Quay, junto al paseo marítimo de Wellington Central y a la entrada de Queens Wharf. Con una valoración de 4.6★ (2,712 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno paseo marítimo de Wellington Central, en el 3 Jervois Quay, el Museo de Wellington (Wellington Museum) ocupa el antiguo Bond Store de 1892, a la entrada de Queens Wharf. Sus varias plantas recorren la historia de la ciudad y de su puerto, y la mayoría de los visitantes dedica a la visita entre 1–2 horas. Entre semana, la franja más tranquila es la de 4pm–5pm. Conviene evitar los fines de semana entre las 11am y las 4pm, cuando el museo registra mayor afluencia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se encuentra el Museo de Wellington y cómo se llega?
     a: Se encuentra en el 3 Jervois Quay, en Wellington Central, dentro del Bond Store de 1892, a la entrada de Queens Wharf. Desde la estación de tren de Wellington (Wellington Railway Station) o desde Lambton Quay se llega con un agradable paseo junto al puerto. También hay autobuses que circulan por Jervois Quay.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am–5pm. Como el horario puede variar a lo largo del año y en días festivos, consulte la web oficial del Museo de Wellington antes de ir.
+    a: Abre todos los días de 10am–5pm. Como el horario puede variar a lo largo del año y en días festivos, consulte la web oficial del Museo de Wellington antes de ir.
   - q: ¿Qué más se puede visitar en los alrededores?
     a: A unos 15 minutos a pie hacia el sur por el paseo marítimo, tras dejar atrás Frank Kitts Park, se llega a Te Papa Tongarewa. A pocos minutos tierra adentro quedan Lambton Quay y el funicular de Wellington (Wellington Cable Car), que sube a Kelburn y al Jardín Botánico (Botanic Garden).
 ---
@@ -46,7 +46,7 @@ Dedique a esta sala el tiempo que merece y vea la proyección con calma. Quienes
 
 ## Cómo esquivar las aglomeraciones
 
-La afluencia sigue un patrón bastante previsible. Por ahora, el museo abre toda la semana de 10am–5pm. Dado que el horario puede variar a lo largo del año y en días festivos, le conviene consultar en la web oficial del Museo de Wellington el horario del mes en curso antes de salir.
+La afluencia sigue un patrón bastante previsible. El museo abre toda la semana de 10am–5pm. Dado que el horario puede variar a lo largo del año y en días festivos, le conviene consultar en la web oficial del Museo de Wellington el horario del mes en curso antes de salir.
 
 Entre semana, la hora más tranquila es la de 4pm–5pm. Resulta ideal para disfrutar de la sala del Wahine casi en solitario, pero solo queda una hora hasta el cierre. Puede llegar antes y dejar las plantas superiores para el final, o bien reservar esa última hora para otro día.
 

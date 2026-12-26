@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-glasgow-botanic-gardens
-srcHash: '5dadf718785e'
+srcHash: 'bf9f92ca0679'
 title: 'Jardín Botánico de Glasgow: guía de viaje (4.7★)'
 description: En pleno West End, junto a Great Western Road y a pocos minutos a pie de la estación de metro de Hillhead, el Jardín Botánico de Glasgow (Glasgow Botanic Gardens) puede recorrerse gratis. Con 4.7★ (15,381 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
 quickAnswer: El Jardín Botánico de Glasgow (Glasgow Botanic Gardens) se encuentra en Great Western Road, en el West End, a poca distancia a pie de la estación de metro de Hillhead, y el acceso a sus terrenos es gratuito. Los senderos están más tranquilos entre las 7am y las 10am o entre las 4pm y las 6pm. Conviene evitar los fines de semana de 11am a 4pm, cuando el Kibble Palace y las praderas reciben la mayor afluencia. Calcule entre una y dos horas, o media jornada si añade el paseo junto al río Kelvin.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Entre una y dos horas bastan para ver el Kibble Palace, los invernaderos del Main Range y las praderas superiores. Si desea recorrer los senderos del río o continuar por el Kelvin Walkway hasta el parque de Kelvingrove, reserve media jornada.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente, la verja abre todos los días de la semana de 7am a 6pm. El horario varía a lo largo del año, y el de los invernaderos es más reducido que el del recinto. Antes de ir, consulte los horarios vigentes en la página del Jardín Botánico del Ayuntamiento de Glasgow (Glasgow City Council).
+    a: La verja abre todos los días de la semana de 7am a 6pm. El horario varía a lo largo del año, y el de los invernaderos es más reducido que el del recinto. Antes de ir, consulte los horarios vigentes en la página del Jardín Botánico del Ayuntamiento de Glasgow (Glasgow City Council).
   - q: ¿Qué se puede ver en los alrededores?
     a: A pocos minutos a pie hacia el sur, Byres Road y Ashton Lane reúnen numerosos cafés y bares. Tanto el Kelvingrove Art Gallery and Museum como la Universidad de Glasgow quedan a una distancia que puede recorrerse a pie, ya sea por las calles del West End o a orillas del río Kelvin.
 ---
@@ -63,7 +63,7 @@ Si dispone de toda la tarde, el paseo junto al río convierte la visita al jard�
 
 ## Cuándo hay menos gente
 
-Nuestros datos de afluencia no dejan lugar a dudas. Tanto entre semana como en fin de semana, los momentos más tranquilos van de 7am a 10am y de 4pm a 6pm. Actualmente, la verja abre a las 7am y cierra a las 6pm todos los días de la semana. Como el horario del parque varía a lo largo del año, consulte en la web del ayuntamiento el correspondiente al mes de su visita.
+Nuestros datos de afluencia no dejan lugar a dudas. Tanto entre semana como en fin de semana, los momentos más tranquilos van de 7am a 10am y de 4pm a 6pm. La verja abre a las 7am y cierra a las 6pm todos los días de la semana. Como el horario del parque varía a lo largo del año, consulte en la web del ayuntamiento el correspondiente al mes de su visita.
 
 Procure evitar los fines de semana entre las 11am y las 4pm. A esas horas las praderas se llenan de gente de pícnic y el pasillo del Kibble Palace se abarrota de cochecitos.
 

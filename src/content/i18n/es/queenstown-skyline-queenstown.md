@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: queenstown-skyline-queenstown
-srcHash: '56d00b669770'
+srcHash: '763678cc4bad'
 title: 'Skyline: guía de viaje de Queenstown (4.6★)'
 description: 'Desde el 53 de Brecon Street, a poca distancia cuesta arriba del centro de Queenstown, el teleférico de Skyline sube hasta Bob''s Peak. Allí, sobre el lago Wakatipu, esperan un restaurante, un bar, varios miradores y las pistas del Luge. 4.6★ (14,143 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Desde el 53 de Brecon Street, a poca distancia cuesta arriba del centro de Queenstown, el teleférico de Skyline sube hasta Bob's Peak. En la cima, sobre el lago Wakatipu, hay un restaurante, un bar, varios miradores y las pistas del Luge. Las horas más tranquilas son de 6pm a 9pm, tanto entre semana como en fin de semana. Los fines de semana, entre las 11am y las 5pm, se forman las colas más largas, así que conviene no llegar en esa franja.
@@ -49,7 +49,7 @@ Muchos vecinos y visitantes en buena forma prefieren no tomar el teleférico de 
 
 ## Horarios, clima y cuándo ir
 
-Actualmente el teleférico funciona todos los días de la semana de 9:30am a 9pm. Como las atracciones de montaña modifican sus horarios a lo largo del año y en los días festivos, consulte en la web oficial de Skyline los horarios del mes antes de ir.
+El teleférico funciona todos los días de la semana de 9:30am a 9pm. Como las atracciones de montaña modifican sus horarios a lo largo del año y en los días festivos, consulte en la web oficial de Skyline los horarios del mes antes de ir.
 
 Más que la hora, lo que cuenta es el tiempo. Puede ocurrir que unas nubes bajas cubran Bob's Peak y oculten por completo el paisaje mientras el lago sigue despejado. Además, el Luge puede cerrar si llueve con fuerza o hay hielo. Antes de comprar la entrada, mire hacia la montaña desde el pueblo: si desde Brecon Street no se distingue el complejo, tampoco verá gran cosa desde allí.
 

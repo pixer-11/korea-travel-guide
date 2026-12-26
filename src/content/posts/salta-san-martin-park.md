@@ -39,34 +39,18 @@ place:
 tags:
   - salta
   - park
-quickAnswer: >-
-  San Martin Park in Salta sits on Av. San Martín, on the southeast edge of the
-  city centre. It has a palm-lined lake with pedal boats, a statue of José de
-  San Martín, and the base station of the San Bernardo cable car. Give it 1–2
-  hours. It currently opens 7am–10pm, and since it's one of the most popular
-  spots in Salta, go early in the day for the calmest lake.
+quickAnswer: San Martin Park in Salta sits on Av. San Martín, on the southeast edge of the city centre. It has a palm-lined lake with pedal boats, a statue of José de San Martín, and the base station of the San Bernardo cable car. Give it 1–2 hours. It opens 7am–10pm, and since it's one of the most popular spots in Salta, go early in the day for the calmest lake.
 faq:
   - q: How do I get to San Martin Park from Plaza 9 de Julio?
-    a: >-
-      Walk southeast for roughly 15 minutes toward Cerro San Bernardo. The park
-      is at Av. San Martín 27. Taxis and ride apps know it as Parque San Martín.
+    a: Walk southeast for roughly 15 minutes toward Cerro San Bernardo. The park is at Av. San Martín 27. Taxis and ride apps know it as Parque San Martín.
   - q: What are the park's opening hours?
-    a: >-
-      At the moment it opens 7am–10pm daily. Hours can change through the year,
-      and the pedal boats, cable car and museum each keep their own schedules,
-      so check before you go.
+    a: It opens 7am–10pm daily. Hours can change through the year, and the pedal boats, cable car and museum each keep their own schedules, so check before you go.
   - q: How long should I spend there?
-    a: >-
-      About an hour for the lake and a pedal boat. Allow two or more if you also
-      ride the San Bernardo cable car or visit the natural sciences museum.
+    a: About an hour for the lake and a pedal boat. Allow two or more if you also ride the San Bernardo cable car or visit the natural sciences museum.
   - q: Can I reach the San Bernardo lookout from the park?
-    a: >-
-      Yes. The lower station of the Teleférico San Bernardo is on the park's
-      edge. Ride up for the city view, then walk down the steps or ride back.
+    a: Yes. The lower station of the Teleférico San Bernardo is on the park's edge. Ride up for the city view, then walk down the steps or ride back.
   - q: Is it crowded?
-    a: >-
-      It's one of Salta's most-visited spots. Late afternoons and weekends bring
-      families and longer boat queues. Mornings are usually calmer.
+    a: It's one of Salta's most-visited spots. Late afternoons and weekends bring families and longer boat queues. Mornings are usually calmer.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-13'
@@ -95,7 +79,7 @@ If you take the cable car up, budget an extra hour. Plenty of people walk down t
 
 The address is Av. San Martín 27, roughly a 15-minute walk southeast from Plaza 9 de Julio and the cathedral. Head along the pedestrian streets toward the hill and you can't miss it. Taxis and app rides all know it as "Parque San Martín".
 
-At the moment the park opens 7am–10pm every day. Park hours can shift through the year, so check before planning a late visit. The boat stand, the cable car and the museum each keep their own schedules.
+The park opens 7am–10pm every day. Park hours can shift through the year, so check before planning a late visit. The boat stand, the cable car and the museum each keep their own schedules.
 
 Salta sits at more than 1,100 metres. The midday sun is strong even in winter, so the morning shade under the palms is worth planning around.
 

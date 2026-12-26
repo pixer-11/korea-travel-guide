@@ -40,18 +40,18 @@ place:
 tags:
   - "abu simbel"
   - "hidden gem"
-quickAnswer: "The Temple of Nefertari in Abu Simbel is the smaller of the two rock-cut temples that Ramesses II built on the shore of Lake Nasser. It stands about 100 metres north of the Great Temple and shares its site entry. Most visitors rush through it, so save 30–45 minutes for it alone. Google currently lists it as open 6:30am–4pm, and arriving early in the day helps you dodge the strongest desert heat."
+quickAnswer: The Temple of Nefertari in Abu Simbel is the smaller of the two rock-cut temples that Ramesses II built on the shore of Lake Nasser. It stands about 100 metres north of the Great Temple and shares its site entry. Most visitors rush through it, so save 30–45 minutes for it alone. Google lists it as open 6:30am–4pm, and arriving early in the day helps you dodge the strongest desert heat.
 faq:
-  - q: "How do I get to the Temple of Nefertari from Aswan?"
-    a: "Either drive about 280 km south through the desert, which takes around three and a half hours each way, or take a short flight from Aswan to Abu Simbel airport and then a transfer. Most day tours leave Aswan before dawn."
-  - q: "Is the Temple of Nefertari included with the Abu Simbel ticket?"
-    a: "Yes. One site ticket covers both the Great Temple of Ramesses II and the Temple of Nefertari. Current prices are posted at the ticket office and on the official site."
-  - q: "How long should I spend at the Temple of Nefertari?"
-    a: "The temple is small, so 30–45 minutes is enough to study the facade, the Hathor pillars and the reliefs. Plan two to three hours for the whole Abu Simbel site."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 6:30am–4pm every day. Hours at Egyptian monuments change with the season and around holidays, so check the official site before you travel."
-  - q: "Does the Sun Festival happen at Nefertari's temple?"
-    a: "No. On 22 February and 22 October the sunrise lights the sanctuary of the Great Temple next door. Expect much bigger crowds across the whole site on those days."
+  - q: How do I get to the Temple of Nefertari from Aswan?
+    a: Either drive about 280 km south through the desert, which takes around three and a half hours each way, or take a short flight from Aswan to Abu Simbel airport and then a transfer. Most day tours leave Aswan before dawn.
+  - q: Is the Temple of Nefertari included with the Abu Simbel ticket?
+    a: Yes. One site ticket covers both the Great Temple of Ramesses II and the Temple of Nefertari. Current prices are posted at the ticket office and on the official site.
+  - q: How long should I spend at the Temple of Nefertari?
+    a: The temple is small, so 30–45 minutes is enough to study the facade, the Hathor pillars and the reliefs. Plan two to three hours for the whole Abu Simbel site.
+  - q: What are the opening hours?
+    a: Google lists 6:30am–4pm every day. Hours at Egyptian monuments change with the season and around holidays, so check the official site before you travel.
+  - q: Does the Sun Festival happen at Nefertari's temple?
+    a: No. On 22 February and 22 October the sunrise lights the sanctuary of the Great Temple next door. Expect much bigger crowds across the whole site on those days.
 aiGenerated: true
 draft: false
 ---
@@ -90,7 +90,7 @@ From the entrance a paved path leads along the lakeshore. The Great Temple comes
 
 Most visitors are hurried, and that works in your favour. The tour groups arriving from Aswan usually head straight for the Great Temple and spend most of their limited time there. Reverse the order. Walk to Nefertari's temple first, and you will often have the hall nearly to yourself for a few minutes.
 
-- **Hours:** Google currently shows 6:30am–4pm every day. Hours at Egyptian monuments shift with the season and around holidays, so check the official site before you go.
+- **Hours:** Google shows 6:30am–4pm every day. Hours at Egyptian monuments shift with the season and around holidays, so check the official site before you go.
 - **Tickets:** one site ticket covers both temples. Current prices are posted at the ticket office and on the official site. Rules for photography inside the temples have changed before, so ask at the gate.
 - **Heat:** there is almost no shade along the shore path. Bring water and a hat, and visit early whenever you can.
 - **Sun Festival:** on 22 February and 22 October the sunrise lights the inner sanctuary of the Great Temple, not this one. Those mornings are the busiest of the year.

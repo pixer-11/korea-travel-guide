@@ -103,7 +103,7 @@ Eungbongsan is a well-known viewpoint, not a secret. The pavilion deck is small,
 - **Pay for transport with a T-money card.** It works on the Gyeongui–Jungang Line and Line 3, so you don't need a ticket for each ride.
 - **Bring a small torch or use your phone light.** The main paths have lights, but some side stairways are dim.
 
-Google currently lists the park as open 24 hours. Opening times and lighting in public parks can change with the season or during festivals, so check locally if you're planning a very late or pre-dawn visit.
+Google lists the park as open 24 hours. Opening times and lighting in public parks can change with the season or during festivals, so check locally if you're planning a very late or pre-dawn visit.
 
 ## Pairing it with the neighbourhood
 

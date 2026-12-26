@@ -43,16 +43,16 @@ tags:
   - "old quarter"
 quickAnswer: The Wharf Mooloolaba is a riverside dining and attractions precinct at 123 Parkyn Parade, Mooloolaba, on the Sunshine Coast, where SEA LIFE Sunshine Coast, waterfront restaurants and harbour cruise departures share one boardwalk. The precinct is open 6:30am–11pm every day, but each venue sets its own hours. Come for an early boardwalk coffee or a sunset dinner, and give it 2–4 hours if you're adding the aquarium.
 faq:
-  - q: "Where is The Wharf Mooloolaba and how do I get there?"
-    a: "It's at 123 Parkyn Parade, Mooloolaba, on the Mooloolah River. It's about 90 minutes' drive north of Brisbane and about 25 minutes from Sunshine Coast Airport. There's no train into Mooloolaba, so check the Translink journey planner for buses. You can also walk there in around 20 minutes from Mooloolaba Beach."
-  - q: "Is there parking at The Wharf Mooloolaba?"
-    a: "Yes, the precinct has its own car parking off Parkyn Parade. Time limits and any charges are posted on the signs at the entrance, so check them when you arrive."
-  - q: "What are the opening hours?"
-    a: "At the moment the precinct is listed as open 6:30am–11pm daily. Each restaurant, café and SEA LIFE Sunshine Coast keeps its own hours, so check the venue you plan to visit."
-  - q: "How long should I spend there?"
-    a: "Allow about an hour for a meal and a marina walk. Allow 2–4 hours if you add SEA LIFE Sunshine Coast, which takes about two hours on its own."
-  - q: "When is the best time for whale watching from Mooloolaba?"
-    a: "Humpback whales pass the Sunshine Coast roughly from June to November. Cruises leave from the Mooloolaba harbour area, and booking ahead is wise in peak months."
+  - q: Where is The Wharf Mooloolaba and how do I get there?
+    a: It's at 123 Parkyn Parade, Mooloolaba, on the Mooloolah River. It's about 90 minutes' drive north of Brisbane and about 25 minutes from Sunshine Coast Airport. There's no train into Mooloolaba, so check the Translink journey planner for buses. You can also walk there in around 20 minutes from Mooloolaba Beach.
+  - q: Is there parking at The Wharf Mooloolaba?
+    a: Yes, the precinct has its own car parking off Parkyn Parade. Time limits and any charges are posted on the signs at the entrance, so check them when you arrive.
+  - q: What are the opening hours?
+    a: The precinct is listed as open 6:30am–11pm daily. Each restaurant, café and SEA LIFE Sunshine Coast keeps its own hours, so check the venue you plan to visit.
+  - q: How long should I spend there?
+    a: Allow about an hour for a meal and a marina walk. Allow 2–4 hours if you add SEA LIFE Sunshine Coast, which takes about two hours on its own.
+  - q: When is the best time for whale watching from Mooloolaba?
+    a: Humpback whales pass the Sunshine Coast roughly from June to November. Cruises leave from the Mooloolaba harbour area, and booking ahead is wise in peak months.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -87,7 +87,7 @@ From the Mooloolaba Esplanade and the main surf beach, it's an easy flat walk of
 
 ## Reading the day at The Wharf
 
-The precinct's listed hours currently run 6:30am to 11pm daily, but that's the outer limit. Individual cafés, restaurants and SEA LIFE each set their own times. Check the venue you want, not just the precinct.
+The precinct's listed hours run 6:30am to 11pm daily, but that's the outer limit. Individual cafés, restaurants and SEA LIFE each set their own times. Check the venue you want, not just the precinct.
 
 Early morning suits a coffee and a slow walk past the boats. Fishing and charter boats often head out around then too. Midday brings families heading to the aquarium, especially in Queensland school holidays.
 

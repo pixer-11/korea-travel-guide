@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lima-huaca-huallamarca
-srcHash: '8edb1b51efac'
+srcHash: '9256ef96c9f5'
 title: 'Huaca Huallamarca: guía de viaje de Lima (4.4★)'
 description: En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en San Isidro (Lima), se alza Huaca Huallamarca, una pirámide de adobe restaurada que alberga un pequeño museo de sitio. Con una valoración de 4.4★ (2,028 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: 'En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en el distrito limeño de San Isidro, se encuentra Huaca Huallamarca: una pirámide de adobe restaurada que cuenta con un pequeño museo de sitio. Actualmente abre de martes a sábado, de 9am a 5pm, y cierra domingos y lunes. La visita lleva entre 45 minutos y una hora, y combina muy bien con un paseo por el cercano olivar de El Olivar.'
+quickAnswer: 'En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en el distrito limeño de San Isidro, se encuentra Huaca Huallamarca: una pirámide de adobe restaurada que cuenta con un pequeño museo de sitio. Abre de martes a sábado, de 9am a 5pm, y cierra domingos y lunes. La visita lleva entre 45 minutos y una hora, y combina muy bien con un paseo por el cercano olivar de El Olivar.'
 faq:
   - q: ¿Qué días abre Huaca Huallamarca?
-    a: Por ahora abre de martes a sábado, de 9am a 5pm, y permanece cerrada domingos y lunes. Como el horario puede variar según la temporada y en días festivos, conviene consultar la información del Ministerio de Cultura antes de ir.
+    a: Abre de martes a sábado, de 9am a 5pm, y permanece cerrada domingos y lunes. Como el horario puede variar según la temporada y en días festivos, conviene consultar la información del Ministerio de Cultura antes de ir.
   - q: ¿Cuánto tiempo hace falta para visitar Huaca Huallamarca?
     a: Calcule entre 45 minutos y una hora para recorrer el museo de sitio, con sus momias y fardos funerarios, y para subir por la rampa hasta lo alto de la pirámide. Procure llegar con bastante antelación al cierre de las 5pm.
   - q: ¿Cómo se llega a Huaca Huallamarca?
@@ -55,7 +55,7 @@ Arriba apenas hay sombra. Aproximadamente entre diciembre y abril, el sol del ve
 
 ## Cómo entrar sin hacer el viaje en vano
 
-Lo que más sorprende a los visitantes son los días de apertura. Actualmente el sitio abre **de martes a sábado, de 9am a 5pm**, y está **cerrado tanto el domingo como el lunes**. En esto se diferencia de muchas otras visitas de Lima, pensadas para el fin de semana. Los horarios de los museos varían a lo largo del año y en días festivos, por lo que conviene consultar la información del Ministerio de Cultura antes de ir.
+Lo que más sorprende a los visitantes son los días de apertura. El sitio abre **de martes a sábado, de 9am a 5pm**, y está **cerrado tanto el domingo como el lunes**. En esto se diferencia de muchas otras visitas de Lima, pensadas para el fin de semana. Los horarios de los museos varían a lo largo del año y en días festivos, por lo que conviene consultar la información del Ministerio de Cultura antes de ir.
 
 Algunas costumbres prácticas resultan útiles:
 

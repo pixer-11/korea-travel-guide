@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ushuaia-museo-del-fin-del-mundo
-srcHash: 'c84386d55c25'
+srcHash: 'b7152b66cb90'
 title: 'Museo del Fin del Mundo: guía de viaje de Ushuaia (4.3★)'
 description: 'Frente al muelle turístico, en la costanera de Ushuaia (Av. Maipú 173), el Museo del Fin del Mundo reúne en poco espacio historia e historia natural. Valoración de 4.3★ (4,247 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Frente al muelle turístico, en plena costanera de Ushuaia, se encuentra el Museo del Fin del Mundo (Av. Maipú 173), un museo pequeño de historia e historia natural. Sus salas están dedicadas a los pueblos yámana y selk'nam, a los naufragios, a la caza de ballenas y a las aves marinas del canal Beagle. En la actualidad abre de lunes a viernes de 10am–7pm y los sábados de 1pm–7pm, mientras que los domingos permanece cerrado. Como la mayor afluencia se concentra los fines de semana de 4pm–6pm, lo más recomendable es visitarlo entre semana o el sábado a primera hora de la tarde.
+quickAnswer: Frente al muelle turístico, en plena costanera de Ushuaia, se encuentra el Museo del Fin del Mundo (Av. Maipú 173), un museo pequeño de historia e historia natural. Sus salas están dedicadas a los pueblos yámana y selk'nam, a los naufragios, a la caza de ballenas y a las aves marinas del canal Beagle. Abre de lunes a viernes de 10am–7pm y los sábados de 1pm–7pm, mientras que los domingos permanece cerrado. Como la mayor afluencia se concentra los fines de semana de 4pm–6pm, lo más recomendable es visitarlo entre semana o el sábado a primera hora de la tarde.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo del Fin del Mundo?
     a: No se dispone de datos sobre las horas de menor afluencia, pero sí se sabe que los fines de semana de 4pm–6pm es cuando más gente acude, de modo que conviene evitar el final de la tarde del sábado. Una opción sensata son las mañanas de entre semana, cerca de la apertura de las 10am, sobre todo si no hay ningún crucero grande atracado en el puerto.
   - q: ¿Abre el Museo del Fin del Mundo los domingos?
-    a: No. Por ahora, los domingos permanece cerrado. De lunes a viernes abre de 10am–7pm y los sábados, de 1pm–7pm. Dado que el horario puede variar según la temporada y los días festivos, consulte los canales oficiales antes de ir.
+    a: No. Los domingos permanece cerrado. De lunes a viernes abre de 10am–7pm y los sábados, de 1pm–7pm. Dado que el horario puede variar según la temporada y los días festivos, consulte los canales oficiales antes de ir.
   - q: ¿Cuánto tiempo hace falta para recorrer el museo?
     a: Con una hora aproximadamente se recorren las salas sin prisas. Si quiere leer con detenimiento los paneles sobre los pueblos yámana y selk'nam, los naufragios y la caza de ballenas, calcule hasta noventa minutos.
   - q: ¿Cómo se llega al Museo del Fin del Mundo?
@@ -43,7 +43,7 @@ De ahí que el lugar transmita una sensación doméstica y sólida, muy distinta
 
 ## Cómo planificar la visita según el día
 
-Como el horario no es el mismo todos los días, conviene consultarlo antes de organizarse. Por ahora, de lunes a viernes abre de 10am–7pm. Los sábados lo hace más tarde, de 1pm–7pm. Los domingos está cerrado, algo que sorprende a más de uno durante una escapada de fin de semana.
+Como el horario no es el mismo todos los días, conviene consultarlo antes de organizarse. De lunes a viernes abre de 10am–7pm. Los sábados lo hace más tarde, de 1pm–7pm. Los domingos está cerrado, algo que sorprende a más de uno durante una escapada de fin de semana.
 
 El momento más concurrido es la tarde del sábado. Procure no llegar entre las 4pm y las 6pm del fin de semana, que es cuando las pequeñas salas se llenan. Si el sábado es su única oportunidad, acuda poco después de la apertura de la 1pm.
 

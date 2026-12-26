@@ -62,16 +62,16 @@ tags:
   - "park"
 quickAnswer: "Mount Royal Park is the forested mountain above downtown Montreal, reached on foot from the Peel Street stairs or by the 11 bus from Mont-Royal metro (Orange Line). It's calmest between 7am and 9am on any day. On weekends, try not to arrive between 11am and 9pm, when the lookouts and Beaver Lake are at their busiest."
 faq:
-  - q: "When is the quietest time to visit Mount Royal Park?"
-    a: "Between 7am and 9am, on both weekdays and weekends. On weekends, try not to arrive between 11am and 9pm, the busiest period."
-  - q: "How do I get to the Kondiaronk Belvedere from downtown?"
-    a: "Walk north on Peel Street to Avenue des Pins and climb the stairs to Chemin Olmsted. From there, allow 20–30 minutes uphill to the Chalet and the belvedere. If you don't want to climb, take the Orange Line to Mont-Royal and then bus 11."
-  - q: "What are the park's hours?"
-    a: "At the moment it is open 6am to midnight every day. Hours and services can shift with the season, so check the city's official park page before a late visit."
-  - q: "How long should I spend on Mount Royal?"
-    a: "Allow 2–3 hours for the walk up and the lookout. For Beaver Lake, the cross and a descent to the Plateau, plan for half a day."
-  - q: "Is there parking at Mount Royal Park?"
-    a: "Yes. There are pay lots near Beaver Lake and Smith House, off Chemin Remembrance, with rates posted at the pay stations. They fill up on busy weekends."
+  - q: When is the quietest time to visit Mount Royal Park?
+    a: Between 7am and 9am, on both weekdays and weekends. On weekends, try not to arrive between 11am and 9pm, the busiest period.
+  - q: How do I get to the Kondiaronk Belvedere from downtown?
+    a: Walk north on Peel Street to Avenue des Pins and climb the stairs to Chemin Olmsted. From there, allow 20–30 minutes uphill to the Chalet and the belvedere. If you don't want to climb, take the Orange Line to Mont-Royal and then bus 11.
+  - q: What are the park's hours?
+    a: It is open 6am to midnight every day. Hours and services can shift with the season, so check the city's official park page before a late visit.
+  - q: How long should I spend on Mount Royal?
+    a: Allow 2–3 hours for the walk up and the lookout. For Beaver Lake, the cross and a descent to the Plateau, plan for half a day.
+  - q: Is there parking at Mount Royal Park?
+    a: Yes. There are pay lots near Beaver Lake and Smith House, off Chemin Remembrance, with rates posted at the pay stations. They fill up on busy weekends.
 aiGenerated: true
 draft: false
 ---
@@ -98,7 +98,7 @@ From downtown, walk north on Peel Street until it ends at Avenue des Pins. Woode
 
 There are pay parking lots near Beaver Lake and Smith House. Rates are posted at the pay stations. On busy weekends the lots fill up, and public transit is the easier choice.
 
-At the moment the park is open 6am to midnight. Park hours and services can change with the season, so check the city's official park page before a late visit.
+The park is open 6am to midnight. Park hours and services can change with the season, so check the city's official park page before a late visit.
 
 ## Doing the mountain on Montreal's terms
 

@@ -52,18 +52,18 @@ place:
 tags:
   - "victoria"
   - "art gallery"
-quickAnswer: "The Art Gallery of Greater Victoria sits at 1040 Moss St in Victoria's Rockland neighbourhood, a short walk uphill from downtown and close to Craigdarroch Castle. Give it 1.5–2 hours for its Canadian and Asian collections and the garden with a Japanese Shinto shrine. Thursday evening is the time to go: it's usually quietest 5pm–6pm, and Thursday is currently the one day it stays open until 9pm."
+quickAnswer: 'The Art Gallery of Greater Victoria sits at 1040 Moss St in Victoria''s Rockland neighbourhood, a short walk uphill from downtown and close to Craigdarroch Castle. Give it 1.5–2 hours for its Canadian and Asian collections and the garden with a Japanese Shinto shrine. Thursday evening is the time to go: it''s usually quietest 5pm–6pm, and Thursday is the one day it stays open until 9pm.'
 faq:
-  - q: "When is the quietest time to visit the Art Gallery of Greater Victoria?"
-    a: "It's usually quietest between 5pm and 6pm on weekdays. Thursday is currently the only weekday it stays open past 5pm (until 9pm), so a Thursday visit from around 5pm is the best bet. Avoid weekends between 10am and 4pm, when it's busiest."
-  - q: "Is the gallery open on Mondays?"
-    a: "No. It's currently closed on Mondays. It opens 10am–5pm Tuesday to Saturday (until 9pm on Thursday) and noon–5pm on Sunday. Hours can change, so check the official website."
-  - q: "How long should I spend there?"
-    a: "Plan on 1.5–2 hours to see the Canadian and Asian galleries and spend some time in the garden with the Shinto shrine. Add an hour or more if you're also visiting nearby Craigdarroch Castle."
-  - q: "How do I get there from downtown Victoria?"
-    a: "It's at 1040 Moss St in Rockland, roughly a 25–30 minute walk east of the Inner Harbour along Fort Street. Several BC Transit buses run along Fort Street; get off near Moss Street and walk one block."
-  - q: "What else is nearby?"
-    a: "Craigdarroch Castle is a few minutes' walk away. The public grounds of Government House on Rockland Avenue are also close, so the three make an easy half-day loop."
+  - q: When is the quietest time to visit the Art Gallery of Greater Victoria?
+    a: It's usually quietest between 5pm and 6pm on weekdays. Thursday is the only weekday it stays open past 5pm (until 9pm), so a Thursday visit from around 5pm is the best bet. Avoid weekends between 10am and 4pm, when it's busiest.
+  - q: Is the gallery open on Mondays?
+    a: No. It's closed on Mondays. It opens 10am–5pm Tuesday to Saturday (until 9pm on Thursday) and noon–5pm on Sunday. Hours can change, so check the official website.
+  - q: How long should I spend there?
+    a: Plan on 1.5–2 hours to see the Canadian and Asian galleries and spend some time in the garden with the Shinto shrine. Add an hour or more if you're also visiting nearby Craigdarroch Castle.
+  - q: How do I get there from downtown Victoria?
+    a: It's at 1040 Moss St in Rockland, roughly a 25–30 minute walk east of the Inner Harbour along Fort Street. Several BC Transit buses run along Fort Street; get off near Moss Street and walk one block.
+  - q: What else is nearby?
+    a: Craigdarroch Castle is a few minutes' walk away. The public grounds of Government House on Rockland Avenue are also close, so the three make an easy half-day loop.
 aiGenerated: true
 draft: false
 ---
@@ -95,9 +95,9 @@ Treat it as a shrine, not a photo prop. Keep your voice down, don't climb on it 
 
 ## Timing your visit around Thursday
 
-Thursday is the day to plan around. At the moment the gallery opens 10am–5pm Tuesday to Saturday, noon–5pm on Sunday, and stays open until 9pm on Thursday. It is closed on Mondays.
+Thursday is the day to plan around. The gallery opens 10am–5pm Tuesday to Saturday, noon–5pm on Sunday, and stays open until 9pm on Thursday. It is closed on Mondays.
 
-It's usually quietest between 5pm and 6pm on weekdays. Thursday is currently the only weekday it's still open then, so arriving around 5pm on a Thursday gets you the emptiest rooms. Avoid weekends between 10am and 4pm, when most visitors arrive. Sunday's later noon opening packs that crowd into fewer hours.
+It's usually quietest between 5pm and 6pm on weekdays. Thursday is the only weekday it's still open then, so arriving around 5pm on a Thursday gets you the emptiest rooms. Avoid weekends between 10am and 4pm, when most visitors arrive. Sunday's later noon opening packs that crowd into fewer hours.
 
 Hours can shift with exhibitions and holidays. The official website has this month's schedule.
 

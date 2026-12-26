@@ -41,18 +41,18 @@ place:
 tags:
   - "melbourne"
   - "bookshop"
-quickAnswer: "Hill of Content Bookshop is a traditional general bookshop at Shop 1/32 Bourke St at the quiet eastern top end of Melbourne's CBD, a short walk from Parliament Station and the Princess Theatre. Its knowledgeable booksellers and shelves covering every genre are the reason to go. It's currently open until 8pm Thursday to Saturday, so you can browse before a show or dinner."
+quickAnswer: Hill of Content Bookshop is a traditional general bookshop at Shop 1/32 Bourke St at the quiet eastern top end of Melbourne's CBD, a short walk from Parliament Station and the Princess Theatre. Its knowledgeable booksellers and shelves covering every genre are the reason to go. It's open until 8pm Thursday to Saturday, so you can browse before a show or dinner.
 faq:
-  - q: "How do I get to Hill of Content Bookshop?"
-    a: "Take the train to Parliament Station on the City Loop, use the Spring Street exit and walk a couple of minutes down Bourke Street to number 32. Trams 86 and 96 also run along Bourke Street, and it's inside the CBD's Free Tram Zone."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–7pm Monday to Wednesday, 10am–8pm Thursday to Saturday and 11am–6pm on Sunday. Check before you go, as hours can change."
-  - q: "How long should I spend there?"
-    a: "Plan on 30–60 minutes. Allow more if you want the booksellers to give you recommendations."
-  - q: "What's nearby?"
-    a: "Within a few minutes' walk you'll find the Princess Theatre and Parliament House on Spring Street, Pellegrini's Espresso Bar at 66 Bourke St and Chinatown on Little Bourke Street. The Treasury and Fitzroy Gardens are just east of Parliament."
-  - q: "Can they get a book that isn't on the shelf?"
-    a: "Ask at the counter. If they can order it in, check how long it will take to arrive before you plan your pick-up around your travel dates."
+  - q: How do I get to Hill of Content Bookshop?
+    a: Take the train to Parliament Station on the City Loop, use the Spring Street exit and walk a couple of minutes down Bourke Street to number 32. Trams 86 and 96 also run along Bourke Street, and it's inside the CBD's Free Tram Zone.
+  - q: What are the opening hours?
+    a: It opens 10am–7pm Monday to Wednesday, 10am–8pm Thursday to Saturday and 11am–6pm on Sunday. Check before you go, as hours can change.
+  - q: How long should I spend there?
+    a: Plan on 30–60 minutes. Allow more if you want the booksellers to give you recommendations.
+  - q: What's nearby?
+    a: Within a few minutes' walk you'll find the Princess Theatre and Parliament House on Spring Street, Pellegrini's Espresso Bar at 66 Bourke St and Chinatown on Little Bourke Street. The Treasury and Fitzroy Gardens are just east of Parliament.
+  - q: Can they get a book that isn't on the shelf?
+    a: Ask at the counter. If they can order it in, check how long it will take to arrive before you plan your pick-up around your travel dates.
 aiGenerated: true
 draft: false
 ---
@@ -85,7 +85,7 @@ Browsing is part of the deal and nobody hurries you. Keep your voice down, thoug
 
 ## Timing your visit around the theatres
 
-At the moment the shop opens at 10am Monday to Saturday and at 11am on Sunday. It closes at 7pm Monday to Wednesday, 8pm Thursday to Saturday and 6pm on Sunday.
+The shop opens at 10am Monday to Saturday and at 11am on Sunday. It closes at 7pm Monday to Wednesday, 8pm Thursday to Saturday and 6pm on Sunday.
 
 The late close from Thursday to Saturday is the useful part. With the Princess Theatre and other Spring Street venues nearby, you can browse here before an evening show and then get a coffee at Pellegrini's. Remember that Sunday is the shortest day. If you're heading over on a Sunday afternoon after the Fitzroy Gardens or the Treasury Gardens, leave yourself enough time before 6pm.
 

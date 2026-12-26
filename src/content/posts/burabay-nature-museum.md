@@ -60,16 +60,16 @@ tags:
   - "top attraction"
 quickAnswer: "The Nature Museum in Burabay village, on the shore of Lake Burabay in Akmola Region, is the national park's museum of local wildlife and landscape, and it works best as a one-hour stop before you head out to the lakes. It's quietest between 9am and 11am on both weekdays and weekends. On weekends, try not to come between 12pm and 6pm."
 faq:
-  - q: "When is the quietest time to visit the Nature Museum in Burabay?"
-    a: "Between 9am and 11am, on both weekdays and weekends. On weekends, avoid 12pm to 6pm, which is usually the busiest stretch."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens every day from 9am to 6pm. Museum hours can change by season, so check the official site before you go."
-  - q: "How long does a visit take?"
-    a: "Around 45 minutes to an hour. That leaves the rest of the day free for Lake Burabay, Okzhetpes or Mount Kokshe."
-  - q: "How do I get there from Astana?"
-    a: "It's about 250 km north, roughly three hours by car. You can also take the train to Burabay station near Shchuchinsk, then a taxi for about 25 minutes into Burabay village."
-  - q: "Are the exhibits in English?"
-    a: "The labels are mainly in Kazakh and Russian. A phone translation app with a camera mode makes the habitat panels much easier to follow."
+  - q: When is the quietest time to visit the Nature Museum in Burabay?
+    a: Between 9am and 11am, on both weekdays and weekends. On weekends, avoid 12pm to 6pm, which is usually the busiest stretch.
+  - q: What are the opening hours?
+    a: It opens every day from 9am to 6pm. Museum hours can change by season, so check the official site before you go.
+  - q: How long does a visit take?
+    a: Around 45 minutes to an hour. That leaves the rest of the day free for Lake Burabay, Okzhetpes or Mount Kokshe.
+  - q: How do I get there from Astana?
+    a: It's about 250 km north, roughly three hours by car. You can also take the train to Burabay station near Shchuchinsk, then a taxi for about 25 minutes into Burabay village.
+  - q: Are the exhibits in English?
+    a: The labels are mainly in Kazakh and Russian. A phone translation app with a camera mode makes the habitat panels much easier to follow.
 aiGenerated: true
 draft: false
 ---
@@ -82,7 +82,7 @@ Other displays cover the geology behind Burabay's granite outcrops and the lakes
 
 ## Timing your visit
 
-Hours change through the year, so check the official site before you go. At the moment the museum opens every day from 9am to 6pm, Sunday included.
+Hours change through the year, so check the official site before you go. The museum opens every day from 9am to 6pm, Sunday included.
 
 - **Quietest:** 9am–11am, on both weekdays and weekends.
 - **Avoid:** weekends from 12pm to 6pm, when day-trippers from Astana pack the halls.

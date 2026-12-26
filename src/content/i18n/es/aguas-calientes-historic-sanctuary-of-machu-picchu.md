@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: aguas-calientes-historic-sanctuary-of-machu-picchu
-srcHash: '393c748a07ff'
+srcHash: 'a3b6c66c9bf2'
 title: 'Santuario Histórico de Machu Picchu: guía de viaje desde Aguas Calientes'
 description: Sobre una cresta que domina Aguas Calientes, el pueblo peruano donde termina el tren procedente de Cusco y Ollantaytambo, se alza el Santuario Histórico de Machu Picchu. Con 4.8★ (85,572 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
-quickAnswer: El Santuario Histórico de Machu Picchu se alza sobre una cresta que domina Aguas Calientes, el pueblo peruano donde termina el tren procedente de Cusco y Ollantaytambo. Desde el pueblo se sube en el autobús lanzadera por la carretera Hiram Bingham o a pie por la escalinata. Actualmente se puede entrar de 6:30am a 3:45pm. La franja más tranquila es de 7am a 8am, sea cual sea el día de la semana, así que conviene reservar una entrada a primera hora y evitar los fines de semana de 12pm a 3pm.
+quickAnswer: El Santuario Histórico de Machu Picchu se alza sobre una cresta que domina Aguas Calientes, el pueblo peruano donde termina el tren procedente de Cusco y Ollantaytambo. Desde el pueblo se sube en el autobús lanzadera por la carretera Hiram Bingham o a pie por la escalinata. Se puede entrar de 6:30am a 3:45pm. La franja más tranquila es de 7am a 8am, sea cual sea el día de la semana, así que conviene reservar una entrada a primera hora y evitar los fines de semana de 12pm a 3pm.
 faq:
   - q: ¿Cómo se sube de Aguas Calientes a Machu Picchu?
     a: Puede tomar el autobús lanzadera por la carretera Hiram Bingham, un trayecto de unos 25 minutos, o subir a pie por la empinada escalinata que parte de Puente Ruinas, lo que a una persona en buena forma le lleva alrededor de una hora y media. A Aguas Calientes solo se llega en tren desde Ollantaytambo o Cusco (Poroy), o bien caminando.
   - q: ¿Cuál es el momento más tranquilo para visitar Machu Picchu?
-    a: De 7am a 8am, tanto entre semana como en fin de semana. El tramo de mayor afluencia es de 12pm a 3pm los fines de semana, así que conviene evitarlo si es posible. Actualmente las puertas abren a las 6:30am, aunque el horario puede cambiar según la temporada.
+    a: De 7am a 8am, tanto entre semana como en fin de semana. El tramo de mayor afluencia es de 12pm a 3pm los fines de semana, así que conviene evitarlo si es posible. Las puertas abren a las 6:30am, aunque el horario puede cambiar según la temporada.
   - q: ¿Cuánto tiempo hay que dedicar a la visita?
     a: Calcule entre tres y cuatro horas para recorrer el circuito asignado. Si tiene entrada para Huayna Picchu o la montaña Machu Picchu, necesitará más tiempo, ya que ambas son ascensos empinados.
   - q: ¿Hay que reservar las entradas con antelación?

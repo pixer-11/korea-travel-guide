@@ -57,18 +57,18 @@ place:
 tags:
   - "pavlodar"
   - "local restaurant"
-quickAnswer: "Alpenhof is a mid-range brewpub at Ulitsa Kudaybergena Suraganova 19 in Pavlodar, and one of the city's most consistently well-rated places to eat and drink. It currently opens daily from noon to midnight. The quietest window is usually 12pm–1pm; on weekends, avoid 5pm–11pm unless you've booked."
+quickAnswer: Alpenhof is a mid-range brewpub at Ulitsa Kudaybergena Suraganova 19 in Pavlodar, and one of the city's most consistently well-rated places to eat and drink. It opens daily from noon to midnight. The quietest window is usually 12pm–1pm; on weekends, avoid 5pm–11pm unless you've booked.
 faq:
-  - q: "When is the quietest time to visit Alpenhof?"
-    a: "Usually 12pm–1pm, on both weekdays and weekends. Try to avoid 5pm–11pm on weekends, which is typically the busiest stretch."
-  - q: "What are Alpenhof's opening hours?"
-    a: "At the moment it opens every day from 12:00 PM to 12:00 AM. Check again before you go, as schedules can change."
-  - q: "Do I need to book a table?"
-    a: "At lunch you rarely need to. For a weekend evening between 5pm and 11pm, booking ahead is wise. A hotel receptionist can call if you don't speak Russian."
-  - q: "How do I get to Alpenhof?"
-    a: "It's at Ulitsa Kudaybergena Suraganova 19, Pavlodar 140006. The easiest way is a Yandex Go taxi with the address entered exactly."
-  - q: "Will I manage without Russian?"
-    a: "Yes, with a little help. Use a translation app's camera mode on the menu, and learn \"pivo\" (beer) and \"schyot, pozhaluysta\" (the bill, please)."
+  - q: When is the quietest time to visit Alpenhof?
+    a: Usually 12pm–1pm, on both weekdays and weekends. Try to avoid 5pm–11pm on weekends, which is typically the busiest stretch.
+  - q: What are Alpenhof's opening hours?
+    a: It opens every day from 12:00 PM to 12:00 AM. Check again before you go, as schedules can change.
+  - q: Do I need to book a table?
+    a: At lunch you rarely need to. For a weekend evening between 5pm and 11pm, booking ahead is wise. A hotel receptionist can call if you don't speak Russian.
+  - q: How do I get to Alpenhof?
+    a: It's at Ulitsa Kudaybergena Suraganova 19, Pavlodar 140006. The easiest way is a Yandex Go taxi with the address entered exactly.
+  - q: Will I manage without Russian?
+    a: Yes, with a little help. Use a translation app's camera mode on the menu, and learn "pivo" (beer) and "schyot, pozhaluysta" (the bill, please).
 aiGenerated: true
 draft: false
 ---

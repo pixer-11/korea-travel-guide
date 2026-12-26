@@ -45,37 +45,18 @@ place:
 tags:
   - mendoza
   - top attraction
-quickAnswer: >-
-  Plaza Independencia is the four-block central square of downtown Mendoza, at
-  Gral. Espejo 300, with shade trees, a semicircular fountain and street
-  vendors. It's currently listed as open 24 hours. Give it 45 minutes to an
-  hour, longer if the weekend craft stalls are out, and use it as the starting
-  point for walking to the four smaller plazas around it.
+quickAnswer: Plaza Independencia is the four-block central square of downtown Mendoza, at Gral. Espejo 300, with shade trees, a semicircular fountain and street vendors. It's listed as open 24 hours. Give it 45 minutes to an hour, longer if the weekend craft stalls are out, and use it as the starting point for walking to the four smaller plazas around it.
 faq:
   - q: Where exactly is Plaza Independencia in Mendoza?
-    a: >-
-      It's in the centre of downtown Mendoza at Gral. Espejo 300, filling four
-      blocks between Chile, Rivadavia, Patricias Mendocinas and Espejo. Paseo
-      Sarmiento runs east from it toward Avenida San Martín.
+    a: It's in the centre of downtown Mendoza at Gral. Espejo 300, filling four blocks between Chile, Rivadavia, Patricias Mendocinas and Espejo. Paseo Sarmiento runs east from it toward Avenida San Martín.
   - q: Is Plaza Independencia open at night?
-    a: >-
-      It's currently listed as open 24 hours, and it's busiest in the evening
-      when the heat drops. The museum under the plaza and the theatre keep their
-      own hours, so check those separately.
+    a: It's listed as open 24 hours, and it's busiest in the evening when the heat drops. The museum under the plaza and the theatre keep their own hours, so check those separately.
   - q: How long should I spend there?
-    a: >-
-      Allow 45 minutes to an hour for the square itself. Plan one to two hours
-      if you add the walk to Plaza España, Plaza Italia, Plaza Chile and Plaza
-      San Martín.
+    a: Allow 45 minutes to an hour for the square itself. Plan one to two hours if you add the walk to Plaza España, Plaza Italia, Plaza Chile and Plaza San Martín.
   - q: When is the craft market on?
-    a: >-
-      The artisan stalls set up mainly at weekends along the plaza's paths.
-      During the week you'll still find some vendors around the fountain.
+    a: The artisan stalls set up mainly at weekends along the plaza's paths. During the week you'll still find some vendors around the fountain.
   - q: What's nearby?
-    a: >-
-      Teatro Independencia and the Park Hyatt (the former Plaza Hotel) face the
-      square, and the Museo Municipal de Arte Moderno is underneath it. The
-      pedestrian cafés of Paseo Sarmiento start at the east edge.
+    a: Teatro Independencia and the Park Hyatt (the former Plaza Hotel) face the square, and the Museo Municipal de Arte Moderno is underneath it. The pedestrian cafés of Paseo Sarmiento start at the east edge.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-25'

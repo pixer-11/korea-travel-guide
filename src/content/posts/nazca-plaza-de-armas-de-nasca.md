@@ -68,16 +68,16 @@ tags:
   - "park"
 quickAnswer: "Plaza de Armas de Nasca is the main square of Nazca town, in the La Cultura area. It's a free public space and is always open, so it works as your meeting point, your rest stop between Nazca Lines excursions and your evening stroll. It's calmest from 7am to 8am every day. On weekends, try to avoid 10am–3pm and 4pm–11pm, when it fills up."
 faq:
-  - q: "When is the quietest time to visit Plaza de Armas de Nasca?"
-    a: "It's quietest between 7am and 8am, both on weekdays and at weekends. On weekends, the busiest times are 10am–3pm and 4pm–11pm."
-  - q: "Is the plaza open at night?"
-    a: "Yes. It's a public square that's currently listed as open 24 hours, with no gate or ticket. It stays busy into the evening, especially at weekends."
-  - q: "How long should I spend at the plaza?"
-    a: "20–40 minutes is enough to walk the paths and take photos. Many visitors come back several times, because it's the central meeting point between Nazca Lines excursions."
-  - q: "How do I get from the plaza to the Nazca Lines?"
-    a: "Overflights leave from María Reiche Neuhaus Aerodrome just south of town, and the roadside Mirador is north of town on the Panamericana Sur. Take a taxi booked through your hotel, or use a tour pickup arranged from the centre."
-  - q: "What else is near the plaza?"
-    a: "Museo Antonini, the Nasca culture museum, is within walking distance. The Cantalloc aqueducts and Chauchilla Cemetery are short drives out of town and are often combined on one tour."
+  - q: When is the quietest time to visit Plaza de Armas de Nasca?
+    a: It's quietest between 7am and 8am, both on weekdays and at weekends. On weekends, the busiest times are 10am–3pm and 4pm–11pm.
+  - q: Is the plaza open at night?
+    a: Yes. It's a public square that's listed as open 24 hours, with no gate or ticket. It stays busy into the evening, especially at weekends.
+  - q: How long should I spend at the plaza?
+    a: 20–40 minutes is enough to walk the paths and take photos. Many visitors come back several times, because it's the central meeting point between Nazca Lines excursions.
+  - q: How do I get from the plaza to the Nazca Lines?
+    a: Overflights leave from María Reiche Neuhaus Aerodrome just south of town, and the roadside Mirador is north of town on the Panamericana Sur. Take a taxi booked through your hotel, or use a tour pickup arranged from the centre.
+  - q: What else is near the plaza?
+    a: Museo Antonini, the Nasca culture museum, is within walking distance. The Cantalloc aqueducts and Chauchilla Cemetery are short drives out of town and are often combined on one tour.
 aiGenerated: true
 draft: false
 ---

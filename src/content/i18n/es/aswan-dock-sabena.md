@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-dock-sabena
-srcHash: '781bc27a861b'
+srcHash: 'd8d9cdd73a06'
 title: 'Dock Sabena: guía de viaje de Asuán (4.4★)'
 description: 'En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero que figura en Google como abierto las 24 horas. Tiene 4.4★ (159 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Abu al-Rish Qibli, en la orilla oriental del Nilo y algo al sur del centro de Asuán, se encuentra Dock Sabena, un pequeño embarcadero que figura en Google como abierto las 24 horas. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 10am. Conviene evitar las noches del fin de semana entre las 9pm y las 11pm, que suelen ser las horas de mayor afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Dock Sabena desde el centro de Asuán?
     a: Lo más práctico es tomar un taxi desde la Corniche en dirección sur hasta Abu al-Rish Qibli. Enseñe al conductor la dirección o el código plus 4V4X+9VQ y pacte el precio antes de arrancar.
   - q: ¿Está abierto Dock Sabena por la noche?
-    a: Según Google, actualmente abre las 24 horas. En la práctica, sin embargo, el acceso queda en manos del personal de la entrada y de los horarios de los barcos, de modo que conviene llevar el pasaporte y saber en qué embarcación va a subir.
+    a: Según Google, abre las 24 horas. En la práctica, sin embargo, el acceso queda en manos del personal de la entrada y de los horarios de los barcos, de modo que conviene llevar el pasaporte y saber en qué embarcación va a subir.
   - q: ¿Qué se puede ver cerca de Dock Sabena?
     a: El templo de Filae, la antigua presa de Asuán y el obelisco inacabado quedan a pocos minutos en coche. En dirección al centro de la ciudad se encuentran el Museo Nubio y la Corniche.
   - q: ¿Cuánto tiempo conviene dedicarle?

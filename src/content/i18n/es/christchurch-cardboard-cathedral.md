@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-cardboard-cathedral
-srcHash: '6c4db119f48f'
+srcHash: 'cee62902e533'
 title: 'Catedral de Cartón (Cardboard Cathedral): guía de viaje de Christchurch (4.4★)'
 description: En pleno centro de Christchurch, la Catedral de Cartón se alza en Hereford Street, junto a Latimer Square y a pocos pasos al este de Cathedral Square. Con 4.4★ (2,207 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: La Catedral de Cartón (Cardboard Cathedral) se encuentra en Hereford Street, en el centro de Christchurch, junto a Latimer Square y a un corto paseo al este de Cathedral Square. Es la catedral anglicana provisional que se levantó tras el terremoto de 2011. Los fines de semana, la franja más tranquila va de 1pm a 4pm, aunque el domingo cierra a las 3pm. Conviene evitar las mañanas de fin de semana entre las 9am y la 1pm, cuando se concentra el mayor número de visitantes.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 30 y 45 minutos para recorrer la estructura de tubos, el triángulo de vidrieras y la nave. Si hay un concierto o un oficio, merece la pena quedarse más.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 9am a 4pm de lunes a sábado y de 9am a 3pm los domingos. Los oficios y los actos especiales pueden alterar este horario, así que consulte la web oficial antes de ir.
+    a: Abre de 9am a 4pm de lunes a sábado y de 9am a 3pm los domingos. Los oficios y los actos especiales pueden alterar este horario, así que consulte la web oficial antes de ir.
   - q: ¿Cómo se llega a la Catedral de Cartón?
     a: Está en el 234 de Hereford Street, frente a Latimer Square. Desde Cathedral Square se llega con un agradable paseo hacia el este por la misma Hereford Street. El intercambiador central de autobuses (Bus Interchange) queda a unos quince minutos a pie.
   - q: ¿Qué hay cerca?
@@ -34,7 +34,7 @@ Vuélvase hacia la entrada para contemplar el triángulo de vidrieras. Sus panel
 
 ## Cómo organizar la visita en torno a los oficios
 
-Por ahora abre de 9am a 4pm de lunes a sábado y de 9am a 3pm los domingos. Como en cualquier iglesia, el horario varía con los oficios, los actos especiales y los días festivos, de modo que conviene consultar la web oficial de la catedral antes de fijar una hora concreta.
+Abre de 9am a 4pm de lunes a sábado y de 9am a 3pm los domingos. Como en cualquier iglesia, el horario varía con los oficios, los actos especiales y los días festivos, de modo que conviene consultar la web oficial de la catedral antes de fijar una hora concreta.
 
 La afluencia del fin de semana sigue una pauta muy definida:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-viewpoint
-srcHash: '2b4dd6cbb70b'
+srcHash: '90c9d6dbad9c'
 title: 'Viewpoint: guía de viaje de Tiflis'
 description: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga.
 quickAnswer: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga. Figura como abierto las 24 horas y recibe pocos visitantes. Introduzca el código plus en su aplicación de mapas y suba a última hora de la tarde o hacia el atardecer, cuando la luz es mejor. Reserve entre 30 y 60 minutos para la visita.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir?
     a: Desde última hora de la tarde hasta el atardecer, porque la vista se orienta al este y la luz cae sobre la ciudad que tiene delante. Los días despejados de primavera y otoño ofrecen las vistas más nítidas.
   - q: ¿Está abierto por la noche?
-    a: Actualmente Google lo muestra como abierto las 24 horas. Sin embargo, es una ladera al aire libre, así que no dé por hecho que haya iluminación. Si se queda cuando oscurezca, lleve una linterna y planifique de antemano el camino de bajada.
+    a: Google lo muestra como abierto las 24 horas. Sin embargo, es una ladera al aire libre, así que no dé por hecho que haya iluminación. Si se queda cuando oscurezca, lleve una linterna y planifique de antemano el camino de bajada.
   - q: ¿Qué más hay cerca?
     a: En las mismas colinas occidentales se encuentran el parque Vake, el lago de la Tortuga con su teleférico y el Museo Etnográfico al Aire Libre. Para cenar después, los restaurantes de la avenida Chavchavadze, en Vake, quedan muy cerca.
 ---

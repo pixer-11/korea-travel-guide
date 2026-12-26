@@ -40,18 +40,18 @@ place:
 tags:
   - "da lat"
   - "old quarter"
-quickAnswer: "Bao Dai Palace 3 is the last Vietnamese emperor's summer residence, completed in 1938, on a pine-covered hill at 1 Triệu Việt Vương in Da Lat, a short ride southwest of Xuan Huong Lake. Plan on 60–90 minutes for the two floors of rooms and the gardens. It currently opens 7:00am–5:30pm, and coming early in the morning, before the tour coaches, is the calmest way to see it."
+quickAnswer: Bao Dai Palace 3 is the last Vietnamese emperor's summer residence, completed in 1938, on a pine-covered hill at 1 Triệu Việt Vương in Da Lat, a short ride southwest of Xuan Huong Lake. Plan on 60–90 minutes for the two floors of rooms and the gardens. It opens 7:00am–5:30pm, and coming early in the morning, before the tour coaches, is the calmest way to see it.
 faq:
-  - q: "How long do I need at Bao Dai Palace 3?"
-    a: "Plan on 60–90 minutes. That covers both floors of rooms at an easy pace and a walk around the gardens. Add time if you want costume photos in the garden."
-  - q: "What time does Bao Dai Palace 3 open?"
-    a: "It currently opens 7:00am–5:30pm every day of the week. Hours for heritage sites can change with the season and on holidays, so check the official listing before you go, especially for a late visit."
-  - q: "How do I get to Bao Dai Palace 3 from central Da Lat?"
-    a: "It's at 1 Triệu Việt Vương, on a hill southwest of Xuan Huong Lake. A Grab or taxi takes around ten minutes from the lake or Da Lat Market. Drivers know it as Dinh Bảo Đại. Walking is possible, but the final approach is steep."
-  - q: "Is there anything I should know before going inside?"
-    a: "You'll usually be asked to wear plastic shoe covers, which are handed out at the entrance. The route through the rooms runs one way, and the furniture is roped off. Buy your ticket at the gate booth, where current prices are posted."
-  - q: "What can I combine with a visit?"
-    a: "Hằng Nga Guesthouse (Crazy House) and Da Lat Railway Station are both close, which makes an easy half-day loop. Trúc Lâm Monastery and its cable car, further south, work best as a separate outing."
+  - q: How long do I need at Bao Dai Palace 3?
+    a: Plan on 60–90 minutes. That covers both floors of rooms at an easy pace and a walk around the gardens. Add time if you want costume photos in the garden.
+  - q: What time does Bao Dai Palace 3 open?
+    a: It opens 7:00am–5:30pm every day of the week. Hours for heritage sites can change with the season and on holidays, so check the official listing before you go, especially for a late visit.
+  - q: How do I get to Bao Dai Palace 3 from central Da Lat?
+    a: It's at 1 Triệu Việt Vương, on a hill southwest of Xuan Huong Lake. A Grab or taxi takes around ten minutes from the lake or Da Lat Market. Drivers know it as Dinh Bảo Đại. Walking is possible, but the final approach is steep.
+  - q: Is there anything I should know before going inside?
+    a: You'll usually be asked to wear plastic shoe covers, which are handed out at the entrance. The route through the rooms runs one way, and the furniture is roped off. Buy your ticket at the gate booth, where current prices are posted.
+  - q: What can I combine with a visit?
+    a: Hằng Nga Guesthouse (Crazy House) and Da Lat Railway Station are both close, which makes an easy half-day loop. Trúc Lâm Monastery and its cable car, further south, work best as a separate outing.
 aiGenerated: true
 draft: false
 ---
@@ -101,7 +101,7 @@ If you're arriving by air, Liên Khương Airport is roughly 30km south of the c
 
 Da Lat is cool all year, and mornings on the hill can be chilly. Bring a light layer even if the coast was hot. The drier months, roughly December to March, give the clearest light on the gardens and the pines.
 
-From about May to October, afternoon showers are common. That's another reason to come in the morning: the indoor rooms are a good shelter, but the gardens are the best part when it's dry. Opening hours are currently 7:00am to 5:30pm every day. Hours for heritage sites can change through the year and over holidays, so check the official listing before a late-afternoon visit.
+From about May to October, afternoon showers are common. That's another reason to come in the morning: the indoor rooms are a good shelter, but the gardens are the best part when it's dry. Opening hours are 7:00am to 5:30pm every day. Hours for heritage sites can change through the year and over holidays, so check the official listing before a late-afternoon visit.
 
 ## Pairing it with southern Da Lat
 

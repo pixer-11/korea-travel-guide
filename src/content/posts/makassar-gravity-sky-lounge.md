@@ -56,18 +56,18 @@ place:
 tags:
   - "makassar"
   - "viewpoint"
-quickAnswer: "Gravity Sky Lounge is a lounge bar on Jl. Ujung Pandang in central Makassar, a short walk from Fort Rotterdam and the Losari Beach waterfront. At the moment it opens 3pm–1am every day. It's calmest between 3pm and 5pm, so arrive then for an easy seat before sunset, and avoid 7pm–11pm on weekends, when it's busiest."
+quickAnswer: Gravity Sky Lounge is a lounge bar on Jl. Ujung Pandang in central Makassar, a short walk from Fort Rotterdam and the Losari Beach waterfront. It opens 3pm–1am every day. It's calmest between 3pm and 5pm, so arrive then for an easy seat before sunset, and avoid 7pm–11pm on weekends, when it's busiest.
 faq:
-  - q: "When is the quietest time to visit Gravity Sky Lounge?"
-    a: "It is usually calmest from 3pm to 5pm on both weekdays and weekends. The busiest stretch is 7pm–11pm on weekends."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens from 3pm to 1am every day of the week. Hours can change, especially around Ramadan and holidays, so check before going."
-  - q: "How do I get to Gravity Sky Lounge?"
-    a: "It's at Jl. Ujung Pandang No.8, a few minutes' walk from Fort Rotterdam in central Makassar. Grab or Gojek is the easiest option; from Sultan Hasanuddin Airport allow roughly 30–45 minutes."
-  - q: "What's the best time for sunset?"
-    a: "Makassar sits near the equator, so the sun sets around 6pm–6:30pm all year. Arrive between 3pm and 5pm to get a seat before the evening crowd."
-  - q: "What else is nearby?"
-    a: "Fort Rotterdam and the La Galigo Museum are on the same road, and Losari Beach's promenade, known for pisang epe stalls at dusk, is a short ride south."
+  - q: When is the quietest time to visit Gravity Sky Lounge?
+    a: It is usually calmest from 3pm to 5pm on both weekdays and weekends. The busiest stretch is 7pm–11pm on weekends.
+  - q: What are the opening hours?
+    a: It opens from 3pm to 1am every day of the week. Hours can change, especially around Ramadan and holidays, so check before going.
+  - q: How do I get to Gravity Sky Lounge?
+    a: It's at Jl. Ujung Pandang No.8, a few minutes' walk from Fort Rotterdam in central Makassar. Grab or Gojek is the easiest option; from Sultan Hasanuddin Airport allow roughly 30–45 minutes.
+  - q: What's the best time for sunset?
+    a: Makassar sits near the equator, so the sun sets around 6pm–6:30pm all year. Arrive between 3pm and 5pm to get a seat before the evening crowd.
+  - q: What else is nearby?
+    a: Fort Rotterdam and the La Galigo Museum are on the same road, and Losari Beach's promenade, known for pisang epe stalls at dusk, is a short ride south.
 aiGenerated: true
 draft: false
 ---
@@ -82,7 +82,7 @@ It is also still under the radar. It has a strong rating from a modest pool of r
 
 ## When to come, and when not to
 
-Timing decides the experience here. At the moment the lounge opens at 3pm and runs until 1am, seven days a week. Check before you go, since hours can change.
+Timing decides the experience here. The lounge opens at 3pm and runs until 1am, seven days a week. Check before you go, since hours can change.
 
 The forecast pattern is simple:
 

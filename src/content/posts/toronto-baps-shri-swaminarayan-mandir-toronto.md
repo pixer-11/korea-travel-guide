@@ -1,6 +1,6 @@
 ---
 title: "BAPS Shri Swaminarayan Mandir: Toronto Travel Guide (4.8★)"
-description: BAPS Shri Swaminarayan Mandir, Toronto stands at 61 Claireville Dr in Etobicoke, beside Highway 427 in the city's northwest corner, and Google currently lists it as open 9am–7pm. 4.8★ (8,740 reviews). What visitors say, hours, and tips.
+description: BAPS Shri Swaminarayan Mandir, Toronto stands at 61 Claireville Dr in Etobicoke, beside Highway 427 in the city's northwest corner, and Google lists it as open 9am–7pm. 4.8★ (8,740 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"
@@ -50,18 +50,18 @@ place:
 tags:
   - "toronto"
   - "historic site"
-quickAnswer: "BAPS Shri Swaminarayan Mandir, Toronto stands at 61 Claireville Dr in Etobicoke, beside Highway 427 in the city's northwest corner, and Google currently lists it as open 9am–7pm. Weekend afternoons from 2pm to 7pm are usually the busiest, so plan a weekday or a weekend morning instead. Cover your shoulders and knees, and expect to take your shoes off."
+quickAnswer: BAPS Shri Swaminarayan Mandir, Toronto stands at 61 Claireville Dr in Etobicoke, beside Highway 427 in the city's northwest corner, and Google lists it as open 9am–7pm. Weekend afternoons from 2pm to 7pm are usually the busiest, so plan a weekday or a weekend morning instead. Cover your shoulders and knees, and expect to take your shoes off.
 faq:
-  - q: "What are the opening hours?"
-    a: "Google currently lists 9am–7pm every day of the week. Hours can change for festivals, so check the official BAPS Toronto site before you go."
-  - q: "When is the quietest time to visit?"
-    a: "The forecast only gives the busy period: weekends from 2pm to 7pm. Weekday mornings, or weekend mornings soon after the 9am opening, let you avoid it."
-  - q: "Is there a dress code?"
-    a: "Yes. Cover your shoulders and knees, and take your shoes off before entering the mandir. Photography isn't allowed inside the sanctum."
-  - q: "How do I get there?"
-    a: "The address is 61 Claireville Dr in Etobicoke, just off Highway 427 near Finch Avenue West and close to Pearson Airport. Driving is easiest. On transit, take the subway and then a TTC bus."
-  - q: "How long should I spend?"
-    a: "Allow 60–90 minutes for the mandir, the grounds and the heritage exhibition in the adjoining complex."
+  - q: What are the opening hours?
+    a: Google lists 9am–7pm every day of the week. Hours can change for festivals, so check the official BAPS Toronto site before you go.
+  - q: When is the quietest time to visit?
+    a: 'The forecast only gives the busy period: weekends from 2pm to 7pm. Weekday mornings, or weekend mornings soon after the 9am opening, let you avoid it.'
+  - q: Is there a dress code?
+    a: Yes. Cover your shoulders and knees, and take your shoes off before entering the mandir. Photography isn't allowed inside the sanctum.
+  - q: How do I get there?
+    a: The address is 61 Claireville Dr in Etobicoke, just off Highway 427 near Finch Avenue West and close to Pearson Airport. Driving is easiest. On transit, take the subway and then a TTC bus.
+  - q: How long should I spend?
+    a: Allow 60–90 minutes for the mandir, the grounds and the heritage exhibition in the adjoining complex.
 aiGenerated: true
 draft: false
 ---
@@ -100,6 +100,6 @@ Entry is through the main complex, where volunteers usually direct you. Don't br
 
 Weekend afternoons are the time to avoid. From 2pm to 7pm on Saturdays and Sundays, families and tour groups arrive and the shoe area and sanctum get crowded. If you can only come at the weekend, get there not long after the 9am opening and you'll be leaving as the rush begins.
 
-On weekdays there are no weekend family visits, so the mandir generally feels calmer, especially in the morning. Google currently shows 9am–7pm every day, but temple hours can change for festivals. Check the official BAPS Toronto site before you go.
+On weekdays there are no weekend family visits, so the mandir generally feels calmer, especially in the morning. Google shows 9am–7pm every day, but temple hours can change for festivals. Check the official BAPS Toronto site before you go.
 
 Diwali and the Hindu New Year (Annakut) bring big crowds and elaborate displays of food offerings. Come then if you want to see the mandir at its busiest and most decorated, and expect a long wait.

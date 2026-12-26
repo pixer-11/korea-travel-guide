@@ -54,16 +54,16 @@ tags:
   - "viewpoint"
 quickAnswer: "Mirador Hacia El Pipila sits on the hillside above Zona Centro in Guanajuato, where a giant stone statue of the independence hero El Pípila looks straight down on the city's coloured houses and domes. On weekends it's quietest from 7am–9am and 3pm–4pm. Avoid 9am–1pm and the evening peaks at 7pm–8pm and 10pm–11pm."
 faq:
-  - q: "How do I get up to the Pípila lookout?"
-    a: "Take the funicular from its station behind Teatro Juárez, or walk up signed alleys such as Callejón del Calvario from near Jardín de la Unión. The walk takes about 15–20 minutes of steep steps."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's calmest from 7am–9am and again from 3pm–4pm. Avoid 9am–1pm, 7pm–8pm and 10pm–11pm, which are the usual peaks."
-  - q: "Can I visit at night?"
-    a: "Yes. The lookout is currently listed as open 24 hours, and the city looks good lit up. The funicular has its own hours, which are posted at the station, so check them before you rely on it to get down."
-  - q: "How long should I spend there?"
-    a: "About 30–45 minutes for the views and photos. Add 20 minutes or so if you walk up or down."
-  - q: "What's nearby?"
-    a: "Teatro Juárez and Jardín de la Unión are at the foot of the hill. The Basilica, the University of Guanajuato and the Alhóndiga de Granaditas, the building El Pípila set on fire, are all within walking distance."
+  - q: How do I get up to the Pípila lookout?
+    a: Take the funicular from its station behind Teatro Juárez, or walk up signed alleys such as Callejón del Calvario from near Jardín de la Unión. The walk takes about 15–20 minutes of steep steps.
+  - q: When is the quietest time to visit?
+    a: On weekends it's calmest from 7am–9am and again from 3pm–4pm. Avoid 9am–1pm, 7pm–8pm and 10pm–11pm, which are the usual peaks.
+  - q: Can I visit at night?
+    a: Yes. The lookout is listed as open 24 hours, and the city looks good lit up. The funicular has its own hours, which are posted at the station, so check them before you rely on it to get down.
+  - q: How long should I spend there?
+    a: About 30–45 minutes for the views and photos. Add 20 minutes or so if you walk up or down.
+  - q: What's nearby?
+    a: Teatro Juárez and Jardín de la Unión are at the foot of the hill. The Basilica, the University of Guanajuato and the Alhóndiga de Granaditas, the building El Pípila set on fire, are all within walking distance.
 aiGenerated: true
 draft: false
 ---
@@ -87,7 +87,7 @@ The free route is on foot. Signed alleys such as Callejón del Calvario climb fr
 
 ## Timing the light and the crowd
 
-The lookout is currently listed as open 24 hours. It's quietest on weekends from 7am–9am, when the valley is still in soft light and the terrace is nearly empty. A second calm window comes from 3pm–4pm.
+The lookout is listed as open 24 hours. It's quietest on weekends from 7am–9am, when the valley is still in soft light and the terrace is nearly empty. A second calm window comes from 3pm–4pm.
 
 Try not to arrive between 9am and 1pm on a weekend. That's when the terrace railing gets three people deep. Evenings bring two more surges, at 7pm–8pm and 10pm–11pm, as people come up for the lit-up domes. If you want night views, go just before 7pm and leave before the second rush.
 

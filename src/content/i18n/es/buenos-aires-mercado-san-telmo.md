@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: buenos-aires-mercado-san-telmo
-srcHash: 'cba94dccb3fc'
+srcHash: '767e239643ff'
 title: 'Mercado San Telmo: guía de viaje de Buenos Aires (4.5★)'
 description: En Bolívar 970, en pleno barrio porteño de San Telmo, el Mercado San Telmo ocupa desde 1897 un edificio cubierto de hierro y vidrio donde conviven puestos de frutas y verduras, anticuarios y barras de comida informal. Con 4.5★ (29,105 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
-quickAnswer: En Bolívar 970, en el barrio porteño de San Telmo, se levanta desde 1897 el Mercado San Telmo, un edificio cubierto de hierro y vidrio que reúne puestos de frutas y verduras, anticuarios y barras de comida informal. Actualmente abre todos los días de 9am–8pm, aunque cada puesto maneja su propio horario. El domingo es el día de mayor afluencia, ya que la Feria de San Pedro Telmo ocupa la calle Defensa. Si prefiere recorrerlo sin prisas, conviene ir una mañana entre semana.
+quickAnswer: En Bolívar 970, en el barrio porteño de San Telmo, se levanta desde 1897 el Mercado San Telmo, un edificio cubierto de hierro y vidrio que reúne puestos de frutas y verduras, anticuarios y barras de comida informal. Abre todos los días de 9am–8pm, aunque cada puesto maneja su propio horario. El domingo es el día de mayor afluencia, ya que la Feria de San Pedro Telmo ocupa la calle Defensa. Si prefiere recorrerlo sin prisas, conviene ir una mañana entre semana.
 faq:
   - q: ¿Cuál es el horario del Mercado San Telmo?
-    a: Por ahora, el mercado anuncia un horario de 9am–8pm todos los días. Sin embargo, cada puesto fija el suyo, sobre todo los anticuarios, de modo que algunos pueden estar cerrados aunque el edificio permanezca abierto.
+    a: El mercado anuncia un horario de 9am–8pm todos los días. Sin embargo, cada puesto fija el suyo, sobre todo los anticuarios, de modo que algunos pueden estar cerrados aunque el edificio permanezca abierto.
   - q: ¿Cómo se llega al Mercado San Telmo en subte?
     a: La estación más próxima es Independencia (líneas C y E), a unos diez minutos a pie; también queda cerca Belgrano (línea E). Otra opción es caminar unos 15 minutos hacia el sur por Defensa desde Plaza de Mayo.
   - q: ¿Conviene visitarlo un domingo?
@@ -49,7 +49,7 @@ Los taxis y los coches de aplicaciones de transporte pueden dejarlo en Bolívar.
 
 ## Regateo, formas de pago y el gentío del domingo
 
-En la actualidad, el mercado abre de 9am–8pm todos los días de la semana. Aun así, cada vendedor decide su propio horario, por lo que algunos anticuarios abren tarde o no lo hacen los días de poco movimiento. Si quiere ir expresamente a ver a un comerciante concreto, confirme antes que estará abierto.
+El mercado abre de 9am–8pm todos los días de la semana. Aun así, cada vendedor decide su propio horario, por lo que algunos anticuarios abren tarde o no lo hacen los días de poco movimiento. Si quiere ir expresamente a ver a un comerciante concreto, confirme antes que estará abierto.
 
 Los domingos, la Feria de San Pedro Telmo invade Defensa y Plaza Dorrego, y buena parte de ese público termina entrando al mercado. Para mirar con espacio y detenimiento, lo mejor es acudir una mañana entre semana, poco después de la apertura. Si lo que busca es justamente el ambiente dominical, visite primero el mercado y deje la feria callejera para después.
 

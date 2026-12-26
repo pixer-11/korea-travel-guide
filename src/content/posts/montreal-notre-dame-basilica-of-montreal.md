@@ -58,37 +58,18 @@ place:
 tags:
   - montreal
   - Notre-Dame Basilica of Montreal
-quickAnswer: >-
-  Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a
-  two-minute walk from Place-d'Armes metro station on the Orange Line. Go
-  between 9am and 10am, on a weekday or a Saturday, when it is quietest, and
-  avoid weekend afternoons from 12pm to 4pm. Allow 45–60 minutes inside. At the
-  moment it opens 9am–4pm Monday to Saturday and 12:30–4pm on Sunday.
+quickAnswer: Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a two-minute walk from Place-d'Armes metro station on the Orange Line. Go between 9am and 10am, on a weekday or a Saturday, when it is quietest, and avoid weekend afternoons from 12pm to 4pm. Allow 45–60 minutes inside. It opens 9am–4pm Monday to Saturday and 12:30–4pm on Sunday.
 faq:
   - q: When is the quietest time to visit Notre-Dame Basilica of Montreal?
-    a: >-
-      Between 9am and 10am, on weekdays and on Saturdays. Avoid weekends from
-      12pm to 4pm, which is the busiest period. On Sunday, visitor hours
-      currently start at 12:30pm, so arrive right at opening.
+    a: Between 9am and 10am, on weekdays and on Saturdays. Avoid weekends from 12pm to 4pm, which is the busiest period. On Sunday, visitor hours start at 12:30pm, so arrive right at opening.
   - q: How do I get to Notre-Dame Basilica by metro?
-    a: >-
-      Take the Orange Line (Line 2) to Place-d'Armes station, then walk about
-      five minutes downhill to Place d'Armes. The basilica is at 110 Rue
-      Notre-Dame Ouest, on the south side of the square.
+    a: Take the Orange Line (Line 2) to Place-d'Armes station, then walk about five minutes downhill to Place d'Armes. The basilica is at 110 Rue Notre-Dame Ouest, on the south side of the square.
   - q: How long should I spend inside?
-    a: >-
-      About 45 minutes covers the nave, the stained-glass windows and the
-      Sacré-Cœur Chapel behind the altar. Allow longer if you join a guided tour
-      or want time to look at the Casavant organ.
+    a: About 45 minutes covers the nave, the stained-glass windows and the Sacré-Cœur Chapel behind the altar. Allow longer if you join a guided tour or want time to look at the Casavant organ.
   - q: Can I visit during mass?
-    a: >-
-      Sightseeing pauses during services. Worshippers attending mass are
-      welcome, but visitors should not tour the aisles or take photos while a
-      service is under way. Service times are listed on the official site.
+    a: Sightseeing pauses during services. Worshippers attending mass are welcome, but visitors should not tour the aisles or take photos while a service is under way. Service times are listed on the official site.
   - q: Is the AURA light show the same as a daytime visit?
-    a: >-
-      No. AURA is a separately ticketed evening light-and-sound show held inside
-      the basilica. Check the official site for show dates and tickets.
+    a: No. AURA is a separately ticketed evening light-and-sound show held inside the basilica. Check the official site for show dates and tickets.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-21'
@@ -138,9 +119,9 @@ Timing matters here more than at most churches. The basilica is calmest between 
 
 Try not to come between 12pm and 4pm on weekends. That is when the nave is fullest and the queue at the entrance is longest.
 
-Sunday needs extra care. Visitor hours currently start only at 12:30pm and run to 4pm, so the whole Sunday window sits inside the busiest stretch. If Sunday is your only free day, come right at 12:30.
+Sunday needs extra care. Visitor hours start only at 12:30pm and run to 4pm, so the whole Sunday window sits inside the busiest stretch. If Sunday is your only free day, come right at 12:30.
 
-At the moment the basilica opens to visitors 9am–4pm Monday to Saturday. It is a working church, so hours can change for funerals, weddings and holy days, and they also shift through the year. Check the official site for the week you are going.
+The basilica opens to visitors 9am–4pm Monday to Saturday. It is a working church, so hours can change for funerals, weddings and holy days, and they also shift through the year. Check the official site for the week you are going.
 
 Inside, 45 minutes covers the nave, the windows and the chapel. Add time if you join a guided tour.
 

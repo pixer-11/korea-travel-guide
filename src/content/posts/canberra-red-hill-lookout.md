@@ -112,7 +112,7 @@ Canberrans treat Red Hill as a backyard hill, not a sight. It's a workout first 
 - **Watch for kangaroos on the road** when you drive at dawn or dusk. That's when they cross.
 - **Take your rubbish down with you.** This is a nature reserve, not a park with staff clearing up.
 
-Google currently lists the lookout as open 24 hours. Road access and conditions can still change, so check the signs at the bottom of Red Hill Drive, especially after dark.
+Google lists the lookout as open 24 hours. Road access and conditions can still change, so check the signs at the bottom of Red Hill Drive, especially after dark.
 
 ## When the light is best
 

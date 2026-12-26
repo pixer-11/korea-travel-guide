@@ -65,18 +65,18 @@ place:
 tags:
   - "rotorua"
   - "night view"
-quickAnswer: "Redwoods Treewalk in Whakarewarewa, Rotorua, is a raised walkway of 28 suspension bridges strung between California redwoods more than 120 years old, a few minutes' drive from the city centre. At the moment it runs from 9am to 11pm (11:30pm on Saturdays), with lanterns lighting the route after dark. It's usually quietest on weekdays from 9am–10am or 9pm–11pm; on weekends, avoid 10am–8pm and go from 8pm instead."
+quickAnswer: Redwoods Treewalk in Whakarewarewa, Rotorua, is a raised walkway of 28 suspension bridges strung between California redwoods more than 120 years old, a few minutes' drive from the city centre. It runs from 9am to 11pm (11:30pm on Saturdays), with lanterns lighting the route after dark. It's usually quietest on weekdays from 9am–10am or 9pm–11pm; on weekends, avoid 10am–8pm and go from 8pm instead.
 faq:
-  - q: "When is the quietest time to visit Redwoods Treewalk?"
-    a: "On weekdays it's usually calmest from 9am–10am and from 9pm–11pm. On weekends, go from 8pm onwards and avoid 10am–8pm, the busiest stretch."
-  - q: "Is it better during the day or at night?"
-    a: "They're different experiences. By day you see the trees and the forest floor in detail. At night, lanterns light the redwoods and the route. Currently it stays open until 11pm, or 11:30pm on Saturdays."
-  - q: "How long does the walk take?"
-    a: "Most people cross all 28 bridges in about 30–45 minutes. Allow longer if you also want to walk the free ground-level tracks in Whakarewarewa Forest."
-  - q: "How do I get there from central Rotorua?"
-    a: "It's at 1 Tītokorangi Drive, Whakarewarewa, about 5 minutes' drive from the city centre, with parking at the forest entrance. You can also walk or cycle from town."
-  - q: "What else is nearby?"
-    a: "Te Puia and Whakarewarewa Living Māori Village are a short drive away. Tikitapu (Blue Lake) is out along Tarawera Road, and the forest's mountain bike trails start right beside the Treewalk."
+  - q: When is the quietest time to visit Redwoods Treewalk?
+    a: On weekdays it's usually calmest from 9am–10am and from 9pm–11pm. On weekends, go from 8pm onwards and avoid 10am–8pm, the busiest stretch.
+  - q: Is it better during the day or at night?
+    a: They're different experiences. By day you see the trees and the forest floor in detail. At night, lanterns light the redwoods and the route. It stays open until 11pm, or 11:30pm on Saturdays.
+  - q: How long does the walk take?
+    a: Most people cross all 28 bridges in about 30–45 minutes. Allow longer if you also want to walk the free ground-level tracks in Whakarewarewa Forest.
+  - q: How do I get there from central Rotorua?
+    a: It's at 1 Tītokorangi Drive, Whakarewarewa, about 5 minutes' drive from the city centre, with parking at the forest entrance. You can also walk or cycle from town.
+  - q: What else is nearby?
+    a: Te Puia and Whakarewarewa Living Māori Village are a short drive away. Tikitapu (Blue Lake) is out along Tarawera Road, and the forest's mountain bike trails start right beside the Treewalk.
 aiGenerated: true
 draft: false
 ---
@@ -91,7 +91,7 @@ There are 28 bridges. Each one flexes a little under your weight, and the deckin
 
 This is really two different walks. In daylight you're looking at bark texture, moss and the light coming through the canopy. After dark, lanterns hang from the trunks and give the forest a warm glow, and the bridges become the brightest things in the trees.
 
-Currently the gates open at 9am every day and close at 11pm, or 11:30pm on Saturdays. Those hours can change, so check the official site before a late visit. A night walk fits easily after dinner in town.
+The gates open at 9am every day and close at 11pm, or 11:30pm on Saturdays. Those hours can change, so check the official site before a late visit. A night walk fits easily after dinner in town.
 
 ## Beating the crowds on the bridges
 

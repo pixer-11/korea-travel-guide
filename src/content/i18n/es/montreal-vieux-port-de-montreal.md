@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-vieux-port-de-montreal
-srcHash: 'b2412210c6a5'
+srcHash: '6e91dd17d743'
 title: 'Vieux-Port de Montréal: guía de viaje de Montreal (4.7★)'
 description: 'El Vieux-Port de Montréal es la franja ribereña que bordea la Rue de la Commune, en el Viejo Montreal: unos 2 km de muelles, paseos y atracciones a orillas del San Lorenzo. 4.7★ (53,366 reseñas). Opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Vieux-Port de Montréal es la franja ribereña que bordea la Rue de la Commune, en el Viejo Montreal: unos 2 km de muelles, paseos y atracciones a orillas del San Lorenzo. La franja más tranquila es la de 7am–9am, todos los días, y entre semana también la de 10pm–11pm. Conviene evitar los fines de semana de 12pm–10pm, cuando hay más gente. Para llegar, tome la Línea Naranja hasta Champ-de-Mars o Place-d''Armes y baje a pie hasta el agua.'
@@ -49,7 +49,7 @@ El puerto goza de gran popularidad, y las multitudes llegan a horas previsibles.
 
 La franja más tranquila de cada día es la de 7am–9am. A primera hora el lugar luce especialmente: por los paseos solo pasan corredores y ciclistas, el río está en calma y el muelle de la Torre del Reloj se encuentra casi vacío. Entre semana, la franja de 10pm–11pm también es tranquila, ideal para pasear junto al puente iluminado después de cenar en el Viejo Montreal.
 
-Según Google, el recinto abre actualmente de 6am a medianoche. Las atracciones de los muelles tienen sus propios horarios de temporada, de modo que conviene consultar cada una antes de ir.
+Según Google, el recinto abre de 6am a medianoche. Las atracciones de los muelles tienen sus propios horarios de temporada, de modo que conviene consultar cada una antes de ir.
 
 ## Pagos, propinas y el saludo con «bonjour»
 

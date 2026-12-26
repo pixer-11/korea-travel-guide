@@ -36,7 +36,7 @@ Se trata de un lugar pensado tanto para las fotografías como para los cócteles
 
 Como Hi Stranger es un local nuevo, la información publicada en internet puede no coincidir con la realidad del momento. Antes de acercarse, conviene confirmar directamente con el bar estos tres puntos:
 
-- El horario de apertura actual (los bares recién inaugurados suelen ajustarlo durante los primeros meses)
+- El horario de apertura (los bares recién inaugurados suelen ajustarlo durante los primeros meses)
 - Si es necesario reservar o si se aceptan clientes sin reserva
 - Si existe algún código de vestimenta o consumo mínimo, sobre todo las noches de fin de semana
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-simbel-abu-simbel-temples
-srcHash: '9bc5d958a83d'
+srcHash: '2510cf70ed71'
 title: 'Templos de Abu Simbel: guía de viaje (4.8★)'
 description: En la localidad de Abu Simbel, a unos 280 km al sur de Asuán, los templos de Abu Simbel se alzan sobre la orilla occidental del lago Nasser. Con una valoración de 4.8★ (21,194 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: 'Los templos de Abu Simbel se alzan sobre la orilla occidental del lago Nasser, en la localidad del mismo nombre, a unos 280 km al sur de Asuán. Son dos templos excavados en la roca: uno está dedicado a Ramsés II y el otro a Nefertari. La mayoría de los visitantes necesita unas dos horas para recorrerlos. Entre semana, la franja más tranquila suele ser de 3pm a 5pm. Los fines de semana conviene evitar la llegada masiva de los convoyes, de 7am a 11am.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Entre semana, la franja más tranquila suele ser de 3pm a 5pm. Los fines de semana hay menos gente de 12pm a 5pm. Esos días conviene evitar la franja de 7am a 11am, cuando suelen llegar los convoyes turísticos de la mañana.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente, el recinto abre de 6am–5pm. El horario varía según la temporada y en algunos días festivos, por lo que le recomendamos consultar la web oficial antes del viaje.
+    a: El recinto abre de 6am–5pm. El horario varía según la temporada y en algunos días festivos, por lo que le recomendamos consultar la web oficial antes del viaje.
   - q: ¿Cuánto tiempo hay que dedicar a los templos?
     a: Calcule unas dos horas para recorrer sin prisas el Templo Mayor de Ramsés II y el Templo Menor de Nefertari. Si quiere bajar hasta la orilla del lago para contemplar el conjunto completo, necesitará algo más de tiempo.
   - q: ¿Cuándo se celebra el festival del sol?
@@ -58,7 +58,7 @@ Si busca rapidez, puede volar al aeropuerto de Abu Simbel, a poca distancia en c
 
 Los autobuses procedentes de Asuán marcan el ritmo de toda la jornada. Procure no llegar un fin de semana entre las 7am y las 11am. Es la hora punta habitual, y los grupos se agolpan ante la entrada del Templo Mayor.
 
-En la actualidad, el recinto abre de 6am–5pm. Como los horarios varían según la temporada, consulte en la web oficial los de este mes.
+El recinto abre de 6am–5pm. Como los horarios varían según la temporada, consulte en la web oficial los de este mes.
 
 - **Entre semana:** la franja más tranquila suele ser de 3pm–5pm, cuando los excursionistas ya han emprendido el regreso a Asuán.
 - **Fines de semana:** hay menos gente de 12pm a 5pm.

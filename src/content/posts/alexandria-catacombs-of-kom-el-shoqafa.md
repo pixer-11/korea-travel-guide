@@ -40,18 +40,18 @@ place:
 tags:
   - "alexandria"
   - "Catacombs of Kom El Shoqafa"
-quickAnswer: "The Catacombs of Kom el Shoqafa sit in Alexandria's Karmouz district, a short walk from Pompey's Pillar. They are a 2nd-century Roman burial complex cut into the rock, where Egyptian gods wear Roman armour. It currently opens 9am–4pm. Give it about an hour, and get there at opening, before the day-trip groups from Cairo arrive."
+quickAnswer: The Catacombs of Kom el Shoqafa sit in Alexandria's Karmouz district, a short walk from Pompey's Pillar. They are a 2nd-century Roman burial complex cut into the rock, where Egyptian gods wear Roman armour. It opens 9am–4pm. Give it about an hour, and get there at opening, before the day-trip groups from Cairo arrive.
 faq:
-  - q: "Where exactly are the Catacombs of Kom el Shoqafa?"
-    a: "They are in the Karmouz area southwest of central Alexandria, a short walk from Pompey's Pillar. The easiest way there is a taxi, Uber or Careem from Raml Station or the Corniche."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–4pm every day of the week. Hours at Egyptian antiquities sites shift through the year and on holidays, so check the official listing before you go."
-  - q: "How long should I spend there?"
-    a: "About an hour inside the catacombs. Allow another 45 minutes if you add Pompey's Pillar and the Serapeum next door."
-  - q: "What is the highlight inside?"
-    a: "The main tomb chamber. Anubis appears there in Roman military dress, and serpents wearing Egyptian crowns are carved beneath Medusa heads, a clear mix of Egyptian and Greco-Roman art."
-  - q: "Is it difficult to visit?"
-    a: "You have to go down a spiral staircase into humid, sometimes slippery chambers. Wear shoes with grip. The lowest, flooded level is closed."
+  - q: Where exactly are the Catacombs of Kom el Shoqafa?
+    a: They are in the Karmouz area southwest of central Alexandria, a short walk from Pompey's Pillar. The easiest way there is a taxi, Uber or Careem from Raml Station or the Corniche.
+  - q: What are the opening hours?
+    a: It opens 9am–4pm every day of the week. Hours at Egyptian antiquities sites shift through the year and on holidays, so check the official listing before you go.
+  - q: How long should I spend there?
+    a: About an hour inside the catacombs. Allow another 45 minutes if you add Pompey's Pillar and the Serapeum next door.
+  - q: What is the highlight inside?
+    a: The main tomb chamber. Anubis appears there in Roman military dress, and serpents wearing Egyptian crowns are carved beneath Medusa heads, a clear mix of Egyptian and Greco-Roman art.
+  - q: Is it difficult to visit?
+    a: You have to go down a spiral staircase into humid, sometimes slippery chambers. Wear shoes with grip. The lowest, flooded level is closed.
 aiGenerated: true
 draft: false
 ---
@@ -84,7 +84,7 @@ An hour covers the catacombs well. Add another 45 minutes for the Serapeum hill 
 - **Pay at the gate:** the current price is posted at the ticket window. Carry Egyptian pounds in small notes, since card machines are not something to count on.
 - **Check camera rules at the gate:** photography rules for the burial chambers have changed over the years.
 - **Guards offering a "special look":** a guard may wave you toward a niche or point out a carving with a torch. He will expect a small tip in cash afterwards. Accept or decline politely, and decide before you follow him.
-- **Timing:** at the moment the site opens 9am–4pm every day, but antiquities sites change their hours through the year and close on some holidays. Check the Ministry of Tourism and Antiquities listing for this month. Arrive by early afternoon so you are not rushed out at closing.
+- **Timing:** the site opens 9am–4pm every day, but antiquities sites change their hours through the year and close on some holidays. Check the Ministry of Tourism and Antiquities listing for this month. Arrive by early afternoon so you are not rushed out at closing.
 - **Beat the groups:** this is one of Alexandria's best-known sites, and many visitors come as part of Cairo day trips. Arriving right at opening usually puts you underground before the coaches arrive.
 
 Combine it with the Roman Amphitheatre at Kom el Dikka and the Bibliotheca Alexandrina, a short taxi ride north, and you have a full day of Greco-Roman Alexandria.

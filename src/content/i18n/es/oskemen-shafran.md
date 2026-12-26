@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: oskemen-shafran
-srcHash: 'c20748e2084c'
+srcHash: '989b4065c690'
 title: 'Shafran: dónde comer en Oskemen (4.5★)'
-description: Shafran es un restaurante de precio medio y con valoraciones constantemente buenas, situado en la calle Protozanov (Protozanov St 129/1) de Oskemen (Ust-Kamenogorsk), en el este de Kazajistán. Actualmente abre desde el mediodía hasta la 1am, y hasta las 2am los viernes y sábados.
-quickAnswer: En la calle Protozanov (Protozanov St 129/1) de Oskemen (Ust-Kamenogorsk), en el este de Kazajistán, se encuentra Shafran, un restaurante de precio medio cuyas valoraciones se mantienen constantemente altas. En la actualidad abre a mediodía y cierra a la 1am, salvo los viernes y sábados, cuando lo hace a las 2am. Los momentos más tranquilos suelen darse entre las 12pm y la 1pm y, de nuevo, entre las 10pm y las 11pm. En fin de semana conviene evitar la franja de 4pm–7pm.
+description: Shafran es un restaurante de precio medio y con valoraciones constantemente buenas, situado en la calle Protozanov (Protozanov St 129/1) de Oskemen (Ust-Kamenogorsk), en el este de Kazajistán. Abre desde el mediodía hasta la 1am, y hasta las 2am los viernes y sábados.
+quickAnswer: En la calle Protozanov (Protozanov St 129/1) de Oskemen (Ust-Kamenogorsk), en el este de Kazajistán, se encuentra Shafran, un restaurante de precio medio cuyas valoraciones se mantienen constantemente altas. Abre a mediodía y cierra a la 1am, salvo los viernes y sábados, cuando lo hace a las 2am. Los momentos más tranquilos suelen darse entre las 12pm y la 1pm y, de nuevo, entre las 10pm y las 11pm. En fin de semana conviene evitar la franja de 4pm–7pm.
 faq:
   - q: ¿Cuál es el mejor momento para ir a Shafran sin aglomeraciones?
     a: Tanto entre semana como en fin de semana, las horas más tranquilas suelen ser de 12pm a 1pm y de 10pm a 11pm. Procure no llegar un fin de semana entre las 4pm y las 7pm, que es cuando hay más gente.
   - q: ¿Qué horario tiene Shafran?
-    a: Por ahora abre todos los días a mediodía y cierra a la 1am; los viernes y sábados, a las 2am. Si piensa ir en un día festivo, compruebe antes el horario en Google Maps o en 2GIS.
+    a: Abre todos los días a mediodía y cierra a la 1am; los viernes y sábados, a las 2am. Si piensa ir en un día festivo, compruebe antes el horario en Google Maps o en 2GIS.
   - q: ¿Cómo se llega a Shafran en Oskemen?
     a: Busque Protozanov St 129/1 en 2GIS o pida un taxi por Yandex Go. Al conductor, indíquele el número completo del edificio, con el «/1» incluido.
   - q: ¿Hay carta en inglés? ¿Se puede pagar con tarjeta?
@@ -26,7 +26,7 @@ Pocos visitantes lo conocen. A Oskemen llegan escasos viajeros internacionales, 
 
 ## Cuándo reservar mesa
 
-El horario es amplio. Hoy por hoy, Shafran abre todos los días a mediodía y cierra a la 1am, aunque los viernes y sábados alarga hasta las 2am. Como los horarios pueden variar, consulte Google Maps o 2GIS antes de ir en un día festivo.
+El horario es amplio. Shafran abre todos los días a mediodía y cierra a la 1am, aunque los viernes y sábados alarga hasta las 2am. Como los horarios pueden variar, consulte Google Maps o 2GIS antes de ir en un día festivo.
 
 Según la previsión habitual de afluencia:
 

@@ -37,18 +37,18 @@ place:
 tags:
   - "calgary"
   - "museum"
-quickAnswer: "Studio Bell, home of the National Music Centre, stands at 850 4 St. SE in Calgary's East Village. It is a museum of Canadian music with collections you can play as well as look at. It currently opens 10am–5pm every day, but museum hours change, so check the official site before you go, then plan on two to three hours."
+quickAnswer: Studio Bell, home of the National Music Centre, stands at 850 4 St. SE in Calgary's East Village. It is a museum of Canadian music with collections you can play as well as look at. It opens 10am–5pm every day, but museum hours change, so check the official site before you go, then plan on two to three hours.
 faq:
-  - q: "How do I get to Studio Bell by transit?"
-    a: "Take the CTrain Red or Blue line to City Hall / Bow Valley College station on 7 Avenue SE. From there it is a short walk south and east into East Village, to 850 4 St. SE."
-  - q: "How long should I spend at Studio Bell?"
-    a: "Plan on two to three hours. That covers the five floors, the hall of fame galleries and time in the hands-on instrument zones."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–5pm every day of the week. Museum hours can change by season and on holidays, so check the official National Music Centre site before you go."
-  - q: "Can you actually play the instruments?"
-    a: "Yes. The hands-on instrument areas let you try drums, keyboards and guitars, and there are booths where you can test your voice. Visitors take turns at each station."
-  - q: "What else is nearby?"
-    a: "Calgary Central Library, the Bow River RiverWalk and St. Patrick's Island are all within walking distance in East Village. Stampede Park is just to the south."
+  - q: How do I get to Studio Bell by transit?
+    a: Take the CTrain Red or Blue line to City Hall / Bow Valley College station on 7 Avenue SE. From there it is a short walk south and east into East Village, to 850 4 St. SE.
+  - q: How long should I spend at Studio Bell?
+    a: Plan on two to three hours. That covers the five floors, the hall of fame galleries and time in the hands-on instrument zones.
+  - q: What are the opening hours?
+    a: It opens 10am–5pm every day of the week. Museum hours can change by season and on holidays, so check the official National Music Centre site before you go.
+  - q: Can you actually play the instruments?
+    a: Yes. The hands-on instrument areas let you try drums, keyboards and guitars, and there are booths where you can test your voice. Visitors take turns at each station.
+  - q: What else is nearby?
+    a: Calgary Central Library, the Bow River RiverWalk and St. Patrick's Island are all within walking distance in East Village. Stampede Park is just to the south.
 aiGenerated: true
 draft: false
 ---
@@ -80,7 +80,7 @@ The hands-on rooms are the reason to come, so treat them that way.
 - **Use headphones where provided.** Several stations are set up for private listening.
 - **Check the event calendar.** Concerts and talks happen in the performance spaces. Evening music at the King Eddy runs separately from museum hours, so confirm times before you go.
 
-At the moment the museum opens 10am–5pm all week, with no short days. Arrive by early afternoon at the latest. A late start means hurrying past the parts you came to play.
+The museum opens 10am–5pm all week, with no short days. Arrive by early afternoon at the latest. A late start means hurrying past the parts you came to play.
 
 ## Getting there and the blocks around it
 

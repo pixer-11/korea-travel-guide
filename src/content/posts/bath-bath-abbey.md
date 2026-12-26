@@ -57,37 +57,18 @@ place:
 tags:
   - bath
   - historic site
-quickAnswer: >-
-  Bath Abbey stands in Abbey Churchyard in central Bath, beside the Roman Baths.
-  It is a late medieval church with stone fan vaulting, a Victorian Gothic
-  interior by Sir George Gilbert Scott, and tower tours up to the roof. It is
-  calmest between 10am and 11am. Avoid weekend afternoons from 1pm–6pm, and
-  remember Sunday visiting is currently limited to 1–3:30pm.
+quickAnswer: Bath Abbey stands in Abbey Churchyard in central Bath, beside the Roman Baths. It is a late medieval church with stone fan vaulting, a Victorian Gothic interior by Sir George Gilbert Scott, and tower tours up to the roof. It is calmest between 10am and 11am. Avoid weekend afternoons from 1pm–6pm, and remember Sunday visiting is limited to 1–3:30pm.
 faq:
   - q: When is the quietest time to visit Bath Abbey?
-    a: >-
-      Between 10am and 11am, on weekdays and on weekends. Avoid weekend
-      afternoons from 1pm to 6pm, which are the busiest hours. On Sunday the
-      abbey currently opens only from 1pm to 3:30pm, so Saturday is the only
-      weekend day with a quiet morning.
+    a: Between 10am and 11am, on weekdays and on weekends. Avoid weekend afternoons from 1pm to 6pm, which are the busiest hours. On Sunday the abbey opens only from 1pm to 3:30pm, so Saturday is the only weekend day with a quiet morning.
   - q: How do I get to Bath Abbey from the train station?
-    a: >-
-      Bath Spa station is about a ten-minute walk north through the pedestrian
-      centre. The abbey is in Abbey Churchyard, next to the Roman Baths and the
-      Pump Room.
+    a: Bath Spa station is about a ten-minute walk north through the pedestrian centre. The abbey is in Abbey Churchyard, next to the Roman Baths and the Pump Room.
   - q: Do I need to book the tower tour?
-    a: >-
-      Yes, booking ahead is wise. Tours are guided with limited places and often
-      sell out on weekends. The climb is on narrow spiral stairs with no lift.
-      Book, and check the current price, on the abbey's official website.
+    a: Yes, booking ahead is wise. Tours are guided with limited places and often sell out on weekends. The climb is on narrow spiral stairs with no lift. Book, and check the current price, on the abbey's official website.
   - q: How long should I spend at Bath Abbey?
-    a: >-
-      Allow 45 minutes to an hour for the interior, the fan vaulting and the
-      memorials. Add the length of the tower tour if you've booked one.
+    a: Allow 45 minutes to an hour for the interior, the fan vaulting and the memorials. Add the length of the tower tour if you've booked one.
   - q: What is near Bath Abbey?
-    a: >-
-      The Roman Baths and the Pump Room share the same square. Pulteney Bridge,
-      Parade Gardens and the River Avon are a few minutes' walk east.
+    a: The Roman Baths and the Pump Room share the same square. Pulteney Bridge, Parade Gardens and the River Avon are a few minutes' walk east.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-29'
@@ -124,7 +105,7 @@ The steps are narrow and steep, and there's no lift. Places are limited, and tou
 
 Bath Abbey is one of the busiest sights in a very busy city, and the crowd pattern is clear. It is calmest between 10am and 11am, on weekdays and on Saturdays alike. Try not to arrive on a weekend between 1pm and 6pm; that's when the nave fills and the churchyard turns into a queue.
 
-At the moment, visiting runs 10am–5pm Monday to Friday and 10am–6pm on Saturday. On Sunday it is only 1–3:30pm, so the quiet morning slot doesn't exist that day.
+Visiting runs 10am–5pm Monday to Friday and 10am–6pm on Saturday. On Sunday it is only 1–3:30pm, so the quiet morning slot doesn't exist that day.
 
 This is a working church. Hours shift through the year and around services, festivals and events, so check the official site for this month's times before you set out. Allow 45 minutes to an hour for the interior. Add the tower tour on top if you've booked one.
 

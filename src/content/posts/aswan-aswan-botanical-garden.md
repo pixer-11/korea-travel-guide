@@ -60,18 +60,18 @@ place:
 tags:
   - "aswan"
   - "hidden gem"
-quickAnswer: "Aswan Botanical Garden covers Kitchener's Island, which sits in the Nile just west of Elephantine Island in Aswan. You can only get there by boat: a felucca or motorboat from the Corniche, or a short hop from Elephantine. At the moment it opens 8am to 5pm. It is calmest from 8am to 11am on weekdays and 8am to 9am at weekends, so set off early."
+quickAnswer: 'Aswan Botanical Garden covers Kitchener''s Island, which sits in the Nile just west of Elephantine Island in Aswan. You can only get there by boat: a felucca or motorboat from the Corniche, or a short hop from Elephantine. It opens 8am to 5pm. It is calmest from 8am to 11am on weekdays and 8am to 9am at weekends, so set off early.'
 faq:
-  - q: "How do I get to Aswan Botanical Garden?"
-    a: "It covers Kitchener's Island in the Nile, so you have to arrive by boat. Hire a felucca or motorboat on the Aswan Corniche, or make the short crossing from Elephantine Island. Before you board, agree the fare, how long the captain will wait and any other stops."
-  - q: "When is the quietest time to visit?"
-    a: "It's usually quietest from 8am to 11am on weekdays and from 8am to 9am at weekends. Try not to arrive between 9am and 11am, or between 2pm and 5pm, on weekends, because those are the usual busy periods."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 8am to 5pm every day. Hours can change with the seasons and on holidays, so check the current times before planning a late-afternoon visit."
-  - q: "How long should I spend there?"
-    a: "Allow one to two hours on the island, plus the boat crossing each way. Give yourself more time if you're going by felucca and the wind is light."
-  - q: "What else can I combine it with nearby?"
-    a: "Elephantine Island is right next door. The Tombs of the Nobles at Qubbet el-Hawa, the Aga Khan Mausoleum and the Monastery of St Simeon are all on the west bank, and one boat trip can link them up. The Nubian Museum is back on the east bank."
+  - q: How do I get to Aswan Botanical Garden?
+    a: It covers Kitchener's Island in the Nile, so you have to arrive by boat. Hire a felucca or motorboat on the Aswan Corniche, or make the short crossing from Elephantine Island. Before you board, agree the fare, how long the captain will wait and any other stops.
+  - q: When is the quietest time to visit?
+    a: It's usually quietest from 8am to 11am on weekdays and from 8am to 9am at weekends. Try not to arrive between 9am and 11am, or between 2pm and 5pm, on weekends, because those are the usual busy periods.
+  - q: What are the opening hours?
+    a: It opens 8am to 5pm every day. Hours can change with the seasons and on holidays, so check the current times before planning a late-afternoon visit.
+  - q: How long should I spend there?
+    a: Allow one to two hours on the island, plus the boat crossing each way. Give yourself more time if you're going by felucca and the wind is light.
+  - q: What else can I combine it with nearby?
+    a: Elephantine Island is right next door. The Tombs of the Nobles at Qubbet el-Hawa, the Aga Khan Mausoleum and the Monastery of St Simeon are all on the west bank, and one boat trip can link them up. The Nubian Museum is back on the east bank.
 aiGenerated: true
 draft: false
 ---
@@ -112,7 +112,7 @@ You'll share the island. It's a well-known stop on Aswan sightseeing itineraries
 
 It's quietest from 8am to 11am on weekdays. At weekends, the calm hour is 8am to 9am. Try not to land between 9am and 11am, or between 2pm and 5pm, on a weekend. Those are the usual busy windows, with groups crowding the main avenue and the landing.
 
-Going early also makes sense for comfort. Aswan heats up quickly, and the morning light across the river is softer for photos. At the moment the garden opens 8am to 5pm every day. Gardens shift their hours with the seasons and on holidays, though, so check the current times before you book a boat for late afternoon.
+Going early also makes sense for comfort. Aswan heats up quickly, and the morning light across the river is softer for photos. The garden opens 8am to 5pm every day. Gardens shift their hours with the seasons and on holidays, though, so check the current times before you book a boat for late afternoon.
 
 ## Moving through the garden like you belong
 

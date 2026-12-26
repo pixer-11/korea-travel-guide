@@ -66,16 +66,16 @@ tags:
   - "night view"
 quickAnswer: "Puncak Waringin is a hilltop viewpoint just above the harbour in Labuan Bajo, looking west over moored boats and the islands toward Komodo National Park. Sunset is the big draw, but weekend evenings from 5pm–11pm are the busiest. For space and clear morning light, go between 7am–12pm on a weekend."
 faq:
-  - q: "When is the quietest time to visit Puncak Waringin?"
-    a: "Weekend mornings between 7am and 12pm are the quietest. Weekend evenings from 5pm to 11pm are the busiest, because that's when visitors come for sunset and stay after dark."
-  - q: "How do I get to Puncak Waringin from Labuan Bajo harbour?"
-    a: "It's on the hill directly above the harbour and the waterfront road. You can walk up the steep streets in a few minutes, take an ojek (motorbike taxi) from the waterfront, or ask a hotel driver for Puncak Waringin."
-  - q: "Is Puncak Waringin open at night?"
-    a: "Google currently lists it as open 24 hours. As it's an outdoor public space, check locally before a very late visit, and bring a torch for the walk down after sunset."
-  - q: "How long should I spend there?"
-    a: "30 minutes to an hour covers the view. For sunset, add time to arrive early and get a spot at the railing before the evening crowd."
-  - q: "What can I combine it with nearby?"
-    a: "After sunset, walk down to the Kampung Ujung seafood stalls on the waterfront for dinner. Goa Batu Cermin cave is on the eastern side of town, and Bukit Sylvia and Bukit Amelia are other sunset viewpoints further out."
+  - q: When is the quietest time to visit Puncak Waringin?
+    a: Weekend mornings between 7am and 12pm are the quietest. Weekend evenings from 5pm to 11pm are the busiest, because that's when visitors come for sunset and stay after dark.
+  - q: How do I get to Puncak Waringin from Labuan Bajo harbour?
+    a: It's on the hill directly above the harbour and the waterfront road. You can walk up the steep streets in a few minutes, take an ojek (motorbike taxi) from the waterfront, or ask a hotel driver for Puncak Waringin.
+  - q: Is Puncak Waringin open at night?
+    a: Google lists it as open 24 hours. As it's an outdoor public space, check locally before a very late visit, and bring a torch for the walk down after sunset.
+  - q: How long should I spend there?
+    a: 30 minutes to an hour covers the view. For sunset, add time to arrive early and get a spot at the railing before the evening crowd.
+  - q: What can I combine it with nearby?
+    a: After sunset, walk down to the Kampung Ujung seafood stalls on the waterfront for dinner. Goa Batu Cermin cave is on the eastern side of town, and Bukit Sylvia and Bukit Amelia are other sunset viewpoints further out.
 aiGenerated: true
 draft: false
 ---
@@ -99,7 +99,7 @@ Once at the top, you can see everything worth seeing from the paved viewing area
 
 ## The 7am hill and the 5pm hill
 
-The place feels different depending on the hour. Google currently lists it as open 24 hours, so timing is up to you. Since it's an outdoor public space, it's still worth checking locally before a very late or very early visit.
+The place feels different depending on the hour. Google lists it as open 24 hours, so timing is up to you. Since it's an outdoor public space, it's still worth checking locally before a very late or very early visit.
 
 **Weekend evenings are when it fills up.** The busiest stretch is 5pm–11pm, as visitors gather for sunset and stay on after dark. If you want a good spot at the railing for golden hour, get there well before 5pm. Otherwise expect to look over other people's shoulders and phones.
 

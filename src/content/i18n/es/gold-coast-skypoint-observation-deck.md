@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-skypoint-observation-deck
-srcHash: 'd5b07c95e9e1'
+srcHash: '23e0fdab2d66'
 title: 'Mirador SkyPoint: guía de viaje de la Gold Coast (4.5★)'
 description: 'En la planta 77 del edificio Q1 de Surfers Paradise, a unos 230m sobre la Gold Coast, el mirador SkyPoint cuenta con cafetería y bar, además de ambiente nocturno los fines de semana. 4.5★ (13,325 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la planta 77 del edificio Q1 de Surfers Paradise, a unos 230m sobre la Gold Coast, se encuentra el mirador SkyPoint (SkyPoint Observation Deck), que alberga una cafetería y un bar y se anima por las noches los fines de semana. Entre semana, la franja más tranquila va de 8am a 9am. Los fines de semana hay mucha gente de 11am a 9pm, así que, si quiere tener sitio junto a los ventanales, lo mejor es ir temprano un día laborable.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al mirador SkyPoint?
     a: Tome el tranvía G:link hasta la estación Cavill Avenue. Desde allí hay un breve paseo a pie hasta el edificio Q1, situado en 9 Hamilton Avenue, en Surfers Paradise, a una manzana de la playa.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 7:30am a 9pm. Como el horario varía según la temporada y en días festivos, conviene consultar en la web oficial de SkyPoint el de este mes.
+    a: Abre todos los días de 7:30am a 9pm. Como el horario varía según la temporada y en días festivos, conviene consultar en la web oficial de SkyPoint el de este mes.
   - q: ¿Cuánto tiempo conviene dedicar a SkyPoint?
     a: Para recorrer todos los lados del mirador, calcule entre 45 minutos y una hora. Si además le apetece tomar un café o una copa en la cafetería-bar, añada otra hora.
   - q: ¿Hay alguna opción más emocionante que el mirador?
@@ -37,7 +37,7 @@ Para verlo todo con calma, cuente con entre 45 minutos y una hora; si se sienta 
 
 ## Por la mañana, al atardecer o de noche
 
-Actualmente abre todos los días a las 7:30am y cierra a las 9pm. Los miradores suelen modificar su horario según la temporada y en algunos festivos, así que antes de organizarse consulte en la web oficial de SkyPoint el horario de este mes.
+Abre todos los días a las 7:30am y cierra a las 9pm. Los miradores suelen modificar su horario según la temporada y en algunos festivos, así que antes de organizarse consulte en la web oficial de SkyPoint el horario de este mes.
 
 Por la mañana, la luz baña la playa y el lado del océano, ideal para fotografiar hacia el este. A última hora de la tarde, el protagonismo pasa al interior, tras cuyas montañas se pone el sol. Cuando anochece se iluminan las hileras de torres de Surfers y Broadbeach. Los fines de semana, la zona del bar se convierte en local nocturno, algo por lo que el mirador es conocido.
 

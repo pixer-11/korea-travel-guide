@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kochi-hill-palace
-srcHash: '6474f717ead0'
+srcHash: '4e623074c580'
 title: 'Hill Palace: guía de viaje de Kochi (4.4★)'
 description: 'Antigua sede de la familia real de Cochín, el Hill Palace de Thrippunithura (Kochi) alberga hoy el mayor museo arqueológico de Kerala, con galerías y jardines en lo alto de una colina. 4.4★ (22,318 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de una colina de Thrippunithura, en Kochi, se alza el Hill Palace. Fue la sede de la familia real de Cochín y hoy acoge el mayor museo arqueológico de Kerala, con galerías y jardines paisajísticos. Actualmente cierra los lunes y abre de martes a domingo de 9:00 AM a 12:30 PM y de 2:00 a 4:30 PM. Los fines de semana registran la mayor afluencia de 9am a 12pm y de 2pm a 4pm, así que conviene ir entre semana siempre que sea posible.
+quickAnswer: En lo alto de una colina de Thrippunithura, en Kochi, se alza el Hill Palace. Fue la sede de la familia real de Cochín y hoy acoge el mayor museo arqueológico de Kerala, con galerías y jardines paisajísticos. Cierra los lunes y abre de martes a domingo de 9:00 AM a 12:30 PM y de 2:00 a 4:30 PM. Los fines de semana registran la mayor afluencia de 9am a 12pm y de 2pm a 4pm, así que conviene ir entre semana siempre que sea posible.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Hill Palace?
     a: Lo más recomendable es ir entre semana, de martes a viernes. Los fines de semana la afluencia alcanza su punto máximo de 9am a 12pm y de 2pm a 4pm. Si solo puede ir en fin de semana, la última media hora de cada turno (de 12pm a 12:30pm y de 4pm a 4:30pm) queda fuera de esas franjas concurridas.
   - q: ¿Abre el Hill Palace los lunes?
-    a: No. Por ahora cierra los lunes. De martes a domingo abre de 9:00 AM a 12:30 PM y de 2:00 a 4:30 PM, con cierre al mediodía. Como el horario puede variar según la temporada y en días festivos, conviene comprobarlo antes del viaje.
+    a: No. Cierra los lunes. De martes a domingo abre de 9:00 AM a 12:30 PM y de 2:00 a 4:30 PM, con cierre al mediodía. Como el horario puede variar según la temporada y en días festivos, conviene comprobarlo antes del viaje.
   - q: ¿Cuánto tiempo conviene dedicar al Hill Palace?
     a: Las galerías requieren unos 90 minutos. Si además quiere pasear por los jardines y el parque de ciervos, cuente con una hora más. Dado que el recinto cierra a mediodía, lo mejor es organizar toda la visita dentro del turno de mañana o del de tarde.
   - q: ¿Cómo se llega al Hill Palace desde Ernakulam o Fort Kochi?
@@ -46,7 +46,7 @@ Los jardines merecen su propio tiempo. Tras los aproximadamente 90 minutos que r
 
 ## Cómo sortear el cierre del mediodía
 
-Nada sorprende tanto a los visitantes como el horario. Actualmente el palacio abre en dos turnos, de martes a domingo: de 9:00 AM a 12:30 PM y de 2:00 a 4:30 PM. Por ahora, los lunes permanece cerrado. Quien llegue a las 12:15 tendrá que volver a bajar la escalinata poco después de haber alcanzado la cima.
+Nada sorprende tanto a los visitantes como el horario. El palacio abre en dos turnos, de martes a domingo: de 9:00 AM a 12:30 PM y de 2:00 a 4:30 PM. Los lunes permanece cerrado. Quien llegue a las 12:15 tendrá que volver a bajar la escalinata poco después de haber alcanzado la cima.
 
 Lo más sencillo es llegar a las 9:00 AM y aprovechar toda la mañana. También puede presentarse a las 2:00 PM y quedarse hasta el cierre. Salvo que se aloje cerca, no intente combinar ambos turnos con una comida en otro lugar.
 

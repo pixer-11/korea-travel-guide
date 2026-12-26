@@ -44,38 +44,18 @@ place:
 tags:
   - salta
   - top attraction
-quickAnswer: >-
-  San Bernardo's Hill (Cerro San Bernardo) rises straight out of eastern Salta,
-  and you can reach the summit viewpoint by cable car from Parque San Martín or
-  by a long stone stairway that starts behind the Güemes Monument. Plan on 2–3
-  hours: ride up, spend an hour at the top, walk down. The site currently lists
-  9:00 AM – 7:00 PM daily, but check the cable car's own hours before you go
-  because they can change through the year.
+quickAnswer: 'San Bernardo''s Hill (Cerro San Bernardo) rises straight out of eastern Salta, and you can reach the summit viewpoint by cable car from Parque San Martín or by a long stone stairway that starts behind the Güemes Monument. Plan on 2–3 hours: ride up, spend an hour at the top, walk down. The site lists 9:00 AM – 7:00 PM daily, but check the cable car''s own hours before you go because they can change through the year.'
 faq:
   - q: How do I get to the top of San Bernardo's Hill?
-    a: >-
-      Take the cable car from Parque San Martín on Avenida Hipólito Yrigoyen, or
-      climb the stairway that starts behind the Güemes Monument at the top of
-      Paseo Güemes. A paved road also lets taxis drive to the summit.
+    a: Take the cable car from Parque San Martín on Avenida Hipólito Yrigoyen, or climb the stairway that starts behind the Güemes Monument at the top of Paseo Güemes. A paved road also lets taxis drive to the summit.
   - q: How long does the stair climb take?
-    a: >-
-      Most people need 45 minutes to an hour to climb more than a thousand
-      steps. The altitude makes it harder than it looks. Walking down is quicker
-      but hard on the knees.
+    a: Most people need 45 minutes to an hour to climb more than a thousand steps. The altitude makes it harder than it looks. Walking down is quicker but hard on the knees.
   - q: How much time should I set aside for the visit?
-    a: >-
-      Allow 2–3 hours: the ride or climb up, an hour at the summit lookouts,
-      gardens and café, and the walk down.
+    a: 'Allow 2–3 hours: the ride or climb up, an hour at the summit lookouts, gardens and café, and the walk down.'
   - q: What are the opening hours?
-    a: >-
-      It is currently listed as 9:00 AM – 7:00 PM daily. Cable car and summit
-      hours can change with the season, so confirm on the official site or at
-      the base station before you go.
+    a: It is listed as 9:00 AM – 7:00 PM daily. Cable car and summit hours can change with the season, so confirm on the official site or at the base station before you go.
   - q: What else is nearby?
-    a: >-
-      Parque San Martín sits at the cable car base. Plaza 9 de Julio, the
-      cathedral and the Museo de Arqueología de Alta Montaña are about a
-      20-minute walk west along Paseo Güemes.
+    a: Parque San Martín sits at the cable car base. Plaza 9 de Julio, the cathedral and the Museo de Arqueología de Alta Montaña are about a 20-minute walk west along Paseo Güemes.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

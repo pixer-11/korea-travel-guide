@@ -52,18 +52,18 @@ place:
 tags:
   - "tigre"
   - "Puerto de Frutos"
-quickAnswer: "Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the Mitre train. At the moment it opens 10am–6pm on weekdays and 10am–8pm on weekends. Come between 10am and 12pm on a weekday, because from 12pm to 8pm on weekends it fills right up."
+quickAnswer: Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the Mitre train. It opens 10am–6pm on weekdays and 10am–8pm on weekends. Come between 10am and 12pm on a weekday, because from 12pm to 8pm on weekends it fills right up.
 faq:
-  - q: "When is the quietest time to visit Puerto de Frutos?"
-    a: "Weekdays from 10am to 12pm are the quietest. The busiest time is 12pm–8pm on weekends, so avoid that window if you can."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–6pm Monday to Friday and 10am–8pm on Saturday and Sunday. Check before you go, as individual stalls keep their own hours."
-  - q: "How do I get to Puerto de Frutos from Buenos Aires?"
-    a: "Take the Mitre line from Retiro to Tigre (about an hour), then walk around 15 minutes to Sarmiento 160. The Tren de la Costa to Delta station is a slower, more scenic alternative."
-  - q: "How long should I spend there?"
-    a: "Allow 1.5–3 hours for the market. Make it a full day by adding a delta boat ride from the Estación Fluvial or a visit to Museo de Arte Tigre."
-  - q: "What is the market best known for?"
-    a: "Wicker and cane furniture and baskets made in the delta, plus wooden goods, mate gourds, leather, home décor and edible souvenirs such as jams and alfajores."
+  - q: When is the quietest time to visit Puerto de Frutos?
+    a: Weekdays from 10am to 12pm are the quietest. The busiest time is 12pm–8pm on weekends, so avoid that window if you can.
+  - q: What are the opening hours?
+    a: It opens 10am–6pm Monday to Friday and 10am–8pm on Saturday and Sunday. Check before you go, as individual stalls keep their own hours.
+  - q: How do I get to Puerto de Frutos from Buenos Aires?
+    a: Take the Mitre line from Retiro to Tigre (about an hour), then walk around 15 minutes to Sarmiento 160. The Tren de la Costa to Delta station is a slower, more scenic alternative.
+  - q: How long should I spend there?
+    a: Allow 1.5–3 hours for the market. Make it a full day by adding a delta boat ride from the Estación Fluvial or a visit to Museo de Arte Tigre.
+  - q: What is the market best known for?
+    a: Wicker and cane furniture and baskets made in the delta, plus wooden goods, mate gourds, leather, home décor and edible souvenirs such as jams and alfajores.
 aiGenerated: true
 draft: false
 ---

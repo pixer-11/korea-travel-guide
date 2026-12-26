@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bath-bath-abbey
-srcHash: '706377c9cc1f'
+srcHash: 'd650316e9e5f'
 title: 'Abadía de Bath: guía de viaje (4.6★)'
 description: Junto a las termas romanas, en pleno centro de Bath, se alza la abadía, en Abbey Churchyard. Con 4.6★ (7,498 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En pleno centro de Bath, en la plaza de Abbey Churchyard y junto a las termas romanas (Roman Baths), se levanta la abadía. Esta iglesia de finales de la Edad Media conserva bóvedas de abanico en piedra y un interior neogótico victoriano obra de sir George Gilbert Scott. Además, ofrece visitas guiadas a la torre que llegan hasta el tejado. La franja más tranquila va de 10am a 11am. Conviene evitar las tardes de fin de semana, de 1pm a 6pm, y tener presente que los domingos solo se puede visitar, por ahora, de 1 a 3:30pm.
+quickAnswer: En pleno centro de Bath, en la plaza de Abbey Churchyard y junto a las termas romanas (Roman Baths), se levanta la abadía. Esta iglesia de finales de la Edad Media conserva bóvedas de abanico en piedra y un interior neogótico victoriano obra de sir George Gilbert Scott. Además, ofrece visitas guiadas a la torre que llegan hasta el tejado. La franja más tranquila va de 10am a 11am. Conviene evitar las tardes de fin de semana, de 1pm a 6pm, y tener presente que los domingos solo se puede visitar de 1 a 3:30pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la abadía de Bath?
-    a: La franja de 10am a 11am, tanto entre semana como en fin de semana. Las horas de mayor afluencia son las de las tardes de fin de semana, de 1pm a 6pm, así que conviene evitarlas. Como actualmente los domingos solo abre de 1pm a 3:30pm, el sábado es el único día del fin de semana con una mañana tranquila.
+    a: La franja de 10am a 11am, tanto entre semana como en fin de semana. Las horas de mayor afluencia son las de las tardes de fin de semana, de 1pm a 6pm, así que conviene evitarlas. Como los domingos solo abre de 1pm a 3:30pm, el sábado es el único día del fin de semana con una mañana tranquila.
   - q: ¿Cómo se llega a la abadía de Bath desde la estación de tren?
     a: Desde la estación de Bath Spa hay unos diez minutos a pie hacia el norte, cruzando el centro peatonal. La abadía se encuentra en Abbey Churchyard, junto a las termas romanas y el Pump Room.
   - q: ¿Hay que reservar la visita a la torre?
@@ -49,7 +49,7 @@ Los peldaños son estrechos y empinados, y no hay ascensor. Las plazas son limit
 
 La abadía es uno de los monumentos más concurridos de una ciudad ya de por sí muy visitada, y la afluencia sigue una pauta clara. Entre semana y también los sábados, la franja más tranquila va de 10am a 11am. Procure no llegar en fin de semana entre 1pm y 6pm: a esas horas la nave se llena y en la plaza se forman colas.
 
-Actualmente se puede visitar de lunes a viernes de 10am a 5pm y los sábados de 10am a 6pm. Los domingos el horario se reduce a la franja de 1 a 3:30pm, de modo que ese día no existe la tranquilidad de primera hora de la mañana.
+Se puede visitar de lunes a viernes de 10am a 5pm y los sábados de 10am a 6pm. Los domingos el horario se reduce a la franja de 1 a 3:30pm, de modo que ese día no existe la tranquilidad de primera hora de la mañana.
 
 Se trata de una iglesia en activo. Los horarios varían a lo largo del año y en función de los oficios, las festividades y los actos programados, así que antes de salir compruebe en la web oficial los de este mes. Para el interior, calcule entre 45 minutos y una hora. Si ha reservado la visita a la torre, súmele su duración.
 

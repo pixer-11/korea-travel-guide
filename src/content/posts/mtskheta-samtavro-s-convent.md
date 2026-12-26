@@ -39,41 +39,18 @@ place:
 tags:
   - mtskheta
   - Samtavro Monastery
-quickAnswer: >-
-  Samtavro's Convent sits in the northern part of Mtskheta, a short walk up from
-  Svetitskhoveli Cathedral. It's an active nunnery where you'll find the tombs
-  of King Mirian III and Queen Nana, the small church linked to Saint Nino, and
-  the grave of the revered monk Saint Gabriel. Plan on 45–90 minutes. Google
-  currently lists it open 9am–7pm, and you need to dress modestly to go in.
+quickAnswer: Samtavro's Convent sits in the northern part of Mtskheta, a short walk up from Svetitskhoveli Cathedral. It's an active nunnery where you'll find the tombs of King Mirian III and Queen Nana, the small church linked to Saint Nino, and the grave of the revered monk Saint Gabriel. Plan on 45–90 minutes. Google lists it open 9am–7pm, and you need to dress modestly to go in.
 faq:
   - q: How do I get to Samtavro's Convent from Tbilisi?
-    a: >-
-      Take a marshrutka (minibus) from Didube bus station, next to Didube metro
-      on Line 1, to Mtskheta. Mtskheta is about 20 km north of Tbilisi. From the
-      town centre near Svetitskhoveli Cathedral, it's a 10–15 minute walk north
-      to the convent. A taxi or a day tour also works if you want to add Jvari
-      Monastery.
+    a: Take a marshrutka (minibus) from Didube bus station, next to Didube metro on Line 1, to Mtskheta. Mtskheta is about 20 km north of Tbilisi. From the town centre near Svetitskhoveli Cathedral, it's a 10–15 minute walk north to the convent. A taxi or a day tour also works if you want to add Jvari Monastery.
   - q: What are the opening hours?
-    a: >-
-      Google currently lists 9am–7pm every day. Hours at religious sites can
-      change for feasts and services, so check before you go if you're on a
-      tight schedule.
+    a: Google lists 9am–7pm every day. Hours at religious sites can change for feasts and services, so check before you go if you're on a tight schedule.
   - q: What should I wear to Samtavro?
-    a: >-
-      Women should cover their hair, shoulders and knees, and a skirt is
-      preferred. Men need long trousers and should take off their hats inside.
-      Wraps are often provided at Georgian church entrances, but bring a scarf
-      in case they've run out.
+    a: Women should cover their hair, shoulders and knees, and a skirt is preferred. Men need long trousers and should take off their hats inside. Wraps are often provided at Georgian church entrances, but bring a scarf in case they've run out.
   - q: How long should I spend there?
-    a: >-
-      About 45 minutes covers the Church of the Transfiguration, the small
-      Church of Saint Nino and Saint Gabriel's grave. Allow up to 90 minutes if
-      you want to stay for part of a service or sit in the grounds.
+    a: About 45 minutes covers the Church of the Transfiguration, the small Church of Saint Nino and Saint Gabriel's grave. Allow up to 90 minutes if you want to stay for part of a service or sit in the grounds.
   - q: What is there to see nearby?
-    a: >-
-      Svetitskhoveli Cathedral is a short walk away in the town centre. Jvari
-      Monastery stands on the hill across the Aragvi river. Both are part of the
-      same UNESCO World Heritage listing as Samtavro.
+    a: Svetitskhoveli Cathedral is a short walk away in the town centre. Jvari Monastery stands on the hill across the Aragvi river. Both are part of the same UNESCO World Heritage listing as Samtavro.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

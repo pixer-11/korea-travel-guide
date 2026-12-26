@@ -37,7 +37,7 @@ faq:
   - q: How do I get to the Old Bridge from Heidelberg Hauptbahnhof?
     a: Take a tram or bus to Bismarckplatz. From there, walk east along Hauptstraße to the Marktplatz, then down Steingasse to the bridge gate.
   - q: Is the Old Bridge open at night?
-    a: Google currently lists it as open 24 hours, since it's a public pedestrian crossing. After dark you get the floodlit castle reflected in the Neckar.
+    a: Google lists it as open 24 hours, since it's a public pedestrian crossing. After dark you get the floodlit castle reflected in the Neckar.
   - q: How long should I spend there?
     a: Allow 20–30 minutes for the bridge, the gate and the monkey statue. Allow about two hours if you climb the Schlangenweg to the Philosophenweg viewpoint.
   - q: What is the monkey statue by the bridge?

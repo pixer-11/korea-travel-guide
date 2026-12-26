@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ottawa-major-s-hill-park
-srcHash: '63905135485c'
+srcHash: 'ffdb945eeadc'
 title: 'Parque Major''s Hill: guía de viaje de Ottawa (4.8★)'
 description: En pleno centro de Ottawa, sobre un promontorio rodeado por el ByWard Market, las esclusas del canal Rideau y el Fairmont Château Laurier, el parque Major's Hill ofrece algunas de las vistas más despejadas de la colina del Parlamento y del río Ottawa. Con una valoración de 4.8★ (3,017 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: En pleno centro de Ottawa, sobre un promontorio rodeado por el ByWard Market, las esclusas del canal Rideau y el Fairmont Château Laurier, el parque Major's Hill ofrece algunas de las vistas más despejadas de la colina del Parlamento y del río Ottawa. Según Google, actualmente abre las 24 horas. Tanto entre semana como en fin de semana, el momento más tranquilo es de 7am a 8am. Los fines de semana conviene evitar la franja de 12pm a 9pm, cuando hay más gente.
+quickAnswer: En pleno centro de Ottawa, sobre un promontorio rodeado por el ByWard Market, las esclusas del canal Rideau y el Fairmont Château Laurier, el parque Major's Hill ofrece algunas de las vistas más despejadas de la colina del Parlamento y del río Ottawa. Según Google, abre las 24 horas. Tanto entre semana como en fin de semana, el momento más tranquilo es de 7am a 8am. Los fines de semana conviene evitar la franja de 12pm a 9pm, cuando hay más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el parque Major's Hill?
     a: Según las previsiones de BestTime, la franja más tranquila es de 7am a 8am, tanto entre semana como en fin de semana. Los fines de semana, entre las 12pm y las 9pm, suele haber más afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué hay cerca del parque Major's Hill?
     a: A unos diez minutos a pie se encuentran la Galería Nacional de Canadá, la basílica catedral de Notre-Dame, el ByWard Market, las esclusas del canal Rideau y la colina del Parlamento.
   - q: ¿El parque Major's Hill abre de noche?
-    a: Según Google, actualmente abre las 24 horas. Durante los eventos pueden cerrarse algunas zonas, así que, si su visita coincide con un festival, consulte antes el sitio web de la NCC.
+    a: Según Google, abre las 24 horas. Durante los eventos pueden cerrarse algunas zonas, así que, si su visita coincide con un festival, consulte antes el sitio web de la NCC.
 ---
 
 ## Una pradera con el Parlamento de fondo
@@ -74,4 +74,4 @@ Algunas costumbres que le facilitarán la visita:
 - **La puesta de sol se ve sobre el río.** El borde occidental mira hacia el Parlamento y el río Ottawa. En verano, conviene buscar sitio con algo de antelación.
 - **Utilice las papeleras.** Los parques de la NCC se mantienen limpios, y se espera que tire la basura en las papeleras o se la lleve consigo.
 
-Según Google, el parque abre actualmente las 24 horas. Algunos tramos de los caminos están iluminados, pero si piensa pasear de noche, no se aparte de los recorridos principales cercanos a Mackenzie Avenue y al Château Laurier.
+Según Google, el parque abre las 24 horas. Algunos tramos de los caminos están iluminados, pero si piensa pasear de noche, no se aparte de los recorridos principales cercanos a Mackenzie Avenue y al Château Laurier.

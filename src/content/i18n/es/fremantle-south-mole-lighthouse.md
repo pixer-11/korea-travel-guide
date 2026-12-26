@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-south-mole-lighthouse
-srcHash: 'fc73bf3ae168'
+srcHash: '4cd23bb4e7ab'
 title: 'Faro del South Mole: guía de viaje de Fremantle (4.5★)'
 description: 'En el extremo del rompeolas que protege el lado sur de la entrada al puerto de Fremantle se alza el faro del South Mole, al que se llega en coche o a pie desde Fleet St, en el West End de Fremantle. 4.5★ (629 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El faro del South Mole (South Mole Lighthouse) se alza en el extremo del rompeolas que protege el lado sur de la entrada al puerto de Fremantle. Se llega en coche o a pie desde Fleet St, en el West End de Fremantle. Los fines de semana, la franja más tranquila suele ser la de 12pm a 2pm. Conviene evitar las horas de 7am–9am y de 2pm–11pm, cuando el espigón registra más tráfico.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Se puede entrar en el faro?
     a: No. Se trata de una luz de navegación en funcionamiento que señala la entrada al puerto, por lo que solo puede contemplarse desde fuera. El atractivo está en el paseo hasta el extremo y en las vistas sobre el océano, el canal de navegación y la isla Rottnest.
   - q: ¿Es un buen lugar para ver la puesta de sol?
-    a: Sí. El espigón mira al oeste, hacia el océano Índico. Según Google, el lugar está abierto actualmente las 24 horas, aunque deben respetarse las barreras y señales portuarias que pueda haber. Las tardes de fin de semana son el momento de mayor afluencia.
+    a: Sí. El espigón mira al oeste, hacia el océano Índico. Según Google, el lugar está abierto las 24 horas, aunque deben respetarse las barreras y señales portuarias que pueda haber. Las tardes de fin de semana son el momento de mayor afluencia.
   - q: ¿Qué más hay cerca?
     a: El Museo Marítimo de Australia Occidental se encuentra muy cerca del arranque del espigón. A pocos minutos a pie desde allí están Bathers Beach, la Round House, el Fishing Boat Harbour y la terminal de ferris a Rottnest en Victoria Quay.
 ---
@@ -49,7 +49,7 @@ Entre barco y barco, la vista es solo agua. Fíjese en el oleaje que rompe contr
 
 ## La puesta de sol, el Doctor y la afluencia del fin de semana
 
-Como el espigón mira al oeste, el sol se pone justo enfrente, directamente sobre el océano. Según Google, el lugar está abierto actualmente las 24 horas. Aun así, el acceso al puerto puede variar, de modo que conviene respetar las barreras o señales que haya ese día.
+Como el espigón mira al oeste, el sol se pone justo enfrente, directamente sobre el océano. Según Google, el lugar está abierto las 24 horas. Aun así, el acceso al puerto puede variar, de modo que conviene respetar las barreras o señales que haya ese día.
 
 Los fines de semana siguen una pauta clara. La franja más tranquila suele ser la de 12pm a 2pm. Procure no llegar entre las 7am y las 9am, cuando los pescadores madrugadores y los paseantes llenan la carretera. Evite también el tramo de 2pm–11pm, esa larga sobremesa que se prolonga hasta la noche y en la que la mayoría acude en coche a ver el atardecer y se queda después.
 

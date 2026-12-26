@@ -44,12 +44,7 @@ place:
 tags:
   - puerto iguazu
   - Hito Tres Fronteras
-quickAnswer: >-
-  Hito Tres Fronteras (Argentina) sits on Av. Río Iguazú at the western edge of
-  Puerto Iguazú, where the Iguazú and Paraná rivers meet and you can see Brazil
-  and Paraguay from one railing. It is currently listed as open 24 hours and is
-  an easy walk or short taxi ride from the town centre. Go in the late afternoon
-  for sunset over the Paraguayan bank, and plan on 45 minutes to an hour.
+quickAnswer: Hito Tres Fronteras (Argentina) sits on Av. Río Iguazú at the western edge of Puerto Iguazú, where the Iguazú and Paraná rivers meet and you can see Brazil and Paraguay from one railing. It is listed as open 24 hours and is an easy walk or short taxi ride from the town centre. Go in the late afternoon for sunset over the Paraguayan bank, and plan on 45 minutes to an hour.
 faq:
   - q: How do I get to Hito Tres Fronteras from Puerto Iguazú centre?
     a: >-
@@ -112,7 +107,7 @@ If you're coming from Iguazú National Park, about 18 km away, it is easy to sto
 
 Sunset is when this place comes into its own. The sun drops roughly over the Paraguayan side, and the light turns the river copper. The obelisks look sharper too.
 
-Google currently lists the park as open 24 hours. Late afternoon still draws the biggest gathering, because everyone has had the same idea after a day at the falls. Arrive a bit before the light starts to go and you'll get a spot at the railing.
+Google lists the park as open 24 hours. Late afternoon still draws the biggest gathering, because everyone has had the same idea after a day at the falls. Arrive a bit before the light starts to go and you'll get a spot at the railing.
 
 Mornings are the quieter alternative, since the tour groups are out at the national park then. In the summer months the midday heat on the open plaza is fierce, so bring water and a hat.
 

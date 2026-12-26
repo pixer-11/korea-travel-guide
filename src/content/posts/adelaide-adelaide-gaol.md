@@ -40,18 +40,18 @@ place:
 tags:
   - "adelaide"
   - "old quarter"
-quickAnswer: "Adelaide Gaol sits at 18 Gaol Rd on the western edge of the Adelaide Park Lands, a short trip from the city centre. It held prisoners from 1841 until 1988, which makes it one of Australia's longest continuously operating prisons, and it now runs as a museum with history and ghost tours. At the moment it opens 10am–4pm. Give it about two hours and arrive by 2pm so you can see it unhurried."
+quickAnswer: Adelaide Gaol sits at 18 Gaol Rd on the western edge of the Adelaide Park Lands, a short trip from the city centre. It held prisoners from 1841 until 1988, which makes it one of Australia's longest continuously operating prisons, and it now runs as a museum with history and ghost tours. It opens 10am–4pm. Give it about two hours and arrive by 2pm so you can see it unhurried.
 faq:
-  - q: "How long should I spend at Adelaide Gaol?"
-    a: "Allow 90 minutes to two hours for a self-guided visit of the cell blocks, yards and museum. Add more time if you join a guided history tour."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–4pm every day. Hours change through the year and on public holidays, so check the official site before you go and don't arrive after mid-afternoon."
-  - q: "How do I get there from the city centre?"
-    a: "Walk west along the River Torrens path from North Terrace, which takes about 30 minutes. You can also catch the tram along Port Road towards the Entertainment Centre and walk the last stretch to 18 Gaol Rd."
-  - q: "Are the ghost tours worth it, and do I need to book?"
-    a: "They show the gaol after dark and focus on its execution history, which makes for a very different visit. They run on set evenings only, so book ahead through the official site."
-  - q: "What's nearby?"
-    a: "Bonython Park and the River Torrens are right beside the gaol. The Adelaide Oval precinct is along the river walk back to the city, and Thebarton's pubs are a short walk west."
+  - q: How long should I spend at Adelaide Gaol?
+    a: Allow 90 minutes to two hours for a self-guided visit of the cell blocks, yards and museum. Add more time if you join a guided history tour.
+  - q: What are the opening hours?
+    a: It opens 10am–4pm every day. Hours change through the year and on public holidays, so check the official site before you go and don't arrive after mid-afternoon.
+  - q: How do I get there from the city centre?
+    a: Walk west along the River Torrens path from North Terrace, which takes about 30 minutes. You can also catch the tram along Port Road towards the Entertainment Centre and walk the last stretch to 18 Gaol Rd.
+  - q: Are the ghost tours worth it, and do I need to book?
+    a: They show the gaol after dark and focus on its execution history, which makes for a very different visit. They run on set evenings only, so book ahead through the official site.
+  - q: What's nearby?
+    a: Bonython Park and the River Torrens are right beside the gaol. The Adelaide Oval precinct is along the river walk back to the city, and Thebarton's pubs are a short walk west.
 aiGenerated: true
 draft: false
 ---
@@ -84,7 +84,7 @@ Afterwards, Bonython Park has open lawns beside the river for a picnic, and Theb
 
 ## Timing your visit and the tours
 
-At the moment the gaol opens 10am–4pm, seven days a week. Museum hours shift through the year and on public holidays, so check the official site before you go. Last entry falls before closing, so arriving too close to closing time means missing the chance to see it properly.
+The gaol opens 10am–4pm, seven days a week. Museum hours shift through the year and on public holidays, so check the official site before you go. Last entry falls before closing, so arriving too close to closing time means missing the chance to see it properly.
 
 Plan on 90 minutes to two hours for a self-guided visit. Get there in the morning or by early afternoon. A first-thing arrival usually beats any school or tour groups that come later in the day.
 

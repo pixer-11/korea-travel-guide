@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: paracas-reserva-nacional-de-paracas
-srcHash: '9ffa45fa8e88'
+srcHash: 'f2ecf8c57f82'
 title: 帕拉卡斯国家保护区（Reserva Nacional de Paracas）旅行指南（4.6★）
 description: 帕拉卡斯国家保护区是秘鲁南部海岸的一片滨海荒漠保护区，紧邻帕拉卡斯镇以南。评分4.6★（7,451条评价），游客口碑、开放时间和实用贴士都在这里。
-quickAnswer: 帕拉卡斯国家保护区（Reserva Nacional de Paracas）就在秘鲁南部海岸帕拉卡斯镇的南边，是一片滨海荒漠保护区。大多数游客花半天时间游览，主要去红沙滩（Playa Roja）和大教堂（La Catedral）观景点，午饭在拉古尼利亚斯（Lagunillas）吃。帕拉卡斯的风一般越到下午越大，最好一早就进园。据Google目前显示，保护区开放时间为上午9点–下午4点。
+quickAnswer: 帕拉卡斯国家保护区（Reserva Nacional de Paracas）就在秘鲁南部海岸帕拉卡斯镇的南边，是一片滨海荒漠保护区。大多数游客花半天时间游览，主要去红沙滩（Playa Roja）和大教堂（La Catedral）观景点，午饭在拉古尼利亚斯（Lagunillas）吃。帕拉卡斯的风一般越到下午越大，最好一早就进园。据Google显示，保护区开放时间为上午9点–下午4点。
 faq:
   - q: 从利马怎么去帕拉卡斯国家保护区？
     a: 可乘坐Cruz del Sur、Oltursa或Peru Hop的大巴，沿泛美公路南段（Panamericana Sur）南下，约3.5–4小时到达帕拉卡斯镇。保护区入口离镇上不远，坐旅游团的面包车、打车或骑租来的自行车都能很快到达。
   - q: 开放时间是几点？
-    a: 据Google目前显示，每天上午9点–下午4点开放。保护区的开放时间可能随季节调整，出发前请先查看SERNANP的官方渠道。
+    a: 据Google显示，每天上午9点–下午4点开放。保护区的开放时间可能随季节调整，出发前请先查看SERNANP的官方渠道。
   - q: 在保护区里要待多久？
     a: 三到四小时就能看完博物馆、大教堂、红沙滩这几个主要观景点，还能在拉古尼利亚斯吃顿海鲜午餐。如果还想去海滩待一会儿，就得留出大半天。
   - q: 一天中什么时候去最好？

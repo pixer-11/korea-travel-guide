@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: alexandria-bibliotheca-alexandrina
-srcHash: '95a7a277d429'
+srcHash: '2e8be94518cf'
 title: 'Biblioteca Alejandrina: guía de viaje de Alejandría (4.7★)'
 description: En la Corniche de Shatby, frente al Puerto Este de Alejandría, se alza la Biblioteca Alejandrina. Con 4.7★ (10,905 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: La Biblioteca Alejandrina (Bibliotheca Alexandrina) se levanta en la Corniche de Shatby, en Alejandría, de cara al Puerto Este. Su horario actual es de 10am–7pm de domingo a jueves y de 10am–2pm los sábados. Los viernes permanece cerrada. Entre semana, la franja más tranquila suele ser de 6pm–7pm. En fin de semana lo es de 2pm–7pm, aunque, como el sábado cierra a las 2pm, eso se traduce en la tarde del domingo. Para la sala de lectura y un museo conviene reservar entre 2–3 horas.
+quickAnswer: La Biblioteca Alejandrina (Bibliotheca Alexandrina) se levanta en la Corniche de Shatby, en Alejandría, de cara al Puerto Este. Su horario es de 10am–7pm de domingo a jueves y de 10am–2pm los sábados. Los viernes permanece cerrada. Entre semana, la franja más tranquila suele ser de 6pm–7pm. En fin de semana lo es de 2pm–7pm, aunque, como el sábado cierra a las 2pm, eso se traduce en la tarde del domingo. Para la sala de lectura y un museo conviene reservar entre 2–3 horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Biblioteca Alejandrina?
-    a: De lunes a jueves, la calma suele llegar entre las 6pm y las 7pm. En fin de semana, la franja más sosegada va de 2pm–7pm, lo que en la práctica se reduce al domingo, ya que actualmente la biblioteca cierra los sábados a las 2pm. Conviene evitar el fin de semana entre las 11am y las 2pm, cuando hay más afluencia.
+    a: De lunes a jueves, la calma suele llegar entre las 6pm y las 7pm. En fin de semana, la franja más sosegada va de 2pm–7pm, lo que en la práctica se reduce al domingo, ya que la biblioteca cierra los sábados a las 2pm. Conviene evitar el fin de semana entre las 11am y las 2pm, cuando hay más afluencia.
   - q: ¿Abre la Biblioteca Alejandrina los viernes?
-    a: No. Actualmente el viernes es día de cierre. De domingo a jueves abre de 10am–7pm, y los sábados de 10am–2pm. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
+    a: No. El viernes es día de cierre. De domingo a jueves abre de 10am–7pm, y los sábados de 10am–2pm. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo debo dedicarle?
     a: Para recorrer la sala de lectura principal y un museo, como el de Antigüedades, calcule entre 2–3 horas. Si además quiere asistir a una sesión del planetario o visitar un segundo museo, necesitará más tiempo.
   - q: ¿Dónde está y cómo se llega?
@@ -44,9 +44,9 @@ Si solo dispone de media jornada, combine la sala de lectura con el Museo de Ant
 
 ## Cómo esquivar las aglomeraciones
 
-En fin de semana, la franja que conviene evitar es la de 11am–2pm, cuando los grupos escolares y las familias abarrotan la entrada y las terrazas de la sala de lectura. El momento más tranquilo suele ir de 2pm–7pm, pero como actualmente la biblioteca cierra los sábados a las 2pm, en la práctica eso equivale a la tarde del domingo.
+En fin de semana, la franja que conviene evitar es la de 11am–2pm, cuando los grupos escolares y las familias abarrotan la entrada y las terrazas de la sala de lectura. El momento más tranquilo suele ir de 2pm–7pm, pero como la biblioteca cierra los sábados a las 2pm, en la práctica eso equivale a la tarde del domingo.
 
-Entre semana, la hora de mayor calma suele ser la de 6pm–7pm. Al tratarse de la última hora antes del cierre, resulta más adecuada para volver a la sala de lectura que para una primera visita que incluya también los museos. Hoy por hoy, el viernes es día de cierre. Puesto que los horarios cambian a lo largo del año y en los días festivos, consulte en la web oficial el calendario del mes.
+Entre semana, la hora de mayor calma suele ser la de 6pm–7pm. Al tratarse de la última hora antes del cierre, resulta más adecuada para volver a la sala de lectura que para una primera visita que incluya también los museos. El viernes es día de cierre. Puesto que los horarios cambian a lo largo del año y en los días festivos, consulte en la web oficial el calendario del mes.
 
 ## El acceso, paso a paso
 

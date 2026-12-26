@@ -55,18 +55,18 @@ place:
 tags:
   - "naoshima"
   - "museum"
-quickAnswer: "Teshima Art Museum sits on Teshima island in the Karato district, a short ferry hop from Naoshima's Miyanoura port to Teshima's Ieura port, then a bus or e-bike ride uphill. Book a timed ticket on the official Benesse Art Site site, avoid weekends (busy from 10am to 4pm), and remember it is currently closed on Tuesdays."
+quickAnswer: Teshima Art Museum sits on Teshima island in the Karato district, a short ferry hop from Naoshima's Miyanoura port to Teshima's Ieura port, then a bus or e-bike ride uphill. Book a timed ticket on the official Benesse Art Site site, avoid weekends (busy from 10am to 4pm), and remember it is closed on Tuesdays.
 faq:
-  - q: "Is Teshima Art Museum on Naoshima?"
-    a: "No. It is on Teshima, the neighbouring island. Take a ferry from Naoshima's Miyanoura port to Ieura on Teshima, then a bus or e-bike to the Karato area."
-  - q: "When is the quietest time to visit?"
-    a: "Weekends are busy for the whole day, 10am–4pm. A weekday visit is the best way to get more space. It is currently closed on Tuesdays."
-  - q: "Do I need to book tickets?"
-    a: "Yes, booking is strongly advised. Timed tickets are sold on the official Benesse Art Site website, and the current price is posted there."
-  - q: "How long should I spend there?"
-    a: "Allow about an hour for the path and Matrix itself, and around half a day once you count the travel from Ieura port. Add more time for Les Archives du Cœur nearby."
-  - q: "Can I take photos inside?"
-    a: "No. Photography isn't allowed in the main space. You also take your shoes off, and visitors stay quiet."
+  - q: Is Teshima Art Museum on Naoshima?
+    a: No. It is on Teshima, the neighbouring island. Take a ferry from Naoshima's Miyanoura port to Ieura on Teshima, then a bus or e-bike to the Karato area.
+  - q: When is the quietest time to visit?
+    a: Weekends are busy for the whole day, 10am–4pm. A weekday visit is the best way to get more space. It is closed on Tuesdays.
+  - q: Do I need to book tickets?
+    a: Yes, booking is strongly advised. Timed tickets are sold on the official Benesse Art Site website, and the current price is posted there.
+  - q: How long should I spend there?
+    a: Allow about an hour for the path and Matrix itself, and around half a day once you count the travel from Ieura port. Add more time for Les Archives du Cœur nearby.
+  - q: Can I take photos inside?
+    a: No. Photography isn't allowed in the main space. You also take your shoes off, and visitors stay quiet.
 aiGenerated: true
 draft: false
 ---

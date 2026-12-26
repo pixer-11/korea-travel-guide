@@ -36,18 +36,18 @@ place:
 tags:
   - "paihia"
   - "old quarter"
-quickAnswer: "The Bay of Islands Vintage Railway runs from 102 Gillies Street in Kawakawa, a short drive inland from Paihia, and it is best known for trains running right down the middle of the town's main street. At the moment the site opens 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday, but train departures follow their own timetable, so check the railway's official site before you drive over. Allow half a day and pair it with the Hundertwasser Toilets a few steps away."
+quickAnswer: The Bay of Islands Vintage Railway runs from 102 Gillies Street in Kawakawa, a short drive inland from Paihia, and it is best known for trains running right down the middle of the town's main street. The site opens 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday, but train departures follow their own timetable, so check the railway's official site before you drive over. Allow half a day and pair it with the Hundertwasser Toilets a few steps away.
 faq:
-  - q: "How do I get to the Bay of Islands Vintage Railway from Paihia?"
-    a: "Drive about 20 minutes inland on State Highway 11 to Kawakawa, where it meets State Highway 1. The station is at 102 Gillies Street, on the main street. A car or tour pick-up is the practical option."
-  - q: "When does the railway run?"
-    a: "At the moment the site is open 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday. Train departures run to a separate timetable that can change with the season, so check the official website on the day."
-  - q: "How long should I allow?"
-    a: "The ride itself is short. Plan a half-day if you add the Hundertwasser Toilets and Te Hononga, which are a short walk along Gillies Street, plus the nearby Kawiti Glowworm Caves."
-  - q: "Is it busy?"
-    a: "It is a quieter attraction than the waterfront activities in Paihia, because Kawakawa is inland and many travellers drive past. Booking ahead still helps in school holidays."
-  - q: "What else is nearby?"
-    a: "The Hundertwasser Toilets and Te Hononga are on the same street. Kawiti Glowworm Caves are just outside town, and the Twin Coast Cycle Trail runs toward Opua. Paihia and the Waitangi Treaty Grounds are about 20 minutes away."
+  - q: How do I get to the Bay of Islands Vintage Railway from Paihia?
+    a: Drive about 20 minutes inland on State Highway 11 to Kawakawa, where it meets State Highway 1. The station is at 102 Gillies Street, on the main street. A car or tour pick-up is the practical option.
+  - q: When does the railway run?
+    a: The site is open 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday. Train departures run to a separate timetable that can change with the season, so check the official website on the day.
+  - q: How long should I allow?
+    a: The ride itself is short. Plan a half-day if you add the Hundertwasser Toilets and Te Hononga, which are a short walk along Gillies Street, plus the nearby Kawiti Glowworm Caves.
+  - q: Is it busy?
+    a: It is a quieter attraction than the waterfront activities in Paihia, because Kawakawa is inland and many travellers drive past. Booking ahead still helps in school holidays.
+  - q: What else is nearby?
+    a: The Hundertwasser Toilets and Te Hononga are on the same street. Kawiti Glowworm Caves are just outside town, and the Twin Coast Cycle Trail runs toward Opua. Paihia and the Waitangi Treaty Grounds are about 20 minutes away.
 aiGenerated: true
 draft: false
 ---
@@ -80,7 +80,7 @@ Other ways to arrive:
 
 ## Reading the timetable before you go
 
-The station's opening hours and the train's departure times are not the same thing. At the moment the site is listed as open 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday, so weekend days are shorter.
+The station's opening hours and the train's departure times are not the same thing. The site is listed as open 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday, so weekend days are shorter.
 
 Heritage lines like this one usually change their running days with the season. Services also depend on volunteer crews and on which rolling stock is available. Departure times, ticket prices and any special event runs are posted on the railway's official website. Check it on the day you plan to go, not the week before.
 

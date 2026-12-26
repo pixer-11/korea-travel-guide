@@ -41,18 +41,18 @@ place:
 tags:
   - "monterrey"
   - "local market"
-quickAnswer: "Mercado Juárez is a traditional municipal market in Centro, Monterrey, at Calle Juárez and Calle Vicente Guerrero. It's good for a cheap market breakfast, herb and remedy stalls, piñatas and party supplies, and it currently opens 7:30am–7:30pm every day of the week. Bring pesos in small bills and give yourself about an hour."
+quickAnswer: Mercado Juárez is a traditional municipal market in Centro, Monterrey, at Calle Juárez and Calle Vicente Guerrero. It's good for a cheap market breakfast, herb and remedy stalls, piñatas and party supplies, and it opens 7:30am–7:30pm every day of the week. Bring pesos in small bills and give yourself about an hour.
 faq:
-  - q: "What are Mercado Juárez's opening hours?"
-    a: "At the moment Google lists it as open 7:30am–7:30pm every day of the week. Some stalls close earlier than the market itself, so arrive well before closing."
-  - q: "How do I get to Mercado Juárez by public transport?"
-    a: "Take Metrorrey Line 2 to Alameda station on Avenida Cuauhtémoc. From there it's a short walk east through Centro to Calle Juárez and Calle Vicente Guerrero."
-  - q: "What should I eat at Mercado Juárez?"
-    a: "Try a breakfast of machacado con huevo with flour tortillas, Nuevo León's classic dish. Gorditas, tacos and caldos from the fondas are also good choices."
-  - q: "Can I pay by card at Mercado Juárez?"
-    a: "Mostly not. Bring pesos in small bills, because most vendors and fondas take cash only."
-  - q: "How long should I spend there, and what's nearby?"
-    a: "Allow about an hour, or two if you sit down to eat. Afterwards you can walk south through Centro to the Macroplaza and Barrio Antiguo."
+  - q: What are Mercado Juárez's opening hours?
+    a: Google lists it as open 7:30am–7:30pm every day of the week. Some stalls close earlier than the market itself, so arrive well before closing.
+  - q: How do I get to Mercado Juárez by public transport?
+    a: Take Metrorrey Line 2 to Alameda station on Avenida Cuauhtémoc. From there it's a short walk east through Centro to Calle Juárez and Calle Vicente Guerrero.
+  - q: What should I eat at Mercado Juárez?
+    a: Try a breakfast of machacado con huevo with flour tortillas, Nuevo León's classic dish. Gorditas, tacos and caldos from the fondas are also good choices.
+  - q: Can I pay by card at Mercado Juárez?
+    a: Mostly not. Bring pesos in small bills, because most vendors and fondas take cash only.
+  - q: How long should I spend there, and what's nearby?
+    a: Allow about an hour, or two if you sit down to eat. Afterwards you can walk south through Centro to the Macroplaza and Barrio Antiguo.
 aiGenerated: true
 draft: false
 ---
@@ -74,7 +74,7 @@ Come hungry. The fondas are small food counters with stools, and they serve full
 
 Nuevo León's signature breakfast is machacado con huevo: dried shredded beef scrambled with egg, served with flour tortillas. Look for it on the hand-written boards, along with gorditas, tacos and caldos. Coffee usually comes in a mug or a styrofoam cup. Cooks do the frying right behind the counter, so the menu is whatever they're making that day.
 
-At the moment the market opens 7:30am–7:30pm. Breakfast is the time to come for the fondas, when the food is freshest and the shoppers are out. Late in the afternoon some stalls start packing up before the official close, so don't save your meal for the last hour.
+The market opens 7:30am–7:30pm. Breakfast is the time to come for the fondas, when the food is freshest and the shoppers are out. Late in the afternoon some stalls start packing up before the official close, so don't save your meal for the last hour.
 
 ## Paying and ordering at the stalls
 

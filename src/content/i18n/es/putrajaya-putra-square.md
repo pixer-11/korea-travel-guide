@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: putrajaya-putra-square
-srcHash: 'fbe6fd14c7ad'
+srcHash: '459d1ceaa9ad'
 title: 'Plaza Putra: guía de viaje de Putrajaya (4.6★)'
 description: La Plaza Putra (Dataran Putra) es la explanada ceremonial circular del Presint 1 de Putrajaya. Se encuentra entre la Mezquita Putra, de cúpula rosada, y Perdana Putra, sede de la oficina del primer ministro. Tiene una valoración de 4.6★ (5,446 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el Presint 1 de Putrajaya, entre la Mezquita Putra y su cúpula rosada y Perdana Putra, donde despacha el primer ministro, se extiende la Plaza Putra (Dataran Putra), una explanada ceremonial de planta circular. Cualquier día de la semana, el momento más tranquilo suele ser entre las 7am y las 9am. Los fines de semana, en cambio, se llena de gente de 2pm a 10pm. Como en la actualidad abre de 6am a 10pm, si madruga disfrutará de una luz suave y de espacio de sobra para sus fotografías.
+quickAnswer: En el Presint 1 de Putrajaya, entre la Mezquita Putra y su cúpula rosada y Perdana Putra, donde despacha el primer ministro, se extiende la Plaza Putra (Dataran Putra), una explanada ceremonial de planta circular. Cualquier día de la semana, el momento más tranquilo suele ser entre las 7am y las 9am. Los fines de semana, en cambio, se llena de gente de 2pm a 10pm. Como abre de 6am a 10pm, si madruga disfrutará de una luz suave y de espacio de sobra para sus fotografías.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Plaza Putra?
     a: Tanto entre semana como en fin de semana, suele ser la franja de 7am a 9am. Conviene evitar las tardes y las noches del fin de semana, ya que de 2pm a 10pm es cuando normalmente hay más afluencia.
   - q: ¿Cuál es el horario de la Plaza Putra?
-    a: Por ahora, la plaza abre todos los días de la semana de 6am a 10pm. Como el horario puede variar, compruébelo antes de acudir a última hora. La Mezquita Putra tiene sus propios horarios de visita y no admite turistas durante los rezos.
+    a: La plaza abre todos los días de la semana de 6am a 10pm. Como el horario puede variar, compruébelo antes de acudir a última hora. La Mezquita Putra tiene sus propios horarios de visita y no admite turistas durante los rezos.
   - q: ¿Cómo se llega a la Plaza Putra desde Kuala Lumpur?
     a: En KL Sentral puede tomar el KLIA Transit hasta la estación Putrajaya & Cyberjaya y recorrer el breve trayecto restante hasta el Presint 1 en un coche de Grab. Otra opción es pedir un Grab directamente en la capital, que se encuentra a unos 25km al norte.
   - q: ¿Cuánto tiempo hay que dedicarle?

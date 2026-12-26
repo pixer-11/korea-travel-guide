@@ -40,7 +40,7 @@ place:
 tags:
   - "toronto"
   - "St. Lawrence Market"
-quickAnswer: "St. Lawrence Market is Toronto's big historic food hall on Front Street East at Jarvis Street, in the Old Town/St. Lawrence neighbourhood, with more than 100 vendors across two floors. It is currently closed Mondays, opens 9am–7pm Tuesday to Friday, 7am–5pm Saturday and 10am–5pm Sunday. Go on a Saturday morning for the farmers' produce or on a Sunday for antiques."
+quickAnswer: St. Lawrence Market is Toronto's big historic food hall on Front Street East at Jarvis Street, in the Old Town/St. Lawrence neighbourhood, with more than 100 vendors across two floors. It is closed Mondays, opens 9am–7pm Tuesday to Friday, 7am–5pm Saturday and 10am–5pm Sunday. Go on a Saturday morning for the farmers' produce or on a Sunday for antiques.
 faq:
   - q: "Is St. Lawrence Market open on Mondays?"
     a: "No. On the current schedule it is closed Mondays. It opens 9am–7pm Tuesday to Friday, 7am–5pm Saturday and 10am–5pm Sunday. Check the official site before a holiday visit."
@@ -92,7 +92,7 @@ Treat this as a working market rather than a food court and it goes smoothly. A 
 - **Step out of the aisle to eat.** There is very little seating inside. On a dry day people take their food to the benches outside or to Berczy Park a block west.
 - **Bring a bag.** If you plan to buy produce, a tote saves juggling paper sacks.
 
-Saturdays draw the biggest crowds because two markets run at once. Arriving at the 7am opening usually gets you the farmers' tables before the main rush. Don't come on a Monday: the market is currently closed all day.
+Saturdays draw the biggest crowds because two markets run at once. Arriving at the 7am opening usually gets you the farmers' tables before the main rush. Don't come on a Monday: the market is closed all day.
 
 ## Getting to Front and Jarvis
 

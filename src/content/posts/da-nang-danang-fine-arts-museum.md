@@ -56,16 +56,16 @@ tags:
   - "art gallery"
 quickAnswer: "Danang Fine Arts Museum sits at 78 Lê Duẩn in Hải Châu, central Da Nang, a short walk from the Han River and the city's pink cathedral. Paintings, sculpture and ceramics are shown in a modern building with a café. Go between 8am and 9am on a weekday when it's usually calmest, and on weekends steer clear of 9am–12pm and 2pm–5pm."
 faq:
-  - q: "When is the quietest time to visit Danang Fine Arts Museum?"
-    a: "On weekdays it's usually quietest from 8am to 9am. On weekends, avoid 9am–12pm and 2pm–5pm, which are typically the busiest; arriving at the 8am opening is your best option."
-  - q: "Where is the museum and how do I get there?"
-    a: "It's at 78 Lê Duẩn, Hải Châu, in central Da Nang. There's no metro, so take a Grab car or motorbike, or walk from the Han River or Da Nang Cathedral area. Show the driver the Vietnamese name, Bảo tàng Mỹ thuật Đà Nẵng."
-  - q: "What are the opening hours?"
-    a: "Right now it's open 8am–5pm every day. Hours can change around holidays such as Tết, so check the official listing before you go."
-  - q: "How long should I spend there?"
-    a: "Allow 1–2 hours to see the paintings, sculpture and ceramics properly. Add extra time if you plan to sit in the on-site café."
-  - q: "What else is nearby?"
-    a: "Da Nang Cathedral, Han Market, the Han River promenade and the Museum of Cham Sculpture are all a short walk or ride away in Hải Châu."
+  - q: When is the quietest time to visit Danang Fine Arts Museum?
+    a: On weekdays it's usually quietest from 8am to 9am. On weekends, avoid 9am–12pm and 2pm–5pm, which are typically the busiest; arriving at the 8am opening is your best option.
+  - q: Where is the museum and how do I get there?
+    a: It's at 78 Lê Duẩn, Hải Châu, in central Da Nang. There's no metro, so take a Grab car or motorbike, or walk from the Han River or Da Nang Cathedral area. Show the driver the Vietnamese name, Bảo tàng Mỹ thuật Đà Nẵng.
+  - q: What are the opening hours?
+    a: It's open 8am–5pm every day. Hours can change around holidays such as Tết, so check the official listing before you go.
+  - q: How long should I spend there?
+    a: Allow 1–2 hours to see the paintings, sculpture and ceramics properly. Add extra time if you plan to sit in the on-site café.
+  - q: What else is nearby?
+    a: Da Nang Cathedral, Han Market, the Han River promenade and the Museum of Cham Sculpture are all a short walk or ride away in Hải Châu.
 aiGenerated: true
 draft: false
 ---
@@ -93,7 +93,7 @@ The quietest window on weekdays is usually **8am–9am**, right at opening. You'
 
 Weekends are harder. Try not to arrive between **9am and 12pm** or **2pm and 5pm**, when it's typically busiest. On a Saturday or Sunday, your best bet is to be there at the 8am opening.
 
-At the moment the museum is open 8am–5pm every day of the week. Museum hours in Vietnam can change around Tết and public holidays, so check the official listing before you set off. Arriving after 4pm leaves you less than an hour inside.
+The museum is open 8am–5pm every day of the week. Museum hours in Vietnam can change around Tết and public holidays, so check the official listing before you set off. Arriving after 4pm leaves you less than an hour inside.
 
 ## Getting in and making a morning of it
 

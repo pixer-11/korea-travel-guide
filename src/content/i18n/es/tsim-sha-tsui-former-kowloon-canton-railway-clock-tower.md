@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tsim-sha-tsui-former-kowloon-canton-railway-clock-tower
-srcHash: '5ed6e9b1258f'
+srcHash: '19ccbe2feb13'
 title: 'Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón: guía de viaje de Tsim Sha Tsui'
 description: Junto al muelle del Star Ferry y al Centro Cultural de Hong Kong, en el paseo marítimo de Tsim Sha Tsui (10 Salisbury Road, Kowloon), se alza la Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón. Con 4.4★ (5,495 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En pleno paseo marítimo de Tsim Sha Tsui, en el 10 de Salisbury Road (Kowloon), se levanta la Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón, flanqueada por el muelle del Star Ferry y el Centro Cultural de Hong Kong. Al tratarse de un monumento al aire libre que Google indica actualmente como abierto las 24 horas, puede acercarse a verla a cualquier hora. Los fines de semana, la franja más tranquila suele ser de 7am–8am, mientras que entre las 3pm–11pm se registra la mayor afluencia.
+quickAnswer: En pleno paseo marítimo de Tsim Sha Tsui, en el 10 de Salisbury Road (Kowloon), se levanta la Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón, flanqueada por el muelle del Star Ferry y el Centro Cultural de Hong Kong. Al tratarse de un monumento al aire libre que Google indica como abierto las 24 horas, puede acercarse a verla a cualquier hora. Los fines de semana, la franja más tranquila suele ser de 7am–8am, mientras que entre las 3pm–11pm se registra la mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Torre del Reloj?
     a: Los fines de semana, lo habitual es que haya más calma entre las 7am y las 8am. Conviene evitar la franja de 3pm a 11pm del sábado y el domingo, que suele ser la de mayor afluencia. No existe una previsión de horas tranquilas para los días laborables, aunque por lo general una mañana entre semana resulta más segura que una tarde de fin de semana.
   - q: ¿Cómo se llega a la Torre del Reloj del antiguo Ferrocarril Kowloon-Cantón?
     a: En el MTR, tome la línea Tsuen Wan hasta la estación de Tsim Sha Tsui, salga por la Exit E y baje por Salisbury Road hasta el paseo marítimo. Otra opción es el Star Ferry desde Central o Wan Chai, cuyo atracadero queda a pocos pasos de la torre.
   - q: ¿Se puede entrar en la torre del reloj?
-    a: No. Al estar declarada monumento, la torre permanece cerrada al público. Se contempla desde la plaza y el paseo que la rodean, a los que según Google se puede acceder actualmente las 24 horas.
+    a: No. Al estar declarada monumento, la torre permanece cerrada al público. Se contempla desde la plaza y el paseo que la rodean, a los que según Google se puede acceder las 24 horas.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para ver la torre y encontrar los mejores ángulos fotográficos bastan 15–30 minutos. Si a eso se suman el Star Ferry, el paseo de la Avenida de las Estrellas y los museos vecinos, la visita se convierte en una cómoda media jornada.
   - q: ¿Qué hay cerca de la Torre del Reloj?

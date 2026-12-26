@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: cardiff-shree-swaminarayan-temple-cardiff
-srcHash: '71a7c45c8f80'
+srcHash: 'afcaf9150839'
 title: 加的夫 Shree Swaminarayan 神庙旅行指南（4.7★）
 description: 加的夫的 Shree Swaminarayan 神庙位于格兰奇敦与河滨区（Grangetown and Riverside）的 4 Merches Place，从加的夫中央车站往南步行片刻即到。评分 4.7★（233 条评价），本文汇总游客评价、开放时间和参观贴士。
-quickAnswer: 加的夫的 Shree Swaminarayan 神庙坐落在格兰奇敦与河滨区（Grangetown and Riverside）的 4 Merches Place，从加的夫中央车站（Cardiff Central）往南走几步就到。神庙每天分两个时段开放：目前每天早上 6:30–9:00 开门；傍晚工作日为下午4点–晚上7点，周末为下午4:00–6:45。请在开放时段内前往，进门前脱鞋，参观时间预留 30–45 分钟即可。
+quickAnswer: 加的夫的 Shree Swaminarayan 神庙坐落在格兰奇敦与河滨区（Grangetown and Riverside）的 4 Merches Place，从加的夫中央车站（Cardiff Central）往南走几步就到。神庙每天分两个时段开放：每天早上 6:30–9:00 开门；傍晚工作日为下午4点–晚上7点，周末为下午4:00–6:45。请在开放时段内前往，进门前脱鞋，参观时间预留 30–45 分钟即可。
 faq:
   - q: 加的夫 Shree Swaminarayan 神庙的开放时间是几点？
-    a: 目前每天早上 6:30–9:00 开放；傍晚周一至周五为下午4点–晚上7点，周六、周日为下午4:00–6:45。上午 9 点至下午 4 点之间闭门。节庆期间时间可能调整，出发前请留意神庙发布的通知。
+    a: 每天早上 6:30–9:00 开放；傍晚周一至周五为下午4点–晚上7点，周六、周日为下午4:00–6:45。上午 9 点至下午 4 点之间闭门。节庆期间时间可能调整，出发前请留意神庙发布的通知。
   - q: 从加的夫中央车站怎么去神庙？
     a: 从加的夫中央车站往西南方向、朝 Penarth Road 和 Clare Road 走，步行约 10–15 分钟。导航时搜索 4 Merches Place, CF11 6RD 即可。也可以乘火车到格兰奇敦站（Grangetown），或搭乘途经 Penarth Road 的公交车。
   - q: 参观时应该怎么穿着？有哪些礼仪？

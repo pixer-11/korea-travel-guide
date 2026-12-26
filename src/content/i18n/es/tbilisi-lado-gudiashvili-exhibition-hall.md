@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tbilisi-lado-gudiashvili-exhibition-hall
-srcHash: '49350b1af46f'
+srcHash: '1dbaed8e96bd'
 title: 'Sala de Exposiciones Lado Gudiashvili: guía de viaje de Tiflis'
 description: 'Esta pequeña galería de arte del casco antiguo de Tiflis está en la calle Lado Gudiashvili, 11, a un breve paseo cuesta abajo desde la plaza de la Libertad y su estación de metro. Valoración de 4.8★ (100 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la calle Lado Gudiashvili, 11, en pleno casco antiguo de Tiflis (Tbilisi), se encuentra la Sala de Exposiciones Lado Gudiashvili, una pequeña galería de arte situada a un breve paseo cuesta abajo desde la plaza de la Libertad y la estación de metro del mismo nombre. Actualmente abre de martes a domingo, de 11am a 7pm, y cierra los lunes. Basta con dedicarle entre 30 y 60 minutos, y la visita se completa muy bien con los frescos que Gudiashvili pintó en la iglesia de Kashveti, en la avenida Rustaveli.
+quickAnswer: En la calle Lado Gudiashvili, 11, en pleno casco antiguo de Tiflis (Tbilisi), se encuentra la Sala de Exposiciones Lado Gudiashvili, una pequeña galería de arte situada a un breve paseo cuesta abajo desde la plaza de la Libertad y la estación de metro del mismo nombre. Abre de martes a domingo, de 11am a 7pm, y cierra los lunes. Basta con dedicarle entre 30 y 60 minutos, y la visita se completa muy bien con los frescos que Gudiashvili pintó en la iglesia de Kashveti, en la avenida Rustaveli.
 faq:
   - q: ¿Cuál es el horario de la Sala de Exposiciones Lado Gudiashvili?
-    a: Actualmente abre de martes a domingo, de 11am a 7pm, y cierra los lunes. Como el horario puede variar en días festivos y entre una exposición y otra, conviene consultar la programación vigente de la sala antes de ir.
+    a: Abre de martes a domingo, de 11am a 7pm, y cierra los lunes. Como el horario puede variar en días festivos y entre una exposición y otra, conviene consultar la programación vigente de la sala antes de ir.
   - q: ¿Cómo se llega a la Sala de Exposiciones Lado Gudiashvili?
     a: Tome la línea 1 del metro hasta la estación Plaza de la Libertad (Tavisuplebis Moedani). Desde la plaza, unos minutos a pie cuesta abajo le llevarán hasta la calle Lado Gudiashvili, 11, en el casco antiguo de Tiflis.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -44,7 +44,7 @@ Algunas indicaciones prácticas:
 
 ## Cómo organizar la visita teniendo en cuenta el cierre de los lunes
 
-El lunes es el día que pilla desprevenida a la gente. Actualmente la sala cierra los lunes y abre de martes a domingo, de 11am a 7pm. En Tiflis, los horarios de las galerías pueden variar en días festivos y entre exposiciones, por lo que conviene confirmarlos antes de desplazarse expresamente.
+El lunes es el día que pilla desprevenida a la gente. La sala cierra los lunes y abre de martes a domingo, de 11am a 7pm. En Tiflis, los horarios de las galerías pueden variar en días festivos y entre exposiciones, por lo que conviene confirmarlos antes de desplazarse expresamente.
 
 La apertura a las 11 de la mañana se presta a una mañana sin prisas: desayune en Sololaki, baje tranquilamente por la calle Gudiashvili y llegue justo cuando abran las puertas. Si prefiere el final de la tarde, procure entrar con bastante antelación a las 7pm para que no le hagan salir a mitad del recorrido. Para la mayoría de los visitantes, entre media hora y una hora es más que suficiente.
 

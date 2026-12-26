@@ -98,7 +98,7 @@ Give the market itself 1–2 hours. Add the basilica and gallery and you have ha
 
 ## Timing the crowds
 
-The market is one of Ottawa's most-visited stops, and it fills fast. At the moment the market building opens 10am–6pm daily. Check before you go, because hours can change on holidays and with the seasons.
+The market is one of Ottawa's most-visited stops, and it fills fast. The market building opens 10am–6pm daily. Check before you go, because hours can change on holidays and with the seasons.
 
 It is calmest on weekdays from 10am to 12pm, and again from 5pm to 6pm. Weekends are the problem. Try not to arrive between 12pm and 6pm on Saturday or Sunday. That stretch is the busiest of the week, with packed aisles and lines at the food counters.
 

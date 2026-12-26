@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-rosny-hill-lookout
-srcHash: '850fd600570b'
+srcHash: 'bcb1181b9463'
 title: 'Mirador de Rosny Hill: guía de viaje de Hobart (4.5★)'
 description: 'En la orilla oriental de Hobart, en Rosny, se alza el mirador de Rosny Hill (Rosny Hill Lookout), una colina de acceso libre con vistas al oeste sobre el río Derwent, la ciudad, el puente Tasman y kunanyi/monte Wellington. 4.5★ (1,091 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la orilla oriental de Hobart, en el barrio de Rosny, se alza el mirador de Rosny Hill (Rosny Hill Lookout), una colina de acceso libre. Desde ella se contemplan hacia el oeste el río Derwent, la ciudad, el puente Tasman y kunanyi/monte Wellington. Según Google, permanece abierto las 24 horas. Los momentos más tranquilos suelen ser de 7am–8am entre semana y de 7am–11am los fines de semana, mientras que los sábados y domingos hay mucha afluencia de 11am–11pm.

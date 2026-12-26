@@ -77,7 +77,7 @@ Plan on roughly three and a half hours for the whole trip, from check-in at the 
 
 ## Booking, boarding and the swell
 
-The base is the old railway station building on Whaleway Station Road, so if you come on the Coastal Pacific train you step off almost at the door. At the moment the office is open 8:30am–5pm most days and closes at 4:30pm on Mondays. Sailing times change with the season, so check the official site for this month's schedule.
+The base is the old railway station building on Whaleway Station Road, so if you come on the Coastal Pacific train you step off almost at the door. The office is open 8:30am–5pm most days and closes at 4:30pm on Mondays. Sailing times change with the season, so check the official site for this month's schedule.
 
 - **Book ahead** in summer and school holidays. Departures fill up.
 - **Check in early.** Your confirmation gives the exact time; latecomers can lose their seats.

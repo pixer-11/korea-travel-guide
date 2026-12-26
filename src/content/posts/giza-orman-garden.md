@@ -42,16 +42,16 @@ tags:
   - "park"
 quickAnswer: "Orman Garden in Giza is a large public botanical garden beside Cairo University and across the road from the Giza Zoo. The nearest metro is Cairo University station on Line 2. Plan 1–2 hours for the rose beds, cacti and papyrus, and go on a weekday morning to avoid the family crowds that come on Fridays and holidays."
 faq:
-  - q: "How do I get to Orman Garden by metro?"
-    a: "Take Cairo Metro Line 2 to Cairo University station. From there it's a short walk through Giza Square. The garden entrance faces the square, near the university and opposite the Giza Zoo."
-  - q: "What are Orman Garden's opening hours?"
-    a: "Google currently lists it as open 3:30am–11:00pm daily. As a botanical garden its hours can change with the season and on holidays, so check before you go."
-  - q: "When is the best time of year to visit?"
-    a: "Late winter and spring, when the roses are out and the garden usually hosts Cairo's annual spring flower exhibition around March and April. Dates change every year, so check local listings first."
-  - q: "How long should I spend there?"
-    a: "One to two hours covers the rose beds, the cactus area, the papyrus and a walk through the shaded lawns. Allow more time during the flower show."
-  - q: "What's nearby?"
-    a: "The Giza Zoo is directly across the road and Cairo University is next door. The Nile corniche is close by. The Pyramids of Giza are a separate trip further west."
+  - q: How do I get to Orman Garden by metro?
+    a: Take Cairo Metro Line 2 to Cairo University station. From there it's a short walk through Giza Square. The garden entrance faces the square, near the university and opposite the Giza Zoo.
+  - q: What are Orman Garden's opening hours?
+    a: Google lists it as open 3:30am–11:00pm daily. As a botanical garden its hours can change with the season and on holidays, so check before you go.
+  - q: When is the best time of year to visit?
+    a: Late winter and spring, when the roses are out and the garden usually hosts Cairo's annual spring flower exhibition around March and April. Dates change every year, so check local listings first.
+  - q: How long should I spend there?
+    a: One to two hours covers the rose beds, the cactus area, the papyrus and a walk through the shaded lawns. Allow more time during the flower show.
+  - q: What's nearby?
+    a: The Giza Zoo is directly across the road and Cairo University is next door. The Nile corniche is close by. The Pyramids of Giza are a separate trip further west.
 aiGenerated: true
 draft: false
 ---
@@ -101,6 +101,6 @@ You'll find drinks and snacks for sale near the gates. Still, bring water on war
 
 ## Hours and timing
 
-Google currently lists Orman as open 3:30am–11:00pm every day of the week. As a botanical garden, though, its hours can change with the season and on holidays, so confirm on the day before going early or late. For the light, the hour after opening and the late afternoon are best: the low sun on the trees and beds makes the walk cooler and the photos softer.
+Google lists Orman as open 3:30am–11:00pm every day of the week. As a botanical garden, though, its hours can change with the season and on holidays, so confirm on the day before going early or late. For the light, the hour after opening and the late afternoon are best: the low sun on the trees and beds makes the walk cooler and the photos softer.
 
 Plan **1–2 hours** for a proper loop. Allow longer if the flower show is on or you want to see the herbarium.

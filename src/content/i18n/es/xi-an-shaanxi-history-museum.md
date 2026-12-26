@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: xi-an-shaanxi-history-museum
-srcHash: '4cbcda110989'
+srcHash: 'a20aa63bdddd'
 title: 'Museo de Historia de Shaanxi: guía de viaje de Xi''an (4.3★)'
 description: 'El Museo de Historia de Shaanxi se encuentra en la avenida Xiaozhai Este, en el distrito de Yanta de Xi''an, a poca distancia a pie al norte de la Gran Pagoda de la Oca Salvaje. 4.3★ (611 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Historia de Shaanxi se encuentra en la avenida Xiaozhai Este, en el distrito de Yanta de Xi'an, a poca distancia a pie al norte de la Gran Pagoda de la Oca Salvaje. Conviene reservar con antelación una franja horaria de entrada con el pasaporte y dedicarle media jornada. Actualmente abre de martes a domingo, de 8am–6pm, y cierra los lunes.
+quickAnswer: El Museo de Historia de Shaanxi se encuentra en la avenida Xiaozhai Este, en el distrito de Yanta de Xi'an, a poca distancia a pie al norte de la Gran Pagoda de la Oca Salvaje. Conviene reservar con antelación una franja horaria de entrada con el pasaporte y dedicarle media jornada. Abre de martes a domingo, de 8am–6pm, y cierra los lunes.
 faq:
   - q: ¿Hay que reservar con antelación para visitar el Museo de Historia de Shaanxi?
     a: Sí. El acceso funciona mediante reservas por franjas horarias con un cupo diario, que se gestionan en el canal oficial del museo en WeChat o en su sitio web. Los visitantes extranjeros se registran con el pasaporte, que deberán mostrar en la entrada.
   - q: ¿Cómo se llega al Museo de Historia de Shaanxi en metro?
     a: Tome la línea 2 o la línea 3 hasta la estación de Xiaozhai y, desde allí, camine hacia el este por la avenida Xiaozhai Este hasta el número 91. El trayecto a pie dura entre diez y quince minutos.
   - q: ¿Abre el museo los lunes?
-    a: No, los lunes permanece cerrado. Actualmente abre de martes a domingo, de 8am–6pm, aunque el horario puede variar según la temporada y los días festivos, por lo que conviene consultar el sitio oficial antes de ir.
+    a: No, los lunes permanece cerrado. Abre de martes a domingo, de 8am–6pm, aunque el horario puede variar según la temporada y los días festivos, por lo que conviene consultar el sitio oficial antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule al menos tres horas para recorrer las salas cronológicas principales. Si compra la entrada aparte para la sala de pinturas murales de las tumbas Tang, reserve más tiempo.
   - q: ¿Qué hay en los alrededores?
@@ -46,7 +46,7 @@ Para acceder a ella se necesita una entrada propia, además de la reserva genera
 
 La forma más sencilla de llegar es en metro. Tome la línea 2 o la línea 3 hasta la estación de Xiaozhai y camine hacia el este por la avenida Xiaozhai Este (Xiaozhai East Road); el museo está en el número 91. El paseo dura entre diez y quince minutos, aproximadamente.
 
-Dedique al menos tres horas a las salas principales, y algo más si incluye las pinturas murales. El museo cierra los lunes. Por ahora abre de martes a domingo, de 8am–6pm, pero sus horarios cambian a lo largo del año y en torno a los días festivos, así que consulte en el sitio oficial los de este mes. El último acceso se permite antes de la hora de cierre.
+Dedique al menos tres horas a las salas principales, y algo más si incluye las pinturas murales. El museo cierra los lunes. Abre de martes a domingo, de 8am–6pm, pero sus horarios cambian a lo largo del año y en torno a los días festivos, así que consulte en el sitio oficial los de este mes. El último acceso se permite antes de la hora de cierre.
 
 ## Cómo cruzar la puerta: reservas y pasaportes
 

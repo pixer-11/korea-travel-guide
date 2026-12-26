@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: montreal-crew-collective-cafe
-srcHash: '97f2de21aab6'
+srcHash: 'c55e57f7ec11'
 title: 'Crew Collective & Cafe: guía de viaje de Montreal (4.4★)'
 description: En el antiguo salón bancario del Royal Bank of Canada, en el 360 Rue Saint-Jacques del Viejo Montreal y a pocos pasos del metro Square-Victoria–OACI, se encuentra Crew Collective & Cafe, una cafetería que también funciona como espacio de coworking. Tiene una valoración de 4.4★ (6,393 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: Crew Collective & Cafe es una cafetería y espacio de coworking instalada en el antiguo salón bancario del Royal Bank of Canada. Está en el 360 Rue Saint-Jacques, en el Viejo Montreal (Vieux-Montréal), a poca distancia a pie del metro Square-Victoria–OACI. En la actualidad abre todos los días a las 8am. De martes a sábado cierra a las 8pm, mientras que el domingo y el lunes lo hace a las 6pm. Como tiene muchísimo éxito, conviene llegar a primera hora de la mañana si quiere conseguir mesa y fotografiar el techo sin gente.
+quickAnswer: Crew Collective & Cafe es una cafetería y espacio de coworking instalada en el antiguo salón bancario del Royal Bank of Canada. Está en el 360 Rue Saint-Jacques, en el Viejo Montreal (Vieux-Montréal), a poca distancia a pie del metro Square-Victoria–OACI. Abre todos los días a las 8am. De martes a sábado cierra a las 8pm, mientras que el domingo y el lunes lo hace a las 6pm. Como tiene muchísimo éxito, conviene llegar a primera hora de la mañana si quiere conseguir mesa y fotografiar el techo sin gente.
 faq:
   - q: ¿Cómo se llega en metro a Crew Collective & Cafe?
     a: Tome la Línea Naranja (línea 2) hasta Square-Victoria–OACI. Desde allí basta con caminar unos minutos hacia el este por la Rue Saint-Jacques hasta llegar al número 360. La estación Place-d'Armes, de la misma línea, queda prácticamente a la misma distancia.
   - q: ¿Cuál es el horario?
-    a: En la actualidad abre todos los días a las 8am. De martes a sábado cierra a las 8pm, y el domingo y el lunes, a las 6pm. Como el horario puede cambiar, compruébelo antes de ir.
+    a: Abre todos los días a las 8am. De martes a sábado cierra a las 8pm, y el domingo y el lunes, a las 6pm. Como el horario puede cambiar, compruébelo antes de ir.
   - q: ¿Cuál es el mejor momento para hacer fotos y encontrar sitio?
     a: Procure llegar alrededor de las 8am, a la hora de apertura. Es una parada muy concurrida y, si madruga, se adelantará a la mayoría de los grupos de visitas a pie, que empiezan a llenar el local a media mañana.
   - q: ¿Se puede entrar sin ir a trabajar?
@@ -55,7 +55,7 @@ Los miembros del coworking disponen de sus propias zonas. Si un espacio parece s
 
 ## Cuándo ir
 
-Por ahora, el salón abre todos los días a las 8am. De martes a sábado cierra a las 8pm; el domingo y el lunes cierra antes, a las 6pm. Si piensa tomar un café por la tarde, evite esos dos días.
+El salón abre todos los días a las 8am. De martes a sábado cierra a las 8pm; el domingo y el lunes cierra antes, a las 6pm. Si piensa tomar un café por la tarde, evite esos dos días.
 
 Se trata de uno de los interiores más fotografiados de Montreal, de modo que no lo tendrá para usted solo. Llegar en torno a las 8am, a la hora de apertura, suele permitir adelantarse a la avalancha de turistas, ya que la mayoría de las visitas a pie por el Viejo Montreal comienzan a media mañana. Además, la luz que entra por los altos ventanales a primera hora favorece las fotos.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-royal-bc-museum
-srcHash: 'd62506882086'
+srcHash: '76aa4fd57d9f'
 title: 'Royal BC Museum: guía de viaje de Victoria (4.5★)'
 description: En la calle Belleville (Belleville Street), junto al Inner Harbour de Victoria, se alza el Royal BC Museum, vecino de los edificios del Parlamento de la Columbia Británica y a pocos pasos del Fairmont Empress. Con una valoración de 4.5★ en 11,483 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Royal BC Museum se encuentra en la calle Belleville (Belleville Street), a orillas del Inner Harbour de Victoria. Tiene al lado los edificios del Parlamento de la Columbia Británica (BC Parliament Buildings) y queda a un corto paseo del Fairmont Empress. Tanto entre semana como en fin de semana, la franja más tranquila es de 10am a 11am. Los fines de semana conviene no llegar entre las 12pm y las 4pm, porque es cuando más gente hay en las salas y en el vestíbulo del IMAX.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo llego al Royal BC Museum desde el ferri?
     a: Tanto el Victoria Clipper como el ferri Coho atracan en la calle Belleville, muy cerca del museo. Si llega con BC Ferries a la terminal de Swartz Bay, tome un autobús de BC Transit hasta el centro y desde allí camine hacia el sur, dejando atrás el Fairmont Empress.
   - q: ¿Cuál es el horario de apertura?
-    a: En este momento abre todos los días de la semana de 10am a 5pm. Como el horario varía a lo largo del año y en días festivos, consulte la web oficial antes de ir.
+    a: Abre todos los días de la semana de 10am a 5pm. Como el horario varía a lo largo del año y en días festivos, consulte la web oficial antes de ir.
   - q: ¿Qué hay cerca del Royal BC Museum?
     a: Dentro del recinto del museo se encuentran los tótems de Thunderbird Park, la Helmcken House y el carillón del Centenario de los Países Bajos (Netherlands Centennial Carillon). Justo al lado están los edificios del Parlamento de la Columbia Británica, el Fairmont Empress queda enfrente y Beacon Hill Park está a unos diez minutos hacia el sur.
 ---
@@ -42,11 +42,11 @@ A pocos pasos se encuentra la Helmcken House. Construida en 1852, es una de las 
 
 Aquí lo decisivo es elegir bien el momento. Tanto entre semana como en fin de semana, la calma reina de 10am a 11am. Los fines de semana, en cambio, la afluencia crece de 12pm a 4pm: si va un sábado por la tarde, le tocará compartir el mamut con grupos escolares y pasajeros de cruceros.
 
-- **Llegue a la hora de apertura.** Actualmente el museo abre a las 10am. Como el horario cambia según la época del año y en días festivos, confírmelo en la web oficial.
+- **Llegue a la hora de apertura.** El museo abre a las 10am. Como el horario cambia según la época del año y en días festivos, confírmelo en la web oficial.
 - **Compre las entradas por internet.** Así se ahorra pasar por taquilla; además, en los días de lluvia las sesiones de IMAX con horario fijo pueden agotarse.
 - **Empiece por la sala más concurrida.** Vaya directamente a la planta de historia natural y deje para después las exposiciones más tranquilas.
 - **Pague con tarjeta.** Se acepta en todas partes, y en una visita al museo no se dan propinas.
-- **Última entrada.** Por ahora el cierre es a las 5pm. Si llega después de las 3:30pm, no le dará tiempo a ver las salas y una película.
+- **Última entrada.** El cierre es a las 5pm. Si llega después de las 3:30pm, no le dará tiempo a ver las salas y una película.
 
 ## Cómo llegar a pie, en ferri o en hidroavión
 

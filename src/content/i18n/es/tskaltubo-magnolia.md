@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tskaltubo-magnolia
-srcHash: '827e324d1dd0'
+srcHash: '10cffdf34299'
 title: 'Magnolia: guía de viaje de Tskaltubo (4.3★)'
 description: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Tiene una valoración de 4.3★ (845 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Su horario actual es poco habitual. Los lunes, miércoles, viernes y domingos no cierra en todo el día, mientras que los martes, jueves y sábados abre de 11:00 a 00:00. Por eso es uno de los pocos sitios de esta tranquila localidad donde se puede cenar tarde después de visitar las cuevas o los baños, siempre que se elija bien la noche.
+quickAnswer: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Su horario es poco habitual. Los lunes, miércoles, viernes y domingos no cierra en todo el día, mientras que los martes, jueves y sábados abre de 11:00 a 00:00. Por eso es uno de los pocos sitios de esta tranquila localidad donde se puede cenar tarde después de visitar las cuevas o los baños, siempre que se elija bien la noche.
 faq:
   - q: ¿Abre Magnolia toda la noche en Tskaltubo?
-    a: Solo algunas noches. Actualmente abre 24 horas los lunes, miércoles, viernes y domingos, y de 11:00 a 00:00 los martes, jueves y sábados. Como el horario puede variar según la temporada, consulte la ficha actualizada de Google antes de ir a última hora.
+    a: Solo algunas noches. Abre 24 horas los lunes, miércoles, viernes y domingos, y de 11:00 a 00:00 los martes, jueves y sábados. Como el horario puede variar según la temporada, consulte la ficha actualizada de Google antes de ir a última hora.
   - q: ¿Cómo se llega a Magnolia desde Kutaisi?
     a: 'Tskaltubo está a unos 20 minutos en coche al noroeste de Kutaisi. Durante el día hay marshrutkas entre ambas localidades. Por la noche resulta más cómodo el taxi o una aplicación de transporte como Bolt. Enseñe al conductor la dirección en georgiano: ზაქარია ფალიაშვილის ქუჩა 1.'
   - q: ¿Qué tipo de comida sirve Magnolia?
@@ -28,7 +28,7 @@ Google lo clasifica como restaurante de cocina de Europa del Este, con precios d
 
 ## Una cocina que alterna los días
 
-Conviene organizarse en función del horario, que por ahora cambia de un día a otro:
+Conviene organizarse en función del horario, que cambia de un día a otro:
 
 - **Lunes, miércoles, viernes y domingo:** abierto 24 horas
 - **Martes, jueves y sábado:** de 11:00 a 00:00

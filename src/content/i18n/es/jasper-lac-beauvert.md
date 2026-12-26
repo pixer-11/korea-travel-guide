@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-lac-beauvert
-srcHash: '5fb566bf93d0'
+srcHash: '1feae39e9ede'
 title: 'Lac Beauvert: guía de viaje de Jasper (4.8★)'
 description: A pocos minutos en coche al este del núcleo urbano de Jasper, por la Old Fort Point Road, se encuentra Lac Beauvert, un pequeño lago de aguas verde glaciar en cuya orilla se alza el Fairmont Jasper Park Lodge. Con una valoración de 4.8★ (286 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A pocos minutos en coche al este del núcleo urbano de Jasper, por la Old Fort Point Road, se encuentra Lac Beauvert, un pequeño lago de aguas verde glaciar en cuya orilla se alza el Fairmont Jasper Park Lodge. Lo ideal es recorrer el sendero llano que lo rodea a primera o a última hora del día, cuando el color del agua es más intenso y la orilla está tranquila. Reserve entre 1 y 2 horas para la visita y no olvide llevar un pase válido de Parks Canada.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hace falta algún pase para visitar Lac Beauvert?
     a: Sí. Todo aquel que se detenga en el Parque Nacional de Jasper necesita un pase válido de Parks Canada. Puede adquirirlo en el centro de visitantes de Jasper o por internet, donde figuran las tarifas vigentes.
   - q: ¿Cuál es el mejor momento del día para la visita?
-    a: A primera hora de la mañana el agua está en calma, se forman reflejos y hay bastantes posibilidades de ver uapitíes. Al atardecer también reina la tranquilidad. Según Google, el lago está abierto actualmente las 24 horas, y en una noche despejada merece la pena quedarse a contemplar el cielo de esta Reserva de Cielo Oscuro.
+    a: A primera hora de la mañana el agua está en calma, se forman reflejos y hay bastantes posibilidades de ver uapitíes. Al atardecer también reina la tranquilidad. Según Google, el lago está abierto las 24 horas, y en una noche despejada merece la pena quedarse a contemplar el cielo de esta Reserva de Cielo Oscuro.
   - q: ¿Pueden usar las instalaciones del Fairmont Jasper Park Lodge quienes no se alojan en él?
     a: Los restaurantes y las terrazas del hotel están abiertos también al público no alojado. Por los jardines, no se salga de los caminos señalizados ni pise el campo de golf. Si le interesa algún alquiler de temporada, pregunte en la recepción.
 ---
@@ -36,7 +36,7 @@ Desde el núcleo urbano de Jasper, diríjase hacia el este, cruce el río Athaba
 
 Un sendero circular bordea el agua y aprovecha los caminos del hotel. Es casi todo llano y fácil, apto para cualquier forma física. Si se para a hacer fotos, cuente con entre 1 y 2 horas. Las mañanas sin viento, la superficie del lago refleja las Montañas Rocosas que lo rodean, y el color alcanza su máxima intensidad cuando el sol está lo bastante alto como para iluminar las zonas poco profundas.
 
-Según Google, el lago está abierto actualmente las 24 horas. Jasper tiene la designación de Reserva de Cielo Oscuro, de modo que una noche despejada aquí es una buena ocasión para ver un cielo verdaderamente negro. Lleve una linterna frontal. Las condiciones dentro del parque varían según la estación y tras sucesos como el incendio forestal de 2024, así que consulte los informes de senderos de Parks Canada antes de salir.
+Según Google, el lago está abierto las 24 horas. Jasper tiene la designación de Reserva de Cielo Oscuro, de modo que una noche despejada aquí es una buena ocasión para ver un cielo verdaderamente negro. Lleve una linterna frontal. Las condiciones dentro del parque varían según la estación y tras sucesos como el incendio forestal de 2024, así que consulte los informes de senderos de Parks Canada antes de salir.
 
 Qué llevar:
 

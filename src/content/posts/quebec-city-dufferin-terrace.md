@@ -54,18 +54,18 @@ place:
 tags:
   - "quebec city"
   - "viewpoint"
-quickAnswer: "Dufferin Terrace is the long wooden boardwalk along the cliff edge in Old Quebec, Quebec City, running past the Château Frontenac with views over the St. Lawrence River. It is currently listed as open 24 hours and costs nothing to walk. Allow 30–60 minutes, and to dodge the crowds, avoid weekends between 12pm and 10pm, when it is typically busiest."
+quickAnswer: Dufferin Terrace is the long wooden boardwalk along the cliff edge in Old Quebec, Quebec City, running past the Château Frontenac with views over the St. Lawrence River. It is listed as open 24 hours and costs nothing to walk. Allow 30–60 minutes, and to dodge the crowds, avoid weekends between 12pm and 10pm, when it is typically busiest.
 faq:
-  - q: "When is the quietest time to visit Dufferin Terrace?"
-    a: "The forecast gives no specific quiet window, but it does flag weekends from 12pm to 10pm as the busiest period. Go on a weekend morning before noon, or on a weekday, for more room at the railing."
-  - q: "How do I get from Lower Town up to Dufferin Terrace?"
-    a: "Take the Old Quebec Funicular from the Petit-Champlain area. It lets you out at the north end of the terrace. You can also climb the Breakneck Stairs (Escalier Casse-Cou) and walk up the streets above."
-  - q: "How long should I spend on Dufferin Terrace?"
-    a: "Allow 30–60 minutes for the boardwalk itself. Add an hour or more if you continue south along the Governors' Promenade toward the Plains of Abraham."
-  - q: "Is Dufferin Terrace open at night?"
-    a: "It's currently listed as open 24 hours. In the evening the Château Frontenac is floodlit and you can see the lights of Lévis across the river."
-  - q: "What is there to do on Dufferin Terrace in winter?"
-    a: "A toboggan slide is set up near the Château Frontenac end, with wooden toboggans running down an icy track. The dates depend on conditions, so check before you go, and wear boots with good grip for the icy boards."
+  - q: When is the quietest time to visit Dufferin Terrace?
+    a: The forecast gives no specific quiet window, but it does flag weekends from 12pm to 10pm as the busiest period. Go on a weekend morning before noon, or on a weekday, for more room at the railing.
+  - q: How do I get from Lower Town up to Dufferin Terrace?
+    a: Take the Old Quebec Funicular from the Petit-Champlain area. It lets you out at the north end of the terrace. You can also climb the Breakneck Stairs (Escalier Casse-Cou) and walk up the streets above.
+  - q: How long should I spend on Dufferin Terrace?
+    a: Allow 30–60 minutes for the boardwalk itself. Add an hour or more if you continue south along the Governors' Promenade toward the Plains of Abraham.
+  - q: Is Dufferin Terrace open at night?
+    a: It's listed as open 24 hours. In the evening the Château Frontenac is floodlit and you can see the lights of Lévis across the river.
+  - q: What is there to do on Dufferin Terrace in winter?
+    a: A toboggan slide is set up near the Château Frontenac end, with wooden toboggans running down an icy track. The dates depend on conditions, so check before you go, and wear boots with good grip for the icy boards.
 aiGenerated: true
 draft: false
 ---
@@ -106,7 +106,7 @@ In winter the terrace changes. A long toboggan slide is set up near the Château
 
 This is a well-known landmark, not a quiet corner, and the forecast is clear about when to stay away. Try not to show up on a weekend between 12pm and 10pm. That's when it is usually at its busiest, with tour groups, buskers and the funicular queue all competing for the same planks.
 
-Because the terrace is currently listed as open 24 hours, you have options outside that window. A weekend morning before noon is the obvious pick. Weekdays are generally easier too, though the forecast gives no specific quiet hours for them. After dark the Château is floodlit and the lights of Lévis come on across the water.
+Because the terrace is listed as open 24 hours, you have options outside that window. A weekend morning before noon is the obvious pick. Weekdays are generally easier too, though the forecast gives no specific quiet hours for them. After dark the Château is floodlit and the lights of Lévis come on across the water.
 
 ## Doing the terrace the Québécois way
 

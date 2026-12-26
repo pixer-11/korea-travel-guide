@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: goa-st-augustine-tower-goa
-srcHash: '29884c0c7467'
+srcHash: 'c5e160704ee6'
 title: 'Torre de San Agustín: guía de viaje de Goa (4.5★)'
 description: 'En la Colina Santa (Holy Hill) de Vieja Goa, a poca distancia a pie de la Basílica del Buen Jesús, se alza la Torre de San Agustín: un campanario de laterita de 46 m, único vestigio en pie de un complejo eclesiástico agustino terminado en 1602. Valoración de 4.5★ (4,290 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la Colina Santa (Holy Hill) de Vieja Goa, a poca distancia a pie de la Basílica del Buen Jesús, se alza la Torre de San Agustín. Este campanario de laterita de 46 m es lo único que sigue en pie de un complejo eclesiástico agustino terminado en 1602. Según la información actual, abre de 9am–5pm. Lo más tranquilo suele ser entre semana de 9am–11am y los fines de semana de 9am–10am. Conviene evitar los fines de semana de 11am a 5pm.
+quickAnswer: En la Colina Santa (Holy Hill) de Vieja Goa, a poca distancia a pie de la Basílica del Buen Jesús, se alza la Torre de San Agustín. Este campanario de laterita de 46 m es lo único que sigue en pie de un complejo eclesiástico agustino terminado en 1602. Según la información publicada, abre de 9am–5pm. Lo más tranquilo suele ser entre semana de 9am–11am y los fines de semana de 9am–10am. Conviene evitar los fines de semana de 11am a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Torre de San Agustín?
     a: Por lo general, entre semana de 9am–11am y los fines de semana de 9am–10am. Los fines de semana entre las 11am y las 5pm suele haber más afluencia, así que es mejor evitar esa franja.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para las ruinas bastan unos 30–45 minutos. Si además quiere ver la Basílica del Buen Jesús, la Catedral de Santa Catalina (Sé Cathedral), la Iglesia de San Francisco de Asís y el Museo Arqueológico, reserve media jornada.
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información actual, de 9am–5pm. Como los horarios de los lugares patrimoniales pueden variar según la temporada y en días festivos, consulte los avisos del recinto o la información oficial antes de ir.
+    a: Según la información publicada, de 9am–5pm. Como los horarios de los lugares patrimoniales pueden variar según la temporada y en días festivos, consulte los avisos del recinto o la información oficial antes de ir.
 ---
 
 ## Cuatro pisos de piedra rojiza
@@ -49,7 +49,7 @@ Algunas costumbres prácticas resultan útiles:
 - **Vístase pensando en la iglesia de al lado.** La ruina no es un lugar de culto, pero la mayoría de la gente la combina con la Basílica y la Catedral de Santa Catalina, donde todavía se celebran oficios. Llevar hombros y rodillas cubiertos le ahorrará complicaciones.
 - **Consulte los detalles en la entrada.** El recinto se gestiona como monumento protegido. Las normas de acceso y, en su caso, la venta de entradas se indican en la puerta, y la información oficial del Servicio Arqueológico de la India (Archaeological Survey of India) recoge los datos actualizados.
 
-Según la información actual, el horario es de 9am–5pm. Aun así, los lugares patrimoniales modifican sus horarios a lo largo del año y en torno a los festivos, de modo que conviene confirmarlo antes de hacer el viaje expresamente.
+Según la información publicada, el horario es de 9am–5pm. Aun así, los lugares patrimoniales modifican sus horarios a lo largo del año y en torno a los festivos, de modo que conviene confirmarlo antes de hacer el viaje expresamente.
 
 ## Cómo combinarla con el resto de Vieja Goa
 

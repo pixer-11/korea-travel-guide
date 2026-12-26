@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nazca-acueductos-de-cantalloc
-srcHash: 'f216a45c50de'
+srcHash: 'caaf3b3b9e67'
 title: 'Acueductos de Cantalloc: guía de viaje de Nazca (4.6★)'
 description: A unos 4 km al este de la ciudad de Nazca se encuentra el sitio arqueológico de los Acueductos de Cantalloc, donde decenas de pozos de piedra en espiral descienden hasta los canales subterráneos que construyó la cultura nazca. Con 4.6★ (956 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 4 km al este de la ciudad de Nazca se encuentra el sitio arqueológico de los Acueductos de Cantalloc, donde decenas de pozos de piedra en espiral descienden hasta los canales subterráneos que construyó la cultura nazca. Calcule alrededor de una hora de visita y procure llegar temprano. La afluencia es mínima entre las 8am y las 10am entre semana y entre las 8am y las 9am los fines de semana; el momento de mayor afluencia son las tardes de fin de semana, de 1pm a 6pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a los Acueductos de Cantalloc desde la ciudad de Nazca?
     a: El sitio está a unos 4 km al este del centro, a unos 10–15 minutos en coche. Tome un taxi, acuerde antes la tarifa y pida al conductor que lo espere. También puede apuntarse a un recorrido corto, que a menudo combina Cantalloc con las ruinas de Los Paredones.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, la mayor calma se da de 8am a 10am y de 5pm a 6pm. La franja de la tarde solo sirve los martes y jueves, que actualmente cierran a las 6pm; los lunes, miércoles y viernes el cierre es a las 5pm. Los fines de semana conviene ir de 8am a 9am y evitar el periodo de mayor afluencia, de 1pm a 6pm.
+    a: Entre semana, la mayor calma se da de 8am a 10am y de 5pm a 6pm. La franja de la tarde solo sirve los martes y jueves, que cierran a las 6pm; los lunes, miércoles y viernes el cierre es a las 5pm. Los fines de semana conviene ir de 8am a 9am y evitar el periodo de mayor afluencia, de 1pm a 6pm.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una hora aproximadamente basta para recorrer la hilera de ojos en espiral y ver los tramos de canal abierto. Añada unos 30 minutos si también se detiene en Los Paredones por el camino.
   - q: ¿Se puede bajar al interior de las espirales?
@@ -53,7 +53,7 @@ Las primeras horas del día son las mejores. Según la afluencia habitual, Canta
 
 Evite en lo posible llegar una tarde de fin de semana. **De 1pm a 6pm los sábados y domingos** se registra la mayor afluencia, y es además cuando el sol castiga con más fuerza un sitio al aire libre casi sin sombra.
 
-Entre semana hay un rato de calma por la tarde, de 5pm a 6pm, aunque con un inconveniente. Actualmente el sitio cierra a las 5pm los lunes, miércoles y viernes, así que esa franja solo sirve los martes y jueves, cuando permanece abierto hasta las 6pm. Los fines de semana el horario vigente es de 8am a 6pm.
+Entre semana hay un rato de calma por la tarde, de 5pm a 6pm, aunque con un inconveniente. El sitio cierra a las 5pm los lunes, miércoles y viernes, así que esa franja solo sirve los martes y jueves, cuando permanece abierto hasta las 6pm. Los fines de semana el horario vigente es de 8am a 6pm.
 
 Como ocurre en la mayoría de los sitios arqueológicos del Perú, los horarios pueden variar a lo largo del año y en días festivos. Consulte el horario publicado antes de ir.
 

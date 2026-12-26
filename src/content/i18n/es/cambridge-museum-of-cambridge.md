@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cambridge-museum-of-cambridge
-srcHash: 'd3061f0f7b0d'
+srcHash: 'df9d7c98eb91'
 title: 'Museo de Cambridge (Museum of Cambridge): guía de viaje (4.3★)'
 description: 'En lo alto de la cuesta que sube desde el puente de Magdalene, una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, alberga hoy el Museo de Cambridge, un pequeño museo de costumbres populares con salón de té. Valoración de 4.3★ (333 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Cambridge (Museum of Cambridge) es un pequeño museo de costumbres populares con salón de té. Ocupa una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, en lo alto de la cuesta que sube desde el puente de Magdalene (Magdalene Bridge). Actualmente abre lunes, viernes y sábado de 10am–5pm y domingo de 11am–5pm, y cierra de martes a jueves. La visita dura alrededor de una hora y combina bien con Kettle's Yard y Castle Mound, a pocos pasos calle arriba.
+quickAnswer: El Museo de Cambridge (Museum of Cambridge) es un pequeño museo de costumbres populares con salón de té. Ocupa una antigua posada del siglo XVII con entramado de madera, en 2-3 Castle St, Cambridge, en lo alto de la cuesta que sube desde el puente de Magdalene (Magdalene Bridge). Abre lunes, viernes y sábado de 10am–5pm y domingo de 11am–5pm, y cierra de martes a jueves. La visita dura alrededor de una hora y combina bien con Kettle's Yard y Castle Mound, a pocos pasos calle arriba.
 faq:
   - q: ¿Qué días abre el Museo de Cambridge?
-    a: Actualmente abre lunes, viernes y sábado de 10am–5pm y domingo de 11am–5pm. Martes, miércoles y jueves permanece cerrado. Como el horario puede variar según la temporada, conviene consultar la web oficial antes de ir.
+    a: Abre lunes, viernes y sábado de 10am–5pm y domingo de 11am–5pm. Martes, miércoles y jueves permanece cerrado. Como el horario puede variar según la temporada, conviene consultar la web oficial antes de ir.
   - q: ¿Cómo se llega al Museo de Cambridge?
     a: La dirección es 2-3 Castle St, CB3 0AQ. Desde Market Square, baje por Bridge Street, cruce el puente de Magdalene y siga cuesta arriba por Castle Street; a pie se tarda unos 10–15 minutos. Si sale de la estación de tren, lo más práctico es tomar primero un autobús hasta el centro.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -45,7 +45,7 @@ Desde la estación de tren de Cambridge hay que atravesar toda la ciudad, lo que
 
 ## Cómo elegir el día
 
-Los días de apertura sorprenden a más de uno. Actualmente el museo abre en este horario:
+Los días de apertura sorprenden a más de uno. El museo abre en este horario:
 
 - Lunes: 10am–5pm
 - Viernes: 10am–5pm

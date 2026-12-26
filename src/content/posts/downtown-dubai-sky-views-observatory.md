@@ -60,16 +60,16 @@ tags:
   - "night view"
 quickAnswer: "Sky Views Observatory sits at the top of the Address Sky View towers in Downtown Dubai, a short walk from Dubai Mall and Burj Khalifa/Dubai Mall Metro Station on the Red Line. It is calmest on weekdays from 10am to 11am and on weekends from 10am to 2pm. Avoid weekends between 4pm and 8pm, when it is busiest."
 faq:
-  - q: "When is the quietest time to visit Sky Views Observatory?"
-    a: "On weekdays it is usually calmest between 10am and 11am. On weekends the quiet window runs from 10am to 2pm. Try not to go on weekends between 4pm and 8pm, the busiest period."
-  - q: "How do I get to Sky Views Observatory?"
-    a: "Take the Dubai Metro Red Line to Burj Khalifa/Dubai Mall Station and walk through Dubai Mall to the Address Sky View towers on its northern edge. Enter through the hotel complex, not the Burj Khalifa ticket hall."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10:00am–8:00pm every day. Hours can change by season and on holidays, so check the official site before you go."
-  - q: "Is the Edge Walk included in general entry?"
-    a: "No. The Edge Walk is booked separately and has its own age, height and health rules. You'll find them, with current prices, on the official site."
-  - q: "How long should I spend there?"
-    a: "Allow 45 minutes to an hour for the deck and glass slide, plus extra time if you book the Edge Walk. It fits easily alongside Dubai Mall and the Dubai Fountain in half a day."
+  - q: When is the quietest time to visit Sky Views Observatory?
+    a: On weekdays it is usually calmest between 10am and 11am. On weekends the quiet window runs from 10am to 2pm. Try not to go on weekends between 4pm and 8pm, the busiest period.
+  - q: How do I get to Sky Views Observatory?
+    a: Take the Dubai Metro Red Line to Burj Khalifa/Dubai Mall Station and walk through Dubai Mall to the Address Sky View towers on its northern edge. Enter through the hotel complex, not the Burj Khalifa ticket hall.
+  - q: What are the opening hours?
+    a: It opens 10:00am–8:00pm every day. Hours can change by season and on holidays, so check the official site before you go.
+  - q: Is the Edge Walk included in general entry?
+    a: No. The Edge Walk is booked separately and has its own age, height and health rules. You'll find them, with current prices, on the official site.
+  - q: How long should I spend there?
+    a: Allow 45 minutes to an hour for the deck and glass slide, plus extra time if you book the Edge Walk. It fits easily alongside Dubai Mall and the Dubai Fountain in half a day.
 aiGenerated: true
 draft: false
 ---
@@ -100,7 +100,7 @@ It is booked separately from general entry. It also has its own rules on age, he
 
 ## When to go up
 
-At the moment the observatory opens 10:00am–8:00pm every day of the week. Hours can change through the year and on holidays, so check the official site for this month's times.
+The observatory opens 10:00am–8:00pm every day of the week. Hours can change through the year and on holidays, so check the official site for this month's times.
 
 The forecast pattern is clear:
 

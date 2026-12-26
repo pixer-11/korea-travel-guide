@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: inverness-clava-cairns
-srcHash: '4890de7a3638'
+srcHash: 'e261ee721a19'
 title: 'Clava Cairns: guía de viaje desde Inverness (4.7★)'
 description: A unos 10 km al este de Inverness y a pocos minutos en coche del campo de batalla de Culloden se encuentra Clava Cairns, un conjunto funerario de la Edad del Bronce. Con 4.7★ (5,290 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
-quickAnswer: A unos 10 km al este de Inverness, y a poca distancia en coche del campo de batalla de Culloden, se conserva Clava Cairns, un conjunto funerario de la Edad del Bronce. Lo forman tres túmulos de piedra rodeados cada uno por un círculo de menhires, y figura actualmente como abierto las 24 horas. Calcule entre 45 minutos y una hora de visita. Si prefiere evitar los autocares de excursiones, vaya a primera o a última hora del día.
+quickAnswer: A unos 10 km al este de Inverness, y a poca distancia en coche del campo de batalla de Culloden, se conserva Clava Cairns, un conjunto funerario de la Edad del Bronce. Lo forman tres túmulos de piedra rodeados cada uno por un círculo de menhires, y figura como abierto las 24 horas. Calcule entre 45 minutos y una hora de visita. Si prefiere evitar los autocares de excursiones, vaya a primera o a última hora del día.
 faq:
   - q: ¿Cómo se llega a Clava Cairns desde Inverness sin coche?
     a: No hay autobús directo. Puede ir en autobús hasta Culloden y caminar después unos 20–30 minutos por estrechos caminos rurales sin aceras, o bien tomar un taxi. Además, muchas excursiones de un día desde Inverness por las Tierras Altas o dedicadas a Outlander hacen parada aquí.
   - q: ¿Se puede visitar Clava Cairns a cualquier hora del día?
-    a: Según Google, el recinto está abierto actualmente las 24 horas, y no tiene puerta. Como las condiciones de apertura pueden cambiar, consulte la web oficial de Historic Environment Scotland antes de ir a primera hora de la mañana o por la tarde-noche.
+    a: Según Google, el recinto está abierto las 24 horas, y no tiene puerta. Como las condiciones de apertura pueden cambiar, consulte la web oficial de Historic Environment Scotland antes de ir a primera hora de la mañana o por la tarde-noche.
   - q: ¿Cuánto tiempo hace falta para ver Clava Cairns?
     a: La mayoría de los visitantes dedican entre 45 minutos y una hora a recorrer los tres túmulos y leer los paneles. Si piensa visitar también el campo de batalla de Culloden, a 1,6 km aproximadamente, cuente con una o dos horas más.
   - q: ¿Hay aseos o cafetería en Clava Cairns?
@@ -46,7 +46,7 @@ El aparcamiento se reduce a un pequeño ensanche junto a la carretera. Cuando se
 
 ## Cómo disfrutar de las piedras sin aglomeraciones
 
-Clava goza de enorme popularidad, en parte gracias a Outlander: lugares como este inspiraron las piedras de Craigh na Dun que aparecen en las novelas. Los autocares de excursiones suelen parar aquí a mediodía, muchas veces justo después de visitar Culloden. Si llega temprano por la mañana o al atardecer, lo normal es compartir los círculos con mucha menos gente. Aunque Google indica actualmente que el recinto abre las 24 horas, consulte la web de Historic Environment Scotland antes de organizar una visita al amanecer o al anochecer.
+Clava goza de enorme popularidad, en parte gracias a Outlander: lugares como este inspiraron las piedras de Craigh na Dun que aparecen en las novelas. Los autocares de excursiones suelen parar aquí a mediodía, muchas veces justo después de visitar Culloden. Si llega temprano por la mañana o al atardecer, lo normal es compartir los círculos con mucha menos gente. Aunque Google indica que el recinto abre las 24 horas, consulte la web de Historic Environment Scotland antes de organizar una visita al amanecer o al anochecer.
 
 Unas cuantas costumbres ayudan a que todo vaya bien:
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: stuttgart-markthalle-stuttgart
-srcHash: '70e494f0ed90'
+srcHash: '4c557b411854'
 title: 'Markthalle: guía de viaje de Stuttgart (4.6★)'
 description: En pleno centro de Stuttgart, en la Dorotheenstraße 4 y a pocos pasos de la Schillerplatz y del Altes Schloss, se alza la Markthalle, un mercado gastronómico con puestos de quesos, carnes y productos internacionales bajo una cubierta modernista de principios del siglo XX. Con una valoración de 4.6★ (9,994 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En pleno centro de Stuttgart, en la Dorotheenstraße 4 y a pocos pasos de la Schillerplatz y del Altes Schloss, se encuentra la Markthalle, un mercado gastronómico cuyos puestos de quesos, carnes y productos internacionales se reparten bajo una cubierta modernista de principios del siglo XX. La mayor afluencia se concentra el sábado de 9am a 5pm, así que conviene ir entre semana o llegar el sábado poco después de que abra, a las 7am. Actualmente abre de lunes a viernes de 7:30am a 6:30pm y los sábados de 7am a 5pm. Los domingos permanece cerrado.
+quickAnswer: En pleno centro de Stuttgart, en la Dorotheenstraße 4 y a pocos pasos de la Schillerplatz y del Altes Schloss, se encuentra la Markthalle, un mercado gastronómico cuyos puestos de quesos, carnes y productos internacionales se reparten bajo una cubierta modernista de principios del siglo XX. La mayor afluencia se concentra el sábado de 9am a 5pm, así que conviene ir entre semana o llegar el sábado poco después de que abra, a las 7am. Abre de lunes a viernes de 7:30am a 6:30pm y los sábados de 7am a 5pm. Los domingos permanece cerrado.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Markthalle de Stuttgart?
     a: Evite el sábado entre las 9am y las 5pm, que es cuando el mercado está más concurrido. Lo más recomendable es ir entre semana o, si va en sábado, llegar poco después de la apertura de las 7am, antes de las 9am.
   - q: ¿Qué horario tiene? ¿Abre los domingos?
-    a: Actualmente abre de lunes a viernes de 7:30am a 6:30pm y los sábados de 7am a 5pm. Los domingos está cerrado. Como el horario puede variar en torno a los días festivos, le aconsejamos consultarlo antes de ir.
+    a: Abre de lunes a viernes de 7:30am a 6:30pm y los sábados de 7am a 5pm. Los domingos está cerrado. Como el horario puede variar en torno a los días festivos, le aconsejamos consultarlo antes de ir.
   - q: ¿Cómo se llega a la Markthalle de Stuttgart?
     a: Se encuentra en la Dorotheenstraße 4, en el centro de la ciudad y cerca de la Schillerplatz. Desde la estación central (Hauptbahnhof) se llega a pie en unos 15 minutos recorriendo la Königstraße. Otra opción es tomar el tranvía urbano (Stadtbahn) hasta Charlottenplatz o Rathaus y caminar unos minutos desde allí.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -53,7 +53,7 @@ Cada mostrador tiene los precios a la vista. Antes de encargar una buena pieza d
 
 El sábado es el día en que el mercado se llena. La franja de mayor afluencia del fin de semana va de 9am a 5pm, es decir, prácticamente todo el horario de apertura de ese día. Si llega después de las 9am, tendrá que abrirse paso por los pasillos entre bolsas de la compra y carritos de bebé.
 
-La solución es sencilla. Los sábados las puertas abren actualmente a las 7am, lo que le deja unas dos horas de margen antes de que llegue el grueso del público. La otra alternativa es ir entre semana, ya que de lunes a viernes el horario actual es de 7:30am a 6:30pm. El sábado se cierra antes, a las 5pm, y el domingo no abre. Como el horario puede cambiar en torno a los días festivos, compruébelo antes de desplazarse expresamente.
+La solución es sencilla. Los sábados las puertas abren a las 7am, lo que le deja unas dos horas de margen antes de que llegue el grueso del público. La otra alternativa es ir entre semana, ya que de lunes a viernes el horario es de 7:30am a 6:30pm. El sábado se cierra antes, a las 5pm, y el domingo no abre. Como el horario puede cambiar en torno a los días festivos, compruébelo antes de desplazarse expresamente.
 
 ## Cómo llegar a la Dorotheenstraße 4
 

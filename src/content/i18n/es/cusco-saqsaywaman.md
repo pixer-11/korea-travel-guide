@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-saqsaywaman
-srcHash: '5b14258e85d0'
+srcHash: 'f2f56abde450'
 title: 'Sacsayhuamán: guía de viaje de Cusco (4.7★)'
 description: 'Sacsayhuamán se alza en la colina que domina la Plaza de Armas de Cusco, a unos 20–30 minutos de subida a pie, y la entrada está incluida en el Boleto Turístico del Cusco, sin boleto aparte. 4.7★ (20,580 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Sacsayhuamán se alza en la colina que domina la Plaza de Armas de Cusco, a unos 20–30 minutos de subida a pie, y para entrar no hace falta un boleto aparte, ya que el acceso está incluido en el Boleto Turístico del Cusco. Todos los días de la semana, el momento más tranquilo es de 7am a 9am. Los fines de semana conviene no llegar entre las 10am y la 1pm ni entre las 2pm y las 4pm.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1.5 y 2 horas para el recinto. Si añade Cristo Blanco, Q'enqo y los sitios que hay más arriba por la carretera, reserve medio día.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 7am a 5:30pm. Como el horario puede variar, consulte la web oficial del Ministerio de Cultura antes de ir.
+    a: Abre todos los días de 7am a 5:30pm. Como el horario puede variar, consulte la web oficial del Ministerio de Cultura antes de ir.
 ---
 
 ## Muros que empequeñecen al visitante
@@ -46,7 +46,7 @@ Puede combinar la visita con otros lugares cercanos de la carretera hacia el nor
 
 ## Cómo adelantarse a los grupos de excursión
 
-Sacsayhuamán figura entre los sitios más visitados de los alrededores de Cusco, y los tours por la ciudad llegan en oleadas. Actualmente, las puertas abren a las 7am y cierran a las 5:30pm. Como el horario puede variar, consulte la web oficial del Ministerio de Cultura antes de ir.
+Sacsayhuamán figura entre los sitios más visitados de los alrededores de Cusco, y los tours por la ciudad llegan en oleadas. Las puertas abren a las 7am y cierran a las 5:30pm. Como el horario puede variar, consulte la web oficial del Ministerio de Cultura antes de ir.
 
 Si llega entre las 7am y las 9am, cualquier día de la semana, tendrá los muros prácticamente para usted. Los fines de semana, evite las franjas de 10am a 1pm y de 2pm a 4pm. Son las horas punta, en las que los grupos se agolpan junto a las grandes piedras para hacerse fotos.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: rome-terrazza-delle-quadrighe
-srcHash: '8195f06154c3'
+srcHash: 'dc7827e3cc41'
 title: 'Terrazza delle Quadrighe: guía de viaje de Roma (4.6★)'
 description: En lo alto del Vittoriano, en la Piazza Venezia de Roma, la Terrazza delle Quadrighe ofrece vistas de 360° sobre el Foro Romano, el Coliseo y la cúpula de San Pedro; se sube en un ascensor de cristal. Con 4.6★ (590 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: La Terrazza delle Quadrighe es la azotea que corona el Vittoriano, en la Piazza Venezia de Roma. Se accede en un ascensor de cristal y desde arriba se disfruta de una vista de 360° sobre el Foro Romano, el Coliseo y la cúpula de San Pedro. Actualmente abre de 9:30am a 6:45pm, pero el horario del mirador varía a lo largo del año, así que conviene consultar la web oficial del Vittoriano antes de ir. Calcule entre 30 y 45 minutos en la terraza, o unas dos horas si también quiere recorrer el monumento.
+quickAnswer: La Terrazza delle Quadrighe es la azotea que corona el Vittoriano, en la Piazza Venezia de Roma. Se accede en un ascensor de cristal y desde arriba se disfruta de una vista de 360° sobre el Foro Romano, el Coliseo y la cúpula de San Pedro. Abre de 9:30am a 6:45pm, pero el horario del mirador varía a lo largo del año, así que conviene consultar la web oficial del Vittoriano antes de ir. Calcule entre 30 y 45 minutos en la terraza, o unas dos horas si también quiere recorrer el monumento.
 faq:
   - q: ¿Cómo se llega a la Terrazza delle Quadrighe?
     a: La terraza se encuentra en lo alto del Vittoriano, en la Piazza Venezia. En la plaza paran numerosas líneas de autobús urbano, y desde la estación Colosseo (línea B del metro) hay unos 15 minutos a pie por la Via dei Fori Imperiali. El ascensor de cristal está en la parte trasera del monumento, del lado del Capitolio.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de la semana de 9:30am a 6:45pm. El horario del mirador cambia a lo largo del año y en algunos festivos, de modo que es recomendable consultar en la web oficial del Vittoriano el horario de este mes.
+    a: Abre todos los días de la semana de 9:30am a 6:45pm. El horario del mirador cambia a lo largo del año y en algunos festivos, de modo que es recomendable consultar en la web oficial del Vittoriano el horario de este mes.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para la terraza bastan entre 30 y 45 minutos. Si además desea recorrer las terrazas exteriores del monumento y visitar el Museo Centrale del Risorgimento, que se encuentra en su interior, reserve unas dos horas.
   - q: ¿Qué se ve desde arriba?
@@ -61,7 +61,7 @@ Una vez en la terraza, el ambiente se relaja. La gente se apoya en las barandill
 
 Aquí importa más la luz que la hora. Por la mañana, el sol baña el Foro y el Coliseo, ideal para fotografiar hacia el sureste. A última hora de la tarde, en cambio, la luz dora las cúpulas del oeste.
 
-El horario actual es de 9:30am a 6:45pm. En invierno el sol se pone bastante antes del cierre, por lo que una visita tardía permite ver cómo la ciudad se tiñe de dorado. No obstante, el horario varía según la temporada: si piensa subir al atardecer, consulte antes en la web oficial el horario de este mes.
+El horario es de 9:30am a 6:45pm. En invierno el sol se pone bastante antes del cierre, por lo que una visita tardía permite ver cómo la ciudad se tiñe de dorado. No obstante, el horario varía según la temporada: si piensa subir al atardecer, consulte antes en la web oficial el horario de este mes.
 
 Comparada con el Coliseo o con las cúpulas del Vaticano, la terraza sigue siendo bastante desconocida. Muchos visitantes pasan por debajo durante todo el día sin saber que hay un ascensor que sube aún más alto. Si llega poco después de la apertura, normalmente encontrará menos gente junto a la barandilla. Los grupos organizados que recorren la Piazza Venezia a mediodía suelen llenar primero las terrazas inferiores.
 

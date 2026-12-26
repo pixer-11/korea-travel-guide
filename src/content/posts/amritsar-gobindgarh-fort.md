@@ -61,37 +61,18 @@ place:
 tags:
   - amritsar
   - old quarter
-quickAnswer: >-
-  Gobindgarh Fort in Amritsar is an 18th-century brick fortress on Old Cantt
-  Road, a short e-rickshaw ride from the Golden Temple, with a war museum, live
-  performances and Punjabi food carts inside its walls. It currently opens
-  10am–10pm. Weekdays are calmest from 10am–12pm and again from 9pm–10pm; on
-  weekends, arrive at 10am, because by 1pm–2pm and from 5pm the crowds have
-  built.
+quickAnswer: Gobindgarh Fort in Amritsar is an 18th-century brick fortress on Old Cantt Road, a short e-rickshaw ride from the Golden Temple, with a war museum, live performances and Punjabi food carts inside its walls. It opens 10am–10pm. Weekdays are calmest from 10am–12pm and again from 9pm–10pm; on weekends, arrive at 10am, because by 1pm–2pm and from 5pm the crowds have built.
 faq:
   - q: When is the quietest time to visit Gobindgarh Fort?
-    a: >-
-      On weekdays it's quietest from 10am to 12pm and from 9pm to 10pm. On
-      weekends only 10am–11am is quiet. Avoid 1pm–2pm and 5pm–10pm on weekends,
-      which are the busiest times.
+    a: On weekdays it's quietest from 10am to 12pm and from 9pm to 10pm. On weekends only 10am–11am is quiet. Avoid 1pm–2pm and 5pm–10pm on weekends, which are the busiest times.
   - q: How do I get to Gobindgarh Fort from the Golden Temple?
-    a: >-
-      Take an e-rickshaw or auto-rickshaw to Old Cantt Road near Vijay Chowk and
-      Lohgarh Chowk, a few minutes' ride across the old city. Agree the fare
-      first, or use a ride-hailing app.
+    a: Take an e-rickshaw or auto-rickshaw to Old Cantt Road near Vijay Chowk and Lohgarh Chowk, a few minutes' ride across the old city. Agree the fare first, or use a ride-hailing app.
   - q: How long should I spend at Gobindgarh Fort?
-    a: >-
-      Plan on two to three hours for the war museum, the Toshakhana and the
-      ramparts. Allow longer if you're staying for an evening performance and
-      dinner at the food carts.
+    a: Plan on two to three hours for the war museum, the Toshakhana and the ramparts. Allow longer if you're staying for an evening performance and dinner at the food carts.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 10am–10pm. Hours can change with the season and on
-      holidays, so check the official site before you visit.
+    a: It opens 10am–10pm. Hours can change with the season and on holidays, so check the official site before you visit.
   - q: Can I combine it with the Wagah border ceremony?
-    a: >-
-      Yes. The ceremony runs in the late afternoon, so visit the fort in the
-      quiet 10am–12pm weekday window, then head out to the border.
+    a: Yes. The ceremony runs in the late afternoon, so visit the fort in the quiet 10am–12pm weekday window, then head out to the border.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-05'
@@ -123,7 +104,7 @@ Most visitors come for the evening. On weekends that's when it goes wrong: try n
 
 Weekdays are kinder. From 10am to 12pm you'll have the museum mostly to yourself. Between 9pm and 10pm the floodlit walls are lit up and the crowds have thinned.
 
-At the moment it opens 10am–10pm. Hours at heritage sites shift with the season and around holidays, so check the official site before you go.
+It opens 10am–10pm. Hours at heritage sites shift with the season and around holidays, so check the official site before you go.
 
 ## Working the fort like a regular
 

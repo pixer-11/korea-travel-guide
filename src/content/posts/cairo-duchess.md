@@ -74,16 +74,16 @@ tags:
   - "breakfast"
 quickAnswer: Duchess is a mid-range breakfast restaurant on North Teseen (North 90th Street) in New Cairo, on Cairo's eastern edge. It opens at 7:30am and stays open until 11:30pm every day. It is usually calmest from 8am–10am on weekdays and 8am–12pm at weekends. Avoid weekends between 12pm and 10pm, when the tables fill.
 faq:
-  - q: "When is the quietest time to visit Duchess?"
-    a: "BestTime's forecast of typical foot traffic puts the calmest stretch at 8am–10am on weekdays and 8am–12pm at weekends. Avoid weekends from 12pm to 10pm, the busiest period."
-  - q: "What are Duchess's opening hours?"
-    a: "At the moment it is open 7:30am to 11:30pm every day of the week. Hours can change, especially during Ramadan, so check its Google listing before a very early or late visit."
-  - q: "How do I get to Duchess in New Cairo?"
-    a: "Take an Uber or Careem, since the Cairo Metro doesn't serve this part of New Cairo. Give the driver the plus code 2FHV+CGG or the address N Teseen (North 90th Street), New Cairo 1. From downtown, allow 45 minutes to over an hour depending on traffic."
-  - q: "Is Duchess good for breakfast or for dinner?"
-    a: "It is listed as a breakfast restaurant, so mornings are its strength. It does stay open until 11:30pm, so a late meal is possible too."
-  - q: "Can I pay by card, and should I tip?"
-    a: "Cards are widely accepted in New Cairo restaurants. Check the bill for a service charge, then leave a little cash for your waiter, as is customary in Cairo."
+  - q: When is the quietest time to visit Duchess?
+    a: BestTime's forecast of typical foot traffic puts the calmest stretch at 8am–10am on weekdays and 8am–12pm at weekends. Avoid weekends from 12pm to 10pm, the busiest period.
+  - q: What are Duchess's opening hours?
+    a: It is open 7:30am to 11:30pm every day of the week. Hours can change, especially during Ramadan, so check its Google listing before a very early or late visit.
+  - q: How do I get to Duchess in New Cairo?
+    a: Take an Uber or Careem, since the Cairo Metro doesn't serve this part of New Cairo. Give the driver the plus code 2FHV+CGG or the address N Teseen (North 90th Street), New Cairo 1. From downtown, allow 45 minutes to over an hour depending on traffic.
+  - q: Is Duchess good for breakfast or for dinner?
+    a: It is listed as a breakfast restaurant, so mornings are its strength. It does stay open until 11:30pm, so a late meal is possible too.
+  - q: Can I pay by card, and should I tip?
+    a: Cards are widely accepted in New Cairo restaurants. Check the bill for a service charge, then leave a little cash for your waiter, as is customary in Cairo.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -97,7 +97,7 @@ It is listed as a breakfast restaurant and priced in the mid-range. Its reviews 
 
 ## The 7:30am advantage
 
-The hours are the most useful thing to know. At the moment Duchess opens at 7:30am and keeps going until 11:30pm, seven days a week. That is early for Cairo, a city that tends to start late and eat later. Plenty of New Cairo cafés don't open until mid-morning.
+The hours are the most useful thing to know. Duchess opens at 7:30am and keeps going until 11:30pm, seven days a week. That is early for Cairo, a city that tends to start late and eat later. Plenty of New Cairo cafés don't open until mid-morning.
 
 Arrive right at opening and you get the room before the day properly starts. BestTime's forecast of typical foot traffic puts the quietest stretch at **8am–10am on weekdays**. At weekends it runs longer, **8am–12pm**. Those windows also beat the worst of the 90th Street traffic, which builds as offices and schools empty out later in the day.
 

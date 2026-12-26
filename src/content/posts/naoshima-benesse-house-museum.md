@@ -88,7 +88,7 @@ Waves can wash the pier in rough weather, and the pumpkin has been removed for r
 
 ## Late hours, quieter galleries
 
-This museum keeps long hours. At the moment Google lists it open 8am–9pm every day of the week. That is far later than most museums in Japan, and it changes how you can plan a Naoshima day.
+This museum keeps long hours. Google lists it open 8am–9pm every day of the week. That is far later than most museums in Japan, and it changes how you can plan a Naoshima day.
 
 The usual pattern for day-trippers is to cram museums in around midday and leave on an afternoon ferry. So the hours near opening, and the evening once the day-trip crowd heads back to port, tend to feel calmer. Seeing the neon and Ando's concrete after dark is a different experience from a bright afternoon.
 

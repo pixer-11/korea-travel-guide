@@ -61,7 +61,7 @@ faq:
   - q: How long should I spend there?
     a: 15–20 minutes covers the bell and its plaques. Most people make it one stop on a one- to two-hour walk through the gardens.
   - q: Can I visit at night?
-    a: Google currently lists the bell as open 24 hours, but the Botanic Gardens' gates follow seasonal hours. Check the Christchurch City Council gardens page for current times.
+    a: Google lists the bell as open 24 hours, but the Botanic Gardens' gates follow seasonal hours. Check the Christchurch City Council gardens page for current times.
   - q: What's nearby?
     a: The Peacock Fountain, the garden glasshouses, Hagley Park, the Arts Centre and punting on the Avon from the Antigua Boat Sheds are all within easy walking distance. Canterbury Museum's own building is closed for redevelopment, but its free pop-up museum at 66 Gloucester Street is a short walk too.
 aiGenerated: true
@@ -83,7 +83,7 @@ The bell is inside the Christchurch Botanic Gardens, the stretch of lawns and sp
 - **By tram:** the heritage city tram runs along Rolleston Avenue, right at the gardens' edge.
 - **By car:** there is paid parking off Armagh Street, on the gardens' northern side. Check the posted signs for limits.
 
-Google currently lists the bell as open 24 hours. The gardens' gates follow seasonal hours, though, so check the Christchurch City Council botanic gardens page for this month's times before you plan a dawn or evening visit.
+Google lists the bell as open 24 hours. The gardens' gates follow seasonal hours, though, so check the Christchurch City Council botanic gardens page for this month's times before you plan a dawn or evening visit.
 
 ## Timing a quiet visit
 

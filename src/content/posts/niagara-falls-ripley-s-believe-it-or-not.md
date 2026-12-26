@@ -75,7 +75,7 @@ The kitsch is the point. The labels read like captions from the original cartoon
 
 ## Fitting it around the Falls
 
-Plan on roughly an hour, a little longer if you read every case. Currently the doors open 10am–11pm daily. That makes it one of the few indoor options still running after dinner, once the Falls lookouts have emptied.
+Plan on roughly an hour, a little longer if you read every case. The doors open 10am–11pm daily. That makes it one of the few indoor options still running after dinner, once the Falls lookouts have emptied.
 
 From Table Rock at the Horseshoe Falls, walk north along the Niagara Parkway past the American Falls and turn up Clifton Hill. The walk takes around 20–25 minutes. The WEGO visitor bus also stops near the foot of the hill if you'd rather save your legs.
 

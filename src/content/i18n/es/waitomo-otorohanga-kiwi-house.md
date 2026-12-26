@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: waitomo-otorohanga-kiwi-house
-srcHash: 'c2ff3990ff9a'
+srcHash: '5e423d19a11d'
 title: 'Otorohanga Kiwi House: guía de viaje de Waitomo (4.3★)'
 description: El Otorohanga Kiwi House se encuentra en 20 Alex Telfer Drive, en Ōtorohanga, una localidad de la State Highway 3 situada a unos 15 minutos en coche al norte de las cuevas de Waitomo. Con 4.3★ (2,293 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Otorohanga Kiwi House se encuentra en 20 Alex Telfer Drive, en Ōtorohanga, una localidad de la State Highway 3 situada a unos 15 minutos en coche al norte de las cuevas de Waitomo. Cuenta con casas nocturnas de kiwis y un gran aviario que se recorre a pie entre senderos y estanques, y a lo largo del día se ofrecen charlas y sesiones de alimentación. Conviene reservar entre una y dos horas para la visita. El horario actual es de 9am–5pm, pero le recomendamos consultar la web oficial antes de ir.
+quickAnswer: El Otorohanga Kiwi House se encuentra en 20 Alex Telfer Drive, en Ōtorohanga, una localidad de la State Highway 3 situada a unos 15 minutos en coche al norte de las cuevas de Waitomo. Cuenta con casas nocturnas de kiwis y un gran aviario que se recorre a pie entre senderos y estanques, y a lo largo del día se ofrecen charlas y sesiones de alimentación. Conviene reservar entre una y dos horas para la visita. El horario es de 9am–5pm, pero le recomendamos consultar la web oficial antes de ir.
 faq:
   - q: ¿A qué distancia está el Otorohanga Kiwi House de las cuevas de Waitomo?
     a: Se encuentra en Ōtorohanga, a unos 16km al norte del pueblo de Waitomo Caves. Son unos 15 minutos en coche por la State Highway 3, por lo que es fácil visitar ambos lugares el mismo día.
@@ -13,7 +13,7 @@ faq:
   - q: ¿De verdad podré ver un kiwi?
     a: Tiene bastantes posibilidades. Las casas nocturnas invierten el día y la noche, de modo que los kiwis están activos durante el horario de visita. Deje que sus ojos se acostumbren a la oscuridad y espere en silencio unos minutos frente a cada ventana.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente figura de 9am–5pm. El horario puede variar según la temporada y en los días festivos, así que compruébelo en la web oficial antes de desplazarse.
+    a: Figura de 9am–5pm. El horario puede variar según la temporada y en los días festivos, así que compruébelo en la web oficial antes de desplazarse.
   - q: ¿Se pueden hacer fotos en la casa de kiwis?
     a: No se permiten el flash, las linternas ni las pantallas brillantes, ya que molestan a las aves. En los senderos exteriores y en el aviario puede hacer fotos con total libertad.
 ---
@@ -41,7 +41,7 @@ El Kiwi House está en Alex Telfer Drive, en Ōtorohanga. La localidad se encuen
 
 Si no dispone de coche, el tren Northern Explorer, que une Auckland y Wellington, tiene parada en Ōtorohanga. El centro de la localidad es pequeño y el resto del camino se hace fácilmente a pie. Por el camino, fíjese en las muestras de Kiwiana que adornan la calle principal.
 
-Actualmente las puertas abren de 9am–5pm. No obstante, los parques de fauna modifican sus horarios según la temporada y en los días festivos, así que consulte en la web oficial los horarios del mes. Si llega poco después de la apertura, le quedará la tarde libre para las visitas a las cuevas.
+Las puertas abren de 9am–5pm. No obstante, los parques de fauna modifican sus horarios según la temporada y en los días festivos, así que consulte en la web oficial los horarios del mes. Si llega poco después de la apertura, le quedará la tarde libre para las visitas a las cuevas.
 
 ## Silencio en las casas de kiwis
 

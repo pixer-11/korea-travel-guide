@@ -61,18 +61,18 @@ place:
 tags:
   - "cancun"
   - "night view"
-quickAnswer: "MUMMA Rooftop Bar is a mid-range rooftop bar and grill on the third floor of Nomads Hotel, Hostel & Rooftop Pool on Avenida Carlos Nader in downtown Cancún (El Centro), well away from the Hotel Zone. It's calmest on weekends between 11am and 5pm and busiest from 8pm–11pm, and it currently stays open until 2am Sunday to Wednesday and 3am Thursday to Saturday."
+quickAnswer: MUMMA Rooftop Bar is a mid-range rooftop bar and grill on the third floor of Nomads Hotel, Hostel & Rooftop Pool on Avenida Carlos Nader in downtown Cancún (El Centro), well away from the Hotel Zone. It's calmest on weekends between 11am and 5pm and busiest from 8pm–11pm, and it stays open until 2am Sunday to Wednesday and 3am Thursday to Saturday.
 faq:
-  - q: "Where exactly is MUMMA Rooftop Bar in Cancún?"
-    a: "It's on the third floor (Piso 3) of Nomads Hotel, Hostel & Rooftop Pool at Av Carlos Nader 27, SM 2A, in downtown Cancún (El Centro), not in the Hotel Zone. Tell taxi drivers \"Nomads, Carlos Nader, SM 2A.\""
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's usually calmest between 11am and 5pm. The busiest stretch is weekend evenings from 8pm to 11pm, so avoid those hours if you want an easy seat."
-  - q: "How late is it open?"
-    a: "Currently it opens at 11am daily, closing at 2am Sunday to Wednesday and at 3am Thursday to Saturday. Hours can change, so check Google Maps before a late visit."
-  - q: "How do I get there from the Hotel Zone?"
-    a: "Take an R-1 or R-2 bus along Boulevard Kukulcán into downtown via Avenida Tulum, get off near the Avenida Cobá end, and walk to Carlos Nader. At night a taxi is simpler. Agree the fare first."
-  - q: "What else is nearby?"
-    a: "Parque de las Palapas, Mercado 28 and Avenida Tulum with the ADO bus terminal are all a short taxi ride away in downtown Cancún."
+  - q: Where exactly is MUMMA Rooftop Bar in Cancún?
+    a: It's on the third floor (Piso 3) of Nomads Hotel, Hostel & Rooftop Pool at Av Carlos Nader 27, SM 2A, in downtown Cancún (El Centro), not in the Hotel Zone. Tell taxi drivers "Nomads, Carlos Nader, SM 2A."
+  - q: When is the quietest time to visit?
+    a: On weekends it's usually calmest between 11am and 5pm. The busiest stretch is weekend evenings from 8pm to 11pm, so avoid those hours if you want an easy seat.
+  - q: How late is it open?
+    a: It opens at 11am daily, closing at 2am Sunday to Wednesday and at 3am Thursday to Saturday. Hours can change, so check Google Maps before a late visit.
+  - q: How do I get there from the Hotel Zone?
+    a: Take an R-1 or R-2 bus along Boulevard Kukulcán into downtown via Avenida Tulum, get off near the Avenida Cobá end, and walk to Carlos Nader. At night a taxi is simpler. Agree the fare first.
+  - q: What else is nearby?
+    a: Parque de las Palapas, Mercado 28 and Avenida Tulum with the ADO bus terminal are all a short taxi ride away in downtown Cancún.
 aiGenerated: true
 draft: false
 ---
@@ -102,7 +102,7 @@ It's also a sensible stop on a travel day. Downtown is where the long-distance b
 
 Try not to turn up on a weekend between 8pm and 11pm unless you want a crowd. That's the busiest stretch, when tables go and the bar gets deep. If you want a seat for sunset and the evening after, arrive in the late afternoon and stay put.
 
-The late hours are generous. At the moment it closes at 2am Sunday to Wednesday, and at 3am Thursday, Friday and Saturday. That gives you a late-night base in El Centro without going back to the Hotel Zone clubs.
+The late hours are generous. It closes at 2am Sunday to Wednesday, and at 3am Thursday, Friday and Saturday. That gives you a late-night base in El Centro without going back to the Hotel Zone clubs.
 
 Because the bar shares a building with a hostel, the crowd tends to mix guests from downstairs with people who came just for the roof. Hours can change, so check the current schedule on Google Maps before a late trip.
 

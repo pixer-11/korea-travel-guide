@@ -56,18 +56,18 @@ place:
 tags:
   - "mangystau"
   - "local restaurant"
-quickAnswer: "Barashka Dine & Drink is a consistently well-rated, mid-range restaurant in Aktau's 21st microdistrict (building 4), the easiest base for a sit-down meal in Mangystau. It currently opens at noon daily and runs to midnight, or 1am on Fridays and Saturdays. It's usually quietest between 10pm and 11pm, so skip weekends between 1pm and 10pm, its busiest stretch."
+quickAnswer: Barashka Dine & Drink is a consistently well-rated, mid-range restaurant in Aktau's 21st microdistrict (building 4), the easiest base for a sit-down meal in Mangystau. It opens at noon daily and runs to midnight, or 1am on Fridays and Saturdays. It's usually quietest between 10pm and 11pm, so skip weekends between 1pm and 10pm, its busiest stretch.
 faq:
-  - q: "When is the quietest time to visit Barashka Dine & Drink?"
-    a: "It's typically calmest between 10pm and 11pm, on both weekdays and weekends. Try not to come on a weekend between 1pm and 10pm, which is usually its busiest stretch."
-  - q: "What are Barashka's opening hours?"
-    a: "At the moment it opens at 12pm every day and closes at midnight Sunday to Thursday, or 1am on Fridays and Saturdays. Hours can change, so check before a late visit."
-  - q: "How do I get to Barashka in Aktau?"
-    a: "It's at building 4 in the 21st microdistrict (21 микрорайон, здание 4). The easiest way is a Yandex Go taxi with the address typed in Russian, because Aktau uses microdistrict numbers rather than street names."
-  - q: "Do I need to book a table?"
-    a: "Couples on a weeknight can usually walk in. For groups on Friday or Saturday evenings, reserving ahead (or asking your hotel to) is wise."
-  - q: "Can I pay by card, and should I tip?"
-    a: "Cards and Kaspi QR payments are widely used in Aktau. Check the bill for a service charge before tipping, because many Kazakh restaurants add one automatically."
+  - q: When is the quietest time to visit Barashka Dine & Drink?
+    a: It's typically calmest between 10pm and 11pm, on both weekdays and weekends. Try not to come on a weekend between 1pm and 10pm, which is usually its busiest stretch.
+  - q: What are Barashka's opening hours?
+    a: It opens at 12pm every day and closes at midnight Sunday to Thursday, or 1am on Fridays and Saturdays. Hours can change, so check before a late visit.
+  - q: How do I get to Barashka in Aktau?
+    a: It's at building 4 in the 21st microdistrict (21 микрорайон, здание 4). The easiest way is a Yandex Go taxi with the address typed in Russian, because Aktau uses microdistrict numbers rather than street names.
+  - q: Do I need to book a table?
+    a: Couples on a weeknight can usually walk in. For groups on Friday or Saturday evenings, reserving ahead (or asking your hotel to) is wise.
+  - q: Can I pay by card, and should I tip?
+    a: Cards and Kaspi QR payments are widely used in Aktau. Check the bill for a service charge before tipping, because many Kazakh restaurants add one automatically.
 aiGenerated: true
 draft: false
 ---
@@ -90,7 +90,7 @@ That system confuses newcomers on foot, but taxi drivers know it well. The simpl
 
 ## Timing your table
 
-Hours here are generous. At the moment it opens at 12pm every day and closes at midnight, with Friday and Saturday running an hour later to 1am. That makes it one of the few options for a proper meal if a desert tour drops you back late.
+Hours here are generous. It opens at 12pm every day and closes at midnight, with Friday and Saturday running an hour later to 1am. That makes it one of the few options for a proper meal if a desert tour drops you back late.
 
 BestTime's forecast of typical foot traffic gives a clear pattern. The quietest window is usually **10pm–11pm**, on weekdays and weekends alike. Try not to show up on a weekend between **1pm and 10pm**. That long stretch is when the room is typically at its busiest and service slows down.
 

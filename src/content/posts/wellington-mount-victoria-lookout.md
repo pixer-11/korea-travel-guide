@@ -70,7 +70,7 @@ faq:
   - q: How long should I spend at the lookout?
     a: Allow 20–40 minutes for the views and the Byrd Memorial. If you walk up and down through the forest, plan on one to two hours.
   - q: Is it worth going at night?
-    a: Yes. The lookout is currently listed as open 24 hours, and after dark you see the lit CBD, the harbour and the airport. The 10pm–11pm window is also one of the quietest times.
+    a: Yes. The lookout is listed as open 24 hours, and after dark you see the lit CBD, the harbour and the airport. The 10pm–11pm window is also one of the quietest times.
   - q: Where are the Lord of the Rings filming spots?
     a: They're in the Town Belt forest on Mount Victoria's lower slopes, where early Hobbit scenes were filmed. Signposted tracks pass close by on the way up to the summit.
 aiGenerated: true
@@ -114,7 +114,7 @@ Driving is the easiest way, but it's not relaxing. Lookout Road winds up narrow 
 
 Metlink buses serve the Mount Victoria area. Use the Metlink journey planner to see which route gets closest on the day you go, as services change. A taxi or rideshare to the top, then walking down through the forest to Oriental Bay, makes a good half-day loop.
 
-The lookout is currently listed as open 24 hours. This is a public reserve, though, so check Wellington City Council notices for any road closures or works before you go.
+The lookout is listed as open 24 hours. This is a public reserve, though, so check Wellington City Council notices for any road closures or works before you go.
 
 ## Beating the weekend crush
 

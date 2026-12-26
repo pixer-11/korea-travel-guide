@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: monterrey-mercado-juarez
-srcHash: 'e084a218dc8a'
+srcHash: '3d57fa11bd71'
 title: 'Mercado Juárez: guía de viaje de Monterrey (4.3★)'
 description: En pleno Centro de Monterrey, en la esquina de Calle Juárez y Calle Vicente Guerrero, se encuentra el Mercado Juárez, un mercado municipal tradicional. Con 4.3★ (18,218 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En el Centro de Monterrey, en la esquina de Calle Juárez y Calle Vicente Guerrero, el Mercado Juárez es un mercado municipal tradicional. Resulta ideal para desayunar barato, recorrer los puestos de hierbas y remedios o comprar piñatas y artículos para fiestas. Actualmente abre todos los días de la semana de 7:30am a 7:30pm. Lleve pesos en billetes pequeños y calcule alrededor de una hora para la visita.
+quickAnswer: En el Centro de Monterrey, en la esquina de Calle Juárez y Calle Vicente Guerrero, el Mercado Juárez es un mercado municipal tradicional. Resulta ideal para desayunar barato, recorrer los puestos de hierbas y remedios o comprar piñatas y artículos para fiestas. Abre todos los días de la semana de 7:30am a 7:30pm. Lleve pesos en billetes pequeños y calcule alrededor de una hora para la visita.
 faq:
   - q: ¿Cuál es el horario del Mercado Juárez?
-    a: Según Google, por ahora abre todos los días de la semana de 7:30am a 7:30pm. Como algunos puestos cierran antes que el propio mercado, conviene llegar con bastante antelación al cierre.
+    a: Según Google, abre todos los días de la semana de 7:30am a 7:30pm. Como algunos puestos cierran antes que el propio mercado, conviene llegar con bastante antelación al cierre.
   - q: ¿Cómo llego al Mercado Juárez en transporte público?
     a: Tome la Línea 2 del Metrorrey hasta la estación Alameda, sobre la Avenida Cuauhtémoc. Desde allí, una breve caminata hacia el este por el Centro le lleva a la esquina de Calle Juárez y Calle Vicente Guerrero.
   - q: ¿Qué conviene comer en el Mercado Juárez?
@@ -35,7 +35,7 @@ Conviene llegar con hambre. Las fondas son pequeñas barras de comida con bancos
 
 El desayuno emblemático de Nuevo León es el machacado con huevo: carne seca deshebrada y revuelta con huevo, acompañada de tortillas de harina. Búsquelo en las pizarras escritas a mano, junto a las gorditas, los tacos y los caldos. El café suele servirse en taza o en vaso de unicel. Como los cocineros fríen todo justo detrás de la barra, el menú depende de lo que preparen ese día.
 
-Por ahora, el mercado abre de 7:30am a 7:30pm. La mejor hora para ir a las fondas es la del desayuno, cuando la comida está más fresca y hay más compradores. Hacia el final de la tarde, algunos puestos empiezan a recoger antes del cierre oficial, así que no deje la comida para la última hora.
+El mercado abre de 7:30am a 7:30pm. La mejor hora para ir a las fondas es la del desayuno, cuando la comida está más fresca y hay más compradores. Hacia el final de la tarde, algunos puestos empiezan a recoger antes del cierre oficial, así que no deje la comida para la última hora.
 
 ## Pagar y pedir en los puestos
 

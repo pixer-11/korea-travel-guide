@@ -55,16 +55,16 @@ tags:
   - "park"
 quickAnswer: "Edwards Gardens is a free-to-wander former estate garden at Lawrence Avenue East and Leslie Street in North York, Toronto, with perennial beds, a rockery, fountains and a creek valley path, plus the Toronto Botanical Garden next door. It's calmest on weekdays between 10am and 12pm or 6pm and 8pm. On weekends, avoid 11am–7pm, when it's busiest. Give it 1.5–2 hours, longer if you follow the creek trail south."
 faq:
-  - q: "When is the quietest time to visit Edwards Gardens?"
-    a: "Weekdays between 10am and 12pm, and again between 6pm and 8pm, are typically the calmest. Weekends are busiest from 11am to 7pm, so on a Saturday or Sunday arrive close to the 10am opening."
-  - q: "How do I get to Edwards Gardens without a car?"
-    a: "Take the TTC. Buses run along Lawrence Avenue East and Leslie Street and stop at the corner, beside the gardens at 755 Lawrence Ave E. Use the TTC trip planner to choose the best connection from Line 1."
-  - q: "How long should I spend at Edwards Gardens?"
-    a: "Plan on 1.5–2 hours for the gardens and the Toronto Botanical Garden next door. Allow 3–4 hours if you follow the Wilket Creek trail south towards Sunnybrook Park and back."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 10am to 8:30pm every day. Garden hours change with the season, so check the City of Toronto or Toronto Botanical Garden website for this month's times."
-  - q: "Is Edwards Gardens accessible with a stroller or wheelchair?"
-    a: "The upper level near Lawrence Avenue is the easiest part. The paths down to Wilket Creek are steep in places, so the ravine and its footbridges are harder going."
+  - q: When is the quietest time to visit Edwards Gardens?
+    a: Weekdays between 10am and 12pm, and again between 6pm and 8pm, are typically the calmest. Weekends are busiest from 11am to 7pm, so on a Saturday or Sunday arrive close to the 10am opening.
+  - q: How do I get to Edwards Gardens without a car?
+    a: Take the TTC. Buses run along Lawrence Avenue East and Leslie Street and stop at the corner, beside the gardens at 755 Lawrence Ave E. Use the TTC trip planner to choose the best connection from Line 1.
+  - q: How long should I spend at Edwards Gardens?
+    a: Plan on 1.5–2 hours for the gardens and the Toronto Botanical Garden next door. Allow 3–4 hours if you follow the Wilket Creek trail south towards Sunnybrook Park and back.
+  - q: What are the opening hours?
+    a: Google lists 10am to 8:30pm every day. Garden hours change with the season, so check the City of Toronto or Toronto Botanical Garden website for this month's times.
+  - q: Is Edwards Gardens accessible with a stroller or wheelchair?
+    a: The upper level near Lawrence Avenue is the easiest part. The paths down to Wilket Creek are steep in places, so the ravine and its footbridges are harder going.
 aiGenerated: true
 draft: false
 ---
@@ -115,7 +115,7 @@ Timing makes the biggest difference here. These habits make the visit easier:
 
 - **Go on a weekday.** The calmest windows are 10am–12pm and 6pm–8pm. A weekday evening, with low light in the ravine, is the best version of this place.
 - **On weekends, come at 10am.** Busy hours start at 11am, so the first hour is your only quiet one.
-- **Check hours before you go.** Google currently shows 10am to 8:30pm daily, but park and garden hours shift with the season. The City of Toronto and Toronto Botanical Garden sites list the current times.
+- **Check hours before you go.** Google shows 10am to 8:30pm daily, but park and garden hours shift with the season. The City of Toronto and Toronto Botanical Garden sites list the current times.
 - **Mind the beds.** Stay on paths and off the planted terraces, even for a photo. Staff and volunteers keep these beds up by hand.
 - **Professional shoots need a permit.** The City of Toronto issues photography permits for the park. If you're hiring a photographer, ask them about it.
 - **Leave dogs leashed** and expect busy paths at the bridges.

@@ -66,18 +66,18 @@ place:
 tags:
   - "aswan"
   - "concept cafe"
-quickAnswer: "King Jamaica Restaurant & Café, the restaurant billed as the \"Best Restaurant in Aswan\", is on Elephantine Island, a short boat ride across the Nile from Aswan's Corniche. It currently opens 8am–3am every day. It's calmest from 8am–10am on weekdays and 8am–12pm at weekends, and busiest at weekends from 6pm–11pm."
+quickAnswer: King Jamaica Restaurant & Café, the restaurant billed as the "Best Restaurant in Aswan", is on Elephantine Island, a short boat ride across the Nile from Aswan's Corniche. It opens 8am–3am every day. It's calmest from 8am–10am on weekdays and 8am–12pm at weekends, and busiest at weekends from 6pm–11pm.
 faq:
-  - q: "How do I get to King Jamaica Restaurant & Café?"
-    a: "It's on Elephantine Island, so you cross the Nile from Aswan's Corniche. Take a public ferry and pay in Egyptian pounds with small notes, or hire a felucca after agreeing the price first. From the landing you walk through the village lanes, so save the address as a map pin before you cross."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's quietest from 8am–10am, and at weekends from 8am–12pm. Avoid weekends between 6pm and 11pm, which is the busiest stretch."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 8am–3am every day of the week. Check the listing before you go, and if you're staying late, ask about the last ferry back to the Corniche."
-  - q: "How long should I plan for?"
-    a: "Allow about an hour for the meal. Most people make it part of a half-day on Elephantine that also takes in the Abu ruins or the Nubian villages."
-  - q: "What else is nearby on Elephantine Island?"
-    a: "The ruins of ancient Abu and the Temple of Khnum, the Nilometer, and the Nubian villages of Siou and Koti are all within walking distance on the island."
+  - q: How do I get to King Jamaica Restaurant & Café?
+    a: It's on Elephantine Island, so you cross the Nile from Aswan's Corniche. Take a public ferry and pay in Egyptian pounds with small notes, or hire a felucca after agreeing the price first. From the landing you walk through the village lanes, so save the address as a map pin before you cross.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's quietest from 8am–10am, and at weekends from 8am–12pm. Avoid weekends between 6pm and 11pm, which is the busiest stretch.
+  - q: What are the opening hours?
+    a: Google lists 8am–3am every day of the week. Check the listing before you go, and if you're staying late, ask about the last ferry back to the Corniche.
+  - q: How long should I plan for?
+    a: Allow about an hour for the meal. Most people make it part of a half-day on Elephantine that also takes in the Abu ruins or the Nubian villages.
+  - q: What else is nearby on Elephantine Island?
+    a: The ruins of ancient Abu and the Temple of Khnum, the Nilometer, and the Nubian villages of Siou and Koti are all within walking distance on the island.
 aiGenerated: true
 draft: false
 ---
@@ -100,7 +100,7 @@ Combine the meal with the Abu ruins and the Nilometer at the south end, or with 
 
 ## When to sit down
 
-It's open late. Google currently shows 8am–3am on every day of the week, and you should check the listing before going because hours can change.
+It's open late. Google shows 8am–3am on every day of the week, and you should check the listing before going because hours can change.
 
 It's calmest between 8am and 10am on weekdays and between 8am and 12pm at weekends. Try not to arrive between 6pm and 11pm at weekends: that's when it typically fills up.
 

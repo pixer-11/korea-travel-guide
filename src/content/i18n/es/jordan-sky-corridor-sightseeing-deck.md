@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: jordan-sky-corridor-sightseeing-deck
-srcHash: 'c1bbefea6663'
+srcHash: 'b86a3ee9936e'
 title: 'Sky Corridor & Sightseeing Deck: guía de viaje de Jordan (4.5★)'
 description: 'En lo alto de la terminal ferroviaria de Austin Road West, en Kowloon Oeste y del lado de Jordan en la península, el Sky Corridor & Sightseeing Deck se asoma al puerto Victoria. Valoración de 4.5★ (101 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de la terminal ferroviaria de Austin Road West, en Kowloon Oeste y del lado de Jordan en la península, el Sky Corridor & Sightseeing Deck se asoma al puerto Victoria (Victoria Harbour). Los momentos más tranquilos son entre las 7am y las 8am entre semana y, los fines de semana, de 9am–10am y de 3pm–5pm. Actualmente abre de 7am–10pm.
+quickAnswer: En lo alto de la terminal ferroviaria de Austin Road West, en Kowloon Oeste y del lado de Jordan en la península, el Sky Corridor & Sightseeing Deck se asoma al puerto Victoria (Victoria Harbour). Los momentos más tranquilos son entre las 7am y las 8am entre semana y, los fines de semana, de 9am–10am y de 3pm–5pm. Abre de 7am–10pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Sky Corridor & Sightseeing Deck?
     a: Entre semana, la franja de menor afluencia suele ser de 7am–8am. Los fines de semana conviene ir de 9am–10am o de 3pm–5pm. Es mejor evitar las franjas de 10am–2pm y de 5pm–8pm del fin de semana, que suelen ser las más concurridas.
   - q: ¿Cuál es la estación de metro (MTR) más cercana?
     a: La estación Austin, de la línea Tuen Ma, que comunica de forma subterránea con la estación de Kowloon Oeste (West Kowloon Station). También se puede llegar a pie desde la estación Kowloon (línea Tung Chung y Airport Express) y desde la estación Jordan (línea Tsuen Wan).
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de 7am–10pm. Conviene comprobarlo antes de ir, ya que las condiciones de acceso a la estación pueden cambiar.
+    a: Abre todos los días de 7am–10pm. Conviene comprobarlo antes de ir, ya que las condiciones de acceso a la estación pueden cambiar.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 30–45 minutos. Si quiere ver cómo se ilumina el perfil urbano al caer la noche, quédese algo más.
   - q: ¿Qué más se puede ver en los alrededores?
@@ -38,7 +38,7 @@ Una vez dentro de la terminal, busque las señales del Sky Corridor. Las escaler
 
 ## La luz y la afluencia: cuándo ir
 
-Por ahora abre todos los días de la semana de 7am–10pm. Para recorrer la pasarela y el mirador bastan 30–45 minutos, aunque necesitará más si quiere esperar a que cambie la luz.
+Abre todos los días de la semana de 7am–10pm. Para recorrer la pasarela y el mirador bastan 30–45 minutos, aunque necesitará más si quiere esperar a que cambie la luz.
 
 - **Entre semana:** la hora más tranquila es de 7am–8am, cuando el sol de la mañana ilumina desde el este el perfil de la isla de Hong Kong.
 - **Fines de semana:** lo ideal es ir entre las 9am y las 10am, o entre las 3pm y las 5pm.

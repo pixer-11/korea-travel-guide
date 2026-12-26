@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: toronto-st-lawrence-market
-srcHash: '7fbf7e40de89'
+srcHash: '10ec9ad73bc8'
 title: 'St. Lawrence Market: guía de viaje de Toronto (4.6★)'
 description: El St. Lawrence Market, gran mercado gastronómico histórico de Toronto, se encuentra en Front Street East esquina con Jarvis Street, en el barrio de Old Town/St. Lawrence. Tiene una valoración de 4.6★ (44,194 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: En Front Street East esquina con Jarvis Street, dentro del barrio de Old Town/St. Lawrence, se alza el St. Lawrence Market, el gran mercado gastronómico histórico de Toronto. Sus dos plantas reúnen a más de 100 comerciantes. Actualmente cierra los lunes. De martes a viernes abre de 9am a 7pm, los sábados de 7am a 5pm y los domingos de 10am a 5pm. Si busca productos del campo, vaya un sábado por la mañana; si prefiere las antigüedades, el domingo.
+quickAnswer: En Front Street East esquina con Jarvis Street, dentro del barrio de Old Town/St. Lawrence, se alza el St. Lawrence Market, el gran mercado gastronómico histórico de Toronto. Sus dos plantas reúnen a más de 100 comerciantes. Cierra los lunes. De martes a viernes abre de 9am a 7pm, los sábados de 7am a 5pm y los domingos de 10am a 5pm. Si busca productos del campo, vaya un sábado por la mañana; si prefiere las antigüedades, el domingo.
 faq:
   - q: ¿Abre el St. Lawrence Market los lunes?
-    a: No. Según el horario actual, los lunes permanece cerrado. De martes a viernes abre de 9am a 7pm, los sábados de 7am a 5pm y los domingos de 10am a 5pm. Si piensa ir en un día festivo, consulte antes la web oficial.
+    a: No. Según el horario, los lunes permanece cerrado. De martes a viernes abre de 9am a 7pm, los sábados de 7am a 5pm y los domingos de 10am a 5pm. Si piensa ir en un día festivo, consulte antes la web oficial.
   - q: ¿Cuál es el mejor día para visitar el St. Lawrence Market?
     a: El sábado, si quiere ver además de la nave principal el mercado de agricultores del edificio North Market. El domingo se celebra el mercado de antigüedades. De martes a viernes solo hay puestos de alimentación y suele haber más tranquilidad.
   - q: ¿Cómo se llega al St. Lawrence Market en transporte público?
@@ -54,7 +54,7 @@ La visita resulta mucho más fluida si se entiende el lugar como un mercado de a
 - **Apártese del pasillo para comer.** Dentro apenas hay asientos. Cuando no llueve, la gente se lleva la comida a los bancos del exterior o a Berczy Park, a una manzana hacia el oeste.
 - **Lleve una bolsa.** Si va a comprar fruta y verdura, una bolsa de tela le evitará hacer malabares con los sacos de papel.
 
-Como los sábados funcionan dos mercados a la vez, es el día de mayor afluencia. Si llega a la apertura de las 7am, normalmente podrá recorrer las mesas de los agricultores antes de la avalancha. Evite los lunes, pues por ahora el mercado permanece cerrado todo el día.
+Como los sábados funcionan dos mercados a la vez, es el día de mayor afluencia. Si llega a la apertura de las 7am, normalmente podrá recorrer las mesas de los agricultores antes de la avalancha. Evite los lunes, pues el mercado permanece cerrado todo el día.
 
 ## Cómo llegar a Front y Jarvis
 

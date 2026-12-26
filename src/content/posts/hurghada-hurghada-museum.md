@@ -54,12 +54,12 @@ place:
 tags:
   - hurghada
   - museum
-quickAnswer: Hurghada Museum sits on El-Nasr in Hurghada. It's the resort town's antiquities museum, with artefacts from Egypt's Pharaonic through Islamic periods. At the moment it runs two sessions a day, 10am–1pm and 5–10pm, and on weekends it's calmest from 9pm to 10pm.
+quickAnswer: Hurghada Museum sits on El-Nasr in Hurghada. It's the resort town's antiquities museum, with artefacts from Egypt's Pharaonic through Islamic periods. It runs two sessions a day, 10am–1pm and 5–10pm, and on weekends it's calmest from 9pm to 10pm.
 faq:
   - q: When is the quietest time to visit Hurghada Museum?
     a: On weekends it's typically quietest from 9pm to 10pm. Avoid 11am–1pm and 5pm–8pm on weekends, when it usually gets busiest. There's no weekday forecast available.
   - q: What are the opening hours?
-    a: At the moment it opens in two sessions every day, 10am–1pm and 5pm–10pm, and it's closed between 1pm and 5pm. Hours can shift with the season and on holidays, so check the official listing before you go.
+    a: It opens in two sessions every day, 10am–1pm and 5pm–10pm, and it's closed between 1pm and 5pm. Hours can shift with the season and on holidays, so check the official listing before you go.
   - q: How long should I spend there?
     a: About 1–1.5 hours covers the galleries at a comfortable pace.
   - q: How do I get to Hurghada Museum?
@@ -87,7 +87,7 @@ The address is El-Nasr, Hurghada 1, on the mainland side of town rather than out
 - A ride-hailing app, which avoids the haggling
 - An excursion desk package, often paired with a city tour
 
-The schedule is the detail that catches people out. Google currently lists two sessions every day, **10am–1pm and 5pm–10pm**, with the doors shut in between. Arrive outside those windows and you could be left waiting for hours until the next session opens.
+The schedule is the detail that catches people out. Google lists two sessions every day, **10am–1pm and 5pm–10pm**, with the doors shut in between. Arrive outside those windows and you could be left waiting for hours until the next session opens.
 
 Museum hours can change with the season and on holidays, so check the official listing for this month before you go.
 

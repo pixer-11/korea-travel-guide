@@ -38,36 +38,18 @@ place:
 tags:
   - batumi
   - museum
-quickAnswer: >-
-  The State Art Museum of Adjara is a compact art museum at 8 Zurab Gorgiladze
-  Street in central Batumi, showing permanent and rotating collections of
-  painting and sculpture from several eras. Plan on about an hour, check the
-  current hours on the official site or at the door (Google currently lists
-  10am–6pm every day), and treat it as a quiet indoor break from the seafront.
+quickAnswer: The State Art Museum of Adjara is a compact art museum at 8 Zurab Gorgiladze Street in central Batumi, showing permanent and rotating collections of painting and sculpture from several eras. Plan on about an hour, check the current hours on the official site or at the door (Google lists 10am–6pm every day), and treat it as a quiet indoor break from the seafront.
 faq:
   - q: Where is the State Art Museum of Adjara?
-    a: >-
-      At 8 Zurab Gorgiladze Street in central Batumi. It is walkable from the
-      Old Town around Europe Square and the Piazza, or a short Bolt or taxi ride
-      from elsewhere in the city.
+    a: At 8 Zurab Gorgiladze Street in central Batumi. It is walkable from the Old Town around Europe Square and the Piazza, or a short Bolt or taxi ride from elsewhere in the city.
   - q: What are the opening hours?
-    a: >-
-      Google currently lists 10am–6pm every day, including Mondays. Museum hours
-      can change with the season and on public holidays, so check the official
-      site before visiting.
+    a: Google lists 10am–6pm every day, including Mondays. Museum hours can change with the season and on public holidays, so check the official site before visiting.
   - q: How long should I spend there?
-    a: >-
-      About an hour for the permanent collection, up to 90 minutes if there is a
-      temporary exhibition you want to see properly.
+    a: About an hour for the permanent collection, up to 90 minutes if there is a temporary exhibition you want to see properly.
   - q: Is it a good rainy-day option in Batumi?
-    a: >-
-      Yes. Batumi gets a lot of rain, and this compact indoor museum is one of
-      the easiest central plans for a wet day or a very hot afternoon.
+    a: Yes. Batumi gets a lot of rain, and this compact indoor museum is one of the easiest central plans for a wet day or a very hot afternoon.
   - q: What can I combine it with nearby?
-    a: >-
-      Walk to Europe Square and the Piazza for coffee, then continue to Batumi
-      Boulevard, the Alphabetic Tower and the Ali and Nino statue on the
-      seafront.
+    a: Walk to Europe Square and the Piazza for coffee, then continue to Batumi Boulevard, the Alphabetic Tower and the Ali and Nino statue on the seafront.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-20'
@@ -111,7 +93,7 @@ Gallery attendants in Georgian museums often sit in each room. Keep your voice d
 
 ## When to go and how long to stay
 
-Google currently lists the museum as open 10am–6pm every day, Monday included. Museum hours shift through the year and on public holidays, so confirm this month's schedule on the official site before you set out.
+Google lists the museum as open 10am–6pm every day, Monday included. Museum hours shift through the year and on public holidays, so confirm this month's schedule on the official site before you set out.
 
 An hour covers most visitors; allow up to 90 minutes if a temporary exhibition catches you. Arriving at least an hour before closing means you won't be hurried through the last rooms.
 

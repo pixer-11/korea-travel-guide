@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: heidelberg-schlossgarten-heidelberg
-srcHash: '8747d61d0d74'
+srcHash: 'd1d2c048e514'
 title: 'Schlossgarten: guía de viaje de Heidelberg (4.7★)'
 description: En la ladera que rodea el castillo de Heidelberg, por encima del casco antiguo, se escalonan las terrazas del Schlossgarten. Tiene una valoración de 4.7★ (1,477 reseñas). Aquí encontrará la opinión de los visitantes, el horario y varios consejos.
-quickAnswer: El Schlossgarten es el jardín en terrazas que se extiende por la ladera del castillo de Heidelberg, por encima del casco antiguo (Altstadt). Se sube en el funicular Bergbahn desde Kornmarkt o a pie por el Burgweg, una cuesta empinada de unos 15 minutos. Reserve una o dos horas para disfrutar de la vista del Neckar desde la terraza de Scheffel. Ahora mismo abre de 8am–6pm, pero el horario varía según la estación, así que consulte la web oficial antes de ir.
+quickAnswer: El Schlossgarten es el jardín en terrazas que se extiende por la ladera del castillo de Heidelberg, por encima del casco antiguo (Altstadt). Se sube en el funicular Bergbahn desde Kornmarkt o a pie por el Burgweg, una cuesta empinada de unos 15 minutos. Reserve una o dos horas para disfrutar de la vista del Neckar desde la terraza de Scheffel. Abre de 8am–6pm, pero el horario varía según la estación, así que consulte la web oficial antes de ir.
 faq:
   - q: ¿Cómo se llega al Schlossgarten de Heidelberg?
     a: Puede tomar el funicular Bergbahn en la estación de Kornmarkt, en el casco antiguo, y bajarse en la parada Schloss. También puede subir a pie desde Kornmarkt por el Burgweg, una cuesta empinada y adoquinada, en unos 15 minutos.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de 8am–6pm. El horario del jardín varía según la estación, así que consulte en la web oficial de Schloss Heidelberg el de este mes.
+    a: Abre todos los días de 8am–6pm. El horario del jardín varía según la estación, así que consulte en la web oficial de Schloss Heidelberg el de este mes.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para el jardín basta con una hora. Si añade el patio del castillo y el Gran Tonel, calcule entre dos y tres horas.
   - q: ¿Dónde está la mejor vista?
@@ -58,7 +58,7 @@ Las condiciones de las entradas al patio del castillo y al funicular cambian, al
 
 ## Cuándo subir
 
-Actualmente el jardín abre todos los días de la semana de 8am–6pm. Tómelo como el horario de esta temporada, no como algo fijo. Aquí los horarios cambian con las estaciones, así que compruebe los de este mes si piensa venir al atardecer.
+El jardín abre todos los días de la semana de 8am–6pm. Tómelo como el horario de esta temporada, no como algo fijo. Aquí los horarios cambian con las estaciones, así que compruebe los de este mes si piensa venir al atardecer.
 
 La mayoría de la gente pasa arriba unas pocas horas como mucho. Calcule una hora para el jardín, o dos si lo combina con el patio y con el Gran Tonel (Großes Fass) de la bodega. La floración primaveral y los colores otoñales de las laderas hacen de esas dos estaciones las más gratificantes. El verano, en cambio, ofrece más horas de luz.
 

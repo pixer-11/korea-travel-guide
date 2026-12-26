@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: belfast-st-george-s-market
-srcHash: '35ccbb9a679a'
+srcHash: '0528851bc107'
 title: 'St George''s Market: guía de viaje de Belfast (4.6★)'
 description: En pleno centro de Belfast, en East Bridge Street y a pocos minutos a pie de la estación de Lanyon Place, se encuentra St George's Market. Con una valoración de 4.6★ (14,122 reseñas), repasamos lo que opinan los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: 'En East Bridge Street, en pleno centro de Belfast y a pocos minutos a pie de la estación de Lanyon Place, se alza St George''s Market. Este mercado cubierto de época victoriana abre actualmente solo tres días: el viernes (8am–2pm), el sábado (9am–3pm) y el domingo (10am–3pm). De lunes a jueves permanece cerrado. Los fines de semana hay mucha gente durante toda la franja de 9am–3pm, así que, si quiere recorrer los puestos con calma, lo mejor es ir el viernes.'
+quickAnswer: 'En East Bridge Street, en pleno centro de Belfast y a pocos minutos a pie de la estación de Lanyon Place, se alza St George''s Market. Este mercado cubierto de época victoriana abre solo tres días: el viernes (8am–2pm), el sábado (9am–3pm) y el domingo (10am–3pm). De lunes a jueves permanece cerrado. Los fines de semana hay mucha gente durante toda la franja de 9am–3pm, así que, si quiere recorrer los puestos con calma, lo mejor es ir el viernes.'
 faq:
   - q: ¿Qué días abre St George's Market?
-    a: 'Actualmente abre tres días: el viernes de 8am–2pm, el sábado de 9am–3pm y el domingo de 10am–3pm. De lunes a jueves está cerrado. Consulte la información oficial antes de ir, ya que los eventos especiales pueden modificar el horario.'
+    a: 'Abre tres días: el viernes de 8am–2pm, el sábado de 9am–3pm y el domingo de 10am–3pm. De lunes a jueves está cerrado. Consulte la información oficial antes de ir, ya que los eventos especiales pueden modificar el horario.'
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: La previsión no señala ninguna franja tranquila, pero los fines de semana hay mucha gente durante toda la jornada de 9am–3pm. Si quiere evitar ese pico del fin de semana, lo mejor es ir el viernes, que además es el día que antes abre, a las 8am.
   - q: ¿Cómo se llega a St George's Market?

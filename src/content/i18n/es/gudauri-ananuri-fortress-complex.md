@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: gudauri-ananuri-fortress-complex
-srcHash: 'ccb1b8b92a30'
+srcHash: '3844b0ee0182'
 title: 'Complejo fortificado de Ananuri: guía de viaje desde Gudauri (4.6★)'
 description: El complejo fortificado de Ananuri se alza sobre el embalse de Zhinvali, junto a la Carretera Militar Georgiana. Queda a unos 45 km al sur de Gudauri y a unos 72 km al norte de Tiflis, así que resulta una parada cómoda entre ambas. Con una valoración de 4.6★ (16,154 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: El complejo fortificado de Ananuri se alza sobre el embalse de Zhinvali, junto a la Carretera Militar Georgiana. Está a unos 45 km al sur de Gudauri y a unos 72 km al norte de Tiflis, de modo que es fácil detenerse allí en el trayecto entre una y otra. Calcule entre 45 y 90 minutos para la visita. Actualmente abre de 9am–8pm. Hay menos gente entre semana de 3pm a 8pm; conviene evitar los fines de semana entre las 10am y las 3pm, cuando llegan los grupos organizados.
+quickAnswer: El complejo fortificado de Ananuri se alza sobre el embalse de Zhinvali, junto a la Carretera Militar Georgiana. Está a unos 45 km al sur de Gudauri y a unos 72 km al norte de Tiflis, de modo que es fácil detenerse allí en el trayecto entre una y otra. Calcule entre 45 y 90 minutos para la visita. Abre de 9am–8pm. Hay menos gente entre semana de 3pm a 8pm; conviene evitar los fines de semana entre las 10am y las 3pm, cuando llegan los grupos organizados.
 faq:
   - q: ¿A qué distancia de Gudauri se encuentra el complejo fortificado de Ananuri?
     a: Está a unos 45 km al sur por la Carretera Militar Georgiana, lo que en coche supone aproximadamente una hora. Desde Tiflis hay unos 72 km, así que la parada encaja bien en cualquiera de los dos sentidos.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, de 3pm a 8pm, y los fines de semana, de 6pm a 8pm. La franja de mayor afluencia, que conviene evitar, es la de los fines de semana entre las 10am y las 3pm, cuando llegan las excursiones de un día desde Tiflis.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de 9am–8pm todos los días de la semana. Como el horario puede variar según la temporada o con motivo de las festividades religiosas, compruébelo antes de organizar una visita a última hora.
+    a: Abre de 9am–8pm todos los días de la semana. Como el horario puede variar según la temporada o con motivo de las festividades religiosas, compruébelo antes de organizar una visita a última hora.
   - q: ¿Hay que respetar alguna norma de vestimenta?
     a: Sí. Las dos iglesias siguen en activo y pertenecen al culto ortodoxo. Las mujeres deben cubrirse el cabello y llevar falda; los hombres, pantalón largo. Junto a la puerta suele haber pañuelos y telas para cubrirse, pero lo más seguro es llevar los propios.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -56,7 +56,7 @@ Estas son las franjas tranquilas que conocemos:
 - **Entre semana:** 3pm–8pm
 - **Fines de semana:** 6pm–8pm
 
-Por ahora abre de 9am–8pm todos los días de la semana. En Georgia, los lugares históricos pueden cambiar de horario según la temporada o por las festividades religiosas, así que compruébelo antes de planear una visita tardía. Si se aloja en Gudauri, detenerse a última hora de la tarde de un día laborable, al volver hacia el sur, coincide de lleno con la franja tranquila. Además, el sol bajo ilumina entonces la fachada sur.
+Abre de 9am–8pm todos los días de la semana. En Georgia, los lugares históricos pueden cambiar de horario según la temporada o por las festividades religiosas, así que compruébelo antes de planear una visita tardía. Si se aloja en Gudauri, detenerse a última hora de la tarde de un día laborable, al volver hacia el sur, coincide de lleno con la franja tranquila. Además, el sol bajo ilumina entonces la fachada sur.
 
 ## Pañuelos, velas y la puerta de la iglesia
 

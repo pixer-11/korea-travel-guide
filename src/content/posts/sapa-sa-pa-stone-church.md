@@ -58,36 +58,18 @@ place:
 tags:
   - sapa
   - Sapa Stone Church
-quickAnswer: >-
-  Sa Pa Stone Church stands on the main square of Sa Pa town, a grey stone Roman
-  Gothic church the French built in 1895, and it is free to see from the
-  outside. Currently the grounds are open 6am–9pm; go between 7am and 8am on a
-  weekday for the quietest visit, and avoid weekends from 4pm to 9pm, when the
-  square fills up.
+quickAnswer: Sa Pa Stone Church stands on the main square of Sa Pa town, a grey stone Roman Gothic church the French built in 1895, and it is free to see from the outside. The grounds are open 6am–9pm; go between 7am and 8am on a weekday for the quietest visit, and avoid weekends from 4pm to 9pm, when the square fills up.
 faq:
   - q: When is the quietest time to visit Sa Pa Stone Church?
-    a: >-
-      Weekdays between 7am and 8am are the quietest. Avoid weekends from 4pm to
-      9pm, which are the busiest hours on the square.
+    a: Weekdays between 7am and 8am are the quietest. Avoid weekends from 4pm to 9pm, which are the busiest hours on the square.
   - q: What are the opening hours?
-    a: >-
-      At the moment the grounds are open 6am–9pm daily. Services and holidays
-      can change access, so check before you go.
+    a: The grounds are open 6am–9pm daily. Services and holidays can change access, so check before you go.
   - q: How long should I spend there?
-    a: >-
-      20–40 minutes covers the facade, the grounds and the interior when it's
-      open. Add an hour or more if you also visit Sa Pa Lake or Hàm Rồng
-      Mountain next door.
+    a: 20–40 minutes covers the facade, the grounds and the interior when it's open. Add an hour or more if you also visit Sa Pa Lake or Hàm Rồng Mountain next door.
   - q: Can I go inside?
-    a: >-
-      Often, yes, when the doors are open and no service is on. Cover your
-      shoulders and knees, keep quiet, and don't use flash during Mass.
+    a: Often, yes, when the doors are open and no service is on. Cover your shoulders and knees, keep quiet, and don't use flash during Mass.
   - q: How do I get there from Hanoi?
-    a: >-
-      Take a sleeper bus or limousine van to Sa Pa, roughly five to six hours,
-      or the overnight train to Lào Cai and a shuttle up the mountain road. The
-      church is on the central square, within walking distance of most hotels in
-      town.
+    a: Take a sleeper bus or limousine van to Sa Pa, roughly five to six hours, or the overnight train to Lào Cai and a shuttle up the mountain road. The church is on the central square, within walking distance of most hotels in town.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-16'
@@ -103,7 +85,7 @@ The building sits on P. Hàm Rồng, facing the open square at the centre of tow
 
 Early mornings on weekdays are the quietest time. Between 7am and 8am the square is close to empty, and the stone facade gets clean early light against the hills behind.
 
-Avoid weekends from 4pm to 9pm. Those are the busiest hours, when the square fills with tour groups, photographers, street vendors and families out for the evening. At the moment the grounds open 6am–9pm every day. As a working church its hours can change for services and holidays, so check before going.
+Avoid weekends from 4pm to 9pm. Those are the busiest hours, when the square fills with tour groups, photographers, street vendors and families out for the evening. The grounds open 6am–9pm every day. As a working church its hours can change for services and holidays, so check before going.
 
 - **Allow:** 20–40 minutes for the exterior, the grounds and a look inside if the doors are open
 - **Best photos:** from the far side of the square, so the belltower fits in the frame

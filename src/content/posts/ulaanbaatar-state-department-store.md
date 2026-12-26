@@ -58,16 +58,16 @@ tags:
   - "State Department Store"
 quickAnswer: "State Department Store in Ulaanbaatar is the city's best-known department store, on Peace Avenue in Chingeltei district, with a supermarket, clothing, electronics, homewares and a floor of cashmere and Mongolian souvenirs. It's calmest on weekday mornings between 9am and 12pm. Try not to come between 4pm and 8pm on weekends, when it's at its busiest."
 faq:
-  - q: "When is the quietest time to visit State Department Store?"
-    a: "Weekday mornings between 9am and 12pm are the calmest. Avoid weekends from 4pm to 8pm, which is when it's busiest."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–10pm Monday to Saturday and 9am–9pm on Sunday. Check before you go around public holidays."
-  - q: "Is it a good place to buy cashmere and souvenirs?"
-    a: "Yes. One floor is set aside for cashmere, felt goods, deels and Mongolian souvenirs, all at fixed, marked prices. It's an easy place to judge quality before you try the markets."
-  - q: "How do I get there?"
-    a: "It's on Peace Avenue in Chingeltei district, a short walk west of Sükhbaatar Square. If you take a taxi, ask for \"Ikh Delguur.\""
-  - q: "What's nearby?"
-    a: "Beatles Square is right by the store. Sükhbaatar Square and the Zanabazar Fine Arts Museum are within walking distance, and Gandan Monastery is a short taxi ride west."
+  - q: When is the quietest time to visit State Department Store?
+    a: Weekday mornings between 9am and 12pm are the calmest. Avoid weekends from 4pm to 8pm, which is when it's busiest.
+  - q: What are the opening hours?
+    a: It opens 9am–10pm Monday to Saturday and 9am–9pm on Sunday. Check before you go around public holidays.
+  - q: Is it a good place to buy cashmere and souvenirs?
+    a: Yes. One floor is set aside for cashmere, felt goods, deels and Mongolian souvenirs, all at fixed, marked prices. It's an easy place to judge quality before you try the markets.
+  - q: How do I get there?
+    a: It's on Peace Avenue in Chingeltei district, a short walk west of Sükhbaatar Square. If you take a taxi, ask for "Ikh Delguur."
+  - q: What's nearby?
+    a: Beatles Square is right by the store. Sükhbaatar Square and the Zanabazar Fine Arts Museum are within walking distance, and Gandan Monastery is a short taxi ride west.
 aiGenerated: true
 draft: false
 ---
@@ -105,7 +105,7 @@ A few habits will make the visit smoother.
 - **Say the name.** If you're taking a taxi or asking directions, "Ikh Delguur" works better than the English name.
 - **Time it right.** It's calmest between 9am and 12pm on weekdays, when the aisles are clear and the souvenir floor is quiet. Weekends from 4pm to 8pm are the time to avoid: that's the peak, with queues at the tills and full escalators.
 
-Opening hours are long. At the moment it's open 9am–10pm Monday to Saturday and closes an hour earlier on Sunday, at 9pm. That makes it an easy stop after a day of sightseeing. Still, an evening on a weekday will be calmer than a Saturday afternoon.
+Opening hours are long. It's open 9am–10pm Monday to Saturday and closes an hour earlier on Sunday, at 9pm. That makes it an easy stop after a day of sightseeing. Still, an evening on a weekday will be calmer than a Saturday afternoon.
 
 ## Getting there and what's nearby
 

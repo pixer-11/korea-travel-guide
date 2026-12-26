@@ -37,18 +37,18 @@ place:
 tags:
   - "waitomo"
   - "park"
-quickAnswer: "Otorohanga Kiwi House sits at 20 Alex Telfer Drive in Ōtorohanga, the town on State Highway 3 about 15 minutes' drive north of the Waitomo Caves. You get nocturnal kiwi houses, talks and feedings held through the day, and a large walk-through aviary set among paths and ponds. Allow one to two hours. It currently opens 9am–5pm, but check the official site before you go."
+quickAnswer: Otorohanga Kiwi House sits at 20 Alex Telfer Drive in Ōtorohanga, the town on State Highway 3 about 15 minutes' drive north of the Waitomo Caves. You get nocturnal kiwi houses, talks and feedings held through the day, and a large walk-through aviary set among paths and ponds. Allow one to two hours. It opens 9am–5pm, but check the official site before you go.
 faq:
-  - q: "How far is Otorohanga Kiwi House from the Waitomo Caves?"
-    a: "It's in Ōtorohanga, roughly 16km north of Waitomo Caves village. That's about a 15-minute drive on State Highway 3, so it's easy to do both on the same day."
-  - q: "How long should I spend there?"
-    a: "One to two hours is enough for the nocturnal kiwi houses, the aviary and the pond paths. Stay longer if you want to catch more than one of the talks or feedings held through the day."
-  - q: "Will I actually see a kiwi?"
-    a: "Your chances are good. The nocturnal houses reverse day and night, so the kiwi are active during visiting hours. Let your eyes adjust and wait quietly for a few minutes at each window."
-  - q: "What are the opening hours?"
-    a: "Right now it's listed as 9am–5pm. Hours can change with the seasons and on holidays, so confirm on the official site before you travel."
-  - q: "Can I take photos in the kiwi house?"
-    a: "Flash, torches and bright screens aren't allowed because they disturb the birds. You can take photos freely on the outdoor paths and in the aviary."
+  - q: How far is Otorohanga Kiwi House from the Waitomo Caves?
+    a: It's in Ōtorohanga, roughly 16km north of Waitomo Caves village. That's about a 15-minute drive on State Highway 3, so it's easy to do both on the same day.
+  - q: How long should I spend there?
+    a: One to two hours is enough for the nocturnal kiwi houses, the aviary and the pond paths. Stay longer if you want to catch more than one of the talks or feedings held through the day.
+  - q: Will I actually see a kiwi?
+    a: Your chances are good. The nocturnal houses reverse day and night, so the kiwi are active during visiting hours. Let your eyes adjust and wait quietly for a few minutes at each window.
+  - q: What are the opening hours?
+    a: It's listed as 9am–5pm. Hours can change with the seasons and on holidays, so confirm on the official site before you travel.
+  - q: Can I take photos in the kiwi house?
+    a: Flash, torches and bright screens aren't allowed because they disturb the birds. You can take photos freely on the outdoor paths and in the aviary.
 aiGenerated: true
 draft: false
 ---
@@ -76,7 +76,7 @@ The Kiwi House is on Alex Telfer Drive in Ōtorohanga. The town is roughly 16km 
 
 Without a car, the Northern Explorer train between Auckland and Wellington stops at Ōtorohanga. The town centre is compact, so you can easily walk the rest. Look out for the Kiwiana displays along the main street on the way.
 
-At the moment the gates open 9am–5pm. Wildlife parks change their hours with the seasons and on public holidays, though, so check the official site for this month's times. Arriving soon after opening leaves room to see the cave tours in the afternoon.
+The gates open 9am–5pm. Wildlife parks change their hours with the seasons and on public holidays, though, so check the official site for this month's times. Arriving soon after opening leaves room to see the cave tours in the afternoon.
 
 ## Keeping quiet in the kiwi houses
 

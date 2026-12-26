@@ -52,18 +52,18 @@ place:
 tags:
   - "vancouver"
   - "park"
-quickAnswer: "Bloedel Conservatory sits at the top of Queen Elizabeth Park in Vancouver, on Cambie Street. Inside its domed roof are 200+ free-flying exotic birds and 500+ plant species. It's currently open 10am–4pm, and it's calmest on weekdays between 10am and 1pm, so avoid weekend afternoons from 12pm to 4pm."
+quickAnswer: Bloedel Conservatory sits at the top of Queen Elizabeth Park in Vancouver, on Cambie Street. Inside its domed roof are 200+ free-flying exotic birds and 500+ plant species. It's open 10am–4pm, and it's calmest on weekdays between 10am and 1pm, so avoid weekend afternoons from 12pm to 4pm.
 faq:
-  - q: "How do I get to Bloedel Conservatory by transit?"
-    a: "Take the Canada Line to King Edward Station and walk about 15 minutes uphill into Queen Elizabeth Park. You can also take the number 15 bus along Cambie Street to get closer to the summit."
-  - q: "When is the quietest time to visit?"
-    a: "Weekdays between 10am and 1pm are usually the calmest. Avoid weekends from 12pm to 4pm, which is the busiest period."
-  - q: "How long should I spend inside?"
-    a: "Most visitors need 30–60 minutes for the loop. Add an hour or more if you want to see the Quarry Garden and the viewpoints in Queen Elizabeth Park."
-  - q: "What are the opening hours?"
-    a: "At the moment it's open 10am–4pm daily. Hours change with the season and around holidays, so check the Vancouver Park Board website before you visit."
-  - q: "What else is nearby?"
-    a: "The Quarry Garden, Henry Moore's Knife Edge Two Piece sculpture and the summit viewpoints are all in Queen Elizabeth Park. VanDusen Botanical Garden is a short trip west at Oak Street and 37th Avenue."
+  - q: How do I get to Bloedel Conservatory by transit?
+    a: Take the Canada Line to King Edward Station and walk about 15 minutes uphill into Queen Elizabeth Park. You can also take the number 15 bus along Cambie Street to get closer to the summit.
+  - q: When is the quietest time to visit?
+    a: Weekdays between 10am and 1pm are usually the calmest. Avoid weekends from 12pm to 4pm, which is the busiest period.
+  - q: How long should I spend inside?
+    a: Most visitors need 30–60 minutes for the loop. Add an hour or more if you want to see the Quarry Garden and the viewpoints in Queen Elizabeth Park.
+  - q: What are the opening hours?
+    a: It's open 10am–4pm daily. Hours change with the season and around holidays, so check the Vancouver Park Board website before you visit.
+  - q: What else is nearby?
+    a: The Quarry Garden, Henry Moore's Knife Edge Two Piece sculpture and the summit viewpoints are all in Queen Elizabeth Park. VanDusen Botanical Garden is a short trip west at Oak Street and 37th Avenue.
 aiGenerated: true
 draft: false
 ---
@@ -86,7 +86,7 @@ The address is 4600 Cambie St. The closest SkyTrain stop is King Edward Station 
 
 Drivers can use the pay parking loops near the summit plaza. On weekend afternoons they fill quickly.
 
-At the moment the conservatory opens 10am–4pm every day. Hours change through the year and around holidays, so check the Vancouver Park Board site before you go. Ticket prices are posted there and at the entrance.
+The conservatory opens 10am–4pm every day. Hours change through the year and around holidays, so check the Vancouver Park Board site before you go. Ticket prices are posted there and at the entrance.
 
 ## Timing around the crowds
 

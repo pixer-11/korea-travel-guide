@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: canberra-paperchain-bookstore
-srcHash: '6962ba637ee4'
+srcHash: 'd5d983733039'
 title: 'Paperchain Bookstore: guía de viaje de Canberra (4.7★)'
 description: En el barrio comercial de Manuka, al sur del centro de Canberra, la librería independiente Paperchain Bookstore abre sus puertas en 34 Franklin St, Griffith, desde 1982. Tiene una valoración de 4.7★ (288 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: Desde 1982, la librería independiente Paperchain Bookstore ocupa el número 34 de Franklin St, en Griffith, dentro del pequeño barrio comercial de Manuka, al sur del centro de Canberra. Actualmente abre de 9am a 7pm de lunes a sábado y de 9am a 5pm los domingos. Entre semana suele haber más tranquilidad de 12pm a 3pm. Los fines de semana conviene evitar la franja de 2pm a 3pm; es preferible acercarse a última hora de la tarde del sábado.
+quickAnswer: Desde 1982, la librería independiente Paperchain Bookstore ocupa el número 34 de Franklin St, en Griffith, dentro del pequeño barrio comercial de Manuka, al sur del centro de Canberra. Abre de 9am a 7pm de lunes a sábado y de 9am a 5pm los domingos. Entre semana suele haber más tranquilidad de 12pm a 3pm. Los fines de semana conviene evitar la franja de 2pm a 3pm; es preferible acercarse a última hora de la tarde del sábado.
 faq:
   - q: ¿Dónde se encuentra exactamente Paperchain Bookstore?
     a: La dirección es 34 Franklin St, Griffith ACT 2603, en pleno barrio comercial de Manuka, al sur del centro de Canberra. El estadio Manuka Oval queda a pocos minutos a pie.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana, la franja más tranquila suele ir de 12pm a 3pm. Los fines de semana hay menos gente de 4pm a 6pm, aunque esta franja solo se aprovecha por completo el sábado, ya que por ahora la tienda cierra a las 5pm los domingos. Conviene evitar el horario de 2pm a 3pm del fin de semana, que suele ser el de mayor afluencia.
+    a: Entre semana, la franja más tranquila suele ir de 12pm a 3pm. Los fines de semana hay menos gente de 4pm a 6pm, aunque esta franja solo se aprovecha por completo el sábado, ya que la tienda cierra a las 5pm los domingos. Conviene evitar el horario de 2pm a 3pm del fin de semana, que suele ser el de mayor afluencia.
   - q: ¿Qué horario tiene?
-    a: Por ahora abre de 9am a 7pm de lunes a sábado y de 9am a 5pm los domingos. El horario puede variar en torno a los días festivos, así que le recomendamos consultar la información de la librería antes de ir.
+    a: Abre de 9am a 7pm de lunes a sábado y de 9am a 5pm los domingos. El horario puede variar en torno a los días festivos, así que le recomendamos consultar la información de la librería antes de ir.
   - q: ¿Cómo puedo enterarme de los encuentros con autores?
     a: En la web de Paperchain o preguntando al personal en la tienda podrá informarse de los próximos actos y de cómo reservar plaza. Si el autor es conocido, conviene reservar con antelación.
   - q: ¿Cuánto tiempo conviene dedicarle y qué hay cerca?
@@ -36,7 +36,7 @@ Manuka se encuentra en la zona sur del centro, al otro lado del lago Burley Grif
 
 Pese a ser un local pequeño y discreto, las tardes del fin de semana se llena. Entre semana, la franja más tranquila suele ir de 12pm a 3pm, perfecta para curiosear durante la pausa del almuerzo. Los fines de semana procure no llegar entre las 2pm y las 3pm: es la hora punta habitual, cuando los pasillos se llenan de gente que hace tiempo antes o después de comer en Manuka.
 
-El momento más tranquilo del fin de semana va de 4pm a 6pm. Solo se aprovecha entero el sábado, día en que la librería abre por ahora hasta las 7pm. Los domingos cierra a las 5pm, de modo que si llega a las 4pm dispondrá apenas de una hora. Por eso es mejor ir el sábado por la tarde.
+El momento más tranquilo del fin de semana va de 4pm a 6pm. Solo se aprovecha entero el sábado, día en que la librería abre hasta las 7pm. Los domingos cierra a las 5pm, de modo que si llega a las 4pm dispondrá apenas de una hora. Por eso es mejor ir el sábado por la tarde.
 
 En torno a los días festivos el horario puede cambiar. Antes de desplazarse expresamente, consulte la información que publica la propia librería.
 

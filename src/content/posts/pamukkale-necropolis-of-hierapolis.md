@@ -50,29 +50,15 @@ quickAnswer: >-
   the theatre and the travertine terraces.
 faq:
   - q: Which entrance is best for the Necropolis of Hierapolis?
-    a: >-
-      The North Gate (Kuzey Kapı), on the Karahayıt side. The path from there
-      runs straight through the necropolis to Frontinus Gate. From the south
-      entrance or the travertines you would have to walk the length of the site
-      to reach it.
+    a: The North Gate (Kuzey Kapı), on the Karahayıt side. The path from there runs straight through the necropolis to Frontinus Gate. From the south entrance or the travertines you would have to walk the length of the site to reach it.
   - q: How long should I spend in the necropolis?
-    a: >-
-      Allow 1–2 hours for the cemetery itself. Allow half a day or more if you
-      continue through Frontinus Gate to the theatre, the museum and the
-      travertine terraces.
+    a: Allow 1–2 hours for the cemetery itself. Allow half a day or more if you continue through Frontinus Gate to the theatre, the museum and the travertine terraces.
   - q: What are the opening hours?
-    a: >-
-      It currently opens from 8am to 9pm daily. Hours change with the season, so
-      check the official Türkiye Müze site for the current month before you go.
+    a: It opens from 8am to 9pm daily. Hours change with the season, so check the official Türkiye Müze site for the current month before you go.
   - q: Is the necropolis included in the Pamukkale ticket?
-    a: >-
-      Yes, the standard Hierapolis–Pamukkale ticket covers it. Pay at the gate,
-      where the current price is posted. The Antique Pool is charged separately.
+    a: Yes, the standard Hierapolis–Pamukkale ticket covers it. Pay at the gate, where the current price is posted. The Antique Pool is charged separately.
   - q: What should I bring?
-    a: >-
-      Water and sun protection, because there is almost no shade along the
-      cemetery road. Wear sturdy shoes too. The barefoot rule applies only on
-      the travertine terraces.
+    a: Water and sun protection, because there is almost no shade along the cemetery road. Wear sturdy shoes too. The barefoot rule applies only on the travertine terraces.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-05'
@@ -126,7 +112,7 @@ To get the cemetery largely to yourself, go early. Arriving at opening usually b
 
 ## Light, heat and timing
 
-At the moment the site opens from 8am to 9pm every day. Hours at Turkish heritage sites change with the season, though, so check the official Türkiye Müze site for this month's times before you go.
+The site opens from 8am to 9pm every day. Hours at Turkish heritage sites change with the season, though, so check the official Türkiye Müze site for this month's times before you go.
 
 Low sun suits the necropolis best. Raking light in the morning or late afternoon brings out the inscriptions and carved gables, while at midday everything flattens to the same pale grey. Give it 1–2 hours on its own. If you want the whole of Hierapolis plus the terraces, allow half a day or more.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: liverpool-newsham-park-garden
-srcHash: 'b1b1c649dfea'
+srcHash: '4addc78d87dc'
 title: 'Newsham Park & Garden: guía de viaje de Liverpool (4.4★)'
 description: 'Fundado en 1868, Newsham Park & Garden es un parque victoriano situado en la zona de Tuebrook y Fairfield, a unos 3,2 km al este del centro de Liverpool. Lo articulan un lago de pesca, amplias praderas de césped y grandes edificios antiguos que lo bordean. Valoración de 4.4★ (2,385 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: Fundado en 1868, Newsham Park & Garden es un parque victoriano situado en la zona de Tuebrook y Fairfield, a unos 3,2 km al este del centro de Liverpool. Lo articulan un lago de pesca, amplias praderas de césped y grandes edificios antiguos que lo bordean. Para dar la vuelta al lago y recorrer los senderos conviene reservar entre una y dos horas. Su horario actual figura como 7am–10pm, aunque puede variar a lo largo del año, de modo que le recomendamos comprobarlo si piensa ir a última hora.
+quickAnswer: Fundado en 1868, Newsham Park & Garden es un parque victoriano situado en la zona de Tuebrook y Fairfield, a unos 3,2 km al este del centro de Liverpool. Lo articulan un lago de pesca, amplias praderas de césped y grandes edificios antiguos que lo bordean. Para dar la vuelta al lago y recorrer los senderos conviene reservar entre una y dos horas. Su horario figura como 7am–10pm, aunque puede variar a lo largo del año, de modo que le recomendamos comprobarlo si piensa ir a última hora.
 faq:
   - q: ¿Dónde se encuentra Newsham Park & Garden en Liverpool?
     a: Está en Gardner's Drive, Liverpool L6 7UN, en la zona de Tuebrook y Fairfield, a unos 3,2 km al este del centro, entre Kensington y West Derby.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente figura como 7am–10pm. Como el horario del parque puede variar a lo largo del año, consulte la web del Ayuntamiento de Liverpool (Liverpool City Council) si piensa ir muy temprano o a última hora.
+    a: Figura como 7am–10pm. Como el horario del parque puede variar a lo largo del año, consulte la web del Ayuntamiento de Liverpool (Liverpool City Council) si piensa ir muy temprano o a última hora.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una o dos horas basta para rodear el lago, recorrer las avenidas principales y echar un vistazo a los edificios victorianos del perímetro. Si lleva un pícnic o va con niños a la zona de juegos, reserve más tiempo.
   - q: ¿Se puede entrar en el Newsham Park Hospital?

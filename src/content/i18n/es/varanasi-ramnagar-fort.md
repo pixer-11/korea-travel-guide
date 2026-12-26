@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: varanasi-ramnagar-fort
-srcHash: '0280d768956f'
+srcHash: 'a115baa2752d'
 title: 'Fuerte de Ramnagar: guía de viaje de Varanasi (4.2★)'
 description: El Fuerte de Ramnagar se alza en Ramnagar, en la orilla oriental del Ganges, frente al centro de Varanasi. Con una valoración de 4.2★ (37,678 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
-quickAnswer: En la orilla oriental del Ganges, justo enfrente del centro de Varanasi, se encuentra Ramnagar, y allí se alza su fuerte. Esta fortaleza de arenisca del siglo XVIII sigue siendo la residencia familiar del maharajá de Benarés, y en su museo se exponen automóviles antiguos, trajes reales y una armería. Actualmente abre de 10:00 AM a 5:00 PM. Conviene dedicarle entre 1.5 y 2 horas y llegar por la mañana para recorrer con calma tanto el museo como las murallas que dan al río.
+quickAnswer: En la orilla oriental del Ganges, justo enfrente del centro de Varanasi, se encuentra Ramnagar, y allí se alza su fuerte. Esta fortaleza de arenisca del siglo XVIII sigue siendo la residencia familiar del maharajá de Benarés, y en su museo se exponen automóviles antiguos, trajes reales y una armería. Abre de 10:00 AM a 5:00 PM. Conviene dedicarle entre 1.5 y 2 horas y llegar por la mañana para recorrer con calma tanto el museo como las murallas que dan al río.
 faq:
   - q: ¿Cómo se llega al Fuerte de Ramnagar desde Varanasi?
     a: El fuerte está en la orilla oriental del Ganges. Desde Lanka o la BHU puede tomar un autorickshaw o un taxi y cruzar el puente de Samne Ghat; otra opción es alquilar una barca en Assi Ghat y atravesar el río.
   - q: ¿Cuál es el horario del Fuerte de Ramnagar?
-    a: Actualmente abre todos los días de 10:00 AM a 5:00 PM. Como el horario puede variar según la temporada y en días festivos, conviene confirmarlo antes de ir.
+    a: Abre todos los días de 10:00 AM a 5:00 PM. Como el horario puede variar según la temporada y en días festivos, conviene confirmarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicar al Fuerte de Ramnagar?
     a: Calcule entre 1.5 y 2 horas para ver el museo, el templo de Ved Vyasa y la terraza junto al río. Si además quiere pasear por el mercado de Ramnagar, necesitará algo más de tiempo.
   - q: ¿Qué se puede ver en el museo del Fuerte de Ramnagar?

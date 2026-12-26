@@ -75,12 +75,7 @@ place:
 tags:
   - kom ombo
   - hidden gem
-quickAnswer: >-
-  Kom Ombo Temple sits on a bend of the Nile at Kom Ombo, about 45km north of
-  Aswan, and it is the only major Egyptian temple built as two mirrored halves,
-  one for the crocodile god Sobek and one for the falcon god Haroeris. At the
-  moment it opens 7am–9pm. It's calmest 7am–9am and 11am–1pm on weekdays, so
-  avoid weekend evenings from 4pm–9pm, when the cruise boats are in.
+quickAnswer: Kom Ombo Temple sits on a bend of the Nile at Kom Ombo, about 45km north of Aswan, and it is the only major Egyptian temple built as two mirrored halves, one for the crocodile god Sobek and one for the falcon god Haroeris. It opens 7am–9pm. It's calmest 7am–9am and 11am–1pm on weekdays, so avoid weekend evenings from 4pm–9pm, when the cruise boats are in.
 faq:
   - q: When is the quietest time to visit Kom Ombo Temple?
     a: >-
@@ -135,7 +130,7 @@ Most visitors come on a Nile cruise between Luxor and Aswan. The landing stage s
 
 The temple stands a few kilometres outside Kom Ombo town, among sugarcane fields. If you travel independently, a taxi or pre-arranged driver from Aswan is simpler than local transport. Edfu's Temple of Horus lies further north and pairs naturally with this one in a single day.
 
-Google currently lists 7am–9pm every day. Opening hours at Egyptian antiquities sites shift with the season and around holidays, so check the Ministry of Tourism and Antiquities site for this month's times.
+Google lists 7am–9pm every day. Opening hours at Egyptian antiquities sites shift with the season and around holidays, so check the Ministry of Tourism and Antiquities site for this month's times.
 
 ## Beating the cruise-boat tide
 

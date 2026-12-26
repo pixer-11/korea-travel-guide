@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor hora del día y época del año para ir?
     a: La última hora de la tarde hacia el anochecer, para ver la transición de la luz del día a la iluminación nocturna, y el invierno, por ser la época con más probabilidades de ver el Monte Fuji gracias al aire más despejado y seco.
   - q: ¿Debería comprar las entradas con antelación?
-    a: Sí, especialmente para el Top Deck, que utiliza entradas con horario fijo vendidas online y que permiten evitar parte de la fila de acceso directo; consulta el sitio web oficial de la Torre de Tokio para conocer los precios y horarios actuales.
+    a: Sí, especialmente para el Top Deck, que utiliza entradas con horario fijo vendidas online y que permiten evitar parte de la fila de acceso directo; consulta el sitio web oficial de la Torre de Tokio para conocer los precios y horarios.
 ---
 
 ## Por qué ir

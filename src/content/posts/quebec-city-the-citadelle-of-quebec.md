@@ -53,12 +53,7 @@ place:
 tags:
   - quebec city
   - hidden gem
-quickAnswer: >-
-  The Citadelle of Québec is the star-shaped, still-active military fort on Cap
-  Diamant, the highest point of Old Québec in Quebec City, and you see its
-  interior on a guided tour. At the moment it opens 10am–5pm. It's calmest
-  between 4pm and 5pm on weekdays, and on weekends between 10am and 1pm or 3pm
-  and 5pm.
+quickAnswer: The Citadelle of Québec is the star-shaped, still-active military fort on Cap Diamant, the highest point of Old Québec in Quebec City, and you see its interior on a guided tour. It opens 10am–5pm. It's calmest between 4pm and 5pm on weekdays, and on weekends between 10am and 1pm or 3pm and 5pm.
 faq:
   - q: When is the quietest time to visit the Citadelle of Québec?
     a: >-
@@ -118,7 +113,7 @@ The ceremony runs in summer only, and its season and start time are set each yea
 
 The Citadelle is one of Quebec City's most-visited sights, and tour groups climb the hill all day in summer. Our crowd data shows where the gaps are. On weekdays the quietest window is 4pm–5pm. On weekends it's calmest from 10am to 1pm and again from 3pm to 5pm.
 
-The catch on a weekday is that 4pm is close to closing. Check the time of the last guided tour before you head up late. Currently the site opens 10am–5pm, but hours change with the seasons and around holidays. The official site lists this month's schedule.
+The catch on a weekday is that 4pm is close to closing. Check the time of the last guided tour before you head up late. The site opens 10am–5pm, but hours change with the seasons and around holidays. The official site lists this month's schedule.
 
 ## Getting past the gate: tours and etiquette
 

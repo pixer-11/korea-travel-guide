@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cancun-mumma-rooftop-bar
-srcHash: 'd76717b1e990'
+srcHash: 'bece505d4b9d'
 title: 'MUMMA Rooftop Bar: guía de viaje de Cancún (4.6★)'
 description: En el tercer piso del Nomads Hotel, Hostel & Rooftop Pool, sobre la avenida Carlos Nader, MUMMA Rooftop Bar es un bar y asador en azotea de precio medio situado en el centro de Cancún, lejos de la Zona Hotelera. Con 4.6★ (1,250 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
-quickAnswer: En el tercer piso del Nomads Hotel, Hostel & Rooftop Pool, sobre la avenida Carlos Nader, se encuentra MUMMA Rooftop Bar, un bar y asador en azotea de precio medio. Está en el centro de Cancún, bastante lejos de la Zona Hotelera. Los fines de semana, el momento más tranquilo va de 11am a 5pm y el de mayor afluencia, de 8pm a 11pm. Actualmente cierra a las 2am de domingo a miércoles y a las 3am de jueves a sábado.
+quickAnswer: En el tercer piso del Nomads Hotel, Hostel & Rooftop Pool, sobre la avenida Carlos Nader, se encuentra MUMMA Rooftop Bar, un bar y asador en azotea de precio medio. Está en el centro de Cancún, bastante lejos de la Zona Hotelera. Los fines de semana, el momento más tranquilo va de 11am a 5pm y el de mayor afluencia, de 8pm a 11pm. Cierra a las 2am de domingo a miércoles y a las 3am de jueves a sábado.
 faq:
   - q: ¿Dónde se encuentra exactamente MUMMA Rooftop Bar en Cancún?
     a: Ocupa el tercer piso (Piso 3) del Nomads Hotel, Hostel & Rooftop Pool, en Av Carlos Nader 27, SM 2A. Está en el centro de Cancún y no en la Zona Hotelera. Al taxista conviene indicarle «Nomads, Carlos Nader, SM 2A».
   - q: ¿Cuándo hay menos gente?
     a: Los fines de semana suele haber más calma entre las 11am y las 5pm. Las noches de fin de semana, de 8pm a 11pm, son el momento de mayor afluencia; si quiere encontrar asiento sin complicaciones, evite esa franja.
   - q: ¿Hasta qué hora abre?
-    a: En la actualidad abre todos los días a las 11am. De domingo a miércoles cierra a las 2am, y de jueves a sábado, a las 3am. Como el horario puede variar, consulte Google Maps antes de ir a última hora.
+    a: Abre todos los días a las 11am. De domingo a miércoles cierra a las 2am, y de jueves a sábado, a las 3am. Como el horario puede variar, consulte Google Maps antes de ir a última hora.
   - q: ¿Cómo se llega desde la Zona Hotelera?
     a: Los autobuses R-1 y R-2 recorren el bulevar Kukulcán y entran en el centro por la avenida Tulum. Bájese cerca del tramo de la avenida Cobá y continúe a pie hasta Carlos Nader. De noche resulta más sencillo tomar un taxi, siempre acordando antes la tarifa.
   - q: ¿Qué más hay cerca?
@@ -44,7 +44,7 @@ También resulta una parada lógica en un día de traslado. Los autobuses de lar
 
 Salvo que busque ambiente concurrido, evite llegar un fin de semana entre las 8pm y las 11pm. Es la franja de mayor afluencia: las mesas se ocupan y en la barra se acumula la gente. Para tener asiento durante el atardecer y el resto de la noche, llegue a última hora de la tarde y no se mueva.
 
-El horario nocturno es generoso. Por ahora cierra a las 2am de domingo a miércoles y a las 3am los jueves, viernes y sábados. Así se dispone de un punto de encuentro para trasnochar en El Centro sin necesidad de volver a las discotecas de la Zona Hotelera.
+El horario nocturno es generoso. Cierra a las 2am de domingo a miércoles y a las 3am los jueves, viernes y sábados. Así se dispone de un punto de encuentro para trasnochar en El Centro sin necesidad de volver a las discotecas de la Zona Hotelera.
 
 Como el bar comparte edificio con un hostal, el público suele mezclar a los huéspedes de los pisos inferiores con quienes vienen solo por la azotea. El horario puede cambiar, así que consulte el vigente en Google Maps antes de una salida nocturna.
 

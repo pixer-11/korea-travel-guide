@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buenos-aires-museo-nacional-de-arte-decorativo
-srcHash: '28f26d686a0f'
+srcHash: '93d531bb5aa9'
 title: 'Museo Nacional de Arte Decorativo: guía de viaje de Buenos Aires'
 description: En el afrancesado Palacio Errázuriz, sobre Av. del Libertador 1902 y justo donde Recoleta se encuentra con Palermo Chico, se halla el Museo Nacional de Arte Decorativo de Buenos Aires. Con 4.7★ (16.934 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En Av. del Libertador 1902, en el límite entre Recoleta y Palermo Chico, el Palacio Errázuriz, de estilo francés, alberga el Museo Nacional de Arte Decorativo de Buenos Aires. Por ahora abre de miércoles a domingo, de 13 a 19 h, y permanece cerrado lunes y martes. Los fines de semana hay mucho público durante todo el horario de 13 a 19 h, así que conviene ir entre miércoles y viernes si es posible.
+quickAnswer: En Av. del Libertador 1902, en el límite entre Recoleta y Palermo Chico, el Palacio Errázuriz, de estilo francés, alberga el Museo Nacional de Arte Decorativo de Buenos Aires. Abre de miércoles a domingo, de 13 a 19 h, y permanece cerrado lunes y martes. Los fines de semana hay mucho público durante todo el horario de 13 a 19 h, así que conviene ir entre miércoles y viernes si es posible.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Nacional de Arte Decorativo?
     a: Los fines de semana hay mucho público durante todo el horario de 13 a 19 h, de modo que la mejor manera de evitar las aglomeraciones es ir un día laborable, de miércoles a viernes.
   - q: ¿Abre el museo los lunes o los martes?
-    a: No. Por ahora cierra lunes y martes, y abre de miércoles a domingo de 13 a 19 h. Dado que el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
+    a: No. Cierra lunes y martes, y abre de miércoles a domingo de 13 a 19 h. Dado que el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
   - q: ¿Cómo se llega?
     a: Se encuentra en Av. del Libertador 1902, en el límite entre Recoleta y Palermo Chico. Los colectivos que circulan por Libertador paran cerca, y la estación Las Heras, de la Línea H del Subte, queda a unos 15 minutos a pie.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
@@ -39,8 +39,8 @@ Para el interior conviene reservar entre 60 y 90 minutos. Una visita guiada apor
 
 Durante todo el horario de 13 a 19 h, los fines de semana registran mucha afluencia. Si puede elegir, organice la visita para un miércoles, jueves o viernes. Las tardes de sábado y domingo los salones, que no son grandes, se llenan de gente.
 
-- **Horario:** por el momento abre de miércoles a domingo, de 13 a 19 h. Como los horarios de los museos cambian a lo largo del año y en días festivos, consulte en la web oficial los de este mes.
-- **Lunes y martes:** de momento, cerrado. Esto sorprende a muchos visitantes que planean dedicar el comienzo de la semana a los museos.
+- **Horario:** abre de miércoles a domingo, de 13 a 19 h. Como los horarios de los museos cambian a lo largo del año y en días festivos, consulte en la web oficial los de este mes.
+- **Lunes y martes:** cerrado. Esto sorprende a muchos visitantes que planean dedicar el comienzo de la semana a los museos.
 - **Entradas:** se compran en la puerta. El precio vigente figura allí y en la web del museo.
 - **Visitas guiadas:** se ofrecen sobre todo en español. Antes de ir, pregunte en el mostrador por los horarios en inglés.
 - **Normas de conducta:** lleve el bolso cerca del cuerpo y no toque los muebles. Muchas piezas carecen de cordón de protección, ya que las salas se concibieron como espacios de vida.

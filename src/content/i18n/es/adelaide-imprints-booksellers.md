@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: adelaide-imprints-booksellers
-srcHash: '227e013546f7'
+srcHash: 'bd1288aedb3a'
 title: 'Imprints Booksellers: guía de viaje de Adelaida (4.7★)'
 description: En el West End de Adelaida, en el 107 de Hindley St, se encuentra Imprints Booksellers, una librería independiente situada a pocos minutos a pie al oeste de Rundle Mall y King William Street. Con una valoración de 4.7★ (130 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: Imprints Booksellers es una librería independiente que se encuentra en el 107 de Hindley St, en el West End de Adelaida, a pocos minutos a pie al oeste de Rundle Mall y King William Street. Actualmente abre de lunes a sábado, de 10am a 5:30pm, y cierra los domingos, de modo que conviene incluirla en una ruta diurna. Reserve entre 30 y 60 minutos para la visita y complétela con la Biblioteca Estatal o la Galería de Arte, ambas en North Terrace.
+quickAnswer: Imprints Booksellers es una librería independiente que se encuentra en el 107 de Hindley St, en el West End de Adelaida, a pocos minutos a pie al oeste de Rundle Mall y King William Street. Abre de lunes a sábado, de 10am a 5:30pm, y cierra los domingos, de modo que conviene incluirla en una ruta diurna. Reserve entre 30 y 60 minutos para la visita y complétela con la Biblioteca Estatal o la Galería de Arte, ambas en North Terrace.
 faq:
   - q: ¿Dónde se encuentra exactamente Imprints Booksellers?
     a: Está en el 107 de Hindley St, en el West End de Adelaida. Desde Rundle Mall, camine hacia el oeste, cruce King William Street y siga por Hindley Street. La estación de ferrocarril de Adelaida (Adelaide Railway Station) y las paradas de tranvía de North Terrace quedan a un corto paseo.
   - q: ¿Abre Imprints Booksellers los domingos?
-    a: No. Por ahora abre de lunes a sábado, de 10am a 5:30pm, y los domingos permanece cerrada. Antes de ir, consulte su ficha, sobre todo en torno a los días festivos.
+    a: No. Abre de lunes a sábado, de 10am a 5:30pm, y los domingos permanece cerrada. Antes de ir, consulte su ficha, sobre todo en torno a los días festivos.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para echar un vistazo bastan unos 30 minutos. Si prefiere recorrer las estanterías con calma y pedir recomendaciones al personal, calcule hasta una hora.
   - q: ¿Pueden conseguir un libro que no tengan en las estanterías?
@@ -39,7 +39,7 @@ La librería no destaca ninguna sección emblemática ni especialidad concreta, 
 
 ## Hindley Street a la luz del día
 
-El horario de la librería condiciona la forma en que vivirá la calle. Por ahora, Imprints abre de lunes a sábado de 10am a 5:30pm, una franja que coincide casi exactamente con las horas en que Hindley Street es una tranquila calle comercial y no una zona de ocio nocturno.
+El horario de la librería condiciona la forma en que vivirá la calle. Imprints abre de lunes a sábado de 10am a 5:30pm, una franja que coincide casi exactamente con las horas en que Hindley Street es una tranquila calle comercial y no una zona de ocio nocturno.
 
 Eso juega a su favor. Un paseo por Hindley a media mañana o a primera hora de la tarde le permitirá conocer la vida diurna del West End, con sus cafés, sus pequeños negocios y el ambiente universitario. También le recordará lo compacta que es la cuadrícula del centro de Adelaida: para pasar del bullicio comercial de Rundle Mall a la calma del West End basta con cruzar King William Street.
 

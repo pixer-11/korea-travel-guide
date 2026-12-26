@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cairo-the-jungle-cafe
-srcHash: 'd07c305b1bfd'
+srcHash: '62a1dd89e96c'
 title: 'The Jungle café: guía de viaje de El Cairo (4.4★)'
 description: En el número 7 de la calle Emad El-Deen, en el distrito de Azbakeya, en pleno centro de El Cairo y a pocos pasos de la estación de metro Orabi (Línea 1), se encuentra The Jungle café, una cafetería de precios económicos. Con una valoración de 4.4★ (942 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En el número 7 de la calle Emad El-Deen, en el distrito de Azbakeya, en el centro de El Cairo, se encuentra The Jungle café, una cafetería de precios económicos a pocos pasos de la estación de metro Orabi (Línea 1). Actualmente abre todos los días de 9am a medianoche, salvo los viernes, cuando no abre hasta el mediodía. Las horas más tranquilas suelen ser de 9am a 1pm. Si busca una mesa sin bullicio, evite las noches del fin de semana entre las 8pm y las 11pm.
+quickAnswer: En el número 7 de la calle Emad El-Deen, en el distrito de Azbakeya, en el centro de El Cairo, se encuentra The Jungle café, una cafetería de precios económicos a pocos pasos de la estación de metro Orabi (Línea 1). Abre todos los días de 9am a medianoche, salvo los viernes, cuando no abre hasta el mediodía. Las horas más tranquilas suelen ser de 9am a 1pm. Si busca una mesa sin bullicio, evite las noches del fin de semana entre las 8pm y las 11pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar The Jungle café?
     a: Tanto entre semana como en fin de semana, la calma suele reinar entre las 9am y la 1pm. Las noches del fin de semana, de 8pm a 11pm, son normalmente las de mayor afluencia.
   - q: ¿Abre The Jungle café los viernes?
-    a: Sí, aunque más tarde. Por ahora, los viernes abre a las 12pm en lugar de a las 9am y cierra a medianoche. Como los horarios pueden variar, conviene consultar la información actualizada antes de ir.
+    a: Sí, aunque más tarde. Los viernes abre a las 12pm en lugar de a las 9am y cierra a medianoche. Como los horarios pueden variar, conviene consultar la información actualizada antes de ir.
   - q: ¿Cómo se llega a The Jungle café en metro?
     a: La Línea 1 le deja en la estación Orabi, a un corto paseo del número 7 de la calle Emad El-Deen. También puede llegar a pie desde la estación Nasser (Líneas 1 y 3).
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -38,7 +38,7 @@ Los taxistas y los conductores de aplicaciones de transporte conocen la calle Em
 
 ## Los viernes, desde el mediodía
 
-El horario semanal tiene una particularidad. Actualmente, de sábado a jueves, el café abre a las 9am y cierra a medianoche, mientras que el viernes no abre hasta las 12pm.
+El horario semanal tiene una particularidad. De sábado a jueves, el café abre a las 9am y cierra a medianoche, mientras que el viernes no abre hasta las 12pm.
 
 Esto encaja con el ritmo de la ciudad. En Egipto, el viernes es el principal día de oración comunitaria, y buena parte del centro arranca tarde esa mañana. Si pensaba desayunar aquí un viernes, encontrará la puerta cerrada. En su lugar, acérquese a tomar un café a la hora del almuerzo tardío o traslade su visita matinal al jueves o al sábado.
 

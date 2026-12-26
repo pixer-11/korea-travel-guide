@@ -42,16 +42,16 @@ tags:
   - "hidden gem"
 quickAnswer: "Otari-Wilton's Bush is a native-forest botanic garden at 150 Wilton Road in the Wilton suburb of Wellington. It is the place to see old New Zealand forest and a collection of native plants about 10 minutes' drive from the CBD. Give it 1–2 hours, wear shoes that can handle damp tracks, and check the Wellington City Council website for current access and any track closures before you go."
 faq:
-  - q: "How do I get to Otari-Wilton's Bush from central Wellington?"
-    a: "The entrance is at 150 Wilton Road, Wilton, a short drive from the CBD with a small car park at the gate. Metlink buses stop near the entrance; check the Metlink journey planner for the current route. Walkers can arrive on the Northern Walkway."
-  - q: "How long should I spend there?"
-    a: "Allow 1–2 hours for the Canopy Walkway, the Nature Trail and the track down to the old rimu. Allow longer if you're linking up with the Northern Walkway."
-  - q: "Is it open at night?"
-    a: "Google currently lists it as open 24 hours, but access and facilities can change through the year. Check the Wellington City Council Otari page, and plan to walk the forest tracks in daylight."
-  - q: "Are the tracks difficult?"
-    a: "The tracks near the entrance are fairly gentle. The tracks down into the Kaiwharawhara Stream gully are steep and can be muddy after rain, so wear shoes with grip and expect a climb back up."
-  - q: "What else is nearby?"
-    a: "The Wellington Botanic Garden and Tinakori Hill are linked by the Northern Walkway. Zealandia ecosanctuary in Karori is a short drive away and pairs well for birdwatching."
+  - q: How do I get to Otari-Wilton's Bush from central Wellington?
+    a: The entrance is at 150 Wilton Road, Wilton, a short drive from the CBD with a small car park at the gate. Metlink buses stop near the entrance; check the Metlink journey planner for the current route. Walkers can arrive on the Northern Walkway.
+  - q: How long should I spend there?
+    a: Allow 1–2 hours for the Canopy Walkway, the Nature Trail and the track down to the old rimu. Allow longer if you're linking up with the Northern Walkway.
+  - q: Is it open at night?
+    a: Google lists it as open 24 hours, but access and facilities can change through the year. Check the Wellington City Council Otari page, and plan to walk the forest tracks in daylight.
+  - q: Are the tracks difficult?
+    a: The tracks near the entrance are fairly gentle. The tracks down into the Kaiwharawhara Stream gully are steep and can be muddy after rain, so wear shoes with grip and expect a climb back up.
+  - q: What else is nearby?
+    a: The Wellington Botanic Garden and Tinakori Hill are linked by the Northern Walkway. Zealandia ecosanctuary in Karori is a short drive away and pairs well for birdwatching.
 aiGenerated: true
 draft: false
 ---

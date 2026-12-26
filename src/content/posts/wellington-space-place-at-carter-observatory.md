@@ -60,16 +60,16 @@ tags:
   - "museum"
 quickAnswer: "Space Place at Carter Observatory sits at the top of the Wellington Botanic Garden in Kelburn, a short walk from the Wellington Cable Car's top station. It runs planetarium shows, interactive exhibits and telescope viewing under the southern sky. Go on a Tuesday, Wednesday or Thursday evening, and avoid weekends between 10am and 8pm, when it is busiest."
 faq:
-  - q: "How do I get to Space Place at Carter Observatory?"
-    a: "Take the Wellington Cable Car from Lambton Quay up to Kelburn, then walk a few minutes through the Botanic Garden to 40 Salamanca Road."
-  - q: "When is it busiest?"
-    a: "Weekends between 10am and 8pm are the busiest period. A Tuesday, Wednesday or Thursday evening is a better bet for a less crowded visit."
-  - q: "Is it open in the evenings?"
-    a: "At the moment it opens until 10:30pm Tuesday to Thursday and 11pm on Friday and Saturday. It closes at 5pm on Sunday and is closed Monday. Hours change seasonally, so check the official site."
-  - q: "How long should I spend there?"
-    a: "Allow 1.5–2 hours to see the exhibits, catch one planetarium show and, on a clear night, look through the Thomas Cooke telescope."
-  - q: "Do I need to book?"
-    a: "Booking a planetarium session online is wise, especially on weekends, because seats in the dome are limited."
+  - q: How do I get to Space Place at Carter Observatory?
+    a: Take the Wellington Cable Car from Lambton Quay up to Kelburn, then walk a few minutes through the Botanic Garden to 40 Salamanca Road.
+  - q: When is it busiest?
+    a: Weekends between 10am and 8pm are the busiest period. A Tuesday, Wednesday or Thursday evening is a better bet for a less crowded visit.
+  - q: Is it open in the evenings?
+    a: It opens until 10:30pm Tuesday to Thursday and 11pm on Friday and Saturday. It closes at 5pm on Sunday and is closed Monday. Hours change seasonally, so check the official site.
+  - q: How long should I spend there?
+    a: Allow 1.5–2 hours to see the exhibits, catch one planetarium show and, on a clear night, look through the Thomas Cooke telescope.
+  - q: Do I need to book?
+    a: Booking a planetarium session online is wise, especially on weekends, because seats in the dome are limited.
 aiGenerated: true
 draft: false
 ---
@@ -92,7 +92,7 @@ The exhibit floor has interactive displays on the solar system, space travel and
 
 ## Timing your night under the southern sky
 
-Evenings are the point here. Currently Space Place opens 5pm–10:30pm on Tuesday and Wednesday, 10am–10:30pm on Thursday, and 10am–11pm on Friday and Saturday. Sunday it closes earlier, at 5pm, so there is no night viewing. It is closed on Monday. Museum hours shift through the year and on holidays, so check the official site for this month's times.
+Evenings are the point here. Space Place opens 5pm–10:30pm on Tuesday and Wednesday, 10am–10:30pm on Thursday, and 10am–11pm on Friday and Saturday. Sunday it closes earlier, at 5pm, so there is no night viewing. It is closed on Monday. Museum hours shift through the year and on holidays, so check the official site for this month's times.
 
 Typical foot traffic shows weekends are busiest from 10am to 8pm. Try not to arrive then if you want unhurried time at the exhibits. A weekday evening gets you both the dark and the telescope.
 

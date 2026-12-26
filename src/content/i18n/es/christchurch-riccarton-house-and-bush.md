@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: christchurch-riccarton-house-and-bush
-srcHash: '68d7f2c8fe8a'
+srcHash: 'ae85d493b666'
 title: 'Riccarton House and Bush: guía de viaje de Christchurch (4.6★)'
 description: 'En el 16 Kahu Road de Fendalton, a unos 3km al oeste del centro de Christchurch, Riccarton House and Bush reúne una casa de colonos histórica y un reducto de bosque nativo. 4.6★ (2,319 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el 16 Kahu Road de Fendalton, a unos 3km al oeste del centro de Christchurch, Riccarton House and Bush reúne una casa de colonos histórica y un reducto de bosque nativo. Actualmente el recinto abre de 6am–7pm, y el circuito por la pasarela entre los kahikatea se completa en una media hora. Salvo que le interese el mercado de productores del sábado, conviene evitar los fines de semana de 8am a 2pm, que es cuando más gente acude.
+quickAnswer: En el 16 Kahu Road de Fendalton, a unos 3km al oeste del centro de Christchurch, Riccarton House and Bush reúne una casa de colonos histórica y un reducto de bosque nativo. El recinto abre de 6am–7pm, y el circuito por la pasarela entre los kahikatea se completa en una media hora. Salvo que le interese el mercado de productores del sábado, conviene evitar los fines de semana de 8am a 2pm, que es cuando más gente acude.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Riccarton House and Bush?
     a: 'La mayor afluencia se concentra los fines de semana de 8am a 2pm, cuando el mercado de productores del sábado llena el recinto. Si busca un paseo sereno, evite esa franja: le irá mejor cualquier día entre semana o las tardes del fin de semana a partir de las 2pm.'
@@ -56,7 +56,7 @@ La entrada se encuentra en Kahu Road, en Fendalton, un poco al norte de la concu
 
 El recinto cuenta con aparcamiento propio, con acceso por Kahu Road. Los sábados por la mañana se llena enseguida y los coches acaban ocupando las calles residenciales de alrededor. Por Riccarton Road pasan varias líneas de autobús urbano: consulte los servicios vigentes en el planificador de viajes de Metro y recorra a pie, hacia el norte, los últimos minutos.
 
-Actualmente el recinto abre todos los días de 6am–7pm. Como el horario puede variar según la estación, confírmelo en la web oficial, sobre todo si piensa ir a última hora de la tarde en invierno.
+El recinto abre todos los días de 6am–7pm. Como el horario puede variar según la estación, confírmelo en la web oficial, sobre todo si piensa ir a última hora de la tarde en invierno.
 
 ## Cómo recorrer el bosque según las normas de la fundación
 

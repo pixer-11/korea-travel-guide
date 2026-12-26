@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: gori-gori-fortress
-srcHash: 'f2f75d70191c'
+srcHash: 'a507883a122b'
 title: 'Fortaleza de Gori: guía de viaje (4.4★)'
 description: 'En pleno centro de Gori (Georgia), sobre una colina rocosa, se alza una fortaleza a la que se sube a pie desde la calle Arsen Marabdeli para disfrutar de una vista de 360 grados sobre la ciudad y la llanura de Shida Kartli. 4.4★ (2,233 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Gori (Georgia), sobre una colina rocosa, se alza una fortaleza a la que se sube a pie desde la calle Arsen Marabdeli. Desde arriba se contempla en 360 grados la ciudad y la llanura de Shida Kartli. Al tratarse de un recinto abierto en lo alto de una colina, Google indica actualmente que está abierta las 24 horas. Conviene reservar entre 45 y 90 minutos y combinar la visita con el Museo de Stalin o con Uplistsije en una excursión de un día desde Tiflis.
+quickAnswer: En pleno centro de Gori (Georgia), sobre una colina rocosa, se alza una fortaleza a la que se sube a pie desde la calle Arsen Marabdeli. Desde arriba se contempla en 360 grados la ciudad y la llanura de Shida Kartli. Al tratarse de un recinto abierto en lo alto de una colina, Google indica que está abierta las 24 horas. Conviene reservar entre 45 y 90 minutos y combinar la visita con el Museo de Stalin o con Uplistsije en una excursión de un día desde Tiflis.
 faq:
   - q: ¿Cómo se llega a la fortaleza de Gori desde Tiflis?
     a: Hasta Gori se tarda aproximadamente una hora, ya sea en marshrutka desde la estación de autobuses de Didube o en tren desde la Estación Central de Tiflis. La colina de la fortaleza está en el centro de la ciudad y se puede llegar caminando. La subida empieza cerca del número 27 de la calle Arsen Marabdeli.
   - q: ¿Cuánto tiempo hay que dedicar a la fortaleza de Gori?
     a: Calcule entre 45 y 90 minutos. Así le dará tiempo a hacer la subida, que lleva de 10 a 15 minutos, a recorrer las murallas y a disfrutar tranquilamente de la vista.
   - q: ¿Cuál es el horario?
-    a: Google indica actualmente que está abierta las 24 horas, ya que se trata de un recinto abierto en lo alto de una colina. Como no hay una iluminación fiable en el sendero, lo más sensato es visitarla con luz de día. Si piensa ir de noche, infórmese antes en la zona.
+    a: Google indica que está abierta las 24 horas, ya que se trata de un recinto abierto en lo alto de una colina. Como no hay una iluminación fiable en el sendero, lo más sensato es visitarla con luz de día. Si piensa ir de noche, infórmese antes en la zona.
   - q: ¿Qué se puede ver en el interior?
     a: Sobre todo lienzos de muralla de piedra, torres y un recinto interior abierto y cubierto de hierba. No hay salas museísticas. El gran atractivo es la vista sobre Gori y los valles fluviales, y en los días despejados también sobre el Cáucaso.
   - q: ¿Qué más hay cerca?
@@ -40,7 +40,7 @@ Cerca de la base de la colina se levanta un monumento formado por figuras de gue
 
 ## Cuándo visitar las murallas
 
-Google indica actualmente que la fortaleza está abierta las 24 horas. Entiéndalo como un recinto abierto en lo alto de una colina, sin puerta de acceso, y no como garantía de un horario con personal. Si tiene previsto subir de noche, infórmese antes en la zona, porque a lo largo del sendero no hay una iluminación con la que se pueda contar.
+Google indica que la fortaleza está abierta las 24 horas. Entiéndalo como un recinto abierto en lo alto de una colina, sin puerta de acceso, y no como garantía de un horario con personal. Si tiene previsto subir de noche, infórmese antes en la zona, porque a lo largo del sendero no hay una iluminación con la que se pueda contar.
 
 La luz más suave sobre la piedra y sobre la llanura se da por la mañana y a última hora de la tarde. Al mediodía, en julio y agosto, el sol castiga, ya que en la cima apenas hay sombra. En primavera los campos se tiñen de verde y las montañas se ven con mayor nitidez. Arriba suele soplar el viento, así que lleve una prenda de abrigo incluso en verano.
 

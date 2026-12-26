@@ -37,18 +37,18 @@ place:
 tags:
   - "byron bay"
   - "museum"
-quickAnswer: "Bangalow Heritage House Museum sits at 4 Ashton St in Bangalow, the hinterland village roughly a 15–20 minute drive inland from Byron Bay, and tells the local story of the town and its district. It's only open part of the week: currently Wednesday to Friday 10am–2pm and Saturday 10am–1pm, closed Sunday to Tuesday. Plan an hour, then pair it with a walk along Byron Street's verandahed shopfronts."
+quickAnswer: 'Bangalow Heritage House Museum sits at 4 Ashton St in Bangalow, the hinterland village roughly a 15–20 minute drive inland from Byron Bay, and tells the local story of the town and its district. It''s only open part of the week: Wednesday to Friday 10am–2pm and Saturday 10am–1pm, closed Sunday to Tuesday. Plan an hour, then pair it with a walk along Byron Street''s verandahed shopfronts.'
 faq:
-  - q: "When is Bangalow Heritage House Museum open?"
-    a: "Currently Wednesday to Friday 10am–2pm and Saturday 10am–1pm. It's closed Sunday, Monday and Tuesday. Hours can change seasonally and on public holidays, so check before you go."
-  - q: "How far is Bangalow from Byron Bay?"
-    a: "Roughly 14 km southwest, about a 15–20 minute drive via Bangalow Road. Public transport is limited, so use the Transport for NSW trip planner if you're not driving."
-  - q: "How long should I spend at the museum?"
-    a: "Around an hour suits most visitors. Allow longer if you want to chat with the staff on duty, and leave time to walk along Byron Street afterwards."
-  - q: "Can I visit on Bangalow Market day?"
-    a: "The market is held on a Sunday, when the museum is currently closed. For a weekend visit, go on Saturday morning between 10am and 1pm."
-  - q: "Where do I park?"
-    a: "The museum is at 4 Ashton St, a short walk from Byron Street. Street parking around the village centre is generally easy on weekdays."
+  - q: When is Bangalow Heritage House Museum open?
+    a: Wednesday to Friday 10am–2pm and Saturday 10am–1pm. It's closed Sunday, Monday and Tuesday. Hours can change seasonally and on public holidays, so check before you go.
+  - q: How far is Bangalow from Byron Bay?
+    a: Roughly 14 km southwest, about a 15–20 minute drive via Bangalow Road. Public transport is limited, so use the Transport for NSW trip planner if you're not driving.
+  - q: How long should I spend at the museum?
+    a: Around an hour suits most visitors. Allow longer if you want to chat with the staff on duty, and leave time to walk along Byron Street afterwards.
+  - q: Can I visit on Bangalow Market day?
+    a: The market is held on a Sunday, when the museum is closed. For a weekend visit, go on Saturday morning between 10am and 1pm.
+  - q: Where do I park?
+    a: The museum is at 4 Ashton St, a short walk from Byron Street. Street parking around the village centre is generally easy on weekdays.
 aiGenerated: true
 draft: false
 ---
@@ -72,7 +72,7 @@ Displays at small museums change, so treat these as threads to follow, not a gua
 
 ## Timing your visit around short hours
 
-The opening days catch out most people. At the moment the museum opens Wednesday, Thursday and Friday from 10am to 2pm. On Saturday it opens 10am to 1pm. It is closed Sunday, Monday and Tuesday.
+The opening days catch out most people. The museum opens Wednesday, Thursday and Friday from 10am to 2pm. On Saturday it opens 10am to 1pm. It is closed Sunday, Monday and Tuesday.
 
 That means the popular Bangalow Market, held at the showground on a Sunday each month, falls on a closed day. Saturday mornings are your best weekend option. Get there before noon, because the doors close an hour earlier than on weekdays.
 

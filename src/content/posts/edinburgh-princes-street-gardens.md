@@ -75,29 +75,15 @@ quickAnswer: >-
   fill up.
 faq:
   - q: When is the quietest time to visit Princes Street Gardens?
-    a: >-
-      7am–10am on any day. On weekdays it's quiet again from 8pm–9pm. Avoid
-      weekends from 12pm–8pm, the busiest period.
+    a: 7am–10am on any day. On weekdays it's quiet again from 8pm–9pm. Avoid weekends from 12pm–8pm, the busiest period.
   - q: How do I get to Princes Street Gardens?
-    a: >-
-      Waverley Station opens directly onto the East Gardens, and trams stop
-      along Princes Street. From the Old Town, walk down the Mound or take the
-      steps below the castle.
+    a: Waverley Station opens directly onto the East Gardens, and trams stop along Princes Street. From the Old Town, walk down the Mound or take the steps below the castle.
   - q: What are the opening hours?
-    a: >-
-      At the moment the gates open 7am–9:35pm, but hours shift with the seasons
-      and some areas close for events. Check the City of Edinburgh Council
-      website before you go.
+    a: The gates open 7am–9:35pm, but hours shift with the seasons and some areas close for events. Check the City of Edinburgh Council website before you go.
   - q: How long should I spend there?
-    a: >-
-      Allow 1–2 hours to walk both the East and West Gardens. Add extra time if
-      you climb the 287 steps of the Scott Monument or visit the Scottish
-      National Gallery on the Mound.
+    a: Allow 1–2 hours to walk both the East and West Gardens. Add extra time if you climb the 287 steps of the Scott Monument or visit the Scottish National Gallery on the Mound.
   - q: What's nearby?
-    a: >-
-      Edinburgh Castle sits directly above. The Scottish National Gallery and
-      Royal Scottish Academy are on the Mound, St Cuthbert's Church is at the
-      west end, and the Royal Mile is a short climb up.
+    a: Edinburgh Castle sits directly above. The Scottish National Gallery and Royal Scottish Academy are on the Mound, St Cuthbert's Church is at the west end, and the Royal Mile is a short climb up.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-13'
@@ -130,7 +116,7 @@ This is one of the most visited green spaces in Scotland, so when you go makes a
 
 Avoid weekends from 12pm–8pm. That's the busiest stretch, when benches are taken and the lawns below the castle are packed with picnickers.
 
-At the moment the gates open 7am–9:35pm, but park hours change through the seasons. Check the City of Edinburgh Council site for this month's times. In winter the East Gardens host the Christmas market. At Hogmanay the West Gardens become a ticketed concert site, so some areas close.
+The gates open 7am–9:35pm, but park hours change through the seasons. Check the City of Edinburgh Council site for this month's times. In winter the East Gardens host the Christmas market. At Hogmanay the West Gardens become a ticketed concert site, so some areas close.
 
 ## Using the gardens like Edinburgh does
 

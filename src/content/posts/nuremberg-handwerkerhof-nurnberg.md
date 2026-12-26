@@ -39,38 +39,18 @@ place:
 tags:
   - nuremberg
   - local market
-quickAnswer: >-
-  Handwerkerhof Nürnberg is a walled craft courtyard at Königstraße 82 in
-  Nuremberg's Old Town, directly across from the Hauptbahnhof inside the
-  Königstor gate. Plan 30–60 minutes for gingerbread, pewter and glass shops
-  plus a plate of Nürnberger Rostbratwurst. At the moment the courtyard opens
-  8am–10pm Monday to Saturday and 10am–8pm on Sunday.
+quickAnswer: Handwerkerhof Nürnberg is a walled craft courtyard at Königstraße 82 in Nuremberg's Old Town, directly across from the Hauptbahnhof inside the Königstor gate. Plan 30–60 minutes for gingerbread, pewter and glass shops plus a plate of Nürnberger Rostbratwurst. The courtyard opens 8am–10pm Monday to Saturday and 10am–8pm on Sunday.
 faq:
   - q: How do I get to Handwerkerhof Nürnberg?
-    a: >-
-      Get to Nürnberg Hauptbahnhof, which U-Bahn lines U1, U2 and U3 and
-      regional trains serve. Take the underpass toward the Königstor. The
-      courtyard is just inside the gate at Königstraße 82, a couple of minutes
-      on foot.
+    a: Get to Nürnberg Hauptbahnhof, which U-Bahn lines U1, U2 and U3 and regional trains serve. Take the underpass toward the Königstor. The courtyard is just inside the gate at Königstraße 82, a couple of minutes on foot.
   - q: What are the opening hours?
-    a: >-
-      Currently 8am–10pm Monday to Saturday and 10am–8pm on Sunday. Individual
-      shops set their own hours, and the schedule can change by season and on
-      holidays, so check before you go.
+    a: 8am–10pm Monday to Saturday and 10am–8pm on Sunday. Individual shops set their own hours, and the schedule can change by season and on holidays, so check before you go.
   - q: How long should I spend there?
-    a: >-
-      30–60 minutes covers the shops. Allow longer if you sit down for a plate
-      of Rostbratwurst.
+    a: 30–60 minutes covers the shops. Allow longer if you sit down for a plate of Rostbratwurst.
   - q: Is the Handwerkerhof medieval?
-    a: >-
-      No. It was built in 1971 for Dürer's 500th anniversary as a re-created
-      artisans' courtyard, inside the genuinely old Königstor bastion and city
-      wall.
+    a: No. It was built in 1971 for Dürer's 500th anniversary as a re-created artisans' courtyard, inside the genuinely old Königstor bastion and city wall.
   - q: What is nearby?
-    a: >-
-      Walk north up Königstraße to St. Lorenz, the Hauptmarkt and the
-      Kaiserburg. The Germanisches Nationalmuseum is a short walk west along the
-      inside of the wall.
+    a: Walk north up Königstraße to St. Lorenz, the Hauptmarkt and the Kaiserburg. The Germanisches Nationalmuseum is a short walk west along the inside of the wall.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-18'
@@ -108,7 +88,7 @@ From the courtyard, Königstraße runs north toward the Old Town:
 
 ## Timing it around the station crowds
 
-Its spot by the station is the reason it fills up. Walking tours and day-trippers off the trains often make it their first stop. Coming early in the day usually beats the groups, and the courtyard currently opens at 8am Monday to Saturday. On Sunday it opens later and closes earlier, from 10am to 8pm.
+Its spot by the station is the reason it fills up. Walking tours and day-trippers off the trains often make it their first stop. Coming early in the day usually beats the groups, and the courtyard opens at 8am Monday to Saturday. On Sunday it opens later and closes earlier, from 10am to 8pm.
 
 How to get there: U-Bahn lines U1, U2 and U3 and all regional trains stop at **Nürnberg Hauptbahnhof**. Take the underpass toward the Königstor and Altstadt, and the courtyard entrance is just inside the gate.
 

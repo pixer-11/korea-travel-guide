@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: arequipa-mirador-de-sachaca
-srcHash: '6bbae186242d'
+srcHash: '5f1a5efda5da'
 title: 'Mirador de Sachaca: guía de viaje de Arequipa (4.3★)'
 description: En el distrito de Sachaca, a poca distancia en taxi al suroeste del centro de Arequipa, se alza el Mirador de Sachaca, una torre blanca de piedra volcánica. Con una valoración de 4.3★ (1,405 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: A un breve trayecto en taxi al suroeste del centro de Arequipa, en el distrito de Sachaca, se levanta el Mirador de Sachaca, una torre blanca de piedra volcánica. Desde lo alto se contemplan el Misti, el Chachani y el Pichu Pichu, que dominan los verdes andenes de cultivo de la campiña. Actualmente abre todos los días de 10am–5pm. Para ver los volcanes con mayor nitidez, conviene ir a media mañana y reservar entre 30 y 45 minutos para la visita.
+quickAnswer: A un breve trayecto en taxi al suroeste del centro de Arequipa, en el distrito de Sachaca, se levanta el Mirador de Sachaca, una torre blanca de piedra volcánica. Desde lo alto se contemplan el Misti, el Chachani y el Pichu Pichu, que dominan los verdes andenes de cultivo de la campiña. Abre todos los días de 10am–5pm. Para ver los volcanes con mayor nitidez, conviene ir a media mañana y reservar entre 30 y 45 minutos para la visita.
 faq:
   - q: ¿Cómo se llega al Mirador de Sachaca desde el centro de Arequipa?
     a: Lo más sencillo es tomar un taxi en la Plaza de Armas. Como los taxis no suelen llevar taxímetro, pacte la tarifa antes de subir. También salen del centro colectivos con el rótulo 'Sachaca', y algunos buses turísticos de la campiña hacen parada aquí.
   - q: ¿Cuál es la mejor época para ver los volcanes?
-    a: En la temporada seca, aproximadamente de mayo a octubre, el cielo está más despejado. Las mañanas suelen ser mejores que las tardes, ya que las nubes tienden a acumularse sobre las cumbres conforme avanza el día. Actualmente la torre abre de 10am–5pm, pero el horario puede variar según la temporada, así que confírmelo antes de ir.
+    a: En la temporada seca, aproximadamente de mayo a octubre, el cielo está más despejado. Las mañanas suelen ser mejores que las tardes, ya que las nubes tienden a acumularse sobre las cumbres conforme avanza el día. La torre abre de 10am–5pm, pero el horario puede variar según la temporada, así que confírmelo antes de ir.
   - q: ¿Cuánto tiempo conviene dedicar al mirador?
     a: Entre 30 y 45 minutos bastan para subir y disfrutar de la vista. La mayoría de los visitantes lo combina con la Mansión del Fundador, el Molino de Sabandía y un almuerzo en una picantería, lo que da para media jornada por la campiña.
   - q: ¿Es difícil la subida?
@@ -40,7 +40,7 @@ A sus pies se extiende la **campiña**, una zona de cultivos de regadío con and
 
 ## El momento de cielo despejado
 
-Por ahora, la torre abre todos los días de 10am–5pm. En miradores como este, los horarios pueden variar según la temporada y en días festivos, de modo que es mejor confirmarlos antes de salir, sobre todo si piensa ir a última hora de la tarde.
+La torre abre todos los días de 10am–5pm. En miradores como este, los horarios pueden variar según la temporada y en días festivos, de modo que es mejor confirmarlos antes de salir, sobre todo si piensa ir a última hora de la tarde.
 
 Más que la hora, importa la estación. En la temporada seca, aproximadamente de mayo a octubre, el cielo de Arequipa suele estar despejado y los volcanes se recortan con nitidez. De diciembre a marzo, en cambio, las nubes de la temporada de lluvias suelen tapar las cumbres hacia el mediodía; los campos lucen entonces su verde más intenso, pero es posible que no se vean las cimas.
 

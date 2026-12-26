@@ -59,36 +59,18 @@ place:
 tags:
   - cusco
   - museum
-quickAnswer: >-
-  Qorikancha, Cusco's Inca Temple of the Sun, stands on Santo Domingo a short
-  walk downhill from the Plaza de Armas, with the colonial Convent of Santo
-  Domingo built on top of it. Plan on 1–1.5 hours. It's calmest between 9am and
-  10am on weekdays and Saturdays. Avoid weekend afternoons from 12pm to 3pm, and
-  note that on Sundays it currently opens only from 2pm to 5pm.
+quickAnswer: Qorikancha, Cusco's Inca Temple of the Sun, stands on Santo Domingo a short walk downhill from the Plaza de Armas, with the colonial Convent of Santo Domingo built on top of it. Plan on 1–1.5 hours. It's calmest between 9am and 10am on weekdays and Saturdays. Avoid weekend afternoons from 12pm to 3pm, and note that on Sundays it opens only from 2pm to 5pm.
 faq:
   - q: When is the quietest time to visit Qorikancha?
-    a: >-
-      Between 9am and 10am on weekdays and Saturdays. Avoid 12pm–3pm on
-      weekends, which is the busiest window. On Sundays it currently opens only
-      from 2pm to 5pm.
+    a: Between 9am and 10am on weekdays and Saturdays. Avoid 12pm–3pm on weekends, which is the busiest window. On Sundays it opens only from 2pm to 5pm.
   - q: How do I get to Qorikancha from the Plaza de Armas?
-    a: >-
-      Walk down Calle Loreto towards Avenida El Sol. It's about 5–10 minutes on
-      foot, past original Inca walls. The entrance is on Santo Domingo.
+    a: Walk down Calle Loreto towards Avenida El Sol. It's about 5–10 minutes on foot, past original Inca walls. The entrance is on Santo Domingo.
   - q: Is Qorikancha included in the Cusco boleto turístico?
-    a: >-
-      No. The temple and Santo Domingo convent have their own ticket, which you
-      buy at the entrance where the price is posted. The underground Museo de
-      Sitio del Qorikancha on Avenida El Sol is part of the boleto turístico.
+    a: No. The temple and Santo Domingo convent have their own ticket, which you buy at the entrance where the price is posted. The underground Museo de Sitio del Qorikancha on Avenida El Sol is part of the boleto turístico.
   - q: How long should I spend at Qorikancha?
-    a: >-
-      About 1–1.5 hours for the cloister, the Inca chambers and the view of the
-      curved wall. Allow longer if you add the gardens and the site museum.
+    a: About 1–1.5 hours for the cloister, the Inca chambers and the view of the curved wall. Allow longer if you add the gardens and the site museum.
   - q: Do I need a guide?
-    a: >-
-      It helps a lot. Licensed guides wait at the entrance. Agree on the fee and
-      duration first, or read up beforehand so you can recognise the Inca
-      features yourself.
+    a: It helps a lot. Licensed guides wait at the entrance. Agree on the fee and duration first, or read up beforehand so you can recognise the Inca features yourself.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-23'

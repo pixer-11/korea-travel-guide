@@ -58,18 +58,18 @@ place:
 tags:
   - "semey"
   - "top attraction"
-quickAnswer: "The Abai Museum in Semey, Kazakhstan, sits at Internatsionalnaya St 29 and tells the story of Abai Kunanbayev, the 19th-century poet and thinker who shaped written Kazakh. It is currently open Tuesday to Sunday, 10am–6pm, and closed Mondays. Weekends get busiest from 11am to 6pm, so go on a weekday or be there at the 10am opening."
+quickAnswer: The Abai Museum in Semey, Kazakhstan, sits at Internatsionalnaya St 29 and tells the story of Abai Kunanbayev, the 19th-century poet and thinker who shaped written Kazakh. It is open Tuesday to Sunday, 10am–6pm, and closed Mondays. Weekends get busiest from 11am to 6pm, so go on a weekday or be there at the 10am opening.
 faq:
-  - q: "When is the quietest time to visit the Abai Museum?"
-    a: "Weekends usually get busiest from 11am to 6pm. To avoid that, go on a weekday from Tuesday to Friday, or arrive at the 10am opening on a Saturday or Sunday."
-  - q: "Is the Abai Museum open on Mondays?"
-    a: "No. It's currently closed on Mondays and open Tuesday to Sunday, 10am–6pm. Hours can change with holidays and the season, so check the official pages before you go."
-  - q: "How long should I spend at the museum?"
-    a: "Plan for 1–2 hours. Allow extra time if you want to read the translation and manuscript displays carefully, or if you join a guided tour."
-  - q: "Are the exhibits in English?"
-    a: "Labels are mainly in Kazakh and Russian. A camera-translation app helps, and English-language tours should be requested well in advance if they're available at all."
-  - q: "What else is nearby in Semey?"
-    a: "Pair it with the Dostoevsky Literary-Memorial Museum, the Shakarim house-museum and the Stronger Than Death nuclear-test memorial. For a long day trip, the Abai-Shakarim mausoleum complex at Zhidebai lies south in the Chingistau hills."
+  - q: When is the quietest time to visit the Abai Museum?
+    a: Weekends usually get busiest from 11am to 6pm. To avoid that, go on a weekday from Tuesday to Friday, or arrive at the 10am opening on a Saturday or Sunday.
+  - q: Is the Abai Museum open on Mondays?
+    a: No. It's closed on Mondays and open Tuesday to Sunday, 10am–6pm. Hours can change with holidays and the season, so check the official pages before you go.
+  - q: How long should I spend at the museum?
+    a: Plan for 1–2 hours. Allow extra time if you want to read the translation and manuscript displays carefully, or if you join a guided tour.
+  - q: Are the exhibits in English?
+    a: Labels are mainly in Kazakh and Russian. A camera-translation app helps, and English-language tours should be requested well in advance if they're available at all.
+  - q: What else is nearby in Semey?
+    a: Pair it with the Dostoevsky Literary-Memorial Museum, the Shakarim house-museum and the Stronger Than Death nuclear-test memorial. For a long day trip, the Abai-Shakarim mausoleum complex at Zhidebai lies south in the Chingistau hills.
 aiGenerated: true
 draft: false
 ---
@@ -103,7 +103,7 @@ His poems were often meant to be sung. He also composed melodies, and some are s
 
 ## Timing your visit
 
-Right now the museum opens Tuesday to Sunday, 10am–6pm. It's closed on Mondays. Opening hours can change with holidays and the season, so check the reserve-museum's official pages before you make a special trip.
+The museum opens Tuesday to Sunday, 10am–6pm. It's closed on Mondays. Opening hours can change with holidays and the season, so check the reserve-museum's official pages before you make a special trip.
 
 Weekends get busiest from 11am to 6pm. That means nearly the whole weekend day after the first hour. If Saturday or Sunday is your only option, be at the door at 10am. If you can, go on a weekday from Tuesday to Friday instead.
 

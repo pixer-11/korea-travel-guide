@@ -69,28 +69,15 @@ quickAnswer: >-
   glass.
 faq:
   - q: When is the quietest time to visit SkyPoint?
-    a: >-
-      On weekdays, 8am to 9am is the quietest hour. Weekends are busiest from
-      11am to 9pm, so if you have to go on a weekend, arrive in the morning
-      before 11am.
+    a: On weekdays, 8am to 9am is the quietest hour. Weekends are busiest from 11am to 9pm, so if you have to go on a weekend, arrive in the morning before 11am.
   - q: How do I get to SkyPoint Observation Deck?
-    a: >-
-      Take the G:link light rail to Cavill Avenue station. From there it's a
-      short walk to the Q1 building at 9 Hamilton Avenue in Surfers Paradise, a
-      block back from the beach.
+    a: Take the G:link light rail to Cavill Avenue station. From there it's a short walk to the Q1 building at 9 Hamilton Avenue in Surfers Paradise, a block back from the beach.
   - q: What are the opening hours?
-    a: >-
-      At the moment it's open 7:30am to 9pm every day. Hours change with the
-      season and on holidays, so check the official SkyPoint site for this
-      month's times.
+    a: It's open 7:30am to 9pm every day. Hours change with the season and on holidays, so check the official SkyPoint site for this month's times.
   - q: How long should I spend at SkyPoint?
-    a: >-
-      Allow 45 minutes to an hour to see every side of the deck. Add another
-      hour if you'd like a coffee or a drink at the café-bar.
+    a: Allow 45 minutes to an hour to see every side of the deck. Add another hour if you'd like a coffee or a drink at the café-bar.
   - q: Is there anything more adventurous than the deck?
-    a: >-
-      Yes. The SkyPoint Climb takes harnessed groups up the outside of the Q1
-      tower. It's booked separately through SkyPoint.
+    a: Yes. The SkyPoint Climb takes harnessed groups up the outside of the Q1 tower. It's booked separately through SkyPoint.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-14'
@@ -115,7 +102,7 @@ Plan on 45 minutes to an hour for a full look. Sit down for a coffee or a drink 
 
 ## Morning, sunset or after dark
 
-At the moment it opens at 7:30am and closes at 9pm every day. Observation decks change their hours with the season and on some holidays, so check this month's times on the official SkyPoint site before you plan around them.
+It opens at 7:30am and closes at 9pm every day. Observation decks change their hours with the season and on some holidays, so check this month's times on the official SkyPoint site before you plan around them.
 
 Morning light falls on the beach and the ocean side, which suits photos looking east. Late afternoon turns toward the hinterland as the sun sets behind it. After dark, the tower lines of Surfers and Broadbeach light up. On weekends the bar side turns into an evening venue, which the deck is known for.
 

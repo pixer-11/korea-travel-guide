@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: adelaide-art-gallery-of-south-australia
-srcHash: 'ccbf3dc25153'
+srcHash: 'dde96ffcbf0e'
 title: 'Galería de Arte de Australia Meridional: guía de viaje de Adelaida (4.7★)'
 description: 'En el 490 de North Terrace, en pleno centro de Adelaida, la Galería de Arte de Australia Meridional (Art Gallery of South Australia) comparte manzana con el Museo de Australia Meridional y queda a pocos pasos del Jardín Botánico. Valoración de 4.7★ (4,645 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Galería de Arte de Australia Meridional (Art Gallery of South Australia) se encuentra en el 490 de North Terrace, en el centro de Adelaida. Tiene al lado el Museo de Australia Meridional (South Australian Museum), y el Jardín Botánico queda a un corto paseo. Actualmente abre todos los días de 10am–5pm. Las franjas más tranquilas suelen ser de 10am–11am y de 4pm–5pm, así que conviene evitar los fines de semana entre las 12pm y las 3pm. Para recorrer las colecciones australiana y aborigen, calcule entre dos y tres horas.
+quickAnswer: La Galería de Arte de Australia Meridional (Art Gallery of South Australia) se encuentra en el 490 de North Terrace, en el centro de Adelaida. Tiene al lado el Museo de Australia Meridional (South Australian Museum), y el Jardín Botánico queda a un corto paseo. Abre todos los días de 10am–5pm. Las franjas más tranquilas suelen ser de 10am–11am y de 4pm–5pm, así que conviene evitar los fines de semana entre las 12pm y las 3pm. Para recorrer las colecciones australiana y aborigen, calcule entre dos y tres horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Galería de Arte de Australia Meridional?
     a: Según las previsiones de BestTime, las horas de menor afluencia son de 10am–11am y de 4pm–5pm, tanto entre semana como en fin de semana. Es mejor no ir los fines de semana entre las 12pm y las 3pm, que es cuando suele haber más gente.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para ver con calma las colecciones australiana y aborigen hacen falta entre dos y tres horas. Si hay alguna exposición temporal o se celebra Tarnanthi, reserve algo más de tiempo.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am–5pm. Como el horario puede variar en festivos y con motivo de eventos, consulte la web oficial antes de ir.
+    a: Abre todos los días de 10am–5pm. Como el horario puede variar en festivos y con motivo de eventos, consulte la web oficial antes de ir.
   - q: ¿Qué más hay cerca?
     a: Justo al lado se encuentra el Museo de Australia Meridional. A poca distancia hacia el oeste está la Biblioteca Estatal de Australia Meridional (State Library of South Australia), y el Jardín Botánico de Adelaida (Adelaide Botanic Garden) cierra North Terrace por el extremo oriental.
 ---
@@ -62,7 +62,7 @@ La afluencia de público sigue una pauta muy clara. Según las previsiones de Be
 
 Procure no llegar en fin de semana entre las **12pm y las 3pm**. Es entonces cuando suele registrarse el mayor número de visitantes: las salas más populares se llenan y en las exposiciones de pago se avanza a paso de tortuga.
 
-Actualmente la galería abre todos los días de 10am–5pm. El horario puede cambiar en festivos y con motivo de eventos especiales, por lo que conviene confirmarlo en la web oficial el mismo día de la visita.
+La galería abre todos los días de 10am–5pm. El horario puede cambiar en festivos y con motivo de eventos especiales, por lo que conviene confirmarlo en la web oficial el mismo día de la visita.
 
 ## Normas y consejos para el recorrido
 

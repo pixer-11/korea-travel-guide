@@ -41,18 +41,18 @@ place:
 tags:
   - "avignon"
   - "viewpoint"
-quickAnswer: "The Belvédère Panoramique du Rhône is a small, little-known lookout in Avignon that faces the river toward the Pont Saint-Bénézet, the Île de la Barthelasse and Villeneuve-lès-Avignon. At the moment it is listed as open 7:30am–6pm every day, but these hours shift through the year, so check before you plan a late visit. Allow 20–40 minutes and combine it with a walk along the ramparts and the Palais des Papes."
+quickAnswer: The Belvédère Panoramique du Rhône is a small, little-known lookout in Avignon that faces the river toward the Pont Saint-Bénézet, the Île de la Barthelasse and Villeneuve-lès-Avignon. It is listed as open 7:30am–6pm every day, but these hours shift through the year, so check before you plan a late visit. Allow 20–40 minutes and combine it with a walk along the ramparts and the Palais des Papes.
 faq:
-  - q: "What are the opening hours of the Belvédère Panoramique du Rhône?"
-    a: "At the moment it's listed as open 7:30am–6pm every day of the week. Viewpoints in Avignon change their hours with the seasons, so check the current schedule before planning a late visit."
-  - q: "How do I find it if the address is an unnamed road?"
-    a: "Save the location from the map listing to your phone before you set out. From Avignon Centre station, walk in through the Porte de la République and head toward the river side of the walled town."
-  - q: "How long should I spend there?"
-    a: "Twenty minutes is enough for photos and picking out the main landmarks. Stay about forty minutes if you want to take your time with binoculars or a zoom lens."
-  - q: "What can I see from the viewpoint?"
-    a: "The Rhône and the Île de la Barthelasse, the arches of the Pont Saint-Bénézet, and Villeneuve-lès-Avignon with the Tour Philippe le Bel and Fort Saint-André. On clear days you may also see the Mont Ventoux ridge in the distance."
-  - q: "What's nearby to combine with a visit?"
-    a: "The Palais des Papes, the Rocher des Doms garden and the Pont Saint-Bénézet are all a short walk away. Les Halles on Place Pie is the place for food."
+  - q: What are the opening hours of the Belvédère Panoramique du Rhône?
+    a: It's listed as open 7:30am–6pm every day of the week. Viewpoints in Avignon change their hours with the seasons, so check the current schedule before planning a late visit.
+  - q: How do I find it if the address is an unnamed road?
+    a: Save the location from the map listing to your phone before you set out. From Avignon Centre station, walk in through the Porte de la République and head toward the river side of the walled town.
+  - q: How long should I spend there?
+    a: Twenty minutes is enough for photos and picking out the main landmarks. Stay about forty minutes if you want to take your time with binoculars or a zoom lens.
+  - q: What can I see from the viewpoint?
+    a: The Rhône and the Île de la Barthelasse, the arches of the Pont Saint-Bénézet, and Villeneuve-lès-Avignon with the Tour Philippe le Bel and Fort Saint-André. On clear days you may also see the Mont Ventoux ridge in the distance.
+  - q: What's nearby to combine with a visit?
+    a: The Palais des Papes, the Rocher des Doms garden and the Pont Saint-Bénézet are all a short walk away. Les Halles on Place Pie is the place for food.
 aiGenerated: true
 draft: false
 ---
@@ -84,7 +84,7 @@ Most of the old town is easiest on foot. Driving inside the walls is restricted 
 
 ## Working with the hours
 
-At the moment the listing shows 7:30am–6pm, the same every day of the week. Treat that as this season's schedule, not a fixed rule. Viewpoints and gardens in Avignon change their hours through the year, so check the current times before you plan an evening visit.
+The listing shows 7:30am–6pm, the same every day of the week. Treat that as this season's schedule, not a fixed rule. Viewpoints and gardens in Avignon change their hours through the year, so check the current times before you plan an evening visit.
 
 Within those hours, the light does most of the work. Early in the morning the sun comes from behind the city, which lights up Villeneuve and the bridge arches from the front. By late afternoon you're looking more into the light and the river turns silver.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: wellington-museum-of-new-zealand-te-papa-tongarewa
-srcHash: '639439e5824a'
+srcHash: 'dc329088780d'
 title: 'Museo de Nueva Zelanda Te Papa Tongarewa: guía de viaje de Wellington'
 description: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se encuentra el Museo de Nueva Zelanda Te Papa Tongarewa, a unos 15 minutos a pie y sin cuestas desde la estación de ferrocarril. Con una valoración de 4.7★ (26,440 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se alza el Museo de Nueva Zelanda Te Papa Tongarewa. Desde la estación de ferrocarril de Wellington (Wellington Railway Station) se llega en unos 15 minutos a pie por terreno llano. Actualmente abre de 10am–6pm. Reserve entre tres y cuatro horas para ver el calamar colosal, el marae Rongomaraeroa y las galerías de Toi Art, y consulte en la web oficial el horario de este mes y las posibles tarifas.
+quickAnswer: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se alza el Museo de Nueva Zelanda Te Papa Tongarewa. Desde la estación de ferrocarril de Wellington (Wellington Railway Station) se llega en unos 15 minutos a pie por terreno llano. Abre de 10am–6pm. Reserve entre tres y cuatro horas para ver el calamar colosal, el marae Rongomaraeroa y las galerías de Toi Art, y consulte en la web oficial el horario de este mes y las posibles tarifas.
 faq:
   - q: ¿Cuánto tiempo hace falta para visitar Te Papa?
     a: Con tres o cuatro horas se recorren Te Taiao Nature, el marae Rongomaraeroa y Toi Art. Si solo dispone de dos horas, céntrese en el calamar colosal y en el marae.
   - q: ¿Cómo se llega a Te Papa desde la estación de ferrocarril de Wellington?
     a: 'Basta con caminar hacia el sur por el paseo marítimo, dejando atrás Queens Wharf, hasta el 55 de Cable Street: son unos 15 minutos por terreno llano. Los autobuses que circulan por Courtenay Place paran a una manzana.'
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de 10am–6pm. Como el horario varía en festivos y durante eventos, conviene consultar la web oficial de Te Papa antes de ir.
+    a: Abre de 10am–6pm. Como el horario varía en festivos y durante eventos, conviene consultar la web oficial de Te Papa antes de ir.
   - q: ¿Hay que tener algo en cuenta al visitar el marae?
     a: Sí. Antes de entrar en la casa de reuniones tallada hay que descalzarse; dentro se habla en voz baja y deben respetarse las indicaciones sobre fotografía. Los anfitriones de sala pueden explicarle el protocolo.
   - q: ¿Qué hay cerca de Te Papa?

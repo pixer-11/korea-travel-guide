@@ -63,16 +63,16 @@ tags:
   - "old quarter"
 quickAnswer: "Turf Tavern is a pub in central Oxford, at 4 Bath Place, reached by narrow alleys off Holywell Street and New College Lane near the Bridge of Sighs. It has served real ales and classic bar meals since 1831 and has a beer garden below the old city wall. It's quietest on weekdays from 11am–2pm and after 10pm. Avoid weekends between 1pm and 9pm, when it's at its busiest."
 faq:
-  - q: "How do I find the Turf Tavern in Oxford?"
-    a: "Walk down one of its two lanes. St Helen's Passage starts on New College Lane, right by the Bridge of Sighs (Hertford Bridge). Bath Place starts on Holywell Street. The address is 4 Bath Place, OX1 3SU. You can't drive to the door."
-  - q: "When is the quietest time to visit the Turf Tavern?"
-    a: "On weekdays it's quietest from 11am to 2pm and from 10pm to 11pm. On weekends the quiet windows are 11am to 12pm and 10pm to 11pm. Avoid weekends between 1pm and 9pm, which are the busiest hours."
-  - q: "What are the Turf Tavern's opening hours?"
-    a: "At the moment it's open from 11am to 11pm every day of the week. Hours can change on holidays, so check before a special trip."
-  - q: "Is there outdoor seating?"
-    a: "Yes. The beer garden courtyards sit against a surviving stretch of Oxford's medieval city wall. They fill quickly on warm weekend afternoons."
-  - q: "What is there to see near the Turf Tavern?"
-    a: "The Bridge of Sighs is at the end of St Helen's Passage. The Bodleian Library, Radcliffe Camera, Sheldonian Theatre, New College and Holywell Music Room are all within a few minutes' walk."
+  - q: How do I find the Turf Tavern in Oxford?
+    a: Walk down one of its two lanes. St Helen's Passage starts on New College Lane, right by the Bridge of Sighs (Hertford Bridge). Bath Place starts on Holywell Street. The address is 4 Bath Place, OX1 3SU. You can't drive to the door.
+  - q: When is the quietest time to visit the Turf Tavern?
+    a: On weekdays it's quietest from 11am to 2pm and from 10pm to 11pm. On weekends the quiet windows are 11am to 12pm and 10pm to 11pm. Avoid weekends between 1pm and 9pm, which are the busiest hours.
+  - q: What are the Turf Tavern's opening hours?
+    a: It's open from 11am to 11pm every day of the week. Hours can change on holidays, so check before a special trip.
+  - q: Is there outdoor seating?
+    a: Yes. The beer garden courtyards sit against a surviving stretch of Oxford's medieval city wall. They fill quickly on warm weekend afternoons.
+  - q: What is there to see near the Turf Tavern?
+    a: The Bridge of Sighs is at the end of St Helen's Passage. The Bodleian Library, Radcliffe Camera, Sheldonian Theatre, New College and Holywell Music Room are all within a few minutes' walk.
 aiGenerated: true
 draft: false
 ---
@@ -123,7 +123,7 @@ Do what you'd do in any British pub: go to the bar, order and pay there, then ca
 
 Timing makes a huge difference here. The Turf is one of Oxford's most-visited pubs, and there aren't many rooms. On weekdays it's calmest from 11am to 2pm and again from 10pm to 11pm. On weekends the quiet windows are shorter: from 11am to noon, and from 10pm to 11pm.
 
-Try not to arrive on a Saturday or Sunday between 1pm and 9pm. That's when it's busiest, the garden fills and the bar queue spills into the courtyard. At the moment it opens at 11am every day and closes at 11pm. Check before you go, as pub hours can change on holidays.
+Try not to arrive on a Saturday or Sunday between 1pm and 9pm. That's when it's busiest, the garden fills and the bar queue spills into the courtyard. It opens at 11am every day and closes at 11pm. Check before you go, as pub hours can change on holidays.
 
 The best weekday plan is a late-morning ale before the lunch crowd arrives. The best weekend plan is a last drink after 10pm, once the day-trippers have caught their trains.
 

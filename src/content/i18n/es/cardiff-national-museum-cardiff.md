@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cardiff-national-museum-cardiff
-srcHash: 'd85f5a52f771'
+srcHash: 'aeafe40eeefc'
 title: 'Museo Nacional de Cardiff: guía de viaje (4.6★)'
 description: El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Con una valoración de 4.6★ (10,810 reseñas), reunimos aquí opiniones de los visitantes, horarios y consejos.
-quickAnswer: 'El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Conviene reservarle entre dos y tres horas: en la planta superior aguardan los cuadros impresionistas y, en la inferior, las salas de historia natural de la Evolución de Gales. En la actualidad abre de martes a domingo, de 10am–5pm, y cierra los lunes. Aun así, antes de ir consulte la web oficial de Amgueddfa Cymru, porque los horarios varían en torno a los días festivos.'
+quickAnswer: 'El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Conviene reservarle entre dos y tres horas: en la planta superior aguardan los cuadros impresionistas y, en la inferior, las salas de historia natural de la Evolución de Gales. Abre de martes a domingo, de 10am–5pm, y cierra los lunes. Aun así, antes de ir consulte la web oficial de Amgueddfa Cymru, porque los horarios varían en torno a los días festivos.'
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo Nacional de Cardiff?
     a: Con dos o tres horas se pueden ver las salas impresionistas de la planta superior y el recorrido de historia natural de la Evolución de Gales en la inferior. Como la entrada general es gratuita, también es posible repartir la visita en dos ocasiones más breves.
   - q: ¿Abre el Museo Nacional de Cardiff los lunes?
-    a: No. Por ahora cierra los lunes y abre de martes a domingo, de 10am–5pm. Los horarios pueden cambiar en torno a los festivos, así que consulte la web oficial de Amgueddfa Cymru antes de ir.
+    a: No. Cierra los lunes y abre de martes a domingo, de 10am–5pm. Los horarios pueden cambiar en torno a los festivos, así que consulte la web oficial de Amgueddfa Cymru antes de ir.
   - q: ¿Cuál es la estación de tren más cercana?
     a: La más próxima es la de Cathays. Cardiff Queen Street queda a unos 10–15 minutos andando, y Cardiff Central, a unos 20 minutos a pie.
   - q: ¿Cuáles son las obras más destacadas de la colección?
@@ -69,7 +69,7 @@ Algunas costumbres prácticas que ayudan:
 - Durante el curso escolar, los grupos de colegios ocupan las plantas de historia natural, de modo que las galerías de arte suelen ser el lugar más tranquilo para empezar.
 - Llegar con el tiempo justo sale caro. Las puertas cierran ahora a las 5pm, y quien entra después de las 3:30pm no tiene tiempo suficiente para ver las dos plantas.
 
-Muchos visitantes se llevan la sorpresa de que el museo cierra actualmente los lunes. Los horarios pueden variar en los festivos oficiales y en determinadas temporadas, por lo que conviene consultar en la web de Amgueddfa Cymru los horarios del mes en curso.
+Muchos visitantes se llevan la sorpresa de que el museo cierra los lunes. Los horarios pueden variar en los festivos oficiales y en determinadas temporadas, por lo que conviene consultar en la web de Amgueddfa Cymru los horarios del mes en curso.
 
 ## Después del museo: el resto del centro cívico
 

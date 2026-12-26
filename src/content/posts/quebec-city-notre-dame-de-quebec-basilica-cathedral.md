@@ -41,7 +41,7 @@ place:
 tags:
   - "quebec city"
   - "historic site"
-quickAnswer: "Notre-Dame de Québec Basilica-Cathedral stands at 16 Rue De Buade in Old Québec's Upper Town, a two-minute walk from the Château Frontenac. Plan 30–60 minutes for the gilded nave and the crypt of New France's bishops and governors. It currently opens at 7:30am on weekdays and Saturdays and 8am on Sundays, so check the official site before you go because hours change with the season."
+quickAnswer: Notre-Dame de Québec Basilica-Cathedral stands at 16 Rue De Buade in Old Québec's Upper Town, a two-minute walk from the Château Frontenac. Plan 30–60 minutes for the gilded nave and the crypt of New France's bishops and governors. It opens at 7:30am on weekdays and Saturdays and 8am on Sundays, so check the official site before you go because hours change with the season.
 faq:
   - q: "How long do I need at Notre-Dame de Québec?"
     a: "About 30 minutes covers the nave, the baldachin and the side chapels. Plan closer to an hour if you add a guided crypt visit."
@@ -86,7 +86,7 @@ This is a working cathedral that holds Mass every day. Visitors walk the side ai
 - Entry to the nave is free. If there's a charge for tours or the crypt, it's posted at the desk and on the official site.
 - Greet staff with "Bonjour." They switch to English straight away, but starting in French goes down well.
 
-Times currently run 7:30am–4pm Monday to Friday, 7:30am–5:30pm on Saturday and 8am–5pm on Sunday. These shift through the year and around religious holidays. Coming at opening usually beats the walking tours and cruise-ship groups that fill Upper Town by late morning.
+Times run 7:30am–4pm Monday to Friday, 7:30am–5:30pm on Saturday and 8am–5pm on Sunday. These shift through the year and around religious holidays. Coming at opening usually beats the walking tours and cruise-ship groups that fill Upper Town by late morning.
 
 ## Getting there and what's next door
 

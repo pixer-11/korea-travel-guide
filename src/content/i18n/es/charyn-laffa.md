@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: charyn-laffa
-srcHash: '685b54f8bc5f'
+srcHash: '9a600fed4131'
 title: 'Laffa: guía de viaje de Charyn (4.1★)'
 description: En Chundzha, el pueblo situado al este del cañón de Charyn, se encuentra Laffa, un café de precio medio que ahora abre todos los días de 10 de la mañana a medianoche. Tiene una valoración de 4.1★ con 450 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En Chundzha, el pueblo situado al este del cañón de Charyn, se encuentra Laffa, un café de precio medio que actualmente abre toda la semana de 10 de la mañana a medianoche. Conviene evitar los fines de semana entre la 1 y las 3 de la tarde, que es cuando suele haber más gente. Los momentos más tranquilos suelen ser las mañanas del fin de semana, de 10 a 12, y la última hora de la noche entre semana, de 10 a 11.
+quickAnswer: En Chundzha, el pueblo situado al este del cañón de Charyn, se encuentra Laffa, un café de precio medio que abre toda la semana de 10 de la mañana a medianoche. Conviene evitar los fines de semana entre la 1 y las 3 de la tarde, que es cuando suele haber más gente. Los momentos más tranquilos suelen ser las mañanas del fin de semana, de 10 a 12, y la última hora de la noche entre semana, de 10 a 11.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir a Laffa?
     a: Entre semana, la hora más tranquila suele ser de 10 a 11 de la noche. Los fines de semana hay menos gente de 10 a 12 de la mañana y de 9 a 11 de la noche. Conviene evitar los fines de semana entre la 1 y las 3 de la tarde, que es la hora punta habitual.
   - q: ¿Qué horario tiene Laffa?
-    a: Actualmente abre todos los días de la semana de 10 de la mañana a medianoche. Como el horario puede cambiar, compruebe la información actualizada antes de conducir hasta allí a última hora.
+    a: Abre todos los días de la semana de 10 de la mañana a medianoche. Como el horario puede cambiar, compruebe la información actualizada antes de conducir hasta allí a última hora.
   - q: ¿A qué distancia está Laffa del cañón de Charyn?
     a: Laffa se encuentra en el pueblo de Chundzha, al este del cañón. Según el tramo, el trayecto en coche hasta las zonas principales del cañón, como el Valle de los Castillos, suele durar alrededor de una hora.
   - q: ¿Se puede pagar con tarjeta en Laffa?
@@ -22,7 +22,7 @@ faq:
 
 En la mayoría de las rutas por Charyn, Chundzha es el último pueblo propiamente dicho. Es la capital administrativa del distrito Uigur, en la provincia de Almaty. Laffa se encuentra en su trazado de calles anchas y casas bajas. Si introduce el código plus GFP7+QF9 en cualquier aplicación de mapas, llegará exactamente al lugar.
 
-Lo que distingue a este local en una zona tan apartada es su horario. Actualmente abre a las 10 de la mañana y sirve comidas hasta medianoche los siete días de la semana. Como los establecimientos de carretera de la región cierran temprano, esto resulta muy útil para quien vuelve del cañón ya de noche.
+Lo que distingue a este local en una zona tan apartada es su horario. Abre a las 10 de la mañana y sirve comidas hasta medianoche los siete días de la semana. Como los establecimientos de carretera de la región cierran temprano, esto resulta muy útil para quien vuelve del cañón ya de noche.
 
 Para ser un café de pueblo acumula muchas reseñas, y en general la valoración es sólida, aunque no entusiasta. Sus precios no son económicos, sino de gama media.
 

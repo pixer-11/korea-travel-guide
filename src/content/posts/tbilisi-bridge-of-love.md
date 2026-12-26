@@ -36,14 +36,14 @@ place:
 tags:
   - "tbilisi"
   - "hidden gem"
-quickAnswer: Bridge Of Love sits at 31 Abano St in Tbilisi's Abanotubani sulphur-bath district, Old Town. It's a short footbridge over the stream running through the Leghvtakhevi gorge. Google currently lists it as open 24 hours, and 15–20 minutes covers it. The best plan is to pair it with the baths, the gorge waterfall and the walk up to the Mother of Georgia statue on the ridge. Narikala Fortress itself is closed for restoration.
+quickAnswer: Bridge Of Love sits at 31 Abano St in Tbilisi's Abanotubani sulphur-bath district, Old Town. It's a short footbridge over the stream running through the Leghvtakhevi gorge. Google lists it as open 24 hours, and 15–20 minutes covers it. The best plan is to pair it with the baths, the gorge waterfall and the walk up to the Mother of Georgia statue on the ridge. Narikala Fortress itself is closed for restoration.
 faq:
   - q: Where exactly is Bridge Of Love in Tbilisi?
     a: It's at 31 Abano St in Abanotubani, Tbilisi's sulphur-bath district. The bridge crosses the stream that flows out of the Leghvtakhevi gorge, close to Chreli Abano (Orbeliani Baths) and a few minutes' walk from Meidan.
   - q: Which metro station is closest?
     a: Avlabari (Line 1) is about 15 minutes away on foot, across Metekhi Bridge. Liberty Square (Line 1) is roughly 20 minutes' walk downhill through Old Town.
   - q: Is it open at night?
-    a: Yes. It's a public footbridge, and Google currently lists it as open 24 hours. The lit bath domes make a late-evening visit worthwhile.
+    a: Yes. It's a public footbridge, and Google lists it as open 24 hours. The lit bath domes make a late-evening visit worthwhile.
   - q: How long should I spend there?
     a: The bridge takes about 10 minutes. Add the waterfall, Juma Mosque and the climb to the Mother of Georgia statue and you'll need two to three hours.
   - q: Can I buy a padlock at the bridge?

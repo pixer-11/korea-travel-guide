@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: makassar-gravity-sky-lounge
-srcHash: 'be65d57e68b9'
+srcHash: '6068456e5264'
 title: 望加锡 Gravity Sky Lounge 旅行指南（4.6★）
 description: Gravity Sky Lounge 是望加锡市中心 Jl. Ujung Pandang 上的一家酒廊，步行不远就是鹿特丹堡和洛萨里海滩（Losari Beach）海滨。评分4.6★（972条评价），这里汇总了游客评价、营业时间和实用建议。
-quickAnswer: Gravity Sky Lounge 是一家酒廊，位于望加锡市中心的 Jl. Ujung Pandang，鹿特丹堡和洛萨里海滩（Losari Beach）海滨都在步行范围内。目前每天下午3点营业至凌晨1点。下午3点到5点最清静，这时过来，日落前就能轻松找到座位；周末晚上7点到11点人最多，最好避开。
+quickAnswer: Gravity Sky Lounge 是一家酒廊，位于望加锡市中心的 Jl. Ujung Pandang，鹿特丹堡和洛萨里海滩（Losari Beach）海滨都在步行范围内。每天下午3点营业至凌晨1点。下午3点到5点最清静，这时过来，日落前就能轻松找到座位；周末晚上7点到11点人最多，最好避开。
 faq:
   - q: 什么时候去 Gravity Sky Lounge 人最少？
     a: 无论工作日还是周末，下午3点到5点通常最清静。周末晚上7点到11点是最热闹的时段。
   - q: 营业时间是怎样的？
-    a: 目前一周七天都是下午3点营业至凌晨1点。营业时间可能调整，斋月和节假日前后尤其如此，出发前请先确认。
+    a: 一周七天都是下午3点营业至凌晨1点。营业时间可能调整，斋月和节假日前后尤其如此，出发前请先确认。
   - q: 怎么去 Gravity Sky Lounge？
     a: 酒廊地址是 Jl. Ujung Pandang No.8，位于望加锡市中心，从鹿特丹堡步行几分钟即到。叫 Grab 或 Gojek 最方便；从苏丹哈桑丁机场（Sultan Hasanuddin Airport）过来，大约需要30–45分钟。
   - q: 看日落什么时候来最好？
@@ -28,7 +28,7 @@ Gravity Sky Lounge 坐落在 Jl. Ujung Pandang 上，属于 Ujung Pandang 区的
 
 ## 何时来，何时别来
 
-在这里，体验好坏全看时间。目前酒廊每周七天营业，下午3点开门，一直开到凌晨1点。营业时间可能有变，出发前最好确认一下。
+在这里，体验好坏全看时间。酒廊每周七天营业，下午3点开门，一直开到凌晨1点。营业时间可能有变，出发前最好确认一下。
 
 人流规律很简单：
 

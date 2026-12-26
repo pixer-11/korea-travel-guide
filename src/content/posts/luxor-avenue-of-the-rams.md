@@ -36,18 +36,18 @@ place:
 tags:
   - "luxor"
   - "old quarter"
-quickAnswer: "Avenue of the Rams in Luxor is the ancient processional road, lined with sphinxes, that runs about 2.7 km through the modern city between Luxor Temple and Karnak Temple. At the moment it opens 6:00 AM–5:00 PM. The best time to walk it is right at opening, before the heat builds on this mostly shadeless stone."
+quickAnswer: Avenue of the Rams in Luxor is the ancient processional road, lined with sphinxes, that runs about 2.7 km through the modern city between Luxor Temple and Karnak Temple. It opens 6:00 AM–5:00 PM. The best time to walk it is right at opening, before the heat builds on this mostly shadeless stone.
 faq:
-  - q: "How do I get to the Avenue of the Rams?"
-    a: "It runs between Luxor Temple, on the Corniche in central Luxor, and Karnak Temple, about 2.7 km north. Most people walk from one temple to the other. You can reach either end by taxi or by calèche (horse carriage), but agree the fare before you set off."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 6:00 AM–5:00 PM every day of the week. Hours at Egyptian sites can shift, so check the official antiquities website or ask at the entrance before you go."
-  - q: "What is the best time of day to walk it?"
-    a: "Go right at opening. There's almost no shade along the route, and the heat builds quickly from late morning, especially in summer. October to April is the most comfortable season."
-  - q: "How long does it take?"
-    a: "Walking the full length one way with stops takes about one to two hours. If you only visit the ends, the human-headed sphinxes near Luxor Temple or the ram-headed ones near Karnak, 20–30 minutes is enough."
-  - q: "Can I combine it with Karnak and Luxor Temple?"
-    a: "Yes, and that's the best way to see it. Do Karnak early, walk the avenue south, and finish at Luxor Temple on the Corniche. The avenue closes at 5:00 PM, so walk it in daylight."
+  - q: How do I get to the Avenue of the Rams?
+    a: It runs between Luxor Temple, on the Corniche in central Luxor, and Karnak Temple, about 2.7 km north. Most people walk from one temple to the other. You can reach either end by taxi or by calèche (horse carriage), but agree the fare before you set off.
+  - q: What are the opening hours?
+    a: It opens 6:00 AM–5:00 PM every day of the week. Hours at Egyptian sites can shift, so check the official antiquities website or ask at the entrance before you go.
+  - q: What is the best time of day to walk it?
+    a: Go right at opening. There's almost no shade along the route, and the heat builds quickly from late morning, especially in summer. October to April is the most comfortable season.
+  - q: How long does it take?
+    a: Walking the full length one way with stops takes about one to two hours. If you only visit the ends, the human-headed sphinxes near Luxor Temple or the ram-headed ones near Karnak, 20–30 minutes is enough.
+  - q: Can I combine it with Karnak and Luxor Temple?
+    a: Yes, and that's the best way to see it. Do Karnak early, walk the avenue south, and finish at Luxor Temple on the Corniche. The avenue closes at 5:00 PM, so walk it in daylight.
 aiGenerated: true
 draft: false
 ---
@@ -82,7 +82,7 @@ That makes it a good way to see Luxor itself. You pass the backs of houses, smal
 
 Treat this as a walk with a direction, not a stop. A few habits make it much better:
 
-- **Start at opening.** The site opens at 6:00 AM at the moment, and the early hours are the coolest. By late morning the stone and sand reflect the heat back up at you, and there's almost no shade.
+- **Start at opening.** The site opens at 6:00 AM, and the early hours are the coolest. By late morning the stone and sand reflect the heat back up at you, and there's almost no shade.
 - **Walk one way.** Go from Luxor Temple north to Karnak, or the reverse, and get a taxi or calèche back. Doubling back on foot in the sun is where the walk turns into a slog.
 - **Carry water and cover up.** In this case it's the most useful advice there is. A hat and long, light sleeves do more than sunscreen on a stretch this exposed.
 - **Small notes for baksheesh.** Site guardians sometimes point out a carving or a good angle and expect a small tip. Carry low-denomination Egyptian pounds for this.
@@ -99,7 +99,7 @@ The avenue makes the most sense as the link between the temples. Here's one sens
 2. Walk the avenue south toward Luxor Temple, allowing roughly an hour or more with stops.
 3. End at Luxor Temple, which sits on the Corniche by the Nile in the town centre.
 
-Luxor Temple is known for being lit up in the evening, but the avenue currently closes at 5:00 PM. So do the walk in daylight and save any evening visit for the temple itself. The Luxor Museum is also on the Corniche between the two sites if you want a cooler indoor break.
+Luxor Temple is known for being lit up in the evening, but the avenue closes at 5:00 PM. So do the walk in daylight and save any evening visit for the temple itself. The Luxor Museum is also on the Corniche between the two sites if you want a cooler indoor break.
 
 ## When to go, and how long to stay
 

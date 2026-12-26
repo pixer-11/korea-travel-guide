@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mendoza-plaza-independencia
-srcHash: 'aac4bf412cf8'
+srcHash: '63f3dcbdd291'
 title: 'Plaza Independencia: guía de viaje de Mendoza (4.5★)'
 description: 'En pleno centro de Mendoza, en Gral. Espejo 300, la Plaza Independencia ocupa cuatro manzanas con árboles de sombra, una fuente semicircular y vendedores ambulantes. 4.5★ (79,361 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Mendoza, en Gral. Espejo 300, la Plaza Independencia ocupa cuatro manzanas con árboles de sombra, una fuente semicircular y vendedores ambulantes. Según la información actual, permanece abierta las 24 horas. Para recorrerla bastan entre 45 minutos y una hora, aunque conviene dedicarle más tiempo si los fines de semana están instalados los puestos de artesanía. Además, es el punto de partida ideal para llegar a pie a las cuatro plazas más pequeñas que la rodean.
+quickAnswer: En pleno centro de Mendoza, en Gral. Espejo 300, la Plaza Independencia ocupa cuatro manzanas con árboles de sombra, una fuente semicircular y vendedores ambulantes. Según la información publicada, permanece abierta las 24 horas. Para recorrerla bastan entre 45 minutos y una hora, aunque conviene dedicarle más tiempo si los fines de semana están instalados los puestos de artesanía. Además, es el punto de partida ideal para llegar a pie a las cuatro plazas más pequeñas que la rodean.
 faq:
   - q: ¿Dónde se encuentra exactamente la Plaza Independencia de Mendoza?
     a: Está en Gral. Espejo 300, en el corazón del centro de Mendoza. Abarca cuatro manzanas delimitadas por las calles Chile, Rivadavia, Patricias Mendocinas y Espejo. Desde su lado este nace el Paseo Sarmiento, que se extiende hasta la Avenida San Martín.
   - q: ¿La Plaza Independencia está abierta de noche?
-    a: Según la información actual, abre las 24 horas, y el momento de mayor afluencia llega al anochecer, cuando baja el calor. Tanto el museo situado bajo la plaza como el teatro tienen horarios propios, por lo que conviene consultarlos por separado.
+    a: Según la información publicada, abre las 24 horas, y el momento de mayor afluencia llega al anochecer, cuando baja el calor. Tanto el museo situado bajo la plaza como el teatro tienen horarios propios, por lo que conviene consultarlos por separado.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para la plaza en sí, calcule entre 45 minutos y una hora. Si además quiere recorrer a pie las plazas España, Italia, Chile y San Martín, reserve entre una y dos horas.
   - q: ¿Cuándo se celebra la feria de artesanías?

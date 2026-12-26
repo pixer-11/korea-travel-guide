@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: playa-del-carmen-fives-rooftop
-srcHash: 'a83668c2bccb'
+srcHash: 'ef2c339e3a41'
 title: 'Fives Rooftop: guía de viaje de Playa del Carmen (4.5★)'
 description: En la 10 Avenida Norte del Centro de Playa del Carmen, a una cuadra de la peatonal Quinta Avenida, se encuentra Fives Rooftop, un restaurante en una azotea al aire libre. Con 4.5★ (422 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Fives Rooftop es un restaurante en una azotea al aire libre. Se ubica en la 10 Avenida Norte, en el Centro de Playa del Carmen, a una cuadra tierra adentro de la peatonal Quinta Avenida. Entre semana, la franja más tranquila suele ser de 7pm–9pm. Sin embargo, de martes a viernes cierra actualmente a las 8pm, así que el lunes por la noche, cuando abre hasta las 11pm, es la opción más sencilla para encontrarlo en calma. Conviene evitar los fines de semana de 1pm–5pm, que es cuando hay más gente.
+quickAnswer: Fives Rooftop es un restaurante en una azotea al aire libre. Se ubica en la 10 Avenida Norte, en el Centro de Playa del Carmen, a una cuadra tierra adentro de la peatonal Quinta Avenida. Entre semana, la franja más tranquila suele ser de 7pm–9pm. Sin embargo, de martes a viernes cierra a las 8pm, así que el lunes por la noche, cuando abre hasta las 11pm, es la opción más sencilla para encontrarlo en calma. Conviene evitar los fines de semana de 1pm–5pm, que es cuando hay más gente.
 faq:
   - q: ¿Dónde se encuentra exactamente Fives Rooftop en Playa del Carmen?
     a: Está en la 10 Avenida Norte, en el Centro, a una cuadra tierra adentro de la peatonal Quinta Avenida. Desde la Quinta Avenida, camine hacia el interior hasta la 10 y siga hacia el norte. Si va en taxi, indique al conductor tanto la avenida como la calle con la que se cruza.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Según los pronósticos de afluencia, entre semana la franja más tranquila suele ser de 7pm–9pm. Actualmente cierra a las 8pm de martes a viernes, así que el lunes, cuando abre hasta las 11pm, es la mejor noche para una visita sin aglomeraciones. Evite los fines de semana de 1pm–5pm, su franja de mayor afluencia.
+    a: Según los pronósticos de afluencia, entre semana la franja más tranquila suele ser de 7pm–9pm. Cierra a las 8pm de martes a viernes, así que el lunes, cuando abre hasta las 11pm, es la mejor noche para una visita sin aglomeraciones. Evite los fines de semana de 1pm–5pm, su franja de mayor afluencia.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días a las 11am. Cierra a las 8pm de martes a viernes, a las 10pm los sábados y domingos, y a las 11pm los lunes. Como el horario puede cambiar, consúltelo antes de ir.
+    a: Abre todos los días a las 11am. Cierra a las 8pm de martes a viernes, a las 10pm los sábados y domingos, y a las 11pm los lunes. Como el horario puede cambiar, consúltelo antes de ir.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Basta con una hora u hora y media para comer o tomar un par de copas. De martes a viernes, si busca una visita sin prisas, llegue con bastante antelación al cierre de las 8pm.
   - q: ¿Qué más hay cerca?
@@ -36,7 +36,7 @@ Quienes se alojan en el Centro pueden llegar a pie sin problema. Los taxistas co
 
 ## Cuándo ir
 
-El horario cambia según el día, así que consúltelo antes de organizar una velada en torno a él. Por ahora, Fives abre todos los días a las 11am. De martes a viernes cierra a las 8pm, los sábados y domingos a las 10pm, y los lunes a las 11pm.
+El horario cambia según el día, así que consúltelo antes de organizar una velada en torno a él. Fives abre todos los días a las 11am. De martes a viernes cierra a las 8pm, los sábados y domingos a las 10pm, y los lunes a las 11pm.
 
 Según los pronósticos de afluencia, entre semana la franja más tranquila suele ser de 7pm–9pm. De martes a viernes, eso deja apenas la última hora antes del cierre de las 8pm. El lunes es la excepción: puede llegar a las 7pm y tendrá tiempo de sobra.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chiayi-song-of-the-forest
-srcHash: '7b0105346ce3'
+srcHash: '3b27bc9b862e'
 title: 'Canción del Bosque (Song of the Forest): guía de viaje de Chiayi (4.2★)'
 description: En la calle Wenhua (Wenhua Road), dentro del distrito Este de la ciudad de Chiayi, se levanta Canción del Bosque (Song of the Forest). Esta obra de arte público exenta es una gran cúpula de traviesas de madera recuperadas, instalada en un pequeño parque ajardinado. Con 4.2★ y 6,076 reseñas, aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la calle Wenhua (Wenhua Road), dentro del distrito Este de la ciudad de Chiayi, un pequeño parque ajardinado alberga Canción del Bosque (Song of the Forest). Esta obra de arte público exenta es una gran cúpula de traviesas de madera recuperadas. Según Google, abre actualmente las 24 horas. Los fines de semana hay más afluencia de 8am–12pm y de 4pm–8pm, así que conviene ir entre semana o aprovechar la calma de primera hora de la tarde del sábado o el domingo. Calcule entre 20–40 minutos para la visita.
+quickAnswer: En la calle Wenhua (Wenhua Road), dentro del distrito Este de la ciudad de Chiayi, un pequeño parque ajardinado alberga Canción del Bosque (Song of the Forest). Esta obra de arte público exenta es una gran cúpula de traviesas de madera recuperadas. Según Google, abre las 24 horas. Los fines de semana hay más afluencia de 8am–12pm y de 4pm–8pm, así que conviene ir entre semana o aprovechar la calma de primera hora de la tarde del sábado o el domingo. Calcule entre 20–40 minutos para la visita.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Canción del Bosque?
     a: La previsión de BestTime no señala una franja de menor afluencia, pero sí indica que los fines de semana las horas más concurridas son de 8am–12pm y de 4pm–8pm, así que lo mejor es evitarlas. Si va entre semana o aprovecha la pausa de primera hora de la tarde del fin de semana, tendrá más posibilidades de sacar una foto despejada bajo la cúpula.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: La mayoría de los visitantes se queda entre 20–40 minutos, el tiempo de pasear bajo la cúpula, rodearla para hacer fotos y sentarse un rato en el césped. Encaja sin problemas en un recorrido de medio día junto a la Aldea Hinoki (Hinoki Village) y la estación de Beimen.
   - q: ¿Se puede visitar Canción del Bosque de noche?
-    a: Según Google, el parque abre actualmente las 24 horas. Al tratarse de un espacio público al aire libre, el acceso puede cambiar por eventos o tareas de mantenimiento. Antes de acudir a horas muy tardías o muy tempranas, compruébelo sobre el terreno.
+    a: Según Google, el parque abre las 24 horas. Al tratarse de un espacio público al aire libre, el acceso puede cambiar por eventos o tareas de mantenimiento. Antes de acudir a horas muy tardías o muy tempranas, compruébelo sobre el terreno.
   - q: ¿Qué más hay cerca?
     a: En la misma zona norte de la ciudad se encuentran la Aldea Hinoki y la estación de Beimen, del Ferrocarril Forestal de Alishan. Hacia el sur, la calle Wenhua conduce al mercado nocturno, donde puede probar el arroz con pavo de Chiayi. A poca distancia hacia el este queda el Parque de Chiayi.
 ---
@@ -43,7 +43,7 @@ Es uno de los rincones más fotografiados de la ciudad de Chiayi, y los fines de
 
 La previsión no indica cuáles son las horas más tranquilas. Aun así, si va en fin de semana, lo lógico es elegir el hueco que queda entre los dos picos. Si su agenda lo permite, lo más sencillo es ir entre semana.
 
-Según Google, el parque abre actualmente las 24 horas. Aun así, el acceso a los espacios públicos al aire libre puede variar por eventos o tareas de mantenimiento, de modo que, si piensa ir a una hora poco habitual, infórmese sobre el terreno.
+Según Google, el parque abre las 24 horas. Aun así, el acceso a los espacios públicos al aire libre puede variar por eventos o tareas de mantenimiento, de modo que, si piensa ir a una hora poco habitual, infórmese sobre el terreno.
 
 ## Normas de cortesía para hacer fotos bajo las vigas
 

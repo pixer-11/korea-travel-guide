@@ -41,18 +41,18 @@ place:
 tags:
   - "calgary"
   - "park"
-quickAnswer: "Devonian Gardens is an indoor tropical garden on the fourth floor of CORE Shopping Centre in downtown Calgary, at 317 7 Ave SW, with palms, fishponds and a children's play area under a glass roof. It's currently open 10am–6pm Monday to Saturday and 12–5pm on Sunday. Plan 30–60 minutes, and save it for a cold or grey day when downtown streets are hard going."
+quickAnswer: Devonian Gardens is an indoor tropical garden on the fourth floor of CORE Shopping Centre in downtown Calgary, at 317 7 Ave SW, with palms, fishponds and a children's play area under a glass roof. It's open 10am–6pm Monday to Saturday and 12–5pm on Sunday. Plan 30–60 minutes, and save it for a cold or grey day when downtown streets are hard going.
 faq:
-  - q: "Where exactly is Devonian Gardens in Calgary?"
-    a: "It's on the fourth floor of CORE Shopping Centre at 317 7 Ave SW, downtown. Take the mall's escalators or elevators up to level 4. You can also reach it indoors through the Plus 15 skywalk network."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–6pm Monday to Saturday and 12–5pm on Sunday. Hours can change around holidays, so check the City of Calgary's website before you go."
-  - q: "How do I get there by public transit?"
-    a: "Take the CTrain along 7 Avenue. 3 Street SW station is steps from CORE, and that downtown stretch of 7 Avenue is in the Free Fare Zone."
-  - q: "How long should I spend there?"
-    a: "Allow 30–60 minutes. The paths loop past the fishponds and palms, and families with young children often stay longer for the play area."
-  - q: "Is it good for kids?"
-    a: "Yes. There's a dedicated children's play area, the fishponds hold young visitors' attention, and the indoor, elevator-served layout works well with strollers."
+  - q: Where exactly is Devonian Gardens in Calgary?
+    a: It's on the fourth floor of CORE Shopping Centre at 317 7 Ave SW, downtown. Take the mall's escalators or elevators up to level 4. You can also reach it indoors through the Plus 15 skywalk network.
+  - q: What are the opening hours?
+    a: It opens 10am–6pm Monday to Saturday and 12–5pm on Sunday. Hours can change around holidays, so check the City of Calgary's website before you go.
+  - q: How do I get there by public transit?
+    a: Take the CTrain along 7 Avenue. 3 Street SW station is steps from CORE, and that downtown stretch of 7 Avenue is in the Free Fare Zone.
+  - q: How long should I spend there?
+    a: Allow 30–60 minutes. The paths loop past the fishponds and palms, and families with young children often stay longer for the play area.
+  - q: Is it good for kids?
+    a: Yes. There's a dedicated children's play area, the fishponds hold young visitors' attention, and the indoor, elevator-served layout works well with strollers.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -107,7 +107,7 @@ Treat it as a public park that just happens to have a roof. Some habits help.
 - **Stick to the paths.** The plantings are close to the walkways and easy to trample.
 - **Leave the fish alone.** No feeding, and no coins in the ponds.
 - **Keep voices low near the benches.** Many people come up from nearby offices for a quiet lunch break, and the glass roof carries sound.
-- **Watch the clock on Sundays.** Currently the gardens open later and close earlier on Sunday, 12–5pm, than on other days, when hours run 10am–6pm. The mall below may keep different hours, so don't assume they match.
+- **Watch the clock on Sundays.** The gardens open later and close earlier on Sunday, 12–5pm, than on other days, when hours run 10am–6pm. The mall below may keep different hours, so don't assume they match.
 - **Check before a holiday visit.** Hours can change, and the City of Calgary's website has current information.
 
 Weekday lunchtime is when downtown workers come up from the towers, simply because of the office timetable. For more space on the benches, aim for mid-morning soon after the 10am opening.

@@ -47,36 +47,18 @@ place:
 tags:
   - el calafate
   - Perito Moreno Glacier
-quickAnswer: >-
-  Parque Nacional Los Glaciares is the national park on El Calafate's doorstep.
-  Its most visited sight, the Perito Moreno Glacier, sits about 80 km west of
-  town along Ruta Provincial 11, roughly 90 minutes by car or bus. Plan a full
-  day for Perito Moreno and add a separate trip north to El Chaltén for the Fitz
-  Roy hikes. At the moment the park gate lists 8am–6pm, but hours change with
-  the season, so check the official site before you go.
+quickAnswer: Parque Nacional Los Glaciares is the national park on El Calafate's doorstep. Its most visited sight, the Perito Moreno Glacier, sits about 80 km west of town along Ruta Provincial 11, roughly 90 minutes by car or bus. Plan a full day for Perito Moreno and add a separate trip north to El Chaltén for the Fitz Roy hikes. The park gate lists 8am–6pm, but hours change with the season, so check the official site before you go.
 faq:
   - q: How do I get from El Calafate to Perito Moreno Glacier?
-    a: >-
-      It's about 80 km west on Ruta Provincial 11, roughly 90 minutes. You can
-      drive, take a scheduled bus from the El Calafate terminal, or join a tour.
+    a: It's about 80 km west on Ruta Provincial 11, roughly 90 minutes. You can drive, take a scheduled bus from the El Calafate terminal, or join a tour.
   - q: How long should I spend at Parque Nacional Los Glaciares?
-    a: >-
-      Give Perito Moreno a full day, with 2–3 hours on the walkways. Add 2–3
-      days if you're going on to El Chaltén for the Fitz Roy and Cerro Torre
-      hikes.
+    a: Give Perito Moreno a full day, with 2–3 hours on the walkways. Add 2–3 days if you're going on to El Chaltén for the Fitz Roy and Cerro Torre hikes.
   - q: What is the best time to visit?
-    a: >-
-      November to March gives the longest days and most boat trips. Winter is
-      quieter, and the glacier is still visible from the walkways. Go early in
-      the day to get ahead of the tour buses.
+    a: November to March gives the longest days and most boat trips. Winter is quieter, and the glacier is still visible from the walkways. Go early in the day to get ahead of the tour buses.
   - q: What are the park's opening hours?
-    a: >-
-      Right now Google lists 8am–6pm daily. Hours change with the season, so
-      check the Parques Nacionales website for this month's times.
+    a: Google lists 8am–6pm daily. Hours change with the season, so check the Parques Nacionales website for this month's times.
   - q: Can I walk on the glacier?
-    a: >-
-      Yes, but only on a guided ice trek with a licensed operator, booked in El
-      Calafate. Crampons are supplied. In summer, reserve ahead.
+    a: Yes, but only on a guided ice trek with a licensed operator, booked in El Calafate. Crampons are supplied. In summer, reserve ahead.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-25'
@@ -109,7 +91,7 @@ Wind is the constant here. It comes off the ice and gets through anything that i
 - sunglasses, because the ice reflects strong light
 - food and water, since options inside the park are limited and on the pricier side
 
-At the moment Google lists the park at 8am–6pm every day. Those hours shift through the year, so the Parques Nacionales site has this month's schedule.
+Google lists the park at 8am–6pm every day. Those hours shift through the year, so the Parques Nacionales site has this month's schedule.
 
 ## Getting past the gate and the crowds
 

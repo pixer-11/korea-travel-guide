@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: christchurch-scorpio-books
-srcHash: 'e87df12419f1'
+srcHash: 'bda09515796a'
 title: 'Scorpio Books: guía de viaje de Christchurch (4.8★)'
 description: Scorpio Books es una librería independiente situada en el 120 Hereford Street, en el centro de Christchurch (Central City), a pocos pasos de la plaza de la Catedral y del río Avon. Tiene una valoración de 4.8★ (1,275 reseñas). Aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
-quickAnswer: En el 120 Hereford Street, en pleno centro de Christchurch (Central City), se encuentra Scorpio Books, una librería independiente a pocos pasos de la plaza de la Catedral (Cathedral Square) y del río Avon. Actualmente abre de 9am–6pm entre semana y de 10am–5pm los fines de semana. Si busca tranquilidad para hojear libros, acuda un día laborable de 9am–10am o de 4pm–6pm. Conviene evitar las tardes del fin de semana entre las 12pm y las 4pm.
+quickAnswer: En el 120 Hereford Street, en pleno centro de Christchurch (Central City), se encuentra Scorpio Books, una librería independiente a pocos pasos de la plaza de la Catedral (Cathedral Square) y del río Avon. Abre de 9am–6pm entre semana y de 10am–5pm los fines de semana. Si busca tranquilidad para hojear libros, acuda un día laborable de 9am–10am o de 4pm–6pm. Conviene evitar las tardes del fin de semana entre las 12pm y las 4pm.
 faq:
   - q: ¿Dónde se encuentra Scorpio Books en Christchurch?
     a: En el 120 Hereford Street, en el centro de Christchurch (Central City, 8011). Está a pocos minutos a pie de la plaza de la Catedral (Cathedral Square) y cerca del río Avon y de la Christchurch Art Gallery.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 9am–6pm de lunes a viernes y de 10am–5pm los sábados y domingos. Como el horario puede variar, compruébelo antes de un día festivo.
+    a: Abre de 9am–6pm de lunes a viernes y de 10am–5pm los sábados y domingos. Como el horario puede variar, compruébelo antes de un día festivo.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, de 9am–10am y de 4pm–6pm. Los fines de semana, de 10am–11am y de 4pm–5pm. Conviene evitar las tardes del fin de semana entre las 12pm y las 4pm, que suelen ser las horas de mayor afluencia.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -41,7 +41,7 @@ El centro es llano y compacto. Casi todos los visitantes llegan caminando o en a
 
 Aquí la experiencia depende mucho de la hora. Entre semana, los momentos más tranquilos suelen ser de 9am–10am, justo después de la apertura, y de 4pm–6pm, antes del cierre de las 6pm. Esas son las franjas ideales para recorrer las estanterías largo rato y sin interrupciones.
 
-El fin de semana cambia la cosa. El horario es más corto (por ahora, de 10am–5pm) y la mayor afluencia suele concentrarse entre las 12pm y las 4pm. Lo mejor es llegar de 10am–11am o acudir en la franja de 4pm–5pm. Si se presenta un sábado a media tarde, no espere tener espacio para entretenerse.
+El fin de semana cambia la cosa. El horario es más corto (de 10am–5pm) y la mayor afluencia suele concentrarse entre las 12pm y las 4pm. Lo mejor es llegar de 10am–11am o acudir en la franja de 4pm–5pm. Si se presenta un sábado a media tarde, no espere tener espacio para entretenerse.
 
 ## Cómo sacar partido a las estanterías de Scorpio
 

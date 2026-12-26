@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: putrajaya-seri-perdana-bridge
-srcHash: '139129e8bd3f'
+srcHash: '44c5895b990f'
 title: 斯里佩尔达纳桥（Seri Perdana Bridge）：布城旅行指南（4.6★）
 description: 斯里佩尔达纳桥位于布城政府核心区第1区（Presint 1），Lebuh Perdana Barat大道经此桥横跨布城湖。桥梁评分4.6★（110条评价），本文汇总游客口碑、开放时间和实用建议。
 quickAnswer: 斯里佩尔达纳桥（Seri Perdana Bridge）位于布城的政府核心区第1区（Presint 1），Lebuh Perdana Barat大道经由这座桥跨越布城湖。比起布特拉桥（Putra Bridge）和斯里瓦瓦桑桥（Seri Wawasan Bridge），这里清静得多。大桥全天24小时开放，清晨或黄昏前来最为理想。从布城中央车站（Putrajaya Sentral）叫一辆Grab即可抵达。游览一般需要20–40分钟，如果要等候拍照，时间还得再留宽裕些。
@@ -11,7 +11,7 @@ faq:
   - q: 什么时候去最好？
     a: 日出后不久，或者傍晚到黄昏这段时间最合适。正午时桥面几乎没有遮阴；到了黄昏，湖对岸的城市灯火会陆续亮起。
   - q: 夜间可以上桥吗？
-    a: 可以。这座桥是公共道路，目前标注为24小时开放。
+    a: 可以。这座桥是公共道路，标注为24小时开放。
   - q: 在那里需要停留多久？
     a: 单看大桥本身，20–40分钟就足够了。多数游客会把它与布特拉清真寺、首相署和游湖行程串联起来，在第1区玩上半天。
   - q: 这里可以飞无人机吗？

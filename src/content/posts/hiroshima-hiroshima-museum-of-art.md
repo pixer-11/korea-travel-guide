@@ -129,7 +129,7 @@ One warning. The **Hiroshima Prefectural Museum of Art** is a different museum, 
 
 ## Timing your visit around the crowds
 
-Google currently lists 9am–5pm every day of the week. Museum hours can change with the season, for exhibition changeovers and over holidays, so check the official site for this month's schedule before you set off.
+Google lists 9am–5pm every day of the week. Museum hours can change with the season, for exhibition changeovers and over holidays, so check the official site for this month's schedule before you set off.
 
 BestTime's forecast of typical foot traffic points to weekdays. It's usually calmest between 9am and 10am, then again from 4pm to 5pm. Try not to come on a weekend between 11am and 4pm, when the galleries tend to be busiest. On a weekday, go to the Van Gogh first and enjoy it with fewer people around.
 

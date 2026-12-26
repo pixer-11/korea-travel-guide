@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: auckland-sky-tower
-srcHash: '59e37b30dd65'
+srcHash: 'cf32c7892548'
 title: 'Sky Tower: guía de viaje de Auckland (4.6★)'
 description: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Con 4.6★ (22,203 reseñas), aquí encontrará qué dicen los visitantes, el horario y consejos prácticos.'
-quickAnswer: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Actualmente abre a las 9:30am y cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. Conviene comprar las entradas por internet, elegir un día despejado y reservar entre 1–2 horas solo para los miradores.'
+quickAnswer: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Abre a las 9:30am y cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. Conviene comprar las entradas por internet, elegir un día despejado y reservar entre 1–2 horas solo para los miradores.'
 faq:
   - q: ¿Cómo se llega a la Sky Tower desde el paseo marítimo o la estación de tren?
     a: Si llega en tren, tome la salida de Victoria Street West de la estación de Te Waihorotiu. Desde el paseo marítimo, suba por Queen Street o Albert Street hasta la esquina de Victoria Street West con Federal Street. Además, muchos autobuses urbanos paran a una o dos manzanas.
   - q: ¿Cuál es el horario de la Sky Tower?
-    a: Por ahora abre todos los días a las 9:30am. Cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. Como el horario puede variar a lo largo del año, consulte en la web oficial el calendario vigente y la hora de último acceso.
+    a: Abre todos los días a las 9:30am. Cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. Como el horario puede variar a lo largo del año, consulte en la web oficial el calendario vigente y la hora de último acceso.
   - q: ¿Cuánto tiempo conviene dedicar a la Sky Tower?
     a: Calcule entre 1–2 horas para el mirador principal, a 186 metros, y el Sky Deck, a 220 metros. El SkyWalk añade algo más de una hora, y el SkyJump, preparación incluida, alrededor de una hora.
   - q: ¿Cuál es el mejor momento para subir?

@@ -40,18 +40,18 @@ place:
 tags:
   - "cairns"
   - "local market"
-quickAnswer: "Rusty's Markets is a covered weekend market on Grafton Street in Cairns City, selling tropical produce, flowers, clothing and gifts, and it has been trading since 1975. At the moment it opens Friday and Saturday 5am–4pm and Sunday 5am–3pm, and it is closed Monday to Thursday. Go early for the best fruit and the coolest air."
+quickAnswer: Rusty's Markets is a covered weekend market on Grafton Street in Cairns City, selling tropical produce, flowers, clothing and gifts, and it has been trading since 1975. It opens Friday and Saturday 5am–4pm and Sunday 5am–3pm, and it is closed Monday to Thursday. Go early for the best fruit and the coolest air.
 faq:
-  - q: "What days is Rusty's Markets open?"
-    a: "Currently Friday and Saturday 5am–4pm and Sunday 5am–3pm. It is closed Monday to Thursday, so check the schedule before you go."
-  - q: "How do I get to Rusty's Markets from the Cairns Esplanade?"
-    a: "Walk about 10 minutes inland along Shields or Spence Street to Grafton Street. The market is at 89 Grafton St, Cairns City."
-  - q: "What's the best time to visit?"
-    a: "Early morning, soon after the 5am opening. That's when there's the most choice of tropical fruit and the hall is coolest. Near closing, some produce stalls sell off stock cheaply."
-  - q: "How long should I spend there?"
-    a: "Plan on 45 minutes to an hour and a half, a bit longer if you stop for juice or food."
-  - q: "What should I buy?"
-    a: "Seasonal tropical fruit such as rambutan, mangosteen, dragon fruit, soursop, black sapote and mangoes in season, plus flowers and locally made gifts."
+  - q: What days is Rusty's Markets open?
+    a: Friday and Saturday 5am–4pm and Sunday 5am–3pm. It is closed Monday to Thursday, so check the schedule before you go.
+  - q: How do I get to Rusty's Markets from the Cairns Esplanade?
+    a: Walk about 10 minutes inland along Shields or Spence Street to Grafton Street. The market is at 89 Grafton St, Cairns City.
+  - q: What's the best time to visit?
+    a: Early morning, soon after the 5am opening. That's when there's the most choice of tropical fruit and the hall is coolest. Near closing, some produce stalls sell off stock cheaply.
+  - q: How long should I spend there?
+    a: Plan on 45 minutes to an hour and a half, a bit longer if you stop for juice or food.
+  - q: What should I buy?
+    a: Seasonal tropical fruit such as rambutan, mangosteen, dragon fruit, soursop, black sapote and mangoes in season, plus flowers and locally made gifts.
 aiGenerated: true
 draft: false
 ---

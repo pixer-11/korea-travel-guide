@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: dalanzadgad-ongi-monastery
-srcHash: '4a8aedd0c51c'
+srcHash: '559db2cacea8'
 title: 'Monasterio de Ongi: guía de viaje desde Dalanzadgad (4.2★)'
 description: 'A orillas del río Ongi, en el distrito de Saikhan-Ovoo (provincia de Dundgovi), el monasterio de Ongi es una parada habitual para pernoctar en las rutas por el Gobi con origen o destino en Dalanzadgad. 4.2★ (113 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A orillas del río Ongi, en el distrito de Saikhan-Ovoo (provincia de Dundgovi), el monasterio de Ongi es una parada habitual para pasar la noche en las rutas por el Gobi que van a Dalanzadgad o vuelven de allí. Lo que atrae a los viajeros son las ruinas de un complejo monástico del siglo XVII, arrasado en 1939, y el pequeño templo que se reconstruyó a su lado. El templo abre actualmente todos los días de 9am–5pm. Conviene dedicarle entre una y dos horas, o algo más si duerme en alguno de los campamentos de gers cercanos para disfrutar de la luz del atardecer.
+quickAnswer: A orillas del río Ongi, en el distrito de Saikhan-Ovoo (provincia de Dundgovi), el monasterio de Ongi es una parada habitual para pasar la noche en las rutas por el Gobi que van a Dalanzadgad o vuelven de allí. Lo que atrae a los viajeros son las ruinas de un complejo monástico del siglo XVII, arrasado en 1939, y el pequeño templo que se reconstruyó a su lado. El templo abre todos los días de 9am–5pm. Conviene dedicarle entre una y dos horas, o algo más si duerme en alguno de los campamentos de gers cercanos para disfrutar de la luz del atardecer.
 faq:
   - q: ¿Cómo se llega al monasterio de Ongi desde Dalanzadgad?
     a: Por carretera y con conductor. Ongi se encuentra en la provincia de Dundgovi, a varias horas al noroeste de Dalanzadgad, por un trayecto que combina asfalto y pistas de tierra. Como no hay transporte público, la mayoría de los visitantes llega en todoterreno 4x4 o en furgoneta UAZ dentro de un circuito de varios días por el Gobi.
   - q: ¿Cuál es el horario de apertura?
-    a: El templo y el museo abren actualmente todos los días de 9am–5pm. En los lugares de culto los horarios pueden variar según la temporada y durante las festividades religiosas, así que le recomendamos confirmarlo con su campamento de gers o con su conductor antes de ir.
+    a: El templo y el museo abren todos los días de 9am–5pm. En los lugares de culto los horarios pueden variar según la temporada y durante las festividades religiosas, así que le recomendamos confirmarlo con su campamento de gers o con su conductor antes de ir.
   - q: ¿Cuánto tiempo hay que dedicar al monasterio de Ongi?
     a: Calcule entre una y dos horas para recorrer las ruinas de ambas orillas, el templo reconstruido y el pequeño museo. Muchos viajeros pasan la noche en algún campamento de gers cercano para contemplar las ruinas con la luz de la mañana o del atardecer.
   - q: ¿Qué le ocurrió al monasterio de Ongi?
@@ -45,7 +45,7 @@ Las ruinas están muy dispersas, de modo que caminará por terreno irregular. Es
 
 El templo es pequeño y se recorre en pocos minutos. Dentro encontrará lo habitual en un templo budista mongol: lámparas de mantequilla, imágenes pintadas y ofrendas dispuestas ante el altar. Si hay monjes, es posible que llegue en plena sesión de cánticos.
 
-El templo y el museo se rigen por el horario oficial, que actualmente es de 9am–5pm todos los días. Como ocurre en casi todos los lugares de culto, puede cambiar a lo largo del año y en las festividades religiosas. Pregunte en su campamento de gers o consúltelo con su conductor antes de ir, y procure llegar con bastante antelación a las 5pm para no encontrarse la puerta cerrada.
+El templo y el museo se rigen por el horario oficial, que es de 9am–5pm todos los días. Como ocurre en casi todos los lugares de culto, puede cambiar a lo largo del año y en las festividades religiosas. Pregunte en su campamento de gers o consúltelo con su conductor antes de ir, y procure llegar con bastante antelación a las 5pm para no encontrarse la puerta cerrada.
 
 ## Normas de cortesía junto al río Ongi
 

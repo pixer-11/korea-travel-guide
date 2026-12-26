@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-the-distillery-historic-district
-srcHash: '47a585ced8e2'
+srcHash: 'e0e62229c3ac'
 title: 'Distillery Historic District: guía de viaje de Toronto'
 description: Al este del centro de Toronto, en 55 Mill St, el Distillery Historic District reúne almacenes victorianos de ladrillo en un entramado de calles sin coches. Con 4.6★ (26,898 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 55 Mill St, al este del centro de Toronto, el Distillery Historic District forma un entramado peatonal de almacenes victorianos de ladrillo. Sus edificios albergan galerías, tiendas, cafeterías y restaurantes. De lunes a viernes, la franja más tranquila va de 10am a 11am, y los jueves y viernes también de 8pm a 9pm. Conviene evitar los fines de semana entre 1pm y 9pm, cuando más gente recorre sus calles.
@@ -48,7 +48,7 @@ Al terminar, si le apetece un paseo más sosegado, Corktown Common y el moderno 
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-Al tratarse de uno de los lugares más visitados de Toronto, elegir bien el momento lo cambia todo. Actualmente las tiendas abren a las 10am de lunes a sábado y a las 11am los domingos. Cierran a las 8pm de lunes a miércoles y los domingos, y a las 9pm de jueves a sábado. Estos horarios pueden variar, sobre todo durante la temporada del mercado de invierno.
+Al tratarse de uno de los lugares más visitados de Toronto, elegir bien el momento lo cambia todo. Las tiendas abren a las 10am de lunes a sábado y a las 11am los domingos. Cierran a las 8pm de lunes a miércoles y los domingos, y a las 9pm de jueves a sábado. Estos horarios pueden variar, sobre todo durante la temporada del mercado de invierno.
 
 - **De lunes a viernes:** la franja más tranquila es de 10am a 11am. Los jueves y viernes también hay calma entre 8pm y 9pm, buen momento para cenar y pasear de noche bajo las luces.
 - **Sábados:** llegue a la apertura de las 10am. De 1pm a 9pm, justo cuando acude la mayoría de los visitantes, las calles están abarrotadas.

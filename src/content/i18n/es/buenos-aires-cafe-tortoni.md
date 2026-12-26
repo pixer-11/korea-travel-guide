@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: buenos-aires-cafe-tortoni
-srcHash: '250303a9b90c'
+srcHash: '64e3719306e1'
 title: 'Café Tortoni: guía de viaje de Buenos Aires (4.5★)'
 description: Desde 1858 se sirve café en el Café Tortoni, situado en Av. de Mayo 825, en pleno centro de Buenos Aires y a pocos pasos de la estación Piedras de la línea A del Subte. Con 4.5★ (40,926 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En pleno centro de Buenos Aires, en Av. de Mayo 825, el Café Tortoni sirve café desde 1858. Se encuentra a pocos pasos de la estación Piedras de la línea A del Subte. Los fines de semana, el momento más tranquilo es entre las 8am y las 9am, nada más abrir y antes de que empiece a formarse la fila en la vereda. Actualmente abre todos los días de 8am–9pm. Los espectáculos de tango del salón del fondo se reservan aparte.
+quickAnswer: En pleno centro de Buenos Aires, en Av. de Mayo 825, el Café Tortoni sirve café desde 1858. Se encuentra a pocos pasos de la estación Piedras de la línea A del Subte. Los fines de semana, el momento más tranquilo es entre las 8am y las 9am, nada más abrir y antes de que empiece a formarse la fila en la vereda. Abre todos los días de 8am–9pm. Los espectáculos de tango del salón del fondo se reservan aparte.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Café Tortoni?
     a: Los fines de semana, la franja más tranquila es entre las 8am y las 9am, justo a la hora de apertura. Más tarde suele formarse una fila en la vereda.
@@ -40,7 +40,7 @@ Por la noche, el salón del fondo se transforma en un pequeño teatro donde se o
 Pocos cafés de Sudamérica acumulan tantas reseñas como este, y es habitual que se forme una fila en la vereda. En la puerta, el personal va acomodando a la gente a medida que se liberan mesas. La fila avanza, aunque con lentitud en las horas punta.
 
 - **Vaya temprano.** Los fines de semana, la franja más tranquila es de 8am a 9am, justo cuando abren las puertas.
-- **Horario actual:** de 8am–9pm, los siete días de la semana. Compruébelo antes de ir, porque en días festivos puede variar.
+- **Horario:** de 8am–9pm, los siete días de la semana. Compruébelo antes de ir, porque en días festivos puede variar.
 - **Sin prisas, pero sin instalarse.** Quedarse largo rato con un solo café es una costumbre muy porteña. Aun así, si la fila es larga, pida la cuenta en cuanto termine.
 - **Para pagar:** pida *la cuenta*. En los cafés argentinos se acostumbra dejar alrededor de un 10% de propina. Si es posible, déjela en efectivo sobre la mesa.
 - **Para pedir:** los camareros manejan suficiente inglés como para explicar la carta. Un sencillo *un café con leche y medialunas, por favor* siempre se agradece.

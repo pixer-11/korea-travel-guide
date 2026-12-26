@@ -55,18 +55,18 @@ place:
 tags:
   - "aguas calientes"
   - "Machu Picchu"
-quickAnswer: "The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes, the Peruvian town where the train from Cusco and Ollantaytambo ends. From town you take the shuttle bus up the Hiram Bingham road or climb the stairs on foot. Gates currently open 6:30am–3:45pm, and the quietest window is 7am–8am every day of the week, so book an early timed ticket and stay away from weekends between 12pm and 3pm."
+quickAnswer: The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes, the Peruvian town where the train from Cusco and Ollantaytambo ends. From town you take the shuttle bus up the Hiram Bingham road or climb the stairs on foot. Gates open 6:30am–3:45pm, and the quietest window is 7am–8am every day of the week, so book an early timed ticket and stay away from weekends between 12pm and 3pm.
 faq:
-  - q: "How do I get from Aguas Calientes up to Machu Picchu?"
-    a: "Take the shuttle bus up the Hiram Bingham road, which takes around 25 minutes, or walk the steep staircase from Puente Ruinas, about an hour and a half for fit walkers. Aguas Calientes itself can only be reached by train from Ollantaytambo or Cusco (Poroy), or on foot."
-  - q: "When is the quietest time to visit Machu Picchu?"
-    a: "7am–8am, on weekdays and weekends alike. The busiest stretch is 12pm–3pm on weekends, so avoid it if you can. Gates currently open at 6:30am, but hours can shift with the season."
-  - q: "How long should I spend at the site?"
-    a: "Plan on three to four hours for your assigned circuit. Add more if you have a Huayna Picchu or Machu Picchu Mountain ticket, both of which are steep climbs."
-  - q: "Do I need to book tickets in advance?"
-    a: "Yes. Entry is capped, timed and tied to a fixed circuit. Book through the Ministry of Culture's official site or a licensed agency, especially for May to September, and bring the passport you booked with."
-  - q: "What else is there to do near Aguas Calientes?"
-    a: "Soak in the town's thermal baths, or walk to the Manuel Chávez Ballón Site Museum and the botanical garden near Puente Ruinas, both a short walk along the river."
+  - q: How do I get from Aguas Calientes up to Machu Picchu?
+    a: Take the shuttle bus up the Hiram Bingham road, which takes around 25 minutes, or walk the steep staircase from Puente Ruinas, about an hour and a half for fit walkers. Aguas Calientes itself can only be reached by train from Ollantaytambo or Cusco (Poroy), or on foot.
+  - q: When is the quietest time to visit Machu Picchu?
+    a: 7am–8am, on weekdays and weekends alike. The busiest stretch is 12pm–3pm on weekends, so avoid it if you can. Gates open at 6:30am, but hours can shift with the season.
+  - q: How long should I spend at the site?
+    a: Plan on three to four hours for your assigned circuit. Add more if you have a Huayna Picchu or Machu Picchu Mountain ticket, both of which are steep climbs.
+  - q: Do I need to book tickets in advance?
+    a: Yes. Entry is capped, timed and tied to a fixed circuit. Book through the Ministry of Culture's official site or a licensed agency, especially for May to September, and bring the passport you booked with.
+  - q: What else is there to do near Aguas Calientes?
+    a: Soak in the town's thermal baths, or walk to the Manuel Chávez Ballón Site Museum and the botanical garden near Puente Ruinas, both a short walk along the river.
 aiGenerated: true
 draft: false
 ---

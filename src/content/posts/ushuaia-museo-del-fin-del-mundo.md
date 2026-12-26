@@ -55,18 +55,18 @@ place:
 tags:
   - "ushuaia"
   - "museum"
-quickAnswer: "Museo del Fin del Mundo is a compact history and natural-history museum on Av. Maipú 173, on Ushuaia's waterfront across from the tourist pier. Its rooms cover the Yámana and Selk'nam peoples, shipwrecks, whaling and the seabirds of the Beagle Channel. It currently opens 10am–7pm on weekdays and 1pm–7pm on Saturdays, is closed Sundays, and gets busiest on weekends from 4pm–6pm, so go on a weekday or early on Saturday afternoon."
+quickAnswer: Museo del Fin del Mundo is a compact history and natural-history museum on Av. Maipú 173, on Ushuaia's waterfront across from the tourist pier. Its rooms cover the Yámana and Selk'nam peoples, shipwrecks, whaling and the seabirds of the Beagle Channel. It opens 10am–7pm on weekdays and 1pm–7pm on Saturdays, is closed Sundays, and gets busiest on weekends from 4pm–6pm, so go on a weekday or early on Saturday afternoon.
 faq:
-  - q: "When is the quietest time to visit Museo del Fin del Mundo?"
-    a: "No quiet-hour data is available, but the busiest stretch is weekends from 4pm–6pm, so avoid Saturday late afternoon. Weekday mornings close to the 10am opening are a sensible choice, especially when no large cruise ship is in port."
-  - q: "Is Museo del Fin del Mundo open on Sundays?"
-    a: "No. At the moment it is closed on Sundays. It opens 10am–7pm Monday to Friday and 1pm–7pm on Saturday. Hours can shift with the season and holidays, so check the official channels before you go."
-  - q: "How long do I need at the museum?"
-    a: "About an hour covers the rooms comfortably. Allow up to ninety minutes if you want to read the panels on the Yámana and Selk'nam peoples, shipwrecks and whaling in detail."
-  - q: "How do I get to Museo del Fin del Mundo?"
-    a: "It's at Av. Maipú 173 on Ushuaia's waterfront, across the road from the Muelle Turístico. From the town centre, walk one block downhill from Avenida San Martín to Maipú."
-  - q: "What else is nearby?"
-    a: "The Museo Marítimo y del Presidio (the old prison) is a short walk east. Beagle Channel boat trips leave from the pier opposite, and Avenida San Martín's shops and cafés are one block uphill."
+  - q: When is the quietest time to visit Museo del Fin del Mundo?
+    a: No quiet-hour data is available, but the busiest stretch is weekends from 4pm–6pm, so avoid Saturday late afternoon. Weekday mornings close to the 10am opening are a sensible choice, especially when no large cruise ship is in port.
+  - q: Is Museo del Fin del Mundo open on Sundays?
+    a: No. It is closed on Sundays. It opens 10am–7pm Monday to Friday and 1pm–7pm on Saturday. Hours can shift with the season and holidays, so check the official channels before you go.
+  - q: How long do I need at the museum?
+    a: About an hour covers the rooms comfortably. Allow up to ninety minutes if you want to read the panels on the Yámana and Selk'nam peoples, shipwrecks and whaling in detail.
+  - q: How do I get to Museo del Fin del Mundo?
+    a: It's at Av. Maipú 173 on Ushuaia's waterfront, across the road from the Muelle Turístico. From the town centre, walk one block downhill from Avenida San Martín to Maipú.
+  - q: What else is nearby?
+    a: The Museo Marítimo y del Presidio (the old prison) is a short walk east. Beagle Channel boat trips leave from the pier opposite, and Avenida San Martín's shops and cafés are one block uphill.
 aiGenerated: true
 draft: false
 ---
@@ -96,7 +96,7 @@ That's why the place feels domestic and solid rather than purpose-built. The roo
 
 ## Timing Your Visit Around the Week
 
-The schedule is uneven, so check the day before you plan. At the moment it opens 10am–7pm Monday to Friday. Saturdays it opens later, 1pm–7pm. On Sundays it's closed, which catches people out on weekend city breaks.
+The schedule is uneven, so check the day before you plan. It opens 10am–7pm Monday to Friday. Saturdays it opens later, 1pm–7pm. On Sundays it's closed, which catches people out on weekend city breaks.
 
 Saturday afternoons are the pinch point. Try not to arrive between 4pm and 6pm on a weekend; that's when the small rooms fill up. If Saturday is your only chance, come close to the 1pm opening.
 

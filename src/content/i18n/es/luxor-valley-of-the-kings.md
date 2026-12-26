@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: luxor-valley-of-the-kings
-srcHash: '419fa92a69ae'
+srcHash: '7b5f86b4b852'
 title: 'Valle de los Reyes: guía de viaje de Luxor (4.8★)'
-description: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado 63 tumbas, entre ellas la de Tutankamón. Su horario actual es de 6am–5pm. Con una valoración de 4.8★ (23,784 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado 63 tumbas, entre ellas la de Tutankamón. Actualmente abre de 6am–5pm. Los momentos más tranquilos suelen ser de 3pm–5pm entre semana y de 2pm–5pm los fines de semana; las mañanas del fin de semana, de 7am a 12pm, son las de mayor afluencia.
+description: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado 63 tumbas, entre ellas la de Tutankamón. Su horario es de 6am–5pm. Con una valoración de 4.8★ (23,784 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado 63 tumbas, entre ellas la de Tutankamón. Abre de 6am–5pm. Los momentos más tranquilos suelen ser de 3pm–5pm entre semana y de 2pm–5pm los fines de semana; las mañanas del fin de semana, de 7am a 12pm, son las de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Valle de los Reyes?
     a: Suele haber más calma de 3pm a 5pm entre semana y de 2pm a 5pm los fines de semana. Evite las mañanas del fin de semana, de 7am a 12pm, que son las de mayor afluencia. Llegue por la tarde con tiempo suficiente para que la taquilla siga vendiendo entradas.
@@ -49,7 +49,7 @@ Los taxis pueden contratarse por la mañana o por el día entero, y el conductor
 
 ## Cómo esquivar la oleada de autocares
 
-En pocos lugares de Luxor importa tanto el momento de la visita como aquí. El recinto abre actualmente de 6am–5pm, pero los horarios de la orilla occidental varían a lo largo del año, por lo que conviene confirmarlos en la web oficial de turismo de Egipto antes de ir. La franja de mayor afluencia son las mañanas del fin de semana, de 7am a 12pm: los grupos en autocar llenan los corredores y se forman colas ante las tumbas más populares.
+En pocos lugares de Luxor importa tanto el momento de la visita como aquí. El recinto abre de 6am–5pm, pero los horarios de la orilla occidental varían a lo largo del año, por lo que conviene confirmarlos en la web oficial de turismo de Egipto antes de ir. La franja de mayor afluencia son las mañanas del fin de semana, de 7am a 12pm: los grupos en autocar llenan los corredores y se forman colas ante las tumbas más populares.
 
 La calma suele llegar entre las 3pm y las 5pm entre semana, y de 2pm a 5pm los fines de semana. El inconveniente es el calor de la tarde, que en verano resulta abrasador. La venta de entradas y el acceso a algunas tumbas pueden cerrar antes que la puerta del recinto, así que no apure hasta la última hora.
 

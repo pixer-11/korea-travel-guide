@@ -65,18 +65,18 @@ place:
 tags:
   - "christchurch"
   - "old quarter"
-quickAnswer: "The Bealey is a casual eatery and bar at 263 Bealey Avenue, on the northern edge of Christchurch Central City, serving pasta, steak and New Zealand mains with sport on the screens. It's currently open 7am–11pm all week. It's usually calmest on weekdays from 7am–12pm, so try not to arrive between 3pm and 10pm on weekends, when it's typically at its busiest."
+quickAnswer: The Bealey is a casual eatery and bar at 263 Bealey Avenue, on the northern edge of Christchurch Central City, serving pasta, steak and New Zealand mains with sport on the screens. It's open 7am–11pm all week. It's usually calmest on weekdays from 7am–12pm, so try not to arrive between 3pm and 10pm on weekends, when it's typically at its busiest.
 faq:
-  - q: "When is the quietest time to visit The Bealey?"
-    a: "On weekdays it's usually quietest from 7am–12pm and from 10pm–11pm. On weekends the quiet windows are 7am–10am and 10pm–11pm. Avoid weekends from 3pm–10pm, when it's typically busiest."
-  - q: "Where is The Bealey and how do I get there?"
-    a: "It's at 263 Bealey Avenue, on the northern edge of Christchurch Central City. You can walk there from much of the central grid by heading north to the avenue. Christchurch Metro buses also serve the area, and a journey planner will show the best route."
-  - q: "What kind of food does The Bealey serve?"
-    a: "It's a casual eatery and bar with pasta, steak and New Zealand mains, and sport on TV. Prices are mid-range."
-  - q: "What are the opening hours?"
-    a: "It's currently listed as open 7am–11pm every day. Hours can change, so check its current listing before you go. If you're eating late, ask how late the kitchen serves."
-  - q: "Should I tip at The Bealey?"
-    a: "Tipping isn't expected in New Zealand, though leaving something for good service is appreciated. Card and contactless payments are standard. Any credit card or public holiday surcharge is normally shown on the menu or at the till."
+  - q: When is the quietest time to visit The Bealey?
+    a: On weekdays it's usually quietest from 7am–12pm and from 10pm–11pm. On weekends the quiet windows are 7am–10am and 10pm–11pm. Avoid weekends from 3pm–10pm, when it's typically busiest.
+  - q: Where is The Bealey and how do I get there?
+    a: It's at 263 Bealey Avenue, on the northern edge of Christchurch Central City. You can walk there from much of the central grid by heading north to the avenue. Christchurch Metro buses also serve the area, and a journey planner will show the best route.
+  - q: What kind of food does The Bealey serve?
+    a: It's a casual eatery and bar with pasta, steak and New Zealand mains, and sport on TV. Prices are mid-range.
+  - q: What are the opening hours?
+    a: It's listed as open 7am–11pm every day. Hours can change, so check its current listing before you go. If you're eating late, ask how late the kitchen serves.
+  - q: Should I tip at The Bealey?
+    a: Tipping isn't expected in New Zealand, though leaving something for good service is appreciated. Card and contactless payments are standard. Any credit card or public holiday surcharge is normally shown on the menu or at the till.
 aiGenerated: true
 draft: false
 ---
@@ -101,7 +101,7 @@ Sport plays on the TVs, so on match days the commentary will be in the backgroun
 
 ## Picking your hour
 
-The hours are long. At the moment it's listed as open 7am–11pm all seven days, which makes it a useful early option on a travel day. Opening hours can change, so check its current listing before you go. If you're arriving late, it's also worth asking how late the kitchen serves, as that can differ from the bar.
+The hours are long. It's listed as open 7am–11pm all seven days, which makes it a useful early option on a travel day. Opening hours can change, so check its current listing before you go. If you're arriving late, it's also worth asking how late the kitchen serves, as that can differ from the bar.
 
 Weekdays are usually quietest from 7am–12pm and again from 10pm–11pm. On weekends the calm windows are shorter: 7am–10am, then 10pm–11pm.
 

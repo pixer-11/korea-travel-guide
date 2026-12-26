@@ -38,16 +38,16 @@ tags:
   - "old quarter"
 quickAnswer: "The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1890 that once served as a police station and now houses a visitor information centre in the old town. Spend 20–30 minutes on the exterior and the information desk, then walk on to Taiping's old shophouse streets or head out to the Lake Gardens. You can see the outside at any hour, but check the information centre's own hours before you plan around it."
 faq:
-  - q: "How long do I need at the Taiping Clock Tower?"
-    a: "About 20–30 minutes covers the exterior and a stop at the visitor information centre. Use it as the starting point for a half-day walk through the old town."
-  - q: "Is the Clock Tower open at night?"
-    a: "The exterior is currently listed as open 24 hours, so you can see it any time. The visitor information centre inside keeps its own office hours, so check those before relying on the desk."
-  - q: "What is the best time of day to visit?"
-    a: "Mornings. Taiping is known for heavy afternoon rain, so going before lunch gives you the best chance of dry streets and clear photos."
-  - q: "How do I get there from Taiping railway station?"
-    a: "Take a short Grab or taxi ride into the old town and ask for Menara Jam (the clock tower). From the Kamunting bus terminal it's a slightly longer ride south into the centre."
-  - q: "What is near the Clock Tower?"
-    a: "The old town shophouses surround it. The Larut Matang Hawker Centre and the Perak Museum are nearby, and the Taiping Lake Gardens and Taiping Zoo are a short drive away."
+  - q: How long do I need at the Taiping Clock Tower?
+    a: About 20–30 minutes covers the exterior and a stop at the visitor information centre. Use it as the starting point for a half-day walk through the old town.
+  - q: Is the Clock Tower open at night?
+    a: The exterior is listed as open 24 hours, so you can see it any time. The visitor information centre inside keeps its own office hours, so check those before relying on the desk.
+  - q: What is the best time of day to visit?
+    a: Mornings. Taiping is known for heavy afternoon rain, so going before lunch gives you the best chance of dry streets and clear photos.
+  - q: How do I get there from Taiping railway station?
+    a: Take a short Grab or taxi ride into the old town and ask for Menara Jam (the clock tower). From the Kamunting bus terminal it's a slightly longer ride south into the centre.
+  - q: What is near the Clock Tower?
+    a: The old town shophouses surround it. The Larut Matang Hawker Centre and the Perak Museum are nearby, and the Taiping Lake Gardens and Taiping Zoo are a short drive away.
 aiGenerated: true
 draft: false
 ---

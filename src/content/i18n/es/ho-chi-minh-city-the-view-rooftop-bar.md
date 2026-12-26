@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-the-view-rooftop-bar
-srcHash: 'eb6dad3c3aa1'
+srcHash: '34aee110f6f6'
 title: 'The View Rooftop Bar: guía de viaje de Ciudad Ho Chi Minh (4.6★)'
 description: En la novena planta del Duc Vuong Hotel (195 Bùi Viện), justo encima de la calle mochilera del barrio de Bến Thành (Distrito 1) de Ciudad Ho Chi Minh, se encuentra The View Rooftop Bar. Con 4.6★ y 5,213 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: The View Rooftop Bar ocupa la novena planta del Duc Vuong Hotel, en el 195 de Bùi Viện, justo encima de la calle mochilera del barrio de Bến Thành (Distrito 1), en Ciudad Ho Chi Minh. Los momentos más tranquilos suelen darse a diario entre las 7am y las 4pm. Si quiere una mesa junto a la barandilla, evite los fines de semana de 7pm a 11pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para encontrarlo tranquilo?
     a: Tanto entre semana como en fin de semana, la franja más tranquila suele ser de 7am a 4pm. La de mayor afluencia corresponde a los fines de semana de 7pm a 11pm; si desea sentarse junto a la barandilla, conviene evitarla.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de la semana, de 7am a 2am. Como el horario puede cambiar, consulte la información más reciente antes de acudir de madrugada.
+    a: Abre todos los días de la semana, de 7am a 2am. Como el horario puede cambiar, consulte la información más reciente antes de acudir de madrugada.
   - q: ¿Cómo se llega de noche?
     a: Puede ir caminando desde la zona de Phạm Ngũ Lão o pedir un Grab y bajarse en alguna esquina cercana. Por la noche, Bùi Viện se llena de gente y el tráfico apenas avanza.
   - q: ¿Qué más hay en los alrededores?
@@ -36,7 +36,7 @@ La mayoría de los visitantes llega de alguna de estas formas:
 
 ## El cambio de las 4 de la tarde
 
-Para tratarse de un bar en una azotea, su horario es poco habitual: actualmente abre todos los días de la semana, de 7am a 2am. Por eso el local tiene dos caras, y el cambio de una a otra llega a última hora de la tarde.
+Para tratarse de un bar en una azotea, su horario es poco habitual: abre todos los días de la semana, de 7am a 2am. Por eso el local tiene dos caras, y el cambio de una a otra llega a última hora de la tarde.
 
 De 7am a 4pm, sea laborable o fin de semana, suele estar en su momento más tranquilo. Es la franja ideal para escoger cualquier asiento, hacer fotos sin codos ajenos en el encuadre y ver a la luz del día los tejados del Distrito 1. Incluso una copa a media mañana da la sensación de haber esquivado a la multitud.
 

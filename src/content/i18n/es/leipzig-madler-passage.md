@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: leipzig-madler-passage
-srcHash: 'abb15edce382'
+srcHash: 'fa515ed04b86'
 title: 'Mädler-Passage: guía de viaje de Leipzig (4.7★)'
 description: En pleno casco antiguo de Leipzig, entre la Grimmaische Straße y el Neumarkt, se extiende la Mädler-Passage, la galería comercial cubierta más majestuosa de la ciudad, en cuyo sótano se encuentra la Auerbachs Keller del Fausto de Goethe. Con una valoración de 4.7★ (4,414 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: En pleno casco antiguo de Leipzig, entre la Grimmaische Straße y el Neumarkt, se extiende la Mädler-Passage, la galería comercial cubierta más majestuosa de la ciudad. En su sótano se encuentra la Auerbachs Keller, la taberna que aparece en el Fausto de Goethe. Actualmente las tiendas abren de 10am a 7pm entre semana y de 10am a 6pm los sábados; los domingos permanecen cerradas. La mayor afluencia se concentra los sábados entre las 11am y las 6pm, de modo que, si le es posible, conviene ir un día laborable.
+quickAnswer: En pleno casco antiguo de Leipzig, entre la Grimmaische Straße y el Neumarkt, se extiende la Mädler-Passage, la galería comercial cubierta más majestuosa de la ciudad. En su sótano se encuentra la Auerbachs Keller, la taberna que aparece en el Fausto de Goethe. Las tiendas abren de 10am a 7pm entre semana y de 10am a 6pm los sábados; los domingos permanecen cerradas. La mayor afluencia se concentra los sábados entre las 11am y las 6pm, de modo que, si le es posible, conviene ir un día laborable.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Mädler-Passage?
     a: La previsión no marca ninguna franja tranquila. Lo que sí indican los datos es que los sábados de 11am a 6pm son los de mayor concurrencia, por lo que lo más seguro es ir un día laborable poco después de la apertura de las 10am.
   - q: ¿Cuál es el horario?
-    a: Actualmente las tiendas abren de lunes a viernes de 10am a 7pm y los sábados de 10am a 6pm. Los domingos el pasaje permanece cerrado. La Auerbachs Keller tiene su propio horario, así que consulte su página web.
+    a: Las tiendas abren de lunes a viernes de 10am a 7pm y los sábados de 10am a 6pm. Los domingos el pasaje permanece cerrado. La Auerbachs Keller tiene su propio horario, así que consulte su página web.
   - q: ¿Cómo se llega a la Mädler-Passage?
     a: Se encuentra en Grimmaische Str. 2-4, junto al Markt. La parada ferroviaria más cercana es Leipzig Markt, en el S-Bahn del City-Tunnel, a un corto paseo. También se puede acceder desde el Neumarkt.
   - q: ¿Hay que reservar en la Auerbachs Keller?
@@ -43,7 +43,7 @@ Qué no debe perderse:
 
 En pocos lugares del casco antiguo importa tanto elegir bien el momento. Los sábados, la franja de mayor afluencia va de las 11am a las 6pm, cuando compradores y grupos de turistas abarrotan la rotonda. Si quiere hacer fotos sin desconocidos en el encuadre, evite esas horas.
 
-Actualmente las tiendas abren de lunes a viernes de 10am a 7pm, y los sábados cierran una hora antes, a las 6pm. Los domingos el pasaje permanece cerrado. Si lo visita un día laborable poco después de las 10am, tendrá la vista más despejada a lo largo de la galería.
+Las tiendas abren de lunes a viernes de 10am a 7pm, y los sábados cierran una hora antes, a las 6pm. Los domingos el pasaje permanece cerrado. Si lo visita un día laborable poco después de las 10am, tendrá la vista más despejada a lo largo de la galería.
 
 Algunas normas de cortesía:
 

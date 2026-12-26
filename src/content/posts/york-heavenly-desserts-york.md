@@ -61,16 +61,16 @@ tags:
   - "bakery"
 quickAnswer: "Heavenly Desserts York is an upmarket dessert café at 19-21 Blake St in York city centre, a short walk from York Minster and St Helen's Square, serving creative waffles, chocolate fondue and ice-cream sundaes. It's quietest on weekdays between 10am and 11am, and on weekends between 9pm and 11pm. Avoid weekends from 10am to 2pm and from 5pm to 9pm, when it is at its busiest."
 faq:
-  - q: "When is the quietest time to visit Heavenly Desserts York?"
-    a: "On weekdays it's calmest from 10am to 11am. On weekends the quietest window is 9pm–11pm. Try to avoid weekends from 10am to 2pm and from 5pm to 9pm, the busiest periods."
-  - q: "How late is Heavenly Desserts York open?"
-    a: "At the moment it opens at 10am every day and closes at 11pm, except Saturday, when it stays open until 11:30pm. Check the Google listing before you go, as hours can change."
-  - q: "How do I get to Heavenly Desserts from York station?"
-    a: "Walk over Lendal Bridge, up Museum Street, then turn right into Blake Street. It's roughly 10–15 minutes on foot. The address is 19-21 Blake St, YO1 8QJ."
-  - q: "What should I order?"
-    a: "The menu centres on creative waffles, chocolate fondue and ice-cream sundaes. Fondue is best shared between two or more people. Waffles and sundaes are generous single plates."
-  - q: "What's near Heavenly Desserts York?"
-    a: "York Minster is a couple of minutes up the road at Duncombe Place. St Helen's Square, Stonegate, Museum Gardens, York Art Gallery, Bootham Bar and the Theatre Royal are all within a few minutes' walk."
+  - q: When is the quietest time to visit Heavenly Desserts York?
+    a: On weekdays it's calmest from 10am to 11am. On weekends the quietest window is 9pm–11pm. Try to avoid weekends from 10am to 2pm and from 5pm to 9pm, the busiest periods.
+  - q: How late is Heavenly Desserts York open?
+    a: It opens at 10am every day and closes at 11pm, except Saturday, when it stays open until 11:30pm. Check the Google listing before you go, as hours can change.
+  - q: How do I get to Heavenly Desserts from York station?
+    a: Walk over Lendal Bridge, up Museum Street, then turn right into Blake Street. It's roughly 10–15 minutes on foot. The address is 19-21 Blake St, YO1 8QJ.
+  - q: What should I order?
+    a: The menu centres on creative waffles, chocolate fondue and ice-cream sundaes. Fondue is best shared between two or more people. Waffles and sundaes are generous single plates.
+  - q: What's near Heavenly Desserts York?
+    a: York Minster is a couple of minutes up the road at Duncombe Place. St Helen's Square, Stonegate, Museum Gardens, York Art Gallery, Bootham Bar and the Theatre Royal are all within a few minutes' walk.
 aiGenerated: true
 draft: false
 ---
@@ -103,7 +103,7 @@ Treat it as the whole sweet course rather than a nibble after a big dinner. If y
 
 ## The 9pm sitting on weekends
 
-This is the place's odd timing. Most of York's daytime cafés have shut by early evening, but Heavenly Desserts currently stays open until 11pm Sunday to Friday and until 11:30pm on Saturday. That makes it one of the few places near the Minster where you can sit down for pudding late at night.
+This is the place's odd timing. Most of York's daytime cafés have shut by early evening, but Heavenly Desserts stays open until 11pm Sunday to Friday and until 11:30pm on Saturday. That makes it one of the few places near the Minster where you can sit down for pudding late at night.
 
 On weekends the busiest stretch runs from 5pm to 9pm, as dinner crowds and families fill the tables. After that it changes. The quietest weekend window is 9pm–11pm, which suits a dessert after a show at the Theatre Royal on St Leonard's Place, a few minutes' walk away.
 

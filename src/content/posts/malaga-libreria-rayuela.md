@@ -41,18 +41,18 @@ place:
 tags:
   - "malaga"
   - "bookshop"
-quickAnswer: "Librería Rayuela is an independent bookshop at Calle Cárcer 1 in Málaga's historic centre (Distrito Centro), a short walk from the main sights and well rated by the people who find it. At the moment it opens 10am–8pm Monday to Friday, 10am–2pm on Saturday, and stays closed on Sunday. Allow 20–45 minutes, and come on a weekday if you want the full day to browse."
+quickAnswer: Librería Rayuela is an independent bookshop at Calle Cárcer 1 in Málaga's historic centre (Distrito Centro), a short walk from the main sights and well rated by the people who find it. It opens 10am–8pm Monday to Friday, 10am–2pm on Saturday, and stays closed on Sunday. Allow 20–45 minutes, and come on a weekday if you want the full day to browse.
 faq:
-  - q: "Where exactly is Librería Rayuela in Málaga?"
-    a: "It's at Calle Cárcer 1, 29008 Málaga, in the Distrito Centro (the historic old town). You can walk there from the cathedral, Plaza de la Constitución or the Alameda Principal. Enter the full street address into your map app, because the lanes in the old town bend."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–8pm Monday to Friday with no afternoon closure, and 10am–2pm on Saturday. It is closed on Sunday. Hours can change, so check before you make a special trip, especially on a Saturday afternoon."
-  - q: "Does it sell books in English?"
-    a: "It's an independent bookshop in a Spanish city, so expect most of the stock to be in Spanish. Small shops change their stock often, so ask the staff whether they have anything in English or in other languages right now."
-  - q: "How long should I spend there?"
-    a: "Twenty minutes is enough for a quick browse. Allow about 45 minutes if you want recommendations from the staff. Most people combine it with the cathedral, the Picasso Museum or the Alcazaba, which are all within walking distance."
-  - q: "Is it a good place to buy a gift?"
-    a: "Yes. Spanish children's picture books and books by Málaga or Andalusian authors make good souvenirs. When you pay, ask \"¿Me lo envuelve para regalo?\" to have it gift-wrapped, which Spanish bookshops often do."
+  - q: Where exactly is Librería Rayuela in Málaga?
+    a: It's at Calle Cárcer 1, 29008 Málaga, in the Distrito Centro (the historic old town). You can walk there from the cathedral, Plaza de la Constitución or the Alameda Principal. Enter the full street address into your map app, because the lanes in the old town bend.
+  - q: What are the opening hours?
+    a: It opens 10am–8pm Monday to Friday with no afternoon closure, and 10am–2pm on Saturday. It is closed on Sunday. Hours can change, so check before you make a special trip, especially on a Saturday afternoon.
+  - q: Does it sell books in English?
+    a: It's an independent bookshop in a Spanish city, so expect most of the stock to be in Spanish. Small shops change their stock often, so ask the staff whether they have anything in English or in other languages right now.
+  - q: How long should I spend there?
+    a: Twenty minutes is enough for a quick browse. Allow about 45 minutes if you want recommendations from the staff. Most people combine it with the cathedral, the Picasso Museum or the Alcazaba, which are all within walking distance.
+  - q: Is it a good place to buy a gift?
+    a: Yes. Spanish children's picture books and books by Málaga or Andalusian authors make good souvenirs. When you pay, ask "¿Me lo envuelve para regalo?" to have it gift-wrapped, which Spanish bookshops often do.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
@@ -79,9 +79,9 @@ Ask the staff about specific titles, sections or events. In an independent shop,
 
 ## Fitting it around the clock
 
-The hours are the thing most likely to catch you out. At the moment, Rayuela opens 10am–8pm Monday to Friday and runs straight through. There's no afternoon shutdown, so it works well during the hot middle of the day when many people go indoors anyway.
+The hours are the thing most likely to catch you out. Rayuela opens 10am–8pm Monday to Friday and runs straight through. There's no afternoon shutdown, so it works well during the hot middle of the day when many people go indoors anyway.
 
-Saturday is short: currently 10am–2pm only. If Saturday is your one free day, come in the morning, because by mid-afternoon the door will be locked. Sunday it is closed. These times can change, so check Google or the shop's own channels before you make a special trip.
+Saturday is short: 10am–2pm only. If Saturday is your one free day, come in the morning, because by mid-afternoon the door will be locked. Sunday it is closed. These times can change, so check Google or the shop's own channels before you make a special trip.
 
 ## Getting to Calle Cárcer
 

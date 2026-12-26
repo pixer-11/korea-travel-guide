@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-cairo-tower
-srcHash: '134948476e04'
+srcHash: 'c62c8d249d82'
 title: 'Torre de El Cairo: guía de viaje (4.3★)'
 description: En la isla de Gezira, dentro del barrio de Zamalek, se alza la Torre de El Cairo, a pocos pasos de la estación de metro Ópera (Opera, Línea 2). Con una valoración de 4.3★ (30,762 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: A pocos pasos de la estación de metro Ópera (Opera, Línea 2) se alza la Torre de El Cairo, en la isla de Gezira, dentro del barrio de Zamalek. En lo alto cuenta con un mirador al aire libre y un restaurante giratorio desde los que se domina el Nilo. La cola del ascensor es más corta entre semana de 9am a 11am y los fines de semana de 9am–12pm. Conviene evitar los fines de semana de 4pm–11pm, cuando se registra la mayor afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la Torre de El Cairo?
     a: Calcule entre 45 minutos y una hora para pasar el control de seguridad, subir en ascensor y recorrer el mirador entero. Si piensa comer en el restaurante giratorio, reserve algo más de tiempo.
   - q: ¿Qué horario tiene la Torre de El Cairo?
-    a: Según Google, abre actualmente de 9am a 11pm, de lunes a domingo. En días festivos el horario puede variar, así que antes de una visita a última hora conviene consultar la información oficial.
+    a: Según Google, abre de 9am a 11pm, de lunes a domingo. En días festivos el horario puede variar, así que antes de una visita a última hora conviene consultar la información oficial.
 ---
 
 ## Un loto de hormigón sobre el Nilo
@@ -49,7 +49,7 @@ Lo que se alcanza a ver depende del aire de El Cairo. El polvo y la contaminaci�
 
 La espera, en cambio, depende de la cola del ascensor. La torre está más tranquila **entre semana de 9am a 11am** y **los fines de semana de 9am a 12pm**. Procure no llegar un fin de semana entre **las 4pm y las 11pm**: a esas horas acuden las familias cairotas para ver la puesta de sol y las luces de la ciudad, y la cola se alarga considerablemente.
 
-Según Google, el horario actual es de 9am a 11pm los siete días de la semana. Puede variar con motivo de festivos y eventos, por lo que conviene consultar la información oficial antes de ir a última hora de la tarde.
+Según Google, el horario es de 9am a 11pm los siete días de la semana. Puede variar con motivo de festivos y eventos, por lo que conviene consultar la información oficial antes de ir a última hora de la tarde.
 
 ## Taquilla y normas de cortesía en la cola
 

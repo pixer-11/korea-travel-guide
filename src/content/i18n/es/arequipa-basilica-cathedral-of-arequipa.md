@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: arequipa-basilica-cathedral-of-arequipa
-srcHash: 'f434599b3895'
+srcHash: 'd97a80d469ba'
 title: 'Basílica Catedral de Arequipa: guía de viaje (4.7★)'
 description: La Basílica Catedral de Arequipa ocupa todo el lado norte de la Plaza de Armas, en pleno centro histórico de la ciudad. Con 4.7★ (2,035 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: 'La Basílica Catedral de Arequipa ocupa todo el lado norte de la Plaza de Armas, en pleno centro histórico de la ciudad. Por ahora, el templo abre de 7:00–10:00 AM y de 5:00–6:00 PM, así que conviene organizar la visita dentro de esas franjas. El museo y el recorrido por la azotea tienen horarios propios: antes de ir, consúltelos en la entrada.'
+quickAnswer: 'La Basílica Catedral de Arequipa ocupa todo el lado norte de la Plaza de Armas, en pleno centro histórico de la ciudad. El templo abre de 7:00–10:00 AM y de 5:00–6:00 PM, así que conviene organizar la visita dentro de esas franjas. El museo y el recorrido por la azotea tienen horarios propios: antes de ir, consúltelos en la entrada.'
 faq:
   - q: ¿Qué horario tiene la Basílica Catedral de Arequipa?
-    a: Por ahora abre todos los días de 7:00–10:00 AM y de 5:00–6:00 PM. Como estos horarios dependen de las misas, pueden variar en días festivos; revise el aviso colocado en la puerta. El museo funciona con un horario aparte.
+    a: Abre todos los días de 7:00–10:00 AM y de 5:00–6:00 PM. Como estos horarios dependen de las misas, pueden variar en días festivos; revise el aviso colocado en la puerta. El museo funciona con un horario aparte.
   - q: ¿Dónde se encuentra exactamente?
     a: Ocupa todo el lado norte de la Plaza de Armas, en el centro de Arequipa. Se llega a pie desde cualquier punto del centro histórico, y el Monasterio de Santa Catalina queda a pocas cuadras hacia el norte.
   - q: ¿Cuánto tiempo hay que dedicarle?

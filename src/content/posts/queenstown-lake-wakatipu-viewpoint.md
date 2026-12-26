@@ -67,16 +67,16 @@ tags:
   - "night view"
 quickAnswer: "Lake Wakatipu Viewpoint in Queenstown is a free, open-air roadside lookout on Hensman Road, on the hill above town, with a wide view across the lake to Cecil Peak and Walter Peak. On weekends it's quietest between 7am and 8am. Try to avoid 10am–12pm and 2pm–8pm, when it's at its busiest."
 faq:
-  - q: "When is the quietest time to visit Lake Wakatipu Viewpoint?"
-    a: "On weekends it's typically quietest between 7am and 8am. The busiest weekend periods are 10am–12pm and 2pm–8pm, so arrive early if you want a clear spot."
-  - q: "Where exactly is it and how do I get there?"
-    a: "It's at 76/92 Hensman Road, a residential street on the hill above Queenstown. Driving is easiest. The streets are steep and narrow, so park legally and keep driveways clear."
-  - q: "Is it open at night?"
-    a: "Google currently lists it as open 24 hours, since it's a spot on a public road. Please keep noise down, because people live in the houses around you."
-  - q: "How long should I spend there?"
-    a: "Most visitors stay 10–20 minutes. That's long enough to take in Cecil Peak and Walter Peak and spot boats crossing the lake. It works well as a stop on the way to somewhere else in town."
-  - q: "What else is nearby?"
-    a: "You can combine it with the Skyline Gondola on Bob's Peak for a higher view of the lake, a walk in Queenstown Gardens, or the longer Queenstown Hill Time Walk."
+  - q: When is the quietest time to visit Lake Wakatipu Viewpoint?
+    a: On weekends it's typically quietest between 7am and 8am. The busiest weekend periods are 10am–12pm and 2pm–8pm, so arrive early if you want a clear spot.
+  - q: Where exactly is it and how do I get there?
+    a: It's at 76/92 Hensman Road, a residential street on the hill above Queenstown. Driving is easiest. The streets are steep and narrow, so park legally and keep driveways clear.
+  - q: Is it open at night?
+    a: Google lists it as open 24 hours, since it's a spot on a public road. Please keep noise down, because people live in the houses around you.
+  - q: How long should I spend there?
+    a: Most visitors stay 10–20 minutes. That's long enough to take in Cecil Peak and Walter Peak and spot boats crossing the lake. It works well as a stop on the way to somewhere else in town.
+  - q: What else is nearby?
+    a: You can combine it with the Skyline Gondola on Bob's Peak for a higher view of the lake, a walk in Queenstown Gardens, or the longer Queenstown Hill Time Walk.
 aiGenerated: true
 draft: false
 ---

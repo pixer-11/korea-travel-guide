@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: astana-astana-opera
-srcHash: '2564bdd42cf5'
+srcHash: '33499002c0ae'
 title: 'Ópera de Astaná: guía de viaje (4.8★)'
 description: En la Margen Izquierda de Astaná, en Dinmukhamed Qonayev St 1, se alza la Ópera de Astaná (Astana Opera), que se disfruta mejor con una entrada para una función de noche reservada con antelación en su web oficial. 4.8★ (3,195 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En la Margen Izquierda de Astaná, en Dinmukhamed Qonayev St 1, se alza la Ópera de Astaná (Astana Opera). La mejor forma de conocerla es asistir a una función de noche, con la entrada reservada de antemano en la web oficial del teatro. Según la información actual, el edificio abre de 10am–7pm. Conviene evitar las tardes de fin de semana entre las 2pm y las 7pm, ya que se prevé que sean las horas de mayor afluencia.
+quickAnswer: En la Margen Izquierda de Astaná, en Dinmukhamed Qonayev St 1, se alza la Ópera de Astaná (Astana Opera). La mejor forma de conocerla es asistir a una función de noche, con la entrada reservada de antemano en la web oficial del teatro. Según la información publicada, el edificio abre de 10am–7pm. Conviene evitar las tardes de fin de semana entre las 2pm y las 7pm, ya que se prevé que sean las horas de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Ópera de Astaná?
     a: 'No hay previsiones sobre las horas de menor afluencia, pero sí está claro cuándo hay más gente: las tardes de fin de semana, de 2pm a 7pm. Si desea una visita diurna más sosegada, acuda entre semana o fuera de esa franja.'
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información actual, el edificio abre de 10am–7pm, aunque este horario puede variar a lo largo de la temporada. Las funciones de noche terminan más tarde; la hora de comienzo figura en su entrada.
+    a: Según la información publicada, el edificio abre de 10am–7pm, aunque este horario puede variar a lo largo de la temporada. Las funciones de noche terminan más tarde; la hora de comienzo figura en su entrada.
   - q: ¿Cómo se consiguen las entradas?
     a: A través de la web oficial de la Ópera de Astaná, donde se publican los precios vigentes y el calendario de la temporada. Para los ballets más solicitados, conviene reservar con tiempo.
   - q: ¿Hay que seguir alguna norma de vestimenta?
@@ -45,7 +45,7 @@ En la Ópera de Astaná rige el protocolo teatral postsoviético, y respetarlo h
 - **Teléfonos:** fotografiar el vestíbulo es lo normal. Durante la función, en cambio, no se permite hacer fotos ni grabar.
 - **Idioma:** el personal habla ruso y kazajo. Tenga a mano la entrada electrónica en el móvil.
 
-Según la información actual, el edificio abre de 10am–7pm, aunque el horario puede cambiar a lo largo de la temporada. Esta franja corresponde a la taquilla y a las visitas guiadas. Las funciones de noche terminan más tarde, así que compruebe en su entrada la hora de inicio. Si piensa visitar el edificio de día, evite las tardes de fin de semana de 2pm a 7pm, cuando se prevé la mayor afluencia.
+Según la información publicada, el edificio abre de 10am–7pm, aunque el horario puede cambiar a lo largo de la temporada. Esta franja corresponde a la taquilla y a las visitas guiadas. Las funciones de noche terminan más tarde, así que compruebe en su entrada la hora de inicio. Si piensa visitar el edificio de día, evite las tardes de fin de semana de 2pm a 7pm, cuando se prevé la mayor afluencia.
 
 ## Cómo llegar y moverse
 

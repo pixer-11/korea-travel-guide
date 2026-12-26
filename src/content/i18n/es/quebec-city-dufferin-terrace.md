@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: quebec-city-dufferin-terrace
-srcHash: 'a5dc7a79e7a4'
+srcHash: '07fa73fac907'
 title: 'Terraza Dufferin: guía de viaje de la ciudad de Quebec (4.8★)'
 description: 'En el Viejo Quebec, la Terraza Dufferin es un largo paseo de madera que bordea el acantilado, pasa junto al Château Frontenac y se asoma al río San Lorenzo. 4.8★ (2,565 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el Viejo Quebec (Vieux-Québec), la Terraza Dufferin es un largo paseo de madera que bordea el acantilado, pasa junto al Château Frontenac y se asoma al río San Lorenzo. Según la información actual, permanece abierta las 24 horas y recorrerla es gratis. Calcule entre 30 y 60 minutos. Si quiere evitar las aglomeraciones, no vaya los fines de semana entre las 12pm y las 10pm, que es cuando suele haber más gente.
+quickAnswer: En el Viejo Quebec (Vieux-Québec), la Terraza Dufferin es un largo paseo de madera que bordea el acantilado, pasa junto al Château Frontenac y se asoma al río San Lorenzo. Según la información publicada, permanece abierta las 24 horas y recorrerla es gratis. Calcule entre 30 y 60 minutos. Si quiere evitar las aglomeraciones, no vaya los fines de semana entre las 12pm y las 10pm, que es cuando suele haber más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Terraza Dufferin?
     a: Las previsiones no señalan ninguna franja tranquila concreta, pero sí indican que los fines de semana de 12pm a 10pm hay más gente. Para encontrar más sitio junto a la barandilla, vaya un fin de semana por la mañana antes del mediodía o cualquier día laborable.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la Terraza Dufferin?
     a: El paseo de madera en sí requiere entre 30 y 60 minutos. Si sigue hacia el sur por el Paseo de los Gobernadores en dirección a las Llanuras de Abraham, añada una hora o más.
   - q: ¿Está abierta la Terraza Dufferin por la noche?
-    a: Según la información actual, abre las 24 horas. Al anochecer se ilumina el Château Frontenac y, al otro lado del río, se ven las luces de Lévis.
+    a: Según la información publicada, abre las 24 horas. Al anochecer se ilumina el Château Frontenac y, al otro lado del río, se ven las luces de Lévis.
   - q: ¿Qué se puede hacer en la Terraza Dufferin en invierno?
     a: Cerca del extremo del Château Frontenac se instala un tobogán por el que bajan trineos de madera sobre una pista helada. Como las fechas dependen de las condiciones, compruébelas antes de ir y lleve botas con buen agarre, porque las tablas pueden estar heladas.
 ---
@@ -54,7 +54,7 @@ En invierno, la terraza se transforma. Cerca del extremo del Château se monta u
 
 No se trata de un rincón tranquilo, sino de un lugar emblemático muy conocido, y las previsiones dejan claro cuándo conviene evitarlo. Procure no presentarse un fin de semana entre las 12pm y las 10pm. Es entonces cuando suele haber más afluencia: los grupos organizados, los músicos callejeros y la cola del funicular se disputan las mismas tablas.
 
-Como, según la información actual, la terraza abre las 24 horas, hay alternativas fuera de esa franja. La opción más evidente es un fin de semana por la mañana, antes del mediodía. Los días laborables también suelen ser más llevaderos, aunque las previsiones no indican para ellos ninguna hora tranquila en concreto. Al caer la noche, el Château se ilumina y, al otro lado del agua, se encienden las luces de Lévis.
+Como, según la información publicada, la terraza abre las 24 horas, hay alternativas fuera de esa franja. La opción más evidente es un fin de semana por la mañana, antes del mediodía. Los días laborables también suelen ser más llevaderos, aunque las previsiones no indican para ellos ninguna hora tranquila en concreto. Al caer la noche, el Château se ilumina y, al otro lado del agua, se encienden las luces de Lévis.
 
 ## La terraza al estilo quebequés
 

@@ -40,18 +40,18 @@ place:
 tags:
   - "victoria"
   - "old quarter"
-quickAnswer: "Fan Tan Alley is a brick-walled passage in Victoria's Chinatown, linking Fisgard Street to Pandora Avenue, and it's often called the narrowest street in Canada. You can walk it in two minutes, but plan 20–30 minutes to browse the small shops tucked into its walls. It's currently listed as open 8am–8pm, except Wednesdays when it opens at 10am."
+quickAnswer: Fan Tan Alley is a brick-walled passage in Victoria's Chinatown, linking Fisgard Street to Pandora Avenue, and it's often called the narrowest street in Canada. You can walk it in two minutes, but plan 20–30 minutes to browse the small shops tucked into its walls. It's listed as open 8am–8pm, except Wednesdays when it opens at 10am.
 faq:
-  - q: "Where exactly is Fan Tan Alley?"
-    a: "It's in Victoria's Chinatown, running between Fisgard Street and Pandora Avenue, with an address of 2 Fan Tan Alley. It's roughly a 10–15 minute walk north of the Inner Harbour along Government Street."
-  - q: "When is Fan Tan Alley open?"
-    a: "It's currently listed as open 8am–8pm Monday, Tuesday and Thursday through Sunday, and 10am–8pm on Wednesdays. Hours can change, so check before an early or late visit. Individual shops set their own times."
-  - q: "How long do I need there?"
-    a: "About 10 minutes to walk it end to end and back, or 20–30 minutes to browse the shops. Add an hour if you're combining it with Chinatown and Market Square."
-  - q: "Is it accessible with a stroller or wheelchair?"
-    a: "It can be difficult. The narrowest point is barely wider than one person and the paving is uneven. Look down the alley from the Fisgard Street end first to judge whether it will work for you."
-  - q: "What else is nearby?"
-    a: "The Gate of Harmonious Interest on Fisgard Street, the shops and bakeries of Chinatown, Market Square just off the Pandora end, and Lower Johnson Street's boutiques are all within a few minutes' walk."
+  - q: Where exactly is Fan Tan Alley?
+    a: It's in Victoria's Chinatown, running between Fisgard Street and Pandora Avenue, with an address of 2 Fan Tan Alley. It's roughly a 10–15 minute walk north of the Inner Harbour along Government Street.
+  - q: When is Fan Tan Alley open?
+    a: It's listed as open 8am–8pm Monday, Tuesday and Thursday through Sunday, and 10am–8pm on Wednesdays. Hours can change, so check before an early or late visit. Individual shops set their own times.
+  - q: How long do I need there?
+    a: About 10 minutes to walk it end to end and back, or 20–30 minutes to browse the shops. Add an hour if you're combining it with Chinatown and Market Square.
+  - q: Is it accessible with a stroller or wheelchair?
+    a: It can be difficult. The narrowest point is barely wider than one person and the paving is uneven. Look down the alley from the Fisgard Street end first to judge whether it will work for you.
+  - q: What else is nearby?
+    a: The Gate of Harmonious Interest on Fisgard Street, the shops and bakeries of Chinatown, Market Square just off the Pandora end, and Lower Johnson Street's boutiques are all within a few minutes' walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

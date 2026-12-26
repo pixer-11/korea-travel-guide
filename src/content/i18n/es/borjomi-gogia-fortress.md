@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: borjomi-gogia-fortress
-srcHash: 'acc8ea70db0d'
+srcHash: 'ddd509ee12b4'
 title: 'Fortaleza de Gogia: guía de viaje de Borjomi (4.5★)'
 description: 'Sobre una colina de Borjomi (Georgia) se alzan las ruinas medievales de la Fortaleza de Gogia, a las que se sube a pie desde la calle Giorgi Saakadze. Valoración de 4.5★ (262 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de una colina sobre Borjomi (Georgia) se conservan las ruinas medievales de la Fortaleza de Gogia, a las que se llega a pie desde la calle Giorgi Saakadze. Según Google, el recinto está abierto 24 horas. Allí arriba le esperan murallas de piedra y una vista panorámica de la ciudad y del valle del Mtkvari. Calcule entre 1 y 2 horas para la ida y la vuelta. Suba de día, con agua y un calzado adecuado, e introduzca el código plus R9RG+HH7 en su aplicación de mapas.
@@ -43,7 +43,7 @@ Entre la subida, una vuelta tranquila por las ruinas y el regreso, la mayoría d
 
 ## El mejor momento para subir
 
-Google indica actualmente que el recinto está abierto 24 horas. En la práctica, eso solo significa que son unas ruinas sin verja. Aquí lo que importa no es el horario, sino la luz y el tiempo.
+Google indica que el recinto está abierto 24 horas. En la práctica, eso solo significa que son unas ruinas sin verja. Aquí lo que importa no es el horario, sino la luz y el tiempo.
 
 A primera hora de la mañana y al final de la tarde la subida resulta más llevadera: la ladera no está achicharrada por el sol del mediodía y la luz rasante realza la textura de la piedra. Entre finales de la primavera y principios del otoño encontrará senderos secos y laderas verdes. En invierno, la nieve y el hielo pueden hacer traicionero el último tramo, así que evalúe el terreno ese mismo día y no se arriesgue.
 

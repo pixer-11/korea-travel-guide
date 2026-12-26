@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: victoria-craigdarroch-castle
-srcHash: 'ab20dde87df0'
+srcHash: 'af0ddbc12d8e'
 title: 'Castillo de Craigdarroch: guía de viaje de Victoria (4.5★)'
 description: En el barrio de Rockland, en Victoria, se alza el castillo de Craigdarroch, una mansión victoriana que el magnate del carbón Robert Dunsmuir mandó construir entre 1887 y 1890 y que hoy se recorre por libre. Con una valoración de 4.5★ (6,779 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos prácticos.
-quickAnswer: En el barrio de Rockland, en Victoria, se alza el castillo de Craigdarroch, una mansión victoriana que el magnate del carbón Robert Dunsmuir mandó construir entre 1887 y 1890 y que hoy se recorre por libre. Actualmente abre de miércoles a domingo, de 10am a 4:30pm, y cierra lunes y martes. Los fines de semana hay mucha gente durante toda la jornada, de 10am a 4pm, así que conviene ir de miércoles a viernes siempre que sea posible. Calcule unos 90 minutos para la visita.
+quickAnswer: En el barrio de Rockland, en Victoria, se alza el castillo de Craigdarroch, una mansión victoriana que el magnate del carbón Robert Dunsmuir mandó construir entre 1887 y 1890 y que hoy se recorre por libre. Abre de miércoles a domingo, de 10am a 4:30pm, y cierra lunes y martes. Los fines de semana hay mucha gente durante toda la jornada, de 10am a 4pm, así que conviene ir de miércoles a viernes siempre que sea posible. Calcule unos 90 minutos para la visita.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el castillo de Craigdarroch?
-    a: Los fines de semana hay mucha gente durante toda la jornada, de 10am a 4pm, así que, si puede, evite el sábado y el domingo y vaya de miércoles a viernes. Actualmente el castillo cierra los lunes y los martes.
+    a: Los fines de semana hay mucha gente durante toda la jornada, de 10am a 4pm, así que, si puede, evite el sábado y el domingo y vaya de miércoles a viernes. El castillo cierra los lunes y los martes.
   - q: ¿Cuánto dura la visita?
     a: La mayoría de los visitantes necesita entre 60 y 90 minutos para completar el recorrido libre por las cuatro plantas y subir a la torre. Llegue con bastante antelación al cierre de las 4:30pm para no tener que ver deprisa las estancias superiores.
   - q: ¿Cómo se llega al castillo de Craigdarroch desde el centro de Victoria?
@@ -52,7 +52,7 @@ Por Fort Street pasan varias líneas de autobús de BC Transit. Bájese cerca de
 La visita es libre y sigue un itinerario fijo por unas estancias pensadas para una sola familia, no para varios cientos de visitantes. Los pasillos se estrechan y en las escaleras se forman tapones. En una tarde concurrida avanzará a paso lento, así que deje pasar a los grupos más pausados en algún rellano.
 
 - **Elija bien el día.** La mayor afluencia se concentra los fines de semana de 10am a 4pm, es decir, casi todo el horario de apertura. Lo más recomendable es ir de miércoles a viernes.
-- **Tenga en cuenta los días de cierre.** Por ahora cierra los lunes y los martes. Como el horario varía a lo largo del año, consulte en el sitio oficial el calendario del mes en curso.
+- **Tenga en cuenta los días de cierre.** Cierra los lunes y los martes. Como el horario varía a lo largo del año, consulte en el sitio oficial el calendario del mes en curso.
 - **Resuelva antes las entradas.** El precio vigente figura en el sitio web oficial y en la entrada. Reservar con antelación ahorra tiempo en la puerta cuando hay mucha gente.
 - **Llegue temprano.** El último acceso es anterior al cierre de las 4:30pm. Si llega al final de la jornada, tendrá que ver deprisa las plantas superiores, y la torre es lo mejor de todo.
 - **Mire hacia arriba y hacia abajo.** Algunos de los detalles más exquisitos están en los techos, en los pilares de las barandillas y en las ventanas de los rellanos.

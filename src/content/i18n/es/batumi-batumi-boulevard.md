@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: batumi-batumi-boulevard
-srcHash: 'c2043db936b9'
+srcHash: '546119c438da'
 title: 'Bulevar de Batumi: guía de viaje (4.8★)'
 description: El Bulevar de Batumi es el largo parque que bordea la orilla del mar Negro en Batumi. Con una valoración de 4.8★ (15,643 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Bulevar de Batumi es el largo parque que bordea la orilla del mar Negro en Batumi. Arranca en el casco antiguo, cerca de la calle Nikoloz Baratashvili, y se prolonga más allá de la Torre del Alfabeto y de la escultura de Alí y Nino. Las horas más tranquilas suelen ser de 7am a 9am entre semana y de 7am a 10am los fines de semana. Conviene evitar las horas centrales del día durante el fin de semana, porque es cuando los paseos se llenan por completo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Bulevar de Batumi?
     a: Las horas más tranquilas suelen ser de 7am a 9am entre semana y de 7am a 10am los fines de semana. Evite las horas centrales del día durante el fin de semana, cuando normalmente registra la mayor afluencia.
   - q: ¿El Bulevar de Batumi está abierto por la noche?
-    a: Según Google, el parque está abierto actualmente las 24 horas. Las cafeterías y los bares del recorrido tienen sus propios horarios, así que conviene consultarlos aparte. La zona del puerto, donde se encuentran la escultura de Alí y Nino y la Torre del Alfabeto, está iluminada de noche.
+    a: Según Google, el parque está abierto las 24 horas. Las cafeterías y los bares del recorrido tienen sus propios horarios, así que conviene consultarlos aparte. La zona del puerto, donde se encuentran la escultura de Alí y Nino y la Torre del Alfabeto, está iluminada de noche.
   - q: ¿Cuánto se tarda en recorrer a pie el Bulevar de Batumi?
     a: El bulevar mide unos siete kilómetros, de modo que recorrerlo entero en un solo sentido lleva un par de horas. Para el Bulevar Viejo y la zona del puerto bastan dos o tres horas. Las bicicletas públicas permiten cubrirlo más deprisa.
   - q: ¿Se puede nadar en la playa del Bulevar de Batumi?
@@ -65,7 +65,7 @@ Algunas costumbres le facilitarán la visita:
 - **Consulte los precios antes de sentarse.** Las cartas del paseo marítimo resultan algo más caras que las de los locales situados unas calles más adentro, así que eche un vistazo al menú primero.
 - **Alquile una bicicleta** en las estaciones municipales de bicicletas públicas repartidas por el recorrido si quiere cubrirlo entero.
 
-Según Google, el parque está abierto actualmente las 24 horas del día. Las cafeterías y los bares del recorrido tienen sus propios horarios, de modo que compruebe los de aquellos que piense visitar.
+Según Google, el parque está abierto las 24 horas del día. Las cafeterías y los bares del recorrido tienen sus propios horarios, de modo que compruebe los de aquellos que piense visitar.
 
 ## Cómo llegar y cómo recorrerlo
 

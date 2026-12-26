@@ -26,12 +26,12 @@ place:
 tags:
   - batumi
   - hidden gem
-quickAnswer: Fountain in Batumi, Georgia, is a small, under-the-radar spot on a pedestrian path. The quickest way to find it is to put its plus code, JHFV+RR6, into your maps app. Google currently lists it as open 24 hours, so you can make it a short stop on any walk through the city, morning or late evening.
+quickAnswer: Fountain in Batumi, Georgia, is a small, under-the-radar spot on a pedestrian path. The quickest way to find it is to put its plus code, JHFV+RR6, into your maps app. Google lists it as open 24 hours, so you can make it a short stop on any walk through the city, morning or late evening.
 faq:
   - q: How do I find the Fountain in Batumi?
     a: Enter the plus code JHFV+RR6 into Google Maps. It's on a pedestrian path with no street number, so the code works far better than an address, whether you're walking or giving directions to a Bolt or Yandex Go driver.
   - q: Is the Fountain open at night?
-    a: Google currently lists it as open 24 hours because it's an outdoor public space. The water itself may be switched off at some hours or in some seasons, so it may not be running at night.
+    a: Google lists it as open 24 hours because it's an outdoor public space. The water itself may be switched off at some hours or in some seasons, so it may not be running at night.
   - q: How long should I spend there?
     a: About 15–30 minutes. It works best as a short stop during a longer walk through central Batumi or along the seafront.
   - q: What is the best time of year to visit?
@@ -69,7 +69,7 @@ Count on 15–30 minutes there. It's a pause on a walk, not an attraction that f
 
 ## Timing your stop
 
-Right now Google lists it as open 24 hours every day. That reflects an outdoor public space with no gate. It doesn't promise the water is running at every hour. Public fountains are often switched off overnight, in cold months or for maintenance, so treat a dry basin as a possibility.
+Google lists it as open 24 hours every day. That reflects an outdoor public space with no gate. It doesn't promise the water is running at every hour. Public fountains are often switched off overnight, in cold months or for maintenance, so treat a dry basin as a possibility.
 
 Batumi's climate shapes the visit more than any timetable does. Summers are hot and humid, and a shaded path near moving water is at its best in the early morning or after sunset. Autumn brings heavy rain on the Adjara coast, so pack a light shell from September onward. Winter is mild but damp, and the city empties out after the beach season.
 

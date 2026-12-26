@@ -65,37 +65,18 @@ place:
 tags:
   - luxor
   - Temple of Hatshepsut
-quickAnswer: >-
-  The Mortuary Temple of Hatshepsut stands at Deir el-Bahari on Luxor's West
-  Bank, three stacked colonnaded terraces built against a sheer limestone cliff.
-  It currently opens 6am–5pm. It's calmest 7am–9am and 4pm–5pm on weekdays, so
-  avoid weekends between 9am and 2pm, when the tour groups arrive.
+quickAnswer: The Mortuary Temple of Hatshepsut stands at Deir el-Bahari on Luxor's West Bank, three stacked colonnaded terraces built against a sheer limestone cliff. It opens 6am–5pm. It's calmest 7am–9am and 4pm–5pm on weekdays, so avoid weekends between 9am and 2pm, when the tour groups arrive.
 faq:
   - q: When is the quietest time to visit the Mortuary Temple of Hatshepsut?
-    a: >-
-      On weekdays it's calmest 7am–9am and 4pm–5pm. At weekends it's calmest
-      7am–8am and 4pm–5pm. Avoid weekends between 9am and 2pm, which is the
-      busiest stretch.
+    a: On weekdays it's calmest 7am–9am and 4pm–5pm. At weekends it's calmest 7am–8am and 4pm–5pm. Avoid weekends between 9am and 2pm, which is the busiest stretch.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 6am–5pm every day of the week. West Bank sites
-      change their hours through the year, so check the official Ministry of
-      Tourism and Antiquities site before you go.
+    a: It opens 6am–5pm every day of the week. West Bank sites change their hours through the year, so check the official Ministry of Tourism and Antiquities site before you go.
   - q: How do I get there from central Luxor?
-    a: >-
-      Cross to the West Bank by public ferry or motorboat and take a taxi from
-      there, or drive over the Luxor Bridge south of town. The temple is at Deir
-      el-Bahari in the Al Qarna area.
+    a: Cross to the West Bank by public ferry or motorboat and take a taxi from there, or drive over the Luxor Bridge south of town. The temple is at Deir el-Bahari in the Al Qarna area.
   - q: How long should I spend there?
-    a: >-
-      About 1–1.5 hours covers all three terraces and the Hathor and Anubis
-      chapels. Add time if you plan to walk the hill path to the Valley of the
-      Kings.
+    a: About 1–1.5 hours covers all three terraces and the Hathor and Anubis chapels. Add time if you plan to walk the hill path to the Valley of the Kings.
   - q: What else is nearby?
-    a: >-
-      The Valley of the Kings is just over the ridge. Mentuhotep II's ruined
-      temple sits next door, and the Colossi of Memnon are on the road back
-      toward the river.
+    a: The Valley of the Kings is just over the ridge. Mentuhotep II's ruined temple sits next door, and the Colossi of Memnon are on the road back toward the river.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-11'

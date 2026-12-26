@@ -54,18 +54,18 @@ place:
 tags:
   - "vancouver"
   - "museum"
-quickAnswer: "The Museum of Anthropology at UBC sits on the University of British Columbia campus at Point Grey, on Vancouver's far west side. It is best known for Arthur Erickson's concrete-and-glass Great Hall of Northwest Coast poles. Arrive at 10am–11am, the calmest hour on any day it opens, and avoid weekends from 1pm–4pm. Plan on 2–3 hours, and note that it is currently closed on Mondays."
+quickAnswer: The Museum of Anthropology at UBC sits on the University of British Columbia campus at Point Grey, on Vancouver's far west side. It is best known for Arthur Erickson's concrete-and-glass Great Hall of Northwest Coast poles. Arrive at 10am–11am, the calmest hour on any day it opens, and avoid weekends from 1pm–4pm. Plan on 2–3 hours, and note that it is closed on Mondays.
 faq:
-  - q: "When is the quietest time to visit the Museum of Anthropology?"
-    a: "10am–11am is the quietest hour on both weekdays and weekends. On Thursdays, when it currently stays open until 9pm, 5pm–6pm is also calm. Avoid weekends from 1pm–4pm, the busiest stretch."
-  - q: "How do I get to the Museum of Anthropology by transit?"
-    a: "Take the 99 B-Line, R4, 4, 14 or 44 to the UBC Exchange. From there it is about a 15-minute walk north across campus to 6393 NW Marine Drive."
-  - q: "Is the museum open on Mondays?"
-    a: "Not at the moment: Google currently lists it as closed on Mondays. It opens 10am–5pm on other days and until 9pm on Thursdays. Hours change through the year, so check the official site before you go."
-  - q: "How long should I spend there?"
-    a: "Allow 2–3 hours for the Great Hall, the Bill Reid Rotunda, the Multiversity Galleries and the outdoor poles and houses. Add more time if you are walking on to Nitobe Memorial Garden or down to Wreck Beach."
-  - q: "What else is nearby on the UBC campus?"
-    a: "Nitobe Memorial Garden, the UBC Botanical Garden, the Beaty Biodiversity Museum, the Pacific Spirit Regional Park trails and the stairs down to Wreck Beach are all within easy reach."
+  - q: When is the quietest time to visit the Museum of Anthropology?
+    a: 10am–11am is the quietest hour on both weekdays and weekends. On Thursdays, when it stays open until 9pm, 5pm–6pm is also calm. Avoid weekends from 1pm–4pm, the busiest stretch.
+  - q: How do I get to the Museum of Anthropology by transit?
+    a: Take the 99 B-Line, R4, 4, 14 or 44 to the UBC Exchange. From there it is about a 15-minute walk north across campus to 6393 NW Marine Drive.
+  - q: Is the museum open on Mondays?
+    a: 'Not at the moment: Google currently lists it as closed on Mondays. It opens 10am–5pm on other days and until 9pm on Thursdays. Hours change through the year, so check the official site before you go.'
+  - q: How long should I spend there?
+    a: Allow 2–3 hours for the Great Hall, the Bill Reid Rotunda, the Multiversity Galleries and the outdoor poles and houses. Add more time if you are walking on to Nitobe Memorial Garden or down to Wreck Beach.
+  - q: What else is nearby on the UBC campus?
+    a: Nitobe Memorial Garden, the UBC Botanical Garden, the Beaty Biodiversity Museum, the Pacific Spirit Regional Park trails and the stairs down to Wreck Beach are all within easy reach.
 aiGenerated: true
 draft: false
 ---
@@ -104,10 +104,10 @@ Nitobe Memorial Garden is a short walk along NW Marine Drive. The UBC Botanical 
 This place is very popular, so getting the room to yourself comes down to timing.
 
 - **Any day it opens:** 10am–11am is the quietest hour.
-- **Thursdays:** it currently stays open until 9pm, and 5pm–6pm is another calm window.
+- **Thursdays:** it stays open until 9pm, and 5pm–6pm is another calm window.
 - **Weekends:** avoid 1pm–4pm, when the galleries are at their fullest.
 
-At the moment it is closed on Mondays. It opens 10am–5pm on other days, with the late Thursday close. Museum hours change through the year and on holidays, so check the official site for this month's schedule. Ticket prices are posted there too.
+It is closed on Mondays. It opens 10am–5pm on other days, with the late Thursday close. Museum hours change through the year and on holidays, so check the official site for this month's schedule. Ticket prices are posted there too.
 
 Many objects here are cultural belongings of living communities, not relics. Some displays restrict photography, so read the signs at each case. Don't use flash. In the Multiversity drawers, open them gently and close each one before you open the next.
 

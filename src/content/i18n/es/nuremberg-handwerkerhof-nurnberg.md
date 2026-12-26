@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: nuremberg-handwerkerhof-nurnberg
-srcHash: 'b32ec2343f07'
+srcHash: 'cf683de3dd02'
 title: 'Handwerkerhof de Núremberg: guía de viaje (4.6★)'
 description: 'El Handwerkerhof es un patio artesanal amurallado del casco antiguo de Núremberg, situado en Königstraße 82, tras la puerta de Königstor y justo enfrente de la estación central (Hauptbahnhof). Tiene una valoración de 4.6★ (6,906 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Handwerkerhof es un patio artesanal amurallado del casco antiguo de Núremberg. Se encuentra en Königstraße 82, tras la puerta de Königstor, justo enfrente de la estación central (Hauptbahnhof). Calcule entre 30 y 60 minutos para recorrer sus tiendas de pan de jengibre, peltre y vidrio, y para tomar un plato de salchichas de Núremberg (Nürnberger Rostbratwurst). Actualmente abre de lunes a sábado de 8am a 10pm, y los domingos de 10am a 8pm.
+quickAnswer: El Handwerkerhof es un patio artesanal amurallado del casco antiguo de Núremberg. Se encuentra en Königstraße 82, tras la puerta de Königstor, justo enfrente de la estación central (Hauptbahnhof). Calcule entre 30 y 60 minutos para recorrer sus tiendas de pan de jengibre, peltre y vidrio, y para tomar un plato de salchichas de Núremberg (Nürnberger Rostbratwurst). Abre de lunes a sábado de 8am a 10pm, y los domingos de 10am a 8pm.
 faq:
   - q: ¿Cómo se llega al Handwerkerhof de Núremberg?
     a: Diríjase a la estación central, Nürnberg Hauptbahnhof, donde paran las líneas de metro U1, U2 y U3 y los trenes regionales. Desde allí, tome el paso subterráneo hacia Königstor. El patio está nada más cruzar la puerta, en Königstraße 82, a un par de minutos a pie.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de lunes a sábado de 8am a 10pm, y los domingos de 10am a 8pm. Cada tienda establece su propio horario, que puede variar según la temporada y en días festivos, así que conviene comprobarlo antes de ir.
+    a: Abre de lunes a sábado de 8am a 10pm, y los domingos de 10am a 8pm. Cada tienda establece su propio horario, que puede variar según la temporada y en días festivos, así que conviene comprobarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Entre 30 y 60 minutos bastan para recorrer las tiendas. Si piensa sentarse a comer un plato de Rostbratwurst, reserve algo más de tiempo.
   - q: ¿Es medieval el Handwerkerhof?
@@ -50,7 +50,7 @@ Desde el patio, la Königstraße sube hacia el norte en dirección al casco anti
 
 ## Cómo esquivar a las multitudes de la estación
 
-El patio se llena precisamente por su cercanía a la estación. Muchas visitas guiadas y excursionistas recién bajados del tren lo convierten en su primera parada. Llegar a primera hora suele permitir adelantarse a los grupos; actualmente abre a las 8am de lunes a sábado. Los domingos abre más tarde y cierra antes, de 10am a 8pm.
+El patio se llena precisamente por su cercanía a la estación. Muchas visitas guiadas y excursionistas recién bajados del tren lo convierten en su primera parada. Llegar a primera hora suele permitir adelantarse a los grupos; abre a las 8am de lunes a sábado. Los domingos abre más tarde y cierra antes, de 10am a 8pm.
 
 Cómo llegar: las líneas de metro U1, U2 y U3, así como todos los trenes regionales, paran en **Nürnberg Hauptbahnhof**. Siga el paso subterráneo en dirección a Königstor y Altstadt; la entrada del patio está nada más cruzar la puerta.
 

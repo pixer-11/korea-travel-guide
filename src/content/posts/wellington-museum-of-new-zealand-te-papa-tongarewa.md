@@ -40,18 +40,18 @@ place:
 tags:
   - "wellington"
   - "Te Papa Tongarewa"
-quickAnswer: "The Museum of New Zealand Te Papa Tongarewa sits on the Wellington waterfront at 55 Cable Street, Te Aro, about a 15-minute flat walk from Wellington Railway Station. It currently opens 10am–6pm. Give it three to four hours for the colossal squid, the Rongomaraeroa marae and the Toi Art galleries, and check the official site for this month's hours and any charges."
+quickAnswer: The Museum of New Zealand Te Papa Tongarewa sits on the Wellington waterfront at 55 Cable Street, Te Aro, about a 15-minute flat walk from Wellington Railway Station. It opens 10am–6pm. Give it three to four hours for the colossal squid, the Rongomaraeroa marae and the Toi Art galleries, and check the official site for this month's hours and any charges.
 faq:
-  - q: "How long do I need at Te Papa?"
-    a: "Three to four hours covers Te Taiao Nature, the Rongomaraeroa marae and Toi Art. With only two hours, focus on the colossal squid and the marae."
-  - q: "How do I get to Te Papa from Wellington Railway Station?"
-    a: "It's about a 15-minute flat walk south along the waterfront past Queens Wharf to 55 Cable Street. Buses on Courtenay Place stop a block away."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–6pm. Hours change around holidays and events, so check the official Te Papa website before you go."
-  - q: "Is there anything to know about visiting the marae?"
-    a: "Yes. Take your shoes off before entering the carved meeting house, keep your voice low, and follow any photography signs. Hosts on the floor can explain protocol."
-  - q: "What's near Te Papa?"
-    a: "Oriental Bay beach and Cuba Street are each about 10 minutes' walk away. Wellington Museum is on Queens Wharf, and the Cable Car leaves from Lambton Quay."
+  - q: How long do I need at Te Papa?
+    a: Three to four hours covers Te Taiao Nature, the Rongomaraeroa marae and Toi Art. With only two hours, focus on the colossal squid and the marae.
+  - q: How do I get to Te Papa from Wellington Railway Station?
+    a: It's about a 15-minute flat walk south along the waterfront past Queens Wharf to 55 Cable Street. Buses on Courtenay Place stop a block away.
+  - q: What are the opening hours?
+    a: It opens 10am–6pm. Hours change around holidays and events, so check the official Te Papa website before you go.
+  - q: Is there anything to know about visiting the marae?
+    a: Yes. Take your shoes off before entering the carved meeting house, keep your voice low, and follow any photography signs. Hosts on the floor can explain protocol.
+  - q: What's near Te Papa?
+    a: Oriental Bay beach and Cuba Street are each about 10 minutes' walk away. Wellington Museum is on Queens Wharf, and the Cable Car leaves from Lambton Quay.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

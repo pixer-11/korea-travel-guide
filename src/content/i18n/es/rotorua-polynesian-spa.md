@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: rotorua-polynesian-spa
-srcHash: '2bace05a97e6'
+srcHash: '8ee7ae4b9a45'
 title: 'Polynesian Spa: guía de viaje de Rotorua (4.5★)'
 description: Junto al lago, al final de Hinemoa Street y a pocos pasos del centro de Rotorua, se encuentra el Polynesian Spa. Con una valoración de 4.5★ (8,997 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En la zona de Lakeside, a pocos minutos a pie del centro de Rotorua, el Polynesian Spa ocupa el extremo de Hinemoa Street que da al lago. Cuenta con piscinas geotérmicas familiares, privadas y exclusivas para adultos, además de tratamientos de spa y una cafetería. Actualmente abre de 9am–11pm. Los momentos más tranquilos para bañarse son entre semana de 9am–1pm o cualquier noche de 10pm–11pm. Conviene evitar la franja de 3pm–8pm durante el fin de semana.
+quickAnswer: En la zona de Lakeside, a pocos minutos a pie del centro de Rotorua, el Polynesian Spa ocupa el extremo de Hinemoa Street que da al lago. Cuenta con piscinas geotérmicas familiares, privadas y exclusivas para adultos, además de tratamientos de spa y una cafetería. Abre de 9am–11pm. Los momentos más tranquilos para bañarse son entre semana de 9am–1pm o cualquier noche de 10pm–11pm. Conviene evitar la franja de 3pm–8pm durante el fin de semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Polynesian Spa?
     a: Entre semana, la mayor calma se da de 9am–1pm y de 10pm–11pm. El fin de semana hay menos gente de 9am–11am y de 10pm–11pm. La franja de mayor afluencia es la de 3pm–8pm los sábados y domingos, así que es mejor evitarla.
@@ -52,7 +52,7 @@ La afluencia sigue un patrón, y un fin de semana con mucho movimiento las pisci
 
 Haga lo posible por no llegar entre las 3pm y las 8pm un fin de semana. Es la hora punta: los vestuarios se abarrotan y las piscinas con vistas al lago se llenan.
 
-Los habituales prefieren la última hora. Actualmente las piscinas abren hasta las 11pm, y un baño a partir de las 10pm, con el vapor iluminado sobre la oscuridad del lago, no se parece en nada al de media tarde. Como el horario puede variar en días festivos, compruébelo esa misma tarde en la web oficial.
+Los habituales prefieren la última hora. Las piscinas abren hasta las 11pm, y un baño a partir de las 10pm, con el vapor iluminado sobre la oscuridad del lago, no se parece en nada al de media tarde. Como el horario puede variar en días festivos, compruébelo esa misma tarde en la web oficial.
 
 ## Cómo llegar a Hinemoa Street
 

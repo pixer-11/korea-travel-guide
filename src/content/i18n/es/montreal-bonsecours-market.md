@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-bonsecours-market
-srcHash: 'a477dabdac0d'
+srcHash: 'abc22edfdbf6'
 title: 'Mercado Bonsecours: guía de viaje de Montreal (4.1★)'
 description: 'En el 350 Rue Saint-Paul East, en pleno Viejo Montreal, se alza el Mercado Bonsecours, un antiguo mercado cubierto de la década de 1840 coronado por una cúpula que hoy acoge tiendas de diseño quebequense, galerías de arte y restaurantes. 4.1★ (8,553 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 350 Rue Saint-Paul East, en pleno Viejo Montreal, se alza el Mercado Bonsecours (Marché Bonsecours), un antiguo mercado cubierto de la década de 1840 coronado por una cúpula que hoy acoge tiendas de diseño quebequense, galerías de arte y restaurantes. Todos los días, la franja más tranquila va de 10am a 11am; los jueves y viernes por la tarde también hay calma de 6pm a 7pm. Conviene evitar los fines de semana a partir de la 1pm, cuando se registra la mayor afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Mercado Bonsecours en metro?
     a: Hay que tomar la línea naranja hasta Champ-de-Mars y bajar a pie unos diez minutos hasta el Viejo Montreal. La entrada está en el 350 Rue Saint-Paul East.
   - q: ¿Cuál es el horario actual?
-    a: Por ahora abre todos los días a las 10am. Cierra a las 6pm de lunes a miércoles y los domingos, y a las 7pm de jueves a sábado. Como el horario puede variar, es recomendable consultarlo antes de ir.
+    a: Abre todos los días a las 10am. Cierra a las 6pm de lunes a miércoles y los domingos, y a las 7pm de jueves a sábado. Como el horario puede variar, es recomendable consultarlo antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una hora aproximadamente se recorren las tiendas y galerías. Si va a comer en alguno de los restaurantes de la planta baja, calcule dos.
   - q: ¿Qué más hay cerca?

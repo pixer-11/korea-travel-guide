@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: auckland-auckland-art-gallery
-srcHash: '3821ea14ec3f'
+srcHash: '20c14e94472e'
 title: 'Auckland Art Gallery: guía de viaje (4.6★)'
 description: En la calle Kitchener del centro de Auckland, junto a Albert Park, se encuentra la Auckland Art Gallery (Toi o Tāmaki). Con una valoración de 4.6★ (6,776 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: La Auckland Art Gallery (Toi o Tāmaki) se alza en Kitchener Street, en el centro de Auckland, en el límite de Albert Park. Alberga la mayor colección pública de arte de Nueva Zelanda, con una destacada muestra de retratos maoríes, y actualmente abre de 10am–5pm. Para no coincidir con la afluencia del fin de semana, que se concentra entre las 12pm y las 4pm, conviene llegar de 10am–11am cualquier día o de 4pm–5pm entre semana.
+quickAnswer: La Auckland Art Gallery (Toi o Tāmaki) se alza en Kitchener Street, en el centro de Auckland, en el límite de Albert Park. Alberga la mayor colección pública de arte de Nueva Zelanda, con una destacada muestra de retratos maoríes, y abre de 10am–5pm. Para no coincidir con la afluencia del fin de semana, que se concentra entre las 12pm y las 4pm, conviene llegar de 10am–11am cualquier día o de 4pm–5pm entre semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Auckland Art Gallery?
     a: Entre semana, las horas más tranquilas son de 10am–11am y de 4pm–5pm. Los fines de semana, lo mejor es ir de 10am–11am. Los sábados y domingos conviene evitar la franja de 12pm–4pm, que es la de mayor afluencia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la visita?
     a: 'Para recorrer la colección permanente y una exposición se necesitan entre dos y tres horas. En una hora pueden verse los imprescindibles: los retratos maoríes de Goldie y Lindauer y el premiado atrio de madera.'
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre todos los días de 10am–5pm. Como el horario puede variar en festivos y con motivo de eventos, es recomendable consultar la web oficial antes de ir.
+    a: Abre todos los días de 10am–5pm. Como el horario puede variar en festivos y con motivo de eventos, es recomendable consultar la web oficial antes de ir.
   - q: ¿Qué hay cerca de la Auckland Art Gallery?
     a: Justo a la salida se extiende Albert Park, y la Auckland Central City Library queda al lado, en Lorne Street. Una manzana al oeste discurre Queen Street, y la Sky Tower está a unos 10 minutos a pie.
 ---
@@ -45,7 +45,7 @@ Los autobuses que recorren Queen Street y Wellesley Street paran a pocos minutos
 
 ## Cuándo ir
 
-Por ahora la galería abre todos los días de 10am–5pm. Antes de salir, conviene consultar la web oficial, ya que el horario puede variar en festivos y durante eventos especiales.
+La galería abre todos los días de 10am–5pm. Antes de salir, conviene consultar la web oficial, ya que el horario puede variar en festivos y durante eventos especiales.
 
 Los datos de afluencia son claros. Entre semana, la calma reina de 10am a 11am y de nuevo de 4pm a 5pm. Los fines de semana, en cambio, solo hay un momento tranquilo: de 10am–11am. Es mejor no llegar un sábado o un domingo entre las 12pm y las 4pm, porque a esas horas se llenan las exposiciones más populares y el atrio de techo de madera se vuelve ruidoso.
 

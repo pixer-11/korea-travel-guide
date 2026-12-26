@@ -68,16 +68,16 @@ tags:
   - "night view"
 quickAnswer: "Sunken Garden in Jurong sits at 1 Chinese Garden Rd, a short walk from Chinese Garden MRT (EW25) on the East-West Line, beside Jurong Lake. Its forecast says it is calmest from 12pm–1pm on weekdays and 10am–2pm on weekends. Skip weekend mornings from 7am–9am and weekend afternoons after 2pm, when it gets busiest."
 faq:
-  - q: "When is the quietest time to visit Sunken Garden?"
-    a: "On weekdays the forecast shows 12pm–1pm as the quietest hour. On weekends it's calmest from 10am–2pm. Avoid weekends from 7am–9am and 2pm–11pm, which are the busiest times."
-  - q: "Which MRT station is closest?"
-    a: "Chinese Garden MRT (EW25) on the East-West Line is the nearest. Lakeside (EW26) is one stop west and works well if you want to walk part of Jurong Lake first."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 5:30am–12:00am daily. Hours can change for maintenance or holidays, so check the National Parks Board site before going very early or late."
-  - q: "How long should I spend there?"
-    a: "Allow 20–40 minutes for the garden itself. Add an hour or more if you walk along Jurong Lake as well."
-  - q: "What else is nearby?"
-    a: "Jurong Lake and its parkland are right beside the garden. Jurong East (EW24), one MRT stop east, has malls and hawker food."
+  - q: When is the quietest time to visit Sunken Garden?
+    a: On weekdays the forecast shows 12pm–1pm as the quietest hour. On weekends it's calmest from 10am–2pm. Avoid weekends from 7am–9am and 2pm–11pm, which are the busiest times.
+  - q: Which MRT station is closest?
+    a: Chinese Garden MRT (EW25) on the East-West Line is the nearest. Lakeside (EW26) is one stop west and works well if you want to walk part of Jurong Lake first.
+  - q: What are the opening hours?
+    a: It opens 5:30am–12:00am daily. Hours can change for maintenance or holidays, so check the National Parks Board site before going very early or late.
+  - q: How long should I spend there?
+    a: Allow 20–40 minutes for the garden itself. Add an hour or more if you walk along Jurong Lake as well.
+  - q: What else is nearby?
+    a: Jurong Lake and its parkland are right beside the garden. Jurong East (EW24), one MRT stop east, has malls and hawker food.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

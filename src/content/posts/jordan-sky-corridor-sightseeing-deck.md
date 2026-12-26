@@ -62,18 +62,18 @@ place:
 tags:
   - "jordan"
   - "night view"
-quickAnswer: "Sky Corridor & Sightseeing Deck sits on Austin Road West in West Kowloon, on the Jordan side of the peninsula, and looks out over Victoria Harbour from high on the rail terminus. It is calmest between 7am and 8am on weekdays, or 9am–10am and 3pm–5pm at weekends. It currently opens 7am–10pm."
+quickAnswer: Sky Corridor & Sightseeing Deck sits on Austin Road West in West Kowloon, on the Jordan side of the peninsula, and looks out over Victoria Harbour from high on the rail terminus. It is calmest between 7am and 8am on weekdays, or 9am–10am and 3pm–5pm at weekends. It opens 7am–10pm.
 faq:
-  - q: "When is the quietest time to visit Sky Corridor & Sightseeing Deck?"
-    a: "On weekdays the quietest hour is usually 7am–8am. At weekends, aim for 9am–10am or 3pm–5pm. Avoid weekend 10am–2pm and 5pm–8pm, when it tends to be busiest."
-  - q: "What is the nearest MTR station?"
-    a: "Austin Station on the Tuen Ma Line, which connects underground to West Kowloon Station. Kowloon Station (Tung Chung Line and Airport Express) and Jordan Station (Tsuen Wan Line) are both walkable."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 7am–10pm every day. Check before you go, because station access arrangements can change."
-  - q: "How long should I spend there?"
-    a: "Allow 30–45 minutes. Stay longer if you want to watch the skyline light up after dark."
-  - q: "What else is nearby?"
-    a: "M+, the Hong Kong Palace Museum and Art Park are all in the West Kowloon Cultural District. Elements mall and Sky100 at the ICC are next to Kowloon Station. Temple Street Night Market is in Jordan, to the east."
+  - q: When is the quietest time to visit Sky Corridor & Sightseeing Deck?
+    a: On weekdays the quietest hour is usually 7am–8am. At weekends, aim for 9am–10am or 3pm–5pm. Avoid weekend 10am–2pm and 5pm–8pm, when it tends to be busiest.
+  - q: What is the nearest MTR station?
+    a: Austin Station on the Tuen Ma Line, which connects underground to West Kowloon Station. Kowloon Station (Tung Chung Line and Airport Express) and Jordan Station (Tsuen Wan Line) are both walkable.
+  - q: What are the opening hours?
+    a: It opens 7am–10pm every day. Check before you go, because station access arrangements can change.
+  - q: How long should I spend there?
+    a: Allow 30–45 minutes. Stay longer if you want to watch the skyline light up after dark.
+  - q: What else is nearby?
+    a: M+, the Hong Kong Palace Museum and Art Park are all in the West Kowloon Cultural District. Elements mall and Sky100 at the ICC are next to Kowloon Station. Temple Street Night Market is in Jordan, to the east.
 aiGenerated: true
 draft: false
 ---
@@ -98,7 +98,7 @@ Once you are inside the terminus, look for signs to the Sky Corridor. Escalators
 
 ## Timing the light, and the crowds
 
-At the moment it opens 7am–10pm every day of the week. Allow 30–45 minutes for the corridor and the deck, and longer if you are waiting for the light to change.
+It opens 7am–10pm every day of the week. Allow 30–45 minutes for the corridor and the deck, and longer if you are waiting for the light to change.
 
 - **Weekdays:** 7am–8am is the quietest hour. Morning sun lights the Hong Kong Island skyline from the east.
 - **Weekends:** come between 9am and 10am, or between 3pm and 5pm.

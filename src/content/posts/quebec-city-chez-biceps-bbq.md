@@ -52,18 +52,18 @@ place:
 tags:
   - "quebec city"
   - "grill"
-quickAnswer: "Chez Biceps BBQ is a wood-panelled barbecue restaurant on Boulevard Henri-Bourassa in Quebec City's Charlesbourg area, serving down-home barbecue plates with microbrews and a long whisky list. It is currently open for dinner only, Wednesday to Saturday from 5pm to 10pm. Saturday is busy for the whole 5pm–10pm service, so go on a Wednesday or Thursday if you can."
+quickAnswer: Chez Biceps BBQ is a wood-panelled barbecue restaurant on Boulevard Henri-Bourassa in Quebec City's Charlesbourg area, serving down-home barbecue plates with microbrews and a long whisky list. It is open for dinner only, Wednesday to Saturday from 5pm to 10pm. Saturday is busy for the whole 5pm–10pm service, so go on a Wednesday or Thursday if you can.
 faq:
-  - q: "When is the quietest time to go to Chez Biceps BBQ?"
-    a: "The forecast shows the weekend busy for the whole 5pm–10pm service, and Saturday is the only weekend night it opens. Wednesday or Thursday is the better choice. If you're walking in, arrive right at 5pm."
-  - q: "What days is Chez Biceps BBQ open?"
-    a: "It currently serves dinner from 5pm to 10pm, Wednesday to Saturday. It is closed Sunday, Monday and Tuesday. Check the current listing before you go, since hours can change."
-  - q: "How do I get there from Old Québec?"
-    a: "It's at 5151 Boulevard Henri-Bourassa, north of the centre, roughly a 15–20 minute drive. A taxi, a ride-hailing app or your own car is easiest. RTC buses serve the area, but check the RTC trip planner for evening service."
-  - q: "Do I need a reservation?"
-    a: "It's well known and opens only four nights a week, so book ahead if you can, especially on Saturday or with a group. Walk-ins have the best chance at opening time."
-  - q: "How much time should I allow?"
-    a: "Plan on an unhurried dinner of an hour and a half or more, plus the trip each way. Allow longer if you want to try the microbrews or the whisky list."
+  - q: When is the quietest time to go to Chez Biceps BBQ?
+    a: The forecast shows the weekend busy for the whole 5pm–10pm service, and Saturday is the only weekend night it opens. Wednesday or Thursday is the better choice. If you're walking in, arrive right at 5pm.
+  - q: What days is Chez Biceps BBQ open?
+    a: It serves dinner from 5pm to 10pm, Wednesday to Saturday. It is closed Sunday, Monday and Tuesday. Check the current listing before you go, since hours can change.
+  - q: How do I get there from Old Québec?
+    a: It's at 5151 Boulevard Henri-Bourassa, north of the centre, roughly a 15–20 minute drive. A taxi, a ride-hailing app or your own car is easiest. RTC buses serve the area, but check the RTC trip planner for evening service.
+  - q: Do I need a reservation?
+    a: It's well known and opens only four nights a week, so book ahead if you can, especially on Saturday or with a group. Walk-ins have the best chance at opening time.
+  - q: How much time should I allow?
+    a: Plan on an unhurried dinner of an hour and a half or more, plus the trip each way. Allow longer if you want to try the microbrews or the whisky list.
 aiGenerated: true
 draft: false
 ---
@@ -93,7 +93,7 @@ RTC city buses do run up into Charlesbourg. Routes and evening frequency change,
 
 ## Booking a table without the Saturday crush
 
-The kitchen is open only four nights a week, so demand piles up. At the moment it serves Wednesday to Saturday, 5pm–10pm, and it is closed Sunday, Monday and Tuesday. Those hours can change, so check them before you set off, especially around holidays.
+The kitchen is open only four nights a week, so demand piles up. It serves Wednesday to Saturday, 5pm–10pm, and it is closed Sunday, Monday and Tuesday. Those hours can change, so check them before you set off, especially around holidays.
 
 The crowd forecast shows the weekend busy for the whole service, from 5pm to 10pm. Saturday is the only weekend night it opens, and that's when you're most likely to wait or be turned away. Wednesday and Thursday are the better bet.
 

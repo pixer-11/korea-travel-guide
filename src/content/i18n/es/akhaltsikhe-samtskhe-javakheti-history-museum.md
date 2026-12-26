@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: akhaltsikhe-samtskhe-javakheti-history-museum
-srcHash: 'ee37ba2329c3'
+srcHash: '296dd694db5f'
 title: 'Museo de Historia de Samtsje-Yavajeti: guía de viaje de Ajaltsije'
 description: En el interior del restaurado complejo del castillo de Rabati, en Ajaltsije, se encuentra el Museo de Historia de Samtsje-Yavajeti. Con una valoración de 4.7★ (225 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
-quickAnswer: En el interior del restaurado complejo del castillo de Rabati, en Ajaltsije, se encuentra el Museo de Historia de Samtsje-Yavajeti. Su recorrido abarca la historia de la región desde los hallazgos de la Edad del Bronce hasta la época de los señores Jakeli y los siglos de dominio otomano. Actualmente abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Conviene reservar entre 1 y 1.5 horas para la visita y completarla con un paseo por las murallas de Rabati.
+quickAnswer: En el interior del restaurado complejo del castillo de Rabati, en Ajaltsije, se encuentra el Museo de Historia de Samtsje-Yavajeti. Su recorrido abarca la historia de la región desde los hallazgos de la Edad del Bronce hasta la época de los señores Jakeli y los siglos de dominio otomano. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Conviene reservar entre 1 y 1.5 horas para la visita y completarla con un paseo por las murallas de Rabati.
 faq:
   - q: ¿Dónde se encuentra exactamente el Museo de Historia de Samtsje-Yavajeti?
     a: Está dentro del complejo del castillo de Rabati, en Ajaltsije, sobre un terreno elevado que domina el río Potsjovi. Su dirección en los mapas es JXRG+V9V, aunque la forma más sencilla de encontrarlo es buscar el castillo de Rabati (Rabati Castle).
   - q: ¿Abre el museo los lunes?
-    a: No. Actualmente cierra los lunes y abre de martes a domingo, de 10am a 6pm. Los horarios pueden variar según la temporada y en días festivos, por lo que conviene consultar la información oficial antes de ir.
+    a: No. Cierra los lunes y abre de martes a domingo, de 10am a 6pm. Los horarios pueden variar según la temporada y en días festivos, por lo que conviene consultar la información oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: 'Calcule alrededor de una hora para las salas, o hasta 90 minutos si se detiene a leer con atención. Sume otra o dos horas más para el resto de Rabati: las murallas, la ciudadela y el patio de la mezquita de Ahmed Pachá.'
   - q: ¿Cómo se llega a Ajaltsije desde Tiflis?
@@ -44,7 +44,7 @@ En los museos regionales de Georgia, las cartelas y las traducciones no siempre 
 
 ## Cómo organizar la visita en torno al castillo
 
-Hay una regla que no debe olvidar: los lunes no se puede visitar. Actualmente el museo cierra ese día y abre de 10am a 6pm el resto de la semana. En Georgia, los horarios de los museos pueden variar según la temporada y en los días festivos, así que consulte la información oficial de Rabati o del museo la misma semana de su viaje.
+Hay una regla que no debe olvidar: los lunes no se puede visitar. El museo cierra ese día y abre de 10am a 6pm el resto de la semana. En Georgia, los horarios de los museos pueden variar según la temporada y en los días festivos, así que consulte la información oficial de Rabati o del museo la misma semana de su viaje.
 
 Las salas se recorren en aproximadamente una hora, o en 90 minutos si se detiene a leer con calma. A eso hay que sumar una o dos horas más para las murallas, el patio de la mezquita y la ciudadela. Lo ideal es empezar por el museo, cuando aún está descansado, y subir después a las murallas, cuyas vistas sobre la ciudad y el río ponen un excelente broche final.
 

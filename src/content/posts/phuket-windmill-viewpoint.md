@@ -87,7 +87,7 @@ updatedDate: '2026-11-13'
 
 The landmark gives the place its name. A tall white wind turbine stands on the headland above Ya Nui, and the hillside below it drops away towards the Andaman Sea. There's no ticket gate or boardwalk. You get a roadside pull-off, a kiosk, and grass sloping towards a wide stretch of water.
 
-Most people come for the hour around sunset, and you can see why within a minute of parking. The sun goes down over open sea, and the coastline curves away on both sides. Google currently lists the site as open 24 hours. In practice it's an unfenced lookout beside a public road, not a venue with doors.
+Most people come for the hour around sunset, and you can see why within a minute of parking. The sun goes down over open sea, and the coastline curves away on both sides. Google lists the site as open 24 hours. In practice it's an unfenced lookout beside a public road, not a venue with doors.
 
 ## Reading the view
 

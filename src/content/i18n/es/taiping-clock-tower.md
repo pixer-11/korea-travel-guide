@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiping-clock-tower
-srcHash: 'a7a13882113a'
+srcHash: 'b4fbcb762354'
 title: 'Torre del Reloj de Taiping: guía de viaje (4.3★)'
 description: 'Levantada en 1890 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que fue comisaría de policía y hoy alberga un centro de información turística. 4.3★ (200 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Levantada en 1890 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que en su día fue comisaría de policía y que hoy alberga un centro de información turística. Con 20–30 minutos basta para contemplar el exterior y pasar por el mostrador de información; después puede seguir a pie por las antiguas calles de casas-tienda o acercarse a los Jardines del Lago. El exterior puede verse a cualquier hora, pero conviene consultar el horario propio del centro de información antes de organizar la visita en torno a él.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo hace falta para visitar la Torre del Reloj de Taiping?
     a: Con unos 20–30 minutos basta para ver el exterior y pasar por el centro de información turística. Lo ideal es tomarla como punto de partida de un paseo de media jornada por el casco antiguo.
   - q: ¿Se puede visitar la Torre del Reloj por la noche?
-    a: Según la información actual, el exterior está abierto las 24 horas, así que puede verse en cualquier momento. El centro de información del interior, en cambio, tiene su propio horario de oficina, por lo que conviene consultarlo antes de contar con el mostrador.
+    a: Según la información publicada, el exterior está abierto las 24 horas, así que puede verse en cualquier momento. El centro de información del interior, en cambio, tiene su propio horario de oficina, por lo que conviene consultarlo antes de contar con el mostrador.
   - q: ¿Cuál es el mejor momento del día para ir?
     a: La mañana. Taiping es conocida por sus fuertes lluvias vespertinas, de modo que ir antes de comer ofrece más posibilidades de encontrar las calles secas y hacer buenas fotos.
   - q: ¿Cómo se llega desde la estación de tren de Taiping?

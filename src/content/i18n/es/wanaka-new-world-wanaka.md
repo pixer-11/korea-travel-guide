@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: wanaka-new-world-wanaka
-srcHash: '93a23f16bb7b'
+srcHash: 'ee9980ccae58'
 title: 'New World Wānaka: guía de viaje de Wanaka (4.1★)'
 description: En pleno centro de Wanaka, a pocos pasos del paseo del lago Wānaka, New World Wānaka es el gran supermercado completo de 20 Dunmore Street. Con 4.1★ (2,049 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
-quickAnswer: En el número 20 de Dunmore Street, en pleno centro de Wanaka y a un corto paseo cuesta arriba desde la orilla del lago Wānaka, se encuentra New World Wānaka, el gran supermercado completo del pueblo. Actualmente abre de 7am a 10pm, y todos los días hay menos gente entre las 7am y las 10am y de nuevo entre las 8pm y las 10pm. Los fines de semana conviene no ir entre las 11am y las 6pm, que es cuando más se llena.
+quickAnswer: En el número 20 de Dunmore Street, en pleno centro de Wanaka y a un corto paseo cuesta arriba desde la orilla del lago Wānaka, se encuentra New World Wānaka, el gran supermercado completo del pueblo. Abre de 7am a 10pm, y todos los días hay menos gente entre las 7am y las 10am y de nuevo entre las 8pm y las 10pm. Los fines de semana conviene no ir entre las 11am y las 6pm, que es cuando más se llena.
 faq:
   - q: ¿Cuál es el mejor momento para ir a New World Wānaka sin aglomeraciones?
     a: 'Tanto entre semana como en fin de semana, las horas más tranquilas son de 7am a 10pm... no: de 7am a 10am y de 8pm a 10pm. Los fines de semana, la franja de 11am a 6pm es la de mayor afluencia, así que es mejor evitarla.'
   - q: ¿Qué horario tiene?
-    a: Por ahora abre todos los días de la semana de 7am a 10pm. En los días festivos el horario puede variar, por lo que conviene consultar la información actualizada de la tienda antes de ir.
+    a: Abre todos los días de la semana de 7am a 10pm. En los días festivos el horario puede variar, por lo que conviene consultar la información actualizada de la tienda antes de ir.
   - q: ¿Dónde está y cómo se llega?
     a: Se encuentra en 20 Dunmore Street, en el centro de Wanaka, a un breve paseo cuesta arriba desde el paseo marítimo de Ardmore Street y la bahía de Roys Bay. Quien llegue en coche desde Queenstown por la Cardrona Valley Road entra directamente en el centro del pueblo.
   - q: ¿Puedo comprar alcohol siendo turista?
@@ -36,7 +36,7 @@ Tanto si llega en coche desde Queenstown por la Cardrona Valley Road como si vie
 
 ## La franja de las 7am antes de subir a Roys Peak
 
-Actualmente la tienda abre todos los días a las 7am. En Wanaka es habitual madrugar: el Roys Peak Track es una ascensión larga y empinada que ocupa la jornada entera, la carretera hacia el Parque Nacional del Monte Aspiring y el sendero del glaciar Rob Roy es larga y sin asfaltar, y en invierno los aparcamientos de las estaciones de esquí de Treble Cone y Cardrona se llenan temprano.
+La tienda abre todos los días a las 7am. En Wanaka es habitual madrugar: el Roys Peak Track es una ascensión larga y empinada que ocupa la jornada entera, la carretera hacia el Parque Nacional del Monte Aspiring y el sendero del glaciar Rob Roy es larga y sin asfaltar, y en invierno los aparcamientos de las estaciones de esquí de Treble Cone y Cardrona se llenan temprano.
 
 Por eso las primeras horas tras la apertura tienen una doble ventaja: son de las más tranquilas del día y le permiten hacerse con la comida y los tentempiés antes de salir. Una mochila de excursión típica podría llevar:
 
@@ -75,7 +75,7 @@ Ese pico de la tarde coincide con la llegada de los visitantes desde Queenstown 
 Hay dos maneras sencillas de conseguirlo:
 
 - **Compre temprano.** Aproveche la salida matinal y habrá terminado antes de las 10am.
-- **Compre tarde.** Como actualmente cierra a las 10pm, la sobremesa, a partir de las 8pm, es un buen momento para hacer con calma la compra del día siguiente.
+- **Compre tarde.** Como cierra a las 10pm, la sobremesa, a partir de las 8pm, es un buen momento para hacer con calma la compra del día siguiente.
 
 En las semanas punta de la temporada de esquí y de las vacaciones de verano, cuente con que también haya momentos de mucha gente fuera de estas horas. En los días festivos el horario puede cambiar, de modo que consulte la información de la tienda antes de hacer planes.
 

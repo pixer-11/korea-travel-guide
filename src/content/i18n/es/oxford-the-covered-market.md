@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-the-covered-market
-srcHash: '87edffe53778'
+srcHash: 'd0a5161bfeca'
 title: 'Covered Market: guía de viaje de Oxford (4.5★)'
 description: En Market Street, entre High Street y Cornmarket, el Covered Market de Oxford reúne bajo un mismo techo georgiano carnicerías, panaderías, cafeterías y pequeñas tiendas. Con una valoración de 4.5★ (11,942 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos prácticos.
 quickAnswer: En Market Street, entre High Street y Cornmarket, se encuentra el Covered Market de Oxford, un mercado cubierto de época georgiana que reúne bajo un mismo techo carnicerías, panaderías, cafeterías y pequeñas tiendas. Entre semana, el momento más tranquilo es de 8am a 10am. Los fines de semana conviene ir de 8am a 11am o de 9pm a 10pm y evitar la franja de 11am a 6pm, cuando los pasillos se llenan de gente.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Covered Market?
     a: Entre semana, de 8am a 10am y de 5pm a 6pm. De lunes a miércoles cierra a las 5:30pm, por lo que la franja de la tarde es breve. Los fines de semana, las horas más tranquilas son de 8am a 11am y de 9pm a 10pm. Conviene evitar el fin de semana entre las 11am y las 6pm, que es cuando hay más gente.
   - q: ¿Cuál es el horario del Covered Market?
-    a: Actualmente abre de 8am a 5:30pm de lunes a miércoles, de 8am a 10pm de jueves a sábado y de 10am a 5pm los domingos. Dentro de ese horario, cada comerciante fija el suyo, así que, si le interesa una tienda concreta, compruébelo antes de ir.
+    a: Abre de 8am a 5:30pm de lunes a miércoles, de 8am a 10pm de jueves a sábado y de 10am a 5pm los domingos. Dentro de ese horario, cada comerciante fija el suyo, así que, si le interesa una tienda concreta, compruébelo antes de ir.
   - q: ¿Cómo se llega al Covered Market desde la estación de Oxford?
     a: Desde la estación de tren de Oxford hay unos 15 minutos a pie hacia el este, por Park End Street y George Street hasta Cornmarket. Se puede entrar por Market Street o por High Street, cerca de la torre Carfax (Carfax Tower).
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -47,7 +47,7 @@ Muchos visitantes prefieren picotear antes que sentarse a comer: un café en un 
 
 ## Comprar por los pasillos al estilo de Oxford
 
-Actualmente las puertas se abren a las 8am de lunes a sábado y a las 10am los domingos. El cierre es a las 5:30pm de lunes a miércoles y a las 5pm los domingos; de jueves a sábado, el mercado permanece abierto hasta las 10pm. Dentro de esa franja, cada comerciante fija su propio horario, así que conviene comprobarlo antes de desplazarse expresamente por una tienda concreta.
+Las puertas se abren a las 8am de lunes a sábado y a las 10am los domingos. El cierre es a las 5:30pm de lunes a miércoles y a las 5pm los domingos; de jueves a sábado, el mercado permanece abierto hasta las 10pm. Dentro de esa franja, cada comerciante fija su propio horario, así que conviene comprobarlo antes de desplazarse expresamente por una tienda concreta.
 
 Al tratarse de un mercado muy concurrido, merece la pena organizar la visita en función de la afluencia. Entre semana, los momentos más tranquilos son de 8am a 10am y de 5pm a 6pm. De lunes a miércoles esta segunda franja se queda corta, ya que el mercado cierra a las 5:30pm.
 

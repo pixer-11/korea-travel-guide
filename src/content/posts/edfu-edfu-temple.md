@@ -52,36 +52,18 @@ place:
 tags:
   - edfu
   - hidden gem
-quickAnswer: >-
-  Edfu Temple, the Ptolemaic Temple of Horus in the town of Edfu between Luxor
-  and Aswan, is the most complete ancient Egyptian temple still standing. It
-  currently opens at 7am (6am on Wednesdays and Sundays) and closes at 5pm. It's
-  usually calmest between 8am and 10am on weekdays and between 9am and 10am at
-  weekends.
+quickAnswer: Edfu Temple, the Ptolemaic Temple of Horus in the town of Edfu between Luxor and Aswan, is the most complete ancient Egyptian temple still standing. It opens at 7am (6am on Wednesdays and Sundays) and closes at 5pm. It's usually calmest between 8am and 10am on weekdays and between 9am and 10am at weekends.
 faq:
   - q: When is the quietest time to visit Edfu Temple?
-    a: >-
-      Weekdays are typically quietest between 8am and 10am, and weekends between
-      9am and 10am. Large cruise groups usually fill the courtyard outside those
-      windows.
+    a: Weekdays are typically quietest between 8am and 10am, and weekends between 9am and 10am. Large cruise groups usually fill the courtyard outside those windows.
   - q: What are Edfu Temple's opening hours?
-    a: >-
-      At the moment it opens at 7am (6am on Wednesdays and Sundays) and closes
-      at 5pm. Hours shift through the year, so check the official antiquities
-      site for this month's times.
+    a: It opens at 7am (6am on Wednesdays and Sundays) and closes at 5pm. Hours shift through the year, so check the official antiquities site for this month's times.
   - q: How long do I need at Edfu Temple?
-    a: >-
-      Plan on 1.5–2 hours to see the pylon, courtyard, hypostyle halls,
-      sanctuary and the Horus-and-Seth reliefs in the outer ambulatory.
+    a: Plan on 1.5–2 hours to see the pylon, courtyard, hypostyle halls, sanctuary and the Horus-and-Seth reliefs in the outer ambulatory.
   - q: How do I get to Edfu Temple from the cruise boat?
-    a: >-
-      Horse-drawn calèches wait at the riverbank and take you through town to
-      the temple. Agree the fare, including waiting time and the return trip,
-      before you set off.
+    a: Horse-drawn calèches wait at the riverbank and take you through town to the temple. Agree the fare, including waiting time and the return trip, before you set off.
   - q: Is Edfu worth it if I'm not on a cruise?
-    a: >-
-      Yes. Edfu is about 110 km south of Luxor and is a common stop on day tours
-      by car between Luxor and Aswan, often paired with Kom Ombo.
+    a: Yes. Edfu is about 110 km south of Luxor and is a common stop on day tours by car between Luxor and Aswan, often paired with Kom Ombo.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-09'
@@ -112,7 +94,7 @@ Coming independently? Edfu is a common stop on Luxor–Aswan day tours by car. I
 
 ## Beating the cruise crowds
 
-This is one of the busiest sights on the Nile, so timing matters more than anything else. Weekdays are usually quietest from 8am to 10am, and weekends from 9am to 10am. At the moment the gates open at 7am, or 6am on Wednesdays and Sundays. Hours shift through the year, so check the official antiquities site before you go.
+This is one of the busiest sights on the Nile, so timing matters more than anything else. Weekdays are usually quietest from 8am to 10am, and weekends from 9am to 10am. The gates open at 7am, or 6am on Wednesdays and Sundays. Hours shift through the year, so check the official antiquities site before you go.
 
 - **Fix the calèche fare before you climb in.** Agree whether it covers waiting time and the ride back.
 - **Expect baksheesh.** Guards may offer to point out a carving or let you into a side chamber, then expect a tip in return. Carry small Egyptian pound notes, or politely say no up front.

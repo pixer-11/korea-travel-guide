@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: quebec-city-l-antiquaire-buffet
-srcHash: 'b3972ac28284'
+srcHash: '57b326405375'
 title: 'L''Antiquaire Buffet: dónde comer en la ciudad de Quebec (4.5★)'
 description: En el 95 Rue Saint-Paul, en la Ciudad Baja de Quebec y junto al Puerto Viejo, L'Antiquaire Buffet es un veterano restaurante de comida casera que sirve platos abundantes de cocina canadiense clásica y desayunos a cualquier hora. Con 4.5★ (3,909 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En el 95 Rue Saint-Paul, en la Ciudad Baja (Basse-Ville) de Quebec y a un paso del Puerto Viejo, L'Antiquaire Buffet lleva muchos años sirviendo platos abundantes de cocina canadiense clásica y desayunos durante toda la jornada. Actualmente abre todos los días de 6am–9pm. La forma más sencilla de conseguir mesa sin esperar es ir a desayunar temprano, antes de que el casco antiguo se llene de gente.
+quickAnswer: En el 95 Rue Saint-Paul, en la Ciudad Baja (Basse-Ville) de Quebec y a un paso del Puerto Viejo, L'Antiquaire Buffet lleva muchos años sirviendo platos abundantes de cocina canadiense clásica y desayunos durante toda la jornada. Abre todos los días de 6am–9pm. La forma más sencilla de conseguir mesa sin esperar es ir a desayunar temprano, antes de que el casco antiguo se llene de gente.
 faq:
   - q: ¿Dónde se encuentra exactamente L'Antiquaire Buffet?
     a: En el 95 Rue Saint-Paul, en la Ciudad Baja (Basse-Ville), dentro del barrio del Puerto Viejo de Quebec. Place Royale, el Musée de la civilisation y la estación de tren Gare du Palais quedan a pocos minutos a pie.
   - q: ¿De verdad sirven el desayuno todo el día?
-    a: Sí, desde la apertura hasta el cierre. Por ahora el horario es de 6am–9pm todos los días, aunque conviene consultar la información actualizada antes de ir, porque puede cambiar.
+    a: Sí, desde la apertura hasta el cierre. El horario es de 6am–9pm todos los días, aunque conviene consultar la información actualizada antes de ir, porque puede cambiar.
   - q: ¿Hace falta reservar?
     a: Es un local informal, y la mayoría de los clientes llega sin reserva. Para no hacer cola, lo mejor es ir temprano, a ser posible poco después de que abra a las 6am y antes de que lleguen a la Ciudad Baja los grupos de visitas guiadas. Donde más probabilidades hay de esperar es en el horario de brunch del fin de semana.
   - q: ¿Cómo se paga y cuánta propina se deja?
@@ -60,7 +60,7 @@ La propina sigue la costumbre canadiense: con servicio de mesa, lo habitual es d
 
 ## Cómo conseguir mesa aprovechando la apertura de las 6am
 
-Por ahora abre a las 6am y cierra a las 9pm, los siete días de la semana, un horario de apertura insólitamente temprano para el Puerto Viejo. Como puede cambiar, compruébelo antes de madrugar.
+Abre a las 6am y cierra a las 9pm, los siete días de la semana, un horario de apertura insólitamente temprano para el Puerto Viejo. Como puede cambiar, compruébelo antes de madrugar.
 
 No existe una previsión de afluencia para este local, así que guíese por la lógica. A lo largo de la mañana, la Ciudad Baja se va llenando de grupos de visitas a pie, excursionistas de un día y, en temporada de cruceros, pasajeros que bajan hacia Place Royale y Petit-Champlain. Si llega antes de esa oleada, lo normal es no tener que esperar. Donde más probabilidades hay de hacer cola es en el horario de brunch del fin de semana.
 

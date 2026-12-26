@@ -39,18 +39,18 @@ place:
 tags:
   - "gori"
   - "top attraction"
-quickAnswer: "Gori Fortress sits on a rocky hill right in the centre of Gori, Georgia, and you climb it on foot from Arsen Marabdeli Street for a 360-degree view over the town and the Shida Kartli plain. Google currently lists it as open 24 hours, which suits an open hilltop site. Plan on 45–90 minutes and pair it with the Stalin Museum or Uplistsikhe on a day trip from Tbilisi."
+quickAnswer: Gori Fortress sits on a rocky hill right in the centre of Gori, Georgia, and you climb it on foot from Arsen Marabdeli Street for a 360-degree view over the town and the Shida Kartli plain. Google lists it as open 24 hours, which suits an open hilltop site. Plan on 45–90 minutes and pair it with the Stalin Museum or Uplistsikhe on a day trip from Tbilisi.
 faq:
-  - q: "How do I get to Gori Fortress from Tbilisi?"
-    a: "Take a marshrutka from Didube bus station or a train from Tbilisi Central Station to Gori, about an hour. The fortress hill is in the town centre and you can walk to it. The climb starts near 27 Arsen Marabdeli St."
-  - q: "How long should I spend at Gori Fortress?"
-    a: "Allow 45–90 minutes. That covers the 10–15 minute climb, a walk around the walls and time for the view."
-  - q: "What are the opening hours?"
-    a: "Google currently lists it as open 24 hours because it is an open hilltop site. The path has no lighting you can rely on, so a daylight visit is the sensible choice. Check locally before going after dark."
-  - q: "What is there to see inside?"
-    a: "Mainly stone curtain walls, towers and an open grassy interior. The site has no museum rooms. The main draw is the view over Gori, the river valleys and, on clear days, the Caucasus."
-  - q: "What else is nearby?"
-    a: "The Joseph Stalin Museum is a short walk away, and the warriors' memorial sits at the foot of the hill. Uplistsikhe cave town is about 12 km east, a short taxi ride."
+  - q: How do I get to Gori Fortress from Tbilisi?
+    a: Take a marshrutka from Didube bus station or a train from Tbilisi Central Station to Gori, about an hour. The fortress hill is in the town centre and you can walk to it. The climb starts near 27 Arsen Marabdeli St.
+  - q: How long should I spend at Gori Fortress?
+    a: Allow 45–90 minutes. That covers the 10–15 minute climb, a walk around the walls and time for the view.
+  - q: What are the opening hours?
+    a: Google lists it as open 24 hours because it is an open hilltop site. The path has no lighting you can rely on, so a daylight visit is the sensible choice. Check locally before going after dark.
+  - q: What is there to see inside?
+    a: Mainly stone curtain walls, towers and an open grassy interior. The site has no museum rooms. The main draw is the view over Gori, the river valleys and, on clear days, the Caucasus.
+  - q: What else is nearby?
+    a: The Joseph Stalin Museum is a short walk away, and the warriors' memorial sits at the foot of the hill. Uplistsikhe cave town is about 12 km east, a short taxi ride.
 aiGenerated: true
 draft: false
 ---
@@ -77,7 +77,7 @@ Near the base of the hill stands a memorial of dark bronze warrior figures arran
 
 ## Timing your visit to the ramparts
 
-Google currently lists the fortress as open 24 hours. Treat that as an open hilltop with no gate, not a promise of staffed hours, and check locally if you plan to go after dark. There is no lighting you can count on along the path.
+Google lists the fortress as open 24 hours. Treat that as an open hilltop with no gate, not a promise of staffed hours, and check locally if you plan to go after dark. There is no lighting you can count on along the path.
 
 Morning and late afternoon give the softest light on the stone and on the plain below. Midday in July and August is exposed: the hilltop has almost no shade. Spring brings green fields and clearer mountain views. Wind is common at the top, so carry a layer even in summer.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: vancouver-vandusen-botanical-garden
-srcHash: '2dc46c71991f'
+srcHash: 'b224102577d3'
 title: 'Jardín Botánico VanDusen: guía de viaje de Vancouver (4.7★)'
 description: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Queda a unos 15–20 minutos a pie de la estación Oakridge–41st Avenue de la Canada Line, y el autobús de Oak Street para justo al lado. Tiene una valoración de 4.7★ (13,989 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Se llega en unos 15–20 minutos a pie desde la estación Oakridge–41st Avenue de la Canada Line, aunque el autobús de Oak Street para justo al lado. En este momento abre todos los días de 10am a 2pm. Lo más tranquilo suele ser ir entre semana de 10am a 11am. Conviene evitar los fines de semana entre las 11am y las 2pm, cuando se registra la mayor afluencia.
+quickAnswer: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Se llega en unos 15–20 minutos a pie desde la estación Oakridge–41st Avenue de la Canada Line, aunque el autobús de Oak Street para justo al lado. Abre todos los días de 10am a 2pm. Lo más tranquilo suele ser ir entre semana de 10am a 11am. Conviene evitar los fines de semana entre las 11am y las 2pm, cuando se registra la mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico VanDusen?
     a: Lo habitual es que haya más calma entre semana, de 10am a 11am. Los fines de semana, la franja más concurrida va de 11am a 2pm. Si solo puede ir un sábado o un domingo, procure llegar a las 10am, justo cuando abren.
   - q: ¿Qué horario tiene VanDusen?
-    a: Según Google, en este momento abre todos los días de 10am a 2pm. Sin embargo, el horario cambia a lo largo del año, y el Festival de las Luces tiene su propio calendario nocturno. Consulte el horario de este mes en la web oficial de VanDusen.
+    a: Según Google, abre todos los días de 10am a 2pm. Sin embargo, el horario cambia a lo largo del año, y el Festival de las Luces tiene su propio calendario nocturno. Consulte el horario de este mes en la web oficial de VanDusen.
   - q: ¿Cómo se llega a VanDusen sin coche?
     a: El autobús 17 Oak tiene una parada muy cerca de la entrada, en 5251 Oak St. Otra opción es tomar la Canada Line hasta Oakridge–41st Avenue y caminar unos 15–20 minutos en dirección oeste y luego norte.
   - q: ¿Cuánto tiempo hay que dedicar a VanDusen?
@@ -26,7 +26,7 @@ Hoy ocupa unas 22 hectáreas en la esquina de Oak Street con West 37th Avenue. L
 
 ## Cómo aprovechar un horario de cuatro horas
 
-El horario condiciona toda la visita. Ahora mismo, Google indica que el jardín abre de 10am a 2pm todos los días de la semana. El margen es corto y suele corresponder a los meses de menos luz, así que el horario varía a lo largo del año. Antes de salir, consulte en la web oficial de VanDusen el horario de este mes.
+El horario condiciona toda la visita. Google indica que el jardín abre de 10am a 2pm todos los días de la semana. El margen es corto y suele corresponder a los meses de menos luz, así que el horario varía a lo largo del año. Antes de salir, consulte en la web oficial de VanDusen el horario de este mes.
 
 Con solo cuatro horas por delante, lo mejor es llegar poco después de la apertura. Entre semana, la franja más tranquila es la de 10am a 11am, y además así podrá aprovechar todo el tiempo hasta el cierre. Los fines de semana, intente no llegar después de las 11am, porque desde esa hora hasta el cierre de las 2pm se llenan los senderos, la cafetería y el laberinto.
 

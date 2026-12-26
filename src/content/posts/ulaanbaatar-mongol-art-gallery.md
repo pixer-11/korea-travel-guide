@@ -36,18 +36,18 @@ place:
 tags:
   - "ulaanbaatar"
   - "art gallery"
-quickAnswer: "Mongol Art Gallery is a small, consistently well-rated art gallery in Bayanzürkh District, Ulaanbaatar, at the address BZD - 26 khoroo. It currently opens 10am–6pm Monday to Friday and 10am–5pm at weekends. Plan on 30–60 minutes and get there by taxi or ride-hail using the address."
+quickAnswer: Mongol Art Gallery is a small, consistently well-rated art gallery in Bayanzürkh District, Ulaanbaatar, at the address BZD - 26 khoroo. It opens 10am–6pm Monday to Friday and 10am–5pm at weekends. Plan on 30–60 minutes and get there by taxi or ride-hail using the address.
 faq:
-  - q: "Where is Mongol Art Gallery in Ulaanbaatar?"
-    a: "It is in Bayanzürkh District, at BZD - 26 khoroo, Ulaanbaatar 13313. That's east of Sükhbaatar Square. Use a pinned map location along with the address when you take a taxi."
-  - q: "What are the opening hours?"
-    a: "It currently opens 10am–6pm Monday to Friday and 10am–5pm on Saturday and Sunday. Times can change around holidays such as Tsagaan Sar and Naadam, so check the listing before you go."
-  - q: "How long should I spend there?"
-    a: "Plan on 30–60 minutes. Allow extra time for the trip across town, because traffic on Peace Avenue can be slow at rush hour."
-  - q: "Can I take art I buy out of Mongolia?"
-    a: "Yes. Ask the gallery for a dated receipt and any certificate it can provide, and carry them with the work through customs. Mongolia controls the export of cultural items."
-  - q: "What can I combine it with?"
-    a: "The Zanabazar Fine Arts Museum and the Mongolian National Modern Art Gallery on Sükhbaatar Square both pair well with it. Do those in the morning and this gallery in the afternoon."
+  - q: Where is Mongol Art Gallery in Ulaanbaatar?
+    a: It is in Bayanzürkh District, at BZD - 26 khoroo, Ulaanbaatar 13313. That's east of Sükhbaatar Square. Use a pinned map location along with the address when you take a taxi.
+  - q: What are the opening hours?
+    a: It opens 10am–6pm Monday to Friday and 10am–5pm on Saturday and Sunday. Times can change around holidays such as Tsagaan Sar and Naadam, so check the listing before you go.
+  - q: How long should I spend there?
+    a: Plan on 30–60 minutes. Allow extra time for the trip across town, because traffic on Peace Avenue can be slow at rush hour.
+  - q: Can I take art I buy out of Mongolia?
+    a: Yes. Ask the gallery for a dated receipt and any certificate it can provide, and carry them with the work through customs. Mongolia controls the export of cultural items.
+  - q: What can I combine it with?
+    a: The Zanabazar Fine Arts Museum and the Mongolian National Modern Art Gallery on Sükhbaatar Square both pair well with it. Do those in the morning and this gallery in the afternoon.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

@@ -58,18 +58,18 @@ place:
 tags:
   - "wanaka"
   - "local market"
-quickAnswer: "New World Wānaka is the big full-service supermarket at 20 Dunmore Street in central Wanaka, a short walk up from the Lake Wānaka waterfront. It currently opens 7am–10pm, and it's quietest between 7am and 10am and again from 8pm to 10pm every day. Try not to arrive between 11am and 6pm on weekends, when it's at its busiest."
+quickAnswer: New World Wānaka is the big full-service supermarket at 20 Dunmore Street in central Wanaka, a short walk up from the Lake Wānaka waterfront. It opens 7am–10pm, and it's quietest between 7am and 10am and again from 8pm to 10pm every day. Try not to arrive between 11am and 6pm on weekends, when it's at its busiest.
 faq:
-  - q: "When is the quietest time to visit New World Wānaka?"
-    a: "It's calmest from 7am to 10am and from 8pm to 10pm, on weekdays and weekends alike. Avoid 11am–6pm on weekends, which is the busiest stretch."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 7am–10pm every day of the week. Hours can change on public holidays, so check the store's current listing before you go."
-  - q: "Where is it and how do I get there?"
-    a: "It's at 20 Dunmore Street in central Wanaka, a short walk uphill from the Ardmore Street lakefront and Roys Bay. Drivers coming from Queenstown via the Cardrona Valley Road arrive straight into the town centre."
-  - q: "Can I buy alcohol there as a tourist?"
-    a: "Yes, beer and wine are sold, but not spirits. Anyone who looks under 25 is asked for ID. Bring your passport, because an overseas driver licence is generally not accepted."
-  - q: "Do I need to bring my own shopping bag?"
-    a: "Yes, ideally. Single-use plastic bags are banned in New Zealand, so bring a reusable bag or buy one at the checkout."
+  - q: When is the quietest time to visit New World Wānaka?
+    a: It's calmest from 7am to 10am and from 8pm to 10pm, on weekdays and weekends alike. Avoid 11am–6pm on weekends, which is the busiest stretch.
+  - q: What are the opening hours?
+    a: It opens 7am–10pm every day of the week. Hours can change on public holidays, so check the store's current listing before you go.
+  - q: Where is it and how do I get there?
+    a: It's at 20 Dunmore Street in central Wanaka, a short walk uphill from the Ardmore Street lakefront and Roys Bay. Drivers coming from Queenstown via the Cardrona Valley Road arrive straight into the town centre.
+  - q: Can I buy alcohol there as a tourist?
+    a: Yes, beer and wine are sold, but not spirits. Anyone who looks under 25 is asked for ID. Bring your passport, because an overseas driver licence is generally not accepted.
+  - q: Do I need to bring my own shopping bag?
+    a: Yes, ideally. Single-use plastic bags are banned in New Zealand, so bring a reusable bag or buy one at the checkout.
 aiGenerated: true
 draft: false
 photoless: true
@@ -93,7 +93,7 @@ If you're driving in from Queenstown over the Cardrona Valley Road, or from Haas
 
 ## The 7am window before Roys Peak
 
-The doors currently open at 7am every day. Early starts are normal in Wanaka. The Roys Peak Track is a long, steep, full-day climb. The road to Mount Aspiring National Park and the Rob Roy Glacier track is long and unsealed. The ski fields at Treble Cone and Cardrona fill their car parks early in winter.
+The doors open at 7am every day. Early starts are normal in Wanaka. The Roys Peak Track is a long, steep, full-day climb. The road to Mount Aspiring National Park and the Rob Roy Glacier track is long and unsealed. The ski fields at Treble Cone and Cardrona fill their car parks early in winter.
 
 So the first hours after opening work twice over. They're among the quietest of the day, and you can pick up lunch and snacks before you head out. A typical trail bag might hold:
 
@@ -132,7 +132,7 @@ That afternoon peak lines up with the moment visitors roll in from Queenstown an
 There are two simple ways round it:
 
 - **Shop early.** Combine the trip with your morning departure and you're done before 10am.
-- **Shop late.** Doors currently close at 10pm, so after dinner, from 8pm, is a calm time for tomorrow's supplies.
+- **Shop late.** Doors close at 10pm, so after dinner, from 8pm, is a calm time for tomorrow's supplies.
 
 In the peak ski and summer holiday weeks, expect busy spells beyond these hours too. Hours can change on public holidays, so check the store's listing before planning around them.
 

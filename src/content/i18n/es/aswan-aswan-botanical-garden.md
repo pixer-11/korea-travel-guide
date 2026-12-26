@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: aswan-aswan-botanical-garden
-srcHash: 'b4be61637e93'
+srcHash: '367d17df04c0'
 title: 'Jardín Botánico de Asuán: guía de viaje (4.4★)'
 description: 'El Jardín Botánico de Asuán ocupa toda la isla Kitchener, en pleno Nilo y justo al oeste de la isla Elefantina. 4.4★ (2,436 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Jardín Botánico de Asuán ocupa toda la isla Kitchener, situada en el Nilo justo al oeste de la isla Elefantina. Solo se llega en barco: en faluca o en lancha desde la Corniche, o con un breve trayecto desde Elefantina. Actualmente abre de 8am a 5pm. Los momentos más tranquilos son de 8am a 11am entre semana y de 8am a 9am los fines de semana, así que conviene salir temprano.'
+quickAnswer: 'El Jardín Botánico de Asuán ocupa toda la isla Kitchener, situada en el Nilo justo al oeste de la isla Elefantina. Solo se llega en barco: en faluca o en lancha desde la Corniche, o con un breve trayecto desde Elefantina. Abre de 8am a 5pm. Los momentos más tranquilos son de 8am a 11am entre semana y de 8am a 9am los fines de semana, así que conviene salir temprano.'
 faq:
   - q: ¿Cómo se llega al Jardín Botánico de Asuán?
     a: El jardín ocupa la isla Kitchener, en pleno Nilo, por lo que solo se puede llegar en barco. Contrate una faluca o una lancha en la Corniche de Asuán, o haga el breve trayecto desde la isla Elefantina. Antes de embarcar, acuerde el precio, el tiempo que el patrón le esperará y las demás paradas.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Suele haber menos gente de 8am a 11am entre semana y de 8am a 9am los fines de semana. Los fines de semana, procure no llegar entre 9am y 11am ni entre 2pm y 5pm, ya que son las horas de mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 8am a 5pm. El horario puede variar según la temporada y en días festivos, así que compruebe los horarios vigentes antes de planear una visita a última hora de la tarde.
+    a: Abre todos los días de 8am a 5pm. El horario puede variar según la temporada y en días festivos, así que compruebe los horarios vigentes antes de planear una visita a última hora de la tarde.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre una y dos horas en la isla, más la travesía en barco de ida y vuelta. Si va en faluca y sopla poco viento, cuente con algo más de tiempo.
   - q: ¿Qué otros lugares cercanos se pueden combinar con la visita?
@@ -55,7 +55,7 @@ No tendrá la isla para usted solo. Se trata de una parada muy conocida en los i
 
 Entre semana, la franja más tranquila va de 8am a 11am. Los fines de semana, la hora de calma es de 8am a 9am. Procure no desembarcar un fin de semana entre 9am y 11am ni entre 2pm y 5pm. Son las horas de mayor afluencia, cuando los grupos abarrotan la avenida principal y el embarcadero.
 
-Madrugar también es una cuestión de comodidad. En Asuán el calor aprieta enseguida y la luz matinal sobre el río es más suave para hacer fotos. Actualmente el jardín abre todos los días de 8am a 5pm. No obstante, los jardines modifican sus horarios según la temporada y en días festivos, así que compruebe los horarios vigentes antes de reservar un barco para última hora de la tarde.
+Madrugar también es una cuestión de comodidad. En Asuán el calor aprieta enseguida y la luz matinal sobre el río es más suave para hacer fotos. El jardín abre todos los días de 8am a 5pm. No obstante, los jardines modifican sus horarios según la temporada y en días festivos, así que compruebe los horarios vigentes antes de reservar un barco para última hora de la tarde.
 
 ## Recorrer el jardín como un habitual
 

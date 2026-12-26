@@ -104,7 +104,7 @@ Wear real shoes. The paths are mostly paved but climb and dip through hillside t
 
 ## When to go
 
-The farm is open daily from 8:30am to 5:30pm, with no weekly closing day currently listed, still, confirm this before you drive out, since seasonal hours do shift.
+The farm is open daily from 8:30am to 5:30pm, with no weekly closing day listed, still, confirm this before you drive out, since seasonal hours do shift.
 
 Weekdays are your best bet for breathing room, with calm lasting through the 9am–5pm window. Weekends are a different story: crowds build steadily from 10am and stay heavy through the afternoon, especially if it's a national holiday.
 

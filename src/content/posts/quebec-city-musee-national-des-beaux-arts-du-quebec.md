@@ -58,39 +58,18 @@ place:
 tags:
   - quebec city
   - museum
-quickAnswer: >-
-  The Musée national des beaux-arts du Québec sits at 179 Grande Allée Ouest in
-  Quebec City, on the edge of the Plains of Abraham, about a 20-minute walk from
-  the Old City gates. Currently it opens Tuesday to Sunday, 10am–5pm, and closes
-  on Mondays. It's calmest on weekday mornings between 10am and 11am, and
-  busiest on weekends from 11am to 5pm.
+quickAnswer: The Musée national des beaux-arts du Québec sits at 179 Grande Allée Ouest in Quebec City, on the edge of the Plains of Abraham, about a 20-minute walk from the Old City gates. It opens Tuesday to Sunday, 10am–5pm, and closes on Mondays. It's calmest on weekday mornings between 10am and 11am, and busiest on weekends from 11am to 5pm.
 faq:
-  - q: >-
-      When is the quietest time to visit the Musée national des beaux-arts du
-      Québec?
-    a: >-
-      On weekdays between 10am and 11am, right after opening. Avoid weekends
-      between 11am and 5pm, when it's busiest.
+  - q: When is the quietest time to visit the Musée national des beaux-arts du Québec?
+    a: On weekdays between 10am and 11am, right after opening. Avoid weekends between 11am and 5pm, when it's busiest.
   - q: Is the museum open on Mondays?
-    a: >-
-      Not at the moment. It's currently closed on Mondays and opens 10am–5pm
-      Tuesday to Sunday. Hours shift around holidays and certain seasons, so
-      check the official site for the month you're visiting.
+    a: Not at the moment. It's closed on Mondays and opens 10am–5pm Tuesday to Sunday. Hours shift around holidays and certain seasons, so check the official site for the month you're visiting.
   - q: How do I get there from Old Quebec?
-    a: >-
-      Leave the walled city through Porte Saint-Louis and walk west along Grande
-      Allée past the Parliament building. It takes about 20 minutes. RTC buses
-      also run along Grande Allée and René-Lévesque Boulevard.
+    a: Leave the walled city through Porte Saint-Louis and walk west along Grande Allée past the Parliament building. It takes about 20 minutes. RTC buses also run along Grande Allée and René-Lévesque Boulevard.
   - q: How long should I spend at the museum?
-    a: >-
-      Two to three hours lets you cover the Lassonde, Morisset and Baillairgé
-      pavilions, including the preserved prison cells and a major temporary
-      exhibition.
+    a: Two to three hours lets you cover the Lassonde, Morisset and Baillairgé pavilions, including the preserved prison cells and a major temporary exhibition.
   - q: What is there to do nearby?
-    a: >-
-      The Plains of Abraham and a Martello tower are right behind the museum.
-      The Jardin Jeanne-d'Arc is a few minutes' walk east, and Avenue Cartier,
-      with its cafés and the Halles Cartier market, is a short walk north.
+    a: The Plains of Abraham and a Martello tower are right behind the museum. The Jardin Jeanne-d'Arc is a few minutes' walk east, and Avenue Cartier, with its cafés and the Halles Cartier market, is a short walk north.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-07'
@@ -129,7 +108,7 @@ Touring and temporary exhibitions take up much of the Lassonde Pavilion. Check t
 
 ## Beating the weekend wave
 
-Monday is the day that catches people out. At the moment the museum is closed on Mondays and opens 10am–5pm the rest of the week. Like most museums, it shifts its hours at certain times of year and around holidays, so confirm on the official site for the month you're visiting.
+Monday is the day that catches people out. The museum is closed on Mondays and opens 10am–5pm the rest of the week. Like most museums, it shifts its hours at certain times of year and around holidays, so confirm on the official site for the month you're visiting.
 
 Based on our crowd data, it's quietest on weekdays between 10am and 11am. If you can, be at the door at opening on a Tuesday to Friday. You'll get the Riopelle and Pellan rooms nearly to yourself for the first hour.
 

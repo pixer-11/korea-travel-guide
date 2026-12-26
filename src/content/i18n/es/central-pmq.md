@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: central-pmq
-srcHash: '6de5d8371ec3'
+srcHash: '600c7091a573'
 title: 'PMQ: guía de viaje de Central (4.2★)'
 description: En Aberdeen Street, en el barrio de Central (Hong Kong), dos antiguos bloques de viviendas policiales situados entre Hollywood Road y Staunton Street acogen hoy PMQ, un centro de diseño y artesanía. Con 4.2★ (5,313 reseñas), esta guía recoge las opiniones de los visitantes, el horario y varios consejos prácticos.
-quickAnswer: En Aberdeen Street, en el barrio de Central (Hong Kong), se encuentra PMQ, un centro de diseño y artesanía instalado en dos antiguos bloques de viviendas policiales, entre Hollywood Road y Staunton Street. Actualmente abre todos los días de 12pm a 10pm. Si busca tranquilidad, la mejor franja suele ser entre semana de 9pm a 10pm. Conviene evitar los fines de semana de 1pm a 7pm, cuando se prevé la mayor afluencia.
+quickAnswer: En Aberdeen Street, en el barrio de Central (Hong Kong), se encuentra PMQ, un centro de diseño y artesanía instalado en dos antiguos bloques de viviendas policiales, entre Hollywood Road y Staunton Street. Abre todos los días de 12pm a 10pm. Si busca tranquilidad, la mejor franja suele ser entre semana de 9pm a 10pm. Conviene evitar los fines de semana de 1pm a 7pm, cuando se prevé la mayor afluencia.
 faq:
   - q: ¿Cuándo hay menos gente en PMQ?
     a: La franja más tranquila suele ser entre semana de 9pm a 10pm. Los fines de semana es mejor evitar el horario de 1pm a 7pm, cuando se prevé la mayor afluencia.
   - q: ¿Cómo se llega a PMQ en metro (MTR)?
     a: En la estación de Central, salga por la Exit D2 y suba por la escalera mecánica Central–Mid-Levels hasta Hollywood Road o Staunton Street. Desde allí, Aberdeen Street queda a pocos minutos a pie en dirección oeste. También puede bajarse en la estación de Sheung Wan, aunque desde ella el camino por Hollywood Road tiene más pendiente.
   - q: ¿Cuál es el horario de PMQ?
-    a: Actualmente el complejo abre todos los días de 12pm a 10pm. Cada estudio fija su propio horario, por lo que algunos abren más tarde y otros cierran antes. Le recomendamos consultar la web oficial antes de ir.
+    a: El complejo abre todos los días de 12pm a 10pm. Cada estudio fija su propio horario, por lo que algunos abren más tarde y otros cierran antes. Le recomendamos consultar la web oficial antes de ir.
   - q: ¿Cuánto tiempo hace falta para visitar PMQ?
     a: Con una o dos horas basta para recorrer ambos bloques y el patio. Si coincide con una exposición o un mercadillo, reserve algo más de tiempo.
   - q: ¿Qué hay cerca de PMQ?
@@ -45,7 +45,7 @@ Desde la estación de Sheung Wan (línea Island), la subida es más empinada, pe
 
 ## Cuándo recorrer las plantas
 
-Actualmente PMQ abre todos los días de 12pm a 10pm, aunque cada estudio decide su propio horario. Muchas tiendas abren más tarde que el recinto o cierran antes. Si llega justo a mediodía, es posible que algunas persianas sigan bajadas.
+PMQ abre todos los días de 12pm a 10pm, aunque cada estudio decide su propio horario. Muchas tiendas abren más tarde que el recinto o cierran antes. Si llega justo a mediodía, es posible que algunas persianas sigan bajadas.
 
 Los fines de semana, a menos que no le importe compartir pasillos estrechos con una multitud, evite llegar entre 1pm y 7pm. Se trata de uno de los espacios de diseño más conocidos de la ciudad, y esas son sus horas de mayor afluencia. Entre semana, la franja de 9pm a 10pm suele ser la más tranquila. Para entonces el patio está más despejado y los pasillos iluminados resultan muy fotogénicos, aunque algunas tiendas ya estarán cerrando.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-auyl
-srcHash: '871c59b157c8'
+srcHash: '36cd788c435d'
 title: 'AUYL: dónde comer en Almaty (4.7★)'
 description: En la calle Kerey-Zhanibek Khandar de Almaty se encuentra AUYL, un restaurante de precios algo elevados que goza de muy buenas valoraciones y que todavía pasa bastante desapercibido.
 quickAnswer: En la calle Kerey-Zhanibek Khandar de Almaty se encuentra AUYL, un restaurante de precios algo elevados que goza de muy buenas valoraciones y que todavía pasa bastante desapercibido. Cualquier día de la semana, la franja más tranquila suele ser de 9pm a 11pm. Los fines de semana conviene evitar el horario de 12pm a 8pm, que es cuando más gente hay.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir a AUYL?
     a: Tanto entre semana como en fin de semana, la calma suele llegar de 9pm a 11pm. Los sábados y domingos es mejor evitar la franja de 12pm a 8pm, la de mayor afluencia.
   - q: ¿Qué horario tiene AUYL?
-    a: Actualmente abre de lunes a viernes de 12pm a medianoche, los sábados de 11am a medianoche y los domingos de 11am a 11pm. Como el horario puede cambiar, compruébelo antes de ir.
+    a: Abre de lunes a viernes de 12pm a medianoche, los sábados de 11am a medianoche y los domingos de 11am a 11pm. Como el horario puede cambiar, compruébelo antes de ir.
   - q: ¿Cómo se llega a AUYL?
     a: 'Pida un taxi por Yandex Go e introduzca la dirección en cirílico: улица Керей-Жанибек хандар 586, Almaty 050020. Asegúrese de que el marcador quede en el número 586.'
   - q: ¿Hace falta reservar?
@@ -34,7 +34,7 @@ La generosidad es la base de la hospitalidad kazaja. Los platos suelen pensarse 
 
 ## Horario y mejores momentos
 
-Por ahora, el horario es el siguiente:
+El horario es el siguiente:
 
 - **De lunes a viernes:** de 12pm a medianoche
 - **Sábados:** de 11am a medianoche

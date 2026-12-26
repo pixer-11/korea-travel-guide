@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: banff-buffalo-nations-museum
-srcHash: 'd2d6a6f8f079'
+srcHash: 'ed77e437bb8a'
 title: 'Museo Buffalo Nations: guía de viaje de Banff (4.4★)'
 description: El Museo Buffalo Nations se encuentra en 1 Birch Ave, en Banff, justo al otro lado del puente del río Bow desde el extremo sur de Banff Avenue. Con 4.4★ (622 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 1 Birch Ave, en Banff, nada más cruzar el puente del río Bow desde el extremo sur de Banff Avenue, se alza el Museo Buffalo Nations. Este edificio de troncos con aspecto de fuerte reúne objetos de los pueblos de las Llanuras y de los stoney nakoda, y la mayoría de los visitantes lo recorre en una hora aproximadamente. Los fines de semana hay mucha gente durante todo el horario de apertura, de 11am a 5pm, por lo que conviene ir entre semana.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Durante el fin de semana hay mucha gente en todo el horario de apertura, de 11am a 5pm, así que lo mejor es ir entre semana. La previsión no muestra ninguna franja tranquila en sábado o domingo.
   - q: ¿Cuál es el horario de apertura?
-    a: Ahora mismo abre todos los días de 11am a 5pm. Como el horario varía según la temporada, compruébelo en la web oficial antes de ir.
+    a: Abre todos los días de 11am a 5pm. Como el horario varía según la temporada, compruébelo en la web oficial antes de ir.
   - q: ¿Cuánto tiempo debo dedicarle?
     a: La mayoría de la gente pasa allí entre 45 y 60 minutos. Si quiere completar media jornada, puede sumar el Museo del Parque de Banff (Banff Park Museum) y los Jardines Cascade (Cascade Gardens), ambos muy cerca.
   - q: ¿Qué se puede ver en su interior?
@@ -39,7 +39,7 @@ También está cerca el Museo Whyte de las Rocosas Canadienses (Whyte Museum of 
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-En la actualidad, el museo abre todos los días de la semana de 11am a 5pm. Los horarios de los museos de Banff cambian según la temporada, así que consulte en la web oficial el calendario del mes antes de ir. No cuente con poder entrar antes de las 11am.
+El museo abre todos los días de la semana de 11am a 5pm. Los horarios de los museos de Banff cambian según la temporada, así que consulte en la web oficial el calendario del mes antes de ir. No cuente con poder entrar antes de las 11am.
 
 Los sábados y domingos hay mucha gente durante toda la franja de 11am a 5pm, de modo que en fin de semana no encontrará ningún momento tranquilo. Si busca una visita sosegada, tendrá más suerte entre semana. Aun así, el museo recibe mucha menos atención que las tiendas de Banff Avenue, lo que lo convierte en un buen plan para una tarde lluviosa en la que las nubes cubran el teleférico.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-the-butchart-gardens
-srcHash: '7c866930b97d'
+srcHash: '585473bb96b4'
 title: 'The Butchart Gardens: guía de viaje de Victoria (4.8★)'
 description: The Butchart Gardens se encuentra en 800 Benvenuto Ave, en Brentwood Bay, en la península de Saanich, a unos 20 km al norte del centro de Victoria. Con una valoración de 4.8★ (29,782 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: The Butchart Gardens se encuentra en 800 Benvenuto Ave, en Brentwood Bay, en la península de Saanich, a unos 20 km al norte del centro de Victoria. Sus 22 hectáreas de jardines temáticos rodean una antigua cantera de piedra caliza. Si busca senderos tranquilos, venga un día laborable entre las 10am y las 11am. Los fines de semana, en cambio, conviene evitar la franja de 11am a 4pm, que suele ser la de mayor afluencia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a The Butchart Gardens?
     a: Para recorrer el circuito completo sin prisas, calcule entre dos y tres horas. En ese tiempo podrá ver el Jardín Hundido y los jardines de rosas, japonés, italiano y mediterráneo. Si ha reservado el té de la tarde en el Dining Room, añada algo más de tiempo.
   - q: ¿Cuál es el horario actual?
-    a: Según Google, el horario actual es de 10am a 4:30pm todos los días. Como cambia a lo largo del año y en algunas épocas se celebran actos nocturnos, consulte la web oficial de The Butchart Gardens para conocer el calendario de este mes.
+    a: Según Google, el horario es de 10am a 4:30pm todos los días. Como cambia a lo largo del año y en algunas épocas se celebran actos nocturnos, consulte la web oficial de The Butchart Gardens para conocer el calendario de este mes.
   - q: ¿Cuál es la mejor época para la visita?
     a: La primavera es ideal para ver tulipanes y otras flores de bulbo. En verano lucen las rosas y los parterres están en plenitud, aunque es también la temporada con más gente. En otoño destacan los arces japoneses teñidos de rojo. El invierno es más tranquilo y el protagonismo recae en los invernaderos y las plantas de hoja perenne.
 ---
@@ -54,7 +54,7 @@ Los jardines cambian radicalmente a lo largo del año. Todas las estaciones mere
 - **Otoño**: los arces japoneses se tiñen de rojo y los senderos resultan más despejados.
 - **Invierno**: con los parterres desnudos, el protagonismo pasa al diseño del jardín, a las plantas de hoja perenne y a los invernaderos.
 
-El horario también varía según la estación. Según Google, actualmente abre de 10am a 4:30pm todos los días de la semana. Desde hace años, el calendario de los jardines incluye aperturas nocturnas y actos de temporada, así que consulte la web oficial de The Butchart Gardens para conocer la programación de este mes antes de descartar una visita más tardía.
+El horario también varía según la estación. Según Google, abre de 10am a 4:30pm todos los días de la semana. Desde hace años, el calendario de los jardines incluye aperturas nocturnas y actos de temporada, así que consulte la web oficial de The Butchart Gardens para conocer la programación de este mes antes de descartar una visita más tardía.
 
 ## Cómo llegar a Brentwood Bay
 

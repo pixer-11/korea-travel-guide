@@ -47,7 +47,7 @@ Conviene tratarlo como un debut y no como una dirección consolidada a la que se
 
 Un local que ha abierto tan hace poco no ha tenido tiempo de construir el tipo de trayectoria que sí tiene una fideería centenaria. Las reseñas serán escasas, los horarios pueden seguir ajustándose y el propio personal todavía está aprendiendo a manejar la sala.
 
-Eso no es motivo para descartarlo, sobre todo si el formato dos en uno resulta realmente atractivo. Sí es motivo para verificar los detalles prácticos (horarios, política de reservas, dirección exacta) el mismo día en que se planee ir, en lugar de fiarse de cualquier cosa escrita al respecto por ahora, incluido este texto.
+Eso no es motivo para descartarlo, sobre todo si el formato dos en uno resulta realmente atractivo. Sí es motivo para verificar los detalles prácticos (horarios, política de reservas, dirección exacta) el mismo día en que se planee ir, en lugar de fiarse de cualquier cosa escrita al respecto, incluido este texto.
 
 ## Pedir y moverse entre las dos salas
 

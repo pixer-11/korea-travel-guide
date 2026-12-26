@@ -41,18 +41,18 @@ place:
 tags:
   - "cardiff"
   - "historic site"
-quickAnswer: "Shree Swaminarayan Temple in Cardiff sits at 4 Merches Place in the Grangetown and Riverside area, a short walk south of Cardiff Central station. It opens in two windows: currently 6:30–9:00am every morning, then 4:00–7:00pm on weekdays and 4:00–6:45pm at weekends. Arrive inside one of those slots, take your shoes off at the door and plan on 30–45 minutes."
+quickAnswer: 'Shree Swaminarayan Temple in Cardiff sits at 4 Merches Place in the Grangetown and Riverside area, a short walk south of Cardiff Central station. It opens in two windows: 6:30–9:00am every morning, then 4:00–7:00pm on weekdays and 4:00–6:45pm at weekends. Arrive inside one of those slots, take your shoes off at the door and plan on 30–45 minutes.'
 faq:
-  - q: "What are the opening hours of Shree Swaminarayan Temple Cardiff?"
-    a: "At the moment it opens 6:30–9:00am every day, then 4:00–7:00pm Monday to Friday and 4:00–6:45pm on Saturday and Sunday. It is closed between 9am and 4pm. Hours can change around festivals, so check the temple's notices before you go."
-  - q: "How do I get to the temple from Cardiff Central?"
-    a: "It's about a 10–15 minute walk south-west of Cardiff Central, towards Penarth Road and Clare Road. Search for 4 Merches Place, CF11 6RD. Grangetown station and buses along Penarth Road are other options."
-  - q: "What should I wear and how should I behave?"
-    a: "Wear modest clothing that covers your shoulders and knees, and take your shoes off before going into the prayer hall. Keep quiet during worship, don't point your feet at the shrine, and ask before taking any photos."
-  - q: "How long should I spend there?"
-    a: "For most visitors 30–45 minutes is enough to take off your shoes, see the shrine and sit quietly for a while. Allow more time on festival days, when there's more going on."
-  - q: "What else is nearby?"
-    a: "The River Taff and the Taff Trail are a few streets away, the Principality Stadium is just across the river, and Grange Gardens is in Grangetown. Cardiff Castle and Bute Park are a longer walk north along the river."
+  - q: What are the opening hours of Shree Swaminarayan Temple Cardiff?
+    a: It opens 6:30–9:00am every day, then 4:00–7:00pm Monday to Friday and 4:00–6:45pm on Saturday and Sunday. It is closed between 9am and 4pm. Hours can change around festivals, so check the temple's notices before you go.
+  - q: How do I get to the temple from Cardiff Central?
+    a: It's about a 10–15 minute walk south-west of Cardiff Central, towards Penarth Road and Clare Road. Search for 4 Merches Place, CF11 6RD. Grangetown station and buses along Penarth Road are other options.
+  - q: What should I wear and how should I behave?
+    a: Wear modest clothing that covers your shoulders and knees, and take your shoes off before going into the prayer hall. Keep quiet during worship, don't point your feet at the shrine, and ask before taking any photos.
+  - q: How long should I spend there?
+    a: For most visitors 30–45 minutes is enough to take off your shoes, see the shrine and sit quietly for a while. Allow more time on festival days, when there's more going on.
+  - q: What else is nearby?
+    a: The River Taff and the Taff Trail are a few streets away, the Principality Stadium is just across the river, and Grange Gardens is in Grangetown. Cardiff Castle and Bute Park are a longer walk north along the river.
 aiGenerated: true
 draft: false
 ---
@@ -67,7 +67,7 @@ That low profile is a good thing for a visitor. It gets far fewer people than Ca
 
 The thing to plan around is the schedule. The temple doesn't stay open all day. It opens twice and closes in between, a pattern common across Swaminarayan temples, where the day follows the rhythm of the deities' worship.
 
-At the moment the hours are:
+The hours are:
 
 - **Every morning:** 6:30–9:00am
 - **Monday to Friday evenings:** 4:00–7:00pm

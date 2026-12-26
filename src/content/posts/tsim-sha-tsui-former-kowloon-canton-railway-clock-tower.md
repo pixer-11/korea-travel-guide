@@ -59,18 +59,18 @@ place:
 tags:
   - "tsim sha tsui"
   - "old quarter"
-quickAnswer: "The Former Kowloon-Canton Railway Clock Tower stands on the Tsim Sha Tsui waterfront at 10 Salisbury Road, Kowloon, beside the Star Ferry pier and the Hong Kong Cultural Centre. It is an outdoor monument that Google currently lists as open 24 hours, so you can walk up at any time. On weekends the quietest window is usually 7am–8am, and from 3pm–11pm it is at its busiest."
+quickAnswer: The Former Kowloon-Canton Railway Clock Tower stands on the Tsim Sha Tsui waterfront at 10 Salisbury Road, Kowloon, beside the Star Ferry pier and the Hong Kong Cultural Centre. It is an outdoor monument that Google lists as open 24 hours, so you can walk up at any time. On weekends the quietest window is usually 7am–8am, and from 3pm–11pm it is at its busiest.
 faq:
-  - q: "When is the quietest time to visit the Clock Tower?"
-    a: "On weekends it is usually calmest between 7am and 8am. Avoid weekends from 3pm to 11pm, which is typically the busiest stretch. There is no weekday quiet-window forecast, but weekday mornings are generally a safer choice than weekend evenings."
-  - q: "How do I get to the Former Kowloon-Canton Railway Clock Tower?"
-    a: "Take the MTR Tsuen Wan Line to Tsim Sha Tsui Station, use Exit E and walk down Salisbury Road to the waterfront. You can also take the Star Ferry from Central or Wan Chai, which docks a few steps from the tower."
-  - q: "Can you go inside the clock tower?"
-    a: "No. The tower is a declared monument and is not open to visitors. You see it from the plaza and promenade around its base, which Google currently lists as accessible 24 hours."
-  - q: "How long should I spend there?"
-    a: "15–30 minutes covers the tower and its photo angles. Add the Star Ferry, the Avenue of Stars promenade and the museums next door, and it becomes a comfortable half-day."
-  - q: "What is near the Clock Tower?"
-    a: "The Star Ferry Pier, the Hong Kong Cultural Centre, the Hong Kong Space Museum and the Hong Kong Museum of Art are all within a few minutes' walk. So are the Avenue of Stars and The Peninsula hotel across Salisbury Road."
+  - q: When is the quietest time to visit the Clock Tower?
+    a: On weekends it is usually calmest between 7am and 8am. Avoid weekends from 3pm to 11pm, which is typically the busiest stretch. There is no weekday quiet-window forecast, but weekday mornings are generally a safer choice than weekend evenings.
+  - q: How do I get to the Former Kowloon-Canton Railway Clock Tower?
+    a: Take the MTR Tsuen Wan Line to Tsim Sha Tsui Station, use Exit E and walk down Salisbury Road to the waterfront. You can also take the Star Ferry from Central or Wan Chai, which docks a few steps from the tower.
+  - q: Can you go inside the clock tower?
+    a: No. The tower is a declared monument and is not open to visitors. You see it from the plaza and promenade around its base, which Google lists as accessible 24 hours.
+  - q: How long should I spend there?
+    a: 15–30 minutes covers the tower and its photo angles. Add the Star Ferry, the Avenue of Stars promenade and the museums next door, and it becomes a comfortable half-day.
+  - q: What is near the Clock Tower?
+    a: The Star Ferry Pier, the Hong Kong Cultural Centre, the Hong Kong Space Museum and the Hong Kong Museum of Art are all within a few minutes' walk. So are the Avenue of Stars and The Peninsula hotel across Salisbury Road.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

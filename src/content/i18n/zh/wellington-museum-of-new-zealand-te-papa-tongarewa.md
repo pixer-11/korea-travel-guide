@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: wellington-museum-of-new-zealand-te-papa-tongarewa
-srcHash: '639439e5824a'
+srcHash: 'dc329088780d'
 title: 新西兰蒂帕帕国家博物馆（Te Papa Tongarewa）：惠灵顿旅行指南
 description: 新西兰蒂帕帕国家博物馆位于惠灵顿海滨的蒂阿罗区（Te Aro）55 Cable Street，从惠灵顿火车站出发步行约15分钟，一路平坦。评分4.7★（26,440条评价），本文汇总游客评价、开放时间和参观建议。
-quickAnswer: 新西兰蒂帕帕国家博物馆（Museum of New Zealand Te Papa Tongarewa）坐落在惠灵顿海滨，地址为蒂阿罗区（Te Aro）55 Cable Street，从惠灵顿火车站步行过来约15分钟，全程是平路。目前开放时间为上午10点–下午6点。大王酸浆鱿、Rongomaraeroa毛利会堂和Toi Art艺术展厅都值得细看，建议预留三到四小时。出发前请上官网确认当月开放时间及收费情况。
+quickAnswer: 新西兰蒂帕帕国家博物馆（Museum of New Zealand Te Papa Tongarewa）坐落在惠灵顿海滨，地址为蒂阿罗区（Te Aro）55 Cable Street，从惠灵顿火车站步行过来约15分钟，全程是平路。开放时间为上午10点–下午6点。大王酸浆鱿、Rongomaraeroa毛利会堂和Toi Art艺术展厅都值得细看，建议预留三到四小时。出发前请上官网确认当月开放时间及收费情况。
 faq:
   - q: 参观蒂帕帕需要多长时间？
     a: 三到四小时足够看完Te Taiao自然展厅、Rongomaraeroa毛利会堂和Toi Art艺术展厅。如果只有两小时，就重点看大王酸浆鱿和毛利会堂。
   - q: 从惠灵顿火车站怎么去蒂帕帕？
     a: 沿海滨向南步行，经过皇后码头（Queens Wharf）即可到达55 Cable Street，全程平路，约15分钟。考特尼广场（Courtenay Place）的公交车站离这里只有一个街区。
   - q: 开放时间是几点？
-    a: 目前开放时间为上午10点–下午6点。逢节假日和活动，时间会有调整，出发前请查看蒂帕帕官网。
+    a: 开放时间为上午10点–下午6点。逢节假日和活动，时间会有调整，出发前请查看蒂帕帕官网。
   - q: 参观毛利会堂有什么需要注意的？
     a: 有。进入雕饰聚会厅前要脱鞋，说话放低声音，并遵守拍照相关的标识。现场的接待员可以为你讲解礼仪。
   - q: 蒂帕帕附近有什么可去的？

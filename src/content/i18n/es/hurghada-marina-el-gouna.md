@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hurghada-marina-el-gouna
-srcHash: 'bdcd7521ae18'
+srcHash: '6f9458c5535f'
 title: 'Marina El Gouna: guía de viaje de Hurghada (4.7★)'
 description: En El Gouna, la ciudad turística de lagunas situada en la costa del mar Rojo al norte de Hurghada, el puerto deportivo es el lugar por excelencia para comer, pasear y embarcarse en excursiones en barco. Con 4.7★ (1,544 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'En El Gouna, la ciudad turística de lagunas situada en la costa del mar Rojo al norte de Hurghada, el puerto deportivo es el lugar por excelencia para comer, pasear y embarcarse en excursiones en barco. Calcule una velada de dos a tres horas. Lo ideal es llegar antes de la puesta de sol: así podrá recorrer el muelle con luz natural y quedarse después a cenar junto a los barcos amarrados.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Marina El Gouna?
     a: Con dos o tres horas tendrá tiempo de recorrer el muelle y cenar con calma. Si además quiere hacer una excursión en barco o visitar el centro de El Gouna, reserve el día entero.
   - q: ¿Marina El Gouna abre por la noche?
-    a: Según Google, el puerto abre actualmente las 24 horas, y es por la noche cuando hay más ambiente y afluencia. Los restaurantes, las tiendas y los puestos de excursiones tienen cada uno su propio horario, así que consúltelo con el local que piense visitar.
+    a: Según Google, el puerto abre las 24 horas, y es por la noche cuando hay más ambiente y afluencia. Los restaurantes, las tiendas y los puestos de excursiones tienen cada uno su propio horario, así que consúltelo con el local que piense visitar.
   - q: ¿Hay que pagar para entrar en El Gouna?
     a: El Gouna es una ciudad turística cerrada, y es posible que a los no residentes se les pida una tasa de visitante en la entrada. Como las normas cambian, pregunte en su hotel o a su conductor qué se aplica actualmente. El precio figura en la entrada.
   - q: ¿Qué más hay cerca de Marina El Gouna?
@@ -50,7 +50,7 @@ Opciones de transporte:
 - **Traslados del hotel o de agencias**: muchos complejos de Hurghada venden excursiones nocturnas a El Gouna.
 - **Dentro de El Gouna**: los autobuses lanzadera locales y los tuk-tuks comunican el puerto con el centro (Downtown) y los hoteles.
 
-Según Google, el puerto abre actualmente las 24 horas. El muelle es un espacio público, pero cada restaurante, tienda y puesto de excursiones fija su propio horario.
+Según Google, el puerto abre las 24 horas. El muelle es un espacio público, pero cada restaurante, tienda y puesto de excursiones fija su propio horario.
 
 ## Comidas, barcos y veladas
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: glasgow-st-andrew-s-in-the-square
-srcHash: '4a732b63e7ea'
+srcHash: 'c9fbea819613'
 title: 'St Andrew''s in the Square: guía de viaje de Glasgow (4.6★)'
 description: 'A pocos minutos a pie de Glasgow Cross, en la Merchant City, se alza St Andrew''s in the Square, una iglesia restaurada del siglo XVIII. 4.6★ (266 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A pocos minutos a pie de Glasgow Cross, en plena Merchant City, se encuentra St Andrew's in the Square, una iglesia del siglo XVIII ya restaurada. Hoy funciona como centro cultural y acoge conciertos, ceilidhs y bodas. Actualmente abre de lunes a viernes de 10am–4pm y cierra los fines de semana. Lo más sensato, por tanto, es visitar el interior un día laborable durante el día y, si quiere oír la sala en acción, reservar entrada para alguno de sus eventos.
+quickAnswer: A pocos minutos a pie de Glasgow Cross, en plena Merchant City, se encuentra St Andrew's in the Square, una iglesia del siglo XVIII ya restaurada. Hoy funciona como centro cultural y acoge conciertos, ceilidhs y bodas. Abre de lunes a viernes de 10am–4pm y cierra los fines de semana. Lo más sensato, por tanto, es visitar el interior un día laborable durante el día y, si quiere oír la sala en acción, reservar entrada para alguno de sus eventos.
 faq:
   - q: ¿Cuándo se puede visitar el interior de St Andrew's in the Square?
-    a: Actualmente abre de lunes a viernes de 10am–4pm y permanece cerrado sábados y domingos. Los conciertos y ceilidhs siguen su propio calendario, y los alquileres privados pueden obligar a cerrar la sala, de modo que conviene consultar la programación del recinto antes de desplazarse expresamente.
+    a: Abre de lunes a viernes de 10am–4pm y permanece cerrado sábados y domingos. Los conciertos y ceilidhs siguen su propio calendario, y los alquileres privados pueden obligar a cerrar la sala, de modo que conviene consultar la programación del recinto antes de desplazarse expresamente.
   - q: ¿Cómo se llega en transporte público?
     a: La estación de Argyle Street (nivel inferior) queda a unos diez minutos a pie por Argyle Street y el Trongate. También se puede llegar caminando desde la estación de metro de St Enoch y desde la estación de High Street. La plaza se encuentra justo al este del Saltmarket, al sur de Glasgow Cross.
   - q: ¿Cuánto tiempo conviene dedicarle?

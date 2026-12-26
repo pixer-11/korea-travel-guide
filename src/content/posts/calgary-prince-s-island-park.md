@@ -115,7 +115,7 @@ From the downtown CTrain stations along 7 Avenue, you're looking at a 10–15 mi
 
 The typical foot traffic is easy to read. On weekdays and weekends alike, the calmest window is 7am–9am. At that hour you mostly share the paths with runners and cyclists commuting along the river, and the light comes low across the water.
 
-Try not to arrive on a weekend after 11am. From then until 10pm the park is at its busiest, the bridges slow down and good picnic shade is gone. Google currently lists the island as open 24 hours, but city park rules and event closures can change that, so check the City of Calgary's park page before planning a late visit.
+Try not to arrive on a weekend after 11am. From then until 10pm the park is at its busiest, the bridges slow down and good picnic shade is gone. Google lists the island as open 24 hours, but city park rules and event closures can change that, so check the City of Calgary's park page before planning a late visit.
 
 Summer is when the island fills. It's the home ground of the Calgary Folk Music Festival in July, and Canada Day crowds pack in on July 1. Theatre Calgary's Shakespeare by the Bow also runs here in summer. During ticketed events, parts of the island are fenced off, so look at the event calendar before you go.
 

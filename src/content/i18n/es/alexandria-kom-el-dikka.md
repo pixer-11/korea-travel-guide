@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: alexandria-kom-el-dikka
-srcHash: 'a49d3201c516'
+srcHash: '9dc0acaaaec5'
 title: 'Kom el Dikka: guía de viaje de Alejandría (4.3★)'
 description: 'En pleno centro de Alejandría, a pocos pasos de la estación de ferrocarril Misr y de la calle Horreya, se hunde el yacimiento romano de Kom el Dikka. 4.3★ (191 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Alejandría, a pocos pasos de la estación de ferrocarril Misr y de la calle Horreya, se encuentra Kom el Dikka, un yacimiento romano situado por debajo del nivel de la calle. Conserva un pequeño teatro de mármol, salas de conferencias de época romana tardía, unas termas y los mosaicos de aves de la Villa de los Pájaros. Actualmente abre todos los días de 8am–5pm, y con 1.5–2 horas se recorre sin prisas.
+quickAnswer: En pleno centro de Alejandría, a pocos pasos de la estación de ferrocarril Misr y de la calle Horreya, se encuentra Kom el Dikka, un yacimiento romano situado por debajo del nivel de la calle. Conserva un pequeño teatro de mármol, salas de conferencias de época romana tardía, unas termas y los mosaicos de aves de la Villa de los Pájaros. Abre todos los días de 8am–5pm, y con 1.5–2 horas se recorre sin prisas.
 faq:
   - q: ¿Dónde está Kom el Dikka y cómo se llega?
     a: Se encuentra en el barrio de Al Attarin, en el centro de Alejandría, junto a la calle Horreya y a pocos minutos a pie de la estación de ferrocarril Misr. Tanto los taxistas como las aplicaciones de transporte lo reconocen por su nombre. Desde la Corniche se llega en unos quince minutos caminando por la calle Nabi Daniel.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre todos los días de 8am–5pm. En los yacimientos arqueológicos de Egipto el horario puede variar en días festivos y durante el Ramadán, de modo que conviene confirmarlo antes de ir.
+    a: Abre todos los días de 8am–5pm. En los yacimientos arqueológicos de Egipto el horario puede variar en días festivos y durante el Ramadán, de modo que conviene confirmarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicar a Kom el Dikka?
     a: Calcule 1.5–2 horas para ver el teatro, las salas de conferencias, las termas, los mosaicos de la Villa de los Pájaros y el jardín de estatuas rescatadas del puerto.
   - q: ¿La entrada incluye la Villa de los Pájaros?
@@ -46,7 +46,7 @@ Junto a la entrada, un jardín al aire libre reúne piezas de granito y caliza r
 
 ## Cómo aprovechar la visita
 
-El yacimiento se disfruta más sin prisas y con algo de planificación. Por ahora abre todos los días de 8am–5pm, aunque en Egipto los horarios de los recintos arqueológicos pueden cambiar en festivos y durante el Ramadán; compruébelo antes de salir. Si llega cerca de la apertura, normalmente se adelantará a los grupos organizados y evitará el resplandor del mediodía sobre la piedra clara.
+El yacimiento se disfruta más sin prisas y con algo de planificación. Abre todos los días de 8am–5pm, aunque en Egipto los horarios de los recintos arqueológicos pueden cambiar en festivos y durante el Ramadán; compruébelo antes de salir. Si llega cerca de la apertura, normalmente se adelantará a los grupos organizados y evitará el resplandor del mediodía sobre la piedra clara.
 
 - **Entradas:** se compran en la taquilla, donde figuran los precios vigentes
 - **Pago:** lleve libras egipcias en billetes pequeños por si no se admite tarjeta

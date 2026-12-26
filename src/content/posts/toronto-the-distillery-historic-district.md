@@ -105,7 +105,7 @@ After your visit, Corktown Common and the newer Canary District are a short walk
 
 ## Beating the weekend crush
 
-This is one of Toronto's most-visited sights, so timing makes the biggest difference. Shops currently open at 10am Monday to Saturday and at 11am on Sunday. They close at 8pm Monday to Wednesday and on Sunday, and at 9pm Thursday to Saturday. These times can shift, especially in winter-market season.
+This is one of Toronto's most-visited sights, so timing makes the biggest difference. Shops open at 10am Monday to Saturday and at 11am on Sunday. They close at 8pm Monday to Wednesday and on Sunday, and at 9pm Thursday to Saturday. These times can shift, especially in winter-market season.
 
 - **Weekdays:** it's quietest from 10am to 11am. On Thursday and Friday the 8pm–9pm hour is also calm, which suits dinner and an after-dark walk under the lights.
 - **Saturday:** come at the 10am opening. The lanes stay packed from 1pm to 9pm, which is exactly when most visitors arrive.

@@ -44,37 +44,18 @@ place:
 tags:
   - puno
   - hidden gem
-quickAnswer: >-
-  Sillustani is a pre-Inca burial site of stone funerary towers (chullpas) on a
-  peninsula in Lake Umayo, about 34 km northwest of Puno. Most people visit on a
-  half-day tour from Puno or stop on the way to Juliaca airport; plan 1.5–2
-  hours on site. It is currently open 8am–5pm, but check the official hours
-  before going.
+quickAnswer: Sillustani is a pre-Inca burial site of stone funerary towers (chullpas) on a peninsula in Lake Umayo, about 34 km northwest of Puno. Most people visit on a half-day tour from Puno or stop on the way to Juliaca airport; plan 1.5–2 hours on site. It is open 8am–5pm, but check the official hours before going.
 faq:
   - q: How far is Sillustani from Puno?
-    a: >-
-      About 34 km northwest, roughly 45 minutes by road. It is also close to
-      Juliaca airport, so many travellers stop there on their way to a flight.
+    a: About 34 km northwest, roughly 45 minutes by road. It is also close to Juliaca airport, so many travellers stop there on their way to a flight.
   - q: How long should I spend at Sillustani?
-    a: >-
-      Plan 1.5–2 hours on site to walk the ridge and see the main towers. Allow
-      3–4 hours in total from Puno.
+    a: Plan 1.5–2 hours on site to walk the ridge and see the main towers. Allow 3–4 hours in total from Puno.
   - q: What are the opening hours?
-    a: >-
-      It is currently open 8am–5pm every day of the week. Hours at
-      archaeological sites change through the year and on some holidays, so
-      check the official schedule before you go.
+    a: It is open 8am–5pm every day of the week. Hours at archaeological sites change through the year and on some holidays, so check the official schedule before you go.
   - q: Is the altitude a problem?
-    a: >-
-      The site is at nearly 3,900 metres, and there is a short climb up stone
-      steps to the ridge. Walk slowly, especially if you have only just arrived
-      in the highlands.
+    a: The site is at nearly 3,900 metres, and there is a short climb up stone steps to the ridge. Walk slowly, especially if you have only just arrived in the highlands.
   - q: Do I need a guide?
-    a: >-
-      It is strongly recommended. Guides explain the difference between the
-      Colla and Inca towers and point out the carved lizard on the Lagarto
-      chullpa. Tours include one, and independent visitors can usually hire one
-      at the entrance.
+    a: It is strongly recommended. Guides explain the difference between the Colla and Inca towers and point out the carved lizard on the Lagarto chullpa. Tours include one, and independent visitors can usually hire one at the entrance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-06'

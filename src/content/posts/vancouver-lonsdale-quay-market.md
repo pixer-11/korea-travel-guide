@@ -58,18 +58,18 @@ place:
 tags:
   - "vancouver"
   - "local market"
-quickAnswer: "Lonsdale Quay Market sits on the North Vancouver waterfront beside the Lonsdale Quay SeaBus terminal, a short ferry ride across Burrard Inlet from Waterfront Station downtown. It's currently open 9am–7pm every day. Come between 9am and 11am, when it's usually quietest, and try to avoid weekends from 12pm to 7pm, when the crowds are heaviest."
+quickAnswer: Lonsdale Quay Market sits on the North Vancouver waterfront beside the Lonsdale Quay SeaBus terminal, a short ferry ride across Burrard Inlet from Waterfront Station downtown. It's open 9am–7pm every day. Come between 9am and 11am, when it's usually quietest, and try to avoid weekends from 12pm to 7pm, when the crowds are heaviest.
 faq:
-  - q: "How do I get to Lonsdale Quay Market from downtown Vancouver?"
-    a: "Take the SeaBus from Waterfront Station across Burrard Inlet. The crossing takes about a quarter of an hour, and it docks right across from the market. You can pay with a Compass Card or tap a contactless bank card at the gates."
-  - q: "When is the quietest time to visit Lonsdale Quay Market?"
-    a: "It's usually quietest from 9am to 11am on both weekdays and weekends. Try not to visit on a weekend between 12pm and 7pm, when it's busiest."
-  - q: "What are the opening hours?"
-    a: "At the moment the market is open 9am–7pm every day of the week. Hours can change, so check before a late visit."
-  - q: "How long should I spend there?"
-    a: "Allow an hour to an hour and a half for the food floor, the upstairs shops and the boardwalk. Add the Shipyards District and Lower Lonsdale and you have a half day."
-  - q: "What's nearby?"
-    a: "The Shipyards District and the Polygon Gallery are a short walk east along the waterfront, and Lower Lonsdale is uphill. Bus 236 from the quay's bus exchange goes to Capilano Suspension Bridge Park and Grouse Mountain."
+  - q: How do I get to Lonsdale Quay Market from downtown Vancouver?
+    a: Take the SeaBus from Waterfront Station across Burrard Inlet. The crossing takes about a quarter of an hour, and it docks right across from the market. You can pay with a Compass Card or tap a contactless bank card at the gates.
+  - q: When is the quietest time to visit Lonsdale Quay Market?
+    a: It's usually quietest from 9am to 11am on both weekdays and weekends. Try not to visit on a weekend between 12pm and 7pm, when it's busiest.
+  - q: What are the opening hours?
+    a: The market is open 9am–7pm every day of the week. Hours can change, so check before a late visit.
+  - q: How long should I spend there?
+    a: Allow an hour to an hour and a half for the food floor, the upstairs shops and the boardwalk. Add the Shipyards District and Lower Lonsdale and you have a half day.
+  - q: What's nearby?
+    a: The Shipyards District and the Polygon Gallery are a short walk east along the waterfront, and Lower Lonsdale is uphill. Bus 236 from the quay's bus exchange goes to Capilano Suspension Bridge Park and Grouse Mountain.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
@@ -115,7 +115,7 @@ A few habits that help here:
 - **Pay by card.** Cards and tap payments are accepted almost everywhere in Canada, including at market counters.
 - **Tipping at counters is optional.** The card machine may prompt you for a tip. For counter service it's your choice; for table service, 15–20% is the norm in Canada.
 - **Tap on for the SeaBus.** You can use a Compass Card or tap a contactless bank card at the fare gates. The current fare is posted on the TransLink website and at the terminal.
-- **Keep track of closing time.** The market currently closes at 7pm, so a late-evening crossing means the shutters may be down when you arrive.
+- **Keep track of closing time.** The market closes at 7pm, so a late-evening crossing means the shutters may be down when you arrive.
 
 ## The SeaBus as part of the outing
 

@@ -41,18 +41,18 @@ place:
 tags:
   - "kurashiki"
   - "hidden gem"
-quickAnswer: "Shinkeien is a small Japanese garden and Meiji-era villa in Kurashiki's Bikan Historical Quarter. It sits right beside the Ohara Museum of Art, about a 15-minute walk from JR Kurashiki Station. It's currently open 9:00 AM–5:15 PM every day, and you can see it in 20–40 minutes, so it's an easy, quiet break from the canal crowds."
+quickAnswer: Shinkeien is a small Japanese garden and Meiji-era villa in Kurashiki's Bikan Historical Quarter. It sits right beside the Ohara Museum of Art, about a 15-minute walk from JR Kurashiki Station. It's open 9:00 AM–5:15 PM every day, and you can see it in 20–40 minutes, so it's an easy, quiet break from the canal crowds.
 faq:
-  - q: "Where is Shinkeien in Kurashiki?"
-    a: "It's in the Bikan Historical Quarter at 1-1-20 Chūō, right beside the Ohara Museum of Art on the Kurashiki River canal."
-  - q: "How do I get to Shinkeien from Kurashiki Station?"
-    a: "Leave JR Kurashiki Station by the south exit and walk south along Chūō-dōri for about 15 minutes until you reach the canal. The garden is next to the Ohara Museum of Art."
-  - q: "What are Shinkeien's opening hours?"
-    a: "At the moment Google lists it as open 9:00 AM–5:15 PM every day. Garden hours can change with the season and on holidays, so check the official City of Kurashiki listing before you go."
-  - q: "How long should I spend at Shinkeien?"
-    a: "About 20–40 minutes is enough to walk the garden and look at the villa. Stay longer if you want to sit and take in the views from the house."
-  - q: "What else is near Shinkeien?"
-    a: "The Ohara Museum of Art is next door. The canal boats, Kurashiki Ivy Square, the Kurashiki Museum of Folkcraft and Achi Shrine are all a short walk away."
+  - q: Where is Shinkeien in Kurashiki?
+    a: It's in the Bikan Historical Quarter at 1-1-20 Chūō, right beside the Ohara Museum of Art on the Kurashiki River canal.
+  - q: How do I get to Shinkeien from Kurashiki Station?
+    a: Leave JR Kurashiki Station by the south exit and walk south along Chūō-dōri for about 15 minutes until you reach the canal. The garden is next to the Ohara Museum of Art.
+  - q: What are Shinkeien's opening hours?
+    a: Google lists it as open 9:00 AM–5:15 PM every day. Garden hours can change with the season and on holidays, so check the official City of Kurashiki listing before you go.
+  - q: How long should I spend at Shinkeien?
+    a: About 20–40 minutes is enough to walk the garden and look at the villa. Stay longer if you want to sit and take in the views from the house.
+  - q: What else is near Shinkeien?
+    a: The Ohara Museum of Art is next door. The canal boats, Kurashiki Ivy Square, the Kurashiki Museum of Folkcraft and Achi Shrine are all a short walk away.
 aiGenerated: true
 draft: false
 ---
@@ -121,6 +121,6 @@ Plan on 20–40 minutes here, longer if you want to sit. It works well as a paus
 - **Achi Shrine**, up the hill behind the quarter, with views over the tiled roofs
 - **Kurashiki Museum of Folkcraft**, in converted rice granaries along the canal
 
-At the moment the garden is open 9:00 AM–5:15 PM every day of the week. Garden hours can shift through the year and on holidays, so check the official City of Kurashiki listing before you plan around them.
+The garden is open 9:00 AM–5:15 PM every day of the week. Garden hours can shift through the year and on holidays, so check the official City of Kurashiki listing before you plan around them.
 
 Day-trippers tend to arrive mid-morning and spread along the canal. Coming early, or making Shinkeien your quiet stop between the museum and the boats, usually means you'll share it with very few people.

@@ -48,37 +48,18 @@ place:
 tags:
   - alexandria
   - top attraction
-quickAnswer: >-
-  The Serapeum of Alexandria sits on a low hill in the Karmouz district, crowned
-  by Pompey's Pillar, a single red-granite Roman column with sphinxes and
-  underground temple galleries around it. Plan 45 minutes to an hour, arrive
-  near the 9am opening for softer light and cooler stone, and pair it with the
-  Catacombs of Kom El Shoqafa a short walk away. Hours currently run 9am–5pm,
-  but they shift through the year, so check the official site before you go.
+quickAnswer: The Serapeum of Alexandria sits on a low hill in the Karmouz district, crowned by Pompey's Pillar, a single red-granite Roman column with sphinxes and underground temple galleries around it. Plan 45 minutes to an hour, arrive near the 9am opening for softer light and cooler stone, and pair it with the Catacombs of Kom El Shoqafa a short walk away. Hours run 9am–5pm, but they shift through the year, so check the official site before you go.
 faq:
   - q: How long do I need at the Serapeum of Alexandria?
-    a: >-
-      About 45 minutes to an hour covers Pompey's Pillar, the sphinxes and the
-      underground galleries. Add another hour or so if you walk on to the
-      Catacombs of Kom El Shoqafa nearby.
+    a: About 45 minutes to an hour covers Pompey's Pillar, the sphinxes and the underground galleries. Add another hour or so if you walk on to the Catacombs of Kom El Shoqafa nearby.
   - q: What are the opening hours?
-    a: >-
-      At the moment the site opens 9am–5pm. Hours at Egyptian heritage sites
-      shift with the season and around holidays, so check the official
-      antiquities channels before you go.
+    a: The site opens 9am–5pm. Hours at Egyptian heritage sites shift with the season and around holidays, so check the official antiquities channels before you go.
   - q: How do I get there from downtown Alexandria?
-    a: >-
-      Take a taxi or ride-hailing car from Raml Station or the Corniche to
-      Karmouz. Ask for "Amoud El Sawari", the local name for Pompey's Pillar.
+    a: Take a taxi or ride-hailing car from Raml Station or the Corniche to Karmouz. Ask for "Amoud El Sawari", the local name for Pompey's Pillar.
   - q: What is the best time of day to visit?
-    a: >-
-      Early morning, close to the 9am opening. The hill has almost no shade, and
-      arriving early usually puts you ahead of the mid-morning tour groups.
+    a: Early morning, close to the 9am opening. The hill has almost no shade, and arriving early usually puts you ahead of the mid-morning tour groups.
   - q: What else is nearby?
-    a: >-
-      The Catacombs of Kom El Shoqafa are a short walk away. The Roman
-      Amphitheatre at Kom El Dikka and the Graeco-Roman Museum are a quick ride
-      north toward downtown.
+    a: The Catacombs of Kom El Shoqafa are a short walk away. The Roman Amphitheatre at Kom El Dikka and the Graeco-Roman Museum are a quick ride north toward downtown.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-10'
@@ -128,7 +109,7 @@ There is almost no shade on the hill. The granite and limestone soak up the sun,
 
 Bring a hat and water. Wear shoes with grip: the gallery steps are worn smooth and the ground above is uneven rubble. Allow 45 minutes to an hour. That covers a slow lap of the column, the sphinxes and the tunnels.
 
-At the moment the site opens 9am–5pm. Egyptian heritage sites adjust their hours with the season and around holidays, so confirm on the official Ministry of Tourism and Antiquities channels before you plan a late visit.
+The site opens 9am–5pm. Egyptian heritage sites adjust their hours with the season and around holidays, so confirm on the official Ministry of Tourism and Antiquities channels before you plan a late visit.
 
 ## Pairing it with the catacombs
 

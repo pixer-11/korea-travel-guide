@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hobart-salamanca-arts-centre
-srcHash: 'e593a141f84f'
+srcHash: 'b98b3727e56f'
 title: 'Salamanca Arts Centre: guía de viaje de Hobart (4.6★)'
 description: 'En el número 77 de Salamanca Place, en Battery Point (Hobart), un conjunto de almacenes de arenisca del siglo XIX alberga hoy galerías, talleres de artistas, teatros y pequeñas tiendas: es el Salamanca Arts Centre. Con una valoración de 4.6★ (297 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos útiles.'
-quickAnswer: El Salamanca Arts Centre ocupa varios almacenes de arenisca del siglo XIX situados en el 77 de Salamanca Place, en Battery Point (Hobart). Hoy sus muros acogen galerías, talleres de artistas, teatros y pequeñas tiendas. Actualmente abre todos los días de 9am–5pm, así que conviene reservar una o dos horas con luz de día. La visita se completa bien con el mercado de los sábados que se instala a sus puertas (Salamanca Market) o con un paseo escaleras arriba por Kelly's Steps hasta Battery Point.
+quickAnswer: El Salamanca Arts Centre ocupa varios almacenes de arenisca del siglo XIX situados en el 77 de Salamanca Place, en Battery Point (Hobart). Hoy sus muros acogen galerías, talleres de artistas, teatros y pequeñas tiendas. Abre todos los días de 9am–5pm, así que conviene reservar una o dos horas con luz de día. La visita se completa bien con el mercado de los sábados que se instala a sus puertas (Salamanca Market) o con un paseo escaleras arriba por Kelly's Steps hasta Battery Point.
 faq:
   - q: ¿Dónde se encuentra exactamente el Salamanca Arts Centre?
     a: Su dirección es 77 Salamanca Pl, Battery Point, en el frente marítimo sur de Hobart. Ocupa una serie de antiguos almacenes de arenisca de Salamanca Place, a poca distancia a pie tanto del centro de la ciudad como del muelle de Brooke Street Pier.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente el edificio abre todos los días de 9am–5pm. Los talleres, las tiendas y las funciones de teatro tienen cada uno su propio horario, por lo que es recomendable consultar en la web oficial la programación de esa semana antes de ir.
+    a: El edificio abre todos los días de 9am–5pm. Los talleres, las tiendas y las funciones de teatro tienen cada uno su propio horario, por lo que es recomendable consultar en la web oficial la programación de esa semana antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una o dos horas se recorren sin prisa las galerías, los talleres y las tiendas. Si piensa asistir a un espectáculo o combinar la visita con el mercado de Salamanca y un paseo por Kelly's Steps hasta Battery Point, cuente con más tiempo.
   - q: ¿Es mejor ir en sábado o entre semana?

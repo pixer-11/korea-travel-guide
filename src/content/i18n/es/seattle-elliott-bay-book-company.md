@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seattle-elliott-bay-book-company
-srcHash: '8fa09a0b6fc6'
+srcHash: '24f05bb8c76f'
 title: 'Elliott Bay Book Company: guía de viaje de Seattle (4.9★)'
 description: En el barrio de Capitol Hill, en Seattle, a pocos minutos a pie de la estación de tren ligero Capitol Hill, se encuentra Elliott Bay Book Company, una gran librería independiente situada en 1521 10th Ave. Tiene una valoración de 4.9★ (5,005 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: Elliott Bay Book Company es una gran librería independiente situada en 1521 10th Ave, en el barrio de Capitol Hill (Seattle). Se llega a pie en pocos minutos desde la estación de tren ligero Capitol Hill. Actualmente abre todos los días de 9 a. m. a 10 p. m. Los momentos más tranquilos son las mañanas de entre semana, de 9 a. m. a 12 p. m., y cualquier noche de 9 p. m. a 10 p. m. Conviene evitar los fines de semana entre las 11 a. m. y las 8 p. m.
+quickAnswer: Elliott Bay Book Company es una gran librería independiente situada en 1521 10th Ave, en el barrio de Capitol Hill (Seattle). Se llega a pie en pocos minutos desde la estación de tren ligero Capitol Hill. Abre todos los días de 9 a. m. a 10 p. m. Los momentos más tranquilos son las mañanas de entre semana, de 9 a. m. a 12 p. m., y cualquier noche de 9 p. m. a 10 p. m. Conviene evitar los fines de semana entre las 11 a. m. y las 8 p. m.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Elliott Bay Book Company?
     a: Entre semana, la librería suele estar más tranquila de 9 a. m. a 12 p. m. y de 9 p. m. a 10 p. m. Los fines de semana, en cambio, solo hay calma de 9 a. m. a 10 a. m. y de 9 p. m. a 10 p. m. La franja de mayor afluencia va de las 11 a. m. a las 8 p. m. del sábado y el domingo, así que es mejor evitarla.
   - q: ¿Cómo se llega en transporte público?
     a: Tome el tren ligero Link hasta la estación Capitol Hill. Desde allí, camine hacia el sur por Broadway en dirección a Pine Street y luego gire hacia el este hasta la 10th Avenue. El trayecto a pie dura menos de diez minutos. También puede usar el tranvía First Hill Streetcar, que circula por Broadway.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre todos los días de la semana de 9 a. m. a 10 p. m. Como el horario puede variar, le recomendamos consultar la página web de la librería antes de ir.
+    a: Abre todos los días de la semana de 9 a. m. a 10 p. m. Como el horario puede variar, le recomendamos consultar la página web de la librería antes de ir.
   - q: ¿Hace falta entrada para las lecturas de autores?
     a: Depende del acto. En el calendario de eventos de la web de la librería aparecen todas las lecturas, y en cada una se indica si hay que inscribirse o comprar entrada. Si el autor es muy conocido, conviene llegar con antelación.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -53,7 +53,7 @@ Los lectores de Seattle tienen aquí una costumbre muy arraigada. Lo que de verd
 
 ## Elija bien la hora
 
-Actualmente la librería abre todos los días de 9 a. m. a 10 p. m. Como el horario puede cambiar, consulte la web antes de acudir a última hora. El momento elegido influye mucho en la experiencia. Entre semana, las horas más tranquilas van de 9 a. m. a 12 p. m. y, de nuevo, de 9 p. m. hasta el cierre a las 10 p. m.
+La librería abre todos los días de 9 a. m. a 10 p. m. Como el horario puede cambiar, consulte la web antes de acudir a última hora. El momento elegido influye mucho en la experiencia. Entre semana, las horas más tranquilas van de 9 a. m. a 12 p. m. y, de nuevo, de 9 p. m. hasta el cierre a las 10 p. m.
 
 El fin de semana el ambiente cambia por completo. Sábados y domingos solo hay calma de 9 a. m. a 10 a. m. y de 9 p. m. a 10 p. m. Evite la franja de 11 a. m. a 8 p. m., cuando los pasillos se llenan y la cola de la caja crece.
 

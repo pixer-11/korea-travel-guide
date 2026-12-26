@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tigre-puerto-de-frutos
-srcHash: '8cb430bb5025'
+srcHash: '4dd5e2d862d8'
 title: 'Puerto de Frutos: guía de viaje de Tigre (4.5★)'
 description: 'A orillas del Río Luján, en Sarmiento 160, el Puerto de Frutos de Tigre es un gran mercado de artesanías y artículos para el hogar situado a una hora al norte de Buenos Aires en el tren Mitre. 4.5★ (104,554 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A orillas del Río Luján, en Sarmiento 160, el Puerto de Frutos de Tigre es un gran mercado de artesanías y artículos para el hogar situado a una hora al norte de Buenos Aires en el tren Mitre. Actualmente abre de 10am–6pm entre semana y de 10am–8pm los fines de semana. Lo ideal es acudir un día laborable entre las 10am y las 12pm, ya que los fines de semana, de 12pm a 8pm, se llena por completo.
+quickAnswer: A orillas del Río Luján, en Sarmiento 160, el Puerto de Frutos de Tigre es un gran mercado de artesanías y artículos para el hogar situado a una hora al norte de Buenos Aires en el tren Mitre. Abre de 10am–6pm entre semana y de 10am–8pm los fines de semana. Lo ideal es acudir un día laborable entre las 10am y las 12pm, ya que los fines de semana, de 12pm a 8pm, se llena por completo.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Puerto de Frutos?
     a: La mayor tranquilidad se encuentra entre semana, de 10am a 12pm. La afluencia alcanza su punto máximo los fines de semana de 12pm–8pm, así que conviene evitar esa franja siempre que sea posible.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de lunes a viernes de 10am–6pm, y sábados y domingos de 10am–8pm. Como cada puesto fija su propio horario, es recomendable consultarlo antes de ir.
+    a: Abre de lunes a viernes de 10am–6pm, y sábados y domingos de 10am–8pm. Como cada puesto fija su propio horario, es recomendable consultarlo antes de ir.
   - q: ¿Cómo se llega al Puerto de Frutos desde Buenos Aires?
     a: Desde Retiro, la línea Mitre lleva hasta Tigre en aproximadamente una hora; desde allí quedan unos 15 minutos a pie hasta Sarmiento 160. Una alternativa más lenta, pero con mejores vistas, es el Tren de la Costa hasta la estación Delta.
   - q: ¿Cuánto tiempo conviene dedicarle?

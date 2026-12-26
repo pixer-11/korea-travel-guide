@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: avignon-belvedere-panoramique-du-rhone
-srcHash: '72c9125b2524'
+srcHash: '4a498479944e'
 title: 'Belvédère Panoramique du Rhône: guía de viaje de Aviñón'
 description: Pequeño y poco conocido, el Belvédère Panoramique du Rhône es un mirador de Aviñón que se asoma al Ródano frente al puente de Saint-Bénézet, la isla de la Barthelasse y Villeneuve-lès-Avignon.
-quickAnswer: Pequeño y aún poco conocido, el Belvédère Panoramique du Rhône es un mirador de Aviñón que se asoma al Ródano frente al puente de Saint-Bénézet, la isla de la Barthelasse y Villeneuve-lès-Avignon. Según la información publicada, actualmente abre todos los días de 7:30am–6pm. Como este horario varía a lo largo del año, conviene confirmarlo antes de planear una visita a última hora. Calcule entre 20 y 40 minutos y aproveche para recorrer también las murallas y el Palacio de los Papas.
+quickAnswer: Pequeño y aún poco conocido, el Belvédère Panoramique du Rhône es un mirador de Aviñón que se asoma al Ródano frente al puente de Saint-Bénézet, la isla de la Barthelasse y Villeneuve-lès-Avignon. Según la información publicada, abre todos los días de 7:30am–6pm. Como este horario varía a lo largo del año, conviene confirmarlo antes de planear una visita a última hora. Calcule entre 20 y 40 minutos y aproveche para recorrer también las murallas y el Palacio de los Papas.
 faq:
   - q: ¿Cuál es el horario del Belvédère Panoramique du Rhône?
-    a: Según la información publicada, actualmente abre todos los días de la semana de 7:30am–6pm. Los miradores de Aviñón cambian de horario según la estación, así que le recomendamos consultarlo antes de planear una visita a última hora.
+    a: Según la información publicada, abre todos los días de la semana de 7:30am–6pm. Los miradores de Aviñón cambian de horario según la estación, así que le recomendamos consultarlo antes de planear una visita a última hora.
   - q: ¿Cómo se llega si la dirección corresponde a un camino sin nombre?
     a: Antes de salir, guarde en el teléfono la ubicación que aparece en el mapa. Desde la estación de Avignon Centre, entre en el recinto amurallado por la Porte de la República y diríjase hacia el lado de la ciudad que da al río.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -45,7 +45,7 @@ La mayor parte del casco antiguo se recorre mejor a pie, ya que la circulación 
 
 ## Cómo aprovechar el horario
 
-Actualmente, el listado indica un horario de 7:30am–6pm, idéntico todos los días de la semana. Tómelo como el horario de esta temporada y no como una norma fija: los miradores y jardines de Aviñón lo modifican a lo largo del año, de modo que conviene consultarlo antes de planear una visita por la tarde.
+El listado indica un horario de 7:30am–6pm, idéntico todos los días de la semana. Tómelo como el horario de esta temporada y no como una norma fija: los miradores y jardines de Aviñón lo modifican a lo largo del año, de modo que conviene consultarlo antes de planear una visita por la tarde.
 
 Dentro de esa franja, la luz hace casi todo el trabajo. A primera hora, el sol llega desde detrás de la ciudad e ilumina de frente Villeneuve y los arcos del puente. A media tarde, en cambio, se mira más a contraluz y el río adquiere un brillo plateado.
 

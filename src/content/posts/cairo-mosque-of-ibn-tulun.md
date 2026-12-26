@@ -77,7 +77,7 @@ Once you're back down, walk the arcades slowly. The beauty here is in the small 
 - **Wooden frieze:** a long band of sycamore wood carved with Qur'anic verses in Kufic script runs under the ceiling.
 - **The fountain house:** Sultan Lajin added the domed ablution fountain at the centre during his restoration in 1296.
 
-Late-afternoon light catches the stucco at a low angle and brings out the carving. The mosque closes at 4pm at present, though, so leave time before the doors shut.
+Late-afternoon light catches the stucco at a low angle and brings out the carving. The mosque closes at 4pm, though, so leave time before the doors shut.
 
 ## Shoes, scarves and prayer times
 

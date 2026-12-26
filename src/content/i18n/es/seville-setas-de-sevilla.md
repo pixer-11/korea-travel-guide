@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-setas-de-sevilla
-srcHash: 'aaaa56267975'
+srcHash: '0db63205e39c'
 title: 'Setas de Sevilla: guía de viaje de Sevilla (4.4★)'
 description: En pleno Casco Antiguo de Sevilla, las Setas forman la enorme sombrilla de madera que cubre la Plaza de la Encarnación. Con una valoración de 4.4★ (114,094 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos útiles.
 quickAnswer: Sobre la Plaza de la Encarnación, en el Casco Antiguo de Sevilla, se alza la enorme sombrilla de madera conocida como Setas de Sevilla. Bajo ella se conservan ruinas romanas y andalusíes, y en lo alto recorre la cubierta una pasarela sinuosa con vistas al casco histórico. Cualquier día de la semana, la franja más tranquila suele ser de 10am a 12pm. Conviene evitar los fines de semana de 3pm a 11pm, cuando se forman colas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar las Setas de Sevilla?
     a: Según la previsión de BestTime, la franja más tranquila va de 10am a 12pm, tanto entre semana como en fin de semana. Los fines de semana entre las 3pm y las 11pm suelen concentrar la mayor afluencia y largas colas para el ascensor, así que es mejor evitarlos.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 9:30am a 11:45pm. Como el horario varía según la temporada y los festivos, antes de ir consulte en la web oficial el calendario de este mes.
+    a: Abre todos los días de 9:30am a 11:45pm. Como el horario varía según la temporada y los festivos, antes de ir consulte en la web oficial el calendario de este mes.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 45 y 90 minutos. Es tiempo suficiente para ver las ruinas romanas y andalusíes del Antiquarium y recorrer sin prisa la pasarela de la cubierta. Si también quiere curiosear por el Mercado de la Encarnación, a pie de calle, reserve algo más.
   - q: ¿Cómo se llega a las Setas de Sevilla?
@@ -50,7 +50,7 @@ Aquí el momento elegido importa más que en la mayoría de los monumentos. Seg�
 
 Procure no llegar en fin de semana entre las **3pm y las 11pm**, que es el tramo de mayor afluencia. Al atardecer todo el mundo quiere estar arriba, así que los sábados y domingos encontrará la barandilla abarrotada. Si busca la hora dorada, tendrá más posibilidades de hacerse un hueco un día laborable.
 
-Actualmente abre todos los días de 9:30am a 11:45pm. Como el horario de monumentos de este tipo varía según la temporada y los festivos, consulte en la web oficial el de este mes. Cuando cae la noche, el casco antiguo se ilumina a sus pies y la madera resplandece bajo su propia iluminación.
+Abre todos los días de 9:30am a 11:45pm. Como el horario de monumentos de este tipo varía según la temporada y los festivos, consulte en la web oficial el de este mes. Cuando cae la noche, el casco antiguo se ilumina a sus pies y la madera resplandece bajo su propia iluminación.
 
 ## Cómo llegar a la Plaza de la Encarnación
 

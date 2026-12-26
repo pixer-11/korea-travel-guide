@@ -37,40 +37,18 @@ place:
 tags:
   - luxor
   - Valley of the Queens
-quickAnswer: >-
-  The Valley of the Queens sits on Luxor's West Bank, at the southern end of the
-  Theban Necropolis, a short drive past the Colossi of Memnon. It holds around
-  90 tombs of royal wives and princes, and the highlight is the tomb of
-  Nefertari, which needs its own separate ticket. Go early: it currently opens
-  at 6am, and a morning visit of 1.5–2 hours beats the afternoon heat.
+quickAnswer: 'The Valley of the Queens sits on Luxor''s West Bank, at the southern end of the Theban Necropolis, a short drive past the Colossi of Memnon. It holds around 90 tombs of royal wives and princes, and the highlight is the tomb of Nefertari, which needs its own separate ticket. Go early: it opens at 6am, and a morning visit of 1.5–2 hours beats the afternoon heat.'
 faq:
   - q: How do I get to the Valley of the Queens from Luxor?
-    a: >-
-      Cross to the West Bank by taxi over the bridge south of town, or take the
-      public ferry from the East Bank corniche and pick up a taxi there. The
-      valley is a few minutes past the Colossi of Memnon. Arrange for your
-      driver to wait, as there's no public transport into the wadi.
+    a: Cross to the West Bank by taxi over the bridge south of town, or take the public ferry from the East Bank corniche and pick up a taxi there. The valley is a few minutes past the Colossi of Memnon. Arrange for your driver to wait, as there's no public transport into the wadi.
   - q: Is the tomb of Nefertari included in the standard ticket?
-    a: >-
-      No. Nefertari's tomb (QV66) needs a separate premium ticket and has
-      strictly limited time inside. Current prices are posted at the ticket
-      office and on the official Egyptian antiquities ticketing site.
-  - q: 'What are the opening hours, and when should I go?'
-    a: >-
-      It currently opens 6am to 5pm, but West Bank hours shift through the year,
-      so check the official site for this month's times. Arriving early gives
-      cooler air, and you usually get there before tour groups coming over from
-      the Valley of the Kings.
+    a: No. Nefertari's tomb (QV66) needs a separate premium ticket and has strictly limited time inside. Current prices are posted at the ticket office and on the official Egyptian antiquities ticketing site.
+  - q: What are the opening hours, and when should I go?
+    a: It opens 6am to 5pm, but West Bank hours shift through the year, so check the official site for this month's times. Arriving early gives cooler air, and you usually get there before tour groups coming over from the Valley of the Kings.
   - q: How long do I need at the Valley of the Queens?
-    a: >-
-      Allow about 1.5–2 hours to see the open tombs, and longer if you add
-      Nefertari. It fits easily into a half day with Medinet Habu and Deir
-      el-Medina nearby.
+    a: Allow about 1.5–2 hours to see the open tombs, and longer if you add Nefertari. It fits easily into a half day with Medinet Habu and Deir el-Medina nearby.
   - q: Which tombs are open to visitors?
-    a: >-
-      Only a few are open at any time, and they rotate. Amenherkhepshef (QV55),
-      Khaemwaset (QV44) and Titi (QV52) are often open. Check the list at the
-      gate on the day.
+    a: Only a few are open at any time, and they rotate. Amenherkhepshef (QV55), Khaemwaset (QV44) and Titi (QV52) are often open. Check the list at the gate on the day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

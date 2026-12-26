@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-the-national-gallery
-srcHash: '4d52dbdc9002'
+srcHash: '2a10a576cb61'
 title: 'National Gallery de Londres: guía de viaje (4.8★)'
 description: 'En el lado norte de Trafalgar Square, en pleno centro de Londres y a pocos minutos a pie de la estación de Charing Cross, se encuentra la National Gallery. Valoración de 4.8★ (64,690 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La National Gallery ocupa el lado norte de Trafalgar Square, en el centro de Londres, a pocos minutos a pie de la estación de Charing Cross. La entrada a la colección permanente es gratuita. Los momentos más tranquilos son de 10am a 11am y, entre semana, de nuevo a partir de las 5pm. Conviene evitar los fines de semana entre las 12pm y las 5pm, cuando se registra la mayor afluencia.
@@ -39,7 +39,7 @@ De vez en cuando los cuadros cambian de sala o se prestan a otras instituciones.
 
 ## Cuándo ir
 
-En la actualidad, el horario es de 10am a 6pm de sábado a jueves, y los viernes se amplía hasta las 9pm. Los museos modifican sus horarios en festivos y con motivo de eventos especiales, así que conviene consultar la web oficial antes de planear una visita concreta.
+El horario es de 10am a 6pm de sábado a jueves, y los viernes se amplía hasta las 9pm. Los museos modifican sus horarios en festivos y con motivo de eventos especiales, así que conviene consultar la web oficial antes de planear una visita concreta.
 
 La afluencia suele seguir una pauta muy clara. Cualquier día, la franja más tranquila es de 10am a 11am, por lo que llegar a la hora de apertura compensa. Entre semana el ambiente suele calmarse de nuevo a partir de las 5pm. Los viernes, la franja de 5pm a 7pm es una buena opción, y aún quedan tres horas de apertura nocturna antes del cierre.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ulaanbaatar-lanzhou-beef-noodles-halal-restaurant
-srcHash: '6e4439815129'
+srcHash: '23ef445a94bf'
 title: 'Lanzhou Beef Noodles (Halal restaurant): dónde comer en Ulán Bator'
 description: A los pies del Puente de la Paz (Peace Bridge), en el distrito de Khan-Uul (HUD 1st khoroo), Lanzhou Beef Noodles (Halal restaurant) sirve fideos halal a precios moderados. Queda a unos 20 minutos a pie al sur de la Plaza Sükhbaatar por la avenida Chinggis.
-quickAnswer: A los pies del Puente de la Paz (Peace Bridge), en el distrito de Khan-Uul (HUD 1st khoroo), Lanzhou Beef Noodles (Halal restaurant) sirve fideos halal a precios moderados. Se llega en unos 20 minutos a pie desde la Plaza Sükhbaatar, bajando hacia el sur por la avenida Chinggis. Por ahora abre de lunes a sábado de 9am–11pm y cierra los domingos. En una ciudad donde el invierno no da tregua, es una buena opción tanto para un desayuno caliente como para una cena tardía.
+quickAnswer: A los pies del Puente de la Paz (Peace Bridge), en el distrito de Khan-Uul (HUD 1st khoroo), Lanzhou Beef Noodles (Halal restaurant) sirve fideos halal a precios moderados. Se llega en unos 20 minutos a pie desde la Plaza Sükhbaatar, bajando hacia el sur por la avenida Chinggis. Abre de lunes a sábado de 9am–11pm y cierra los domingos. En una ciudad donde el invierno no da tregua, es una buena opción tanto para un desayuno caliente como para una cena tardía.
 faq:
   - q: ¿Dónde se encuentra exactamente Lanzhou Beef Noodles (Halal restaurant) en Ulán Bator?
     a: Está junto al Puente de la Paz (Peace Bridge), en el lado de Khan-Uul (HUD 1st khoroo), con el código plus WW46+4H9. Desde la Plaza Sükhbaatar hay que bajar hacia el sur por la avenida Chinggis y cruzar el puente que pasa sobre las vías del tren. Se tarda unos 20 minutos.
   - q: ¿Abre los domingos?
-    a: No. Por ahora abre de lunes a sábado de 9am–11pm y el domingo permanece cerrado. Como el horario puede cambiar, conviene confirmarlo antes de ir.
+    a: No. Abre de lunes a sábado de 9am–11pm y el domingo permanece cerrado. Como el horario puede cambiar, conviene confirmarlo antes de ir.
   - q: ¿Se puede desayunar allí?
-    a: Sí. Actualmente abre sus puertas a las 9am, así que un tazón de sopa de fideos con ternera resulta un desayuno reconfortante. En la propia Lanzhou, comer fideos por la mañana es de lo más habitual.
+    a: Sí. Abre sus puertas a las 9am, así que un tazón de sopa de fideos con ternera resulta un desayuno reconfortante. En la propia Lanzhou, comer fideos por la mañana es de lo más habitual.
   - q: ¿Hace falta hablar mongol o chino para pedir?
     a: 'Ayuda, pero no es imprescindible. Basta con señalar las fotos de la carta, y conviene conocer dos palabras: «goimon» (fideos) y «lamian» (fideos estirados a mano). En Mongolia no se acostumbra a dejar propina.'
   - q: ¿Qué más se puede visitar por la zona?
@@ -73,7 +73,7 @@ Al tratarse de una cocina halal, no entre con comida de fuera, y menos aún si c
 
 ## Un tazón a las 9am y el inconveniente del domingo
 
-Lo más práctico de este local es su horario. Por ahora abre a las 9am y cierra a las 11pm, de lunes a sábado. Esto permite tomar un caldo caliente en el desayuno, cuando buena parte de los restaurantes de la ciudad aún no han abierto.
+Lo más práctico de este local es su horario. Abre a las 9am y cierra a las 11pm, de lunes a sábado. Esto permite tomar un caldo caliente en el desayuno, cuando buena parte de los restaurantes de la ciudad aún no han abierto.
 
 En la propia Lanzhou nadie se extraña de comer sopa de fideos por la mañana, y la costumbre tiene sentido en una capital de inviernos largos y gélidos. En el otro extremo de la jornada, el cierre a las 11pm le permite llegar a tiempo después de un espectáculo nocturno o de una larga excursión.
 

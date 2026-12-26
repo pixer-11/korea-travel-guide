@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: darwin-burnett-house
-srcHash: '6b03167cc780'
+srcHash: '61e5400571c8'
 title: 'Burnett House: guía de viaje de Darwin (4.5★)'
 description: 'En lo alto de Myilly Point, sobre Mindil Beach, en el barrio de Larrakeyah (Darwin), se alza Burnett House: una vivienda de 1938 ya restaurada y la única casa de dos plantas del arquitecto Beni Burnett que sigue en pie. Tiene 4.5★ (100 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.'
-quickAnswer: Burnett House es una vivienda de 1938 ya restaurada que se encuentra en Larrakeyah (Darwin), en lo alto de Myilly Point y sobre Mindil Beach. Es además la única casa de dos plantas del arquitecto Beni Burnett que se conserva. Actualmente las visitas se hacen de lunes a sábado, de 10am a 1pm, y los domingos permanece cerrada. Lo ideal es llegar a media mañana y dedicarle aproximadamente una hora. Después puede bajar a pie hasta Mindil Beach.
+quickAnswer: Burnett House es una vivienda de 1938 ya restaurada que se encuentra en Larrakeyah (Darwin), en lo alto de Myilly Point y sobre Mindil Beach. Es además la única casa de dos plantas del arquitecto Beni Burnett que se conserva. Las visitas se hacen de lunes a sábado, de 10am a 1pm, y los domingos permanece cerrada. Lo ideal es llegar a media mañana y dedicarle aproximadamente una hora. Después puede bajar a pie hasta Mindil Beach.
 faq:
   - q: ¿Dónde está Burnett House y cómo se llega?
     a: La casa está en 4 Burnett Place, en el barrio de Larrakeyah. Ocupa el promontorio de Myilly Point, entre el centro de Darwin y Mindil Beach. Desde el centro se llega en pocos minutos en coche o en taxi. En la estación seca también puede ir caminando por las afueras de la ciudad.
   - q: ¿Cuál es el horario de Burnett House?
-    a: Por ahora las visitas se hacen de lunes a sábado, de 10am a 1pm, y los domingos está cerrada. Los horarios de las casas históricas pueden variar según la temporada y los días festivos, así que le conviene consultar la web del National Trust NT antes de ir.
+    a: Las visitas se hacen de lunes a sábado, de 10am a 1pm, y los domingos está cerrada. Los horarios de las casas históricas pueden variar según la temporada y los días festivos, así que le conviene consultar la web del National Trust NT antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule aproximadamente una hora para la visita y el jardín. Si llega hacia las 10am, no tendrá prisas antes del cierre de la 1pm.
   - q: ¿Por qué es importante Burnett House?
@@ -43,7 +43,7 @@ Hoy Myilly Point es un conjunto patrimonial cuya pieza central es Burnett House,
 
 ## Cómo organizar la visita con un horario solo de mañana
 
-Como el horario es muy limitado, conviene organizarse en función de él. Por ahora la casa abre de lunes a sábado, de 10am a 1pm, y **los domingos está cerrada**. Las casas históricas cambian de horario según la temporada y cierran algunos días festivos, así que consulte en la web del National Trust NT los horarios del mes antes de ir.
+Como el horario es muy limitado, conviene organizarse en función de él. La casa abre de lunes a sábado, de 10am a 1pm, y **los domingos está cerrada**. Las casas históricas cambian de horario según la temporada y cierran algunos días festivos, así que consulte en la web del National Trust NT los horarios del mes antes de ir.
 
 Estos son algunos detalles que los vecinos conocen y que los visitantes suelen pasar por alto:
 

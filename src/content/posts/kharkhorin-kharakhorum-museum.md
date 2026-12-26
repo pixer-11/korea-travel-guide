@@ -38,40 +38,18 @@ place:
 tags:
   - kharkhorin
   - museum
-quickAnswer: >-
-  Kharakhorum Museum in Kharkhorin, Övörkhangai, is the compact modern museum
-  that shows you what the Mongol Empire's 13th-century capital looked like,
-  through excavated finds and a large scale model of the walled city. Give it
-  1–1.5 hours and pair it with Erdene Zuu Monastery nearby. At the moment it
-  opens 9am–6pm every day, but museum hours shift through the year, so check
-  before you set out.
+quickAnswer: Kharakhorum Museum in Kharkhorin, Övörkhangai, is the compact modern museum that shows you what the Mongol Empire's 13th-century capital looked like, through excavated finds and a large scale model of the walled city. Give it 1–1.5 hours and pair it with Erdene Zuu Monastery nearby. It opens 9am–6pm every day, but museum hours shift through the year, so check before you set out.
 faq:
   - q: How long do I need at the Kharakhorum Museum?
-    a: >-
-      Around 1–1.5 hours covers the galleries and the scale model comfortably.
-      Add another 1–2 hours if you're also visiting Erdene Zuu Monastery nearby,
-      which most people do.
+    a: Around 1–1.5 hours covers the galleries and the scale model comfortably. Add another 1–2 hours if you're also visiting Erdene Zuu Monastery nearby, which most people do.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 9am–6pm, Monday to Sunday. Museum hours can change
-      through the year and on holidays, so confirm before travelling, especially
-      outside summer.
+    a: It opens 9am–6pm, Monday to Sunday. Museum hours can change through the year and on holidays, so confirm before travelling, especially outside summer.
   - q: How do I get to Kharkhorin from Ulaanbaatar?
-    a: >-
-      It's roughly 360 km west by paved road, usually 6–7 hours. Buses leave
-      from Ulaanbaatar's Dragon bus station; many visitors come on a
-      driver-guided Orkhon Valley tour instead. Drivers in town all know the
-      museum.
+    a: It's roughly 360 km west by paved road, usually 6–7 hours. Buses leave from Ulaanbaatar's Dragon bus station; many visitors come on a driver-guided Orkhon Valley tour instead. Drivers in town all know the museum.
   - q: Should I visit the museum before or after Erdene Zuu?
-    a: >-
-      Before. The museum's scale model and excavated finds show you the layout
-      of the old Karakorum, which makes the monastery, its reused stone and the
-      empty field outside much easier to understand.
+    a: Before. The museum's scale model and excavated finds show you the layout of the old Karakorum, which makes the monastery, its reused stone and the empty field outside much easier to understand.
   - q: What else is near the museum?
-    a: >-
-      Erdene Zuu Monastery and its wall of 108 stupas, the granite Turtle Rocks
-      that once marked the city's edges, and the Mongol Empire monument on the
-      hill above town are all within a short drive.
+    a: Erdene Zuu Monastery and its wall of 108 stupas, the granite Turtle Rocks that once marked the city's edges, and the Mongol Empire monument on the hill above town are all within a short drive.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-11'
@@ -136,4 +114,4 @@ Nearby, also worth an hour:
 
 Summer is the main season, when the roads are easiest and the valley turns green. Winter is very cold here, but the museum is indoors and open year-round, which makes it a good stop on a winter route. Check the hours for the month you're travelling, though.
 
-At the moment it opens 9am–6pm every day of the week. A good day looks like this: museum at opening, Erdene Zuu late morning, lunch in town, then the monument hill in the afternoon light. If you're driving in from Ulaanbaatar the same day, you'll likely arrive late. In that case, save the museum for the next morning rather than rushing it before 6pm.
+It opens 9am–6pm every day of the week. A good day looks like this: museum at opening, Erdene Zuu late morning, lunch in town, then the monument hill in the afternoon light. If you're driving in from Ulaanbaatar the same day, you'll likely arrive late. In that case, save the museum for the next morning rather than rushing it before 6pm.

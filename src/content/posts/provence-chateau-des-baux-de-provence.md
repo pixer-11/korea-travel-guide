@@ -66,30 +66,15 @@ quickAnswer: >-
   official site for this month's hours, because they change with the season.
 faq:
   - q: When is the quietest time to visit the Château des Baux-de-Provence?
-    a: >-
-      It is typically quietest from 10am to 11am, on both weekdays and weekends.
-      Try not to arrive between 12pm and 5pm on weekends, which is the busiest
-      stretch.
+    a: It is typically quietest from 10am to 11am, on both weekdays and weekends. Try not to arrive between 12pm and 5pm on weekends, which is the busiest stretch.
   - q: How long should I spend at the castle?
-    a: >-
-      Allow about 1.5–2 hours to see the keep, towers, chapel and siege engines.
-      Add time if you want to watch a summer demonstration or visit the nearby
-      Carrières des Lumières.
+    a: Allow about 1.5–2 hours to see the keep, towers, chapel and siege engines. Add time if you want to watch a summer demonstration or visit the nearby Carrières des Lumières.
   - q: How do I get to Les Baux-de-Provence?
-    a: >-
-      Most visitors drive from Saint-Rémy-de-Provence or Arles and park in the
-      paid car parks below the village. No cars are allowed in the village, so
-      you walk up the cobbled lanes to the entrance on Rue du Trencat. Public
-      transport into the Alpilles is limited.
+    a: Most visitors drive from Saint-Rémy-de-Provence or Arles and park in the paid car parks below the village. No cars are allowed in the village, so you walk up the cobbled lanes to the entrance on Rue du Trencat. Public transport into the Alpilles is limited.
   - q: Are the siege engines demonstrated every day?
-    a: >-
-      The replica trebuchet and other engines are on display on the plateau. The
-      live demonstrations and costumed events take place in summer, so check the
-      official programme for dates and times.
+    a: The replica trebuchet and other engines are on display on the plateau. The live demonstrations and costumed events take place in summer, so check the official programme for dates and times.
   - q: What are the opening hours?
-    a: >-
-      At the moment the castle opens 10am–5pm daily. Hours change through the
-      year, so check the official site for the current month before you go.
+    a: The castle opens 10am–5pm daily. Hours change through the year, so check the official site for the current month before you go.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-05'
@@ -120,7 +105,7 @@ In summer the castle puts on costumed events and live demonstrations. The trebuc
 
 ## Timing your climb
 
-At the moment the castle opens 10am–5pm daily. These hours change through the year, so check the official site before you go. The hour after opening is your best chance of an uncrowded keep: it's typically quietest from 10am to 11am, on weekdays and weekends alike.
+The castle opens 10am–5pm daily. These hours change through the year, so check the official site before you go. The hour after opening is your best chance of an uncrowded keep: it's typically quietest from 10am to 11am, on weekdays and weekends alike.
 
 Try not to arrive after midday on a weekend. From 12pm to 5pm the narrow lanes up to the entrance fill, and the stairs on the keep become a queue. Allow 1.5–2 hours inside, longer if you stay for a demonstration.
 

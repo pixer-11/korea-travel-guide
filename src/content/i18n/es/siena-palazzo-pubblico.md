@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: siena-palazzo-pubblico
-srcHash: '36d7b5a2906f'
+srcHash: '8fce3e95adec'
 title: 'Palazzo Pubblico: guía de viaje de Siena (4.7★)'
 description: En la parte baja de la Piazza del Campo se alza el Palazzo Pubblico, el ayuntamiento gótico de Siena, que alberga el Museo Civico y la Torre del Mangia. Con una valoración de 4.7★ (2,179 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: 'En la parte baja de la Piazza del Campo se alza el Palazzo Pubblico, el ayuntamiento gótico de Siena, sede del Museo Civico y de la Torre del Mangia. Conviene reservarle entre 1.5 y 2 horas: primero los frescos de Lorenzetti y de Simone Martini en las plantas superiores y, si tiene turno reservado, la subida a la torre. Actualmente abre de 10am a 6pm, aunque el horario cambia a lo largo del año, así que le recomendamos consultar la web oficial antes de ir.'
+quickAnswer: 'En la parte baja de la Piazza del Campo se alza el Palazzo Pubblico, el ayuntamiento gótico de Siena, sede del Museo Civico y de la Torre del Mangia. Conviene reservarle entre 1.5 y 2 horas: primero los frescos de Lorenzetti y de Simone Martini en las plantas superiores y, si tiene turno reservado, la subida a la torre. Abre de 10am a 6pm, aunque el horario cambia a lo largo del año, así que le recomendamos consultar la web oficial antes de ir.'
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Palazzo Pubblico?
     a: 'Calcule entre 1.5 y 2 horas: aproximadamente una hora para los frescos del Museo Civico y de 30 a 45 minutos para subir a la Torre del Mangia. Si solo dispone de tiempo para el museo, empiece por la Sala dei Nove, donde se encuentran el Buen y el Mal Gobierno de Lorenzetti.'
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 10am a 6pm. El horario varía a lo largo del año y en los días festivos, así que consulte en la web oficial del Museo Civico el de este mes.
+    a: Abre de 10am a 6pm. El horario varía a lo largo del año y en los días festivos, así que consulte en la web oficial del Museo Civico el de este mes.
   - q: ¿Hay que reservar la subida a la Torre del Mangia?
     a: Es recomendable. Como solo puede subir a la vez un grupo reducido, el acceso se hace por turnos con hora fija que pueden agotarse. Reserve en línea o en la taquilla del patio y organice la visita al museo en torno a su turno.
   - q: ¿Es muy exigente la subida a la torre?
@@ -75,7 +75,7 @@ Conviene saber además lo siguiente:
 - Es posible que deba dejar las bolsas grandes en consigna antes de subir, así que lleve poco equipaje.
 - La escalera es empinada y estrecha, por lo que la torre no es recomendable si le incomodan los espacios reducidos.
 - Las normas sobre fotografía pueden variar según la sala. Si el personal le pide que guarde la cámara, hágale caso.
-- Actualmente se abre a las 10am. El horario cambia según la temporada y los días festivos, así que compruébelo antes de ir.
+- Se abre a las 10am. El horario cambia según la temporada y los días festivos, así que compruébelo antes de ir.
 
 Lo más sensato es empezar por la torre, con las piernas aún descansadas, recorrer después los frescos con calma y terminar en la logia.
 

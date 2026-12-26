@@ -45,39 +45,18 @@ place:
 tags:
   - mtskheta
   - Jvari Monastery
-quickAnswer: >-
-  Jvari Monastery stands on a rocky hilltop above Mtskheta, about 20 km north of
-  Tbilisi, where the Aragvi and Mtkvari rivers meet. It currently opens
-  9:30am–5:30pm. Plan on 30–60 minutes, dress for an active Orthodox church, and
-  arrive near opening if you want to get ahead of the Tbilisi tour groups.
+quickAnswer: Jvari Monastery stands on a rocky hilltop above Mtskheta, about 20 km north of Tbilisi, where the Aragvi and Mtkvari rivers meet. It opens 9:30am–5:30pm. Plan on 30–60 minutes, dress for an active Orthodox church, and arrive near opening if you want to get ahead of the Tbilisi tour groups.
 faq:
   - q: How do I get to Jvari Monastery from Tbilisi?
-    a: >-
-      The simplest way is a taxi or a Bolt ride straight to the hilltop. Ask the
-      driver to wait, since getting a ride back down isn't guaranteed. You can
-      also take a marshrutka from Didube bus station to Mtskheta and then a
-      short taxi ride up. Most Mtskheta day tours include Jvari too.
+    a: The simplest way is a taxi or a Bolt ride straight to the hilltop. Ask the driver to wait, since getting a ride back down isn't guaranteed. You can also take a marshrutka from Didube bus station to Mtskheta and then a short taxi ride up. Most Mtskheta day tours include Jvari too.
   - q: Can I walk up to Jvari from Mtskheta town?
-    a: >-
-      Driving up is the practical option. The monastery looks close from town,
-      but the road loops back across the river via the highway, and no regular
-      bus goes to the top. Taxis wait in Mtskheta for the trip up.
+    a: Driving up is the practical option. The monastery looks close from town, but the road loops back across the river via the highway, and no regular bus goes to the top. Taxis wait in Mtskheta for the trip up.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 9:30am–5:30pm every day of the week. Church hours
-      can change with religious holidays and the seasons, so check before you
-      visit.
+    a: It opens 9:30am–5:30pm every day of the week. Church hours can change with religious holidays and the seasons, so check before you visit.
   - q: What should I wear?
-    a: >-
-      Women should cover their hair and wear a skirt below the knee. Wraps are
-      often left at the entrance, but bring a scarf in case there are none. Men
-      should wear long trousers and remove hats inside. Bring a warm layer as
-      well, because the hilltop is windy.
-  - q: 'How long should I spend there, and what else is nearby?'
-    a: >-
-      Allow 30–60 minutes at the monastery. Then go down to Mtskheta for
-      Svetitskhoveli Cathedral and Samtavro Monastery, which together make an
-      easy half-day trip from Tbilisi.
+    a: Women should cover their hair and wear a skirt below the knee. Wraps are often left at the entrance, but bring a scarf in case there are none. Men should wear long trousers and remove hats inside. Bring a warm layer as well, because the hilltop is windy.
+  - q: How long should I spend there, and what else is nearby?
+    a: Allow 30–60 minutes at the monastery. Then go down to Mtskheta for Svetitskhoveli Cathedral and Samtavro Monastery, which together make an easy half-day trip from Tbilisi.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-19'
@@ -119,7 +98,7 @@ Tour minibuses from Tbilisi tend to arrive mid-morning, so arriving close to ope
 
 ## Timing your visit
 
-At the moment, Jvari opens 9:30am–5:30pm every day of the week. Church hours shift with feast days and the seasons, so check before you go, especially around Orthodox Easter and Christmas on 7 January.
+Jvari opens 9:30am–5:30pm every day of the week. Church hours shift with feast days and the seasons, so check before you go, especially around Orthodox Easter and Christmas on 7 January.
 
 Thirty minutes covers the church and the view. An hour lets you walk the full outer wall and look properly at the reliefs. The hilltop is exposed, so bring a layer even when Mtskheta below feels warm. Spring and autumn usually give the clearest views up the Aragvi valley.
 

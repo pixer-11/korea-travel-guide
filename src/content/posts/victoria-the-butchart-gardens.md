@@ -54,16 +54,16 @@ tags:
   - "park"
 quickAnswer: "The Butchart Gardens sits at 800 Benvenuto Ave in Brentwood Bay, on the Saanich Peninsula about 20 km north of downtown Victoria. It covers 22 hectares of themed gardens built around a former limestone quarry. Go on a weekday between 10am and 11am for the calmest paths, and avoid weekends from 11am to 4pm, the usual peak."
 faq:
-  - q: "When is the quietest time to visit The Butchart Gardens?"
-    a: "Weekdays between 10am and 11am, the first hour after opening, are usually the calmest. On weekends the busiest hours typically run from 11am to 4pm, so either arrive right at 10am or come on a weekday."
-  - q: "How do I get to The Butchart Gardens from downtown Victoria?"
-    a: "The gardens are at 800 Benvenuto Ave, Brentwood Bay, about 20 km north of downtown. The drive takes roughly 30 minutes and there is parking on site. BC Transit route 75 runs from downtown, and coach tours leave from the Inner Harbour."
-  - q: "How long should I spend at The Butchart Gardens?"
-    a: "Allow two to three hours to walk the full circuit at an easy pace. That covers the Sunken, Rose, Japanese, Italian and Mediterranean gardens. Add more time if you are booking afternoon tea in the Dining Room."
-  - q: "What are the current opening hours?"
-    a: "At the moment Google lists 10am to 4:30pm every day. Hours change through the seasons and there are evening events at some times of year, so check the official Butchart Gardens site for this month's schedule."
-  - q: "What is the best season to visit?"
-    a: "Spring is best for tulips and other bulbs, and summer for roses and full beds, though summer brings the biggest crowds. Autumn is best for the red Japanese maples. Winter is quieter, and the greenhouses and evergreens carry the visit."
+  - q: When is the quietest time to visit The Butchart Gardens?
+    a: Weekdays between 10am and 11am, the first hour after opening, are usually the calmest. On weekends the busiest hours typically run from 11am to 4pm, so either arrive right at 10am or come on a weekday.
+  - q: How do I get to The Butchart Gardens from downtown Victoria?
+    a: The gardens are at 800 Benvenuto Ave, Brentwood Bay, about 20 km north of downtown. The drive takes roughly 30 minutes and there is parking on site. BC Transit route 75 runs from downtown, and coach tours leave from the Inner Harbour.
+  - q: How long should I spend at The Butchart Gardens?
+    a: Allow two to three hours to walk the full circuit at an easy pace. That covers the Sunken, Rose, Japanese, Italian and Mediterranean gardens. Add more time if you are booking afternoon tea in the Dining Room.
+  - q: What are the current opening hours?
+    a: Google lists 10am to 4:30pm every day. Hours change through the seasons and there are evening events at some times of year, so check the official Butchart Gardens site for this month's schedule.
+  - q: What is the best season to visit?
+    a: Spring is best for tulips and other bulbs, and summer for roses and full beds, though summer brings the biggest crowds. Autumn is best for the red Japanese maples. Winter is quieter, and the greenhouses and evergreens carry the visit.
 aiGenerated: true
 draft: false
 ---
@@ -104,7 +104,7 @@ The gardens change sharply through the year. Each season is worth coming for, bu
 - **Autumn**: the Japanese maples turn red and the paths feel more spacious.
 - **Winter**: the beds are bare, so the structure, evergreens and greenhouses carry the visit.
 
-Opening hours change with the seasons as well. At the moment Google lists 10am to 4:30pm every day of the week. Evening openings and seasonal events have been part of the gardens' calendar for years, so check the official Butchart Gardens site for this month's schedule before you rule out a later visit.
+Opening hours change with the seasons as well. Google lists 10am to 4:30pm every day of the week. Evening openings and seasonal events have been part of the gardens' calendar for years, so check the official Butchart Gardens site for this month's schedule before you rule out a later visit.
 
 ## Getting to Brentwood Bay
 

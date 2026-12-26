@@ -38,18 +38,18 @@ place:
 tags:
   - "kobe"
   - "bookshop"
-quickAnswer: "1003 - Sensan is a small bookshop in room 504 of an office building on Sakaemachi-dori in Kobe's Chuo Ward, a short walk from Motomachi Station and Nankinmachi (Chinatown). At the moment it opens 12pm–7pm every day of the week. Allow 30–60 minutes, and pair it with Motomachi or the old foreign settlement."
+quickAnswer: 1003 - Sensan is a small bookshop in room 504 of an office building on Sakaemachi-dori in Kobe's Chuo Ward, a short walk from Motomachi Station and Nankinmachi (Chinatown). It opens 12pm–7pm every day of the week. Allow 30–60 minutes, and pair it with Motomachi or the old foreign settlement.
 faq:
-  - q: "How do I get to 1003 (Sensan) in Kobe?"
-    a: "Walk south from Motomachi Station (JR Kobe Line or Hanshin Main Line), past Nankinmachi, to Sakaemachi-dori. The shop is in room 504 on the fifth floor of the Toho Sangyo Toho Building at Sakaemachidori 1-chome 1-9. Kyukyoryuchi-Daimarumae Station on the subway Kaigan Line is also close."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 12pm–7pm every day, Monday to Sunday. Small independent shops can change hours or close for events, so check its social media or Google listing before a special trip."
-  - q: "How long should I spend there?"
-    a: "Give it 30 minutes to an hour. It is a single room, but browsing a curated shelf is slow work, especially if you read Japanese."
-  - q: "Why can't I see the shop from the street?"
-    a: "It is inside an office building, not a ground-floor storefront. Look for the building name 東方ビル, take the elevator to the fifth floor and find door 504."
-  - q: "What else is nearby?"
-    a: "Nankinmachi (Chinatown) and the Motomachi shopping arcade are a few minutes away. The former foreign settlement and Meriken Park, with Kobe Port Tower, are a short walk south and east."
+  - q: How do I get to 1003 (Sensan) in Kobe?
+    a: Walk south from Motomachi Station (JR Kobe Line or Hanshin Main Line), past Nankinmachi, to Sakaemachi-dori. The shop is in room 504 on the fifth floor of the Toho Sangyo Toho Building at Sakaemachidori 1-chome 1-9. Kyukyoryuchi-Daimarumae Station on the subway Kaigan Line is also close.
+  - q: What are the opening hours?
+    a: It opens 12pm–7pm every day, Monday to Sunday. Small independent shops can change hours or close for events, so check its social media or Google listing before a special trip.
+  - q: How long should I spend there?
+    a: Give it 30 minutes to an hour. It is a single room, but browsing a curated shelf is slow work, especially if you read Japanese.
+  - q: Why can't I see the shop from the street?
+    a: It is inside an office building, not a ground-floor storefront. Look for the building name 東方ビル, take the elevator to the fifth floor and find door 504.
+  - q: What else is nearby?
+    a: Nankinmachi (Chinatown) and the Motomachi shopping arcade are a few minutes away. The former foreign settlement and Meriken Park, with Kobe Port Tower, are a short walk south and east.
 aiGenerated: true
 draft: false
 ---
@@ -76,7 +76,7 @@ Kyukyoryuchi-Daimarumae Station on the Kobe Municipal Subway Kaigan Line is anot
 
 ## Getting the timing right
 
-Currently the shop opens 12pm–7pm, seven days a week. That rules out a morning visit. It fits neatly after lunch in Nankinmachi, where steamed buns and street snacks are sold from counters along the main lane.
+The shop opens 12pm–7pm, seven days a week. That rules out a morning visit. It fits neatly after lunch in Nankinmachi, where steamed buns and street snacks are sold from counters along the main lane.
 
 Hours at small independent shops change with little notice, and a one-person operation may close for a holiday or an event. Check the shop's own social media or the Google listing on the day before you make a special trip. Give yourself at least half an hour inside. An hour is easier if you read Japanese or collect zines and small-press work.
 

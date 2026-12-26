@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cairo-gayer-anderson-museum
-srcHash: '3d002b798b1d'
+srcHash: '63504e10ee2c'
 title: 'Museo Gayer-Anderson: guía de viaje de El Cairo (4.6★)'
 description: En el barrio cairota de Sayeda Zeinab, adosadas al muro exterior de la Mezquita de Ibn Tulun, se alzan las dos casas otomanas unidas que forman el Museo Gayer-Anderson. Con una valoración de 4.6★ (1,970 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
-quickAnswer: El Museo Gayer-Anderson ocupa dos casas de época otomana unidas entre sí en Sayeda Zeinab (El Cairo), levantadas contra el muro exterior de la Mezquita de Ibn Tulun. Por ahora abre todos los días de la semana de 9am–5pm, pero como el horario de los museos varía, conviene confirmarlo en la entrada o en la web oficial. Calcule alrededor de una hora y aproveche para visitar también la vecina Ibn Tulun.
+quickAnswer: El Museo Gayer-Anderson ocupa dos casas de época otomana unidas entre sí en Sayeda Zeinab (El Cairo), levantadas contra el muro exterior de la Mezquita de Ibn Tulun. Abre todos los días de la semana de 9am–5pm, pero como el horario de los museos varía, conviene confirmarlo en la entrada o en la web oficial. Calcule alrededor de una hora y aproveche para visitar también la vecina Ibn Tulun.
 faq:
   - q: ¿Cómo se llega al Museo Gayer-Anderson?
     a: En metro, tome la Línea 1 hasta Sayeda Zeinab y camine unos 15–20 minutos hacia el este. También puede ir en taxi hasta la Mezquita de Ibn Tulun, ya que la entrada del museo se abre en el muro exterior del templo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La casa y la azotea requieren alrededor de una hora. Si quiere visitar la vecina Mezquita de Ibn Tulun, sume otros 30–45 minutos.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 9am–5pm. Como el horario cambia a lo largo del año y en días festivos, le recomendamos comprobarlo en la web oficial o en la entrada antes de ir.
+    a: Abre todos los días de 9am–5pm. Como el horario cambia a lo largo del año y en días festivos, le recomendamos comprobarlo en la web oficial o en la entrada antes de ir.
   - q: ¿Hay que dar propina a los guías del interior?
     a: Es habitual que los vigilantes acompañen a los visitantes y esperen a cambio una pequeña propina en efectivo. Lleve billetes pequeños de libra egipcia o, si prefiere recorrer el museo por su cuenta, rechace el ofrecimiento con amabilidad.
   - q: ¿Qué más hay cerca?

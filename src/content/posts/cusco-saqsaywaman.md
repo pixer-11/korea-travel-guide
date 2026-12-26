@@ -64,27 +64,15 @@ quickAnswer: >-
   4pm.
 faq:
   - q: When is the quietest time to visit Saqsaywaman?
-    a: >-
-      From 7am to 9am, both on weekdays and at weekends. On weekends, avoid
-      10am–1pm and 2pm–4pm, which are the busiest windows.
+    a: From 7am to 9am, both on weekdays and at weekends. On weekends, avoid 10am–1pm and 2pm–4pm, which are the busiest windows.
   - q: Can I walk to Saqsaywaman from central Cusco?
-    a: >-
-      Yes. From the Plaza de Armas, take Calle Suecia or go via the Church of
-      San Cristóbal. It's a steep 20–30 minute climb at around 3,700 metres, so
-      take a taxi if you have only just arrived in Cusco.
+    a: Yes. From the Plaza de Armas, take Calle Suecia or go via the Church of San Cristóbal. It's a steep 20–30 minute climb at around 3,700 metres, so take a taxi if you have only just arrived in Cusco.
   - q: Do I need a separate ticket?
-    a: >-
-      No. Entry is on the Boleto Turístico del Cusco, which also covers Q'enqo,
-      Puka Pukara and Tambomachay. It's sold at the official COSITUC office and
-      at the entrance, where current prices are posted.
+    a: No. Entry is on the Boleto Turístico del Cusco, which also covers Q'enqo, Puka Pukara and Tambomachay. It's sold at the official COSITUC office and at the entrance, where current prices are posted.
   - q: How long should I spend there?
-    a: >-
-      Allow 1.5–2 hours for the site. Allow half a day if you add Cristo Blanco,
-      Q'enqo and the sites further up the road.
+    a: Allow 1.5–2 hours for the site. Allow half a day if you add Cristo Blanco, Q'enqo and the sites further up the road.
   - q: What are the opening hours?
-    a: >-
-      At the moment it is open 7am–5:30pm every day. Hours can change, so check
-      the Ministry of Culture's official site before you go.
+    a: It is open 7am–5:30pm every day. Hours can change, so check the Ministry of Culture's official site before you go.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-22'
@@ -118,7 +106,7 @@ Pair it with nearby sites on the road north:
 
 ## Beating the coach groups up the ramp
 
-Saqsaywaman is one of the most visited sites around Cusco, and city tours arrive in waves. Currently the gates open at 7am and close at 5:30pm. Opening hours can change, so check the official Ministry of Culture site before you go.
+Saqsaywaman is one of the most visited sites around Cusco, and city tours arrive in waves. The gates open at 7am and close at 5:30pm. Opening hours can change, so check the official Ministry of Culture site before you go.
 
 Arrive between 7am and 9am, any day of the week, and you'll have the walls largely to yourself. On weekends, avoid 10am–1pm and 2pm–4pm. Those are the peak windows, when groups pile up at the big stones for photos.
 

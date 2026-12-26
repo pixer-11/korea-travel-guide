@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kurashiki-ohara-museum-of-art
-srcHash: 'ad7819706af1'
+srcHash: '933ab37e1acf'
 title: 'Museo de Arte Ōhara: guía de viaje de Kurashiki (4.4★)'
 description: Fundado en 1930 en pleno barrio histórico de Bikan, en Kurashiki, el Museo de Arte Ōhara fue el primer museo privado de Japón dedicado al arte occidental y se encuentra a unos 15 minutos a pie de la estación JR de Kurashiki. Con una valoración de 4.4★ (3,382 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Fundado en 1930 en pleno barrio histórico de Bikan, en Kurashiki, el Museo de Arte Ōhara fue el primer museo privado de Japón dedicado al arte occidental y se encuentra a unos 15 minutos a pie de la estación JR de Kurashiki. Para recorrer el edificio principal y las galerías de artesanía y de arte asiático conviene reservar entre 2 y 3 horas; el Anexo permanece cerrado por tiempo indefinido. Actualmente abre de martes a domingo, de 9am–5pm, y cierra los lunes. Si va en fin de semana, llegue justo a las 9am para adelantarse a la aglomeración de 10am–4pm.
+quickAnswer: Fundado en 1930 en pleno barrio histórico de Bikan, en Kurashiki, el Museo de Arte Ōhara fue el primer museo privado de Japón dedicado al arte occidental y se encuentra a unos 15 minutos a pie de la estación JR de Kurashiki. Para recorrer el edificio principal y las galerías de artesanía y de arte asiático conviene reservar entre 2 y 3 horas; el Anexo permanece cerrado por tiempo indefinido. Abre de martes a domingo, de 9am–5pm, y cierra los lunes. Si va en fin de semana, llegue justo a las 9am para adelantarse a la aglomeración de 10am–4pm.
 faq:
   - q: ¿Cómo se llega al Museo de Arte Ōhara desde Okayama?
     a: Desde la estación de Okayama, tome la línea JR San'yō hasta la estación de Kurashiki; el trayecto es corto. Después, desde la salida sur, camine unos 15 minutos por la avenida Chūō-dōri hasta llegar al canal del barrio histórico de Bikan. El museo se encuentra en 1-chōme-1-15 Chūō.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los fines de semana, la mayor afluencia se concentra de 10am–4pm. Si va en sábado o domingo, llegue a la apertura de las 9am y empiece por el edificio principal. Si tiene la posibilidad, es preferible ir entre semana, de martes a viernes. Actualmente el museo cierra los lunes.
+    a: Los fines de semana, la mayor afluencia se concentra de 10am–4pm. Si va en sábado o domingo, llegue a la apertura de las 9am y empiece por el edificio principal. Si tiene la posibilidad, es preferible ir entre semana, de martes a viernes. El museo cierra los lunes.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para la colección occidental del edificio principal basta con una hora aproximadamente. Si también quiere ver la Galería de Artesanía y la Galería de Arte Asiático, incluidas en la misma entrada, calcule entre 2 y 3 horas. El Anexo permanece cerrado por tiempo indefinido.
   - q: ¿Qué obras son imprescindibles?
@@ -62,7 +62,7 @@ Al ser uno de los lugares más conocidos de Kurashiki, los fines de semana se no
 Algunas estrategias:
 
 - **En fin de semana, preséntese en la puerta a las 9am.** Empiece por el edificio principal mientras aún reina la calma.
-- **Si puede, vaya entre semana.** Por ahora, el museo abre de martes a domingo, de 9am–5pm.
+- **Si puede, vaya entre semana.** El museo abre de martes a domingo, de 9am–5pm.
 - **No vaya en lunes.** Actualmente es su día de cierre. Los museos japoneses suelen modificarlo cuando el lunes es festivo, y el horario puede variar a lo largo del año, así que consulte en la web oficial el calendario del mes.
 - **Tardes de fin de semana**: la otra alternativa es la última hora antes del cierre, aunque tendrá que elegir entre el edificio principal y las galerías de artesanía.
 

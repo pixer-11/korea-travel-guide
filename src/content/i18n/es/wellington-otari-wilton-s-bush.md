@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-otari-wilton-s-bush
-srcHash: '669b569008d0'
+srcHash: 'd34f834a8d8e'
 title: 'Otari-Wilton''s Bush: guía de viaje de Wellington (4.8★)'
 description: En el barrio de Wilton, en el 150 de Wilton Road, Otari-Wilton's Bush es un jardín botánico de bosque autóctono en Wellington. Con una valoración de 4.8★ (1,468 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el 150 de Wilton Road, dentro del barrio de Wilton (Wellington), se encuentra Otari-Wilton's Bush, un jardín botánico de bosque autóctono. A unos 10 minutos en coche del centro, es el lugar indicado para conocer el bosque antiguo de Nueva Zelanda y una colección de plantas nativas. Conviene dedicarle entre 1 y 2 horas y llevar un calzado adecuado para senderos húmedos. Antes de ir, consulte en la web del Ayuntamiento de Wellington (Wellington City Council) las condiciones de acceso vigentes y si hay algún sendero cerrado.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 1 y 2 horas bastan para recorrer la pasarela entre las copas (Canopy Walkway), el sendero de naturaleza (Nature Trail) y el camino que baja hasta el viejo rimu. Si piensa enlazar con el Northern Walkway, necesitará más tiempo.
   - q: ¿Se puede visitar de noche?
-    a: Según Google, actualmente abre las 24 horas, aunque el acceso y los servicios pueden variar a lo largo del año. Consulte la página de Otari en la web del Ayuntamiento de Wellington y procure recorrer los senderos del bosque con luz de día.
+    a: Según Google, abre las 24 horas, aunque el acceso y los servicios pueden variar a lo largo del año. Consulte la página de Otari en la web del Ayuntamiento de Wellington y procure recorrer los senderos del bosque con luz de día.
   - q: ¿Son difíciles los senderos?
     a: Cerca de la entrada, los caminos son bastante suaves. En cambio, los que descienden hacia la hondonada del arroyo Kaiwharawhara tienen mucha pendiente y pueden embarrarse tras la lluvia. Lleve calzado con buen agarre y cuente con una subida de vuelta.
   - q: ¿Qué más hay en los alrededores?

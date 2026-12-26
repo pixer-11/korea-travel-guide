@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: salta-san-bernardo-s-hill
-srcHash: '476d50aedc7b'
+srcHash: 'fad864c91179'
 title: 'Cerro San Bernardo: guía de viaje de Salta (4.7★)'
 description: 'El Cerro San Bernardo se alza de golpe en el este de Salta. A su mirador de la cumbre se sube en teleférico desde el Parque San Martín o por una larga escalinata de piedra que nace detrás del Monumento a Güemes. 4.7★ (53,283 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Cerro San Bernardo se alza de golpe en el este de Salta. A su mirador de la cumbre se llega en teleférico desde el Parque San Martín o a pie, por una larga escalinata de piedra que nace detrás del Monumento a Güemes. Conviene reservar entre 2 y 3 horas: subida, una hora arriba y bajada a pie. El horario publicado actualmente es de 9:00 AM a 7:00 PM todos los días, aunque varía a lo largo del año, así que consulte antes el del teleférico.'
+quickAnswer: 'El Cerro San Bernardo se alza de golpe en el este de Salta. A su mirador de la cumbre se llega en teleférico desde el Parque San Martín o a pie, por una larga escalinata de piedra que nace detrás del Monumento a Güemes. Conviene reservar entre 2 y 3 horas: subida, una hora arriba y bajada a pie. El horario publicado es de 9:00 AM a 7:00 PM todos los días, aunque varía a lo largo del año, así que consulte antes el del teleférico.'
 faq:
   - q: ¿Cómo se llega a la cima del Cerro San Bernardo?
     a: Puede subir en el teleférico, que sale del Parque San Martín, en la Avenida Hipólito Yrigoyen. También puede hacerlo a pie por la escalinata que empieza detrás del Monumento a Güemes, al final del Paseo Güemes. Además, hay un camino asfaltado por el que los taxis llegan hasta la cumbre.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Calcule entre 2 y 3 horas. En ese tiempo caben la subida, ya sea en teleférico o a pie, una hora en los miradores, los jardines y la cafetería de la cumbre, y el descenso caminando.
   - q: ¿Cuál es el horario?
-    a: Actualmente figura abierto todos los días de 9:00 AM a 7:00 PM. Como el horario del teleférico y de la cumbre puede cambiar según la temporada, confírmelo antes en el sitio oficial o en la estación base.
+    a: Figura abierto todos los días de 9:00 AM a 7:00 PM. Como el horario del teleférico y de la cumbre puede cambiar según la temporada, confírmelo antes en el sitio oficial o en la estación base.
   - q: ¿Qué más hay cerca?
     a: Al pie del teleférico se encuentra el Parque San Martín. Caminando unos 20 minutos hacia el oeste por el Paseo Güemes se llega a la Plaza 9 de Julio, la catedral y el Museo de Arqueología de Alta Montaña.
 ---

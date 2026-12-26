@@ -37,18 +37,18 @@ place:
 tags:
   - "paihia"
   - "Waitangi Treaty Grounds"
-quickAnswer: "Waitangi Treaty Grounds is just north of Paihia in the Bay of Islands, about a 30-minute waterfront walk over the Waitangi River bridge. It's where the Treaty of Waitangi was first signed on 6 February 1840. Give it three to four hours for the two museums, the Treaty House, the carved meeting house and the great waka. It currently opens 9am–5pm, but hours change through the year, so check the official site for this month's times."
+quickAnswer: Waitangi Treaty Grounds is just north of Paihia in the Bay of Islands, about a 30-minute waterfront walk over the Waitangi River bridge. It's where the Treaty of Waitangi was first signed on 6 February 1840. Give it three to four hours for the two museums, the Treaty House, the carved meeting house and the great waka. It opens 9am–5pm, but hours change through the year, so check the official site for this month's times.
 faq:
-  - q: "How do I get to Waitangi Treaty Grounds from Paihia?"
-    a: "Walk north along the Marsden Road waterfront from the Paihia wharf, cross the Waitangi River bridge and turn up Tau Henare Drive. It's about 2km and takes roughly 30 minutes. If you drive, there's parking at the visitor centre."
-  - q: "How long should I spend there?"
-    a: "Allow three to four hours. That covers Te Kōngahu Museum, the guided walk, the cultural performance, the Treaty House and the waka. Add Te Rau Aroha and you could easily fill most of a day."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–5pm. Hours change through the year and on some special days, so check the official Waitangi Treaty Grounds website before you go."
-  - q: "Is it worth visiting on Waitangi Day?"
-    a: "Yes, if you want to see the national commemorations and the waka Ngātokimatawhaorua out on the water on 6 February. Expect big crowds and speeches. For a calm look at the museums, choose another day."
-  - q: "What else is nearby?"
-    a: "From near the grounds, a mangrove walking track runs to Haruru Falls. You can also take a ferry from Paihia across the bay to Russell, where Christ Church is the oldest surviving church in New Zealand."
+  - q: How do I get to Waitangi Treaty Grounds from Paihia?
+    a: Walk north along the Marsden Road waterfront from the Paihia wharf, cross the Waitangi River bridge and turn up Tau Henare Drive. It's about 2km and takes roughly 30 minutes. If you drive, there's parking at the visitor centre.
+  - q: How long should I spend there?
+    a: Allow three to four hours. That covers Te Kōngahu Museum, the guided walk, the cultural performance, the Treaty House and the waka. Add Te Rau Aroha and you could easily fill most of a day.
+  - q: What are the opening hours?
+    a: It opens 9am–5pm. Hours change through the year and on some special days, so check the official Waitangi Treaty Grounds website before you go.
+  - q: Is it worth visiting on Waitangi Day?
+    a: Yes, if you want to see the national commemorations and the waka Ngātokimatawhaorua out on the water on 6 February. Expect big crowds and speeches. For a calm look at the museums, choose another day.
+  - q: What else is nearby?
+    a: From near the grounds, a mangrove walking track runs to Haruru Falls. You can also take a ferry from Paihia across the bay to Russell, where Christ Church is the oldest surviving church in New Zealand.
 aiGenerated: true
 draft: false
 ---

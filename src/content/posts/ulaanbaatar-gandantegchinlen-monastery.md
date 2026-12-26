@@ -104,7 +104,7 @@ You can stand quietly at the back while chanting is underway. Many locals come i
 
 ## Timing your visit
 
-Arrive early. At the moment Gandan opens 9am–5pm every day, but temple hours shift with the season and around religious holidays, so confirm on the official site before you go.
+Arrive early. Gandan opens 9am–5pm every day, but temple hours shift with the season and around religious holidays, so confirm on the official site before you go.
 
 It's calmest between 9am and 11am on weekdays, and on weekends between 9am and 10am. Try not to arrive after midday on a Saturday or Sunday: from 12pm to 5pm the Janraisig hall fills up, and getting near the statue's base turns into a slow shuffle.
 

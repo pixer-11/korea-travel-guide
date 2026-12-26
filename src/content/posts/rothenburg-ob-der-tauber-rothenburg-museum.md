@@ -40,37 +40,18 @@ place:
 tags:
   - rothenburg ob der tauber
   - museum
-quickAnswer: >-
-  The Rothenburg Museum sits in a former Dominican convent at Klosterhof 5, a
-  few minutes' walk from the Marktplatz in Rothenburg ob der Tauber's old town.
-  Highlights include the medieval convent kitchen, the Rothenburg Passion panels
-  and the tankard tied to the Meistertrunk legend. Allow 1.5–2 hours. Hours are
-  currently 10am–6pm, but they change with the season, so check the official
-  site before you go.
+quickAnswer: The Rothenburg Museum sits in a former Dominican convent at Klosterhof 5, a few minutes' walk from the Marktplatz in Rothenburg ob der Tauber's old town. Highlights include the medieval convent kitchen, the Rothenburg Passion panels and the tankard tied to the Meistertrunk legend. Allow 1.5–2 hours. Hours are 10am–6pm, but they change with the season, so check the official site before you go.
 faq:
   - q: How long should I spend at the Rothenburg Museum?
-    a: >-
-      Allow 1.5–2 hours. That covers the convent kitchen, the Rothenburg Passion
-      panels, the Meistertrunk tankard and the arms collection without rushing.
+    a: Allow 1.5–2 hours. That covers the convent kitchen, the Rothenburg Passion panels, the Meistertrunk tankard and the arms collection without rushing.
   - q: What are the opening hours?
-    a: >-
-      At the moment it is open 10am–6pm every day. Hours change with the season
-      and on holidays, so check the museum's official website before you visit.
+    a: It is open 10am–6pm every day. Hours change with the season and on holidays, so check the museum's official website before you visit.
   - q: How do I get there from Rothenburg station?
-    a: >-
-      Walk through the Rödertor into the old town and on to the Marktplatz,
-      about 15–20 minutes. The museum is at Klosterhof 5, just behind St.
-      Jakob's church.
+    a: Walk through the Rödertor into the old town and on to the Marktplatz, about 15–20 minutes. The museum is at Klosterhof 5, just behind St. Jakob's church.
   - q: Is it busy?
-    a: >-
-      It is generally quieter than the town's main sights. Many visitors pass it
-      on their way between the Marktplatz and the Plönlein, so it makes a calm
-      stop when the streets are crowded at midday.
+    a: It is generally quieter than the town's main sights. Many visitors pass it on their way between the Marktplatz and the Plönlein, so it makes a calm stop when the streets are crowded at midday.
   - q: What is near the museum?
-    a: >-
-      St. Jakob's church with Riemenschneider's Holy Blood Altar is next door.
-      The Marktplatz, Town Hall, Medieval Crime and Justice Museum and
-      Burggarten are all within a short walk.
+    a: St. Jakob's church with Riemenschneider's Holy Blood Altar is next door. The Marktplatz, Town Hall, Medieval Crime and Justice Museum and Burggarten are all within a short walk.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-12'
@@ -95,7 +76,7 @@ Then head for the collection's best-known pieces:
 
 ## Timing your visit
 
-Plan on 1.5–2 hours to see it properly. Add more if you read every caption on the Passion panels. At the moment the museum opens 10am–6pm every day of the week. Like most German museums, its hours change through the year and it may close on some holidays, so check the official website for this month's times.
+Plan on 1.5–2 hours to see it properly. Add more if you read every caption on the Passion panels. The museum opens 10am–6pm every day of the week. Like most German museums, its hours change through the year and it may close on some holidays, so check the official website for this month's times.
 
 The old town fills up as the tour coaches arrive from mid-morning onwards. A museum visit fits well into the middle of the day, when the Marktplatz and Plönlein are at their most crowded. You get the town's history under a roof while the photo spots clear a little. Then go back out in the late afternoon, when the light on the half-timbered houses softens.
 

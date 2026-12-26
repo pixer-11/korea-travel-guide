@@ -81,34 +81,15 @@ quickAnswer: >-
   Kelvin walkway.
 faq:
   - q: When is the quietest time to visit Glasgow Botanic Gardens?
-    a: >-
-      It's quietest between 7am and 10am and between 4pm and 6pm, on weekdays
-      and at weekends. Avoid weekends between 11am and 4pm, the busiest time.
-      The glasshouses usually open later than the gates, so if you want to see
-      them, a late weekday afternoon is your best bet.
+    a: It's quietest between 7am and 10am and between 4pm and 6pm, on weekdays and at weekends. Avoid weekends between 11am and 4pm, the busiest time. The glasshouses usually open later than the gates, so if you want to see them, a late weekday afternoon is your best bet.
   - q: How do I get to Glasgow Botanic Gardens by public transport?
-    a: >-
-      Take the Glasgow Subway to Hillhead, walk north up Byres Road to Great
-      Western Road and cross to the gates at the corner of Queen Margaret Drive.
-      The walk takes under ten minutes. Kelvinbridge station is also close if
-      you walk along the River Kelvin path.
+    a: Take the Glasgow Subway to Hillhead, walk north up Byres Road to Great Western Road and cross to the gates at the corner of Queen Margaret Drive. The walk takes under ten minutes. Kelvinbridge station is also close if you walk along the River Kelvin path.
   - q: How long should I spend at Glasgow Botanic Gardens?
-    a: >-
-      One to two hours covers the Kibble Palace, the Main Range glasshouses and
-      the upper lawns. Allow half a day if you want to walk the river paths or
-      carry on along the Kelvin Walkway to Kelvingrove Park.
+    a: One to two hours covers the Kibble Palace, the Main Range glasshouses and the upper lawns. Allow half a day if you want to walk the river paths or carry on along the Kelvin Walkway to Kelvingrove Park.
   - q: What are the opening hours?
-    a: >-
-      At the moment the gates open from 7am to 6pm every day of the week. Hours
-      change through the year, and the glasshouses keep shorter hours than the
-      grounds. Check Glasgow City Council's Botanic Gardens page for current
-      times before you go.
+    a: The gates open from 7am to 6pm every day of the week. Hours change through the year, and the glasshouses keep shorter hours than the grounds. Check Glasgow City Council's Botanic Gardens page for current times before you go.
   - q: What is there to see nearby?
-    a: >-
-      Byres Road and Ashton Lane are a few minutes' walk south, with plenty of
-      cafés and bars. Kelvingrove Art Gallery and Museum and the University of
-      Glasgow are both within walking distance, either through the West End
-      streets or along the River Kelvin.
+    a: Byres Road and Ashton Lane are a few minutes' walk south, with plenty of cafés and bars. Kelvingrove Art Gallery and Museum and the University of Glasgow are both within walking distance, either through the West End streets or along the River Kelvin.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-13'
@@ -159,7 +140,7 @@ If you have a full afternoon, walking along the river turns a garden visit into 
 
 ## When the gates are quietest
 
-Our crowd data is clear about this. The gardens are calmest between 7am and 10am and between 4pm and 6pm, on weekdays and weekends alike. At the moment the gates open at 7am and close at 6pm every day of the week. Park hours change through the year, so check the council's site for this month's times.
+Our crowd data is clear about this. The gardens are calmest between 7am and 10am and between 4pm and 6pm, on weekdays and weekends alike. The gates open at 7am and close at 6pm every day of the week. Park hours change through the year, so check the council's site for this month's times.
 
 Try to avoid weekends between 11am and 4pm. That's when the lawns fill up with picnics and the Kibble Palace walkway gets crowded with buggies.
 

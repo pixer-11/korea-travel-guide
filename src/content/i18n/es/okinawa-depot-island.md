@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: okinawa-depot-island
-srcHash: '269b8492be49'
+srcHash: 'cc7509be0166'
 title: 'Depot Island: guía de viaje de Okinawa (4.3★)'
 description: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel a unos 45–60 minutos al norte de Naha en autobús por la Ruta 58. Con 4.3★ (6,830 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel. Se llega en unos 45–60 minutos en autobús desde Naha, en dirección norte por la Ruta 58. Actualmente las tiendas abren de 10am a 9pm. Lo ideal es llegar a media tarde, recorrer las tiendas con calma y quedarse después en el paseo de madera para ver la puesta de sol sobre el mar de China Oriental.
+quickAnswer: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel. Se llega en unos 45–60 minutos en autobús desde Naha, en dirección norte por la Ruta 58. Las tiendas abren de 10am a 9pm. Lo ideal es llegar a media tarde, recorrer las tiendas con calma y quedarse después en el paseo de madera para ver la puesta de sol sobre el mar de China Oriental.
 faq:
   - q: ¿Cómo se llega a Depot Island desde Naha?
     a: En la terminal de autobuses de Naha (Naha Bus Terminal), tome un autobús que vaya hacia el norte por la Ruta 58 y bájese en la parada de Kuwae o en la de Gunbyoin-mae. Desde allí, camine hacia el oeste en dirección a la noria. En coche se tarda entre 30 y 45 minutos aproximadamente si se evita la hora punta, y puede aparcar en los estacionamientos de American Village.
   - q: ¿Cuál es el horario de Depot Island?
-    a: Actualmente las tiendas abren todos los días de la semana de 10am a 9pm. Los restaurantes y bares tienen su propio horario, que puede variar, así que conviene consultar la web oficial de American Village antes de ir.
+    a: Las tiendas abren todos los días de la semana de 10am a 9pm. Los restaurantes y bares tienen su propio horario, que puede variar, así que conviene consultar la web oficial de American Village antes de ir.
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: Desde el final de la tarde hasta la puesta de sol. Como el complejo mira al oeste, hacia el mar de China Oriental, lo mejor es llegar unas dos horas antes del atardecer para ir de compras y después buscar sitio en el malecón o en alguna terraza.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -51,7 +51,7 @@ Reserve entre dos y tres horas para las compras y una comida. Si además quiere 
 
 El gran atractivo del complejo es precisamente su orientación al oeste. Delante de los edificios, a lo largo del malecón, discurre un paseo de madera. Al caer la tarde se llena de gente que, bebida en mano, se sienta en el borde para ver cómo el sol se hunde en el mar de China Oriental.
 
-Siguiendo la misma orilla hacia el norte, a poca distancia a pie, está Sunset Beach, una pequeña playa artificial. Cuando oscurece, las fachadas de colores se iluminan y los bares de las terrazas superiores se llenan. Las tiendas cierran actualmente a las 9pm, pero cada bar y restaurante tiene su propio horario.
+Siguiendo la misma orilla hacia el norte, a poca distancia a pie, está Sunset Beach, una pequeña playa artificial. Cuando oscurece, las fachadas de colores se iluminan y los bares de las terrazas superiores se llenan. Las tiendas cierran a las 9pm, pero cada bar y restaurante tiene su propio horario.
 
 ## Cómo evitar las aglomeraciones en American Village
 

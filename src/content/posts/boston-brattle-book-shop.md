@@ -48,18 +48,18 @@ place:
 tags:
   - "boston"
   - "bookshop"
-quickAnswer: "Brattle Book Shop is a three-storey used and rare bookshop at 9 West St in Boston's Downtown Crossing, a few minutes' walk from Downtown Crossing and Park Street T stations. It currently opens Monday to Saturday 9am–5:30pm and is closed Sundays. Saturdays are typically busy from 10am to 5pm, so a weekday visit or a Saturday start at 9am gives you more room to browse."
+quickAnswer: Brattle Book Shop is a three-storey used and rare bookshop at 9 West St in Boston's Downtown Crossing, a few minutes' walk from Downtown Crossing and Park Street T stations. It opens Monday to Saturday 9am–5:30pm and is closed Sundays. Saturdays are typically busy from 10am to 5pm, so a weekday visit or a Saturday start at 9am gives you more room to browse.
 faq:
-  - q: "When is the quietest time to visit Brattle Book Shop?"
-    a: "Saturdays are typically busy from 10am to 5pm, so avoid that window if you can. Visit on a weekday, or arrive at 9am on Saturday when the shop currently opens. It is closed on Sundays."
-  - q: "How do I get to Brattle Book Shop by public transport?"
-    a: "Take the Orange or Red Line to Downtown Crossing and walk along Washington Street to West Street. Park Street station (Red and Green Lines) is also a short walk via Tremont Street."
-  - q: "How long should I spend there?"
-    a: "Allow about an hour for the outdoor lot and all three floors. Collectors hunting through the rare books on the top floor can easily spend longer."
-  - q: "Is the outdoor book lot always open?"
-    a: "It depends on the weather. On rainy or wintry days the carts may be covered or not set out, so plan your outdoor browsing for a dry day."
-  - q: "What is there to see nearby?"
-    a: "Boston Common, Park Street Church, the Granary Burying Ground and Old South Meeting House are all within a short walk, and several sit on the Freedom Trail."
+  - q: When is the quietest time to visit Brattle Book Shop?
+    a: Saturdays are typically busy from 10am to 5pm, so avoid that window if you can. Visit on a weekday, or arrive at 9am on Saturday when the shop opens. It is closed on Sundays.
+  - q: How do I get to Brattle Book Shop by public transport?
+    a: Take the Orange or Red Line to Downtown Crossing and walk along Washington Street to West Street. Park Street station (Red and Green Lines) is also a short walk via Tremont Street.
+  - q: How long should I spend there?
+    a: Allow about an hour for the outdoor lot and all three floors. Collectors hunting through the rare books on the top floor can easily spend longer.
+  - q: Is the outdoor book lot always open?
+    a: It depends on the weather. On rainy or wintry days the carts may be covered or not set out, so plan your outdoor browsing for a dry day.
+  - q: What is there to see nearby?
+    a: Boston Common, Park Street Church, the Granary Burying Ground and Old South Meeting House are all within a short walk, and several sit on the Freedom Trail.
 aiGenerated: true
 draft: false
 ---
@@ -95,9 +95,9 @@ Park Street station (Red and Green Lines) is a similar walk from the other side.
 
 ## Beating the Saturday rush
 
-Saturday is when Brattle fills up. Crowds typically build through the late morning and stay heavy into the afternoon. The shop currently opens at 9am, so arriving right at opening gives you the first hour before the weekend peak. You also get first look at the outdoor carts.
+Saturday is when Brattle fills up. Crowds typically build through the late morning and stay heavy into the afternoon. The shop opens at 9am, so arriving right at opening gives you the first hour before the weekend peak. You also get first look at the outdoor carts.
 
-Remember that Brattle is currently closed on Sundays. Plenty of weekend visitors find that out at a locked door. If you're in Boston on a Monday-to-Friday trip, a weekday visit is the easier choice for the narrow upstairs aisles. Closing time is currently 5:30pm every open day, so don't leave it until late afternoon.
+Remember that Brattle is closed on Sundays. Plenty of weekend visitors find that out at a locked door. If you're in Boston on a Monday-to-Friday trip, a weekday visit is the easier choice for the narrow upstairs aisles. Closing time is 5:30pm every open day, so don't leave it until late afternoon.
 
 ## Browsing etiquette on three floors
 

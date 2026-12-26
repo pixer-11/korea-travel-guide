@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-cn-tower
-srcHash: '7b1f48a8504f'
+srcHash: '19ddf9b3ca54'
 title: 'Torre CN: guía de viaje de Toronto (4.6★)'
 description: La Torre CN se alza en el extremo sur del centro de Toronto, en 290 Bremner Blvd, a pocos minutos a pie de Union Station por la pasarela cubierta SkyWalk. Con 4.6★ (89,946 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: La Torre CN se alza en el extremo sur del centro de Toronto, en 290 Bremner Blvd, y se llega desde Union Station en un breve paseo a cubierto por la pasarela SkyWalk. Los momentos más tranquilos son de 9am a 11am entre semana y de 9am a 10am los fines de semana. En cambio, los sábados y domingos de 12pm a 9pm suele haber mucha gente. Lo recomendable es reservar una entrada con hora en la web oficial y calcular entre 90 minutos y dos horas de visita.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo se necesita para visitar la Torre CN?
     a: Para recorrer el LookOut Level, el suelo de cristal y la terraza exterior bastan entre 90 minutos y dos horas. Si piensa subir al SkyPod, hacer el EdgeWalk o comer en el 360 Restaurant, reserve más tiempo.
   - q: ¿Qué horario tiene la Torre CN?
-    a: Según Google, actualmente abre todos los días de 9am a 9:30pm. Como el horario puede variar según la temporada o por eventos, consulte la web oficial de la Torre CN antes de ir.
+    a: Según Google, abre todos los días de 9am a 9:30pm. Como el horario puede variar según la temporada o por eventos, consulte la web oficial de la Torre CN antes de ir.
   - q: ¿Qué más se puede ver cerca de la Torre CN?
     a: Junto a la torre se encuentran el Ripley's Aquarium of Canada y el Rogers Centre, y al otro lado de la explanada está Roundhouse Park. Unos minutos a pie hacia el sur llevan al paseo marítimo de Queens Quay y a los ferris que van a las islas de Toronto.
 ---
@@ -66,7 +66,7 @@ En todo el edificio se paga habitualmente con tarjeta o sin contacto. En Canadá
 
 ## Planifique la visita según la luz
 
-Por ahora, Google indica que la torre abre todos los días de la semana de 9am a 9:30pm. El horario de los miradores varía según la temporada y con motivo de eventos especiales, así que consulte el calendario del mes en la web oficial antes de ir.
+Google indica que la torre abre todos los días de la semana de 9am a 9:30pm. El horario de los miradores varía según la temporada y con motivo de eventos especiales, así que consulte el calendario del mes en la web oficial antes de ir.
 
 Para el LookOut y el suelo de cristal, calcule entre 90 minutos y dos horas, y algo más si añade el SkyPod o una comida. Muchos visitantes llegan con luz de día y se quedan hasta la noche para ver cómo se encienden las luces de la ciudad.
 

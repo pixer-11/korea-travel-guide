@@ -36,7 +36,7 @@ tags:
 quickAnswer: 'Magnolia is a mid-range Eastern European restaurant at 1 Zakaria Paliashvili Street in Tskaltubo, the old Soviet spa town a short drive northwest of Kutaisi. Its current schedule is unusual: it stays open 24 hours on Monday, Wednesday, Friday and Sunday, and runs 11am to midnight on Tuesday, Thursday and Saturday. That makes it one of the few places in a quiet town where a late meal after the caves or the baths is realistic, as long as you pick the right night.'
 faq:
   - q: Is Magnolia in Tskaltubo open all night?
-    a: Only on some nights. It currently opens 24 hours on Monday, Wednesday, Friday and Sunday, and runs 11am to midnight on Tuesday, Thursday and Saturday. Check the live Google listing before a late visit, as hours can change with the season.
+    a: Only on some nights. It opens 24 hours on Monday, Wednesday, Friday and Sunday, and runs 11am to midnight on Tuesday, Thursday and Saturday. Check the live Google listing before a late visit, as hours can change with the season.
   - q: How do I get to Magnolia from Kutaisi?
     a: 'Tskaltubo is roughly a 20-minute drive northwest of Kutaisi. Daytime marshrutkas run between the towns, and taxis or ride-hailing apps like Bolt are easier at night. Show the driver the Georgian address: ზაქარია ფალიაშვილის ქუჩა 1.'
   - q: What kind of food does Magnolia serve?

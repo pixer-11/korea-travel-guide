@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-roastery-coffee-house-kolkata
-srcHash: '7b30d0a5571a'
+srcHash: 'bee029f2711b'
 title: 'Roastery coffee house !: dónde comer en Calcuta (4.5★)'
 description: 'Roastery coffee house ! es una cafetería de precio medio muy concurrida de Calcuta, situada dentro del South India Club, en 70B Hindustan Park, en la zona de Golpark–Gariahat, al sur de la ciudad. 4.5★ (9,800 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Dentro del South India Club, en 70B Hindustan Park, en la zona de Golpark–Gariahat del sur de Calcuta, se encuentra Roastery coffee house !, una cafetería de precio medio que goza de gran popularidad. Abre todos los días de 8am a 11pm. Si busca una mesa tranquila, acuda entre las 8am y las 2pm los días laborables, o entre las 8am y las 11am los fines de semana. Conviene evitar los fines de semana de 3pm a 10pm, que es cuando suele haber más gente.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega en transporte público?
     a: Las estaciones de metro más cercanas son Kalighat y Rabindra Sarobar, ambas en la Línea Azul (Línea 1). Desde cualquiera de ellas hay un trayecto corto en autorrickshaw o en taxi hasta Golpark. También queda cerca la estación de cercanías de Ballygunge.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de la semana de 8am a 11pm. Como el horario puede variar, le recomendamos consultar la ficha de la cafetería en Google antes de ir.
+    a: Abre todos los días de la semana de 8am a 11pm. Como el horario puede variar, le recomendamos consultar la ficha de la cafetería en Google antes de ir.
   - q: ¿Qué más hay en los alrededores?
     a: Muy cerca están el mercado de Gariahat y las calles comerciales que rodean el cruce de Gariahat, el Ramakrishna Mission Institute of Culture en la rotonda de Golpark, el lago Rabindra Sarobar y el centro comercial Dakshinapan, en Dhakuria.
 ---

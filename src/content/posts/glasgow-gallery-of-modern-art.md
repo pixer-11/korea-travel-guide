@@ -54,16 +54,16 @@ tags:
   - "art gallery"
 quickAnswer: "The Gallery of Modern Art sits in Royal Exchange Square in Glasgow city centre, a short walk from Buchanan Street subway and Queen Street station. It is calmest on weekdays from 10am–11am and 4pm–5pm. Avoid weekends from 12pm–4pm, when it is usually busiest. Allow an hour to 90 minutes."
 faq:
-  - q: "When is the quietest time to visit the Gallery of Modern Art?"
-    a: "Weekdays from 10am–11am and from 4pm–5pm are usually quietest. The morning slot only applies Monday to Thursday, because it opens at 11am on Fridays. Avoid weekends from 12pm–4pm, the busiest period."
-  - q: "How do I get to GoMA?"
-    a: "Buchanan Street subway station is a few minutes' walk away. Glasgow Queen Street rail station is about five minutes on foot. The gallery is in Royal Exchange Square, just off Buchanan Street and Queen Street."
-  - q: "How long should I spend there?"
-    a: "An hour to 90 minutes covers the main hall and the upper galleries. Add extra time if you plan to use the Library at GoMA in the basement."
-  - q: "What are the opening hours?"
-    a: "Currently it opens at 10am Monday to Thursday and on Saturday, and at 11am on Friday and Sunday. It closes at 5pm every day. Check the Glasgow Museums site around holidays."
-  - q: "What's nearby?"
-    a: "The Wellington statue with its traffic cone stands outside the gallery. George Square is a short walk away. The Lighthouse, the Mackintosh-designed building, is across Buchanan Street on Mitchell Lane."
+  - q: When is the quietest time to visit the Gallery of Modern Art?
+    a: Weekdays from 10am–11am and from 4pm–5pm are usually quietest. The morning slot only applies Monday to Thursday, because it opens at 11am on Fridays. Avoid weekends from 12pm–4pm, the busiest period.
+  - q: How do I get to GoMA?
+    a: Buchanan Street subway station is a few minutes' walk away. Glasgow Queen Street rail station is about five minutes on foot. The gallery is in Royal Exchange Square, just off Buchanan Street and Queen Street.
+  - q: How long should I spend there?
+    a: An hour to 90 minutes covers the main hall and the upper galleries. Add extra time if you plan to use the Library at GoMA in the basement.
+  - q: What are the opening hours?
+    a: It opens at 10am Monday to Thursday and on Saturday, and at 11am on Friday and Sunday. It closes at 5pm every day. Check the Glasgow Museums site around holidays.
+  - q: What's nearby?
+    a: The Wellington statue with its traffic cone stands outside the gallery. George Square is a short walk away. The Lighthouse, the Mackintosh-designed building, is across Buchanan Street on Mitchell Lane.
 aiGenerated: true
 draft: false
 ---
@@ -86,7 +86,7 @@ Plan on an hour to 90 minutes. The gallery doesn't sell itself on any single fam
 
 ## Timing a visit around the crowds
 
-Opening hours currently vary by day. Monday to Thursday and Saturday it opens at 10am. Friday and Sunday it opens at 11am. Every day it closes at 5pm. Museum hours can change around holidays, so check the official site that week.
+Opening hours vary by day. Monday to Thursday and Saturday it opens at 10am. Friday and Sunday it opens at 11am. Every day it closes at 5pm. Museum hours can change around holidays, so check the official site that week.
 
 According to typical visitor patterns, weekdays are quietest from 10am–11am and from 4pm–5pm. The early slot only works Monday to Thursday, because Friday opening is 11am. Try not to arrive on a weekend between 12pm and 4pm. That is when the main hall gets crowded with shoppers ducking in off Buchanan Street.
 

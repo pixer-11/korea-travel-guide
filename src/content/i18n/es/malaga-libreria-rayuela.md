@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: malaga-libreria-rayuela
-srcHash: '2c03dca8aeac'
+srcHash: 'a9a19aaa5aec'
 title: 'Librería Rayuela: guía de viaje de Málaga (4.7★)'
 description: En la calle Cárcer 1, en pleno centro histórico de Málaga (Distrito Centro), se encuentra la Librería Rayuela, una librería independiente muy bien valorada por quienes la descubren y situada a pocos pasos de los principales monumentos.
-quickAnswer: En la calle Cárcer 1, en pleno centro histórico de Málaga (Distrito Centro), se encuentra la Librería Rayuela, una librería independiente muy bien valorada por quienes la descubren y situada a pocos pasos de los principales monumentos. Su horario actual es de 10:00 a 20:00 de lunes a viernes y de 10:00 a 14:00 los sábados; los domingos permanece cerrada. Calcule entre 20 y 45 minutos de visita y, si quiere disponer de todo el día para curiosear, vaya entre semana.
+quickAnswer: En la calle Cárcer 1, en pleno centro histórico de Málaga (Distrito Centro), se encuentra la Librería Rayuela, una librería independiente muy bien valorada por quienes la descubren y situada a pocos pasos de los principales monumentos. Su horario es de 10:00 a 20:00 de lunes a viernes y de 10:00 a 14:00 los sábados; los domingos permanece cerrada. Calcule entre 20 y 45 minutos de visita y, si quiere disponer de todo el día para curiosear, vaya entre semana.
 faq:
   - q: ¿Dónde se encuentra exactamente la Librería Rayuela en Málaga?
     a: Está en la calle Cárcer 1, 29008 Málaga, dentro del Distrito Centro, es decir, el casco antiguo. Se llega a pie desde la catedral, la plaza de la Constitución o la Alameda Principal. Como las callejuelas del centro son bastante sinuosas, conviene introducir la dirección completa en la aplicación de mapas.
   - q: ¿Cuál es su horario?
-    a: Actualmente abre de lunes a viernes de 10:00 a 20:00, sin cierre a mediodía, y los sábados de 10:00 a 14:00. Los domingos está cerrada. Dado que el horario puede variar, compruébelo antes de desplazarse expresamente, sobre todo si piensa ir un sábado por la tarde.
+    a: Abre de lunes a viernes de 10:00 a 20:00, sin cierre a mediodía, y los sábados de 10:00 a 14:00. Los domingos está cerrada. Dado que el horario puede variar, compruébelo antes de desplazarse expresamente, sobre todo si piensa ir un sábado por la tarde.
   - q: ¿Venden libros en inglés?
     a: Al tratarse de una librería independiente de una ciudad española, la mayor parte del fondo está en español. Las tiendas pequeñas renuevan sus existencias con frecuencia, así que lo mejor es preguntar al personal si en ese momento tienen algo en inglés o en otros idiomas.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -39,9 +39,9 @@ Pregunte al personal por los títulos, las secciones o las actividades que le in
 
 ## Cómo encajar la visita en el horario
 
-Lo que con más probabilidad puede pillarle desprevenido es el horario. Por ahora, Rayuela abre de lunes a viernes de 10:00 a 20:00 de forma ininterrumpida. Al no cerrar a mediodía, resulta una buena opción para las horas centrales y más calurosas del día, cuando mucha gente busca refugio bajo techo de todos modos.
+Lo que con más probabilidad puede pillarle desprevenido es el horario. Rayuela abre de lunes a viernes de 10:00 a 20:00 de forma ininterrumpida. Al no cerrar a mediodía, resulta una buena opción para las horas centrales y más calurosas del día, cuando mucha gente busca refugio bajo techo de todos modos.
 
-El sábado la jornada es corta: actualmente solo de 10:00 a 14:00. Si ese es su único día libre, vaya por la mañana, ya que a media tarde encontrará la puerta cerrada. Los domingos no abre. Estos horarios pueden cambiar, de modo que consulte Google o los canales de la propia librería antes de desplazarse expresamente.
+El sábado la jornada es corta: solo de 10:00 a 14:00. Si ese es su único día libre, vaya por la mañana, ya que a media tarde encontrará la puerta cerrada. Los domingos no abre. Estos horarios pueden cambiar, de modo que consulte Google o los canales de la propia librería antes de desplazarse expresamente.
 
 ## Cómo llegar a la calle Cárcer
 

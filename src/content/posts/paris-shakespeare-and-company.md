@@ -75,30 +75,15 @@ quickAnswer: >-
   busiest and a queue often forms outside.
 faq:
   - q: When is the quietest time to visit Shakespeare and Company?
-    a: >-
-      On weekdays, it's typically quietest between 10am and 12pm. On Saturday
-      it's 10am–11am. Weekend afternoons from 1pm to 8pm are the busiest, and
-      Sunday doesn't open until noon, so a weekday morning is your best bet.
+    a: On weekdays, it's typically quietest between 10am and 12pm. On Saturday it's 10am–11am. Weekend afternoons from 1pm to 8pm are the busiest, and Sunday doesn't open until noon, so a weekday morning is your best bet.
   - q: How do I get to Shakespeare and Company?
-    a: >-
-      The address is 37 Rue de la Bûcherie, 75005 Paris. The nearest stops are
-      Saint-Michel (Metro Line 4), Saint-Michel Notre-Dame (RER B and C) and
-      Maubert–Mutualité (Metro Line 10). Each is a few minutes' walk away.
+    a: The address is 37 Rue de la Bûcherie, 75005 Paris. The nearest stops are Saint-Michel (Metro Line 4), Saint-Michel Notre-Dame (RER B and C) and Maubert–Mutualité (Metro Line 10). Each is a few minutes' walk away.
   - q: What are the opening hours?
-    a: >-
-      Right now it opens 10am–8pm Monday to Saturday and 12pm–7pm on Sunday.
-      Check the shop's website before you go, as hours can change on holidays.
+    a: It opens 10am–8pm Monday to Saturday and 12pm–7pm on Sunday. Check the shop's website before you go, as hours can change on holidays.
   - q: Can I take photos inside?
-    a: >-
-      Signs inside ask visitors not to take photos. Take your pictures of the
-      shopfront outside instead. If you buy a book, ask at the till to have it
-      stamped with the shop's stamp.
+    a: Signs inside ask visitors not to take photos. Take your pictures of the shopfront outside instead. If you buy a book, ask at the till to have it stamped with the shop's stamp.
   - q: What else is nearby?
-    a: >-
-      Square René Viviani is right next door. It has a locust tree planted in
-      1601 and a view of Notre-Dame, which is just across the Pont au Double.
-      The riverside bouquinistes and the Latin Quarter lanes around Rue de la
-      Huchette are also a short walk away.
+    a: Square René Viviani is right next door. It has a locust tree planted in 1601 and a view of Notre-Dame, which is just across the Pont au Double. The riverside bouquinistes and the Latin Quarter lanes around Rue de la Huchette are also a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-16'

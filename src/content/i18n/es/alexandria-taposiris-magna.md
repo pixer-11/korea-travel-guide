@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alexandria-taposiris-magna
-srcHash: '5afb2a286a57'
+srcHash: '24200c7fc4e8'
 title: 'Taposiris Magna: guía de viaje de Alejandría (4.5★)'
 description: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. Con una valoración de 4.5★ (167 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. Se trata de un templo ptolemaico consagrado a Osiris, junto al cual se levanta una torre con forma de faro. Para recorrer ambos bastan dos horas. Según la previsión de BestTime, entre semana los momentos más tranquilos son de 4pm a 5pm y de 6pm a 8pm. Conviene evitar, en cambio, las mañanas del fin de semana, de 7am a 12pm.
@@ -40,7 +40,7 @@ Al no haber transporte público que resulte práctico, necesitará un coche. Lo 
 - **Combinación con otros destinos:** justo al oeste comienzan los complejos de playa de la Costa Norte. El aeropuerto de Borg El Arab también queda cerca, por lo que este lugar es una buena parada al llegar o al marcharse.
 - **Tiempo de visita:** con 1.5–2 horas podrá ver el templo y la torre sin prisas.
 
-Google indica actualmente que el yacimiento abre las 24 horas. En la práctica, sin embargo, los guardas y la taquilla siguen un horario diurno. Infórmese allí mismo antes de planear una visita fuera de las horas de luz.
+Google indica que el yacimiento abre las 24 horas. En la práctica, sin embargo, los guardas y la taquilla siguen un horario diurno. Infórmese allí mismo antes de planear una visita fuera de las horas de luz.
 
 ## Un paseo por las murallas de Abusir
 

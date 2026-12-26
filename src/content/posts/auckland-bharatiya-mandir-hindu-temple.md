@@ -36,18 +36,18 @@ place:
 tags:
   - "auckland"
   - "historic site"
-quickAnswer: "Bharatiya Mandir Hindu Temple is a working Hindu temple at 254 Balmoral Road in Sandringham, Auckland. Visitors are welcome during worship hours. At the moment it opens 8am–1pm and 4pm–8:30pm on weekdays and 8am–8:30pm straight through on weekends, so don't plan a weekday afternoon visit before 4pm. Take your shoes off at the door, dress modestly and give yourself 30–45 minutes."
+quickAnswer: Bharatiya Mandir Hindu Temple is a working Hindu temple at 254 Balmoral Road in Sandringham, Auckland. Visitors are welcome during worship hours. It opens 8am–1pm and 4pm–8:30pm on weekdays and 8am–8:30pm straight through on weekends, so don't plan a weekday afternoon visit before 4pm. Take your shoes off at the door, dress modestly and give yourself 30–45 minutes.
 faq:
-  - q: "What are the opening hours of Bharatiya Mandir?"
-    a: "Currently 8am–1pm and 4pm–8:30pm Monday to Friday, and 8am–8:30pm straight through on Saturday and Sunday. On weekdays it is closed from 1pm to 4pm. Hours can change around festivals, so check before a special trip."
-  - q: "Can non-Hindus visit the temple?"
-    a: "Yes, respectful visitors are welcome. Remove your shoes, dress modestly with shoulders and knees covered, keep your voice down and ask before taking any photos inside."
-  - q: "How do I get there by public transport?"
-    a: "Take a bus along Sandringham Road or Dominion Road from central Auckland, then walk along Balmoral Road to number 254. Auckland Transport's journey planner has current routes."
-  - q: "How long should I spend there?"
-    a: "Around 30–45 minutes is enough to look around quietly. Allow longer if you want to stay for an evening prayer service."
-  - q: "What else is nearby?"
-    a: "Sandringham Road has South Asian restaurants and sweet shops, and Dominion Road is known for Asian food. Maungawhau / Mount Eden and Eden Park are a short drive away."
+  - q: What are the opening hours of Bharatiya Mandir?
+    a: 8am–1pm and 4pm–8:30pm Monday to Friday, and 8am–8:30pm straight through on Saturday and Sunday. On weekdays it is closed from 1pm to 4pm. Hours can change around festivals, so check before a special trip.
+  - q: Can non-Hindus visit the temple?
+    a: Yes, respectful visitors are welcome. Remove your shoes, dress modestly with shoulders and knees covered, keep your voice down and ask before taking any photos inside.
+  - q: How do I get there by public transport?
+    a: Take a bus along Sandringham Road or Dominion Road from central Auckland, then walk along Balmoral Road to number 254. Auckland Transport's journey planner has current routes.
+  - q: How long should I spend there?
+    a: Around 30–45 minutes is enough to look around quietly. Allow longer if you want to stay for an evening prayer service.
+  - q: What else is nearby?
+    a: Sandringham Road has South Asian restaurants and sweet shops, and Dominion Road is known for Asian food. Maungawhau / Mount Eden and Eden Park are a short drive away.
 aiGenerated: true
 draft: false
 ---
@@ -60,7 +60,7 @@ It's also a quieter find than Auckland's big sights. It is well known within the
 
 ## Timing your visit around the hours
 
-The schedule has a gap, so check it first. Currently the temple keeps these hours:
+The schedule has a gap, so check it first. The temple keeps these hours:
 
 - **Monday–Friday:** 8am–1pm, then 4pm–8:30pm. The doors are shut from 1pm to 4pm.
 - **Saturday–Sunday:** 8am–8:30pm, with no midday break.

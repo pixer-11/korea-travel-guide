@@ -52,7 +52,7 @@ tags:
 quickAnswer: Borjomi Plato Cafe&Bar is a mid-range bar and grill in Borjomi, the Georgian spa town known for its mineral water. It is open 10am–10pm every day. Weekend evenings from 7pm–9pm are its forecast busiest window, so a late lunch or early dinner gets you a table with less waiting.
 faq:
   - q: When is the quietest time to visit Borjomi Plato Cafe&Bar?
-    a: The forecast flags weekend evenings from 7pm–9pm as the busiest stretch, so that's the window to avoid. A late lunch, a weekend dinner before 7pm, or a weekday visit gets you out of the peak. It currently opens at 10am.
+    a: The forecast flags weekend evenings from 7pm–9pm as the busiest stretch, so that's the window to avoid. A late lunch, a weekend dinner before 7pm, or a weekday visit gets you out of the peak. It opens at 10am.
   - q: What are the opening hours?
     a: It's open 10am–10pm every day, Monday to Sunday. Hours can change, so check the Google listing before you make a special trip.
   - q: Where exactly is it? Is it up on the plateau?

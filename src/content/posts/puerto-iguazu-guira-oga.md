@@ -64,28 +64,15 @@ quickAnswer: >-
   the week, and stay away from weekend middays.
 faq:
   - q: When is the quietest time to visit Güirá Oga?
-    a: >-
-      From 9am to 10am, weekdays and weekends alike. Avoid weekend middays
-      between 12pm and 2pm, when it's busiest.
+    a: From 9am to 10am, weekdays and weekends alike. Avoid weekend middays between 12pm and 2pm, when it's busiest.
   - q: How do I get to Güirá Oga from Puerto Iguazú?
-    a: >-
-      It's on Ruta Nacional 12 (RN12 1638), between town and the Iguazú Falls
-      park. Take a falls-bound bus from the Puerto Iguazú bus terminal and ask
-      to get off at Güirá Oga, or take a short taxi or remise ride.
+    a: It's on Ruta Nacional 12 (RN12 1638), between town and the Iguazú Falls park. Take a falls-bound bus from the Puerto Iguazú bus terminal and ask to get off at Güirá Oga, or take a short taxi or remise ride.
   - q: How long does a visit take?
-    a: >-
-      Plan on roughly an hour and a half for the guided walk, plus travel time.
-      At the moment it opens 9:00am–4:30pm every day, but hours can change by
-      season, so check the official site.
+    a: Plan on roughly an hour and a half for the guided walk, plus travel time. It opens 9:00am–4:30pm every day, but hours can change by season, so check the official site.
   - q: Can I walk around on my own?
-    a: >-
-      No. It's a rescue and rehabilitation centre, so you visit with a guide in
-      a group. Stay with the group, keep quiet and never feed the animals.
+    a: No. It's a rescue and rehabilitation centre, so you visit with a guide in a group. Stay with the group, keep quiet and never feed the animals.
   - q: Can I do Güirá Oga and Iguazú Falls on the same day?
-    a: >-
-      You can, since it's on the road to the falls, but both feel rushed. A
-      morning at the refuge on a separate day, or on the day you arrive, works
-      better.
+    a: You can, since it's on the road to the falls, but both feel rushed. A morning at the refuge on a separate day, or on the day you arrive, works better.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-05'
@@ -116,7 +103,7 @@ A taxi or remise from the centre is a short ride. If you take one, arrange the r
 
 ## Timing your walk
 
-At the moment the refuge opens 9:00am–4:30pm every day. As a nature site, its hours can change through the year and on holidays, so check the official site before you head out. Visits are guided, so arriving late in the afternoon may mean missing the final group.
+The refuge opens 9:00am–4:30pm every day. As a nature site, its hours can change through the year and on holidays, so check the official site before you head out. Visits are guided, so arriving late in the afternoon may mean missing the final group.
 
 It's quietest from 9am to 10am, weekdays and weekends alike. Groups are smaller then, and the morning is cooler for walking. Try not to turn up between 12pm and 2pm at the weekend. That's peak time, when tours fill and the trails get crowded.
 

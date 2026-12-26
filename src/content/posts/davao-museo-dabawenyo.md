@@ -53,18 +53,18 @@ place:
 tags:
   - "davao"
   - "old quarter"
-quickAnswer: "Museo Dabawenyo is a compact city museum on Mabini Street in Davao City's Poblacion District, covering the people, history, art and culture of Davao. Plan on an hour or so, and remember it currently opens Monday to Saturday, 9am–6pm, and is closed on Sundays. It pairs easily with a walk to San Pedro Cathedral and People's Park nearby."
+quickAnswer: Museo Dabawenyo is a compact city museum on Mabini Street in Davao City's Poblacion District, covering the people, history, art and culture of Davao. Plan on an hour or so, and remember it opens Monday to Saturday, 9am–6pm, and is closed on Sundays. It pairs easily with a walk to San Pedro Cathedral and People's Park nearby.
 faq:
-  - q: "Where is Museo Dabawenyo?"
-    a: "It is on Mabini Street, Barangay 10-A, in the Poblacion District of Davao City, within walking distance of Davao City Hall and San Pedro Cathedral."
-  - q: "Is Museo Dabawenyo open on Sundays?"
-    a: "No. It is currently closed on Sundays and open Monday to Saturday, 9am–6pm. Hours can change around holidays, so check the museum's official page before you go."
-  - q: "How long does a visit take?"
-    a: "About 60–90 minutes covers the galleries at an easy pace. Add another hour or two if you want to walk to People's Park and San Pedro Cathedral afterwards."
-  - q: "What will I see inside?"
-    a: "The museum covers the people, history, art and culture of Davao. It opened in 2008 and works as a compact introduction to the city and region."
-  - q: "How do I get there from elsewhere in Davao?"
-    a: "Take a metered taxi or a Grab to Mabini Street in Poblacion. Jeepneys heading to Poblacion or San Pedro also pass nearby, and downtown hotels are within walking distance."
+  - q: Where is Museo Dabawenyo?
+    a: It is on Mabini Street, Barangay 10-A, in the Poblacion District of Davao City, within walking distance of Davao City Hall and San Pedro Cathedral.
+  - q: Is Museo Dabawenyo open on Sundays?
+    a: No. It is closed on Sundays and open Monday to Saturday, 9am–6pm. Hours can change around holidays, so check the museum's official page before you go.
+  - q: How long does a visit take?
+    a: About 60–90 minutes covers the galleries at an easy pace. Add another hour or two if you want to walk to People's Park and San Pedro Cathedral afterwards.
+  - q: What will I see inside?
+    a: The museum covers the people, history, art and culture of Davao. It opened in 2008 and works as a compact introduction to the city and region.
+  - q: How do I get there from elsewhere in Davao?
+    a: Take a metered taxi or a Grab to Mabini Street in Poblacion. Jeepneys heading to Poblacion or San Pedro also pass nearby, and downtown hotels are within walking distance.
 aiGenerated: true
 draft: false
 ---
@@ -88,7 +88,7 @@ Davao has no rail system, so you reach Poblacion by road. The full address is Ba
 
 ## Timing your visit
 
-At the moment it opens 9am–6pm, Monday to Saturday. Sundays it is closed, so do not save it for the end of a weekend. Museum hours can change around public holidays, so check the museum's official page before you set out.
+It opens 9am–6pm, Monday to Saturday. Sundays it is closed, so do not save it for the end of a weekend. Museum hours can change around public holidays, so check the museum's official page before you set out.
 
 Budget 60–90 minutes for the galleries. Davao is hot and humid all year, so a morning slot after the 9am opening means you walk the surrounding streets before the midday heat.
 

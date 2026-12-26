@@ -27,12 +27,12 @@ place:
 tags:
   - batumi
   - top attraction
-quickAnswer: Alphabetic Tower stands in Miracle Park at the northern end of Batumi Boulevard, on the seafront in Batumi, Georgia. It is a steel double helix wrapped in the 33 letters of the Georgian alphabet, with an observation platform and a revolving restaurant at the top. It currently opens 11am–10pm, so going up just before dusk gives you the Black Sea in daylight and the letters lit up on your way down.
+quickAnswer: Alphabetic Tower stands in Miracle Park at the northern end of Batumi Boulevard, on the seafront in Batumi, Georgia. It is a steel double helix wrapped in the 33 letters of the Georgian alphabet, with an observation platform and a revolving restaurant at the top. It opens 11am–10pm, so going up just before dusk gives you the Black Sea in daylight and the letters lit up on your way down.
 faq:
   - q: Where exactly is the Alphabetic Tower in Batumi?
     a: It's in Miracle Park at the northern end of Batumi Boulevard, on the seafront next to the Ali and Nino statue and the Batumi Lighthouse. It's roughly half an hour's walk north along the promenade from Europe Square.
   - q: What are the opening hours?
-    a: At the moment it opens 11am–10pm every day of the week. Observation towers often change their hours with the season, so check the official listing before a late visit.
+    a: It opens 11am–10pm every day of the week. Observation towers often change their hours with the season, so check the official listing before a late visit.
   - q: When is the best time to go up?
     a: Go up in the last hour of daylight. You see the sea and the city clearly, and when you come back down the LED letters are lit. Weekday mornings after opening are usually calmer than sunset.
   - q: How long should I spend there?

@@ -51,7 +51,7 @@ place:
 tags:
   - "christchurch"
   - "park"
-quickAnswer: "Riccarton House and Bush is a heritage homestead and native forest remnant at 16 Kahu Road in Fendalton, about 3km west of Christchurch's city centre. The grounds currently open 6am–7pm, and the boardwalk loop through the kahikatea takes about half an hour. Avoid weekends between 8am and 2pm unless you've come for the Saturday farmers market, because that's when it's busiest."
+quickAnswer: Riccarton House and Bush is a heritage homestead and native forest remnant at 16 Kahu Road in Fendalton, about 3km west of Christchurch's city centre. The grounds open 6am–7pm, and the boardwalk loop through the kahikatea takes about half an hour. Avoid weekends between 8am and 2pm unless you've come for the Saturday farmers market, because that's when it's busiest.
 faq:
   - q: "When is the quietest time to visit Riccarton House and Bush?"
     a: "The busiest period is weekends from 8am to 2pm, when the Saturday farmers market fills the grounds. To avoid crowds, skip that window: weekend afternoons after 2pm or any weekday visit are a better bet for a quiet walk."
@@ -105,7 +105,7 @@ The entrance is on Kahu Road in Fendalton, just north of busy Riccarton Road. Fr
 
 There's an on-site car park off Kahu Road. It fills quickly on Saturday mornings, so overflow parking spills into the surrounding residential streets. Several city bus routes run along Riccarton Road. Check the Metro journey planner for current services and walk the last few minutes north.
 
-The grounds currently open 6am–7pm daily. Park hours can shift with the season, so confirm on the official site, especially for an evening visit in winter.
+The grounds open 6am–7pm daily. Park hours can shift with the season, so confirm on the official site, especially for an evening visit in winter.
 
 ## Walking the bush the way the trust asks
 

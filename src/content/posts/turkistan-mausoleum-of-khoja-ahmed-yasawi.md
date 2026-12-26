@@ -56,18 +56,18 @@ place:
 tags:
   - "turkistan"
   - "top attraction"
-quickAnswer: "The Mausoleum of Khoja Ahmed Yasawi in Turkistan, Kazakhstan, is an unfinished 14th-century Timurid shrine to a 12th-century Sufi poet, and Central Asia's most important pilgrimage site. Plan 1–2 hours and arrive between 9am and 11am on a weekday (9am–10am at weekends) to avoid the crowds that build on weekends from 12pm to 7pm. At the moment it opens 9am–6pm Monday to Saturday and until 8pm on Sunday, though hours can shift through the year."
+quickAnswer: The Mausoleum of Khoja Ahmed Yasawi in Turkistan, Kazakhstan, is an unfinished 14th-century Timurid shrine to a 12th-century Sufi poet, and Central Asia's most important pilgrimage site. Plan 1–2 hours and arrive between 9am and 11am on a weekday (9am–10am at weekends) to avoid the crowds that build on weekends from 12pm to 7pm. It opens 9am–6pm Monday to Saturday and until 8pm on Sunday, though hours can shift through the year.
 faq:
-  - q: "When is the quietest time to visit the Mausoleum of Khoja Ahmed Yasawi?"
-    a: "It is usually calmest from 9am to 11am on weekdays and from 9am to 10am at weekends. Avoid weekends between 12pm and 7pm, when it is busiest."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–6pm Monday to Saturday and 9am–8pm on Sunday. Hours can change with the season, so check the official site before you go."
-  - q: "How long should I spend there?"
-    a: "Plan 1–2 hours inside the mausoleum and about an hour more for the grounds, the Rabiga Sultan Begim mausoleum and the Khilvet underground mosque."
-  - q: "Is there a dress code?"
-    a: "Yes. It is an active shrine, so cover your shoulders and knees. Women should bring a scarf to cover their hair inside."
-  - q: "How do I get to Turkistan?"
-    a: "Trains run from Almaty and Shymkent, and the drive from Shymkent is roughly 165 km, about two and a half to three hours. Turkistan also has an airport with domestic flights."
+  - q: When is the quietest time to visit the Mausoleum of Khoja Ahmed Yasawi?
+    a: It is usually calmest from 9am to 11am on weekdays and from 9am to 10am at weekends. Avoid weekends between 12pm and 7pm, when it is busiest.
+  - q: What are the opening hours?
+    a: It opens 9am–6pm Monday to Saturday and 9am–8pm on Sunday. Hours can change with the season, so check the official site before you go.
+  - q: How long should I spend there?
+    a: Plan 1–2 hours inside the mausoleum and about an hour more for the grounds, the Rabiga Sultan Begim mausoleum and the Khilvet underground mosque.
+  - q: Is there a dress code?
+    a: Yes. It is an active shrine, so cover your shoulders and knees. Women should bring a scarf to cover their hair inside.
+  - q: How do I get to Turkistan?
+    a: Trains run from Almaty and Shymkent, and the drive from Shymkent is roughly 165 km, about two and a half to three hours. Turkistan also has an airport with domestic flights.
 aiGenerated: true
 draft: false
 ---
@@ -106,7 +106,7 @@ This is an active shrine, so behave as you would in a mosque. These habits make 
 
 The site is very popular, and weekends show it. Try not to arrive between 12pm and 7pm on Saturday or Sunday, when the halls fill with tour groups and extended families.
 
-It is calmest from 9am to 11am on weekdays and from 9am to 10am at weekends. Morning light also falls on the main portal, so early is the best time for the facade. Sunday has the longest hours at the moment, open until 8pm, and that late window gives you dusk over the domes. Opening times shift through the year, so check the official site for this month's hours.
+It is calmest from 9am to 11am on weekdays and from 9am to 10am at weekends. Morning light also falls on the main portal, so early is the best time for the facade. Sunday has the longest hours, open until 8pm, and that late window gives you dusk over the domes. Opening times shift through the year, so check the official site for this month's hours.
 
 ## Around the complex
 

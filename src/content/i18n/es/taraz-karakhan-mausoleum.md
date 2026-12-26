@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: taraz-karakhan-mausoleum
-srcHash: '9d016cc2b645'
+srcHash: 'f2fbe1eba3c5'
 title: 'Mausoleo de Karakhan: guía de viaje de Taraz'
-description: En Taraz se alza el mausoleo de Karakhan, una tumba de ladrillo con cúpula donde reposa el gobernante que dio a la ciudad su antiguo nombre, Aulie-Ata. Actualmente abre de 9am–6pm.
-quickAnswer: En Taraz se alza el mausoleo de Karakhan, una tumba de ladrillo con cúpula donde reposa el gobernante que dio a la ciudad su antiguo nombre, Aulie-Ata. Actualmente abre de 9am–6pm. Conviene visitarlo junto con el vecino mausoleo de Dauytbek y reservar entre 30 y 45 minutos para ambos. Al tratarse de un santuario en activo, vístase con el decoro que corresponde.
+description: En Taraz se alza el mausoleo de Karakhan, una tumba de ladrillo con cúpula donde reposa el gobernante que dio a la ciudad su antiguo nombre, Aulie-Ata. Abre de 9am–6pm.
+quickAnswer: En Taraz se alza el mausoleo de Karakhan, una tumba de ladrillo con cúpula donde reposa el gobernante que dio a la ciudad su antiguo nombre, Aulie-Ata. Abre de 9am–6pm. Conviene visitarlo junto con el vecino mausoleo de Dauytbek y reservar entre 30 y 45 minutos para ambos. Al tratarse de un santuario en activo, vístase con el decoro que corresponde.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al mausoleo de Karakhan?
     a: Para ver tanto el de Karakhan como el vecino mausoleo de Dauytbek, calcule entre 30 y 45 minutos. Si desea leer los paneles informativos, necesitará algo más.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 9am–6pm todos los días de la semana. Como el horario de los lugares religiosos puede cambiar según las festividades y la estación, conviene confirmarlo allí mismo antes de acudir a última hora.
+    a: Abre de 9am–6pm todos los días de la semana. Como el horario de los lugares religiosos puede cambiar según las festividades y la estación, conviene confirmarlo allí mismo antes de acudir a última hora.
   - q: ¿Es original el mausoleo?
     a: Karakhan recibió sepultura aquí en el siglo XI, pero el edificio actual es en su mayor parte una reconstrucción de 1906 levantada sobre el emplazamiento original. El vecino mausoleo de Dauytbek, en cambio, data del siglo XIII.
   - q: ¿Qué ropa debo llevar?
@@ -43,7 +43,7 @@ Las familias kazajas siguen acudiendo aquí a rezar, de modo que conviene tratar
 - **Gestos:** tras una oración, los visitantes suelen pasarse ambas palmas por el rostro («omin»). Imitar el gesto en silencio es bien recibido, aunque nadie lo espera.
 - **Donativos:** junto a la puerta puede haber una caja. Dar es voluntario, y si hay alguna tarifa de entrada, figura indicada en el propio recinto.
 
-Por ahora, el mausoleo abre de 9am–6pm todos los días de la semana. Como los lugares religiosos modifican su horario según las festividades y la estación, conviene confirmarlo allí mismo si piensa ir a última hora. Por la mañana, la luz realza especialmente la fachada de ladrillo.
+El mausoleo abre de 9am–6pm todos los días de la semana. Como los lugares religiosos modifican su horario según las festividades y la estación, conviene confirmarlo allí mismo si piensa ir a última hora. Por la mañana, la luz realza especialmente la fachada de ladrillo.
 
 ## Cómo llegar y qué ver en los alrededores
 

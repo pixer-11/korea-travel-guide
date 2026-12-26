@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cambridge-cambridge-university-botanic-garden
-srcHash: '8ec12e9a1a93'
+srcHash: '577dea8443d8'
 title: 'Jardín Botánico de la Universidad de Cambridge: guía de viaje (4.7★)'
 description: En Brookside, al sur de Cambridge, el Jardín Botánico de la Universidad se extiende por 16 hectáreas. Con una valoración de 4.7★ (7,745 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden) ocupa 16 hectáreas en Brookside, al sur de la ciudad. Desde la estación de tren de Cambridge se llega a pie en unos 10–15 minutos. En su interior hay invernaderos, un lago y una cafetería. Su horario actual es de 10am–5pm. Los días laborables, entre las 10am y las 11am, se disfruta de la mayor tranquilidad, mientras que conviene evitar las tardes del fin de semana, de 11am a 5pm.
+quickAnswer: El Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden) ocupa 16 hectáreas en Brookside, al sur de la ciudad. Desde la estación de tren de Cambridge se llega a pie en unos 10–15 minutos. En su interior hay invernaderos, un lago y una cafetería. Su horario es de 10am–5pm. Los días laborables, entre las 10am y las 11am, se disfruta de la mayor tranquilidad, mientras que conviene evitar las tardes del fin de semana, de 11am a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico de la Universidad de Cambridge?
     a: La mayor tranquilidad se da los días laborables entre las 10am y las 11am. Conviene evitar los fines de semana entre las 11am y las 5pm, que es cuando más gente hay.
   - q: ¿Cómo se llega desde la estación de tren de Cambridge?
     a: A pie, subiendo por Station Road y Hills Road. Se tarda unos 10–15 minutos en llegar a la puerta de Hills Road. La dirección principal es 1 Brookside, CB2 1JE.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 10am–5pm. Como el horario varía según la estación y en algunos festivos, consulte la web oficial antes de ir.
+    a: Abre todos los días de 10am–5pm. Como el horario varía según la estación y en algunos festivos, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 2–3 horas para ver los invernaderos, los parterres sistemáticos (Systematic Beds) y el lago. Una vuelta rápida por los paseos principales lleva alrededor de una hora.
   - q: ¿Merece la pena visitarlo en invierno?
@@ -56,7 +56,7 @@ El jardín cuenta con varias entradas. Aunque la dirección es 1 Brookside, tamb
 
 Circular en coche por el centro de Cambridge es lento y el aparcamiento escasea. Resultan más prácticos los autobuses del Park & Ride o la bicicleta. La ciudad es llana, aunque los aparcabicis próximos a las puertas se llenan los fines de semana soleados.
 
-Actualmente abre de 10am–5pm todos los días de la semana. Como los jardines botánicos modifican su horario según la estación y cierran algunos festivos, consulte en la web oficial el horario del mes. Allí y en las taquillas figuran también las tarifas de entrada.
+Abre de 10am–5pm todos los días de la semana. Como los jardines botánicos modifican su horario según la estación y cierran algunos festivos, consulte en la web oficial el horario del mes. Allí y en las taquillas figuran también las tarifas de entrada.
 
 ## Cómo esquivar a las multitudes del fin de semana
 

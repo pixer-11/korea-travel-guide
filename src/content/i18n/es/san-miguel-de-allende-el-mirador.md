@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: san-miguel-de-allende-el-mirador
-srcHash: 'ec825c6814be'
+srcHash: '78ad6ff8f9e8'
 title: 'El Mirador: guía de viaje de San Miguel de Allende (4.6★)'
 description: En la Salida Real a Querétaro, sobre la Zona Centro de San Miguel de Allende, El Mirador ofrece una vista de todo el pueblo hasta las torres rosadas de la Parroquia. Con 4.6★ (13,166 reseñas), reunimos las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: Desde lo alto de la Salida Real a Querétaro, por encima de la Zona Centro de San Miguel de Allende, El Mirador abarca todo el pueblo hasta las torres rosadas de la Parroquia. Actualmente figura como abierto las 24 horas, y la franja más tranquila suele ser de 7am a 8am, cualquier día de la semana. Conviene evitar los fines de semana entre las 11am y las 10pm, cuando registra mayor afluencia.
+quickAnswer: Desde lo alto de la Salida Real a Querétaro, por encima de la Zona Centro de San Miguel de Allende, El Mirador abarca todo el pueblo hasta las torres rosadas de la Parroquia. Figura como abierto las 24 horas, y la franja más tranquila suele ser de 7am a 8am, cualquier día de la semana. Conviene evitar los fines de semana entre las 11am y las 10pm, cuando registra mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar El Mirador?
     a: Suele estar más tranquilo de 7am a 8am, tanto entre semana como en fin de semana. Las horas de mayor afluencia son los fines de semana de 11am a 10pm; evítelas si quiere tener sitio en la barandilla.
   - q: ¿Cómo se llega a El Mirador desde el Jardín Principal?
     a: Camine hacia el este por la Calle Correo y continúe cuesta arriba por la Salida Real a Querétaro. Son unos 15–20 minutos, en su mayor parte por un camino empinado y empedrado. También puede subir en taxi pidiendo «el Mirador» y regresar a pie.
   - q: ¿El Mirador está abierto de noche?
-    a: Actualmente figura como abierto las 24 horas. La Parroquia iluminada luce muy bien al anochecer, pero conviene volver en taxi, porque la calle es empinada y está mal iluminada.
+    a: Figura como abierto las 24 horas. La Parroquia iluminada luce muy bien al anochecer, pero conviene volver en taxi, porque la calle es empinada y está mal iluminada.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes se quedan entre 20 y 40 minutos. Reserve más tiempo si piensa esperar al atardecer o seguir subiendo hasta el jardín botánico El Charco del Ingenio.
   - q: ¿Qué se ve desde el mirador?
@@ -32,7 +32,7 @@ El taxi es la alternativa más cómoda: basta con pedir «el Mirador», pues tod
 
 ## Cuándo disfrutar de la vista
 
-Como el mirador figura actualmente abierto las 24 horas, lo que importa al elegir el momento no es el horario, sino la luz y la afluencia de gente.
+Como el mirador figura abierto las 24 horas, lo que importa al elegir el momento no es el horario, sino la luz y la afluencia de gente.
 
 - **Momento más tranquilo:** de 7am a 8am, tanto entre semana como en fin de semana. El sol temprano ilumina las fachadas y la barandilla queda para usted solo.
 - **Momento de mayor afluencia:** los fines de semana de 11am a 10pm. En esas horas tendrá que esperar a que se abran huecos entre los grupos para conseguir una toma despejada.

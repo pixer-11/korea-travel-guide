@@ -101,7 +101,7 @@ Captions are in Vietnamese and English, though some translations are terse. If y
 
 ## When to go
 
-The museum is open daily from 8am to 5pm, with no weekly closing day currently listed, worth double-checking on an official source before you go, since hours can shift around holidays.
+The museum is open daily from 8am to 5pm, with no weekly closing day listed, worth double-checking on an official source before you go, since hours can shift around holidays.
 
 Weekday mornings and afternoons stay fairly even in traffic, making any weekday a safe bet. On weekends, the calm window is early: 8am to 9am, right at opening. After that, crowds build steadily and peak between 9am and 1pm, so if you're visiting Saturday or Sunday, get there as the doors open or wait until mid-afternoon.
 

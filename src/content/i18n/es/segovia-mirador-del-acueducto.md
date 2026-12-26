@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: segovia-mirador-del-acueducto
-srcHash: 'c12d4540bc5f'
+srcHash: 'a9fc66f08756'
 title: 'Mirador del Acueducto: guía de viaje de Segovia (4,8★)'
 description: En plena ciudad vieja de Segovia, en la calle San Juan, se encuentra el Mirador del Acueducto, un pequeño balcón con 4,8★ (232 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En la calle San Juan, dentro del casco antiguo de Segovia, se encuentra el Mirador del Acueducto, un pequeño balcón desde el que la vista recorre los arcos de granito del acueducto romano sobre la plaza del Azoguejo. Según Google, permanece abierto las 24 horas. Entre semana, la franja más tranquila suele ser de 8pm a 9pm; los fines de semana conviene evitar las franjas de 8am–9am, 10am–12pm y 3pm–9pm.

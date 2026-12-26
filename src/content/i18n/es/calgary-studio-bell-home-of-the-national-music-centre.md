@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-studio-bell-home-of-the-national-music-centre
-srcHash: 'f04827757a88'
+srcHash: '195219c55cc2'
 title: 'Studio Bell, sede del National Music Centre: guía de viaje de Calgary'
 description: 'En el número 850 4 St. SE del East Village de Calgary se alza Studio Bell, sede del National Music Centre. Valoración de 4.6★ (3,271 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 850 4 St. SE, dentro del East Village de Calgary, se alza Studio Bell, la sede del National Music Centre. Este museo dedicado a la música canadiense reúne colecciones que no solo se contemplan, sino que también pueden tocarse. Hoy abre todos los días de 10am–5pm. Como los horarios de los museos cambian, conviene consultar el sitio oficial antes de ir. Calcule entre dos y tres horas para la visita.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Studio Bell?
     a: Lo recomendable es reservar entre dos y tres horas. Es tiempo suficiente para recorrer las cinco plantas y las galerías de los salones de la fama, además de detenerse en las zonas donde se pueden tocar instrumentos.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de 10am–5pm todos los días de la semana. Los horarios del museo pueden variar según la temporada y en los días festivos, así que es aconsejable consultar el sitio oficial del National Music Centre antes de la visita.
+    a: Abre de 10am–5pm todos los días de la semana. Los horarios del museo pueden variar según la temporada y en los días festivos, así que es aconsejable consultar el sitio oficial del National Music Centre antes de la visita.
   - q: ¿De verdad se pueden tocar los instrumentos?
     a: Sí. En las zonas interactivas se puede probar la batería, los teclados y las guitarras, y también hay cabinas para poner a prueba la voz. Los visitantes se turnan en cada puesto.
   - q: ¿Qué más hay en los alrededores?
@@ -45,7 +45,7 @@ Las salas interactivas son la verdadera razón para venir, así que conviene dar
 - **Utilice los auriculares cuando los haya.** Varios puestos están pensados para escuchar de forma individual.
 - **Consulte el calendario de actividades.** En los espacios escénicos se celebran conciertos y charlas. La música nocturna del King Eddy no se rige por el horario del museo, así que confirme las horas antes de ir.
 
-Por ahora el museo abre toda la semana de 10am–5pm, sin jornadas reducidas. Lo ideal es llegar, como muy tarde, a primera hora de la tarde: quien empieza tarde acaba pasando con prisas por las salas que venía a tocar.
+El museo abre toda la semana de 10am–5pm, sin jornadas reducidas. Lo ideal es llegar, como muy tarde, a primera hora de la tarde: quien empieza tarde acaba pasando con prisas por las salas que venía a tocar.
 
 ## Cómo llegar y qué hay en las calles cercanas
 

@@ -39,16 +39,16 @@ tags:
   - "top attraction"
 quickAnswer: "Marina El Gouna is the yacht harbour of El Gouna, the lagoon resort town on the Red Sea coast north of Hurghada, and the town's main place to eat, stroll and board boat trips. Plan on an evening of two to three hours. Come before sunset so you can walk the quay in daylight and then stay on for dinner beside the moored boats."
 faq:
-  - q: "How far is Marina El Gouna from Hurghada?"
-    a: "El Gouna is roughly 20–25 km north of Hurghada along the coastal highway, usually around half an hour by taxi. It's a similar distance from Hurghada International Airport."
-  - q: "How long should I spend at Marina El Gouna?"
-    a: "Two to three hours covers a walk around the quay and a relaxed dinner. If you also want a boat trip or a visit to Downtown El Gouna, make it a full day."
-  - q: "Is Marina El Gouna open at night?"
-    a: "Google currently lists the marina as open 24 hours, and evenings are its busiest, liveliest time. Restaurants, shops and boat desks each keep their own hours, so check with any venue you plan to visit."
-  - q: "Do I need to pay to enter El Gouna?"
-    a: "El Gouna is a gated resort town and non-residents may be asked to pay a visitor fee at the gate. Rules change, so ask your hotel or driver what currently applies. The price is shown at the entrance."
-  - q: "What else is near Marina El Gouna?"
-    a: "Downtown El Gouna (Kafr El Gouna) is a few minutes away by tuk-tuk or shuttle. Boat trips to the offshore reefs for snorkelling and diving leave from the marina itself."
+  - q: How far is Marina El Gouna from Hurghada?
+    a: El Gouna is roughly 20–25 km north of Hurghada along the coastal highway, usually around half an hour by taxi. It's a similar distance from Hurghada International Airport.
+  - q: How long should I spend at Marina El Gouna?
+    a: Two to three hours covers a walk around the quay and a relaxed dinner. If you also want a boat trip or a visit to Downtown El Gouna, make it a full day.
+  - q: Is Marina El Gouna open at night?
+    a: Google lists the marina as open 24 hours, and evenings are its busiest, liveliest time. Restaurants, shops and boat desks each keep their own hours, so check with any venue you plan to visit.
+  - q: Do I need to pay to enter El Gouna?
+    a: El Gouna is a gated resort town and non-residents may be asked to pay a visitor fee at the gate. Rules change, so ask your hotel or driver what currently applies. The price is shown at the entrance.
+  - q: What else is near Marina El Gouna?
+    a: Downtown El Gouna (Kafr El Gouna) is a few minutes away by tuk-tuk or shuttle. Boat trips to the offshore reefs for snorkelling and diving leave from the marina itself.
 aiGenerated: true
 draft: false
 ---
@@ -85,7 +85,7 @@ Options for the trip:
 - **Hotel or tour transfers**: many Hurghada resorts sell evening trips to El Gouna.
 - **Inside El Gouna**: local shuttle buses and tuk-tuks link the marina with Downtown and the hotels.
 
-Google currently lists the marina as open 24 hours. The quay is a public space, but the individual restaurants, shops and boat desks set their own hours.
+Google lists the marina as open 24 hours. The quay is a public space, but the individual restaurants, shops and boat desks set their own hours.
 
 ## Meals, boats and the evening hours
 

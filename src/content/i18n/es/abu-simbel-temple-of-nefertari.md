@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: abu-simbel-temple-of-nefertari
-srcHash: 'ae6acfeb01c8'
+srcHash: '56895639cb8a'
 title: 'Templo de Nefertari: guía de viaje de Abu Simbel (4.8★)'
 description: De los dos templos excavados en la roca que Ramsés II mandó construir a orillas del lago Nasser, en Abu Simbel, el de Nefertari es el más pequeño. Con 4.8★ (672 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: De los dos templos excavados en la roca que Ramsés II mandó construir a orillas del lago Nasser, en Abu Simbel, el de Nefertari es el más pequeño. Se encuentra unos 100 metros al norte del Gran Templo, con el que comparte la entrada al recinto. Como casi todos los visitantes lo recorren con prisa, conviene reservarle a él solo entre 30 y 45 minutos. Según Google, abre actualmente de 6:30am a 4pm. Si llega a primera hora, evitará el calor más intenso del desierto.
+quickAnswer: De los dos templos excavados en la roca que Ramsés II mandó construir a orillas del lago Nasser, en Abu Simbel, el de Nefertari es el más pequeño. Se encuentra unos 100 metros al norte del Gran Templo, con el que comparte la entrada al recinto. Como casi todos los visitantes lo recorren con prisa, conviene reservarle a él solo entre 30 y 45 minutos. Según Google, abre de 6:30am a 4pm. Si llega a primera hora, evitará el calor más intenso del desierto.
 faq:
   - q: ¿Cómo se llega al templo de Nefertari desde Asuán?
     a: Hay dos opciones. Puede recorrer en coche unos 280 km hacia el sur a través del desierto, lo que lleva unas tres horas y media en cada sentido. También puede tomar un vuelo corto de Asuán al aeropuerto de Abu Simbel y continuar con un traslado. La mayoría de las excursiones de un día salen de Asuán antes del amanecer.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al templo de Nefertari?
     a: Como el templo es pequeño, bastan entre 30 y 45 minutos para observar con detenimiento la fachada, los pilares hathóricos y los relieves. Para el conjunto de Abu Simbel, calcule entre dos y tres horas.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, abre actualmente todos los días de 6:30am a 4pm. El horario de los monumentos egipcios varía según la temporada y en torno a los días festivos, por lo que conviene consultar la web oficial antes del viaje.
+    a: Según Google, abre todos los días de 6:30am a 4pm. El horario de los monumentos egipcios varía según la temporada y en torno a los días festivos, por lo que conviene consultar la web oficial antes del viaje.
   - q: ¿El Festival del Sol tiene lugar en el templo de Nefertari?
     a: No. El 22 de febrero y el 22 de octubre, el sol del amanecer ilumina el santuario del vecino Gran Templo. Esos días hay mucha más gente en todo el recinto.
 ---
@@ -52,7 +52,7 @@ Desde la entrada, un camino pavimentado bordea la orilla del lago. Primero apare
 
 Casi todos los visitantes van con prisa, y eso juega a su favor. Los grupos que llegan desde Asuán suelen dirigirse directamente al Gran Templo y dedicarle la mayor parte de su escaso tiempo. Haga el recorrido al revés. Si empieza por el templo de Nefertari, a menudo tendrá la sala casi para usted solo durante unos minutos.
 
-- **Horario:** según Google, abre actualmente todos los días de 6:30am a 4pm. El horario de los monumentos egipcios varía según la temporada y en torno a los días festivos, así que consulte la web oficial antes de ir.
+- **Horario:** según Google, abre todos los días de 6:30am a 4pm. El horario de los monumentos egipcios varía según la temporada y en torno a los días festivos, así que consulte la web oficial antes de ir.
 - **Entradas:** con una sola entrada al recinto se visitan ambos templos. Los precios vigentes se publican en la taquilla y en la web oficial. Las normas sobre fotografía en el interior de los templos han cambiado en otras ocasiones, de modo que conviene preguntar en la entrada.
 - **Calor:** el camino de la orilla apenas tiene sombra. Lleve agua y sombrero y, siempre que pueda, vaya temprano.
 - **Festival del Sol:** el 22 de febrero y el 22 de octubre, el sol del amanecer ilumina el santuario interior del Gran Templo, no el de este. Son las mañanas de mayor afluencia del año.

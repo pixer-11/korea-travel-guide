@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kaikoura-whale-watch-kaikoura
-srcHash: '742620260b37'
+srcHash: '49de6dc8d29b'
 title: 凯库拉观鲸（Whale Watch Kaikoura）旅行指南（4.7★）
 description: 凯库拉观鲸（Whale Watch Kaikoura）的出发点位于凯库拉（Kaikōura）的Whaleway Station Road，从基督城沿1号国道北上约两个半小时车程即到。4.7★（4,940条评价），游客口碑、营业时间与实用贴士一并奉上。
 quickAnswer: 凯库拉观鲸（Whale Watch Kaikoura）从凯库拉（Kaikōura）的Whaleway Station Road出发。从基督城沿1号国道向北开车，约两个半小时可到。双体船会驶到凯库拉海底峡谷上方寻找抹香鲸，途中还常能看到暗色斑纹海豚和海狗。建议提前预订，登船前先服晕船药，最好再空出一个上午，万一海况不好航班取消，还有机会补上。
@@ -38,7 +38,7 @@ faq:
 
 ## 预订、登船与海浪
 
-观鲸中心设在Whaleway Station Road的老火车站建筑里，乘坐太平洋海岸号（Coastal Pacific）列车前来的话，一下车就差不多到门口了。目前办公室大多数日子的营业时间为上午8:30至下午5:00，周一下午4:30关门。出海时间随季节调整，请到官网查询当月的航班安排。
+观鲸中心设在Whaleway Station Road的老火车站建筑里，乘坐太平洋海岸号（Coastal Pacific）列车前来的话，一下车就差不多到门口了。办公室大多数日子的营业时间为上午8:30至下午5:00，周一下午4:30关门。出海时间随季节调整，请到官网查询当月的航班安排。
 
 - **提前预订**：夏季和学校假期期间船位很快就会订满。
 - **尽早登记**：确认函上写有具体时间，迟到的话座位可能被取消。

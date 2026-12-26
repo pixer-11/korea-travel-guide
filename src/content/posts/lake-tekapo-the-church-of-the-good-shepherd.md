@@ -51,18 +51,18 @@ place:
 tags:
   - "lake tekapo"
   - "Church of the Good Shepherd"
-quickAnswer: "The Church of the Good Shepherd sits on Pioneer Drive at the edge of Lake Tekapo township, a short walk from the shops on State Highway 8. The interior is currently open 9am–5pm, and the quietest window is 9am–10am on any day. On weekends, avoid 11am–12pm and 3pm–5pm, when the tour coaches stack up."
+quickAnswer: The Church of the Good Shepherd sits on Pioneer Drive at the edge of Lake Tekapo township, a short walk from the shops on State Highway 8. The interior is open 9am–5pm, and the quietest window is 9am–10am on any day. On weekends, avoid 11am–12pm and 3pm–5pm, when the tour coaches stack up.
 faq:
-  - q: "When is the quietest time to visit the Church of the Good Shepherd?"
-    a: "9am–10am, on weekdays and weekends. On weekends, avoid 11am–12pm and 3pm–5pm, when coach groups arrive."
-  - q: "Can I take photos inside the church?"
-    a: "No. Signs at the door ask visitors not to photograph the interior. Take your photos from the grounds and the lakeshore."
-  - q: "How long do I need there?"
-    a: "15–30 minutes covers the chapel, the shore and the sheepdog statue nearby. Give yourself longer if you're photographing the outside."
-  - q: "Is the church open at night for stargazing?"
-    a: "The interior currently opens 9am–5pm and can close for weddings and services. At night people photograph the church from outside, under the Aoraki Mackenzie Dark Sky Reserve."
-  - q: "When do the lupins bloom?"
-    a: "Usually late spring, around November–December. Stay on the paths and don't walk through the flowers."
+  - q: When is the quietest time to visit the Church of the Good Shepherd?
+    a: 9am–10am, on weekdays and weekends. On weekends, avoid 11am–12pm and 3pm–5pm, when coach groups arrive.
+  - q: Can I take photos inside the church?
+    a: No. Signs at the door ask visitors not to photograph the interior. Take your photos from the grounds and the lakeshore.
+  - q: How long do I need there?
+    a: 15–30 minutes covers the chapel, the shore and the sheepdog statue nearby. Give yourself longer if you're photographing the outside.
+  - q: Is the church open at night for stargazing?
+    a: The interior opens 9am–5pm and can close for weddings and services. At night people photograph the church from outside, under the Aoraki Mackenzie Dark Sky Reserve.
+  - q: When do the lupins bloom?
+    a: Usually late spring, around November–December. Stay on the paths and don't walk through the flowers.
 aiGenerated: true
 draft: false
 ---

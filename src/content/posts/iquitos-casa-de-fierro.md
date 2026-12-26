@@ -48,18 +48,18 @@ place:
 tags:
   - "iquitos"
   - "top attraction"
-quickAnswer: "Casa de Fierro is the prefabricated iron house on the corner of the Plaza de Armas in central Iquitos, at Jirón Putumayo 182, and is widely attributed to Gustave Eiffel. You can study the bolted metal facade from the square at any hour, but the building now houses a restaurant that currently opens Monday to Saturday from 11am to 10pm and is closed on Sundays. Plan on 20 minutes for the exterior, or longer if you eat upstairs."
+quickAnswer: Casa de Fierro is the prefabricated iron house on the corner of the Plaza de Armas in central Iquitos, at Jirón Putumayo 182, and is widely attributed to Gustave Eiffel. You can study the bolted metal facade from the square at any hour, but the building now houses a restaurant that opens Monday to Saturday from 11am to 10pm and is closed on Sundays. Plan on 20 minutes for the exterior, or longer if you eat upstairs.
 faq:
-  - q: "Where exactly is Casa de Fierro in Iquitos?"
-    a: "It's at Jirón Putumayo 182, on the corner of the Plaza de Armas in central Iquitos, a block from the Malecón Tarapacá riverfront and across the square from the cathedral, Iglesia Matriz."
-  - q: "Can I go inside Casa de Fierro?"
-    a: "The building is now a restaurant, so going inside generally means eating or having a drink there. It currently opens Monday to Saturday, 11am to 10pm, and is closed on Sundays. The iron facade can be seen from the plaza at any time."
-  - q: "Did Gustave Eiffel really design it?"
-    a: "It's widely attributed to Eiffel, and that's the story told locally. Historians have debated the attribution, though, and there's no firm documentation tying him personally to this house. It's safest to call it an Eiffel-attributed prefabricated iron building from the rubber-boom era."
-  - q: "How long should I spend there?"
-    a: "About 20 minutes covers the exterior and its bolted iron panels. Allow an hour or more if you eat inside, and add one to two hours to walk the malecón and the tiled rubber-boom mansions nearby."
-  - q: "How do I get there?"
-    a: "From most central hotels it's a short walk to the Plaza de Armas. From elsewhere in the city, take a mototaxi and ask for 'Plaza de Armas, Casa de Fierro', agreeing the fare before you set off since there are no meters."
+  - q: Where exactly is Casa de Fierro in Iquitos?
+    a: It's at Jirón Putumayo 182, on the corner of the Plaza de Armas in central Iquitos, a block from the Malecón Tarapacá riverfront and across the square from the cathedral, Iglesia Matriz.
+  - q: Can I go inside Casa de Fierro?
+    a: The building is now a restaurant, so going inside generally means eating or having a drink there. It opens Monday to Saturday, 11am to 10pm, and is closed on Sundays. The iron facade can be seen from the plaza at any time.
+  - q: Did Gustave Eiffel really design it?
+    a: It's widely attributed to Eiffel, and that's the story told locally. Historians have debated the attribution, though, and there's no firm documentation tying him personally to this house. It's safest to call it an Eiffel-attributed prefabricated iron building from the rubber-boom era.
+  - q: How long should I spend there?
+    a: About 20 minutes covers the exterior and its bolted iron panels. Allow an hour or more if you eat inside, and add one to two hours to walk the malecón and the tiled rubber-boom mansions nearby.
+  - q: How do I get there?
+    a: From most central hotels it's a short walk to the Plaza de Armas. From elsewhere in the city, take a mototaxi and ask for 'Plaza de Armas, Casa de Fierro', agreeing the fare before you set off since there are no meters.
 aiGenerated: true
 draft: false
 ---
@@ -93,7 +93,7 @@ That last point matters. Iquitos is hot and humid all year, and a metal skin is 
 
 ## Eating inside the Iron House
 
-Today the building is a restaurant, so seeing the interior usually means sitting down for a meal or a drink. At the moment it opens Monday to Saturday from 11am to 10pm. It is closed on Sundays, so a weekend visitor should come on Saturday.
+Today the building is a restaurant, so seeing the interior usually means sitting down for a meal or a drink. It opens Monday to Saturday from 11am to 10pm. It is closed on Sundays, so a weekend visitor should come on Saturday.
 
 Lunch is a natural fit with a morning spent around the plaza and the riverfront. An early evening table works too, once the worst of the heat has passed. Menus change. Check the posted menu at the door before you sit down, and don't expect a museum. Be clear that you're coming for the building and the view of the square, then judge the food on its own merits.
 

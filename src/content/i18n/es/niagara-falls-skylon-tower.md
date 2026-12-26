@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-skylon-tower
-srcHash: '3495250ac109'
+srcHash: '1dbc979f6f65'
 title: 'Skylon Tower: guía de viaje de Niagara Falls (4.4★)'
 description: Situada en 5200 Robinson St, en Niagara Falls (Ontario), la Skylon Tower es la torre mirador que domina el barrio de Fallsview. Desde su plataforma, en parte cubierta y en parte al aire libre, se contemplan de frente el desfiladero y las cataratas de la Herradura y Americanas. Con 4.4★ (14,766 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: La Skylon Tower se encuentra en 5200 Robinson St, en Niagara Falls (Ontario). Esta torre mirador domina el barrio de Fallsview y cuenta con una plataforma, en parte cubierta y en parte al aire libre, desde la que se ve de frente el desfiladero con las cataratas de la Herradura (Horseshoe Falls) y las cataratas Americanas (American Falls). Cualquier día de la semana suele haber menos gente de 9am a 11am. Por la noche, la franja más tranquila va de 9pm a 11pm entre semana y de 10pm a 11pm los fines de semana. Los fines de semana conviene evitar la franja de 12pm a 10pm, que es cuando más se alargan las colas de los ascensores.
@@ -42,7 +42,7 @@ Como la capacidad de los ascensores es limitada, el verdadero cuello de botella 
 - **Entre semana:** de 9am a 11am y de 9pm a 11pm
 - **Fines de semana:** de 9am a 11am y de 10pm a 11pm
 
-Procure no llegar un fin de semana entre las 12pm y las 10pm, que es cuando se forman las colas. Actualmente la torre abre a las 9am y cierra a las 11pm, salvo los sábados, en que permanece abierta hasta medianoche. Dado que los miradores modifican su horario según la temporada, compruebe en la web oficial el de este mes.
+Procure no llegar un fin de semana entre las 12pm y las 10pm, que es cuando se forman las colas. La torre abre a las 9am y cierra a las 11pm, salvo los sábados, en que permanece abierta hasta medianoche. Dado que los miradores modifican su horario según la temporada, compruebe en la web oficial el de este mes.
 
 Ir a última hora merece la pena. Todas las noches, cuando oscurece, las cataratas se iluminan con luces de colores, y en verano hay fuegos artificiales programados sobre el desfiladero. Ambos espectáculos se disfrutan mejor desde arriba.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-edwards-gardens
-srcHash: 'e52a192628eb'
+srcHash: '1702da5d77c6'
 title: 'Edwards Gardens: guía de viaje de Toronto (4.7★)'
 description: 'En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), Edwards Gardens es el jardín de una antigua finca que se recorre gratis. Tiene parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y justo al lado está el Toronto Botanical Garden. 4.7★ (9,471 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la esquina de Lawrence Avenue East con Leslie Street, en North York (Toronto), se encuentra Edwards Gardens, el jardín de una antigua finca que puede recorrerse gratis. Ofrece parterres de perennes, una rocalla, fuentes y un sendero por el valle del arroyo, y linda con el Toronto Botanical Garden. Los momentos más tranquilos son los días laborables de 10am a 12pm o de 6pm a 8pm. Los fines de semana conviene evitar la franja de 11am a 7pm, cuando hay más gente. Calcule entre 1.5 y 2 horas, o algo más si decide bajar por el sendero del arroyo hacia el sur.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a Edwards Gardens?
     a: Para recorrer los jardines y el vecino Toronto Botanical Garden bastan entre 1.5 y 2 horas. Si quiere seguir el sendero del Wilket Creek hacia el sur, en dirección a Sunnybrook Park, y volver, reserve de 3 a 4 horas.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, actualmente abre todos los días de 10am a 8:30pm. Como el horario de los jardines varía según la estación, le recomendamos consultar en la web de la City of Toronto o del Toronto Botanical Garden el horario del mes en curso.
+    a: Según Google, abre todos los días de 10am a 8:30pm. Como el horario de los jardines varía según la estación, le recomendamos consultar en la web de la City of Toronto o del Toronto Botanical Garden el horario del mes en curso.
   - q: ¿Es accesible Edwards Gardens con cochecito o silla de ruedas?
     a: La zona más cómoda es el nivel superior, junto a Lawrence Avenue. Los caminos que bajan hasta el Wilket Creek tienen tramos de fuerte pendiente, por lo que el barranco y sus pasarelas resultan más difíciles de recorrer.
 ---
@@ -64,7 +64,7 @@ Aquí, elegir bien el momento lo cambia todo. Estas costumbres le facilitarán l
 
 - **Vaya entre semana.** Las franjas más tranquilas son de 10am a 12pm y de 6pm a 8pm. Una tarde de día laborable, con la luz baja sobre el barranco, ofrece la mejor cara del lugar.
 - **El fin de semana, llegue a las 10am.** La afluencia empieza a las 11am, de modo que la primera hora es la única tranquila.
-- **Consulte el horario antes de ir.** Google indica actualmente de 10am a 8:30pm todos los días, pero los horarios del parque y de los jardines varían según la estación. Las webs de la City of Toronto y del Toronto Botanical Garden publican los horarios vigentes.
+- **Consulte el horario antes de ir.** Google indica de 10am a 8:30pm todos los días, pero los horarios del parque y de los jardines varían según la estación. Las webs de la City of Toronto y del Toronto Botanical Garden publican los horarios vigentes.
 - **Respete los parterres.** No se salga de los caminos ni pise las terrazas plantadas, aunque sea para una foto. El personal y los voluntarios cuidan estos parterres a mano.
 - **Las sesiones profesionales requieren permiso.** La City of Toronto expide permisos de fotografía para el parque. Si va a contratar a un fotógrafo, pregúntele por este trámite.
 - **Lleve al perro con correa** y cuente con que las pasarelas estarán concurridas.

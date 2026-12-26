@@ -38,16 +38,16 @@ tags:
   - "night view"
 quickAnswer: "Laguna Lookout sits at 5 Viewland Dr on Noosa Hill in Noosa Heads, on the Sunshine Coast. It's a circular overlook in national parkland, looking out over the coast and the Noosa River. Drive up Viewland Drive, or walk the steep climb from Hastings Street, and allow 20–40 minutes. Late afternoon is the best time if you want low light over the water."
 faq:
-  - q: "Where exactly is Laguna Lookout?"
-    a: "It's at 5 Viewland Dr, Noosa Heads QLD 4567. That's at the top of Noosa Hill, in national parkland just above Hastings Street and Noosa Main Beach."
-  - q: "Can I drive to Laguna Lookout, and is there parking?"
-    a: "Yes. You can drive up Viewland Drive, but it's a narrow residential street and parking near the top is limited. If it's full, park lower down where it's marked and walk up. Never block driveways."
-  - q: "What's the best time of day to visit?"
-    a: "Late afternoon. The lower light brings out the river channels, the sandbanks and the hinterland ridges. Google currently lists the lookout as open 24 hours, but bring a torch if you'll be walking down after dusk."
-  - q: "How long should I spend there?"
-    a: "Allow 20–40 minutes at the lookout. If you walk up from Hastings Street, add time for the steep climb. Many visitors pair it with the Noosa National Park coastal walk on the same day."
-  - q: "Can I get there without a car?"
-    a: "Yes. Translink buses run to Noosa Heads. From the Hastings Street end it's a short but steep walk up Noosa Hill to the lookout. Check bus timetables before planning a late return."
+  - q: Where exactly is Laguna Lookout?
+    a: It's at 5 Viewland Dr, Noosa Heads QLD 4567. That's at the top of Noosa Hill, in national parkland just above Hastings Street and Noosa Main Beach.
+  - q: Can I drive to Laguna Lookout, and is there parking?
+    a: Yes. You can drive up Viewland Drive, but it's a narrow residential street and parking near the top is limited. If it's full, park lower down where it's marked and walk up. Never block driveways.
+  - q: What's the best time of day to visit?
+    a: Late afternoon. The lower light brings out the river channels, the sandbanks and the hinterland ridges. Google lists the lookout as open 24 hours, but bring a torch if you'll be walking down after dusk.
+  - q: How long should I spend there?
+    a: Allow 20–40 minutes at the lookout. If you walk up from Hastings Street, add time for the steep climb. Many visitors pair it with the Noosa National Park coastal walk on the same day.
+  - q: Can I get there without a car?
+    a: Yes. Translink buses run to Noosa Heads. From the Hastings Street end it's a short but steep walk up Noosa Hill to the lookout. Check bus timetables before planning a late return.
 aiGenerated: true
 draft: false
 ---
@@ -77,7 +77,7 @@ Timing matters more here than at most lookouts. Because the view takes in so muc
 
 In the middle of the day the bay goes pale and flat. Later in the afternoon the light comes in lower, the river channels show up against the sandbanks, and the hills behind turn from flat green to layered ridges. That's why late afternoon is the obvious slot for photographers.
 
-Google currently lists the lookout as open 24 hours. It's still bushland on a hill, though, with no promise of lighting on the walk. If you stay until dusk, bring a torch or use your phone light for the way down.
+Google lists the lookout as open 24 hours. It's still bushland on a hill, though, with no promise of lighting on the walk. If you stay until dusk, bring a torch or use your phone light for the way down.
 
 ## Getting up Noosa Hill
 

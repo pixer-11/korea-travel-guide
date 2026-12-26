@@ -47,12 +47,7 @@ place:
 tags:
   - buenos aires
   - trendy cafe
-quickAnswer: >-
-  Café Tortoni is at Av. de Mayo 825 in central Buenos Aires, a short walk from
-  Piedras station on Subte Line A, and it has been serving coffee since 1858. On
-  weekends it is calmest between 8am and 9am, right at opening, before the
-  sidewalk queue builds. At the moment it opens 8am–9pm daily, and the tango
-  shows in the back room are booked separately.
+quickAnswer: Café Tortoni is at Av. de Mayo 825 in central Buenos Aires, a short walk from Piedras station on Subte Line A, and it has been serving coffee since 1858. On weekends it is calmest between 8am and 9am, right at opening, before the sidewalk queue builds. It opens 8am–9pm daily, and the tango shows in the back room are booked separately.
 faq:
   - q: When is the quietest time to visit Café Tortoni?
     a: >-

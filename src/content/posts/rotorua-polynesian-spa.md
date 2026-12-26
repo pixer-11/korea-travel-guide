@@ -66,12 +66,7 @@ place:
 tags:
   - rotorua
   - Polynesian Spa
-quickAnswer: >-
-  Polynesian Spa sits at the lake end of Hinemoa Street in Rotorua's Lakeside
-  area, a short walk from the city centre. It has family, adult-only and private
-  geothermal pools, plus spa therapies and a café. It currently opens 9am–11pm.
-  For the calmest soak, go 9am–1pm on a weekday or 10pm–11pm any night, and
-  avoid 3pm–8pm on weekends.
+quickAnswer: Polynesian Spa sits at the lake end of Hinemoa Street in Rotorua's Lakeside area, a short walk from the city centre. It has family, adult-only and private geothermal pools, plus spa therapies and a café. It opens 9am–11pm. For the calmest soak, go 9am–1pm on a weekday or 10pm–11pm any night, and avoid 3pm–8pm on weekends.
 faq:
   - q: When is the quietest time to visit Polynesian Spa?
     a: >-
@@ -135,7 +130,7 @@ Crowds follow a pattern, and on a busy weekend the pools fill fast. Typical foot
 
 Try hard not to arrive between 3pm and 8pm on a weekend. That is the peak. Changing rooms get busy and the lake-facing pools fill up.
 
-The late window is the one regulars rate. The pools currently stay open until 11pm. A soak from 10pm, with steam lit up against the dark lake, is a very different place from mid-afternoon. Opening hours can shift on holidays, so confirm on the official site that evening.
+The late window is the one regulars rate. The pools stay open until 11pm. A soak from 10pm, with steam lit up against the dark lake, is a very different place from mid-afternoon. Opening hours can shift on holidays, so confirm on the official site that evening.
 
 ## Getting to Hinemoa Street
 

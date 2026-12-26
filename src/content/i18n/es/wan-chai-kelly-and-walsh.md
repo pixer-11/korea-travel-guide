@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: wan-chai-kelly-and-walsh
-srcHash: 'ea8b604f0900'
+srcHash: '6542e847bda8'
 title: 'Kelly and Walsh: guía de viaje de Wan Chai'
 description: Kelly and Walsh es una librería independiente de libros en inglés situada en el centro comercial Pacific Place, en el Shop 216 de 88 Queensway. Se encuentra en Admiralty, en la zona de Wan Chai de la isla de Hong Kong.
-quickAnswer: En el centro comercial Pacific Place de Admiralty, junto a Wan Chai, en la isla de Hong Kong, se encuentra Kelly and Walsh. Esta librería independiente de libros en inglés ocupa el Shop 216 de 88 Queensway. Su fondo reúne títulos especializados, libros en inglés y superventas. Actualmente abre todos los días de la semana de 11am a 7:30pm. Si puede, vaya entre semana, porque según la previsión de afluencia los fines de semana hay mucha gente de 11am a 7pm.
+quickAnswer: En el centro comercial Pacific Place de Admiralty, junto a Wan Chai, en la isla de Hong Kong, se encuentra Kelly and Walsh. Esta librería independiente de libros en inglés ocupa el Shop 216 de 88 Queensway. Su fondo reúne títulos especializados, libros en inglés y superventas. Abre todos los días de la semana de 11am a 7:30pm. Si puede, vaya entre semana, porque según la previsión de afluencia los fines de semana hay mucha gente de 11am a 7pm.
 faq:
   - q: ¿Cómo se llega a Kelly and Walsh en Admiralty?
     a: Hay que ir en MTR hasta la estación de Admiralty, donde paran las líneas Island, Tsuen Wan y South Island. Allí, siga las indicaciones hacia Pacific Place por la salida F. La tienda ocupa el Shop 216 de 88 Queensway. Para localizarla, consulte los directorios del centro comercial que hay junto a las escaleras mecánicas.
   - q: ¿Cuándo hay menos gente?
     a: Según la previsión, los fines de semana suelen ser los días de más afluencia, de 11am a 7pm, es decir, casi todo el horario de apertura. Si quiere curiosear con calma, le conviene más ir entre semana.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de 11am a 7:30pm, incluidos los domingos y los lunes. En los días festivos el horario puede cambiar. Si piensa ir expresamente, compruébelo antes.
+    a: Abre todos los días de 11am a 7:30pm, incluidos los domingos y los lunes. En los días festivos el horario puede cambiar. Si piensa ir expresamente, compruébelo antes.
   - q: ¿Qué tipo de libros vende?
     a: Es una librería independiente que ofrece títulos especializados, libros en inglés y los superventas del momento. Si busca un tema o un título concreto, pregunte en el mostrador.
   - q: ¿Qué más hay cerca?
@@ -45,7 +45,7 @@ Una vez dentro, busque el Shop 216 en los directorios del centro comercial que h
 
 ## Cuándo ir
 
-Por ahora el horario es sencillo. Kelly and Walsh abre actualmente de **11am a 7:30pm, los siete días de la semana**, también los domingos y los lunes. En los días festivos el horario puede variar. Si piensa ir expresamente, compruébelo antes.
+El horario es sencillo. Kelly and Walsh abre de **11am a 7:30pm, los siete días de la semana**, también los domingos y los lunes. En los días festivos el horario puede variar. Si piensa ir expresamente, compruébelo antes.
 
 La previsión de afluencia hace una advertencia clara: los fines de semana la librería suele estar más llena **de 11am a 7pm**, es decir, durante casi todo el día. Si quiere tener las estanterías para usted, vaya entre semana. La visita también encaja bien antes de una cena temprana. Si llega a media tarde, tendrá tiempo de sobra hasta el cierre de las 7:30pm.
 

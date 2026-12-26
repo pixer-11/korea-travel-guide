@@ -37,18 +37,18 @@ place:
 tags:
   - "liverpool"
   - "park"
-quickAnswer: "Newsham Park & Garden is a Victorian park in Liverpool's Tuebrook and Fairfield area, about two miles east of the city centre, founded in 1868 and built around a fishing lake, wide lawns and big old buildings along its edges. Plan on one to two hours for a loop of the lake and paths. At the moment it's listed as open 7am–10pm, but park hours can shift through the year, so check before you set out late."
+quickAnswer: Newsham Park & Garden is a Victorian park in Liverpool's Tuebrook and Fairfield area, about two miles east of the city centre, founded in 1868 and built around a fishing lake, wide lawns and big old buildings along its edges. Plan on one to two hours for a loop of the lake and paths. It's listed as open 7am–10pm, but park hours can shift through the year, so check before you set out late.
 faq:
-  - q: "Where is Newsham Park & Garden in Liverpool?"
-    a: "It's on Gardner's Drive, Liverpool L6 7UN, in the Tuebrook and Fairfield area about two miles east of the city centre, between Kensington and West Derby."
-  - q: "What are the opening hours?"
-    a: "At the moment it's listed as open 7am–10pm. Park hours can change through the year, so check the Liverpool City Council website before an early or late visit."
-  - q: "How long should I spend there?"
-    a: "One to two hours is enough for a loop of the lake, the main avenues and a look at the Victorian buildings on the edges. Allow longer if you're bringing a picnic or children for the playground."
-  - q: "Can I go inside Newsham Park Hospital?"
-    a: "No. The former Seamen's Orphanage and hospital next to the park is privately owned. You can see it from the public paths, but don't try to get in or climb fences."
-  - q: "What else is nearby?"
-    a: "Anfield stadium and Stanley Park are a short bus ride or about half an hour's walk north. Expect heavy traffic and crowds on Liverpool FC match days."
+  - q: Where is Newsham Park & Garden in Liverpool?
+    a: It's on Gardner's Drive, Liverpool L6 7UN, in the Tuebrook and Fairfield area about two miles east of the city centre, between Kensington and West Derby.
+  - q: What are the opening hours?
+    a: It's listed as open 7am–10pm. Park hours can change through the year, so check the Liverpool City Council website before an early or late visit.
+  - q: How long should I spend there?
+    a: One to two hours is enough for a loop of the lake, the main avenues and a look at the Victorian buildings on the edges. Allow longer if you're bringing a picnic or children for the playground.
+  - q: Can I go inside Newsham Park Hospital?
+    a: No. The former Seamen's Orphanage and hospital next to the park is privately owned. You can see it from the public paths, but don't try to get in or climb fences.
+  - q: What else is nearby?
+    a: Anfield stadium and Stanley Park are a short bus ride or about half an hour's walk north. Expect heavy traffic and crowds on Liverpool FC match days.
 aiGenerated: true
 draft: false
 ---

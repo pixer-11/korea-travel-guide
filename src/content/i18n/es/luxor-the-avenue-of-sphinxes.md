@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: luxor-the-avenue-of-sphinxes
-srcHash: '764e4e85375d'
+srcHash: '79eb3b8a3690'
 title: 'La Avenida de las Esfinges: guía de viaje de Luxor (4.7★)'
 description: 'Con unos 2,7 km de recorrido por la orilla oriental de Luxor, la Avenida de las Esfinges une el templo de Karnak, al norte, con el templo de Luxor, junto a la Corniche del Nilo. Valoración de 4.7★ (973 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Con unos 2,7 km de recorrido por la orilla oriental de Luxor, la Avenida de las Esfinges une el templo de Karnak, al norte, con el templo de Luxor, situado junto a la Corniche del Nilo. Según el horario publicado actualmente, abre de 6:00 AM a 5:00 PM, de modo que conviene recorrerla temprano, antes de que apriete el calor. A pie se tarda alrededor de una hora; también puede combinarse con la visita a cualquiera de los dos templos.
+quickAnswer: Con unos 2,7 km de recorrido por la orilla oriental de Luxor, la Avenida de las Esfinges une el templo de Karnak, al norte, con el templo de Luxor, situado junto a la Corniche del Nilo. Según el horario publicado, abre de 6:00 AM a 5:00 PM, de modo que conviene recorrerla temprano, antes de que apriete el calor. A pie se tarda alrededor de una hora; también puede combinarse con la visita a cualquiera de los dos templos.
 faq:
   - q: ¿Qué longitud tiene la Avenida de las Esfinges y cuánto se tarda en recorrerla a pie?
     a: Mide unos 2,7 km entre el templo de Karnak y el templo de Luxor. Recorrerla entera lleva aproximadamente de 40 a 60 minutos, y algo más si se detiene a hacer fotos.

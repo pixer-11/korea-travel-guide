@@ -53,31 +53,15 @@ quickAnswer: >-
   daylight. Spring and autumn are the most comfortable seasons.
 faq:
   - q: How do I get to Parque General San Martín from downtown Mendoza?
-    a: >-
-      From Plaza Independencia, walk west along Av. Sarmiento and then Av.
-      Emilio Civit. It takes about 25 minutes and ends at the iron park gates
-      (Av. Emilio Civit 701). A taxi or ride-hailing app can take you closer to
-      the lake or up towards Cerro de la Gloria.
+    a: From Plaza Independencia, walk west along Av. Sarmiento and then Av. Emilio Civit. It takes about 25 minutes and ends at the iron park gates (Av. Emilio Civit 701). A taxi or ride-hailing app can take you closer to the lake or up towards Cerro de la Gloria.
   - q: How long should I spend in the park?
-    a: >-
-      About two hours covers the gates, the lake and the rose garden. Allow half
-      a day if you also climb Cerro de la Gloria to the Andes Army monument.
+    a: About two hours covers the gates, the lake and the rose garden. Allow half a day if you also climb Cerro de la Gloria to the Andes Army monument.
   - q: When is the best time to visit?
-    a: >-
-      Spring (October–November) and autumn (March–April) are the most
-      comfortable seasons. Summer afternoons are hot and the hill road has
-      little shade. Go in daylight, because the paths are empty after dark.
+    a: Spring (October–November) and autumn (March–April) are the most comfortable seasons. Summer afternoons are hot and the hill road has little shade. Go in daylight, because the paths are empty after dark.
   - q: Is the park open at night?
-    a: >-
-      Google currently lists the park as open 24 hours. The Ecoparque and other
-      facilities keep their own schedules, though, and the park is best visited
-      in daylight and early evening.
+    a: Google lists the park as open 24 hours. The Ecoparque and other facilities keep their own schedules, though, and the park is best visited in daylight and early evening.
   - q: What else is inside or next to the park?
-    a: >-
-      Inside the park you'll find the lake and rowing club, the Rosedal rose
-      garden, the Teatro Griego Frank Romero Day amphitheatre, the Ecoparque
-      wildlife centre and Cerro de la Gloria with the Monumento al Ejército de
-      los Andes.
+    a: Inside the park you'll find the lake and rowing club, the Rosedal rose garden, the Teatro Griego Frank Romero Day amphitheatre, the Ecoparque wildlife centre and Cerro de la Gloria with the Monumento al Ejército de los Andes.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-26'
@@ -107,7 +91,7 @@ From Plaza Independencia, walk west along Av. Sarmiento and continue onto Av. Em
 
 Allow two hours for the gates, lake and Rosedal. Allow half a day if you add the hill. Summer afternoons are hot under a strong sun. October–November and March–April are milder, and in April the leaves turn gold.
 
-Google currently lists the park as open 24 hours. Park services and the Ecoparque keep their own schedules, so check those before you go. The park is a daytime and early-evening place: once it gets dark, the paths and the hill feel empty.
+Google lists the park as open 24 hours. Park services and the Ecoparque keep their own schedules, so check those before you go. The park is a daytime and early-evening place: once it gets dark, the paths and the hill feel empty.
 
 ## Doing the park the Mendocino way
 

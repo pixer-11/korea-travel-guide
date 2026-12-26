@@ -73,25 +73,25 @@ place:
 tags:
   - "shymkent"
   - "trendy cafe"
-quickAnswer: "PROCOFFEE is a coffee shop at G. Ilyaev St 3 in Shymkent, Kazakhstan. At the moment it's open 7am–3am every day, and it's quietest from 7am to 12pm on weekdays and weekends. Avoid weekend afternoons and evenings (12pm–11pm), which are typically its busiest hours."
+quickAnswer: PROCOFFEE is a coffee shop at G. Ilyaev St 3 in Shymkent, Kazakhstan. It's open 7am–3am every day, and it's quietest from 7am to 12pm on weekdays and weekends. Avoid weekend afternoons and evenings (12pm–11pm), which are typically its busiest hours.
 faq:
-  - q: "When is the quietest time to visit PROCOFFEE?"
-    a: "It's usually quietest between 7am and 12pm, on weekdays and weekends alike. On weekends, avoid 12pm–11pm, which is typically the busiest period."
-  - q: "What are PROCOFFEE's opening hours?"
-    a: "At the moment it's open 7am–3am every day. Hours can change, so check its Google or 2GIS listing before a late-night visit."
-  - q: "How do I get to PROCOFFEE in Shymkent?"
-    a: "It's at G. Ilyaev St 3 (улица Ильяева in Russian). Shymkent has no metro, so take a Yandex Go taxi or a city bus. 2GIS gives the most accurate routes and pin."
-  - q: "Can I pay by card?"
-    a: "Most locals pay with a Kaspi QR code. Visitors without a Kaspi account usually get by with a contactless bank card, but carry a backup."
-  - q: "Is it a good place to work on a laptop?"
-    a: "Morning is your best bet. The 7am–12pm window is usually the calmest, while weekend afternoons and evenings are typically the busiest."
+  - q: When is the quietest time to visit PROCOFFEE?
+    a: It's usually quietest between 7am and 12pm, on weekdays and weekends alike. On weekends, avoid 12pm–11pm, which is typically the busiest period.
+  - q: What are PROCOFFEE's opening hours?
+    a: It's open 7am–3am every day. Hours can change, so check its Google or 2GIS listing before a late-night visit.
+  - q: How do I get to PROCOFFEE in Shymkent?
+    a: It's at G. Ilyaev St 3 (улица Ильяева in Russian). Shymkent has no metro, so take a Yandex Go taxi or a city bus. 2GIS gives the most accurate routes and pin.
+  - q: Can I pay by card?
+    a: Most locals pay with a Kaspi QR code. Visitors without a Kaspi account usually get by with a contactless bank card, but carry a backup.
+  - q: Is it a good place to work on a laptop?
+    a: Morning is your best bet. The 7am–12pm window is usually the calmest, while weekend afternoons and evenings are typically the busiest.
 aiGenerated: true
 draft: false
 ---
 
 ## A coffee stop that stays open late
 
-Most cafés close at dinner. This one doesn't. At the moment, PROCOFFEE's doors open at 7am and stay open until 3am, seven days a week. In Shymkent that matters, because summer days regularly push past 35°C and much of the city's street life moves into the late evening.
+Most cafés close at dinner. This one doesn't. PROCOFFEE's doors open at 7am and stay open until 3am, seven days a week. In Shymkent that matters, because summer days regularly push past 35°C and much of the city's street life moves into the late evening.
 
 It's a mid-range coffee shop on G. Ilyaev Street. It's consistently well rated, but it doesn't have the review volume of the big city-centre names. That makes it a quieter find for travellers who want caffeine and a seat away from the tourist circuit.
 

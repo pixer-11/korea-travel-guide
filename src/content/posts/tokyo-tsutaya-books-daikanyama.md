@@ -40,12 +40,12 @@ place:
 tags:
   - "tokyo"
   - "bookshop"
-quickAnswer: "Tsutaya Books Daikanyama is a three-building bookshop and café complex in Daikanyama, Shibuya, about a five-minute walk from Daikanyama Station on the Tokyu Toyoko Line. It currently opens 9am–10pm, and early morning is the calmest time to browse before the weekend shopping crowd arrives. Give it 1–2 hours, more if you settle in the café with a stack of magazines."
+quickAnswer: Tsutaya Books Daikanyama is a three-building bookshop and café complex in Daikanyama, Shibuya, about a five-minute walk from Daikanyama Station on the Tokyu Toyoko Line. It opens 9am–10pm, and early morning is the calmest time to browse before the weekend shopping crowd arrives. Give it 1–2 hours, more if you settle in the café with a stack of magazines.
 faq:
   - q: How do I get to Tsutaya Books Daikanyama?
     a: Take the Tokyu Toyoko Line one stop from Shibuya to Daikanyama Station, then walk about five minutes along Kyu-Yamate-dori. Ebisu Station (JR Yamanote Line) and Nakameguro Station are each roughly a 15–20 minute walk.
   - q: What are the opening hours?
-    a: Google currently lists 9:00am–10:00pm, Monday to Sunday. Hours can change, so check the official T-Site page before a late visit.
+    a: Google lists 9:00am–10:00pm, Monday to Sunday. Hours can change, so check the official T-Site page before a late visit.
   - q: When is the quietest time to visit?
     a: Arriving soon after the 9am opening, before most nearby boutiques open, usually beats the weekend afternoon shopping crowd. A weekday evening visit is another calmer option.
   - q: How long should I spend there?
@@ -98,7 +98,7 @@ At the register, a few things help:
 
 There's no crowd forecast for this shop, but the timing logic is simple. It opens at 9am, earlier than most of Daikanyama's boutiques. Arriving in the first hour usually means quieter aisles and an easy café seat. Weekend afternoons draw the shopping crowd from Shibuya and Nakameguro, so expect more people then.
 
-The late close works in your favour. Right now it stays open until 10pm every day of the week. An evening visit after dinner nearby is a good alternative if mornings don't fit. The lit glass walls make the walk up from the station pleasant after dark.
+The late close works in your favour. It stays open until 10pm every day of the week. An evening visit after dinner nearby is a good alternative if mornings don't fit. The lit glass walls make the walk up from the station pleasant after dark.
 
 ## Getting to Daikanyama
 

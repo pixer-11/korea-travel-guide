@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paju-dora-observatory
-srcHash: 'ecf6e9cca1c2'
+srcHash: 'd269bf3c5b1b'
 title: 'Observatorio de Dora: guía de viaje de Paju (4.5★)'
 description: 'En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. 4.5★ (4,594 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. Solo se llega en una visita de seguridad organizada a la DMZ desde Imjingak, y es imprescindible llevar el pasaporte. Actualmente abre de martes a domingo de 9am a 5pm y cierra los lunes. La franja más tranquila suele ser la de 9am a 10am; los fines de semana, entre las 11am y las 4pm, hay más afluencia.
+quickAnswer: En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. Solo se llega en una visita de seguridad organizada a la DMZ desde Imjingak, y es imprescindible llevar el pasaporte. Abre de martes a domingo de 9am a 5pm y cierra los lunes. La franja más tranquila suele ser la de 9am a 10am; los fines de semana, entre las 11am y las 4pm, hay más afluencia.
 faq:
   - q: ¿Se puede visitar el Observatorio de Dora sin ir en una excursión?
     a: No. Al encontrarse dentro de la Zona de Control Civil, más allá del control del Puente de la Unificación, solo se accede con una visita de seguridad a la DMZ debidamente registrada. Estas visitas salen de Imjingak, en Paju, aunque también hay excursiones de un día desde Seúl. No olvide el pasaporte, ya que se revisa en el control.
   - q: ¿Cuál es el momento más tranquilo para visitar el Observatorio de Dora?
-    a: Tanto entre semana como en fin de semana, la franja de 9am a 10am suele ser la más tranquila. Conviene evitar los fines de semana de 11am a 4pm, cuando el mirador registra la mayor afluencia. En la actualidad cierra los lunes.
+    a: Tanto entre semana como en fin de semana, la franja de 9am a 10am suele ser la más tranquila. Conviene evitar los fines de semana de 11am a 4pm, cuando el mirador registra la mayor afluencia. Cierra los lunes.
   - q: ¿De verdad se ve Corea del Norte desde el Observatorio de Dora?
     a: Sí. Con los prismáticos de pago se distinguen Kijong-dong y su enorme mástil, el Complejo Industrial de Kaesong, hoy cerrado, y, en los días despejados, la ciudad de Kaesong. Como la bruma puede reducir mucho la visibilidad, lo ideal es una mañana clara.
   - q: ¿Se pueden hacer fotos en el Observatorio de Dora?
@@ -54,7 +54,7 @@ Lleve el **pasaporte**. Los soldados lo revisan en el control y, sin él, no pod
 
 ## Cuándo subir a la colina
 
-El horario marca los límites de cualquier excursión. Actualmente, el observatorio abre de martes a domingo de 9:00am a 5:00pm y **cierra los lunes**. Como los enclaves fronterizos modifican su horario según la temporada y en algunos días festivos, consulte con su operador el horario vigente ese mes.
+El horario marca los límites de cualquier excursión. El observatorio abre de martes a domingo de 9:00am a 5:00pm y **cierra los lunes**. Como los enclaves fronterizos modifican su horario según la temporada y en algunos días festivos, consulte con su operador el horario vigente ese mes.
 
 Las previsiones de afluencia facilitan la elección. La franja más tranquila suele ser la de **9am a 10am**, tanto entre semana como en fin de semana. Conviene evitar los fines de semana de **11am a 4pm**, cuando coinciden los autocares y la fila de prismáticos se llena. Una excursión temprana en día laborable le garantiza más espacio junto a la barandilla.
 

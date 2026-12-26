@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-mount-victoria-lookout
-srcHash: '7ddfb8b04991'
+srcHash: '343784e4d814'
 title: 'Mirador del monte Victoria: guía de viaje de Wellington (4.7★)'
 description: En lo alto de Lookout Road, en Hataitai (Wellington), el mirador del monte Victoria ofrece desde una única plataforma una vista de 360 grados sobre la ciudad, la bahía y la pista del aeropuerto. Con 4.7★ (6,450 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En lo alto de Lookout Road, en Hataitai (Wellington), el mirador del monte Victoria (Mount Victoria Lookout) ofrece desde una única plataforma una vista de 360 grados sobre la ciudad, la bahía y la pista del aeropuerto. Cualquier día de la semana, los momentos más tranquilos son de 7am–8am y de 10pm–11pm. Los fines de semana conviene no llegar entre las 9am y las 10pm, cuando el aparcamiento se llena y apenas queda sitio junto a las barandillas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al mirador?
     a: Reserve 20–40 minutos para contemplar las vistas y el Monumento a Byrd. Si sube y baja a pie por el bosque, calcule entre una y dos horas.
   - q: ¿Merece la pena ir de noche?
-    a: Sí. Según la información actual, el mirador está abierto las 24 horas y, cuando oscurece, se ven iluminados el centro, la bahía y el aeropuerto. Además, la franja de 10pm–11pm es una de las más tranquilas.
+    a: Sí. Según la información publicada, el mirador está abierto las 24 horas y, cuando oscurece, se ven iluminados el centro, la bahía y el aeropuerto. Además, la franja de 10pm–11pm es una de las más tranquilas.
   - q: ¿Dónde están los lugares de rodaje de El Señor de los Anillos?
     a: Se encuentran en el bosque del cinturón verde, en las laderas bajas del monte Victoria, donde se rodaron las primeras escenas de los hobbits. Los senderos señalizados que suben a la cumbre pasan muy cerca.
 ---
@@ -47,7 +47,7 @@ Ir en coche es lo más sencillo, aunque no lo más relajado. Lookout Road es una
 
 Los autobuses de Metlink dan servicio a la zona del monte Victoria. Como los recorridos cambian, consulte el planificador de viajes de Metlink el mismo día para saber qué línea le deja más cerca. Otra buena opción para media jornada consiste en subir en taxi o en un vehículo con conductor y bajar después a pie por el bosque hasta Oriental Bay.
 
-Según la información actual, el mirador está abierto las 24 horas. Aun así, se trata de una reserva pública, de modo que antes de ir conviene revisar los avisos del Ayuntamiento de Wellington por si hubiera cortes de carretera u obras.
+Según la información publicada, el mirador está abierto las 24 horas. Aun así, se trata de una reserva pública, de modo que antes de ir conviene revisar los avisos del Ayuntamiento de Wellington por si hubiera cortes de carretera u obras.
 
 ## Cómo evitar las aglomeraciones del fin de semana
 

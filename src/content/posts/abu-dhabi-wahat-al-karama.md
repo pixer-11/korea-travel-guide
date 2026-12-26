@@ -40,18 +40,18 @@ place:
 tags:
   - "abu dhabi"
   - "night view"
-quickAnswer: "Wahat Al Karama is Abu Dhabi's national war memorial in Al Rawdah, directly across the road from the Sheikh Zayed Grand Mosque, and the best time to go is early evening, when the mosque lights up beyond the reflecting pool. At the moment it opens 9am–10:45pm every day of the week, though hours can change, so check the official site before you go. Plan 45–60 minutes and pair it with the mosque."
+quickAnswer: Wahat Al Karama is Abu Dhabi's national war memorial in Al Rawdah, directly across the road from the Sheikh Zayed Grand Mosque, and the best time to go is early evening, when the mosque lights up beyond the reflecting pool. It opens 9am–10:45pm every day of the week, though hours can change, so check the official site before you go. Plan 45–60 minutes and pair it with the mosque.
 faq:
-  - q: "What are Wahat Al Karama's opening hours?"
-    a: "At the moment it opens 9am–10:45pm, the same on every day of the week. Hours can change around holidays and national occasions, so check the official site before you visit."
-  - q: "How long should I spend at Wahat Al Karama?"
-    a: "Around 45–60 minutes covers the Memorial, the Pavilion of Honour and the pond. Stay longer if you want to photograph the Grand Mosque reflected after sunset."
-  - q: "What is the best time to visit?"
-    a: "Early evening. You avoid the worst of the daytime heat, and the illuminated Sheikh Zayed Grand Mosque reflects in the pond after dark. Mornings soon after opening are usually calmer but lack the lights."
-  - q: "How do I get there, and can I combine it with the Grand Mosque?"
-    a: "Take a taxi, or use Careem or Uber, to Al Tharwaniyyah Street in Al Rawdah, opposite the Sheikh Zayed Grand Mosque. The two sites sit side by side, so most people visit the mosque in the late afternoon and the memorial at sunset."
-  - q: "Is there a dress code?"
-    a: "It's a national memorial, so dress modestly with your shoulders and knees covered. Keep your voice down, and don't climb on the tablets or step into the pond."
+  - q: What are Wahat Al Karama's opening hours?
+    a: It opens 9am–10:45pm, the same on every day of the week. Hours can change around holidays and national occasions, so check the official site before you visit.
+  - q: How long should I spend at Wahat Al Karama?
+    a: Around 45–60 minutes covers the Memorial, the Pavilion of Honour and the pond. Stay longer if you want to photograph the Grand Mosque reflected after sunset.
+  - q: What is the best time to visit?
+    a: Early evening. You avoid the worst of the daytime heat, and the illuminated Sheikh Zayed Grand Mosque reflects in the pond after dark. Mornings soon after opening are usually calmer but lack the lights.
+  - q: How do I get there, and can I combine it with the Grand Mosque?
+    a: Take a taxi, or use Careem or Uber, to Al Tharwaniyyah Street in Al Rawdah, opposite the Sheikh Zayed Grand Mosque. The two sites sit side by side, so most people visit the mosque in the late afternoon and the memorial at sunset.
+  - q: Is there a dress code?
+    a: It's a national memorial, so dress modestly with your shoulders and knees covered. Keep your voice down, and don't climb on the tablets or step into the pond.
 aiGenerated: true
 draft: false
 ---
@@ -76,7 +76,7 @@ Daytime in Abu Dhabi means glare off pale stone and very little shade. From roug
 
 Early evening is the strongest choice. The Grand Mosque's lighting comes on after sunset, and the pond doubles it. The plazas are lit too, so the memorial reads well after dark.
 
-Currently the site opens at 9am and closes at 10:45pm, the same on every day of the week. Outdoor memorials can shift hours for holidays and national occasions, so confirm on the official site before you set out. Note 30 November: that's Commemoration Day, when the country remembers its martyrs.
+The site opens at 9am and closes at 10:45pm, the same on every day of the week. Outdoor memorials can shift hours for holidays and national occasions, so confirm on the official site before you set out. Note 30 November: that's Commemoration Day, when the country remembers its martyrs.
 
 ## Getting there and combining it with the Grand Mosque
 

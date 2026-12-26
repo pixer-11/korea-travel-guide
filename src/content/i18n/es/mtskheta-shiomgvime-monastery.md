@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mtskheta-shiomgvime-monastery
-srcHash: 'f52916cec708'
+srcHash: 'ecb6b3027ae4'
 title: 'Monasterio de Shiomgvime: guía de viaje desde Mtsjeta (4.9★)'
 description: 'En un desfiladero de piedra caliza sobre el río Kurá (Mtkvari), cerca de Dzegvi y a una media hora en coche de Mtsjeta, se alza el monasterio de Shiomgvime. 4.9★ (1,537 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A una media hora en coche de Mtsjeta, cerca de Dzegvi, el monasterio de Shiomgvime ocupa un desfiladero de piedra caliza sobre el río Kurá (Mtkvari). Fundado en el siglo VI y todavía habitado por monjes, conserva dos iglesias y la cueva de su fundador, san Shio. Calcule entre 1 y 2 horas de visita, llegue en taxi o en coche y vístase como corresponde a un lugar de culto en activo. Actualmente abre de 10:00 a 19:00 entre semana y de 11:00 a 19:00 los fines de semana.
+quickAnswer: A una media hora en coche de Mtsjeta, cerca de Dzegvi, el monasterio de Shiomgvime ocupa un desfiladero de piedra caliza sobre el río Kurá (Mtkvari). Fundado en el siglo VI y todavía habitado por monjes, conserva dos iglesias y la cueva de su fundador, san Shio. Calcule entre 1 y 2 horas de visita, llegue en taxi o en coche y vístase como corresponde a un lugar de culto en activo. Abre de 10:00 a 19:00 entre semana y de 11:00 a 19:00 los fines de semana.
 faq:
   - q: ¿Cómo se llega al monasterio de Shiomgvime desde Mtsjeta?
     a: En taxi, en vehículo con conductor por aplicación o en coche propio. Hay que circular hacia el noroeste siguiendo el río Kurá (Mtkvari), dejar atrás el pueblo de Dzegvi y adentrarse en el desfiladero por una carretera estrecha y sinuosa. Como el transporte público no llega a la entrada de forma práctica, acuerde el viaje de vuelta antes de salir.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 10:00 a 19:00 de lunes a viernes y de 11:00 a 19:00 los sábados y domingos. El horario puede variar según la estación y en los días festivos, así que compruébelo antes de ponerse en camino.
+    a: Abre de 10:00 a 19:00 de lunes a viernes y de 11:00 a 19:00 los sábados y domingos. El horario puede variar según la estación y en los días festivos, así que compruébelo antes de ponerse en camino.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 1 y 2 horas. Es tiempo suficiente para ver la iglesia de San Juan Bautista, del siglo VI, y la catedral de la Asunción, bajar hasta la cueva de san Shio y contemplar las celdas de los monjes excavadas en los acantilados.
   - q: ¿Hay normas de vestimenta?
@@ -65,7 +65,7 @@ Dentro de las iglesias, hable en voz baja. No se ponga de espaldas al altar para
 
 ## Horarios, cuándo ir y cuánto tiempo dedicarle
 
-Actualmente abre de 10:00 a 19:00 de lunes a viernes y de 11:00 a 19:00 los sábados y domingos. Si piensa madrugar un sábado, tenga en cuenta esa apertura más tardía del fin de semana. En los lugares religiosos los horarios pueden variar según la estación y en los días festivos, así que consulte la información vigente antes de ponerse en camino.
+Abre de 10:00 a 19:00 de lunes a viernes y de 11:00 a 19:00 los sábados y domingos. Si piensa madrugar un sábado, tenga en cuenta esa apertura más tardía del fin de semana. En los lugares religiosos los horarios pueden variar según la estación y en los días festivos, así que consulte la información vigente antes de ponerse en camino.
 
 Dedíquele entre 1 y 2 horas, tiempo suficiente para ver las dos iglesias, bajar a la cueva y contemplar con calma las celdas del acantilado. Entre semana la visita suele resultar más cómoda para el turista, ya que los domingos y las fiestas ortodoxas acuden muchos fieles a los oficios.
 

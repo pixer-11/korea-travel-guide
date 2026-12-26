@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gori-stalin-park
-srcHash: '1c939223ec69'
+srcHash: 'cfab8201778f'
 title: 'Parque Stalin: guía de viaje de Gori (4.3★)'
 description: En Gori (Georgia), sobre la avenida Stalin, el Parque Stalin es el recinto ajardinado que rodea el Museo de Iósif Stalin, la casa natal del dirigente, protegida por un pabellón de columnas, y su vagón de tren verde. Con una valoración de 4.3★ (3,181 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En la avenida Stalin de Gori (Georgia) se extiende el Parque Stalin, un recinto ajardinado que rodea el Museo de Iósif Stalin, la casa natal del dirigente, cubierta por un pabellón de columnas, y su vagón de tren verde. Abre todos los días de 10am–6pm, aunque el horario puede variar a lo largo del año, por lo que conviene consultarlo antes de viajar. Calcule entre 1.5–2 horas para el parque y el museo; si los combina con la fortaleza de Gori o con Uplistsije, tendrá una excursión de un día completo desde Tiflis.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué se puede ver en el Parque Stalin de Gori?
     a: 'El parque reúne tres atractivos: la pequeña casa donde nació Stalin en 1878, cubierta hoy por un pabellón de columnas; su vagón de tren personal, de color verde; y el Museo de Iósif Stalin, el gran edificio hacia el que conducen los jardines.'
   - q: ¿Cuál es el horario del Parque Stalin?
-    a: Actualmente abre todos los días de la semana de 10am–6pm. Como el horario puede variar a lo largo del año y en días festivos, consulte el vigente antes de salir de Tiflis.
+    a: Abre todos los días de la semana de 10am–6pm. Como el horario puede variar a lo largo del año y en días festivos, consulte el vigente antes de salir de Tiflis.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: 'Calcule entre 1.5–2 horas: aproximadamente una hora para la visita guiada del museo y entre 30–45 minutos para la casa natal, el vagón y los jardines.'
   - q: ¿Cómo se llega a Gori desde Tiflis?
@@ -57,7 +57,7 @@ Algunas costumbres ayudan a que la visita resulte más fluida y respetuosa.
 - **Cuide la conversación.** En Georgia las opiniones sobre Stalin van del rencor a la nostalgia, y la propia historia de Gori convierte el tema en una herida abierta. Durante la guerra de 2008, las tropas rusas bombardearon y ocuparon la ciudad. Pregunte cuanto quiera, pero no dé por sentado lo que piensan quienes le rodean.
 - **Consulte el precio en la taquilla.** Las tarifas están expuestas a la entrada del museo, y es posible que el vagón o la visita guiada requieran entradas aparte.
 
-En cuanto al horario, llegar poco después de la apertura de las 10am suele permitir adelantarse a los microbuses turísticos que salen de Tiflis por la mañana. Según el horario publicado actualmente, el recinto cierra a las 6pm todos los días de la semana. Como puede variar según la temporada y en días festivos, confírmelo el mismo día.
+En cuanto al horario, llegar poco después de la apertura de las 10am suele permitir adelantarse a los microbuses turísticos que salen de Tiflis por la mañana. Según el horario publicado, el recinto cierra a las 6pm todos los días de la semana. Como puede variar según la temporada y en días festivos, confírmelo el mismo día.
 
 ## Cómo llegar a Gori desde Tiflis
 

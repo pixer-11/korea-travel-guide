@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: suwon-flying-suwon
-srcHash: 'c98a6a403380'
+srcHash: '163df2f039cf'
 title: 'Flying: guía de viaje de Suwon (4.2★)'
 description: Junto a las murallas orientales de la fortaleza de Hwaseong, cerca de Yeonmudae y de la puerta Changnyongmun, se eleva Flying Suwon, el globo cautivo de helio de Jidong, en el distrito de Paldal-gu (Suwon). Con una valoración de 4.2★ (1,195 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Flying Suwon es un globo cautivo de helio situado en Jidong, en el distrito de Paldal-gu (Suwon). Se eleva junto a las murallas orientales de la fortaleza de Hwaseong, cerca de Yeonmudae y de la puerta Changnyongmun. Actualmente funciona de 1pm a 10pm entre semana y de 11am a 10pm los fines de semana. Entre semana, la franja más tranquila va de 9pm a 10pm; los sábados y domingos conviene ir antes de las 2pm.
+quickAnswer: Flying Suwon es un globo cautivo de helio situado en Jidong, en el distrito de Paldal-gu (Suwon). Se eleva junto a las murallas orientales de la fortaleza de Hwaseong, cerca de Yeonmudae y de la puerta Changnyongmun. Funciona de 1pm a 10pm entre semana y de 11am a 10pm los fines de semana. Entre semana, la franja más tranquila va de 9pm a 10pm; los sábados y domingos conviene ir antes de las 2pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Flying Suwon?
     a: Entre semana suele haber menos gente de 9pm a 10pm, es decir, en la última hora antes del cierre. Los fines de semana, la mayor afluencia se concentra de 2pm a 10pm, así que el sábado o el domingo lo mejor es ir entre la apertura, a las 11am, y las 2pm.
   - q: ¿Cuál es el horario de Flying Suwon?
-    a: Por ahora abre de lunes a viernes de 1pm a 10pm, y los sábados y domingos de 11am a 10pm. El horario varía según la temporada y los vuelos se suspenden si hay viento fuerte o mal tiempo, por lo que conviene consultar los canales oficiales el mismo día de la visita.
+    a: Abre de lunes a viernes de 1pm a 10pm, y los sábados y domingos de 11am a 10pm. El horario varía según la temporada y los vuelos se suspenden si hay viento fuerte o mal tiempo, por lo que conviene consultar los canales oficiales el mismo día de la visita.
   - q: ¿Cómo se llega a Flying Suwon desde Seúl?
     a: Hasta la estación de Suwon se puede llegar con la línea 1 del metro de Seúl, con la línea Suin-Bundang o en tren de largo recorrido. Desde allí hay autobuses en dirección a Paldalmun y a la fortaleza. Después, basta con caminar o tomar un taxi hacia el este hasta el punto de despegue, que se encuentra en Jidong, cerca de Changnyongmun y Yeonmudae.
   - q: ¿Cuánto tiempo conviene reservar?
@@ -40,7 +40,7 @@ La barquilla es un anillo abierto rodeado de barandillas, de modo que la vista s
 
 ## Cuándo subir
 
-Todo gira en torno al horario. Actualmente abre de lunes a viernes de 1pm a 10pm, y los sábados y domingos de 11am a 10pm. Como sucede con casi todas las atracciones al aire libre, varía según la temporada, así que conviene confirmar el horario vigente antes de salir.
+Todo gira en torno al horario. Abre de lunes a viernes de 1pm a 10pm, y los sábados y domingos de 11am a 10pm. Como sucede con casi todas las atracciones al aire libre, varía según la temporada, así que conviene confirmar el horario vigente antes de salir.
 
 Entre semana, la franja más tranquila va de 9pm a 10pm, que coincide además con la iluminación de la fortaleza. Los fines de semana es mejor evitar la tarde a partir de las 2pm, cuando suele llegar el grueso del público, que no se marcha hasta el cierre. Si solo puede ir en sábado o domingo, aproveche la mañana, entre la apertura a las 11am y las 2pm.
 

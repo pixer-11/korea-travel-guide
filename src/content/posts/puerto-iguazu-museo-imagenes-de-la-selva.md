@@ -40,18 +40,18 @@ place:
 tags:
   - "puerto iguazu"
   - "museum"
-quickAnswer: "Museo Imágenes de la Selva is a small, little-reviewed museum in Puerto Iguazú, Argentina, built around the Misiones rainforest that surrounds the town. At the moment it opens 9am–5pm every day of the week. Plan it as a short stop on a day when you aren't spending the whole day at Iguazú Falls."
+quickAnswer: Museo Imágenes de la Selva is a small, little-reviewed museum in Puerto Iguazú, Argentina, built around the Misiones rainforest that surrounds the town. It opens 9am–5pm every day of the week. Plan it as a short stop on a day when you aren't spending the whole day at Iguazú Falls.
 faq:
-  - q: "What are the opening hours of Museo Imágenes de la Selva?"
-    a: "At the moment it opens 9am–5pm Monday to Sunday. Small museums can change their hours around holidays, so check the current schedule before you go."
-  - q: "How long should I spend there?"
-    a: "Plan on about an hour. That's short enough to fit around a half-day at Iguazú Falls or on your arrival or departure day."
-  - q: "Is it busy?"
-    a: "No. It gets far fewer visitors than Iguazú National Park, so it's usually a calm stop compared with the falls walkways."
-  - q: "How do I get there from central Puerto Iguazú?"
-    a: "Pin the location on a map app first, since the official address only gives the town. Then take a remis (local taxi) or an app car from the centre."
-  - q: "What else is nearby?"
-    a: "Hito Tres Fronteras is a good next stop: it's the viewpoint where Argentina, Brazil and Paraguay meet. Güirá Oga wildlife rescue centre and La Aripuca are both on Ruta 12, on the way towards the national park."
+  - q: What are the opening hours of Museo Imágenes de la Selva?
+    a: It opens 9am–5pm Monday to Sunday. Small museums can change their hours around holidays, so check the current schedule before you go.
+  - q: How long should I spend there?
+    a: Plan on about an hour. That's short enough to fit around a half-day at Iguazú Falls or on your arrival or departure day.
+  - q: Is it busy?
+    a: No. It gets far fewer visitors than Iguazú National Park, so it's usually a calm stop compared with the falls walkways.
+  - q: How do I get there from central Puerto Iguazú?
+    a: Pin the location on a map app first, since the official address only gives the town. Then take a remis (local taxi) or an app car from the centre.
+  - q: What else is nearby?
+    a: 'Hito Tres Fronteras is a good next stop: it''s the viewpoint where Argentina, Brazil and Paraguay meet. Güirá Oga wildlife rescue centre and La Aripuca are both on Ruta 12, on the way towards the national park.'
 aiGenerated: true
 draft: false
 ---
@@ -71,7 +71,7 @@ Timing matters more than distance. Puerto Iguazú is compact, and the national p
 Good slots for the museum:
 
 - **Arrival or departure day**, when a full park visit doesn't fit.
-- **The afternoon after a morning at the falls**. It's currently open until 5pm, so aim to arrive by mid-afternoon.
+- **The afternoon after a morning at the falls**. It's open until 5pm, so aim to arrive by mid-afternoon.
 - **A rainy day**, when the park's open trails are less appealing.
 
 Pair it with other stops on the town side of the river:

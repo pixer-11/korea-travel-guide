@@ -42,18 +42,18 @@ place:
 tags:
   - "marina bay"
   - "night view"
-quickAnswer: "Spectra - A Light & Water Show plays on the Event Plaza in front of Marina Bay Sands. It currently runs at 8pm and 9pm every night, with an extra 10pm show on Fridays and Saturdays. Each show lasts about 15 minutes. Take the MRT to Bayfront (Circle and Downtown Lines), walk through The Shoppes to the waterfront steps, and get there 20–30 minutes early if you want a front-row spot."
+quickAnswer: Spectra - A Light & Water Show plays on the Event Plaza in front of Marina Bay Sands. It runs at 8pm and 9pm every night, with an extra 10pm show on Fridays and Saturdays. Each show lasts about 15 minutes. Take the MRT to Bayfront (Circle and Downtown Lines), walk through The Shoppes to the waterfront steps, and get there 20–30 minutes early if you want a front-row spot.
 faq:
-  - q: "What time is Spectra at Marina Bay Sands?"
-    a: "At the moment, shows run at 8pm and 9pm every night, with an extra 10pm show on Fridays and Saturdays. Each lasts about 15 minutes. Schedules can change for events, maintenance or bad weather, so check the Marina Bay Sands website on the day."
-  - q: "How do I get to the Event Plaza?"
-    a: "Take the MRT to Bayfront station (Circle and Downtown Lines), follow the signs into The Shoppes at Marina Bay Sands, and head out to the waterfront side. The Event Plaza is the tiered promenade facing the bay. You can also walk around the waterfront from Merlion Park or the Esplanade via the Helix Bridge."
-  - q: "Where is the best place to watch Spectra?"
-    a: "The centre of the Event Plaza steps, a few rows up from the water, gives you the projections, the music and the skyline together. From across the bay at Merlion Park or One Fullerton, you'll see the lasers and fountains against Marina Bay Sands, but the projections lose detail and the music doesn't carry."
-  - q: "How early should I arrive?"
-    a: "For the centre steps at the 8pm show, arrive 20–30 minutes early. The 9pm show, and the 10pm show on Fridays and Saturdays, usually feel less packed, because many first-time visitors only watch the first show."
-  - q: "Does Spectra run in the rain?"
-    a: "Heavy rain or lightning can cancel or delay a show. Check the Marina Bay Sands site or social channels before heading out in bad weather. The Shoppes behind the plaza is a covered place to wait."
+  - q: What time is Spectra at Marina Bay Sands?
+    a: Shows run at 8pm and 9pm every night, with an extra 10pm show on Fridays and Saturdays. Each lasts about 15 minutes. Schedules can change for events, maintenance or bad weather, so check the Marina Bay Sands website on the day.
+  - q: How do I get to the Event Plaza?
+    a: Take the MRT to Bayfront station (Circle and Downtown Lines), follow the signs into The Shoppes at Marina Bay Sands, and head out to the waterfront side. The Event Plaza is the tiered promenade facing the bay. You can also walk around the waterfront from Merlion Park or the Esplanade via the Helix Bridge.
+  - q: Where is the best place to watch Spectra?
+    a: The centre of the Event Plaza steps, a few rows up from the water, gives you the projections, the music and the skyline together. From across the bay at Merlion Park or One Fullerton, you'll see the lasers and fountains against Marina Bay Sands, but the projections lose detail and the music doesn't carry.
+  - q: How early should I arrive?
+    a: For the centre steps at the 8pm show, arrive 20–30 minutes early. The 9pm show, and the 10pm show on Fridays and Saturdays, usually feel less packed, because many first-time visitors only watch the first show.
+  - q: Does Spectra run in the rain?
+    a: Heavy rain or lightning can cancel or delay a show. Check the Marina Bay Sands site or social channels before heading out in bad weather. The Shoppes behind the plaza is a covered place to wait.
 aiGenerated: true
 draft: false
 ---

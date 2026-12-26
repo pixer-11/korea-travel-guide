@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daegu-ayang-railroad
-srcHash: '63fc157bee65'
+srcHash: '6647def1be30'
 title: 'Vía férrea de Ayang: guía de viaje de Daegu (4.1★)'
 description: 'Antiguo puente ferroviario sobre el río Geumho, en Jijeo-dong (Dong-gu, Daegu), convertido hoy en paseo peatonal. 4.1★ (1,285 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La vía férrea de Ayang es un antiguo puente de ferrocarril que cruza el río Geumho en Jijeo-dong, en el distrito de Dong-gu (Daegu), y que hoy funciona como paseo peatonal. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 9am. Conviene evitar los fines de semana de 3pm a 11pm, cuando se concentra más gente. Calcule entre 30–60 minutos de visita, y algo más si quiere recorrer la ribera.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: liverpool-st-george-s-hall
-srcHash: 'ac0f60c93bab'
+srcHash: 'f75d16fac598'
 title: 'St George''s Hall: guía de viaje de Liverpool (4.7★)'
 description: 'Justo enfrente de la estación de Lime Street, en St George''s Place, el St George''s Hall le recibe a pocos minutos de bajar del tren, en pleno centro de Liverpool. 4.7★ (4,588 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Liverpool, el St George's Hall se alza en St George's Place, justo enfrente de la estación de Lime Street, de modo que puede estar dentro a los pocos minutos de bajar del tren. Actualmente abre de lunes a sábado desde las 9:30am; cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados, y por ahora permanece cerrado los domingos. Calcule una o dos horas para recorrer el Gran Salón, la Sala de Conciertos Pequeña y los antiguos calabozos del tribunal.
+quickAnswer: En pleno centro de Liverpool, el St George's Hall se alza en St George's Place, justo enfrente de la estación de Lime Street, de modo que puede estar dentro a los pocos minutos de bajar del tren. Abre de lunes a sábado desde las 9:30am; cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados, y permanece cerrado los domingos. Calcule una o dos horas para recorrer el Gran Salón, la Sala de Conciertos Pequeña y los antiguos calabozos del tribunal.
 faq:
   - q: ¿Cómo se llega al St George's Hall?
     a: Se encuentra en St George's Place (L1 1JJ), justo enfrente de la estación Liverpool Lime Street, donde paran tanto los trenes de larga distancia como los de Merseyrail. Cruzar la plaza a pie lleva un par de minutos.
   - q: ¿Abre el St George's Hall los domingos?
-    a: Por ahora no. Actualmente abre de lunes a sábado desde las 9:30am y cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados. Como el horario puede variar por eventos y festivos, consulte la web oficial antes de ir.
+    a: Por ahora no. Abre de lunes a sábado desde las 9:30am y cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados. Como el horario puede variar por eventos y festivos, consulte la web oficial antes de ir.
   - q: ¿Se puede ver el suelo de baldosas Minton?
     a: Normalmente no, ya que permanece cubierto para protegerlo durante la mayor parte del año. Solo se descubre en fechas puntuales, que el edificio anuncia con antelación en su web oficial.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -43,7 +43,7 @@ En la planta superior, la Sala de Conciertos Pequeña es obra de Cockerell. Se t
 
 ## Cómo organizarse según el horario
 
-El horario es ajustado, así que planee la visita durante el día. Por ahora abre a las 9:30am todos los días salvo el domingo. Cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados, y actualmente no abre los domingos. Como estos horarios pueden variar por eventos y festivos, consulte en la web oficial los de este mes antes de ponerse en camino.
+El horario es ajustado, así que planee la visita durante el día. Abre a las 9:30am todos los días salvo el domingo. Cierra a las 4:45pm de lunes a jueves y a las 5pm los viernes y sábados, y no abre los domingos. Como estos horarios pueden variar por eventos y festivos, consulte en la web oficial los de este mes antes de ponerse en camino.
 
 Además, el edificio funciona como recinto de eventos, y los conciertos, ceremonias y actos privados obligan a veces a cerrar algunas salas. Si acude por la mañana, dispondrá de más tiempo antes de que empiecen los preparativos. Infórmese también de si hay visitas guiadas, porque los guías le mostrarán rincones por los que, de otro modo, pasaría de largo.
 

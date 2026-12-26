@@ -39,18 +39,18 @@ place:
 tags:
   - "charyn"
   - "top attraction"
-quickAnswer: "Charyn Canyon sits in the Almaty Region of Kazakhstan, roughly 200 km east of Almaty. The best time to go is spring or autumn, when you can walk the Valley of Castles down to the Charyn River without the summer heat. Plan on a full day from Almaty. The park currently opens 9am–6pm, but hours shift with the season, so check before you set off."
+quickAnswer: Charyn Canyon sits in the Almaty Region of Kazakhstan, roughly 200 km east of Almaty. The best time to go is spring or autumn, when you can walk the Valley of Castles down to the Charyn River without the summer heat. Plan on a full day from Almaty. The park opens 9am–6pm, but hours shift with the season, so check before you set off.
 faq:
-  - q: "How do I get to Charyn Canyon from Almaty?"
-    a: "Hire a driver, join a tour or drive yourself. There's no practical public transport. The road runs east via Shelek, takes roughly three to four hours each way, and ends with a rougher stretch near the park."
-  - q: "How long should I spend at Charyn Canyon?"
-    a: "Allow about three hours for the Valley of Castles walk down to the Charyn River and back. With the drive, a visit from Almaty takes a full day. Add a second day for Black Canyon, Moon Canyon or Kolsai and Kaindy lakes."
-  - q: "What is the best time of year to visit?"
-    a: "April–May and September–October. Summer heat on the shadeless canyon floor makes the climb back out hard, and in winter the track can be icy."
-  - q: "What are the opening hours?"
-    a: "The park is currently open 9am–6pm daily, but hours change with the season and can differ on holidays. Check with the national park or your tour operator before you travel."
-  - q: "Is the Valley of Castles walk difficult?"
-    a: "The descent of about two to three kilometres is gentle. The return is a steady uphill on loose ground with little shade. Bring plenty of water, a hat and shoes with good grip."
+  - q: How do I get to Charyn Canyon from Almaty?
+    a: Hire a driver, join a tour or drive yourself. There's no practical public transport. The road runs east via Shelek, takes roughly three to four hours each way, and ends with a rougher stretch near the park.
+  - q: How long should I spend at Charyn Canyon?
+    a: Allow about three hours for the Valley of Castles walk down to the Charyn River and back. With the drive, a visit from Almaty takes a full day. Add a second day for Black Canyon, Moon Canyon or Kolsai and Kaindy lakes.
+  - q: What is the best time of year to visit?
+    a: April–May and September–October. Summer heat on the shadeless canyon floor makes the climb back out hard, and in winter the track can be icy.
+  - q: What are the opening hours?
+    a: The park is open 9am–6pm daily, but hours change with the season and can differ on holidays. Check with the national park or your tour operator before you travel.
+  - q: Is the Valley of Castles walk difficult?
+    a: The descent of about two to three kilometres is gentle. The return is a steady uphill on loose ground with little shade. Bring plenty of water, a hat and shoes with good grip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-26'
@@ -91,7 +91,7 @@ Organised day tours leave Almaty early and often bundle Charyn with other stops.
 
 ## Timing around the gate hours
 
-The park is currently open 9am–6pm every day of the week. A day trip from Almaty can eat seven hours of that in driving alone. A protected-area schedule like this shifts through the year and can close for holidays, so confirm this month's hours with the national park or your tour operator.
+The park is open 9am–6pm every day of the week. A day trip from Almaty can eat seven hours of that in driving alone. A protected-area schedule like this shifts through the year and can close for holidays, so confirm this month's hours with the national park or your tour operator.
 
 Arriving right at opening needs either a pre-dawn start from Almaty or a night nearby. It pays off. Morning light lands on the eastern faces of the castles, and you do the hard climb out before midday. Day-trip vans from the city tend to reach the rim later in the morning, so an early start also usually puts you ahead of them.
 

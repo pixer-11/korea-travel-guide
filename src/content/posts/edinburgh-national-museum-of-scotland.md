@@ -56,36 +56,18 @@ place:
 tags:
   - edinburgh
   - museum
-quickAnswer: >-
-  The National Museum of Scotland sits on Chambers Street in Edinburgh's Old
-  Town, a short walk from the Royal Mile, and general admission is free. Arrive
-  at 10am: 10am–11am is the quietest hour every day, and weekends get crowded
-  from 12pm to 4pm. Allow two to three hours. It currently opens 10am–5pm, but
-  check the official site before you go.
+quickAnswer: 'The National Museum of Scotland sits on Chambers Street in Edinburgh''s Old Town, a short walk from the Royal Mile, and general admission is free. Arrive at 10am: 10am–11am is the quietest hour every day, and weekends get crowded from 12pm to 4pm. Allow two to three hours. It opens 10am–5pm, but check the official site before you go.'
 faq:
   - q: When is the quietest time to visit the National Museum of Scotland?
-    a: >-
-      10am–11am is the quietest hour on weekdays and on weekends. Weekends are
-      busiest between 12pm and 4pm, so arrive at opening if you can.
+    a: 10am–11am is the quietest hour on weekdays and on weekends. Weekends are busiest between 12pm and 4pm, so arrive at opening if you can.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours for the highlights, such as Dolly the sheep, the
-      Lewis Chessmen and the Grand Gallery. Covering every floor properly takes
-      most of a day.
+    a: Allow two to three hours for the highlights, such as Dolly the sheep, the Lewis Chessmen and the Grand Gallery. Covering every floor properly takes most of a day.
   - q: How do I get there from Edinburgh Waverley?
-    a: >-
-      It's roughly a 15-minute walk uphill through the Old Town to Chambers
-      Street (EH1 1JF). Lothian buses also stop nearby on South Bridge and
-      George IV Bridge.
+    a: It's roughly a 15-minute walk uphill through the Old Town to Chambers Street (EH1 1JF). Lothian buses also stop nearby on South Bridge and George IV Bridge.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 10am–5pm every day. Hours can change around
-      holidays, so check the official website before your visit.
+    a: It opens 10am–5pm every day. Hours can change around holidays, so check the official website before your visit.
   - q: What is nearby?
-    a: >-
-      Greyfriars Bobby and Greyfriars Kirkyard are around the corner. The Royal
-      Mile is a few minutes north, and the Grassmarket is just downhill below
-      Edinburgh Castle.
+    a: Greyfriars Bobby and Greyfriars Kirkyard are around the corner. The Royal Mile is a few minutes north, and the Grassmarket is just downhill below Edinburgh Castle.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-12'
@@ -117,7 +99,7 @@ This is one of Edinburgh's most visited attractions, so when you arrive matters 
 - Go to the far galleries first, the top-floor Scottish history or the natural history wing, and leave the Grand Gallery for the end.
 - There are donation boxes near the entrances. Giving is optional and most people pay by card at the contactless points.
 - Ask at the front desk about the rooftop terrace. When it's open, it looks out over the Old Town rooftops to Edinburgh Castle.
-- At the moment the museum opens 10am–5pm every day of the week. Hours can change around holidays, so check the official site that week.
+- The museum opens 10am–5pm every day of the week. Hours can change around holidays, so check the official site that week.
 
 If you come after lunch on a Saturday, start upstairs. The crowds tend to stay on the lower floors.
 

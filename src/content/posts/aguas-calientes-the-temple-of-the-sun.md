@@ -37,18 +37,18 @@ place:
 tags:
   - "aguas calientes"
   - "historic site"
-quickAnswer: "The Temple of the Sun, also called the Torreón, sits inside the Machu Picchu citadel above Aguas Calientes. It is the only curved building in the city, and its east window is linked with the June solstice sunrise. You reach it on a timed Machu Picchu ticket by bus or on foot from Aguas Calientes. Google currently lists its hours as 7:00 AM to 5:00 PM, so check that your ticket's circuit passes it before you book."
+quickAnswer: The Temple of the Sun, also called the Torreón, sits inside the Machu Picchu citadel above Aguas Calientes. It is the only curved building in the city, and its east window is linked with the June solstice sunrise. You reach it on a timed Machu Picchu ticket by bus or on foot from Aguas Calientes. Google lists its hours as 7:00 AM to 5:00 PM, so check that your ticket's circuit passes it before you book.
 faq:
-  - q: "Where exactly is the Temple of the Sun?"
-    a: "It is inside the Machu Picchu citadel, in the lower urban sector next to the Royal Residence, uphill from Aguas Calientes. It is also called the Torreón."
-  - q: "Can I go inside the Temple of the Sun?"
-    a: "No. The inner chamber is closed. You see the curved wall, the windows and the carved boulder from the path above. Check that your ticket's circuit passes close to it."
-  - q: "How do I get there from Aguas Calientes?"
-    a: "Take the shuttle bus up the Hiram Bingham road, roughly 25 minutes, or climb the stone stairs from Puente Ruinas, around an hour and a half. You need a timed Machu Picchu ticket and your passport."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 7:00 AM to 5:00 PM. Machu Picchu's hours and circuit times change through the year, so check the official site before you go."
-  - q: "Can I see the solstice sunrise in the window?"
-    a: "Probably not. The alignment happens at sunrise around the June solstice, entry is timed and the chamber is closed. Ask your guide to show you which window and which rock edge line up."
+  - q: Where exactly is the Temple of the Sun?
+    a: It is inside the Machu Picchu citadel, in the lower urban sector next to the Royal Residence, uphill from Aguas Calientes. It is also called the Torreón.
+  - q: Can I go inside the Temple of the Sun?
+    a: No. The inner chamber is closed. You see the curved wall, the windows and the carved boulder from the path above. Check that your ticket's circuit passes close to it.
+  - q: How do I get there from Aguas Calientes?
+    a: Take the shuttle bus up the Hiram Bingham road, roughly 25 minutes, or climb the stone stairs from Puente Ruinas, around an hour and a half. You need a timed Machu Picchu ticket and your passport.
+  - q: What are the opening hours?
+    a: Google lists 7:00 AM to 5:00 PM. Machu Picchu's hours and circuit times change through the year, so check the official site before you go.
+  - q: Can I see the solstice sunrise in the window?
+    a: Probably not. The alignment happens at sunrise around the June solstice, entry is timed and the chamber is closed. Ask your guide to show you which window and which rock edge line up.
 aiGenerated: true
 draft: false
 ---
@@ -116,6 +116,6 @@ Most of the citadel's best stonework is a short walk from the curve. Spend 10–
 
 ## Timing the climb
 
-Google currently lists the temple's hours as **7:00 AM to 5:00 PM**. At sites like Machu Picchu, hours and circuit times change through the year, so check the official site for this month's schedule.
+Google lists the temple's hours as **7:00 AM to 5:00 PM**. At sites like Machu Picchu, hours and circuit times change through the year, so check the official site for this month's schedule.
 
 Earlier entry slots make sense for practical reasons. The bus queue is shorter, the stone is cooler and the guides are fresh. Afternoon light coming across the gorge also sharpens the edges of the masonry. A full visit to the citadel takes two to four hours, depending on your circuit. Leave enough time for the bus down and the train you've booked out of Aguas Calientes.

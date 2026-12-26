@@ -52,7 +52,7 @@ place:
 tags:
   - "florence"
   - "night view"
-quickAnswer: "Giotto's Bell Tower stands on Piazza del Duomo in central Florence, right beside the cathedral, and its climb of 414 steps (no lift) ends on a terrace almost level with Brunelleschi's dome. At the moment it opens 8:15am–6:45pm, and the quietest weekend window is usually 9am–10am. Avoid 10am–11am and 3pm–6pm on weekends, when the stairwell is at its most crowded."
+quickAnswer: Giotto's Bell Tower stands on Piazza del Duomo in central Florence, right beside the cathedral, and its climb of 414 steps (no lift) ends on a terrace almost level with Brunelleschi's dome. It opens 8:15am–6:45pm, and the quietest weekend window is usually 9am–10am. Avoid 10am–11am and 3pm–6pm on weekends, when the stairwell is at its most crowded.
 faq:
   - q: "When is the quietest time to climb Giotto's Bell Tower?"
     a: "On weekends, 9am–10am is usually the calmest window. Avoid 10am–11am and 3pm–6pm on weekends, when the staircase and terrace are busiest. There's no reliable weekday pattern, but arriving soon after the 8:15am opening is a safe choice."
@@ -101,7 +101,7 @@ The top terrace is enclosed by a protective mesh fence. Photographers usually pu
 
 ## Timing the climb on Piazza del Duomo
 
-The square is crowded from morning to evening, and the tower's staircase backs up quickly. It's one of the most-climbed monuments in Florence. At the moment the doors open at 8:15am and close at 6:45pm. These hours change with the season and on some holidays, so check the official Duomo site for this month's times.
+The square is crowded from morning to evening, and the tower's staircase backs up quickly. It's one of the most-climbed monuments in Florence. The doors open at 8:15am and close at 6:45pm. These hours change with the season and on some holidays, so check the official Duomo site for this month's times.
 
 On weekends, the quietest stretch is usually 9am–10am. Try not to arrive between 10am and 11am, or between 3pm and 6pm. That's when the stairwell slows to a shuffle and the terrace gets crowded with people waiting at the fence. Arriving soon after opening is the safest bet on any day.
 

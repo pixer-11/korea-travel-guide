@@ -46,41 +46,18 @@ place:
 tags:
   - montreal
   - Mount Royal Park
-quickAnswer: >-
-  Kondiaronk Belvedere is the wide stone terrace in front of the Mount Royal
-  Chalet in Montreal, looking straight down onto downtown and out to the St.
-  Lawrence River. Reach it by the staircase at the top of Peel Street, by the
-  gentler Olmsted Road trail, or by bus 11 and a short walk. It currently opens
-  6am to midnight, and an early-morning visit is the easiest way to get the
-  railing without a crowd.
+quickAnswer: Kondiaronk Belvedere is the wide stone terrace in front of the Mount Royal Chalet in Montreal, looking straight down onto downtown and out to the St. Lawrence River. Reach it by the staircase at the top of Peel Street, by the gentler Olmsted Road trail, or by bus 11 and a short walk. It opens 6am to midnight, and an early-morning visit is the easiest way to get the railing without a crowd.
 faq:
   - q: How do I get to Kondiaronk Belvedere from downtown Montreal?
-    a: >-
-      Walk from Peel station (Green Line) up Rue Peel past Avenue des Pins to
-      the staircase. It takes roughly 20–30 minutes uphill. For less climbing,
-      take bus 11 from Mont-Royal station (Orange Line) to the Beaver Lake area
-      and walk about 15–20 minutes through the park.
+    a: Walk from Peel station (Green Line) up Rue Peel past Avenue des Pins to the staircase. It takes roughly 20–30 minutes uphill. For less climbing, take bus 11 from Mont-Royal station (Orange Line) to the Beaver Lake area and walk about 15–20 minutes through the park.
   - q: What are the opening hours?
-    a: >-
-      At the moment it is listed as open 6am to midnight every day. Mount Royal
-      Park hours can change through the year, so check the official City of
-      Montréal or Les amis de la montagne site before a late visit.
+    a: It is listed as open 6am to midnight every day. Mount Royal Park hours can change through the year, so check the official City of Montréal or Les amis de la montagne site before a late visit.
   - q: When is the best time to visit?
-    a: >-
-      There's no crowd forecast for the terrace. Arriving soon after the
-      6am opening on a weekday is your best chance of a quiet railing. Fall
-      colours peak around late September and October, and the city lights come
-      on after dusk.
+    a: There's no crowd forecast for the terrace. Arriving soon after the 6am opening on a weekday is your best chance of a quiet railing. Fall colours peak around late September and October, and the city lights come on after dusk.
   - q: How long should I plan for?
-    a: >-
-      Plan 1.5–2 hours for the walk up from downtown, time on the terrace and
-      the walk back. Add an hour if you include the Mount Royal Cross or Beaver
-      Lake.
+    a: Plan 1.5–2 hours for the walk up from downtown, time on the terrace and the walk back. Add an hour if you include the Mount Royal Cross or Beaver Lake.
   - q: Is there parking near the belvedere?
-    a: >-
-      Yes, there are paid lots near Beaver Lake and Maison Smith off Voie
-      Camillien-Houde and Chemin Remembrance. Rates are posted at the pay
-      stations, and it's a short forest walk from either lot to the terrace.
+    a: Yes, there are paid lots near Beaver Lake and Maison Smith off Voie Camillien-Houde and Chemin Remembrance. Rates are posted at the pay stations, and it's a short forest walk from either lot to the terrace.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-22'
@@ -125,6 +102,6 @@ Winter strips the trees bare and opens up the sightlines. Packed snow makes the 
 
 ## When the lights come on
 
-The park currently stays open until midnight, so you can watch the downtown towers light up after dusk. Hours on Mount Royal can shift through the year, and the official Les amis de la montagne and City of Montréal sites carry the current schedule.
+The park stays open until midnight, so you can watch the downtown towers light up after dusk. Hours on Mount Royal can shift through the year, and the official Les amis de la montagne and City of Montréal sites carry the current schedule.
 
 After dark, use the lit Olmsted Road or the main paths rather than the narrow trails, and bring a phone torch for the forest stretches. Coming down the Peel stairs at night lands you back in the downtown streets.

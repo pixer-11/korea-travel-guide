@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mtskheta-svetitskhoveli-cathedral
-srcHash: '280c2774fba2'
+srcHash: '0b1664e4d83f'
 title: 'Catedral de Svetitskhoveli: guía de viaje de Mtsjeta (4.8★)'
 description: 'En el casco antiguo de Mtsjeta, la antigua capital de Georgia, a unos 20 km al norte de Tiflis, se alza la catedral de Svetitskhoveli. Valoración de 4.8★ (15,704 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el casco antiguo de Mtsjeta, la antigua capital de Georgia, a unos 20 km al norte de Tiflis, se alza la catedral de Svetitskhoveli. Este templo ortodoxo del siglo XI sigue celebrando oficios. Actualmente abre casi todos los días de 8am a 7pm, aunque los lunes abre a las 9am y los sábados cierra antes, a las 4:45pm. Conviene llevar hombros y rodillas cubiertos (las mujeres, además, un pañuelo para la cabeza). Calcule aproximadamente una hora para la visita, o media jornada si incluye también el monasterio de Jvari.
+quickAnswer: En el casco antiguo de Mtsjeta, la antigua capital de Georgia, a unos 20 km al norte de Tiflis, se alza la catedral de Svetitskhoveli. Este templo ortodoxo del siglo XI sigue celebrando oficios. Abre casi todos los días de 8am a 7pm, aunque los lunes abre a las 9am y los sábados cierra antes, a las 4:45pm. Conviene llevar hombros y rodillas cubiertos (las mujeres, además, un pañuelo para la cabeza). Calcule aproximadamente una hora para la visita, o media jornada si incluye también el monasterio de Jvari.
 faq:
   - q: ¿Cómo se llega a la catedral de Svetitskhoveli desde Tiflis?
     a: Tome una marshrutka (microbús) en la estación de autobuses de Didube, junto a la estación de metro de Didube, en la Línea 1. Salen con frecuencia y tardan una media hora en llegar a Mtsjeta; desde la parada hasta la catedral hay un corto paseo. Un taxi o un vehículo de Bolt resulta más rápido para ir puerta a puerta.
   - q: ¿Cuál es el horario y hay algún día distinto?
-    a: Actualmente abre a las 8am de martes a domingo y a las 9am los lunes. Cierra a las 7pm todos los días salvo el sábado, cuando lo hace a las 4:45pm. El horario puede variar con motivo de oficios y festividades, así que compruébelo ese mismo día si piensa llegar tarde.
+    a: Abre a las 8am de martes a domingo y a las 9am los lunes. Cierra a las 7pm todos los días salvo el sábado, cuando lo hace a las 4:45pm. El horario puede variar con motivo de oficios y festividades, así que compruébelo ese mismo día si piensa llegar tarde.
   - q: ¿Qué ropa debo llevar?
     a: Hay que llevar hombros y rodillas cubiertos. Las mujeres deben vestir falda y cubrirse el cabello; los hombres, pantalón largo. En la entrada suele haber chales disponibles, pero si lleva su propio pañuelo evitará esperas.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -54,7 +54,7 @@ Si coincide con un oficio, sitúese al fondo o en los laterales y guarde la cám
 
 ## Los sábados cierra antes
 
-Compruebe el día antes de ir. Actualmente la catedral abre a las 8am de martes a domingo y a las 9am los lunes. Cierra a las 7pm todos los días salvo el sábado, cuando las puertas se cierran a las 4:45pm.
+Compruebe el día antes de ir. La catedral abre a las 8am de martes a domingo y a las 9am los lunes. Cierra a las 7pm todos los días salvo el sábado, cuando las puertas se cierran a las 4:45pm.
 
 Ese cierre temprano del sábado sorprende a muchos excursionistas que llegan tarde después de visitar Jvari o de comer en el pueblo. Además, el horario puede variar con motivo de festividades y oficios, por lo que conviene confirmarlo ese mismo día si piensa llegar tarde.
 

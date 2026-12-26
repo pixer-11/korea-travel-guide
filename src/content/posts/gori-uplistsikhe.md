@@ -40,18 +40,18 @@ place:
 tags:
   - "gori"
   - "Uplistsikhe"
-quickAnswer: "Uplistsikhe is a rock-cut cave town above the Mtkvari River, roughly 10–15 km east of Gori, Georgia, and one of the country's best-known archaeological sites. At the moment it opens 10am–7pm daily, but hours shift with the season, so check the official site before you go. Plan on 1.5–2 hours on the rock, and arrive near opening to get ahead of the Tbilisi tour vans."
+quickAnswer: Uplistsikhe is a rock-cut cave town above the Mtkvari River, roughly 10–15 km east of Gori, Georgia, and one of the country's best-known archaeological sites. It opens 10am–7pm daily, but hours shift with the season, so check the official site before you go. Plan on 1.5–2 hours on the rock, and arrive near opening to get ahead of the Tbilisi tour vans.
 faq:
-  - q: "How do I get to Uplistsikhe from Gori?"
-    a: "Take a taxi from Gori. The site is roughly 10–15 km east, near the village of Kvakhvreli. Arrange a waiting time or return trip with the driver, because taxis don't wait at the site."
-  - q: "Can I visit Uplistsikhe as a day trip from Tbilisi?"
-    a: "Yes. Take a marshrutka from Didube bus station to Gori, then a taxi. You can also drive about an hour or more, or join a tour that combines Uplistsikhe with Gori and Mtskheta."
-  - q: "How long should I spend at Uplistsikhe?"
-    a: "Allow 1.5–2 hours to climb the main path, see Queen Tamar's Hall and the Prince's Church, and walk down the tunnel to the river. Add more time for the visitor centre."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am–7pm every day. Hours change through the year and on some holidays, so check the official site for this month's times."
-  - q: "When is the best time to visit?"
-    a: "Arrive right at the 10am opening or come in late afternoon. Both usually miss the Tbilisi tour groups. Avoid wet days if you can, because the polished sandstone gets slippery."
+  - q: How do I get to Uplistsikhe from Gori?
+    a: Take a taxi from Gori. The site is roughly 10–15 km east, near the village of Kvakhvreli. Arrange a waiting time or return trip with the driver, because taxis don't wait at the site.
+  - q: Can I visit Uplistsikhe as a day trip from Tbilisi?
+    a: Yes. Take a marshrutka from Didube bus station to Gori, then a taxi. You can also drive about an hour or more, or join a tour that combines Uplistsikhe with Gori and Mtskheta.
+  - q: How long should I spend at Uplistsikhe?
+    a: Allow 1.5–2 hours to climb the main path, see Queen Tamar's Hall and the Prince's Church, and walk down the tunnel to the river. Add more time for the visitor centre.
+  - q: What are the opening hours?
+    a: It opens 10am–7pm every day. Hours change through the year and on some holidays, so check the official site for this month's times.
+  - q: When is the best time to visit?
+    a: Arrive right at the 10am opening or come in late afternoon. Both usually miss the Tbilisi tour groups. Avoid wet days if you can, because the polished sandstone gets slippery.
 aiGenerated: true
 draft: false
 ---

@@ -39,42 +39,18 @@ place:
 tags:
   - ollantaytambo
   - historic site
-quickAnswer: >-
-  The Templo del sol sits at the top of the Inca terraces of the Ollantaytambo
-  archaeological site in Peru's Sacred Valley, a short walk from the town's main
-  plaza. Its best-known feature is a wall of six huge pink stone monoliths. At
-  the moment the site opens 8:00 AM to 5:00 PM, but hours change through the
-  year. Arriving at opening usually puts you at the top before the day tours
-  from Cusco come in.
+quickAnswer: The Templo del sol sits at the top of the Inca terraces of the Ollantaytambo archaeological site in Peru's Sacred Valley, a short walk from the town's main plaza. Its best-known feature is a wall of six huge pink stone monoliths. The site opens 8:00 AM to 5:00 PM, but hours change through the year. Arriving at opening usually puts you at the top before the day tours from Cusco come in.
 faq:
   - q: What are the opening hours of the Templo del sol in Ollantaytambo?
-    a: >-
-      At the moment the archaeological site is listed as open 8:00 AM to 5:00
-      PM. Archaeological sites in the Cusco region change hours through the year
-      and on some holidays, so check the official site or ask at the gate before
-      you go.
+    a: The archaeological site is listed as open 8:00 AM to 5:00 PM. Archaeological sites in the Cusco region change hours through the year and on some holidays, so check the official site or ask at the gate before you go.
   - q: How long does it take to visit the Temple of the Sun?
-    a: >-
-      Allow two to three hours for the whole site. The climb up the terraces to
-      the temple takes about 20–30 minutes at a steady pace, and the altitude of
-      roughly 2,800 metres slows most people down.
+    a: Allow two to three hours for the whole site. The climb up the terraces to the temple takes about 20–30 minutes at a steady pace, and the altitude of roughly 2,800 metres slows most people down.
   - q: Do I need a special ticket?
-    a: >-
-      Ollantaytambo is included in the Boleto Turístico del Cusco, the combined
-      tourist ticket for Cusco and Sacred Valley sites. Current prices and
-      circuit options are posted at the ticket office and on the official site.
+    a: Ollantaytambo is included in the Boleto Turístico del Cusco, the combined tourist ticket for Cusco and Sacred Valley sites. Current prices and circuit options are posted at the ticket office and on the official site.
   - q: When is the best time to visit?
-    a: >-
-      Early morning, right at the current 8:00 AM opening, usually beats the day
-      tours from Cusco and gives you morning light over the valley. If you want
-      to tie your visit to the solstice alignments, Inca ceremony was most
-      closely linked to the June solstice.
+    a: Early morning, right at the current 8:00 AM opening, usually beats the day tours from Cusco and gives you morning light over the valley. If you want to tie your visit to the solstice alignments, Inca ceremony was most closely linked to the June solstice.
   - q: What else is nearby?
-    a: >-
-      You can see the Kachiqhata quarry, where the pink stone came from, across
-      the river. The Pinkuylluna storehouses are on the opposite hillside, and
-      the Inca street grid of Ollantaytambo town is a short walk away.
-      Ollantaytambo station has trains to Aguas Calientes for Machu Picchu.
+    a: You can see the Kachiqhata quarry, where the pink stone came from, across the river. The Pinkuylluna storehouses are on the opposite hillside, and the Inca street grid of Ollantaytambo town is a short walk away. Ollantaytambo station has trains to Aguas Calientes for Machu Picchu.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-26'
@@ -122,7 +98,7 @@ Day tours from Cusco usually pass through Ollantaytambo as one stop in a long lo
 How entry works:
 
 - **Tickets:** Ollantaytambo is included in the Boleto Turístico del Cusco, the combined tourist ticket for Cusco and Sacred Valley sites. Check current prices and which circuits include it at the ticket office or the official site.
-- **Hours:** right now the site is listed as open 8:00 AM to 5:00 PM. Archaeological sites here change hours with the season and on some holidays, so confirm on the day.
+- **Hours:** the site is listed as open 8:00 AM to 5:00 PM. Archaeological sites here change hours with the season and on some holidays, so confirm on the day.
 - **Guides:** licensed guides usually wait near the entrance. Agree on the fee and the length of the tour before you start walking.
 - **On the stones:** don't climb on the walls or the loose blocks, and stick to the marked paths. Staff will call you back if you step over the ropes.
 

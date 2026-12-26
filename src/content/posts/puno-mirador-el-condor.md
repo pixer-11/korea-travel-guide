@@ -58,18 +58,18 @@ place:
 tags:
   - "puno"
   - "night view"
-quickAnswer: "Mirador El Condor sits above Puno at kilómetro 6 on the road to Laraqueri, with a wide view over the city and the Bay of Puno on Lake Titicaca. Google currently lists it as open 24 hours. It is usually calmest on weekdays between 9am and 1pm, so avoid weekend evenings from 7pm to 11pm, when it is busiest."
+quickAnswer: Mirador El Condor sits above Puno at kilómetro 6 on the road to Laraqueri, with a wide view over the city and the Bay of Puno on Lake Titicaca. Google lists it as open 24 hours. It is usually calmest on weekdays between 9am and 1pm, so avoid weekend evenings from 7pm to 11pm, when it is busiest.
 faq:
-  - q: "When is the quietest time to visit Mirador El Condor?"
-    a: "Weekdays between 9am and 1pm are usually the calmest. Try to avoid weekend evenings from 7pm to 11pm, when it is typically busiest."
-  - q: "How do I get to Mirador El Condor from central Puno?"
-    a: "A taxi is easiest. Give the driver the address kilómetro 6, carretera a Laraqueri, agree on the fare before you set off, and ask them to wait. Puno has more than one condor-themed viewpoint, so the exact address matters."
-  - q: "Is it open at night?"
-    a: "Google currently lists it as open 24 hours, and weekend evenings are its busiest time because of the city lights. Go by taxi after dark and wear warm clothing, because temperatures at this altitude can drop below freezing."
-  - q: "How long should I spend there?"
-    a: "Thirty to forty-five minutes is enough for the view and photos. It fits easily into a half day alongside a boat trip to the Uros floating islands."
-  - q: "Will the altitude be a problem?"
-    a: "The viewpoint is higher than Puno, which already sits at roughly 3,800 metres. If you've just arrived, move slowly, drink water and give yourself a day to acclimatise first."
+  - q: When is the quietest time to visit Mirador El Condor?
+    a: Weekdays between 9am and 1pm are usually the calmest. Try to avoid weekend evenings from 7pm to 11pm, when it is typically busiest.
+  - q: How do I get to Mirador El Condor from central Puno?
+    a: A taxi is easiest. Give the driver the address kilómetro 6, carretera a Laraqueri, agree on the fare before you set off, and ask them to wait. Puno has more than one condor-themed viewpoint, so the exact address matters.
+  - q: Is it open at night?
+    a: Google lists it as open 24 hours, and weekend evenings are its busiest time because of the city lights. Go by taxi after dark and wear warm clothing, because temperatures at this altitude can drop below freezing.
+  - q: How long should I spend there?
+    a: Thirty to forty-five minutes is enough for the view and photos. It fits easily into a half day alongside a boat trip to the Uros floating islands.
+  - q: Will the altitude be a problem?
+    a: The viewpoint is higher than Puno, which already sits at roughly 3,800 metres. If you've just arrived, move slowly, drink water and give yourself a day to acclimatise first.
 aiGenerated: true
 draft: false
 ---
@@ -92,7 +92,7 @@ Combine it with a morning on the Uros floating islands. Boats leave from the por
 
 ## Picking your hour
 
-Google currently lists the viewpoint as open 24 hours. The two times of day show you different things.
+Google lists the viewpoint as open 24 hours. The two times of day show you different things.
 
 - **Weekday mornings, 9am–1pm:** usually the quietest window. Morning light falls evenly on the bay, and you can see the reed beds around the Uros.
 - **Weekend evenings, 7pm–11pm:** usually the busiest stretch, and the time to avoid if you want space at the railing. People come up for the lights of the city curving around the bay.

@@ -1,6 +1,6 @@
 ---
 title: "Eumundi Markets: Sunshine Coast Travel Guide (4.5★)"
-description: Eumundi Markets runs on Memorial Drive in Eumundi, the Sunshine Coast hinterland town about 20 minutes inland from Noosa, and it currently trades only on Wednesdays and Saturdays, 7:30am–2pm. 4.5★ (12,595 reviews). What visitors say, hours, and tips.
+description: Eumundi Markets runs on Memorial Drive in Eumundi, the Sunshine Coast hinterland town about 20 minutes inland from Noosa, and it trades only on Wednesdays and Saturdays, 7:30am–2pm. 4.5★ (12,595 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Sunshine Coast"
 category: "hidden-gem"
@@ -47,18 +47,18 @@ place:
 tags:
   - "sunshine coast"
   - "local market"
-quickAnswer: "Eumundi Markets runs on Memorial Drive in Eumundi, the Sunshine Coast hinterland town about 20 minutes inland from Noosa, and it currently trades only on Wednesdays and Saturdays, 7:30am–2pm. Saturday is busiest from 8am to 2pm, so on that day the only time before the peak is the first half hour after opening. Plan on two to three hours."
+quickAnswer: Eumundi Markets runs on Memorial Drive in Eumundi, the Sunshine Coast hinterland town about 20 minutes inland from Noosa, and it trades only on Wednesdays and Saturdays, 7:30am–2pm. Saturday is busiest from 8am to 2pm, so on that day the only time before the peak is the first half hour after opening. Plan on two to three hours.
 faq:
-  - q: "What days is Eumundi Markets open?"
-    a: "It currently trades on Wednesday and Saturday, 7:30am–2pm, and is closed the other five days. Check the official site before going, as holidays can change the schedule."
-  - q: "When is the quietest time to visit?"
-    a: "The forecast shows no quiet window. Saturday is busiest from 8am to 2pm, so on that day arrive at 7:30am opening. Wednesday is the alternative if your dates are flexible."
-  - q: "How do I get to Eumundi Markets from Noosa?"
-    a: "Drive inland about 20 minutes to Eumundi, just off the Bruce Highway. Paid parking surrounds the site on market days. Eumundi also has a train station, but services are infrequent."
-  - q: "How long should I spend at the market?"
-    a: "Allow two to three hours to walk every lane and eat. Arrive well before the 2pm close, as some stalls pack up earlier."
-  - q: "What is there to do nearby?"
-    a: "The Ginger Factory at Yandina is a short drive south, Cooroy and Pomona lie to the north, and Noosa's beaches are about 20 minutes away for the afternoon."
+  - q: What days is Eumundi Markets open?
+    a: It trades on Wednesday and Saturday, 7:30am–2pm, and is closed the other five days. Check the official site before going, as holidays can change the schedule.
+  - q: When is the quietest time to visit?
+    a: The forecast shows no quiet window. Saturday is busiest from 8am to 2pm, so on that day arrive at 7:30am opening. Wednesday is the alternative if your dates are flexible.
+  - q: How do I get to Eumundi Markets from Noosa?
+    a: Drive inland about 20 minutes to Eumundi, just off the Bruce Highway. Paid parking surrounds the site on market days. Eumundi also has a train station, but services are infrequent.
+  - q: How long should I spend at the market?
+    a: Allow two to three hours to walk every lane and eat. Arrive well before the 2pm close, as some stalls pack up earlier.
+  - q: What is there to do nearby?
+    a: The Ginger Factory at Yandina is a short drive south, Cooroy and Pomona lie to the north, and Noosa's beaches are about 20 minutes away for the afternoon.
 aiGenerated: true
 draft: false
 ---
@@ -78,7 +78,7 @@ Street food runs through the whole site, so breakfast and an early lunch both ha
 
 ## Timing it around the crowds
 
-Opening hours are short. At the moment the gates open at 7:30am on Wednesday and Saturday and stalls pack down at 2pm. Every other day the site is closed. Check the market's official site before you drive up, because public holidays and seasonal changes can move things.
+Opening hours are short. The gates open at 7:30am on Wednesday and Saturday and stalls pack down at 2pm. Every other day the site is closed. Check the market's official site before you drive up, because public holidays and seasonal changes can move things.
 
 Saturday is the big day. Typical foot traffic puts the weekend peak at 8am–2pm, which covers almost the whole trading day. If Saturday is your only option, get there at 7:30am and work the lanes before 8am.
 

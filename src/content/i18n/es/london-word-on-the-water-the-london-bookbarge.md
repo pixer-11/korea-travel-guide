@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: london-word-on-the-water-the-london-bookbarge
-srcHash: '0039ffa9fed9'
+srcHash: 'd5f04c2b85e7'
 title: 'Word On The Water - The London Bookbarge: guía de viaje'
 description: Word On The Water - The London Bookbarge es una librería instalada en una barcaza amarrada junto al camino de sirga del Regent's Canal, en King's Cross (London N1C), cerca de Granary Square y a pocos minutos a pie de la estación King's Cross St Pancras. Con una valoración de 4.8★ (1,606 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: Word On The Water - The London Bookbarge es una librería instalada en una barcaza amarrada junto al camino de sirga del Regent's Canal, en King's Cross (London N1C), cerca de Granary Square y a pocos minutos a pie de la estación King's Cross St Pancras. Actualmente abre todos los días de la semana en horario de 12pm–7pm, así que conviene reservarle una tarde. Calcule entre 30 y 45 minutos para curiosear entre los libros y después siga paseando junto al canal.
+quickAnswer: Word On The Water - The London Bookbarge es una librería instalada en una barcaza amarrada junto al camino de sirga del Regent's Canal, en King's Cross (London N1C), cerca de Granary Square y a pocos minutos a pie de la estación King's Cross St Pancras. Abre todos los días de la semana en horario de 12pm–7pm, así que conviene reservarle una tarde. Calcule entre 30 y 45 minutos para curiosear entre los libros y después siga paseando junto al canal.
 faq:
   - q: ¿Cómo se llega a Word On The Water desde la estación de King's Cross?
     a: Al salir de la estación King's Cross St Pancras, suba hacia el norte por King's Boulevard hasta Granary Square, a unos 10 minutos a pie. Desde allí, una amplia escalinata baja hasta el camino de sirga del Regent's Canal, en cuya orilla está amarrada la barcaza (London N1C 4LW).
@@ -66,7 +66,7 @@ Pocas cosas hay más propias de King's Cross que terminar la tarde sentado en la
 
 ## Cuándo ir
 
-Actualmente la librería abre todos los días de la semana, desde las 12pm hasta las 7pm. Por la mañana, por tanto, no merece la pena acercarse: si llega a las 10am, encontrará el barco cerrado por muy apetecible que resulte el paseo. Los horarios de un negocio flotante pueden variar, así que consulte la información más reciente si piensa desplazarse expresamente.
+La librería abre todos los días de la semana, desde las 12pm hasta las 7pm. Por la mañana, por tanto, no merece la pena acercarse: si llega a las 10am, encontrará el barco cerrado por muy apetecible que resulte el paseo. Los horarios de un negocio flotante pueden variar, así que consulte la información más reciente si piensa desplazarse expresamente.
 
 Las tardes de diario suelen ser más tranquilas que los fines de semana. Los sábados y domingos, King's Cross se llena de visitantes que acuden a Coal Drops Yard, y el camino de sirga se anima también. Si no le queda más remedio que ir un sábado, procure llegar poco después del mediodía.
 

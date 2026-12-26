@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-ma-famille
-srcHash: 'bc99f7add34f'
+srcHash: 'b1341e35fa17'
 title: 'Ma Famille: guía de viaje de Astaná (4.6★)'
 description: En Kenesary St 30, dentro del antiguo centro de Astaná en la margen derecha, se encuentra Ma Famille, una cafetería de precio medio muy bien valorada. Abre todos los días de 9am a 10pm.
 quickAnswer: En Kenesary St 30, dentro del antiguo centro de Astaná en la margen derecha, se encuentra Ma Famille, una cafetería de precio medio muy bien valorada. Abre todos los días de 9am a 10pm. Entre semana, los momentos más tranquilos van de 9am a 1pm y de 9pm a 10pm. El fin de semana conviene llegar entre 9am y 10am, ya que de 10am a 9pm el local alcanza su mayor afluencia.
@@ -28,7 +28,7 @@ Sus valoraciones son excelentes de forma constante y, sin embargo, sigue siendo 
 
 ## Cuándo disfrutar del local casi en exclusiva
 
-Su horario es amplio. Ahora mismo, Ma Famille abre todos los días de 9am a 10pm, lo que la convierte en una buena opción tanto para desayunar como para tomar un café a última hora. Dado que el horario puede cambiar, compruebe la ficha del establecimiento si piensa desplazarse expresamente.
+Su horario es amplio. Ma Famille abre todos los días de 9am a 10pm, lo que la convierte en una buena opción tanto para desayunar como para tomar un café a última hora. Dado que el horario puede cambiar, compruebe la ficha del establecimiento si piensa desplazarse expresamente.
 
 Según la previsión de afluencia, se distinguen dos pautas claras:
 

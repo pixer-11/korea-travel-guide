@@ -61,18 +61,18 @@ place:
 tags:
   - "seattle"
   - "bookshop"
-quickAnswer: "Elliott Bay Book Company is a large independent bookstore at 1521 10th Ave in Seattle's Capitol Hill neighbourhood, a short walk from Capitol Hill light rail station. It's currently open 9am–10pm every day. It's calmest on weekdays from 9am to 12pm and on any night from 9pm to 10pm, so skip weekend afternoons between 11am and 8pm."
+quickAnswer: Elliott Bay Book Company is a large independent bookstore at 1521 10th Ave in Seattle's Capitol Hill neighbourhood, a short walk from Capitol Hill light rail station. It's open 9am–10pm every day. It's calmest on weekdays from 9am to 12pm and on any night from 9pm to 10pm, so skip weekend afternoons between 11am and 8pm.
 faq:
-  - q: "When is the quietest time to visit Elliott Bay Book Company?"
-    a: "On weekdays it's usually calmest from 9am to 12pm and from 9pm to 10pm. At weekends the quiet windows are 9am–10am and 9pm–10pm. Avoid weekends between 11am and 8pm, which is the busiest stretch."
-  - q: "How do I get there by public transport?"
-    a: "Take Link light rail to Capitol Hill station. Walk south along Broadway toward Pine Street, then east to 10th Avenue. It's under ten minutes on foot. The First Hill Streetcar along Broadway is another option."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–10pm every day of the week. Check the store's website before you go, as hours can change."
-  - q: "Do I need tickets for author readings?"
-    a: "It depends on the event. The events calendar on the store's website lists each reading and says whether you need to register or buy a ticket. Arrive early for well-known authors."
-  - q: "How long should I spend there?"
-    a: "Allow 45 minutes to an hour for a proper browse across the levels. Allow longer if you're staying for a reading, which usually runs about an hour including questions and the signing."
+  - q: When is the quietest time to visit Elliott Bay Book Company?
+    a: On weekdays it's usually calmest from 9am to 12pm and from 9pm to 10pm. At weekends the quiet windows are 9am–10am and 9pm–10pm. Avoid weekends between 11am and 8pm, which is the busiest stretch.
+  - q: How do I get there by public transport?
+    a: Take Link light rail to Capitol Hill station. Walk south along Broadway toward Pine Street, then east to 10th Avenue. It's under ten minutes on foot. The First Hill Streetcar along Broadway is another option.
+  - q: What are the opening hours?
+    a: It opens 9am–10pm every day of the week. Check the store's website before you go, as hours can change.
+  - q: Do I need tickets for author readings?
+    a: It depends on the event. The events calendar on the store's website lists each reading and says whether you need to register or buy a ticket. Arrive early for well-known authors.
+  - q: How long should I spend there?
+    a: Allow 45 minutes to an hour for a proper browse across the levels. Allow longer if you're staying for a reading, which usually runs about an hour including questions and the signing.
 aiGenerated: true
 draft: false
 ---
@@ -112,7 +112,7 @@ Locals in Seattle have a particular habit here. Photographing a staff pick and t
 
 ## Picking your hour
 
-Right now the store opens 9am–10pm every day. Hours can change, so check the website before a late visit. Your timing makes a big difference. On weekdays it's quietest from 9am to 12pm, and again from 9pm until closing at 10pm.
+The store opens 9am–10pm every day. Hours can change, so check the website before a late visit. Your timing makes a big difference. On weekdays it's quietest from 9am to 12pm, and again from 9pm until closing at 10pm.
 
 Weekends are a different shop. Saturday and Sunday are calm only from 9am to 10am and from 9pm to 10pm. Avoid 11am–8pm, when the aisles fill and the till queue builds.
 

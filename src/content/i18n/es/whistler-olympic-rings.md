@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whistler-olympic-rings
-srcHash: 'f897676300d1'
+srcHash: '73a81e46d42d'
 title: 'Anillos Olímpicos de Whistler: guía de viaje (4.7★)'
 description: Los Anillos Olímpicos de Whistler se encuentran en la plaza olímpica de Whistler (Whistler Olympic Plaza), en 4163 Village Stroll, a poca distancia a pie de las telecabinas Village y Blackcomb. Con 4.7★ (642 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 4163 Village Stroll, dentro de la plaza olímpica de Whistler (Whistler Olympic Plaza), se alzan los Anillos Olímpicos, a pocos pasos de las telecabinas Village y Blackcomb. El lugar está abierto las 24 horas. Los fines de semana hay menos gente de 7am a 8am y de 12pm a 1pm, mientras que de 1pm a 11pm se registra la mayor afluencia. Conviene, por tanto, fotografiarlos temprano o a la hora del almuerzo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar los Anillos Olímpicos de Whistler?
     a: Los fines de semana, la plaza está más tranquila de 7am a 8am y de 12pm a 1pm. Es mejor evitar la franja de 1pm a 11pm del fin de semana, que es la de mayor afluencia y en la que se forman filas para tomar fotos.
   - q: ¿Se pueden ver los Anillos Olímpicos de noche?
-    a: Sí. La escultura se encuentra al aire libre, en la plaza olímpica de Whistler (Whistler Olympic Plaza), y actualmente figura como abierta las 24 horas. No hay vallas ni se necesita entrada.
+    a: Sí. La escultura se encuentra al aire libre, en la plaza olímpica de Whistler (Whistler Olympic Plaza), y figura como abierta las 24 horas. No hay vallas ni se necesita entrada.
   - q: ¿Dónde están exactamente los anillos?
     a: En la plaza olímpica de Whistler (Whistler Olympic Plaza), en 4163 Village Stroll. Se ubican dentro de Whistler Village, una zona exclusivamente peatonal, a pocos minutos a pie de las estaciones base de las telecabinas de Whistler y Blackcomb.
   - q: ¿Dónde puedo estacionar para ver los Anillos Olímpicos?

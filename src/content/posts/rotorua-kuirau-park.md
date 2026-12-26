@@ -123,7 +123,7 @@ To combine both, walk the market first while it is fully set up. Then cross into
 
 From the Rotorua i-SITE on Fenton Street you can walk west along Pukuatua Street in about ten minutes. Eat Streat, the covered dining strip on Tutanekai Street by the lakefront, is a similar walk in the other direction. That makes the park an easy stop before or after a meal. There is roadside parking on the streets around the edges.
 
-Google currently lists the park as open 24 hours, and there is no gate to close. Even so, it is best seen in daylight. Paths beside boiling pools are not where you want to misjudge a step in the dark. Early morning, especially in the cooler months, gives you the thickest steam over the lake.
+Google lists the park as open 24 hours, and there is no gate to close. Even so, it is best seen in daylight. Paths beside boiling pools are not where you want to misjudge a step in the dark. Early morning, especially in the cooler months, gives you the thickest steam over the lake.
 
 ## Pairing it with the rest of Rotorua
 

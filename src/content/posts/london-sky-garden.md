@@ -108,7 +108,7 @@ What that means in practice:
 - **Late evening slot:** the city lit up, and fewer people packed against the windows.
 - **Midday and sunset:** expect people three deep along the south side and a wait for the terrace.
 
-Google currently shows the building open 8am to midnight, and until 1am on Fridays and Saturdays. Those hours cover the bars and restaurants. Public garden times differ and shift through the year, so check this month's schedule on the official site before you book.
+Google shows the building open 8am to midnight, and until 1am on Fridays and Saturdays. Those hours cover the bars and restaurants. Public garden times differ and shift through the year, so check this month's schedule on the official site before you book.
 
 ## Getting to Sky Garden Walk
 

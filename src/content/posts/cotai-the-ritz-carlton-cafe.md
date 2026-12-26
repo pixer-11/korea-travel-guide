@@ -39,16 +39,16 @@ tags:
   - "trendy cafe"
 quickAnswer: The Ritz-Carlton Cafe is the ground-floor restaurant of The Ritz-Carlton Macau, inside the Galaxy Macau resort in Cotai, and it serves from 7am to 10:30pm every day. It gets far less attention than the big-name dining rooms around it, so it works as a calm sit-down meal or a coffee break between Cotai's casinos and shopping malls. Check the hotel's official site for the current menu and to book.
 faq:
-  - q: "Where exactly is The Ritz-Carlton Cafe?"
-    a: "It is on the ground floor of The Ritz-Carlton Macau, which is part of the Galaxy Macau resort on Estrada da Baía de Nossa Senhora da Esperança in Cotai. Inside Galaxy, follow the signs for The Ritz-Carlton."
-  - q: "How do I get there by public transport?"
-    a: "Take the Macau LRT Taipa Line to Cotai West Station, the closest stop for Galaxy Macau. You can also use Galaxy's free shuttle buses from points such as the Taipa Ferry Terminal and Border Gate; check Galaxy's website for current routes."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 7am–10:30pm every day of the week. Hours can change for holidays and events, so check the hotel's official site before you go, and arrive well before closing for a late dinner."
-  - q: "Do I need a reservation?"
-    a: "Booking is a good idea for dinner and weekends, through the hotel's website or Galaxy Macau's dining reservations. Walk-ins are more likely to work at breakfast and in the afternoon."
-  - q: "What else is nearby?"
-    a: "In the Galaxy complex you have the Grand Resort Deck, Broadway Macau and The Promenade shopping arcade. City of Dreams, The Venetian Macao and The Londoner are across the road, and Taipa Village is a short taxi ride north."
+  - q: Where exactly is The Ritz-Carlton Cafe?
+    a: It is on the ground floor of The Ritz-Carlton Macau, which is part of the Galaxy Macau resort on Estrada da Baía de Nossa Senhora da Esperança in Cotai. Inside Galaxy, follow the signs for The Ritz-Carlton.
+  - q: How do I get there by public transport?
+    a: Take the Macau LRT Taipa Line to Cotai West Station, the closest stop for Galaxy Macau. You can also use Galaxy's free shuttle buses from points such as the Taipa Ferry Terminal and Border Gate; check Galaxy's website for current routes.
+  - q: What are the opening hours?
+    a: It opens 7am–10:30pm every day of the week. Hours can change for holidays and events, so check the hotel's official site before you go, and arrive well before closing for a late dinner.
+  - q: Do I need a reservation?
+    a: Booking is a good idea for dinner and weekends, through the hotel's website or Galaxy Macau's dining reservations. Walk-ins are more likely to work at breakfast and in the afternoon.
+  - q: What else is nearby?
+    a: In the Galaxy complex you have the Grand Resort Deck, Broadway Macau and The Promenade shopping arcade. City of Dreams, The Venetian Macao and The Londoner are across the road, and Taipa Village is a short taxi ride north.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -74,7 +74,7 @@ Inside Galaxy, give yourself ten minutes or so of walking. The complex is huge, 
 
 ## Seven in the morning to half past ten at night
 
-The café's hours are wide. At the moment it opens at 7am and closes at 10:30pm, the same every day of the week. That gives it a different job at each end of the day.
+The café's hours are wide. It opens at 7am and closes at 10:30pm, the same every day of the week. That gives it a different job at each end of the day.
 
 - **Early (from 7am):** A proper breakfast before Cotai wakes up. Most of the resort's shops and attractions open much later, so this is the calmest the complex gets.
 - **Midday:** A seated lunch away from the food courts and mall queues.

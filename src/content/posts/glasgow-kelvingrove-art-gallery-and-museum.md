@@ -66,32 +66,15 @@ quickAnswer: >-
   it two to three hours.
 faq:
   - q: When is the quietest time to visit Kelvingrove Art Gallery and Museum?
-    a: >-
-      On weekdays it's calmest between 10am and 12pm and from 4pm to 5pm.
-      Weekend afternoons, from 12pm to 5pm, are the busiest. Note that it
-      currently opens at 11am on Fridays and Sundays.
+    a: On weekdays it's calmest between 10am and 12pm and from 4pm to 5pm. Weekend afternoons, from 12pm to 5pm, are the busiest. Note that it opens at 11am on Fridays and Sundays.
   - q: How do I get to Kelvingrove by public transport?
-    a: >-
-      Take the Glasgow Subway to Kelvinhall, then walk a few minutes east along
-      Argyle Street. Partick station, served by both the Subway and ScotRail, is
-      a slightly longer walk.
+    a: Take the Glasgow Subway to Kelvinhall, then walk a few minutes east along Argyle Street. Partick station, served by both the Subway and ScotRail, is a slightly longer walk.
   - q: How long should I spend at Kelvingrove?
-    a: >-
-      Two to three hours covers the main sights: the Floating Heads, the Dalí,
-      the Spitfire, the Scottish painting galleries and the Mackintosh rooms.
-      Allow longer if you want to catch the lunchtime organ recital or walk in
-      Kelvingrove Park.
+    a: 'Two to three hours covers the main sights: the Floating Heads, the Dalí, the Spitfire, the Scottish painting galleries and the Mackintosh rooms. Allow longer if you want to catch the lunchtime organ recital or walk in Kelvingrove Park.'
   - q: Do I need to book tickets?
-    a: >-
-      No booking is needed for general entry, which is free and has a donation
-      box. Some special exhibitions charge and may be timed; details and prices
-      are on the Glasgow Life website.
+    a: No booking is needed for general entry, which is free and has a donation box. Some special exhibitions charge and may be timed; details and prices are on the Glasgow Life website.
   - q: What is near Kelvingrove Art Gallery and Museum?
-    a: >-
-      Kelvingrove Park is right behind it, and the University of Glasgow and its
-      Hunterian Museum are just up the hill. The Finnieston restaurant strip is
-      on Argyle Street, and the Riverside Museum is a walk down the River
-      Kelvin.
+    a: Kelvingrove Park is right behind it, and the University of Glasgow and its Hunterian Museum are just up the hill. The Finnieston restaurant strip is on Argyle Street, and the Riverside Museum is a walk down the River Kelvin.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-12'
@@ -117,7 +100,7 @@ The collection mixes art and natural history on purpose. Painting galleries sit 
 
 Timing makes a big difference here. The typical foot-traffic is clear: on weekdays it's calmest between 10am and 12pm, and again from 4pm to 5pm. Try not to arrive on a Saturday or Sunday after 12pm, because from then until the 5pm close the halls fill with families and the Dalí room gets crowded.
 
-Watch the opening times. At the moment it opens at 10am Monday to Thursday and on Saturday, but at 11am on Friday and Sunday. That makes a Tuesday or Wednesday at 10am the best slot for an empty Centre Hall. Hours can change around holidays, so check Glasgow Life's official site before you go.
+Watch the opening times. It opens at 10am Monday to Thursday and on Saturday, but at 11am on Friday and Sunday. That makes a Tuesday or Wednesday at 10am the best slot for an empty Centre Hall. Hours can change around holidays, so check Glasgow Life's official site before you go.
 
 ## Moving through Kelvingrove like a regular
 

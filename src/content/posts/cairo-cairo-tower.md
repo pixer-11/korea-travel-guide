@@ -76,28 +76,15 @@ quickAnswer: >-
   it's at its busiest.
 faq:
   - q: How do I get to Cairo Tower by metro?
-    a: >-
-      Take Line 2 to Opera station on Gezira Island, then walk north past the
-      Cairo Opera House. It takes about 10–15 minutes. You can also walk across
-      Qasr al-Nil Bridge from Tahrir Square.
+    a: Take Line 2 to Opera station on Gezira Island, then walk north past the Cairo Opera House. It takes about 10–15 minutes. You can also walk across Qasr al-Nil Bridge from Tahrir Square.
   - q: When is the quietest time to visit Cairo Tower?
-    a: >-
-      The quietest times are usually 9am–11am on weekdays and 9am–12pm on
-      weekends. Avoid weekends between 4pm and 11pm, when it's at its busiest.
+    a: The quietest times are usually 9am–11am on weekdays and 9am–12pm on weekends. Avoid weekends between 4pm and 11pm, when it's at its busiest.
   - q: Can you see the Pyramids from Cairo Tower?
-    a: >-
-      Yes, on clear days. They appear on the western horizon toward Giza. Haze
-      and dust often hide them, and the air tends to be clearer in the cooler
-      months.
+    a: Yes, on clear days. They appear on the western horizon toward Giza. Haze and dust often hide them, and the air tends to be clearer in the cooler months.
   - q: How long should I spend at Cairo Tower?
-    a: >-
-      Allow 45 minutes to an hour for security, the lift and a full circuit of
-      the observation deck. Add more time if you eat at the revolving
-      restaurant.
+    a: Allow 45 minutes to an hour for security, the lift and a full circuit of the observation deck. Add more time if you eat at the revolving restaurant.
   - q: What are Cairo Tower's opening hours?
-    a: >-
-      Google currently lists 9am–11pm, Monday through Sunday. Hours can change
-      on holidays, so check the official listing before a late visit.
+    a: Google lists 9am–11pm, Monday through Sunday. Hours can change on holidays, so check the official listing before a late visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-10'
@@ -134,7 +121,7 @@ Cairo's air decides how much you see. Dust and smog often blur the far horizon. 
 
 The lift line decides how long you wait. The tower is calmest from **9am–11am on weekdays** and **9am–12pm on weekends**. Try not to arrive on a weekend between **4pm and 11pm**. That's when Cairo families come for sunset and the city lights, and the wait for the lift grows long.
 
-Google currently lists 9am–11pm for all seven days. Hours can change for holidays and events, so check the official listing before you go late in the evening.
+Google lists 9am–11pm for all seven days. Hours can change for holidays and events, so check the official listing before you go late in the evening.
 
 ## Ticket window and lift-line etiquette
 

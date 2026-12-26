@@ -96,7 +96,7 @@ Give yourself 90 minutes to two hours. It's compact, but the uneven brick paths 
 
 ## When to go
 
-The fortress keeps steady hours all week, 9am to 6pm, with no weekly closing day currently listed, still, it's worth double-checking locally before you go, since hours can shift around holidays.
+The fortress keeps steady hours all week, 9am to 6pm, with no weekly closing day listed, still, it's worth double-checking locally before you go, since hours can shift around holidays.
 
 Foot-traffic data shows the quietest window is 9am–10am, both on weekdays and weekends. Arrive right at opening for near-empty courtyards and soft light on the clay walls. Weekends get noticeably busier by late afternoon, with 5pm–6pm the peak crush before closing. If you can only come on a Saturday or Sunday, treat that last hour as one to avoid.
 

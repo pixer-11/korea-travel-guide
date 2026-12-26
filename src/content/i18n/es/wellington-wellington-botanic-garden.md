@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-wellington-botanic-garden
-srcHash: '608724c87c4f'
+srcHash: 'f756883e6a68'
 title: 'Jardín Botánico de Wellington: guía de viaje (4.6★)'
 description: En la ladera de Kelburn, entre la estación superior del funicular de Wellington y Thorndon, se extienden las 25 hectáreas del Jardín Botánico de Wellington. Con 4.6★ (10,400 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En la ladera de Kelburn, en Wellington, se extienden las 25 hectáreas del Jardín Botánico, entre la estación superior del funicular (Wellington Cable Car) y el barrio de Thorndon. La franja más tranquila va de 7am–8am, tanto entre semana como en fin de semana. Conviene evitar los fines de semana entre las 10am y las 10pm, cuando suele registrar la mayor afluencia. Lo ideal es subir en funicular y recorrer el jardín cuesta abajo.
@@ -40,7 +40,7 @@ Bajar a pie desde el funicular hasta la rosaleda lleva aproximadamente una hora.
 
 El jardín recibe muchísimos visitantes, de modo que el momento elegido importa más que el itinerario. La franja más tranquila es de 7am a 8am, todos los días. A esa hora casi solo se cruzará con corredores y personas paseando al perro, y la rosaleda estará vacía. Los fines de semana la mayor afluencia suele darse entre las 10am y las 10pm; si el sábado es su único día disponible, madrugue.
 
-Actualmente Google indica que el recinto abre las 24 horas. Sin embargo, la Begonia House y la cafetería, si la hay, tienen un horario propio más reducido que varía según la estación. Antes de organizar la visita en función de ellos, consulte los horarios del mes en la página del jardín del Ayuntamiento de Wellington.
+Google indica que el recinto abre las 24 horas. Sin embargo, la Begonia House y la cafetería, si la hay, tienen un horario propio más reducido que varía según la estación. Antes de organizar la visita en función de ellos, consulte los horarios del mes en la página del jardín del Ayuntamiento de Wellington.
 
 Algunos consejos prácticos:
 

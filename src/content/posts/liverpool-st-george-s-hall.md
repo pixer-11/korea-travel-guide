@@ -45,40 +45,18 @@ place:
 tags:
   - liverpool
   - old quarter
-quickAnswer: >-
-  St George's Hall in Liverpool city centre stands directly opposite Lime Street
-  station on St George's Place, so you can be inside within a few minutes of
-  stepping off the train. At the moment it opens Monday to Saturday from 9:30am,
-  closing at 4:45pm Monday to Thursday and 5pm on Friday and Saturday, and it is
-  currently closed on Sundays. Allow an hour or two for the Great Hall, the
-  Small Concert Room and the old court cells.
+quickAnswer: St George's Hall in Liverpool city centre stands directly opposite Lime Street station on St George's Place, so you can be inside within a few minutes of stepping off the train. It opens Monday to Saturday from 9:30am, closing at 4:45pm Monday to Thursday and 5pm on Friday and Saturday, and it is closed on Sundays. Allow an hour or two for the Great Hall, the Small Concert Room and the old court cells.
 faq:
   - q: How do I get to St George's Hall?
-    a: >-
-      It sits on St George's Place (L1 1JJ), directly opposite Liverpool Lime
-      Street station. Both mainline trains and Merseyrail stop there, and the
-      walk across the square takes a couple of minutes.
+    a: It sits on St George's Place (L1 1JJ), directly opposite Liverpool Lime Street station. Both mainline trains and Merseyrail stop there, and the walk across the square takes a couple of minutes.
   - q: Is St George's Hall open on Sundays?
-    a: >-
-      Not currently. At the moment it opens from 9:30am, Monday to Saturday, and
-      closes at 4:45pm Monday to Thursday and 5pm on Friday and Saturday. Hours
-      can change with events and holidays, so check the official site before
-      visiting.
+    a: Not currently. It opens from 9:30am, Monday to Saturday, and closes at 4:45pm Monday to Thursday and 5pm on Friday and Saturday. Hours can change with events and holidays, so check the official site before visiting.
   - q: Can I see the Minton tile floor?
-    a: >-
-      Usually not: it is covered to protect it for most of the year. The hall
-      uncovers it on occasional dates, which it announces in advance on its
-      official website.
+    a: 'Usually not: it is covered to protect it for most of the year. The hall uncovers it on occasional dates, which it announces in advance on its official website.'
   - q: How long should I spend there?
-    a: >-
-      An hour or two covers the Great Hall, the Small Concert Room, the
-      courtrooms, the cells and the Heritage Centre. Add time for the café or a
-      guided tour if one is running.
+    a: An hour or two covers the Great Hall, the Small Concert Room, the courtrooms, the cells and the Heritage Centre. Add time for the café or a guided tour if one is running.
   - q: What else is nearby?
-    a: >-
-      The Walker Art Gallery, World Museum and Central Library line William
-      Brown Street right beside the hall, and St John's Gardens are directly
-      behind it.
+    a: The Walker Art Gallery, World Museum and Central Library line William Brown Street right beside the hall, and St John's Gardens are directly behind it.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-01'
@@ -109,7 +87,7 @@ Upstairs, the Small Concert Room is Cockerell's work. It is a curved, galleried 
 
 ## Planning around the doors
 
-The hours are tight, so plan for daytime. At the moment the hall opens at 9:30am every day except Sunday. It closes at 4:45pm Monday to Thursday and at 5pm on Friday and Saturday, and it is currently shut on Sundays. These times can change with events and holidays, so check the official site for this month's hours before you set out.
+The hours are tight, so plan for daytime. The hall opens at 9:30am every day except Sunday. It closes at 4:45pm Monday to Thursday and at 5pm on Friday and Saturday, and it is shut on Sundays. These times can change with events and holidays, so check the official site for this month's hours before you set out.
 
 The building is also a working events venue, and concerts, ceremonies and private functions sometimes close rooms. Coming in the morning gives you the most time before anything gets set up. You can also find out if a guided tour is running, because guides open up corners you would otherwise walk past.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taupo-orakei-korako-geothermal-park-cave
-srcHash: '6311c3eb75c4'
+srcHash: '1fdbf217a8b4'
 title: 'Parque Geotérmico y Cueva de Orakei Korako: guía de viaje de Taupō'
 description: 'A orillas del lago Ohakuri y a una media hora en coche al norte de Taupō se encuentra el Parque Geotérmico y Cueva de Orakei Korako. 4.7★ (2,258 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A orillas del lago Ohakuri, a una media hora en coche al norte de Taupō, se encuentra el Parque Geotérmico y Cueva de Orakei Korako. Se llega tras una breve travesía en barco. Después, un circuito de pasarelas recorre terrazas de sílice, géiseres, pozas de barro y la cueva de Ruatapu. Actualmente abre todos los días de 8am–4pm. Si busca tranquilidad, llegue entre las 8am y las 10am; los fines de semana, evite la franja de 11am–3pm.
+quickAnswer: A orillas del lago Ohakuri, a una media hora en coche al norte de Taupō, se encuentra el Parque Geotérmico y Cueva de Orakei Korako. Se llega tras una breve travesía en barco. Después, un circuito de pasarelas recorre terrazas de sílice, géiseres, pozas de barro y la cueva de Ruatapu. Abre todos los días de 8am–4pm. Si busca tranquilidad, llegue entre las 8am y las 10am; los fines de semana, evite la franja de 11am–3pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Orakei Korako?
     a: Entre las 8am y las 10am, tanto entre semana como los fines de semana. Los fines de semana conviene evitar la franja de 11am–3pm, cuando el ferri y la pasarela registran más afluencia.
@@ -53,7 +53,7 @@ Aquí la hora de llegada influye más que en casi ningún otro lugar. Tanto entr
 
 Los fines de semana, procure no llegar entre las 11am y las 3pm. En esa franja el ferri se llena y por la estrecha pasarela se avanza lentamente en fila india, detrás de grupos que se detienen a hacer fotos.
 
-En la actualidad, el parque abre de 8am–4pm los siete días de la semana. Los horarios pueden variar a lo largo del año y el último barco sale antes del cierre. Si piensa llegar tarde, consulte en la web oficial los horarios del mes y la hora de la última travesía.
+El parque abre de 8am–4pm los siete días de la semana. Los horarios pueden variar a lo largo del año y el último barco sale antes del cierre. Si piensa llegar tarde, consulte en la web oficial los horarios del mes y la hora de la última travesía.
 
 ## Normas de la pasarela en la otra orilla
 

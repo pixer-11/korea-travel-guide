@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cardiff-the-cardiff-market
-srcHash: 'e93b81c05d1d'
+srcHash: '9b72436b25f5'
 title: 'Mercado de Cardiff (Cardiff Market): guía de viaje (4.5★)'
 description: En pleno centro de Cardiff, entre St Mary Street y Trinity Street y a unos cinco minutos a pie del castillo, se encuentra el mercado cubierto victoriano de la ciudad. Con una valoración de 4.5★ (6,678 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: 'Entre St Mary Street y Trinity Street, en pleno centro de Cardiff y a unos cinco minutos a pie del castillo, se alza el mercado cubierto victoriano de la ciudad (Cardiff Market). Actualmente abre de lunes a sábado, de 8am a 5pm, y cierra los domingos. Calcule entre 45 minutos y una hora de visita y vaya con hambre: los puestos de comida son el principal reclamo.'
+quickAnswer: 'Entre St Mary Street y Trinity Street, en pleno centro de Cardiff y a unos cinco minutos a pie del castillo, se alza el mercado cubierto victoriano de la ciudad (Cardiff Market). Abre de lunes a sábado, de 8am a 5pm, y cierra los domingos. Calcule entre 45 minutos y una hora de visita y vaya con hambre: los puestos de comida son el principal reclamo.'
 faq:
   - q: ¿Cuál es el horario del mercado de Cardiff?
-    a: Actualmente abre de lunes a sábado, de 8am a 5pm, y cierra los domingos. En torno a los festivos bancarios conviene consultar la información oficial. Procure llegar con bastante antelación a las 5pm, porque algunos puestos recogen antes.
+    a: Abre de lunes a sábado, de 8am a 5pm, y cierra los domingos. En torno a los festivos bancarios conviene consultar la información oficial. Procure llegar con bastante antelación a las 5pm, porque algunos puestos recogen antes.
   - q: ¿Cómo se llega al mercado de Cardiff desde la estación de tren?
     a: Tanto la estación de Cardiff Central como la de Queen Street quedan a unos diez minutos a pie. Se puede entrar por St Mary Street o por Trinity Street, frente a la iglesia de San Juan Bautista.
   - q: ¿Cuánto tiempo hay que dedicar al mercado de Cardiff?
@@ -60,7 +60,7 @@ Pasear por el mercado no requiere reserva, entrada ni pago alguno.
 
 ## Cuándo ir
 
-Actualmente abre de lunes a sábado, de 8am a 5pm, y cierra los domingos. Como el horario puede variar en torno a los días festivos, consulte la información oficial si su visita coincide con un festivo bancario.
+Abre de lunes a sábado, de 8am a 5pm, y cierra los domingos. Como el horario puede variar en torno a los días festivos, consulte la información oficial si su visita coincide con un festivo bancario.
 
 Las mañanas entre semana, poco después de la apertura, suelen ser el mejor momento: los puestos acaban de reponer el género y todavía no ha llegado la avalancha de la hora del almuerzo en el centro. El sábado es el día más animado, porque a los habituales se suman quienes salen de compras el fin de semana.
 

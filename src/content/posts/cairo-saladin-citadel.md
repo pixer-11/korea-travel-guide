@@ -1,6 +1,6 @@
 ---
 title: 'Saladin Citadel: Cairo Travel Guide (4.6★)'
-description: Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa district, above Islamic Cairo. It currently opens 8am–5pm. 4.6★ (37,092 reviews). What visitors say, hours, and tips.
+description: Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa district, above Islamic Cairo. It opens 8am–5pm. 4.6★ (37,092 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Cairo
 category: attraction
@@ -60,12 +60,7 @@ place:
 tags:
   - cairo
   - historic site
-quickAnswer: >-
-  Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa
-  district, above Islamic Cairo. It currently opens 8am–5pm. The quietest times
-  are usually 8am–9am and 4pm–5pm, and weekends between 10am and 3pm are the
-  hours to avoid. Plan on 2–3 hours for the Muhammad Ali Mosque, the older
-  mosques and the western ramparts.
+quickAnswer: Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa district, above Islamic Cairo. It opens 8am–5pm. The quietest times are usually 8am–9am and 4pm–5pm, and weekends between 10am and 3pm are the hours to avoid. Plan on 2–3 hours for the Muhammad Ali Mosque, the older mosques and the western ramparts.
 faq:
   - q: When is the quietest time to visit Saladin Citadel?
     a: >-
@@ -135,7 +130,7 @@ No metro station puts you within easy walking distance, and the climb from Islam
 
 If you are already exploring Islamic Cairo, ride up and walk down afterward. From the Sultan Hassan Mosque, a driver can have you at the gate in a few minutes. Traffic on Salah Salem can slow down sharply at rush hour, so leave yourself time before closing.
 
-At the moment the site opens 8am–5pm every day of the week. Hours at Egyptian monuments shift with the season and on some holidays, so check this month's times on the official Ministry of Tourism and Antiquities site.
+The site opens 8am–5pm every day of the week. Hours at Egyptian monuments shift with the season and on some holidays, so check this month's times on the official Ministry of Tourism and Antiquities site.
 
 ## Shoes, scarves and the 8am gate
 

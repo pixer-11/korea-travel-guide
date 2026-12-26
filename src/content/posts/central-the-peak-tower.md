@@ -40,18 +40,18 @@ place:
 tags:
   - "central"
   - "night view"
-quickAnswer: "The Peak Tower sits at the top of Victoria Peak, above Central on Hong Kong Island, and holds the upper Peak Tram terminus, shops, Madame Tussauds and the Sky Terrace 428 viewing deck. The building is currently open 7am–11pm. Come early in the morning or on a weekday to skip the long tram queues, and walk Lugard Road if you want the harbour view without paying for the terrace."
+quickAnswer: The Peak Tower sits at the top of Victoria Peak, above Central on Hong Kong Island, and holds the upper Peak Tram terminus, shops, Madame Tussauds and the Sky Terrace 428 viewing deck. The building is open 7am–11pm. Come early in the morning or on a weekday to skip the long tram queues, and walk Lugard Road if you want the harbour view without paying for the terrace.
 faq:
-  - q: "How do I get to The Peak Tower from Central?"
-    a: "Take the MTR to Central station, leave by Exit J2 and walk 10–15 minutes uphill through Chater Garden to the Peak Tram lower terminus on Garden Road. Bus 15 from Exchange Square also stops directly under the tower."
-  - q: "What are The Peak Tower's opening hours?"
-    a: "The building is currently listed as open 7am–11pm every day. Sky Terrace 428, Madame Tussauds and the restaurants may keep their own hours, so check the official site before you go."
-  - q: "When is the best time to visit to avoid queues?"
-    a: "Early mornings and weekdays usually beat the tour groups and weekend crowds. Late afternoon into sunset is the busiest stretch, and the tram queue back down after dark can be long, so many people take bus 15 down instead."
-  - q: "Can I see the view without paying for Sky Terrace 428?"
-    a: "Yes. The Lugard Road path starts a few minutes from the tower and has a free railing lookout over Central and Victoria Harbour. The Peak Galleria across the plaza also has its own viewing deck."
-  - q: "How long should I spend at The Peak Tower?"
-    a: "Allow about half a day for the tram ride, the terrace and a meal. Add an hour if you want to walk the 3.5 km Lugard Road and Harlech Road loop."
+  - q: How do I get to The Peak Tower from Central?
+    a: Take the MTR to Central station, leave by Exit J2 and walk 10–15 minutes uphill through Chater Garden to the Peak Tram lower terminus on Garden Road. Bus 15 from Exchange Square also stops directly under the tower.
+  - q: What are The Peak Tower's opening hours?
+    a: The building is listed as open 7am–11pm every day. Sky Terrace 428, Madame Tussauds and the restaurants may keep their own hours, so check the official site before you go.
+  - q: When is the best time to visit to avoid queues?
+    a: Early mornings and weekdays usually beat the tour groups and weekend crowds. Late afternoon into sunset is the busiest stretch, and the tram queue back down after dark can be long, so many people take bus 15 down instead.
+  - q: Can I see the view without paying for Sky Terrace 428?
+    a: Yes. The Lugard Road path starts a few minutes from the tower and has a free railing lookout over Central and Victoria Harbour. The Peak Galleria across the plaza also has its own viewing deck.
+  - q: How long should I spend at The Peak Tower?
+    a: Allow about half a day for the tram ride, the terrace and a meal. Add an hour if you want to walk the 3.5 km Lugard Road and Harlech Road loop.
 aiGenerated: true
 draft: false
 ---
@@ -81,13 +81,13 @@ On the upper levels you'll find sit-down restaurants with windows facing the har
 
 This is one of Hong Kong's busiest sights, and the queue is the part most visitors complain about. A few things help:
 
-- **Go early.** The building currently opens at 7am. If you arrive soon after, you'll usually be ahead of the tour groups and day-trippers who come late morning.
+- **Go early.** The building opens at 7am. If you arrive soon after, you'll usually be ahead of the tour groups and day-trippers who come late morning.
 - **Pick a weekday.** On weekends and public holidays, local families join the tourists.
 - **Use an Octopus card** for the tram and bus. Tapping in is the normal way to pay, and it saves you a stop at the ticket window.
 - **Ride the bus down.** The queue for the tram back down can be as long as the one going up, especially after dark. Bus 15 back to Central often moves faster.
 - **Mind the sunset crush.** Everyone wants the moment the city lights come on, so the terrace railing fills up well before dusk.
 
-Sunset is popular for a reason, and the evening view is the one on the postcards. You'll have more space for photos if you get up in daylight and stay into the evening. With the building open until 11pm at the moment, you aren't racing a closing time.
+Sunset is popular for a reason, and the evening view is the one on the postcards. You'll have more space for photos if you get up in daylight and stay into the evening. With the building open until 11pm, you aren't racing a closing time.
 
 ## The free view next door
 

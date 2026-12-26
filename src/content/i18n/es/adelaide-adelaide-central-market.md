@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: adelaide-adelaide-central-market
-srcHash: '105c1d07e63e'
+srcHash: 'a4b674fb4a7f'
 title: 'Mercado Central de Adelaida: guía de viaje (4.6★)'
 description: En pleno centro de Adelaida, en 44/60 Gouger St, junto al barrio chino y a pocos pasos de Victoria Square, el Mercado Central reúne a más de 80 comerciantes bajo un mismo techo. Con una valoración de 4.6★ (13,539 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En pleno centro de Adelaida, en 44/60 Gouger St, junto al barrio chino y a pocos pasos de Victoria Square, el Mercado Central reúne a más de 80 comerciantes bajo un mismo techo. Actualmente abre de martes a sábado. El viernes alarga el horario hasta las 9pm, el sábado cierra a las 3pm y los lunes y domingos permanece cerrado. Calcule entre 1 y 2 horas de visita y lleve sus propias bolsas. Si quiere ver los puestos en su mejor momento, conviene llegar temprano.
+quickAnswer: En pleno centro de Adelaida, en 44/60 Gouger St, junto al barrio chino y a pocos pasos de Victoria Square, el Mercado Central reúne a más de 80 comerciantes bajo un mismo techo. Abre de martes a sábado. El viernes alarga el horario hasta las 9pm, el sábado cierra a las 3pm y los lunes y domingos permanece cerrado. Calcule entre 1 y 2 horas de visita y lleve sus propias bolsas. Si quiere ver los puestos en su mejor momento, conviene llegar temprano.
 faq:
   - q: ¿Qué días cierra el Mercado Central de Adelaida?
-    a: Actualmente permanece cerrado los lunes y los domingos. Abre el martes de 7am–5:30pm, el miércoles y el jueves de 9am–5:30pm, el viernes de 7am–9pm y el sábado de 7am–3pm. Como los días festivos pueden modificar este horario, consulte la web oficial antes de ir.
+    a: Permanece cerrado los lunes y los domingos. Abre el martes de 7am–5:30pm, el miércoles y el jueves de 9am–5:30pm, el viernes de 7am–9pm y el sábado de 7am–3pm. Como los días festivos pueden modificar este horario, consulte la web oficial antes de ir.
   - q: ¿Cómo se llega al Mercado Central de Adelaida en transporte público?
     a: Tome el tranvía de Glenelg hasta la parada de Victoria Square y camine unos minutos hacia el oeste hasta Gouger Street. Desde la mayoría de los hoteles del centro se llega fácilmente a pie, ya que las calles son llanas y tienen un trazado en cuadrícula.
   - q: ¿Cuál es el mejor momento para visitarlo?

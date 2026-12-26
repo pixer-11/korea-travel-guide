@@ -55,16 +55,16 @@ tags:
   - "top attraction"
 quickAnswer: Karagandy Zoo in Karaganda, central Kazakhstan, is open 10am to 7pm every day, and the times can shift with the season. On weekdays it is calmest in the last hour, 6pm–7pm. On weekends, try not to arrive between 1pm and 6pm, when family crowds usually peak.
 faq:
-  - q: "When is the quietest time to visit Karagandy Zoo?"
-    a: "On weekdays it is usually calmest from 6pm to 7pm, which is the last hour before closing. On weekends, avoid 1pm–6pm, when it is typically busiest, and go close to the 10am opening instead."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 10am to 7pm every day. Zoo hours often change with the season, so check the official channels or 2GIS before you go."
-  - q: "How do I get there?"
-    a: "Enter the plus code Q3P5+F7X into Google Maps or 2GIS. Yandex Go taxis are the easiest option for visitors, and 2GIS lists the city bus routes that stop nearby."
-  - q: "How long should I plan for?"
-    a: "Roughly 1.5–2 hours covers the full walking loop. Allow more with young children or on a hot day, when you will take more breaks."
-  - q: "Can I pay by card?"
-    a: "Kaspi QR payments are the norm in Kazakhstan, and foreign cards are not accepted everywhere, so carry some tenge. The current ticket price is posted at the gate."
+  - q: When is the quietest time to visit Karagandy Zoo?
+    a: On weekdays it is usually calmest from 6pm to 7pm, which is the last hour before closing. On weekends, avoid 1pm–6pm, when it is typically busiest, and go close to the 10am opening instead.
+  - q: What are the opening hours?
+    a: It opens 10am to 7pm every day. Zoo hours often change with the season, so check the official channels or 2GIS before you go.
+  - q: How do I get there?
+    a: Enter the plus code Q3P5+F7X into Google Maps or 2GIS. Yandex Go taxis are the easiest option for visitors, and 2GIS lists the city bus routes that stop nearby.
+  - q: How long should I plan for?
+    a: Roughly 1.5–2 hours covers the full walking loop. Allow more with young children or on a hot day, when you will take more breaks.
+  - q: Can I pay by card?
+    a: Kaspi QR payments are the norm in Kazakhstan, and foreign cards are not accepted everywhere, so carry some tenge. The current ticket price is posted at the gate.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -90,7 +90,7 @@ If you ask for directions, say *zoopark* (Russian: зоопарк). Everyone wil
 
 ## Timing around the crowds
 
-At the moment the zoo opens 10am to 7pm, Monday to Sunday. Zoo hours often change between summer and winter, so check the zoo's official channels or the 2GIS listing before you travel.
+The zoo opens 10am to 7pm, Monday to Sunday. Zoo hours often change between summer and winter, so check the zoo's official channels or the 2GIS listing before you travel.
 
 On weekdays the quietest window is usually 6pm–7pm. That is also the final hour, so you get emptier paths with less time to use them. Arrive around 5pm, see the far end first, and save the entrance area for last.
 

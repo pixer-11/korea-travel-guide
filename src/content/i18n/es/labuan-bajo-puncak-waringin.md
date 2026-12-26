@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: labuan-bajo-puncak-waringin
-srcHash: '15628260d2f2'
+srcHash: 'f752b19bacb5'
 title: 'Puncak Waringin: guía de viaje de Labuan Bajo (4.6★)'
 description: Sobre el puerto de Labuan Bajo se alza Puncak Waringin, un mirador en lo alto de una colina desde el que se contemplan, hacia el oeste, los barcos fondeados y las islas que conducen al Parque Nacional de Komodo. Con una valoración de 4.6★ (1,452 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Sobre el puerto de Labuan Bajo se alza Puncak Waringin, un mirador en lo alto de una colina desde el que se contemplan, hacia el oeste, los barcos fondeados y las islas que conducen al Parque Nacional de Komodo. Aunque el gran atractivo es la puesta de sol, las tardes y noches de fin de semana, entre las 5pm y las 11pm, son el momento de mayor afluencia. Si busca espacio y la luz limpia de la mañana, vaya un fin de semana entre las 7am y las 12pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Puncak Waringin desde el puerto de Labuan Bajo?
     a: El mirador se encuentra en la colina que domina el puerto y la carretera del paseo marítimo. Puede subir a pie por las empinadas calles en pocos minutos, tomar un ojek (mototaxi) en el paseo marítimo o pedirle al conductor de su hotel que le lleve a Puncak Waringin.
   - q: ¿Puncak Waringin abre por la noche?
-    a: Según Google, actualmente está abierto las 24 horas. Al tratarse de un espacio público al aire libre, conviene informarse in situ antes de ir muy tarde y llevar una linterna para bajar después de la puesta de sol.
+    a: Según Google, está abierto las 24 horas. Al tratarse de un espacio público al aire libre, conviene informarse in situ antes de ir muy tarde y llevar una linterna para bajar después de la puesta de sol.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para disfrutar de las vistas basta con entre 30 minutos y una hora. Si quiere ver el atardecer, calcule algo más de tiempo para llegar temprano y hacerse con un sitio junto a la barandilla antes de que aparezca el gentío de la tarde.
   - q: ¿Qué se puede combinar con la visita en los alrededores?
@@ -37,7 +37,7 @@ Una vez arriba, en pocos minutos habrá visto desde la zona pavimentada todo lo 
 
 ## La colina de las 7am y la de las 5pm
 
-El ambiente cambia mucho según la hora. Según Google, el mirador está abierto actualmente las 24 horas, así que usted decide cuándo ir. Aun así, al tratarse de un espacio público al aire libre, conviene informarse in situ antes de subir muy tarde o muy temprano.
+El ambiente cambia mucho según la hora. Según Google, el mirador está abierto las 24 horas, así que usted decide cuándo ir. Aun así, al tratarse de un espacio público al aire libre, conviene informarse in situ antes de subir muy tarde o muy temprano.
 
 **Las tardes de fin de semana se llena.** Entre las 5pm y las 11pm se registra la mayor afluencia: los visitantes se reúnen para ver el atardecer y se quedan cuando ya ha anochecido. Si quiere un buen sitio junto a la barandilla durante la hora dorada, llegue bastante antes de las 5pm; de lo contrario, le tocará mirar por encima de hombros y teléfonos ajenos.
 

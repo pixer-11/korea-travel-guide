@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: liverpool-world-museum
-srcHash: '8b142ecaffd1'
+srcHash: 'b5d5a7dc32da'
 title: 'World Museum de Liverpool: guía de viaje (4.6★)'
 description: En pleno centro de Liverpool, sobre William Brown Street y a pocos minutos a pie de la estación de Lime Street, el World Museum reúne en cinco plantas historia natural, ciencia y culturas del mundo, además de un planetario. Con una valoración de 4.6★ (16,312 reseñas), aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En pleno centro de Liverpool, sobre William Brown Street y a pocos minutos a pie de la estación de Lime Street, el World Museum ocupa cinco plantas dedicadas a la historia natural, la ciencia y las culturas del mundo, y cuenta además con un planetario. La entrada general es gratuita. Actualmente abre de martes a domingo de 10am–5pm y cierra los lunes. Calcule entre dos y tres horas de visita y consulte en la web oficial tanto el horario del mes como las entradas para el planetario.
+quickAnswer: En pleno centro de Liverpool, sobre William Brown Street y a pocos minutos a pie de la estación de Lime Street, el World Museum ocupa cinco plantas dedicadas a la historia natural, la ciencia y las culturas del mundo, y cuenta además con un planetario. La entrada general es gratuita. Abre de martes a domingo de 10am–5pm y cierra los lunes. Calcule entre dos y tres horas de visita y consulte en la web oficial tanto el horario del mes como las entradas para el planetario.
 faq:
   - q: ¿Cómo se llega al World Museum desde la estación de Liverpool Lime Street?
     a: Al salir, diríjase hacia St George's Hall, cruce la calle y suba por William Brown Street. Encontrará el museo a la derecha, junto a la Biblioteca Central (Central Library) y la Walker Art Gallery. El trayecto a pie dura apenas unos minutos.
   - q: ¿Abre el World Museum los lunes?
-    a: Por ahora, no. El horario actual es de 10am–5pm de martes a domingo, con cierre los lunes. Como puede variar en festivos y según la época del año, conviene consultar la web de National Museums Liverpool antes de ir.
+    a: Por ahora, no. El horario es de 10am–5pm de martes a domingo, con cierre los lunes. Como puede variar en festivos y según la época del año, conviene consultar la web de National Museums Liverpool antes de ir.
   - q: ¿Hace falta reservar entradas?
     a: 'Para la entrada general, no: es gratuita y no requiere reserva. Las sesiones del planetario, en cambio, tienen horarios fijos y aforo limitado. Consulte la web oficial o pregunte en el mostrador de recepción al llegar para saber si la sesión que le interesa exige entrada.'
   - q: ¿Cuánto tiempo conviene dedicar al World Museum?
@@ -60,7 +60,7 @@ La entrada general no requiere billete: basta con entrar, coger un plano y empez
 
 Dada la enorme afluencia, la clave está en elegir bien el momento. Entre semana, durante el curso escolar, las excursiones de los colegios suelen llegar por la mañana y marcharse a media tarde. Empezar la visita más tarde un día laborable suele significar salas más vacías. Los fines de semana y en vacaciones escolares, en cambio, hay familias a todas horas.
 
-Actualmente el museo abre a las 10am de martes a domingo y cierra los lunes. El horario puede cambiar en festivos y a lo largo del año, por lo que conviene consultar la web de National Museums Liverpool antes de ir. Procure estar en las salas que más le interesan antes del cierre, a las 5pm. Las plantas superiores son las primeras en vaciarse cuando el personal empieza a recoger.
+El museo abre a las 10am de martes a domingo y cierra los lunes. El horario puede cambiar en festivos y a lo largo del año, por lo que conviene consultar la web de National Museums Liverpool antes de ir. Procure estar en las salas que más le interesan antes del cierre, a las 5pm. Las plantas superiores son las primeras en vaciarse cuando el personal empieza a recoger.
 
 - Suba directamente a la última planta y vaya bajando. La mayoría empieza por abajo, así que avanzará en sentido contrario a la multitud.
 - Si las momias son el motivo de su visita, vaya pronto a la sala egipcia, que es la más concurrida.

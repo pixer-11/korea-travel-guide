@@ -44,37 +44,18 @@ place:
 tags:
   - fremantle
   - local market
-quickAnswer: >-
-  Fremantle Markets sits on the corner of South Terrace and Henderson Street in
-  Fremantle, a 10-minute walk from Fremantle Station, inside a market hall that
-  has stood since 1897. At the moment it trades Friday to Sunday, 9am–6pm, and
-  stays shut Monday to Thursday. Plan on one to two hours, and pair it with
-  Fremantle Prison or the South Terrace cafés.
+quickAnswer: Fremantle Markets sits on the corner of South Terrace and Henderson Street in Fremantle, a 10-minute walk from Fremantle Station, inside a market hall that has stood since 1897. It trades Friday to Sunday, 9am–6pm, and stays shut Monday to Thursday. Plan on one to two hours, and pair it with Fremantle Prison or the South Terrace cafés.
 faq:
   - q: What days is Fremantle Markets open?
-    a: >-
-      At the moment it opens Friday, Saturday and Sunday, 9am–6pm, and is closed
-      Monday to Thursday. Public holidays can change the hours, so check the
-      official site before you go.
+    a: It opens Friday, Saturday and Sunday, 9am–6pm, and is closed Monday to Thursday. Public holidays can change the hours, so check the official site before you go.
   - q: How do I get to Fremantle Markets from Perth?
-    a: >-
-      Take the Transperth Fremantle line to the end at Fremantle Station, then
-      walk about 10 minutes down Market Street to the corner of South Terrace
-      and Henderson Street. The free Fremantle CAT bus also runs nearby.
+    a: Take the Transperth Fremantle line to the end at Fremantle Station, then walk about 10 minutes down Market Street to the corner of South Terrace and Henderson Street. The free Fremantle CAT bus also runs nearby.
   - q: How long should I spend at Fremantle Markets?
-    a: >-
-      One to two hours covers the craft hall and the produce and food stalls.
-      Add half a day if you are also visiting Fremantle Prison and the Fishing
-      Boat Harbour.
+    a: One to two hours covers the craft hall and the produce and food stalls. Add half a day if you are also visiting Fremantle Prison and the Fishing Boat Harbour.
   - q: Do stalls at Fremantle Markets take cards?
-    a: >-
-      Most take tap-and-go cards. A small amount of cash helps at the occasional
-      stall that prefers it. Prices are fixed, and tipping isn't expected.
+    a: Most take tap-and-go cards. A small amount of cash helps at the occasional stall that prefers it. Prices are fixed, and tipping isn't expected.
   - q: What is near Fremantle Markets?
-    a: >-
-      The South Terrace café strip starts at the door. Fremantle Prison is a
-      short walk uphill. The Fishing Boat Harbour, Esplanade Park and the Round
-      House are all within about 10–15 minutes on foot.
+    a: The South Terrace café strip starts at the door. Fremantle Prison is a short walk uphill. The Fishing Boat Harbour, Esplanade Park and the Round House are all within about 10–15 minutes on foot.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-18'

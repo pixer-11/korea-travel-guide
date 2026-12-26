@@ -42,16 +42,16 @@ tags:
   - "Gergeti Trinity Church"
 quickAnswer: Gergeti Trinity Church stands on a grassy ridge about 2,170 metres up, above the town of Stepantsminda (Kazbegi) in northern Georgia. You can walk up from town in roughly 1.5–2 hours or take a 4x4 taxi up the paved road. It's very popular, so stay overnight in Stepantsminda and get there for the 9am opening, before the day tours from Tbilisi turn up.
 faq:
-  - q: "How long does the hike from Stepantsminda to Gergeti Trinity Church take?"
-    a: "Most people take about 1.5–2 hours to climb from the centre of Stepantsminda, through Gergeti village and up a forested path, gaining roughly 400 metres. Coming down is quicker. Some people take a 4x4 up and walk back down."
-  - q: "Can you drive up to Gergeti Trinity Church?"
-    a: "Yes. A paved switchback road climbs to the ridge, and 4x4 drivers wait in the centre of Stepantsminda. Agree the fare and how long they'll wait before you set off. In winter, snow can close the road or make conditions hard."
-  - q: "What should I wear to visit?"
-    a: "It's a working Orthodox church. Women should cover their heads and shoulders and wear a skirt; wraps are usually available at the entrance. Men should wear long trousers and take off their hats inside. Bring layers too, because the ridge is about 2,170 metres up."
-  - q: "When is the best time to visit?"
-    a: "At the moment it opens 9am–6pm daily, but hours shift through the year and with church holidays, so check locally. Day tours from Tbilisi tend to arrive around midday, so stay in Stepantsminda and go early. Summer gives you the easiest walk and green slopes."
-  - q: "What else is near Gergeti Trinity Church?"
-    a: "Trails continue uphill towards the Gergeti Glacier and Mount Kazbek. From Stepantsminda, the Truso and Juta valleys and Dariali Gorge make good day trips. On the drive from Tbilisi you pass Ananuri fortress, Gudauri and the Russia–Georgia Friendship Monument near the Jvari Pass."
+  - q: How long does the hike from Stepantsminda to Gergeti Trinity Church take?
+    a: Most people take about 1.5–2 hours to climb from the centre of Stepantsminda, through Gergeti village and up a forested path, gaining roughly 400 metres. Coming down is quicker. Some people take a 4x4 up and walk back down.
+  - q: Can you drive up to Gergeti Trinity Church?
+    a: Yes. A paved switchback road climbs to the ridge, and 4x4 drivers wait in the centre of Stepantsminda. Agree the fare and how long they'll wait before you set off. In winter, snow can close the road or make conditions hard.
+  - q: What should I wear to visit?
+    a: It's a working Orthodox church. Women should cover their heads and shoulders and wear a skirt; wraps are usually available at the entrance. Men should wear long trousers and take off their hats inside. Bring layers too, because the ridge is about 2,170 metres up.
+  - q: When is the best time to visit?
+    a: It opens 9am–6pm daily, but hours shift through the year and with church holidays, so check locally. Day tours from Tbilisi tend to arrive around midday, so stay in Stepantsminda and go early. Summer gives you the easiest walk and green slopes.
+  - q: What else is near Gergeti Trinity Church?
+    a: Trails continue uphill towards the Gergeti Glacier and Mount Kazbek. From Stepantsminda, the Truso and Juta valleys and Dariali Gorge make good day trips. On the drive from Tbilisi you pass Ananuri fortress, Gudauri and the Russia–Georgia Friendship Monument near the Jvari Pass.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -102,7 +102,7 @@ The drive is part of the reason to come. It passes Ananuri fortress above the Zh
 
 This is one of the most visited sights in the country. Expect company. Most day tours leave Tbilisi in the morning and arrive at the ridge around the middle of the day. That makes sense from their timetable, and it's the strongest argument for sleeping in Stepantsminda.
 
-At the moment the church opens 9am–6pm every day. Opening times for religious sites in the high Caucasus shift through the year and with church holidays, so check locally before you set off. If you're on the trail soon after breakfast, you'll reach the ridge before the vans and have the terrace to yourself for a while.
+The church opens 9am–6pm every day. Opening times for religious sites in the high Caucasus shift through the year and with church holidays, so check locally before you set off. If you're on the trail soon after breakfast, you'll reach the ridge before the vans and have the terrace to yourself for a while.
 
 Weather matters as much as timing. Kazbek tends to hide in cloud, and clear early starts often give the best chance of seeing the full peak. In winter the trail can be snowy and the road may be closed or chained. In summer the slopes are green and the walk is easiest.
 

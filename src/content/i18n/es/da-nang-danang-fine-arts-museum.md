@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-danang-fine-arts-museum
-srcHash: '695d9ebd5373'
+srcHash: '84b75f474824'
 title: 'Museo de Bellas Artes de Da Nang: guía de viaje de Da Nang (4.5★)'
 description: En el número 78 de Lê Duẩn, en el distrito de Hải Châu, el Museo de Bellas Artes de Da Nang queda a pocos minutos a pie del río Han y de la catedral rosa de la ciudad. Con 4.5★ (1,727 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: En el número 78 de Lê Duẩn, en pleno centro de Da Nang (distrito de Hải Châu), se encuentra el Museo de Bellas Artes de Da Nang (Danang Fine Arts Museum), a pocos minutos a pie del río Han y de la catedral rosa de la ciudad. Sus pinturas, esculturas y cerámicas se exponen en un edificio moderno que cuenta con cafetería. Entre semana, la franja de 8am a 9am suele ser la más tranquila; los fines de semana conviene evitar las horas de 9am–12pm y de 2pm–5pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el museo y cómo se llega?
     a: 'Se encuentra en el número 78 de Lê Duẩn, en Hải Châu, en el centro de Da Nang. Como la ciudad no tiene metro, lo habitual es pedir un coche o una moto de Grab, aunque también puede ir a pie desde la zona del río Han o de la catedral de Da Nang. Enséñele al conductor el nombre en vietnamita: Bảo tàng Mỹ thuật Đà Nẵng.'
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 8am a 5pm. En fechas festivas como el Tết el horario puede variar, por lo que conviene consultar la información oficial antes de ir.
+    a: Abre todos los días de 8am a 5pm. En fechas festivas como el Tết el horario puede variar, por lo que conviene consultar la información oficial antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para recorrer con calma las pinturas, las esculturas y las cerámicas, calcule entre 1 y 2 horas. Si piensa hacer una pausa en la cafetería del museo, reserve algo más de tiempo.
   - q: ¿Qué más hay cerca?
@@ -43,7 +43,7 @@ Entre semana, el momento más tranquilo suele ser de **8am–9am**, nada más ab
 
 Los fines de semana la cosa se complica. Procure no llegar entre las **9am y las 12pm** ni entre las **2pm y las 5pm**, que suelen ser las horas de más gente. Un sábado o un domingo, lo más recomendable es estar allí a las 8am, a la hora de apertura.
 
-Por ahora el museo abre todos los días de la semana de 8am a 5pm. En Vietnam los horarios de los museos pueden cambiar durante el Tết y otros días festivos, así que consulte la información oficial antes de salir. Si llega después de las 4pm, dispondrá de menos de una hora para la visita.
+El museo abre todos los días de la semana de 8am a 5pm. En Vietnam los horarios de los museos pueden cambiar durante el Tết y otros días festivos, así que consulte la información oficial antes de salir. Si llega después de las 4pm, dispondrá de menos de una hora para la visita.
 
 ## La entrada y cómo aprovechar la mañana
 

@@ -41,18 +41,18 @@ place:
 tags:
   - "victoria"
   - "bookshop"
-quickAnswer: "Munro's Books is an independent bookstore at 1108 Government St in downtown Victoria, set inside a former bank building a short walk north of the Inner Harbour. It was founded in 1963 by Jim and Alice Munro, and it currently opens daily at 9:30am, staying open until 7:30pm on Thursdays and Fridays. Give it 45 minutes to an hour, and come early or on a Thursday or Friday evening if you want room to browse."
+quickAnswer: Munro's Books is an independent bookstore at 1108 Government St in downtown Victoria, set inside a former bank building a short walk north of the Inner Harbour. It was founded in 1963 by Jim and Alice Munro, and it opens daily at 9:30am, staying open until 7:30pm on Thursdays and Fridays. Give it 45 minutes to an hour, and come early or on a Thursday or Friday evening if you want room to browse.
 faq:
-  - q: "Where is Munro's Books and how do I get there?"
-    a: "It's at 1108 Government St in downtown Victoria, between Fort Street and Bastion Square. From the Inner Harbour it's about a 10-minute walk north along Government Street. From the Swartz Bay ferry terminal, BC Transit route 70 runs into downtown."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens daily at 9:30am. It closes at 6pm Saturday to Wednesday and at 7:30pm on Thursdays and Fridays. Check the store's website around holidays."
-  - q: "Is Munro's Books connected to Alice Munro?"
-    a: "Yes. Jim Munro and Alice Munro founded it in 1963, and she later won the 2013 Nobel Prize in Literature. The store has been in the former bank building on Government Street since 1984."
-  - q: "How long should I spend there?"
-    a: "Allow 45 minutes to an hour for browsing and looking at the old banking hall. Bastion Square, Murchie's and Chinatown are all within a short walk, so it fits easily into a half-day on foot."
-  - q: "When is the best time to visit to avoid crowds?"
-    a: "It's a well-known stop, and summer afternoons draw the most visitors along Government Street. Coming right at the 9:30am opening, or on a Thursday or Friday evening before the 7:30pm close, usually gives you more space."
+  - q: Where is Munro's Books and how do I get there?
+    a: It's at 1108 Government St in downtown Victoria, between Fort Street and Bastion Square. From the Inner Harbour it's about a 10-minute walk north along Government Street. From the Swartz Bay ferry terminal, BC Transit route 70 runs into downtown.
+  - q: What are the opening hours?
+    a: It opens daily at 9:30am. It closes at 6pm Saturday to Wednesday and at 7:30pm on Thursdays and Fridays. Check the store's website around holidays.
+  - q: Is Munro's Books connected to Alice Munro?
+    a: Yes. Jim Munro and Alice Munro founded it in 1963, and she later won the 2013 Nobel Prize in Literature. The store has been in the former bank building on Government Street since 1984.
+  - q: How long should I spend there?
+    a: Allow 45 minutes to an hour for browsing and looking at the old banking hall. Bastion Square, Murchie's and Chinatown are all within a short walk, so it fits easily into a half-day on foot.
+  - q: When is the best time to visit to avoid crowds?
+    a: It's a well-known stop, and summer afternoons draw the most visitors along Government Street. Coming right at the 9:30am opening, or on a Thursday or Friday evening before the 7:30pm close, usually gives you more space.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-21'
@@ -85,7 +85,7 @@ If you're arriving on BC Ferries at Swartz Bay, BC Transit's route 70 runs into 
 
 This is a well-known stop, not a secret. On summer days, when cruise passengers and harbour visitors walk up Government Street, the floor can feel busy by mid-afternoon. Arriving right at the 9:30am opening usually means you get the front tables to yourself.
 
-Thursday and Friday are worth remembering. On those days the store currently stays open until 7:30pm, not 6pm, so you can come after dinner once the day-trippers have gone. Other habits that help:
+Thursday and Friday are worth remembering. On those days the store stays open until 7:30pm, not 6pm, so you can come after dinner once the day-trippers have gone. Other habits that help:
 
 - **Ask at the desk.** Staff are known for their recommendations, and a specific request ("a novel set on Vancouver Island") gets a better answer than "something good".
 - **Order what isn't on the shelf.** Like most independent bookstores, they can special-order titles. That's handy if you're in town for a few days.
@@ -106,4 +106,4 @@ Munro's sits in the most walkable stretch of the old town. You can fit it into a
 
 Munro's works in any weather, and Victoria gets plenty of grey, damp days outside summer. That makes it a good rainy-morning stop between the harbour and the museums. Most people stay 45 minutes to an hour. Serious readers stay longer.
 
-The shop opens every day of the week at the moment, but check the store's own site around public holidays. If you can only fit in one bookstore on Vancouver Island, this building makes the choice easy.
+The shop opens every day of the week, but check the store's own site around public holidays. If you can only fit in one bookstore on Vancouver Island, this building makes the choice easy.

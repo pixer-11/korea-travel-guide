@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: toronto-royal-ontario-museum
-srcHash: 'b8dc29ddf53e'
+srcHash: 'bdc923809430'
 title: 'Royal Ontario Museum: guía de viaje de Toronto (4.7★)'
 description: El Royal Ontario Museum se encuentra en la esquina de Bloor Street West y Queen's Park, en Toronto, junto a la estación Museum de la Línea 1. Con una valoración de 4.7★ (44,308 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
-quickAnswer: En la esquina de Bloor Street West y Queen's Park, en Toronto, se alza el Royal Ontario Museum, justo al lado de la estación Museum de la Línea 1. Es el gran museo canadiense de historia natural y culturas del mundo. Actualmente abre de martes a domingo, de 10am a 5:30pm, y cierra los lunes. Como los fines de semana se llena entre las 11am y las 5pm, conviene ir un día laborable o llegar a la puerta a las 10am, cuando abre.
+quickAnswer: En la esquina de Bloor Street West y Queen's Park, en Toronto, se alza el Royal Ontario Museum, justo al lado de la estación Museum de la Línea 1. Es el gran museo canadiense de historia natural y culturas del mundo. Abre de martes a domingo, de 10am a 5:30pm, y cierra los lunes. Como los fines de semana se llena entre las 11am y las 5pm, conviene ir un día laborable o llegar a la puerta a las 10am, cuando abre.
 faq:
   - q: ¿Cómo se llega en metro al Royal Ontario Museum?
     a: Tome la Línea 1 (Yonge–University) hasta la estación Museum, situada justo al lado de la entrada del 100 de Queens Park. La estación St. George (Líneas 1 y 2) queda a una parada y también está a poca distancia a pie.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Evite los fines de semana entre las 11am y las 5pm, que es cuando hay más gente. Es preferible ir un día laborable. Si solo puede ir en fin de semana, llegue a la apertura de las 10am y vea primero los dinosaurios.
   - q: ¿Abre el ROM los lunes?
-    a: Por ahora, no. Actualmente cierra los lunes y abre de martes a domingo, de 10am a 5:30pm. Como los horarios cambian según la temporada y en días festivos, consulte la web oficial antes de ir.
+    a: Por ahora, no. Cierra los lunes y abre de martes a domingo, de 10am a 5:30pm. Como los horarios cambian según la temporada y en días festivos, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo hay que dedicar al Royal Ontario Museum?
     a: Para ver con calma tanto la historia natural como las culturas del mundo, calcule entre tres y cuatro horas. Si dispone de unos 90 minutos, céntrese en las salas de la Era de los Dinosaurios y en una sala de culturas, como las colecciones chinas o las egipcias.
   - q: ¿Qué más hay cerca del ROM?
@@ -40,7 +40,7 @@ Recorrer sin prisas las dos plantas de historia natural y las dos de culturas de
 
 Es en fin de semana cuando la visita al ROM se vuelve agotadora. Los sábados y domingos, de 11am a 5pm, tanto la sala de los dinosaurios como el vestíbulo del Crystal se llenan, y se forman colas de familias con carritos frente a los ascensores. Si no tiene más remedio que ir en fin de semana, póngase en la fila antes de la apertura de las 10am y empiece por los dinosaurios, antes de que llegue la multitud.
 
-Como los horarios varían según la temporada y en días festivos, consulte el calendario del mes en la web oficial antes de salir. Por ahora, el museo cierra todos los lunes y abre de 10am a 5:30pm los otros seis días.
+Como los horarios varían según la temporada y en días festivos, consulte el calendario del mes en la web oficial antes de salir. El museo cierra todos los lunes y abre de 10am a 5:30pm los otros seis días.
 
 Si compra por internet una entrada con horario asignado, se ahorrará la taquilla y podrá ir directamente al escáner de acceso. En la web del ROM figuran los precios, así como los suplementos de las exposiciones temporales. Al igual que en casi todo Toronto, lo habitual es pagar con tarjeta o con el móvil. Hay guardarropa, algo que en invierno se agradece para no cargar con el abrigo por cuatro plantas.
 

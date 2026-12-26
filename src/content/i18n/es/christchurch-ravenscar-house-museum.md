@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: christchurch-ravenscar-house-museum
-srcHash: '9f699626a377'
+srcHash: '40c44e1b5326'
 title: 'Ravenscar House Museum: guía de viaje de Christchurch (4.6★)'
 description: El Ravenscar House Museum se encuentra en 52 Rolleston Avenue, en el centro de Christchurch, frente a los Jardines Botánicos. Tiene una valoración de 4.6★ (113 reseñas). Aquí encontrará lo que opinan los visitantes, además de horarios y consejos.
-quickAnswer: Frente a los Jardines Botánicos, en 52 Rolleston Avenue, dentro del centro de Christchurch (Christchurch Central City), se encuentra el Ravenscar House Museum. Esta colección privada reúne arte, diseño y antigüedades de Nueva Zelanda, y cada sala está dispuesta como una estancia de una casa habitada. El horario actual es de 10am–5pm. Entre semana, los momentos más tranquilos suelen ser primera hora de la mañana (10am–11am), el mediodía (12pm–1pm) y la última hora (4pm–5pm).
+quickAnswer: Frente a los Jardines Botánicos, en 52 Rolleston Avenue, dentro del centro de Christchurch (Christchurch Central City), se encuentra el Ravenscar House Museum. Esta colección privada reúne arte, diseño y antigüedades de Nueva Zelanda, y cada sala está dispuesta como una estancia de una casa habitada. El horario es de 10am–5pm. Entre semana, los momentos más tranquilos suelen ser primera hora de la mañana (10am–11am), el mediodía (12pm–1pm) y la última hora (4pm–5pm).
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Ravenscar House Museum?
     a: Entre semana, las franjas más tranquilas suelen ser de 10am–11am, de 12pm–1pm y de 4pm–5pm. Los fines de semana, en cambio, suele haber bastante gente durante toda la jornada, de 10am a 5pm.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de lunes a domingo, de 10am–5pm. Como los horarios de los museos pueden variar según la época del año y en días festivos, conviene consultar la web oficial antes de ir.
+    a: Abre de lunes a domingo, de 10am–5pm. Como los horarios de los museos pueden variar según la época del año y en días festivos, conviene consultar la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: A la mayoría de los visitantes les basta con entre 45 minutos y una hora y media. Es un museo pequeño, con dimensiones de vivienda, de modo que se combina sin dificultad con el Arts Centre o los Jardines Botánicos en un mismo día.
   - q: ¿Cómo se llega desde el centro de la ciudad?
@@ -47,7 +47,7 @@ Ravenscar sigue siendo un hallazgo relativamente desconocido. Casi todos los vis
 
 Entre semana, los momentos de mayor calma son de 10am–11am, de nuevo de 12pm–1pm y durante la última hora, de 4pm–5pm. Los fines de semana la situación cambia: sábados y domingos suele haber gente de 10am–5pm, de modo que, si solo puede ir en fin de semana, cuente con compartir cada sala.
 
-Actualmente el museo abre todos los días de 10am–5pm. Los horarios pueden variar según la época del año y en días festivos, así que consulte en la web oficial los del mes en curso antes de ir. La mayoría de la gente necesita entre 45 minutos y una hora y media.
+El museo abre todos los días de 10am–5pm. Los horarios pueden variar según la época del año y en días festivos, así que consulte en la web oficial los del mes en curso antes de ir. La mayoría de la gente necesita entre 45 minutos y una hora y media.
 
 ## Recorrer una casa, no una galería
 

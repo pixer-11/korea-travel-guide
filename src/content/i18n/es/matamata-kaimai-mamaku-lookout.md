@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: matamata-kaimai-mamaku-lookout
-srcHash: '839687fb3dcd'
+srcHash: 'e16cc96fca8f'
 title: 'Mirador Kaimai Mamaku: guía de viaje de Matamata (4.5★)'
 description: El mirador Kaimai Mamaku es un punto panorámico gratuito junto a la carretera, en 3159 State Highway 29, Lower Kaimai. Se encuentra en la vertiente de Bahía de Plenty de la cordillera que separa Matamata de Tauranga. Tiene una valoración de 4.5★ (334 reseñas) y aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En 3159 State Highway 29, en Lower Kaimai, se encuentra el mirador Kaimai Mamaku, un punto panorámico gratuito junto a la carretera. Está en la vertiente de Bahía de Plenty de la cordillera que separa Matamata de Tauranga. Es una buena parada de 10–20 minutos durante el cruce de los Kaimai y, según la información actual, permanece abierto las 24 horas. Los fines de semana suele haber mucha gente de 10am a 9pm. Si para entre semana, o un sábado o domingo antes de las 10am, normalmente tendrá más sitio junto a la barandilla.
+quickAnswer: En 3159 State Highway 29, en Lower Kaimai, se encuentra el mirador Kaimai Mamaku, un punto panorámico gratuito junto a la carretera. Está en la vertiente de Bahía de Plenty de la cordillera que separa Matamata de Tauranga. Es una buena parada de 10–20 minutos durante el cruce de los Kaimai y, según la información publicada, permanece abierto las 24 horas. Los fines de semana suele haber mucha gente de 10am a 9pm. Si para entre semana, o un sábado o domingo antes de las 10am, normalmente tendrá más sitio junto a la barandilla.
 faq:
   - q: ¿Dónde se encuentra exactamente el mirador Kaimai Mamaku?
     a: Está en 3159 State Highway 29, Lower Kaimai, en la vertiente de Bahía de Plenty de la cordillera Kaimai. Esta carretera comunica Matamata y la región de Waikato con Tauranga. Para llegar hace falta coche.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana, la mayor afluencia suele darse entre las 10am y las 9pm. Si para entre semana, o un fin de semana antes de las 10am, normalmente encontrará menos coches en el apartadero.
   - q: ¿Está abierto a cualquier hora?
-    a: Al tratarse de un mirador de carretera, actualmente figura como abierto las 24 horas. Aun así, conviene ir de día, tanto por las vistas como para entrar y salir de la SH29 con seguridad.
+    a: Al tratarse de un mirador de carretera, figura como abierto las 24 horas. Aun así, conviene ir de día, tanto por las vistas como para entrar y salir de la SH29 con seguridad.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Bastan unos 10 a 20 minutos. La mayoría de la gente lo aprovecha para descansar un momento durante el trayecto entre Matamata y Tauranga.
   - q: ¿Qué lugares cercanos merece la pena combinar con la visita?
@@ -47,7 +47,7 @@ Muchos vecinos que cruzan la cordillera ni siquiera paran aquí, y en parte por 
 
 ## Cuándo parar
 
-**Aquí importan más la luz y las nubes que la hora.** Como se trata de un apartadero junto a la carretera y no de un recinto con cancela, actualmente figura como abierto las 24 horas. A primera hora de la mañana es frecuente que la niebla cubra los valles, una imagen preciosa hasta que se disipa. Al caer la tarde, en cambio, tendrá el sol a la espalda mientras mira hacia el este.
+**Aquí importan más la luz y las nubes que la hora.** Como se trata de un apartadero junto a la carretera y no de un recinto con cancela, figura como abierto las 24 horas. A primera hora de la mañana es frecuente que la niebla cubra los valles, una imagen preciosa hasta que se disipa. Al caer la tarde, en cambio, tendrá el sol a la espalda mientras mira hacia el este.
 
 Si quiere la barandilla para usted solo, evite los fines de semana. Los sábados y domingos, la mayor afluencia suele darse de 10am a 9pm, cuando el tráfico entre Waikato y Bahía de Plenty alcanza su punto álgido. Si para entre semana, o un fin de semana antes de las 10am, lo normal es que haya menos coches.
 

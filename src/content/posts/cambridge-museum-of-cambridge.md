@@ -37,18 +37,18 @@ place:
 tags:
   - "cambridge"
   - "old quarter"
-quickAnswer: "The Museum of Cambridge is a small folk-life museum and tearoom in a 17th-century timber-framed former inn at 2-3 Castle St, Cambridge, at the top of the hill above Magdalene Bridge. At the moment it opens Monday, Friday and Saturday 10am–5pm and Sunday 11am–5pm, and is closed Tuesday to Thursday. Allow about an hour, then pair it with Kettle's Yard and Castle Mound just up the street."
+quickAnswer: The Museum of Cambridge is a small folk-life museum and tearoom in a 17th-century timber-framed former inn at 2-3 Castle St, Cambridge, at the top of the hill above Magdalene Bridge. It opens Monday, Friday and Saturday 10am–5pm and Sunday 11am–5pm, and is closed Tuesday to Thursday. Allow about an hour, then pair it with Kettle's Yard and Castle Mound just up the street.
 faq:
-  - q: "Which days is the Museum of Cambridge open?"
-    a: "At the moment it opens Monday, Friday and Saturday 10am–5pm and Sunday 11am–5pm. It is closed Tuesday, Wednesday and Thursday. Hours can change with the season, so check the official website before you go."
-  - q: "How do I get to the Museum of Cambridge?"
-    a: "It is at 2-3 Castle St, CB3 0AQ. From the Market Square, walk down Bridge Street, cross Magdalene Bridge and continue up Castle Street, roughly 10–15 minutes on foot. From the railway station, take a bus into the centre first."
-  - q: "How long should I spend there?"
-    a: "About an hour covers the rooms. Allow longer if you want to stop at the tearoom, or pair it with Kettle's Yard and Castle Mound nearby for a half-day."
-  - q: "Is the museum accessible for people with limited mobility?"
-    a: "It occupies a 17th-century timber-framed former inn with narrow, steep stairs and uneven floors. Contact the museum before visiting to ask which areas you can reach."
-  - q: "What else is nearby?"
-    a: "Kettle's Yard is next door, Castle Mound offers views over the city a short walk away, St Peter's Church is just off Castle Street, and Magdalene Bridge and the River Cam are at the foot of the hill."
+  - q: Which days is the Museum of Cambridge open?
+    a: It opens Monday, Friday and Saturday 10am–5pm and Sunday 11am–5pm. It is closed Tuesday, Wednesday and Thursday. Hours can change with the season, so check the official website before you go.
+  - q: How do I get to the Museum of Cambridge?
+    a: It is at 2-3 Castle St, CB3 0AQ. From the Market Square, walk down Bridge Street, cross Magdalene Bridge and continue up Castle Street, roughly 10–15 minutes on foot. From the railway station, take a bus into the centre first.
+  - q: How long should I spend there?
+    a: About an hour covers the rooms. Allow longer if you want to stop at the tearoom, or pair it with Kettle's Yard and Castle Mound nearby for a half-day.
+  - q: Is the museum accessible for people with limited mobility?
+    a: It occupies a 17th-century timber-framed former inn with narrow, steep stairs and uneven floors. Contact the museum before visiting to ask which areas you can reach.
+  - q: What else is nearby?
+    a: Kettle's Yard is next door, Castle Mound offers views over the city a short walk away, St Peter's Church is just off Castle Street, and Magdalene Bridge and the River Cam are at the foot of the hill.
 aiGenerated: true
 draft: false
 ---

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-turf-tavern
-srcHash: '2b2d148e76e8'
+srcHash: '5b958896f6a1'
 title: 'Turf Tavern: guía de viaje de Oxford (4.5★)'
 description: En pleno centro de Oxford, en el 4 Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Con 4.5★ (7,340 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno centro de Oxford, en el 4 Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Desde 1831 sirve cerveza tradicional de barril y los platos clásicos de taberna, y su jardín se extiende al pie de la antigua muralla de la ciudad. Los momentos más tranquilos son los días laborables de 11am–2pm y a partir de las 10pm. Conviene evitar los fines de semana entre la 1pm y las 9pm, cuando registra la mayor afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Turf Tavern?
     a: Entre semana, la calma reina de 11am a 2pm y de 10pm a 11pm. Los fines de semana, las franjas tranquilas se reducen a de 11am a 12pm y de 10pm a 11pm. Las horas de mayor afluencia son las de los fines de semana entre la 1pm y las 9pm, así que es mejor evitarlas.
   - q: ¿Qué horario tiene el Turf Tavern?
-    a: Actualmente abre todos los días de la semana de 11am a 11pm. Como el horario puede variar en festivos, le recomendamos comprobarlo antes si piensa desplazarse expresamente.
+    a: Abre todos los días de la semana de 11am a 11pm. Como el horario puede variar en festivos, le recomendamos comprobarlo antes si piensa desplazarse expresamente.
   - q: ¿Tiene mesas al aire libre?
     a: Sí. Los patios del jardín se apoyan en un tramo aún en pie de la muralla medieval de Oxford. En las tardes cálidas de fin de semana se llenan enseguida.
   - q: ¿Qué se puede ver cerca del Turf Tavern?
@@ -64,7 +64,7 @@ Haga lo mismo que en cualquier pub británico: acérquese a la barra, pida y pag
 
 Elegir bien la hora marca una enorme diferencia, porque el Turf es uno de los pubs más visitados de Oxford y no tiene muchas salas. Entre semana, la calma reina de 11am a 2pm y de nuevo de 10pm a 11pm. Los fines de semana las franjas tranquilas son más breves: de 11am a mediodía y de 10pm a 11pm.
 
-Procure no llegar un sábado o un domingo entre la 1pm y las 9pm. Es el momento de máxima afluencia: el jardín se llena y la cola de la barra se desborda hacia el patio. Actualmente abre todos los días a las 11am y cierra a las 11pm. Como el horario de los pubs puede cambiar en festivos, compruébelo antes de ir.
+Procure no llegar un sábado o un domingo entre la 1pm y las 9pm. Es el momento de máxima afluencia: el jardín se llena y la cola de la barra se desborda hacia el patio. Abre todos los días a las 11am y cierra a las 11pm. Como el horario de los pubs puede cambiar en festivos, compruébelo antes de ir.
 
 Entre semana, el mejor plan es tomar una cerveza a media mañana, antes de que llegue la clientela del almuerzo. En fin de semana, lo ideal es una última copa pasadas las 10pm, cuando los excursionistas de un día ya han cogido el tren de vuelta.
 

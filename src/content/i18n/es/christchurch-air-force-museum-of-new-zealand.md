@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: christchurch-air-force-museum-of-new-zealand
-srcHash: 'ff25e8ce8b25'
+srcHash: '8aadbfb44d24'
 title: 'Museo de la Fuerza Aérea de Nueva Zelanda: guía de viaje de Christchurch'
 description: En el 45 de Harvard Avenue, en el barrio de Wigram (Christchurch), se alza el Museo de la Fuerza Aérea de Nueva Zelanda, sobre el antiguo aeródromo donde nació la aviación militar del país. Con una valoración de 4.7★ (2,418 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene tener en cuenta.
-quickAnswer: El Museo de la Fuerza Aérea de Nueva Zelanda (Air Force Museum of New Zealand) ocupa el antiguo aeródromo de Wigram, en el 45 de Harvard Avenue (Christchurch), donde comenzó la aviación militar del país. Para recorrer las salas de aviones y probar el simulador de vuelo hacen falta entre dos y tres horas. Si tiene ocasión, reserve también una visita guiada a las zonas internas. El horario actual es de 9:30am–4:30pm, y quien llega a la hora de apertura suele adelantarse a los grupos escolares y a las familias.
+quickAnswer: El Museo de la Fuerza Aérea de Nueva Zelanda (Air Force Museum of New Zealand) ocupa el antiguo aeródromo de Wigram, en el 45 de Harvard Avenue (Christchurch), donde comenzó la aviación militar del país. Para recorrer las salas de aviones y probar el simulador de vuelo hacen falta entre dos y tres horas. Si tiene ocasión, reserve también una visita guiada a las zonas internas. El horario es de 9:30am–4:30pm, y quien llega a la hora de apertura suele adelantarse a los grupos escolares y a las familias.
 faq:
   - q: ¿Dónde se encuentra el Museo de la Fuerza Aérea de Nueva Zelanda?
     a: Está en el 45 de Harvard Avenue, en Wigram, un barrio periférico del suroeste de Christchurch. Ocupa el antiguo aeródromo de la Base Wigram de la RNZAF, a unos 15–20 minutos en coche del centro de la ciudad.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Lo razonable es reservar entre dos y tres horas. Necesitará algo más si contrata la visita guiada a las zonas internas o quiere probar el simulador de vuelo.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días de 9:30am–4:30pm. Como el horario puede variar en torno a los días festivos, consulte la web oficial antes de ir.
+    a: Abre todos los días de 9:30am–4:30pm. Como el horario puede variar en torno a los días festivos, consulte la web oficial antes de ir.
   - q: ¿Hay que reservar la visita guiada a las zonas internas?
     a: Las plazas son limitadas, de modo que conviene reservar con antelación en la web oficial del museo, sobre todo durante las vacaciones escolares. Allí figuran también los horarios vigentes de las visitas.
   - q: ¿Se puede llegar sin coche?
@@ -58,7 +58,7 @@ Si no tiene coche, puede tomar alguno de los autobuses de Christchurch Metro que
 Aquí, un poco de planificación marca la diferencia. Estos consejos le ayudarán a disfrutar más de la visita:
 
 - **Reserve primero la visita guiada y organice el resto en función de ella.** Recorra las salas antes o después de la hora fijada, no a toda prisa entre medias.
-- **Si puede, llegue a las 9:30am.** Por ahora abre todos los días de 9:30am–4:30pm. Presentarse a la hora de apertura suele librarle de los grupos escolares y de las familias, que se acumulan más tarde.
+- **Si puede, llegue a las 9:30am.** Abre todos los días de 9:30am–4:30pm. Presentarse a la hora de apertura suele librarle de los grupos escolares y de las familias, que se acumulan más tarde.
 - **Calcule al menos dos horas.** Si llega después de las 2pm, tendrá que pasar con prisas por delante del archivo y de las vitrinas de medallas.
 - **Trate con respeto el material conmemorativo.** Una parte de la colección rinde homenaje a tripulantes fallecidos. En esa zona los visitantes hablan en voz baja, y usted debería hacer lo mismo.
 - **Pregunte antes de tocar.** Algunas piezas están pensadas para ello, pero la mayoría de los aviones no. Los voluntarios y el personal de sala, muchos de ellos con verdadera experiencia en la fuerza aérea, le indicarán con gusto qué se puede tocar y qué no.

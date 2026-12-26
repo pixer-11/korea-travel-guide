@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tashkent-magic-city-park
-srcHash: 'c755839e45c5'
+srcHash: '4a6ca4a82e60'
 title: 'Magic City Park: Guía de Viaje de Taskent (4.6★)'
 description: 'Magic City Park es el parque de atracciones de temática de cuento de hadas de Taskent en la calle Bobur (Bobur Street): un pueblo de fantasía con edificios de colores pastel, un castillo iluminado, atracciones y cafeterías, abierto todos los días de 10:00 a 23:00. 4.6★ (7,864 reseñas). Lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Magic City Park es el parque de atracciones de temática de cuento de hadas de Taskent en la calle Bobur (Bobur Street): un pueblo de fantasía con edificios de colores pastel, un castillo iluminado, atracciones y cafeterías, abierto todos los días de 10:00 a 23:00. Es realmente popular entre las familias, así que lo mejor es ir un día entre semana por la tarde, antes de la hora de la cena, para evitar las peores aglomeraciones. Calcula entre dos y tres horas, y ve al menos una vez después del atardecer para ver cómo se encienden las luces.'
 faq:
   - q: ¿Cuál es el horario de Magic City Park?
-    a: Está abierto todos los días de la semana de 10:00 a 23:00, sin horarios reducidos indicados por el momento.
+    a: Está abierto todos los días de la semana de 10:00 a 23:00, sin horarios reducidos indicados.
   - q: ¿Cómo se llega a Magic City Park en Taskent?
     a: Está ubicado en la calle Bobur (Bobur Street). Un taxi o una app de transporte con conductor es la forma más fácil de llegar desde el centro de Taskent; también circulan autobuses públicos por la calle Bobur.
   - q: ¿Cuánto tiempo debería planear pasar allí?

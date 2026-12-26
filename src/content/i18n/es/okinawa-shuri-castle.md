@@ -76,7 +76,7 @@ Más allá de los salones principales, el recinto se abre hacia murallas con vis
 
 ## Cuándo ir
 
-El Castillo de Shuri no tiene por ahora días de cierre previstos, y su horario cambia según la temporada. De diciembre a marzo, la zona de pago abre de 8:30 a 18:00, con último acceso a las 17:30. De abril a noviembre cierra a las 19:00, con último acceso a las 18:30. La zona gratuita abre a las 8:00 y cierra media hora después que la de pago.
+El Castillo de Shuri no tiene días de cierre previstos, y su horario cambia según la temporada. De diciembre a marzo, la zona de pago abre de 8:30 a 18:00, con último acceso a las 17:30. De abril a noviembre cierra a las 19:00, con último acceso a las 18:30. La zona gratuita abre a las 8:00 y cierra media hora después que la de pago.
 
 La primera hora de la mañana ya no es el momento tranquilo. La previsión del parque marca de 8:30 a 11:00 como muy concurrido, y de 12:00 a 14:00 y a partir de las 17:00 como relativamente vacío. A última hora de la tarde, además, la luz tiñe de dorado los muros rojos.
 

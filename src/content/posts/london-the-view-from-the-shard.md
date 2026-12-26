@@ -70,18 +70,18 @@ place:
 tags:
   - "london"
   - "viewpoint"
-quickAnswer: "The View from The Shard is the observation deck on floors 68–72 of the Shard, beside London Bridge station in Southwark, with views of up to 40 miles on a clear day. Book a timed ticket and aim for weekdays between 11am and 2pm or weekends between 10am and 12pm, the quietest windows. Currently it is closed Monday and Tuesday and stays open until 10pm on Saturdays."
+quickAnswer: The View from The Shard is the observation deck on floors 68–72 of the Shard, beside London Bridge station in Southwark, with views of up to 40 miles on a clear day. Book a timed ticket and aim for weekdays between 11am and 2pm or weekends between 10am and 12pm, the quietest windows. It is closed Monday and Tuesday and stays open until 10pm on Saturdays.
 faq:
-  - q: "When is the quietest time to visit The View from The Shard?"
-    a: "Crowd forecasts put the quietest times at 11am–2pm on weekdays and 10am–12pm at weekends. Weekend afternoons and evenings, from 12pm to 10pm, are the busiest."
-  - q: "What is the nearest station to The Shard?"
-    a: "London Bridge, directly underneath it. It's served by the Northern and Jubilee lines plus National Rail, including Thameslink and Southern trains."
-  - q: "What happens if it's cloudy?"
-    a: "The View offers a good visibility guarantee: if the view is poor, you can visit again for free. Check the official site for how to claim it."
-  - q: "How long should I spend at The View from The Shard?"
-    a: "Allow about an hour, including security and both viewing levels: the indoor galleries on floors 68–69 and the partly open-air floor 72."
-  - q: "Is it open every day?"
-    a: "Not at the moment. It's currently closed on Monday and Tuesday, open 11am–7pm Wednesday to Friday and Sunday, and 10am–10pm on Saturday. Hours change seasonally, so check the official site."
+  - q: When is the quietest time to visit The View from The Shard?
+    a: Crowd forecasts put the quietest times at 11am–2pm on weekdays and 10am–12pm at weekends. Weekend afternoons and evenings, from 12pm to 10pm, are the busiest.
+  - q: What is the nearest station to The Shard?
+    a: London Bridge, directly underneath it. It's served by the Northern and Jubilee lines plus National Rail, including Thameslink and Southern trains.
+  - q: What happens if it's cloudy?
+    a: 'The View offers a good visibility guarantee: if the view is poor, you can visit again for free. Check the official site for how to claim it.'
+  - q: How long should I spend at The View from The Shard?
+    a: 'Allow about an hour, including security and both viewing levels: the indoor galleries on floors 68–69 and the partly open-air floor 72.'
+  - q: Is it open every day?
+    a: Not at the moment. It's closed on Monday and Tuesday, open 11am–7pm Wednesday to Friday and Sunday, and 10am–10pm on Saturday. Hours change seasonally, so check the official site.
 aiGenerated: true
 draft: false
 ---
@@ -126,9 +126,9 @@ Then climb to **floor 72**, the highest public level. It is partly open to the a
 
 ## Timing your slot
 
-Hours shift through the year and on holidays, so check the official site for this month. At the moment it's **closed Monday and Tuesday**. Wednesday to Friday and Sunday it runs 11am–7pm, and Saturday stretches from 10am to 10pm.
+Hours shift through the year and on holidays, so check the official site for this month. It's **closed Monday and Tuesday**. Wednesday to Friday and Sunday it runs 11am–7pm, and Saturday stretches from 10am to 10pm.
 
-Crowd forecasts are clear. On weekdays it's usually calmest between **11am and 2pm**. At weekends the quiet window is **10am to 12pm**, which in practice means Saturday morning, since Sunday doors currently open at 11am.
+Crowd forecasts are clear. On weekdays it's usually calmest between **11am and 2pm**. At weekends the quiet window is **10am to 12pm**, which in practice means Saturday morning, since Sunday doors open at 11am.
 
 Try not to book a weekend slot after 12pm. From then until 10pm is the busiest stretch, and the glass edges fill two deep. Saturday's late opening is the time to see the city lights come on, but expect company.
 

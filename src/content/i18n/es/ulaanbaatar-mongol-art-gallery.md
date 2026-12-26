@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ulaanbaatar-mongol-art-gallery
-srcHash: '7b657865461a'
+srcHash: '0d67d9a58a9b'
 title: 'Mongol Art Gallery: guía de viaje de Ulán Bator'
 description: En el distrito de Bayanzürkh, en Ulán Bator, la Mongol Art Gallery es una galería de arte pequeña que recibe valoraciones buenas de forma constante. Su dirección es BZD - 26 khoroo.
-quickAnswer: En el distrito de Bayanzürkh, en Ulán Bator, la Mongol Art Gallery es una galería de arte pequeña que recibe valoraciones buenas de forma constante. Se encuentra en BZD - 26 khoroo. Actualmente abre de lunes a viernes de 10am–6pm y los fines de semana de 10am–5pm. La visita lleva entre 30–60 minutos. Lo más práctico es llegar en taxi o con una aplicación de transporte, indicando la dirección.
+quickAnswer: En el distrito de Bayanzürkh, en Ulán Bator, la Mongol Art Gallery es una galería de arte pequeña que recibe valoraciones buenas de forma constante. Se encuentra en BZD - 26 khoroo. Abre de lunes a viernes de 10am–6pm y los fines de semana de 10am–5pm. La visita lleva entre 30–60 minutos. Lo más práctico es llegar en taxi o con una aplicación de transporte, indicando la dirección.
 faq:
   - q: ¿Dónde se encuentra la Mongol Art Gallery en Ulán Bator?
     a: Está en el distrito de Bayanzürkh, en BZD - 26 khoroo, Ulán Bator 13313, al este de la plaza Sükhbaatar. Si va en taxi, muestre al conductor la dirección junto con la ubicación marcada en un mapa.
   - q: ¿Cuál es su horario?
-    a: Actualmente abre de lunes a viernes de 10am–6pm, y sábados y domingos de 10am–5pm. En fiestas como el Tsagaan Sar o el Naadam el horario puede variar, así que conviene consultar la ficha antes de ir.
+    a: Abre de lunes a viernes de 10am–6pm, y sábados y domingos de 10am–5pm. En fiestas como el Tsagaan Sar o el Naadam el horario puede variar, así que conviene consultar la ficha antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 30–60 minutos. Reserve además un margen para cruzar la ciudad, ya que en hora punta el tráfico de la avenida de la Paz avanza despacio.
   - q: ¿Puedo sacar de Mongolia las obras que compre?

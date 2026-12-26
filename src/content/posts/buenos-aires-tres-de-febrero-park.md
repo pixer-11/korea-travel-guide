@@ -51,18 +51,18 @@ place:
 tags:
   - "buenos aires"
   - "park"
-quickAnswer: "Tres de Febrero Park, better known as the Bosques de Palermo, is Buenos Aires' largest landscaped park, in the Palermo neighbourhood. It has lakes with paddle boats, the Rosedal rose garden and the Galileo Galilei Planetarium. Google currently lists it as closed on Monday and open 8am–8pm Tuesday to Sunday. Weekends are packed from 1pm–8pm, so go on a weekday or before 1pm at the weekend."
+quickAnswer: Tres de Febrero Park, better known as the Bosques de Palermo, is Buenos Aires' largest landscaped park, in the Palermo neighbourhood. It has lakes with paddle boats, the Rosedal rose garden and the Galileo Galilei Planetarium. Google lists it as closed on Monday and open 8am–8pm Tuesday to Sunday. Weekends are packed from 1pm–8pm, so go on a weekday or before 1pm at the weekend.
 faq:
-  - q: "When is the quietest time to visit Tres de Febrero Park?"
-    a: "The forecast peak is weekends from 1pm–8pm, so avoid those hours. Weekdays, or a weekend morning soon after the 8am opening, are much calmer."
-  - q: "Is the park open on Mondays?"
-    a: "At the moment Google lists Monday as closed. Tuesday to Sunday it shows 8am–8pm. Hours change with the season, so check the city government site before going."
-  - q: "How do I get to Tres de Febrero Park by Subte?"
-    a: "Take Line D to Plaza Italia. Then walk up Av. Sarmiento past the Ecoparque and the planetarium, which takes about 15–20 minutes to reach the lakes and the Rosedal."
-  - q: "How long should I spend there?"
-    a: "Allow about two hours for the Rosedal and the lakes. Make it half a day if you add a planetarium show, the Japanese Garden or a picnic."
-  - q: "When do the roses bloom?"
-    a: "The Rosedal is at its best in spring and early summer, roughly October to December. Some roses keep flowering into autumn."
+  - q: When is the quietest time to visit Tres de Febrero Park?
+    a: The forecast peak is weekends from 1pm–8pm, so avoid those hours. Weekdays, or a weekend morning soon after the 8am opening, are much calmer.
+  - q: Is the park open on Mondays?
+    a: Google lists Monday as closed. Tuesday to Sunday it shows 8am–8pm. Hours change with the season, so check the city government site before going.
+  - q: How do I get to Tres de Febrero Park by Subte?
+    a: Take Line D to Plaza Italia. Then walk up Av. Sarmiento past the Ecoparque and the planetarium, which takes about 15–20 minutes to reach the lakes and the Rosedal.
+  - q: How long should I spend there?
+    a: Allow about two hours for the Rosedal and the lakes. Make it half a day if you add a planetarium show, the Japanese Garden or a picnic.
+  - q: When do the roses bloom?
+    a: The Rosedal is at its best in spring and early summer, roughly October to December. Some roses keep flowering into autumn.
 aiGenerated: true
 draft: false
 ---
@@ -115,4 +115,4 @@ Pack a blanket and something to share. Argentines settle on the grass in groups,
 
 Weekend kiosks and street vendors are usually cash-first. Carry small notes and pesos for the boats and snacks. There is no tipping at the park itself.
 
-Mind the schedule. Google currently lists the park as closed on Mondays, which usually means the Rosedal gates, and open 8am–8pm Tuesday to Sunday. Opening times change with the season and around holidays, so check the Buenos Aires city government site for this month's hours before you go.
+Mind the schedule. Google lists the park as closed on Mondays, which usually means the Rosedal gates, and open 8am–8pm Tuesday to Sunday. Opening times change with the season and around holidays, so check the Buenos Aires city government site for this month's hours before you go.

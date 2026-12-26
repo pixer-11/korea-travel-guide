@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-gallery-of-modern-art
-srcHash: '80805f75fb49'
+srcHash: '99c46a095493'
 title: 'Galería de Arte Moderno (GoMA): guía de viaje de Glasgow (4.0★)'
 description: En pleno centro de Glasgow, la Galería de Arte Moderno ocupa un edificio de Royal Exchange Square, a poca distancia a pie del metro de Buchanan Street y de la estación de Queen Street. Con una valoración de 4.0★ (1,561 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En pleno centro de Glasgow, la Galería de Arte Moderno (Gallery of Modern Art) ocupa un edificio de Royal Exchange Square, a poca distancia a pie del metro de Buchanan Street y de la estación de Queen Street. Los momentos más tranquilos son los días laborables de 10am–11am y de 4pm–5pm. Conviene evitar los fines de semana de 12pm–4pm, la franja en la que suele haber más gente. Para recorrerla hacen falta entre una hora y 90 minutos.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Entre una hora y 90 minutos bastan para ver la sala principal y las galerías de las plantas superiores. Si piensa utilizar la biblioteca del sótano (Library at GoMA), reserve algo más de tiempo.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre a las 10am de lunes a jueves y los sábados, y a las 11am los viernes y domingos. Cierra todos los días a las 5pm. En época de festivos, conviene consultar la web de Glasgow Museums.
+    a: Abre a las 10am de lunes a jueves y los sábados, y a las 11am los viernes y domingos. Cierra todos los días a las 5pm. En época de festivos, conviene consultar la web de Glasgow Museums.
   - q: ¿Qué hay cerca?
     a: Delante mismo de la galería se alza la estatua de Wellington con su cono de tráfico. George Square queda a un corto paseo. Al otro lado de Buchanan Street, en Mitchell Lane, se encuentra The Lighthouse, el edificio diseñado por Mackintosh.
 ---
@@ -36,7 +36,7 @@ Calcule entre una hora y 90 minutos. La galería no gira en torno a ningún cuad
 
 ## Cuándo ir para evitar las aglomeraciones
 
-Por ahora, el horario de apertura cambia según el día. De lunes a jueves y los sábados abre a las 10am; los viernes y domingos, a las 11am. Todos los días cierra a las 5pm. Como el horario de los museos puede variar en torno a los festivos, compruebe la web oficial esa misma semana.
+El horario de apertura cambia según el día. De lunes a jueves y los sábados abre a las 10am; los viernes y domingos, a las 11am. Todos los días cierra a las 5pm. Como el horario de los museos puede variar en torno a los festivos, compruebe la web oficial esa misma semana.
 
 Según la afluencia habitual, entre semana los momentos más tranquilos son de 10am–11am y de 4pm–5pm. La franja temprana solo es posible de lunes a jueves, puesto que los viernes no se abre hasta las 11am. Procure no llegar un fin de semana entre las 12pm y las 4pm: a esas horas la sala principal se llena de gente que entra al paso mientras hace compras en Buchanan Street.
 

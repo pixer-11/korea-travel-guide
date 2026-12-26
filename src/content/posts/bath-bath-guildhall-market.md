@@ -40,18 +40,18 @@ place:
 tags:
   - "bath"
   - "local market"
-quickAnswer: "Bath Guildhall Market is a covered Bath stone market on High Street in central Bath, a few steps from Bath Abbey and Pulteney Bridge, with deli, sweet, book and pet supply stalls plus a café. At the moment it opens Monday to Saturday, 9am–5pm, and is closed on Sundays. Allow 30–45 minutes, or longer if you sit down at the café."
+quickAnswer: Bath Guildhall Market is a covered Bath stone market on High Street in central Bath, a few steps from Bath Abbey and Pulteney Bridge, with deli, sweet, book and pet supply stalls plus a café. It opens Monday to Saturday, 9am–5pm, and is closed on Sundays. Allow 30–45 minutes, or longer if you sit down at the café.
 faq:
-  - q: "Where exactly is Bath Guildhall Market?"
-    a: "It's on High Street in central Bath (BA2 4AW), next to the Guildhall, with a second entrance from Grand Parade by the river. Bath Abbey is a few minutes' walk south and Pulteney Bridge is just to the north."
-  - q: "Is Bath Guildhall Market open on Sundays?"
-    a: "No. It is currently closed on Sundays and open Monday to Saturday, 9am–5pm. Check the official listings before going, as hours can change around holidays."
-  - q: "How long should I spend there?"
-    a: "Allow 30–45 minutes to walk the stalls and look at the building. Stay longer if you stop at the café."
-  - q: "What can I buy at the market?"
-    a: "Expect deli food, confectionery, books and pet supplies, plus a café. Which stalls are there changes over time, so think of it as a browse rather than a set shopping list."
-  - q: "How do I get there from Bath Spa station?"
-    a: "Walk north through the city centre towards Bath Abbey and carry on up High Street. It takes roughly 10–15 minutes on foot."
+  - q: Where exactly is Bath Guildhall Market?
+    a: It's on High Street in central Bath (BA2 4AW), next to the Guildhall, with a second entrance from Grand Parade by the river. Bath Abbey is a few minutes' walk south and Pulteney Bridge is just to the north.
+  - q: Is Bath Guildhall Market open on Sundays?
+    a: No. It is closed on Sundays and open Monday to Saturday, 9am–5pm. Check the official listings before going, as hours can change around holidays.
+  - q: How long should I spend there?
+    a: Allow 30–45 minutes to walk the stalls and look at the building. Stay longer if you stop at the café.
+  - q: What can I buy at the market?
+    a: Expect deli food, confectionery, books and pet supplies, plus a café. Which stalls are there changes over time, so think of it as a browse rather than a set shopping list.
+  - q: How do I get there from Bath Spa station?
+    a: Walk north through the city centre towards Bath Abbey and carry on up High Street. It takes roughly 10–15 minutes on foot.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
@@ -101,7 +101,7 @@ Bath fills with day-trippers from late morning, so arriving soon after the 9am o
 
 ## Planning around the hours
 
-At the moment the market opens Monday to Saturday from 9am to 5pm. It is currently closed on Sundays, a costly surprise if you have built a weekend trip around it. Visit on Saturday instead, or plan a Sunday around the Abbey and the riverside.
+The market opens Monday to Saturday from 9am to 5pm. It is closed on Sundays, a costly surprise if you have built a weekend trip around it. Visit on Saturday instead, or plan a Sunday around the Abbey and the riverside.
 
 Some individual stalls may keep shorter hours than the building, especially late in the afternoon. If there is one trader you want, go earlier in the day. Check the market's official listings before a special trip, as hours can change around public holidays.
 

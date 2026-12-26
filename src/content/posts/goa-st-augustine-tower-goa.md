@@ -60,12 +60,7 @@ place:
 tags:
   - goa
   - old quarter
-quickAnswer: >-
-  St. Augustine Tower in Old Goa is the 46m laterite bell tower left standing
-  from an Augustinian church complex completed in 1602, on Holy Hill a short
-  walk from the Basilica of Bom Jesus. It is currently listed as open 9am–5pm.
-  The quietest times are usually 9am–11am on weekdays and 9am–10am on weekends;
-  weekends from 11am to 5pm are the time to avoid.
+quickAnswer: St. Augustine Tower in Old Goa is the 46m laterite bell tower left standing from an Augustinian church complex completed in 1602, on Holy Hill a short walk from the Basilica of Bom Jesus. It is listed as open 9am–5pm. The quietest times are usually 9am–11am on weekdays and 9am–10am on weekends; weekends from 11am to 5pm are the time to avoid.
 faq:
   - q: When is the quietest time to visit St. Augustine Tower?
     a: >-
@@ -126,7 +121,7 @@ A few practical habits help:
 - **Dress for the church next door.** The ruin itself isn't a place of worship, but most people pair it with the Basilica and Sé Cathedral, which still hold services. Covered shoulders and knees keep the day simple.
 - **Check details at the gate.** The site is run as a protected monument. Entry rules and any ticketing are posted at the entrance, and the official Archaeological Survey of India listings carry current information.
 
-The listing currently shows 9am–5pm. Heritage sites shift their hours through the year and around holidays, though, so confirm before you make a special trip.
+The listing shows 9am–5pm. Heritage sites shift their hours through the year and around holidays, though, so confirm before you make a special trip.
 
 ## Pairing it with the rest of Old Goa
 

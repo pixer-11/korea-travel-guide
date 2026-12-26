@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaikoura-kaikoura-lookout
-srcHash: '4abcf9d580db'
+srcHash: '54777dc42f62'
 title: 'Kaikoura Lookout: guía de viaje (4.7★)'
 description: En la colina que domina Kaikōura, en el 274 de Scarborough Street (South Bay), se encuentra el mirador Kaikoura Lookout. Con una valoración de 4.7★ (628 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador Kaikoura Lookout se alza sobre la ciudad de Kaikōura, en el 274 de Scarborough Street, en South Bay. Desde un único punto se contemplan las dos bahías, la península de Kaikōura y la cordillera Seaward Kaikōura. Los fines de semana, la franja más tranquila es de 7am a 9am. Conviene evitar el tramo de 12pm a 11pm, que es cuando más gente acude.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Bastan entre 15 y 30 minutos para disfrutar de la vista de ambas bahías, la península y la cordillera Seaward Kaikōura. Si quiere esperar a que cambie la luz, quédese más tiempo.
   - q: ¿Se puede ir al amanecer?
-    a: Sí. Según la información actual, el mirador abre las 24 horas. El sol sale sobre el Pacífico e ilumina las montañas que quedan a su espalda. Como se trata de una calle residencial, le rogamos que no haga ruido.
+    a: Sí. Según la información publicada, el mirador abre las 24 horas. El sol sale sobre el Pacífico e ilumina las montañas que quedan a su espalda. Como se trata de una calle residencial, le rogamos que no haga ruido.
   - q: ¿Qué hay en los alrededores?
     a: A poca distancia en coche, siguiendo la península, se encuentran el sendero de la península de Kaikōura (Kaikōura Peninsula Walkway), la colonia de lobos marinos de Point Kean y Fyffe House.
 ---
@@ -36,7 +36,7 @@ El mirador se encuentra en el 274 de Scarborough Street, South Bay, Kaikōura 73
 
 ## A qué hora ir
 
-Según la información actual, el mirador abre las 24 horas, así que todo depende de la luz y de la afluencia. Los fines de semana, la mayor calma se da entre las 7am y las 9am. A primera hora, además, la vista luce especialmente: el sol asoma sobre el Pacífico e ilumina las laderas de las montañas.
+Según la información publicada, el mirador abre las 24 horas, así que todo depende de la luz y de la afluencia. Los fines de semana, la mayor calma se da entre las 7am y las 9am. A primera hora, además, la vista luce especialmente: el sol asoma sobre el Pacífico e ilumina las laderas de las montañas.
 
 Evite los fines de semana de 12pm a 11pm. Es la franja de mayor afluencia, cuando las autocaravanas y los excursionistas de un día llenan el pequeño aparcamiento. Fuera de las vacaciones escolares, el mirador pasa mucho más desapercibido que los barcos de avistamiento de ballenas que zarpan de la ciudad.
 

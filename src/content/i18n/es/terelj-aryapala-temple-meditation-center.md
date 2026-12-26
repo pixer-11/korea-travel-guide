@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: terelj-aryapala-temple-meditation-center
-srcHash: '7802bc783d73'
+srcHash: '1a6758ee444c'
 title: 'Centro de Meditación del Templo Aryapala: guía de viaje de Terelj'
 description: En una ladera rocosa del Parque Nacional Gorkhi-Terelj, a pocos minutos en coche de la Roca Tortuga y a unos 70 km del centro de Ulán Bator, se alza el Centro de Meditación del Templo Aryapala. Con 4.6★ (474 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En una ladera rocosa del Parque Nacional Gorkhi-Terelj, a pocos minutos en coche de la Roca Tortuga y a unos 70 km del centro de Ulán Bator, se alza el Centro de Meditación del Templo Aryapala. Actualmente abre todos los días de 9am a 6pm, aunque el horario del templo puede variar a lo largo del año, de modo que conviene comprobarlo antes de ir. Calcule entre 1 y 2 horas para la visita, incluidas la empinada subida y la bajada a pie.
+quickAnswer: En una ladera rocosa del Parque Nacional Gorkhi-Terelj, a pocos minutos en coche de la Roca Tortuga y a unos 70 km del centro de Ulán Bator, se alza el Centro de Meditación del Templo Aryapala. Abre todos los días de 9am a 6pm, aunque el horario del templo puede variar a lo largo del año, de modo que conviene comprobarlo antes de ir. Calcule entre 1 y 2 horas para la visita, incluidas la empinada subida y la bajada a pie.
 faq:
   - q: ¿Cómo se llega al templo Aryapala desde Ulán Bator?
     a: 'Lo más práctico es contratar un conductor o apuntarse a una excursión a Terelj. El trayecto dura entre 1,5 y 2 horas hacia el este: se atraviesa Nalaikh, se entra en el Parque Nacional Gorkhi-Terelj, se deja atrás la Roca Tortuga y, por último, una corta pista de tierra conduce al inicio del sendero. Los autobuses públicos solo llegan hasta el pueblo de Terelj.'
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre todos los días de 9am a 6pm. Como el horario del templo puede cambiar según la época del año y en días festivos, confírmelo con su conductor o con el campamento antes de salir.
+    a: Abre todos los días de 9am a 6pm. Como el horario del templo puede cambiar según la época del año y en días festivos, confírmelo con su conductor o con el campamento antes de salir.
   - q: ¿Es dura la subida?
     a: Primero hay un sendero de pendiente moderada y después una larga escalinata que, según la tradición, tiene 108 peldaños, todo ello a unos 1.600 m de altitud. La mayoría de los visitantes con una forma física razonable la completan en 20–30 minutos a ritmo tranquilo.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -52,4 +52,4 @@ En dos horas da tiempo a subir, ver la sala y bajar sin prisas, de modo que en u
 - **Paseo a caballo o almuerzo en un campamento de *ger*:** los campamentos del valle del río Tuul alquilan caballos por horas.
 - **Estatua ecuestre de Gengis Kan:** la gigantesca estatua de acero de Tsonjin Boldog, una parada muy oportuna en el camino de vuelta a Ulán Bator.
 
-Entre junio y septiembre los senderos están secos y el valle luce verde. También se puede visitar en invierno, pero cuente con hielo en los peldaños y temperaturas muy por debajo de cero. Además, como actualmente la sala cierra a las 6pm, conviene llegar al inicio del sendero con tiempo suficiente para subir antes del cierre.
+Entre junio y septiembre los senderos están secos y el valle luce verde. También se puede visitar en invierno, pero cuente con hielo en los peldaños y temperaturas muy por debajo de cero. Además, como la sala cierra a las 6pm, conviene llegar al inicio del sendero con tiempo suficiente para subir antes del cierre.

@@ -58,7 +58,7 @@ faq:
   - q: How long should I spend there?
     a: 15–30 minutes is enough for the view over both bays, the peninsula and the Seaward Kaikōura Range. Stay longer if you're waiting for the light to change.
   - q: Can I visit at sunrise?
-    a: Yes. It's currently listed as open 24 hours, and the sun rises over the Pacific, lighting the mountains behind you. Keep noise down, because it's a residential street.
+    a: Yes. It's listed as open 24 hours, and the sun rises over the Pacific, lighting the mountains behind you. Keep noise down, because it's a residential street.
   - q: What's nearby?
     a: The Kaikōura Peninsula Walkway, the fur seals at Point Kean and Fyffe House are all a short drive away along the peninsula.
 aiGenerated: true
@@ -92,7 +92,7 @@ The lookout is at 274 Scarborough Street, South Bay, Kaikōura 7300. That's a sh
 
 ## Choosing your hour
 
-The lookout is currently listed as open 24 hours, so the only question is the light and the crowd. On weekends it's calmest between 7am and 9am. Early morning also suits the view, because the sun comes up over the Pacific and lights the mountain faces.
+The lookout is listed as open 24 hours, so the only question is the light and the crowd. On weekends it's calmest between 7am and 9am. Early morning also suits the view, because the sun comes up over the Pacific and lights the mountain faces.
 
 Avoid weekends from 12pm to 11pm. That's the busiest window, when campervans and day-trippers fill the small parking area. Outside school holidays, the lookout is a much lower-profile stop than the whale-watching boats in town.
 

@@ -51,12 +51,12 @@ place:
 tags:
   - "christchurch"
   - "art gallery"
-quickAnswer: "Ravenscar House Museum sits at 52 Rolleston Avenue in Christchurch Central City, across from the Botanic Gardens. It shows a private collection of New Zealand art, design and antiquities, arranged room by room like a lived-in home. It currently opens 10am–5pm, and weekday mornings from 10am–11am, lunchtime from 12pm–1pm and the last hour from 4pm–5pm are usually the calmest."
+quickAnswer: Ravenscar House Museum sits at 52 Rolleston Avenue in Christchurch Central City, across from the Botanic Gardens. It shows a private collection of New Zealand art, design and antiquities, arranged room by room like a lived-in home. It opens 10am–5pm, and weekday mornings from 10am–11am, lunchtime from 12pm–1pm and the last hour from 4pm–5pm are usually the calmest.
 faq:
   - q: When is the quietest time to visit Ravenscar House Museum?
     a: On weekdays, 10am–11am, 12pm–1pm and 4pm–5pm are usually the calmest. Weekends tend to stay busy all day, from 10am to 5pm.
   - q: What are the opening hours?
-    a: At the moment it opens 10am–5pm, Monday to Sunday. Museum hours can change through the year and on public holidays, so check the official site before you go.
+    a: It opens 10am–5pm, Monday to Sunday. Museum hours can change through the year and on public holidays, so check the official site before you go.
   - q: How long should I spend there?
     a: Most visitors need 45 minutes to an hour and a half. It's a small, house-scale museum, so it fits easily alongside the Arts Centre or the Botanic Gardens in the same day.
   - q: How do I get there from the city centre?
@@ -97,7 +97,7 @@ Ravenscar is still a quieter find. Most visitors on this strip head for the bigg
 
 On weekdays it's calmest from 10am–11am, again from 12pm–1pm, and in the last hour from 4pm–5pm. Weekends are a different story. Saturdays and Sundays usually stay busy from 10am–5pm, so if you can only come at the weekend, expect to share each room.
 
-At the moment the museum opens 10am–5pm every day. Museum hours can change through the year and on public holidays, so check the official site for this month's times before you go. Most people need 45 minutes to an hour and a half.
+The museum opens 10am–5pm every day. Museum hours can change through the year and on public holidays, so check the official site for this month's times before you go. Most people need 45 minutes to an hour and a half.
 
 ## Moving through a house, not a gallery
 

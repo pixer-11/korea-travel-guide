@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: davao-national-museum-of-the-philippines-davao
-srcHash: '6fb55aa3bee1'
+srcHash: '41e64adb95e5'
 title: 'Museo Nacional de Filipinas en Davao: guía de viaje'
 description: En la calle Palma Gil, dentro del distrito de Poblacion de la ciudad de Davao, se encuentra el Museo Nacional de Filipinas en Davao, a pocos pasos de People's Park y de la Catedral de San Pedro. Con 4.8★ (238 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao) se encuentra en la calle Palma Gil, en el distrito de Poblacion de la ciudad de Davao, a pocos pasos de People's Park y de la Catedral de San Pedro. Actualmente abre todos los días de 9am–5pm. Entre semana, la franja más tranquila es la de 9am–10am. Los fines de semana conviene evitar el intervalo de 10am–3pm y aprovechar la calma de 4pm–5pm.
+quickAnswer: El Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao) se encuentra en la calle Palma Gil, en el distrito de Poblacion de la ciudad de Davao, a pocos pasos de People's Park y de la Catedral de San Pedro. Abre todos los días de 9am–5pm. Entre semana, la franja más tranquila es la de 9am–10am. Los fines de semana conviene evitar el intervalo de 10am–3pm y aprovechar la calma de 4pm–5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Nacional en Davao?
     a: Entre semana suele haber menos gente de 9am–10am, justo al abrir. Los fines de semana, la franja más sosegada suele ser la de 4pm–5pm. Los sábados y domingos procure no llegar entre las 10am y las 3pm, porque es cuando más afluencia suele haber.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, actualmente abre todos los días de 9am–5pm, incluidos los lunes. Como el horario de los museos puede variar según la temporada y en días festivos, le recomendamos consultar el sitio oficial del Museo Nacional o sus redes sociales antes de ir.
+    a: Según Google, abre todos los días de 9am–5pm, incluidos los lunes. Como el horario de los museos puede variar según la temporada y en días festivos, le recomendamos consultar el sitio oficial del Museo Nacional o sus redes sociales antes de ir.
   - q: ¿Cómo se llega?
     a: El museo está en la calle Palma Gil, en el distrito de Poblacion, cerca de People's Park. Lo más cómodo es pedir un Grab o tomar un taxi con taxímetro. Desde el Aeropuerto Internacional Francisco Bangoy, el trayecto dura entre 30–45 minutos aproximadamente, según el tráfico. Si se aloja en el centro, muchas veces podrá ir a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -32,7 +32,7 @@ Reserve una o dos horas. Es tiempo suficiente para verlo todo sin prisas y dejar
 
 ## Cuándo ir
 
-Por ahora, el horario es sencillo. Según Google, abre de 9am–5pm los siete días de la semana, lunes incluido. No obstante, el horario de los museos varía a lo largo del año y en torno a los días festivos, así que antes de ir consulte en el sitio oficial del Museo Nacional o en sus redes sociales el calendario del mes en curso.
+El horario es sencillo. Según Google, abre de 9am–5pm los siete días de la semana, lunes incluido. No obstante, el horario de los museos varía a lo largo del año y en torno a los días festivos, así que antes de ir consulte en el sitio oficial del Museo Nacional o en sus redes sociales el calendario del mes en curso.
 
 La previsión de BestTime, elaborada a partir de los patrones de visita habituales, resulta bastante clara:
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: akhaltsikhe-the-akhaltsikhe-synagogue
-srcHash: 'c098f3db1ccd'
+srcHash: '80583799668f'
 title: 'La sinagoga de Ajaltsije: guía de viaje'
 description: En Ajaltsije, capital de la región georgiana de Samtsje-Yavajeti, se conserva una sinagoga que es una de las últimas huellas materiales de la comunidad judía que antaño llenaba la ciudad.
-quickAnswer: En Ajaltsije, capital de la región georgiana de Samtsje-Yavajeti, se conserva una sinagoga que es una de las últimas huellas materiales de la comunidad judía que antaño llenaba la ciudad. Es una parada tranquila que pasa inadvertida para la mayoría de quienes visitan la fortaleza de Rabati. Aunque Google indica actualmente que está abierta las 24 horas, la sala de oración puede estar cerrada con llave. Calcule una visita breve, de 20–40 minutos, y prepárese para buscar a la persona que la custodia.
+quickAnswer: En Ajaltsije, capital de la región georgiana de Samtsje-Yavajeti, se conserva una sinagoga que es una de las últimas huellas materiales de la comunidad judía que antaño llenaba la ciudad. Es una parada tranquila que pasa inadvertida para la mayoría de quienes visitan la fortaleza de Rabati. Aunque Google indica que está abierta las 24 horas, la sala de oración puede estar cerrada con llave. Calcule una visita breve, de 20–40 minutos, y prepárese para buscar a la persona que la custodia.
 faq:
   - q: ¿De verdad la sinagoga de Ajaltsije abre las 24 horas?
     a: Así figura actualmente en Google, pero el dato se refiere sobre todo al acceso al recinto. Como la sala de oración suele estar cerrada con llave, conviene ir de día y estar dispuesto a preguntar en los alrededores, o a través de su alojamiento, quién guarda la llave.

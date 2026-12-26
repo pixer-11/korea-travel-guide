@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: yogyakarta-heha-sky-view
-srcHash: 'c83dd2fc767b'
+srcHash: 'b50ea06fca86'
 title: 'HeHa Sky View: guía de viaje de Yogyakarta (4.5★)'
 description: 'En la cresta de Bukit Patuk, en Patuk (Gunungkidul) y a una hora en coche al este del centro de Yogyakarta, HeHa Sky View reúne en tres plantas un restaurante, una cafetería y puestos de comida callejera con vistas a la ciudad y al campo. Valoración de 4.5★ (36,593 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la cresta de Bukit Patuk, en Patuk (Gunungkidul) y a una hora en coche aproximadamente al este del centro de Yogyakarta, HeHa Sky View es un complejo escalonado en la ladera con restaurante, cafetería y puestos de comida callejera repartidos en tres plantas, desde donde se domina la ciudad y el campo. En la actualidad abre de 10am a 9pm entre semana y de 8am a 9pm los fines de semana. Conviene llegar a última hora de la tarde para ver la llanura con luz natural y quedarse hasta que se enciendan las luces de la ciudad. Antes de subir, deje organizado cómo volverá.
+quickAnswer: En la cresta de Bukit Patuk, en Patuk (Gunungkidul) y a una hora en coche aproximadamente al este del centro de Yogyakarta, HeHa Sky View es un complejo escalonado en la ladera con restaurante, cafetería y puestos de comida callejera repartidos en tres plantas, desde donde se domina la ciudad y el campo. Abre de 10am a 9pm entre semana y de 8am a 9pm los fines de semana. Conviene llegar a última hora de la tarde para ver la llanura con luz natural y quedarse hasta que se enciendan las luces de la ciudad. Antes de subir, deje organizado cómo volverá.
 faq:
   - q: ¿A qué distancia está HeHa Sky View del centro de Yogyakarta?
     a: Se encuentra en Patuk (Gunungkidul), en las colinas situadas al este de la ciudad. Saliendo por la Jl. Wonosari, el trayecto en coche suele durar alrededor de una hora, según el tráfico.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 10am a 9pm de lunes a viernes y de 8am a 9pm los sábados y domingos. Como el horario puede variar, compruébelo antes de ir.
+    a: Abre de 10am a 9pm de lunes a viernes y de 8am a 9pm los sábados y domingos. Como el horario puede variar, compruébelo antes de ir.
   - q: ¿Cuál es el mejor momento para disfrutar de las vistas?
     a: Llegue a última hora de la tarde para ver la llanura con luz natural y, tras la puesta de sol, las luces de la ciudad. La estación seca, aproximadamente de mayo a septiembre, ofrece los cielos más despejados. Las mañanas de fin de semana, desde las 8am, son una alternativa más fresca y tranquila.
   - q: ¿Cuánto tiempo conviene dedicarle?

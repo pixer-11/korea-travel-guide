@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: alexandria-serapeum-of-alexandria
-srcHash: 'be2770b99f4b'
+srcHash: 'f73b2a0786b9'
 title: 'Serapeo de Alejandría: guía de viaje (4.3★)'
 description: En lo alto de una colina baja del barrio de Karmouz se alza el Serapeo de Alejandría, coronado por la Columna de Pompeyo, un monolito romano de granito rojo rodeado de esfinges y de galerías subterráneas del antiguo templo. Con 4.3★ (8,775 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En lo alto de una colina baja del barrio de Karmouz se alza el Serapeo de Alejandría, coronado por la Columna de Pompeyo, un monolito romano de granito rojo rodeado de esfinges y de galerías subterráneas del antiguo templo. Reserve entre 45 minutos y una hora para la visita. Si llega hacia las 9am, cuando abren, encontrará una luz más suave y la piedra todavía fresca. Las Catacumbas de Kom el Shoqafa quedan a pocos pasos, así que conviene combinar ambas visitas. El horario actual es de 9am–5pm, aunque varía a lo largo del año, por lo que le recomendamos consultar la web oficial antes de ir.
+quickAnswer: En lo alto de una colina baja del barrio de Karmouz se alza el Serapeo de Alejandría, coronado por la Columna de Pompeyo, un monolito romano de granito rojo rodeado de esfinges y de galerías subterráneas del antiguo templo. Reserve entre 45 minutos y una hora para la visita. Si llega hacia las 9am, cuando abren, encontrará una luz más suave y la piedra todavía fresca. Las Catacumbas de Kom el Shoqafa quedan a pocos pasos, así que conviene combinar ambas visitas. El horario es de 9am–5pm, aunque varía a lo largo del año, por lo que le recomendamos consultar la web oficial antes de ir.
 faq:
   - q: ¿Cuánto tiempo necesito para visitar el Serapeo de Alejandría?
     a: Entre 45 minutos y una hora bastan para ver la Columna de Pompeyo, las esfinges y las galerías subterráneas. Si después se acerca a las cercanas Catacumbas de Kom el Shoqafa, sume aproximadamente otra hora.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente, el recinto abre de 9am–5pm. Los monumentos egipcios cambian de horario según la temporada y en torno a las festividades, así que consulte los canales oficiales de antigüedades antes de ir.
+    a: El recinto abre de 9am–5pm. Los monumentos egipcios cambian de horario según la temporada y en torno a las festividades, así que consulte los canales oficiales de antigüedades antes de ir.
   - q: ¿Cómo se llega desde el centro de Alejandría?
     a: Tome un taxi o un vehículo de una aplicación de transporte desde la estación de Raml o desde la Corniche hasta Karmouz. Pida que le lleven a «Amoud el Sawari», que es como se conoce en la ciudad a la Columna de Pompeyo.
   - q: ¿Cuál es el mejor momento del día para la visita?
@@ -62,7 +62,7 @@ En la colina apenas hay sombra. Como el granito y la caliza absorben el sol, vis
 
 Lleve sombrero y agua. Póngase calzado con buen agarre, porque los peldaños de las galerías están desgastados y lisos, y arriba el suelo es un terreno irregular de cascotes. Con 45 minutos a una hora tendrá tiempo de rodear la columna sin prisas y de ver las esfinges y los túneles.
 
-El horario actual del recinto es de 9am–5pm. Los monumentos egipcios modifican sus horarios según la temporada y en torno a las festividades, así que, si piensa ir a última hora, confírmelo antes en los canales oficiales del Ministerio de Turismo y Antigüedades.
+El horario del recinto es de 9am–5pm. Los monumentos egipcios modifican sus horarios según la temporada y en torno a las festividades, así que, si piensa ir a última hora, confírmelo antes en los canales oficiales del Ministerio de Turismo y Antigüedades.
 
 ## Combinar la visita con las catacumbas
 

@@ -56,16 +56,16 @@ tags:
   - "museum"
 quickAnswer: "The National Transport & Toy Museum sits at 891 Wanaka-Luggate Highway, a short drive east of Wānaka town near the airport, with more than 50,000 toys and vehicles under one set of roofs. It's quietest on weekdays from 9am–10am and 4pm–5pm. Avoid weekends from 10am–5pm, when it's busiest. Give it at least two hours."
 faq:
-  - q: "How do I get to the National Transport & Toy Museum from Wānaka?"
-    a: "Drive east from town along the Wanaka-Luggate Highway (State Highway 6) toward Wānaka Airport. The museum is at number 891, about 10 minutes away, with parking on site."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's quietest 9am–10am and 4pm–5pm. Weekends are busiest from 10am–5pm, so if you have to go on a weekend, arrive at the 8:30am opening."
-  - q: "How long should I spend there?"
-    a: "Allow two to three hours. The collection has more than 50,000 toys and vehicles, and the outdoor picnic area and playground can add time with kids."
-  - q: "What are the opening hours?"
-    a: "At the moment it's open 8:30am–5pm daily. Hours can change seasonally and on holidays, so check the official website before you go."
-  - q: "What else is nearby?"
-    a: "Wānaka Airport is next door, and Puzzling World is on the same highway closer to town. Together they make an easy half-day, especially in bad weather."
+  - q: How do I get to the National Transport & Toy Museum from Wānaka?
+    a: Drive east from town along the Wanaka-Luggate Highway (State Highway 6) toward Wānaka Airport. The museum is at number 891, about 10 minutes away, with parking on site.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's quietest 9am–10am and 4pm–5pm. Weekends are busiest from 10am–5pm, so if you have to go on a weekend, arrive at the 8:30am opening.
+  - q: How long should I spend there?
+    a: Allow two to three hours. The collection has more than 50,000 toys and vehicles, and the outdoor picnic area and playground can add time with kids.
+  - q: What are the opening hours?
+    a: It's open 8:30am–5pm daily. Hours can change seasonally and on holidays, so check the official website before you go.
+  - q: What else is nearby?
+    a: Wānaka Airport is next door, and Puzzling World is on the same highway closer to town. Together they make an easy half-day, especially in bad weather.
 aiGenerated: true
 draft: false
 ---
@@ -89,7 +89,7 @@ Children usually head for the toy cases, while grandparents tend to stop at the 
 
 ## Timing your visit around the crowds
 
-The museum currently opens 8:30am–5pm every day of the week. Museum hours can change through the year and over holidays, so check the official site before a trip that hinges on a late arrival.
+The museum opens 8:30am–5pm every day of the week. Museum hours can change through the year and over holidays, so check the official site before a trip that hinges on a late arrival.
 
 On weekdays it's calmest **9am–10am** and again **4pm–5pm**. The morning window is the better pick: you get a quiet start and the whole day still ahead. On weekends it's busy from **10am–5pm**, and at its fullest it feels crowded along the narrow aisles between the cases. If a weekend is your only option, getting there at the 8:30am opening is your best chance of an hour before it fills.
 

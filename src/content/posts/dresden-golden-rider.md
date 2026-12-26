@@ -73,29 +73,15 @@ quickAnswer: >-
   weekends from 12pm–9pm, when the square is at its busiest.
 faq:
   - q: When is the quietest time to visit the Golden Rider?
-    a: >-
-      Early morning. It's calmest from 7am–8am on weekdays and 7am–9am on
-      weekends. Avoid weekends from 12pm–9pm, when the square is at its busiest.
+    a: Early morning. It's calmest from 7am–8am on weekdays and 7am–9am on weekends. Avoid weekends from 12pm–9pm, when the square is at its busiest.
   - q: How do I get to the Golden Rider by tram?
-    a: >-
-      Get off at Neustädter Markt, served by tram lines 4, 8 and 9. Or walk
-      across the Augustusbrücke from the Altstadt, about ten minutes from
-      Schlossplatz.
+    a: Get off at Neustädter Markt, served by tram lines 4, 8 and 9. Or walk across the Augustusbrücke from the Altstadt, about ten minutes from Schlossplatz.
   - q: How long should I spend at the statue?
-    a: >-
-      Most people stay 15–30 minutes. That's enough to walk round the plinth,
-      take photos and read up on the history. Add an hour or two if you carry on
-      along Hauptstraße or down to the Elbe meadows.
+    a: Most people stay 15–30 minutes. That's enough to walk round the plinth, take photos and read up on the history. Add an hour or two if you carry on along Hauptstraße or down to the Elbe meadows.
   - q: Can I visit the Golden Rider at night?
-    a: >-
-      Yes. It stands in an open public square, currently listed as open 24
-      hours, so you can walk past at any time on your way to or from the
-      Neustadt.
+    a: Yes. It stands in an open public square, listed as open 24 hours, so you can walk past at any time on your way to or from the Neustadt.
   - q: Who is the Golden Rider?
-    a: >-
-      Augustus the Strong, Elector of Saxony and King August II of Poland. He's
-      shown as a Roman Caesar on horseback. The gilded copper statue dates from
-      1736 and was regilded in a restoration finished in 2003.
+    a: Augustus the Strong, Elector of Saxony and King August II of Poland. He's shown as a Roman Caesar on horseback. The gilded copper statue dates from 1736 and was regilded in a restoration finished in 2003.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-15'
@@ -134,7 +120,7 @@ The crowd figures here are typical foot traffic, and they're clear about when to
 
 That weekend stretch is long. It covers lunchtime, the afternoon walk over the bridge and the evening crowd heading into the Neustadt bars. Try not to plan a weekend photo stop after noon. People stand in front of the plinth taking selfies, and tour groups gather at the base while their guide explains the king.
 
-The square is open ground, open 24 hours as currently listed, so an early start won't run into a locked gate. You also get the Hauptstraße avenue almost to yourself before the shops open.
+The square is open ground, open 24 hours as listed, so an early start won't run into a locked gate. You also get the Hauptstraße avenue almost to yourself before the shops open.
 
 ## Standing at the plinth: tickets, bikes and manners
 

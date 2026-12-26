@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: osaka-umeda-sky-building
-srcHash: 'c27dbdf464bd'
+srcHash: 'b878203a4c41'
 title: 'Umeda Sky Building: guía de viaje de Osaka (4.4★)'
 description: En el barrio de Umeda (distrito de Kita), en Osaka, se alzan dos torres de 40 plantas unidas en lo alto por un observatorio con azotea al aire libre. Se llega en unos 10 minutos a pie desde la estación JR de Osaka. Con 4.4★ (44,748 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: El Umeda Sky Building consta de dos torres de 40 plantas, situadas en el barrio de Umeda (distrito de Kita), en Osaka. Ambas se unen en lo alto mediante un observatorio coronado por una azotea al aire libre. Está a unos 10 minutos a pie de la estación JR de Osaka. Actualmente abre de 9:30am a 10pm. Entre semana, la franja más tranquila suele ser de 9pm a 10pm. Los fines de semana conviene ir de 10am a 11am o de 8pm a 10pm y evitar las tardes, de 1pm a 4pm.
+quickAnswer: El Umeda Sky Building consta de dos torres de 40 plantas, situadas en el barrio de Umeda (distrito de Kita), en Osaka. Ambas se unen en lo alto mediante un observatorio coronado por una azotea al aire libre. Está a unos 10 minutos a pie de la estación JR de Osaka. Abre de 9:30am a 10pm. Entre semana, la franja más tranquila suele ser de 9pm a 10pm. Los fines de semana conviene ir de 10am a 11am o de 8pm a 10pm y evitar las tardes, de 1pm a 4pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Umeda Sky Building?
     a: 'Entre semana, la mayor calma suele darse de 9pm a 10pm. Los fines de semana hay dos franjas tranquilas: de 10am a 11am y de 8pm a 10pm. La de más afluencia, que conviene evitar, va de 1pm a 4pm los fines de semana.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 60 y 90 minutos. Es tiempo suficiente para subir en ascensor y en la escalera mecánica acristalada, ver el observatorio cubierto y recorrer entera la azotea al aire libre. Si piensa comer en Takimi Koji, en el sótano, reserve algo más de tiempo.
   - q: ¿Abre por la noche?
-    a: Según Google, el horario actual es de 9:30am a 10pm todos los días. Sin embargo, el horario del observatorio y la hora del último acceso pueden variar con la temporada y en días festivos. Consulte la web oficial antes de ir a última hora.
+    a: Según Google, el horario es de 9:30am a 10pm todos los días. Sin embargo, el horario del observatorio y la hora del último acceso pueden variar con la temporada y en días festivos. Consulte la web oficial antes de ir a última hora.
   - q: ¿Qué hay cerca?
     a: En el sótano del propio edificio se encuentra Takimi Koji, un callejón lleno de restaurantes. A poca distancia a pie están Grand Front Osaka, el complejo de estaciones de Umeda y la noria del HEP Five.
 ---
@@ -38,7 +38,7 @@ El precio de la entrada figura en la taquilla de arriba y en la web oficial. Par
 
 El edificio tiene muchísimo éxito, y en las horas punta el tubo de la escalera mecánica se convierte en una cola. Los fines de semana, procure no llegar entre 1pm y 4pm, cuando las esperas son más largas. Ese mismo día, la mayor tranquilidad se da por la mañana, de 10am a 11am, y de nuevo de 8pm a 10pm.
 
-Entre semana, la franja más tranquila va de 9pm a 10pm. A esa hora la ciudad ya está completamente iluminada, y desde la pasarela circular de la azotea se contempla una panorámica nocturna sin interrupciones. Google indica actualmente un horario de 9:30am a 10pm todos los días. Aun así, el horario del observatorio y la hora del último acceso cambian a lo largo del año y en días festivos. Si piensa ir tarde, consulte antes en la web oficial el horario de este mes.
+Entre semana, la franja más tranquila va de 9pm a 10pm. A esa hora la ciudad ya está completamente iluminada, y desde la pasarela circular de la azotea se contempla una panorámica nocturna sin interrupciones. Google indica un horario de 9:30am a 10pm todos los días. Aun así, el horario del observatorio y la hora del último acceso cambian a lo largo del año y en días festivos. Si piensa ir tarde, consulte antes en la web oficial el horario de este mes.
 
 ## Cómo subir sin aglomeraciones
 

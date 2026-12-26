@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paracas-islas-ballestas-paracas
-srcHash: '24da17049e7d'
+srcHash: '9785033705f1'
 title: 'Islas Ballestas: guía de viaje de Paracas (4.8★)'
 description: 'Las Islas Ballestas solo pueden verse en una excursión en lancha que sale del muelle El Chaco, en Paracas. El recorrido de ida y vuelta dura unas dos horas y no se permite desembarcar. 4.8★ (178 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La única manera de ver las Islas Ballestas es en una excursión en lancha desde el muelle El Chaco, en Paracas. El trayecto de ida y vuelta dura unas dos horas y está prohibido desembarcar. Actualmente las salidas se programan entre las 8am y la 1pm. Como el viento arrecia a medida que avanza el día, el mar suele estar más tranquilo en la primera salida.
+quickAnswer: La única manera de ver las Islas Ballestas es en una excursión en lancha desde el muelle El Chaco, en Paracas. El trayecto de ida y vuelta dura unas dos horas y está prohibido desembarcar. Las salidas se programan entre las 8am y la 1pm. Como el viento arrecia a medida que avanza el día, el mar suele estar más tranquilo en la primera salida.
 faq:
   - q: ¿Se puede desembarcar en las Islas Ballestas?
     a: No. Las islas están protegidas dentro de la Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras, por lo que todas las excursiones se hacen desde el agua, navegando muy cerca de los acantilados.
   - q: ¿A qué hora salen las lanchas hacia las Islas Ballestas?
-    a: Actualmente las salidas desde el muelle El Chaco, en Paracas, se programan entre las 8am y la 1pm. El viento suele ir arreciando a lo largo de la mañana, así que el agua acostumbra a estar más tranquila en la primera salida.
+    a: Las salidas desde el muelle El Chaco, en Paracas, se programan entre las 8am y la 1pm. El viento suele ir arreciando a lo largo de la mañana, así que el agua acostumbra a estar más tranquila en la primera salida.
   - q: ¿Cuánto dura la excursión a las Islas Ballestas?
     a: Unas dos horas, que incluyen la parada frente al geoglifo de El Candelabro, la vuelta alrededor de las islas y el regreso a El Chaco.
   - q: ¿Qué animales se pueden ver?
@@ -39,7 +39,7 @@ Desde allí, la lancha avanza a toda velocidad hasta las islas, las rodea despac
 
 En el malecón de El Chaco se suceden las agencias de turismo, y casi todos los hoteles de Paracas venden la misma excursión. Lo habitual es reservar la noche anterior. Muchos viajeros pagan en efectivo y en soles peruanos. Al precio de la excursión hay que sumar un impuesto de muelle y la entrada a la reserva; ambos importes están anunciados en el embarcadero, así que conviene consultarlos allí.
 
-Por ahora las lanchas solo salen entre las 8am y la 1pm. Las excursiones se concentran en la mañana porque el viento de Paracas suele intensificarse por la tarde. Lo mejor es tomar la salida más temprana posible: el mar acostumbra a estar más calmado y la luz sobre los acantilados es más suave. El fuerte oleaje puede retrasar o cancelar las salidas, de modo que es prudente dejar un margen si después hay que tomar un autobús.
+Las lanchas solo salen entre las 8am y la 1pm. Las excursiones se concentran en la mañana porque el viento de Paracas suele intensificarse por la tarde. Lo mejor es tomar la salida más temprana posible: el mar acostumbra a estar más calmado y la luz sobre los acantilados es más suave. El fuerte oleaje puede retrasar o cancelar las salidas, de modo que es prudente dejar un margen si después hay que tomar un autobús.
 
 - **Siéntese en el lado exterior** para hacer fotos sin obstáculos. Los guías suelen girar la lancha para que ambos lados disfruten de la vista.
 - **Lleve gorro o capucha.** Las aves vuelan justo por encima de las cabezas.

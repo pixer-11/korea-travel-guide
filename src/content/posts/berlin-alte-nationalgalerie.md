@@ -61,39 +61,18 @@ place:
 tags:
   - berlin
   - art gallery
-quickAnswer: >-
-  The Alte Nationalgalerie is the temple-shaped art museum on Museum Island in
-  Berlin's Mitte district, home to Caspar David Friedrich, Adolph Menzel and a
-  strong set of French Impressionists. It is currently open Tuesday to Sunday
-  from 10am to 6pm and closed Mondays. Weekends from 11am to 6pm are typically
-  its busiest stretch, so aim for a weekday or be at the door at 10am.
+quickAnswer: The Alte Nationalgalerie is the temple-shaped art museum on Museum Island in Berlin's Mitte district, home to Caspar David Friedrich, Adolph Menzel and a strong set of French Impressionists. It is open Tuesday to Sunday from 10am to 6pm and closed Mondays. Weekends from 11am to 6pm are typically its busiest stretch, so aim for a weekday or be at the door at 10am.
 faq:
   - q: When is the quietest time to visit the Alte Nationalgalerie?
-    a: >-
-      BestTime's forecast flags weekends from 11am to 6pm as the busiest period.
-      A weekday visit avoids that. On weekends, arrive at the 10am opening,
-      before the late-morning wave.
+    a: BestTime's forecast flags weekends from 11am to 6pm as the busiest period. A weekday visit avoids that. On weekends, arrive at the 10am opening, before the late-morning wave.
   - q: Is the Alte Nationalgalerie open on Mondays?
-    a: >-
-      No. It is currently closed on Mondays and open Tuesday to Sunday from 10am
-      to 6pm. Hours can change seasonally and on holidays, so check smb.museum
-      before you go.
+    a: No. It is closed on Mondays and open Tuesday to Sunday from 10am to 6pm. Hours can change seasonally and on holidays, so check smb.museum before you go.
   - q: How do I get to the Alte Nationalgalerie?
-    a: >-
-      Take the S-Bahn to Hackescher Markt (S3, S5, S7, S9) and walk across the
-      Spree. You can also take the U5 to Museumsinsel, or the M1 or 12 tram to
-      Am Kupfergraben. The entrance is at Bodestraße 1-3.
+    a: Take the S-Bahn to Hackescher Markt (S3, S5, S7, S9) and walk across the Spree. You can also take the U5 to Museumsinsel, or the M1 or 12 tram to Am Kupfergraben. The entrance is at Bodestraße 1-3.
   - q: How long should I spend there?
-    a: >-
-      Allow 1.5 to 2.5 hours for the three floors. Leave extra time to sit in
-      the colonnade courtyard or walk on to the Neues Museum next door.
+    a: Allow 1.5 to 2.5 hours for the three floors. Leave extra time to sit in the colonnade courtyard or walk on to the Neues Museum next door.
   - q: What are the must-see works?
-    a: >-
-      Most visitors go first to Caspar David Friedrich's The Monk by the Sea and
-      Abbey in the Oakwood. Menzel's The Iron Rolling Mill, Manet's In the
-      Conservatory, Böcklin's Isle of the Dead and Schadow's Princesses Group
-      are the other highlights. Ask at the desk in case a work has been moved or
-      loaned out.
+    a: Most visitors go first to Caspar David Friedrich's The Monk by the Sea and Abbey in the Oakwood. Menzel's The Iron Rolling Mill, Manet's In the Conservatory, Böcklin's Isle of the Dead and Schadow's Princesses Group are the other highlights. Ask at the desk in case a work has been moved or loaned out.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-14'
@@ -135,7 +114,7 @@ Expect to spend 1.5 to 2.5 hours inside. Add more if you sit in the colonnade co
 
 This is one of Berlin's best-known museums, so plan around the crowds. BestTime's forecast puts its busiest stretch on weekends from 11am to 6pm. Try not to turn up mid-Saturday afternoon. That is when the Friedrich room fills and the cloakroom queue backs up.
 
-A weekday is the easier choice. If a weekend is your only option, be at the door at 10am, when it opens. Arriving before the late-morning wave usually means you get the Romantics before the tour groups do. Remember the museum is currently closed on Mondays. Opening times can shift through the year and on holidays, so check smb.museum before you go.
+A weekday is the easier choice. If a weekend is your only option, be at the door at 10am, when it opens. Arriving before the late-morning wave usually means you get the Romantics before the tour groups do. Remember the museum is closed on Mondays. Opening times can shift through the year and on holidays, so check smb.museum before you go.
 
 ## Tickets, bags and gallery manners
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naoshima-benesse-house-museum
-srcHash: 'f97a09d95eb2'
+srcHash: '3686c52ce4ac'
 title: 'Benesse House Museum: guía de viaje de Naoshima (4.3★)'
 description: 'En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando, a un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so y a unos veinte minutos en autobús o bicicleta del puerto de Miyanoura. 4.3★ (2,684 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando. Se llega con un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so, y desde el puerto de Miyanoura se tarda unos veinte minutos en autobús o en bicicleta. Abre todos los días de 8am–9pm, lo que lo convierte en el gran museo de Naoshima más fácil de encajar entre los horarios del ferri. Conviene reservar entre una y dos horas para el interior, además del tiempo necesario para recorrer las obras al aire libre junto a la costa.
@@ -47,7 +47,7 @@ Con mal tiempo, las olas pueden barrer el muelle, y en alguna ocasión la calaba
 
 ## Horario amplio y salas más tranquilas
 
-Este museo abre muchas horas. Según Google, actualmente lo hace todos los días de la semana de 8am–9pm. Es un cierre mucho más tardío que el de la mayoría de los museos de Japón, y eso cambia por completo la manera de organizar una jornada en Naoshima.
+Este museo abre muchas horas. Según Google, lo hace todos los días de la semana de 8am–9pm. Es un cierre mucho más tardío que el de la mayoría de los museos de Japón, y eso cambia por completo la manera de organizar una jornada en Naoshima.
 
 Lo habitual entre quienes visitan la isla en el día es concentrar los museos en torno al mediodía y marcharse en un ferri de la tarde. Por eso, las primeras horas tras la apertura y la noche, cuando esos visitantes ya han vuelto al puerto, suelen resultar más tranquilas. Contemplar los neones y el hormigón de Ando de noche es una experiencia muy distinta de verlos en una tarde luminosa.
 

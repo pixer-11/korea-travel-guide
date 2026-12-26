@@ -57,37 +57,18 @@ place:
 tags:
   - kurashiki
   - top attraction
-quickAnswer: >-
-  Achi Shrine sits on Tsurugatayama hill above the Bikan Historical Quarter in
-  Kurashiki, a steep stone-stair climb from the canal streets of Honmachi. It is
-  currently listed as open 9am–5pm. The quietest window is usually 4pm–5pm on
-  weekdays, and weekends tend to stay busy all day from 9am to 5pm.
+quickAnswer: Achi Shrine sits on Tsurugatayama hill above the Bikan Historical Quarter in Kurashiki, a steep stone-stair climb from the canal streets of Honmachi. It is listed as open 9am–5pm. The quietest window is usually 4pm–5pm on weekdays, and weekends tend to stay busy all day from 9am to 5pm.
 faq:
   - q: When is the quietest time to visit Achi Shrine?
-    a: >-
-      Weekdays between 4pm and 5pm are usually the calmest. On weekends it tends
-      to stay busy the whole time from 9am to 5pm, so a weekday visit is the
-      better bet.
+    a: Weekdays between 4pm and 5pm are usually the calmest. On weekends it tends to stay busy the whole time from 9am to 5pm, so a weekday visit is the better bet.
   - q: How do I get to Achi Shrine from Kurashiki Station?
-    a: >-
-      Walk south from the station's south exit to the Bikan Historical Quarter,
-      which takes about 15 minutes. Then follow the signs in the Honmachi lanes
-      to the stone stairway up Tsurugatayama. The address is 12-1 Honmachi.
+    a: Walk south from the station's south exit to the Bikan Historical Quarter, which takes about 15 minutes. Then follow the signs in the Honmachi lanes to the stone stairway up Tsurugatayama. The address is 12-1 Honmachi.
   - q: When does the wisteria bloom?
-    a: >-
-      The shrine's great wisteria usually flowers from late April into early
-      May. Bloom timing varies year to year, so check local reports close to
-      your visit.
+    a: The shrine's great wisteria usually flowers from late April into early May. Bloom timing varies year to year, so check local reports close to your visit.
   - q: How long should I spend there?
-    a: >-
-      Allow 45 minutes to an hour for the climb, the halls, the sacred boulders
-      and the view over the old town. Allow more if the wisteria is in bloom.
+    a: Allow 45 minutes to an hour for the climb, the halls, the sacred boulders and the view over the old town. Allow more if the wisteria is in bloom.
   - q: Can I see the sunset from Achi Shrine?
-    a: >-
-      The shrine is known for its sunset views over Kurashiki. It currently
-      lists hours of 9am–5pm, and those can change by season, so check the
-      official site for the month you are visiting before planning around
-      sunset.
+    a: The shrine is known for its sunset views over Kurashiki. It lists hours of 9am–5pm, and those can change by season, so check the official site for the month you are visiting before planning around sunset.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-07'
@@ -109,7 +90,7 @@ Three things draw people up the hill. Each rewards a slightly different kind of 
 
 ## Timing your climb
 
-The listed schedule is currently 9am–5pm every day. Shrine hours, and especially the shrine office hours, can shift with the season and on festival days. Check the official site for the month you are going.
+The listed schedule is 9am–5pm every day. Shrine hours, and especially the shrine office hours, can shift with the season and on festival days. Check the official site for the month you are going.
 
 Weekends are the hard part. Foot traffic typically stays high from 9am right through to 5pm on Saturdays and Sundays, so you will be sharing the stairs and the viewpoint. If you can, go on a weekday instead.
 

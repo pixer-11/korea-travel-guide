@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: annecy-point-de-vue-col-pre-vernet
-srcHash: '93a21ae85a4f'
+srcHash: 'c207b2b30764'
 title: 'Mirador del Col Pré Vernet (Point de vue Col Pré Vernet): guía de viaje de Annecy'
 description: Desde la ladera que domina Annecy-le-Vieux, el mirador del Col Pré Vernet, situado en la Route du Mont Baron, ofrece una vista hacia el oeste sobre el lago de Annecy y la ciudad.
 quickAnswer: Desde la ladera que domina Annecy-le-Vieux, el mirador del Col Pré Vernet (Point de vue Col Pré Vernet), situado en la Route du Mont Baron, ofrece una vista hacia el oeste sobre el lago de Annecy y la ciudad. Los momentos más tranquilos son entre las 8:00 y las 9:00 los días laborables y entre las 8:00 y las 14:00 los fines de semana. Conviene no llegar entre las 17:00 y las 23:00 los fines de semana, cuando se llena de gente que sube a ver la puesta de sol.
@@ -26,7 +26,7 @@ A sus pies se extiende el lago de Annecy. En la otra orilla, la occidental, se a
 
 ## Cuándo coinciden la buena luz y la poca gente
 
-Al tratarse de un enclave al aire libre, Google lo indica actualmente como abierto las 24 horas. Aun así, la nieve o las obras pueden afectar a las carreteras de montaña, por lo que en invierno conviene consultar el estado de la vía.
+Al tratarse de un enclave al aire libre, Google lo indica como abierto las 24 horas. Aun así, la nieve o las obras pueden afectar a las carreteras de montaña, por lo que en invierno conviene consultar el estado de la vía.
 
 Más que el acceso, lo que importa es el momento de la visita. Por lo general:
 

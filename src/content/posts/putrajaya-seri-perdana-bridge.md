@@ -43,16 +43,16 @@ tags:
   - "night view"
 quickAnswer: "Seri Perdana Bridge carries Lebuh Perdana Barat across Putrajaya Lake in Presint 1, Putrajaya's government core. It is a quieter stop than Putra Bridge or Seri Wawasan, it is open around the clock, and early morning or dusk is the best time to go. Get a Grab from Putrajaya Sentral and plan 20–40 minutes, more if you are waiting for photos."
 faq:
-  - q: "How do I get to Seri Perdana Bridge from Kuala Lumpur?"
-    a: "Take the KLIA Transit from KL Sentral or the MRT Putrajaya Line to Putrajaya Sentral. From there, a Grab gets you to Presint 1. Ask to be dropped at the end of the bridge, not on the carriageway."
-  - q: "What is the best time to visit?"
-    a: "Go just after sunrise or in the late afternoon into dusk. The deck has almost no shade at midday, and at dusk the city lights come on across the lake."
-  - q: "Is the bridge open at night?"
-    a: "Yes. It is a public road crossing and is currently listed as open 24 hours."
-  - q: "How long should I spend there?"
-    a: "20–40 minutes is enough for the bridge itself. Most people combine it with Putra Mosque, Perdana Putra and a lake cruise for a half day in Presint 1."
-  - q: "Can I fly a drone here?"
-    a: "Plan not to. The bridge is in the government precinct near the Prime Minister's office and official residence, and drone flying there is restricted."
+  - q: How do I get to Seri Perdana Bridge from Kuala Lumpur?
+    a: Take the KLIA Transit from KL Sentral or the MRT Putrajaya Line to Putrajaya Sentral. From there, a Grab gets you to Presint 1. Ask to be dropped at the end of the bridge, not on the carriageway.
+  - q: What is the best time to visit?
+    a: Go just after sunrise or in the late afternoon into dusk. The deck has almost no shade at midday, and at dusk the city lights come on across the lake.
+  - q: Is the bridge open at night?
+    a: Yes. It is a public road crossing and is listed as open 24 hours.
+  - q: How long should I spend there?
+    a: 20–40 minutes is enough for the bridge itself. Most people combine it with Putra Mosque, Perdana Putra and a lake cruise for a half day in Presint 1.
+  - q: Can I fly a drone here?
+    a: Plan not to. The bridge is in the government precinct near the Prime Minister's office and official residence, and drone flying there is restricted.
 aiGenerated: true
 draft: false
 ---

@@ -40,18 +40,18 @@ place:
 tags:
   - "konya"
   - "old quarter"
-quickAnswer: "Karatay Madrasa is a 13th-century Seljuk college in Konya's Ferhuniye quarter, at the foot of Alaeddin Hill, and today it is a museum of historic ceramics. It currently opens 9am–4:40pm (10am on Mondays), and 45 minutes to an hour is enough. Pair it with the Alaeddin Mosque across the road and the İnce Minareli Madrasa on the far side of the hill."
+quickAnswer: Karatay Madrasa is a 13th-century Seljuk college in Konya's Ferhuniye quarter, at the foot of Alaeddin Hill, and today it is a museum of historic ceramics. It opens 9am–4:40pm (10am on Mondays), and 45 minutes to an hour is enough. Pair it with the Alaeddin Mosque across the road and the İnce Minareli Madrasa on the far side of the hill.
 faq:
-  - q: "Where is Karatay Madrasa and how do I get there?"
-    a: "It is in the Ferhuniye quarter of Selçuklu, Konya, on the north side of Alaeddin Hill and facing the Alaeddin Mosque. Konya's tram stops at Alaaddin, a short walk away, and the Mevlana Museum is about 20 minutes' walk east along Mevlana Caddesi."
-  - q: "What are the opening hours?"
-    a: "Currently it opens 9am–4:40pm Tuesday to Sunday and 10am–4:40pm on Monday. Hours for Turkish state museums change with the season and on some holidays, so confirm on the official Ministry of Culture museum site before you go."
-  - q: "How long should I spend inside?"
-    a: "Allow 45 minutes to an hour. That gives you time under the tiled dome and around the cases of Kubadabad Palace tiles. Add a couple of hours if you're combining it with the Alaeddin Mosque and the İnce Minareli Madrasa on the same hill."
-  - q: "What is Karatay Madrasa famous for?"
-    a: "Its dome, from 1251. It is covered in turquoise and dark-blue tile mosaic star patterns around an open oculus, with a pool on the floor beneath. The building also houses Konya's tile museum, including figurative tiles from the Seljuk Kubadabad Palace on Lake Beyşehir."
-  - q: "How do I avoid the tour groups?"
-    a: "Arriving right at opening usually beats the groups doing the Seljuk circuit from the Mevlana Museum. The main hall is a single room, so even one large group fills it, and it pays to be there first."
+  - q: Where is Karatay Madrasa and how do I get there?
+    a: It is in the Ferhuniye quarter of Selçuklu, Konya, on the north side of Alaeddin Hill and facing the Alaeddin Mosque. Konya's tram stops at Alaaddin, a short walk away, and the Mevlana Museum is about 20 minutes' walk east along Mevlana Caddesi.
+  - q: What are the opening hours?
+    a: It opens 9am–4:40pm Tuesday to Sunday and 10am–4:40pm on Monday. Hours for Turkish state museums change with the season and on some holidays, so confirm on the official Ministry of Culture museum site before you go.
+  - q: How long should I spend inside?
+    a: Allow 45 minutes to an hour. That gives you time under the tiled dome and around the cases of Kubadabad Palace tiles. Add a couple of hours if you're combining it with the Alaeddin Mosque and the İnce Minareli Madrasa on the same hill.
+  - q: What is Karatay Madrasa famous for?
+    a: Its dome, from 1251. It is covered in turquoise and dark-blue tile mosaic star patterns around an open oculus, with a pool on the floor beneath. The building also houses Konya's tile museum, including figurative tiles from the Seljuk Kubadabad Palace on Lake Beyşehir.
+  - q: How do I avoid the tour groups?
+    a: Arriving right at opening usually beats the groups doing the Seljuk circuit from the Mevlana Museum. The main hall is a single room, so even one large group fills it, and it pays to be there first.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
@@ -106,7 +106,7 @@ Konya's tram runs around the hill, with a stop at Alaaddin a short walk from the
 
 This is a well-known stop, and tour groups doing the Seljuk circuit often take it in alongside the Mevlana Museum. The main hall is a single room, so a group of thirty fills it quickly. Arriving right at opening usually puts you ahead of buses that start their day at Mevlana.
 
-At the moment it opens at 9am Tuesday to Sunday and at 10am on Mondays, closing at 4:40pm. State museums in Turkey adjust their hours seasonally and on some religious holidays. Check the official Ministry of Culture museum site for this month's schedule before you plan around an evening.
+It opens at 9am Tuesday to Sunday and at 10am on Mondays, closing at 4:40pm. State museums in Turkey adjust their hours seasonally and on some religious holidays. Check the official Ministry of Culture museum site for this month's schedule before you plan around an evening.
 
 A few things that make the visit smoother:
 

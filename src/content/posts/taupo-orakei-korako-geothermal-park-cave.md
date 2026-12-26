@@ -55,7 +55,7 @@ place:
 tags:
   - "taupo"
   - "hidden gem"
-quickAnswer: "Orakei Korako Geothermal Park & Cave sits on Lake Ohakuri, roughly half an hour's drive north of Taupō. You reach it by a short boat crossing, then walk a boardwalk loop past silica terraces, geysers, mud pools and Ruatapu Cave. It currently opens 8am–4pm daily. Arrive between 8am and 10am for the quietest walk, and avoid 11am–3pm at weekends."
+quickAnswer: Orakei Korako Geothermal Park & Cave sits on Lake Ohakuri, roughly half an hour's drive north of Taupō. You reach it by a short boat crossing, then walk a boardwalk loop past silica terraces, geysers, mud pools and Ruatapu Cave. It opens 8am–4pm daily. Arrive between 8am and 10am for the quietest walk, and avoid 11am–3pm at weekends.
 faq:
   - q: "When is the quietest time to visit Orakei Korako?"
     a: "Between 8am and 10am, on weekdays and at weekends. Avoid 11am–3pm on weekends, when the ferry and boardwalk are at their busiest."
@@ -106,7 +106,7 @@ Timing changes this place more than most. It's calmest between 8am and 10am, bot
 
 Try not to arrive between 11am and 3pm on a weekend. That's when the ferry fills, and the narrow boardwalk becomes a slow single file behind groups stopping for photos.
 
-At the moment the park opens 8am–4pm, seven days a week. Hours can shift through the year, and the last boat across leaves before closing. Check the official site for this month's times and the final crossing if you're coming late.
+The park opens 8am–4pm, seven days a week. Hours can shift through the year, and the last boat across leaves before closing. Check the official site for this month's times and the final crossing if you're coming late.
 
 ## Boardwalk rules on the far shore
 

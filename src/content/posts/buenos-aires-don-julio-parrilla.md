@@ -59,34 +59,18 @@ place:
 tags:
   - buenos aires
   - local restaurant
-quickAnswer: >-
-  Don Julio Parrilla is a high-end steakhouse at Guatemala 4699, on the corner
-  of Gurruchaga in Palermo Soho, Buenos Aires. Book online weeks ahead, order a
-  long-aged cut cooked a punto, and avoid the weekend peaks of 1pm–2pm and
-  7pm–11pm. Currently it serves lunch 11:30am–4pm and dinner 7pm–1am.
+quickAnswer: Don Julio Parrilla is a high-end steakhouse at Guatemala 4699, on the corner of Gurruchaga in Palermo Soho, Buenos Aires. Book online weeks ahead, order a long-aged cut cooked a punto, and avoid the weekend peaks of 1pm–2pm and 7pm–11pm. It serves lunch 11:30am–4pm and dinner 7pm–1am.
 faq:
   - q: Do I need a reservation at Don Julio?
-    a: >-
-      Yes, for dinner especially. Book online through the restaurant's official
-      site, ideally weeks ahead. Walk-ins should expect a long wait outside.
+    a: Yes, for dinner especially. Book online through the restaurant's official site, ideally weeks ahead. Walk-ins should expect a long wait outside.
   - q: When is the quietest time to visit?
-    a: >-
-      The forecast shows no quiet window, but it does show weekends are
-      busiest from 1pm–2pm and 7pm–11pm, so aim for the 11:30am opening or a
-      late table after 11pm. Dinner currently runs until 1am.
+    a: The forecast shows no quiet window, but it does show weekends are busiest from 1pm–2pm and 7pm–11pm, so aim for the 11:30am opening or a late table after 11pm. Dinner runs until 1am.
   - q: What are the current opening hours?
-    a: >-
-      At the moment it opens every day of the week for lunch, 11:30am–4pm, and
-      dinner, 7pm–1am. It closes between services, so check the official site
-      before you go.
+    a: It opens every day of the week for lunch, 11:30am–4pm, and dinner, 7pm–1am. It closes between services, so check the official site before you go.
   - q: How do I get there?
-    a: >-
-      The address is Guatemala 4699, at Gurruchaga in Palermo Soho. Take Subte
-      Line D to Scalabrini Ortiz or Plaza Italia, then walk 10–15 minutes.
+    a: The address is Guatemala 4699, at Gurruchaga in Palermo Soho. Take Subte Line D to Scalabrini Ortiz or Plaza Italia, then walk 10–15 minutes.
   - q: What should I order?
-    a: >-
-      Start with the bife de chorizo or ojo de bife cooked a punto. Add mollejas
-      and provoleta to share, plus an Argentine Malbec.
+    a: Start with the bife de chorizo or ojo de bife cooked a punto. Add mollejas and provoleta to share, plus an Argentine Malbec.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-26'

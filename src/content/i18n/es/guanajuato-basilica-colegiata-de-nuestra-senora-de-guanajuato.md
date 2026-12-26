@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: guanajuato-basilica-colegiata-de-nuestra-senora-de-guanajuato
-srcHash: 'af38e1217e09'
+srcHash: '190d9e61d356'
 title: 'Basílica Colegiata de Nuestra Señora de Guanajuato: guía de viaje'
 description: En plena Plaza de la Paz, en la Zona Centro de la ciudad de Guanajuato (C. Ponciano Aguilar 7), se alza la Basílica Colegiata de Nuestra Señora de Guanajuato, a la que se llega cómodamente a pie desde el Jardín de la Unión. Con 4.8★ (2,155 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En plena Plaza de la Paz, en la Zona Centro de la ciudad de Guanajuato (C. Ponciano Aguilar 7), se alza la Basílica Colegiata de Nuestra Señora de Guanajuato, a la que se llega cómodamente a pie desde el Jardín de la Unión. Su horario actual es de 9:30am–4pm de lunes a viernes y de 9:30am–12:30pm los sábados; según Google, el domingo permanece cerrada. Basta con dedicarle entre 20 y 40 minutos. Lo que de verdad merece la visita es la Virgen de madera del altar mayor, una imagen que, según se cree, data del siglo VIII.
+quickAnswer: En plena Plaza de la Paz, en la Zona Centro de la ciudad de Guanajuato (C. Ponciano Aguilar 7), se alza la Basílica Colegiata de Nuestra Señora de Guanajuato, a la que se llega cómodamente a pie desde el Jardín de la Unión. Su horario es de 9:30am–4pm de lunes a viernes y de 9:30am–12:30pm los sábados; según Google, el domingo permanece cerrada. Basta con dedicarle entre 20 y 40 minutos. Lo que de verdad merece la visita es la Virgen de madera del altar mayor, una imagen que, según se cree, data del siglo VIII.
 faq:
   - q: ¿Dónde se encuentra exactamente la Basílica Colegiata de Nuestra Señora de Guanajuato?
     a: En C. Ponciano Aguilar 7, en el lado norte de la Plaza de la Paz, dentro de la Zona Centro de Guanajuato. Desde el Jardín de la Unión y el Teatro Juárez se llega en pocos minutos caminando hacia el oeste por la Avenida Juárez.
   - q: ¿Cuál es su horario?
-    a: Según Google, actualmente abre de 9:30am–4pm de lunes a viernes y de 9:30am–12:30pm los sábados, y el domingo figura como cerrado. Las misas y las festividades pueden alterar este horario, por lo que conviene confirmarlo en el lugar antes de ir.
+    a: Según Google, abre de 9:30am–4pm de lunes a viernes y de 9:30am–12:30pm los sábados, y el domingo figura como cerrado. Las misas y las festividades pueden alterar este horario, por lo que conviene confirmarlo en el lugar antes de ir.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Unos 20 a 40 minutos, suficientes para recorrer la nave, ver de cerca la Virgen del siglo VIII en el altar mayor y fijarse en los altares laterales. Si coincide con una celebración, quizá quiera quedarse más tiempo.
   - q: ¿Hay que vestir de alguna manera concreta?
@@ -54,7 +54,7 @@ La dirección es C. Ponciano Aguilar 7. Si la aplicación de mapas se empeña en
 
 ## Un horario reducido entre semana
 
-Como el horario publicado es corto, conviene organizar la visita en función de él. Actualmente las puertas abren a las 9:30am y cierran a las 4pm de lunes a viernes y a las 12:30pm los sábados. Google indica que el domingo está cerrada, algo poco habitual en una parroquia, así que no cuente con visitarla en domingo sin comprobarlo antes.
+Como el horario publicado es corto, conviene organizar la visita en función de él. Las puertas abren a las 9:30am y cierran a las 4pm de lunes a viernes y a las 12:30pm los sábados. Google indica que el domingo está cerrada, algo poco habitual en una parroquia, así que no cuente con visitarla en domingo sin comprobarlo antes.
 
 Las misas y las festividades pueden modificar tanto lo que se puede ver como el momento de hacerlo, de modo que es aconsejable consultar en la propia basílica o en la oficina de turismo antes de planear el día en torno a ella. La mañana de un día laborable es la opción más holgada: no tendrá la hora de cierre encima y podrá seguir después hacia los museos cercanos, que tienen sus propios horarios.
 

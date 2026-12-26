@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kobe-1003-sensan
-srcHash: '455ac712a202'
+srcHash: 'f80052b07a6b'
 title: '1003 - Sensan: guía de viaje de Kobe'
 description: En la sala 504 de un edificio de oficinas de Sakaemachi-dori, en el distrito de Chuo (Kobe), se esconde 1003 - Sensan, una pequeña librería a pocos minutos a pie de la estación de Motomachi y del barrio chino de Nankinmachi.
-quickAnswer: En la sala 504 de un edificio de oficinas de Sakaemachi-dori, en el distrito de Chuo (Kobe), se esconde 1003 - Sensan, una pequeña librería a pocos minutos a pie de la estación de Motomachi y del barrio chino de Nankinmachi. Actualmente abre todos los días de la semana, de 12pm–7pm. Conviene reservar entre 30 y 60 minutos para la visita y combinarla con un paseo por Motomachi o por el antiguo asentamiento extranjero.
+quickAnswer: En la sala 504 de un edificio de oficinas de Sakaemachi-dori, en el distrito de Chuo (Kobe), se esconde 1003 - Sensan, una pequeña librería a pocos minutos a pie de la estación de Motomachi y del barrio chino de Nankinmachi. Abre todos los días de la semana, de 12pm–7pm. Conviene reservar entre 30 y 60 minutos para la visita y combinarla con un paseo por Motomachi o por el antiguo asentamiento extranjero.
 faq:
   - q: ¿Cómo se llega a 1003 (Sensan) en Kobe?
     a: Desde la estación de Motomachi (línea JR Kobe o línea principal Hanshin), camine hacia el sur, deje atrás Nankinmachi y llegará a Sakaemachi-dori. La librería ocupa la sala 504, en la quinta planta del edificio Toho Sangyo Toho, en Sakaemachidori 1-chome 1-9. También queda cerca la estación de Kyukyoryuchi-Daimarumae, de la línea Kaigan del metro.
   - q: ¿Cuál es su horario?
-    a: Por ahora abre todos los días, de lunes a domingo, de 12pm–7pm. Como las librerías independientes pequeñas pueden cambiar de horario o cerrar con motivo de algún evento, es recomendable consultar sus redes sociales o su ficha de Google antes de desplazarse expresamente.
+    a: Abre todos los días, de lunes a domingo, de 12pm–7pm. Como las librerías independientes pequeñas pueden cambiar de horario o cerrar con motivo de algún evento, es recomendable consultar sus redes sociales o su ficha de Google antes de desplazarse expresamente.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre media hora y una hora. Aunque se trata de una sola sala, recorrer con calma una selección tan cuidada lleva su tiempo, sobre todo si se lee japonés.
   - q: ¿Por qué no se ve la tienda desde la calle?
@@ -40,7 +40,7 @@ Otra opción cercana es la estación de Kyukyoryuchi-Daimarumae, en la línea Ka
 
 ## Cuándo ir
 
-Actualmente la librería abre los siete días de la semana, de 12pm–7pm, así que una visita por la mañana queda descartada. Encaja muy bien después de comer en Nankinmachi, donde los mostradores de la calle principal venden bollos al vapor y otros bocados callejeros.
+La librería abre los siete días de la semana, de 12pm–7pm, así que una visita por la mañana queda descartada. Encaja muy bien después de comer en Nankinmachi, donde los mostradores de la calle principal venden bollos al vapor y otros bocados callejeros.
 
 En las librerías independientes pequeñas el horario puede cambiar sin apenas aviso, y un negocio atendido por una sola persona quizá cierre por vacaciones o por algún evento. Antes de desplazarse expresamente, consulte ese mismo día las redes sociales de la tienda o su ficha de Google. Calcule al menos media hora dentro; si lee japonés o colecciona fanzines y publicaciones de pequeñas editoriales, una hora le resultará más cómoda.
 

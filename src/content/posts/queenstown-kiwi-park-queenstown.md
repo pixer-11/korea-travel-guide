@@ -135,7 +135,7 @@ Our crowd data is clear on when to come. On weekdays it's calmest between 5pm an
 
 Try not to arrive on a weekend between 11am and 3pm. That's the peak, and it's also when the dark nocturnal house is most crowded, which is the worst place in the park to share with a crowd.
 
-At the moment it opens 9:30am–6:30pm every day of the week. Wildlife parks change their hours with the seasons and some holidays, though, so check the official site for this month's times. If you're aiming for the 5pm–6pm window, confirm last entry so you still have time to go round properly.
+It opens 9:30am–6:30pm every day of the week. Wildlife parks change their hours with the seasons and some holidays, though, so check the official site for this month's times. If you're aiming for the 5pm–6pm window, confirm last entry so you still have time to go round properly.
 
 ## Manners in the dark
 

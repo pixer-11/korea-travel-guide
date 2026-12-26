@@ -54,18 +54,18 @@ place:
 tags:
   - "ho chi minh city"
   - "bookshop"
-quickAnswer: "Pages of PASSION Bookstore is on the sixth floor (Lầu 6) of an apartment building at 35 Nguyễn Văn Tráng in Bến Thành ward, District 1 of Ho Chi Minh City, a short walk from Ben Thanh Market. At the moment it opens 9am–10pm every day. Weekdays are usually quietest between 9am and 10am; on weekends, try to avoid 9am–10am, 12pm–2pm and 6pm–9pm."
+quickAnswer: Pages of PASSION Bookstore is on the sixth floor (Lầu 6) of an apartment building at 35 Nguyễn Văn Tráng in Bến Thành ward, District 1 of Ho Chi Minh City, a short walk from Ben Thanh Market. It opens 9am–10pm every day. Weekdays are usually quietest between 9am and 10am; on weekends, try to avoid 9am–10am, 12pm–2pm and 6pm–9pm.
 faq:
-  - q: "Where exactly is Pages of PASSION Bookstore?"
-    a: "It's on the sixth floor (Lầu 6) of the apartment building at 35 Nguyễn Văn Tráng, Bến Thành ward, District 1, Ho Chi Minh City. Enter through the residential entrance, because there's no street-level shopfront."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's usually calmest between 9am and 10am. On weekends, avoid 9am–10am, 12pm–2pm and 6pm–9pm, which are typically the busiest windows."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–10pm every day. Check its listing before you go, since small shops can change their hours."
-  - q: "How long should I plan to spend there?"
-    a: "Around 30–60 minutes is enough for an unhurried browse. Add a few minutes for finding the entrance and climbing to the sixth floor."
-  - q: "What else is nearby?"
-    a: "Ben Thanh Market and 23/9 Park are a few minutes' walk away. The Phạm Ngũ Lão and Bùi Viện backpacker streets are close too, and Nguyễn Huệ walking street is a longer walk east."
+  - q: Where exactly is Pages of PASSION Bookstore?
+    a: It's on the sixth floor (Lầu 6) of the apartment building at 35 Nguyễn Văn Tráng, Bến Thành ward, District 1, Ho Chi Minh City. Enter through the residential entrance, because there's no street-level shopfront.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's usually calmest between 9am and 10am. On weekends, avoid 9am–10am, 12pm–2pm and 6pm–9pm, which are typically the busiest windows.
+  - q: What are the opening hours?
+    a: It opens 9am–10pm every day. Check its listing before you go, since small shops can change their hours.
+  - q: How long should I plan to spend there?
+    a: Around 30–60 minutes is enough for an unhurried browse. Add a few minutes for finding the entrance and climbing to the sixth floor.
+  - q: What else is nearby?
+    a: Ben Thanh Market and 23/9 Park are a few minutes' walk away. The Phạm Ngũ Lão and Bùi Viện backpacker streets are close too, and Nguyễn Huệ walking street is a longer walk east.
 aiGenerated: true
 draft: false
 ---

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: inverness-the-victorian-market
-srcHash: 'cb6de76d5bcd'
+srcHash: '2cff8d19f471'
 title: 'Victorian Market: guía de viaje de Inverness (4.1★)'
 description: 'En plena Academy Street, a dos minutos a pie de la estación de tren de Inverness, el Victorian Market es una galería cubierta del siglo XIX repleta de pequeñas tiendas independientes y con un mercado gastronómico. 4.1★ (4,760 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En plena Academy Street, a dos minutos a pie de la estación de tren de Inverness, se encuentra el Victorian Market, una galería cubierta del siglo XIX repleta de pequeñas tiendas independientes y con un mercado gastronómico. Actualmente abre todos los días a partir de las 8am; cierra a las 6pm de domingo a miércoles y a las 8pm de jueves a sábado. Calcule entre 45 minutos y una hora de visita, o algo más si piensa comer allí.
+quickAnswer: En plena Academy Street, a dos minutos a pie de la estación de tren de Inverness, se encuentra el Victorian Market, una galería cubierta del siglo XIX repleta de pequeñas tiendas independientes y con un mercado gastronómico. Abre todos los días a partir de las 8am; cierra a las 6pm de domingo a miércoles y a las 8pm de jueves a sábado. Calcule entre 45 minutos y una hora de visita, o algo más si piensa comer allí.
 faq:
   - q: ¿Cómo se llega al Victorian Market de Inverness?
     a: Está en Academy Street, casi enfrente de la estación de tren de Inverness. La estación de autobuses, en Margaret Street, queda a pocos minutos a pie. Otras entradas dan a Union Street y a Church Street.
   - q: ¿Cuál es el horario?
-    a: Actualmente el edificio abre todos los días a las 8am. Cierra a las 6pm de domingo a miércoles y a las 8pm de jueves a sábado. Es posible que algunas tiendas tengan un horario más reducido, así que conviene consultarlo antes de ir.
+    a: El edificio abre todos los días a las 8am. Cierra a las 6pm de domingo a miércoles y a las 8pm de jueves a sábado. Es posible que algunas tiendas tengan un horario más reducido, así que conviene consultarlo antes de ir.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para recorrer las galerías con calma bastan entre 45 minutos y una hora. Si va a comer en el mercado gastronómico, reserve algo más de tiempo.
   - q: ¿Se puede comer en el Victorian Market?
@@ -39,7 +39,7 @@ Por eso sirve tanto de atajo como de visita en sí. Si sale por Church Street, t
 
 El mercado es muy conocido y recibe un flujo constante de visitantes, sobre todo de los trenes y autobuses que llegan a pocos pasos. Algunos consejos para aprovecharlo mejor:
 
-- **Aproveche las tardes largas.** De jueves a sábado el edificio permanece abierto actualmente hasta las 8pm, dos horas más que el resto de la semana. Eso sí, las tiendas no siempre siguen el horario del edificio, de modo que, si le interesa un comercio concreto, consulte antes su horario.
+- **Aproveche las tardes largas.** De jueves a sábado el edificio permanece abierto hasta las 8pm, dos horas más que el resto de la semana. Eso sí, las tiendas no siempre siguen el horario del edificio, de modo que, si le interesa un comercio concreto, consulte antes su horario.
 - **Madrugue si busca tranquilidad.** Las puertas se abren a las 8am, antes de que la mayoría de los excursionistas salgan de sus hoteles. A esa hora lo más recomendable es tomar un café, ya que las tiendas suelen abrir más tarde.
 - **Pague con tarjeta.** Casi todos los mostradores aceptan pago sin contacto. Lleve algo de efectivo para los puestos más pequeños.
 - **Pida en el mostrador.** En el mercado gastronómico se hace cola en el puesto que se elija, se paga allí mismo y luego se busca sitio. Nadie le llevará la carta a la mesa, y no se espera propina.

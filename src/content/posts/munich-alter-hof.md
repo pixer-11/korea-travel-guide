@@ -41,18 +41,18 @@ place:
 tags:
   - "munich"
   - "old quarter"
-quickAnswer: "Alter Hof is the medieval former imperial residence of Emperor Louis IV, tucked into Munich's Altstadt a few minutes' walk north of Marienplatz. It's a quiet five-wing courtyard. The vaulted cellar currently opens Monday to Saturday, 10am–6pm, and is closed on Sundays. Budget 30–45 minutes, and pair it with the Hofbräuhaus and the Alte Münze, which are both around the corner."
+quickAnswer: Alter Hof is the medieval former imperial residence of Emperor Louis IV, tucked into Munich's Altstadt a few minutes' walk north of Marienplatz. It's a quiet five-wing courtyard. The vaulted cellar opens Monday to Saturday, 10am–6pm, and is closed on Sundays. Budget 30–45 minutes, and pair it with the Hofbräuhaus and the Alte Münze, which are both around the corner.
 faq:
-  - q: "How do I get to Alter Hof?"
-    a: "Take the U3, the U6 or any central S-Bahn line to Marienplatz. From there it's about a five-minute walk east to Burgstraße, where an archway opens into the courtyard at Alter Hof 1."
-  - q: "Is Alter Hof open on Sundays?"
-    a: "Not at the moment. The vaulted cellar exhibition currently opens Monday to Saturday, 10am–6pm, and is closed on Sundays. Hours can change with the season and around holidays, so check the Bavarian palace administration's official site before you go."
-  - q: "How long should I spend at Alter Hof?"
-    a: "Allow 30–45 minutes. That covers the courtyard, the Affenturm oriel and the multimedia exhibition in the Gothic cellar."
-  - q: "What is the Affenturm?"
-    a: "It's the small late-Gothic oriel window on the Burgstock wing. It's named after a legend in which a monkey carried the infant Louis IV up the building and brought him back down safely."
-  - q: "What is near Alter Hof?"
-    a: "The Alte Münze's arcaded courtyard, the Hofbräuhaus, Marienplatz with the Neues Rathaus, St. Peter's Church and the Residenz are all within a few minutes' walk."
+  - q: How do I get to Alter Hof?
+    a: Take the U3, the U6 or any central S-Bahn line to Marienplatz. From there it's about a five-minute walk east to Burgstraße, where an archway opens into the courtyard at Alter Hof 1.
+  - q: Is Alter Hof open on Sundays?
+    a: Not at the moment. The vaulted cellar exhibition opens Monday to Saturday, 10am–6pm, and is closed on Sundays. Hours can change with the season and around holidays, so check the Bavarian palace administration's official site before you go.
+  - q: How long should I spend at Alter Hof?
+    a: Allow 30–45 minutes. That covers the courtyard, the Affenturm oriel and the multimedia exhibition in the Gothic cellar.
+  - q: What is the Affenturm?
+    a: It's the small late-Gothic oriel window on the Burgstock wing. It's named after a legend in which a monkey carried the infant Louis IV up the building and brought him back down safely.
+  - q: What is near Alter Hof?
+    a: The Alte Münze's arcaded courtyard, the Hofbräuhaus, Marienplatz with the Neues Rathaus, St. Peter's Church and the Residenz are all within a few minutes' walk.
 aiGenerated: true
 draft: false
 ---
@@ -93,7 +93,7 @@ Nobody claims it really happened. Still, it's the story Munich tells about this 
 
 The best room is underground. In the Gothic vaulted cellar of the Burgstock, the Bavarian palace administration runs an information point for the state's museums and castles. Its multimedia exhibition covers the history of the Alter Hof and of the city around it.
 
-The hours on this page are for that cellar. At the moment it opens Monday to Saturday from 10am to 6pm and is **closed on Sundays**. Opening times for heritage sites in Bavaria can shift through the year and around public holidays, so check the official Bayerische Schlösserverwaltung site before you plan around it. Any entry details are posted there and at the door.
+The hours on this page are for that cellar. It opens Monday to Saturday from 10am to 6pm and is **closed on Sundays**. Opening times for heritage sites in Bavaria can shift through the year and around public holidays, so check the official Bayerische Schlösserverwaltung site before you plan around it. Any entry details are posted there and at the door.
 
 The information point also earns its place as a planning stop. Staff and printed material cover the state-run palaces, including Nymphenburg, the Residenz and the castles further out in Bavaria. If a day trip is on your list, this is a good spot to sort out the details.
 
@@ -113,7 +113,7 @@ The streets here are pedestrian-heavy and the cobbles are uneven. Strollers will
 
 Treat the Alter Hof as a breather rather than a destination of its own. It fits neatly between the Marienplatz crowds and a beer at the Hofbräuhaus.
 
-- **Sunday is the trap.** The cellar exhibition is currently closed all day on Sundays. If the history is the reason you're coming, go Monday to Saturday.
+- **Sunday is the trap.** The cellar exhibition is closed all day on Sundays. If the history is the reason you're coming, go Monday to Saturday.
 - **Look up first, then go down.** Do the courtyard and the Affenturm before the cellar. The exhibition makes more sense once you've seen the wings it describes.
 - **Keep your voice down.** Offices and residents still share these buildings. People walk through quietly, and you should too.
 - **Use the German names.** Signs and maps say *Alter Hof*, *Burgstock* and *Affenturm*, so knowing them saves some confusion.

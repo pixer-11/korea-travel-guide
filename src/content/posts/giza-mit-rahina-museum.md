@@ -66,27 +66,15 @@ quickAnswer: >-
   with Saqqara, a short drive west.
 faq:
   - q: When is the quietest time to visit Mit Rahina Museum?
-    a: >-
-      It's typically quietest from 8am to 10am on both weekdays and weekends.
-      Avoid weekends between 11am and 3pm, the busiest stretch.
+    a: It's typically quietest from 8am to 10am on both weekdays and weekends. Avoid weekends between 11am and 3pm, the busiest stretch.
   - q: How do I get to Mit Rahina from Cairo or Giza?
-    a: >-
-      There is no metro. Take a taxi, ride-hailing car or hired driver to Mit
-      Rahinah village in Badrshein, about 20 km south of central Cairo. Most
-      people combine it with Saqqara and Dahshur.
+    a: There is no metro. Take a taxi, ride-hailing car or hired driver to Mit Rahinah village in Badrshein, about 20 km south of central Cairo. Most people combine it with Saqqara and Dahshur.
   - q: How long do I need at the museum?
-    a: >-
-      About 45 minutes to an hour covers the Ramesses II colossus hall and the
-      outdoor garden with the calcite sphinx.
+    a: About 45 minutes to an hour covers the Ramesses II colossus hall and the outdoor garden with the calcite sphinx.
   - q: What are the opening hours?
-    a: >-
-      Currently 8am–4pm daily. Hours can change with the season and holidays, so
-      confirm on the Ministry of Tourism and Antiquities site before you go.
+    a: 8am–4pm daily. Hours can change with the season and holidays, so confirm on the Ministry of Tourism and Antiquities site before you go.
   - q: What is nearby?
-    a: >-
-      Saqqara, with the Step Pyramid of Djoser, is a few kilometres west.
-      Dahshur's Bent and Red Pyramids are further south and fit the same day
-      trip.
+    a: Saqqara, with the Step Pyramid of Djoser, is a few kilometres west. Dahshur's Bent and Red Pyramids are further south and fit the same day trip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-10'
@@ -115,7 +103,7 @@ Most visitors are done in 45 minutes to an hour.
 
 Go early. It's calmest between 8am and 10am on both weekdays and weekends. Avoid weekends from 11am to 3pm: that's when the day-tour minibuses arrive from Saqqara and the Ramesses hall gallery gets crowded.
 
-At the moment the museum opens 8am–4pm every day. Egyptian heritage sites adjust hours by season and for holidays, so check the Ministry of Tourism and Antiquities site before you set out. Ending here by early afternoon leaves daylight for Saqqara or Dahshur.
+The museum opens 8am–4pm every day. Egyptian heritage sites adjust hours by season and for holidays, so check the Ministry of Tourism and Antiquities site before you set out. Ending here by early afternoon leaves daylight for Saqqara or Dahshur.
 
 There is no metro. Most people come by taxi, ride-hailing car or a hired driver from Cairo or Giza, usually as one stop on a Memphis, Saqqara and Dahshur loop. Saqqara's Step Pyramid of Djoser is only a few kilometres west.
 

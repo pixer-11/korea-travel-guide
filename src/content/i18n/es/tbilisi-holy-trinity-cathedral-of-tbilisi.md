@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tbilisi-holy-trinity-cathedral-of-tbilisi
-srcHash: 'e91e11631035'
+srcHash: '2996ded4ae3e'
 title: 'Catedral de la Santísima Trinidad de Tiflis: guía de viaje (4.8★)'
 description: Conocida en la ciudad como Sameba, la Catedral de la Santísima Trinidad de Tiflis se alza sobre la colina de Elías, en el barrio de Avlabari, a unos 10 minutos cuesta arriba de la estación de metro Avlabari (Línea 1). Con 4.8★ (17,022 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Sameba, como llaman en Tiflis a la Catedral de la Santísima Trinidad, ocupa lo alto de la colina de Elías (Elia), en el barrio de Avlabari. Desde la estación de metro Avlabari (Línea 1) se llega en unos 10 minutos de subida a pie. Actualmente abre de lunes a viernes de 7am–10pm y los fines de semana de 7am–9pm. Calcule entre 45–90 minutos para la visita y no olvide cubrirse hombros y rodillas antes de entrar.
+quickAnswer: Sameba, como llaman en Tiflis a la Catedral de la Santísima Trinidad, ocupa lo alto de la colina de Elías (Elia), en el barrio de Avlabari. Desde la estación de metro Avlabari (Línea 1) se llega en unos 10 minutos de subida a pie. Abre de lunes a viernes de 7am–10pm y los fines de semana de 7am–9pm. Calcule entre 45–90 minutos para la visita y no olvide cubrirse hombros y rodillas antes de entrar.
 faq:
   - q: ¿Cómo se llega en metro a la Catedral de la Santísima Trinidad?
     a: Tome la Línea 1 hasta la estación Avlabari y suba a pie durante unos 10 minutos. Si parte del casco antiguo, otra opción es cruzar el Puente de la Paz y subir a través del parque Rike, un trayecto de 20–30 minutos.
   - q: ¿Qué ropa conviene llevar para visitar la catedral de Sameba?
     a: Las mujeres deben cubrirse la cabeza y vestir una falda por debajo de la rodilla. Los hombres no deben llevar pantalones cortos y han de quitarse el sombrero o la gorra en el interior. Todos los visitantes deben llevar los hombros cubiertos. En la entrada suelen prestarse prendas para cubrirse, aunque lo más seguro es llevar un pañuelo propio.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora abre de lunes a viernes de 7am–10pm y sábados y domingos de 7am–9pm. El horario puede variar en las festividades religiosas, así que conviene confirmarlo si piensa ir tarde.
+    a: Abre de lunes a viernes de 7am–10pm y sábados y domingos de 7am–9pm. El horario puede variar en las festividades religiosas, así que conviene confirmarlo si piensa ir tarde.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Con 45–90 minutos tendrá tiempo de ver la catedral, las capillas inferiores cuando estén abiertas, el campanario y el recinto. Si quiere combinar la visita con la iglesia de Metekhi y el parque Rike, añada una o dos horas.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
@@ -62,7 +62,7 @@ Sameba atrae a multitud de peregrinos y grupos organizados. Los domingos por la 
 
 Por la mañana, el sol ilumina la fachada orientada al casco antiguo, de modo que es el momento ideal para obtener fotos nítidas de la escalinata. Al caer la tarde, desde el recinto se contempla, a medida que se apaga la luz, la vista sobre el río hacia Narikala y el casco antiguo.
 
-Actualmente las puertas cierran a las 10pm entre semana y a las 9pm los fines de semana, así que también puede visitarse al anochecer. Eso sí, los horarios cambian en los días festivos religiosos, por lo que conviene comprobarlos antes de planear una visita tardía en esas fechas. En la Navidad ortodoxa (7 de enero) y en Pascua hay que contar con grandes aglomeraciones y oficios que se prolongan hasta altas horas de la noche.
+Las puertas cierran a las 10pm entre semana y a las 9pm los fines de semana, así que también puede visitarse al anochecer. Eso sí, los horarios cambian en los días festivos religiosos, por lo que conviene comprobarlos antes de planear una visita tardía en esas fechas. En la Navidad ortodoxa (7 de enero) y en Pascua hay que contar con grandes aglomeraciones y oficios que se prolongan hasta altas horas de la noche.
 
 ## Cómo combinarla con el resto de Avlabari
 

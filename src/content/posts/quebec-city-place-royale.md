@@ -73,28 +73,15 @@ quickAnswer: >-
   calmest 7am–8am and 10pm–11pm. Avoid 11am–8pm on weekends, when it's packed.
 faq:
   - q: When is the quietest time to visit Place Royale?
-    a: >-
-      On weekends it's quietest 7am–8am and 10pm–11pm. Avoid 11am–8pm on
-      weekends, when it's at its busiest.
+    a: On weekends it's quietest 7am–8am and 10pm–11pm. Avoid 11am–8pm on weekends, when it's at its busiest.
   - q: How do I get to Place Royale from the Château Frontenac?
-    a: >-
-      Take the Funiculaire du Vieux-Québec down from Terrasse Dufferin to Rue du
-      Petit-Champlain, then walk a few minutes to the square. You can also walk
-      down the Breakneck Stairs (Escalier Casse-Cou) or Côte de la Montagne.
+    a: Take the Funiculaire du Vieux-Québec down from Terrasse Dufferin to Rue du Petit-Champlain, then walk a few minutes to the square. You can also walk down the Breakneck Stairs (Escalier Casse-Cou) or Côte de la Montagne.
   - q: Can I go inside Notre-Dame-des-Victoires?
-    a: >-
-      It's an active parish church, so access depends on services. Check the
-      parish's current visiting times before you go, and keep quiet if a mass or
-      ceremony is on.
+    a: It's an active parish church, so access depends on services. Check the parish's current visiting times before you go, and keep quiet if a mass or ceremony is on.
   - q: How long should I spend at Place Royale?
-    a: >-
-      Allow 30–45 minutes for the square, the church exterior and the Fresque
-      des Québécois mural. Allow longer if you go into the church or combine it
-      with Quartier Petit Champlain.
+    a: Allow 30–45 minutes for the square, the church exterior and the Fresque des Québécois mural. Allow longer if you go into the church or combine it with Quartier Petit Champlain.
   - q: Is Place Royale open at night?
-    a: >-
-      Yes. It's a public square and it's currently listed as open 24 hours. The
-      10pm–11pm window on weekends is one of its quietest times.
+    a: Yes. It's a public square and it's listed as open 24 hours. The 10pm–11pm window on weekends is one of its quietest times.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-07'

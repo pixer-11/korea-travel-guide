@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sentosa-southernmost-point-of-continental-asia
-srcHash: 'c8a519b64e99'
+srcHash: 'aa7b891cb836'
 title: 'Punto más meridional de Asia continental: guía de viaje de Sentosa'
 description: 'En un diminuto islote frente a la playa de Palawan, en Sentosa (Singapur), se encuentra el punto más meridional de Asia continental: se llega por un puente colgante de cuerdas y lo coronan dos miradores de madera. 4.4★ (1,663 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En un diminuto islote frente a la playa de Palawan (Palawan Beach), en Sentosa (Singapur), se encuentra el punto más meridional de Asia continental. Se accede por un puente colgante de cuerdas y en lo alto se alzan dos miradores de madera. Para adelantarse a las multitudes, conviene ir entre semana de 9am a 12pm, o el fin de semana de 9am a 10am. Actualmente abre de 9am a 6:30pm, y la visita al islote lleva unos 30–45 minutos.
+quickAnswer: En un diminuto islote frente a la playa de Palawan (Palawan Beach), en Sentosa (Singapur), se encuentra el punto más meridional de Asia continental. Se accede por un puente colgante de cuerdas y en lo alto se alzan dos miradores de madera. Para adelantarse a las multitudes, conviene ir entre semana de 9am a 12pm, o el fin de semana de 9am a 10am. Abre de 9am a 6:30pm, y la visita al islote lleva unos 30–45 minutos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el punto más meridional de Asia continental?
     a: Entre semana, la franja más tranquila suele ser de 9am a 12pm. Los fines de semana, lo ideal es llegar entre las 9am y las 10am. Evite los fines de semana de 12pm a 6pm, cuando se forman colas en el puente y en las escaleras de los miradores.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con unos 30–45 minutos hay tiempo de cruzar el puente, subir a los dos miradores y hacer fotos. Para completar media jornada, puede combinarse con las playas de Palawan, Siloso o Tanjong.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días de 9am a 6:30pm. Como los horarios en Sentosa pueden variar, consulte la web oficial de Sentosa antes de ir.
+    a: Abre todos los días de 9am a 6:30pm. Como los horarios en Sentosa pueden variar, consulte la web oficial de Sentosa antes de ir.
 ---
 
 ## Un puente que se mueve bajo los pies

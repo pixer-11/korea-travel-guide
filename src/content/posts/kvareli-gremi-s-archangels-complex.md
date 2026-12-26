@@ -42,39 +42,18 @@ place:
 tags:
   - kvareli
   - Gremi Citadel
-quickAnswer: >-
-  Gremi's Archangels' Complex sits on a hill beside the Telavi–Kvareli road in
-  Kvareli municipality, Kakheti. It is the brick Church of the Archangels and a
-  royal tower, all that stands of a 16th-century royal capital, with a small
-  museum inside the tower. It currently opens 10am–5pm daily; plan on 1–1.5
-  hours and confirm hours before a winter or holiday visit.
+quickAnswer: Gremi's Archangels' Complex sits on a hill beside the Telavi–Kvareli road in Kvareli municipality, Kakheti. It is the brick Church of the Archangels and a royal tower, all that stands of a 16th-century royal capital, with a small museum inside the tower. It opens 10am–5pm daily; plan on 1–1.5 hours and confirm hours before a winter or holiday visit.
 faq:
   - q: Where exactly is Gremi and how do I get there?
-    a: >-
-      It stands right on the Telavi–Kvareli road in Kvareli municipality,
-      Kakheti (plus code 2M26+V32). Most visitors take a taxi from Telavi or
-      Kvareli. Minibuses between the two towns pass the site and will stop if
-      you ask the driver for Gremi.
+    a: It stands right on the Telavi–Kvareli road in Kvareli municipality, Kakheti (plus code 2M26+V32). Most visitors take a taxi from Telavi or Kvareli. Minibuses between the two towns pass the site and will stop if you ask the driver for Gremi.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 10am–5pm every day. Hours at Georgian heritage
-      sites can shift with the season and around religious holidays, so confirm
-      before you go, especially late in the day.
+    a: It opens 10am–5pm every day. Hours at Georgian heritage sites can shift with the season and around religious holidays, so confirm before you go, especially late in the day.
   - q: How long should I spend at Gremi?
-    a: >-
-      Plan on 1–1.5 hours. That covers the climb, the Church of the Archangels
-      and its 1577 frescoes, the tower museum, and the views from the walls.
+    a: Plan on 1–1.5 hours. That covers the climb, the Church of the Archangels and its 1577 frescoes, the tower museum, and the views from the walls.
   - q: Is there a dress code?
-    a: >-
-      Yes, it is an active Orthodox church. Women should cover their heads and
-      wear a skirt below the knee. Men remove hats and wear long trousers, and
-      everyone keeps their shoulders covered. Wraps are often available at the
-      door, but bring your own scarf to be safe.
+    a: Yes, it is an active Orthodox church. Women should cover their heads and wear a skirt below the knee. Men remove hats and wear long trousers, and everyone keeps their shoulders covered. Wraps are often available at the door, but bring your own scarf to be safe.
   - q: What else can I combine with Gremi?
-    a: >-
-      Nekresi Monastery is nearby. Kvareli has the Ilia Chavchavadze house
-      museum, tunnel wineries and Lake Kvareli. Telavi has the Batonis Tsikhe
-      fortress. Do Gremi early, before any wine tastings.
+    a: Nekresi Monastery is nearby. Kvareli has the Ilia Chavchavadze house museum, tunnel wineries and Lake Kvareli. Telavi has the Batonis Tsikhe fortress. Do Gremi early, before any wine tastings.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-19'
@@ -138,7 +117,7 @@ From the roadside, a path and steps climb to the gate in the citadel wall. The c
 
 ## Timing the climb and the valley view
 
-At the moment the complex opens 10am–5pm every day. Like most Georgian heritage sites, the hours can shift with the season and around religious holidays, so check before planning a late-afternoon arrival.
+The complex opens 10am–5pm every day. Like most Georgian heritage sites, the hours can shift with the season and around religious holidays, so check before planning a late-afternoon arrival.
 
 Since 5pm is the current cut-off, a morning or early-afternoon visit gives you unhurried time in both the church and the tower. Arriving soon after 10am also usually puts you ahead of the day-trip vans running the Telavi circuit.
 

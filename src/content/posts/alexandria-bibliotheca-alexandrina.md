@@ -64,18 +64,18 @@ place:
 tags:
   - "alexandria"
   - "Bibliotheca Alexandrina"
-quickAnswer: "Bibliotheca Alexandrina sits on the Corniche in Shatby, Alexandria, facing the Eastern Harbour. It is currently open 10am–7pm Sunday to Thursday, 10am–2pm Saturday, and closed Friday. The quietest time on weekdays is usually 6pm–7pm, and on weekends 2pm–7pm. Since Saturday closes at 2pm, that weekend window really means Sunday afternoon. Plan 2–3 hours for the reading room plus one museum."
+quickAnswer: Bibliotheca Alexandrina sits on the Corniche in Shatby, Alexandria, facing the Eastern Harbour. It is open 10am–7pm Sunday to Thursday, 10am–2pm Saturday, and closed Friday. The quietest time on weekdays is usually 6pm–7pm, and on weekends 2pm–7pm. Since Saturday closes at 2pm, that weekend window really means Sunday afternoon. Plan 2–3 hours for the reading room plus one museum.
 faq:
-  - q: "When is the quietest time to visit Bibliotheca Alexandrina?"
-    a: "On weekdays it is usually calmest from 6pm to 7pm. On weekends the quietest stretch is 2pm–7pm, which in practice means Sunday, because the library currently closes at 2pm on Saturday. Avoid weekends between 11am and 2pm, when it is busiest."
-  - q: "Is Bibliotheca Alexandrina open on Fridays?"
-    a: "No. Friday is currently a closed day. The library opens 10am–7pm Sunday to Thursday and 10am–2pm on Saturday. Hours can change with the season and on holidays, so check the official website before you go."
-  - q: "How long should I spend there?"
-    a: "Allow 2–3 hours to see the main reading room and one museum, such as the Antiquities Museum. Add more time if you also want a planetarium show or a second museum."
-  - q: "Where is it and how do I get there?"
-    a: "It is on the Corniche in the Shatby/Azarita area, facing the Eastern Harbour. Most visitors arrive by taxi or ride-hailing app. Ask for Maktabat al-Iskandariyya. You can also walk east along the seafront from the Raml Station area."
-  - q: "Can I bring a bag inside?"
-    a: "There is security screening at the entrance, and larger bags have to be left in the cloakroom before you go into the reading room. Bring only what you need, plus your passport or student ID for ticketing."
+  - q: When is the quietest time to visit Bibliotheca Alexandrina?
+    a: On weekdays it is usually calmest from 6pm to 7pm. On weekends the quietest stretch is 2pm–7pm, which in practice means Sunday, because the library closes at 2pm on Saturday. Avoid weekends between 11am and 2pm, when it is busiest.
+  - q: Is Bibliotheca Alexandrina open on Fridays?
+    a: No. Friday is a closed day. The library opens 10am–7pm Sunday to Thursday and 10am–2pm on Saturday. Hours can change with the season and on holidays, so check the official website before you go.
+  - q: How long should I spend there?
+    a: Allow 2–3 hours to see the main reading room and one museum, such as the Antiquities Museum. Add more time if you also want a planetarium show or a second museum.
+  - q: Where is it and how do I get there?
+    a: It is on the Corniche in the Shatby/Azarita area, facing the Eastern Harbour. Most visitors arrive by taxi or ride-hailing app. Ask for Maktabat al-Iskandariyya. You can also walk east along the seafront from the Raml Station area.
+  - q: Can I bring a bag inside?
+    a: There is security screening at the entrance, and larger bags have to be left in the cloakroom before you go into the reading room. Bring only what you need, plus your passport or student ID for ticketing.
 aiGenerated: true
 draft: false
 ---
@@ -106,9 +106,9 @@ If you only have half a day, pair the reading room with the Antiquities Museum. 
 
 ## Timing Around the Crowds
 
-On weekends the slot to avoid is 11am–2pm. That's when school groups and families fill the entrance and the reading-room terraces. The quietest weekend stretch usually runs 2pm–7pm. The library currently shuts at 2pm on Saturday, so in practice that means Sunday afternoon.
+On weekends the slot to avoid is 11am–2pm. That's when school groups and families fill the entrance and the reading-room terraces. The quietest weekend stretch usually runs 2pm–7pm. The library shuts at 2pm on Saturday, so in practice that means Sunday afternoon.
 
-On weekdays, 6pm–7pm is usually the calmest hour. That is also the last hour before closing, so it suits a second visit to the reading room, not a first visit that also covers the museums. Friday is currently a closed day. These hours change through the year and on public holidays, so check the official website for this month's schedule.
+On weekdays, 6pm–7pm is usually the calmest hour. That is also the last hour before closing, so it suits a second visit to the reading room, not a first visit that also covers the museums. Friday is a closed day. These hours change through the year and on public holidays, so check the official website for this month's schedule.
 
 ## Getting Through the Doors
 

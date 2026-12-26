@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mendoza-museo-de-ciencias-naturales-y-antropologicas-juan-cornelio-moyano
-srcHash: '7783678b3b13'
+srcHash: '1a6a07d29dcb'
 title: 'Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano: guía de viaje de Mendoza'
 description: Valorado con 4.6★ en 6,861 reseñas, el Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano se encuentra en la Av. las Tipas. Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En el extremo oeste del centro de Mendoza, dentro del Parque General San Martín, el Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano ocupa un edificio de la Av. las Tipas junto al lago del parque. Actualmente abre de martes a sábado de 9am–7pm y los domingos de 2–7pm. Los lunes permanece cerrado. Calcule entre 1.5–2 horas de visita y, al salir, siga a pie hasta el Rosedal o suba al Cerro de la Gloria.
+quickAnswer: En el extremo oeste del centro de Mendoza, dentro del Parque General San Martín, el Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano ocupa un edificio de la Av. las Tipas junto al lago del parque. Abre de martes a sábado de 9am–7pm y los domingos de 2–7pm. Los lunes permanece cerrado. Calcule entre 1.5–2 horas de visita y, al salir, siga a pie hasta el Rosedal o suba al Cerro de la Gloria.
 faq:
   - q: ¿Dónde se encuentra exactamente el Museo Moyano en Mendoza?
     a: 'Está en la Av. las Tipas, dentro del Parque General San Martín, junto al lago del parque y cerca del Rosedal. Queda a unos 3–4 km al oeste de la Plaza Independencia: un trayecto corto en taxi o unos 45 minutos a pie.'
   - q: ¿Abre el museo los lunes?
-    a: No. Actualmente cierra los lunes y abre de martes a sábado de 9am–7pm y los domingos de 2–7pm. Como los horarios pueden variar según la temporada y en los feriados, consulte el sitio oficial antes de ir.
+    a: No. Cierra los lunes y abre de martes a sábado de 9am–7pm y los domingos de 2–7pm. Como los horarios pueden variar según la temporada y en los feriados, consulte el sitio oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1.5–2 horas para las salas de ciencias naturales y de antropología. Si además quiere recorrer el lago, ver el Rosedal o subir al Cerro de la Gloria, sume unas cuantas horas más.
   - q: ¿Hay información de las exposiciones en inglés?
@@ -45,7 +45,7 @@ Desde la Plaza Independencia hay unos 3–4 km en dirección oeste hasta el muse
 
 ## Cuándo ir
 
-Antes de salir, compruebe qué día es. Por ahora el museo cierra los lunes y los domingos no abre hasta las 2pm, de manera que un plan para el domingo por la mañana no funcionará. De martes a sábado el horario es de 9am–7pm.
+Antes de salir, compruebe qué día es. El museo cierra los lunes y los domingos no abre hasta las 2pm, de manera que un plan para el domingo por la mañana no funcionará. De martes a sábado el horario es de 9am–7pm.
 
 Como los horarios varían a lo largo del año y en los días feriados, consulte en el sitio oficial los del mes en curso. Las excursiones escolares suelen concentrarse en las mañanas de entre semana. Si llega a las 9am o a media tarde, lo habitual es encontrar menos grupos en las salas.
 

@@ -46,37 +46,18 @@ place:
 tags:
   - inverness
   - local market
-quickAnswer: >-
-  The Victorian Market in Inverness is a covered 19th-century arcade on Academy
-  Street, a two-minute walk from Inverness railway station, full of small
-  independent shops and a food hall. At the moment it opens from 8am every day,
-  closing at 6pm Sunday to Wednesday and 8pm Thursday to Saturday. Give it 45
-  minutes to an hour, or longer if you're eating there.
+quickAnswer: The Victorian Market in Inverness is a covered 19th-century arcade on Academy Street, a two-minute walk from Inverness railway station, full of small independent shops and a food hall. It opens from 8am every day, closing at 6pm Sunday to Wednesday and 8pm Thursday to Saturday. Give it 45 minutes to an hour, or longer if you're eating there.
 faq:
   - q: How do I get to the Victorian Market in Inverness?
-    a: >-
-      It's on Academy Street, almost opposite Inverness railway station. The bus
-      station on Margaret Street is a few minutes' walk away. Other entrances
-      lead out to Union Street and Church Street.
+    a: It's on Academy Street, almost opposite Inverness railway station. The bus station on Margaret Street is a few minutes' walk away. Other entrances lead out to Union Street and Church Street.
   - q: What are the opening hours?
-    a: >-
-      At the moment the building opens at 8am every day. It closes at 6pm Sunday
-      to Wednesday and 8pm Thursday to Saturday. Individual shops may keep
-      shorter hours, so check with them before you go.
+    a: The building opens at 8am every day. It closes at 6pm Sunday to Wednesday and 8pm Thursday to Saturday. Individual shops may keep shorter hours, so check with them before you go.
   - q: How long should I spend there?
-    a: >-
-      Around 45 minutes to an hour to browse the arcades. Allow longer if you're
-      eating in the food hall.
+    a: Around 45 minutes to an hour to browse the arcades. Allow longer if you're eating in the food hall.
   - q: Can I eat at the Victorian Market?
-    a: >-
-      Yes. There are cafés in the arcades and a food hall with several
-      street-food counters. You order and pay at the counter, then sit at the
-      shared tables.
+    a: Yes. There are cafés in the arcades and a food hall with several street-food counters. You order and pay at the counter, then sit at the shared tables.
   - q: What is nearby?
-    a: >-
-      Leakey's Bookshop is just off the Church Street side, and the Eastgate
-      Shopping Centre is close by. The River Ness, Inverness Castle and
-      Inverness Cathedral are all a short walk away.
+    a: Leakey's Bookshop is just off the Church Street side, and the Eastgate Shopping Centre is close by. The River Ness, Inverness Castle and Inverness Cathedral are all a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-30'
@@ -103,7 +84,7 @@ That makes it useful as a shortcut as much as a sight. Come out on Church Street
 
 The market is well known and gets a steady stream of visitors, especially from the trains and buses next door. Here's how to get more out of it:
 
-- **Use the late evenings.** Thursday to Saturday the building currently stays open until 8pm, two hours later than the rest of the week. Shop units don't always keep the building's hours, though, so check with any trader you're set on visiting.
+- **Use the late evenings.** Thursday to Saturday the building stays open until 8pm, two hours later than the rest of the week. Shop units don't always keep the building's hours, though, so check with any trader you're set on visiting.
 - **Come early if you want quiet.** The doors open at 8am, before most day-trippers have left their hotels. Coffee is your best bet at that hour, since the shops tend to open later.
 - **Pay by card.** Most counters take contactless. Carry a little cash for the smallest stalls.
 - **Order at the counter.** In the food hall you queue at whichever stall you want, pay there and find a seat. Nobody brings a menu to your table, and tipping isn't expected.

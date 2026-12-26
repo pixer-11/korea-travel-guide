@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: darwin-stokes-hill-wharf
-srcHash: 'f6d14aba4360'
+srcHash: 'a2c2f8f0a25d'
 title: 'Stokes Hill Wharf: guía de viaje de Darwin (4.4★)'
 description: En pleno Darwin Waterfront, en 45 Stokes Hill Rd (Darwin City), se encuentra Stokes Hill Wharf. Con una valoración de 4.4★ (3,212 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: En el Darwin Waterfront, en 45 Stokes Hill Rd (Darwin City), se encuentra Stokes Hill Wharf, un muelle histórico que sigue en activo. Cuenta con una plataforma de pesca, restaurantes informales, un centro turístico y amplias vistas sobre el puerto. Actualmente abre de 11am–9pm. Si busca tranquilidad, vaya entre semana de 11am a 12pm; los fines de semana, de 5pm a 9pm, es cuando más gente hay, así que conviene evitar esa franja.
+quickAnswer: En el Darwin Waterfront, en 45 Stokes Hill Rd (Darwin City), se encuentra Stokes Hill Wharf, un muelle histórico que sigue en activo. Cuenta con una plataforma de pesca, restaurantes informales, un centro turístico y amplias vistas sobre el puerto. Abre de 11am–9pm. Si busca tranquilidad, vaya entre semana de 11am a 12pm; los fines de semana, de 5pm a 9pm, es cuando más gente hay, así que conviene evitar esa franja.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Stokes Hill Wharf?
     a: Según la previsión de afluencia habitual de BestTime, la franja más tranquila suele ser entre semana de 11am a 12pm. Las tardes y noches del fin de semana, de 5pm a 9pm, son normalmente las de mayor afluencia; si quiere conseguir mesa sin esperar, es mejor evitarlas.
   - q: ¿Cómo se llega a Stokes Hill Wharf desde el centro de Darwin?
     a: Desde Smith Street Mall se camina en dirección al Darwin Waterfront y se baja el escarpe por la pasarela elevada y el ascensor. Después solo hay que seguir más allá de la Wave Lagoon y del centro de convenciones. El trayecto dura unos 15–20 minutos. También hay aparcamiento en el Waterfront, y los taxis pueden dejarle en Stokes Hill Road.
   - q: ¿Cuál es el horario?
-    a: Por ahora, el muelle figura como abierto todos los días de 11am–9pm. Los horarios de cada local y del centro turístico pueden variar, por lo que conviene consultarlos antes de ir, sobre todo en días festivos.
+    a: El muelle figura como abierto todos los días de 11am–9pm. Los horarios de cada local y del centro turístico pueden variar, por lo que conviene consultarlos antes de ir, sobre todo en días festivos.
   - q: ¿Se puede nadar o pescar en Stokes Hill Wharf?
     a: La pesca desde el muelle es muy popular y existe una plataforma destinada a ello. Bañarse en el puerto, en cambio, no es seguro por la presencia de cocodrilos de agua salada y cubomedusas. Para darse un chapuzón están la Wave Lagoon y la Recreation Lagoon, en el cercano Waterfront.
   - q: ¿Qué más hay en los alrededores?
@@ -57,7 +57,7 @@ Si quiere ver la puesta de sol sobre el puerto, siéntese en el extremo occident
 
 ## Cómo adelantarse al gentío y conseguir sitio en la barandilla
 
-Aquí, elegir bien la hora es lo que más cuenta. Actualmente, la zona del muelle abre todos los días de 11am–9pm. Según la previsión de afluencia habitual de BestTime, entre semana la franja de 11am a 12pm suele ser la más tranquila. Es el momento ideal para ver con calma las exposiciones históricas y encontrar un hueco libre en la barandilla.
+Aquí, elegir bien la hora es lo que más cuenta. La zona del muelle abre todos los días de 11am–9pm. Según la previsión de afluencia habitual de BestTime, entre semana la franja de 11am a 12pm suele ser la más tranquila. Es el momento ideal para ver con calma las exposiciones históricas y encontrar un hueco libre en la barandilla.
 
 En la medida de lo posible, evite las tardes y noches del fin de semana, de 5pm a 9pm. Suele ser la hora punta, porque coinciden la puesta de sol, la cena y la salida de los cruceros. Las mesas se llenan y las colas en los mostradores se alargan.
 

@@ -57,18 +57,18 @@ place:
 tags:
   - "bandung"
   - "night view"
-quickAnswer: "Vesper Sky Bar & Lounge is an open-air rooftop bar on Jl. L. L. R.E. Martadinata (Jalan Riau) in Bandung's Bandung Wetan district, serving tapas and grilled bar snacks with city views. It currently opens 3pm to midnight daily. It's usually calmest from 3pm–4pm on weekdays and 3pm–7pm on weekends, and busiest 8pm–9pm on weekends."
+quickAnswer: Vesper Sky Bar & Lounge is an open-air rooftop bar on Jl. L. L. R.E. Martadinata (Jalan Riau) in Bandung's Bandung Wetan district, serving tapas and grilled bar snacks with city views. It opens 3pm to midnight daily. It's usually calmest from 3pm–4pm on weekdays and 3pm–7pm on weekends, and busiest 8pm–9pm on weekends.
 faq:
-  - q: "When is the quietest time to visit Vesper Sky Bar & Lounge?"
-    a: "Typically 3pm–4pm on weekdays and 3pm–7pm on weekends. The busiest time is 8pm–9pm on weekends, so avoid arriving then if you want a good seat."
-  - q: "What are the opening hours?"
-    a: "At the moment it's open 3pm to midnight every day of the week. Hours can change, so check with the hotel before making a special trip."
-  - q: "Is it good for sunset?"
-    a: "Yes. Bandung's sunset falls around 6pm all year, and the bar opens at 3pm. On weekends the quiet stretch runs until 7pm, which covers sunset."
-  - q: "Is Vesper a restaurant or a bar?"
-    a: "It's a rooftop lounge bar. The food is tapas and grilled bar snacks for sharing, so if you want a full dinner, eat at one of the restaurants around Jalan Riau first."
-  - q: "What happens if it rains?"
-    a: "The bar is open-air, and afternoon showers are common in the wet season, roughly November to March. Check the weather before you go. June to September usually gives the clearest evenings."
+  - q: When is the quietest time to visit Vesper Sky Bar & Lounge?
+    a: Typically 3pm–4pm on weekdays and 3pm–7pm on weekends. The busiest time is 8pm–9pm on weekends, so avoid arriving then if you want a good seat.
+  - q: What are the opening hours?
+    a: It's open 3pm to midnight every day of the week. Hours can change, so check with the hotel before making a special trip.
+  - q: Is it good for sunset?
+    a: Yes. Bandung's sunset falls around 6pm all year, and the bar opens at 3pm. On weekends the quiet stretch runs until 7pm, which covers sunset.
+  - q: Is Vesper a restaurant or a bar?
+    a: It's a rooftop lounge bar. The food is tapas and grilled bar snacks for sharing, so if you want a full dinner, eat at one of the restaurants around Jalan Riau first.
+  - q: What happens if it rains?
+    a: The bar is open-air, and afternoon showers are common in the wet season, roughly November to March. Check the weather before you go. June to September usually gives the clearest evenings.
 aiGenerated: true
 draft: false
 ---
@@ -91,7 +91,7 @@ The bar is inside the hotel, so you go in through the lobby and take the lift up
 
 ## The six o'clock window
 
-Bandung is close to the equator, so the sun sets at roughly the same early hour all year, around 6pm. The bar currently opens at 3pm. That leaves you a long, slow afternoon to claim a seat before the light turns.
+Bandung is close to the equator, so the sun sets at roughly the same early hour all year, around 6pm. The bar opens at 3pm. That leaves you a long, slow afternoon to claim a seat before the light turns.
 
 The crowd pattern works in your favour here. Weekdays are typically quietest from 3pm–4pm. Weekends stay calm from 3pm–7pm, so on a Saturday or Sunday you can arrive mid-afternoon, watch the sunset and still have room to spread out.
 
@@ -133,4 +133,4 @@ The bar's location makes it easy to fit into a day in the northern city centre.
 - **Gedung Sate:** the 1920s West Java governor's office, with its distinctive skewer-topped roof, is a short ride away on Jl. Diponegoro. The Gasibu field opposite fills with joggers and food stalls on Sunday mornings.
 - **Jalan Braga:** Bandung's best-known colonial-era street, with Art Deco shopfronts and cafés, is south towards the centre and good for an after-dark walk.
 
-Plan on one to two hours on the roof: long enough to see the light change, share a few plates and watch the city lights come on. Since it currently closes at midnight, you can still head down to Braga afterwards for a late coffee.
+Plan on one to two hours on the roof: long enough to see the light change, share a few plates and watch the city lights come on. Since it closes at midnight, you can still head down to Braga afterwards for a late coffee.

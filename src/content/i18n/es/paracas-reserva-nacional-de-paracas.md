@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paracas-reserva-nacional-de-paracas
-srcHash: '9ffa45fa8e88'
+srcHash: 'f2ecf8c57f82'
 title: 'Reserva Nacional de Paracas: guía de viaje (4.6★)'
 description: 'Al sur del pueblo de Paracas, en la costa sur del Perú, se extiende la Reserva Nacional de Paracas, una reserva de desierto costero. 4.6★ (7,451 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Justo al sur del pueblo de Paracas, en la costa sur del Perú, se encuentra la Reserva Nacional de Paracas, una reserva de desierto costero. A la mayoría de los visitantes les basta medio día para recorrerla: Playa Roja, el mirador de La Catedral y un almuerzo en Lagunillas. Conviene llegar a primera hora de la mañana, ya que el viento de Paracas suele arreciar a lo largo de la tarde. Según Google, la reserva abre actualmente de 9:00 AM a 4:00 PM.'
+quickAnswer: 'Justo al sur del pueblo de Paracas, en la costa sur del Perú, se encuentra la Reserva Nacional de Paracas, una reserva de desierto costero. A la mayoría de los visitantes les basta medio día para recorrerla: Playa Roja, el mirador de La Catedral y un almuerzo en Lagunillas. Conviene llegar a primera hora de la mañana, ya que el viento de Paracas suele arreciar a lo largo de la tarde. Según Google, la reserva abre de 9:00 AM a 4:00 PM.'
 faq:
   - q: ¿Cómo se llega a la Reserva Nacional de Paracas desde Lima?
     a: En autobús hacia el sur por la Panamericana Sur, con Cruz del Sur, Oltursa o Peru Hop. Hasta el pueblo de Paracas se tarda entre 3.5 y 4 horas aproximadamente. Desde allí, la entrada de la reserva queda a poca distancia en furgoneta de excursión, en taxi o en bicicleta de alquiler.
   - q: ¿Cuál es el horario de apertura?
-    a: Según Google, actualmente abre todos los días de 9:00 AM a 4:00 PM. Como los horarios de las áreas protegidas pueden variar según la temporada, consulte los canales oficiales del SERNANP antes de ir.
+    a: Según Google, abre todos los días de 9:00 AM a 4:00 PM. Como los horarios de las áreas protegidas pueden variar según la temporada, consulte los canales oficiales del SERNANP antes de ir.
   - q: ¿Cuánto tiempo conviene dedicar a la reserva?
     a: Con tres o cuatro horas se recorren los miradores principales (el museo, La Catedral y Playa Roja) y da tiempo a almorzar pescados y mariscos en Lagunillas. Si desea pasar un rato en las playas, reserve casi un día entero.
   - q: ¿Cuál es el mejor momento del día para visitarla?

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: edfu-edfu-temple
-srcHash: '827c463713d1'
+srcHash: '91148450a105'
 title: 'Templo de Edfu: guía de viaje (4.8★)'
 description: El templo ptolemaico de Horus, situado en la ciudad de Edfu, entre Luxor y Asuán, es el templo del antiguo Egipto mejor conservado que sigue en pie. Con una valoración de 4.8★ (7,543 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene tener en cuenta.
-quickAnswer: En la ciudad de Edfu, a medio camino entre Luxor y Asuán, se alza el templo ptolemaico de Horus, el más completo de cuantos templos del antiguo Egipto siguen en pie. Actualmente abre a las 7am (a las 6am los miércoles y domingos) y cierra a las 5pm. Las horas más tranquilas suelen ser de 8am a 10am entre semana y de 9am a 10am los fines de semana.
+quickAnswer: En la ciudad de Edfu, a medio camino entre Luxor y Asuán, se alza el templo ptolemaico de Horus, el más completo de cuantos templos del antiguo Egipto siguen en pie. Abre a las 7am (a las 6am los miércoles y domingos) y cierra a las 5pm. Las horas más tranquilas suelen ser de 8am a 10am entre semana y de 9am a 10am los fines de semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el templo de Edfu?
     a: Entre semana suele haber menos gente de 8am a 10am, y los fines de semana, de 9am a 10am. Fuera de esas franjas, los grandes grupos de los cruceros suelen llenar el patio.
   - q: ¿Cuál es el horario del templo de Edfu?
-    a: Actualmente abre a las 7am (a las 6am los miércoles y domingos) y cierra a las 5pm. Como el horario varía a lo largo del año, consulte en la web oficial de antigüedades el de este mes.
+    a: Abre a las 7am (a las 6am los miércoles y domingos) y cierra a las 5pm. Como el horario varía a lo largo del año, consulte en la web oficial de antigüedades el de este mes.
   - q: ¿Cuánto tiempo hace falta para visitar el templo de Edfu?
     a: Calcule entre 1.5 y 2 horas para ver el pilono, el patio, las salas hipóstilas, el santuario y los relieves de Horus y Set del deambulatorio exterior.
   - q: ¿Cómo se llega al templo de Edfu desde el barco del crucero?
@@ -43,7 +43,7 @@ Edfu se encuentra en la orilla occidental del Nilo, unos 110 km al sur de Luxor 
 
 ## Cómo esquivar a los grupos de los cruceros
 
-Es uno de los monumentos más concurridos del Nilo, de modo que elegir bien la hora es lo más importante. Entre semana, el momento más tranquilo suele ser de 8am a 10am; los fines de semana, de 9am a 10am. Actualmente las puertas abren a las 7am, o a las 6am los miércoles y domingos. Como los horarios cambian a lo largo del año, consulte la web oficial de antigüedades antes de ir.
+Es uno de los monumentos más concurridos del Nilo, de modo que elegir bien la hora es lo más importante. Entre semana, el momento más tranquilo suele ser de 8am a 10am; los fines de semana, de 9am a 10am. Las puertas abren a las 7am, o a las 6am los miércoles y domingos. Como los horarios cambian a lo largo del año, consulte la web oficial de antigüedades antes de ir.
 
 - **Pacte el precio de la calesa antes de subir.** Deje claro si incluye el tiempo de espera y el trayecto de vuelta.
 - **Cuente con el bakshish.** Es posible que algún vigilante se ofrezca a señalarle un relieve o a abrirle una cámara lateral, y que después espere una propina. Lleve billetes pequeños de libras egipcias o rechace la oferta con cortesía desde el principio.

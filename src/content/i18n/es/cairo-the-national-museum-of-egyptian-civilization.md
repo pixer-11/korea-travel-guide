@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-the-national-museum-of-egyptian-civilization
-srcHash: 'a9f9d3635441'
+srcHash: '160a767a2e74'
 title: 'Museo Nacional de la Civilización Egipcia: guía de viaje de El Cairo'
 description: Junto al lago de Ain el-Sira, en Fustat (El Cairo Viejo), se alza el Museo Nacional de la Civilización Egipcia. Con una valoración de 4.7★ (30,801 reseñas), repasamos la opinión de los visitantes, el horario y algunos consejos prácticos.
 quickAnswer: Junto al lago de Ain el-Sira, en Fustat (El Cairo Viejo), se alza el Museo Nacional de la Civilización Egipcia. Alberga la Sala de las Momias Reales y una gran galería principal que recorre la historia de Egipto desde la prehistoria hasta la época moderna. Conviene dedicarle 2–3 horas y llegar temprano. La afluencia suele ser menor entre semana de 9am a 10am y los fines de semana de 9am a 11am. En cambio, es mejor evitar los fines de semana de 1pm a 3pm.
@@ -63,7 +63,7 @@ Dada la enorme popularidad del NMEC, elegir bien la hora es casi lo más importa
 - **Fines de semana:** más tranquilo de 9am a 11am
 - **Evite:** los fines de semana de 1pm a 3pm, cuando los grupos escolares y las familias suelen llenar la sala de las momias
 
-Actualmente, Google indica que el museo abre todos los días de la semana de 9am a 5pm. Como los horarios de los museos egipcios cambian en días festivos y durante el Ramadán, consulte el horario del mes en la web oficial del NMEC. Llegar a la hora de apertura le permitirá, además, ver las momias antes de que lleguen los autocares de los circuitos organizados. Así disfrutará de una sala en calma en lugar de avanzar en fila, a paso lento, ante las vitrinas.
+Google indica que el museo abre todos los días de la semana de 9am a 5pm. Como los horarios de los museos egipcios cambian en días festivos y durante el Ramadán, consulte el horario del mes en la web oficial del NMEC. Llegar a la hora de apertura le permitirá, además, ver las momias antes de que lleguen los autocares de los circuitos organizados. Así disfrutará de una sala en calma en lugar de avanzar en fila, a paso lento, ante las vitrinas.
 
 ## Ya dentro: entradas, cámaras y guías
 

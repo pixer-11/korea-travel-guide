@@ -40,18 +40,18 @@ place:
 tags:
   - "varanasi"
   - "old quarter"
-quickAnswer: "Ramnagar Fort sits in Ramnagar, on the east bank of the Ganges across the river from central Varanasi. It is an 18th-century sandstone fort that is still the family seat of the Maharaja of Benares, and its museum holds vintage cars, royal costumes and an armoury. At the moment it opens 10:00 AM to 5:00 PM. Give it 1.5 to 2 hours and arrive in the morning so you have time for both the museum and the river ramparts."
+quickAnswer: Ramnagar Fort sits in Ramnagar, on the east bank of the Ganges across the river from central Varanasi. It is an 18th-century sandstone fort that is still the family seat of the Maharaja of Benares, and its museum holds vintage cars, royal costumes and an armoury. It opens 10:00 AM to 5:00 PM. Give it 1.5 to 2 hours and arrive in the morning so you have time for both the museum and the river ramparts.
 faq:
-  - q: "How do I get to Ramnagar Fort from Varanasi?"
-    a: "The fort is on the east bank of the Ganges. Take an auto-rickshaw or taxi from Lanka or BHU over the Samne Ghat bridge, or hire a boat from Assi Ghat to cross the river."
-  - q: "What are the opening hours of Ramnagar Fort?"
-    a: "At the moment it opens 10:00 AM to 5:00 PM daily. Hours can change with the season and on holidays, so check before you go."
-  - q: "How long should I spend at Ramnagar Fort?"
-    a: "Plan on 1.5 to 2 hours for the museum, the Ved Vyasa temple and the riverside terrace. Add more time if you want to walk the Ramnagar market."
-  - q: "What is in the Ramnagar Fort museum?"
-    a: "The Saraswati Bhawan museum has vintage royal cars, palanquins and howdahs, an armoury of swords and guns, royal costumes and a 19th-century astronomical clock."
-  - q: "When is the best time of year to visit?"
-    a: "October to March has the most comfortable weather. Around Dussehra (September–October), the town hosts the month-long Ramnagar Ramlila, which is the year's biggest event here."
+  - q: How do I get to Ramnagar Fort from Varanasi?
+    a: The fort is on the east bank of the Ganges. Take an auto-rickshaw or taxi from Lanka or BHU over the Samne Ghat bridge, or hire a boat from Assi Ghat to cross the river.
+  - q: What are the opening hours of Ramnagar Fort?
+    a: It opens 10:00 AM to 5:00 PM daily. Hours can change with the season and on holidays, so check before you go.
+  - q: How long should I spend at Ramnagar Fort?
+    a: Plan on 1.5 to 2 hours for the museum, the Ved Vyasa temple and the riverside terrace. Add more time if you want to walk the Ramnagar market.
+  - q: What is in the Ramnagar Fort museum?
+    a: The Saraswati Bhawan museum has vintage royal cars, palanquins and howdahs, an armoury of swords and guns, royal costumes and a 19th-century astronomical clock.
+  - q: When is the best time of year to visit?
+    a: October to March has the most comfortable weather. Around Dussehra (September–October), the town hosts the month-long Ramnagar Ramlila, which is the year's biggest event here.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

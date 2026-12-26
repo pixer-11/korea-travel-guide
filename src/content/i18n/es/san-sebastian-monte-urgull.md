@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-monte-urgull
-srcHash: '9f8816f2b744'
+srcHash: '8641f2f3063e'
 title: 'Monte Urgull: guía de viaje de San Sebastián (4.7★)'
 description: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Con 4.7★ (714 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
 quickAnswer: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Desde lo alto, las murallas del castillo y la estatua del Sagrado Corazón dominan la bahía de La Concha, el puerto y la Isla Santa Clara. Se sube a pie desde la Plaza de la Trinidad o desde el puerto. Hasta la cima se tarda unos 20–30 minutos, y para recorrer toda la colina conviene reservar 1.5–2 horas. Como el horario del parque varía a lo largo del año, consulte la web oficial del ayuntamiento si piensa ir a primera o a última hora.
@@ -77,7 +77,7 @@ Si llega a primera hora de la mañana, lo normal es que comparta las baterías c
 
 ## Horario de apertura
 
-El Monte Urgull es un parque con verjas. Según Google, actualmente abre todos los días de la semana de 8am–9pm. Este tipo de horarios varía a lo largo del año, y en verano el parque suele cerrar más tarde que en invierno. Si piensa subir al amanecer o al atardecer, consulte antes en la web del Ayuntamiento de San Sebastián el horario del mes en curso.
+El Monte Urgull es un parque con verjas. Según Google, abre todos los días de la semana de 8am–9pm. Este tipo de horarios varía a lo largo del año, y en verano el parque suele cerrar más tarde que en invierno. Si piensa subir al amanecer o al atardecer, consulte antes en la web del Ayuntamiento de San Sebastián el horario del mes en curso.
 
 Dentro de ese horario, cualquier momento del día es bueno para subir. Las mañanas, más frescas, invitan a la ascensión. Por la tarde, en cambio, la luz queda a la espalda y resulta ideal para fotografiar La Concha. Incluso en los días grises del Atlántico merece la pena la subida: las baterías y el bosque ganan encanto con un poco de bruma.
 

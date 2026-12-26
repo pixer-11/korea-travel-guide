@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ottawa-national-gallery-of-canada
-srcHash: 'd500c125d86f'
+srcHash: '3f6e2c4c609c'
 title: 'Galería Nacional de Canadá: guía de viaje de Ottawa (4.7★)'
 description: 'En el 380 de Sussex Drive, en Ottawa, a pocos pasos del mercado ByWard y de la Colina del Parlamento, se alza la Galería Nacional de Canadá. 4.7★ (10,958 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Galería Nacional de Canadá se encuentra en el 380 de Sussex Drive, en Ottawa, a poca distancia a pie del mercado ByWard (ByWard Market) y de la Colina del Parlamento (Parliament Hill). En la actualidad abre de martes a domingo a partir de las 9:30am y cierra los lunes; los jueves prolonga su horario hasta las 8pm. Los momentos de mayor tranquilidad son el sábado o el domingo de 10am–11am, o el jueves después de las 5pm. La mayor afluencia se concentra los fines de semana de 1pm–4pm.
+quickAnswer: La Galería Nacional de Canadá se encuentra en el 380 de Sussex Drive, en Ottawa, a poca distancia a pie del mercado ByWard (ByWard Market) y de la Colina del Parlamento (Parliament Hill). Abre de martes a domingo a partir de las 9:30am y cierra los lunes; los jueves prolonga su horario hasta las 8pm. Los momentos de mayor tranquilidad son el sábado o el domingo de 10am–11am, o el jueves después de las 5pm. La mayor afluencia se concentra los fines de semana de 1pm–4pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Galería Nacional de Canadá?
     a: Durante el fin de semana, la franja más tranquila es la de 10am–11am. Entre semana, la hora de menor afluencia es de 5pm–6pm, algo que solo resulta posible los jueves, cuando la galería permanece abierta hasta las 8pm. Conviene evitar los fines de semana entre la 1pm y las 4pm, el tramo de mayor afluencia.
   - q: ¿Abre la Galería Nacional de Canadá los lunes?
-    a: No. Actualmente cierra los lunes, y de martes a domingo abre a las 9:30am. La mayoría de los días cierra a las 5pm, y los jueves, a las 8pm. Como el horario puede variar en torno a los días festivos, consulte antes el sitio web oficial.
+    a: No. Cierra los lunes, y de martes a domingo abre a las 9:30am. La mayoría de los días cierra a las 5pm, y los jueves, a las 8pm. Como el horario puede variar en torno a los días festivos, consulte antes el sitio web oficial.
   - q: ¿Cómo se llega a la Galería Nacional en transporte público?
     a: Tome la Línea 1 del O-Train (Confederation Line) hasta la estación Rideau (Rideau Station). Desde allí, camine unos 10–15 minutos hacia el norte, atravesando el mercado ByWard, hasta el 380 de Sussex Drive.
   - q: ¿Cuánto tiempo conviene dedicar a la galería?
@@ -47,7 +47,7 @@ Hay una sala que sorprende a casi todos. La Capilla Rideau reproduce el interior
 
 ## La larga tarde de los jueves
 
-El horario esconde una particularidad que merece la pena tener en cuenta. Por ahora, la galería abre de martes a domingo a las 9:30am y permanece cerrada los lunes. Casi todos los días cierra a las 5pm, pero los jueves alarga la jornada hasta las 8pm.
+El horario esconde una particularidad que merece la pena tener en cuenta. La galería abre de martes a domingo a las 9:30am y permanece cerrada los lunes. Casi todos los días cierra a las 5pm, pero los jueves alarga la jornada hasta las 8pm.
 
 Esa tarde del jueves es clave. Entre semana, la franja más tranquila va de 5pm–6pm, y el jueves es el único día laborable en que las puertas siguen abiertas a esa hora. Las multitudes del día se dispersan y la luz sobre el río va cambiando a través del cristal de la Columnata. No hay mejor momento para recorrer sin prisas las salas de arte canadiense.
 

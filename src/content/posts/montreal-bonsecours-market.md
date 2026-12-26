@@ -68,28 +68,15 @@ quickAnswer: >-
   are its busiest hours.
 faq:
   - q: When is the quietest time to visit Bonsecours Market?
-    a: >-
-      From 10am to 11am, on weekdays and weekends. There's also a quiet stretch
-      from 6pm to 7pm on Thursday and Friday, when the market is open until 7pm.
-      Avoid weekends from 1pm until closing, which are the busiest hours.
+    a: From 10am to 11am, on weekdays and weekends. There's also a quiet stretch from 6pm to 7pm on Thursday and Friday, when the market is open until 7pm. Avoid weekends from 1pm until closing, which are the busiest hours.
   - q: How do I get to Bonsecours Market by metro?
-    a: >-
-      Take the Orange Line to Champ-de-Mars and walk about ten minutes downhill
-      into Old Montreal. The entrance is at 350 Rue Saint-Paul East.
+    a: Take the Orange Line to Champ-de-Mars and walk about ten minutes downhill into Old Montreal. The entrance is at 350 Rue Saint-Paul East.
   - q: What are the current opening hours?
-    a: >-
-      At the moment it opens at 10am every day. It closes at 6pm Monday to
-      Wednesday and on Sunday, and at 7pm Thursday to Saturday. Check before you
-      go, because hours can change.
+    a: It opens at 10am every day. It closes at 6pm Monday to Wednesday and on Sunday, and at 7pm Thursday to Saturday. Check before you go, because hours can change.
   - q: How long should I spend there?
-    a: >-
-      About an hour covers the boutiques and galleries. Allow two if you're
-      eating at one of the ground-floor restaurants.
+    a: About an hour covers the boutiques and galleries. Allow two if you're eating at one of the ground-floor restaurants.
   - q: What else is nearby?
-    a: >-
-      Notre-Dame-de-Bon-Secours Chapel is next door. Place Jacques-Cartier,
-      Château Ramezay and the Old Port promenade are all a few minutes' walk
-      away.
+    a: Notre-Dame-de-Bon-Secours Chapel is next door. Place Jacques-Cartier, Château Ramezay and the Old Port promenade are all a few minutes' walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-02'

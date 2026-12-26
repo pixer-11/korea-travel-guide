@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-orellana-pumaqchupan-park
-srcHash: 'ea2e75fe36e3'
+srcHash: '99e610141bfb'
 title: 'Parque Orellana Pumaqchupan: guía de viaje de Cusco (4.4★)'
 description: 'En la Av. El Sol 954, en la parte baja de la avenida y dentro de la zona de Pumaqchupan, se encuentra el Parque Orellana Pumaqchupan, a un cómodo paseo cuesta abajo desde el Qorikancha y la Plaza de Armas de Cusco. 4.4★ (563 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Av. El Sol 954, en la parte baja de la avenida y dentro de la zona de Pumaqchupan, se encuentra el Parque Orellana Pumaqchupan, a un cómodo paseo cuesta abajo desde el Qorikancha y la Plaza de Armas de Cusco. Este pequeño parque público recibe pocas visitas y figura como abierto las 24 horas. Entre semana, la hora más tranquila es de 7am a 8am. Los fines de semana conviene evitar las franjas de 8am a 11am y de 4pm a 11pm, que son las de mayor afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Unos 20–40 minutos. Es una parada breve para descansar y se combina bien con una visita al Qorikancha, que está en la misma avenida.
   - q: ¿Está abierto por la noche?
-    a: Según Google, actualmente abre las 24 horas. Aun así, es preferible visitarlo de día y, si ya ha anochecido, lo más seguro es volver al centro en taxi.
+    a: Según Google, abre las 24 horas. Aun así, es preferible visitarlo de día y, si ya ha anochecido, lo más seguro es volver al centro en taxi.
 ---
 
 ## La cola del puma
@@ -38,7 +38,7 @@ La visita puede combinarse con el Qorikancha o con el paseo de bajada desde San 
 
 Lo que más cuenta es el momento elegido. Entre semana, la calma es máxima de 7am a 8am: la avenida apenas empieza a despertar y se puede uno sentar sin compañía.
 
-Los fines de semana, procure no acudir de 8am a 11am ni de 4pm a 11pm. En esas franjas se concentra la mayor afluencia, con familias y grupos que llenan el espacio. Por ahora, Google indica que el parque abre las 24 horas. Aun así, lo sensato para un visitante es ir de día, y además las mañanas suelen ser el momento más despejado en Cusco.
+Los fines de semana, procure no acudir de 8am a 11am ni de 4pm a 11pm. En esas franjas se concentra la mayor afluencia, con familias y grupos que llenan el espacio. Google indica que el parque abre las 24 horas. Aun así, lo sensato para un visitante es ir de día, y además las mañanas suelen ser el momento más despejado en Cusco.
 
 ## Cómo disfrutar de un parque público cusqueño
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: fremantle-new-edition
-srcHash: '4a4ae4869737'
+srcHash: 'f482816a50a0'
 title: 'New Edition: guía de viaje de Fremantle (4.8★)'
 description: 'En el número 41 de High St, en el West End de Fremantle, se encuentra la librería independiente New Edition, a pocos minutos a pie de la estación de tren y de la Round House. Valoración de 4.8★ (569 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el número 41 de High St, en pleno West End de Fremantle, se encuentra New Edition, una librería independiente situada a pocos minutos a pie de la estación de tren de Fremantle y de la Round House. Actualmente abre todos los días de 9am–9pm, de modo que se puede visitar tanto de día como después de cenar. Conviene confirmar el horario antes de acudir a última hora y reservar entre 30 y 60 minutos para recorrerla con calma.
+quickAnswer: En el número 41 de High St, en pleno West End de Fremantle, se encuentra New Edition, una librería independiente situada a pocos minutos a pie de la estación de tren de Fremantle y de la Round House. Abre todos los días de 9am–9pm, de modo que se puede visitar tanto de día como después de cenar. Conviene confirmar el horario antes de acudir a última hora y reservar entre 30 y 60 minutos para recorrerla con calma.
 faq:
   - q: ¿Cómo se llega a New Edition desde Perth?
     a: Lo más sencillo es tomar el tren de la línea Fremantle hasta la última parada, la estación de Fremantle. Desde allí, en menos de 15 minutos a pie se llega al número 41 de High St, en el West End. El autobús gratuito CAT también recorre el centro de la ciudad.
   - q: ¿Cuál es el horario de New Edition?
-    a: Según la información actual, abre de lunes a domingo de 9am–9pm. Como los horarios pueden cambiar, es recomendable consultarlos antes de ir, sobre todo si se piensa visitar por la noche.
+    a: Según la información publicada, abre de lunes a domingo de 9am–9pm. Como los horarios pueden cambiar, es recomendable consultarlos antes de ir, sobre todo si se piensa visitar por la noche.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para echar un vistazo rápido bastan unos 30 minutos; para curiosear a fondo, mejor una hora. Encaja sin dificultad en un paseo por el West End.
   - q: ¿Qué hay cerca de New Edition en Fremantle?
@@ -38,7 +38,7 @@ A medida que se avanza hacia el oeste por High Street, la numeración aumenta en
 
 ## Las nueve de la noche en High Street
 
-Lo más singular de esta librería es su horario. Actualmente New Edition abre los siete días de la semana de 9am–9pm, algo poco habitual para un comercio de un barrio histórico. Muchas tiendas de los alrededores cierran a media tarde, y no es frecuente encontrar una que cierre a las 9pm un lunes o un martes.
+Lo más singular de esta librería es su horario. New Edition abre los siete días de la semana de 9am–9pm, algo poco habitual para un comercio de un barrio histórico. Muchas tiendas de los alrededores cierran a media tarde, y no es frecuente encontrar una que cierre a las 9pm un lunes o un martes.
 
 Eso permite organizar la visita de otra manera, sin tener que encajarla en una jornada de turismo. Se puede cenar pescado con patatas fritas junto al puerto o en algún local de South Terrace y subir después hasta High Street.
 

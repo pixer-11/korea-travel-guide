@@ -51,33 +51,18 @@ place:
 tags:
   - cambridge
   - park
-quickAnswer: >-
-  Cambridge University Botanic Garden covers 40 acres on Brookside in south
-  Cambridge. It is about a 10–15 minute walk from Cambridge railway station,
-  with glasshouses, a lake and a café inside. At the moment it opens 10am–5pm.
-  Weekdays between 10am and 11am are the quietest, and weekend afternoons from
-  11am to 5pm are the time to avoid.
+quickAnswer: Cambridge University Botanic Garden covers 40 acres on Brookside in south Cambridge. It is about a 10–15 minute walk from Cambridge railway station, with glasshouses, a lake and a café inside. It opens 10am–5pm. Weekdays between 10am and 11am are the quietest, and weekend afternoons from 11am to 5pm are the time to avoid.
 faq:
   - q: When is the quietest time to visit Cambridge University Botanic Garden?
-    a: >-
-      Weekdays between 10am and 11am are the quietest. Avoid weekends between
-      11am and 5pm, when it is at its busiest.
+    a: Weekdays between 10am and 11am are the quietest. Avoid weekends between 11am and 5pm, when it is at its busiest.
   - q: How do I get there from Cambridge railway station?
-    a: >-
-      Walk up Station Road and Hills Road. It takes about 10–15 minutes to reach
-      the Hills Road gate. The main address is 1 Brookside, CB2 1JE.
+    a: Walk up Station Road and Hills Road. It takes about 10–15 minutes to reach the Hills Road gate. The main address is 1 Brookside, CB2 1JE.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 10am–5pm every day. Hours change with the seasons
-      and on some holidays, so check the official website before you go.
+    a: It opens 10am–5pm every day. Hours change with the seasons and on some holidays, so check the official website before you go.
   - q: How long should I spend there?
-    a: >-
-      Allow 2–3 hours to see the glasshouses, the Systematic Beds and the lake.
-      A quick loop of the main walks takes about an hour.
+    a: Allow 2–3 hours to see the glasshouses, the Systematic Beds and the lake. A quick loop of the main walks takes about an hour.
   - q: Is it worth visiting in winter?
-    a: >-
-      Yes. The dedicated Winter Garden is planted for coloured stems, bark and
-      winter scent, and the glasshouses give you warm shelter.
+    a: Yes. The dedicated Winter Garden is planted for coloured stems, bark and winter scent, and the glasshouses give you warm shelter.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-30'
@@ -120,7 +105,7 @@ The garden has more than one entrance. The address is 1 Brookside, but there are
 
 Driving into central Cambridge is slow and parking is limited. The Park & Ride buses, or a bike, make more sense. Cambridge is flat, and cycle racks near the gates fill up on sunny weekends.
 
-Opening hours are currently 10am–5pm every day of the week. Botanic gardens change their hours with the seasons and close on some holidays, so check the official website for this month's times. Admission prices are posted there and at the gates.
+Opening hours are 10am–5pm every day of the week. Botanic gardens change their hours with the seasons and close on some holidays, so check the official website for this month's times. Admission prices are posted there and at the gates.
 
 ## Beating the weekend crowd
 

@@ -59,18 +59,18 @@ place:
 tags:
   - "christchurch"
   - "bookshop"
-quickAnswer: "Scorpio Books is an independent bookshop at 120 Hereford Street in Christchurch Central City, a short walk from Cathedral Square and the Avon River. It currently opens 9am–6pm on weekdays and 10am–5pm at weekends. For the calmest browse, go 9am–10am or 4pm–6pm on a weekday, and skip weekend afternoons between 12pm and 4pm."
+quickAnswer: Scorpio Books is an independent bookshop at 120 Hereford Street in Christchurch Central City, a short walk from Cathedral Square and the Avon River. It opens 9am–6pm on weekdays and 10am–5pm at weekends. For the calmest browse, go 9am–10am or 4pm–6pm on a weekday, and skip weekend afternoons between 12pm and 4pm.
 faq:
-  - q: "Where is Scorpio Books in Christchurch?"
-    a: "At 120 Hereford Street in Christchurch Central City (8011). It's a few minutes' walk from Cathedral Square, and close to the Avon River and Christchurch Art Gallery."
-  - q: "What are the opening hours?"
-    a: "Currently 9am–6pm Monday to Friday and 10am–5pm on Saturday and Sunday. Check before a public holiday, since hours can change."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays, 9am–10am and 4pm–6pm. At weekends, 10am–11am and 4pm–5pm. Avoid weekend afternoons from 12pm to 4pm, which are typically the busiest."
-  - q: "How long should I spend there?"
-    a: "Allow 30 minutes to an hour. It fits easily into a walk that takes in Cathedral Square, the Avon River and the art gallery."
-  - q: "Can I pay by card?"
-    a: "Card and contactless payment are standard in New Zealand shops, and tipping isn't expected."
+  - q: Where is Scorpio Books in Christchurch?
+    a: At 120 Hereford Street in Christchurch Central City (8011). It's a few minutes' walk from Cathedral Square, and close to the Avon River and Christchurch Art Gallery.
+  - q: What are the opening hours?
+    a: 9am–6pm Monday to Friday and 10am–5pm on Saturday and Sunday. Check before a public holiday, since hours can change.
+  - q: When is the quietest time to visit?
+    a: On weekdays, 9am–10am and 4pm–6pm. At weekends, 10am–11am and 4pm–5pm. Avoid weekend afternoons from 12pm to 4pm, which are typically the busiest.
+  - q: How long should I spend there?
+    a: Allow 30 minutes to an hour. It fits easily into a walk that takes in Cathedral Square, the Avon River and the art gallery.
+  - q: Can I pay by card?
+    a: Card and contactless payment are standard in New Zealand shops, and tipping isn't expected.
 aiGenerated: true
 draft: false
 ---
@@ -98,7 +98,7 @@ The central city is flat and compact. Most visitors walk here or take the bus, a
 
 Timing changes the experience here. On weekdays it's usually quietest from 9am–10am, right after opening, and again from 4pm–6pm before the 6pm close. Those are the slots for a long, uninterrupted look at the shelves.
 
-Weekends are different. Hours are shorter, 10am–5pm at the moment, and the shop is typically busiest between 12pm and 4pm. Arrive at 10am–11am, or come in the 4pm–5pm window. Try not to turn up mid-afternoon on a Saturday expecting room to linger.
+Weekends are different. Hours are shorter, 10am–5pm, and the shop is typically busiest between 12pm and 4pm. Arrive at 10am–11am, or come in the 4pm–5pm window. Try not to turn up mid-afternoon on a Saturday expecting room to linger.
 
 ## How to shop Scorpio's shelves
 

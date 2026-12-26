@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-assi-ghat-varanasi
-srcHash: 'bc1f703f4e04'
+srcHash: 'ac2682c7c6a8'
 title: 'Assi Ghat: guía de viaje de Varanasi (4.6★)'
 description: 'En el barrio de Shivala, al extremo sur de la ribera de Varanasi, se encuentra Assi Ghat. Abre a todas horas y alcanza su mayor afluencia con el ritual del amanecer y el aarti vespertino. 4.6★ (77,414 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Shivala, al extremo sur de la ribera de Varanasi, se encuentra Assi Ghat. Abre a todas horas y alcanza su mayor afluencia con el ritual del amanecer y el aarti vespertino. Si prefiere tener las escalinatas casi para usted, acuda un día laborable entre las 10am y las 2pm. Los fines de semana conviene evitar la franja de 5pm a 11pm, cuando se concentra el mayor gentío.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Assi Ghat?
     a: Lo más práctico es tomar un autorrickshaw o un rickshaw eléctrico hasta el cruce de Assi, en Shivala, y desde allí caminar un breve trecho hasta el río. La Universidad Hindú de Benarés (Banaras Hindu University) queda a unos 2 km, y la estación ferroviaria más cercana es la de Banaras.
   - q: ¿Está abierto Assi Ghat por la noche?
-    a: Sí. Actualmente figura como abierto las 24 horas. Las mayores multitudes se reúnen durante el aarti vespertino y las noches de fin de semana.
+    a: Sí. Figura como abierto las 24 horas. Las mayores multitudes se reúnen durante el aarti vespertino y las noches de fin de semana.
   - q: ¿A qué hora empieza la ceremonia matinal?
     a: El Subah-e-Banaras comienza antes del amanecer, por lo que su horario cambia según la estación. Es recomendable consultarlo en el lugar la víspera.
   - q: ¿Qué hay cerca de Assi Ghat?

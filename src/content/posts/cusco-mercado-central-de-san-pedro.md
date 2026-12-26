@@ -71,26 +71,15 @@ quickAnswer: >-
   from 10am until the 6pm Saturday close.
 faq:
   - q: When is the quietest time to visit Mercado Central de San Pedro?
-    a: >-
-      Weekdays between 7am and 9am, and weekends between 7am and 8am. Avoid
-      weekends from 10am to 6pm, when it is at its busiest.
+    a: Weekdays between 7am and 9am, and weekends between 7am and 8am. Avoid weekends from 10am to 6pm, when it is at its busiest.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens at 6:30am every day. It closes at 4pm Sunday to
-      Friday and at 6pm on Saturday. Check before you go, as hours can change.
+    a: It opens at 6:30am every day. It closes at 4pm Sunday to Friday and at 6pm on Saturday. Check before you go, as hours can change.
   - q: How do I get there from the Plaza de Armas?
-    a: >-
-      Walk about 10 minutes southwest along Calle Mantas and Calle Santa Clara,
-      past the Arco de Santa Clara. The market faces the Iglesia de San Pedro.
+    a: Walk about 10 minutes southwest along Calle Mantas and Calle Santa Clara, past the Arco de Santa Clara. The market faces the Iglesia de San Pedro.
   - q: How long should I spend there?
-    a: >-
-      Around 45 minutes to an hour to browse and have a juice. Allow longer if
-      you stop for soup at the food counters.
+    a: Around 45 minutes to an hour to browse and have a juice. Allow longer if you stop for soup at the food counters.
   - q: Is it safe and can I pay by card?
-    a: >-
-      Most stalls take cash in soles, so carry small notes. The aisles are
-      crowded and pickpockets do work here, so keep your bag in front and
-      zipped.
+    a: Most stalls take cash in soles, so carry small notes. The aisles are crowded and pickpockets do work here, so keep your bag in front and zipped.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-23'
@@ -120,7 +109,7 @@ Allow 45 minutes to an hour to walk the aisles and have one snack. Add half an h
 
 From the Plaza de Armas, walk downhill along Calle Mantas and Calle Santa Clara. You pass the Arco de Santa Clara and the Iglesia de Santa Clara, and the market's entrance faces the Iglesia de San Pedro across a small square. The walk takes about 10 minutes.
 
-Currently it opens at 6:30am every day. It closes at 4pm on most days and 6pm on Saturdays, so arrive by early afternoon to catch the food counters still going. The quietest windows are 7am–9am on weekdays and 7am–8am on weekends. Try not to arrive on a weekend after 10am: the aisles stay packed from then until closing.
+It opens at 6:30am every day. It closes at 4pm on most days and 6pm on Saturdays, so arrive by early afternoon to catch the food counters still going. The quietest windows are 7am–9am on weekdays and 7am–8am on weekends. Try not to arrive on a weekend after 10am: the aisles stay packed from then until closing.
 
 ## Paying, haggling and photos at San Pedro
 

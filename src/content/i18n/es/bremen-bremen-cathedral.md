@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bremen-bremen-cathedral
-srcHash: 'c6239be3d31e'
+srcHash: '0513956a188d'
 title: 'Catedral de Bremen: guía de viaje (4.7★)'
 description: La catedral de Bremen (St. Petri Dom) se alza en la Plaza del Mercado (Marktplatz) del casco antiguo, junto al Ayuntamiento y la estatua de Roland, a dos minutos a pie de la parada de tranvía Domsheide. Con 4.7★ (4,121 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En pleno casco antiguo de Bremen, la catedral (St. Petri Dom) ocupa un lado de la Plaza del Mercado (Marktplatz), junto al Ayuntamiento y la estatua de Roland. Desde la parada de tranvía Domsheide se llega caminando en dos minutos. Para recorrer la nave, las criptas románicas, el museo catedralicio, las momias del Bleikeller y la torre sur, reserve entre una y dos horas. Tanto el Bleikeller como la torre cierran en invierno. Actualmente abre de lunes a sábado de 10am–5pm, y los domingos de 11:30am–5pm, una vez terminado el culto matinal.
+quickAnswer: En pleno casco antiguo de Bremen, la catedral (St. Petri Dom) ocupa un lado de la Plaza del Mercado (Marktplatz), junto al Ayuntamiento y la estatua de Roland. Desde la parada de tranvía Domsheide se llega caminando en dos minutos. Para recorrer la nave, las criptas románicas, el museo catedralicio, las momias del Bleikeller y la torre sur, reserve entre una y dos horas. Tanto el Bleikeller como la torre cierran en invierno. Abre de lunes a sábado de 10am–5pm, y los domingos de 11:30am–5pm, una vez terminado el culto matinal.
 faq:
   - q: ¿Cómo se llega a la catedral de Bremen en transporte público?
     a: 'Lo más cómodo es tomar el tranvía hasta Domsheide, parada situada a pocos pasos de la fachada sur de la catedral. También puede ir andando desde la estación central (Bremen Hauptbahnhof): son unos 15 minutos hacia el sur atravesando el casco antiguo. La dirección es Sandstraße 10-12, en la Plaza del Mercado.'
   - q: ¿Cuál es el horario de la catedral de Bremen?
-    a: Actualmente abre de lunes a sábado de 10am–5pm, y los domingos de 11:30am–5pm, cuando ya ha terminado el culto matinal. El horario varía según la temporada y en las festividades religiosas. El museo tiene horario propio. La torre y el Bleikeller cierran los lunes y martes, y en invierno del 24 de diciembre de 2026 al 31 de marzo de 2027.
+    a: Abre de lunes a sábado de 10am–5pm, y los domingos de 11:30am–5pm, cuando ya ha terminado el culto matinal. El horario varía según la temporada y en las festividades religiosas. El museo tiene horario propio. La torre y el Bleikeller cierran los lunes y martes, y en invierno del 24 de diciembre de 2026 al 31 de marzo de 2027.
   - q: ¿Se puede subir a las torres de la catedral de Bremen?
     a: Sí. A lo alto de la torre sur se sube por una estrecha escalera de caracol de unos 265 peldaños, sin ascensor. Desde arriba se domina la Plaza del Mercado, el Weser y el barrio del Schnoor. Cierra en invierno y también puede cerrar por mal tiempo, así que consulte antes la web oficial.
   - q: ¿Qué es el Bleikeller?
@@ -63,7 +63,7 @@ Existe una tradición similar para las mujeres. Las solteras que cumplen 30 año
 
 ## Visitar una iglesia en activo
 
-Ante todo, la catedral es un lugar de culto, y sus horarios se ajustan a ello. Actualmente abre de lunes a sábado de 10am–5pm. Los domingos, las puertas se abren a las 11:30am, cuando termina el oficio matinal. Estos horarios cambian según la temporada y en torno a las festividades religiosas, por lo que lo más fiable es consultar en la web oficial los de esta semana.
+Ante todo, la catedral es un lugar de culto, y sus horarios se ajustan a ello. Abre de lunes a sábado de 10am–5pm. Los domingos, las puertas se abren a las 11:30am, cuando termina el oficio matinal. Estos horarios cambian según la temporada y en torno a las festividades religiosas, por lo que lo más fiable es consultar en la web oficial los de esta semana.
 
 Así funciona la visita:
 

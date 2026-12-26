@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-mtatsminda-park
-srcHash: '0371563d2799'
+srcHash: 'c1a59322c404'
 title: 'Parque Mtatsminda: guía de viaje de Tiflis (4.6★)'
 description: En lo alto del monte Mtatsminda, por encima de los barrios de Sololaki y del casco antiguo de Tiflis, se encuentra el parque Mtatsminda, al que tradicionalmente se sube en el funicular que parte de la calle Daniel Chonkadze. Con una valoración de 4.6★ (26,740 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos útiles.
 quickAnswer: El parque Mtatsminda ocupa la cumbre del monte del mismo nombre, por encima de Sololaki y del casco antiguo de Tiflis, y la forma clásica de subir es el funicular que sale de la calle Daniel Chonkadze. Abre todos los días de 11:30am a 11pm. Como el horario varía a lo largo del año, conviene consultar la web oficial antes de ir. Cuente con 2–3 horas para subir, montar en algunas atracciones y disfrutar de las vistas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al parque Mtatsminda?
     a: Lo más habitual es tomar el funicular en la estación inferior, situada en lo alto de la calle Daniel Chonkadze, en Sololaki. Desde la plaza de la Libertad se llega con un paseo corto o en taxi. También puede pedir un taxi de Bolt, que sube directamente al parque por la carretera de la colina.
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información actual, el parque abre todos los días de 11:30am a 11pm. Dado que el horario cambia a lo largo del año, consulte en la web oficial el calendario de este mes y la hora del último funicular de bajada.
+    a: Según la información publicada, el parque abre todos los días de 11:30am a 11pm. Dado que el horario cambia a lo largo del año, consulte en la web oficial el calendario de este mes y la hora del último funicular de bajada.
   - q: ¿Merece la pena ir de noche?
     a: Sí. Al anochecer, el casco antiguo iluminado, la fortaleza de Narikala y los puentes lucen mejor que nunca desde la cumbre. Lleve algo de abrigo, porque en lo alto suele hacer más fresco y más viento que en la ciudad.
   - q: ¿Cuánto tiempo hay que dedicarle?

@@ -92,7 +92,7 @@ Paintings get moved or lent out from time to time. Check the online floor plan o
 
 ## Timing your visit
 
-Opening hours are currently 10am–6pm Saturday to Thursday, with a late close at 9pm on Fridays. Museums change their hours around holidays and special events, so check the official site before a specific trip.
+Opening hours are 10am–6pm Saturday to Thursday, with a late close at 9pm on Fridays. Museums change their hours around holidays and special events, so check the official site before a specific trip.
 
 Crowds usually follow a clear pattern. On any day, the quietest stretch is 10am–11am, so arriving at opening pays off. On weekdays it tends to quieten again from 5pm. On Fridays, 5pm–7pm is a good window, with three late hours still left before closing.
 

@@ -84,7 +84,7 @@ Look up from Kumamoto Station and Hanaokayama is right there. The green ridge si
 
 That's the case for going. Within half an hour of stepping off the Shinkansen, you can be standing above the whole city. Kumamoto spreads out below you, and Kumamoto Castle shows up on the far side of town.
 
-The park is in Kasuga, Nishi Ward, and it's currently listed as open 24 hours. Short daylight visits are the norm, though, and the paths and lighting get the most attention in daylight.
+The park is in Kasuga, Nishi Ward, and it's listed as open 24 hours. Short daylight visits are the norm, though, and the paths and lighting get the most attention in daylight.
 
 ## The climb from Kasuga
 

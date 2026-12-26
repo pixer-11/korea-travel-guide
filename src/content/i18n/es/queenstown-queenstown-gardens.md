@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: queenstown-queenstown-gardens
-srcHash: '7c5622bc866c'
+srcHash: '1bcb827fd5c5'
 title: 'Jardines de Queenstown: guía de viaje (4.8★)'
 description: Rodeados por el lago Wakatipu en tres de sus lados, los Jardines de Queenstown (Queenstown Gardens) ocupan la pequeña península situada en el extremo del centro de Queenstown, a pocos minutos a pie del paseo marítimo por Marine Parade. Con una valoración de 4.8★ (1,667 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Los Jardines de Queenstown (Queenstown Gardens) ocupan la pequeña península en la que termina el centro de Queenstown. El lago Wakatipu los rodea por tres lados y se llega en pocos minutos a pie desde el paseo marítimo por Marine Parade. Recorra primero el circuito de la orilla para contemplar los Remarkables y el Cecil Peak; después, adéntrese hacia los rosales, el estanque, el campo de disc golf y la pista de hielo. Según la información actual, los senderos permanecen abiertos las 24 horas, de modo que tanto el amanecer como los largos atardeceres de verano resultan momentos cómodos para la visita.
+quickAnswer: Los Jardines de Queenstown (Queenstown Gardens) ocupan la pequeña península en la que termina el centro de Queenstown. El lago Wakatipu los rodea por tres lados y se llega en pocos minutos a pie desde el paseo marítimo por Marine Parade. Recorra primero el circuito de la orilla para contemplar los Remarkables y el Cecil Peak; después, adéntrese hacia los rosales, el estanque, el campo de disc golf y la pista de hielo. Según la información publicada, los senderos permanecen abiertos las 24 horas, de modo que tanto el amanecer como los largos atardeceres de verano resultan momentos cómodos para la visita.
 faq:
   - q: ¿Cómo se llega a los Jardines de Queenstown desde el centro?
     a: Lo mejor es ir a pie. Desde el paseo marítimo, siga Marine Parade junto a la playa de Queenstown y en menos de diez minutos estará en la península. Hay otra entrada por Park Street, en el lado del brazo Frankton. Como aparcar en el centro de Queenstown es complicado, caminar suele resultar más sencillo.
   - q: ¿Cuánto se tarda en recorrer los Jardines de Queenstown?
     a: A paso tranquilo, el circuito de la orilla lleva entre 30 y 45 minutos. Si además quiere ver la rosaleda, el estanque y el monumento a Scott, calcule entre una y dos horas, y algo más si piensa jugar una partida de disc golf.
   - q: ¿Cuál es el mejor momento del día para la visita?
-    a: A primera hora de la mañana el agua suele estar en calma, las montañas se reflejan en ella y hay menos gente en el sendero del lago. Los atardeceres de verano también son preciosos, ya que la luz del día se prolonga hasta bastante después de las 9pm. Según la información actual, los jardines abren las 24 horas, aunque los senderos exteriores apenas están iluminados por la noche.
+    a: A primera hora de la mañana el agua suele estar en calma, las montañas se reflejan en ella y hay menos gente en el sendero del lago. Los atardeceres de verano también son preciosos, ya que la luz del día se prolonga hasta bastante después de las 9pm. Según la información publicada, los jardines abren las 24 horas, aunque los senderos exteriores apenas están iluminados por la noche.
   - q: ¿Se puede hacer algo más aparte de pasear?
     a: Sí. Entre los árboles hay un campo de disc golf, y la península cuenta también con la pista cubierta Queenstown Ice Arena, rampas de skate, pistas de tenis y un campo de bolos sobre césped. La pista de hielo tiene su propio horario, así que conviene consultar su web oficial antes de ir.
   - q: ¿Qué más hay en los alrededores?
@@ -65,7 +65,7 @@ Los jardines son muy conocidos y, en las tardes de buen tiempo, el sendero del l
 
 ## Cuándo ir: horas y estaciones
 
-Según la información actual, los jardines permanecen abiertos las 24 horas y los senderos no tienen puertas. Cualquier momento del día es bueno, pero la luz transforma mucho el lugar.
+Según la información publicada, los jardines permanecen abiertos las 24 horas y los senderos no tienen puertas. Cualquier momento del día es bueno, pero la luz transforma mucho el lugar.
 
 - **Primera hora de la mañana:** agua en calma y montañas reflejadas, con la compañía de corredores y paseadores de perros.
 - **Últimas horas de la tarde en verano:** una luz cálida y prolongada sobre los Remarkables. En el verano austral, el cielo sigue claro hasta mucho después de las 9pm.

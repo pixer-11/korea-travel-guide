@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cusco-mirador-de-san-cristobal
-srcHash: '89a511a6c712'
+srcHash: '99760b592c53'
 title: 'Mirador de Sán Cristobal: guía de viaje de Cusco (4.7★)'
 description: En la ladera de San Cristóbal, en Cusco (dirección F2PC+J52, Don Bosco), el Mirador de Sán Cristobal es un mirador al aire libre desde el que se dominan los tejados rojos hasta la Plaza de Armas. Tiene 4.7★ (787 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En la ladera de San Cristóbal, en Cusco (dirección F2PC+J52, Don Bosco), el Mirador de Sán Cristobal es un mirador al aire libre desde el que se dominan los tejados rojos hasta la Plaza de Armas. Según Google, abre actualmente las 24 horas. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 8am. Los fines de semana conviene evitar el tramo de 10am–11pm, que es el de mayor afluencia.
+quickAnswer: En la ladera de San Cristóbal, en Cusco (dirección F2PC+J52, Don Bosco), el Mirador de Sán Cristobal es un mirador al aire libre desde el que se dominan los tejados rojos hasta la Plaza de Armas. Según Google, abre las 24 horas. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 8am. Los fines de semana conviene evitar el tramo de 10am–11pm, que es el de mayor afluencia.
 faq:
   - q: ¿Cómo se llega al Mirador de Sán Cristobal desde la Plaza de Armas?
     a: A pie, subiendo hacia el norte por las empinadas callejuelas y escalinatas que llevan a la Iglesia de San Cristóbal. Por las escaleras y la altitud, la mayoría tarda entre 15 y 20 minutos. También puede ir en taxi hasta la iglesia y recorrer a pie el último tramo. El código plus F2PC+J52 funciona en las aplicaciones de mapas.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: De 7am a 8am, tanto entre semana como el fin de semana. Los fines de semana, la mayor afluencia se concentra entre las 10am y las 11pm, así que evite esa franja si quiere tener sitio en la barandilla.
   - q: ¿El mirador está abierto de noche?
-    a: Según Google, abre actualmente las 24 horas, y se trata de un espacio público al aire libre. De noche se ve abajo la Plaza de Armas iluminada. Vaya acompañado, no se salga de las callejuelas con alumbrado y plantéese volver en taxi.
+    a: Según Google, abre las 24 horas, y se trata de un espacio público al aire libre. De noche se ve abajo la Plaza de Armas iluminada. Vaya acompañado, no se salga de las callejuelas con alumbrado y plantéese volver en taxi.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para disfrutar de la vista bastan unos 20–40 minutos. Si sigue cuesta arriba hasta Sacsayhuamán y el Cristo Blanco, o cruza hasta el barrio de San Blas, resérvese la mañana entera.
   - q: ¿Puede afectarme la altitud durante la subida?
@@ -48,7 +48,7 @@ Para esta terraza hay una regla sencilla: el momento más tranquilo es **de 7am 
 
 Los fines de semana, procure no llegar a última hora de la mañana ni a primera hora de la tarde. Durante ese largo tramo, el de mayor afluencia, grupos de caminantes y aficionados a la fotografía ocupan toda la barandilla. Si solo puede ir un sábado, madrugue: esa hora marca toda la diferencia.
 
-Según Google, el mirador abre actualmente las 24 horas. Al tratarse de un espacio público al aire libre, al caer la noche puede contemplarse la Plaza de Armas iluminada a sus pies. Si decide subir de noche, vaya acompañado, no se salga de las callejuelas con alumbrado y vuelva en taxi si las escaleras le parecen demasiado solitarias.
+Según Google, el mirador abre las 24 horas. Al tratarse de un espacio público al aire libre, al caer la noche puede contemplarse la Plaza de Armas iluminada a sus pies. Si decide subir de noche, vaya acompañado, no se salga de las callejuelas con alumbrado y vuelva en taxi si las escaleras le parecen demasiado solitarias.
 
 ## Respirar en las escaleras
 

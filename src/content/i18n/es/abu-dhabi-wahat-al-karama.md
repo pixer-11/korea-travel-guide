@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: abu-dhabi-wahat-al-karama
-srcHash: '1bb2bb1c17fd'
+srcHash: 'caa3641f1d66'
 title: 'Wahat Al Karama: guía de viaje de Abu Dabi (4.7★)'
 description: 'Frente a la Gran Mezquita Sheikh Zayed, en Al Rawdah, se alza Wahat Al Karama, el memorial nacional a los caídos de Abu Dabi; conviene visitarlo al caer la tarde, cuando la mezquita se ilumina al otro lado del estanque. 4.7★ (2,342 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Wahat Al Karama, el memorial nacional a los caídos de Abu Dabi, se encuentra en Al Rawdah, justo enfrente de la Gran Mezquita Sheikh Zayed. El mejor momento para visitarlo es al caer la tarde, cuando la mezquita se ilumina más allá del estanque. Actualmente abre todos los días de 9am a 10:45pm, aunque el horario puede variar, así que le recomendamos consultar la web oficial antes de ir. Calcule entre 45 y 60 minutos y combine la visita con la de la mezquita.
+quickAnswer: Wahat Al Karama, el memorial nacional a los caídos de Abu Dabi, se encuentra en Al Rawdah, justo enfrente de la Gran Mezquita Sheikh Zayed. El mejor momento para visitarlo es al caer la tarde, cuando la mezquita se ilumina más allá del estanque. Abre todos los días de 9am a 10:45pm, aunque el horario puede variar, así que le recomendamos consultar la web oficial antes de ir. Calcule entre 45 y 60 minutos y combine la visita con la de la mezquita.
 faq:
   - q: ¿Cuál es el horario de Wahat Al Karama?
-    a: Actualmente abre de 9am a 10:45pm, con el mismo horario todos los días de la semana. Puede cambiar en festivos y fechas nacionales señaladas, por lo que conviene consultar la web oficial antes de la visita.
+    a: Abre de 9am a 10:45pm, con el mismo horario todos los días de la semana. Puede cambiar en festivos y fechas nacionales señaladas, por lo que conviene consultar la web oficial antes de la visita.
   - q: ¿Cuánto tiempo hay que dedicar a Wahat Al Karama?
     a: Con unos 45 a 60 minutos basta para recorrer el Memorial, el Pabellón de Honor y el estanque. Si desea fotografiar el reflejo de la Gran Mezquita una vez puesto el sol, quédese algo más.
   - q: ¿Cuál es el mejor momento para visitarlo?
@@ -38,7 +38,7 @@ De día, en Abu Dabi, la piedra clara deslumbra y apenas hay sombra. Aproximadam
 
 La mejor opción es el final de la tarde. Tras la puesta de sol se enciende la iluminación de la Gran Mezquita, que el estanque duplica con su reflejo. Las explanadas también están iluminadas, de modo que el memorial luce bien de noche.
 
-Actualmente el recinto abre a las 9am y cierra a las 10:45pm, con el mismo horario todos los días de la semana. Como en otros memoriales al aire libre, el horario puede variar en festivos y fechas nacionales señaladas, así que confírmelo en la web oficial antes de salir. Tenga presente el 30 de noviembre: ese día se celebra el Día de la Conmemoración, en el que el país recuerda a sus mártires.
+El recinto abre a las 9am y cierra a las 10:45pm, con el mismo horario todos los días de la semana. Como en otros memoriales al aire libre, el horario puede variar en festivos y fechas nacionales señaladas, así que confírmelo en la web oficial antes de salir. Tenga presente el 30 de noviembre: ese día se celebra el Día de la Conmemoración, en el que el país recuerda a sus mártires.
 
 ## Cómo llegar y cómo combinarlo con la Gran Mezquita
 

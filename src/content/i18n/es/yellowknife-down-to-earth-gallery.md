@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: yellowknife-down-to-earth-gallery
-srcHash: '4c9e25beaa22'
+srcHash: 'b15148feb0e0'
 title: 'Down to Earth Gallery: guía de viaje de Yellowknife (4.6★)'
 description: En el casco antiguo de Yellowknife (Old Town), en el 5007 Bryson Drive, se encuentra Down to Earth Gallery, una pequeña galería de arte a la que se llega desde el centro con un breve trayecto en coche o bajando a pie por Franklin Avenue. Con una valoración de 4.6★ (190 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
-quickAnswer: En el 5007 Bryson Drive, dentro del casco antiguo de Yellowknife (Old Town), se encuentra Down to Earth Gallery, una pequeña galería de arte. Desde el centro se llega con un breve trayecto en coche o bajando a pie por Franklin Avenue. Su horario actual es de 12pm a 5pm entre semana, de 11am a 5pm los sábados y de 12pm a 4pm los domingos. Conviene, por tanto, reservarle una tarde y combinar la visita con el Pilot's Monument y el paseo junto al agua de Old Town, ambos muy cerca.
+quickAnswer: En el 5007 Bryson Drive, dentro del casco antiguo de Yellowknife (Old Town), se encuentra Down to Earth Gallery, una pequeña galería de arte. Desde el centro se llega con un breve trayecto en coche o bajando a pie por Franklin Avenue. Su horario es de 12pm a 5pm entre semana, de 11am a 5pm los sábados y de 12pm a 4pm los domingos. Conviene, por tanto, reservarle una tarde y combinar la visita con el Pilot's Monument y el paseo junto al agua de Old Town, ambos muy cerca.
 faq:
   - q: ¿Dónde se encuentra exactamente Down to Earth Gallery en Yellowknife?
     a: La galería está en el 5007 Bryson Dr, en Old Town, el barrio rocoso que se asoma a la bahía de Yellowknife (Yellowknife Bay). Desde el centro hay que bajar por Franklin Avenue. A pie se tarda unos 20–30 minutos; en taxi, el trayecto es corto.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de lunes a viernes de 12pm a 5pm, los sábados de 11am a 5pm y los domingos de 12pm a 4pm. Como el horario puede variar según la temporada y en días festivos, compruébelo antes de desplazarse expresamente.
+    a: Abre de lunes a viernes de 12pm a 5pm, los sábados de 11am a 5pm y los domingos de 12pm a 4pm. Como el horario puede variar según la temporada y en días festivos, compruébelo antes de desplazarse expresamente.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrerla con calma bastan entre 20 y 40 minutos. Si además quiere subir al Bush Pilot's Monument y comer en Old Town, cuente con una o dos horas más.
   - q: ¿Se pueden comprar las obras?
@@ -38,7 +38,7 @@ Durante la visita, lea las etiquetas y fichas que acompañan a cada pieza. En el
 
 ## Cómo organizar la tarde
 
-La galería abre por las tardes. Actualmente lo hace de lunes a viernes de 12pm a 5pm y los sábados de 11am a 5pm. El domingo el horario se acorta, de 12pm a 4pm, de modo que no lo deje para última hora.
+La galería abre por las tardes. Lo hace de lunes a viernes de 12pm a 5pm y los sábados de 11am a 5pm. El domingo el horario se acorta, de 12pm a 4pm, de modo que no lo deje para última hora.
 
 El sábado es el único día en que se puede entrar antes del mediodía, lo que encaja bien con una mañana que empiece con un desayuno en Old Town. En las pequeñas ciudades del Norte, las galerías pueden modificar su horario según la temporada y en torno a los festivos, así que consulte el horario vigente antes de desplazarse expresamente.
 

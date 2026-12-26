@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aberdeen-stubbs-road-lookout
-srcHash: '929166350649'
+srcHash: '4fc973101c5c'
 title: 'Mirador de Stubbs Road: guía de viaje de Aberdeen (4.3★)'
 description: En lo alto de la ladera que domina Happy Valley, junto a Stubbs Road, se encuentra este mirador gratuito al borde de la carretera. Con una valoración de 4.3★ (424 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos prácticos.
 quickAnswer: El mirador de Stubbs Road (Stubbs Road Lookout) es una plataforma gratuita situada al borde de Stubbs Road, en lo alto de la ladera que domina Happy Valley. Aunque suele incluirse en la zona de Aberdeen y el Peak, su vista cae directamente sobre el hipódromo, Causeway Bay y el puerto Victoria (Victoria Harbour), hasta las colinas de Kowloon. Lo ideal es acudir entre semana de 7am a 8am o, para ver el skyline iluminado, los fines de semana de 8pm–9pm. Conviene evitar las tardes del fin de semana, de 1pm a 7pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al mirador de Stubbs Road en transporte público?
     a: La línea 15 de Citybus, que une Central con el Peak, recorre Stubbs Road; el billete se paga con la tarjeta Octopus. El taxi desde Wan Chai o Causeway Bay es más rápido, y quienes estén en buena forma pueden subir a pie desde Bowen Road.
   - q: ¿Se puede visitar de noche?
-    a: Sí. Según Google, actualmente está abierto las 24 horas. Al anochecer se contemplan las siluetas iluminadas de Wan Chai, Causeway Bay y Kowloon y, durante la temporada de carreras, también el hipódromo de Happy Valley bajo los focos.
+    a: Sí. Según Google, está abierto las 24 horas. Al anochecer se contemplan las siluetas iluminadas de Wan Chai, Causeway Bay y Kowloon y, durante la temporada de carreras, también el hipódromo de Happy Valley bajo los focos.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 20–30 minutos junto a la barandilla. Si quiere fotografiar el atardecer o combinar la parada con un paseo por Bowen Road o una subida hasta Wan Chai Gap, reserve más tiempo.
   - q: ¿Hay servicios en el mirador?
@@ -36,7 +36,7 @@ Calcule entre 20–30 minutos junto a la barandilla, o algo más si desea fotogr
 
 ## Cuándo lucen mejor las vistas
 
-Según Google, actualmente está abierto las 24 horas, aunque no es una atracción con personal, sino un espacio público junto a la carretera. Los momentos más tranquilos suelen ser de 7am–8am entre semana y, los fines de semana, de 7am–9am o de 8pm–9pm. A primera hora, la luz sobre el puerto es suave y la barandilla queda prácticamente para usted solo.
+Según Google, está abierto las 24 horas, aunque no es una atracción con personal, sino un espacio público junto a la carretera. Los momentos más tranquilos suelen ser de 7am–8am entre semana y, los fines de semana, de 7am–9am o de 8pm–9pm. A primera hora, la luz sobre el puerto es suave y la barandilla queda prácticamente para usted solo.
 
 Procure no venir un fin de semana entre la 1pm y las 7pm: es entonces cuando suele haber más gente, y la estrecha plataforma se llena enseguida. De noche se encienden las torres de Wan Chai y Kowloon. En temporada de carreras, la pista iluminada de Happy Valley dibuja un óvalo verde brillante en el centro de la panorámica.
 

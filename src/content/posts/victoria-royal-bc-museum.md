@@ -54,16 +54,16 @@ tags:
   - "Royal BC Museum"
 quickAnswer: "The Royal BC Museum sits on Belleville Street on Victoria's Inner Harbour, beside the BC Parliament Buildings and a short walk from the Fairmont Empress. It's quietest from 10am to 11am on both weekdays and weekends. Try not to arrive between 12pm and 4pm on weekends, when the galleries and the IMAX lobby are at their busiest."
 faq:
-  - q: "When is the quietest time to visit the Royal BC Museum?"
-    a: "10am to 11am is the quietest window on both weekdays and weekends. Avoid 12pm to 4pm on weekends, which is the busiest stretch."
-  - q: "How long should I spend at the Royal BC Museum?"
-    a: "Allow two to three hours for the galleries and the grounds. Add about an hour if you're seeing an IMAX film."
-  - q: "How do I get to the Royal BC Museum from the ferry?"
-    a: "The Victoria Clipper and the Coho ferry both dock on Belleville Street, a short walk away. From BC Ferries' Swartz Bay terminal, take a BC Transit bus into downtown and then walk south past the Fairmont Empress."
-  - q: "What are the opening hours?"
-    a: "Right now it is open 10am to 5pm every day of the week. Hours change through the year and on holidays, so check the official website before you go."
-  - q: "What is near the Royal BC Museum?"
-    a: "Thunderbird Park's totem poles, Helmcken House and the Netherlands Centennial Carillon are on the museum grounds. The BC Parliament Buildings are next door, the Fairmont Empress is across the street and Beacon Hill Park is about ten minutes south."
+  - q: When is the quietest time to visit the Royal BC Museum?
+    a: 10am to 11am is the quietest window on both weekdays and weekends. Avoid 12pm to 4pm on weekends, which is the busiest stretch.
+  - q: How long should I spend at the Royal BC Museum?
+    a: Allow two to three hours for the galleries and the grounds. Add about an hour if you're seeing an IMAX film.
+  - q: How do I get to the Royal BC Museum from the ferry?
+    a: The Victoria Clipper and the Coho ferry both dock on Belleville Street, a short walk away. From BC Ferries' Swartz Bay terminal, take a BC Transit bus into downtown and then walk south past the Fairmont Empress.
+  - q: What are the opening hours?
+    a: It is open 10am to 5pm every day of the week. Hours change through the year and on holidays, so check the official website before you go.
+  - q: What is near the Royal BC Museum?
+    a: Thunderbird Park's totem poles, Helmcken House and the Netherlands Centennial Carillon are on the museum grounds. The BC Parliament Buildings are next door, the Fairmont Empress is across the street and Beacon Hill Park is about ten minutes south.
 aiGenerated: true
 draft: false
 ---
@@ -92,11 +92,11 @@ A few steps away is Helmcken House. Built in 1852, it is one of the oldest house
 
 Timing matters most here. It is calmest from 10am to 11am, on weekdays and on weekends alike. On weekends the crush builds from 12pm to 4pm, so a Saturday afternoon visit means sharing the mammoth with school groups and cruise passengers.
 
-- **Arrive at opening.** The museum currently opens at 10am. Hours shift through the year and on holidays, so confirm on the official site.
+- **Arrive at opening.** The museum opens at 10am. Hours shift through the year and on holidays, so confirm on the official site.
 - **Buy tickets online.** It saves a stop at the desk, and timed IMAX screenings can sell out on rainy days.
 - **Do the busiest gallery first.** Head straight for the natural history floor and leave the quieter exhibits for later.
 - **Pay by card.** It is accepted throughout, and tipping isn't part of a museum visit.
-- **Last entry.** Closing is currently 5pm. Arriving after 3:30pm leaves too little time for both the galleries and a film.
+- **Last entry.** Closing is 5pm. Arriving after 3:30pm leaves too little time for both the galleries and a film.
 
 ## Arriving by foot, ferry or floatplane
 

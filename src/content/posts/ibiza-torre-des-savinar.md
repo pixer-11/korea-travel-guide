@@ -40,18 +40,18 @@ place:
 tags:
   - "ibiza"
   - "viewpoint"
-quickAnswer: "Torre des Savinar is a round stone watchtower from the 1750s on the cliffs above Cala d'Hort in Sant Josep de sa Talaia, on Ibiza's south-west coast, looking straight out at Es Vedrà. Park on the track below and walk up through the pines. Come for sunset, bring a torch for the walk back, and check Google before you go: it currently lists the site as open 24 hours."
+quickAnswer: 'Torre des Savinar is a round stone watchtower from the 1750s on the cliffs above Cala d''Hort in Sant Josep de sa Talaia, on Ibiza''s south-west coast, looking straight out at Es Vedrà. Park on the track below and walk up through the pines. Come for sunset, bring a torch for the walk back, and check Google before you go: it lists the site as open 24 hours.'
 faq:
-  - q: "How do I get to Torre des Savinar?"
-    a: "Drive from Sant Josep de sa Talaia towards Cala d'Hort and take the signed dirt track. Park on the track, then walk about 20–30 minutes along a stony path through the pines to the tower."
-  - q: "When is the best time to visit?"
-    a: "Sunset, when the sun drops behind Es Vedrà. Get there well before it to claim a spot, and bring a torch because the path down is dark soon after. Google currently lists the site as open 24 hours, but check for seasonal or fire-risk closures."
-  - q: "How long should I allow?"
-    a: "About 1–2 hours for the walk and time at the top. Allow several more hours if you add the steep path down to Sa Pedrera (Atlantis)."
-  - q: "Can I go inside the tower?"
-    a: "Treat it as a monument to see from outside. The draw is the cliff-top view of Es Vedrà and Es Vedranell, not the inside of the tower."
-  - q: "What's nearby?"
-    a: "Sa Pedrera (Atlantis) is directly below and reached by a difficult path. Cala d'Hort beach and its restaurants are just down the road, and Cala Vadella and Cala Carbó are a short drive away."
+  - q: How do I get to Torre des Savinar?
+    a: Drive from Sant Josep de sa Talaia towards Cala d'Hort and take the signed dirt track. Park on the track, then walk about 20–30 minutes along a stony path through the pines to the tower.
+  - q: When is the best time to visit?
+    a: Sunset, when the sun drops behind Es Vedrà. Get there well before it to claim a spot, and bring a torch because the path down is dark soon after. Google lists the site as open 24 hours, but check for seasonal or fire-risk closures.
+  - q: How long should I allow?
+    a: About 1–2 hours for the walk and time at the top. Allow several more hours if you add the steep path down to Sa Pedrera (Atlantis).
+  - q: Can I go inside the tower?
+    a: Treat it as a monument to see from outside. The draw is the cliff-top view of Es Vedrà and Es Vedranell, not the inside of the tower.
+  - q: What's nearby?
+    a: Sa Pedrera (Atlantis) is directly below and reached by a difficult path. Cala d'Hort beach and its restaurants are just down the road, and Cala Vadella and Cala Carbó are a short drive away.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
@@ -78,7 +78,7 @@ From there it's a walk of about 20–30 minutes along a stony path through pine 
 
 ## Sunset etiquette on the cliff edge
 
-Sunset is the main event, so the platform fills up in the hour before. Arriving well ahead gets you a flat rock with a clear line to Es Vedrà. Arriving late means peering over shoulders. Google currently lists the site as open 24 hours. It's open countryside, though, so check locally for any seasonal access limits or fire-risk closures.
+Sunset is the main event, so the platform fills up in the hour before. Arriving well ahead gets you a flat rock with a clear line to Es Vedrà. Arriving late means peering over shoulders. Google lists the site as open 24 hours. It's open countryside, though, so check locally for any seasonal access limits or fire-risk closures.
 
 - **No fires, no cigarettes.** In summer the pine slopes are extremely dry, and wildfire is a real threat on Ibiza.
 - **Keep the noise down.** People come up for the silence. Speakers are frowned on.

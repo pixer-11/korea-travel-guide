@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: quebec-city-chez-biceps-bbq
-srcHash: 'ce3c32dee725'
+srcHash: 'c5f89f0ac371'
 title: 'Chez Biceps BBQ: dónde comer en Quebec (4.8★)'
 description: 'En el bulevar Henri-Bourassa, en la zona de Charlesbourg de Quebec, Chez Biceps BBQ sirve barbacoa casera en un comedor revestido de madera, con cervezas artesanales y una extensa carta de whiskies. 4.8★ (2,351 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el bulevar Henri-Bourassa, en la zona de Charlesbourg de Quebec, Chez Biceps BBQ sirve platos de barbacoa casera en un acogedor comedor revestido de madera, acompañados de cervezas artesanales y una extensa carta de whiskies. Por ahora solo abre para cenar, de miércoles a sábado, de 5pm a 10pm. Como los sábados hay mucha gente durante todo el servicio de 5pm–10pm, conviene ir un miércoles o un jueves si es posible.
+quickAnswer: En el bulevar Henri-Bourassa, en la zona de Charlesbourg de Quebec, Chez Biceps BBQ sirve platos de barbacoa casera en un acogedor comedor revestido de madera, acompañados de cervezas artesanales y una extensa carta de whiskies. Solo abre para cenar, de miércoles a sábado, de 5pm a 10pm. Como los sábados hay mucha gente durante todo el servicio de 5pm–10pm, conviene ir un miércoles o un jueves si es posible.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir a Chez Biceps BBQ?
     a: Según la previsión, el fin de semana hay mucha afluencia durante todo el servicio de 5pm–10pm, y el sábado es la única noche del fin de semana en que abre. Es mejor elegir un miércoles o un jueves. Si va sin reserva, llegue a las 5pm en punto.
   - q: ¿Qué días abre Chez Biceps BBQ?
-    a: Actualmente sirve cenas de miércoles a sábado, de 5pm a 10pm. Cierra domingos, lunes y martes. Como el horario puede cambiar, consulte la información actualizada antes de ir.
+    a: Sirve cenas de miércoles a sábado, de 5pm a 10pm. Cierra domingos, lunes y martes. Como el horario puede cambiar, consulte la información actualizada antes de ir.
   - q: ¿Cómo se llega desde el Viejo Quebec?
     a: El restaurante está en 5151 Boulevard Henri-Bourassa, al norte del centro, a unos 15–20 minutos en coche. Lo más cómodo es ir en taxi, con una aplicación de transporte o en vehículo propio. Los autobuses de la RTC dan servicio a la zona, pero conviene consultar el planificador de trayectos de la RTC para comprobar los horarios nocturnos.
   - q: ¿Hace falta reservar?
@@ -43,7 +43,7 @@ Los autobuses urbanos de la RTC llegan hasta Charlesbourg. No obstante, las lín
 
 ## Conseguir mesa sin la avalancha del sábado
 
-La cocina solo abre cuatro noches por semana, lo que concentra la demanda. Por ahora el servicio es de miércoles a sábado, de 5pm–10pm, y el local cierra domingos, lunes y martes. Como el horario puede variar, compruébelo antes de salir, sobre todo en épocas de festivos.
+La cocina solo abre cuatro noches por semana, lo que concentra la demanda. El servicio es de miércoles a sábado, de 5pm–10pm, y el local cierra domingos, lunes y martes. Como el horario puede variar, compruébelo antes de salir, sobre todo en épocas de festivos.
 
 Según la previsión de afluencia, el fin de semana hay mucha gente durante todo el servicio, de 5pm a 10pm. El sábado es la única noche del fin de semana en que abre, y es entonces cuando más probable resulta tener que esperar o quedarse sin mesa. El miércoles y el jueves son la mejor opción.
 

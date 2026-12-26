@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: florence-museo-nazionale-del-bargello
-srcHash: 'bc43b11bb604'
+srcHash: '814d43a8e031'
 title: 'Museo Nacional del Bargello: guía de viaje de Florencia (4.7★)'
 description: En pleno centro de Florencia, sobre la Via del Proconsolo y a pocos minutos a pie de la Piazza della Signoria y del Duomo, se alza el Museo Nazionale del Bargello. Tiene una valoración de 4.7★ (9,359 reseñas); aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En pleno centro de Florencia, sobre la Via del Proconsolo y a pocos minutos a pie de la Piazza della Signoria y del Duomo, se encuentra el Museo Nacional del Bargello (Museo Nazionale del Bargello). Este palacio del siglo XIII reúne la mejor escultura renacentista de la ciudad, con obras de Miguel Ángel y Donatello. Actualmente abre de martes a domingo, de 8:15am a 6:50pm, y cierra los lunes. Los fines de semana, entre las 10am y las 6pm, suele haber más afluencia, por lo que conviene llegar a la hora de apertura o elegir un día laborable. Calcule unas dos horas para la visita.
+quickAnswer: En pleno centro de Florencia, sobre la Via del Proconsolo y a pocos minutos a pie de la Piazza della Signoria y del Duomo, se encuentra el Museo Nacional del Bargello (Museo Nazionale del Bargello). Este palacio del siglo XIII reúne la mejor escultura renacentista de la ciudad, con obras de Miguel Ángel y Donatello. Abre de martes a domingo, de 8:15am a 6:50pm, y cierra los lunes. Los fines de semana, entre las 10am y las 6pm, suele haber más afluencia, por lo que conviene llegar a la hora de apertura o elegir un día laborable. Calcule unas dos horas para la visita.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Bargello?
     a: Las previsiones de BestTime no señalan una única hora de menor afluencia. Sí indican que los fines de semana, de 10am a 6pm, suele haber más gente, así que es mejor evitar esa franja. Vaya entre semana o, si es sábado o domingo, llegue a la apertura de las 8:15am, antes de la hora punta habitual.
   - q: ¿Abre el Bargello los lunes?
-    a: No. Actualmente cierra los lunes y abre de martes a domingo, de 8:15am a 6:50pm. Los horarios de los museos estatales cambian a lo largo del año y en torno a los días festivos, por lo que conviene consultar los de este mes en la web oficial de los Musei del Bargello.
+    a: No. Cierra los lunes y abre de martes a domingo, de 8:15am a 6:50pm. Los horarios de los museos estatales cambian a lo largo del año y en torno a los días festivos, por lo que conviene consultar los de este mes en la web oficial de los Musei del Bargello.
   - q: ¿Cuánto tiempo hace falta para visitar el Bargello?
     a: Con unas dos horas basta para ver el patio, la sala de Miguel Ángel de la planta baja y la sala de Donatello de la primera planta. Los amantes de la escultura pueden prolongar fácilmente la visita en los pisos superiores, entre las terracotas de los Della Robbia y los frescos de la capilla.
   - q: ¿Qué obras del Bargello no hay que perderse?
@@ -71,7 +71,7 @@ La entrada está en Via del Proconsolo 4, enfrente del campanario de la Badia Fi
 
 Las previsiones dibujan un patrón sencillo: los sábados y domingos, la franja de mayor afluencia suele ir de las 10am a las 6pm, de modo que conviene no llegar en ese horario.
 
-Si va en fin de semana, preséntese justo a la apertura, a las 8:15am, antes de que empiece la hora punta. Mejor aún es ir entre semana. Tenga en cuenta que el museo cierra actualmente los lunes, un detalle que pilla desprevenidos a muchos viajeros con poco tiempo.
+Si va en fin de semana, preséntese justo a la apertura, a las 8:15am, antes de que empiece la hora punta. Mejor aún es ir entre semana. Tenga en cuenta que el museo cierra los lunes, un detalle que pilla desprevenidos a muchos viajeros con poco tiempo.
 
 Los horarios de los museos estatales italianos varían a lo largo del año y en torno a los días festivos. Antes de salir, consulte los de este mes en la web oficial de los Musei del Bargello, donde también figuran las tarifas vigentes y puede reservarse la entrada con hora.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nuremberg-kunstvilla-nurnberg
-srcHash: '67e1f9dc1dba'
+srcHash: '86909feb84c9'
 title: 'Kunstvilla Nürnberg: guía de viaje de Núremberg (4.5★)'
 description: Justo al sur de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, el pequeño museo Kunstvilla Nürnberg reúne arte regional desde 1900 hasta hoy y organiza actividades y talleres. Con una valoración de 4.5★ (221 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Justo al sur de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, se encuentra Kunstvilla Nürnberg, un pequeño museo dedicado al arte regional desde 1900 hasta nuestros días que también organiza actividades y talleres. Conviene reservar entre 1 y 1,5 horas para la visita. Actualmente cierra los lunes y los miércoles amplía su horario hasta las 8pm. Entre semana, la franja más tranquila suele ser de 6pm a 7pm, algo que solo puede aprovecharse el miércoles gracias a ese cierre más tardío.
+quickAnswer: Justo al sur de las murallas del casco antiguo de Núremberg, en Blumenstraße 17, se encuentra Kunstvilla Nürnberg, un pequeño museo dedicado al arte regional desde 1900 hasta nuestros días que también organiza actividades y talleres. Conviene reservar entre 1 y 1,5 horas para la visita. Cierra los lunes y los miércoles amplía su horario hasta las 8pm. Entre semana, la franja más tranquila suele ser de 6pm a 7pm, algo que solo puede aprovecharse el miércoles gracias a ese cierre más tardío.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Kunstvilla Nürnberg?
-    a: Entre semana, la franja de menor afluencia suele ser de 6pm a 7pm. Como el resto de los días el museo cierra actualmente a las 6pm, solo puede aprovecharse el miércoles, cuando permanece abierto hasta las 8pm. Los fines de semana suele haber bastante público durante todo el horario de apertura, de 11am a 6pm.
+    a: Entre semana, la franja de menor afluencia suele ser de 6pm a 7pm. Como el resto de los días el museo cierra a las 6pm, solo puede aprovecharse el miércoles, cuando permanece abierto hasta las 8pm. Los fines de semana suele haber bastante público durante todo el horario de apertura, de 11am a 6pm.
   - q: ¿Abre Kunstvilla Nürnberg los lunes?
     a: No. Según el horario vigente, el museo cierra los lunes. De martes a domingo abre de 11am a 6pm, salvo los miércoles, en que cierra a las 8pm. Antes de ir, consulte la web oficial, ya que los horarios pueden variar en días festivos.
   - q: ¿Cómo se llega a Kunstvilla en transporte público?
@@ -43,7 +43,7 @@ Las obras expuestas van rotando, de modo que conviene consultar la exposición v
 
 ## Los miércoles, hasta las ocho
 
-Hay una particularidad del horario que merece tenerse en cuenta. Por ahora, Kunstvilla abre de martes a domingo de 11am a 6pm, pero los miércoles no cierra hasta las 8pm.
+Hay una particularidad del horario que merece tenerse en cuenta. Kunstvilla abre de martes a domingo de 11am a 6pm, pero los miércoles no cierra hasta las 8pm.
 
 Esa apertura vespertina resulta decisiva. Entre semana, la franja más tranquila suele ser de 6pm a 7pm, y como la mayoría de los días a esa hora las puertas ya están cerradas, solo el miércoles es posible aprovecharla.
 

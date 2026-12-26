@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kolkata-flurys
-srcHash: '5a3a2007f6de'
+srcHash: 'd2098250f206'
 title: 'Flurys: guía de viaje de Calcuta (4.2★)'
 description: En pleno centro de Calcuta, el salón de té Flurys lleva desde 1927 sirviendo en Park Street tartas, pasteles y desayunos al estilo inglés. Con una valoración de 4.2★ (13,715 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
-quickAnswer: En pleno centro de Calcuta, el salón de té Flurys lleva desde 1927 sirviendo en Park Street tartas, pasteles y desayunos al estilo inglés. La franja más tranquila, tanto entre semana como los fines de semana, va de 7am a 10am. Procure no presentarse un fin de semana entre la 1pm y las 11pm, porque es entonces cuando más hay que esperar. Actualmente abre de 6am a 11pm, y la estación de metro Park Street, en la Línea 1, queda a pocos pasos.
+quickAnswer: En pleno centro de Calcuta, el salón de té Flurys lleva desde 1927 sirviendo en Park Street tartas, pasteles y desayunos al estilo inglés. La franja más tranquila, tanto entre semana como los fines de semana, va de 7am a 10am. Procure no presentarse un fin de semana entre la 1pm y las 11pm, porque es entonces cuando más hay que esperar. Abre de 6am a 11pm, y la estación de metro Park Street, en la Línea 1, queda a pocos pasos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Flurys?
     a: De 7am a 10am, tanto entre semana como los fines de semana. La mayor afluencia se da los fines de semana de 1pm a 11pm, así que conviene evitar esas horas siempre que sea posible.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Qué conviene pedir en Flurys?
     a: Para comer en mesa, lo clásico es el desayuno inglés. Si se trata de llevar, los favoritos son las bolitas de ron, los pasteles y las tartas de nata. En diciembre, lo que hay que comprar es el pastel de ciruelas.
   - q: ¿Qué horario tiene Flurys?
-    a: Por ahora abre todos los días de la semana de 6am a 11pm. Como el horario puede variar en torno a los días festivos, compruébelo en Google o llame antes de ir.
+    a: Abre todos los días de la semana de 6am a 11pm. Como el horario puede variar en torno a los días festivos, compruébelo en Google o llame antes de ir.
   - q: ¿Cuánto tiempo se debe dedicar a la visita y qué hay cerca?
     a: Para comer sentado, calcule entre 45 minutos y una hora. En la propia Park Street se encuentran Trincas, Peter Cat y la librería Oxford Bookstore. El cementerio de South Park Street, el Museo Indio y el Victoria Memorial quedan todos a poca distancia en coche.
 ---
 
 ## Desayunos en Park Street desde 1927
 
-Park Street tarda en despertarse, y Flurys abre antes que casi todo lo demás. Hoy por hoy levanta la persiana a las 6am, mucho antes que los restaurantes y bares que han dado fama a la calle. Lo fundó en 1927 un matrimonio suizo, Joseph y Rose Flury. Desde entonces, Calcuta no ha dejado de volver, ya sea por una caja de pasteles o por un plato de huevos.
+Park Street tarda en despertarse, y Flurys abre antes que casi todo lo demás. Levanta la persiana a las 6am, mucho antes que los restaurantes y bares que han dado fama a la calle. Lo fundó en 1927 un matrimonio suizo, Joseph y Rose Flury. Desde entonces, Calcuta no ha dejado de volver, ya sea por una caja de pasteles o por un plato de huevos.
 
 Se presenta como salón de té, y el término le sienta bien. En el mismo local del 18A Park Street conviven quienes se sientan a comer y quienes compran para llevar. Junto a la entrada, las vitrinas exhiben pasteles, tartas y bocados salados, mientras que el comedor invita a demorarse ante una tetera. Google lo resume como «tartas y pasteles indios y europeos, además de comidas ligeras».
 

@@ -53,16 +53,16 @@ tags:
   - "historic site"
 quickAnswer: "Buffalo Nations Museum sits at 1 Birch Ave in Banff, just across the Bow River Bridge from the south end of Banff Avenue. It's a log, fort-style museum of Plains and Stoney Nakoda artifacts, and most visitors need about an hour. Weekends stay busy across the whole 11am–5pm opening, so a weekday visit is the better bet."
 faq:
-  - q: "Where is the Buffalo Nations Museum in Banff?"
-    a: "It's at 1 Birch Ave, just over the Bow River Bridge from the south end of Banff Avenue. It's about a five-minute walk from downtown."
-  - q: "When is the quietest time to visit?"
-    a: "Weekends are busy for the whole 11am–5pm opening, so aim for a weekday. The forecast has no quiet weekend hour."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 11am–5pm daily. Hours change with the season, so confirm on the official site before you go."
-  - q: "How long should I spend there?"
-    a: "Most people spend 45–60 minutes. Add the Banff Park Museum and Cascade Gardens nearby to make it a half-day."
-  - q: "What is there to see inside?"
-    a: "Plains and Stoney Nakoda artifacts, including beadwork, clothing, headdresses and tools. Some are shown in older diorama-style displays in a log fort-style building from the 1950s."
+  - q: Where is the Buffalo Nations Museum in Banff?
+    a: It's at 1 Birch Ave, just over the Bow River Bridge from the south end of Banff Avenue. It's about a five-minute walk from downtown.
+  - q: When is the quietest time to visit?
+    a: Weekends are busy for the whole 11am–5pm opening, so aim for a weekday. The forecast has no quiet weekend hour.
+  - q: What are the opening hours?
+    a: It opens 11am–5pm daily. Hours change with the season, so confirm on the official site before you go.
+  - q: How long should I spend there?
+    a: Most people spend 45–60 minutes. Add the Banff Park Museum and Cascade Gardens nearby to make it a half-day.
+  - q: What is there to see inside?
+    a: Plains and Stoney Nakoda artifacts, including beadwork, clothing, headdresses and tools. Some are shown in older diorama-style displays in a log fort-style building from the 1950s.
 aiGenerated: true
 draft: false
 ---
@@ -87,7 +87,7 @@ Nearby, too: the Whyte Museum of the Canadian Rockies on Bear Street covers the 
 
 ## Timing your visit around the weekend rush
 
-Currently the museum opens 11am–5pm every day of the week. Museum hours in Banff change with the season, so check the official site for this month's schedule before you walk over. Don't plan to go before 11am.
+The museum opens 11am–5pm every day of the week. Museum hours in Banff change with the season, so check the official site for this month's schedule before you walk over. Don't plan to go before 11am.
 
 Weekends are busy for the full 11am–5pm window, so you won't find a quiet hour on a Saturday or Sunday. A weekday is your better chance at a calm visit. It still gets far less attention than Banff Avenue's shops, and that makes it a good choice on a rainy afternoon when the gondola is clouded in.
 

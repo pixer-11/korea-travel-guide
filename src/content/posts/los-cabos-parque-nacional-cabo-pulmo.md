@@ -40,18 +40,18 @@ place:
 tags:
   - "los cabos"
   - "park"
-quickAnswer: "Parque Nacional Cabo Pulmo is a marine national park on the East Cape of Los Cabos, roughly a two-hour drive north of San José del Cabo, built around one of the few hard coral reefs in the Sea of Cortez. Go with a licensed local dive or snorkel operator from the village. Plan your morning around the park's posted hours, currently 8am–5pm, though they shift through the year."
+quickAnswer: Parque Nacional Cabo Pulmo is a marine national park on the East Cape of Los Cabos, roughly a two-hour drive north of San José del Cabo, built around one of the few hard coral reefs in the Sea of Cortez. Go with a licensed local dive or snorkel operator from the village. Plan your morning around the park's posted hours, 8am–5pm, though they shift through the year.
 faq:
-  - q: "How do I get to Cabo Pulmo from Los Cabos?"
-    a: "Drive north from San José del Cabo on Highway 1, turn east toward La Ribera, then follow the paved road south along the coast. Allow about two hours. The coastal road from San José is shorter on the map, but long sections are unpaved."
-  - q: "Can I snorkel at Cabo Pulmo without a tour?"
-    a: "Only in a few beach areas. Most of the reef can only be visited with a licensed local operator. Ask a dive shop in the village which beach zones are open to independent snorkelers."
-  - q: "What is the best time of year to visit?"
-    a: "Come December to March for passing humpback whales, spring for mobula rays, and summer to autumn for the warmest water. Late summer and autumn is hurricane season, so keep your dates flexible."
-  - q: "How long should I spend at Cabo Pulmo?"
-    a: "A half-day boat trip covers two or three snorkel sites or a two-tank dive. Add the four-hour round-trip drive and it fills a full day. Stay overnight if you want more than one session on the reef."
-  - q: "What are the park's opening hours?"
-    a: "Currently 8am–5pm daily, but hours for protected areas can change through the year. Check CONANP's official channels or with your operator before you go."
+  - q: How do I get to Cabo Pulmo from Los Cabos?
+    a: Drive north from San José del Cabo on Highway 1, turn east toward La Ribera, then follow the paved road south along the coast. Allow about two hours. The coastal road from San José is shorter on the map, but long sections are unpaved.
+  - q: Can I snorkel at Cabo Pulmo without a tour?
+    a: Only in a few beach areas. Most of the reef can only be visited with a licensed local operator. Ask a dive shop in the village which beach zones are open to independent snorkelers.
+  - q: What is the best time of year to visit?
+    a: Come December to March for passing humpback whales, spring for mobula rays, and summer to autumn for the warmest water. Late summer and autumn is hurricane season, so keep your dates flexible.
+  - q: How long should I spend at Cabo Pulmo?
+    a: A half-day boat trip covers two or three snorkel sites or a two-tank dive. Add the four-hour round-trip drive and it fills a full day. Stay overnight if you want more than one session on the reef.
+  - q: What are the park's opening hours?
+    a: 8am–5pm daily, but hours for protected areas can change through the year. Check CONANP's official channels or with your operator before you go.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

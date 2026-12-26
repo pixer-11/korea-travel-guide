@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ibiza-torre-des-savinar
-srcHash: '6d0f4265c162'
+srcHash: 'ad89ce5e0709'
 title: 'Torre des Savinar: guía de viaje de Ibiza (4.7★)'
 description: En lo alto de los acantilados de Cala d'Hort, en Sant Josep de sa Talaia (costa suroeste de Ibiza), se alza la Torre des Savinar, una atalaya circular de piedra levantada en la década de 1750 frente a Es Vedrà. Con una valoración de 4.7★ (704 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: 'Frente a Es Vedrà, en lo alto de los acantilados de Cala d''Hort, se levanta la Torre des Savinar. Esta atalaya circular de piedra data de la década de 1750 y pertenece a Sant Josep de sa Talaia, en la costa suroeste de Ibiza. Lo habitual es dejar el coche en el camino de tierra y subir a pie entre los pinos. El mejor momento es la puesta de sol, así que conviene llevar una linterna para el regreso. Antes de ir, consulte Google: en este momento indica que el lugar está abierto las 24 horas.'
+quickAnswer: 'Frente a Es Vedrà, en lo alto de los acantilados de Cala d''Hort, se levanta la Torre des Savinar. Esta atalaya circular de piedra data de la década de 1750 y pertenece a Sant Josep de sa Talaia, en la costa suroeste de Ibiza. Lo habitual es dejar el coche en el camino de tierra y subir a pie entre los pinos. El mejor momento es la puesta de sol, así que conviene llevar una linterna para el regreso. Antes de ir, consulte Google: indica que el lugar está abierto las 24 horas.'
 faq:
   - q: ¿Cómo se llega a la Torre des Savinar?
     a: Desde Sant Josep de sa Talaia hay que conducir en dirección a Cala d'Hort y tomar el camino de tierra señalizado. Tras aparcar en ese mismo camino, se sigue a pie un sendero pedregoso que atraviesa el pinar y llega a la torre en unos 20–30 minutos.
@@ -39,7 +39,7 @@ A continuación, un sendero pedregoso atraviesa pinos y sabinas hasta la torre e
 
 ## Normas de cortesía al atardecer, al filo del acantilado
 
-Como la puesta de sol es el gran momento del día, la plataforma se llena durante la hora previa. Quien llega con tiempo consigue una roca plana con vistas despejadas a Es Vedrà. Quien llega tarde tendrá que asomarse por encima de los hombros de los demás. En este momento, Google indica que el lugar está abierto las 24 horas. Aun así, se trata de campo abierto, de modo que conviene informarse allí mismo de posibles restricciones de acceso por temporada o de cierres por riesgo de incendio.
+Como la puesta de sol es el gran momento del día, la plataforma se llena durante la hora previa. Quien llega con tiempo consigue una roca plana con vistas despejadas a Es Vedrà. Quien llega tarde tendrá que asomarse por encima de los hombros de los demás. Google indica que el lugar está abierto las 24 horas. Aun así, se trata de campo abierto, de modo que conviene informarse allí mismo de posibles restricciones de acceso por temporada o de cierres por riesgo de incendio.
 
 - **Ni fuego ni cigarrillos.** En verano las laderas de pinar están sumamente secas y los incendios forestales son una amenaza real en Ibiza.
 - **Hable en voz baja.** Quienes suben buscan silencio, y los altavoces no están bien vistos.

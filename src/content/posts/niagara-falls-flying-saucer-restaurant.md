@@ -111,7 +111,7 @@ A practical bonus: eat by 8am and you can be at Table Rock or the Journey Behind
 
 ## Late dinner after the lights
 
-The other quiet stretch comes at the end of the day. Currently the restaurant runs until 10pm, and on weekdays 8pm–10pm is calm. On weekends it doesn't really settle until 9pm–10pm.
+The other quiet stretch comes at the end of the day. The restaurant runs until 10pm, and on weekdays 8pm–10pm is calm. On weekends it doesn't really settle until 9pm–10pm.
 
 That fits a common Niagara evening well. Watch the falls illumination or wander Clifton Hill, then drive back up Lundy's Lane for a late plate. Don't cut it fine, though. Aim to sit down comfortably before closing so the kitchen isn't rushing you.
 

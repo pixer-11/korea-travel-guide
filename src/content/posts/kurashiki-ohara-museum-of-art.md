@@ -59,41 +59,18 @@ place:
 tags:
   - okayama
   - old quarter
-quickAnswer: >-
-  The Ōhara Museum of Art sits in Kurashiki's Bikan Historical Quarter, about a
-  15-minute walk from JR Kurashiki Station, and it was Japan's first private
-  museum centred on Western art, open since 1930. Plan 2–3 hours for the main
-  building and the craft and Asian galleries; the Annex is closed long-term. At
-  the moment it opens 9am–5pm Tuesday to Sunday and is closed Mondays; on
-  weekends, steer clear of the 10am–4pm crush by arriving right at 9am.
+quickAnswer: The Ōhara Museum of Art sits in Kurashiki's Bikan Historical Quarter, about a 15-minute walk from JR Kurashiki Station, and it was Japan's first private museum centred on Western art, open since 1930. Plan 2–3 hours for the main building and the craft and Asian galleries; the Annex is closed long-term. It opens 9am–5pm Tuesday to Sunday and is closed Mondays; on weekends, steer clear of the 10am–4pm crush by arriving right at 9am.
 faq:
   - q: How do I get to the Ōhara Museum of Art from Okayama?
-    a: >-
-      Take the JR San'yō Line from Okayama Station to Kurashiki Station, a short
-      ride. Then walk about 15 minutes from the south exit down Chūō-dōri to the
-      canal in the Bikan Historical Quarter. The museum is at 1-chōme-1-15 Chūō.
+    a: Take the JR San'yō Line from Okayama Station to Kurashiki Station, a short ride. Then walk about 15 minutes from the south exit down Chūō-dōri to the canal in the Bikan Historical Quarter. The museum is at 1-chōme-1-15 Chūō.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends are busiest from 10am to 4pm, so on a Saturday or Sunday arrive
-      at the 9am opening and see the main building first. A weekday visit,
-      Tuesday to Friday, is the better choice if you have it. The museum is
-      currently closed on Mondays.
+    a: Weekends are busiest from 10am to 4pm, so on a Saturday or Sunday arrive at the 9am opening and see the main building first. A weekday visit, Tuesday to Friday, is the better choice if you have it. The museum is closed on Mondays.
   - q: How long should I spend there?
-    a: >-
-      Allow about an hour for the main building's Western collection. Plan 2–3
-      hours if you also want the Craft Art Gallery and the Asiatic Art Gallery,
-      which share the same ticket. The Annex is closed long-term.
+    a: Allow about an hour for the main building's Western collection. Plan 2–3 hours if you also want the Craft Art Gallery and the Asiatic Art Gallery, which share the same ticket. The Annex is closed long-term.
   - q: What are the must-see works?
-    a: >-
-      El Greco's Annunciation and Monet's Water Lilies are in the main building,
-      along with Gauguin, Matisse, Modigliani and Rodin. Across the canal, the
-      Craft Art Gallery holds ceramics by Hamada Shōji, Kawai Kanjirō and
-      Bernard Leach, plus prints by Munakata Shikō.
+    a: El Greco's Annunciation and Monet's Water Lilies are in the main building, along with Gauguin, Matisse, Modigliani and Rodin. Across the canal, the Craft Art Gallery holds ceramics by Hamada Shōji, Kawai Kanjirō and Bernard Leach, plus prints by Munakata Shikō.
   - q: What else is nearby?
-    a: >-
-      The museum sits on the canal in the Bikan Historical Quarter. Café El
-      Greco is next door, the red-brick Ivy Square is across the river, and the
-      Ōhashi House merchant residence is a short walk south.
+    a: The museum sits on the canal in the Bikan Historical Quarter. Café El Greco is next door, the red-brick Ivy Square is across the river, and the Ōhashi House merchant residence is a short walk south.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-12'
@@ -143,8 +120,8 @@ This is one of Kurashiki's best-known sights, and weekends show it. The busiest 
 How to work around it:
 
 - **On weekends, be at the door at 9am.** Do the main building first, while it is still quiet.
-- **Go on a weekday if you can.** At the moment the museum is open Tuesday to Sunday, 9am–5pm.
-- **Don't come on a Monday.** It is currently closed then. Japanese museums often change this when a Monday is a public holiday, and hours can shift through the year, so check the official site for this month's schedule.
+- **Go on a weekday if you can.** The museum is open Tuesday to Sunday, 9am–5pm.
+- **Don't come on a Monday.** It is closed then. Japanese museums often change this when a Monday is a public holiday, and hours can shift through the year, so check the official site for this month's schedule.
 - **Weekend afternoons**: the last hour before closing is your other option. You will have to choose between the main building and the craft galleries.
 
 ## Inside the galleries: the house rules

@@ -56,18 +56,18 @@ place:
 tags:
   - "victoria"
   - "top attraction"
-quickAnswer: "Craigdarroch Castle is a Victorian mansion in Victoria's Rockland neighbourhood, built for coal baron Robert Dunsmuir between 1887 and 1890 and now toured at your own pace. At the moment it opens Wednesday to Sunday from 10am to 4:30pm and is closed Mondays and Tuesdays. Weekends stay busy the whole day from 10am to 4pm, so go Wednesday to Friday if you can, and give it about 90 minutes."
+quickAnswer: Craigdarroch Castle is a Victorian mansion in Victoria's Rockland neighbourhood, built for coal baron Robert Dunsmuir between 1887 and 1890 and now toured at your own pace. It opens Wednesday to Sunday from 10am to 4:30pm and is closed Mondays and Tuesdays. Weekends stay busy the whole day from 10am to 4pm, so go Wednesday to Friday if you can, and give it about 90 minutes.
 faq:
-  - q: "When is the quietest time to visit Craigdarroch Castle?"
-    a: "Weekends are busiest for the whole day, from 10am to 4pm, so avoid Saturday and Sunday if you can. Visit Wednesday to Friday instead. The castle is currently closed Mondays and Tuesdays."
-  - q: "How long does a visit take?"
-    a: "Most visitors need 60 to 90 minutes for the self-guided route through all four floors and up into the tower. Arrive well before the 4:30pm close so you don't have to rush the upper rooms."
-  - q: "How do I get to Craigdarroch Castle from downtown Victoria?"
-    a: "It's about 2km east of the Inner Harbour, roughly a 30-minute walk along Fort Street and then uphill on Joan Crescent. BC Transit buses run along Fort Street, and there is a small car park at the top of the hill."
-  - q: "Is the castle accessible for people who can't manage stairs?"
-    a: "The upper floors and the tower can only be reached by staircase. Check the accessibility information on the official website before you visit."
-  - q: "What else is nearby?"
-    a: "The gardens at Government House are a short walk away in Rockland and open to the public. Antique Row on Fort Street is on the walk back downtown towards the Inner Harbour."
+  - q: When is the quietest time to visit Craigdarroch Castle?
+    a: Weekends are busiest for the whole day, from 10am to 4pm, so avoid Saturday and Sunday if you can. Visit Wednesday to Friday instead. The castle is closed Mondays and Tuesdays.
+  - q: How long does a visit take?
+    a: Most visitors need 60 to 90 minutes for the self-guided route through all four floors and up into the tower. Arrive well before the 4:30pm close so you don't have to rush the upper rooms.
+  - q: How do I get to Craigdarroch Castle from downtown Victoria?
+    a: It's about 2km east of the Inner Harbour, roughly a 30-minute walk along Fort Street and then uphill on Joan Crescent. BC Transit buses run along Fort Street, and there is a small car park at the top of the hill.
+  - q: Is the castle accessible for people who can't manage stairs?
+    a: The upper floors and the tower can only be reached by staircase. Check the accessibility information on the official website before you visit.
+  - q: What else is nearby?
+    a: The gardens at Government House are a short walk away in Rockland and open to the public. Antique Row on Fort Street is on the walk back downtown towards the Inner Harbour.
 aiGenerated: true
 draft: false
 ---
@@ -106,7 +106,7 @@ Several BC Transit buses run along Fort Street. Get off near Joan Crescent and w
 The tour is self-guided. You follow a set route through rooms that were built for one family, not a few hundred visitors. Hallways get narrow and staircases bottleneck. On a crowded afternoon you'll shuffle, so let the slow groups go ahead on a landing.
 
 - **Pick your day.** The castle is busiest on weekends from 10am to 4pm, which covers almost all of its open hours. Wednesday to Friday is the better bet.
-- **Mind the closed days.** At the moment it closes Mondays and Tuesdays. Hours change through the year, so check the official site for this month's schedule.
+- **Mind the closed days.** It closes Mondays and Tuesdays. Hours change through the year, so check the official site for this month's schedule.
 - **Get tickets sorted first.** Current admission is listed on the official website and at the entrance. Booking ahead saves time at the door when it's busy.
 - **Arrive early.** Last entry comes before the 4:30pm close. Turning up near the end means rushing the top floors, and the tower is the best part.
 - **Look up and down.** Ceilings, newel posts and the windows on the stair landings hold some of the finest detail.

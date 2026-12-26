@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tbilisi-national-gallery
-srcHash: 'f81f099f46bb'
+srcHash: 'c28fd834b947'
 title: 'Galería Nacional: guía de viaje de Tiflis (4.3★)'
 description: En el número 11 de la avenida Shota Rustaveli, en pleno centro de Tiflis y junto a la iglesia de Kashveti, se encuentra la Galería Nacional. Con 4.3★ (1,663 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
-quickAnswer: En el número 11 de la avenida Shota Rustaveli, en pleno centro de Tiflis, la Galería Nacional ocupa el edificio contiguo a la iglesia de Kashveti. Es el lugar idóneo para descubrir en una sola visita a Niko Pirosmani y a los pintores georgianos del siglo XX. Actualmente abre de martes a domingo, de 10am–6pm, y cierra los lunes. Como los fines de semana la mayor afluencia se concentra entre las 12pm y las 6pm, resulta más cómodo acudir una mañana entre semana.
+quickAnswer: En el número 11 de la avenida Shota Rustaveli, en pleno centro de Tiflis, la Galería Nacional ocupa el edificio contiguo a la iglesia de Kashveti. Es el lugar idóneo para descubrir en una sola visita a Niko Pirosmani y a los pintores georgianos del siglo XX. Abre de martes a domingo, de 10am–6pm, y cierra los lunes. Como los fines de semana la mayor afluencia se concentra entre las 12pm y las 6pm, resulta más cómodo acudir una mañana entre semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Galería Nacional de Tiflis?
-    a: Según las previsiones de afluencia, los fines de semana registran su mayor concurrencia entre las 12pm y las 6pm, por lo que conviene evitar las tardes de sábado y domingo. Una mañana entre semana, poco después de la apertura a las 10am, es la opción más relajada. Actualmente la galería cierra los lunes.
+    a: Según las previsiones de afluencia, los fines de semana registran su mayor concurrencia entre las 12pm y las 6pm, por lo que conviene evitar las tardes de sábado y domingo. Una mañana entre semana, poco después de la apertura a las 10am, es la opción más relajada. La galería cierra los lunes.
   - q: ¿Cómo se llega a la Galería Nacional?
     a: Se encuentra en el número 11 de la avenida Shota Rustaveli, junto a la iglesia de Kashveti y frente al edificio del Parlamento. La estación de metro más próxima es Plaza de la Libertad (Liberty Square, Línea 1); desde allí hay unos 10 minutos a pie hacia el norte por Rustaveli.
   - q: ¿Por qué es conocida la Galería Nacional?
@@ -34,7 +34,7 @@ La galería se alza en el principal bulevar de Tiflis, entre la iglesia de Kashv
 
 ## Horario y aglomeraciones del fin de semana
 
-Por ahora, la galería abre de martes a domingo de 10am–6pm y permanece cerrada todo el lunes. En Tiflis, los horarios de los museos pueden variar en días festivos o con motivo de exposiciones temporales, así que conviene consultar la web oficial del Museo Nacional de Georgia antes de organizar la jornada en torno a la visita.
+La galería abre de martes a domingo de 10am–6pm y permanece cerrada todo el lunes. En Tiflis, los horarios de los museos pueden variar en días festivos o con motivo de exposiciones temporales, así que conviene consultar la web oficial del Museo Nacional de Georgia antes de organizar la jornada en torno a la visita.
 
 El inconveniente son los fines de semana. Según las previsiones de afluencia, sábados y domingos el momento de mayor concurrencia va de las 12pm a las 6pm, y es en las salas de Pirosmani donde más gente se agolpa. Si solo puede ir en fin de semana, procure llegar en las dos primeras horas tras la apertura. Entre semana, llegar poco después de las 10am le permitirá recorrer las salas principales antes de que lleguen los grupos escolares y las visitas guiadas de la tarde.
 

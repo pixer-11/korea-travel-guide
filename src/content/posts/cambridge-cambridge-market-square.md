@@ -1,6 +1,6 @@
 ---
 title: 'Cambridge Market Square: Travel Guide (4.5★)'
-description: Cambridge Market Square sits on Market Hill in central Cambridge, beside Great St Mary's Church and a few minutes' walk from King's College, with stalls currently trading 10am–4pm every day. 4.5★ (4,052 reviews). What visitors say, hours, and tips.
+description: Cambridge Market Square sits on Market Hill in central Cambridge, beside Great St Mary's Church and a few minutes' walk from King's College, with stalls trading 10am–4pm every day. 4.5★ (4,052 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cambridge
 category: hidden-gem
@@ -57,35 +57,18 @@ place:
 tags:
   - cambridge
   - local market
-quickAnswer: >-
-  Cambridge Market Square sits on Market Hill in central Cambridge, beside Great
-  St Mary's Church and a few minutes' walk from King's College, with stalls
-  currently trading 10am–4pm every day. The calmest time is 10am–11am on
-  weekdays. Try not to arrive between 11am and 4pm at weekends, when the square
-  is at its fullest.
+quickAnswer: Cambridge Market Square sits on Market Hill in central Cambridge, beside Great St Mary's Church and a few minutes' walk from King's College, with stalls trading 10am–4pm every day. The calmest time is 10am–11am on weekdays. Try not to arrive between 11am and 4pm at weekends, when the square is at its fullest.
 faq:
   - q: When is the quietest time to visit Cambridge Market Square?
-    a: >-
-      Weekdays between 10am and 11am are the quietest. At weekends, try not to
-      arrive between 11am and 4pm, when the square is at its busiest.
+    a: Weekdays between 10am and 11am are the quietest. At weekends, try not to arrive between 11am and 4pm, when the square is at its busiest.
   - q: What are the market's opening hours?
-    a: >-
-      At the moment the stalls trade 10am–4pm every day of the week. Individual
-      traders keep their own days, so not every stall is there every day.
+    a: The stalls trade 10am–4pm every day of the week. Individual traders keep their own days, so not every stall is there every day.
   - q: How do I get to Market Hill from Cambridge station?
-    a: >-
-      It's about a 25-minute walk north-west via Hills Road and Regent Street,
-      or a short bus ride into the city centre. Drivers are better off using one
-      of the Park & Ride sites.
+    a: It's about a 25-minute walk north-west via Hills Road and Regent Street, or a short bus ride into the city centre. Drivers are better off using one of the Park & Ride sites.
   - q: How long should I spend at the market?
-    a: >-
-      Allow 45 minutes to an hour to walk the stalls, a bit longer if you're
-      eating there. King's College and Great St Mary's are both close by, so it
-      fits easily into a day of sightseeing.
+    a: Allow 45 minutes to an hour to walk the stalls, a bit longer if you're eating there. King's College and Great St Mary's are both close by, so it fits easily into a day of sightseeing.
   - q: Is there anywhere to sit and eat?
-    a: >-
-      There's no dedicated seating. People eat on the fountain steps, by Great
-      St Mary's, or walk ten minutes to the grass at Parker's Piece.
+    a: There's no dedicated seating. People eat on the fountain steps, by Great St Mary's, or walk ten minutes to the grass at Parker's Piece.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-30'
@@ -114,7 +97,7 @@ Get there early on a weekday. Typical foot traffic shows the square is quietest 
 
 Weekends are a different story. Between 11am and 4pm on Saturdays and Sundays the lanes fill up, the food queues get longer and you'll struggle to find space on the fountain steps. If a weekend is your only option, come at 10am and be finished before the rush.
 
-Note the early close. At the moment the market runs 10am–4pm, so a late-afternoon visit after punting will usually mean stalls packing away.
+Note the early close. The market runs 10am–4pm, so a late-afternoon visit after punting will usually mean stalls packing away.
 
 ## Eating the way Cambridge does it
 

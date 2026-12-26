@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jurong-sunken-garden
-srcHash: '375023616310'
+srcHash: '443aa1c13a69'
 title: 'Sunken Garden: guía de viaje de Jurong'
 description: Junto al lago Jurong, en 1 Chinese Garden Rd, se encuentra el Sunken Garden, a pocos minutos a pie de la estación Chinese Garden MRT (EW25) de la línea East-West.
 quickAnswer: Junto al lago Jurong, en 1 Chinese Garden Rd, se encuentra el Sunken Garden, a pocos minutos a pie de la estación Chinese Garden MRT (EW25) de la línea East-West. Según las previsiones, los momentos más tranquilos son de 12pm a 1pm entre semana y de 10am a 2pm los fines de semana. Conviene evitar las mañanas de fin de semana de 7am a 9am y las tardes de fin de semana a partir de las 2pm, cuando se registra la mayor afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de MRT más cercana?
     a: La más próxima es Chinese Garden MRT (EW25), en la línea East-West. Lakeside (EW26), una parada más al oeste, es una buena alternativa si se quiere recorrer primero a pie parte del lago Jurong.
   - q: ¿Qué horario tiene?
-    a: Actualmente abre todos los días de 5:30am a 12:00am. El horario puede cambiar por mantenimiento o días festivos, así que conviene consultar la web de la National Parks Board antes de ir muy temprano o muy tarde.
+    a: Abre todos los días de 5:30am a 12:00am. El horario puede cambiar por mantenimiento o días festivos, así que conviene consultar la web de la National Parks Board antes de ir muy temprano o muy tarde.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para el jardín en sí bastan 20–40 minutos. Si además se pasea junto al lago Jurong, hay que sumar una hora o más.
   - q: ¿Qué más hay en los alrededores?

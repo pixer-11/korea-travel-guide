@@ -44,40 +44,18 @@ place:
 tags:
   - oxford
   - museum
-quickAnswer: >-
-  The Ashmolean Museum sits on Beaumont Street in central Oxford, a short walk
-  from the railway station and Gloucester Green bus station, and general
-  admission is free. It is currently open 10am–5pm every day, though hours can
-  change, so check the official site before you go. Give it two to three hours.
-  Arriving at opening and heading for the upper floors first usually keeps you
-  ahead of school groups.
+quickAnswer: The Ashmolean Museum sits on Beaumont Street in central Oxford, a short walk from the railway station and Gloucester Green bus station, and general admission is free. It is open 10am–5pm every day, though hours can change, so check the official site before you go. Give it two to three hours. Arriving at opening and heading for the upper floors first usually keeps you ahead of school groups.
 faq:
   - q: Is the Ashmolean Museum free to enter?
-    a: >-
-      Yes, general admission to the permanent collection is free, and donation
-      boxes are near the entrance. Special exhibitions are usually ticketed.
-      Current prices and timed booking are on the official Ashmolean website.
+    a: Yes, general admission to the permanent collection is free, and donation boxes are near the entrance. Special exhibitions are usually ticketed. Current prices and timed booking are on the official Ashmolean website.
   - q: How long should I spend at the Ashmolean?
-    a: >-
-      Allow two to three hours for the highlights, such as the Alfred Jewel, the
-      Messiah Stradivarius and the Egyptian galleries. Plan a full day if you
-      want to cover every floor properly with a lunch break.
+    a: Allow two to three hours for the highlights, such as the Alfred Jewel, the Messiah Stradivarius and the Egyptian galleries. Plan a full day if you want to cover every floor properly with a lunch break.
   - q: How do I get to the Ashmolean from Oxford station?
-    a: >-
-      It's about a 10–15 minute walk east from Oxford railway station via Hythe
-      Bridge Street and George Street to Beaumont Street. Gloucester Green coach
-      station is even closer. Avoid driving, as central parking is scarce, and
-      use the Park & Ride buses instead.
+    a: It's about a 10–15 minute walk east from Oxford railway station via Hythe Bridge Street and George Street to Beaumont Street. Gloucester Green coach station is even closer. Avoid driving, as central parking is scarce, and use the Park & Ride buses instead.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 10am–5pm every day. Hours can change for holidays
-      and events, so check the official website before visiting.
+    a: It opens 10am–5pm every day. Hours can change for holidays and events, so check the official website before visiting.
   - q: What else is near the Ashmolean?
-    a: >-
-      The Martyrs' Memorial and St Giles' are right outside, and the Randolph
-      Hotel is opposite. Broad Street, the Bodleian Library and the Radcliffe
-      Camera are a few minutes' walk away. The Pitt Rivers Museum and the
-      Natural History Museum are up Parks Road.
+    a: The Martyrs' Memorial and St Giles' are right outside, and the Randolph Hotel is opposite. Broad Street, the Bodleian Library and the Radcliffe Camera are a few minutes' walk away. The Pitt Rivers Museum and the Natural History Museum are up Parks Road.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-18'
@@ -128,7 +106,7 @@ General admission is free, and donation boxes stand near the entrance. If you va
 
 The address is Beaumont St, Oxford OX1 2PH. From Oxford railway station it's a walk of roughly ten to fifteen minutes east along Hythe Bridge Street and George Street. Gloucester Green coach station, where the London coaches stop, is closer still.
 
-Don't drive into the centre. Parking is scarce and the city runs Park & Ride sites on the ring road, with buses into town. At the moment the museum opens 10am–5pm daily. Museum hours change for holidays and events, though, so confirm on the official site, especially around Christmas.
+Don't drive into the centre. Parking is scarce and the city runs Park & Ride sites on the ring road, with buses into town. The museum opens 10am–5pm daily. Museum hours change for holidays and events, though, so confirm on the official site, especially around Christmas.
 
 Two to three hours covers highlights and one or two floors in depth. A full day is easy if you take a lunch break. The museum has a café on site and a restaurant on the top floor of the Mather building.
 

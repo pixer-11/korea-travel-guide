@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-shakespeare-and-company
-srcHash: '41581037a1df'
+srcHash: '294178ec8b4f'
 title: 'Shakespeare and Company: guía de viaje de París (4.6★)'
 description: En el número 37 de la Rue de la Bûcherie, en el distrito 5 de París, se encuentra Shakespeare and Company, la librería en lengua inglesa que, desde la orilla izquierda, mira a Notre-Dame al otro lado del Sena. Con una valoración de 4.6★ (26,124 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: 'En el número 37 de la Rue de la Bûcherie, en el distrito 5 de París, se encuentra Shakespeare and Company, la librería en lengua inglesa que, desde la orilla izquierda, mira a Notre-Dame al otro lado del Sena. Los momentos más tranquilos son las mañanas de entre semana, de 10am a 12pm. Los sábados conviene ir entre las 10am y las 11am. Evite las tardes del fin de semana a partir de la 1pm: es cuando más gente hay y a menudo se forma cola en la puerta.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Shakespeare and Company?
     a: La dirección es 37 Rue de la Bûcherie, 75005 Paris. Las paradas más cercanas son Saint-Michel (línea 4 del metro), Saint-Michel Notre-Dame (RER B y C) y Maubert–Mutualité (línea 10 del metro). Desde cualquiera de ellas se llega a pie en pocos minutos.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre de lunes a sábado de 10am a 8pm y los domingos de 12pm a 7pm. Como el horario puede variar en días festivos, consulte la web de la librería antes de ir.
+    a: Abre de lunes a sábado de 10am a 8pm y los domingos de 12pm a 7pm. Como el horario puede variar en días festivos, consulte la web de la librería antes de ir.
   - q: ¿Se pueden hacer fotos en el interior?
     a: Dentro hay carteles que piden a los visitantes que no hagan fotos, así que es mejor fotografiar la fachada desde fuera. Si compra un libro, pida en caja que le pongan el sello de la librería.
   - q: ¿Qué más hay cerca?
@@ -40,7 +40,7 @@ Sobre una de las puertas figura la frase que Whitman convirtió en lema de la ca
 
 ## Cómo esquivar la cola
 
-El horario actual es de 10am a 8pm de lunes a sábado. Los domingos abre a las 12pm y cierra a las 7pm. Conviene consultar la web de la librería antes de ir, ya que el horario puede cambiar en torno a los festivos.
+El horario es de 10am a 8pm de lunes a sábado. Los domingos abre a las 12pm y cierra a las 7pm. Conviene consultar la web de la librería antes de ir, ya que el horario puede cambiar en torno a los festivos.
 
 Las previsiones de afluencia no dejan lugar a dudas:
 

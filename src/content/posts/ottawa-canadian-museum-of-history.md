@@ -45,38 +45,18 @@ place:
 tags:
   - ottawa
   - museum
-quickAnswer: >-
-  The Canadian Museum of History sits in Gatineau, Quebec, directly across the
-  Ottawa River from Parliament Hill, and most visitors reach it by walking over
-  the Alexandra Bridge from downtown Ottawa. Plan three to four hours for the
-  Grand Hall's totem poles, the Canadian History Hall and the First Peoples
-  Hall. It currently opens at 9am daily, with a later 7pm close on Thursdays.
+quickAnswer: The Canadian Museum of History sits in Gatineau, Quebec, directly across the Ottawa River from Parliament Hill, and most visitors reach it by walking over the Alexandra Bridge from downtown Ottawa. Plan three to four hours for the Grand Hall's totem poles, the Canadian History Hall and the First Peoples Hall. It opens at 9am daily, with a later 7pm close on Thursdays.
 faq:
   - q: How do I get to the Canadian Museum of History from downtown Ottawa?
-    a: >-
-      Walk across the Alexandra Bridge from near the National Gallery of Canada.
-      It takes roughly 20 minutes from Parliament Hill. STO buses also cross to
-      Gatineau, and there is underground parking at the museum.
+    a: Walk across the Alexandra Bridge from near the National Gallery of Canada. It takes roughly 20 minutes from Parliament Hill. STO buses also cross to Gatineau, and there is underground parking at the museum.
   - q: How long should I spend at the museum?
-    a: >-
-      Three to four hours covers the Grand Hall, the Canadian History Hall and
-      the First Peoples Hall. Add more time if you are visiting the Children's
-      Museum with kids.
+    a: Three to four hours covers the Grand Hall, the Canadian History Hall and the First Peoples Hall. Add more time if you are visiting the Children's Museum with kids.
   - q: What are the current opening hours?
-    a: >-
-      At the moment it opens at 9am daily and closes at 5pm, except Thursday,
-      when it closes at 7pm. Hours change with the seasons and on holidays, so
-      check the official site before visiting.
+    a: It opens at 9am daily and closes at 5pm, except Thursday, when it closes at 7pm. Hours change with the seasons and on holidays, so check the official site before visiting.
   - q: What is the museum best known for?
-    a: >-
-      The Grand Hall, which holds the world's largest indoor display of totem
-      poles beneath a huge window looking across the river to Parliament Hill.
-      Douglas Cardinal's curving limestone building is also a big draw.
+    a: The Grand Hall, which holds the world's largest indoor display of totem poles beneath a huge window looking across the river to Parliament Hill. Douglas Cardinal's curving limestone building is also a big draw.
   - q: Is the museum in Ottawa or Gatineau?
-    a: >-
-      It is in Gatineau, Quebec, directly across the Ottawa River from
-      Parliament Hill. It runs on the same time zone as Ottawa and is a short
-      walk from downtown.
+    a: It is in Gatineau, Quebec, directly across the Ottawa River from Parliament Hill. It runs on the same time zone as Ottawa and is a short walk from downtown.
 aiGenerated: true
 draft: false
 updatedDate: '2026-10-24'
@@ -109,7 +89,7 @@ Crossing the bridge puts you in Quebec, though the time zone does not change. ST
 
 ## Planning your hours inside
 
-At the moment the museum opens at 9am every day and closes at 5pm, except Thursday, when it stays open until 7pm. Museum schedules shift with the seasons and around holidays. Confirm this month's hours on the official site before you set out.
+The museum opens at 9am every day and closes at 5pm, except Thursday, when it stays open until 7pm. Museum schedules shift with the seasons and around holidays. Confirm this month's hours on the official site before you set out.
 
 Three to four hours covers the major halls without rushing. Families heading for the Children's Museum should budget extra, because younger visitors rarely want to leave. Ticket prices are listed on the official website and at the admissions desk.
 

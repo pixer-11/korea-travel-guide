@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malang-wisata-paralayang
-srcHash: '8dc554c6a458'
+srcHash: '7a28e0636f9e'
 title: 'Wisata paralayang: guía de viaje de Malang (4.7★)'
 description: En Pujon, en el extremo occidental de Batu (regencia de Malang), se alza Wisata paralayang, la colina desde la que despegan los parapentes. Con 4.7★ y 9,138 reseñas, reunimos opiniones de visitantes, horarios y consejos.
 quickAnswer: Wisata paralayang es la colina de despegue de parapente de Pujon, situada en el extremo occidental de Batu, dentro de la regencia de Malang. Desde lo alto se dominan Batu, la cuenca de Malang y los volcanes que la rodean. Para una visita tranquila, lo ideal es ir un día laborable entre las 7am y las 9am; conviene evitar los fines de semana a partir de las 12pm, cuando la cima se llena de gente.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Puedo volar en parapente aunque nunca lo haya hecho?
     a: Sí. Desde la rampa de despegue se organizan vuelos biplaza con piloto. Como dependen del viento y del tiempo, pueden cancelarse el mismo día; si volar es importante para usted, resérvese una mañana adicional.
   - q: ¿Merece la pena ir de noche?
-    a: Según Google, el lugar está abierto actualmente las 24 horas, y al caer la noche se contemplan a los pies las luces de Batu y Malang. Los horarios de los miradores en altura pueden variar, por lo que conviene consultar antes la ficha y llevar ropa de abrigo, ya que arriba hace frío.
+    a: Según Google, el lugar está abierto las 24 horas, y al caer la noche se contemplan a los pies las luces de Batu y Malang. Los horarios de los miradores en altura pueden variar, por lo que conviene consultar antes la ficha y llevar ropa de abrigo, ya que arriba hace frío.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre una y dos horas bastan para disfrutar de las vistas, hacer fotos y tomar algo caliente en los puestos. Si espera turno para un vuelo biplaza o a que mejoren las condiciones para volar, necesitará más tiempo.
 ---
@@ -34,7 +34,7 @@ La dirección es Jl. Brigjend Abd Manan Wijaya No.186, en Maron, aldea de Pandes
 
 ## Cuándo ir según la luz y la afluencia
 
-Google indica actualmente que el lugar abre las 24 horas. Aun así, los atractivos situados en lo alto de una colina ajustan su horario según la temporada y el tiempo, por lo que conviene consultar la información más reciente antes de planear una visita al amanecer o a altas horas de la noche.
+Google indica que el lugar abre las 24 horas. Aun así, los atractivos situados en lo alto de una colina ajustan su horario según la temporada y el tiempo, por lo que conviene consultar la información más reciente antes de planear una visita al amanecer o a altas horas de la noche.
 
 La franja más tranquila suele ser la de 7am–9am entre semana, que además coincide a menudo con el momento en que la bruma matinal sobre la cuenca es más tenue. Los fines de semana ocurre justo lo contrario: procure no llegar entre las 7am y las 8am, cuando la afluencia para ver el amanecer alcanza su punto máximo, ni en ningún momento entre las 12pm y las 11pm, un tramo concurrido de principio a fin.
 

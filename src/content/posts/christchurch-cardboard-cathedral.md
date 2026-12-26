@@ -67,28 +67,15 @@ quickAnswer: >-
   between 9am and 1pm, its busiest stretch.
 faq:
   - q: When is the quietest time to visit the Cardboard Cathedral?
-    a: >-
-      On weekends it's calmest from 1pm to 4pm, though Sunday closes at 3pm.
-      Weekend mornings from 9am to 1pm are the busiest, partly because Sunday
-      services fall then.
+    a: On weekends it's calmest from 1pm to 4pm, though Sunday closes at 3pm. Weekend mornings from 9am to 1pm are the busiest, partly because Sunday services fall then.
   - q: How long should I spend there?
-    a: >-
-      Allow 30–45 minutes to see the tube structure, the stained-glass triangle
-      and the nave. Stay longer if a concert or service is on.
+    a: Allow 30–45 minutes to see the tube structure, the stained-glass triangle and the nave. Stay longer if a concert or service is on.
   - q: What are the opening hours?
-    a: >-
-      Currently 9am–4pm Monday to Saturday and 9am–3pm on Sunday. Services and
-      events can change this, so check the official site before you go.
+    a: 9am–4pm Monday to Saturday and 9am–3pm on Sunday. Services and events can change this, so check the official site before you go.
   - q: How do I get to the Cardboard Cathedral?
-    a: >-
-      It's at 234 Hereford Street on Latimer Square, an easy walk east of
-      Cathedral Square along Hereford Street. The central Bus Interchange is
-      about fifteen minutes away on foot.
+    a: It's at 234 Hereford Street on Latimer Square, an easy walk east of Cathedral Square along Hereford Street. The central Bus Interchange is about fifteen minutes away on foot.
   - q: What's nearby?
-    a: >-
-      Latimer Square is next door. ChristChurch Cathedral in Cathedral Square,
-      the Canterbury Earthquake National Memorial on Oxford Terrace and the
-      Quake City exhibition are all within walking distance.
+    a: Latimer Square is next door. ChristChurch Cathedral in Cathedral Square, the Canterbury Earthquake National Memorial on Oxford Terrace and the Quake City exhibition are all within walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -109,7 +96,7 @@ Look back toward the entrance for the stained-glass triangle. Its coloured panes
 
 ## Timing your visit around services
 
-At the moment it opens 9am–4pm Monday to Saturday, and 9am–3pm on Sunday. Church hours shift for services, special events and holidays, so check the cathedral's official site before you plan around a specific time.
+It opens 9am–4pm Monday to Saturday, and 9am–3pm on Sunday. Church hours shift for services, special events and holidays, so check the cathedral's official site before you plan around a specific time.
 
 Weekend crowds follow a clear pattern:
 

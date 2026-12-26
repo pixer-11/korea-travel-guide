@@ -39,38 +39,18 @@ place:
 tags:
   - okinawa
   - night view
-quickAnswer: >-
-  Depot Island is the pastel-painted shopping and dining block on the seawall of
-  Mihama American Village in Chatan, Okinawa, about 45–60 minutes north of Naha
-  by bus along Route 58. Its shops currently open 10am–9pm, and the best plan is
-  to arrive mid-afternoon, browse, then stay for sunset over the East China Sea
-  from the boardwalk.
+quickAnswer: Depot Island is the pastel-painted shopping and dining block on the seawall of Mihama American Village in Chatan, Okinawa, about 45–60 minutes north of Naha by bus along Route 58. Its shops open 10am–9pm, and the best plan is to arrive mid-afternoon, browse, then stay for sunset over the East China Sea from the boardwalk.
 faq:
   - q: How do I get to Depot Island from Naha?
-    a: >-
-      Take a bus heading north along Route 58 from Naha Bus Terminal and get off
-      at Kuwae or Gunbyoin-mae, then walk west toward the ferris wheel. Driving
-      takes roughly 30–45 minutes outside rush hour, and you can park in the
-      American Village lots.
+    a: Take a bus heading north along Route 58 from Naha Bus Terminal and get off at Kuwae or Gunbyoin-mae, then walk west toward the ferris wheel. Driving takes roughly 30–45 minutes outside rush hour, and you can park in the American Village lots.
   - q: What are Depot Island's opening hours?
-    a: >-
-      Shops currently open 10am–9pm every day of the week. Individual
-      restaurants and bars set their own hours, and the schedule can change, so
-      check the official American Village site before you go.
+    a: Shops open 10am–9pm every day of the week. Individual restaurants and bars set their own hours, and the schedule can change, so check the official American Village site before you go.
   - q: When is the best time to visit?
-    a: >-
-      Late afternoon through sunset. The complex faces west over the East China
-      Sea, so arrive about two hours before sunset to shop, then take a seat on
-      the seawall or a terrace.
+    a: Late afternoon through sunset. The complex faces west over the East China Sea, so arrive about two hours before sunset to shop, then take a seat on the seawall or a terrace.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours for browsing and a meal. Add an hour for sunset
-      and a walk to Sunset Beach or the Mihama ferris wheel.
+    a: Allow two to three hours for browsing and a meal. Add an hour for sunset and a walk to Sunset Beach or the Mihama ferris wheel.
   - q: What else is nearby?
-    a: >-
-      The rest of Mihama American Village, the ferris wheel and Sunset Beach are
-      all a short walk away. Araha Beach is further south along the coastal
-      path.
+    a: The rest of Mihama American Village, the ferris wheel and Sunset Beach are all a short walk away. Araha Beach is further south along the coastal path.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-15'
@@ -109,7 +89,7 @@ Give yourself two to three hours for shopping and a meal. Add another hour if yo
 
 The complex faces west, which is the whole point. A wooden boardwalk runs along the seawall in front of the buildings. In the late afternoon people line it up, sitting on the edge with drinks while the sun drops into the East China Sea.
 
-Sunset Beach, a small man-made beach, is a short walk north along the same shoreline. After dark the painted façades are lit and the bars on the upper decks fill up. Shops currently close at 9pm, though individual bars and restaurants keep their own hours.
+Sunset Beach, a small man-made beach, is a short walk north along the same shoreline. After dark the painted façades are lit and the bars on the upper decks fill up. Shops close at 9pm, though individual bars and restaurants keep their own hours.
 
 ## Beating the crowd at American Village
 

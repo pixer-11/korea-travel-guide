@@ -56,18 +56,18 @@ place:
 tags:
   - "tokyo"
   - "Yoyogi Park"
-quickAnswer: "Yoyogi Park sits in Shibuya, Tokyo, a short walk from Harajuku Station on the JR Yamanote Line and right beside Meiji Jingu shrine. Google currently lists it as open 24 hours. Weekends between 9am and 8pm are the busiest stretch, so for room to spread out, come on a weekday."
+quickAnswer: Yoyogi Park sits in Shibuya, Tokyo, a short walk from Harajuku Station on the JR Yamanote Line and right beside Meiji Jingu shrine. Google lists it as open 24 hours. Weekends between 9am and 8pm are the busiest stretch, so for room to spread out, come on a weekday.
 faq:
-  - q: "What is the nearest station to Yoyogi Park?"
-    a: "Harajuku Station on the JR Yamanote Line is the closest to the main gate. Meiji-jingumae Station (Chiyoda and Fukutoshin lines) is nearby too. For the quieter western side, use Yoyogi-koen Station on the Chiyoda Line."
-  - q: "When is the quietest time to visit?"
-    a: "The crowd forecast marks weekends from 9am to 8pm as the busiest period, so avoid those hours if you can. A weekday visit, spent on the western side away from the Harajuku gate, gives you the most space."
-  - q: "Is Yoyogi Park open at night?"
-    a: "Google currently lists it as open 24 hours. Park hours can change with the season and around events, so check the official Tokyo parks site before going late."
-  - q: "What is the best season to go?"
-    a: "Late March to early April for cherry blossom picnics, and late November for the yellow ginkgo avenue. Expect blossom weekends to be very crowded."
-  - q: "How long should I spend there, and what's nearby?"
-    a: "Allow one to two hours for the park itself. Meiji Jingu shrine is right next door, and Harajuku's Takeshita Street, Omotesando and the Yoyogi National Gymnasium are all within a short walk."
+  - q: What is the nearest station to Yoyogi Park?
+    a: Harajuku Station on the JR Yamanote Line is the closest to the main gate. Meiji-jingumae Station (Chiyoda and Fukutoshin lines) is nearby too. For the quieter western side, use Yoyogi-koen Station on the Chiyoda Line.
+  - q: When is the quietest time to visit?
+    a: The crowd forecast marks weekends from 9am to 8pm as the busiest period, so avoid those hours if you can. A weekday visit, spent on the western side away from the Harajuku gate, gives you the most space.
+  - q: Is Yoyogi Park open at night?
+    a: Google lists it as open 24 hours. Park hours can change with the season and around events, so check the official Tokyo parks site before going late.
+  - q: What is the best season to go?
+    a: Late March to early April for cherry blossom picnics, and late November for the yellow ginkgo avenue. Expect blossom weekends to be very crowded.
+  - q: How long should I spend there, and what's nearby?
+    a: Allow one to two hours for the park itself. Meiji Jingu shrine is right next door, and Harajuku's Takeshita Street, Omotesando and the Yoyogi National Gymnasium are all within a short walk.
 aiGenerated: true
 draft: false
 ---
@@ -125,4 +125,4 @@ Park rules, such as where you can barbecue and what is allowed during cherry blo
 
 The park works best as one part of a longer day on foot. Walk through the gravel approach and the huge wooden torii of Meiji Jingu, then come out at the Harajuku gate. Takeshita Street and Omotesando are across the station. Heading south, you're in Shibuya within about twenty minutes.
 
-Google currently lists the park as open 24 hours. Hours for parks can shift with the season and around events, so check the official site before a late visit.
+Google lists the park as open 24 hours. Hours for parks can shift with the season and around events, so check the official site before a late visit.

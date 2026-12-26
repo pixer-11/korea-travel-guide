@@ -40,18 +40,18 @@ place:
 tags:
   - "paracas"
   - "historic site"
-quickAnswer: "You can only see the Islas Ballestas from a boat tour leaving El Chaco pier in Paracas, about two hours there and back, with no landing allowed. Currently departures run between 8am and 1pm. The earliest boat usually has the calmest sea, because the wind picks up as the day goes on."
+quickAnswer: You can only see the Islas Ballestas from a boat tour leaving El Chaco pier in Paracas, about two hours there and back, with no landing allowed. Departures run between 8am and 1pm. The earliest boat usually has the calmest sea, because the wind picks up as the day goes on.
 faq:
-  - q: "Can you land on the Islas Ballestas?"
-    a: "No. The islands are protected inside the Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras, so every tour stays on the water and cruises close to the cliffs."
-  - q: "What time do boats to the Islas Ballestas leave?"
-    a: "At the moment departures run between 8am and 1pm from El Chaco pier in Paracas. The earliest boat usually has the calmest water, because the wind tends to build through the morning."
-  - q: "How long is the Islas Ballestas tour?"
-    a: "Allow about two hours. That covers the stop at the El Candelabro geoglyph, the loop around the islands and the ride back to El Chaco."
-  - q: "What animals will I see?"
-    a: "Sea lions, Humboldt penguins, Peruvian boobies, guanay cormorants and Peruvian pelicans. Seabirds cover nearly every ledge."
-  - q: "Can I do it as a day trip from Lima?"
-    a: "It's hard to manage, because Paracas is about three and a half to four hours away by road and the boats only run in the morning. Most people stay one night in Paracas and catch the first departure."
+  - q: Can you land on the Islas Ballestas?
+    a: No. The islands are protected inside the Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras, so every tour stays on the water and cruises close to the cliffs.
+  - q: What time do boats to the Islas Ballestas leave?
+    a: Departures run between 8am and 1pm from El Chaco pier in Paracas. The earliest boat usually has the calmest water, because the wind tends to build through the morning.
+  - q: How long is the Islas Ballestas tour?
+    a: Allow about two hours. That covers the stop at the El Candelabro geoglyph, the loop around the islands and the ride back to El Chaco.
+  - q: What animals will I see?
+    a: Sea lions, Humboldt penguins, Peruvian boobies, guanay cormorants and Peruvian pelicans. Seabirds cover nearly every ledge.
+  - q: Can I do it as a day trip from Lima?
+    a: It's hard to manage, because Paracas is about three and a half to four hours away by road and the boats only run in the morning. Most people stay one night in Paracas and catch the first departure.
 aiGenerated: true
 draft: false
 ---
@@ -77,7 +77,7 @@ From there it's a fast ride out to the islands, then a slow loop around them, th
 
 Tour agencies line the malecón at El Chaco, and nearly every hotel in Paracas sells the same trip. Booking the night before is normal. Many travellers pay in Peruvian soles, cash in hand. There's also a pier tax and a reserve entry fee on top of the tour price. Both are posted at the dock, so check there for the current amounts.
 
-At the moment boats only run between 8am and 1pm. The Paracas wind usually builds through the afternoon, which is why trips stay in the morning. Take the earliest departure you can manage. The water is normally calmer and the light on the cliffs is softer. Rough swell can cancel or delay sailings, so leave yourself some slack if you have a bus to catch afterwards.
+Boats only run between 8am and 1pm. The Paracas wind usually builds through the afternoon, which is why trips stay in the morning. Take the earliest departure you can manage. The water is normally calmer and the light on the cliffs is softer. Rough swell can cancel or delay sailings, so leave yourself some slack if you have a bus to catch afterwards.
 
 - **Sit on the outside edge** for clear photos. Guides normally turn the boat so both sides get a look.
 - **Wear a hat or hood.** The birds fly directly overhead.

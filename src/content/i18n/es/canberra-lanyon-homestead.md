@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: canberra-lanyon-homestead
-srcHash: 'e9a793f5bbee'
+srcHash: 'b382d59949d5'
 title: 'Lanyon Homestead: guía de viaje de Canberra (4.5★)'
 description: A orillas del río Murrumbidgee, junto a Tharwa Drive y cerca del pueblo de Tharwa, Lanyon Homestead queda a una media hora en coche al sur del centro de Canberra. Con 4.5★ (390 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: A orillas del río Murrumbidgee, junto a Tharwa Drive y cerca del pueblo de Tharwa, se encuentra Lanyon Homestead, a una media hora en coche al sur del centro de Canberra. Esta hacienda del siglo XIX ofrece praderas de césped, jardines, una cafetería y visitas guiadas a la casa. En la actualidad abre de miércoles a domingo, de 10am a 3pm, y cierra lunes y martes. Conviene llegar antes del mediodía para tener tiempo de hacer la visita guiada y almorzar.
+quickAnswer: A orillas del río Murrumbidgee, junto a Tharwa Drive y cerca del pueblo de Tharwa, se encuentra Lanyon Homestead, a una media hora en coche al sur del centro de Canberra. Esta hacienda del siglo XIX ofrece praderas de césped, jardines, una cafetería y visitas guiadas a la casa. Abre de miércoles a domingo, de 10am a 3pm, y cierra lunes y martes. Conviene llegar antes del mediodía para tener tiempo de hacer la visita guiada y almorzar.
 faq:
   - q: ¿Cómo se llega a Lanyon Homestead desde el centro de Canberra?
     a: Hay que conducir hacia el sur por Tharwa Drive, atravesando Tuggeranong. Justo antes del pueblo de Tharwa aparece la señalización de la hacienda, y el trayecto dura unos 30 minutos. Como el transporte público apenas llega hasta esta zona, lo más práctico es ir en coche.
   - q: ¿Qué días abre Lanyon Homestead?
-    a: En la actualidad abre de miércoles a domingo, de 10am a 3pm, y cierra lunes y martes. El horario puede variar a lo largo del año y en días festivos, de modo que es recomendable consultar la web de ACT Historic Places antes de ir.
+    a: Abre de miércoles a domingo, de 10am a 3pm, y cierra lunes y martes. El horario puede variar a lo largo del año y en días festivos, de modo que es recomendable consultar la web de ACT Historic Places antes de ir.
   - q: ¿Cuánto tiempo hay que dedicar a Lanyon Homestead?
     a: Calcule unas dos horas para hacer la visita guiada a la casa, pasear por los jardines y las dependencias anexas y almorzar en la cafetería. Como cierra a las 3pm, lo ideal es llegar a media mañana.
   - q: ¿Se puede ver el interior de la casa sin hacer la visita guiada?
@@ -45,7 +45,7 @@ Calcule unas dos horas de visita, o algo más si hace la visita guiada y come en
 
 ## Cómo organizarse con un horario reducido
 
-Lanyon tiene un horario corto. En la actualidad abre de miércoles a domingo, de 10am a 3pm, y cierra lunes y martes. Como ocurre con la mayoría de los sitios patrimoniales, el horario puede cambiar según la época del año y en los días festivos, así que consulte en la web oficial el del mes en curso.
+Lanyon tiene un horario corto. Abre de miércoles a domingo, de 10am a 3pm, y cierra lunes y martes. Como ocurre con la mayoría de los sitios patrimoniales, el horario puede cambiar según la época del año y en los días festivos, así que consulte en la web oficial el del mes en curso.
 
 El cierre a las 3pm sorprende a más de uno. Quien llega a las 2pm se ve obligado a dar una vuelta apresurada y probablemente se queda sin visita guiada. Lo ideal es llegar hacia las 10:30am, hacer la visita y después almorzar en la cafetería. Así lo verá todo sin estar pendiente del reloj.
 

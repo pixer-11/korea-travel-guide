@@ -54,18 +54,18 @@ place:
 tags:
   - "davao"
   - "art gallery"
-quickAnswer: "The National Museum of the Philippines Davao is on Palma Gil Street in Poblacion District, Davao City, a short walk from People's Park and San Pedro Cathedral. At the moment it opens 9am–5pm every day. Weekdays are quietest from 9am–10am; on weekends, avoid 10am–3pm and come for the 4pm–5pm lull."
+quickAnswer: The National Museum of the Philippines Davao is on Palma Gil Street in Poblacion District, Davao City, a short walk from People's Park and San Pedro Cathedral. It opens 9am–5pm every day. Weekdays are quietest from 9am–10am; on weekends, avoid 10am–3pm and come for the 4pm–5pm lull.
 faq:
-  - q: "When is the quietest time to visit the National Museum in Davao?"
-    a: "On weekdays it is usually quietest from 9am–10am, right at opening. On weekends, 4pm–5pm is typically calmest. Try not to arrive between 10am and 3pm on Saturdays and Sundays, which is usually the busiest stretch."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 9am–5pm every day, Monday included. Museum hours can change with the season and on holidays, so check the National Museum's official site or social pages before you go."
-  - q: "How do I get there?"
-    a: "It's on Palma Gil Street in Poblacion District, near People's Park. Take a Grab or a metered taxi; from Francisco Bangoy International Airport it takes roughly 30–45 minutes depending on traffic. If you're staying downtown, you can often walk."
-  - q: "How long should I spend there?"
-    a: "One to two hours covers the galleries comfortably. Add an hour or two to walk on to People's Park, San Pedro Cathedral and Davao City Hall."
-  - q: "Can I take photos and bring a bag inside?"
-    a: "Casual photography is usually allowed, but flash usually isn't, so follow the signs in each gallery. You may have to leave large bags and backpacks at the baggage counter, so travel light."
+  - q: When is the quietest time to visit the National Museum in Davao?
+    a: On weekdays it is usually quietest from 9am–10am, right at opening. On weekends, 4pm–5pm is typically calmest. Try not to arrive between 10am and 3pm on Saturdays and Sundays, which is usually the busiest stretch.
+  - q: What are the opening hours?
+    a: Google lists 9am–5pm every day, Monday included. Museum hours can change with the season and on holidays, so check the National Museum's official site or social pages before you go.
+  - q: How do I get there?
+    a: It's on Palma Gil Street in Poblacion District, near People's Park. Take a Grab or a metered taxi; from Francisco Bangoy International Airport it takes roughly 30–45 minutes depending on traffic. If you're staying downtown, you can often walk.
+  - q: How long should I spend there?
+    a: One to two hours covers the galleries comfortably. Add an hour or two to walk on to People's Park, San Pedro Cathedral and Davao City Hall.
+  - q: Can I take photos and bring a bag inside?
+    a: Casual photography is usually allowed, but flash usually isn't, so follow the signs in each gallery. You may have to leave large bags and backpacks at the baggage counter, so travel light.
 aiGenerated: true
 draft: false
 ---
@@ -84,7 +84,7 @@ Plan on one to two hours. That's enough to see everything without rushing and st
 
 ## Timing your visit
 
-The hours are simple at the moment. Google currently lists 9am–5pm, seven days a week, Monday included. Museum hours change through the year and around holidays, though. Check the National Museum's official site or its social pages for this month's schedule before you go.
+The hours are simple. Google lists 9am–5pm, seven days a week, Monday included. Museum hours change through the year and around holidays, though. Check the National Museum's official site or its social pages for this month's schedule before you go.
 
 BestTime's forecast, based on typical visit patterns, gives a clear picture:
 

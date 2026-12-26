@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: london-the-view-from-the-shard
-srcHash: '07773024b13f'
+srcHash: '806617a484b5'
 title: 'The View from The Shard: guía de viaje de Londres (4.6★)'
 description: The View from The Shard es el mirador de los pisos 68–72 del Shard, junto a la estación de London Bridge, en Southwark; en días despejados, la vista alcanza hasta 65 km. Con 4.6★ (8,332 reseñas), recogemos la opinión de los visitantes, los horarios y nuestros consejos.
-quickAnswer: The View from The Shard es el mirador que ocupa los pisos 68–72 del Shard, en Southwark, junto a la estación de London Bridge. En días despejados se ve hasta a 65 km de distancia. Conviene reservar una entrada con hora fija. Las franjas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. Actualmente cierra los lunes y los martes, y los sábados permanece abierto hasta las 10pm.
+quickAnswer: The View from The Shard es el mirador que ocupa los pisos 68–72 del Shard, en Southwark, junto a la estación de London Bridge. En días despejados se ve hasta a 65 km de distancia. Conviene reservar una entrada con hora fija. Las franjas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. Cierra los lunes y los martes, y los sábados permanece abierto hasta las 10pm.
 faq:
   - q: ¿Cuándo hay menos gente en The View from The Shard?
     a: Según las previsiones de afluencia, las horas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. La mayor concentración de visitantes se da las tardes y noches del fin de semana, de 12pm a 10pm.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a The View from The Shard?
     a: 'Calcule alrededor de una hora, contando el control de seguridad y los dos niveles del mirador: las galerías cubiertas de los pisos 68–69 y el piso 72, en parte al aire libre.'
   - q: ¿Abre todos los días?
-    a: Por ahora, no. Actualmente cierra los lunes y los martes. De miércoles a viernes y los domingos abre de 11am a 7pm, y los sábados, de 10am a 10pm. Los horarios varían según la temporada, así que conviene consultar la web oficial.
+    a: Por ahora, no. Cierra los lunes y los martes. De miércoles a viernes y los domingos abre de 11am a 7pm, y los sábados, de 10am a 10pm. Los horarios varían según la temporada, así que conviene consultar la web oficial.
 ---
 
 ## A sesenta y ocho pisos sobre Southwark
@@ -58,9 +58,9 @@ A continuación, suba al **piso 72**, el nivel más alto abierto al público. Es
 
 ## Cómo elegir la hora
 
-Los horarios varían a lo largo del año y en días festivos, así que consulte en la web oficial los del mes en curso. En este momento **cierra los lunes y los martes**. De miércoles a viernes y los domingos abre de 11am a 7pm, mientras que los sábados el horario se amplía de 10am a 10pm.
+Los horarios varían a lo largo del año y en días festivos, así que consulte en la web oficial los del mes en curso. **cierra los lunes y los martes**. De miércoles a viernes y los domingos abre de 11am a 7pm, mientras que los sábados el horario se amplía de 10am a 10pm.
 
-Las previsiones de afluencia no dejan lugar a dudas. Entre semana, el momento más tranquilo suele ser de **11am a 2pm**. Los fines de semana, la franja con menos gente va de **10am a 12pm**, lo que en la práctica significa el sábado por la mañana, ya que actualmente los domingos no se abre hasta las 11am.
+Las previsiones de afluencia no dejan lugar a dudas. Entre semana, el momento más tranquilo suele ser de **11am a 2pm**. Los fines de semana, la franja con menos gente va de **10am a 12pm**, lo que en la práctica significa el sábado por la mañana, ya que los domingos no se abre hasta las 11am.
 
 Procure no reservar una hora posterior a las 12pm en fin de semana. Desde entonces y hasta las 10pm es el periodo de mayor afluencia, y junto a las cristaleras se forman dos filas de visitantes. El cierre tardío del sábado permite ver cómo se encienden las luces de la ciudad, aunque no estará solo.
 

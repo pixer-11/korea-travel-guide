@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-state-department-store
-srcHash: '8319e4750134'
+srcHash: '622c8dd7d558'
 title: 'Grandes Almacenes Estatales (State Department Store): guía de viaje de Ulán Bator (4.3★)'
 description: 'En plena avenida de la Paz, en el distrito de Chingeltei, se alzan los grandes almacenes más conocidos de Ulán Bator, con supermercado, ropa, electrónica, artículos para el hogar y toda una planta de cachemira y recuerdos mongoles. 4.3★ (4,637 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Los Grandes Almacenes Estatales (State Department Store) son los más conocidos de Ulán Bator. Se encuentran en la avenida de la Paz, en el distrito de Chingeltei, y reúnen supermercado, ropa, electrónica, artículos para el hogar y una planta entera dedicada a la cachemira y a los recuerdos mongoles. El momento más tranquilo son las mañanas de entre semana, de 9am a 12pm. Conviene evitar los fines de semana entre las 4pm y las 8pm, cuando se registra la mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar los Grandes Almacenes Estatales?
     a: Las mañanas de entre semana, de 9am a 12pm, son las más tranquilas. Conviene evitar los fines de semana de 4pm a 8pm, la franja de mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de 9am–10pm de lunes a sábado y de 9am–9pm los domingos. En torno a los días festivos, compruébelo antes de ir.
+    a: Abre de 9am–10pm de lunes a sábado y de 9am–9pm los domingos. En torno a los días festivos, compruébelo antes de ir.
   - q: ¿Es un buen sitio para comprar cachemira y recuerdos?
     a: Sí. Una de las plantas está dedicada a la cachemira, los artículos de fieltro, los deels y los recuerdos mongoles, todo con precios fijos y marcados. Es un lugar cómodo para valorar la calidad antes de probar suerte en los mercados.
   - q: ¿Cómo se llega?
@@ -51,7 +51,7 @@ Unas cuantas costumbres harán la visita más cómoda.
 - **Use el nombre local.** Para tomar un taxi o preguntar por el camino, «Ikh Delguur» funciona mejor que el nombre en inglés.
 - **Elija bien el momento.** La franja más tranquila es de 9am a 12pm entre semana: los pasillos están despejados y en la planta de recuerdos apenas hay gente. Los fines de semana de 4pm a 8pm, en cambio, son la hora punta, con colas en las cajas y escaleras mecánicas abarrotadas.
 
-El horario es amplio. Actualmente abre de 9am–10pm de lunes a sábado, y los domingos cierra una hora antes, a las 9pm. Por eso resulta fácil acercarse después de una jornada de visitas, aunque una tarde de entre semana será más tranquila que un sábado por la tarde.
+El horario es amplio. Abre de 9am–10pm de lunes a sábado, y los domingos cierra una hora antes, a las 9pm. Por eso resulta fácil acercarse después de una jornada de visitas, aunque una tarde de entre semana será más tranquila que un sábado por la tarde.
 
 ## Cómo llegar y qué hay cerca
 

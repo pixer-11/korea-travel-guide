@@ -40,18 +40,18 @@ place:
 tags:
   - "cairo"
   - "hidden gem"
-quickAnswer: "The Gayer-Anderson Museum is a pair of joined Ottoman-era houses in Sayeda Zeinab, Cairo, built against the outer wall of the Mosque of Ibn Tulun. At the moment it opens 9am–5pm every day of the week, though museum hours shift, so check the gate or the official site. Allow about an hour, and pair it with Ibn Tulun next door."
+quickAnswer: The Gayer-Anderson Museum is a pair of joined Ottoman-era houses in Sayeda Zeinab, Cairo, built against the outer wall of the Mosque of Ibn Tulun. It opens 9am–5pm every day of the week, though museum hours shift, so check the gate or the official site. Allow about an hour, and pair it with Ibn Tulun next door.
 faq:
-  - q: "How do I get to the Gayer-Anderson Museum?"
-    a: "Take Metro Line 1 to Sayeda Zeinab, then walk about 15–20 minutes east. Or take a taxi to the Mosque of Ibn Tulun: the museum's entrance is on the mosque's outer wall."
-  - q: "How long should I spend there?"
-    a: "About an hour for the house and the roof terrace. Add another 30–45 minutes for the Mosque of Ibn Tulun next door."
-  - q: "What are the opening hours?"
-    a: "Right now it opens 9am–5pm every day. Museum hours change through the year and on holidays, so check the official site or the gate before you go."
-  - q: "Should I tip the guides inside?"
-    a: "Custodians often show visitors around and expect a small tip in cash. Carry small Egyptian pound notes, or politely say no if you'd rather go round alone."
-  - q: "What else is nearby?"
-    a: "The Mosque of Ibn Tulun shares a wall with the museum. The Sultan Hassan and Al-Rifa'i mosques and the Citadel are a short walk north-east."
+  - q: How do I get to the Gayer-Anderson Museum?
+    a: 'Take Metro Line 1 to Sayeda Zeinab, then walk about 15–20 minutes east. Or take a taxi to the Mosque of Ibn Tulun: the museum''s entrance is on the mosque''s outer wall.'
+  - q: How long should I spend there?
+    a: About an hour for the house and the roof terrace. Add another 30–45 minutes for the Mosque of Ibn Tulun next door.
+  - q: What are the opening hours?
+    a: It opens 9am–5pm every day. Museum hours change through the year and on holidays, so check the official site or the gate before you go.
+  - q: Should I tip the guides inside?
+    a: Custodians often show visitors around and expect a small tip in cash. Carry small Egyptian pound notes, or politely say no if you'd rather go round alone.
+  - q: What else is nearby?
+    a: The Mosque of Ibn Tulun shares a wall with the museum. The Sultan Hassan and Al-Rifa'i mosques and the Citadel are a short walk north-east.
 aiGenerated: true
 draft: false
 ---

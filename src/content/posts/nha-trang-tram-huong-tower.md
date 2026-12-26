@@ -60,18 +60,18 @@ place:
 tags:
   - "nha trang"
   - "viewpoint"
-quickAnswer: "Tram Huong Tower stands on the Tran Phu beachfront in central Nha Trang, rising from the 2/4 Square (Quảng trường 2 tháng 4) opposite the main city beach. It's currently listed as open 24 hours because it is a public square. Weekdays between 7am and 8am are the quietest window, while weekends from 4pm to 11pm are the busiest."
+quickAnswer: Tram Huong Tower stands on the Tran Phu beachfront in central Nha Trang, rising from the 2/4 Square (Quảng trường 2 tháng 4) opposite the main city beach. It's listed as open 24 hours because it is a public square. Weekdays between 7am and 8am are the quietest window, while weekends from 4pm to 11pm are the busiest.
 faq:
-  - q: "When is the quietest time to visit Tram Huong Tower?"
-    a: "Weekdays between 7am and 8am are typically the calmest. Avoid weekends from 4pm to 11pm, when the square is at its busiest."
-  - q: "Where exactly is Tram Huong Tower?"
-    a: "It stands in 2/4 Square (Quảng trường 2 tháng 4) on Trần Phú, the beachfront road in central Nha Trang, directly opposite the main city beach."
-  - q: "How do I get there from Cam Ranh Airport?"
-    a: "The airport is about 35 km south. A taxi or Grab takes roughly 45 minutes along the coast road. Search \"Tháp Trầm Hương\" in the app."
-  - q: "How long should I spend there?"
-    a: "20–40 minutes covers photos and a walk around the square. Add the beach, the night market or the Po Nagar Cham Towers to fill a morning or evening."
-  - q: "Can you go inside the tower?"
-    a: "Interior access has varied over the years, so ask at the base or at your hotel. Most visitors come to see and photograph the tower from the open square, which is currently listed as open 24 hours."
+  - q: When is the quietest time to visit Tram Huong Tower?
+    a: Weekdays between 7am and 8am are typically the calmest. Avoid weekends from 4pm to 11pm, when the square is at its busiest.
+  - q: Where exactly is Tram Huong Tower?
+    a: It stands in 2/4 Square (Quảng trường 2 tháng 4) on Trần Phú, the beachfront road in central Nha Trang, directly opposite the main city beach.
+  - q: How do I get there from Cam Ranh Airport?
+    a: The airport is about 35 km south. A taxi or Grab takes roughly 45 minutes along the coast road. Search "Tháp Trầm Hương" in the app.
+  - q: How long should I spend there?
+    a: 20–40 minutes covers photos and a walk around the square. Add the beach, the night market or the Po Nagar Cham Towers to fill a morning or evening.
+  - q: Can you go inside the tower?
+    a: Interior access has varied over the years, so ask at the base or at your hotel. Most visitors come to see and photograph the tower from the open square, which is listed as open 24 hours.
 aiGenerated: true
 draft: false
 ---
@@ -92,7 +92,7 @@ The address is simply Trần Phú at Quảng trường 2 tháng 4. Any driver in
 
 ## When to come, and when to stay away
 
-The square is currently listed as open 24 hours, so timing comes down to crowds and light. It's calmest between 7am and 8am on weekdays. The beach faces east, so early morning puts soft light on the petals with the bay glowing behind them, and you can frame shots without strangers in them.
+The square is listed as open 24 hours, so timing comes down to crowds and light. It's calmest between 7am and 8am on weekdays. The beach faces east, so early morning puts soft light on the petals with the bay glowing behind them, and you can frame shots without strangers in them.
 
 Try not to arrive between 4pm and 11pm at weekends; that's when the plaza fills. Families come out once the heat drops and vendors set up, and the tower gets lit after dark. If an evening view is the point, go on a weeknight instead.
 

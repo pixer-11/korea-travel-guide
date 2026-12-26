@@ -39,10 +39,10 @@ place:
 tags:
   - "tbilisi"
   - "Bridge of Peace"
-quickAnswer: "The Bridge of Peace in Tbilisi's Old Town is a steel-and-glass footbridge over the Mtkvari (Kura) River, linking the old Baratashvili and Erekle II side with Rike Park. Google currently lists it as open 24 hours, and there is no ticket. Go at dusk, when the LED lighting comes on, and plan on 20–30 minutes, or longer if you add the Narikala cable car from the Rike Park end."
+quickAnswer: The Bridge of Peace in Tbilisi's Old Town is a steel-and-glass footbridge over the Mtkvari (Kura) River, linking the old Baratashvili and Erekle II side with Rike Park. Google lists it as open 24 hours, and there is no ticket. Go at dusk, when the LED lighting comes on, and plan on 20–30 minutes, or longer if you add the Narikala cable car from the Rike Park end.
 faq:
   - q: Is the Bridge of Peace open at night?
-    a: Google currently lists the Bridge of Peace as open 24 hours every day. It's a public footbridge with no gate and no ticket. Evening is when most people come, because that's when the LED lighting runs.
+    a: Google lists the Bridge of Peace as open 24 hours every day. It's a public footbridge with no gate and no ticket. Evening is when most people come, because that's when the LED lighting runs.
   - q: What is the nearest metro station to the Bridge of Peace?
     a: Avlabari (Line 1) is about a 10-minute walk downhill through Rike Park to the eastern end. Liberty Square (Line 1) is about 10–15 minutes on foot to the Old Town end, via Pushkin Street and Erekle II Street.
   - q: What is the best time to see the Bridge of Peace?

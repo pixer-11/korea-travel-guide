@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: alice-springs-alice-springs-desert-park
-srcHash: '2e88f65bbfc5'
+srcHash: 'ae73fb4f00b8'
 title: 'Alice Springs Desert Park: guía de viaje (4.6★)'
 description: Al pie de los montes MacDonnell Occidentales y a unos 7 km al oeste del centro de Alice Springs, el Alice Springs Desert Park se encuentra en Larapinta Drive. Con una valoración de 4.6★ (1,935 reseñas), aquí encontrará qué opinan los visitantes, los horarios y consejos útiles.
-quickAnswer: El Alice Springs Desert Park se encuentra en Larapinta Drive, al pie de los montes MacDonnell Occidentales y a unos 7 km al oeste del centro de Alice Springs. Conviene reservar entre 3 y 4 horas para recorrer el circuito a pie por sus tres hábitats desérticos, visitar la Casa Nocturna y asistir a la exhibición de aves en vuelo libre. Lo ideal es llegar en torno a la hora de apertura, actualmente las 7:30am, para caminar antes de que apriete el calor.
+quickAnswer: El Alice Springs Desert Park se encuentra en Larapinta Drive, al pie de los montes MacDonnell Occidentales y a unos 7 km al oeste del centro de Alice Springs. Conviene reservar entre 3 y 4 horas para recorrer el circuito a pie por sus tres hábitats desérticos, visitar la Casa Nocturna y asistir a la exhibición de aves en vuelo libre. Lo ideal es llegar en torno a la hora de apertura, las 7:30am, para caminar antes de que apriete el calor.
 faq:
   - q: ¿A qué distancia del centro de Alice Springs está el Desert Park?
     a: A unos 7 km al oeste por Larapinta Drive. En coche se llega enseguida y, como junto a la carretera discurre un carril compartido asfaltado, muchos visitantes optan por ir en bicicleta desde el centro.
   - q: ¿Cuánto tiempo conviene dedicar al Alice Springs Desert Park?
     a: Entre 3 y 4 horas. Con ese tiempo se puede recorrer el circuito por los hábitats de ríos del desierto, campo de arena y bosque abierto, visitar la Casa Nocturna y asistir al menos a una exhibición.
   - q: ¿A qué hora abre el Alice Springs Desert Park?
-    a: Actualmente abre todos los días de 7:30am a 6pm. Como el horario puede variar según la temporada y en días festivos, es recomendable consultar la web oficial antes de ir.
+    a: Abre todos los días de 7:30am a 6pm. Como el horario puede variar según la temporada y en días festivos, es recomendable consultar la web oficial antes de ir.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: A primera hora de la mañana. Las aves se muestran más activas cuando hace fresco y el circuito apenas tiene sombra, de modo que llegar cerca de la apertura permite evitar lo peor del calor, sobre todo entre finales de la primavera y principios del otoño.
   - q: ¿Qué se puede ver cerca después de visitar el Desert Park?
@@ -42,7 +42,7 @@ El otro gran atractivo es la exhibición de aves rapaces en vuelo libre del Teat
 
 ## Cómo combatir el calor en Larapinta Drive
 
-Casi todo el paseo transcurre al descubierto. En la actualidad, el parque abre a las 7:30am y cierra a las 6pm todos los días de la semana. El horario puede variar a lo largo del año y en periodos festivos, por lo que conviene comprobar en la web oficial el de este mes.
+Casi todo el paseo transcurre al descubierto. El parque abre a las 7:30am y cierra a las 6pm todos los días de la semana. El horario puede variar a lo largo del año y en periodos festivos, por lo que conviene comprobar en la web oficial el de este mes.
 
 - **Vaya temprano:** las aves están más activas con el fresco de la mañana, y entre finales de la primavera y principios del otoño el sol de la tarde resulta implacable.
 - **Lleve agua y sombrero:** a pie, el circuito lleva un par de horas y entre un refugio y otro apenas hay sombra.

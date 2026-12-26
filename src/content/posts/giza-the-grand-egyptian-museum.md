@@ -64,38 +64,18 @@ place:
 tags:
   - giza
   - Grand Egyptian Museum
-quickAnswer: >-
-  The Grand Egyptian Museum sits on the Cairo–Alexandria Desert Road in Giza,
-  about 2 km from the Pyramids plateau. It currently opens 9am–6pm, staying open
-  until 9pm on Wednesdays and Saturdays. BestTime's forecast says the calmest
-  windows are 9am–11am, plus Saturday evening from 6pm–9pm, so avoid weekend
-  afternoons between 1pm and 5pm.
+quickAnswer: The Grand Egyptian Museum sits on the Cairo–Alexandria Desert Road in Giza, about 2 km from the Pyramids plateau. It opens 9am–6pm, staying open until 9pm on Wednesdays and Saturdays. BestTime's forecast says the calmest windows are 9am–11am, plus Saturday evening from 6pm–9pm, so avoid weekend afternoons between 1pm and 5pm.
 faq:
   - q: When is the quietest time to visit the Grand Egyptian Museum?
-    a: >-
-      BestTime's forecast shows 9am–11am as the calmest window every day. On
-      Wednesdays, 6pm–7pm is also quiet, and on Saturdays 6pm–9pm is quiet.
-      Avoid weekend afternoons between 1pm and 5pm, which are the busiest.
+    a: BestTime's forecast shows 9am–11am as the calmest window every day. On Wednesdays, 6pm–7pm is also quiet, and on Saturdays 6pm–9pm is quiet. Avoid weekend afternoons between 1pm and 5pm, which are the busiest.
   - q: What are the opening hours?
-    a: >-
-      At the moment the museum opens 9am–6pm, and until 9pm on Wednesdays and
-      Saturdays. Hours can change by season and around holidays, so check the
-      official website before you go.
+    a: The museum opens 9am–6pm, and until 9pm on Wednesdays and Saturdays. Hours can change by season and around holidays, so check the official website before you go.
   - q: How do I get to the Grand Egyptian Museum?
-    a: >-
-      It's on the Cairo–Alexandria Desert Road in Giza, about 2 km from the
-      Pyramids plateau. Taxis and ride-hailing apps like Uber and Careem are the
-      simplest options from central Cairo. Allow extra time for traffic.
+    a: It's on the Cairo–Alexandria Desert Road in Giza, about 2 km from the Pyramids plateau. Taxis and ride-hailing apps like Uber and Careem are the simplest options from central Cairo. Allow extra time for traffic.
   - q: How long should I spend there?
-    a: >-
-      Allow at least half a day. If you want to see the Tutankhamun galleries,
-      the Grand Staircase and several of the period galleries properly, a full
-      day isn't too much.
+    a: Allow at least half a day. If you want to see the Tutankhamun galleries, the Grand Staircase and several of the period galleries properly, a full day isn't too much.
   - q: Can I visit the pyramids on the same day?
-    a: >-
-      Yes. The plateau is a short drive away. Visit the pyramids early while
-      it's cooler, then spend the afternoon or a Wednesday or Saturday evening
-      at the museum.
+    a: Yes. The plateau is a short drive away. Visit the pyramids early while it's cooler, then spend the afternoon or a Wednesday or Saturday evening at the museum.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -140,7 +120,7 @@ Plan on at least half a day. A full day isn't excessive, especially if you stop 
 
 ## Wednesday and Saturday nights
 
-The museum's timing quirk is worth planning around. At the moment it opens 9am–6pm most days, but on Wednesdays and Saturdays it stays open until 9pm. Museum hours shift through the year and around holidays, so check the official site for this month's schedule.
+The museum's timing quirk is worth planning around. It opens 9am–6pm most days, but on Wednesdays and Saturdays it stays open until 9pm. Museum hours shift through the year and around holidays, so check the official site for this month's schedule.
 
 Those late nights are when the place breathes. BestTime's forecast shows Saturday evening, 6pm–9pm, as one of the quietest stretches of the week. On Wednesdays, 6pm–7pm is calm as well.
 

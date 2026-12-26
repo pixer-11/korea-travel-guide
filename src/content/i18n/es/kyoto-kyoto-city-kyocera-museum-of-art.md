@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kyoto-kyoto-city-kyocera-museum-of-art
-srcHash: 'e0a4e2847a43'
+srcHash: '592ab5a7ee08'
 title: 'Museo de Arte KYOCERA de la Ciudad de Kioto: guía de viaje (4.4★)'
 description: En el parque Okazaki, dentro del distrito de Sakyo, el Museo de Arte KYOCERA de la Ciudad de Kioto se alza frente al gigantesco torii bermellón del Santuario Heian, a unos 10 minutos a pie de la estación de Higashiyama (línea Tozai). Con una valoración de 4.4★ (7,570 reseñas), le contamos qué opinan los visitantes, además de horarios y consejos.
-quickAnswer: En el parque Okazaki, dentro del distrito de Sakyo, el Museo de Arte KYOCERA de la Ciudad de Kioto se alza frente al gigantesco torii bermellón del Santuario Heian. Desde la estación de Higashiyama, en la línea Tozai, se llega en unos 10 minutos a pie. Actualmente abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Como los fines de semana la mayor afluencia se concentra entre las 11:00 y las 17:00, conviene llegar a las 10:00, justo a la hora de apertura.
+quickAnswer: En el parque Okazaki, dentro del distrito de Sakyo, el Museo de Arte KYOCERA de la Ciudad de Kioto se alza frente al gigantesco torii bermellón del Santuario Heian. Desde la estación de Higashiyama, en la línea Tozai, se llega en unos 10 minutos a pie. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Como los fines de semana la mayor afluencia se concentra entre las 11:00 y las 17:00, conviene llegar a las 10:00, justo a la hora de apertura.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Arte KYOCERA de la Ciudad de Kioto?
     a: Los fines de semana la mayor afluencia suele concentrarse entre las 11:00 y las 17:00, así que, si va en sábado o domingo, procure llegar a las 10:00, a la hora de apertura. Si su agenda lo permite, es preferible ir un día laborable (de martes a viernes).
   - q: ¿Cómo se llega desde la estación de Kioto?
     a: Tome la línea Karasuma hasta Karasuma Oike y haga transbordo a la línea Tozai hasta la estación de Higashiyama. Salga por la salida 1 y camine hacia el norte durante unos 8–10 minutos. También hay autobuses urbanos que paran en Okazaki Kōen Bijutsukan/Heian Jingū-mae, justo al lado del museo.
   - q: ¿Abre el museo los lunes?
-    a: Actualmente figura como cerrado los lunes y abierto de martes a domingo, de 10:00 a 18:00. Como ocurre en muchos museos japoneses, puede abrir cuando el lunes es festivo y cerrar al día siguiente, por lo que conviene consultar el calendario oficial.
+    a: Figura como cerrado los lunes y abierto de martes a domingo, de 10:00 a 18:00. Como ocurre en muchos museos japoneses, puede abrir cuando el lunes es festivo y cerrar al día siguiente, por lo que conviene consultar el calendario oficial.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 1.5 y 2 horas para una gran exposición temporal más las salas de la colección. Si quiere ver dos muestras, resérvese media jornada.
   - q: ¿Qué más hay en los alrededores?
@@ -52,7 +52,7 @@ Estas son las estrategias que mejor funcionan:
 
 - Si va en sábado o domingo, llegue a las 10:00, en cuanto abren: la primera hora es la más tranquila del fin de semana.
 - Si puede, elija un día laborable. De martes a viernes se mantiene el mismo horario, de 10:00 a 18:00.
-- Tenga presente el lunes, que actualmente figura como día de cierre. Los museos japoneses suelen abrir cuando el lunes es festivo y cerrar al día siguiente, así que consulte el calendario oficial antes de un puente.
+- Tenga presente el lunes, que figura como día de cierre. Los museos japoneses suelen abrir cuando el lunes es festivo y cerrar al día siguiente, así que consulte el calendario oficial antes de un puente.
 
 Con algunas exposiciones, y también en torno al Año Nuevo, el horario cambia, por lo que conviene confirmarlo en la web del museo para el mes de su viaje. Calcule entre 1.5 y 2 horas para una gran exposición junto con las salas de la colección. Si piensa ver una segunda muestra, resérvese media jornada.
 

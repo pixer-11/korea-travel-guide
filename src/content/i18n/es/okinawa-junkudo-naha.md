@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: okinawa-junkudo-naha
-srcHash: '5118bee7f644'
+srcHash: 'cba2d2726fa5'
 title: 'JUNKUDO Naha: guía de viaje de Okinawa (4.4★)'
 description: En pleno Kokusai-dori, en el barrio de Makishi (Naha), JUNKUDO Naha ocupa desde el sótano 1 hasta la 3.ª planta del edificio D-NAHA, a pocos pasos de la estación de Makishi del monorraíl Yui Rail. Con 4.4★ (3,545 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
-quickAnswer: En pleno Kokusai-dori, en el barrio de Makishi (Naha), se encuentra JUNKUDO Naha, una gran librería que se reparte entre el sótano 1 y la 3.ª planta del edificio D-NAHA. Queda a un breve paseo de la estación de Makishi, en el monorraíl Yui Rail. Actualmente abre todos los días de la semana de 10am–9pm, de modo que resulta muy cómodo pasarse al caer la tarde o refugiarse en ella del calor y la lluvia. Merece la pena por sus libros sobre Okinawa, sus mapas y su papelería japonesa; conviene reservarle una hora.
+quickAnswer: En pleno Kokusai-dori, en el barrio de Makishi (Naha), se encuentra JUNKUDO Naha, una gran librería que se reparte entre el sótano 1 y la 3.ª planta del edificio D-NAHA. Queda a un breve paseo de la estación de Makishi, en el monorraíl Yui Rail. Abre todos los días de la semana de 10am–9pm, de modo que resulta muy cómodo pasarse al caer la tarde o refugiarse en ella del calor y la lluvia. Merece la pena por sus libros sobre Okinawa, sus mapas y su papelería japonesa; conviene reservarle una hora.
 faq:
   - q: ¿Cómo se llega a JUNKUDO Naha?
     a: Hay que tomar el monorraíl Yui Rail hasta la estación de Makishi y caminar desde allí hasta el edificio D-NAHA, situado en Makishi 1-chome, junto a Kokusai-dori. La librería ocupa desde el sótano 1 hasta la 3.ª planta. El monorraíl llega directamente desde el aeropuerto de Naha.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días, de lunes a domingo, de 10am–9pm. En torno a los días festivos el horario puede variar, así que conviene comprobarlo si piensa ir tarde.
+    a: Abre todos los días, de lunes a domingo, de 10am–9pm. En torno a los días festivos el horario puede variar, así que conviene comprobarlo si piensa ir tarde.
   - q: ¿Hay libros en inglés o sobre Okinawa?
     a: 'Casi todo el fondo está en japonés, pero lo más interesante es la sección dedicada a Okinawa: historia del reino de Ryukyu, historia de la guerra, cocina local, guías de las islas y libros de fotografía. Los mapas, los libros de arte y el manga se disfrutan sin necesidad de leer japonés.'
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -71,7 +71,7 @@ Si viene cargado con bolsas del mercado, es posible que el personal le pida que 
 
 ## Cómo encajarla en un día por Kokusai-dori
 
-Actualmente la librería abre todos los días, domingos incluidos, de 10am–9pm. Es un horario que se adapta a casi cualquier plan:
+La librería abre todos los días, domingos incluidos, de 10am–9pm. Es un horario que se adapta a casi cualquier plan:
 
 - **Tarde de lluvia o de mucho calor:** pase una hora a cubierto antes de volver a las galerías.
 - **Noche:** acérquese después de cenar, cuando la mayoría de las visitas turísticas ya han terminado pero las estanterías siguen abiertas.

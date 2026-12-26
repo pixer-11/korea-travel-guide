@@ -41,18 +41,18 @@ place:
 tags:
   - "guanajuato"
   - "historic site"
-quickAnswer: "The Basílica Colegiata de Nuestra Señora de Guanajuato stands on Plaza de la Paz in the Zona Centro of Guanajuato city, at C. Ponciano Aguilar 7, and is easy to reach on foot from Jardín de la Unión. At the moment it opens 9:30am–4pm Monday to Friday and 9:30am–12:30pm on Saturday, and Google shows Sunday as closed. Allow 20–40 minutes inside, and come for the wooden Virgin on the main altar, a statue believed to date from the 8th century."
+quickAnswer: The Basílica Colegiata de Nuestra Señora de Guanajuato stands on Plaza de la Paz in the Zona Centro of Guanajuato city, at C. Ponciano Aguilar 7, and is easy to reach on foot from Jardín de la Unión. It opens 9:30am–4pm Monday to Friday and 9:30am–12:30pm on Saturday, and Google shows Sunday as closed. Allow 20–40 minutes inside, and come for the wooden Virgin on the main altar, a statue believed to date from the 8th century.
 faq:
-  - q: "Where exactly is the Basílica Colegiata de Nuestra Señora de Guanajuato?"
-    a: "It is at C. Ponciano Aguilar 7, on the north side of Plaza de la Paz in Guanajuato's Zona Centro. That's a few minutes' walk west of Jardín de la Unión and Teatro Juárez along Avenida Juárez."
-  - q: "What are the opening hours?"
-    a: "At the moment Google lists 9:30am–4pm Monday to Friday and 9:30am–12:30pm on Saturday, with Sunday shown as closed. Mass times and feast days can change this, so check locally before you go."
-  - q: "How long should I spend inside?"
-    a: "Allow about 20–40 minutes. That covers walking the nave, seeing the 8th-century Virgin on the high altar up close and looking at the side altars. Stay longer if a service is on."
-  - q: "Is there a dress code?"
-    a: "It's a working church. Cover your shoulders, skip beachwear, and men usually take off their hats. Keep quiet and stay at the back during Mass."
-  - q: "What else is nearby?"
-    a: "Teatro Juárez, Jardín de la Unión, the steps of the Universidad de Guanajuato, the Templo de la Compañía de Jesús and the Callejón del Beso are all a short walk from Plaza de la Paz."
+  - q: Where exactly is the Basílica Colegiata de Nuestra Señora de Guanajuato?
+    a: It is at C. Ponciano Aguilar 7, on the north side of Plaza de la Paz in Guanajuato's Zona Centro. That's a few minutes' walk west of Jardín de la Unión and Teatro Juárez along Avenida Juárez.
+  - q: What are the opening hours?
+    a: Google lists 9:30am–4pm Monday to Friday and 9:30am–12:30pm on Saturday, with Sunday shown as closed. Mass times and feast days can change this, so check locally before you go.
+  - q: How long should I spend inside?
+    a: Allow about 20–40 minutes. That covers walking the nave, seeing the 8th-century Virgin on the high altar up close and looking at the side altars. Stay longer if a service is on.
+  - q: Is there a dress code?
+    a: It's a working church. Cover your shoulders, skip beachwear, and men usually take off their hats. Keep quiet and stay at the back during Mass.
+  - q: What else is nearby?
+    a: Teatro Juárez, Jardín de la Unión, the steps of the Universidad de Guanajuato, the Templo de la Compañía de Jesús and the Callejón del Beso are all a short walk from Plaza de la Paz.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -94,7 +94,7 @@ The street address is C. Ponciano Aguilar 7. If a map app tries to send you into
 
 ## Timing around a short weekday window
 
-The posted hours are short, so plan around them. At the moment the doors open at 9:30am. They close at 4pm Monday to Friday and at 12:30pm on Saturday. Google currently lists Sunday as closed, which is unusual for a parish church. Don't plan a Sunday visit without checking first.
+The posted hours are short, so plan around them. The doors open at 9:30am. They close at 4pm Monday to Friday and at 12:30pm on Saturday. Google lists Sunday as closed, which is unusual for a parish church. Don't plan a Sunday visit without checking first.
 
 Mass times and feast days can change what is open and when, so check with the basilica or the local tourist office before you build a day around it. A weekday morning gives you the most room. You won't be up against a closing time, and you can carry on to the museums nearby, which keep their own hours.
 

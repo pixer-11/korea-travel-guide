@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: akhaltsikhe-old-rabati
-srcHash: '83fbbb0287ec'
+srcHash: '78461a245848'
 title: 'Old Rabati: guía de viaje de Ajaltsije (4.7★)'
 description: Old Rabati es un restaurante situado en Tsikhisdziri 6, en el barrio de Rabati de Ajaltsije (Akhaltsikhe), en la calle que bordea el pie de la fortaleza de Rabati. Con 4.7★ (636 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: En el barrio de Rabati de Ajaltsije (Akhaltsikhe), en Tsikhisdziri 6, se encuentra el restaurante Old Rabati, en plena calle que recorre el pie de la fortaleza de Rabati. Actualmente abre todos los días de 8am a medianoche, de modo que puede comer allí antes o después de visitar el castillo. Lo ideal es combinarlo con un paseo por la fortaleza. Para conocer los platos disponibles y los precios vigentes, consulte la carta en el propio local.
+quickAnswer: En el barrio de Rabati de Ajaltsije (Akhaltsikhe), en Tsikhisdziri 6, se encuentra el restaurante Old Rabati, en plena calle que recorre el pie de la fortaleza de Rabati. Abre todos los días de 8am a medianoche, de modo que puede comer allí antes o después de visitar el castillo. Lo ideal es combinarlo con un paseo por la fortaleza. Para conocer los platos disponibles y los precios vigentes, consulte la carta en el propio local.
 faq:
   - q: ¿Dónde se encuentra exactamente Old Rabati en Ajaltsije?
     a: En Tsikhisdziri 6, en el barrio de Rabati, en la calle que recorre el pie de la fortaleza de Rabati. Se puede llegar a pie desde la entrada del castillo.
   - q: ¿Cuál es el horario de Old Rabati?
-    a: Actualmente abre de 8am a medianoche todos los días de la semana. Como el horario puede cambiar, consulte la información actualizada antes de ir a última hora.
+    a: Abre de 8am a medianoche todos los días de la semana. Como el horario puede cambiar, consulte la información actualizada antes de ir a última hora.
   - q: ¿Cuánto tiempo conviene reservar para el castillo de Rabati y una comida?
     a: Calcule entre dos y tres horas para el recinto del castillo y el Museo de Historia de Samtskhe-Javakheti, y después una comida larga. En Georgia se come sin prisas y compartiendo platos, por lo que una cena puede durar fácilmente dos horas.
   - q: ¿Cómo se llega a Ajaltsije desde Tiflis o Borjomi?
@@ -40,7 +40,7 @@ El castillo fue objeto de una restauración profunda cuyo resultado divide a los
 
 ## Cena al pie de Tsikhisdziri
 
-Es aquí donde el amplio horario de Old Rabati marca la diferencia. Actualmente abre todos los días de la semana desde las 8am hasta medianoche, lo que le permite organizarse a su propio ritmo.
+Es aquí donde el amplio horario de Old Rabati marca la diferencia. Abre todos los días de la semana desde las 8am hasta medianoche, lo que le permite organizarse a su propio ritmo.
 
 El recinto del castillo y el museo tienen horarios propios, que varían según la temporada. Antes de planificar la jornada en función de una hora de cierre concreta, consulte la información oficial del castillo. Aunque abandone las murallas tarde en una larga tarde de verano, el horario del restaurante le garantiza que no se quedará sin cenar.
 

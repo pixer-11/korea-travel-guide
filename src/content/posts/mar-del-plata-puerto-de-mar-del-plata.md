@@ -148,7 +148,7 @@ Driving is possible, but parking near the restaurants fills fast on summer weeke
 
 ## Through the day and through the year
 
-Google currently lists the port area as open 24 hours, and the wharf is a public space. The restaurants, shops and harbour boat operators keep their own hours, so check the ones you want before planning around them.
+Google lists the port area as open 24 hours, and the wharf is a public space. The restaurants, shops and harbour boat operators keep their own hours, so check the ones you want before planning around them.
 
 Mornings are the best time for watching the boats and the working dock. You will see the fishing side of the port before the lunch trade takes over. Late afternoon light on the yellow hulls is the photographers' favourite, and that is a good time to see the sea lions before an early dinner.
 

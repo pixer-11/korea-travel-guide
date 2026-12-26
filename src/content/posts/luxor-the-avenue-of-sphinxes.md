@@ -47,37 +47,18 @@ place:
 tags:
   - luxor
   - park
-quickAnswer: >-
-  The Avenue of Sphinxes in Luxor runs roughly 2.7 km across the East Bank,
-  linking Karnak Temple in the north with Luxor Temple on the Nile Corniche. It
-  is currently listed as open 6:00 AM to 5:00 PM, so walk it early, before the
-  heat builds. Allow about an hour on foot, or combine it with a visit to either
-  temple.
+quickAnswer: The Avenue of Sphinxes in Luxor runs roughly 2.7 km across the East Bank, linking Karnak Temple in the north with Luxor Temple on the Nile Corniche. It is listed as open 6:00 AM to 5:00 PM, so walk it early, before the heat builds. Allow about an hour on foot, or combine it with a visit to either temple.
 faq:
   - q: How long is the Avenue of Sphinxes and how long does it take to walk?
-    a: >-
-      It runs about 2.7 km between Karnak Temple and Luxor Temple. Walking the
-      full length takes roughly 40–60 minutes, longer with photo stops.
+    a: It runs about 2.7 km between Karnak Temple and Luxor Temple. Walking the full length takes roughly 40–60 minutes, longer with photo stops.
   - q: What are the opening hours?
-    a: >-
-      Google currently lists 6:00 AM to 5:00 PM every day. Egyptian heritage
-      sites adjust their hours by season, so check at the ticket office before
-      you go.
+    a: Google lists 6:00 AM to 5:00 PM every day. Egyptian heritage sites adjust their hours by season, so check at the ticket office before you go.
   - q: Which end should I start from?
-    a: >-
-      Start at Luxor Temple on the Corniche for the best-preserved human-headed
-      sphinxes. Walk north to finish at the ram-headed sphinxes outside Karnak,
-      then go into Karnak itself.
+    a: Start at Luxor Temple on the Corniche for the best-preserved human-headed sphinxes. Walk north to finish at the ram-headed sphinxes outside Karnak, then go into Karnak itself.
   - q: When is the best time of day to walk it?
-    a: >-
-      Go right after the 6:00 AM opening. There is almost no shade along the
-      route, and by midday the heat makes the walk hard going for much of the
-      year.
+    a: Go right after the 6:00 AM opening. There is almost no shade along the route, and by midday the heat makes the walk hard going for much of the year.
   - q: What else is nearby?
-    a: >-
-      Karnak Temple sits at the northern end and Luxor Temple at the southern
-      end. The ferry landing for the West Bank, where you'll find the Valley of
-      the Kings, is a short walk from Luxor Temple.
+    a: Karnak Temple sits at the northern end and Luxor Temple at the southern end. The ferry landing for the West Bank, where you'll find the Valley of the Kings, is a short walk from Luxor Temple.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

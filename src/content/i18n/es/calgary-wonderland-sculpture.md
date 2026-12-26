@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: calgary-wonderland-sculpture
-srcHash: 'f575a36c0dc6'
+srcHash: 'b4e41f91c216'
 title: 'Escultura Wonderland: guía de viaje de Calgary (4.6★)'
 description: Frente a la torre The Bow, en 110 6 Ave SE, en pleno centro de Calgary, se alza la escultura Wonderland. Con una valoración de 4.6★ (1,321 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: La escultura Wonderland se encuentra en la plaza de la torre The Bow, en 110 6 Ave SE, en el centro de Calgary. Esta cabeza de niña de 12 metros, obra de Jaume Plensa, está hecha de malla de alambre y se expone al aire libre. Actualmente figura como abierta las 24 horas, y no hay vallas ni entradas. Los fines de semana, la franja más tranquila es de 7am–11am, mientras que entre las 4pm–11pm se concentra la mayor afluencia.
+quickAnswer: La escultura Wonderland se encuentra en la plaza de la torre The Bow, en 110 6 Ave SE, en el centro de Calgary. Esta cabeza de niña de 12 metros, obra de Jaume Plensa, está hecha de malla de alambre y se expone al aire libre. Figura como abierta las 24 horas, y no hay vallas ni entradas. Los fines de semana, la franja más tranquila es de 7am–11am, mientras que entre las 4pm–11pm se concentra la mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la escultura Wonderland?
     a: Los fines de semana, la franja más tranquila es de 7am–11am. Le conviene evitar la llegada entre las 4pm y las 11pm de esos mismos días, porque es cuando la plaza está más concurrida y se forman colas para fotografiarse dentro de la cabeza. No se dispone de previsión para los días laborables.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Wonderland?
     a: Por lo general bastan entre 15 y 30 minutos para rodearla, entrar en ella y hacer fotos. Puede combinar la visita con Stephen Avenue, la Calgary Tower o el barrio chino, ya que todos quedan a poca distancia a pie.
   - q: ¿Se puede visitar Wonderland de noche?
-    a: Al tratarse de una escultura al aire libre en una plaza pública, actualmente figura como abierta las 24 horas. Las tardes y noches de fin de semana son el momento de mayor afluencia. Si busca tranquilidad, acuda temprano un sábado o un domingo por la mañana.
+    a: Al tratarse de una escultura al aire libre en una plaza pública, figura como abierta las 24 horas. Las tardes y noches de fin de semana son el momento de mayor afluencia. Si busca tranquilidad, acuda temprano un sábado o un domingo por la mañana.
 ---
 
 ## Un rostro hecho de aire
@@ -46,7 +46,7 @@ Como la cabeza es casi toda aire, dentro apenas cambia el sonido. Aun así, uno 
 
 ## La luz, la nieve y la hora elegida
 
-La plaza está al aire libre y actualmente figura como abierta las 24 horas, de modo que usted decide cuándo ir. Cada momento del día se presta a un tipo de visita distinto.
+La plaza está al aire libre y figura como abierta las 24 horas, de modo que usted decide cuándo ir. Cada momento del día se presta a un tipo de visita distinto.
 
 - **Por la mañana:** el sol bajo proyecta la sombra de la malla sobre el pavimento. Los fines de semana, la franja de 7am–11am es la más tranquila, y es posible que tenga el interior de la cabeza para usted solo.
 - **De última hora de la tarde a la noche:** los fines de semana, entre las 4pm–11pm se registra la mayor afluencia. Cuente con encontrar colas de gente esperando su turno para entrar en el encuadre.

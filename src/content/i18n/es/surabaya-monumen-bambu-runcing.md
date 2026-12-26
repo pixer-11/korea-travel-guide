@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: surabaya-monumen-bambu-runcing
-srcHash: '30c6a3dc09b1'
+srcHash: '62f110728458'
 title: 'Monumen Bambu Runcing: guía de viaje de Surabaya (4.7★)'
 description: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. 4.7★ (6,195 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. Según la información actual, el recinto abre las 24 horas y la entrada es libre. Bastan 20–30 minutos, a primera hora de la mañana o a última de la tarde, cuando el calor da tregua. Si lo combina con el Tugu Pahlawan y el Museo 10 de Noviembre, tendrá media jornada dedicada a la historia de la independencia en Surabaya.'
+quickAnswer: 'En la calle Jalan Panglima Sudirman, en pleno distrito de Genteng, en el centro de Surabaya, se alza el Monumen Bambu Runcing: un grupo de enormes lanzas de bambú en hormigón rodeadas por una fuente y parterres de flores. Según la información publicada, el recinto abre las 24 horas y la entrada es libre. Bastan 20–30 minutos, a primera hora de la mañana o a última de la tarde, cuando el calor da tregua. Si lo combina con el Tugu Pahlawan y el Museo 10 de Noviembre, tendrá media jornada dedicada a la historia de la independencia en Surabaya.'
 faq:
   - q: ¿Dónde se encuentra exactamente el Monumen Bambu Runcing?
     a: Ocupa una isleta ajardinada en mitad de la calle Jalan Panglima Sudirman, en el barrio de Embong Kaliasin, distrito de Genteng, en el centro de Surabaya. Para pedir un Grab o un Gojek, conviene fijar el punto de recogida en Jalan Panglima Sudirman, junto al monumento.
   - q: ¿Cuál es el mejor momento para visitarlo?
-    a: Google indica actualmente que el recinto abre las 24 horas, aunque es recomendable comprobarlo antes de ir. Las horas más agradables son las primeras de la mañana y las últimas de la tarde, ya que la isleta apenas tiene sombra y a mediodía el calor de Surabaya aprieta. En torno al 10 de noviembre (Día de los Héroes), los actos conmemorativos pueden alterar el tráfico y el acceso.
+    a: Google indica que el recinto abre las 24 horas, aunque es recomendable comprobarlo antes de ir. Las horas más agradables son las primeras de la mañana y las últimas de la tarde, ya que la isleta apenas tiene sombra y a mediodía el calor de Surabaya aprieta. En torno al 10 de noviembre (Día de los Héroes), los actos conmemorativos pueden alterar el tráfico y el acceso.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Con unos 20–30 minutos basta para rodear las lanzas, ver la fuente y hacer fotografías. Si piensa combinar la visita con el Tugu Pahlawan y el Museo 10 de Noviembre, reserve más tiempo.
   - q: ¿Qué representa el monumento?

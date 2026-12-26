@@ -63,12 +63,7 @@ place:
 tags:
   - montreal
   - Jean-Talon Market
-quickAnswer: >-
-  Jean Talon Market is Montreal's big open-air farmers' market in Little Italy,
-  a few minutes' walk from De Castelnau metro station (Blue Line). Go on a
-  weekday between 8am and 11am, or 8am–9am at weekends, and stay away after 11am
-  on Saturdays and Sundays, when the aisles stay packed until closing. Right now
-  it opens 8am–6pm Monday to Saturday and 8am–5pm on Sunday.
+quickAnswer: Jean Talon Market is Montreal's big open-air farmers' market in Little Italy, a few minutes' walk from De Castelnau metro station (Blue Line). Go on a weekday between 8am and 11am, or 8am–9am at weekends, and stay away after 11am on Saturdays and Sundays, when the aisles stay packed until closing. It opens 8am–6pm Monday to Saturday and 8am–5pm on Sunday.
 faq:
   - q: When is the quietest time to visit Jean Talon Market?
     a: >-
@@ -121,7 +116,7 @@ For a full look at the stalls, plan on 1–2 hours. Add another hour if you're e
 
 The crowd figures are clear. Weekdays are calmest from 8am to 11am. At weekends the quiet window is just 8am–9am. From 11am to 6pm on Saturdays and Sundays the aisles are shoulder to shoulder and the strollers barely move, so a late-morning weekend visit is the one to avoid.
 
-At the moment it opens at 8am every day. It closes at 6pm Monday to Saturday and an hour earlier on Sunday, at 5pm. Market hours can shift through the year, so check the official site before an evening visit. Turning up at opening also means you get the best of the berries and pastries before they sell out.
+It opens at 8am every day. It closes at 6pm Monday to Saturday and an hour earlier on Sunday, at 5pm. Market hours can shift through the year, so check the official site before an evening visit. Turning up at opening also means you get the best of the berries and pastries before they sell out.
 
 ## Shopping the stalls properly
 

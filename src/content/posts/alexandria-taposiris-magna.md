@@ -98,7 +98,7 @@ There's no useful public transport, so you'll need a car. The usual route is wes
 - **Pairing:** the beach resorts of the North Coast begin just west of here. Borg El Arab Airport is also close, which makes this a good stop on your way in or out.
 - **Time on site:** 1.5–2 hours covers the temple and the tower without rushing.
 
-Google currently lists the site as open 24 hours. In practice the guards and the ticket window keep daytime schedules, so check locally before you plan anything outside daylight.
+Google lists the site as open 24 hours. In practice the guards and the ticket window keep daytime schedules, so check locally before you plan anything outside daylight.
 
 ## Walking the walls at Abusir
 

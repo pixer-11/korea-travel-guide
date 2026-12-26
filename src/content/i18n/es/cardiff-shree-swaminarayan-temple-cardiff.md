@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cardiff-shree-swaminarayan-temple-cardiff
-srcHash: '71a7c45c8f80'
+srcHash: 'afcaf9150839'
 title: 'Templo Shree Swaminarayan: guía de viaje de Cardiff (4.7★)'
 description: En el número 4 de Merches Place, en la zona de Grangetown y Riverside, a poca distancia a pie al sur de la estación de Cardiff Central, se encuentra el templo Shree Swaminarayan de Cardiff. Con 4.7★ (233 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y qué conviene saber.
-quickAnswer: 'El templo Shree Swaminarayan de Cardiff está en el número 4 de Merches Place, en la zona de Grangetown y Riverside, a un corto paseo al sur de la estación de Cardiff Central. Abre en dos franjas: actualmente, todas las mañanas de 6:30 a 9:00am, y por la tarde de 4:00 a 7:00pm entre semana y de 4:00 a 6:45pm los fines de semana. Procure llegar dentro de uno de esos horarios, descálcese en la entrada y reserve entre 30 y 45 minutos para la visita.'
+quickAnswer: 'El templo Shree Swaminarayan de Cardiff está en el número 4 de Merches Place, en la zona de Grangetown y Riverside, a un corto paseo al sur de la estación de Cardiff Central. Abre en dos franjas: todas las mañanas de 6:30 a 9:00am, y por la tarde de 4:00 a 7:00pm entre semana y de 4:00 a 6:45pm los fines de semana. Procure llegar dentro de uno de esos horarios, descálcese en la entrada y reserve entre 30 y 45 minutos para la visita.'
 faq:
   - q: ¿Cuál es el horario del templo Shree Swaminarayan de Cardiff?
-    a: 'Por ahora abre todos los días de 6:30 a 9:00am y vuelve a abrir por la tarde: de 4:00 a 7:00pm de lunes a viernes y de 4:00 a 6:45pm los sábados y domingos. Entre las 9am y las 4pm permanece cerrado. Como los horarios pueden variar en época de festividades, conviene consultar los avisos del templo antes de ir.'
+    a: 'Abre todos los días de 6:30 a 9:00am y vuelve a abrir por la tarde: de 4:00 a 7:00pm de lunes a viernes y de 4:00 a 6:45pm los sábados y domingos. Entre las 9am y las 4pm permanece cerrado. Como los horarios pueden variar en época de festividades, conviene consultar los avisos del templo antes de ir.'
   - q: ¿Cómo se llega al templo desde Cardiff Central?
     a: Se tarda entre 10 y 15 minutos a pie desde Cardiff Central, en dirección suroeste, hacia Penarth Road y Clare Road. Busque la dirección 4 Merches Place, CF11 6RD. También puede ir desde la estación de Grangetown o en alguno de los autobuses que circulan por Penarth Road.
   - q: ¿Cómo debo vestirme y comportarme?
@@ -28,7 +28,7 @@ Para el visitante, esa discreción es una ventaja. Recibe muchísima menos gente
 
 Lo primero que hay que tener en cuenta es el horario. El templo no abre durante todo el día, sino dos veces, y cierra en el intervalo. Es una pauta habitual en los templos swaminarayan, donde la jornada se organiza según el ritmo del culto a las deidades.
 
-Por ahora, el horario es el siguiente:
+El horario es el siguiente:
 
 - **Todas las mañanas:** de 6:30 a 9:00am
 - **Tardes de lunes a viernes:** de 4:00 a 7:00pm

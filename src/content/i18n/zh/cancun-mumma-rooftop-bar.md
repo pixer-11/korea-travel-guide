@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: cancun-mumma-rooftop-bar
-srcHash: 'd76717b1e990'
+srcHash: 'bece505d4b9d'
 title: MUMMA Rooftop Bar：坎昆旅行指南（4.6★）
 description: MUMMA Rooftop Bar位于坎昆市中心（El Centro）Avenida Carlos Nader街上Nomads Hotel, Hostel & Rooftop Pool的三楼，是一家价位中等的屋顶酒吧兼烧烤餐厅，离酒店区相当远。评分4.6★（1,250条评价），本文汇总游客评价、营业时间和实用贴士。
-quickAnswer: MUMMA Rooftop Bar是一家价位中等的屋顶酒吧兼烧烤餐厅，开在坎昆市中心（El Centro）Avenida Carlos Nader街上Nomads Hotel, Hostel & Rooftop Pool的三楼，离酒店区相当远。周末上午11点至下午5点最清静，晚上8点至11点人最多。目前周日至周三营业到凌晨2点，周四至周六营业到凌晨3点。
+quickAnswer: MUMMA Rooftop Bar是一家价位中等的屋顶酒吧兼烧烤餐厅，开在坎昆市中心（El Centro）Avenida Carlos Nader街上Nomads Hotel, Hostel & Rooftop Pool的三楼，离酒店区相当远。周末上午11点至下午5点最清静，晚上8点至11点人最多。周日至周三营业到凌晨2点，周四至周六营业到凌晨3点。
 faq:
   - q: MUMMA Rooftop Bar在坎昆的具体位置是哪里？
     a: 酒吧位于Nomads Hotel, Hostel & Rooftop Pool的三楼（Piso 3），地址是Av Carlos Nader 27, SM 2A，在坎昆市中心（El Centro），不在酒店区。打车时跟司机说“Nomads, Carlos Nader, SM 2A”即可。
   - q: 什么时候去人最少？
     a: 周末一般在上午11点至下午5点之间最清静。周末晚上8点至11点最热闹，想轻松找到座位的话，最好避开这个时段。
   - q: 营业到几点？
-    a: 目前每天上午11点开门，周日至周三凌晨2点打烊，周四至周六凌晨3点打烊。营业时间可能调整，深夜前往前请先在Google Maps上确认。
+    a: 每天上午11点开门，周日至周三凌晨2点打烊，周四至周六凌晨3点打烊。营业时间可能调整，深夜前往前请先在Google Maps上确认。
   - q: 从酒店区怎么过去？
     a: 可乘坐R-1或R-2路公交车，沿库库尔坎大道（Boulevard Kukulcán）行驶，再经图卢姆大道（Avenida Tulum）进入市中心，在靠近科巴大道（Avenida Cobá）一端下车，步行到Carlos Nader街。晚上打车更省事，上车前先谈好价钱。
   - q: 附近还有什么可逛的？
@@ -44,7 +44,7 @@ faq:
 
 除非就想凑热闹，否则周末晚上8点至11点尽量别来。这是一周里人最多的时段，桌位很快坐满，吧台前也挤得里三层外三层。想占个位子看日落、再接着度过整个夜晚，最好傍晚前就到，然后一直坐着别走。
 
-这里营业到很晚。目前周日至周三凌晨2点打烊，周四、周五、周六凌晨3点打烊。这样一来，不必回酒店区泡夜店，在市中心也有个深夜落脚处。
+这里营业到很晚。周日至周三凌晨2点打烊，周四、周五、周六凌晨3点打烊。这样一来，不必回酒店区泡夜店，在市中心也有个深夜落脚处。
 
 酒吧和青旅同在一栋楼，客人里既有楼下的住客，也有专程冲着屋顶来的人。营业时间可能有变，深夜前往前请先在Google Maps上查看最新时间。
 

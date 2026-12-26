@@ -41,18 +41,18 @@ place:
 tags:
   - "tskaltubo"
   - "Prometheus Cave"
-quickAnswer: "Prometheus Cave Natural Monument sits beside Kumistavi village, a short drive from Tskaltubo and about 20 km northwest of Kutaisi. You can only go in on a guided walk, which takes about an hour on lit paths and stairs past stalactites, stalagmites and big halls under coloured LEDs. At the moment it opens 10am–5pm. Hours change with the season, so check the official site, and aim for the first tours of the day to get ahead of the coach groups."
+quickAnswer: Prometheus Cave Natural Monument sits beside Kumistavi village, a short drive from Tskaltubo and about 20 km northwest of Kutaisi. You can only go in on a guided walk, which takes about an hour on lit paths and stairs past stalactites, stalagmites and big halls under coloured LEDs. It opens 10am–5pm. Hours change with the season, so check the official site, and aim for the first tours of the day to get ahead of the coach groups.
 faq:
-  - q: "How do I get to Prometheus Cave from Kutaisi?"
-    a: "A taxi or Bolt from Kutaisi takes about half an hour. If you're on a budget, take a marshrutka from Kutaisi to Tskaltubo, then a short taxi to the cave near Kumistavi village. Some minibuses run closer, so ask at the Kutaisi bus station."
-  - q: "How long does the Prometheus Cave tour take?"
-    a: "Plan on about an hour underground. The guided walk covers more than a kilometre of lit paths and stairs. Add time for buying tickets, the transfer back to the entrance, and the boat ride if it's running."
-  - q: "What are the opening hours?"
-    a: "At the moment the cave is open 10am–5pm. Protected areas in Georgia change their hours with the season, so check the official Agency of Protected Areas website before you go. Arriving at opening is the best way to get ahead of the tour groups."
-  - q: "Is there a boat ride inside the cave?"
-    a: "There's an optional boat ride on the underground river at the end of the route. It depends on water levels and the season, and it's sold separately, so ask at the ticket desk when you arrive."
-  - q: "What should I wear?"
-    a: "Bring a light jacket, because the cave stays at around 14°C all year. Wear shoes with good grip, since the paths and stairs can be wet. You'll want the extra layer most in summer, when it's hot outside."
+  - q: How do I get to Prometheus Cave from Kutaisi?
+    a: A taxi or Bolt from Kutaisi takes about half an hour. If you're on a budget, take a marshrutka from Kutaisi to Tskaltubo, then a short taxi to the cave near Kumistavi village. Some minibuses run closer, so ask at the Kutaisi bus station.
+  - q: How long does the Prometheus Cave tour take?
+    a: Plan on about an hour underground. The guided walk covers more than a kilometre of lit paths and stairs. Add time for buying tickets, the transfer back to the entrance, and the boat ride if it's running.
+  - q: What are the opening hours?
+    a: The cave is open 10am–5pm. Protected areas in Georgia change their hours with the season, so check the official Agency of Protected Areas website before you go. Arriving at opening is the best way to get ahead of the tour groups.
+  - q: Is there a boat ride inside the cave?
+    a: There's an optional boat ride on the underground river at the end of the route. It depends on water levels and the season, and it's sold separately, so ask at the ticket desk when you arrive.
+  - q: What should I wear?
+    a: Bring a light jacket, because the cave stays at around 14°C all year. Wear shoes with good grip, since the paths and stairs can be wet. You'll want the extra layer most in summer, when it's hot outside.
 aiGenerated: true
 draft: false
 ---
@@ -103,7 +103,7 @@ The tour finishes some way from where it started, so expect a short transfer or 
 
 This is one of the most visited natural sites in western Georgia. You'll be sharing it.
 
-- **Arrive at opening.** Day tours from Kutaisi and further away usually come mid-morning or later. At the moment the first tours go from 10am, and being at the desk then is the best way to get a smaller group.
+- **Arrive at opening.** Day tours from Kutaisi and further away usually come mid-morning or later. The first tours go from 10am, and being at the desk then is the best way to get a smaller group.
 - **Buy tickets at the visitor centre.** You can't walk in on your own, and tickets are sold for timed group tours. Current prices are posted at the ticket desk and on the official Agency of Protected Areas website.
 - **Ask for your language.** Tours run in Georgian, English and Russian. If you want English, say so when you buy, as you may wait a little for the next English group.
 - **Don't touch the formations.** Oil from skin stops them growing, and guides will tell you if you reach out. Stay on the path.

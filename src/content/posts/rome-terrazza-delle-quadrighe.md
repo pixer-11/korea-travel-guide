@@ -44,40 +44,18 @@ place:
 tags:
   - rome
   - viewpoint
-quickAnswer: >-
-  Terrazza delle Quadrighe is the roof terrace on top of the Vittoriano in
-  Rome's Piazza Venezia, reached by a glass lift, with 360° views over the Roman
-  Forum, the Colosseum and St Peter's dome. It currently opens 9:30am–6:45pm,
-  but observation hours shift through the year, so check the official Vittoriano
-  site before you go. Allow 30–45 minutes at the top, or about two hours if you
-  also walk the monument.
+quickAnswer: Terrazza delle Quadrighe is the roof terrace on top of the Vittoriano in Rome's Piazza Venezia, reached by a glass lift, with 360° views over the Roman Forum, the Colosseum and St Peter's dome. It opens 9:30am–6:45pm, but observation hours shift through the year, so check the official Vittoriano site before you go. Allow 30–45 minutes at the top, or about two hours if you also walk the monument.
 faq:
   - q: How do I get to Terrazza delle Quadrighe?
-    a: >-
-      It's on top of the Vittoriano in Piazza Venezia. Many city bus lines stop
-      in the square, and Colosseo station (Metro Line B) is about a 15-minute
-      walk along Via dei Fori Imperiali. The glass lift is at the back of the
-      monument, on the Capitoline side.
+    a: It's on top of the Vittoriano in Piazza Venezia. Many city bus lines stop in the square, and Colosseo station (Metro Line B) is about a 15-minute walk along Via dei Fori Imperiali. The glass lift is at the back of the monument, on the Capitoline side.
   - q: What are the opening hours?
-    a: >-
-      At the moment it opens 9:30am–6:45pm every day of the week. Observation
-      terrace hours change through the year and on some holidays, so check the
-      official Vittoriano site for this month's times.
+    a: It opens 9:30am–6:45pm every day of the week. Observation terrace hours change through the year and on some holidays, so check the official Vittoriano site for this month's times.
   - q: How long should I spend there?
-    a: >-
-      30–45 minutes is enough for the terrace itself. Allow about two hours if
-      you also walk the monument's outer terraces and visit the Museo Centrale
-      del Risorgimento inside.
+    a: 30–45 minutes is enough for the terrace itself. Allow about two hours if you also walk the monument's outer terraces and visit the Museo Centrale del Risorgimento inside.
   - q: What can I see from the top?
-    a: >-
-      You get a full 360° view. It takes in the Roman Forum and the Colosseum,
-      the Capitoline Hill, Via del Corso running north, and St Peter's dome to
-      the west.
+    a: You get a full 360° view. It takes in the Roman Forum and the Colosseum, the Capitoline Hill, Via del Corso running north, and St Peter's dome to the west.
   - q: Are there rules on the monument?
-    a: >-
-      Yes. The Vittoriano holds the Tomb of the Unknown Soldier, so guards stop
-      people sitting on the steps or eating on the monument. Expect a bag check
-      at the entrance.
+    a: Yes. The Vittoriano holds the Tomb of the Unknown Soldier, so guards stop people sitting on the steps or eating on the monument. Expect a bag check at the entrance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-13'

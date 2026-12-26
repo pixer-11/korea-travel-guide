@@ -42,18 +42,18 @@ place:
 tags:
   - "central"
   - "night view"
-quickAnswer: "Sky Terrace 428 is the open-air rooftop viewing deck on top of the Peak Tower at The Peak, above Central, Hong Kong, 428 metres above sea level. It currently opens 8:30am–10pm. The best time to visit is late afternoon, so you see the harbour in daylight and then watch the city lights come on. Take the Peak Tram from Garden Road in Central, or bus 15 if the tram line is long, and check the official site for tickets and this month's hours."
+quickAnswer: Sky Terrace 428 is the open-air rooftop viewing deck on top of the Peak Tower at The Peak, above Central, Hong Kong, 428 metres above sea level. It opens 8:30am–10pm. The best time to visit is late afternoon, so you see the harbour in daylight and then watch the city lights come on. Take the Peak Tram from Garden Road in Central, or bus 15 if the tram line is long, and check the official site for tickets and this month's hours.
 faq:
-  - q: "How do I get to Sky Terrace 428 from Central?"
-    a: "Take the Peak Tram from the Garden Road terminus. It's about a 10–15 minute walk from MTR Central Station Exit J2, via Chater Garden. The upper terminus is inside the Peak Tower. You can also take bus 15 from the Central (Exchange Square) bus terminus or green minibus 1 from outside Hong Kong Station."
-  - q: "What time does Sky Terrace 428 open?"
-    a: "At the moment it opens 8:30am–10pm daily. Observation deck hours change with the seasons and holidays, so check the official site for the current month before you go."
-  - q: "When is the best time to go up?"
-    a: "Arrive in late afternoon. You'll see the harbour in daylight, the sunset over the western islands, and the skyline after dark. Check for haze or low cloud first. Autumn and early winter usually have the clearest air."
-  - q: "How long should I spend at The Peak?"
-    a: "Allow about an hour for the terrace. Plan on half a day if you add the Peak Tram queue and the roughly hour-long Lugard Road and Harlech Road loop around the summit."
-  - q: "Is there a free alternative view nearby?"
-    a: "Yes. Lugard Road, the footpath that starts by the Peak Tower, has free open views of Victoria Harbour and the Central skyline along its cliffside section."
+  - q: How do I get to Sky Terrace 428 from Central?
+    a: Take the Peak Tram from the Garden Road terminus. It's about a 10–15 minute walk from MTR Central Station Exit J2, via Chater Garden. The upper terminus is inside the Peak Tower. You can also take bus 15 from the Central (Exchange Square) bus terminus or green minibus 1 from outside Hong Kong Station.
+  - q: What time does Sky Terrace 428 open?
+    a: It opens 8:30am–10pm daily. Observation deck hours change with the seasons and holidays, so check the official site for the current month before you go.
+  - q: When is the best time to go up?
+    a: Arrive in late afternoon. You'll see the harbour in daylight, the sunset over the western islands, and the skyline after dark. Check for haze or low cloud first. Autumn and early winter usually have the clearest air.
+  - q: How long should I spend at The Peak?
+    a: Allow about an hour for the terrace. Plan on half a day if you add the Peak Tram queue and the roughly hour-long Lugard Road and Harlech Road loop around the summit.
+  - q: Is there a free alternative view nearby?
+    a: Yes. Lugard Road, the footpath that starts by the Peak Tower, has free open views of Victoria Harbour and the Central skyline along its cliffside section.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

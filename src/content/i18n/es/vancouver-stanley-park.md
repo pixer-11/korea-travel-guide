@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-stanley-park
-srcHash: '42d559cc009f'
+srcHash: 'a7d111a72fb4'
 title: 'Stanley Park: guía de viaje de Vancouver (4.8★)'
 description: En el extremo de la península del centro, más allá del West End, se encuentra Stanley Park, el mayor parque urbano de Vancouver, rodeado por completo por un paseo marítimo de unos 9 km. Con una valoración de 4.8★ (49,000 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: En el extremo de la península del centro, más allá del West End, se encuentra Stanley Park, el mayor parque urbano de Vancouver, rodeado por completo por un paseo marítimo de unos 9 km. Si quiere tener el camino casi para usted solo, vaya entre semana de 7am a 10am o el fin de semana de 7am a 9am. Conviene evitar las tardes del fin de semana, de 11am a 8pm.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega a Stanley Park sin coche?
     a: Desde el centro se llega caminando en 15–20 minutos por Georgia Street o Denman Street. También puede tomar el autobús 19 de TransLink hasta Stanley Park Loop. Los establecimientos de alquiler de bicicletas se concentran en Denman Street, cerca de la entrada.
   - q: ¿Cuál es el horario del parque?
-    a: Actualmente figura como abierto de 6am a 10pm. Las atracciones del interior, como el Acuario de Vancouver (Vancouver Aquarium), tienen su propio horario de temporada, así que le recomendamos consultar sus webs oficiales antes de ir.
+    a: Figura como abierto de 6am a 10pm. Las atracciones del interior, como el Acuario de Vancouver (Vancouver Aquarium), tienen su propio horario de temporada, así que le recomendamos consultar sus webs oficiales antes de ir.
 ---
 
 ## Un bosque donde termina el centro
@@ -40,7 +40,7 @@ Completar la vuelta a pie lleva entre 2.5 y 3 horas aproximadamente, contando la
 
 Desde el centro se llega caminando en 15–20 minutos por Georgia Street o por Denman Street. El autobús 19 de TransLink sale del centro, entra en el parque y termina su recorrido en Stanley Park Loop, cerca de los tótems. A una manzana de la entrada, en Denman Street, abundan las tiendas de alquiler de bicicletas.
 
-Dentro del parque se paga el aparcamiento por zonas. Las tarifas vigentes figuran en los parquímetros y en la web del Vancouver Park Board. Park Drive solo admite circulación en sentido contrario a las agujas del reloj. Actualmente el parque abre de 6am a 10pm. El acuario, los puestos de comida y las atracciones del interior publican su horario de temporada en sus propias webs oficiales.
+Dentro del parque se paga el aparcamiento por zonas. Las tarifas vigentes figuran en los parquímetros y en la web del Vancouver Park Board. Park Drive solo admite circulación en sentido contrario a las agujas del reloj. El parque abre de 6am a 10pm. El acuario, los puestos de comida y las atracciones del interior publican su horario de temporada en sus propias webs oficiales.
 
 ## Normas del paseo marítimo y mejores horas
 

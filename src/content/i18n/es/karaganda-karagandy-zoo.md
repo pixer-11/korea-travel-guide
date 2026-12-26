@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: karaganda-karagandy-zoo
-srcHash: 'bbe412fcfa33'
+srcHash: '95920d175f36'
 title: 'Zoológico de Karagandá (Karagandy Zoo): guía de viaje de Karagandá (4.1★)'
 description: El Zoológico de Karagandá, en el centro de Kazajistán, abre todos los días de 10am a 7pm, aunque el horario puede variar según la temporada. Con una valoración de 4.1★ (3,156 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: El Zoológico de Karagandá, en el centro de Kazajistán, abre todos los días de 10am a 7pm, aunque el horario puede variar según la temporada. Entre semana, la franja más tranquila es la última hora, de 6pm a 7pm. Los fines de semana conviene no llegar entre la 1pm y las 6pm, que es cuando suele concentrarse el mayor número de familias.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Zoológico de Karagandá?
     a: Entre semana, la calma suele reinar de 6pm a 7pm, la última hora antes del cierre. Los fines de semana, evite la franja de 1pm a 6pm, que es la de mayor afluencia, y procure llegar cerca de la apertura a las 10am.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre todos los días de 10am a 7pm. Como el horario de los zoológicos suele cambiar con la temporada, consulte los canales oficiales o 2GIS antes de ir.
+    a: Abre todos los días de 10am a 7pm. Como el horario de los zoológicos suele cambiar con la temporada, consulte los canales oficiales o 2GIS antes de ir.
   - q: ¿Cómo se llega?
     a: Introduzca el código Q3P5+F7X en Google Maps o en 2GIS. Para los visitantes, lo más cómodo es un taxi de Yandex Go; en 2GIS también aparecen las líneas de autobús urbano que paran en las cercanías.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
@@ -38,7 +38,7 @@ Si pregunta cómo llegar, diga *zoopark* (en ruso, зоопарк), una palabra 
 
 ## Cuándo ir para evitar las aglomeraciones
 
-Por ahora, el zoológico abre de lunes a domingo, de 10am a 7pm. Como su horario suele cambiar entre el verano y el invierno, consulte los canales oficiales del zoológico o su ficha en 2GIS antes de desplazarse.
+El zoológico abre de lunes a domingo, de 10am a 7pm. Como su horario suele cambiar entre el verano y el invierno, consulte los canales oficiales del zoológico o su ficha en 2GIS antes de desplazarse.
 
 Entre semana, la franja más tranquila suele ser la de 6pm a 7pm. Al tratarse también de la última hora, los caminos estarán más despejados, pero dispondrá de menos tiempo para recorrerlos. Lo ideal es llegar hacia las 5pm, empezar por el extremo más alejado y dejar la zona de la entrada para el final.
 

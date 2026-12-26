@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-arco-de-san-juan
-srcHash: 'f18ceb5d0c5b'
+srcHash: '9709bb078a96'
 title: 'Arco de San Juan: guía de viaje de Mérida (4.3★)'
 description: En el Centro de Mérida, sobre la Calle 64, se alza el Arco de San Juan, un arco de piedra de la época colonial situado junto al Parque de San Juan, a unos 10 minutos a pie al sur de la Plaza Grande. Con una valoración de 4.3★ (151 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Junto al Parque de San Juan, sobre la Calle 64 del Centro de Mérida, se levanta el Arco de San Juan, un arco de piedra de la época colonial que queda a unos 10 minutos a pie al sur de la Plaza Grande. Al tratarse de una estructura pública sobre la calle, sin reja ni puerta, puede verse a cualquier hora. Conviene ir a primera hora de la mañana o ya de noche, porque el calor yucateco aprieta cada vez más conforme avanza el día.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente el Arco de San Juan en Mérida?
     a: Está en la Calle 64, cerca de la esquina con la Calle 69, en el Centro de Mérida, en uno de los extremos del Parque de San Juan. Desde la Plaza Grande se llega en unos 10 minutos caminando hacia el sur por la Calle 62 o la 64.
   - q: ¿Se puede visitar el Arco de San Juan de noche?
-    a: Google indica actualmente que está abierto las 24 horas. Al ser un arco público sobre una calle en uso, no tiene reja ni puerta. La vecina Iglesia de San Juan Bautista tiene su propio horario.
+    a: Google indica que está abierto las 24 horas. Al ser un arco público sobre una calle en uso, no tiene reja ni puerta. La vecina Iglesia de San Juan Bautista tiene su propio horario.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con unos 20–30 minutos basta para ver el arco y el Parque de San Juan. Reserve más tiempo si lo combina con un paseo por la Plaza Grande o con la visita a los otros dos arcos que se conservan, el Arco de Dragones y el Arco del Puente.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
@@ -42,7 +42,7 @@ Esta parte del Centro recibe muchos menos visitantes que las calles que rodean l
 
 Más que las multitudes, lo que marca el momento de la visita es el calor. En Mérida hace calor todo el año, pero abril y mayo son los meses más duros, y apenas hay sombra en las banquetas. Justo después del amanecer la piedra sigue fresca y las calles están tranquilas. La otra buena franja llega tras la puesta de sol.
 
-Según Google, el arco está abierto actualmente las 24 horas, algo lógico tratándose de una estructura pública sobre la calle y no de un lugar con entrada de pago. La iglesia contigua tiene su propio horario; si quiere visitarla por dentro, consúltelo antes de ir.
+Según Google, el arco está abierto las 24 horas, algo lógico tratándose de una estructura pública sobre la calle y no de un lugar con entrada de pago. La iglesia contigua tiene su propio horario; si quiere visitarla por dentro, consúltelo antes de ir.
 
 ## El arco cuando cae la noche
 

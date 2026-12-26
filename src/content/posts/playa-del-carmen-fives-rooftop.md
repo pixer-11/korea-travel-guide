@@ -53,18 +53,18 @@ place:
 tags:
   - "playa del carmen"
   - "night view"
-quickAnswer: "Fives Rooftop is an open-air rooftop restaurant on 10 Avenida Norte in Centro, Playa del Carmen, one block inland from pedestrian Quinta Avenida. It's usually calmest from 7pm–9pm on weekdays, but it currently closes at 8pm Tuesday to Friday, so Monday evening (open until 11pm) is the easiest quiet slot. Try to avoid weekends from 1pm–5pm, when it's busiest."
+quickAnswer: Fives Rooftop is an open-air rooftop restaurant on 10 Avenida Norte in Centro, Playa del Carmen, one block inland from pedestrian Quinta Avenida. It's usually calmest from 7pm–9pm on weekdays, but it closes at 8pm Tuesday to Friday, so Monday evening (open until 11pm) is the easiest quiet slot. Try to avoid weekends from 1pm–5pm, when it's busiest.
 faq:
-  - q: "Where exactly is Fives Rooftop in Playa del Carmen?"
-    a: "It's at 10 Avenida Norte in Centro, one block inland from pedestrian Quinta Avenida. Walk inland from Quinta Avenida to 10th and head north. Give taxi drivers the cross street as well as the avenue."
-  - q: "When is the quietest time to visit?"
-    a: "Crowd forecasts say weekdays are usually calmest from 7pm–9pm. Right now it closes at 8pm Tuesday to Friday, so Monday, open until 11pm, is the best evening for a quiet visit. Avoid weekends from 1pm–5pm, its busiest stretch."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens at 11am daily. It closes at 8pm Tuesday to Friday, at 10pm on Saturday and Sunday, and at 11pm on Monday. Hours can change, so check before you go."
-  - q: "How long should I plan to spend there?"
-    a: "An hour to an hour and a half is enough for a meal or a couple of drinks. On Tuesday to Friday, arrive well before the 8pm close if you want a relaxed visit."
-  - q: "What else is nearby?"
-    a: "Quinta Avenida is one block toward the sea. Parque Fundadores, the Portal Maya sculpture and the Cozumel ferry pier are at the southern end of Centro. The Playa Mamitas beach clubs are north around Calle 28."
+  - q: Where exactly is Fives Rooftop in Playa del Carmen?
+    a: It's at 10 Avenida Norte in Centro, one block inland from pedestrian Quinta Avenida. Walk inland from Quinta Avenida to 10th and head north. Give taxi drivers the cross street as well as the avenue.
+  - q: When is the quietest time to visit?
+    a: Crowd forecasts say weekdays are usually calmest from 7pm–9pm. It closes at 8pm Tuesday to Friday, so Monday, open until 11pm, is the best evening for a quiet visit. Avoid weekends from 1pm–5pm, its busiest stretch.
+  - q: What are the opening hours?
+    a: It opens at 11am daily. It closes at 8pm Tuesday to Friday, at 10pm on Saturday and Sunday, and at 11pm on Monday. Hours can change, so check before you go.
+  - q: How long should I plan to spend there?
+    a: An hour to an hour and a half is enough for a meal or a couple of drinks. On Tuesday to Friday, arrive well before the 8pm close if you want a relaxed visit.
+  - q: What else is nearby?
+    a: Quinta Avenida is one block toward the sea. Parque Fundadores, the Portal Maya sculpture and the Cozumel ferry pier are at the southern end of Centro. The Playa Mamitas beach clubs are north around Calle 28.
 aiGenerated: true
 draft: false
 ---
@@ -87,7 +87,7 @@ Most visitors staying in Centro can walk here. Taxis know 10th Avenue, but give 
 
 ## Picking your hour
 
-The opening hours aren't the same every day, so check them before you plan an evening around them. At the moment Fives opens at 11am every day. It closes at 8pm Tuesday to Friday, 10pm on Saturday and Sunday, and 11pm on Monday.
+The opening hours aren't the same every day, so check them before you plan an evening around them. Fives opens at 11am every day. It closes at 8pm Tuesday to Friday, 10pm on Saturday and Sunday, and 11pm on Monday.
 
 Crowd forecasts say weekdays are usually calmest from 7pm–9pm. On Tuesday to Friday that only gives you the last hour before the 8pm close. Monday is the exception: you can arrive at 7pm and still have plenty of time.
 

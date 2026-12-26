@@ -56,18 +56,18 @@ place:
 tags:
   - "suwon"
   - "night view"
-quickAnswer: "Flying Suwon is the tethered helium balloon in Jidong, Paldal-gu, Suwon, rising beside the eastern walls of Hwaseong Fortress near Yeonmudae and Changnyongmun gate. It currently runs 1pm–10pm on weekdays and 11am–10pm on weekends. The calmest slot is 9pm–10pm on weekdays, and on weekends it's best to go before 2pm."
+quickAnswer: Flying Suwon is the tethered helium balloon in Jidong, Paldal-gu, Suwon, rising beside the eastern walls of Hwaseong Fortress near Yeonmudae and Changnyongmun gate. It runs 1pm–10pm on weekdays and 11am–10pm on weekends. The calmest slot is 9pm–10pm on weekdays, and on weekends it's best to go before 2pm.
 faq:
-  - q: "When is the quietest time to visit Flying Suwon?"
-    a: "On weekdays it's usually calmest from 9pm to 10pm, the last hour before closing. Weekends are busiest from 2pm to 10pm, so on Saturday or Sunday go between the 11am opening and 2pm."
-  - q: "What are Flying Suwon's opening hours?"
-    a: "At the moment it runs 1pm–10pm Monday to Friday and 11am–10pm on Saturday and Sunday. Hours change with the season, and flights stop in strong wind or bad weather, so check the official channels on the day."
-  - q: "How do I get to Flying Suwon from Seoul?"
-    a: "Take Seoul Subway Line 1 or the Suin-Bundang Line, or a mainline train, to Suwon Station. From there, catch a bus toward Paldalmun and the fortress, then walk or take a taxi east to the launch site near Changnyongmun and Yeonmudae in Jidong."
-  - q: "How long should I allow?"
-    a: "Allow about an hour for the balloon, including the wait. If you also want to walk the Hwaseong Fortress walls, add 2–3 hours for the full circuit."
-  - q: "What else is nearby?"
-    a: "Yeonmudae, with its traditional archery, is right next to the launch site. Changnyongmun gate and Dongbukgongsimdon watchtower are a few minutes' walk away. Hwaseong Haenggung palace and the Haenggung-dong café streets are a short ride west."
+  - q: When is the quietest time to visit Flying Suwon?
+    a: On weekdays it's usually calmest from 9pm to 10pm, the last hour before closing. Weekends are busiest from 2pm to 10pm, so on Saturday or Sunday go between the 11am opening and 2pm.
+  - q: What are Flying Suwon's opening hours?
+    a: It runs 1pm–10pm Monday to Friday and 11am–10pm on Saturday and Sunday. Hours change with the season, and flights stop in strong wind or bad weather, so check the official channels on the day.
+  - q: How do I get to Flying Suwon from Seoul?
+    a: Take Seoul Subway Line 1 or the Suin-Bundang Line, or a mainline train, to Suwon Station. From there, catch a bus toward Paldalmun and the fortress, then walk or take a taxi east to the launch site near Changnyongmun and Yeonmudae in Jidong.
+  - q: How long should I allow?
+    a: Allow about an hour for the balloon, including the wait. If you also want to walk the Hwaseong Fortress walls, add 2–3 hours for the full circuit.
+  - q: What else is nearby?
+    a: Yeonmudae, with its traditional archery, is right next to the launch site. Changnyongmun gate and Dongbukgongsimdon watchtower are a few minutes' walk away. Hwaseong Haenggung palace and the Haenggung-dong café streets are a short ride west.
 aiGenerated: true
 draft: false
 ---
@@ -94,7 +94,7 @@ The gondola is an open ring with railings, so you're looking out in every direct
 
 ## Timing your flight
 
-The schedule is what you plan around. At the moment it opens from 1pm to 10pm Monday to Friday, and from 11am to 10pm on Saturday and Sunday. Like most outdoor attractions it changes hours with the season, so check the current times before you set out.
+The schedule is what you plan around. It opens from 1pm to 10pm Monday to Friday, and from 11am to 10pm on Saturday and Sunday. Like most outdoor attractions it changes hours with the season, so check the current times before you set out.
 
 On weekdays it's quietest from 9pm to 10pm, which also happens to be when the fortress is lit. Avoid weekends from 2pm onward: that's when the crowds usually build and stay until closing. If a weekend is your only option, go in the morning window, between the 11am opening and 2pm.
 

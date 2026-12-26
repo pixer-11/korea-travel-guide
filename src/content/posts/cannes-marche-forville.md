@@ -50,18 +50,18 @@ place:
 tags:
   - "cannes"
   - "old quarter"
-quickAnswer: "Marché Forville is Cannes' main covered food market, at the foot of Le Suquet a few minutes' walk from the Vieux Port, selling local produce, flowers, seafood and cheese. At the moment it opens at 8am daily and closes at 12:30pm Tuesday to Friday, 1:30pm at weekends and 4pm on Mondays. Weekdays it's quietest 8am–9am, so try not to arrive between 10am and 1pm at the weekend."
+quickAnswer: Marché Forville is Cannes' main covered food market, at the foot of Le Suquet a few minutes' walk from the Vieux Port, selling local produce, flowers, seafood and cheese. It opens at 8am daily and closes at 12:30pm Tuesday to Friday, 1:30pm at weekends and 4pm on Mondays. Weekdays it's quietest 8am–9am, so try not to arrive between 10am and 1pm at the weekend.
 faq:
-  - q: "When is the quietest time to visit Marché Forville?"
-    a: "On weekdays it's quietest from 8am to 9am. On Mondays, the only day it's open in the afternoon, 1pm–2pm is also calm. At weekends, avoid 10am–1pm, when it's busiest."
-  - q: "What are Marché Forville's opening hours?"
-    a: "At the moment it opens at 8am every day. It closes at 12:30pm Tuesday to Friday, 1:30pm on Saturday and Sunday, and 4pm on Monday. Hours can change, so check before you go."
-  - q: "How do I get to Marché Forville from Cannes train station?"
-    a: "Walk west through the town centre for roughly 10–15 minutes. The market is on Rue du Marché Forville, at the foot of Le Suquet, just above the Vieux Port."
-  - q: "How long should I spend there?"
-    a: "Allow 60–90 minutes to browse and shop. Add an hour if you're also climbing Le Suquet."
-  - q: "What can I buy at Marché Forville?"
-    a: "Mostly local fruit, vegetables and flowers. You'll also find seafood, cheese, olives and herbs, which work well for a picnic by the harbour."
+  - q: When is the quietest time to visit Marché Forville?
+    a: On weekdays it's quietest from 8am to 9am. On Mondays, the only day it's open in the afternoon, 1pm–2pm is also calm. At weekends, avoid 10am–1pm, when it's busiest.
+  - q: What are Marché Forville's opening hours?
+    a: It opens at 8am every day. It closes at 12:30pm Tuesday to Friday, 1:30pm on Saturday and Sunday, and 4pm on Monday. Hours can change, so check before you go.
+  - q: How do I get to Marché Forville from Cannes train station?
+    a: Walk west through the town centre for roughly 10–15 minutes. The market is on Rue du Marché Forville, at the foot of Le Suquet, just above the Vieux Port.
+  - q: How long should I spend there?
+    a: Allow 60–90 minutes to browse and shop. Add an hour if you're also climbing Le Suquet.
+  - q: What can I buy at Marché Forville?
+    a: Mostly local fruit, vegetables and flowers. You'll also find seafood, cheese, olives and herbs, which work well for a picnic by the harbour.
 aiGenerated: true
 draft: false
 ---

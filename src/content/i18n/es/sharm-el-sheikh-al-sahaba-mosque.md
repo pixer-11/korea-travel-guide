@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sharm-el-sheikh-al-sahaba-mosque
-srcHash: '57ca0ef7abab'
+srcHash: '87e93413b424'
 title: 'Mezquita Al-Sahaba: guía de viaje de Sharm el-Sheij (4.8★)'
 description: Junto al Mercado Viejo, en el distrito de Sharm El Maya, se alza la mezquita Al-Sahaba, cuyas cúpulas de piedra clara y sus dos minaretes son el gran emblema del Sharm antiguo. Con 4.8★ (4,634 reseñas), reunimos aquí las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: En el distrito de Sharm El Maya, pegada al Mercado Viejo, se levanta la mezquita Al-Sahaba, cuyas cúpulas de piedra clara y sus dos minaretes son la principal referencia del Sharm antiguo. Según la información actual, abre de 10am–10pm. Las franjas más tranquilas suelen ser de 10am–2pm y de 9pm–10pm. Los fines de semana conviene evitar el intervalo de 6pm–9pm, que es cuando más gente acude.
+quickAnswer: En el distrito de Sharm El Maya, pegada al Mercado Viejo, se levanta la mezquita Al-Sahaba, cuyas cúpulas de piedra clara y sus dos minaretes son la principal referencia del Sharm antiguo. Según la información publicada, abre de 10am–10pm. Las franjas más tranquilas suelen ser de 10am–2pm y de 9pm–10pm. Los fines de semana conviene evitar el intervalo de 6pm–9pm, que es cuando más gente acude.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la mezquita Al-Sahaba?
     a: Tanto entre semana como en fin de semana, la afluencia suele ser menor de 10am a 2pm y de 9pm a 10pm. La franja de mayor concurrencia es la de 6pm–9pm los fines de semana.
@@ -58,7 +58,7 @@ Pacte la tarifa del taxi antes de subir. Aquí los conductores no suelen poner e
 
 ## Cómo evitar las aglomeraciones
 
-Según la información actual, la mezquita abre todos los días de 10am–10pm. Las mezquitas modifican el acceso de visitantes en función de las oraciones y las festividades religiosas, de modo que conviene informarse allí antes de hacer el desplazamiento expresamente.
+Según la información publicada, la mezquita abre todos los días de 10am–10pm. Las mezquitas modifican el acceso de visitantes en función de las oraciones y las festividades religiosas, de modo que conviene informarse allí antes de hacer el desplazamiento expresamente.
 
 La previsión de afluencia habitual de BestTime señala dos franjas tranquilas. La primera va de 10am–2pm, cualquier día de la semana. La segunda, de 9pm–10pm, cuando la iluminación ya está encendida y el bullicio de la tarde ha pasado.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: auckland-bharatiya-mandir-hindu-temple
-srcHash: 'f30ac6cc4837'
+srcHash: '0e5546800109'
 title: 'Templo hindú Bharatiya Mandir: guía de viaje de Auckland (4.8★)'
 description: En el número 254 de Balmoral Road, en el barrio de Sandringham (Auckland), se encuentra el Bharatiya Mandir, un templo hindú en pleno funcionamiento que recibe visitantes durante las horas de culto. Con una valoración de 4.8★ (1,361 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En el número 254 de Balmoral Road, en el barrio de Sandringham (Auckland), se encuentra el Bharatiya Mandir, un templo hindú en pleno funcionamiento que recibe visitantes durante las horas de culto. Actualmente abre entre semana de 8am a 1pm y de 4pm a 8:30pm, mientras que los fines de semana lo hace sin interrupción de 8am a 8:30pm. Por eso conviene no planear una visita en una tarde laborable antes de las 4pm. Hay que descalzarse en la entrada y vestir con recato. Calcule entre 30 y 45 minutos para la visita.
+quickAnswer: En el número 254 de Balmoral Road, en el barrio de Sandringham (Auckland), se encuentra el Bharatiya Mandir, un templo hindú en pleno funcionamiento que recibe visitantes durante las horas de culto. Abre entre semana de 8am a 1pm y de 4pm a 8:30pm, mientras que los fines de semana lo hace sin interrupción de 8am a 8:30pm. Por eso conviene no planear una visita en una tarde laborable antes de las 4pm. Hay que descalzarse en la entrada y vestir con recato. Calcule entre 30 y 45 minutos para la visita.
 faq:
   - q: ¿Cuál es el horario del Bharatiya Mandir?
-    a: De lunes a viernes abre actualmente de 8am a 1pm y de 4pm a 8:30pm. Los sábados y domingos permanece abierto sin interrupción de 8am a 8:30pm. Entre semana cierra de 1pm a 4pm. Como el horario puede variar en época de festividades, conviene confirmarlo antes de desplazarse expresamente.
+    a: De lunes a viernes abre de 8am a 1pm y de 4pm a 8:30pm. Los sábados y domingos permanece abierto sin interrupción de 8am a 8:30pm. Entre semana cierra de 1pm a 4pm. Como el horario puede variar en época de festividades, conviene confirmarlo antes de desplazarse expresamente.
   - q: ¿Pueden visitar el templo quienes no son hindúes?
     a: Sí, todo visitante respetuoso es bienvenido. Hay que quitarse los zapatos y vestir con recato, con hombros y rodillas cubiertos. Conviene también hablar en voz baja y pedir permiso antes de hacer cualquier fotografía en el interior.
   - q: ¿Cómo se llega en transporte público?

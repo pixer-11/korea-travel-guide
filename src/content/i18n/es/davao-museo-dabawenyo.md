@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: davao-museo-dabawenyo
-srcHash: 'bb5bfb19a290'
+srcHash: '7bcea5ccc009'
 title: 'Museo Dabawenyo: guía de viaje de Davao (4.4★)'
 description: En la calle Mabini, dentro del distrito de Poblacion de Davao, el Museo Dabawenyo repasa en pocas salas la gente, la historia, el arte y la cultura de la ciudad. Tiene una valoración de 4.4★ (545 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la calle Mabini, dentro del distrito de Poblacion de Davao, se encuentra el Museo Dabawenyo, un pequeño museo municipal dedicado a la gente, la historia, el arte y la cultura de Davao. Para recorrerlo basta con una hora aproximadamente. Tenga en cuenta que actualmente abre de lunes a sábado, de 9am a 6pm, y que los domingos permanece cerrado. La visita se combina fácilmente con un paseo hasta la catedral de San Pedro y el People's Park, ambos muy cerca.
+quickAnswer: En la calle Mabini, dentro del distrito de Poblacion de Davao, se encuentra el Museo Dabawenyo, un pequeño museo municipal dedicado a la gente, la historia, el arte y la cultura de Davao. Para recorrerlo basta con una hora aproximadamente. Tenga en cuenta que abre de lunes a sábado, de 9am a 6pm, y que los domingos permanece cerrado. La visita se combina fácilmente con un paseo hasta la catedral de San Pedro y el People's Park, ambos muy cerca.
 faq:
   - q: ¿Dónde se encuentra el Museo Dabawenyo?
     a: Está en la calle Mabini, Barangay 10-A, en el distrito de Poblacion de Davao. Se puede ir a pie desde el ayuntamiento de Davao (Davao City Hall) y desde la catedral de San Pedro.
   - q: ¿Abre el Museo Dabawenyo los domingos?
-    a: No. Actualmente cierra los domingos y abre de lunes a sábado, de 9am a 6pm. Como el horario puede cambiar en torno a los días festivos, consulte la página oficial del museo antes de ir.
+    a: No. Cierra los domingos y abre de lunes a sábado, de 9am a 6pm. Como el horario puede cambiar en torno a los días festivos, consulte la página oficial del museo antes de ir.
   - q: ¿Cuánto tiempo dura la visita?
     a: Con unos 60-90 minutos se recorren las salas con calma. Si después quiere ir a pie hasta el People's Park y la catedral de San Pedro, sume una o dos horas más.
   - q: ¿Qué se puede ver en su interior?
@@ -37,7 +37,7 @@ Como Davao carece de red ferroviaria, a Poblacion se llega por carretera. La dir
 
 ## Cuándo ir
 
-Por ahora, el horario es de 9am a 6pm, de lunes a sábado. Los domingos cierra, así que no conviene dejarlo para el final del fin de semana. Como el horario puede variar en torno a los días festivos, consulte la página oficial del museo antes de salir.
+El horario es de 9am a 6pm, de lunes a sábado. Los domingos cierra, así que no conviene dejarlo para el final del fin de semana. Como el horario puede variar en torno a los días festivos, consulte la página oficial del museo antes de salir.
 
 Para las salas, calcule entre 60 y 90 minutos. En Davao hace calor y humedad durante todo el año; si llega por la mañana, poco después de la apertura de las 9am, podrá recorrer las calles de alrededor antes de que apriete el calor del mediodía.
 

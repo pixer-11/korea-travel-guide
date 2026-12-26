@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tigre-museo-de-arte-de-tigre
-srcHash: 'b08bf3c987ac'
+srcHash: '21b202d2b4f0'
 title: 'Museo de Arte de Tigre: guía de viaje (4.7★)'
 description: 'A orillas del río, en el Paseo Victorica de Tigre y a una hora al norte de Buenos Aires, el Museo de Arte de Tigre ocupa el edificio Belle Époque del antiguo Tigre Club, de 1912, y alberga una colección de arte argentino. 4.7★ (17,079 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A orillas del río, en el Paseo Victorica de Tigre y a una hora al norte de Buenos Aires, el Museo de Arte de Tigre ocupa el edificio Belle Époque del antiguo Tigre Club, de 1912, y alberga una colección de arte argentino. Actualmente abre de miércoles a viernes, 1–6pm, y los fines de semana, 12–6pm; lunes y martes permanece cerrado. Como los fines de semana de 12pm a 6pm son la franja más concurrida, conviene ir una tarde entre semana, cuando hay más tranquilidad.
+quickAnswer: A orillas del río, en el Paseo Victorica de Tigre y a una hora al norte de Buenos Aires, el Museo de Arte de Tigre ocupa el edificio Belle Époque del antiguo Tigre Club, de 1912, y alberga una colección de arte argentino. Abre de miércoles a viernes, 1–6pm, y los fines de semana, 12–6pm; lunes y martes permanece cerrado. Como los fines de semana de 12pm a 6pm son la franja más concurrida, conviene ir una tarde entre semana, cuando hay más tranquilidad.
 faq:
   - q: ¿Cómo se llega al Museo de Arte de Tigre desde Buenos Aires?
     a: Puede tomar el Tren Mitre, ramal Tigre, desde Retiro hasta la estación Tigre (unos 50 minutos), o bien el Tren de la Costa hasta la estación Delta. Desde allí quedan unos 20–25 minutos a pie por el Paseo Victorica, junto al río, hasta el número 972.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Lo mejor es evitar los fines de semana entre las 12pm y las 6pm, cuando el museo recibe más público. Resulta preferible una tarde de miércoles, jueves o viernes, después de la apertura de la 1pm. Por ahora, lunes y martes está cerrado.
+    a: Lo mejor es evitar los fines de semana entre las 12pm y las 6pm, cuando el museo recibe más público. Resulta preferible una tarde de miércoles, jueves o viernes, después de la apertura de la 1pm. Lunes y martes está cerrado.
   - q: ¿Cuál es el horario?
-    a: Actualmente abre de miércoles a viernes, 1–6pm, y sábados y domingos, 12–6pm; lunes y martes permanece cerrado. Como el horario puede variar según la temporada y en días feriados, consulte la web oficial antes de ir.
+    a: Abre de miércoles a viernes, 1–6pm, y sábados y domingos, 12–6pm; lunes y martes permanece cerrado. Como el horario puede variar según la temporada y en días feriados, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1–2 horas para recorrer las salas y los interiores restaurados de los antiguos salones de baile, y reserve un rato para la terraza que da al río.
   - q: ¿Qué más hay cerca?
@@ -43,7 +43,7 @@ Desde cualquiera de las dos estaciones se llega al museo en unos 20–25 minutos
 
 ## Cómo disfrutar del palacio
 
-Al ser uno de los lugares más conocidos de Tigre, suele llenarse. La mayor afluencia se concentra los fines de semana entre las 12pm y las 6pm, es decir, durante todo el horario de apertura del sábado y el domingo. Si le es posible, vaya de miércoles a viernes, después de la apertura de la 1pm. No organice la excursión en función del museo un lunes o un martes, porque actualmente ambos días permanece cerrado.
+Al ser uno de los lugares más conocidos de Tigre, suele llenarse. La mayor afluencia se concentra los fines de semana entre las 12pm y las 6pm, es decir, durante todo el horario de apertura del sábado y el domingo. Si le es posible, vaya de miércoles a viernes, después de la apertura de la 1pm. No organice la excursión en función del museo un lunes o un martes, porque ambos días permanece cerrado.
 
 Algunas recomendaciones útiles:
 

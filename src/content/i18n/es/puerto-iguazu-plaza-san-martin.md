@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: puerto-iguazu-plaza-san-martin
-srcHash: '45e77920ddfd'
+srcHash: 'd5b14983da92'
 title: 'Plaza San Martín: guía de viaje de Puerto Iguazú (4.3★)'
-description: 'Situada sobre la avenida Victoria Aguirre, la arteria principal del centro de Puerto Iguazú, la Plaza San Martín figura actualmente en Google como abierta las 24 horas. 4.3★ (3,736 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Plaza San Martín se encuentra sobre la avenida Victoria Aguirre, la vía principal del centro de Puerto Iguazú, y Google la indica actualmente como abierta las 24 horas. No es un atractivo en sí mismo, sino una plaza pública con bancos y sombra. Conviene aprovecharla para hacer una pausa de 20–40 minutos entre la terminal de ómnibus, los restaurantes del pueblo y la caminata hasta el Hito Tres Fronteras. Los mejores momentos para ir son el final de la tarde y el comienzo de la noche, cuando ya ha bajado el calor subtropical.
+description: 'Situada sobre la avenida Victoria Aguirre, la arteria principal del centro de Puerto Iguazú, la Plaza San Martín figura en Google como abierta las 24 horas. 4.3★ (3,736 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Plaza San Martín se encuentra sobre la avenida Victoria Aguirre, la vía principal del centro de Puerto Iguazú, y Google la indica como abierta las 24 horas. No es un atractivo en sí mismo, sino una plaza pública con bancos y sombra. Conviene aprovecharla para hacer una pausa de 20–40 minutos entre la terminal de ómnibus, los restaurantes del pueblo y la caminata hasta el Hito Tres Fronteras. Los mejores momentos para ir son el final de la tarde y el comienzo de la noche, cuando ya ha bajado el calor subtropical.
 faq:
   - q: ¿Dónde está exactamente la Plaza San Martín de Puerto Iguazú?
     a: Se encuentra en Av. Victoria Aguirre 201-249, sobre la avenida principal del centro de Puerto Iguazú. Está a pocas cuadras de la terminal de ómnibus, rodeada por las principales calles de comercios y restaurantes.
   - q: ¿La Plaza San Martín está abierta de noche?
-    a: Según Google, actualmente está abierta las 24 horas; al ser una plaza pública, no tiene reja. Por la noche, las calles que la rodean son la zona más animada del pueblo. Aun así, a altas horas conviene permanecer en los sectores iluminados.
+    a: Según Google, está abierta las 24 horas; al ser una plaza pública, no tiene reja. Por la noche, las calles que la rodean son la zona más animada del pueblo. Aun así, a altas horas conviene permanecer en los sectores iluminados.
   - q: ¿Cuánto tiempo conviene dedicarle a la Plaza San Martín?
     a: Unos 20–40 minutos. Más que un atractivo en sí mismo, resulta ideal como descanso a la sombra entre la terminal de ómnibus, la cena y la caminata hasta el Hito Tres Fronteras.
   - q: ¿Cuál es el mejor momento del día para visitarla?
@@ -64,6 +64,6 @@ No organice un día en torno a la plaza; aprovéchela en los ratos libres. La ma
 
 ## Antes de ir
 
-Google indica actualmente que la Plaza San Martín está abierta las 24 horas. Al tratarse de una plaza pública, no tiene reja ni entrada. Los comercios cercanos tienen horarios propios y algunos cierran por la tarde, así que, si cuenta con alguno en particular, consulte su horario.
+Google indica que la Plaza San Martín está abierta las 24 horas. Al tratarse de una plaza pública, no tiene reja ni entrada. Los comercios cercanos tienen horarios propios y algunos cierran por la tarde, así que, si cuenta con alguno en particular, consulte su horario.
 
 En los meses más calurosos, prefiera la mañana o las horas posteriores a la pausa de la tarde. Lleve repelente de insectos, que hace falta en toda esta zona de Misiones. A altas horas de la noche, tome las precauciones habituales en cualquier centro urbano: quédese en el lado iluminado y concurrido de la plaza y no deje el teléfono a la vista en los bancos más solitarios.

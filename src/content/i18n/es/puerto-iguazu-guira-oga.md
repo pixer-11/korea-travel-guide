@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puerto-iguazu-guira-oga
-srcHash: 'dc8199f12e56'
+srcHash: '92e15f5b087b'
 title: 'Güirá Oga: guía de viaje de Puerto Iguazú (4.6★)'
 description: 'Entre la ciudad de Puerto Iguazú y el parque nacional de las Cataratas del Iguazú, sobre la Ruta Nacional 12, se encuentra Güirá Oga, un refugio de rescate de fauna silvestre. 4.6★ (15,874 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Sobre la Ruta Nacional 12, en Puerto Iguazú, entre la ciudad y el parque nacional de las Cataratas del Iguazú, se encuentra Güirá Oga, un refugio dedicado al rescate de fauna silvestre. En recorridos guiados por senderos de selva se pueden ver monos, tucanes, ocelotes y otros animales que ya no pueden volver a su hábitat natural. El mejor momento para ir es entre las 9am y las 10am, cuando hay menos gente cualquier día de la semana; conviene evitar el mediodía de los fines de semana.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Güirá Oga desde Puerto Iguazú?
     a: El refugio está sobre la Ruta Nacional 12 (RN12 1638), entre la ciudad y el parque de las Cataratas. Desde la terminal de ómnibus de Puerto Iguazú puede tomar cualquier autobús que vaya a las Cataratas y pedir que lo dejen en Güirá Oga. Otra opción es hacer el breve trayecto en taxi o remís.
   - q: ¿Cuánto dura la visita?
-    a: El recorrido guiado lleva aproximadamente una hora y media, sin contar el traslado. Actualmente el refugio abre todos los días de 9:00am a 4:30pm, aunque el horario puede variar según la temporada; le recomendamos consultar el sitio oficial.
+    a: El recorrido guiado lleva aproximadamente una hora y media, sin contar el traslado. El refugio abre todos los días de 9:00am a 4:30pm, aunque el horario puede variar según la temporada; le recomendamos consultar el sitio oficial.
   - q: ¿Se puede recorrer el lugar por cuenta propia?
     a: No. Al tratarse de un centro de rescate y rehabilitación, la visita se hace siempre en grupo y acompañada por un guía. No se separe del grupo, guarde silencio y nunca dé de comer a los animales.
   - q: ¿Es posible visitar Güirá Oga y las Cataratas del Iguazú el mismo día?
@@ -45,7 +45,7 @@ Desde el centro, el viaje en taxi o remís es corto. Si elige esta opción, acue
 
 ## Cuándo hacer el recorrido
 
-Actualmente el refugio abre todos los días de 9:00am a 4:30pm. Al tratarse de un espacio natural, el horario puede cambiar a lo largo del año y en los feriados, así que conviene consultar el sitio oficial antes de salir. Dado que las visitas son guiadas, llegar a última hora de la tarde puede significar quedarse sin el último grupo.
+El refugio abre todos los días de 9:00am a 4:30pm. Al tratarse de un espacio natural, el horario puede cambiar a lo largo del año y en los feriados, así que conviene consultar el sitio oficial antes de salir. Dado que las visitas son guiadas, llegar a última hora de la tarde puede significar quedarse sin el último grupo.
 
 La franja más tranquila es de 9am a 10am, tanto entre semana como los fines de semana. A esa hora los grupos son más reducidos y la temperatura resulta más agradable para caminar. Procure no presentarse entre las 12pm y las 2pm del sábado o el domingo: es la hora pico, en la que los recorridos se llenan y los senderos se congestionan.
 

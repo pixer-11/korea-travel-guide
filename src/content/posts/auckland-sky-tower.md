@@ -46,17 +46,12 @@ place:
 tags:
   - auckland
   - top attraction
-quickAnswer: >-
-  Sky Tower sits on Victoria Street West in Auckland CBD. It is a 328-metre
-  needle with glass-floored observation decks, the SkyWalk and SkyJump at 192
-  metres, and a revolving restaurant. It currently opens from 9:30am, closing at
-  8pm Monday to Thursday and 8:30pm Friday to Sunday. Book tickets online, go on
-  a clear day, and leave about 1–2 hours for the decks alone.
+quickAnswer: Sky Tower sits on Victoria Street West in Auckland CBD. It is a 328-metre needle with glass-floored observation decks, the SkyWalk and SkyJump at 192 metres, and a revolving restaurant. It opens from 9:30am, closing at 8pm Monday to Thursday and 8:30pm Friday to Sunday. Book tickets online, go on a clear day, and leave about 1–2 hours for the decks alone.
 faq:
   - q: How do I get to Sky Tower from the waterfront or train station?
     a: Take the Victoria Street West exit at Te Waihorotiu Station or walk uphill from the waterfront via Queen Street or Albert Street, to the corner of Victoria Street West and Federal Street in Auckland CBD. Many city buses stop within a block or two.
   - q: What are Sky Tower's opening hours?
-    a: At the moment it opens at 9:30am every day. It closes at 8pm Monday to Thursday and 8:30pm Friday to Sunday. Hours can change through the year, so check the official site for the current schedule and last entry.
+    a: It opens at 9:30am every day. It closes at 8pm Monday to Thursday and 8:30pm Friday to Sunday. Hours can change through the year, so check the official site for the current schedule and last entry.
   - q: How long should I spend at Sky Tower?
     a: Allow 1–2 hours for the main observation level at 186 metres and the Sky Deck at 220 metres. Add a little over an hour for the SkyWalk, or around an hour for the SkyJump including preparation.
   - q: When is the best time to go up?

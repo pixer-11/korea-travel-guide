@@ -37,18 +37,18 @@ place:
 tags:
   - "terelj"
   - "Aryabal Meditation Temple"
-quickAnswer: "Aryapala Temple Meditation Center sits on a rocky hillside in Gorkhi-Terelj National Park, a short drive past Turtle Rock and roughly 70 km from central Ulaanbaatar. At the moment it opens 9am–6pm daily, but temple hours can change through the year, so check before you go. Plan for 1–2 hours, which includes the steep climb up and the walk back down."
+quickAnswer: Aryapala Temple Meditation Center sits on a rocky hillside in Gorkhi-Terelj National Park, a short drive past Turtle Rock and roughly 70 km from central Ulaanbaatar. It opens 9am–6pm daily, but temple hours can change through the year, so check before you go. Plan for 1–2 hours, which includes the steep climb up and the walk back down.
 faq:
-  - q: "How do I get to Aryapala Temple from Ulaanbaatar?"
-    a: "Hire a driver or join a Terelj tour. The drive takes 1.5–2 hours east through Nalaikh into Gorkhi-Terelj National Park, past Turtle Rock, then along a short dirt track to the trailhead. Public buses only reach Terelj village."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 9am–6pm every day. Temple hours can shift through the year and on holidays, so confirm with your driver or camp before setting out."
-  - q: "How hard is the walk up?"
-    a: "It is a moderate uphill path followed by a long staircase, traditionally 108 steps, at around 1,600 m. Most reasonably fit visitors do it in 20–30 minutes at an easy pace."
-  - q: "How long should I spend there?"
-    a: "Allow 1–2 hours for the climb, the meditation hall and the terrace views. Add Turtle Rock nearby to make a half-day."
-  - q: "What should I wear?"
-    a: "Wear shoes with grip for the steps and clothes that cover your shoulders and knees. Bring a windproof layer, because the hilltop is exposed even in summer."
+  - q: How do I get to Aryapala Temple from Ulaanbaatar?
+    a: Hire a driver or join a Terelj tour. The drive takes 1.5–2 hours east through Nalaikh into Gorkhi-Terelj National Park, past Turtle Rock, then along a short dirt track to the trailhead. Public buses only reach Terelj village.
+  - q: What are the opening hours?
+    a: It opens 9am–6pm every day. Temple hours can shift through the year and on holidays, so confirm with your driver or camp before setting out.
+  - q: How hard is the walk up?
+    a: It is a moderate uphill path followed by a long staircase, traditionally 108 steps, at around 1,600 m. Most reasonably fit visitors do it in 20–30 minutes at an easy pace.
+  - q: How long should I spend there?
+    a: Allow 1–2 hours for the climb, the meditation hall and the terrace views. Add Turtle Rock nearby to make a half-day.
+  - q: What should I wear?
+    a: Wear shoes with grip for the steps and clothes that cover your shoulders and knees. Bring a windproof layer, because the hilltop is exposed even in summer.
 aiGenerated: true
 draft: false
 ---

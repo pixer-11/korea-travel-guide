@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: orchard-road-yang-gallery
-srcHash: '5d7d0491b5b4'
+srcHash: 'd1487add8ad2'
 title: 'YANG Gallery: guía de viaje de Orchard Road'
 description: 'En la planta baja del hotel Voco Orchard (581 Orchard Rd), en el local #01-11, se encuentra YANG Gallery, sobre la célebre Orchard Road de Singapur.'
-quickAnswer: 'En la planta baja del hotel Voco Orchard (581 Orchard Rd), en el local #01-11, se encuentra YANG Gallery, sobre la célebre Orchard Road de Singapur. Por ahora abre todos los días de la semana, de 10am–7pm, y recorrerla lleva entre 20–40 minutos. Para llegar, conviene bajarse en la estación de MRT Orchard o en la de Orchard Boulevard y caminar hacia el oeste por la avenida.'
+quickAnswer: 'En la planta baja del hotel Voco Orchard (581 Orchard Rd), en el local #01-11, se encuentra YANG Gallery, sobre la célebre Orchard Road de Singapur. Abre todos los días de la semana, de 10am–7pm, y recorrerla lleva entre 20–40 minutos. Para llegar, conviene bajarse en la estación de MRT Orchard o en la de Orchard Boulevard y caminar hacia el oeste por la avenida.'
 faq:
   - q: ¿Dónde se encuentra exactamente YANG Gallery en Orchard Road?
     a: 'La dirección es 581 Orchard Rd, local #01-11, en la planta baja del Voco Orchard. Queda en el extremo occidental de Orchard Road, enfrente de los centros comerciales Forum The Shopping Mall y Far East Shopping Centre.'
   - q: ¿Cuál es la estación de MRT más cercana?
     a: Desde la estación Orchard, en las líneas Norte-Sur (North-South) y Thomson-East Coast, hay unos 8–10 minutos a pie en dirección oeste, pasando por delante de Wheelock Place. También queda cerca la estación Orchard Boulevard, de la línea Thomson-East Coast.
   - q: ¿Cuál es el horario de apertura?
-    a: Actualmente abre de lunes a domingo, de 10am–7pm. Como el horario puede variar, le recomendamos confirmarlo antes de desplazarse expresamente.
+    a: Abre de lunes a domingo, de 10am–7pm. Como el horario puede variar, le recomendamos confirmarlo antes de desplazarse expresamente.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: A la mayoría de los visitantes les bastan entre 20–40 minutos. Al tratarse de una sola sala en planta baja, combina muy bien con una tarde de compras o con un paseo por el Jardín Botánico.
   - q: ¿Se pueden hacer fotos en el interior?

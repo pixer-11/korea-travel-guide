@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: buenos-aires-el-ateneo-grand-splendid
-srcHash: 'acb3171bbd01'
+srcHash: 'b39f29a8cc2f'
 title: 'El Ateneo Grand Splendid: guía de viaje de Buenos Aires (4.8★)'
 description: El Ateneo Grand Splendid es un teatro de 1919 reconvertido en librería, con una valoración de 4.8★ (103,574 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En la Av. Santa Fe 1860, donde Barrio Norte se encuentra con Recoleta, un antiguo teatro de 1919 alberga hoy El Ateneo Grand Splendid. Es una librería en la que se curiosea entre la antigua platea y los palcos, bajo una cúpula pintada. Le conviene ir un día laborable entre las 9am y las 10am, o bien un sábado por la mañana antes del mediodía. Evite las tardes de fin de semana, de 12pm a 8pm, y tenga en cuenta que los domingos abre por ahora a mediodía.
+quickAnswer: En la Av. Santa Fe 1860, donde Barrio Norte se encuentra con Recoleta, un antiguo teatro de 1919 alberga hoy El Ateneo Grand Splendid. Es una librería en la que se curiosea entre la antigua platea y los palcos, bajo una cúpula pintada. Le conviene ir un día laborable entre las 9am y las 10am, o bien un sábado por la mañana antes del mediodía. Evite las tardes de fin de semana, de 12pm a 8pm, y tenga en cuenta que los domingos abre a mediodía.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar El Ateneo Grand Splendid?
-    a: Entre semana, de 9am a 10am, y los fines de semana, de 9am a 12pm. Esa franja matinal solo existe los sábados, porque los domingos abre por ahora a mediodía. Evite los fines de semana entre las 12pm y las 8pm, que es cuando hay más gente.
+    a: Entre semana, de 9am a 10am, y los fines de semana, de 9am a 12pm. Esa franja matinal solo existe los sábados, porque los domingos abre a mediodía. Evite los fines de semana entre las 12pm y las 8pm, que es cuando hay más gente.
   - q: ¿Cómo se llega en Subte?
     a: Tome la línea D hasta la estación Callao y camine unas cuadras hasta la Av. Santa Fe 1860, muy cerca de la esquina con Callao, donde Barrio Norte linda con Recoleta.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -41,9 +41,9 @@ La parada de Subte más próxima es la **estación Callao de la línea D**, a un
 
 ## Cuándo ir para esquivar las multitudes
 
-La afluencia de visitantes es enorme, y los datos no dejan lugar a dudas. Entre semana, la franja más tranquila va de las **9am a las 10am**. Los fines de semana, la calma se concentra de las **9am a las 12pm**, lo que en la práctica se reduce al sábado, ya que los domingos las puertas abren por ahora a mediodía.
+La afluencia de visitantes es enorme, y los datos no dejan lugar a dudas. Entre semana, la franja más tranquila va de las **9am a las 10am**. Los fines de semana, la calma se concentra de las **9am a las 12pm**, lo que en la práctica se reduce al sábado, ya que los domingos las puertas abren a mediodía.
 
-No acuda **un fin de semana entre las 12pm y las 8pm**. A esas horas la planta principal se llena y en las barandillas de los balcones se forma una fila de gente que espera para hacer la foto cenital. Actualmente cierra todos los días a las 9pm. Si por la mañana no le viene bien, las tardes de los días laborables son una alternativa razonable.
+No acuda **un fin de semana entre las 12pm y las 8pm**. A esas horas la planta principal se llena y en las barandillas de los balcones se forma una fila de gente que espera para hacer la foto cenital. Cierra todos los días a las 9pm. Si por la mañana no le viene bien, las tardes de los días laborables son una alternativa razonable.
 
 ## Curiosear, sentarse y hacer fotos
 

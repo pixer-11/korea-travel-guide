@@ -40,18 +40,18 @@ place:
 tags:
   - "arequipa"
   - "top attraction"
-quickAnswer: "The Basilica Cathedral of Arequipa fills the entire north side of the Plaza de Armas in Arequipa's historic centre. At the moment the church opens 7:00–10:00 AM and 5:00–6:00 PM. Plan your visit inside those windows, and confirm the separate museum and rooftop tour times at the entrance before you go."
+quickAnswer: The Basilica Cathedral of Arequipa fills the entire north side of the Plaza de Armas in Arequipa's historic centre. The church opens 7:00–10:00 AM and 5:00–6:00 PM. Plan your visit inside those windows, and confirm the separate museum and rooftop tour times at the entrance before you go.
 faq:
-  - q: "When is the Basilica Cathedral of Arequipa open?"
-    a: "At the moment the church opens 7:00–10:00 AM and 5:00–6:00 PM daily. These times are built around Mass and can change on feast days, so check the notice at the door. The museum runs on its own schedule."
-  - q: "Where exactly is it?"
-    a: "It takes up the whole north side of the Plaza de Armas in central Arequipa. You can walk to it from anywhere in the historic centre, and Santa Catalina Monastery is a few blocks north."
-  - q: "How long should I spend there?"
-    a: "Around 20 minutes covers the nave, the carved pulpit and the organ. Allow about an hour if you add the museum and the rooftop views of El Misti, Chachani and Pichu Pichu."
-  - q: "Can I go up on the roof?"
-    a: "Guided museum tours often include the roof between the bell towers. Ask at the museum entrance, where the current tour times and prices are posted."
-  - q: "Is there a dress code?"
-    a: "It's a working cathedral, so cover your shoulders and knees, and men should take off their hats. Don't use flash, and don't take photos during Mass."
+  - q: When is the Basilica Cathedral of Arequipa open?
+    a: The church opens 7:00–10:00 AM and 5:00–6:00 PM daily. These times are built around Mass and can change on feast days, so check the notice at the door. The museum runs on its own schedule.
+  - q: Where exactly is it?
+    a: It takes up the whole north side of the Plaza de Armas in central Arequipa. You can walk to it from anywhere in the historic centre, and Santa Catalina Monastery is a few blocks north.
+  - q: How long should I spend there?
+    a: Around 20 minutes covers the nave, the carved pulpit and the organ. Allow about an hour if you add the museum and the rooftop views of El Misti, Chachani and Pichu Pichu.
+  - q: Can I go up on the roof?
+    a: Guided museum tours often include the roof between the bell towers. Ask at the museum entrance, where the current tour times and prices are posted.
+  - q: Is there a dress code?
+    a: It's a working cathedral, so cover your shoulders and knees, and men should take off their hats. Don't use flash, and don't take photos during Mass.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

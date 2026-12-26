@@ -42,16 +42,16 @@ tags:
   - "old quarter"
 quickAnswer: "Wat Mahathat is the largest temple in the Central Zone of Sukhothai Historical Park, in Old Sukhothai (Mueang Kao), about 12 km west of the modern town. Plan 1–1.5 hours for the ruins alone, wear clothes that cover your shoulders and knees, and check the park's current hours before you go, because Google's listed schedule may not match every season."
 faq:
-  - q: "How do I get to Wat Mahathat from Sukhothai New Town?"
-    a: "Take a blue songthaew along the road west to Old Sukhothai (Mueang Kao), about 12 km away. Drivers stop near the Central Zone entrance of Sukhothai Historical Park, and Wat Mahathat is a few minutes' walk or ride from the gate."
-  - q: "How long should I spend at Wat Mahathat?"
-    a: "Allow 1–1.5 hours for Wat Mahathat itself. If you want to cycle the rest of the Central Zone and visit the Ramkhamhaeng National Museum too, budget half a day."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 9:30am to midnight every day. Historical park hours change by season and for events, so check the official park or Fine Arts Department information for this month before you go."
-  - q: "What should I wear?"
-    a: "Wear clothes that cover your shoulders and knees, because it is an active religious site. Bring a hat and water too, since the lawns and laterite platforms have very little shade."
-  - q: "Is it worth visiting during Loy Krathong?"
-    a: "Yes, if you don't mind crowds. Sukhothai's November Loy Krathong celebrations are held around these ruins, with lanterns and performances, but you should book your room in town well ahead."
+  - q: How do I get to Wat Mahathat from Sukhothai New Town?
+    a: Take a blue songthaew along the road west to Old Sukhothai (Mueang Kao), about 12 km away. Drivers stop near the Central Zone entrance of Sukhothai Historical Park, and Wat Mahathat is a few minutes' walk or ride from the gate.
+  - q: How long should I spend at Wat Mahathat?
+    a: Allow 1–1.5 hours for Wat Mahathat itself. If you want to cycle the rest of the Central Zone and visit the Ramkhamhaeng National Museum too, budget half a day.
+  - q: What are the opening hours?
+    a: Google lists 9:30am to midnight every day. Historical park hours change by season and for events, so check the official park or Fine Arts Department information for this month before you go.
+  - q: What should I wear?
+    a: Wear clothes that cover your shoulders and knees, because it is an active religious site. Bring a hat and water too, since the lawns and laterite platforms have very little shade.
+  - q: Is it worth visiting during Loy Krathong?
+    a: Yes, if you don't mind crowds. Sukhothai's November Loy Krathong celebrations are held around these ruins, with lanterns and performances, but you should book your room in town well ahead.
 aiGenerated: true
 draft: false
 ---
@@ -81,7 +81,7 @@ Bicycle rental shops line the road outside the park entrance. Cycling is the usu
 
 ## Picking your hours
 
-Google currently lists the site as open from 9:30am to midnight every day. Historical parks in Thailand change their hours with the season and for events, though, so check the Fine Arts Department or the park's official channels for this month's times.
+Google lists the site as open from 9:30am to midnight every day. Historical parks in Thailand change their hours with the season and for events, though, so check the Fine Arts Department or the park's official channels for this month's times.
 
 Timing comes down to heat and light. Midday sun bounces hard off pale laterite, and the lawns have little shade. Arriving early in the opening hours, or saving the visit for late afternoon, makes the walk easier and gives you longer shadows on the stucco. The ponds around the temple reflect the chedis when the water is still.
 

@@ -37,18 +37,18 @@ place:
 tags:
   - "akhaltsikhe"
   - "old quarter"
-quickAnswer: "The Akhaltsikhe Synagogue sits in Akhaltsikhe, the main town of Georgia's Samtskhe-Javakheti region, and it is one of the last physical traces of a Jewish community that once filled this town. It's a quieter stop that most visitors to Rabati Castle never see. Google currently lists it as open 24 hours, but the prayer hall may be locked, so expect a short visit of 20–40 minutes and be ready to find a caretaker."
+quickAnswer: The Akhaltsikhe Synagogue sits in Akhaltsikhe, the main town of Georgia's Samtskhe-Javakheti region, and it is one of the last physical traces of a Jewish community that once filled this town. It's a quieter stop that most visitors to Rabati Castle never see. Google lists it as open 24 hours, but the prayer hall may be locked, so expect a short visit of 20–40 minutes and be ready to find a caretaker.
 faq:
-  - q: "Is the Akhaltsikhe Synagogue really open 24 hours?"
-    a: "Google currently lists it as open 24 hours, but that mainly reflects access to the site. The prayer hall is often locked, so go in daylight and be ready to ask nearby or through your guesthouse for whoever holds the key."
-  - q: "How do I get to the synagogue from Tbilisi?"
-    a: "Take a marshrutka from Tbilisi's Didube bus station to Akhaltsikhe, a trip of about three to four hours. Then enter the plus code JXVJ+X4G into Google Maps, and walk or take a short taxi ride into the old part of town."
-  - q: "How long should I spend there?"
-    a: "Plan on 20–40 minutes, plus some waiting time if you need to find someone to open the building. It pairs easily with Rabati Castle on the same day."
-  - q: "Can I visit on Saturday?"
-    a: "Avoid Friday evening through Saturday nightfall, and Jewish holidays too. That's Shabbat, when the building is used for worship and tours or photography aren't appropriate. Weekday daytimes work best."
-  - q: "What else is nearby?"
-    a: "Rabati Castle is in town. The Vardzia cave monastery is about 60 km south, Sapara Monastery is a short drive into the hills, and the spa town of Borjomi is about an hour away on the road back to Tbilisi."
+  - q: Is the Akhaltsikhe Synagogue really open 24 hours?
+    a: Google lists it as open 24 hours, but that mainly reflects access to the site. The prayer hall is often locked, so go in daylight and be ready to ask nearby or through your guesthouse for whoever holds the key.
+  - q: How do I get to the synagogue from Tbilisi?
+    a: Take a marshrutka from Tbilisi's Didube bus station to Akhaltsikhe, a trip of about three to four hours. Then enter the plus code JXVJ+X4G into Google Maps, and walk or take a short taxi ride into the old part of town.
+  - q: How long should I spend there?
+    a: Plan on 20–40 minutes, plus some waiting time if you need to find someone to open the building. It pairs easily with Rabati Castle on the same day.
+  - q: Can I visit on Saturday?
+    a: Avoid Friday evening through Saturday nightfall, and Jewish holidays too. That's Shabbat, when the building is used for worship and tours or photography aren't appropriate. Weekday daytimes work best.
+  - q: What else is nearby?
+    a: Rabati Castle is in town. The Vardzia cave monastery is about 60 km south, Sapara Monastery is a short drive into the hills, and the spa town of Borjomi is about an hour away on the road back to Tbilisi.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

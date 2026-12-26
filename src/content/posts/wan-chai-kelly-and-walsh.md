@@ -53,18 +53,18 @@ place:
 tags:
   - "wan chai"
   - "bookshop"
-quickAnswer: "Kelly and Walsh is an independent English-language bookstore at Shop 216, 88 Queensway, inside the Pacific Place mall in Admiralty, on the Wan Chai side of Hong Kong Island. It stocks specialist, English and best-selling titles and is currently open 11am–7:30pm every day of the week. Go on a weekday if you can: the crowd forecast puts weekend traffic high from 11am to 7pm."
+quickAnswer: 'Kelly and Walsh is an independent English-language bookstore at Shop 216, 88 Queensway, inside the Pacific Place mall in Admiralty, on the Wan Chai side of Hong Kong Island. It stocks specialist, English and best-selling titles and is open 11am–7:30pm every day of the week. Go on a weekday if you can: the crowd forecast puts weekend traffic high from 11am to 7pm.'
 faq:
-  - q: "How do I get to Kelly and Walsh in Admiralty?"
-    a: "Take the MTR to Admiralty Station (Island, Tsuen Wan or South Island Line) and follow the signs to Pacific Place via Exit F. The shop is Shop 216 at 88 Queensway; check the mall directories by the escalators to find it."
-  - q: "When is the quietest time to visit?"
-    a: "The forecast shows weekends are typically busiest from 11am to 7pm, which covers nearly the whole trading day. Weekdays are the better choice if you want room to browse."
-  - q: "What are the opening hours?"
-    a: "At the moment it opens 11am–7:30pm every day, Sunday and Monday included. Hours can change on public holidays, so check before a special trip."
-  - q: "What kind of books does it sell?"
-    a: "It's an independent bookstore stocking specialist titles, English-language books and current bestsellers. Ask at the counter if you're looking for a particular subject or title."
-  - q: "What else is nearby?"
-    a: "Hong Kong Park and Flagstaff House Museum of Tea Ware are a short walk uphill, and the Peak Tram lower terminus is further along Garden Road. Wan Chai's markets are east along Queensway."
+  - q: How do I get to Kelly and Walsh in Admiralty?
+    a: Take the MTR to Admiralty Station (Island, Tsuen Wan or South Island Line) and follow the signs to Pacific Place via Exit F. The shop is Shop 216 at 88 Queensway; check the mall directories by the escalators to find it.
+  - q: When is the quietest time to visit?
+    a: The forecast shows weekends are typically busiest from 11am to 7pm, which covers nearly the whole trading day. Weekdays are the better choice if you want room to browse.
+  - q: What are the opening hours?
+    a: It opens 11am–7:30pm every day, Sunday and Monday included. Hours can change on public holidays, so check before a special trip.
+  - q: What kind of books does it sell?
+    a: It's an independent bookstore stocking specialist titles, English-language books and current bestsellers. Ask at the counter if you're looking for a particular subject or title.
+  - q: What else is nearby?
+    a: Hong Kong Park and Flagstaff House Museum of Tea Ware are a short walk uphill, and the Peak Tram lower terminus is further along Garden Road. Wan Chai's markets are east along Queensway.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
@@ -98,7 +98,7 @@ When you're inside, use the mall directories near the escalators and look for Sh
 
 ## Timing your browse
 
-The schedule is simple at the moment. Kelly and Walsh currently opens **11am–7:30pm, seven days a week**, which includes Sundays and Mondays. Hours can change on public holidays, so check before you make a special trip.
+The schedule is simple at the moment. Kelly and Walsh opens **11am–7:30pm, seven days a week**, which includes Sundays and Mondays. Hours can change on public holidays, so check before you make a special trip.
 
 The crowd forecast gives one clear warning. On weekends the shop is typically busiest **from 11am to 7pm**, which is nearly its whole day. If you want the shelves to yourself, go on a weekday instead. It also pairs well with an early dinner: arrive mid-afternoon and you still have plenty of time before the 7:30pm close.
 

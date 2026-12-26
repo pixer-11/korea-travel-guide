@@ -42,16 +42,16 @@ tags:
   - "viewpoint"
 quickAnswer: "Monte Urgull is the wooded hill at the edge of San Sebastián's Old Town (Parte Vieja). From the top, the castle walls and the Sacred Heart statue look out over La Concha bay, the harbour and Isla Santa Clara. Walk up from Plaza de la Trinidad or the port. The climb to the summit takes about 20–30 minutes, and 1.5–2 hours covers the whole hill. Park hours shift through the year, so check the city's official site before an early or late visit."
 faq:
-  - q: "How do I get up Monte Urgull?"
-    a: "Walk. Stepped paths climb from Plaza de la Trinidad, next to the San Telmo Museum in the Parte Vieja, and from the fishing port near the Aquarium. Stairways also lead up from Paseo Nuevo. The summit is about 20–30 minutes from the Old Town."
-  - q: "What are Monte Urgull's opening hours?"
-    a: "It is a gated park. Google currently lists it as open 8am–9pm daily, but park hours change through the year. Check the San Sebastián city council's official site for this month's times."
-  - q: "How long should I spend on Monte Urgull?"
-    a: "About 1.5–2 hours lets you reach Castillo de la Mota and the Sacred Heart statue and look around the old gun batteries. It also leaves time for the English Cemetery on the north slope. A quick climb to the top and back takes under an hour."
-  - q: "What is at the top of Monte Urgull?"
-    a: "Castillo de la Mota, a hilltop fortress with a small exhibition on the city's history, and the large Sagrado Corazón (Sacred Heart) statue. From the terraces you see La Concha, Isla Santa Clara, Monte Igueldo and Zurriola beach. The castle exhibition keeps its own hours, so check them separately."
-  - q: "What is near Monte Urgull?"
-    a: "The San Telmo Museum, the Aquarium, the Basilica of Santa María del Coro and the pintxo bars of the Parte Vieja are all at the foot of the hill. Paseo Nuevo loops around its base and connects to the La Concha promenade."
+  - q: How do I get up Monte Urgull?
+    a: Walk. Stepped paths climb from Plaza de la Trinidad, next to the San Telmo Museum in the Parte Vieja, and from the fishing port near the Aquarium. Stairways also lead up from Paseo Nuevo. The summit is about 20–30 minutes from the Old Town.
+  - q: What are Monte Urgull's opening hours?
+    a: It is a gated park. Google lists it as open 8am–9pm daily, but park hours change through the year. Check the San Sebastián city council's official site for this month's times.
+  - q: How long should I spend on Monte Urgull?
+    a: About 1.5–2 hours lets you reach Castillo de la Mota and the Sacred Heart statue and look around the old gun batteries. It also leaves time for the English Cemetery on the north slope. A quick climb to the top and back takes under an hour.
+  - q: What is at the top of Monte Urgull?
+    a: Castillo de la Mota, a hilltop fortress with a small exhibition on the city's history, and the large Sagrado Corazón (Sacred Heart) statue. From the terraces you see La Concha, Isla Santa Clara, Monte Igueldo and Zurriola beach. The castle exhibition keeps its own hours, so check them separately.
+  - q: What is near Monte Urgull?
+    a: The San Telmo Museum, the Aquarium, the Basilica of Santa María del Coro and the pintxo bars of the Parte Vieja are all at the foot of the hill. Paseo Nuevo loops around its base and connects to the La Concha promenade.
 aiGenerated: true
 draft: false
 ---
@@ -115,7 +115,7 @@ Arriving early in the morning usually means you share the batteries with joggers
 
 ## When the gates open and close
 
-Monte Urgull is a park with gates. At the moment Google lists it as open 8am–9pm every day of the week. Park hours like these shift through the year, and summer evenings often run later than winter ones. Check the San Sebastián city council's site for this month's times before planning a sunrise or sunset climb.
+Monte Urgull is a park with gates. Google lists it as open 8am–9pm every day of the week. Park hours like these shift through the year, and summer evenings often run later than winter ones. Check the San Sebastián city council's site for this month's times before planning a sunrise or sunset climb.
 
 Within the listed hours, the hill works at almost any time of day. Mornings are cooler and good for the climb. Afternoons are better for photographing La Concha with the light behind you. On grey Atlantic days the hill is still worth climbing: the batteries and the woods suit a bit of mist.
 

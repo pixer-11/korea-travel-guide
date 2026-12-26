@@ -62,16 +62,16 @@ tags:
   - "night view"
 quickAnswer: "Assi Ghat sits at the southern end of Varanasi's riverfront in Shivala. It is open around the clock and is busiest for the dawn ritual and the evening aarti. To get the steps mostly to yourself, come between 10am and 2pm on a weekday, and stay away on weekends from 5pm to 11pm, when the crowds peak."
 faq:
-  - q: "When is the quietest time to visit Assi Ghat?"
-    a: "Weekdays from 10am to 2pm are usually the quietest. The busiest stretch is weekends from 5pm to 11pm, when the evening aarti crowd arrives."
-  - q: "How do I get to Assi Ghat?"
-    a: "Take an auto-rickshaw or e-rickshaw to Assi crossing in Shivala, then walk a short way to the river. It's about 2 km from Banaras Hindu University. Banaras station is the nearest railhead."
-  - q: "Is Assi Ghat open at night?"
-    a: "Yes. At the moment it's listed as open 24 hours, and the evening aarti and weekend nights draw the biggest crowds."
-  - q: "What time does the morning ceremony start?"
-    a: "Subah-e-Banaras starts before sunrise, so the time shifts with the season. Check locally the day before."
-  - q: "What's near Assi Ghat?"
-    a: "Tulsi Ghat is the next ghat north. Further along the river are Harishchandra, Dashashwamedh and Manikarnika ghats, reachable by boat or a riverside walk of about an hour. Banaras Hindu University is roughly 2 km inland."
+  - q: When is the quietest time to visit Assi Ghat?
+    a: Weekdays from 10am to 2pm are usually the quietest. The busiest stretch is weekends from 5pm to 11pm, when the evening aarti crowd arrives.
+  - q: How do I get to Assi Ghat?
+    a: Take an auto-rickshaw or e-rickshaw to Assi crossing in Shivala, then walk a short way to the river. It's about 2 km from Banaras Hindu University. Banaras station is the nearest railhead.
+  - q: Is Assi Ghat open at night?
+    a: Yes. It's listed as open 24 hours, and the evening aarti and weekend nights draw the biggest crowds.
+  - q: What time does the morning ceremony start?
+    a: Subah-e-Banaras starts before sunrise, so the time shifts with the season. Check locally the day before.
+  - q: What's near Assi Ghat?
+    a: Tulsi Ghat is the next ghat north. Further along the river are Harishchandra, Dashashwamedh and Manikarnika ghats, reachable by boat or a riverside walk of about an hour. Banaras Hindu University is roughly 2 km inland.
 aiGenerated: true
 draft: false
 ---

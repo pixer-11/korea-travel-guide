@@ -68,34 +68,18 @@ place:
 tags:
   - buenos aires
   - El Ateneo Grand Splendid
-quickAnswer: >-
-  El Ateneo Grand Splendid is a 1919 theatre turned bookshop at Av. Santa Fe
-  1860, on the Barrio Norte–Recoleta edge of Buenos Aires, where you browse in
-  the old stalls and boxes under a painted dome. Go between 9am and 10am on a
-  weekday or Saturday morning before noon. Avoid weekend afternoons from 12pm to
-  8pm, and remember that on Sundays it currently opens at noon.
+quickAnswer: El Ateneo Grand Splendid is a 1919 theatre turned bookshop at Av. Santa Fe 1860, on the Barrio Norte–Recoleta edge of Buenos Aires, where you browse in the old stalls and boxes under a painted dome. Go between 9am and 10am on a weekday or Saturday morning before noon. Avoid weekend afternoons from 12pm to 8pm, and remember that on Sundays it opens at noon.
 faq:
   - q: When is the quietest time to visit El Ateneo Grand Splendid?
-    a: >-
-      Weekdays from 9am to 10am, and weekends from 9am to 12pm. Only Saturday
-      gets that morning window, because Sunday opening is currently noon. Avoid
-      weekends between 12pm and 8pm, the busiest stretch.
+    a: Weekdays from 9am to 10am, and weekends from 9am to 12pm. Only Saturday gets that morning window, because Sunday opening is noon. Avoid weekends between 12pm and 8pm, the busiest stretch.
   - q: How do I get there by Subte?
-    a: >-
-      Take Line D to Callao station and walk a few blocks to Av. Santa Fe 1860,
-      just off the Callao corner on the Barrio Norte–Recoleta edge.
+    a: Take Line D to Callao station and walk a few blocks to Av. Santa Fe 1860, just off the Callao corner on the Barrio Norte–Recoleta edge.
   - q: How long should I spend there?
-    a: >-
-      45 minutes to an hour is enough to walk the floor and balconies. Add time
-      if you sit at the café on the old stage.
+    a: 45 minutes to an hour is enough to walk the floor and balconies. Add time if you sit at the café on the old stage.
   - q: Are there books in English?
-    a: >-
-      Yes, but only a small section. Most of the stock is Spanish-language. Ask
-      staff for 'libros en inglés' and they'll point you to it.
+    a: Yes, but only a small section. Most of the stock is Spanish-language. Ask staff for 'libros en inglés' and they'll point you to it.
   - q: What else is nearby?
-    a: >-
-      Recoleta Cemetery is about a 15-minute walk north. Avenida Santa Fe itself
-      is lined with shops in both directions.
+    a: Recoleta Cemetery is about a 15-minute walk north. Avenida Santa Fe itself is lined with shops in both directions.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-26'
@@ -123,9 +107,9 @@ The nearest Subte stop is **Callao station on Line D**, a few blocks' walk along
 
 ## Timing around the crowds
 
-Very large numbers of people visit, and the crowd data is clear. On weekdays it is quietest between **9am and 10am**. On weekends it is quietest from **9am to 12pm**, which in practice means Saturday, because Sunday doors currently open at noon.
+Very large numbers of people visit, and the crowd data is clear. On weekdays it is quietest between **9am and 10am**. On weekends it is quietest from **9am to 12pm**, which in practice means Saturday, because Sunday doors open at noon.
 
-Don't come between **12pm and 8pm on a weekend**. That's when the main floor fills and the balcony railings get a line of people waiting to take the overhead shot. At the moment it closes at 9pm every day. Weekday evenings are a fair backup if mornings don't work for you.
+Don't come between **12pm and 8pm on a weekend**. That's when the main floor fills and the balcony railings get a line of people waiting to take the overhead shot. It closes at 9pm every day. Weekday evenings are a fair backup if mornings don't work for you.
 
 ## Browsing, sitting and photographing
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: aswan-unfinished-obelisk
-srcHash: '65e3aca1f501'
+srcHash: '402ca00a1773'
 title: 'Obelisco Inacabado de Asuán: guía de viaje (4.3★)'
 description: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro, junto al Cementerio Fatimí y el Museo Nubio, se encuentra el Obelisco Inacabado. 4.3★ (5,788 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro y cerca del Cementerio Fatimí y del Museo Nubio, se encuentra el Obelisco Inacabado. Calcule entre 30 y 60 minutos para la visita y procure llegar temprano: en la actualidad el recinto abre a las 7am y cierra a las 4pm, y a mediodía el granito al descubierto apenas ofrece sombra. Como el horario varía a lo largo del año, conviene consultar la web oficial de antigüedades antes de ir.'
+quickAnswer: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro y cerca del Cementerio Fatimí y del Museo Nubio, se encuentra el Obelisco Inacabado. Calcule entre 30 y 60 minutos para la visita y procure llegar temprano: el recinto abre a las 7am y cierra a las 4pm, y a mediodía el granito al descubierto apenas ofrece sombra. Como el horario varía a lo largo del año, conviene consultar la web oficial de antigüedades antes de ir.'
 faq:
   - q: ¿Cuánto tiempo hace falta para visitar el Obelisco Inacabado?
     a: La mayoría de los visitantes le dedica entre 30 y 60 minutos. Es tiempo suficiente para recorrer la pasarela que rodea el obelisco, subir a la plataforma elevada y ver las paredes de la cantera cercanas, aún marcadas por las herramientas.
   - q: ¿A qué hora abre el Obelisco Inacabado?
-    a: En la actualidad abre a las 7am y cierra a las 4pm. Dado que el horario cambia según la temporada, consulte en la web oficial de antigüedades egipcias el horario vigente este mes.
+    a: Abre a las 7am y cierra a las 4pm. Dado que el horario cambia según la temporada, consulte en la web oficial de antigüedades egipcias el horario vigente este mes.
   - q: ¿Cómo se llega desde el centro de Asuán?
     a: Lo más práctico es tomar un taxi o ir con el conductor de una excursión. El recinto se halla en las Canteras del Norte, en el extremo sur de la ciudad, cerca del Cementerio Fatimí y del Museo Nubio. Acuerde la tarifa antes de salir.
   - q: ¿Con qué otras visitas se puede combinar?
@@ -43,7 +43,7 @@ Muchos lo incluyen en un recorrido matinal con la Presa Alta de Asuán y el Temp
 
 ## Cómo sortear el calor y los grupos organizados
 
-Es un lugar muy concurrido y con muy poca sombra. La cantera, una hondonada de granito desnudo, devuelve el sol con fuerza. En la actualidad abre a las 7am; llegar a esa hora le permitirá disfrutar del aire más fresco y tener más posibilidades de alcanzar la plataforma antes que los autocares, que suelen seguir el mismo circuito de la Presa Alta y Filae.
+Es un lugar muy concurrido y con muy poca sombra. La cantera, una hondonada de granito desnudo, devuelve el sol con fuerza. Abre a las 7am; llegar a esa hora le permitirá disfrutar del aire más fresco y tener más posibilidades de alcanzar la plataforma antes que los autocares, que suelen seguir el mismo circuito de la Presa Alta y Filae.
 
 El cierre figura ahora a las 4pm, aunque el horario cambia según la temporada, así que no planee una visita a última hora de la tarde sin comprobarlo antes. En los meses más calurosos, madrugar es imprescindible. Lleve sombrero y más agua de la que crea necesaria para 45 minutos.
 

@@ -37,18 +37,18 @@ place:
 tags:
   - "adelaide"
   - "bookshop"
-quickAnswer: "Imprints Booksellers is an independent bookshop at 107 Hindley St in Adelaide's West End, a few minutes' walk west of Rundle Mall and King William Street. It's currently open Monday to Saturday 10am–5:30pm and closed on Sundays, so plan it as a daytime stop. Allow 30–60 minutes and combine it with the State Library or Art Gallery on North Terrace."
+quickAnswer: Imprints Booksellers is an independent bookshop at 107 Hindley St in Adelaide's West End, a few minutes' walk west of Rundle Mall and King William Street. It's open Monday to Saturday 10am–5:30pm and closed on Sundays, so plan it as a daytime stop. Allow 30–60 minutes and combine it with the State Library or Art Gallery on North Terrace.
 faq:
-  - q: "Where exactly is Imprints Booksellers?"
-    a: "It's at 107 Hindley St in Adelaide's West End. Walk west from Rundle Mall across King William Street and continue along Hindley Street. Adelaide Railway Station and the North Terrace tram stops are a short walk away."
-  - q: "Is Imprints Booksellers open on Sundays?"
-    a: "No. At the moment it opens Monday to Saturday, 10am–5:30pm, and is closed on Sundays. Check its listing before going, especially around public holidays."
-  - q: "How long should I spend there?"
-    a: "About 30 minutes for a browse, or up to an hour if you want to look through the shelves properly and ask staff for recommendations."
-  - q: "Can the shop get a book that isn't on the shelf?"
-    a: "Independent booksellers can usually order titles in. Ask at the counter, and check how long it takes if you're only in Adelaide for a few days."
-  - q: "What's nearby to combine with a visit?"
-    a: "The State Library of South Australia and the Art Gallery of South Australia are on North Terrace, just north of Hindley Street. Rundle Mall is directly east, and Adelaide Central Market is about a 15-minute walk south."
+  - q: Where exactly is Imprints Booksellers?
+    a: It's at 107 Hindley St in Adelaide's West End. Walk west from Rundle Mall across King William Street and continue along Hindley Street. Adelaide Railway Station and the North Terrace tram stops are a short walk away.
+  - q: Is Imprints Booksellers open on Sundays?
+    a: No. It opens Monday to Saturday, 10am–5:30pm, and is closed on Sundays. Check its listing before going, especially around public holidays.
+  - q: How long should I spend there?
+    a: About 30 minutes for a browse, or up to an hour if you want to look through the shelves properly and ask staff for recommendations.
+  - q: Can the shop get a book that isn't on the shelf?
+    a: Independent booksellers can usually order titles in. Ask at the counter, and check how long it takes if you're only in Adelaide for a few days.
+  - q: What's nearby to combine with a visit?
+    a: The State Library of South Australia and the Art Gallery of South Australia are on North Terrace, just north of Hindley Street. Rundle Mall is directly east, and Adelaide Central Market is about a 15-minute walk south.
 aiGenerated: true
 draft: false
 ---
@@ -74,7 +74,7 @@ The shop doesn't publish a single signature section or specialty, so don't arriv
 
 ## Hindley Street by daylight
 
-The shop's hours shape how you'll experience the street. At the moment Imprints opens at 10am and closes at 5:30pm, Monday to Saturday. That's almost exactly the window when Hindley Street is a quiet commercial street rather than a nightlife strip.
+The shop's hours shape how you'll experience the street. Imprints opens at 10am and closes at 5:30pm, Monday to Saturday. That's almost exactly the window when Hindley Street is a quiet commercial street rather than a nightlife strip.
 
 This works in your favour. A mid-morning or early-afternoon walk down Hindley shows you the West End's daytime life: cafés, small businesses and the university crowd. It's also a reminder that Adelaide's city grid is compact. The shift from the shopping crowds of Rundle Mall to the quieter West End takes one crossing at King William Street.
 

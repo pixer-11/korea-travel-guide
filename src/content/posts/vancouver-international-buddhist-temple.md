@@ -54,18 +54,18 @@ place:
 tags:
   - "vancouver"
   - "historic site"
-quickAnswer: "The International Buddhist Temple sits at 9160 Steveston Highway in Richmond, about a half-hour drive south of downtown Vancouver. It is a Chinese imperial-style temple with a courtyard garden, and a visit takes 60–90 minutes. At the moment it opens 9am–5pm. It is calmest on weekdays between 9am and 10am or 4pm and 5pm, and weekends stay busy from 10am to 5pm."
+quickAnswer: The International Buddhist Temple sits at 9160 Steveston Highway in Richmond, about a half-hour drive south of downtown Vancouver. It is a Chinese imperial-style temple with a courtyard garden, and a visit takes 60–90 minutes. It opens 9am–5pm. It is calmest on weekdays between 9am and 10am or 4pm and 5pm, and weekends stay busy from 10am to 5pm.
 faq:
-  - q: "When is the quietest time to visit the International Buddhist Temple?"
-    a: "On weekdays it is calmest between 9am and 10am and between 4pm and 5pm. Weekends usually stay busy from 10am to 5pm, so arrive near the 9am opening if you have to go on a Saturday or Sunday."
-  - q: "How do I get there from downtown Vancouver?"
-    a: "Driving is easiest: head south to Highway 99 and exit at Steveston Highway, about 30 minutes without traffic. On transit, take the Canada Line to Richmond–Brighouse, then a local bus or taxi east along Steveston Highway. Check TransLink for current routes."
-  - q: "How long should I spend there?"
-    a: "Allow 60–90 minutes to see the courtyard, the main hall and the garden. Plan on closer to two hours if you are photographing the architecture or want to sit quietly."
-  - q: "Is there a dress code?"
-    a: "There is no formal uniform, but this is an active place of worship. Cover your shoulders, take off your hat inside the halls, keep your voice down and follow the posted photography signs."
-  - q: "Can I book a guided tour?"
-    a: "Group tours are offered by appointment, so contact the temple in advance. Individual visitors can walk in during opening hours, which are currently 9am–5pm daily but can change around festivals."
+  - q: When is the quietest time to visit the International Buddhist Temple?
+    a: On weekdays it is calmest between 9am and 10am and between 4pm and 5pm. Weekends usually stay busy from 10am to 5pm, so arrive near the 9am opening if you have to go on a Saturday or Sunday.
+  - q: How do I get there from downtown Vancouver?
+    a: 'Driving is easiest: head south to Highway 99 and exit at Steveston Highway, about 30 minutes without traffic. On transit, take the Canada Line to Richmond–Brighouse, then a local bus or taxi east along Steveston Highway. Check TransLink for current routes.'
+  - q: How long should I spend there?
+    a: Allow 60–90 minutes to see the courtyard, the main hall and the garden. Plan on closer to two hours if you are photographing the architecture or want to sit quietly.
+  - q: Is there a dress code?
+    a: There is no formal uniform, but this is an active place of worship. Cover your shoulders, take off your hat inside the halls, keep your voice down and follow the posted photography signs.
+  - q: Can I book a guided tour?
+    a: Group tours are offered by appointment, so contact the temple in advance. Individual visitors can walk in during opening hours, which are 9am–5pm daily but can change around festivals.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
@@ -115,7 +115,7 @@ Timing decides how peaceful your visit feels. On weekdays it is quietest between
 
 Weekends are a different place. The busy period usually runs from 10am to 5pm, which is the whole of the open day after the first hour. Try not to arrive mid-morning on a Saturday or Sunday expecting calm. If a weekend is your only option, come early.
 
-At the moment the gates open 9am–5pm every day of the week. Temple hours can change around festivals and holidays, so check the temple's official channels before a special trip. Buddhist festival days, such as celebrations around the Buddha's birthday in spring, bring far bigger crowds and more ceremony.
+The gates open 9am–5pm every day of the week. Temple hours can change around festivals and holidays, so check the temple's official channels before a special trip. Buddhist festival days, such as celebrations around the Buddha's birthday in spring, bring far bigger crowds and more ceremony.
 
 ## Pairing it with a Richmond afternoon
 

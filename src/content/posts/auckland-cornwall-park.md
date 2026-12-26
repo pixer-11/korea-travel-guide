@@ -74,7 +74,7 @@ faq:
   - q: Is there still a tree on One Tree Hill?
     a: The lone Monterey pine was removed in 2000 after it was attacked. Native trees were planted on the summit in 2016. The obelisk and Sir John Logan Campbell's grave remain at the top.
   - q: What are the opening hours?
-    a: Currently the park opens 7am to 8pm every day of the week. Hours change through the year, so check the official Cornwall Park website before an early or late visit.
+    a: The park opens 7am to 8pm every day of the week. Hours change through the year, so check the official Cornwall Park website before an early or late visit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -119,7 +119,7 @@ Timing makes a big difference here. On weekdays it is quietest between 7am and 9
 
 If you can, avoid visiting on a Saturday or Sunday between 8am and 5pm. That is when parking bays fill, the summit gets crowded and the café queue grows. An early weekday start gets you the cone with mostly runners and sheep for company.
 
-At the moment the park is open 7am to 8pm daily. Park hours shift through the year, though, so check the official Cornwall Park website for this month's times before planning an evening walk.
+The park is open 7am to 8pm daily. Park hours shift through the year, though, so check the official Cornwall Park website for this month's times before planning an evening walk.
 
 ## Getting to Epsom
 

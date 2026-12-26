@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cambridge-castle-mound
-srcHash: '086aa786046d'
+srcHash: 'fbb198cc49a2'
 title: 'Castle Mound: guía de viaje de Cambridge (4.2★)'
 description: En Castle St, justo al norte del río Cam, se alza Castle Mound, una colina de hierba con escalones desde la que en unos 15 minutos se domina una amplia vista de las agujas de Cambridge. Con 4.2★ (715 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: En Castle St, justo al norte del río Cam, se alza Castle Mound, una colina de hierba con escalones desde la que en unos 15 minutos se domina una amplia vista de las agujas de Cambridge. Según la información actual, abre las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 9am; conviene evitar las de 11am–12pm y 1pm–10pm, que suelen ser las de mayor afluencia.
+quickAnswer: En Castle St, justo al norte del río Cam, se alza Castle Mound, una colina de hierba con escalones desde la que en unos 15 minutos se domina una amplia vista de las agujas de Cambridge. Según la información publicada, abre las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 9am; conviene evitar las de 11am–12pm y 1pm–10pm, que suelen ser las de mayor afluencia.
 faq:
   - q: ¿Dónde se encuentra Castle Mound en Cambridge?
     a: 'Su dirección es Castle St, Cambridge CB3 0RG. Corona Castle Hill, en la orilla norte del río Cam. Desde la plaza del mercado (Market Square) se llega en unos 10–15 minutos: basta con cruzar el puente de Magdalene (Magdalene Bridge) y subir por Castle Street.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hace falta para visitar Castle Mound?
     a: Subir los escalones lleva apenas unos minutos. La mayoría de los visitantes dedica en total entre 15 y 30 minutos a disfrutar del panorama e identificar los edificios de los colegios universitarios.
   - q: ¿Se puede visitar Castle Mound de noche?
-    a: Google indica actualmente que abre las 24 horas. Aun así, se trata de un espacio público al aire libre cuyo acceso puede variar, por lo que conviene informarse sobre el terreno antes de planear una visita a última hora.
+    a: Google indica que abre las 24 horas. Aun así, se trata de un espacio público al aire libre cuyo acceso puede variar, por lo que conviene informarse sobre el terreno antes de planear una visita a última hora.
   - q: ¿Qué hay cerca de Castle Mound?
     a: En la propia Castle Street se encuentra Kettle's Yard, y al pie de la colina está el Museo de Cambridge (Museum of Cambridge). Bajando unos minutos a pie se llega al puente de Magdalene y a Quayside, el embarcadero de donde parten las bateas (punts).
 ---
@@ -32,7 +32,7 @@ El montículo queda algo apartado de la calzada, detrás del antiguo recinto de 
 
 ## Cuándo subir
 
-La subida en sí apenas lleva unos minutos. Casi todo el mundo se queda entre 15 y 30 minutos, o algo más si trae algo para comer. Aunque Google indica actualmente que abre las 24 horas, se trata de un espacio público al aire libre cuyo acceso puede variar, de modo que conviene comprobarlo antes de planear una visita a última hora.
+La subida en sí apenas lleva unos minutos. Casi todo el mundo se queda entre 15 y 30 minutos, o algo más si trae algo para comer. Aunque Google indica que abre las 24 horas, se trata de un espacio público al aire libre cuyo acceso puede variar, de modo que conviene comprobarlo antes de planear una visita a última hora.
 
 - **Horas más tranquilas:** los fines de semana de 7am a 9am. Las vistas suelen ser nítidas y a menudo tendrá la cima para usted solo.
 - **Horas de mayor afluencia:** los fines de semana de 11am–12pm y de 1pm–10pm. Si quiere fotos sin desconocidos, mejor evítelas.

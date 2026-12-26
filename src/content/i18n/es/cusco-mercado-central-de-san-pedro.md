@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-mercado-central-de-san-pedro
-srcHash: 'e25af03792aa'
+srcHash: 'd7272f08b3e5'
 title: 'Mercado Central de San Pedro: guía de viaje de Cusco (4.3★)'
 description: A 10 minutos a pie al suroeste de la Plaza de Armas se encuentra el Mercado Central de San Pedro, el gran mercado cubierto de Cusco. Tiene una valoración de 4.3★ con 46,008 reseñas; aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: A 10 minutos a pie al suroeste de la Plaza de Armas se levanta el Mercado Central de San Pedro, el principal mercado cubierto de Cusco. Merece la pena ir a desayunar un jugo, tomar un plato de sopa en sus mostradores y recorrer los pasillos de productos frescos. Hay más calma entre las 7am–9am los días laborables y entre las 7am–8am los fines de semana. Conviene evitar las tardes del fin de semana, porque la afluencia no decae desde las 10am hasta el cierre de las 6pm del sábado.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Mercado Central de San Pedro?
     a: Entre semana, de 7am a 9am; el fin de semana, de 7am a 8am. Los sábados y domingos, entre las 10am y las 6pm, se alcanza la mayor afluencia, así que es mejor evitar esa franja.
   - q: ¿Cuál es el horario?
-    a: Por ahora abre todos los días a las 6:30am. De domingo a viernes cierra a las 4pm, y el sábado, a las 6pm. Como el horario puede cambiar, compruébelo antes de ir.
+    a: Abre todos los días a las 6:30am. De domingo a viernes cierra a las 4pm, y el sábado, a las 6pm. Como el horario puede cambiar, compruébelo antes de ir.
   - q: ¿Cómo se llega desde la Plaza de Armas?
     a: Basta con caminar unos 10 minutos hacia el suroeste por la calle Mantas y la calle Santa Clara, pasando bajo el Arco de Santa Clara. El mercado queda frente a la Iglesia de San Pedro.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -42,7 +42,7 @@ Recorrer los pasillos y tomar un tentempié lleva entre 45 minutos y una hora. S
 
 Desde la Plaza de Armas se baja por la calle Mantas y la calle Santa Clara. Por el camino aparecen el Arco de Santa Clara y la Iglesia de Santa Clara; la entrada del mercado da a una pequeña plaza, frente a la Iglesia de San Pedro. El trayecto dura unos 10 minutos.
 
-Actualmente abre a las 6:30am todos los días. Cierra a las 4pm casi toda la semana y a las 6pm los sábados, de modo que, si quiere encontrar los mostradores de comida aún en marcha, llegue a primera hora de la tarde como muy tarde. Los momentos más tranquilos son de 7am a 9am entre semana y de 7am a 8am el fin de semana. Procure no ir un sábado o un domingo después de las 10am, porque desde entonces y hasta el cierre los pasillos están abarrotados.
+Abre a las 6:30am todos los días. Cierra a las 4pm casi toda la semana y a las 6pm los sábados, de modo que, si quiere encontrar los mostradores de comida aún en marcha, llegue a primera hora de la tarde como muy tarde. Los momentos más tranquilos son de 7am a 9am entre semana y de 7am a 8am el fin de semana. Procure no ir un sábado o un domingo después de las 10am, porque desde entonces y hasta el cierre los pasillos están abarrotados.
 
 ## Pagos, regateo y fotografías en San Pedro
 
