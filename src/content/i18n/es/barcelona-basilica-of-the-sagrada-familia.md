@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-basilica-of-the-sagrada-familia
-srcHash: 'd827cf189600'
+srcHash: '2d321e62a8f4'
 title: 'Basílica de la Sagrada Familia: Guía de viaje de Barcelona'
 description: 'Cómo visitar la Sagrada Família: horario según la época del año, entradas solo por internet, las horas con mejor luz, la subida a las torres y las normas de vestimenta.'
 quickAnswer: Compre la entrada por internet antes del viaje. La Sagrada Família solo vende entradas con hora en su web y en su aplicación oficial, desde unos dos meses antes. Vaya a las 9:00 (a las 10:30 los domingos) si busca la hora más tranquila y la luz azul y verde, o a última hora de la tarde si prefiere los rojos. Lleve un documento con foto y llegue 15 minutos antes, porque a quien llega tarde no se le deja entrar. Calcule entre 60 y 90 minutos, y 45 más si sube a una torre. La estación de metro Sagrada Família (líneas 2 y 5) está justo al lado.
@@ -62,10 +62,10 @@ De 9:00 a 10:00 es la hora de silencio. Las audioguías se escuchan con auricula
 
 - **Compre por internet.** Las entradas se venden solo en la web y en la aplicación oficiales. Allí mismo, unos códigos QR alrededor del templo venden lo que quede para ese día.
 - **Lleve un documento con foto.** Cada entrada lleva un nombre, que después no se puede cambiar.
-- **Sea puntual.** La entrada solo vale para la hora indicada. Para cambiar o anular la visita, pídalo al menos 48 horas antes.
+- **Sea puntual.** La entrada solo vale para la hora indicada y, como norma general, no se cambia ni se devuelve. Si le surge un imprevisto, consúltelo al menos 48 horas antes.
 - **Vístase como para una iglesia.** Los pantalones cortos y las faldas deben llegar a medio muslo, y no se entra con bañador ni con ropa transparente. Dentro hay que quitarse el sombrero o la gorra.
 - **Vaya ligero.** Revisan los bolsos en la puerta, no se puede entrar con comida ni bebida y no hay consigna para maletas.
 
 ## Cerca de allí
 
-Cruce Carrer de la Marina hasta la plaza de Gaudí, donde un estanque refleja la fachada del Nacimiento. La avenida de Gaudí, llena de terrazas, lleva del templo al Hospital de Sant Pau, otra joya de la misma época. Para ver más Gaudí, tome la línea 5 dos paradas hasta Diagonal, junto a Casa Milà. Casa Batlló queda un poco más abajo por Passeig de Gràcia.
+Cruce Carrer de la Marina hasta la plaza de Gaudí, donde un estanque refleja la fachada del Nacimiento. La avenida de Gaudí, llena de terrazas, lleva del templo al Hospital de Sant Pau, otra joya de la misma época. Para ver más Gaudí, tome la línea 5 hasta Diagonal, junto a Casa Milà. Casa Batlló queda un poco más abajo por Passeig de Gràcia.

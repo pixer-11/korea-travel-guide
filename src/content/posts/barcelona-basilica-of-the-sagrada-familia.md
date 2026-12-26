@@ -34,6 +34,26 @@ place:
   lng: 2.1743558
   phone: +34 932 08 04 14
   hoursOmitted: 'Seasonal: Google keeps the April to September hours all year; from November to February the church closes at 6pm (sagradafamilia.org)'
+  busyness:
+    updated: '2026-07-23'
+    weekdayQuiet:
+      - 9
+    weekdayBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+    weekendQuiet: []
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+    venueId: ven_734a32714b3847446e4d555249427069794e3239735f6b4a496843
 tags:
   - barcelona
   - Sagrada Familia
@@ -97,10 +117,10 @@ From 9am to 10am is a quiet hour. You need earphones for any audio guide, and vi
 
 - **Buy online.** Tickets are sold on the official website and app only. On the spot, QR codes around the church sell whatever is left for that day.
 - **Bring photo ID.** Each ticket carries a name, and it can't be changed later.
-- **Be on time.** A ticket is valid only for the time on it. To move or cancel a visit, ask at least 48 hours ahead.
+- **Be on time.** A ticket is valid only for the time on it, and as a rule it can't be exchanged or refunded. If something comes up, ask at least 48 hours ahead.
 - **Dress for a church.** Shorts and skirts must reach mid-thigh, and swimwear and see-through clothes are refused. Hats come off inside.
 - **Travel light.** Bags are checked at the door, food and drink aren't allowed in, and there are no lockers for suitcases.
 
 ## Nearby
 
-Cross Carrer de la Marina to Plaça de Gaudí, where a pond mirrors the Nativity façade. Avinguda de Gaudí, lined with café terraces, leads from the church to Hospital de Sant Pau, another landmark of the same period. For more Gaudí, take Line 5 two stops to Diagonal for Casa Milà. Casa Batlló is a short walk further down Passeig de Gràcia.
+Cross Carrer de la Marina to Plaça de Gaudí, where a pond mirrors the Nativity façade. Avinguda de Gaudí, lined with café terraces, leads from the church to Hospital de Sant Pau, another landmark of the same period. For more Gaudí, take Line 5 to Diagonal for Casa Milà. Casa Batlló is a short walk further down Passeig de Gràcia.
