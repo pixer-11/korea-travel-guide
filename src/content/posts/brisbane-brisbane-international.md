@@ -42,7 +42,7 @@ draft: false
 eventVerifiedOn: '2026-12-24'
 eventOffers:
   url: https://www.ticketmaster.com.au/brisbaneinternational
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 ## Eight days on the Tennyson hardcourts
 
@@ -81,7 +81,7 @@ A ground pass is the flexible choice: it lets you wander between outside courts.
 
 ## Brisbane in January: sun, humidity and the afternoon storm
 
-This section is about weather, not tennis. The tournament falls in the hottest and most humid part of Brisbane's year, and the subtropical sun is strong even under light cloud. Daytime temperatures in the low 30s are normal, and the outside courts give you little shade.
+This section is about weather, not tennis. The tournament falls in the hottest and most humid part of Brisbane's year, and the subtropical sun is strong even under light cloud. Daytime temperatures in the low 30s°C (around 90°F) are normal, and the outside courts give you little shade.
 
 Summer also brings sudden afternoon thunderstorms to southeast Queensland. They can roll in fast and stop play on the outside courts for a while. The court in Pat Rafter Arena sits under a fixed roof, so feature matches often keep going in a downpour while the outer courts are covered.
 

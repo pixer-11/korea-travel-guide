@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-springs-preserve
-srcHash: '5296716e532a'
+srcHash: '07b84b248821'
 title: 'Springs Preserve: Guía de viaje de Las Vegas'
 description: Springs Preserve es un oasis desértico de 180 acres ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los manantiales que le dieron su nombre a Las Vegas.
 quickAnswer: Springs Preserve es un oasis desértico de 180 acres ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los verdaderos manantiales de agua dulce que le dieron su nombre a Las Vegas. Planea entre 3 y 4 horas para recorrer los senderos, los jardines botánicos y los museos, y llega justo a la apertura, a las 9am; el lugar cierra los martes y miércoles, y los senderos y exhibiciones están concurridos durante todo el día los fines de semana. Es un sitio realmente querido y muy visitado, así que más que un lugar por descubrir, es un lugar bien gestionado que conviene visitar en el momento adecuado.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: 'Ve justo a la apertura, a las 9am, sobre todo los lunes, jueves y viernes (cierra los martes y miércoles): el flujo de visitantes alcanza su pico de 10am a 2pm, así que en la primera hora te adelantas a las multitudes. Los fines de semana la previsión no marca ninguna franja tranquila y todo el horario de 9am a 4pm es concurrido.'
   - q: ¿Vale la pena visitar Springs Preserve en verano?
-    a: Los senderos están mayormente sin sombra, así que las tardes de verano (con frecuencia por encima de 100°F) pueden ser difíciles de recorrer. La primavera y el otoño, o una visita de verano bien temprano justo a la apertura, hacen que el paseo sea mucho más cómodo.
+    a: Los senderos están mayormente sin sombra, así que las tardes de verano (con frecuencia por encima de los 38 °C, 100 °F) pueden ser difíciles de recorrer. La primavera y el otoño, o una visita de verano bien temprano justo a la apertura, hacen que el paseo sea mucho más cómodo.
 ---
 
 ## Por qué ir
@@ -44,7 +44,7 @@ Los niños se sienten atraídos por la exhibición interactiva Boomtown 1905 y l
 
 Springs Preserve mantiene un horario más restringido que la mayoría de las atracciones de Las Vegas, así que verifica el horario actual antes de ir, ya que no abre todos los días. Organiza tu visita en función de ese horario primero; nada es peor que llegar hasta allí y encontrar las puertas cerradas. Los lunes, jueves y viernes, llegar justo a la apertura es la mejor decisión posible: los senderos están con sombra y frescos, la luz es suave para tomar fotos sobre los humedales, y te adelantarás a las multitudes del mediodía en las entradas de los museos.
 
-Como es un lugar al aire libre y en gran parte sin sombra una vez que el sol sube, esta es también una visita ideal para primavera u otoño si tienes la posibilidad de elegir; las tardes de verano en el desierto bajo suelen superar los 100°F, y los senderos ofrecen poco alivio del calor después de media mañana.
+Como es un lugar al aire libre y en gran parte sin sombra una vez que el sol sube, esta es también una visita ideal para primavera u otoño si tienes la posibilidad de elegir; las tardes de verano en el desierto bajo suelen superar los 38 °C (100 °F), y los senderos ofrecen poco alivio del calor después de media mañana.
 
 ## Cómo visitarlo como un local
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-diego-san-diego-open-atp-challenger
-srcHash: '8ee72a4bf5ff'
+srcHash: '78318e7c06a1'
 title: 圣地亚哥公开赛（ATP挑战赛）：日程、门票与场馆（圣地亚哥）
 description: 圣地亚哥公开赛（ATP挑战赛）是在圣地亚哥举办的挑战赛75级别硬地赛事，本届日程为2027年1月18日至24日。
 quickAnswer: 圣地亚哥公开赛（ATP挑战赛）是在圣地亚哥举办的挑战赛75级别硬地赛事，本届日程为2027年1月18日至24日。往届比赛的举办地是巴恩斯网球中心（Barnes Tennis Center），位于西波因特洛马大道（West Point Loma Boulevard），离海洋海滩（Ocean Beach）不远。赛历、签表和赛果由ATP挑战赛巡回赛在atptour.com上发布。
@@ -28,7 +28,7 @@ faq:
 
 赛事的固定主场是巴恩斯网球中心（Barnes Tennis Center）。这座大型公共网球设施坐落在西波因特洛马大道（West Point Loma Boulevard），夹在米德韦区（Midway）与海洋海滩（Ocean Beach）之间。一排排室外硬地球场呈网格状排开，从一片场地走到另一片场地，用不了一分钟。几片主场地四周设有低矮的看台。
 
-紧挨着中心的是圣地亚哥河河道和罗布球场（Robb Field）。往西走几步就是海洋海滩北端的狗狗海滩（Dog Beach）。圣地亚哥的1月通常气候温和干爽，白天气温在华氏65度上下。午后常常阳光明媚，不过太阳一落山，海上吹来的风很快就让空气凉下来。
+紧挨着中心的是圣地亚哥河河道和罗布球场（Robb Field）。往西走几步就是海洋海滩北端的狗狗海滩（Dog Beach）。圣地亚哥的1月通常气候温和干爽，白天气温在18°C上下。午后常常阳光明媚，不过太阳一落山，海上吹来的风很快就让空气凉下来。
 
 - **自驾**：沿8号州际公路开到西端，可直达西波因特洛马大道，中心内设有停车场。
 - **公交**：圣地亚哥都会交通系统（MTS）有公交线路往返老城交通中心（Old Town Transit Center）与海洋海滩。老城也通有轨电车（Trolley）和通勤铁路（Coaster）。

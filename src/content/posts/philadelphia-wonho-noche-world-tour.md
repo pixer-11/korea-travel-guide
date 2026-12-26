@@ -40,7 +40,7 @@ faq:
   - q: How do people get to concerts in Philadelphia?
     a: Most fans take SEPTA. The Broad Street Line runs to the South Philadelphia Sports Complex (NRG Station) and along North Broad Street, and the Market-Frankford Line crosses Center City to Fishtown. Out-of-town fans arriving by train come into 30th Street Station.
   - q: What should I expect from the weather?
-    a: Late-January highs in Philadelphia are around 40°F, and nights fall below freezing. Fans waiting in an outdoor queue usually wear layers and use the venue's coat check once inside.
+    a: Late-January highs in Philadelphia are around 5°C (40°F), and nights fall below freezing. Fans waiting in an outdoor queue usually wear layers and use the venue's coat check once inside.
   - q: Do fans bring lightsticks?
     a: Yes. Most of Wonho's fans, known as Wenee, carry his official lightstick. They also learn the fan chants, and many trade free photo cards and slogans in the queue.
 aiGenerated: true
@@ -49,6 +49,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.com/event/vv17FZ_4GkHLdzBq/wonho-2027-world-tour-noche
+updatedDate: '2026-12-26'
 ---
 
 ## Wonho's night in Philadelphia
@@ -81,7 +82,7 @@ A K-pop crowd follows its own routine. Wonho's fandom is called **Wenee**. At hi
 
 ## Getting there in a Philadelphia January
 
-The cold shapes the night. Average late-January highs in Philadelphia sit around 40°F, and evenings drop below freezing. Fans in a GA queue usually bring layers and hand warmers, then use the coat check inside where there is one.
+The cold shapes the night. Average late-January highs in Philadelphia sit around 5°C (40°F), and evenings drop below freezing. Fans in a GA queue usually bring layers and hand warmers, then use the coat check inside where there is one.
 
 SEPTA's two subway lines reach most of the city's big concert venues. The **Broad Street Line** runs north–south to the South Philadelphia Sports Complex at NRG Station, and it serves North Broad Street on the way. The **Market-Frankford Line** runs east–west through Center City and reaches Fishtown via Girard Station.
 

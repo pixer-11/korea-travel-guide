@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brisbane-brisbane-international
-srcHash: 'f65d4687bcb9'
+srcHash: '943f04626c89'
 title: 'Brisbane International: fechas, entradas y sede (Brisbane)'
 description: Del 3 al 10 de enero de 2027, el Brisbane International se celebra en el Queensland Tennis Centre de Tennyson, un barrio ribereño situado al suroeste del centro de Brisbane.
 quickAnswer: Del 3 al 10 de enero de 2027, el Brisbane International se celebra en el Queensland Tennis Centre de Tennyson, un barrio ribereño situado al suroeste del centro de Brisbane. Este torneo ATP y WTA sobre pista dura abre el verano tenístico australiano antes del Abierto de Australia. Con la entrada del torneo, el transporte público es gratuito, pero durante esos días hay obras en las vías que afectan a los trenes a Yeerongpilly, la estación más cercana. Desde la estación de Corinda sale un autobús lanzadera gratuito.

@@ -37,10 +37,10 @@ faq:
   - q: How do people get to the arena from the airport?
     a: From Phoenix Sky Harbor, the PHX Sky Train connects to Valley Metro Rail at 44th Street/Washington. Take a westbound train to 3rd Street/Washington, a short walk from the arena, and use 3rd Street/Jefferson for the eastbound return.
   - q: What is the weather like in Phoenix in February?
-    a: Days are typically mild and sunny, with highs in the upper 60s to low 70s Fahrenheit. Evenings cool off quickly into the 40s, so most fans bring a light jacket for after the game.
+    a: Days are typically mild and sunny, with highs around 20–23°C (upper 60s to low 70s°F). Evenings cool off quickly to below 10°C (the 40s°F), so most fans bring a light jacket for after the game.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 
 ## Sunday, February 21, on Jefferson Street
@@ -75,9 +75,9 @@ Chase Field, home of baseball's Arizona Diamondbacks, sits a couple of blocks ea
 
 Here is the quirk that sets Phoenix apart from most host cities. February is one of its best months.
 
-Daytime highs in the Valley typically sit somewhere in the upper 60s to low 70s Fahrenheit, with dry air and long stretches of sun. Patio bars and rooftops stay full through the afternoon. That is very different from a February All-Star in a northern city, where the fun stays indoors.
+Daytime highs in the Valley typically sit around 20–23°C (upper 60s to low 70s°F), with dry air and long stretches of sun. Patio bars and rooftops stay full through the afternoon. That is very different from a February All-Star in a northern city, where the fun stays indoors.
 
-The catch comes after sunset. Desert air sheds heat quickly, and evenings often drop into the 40s. Fans walking back from a late Sunday game usually carry a jacket or hoodie they did not need at lunch.
+The catch comes after sunset. Desert air sheds heat quickly, and evenings often drop below 10°C (the 40s°F). Fans walking back from a late Sunday game usually carry a jacket or hoodie they did not need at lunch.
 
 ## Riding Valley Metro to tip-off
 

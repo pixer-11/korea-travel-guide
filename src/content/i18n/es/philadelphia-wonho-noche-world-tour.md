@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philadelphia-wonho-noche-world-tour
-srcHash: '42bdbd12c03f'
+srcHash: 'cbd7bc1f6145'
 title: 'Gira mundial NOCHE de Wonho en Filadelfia: fecha, entradas y recinto'
 description: La gira mundial NOCHE de Wonho tiene parada en Filadelfia el miércoles 27 de enero de 2027, dentro de un recorrido por varias ciudades de Norteamérica que se extiende hasta enero de 2027.
 quickAnswer: La gira mundial NOCHE de Wonho tiene parada en Filadelfia el miércoles 27 de enero de 2027, por la noche. Es una de las fechas del recorrido del cantante por varias ciudades de Norteamérica, que se extiende hasta enero de 2027. El recinto, la hora de apertura de puertas y el plano de asientos figuran en la página de venta de entradas de la fecha de Filadelfia. Quienes asisten suelen organizarse teniendo en cuenta el frío de una noche de enero y las líneas de metro de SEPTA.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se suele llegar a los conciertos en Filadelfia?
     a: La mayoría de los fans utiliza SEPTA. La Broad Street Line llega hasta el complejo deportivo de South Philadelphia (estación NRG Station) y recorre North Broad Street, mientras que la Market-Frankford Line atraviesa Center City hasta Fishtown. Quienes vienen de fuera en tren llegan a 30th Street Station.
   - q: ¿Qué tiempo cabe esperar?
-    a: A finales de enero, las máximas en Filadelfia rondan los 40°F y por la noche las temperaturas bajan de cero. Los fans que esperan en una fila al aire libre suelen abrigarse con varias capas y, una vez dentro, dejan la ropa en el guardarropa del recinto.
+    a: A finales de enero, las máximas en Filadelfia rondan los 5 °C (40 °F) y por la noche las temperaturas bajan de cero. Los fans que esperan en una fila al aire libre suelen abrigarse con varias capas y, una vez dentro, dejan la ropa en el guardarropa del recinto.
   - q: ¿Los fans llevan bastones luminosos?
     a: Sí. La mayoría de los seguidores de Wonho, conocidos como Wenee, lleva su bastón luminoso oficial. También se aprenden los cánticos de apoyo, y muchos intercambian en la fila tarjetas fotográficas y pancartas con eslóganes que se reparten gratis.
 ---
@@ -48,7 +48,7 @@ El público del K-pop tiene sus propios rituales. Los seguidores de Wonho se hac
 
 ## Cómo llegar en pleno enero en Filadelfia
 
-El frío marca la velada. A finales de enero, las máximas medias en Filadelfia rondan los 40°F y por la noche se bajan de cero. Quienes esperan en la fila de entrada general suelen llevar varias capas de ropa y calentadores de manos, y una vez dentro, si hay guardarropa, dejan allí el abrigo.
+El frío marca la velada. A finales de enero, las máximas medias en Filadelfia rondan los 5 °C (40 °F) y por la noche se baja de cero. Quienes esperan en la fila de entrada general suelen llevar varias capas de ropa y calentadores de manos, y una vez dentro, si hay guardarropa, dejan allí el abrigo.
 
 Las dos líneas de metro de SEPTA llegan a la mayoría de los grandes recintos de conciertos de la ciudad. La **Broad Street Line** recorre la ciudad de norte a sur hasta el complejo deportivo de South Philadelphia, en NRG Station, y por el camino da servicio a North Broad Street. La **Market-Frankford Line** la cruza de este a oeste por Center City y llega a Fishtown a través de Girard Station.
 

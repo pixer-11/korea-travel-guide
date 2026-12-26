@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: philadelphia-wonho-noche-world-tour
-srcHash: '42bdbd12c03f'
+srcHash: 'cbd7bc1f6145'
 title: 元虎（Wonho）NOCHE世界巡演费城站：日期、门票与场馆
 description: 元虎NOCHE世界巡演费城站日期为2027年1月27日（星期三）晚，是这位歌手北美多城巡演中的一站，北美巡演一直持续到2027年1月。
 quickAnswer: 元虎NOCHE世界巡演费城站日期为2027年1月27日，星期三晚上开唱。北美巡演途经多座城市，一直持续到2027年1月，费城是其中一站。场馆、入场时间和座位图都公布在费城站的售票页面上。前往观演的粉丝通常要考虑一月夜晚的严寒，也会提前规划好如何乘坐SEPTA地铁。
@@ -13,7 +13,7 @@ faq:
   - q: 在费城一般怎么去看演唱会？
     a: 大多数粉丝乘坐SEPTA。布罗德街线（Broad Street Line）沿北布罗德街（North Broad Street）运行，可直达南费城体育综合区（South Philadelphia Sports Complex）的NRG站（NRG Station）。市场-法兰克福线（Market-Frankford Line）则横穿中城（Center City），通往费什敦（Fishtown）。外地粉丝如果坐火车来，会在第30街车站（30th Street Station）下车。
   - q: 天气大概怎样？
-    a: 一月下旬，费城白天最高气温在40°F上下，入夜后会降到冰点以下。在室外排队的粉丝通常会多穿几层，进场后再把外套存进场馆的衣帽间。
+    a: 一月下旬，费城白天最高气温在5°C上下，入夜后会降到冰点以下。在室外排队的粉丝通常会多穿几层，进场后再把外套存进场馆的衣帽间。
   - q: 粉丝会带应援棒吗？
     a: 会。元虎的粉丝名叫Wenee，大多数人都会带上他的官方应援棒。大家也会提前学好应援口号，不少人还会在排队时交换免费小卡和手幅。
 ---
@@ -48,7 +48,7 @@ faq:
 
 ## 一月的费城交通
 
-这一晚的安排离不开严寒。一月下旬，费城白天平均最高气温在40°F左右，入夜后会降到冰点以下。排内场队的粉丝通常会多穿几层、带上暖宝宝，进场后若有衣帽间就把外套寄存起来。
+这一晚的安排离不开严寒。一月下旬，费城白天平均最高气温在5°C左右，入夜后会降到冰点以下。排内场队的粉丝通常会多穿几层、带上暖宝宝，进场后若有衣帽间就把外套寄存起来。
 
 费城大型演出场馆大多可以乘坐SEPTA的两条地铁线到达。**布罗德街线**（Broad Street Line）南北走向，途经北布罗德街（North Broad Street），可到NRG站（NRG Station）所在的南费城体育综合区（South Philadelphia Sports Complex）。**市场-法兰克福线**（Market-Frankford Line）东西走向，穿过中城（Center City），经吉拉德站（Girard Station）可到费什敦（Fishtown）。
 

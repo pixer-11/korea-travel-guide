@@ -40,6 +40,7 @@ faq:
     a: Dog Beach and Newport Avenue in Ocean Beach are close by, along with the Ocean Beach Pier. The bluffs of Sunset Cliffs Natural Park are to the south, and Liberty Station's restaurants are a short drive east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## The week on the calendar
@@ -52,7 +53,7 @@ That size shapes the week. Several matches go on at once across the outside cour
 
 The tournament's usual home is the Barnes Tennis Center. This large public facility sits on West Point Loma Boulevard, between the Midway district and Ocean Beach. Rows of outdoor hard courts are laid out in a grid, so you can walk from one match to the next in under a minute. Low bleachers line the main courts.
 
-The San Diego River channel and Robb Field are next door. Dog Beach, at the north end of Ocean Beach, is a short walk west. January in San Diego usually means mild, dry days in the mid-60s°F. Afternoons are often sunny, and the air off the water cools quickly once the sun drops.
+The San Diego River channel and Robb Field are next door. Dog Beach, at the north end of Ocean Beach, is a short walk west. January in San Diego usually means mild, dry days of around 18°C (mid-60s°F). Afternoons are often sunny, and the air off the water cools quickly once the sun drops.
 
 - **By car:** the western end of Interstate 8 leads straight to West Point Loma Boulevard, and there is parking at the center.
 - **By bus:** MTS buses link the Old Town Transit Center with Ocean Beach. Old Town is also served by the Trolley and the Coaster.

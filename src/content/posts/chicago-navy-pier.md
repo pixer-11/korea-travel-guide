@@ -40,7 +40,7 @@ faq:
     a: Walking the pier, the gardens, and window-shopping cost nothing, but individual attractions like the Centennial Wheel, boat cruises, and the Children's Museum charge separate admission. Check current prices before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 
@@ -70,4 +70,4 @@ Since this is squarely a big, busy tourist attraction rather than a locals' hang
 
 If you're set on seeing fireworks, they typically launch late (check the schedule, as it varies by season and day), so grab your spot on the pier's east end at least 30-45 minutes early rather than fighting through the crowd right before showtime. The single biggest mistake first-timers make is treating Navy Pier as a quick 30-minute photo stop. It rewards a slower pace, and the far east end, past most of the shops, is where the crowd thins and the lake views actually open up.
 
-Wear layers: the pier's exposed position means the lake wind can make it feel 10°F colder than downtown, even in shoulder-season months.
+Wear layers: the pier's exposed position means the lake wind can make it feel 5–6°C (10°F) colder than downtown, even in shoulder-season months.

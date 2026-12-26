@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-diego-san-diego-open-atp-challenger
-srcHash: '8ee72a4bf5ff'
+srcHash: '78318e7c06a1'
 title: 'San Diego Open (ATP Challenger): fechas, entradas y sede (San Diego)'
 description: El San Diego Open (ATP Challenger) es un torneo Challenger 75 de pista dura en San Diego. Las fechas de la edición de 2027 son del 18 al 24 de enero de 2027.
 quickAnswer: El San Diego Open (ATP Challenger) es un torneo Challenger 75 de pista dura en San Diego. Las fechas de la edición de 2027 son del 18 al 24 de enero de 2027. En ediciones anteriores, la sede ha sido el Barnes Tennis Center, en West Point Loma Boulevard y cerca de Ocean Beach. El calendario, los cuadros y los resultados los publica el ATP Challenger Tour en atptour.com.
@@ -28,7 +28,7 @@ Ese tamaño marca el ritmo de la semana, con varios partidos simultáneos en las
 
 La sede habitual del torneo es el Barnes Tennis Center, un gran complejo público situado en West Point Loma Boulevard, entre el distrito de Midway y Ocean Beach. Sus pistas duras al aire libre se distribuyen en hileras formando una cuadrícula, de modo que se pasa de un partido a otro en menos de un minuto. Las pistas principales cuentan con gradas bajas.
 
-Justo al lado discurren el cauce del río San Diego y se extiende Robb Field. Dog Beach, en el extremo norte de Ocean Beach, queda a un corto paseo hacia el oeste. En enero, San Diego suele ofrecer días templados y secos, con temperaturas en torno a los 65 °F. Las tardes son a menudo soleadas, pero en cuanto se pone el sol, la brisa del mar refresca enseguida.
+Justo al lado discurren el cauce del río San Diego y se extiende Robb Field. Dog Beach, en el extremo norte de Ocean Beach, queda a un corto paseo hacia el oeste. En enero, San Diego suele ofrecer días templados y secos, con temperaturas en torno a los 18 °C (65 °F). Las tardes son a menudo soleadas, pero en cuanto se pone el sol, la brisa del mar refresca enseguida.
 
 - **En coche:** por el extremo occidental de la Interestatal 8 se llega directamente a West Point Loma Boulevard, y el complejo dispone de aparcamiento.
 - **En autobús:** los autobuses de MTS unen el Old Town Transit Center con Ocean Beach. A Old Town llegan también el tranvía Trolley y el tren Coaster.

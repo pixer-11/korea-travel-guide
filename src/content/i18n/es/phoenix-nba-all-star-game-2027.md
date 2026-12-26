@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phoenix-nba-all-star-game-2027
-srcHash: 'd2b49f66c699'
+srcHash: '1fd97d8729b0'
 title: 'Juego de las Estrellas de la NBA 2027 en Phoenix: fechas, entradas y sede'
 description: El Fin de Semana de las Estrellas de la NBA 2027 en Phoenix abarca del 19 al 21 de febrero de 2027. El 76.º Juego de las Estrellas es el domingo 21 de febrero, en el Mortgage Matchup Center del centro de Phoenix.
 quickAnswer: El Fin de Semana de las Estrellas de la NBA 2027 en Phoenix abarca del 19 al 21 de febrero de 2027. El 76.º Juego de las Estrellas es el domingo 21 de febrero, en el Mortgage Matchup Center del centro de Phoenix. La National Basketball Association publica en nba.com las entradas, el programa completo del fin de semana y los detalles de cada evento. La mayoría de los visitantes se aloja en el centro o cerca del tren ligero de Valley Metro, que tiene paradas a pocos minutos a pie del pabellón.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega al pabellón desde el aeropuerto?
     a: Desde el aeropuerto Phoenix Sky Harbor, el PHX Sky Train enlaza con Valley Metro Rail en la estación 44th Street/Washington. Tome el tren hacia el oeste hasta 3rd Street/Washington, a poca distancia a pie del pabellón, y para volver hacia el este suba en 3rd Street/Jefferson.
   - q: ¿Qué tiempo hace en Phoenix en febrero?
-    a: Los días suelen ser templados y soleados, con máximas que van de la franja alta de los 60 a la baja de los 70 grados Fahrenheit. Por la noche refresca enseguida y el termómetro baja a los 40 y pico grados, así que la mayoría de los aficionados lleva una chaqueta ligera para la salida del partido.
+    a: Los días suelen ser templados y soleados, con máximas de entre 20 y 23 °C (de 68 a 73 °F). Por la noche refresca enseguida y el termómetro baja de los 10 °C (50 °F), así que la mayoría de los aficionados lleva una chaqueta ligera para la salida del partido.
 ---
 
 ## Domingo 21 de febrero, en Jefferson Street
@@ -50,9 +50,9 @@ A un par de manzanas al este se alza el Chase Field, estadio de los Arizona Diam
 
 Phoenix tiene una peculiaridad que la distingue de la mayoría de las ciudades anfitrionas: febrero es uno de sus mejores meses.
 
-En el Valle, las máximas diurnas suelen moverse entre la franja alta de los 60 y la baja de los 70 grados Fahrenheit, con aire seco y largas horas de sol. Las terrazas y las azoteas siguen llenas durante toda la tarde. Nada que ver con un Juego de las Estrellas celebrado en febrero en una ciudad del norte, donde la diversión queda puertas adentro.
+En el Valle, las máximas diurnas suelen moverse entre los 20 y los 23 °C (de 68 a 73 °F), con aire seco y largas horas de sol. Las terrazas y las azoteas siguen llenas durante toda la tarde. Nada que ver con un Juego de las Estrellas celebrado en febrero en una ciudad del norte, donde la diversión queda puertas adentro.
 
-El inconveniente llega al ponerse el sol. El aire del desierto pierde el calor con rapidez y por la noche las temperaturas bajan a menudo a los 40 y pico grados. Quienes vuelven a pie tras el partido del domingo por la noche suelen llevar una chaqueta o una sudadera que a mediodía les sobraba.
+El inconveniente llega al ponerse el sol. El aire del desierto pierde el calor con rapidez y por la noche las temperaturas bajan a menudo de los 10 °C (50 °F). Quienes vuelven a pie tras el partido del domingo por la noche suelen llevar una chaqueta o una sudadera que a mediodía les sobraba.
 
 ## En Valley Metro hasta el salto inicial
 

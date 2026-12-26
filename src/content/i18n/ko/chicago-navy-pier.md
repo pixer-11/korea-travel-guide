@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: chicago-navy-pier
-srcHash: '37fbc3f594f9'
+srcHash: 'e3abcabbb362'
 title: '네이비 피어(Navy Pier): 시카고 여행 가이드'
 description: 네이비 피어(Navy Pier)는 시카고 호숫가에서 약 1km 뻗어 나간 부두입니다. 센테니얼 휠(Centennial Wheel)과 시카고 어린이 박물관, 정원과 레스토랑, 여름철 불꽃놀이까지 즐길 거리가 가득합니다.
 quickAnswer: 네이비 피어(Navy Pier)는 시카고 호숫가에서 약 1km 뻗어 나간 부두입니다. 센테니얼 휠(Centennial Wheel)과 시카고 어린이 박물관, 정원과 레스토랑, 여름철 불꽃놀이까지 즐길 거리가 가득합니다. 추수감사절과 크리스마스에는 쉬며, 마감 시간은 계절에 따라 달라집니다. 가장 붐비는 시간대를 피하려면 문을 여는 오전 11시나 평일 오후 6시 이후에 가세요. 둘러보는 데 2~4시간이면 되고, 불꽃놀이나 보트 투어까지 즐긴다면 시간을 더 넉넉히 잡으세요.

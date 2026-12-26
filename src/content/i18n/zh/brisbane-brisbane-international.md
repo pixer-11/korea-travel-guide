@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brisbane-brisbane-international
-srcHash: 'f65d4687bcb9'
+srcHash: '943f04626c89'
 title: 布里斯班国际网球赛：赛期、门票与场馆指南（布里斯班）
 description: 2027年布里斯班国际网球赛的赛期为1月3日至10日，比赛场地是昆士兰网球中心。场馆位于布里斯班中央商务区西南方向的滨河郊区坦尼森。
 quickAnswer: 2027年布里斯班国际网球赛的比赛时间是1月3日至10日，比赛场地是昆士兰网球中心（Queensland Tennis Centre）。场馆位于布里斯班中央商务区西南方向的滨河郊区坦尼森（Tennyson）。这项硬地赛事由ATP和WTA联合举办，在澳网开打前拉开澳大利亚夏季网球季的序幕。持比赛门票可免费乘坐公共交通，不过赛事期间铁路施工，开往最近的伊龙皮利站（Yeerongpilly）的列车会受影响。科林达站（Corinda）有免费接驳巴士直达场馆。
