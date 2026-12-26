@@ -77,4 +77,4 @@ A pocos minutos en coche, Frisco ofrece otras paradas:
 - **National Videogame Museum:** un museo con abundantes máquinas recreativas, cerca del ayuntamiento de Frisco
 - **Frisco Square:** una manzana peatonal con restaurantes en el centro de la ciudad
 
-Dallas, con el Sixth Floor Museum y el Arts District, queda unas 30 millas al sur en coche. Muchos visitantes reparten la semana entre el tenis y una jornada en la ciudad.
+Dallas, con el Sixth Floor Museum y el Arts District, queda unos 48 km al sur en coche. Muchos visitantes reparten la semana entre el tenis y una jornada en la ciudad.

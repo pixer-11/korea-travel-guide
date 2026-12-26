@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Central Park no es un jardín añadido a Manhattan: son 843 acres tallados en la isla antes de que la ciudad creciera a su alrededor, y esa inversión sigue marcando la sensación que transmite. Bajas de la Fifth Avenue o de Central Park West, pasas un muro bajo de piedra, y el ruido del tráfico se desvanece a los pocos pasos.
+Central Park no es un jardín añadido a Manhattan: son 341 hectáreas talladas en la isla antes de que la ciudad creciera a su alrededor, y esa inversión sigue marcando la sensación que transmite. Bajas de la Fifth Avenue o de Central Park West, pasas un muro bajo de piedra, y el ruido del tráfico se desvanece a los pocos pasos.
 
 Frederick Law Olmsted y Calvert Vaux lo diseñaron en las décadas de 1850 y 1860 para dar a una ciudad de ladrillo y piedra en pleno crecimiento algo que no tenía: cielo abierto, agua y senderos serpenteantes sin líneas rectas.
 
@@ -34,11 +34,11 @@ Para el Central Park Zoo y el carrusel, usa la entrada en 5th Avenue y la calle 
 
 ## Qué ver y hacer
 
-Reserva al menos medio día si quieres algo más que una parada para fotos. Bethesda Terrace, con su arcada de azulejos y la fuente Angel of the Waters, es la pieza arquitectónica central del parque y suele ser donde los visitantes de primera vez se quedan más tiempo. Desde allí, Bow Bridge cruza el Lake hacia el Ramble, 36 acres de senderos deliberadamente enmarañados y buenos puntos para observar aves.
+Reserva al menos medio día si quieres algo más que una parada para fotos. Bethesda Terrace, con su arcada de azulejos y la fuente Angel of the Waters, es la pieza arquitectónica central del parque y suele ser donde los visitantes de primera vez se quedan más tiempo. Desde allí, Bow Bridge cruza el Lake hacia el Ramble, 15 hectáreas de senderos deliberadamente enmarañados y buenos puntos para observar aves.
 
 Más al norte, el Great Lawn se abre para quienes prefieren césped y cielo en lugar de caminos, con el Metropolitan Museum of Art y el Delacorte Theater cerca.
 
-Los niños se sienten atraídos por el carrusel de 1908 y el Central Park Zoo, cerca de la entrada de la calle 64; los corredores y ciclistas prefieren el sendero de 1.58 millas alrededor del Jacqueline Kennedy Onassis Reservoir, más al norte. Se pueden alquilar botes de remos en Loeb Boathouse, cerca de la calle 74 (74th Street), si prefieres ver el Lake desde el agua en lugar de la orilla.
+Los niños se sienten atraídos por el carrusel de 1908 y el Central Park Zoo, cerca de la entrada de la calle 64; los corredores y ciclistas prefieren el sendero de 2,5 km alrededor del Jacqueline Kennedy Onassis Reservoir, más al norte. Se pueden alquilar botes de remos en Loeb Boathouse, cerca de la calle 74 (74th Street), si prefieres ver el Lake desde el agua en lugar de la orilla.
 
 ## Cuándo ir
 

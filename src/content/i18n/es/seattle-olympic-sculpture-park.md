@@ -3,8 +3,8 @@ lang: es
 slug: seattle-olympic-sculpture-park
 srcHash: '8f58d5f4eab5'
 title: 'Olympic Sculpture Park: guía de viaje de Seattle (4.5★)'
-description: 'En el barrio de Belltown, en el 2901 Western Ave, el Olympic Sculpture Park es la sede al aire libre del Seattle Art Museum: 9 acres que descienden en zigzag hasta la orilla de la bahía de Elliott. Con 4.5★ (9,549 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Belltown, en el 2901 Western Ave, se encuentra el Olympic Sculpture Park, la sede al aire libre del Seattle Art Museum. Sus 9 acres bajan en zigzag hasta la orilla de la bahía de Elliott (Elliott Bay). El mejor momento para ir es entre las 7am y las 9am, cualquier día, cuando hay más tranquilidad; conviene evitar los fines de semana de 11am a 10pm, las horas de mayor afluencia. Calcule alrededor de una hora, o algo más si piensa seguir caminando hacia el norte junto al agua.
+description: 'En el barrio de Belltown, en el 2901 Western Ave, el Olympic Sculpture Park es la sede al aire libre del Seattle Art Museum: 3,6 hectáreas que descienden en zigzag hasta la orilla de la bahía de Elliott. Con 4.5★ (9,549 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.'
+quickAnswer: En el barrio de Belltown, en el 2901 Western Ave, se encuentra el Olympic Sculpture Park, la sede al aire libre del Seattle Art Museum. Sus 3,6 hectáreas bajan en zigzag hasta la orilla de la bahía de Elliott (Elliott Bay). El mejor momento para ir es entre las 7am y las 9am, cualquier día, cuando hay más tranquilidad; conviene evitar los fines de semana de 11am a 10pm, las horas de mayor afluencia. Calcule alrededor de una hora, o algo más si piensa seguir caminando hacia el norte junto al agua.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Olympic Sculpture Park?
     a: De 7am a 9am, tanto entre semana como en fin de semana. Los fines de semana, la mayor afluencia se concentra de 11am a 10pm. Antes de una visita temprana, consulte el horario vigente en la web del Seattle Art Museum.
@@ -20,7 +20,7 @@ faq:
 
 ## Una ladera que se pliega hasta la bahía
 
-Todo el parque se articula en torno a un largo sendero en forma de Z. Desde Western Avenue, el camino desciende unos 40 pies hasta el nivel del agua. Durante la bajada cruza por encima de las vías del ferrocarril BNSF y de Elliott Avenue, de modo que los trenes de mercancías circulan justo bajo sus pies. En estos terrenos funcionó antiguamente una instalación de trasvase de petróleo. El estudio Weiss/Manfredi diseñó el parque, que se inauguró en 2007 como parte del Seattle Art Museum.
+Todo el parque se articula en torno a un largo sendero en forma de Z. Desde Western Avenue, el camino desciende unos 12 metros hasta el nivel del agua. Durante la bajada cruza por encima de las vías del ferrocarril BNSF y de Elliott Avenue, de modo que los trenes de mercancías circulan justo bajo sus pies. En estos terrenos funcionó antiguamente una instalación de trasvase de petróleo. El estudio Weiss/Manfredi diseñó el parque, que se inauguró en 2007 como parte del Seattle Art Museum.
 
 Abajo espera una pequeña playa recuperada, frente a la cual se alzan los montes Olímpicos al otro lado del agua. Cuando el cielo está despejado, el monte Rainier asoma hacia el sur. Desde allí el sendero continúa sin interrupción por el Myrtle Edwards Park, que se extiende hacia el norte siguiendo la costa.
 

@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para recorrer las murallas de York?
     a: Entre semana hay poca gente durante todo el horario de apertura, de 8am a 8pm. Los fines de semana, la franja de mayor afluencia va de 11am a 6pm, así que es mejor evitarla; empezar a las 8am es la opción más tranquila.
   - q: ¿Cuánto se tarda en completar todo el circuito?
-    a: El recorrido completo mide unas dos millas y en algunos puntos hay que bajar a la calle para enlazar un tramo con el siguiente. A paso tranquilo, calcule unas dos horas. El tramo entre Bootham Bar y Monk Bar se recorre, por sí solo, en bastante menos de una hora.
+    a: El recorrido completo mide unos 3,2 km y en algunos puntos hay que bajar a la calle para enlazar un tramo con el siguiente. A paso tranquilo, calcule unas dos horas. El tramo entre Bootham Bar y Monk Bar se recorre, por sí solo, en bastante menos de una hora.
   - q: ¿Desde qué parte de las murallas se ve mejor la catedral de York?
     a: Desde el tramo norte, entre Bootham Bar y Monk Bar. Durante casi todo el trayecto, las torres de la catedral asoman justo detrás de los jardines del Deanery.
   - q: ¿Cómo se accede a las murallas desde la estación de tren de York?
@@ -33,7 +33,7 @@ En York las puertas de la muralla se llaman *bars*, y son la mejor referencia pa
 - **Walmgate Bar**: la única que mantiene su barbacana, el pasadizo exterior amurallado construido delante de la puerta.
 - **Micklegate Bar**: la tradicional entrada real desde el sur. En otro tiempo se exhibían en ella las cabezas de los traidores.
 
-El circuito completo tiene unas dos millas, aunque no es continuo. Se interrumpe cerca del río Foss y en los cruces fluviales, y los distintos tramos quedan unidos por itinerarios señalizados a pie de calle. Para dar la vuelta entera sin prisas y con paradas, reserve unas dos horas. Un solo tramo puede recorrerse en apenas 20 minutos.
+El circuito completo tiene unos 3,2 km, aunque no es continuo. Se interrumpe cerca del río Foss y en los cruces fluviales, y los distintos tramos quedan unidos por itinerarios señalizados a pie de calle. Para dar la vuelta entera sin prisas y con paradas, reserve unas dos horas. Un solo tramo puede recorrerse en apenas 20 minutos.
 
 ## El tramo que merece la pena
 

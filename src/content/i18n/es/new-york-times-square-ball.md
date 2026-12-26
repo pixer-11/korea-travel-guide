@@ -26,7 +26,7 @@ Entre el 31 de diciembre y el 1 de enero no hay en la ciudad objeto más observa
 
 ## Cristal, luz y una larga historia
 
-La bola actual es una esfera geodésica de 12 pies de diámetro. Su superficie está formada por 2,688 triángulos de cristal de Waterford, iluminados por 32,256 LED capaces de generar millones de combinaciones de colores. Pesa cerca de seis toneladas.
+La bola actual es una esfera geodésica de 3,7 metros de diámetro. Su superficie está formada por 2,688 triángulos de cristal de Waterford, iluminados por 32,256 LED capaces de generar millones de combinaciones de colores. Pesa cerca de seis toneladas.
 
 La tradición se remonta a la Nochevieja de 1907, cuando la primera bola, de hierro y madera, descendió por el mástil. Para entonces, The New York Times llevaba ya tres años celebrando el Año Nuevo en la plaza. En 1942 y 1943 el descenso se suspendió debido a los apagones parciales impuestos por la guerra. Aun así, la multitud acudió para guardar un minuto de silencio y escuchar las campanadas que emitía un camión de sonido.
 

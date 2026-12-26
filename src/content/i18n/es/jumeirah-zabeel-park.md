@@ -3,8 +3,8 @@ lang: es
 slug: jumeirah-zabeel-park
 srcHash: '4d513f95e859'
 title: 'Parque Zabeel: Guía de Viaje de Dubái (4.6★)'
-description: 'El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 117 acres famoso por el Dubai Frame y su mercadillo de fin de semana. 4.6★ (42.724 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 117 acres famoso por el Dubai Frame y su mercadillo de fin de semana. Abre todos los días de 8:00 a 22:00 (hasta las 23:00 de viernes a domingo) y, dado lo concurrido que suele estar con su calificación de 4.6 estrellas, las mañanas entre semana justo después de la apertura son la mejor opción para evitar aglomeraciones. Reserva entre dos y tres horas si quieres ver el Frame y recorrer el parque.
+description: 'El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 47 hectáreas famoso por el Dubai Frame y su mercadillo de fin de semana. 4.6★ (42.724 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 47 hectáreas famoso por el Dubai Frame y su mercadillo de fin de semana. Abre todos los días de 8:00 a 22:00 (hasta las 23:00 de viernes a domingo) y, dado lo concurrido que suele estar con su calificación de 4.6 estrellas, las mañanas entre semana justo después de la apertura son la mejor opción para evitar aglomeraciones. Reserva entre dos y tres horas si quieres ver el Frame y recorrer el parque.
 faq:
   - q: ¿Cómo llego al parque Zabeel sin coche?
     a: Toma la Línea Roja del metro de Dubái hasta la estación Max Fashion, llamada Al Jafiliya hasta 2020. Las puertas del parque quedan a poca distancia a pie de la salida.
@@ -13,14 +13,14 @@ faq:
   - q: ¿El mercadillo abre todos los días?
     a: 'No: el mercadillo de la zona Al Kifaf funciona solo los viernes y sábados, que son también los días de mayor afluencia en el parque.'
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: Entre dos y tres horas alcanzan para ver el Dubai Frame y recorrer las zonas principales del parque; si piensas recorrer en bicicleta los 117 acres completos, conviene reservar más tiempo.
+    a: Entre dos y tres horas alcanzan para ver el Dubai Frame y recorrer las zonas principales del parque; si piensas recorrer en bicicleta las 47 hectáreas completas, conviene reservar más tiempo.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas entre semana, justo a la apertura de las 8:00, de domingo a jueves, antes de que lleguen los corredores de después del trabajo y el público del mercadillo de fin de semana.
 ---
 
 ## Qué hay realmente aquí
 
-El parque Zabeel se extiende a lo largo de 117 acres divididos en zonas temáticas, conectadas entre sí por pasarelas peatonales que cruzan la calle Sheikh Khalifa bin Zayed. La atracción principal es el Dubai Frame, un rectángulo de 150 metros revestido en oro que se distingue desde los prados del norte del parque incluso sin comprar entrada para subir.
+El parque Zabeel se extiende a lo largo de 47 hectáreas divididas en zonas temáticas, conectadas entre sí por pasarelas peatonales que cruzan la calle Sheikh Khalifa bin Zayed. La atracción principal es el Dubai Frame, un rectángulo de 150 metros revestido en oro que se distingue desde los prados del norte del parque incluso sin comprar entrada para subir.
 
 Más allá del Frame, encontrarás pistas para correr, un campo de minigolf, botes de pedal en un lago artificial y arboledas con sombra al estilo de Deira, ideales para pícnics. Una zona dedicada a tecnología e innovación, junto con un anfiteatro, acoge eventos ocasionales. Nada de esto requiere entrada, salvo el propio Frame.
 

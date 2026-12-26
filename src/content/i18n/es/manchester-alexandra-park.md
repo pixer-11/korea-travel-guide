@@ -3,8 +3,8 @@ lang: es
 slug: manchester-alexandra-park
 srcHash: '98bb97e1a66d'
 title: 'Alexandra Park: guía de viaje de Mánchester (4.6★)'
-description: En el sur de Mánchester, entre Whalley Range y Moss Side, el parque victoriano Alexandra Park ocupa 60 acres en Russell Street. Tiene un lago, campos deportivos y zonas de juego infantiles, y abre todos los días de 6am a medianoche. Con una valoración de 4.6★ (4,571 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: En el sur de Mánchester, entre Whalley Range y Moss Side, el parque victoriano Alexandra Park ocupa 60 acres en Russell Street. Cuenta con un lago, campos deportivos y zonas de juego infantiles, y abre todos los días de 6am a medianoche. Entre semana el ambiente es tranquilo de 7am–9am y de 10pm–11pm. El fin de semana, en cambio, la mayor afluencia se concentra de 8am–6pm, así que conviene ir temprano o al anochecer si se quieren tener los senderos casi para uno mismo.
+description: En el sur de Mánchester, entre Whalley Range y Moss Side, el parque victoriano Alexandra Park ocupa 24 hectáreas en Russell Street. Tiene un lago, campos deportivos y zonas de juego infantiles, y abre todos los días de 6am a medianoche. Con una valoración de 4.6★ (4,571 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
+quickAnswer: En el sur de Mánchester, entre Whalley Range y Moss Side, el parque victoriano Alexandra Park ocupa 24 hectáreas en Russell Street. Cuenta con un lago, campos deportivos y zonas de juego infantiles, y abre todos los días de 6am a medianoche. Entre semana el ambiente es tranquilo de 7am–9am y de 10pm–11pm. El fin de semana, en cambio, la mayor afluencia se concentra de 8am–6pm, así que conviene ir temprano o al anochecer si se quieren tener los senderos casi para uno mismo.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Alexandra Park?
     a: Entre semana, el parque está tranquilo de 7am–9am y de 10pm–11pm. Los fines de semana la mayor afluencia se da de 8am–6pm, así que, si busca calma, vaya antes de las 8am o después de las 6pm.
@@ -20,11 +20,11 @@ faq:
 
 ## Un trazado victoriano que sigue funcionando
 
-Estos senderos se diseñaron para pasear. Alexandra Park abrió sus puertas en 1870, y sus amplios paseos y avenidas arboladas todavía respetan aquel plano victoriano. Sus 60 acres albergan un lago, extensas praderas, instalaciones deportivas y zonas de juego para niños.
+Estos senderos se diseñaron para pasear. Alexandra Park abrió sus puertas en 1870, y sus amplios paseos y avenidas arboladas todavía respetan aquel plano victoriano. Sus 24 hectáreas albergan un lago, extensas praderas, instalaciones deportivas y zonas de juego para niños.
 
 El parque se encuentra a unos tres kilómetros al sur del centro, justo donde Whalley Range linda con Moss Side. Por su lado este discurre Princess Road. Si después le apetece comer algo o tomar una copa en un pub, Chorlton queda a poca distancia a pie hacia el oeste.
 
-## Qué hay en sus 60 acres
+## Qué hay en sus 24 hectáreas
 
 La mayoría de los visitantes empieza dando la vuelta al lago. A partir de ahí, el parque se divide en varias zonas bien diferenciadas:
 

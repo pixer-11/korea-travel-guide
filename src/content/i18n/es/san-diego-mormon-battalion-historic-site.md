@@ -27,7 +27,7 @@ Aquí no encontrará torniquetes ni colas para comprar entradas. En la puerta le
 No se trata de un museo de vitrinas para mirar de lejos. El sitio está organizado en una serie de salas temáticas, cada una atendida por un guía (a menudo un joven misionero de La Iglesia de Jesucristo de los Santos de los Últimos Días), que conduce al visitante por paradas breves e interactivas en lugar de dejarlo deambular por su cuenta.
 
 - El personal viste de época, no se limita a colocar carteles explicativos
-- Las salas abarcan el reclutamiento, la marcha de 2,000 millas y la llegada del batallón a California
+- Las salas abarcan el reclutamiento, la marcha de 3200 km y la llegada del batallón a California
 - En algunas paradas se puede tirar de un carretón de mano o moler grano, actividades pensadas tanto para niños como para adultos
 - Todo el recorrido dura entre 45 minutos y una hora, o más si el guía responde muchas preguntas
 
@@ -54,7 +54,7 @@ Si su agenda permite ir entre semana, por lo general encontrará grupos más peq
 
 ## La marcha, contada sala por sala
 
-El hilo narrativo de la visita es la marcha de 1846: cerca de 2,000 millas a pie, a través de desiertos y territorios sin cartografiar, realizada por voluntarios cuyo alistamiento ayudó a financiar la migración de sus familias hacia el oeste. Las salas siguen este relato en orden cronológico, de modo que al llegar a la última parada el visitante entiende no solo lo que ocurrió, sino también por qué un monumento dedicado a una unidad de infantería se encuentra en un rincón residencial de San Diego y no en un campo de batalla.
+El hilo narrativo de la visita es la marcha de 1846: cerca de 3200 km a pie, a través de desiertos y territorios sin cartografiar, realizada por voluntarios cuyo alistamiento ayudó a financiar la migración de sus familias hacia el oeste. Las salas siguen este relato en orden cronológico, de modo que al llegar a la última parada el visitante entiende no solo lo que ocurrió, sino también por qué un monumento dedicado a una unidad de infantería se encuentra en un rincón residencial de San Diego y no en un campo de batalla.
 
 En los terrenos del sitio hay un gran monumento y una zona de reflexión que conmemoran la llegada del batallón, y vale la pena dedicar unos minutos extra a visitarla después de recorrer las salas interiores.
 

@@ -3,8 +3,8 @@ lang: es
 slug: birmingham-cannon-hill-park
 srcHash: '3b98047467e1'
 title: 'Cannon Hill Park: guía de viaje de Birmingham (4.6★)'
-description: En el límite entre Moseley y Edgbaston, a unas dos millas al sur del centro de Birmingham, se extiende Cannon Hill Park. Con una valoración de 4.6★ (11,677 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: A unas dos millas al sur del centro de Birmingham, en el límite entre Moseley y Edgbaston, se encuentra Cannon Hill Park. Abre todos los días de 7:30am a 8:15pm y ofrece lagos con barcas, minigolf, pistas de tenis y senderos. Si busca tranquilidad, venga entre semana de 8am a 10am o el fin de semana de 8am a 9am. Evite llegar entre las 10am y las 7pm un fin de semana soleado.
+description: En el límite entre Moseley y Edgbaston, a unos 3,2 km al sur del centro de Birmingham, se extiende Cannon Hill Park. Con una valoración de 4.6★ (11,677 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
+quickAnswer: A unos 3,2 km al sur del centro de Birmingham, en el límite entre Moseley y Edgbaston, se encuentra Cannon Hill Park. Abre todos los días de 7:30am a 8:15pm y ofrece lagos con barcas, minigolf, pistas de tenis y senderos. Si busca tranquilidad, venga entre semana de 8am a 10am o el fin de semana de 8am a 9am. Evite llegar entre las 10am y las 7pm un fin de semana soleado.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cannon Hill Park?
     a: Entre semana, la franja más tranquila va de 8am a 10am; el fin de semana, de 8am a 9am. La mayor afluencia se da los fines de semana de 10am a 7pm, así que, si puede, evite esas horas.
@@ -20,7 +20,7 @@ faq:
 
 ## Lagos, praderas y la orilla del río
 
-Cannon Hill Park se inauguró en 1873 en unos terrenos que Louisa Ryland donó a la ciudad. Su trazado sigue siendo victoriano. Junto a las entradas hay parterres de flores muy cuidados y en el centro se suceden varios lagos bordeados de piedra. A medida que uno se acerca al río Rea, el paisaje se vuelve más agreste y verde. En total, el recinto ocupa 250 acres.
+Cannon Hill Park se inauguró en 1873 en unos terrenos que Louisa Ryland donó a la ciudad. Su trazado sigue siendo victoriano. Junto a las entradas hay parterres de flores muy cuidados y en el centro se suceden varios lagos bordeados de piedra. A medida que uno se acerca al río Rea, el paisaje se vuelve más agreste y verde. En total, el recinto ocupa 100 hectáreas.
 
 Esto es lo que encontrará en su interior:
 

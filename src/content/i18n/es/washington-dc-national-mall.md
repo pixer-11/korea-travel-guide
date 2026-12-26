@@ -3,11 +3,11 @@ lang: es
 slug: washington-dc-national-mall
 srcHash: '360b6ca28f41'
 title: 'National Mall: Guía de viaje de Washington DC'
-description: El National Mall es el corredor verde de 2 millas entre el Capitolio de EE. UU.
-quickAnswer: El National Mall es el corredor verde de 2 millas entre el Capitolio de EE. UU. (U.S. Capitol) y el Lincoln Memorial, con el Washington Monument como eje central y flanqueado por los museos Smithsonian y los memoriales de la Segunda Guerra Mundial, la Guerra de Corea, los Veteranos de Vietnam, MLK y FDR. Es gratuito, está abierto las 24 horas, y se recorre mejor a pie o en bicicleta en medio día o un día completo. Empieza temprano por el extremo del Lincoln Memorial o del Capitolio para evitar multitudes y el calor.
+description: El National Mall es el corredor verde de 3,2 km entre el Capitolio de EE. UU.
+quickAnswer: El National Mall es el corredor verde de 3,2 km entre el Capitolio de EE. UU. (U.S. Capitol) y el Lincoln Memorial, con el Washington Monument como eje central y flanqueado por los museos Smithsonian y los memoriales de la Segunda Guerra Mundial, la Guerra de Corea, los Veteranos de Vietnam, MLK y FDR. Es gratuito, está abierto las 24 horas, y se recorre mejor a pie o en bicicleta en medio día o un día completo. Empieza temprano por el extremo del Lincoln Memorial o del Capitolio para evitar multitudes y el calor.
 faq:
   - q: ¿Cuánto tiempo se necesita para ver todo el National Mall?
-    a: Caminar de extremo a extremo, desde el Capitolio hasta el Lincoln Memorial, cubre unas 2 millas; calcula medio día solo para la caminata y los monumentos, o un día completo si quieres añadir uno o dos museos Smithsonian.
+    a: Caminar de extremo a extremo, desde el Capitolio hasta el Lincoln Memorial, cubre unos 3,2 km; calcula medio día solo para la caminata y los monumentos, o un día completo si quieres añadir uno o dos museos Smithsonian.
   - q: ¿Cuál es la estación de Metro más cercana al National Mall?
     a: La estación Smithsonian (líneas Blue/Orange/Silver) te deja justo en medio del césped; Foggy Bottom queda más cerca del Lincoln Memorial, y Federal Triangle o Archives–Navy Memorial son mejores para los museos del extremo este.
   - q: ¿Es gratis visitar el National Mall?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Pocos espacios públicos concentran tanta historia estadounidense por metro cuadrado como el National Mall. Con una calificación de 4.8 otorgada por casi 140,000 visitantes, este es el corazón ceremonial de Washington DC: un extenso césped abierto que va, a grandes rasgos, desde el Capitolio de EE. UU. (U.S. Capitol) hasta el Lincoln Memorial, con el obelisco de 555 pies del Washington Monument marcando el centro.
+Pocos espacios públicos concentran tanta historia estadounidense por metro cuadrado como el National Mall. Con una calificación de 4.8 otorgada por casi 140,000 visitantes, este es el corazón ceremonial de Washington DC: un extenso césped abierto que va, a grandes rasgos, desde el Capitolio de EE. UU. (U.S. Capitol) hasta el Lincoln Memorial, con el obelisco de 169 metros del Washington Monument marcando el centro.
 
 En el camino encontrarás memoriales dedicados a Lincoln, FDR, Martin Luther King Jr. y los veteranos de la Segunda Guerra Mundial y Vietnam, además de la mayoría de los museos Smithsonian gratuitos que bordean los laterales. Más que una sola "atracción", es un distrito museístico al aire libre; espera caminar bastante y reserva al menos medio día para hacerle justicia.
 
@@ -50,4 +50,4 @@ Los memoriales están iluminados y abiertos las 24 horas, y visitar el Lincoln o
 
 Todo en el Mall es gratuito, incluidos todos los museos Smithsonian; no se necesitan boletos salvo para el Washington Monument y, ocasionalmente, para el Museo de Historia y Cultura Afroamericana. Hay poca oferta de comida en el propio Mall, más allá de algunos puestos de vendedores de temporada, así que come antes de llegar o planea una parada en Penn Quarter o cerca de L'Enfant Plaza.
 
-Vístete en capas; el césped abierto no ofrece nada de sombra en julio y tiene un viento cortante en enero. Dadas las distancias implicadas (del Capitolio al Lincoln Memorial hay unas 2 millas), una bicicleta o el autobús gratuito DC Circulator pueden ahorrar bastante tiempo si intentas cubrir todo el recorrido en una sola visita.
+Vístete en capas; el césped abierto no ofrece nada de sombra en julio y tiene un viento cortante en enero. Dadas las distancias implicadas (del Capitolio al Lincoln Memorial hay unos 3,2 km), una bicicleta o el autobús gratuito DC Circulator pueden ahorrar bastante tiempo si intentas cubrir todo el recorrido en una sola visita.

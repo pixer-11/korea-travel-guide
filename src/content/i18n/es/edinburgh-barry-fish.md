@@ -3,11 +3,11 @@ lang: es
 slug: edinburgh-barry-fish
 srcHash: '7b980ae270b7'
 title: 'Barry Fish: dónde comer en Edimburgo'
-description: En plena orilla de Leith, el antiguo barrio portuario de Edimburgo, a unas dos millas al noreste de Princes Street, se encuentra Barry Fish, un elegante restaurante de pescado y marisco.
-quickAnswer: En plena orilla de Leith, el antiguo barrio portuario de Edimburgo, a unas dos millas al noreste de Princes Street, se encuentra Barry Fish, un elegante restaurante de pescado y marisco. Para llegar cuanto antes, lo mejor es tomar el tranvía y bajarse en la parada The Shore. Como ha abierto hace poco, conviene consultar el horario y reservar directamente con el restaurante antes de ir.
+description: En plena orilla de Leith, el antiguo barrio portuario de Edimburgo, a unos 3,2 km al noreste de Princes Street, se encuentra Barry Fish, un elegante restaurante de pescado y marisco.
+quickAnswer: En plena orilla de Leith, el antiguo barrio portuario de Edimburgo, a unos 3,2 km al noreste de Princes Street, se encuentra Barry Fish, un elegante restaurante de pescado y marisco. Para llegar cuanto antes, lo mejor es tomar el tranvía y bajarse en la parada The Shore. Como ha abierto hace poco, conviene consultar el horario y reservar directamente con el restaurante antes de ir.
 faq:
   - q: ¿Dónde está Barry Fish en Edimburgo?
-    a: Se encuentra en plena orilla de Leith, el barrio portuario de Edimburgo, a unas dos millas al noreste del centro. La parada de tranvía más cercana es The Shore, en la línea de Newhaven.
+    a: Se encuentra en plena orilla de Leith, el barrio portuario de Edimburgo, a unos 3,2 km al noreste del centro. La parada de tranvía más cercana es The Shore, en la línea de Newhaven.
   - q: ¿Hace falta reservar en Barry Fish?
     a: Se recomienda encarecidamente, sobre todo los fines de semana. El local ha abierto hace poco en una zona gastronómica muy concurrida, así que lo mejor es reservar mesa y confirmar el horario directamente con el restaurante.
   - q: ¿Cómo se llega a Leith desde Princes Street?
@@ -31,7 +31,7 @@ Antes de ir, consulte los platos del momento en sus propios canales: durante los
 Desde que el tranvía se prolongó hasta Newhaven, ir del centro a Leith resulta muy sencillo.
 
 - **Tranvía:** suba a la línea de Newhaven en Princes Street o en York Place y bájese en The Shore. Desde la parada, el agua queda a un breve paseo cuesta abajo.
-- **A pie:** desde el extremo este del centro, Leith Walk desciende a lo largo de unas dos millas. Es una calle recta y animada, flanqueada de cafeterías y tiendas de comestibles.
+- **A pie:** desde el extremo este del centro, Leith Walk desciende a lo largo de unos 3,2 km. Es una calle recta y animada, flanqueada de cafeterías y tiendas de comestibles.
 - **Por la ribera:** el Water of Leith Walkway acompaña al río hasta el mismo puerto. Si dispone de una tarde libre, es un camino más lento y más verde.
 - **Taxi:** el trayecto desde la estación de Waverley (Waverley Station) es corto, y a altas horas de la noche es la opción más cómoda.
 

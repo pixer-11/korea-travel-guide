@@ -3,8 +3,8 @@ lang: es
 slug: chicago-garfield-park-conservatory
 srcHash: '9ba33501a426'
 title: 'Garfield Park Conservatory: Guía de viaje de Chicago (4.8★)'
-description: 'El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 184 acres. 4.8★ (10,787 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 184 acres. Permanece cerrado los lunes y martes, abre de 10am a 8pm los miércoles y de 10am a 5pm de jueves a domingo, y la entrada es gratuita. Los fines de semana entre las 10am y las 5pm son cuando más gente se concentra, así que una visita entre semana o un miércoles por la tarde después de las 4pm es la mejor opción para disfrutar de las salas con tranquilidad.
+description: 'El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. 4.8★ (10,787 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. Permanece cerrado los lunes y martes, abre de 10am a 8pm los miércoles y de 10am a 5pm de jueves a domingo, y la entrada es gratuita. Los fines de semana entre las 10am y las 5pm son cuando más gente se concentra, así que una visita entre semana o un miércoles por la tarde después de las 4pm es la mejor opción para disfrutar de las salas con tranquilidad.
 faq:
   - q: ¿La entrada al Garfield Park Conservatory es gratuita?
     a: Sí, la entrada es gratuita y se sostiene con donaciones. Hay una caja de donación sugerida cerca de la entrada, pero no se requiere ningún boleto.
@@ -15,10 +15,10 @@ faq:
   - q: ¿Cómo llegar sin conducir?
     a: Se puede tomar la Línea Verde (Green Line) de la CTA hasta la parada Conservatory–Central Park Drive, a poca distancia a pie de la entrada principal.
   - q: ¿Cuánto tiempo conviene planificar para la visita?
-    a: La mayoría de los visitantes dedica entre 60 y 90 minutos a recorrer las salas principales, más tiempo adicional si se demoran en la Fern Room o exploran el parque circundante de 184 acres.
+    a: La mayoría de los visitantes dedica entre 60 y 90 minutos a recorrer las salas principales, más tiempo adicional si se demoran en la Fern Room o exploran el parque circundante de 74 hectáreas.
 ---
 
-Bajo casi dos acres de vidrio, el Garfield Park Conservatory hace crecer una jungla en pleno centro de una ciudad que pasa cinco meses al año bajo cero. Se inauguró en 1908 con un diseño de Jens Jensen que buscaba imitar la forma de un almiar en lugar de los ornamentados invernaderos victorianos típicos de la época, y esa línea de techo baja y curva todavía se reconoce así desde el parque exterior.
+Bajo casi 0,8 hectáreas de vidrio, el Garfield Park Conservatory hace crecer una jungla en pleno centro de una ciudad que pasa cinco meses al año bajo cero. Se inauguró en 1908 con un diseño de Jens Jensen que buscaba imitar la forma de un almiar en lugar de los ornamentados invernaderos victorianos típicos de la época, y esa línea de techo baja y curva todavía se reconoce así desde el parque exterior.
 
 Por dentro, el edificio no es un único invernadero, sino que se divide en salas independientes. Cada una tiene su propio clima y su propia razón para detenerse a disfrutarla con calma.
 
@@ -47,7 +47,7 @@ El miércoles es el único día en que el invernadero permanece abierto hasta la
 
 El invernadero cuenta con su propia parada de la Línea Verde (Green Line) de la CTA, Conservatory–Central Park Drive, que deja a los visitantes a pocos pasos de la entrada principal. Esta es la forma más sencilla de llegar si se viene desde el centro (downtown) o el Loop.
 
-También se puede ir en coche: hay un estacionamiento propio en el lugar, y aparcar en la calle a lo largo de Central Park Avenue suele ser factible fuera de las horas punta del fin de semana. El propio Garfield Park, que lo rodea, abarca 184 acres, con una laguna de pesca, campos deportivos, canchas de tenis y una piscina al aire libre; vale la pena explorarlo si el clima acompaña y se quiere alargar la visita.
+También se puede ir en coche: hay un estacionamiento propio en el lugar, y aparcar en la calle a lo largo de Central Park Avenue suele ser factible fuera de las horas punta del fin de semana. El propio Garfield Park, que lo rodea, abarca 74 hectáreas, con una laguna de pesca, campos deportivos, canchas de tenis y una piscina al aire libre; vale la pena explorarlo si el clima acompaña y se quiere alargar la visita.
 
 ## Recorrerlo como un habitual
 
@@ -59,6 +59,6 @@ Al tratarse de un invernadero en funcionamiento y no de una simple exhibición, 
 
 ## Más allá del cristal
 
-El propio Garfield Park, con sus 184 acres, merece incluirse en la misma visita si se dispone de coche o no importa caminar un poco. La laguna de pesca y los campos deportivos están a pocos minutos de la entrada del invernadero, y sus amplios prados son un buen lugar para relajarse después de la densidad vegetal de los invernaderos.
+El propio Garfield Park, con sus 74 hectáreas, merece incluirse en la misma visita si se dispone de coche o no importa caminar un poco. La laguna de pesca y los campos deportivos están a pocos minutos de la entrada del invernadero, y sus amplios prados son un buen lugar para relajarse después de la densidad vegetal de los invernaderos.
 
 El barrio que rodea el invernadero es residencial y tranquilo fuera del horario del parque, así que conviene organizar la visita en torno al propio horario del invernadero en lugar de esperar encontrar cafés o tiendas cercanas para hacer tiempo antes o después.

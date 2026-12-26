@@ -32,7 +32,7 @@ Quienes no conseguían entrada en la primera venta solían recurrir al mercado d
 
 ## Moverse por Los Ángeles entre semana
 
-El 16 de septiembre de 2026 caía en miércoles, así que la hora punta de la tarde coincidía con la llegada del público al concierto. En esas horas, el tráfico de las autopistas 405, 101, 110 y 10 podía convertir un trayecto de 20 millas en más de una hora de coche.
+El 16 de septiembre de 2026 caía en miércoles, así que la hora punta de la tarde coincidía con la llegada del público al concierto. En esas horas, el tráfico de las autopistas 405, 101, 110 y 10 podía convertir un trayecto de 32 km en más de una hora de coche.
 
 - **En avión:** los fans de otros estados aterrizaban sobre todo en LAX. Algunos optaban por Burbank (Hollywood Burbank Airport), un aeropuerto más pequeño y con trámites más ágiles.
 - **En tren:** la red ferroviaria de LA Metro era una alternativa real para llegar a muchos de los grandes recintos y ahorraba las colas de los aparcamientos.

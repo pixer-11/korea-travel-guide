@@ -3,8 +3,8 @@ lang: es
 slug: tokyo-meiji-jingu
 srcHash: '77d4fc2b9037'
 title: 'Meiji Jingu: Guía de viaje de Tokio'
-description: Meiji Jingu es el santuario sintoísta más majestuoso de Tokio, escondido dentro de un bosque de 170 acres entre Harajuku y el parque Yoyogi.
-quickAnswer: Meiji Jingu es el santuario sintoísta más majestuoso de Tokio, escondido dentro de un bosque de 170 acres entre Harajuku y el parque Yoyogi. Entra por el imponente torii de madera que da a Omotesando o desde el lado de Takeshita/Omotesando de la estación de Harajuku, calcula entre 60 y 90 minutos para recorrer el camino de grava hasta el salón principal, y ve temprano por la mañana en un día de semana para evitar las multitudes que se acumulan hacia el mediodía.
+description: Meiji Jingu es el santuario sintoísta más majestuoso de Tokio, escondido dentro de un bosque de 69 hectáreas entre Harajuku y el parque Yoyogi.
+quickAnswer: Meiji Jingu es el santuario sintoísta más majestuoso de Tokio, escondido dentro de un bosque de 69 hectáreas entre Harajuku y el parque Yoyogi. Entra por el imponente torii de madera que da a Omotesando o desde el lado de Takeshita/Omotesando de la estación de Harajuku, calcula entre 60 y 90 minutos para recorrer el camino de grava hasta el salón principal, y ve temprano por la mañana en un día de semana para evitar las multitudes que se acumulan hacia el mediodía.
 faq:
   - q: ¿Cómo se llega a Meiji Jingu?
     a: Camina desde la salida de Omotesando de la estación JR Harajuku, o toma la línea Chiyoda o Fukutoshin del metro hasta la estación Meiji-Jingumae, salida 2. Ambas opciones te dejan justo en una entrada con torii.

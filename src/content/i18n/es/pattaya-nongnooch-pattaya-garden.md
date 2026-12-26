@@ -3,8 +3,8 @@ lang: es
 slug: pattaya-nongnooch-pattaya-garden
 srcHash: '67f10389d8cb'
 title: 'Jardín Nongnooch Pattaya: Guía de viaje (4.6★)'
-description: 'El Jardín Nongnooch Pattaya, un parque botánico de 500 acres en Na Chom Thian, distrito de Sattahip, al sur del centro de Pattaya, abre todos los días de 8:00 a 18:00 y conviene visitarlo justo a la apertura. 4.6★ (44,685 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Nongnooch Pattaya, un parque botánico de 500 acres en Na Chom Thian, distrito de Sattahip, al sur del centro de Pattaya, abre todos los días de 8:00 a 18:00 y conviene visitarlo justo a la apertura. Los fines de semana se llena entre las 11:00 y las 16:00, así que llegar temprano te permite recorrer los jardines de topiarios y cactus sin gente antes de que lleguen los autobuses turísticos. Si además quieres ver el espectáculo de elefantes y el show cultural, calcula al menos medio día.
+description: 'El Jardín Nongnooch Pattaya, un parque botánico de 200 hectáreas en Na Chom Thian, distrito de Sattahip, al sur del centro de Pattaya, abre todos los días de 8:00 a 18:00 y conviene visitarlo justo a la apertura. 4.6★ (44,685 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Nongnooch Pattaya, un parque botánico de 200 hectáreas en Na Chom Thian, distrito de Sattahip, al sur del centro de Pattaya, abre todos los días de 8:00 a 18:00 y conviene visitarlo justo a la apertura. Los fines de semana se llena entre las 11:00 y las 16:00, así que llegar temprano te permite recorrer los jardines de topiarios y cactus sin gente antes de que lleguen los autobuses turísticos. Si además quieres ver el espectáculo de elefantes y el show cultural, calcula al menos medio día.
 faq:
   - q: ¿Cómo se llega al Jardín Nongnooch Pattaya?
     a: Se encuentra en Na Chom Thian, distrito de Sattahip, al sur del centro de Pattaya. La mayoría de los visitantes llega en taxi, songthaew o con un traslado de tour reservado, ya que no existe una línea de autobús público directa desde el centro de Pattaya.
@@ -17,7 +17,7 @@ faq:
   - q: ¿Qué hay cerca para combinar la visita?
     a: El jardín se ubica camino a Sattahip, de paso hacia las playas del sur de Pattaya; muchos visitantes lo combinan con una excursión de medio día hacia Na Jomtien o con un recorrido por la ciudad de Pattaya.
 ---
-Al cruzar la entrada, el ruido del tráfico desaparece de golpe y da paso a setos perfectamente recortados que se extienden hacia un horizonte de avenidas de palmeras. Nongnooch ocupa unos 500 acres, y esa escala se percibe de inmediato: no se trata de un parque urbano, sino de una finca ajardinada con sus propias rutas de tranvía.
+Al cruzar la entrada, el ruido del tráfico desaparece de golpe y da paso a setos perfectamente recortados que se extienden hacia un horizonte de avenidas de palmeras. Nongnooch ocupa unas 200 hectáreas, y esa escala se percibe de inmediato: no se trata de un parque urbano, sino de una finca ajardinada con sus propias rutas de tranvía.
 
 ## Qué hay realmente dentro
 
@@ -47,7 +47,7 @@ Se trata de una atracción muy popular, no de un descubrimiento oculto, así que
 - En las taquillas y en el restaurante del recinto se acepta tanto efectivo como tarjeta
 - Usa calzado cerrado, ya que las paradas del tranvía tienen caminos de grava y no senderos pavimentados
 - Consulta en la entrada los horarios diarios del espectáculo de elefantes y del show cultural, pues siguen un horario fijo y no se repiten de forma continua
-- El error más común de los visitantes es intentar recorrer a pie los 500 acres completos; conviene usar el circuito de tranvía y elegir entre 3 y 4 zonas
+- El error más común de los visitantes es intentar recorrer a pie las 200 hectáreas completas; conviene usar el circuito de tranvía y elegir entre 3 y 4 zonas
 - El sol del mediodía es intenso; a última hora de la tarde, después de las 16:00 (cuando la multitud del fin de semana empieza a dispersarse), las condiciones son mejores para fotografiar el Jardín Francés
 
 Reserva al menos de tres a cuatro horas, más si piensas ver tanto el espectáculo de elefantes como la actuación cultural. Un recorrido completo con almuerzo en el restaurante del recinto ocupa fácilmente medio día.

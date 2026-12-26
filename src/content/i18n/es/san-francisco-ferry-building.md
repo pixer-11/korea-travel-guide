@@ -22,7 +22,7 @@ faq:
 
 El interior del Ferry Building, con forma de nave, se extiende a lo largo de dos campos de fútbol americano y recibe luz de un tragaluz abovedado situado sobre el corredor central. El edificio sobrevivió a los terremotos de 1906 y 1989, y llegó a atender a 50,000 viajeros diarios antes de que se inaugurara el puente de la Bahía (Bay Bridge) en 1936.
 
-Una restauración realizada en 2003 eliminó una conversión de oficinas de mediados de siglo y dejó a la vista las armaduras de acero y el tragaluz originales. La torre del reloj, de 245 pies de altura y orientada hacia Market Street, se inspiró en la Giralda de Sevilla.
+Una restauración realizada en 2003 eliminó una conversión de oficinas de mediados de siglo y dejó a la vista las armaduras de acero y el tragaluz originales. La torre del reloj, de 75 metros de altura y orientada hacia Market Street, se inspiró en la Giralda de Sevilla.
 
 ## Qué se puede encontrar dentro
 

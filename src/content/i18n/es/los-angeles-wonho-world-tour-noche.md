@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay aparcamiento en The Novo?
     a: L.A. LIVE dispone de sus propios aparcamientos repartidos por el complejo. Las tarifas para eventos aparecen anunciadas en las entradas de cada uno. Se llenan antes cuando el pabellón contiguo acoge otro evento esa misma noche.
   - q: ¿Dónde se puede comer cerca después del concierto?
-    a: En la plaza de L.A. LIVE hay restaurantes y bares. Muchos fans del K-pop prefieren desplazarse unas tres millas al oeste, hasta Koreatown, en Wilshire Boulevard, donde cenan tarde barbacoa coreana o pollo frito y terminan en el karaoke.
+    a: En la plaza de L.A. LIVE hay restaurantes y bares. Muchos fans del K-pop prefieren desplazarse unos 5 km al oeste, hasta Koreatown, en Wilshire Boulevard, donde cenan tarde barbacoa coreana o pollo frito y terminan en el karaoke.
 ---
 
 ## Un miércoles por la noche en Olympic Boulevard
@@ -76,7 +76,7 @@ Los conciertos de K-pop tienen sus rituales, y desconocerlos es lo que más deso
 
 Una noche entre semana de enero resulta fresca. Los inviernos de Los Ángeles son suaves de día, pero al anochecer la temperatura pide chaqueta, y enero es uno de los meses más lluviosos de la ciudad. Una prenda ligera sirve tanto para la cola como para la salida.
 
-En la plaza de L.A. LIVE se concentran restaurantes y bares propios. Son cómodos, aunque se llenan enseguida cuando termina un evento. Muchos fans del K-pop prefieren desplazarse unas tres millas al oeste por Wilshire Boulevard hasta Koreatown, donde los locales de barbacoa coreana y pollo frito y los karaokes cierran tarde.
+En la plaza de L.A. LIVE se concentran restaurantes y bares propios. Son cómodos, aunque se llenan enseguida cuando termina un evento. Muchos fans del K-pop prefieren desplazarse unos 5 km al oeste por Wilshire Boulevard hasta Koreatown, donde los locales de barbacoa coreana y pollo frito y los karaokes cierran tarde.
 
 Para comer con más calma antes del concierto, el Grand Central Market de Broadway reúne bajo un mismo techo una larga hilera de puestos de comida. Se llega en un trayecto corto en VTC hacia el norte, cruzando el centro. Como cierra antes de lo que acostumbra el público de los conciertos, encaja mejor en una visita por la tarde que a última hora de la noche.
 

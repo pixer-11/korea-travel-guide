@@ -30,7 +30,7 @@ En el interior, el salón central alberga una estatua de mármol de la propia Vi
 
 No te apresures a pasar de largo por la Calcutta Gallery, un ala independiente dedicada a la transformación de la ciudad, de asentamiento pantanoso junto al río a capital colonial. Está menos concurrida que el salón principal bajo la cúpula y ofrece un contexto útil para todo lo demás que verás por el Maidan.
 
-Afuera, los jardines se extienden a lo largo de 64 acres, salpicados de estatuas, estanques reflectantes y un ángel de bronce en la cima de la cúpula que gira con el viento. Los locales usan los prados tanto para paseos al atardecer como los turistas para tomar fotos.
+Afuera, los jardines se extienden a lo largo de 26 hectáreas, salpicadas de estatuas, estanques reflectantes y un ángel de bronce en la cima de la cúpula que gira con el viento. Los locales usan los prados tanto para paseos al atardecer como los turistas para tomar fotos.
 
 ## Cómo llegar
 

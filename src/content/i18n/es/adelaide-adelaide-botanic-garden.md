@@ -26,7 +26,7 @@ Algo más adelante se encuentra el Conservatorio del Bicentenario (Bicentennial 
 
 ## Parterres, praderas y un pino muy antiguo
 
-Desde 1855 el jardín crece en este mismo emplazamiento, y hoy ocupa 125 acres. Fuera de los invernaderos, no deje de buscar lo siguiente:
+Desde 1855 el jardín crece en este mismo emplazamiento, y hoy ocupa 51 hectáreas. Fuera de los invernaderos, no deje de buscar lo siguiente:
 
 - **El pino de Wollemi**: solo se conocía esta conífera por sus fósiles hasta que, en 1994, se descubrió un pequeño grupo de ejemplares en un cañón cerca de Sídney
 - **El Museo Santos de Botánica Económica (Santos Museum of Economic Botany)**: ocupa un edificio de 1881 cuyas vitrinas de madera guardan semillas, fibras y hongos de papel maché, y es el último museo de su clase que queda en el mundo

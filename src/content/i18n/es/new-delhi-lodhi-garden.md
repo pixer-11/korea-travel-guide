@@ -3,8 +3,8 @@ lang: es
 slug: new-delhi-lodhi-garden
 srcHash: 'dcd5c96353a9'
 title: 'Jardín Lodhi: guía de viaje de Nueva Delhi (4.6★)'
-description: 'En pleno centro de Delhi, el Jardín Lodhi ocupa 90 acres salpicados de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Conviene ir nada más abrir (5am–8am), antes de que lleguen el calor y la gente. 4.6★ (59,138 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Delhi, el Jardín Lodhi ocupa 90 acres salpicados de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Lo ideal es llegar nada más abrir (5am–8am), antes de que aprieten el calor y las multitudes. Abre todos los días de 5am a 8pm y la entrada es gratuita. Entre semana, la franja más tranquila va de 7am a 10am. Los fines de semana se llena enseguida a partir de la 1pm, así que merece la pena organizarse para madrugar.
+description: 'En pleno centro de Delhi, el Jardín Lodhi ocupa 36 hectáreas salpicadas de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Conviene ir nada más abrir (5am–8am), antes de que lleguen el calor y la gente. 4.6★ (59,138 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En pleno centro de Delhi, el Jardín Lodhi ocupa 36 hectáreas salpicadas de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Lo ideal es llegar nada más abrir (5am–8am), antes de que aprieten el calor y las multitudes. Abre todos los días de 5am a 8pm y la entrada es gratuita. Entre semana, la franja más tranquila va de 7am a 10am. Los fines de semana se llena enseguida a partir de la 1pm, así que merece la pena organizarse para madrugar.
 faq:
   - q: ¿Hay que pagar entrada para visitar el Jardín Lodhi?
     a: No. La entrada es gratuita y libre para todo el mundo durante el horario del parque.
@@ -22,7 +22,7 @@ faq:
 
 Cuando Delhi necesita respirar, se va al Jardín Lodhi. Aquí, entre céspedes impecables, se alzan tumbas abovedadas anteriores al Imperio mogol. Para acercarse a esta arenisca de 500 años no hace falta comprar entrada ni hay cordones que le cierren el paso.
 
-No se trata de ningún rincón secreto. Es uno de los espacios verdes más visitados de la capital y, desde media mañana, los senderos se llenan de paseantes, grupos de yoga y fotógrafos. Aun así, el parque funciona gracias a su tamaño: en 90 acres caben de sobra el corredor, el aficionado a la historia y la pareja que comparte un termo de té chai, y cada uno encuentra su propio trozo de césped.
+No se trata de ningún rincón secreto. Es uno de los espacios verdes más visitados de la capital y, desde media mañana, los senderos se llenan de paseantes, grupos de yoga y fotógrafos. Aun así, el parque funciona gracias a su tamaño: en 36 hectáreas caben de sobra el corredor, el aficionado a la historia y la pareja que comparte un termo de té chai, y cada uno encuentra su propio trozo de césped.
 
 ## Qué verá realmente
 

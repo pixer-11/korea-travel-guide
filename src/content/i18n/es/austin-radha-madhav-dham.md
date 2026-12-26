@@ -20,7 +20,7 @@ faq:
 
 ## Qué es realmente este lugar
 
-Radha Madhav Dham, conocido localmente como Barsana Dham, es un templo hindú y ashram ubicado en 200 acres de terreno en la región de Hill Country, en 400 Barsana Rd, Austin. Su diseño se inspira, de forma libre, en la localidad de Barsana, en India, lugar de nacimiento de Radha. El edificio principal del templo alberga figuras de mármol de las deidades Radha y Krishna, mientras que los terrenos incluyen jardines, estanques y senderos pensados para caminar despacio y en círculo, no para tomar fotos rápidas.
+Radha Madhav Dham, conocido localmente como Barsana Dham, es un templo hindú y ashram ubicado en 80 hectáreas de terreno en la región de Hill Country, en 400 Barsana Rd, Austin. Su diseño se inspira, de forma libre, en la localidad de Barsana, en India, lugar de nacimiento de Radha. El edificio principal del templo alberga figuras de mármol de las deidades Radha y Krishna, mientras que los terrenos incluyen jardines, estanques y senderos pensados para caminar despacio y en círculo, no para tomar fotos rápidas.
 
 ## Cómo llegar y cuándo planear la visita
 

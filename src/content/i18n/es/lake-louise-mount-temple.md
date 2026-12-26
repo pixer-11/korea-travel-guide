@@ -22,7 +22,7 @@ faq:
 
 Desde casi cualquier rincón de Lake Louise basta alzar la vista para ver el monte Temple ocupando el cielo. Su cara norte es una oscura extensión de roca y hielo colgado. En lo alto, a 3,544 m (11,627 pies), lo corona un casquete de nieve redondeado: el punto más elevado del macizo de Lake Louise.
 
-Debe su nombre a sir Richard Temple, que en 1884 encabezó una visita a Canadá de la Asociación Británica para el Avance de la Ciencia. En 1894 lo escalaron Walter Wilcox, Samuel Allen y L.F. Frissell, y la suya fue la primera ascensión registrada en Canadá a una cumbre de más de 11,000 pies.
+Debe su nombre a sir Richard Temple, que en 1884 encabezó una visita a Canadá de la Asociación Británica para el Avance de la Ciencia. En 1894 lo escalaron Walter Wilcox, Samuel Allen y L.F. Frissell, y la suya fue la primera ascensión registrada en Canadá a una cumbre de más de 3350 metros.
 
 Esta historia tiene su importancia, porque la vertiente fácil es fácil de verdad, al menos en términos de montañismo. Hace ya más de un siglo que los caminantes suben por las laderas del suroeste. La cara norte es otra cosa: una escalada alpina seria, reservada a cordadas.
 

@@ -20,7 +20,7 @@ faq:
 
 ## Una calle que cambia a cada paso
 
-Portobello Road no es un mercado para curiosear desde un punto fijo, sino para recorrerlo de punta a punta. Desde Notting Hill Gate hasta Golborne Road se extiende a lo largo de bastante más de una milla, y cada pocas manzanas cambia por completo lo que se vende.
+Portobello Road no es un mercado para curiosear desde un punto fijo, sino para recorrerlo de punta a punta. Desde Notting Hill Gate hasta Golborne Road se extiende a lo largo de bastante más de 1,6 km, y cada pocas manzanas cambia por completo lo que se vende.
 
 El extremo sur es territorio de antigüedades: cubertería de plata sobre bandejas de terciopelo, brújulas de latón, mapas antiguos y carteles esmaltados. Más al norte aparecen las carretillas de fruta y verdura, después los puestos de comida caliente y, por último, bajo el paso elevado de hormigón, los percheros cargados de cazadoras de cuero de segunda mano. Las casas adosadas en tonos pastel del principio, rosas, lilas y azul celeste, son las mismas que todo el mundo lleva en la galería del móvil.
 

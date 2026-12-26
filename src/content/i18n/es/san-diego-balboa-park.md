@@ -3,8 +3,8 @@ lang: es
 slug: san-diego-balboa-park
 srcHash: 'd732a907418e'
 title: 'Balboa Park: Guía de viaje de San Diego (4.8★)'
-description: 'Balboa Park es el corazón cultural de San Diego, con 1.200 acres de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. 4.8★ (79.763 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Balboa Park es el corazón cultural de San Diego, con 1.200 acres de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. El parque en sí nunca cierra, pero la mayoría de los museos abren aproximadamente de 10am a 5pm, así que conviene planear medio día o una jornada completa. Llega antes de las 10am los fines de semana para evitar tanto la saturación de estacionamiento como las multitudes en El Prado.'
+description: 'Balboa Park es el corazón cultural de San Diego, con 486 hectáreas de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. 4.8★ (79.763 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'Balboa Park es el corazón cultural de San Diego, con 486 hectáreas de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. El parque en sí nunca cierra, pero la mayoría de los museos abren aproximadamente de 10am a 5pm, así que conviene planear medio día o una jornada completa. Llega antes de las 10am los fines de semana para evitar tanto la saturación de estacionamiento como las multitudes en El Prado.'
 faq:
   - q: ¿Cómo se llega a Balboa Park sin auto?
     a: Toma la ruta 7 de autobús de MTS o el shuttle gratuito de Balboa Park, que recorre el parque desde las zonas de estacionamiento y conecta hacia el centro de San Diego (downtown San Diego).

@@ -45,7 +45,7 @@ Conviene reservar entre 45 y 60 minutos para el interior, más si te gusta leer 
 
 ## Los jardines
 
-Afuera, la propiedad de 46 acres tiene jardines cuidados, una casa de guardia y céspedes para picnic que reciben la luz de la tarde entre coníferas altas. Senderos pavimentados recorren el terreno en bucle, y hay varios puntos desde donde se enmarca la vista del perfil urbano sin las multitudes de la terraza.
+Afuera, la propiedad de 19 hectáreas tiene jardines cuidados, una casa de guardia y céspedes para picnic que reciben la luz de la tarde entre coníferas altas. Senderos pavimentados recorren el terreno en bucle, y hay varios puntos desde donde se enmarca la vista del perfil urbano sin las multitudes de la terraza.
 
 Si hay tiempo, desde aquí se puede tomar el sendero Wildwood Trail, que se extiende por kilómetros a través de Forest Park, uno de los bosques urbanos más grandes del país.
 

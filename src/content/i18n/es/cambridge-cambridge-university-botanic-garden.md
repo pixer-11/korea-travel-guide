@@ -3,8 +3,8 @@ lang: es
 slug: cambridge-cambridge-university-botanic-garden
 srcHash: '8ec12e9a1a93'
 title: 'Jardín Botánico de la Universidad de Cambridge: guía de viaje (4.7★)'
-description: En Brookside, al sur de Cambridge, el Jardín Botánico de la Universidad se extiende por 40 acres. Con una valoración de 4.7★ (7,745 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden) ocupa 40 acres en Brookside, al sur de la ciudad. Desde la estación de tren de Cambridge se llega a pie en unos 10–15 minutos. En su interior hay invernaderos, un lago y una cafetería. Su horario actual es de 10am–5pm. Los días laborables, entre las 10am y las 11am, se disfruta de la mayor tranquilidad, mientras que conviene evitar las tardes del fin de semana, de 11am a 5pm.
+description: En Brookside, al sur de Cambridge, el Jardín Botánico de la Universidad se extiende por 16 hectáreas. Con una valoración de 4.7★ (7,745 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: El Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden) ocupa 16 hectáreas en Brookside, al sur de la ciudad. Desde la estación de tren de Cambridge se llega a pie en unos 10–15 minutos. En su interior hay invernaderos, un lago y una cafetería. Su horario actual es de 10am–5pm. Los días laborables, entre las 10am y las 11am, se disfruta de la mayor tranquilidad, mientras que conviene evitar las tardes del fin de semana, de 11am a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico de la Universidad de Cambridge?
     a: La mayor tranquilidad se da los días laborables entre las 10am y las 11am. Conviene evitar los fines de semana entre las 11am y las 5pm, que es cuando más gente hay.
@@ -18,9 +18,9 @@ faq:
     a: Sí. El Jardín de Invierno (Winter Garden) está plantado expresamente para lucir tallos de colores, cortezas y aromas invernales, y los invernaderos ofrecen un refugio cálido.
 ---
 
-## Cuarenta acres entre la estación y los colleges
+## 16 hectáreas entre la estación y los colleges
 
-Este jardín pertenece a la propia Universidad. Se extiende por 40 acres a lo largo de Brookside, donde el arroyo Hobson's Brook corre junto a la calzada por su canal de piedra. Tras la verja aguardan largos paseos bajo árboles centenarios, un lago, un jardín de rocalla y una hilera de invernaderos. Aunque el centro queda a poca distancia a pie hacia el norte, el bullicio de King's Parade parece muy lejano.
+Este jardín pertenece a la propia Universidad. Se extiende por 16 hectáreas a lo largo de Brookside, donde el arroyo Hobson's Brook corre junto a la calzada por su canal de piedra. Tras la verja aguardan largos paseos bajo árboles centenarios, un lago, un jardín de rocalla y una hilera de invernaderos. Aunque el centro queda a poca distancia a pie hacia el norte, el bullicio de King's Parade parece muy lejano.
 
 El jardín se trasladó a este emplazamiento en 1846 por iniciativa de John Stevens Henslow, catedrático de Botánica a quien hoy se recuerda como mentor de Charles Darwin. Henslow lo concibió como un jardín docente, con las plantas ordenadas por familias. Esa vocación científica se aprecia todavía en las etiquetas y en el trazado, y en parte por eso el lugar resulta tan distinto de un parque cualquiera.
 

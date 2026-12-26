@@ -38,7 +38,7 @@ La visita sigue un orden establecido:
 
 ## Cómo llegar a Drumnadrochit
 
-El castillo se encuentra junto a la A82, a unas dos millas al sur del pueblo de Drumnadrochit y a unas 14 millas al suroeste de Inverness. En coche, basta con seguir en línea recta la orilla norte del lago. El aparcamiento está en el propio recinto y por la tarde puede llenarse.
+El castillo se encuentra junto a la A82, a unos 3,2 km al sur del pueblo de Drumnadrochit y a unos 23 km al suroeste de Inverness. En coche, basta con seguir en línea recta la orilla norte del lago. El aparcamiento está en el propio recinto y por la tarde puede llenarse.
 
 El coche no es imprescindible. Los autocares de Scottish Citylink que hacen la ruta entre Inverness y Fort William paran a la entrada del castillo. Además, varios cruceros por el lago Ness que salen desde el extremo de Inverness atracan en el embarcadero del propio castillo, de modo que es posible llegar en barco y volver en autobús.
 

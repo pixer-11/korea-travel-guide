@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas confirmadas de BTS en el Gillette Stadium?
     a: El 5 y el 6 de agosto de 2026, dos de las 79 fechas de la gira mundial. El Gillette Stadium mantiene un calendario público de eventos con su programación de conciertos.
   - q: ¿Cómo se llega al Gillette Stadium sin coche?
-    a: El tren de cercanías de la MBTA ofrece trenes especiales de evento desde la South Station de Boston hasta la estación de Foxboro en los días de eventos importantes, con una caminata de aproximadamente una milla hasta el estadio.
+    a: El tren de cercanías de la MBTA ofrece trenes especiales de evento desde la South Station de Boston hasta la estación de Foxboro en los días de eventos importantes, con una caminata de aproximadamente 1,6 km hasta el estadio.
   - q: ¿Dónde alojarse si los hoteles de Foxborough están completos?
     a: Providence, Rhode Island, y la zona de Boston, Norwood y Dedham son las alternativas habituales, ambas accesibles en coche o en tren. La oferta de habitaciones propia de Foxborough es pequeña y una estancia de dos noches la agota rápido.
   - q: ¿Con cuánta antelación conviene llegar el día del espectáculo?
@@ -26,7 +26,7 @@ Para el ARMY de la Costa Este, este era el concierto de estadio completo más ce
 
 ## Cómo llegar al Gillette Stadium
 
-El Gillette Stadium se encuentra en Foxborough, a unos 22 millas al suroeste del centro de Boston, dentro del complejo Patriot Place. No hay línea directa de metro hasta el estadio, así que la mayoría de los visitantes de fuera de la ciudad optan por llegar en coche y usar los estacionamientos habilitados en el propio recinto, o bien tomar el servicio especial de tren de cercanías de la MBTA desde la estación South Station de Boston hasta la estación de Foxboro, que funciona en días de evento seleccionados y desde donde hay una caminata de aproximadamente una milla hasta las puertas del estadio.
+El Gillette Stadium se encuentra en Foxborough, a unos 35 km al suroeste del centro de Boston, dentro del complejo Patriot Place. No hay línea directa de metro hasta el estadio, así que la mayoría de los visitantes de fuera de la ciudad optan por llegar en coche y usar los estacionamientos habilitados en el propio recinto, o bien tomar el servicio especial de tren de cercanías de la MBTA desde la estación South Station de Boston hasta la estación de Foxboro, que funciona en días de evento seleccionados y desde donde hay una caminata de aproximadamente 1,6 km hasta las puertas del estadio.
 
 Las zonas de descenso para viajes compartidos suelen ubicarse a cierta distancia de las puertas en las noches de mayor afluencia, lo que suma tiempo de caminata en ambos extremos del trayecto. Para quienes conducen, el tráfico en los estacionamientos se prolonga durante horas después de un concierto en el estadio: las dos opciones realistas son salir del área de estacionamiento de inmediato o esperar a que pase la primera avalancha.
 

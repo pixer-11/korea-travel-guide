@@ -18,7 +18,7 @@ faq:
     a: El Museo Nacional de Historia Americana y el Jardín de Esculturas de la Galería Nacional de Arte (National Gallery of Art) son vecinos inmediatos sobre el Mall, fáciles de sumar en el mismo día.
 ---
 
-La magnitud de este lugar se percibe antes incluso de leer el primer cartel. Bajo la rotonda, un elefante de sabana africana de 13 pies encara la entrada, con los colmillos curvados, sobre una base que lleva ahí desde 1959. Es el tipo de primera impresión que anticipa exactamente de qué se trata el Museo Nacional de Historia Natural del Smithsonian: grande, antiguo y sin disculpas por estar repleto de piezas.
+La magnitud de este lugar se percibe antes incluso de leer el primer cartel. Bajo la rotonda, un elefante de sabana africana de 4 metros encara la entrada, con los colmillos curvados, sobre una base que lleva ahí desde 1959. Es el tipo de primera impresión que anticipa exactamente de qué se trata el Museo Nacional de Historia Natural del Smithsonian: grande, antiguo y sin disculpas por estar repleto de piezas.
 
 Se trata de uno de los museos más visitados del planeta, y las multitudes son reales. Las mañanas entre semana, justo al abrir, ofrecen la mejor oportunidad de recorrer galerías tranquilas: los datos de afluencia ubican el tramo de 10:00 a 11:00 como el más calmo, tanto entre semana como los fines de semana. Hacia el mediodía de un sábado, las salas se llenan rápidamente y siguen concurridas hasta el cierre, a las 17:30.
 
@@ -34,7 +34,7 @@ Conviene reservar un mínimo de dos a tres horas; una visita completa con niños
 
 - **Sala de Fósiles – Tiempo Profundo (Deep Time)**: un ala dedicada a los dinosaurios, con esqueletos montados y fósiles que abarcan 3.700 millones de años de vida.
 - **Diamante Hope**: este célebre diamante azul es la pieza central de la Galería Harry Winston, junto a una colección rotativa de gemas y minerales excepcionales.
-- **Sala del Océano**: una réplica de una ballena franca del Atlántico Norte, de 45 pies de largo, cuelga del techo, mientras tanques y ejemplares muestran la vida en las profundidades marinas.
+- **Sala del Océano**: una réplica de una ballena franca del Atlántico Norte, de 14 metros de largo, cuelga del techo, mientras tanques y ejemplares muestran la vida en las profundidades marinas.
 - **Pabellón de Mariposas**: una exhibición viva que puede requerir una entrada aparte; vale la pena confirmar los detalles vigentes en el mostrador de información del museo.
 - **Objetos de Asombro (Objects of Wonder)** y la **Sala de Mamíferos**: salas más tranquilas que recompensan a quienes se animan a ir más allá de las exhibiciones estrella.
 

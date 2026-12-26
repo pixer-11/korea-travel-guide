@@ -30,7 +30,7 @@ El propio nombre hace referencia al grano, y el menú está construido en torno 
 
 ## El entorno: Sunder Nursery y la Tumba de Humayun
 
-Lo que hace que una visita aquí se sienta como una ocasión especial y no solo una comida es el lugar donde se ubica. Sunder Nursery es un parque patrimonial de 90 acres junto a la Tumba de Humayun (Humayun's Tomb), restaurado durante la última década hasta convertirse en uno de los espacios verdes más agradables para pasear de Delhi, sembrado de tumbas de la era mogol, un micro-bosque y un vivero de especies arbóreas antiguas y raras.
+Lo que hace que una visita aquí se sienta como una ocasión especial y no solo una comida es el lugar donde se ubica. Sunder Nursery es un parque patrimonial de 36 hectáreas junto a la Tumba de Humayun (Humayun's Tomb), restaurado durante la última década hasta convertirse en uno de los espacios verdes más agradables para pasear de Delhi, sembrado de tumbas de la era mogol, un micro-bosque y un vivero de especies arbóreas antiguas y raras.
 
 Llegar a NISABA suele implicar caminar primero a través de este paisaje: pasando pabellones abovedados, senderos de grava y ese tipo de silencio que no esperarías encontrar tan cerca del centro de Delhi. Esto reformula la experiencia: no solo estás comiendo comida india inventiva, sino que lo haces dentro de un complejo monumental vivo que la UNESCO reconoce como parte de la zona de amortiguamiento del Sitio del Patrimonio Mundial de la Tumba de Humayun.
 

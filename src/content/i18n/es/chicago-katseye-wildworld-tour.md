@@ -4,7 +4,7 @@ slug: chicago-katseye-wildworld-tour
 srcHash: 'e3d4a70e0473'
 title: 'KATSEYE Wildworld Tour en Chicago: fechas, entradas y recinto'
 description: La fecha de Chicago del KATSEYE Wildworld Tour es el jueves 5 de noviembre de 2026, en el United Center (1901 W. Madison Street), en el barrio de Near West Side.
-quickAnswer: 'La fecha de Chicago del KATSEYE Wildworld Tour es el jueves 5 de noviembre de 2026, en el United Center (1901 W. Madison Street), en el barrio de Near West Side. El pabellón queda a unas 2 millas al oeste del Loop. La mayoría de los fans llega en los autobuses #19 United Center Express o #20 Madison de la CTA, o bien a pie desde las estaciones de las líneas Verde y Rosa.'
+quickAnswer: 'La fecha de Chicago del KATSEYE Wildworld Tour es el jueves 5 de noviembre de 2026, en el United Center (1901 W. Madison Street), en el barrio de Near West Side. El pabellón queda a unos 3,2 km al oeste del Loop. La mayoría de los fans llega en los autobuses #19 United Center Express o #20 Madison de la CTA, o bien a pie desde las estaciones de las líneas Verde y Rosa.'
 faq:
   - q: ¿Cuándo y dónde es el concierto del KATSEYE Wildworld Tour en Chicago?
     a: La fecha es el jueves 5 de noviembre de 2026, en el United Center (1901 W. Madison Street), en el barrio de Near West Side de Chicago.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tiempo suele hacer en Chicago a principios de noviembre?
     a: A principios de noviembre las noches suelen ser frías, con temperaturas cercanas a cero, y el viento barre los aparcamientos abiertos que rodean el pabellón. Los fans suelen llevar una prenda de abrigo para el trayecto a pie y la espera en la cola.
   - q: ¿Dónde se puede comer o alojarse cerca del United Center?
-    a: El West Loop queda a cerca de una milla hacia el este. Para cenar, lo habitual es ir a la hilera de restaurantes de Randolph Street o a Fulton Market, y Greektown, en Halsted Street, está muy cerca. La mayoría de los visitantes se aloja en el Loop o en el West Loop.
+    a: El West Loop queda a cerca de 1,6 km hacia el este. Para cenar, lo habitual es ir a la hilera de restaurantes de Randolph Street o a Fulton Market, y Greektown, en Halsted Street, está muy cerca. La mayoría de los visitantes se aloja en el Loop o en el West Loop.
   - q: ¿Qué normas hay sobre bolsos en el United Center?
     a: La política de acceso y de bolsos figura en la página web oficial del United Center. En los grandes conciertos en pabellones, los fans suelen llevar un bolso pequeño transparente o ninguno, lo que agiliza el control de seguridad.
 ---
@@ -53,7 +53,7 @@ En el United Center se paga con tarjeta, de modo que no hace falta llevar efecti
 
 ## Antes y después: el West Loop
 
-A cerca de una milla hacia el este empieza el West Loop, donde está la mejor oferta gastronómica de los alrededores del pabellón.
+A cerca de 1,6 km hacia el este empieza el West Loop, donde está la mejor oferta gastronómica de los alrededores del pabellón.
 
 - **La hilera de restaurantes de Randolph Street:** una larga sucesión de restaurantes con servicio de mesa, muy solicitados para cenar antes de un concierto.
 - **Fulton Market:** antiguos almacenes cárnicos reconvertidos hoy en mercados gastronómicos, bares y vestíbulos de hotel.

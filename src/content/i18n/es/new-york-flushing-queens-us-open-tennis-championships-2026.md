@@ -22,7 +22,7 @@ faq:
 
 Con el US Open se cierra la temporada de Grand Slam. Es además el único de los cuatro grandes que se disputa por completo en sesiones nocturnas bajo los focos, algo que le da un ambiente propio y electrizante, muy distinto del de Wimbledon o Roland Garros. También es el grande más cercano al aficionado. Con un pase de recinto se puede circular entre más de 20 pistas, ver de cerca los entrenamientos y seguir en las pistas exteriores a jugadores emergentes, y todo ello por una fracción de lo que cuesta un asiento en el estadio Arthur Ashe.
 
-Las fechas anunciadas para la edición de 2026 eran del 23 de agosto al 13 de septiembre. La sede era el USTA Billie Jean King National Tennis Center, en el parque Flushing Meadows–Corona (Flushing Meadows–Corona Park) de Queens. Se trata del mismo complejo de 46 acres que acoge el torneo desde 1978.
+Las fechas anunciadas para la edición de 2026 eran del 23 de agosto al 13 de septiembre. La sede era el USTA Billie Jean King National Tennis Center, en el parque Flushing Meadows–Corona (Flushing Meadows–Corona Park) de Queens. Se trata del mismo complejo de 19 hectáreas que acoge el torneo desde 1978.
 
 ## Cómo llegar
 

@@ -3,8 +3,8 @@ lang: es
 slug: london-the-view-from-the-shard
 srcHash: '07773024b13f'
 title: 'The View from The Shard: guía de viaje de Londres (4.6★)'
-description: The View from The Shard es el mirador de los pisos 68–72 del Shard, junto a la estación de London Bridge, en Southwark; en días despejados, la vista alcanza hasta 40 millas. Con 4.6★ (8,332 reseñas), recogemos la opinión de los visitantes, los horarios y nuestros consejos.
-quickAnswer: The View from The Shard es el mirador que ocupa los pisos 68–72 del Shard, en Southwark, junto a la estación de London Bridge. En días despejados se ve hasta a 40 millas de distancia. Conviene reservar una entrada con hora fija. Las franjas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. Actualmente cierra los lunes y los martes, y los sábados permanece abierto hasta las 10pm.
+description: The View from The Shard es el mirador de los pisos 68–72 del Shard, junto a la estación de London Bridge, en Southwark; en días despejados, la vista alcanza hasta 65 km. Con 4.6★ (8,332 reseñas), recogemos la opinión de los visitantes, los horarios y nuestros consejos.
+quickAnswer: The View from The Shard es el mirador que ocupa los pisos 68–72 del Shard, en Southwark, junto a la estación de London Bridge. En días despejados se ve hasta a 65 km de distancia. Conviene reservar una entrada con hora fija. Las franjas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. Actualmente cierra los lunes y los martes, y los sábados permanece abierto hasta las 10pm.
 faq:
   - q: ¿Cuándo hay menos gente en The View from The Shard?
     a: Según las previsiones de afluencia, las horas más tranquilas son de 11am a 2pm entre semana y de 10am a 12pm los fines de semana. La mayor concentración de visitantes se da las tardes y noches del fin de semana, de 12pm a 10pm.
@@ -22,7 +22,7 @@ faq:
 
 El cristal lo envuelve todo, y precisamente de eso se trata. Obra de Renzo Piano, el Shard se terminó en 2012 y se alza unos 310 metros sobre la orilla sur del Támesis, junto a la estación de London Bridge. Sus plantas de observación se sitúan cerca de lo alto de la aguja, donde el edificio se estrecha hasta rematar en una afilada punta de paneles inclinados.
 
-Desde allí arriba, Londres deja de parecer un entramado de calles y se convierte en un mapa. El Támesis se curva al pasar junto al Tower Bridge y el HMS Belfast; al oeste asoma, a baja altura, la cúpula de San Pablo, y al este se agrupan las torres de Canary Wharf. En un día despejado se cumple lo que prometen los propios responsables: la vista alcanza hasta 40 millas.
+Desde allí arriba, Londres deja de parecer un entramado de calles y se convierte en un mapa. El Támesis se curva al pasar junto al Tower Bridge y el HMS Belfast; al oeste asoma, a baja altura, la cúpula de San Pablo, y al este se agrupan las torres de Canary Wharf. En un día despejado se cumple lo que prometen los propios responsables: la vista alcanza hasta 65 km.
 
 Es un lugar muy concurrido y que recibe valoraciones excelentes de forma constante. Por eso conviene organizar la visita en función de la afluencia en lugar de presentarse sin más.
 

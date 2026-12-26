@@ -22,7 +22,7 @@ faq:
 
 No hace falta estar en Nueva Orleans durante la temporada de Carnaval para entender de verdad qué es el Mardi Gras: basta con entrar en este enorme almacén a orillas del río. Mardi Gras World es la planta de producción de Blaine Kern Studios, donde se esculpen, pintan y guardan de un año para otro las carrozas de Krewe of Bacchus, Endymion y decenas de otros desfiles.
 
-Al cruzar la puerta, lo primero que impresiona es la escala: 400.000 pies cuadrados de taller repletos de gigantes de papel maché. Hay un genio de dos pisos de altura, la cabeza de un bufón sonriente más alta que un autobús y dragones bañados en pan de oro a mitad de un rugido. Algunas figuras están a medio terminar, con las costillas de espuma todavía a la vista antes de que se les aplique la piel de fibra de vidrio.
+Al cruzar la puerta, lo primero que impresiona es la escala: 37.000 metros cuadrados de taller repletos de gigantes de papel maché. Hay un genio de dos pisos de altura, la cabeza de un bufón sonriente más alta que un autobús y dragones bañados en pan de oro a mitad de un rugido. Algunas figuras están a medio terminar, con las costillas de espuma todavía a la vista antes de que se les aplique la piel de fibra de vidrio.
 
 El lugar es a la vez estudio de arte, depósito y set de teatro, y flota en el aire un ligero olor a pintura fresca mezclado con el aire del río.
 

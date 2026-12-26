@@ -3,8 +3,8 @@ lang: ko
 slug: boston-boston-common
 srcHash: 'ceb95ea77339'
 title: 보스턴 커먼(Boston Common) 여행 가이드
-description: 보스턴 커먼(Boston Common)은 미국에서 가장 오래된 공공 공원으로, 보스턴 도심 한복판에 자리한 50에이커 규모의 녹지입니다. 비컨 힐(Beacon Hill), 시어터 디스트릭트(Theater District), 퍼블릭 가든(Public Garden)과 맞닿아 있습니다.
-quickAnswer: 보스턴 커먼(Boston Common)은 미국에서 가장 오래된 공공 공원으로, 보스턴 도심 한복판에 자리한 50에이커 규모의 녹지입니다. 비컨 힐(Beacon Hill), 시어터 디스트릭트(Theater District), 퍼블릭 가든(Public Garden)과 맞닿아 있습니다. 무료로 연중 개방되며, 오후와 주말에는 인파가 몰리므로 이른 아침이나 평일에 방문하는 것이 가장 좋습니다. 그냥 지나는 길이라면 45분에서 1시간 정도, 프리덤 트레일(Freedom Trail)과 퍼블릭 가든의 백조 보트까지 함께 즐기려면 반나절 정도를 잡으면 됩니다.
+description: 보스턴 커먼(Boston Common)은 미국에서 가장 오래된 공공 공원으로, 보스턴 도심 한복판에 자리한 20헥타르 규모의 녹지입니다. 비컨 힐(Beacon Hill), 시어터 디스트릭트(Theater District), 퍼블릭 가든(Public Garden)과 맞닿아 있습니다.
+quickAnswer: 보스턴 커먼(Boston Common)은 미국에서 가장 오래된 공공 공원으로, 보스턴 도심 한복판에 자리한 20헥타르 규모의 녹지입니다. 비컨 힐(Beacon Hill), 시어터 디스트릭트(Theater District), 퍼블릭 가든(Public Garden)과 맞닿아 있습니다. 무료로 연중 개방되며, 오후와 주말에는 인파가 몰리므로 이른 아침이나 평일에 방문하는 것이 가장 좋습니다. 그냥 지나는 길이라면 45분에서 1시간 정도, 프리덤 트레일(Freedom Trail)과 퍼블릭 가든의 백조 보트까지 함께 즐기려면 반나절 정도를 잡으면 됩니다.
 faq:
   - q: 대중교통으로 보스턴 커먼에 가려면 어떻게 하나요?
     a: 레드 라인(Red Line)이나 그린 라인(Green Line)을 타고 파크 스트리트(Park Street)역에서 내리면 바로 공원 가장자리로 나오게 됩니다. 보일스턴 스트리트(Boylston Street)역(그린 라인)은 센트럴 베리잉 그라운드(Central Burying Ground) 근처, 공원 남서쪽 코너로 이어집니다.
@@ -15,7 +15,7 @@ faq:
   - q: 혼잡을 피하기 가장 좋은 시간대는 언제인가요?
     a: 평일 오전 9시 이전에 방문하세요. 이곳은 미국에서 가장 많은 사람이 찾는 공원 중 하나라서, 파크 스트리트 입구와 프리덤 트레일 표지판 근처는 오후와 주말이면 금세 붐빕니다.
   - q: 산책을 더 이어가고 싶다면 근처에 뭐가 있나요?
-    a: 찰스 스트리트(Charles Street) 건너편에 바로 퍼블릭 가든(Public Garden)이 있어 백조 보트와 '아기 오리들에게 길을 비켜주세요(Make Way for Ducklings)' 동상을 볼 수 있습니다. 또한 보스턴 커먼은 프리덤 트레일(Freedom Trail) 1마일 지점으로, 스테이트 하우스(State House)와 그래너리 베리잉 그라운드(Granary Burying Ground) 방향으로 이어집니다.
+    a: 찰스 스트리트(Charles Street) 건너편에 바로 퍼블릭 가든(Public Garden)이 있어 백조 보트와 '아기 오리들에게 길을 비켜주세요(Make Way for Ducklings)' 동상을 볼 수 있습니다. 또한 보스턴 커먼은 프리덤 트레일(Freedom Trail) 1.6km 지점으로, 스테이트 하우스(State House)와 그래너리 베리잉 그라운드(Granary Burying Ground) 방향으로 이어집니다.
 ---
 
 파크 스트리트(Park Street) T역에서 밖으로 나오는 순간, 도시가 갑자기 확 트입니다. 교통 소음은 뒤로 물러나고, 미국 어느 도시에서라면 주차장이나 오피스 빌딩이 서 있을 법한 자리에 넓은 잔디밭과 자갈길, 오래된 나무들이 펼쳐집니다. 보스턴 커먼(Boston Common)에서 가장 먼저 느껴지는 것이 바로 이것입니다: 1634년부터 이 자리를 지켜온, 미국이라는 나라 자체보다도 오래된 공간이면서도 여전히 유리 진열장 속 박물관 전시품이 아니라 도시 전체의 앞마당 역할을 하고 있다는 사실 말입니다.
@@ -30,7 +30,7 @@ faq:
 
 ## 무엇을 보고 할까
 
-프로그 폰드(Frog Pond)에서 시작해 보세요. 겨울에는 공공 스케이트장으로, 여름에는 얕은 물놀이장으로 변신하는 이곳은 도심에서 아이들과 함께 무료로 즐길 수 있는 몇 안 되는 명소입니다. 남북전쟁 당시 제54 매사추세츠 연대(54th Massachusetts Regiment)를 기리는 로버트 굴드 쇼 기념비(Robert Gould Shaw Memorial)는 비컨 스트리트(Beacon Street) 쪽 가장자리에 있으며, 청동 부조 작품 자체로도, 그것이 기리는 역사로도 천천히 들여다볼 가치가 있습니다. 보스턴 커먼은 또한 프리덤 트레일(Freedom Trail)의 1마일 지점이기도 합니다. 도시 곳곳 16개 유적지를 잇는, 보도에 그려진 붉은 벽돌 선을 따라가면 자연스럽게 스테이트 하우스(State House), 그래너리 베리잉 그라운드(Granary Burying Ground) 등으로 이어집니다.
+프로그 폰드(Frog Pond)에서 시작해 보세요. 겨울에는 공공 스케이트장으로, 여름에는 얕은 물놀이장으로 변신하는 이곳은 도심에서 아이들과 함께 무료로 즐길 수 있는 몇 안 되는 명소입니다. 남북전쟁 당시 제54 매사추세츠 연대(54th Massachusetts Regiment)를 기리는 로버트 굴드 쇼 기념비(Robert Gould Shaw Memorial)는 비컨 스트리트(Beacon Street) 쪽 가장자리에 있으며, 청동 부조 작품 자체로도, 그것이 기리는 역사로도 천천히 들여다볼 가치가 있습니다. 보스턴 커먼은 또한 프리덤 트레일(Freedom Trail)의 1.6km 지점이기도 합니다. 도시 곳곳 16개 유적지를 잇는, 보도에 그려진 붉은 벽돌 선을 따라가면 자연스럽게 스테이트 하우스(State House), 그래너리 베리잉 그라운드(Granary Burying Ground) 등으로 이어집니다.
 
 찰스 스트리트(Charles Street) 쪽으로는 공원이 곧바로 퍼블릭 가든(Public Garden)과 이어지는데, 백조 보트와 유명한 "아기 오리들에게 길을 비켜주세요(Make Way for Ducklings)" 동상이 자연스러운 다음 코스가 되어 줍니다. 계절에 따라 중앙 잔디밭에서는 밴드스탠드 콘서트, 시위, 시즌 마켓(겨울철 홀리데이 마켓이 열리는 해도 있음) 등이 열리니, 방문 전에 어떤 행사가 있는지 확인해 볼 만합니다.
 

@@ -40,7 +40,7 @@ Alce la vista hacia las torres del Liver Building. Allí arriba descansan dos Li
 
 Uno mira al mar; el otro, a la ciudad. Según la versión más extendida, el primero vela por los marineros que regresan mientras el segundo vigila Liverpool. Hay también una leyenda más sombría: si algún día los pájaros echaran a volar, la ciudad dejaría de existir.
 
-Justo debajo se encuentran las esferas de los relojes, más grandes incluso que las del Big Ben. Con unos 25 pies de diámetro cada una, se cuentan entre las mayores de Gran Bretaña. Los relojes se pusieron en marcha en 1911, en el instante mismo de la coronación de Jorge V.
+Justo debajo se encuentran las esferas de los relojes, más grandes incluso que las del Big Ben. Con unos 7,6 metros de diámetro cada una, se cuentan entre las mayores de Gran Bretaña. Los relojes se pusieron en marcha en 1911, en el instante mismo de la coronación de Jorge V.
 
 ## La vista desde el río
 

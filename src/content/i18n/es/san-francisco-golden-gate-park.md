@@ -3,8 +3,8 @@ lang: es
 slug: san-francisco-golden-gate-park
 srcHash: 'cdca491e9a50'
 title: 'Golden Gate Park: guía de viaje de San Francisco (4,8★)'
-description: 'El Golden Gate Park de San Francisco se extiende a lo largo de 1.017 acres desde el Haight hasta el mismísimo Pacífico, y es tan grande que el "mejor momento" para visitarlo depende de lo que busques: mañanas entre semana para senderos tranquilos, domingo para vivir el ambiente sin coches de JFK Drive. 4,8★ (44.860 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: 'El Golden Gate Park de San Francisco se extiende a lo largo de 1.017 acres desde el Haight hasta el mismísimo Pacífico, y es tan grande que el "mejor momento" para visitarlo depende de lo que busques: mañanas entre semana para senderos tranquilos, domingo para vivir el ambiente sin coches de JFK Drive. Si quieres combinar los museos con los jardines, resérvale al menos medio día, y muévete a pie o en bicicleta en lugar de intentar ir en coche de un punto a otro, ya que el aparcamiento cerca del de Young y de la California Academy of Sciences se llena rápido los fines de semana.'
+description: 'El Golden Gate Park de San Francisco se extiende a lo largo de 412 hectáreas desde el Haight hasta el mismísimo Pacífico, y es tan grande que el "mejor momento" para visitarlo depende de lo que busques: mañanas entre semana para senderos tranquilos, domingo para vivir el ambiente sin coches de JFK Drive. 4,8★ (44.860 reseñas): lo que opinan los visitantes, horarios y consejos.'
+quickAnswer: 'El Golden Gate Park de San Francisco se extiende a lo largo de 412 hectáreas desde el Haight hasta el mismísimo Pacífico, y es tan grande que el "mejor momento" para visitarlo depende de lo que busques: mañanas entre semana para senderos tranquilos, domingo para vivir el ambiente sin coches de JFK Drive. Si quieres combinar los museos con los jardines, resérvale al menos medio día, y muévete a pie o en bicicleta en lugar de intentar ir en coche de un punto a otro, ya que el aparcamiento cerca del de Young y de la California Academy of Sciences se llena rápido los fines de semana.'
 faq:
   - q: ¿Cuánto tiempo debería dedicarle al Golden Gate Park?
     a: Medio día bien aprovechado alcanza para recorrer bien una zona, como el conjunto de museos o el Tea Garden y Stow Lake. Ver todo su recorrido de casi cinco kilómetros, incluidos el cercado de bisontes y el molino, ocupa casi un día entero.
@@ -20,7 +20,7 @@ faq:
 
 La mayoría imagina el Golden Gate Park como una sola cosa, quizás el cercado de bisontes o el Japanese Tea Garden, y luego, al llegar, descubre que se extiende a lo largo de casi cinco kilómetros. El parque va desde el borde del Haight casi hasta el océano Pacífico: un rectángulo de dunas de arena recuperadas que San Francisco fue transformando, desde la década de 1870 en adelante, en praderas, lagos y cortinas de eucaliptos y pinos de Monterey.
 
-Con 1.017 acres, es más grande que Central Park, y no se deja conocer del todo desde ninguna entrada en particular.
+Con 412 hectáreas, es más grande que Central Park, y no se deja conocer del todo desde ninguna entrada en particular.
 
 Esa escala es lo primero que hay que tener en cuenta al planificar la visita. Recorrerlo de punta a punta, sin paradas, lleva un par de horas; por eso, la mayoría de los visitantes elige una sola zona (el conjunto de museos en el centro, el área del Tea Garden y Stow Lake, o la mitad occidental, más salvaje, hacia la playa) en lugar de intentar verlo todo en una sola visita.
 

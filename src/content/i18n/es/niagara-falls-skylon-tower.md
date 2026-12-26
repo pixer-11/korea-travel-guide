@@ -18,9 +18,9 @@ faq:
     a: Por lo general, no, porque la reserva en el restaurante incluye la subida en ascensor. Confírmelo al reservar y, si quiere mesa a la hora del atardecer un fin de semana de verano, hágalo con antelación.
 ---
 
-## Las vistas desde 520 pies de altura
+## Las vistas desde 160 metros de altura
 
-En menos de un minuto se llega arriba. Los ascensores acristalados de color amarillo de la Skylon suben por el exterior del fuste de hormigón, de modo que las cataratas empiezan a aparecer durante el propio ascenso. El nivel de observación se alza a unos 520 pies sobre la calle. A la izquierda, las cataratas de la Herradura (Horseshoe Falls) ocupan todo el campo de visión, mientras que al otro lado del desfiladero se ven las cataratas Americanas (American Falls) y las del Velo de Novia (Bridal Veil Falls).
+En menos de un minuto se llega arriba. Los ascensores acristalados de color amarillo de la Skylon suben por el exterior del fuste de hormigón, de modo que las cataratas empiezan a aparecer durante el propio ascenso. El nivel de observación se alza a unos 160 metros sobre la calle. A la izquierda, las cataratas de la Herradura (Horseshoe Falls) ocupan todo el campo de visión, mientras que al otro lado del desfiladero se ven las cataratas Americanas (American Falls) y las del Velo de Novia (Bridal Veil Falls).
 
 La plataforma tiene dos niveles: uno interior y acristalado y otro al aire libre, protegido por una valla de seguridad. Los días despejados se distingue el lago Ontario y, cuando la visibilidad es óptima, incluso el perfil urbano de Toronto. La torre se inauguró en 1965 y, desde entonces, su característica cabina con forma de platillo volante forma parte del paisaje de Niagara.
 

@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo hay menos gente?
     a: Lo más tranquilo suelen ser las mañanas de los días laborables, justo a la hora de apertura, antes de que lleguen los grupos escolares y los visitantes del mediodía. Las tardes de fin de semana son el momento de mayor afluencia.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para ver la rotonda y las cámaras bastan entre 45 minutos y una hora. Si además quiere recorrer los 22 acres de jardines y monumentos exteriores, necesitará más tiempo.
+    a: Para ver la rotonda y las cámaras bastan entre 45 minutos y una hora. Si además quiere recorrer las 9 hectáreas de jardines y monumentos exteriores, necesitará más tiempo.
   - q: ¿Cómo se llega sin coche?
     a: Tome alguna de las líneas de autobús del centro que circulan por Congress o por 11th Street. La línea roja (Red Line) de MetroRail termina en Downtown Station, en 4th Street, a unos 15–20 minutos a pie al sur del Capitolio.
 ---
@@ -44,11 +44,11 @@ No se pierda la ampliación del sótano. Se añadió en la década de 1990 y se 
 
 ## Los jardines
 
-Los 22 acres de jardines merecen tanto la pena como el interior.
+Las 9 hectáreas de jardines merecen tanto la pena como el interior.
 
 Bajo la sombra de las encinas de Virginia se extiende una red de senderos salpicada de monumentos dedicados, entre otros, a los Rangers de Texas, a los soldados confederados, a los bomberos y al acorazado USS Texas. En las tardes templadas, la gente de la ciudad atraviesa el recinto durante la pausa del almuerzo, y el césped de la fachada principal es un lugar muy socorrido para hacerse fotos con la cúpula de fondo.
 
-Como el Capitolio marca además el límite sur del campus de la Universidad de Texas, resulta sencillo combinar la visita con un paseo por Congress o una escapada hasta la torre UT (UT Tower), una milla al norte.
+Como el Capitolio marca además el límite sur del campus de la Universidad de Texas, resulta sencillo combinar la visita con un paseo por Congress o una escapada hasta la torre UT (UT Tower), 1,6 km al norte.
 
 ## Cuándo ir
 

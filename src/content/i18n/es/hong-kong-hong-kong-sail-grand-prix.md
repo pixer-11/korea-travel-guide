@@ -20,7 +20,7 @@ faq:
 
 ## Embarcaciones sobre foils junto a la antigua pista
 
-Aquí compiten equipos nacionales a bordo del F50, un catamarán de 50 pies que se eleva por encima del agua gracias a sus hidroalas y que sustituye la vela de tela por un ala rígida. A máxima velocidad, los cascos vuelan sobre la superficie y solo las hidroalas y los timones permanecen en contacto con el agua.
+Aquí compiten equipos nacionales a bordo del F50, un catamarán de 15 metros que se eleva por encima del agua gracias a sus hidroalas y que sustituye la vela de tela por un ala rígida. A máxima velocidad, los cascos vuelan sobre la superficie y solo las hidroalas y los timones permanecen en contacto con el agua.
 
 Con el American Express Hong Kong Sail Grand Prix, este circuito llega al puerto Victoria (Victoria Harbour). Se trata de un canal estrecho, flanqueado de cerca por los rascacielos de ambas orillas, por el que transitan transbordadores y buques de carga el resto del año. Lo organiza SailGP, la liga internacional responsable de todas las pruebas del calendario.
 

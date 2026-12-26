@@ -20,7 +20,7 @@ faq:
 
 ## Veinticuatro horas sobre el peralte
 
-Cuando se ha corrido aproximadamente un tercio de la carrera, empieza a caer la noche. Prototipos y GT comparten un trazado mixto de 3.56 millas que enlaza el pronunciado peralte del trióvalo con una sinuosa sección interior y con el Bus Stop, la cerrada chicana de la recta de atrás. Hacia las 5pm se encienden los faros y, a lo largo de una larga noche de enero, las distintas categorías se distinguen por el color de sus luces de posición.
+Cuando se ha corrido aproximadamente un tercio de la carrera, empieza a caer la noche. Prototipos y GT comparten un trazado mixto de 5,7 km que enlaza el pronunciado peralte del trióvalo con una sinuosa sección interior y con el Bus Stop, la cerrada chicana de la recta de atrás. Hacia las 5pm se encienden los faros y, a lo largo de una larga noche de enero, las distintas categorías se distinguen por el color de sus luces de posición.
 
 Las fechas de la edición de 2027 son del 28 al 31 de enero. Es la 65.ª edición y abre la temporada del IMSA WeatherTech SportsCar Championship. La carrera en sí ocupa del sábado al domingo, mientras que los días previos se reservan para los entrenamientos, la clasificación y las carreras de apoyo. Entre los pilotos figura Max Verstappen, cuatro veces campeón de Fórmula 1, lo que suma una legión de aficionados a la F1 al público habitual de la resistencia.
 

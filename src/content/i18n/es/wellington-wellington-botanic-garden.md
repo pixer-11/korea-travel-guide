@@ -3,8 +3,8 @@ lang: es
 slug: wellington-wellington-botanic-garden
 srcHash: '608724c87c4f'
 title: 'Jardín Botánico de Wellington: guía de viaje (4.6★)'
-description: En la ladera de Kelburn, entre la estación superior del funicular de Wellington y Thorndon, se extienden los 61 acres del Jardín Botánico de Wellington. Con 4.6★ (10,400 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En la ladera de Kelburn, en Wellington, se extienden los 61 acres del Jardín Botánico, entre la estación superior del funicular (Wellington Cable Car) y el barrio de Thorndon. La franja más tranquila va de 7am–8am, tanto entre semana como en fin de semana. Conviene evitar los fines de semana entre las 10am y las 10pm, cuando suele registrar la mayor afluencia. Lo ideal es subir en funicular y recorrer el jardín cuesta abajo.
+description: En la ladera de Kelburn, entre la estación superior del funicular de Wellington y Thorndon, se extienden las 25 hectáreas del Jardín Botánico de Wellington. Con 4.6★ (10,400 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
+quickAnswer: En la ladera de Kelburn, en Wellington, se extienden las 25 hectáreas del Jardín Botánico, entre la estación superior del funicular (Wellington Cable Car) y el barrio de Thorndon. La franja más tranquila va de 7am–8am, tanto entre semana como en fin de semana. Conviene evitar los fines de semana entre las 10am y las 10pm, cuando suele registrar la mayor afluencia. Lo ideal es subir en funicular y recorrer el jardín cuesta abajo.
 faq:
   - q: ¿Cómo se llega al Jardín Botánico de Wellington?
     a: Lo más cómodo es tomar el funicular (Wellington Cable Car) desde Lambton Quay hasta Kelburn, ya que la estación superior queda junto al jardín. También puede entrar a pie por el acceso principal, en 101 Glenmore Street, aunque desde allí la subida hasta la parte alta es muy empinada.
@@ -22,7 +22,7 @@ faq:
 
 Lo más sensato es empezar arriba y dejar que la pendiente haga el resto. Desde 1902, el funicular rojo de Wellington (Wellington Cable Car) sube de Lambton Quay a Kelburn. Su estación superior da a un mirador con vistas al puerto y al centro de la ciudad, y justo al lado se abren las puertas del jardín.
 
-El recinto ocupa una ladera empinada de 61 acres. Sus senderos descienden hasta la entrada principal, en 101 Glenmore Street, y continúan hacia Thorndon. La bajada es un paseo sencillo; en cambio, regresar desde Glenmore Street supone una auténtica subida. Por eso conviene planificar el recorrido en un solo sentido.
+El recinto ocupa una ladera empinada de 25 hectáreas. Sus senderos descienden hasta la entrada principal, en 101 Glenmore Street, y continúan hacia Thorndon. La bajada es un paseo sencillo; en cambio, regresar desde Glenmore Street supone una auténtica subida. Por eso conviene planificar el recorrido en un solo sentido.
 
 ## Qué crece en cada rincón
 

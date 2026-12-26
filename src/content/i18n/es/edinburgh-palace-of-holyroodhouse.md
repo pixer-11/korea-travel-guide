@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo hace falta para visitar Holyroodhouse?
     a: Calcule entre 1.5 y 2 horas para los Aposentos de Estado, las estancias de María Estuardo y la Abadía de Holyrood. Necesitará más si piensa ver el jardín o la King's Gallery, o si quiere subir después a Arthur's Seat.
   - q: ¿Cómo se llega desde la estación de Edinburgh Waverley o desde el castillo?
-    a: Desde Waverley hay unos 15–20 minutos a pie por la Milla Real o por Calton Road. Desde el Castillo de Edimburgo, basta con bajar aproximadamente una milla por la Milla Real. La línea 35 de Lothian Buses para cerca del palacio, en Scottish Parliament, en Canongate.
+    a: Desde Waverley hay unos 15–20 minutos a pie por la Milla Real o por Calton Road. Desde el Castillo de Edimburgo, basta con bajar aproximadamente 1,6 km por la Milla Real. La línea 35 de Lothian Buses para cerca del palacio, en Scottish Parliament, en Canongate.
   - q: ¿Cierra alguna vez el palacio a los visitantes?
     a: Sí. Cierra cuando la familia real se aloja en él, sobre todo durante la Semana de Holyrood, hacia finales de junio y principios de julio, y también con motivo de actos oficiales. Además, los días de apertura varían a lo largo del año, por lo que conviene consultar la web del Royal Collection Trust antes de ir.
   - q: ¿Qué se puede ver en los alrededores?
@@ -59,7 +59,7 @@ Si aún le quedan fuerzas, el parque de Holyrood comienza justo a sus espaldas. 
 Lo más sencillo es ir a pie, ya que desde la Ciudad Vieja todo el trayecto es cuesta abajo.
 
 - **Desde la estación de Edinburgh Waverley:** unos 15–20 minutos por la Milla Real, o bien por Calton Road, un camino más llano
-- **Desde el Castillo de Edimburgo:** aproximadamente una milla en línea recta bajando por la Milla Real, es decir, 20–30 minutos si se detiene a curiosear por los callejones
+- **Desde el Castillo de Edimburgo:** aproximadamente 1,6 km en línea recta bajando por la Milla Real, es decir, 20–30 minutos si se detiene a curiosear por los callejones
 - **En autobús:** tome la línea 35 de Lothian Buses hasta Scottish Parliament y siga a pie por Canongate hasta el palacio. Se admite el pago sin contacto.
 
 En los alrededores escasea el aparcamiento y las calles son estrechas, por lo que conviene dejar el coche en otro lugar.

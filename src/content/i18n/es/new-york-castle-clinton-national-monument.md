@@ -24,7 +24,7 @@ Mucho antes de convertirse en el lugar donde haces cola para comprar el billete 
 
 Al pararte en el patio al aire libre, estás dentro de un edificio que ha sido fuerte militar, sala de espectáculos, acuario y, durante casi 35 años en el siglo XIX, la estación de procesamiento de inmigrantes más concurrida de Estados Unidos, años antes de que existiera Ellis Island. Más de 8 millones de personas pasaron por estos muros entre 1855 y 1890.
 
-Esa historia estratificada, comprimida en una estructura de apenas 200 pies de diámetro, es lo que hace que valgan la pena los diez minutos que dediques a leer los paneles de las paredes.
+Esa historia estratificada, comprimida en una estructura de apenas 60 metros de diámetro, es lo que hace que valgan la pena los diez minutos que dediques a leer los paneles de las paredes.
 
 ## Cómo llegar
 

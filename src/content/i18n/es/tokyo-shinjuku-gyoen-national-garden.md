@@ -3,8 +3,8 @@ lang: es
 slug: tokyo-shinjuku-gyoen-national-garden
 srcHash: 'fb3bc3c0049a'
 title: 'Jardín Nacional Shinjuku Gyoen: Guía de viaje de Tokio'
-description: Shinjuku Gyoen es una antigua propiedad imperial de 144 acres que combina jardines formales franceses, un jardín paisajista inglés y un jardín tradicional japonés de paseo con estanques y casas de té.
-quickAnswer: Shinjuku Gyoen es una antigua propiedad imperial de 144 acres que combina jardines formales franceses, un jardín paisajista inglés y un jardín tradicional japonés de paseo con estanques y casas de té. Se entra por la Puerta Shinjuku (5 minutos a pie desde la estación Shinjuku-gyoenmae, línea Marunouchi, salida 1); calcula entre 2 y 3 horas y ve una mañana entre semana para evitar las multitudes. Es célebre sobre todo por los cerezos en flor a finales de marzo/principios de abril y por el follaje otoñal en noviembre, pero el invernadero y sus tranquilos céspedes hacen que valga la pena visitarlo en cualquier época del año.
+description: Shinjuku Gyoen es una antigua propiedad imperial de 58 hectáreas que combina jardines formales franceses, un jardín paisajista inglés y un jardín tradicional japonés de paseo con estanques y casas de té.
+quickAnswer: Shinjuku Gyoen es una antigua propiedad imperial de 58 hectáreas que combina jardines formales franceses, un jardín paisajista inglés y un jardín tradicional japonés de paseo con estanques y casas de té. Se entra por la Puerta Shinjuku (5 minutos a pie desde la estación Shinjuku-gyoenmae, línea Marunouchi, salida 1); calcula entre 2 y 3 horas y ve una mañana entre semana para evitar las multitudes. Es célebre sobre todo por los cerezos en flor a finales de marzo/principios de abril y por el follaje otoñal en noviembre, pero el invernadero y sus tranquilos céspedes hacen que valga la pena visitarlo en cualquier época del año.
 faq:
   - q: ¿Cómo llego a Shinjuku Gyoen en tren?
     a: Toma la línea Marunouchi hasta la estación Shinjuku-gyoenmae, salida 1, y camina unos 5 minutos hasta la Puerta Shinjuku. La estación Sendagaya de la línea JR Sobu también sirve, a través de la Puerta Sendagaya.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-A pesar de encontrarse a pocos minutos del caos de los rascacielos de Shinjuku y del neón de Kabukicho, Shinjuku Gyoen parece pertenecer a otro país. Los terrenos, de 144 acres, fueron en el periodo Edo la residencia de un señor feudal, más tarde un jardín imperial, y se abrieron al público tras la Segunda Guerra Mundial. Lo que lo distingue de otros espacios verdes de Tokio es la mezcla deliberada de tres estilos de jardín distintos dentro de un mismo recinto amurallado: un jardín formal francés con parterres de rosas simétricos, un amplio jardín paisajista inglés de céspedes abiertos y senderos bordeados de cedros, y un jardín tradicional japonés con estanques, islas, puentes arqueados y el pabellón Kyu Goryotei, que domina el agua.
+A pesar de encontrarse a pocos minutos del caos de los rascacielos de Shinjuku y del neón de Kabukicho, Shinjuku Gyoen parece pertenecer a otro país. Los terrenos, de 58 hectáreas, fueron en el periodo Edo la residencia de un señor feudal, más tarde un jardín imperial, y se abrieron al público tras la Segunda Guerra Mundial. Lo que lo distingue de otros espacios verdes de Tokio es la mezcla deliberada de tres estilos de jardín distintos dentro de un mismo recinto amurallado: un jardín formal francés con parterres de rosas simétricos, un amplio jardín paisajista inglés de céspedes abiertos y senderos bordeados de cedros, y un jardín tradicional japonés con estanques, islas, puentes arqueados y el pabellón Kyu Goryotei, que domina el agua.
 
 Como la entrada requiere boleto y el parque cierra antes que la mayoría de las atracciones de Tokio, atrae a un público más tranquilo y pausado que los parques junto al río: un raro espacio sin prisas en la metrópolis más ajetreada del mundo.
 

@@ -20,7 +20,7 @@ faq:
 
 ## Una final por el título en un gimnasio universitario de 1928
 
-La final no se juega en un pabellón de la NBA. El escenario del partido decisivo de la Copa NBA 2026, fijado para el 11 de diciembre de 2026, es Hinkle Fieldhouse. Este pabellón se alza en el campus de la Universidad Butler (Butler University), a unas cinco millas al norte del centro de Indianápolis. Se trata de un enorme edificio de ladrillo con aire de granero, cubierta de cerchas de acero y altas hileras de ventanales. Desde 1928 ha sido una de las casas del baloncesto de Indiana.
+La final no se juega en un pabellón de la NBA. El escenario del partido decisivo de la Copa NBA 2026, fijado para el 11 de diciembre de 2026, es Hinkle Fieldhouse. Este pabellón se alza en el campus de la Universidad Butler (Butler University), a unos 8 km al norte del centro de Indianápolis. Se trata de un enorme edificio de ladrillo con aire de granero, cubierta de cerchas de acero y altas hileras de ventanales. Desde 1928 ha sido una de las casas del baloncesto de Indiana.
 
 Las primeras finales de este torneo se disputaron en el Strip de Las Vegas, de modo que el traslado a este pabellón es toda una declaración de intenciones. En Indiana el baloncesto de instituto y el universitario se viven con una seriedad casi religiosa, y buena parte de esa devoción se forjó precisamente en Hinkle.
 

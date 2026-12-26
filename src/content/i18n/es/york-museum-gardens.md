@@ -18,11 +18,11 @@ faq:
     a: Pasado el lado de la abadía se encuentran enseguida King's Manor, Exhibition Square, la York Art Gallery y la puerta de Bootham (Bootham Bar). La catedral de York (York Minster) queda a un corto paseo por las murallas. El río Ouse y el puente de Lendal bordean los jardines.
 ---
 
-## Diez acres entre el río y la muralla romana
+## 4 hectáreas entre el río y la muralla romana
 
 En apenas diez minutos de paseo se recorren unos 1.700 años de historia. Se entra por Museum Street, junto al puente de Lendal (Lendal Bridge), y enseguida el césped se extiende hacia el Ouse. A un lado se mantiene en pie, con toda su altura, una torre romana. Al otro, entre la hierba, se levanta el muro de una abadía gótica.
 
-Fue la Sociedad Filosófica de Yorkshire (Yorkshire Philosophical Society) la que, en la década de 1830, convirtió estos diez acres en un jardín botánico en torno al museo que acababa de construir. El trazado victoriano sigue intacto, con sus senderos curvos de grava y unos árboles que se plantaron como ejemplares de estudio y que hoy han alcanzado su pleno desarrollo. Curiosamente, los bancos miran hacia las ruinas y no hacia el río.
+Fue la Sociedad Filosófica de Yorkshire (Yorkshire Philosophical Society) la que, en la década de 1830, convirtió estas 4 hectáreas en un jardín botánico en torno al museo que acababa de construir. El trazado victoriano sigue intacto, con sus senderos curvos de grava y unos árboles que se plantaron como ejemplares de estudio y que hoy han alcanzado su pleno desarrollo. Curiosamente, los bancos miran hacia las ruinas y no hacia el río.
 
 Se trata de un lugar muy concurrido, y las tardes sin lluvia el césped se llena de gente. No espere un rincón tranquilo, porque es el principal espacio verde del centro de York. Si lo tiene en cuenta al organizar la visita, la disfrutará mucho más.
 

@@ -22,7 +22,7 @@ faq:
 
 Nadie planea un viaje en torno a un muro de chicles usados, y sin embargo aquí estás, celular en mano, entre risas y algo de asco, buscando un trozo de ladrillo libre para pegar el tuyo. Ese es todo el atractivo. El Muro de Chicles (Gum Wall) es una de esas atracciones que no debería funcionar —es pegajoso, un poco antihigiénico, y las autoridades sanitarias de la ciudad lo han raspado por completo más de una vez— y aun así sigue reapareciendo porque los visitantes lo siguen alimentando.
 
-Capa tras capa de chicle rosa, azul, verde y gris desteñido cubre unos 50 pies de ladrillo y adoquines, algunos moldeados en formas, iniciales, corazones y algún que otro rostro de caricatura. Es extraño, es táctil, y se fotografía como ningún otro lugar en Seattle.
+Capa tras capa de chicle rosa, azul, verde y gris desteñido cubre unos 15 metros de ladrillo y adoquines, algunos moldeados en formas, iniciales, corazones y algún que otro rostro de caricatura. Es extraño, es táctil, y se fotografía como ningún otro lugar en Seattle.
 
 ## Cómo llegar
 

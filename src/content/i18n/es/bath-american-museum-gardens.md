@@ -3,11 +3,11 @@ lang: es
 slug: bath-american-museum-gardens
 srcHash: '4aee18fc8a0c'
 title: 'American Museum & Gardens: guía de viaje de Bath (4.5★)'
-description: En Claverton Manor, sobre el valle de Limpley Stoke y a unas 2.5 millas al sureste del centro de Bath, se encuentra el American Museum & Gardens. Con una valoración de 4.5★ (1,343 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: El American Museum & Gardens ocupa Claverton Manor, en Claverton Down. Está a unas 2.5 millas al sureste del centro de Bath y domina desde lo alto el valle de Limpley Stoke. Actualmente abre de 10am–5pm, aunque la temporada y el horario cambian a lo largo del año, por lo que conviene consultar la web oficial antes de ir. Reserve media jornada para recorrer las salas de época, la colección de colchas y los jardines.
+description: En Claverton Manor, sobre el valle de Limpley Stoke y a unos 4 km al sureste del centro de Bath, se encuentra el American Museum & Gardens. Con una valoración de 4.5★ (1,343 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
+quickAnswer: El American Museum & Gardens ocupa Claverton Manor, en Claverton Down. Está a unos 4 km al sureste del centro de Bath y domina desde lo alto el valle de Limpley Stoke. Actualmente abre de 10am–5pm, aunque la temporada y el horario cambian a lo largo del año, por lo que conviene consultar la web oficial antes de ir. Reserve media jornada para recorrer las salas de época, la colección de colchas y los jardines.
 faq:
   - q: ¿Dónde se encuentra el American Museum & Gardens de Bath?
-    a: Su dirección es Claverton Manor, Claverton Down, Bath BA2 7BD. Se halla a unas 2.5 millas al sureste del centro, cerca de la Universidad de Bath (University of Bath), en una loma que domina el valle de Limpley Stoke.
+    a: Su dirección es Claverton Manor, Claverton Down, Bath BA2 7BD. Se halla a unos 4 km al sureste del centro, cerca de la Universidad de Bath (University of Bath), en una loma que domina el valle de Limpley Stoke.
   - q: ¿Abre el museo todo el año?
     a: No. Funciona por temporadas y tanto el horario como los periodos de cierre varían durante el año; además, en Navidad ofrece una programación propia. Actualmente abre de 10am–5pm. Antes de ir, consulte en la web oficial las fechas del mes en curso.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -47,7 +47,7 @@ Para las familias hay zona de juegos y cafetería, los dos servicios que el prop
 
 ## Cómo subir a Claverton Down
 
-El museo está a unas 2.5 millas al sureste de la estación de Bath Spa, y casi todo el trayecto es cuesta arriba. Lo más cómodo es ir en coche, ya que el museo tiene aparcamiento. Desde la ciudad se sube por Bathwick Hill y North Road en dirección al campus de la Universidad de Bath (University of Bath) y, después, se siguen las indicaciones por Claverton Down.
+El museo está a unos 4 km al sureste de la estación de Bath Spa, y casi todo el trayecto es cuesta arriba. Lo más cómodo es ir en coche, ya que el museo tiene aparcamiento. Desde la ciudad se sube por Bathwick Hill y North Road en dirección al campus de la Universidad de Bath (University of Bath) y, después, se siguen las indicaciones por Claverton Down.
 
 Los autobuses que van a la Universidad de Bath suben por esa misma colina desde el centro y le dejarán a poca distancia a pie. Antes de salir, compruebe la ruta y la parada vigentes.
 

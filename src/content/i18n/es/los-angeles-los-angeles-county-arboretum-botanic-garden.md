@@ -3,8 +3,8 @@ lang: es
 slug: los-angeles-los-angeles-county-arboretum-botanic-garden
 srcHash: '1e9a19a80e67'
 title: 'Arboreto y Jardín Botánico del Condado de Los Ángeles: Guía de viaje'
-description: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 127 acres con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". 4.8★ (5,710 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 127 acres con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". Abre todos los días de 9am a 7pm; los fines de semana se llena entre las 10am y las 5pm, así que conviene ir un día de semana o llegar después de las 4pm para disfrutar de la luz con más calma. Reserva entre dos y tres horas para recorrer los terrenos con tranquilidad.
+description: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". 4.8★ (5,710 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". Abre todos los días de 9am a 7pm; los fines de semana se llena entre las 10am y las 5pm, así que conviene ir un día de semana o llegar después de las 4pm para disfrutar de la luz con más calma. Reserva entre dos y tres horas para recorrer los terrenos con tranquilidad.
 faq:
   - q: ¿Cómo llego al Arboreto sin auto?
     a: Toma la Línea L (Dorada) del Metro hasta la estación Arcadia (Arcadia Station); desde ahí es una caminata de unos 10 minutos hasta la entrada.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Vienes aquí por esa extraña colisión de mundos concentrada en 127 acres. Un momento estás bajo un dosel de imponentes higueras de bahía Moreton (Moreton Bay), con raíces que deforman el sendero como en una épica de aventuras en la jungla. Al siguiente, un pavo real se pasea por el césped frente a una cabaña blanca de estilo Reina Ana, arrastrando la cola por la hierba como si el lugar fuera suyo. Y, en cierto modo, lo es.
+Vienes aquí por esa extraña colisión de mundos concentrada en 51 hectáreas. Un momento estás bajo un dosel de imponentes higueras de bahía Moreton (Moreton Bay), con raíces que deforman el sendero como en una épica de aventuras en la jungla. Al siguiente, un pavo real se pasea por el césped frente a una cabaña blanca de estilo Reina Ana, arrastrando la cola por la hierba como si el lugar fuera suyo. Y, en cierto modo, lo es.
 
 Este es uno de los jardines más reseñados del sur de California, y la razón se hace evidente en cuanto entras: no es solo plantas detrás de etiquetas, es un paisaje vivo por el que realmente puedes deambular.
 

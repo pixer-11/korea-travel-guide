@@ -22,7 +22,7 @@ faq:
 
 Estos terrenos no siempre fueron un jardín. Antes formaban parte del campo de golf de Shaughnessy. Los vecinos se movilizaron para impedir que se urbanizaran, y en 1975 abrió sus puertas el jardín. Su pasado todavía se aprecia en el propio paisaje. Hay amplias praderas onduladas, y algunos estanques ocupan quizá el lugar de los antiguos obstáculos de agua. Además, los senderos tienen espacio para serpentear en lugar de avanzar en línea recta.
 
-Hoy ocupa unas 55 acres en la esquina de Oak Street con West 37th Avenue. Las plantaciones se agrupan por regiones y temas, de modo que en un solo recorrido y en pocos minutos se pasa de los rododendros del Himalaya a un bosquecillo de especies autóctonas del Pacífico Noroeste. El resumen de Google refleja bien esta variedad: vegetación siempre cambiante, flores e instalaciones artísticas, además de un restaurante de alta cocina y una cafetería informal.
+Hoy ocupa unas 22 hectáreas en la esquina de Oak Street con West 37th Avenue. Las plantaciones se agrupan por regiones y temas, de modo que en un solo recorrido y en pocos minutos se pasa de los rododendros del Himalaya a un bosquecillo de especies autóctonas del Pacífico Noroeste. El resumen de Google refleja bien esta variedad: vegetación siempre cambiante, flores e instalaciones artísticas, además de un restaurante de alta cocina y una cafetería informal.
 
 ## Cómo aprovechar un horario de cuatro horas
 

@@ -3,8 +3,8 @@ lang: es
 slug: sheung-wan-lugard-road-lookout
 srcHash: '4aebc8c8c02b'
 title: 'Mirador de Lugard Road: guía de viaje de Sheung Wan (4.7★)'
-description: En el Pico Victoria, a unos 1,300 pies de altura, el mirador de Lugard Road ofrece desde su barandilla una vista de Sheung Wan, Central y el puerto. Con 4.7★ (2,494 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: A unos 1,300 pies de altura en el Pico Victoria (Victoria Peak), el mirador de Lugard Road (Lugard Road Lookout) es un balcón con barandilla desde el que se domina Sheung Wan, Central y el puerto. Desde la Peak Tower se llega en 15–20 minutos por un camino llano. La entrada es gratuita y, según Google, abre las 24 horas. Lo ideal es acudir al anochecer un día laborable o en una tarde despejada de otoño. Conviene evitar los fines de semana entre las 8am–9am, las 11am–2pm y las 9pm–10pm, que suelen ser las horas de mayor afluencia.
+description: En el Pico Victoria, a unos 400 metros de altura, el mirador de Lugard Road ofrece desde su barandilla una vista de Sheung Wan, Central y el puerto. Con 4.7★ (2,494 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
+quickAnswer: A unos 400 metros de altura en el Pico Victoria (Victoria Peak), el mirador de Lugard Road (Lugard Road Lookout) es un balcón con barandilla desde el que se domina Sheung Wan, Central y el puerto. Desde la Peak Tower se llega en 15–20 minutos por un camino llano. La entrada es gratuita y, según Google, abre las 24 horas. Lo ideal es acudir al anochecer un día laborable o en una tarde despejada de otoño. Conviene evitar los fines de semana entre las 8am–9am, las 11am–2pm y las 9pm–10pm, que suelen ser las horas de mayor afluencia.
 faq:
   - q: ¿Cómo se llega al mirador de Lugard Road desde Central o Sheung Wan?
     a: Para subir a The Peak puede tomar el tranvía del Pico (Peak Tram) en Garden Road, en Central. También tiene el autobús 15, que sale de Exchange Square, y el minibús verde 1, con parada cerca de la estación de Hong Kong (Hong Kong Station). Una vez en la Peak Tower, siga Lugard Road durante unos 15–20 minutos por terreno llano. Si prefiere caminar, puede subir por Old Peak Road o por Hatton Road.
@@ -20,7 +20,7 @@ faq:
 
 ## Una barandilla, el vacío y todo el puerto a sus pies
 
-La vista aparece de golpe. A unos 1,300 pies de altura, Lugard Road recorre la ladera norte del Pico Victoria (Victoria Peak). En una de sus curvas los árboles se abren y queda un breve tramo de barandilla justo frente al puerto de Victoria.
+La vista aparece de golpe. A unos 400 metros de altura, Lugard Road recorre la ladera norte del Pico Victoria (Victoria Peak). En una de sus curvas los árboles se abren y queda un breve tramo de barandilla justo frente al puerto de Victoria.
 
 A sus pies se suceden las torres de Sheung Wan, después Central y, por último, el agua. Al otro lado se extiende Kowloon, donde el International Commerce Centre se alza por encima de todo lo demás. Es la clásica estampa de postal de Hong Kong, y se contempla desde una calle peatonal sin pagar entrada.
 

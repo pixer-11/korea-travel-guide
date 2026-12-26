@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué se puede llevar al SoFi Stadium?
     a: En los partidos de la NFL rige la política de bolsa transparente, por lo que no se permiten mochilas, y las entradas se escanean desde el teléfono. El recinto no acepta efectivo, así que la comida y la bebida se pagan con tarjeta o con monedero digital.
   - q: ¿Qué hay cerca del SoFi Stadium en Inglewood?
-    a: Justo al lado está el YouTube Theater, y al otro lado de la calle, el Kia Forum. Randy's Donuts, en Manchester Boulevard, queda a un breve trayecto, y el LAX se encuentra a unas tres millas al oeste, con una franja de hoteles a lo largo de Century Boulevard.
+    a: Justo al lado está el YouTube Theater, y al otro lado de la calle, el Kia Forum. Randy's Donuts, en Manchester Boulevard, queda a un breve trayecto, y el LAX se encuentra a unos 5 km al oeste, con una franja de hoteles a lo largo de Century Boulevard.
 ---
 
 ## Un estadio hundido bajo la ruta de los aviones
@@ -57,7 +57,7 @@ El público del Super Bowl suele llegar varias horas antes de la patada inicial.
 
 ## Cómo llegar a Inglewood el día del partido
 
-El estadio está a unas tres millas al este del LAX, tan cerca que muchos visitantes llegan en avión y no salen en ningún momento del South Bay. Lo complicado es llegar hasta el propio estadio, porque las calles de Inglewood se estrechan enseguida en torno a Prairie Avenue y Century Boulevard.
+El estadio está a unos 5 km al este del LAX, tan cerca que muchos visitantes llegan en avión y no salen en ningún momento del South Bay. Lo complicado es llegar hasta el propio estadio, porque las calles de Inglewood se estrechan enseguida en torno a Prairie Avenue y Century Boulevard.
 
 La mayoría de los aficionados opta por alguna de estas vías:
 

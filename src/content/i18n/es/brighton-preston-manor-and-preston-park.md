@@ -20,7 +20,7 @@ faq:
 
 ## El gran pulmón verde de Brighton
 
-Preston Park es, sobre todo, césped, y en abundancia. Sus aproximadamente 63 acres lo convierten en el parque urbano más grande de Brighton. Se extiende a lo largo del eje de la A23, London Road, de modo que el tráfico discurre por uno de sus lados largos. En su interior, la amplia explanada se reparte entre campos de fútbol, pistas de tenis y zonas infantiles.
+Preston Park es, sobre todo, césped, y en abundancia. Sus aproximadamente 25 hectáreas lo convierten en el parque urbano más grande de Brighton. Se extiende a lo largo del eje de la A23, London Road, de modo que el tráfico discurre por uno de sus lados largos. En su interior, la amplia explanada se reparte entre campos de fútbol, pistas de tenis y zonas infantiles.
 
 En el extremo norte, tras unos muros de sílex, se alza Preston Manor. Esta casa georgiana de tono claro se reconstruyó en 1738 y se amplió en 1905. Fue el hogar de la familia Stanford hasta 1932, año en que la casa y sus terrenos pasaron a manos de la ciudad por legado. Junto a ella se levanta St Peter's, una pequeña iglesia de sílex cuyos orígenes se remontan al siglo XIII.
 

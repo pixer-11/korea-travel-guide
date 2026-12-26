@@ -43,7 +43,7 @@ El edificio pequeño de al lado pasa fácilmente inadvertido. La 1802 House, dos
 
 ## Fuera de la casa
 
-De una plantación que llegó a tener 1.100 acres quedan 14. Al lado hay un campo de golf municipal y el Two Rivers Greenway, un sendero que cruza el río Cumberland por una pasarela, de modo que una visita de una hora puede convertirse en media jornada a pie o en bicicleta. Muchos fines de semana hay bodas en el césped. Si coincide con una, admire la fachada desde el camino de entrada.
+De una plantación que llegó a tener 445 hectáreas quedan 5,7. Al lado hay un campo de golf municipal y el Two Rivers Greenway, un sendero que cruza el río Cumberland por una pasarela, de modo que una visita de una hora puede convertirse en media jornada a pie o en bicicleta. Muchos fines de semana hay bodas en el césped. Si coincide con una, admire la fachada desde el camino de entrada.
 
 ## Cómo encajarla en el viaje
 

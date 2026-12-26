@@ -37,6 +37,6 @@ whys:
   new-york-statue-of-liberty: 从炮台公园搭早班渡轮去自由岛看自由女神像。工作日早晨排队的人少，光线也适合拍照。
   new-york-castle-clinton-national-monument: 乘渡轮回来后，先花半小时逛逛炮台公园南端的滨水堡垒，再步行去世贸中心一号观景台。
   new-york-one-world-observatory: 从克林顿城堡步行过来，搭高速电梯直上世贸中心一号楼100至102层的观景台，俯瞰午后的纽约。
-  new-york-strand-bookstore: 晚上到百老汇的Strand书店，花一小时在总长达18英里的书架间淘书。工作日通常比周末清静。
+  new-york-strand-bookstore: 晚上到百老汇的Strand书店，花一小时在总长达29公里的书架间淘书。工作日通常比周末清静。
 rainWhys: {}
 ---

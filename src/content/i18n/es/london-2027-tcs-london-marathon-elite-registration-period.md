@@ -18,7 +18,7 @@ faq:
     a: El público suele situarse cerca de Shadwell o en The Highway, donde el recorrido vuelve sobre sí mismo. Allí ve pasar a los corredores hacia la mitad de la prueba y, después, toma el DLR o el metro para volver a verlos más adelante.
 ---
 
-Por encima de Greenwich se extiende Blackheath, una amplia meseta de hierba sin árboles, y allí empieza el maratón. Desde ese prado abierto, el recorrido desciende hacia el río y, durante 26.2 millas, las calles de Londres pertenecen a los corredores.
+Por encima de Greenwich se extiende Blackheath, una amplia meseta de hierba sin árboles, y allí empieza el maratón. Desde ese prado abierto, el recorrido desciende hacia el río y, durante 42 km, las calles de Londres pertenecen a los corredores.
 
 La edición de 2027 ocupa dos jornadas: el sábado 24 y el domingo 25 de abril de 2027. Es la primera vez que el Maratón de Londres TCS se reparte a lo largo de un fin de semana en lugar de concentrarse en una sola mañana de domingo.
 

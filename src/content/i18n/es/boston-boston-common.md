@@ -3,8 +3,8 @@ lang: es
 slug: boston-boston-common
 srcHash: 'ceb95ea77339'
 title: 'Boston Common: Guía de viaje'
-description: 'Boston Common es el parque público más antiguo de Estados Unidos: 50 acres de verde que anclan el centro de Boston, delimitados por Beacon Hill, el Theater District y el Public Garden.'
-quickAnswer: 'Boston Common es el parque público más antiguo de Estados Unidos: 50 acres de verde que anclan el centro de Boston, delimitados por Beacon Hill, el Theater District y el Public Garden. Es gratuito, está abierto todo el año, y se disfruta mejor temprano por la mañana o entre semana, ya que las tardes y los fines de semana atraen multitudes. Calcula entre 45 minutos y una hora si vas de paso, o medio día si lo combinas con el Freedom Trail y los botes cisne del Public Garden.'
+description: 'Boston Common es el parque público más antiguo de Estados Unidos: 20 hectáreas de verde que anclan el centro de Boston, delimitados por Beacon Hill, el Theater District y el Public Garden.'
+quickAnswer: 'Boston Common es el parque público más antiguo de Estados Unidos: 20 hectáreas de verde que anclan el centro de Boston, delimitados por Beacon Hill, el Theater District y el Public Garden. Es gratuito, está abierto todo el año, y se disfruta mejor temprano por la mañana o entre semana, ya que las tardes y los fines de semana atraen multitudes. Calcula entre 45 minutos y una hora si vas de paso, o medio día si lo combinas con el Freedom Trail y los botes cisne del Public Garden.'
 faq:
   - q: ¿Cómo llego a Boston Common en transporte público?
     a: Toma la Línea Roja o Verde hasta la estación Park Street, que te deja directamente en el borde del parque; la estación Boylston Street (Línea Verde) llega a la esquina suroeste, cerca del Central Burying Ground.

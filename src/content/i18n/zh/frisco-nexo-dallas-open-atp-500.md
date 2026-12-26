@@ -77,4 +77,4 @@ faq:
 - **美国国家电子游戏博物馆（National Videogame Museum）**：靠近弗里斯科市政厅，馆内街机众多
 - **弗里斯科广场（Frisco Square）**：市中心一带适合步行的街区，餐厅云集
 
-往南开车约30英里便是达拉斯市区，那里有六楼博物馆（Sixth Floor Museum）和艺术区（Arts District）。不少游客会把一周时间分开安排，看网球之余，再抽出一天进城逛逛。
+往南开车约48公里便是达拉斯市区，那里有六楼博物馆（Sixth Floor Museum）和艺术区（Arts District）。不少游客会把一周时间分开安排，看网球之余，再抽出一天进城逛逛。

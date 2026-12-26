@@ -28,7 +28,7 @@ Six Nations Rugby, organizador del torneo, publica en sixnationsrugby.com el cal
 
 Este recinto es la casa del rugby inglés. Con capacidad para más de 80.000 personas, es el mayor estadio del mundo dedicado exclusivamente al rugby union. Sus cuatro tribunas, cubiertas con techumbre de acero, cierran por completo el terreno de juego, de modo que el ruido queda encerrado dentro. Cuando Inglaterra aprieta, el «Swing Low, Sweet Chariot» recorre los cuatro costados del estadio.
 
-El campo se encuentra en el distrito de Richmond upon Thames, a unas 10 millas al suroeste del centro de Londres. Dentro del estadio está el Museo Mundial del Rugby (World Rugby Museum), que los días sin partido ofrece visitas a los vestuarios y al túnel. Cuando hay encuentro, las calles de alrededor se convierten en una larga fiesta previa en la que se mezclan camisetas francesas e inglesas.
+El campo se encuentra en el distrito de Richmond upon Thames, a unos 16 km al suroeste del centro de Londres. Dentro del estadio está el Museo Mundial del Rugby (World Rugby Museum), que los días sin partido ofrece visitas a los vestuarios y al túnel. Cuando hay encuentro, las calles de alrededor se convierten en una larga fiesta previa en la que se mezclan camisetas francesas e inglesas.
 
 ## Entradas y cómo llegar
 

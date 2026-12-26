@@ -50,7 +50,7 @@ En el piso superior se encuentran las suites de Sir Henry y Lady Pellatt. Permit
 Son las dos partes de las que más se habla después de la visita, y es fácil pasarlas por alto si se va con prisa.
 
 - **Las torres:** unas escaleras estrechas suben hasta la torre normanda y la torre escocesa. El último tramo es angosto y empinado, pero la recompensa es una amplia vista hacia el sur sobre la ciudad, con la CN Tower en el centro.
-- **El túnel:** desde el sótano, un pasadizo de unos 800 pies cruza por debajo de la calle hasta las **caballerizas**. Los caballos de Pellatt tenían cuadras de caoba pulida y suelos de baldosa, un detalle que dice mucho del personaje.
+- **El túnel:** desde el sótano, un pasadizo de unos 240 metros cruza por debajo de la calle hasta las **caballerizas**. Los caballos de Pellatt tenían cuadras de caoba pulida y suelos de baldosa, un detalle que dice mucho del personaje.
 - **El cobertizo de jardinería y la cochera:** están junto a las caballerizas, así que conviene reservar tiempo para el camino de vuelta
 
 Quien tenga dificultades con las escaleras estrechas podrá disfrutar igualmente de la mayor parte del castillo en las plantas principales. Lo único que conviene saltarse es la subida a las torres.

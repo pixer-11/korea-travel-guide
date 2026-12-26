@@ -18,7 +18,7 @@ faq:
     a: La Gran Pagoda del Ganso Salvaje y el Museo de Historia de Shaanxi están a un corto trayecto en taxi o a pie, así que resulta fácil combinar los tres lugares en un solo día en el distrito de Yanta.
 ---
 
-Sales de la plaza abarrotada de la Gran Pagoda del Ganso Salvaje esperando encontrar más de lo mismo —el bullicio de los puestos de recuerdos— y, en cambio, apareces ante una puerta junto al lago, con aleros curvados y columnas bermellón, mientras el ruido se desvanece casi de inmediato. Esa es la primera sorpresa de Tang Paradise: para tratarse de un parque temático de 165 acres construido en torno a la dinastía más romantizada de China, sorprende lo poco concurrido que se siente, incluso en una tarde despejada de temporada alta.
+Sales de la plaza abarrotada de la Gran Pagoda del Ganso Salvaje esperando encontrar más de lo mismo —el bullicio de los puestos de recuerdos— y, en cambio, apareces ante una puerta junto al lago, con aleros curvados y columnas bermellón, mientras el ruido se desvanece casi de inmediato. Esa es la primera sorpresa de Tang Paradise: para tratarse de un parque temático de 67 hectáreas construido en torno a la dinastía más romantizada de China, sorprende lo poco concurrido que se siente, incluso en una tarde despejada de temporada alta.
 
 ## Por qué ir
 

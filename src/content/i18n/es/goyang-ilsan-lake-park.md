@@ -22,7 +22,7 @@ Al salir del metro y cruzar una amplia avenida flanqueada por torres de apartame
 
 ## Por qué ir
 
-Con casi 300 acres de extensión, este es el mayor parque con lago artificial de Corea del Sur, construido a principios de los años noventa como el pulmón verde del entonces nuevo distrito de Ilsan. Más que una atracción puntual, se trata de todo un paisaje: un sendero perimetral de 8,5 kilómetros, un jardín de rosas y un paseo de madera entre juncos, extensos céspedes salpicados de esculturas modernas, un pequeño zoológico con nutrias y reptiles, y una gran fuente musical que ofrece espectáculos en los meses más cálidos.
+Con casi 120 hectáreas de extensión, este es el mayor parque con lago artificial de Corea del Sur, construido a principios de los años noventa como el pulmón verde del entonces nuevo distrito de Ilsan. Más que una atracción puntual, se trata de todo un paisaje: un sendero perimetral de 8,5 kilómetros, un jardín de rosas y un paseo de madera entre juncos, extensos céspedes salpicados de esculturas modernas, un pequeño zoológico con nutrias y reptiles, y una gran fuente musical que ofrece espectáculos en los meses más cálidos.
 
 Las familias acuden por los parques infantiles y los botes de pedales, los fotógrafos por los sauces que se inclinan sobre el agua, y en primavera y otoño todo el parque se convierte en escenario de festivales florales que atraen visitantes de toda la provincia de Gyeonggi-do.
 

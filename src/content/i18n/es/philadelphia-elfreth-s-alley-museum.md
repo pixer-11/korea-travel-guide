@@ -64,4 +64,4 @@ Como el callejón es corto, la mayoría de la gente lo incluye en un paseo más 
 - **Benjamin Franklin Bridge**, cuyo tramo azul se alza sobre el extremo norte de Old City.
 - **Independence National Historical Park**, donde se encuentran Independence Hall y la Campana de la Libertad (Liberty Bell), a poca distancia a pie en dirección suroeste.
 
-En torno a 2nd y 3rd Street hay cafeterías y galerías donde comer antes de que el museo abra a mediodía. Un itinerario que funciona bien sale de la Betsy Ross House, pasa por el callejón y termina en Christ Church: en menos de una milla recorre tres siglos de historia de Filadelfia.
+En torno a 2nd y 3rd Street hay cafeterías y galerías donde comer antes de que el museo abra a mediodía. Un itinerario que funciona bien sale de la Betsy Ross House, pasa por el callejón y termina en Christ Church: en menos de 1,6 km recorre tres siglos de historia de Filadelfia.

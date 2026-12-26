@@ -22,7 +22,7 @@ faq:
 
 Se trata del título nacional francés reservado a los jugadores de snooker más jóvenes. El sábado 16 y el domingo 17 de enero de 2027, los mejores jugadores sub-18 y sub-21 del país se disputan en Maromme la corona de su categoría.
 
-El snooker se juega en una mesa reglamentaria de 12 pies, sobre cuyo tapete verde se colocan 15 bolas rojas, seis de color y la bola blanca. Cada partida se divide en frames en los que se alterna el embocar una roja, luego una de color y de nuevo una roja, hasta limpiar la mesa o hasta que uno de los jugadores concede el frame.
+El snooker se juega en una mesa reglamentaria de 3,7 metros, sobre cuyo tapete verde se colocan 15 bolas rojas, seis de color y la bola blanca. Cada partida se divide en frames en los que se alterna el embocar una roja, luego una de color y de nuevo una roja, hasta limpiar la mesa o hasta que uno de los jugadores concede el frame.
 
 En torneos juveniles como este suelen darse a conocer los jugadores que más tarde llegan a las finales absolutas de Francia y a los circuitos juveniles internacionales.
 

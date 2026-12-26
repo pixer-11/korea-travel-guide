@@ -27,7 +27,7 @@ Las fechas son del 13 al 14 de febrero de 2027. El centro neurálgico del evento
 - **Sábado 13 de febrero:** T21, T50, T102 y TMiler
 - **Domingo 14 de febrero:** T14
 
-La cifra de cada nombre indica aproximadamente la distancia en kilómetros. La TMiler es la prueba de 100 millas, y sus participantes corren durante toda la noche. La T14 del domingo es la puerta de entrada para quienes se inician en el trail o para quien quiera probar el bosque sin afrontar un ultra completo.
+La cifra de cada nombre indica aproximadamente la distancia en kilómetros. La TMiler es la prueba de 160 km, y sus participantes corren durante toda la noche. La T14 del domingo es la puerta de entrada para quienes se inician en el trail o para quien quiera probar el bosque sin afrontar un ultra completo.
 
 ## Un recorrido sobre suelo volcánico
 

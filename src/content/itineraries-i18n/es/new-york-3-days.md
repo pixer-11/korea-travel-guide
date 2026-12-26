@@ -37,6 +37,6 @@ whys:
   new-york-statue-of-liberty: Tome un ferry temprano desde Battery Park para ver la estatua en Liberty Island. Las mañanas entre semana ofrecen menos colas y buena luz para hacer fotos.
   new-york-castle-clinton-national-monument: Al volver del ferry, dedique media hora a explorar el fuerte junto al agua en el extremo sur de Battery Park antes de caminar hasta One World Observatory.
   new-york-one-world-observatory: Tras el paseo desde Castle Clinton, suba en el ascensor de alta velocidad a las plantas 100 a 102 de One World Trade Center para contemplar la ciudad por la tarde.
-  new-york-strand-bookstore: Termine la noche en Broadway con una hora para curiosear entre las 18 millas de estanterías de Strand. Entre semana suele haber menos gente que los fines de semana.
+  new-york-strand-bookstore: Termine la noche en Broadway con una hora para curiosear entre los 29 km de estanterías de Strand. Entre semana suele haber menos gente que los fines de semana.
 rainWhys: {}
 ---

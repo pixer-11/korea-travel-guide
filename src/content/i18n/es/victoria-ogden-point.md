@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a Ogden Point desde el centro de Victoria?
     a: 'A pie se tarda unos 25–30 minutos: desde el Inner Harbour se baja hacia el sur atravesando James Bay hasta 211 Dallas Rd, pasando por Fisherman''s Wharf. Los autobuses de BC Transit dan servicio a James Bay, y cerca de la terminal de cruceros hay un aparcamiento de pago cuyas tarifas figuran en el propio recinto.'
   - q: ¿Cómo funciona el reloj de sol de Ogden Point?
-    a: Es un reloj de sol interactivo de 18 pies de ancho, instalado en 2009. Al colocarse sobre el punto marcado, su sombra hace de gnomon y señala la hora. Para que funcione tiene que hacer sol.
+    a: Es un reloj de sol interactivo de 5,5 metros de ancho, instalado en 2009. Al colocarse sobre el punto marcado, su sombra hace de gnomon y señala la hora. Para que funcione tiene que hacer sol.
   - q: ¿Es seguro el rompeolas cuando hace mal tiempo?
     a: En la mayor parte del rompeolas no hay barandillas, y cuando el viento sopla desde el estrecho las olas pueden saltar por encima del borde exterior. Los días de temporal, camine por el centro del sendero, no pise los bloques resbaladizos y dé media vuelta si las olas rompen sobre la plataforma.
 ---
@@ -35,7 +35,7 @@ La dirección es 211 Dallas Rd, justo donde la carretera costera gira hacia la t
 
 ## Convertirse en la aguja del reloj de sol
 
-Casi todo el mundo pasa de largo junto al reloj de sol sin verlo, así que mire al suelo cerca del sendero. Se trata de un reloj de sol interactivo de 18 pies de ancho, instalado en 2009, que carece de aguja fija: el gnomon es usted.
+Casi todo el mundo pasa de largo junto al reloj de sol sin verlo, así que mire al suelo cerca del sendero. Se trata de un reloj de sol interactivo de 5,5 metros de ancho, instalado en 2009, que carece de aguja fija: el gnomon es usted.
 
 Basta con colocarse sobre la marca correspondiente a la fecha del día para que la sombra caiga sobre las líneas horarias. Eso sí, solo funciona cuando brilla el sol, algo que en esta costa nunca está garantizado. Espere un minuto, compare la hora que marca su sombra con la del teléfono y comprobará lo mucho que se acerca.
 

@@ -22,7 +22,7 @@ faq:
 
 El viaje en el ascensor por sí solo te destapa los oídos: una subida rápida y presurizada que te deja en el piso 94 antes de que te hayas dado cuenta de que despegaste del suelo. Luego llegan las vistas por las ventanas: el lago Michigan (Lake Michigan) extendido, plano y plateado hacia el este, la trama de rascacielos del Loop apilándose hacia el sur y, justo debajo, Michigan Avenue reducida a una fina cinta de taxis amarillos.
 
-Este es el mirador dentro del John Hancock Center (la mayoría de los habitantes de Chicago siguen llamándolo "el Hancock", sin importar lo que diga la señalización actual), y a 1,000 pies de altura ofrece una de las dos grandes vistas verticales de la ciudad, siendo la otra el Skydeck Chicago en la Willis Tower, veinte cuadras al sur.
+Este es el mirador dentro del John Hancock Center (la mayoría de los habitantes de Chicago siguen llamándolo "el Hancock", sin importar lo que diga la señalización actual), y a 300 metros de altura ofrece una de las dos grandes vistas verticales de la ciudad, siendo la otra el Skydeck Chicago en la Willis Tower, veinte cuadras al sur.
 
 ## Cómo llegar
 
@@ -32,7 +32,7 @@ Varias rutas de autobús circulan justo por Michigan Avenue. Si vienes desde el 
 
 ## Qué ver y hacer allí arriba
 
-El mirador principal rodea la torre con ventanales de piso a techo, y marcadores digitales junto a las ventanas señalan puntos de referencia e indican a qué distancia estás mirando; en un día despejado, la vista alcanza a cruzar el lago hasta tres estados vecinos. La atracción estrella es TILT, una plataforma con paredes de cristal que se inclina hacia adelante y te desplaza hacia afuera sobre el borde del edificio, con la cara pegada al vidrio y los autos a 1,000 pies en línea recta hacia abajo.
+El mirador principal rodea la torre con ventanales de piso a techo, y marcadores digitales junto a las ventanas señalan puntos de referencia e indican a qué distancia estás mirando; en un día despejado, la vista alcanza a cruzar el lago hasta tres estados vecinos. La atracción estrella es TILT, una plataforma con paredes de cristal que se inclina hacia adelante y te desplaza hacia afuera sobre el borde del edificio, con la cara pegada al vidrio y los autos a 300 metros en línea recta hacia abajo.
 
 Es un complemento aparte, con horario asignado y su propia fila corta, así que si quieres hacerlo, ve primero antes de que el mirador se llene de gente. También hay un bar en el mismo piso, que sirve cócteles con la misma vista, lo que convierte a este en uno de los pocos miradores donde realmente se puede disfrutar del lugar en lugar de solo tomar una foto y marcharse.
 

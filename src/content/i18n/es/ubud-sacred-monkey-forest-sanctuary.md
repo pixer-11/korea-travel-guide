@@ -22,7 +22,7 @@ faq:
 
 Antes de verlo, ya lo hueles: piedra húmeda, incienso, el aire espeso de la selva. Luego escuchas el crujido sobre tu cabeza y te das cuenta de que ya te están observando.
 
-El Santuario del Bosque Sagrado de los Monos es un fragmento de selva tropical de 12,5 acres que envuelve tres templos hindúes que datan del siglo XIV. Es uno de los sitios más visitados de Ubud, y el motivo se entiende en cuestión de minutos: cientos de macacos balineses de cola larga se mueven por el lugar como si fuera suyo, tendidos sobre estatuas cubiertas de musgo y puentes de piedra como si tuvieran la escritura de propiedad.
+El Santuario del Bosque Sagrado de los Monos es un fragmento de selva tropical de 5 hectáreas que envuelve tres templos hindúes que datan del siglo XIV. Es uno de los sitios más visitados de Ubud, y el motivo se entiende en cuestión de minutos: cientos de macacos balineses de cola larga se mueven por el lugar como si fuera suyo, tendidos sobre estatuas cubiertas de musgo y puentes de piedra como si tuvieran la escritura de propiedad.
 
 ## Lo que verás
 

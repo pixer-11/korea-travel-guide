@@ -3,11 +3,11 @@ lang: es
 slug: new-orleans-longue-vue-house-and-gardens
 srcHash: '79784f3f9cbd'
 title: 'Longue Vue House and Gardens: Guía de viaje de Nueva Orleans'
-description: 'Longue Vue House and Gardens es una finca de los años 40 de 8 acres cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. 4.7★ (847 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Longue Vue House and Gardens es una finca de los años 40 de 8 acres cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. Es tranquila y poco visitada en comparación con las grandes atracciones de la ciudad: ve justo a la apertura (de 8 a 9 a.m. entre semana) para encontrar los senderos más vacíos. Calcula entre 90 minutos y dos horas para la casa y los jardines.'
+description: 'Longue Vue House and Gardens es una finca de los años 40 de 3,2 hectáreas cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. 4.7★ (847 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: 'Longue Vue House and Gardens es una finca de los años 40 de 3,2 hectáreas cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. Es tranquila y poco visitada en comparación con las grandes atracciones de la ciudad: ve justo a la apertura (de 8 a 9 a.m. entre semana) para encontrar los senderos más vacíos. Calcula entre 90 minutos y dos horas para la casa y los jardines.'
 faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: 'Calcula entre 90 minutos y dos horas: unos 45-60 minutos para el recorrido guiado por la casa y otros 45-60 minutos para recorrer a tu propio ritmo los 8 acres de jardines.'
+    a: 'Calcula entre 90 minutos y dos horas: unos 45-60 minutos para el recorrido guiado por la casa y otros 45-60 minutos para recorrer a tu propio ritmo las 3,2 hectáreas de jardines.'
   - q: ¿Cuál es el momento más tranquilo para visitar?
     a: Entre semana, de 8 a 9 a.m. es la hora más calmada de toda la semana. Los fines de semana, llega entre las 8 y las 10 a.m., antes de que aumente la afluencia entre las 9 a.m. y las 4 p.m.
   - q: ¿Necesito coche para llegar?
@@ -24,7 +24,7 @@ Te desvías de una calle residencial cerca de City Park y el ruido de la ciudad 
 
 Longue Vue fue el hogar de Edith y Edgar Stern, construido en la década de 1940 y lleno de las artes decorativas y muebles que coleccionaron durante décadas. Es menos una "casa museo histórica" y más una cápsula del tiempo habitada: alfombras persas, antigüedades inglesas, un ala de cocina en funcionamiento dejada tal como la usaba el personal.
 
-El verdadero atractivo para muchos visitantes está afuera. Ocho acres de jardines diseñados por Ellen Biddle Shipman rodean la casa: parterres geométricos, estanques reflectantes, un Patio Español con fuentes escalonadas inspiradas vagamente en la Alhambra.
+El verdadero atractivo para muchos visitantes está afuera. 3,2 hectáreas de jardines diseñados por Ellen Biddle Shipman rodean la casa: parterres geométricos, estanques reflectantes, un Patio Español con fuentes escalonadas inspiradas vagamente en la Alhambra.
 
 ## Qué ver
 

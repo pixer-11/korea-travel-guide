@@ -3,13 +3,13 @@ lang: es
 slug: inverness-beauly-priory
 srcHash: '3aa0f5aac67a'
 title: 'Priorato de Beauly: guía de viaje de Inverness (4.4★)'
-description: En el pueblo de Beauly, a unas 12 millas al oeste de Inverness y a pocos minutos a pie de la estación de tren, se conservan las ruinas sin techo de una iglesia del siglo XIII rodeadas de su cementerio. Con una valoración de 4.4★ (1,509 reseñas), recogemos las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: El priorato de Beauly (Beauly Priory) es una iglesia del siglo XIII en ruinas y sin techo, rodeada de su cementerio. Se encuentra en el pueblo de Beauly, a unas 12 millas al oeste de Inverness y a pocos minutos a pie de la estación de tren. El recinto está abierto las 24 horas. Cualquier día de la semana, suele haber menos gente de 7am a 8am. La franja de mayor afluencia son los fines de semana entre las 10am y las 6pm.
+description: En el pueblo de Beauly, a unos 19 km al oeste de Inverness y a pocos minutos a pie de la estación de tren, se conservan las ruinas sin techo de una iglesia del siglo XIII rodeadas de su cementerio. Con una valoración de 4.4★ (1,509 reseñas), recogemos las opiniones de los visitantes, el horario y algunos consejos.
+quickAnswer: El priorato de Beauly (Beauly Priory) es una iglesia del siglo XIII en ruinas y sin techo, rodeada de su cementerio. Se encuentra en el pueblo de Beauly, a unos 19 km al oeste de Inverness y a pocos minutos a pie de la estación de tren. El recinto está abierto las 24 horas. Cualquier día de la semana, suele haber menos gente de 7am a 8am. La franja de mayor afluencia son los fines de semana entre las 10am y las 6pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el priorato de Beauly?
     a: Vaya entre las 7am y las 8am. Es la hora más tranquila tanto entre semana como los fines de semana en la mayoría de los casos. Evite los sábados y domingos de 10am a 6pm, que es cuando más gente hay.
   - q: ¿Cómo se llega al priorato de Beauly desde Inverness?
-    a: En coche, el trayecto por la A862 hacia el oeste ronda las 12 millas. Lo mejor es aparcar en el pueblo de Beauly y continuar a pie. También puede tomar un tren de la Far North Line hasta la estación de Beauly, a un corto paseo del priorato.
+    a: En coche, el trayecto por la A862 hacia el oeste ronda los 19 km. Lo mejor es aparcar en el pueblo de Beauly y continuar a pie. También puede tomar un tren de la Far North Line hasta la estación de Beauly, a un corto paseo del priorato.
   - q: ¿Cuánto tiempo hay que dedicar a la visita?
     a: Para recorrer las ruinas y el cementerio bastan entre 30 y 45 minutos. Si le apetece tomar un café en la plaza del pueblo o pasear junto al río Beauly, reserve algo más de tiempo.
   - q: ¿El priorato de Beauly está siempre abierto?
@@ -64,7 +64,7 @@ Por lo general no hay taquilla ni nadie vigilando la entrada. Los paneles inform
 
 ## Cómo llegar y qué ver en los alrededores
 
-El priorato se encuentra en un extremo de la plaza del pueblo de Beauly, con código postal IV4 7DY. Si va en coche desde Inverness, tome la A862 en dirección oeste. Son unas 12 millas de trayecto que bordean la orilla del estuario de Beauly (Beauly Firth). Lo mejor es aparcar en el pueblo y recorrer a pie el último tramo.
+El priorato se encuentra en un extremo de la plaza del pueblo de Beauly, con código postal IV4 7DY. Si va en coche desde Inverness, tome la A862 en dirección oeste. Son unos 19 km de trayecto que bordean la orilla del estuario de Beauly (Beauly Firth). Lo mejor es aparcar en el pueblo y recorrer a pie el último tramo.
 
 Los trenes de la Far North Line que salen de Inverness paran en Beauly, y desde el andén hasta el priorato hay un corto paseo. Como el andén de la estación es muy corto, infórmese de en qué vagón debe viajar para poder apearse.
 

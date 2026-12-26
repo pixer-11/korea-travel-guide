@@ -3,8 +3,8 @@ lang: es
 slug: los-angeles-wilmington-waterfront-park
 srcHash: '2d73c419b1e2'
 title: 'Wilmington Waterfront Park: Guía de viaje de Los Ángeles (4.4★)'
-description: Wilmington Waterfront Park es un espacio verde de 30 acres a lo largo del muelle de Wilmington, abierto todos los días de 5am a 11pm, ideal para visitar temprano por la mañana o al final de la tarde, cuando la luz suaviza el horizonte industrial y los parques infantiles están más tranquilos. 4.4★ (1,584 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Wilmington Waterfront Park es un espacio verde de 30 acres a lo largo del muelle de Wilmington, abierto todos los días de 5am a 11pm, ideal para visitar temprano por la mañana o al final de la tarde, cuando la luz suaviza el horizonte industrial y los parques infantiles están más tranquilos. Es una parada sencilla si estás cerca del Puerto de Los Ángeles (Port of Los Angeles). Reserva entre 45 minutos y una hora para recorrerlo de punta a punta y cruzar su emblemático puente.
+description: Wilmington Waterfront Park es un espacio verde de 12 hectáreas a lo largo del muelle de Wilmington, abierto todos los días de 5am a 11pm, ideal para visitar temprano por la mañana o al final de la tarde, cuando la luz suaviza el horizonte industrial y los parques infantiles están más tranquilos. 4.4★ (1,584 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: Wilmington Waterfront Park es un espacio verde de 12 hectáreas a lo largo del muelle de Wilmington, abierto todos los días de 5am a 11pm, ideal para visitar temprano por la mañana o al final de la tarde, cuando la luz suaviza el horizonte industrial y los parques infantiles están más tranquilos. Es una parada sencilla si estás cerca del Puerto de Los Ángeles (Port of Los Angeles). Reserva entre 45 minutos y una hora para recorrerlo de punta a punta y cruzar su emblemático puente.
 faq:
   - q: ¿Cuánto tiempo debería pasar en Wilmington Waterfront Park?
     a: Entre 45 minutos y una hora es suficiente para el circuito pavimentado principal, cruzar el puente y recorrer las áreas verdes junto al agua. Añade más tiempo si los niños quieren usar el splash pad o las estructuras de juego.
@@ -26,7 +26,7 @@ El resultado es curioso y realmente vale la pena verlo: césped bien cuidado y u
 
 ## Qué verás
 
-El elemento distintivo del parque es su puente arqueado, pintado de blanco, que atraviesa un canal y se ilumina de azul por la noche. Es lo que todo el mundo fotografía, y realmente es el eje visual de todo el sitio de 30 acres.
+El elemento distintivo del parque es su puente arqueado, pintado de blanco, que atraviesa un canal y se ilumina de azul por la noche. Es lo que todo el mundo fotografía, y realmente es el eje visual de todo el sitio de 12 hectáreas.
 
 Camina por los senderos pavimentados y pasarás por:
 

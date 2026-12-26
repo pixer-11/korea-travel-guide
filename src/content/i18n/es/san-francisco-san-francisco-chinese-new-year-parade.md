@@ -32,7 +32,7 @@ Es un desfile largo: la mayoría del público permanece bastante más de una hor
 - **Carrozas iluminadas** de asociaciones vecinales, comercios y organizaciones cívicas
 - **Bandas de música** de colegios de toda el área de la bahía
 - **La carroza de Miss Chinatown USA**, en la que viajan la ganadora del certamen y sus damas de honor
-- **Gum Lung, el Dragón Dorado**, que cierra el desfile. Mide más de 200 pies de largo, lo lleva un numeroso equipo de bailarines y avanza rodeado de una auténtica muralla de petardos
+- **Gum Lung, el Dragón Dorado**, que cierra el desfile. Mide más de 60 metros de largo, lo lleva un numeroso equipo de bailarines y avanza rodeado de una auténtica muralla de petardos
 
 Quien se marcha antes de que pase el dragón se pierde lo mejor. En el último tramo es donde más se aprieta el público.
 

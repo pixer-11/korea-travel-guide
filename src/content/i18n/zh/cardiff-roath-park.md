@@ -7,7 +7,7 @@ description: 罗斯公园位于加的夫城北，是一座占地广阔的维多�
 quickAnswer: 罗斯公园（Roath Park）位于加的夫城北，是一座占地广阔的维多利亚时代公园。整座公园环绕一泓狭长的游船湖而建，湖的南端矗立着斯科特纪念灯塔，园内还有植物园、玫瑰园、儿童乐园和咖啡馆。公园早上7:30开门，日落前30分钟关门：12月下午三点半左右就得离开，6月则可以待到晚上九点前后。环湖一圈再逛逛花园，大约需要两小时；若赶上晴朗的周末，想在湖滨步道上占个宽敞位置，最好早点出发。
 faq:
   - q: 从加的夫市中心怎么去罗斯公园？
-    a: 公园在市中心以北约2英里处。步行经Albany Road和Wellfield Road前往，大约需要40分钟；也可搭乘开往Roath或Cyncoed方向的加的夫巴士（Cardiff Bus），具体线路请以加的夫巴士行程规划工具的最新信息为准；或者乘火车到Heath High Level站或Heath Low Level站，再步行15–20分钟即可抵达湖的北端。
+    a: 公园在市中心以北约3.2公里处。步行经Albany Road和Wellfield Road前往，大约需要40分钟；也可搭乘开往Roath或Cyncoed方向的加的夫巴士（Cardiff Bus），具体线路请以加的夫巴士行程规划工具的最新信息为准；或者乘火车到Heath High Level站或Heath Low Level站，再步行15–20分钟即可抵达湖的北端。
   - q: 罗斯公园有停车场吗？
     a: 公园没有大型专用停车场，只能在Lake Road West、Lake Road East沿街以及周边住宅区的街道上停车。天气晴好的周末，车位很快就会被占满。
   - q: 绕罗斯公园湖走一圈要多久？
@@ -44,7 +44,7 @@ faq:
 
 ## 交通指南
 
-公园位于加的夫市中心以北约2英里处，夹在Roath、Penylan和Cyncoed几个郊区之间，官方地址为Lake Road West, CF23 5PA。
+公园位于加的夫市中心以北约3.2公里处，夹在Roath、Penylan和Cyncoed几个郊区之间，官方地址为Lake Road West, CF23 5PA。
 
 - **步行**：从皇后街（Queen Street）出发，一路向北穿过Roath，约需40分钟。途经的Albany Road和Wellfield Road沿街咖啡馆林立。
 - **火车**：从Heath High Level站或Heath Low Level站步行到湖的北端，都只需15–20分钟。

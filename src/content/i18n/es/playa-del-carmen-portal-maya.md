@@ -20,7 +20,7 @@ faq:
 
 ## Un arco hecho de cuerpos
 
-Desde la arena, el arco parece elevarse más de 50 pies. Al acercarse, uno descubre que está formado por figuras humanas: hombres y mujeres que se retuercen hacia lo alto y se apoyan unos en otros, con la forma de una ráfaga de viento y de una ola que se enrosca, hasta unirse en la cima para dar forma a un portal.
+Desde la arena, el arco parece elevarse más de 15 metros. Al acercarse, uno descubre que está formado por figuras humanas: hombres y mujeres que se retuercen hacia lo alto y se apoyan unos en otros, con la forma de una ráfaga de viento y de una ola que se enrosca, hasta unirse en la cima para dar forma a un portal.
 
 La escultura se encuentra en el Parque Fundadores, una pequeña plaza frente al mar situada en el punto donde la Avenida Juárez llega a la playa. Su silueta funciona como un marco. Desde el lado de la plaza, el Caribe ocupa toda la abertura; si se rodea hasta la arena, lo que asoma a través de ella es el pueblo.
 

@@ -32,7 +32,7 @@ En tren del CTA, baja en Grand/State en la línea Red Line y camina unos 15-20 m
 
 ## Qué ver y hacer
 
-Reserva al menos dos horas solo para cubrir lo esencial: una vuelta en la Centennial Wheel de 200 pies (la respuesta de Navy Pier al London Eye, con góndolas cerradas que la hacen viable incluso en enero), un paseo por el South Dock entre los barcos turísticos y los restaurantes junto al lago, y una visita a Polk Bros Park, junto a la entrada del muelle, con sus jardines, zonas de césped y una fuente central.
+Reserva al menos dos horas solo para cubrir lo esencial: una vuelta en la Centennial Wheel de 60 metros (la respuesta de Navy Pier al London Eye, con góndolas cerradas que la hacen viable incluso en enero), un paseo por el South Dock entre los barcos turísticos y los restaurantes junto al lago, y una visita a Polk Bros Park, junto a la entrada del muelle, con sus jardines, zonas de césped y una fuente central.
 
 A los amantes de los barcos les esperan cruceros de arquitectura o navegaciones en el velero Windy desde los muelles del lado sur. Las familias suelen ir al carrusel y las tazas giratorias de temporada, así como al simulador de vuelo Flyover; si viajas con niños, el Chicago Children's Museum también está en el lugar. La oferta gastronómica va desde comida rápida de mostrador hasta restaurantes con vista al lago para sentarse a comer; nada aquí es un secreto culinario, así que espera precios turísticos, pero la vista desde una terraza orientada al este al atardecer justifica el sobreprecio.
 

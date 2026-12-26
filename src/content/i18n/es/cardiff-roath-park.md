@@ -7,7 +7,7 @@ description: 'En el norte de Cardiff se extiende Roath Park, un gran parque vict
 quickAnswer: En el norte de Cardiff se extiende Roath Park, un gran parque victoriano que rodea un largo lago navegable. En su extremo sur se alza el faro del Scott Memorial, y el recinto cuenta además con jardín botánico, rosaleda, zona de juegos infantiles y cafetería. El parque abre a las 7:30am y cierra 30 minutos antes de la puesta de sol, es decir, a media tarde en diciembre y ya de noche en junio. Para recorrer el contorno del lago y los jardines conviene reservar dos horas. Los fines de semana soleados, quien quiera encontrar sitio en el paseo junto al agua hará bien en llegar pronto.
 faq:
   - q: ¿Cómo se llega a Roath Park desde el centro de Cardiff?
-    a: El parque está a unas dos millas al norte del centro. Puede ir caminando en unos 40 minutos por Albany Road y Wellfield Road, o bien tomar un autobús de Cardiff Bus en dirección a Roath o Cyncoed (las líneas vigentes figuran en el planificador de trayectos de Cardiff Bus). Otra opción es el tren hasta Heath High Level o Heath Low Level, desde donde se tarda entre 15–20 minutos a pie hasta el extremo norte del lago.
+    a: El parque está a unos 3,2 km al norte del centro. Puede ir caminando en unos 40 minutos por Albany Road y Wellfield Road, o bien tomar un autobús de Cardiff Bus en dirección a Roath o Cyncoed (las líneas vigentes figuran en el planificador de trayectos de Cardiff Bus). Otra opción es el tren hasta Heath High Level o Heath Low Level, desde donde se tarda entre 15–20 minutos a pie hasta el extremo norte del lago.
   - q: ¿Hay aparcamiento en Roath Park?
     a: El parque no dispone de un gran aparcamiento propio. Se aparca en la calle, a lo largo de Lake Road West y Lake Road East y en las calles residenciales de alrededor, donde las plazas se agotan enseguida los fines de semana soleados.
   - q: ¿Cuánto se tarda en dar la vuelta al lago de Roath Park?
@@ -44,7 +44,7 @@ La zona botánica invita a recorrerla sin prisa, con sus senderos sinuosos, sus 
 
 ## Cómo llegar a Roath Park
 
-El parque se encuentra a unas dos millas al norte del centro de Cardiff, entre los barrios residenciales de Roath, Penylan y Cyncoed. Su dirección oficial es Lake Road West, CF23 5PA.
+El parque se encuentra a unos 3,2 km al norte del centro de Cardiff, entre los barrios residenciales de Roath, Penylan y Cyncoed. Su dirección oficial es Lake Road West, CF23 5PA.
 
 - **A pie:** desde Queen Street hay unos 40 minutos caminando hacia el norte a través de Roath. Por Albany Road y Wellfield Road, el trayecto pasa junto a numerosas cafeterías.
 - **En tren:** tanto desde la estación de Heath High Level como desde la de Heath Low Level se tarda entre 15–20 minutos a pie hasta el extremo norte del lago.

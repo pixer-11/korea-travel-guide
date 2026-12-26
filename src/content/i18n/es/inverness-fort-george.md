@@ -3,13 +3,13 @@ lang: es
 slug: inverness-fort-george
 srcHash: '67af5a21d72e'
 title: 'Fort George: guía de viaje desde Inverness (4.6★)'
-description: 'A unas 11 millas al noreste de Inverness, junto a Ardersier, se alza Fort George, una fortaleza de artillería del siglo XVIII levantada sobre una lengua de tierra en el estuario de Moray (Moray Firth). Todavía funciona como cuartel del ejército y alberga en su interior el Museo de los Highlanders. 4.6★ (4,709 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A unas 11 millas al noreste de Inverness, cerca de Ardersier, una lengua de tierra que se adentra en el estuario de Moray (Moray Firth) sostiene Fort George. Esta fortaleza de artillería del siglo XVIII sigue en servicio como cuartel del ejército y acoge el Museo de los Highlanders (Highlanders' Museum). Abre todos los días de 10am a 4pm. Los fines de semana hay poca gente durante toda la franja de 10am–4pm. Conviene reservarle al menos dos o tres horas y llegar con tiempo de sobra para recorrer entero el circuito de las murallas.
+description: 'A unos 18 km al noreste de Inverness, junto a Ardersier, se alza Fort George, una fortaleza de artillería del siglo XVIII levantada sobre una lengua de tierra en el estuario de Moray (Moray Firth). Todavía funciona como cuartel del ejército y alberga en su interior el Museo de los Highlanders. 4.6★ (4,709 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: A unos 18 km al noreste de Inverness, cerca de Ardersier, una lengua de tierra que se adentra en el estuario de Moray (Moray Firth) sostiene Fort George. Esta fortaleza de artillería del siglo XVIII sigue en servicio como cuartel del ejército y acoge el Museo de los Highlanders (Highlanders' Museum). Abre todos los días de 10am a 4pm. Los fines de semana hay poca gente durante toda la franja de 10am–4pm. Conviene reservarle al menos dos o tres horas y llegar con tiempo de sobra para recorrer entero el circuito de las murallas.
 faq:
   - q: ¿Cuándo hay menos gente en Fort George?
     a: Los fines de semana la afluencia es baja durante toda la jornada, de 10am a 4pm, así que no hay ninguna hora punta que evitar. Aun así, si llega hacia las 10am dispondrá de más tiempo antes del cierre de las 4pm.
   - q: ¿Cómo se llega a Fort George desde Inverness?
-    a: En coche hay que tomar la A96 en dirección a Nairn y seguir después por la B9006, que atraviesa Ardersier y llega hasta el fuerte. En total son unas 11 millas. El recinto tiene aparcamiento propio. También hay autobuses de Inverness a Ardersier, pero el último tramo se hace a pie, por lo que conviene consultar los horarios antes de salir.
+    a: En coche hay que tomar la A96 en dirección a Nairn y seguir después por la B9006, que atraviesa Ardersier y llega hasta el fuerte. En total son unos 18 km. El recinto tiene aparcamiento propio. También hay autobuses de Inverness a Ardersier, pero el último tramo se hace a pie, por lo que conviene consultar los horarios antes de salir.
   - q: ¿Cuánto tiempo hace falta para visitar Fort George?
     a: Calcule dos o tres horas para recorrer las murallas, los dormitorios de la tropa y el Gran Polvorín. Si además quiere ver con calma el Museo de los Highlanders, sume otra hora.
   - q: ¿Se ven delfines desde Fort George?
@@ -28,7 +28,7 @@ Nadie llegó nunca a atacarlo. Eso explica en parte que se conserve tan intacto,
 
 ## El paseo por las murallas
 
-Empiece por las murallas. Rodean todo el recinto a lo largo de casi una milla, y desde el camino de hierba que discurre por lo alto se ve agua por tres lados. Al otro lado del estrecho brazo de mar queda Chanonry Point, en la península de Black Isle. El canal que los separa es uno de los mejores lugares de Gran Bretaña para avistar delfines mulares desde tierra.
+Empiece por las murallas. Rodean todo el recinto a lo largo de casi 1,6 km, y desde el camino de hierba que discurre por lo alto se ve agua por tres lados. Al otro lado del estrecho brazo de mar queda Chanonry Point, en la península de Black Isle. El canal que los separa es uno de los mejores lugares de Gran Bretaña para avistar delfines mulares desde tierra.
 
 Durante el recorrido encontrará:
 
@@ -63,7 +63,7 @@ El error que más caro sale es presentarse a media tarde. Como el fuerte cierra 
 
 ## Cómo llegar y qué visitar en la zona
 
-Fort George está a unas 11 millas al noreste de Inverness, pasado el pueblo de Ardersier. En coche, tome la A96 en dirección a Nairn y siga luego hacia el norte por la B9006, que atraviesa Ardersier y llega hasta el fuerte. El recinto tiene aparcamiento. El aeropuerto de Inverness queda a pocos minutos, por lo que la visita encaja bien el día de llegada o el de salida.
+Fort George está a unos 18 km al noreste de Inverness, pasado el pueblo de Ardersier. En coche, tome la A96 en dirección a Nairn y siga luego hacia el norte por la B9006, que atraviesa Ardersier y llega hasta el fuerte. El recinto tiene aparcamiento. El aeropuerto de Inverness queda a pocos minutos, por lo que la visita encaja bien el día de llegada o el de salida.
 
 También se puede llegar en transporte público, aunque las opciones son escasas. Los autobuses van de Inverness a Ardersier, y desde allí queda un último tramo a pie. Consulte antes los horarios vigentes.
 

@@ -22,7 +22,7 @@ faq:
 
 Se ve el palacio mucho antes de llegar a su puerta: torreones de piedra gris y almenas que se alzan sobre el tráfico de Palace Road, con un aire medieval algo insólito frente a las torres de oficinas de cristal de Bengaluru. Construido en la década de 1880 para la familia real Wadiyar y inspirado deliberadamente en el castillo de Windsor (Windsor Castle), es uno de los pocos lugares de la ciudad donde la vida cortesana de Mysore del siglo XIX sigue siendo tangible: corredores revestidos de teca, retratos al óleo desvaídos, vidrio belga y techos pintados con escenas mitológicas.
 
-Ya no es un palacio en funcionamiento —buena parte de él funciona hoy como recinto para eventos y conciertos—, pero el recorrido interior y los extensos jardines de 45 acres siguen ofreciendo una idea sólida y tangible de la historia real de Karnataka, sin necesidad de hacer una excursión de un día fuera de la ciudad.
+Ya no es un palacio en funcionamiento —buena parte de él funciona hoy como recinto para eventos y conciertos—, pero el recorrido interior y los extensos jardines de 18 hectáreas siguen ofreciendo una idea sólida y tangible de la historia real de Karnataka, sin necesidad de hacer una excursión de un día fuera de la ciudad.
 
 ## Cómo llegar
 

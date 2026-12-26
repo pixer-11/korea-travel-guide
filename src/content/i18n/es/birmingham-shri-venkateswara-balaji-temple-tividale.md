@@ -3,8 +3,8 @@ lang: es
 slug: birmingham-shri-venkateswara-balaji-temple-tividale
 srcHash: '40f3ecf75d2a'
 title: 'Templo Shri Venkateswara (Balaji) de Tividale: guía de viaje de Birmingham'
-description: El templo Shri Venkateswara (Balaji) se encuentra en el 101 de Dudley Road East, en Tividale (Oldbury), a unas 8 millas al oeste del centro de Birmingham. Con una valoración de 4.9★ (10,613 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: 'El templo Shri Venkateswara (Balaji) se encuentra en el 101 de Dudley Road East, en Tividale (Oldbury), a unas 8 millas al oeste del centro de Birmingham. Los fines de semana hay mucha gente de 10am a 9pm, así que lo mejor es acudir un día laborable, ya sea por la mañana (9am–1pm) o por la tarde (5pm–9pm). Conviene organizarse en torno al cierre del mediodía: de lunes a viernes cierra de 1pm a 5pm, y los fines de semana, de 2:30pm a 4pm.'
+description: El templo Shri Venkateswara (Balaji) se encuentra en el 101 de Dudley Road East, en Tividale (Oldbury), a unos 13 km al oeste del centro de Birmingham. Con una valoración de 4.9★ (10,613 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
+quickAnswer: 'El templo Shri Venkateswara (Balaji) se encuentra en el 101 de Dudley Road East, en Tividale (Oldbury), a unos 13 km al oeste del centro de Birmingham. Los fines de semana hay mucha gente de 10am a 9pm, así que lo mejor es acudir un día laborable, ya sea por la mañana (9am–1pm) o por la tarde (5pm–9pm). Conviene organizarse en torno al cierre del mediodía: de lunes a viernes cierra de 1pm a 5pm, y los fines de semana, de 2:30pm a 4pm.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el templo Balaji de Tividale?
     a: 'Entre semana, porque los sábados y domingos hay mucha afluencia de 10am a 9pm. De lunes a viernes el templo abre en dos franjas: de 9am a 1pm y de 5pm a 9pm.'
@@ -49,7 +49,7 @@ Es posible que haya visitas guiadas, y son la mejor manera de conocer el signifi
 
 Lo más sencillo es ir en coche. El templo queda a poca distancia de la salida 2 de la M5, a la altura de Oldbury, y el acceso principal es por Dudley Road East. Introduzca el código postal B69 3DU en el navegador. Los fines de semana de mucha afluencia el aparcamiento se llena, otro motivo más para ir entre semana.
 
-Si prefiere el tren, las estaciones más cercanas son Sandwell & Dudley y Dudley Port, ambas en la línea que sale de Birmingham New Street. Las últimas dos millas, aproximadamente, pueden cubrirse en taxi o en autobús local. Consulte los horarios de autobuses de West Midlands para ver las líneas que recorren Dudley Road.
+Si prefiere el tren, las estaciones más cercanas son Sandwell & Dudley y Dudley Port, ambas en la línea que sale de Birmingham New Street. Los últimos 3,2 km, aproximadamente, pueden cubrirse en taxi o en autobús local. Consulte los horarios de autobuses de West Midlands para ver las líneas que recorren Dudley Road.
 
 La visita al templo se combina fácilmente con Dudley, situada a pocas millas al oeste. Allí encontrará:
 

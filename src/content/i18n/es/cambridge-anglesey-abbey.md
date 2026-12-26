@@ -3,15 +3,15 @@ lang: es
 slug: cambridge-anglesey-abbey
 srcHash: 'cb952061b2bc'
 title: 'Anglesey Abbey: guía de viaje de Cambridge (4.7★)'
-description: 'En el pueblo de Lode, a unas seis millas al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 98 acres de jardines escultóricos. 4.7★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el pueblo de Lode, a unas seis millas al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 98 acres de jardines escultóricos. Entre semana, los momentos más tranquilos son de 10am a 11am y de 4pm a 5pm. Los fines de semana conviene evitar la franja de 11am–4pm y acudir en la última hora, de 4pm a 5pm.
+description: 'En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 40 hectáreas de jardines escultóricos. 4.7★ (8,169 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el pueblo de Lode, a unos 10 km al noreste de Cambridge por la B1102, Anglesey Abbey reúne una casa amueblada de estilo jacobino, un molino de agua aún en funcionamiento y 40 hectáreas de jardines escultóricos. Entre semana, los momentos más tranquilos son de 10am a 11am y de 4pm a 5pm. Los fines de semana conviene evitar la franja de 11am–4pm y acudir en la última hora, de 4pm a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Anglesey Abbey?
     a: Entre semana, de 10am a 11am y de 4pm a 5pm. Los fines de semana, el único momento tranquilo es de 4pm a 5pm. Evite los fines de semana entre las 11am y las 4pm, la franja de mayor afluencia.
   - q: ¿Cómo se llega a Anglesey Abbey desde Cambridge?
-    a: Se encuentra en Lode, a unas seis millas al noreste de la ciudad, junto a la B1102 pasando por Quy. En coche se tarda unos 20 minutos y hay aparcamiento en el propio recinto, en CB25 9EJ. Desde el centro de Cambridge salen autobuses, aunque conviene consultar antes el horario vigente.
+    a: Se encuentra en Lode, a unos 10 km al noreste de la ciudad, junto a la B1102 pasando por Quy. En coche se tarda unos 20 minutos y hay aparcamiento en el propio recinto, en CB25 9EJ. Desde el centro de Cambridge salen autobuses, aunque conviene consultar antes el horario vigente.
   - q: ¿Cuánto tiempo hay que dedicarle?
-    a: Calcule de tres a cuatro horas para ver la casa y Lode Mill y recorrer por completo los 98 acres de jardines.
+    a: Calcule de tres a cuatro horas para ver la casa y Lode Mill y recorrer por completo las 40 hectáreas de jardines.
   - q: ¿Cuál es la mejor época para visitarla?
     a: La estación más célebre es el invierno, por la arboleda de abedules del Jardín de Invierno y las campanillas de febrero. En primavera destaca el Jardín de los Jacintos y, al final del verano, el Jardín de las Dalias. Los fines de semana de febrero son los más concurridos, así que reserve con antelación.
   - q: ¿La casa y los jardines tienen el mismo horario?
@@ -30,7 +30,7 @@ Las estancias conservan el aspecto abigarrado de una colección privada. En su i
 
 ## Los jardines, estación por estación
 
-El verdadero atractivo son sus 98 acres. Más que en parterres, su trazado se concibió en grandes escenografías, con largas avenidas flanqueadas por las estatuas de Fairhaven. Cada estación ofrece un motivo distinto para la visita:
+El verdadero atractivo son sus 40 hectáreas. Más que en parterres, su trazado se concibió en grandes escenografías, con largas avenidas flanqueadas por las estatuas de Fairhaven. Cada estación ofrece un motivo distinto para la visita:
 
 - **Invierno (diciembre–febrero):** el Jardín de Invierno, un sendero sinuoso entre tallos de colores y arbustos aromáticos que desemboca en una arboleda de abedules del Himalaya de corteza blanca
 - **Febrero:** grandes mantos de campanillas de invierno, que atraen las mayores aglomeraciones de fin de semana del año

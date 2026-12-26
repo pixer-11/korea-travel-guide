@@ -20,7 +20,7 @@ faq:
 
 ## Qué hay realmente aquí
 
-El Jardín de Rododendros Crystal Springs reúne más de 2,500 rododendros y azaleas en 9.5 acres que bordean el Eastmoreland Golf Course. Unos estanques alimentados por manantiales dan forma al recorrido, cruzados por pequeños puentes peatonales y rodeados de senderos de grava. Patos, gansos y, de vez en cuando, alguna garza se mueven por el agua durante todo el año, por lo que el lugar conserva su atractivo visual incluso en noviembre, cuando no hay flores.
+El Jardín de Rododendros Crystal Springs reúne más de 2,500 rododendros y azaleas en 3,8 hectáreas que bordean el Eastmoreland Golf Course. Unos estanques alimentados por manantiales dan forma al recorrido, cruzados por pequeños puentes peatonales y rodeados de senderos de grava. Patos, gansos y, de vez en cuando, alguna garza se mueven por el agua durante todo el año, por lo que el lugar conserva su atractivo visual incluso en noviembre, cuando no hay flores.
 
 El jardín nació en la década de 1950 como un proyecto del capítulo de Portland de la American Rhododendron Society, y muchas de las variedades híbridas originales todavía llevan pequeñas etiquetas identificatorias. Ese sistema de rotulado lo hace genuinamente útil para quien tenga curiosidad botánica, y no solo un lugar bonito para mirar.
 

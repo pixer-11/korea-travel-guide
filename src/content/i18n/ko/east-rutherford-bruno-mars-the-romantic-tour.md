@@ -26,7 +26,7 @@ faq:
 
 ## 메트라이프 스타디움 가는 길
 
-메트라이프 스타디움은 맨해튼에서 서쪽으로 약 8마일 떨어진 뉴저지주 이스트러더퍼드의 메도랜즈 스포츠 콤플렉스(Meadowlands Sports Complex) 안에 있습니다. 공연을 보러 가는 관객에게 가장 믿을 만한 교통수단은 NJ 트랜짓의 메도랜즈 철도선(Meadowlands Rail Line)입니다. 이 전용 노선에서는 행사가 있는 날 뉴욕 펜역(New York Penn Station)과 세코커스 정션(Secaucus Junction)에서 스타디움까지 곧장 가는 특별 열차가 다닙니다. 행사일 열차는 'Meadowlands Rail Service'라는 이름으로 안내됩니다. 행사일에는 맨해튼의 포트 오소리티 버스 터미널(Port Authority Bus Terminal)에서 출발하는 버스도 운행합니다.
+메트라이프 스타디움은 맨해튼에서 서쪽으로 약 13km 떨어진 뉴저지주 이스트러더퍼드의 메도랜즈 스포츠 콤플렉스(Meadowlands Sports Complex) 안에 있습니다. 공연을 보러 가는 관객에게 가장 믿을 만한 교통수단은 NJ 트랜짓의 메도랜즈 철도선(Meadowlands Rail Line)입니다. 이 전용 노선에서는 행사가 있는 날 뉴욕 펜역(New York Penn Station)과 세코커스 정션(Secaucus Junction)에서 스타디움까지 곧장 가는 특별 열차가 다닙니다. 행사일 열차는 'Meadowlands Rail Service'라는 이름으로 안내됩니다. 행사일에는 맨해튼의 포트 오소리티 버스 터미널(Port Authority Bus Terminal)에서 출발하는 버스도 운행합니다.
 
 차를 가져가면 스타디움을 둘러싼 주차장을 쓸 수 있습니다. 다만 금방 가득 차고 대개 미리 구매한 주차권이 필요합니다. 빈자리를 찾아 헤매는 것보다는 카풀을 하거나 차량 공유 서비스로 지정 주차장에서 내리는 편이 시간이 덜 듭니다. 이만한 규모의 스타디움 공연이라면 도착까지 90분 정도 걸리는 것이 보통입니다.
 

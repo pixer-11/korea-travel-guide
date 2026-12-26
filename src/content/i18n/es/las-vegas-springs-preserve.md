@@ -3,8 +3,8 @@ lang: es
 slug: las-vegas-springs-preserve
 srcHash: '07b84b248821'
 title: 'Springs Preserve: Guía de viaje de Las Vegas'
-description: Springs Preserve es un oasis desértico de 180 acres ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los manantiales que le dieron su nombre a Las Vegas.
-quickAnswer: Springs Preserve es un oasis desértico de 180 acres ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los verdaderos manantiales de agua dulce que le dieron su nombre a Las Vegas. Planea entre 3 y 4 horas para recorrer los senderos, los jardines botánicos y los museos, y llega justo a la apertura, a las 9am; el lugar cierra los martes y miércoles, y los senderos y exhibiciones están concurridos durante todo el día los fines de semana. Es un sitio realmente querido y muy visitado, así que más que un lugar por descubrir, es un lugar bien gestionado que conviene visitar en el momento adecuado.
+description: Springs Preserve es un oasis desértico de 73 hectáreas ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los manantiales que le dieron su nombre a Las Vegas.
+quickAnswer: Springs Preserve es un oasis desértico de 73 hectáreas ubicado en 333 S Valley View Blvd, a unos 10 minutos del Strip, construido alrededor de los verdaderos manantiales de agua dulce que le dieron su nombre a Las Vegas. Planea entre 3 y 4 horas para recorrer los senderos, los jardines botánicos y los museos, y llega justo a la apertura, a las 9am; el lugar cierra los martes y miércoles, y los senderos y exhibiciones están concurridos durante todo el día los fines de semana. Es un sitio realmente querido y muy visitado, así que más que un lugar por descubrir, es un lugar bien gestionado que conviene visitar en el momento adecuado.
 faq:
   - q: ¿Cómo llego a Springs Preserve desde el Strip?
     a: Está a unos 10 minutos en auto o rideshare al oeste del Strip, en 333 S Valley View Blvd, con estacionamiento en el lugar. No hay conexión directa de monorriel ni tren ligero desde el Strip, así que la opción práctica es ir en auto, taxi o rideshare.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Mucho antes del neón, aquí había agua. Springs Preserve se encuentra exactamente en el sitio donde antaño brotaban manantiales artesianos naturales del suelo del Mojave, formando el oasis que le dio a Las Vegas —"los prados" o "las vegas"— su nombre. Hoy los manantiales en sí se han secado, agotados por décadas de bombeo de agua subterránea, pero el terreno de 180 acres que los rodea se ha convertido en un extenso complejo de senderos, hábitats de humedales, jardines botánicos y museos que narra la historia de cómo un trozo de desierto se transformó en la Las Vegas moderna.
+Mucho antes del neón, aquí había agua. Springs Preserve se encuentra exactamente en el sitio donde antaño brotaban manantiales artesianos naturales del suelo del Mojave, formando el oasis que le dio a Las Vegas —"los prados" o "las vegas"— su nombre. Hoy los manantiales en sí se han secado, agotados por décadas de bombeo de agua subterránea, pero el terreno de 73 hectáreas que los rodea se ha convertido en un extenso complejo de senderos, hábitats de humedales, jardines botánicos y museos que narra la historia de cómo un trozo de desierto se transformó en la Las Vegas moderna.
 
 Es la rara atracción de Las Vegas que no tiene nada que ver con las máquinas tragamonedas, y ese contraste es precisamente el punto.
 

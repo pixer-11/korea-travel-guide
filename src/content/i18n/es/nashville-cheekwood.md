@@ -20,7 +20,7 @@ faq:
 
 ## Qué se puede ver realmente
 
-Cheekwood se levanta sobre una antigua finca de la familia Cheek, en 1200 Forrest Park Drive, al suroeste del centro de Nashville. La mansión de estilo georgiano, construida a principios de la década de 1930 con la fortuna del café Maxwell House, alberga hoy un museo de arte. A su alrededor se extienden 55 acres de jardines botánicos, prados escalonados y senderos boscosos.
+Cheekwood se levanta sobre una antigua finca de la familia Cheek, en 1200 Forrest Park Drive, al suroeste del centro de Nashville. La mansión de estilo georgiano, construida a principios de la década de 1930 con la fortuna del café Maxwell House, alberga hoy un museo de arte. A su alrededor se extienden 22 hectáreas de jardines botánicos, prados escalonados y senderos boscosos.
 
 La casa combina salas de época con exposiciones itinerantes de arte contemporáneo, una mezcla que no se encuentra ni en un jardín puro ni en un museo convencional. Las galerías ocupan antiguos espacios habitables, por lo que la escala se mantiene íntima en lugar de institucional. Si el arte es una prioridad, conviene reservar entre 45 minutos y una hora para el interior.
 
@@ -31,7 +31,7 @@ Once áreas ajardinadas distintas rodean la mansión, cada una con su propio car
 - **Herb Study Garden** (jardín de hierbas): plantas de cocina y medicinales cerca de la casa
 - **Japanese Garden** (jardín japonés): estanque de koi, faroles de piedra y arces
 - **Water Garden** (jardín acuático): estanques reflectantes enmarcados por bojes
-- **Woodland Sculpture Trail** (sendero de esculturas en el bosque): esculturas contemporáneas integradas en el bosque, con un recorrido de ida y vuelta de aproximadamente una milla
+- **Woodland Sculpture Trail** (sendero de esculturas en el bosque): esculturas contemporáneas integradas en el bosque, con un recorrido de ida y vuelta de aproximadamente 1,6 km
 
 La primavera trae los cornejos en flor y la exhibición de tulipanes de Cheekwood; el otoño convierte el sendero boscoso en un despliegue de color. Ambas temporadas atraen a la mayor cantidad de visitantes, algo a tener en cuenta al planear el horario.
 

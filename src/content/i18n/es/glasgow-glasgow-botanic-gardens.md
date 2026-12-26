@@ -22,7 +22,7 @@ faq:
 
 La entrada principal da a una de las vías con más tráfico de Glasgow. Basta con cruzar la verja para encontrarse en un amplio paseo flanqueado por praderas y árboles singulares, y el ruido de los coches no tarda en desvanecerse. Al frente, a la izquierda, se alza una cúpula de vidrio curvado y hierro pintado de blanco: es el Kibble Palace, y casi todo el mundo se dirige allí sin más rodeos.
 
-Los jardines ocupan 27 acres. La parte más formal se extiende por la zona llana que bordea la carretera; después, el terreno desciende en fuerte pendiente hasta el río Kelvin. Quien viene por primera vez suele quedarse en la mitad superior, pero los mejores paseos están ladera abajo.
+Los jardines ocupan 11 hectáreas. La parte más formal se extiende por la zona llana que bordea la carretera; después, el terreno desciende en fuerte pendiente hasta el río Kelvin. Quien viene por primera vez suele quedarse en la mitad superior, pero los mejores paseos están ladera abajo.
 
 Fundados en 1817 por la Royal Botanic Institution of Glasgow, los jardines se trasladaron a su emplazamiento actual en 1842. Hoy figuran entre los espacios al aire libre de la ciudad que más reseñas acumulan.
 

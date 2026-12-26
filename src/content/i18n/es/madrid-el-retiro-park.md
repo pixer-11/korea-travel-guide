@@ -18,7 +18,7 @@ faq:
     a: Sí, el acceso al parque es gratuito, igual que las exposiciones del Palacio de Velázquez. Solo tienen coste los extras, como el alquiler de barcas.
 ---
 
-El parque más grande de Madrid no se anda con timidez. Se extiende a lo largo de 350 acres por el borde este del casco antiguo, limitando por un lado con el Museo del Prado y, por el otro, con una retícula de edificios de viviendas del siglo XIX. Cualquier tarde, da la impresión de que media ciudad ha decidido venir a sentarse aquí.
+El parque más grande de Madrid no se anda con timidez. Se extiende a lo largo de 140 hectáreas por el borde este del casco antiguo, limitando por un lado con el Museo del Prado y, por el otro, con una retícula de edificios de viviendas del siglo XIX. Cualquier tarde, da la impresión de que media ciudad ha decidido venir a sentarse aquí.
 
 Y no es exageración. Durante tres siglos, El Retiro fue un jardín real antes de abrirse al público en 1868, y todavía conserva la estructura de algo pensado para reyes: largos paseos rectilíneos, un lago rectangular para botes con una columnata semicircular detrás y estatuas suficientes como para pasarse toda la visita leyendo placas.
 

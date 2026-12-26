@@ -20,11 +20,11 @@ faq:
 
 ## Qué es realmente este lugar
 
-El Washington Park Arboretum ocupa 230 acres entre el lago Washington y el barrio de Montlake, y lo gestionan conjuntamente la Universidad de Washington y el departamento de parques de Seattle (Seattle Parks). No se trata de un jardín único, sino de una colección viva de plantas: arces poco comunes, una colección de camelias, magnolias que florecen extrañamente pronto y grupos de coníferas nativas del noroeste del Pacífico, todo entremezclado a lo largo de senderos sinuosos.
+El Washington Park Arboretum ocupa 93 hectáreas entre el lago Washington y el barrio de Montlake, y lo gestionan conjuntamente la Universidad de Washington y el departamento de parques de Seattle (Seattle Parks). No se trata de un jardín único, sino de una colección viva de plantas: arces poco comunes, una colección de camelias, magnolias que florecen extrañamente pronto y grupos de coníferas nativas del noroeste del Pacífico, todo entremezclado a lo largo de senderos sinuosos.
 
 A diferencia de un jardín botánico formal con torniquetes y taquillas, la mayor parte del arboreto es un parque abierto, sin vallas. Se puede entrar por varios puntos a lo largo de Arboretum Drive East o desde el lado de Washington Park, cerca del Museo de Historia e Industria (Museum of History and Industry).
 
-## Cómo orientarse en 230 acres
+## Cómo orientarse en 93 hectáreas
 
 El eje principal es Azalea Way, un ancho camino de césped que recorre la propiedad de norte a sur aproximadamente. Es llano, apto para cochecitos, y la forma más sencilla de orientarse antes de desviarse hacia las zonas con plantaciones más densas.
 
@@ -39,7 +39,7 @@ Foster Island, en el extremo norte del arboreto, se conecta mediante un sendero 
 
 ## El Jardín Japonés, aparte
 
-En la parte sur del arboreto se encuentra el Jardín Japonés de Seattle (Seattle Japanese Garden), un paisaje autónomo de 3.5 acres con una casa de té, un estanque de kois y zonas de grava rastrillada. Es la única parte del recinto que no es de acceso libre y gratuito.
+En la parte sur del arboreto se encuentra el Jardín Japonés de Seattle (Seattle Japanese Garden), un paisaje autónomo de 1,4 hectáreas con una casa de té, un estanque de kois y zonas de grava rastrillada. Es la única parte del recinto que no es de acceso libre y gratuito.
 
 Tiene su propia entrada, su propio horario independiente y normalmente cobra una tarifa de admisión modesta. Conviene consultar el horario y el precio vigentes antes de la visita, ya que funcionan de manera independiente al horario general del arboreto (de 8:00 a 20:00) y en ocasiones cierra por eventos privados o mantenimiento invernal.
 

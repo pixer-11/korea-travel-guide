@@ -28,7 +28,7 @@ En el MetLife Stadium se anunciaron seis noches, del 21 al 26 de agosto de 2026.
 
 ## Cómo llegar al MetLife Stadium
 
-El MetLife Stadium se encuentra en el complejo deportivo Meadowlands Sports Complex de East Rutherford (Nueva Jersey), a unas 8 millas al oeste de Manhattan. Para el público de los conciertos, la opción más fiable era la Meadowlands Rail Line, la línea especial de NJ Transit, cuyos trenes para eventos salían de New York Penn Station y de Secaucus Junction y llegaban directamente al estadio.
+El MetLife Stadium se encuentra en el complejo deportivo Meadowlands Sports Complex de East Rutherford (Nueva Jersey), a unos 13 km al oeste de Manhattan. Para el público de los conciertos, la opción más fiable era la Meadowlands Rail Line, la línea especial de NJ Transit, cuyos trenes para eventos salían de New York Penn Station y de Secaucus Junction y llegaban directamente al estadio.
 
 Los días de evento, este servicio figuraba con el nombre de «Meadowlands Rail Service». Esos mismos días también circulaban autobuses desde la terminal Port Authority Bus Terminal, en Manhattan.
 

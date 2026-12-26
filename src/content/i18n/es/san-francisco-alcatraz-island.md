@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Lo primero que notas, en cuanto el ferry se aleja del Pier 33, es lo rápido que el ruido de la ciudad va desapareciendo mientras la isla comienza a dominar la vista: un peñasco irregular con un faro blanco y la silueta ruinosa del edificio de celdas en la cima. Alcatraz se encuentra a unas 1.25 millas de la costa, en la bahía de San Francisco, lo bastante cerca como para que, según se cuenta, los reclusos pudieran oír las fiestas de Fin de Año llegando desde la ciudad a través del agua, y lo bastante lejos como para que las corrientes frías y los tiburones (reales, aunque algo exagerados como elemento disuasorio) hicieran casi imposible cualquier intento de fuga.
+Lo primero que notas, en cuanto el ferry se aleja del Pier 33, es lo rápido que el ruido de la ciudad va desapareciendo mientras la isla comienza a dominar la vista: un peñasco irregular con un faro blanco y la silueta ruinosa del edificio de celdas en la cima. Alcatraz se encuentra a unos 2 km de la costa, en la bahía de San Francisco, lo bastante cerca como para que, según se cuenta, los reclusos pudieran oír las fiestas de Fin de Año llegando desde la ciudad a través del agua, y lo bastante lejos como para que las corrientes frías y los tiburones (reales, aunque algo exagerados como elemento disuasorio) hicieran casi imposible cualquier intento de fuga.
 
 Esa contradicción —tan cerca y, a la vez, tan inalcanzable— es lo que hace que el lugar se quede grabado en la memoria.
 
@@ -34,7 +34,7 @@ La travesía dura unos 15 minutos, y los guardaparques o la tripulación ofrecen
 
 Una vez en tierra, un camino empinado en zigzag sube desde el muelle hasta el edificio principal de celdas; hay que contar con unos minutos de subida, o bien tomar el tranvía-lanzadera si se necesita. En el interior, la audioguía es la razón por la que este lugar tiene la fama que tiene: narrada por antiguos guardias y reclusos, te lleva celda por celda a través del régimen de aislamiento del Bloque D, el comedor donde todavía cuelga del techo un bote de gas lacrimógeno, y la sala de duchas donde se revisaba a los reclusos en busca de armas ocultas.
 
-Estarás de pie en una celda de poco más de 5 por 9 pies y escucharás el eco real de las puertas de acero que antaño anunciaban el cierre de las celdas. Fuera del edificio de celdas, los jardines de la isla —replantados y mantenidos por voluntarios tras décadas de abandono— suavizan el hormigón con flores silvestres y ofrecen algunas de las mejores vistas del horizonte de San Francisco y el puente Golden Gate que se pueden encontrar en cualquier parte. Dedica al menos dos horas a la isla en sí; los aficionados a la historia fácilmente pasan tres.
+Estarás de pie en una celda de poco más de 1,5 por 2,7 metros y escucharás el eco real de las puertas de acero que antaño anunciaban el cierre de las celdas. Fuera del edificio de celdas, los jardines de la isla —replantados y mantenidos por voluntarios tras décadas de abandono— suavizan el hormigón con flores silvestres y ofrecen algunas de las mejores vistas del horizonte de San Francisco y el puente Golden Gate que se pueden encontrar en cualquier parte. Dedica al menos dos horas a la isla en sí; los aficionados a la historia fácilmente pasan tres.
 
 ## Cuándo ir
 

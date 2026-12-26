@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llegaba a Belek desde el aeropuerto de Antalya?
     a: Belek queda a un corto trayecto en coche al este del aeropuerto de Antalya (AYT) y a unos 35 km de la ciudad. La mayoría de los visitantes recurre a los autobuses lanzadera de los hoteles o a traslados concertados de antemano. Los deportistas suelen optar por un vehículo con espacio para la caja de la bicicleta.
   - q: ¿Cuáles eran las distancias de la carrera?
-    a: Se anunciaron 1.9 km de natación en el Mediterráneo, 90 km de ciclismo y 21.1 km de carrera a pie, es decir, una media maratón. En conjunto suman 70.3 millas, cifra de la que procede el nombre de la prueba.
+    a: Se anunciaron 1.9 km de natación en el Mediterráneo, 90 km de ciclismo y 21.1 km de carrera a pie, es decir, una media maratón. En conjunto suman 70.3 millas (113 km), cifra de la que procede el nombre de la prueba.
   - q: ¿Qué se podía visitar cerca de Belek después de la carrera?
     a: Muy cerca se encuentran el teatro romano de Aspendos y las ruinas de Perge. El casco antiguo de Antalya, Kaleiçi, las ruinas y el paseo marítimo de Side y el Parque Nacional del Cañón de Köprülü son excelentes excursiones de un día.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Belek está pensada para las vacaciones largas. A lo largo del litoral se suceden grandes complejos hoteleros que dan directamente a la arena. Tras ellos se extienden campos de golf y pinares. Esta localidad fue la elegida como sede del Ironman 70.3 Turquía (Ironman 70.3 Turkey), una prueba del circuito mundial Ironman 70.3, con fecha a principios de noviembre de 2026. Este tipo de competiciones atrae sobre todo a deportistas de resistencia que llegan en avión desde el extranjero.
 
-El nombre alude a la distancia total, que suma 70.3 millas. Se reparte en tres segmentos:
+El nombre alude a la distancia total, que suma 70.3 millas (113 km). Se reparte en tres segmentos:
 
 - **Natación:** 1.9 km en el Mediterráneo
 - **Ciclismo:** 90 km por la llanura costera, tierra adentro desde la playa

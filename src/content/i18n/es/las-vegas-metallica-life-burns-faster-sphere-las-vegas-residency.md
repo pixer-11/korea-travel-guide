@@ -18,7 +18,7 @@ faq:
     a: El Venetian y el Palazzo, ambos conectados con la plaza de Sphere, contaban con una amplia oferta gastronómica y se encontraban a poca distancia a pie de la entrada.
 ---
 
-Metallica se ganó su fama en estadios y pabellones, pero con Life Burns Faster trasladó su repertorio al interior de una cúpula LED de 160.000 pies cuadrados. No se trataba de una gira de paso por Las Vegas, sino de una residencia. En lugar de un escenario genérico traído en camiones desde la carretera, el espectáculo se concibió expresamente para la pantalla envolvente de Sphere y su sistema de sonido de 167.000 altavoces.
+Metallica se ganó su fama en estadios y pabellones, pero con Life Burns Faster trasladó su repertorio al interior de una cúpula LED de 14.900 metros cuadrados. No se trataba de una gira de paso por Las Vegas, sino de una residencia. En lugar de un escenario genérico traído en camiones desde la carretera, el espectáculo se concibió expresamente para la pantalla envolvente de Sphere y su sistema de sonido de 167.000 altavoces.
 
 ## Qué es realmente Life Burns Faster
 
@@ -62,7 +62,7 @@ Las residencias suelen repartir al público de forma más equilibrada que una fe
 
 El Venetian y el Palazzo, ambos conectados con la plaza de Sphere, concentran una gran variedad de restaurantes, desde barras de servicio rápido hasta comedores con servicio de mesa. Así, cenar no exige un largo trayecto en coche. Alojarse en cualquiera de los dos complejos equivale, en la práctica, a dormir a las puertas del recinto.
 
-Desde otros puntos del Strip, el tráfico alarga el trayecto, sobre todo las noches de concierto, cuando la demanda de vehículos con conductor se dispara cerca de la zona de bajada de Sphere. Desde los complejos situados a menos de una milla, aproximadamente, ir a pie es una opción realista, aunque en octubre Las Vegas todavía puede ser calurosa.
+Desde otros puntos del Strip, el tráfico alarga el trayecto, sobre todo las noches de concierto, cuando la demanda de vehículos con conductor se dispara cerca de la zona de bajada de Sphere. Desde los complejos situados a menos de 1,6 km, aproximadamente, ir a pie es una opción realista, aunque en octubre Las Vegas todavía puede ser calurosa.
 
 ## Planificar en función del calendario de la residencia
 

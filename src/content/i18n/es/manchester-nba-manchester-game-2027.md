@@ -36,7 +36,7 @@ La hora del salto inicial y los precios de las localidades figuran en esa págin
 
 ## El Co-op Live y el Etihad Campus
 
-El Co-op Live es un pabellón cubierto construido expresamente para grandes eventos. Se levanta en el Etihad Campus, a unas dos millas al este del centro, junto al Etihad Stadium del Manchester City y al Centro Nacional de Ciclismo (National Cycling Centre), sede del velódromo de Mánchester.
+El Co-op Live es un pabellón cubierto construido expresamente para grandes eventos. Se levanta en el Etihad Campus, a unos 3,2 km al este del centro, junto al Etihad Stadium del Manchester City y al Centro Nacional de Ciclismo (National Cycling Centre), sede del velódromo de Mánchester.
 
 El complejo se construyó con motivo de los Juegos de la Mancomunidad de 2002. Es amplio y llano, con anchos paseos entre los recintos, algo de agradecer cuando decenas de miles de personas salen a la vez. Como esa noche no hay fútbol, el pabellón dispone de casi todo el espacio para él solo.
 

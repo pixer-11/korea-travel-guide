@@ -32,7 +32,7 @@ Si te alojas cerca de Sadar Bazaar o Taj Ganj, un auto-rickshaw es la opción m�
 
 ## Qué ver dentro
 
-Una vez que pasas la puerta, la rampa sube junto a dobles murallas de casi 70 pies de altura: este era tanto una fortaleza en funcionamiento como un palacio. Dentro, dirígete al Palacio de Jahangir (Jahangir's Palace), un edificio de arenisca roja con patio que combina motivos hindúes y centroasiáticos, y luego al Khas Mahal, un pabellón de mármol blanco con un tejado curvo de estilo bengalí que da a jardines cuidados.
+Una vez que pasas la puerta, la rampa sube junto a dobles murallas de casi 21 metros de altura: este era tanto una fortaleza en funcionamiento como un palacio. Dentro, dirígete al Palacio de Jahangir (Jahangir's Palace), un edificio de arenisca roja con patio que combina motivos hindúes y centroasiáticos, y luego al Khas Mahal, un pabellón de mármol blanco con un tejado curvo de estilo bengalí que da a jardines cuidados.
 
 No te pierdas el Sheesh Mahal (Palacio de los Espejos), donde pequeños fragmentos de espejos convexos convertían antes la luz de las velas en un cielo estrellado: échale un vistazo por las ventanas enrejadas aunque el interior esté acordonado. El Diwan-i-Khas (Sala de Audiencias Privadas) y el Diwan-i-Am (Sala de Audiencias Públicas) muestran el cambio de la arenisca roja marcial al refinado mármol blanco que prefería Shah Jahan, y desde la torre Musamman Burj se obtiene esa famosa vista lejana del Taj entre la bruma.
 

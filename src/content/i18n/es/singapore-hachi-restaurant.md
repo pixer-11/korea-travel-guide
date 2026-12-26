@@ -3,8 +3,8 @@ lang: es
 slug: singapore-hachi-restaurant
 srcHash: '56221dd05c56'
 title: 'Restaurante Hachi: dónde comer en Singapur'
-description: Hachi es un restaurante omakase centrado en el ingrediente, con una larga trayectoria en Singapur, que reabrió en 2026 en un nuevo espacio de 3.600 pies cuadrados en Keppel South Central, 27 años después de su fundación en 1999.
-quickAnswer: Hachi es un restaurante omakase centrado en el ingrediente, con una larga trayectoria en Singapur, que reabrió en 2026 en un nuevo espacio de 3.600 pies cuadrados en Keppel South Central, 27 años después de su fundación en 1999. Propone un recorrido de inspiración kaiseki repartido entre el comedor principal, una barra de chef y salas semiprivadas. Conviene reservar con antelación y confirmar directamente antes de la visita los horarios vigentes, las opciones de asiento y los precios, ya que estos detalles todavía se están definiendo tras la mudanza.
+description: Hachi es un restaurante omakase centrado en el ingrediente, con una larga trayectoria en Singapur, que reabrió en 2026 en un nuevo espacio de 334 metros cuadrados en Keppel South Central, 27 años después de su fundación en 1999.
+quickAnswer: Hachi es un restaurante omakase centrado en el ingrediente, con una larga trayectoria en Singapur, que reabrió en 2026 en un nuevo espacio de 334 metros cuadrados en Keppel South Central, 27 años después de su fundación en 1999. Propone un recorrido de inspiración kaiseki repartido entre el comedor principal, una barra de chef y salas semiprivadas. Conviene reservar con antelación y confirmar directamente antes de la visita los horarios vigentes, las opciones de asiento y los precios, ya que estos detalles todavía se están definiendo tras la mudanza.
 faq:
   - q: ¿Cómo se llega al restaurante Hachi?
     a: Está en Keppel South Central, en el frente costero sur de Singapur, cerca de la zona de Keppel Bay/Harbourfront. La forma más directa de llegar desde el distrito central de negocios o desde Orchard Road es en taxi o con un servicio de transporte con conductor.
@@ -26,7 +26,7 @@ La reapertura tiene su importancia. Que un restaurante cierre durante casi un a�
 
 ## Dónde se instaló: Keppel South Central
 
-La nueva dirección se encuentra en Keppel South Central, una zona del distrito costero sur de Singapur que se ha ido llenando poco a poco de torres de oficinas y locales gastronómicos, más que de circuitos turísticos. Con cerca de 3.600 pies cuadrados, el espacio le da a Hachi margen para ofrecer algo más elaborado que una simple barra de sushi.
+La nueva dirección se encuentra en Keppel South Central, una zona del distrito costero sur de Singapur que se ha ido llenando poco a poco de torres de oficinas y locales gastronómicos, más que de circuitos turísticos. Con cerca de 330 metros cuadrados, el espacio le da a Hachi margen para ofrecer algo más elaborado que una simple barra de sushi.
 
 Antes que un formato único y fijo, hay que esperar una experiencia con el sentido de recorrido propio del kaiseki. El restaurante se organiza en tres zonas bien diferenciadas:
 
@@ -65,4 +65,4 @@ Vista un punto por encima de lo informal: en la oferta gastronómica japonesa de
 
 Hoy en día, el pago en Singapur es prácticamente siempre sin efectivo: la tarjeta y los pagos móviles (PayNow, Apple Pay) son lo habitual, y no es costumbre dejar propina en los restaurantes de Singapur, ya que el cargo por servicio suele venir ya incluido en la cuenta.
 
-El error que hay que evitar es dar por sentado que se trata del mismo espacio o formato del Hachi anterior al cierre. Nueve meses de obras y una construcción nueva de 3.600 pies cuadrados suelen traer consigo una sala realmente distinta y, posiblemente, un ritmo diferente en la comida. Conviene ir con curiosidad, no con nostalgia, y confirmar los detalles directamente con el restaurante antes de fijar una fecha.
+El error que hay que evitar es dar por sentado que se trata del mismo espacio o formato del Hachi anterior al cierre. Nueve meses de obras y una construcción nueva de 334 metros cuadrados suelen traer consigo una sala realmente distinta y, posiblemente, un ritmo diferente en la comida. Conviene ir con curiosidad, no con nostalgia, y confirmar los detalles directamente con el restaurante antes de fijar una fecha.

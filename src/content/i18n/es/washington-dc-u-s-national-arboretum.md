@@ -4,14 +4,14 @@ slug: washington-dc-u-s-national-arboretum
 srcHash: '8969f3a580e2'
 title: 'Arboreto Nacional de EE. UU.: Guía de viaje de Washington DC'
 description: El Arboreto Nacional de EE. UU.
-quickAnswer: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de DC, es un jardín de investigación gratuito de 446 acres conocido sobre todo por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum), de primer nivel mundial. Reserva al menos dos o tres horas, idealmente una mañana entre semana, y ve en coche o en bicicleta, ya que no se puede llegar caminando desde ninguna estación de Metro. Con una calificación de 4.7 sobre más de 6,000 reseñas, es realmente uno de los mejores planes gratuitos en Washington DC; eso sí, no esperes tenerlo para ti solo.
+quickAnswer: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de DC, es un jardín de investigación gratuito de 180 hectáreas conocido sobre todo por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum), de primer nivel mundial. Reserva al menos dos o tres horas, idealmente una mañana entre semana, y ve en coche o en bicicleta, ya que no se puede llegar caminando desde ninguna estación de Metro. Con una calificación de 4.7 sobre más de 6,000 reseñas, es realmente uno de los mejores planes gratuitos en Washington DC; eso sí, no esperes tenerlo para ti solo.
 faq:
   - q: ¿Es gratuito el Arboreto Nacional de EE. UU.?
     a: Sí, la entrada es completamente gratuita, aunque el Arboreto acepta donativos, y es buena idea confirmar el horario actual en línea antes de visitarlo, ya que cierra más temprano que la mayoría de los parques de la ciudad y permanece totalmente cerrado el día de Navidad.
   - q: ¿Cómo llego sin coche?
     a: Las estaciones de Metro más cercanas, Stadium-Armory y Minnesota Ave (ambas de las líneas Blue/Orange/Silver), quedan cada una a unos 20-25 minutos a pie, así que la mayoría de los visitantes va en coche, en bicicleta o en un servicio de transporte privado directamente hasta el estacionamiento gratuito en el sitio, cerca de la entrada de R Street NE.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: Calcula al menos dos o tres horas para ver las Columnas del Capitolio (Capitol Columns), el Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum) y una o dos colecciones más; un recorrido completo de los 446 acres del terreno puede ocupar fácilmente medio día.
+    a: Calcula al menos dos o tres horas para ver las Columnas del Capitolio (Capitol Columns), el Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum) y una o dos colecciones más; un recorrido completo de las 180 hectáreas del terreno puede ocupar fácilmente medio día.
   - q: ¿Cuál es la mejor época para visitarlo, y cuándo hay menos gente?
     a: Abril trae la famosa floración de azaleas y la mayor afluencia de visitantes, especialmente los fines de semana por la tarde; para una visita más tranquila, ve una mañana entre semana. El otoño (finales de octubre-noviembre) es una alternativa preciosa y con menos gente para ver el follaje.
   - q: ¿Cuál es el lugar imprescindible para tomar fotos?
@@ -24,7 +24,7 @@ Al doblar una curva en Ellipse Road, ahí están: 22 columnas corintias erguidas
 
 Es el rincón más fotografiado de todo el Arboreto Nacional de EE. UU. (U.S. National Arboretum), y resume perfectamente lo que es este lugar: en parte estación seria de investigación botánica, en parte capricho arquitectónico inesperado, en parte refugio verde y tranquilo dentro de una ciudad hecha de mármol y tráfico.
 
-El Arboreto es una instalación federal de investigación gestionada por el USDA, razón por la cual se siente tan distinto de un parque urbano cuidado al detalle: 446 acres de colecciones curadas, ciencia vegetal en pleno funcionamiento y largas carreteras solitarias que atraviesan el bosque, todo con entrada completamente gratuita.
+El Arboreto es una instalación federal de investigación gestionada por el USDA, razón por la cual se siente tan distinto de un parque urbano cuidado al detalle: 180 hectáreas de colecciones curadas, ciencia vegetal en pleno funcionamiento y largas carreteras solitarias que atraviesan el bosque, todo con entrada completamente gratuita.
 
 ## Cómo llegar
 
@@ -52,4 +52,4 @@ Piénsalo como un circuito combinado de coche y caminata, no como un simple pase
 
 La entrada es gratuita y no hay fila de tickets ni sistema de reservas, así que no necesitas reservar nada con antelación: simplemente preséntate. Al tratarse de una instalación federal en funcionamiento, cierra más temprano que la mayoría de los parques (confirma el horario actual antes de ir, ya que cambia según la temporada) y permanece completamente cerrado el día de Navidad.
 
-El error más común entre los visitantes es subestimar las distancias entre las distintas colecciones e intentar verlo todo a pie en una sola tarde; mejor elige dos o tres puntos destacados en lugar de pretender abarcar los 446 acres completos. Los fotógrafos prefieren las Capitol Columns a la hora dorada, ya avanzada la tarde, cuando la luz baja incide de lleno sobre la piedra y la mayoría de los visitantes ya se ha ido a casa.
+El error más común entre los visitantes es subestimar las distancias entre las distintas colecciones e intentar verlo todo a pie en una sola tarde; mejor elige dos o tres puntos destacados en lugar de pretender abarcar las 180 hectáreas completas. Los fotógrafos prefieren las Capitol Columns a la hora dorada, ya avanzada la tarde, cuando la luz baja incide de lleno sobre la piedra y la mayoría de los visitantes ya se ha ido a casa.

@@ -3,8 +3,8 @@ lang: es
 slug: bengaluru-lalbagh-botanical-garden
 srcHash: 'e5664a6308b6'
 title: 'Jardín Botánico de Lalbagh: guía de viaje de Bengaluru (4.4★)'
-description: Situado en el sur de Bengaluru, el Jardín Botánico de Lalbagh ocupa 240 acres y abre a diario de 5am a 7pm; la mejor hora para recorrerlo es entre las 7am y las 11am de un día laborable, cuando hay menos gente. Con una valoración de 4.4★ (180,401 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: 'El Jardín Botánico de Lalbagh ocupa 240 acres en el sur de Bengaluru y abre todos los días de 5am a 7pm. Conviene visitarlo entre semana, de 7am a 11am, cuando reina la calma. Hay tres paradas imprescindibles: la Casa de Cristal, inspirada en el Crystal Palace de Londres; la roca de gneis peninsular, de 3,000 millones de años, y el jardín de topiaria. Como los fines de semana se llena a partir de la 1pm, es preferible ir a primera hora de la mañana.'
+description: Situado en el sur de Bengaluru, el Jardín Botánico de Lalbagh ocupa 97 hectáreas y abre a diario de 5am a 7pm; la mejor hora para recorrerlo es entre las 7am y las 11am de un día laborable, cuando hay menos gente. Con una valoración de 4.4★ (180,401 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+quickAnswer: 'El Jardín Botánico de Lalbagh ocupa 97 hectáreas en el sur de Bengaluru y abre todos los días de 5am a 7pm. Conviene visitarlo entre semana, de 7am a 11am, cuando reina la calma. Hay tres paradas imprescindibles: la Casa de Cristal, inspirada en el Crystal Palace de Londres; la roca de gneis peninsular, de 3,000 millones de años, y el jardín de topiaria. Como los fines de semana se llena a partir de la 1pm, es preferible ir a primera hora de la mañana.'
 faq:
   - q: ¿Cuál es el horario?
     a: Lalbagh abre todos los días de 5:00 AM a 7:00 PM, incluidos los fines de semana y la mayoría de los festivos.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cómo se llega a Lalbagh en metro?
     a: Tome la Línea Verde hasta la estación de Lalbagh. Desde allí, la Puerta Oeste del parque queda a poca distancia a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Calcule al menos 90 minutos para ver la Casa de Cristal, la roca de gneis peninsular y el lago. Quien quiera recorrer a pie una parte mayor de los 240 acres debería reservar media jornada.
+    a: Calcule al menos 90 minutos para ver la Casa de Cristal, la roca de gneis peninsular y el lago. Quien quiera recorrer a pie una parte mayor de las 97 hectáreas debería reservar media jornada.
   - q: ¿Hay que pagar entrada?
     a: Por lo general se cobra una entrada de importe reducido, y durante las exposiciones florales de enero y agosto el acceso a la Casa de Cristal se paga aparte. Como las tarifas pueden variar, lleve efectivo y consulte los precios vigentes en la puerta.
 ---
 
 ## Por qué ir
 
-Lalbagh es mucho más que un parque. Este pulmón verde de Bengaluru es también un museo vivo de árboles con 250 años de historia. Se fundó en la década de 1760, en tiempos de Hyder Ali, y su hijo Tipu Sultan lo amplió. Hoy se extiende por 240 acres en el barrio de Mavalli.
+Lalbagh es mucho más que un parque. Este pulmón verde de Bengaluru es también un museo vivo de árboles con 250 años de historia. Se fundó en la década de 1760, en tiempos de Hyder Ali, y su hijo Tipu Sultan lo amplió. Hoy se extiende por 97 hectáreas en el barrio de Mavalli.
 
 Lo que atrae a los visitantes es el porte de unos árboles centenarios como no los hay en ningún otro rincón de la ciudad. Hay árboles de la lluvia cuyas copas son tan amplias que tapan el cielo, avenidas flanqueadas por caobas y un afloramiento rocoso más antiguo que casi cualquier era geológica que uno sepa nombrar.
 
@@ -60,7 +60,7 @@ Lalbagh no es ningún secreto: figura entre los lugares más visitados de Bengal
 - **Madrugue.** Los habituales acuden entre las 5am y las 8am para dar unas vueltas antes de que lleguen el calor y los grupos de turistas.
 - **Pague la entrada en efectivo.** Como las tarifas son módicas y en la taquilla pueden tardar en darle el cambio, lleve billetes pequeños.
 - **Evite la Puerta Oeste principal los fines de semana.** Para ahorrarse la cola, los vecinos suelen entrar por las puertas de Siddapura o de Double Road, que son más tranquilas.
-- **Lleve calzado cómodo de verdad.** Los senderos son de grava y en algunos tramos el firme es irregular; además, 240 acres dan para muchos kilómetros.
+- **Lleve calzado cómodo de verdad.** Los senderos son de grava y en algunos tramos el firme es irregular; además, 97 hectáreas dan para muchos kilómetros.
 - **No olvide agua y sombrero.** Bajo los árboles más antiguos abunda la sombra, pero los céspedes despejados que rodean el lago se caldean a media mañana.
 
 El error típico de quien viene por primera vez es tomárselo como una parada rápida para hacer fotos. Los vecinos, en cambio, lo disfrutan como un buen paseo. Si le dedica el tiempo necesario, la visita le resultará mucho más provechosa.
