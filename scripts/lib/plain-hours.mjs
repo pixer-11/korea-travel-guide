@@ -26,10 +26,14 @@ const LEAD = '^(\\s*(?:(?:[-*+]|\\d+[.)]|>)\\s+)?(?:\\*\\*[^*]+\\*\\*:?\\s+)?["\
 /** ", but the road can be affected by fire danger, so check": what may happen is no news. */
 const sure = (s, tail, now) => { const head = s.replace(tail, ''); return now.test(head) ? head : s; };
 const NOW_EN = new RegExp(`\\b${NOW}\\b`, 'i');
+// "It's currently a buzzed-about new opening, busiest 7pm to 9pm": the hour is only
+// a neighbour. What a town talks about today it may not next year, so the word stays.
+const FAD = '(?:buzz\\w*|(?:hot(?:test)?|hardest) (?:tables?|tickets?|bookings?|reservations?|spots?|places?|restaurants?|bars?|openings?)|hyped?|talked[- ]about|trend(?:y|ing)|in demand|sought[- ]after|fashionable|new(?:est)? opening)';
+const FAD_EN = new RegExp(`\\b${NOW}\\b[^.;:]{0,40}\\b${FAD}\\b|\\b${FAD}\\b[^.;:]{0,40}\\b${NOW}\\b`, 'i');
 const EN_TAIL = /,? (?:but|so|though|although)\b[^.]*?\b(?:can|could|may|might|check|confirm)\b.*$/is;
 
 function plainSentence(s) {
-  if (!NOW_EN.test(s) || has(sure(s, EN_TAIL, NOW_EN), NEWS) || /\bnot (?:currently|at the moment|right now)\b/i.test(s)) return s;
+  if (!NOW_EN.test(s) || has(sure(s, EN_TAIL, NOW_EN), NEWS) || /\bnot (?:currently|at the moment|right now)\b/i.test(s) || FAD_EN.test(s)) return s;
   // "At the moment the hours are:" introduces a list.
   if (!has(s, TIME) && !(has(s, DAYS) && has(s, DOORS)) && !/^.{0,40}\bhours\b.{0,60}$/is.test(s.trim())) return s;
   // "At the moment the doors open, the queue moves" is the instant, not the present.
@@ -53,14 +57,14 @@ const OTHER = {
     now: /현재|지금은/, end: /(?<=[.!?]["')\]]*)(?=\s)/,
     hours: /오전|오후|자정|정오|\d시|24시간|매일|[월화수목금토일]요일|휴무|휴관/,
     news: /장기|보수|수리|공사|복원|복구|리모델|재건|임시|잠정|중단|폐쇄|파업|홍수|태풍|화재|재개|통제|\d{4}년|세기/, tail: /(?:지만|으나|는데|으니),? .*(?:수 있|수도 있|확인).*$/s,
-    keep: /현재 [^.,]{0,40}[을를] [^.,]{0,14}(?:확인|문의|살펴|알아|찾아|체크)|현재(?:까지|도|의| 진행| 개최| 전시(?!관|장)| 확인| 어디| 운영 시간이 그렇)/,
+    keep: /현재 [^.,]{0,40}[을를] [^.,]{0,14}(?:확인|문의|살펴|알아|찾아|체크)|현재(?:까지|도|의| 진행| 개최| 전시(?!관|장)| 확인| 어디| 운영 시간이 그렇)|현재(?:는|로서는)? [^.,]{0,16}(?:화제|인기|유행|주목|신규 오픈|새로 문|휴관 중|휴업 중|휴장 중)/,
     drop: [[/현재 (?:일정|정보|안내|기준)(?:으로는|로는|상|으로),? /g, ''], [/현재(?:는|로서는)?,? /g, ''], [new RegExp(`지금은,? (?=${KO_DAY})`, 'g'), '']],
   },
   ja: {
     now: /現在|現時点|今のところ|いまのところ/, end: /(?<=[。！？][」』）)*"']*)/,
     hours: /午前|午後|正午|深夜|\d時|\d:\d\d|24時間|毎日|[月火水木金土日]曜|休館|休業|定休/,
     news: /長期|修復|改修|修理|工事|再建|改築|改装|リニューアル|臨時|一時|休止|中止|閉鎖|被害|洪水|火災|再開|通行止|\d{4}年|世紀/, tail: /が、.*(?:場合|ことがあ|こともあ|可能性|確認).*$/s,
-    keep: /(?:現在|現時点)の[^。、]{0,24}を[^。、]{0,12}(?:確認|チェック|調べ|確かめ)|現在(?:も|開催|展示|進行|まで)/,
+    keep: /(?:現在|現時点)の[^。、]{0,24}を[^。、]{0,12}(?:確認|チェック|調べ|確かめ)|現在(?:も|開催|展示|進行|まで)|(?:現在|今のところ)[^。]{0,14}(?:話題|人気|注目|新店|予約困難|(?:休業|休館|休園|閉館|閉鎖|閉店)中)/,
     drop: [[/現在のスケジュールでは、?/g, ''], [/現在の情報(?=では|によると)/g, '掲載情報'], [/現在のところ、?/g, ''], [/^(\s*)現在(?=[ァ-ヶー]{3,})/g, '$1'], [/(なお|また|ただし|しかし|さらに)(?:現在|現時点で|今のところ)、/g, '$1、'], [/は(?:現在|今のところ)、(?=[^、。]{1,8}は)/g, 'は、'], [new RegExp(`(?:現在|現時点で)の(?=[^。、はがを]{0,8}?${JA_HOURS})`, 'g'), ''], [/(?<=Google ?で|グーグルで|グーグル上で|情報で)は現在、/g, 'は、'],
       [new RegExp(`(?:現在|現時点で)は(?=${JA_DAY})、?`, 'g'), ''], [/(?:現在|現時点で(?:は)?|今のところ|いまのところ)、/g, ''], [new RegExp(`(?:現在|現時点で|今のところ|いまのところ)(?=(?:Google|グーグル|掲載|定休|${JA_DAY.slice(3)})`, 'g'), '']],
   },
@@ -68,7 +72,7 @@ const OTHER = {
     now: /目前|当前|现阶段|眼下|(?<!出)现在/, end: /(?<=[。！？][”」』）)*"']*)/,
     hours: /上午|下午|晚上|早上|凌晨|中午|午夜|\d点|\d:\d\d|24 ?小时|每天|每晚|周[一二三四五六日]|闭馆|休息/,
     news: /长期|翻修|修缮|维修|施工|重建|改造|临时|暂停|暂时|停业|受损|洪水|火灾|罢工|新馆|拆除|计划|预计|搬迁|\d{4}年|世纪/, tail: /，(?:但|不过|所以|因此|因而).*(?:可能|留意|确认|查看|注意).*$/s,
-    keep: /(?:确认|查看|核实|查询|留意|了解|核对|查清|查好)[^，。：]{0,8}(?:当前|目前|现在)|目前(?:为止|游客|知名|人气|没有(?:公开|关于|任何|针对|具体)|还|仍|只有一|正|并没有)|(?:截至|到)目前|最新信息，目前/,
+    keep: /(?:确认|查看|核实|查询|留意|了解|核对|查清|查好)[^，。：]{0,8}(?:当前|目前|现在)|目前(?:为止|游客|知名|人气|没有(?:公开|关于|任何|针对|具体)|还|仍|只有一|正|并没有)|(?:截至|到)目前|最新信息，目前|(?:目前|当前|现在|眼下)[^。，]{0,16}(?:热度|热门|新店|人气|网红|话题|不多|走红)/,
     drop: [[/根据(?:目前|当前|现在|现阶段)的信息/g, '根据公布的信息'], [/(^|[：，。；、“"'（(\s*]|按照?|以|即)(?:目前|当前|现在)为/g, '$1'],
       [/(^|[：，。；、“"'（(\s*]|按照?|根据|以|即|是|赶在|赶上|配合|对照)(?:目前|当前|现在|现阶段)的?，?/g, '$1'],
       [/(?:目前|现阶段)，?/g, ''], [/眼下(?=只在|显示|的(?:营业|开放)|这家店早)/g, ''], [/当前(?=的?(?:开放|营业))/g, ''], [/(?<!出)现在(?=周|每天|每晚|的?(?:开放|营业)|开放|营业|闭馆)/g, '']],
@@ -77,7 +81,7 @@ const OTHER = {
     now: /\bactual(?:es|mente)?\b|\bahora mismo\b|\bpor (?:ahora|el momento)\b|\bde momento\b|\ben la actualidad\b|\ben este momento\b|\bhoy por hoy\b/i, end: /(?<=[.!?]["')\]»*]*(?<!(?<!\p{L})[ap]\.)(?<!(?<!\p{L})[ap]\. ?m\.))(?=\s)/u,
     hours: /\d\s?(?:am|pm|a\. ?m|p\. ?m)\b|\d:\d\d|24 horas|todos los días|\b(?:lunes|martes|miércoles|jueves|viernes|sábados?|domingos?)\b|a diario|medianoche|mediodía|horario/i,
     news: /\b(?:larga duración|obras|renova\w*|reforma\w*|restaura(?!nte)\w*|rehabilita\w*|repara\w*|temporal(?:mente|es)?|provisional\w*|huelga|incendio|daños|dañad\w*|suspend\w*|inunda\w*|reconstru\w*|reabr\w*|siglo|en \d{4})\b/i, tail: /,? (?:pero|aunque|así que|por lo que)\b.*\b(?:pued|podr|conviene|confirm|compr|consult|verif|revis).*$/is,
-    keep: /\b(?:consult|verifi|confirm|comprob|comprueb|revis|mir)\w*\b[^.]{0,60}\bactual(?:es)?\b/i,
+    keep: /\b(?:consult|verifi|confirm|comprob|comprueb|revis|mir)\w*\b[^.]{0,60}\bactual(?:es)?\b|\b(?:actualmente|ahora mismo|por ahora|en este momento|de momento)\b[^.;:]{0,60}(?:de moda|comentad|dif[ií]cil|apertura nueva|nueva apertura|sin publicar|no est[áa] publicad)|(?:de moda|comentad\w*)\b[^.;:]{0,40}\b(?:actualmente|ahora mismo|por ahora|en este momento|de momento)\b/i,
     drop: [[/\bla información actual\b/gi, 'la información publicada'], [/\b(horarios?(?: [a-zá-úñ]+){0,3}|hora de (?:apertura|cierre)) actual(?:es)?\b/gi, '$1'],
       [/(^\s*(?:[-*] )?["'¿«(*]*|[.:] ["'¿«*]*|\*\* )(?:Actualmente|Ahora mismo|Por ahora|Por el momento|De momento|En la actualidad|En este momento|Hoy por hoy),? (\S)/g, (m, lead, c) => lead + c.toUpperCase()],
       // "- **Martes:** por ahora, el museo cierra", "el horario es amplio: actualmente, abre"
@@ -103,3 +107,12 @@ export function plainHours(text, lang = 'en') {
     ? line.split(l.end).map((s) => plainOther(s, l)).join('')
     : splitSentences(line).map(plainSentence).join(''))).join('\n');
 }
+
+/** The same for a whole guide as fix-hours-claims holds it; the questions stay. */
+export const plainGuide = (g, lang = 'en') => ({
+  ...g,
+  description: plainHours(g.description, lang),
+  quickAnswer: plainHours(g.quickAnswer, lang),
+  faq: (g.faq ?? []).map((x) => ({ ...x, a: plainHours(x.a, lang) })),
+  body: plainHours(g.body, lang),
+});

@@ -38,7 +38,7 @@ import { hoursArrived, hoursMoved, oldTables, sameHours } from './lib/hours-rech
 import { factsChecked, loadFactsChecked } from './lib/facts-checked.mjs';
 import { readAnswers, SENTENCES_TOOL } from './lib/sentence-swap.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
-import { plainHours } from './lib/plain-hours.mjs';
+import { plainGuide } from './lib/plain-hours.mjs';
 import { fieldDiff, recordRepair, pruneRecords, loadRecords, saveRecords } from './lib/prose-patch.mjs';
 import { srcHashOfPostFile } from './lib/src-hash.mjs';
 
@@ -97,12 +97,6 @@ function fileWith(raw, before, g) {
   const body = g.body.replace(/(^|[^\\])~/g, '$1\\~').replace(/\n/g, raw.includes('\r\n') ? '\r\n' : '\n');
   return head.slice(0, head.length - splitFrontmatter(head).body.length) + body;
 }
-
-/** "At the moment it opens at 9am" is how a rewrite likes to say it; the guide says "It opens at 9am". */
-const plainGuide = (g) => ({
-  ...g, description: plainHours(g.description), quickAnswer: plainHours(g.quickAnswer),
-  faq: g.faq.map((x) => ({ ...x, a: plainHours(x.a) })), body: plainHours(g.body),
-});
 
 /** What the audit says of the guide beside another table, without the table it quotes. */
 const bare = (p) => p.replace(/ \([^()]*… \)$/, '');
@@ -204,7 +198,8 @@ for (const post of queue.slice(0, MAX)) {
     // r.left is new (repairHoursText refuses both): what is done may stay while the
     // rest waits.
     const done = !r.left.length && !r.notUsed.length;
-    r.guide = fm.category === 'event' ? r.guide : plainGuide(r.guide);
+    // "At the moment it opens at 9am" is how a rewrite likes to say it.
+    if (fm.category !== 'event') r.guide = plainGuide(r.guide);
     const text = fileWith(raw, before, r.guide);
     if (text !== raw && dry) {
       const old = linesOf(before);

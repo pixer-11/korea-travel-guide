@@ -22,7 +22,7 @@ faq:
 
 La Sagrada Família, en Carrer de Mallorca, en el Eixample, es la iglesia a la que Antoni Gaudí dedicó más de cuarenta años de su vida. Las obras empezaron en 1882 y él se hizo cargo al año siguiente. Cuando murió, en 1926, solo estaba terminado uno de los campanarios.
 
-El año 2026 ha sido histórico. El 20 de febrero se colocó la última pieza de la cruz en la torre central, la de Jesucristo. Con sus 172,5 metros, es la iglesia más alta del mundo. El papa León XIV bendijo la torre el 10 de junio, cien años justos después de la muerte de Gaudí. El templo todavía no está acabado: las obras en el interior de la torre siguen durante 2027 y 2028, y falta la fachada de la Gloria. Ver algún andamio forma parte del paisaje.
+El año 2026 ha sido histórico. El 20 de febrero se colocó la última pieza de la cruz en la torre central, la de Jesucristo. Con ella, el templo llega a los 172,5 metros y es la iglesia más alta del mundo. El papa León XIV bendijo la torre el 10 de junio, cien años justos después de la muerte de Gaudí. El templo todavía no está acabado: las obras en el interior de la torre siguen durante 2027 y 2028, y falta la fachada de la Gloria. Ver algún andamio forma parte del paisaje.
 
 ## Cómo llegar
 

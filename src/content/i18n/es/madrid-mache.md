@@ -50,7 +50,7 @@ Los restaurantes del Barrio de las Letras con fama de vida nocturna suelen llena
 - Entre semana es más fácil conseguir mesa sin reserva
 - Conviene llamar o consultar los canales propios de Maché para conocer el horario vigente, ya que este tipo de locales suele ajustar su programación según la temporada
 
-Al tratarse de un local que está de moda, detalles como el horario exacto de apertura o si se cobra entrada por la música en vivo pueden cambiar. Antes de organizar la velada en torno a Maché, conviene confirmar directamente con el restaurante el horario y la política de reservas.
+Al tratarse de un local que está ahora mismo de moda, detalles como el horario exacto de apertura o si se cobra entrada por la música en vivo pueden cambiar. Antes de organizar la velada en torno a Maché, conviene confirmar directamente con el restaurante el horario y la política de reservas.
 
 ## Cómo llegar
 

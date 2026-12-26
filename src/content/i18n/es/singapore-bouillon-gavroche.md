@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-bouillon-gavroche
-srcHash: '6aaf1f221103'
+srcHash: 'dfa2fd895c76'
 title: Bouillon Gavroche en Singapur
 description: Bouillon Gavroche es una brasserie de estilo "bouillon" francés dentro de Mandarin Gallery, en Orchard Road, que trae a Asia la primera versión del histórico concepto parisino del siglo XIX.
 quickAnswer: 'Bouillon Gavroche es una brasserie de estilo "bouillon" francés dentro de Mandarin Gallery, en Orchard Road, que trae a Asia la primera versión del histórico concepto parisino del siglo XIX de "bouillon": comida reconfortante francesa, asequible y sin pretensiones, servida con rapidez en un comedor de estilo clásico. Es ideal para un almuerzo francés clásico o una cena temprana mientras se hacen compras en Orchard Road; conviene reservar con antelación o consultar los tiempos de espera, ya que es un local recién abierto y muy comentado. Confirma directamente con el restaurante los horarios actuales, la política de reservas y los precios del menú antes de ir, ya que estos detalles cambian con frecuencia en las nuevas aperturas.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tipo de comida sirven?
     a: 'Sigue el formato tradicional del ''bouillon'' parisino: clásicos franceses reconfortantes, asequibles y de servicio rápido, como estofados, asados y sopas, aunque el menú exacto conviene confirmarlo directamente, ya que es una apertura reciente.'
   - q: ¿Cuál es un buen horario para ir y evitar las multitudes?
-    a: Intenta ir justo antes o después de las horas punta habituales de almuerzo (12-2 p. m.) y cena (7-9 p. m.), y prefiere los días entre semana a los fines de semana, ya que es una apertura nueva y muy comentada.
+    a: Intenta ir justo antes o después de las horas punta habituales de almuerzo (12-2 p. m.) y cena (7-9 p. m.), y prefiere los días entre semana a los fines de semana, ya que actualmente es una apertura nueva y muy comentada.
 ---
 
 ## Por qué ir

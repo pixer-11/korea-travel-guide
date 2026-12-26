@@ -4,7 +4,7 @@ slug: tokyo-bar-satoyama-spirits-tokyo
 srcHash: 'ff576a4cedce'
 title: 'Bar Satoyama Spirits: guía de viaje de Tokio'
 description: 'Bar Satoyama Spirits Tokyo, en Tokio, Japón: un local nuevo y en auge. Qué es, dónde está y cómo visitarlo.'
-quickAnswer: 'Bar Satoyama Spirits Tokyo es un bar de 30 plazas cerca de la estación de Ebisu, inaugurado en agosto de 2026 en torno a una colaboración con el Instituto de Investigación Botánica de Japón. En lugar de ginebra, whisky o vermú importados, sus tragos se preparan con plantas silvestres, raíces, cortezas y hierbas recolectadas en los bosques japoneses. Conviene reservar con antelación: al tratarse de un local tan pequeño y tan nuevo, se llena rápido, y el horario no está publicado de forma oficial.'
+quickAnswer: 'Bar Satoyama Spirits Tokyo es un bar de 30 plazas cerca de la estación de Ebisu, inaugurado en agosto de 2026 en torno a una colaboración con el Instituto de Investigación Botánica de Japón. En lugar de ginebra, whisky o vermú importados, sus tragos se preparan con plantas silvestres, raíces, cortezas y hierbas recolectadas en los bosques japoneses. Conviene reservar con antelación: al tratarse de un local tan pequeño y tan nuevo, se llena rápido, y por ahora el horario no está publicado de forma oficial.'
 faq:
   - q: ¿Cómo se llega al Bar Satoyama Spirits?
     a: Está cerca de la estación de Ebisu (Ebisu Station), a la que se llega por la línea JR Yamanote, la línea JR Saikyo o la línea Hibiya del metro. Ebisu Garden Place y la zona de bares que la rodea quedan a poca distancia a pie.

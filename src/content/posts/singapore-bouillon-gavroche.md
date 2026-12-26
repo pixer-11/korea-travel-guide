@@ -65,7 +65,7 @@ faq:
   - q: What kind of food does it serve?
     a: It follows the traditional Parisian 'bouillon' format — affordable, fast-served French comfort classics like braises, roasts, and soups — though the exact menu should be confirmed directly as it's a new opening.
   - q: What's a good time to visit to avoid crowds?
-    a: Try just before or after standard lunch (12-2pm) and dinner (7-9pm) peaks, and weekdays over weekends, since it's a buzzed-about new opening.
+    a: Try just before or after standard lunch (12-2pm) and dinner (7-9pm) peaks, and weekdays over weekends, since it's currently a buzzed-about new opening.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'

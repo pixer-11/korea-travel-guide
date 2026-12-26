@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { plainHours } from './plain-hours.mjs';
+import { plainGuide, plainHours } from './plain-hours.mjs';
 
 test('the word goes, the hours stay, and the sentence still reads', () => {
   for (const [was, is] of [
@@ -21,6 +21,7 @@ test('the word goes, the hours stay, and the sentence still reads', () => {
     ["This one doesn't. At the moment, PROCOFFEE's doors open at 7am.", "This one doesn't. PROCOFFEE's doors open at 7am."],
     ['No. At the moment it opens 9am–11pm.', 'No. It opens 9am–11pm.'],
     ['At the moment the hours are:', 'The hours are:'],
+    ['At the moment it opens 9am–2pm and closes through the hottest part of the afternoon.', 'It opens 9am–2pm and closes through the hottest part of the afternoon.'],
     ['Opening hours are currently:', 'Opening hours are:'],
     // What may happen some day is no news of today.
     ['Google currently lists the lookout as open 24 hours, but the road can be affected by maintenance or fire danger, so check first.', 'Google lists the lookout as open 24 hours, but the road can be affected by maintenance or fire danger, so check first.'],
@@ -40,6 +41,8 @@ test('where the word is the news, or the sentence gives no hours, nothing moves'
     'At the moment of the last bell, around 9pm, the square goes quiet.',
     'If you are hungry right now, turn left.',
     'Not at the moment: it is closed on Mondays.',
+    "Go before dinner (7-9pm), since it's currently a buzzed-about new opening.",
+    "It's currently one of the hardest bookings in the city, open 5pm–11pm.",
     'The annex is currently closed long-term, every day of the week.',
   ]) assert.equal(plainHours(s), s, s);
 });
@@ -83,16 +86,23 @@ test('and keep it where it tells the reader something', () => {
     ['ko', '박물관은 현재 보수 공사로 매일 오후 3시에 문을 닫습니다.'],
     ['ko', '지금도 매일 예배를 드립니다.'],
     ['ko', '현재 진행 중인 전시는 매일 오전 10시부터 볼 수 있습니다.'],
+    ['ko', '현재 화제의 신규 오픈 매장인 만큼 저녁(오후 7시~9시)은 피하세요.'],
     ['ja', '出かける前に、現在の営業時間と定休日を確認しておきましょう。'],
     ['ja', '2026年12月現在、台8線は1日5回、決まった時間にしか開きません（午前6時30分〜）。'],
     ['ja', '現在開催中の企画展は毎日午前10時からです。'],
     ['ja', '現在は長期休館と案内されています。'],
+    ['ja', '展望フロアは、現在休業中です。'],
     ['zh', '出发前请确认当前的开放时间，每天都可能不同。'],
     ['zh', '目前闭馆翻修，预计2027年秋季重新开放。'],
     ['zh', '高峰出现在周末上午9点到下午1点。'],
     ['zh', '平日一开门（上午10点）就到，这是目前为止最清静的时段。'],
     ['zh', '目前没有公开数据能说明每天的清静时段。'],
+    ['zh', '最好避开晚上7点到9点，因为目前这里是热度很高的新店。'],
+    ['zh', '目前知道这里的外国游客还不多，这一点很明显：工作日晚上都是本地家庭。'],
     ['es', 'Consulte el horario actual antes de ir.'],
+    ['es', 'Mejor no al mediodía: es una de las aperturas más comentadas de la ciudad en este momento.'],
+    ['es', 'Ahora mismo es una de las reservas más difíciles de la ciudad; abre a las 5pm.'],
+    ['es', 'Se llena rápido, y por ahora el horario no está publicado.'],
     ['es', 'La torre está cerrada actualmente por obras todos los días.'],
     ['es', 'La antigua capital queda junto a la actual Sukhothai y abre a las 9am.'],
   ]) assert.equal(plainHours(s, lang), s, s);
@@ -126,5 +136,13 @@ test('so do the translator and the pass that rewrites hours, on places only', ()
   assert.match(t, /const plain = \(t\) => \(data\.event \? t : plainHours\(t, langCode\)\);/);
   for (const field of ['plain(D(out.description))', 'plain(D(out.quickAnswer))', 'plain(D(out.body))', 'plain(D(f.a))']) assert.ok(t.includes(field), field);
   const h = readFileSync(new URL('../fix-hours-claims.mjs', import.meta.url), 'utf8');
-  assert.match(h, /fm\.category === 'event' \? r\.guide : plainGuide\(r\.guide\)/);
+  assert.match(h, /if \(fm\.category !== 'event'\) r\.guide = plainGuide\(r\.guide\);/);
+});
+
+test('a whole guide, as the hours repair holds it, goes through without falling over', () => {
+  const g = { description: '', quickAnswer: 'A park. It currently opens at 9am.', faq: [{ q: 'Is it currently open on Monday?', a: 'No. At the moment it is closed on Mondays.' }], body: 'Go early.\n\n## Hours\n\nAt the moment it opens at 9am.', extra: 1 };
+  assert.deepEqual(plainGuide(g), {
+    description: '', quickAnswer: 'A park. It opens at 9am.', faq: [{ q: 'Is it currently open on Monday?', a: 'No. It is closed on Mondays.' }], body: 'Go early.\n\n## Hours\n\nIt opens at 9am.', extra: 1,
+  });
+  assert.deepEqual(plainGuide({ description: undefined, quickAnswer: undefined, faq: undefined, body: 'x' }).faq, []);
 });
