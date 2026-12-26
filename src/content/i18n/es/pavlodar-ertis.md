@@ -38,7 +38,7 @@ Las pantallas táctiles ofrecen las fotos, los datos y el contexto que no caben 
 
 ## ¿Ertis o Potanin?
 
-Pavlodar tiene dos grandes museos y están a pocos minutos a pie. El Potanin, en la calle Astana 149, es el más antiguo y llega hasta el Kazajistán actual. Su esqueleto de mamut es un recuerdo de infancia para tres generaciones de vecinos. El Ertis es más nuevo e interactivo, así que resulta más cómodo con niños.
+Pavlodar tiene dos grandes museos y están a pocos minutos a pie el uno del otro. El Potanin, en la calle Astana 149, es el más antiguo y llega hasta el Kazajistán actual. Su esqueleto de mamut es un recuerdo de infancia para tres generaciones de vecinos. El Ertis es más nuevo e interactivo, así que resulta más cómodo con niños.
 
 Si dispone de medio día, vea los dos. Tienen el mismo horario y ambos cierran los lunes. Empiece en el Ertis por los animales y camine después hasta el Potanin para conocer la historia de la gente.
 

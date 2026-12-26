@@ -51,7 +51,7 @@ El museo está en 5905 Wilshire Blvd, en el tramo conocido como Miracle Mile.
 
 - **Metro**: la Línea D para en Wilshire/Fairfax, justo al lado. La estación abrió en mayo de 2026, y por eso muchas indicaciones antiguas todavía mandan cambiar a un autobús.
 - **Autobús**: el 20 y el 720 recorren Wilshire y paran a menos de media manzana.
-- **Coche**: el aparcamiento del museo está en la calle 6th, justo al este de Fairfax Avenue, y abre todos los días. Los sitios en la calle se llenan pronto los fines de semana.
+- **Coche**: el aparcamiento del museo está en 6th Street, justo al este de Fairfax Avenue, y abre todos los días. Los sitios en la calle se llenan pronto los fines de semana.
 
 ## Cuándo ir
 
