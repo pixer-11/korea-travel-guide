@@ -15,6 +15,9 @@ heroImage:
   credit: 'Photo: Supanut Arunoprayote / Wikimedia Commons (CC BY 4.0)'
   license: wikimedia
   source: File:View of Hat Yai City (I).jpg
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - hat yai

@@ -25317,6 +25317,18 @@
   "reason": "patrol reject: Photo of a receipt, not the venue itself",
   "at": "2026-08-28T03:47:56.278Z"
  },
+ "los-angeles-san-damian\u0001https://fastly.4sqi.net/img/general/original/6658213_cP0eQkIkbX2Asyct1JrhnENdyJG-7ns-RFGPBGAojKA.jpg": {
+  "slug": "los-angeles-san-damian",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up dish shots, not showing the venue itself",
+  "at": "2026-12-26T19:36:42.948Z"
+ },
+ "los-angeles-san-damian\u0001https://fastly.4sqi.net/img/general/original/6658213_k3HCaX6QGfk3Ge2F2dSYBTagFhRMre7sD9-u10Muv2g.jpg": {
+  "slug": "los-angeles-san-damian",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up plated dish, not the venue itself",
+  "at": "2026-12-26T19:36:44.633Z"
+ },
  "los-angeles-san-damian\u0001https://upload.wikimedia.org/wikipedia/commons/1/12/Street_in_San_Damian_Texoloc%2C_Tlaxcala.jpg": {
   "slug": "los-angeles-san-damian",
   "verdict": "MISMATCH",
@@ -25340,6 +25352,24 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Church interior, wrong venue type for a trendy LA spot",
   "at": "2026-11-29T09:33:53.980Z"
+ },
+ "los-angeles-san-damian\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Rear_of_the_workshop_buildings_at_San_Cosme_y_San_Damian%2C_Paraguay.jpg/3840px-Rear_of_the_workshop_buildings_at_San_Cosme_y_San_Damian%2C_Paraguay.jpg": {
+  "slug": "los-angeles-san-damian",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Colonial ruins, not an LA trendy venue",
+  "at": "2026-12-26T19:36:48.473Z"
+ },
+ "los-angeles-san-damian\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Well_and_sundial_in_the_courtyard_at_San_Cosme_y_San_Damian%2C_Paraguay.jpg/3840px-Well_and_sundial_in_the_courtyard_at_San_Cosme_y_San_Damian%2C_Paraguay.jpg": {
+  "slug": "los-angeles-san-damian",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Colonial mission ruins, not an LA trendy venue",
+  "at": "2026-12-26T19:36:47.312Z"
+ },
+ "los-angeles-san-damian\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Church_of_the_Jesuit_Mission_of_San_Cosme_y_San_Damian%2C_Paraguay.jpg/3840px-Church_of_the_Jesuit_Mission_of_San_Cosme_y_San_Damian%2C_Paraguay.jpg": {
+  "slug": "los-angeles-san-damian",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Colonial mission-style building, not LA trendy venue",
+  "at": "2026-12-26T19:36:46.087Z"
  },
  "los-angeles-santa-monica-pier\u0001https://fastly.4sqi.net/img/general/original/40630492_lB67zrXWgODFpBXtMl0Iud3trRGKYfwB8Uux0eSEldA.jpg": {
   "slug": "los-angeles-santa-monica-pier",
