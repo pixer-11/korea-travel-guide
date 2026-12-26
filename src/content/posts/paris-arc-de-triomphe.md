@@ -1,9 +1,6 @@
 ---
 title: 'Arc de Triomphe: Paris Travel Guide'
-description: >-
-  Climb the Arc de Triomphe at Place Charles de Gaulle for one of the best
-  skyline views in Paris — the Champs-Élysées stretching one way, the Grande
-  Arche de la Défense the other.
+description: 'How to climb the Arc de Triomphe: 284 steps and no lift during the works, opening hours by season, early closing days, and the best time for the view.'
 country: France
 region: Paris
 category: attraction
@@ -19,32 +16,21 @@ gallery: []
 place:
   id: ChIJjx37cOxv5kcRPWQuEW5ntdk
   name: Arc de Triomphe
-  address: 'Pl. Charles de Gaulle, 75008 Paris, France'
+  address: Pl. Charles de Gaulle, 75008 Paris, France
   rating: 4.7
   userRatingsTotal: 304611
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15687558599447307325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15687558599447307325&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.8737917
   lng: 2.2950274999999998
   phone: +33 1 55 37 73 77
-  openingHours:
-    - 'Monday: 10:00 AM – 11:00 PM'
-    - 'Tuesday: 11:00 AM – 11:00 PM'
-    - 'Wednesday: 10:00 AM – 11:00 PM'
-    - 'Thursday: 10:00 AM – 11:00 PM'
-    - 'Friday: 10:00 AM – 11:00 PM'
-    - 'Saturday: 10:00 AM – 11:00 PM'
-    - 'Sunday: 10:00 AM – 11:00 PM'
   busyness:
     updated: 2026-08-02T00:00:00.000Z
     weekdayQuiet:
       - 10
-      - 22
     weekendQuiet:
       - 10
       - 21
-      - 22
     weekendBusy:
       - 13
       - 14
@@ -54,75 +40,70 @@ place:
       - 18
       - 19
     venueId: ven_6b64746e3557457551575052636b3576784f633733786a4a496843
+  hoursOmitted: 'Seasonal: Google keeps the April to September closing time (11pm) all year; from October to March the arch closes at 10:30pm (paris-arc-de-triomphe.fr)'
 tags:
   - paris
   - top attraction
-quickAnswer: >-
-  Climb the Arc de Triomphe at Place Charles de Gaulle for one of the best
-  skyline views in Paris — the Champs-Élysées stretching one way, the Grande
-  Arche de la Défense the other. It's open daily (Monday, Wednesday–Sunday
-  10am–11pm; Tuesday from 11am), and the calmest hours are earlier in the day,
-  before the 1pm–8pm weekend crush. Reach it via the pedestrian underpass at
-  Charles de Gaulle–Étoile. Never cross the roundabout on foot.
+quickAnswer: 'The view from the roof is worth the 284 steps, but there is no other way up: the lift is closed for renovation. The arch opens at 10am (11am on Tuesdays) and closes at 11pm from April to September and at 10:30pm from October to March, with the last entry 45 minutes before that. Come at opening time or after 8pm, because weekends are packed from 1pm to 8pm. Get there through the underground passage from the Champs-Élysées, never across the roundabout.'
 faq:
   - q: What are the opening hours?
-    a: >-
-      10am–11pm Monday and Wednesday through Sunday; Tuesdays it opens later, at
-      11am. Last access to the tower is typically about 45 minutes before
-      closing, so don't cut it too fine.
-  - q: When is the quietest time to visit?
-    a: >-
-      Mornings and evenings, any day of the week. The crowd data shows weekends
-      get heavily busy from 1pm to 8pm, so arriving near opening or in the last
-      couple of hours before closing avoids the worst of it.
+    a: It opens at 10am, and at 11am on Tuesdays. It closes at 11pm from April to September and at 10:30pm from October to March. The last entry is 45 minutes before closing.
+  - q: Is there a lift?
+    a: Not for now. The lift is closed while it is being modernised, so everyone takes the 284 steps. The first 180 come in one go, and after that there are landings with seats.
   - q: How do I get to the Arc de Triomphe?
-    a: >-
-      Take the metro/RER to Charles de Gaulle–Étoile (Lines 1, 2, 6, or RER A)
-      and follow signs to the underground pedestrian passage. Do not try to
-      cross the traffic circle on foot.
+    a: Take metro Line 1, 2 or 6, or RER A, to Charles de Gaulle–Étoile and follow the signs to the underground passage. Never cross the roundabout on foot.
   - q: How long should I plan for the visit?
-    a: >-
-      Most visitors spend 45 minutes to an hour, including the ticket line, the
-      284-step climb, and time at the top for photos.
-  - q: What's nearby to combine with the visit?
-    a: >-
-      It sits at the top of the Champs-Élysées, so it pairs naturally with a
-      walk down toward Place de la Concorde, or a stroll through the Avenue Foch
-      and Bois de Boulogne direction on the opposite side.
+    a: Most visitors spend 45 minutes to an hour, including the ticket line, the 284-step climb, and time at the top for photos.
+  - q: When is the quietest time to visit?
+    a: The first hour after opening and the last two hours of the evening, on any day of the week. Weekends are busiest from 1pm to 8pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 
-## Why go
+## Why climb it
 
-You feel the Arc de Triomphe before you really see it, twelve avenues fanning out around it like spokes, a solid wall of traffic circling below, and this 50-metre stone colossus sitting utterly still in the middle of the chaos. Napoleon commissioned it in 1806 to celebrate his military victories, though he never lived to see it finished; it was completed in 1836.
+From the roof you stand in the middle of a star. Twelve avenues run out from under your feet. The Champs-Élysées goes down towards the Tuileries and the Louvre, and on the other side the Grande Arche de la Défense sits on the same line. The Eiffel Tower is in full view, and after dark you can watch it sparkle for the first five minutes of every hour.
 
-Up close, the scale of the carved reliefs is the first surprise, François Rude's "La Marseillaise" on the northeast pillar has a raw, shouting energy that photos never quite capture. Underneath sits the Tomb of the Unknown Soldier, its flame relit every evening at 6:30pm, a small ceremony that most visitors walk right past without noticing.
+Napoleon ordered the arch in 1806 to honour his army. He never saw it finished: it was completed in 1836, long after his death.
 
 ## Getting there
 
-The arch stands at Place Charles de Gaulle, 75008, at the top of the Champs-Élysées. The nearest metro/RER stop is Charles de Gaulle–Étoile, served by Lines 1, 2, and 6, plus RER A. Take the exit signed for the Arc de Triomphe and use the underground pedestrian passage. This part is not optional: the roundabout above is one of the most chaotic traffic circles in Europe, and there is no safe surface crossing.
+- **Metro and RER:** Charles de Gaulle–Étoile, on Lines 1, 2 and 6 and RER A.
+- **Bus:** lines 22, 30, 31, 52, 73 and 92.
+- **The passage:** the arch stands on a traffic island. An underground passage leads to it from the top of the Champs-Élysées and from Avenue de la Grande-Armée. There is no crossing at street level.
 
-The passage deposits you right at the base, ticket booth included. If you're walking down from the Louvre or Concorde, the Champs-Élysées approach itself is part of the experience, the arch grows steadily larger for the better part of a mile.
+## What to see
 
-## What to see and do
+**At ground level**, which is free, lies the Tomb of the Unknown Soldier from the First World War. Its flame is rekindled every evening at 6:30pm. The carved group to look for is François Rude's *Departure of the Volunteers*, better known as *La Marseillaise*. It's on the north-east pillar, on the side facing the Champs-Élysées. The names of battles and generals cover the inside walls.
 
-The real reason to visit is the climb: 284 steps up a narrow spiral staircase to the rooftop observation deck. There's no lift for the final stretch, so budget stamina as well as time, most people spend 45 minutes to an hour total, including the ticket line and the climb. At the top, the view lays out the axe historique in both directions: the Champs-Élysées running straight down to the Tuileries and the Louvre, and, looking the other way, the modern Grande Arche de la Défense lining up with almost eerie precision.
+**On the way up**, rooms below the roof tell the story of the monument.
 
-On the way up, a small museum level covers the monument's construction and history, with models and engravings worth a few minutes. Inside the arch's four pillars, the names of Napoleon's generals and battles are carved into the stone, worth reading even if the volume of names is overwhelming at first glance.
+**On the roof**, walk all the way round. Each avenue frames a different part of Paris.
 
-## When to go
+## The climb
 
-The Arc is open every day, with hours running 10am–11pm on Monday, Wednesday through Sunday, and from 11am on Tuesdays. Weekends get genuinely busy from 1pm to 8pm, when tour groups stack up at the ticket counter and the staircase turns into a slow shuffle. Both weekday and weekend mornings and evenings stay markedly calmer, arriving close to opening or after 8pm gives you a much freer run of the staircase and a better shot at photographing the view without a crowd at the railing.
+The lift is closed for modernisation, so the only way up is on foot: 284 steps in all. The first 180 are a single flight, and after that there are landings with seats. The route isn't recommended if stairs are hard for you, or for small children who don't walk confidently yet.
 
-Sunset is genuinely worth timing for: the light rakes low across the rooftops and the Champs-Élysées lights up below as dusk settles in.
+- **Bags:** nothing bigger than 40 × 40 × 20 cm, and there is no cloakroom.
+- **Pushchairs:** you can leave them with the staff at the entrance.
+- **Leave at home:** tripods, selfie sticks and glass bottles.
 
-## How to visit like a local
+## Hours and the best time
 
-Skip the surface crossing entirely. Always use the underpass from Charles de Gaulle–Étoile station, both for safety and because it's simply the route everyone uses. Book timed-entry tickets online in advance where possible; it doesn't eliminate the line but it moves you past the ticket window faster. Given this is one of the most visited monuments in the city, don't expect a quiet, undiscovered corner of Paris. The crowd is the reality, so work with the quieter hours instead of against them: aim for opening time or the last hour or two before closing.
+- **April to September:** 10am to 11pm, Tuesdays from 11am.
+- **October to March:** 10am to 10:30pm, Tuesdays from 11am.
+- **Last entry:** 45 minutes before closing.
+- **Christmas and New Year 2026–27:** closes at 4pm on 24 and 31 December, and at 5:30pm on 25 December and 1 January.
+- **Public holidays:** closed on 1 May, 8 May, 14 July and 11 November, on some of them only in the morning. Check the official website if your visit falls on one.
 
-Payment at the ticket counter is by card as much as cash these days, though carrying some cash is never a bad habit in France. The mistake most first-timers make is treating this as a five-minute photo stop from street level and skipping the climb. The ground-level arch is impressive, but the view from the roof is the actual point of coming.
+The first hour after opening and the evening are the calmest. At weekends the stairs are full from 1pm to 8pm. For the best light, go up about half an hour before sunset and stay until the avenues light up.
 
-If your legs are tired, remember there's no elevator to the top, only to a mid-level landing, so pace yourself on the spiral stairs.
+## Tickets
+
+Book online on the official website so you skip the ticket window. If the arch has to close for a ceremony or the weather, online tickets are refunded automatically. Under-18s get in free, and so does everyone on the first Sunday of January, February, March, November and December. Come early on those Sundays.
+
+## Afterwards
+
+Walk down the Champs-Élysées to Place de la Concorde, about 2 km. The top half is shops and cafés, and the lower half runs through gardens.
 

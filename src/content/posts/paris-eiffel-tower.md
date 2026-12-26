@@ -25,11 +25,10 @@ gallery:
 place:
   id: ChIJLU7jZClu5kcR4PcOOO6p3I0
   name: Eiffel Tower
-  address: 'Av. Gustave Eiffel, 75007 Paris, France'
+  address: Av. Gustave Eiffel, 75007 Paris, France
   rating: 4.7
   userRatingsTotal: 502514
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10222232094831998944&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10222232094831998944&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.858370099999995
   lng: 2.2944812999999997
@@ -52,14 +51,7 @@ place:
       - 21
       - 22
     venueId: ven_30493370364f4f4f63503452636b35756c435a6a37554c4a496843
-  openingHours:
-    - 'Monday: 9:00 AM – 12:00 AM'
-    - 'Tuesday: 9:00 AM – 12:00 AM'
-    - 'Wednesday: 9:00 AM – 12:00 AM'
-    - 'Thursday: 9:00 AM – 12:00 AM'
-    - 'Friday: 9:00 AM – 12:00 AM'
-    - 'Saturday: 9:00 AM – 12:00 AM'
-    - 'Sunday: 9:00 AM – 12:00 AM'
+  hoursOmitted: 'Two seasons and special days, all given in the text: usually 9:30am–11:45pm, 9am–12:45am in summer; Google shows 9am–midnight all year (toureiffel.paris)'
 tags:
   - paris
   - Eiffel Tower
@@ -100,7 +92,7 @@ faq:
       to the top you need a ticket that includes the lift from there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-26'
 ---
 
 ## Getting a ticket
@@ -125,7 +117,7 @@ The top is closed for its yearly maintenance from 4 January to 5 February 2027. 
 
 ## When to go
 
-The tower is open every day of the year, usually from 9:30am to 11:45pm, and from 9am to 12:45am in summer. The last lift to the top leaves at 10:30pm, or at 11pm in summer.
+The tower is open every day of the year, usually from 9:30am to 11:45pm, and from 9am to 12:45am in summer. The last lift to the top leaves at 10:30pm, or at 11pm in summer. On some winter days the stairs close at 5:30pm, and on 31 December 2026 the last entry is at 7pm. The calendar on the official website has the hours for each day.
 
 The first hours of the day are the quietest, until about 11am, on weekdays and weekends alike. Saturdays and Sundays are busiest from 2pm to 11pm. If you want to watch a weekend sunset from the top, expect to queue for every lift.
 

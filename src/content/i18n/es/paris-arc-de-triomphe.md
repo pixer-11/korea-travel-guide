@@ -1,53 +1,65 @@
 ---
 lang: es
 slug: paris-arc-de-triomphe
-srcHash: '58bff3a89a9a'
+srcHash: 'd25d77adb6cc'
 title: 'Arco de Triunfo: Guía de Viaje de París'
-description: 'Sube al Arco de Triunfo (Arc de Triomphe) en la Place Charles de Gaulle para disfrutar de una de las mejores vistas panorámicas de París: los Campos Elíseos (Champs-Élysées) extendiéndose hacia un lado y la Grande Arche de la Défense hacia el otro.'
-quickAnswer: 'Sube al Arco de Triunfo (Arc de Triomphe) en la Place Charles de Gaulle para disfrutar de una de las mejores vistas panorámicas de París: los Campos Elíseos (Champs-Élysées) extendiéndose hacia un lado y la Grande Arche de la Défense hacia el otro. Abre todos los días (lunes, miércoles a domingo de 10:00 a 23:00; martes desde las 11:00), y las horas más tranquilas son a primera hora del día, antes de la avalancha de fin de semana entre las 13:00 y las 20:00. Llega a través del paso subterráneo peatonal en Charles de Gaulle–Étoile: nunca cruces la rotonda a pie.'
+description: 'Cómo subir al Arco de Triunfo: 284 escalones y sin ascensor por las obras, horario según la época del año, días de cierre anticipado y la mejor hora para las vistas.'
+quickAnswer: 'Las vistas desde la azotea merecen los 284 escalones, pero no hay otra forma de subir: el ascensor está cerrado por obras. El arco abre a las 10:00 (los martes, a las 11:00) y cierra a las 23:00 de abril a septiembre y a las 22:30 de octubre a marzo; la última entrada es 45 minutos antes. Vaya a la hora de apertura o después de las 20:00, porque los fines de semana se llena entre las 13:00 y las 20:00. Se llega por el paso subterráneo de los Campos Elíseos, nunca cruzando la rotonda.'
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: De 10:00 a 23:00 los lunes, y de miércoles a domingo; los martes abre más tarde, a las 11:00. El último acceso a la torre suele ser unos 45 minutos antes del cierre, así que no lo dejes para el último momento.
-  - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: 'Las mañanas y las tardes, cualquier día de la semana: los datos de aforo muestran que los fines de semana se llenan mucho entre las 13:00 y las 20:00, así que llegar cerca de la apertura o en las últimas horas antes del cierre evita lo peor de las aglomeraciones.'
+    a: Abre a las 10:00, y los martes a las 11:00. Cierra a las 23:00 de abril a septiembre y a las 22:30 de octubre a marzo. La última entrada es 45 minutos antes del cierre.
+  - q: ¿Hay ascensor?
+    a: De momento, no. El ascensor está cerrado por obras de modernización, así que todo el mundo sube los 284 escalones. Los primeros 180 van seguidos y después hay rellanos con asientos.
   - q: ¿Cómo llego al Arco de Triunfo?
-    a: 'Toma el metro/RER hasta Charles de Gaulle–Étoile (líneas 1, 2, 6, o RER A) y sigue las señales hacia el paso subterráneo peatonal: no intentes cruzar la rotonda a pie.'
-  - q: ¿Cuánto tiempo debo reservar para la visita?
-    a: La mayoría de los visitantes dedica entre 45 minutos y una hora, incluyendo la cola para el ticket, la subida de 284 escalones y el tiempo arriba para tomar fotos.
-  - q: ¿Qué hay cerca para combinar con la visita?
-    a: Se encuentra en lo alto de los Campos Elíseos (Champs-Élysées), así que combina de forma natural con un paseo hacia la Place de la Concorde, o con una caminata en dirección a la Avenue Foch y el Bois de Boulogne, en el lado opuesto.
+    a: Tome la línea 1, 2 o 6 del metro, o el RER A, hasta Charles de Gaulle–Étoile y siga las indicaciones hacia el paso subterráneo. No cruce nunca la rotonda a pie.
+  - q: ¿Cuánto tiempo debo calcular para la visita?
+    a: La mayoría de los visitantes dedica entre 45 minutos y una hora, contando la cola de las entradas, los 284 escalones y las fotos en la azotea.
+  - q: ¿Cuándo hay menos gente?
+    a: En la primera hora tras la apertura y en las dos últimas de la noche, cualquier día de la semana. Los fines de semana, lo más concurrido va de 13:00 a 20:00.
 ---
 
-## Por qué ir
+## Por qué subir
 
-Sientes el Arco de Triunfo antes de verlo realmente: doce avenidas se despliegan a su alrededor como los radios de una rueda, un muro compacto de tráfico gira debajo, y este coloso de piedra de 50 metros permanece absolutamente quieto en medio del caos. Napoleón lo encargó en 1806 para celebrar sus victorias militares, aunque nunca llegó a verlo terminado; se completó en 1836.
+En la azotea se está en el centro de una estrella. Doce avenidas salen de debajo de sus pies. Los Campos Elíseos bajan hacia las Tullerías y el Louvre, y al otro lado, en la misma línea, se levanta la Grande Arche de la Défense. La Torre Eiffel se ve entera, y de noche puede verla centellear durante los cinco primeros minutos de cada hora.
 
-De cerca, la escala de los relieves esculpidos es la primera sorpresa: "La Marsellesa" de François Rude, en el pilar noreste, tiene una energía cruda y vibrante que las fotos nunca logran captar del todo. Debajo se encuentra la Tumba del Soldado Desconocido, cuya llama se reaviva cada tarde a las 18:30, una pequeña ceremonia que la mayoría de los visitantes pasa por alto sin darse cuenta.
+Napoleón mandó construir el arco en 1806 en honor a su ejército. Nunca lo vio terminado: se acabó en 1836, mucho después de su muerte.
 
 ## Cómo llegar
 
-El arco se encuentra en la Place Charles de Gaulle, 75008, en lo alto de los Campos Elíseos (Champs-Élysées). La parada de metro/RER más cercana es Charles de Gaulle–Étoile, servida por las líneas 1, 2 y 6, además del RER A: toma la salida señalizada hacia el Arc de Triomphe y utiliza el paso subterráneo peatonal. Este paso no es opcional: la rotonda de arriba es una de las más caóticas de Europa en cuanto a tráfico, y no existe un cruce seguro a nivel de superficie.
+- **Metro y RER:** Charles de Gaulle–Étoile, en las líneas 1, 2 y 6 y el RER A.
+- **Autobús:** líneas 22, 30, 31, 52, 73 y 92.
+- **El paso subterráneo:** el arco está en una isla rodeada de tráfico. Se llega por un paso subterráneo desde lo alto de los Campos Elíseos o desde la avenida de la Grande-Armée. En la superficie no hay paso de peatones.
 
-El pasadizo te deja justo en la base, con la taquilla incluida. Si vienes caminando desde el Louvre o Concorde, el propio recorrido por los Campos Elíseos forma parte de la experiencia: el arco va creciendo poco a poco durante buena parte del trayecto, de casi un kilómoro y medio.
+## Qué ver
 
-## Qué ver y hacer
+**Bajo el arco**, donde se entra gratis, está la Tumba del Soldado Desconocido de la Primera Guerra Mundial. Su llama se reaviva todas las tardes a las 18:30. El grupo escultórico que no debe perderse es *La partida de los voluntarios*, de François Rude, más conocido como *La Marsellesa*. Está en el pilar noreste, en el lado que mira a los Campos Elíseos. Los muros interiores están cubiertos de nombres de batallas y generales.
 
-La verdadera razón para visitarlo es la subida: 284 escalones por una estrecha escalera de caracol hasta la terraza de observación en la azotea. No hay ascensor para el último tramo, así que calcula tanto la energía como el tiempo: la mayoría de la gente dedica entre 45 minutos y una hora en total, incluyendo la cola para el ticket y la subida.
+**De camino arriba**, unas salas bajo la azotea cuentan la historia del monumento.
 
-Desde arriba, la vista despliega el eje histórico (axe historique) en ambas direcciones: los Campos Elíseos bajando en línea recta hacia las Tullerías y el Louvre, y, mirando hacia el otro lado, la moderna Grande Arche de la Défense alineándose con una precisión casi inquietante. En el camino de subida, un pequeño nivel de museo repasa la construcción y la historia del monumento, con maquetas y grabados que merecen unos minutos.
+**En la azotea**, dé la vuelta completa. Cada avenida enseña un París distinto.
 
-En el interior de los cuatro pilares del arco, los nombres de los generales y batallas de Napoleón están grabados en la piedra, algo que vale la pena leer aunque la cantidad de nombres resulte abrumadora a primera vista.
+## La subida
 
-## Cuándo ir
+El ascensor está cerrado por obras, así que solo se sube a pie: 284 escalones en total. Los primeros 180 van en un solo tramo y después hay rellanos con asientos. No se recomienda a quien le cuesten las escaleras ni a niños pequeños que aún no caminan con soltura.
 
-El Arco abre todos los días, con un horario de 10:00 a 23:00 los lunes, y de miércoles a domingo, y desde las 11:00 los martes. Los fines de semana se llena de verdad entre las 13:00 y las 20:00, cuando los grupos turísticos se acumulan en la taquilla y la escalera se convierte en un avance lento y apretado.
+- **Bolsos:** nada que supere los 40 × 40 × 20 cm, y no hay guardarropa.
+- **Cochecitos:** se pueden dejar con el personal de la entrada.
+- **Deje en casa:** trípodes, palos de selfi y botellas de cristal.
 
-Tanto en días de semana como en fines de semana, las mañanas y las tardes se mantienen notablemente más tranquilas: llegar cerca de la hora de apertura o después de las 20:00 te da mucho más espacio en la escalera y mejores posibilidades de fotografiar la vista sin aglomeraciones junto a la barandilla. Vale la pena programar la visita para el atardecer: la luz se extiende en ángulo bajo sobre los tejados y los Campos Elíseos se iluminan abajo a medida que cae la noche.
+## Horario y mejor momento
 
-## Cómo visitarlo como un local
+- **De abril a septiembre:** de 10:00 a 23:00; los martes, desde las 11:00.
+- **De octubre a marzo:** de 10:00 a 22:30; los martes, desde las 11:00.
+- **Última entrada:** 45 minutos antes del cierre.
+- **Navidad y Año Nuevo 2026-27:** cierra a las 16:00 el 24 y el 31 de diciembre, y a las 17:30 el 25 de diciembre y el 1 de enero.
+- **Festivos:** cierra el 1 de mayo, el 8 de mayo, el 14 de julio y el 11 de noviembre, algunos solo por la mañana. Si su visita cae en uno de ellos, consulte la web oficial.
 
-Evita por completo el cruce a nivel de superficie: usa siempre el paso subterráneo desde la estación Charles de Gaulle–Étoile, tanto por seguridad como porque es simplemente la ruta que todo el mundo utiliza. Reserva entradas con horario en línea con antelación siempre que sea posible; no elimina la cola, pero te permite avanzar más rápido en la taquilla. Dado que se trata de uno de los monumentos más visitados de la ciudad, no esperes encontrar un rincón tranquilo y poco conocido de París: la multitud es la realidad, así que aprovecha las horas más tranquilas en lugar de luchar contra ellas: procura ir a la hora de apertura o durante la última hora o dos antes del cierre.
+La primera hora tras la apertura y la noche son lo más tranquilo. Los fines de semana, las escaleras se llenan entre las 13:00 y las 20:00. Para la mejor luz, suba una media hora antes de la puesta de sol y quédese hasta que se enciendan las avenidas.
 
-En la taquilla, hoy en día se paga tanto con tarjeta como en efectivo, aunque llevar algo de efectivo nunca está de más en Francia. El error más común entre los primerizos es tratar esto como una parada fotográfica de cinco minutos desde la calle y omitir la subida: el arco a nivel del suelo ya es impresionante, pero la vista desde la azotea es en realidad el motivo de la visita.
+## Entradas
 
-Si sientes las piernas cansadas, recuerda que no hay ascensor hasta arriba, solo hasta un rellano intermedio, así que mantén el ritmo en la escalera de caracol.
+Compre por internet en la web oficial y se ahorrará la taquilla. Si el arco cierra por una ceremonia o por el tiempo, las entradas compradas por internet se devuelven automáticamente. Los menores de 18 años entran gratis, y todo el mundo el primer domingo de enero, febrero, marzo, noviembre y diciembre. Esos domingos, vaya a primera hora.
+
+## Después
+
+Baje por los Campos Elíseos hasta la plaza de la Concordia, unos 2 km. La mitad de arriba es de tiendas y cafés, y la de abajo pasa entre jardines.

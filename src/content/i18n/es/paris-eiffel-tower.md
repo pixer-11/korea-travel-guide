@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-eiffel-tower
-srcHash: '56928a82e911'
+srcHash: '2adf4192e47b'
 title: 'Torre Eiffel: guía de viaje de París'
 description: La Torre Eiffel abre todos los días del año. Las entradas con ascensor se pueden reservar por internet con hasta 60 días de antelación. Llegue antes de las 11am para encontrar menos cola y quédese de noche para verla destellar a cada hora en punto. 4.7★ (502,514 reseñas).
 quickAnswer: 'Reserve cuanto antes la entrada con hora en la web oficial: las de ascensor salen a la venta 60 días antes. Cualquier día de la semana, lo más tranquilo es antes de las 11am; los sábados y domingos hay mucha gente de 2pm a 11pm. Calcule al menos dos horas y media para subir hasta arriba. La estación más cercana es Champ de Mars–Tour Eiffel, del RER C, a 5 minutos a pie. Desde Bir-Hakeim, en la línea 6 del metro, son unos 10 minutos.'
@@ -40,7 +40,7 @@ La cima cierra por sus trabajos anuales de mantenimiento del 4 de enero al 5 de 
 
 ## Cuándo ir
 
-La torre abre todos los días del año, normalmente de 9:30am a 11:45pm, y en verano de 9am a 12:45am. El último ascensor hasta arriba sale a las 10:30pm, o a las 11pm en verano.
+La torre abre todos los días del año, normalmente de 9:30am a 11:45pm, y en verano de 9am a 12:45am. El último ascensor hasta arriba sale a las 10:30pm, o a las 11pm en verano. En invierno hay días en que las escaleras cierran a las 5:30pm, y el 31 de diciembre de 2026 la última entrada es a las 7pm. El calendario de la web oficial da el horario de cada día.
 
 Lo más tranquilo son las primeras horas, hasta las 11am más o menos, tanto entre semana como en fin de semana. Los sábados y domingos, la mayor afluencia va de 2pm a 11pm. Si quiere ver desde arriba la puesta de sol en fin de semana, cuente con hacer cola en cada ascensor.
 
