@@ -45,6 +45,19 @@ jobs:
 
       - run: npm ci
 
+      # The runner image has no Chinese or Japanese font. Every character was an
+      # empty box 0.6 em wide, so the checks measured pages no reader has: the
+      # Chinese menu stood 130px too far right and its country list left the
+      # screen, a failure mail for nothing (2026-12-26), and a line really too
+      # wide would have passed. Three tries; without the font the run goes on.
+      - name: The fonts a reader has
+        run: |
+          for i in 1 2 3; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk >/dev/null && break
+            sleep 10
+          done
+          fc-list :lang=zh family | head -3 | grep . || echo "::warning::no Chinese font on this runner: zh and ja widths are not what readers see"
+
       # The runner image ships Google Chrome; playwright-core drives it, so
       # nothing is downloaded.
       - name: Run the live checks
