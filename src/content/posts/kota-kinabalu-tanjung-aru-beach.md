@@ -11,7 +11,11 @@ heroImage:
   credit: 'Photo: Dcubillas / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
   source: 'https://commons.wikimedia.org/wiki/File:Tanjung_Aru_Beach_Park.jpg'
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/25396892_94tO5P9mHyzdhUjCns60jSStikh4GZVvFGa0NZ1u360.jpg"
+    credit: "Photo: Foursquare user content (Tanjung Aru Beach (Pantai Tanjung Aru))"
+    license: "foursquare"
+    source: "https://foursquare.com/v/4bc51d660a30d13a67ae599c"
 place:
   id: ChIJN2sNPSloOzIRrPTPP23Jjxc
   name: Tanjung Aru Beach
@@ -41,6 +45,7 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
+galleryAddedOn: '2026-12-26'
 ---
 On a clear evening, hundreds of people stand on the sand at Tanjung Aru and face west. The sun drops towards the South China Sea, with the islands of Manukan and Mamutik on the horizon. Behind you, the stalls are selling satay and coconuts.
 

@@ -16,7 +16,11 @@ heroImage:
   license: wikimedia
   source: >-
     https://commons.wikimedia.org/wiki/File:Rich_Table_San_Francisco_-_Dec._2025.jpg
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/144958_yr3B3Ncf7HPSaTdFySnDTzw-uAcIng-gSgTuBC0pHRw.jpg"
+    credit: "Photo: Foursquare user content (Rich Table)"
+    license: "foursquare"
+    source: "https://foursquare.com/v/500088f7d63e64b62bc19e6e"
 place:
   id: ChIJh_24QJ-AhYAR_xbUNVN2Xns
   name: Rich Table
@@ -68,6 +72,7 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-15'
+galleryAddedOn: '2026-12-26'
 ---
 ## Why Rich Table
 

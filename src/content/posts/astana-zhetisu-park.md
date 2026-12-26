@@ -15,7 +15,11 @@ heroImage:
   focus:
     x: 50
     y: 40
-gallery: []
+gallery:
+  - url: "https://fastly.4sqi.net/img/general/original/507001703_L-XD3qzY7n9z76m_9_IbUMFJmDJQ2Xc2yb6hVEJ1nO0.jpg"
+    credit: "Photo: Foursquare user content (Zhetisu Park)"
+    license: "foursquare"
+    source: "https://foursquare.com/v/64f37e618c8e5e25021dea44"
 place:
   id: "ChIJ-QWKLamGRUIRZSJdpMprnh4"
   name: "Zhetisu Park"
@@ -72,6 +76,7 @@ faq:
     a: Late spring and summer, when the evenings are long and mild. Astana winters are very cold and windy, so walks are short in those months.
 aiGenerated: true
 draft: false
+galleryAddedOn: '2026-12-26'
 ---
 
 ## A park named for seven rivers
