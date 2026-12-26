@@ -45071,5 +45071,89 @@
   "registerBreak": false,
   "worst": "附近已建成地铁橙线的生态公园站，但截至2026年末仍未开通，打算利用该站出行的话，请先确认是否已经开放",
   "at": "2026-12-26T07:26:57.539Z"
+ },
+ "es/almaty-independence-monument-golden-warrior-monument": {
+  "hash": "af0639f2865e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "el tramo más tranquilo va de 7am–11am, y además la luz de la mañana realza el dorado",
+  "at": "2026-12-26T08:10:31.380Z"
+ },
+ "es/astana-palace-of-peace-and-reconciliation": {
+  "hash": "82c660463ea2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "un horario que suele mantener todos los días de la semana.",
+  "at": "2026-12-26T08:07:32.480Z"
+ },
+ "es/charyn-retro-museum": {
+  "hash": "734405c9fef2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "el kazajo se habla igual de extendidamente",
+  "at": "2026-12-26T08:07:33.516Z"
+ },
+ "ja/almaty-independence-monument-golden-warrior-monument": {
+  "hash": "fc86fa057e01",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "この広場は、市民にとって大きなリビングのような場所です。次のような点を心得ておきましょう。",
+  "at": "2026-12-26T08:07:34.477Z"
+ },
+ "ja/astana-palace-of-peace-and-reconciliation": {
+  "hash": "5bd0babae59e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "晴れた日には、その色が下の円卓に降り注ぎます。",
+  "at": "2026-12-26T08:07:35.277Z"
+ },
+ "ja/charyn-retro-museum": {
+  "hash": "c70a2a1705f4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "草原はスマートフォンの画面で見るよりずっと広大です。",
+  "at": "2026-12-26T08:07:39.827Z"
+ },
+ "ko/almaty-independence-monument-golden-warrior-monument": {
+  "hash": "c0289d6667a2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "기사들은 이 광장을 카자흐어 이름인 '레스푸블리카 알라니'로 알고 있습니다.",
+  "at": "2026-12-26T08:07:40.780Z"
+ },
+ "ko/astana-palace-of-peace-and-reconciliation": {
+  "hash": "30e2cb0beb32",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "패널마다 초원의 평평한 햇빛이 비쳐서 보는 위치에 따라 건물의 인상이 달라집니다.",
+  "at": "2026-12-26T08:07:46.002Z"
+ },
+ "ko/charyn-retro-museum": {
+  "hash": "ecb87376ec63",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "초원은 휴대폰 화면으로 볼 때보다 훨씬 넓습니다.",
+  "at": "2026-12-26T08:10:37.550Z"
+ },
+ "zh/almaty-independence-monument-golden-warrior-monument": {
+  "hash": "a90108f388d5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "这座广场就像全城人的大客厅，来之前不妨了解以下情况",
+  "at": "2026-12-26T08:08:00.398Z"
+ },
+ "zh/astana-palace-of-peace-and-reconciliation": {
+  "hash": "fd0dfa72057c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "着装穿普通的城市便装即可。这里是公共建筑，不是宗教场所。",
+  "at": "2026-12-26T08:08:16.491Z"
+ },
+ "zh/charyn-retro-museum": {
+  "hash": "f616904a0667",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "复古博物馆却给了人另一个停车的理由。",
+  "at": "2026-12-26T08:08:23.627Z"
  }
 }

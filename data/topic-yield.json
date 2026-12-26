@@ -6,8 +6,8 @@
    "hits": 24
   },
   "historic site": {
-   "attempts": 131,
-   "hits": 66
+   "attempts": 135,
+   "hits": 69
   },
   "park": {
    "attempts": 148,
@@ -30,8 +30,8 @@
    "hits": 6
   },
   "museum": {
-   "attempts": 112,
-   "hits": 56
+   "attempts": 120,
+   "hits": 58
   },
   "noodles": {
    "attempts": 82,
@@ -1574,5 +1574,5 @@
    "hits": 1
   }
  },
- "updated": "2026-12-26T07:24:03.624Z"
+ "updated": "2026-12-26T08:04:32.979Z"
 }
