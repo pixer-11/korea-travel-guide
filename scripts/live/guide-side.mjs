@@ -98,10 +98,16 @@ const TITLE = { '': ['en', 'kyoto', '/regions/kyoto/'], '/ko': ['ko', '교토', 
 async function lost(l) {
   const [lang, q, want] = TITLE[l]; const pg = await b.newPage({ viewport: { width: 390, height: 800 } }); const problems = [];
   try {
+    // On a slow line, where choosing the language after the page is drawn shows as a jump.
+    const cdp = await pg.context().newCDPSession(pg); await cdp.send('Network.enable');
+    await cdp.send('Network.emulateNetworkConditions', { offline: false, latency: 150, downloadThroughput: 2e5, uploadThroughput: 1e5 });
+    await pg.addInitScript(() => { window.__shift = 0; new PerformanceObserver((x) => { for (const e of x.getEntries()) window.__shift += e.value; }).observe({ type: 'layout-shift', buffered: true }); });
     const res = await pg.goto(`${BASE}${l}/no-such-page-${day}/`, { waitUntil: 'load', timeout: 60000 });
     if (res?.status() !== 404) problems.push(`없는 주소가 ${res?.status()} 로 답한다`);
     const seen = await pg.evaluate(() => [...document.querySelectorAll('.nf-one')].filter((e) => e.checkVisibility()).map((e) => e.lang));
     if (seen.join() !== lang) problems.push(`없는 주소 화면의 언어가 [${seen}] (기대 ${lang})`);
+    const shift = await pg.evaluate(() => window.__shift);
+    if (shift > 0.05) problems.push(`없는 주소 화면이 뜨면서 흔들린다(${shift.toFixed(2)})`);
     const box = pg.locator('[data-site-search] input').first(); await box.fill(q);
     await pg.waitForFunction(() => [...document.querySelectorAll('.search-results a')].some((e) => e.checkVisibility()), null, { timeout: 15000 }).catch(() => {});
     const hits = await pg.evaluate(() => [...document.querySelectorAll('.search-results a')].map((e) => e.getAttribute('href')));

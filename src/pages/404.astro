@@ -37,6 +37,9 @@ const langs = (['en', 'ko', 'ja', 'es', 'zh'] as const).map((code) => {
 
 <BaseLayout title={`Page not found · ${SITE.name}`} description="This page does not exist." noindex={true}>
   <section class="nf" data-nf>
+    {/* The reader's language is settled before any of the five is drawn. Settled after
+        them, the page showed all five and then jumped: 0.42 on a phone (2026-12-26). */}
+    <script is:inline>document.currentScript.parentElement.dataset.lang = /^\/(ko|ja|es|zh)(\/|$)/.exec(location.pathname)?.[1] ?? 'en';</script>
     {/* The route the site draws everywhere, and the pin standing beside it. */}
     <svg class="nf-road" viewBox="0 0 360 150" aria-hidden="true">
       <path class="way" d="M6 118C48 96 74 128 112 108S170 60 206 74S262 118 300 96S342 62 356 66" />
@@ -57,11 +60,8 @@ const langs = (['en', 'ko', 'ja', 'es', 'zh'] as const).map((code) => {
   // Runs before the search box's own (deferred) script, which reads data-index once.
   (() => {
     const root = document.querySelector('[data-nf]');
-    const lang = /^\/(ko|ja|es|zh)(\/|$)/.exec(location.pathname)?.[1] ?? 'en';
-    const mine = root?.querySelector(`.nf-one[lang="${lang}"]`);
+    const mine = root?.querySelector(`.nf-one[lang="${root.dataset.lang}"]`);
     if (!mine) return;
-    root.classList.add('is-one');
-    mine.classList.add('is-mine');
     mine.querySelector('.nf-t').setAttribute('aria-level', '1');
     const { index, placeholder, labels } = JSON.parse(mine.dataset.search);
     document.querySelectorAll('[data-site-search]').forEach((box) => {
@@ -81,7 +81,8 @@ const langs = (['en', 'ko', 'ja', 'es', 'zh'] as const).map((code) => {
   .nf-road .lost path { fill: var(--accent); }
   .nf-road .lost .eye { fill: var(--bg); stroke: none; }
   .nf-one + .nf-one { margin-top: 2.4rem; }
-  .is-one .nf-one:not(.is-mine) { display: none; }
+  .nf[data-lang] .nf-one { display: none; margin-top: 0; }
+  .nf[data-lang='en'] .nf-one[lang='en'], .nf[data-lang='ko'] .nf-one[lang='ko'], .nf[data-lang='ja'] .nf-one[lang='ja'], .nf[data-lang='es'] .nf-one[lang='es'], .nf[data-lang='zh'] .nf-one[lang='zh'] { display: block; }
   .nf-t { font-size: clamp(1.7rem, 4.4vw, 2.5rem); line-height: 1.2; margin: 0; text-wrap: balance; }
   .nf-dek { max-width: 34rem; margin: 0.7rem 0 0; font-size: 1.05rem; line-height: 1.65; color: var(--ink-soft); text-wrap: pretty; }
   .nf-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin: 1rem 0 0; }

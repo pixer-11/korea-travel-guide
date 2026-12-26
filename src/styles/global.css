@@ -204,6 +204,12 @@ h1, h2, h3, h4 {
 }
 /* A headline that wraps splits evenly: "699 places. / Where first?", never one word left alone (2026-12-24). */
 h1, h2 { text-wrap: balance; }
+/* The short lines under a heading and beside a photo. A phone line holds nineteen
+   Japanese or Chinese characters, and what was left over stood alone on the last
+   one ("す。"): 13 in 100 of these lines, 2026-12-26. `pretty` leaves them there;
+   balancing keeps the number of lines and shares the text out. Long prose stays full. */
+:is(:lang(ja), :lang(zh)):is(.dek, .section-dek, .home-hd p, .evh-dek, .evh-cal-hint, .evf-dek, .cm-lead, .nl-dek, .dh-dek, .fl-dek, .fl-pick, .bt-dek, .bt-hq, .bt-hours, .bt-stat-take, .bt-cite p, .dl-note, .mt-note, .wcv-note, .ho-notes p, .ho-next, .ck-text, .es-rule, .es-disc, .es-step-t, .tp-disclosure, .byline-event, .book-cta-label, .plan-txt, .region-wtg-link, .side-wtg, .daytrip-link, .dx-more-card span, .dx-body p, .ixh-feat span, .ixh-pick-line, .ed-notes p, .rh-credit, .dh-credit, .ep-credit, .ess-credit, figcaption, .evp-blurb) { text-wrap: balance; word-break: var(--by-phrase, normal); }
+html:lang(ja) { --by-phrase: auto-phrase; } /* Chrome and Edge break Japanese between phrases; elsewhere the line above is ignored */
 /* Chrome and Edge find Japanese phrases themselves; HeadlineText.astro does it for the rest. */
 :is(h1, h2, h3, h4, summary, button, label, dt, th, strong, b):lang(ja) { word-break: auto-phrase; }
 
