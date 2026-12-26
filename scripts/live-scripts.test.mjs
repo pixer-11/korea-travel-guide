@@ -78,3 +78,9 @@ test('every check run-all lists exists, and every check is listed', () => {
   const unlisted = files.filter((f) => !['lib.mjs', 'run-all.mjs'].includes(f) && !listed.includes(f));
   assert.deepEqual(unlisted, [], 'a check that run-all.mjs does not list never runs on the schedule');
 });
+
+test('LIVE_ONLY with a name no check has fails: nothing looked at is not a pass', () => {
+  const r = spawnSync(process.execPath, [DIR + 'run-all.mjs', 'http://127.0.0.1:9'], { env: { ...process.env, LIVE_ONLY: 'no-such-check' }, encoding: 'utf8' });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /matches no check/);
+});

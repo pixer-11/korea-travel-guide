@@ -15,7 +15,7 @@
 //     no script error.
 //
 // Run: node scripts/live/home-day.mjs [base]
-import { launch, BASE, verdict, deployLag } from './lib.mjs';
+import { launch, BASE, verdict, deployLag, sticksOut } from './lib.mjs';
 
 const { lag } = await deployLag();
 const b = await launch();
@@ -132,7 +132,7 @@ async function look(lang, width) {
     if (rest.outside) problems.push(`지도 밖으로 나간 핀 ${rest.outside}개`);
     if (rest.covered.length) problems.push(`eSIM 단추가 가이드 수를 덮는다: ${rest.covered.slice(0, 2).join(' / ')}`);
     if (!rest.form) problems.push('구독 칸이 없다');
-    if (rest.over > 0) problems.push(`가로 넘침 ${rest.over}px`);
+    if (rest.over > 0) problems.push(`가로 넘침 ${rest.over}px: ${await sticksOut(pg)}`);
     if (width >= 900 && (await pg.locator('.itin-row[data-it]').count()) > 1) {
       const map = () => pg.evaluate(() => [document.querySelector('[data-rt-link]').getAttribute('href'), document.querySelector('.rt:not(.off) .rt-base').getAttribute('src'), document.querySelector('[data-rt-say]').textContent]);
       const one = await map();

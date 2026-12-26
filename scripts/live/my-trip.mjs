@@ -89,7 +89,11 @@ ok(new RegExp(`${gapH}시간 느려요`).test(diffText), `Barcelona ${gapH} h be
 const counts = await pg.$$eval('[data-count]', (els) => els.map((e) => parseInt(e.textContent)));
 ok(counts.reduce((a, c) => a + c, 0) <= pick.length && counts.every((n) => n >= 0), `open/soon/closed counts ${counts}`);
 const statuses = await pg.$$eval('.mt-status', (els) => els.map((e) => e.textContent));
-ok(statuses.length >= 3 && statuses.every((t) => /열어요|까지|영업|휴무|닫아요/.test(t)), `status labels ${statuses.join(' / ')}`);
+// As many labels as sights with known hours, counted from the file. "At least three" failed on
+// 2026-12-26, the day the Sagrada Familia's hours box came down: Google keeps its summer hours all
+// year. A sight without hours must stay silent, like Park Guell beside it.
+const timed = pick.filter((p) => p.week).length;
+ok(timed > 0 && statuses.length === timed && statuses.every((t) => /열어요|까지|영업|휴무|닫아요/.test(t)), `status labels, ${timed} of ${pick.length} sights have hours: ${statuses.join(' / ')}`);
 const header = await pg.evaluate(() => document.querySelector('.site-header')?.innerText || '');
 ok(header.includes(String(pick.length)), 'header badge shows count');
 

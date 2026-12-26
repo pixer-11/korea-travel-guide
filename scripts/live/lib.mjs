@@ -164,6 +164,24 @@ export function retryRequest(req, { wait = (ms) => new Promise((r) => setTimeout
   return req;
 }
 
+/**
+ * What makes the page wider than the screen, for the line a failing check prints.
+ * "zh 1024px 41px too wide" came from the Linux runner twice on 2026-12-26 and from
+ * no other machine, and the number alone did not say where to look.
+ * @returns {Promise<string>} '' when nothing sticks out
+ */
+export const sticksOut = (page) => page.evaluate(() => {
+  const edge = document.documentElement.scrollWidth;
+  if (edge <= innerWidth) return '';
+  const clipped = (e) => { for (let p = e.parentElement; p && p !== document.body; p = p.parentElement) if (getComputedStyle(p).overflowX !== 'visible') return true; return false; };
+  const out = [...document.body.querySelectorAll('*')].filter((e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.right + scrollX > innerWidth + 1 && !clipped(e); });
+  const deepest = out.filter((e) => !out.some((o) => o !== e && e.contains(o)));
+  return (deepest.length ? deepest : out).slice(0, 3).map((e) => {
+    const r = e.getBoundingClientRect(), s = getComputedStyle(e);
+    return `${e.tagName.toLowerCase()}.${String(e.className?.baseVal ?? e.className ?? '').trim().replace(/\s+/g, '.').slice(0, 50)} in ${String(e.parentElement?.className?.baseVal ?? e.parentElement?.className ?? '').slice(0, 40)} ${Math.round(r.left)}~${Math.round(r.right)} (${s.fontSize}, ${s.whiteSpace}) "${(e.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40)}"`;
+  }).join(' | ') || `nothing visible past the edge (${edge}px)`;
+});
+
 export async function launch() {
   const channel = process.env.PW_CHANNEL || (process.platform === 'win32' ? 'msedge' : 'chrome');
   const b = await chromium.launch({ channel });

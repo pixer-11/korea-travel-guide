@@ -4,6 +4,9 @@
 // from live-checks.yml instead of only on the day they were written).
 //
 //   node scripts/live/run-all.mjs [base]        (default: the live site)
+//   LIVE_ONLY=home-day node scripts/live/run-all.mjs   only the checks whose file name matches
+//     (the workflow's "only" field: a fault that shows on the Linux runner alone, in two
+//     minutes instead of thirty)
 //
 // Writes, for the workflow's Telegram step:
 //   $LIVE_OUT/summary.txt — one line per check, ✓/✗, and every ✗ line it printed;
@@ -64,6 +67,9 @@ const CHECKS = [
   ['itineraries.mjs', '일정 페이지 전수'],
 ];
 const TIMEOUT = 20 * 60_000;
+const ONLY = process.env.LIVE_ONLY?.trim();
+const TODO = ONLY ? CHECKS.filter(([file]) => new RegExp(ONLY).test(file)) : CHECKS;
+if (!TODO.length) { console.error(`✗ LIVE_ONLY=${ONLY} matches no check: nothing was looked at`); process.exit(1); }
 
 function run(file) {
   return new Promise((resolve) => {
@@ -80,7 +86,7 @@ function run(file) {
 const summary = [];
 const warns = [];
 let failed = 0;
-for (const [file, label] of CHECKS) {
+for (const [file, label] of TODO) {
   console.log(`\n### ${file} (${label})`);
   const r = await run(file);
   const bad = r.code !== 0;
@@ -95,7 +101,7 @@ for (const [file, label] of CHECKS) {
   for (const l of r.out.split('\n')) if (l.startsWith('WARN ')) warns.push(l.slice(5).trim());
 }
 
-const head = `${CHECKS.length - failed}/${CHECKS.length} 통과 · ${BASE}`;
+const head = `${TODO.length - failed}/${TODO.length} 통과 · ${BASE}${ONLY ? ` · ${ONLY} 만` : ''}`;
 console.log(`\n${head}\n${summary.join('\n')}`);
 fs.writeFileSync(path.join(OUT, 'summary.txt'), `${head}\n${summary.join('\n')}\n`);
 fs.writeFileSync(path.join(OUT, 'warn.txt'), warns.join('\n'));
