@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hamburg-fischmarkt
-srcHash: '363b29d6f952'
+srcHash: '58dfa8bc49c7'
 title: 'Fischmarkt de Hamburgo: guía de viaje (4.5★)'
-description: El Fischmarkt, a orillas del río en Altona-St. Pauli (Hamburgo), solo abre los domingos por la mañana, de 5:00 a 9:30, y permanece cerrado el resto de la semana. Con 4.5★ (2,542 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: El Fischmarkt de Hamburgo, a orillas del río en Altona-St. Pauli, solo abre los domingos por la mañana, de 5:00 a 9:30, y permanece cerrado el resto de la semana. Conviene llegar antes de las 7:00. Así le dará tiempo a comerse un bocadillo de pescado, recorrer los puestos y ver por dentro la nave de subastas de ladrillo, y luego podrá pasear junto al Elba antes de que los vendedores recojan.
+description: 'El Fischmarkt, a orillas del río en Altona-St. Pauli (Hamburgo), solo abre los domingos por la mañana: de 5:00 a 9:30 entre abril y octubre y de 7:00 a 9:30 entre noviembre y marzo. Con 4.5★ (2,542 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.'
+quickAnswer: El Fischmarkt de Hamburgo, a orillas del río en Altona-St. Pauli, solo abre los domingos por la mañana. De abril a octubre empieza a las 5:00 y de noviembre a marzo, a las 7:00; siempre termina a las 9:30. En verano conviene llegar antes de las 7:00 y en invierno, a la hora de apertura. Así le dará tiempo a comerse un bocadillo de pescado, recorrer los puestos y ver por dentro la nave de subastas de ladrillo, y luego podrá pasear junto al Elba antes de que los vendedores recojan.
 faq:
   - q: ¿Cuándo abre el Fischmarkt de Hamburgo?
-    a: Solo los domingos. Abre de 5:00 a 9:30 y permanece cerrado de lunes a sábado. En años anteriores, en invierno abría más tarde que en verano, así que consulte en la web oficial de Hamburgo el horario de este mes.
+    a: 'Solo los domingos: de 5:00 a 9:30 entre abril y octubre y de 7:00 a 9:30 entre noviembre y marzo. De lunes a sábado no hay mercado.'
   - q: ¿Cómo se llega al Fischmarkt en transporte público?
     a: En S-Bahn, bájese en Reeperbahn o en Königstraße y camine unos 10 minutos cuesta abajo. También puede tomar la U3 hasta Landungsbrücken y caminar 15 minutos hacia el oeste junto al Elba. Además, la línea 62 del ferri de HADAG para en el embarcadero de Altona (Fischmarkt).
   - q: ¿Qué conviene comer allí?
@@ -20,7 +20,7 @@ faq:
 
 ## Domingo, antes de que despierte la ciudad
 
-A las 5 de la madrugada, los adoquines al pie de la ladera del Elba ya están llenos de gente. En el muelle conviven dos públicos: quienes empiezan el domingo y quienes aún apuran la noche del sábado, que pasaron en la Reeperbahn, unas calles más arriba. Hamburgo celebra aquí un mercado dominical desde 1703. Ese pasado explica el madrugón, pues antiguamente el mercado tenía que terminar antes de la misa.
+Un domingo de verano, a las 5 de la madrugada los adoquines al pie de la ladera del Elba ya están llenos de gente. En el muelle conviven dos públicos: quienes empiezan el domingo y quienes aún apuran la noche del sábado, que pasaron en la Reeperbahn, unas calles más arriba. Hamburgo celebra aquí un mercado dominical desde 1703. Ese pasado explica el madrugón, pues antiguamente el mercado tenía que terminar antes de la misa.
 
 Los puestos se alinean junto al río en Fischmarkt 2, justo en el límite entre Altona y St. Pauli. El pescado es solo una parte de la oferta, ya que también se venden plantas en maceta, fruta, queso, embutidos y todo tipo de cachivaches para el hogar. Al fondo, los portacontenedores se deslizan por el Elba.
 
@@ -43,7 +43,7 @@ No deje de entrar en la **Fischauktionshalle**, la antigua lonja de subastas de 
 Con un horario tan temprano y unos vendedores tan ruidosos, conviene ir preparado.
 
 - **Lleve efectivo.** Muchos puestos solo aceptan billetes y monedas. Cada uno anuncia sus precios en una pizarra o a viva voz.
-- **Llegue temprano.** Durante la última hora, los vendedores ya están cargando los camiones. Entre las 6 y las 7 se ve el mercado completo, sin las prisas del cierre.
+- **Llegue temprano.** Durante la última hora, los vendedores ya están cargando los camiones. En verano, entre las 6 y las 7 se ve el mercado completo, sin las prisas del cierre. En invierno, vaya a las 7, en cuanto abre.
 - **Puje por las bolsas de los pregoneros.** Cuando un vendedor llene una bolsa y cante su precio, levante la mano. Regatear no sirve de nada, pero devolverle las pullas sí.
 - **Coma mientras pasea.** El Fischbrötchen es comida callejera, y los hamburgueses suelen tomárselo sentados en el murete del muelle, de cara al río.
 - **Vigile el nivel del agua.** Las mareas de tempestad del Elba inundan a veces la parte baja del mercado. Si el fin de semana viene con temporal, consulte los avisos oficiales de Hamburgo antes de ir.
@@ -51,7 +51,7 @@ Con un horario tan temprano y unos vendedores tan ruidosos, conviene ir preparad
 
 ## Cómo llegar y qué hacer después
 
-Organícese teniendo en cuenta que el mercado solo abre los domingos y a primera hora. Según Google, el horario es el domingo de 5:00 a 9:30. En años anteriores, en invierno abría más tarde que en verano, así que consulte en la web oficial de Hamburgo el horario de este mes.
+Organícese teniendo en cuenta que el mercado solo abre los domingos y a primera hora. De abril a octubre abre de 5:00 a 9:30 y de noviembre a marzo, de 7:00 a 9:30. En invierno empieza dos horas más tarde, así que no hace falta estar allí a las 5.
 
 - **S-Bahn:** estaciones de Reeperbahn o Königstraße. Desde cualquiera de las dos se tarda unos 10 minutos cuesta abajo hasta la orilla.
 - **U-Bahn:** Landungsbrücken (U3). Desde allí hay un paseo de 15 minutos hacia el oeste por el paseo fluvial del Elba.

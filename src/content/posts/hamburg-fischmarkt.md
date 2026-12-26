@@ -1,6 +1,6 @@
 ---
 title: "Fischmarkt: Hamburg Travel Guide (4.5★)"
-description: Fischmarkt in Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only, from 5:00 to 9:30 AM, and it is closed the rest of the week. 4.5★ (2,542 reviews). What visitors say, hours, and tips.
+description: 'The Fischmarkt on Hamburg''s Altona-St. Pauli waterfront runs on Sunday mornings only: 5am to 9:30am from April to October, 7am to 9:30am from November to March. 4.5★ (2,542 reviews). What visitors say, hours, and tips.'
 country: "Germany"
 region: "Hamburg"
 category: "hidden-gem"
@@ -20,31 +20,24 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Hamburg,_St.-Pauli-Fischmarkt,_Fischauktionshalle_--_2016_--_3087.jpg"
 place:
-  id: "ChIJyf483biPsUcRjBLHqZZR2_M"
-  name: "Fischmarkt"
-  address: "Fischmarkt 2, 22767 Hamburg, Germany"
+  id: ChIJyf483biPsUcRjBLHqZZR2_M
+  name: Fischmarkt
+  address: Fischmarkt 2, 22767 Hamburg, Germany
   rating: 4.5
   userRatingsTotal: 2542
-  googleMapsUrl: "https://maps.google.com/?cid=17571728078651462284&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17571728078651462284&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 53.54483090000001
   lng: 9.9517025
-  phone: "+49 40 428116070"
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: Closed"
-    - "Thursday: Closed"
-    - "Friday: Closed"
-    - "Saturday: Closed"
-    - "Sunday: 5:00 – 9:30 AM"
+  phone: +49 40 428116070
+  hoursOmitted: 'Two seasons: 5am–9:30am from April to October, 7am–9:30am from November to March (hamburg-travel.com)'
 tags:
   - "hamburg"
   - "local market"
-quickAnswer: Fischmarkt in Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only, from 5:00 to 9:30 AM, and it is closed the rest of the week. Get there by 7am for a fish roll, a look at the stalls and the brick auction hall, then walk off along the Elbe before the stalls pack up.
+quickAnswer: The Fischmarkt on Hamburg's Altona-St. Pauli waterfront runs on Sunday mornings only. It starts at 5am from April to October and at 7am from November to March, and it always ends at 9:30am. Come by 7am in summer, or right at the start in winter, for a fish roll, a look at the stalls and the brick auction hall, then walk off along the Elbe before the stalls pack up.
 faq:
   - q: When is Hamburg's Fischmarkt open?
-    a: Only on Sundays. It runs from 5:00 to 9:30 AM and is closed Monday to Saturday. In past years the winter start has been later than the summer one, so check the official Hamburg site for this month's hours.
+    a: 'Only on Sundays: 5am to 9:30am from April to October, 7am to 9:30am from November to March. There is no market from Monday to Saturday.'
   - q: How do I get to the Fischmarkt by public transport?
     a: Take the S-Bahn to Reeperbahn or Königstraße and walk about 10 minutes downhill. Or take the U3 to Landungsbrücken and walk 15 minutes west along the Elbe. HADAG ferry line 62 also stops at the Altona (Fischmarkt) pier.
   - q: What should I eat there?
@@ -55,11 +48,12 @@ faq:
     a: Walk east to the Landungsbrücken piers and the Old Elbe Tunnel, or west along the river to Övelgönne's beach. The Reeperbahn is a few minutes uphill.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## Sunday, before the city wakes
 
-At 5am the cobbles below the Elbe slope are already crowded. Two crowds share the quay: people starting their Sunday, and people still finishing Saturday night out on the Reeperbahn a few streets uphill. Hamburg has held a Sunday market here since 1703. The early start comes from that history, when it had to finish before church.
+On a summer Sunday the cobbles below the Elbe slope are already crowded at 5am. Two crowds share the quay: people starting their Sunday, and people still finishing Saturday night out on the Reeperbahn a few streets uphill. Hamburg has held a Sunday market here since 1703. The early start comes from that history, when it had to finish before church.
 
 Stalls run along the riverfront at Fischmarkt 2, on the line between Altona and St. Pauli. Fish is only part of what's on sale. You'll find potted plants, fruit, cheese, sausages and household odds and ends. Container ships slide past on the Elbe behind it all.
 
@@ -82,7 +76,7 @@ Go into the **Fischauktionshalle**, the red-brick fish auction hall from 1896. I
 Early hours and loud sellers: how to keep up.
 
 - **Carry cash.** Plenty of stalls only take notes and coins. Prices are chalked or called out at each stall.
-- **Arrive early.** By the last hour, sellers are packing up their trucks. Around 6–7am you get the full market without the end-of-session rush.
+- **Arrive early.** By the last hour, sellers are packing up their trucks. In summer, around 6–7am you get the full market without the end-of-session rush. In winter, come when it starts at 7am.
 - **Bid on the criers' bags.** When a seller fills a bag and calls out his price, raise your hand. Haggling doesn't work here, but heckling back does.
 - **Eat as you walk.** Fischbrötchen are street food. Locals eat them on the quay wall facing the river.
 - **Watch the water level.** Storm surges on the Elbe sometimes flood the lower market. On stormy weekends, check Hamburg's official announcements before you go.
@@ -90,7 +84,7 @@ Early hours and loud sellers: how to keep up.
 
 ## Getting there and onwards
 
-Plan around a Sunday-only, early-morning slot. Google lists Sunday 5:00–9:30 AM. In past years the winter start has been later than the summer one, so check the official Hamburg site for this month's hours.
+Plan around a Sunday-only, early-morning slot. From April to October the market runs from 5am to 9:30am, from November to March from 7am to 9:30am. It starts two hours later in winter, so there is no need to be there at 5am.
 
 - **S-Bahn:** Reeperbahn or Königstraße stations, each about a 10-minute walk downhill to the water.
 - **U-Bahn:** Landungsbrücken (U3), then a 15-minute walk west along the Elbe promenade.
