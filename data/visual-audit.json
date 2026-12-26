@@ -1468,6 +1468,12 @@
   "reason": "publish gate: Shows Independence Monument column with statue, lit at night",
   "at": "2026-12-26T08:04:32.952Z"
  },
+ "almaty-independence-monument-golden-warrior-monument\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B._%D0%98%D1%8E%D0%BB%D1%8C%2C_2015_%D0%B3%D0%BE%D0%B4%D0%B0.JPG/3840px-%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B._%D0%98%D1%8E%D0%BB%D1%8C%2C_2015_%D0%B3%D0%BE%D0%B4%D0%B0.JPG": {
+  "slug": "almaty-independence-monument-golden-warrior-monument",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the monument upright in daylight instead of a tilted night shot — Shows Independence Monument tower in Almaty plaza setting",
+  "at": "2026-12-26T09:12:21.180Z"
+ },
  "almaty-isu-four-continents-figure-skating-championships-2027\u0001https://upload.wikimedia.org/wikipedia/commons/4/4b/ISU_Four_Continents_Speed_Skating_Championships_2022_Centre_de_glaces_Quebec_14.jpg": {
   "slug": "almaty-isu-four-continents-figure-skating-championships-2027",
   "verdict": "MATCH",

@@ -6,15 +6,13 @@ region: "Almaty"
 category: "attraction"
 pubDate: "2026-12-26T08:04:36.925Z"
 heroImage:
-  url: "https://fastly.4sqi.net/img/general/original/33117483_GFLFMXAi3e0CHvwIs7YbTHGKmPjPwtvRFkER_yCjgEM.jpg"
-  credit: "Photo: Foursquare user content (Independence Monument (Тәуелсіздік монументі))"
-  license: "foursquare"
-  source: "https://foursquare.com/v/50728ceee4b0b212b1eff331"
-  w: 1920
-  h: 1440
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B._%D0%98%D1%8E%D0%BB%D1%8C%2C_2015_%D0%B3%D0%BE%D0%B4%D0%B0.JPG/3840px-%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B._%D0%98%D1%8E%D0%BB%D1%8C%2C_2015_%D0%B3%D0%BE%D0%B4%D0%B0.JPG
+  credit: 'Photo: Меридианец / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B._%D0%98%D1%8E%D0%BB%D1%8C,_2015_%D0%B3%D0%BE%D0%B4%D0%B0.JPG
   focus:
-    x: 40
-    y: 40
+    x: 50
+    'y': 40
 gallery:
   - url: "https://fastly.4sqi.net/img/general/original/4329344_1GDX1zm4iDWV5EsXo1JiFxK50qf2nKphG22astYgkO8.jpg"
     credit: "Photo: Foursquare user content (Independence Monument (Тәуелсіздік монументі))"
