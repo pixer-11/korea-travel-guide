@@ -1,5 +1,5 @@
 ---
-title: "One O Clock Gun: Edinburgh Travel Guide (4.6★)"
+title: 'One O''Clock Gun: Edinburgh Travel Guide (4.6★)'
 description: The One O'Clock Gun is fired from Mills Mount Battery inside Edinburgh Castle, at the top of the Royal Mile in Edinburgh's Old Town, at 1pm every day except Sundays, Good Friday and Christmas Day. 4.6★ (239 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Edinburgh"
@@ -47,6 +47,7 @@ faq:
     a: "The rest of the castle, including the Crown Jewels and the Great Hall. Outside the gates are the Royal Mile, the Camera Obscura, the Scotch Whisky Experience, the Grassmarket and, a little further away, the time ball on Calton Hill."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A cannon that keeps the time

@@ -1,6 +1,6 @@
 ---
 title: "Mount Tapyas Viewdeck: Coron Travel Guide (4.8★)"
-description: "Mount Tapyas Viewdeck sits above Coron Town Proper in Coron, Palawan, reached by a long concrete stairway of roughly 700 steps from the edge of town. 4.8★ (315 reviews). What visitors say, hours, and tips."
+description: Mount Tapyas Viewdeck sits above Coron Town Proper in Coron, Palawan, reached by a concrete stairway of 721 steps from the edge of town. 4.8★ (315 reviews). What visitors say, hours, and tips.
 country: "Philippines"
 region: "Coron"
 category: "attraction"
@@ -62,25 +62,26 @@ place:
 tags:
   - "coron"
   - "night view"
-quickAnswer: "Mount Tapyas Viewdeck sits above Coron Town Proper in Coron, Palawan, reached by a long concrete stairway of roughly 700 steps from the edge of town. Go on a weekday if you can: on weekends the climb is busiest 7am–1pm and 4pm–8pm, the second block covering sunset."
+quickAnswer: 'Mount Tapyas Viewdeck sits above Coron Town Proper in Coron, Palawan, reached by a concrete stairway of 721 steps from the edge of town. Go on a weekday if you can: on weekends the climb is busiest 7am–1pm and 4pm–8pm, the second block covering sunset.'
 faq:
-  - q: "How long does it take to climb Mount Tapyas?"
-    a: "The roughly 700-step stairway takes most people 20 to 40 minutes up, with covered rest stops along the way. Allow one to two hours for the whole visit."
-  - q: "When is the quietest time to visit?"
-    a: "Avoid weekends between 7am–1pm and 4pm–8pm, when the stairs are busiest. A weekday visit misses those weekend peaks. Early morning is also cooler for the climb."
-  - q: "Is Mount Tapyas good for sunset?"
-    a: "Yes. Sunset is the main draw, with the sun setting over the islands of Coron Bay. Arrive well ahead to get a spot at the railing, and bring a light for the walk down."
-  - q: "How do I get to Mount Tapyas from Coron Town?"
-    a: "The stairway starts at the edge of Coron Town Proper. You can walk from most town lodgings or take a tricycle. Drivers know it as Tapyas, and it's usual to agree the fare before you set off."
-  - q: "What else is nearby?"
-    a: "Maquinit Hot Spring is a short tricycle ride away and pairs well with a sunset climb. From the deck you can also see Coron Island, home to Kayangan Lake and Twin Lagoon on the island-hopping tours."
+  - q: How long does it take to climb Mount Tapyas?
+    a: Most people need 20 to 40 minutes for the 721 steps, with benches on the landings along the way. Allow one to two hours for the whole visit.
+  - q: When is the quietest time to visit?
+    a: Avoid weekends between 7am–1pm and 4pm–8pm, when the stairs are busiest. A weekday visit misses those weekend peaks. Early morning is also cooler for the climb.
+  - q: Is Mount Tapyas good for sunset?
+    a: Yes. Sunset is the main draw, with the sun setting over the islands of Coron Bay. Arrive well ahead to get a spot at the railing, and bring a light for the walk down.
+  - q: How do I get to Mount Tapyas from Coron Town?
+    a: The stairway starts at the edge of Coron Town Proper. You can walk from most town lodgings or take a tricycle. Drivers know it as Tapyas, and it's usual to agree the fare before you set off.
+  - q: What else is nearby?
+    a: Maquinit Hot Spring is 25 to 30 minutes away by tricycle and pairs well with a sunset climb. From the deck you can also see Coron Island, home to Kayangan Lake and Twin Lagoon on the island-hopping tours.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## Seven hundred steps above the rooftops
 
-The stairway starts at the edge of Coron Town Proper and keeps climbing. It is concrete, numbered in places, with railings and covered rest stops where people catch their breath and look back. Count on 20 to 40 minutes up, depending on your knees and the heat.
+The stairway starts at the edge of Coron Town Proper and keeps climbing. It is concrete, with railings and with benches on the landings, where people catch their breath and look back. Count on 20 to 40 minutes up, depending on your knees and the heat.
 
 At the top a large white cross stands over a paved deck. From there the town spreads out below:
 
@@ -93,7 +94,7 @@ It is the one place on land where Coron's whole layout makes sense at a glance.
 
 ## Picking your hour on the hill
 
-The deck is open around the clock. There is no gate, just the hillside and the stairs.
+The deck is open around the clock. There is no gate and no entrance fee, just the hillside and the stairs.
 
 On weekends, try not to start between 7am and 1pm or between 4pm and 8pm. Those are the busiest blocks, and the narrow upper stairs back up when groups stop for photos. Weekdays spare you that weekend crush entirely.
 
@@ -114,6 +115,6 @@ The cross is a religious marker, so keep it to photos rather than climbing on it
 
 Tapyas makes a short outing, about one to two hours including the climb. That leaves room for the rest of the day.
 
-The classic pairing is sunset here, then a soak at Maquinit Hot Spring, a saltwater spring on the edge of the bay a short tricycle ride out of town. Dinner back in town along the main road finishes the evening.
+The classic pairing is sunset here, then a soak at Maquinit Hot Spring, a saltwater spring on the edge of the bay, 25 to 30 minutes out of town by tricycle. Dinner back in town along the main road finishes the evening.
 
 It also works the day before an island-hopping tour. From the deck you can pick out Coron Island, where boats head for Kayangan Lake and Twin Lagoon, and get a sense of the bay before you're out on it. Compared with those boat trips, the hill stays a quieter, self-guided climb with no tour schedule to follow.

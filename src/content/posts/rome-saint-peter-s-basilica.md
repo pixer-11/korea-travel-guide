@@ -1,5 +1,5 @@
 ---
-title: 'Saint Peter s Basilica: Rome Travel Guide (4.8★)'
+title: 'Saint Peter''s Basilica: Rome Travel Guide (4.8★)'
 description: >-
   Go right at 7am when the doors open, or after 5pm — the basilica keeps the
   same 7:00 AM–7:10 PM hours daily, and the crush of tour groups builds fast
@@ -99,7 +99,7 @@ faq:
       visitors, regardless of weather or how far you've traveled to get there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-26'
 ---
 
 You come up Via della Conciliazione and the basilica just keeps getting bigger, which is the point, Bernini built this axis so the whole city funnels your eye straight toward Michelangelo's dome. Cross into Piazza San Pietro and the colonnades wrap around you like arms, four rows of Doric columns holding up a parade of saints against the sky.

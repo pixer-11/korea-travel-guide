@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ho-chi-minh-city-hai-s-restaurant
-srcHash: '94ebdd1016b0'
+srcHash: '979dc3cc4553'
 title: 海氏餐厅（Hai's Restaurant）：胡志明市美食指南
 description: 海氏餐厅是一家历史悠久、深受外籍人士和游客喜爱的越南餐厅，位于第一郡（District 1）滨城坊（Bến Thành）李自重街257号（257 Lý Tự Trọng），从滨城市场（Ben Thanh Market）步行即可到达。
 quickAnswer: 海氏餐厅是一家历史悠久、深受外籍人士和游客喜爱的越南餐厅，位于第一郡滨城坊李自重街257号，从滨城市场步行不远即到。这里以家常美味的越南经典菜肴闻名，春卷、河粉、砂锅菜、海鲜一应俱全，用餐环境是轻松惬意的庭院风格，数千条点评中评分几近满分，口碑一直很稳定。建议选在傍晚早些时候（6点到7点）用餐以避开人流高峰，周末前往最好提前订位。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-one-o-clock-gun
-srcHash: 'd9b21ce300e5'
+srcHash: '89ee99c12a1e'
 title: 'El cañonazo de la una (One O''Clock Gun): guía de viaje de Edimburgo (4.6★)'
 description: 'Desde la batería de Mills Mount, dentro del castillo de Edimburgo y en lo alto de la Royal Mile, en el casco antiguo, se dispara el One O''Clock Gun a la 1 de la tarde todos los días salvo los domingos, el Viernes Santo y el día de Navidad. 4.6★ (239 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Todos los días a la 1 de la tarde, salvo los domingos, el Viernes Santo y el día de Navidad, se dispara el One O'Clock Gun desde la batería de Mills Mount (Mills Mount Battery). Está dentro del castillo de Edimburgo, en lo alto de la Royal Mile, en pleno casco antiguo (Old Town). Para presenciar el disparo hay que estar dentro del castillo con entrada, y como el muro de la batería se llena antes de la una, conviene llegar con antelación. Si solo quiere oírlo, puede hacerlo gratis desde los jardines de Princes Street, al pie de la roca.

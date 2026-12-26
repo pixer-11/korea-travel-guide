@@ -1,5 +1,5 @@
 ---
-title: 'Galleria dell Accademia di Firenze: Florence Travel Guide'
+title: 'Galleria dell''Accademia di Firenze: Florence Travel Guide'
 description: The Accademia's main draw is Michelangelo's David, standing at the end of a long gallery lined with his unfinished "Prisoners" statues. The whole visit takes about 60–90 minutes. 4.6★ (59,470 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Florence
@@ -70,7 +70,7 @@ faq:
     a: Piazza San Marco and the Museo di San Marco (Fra Angelico frescoes) are a few minutes' walk away, and the Duomo is about eight minutes on foot down Via Ricasoli.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 

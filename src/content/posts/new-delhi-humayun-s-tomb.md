@@ -1,5 +1,5 @@
 ---
-title: 'Humayun s Tomb: New Delhi Travel Guide'
+title: 'Humayun''s Tomb: New Delhi Travel Guide'
 description: >-
   Humayun's Tomb is one of Delhi's great Mughal monuments — the red-sandstone
   forerunner to the Taj Mahal, set in a walled Persian-style garden off Mathura
@@ -57,7 +57,7 @@ faq:
     a: It's not essential but booking online ahead saves time queuing at the counter, especially given how busy the site gets.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-26'
 ---
 
 ## Why go

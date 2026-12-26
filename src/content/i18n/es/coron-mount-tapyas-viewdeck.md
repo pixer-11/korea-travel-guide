@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: coron-mount-tapyas-viewdeck
-srcHash: '0f480aff0718'
+srcHash: '1f7284aa50fa'
 title: 'Mirador del monte Tapyas: guía de viaje de Coron (4.8★)'
-description: Sobre el centro de Coron (Coron Town Proper), en Palawan, se alza el mirador del monte Tapyas, al que se sube por una larga escalinata de hormigón de unos 700 escalones que arranca en las afueras del pueblo. 4.8★ (315 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: 'Sobre el centro de Coron (Coron Town Proper), en Palawan, se alza el mirador del monte Tapyas, al que se sube por una larga escalinata de hormigón de unos 700 escalones que arranca en las afueras del pueblo. Si puede, vaya entre semana: los fines de semana, las horas de mayor afluencia son de 7am a 1pm y de 4pm a 8pm, y en esta segunda franja cae la puesta de sol.'
+description: Sobre el centro de Coron (Coron Town Proper), en Palawan, se alza el mirador del monte Tapyas, al que se sube por una escalinata de hormigón de 721 escalones que arranca en las afueras del pueblo. 4.8★ (315 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: 'Sobre el centro de Coron (Coron Town Proper), en Palawan, se alza el mirador del monte Tapyas, al que se sube por una escalinata de hormigón de 721 escalones que arranca en las afueras del pueblo. Si puede, vaya entre semana: los fines de semana, las horas de mayor afluencia son de 7am a 1pm y de 4pm a 8pm, y en esta segunda franja cae la puesta de sol.'
 faq:
   - q: ¿Cuánto se tarda en subir al monte Tapyas?
-    a: La mayoría de la gente tarda entre 20 y 40 minutos en subir los aproximadamente 700 escalones, y por el camino hay zonas de descanso techadas. Para la visita completa conviene reservar entre una y dos horas.
+    a: La mayoría de la gente tarda entre 20 y 40 minutos en subir los 721 escalones, y en los rellanos del camino hay bancos. Para la visita completa conviene reservar entre una y dos horas.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Evite los fines de semana de 7am a 1pm y de 4pm a 8pm, que es cuando más gente hay en la escalera. Si va entre semana, se ahorrará esas horas punta. A primera hora de la mañana, además, la subida resulta más fresca.
   - q: ¿Merece la pena el monte Tapyas al atardecer?
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cómo se llega al monte Tapyas desde el pueblo de Coron?
     a: La escalinata arranca en las afueras de Coron Town Proper. Desde la mayoría de los alojamientos del pueblo se puede ir a pie o en triciclo. Los conductores lo conocen como Tapyas y lo habitual es pactar el precio antes de salir.
   - q: ¿Qué más hay cerca?
-    a: Las aguas termales de Maquinit quedan a un breve trayecto en triciclo y combinan muy bien con la subida al atardecer. Desde el mirador también se divisa la isla de Coron, donde se encuentran el lago Kayangan y la Twin Lagoon, que forman parte de las excursiones por las islas.
+    a: Las aguas termales de Maquinit quedan a entre 25 y 30 minutos en triciclo y combinan muy bien con la subida al atardecer. Desde el mirador también se divisa la isla de Coron, donde se encuentran el lago Kayangan y la Twin Lagoon, que forman parte de las excursiones por las islas.
 ---
 
 ## Setecientos escalones por encima de los tejados
 
-Desde las afueras de Coron Town Proper, la escalinata sube y sube sin tregua. Es de hormigón y en algunos tramos tiene los escalones numerados. Cuenta con barandillas y con zonas de descanso techadas donde la gente se para a recuperar el aliento y a contemplar lo que ha dejado atrás. Calcule entre 20 y 40 minutos de subida, según el estado de sus rodillas y el calor que haga.
+Desde las afueras de Coron Town Proper, la escalinata sube y sube sin tregua. Es de hormigón, con barandillas y con bancos en los rellanos, donde la gente se para a recuperar el aliento y a contemplar lo que ha dejado atrás. Calcule entre 20 y 40 minutos de subida, según el estado de sus rodillas y el calor que haga.
 
 En la cima, una gran cruz blanca preside una explanada pavimentada. A sus pies se extiende el pueblo:
 
@@ -33,7 +33,7 @@ En ningún otro punto de tierra firme se entiende de un solo vistazo cómo está
 
 ## Cómo elegir la hora de subida
 
-El mirador está abierto a todas horas. No hay ninguna puerta: solo la ladera y la escalera.
+El mirador está abierto a todas horas. No hay puerta ni se cobra entrada: solo la ladera y la escalera.
 
 Los fines de semana, procure no empezar la subida entre las 7am y la 1pm ni entre las 4pm y las 8pm. Son las franjas de más afluencia, y en el tramo superior, que es estrecho, se forman atascos cuando los grupos se detienen a hacer fotos. Entre semana se librará por completo de esas aglomeraciones.
 
@@ -54,6 +54,6 @@ La cruz es un símbolo religioso: hágale fotos, pero no se suba a ella. Algunos
 
 Tapyas es una excursión corta: entre una y dos horas, subida incluida. Queda, por tanto, tiempo de sobra para el resto del día.
 
-La combinación clásica consiste en ver aquí la puesta de sol y darse después un baño en las aguas termales de Maquinit, un manantial de agua salada situado a orillas de la bahía, a un breve trayecto en triciclo desde el pueblo. Para cerrar la jornada, nada mejor que cenar de vuelta en el pueblo, en la calle principal.
+La combinación clásica consiste en ver aquí la puesta de sol y darse después un baño en las aguas termales de Maquinit, un manantial de agua salada situado a orillas de la bahía, a entre 25 y 30 minutos en triciclo desde el pueblo. Para cerrar la jornada, nada mejor que cenar de vuelta en el pueblo, en la calle principal.
 
 También es un buen plan para la víspera de una excursión por las islas. Desde el mirador se distingue la isla de Coron, adonde se dirigen los barcos que van al lago Kayangan y a la Twin Lagoon, y así uno se hace una idea de la bahía antes de navegarla. A diferencia de esas salidas en barco, la subida al monte es más tranquila, se hace por libre y no obliga a ceñirse al horario de ningún tour.

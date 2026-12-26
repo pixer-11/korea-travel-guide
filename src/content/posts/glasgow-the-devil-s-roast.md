@@ -1,6 +1,6 @@
 ---
-title: "The Devil s Roast: Glasgow Travel Guide (4.3★)"
-description: "The Devil’s Roast is a budget-friendly coffee shop at 42 Renfield St in Glasgow city centre, a street over from Buchanan Street and an easy walk from Central and Queen Street stations. 4.3★ (250 reviews). What visitors say, hours, and tips."
+title: 'The Devil''s Roast: Glasgow Travel Guide (4.3★)'
+description: The Devil’s Roast is a budget-friendly coffee shop at 42 Renfield St in Glasgow city centre, two streets over from Buchanan Street and an easy walk from Central and Queen Street stations. 4.3★ (250 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Glasgow"
 category: "trendy"
@@ -57,41 +57,44 @@ place:
 tags:
   - "glasgow"
   - "concept cafe"
-quickAnswer: "The Devil’s Roast is a budget-friendly coffee shop at 42 Renfield St in Glasgow city centre, a street over from Buchanan Street and an easy walk from Central and Queen Street stations. It opens at 8am every day and closes at 4pm, except Saturdays when it shuts at 2pm. Come between 8am and 10am on a weekday, or 8am–9am at the weekend, to have the place mostly to yourself."
+quickAnswer: The Devil’s Roast is a budget-friendly coffee shop at 42 Renfield St in Glasgow city centre, two streets over from Buchanan Street and an easy walk from Central and Queen Street stations. It opens at 8am every day and closes at 4pm, except Saturdays when it shuts at 2pm. In the evening the same room is a cocktail bar, Devil of Brooklyn. Come between 8am and 10am on a weekday, or 8am–9am at the weekend, to have the place mostly to yourself.
 faq:
-  - q: "Where is The Devil’s Roast in Glasgow?"
-    a: "It's at 42 Renfield St, Glasgow G2 1NF, in the city-centre grid one block from Buchanan Street. Glasgow Central and Queen Street stations are both within walking distance."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's calmest between 8am and 10am. At weekends the quiet window is 8am–9am. Avoid 10am–3pm on Saturdays and Sundays, its busiest stretch."
-  - q: "What are the opening hours?"
-    a: "It opens at 8am every day. It closes at 4pm Monday to Friday and on Sundays, and at 2pm on Saturdays."
-  - q: "Is it expensive?"
-    a: "No, it's budget-friendly for central Glasgow. Current prices are shown at the counter."
-  - q: "What can I see nearby?"
-    a: "Buchanan Street, the Gallery of Modern Art in Royal Exchange Square, George Square, Merchant City and Sauchiehall Street are all a short walk away."
+  - q: Where is The Devil’s Roast in Glasgow?
+    a: It's at 42 Renfield St, Glasgow G2 1NF, in the city-centre grid, two blocks from Buchanan Street. Glasgow Central and Queen Street stations are both within walking distance.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's calmest between 8am and 10am. At weekends the quiet window is 8am–9am. It's busiest from 10am until the 2pm close on Saturdays, and from 10am to 3pm on Sundays.
+  - q: What are the opening hours?
+    a: It opens at 8am every day. It closes at 4pm Monday to Friday and on Sundays, and at 2pm on Saturdays.
+  - q: Is it expensive?
+    a: No, it's budget-friendly for central Glasgow. Current prices are shown at the counter.
+  - q: What can I see nearby?
+    a: Buchanan Street, the Gallery of Modern Art in Royal Exchange Square, George Square, Merchant City and Sauchiehall Street are all a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## Coffee on the commuter grid
 
 Renfield Street never really stops moving. Buses pull in and out along it all day, and the pavements carry office workers between the city's stations and its sandstone office blocks.
 
-The Devil’s Roast sits at number 42, in the middle of Glasgow's straight-ruled city-centre grid. It's a coffee shop, budget-friendly and consistently well rated. It's still small enough to stay off most visitors' radar, even with Buchanan Street's shopping crowds one block away.
+The Devil’s Roast sits at number 42, in the middle of Glasgow's straight-ruled city-centre grid. It's a speciality coffee bar with local beans and small-batch pastries, budget-friendly and well rated. The doorway is a discreet one, so most visitors walk past it, even with Buchanan Street's shopping crowds two blocks away.
 
-That gap is the point. Buchanan Street pulls the visitors. Renfield Street is the working road that runs alongside it. A cup here puts you among people heading to work, not people heading to the shops.
+That gap is the point. Buchanan Street pulls the visitors. Renfield Street is the working road that runs parallel to it. A cup here puts you among people heading to work, not people heading to the shops.
 
 ## Why it earns a detour
 
-Most visitors to central Glasgow end up in chain cafés on the main shopping streets, because those are the ones they see first. An independent coffee shop on the parallel street is the simple alternative. It costs you a minute's extra walk.
+Most visitors to central Glasgow end up in chain cafés on the main shopping streets, because those are the ones they see first. An independent coffee shop two streets over is the simple alternative. It costs you a few minutes' extra walk.
 
 It's also useful because of where it is. You're within walking distance of both mainline stations, George Square and the Gallery of Modern Art. Arriving early for a train, or killing time before the shops open, are exactly what it suits.
 
 The prices sit at the low end. That matters in a city centre where a second coffee can quietly double what you spend on the morning.
 
+The room also has a second life. In the evening it turns into Devil of Brooklyn, a candlelit cocktail bar with table service. That's why your morning coffee comes among polished wood and plush corners.
+
 ## Ordering at the counter
 
-Glasgow coffee shops work the British way, and this one is no different. You order and pay at the counter, then wait for your drink or take a seat. Nobody comes to your table to take an order.
+Most Glasgow coffee shops work the British way. You order and pay at the counter, then wait for your drink or take a seat.
 
 A few habits that help:
 
@@ -108,17 +111,17 @@ The doors open at 8am every day. Monday to Friday and on Sundays it closes at 4p
 
 On weekdays it's calmest between 8am and 10am. That's when you're most likely to find a seat and get your order quickly. At the weekend the quiet stretch is shorter, from 8am to 9am.
 
-Try not to turn up between 10am and 3pm on a Saturday or Sunday. That's when weekend shoppers fill the city centre and a small coffee shop gets crowded.
+At the weekend the crowd starts at 10am, when shoppers fill the city centre. It lasts until the 2pm close on Saturdays and until about 3pm on Sundays.
 
-With a 4pm close at best, this is a morning and lunchtime stop, never an afternoon one. If you want coffee after a day at the galleries, plan it for before you go in, not after.
+With a 4pm close at best, this is a stop for the morning or the early afternoon. If you want coffee after a day at the galleries, plan it for before you go in, not after.
 
 ## Walking out from Renfield Street
 
 The street is a good starting point for a few hours on foot. Everything below is in the compact city-centre grid, and you can reach it without a bus.
 
-- **Buchanan Street:** the pedestrianised shopping spine one block over, with buskers most days and big-name stores at both ends.
+- **Buchanan Street:** the pedestrianised shopping spine two blocks over, with buskers most days and big-name stores at both ends.
 - **Gallery of Modern Art (GoMA):** in Royal Exchange Square, with the Duke of Wellington statue outside, usually wearing a traffic cone on its head.
-- **George Square:** the city's main civic square, flanked by the City Chambers and lined with statues.
+- **George Square:** the city's main civic square, in front of the City Chambers, given a new look by a rebuild that began in 2025.
 - **Merchant City:** the older quarter to the east, with warehouses turned into bars, restaurants and boutiques.
 - **Sauchiehall Street:** Glasgow's long shopping and nightlife street, which Renfield Street crosses further up.
 
@@ -134,6 +137,6 @@ Glasgow's rain is famous, and the city-centre walk is short enough that a hood w
 
 ## Before you go
 
-The Devil’s Roast is a coffee shop, and you should treat it as one. It isn't a place for a long lunch. Expect to order at the counter, drink your coffee and get back out onto the street.
+By day this is a place for coffee, tea or an iced matcha with a cake or a pastry. If you want a drink in the evening instead, look up the bar under its own name, Devil of Brooklyn.
 
 If you're travelling with a group or on a weekend, go early. The 8am–9am weekend window is the one to aim for. After 10am you'll be sharing the counter with everyone else who had the same idea.

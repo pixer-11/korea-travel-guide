@@ -1,5 +1,5 @@
 ---
-title: 'People s Park: Davao Travel Guide'
+title: 'People''s Park: Davao Travel Guide'
 description: >-
   People's Park is a 4.39-hectare green space in Poblacion District, right in
   downtown Davao City on J. Palma Gil St, best visited right after opening at
@@ -69,7 +69,7 @@ faq:
     a: San Pedro Cathedral and Rizal Park are both within a 10-minute walk, making it easy to combine People's Park with a broader downtown Davao stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-26'
 ---
 The gate itself tells you what kind of park this is: tall, deliberately grand, flanked by tropical planting that makes the downtown traffic on J. Palma Gil Street feel like it belongs to another city entirely. Step through and the noise drops away almost immediately, replaced by the click of cicadas and the splash coming from the central fountain area.
 

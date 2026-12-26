@@ -1,5 +1,5 @@
 ---
-title: 'Hai s Restaurant: Where to Eat in Ho Chi Minh City'
+title: 'Hai''s Restaurant: Where to Eat in Ho Chi Minh City'
 description: >-
   Hai's Restaurant is a long-running, expat-and-tourist-favorite Vietnamese
   restaurant at 257 Lý Tự Trọng in District 1's Bến Thành ward, a short walk
@@ -101,7 +101,7 @@ faq:
       making it easy to build a half-day itinerary around the meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-26'
 ---
 
 ## Why Hai's Restaurant Stands Out

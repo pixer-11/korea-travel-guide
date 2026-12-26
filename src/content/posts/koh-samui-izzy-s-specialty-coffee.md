@@ -1,5 +1,5 @@
 ---
-title: 'Izzy s Specialty Coffee: Koh Samui Travel Guide'
+title: 'Izzy''s Specialty Coffee: Koh Samui Travel Guide'
 description: 'Izzy''s Specialty Coffee is a standalone, air-conditioned café with floor-to-ceiling glass a two-minute walk from Fisherman''s Village in Bo Put, on Koh Samui''s north coast. Go before 10am for a seat and order what they are built around: espresso drinks, from a ristretto-based flat white to their Latte Cloud.'
 country: Thailand
 region: Koh Samui
@@ -62,7 +62,7 @@ faq:
   - q: What else can I combine with a visit?
     a: Bo Put Pier for sunrise views, the Fisherman's Village Walking Street shops and seafood restaurants, and Big Buddha Temple (Wat Phra Yai), about 10 minutes away by car.
 aiGenerated: true
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-26'
 ---
 
 ## Why Izzy's Stands Out

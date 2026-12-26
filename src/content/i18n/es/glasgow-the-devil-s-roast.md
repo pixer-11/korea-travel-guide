@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: glasgow-the-devil-s-roast
-srcHash: '468476c09f72'
+srcHash: 'a36781616a9a'
 title: 'The Devil’s Roast: guía de viaje de Glasgow (4.3★)'
-description: En el 42 de Renfield St, en pleno centro de Glasgow, The Devil’s Roast es una cafetería económica situada a una calle de Buchanan Street y a un corto paseo de las estaciones Central y Queen Street. 4.3★ (250 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En el 42 de Renfield St, en pleno centro de Glasgow, The Devil’s Roast es una cafetería económica situada a una calle de Buchanan Street y a un corto paseo de las estaciones Central y Queen Street. Abre todos los días a las 8am y cierra a las 4pm, salvo los sábados, cuando baja la persiana a las 2pm. Si quiere disfrutar del local casi en exclusiva, vaya entre las 8am y las 10am un día laborable, o entre las 8am–9am el fin de semana.
+description: En el 42 de Renfield St, en pleno centro de Glasgow, The Devil’s Roast es una cafetería económica situada a dos calles de Buchanan Street y a un corto paseo de las estaciones Central y Queen Street. 4.3★ (250 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: En el 42 de Renfield St, en pleno centro de Glasgow, The Devil’s Roast es una cafetería económica situada a dos calles de Buchanan Street y a un corto paseo de las estaciones Central y Queen Street. Abre todos los días a las 8am y cierra a las 4pm, salvo los sábados, cuando baja la persiana a las 2pm. Por la noche, el mismo local es una coctelería, Devil of Brooklyn. Si quiere disfrutar del local casi en exclusiva, vaya entre las 8am y las 10am un día laborable, o entre las 8am–9am el fin de semana.
 faq:
   - q: ¿Dónde se encuentra The Devil’s Roast en Glasgow?
-    a: En el 42 de Renfield St, Glasgow G2 1NF, dentro de la cuadrícula del centro y a una manzana de Buchanan Street. Tanto la estación de Glasgow Central como la de Queen Street quedan a poca distancia a pie.
+    a: En el 42 de Renfield St, Glasgow G2 1NF, dentro de la cuadrícula del centro y a dos manzanas de Buchanan Street. Tanto la estación de Glasgow Central como la de Queen Street quedan a poca distancia a pie.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana, la calma reina de las 8am a las 10am. El fin de semana, la franja tranquila va de las 8am–9am. Conviene evitar los sábados y domingos de 10am a 3pm, que son sus horas de mayor afluencia.
+    a: Entre semana, la calma reina de las 8am a las 10am. El fin de semana, la franja tranquila va de las 8am–9am. Las horas de mayor afluencia son los sábados desde las 10am hasta el cierre de las 2pm, y los domingos de 10am a 3pm.
   - q: ¿Cuál es el horario?
     a: Abre todos los días a las 8am. De lunes a viernes y los domingos cierra a las 4pm; los sábados, a las 2pm.
   - q: ¿Es cara?
@@ -22,21 +22,23 @@ faq:
 
 En Renfield Street el movimiento apenas se detiene. Durante todo el día los autobuses paran y arrancan a lo largo de la calle, y por sus aceras circulan los oficinistas que van y vienen entre las estaciones de la ciudad y los edificios de oficinas de piedra arenisca.
 
-En el número 42, en mitad de la cuadrícula rectilínea del centro de Glasgow, se encuentra The Devil’s Roast. Se trata de una cafetería económica que recibe valoraciones buenas de forma constante. Aun así, su tamaño reducido la mantiene fuera del radar de la mayoría de los visitantes, pese a que el gentío que llena las tiendas de Buchanan Street queda a solo una manzana.
+En el número 42, en mitad de la cuadrícula rectilínea del centro de Glasgow, se encuentra The Devil’s Roast. Es una cafetería de especialidad con granos locales y bollería hecha en pequeñas tandas, económica y bien valorada. La entrada es discreta, así que la mayoría de los visitantes pasa de largo, pese a que el gentío que llena las tiendas de Buchanan Street queda a solo dos manzanas.
 
 Precisamente ahí está la gracia. Los visitantes acuden en masa a Buchanan Street, mientras que Renfield Street, paralela a ella, es la calle donde se trabaja. Tomarse un café aquí significa compartir barra con quienes van a su puesto, no con quienes van de compras.
 
 ## Por qué merece el desvío
 
-Quien visita el centro de Glasgow suele acabar en alguna cafetería de cadena de las grandes calles comerciales, sencillamente porque son las primeras que ve. La alternativa es fácil: una cafetería independiente en la calle paralela, a cambio de apenas un minuto más de paseo.
+Quien visita el centro de Glasgow suele acabar en alguna cafetería de cadena de las grandes calles comerciales, sencillamente porque son las primeras que ve. La alternativa es fácil: una cafetería independiente a dos calles, a cambio de unos pocos minutos más de paseo.
 
 Su ubicación es otra ventaja. Desde aquí se llega a pie tanto a las dos grandes estaciones de tren como a George Square y a la Gallery of Modern Art. Es justo el sitio que conviene cuando se llega con antelación para coger un tren o se quiere hacer tiempo hasta que abran las tiendas.
 
 Los precios están en la franja baja, algo nada desdeñable en un centro urbano donde un segundo café puede duplicar sin que uno se dé cuenta lo que gasta por la mañana.
 
+El local tiene además una segunda vida. Por la noche se convierte en Devil of Brooklyn, una coctelería a la luz de las velas con servicio en mesa. De ahí que el café de la mañana se tome entre madera pulida y rincones mullidos.
+
 ## Cómo pedir en la barra
 
-Las cafeterías de Glasgow funcionan al estilo británico, y esta no es una excepción. Se pide y se paga en la barra; después se espera la bebida o se busca mesa. Nadie acude a la mesa a tomar nota.
+La mayoría de las cafeterías de Glasgow funciona al estilo británico. Se pide y se paga en la barra; después se espera la bebida o se busca mesa.
 
 Algunas costumbres útiles:
 
@@ -53,17 +55,17 @@ Abre todos los días a las 8am. De lunes a viernes y los domingos cierra a las 4
 
 Entre semana, el momento más tranquilo va de las 8am a las 10am: es cuando resulta más fácil encontrar asiento y recibir el pedido enseguida. El fin de semana esa franja de calma se reduce, de las 8am a las 9am.
 
-Procure no presentarse entre las 10am y las 3pm un sábado o un domingo. A esas horas el centro se llena de gente de compras y una cafetería tan pequeña se abarrota.
+El fin de semana el gentío empieza a las 10am, cuando el centro se llena de gente de compras. Dura hasta el cierre de las 2pm los sábados y hasta cerca de las 3pm los domingos.
 
-Como en el mejor de los casos cierra a las 4pm, es una parada para la mañana o la hora de comer, nunca para la tarde. Si le apetece un café después de pasar el día en museos, planifíquelo para antes de entrar, no para la salida.
+Como en el mejor de los casos cierra a las 4pm, es una parada para la mañana o las primeras horas de la tarde. Si le apetece un café después de pasar el día en museos, planifíquelo para antes de entrar, no para la salida.
 
 ## Paseos desde Renfield Street
 
 La calle es un buen punto de partida para recorrer la ciudad a pie durante unas horas. Todo lo que figura a continuación se encuentra en la compacta cuadrícula del centro, sin necesidad de tomar el autobús.
 
-- **Buchanan Street:** a una manzana se extiende esta columna vertebral comercial y peatonal, con músicos callejeros casi a diario y grandes marcas en ambos extremos.
+- **Buchanan Street:** a dos manzanas se extiende esta columna vertebral comercial y peatonal, con músicos callejeros casi a diario y grandes marcas en ambos extremos.
 - **Gallery of Modern Art (GoMA):** ocupa Royal Exchange Square; ante su fachada se alza la estatua del duque de Wellington, que suele lucir un cono de tráfico en la cabeza.
-- **George Square:** la principal plaza cívica de la ciudad, presidida por el ayuntamiento (City Chambers) y rodeada de estatuas.
+- **George Square:** la principal plaza cívica de la ciudad, presidida por el ayuntamiento (City Chambers) y renovada con unas obras que empezaron en 2025.
 - **Merchant City:** al este queda este barrio más antiguo, cuyos almacenes se han reconvertido en bares, restaurantes y boutiques.
 - **Sauchiehall Street:** la larga calle de tiendas y vida nocturna de Glasgow, con la que Renfield Street se cruza más arriba.
 
@@ -79,6 +81,6 @@ La lluvia de Glasgow tiene fama, pero el trayecto por el centro es tan corto que
 
 ## Antes de ir
 
-The Devil’s Roast es una cafetería y conviene tomarla como tal: no es lugar para una comida larga. Cuente con pedir en la barra, tomarse el café y volver a la calle.
+De día es un sitio para tomar café, té o un matcha frío con una tarta o algo de bollería. Si lo que busca es una copa por la noche, el bar figura con su propio nombre, Devil of Brooklyn.
 
 Si viaja en grupo o va en fin de semana, madrugue. La franja que debe buscar es la de las 8am–9am del fin de semana, porque a partir de las 10am compartirá la barra con todos los que hayan tenido la misma idea.

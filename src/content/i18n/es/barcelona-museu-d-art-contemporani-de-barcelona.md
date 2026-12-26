@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-museu-d-art-contemporani-de-barcelona
-srcHash: 'e713a14a545e'
+srcHash: 'ee4860051d98'
 title: 'Museu d''Art Contemporani de Barcelona: guía de viaje (4.2★)'
 description: 'En la plaça dels Àngels, en pleno Raval, se alza el MACBA, un inconfundible buque blanco firmado por Richard Meier que reúne arte catalán e internacional desde los años cuarenta. 4.2★ (15,458 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la plaça dels Àngels, en pleno Raval, se alza el MACBA, un inconfundible buque blanco firmado por Richard Meier que reúne arte catalán e internacional desde los años cuarenta. Las salas están más vacías entre semana de 10am a 11am, y conviene reservar unas dos horas para la visita. Cierra los martes y los domingos baja la persiana antes (a las 3pm), así que consulte el calendario antes de salir.
