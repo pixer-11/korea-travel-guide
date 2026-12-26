@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-independence-monument-golden-warrior-monument
-srcHash: '5b098a57009e'
+srcHash: '10cec025a3dc'
 title: 'Monumento a la Independencia (Monumento del Guerrero Dorado): guía de viaje de Almaty'
 description: En plena Plaza de la República, sobre la calle Satpaev del centro de Almaty, se alza el Monumento a la Independencia (Monumento del Guerrero Dorado), al que puede acercarse a cualquier hora. 4.6★ (2,807 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En plena Plaza de la República, sobre la calle Satpaev del centro de Almaty, se alza el Monumento a la Independencia (Monumento del Guerrero Dorado), al que puede acercarse a cualquier hora. Si va en fin de semana, encontrará la plaza casi vacía entre las 7am y las 11am; conviene evitar la franja de 1pm–5pm, la de mayor afluencia. Con media hora le basta para ver la columna, los relieves de la base y la perspectiva de la plaza.
@@ -30,7 +30,7 @@ No se conforme con fotografiar la columna desde la calzada, porque los detalles 
 
 - **Los relieves de bronce** que rodean el pedestal narran la historia de Kazajistán desde la estepa hasta la independencia.
 - **Las figuras situadas al pie** de la columna están dispuestas a su alrededor, de modo que invitan a dar la vuelta completa.
-- **El gran eje de la plaza**, trazado para los desfiles, conduce hasta el edificio de la administración municipal.
+- **La propia plaza**, renovada en 2026: pavimento nuevo, más de 200 árboles de gran porte, bancos, ocho estanques ornamentales y las antiguas fuentes restauradas.
 - **El telón de fondo montañoso**: en los días despejados, la cresta nevada asoma tras la figura dorada y compone la foto clásica.
 
 Calcule entre 20 y 40 minutos. A poca distancia a pie se encuentra el Museo Central Estatal de Kazajistán, cuyas colecciones sobre los hallazgos sakas ayudan a entender mejor al guerrero de oro.
@@ -43,11 +43,11 @@ Procure no llegar entre la 1pm y las 5pm un sábado o un domingo: a esas horas l
 
 ## Fotografiar entre cortejos nupciales
 
-La plaza funciona como un gran salón cívico al aire libre. Tenga en cuenta lo siguiente:
+La plaza funciona como un gran salón cívico al aire libre. La reforma de 2026 le añadió zonas de juego, carriles bici y dos anfiteatros. Tenga en cuenta lo siguiente:
 
 - **Cortejos nupciales**: es habitual que los novios y sus invitados se detengan a hacerse fotos en monumentos como este, sobre todo los fines de semana. Déjeles espacio y espere a que terminen.
 - **Días festivos**: atraen multitudes y montajes escénicos. El Día de la Independencia, el 16 de diciembre, y el Nauryz, a finales de marzo, la plaza acoge actos oficiales y pueden vallarse algunas zonas.
-- **Cómo llegar**: la mayoría de los visitantes acude en taxi. Para moverse por Almaty lo habitual es recurrir a aplicaciones como Yandex Go, y los conductores conocen la plaza por su nombre en kazajo, Respublika alany.
+- **Cómo llegar**: la mayoría de los visitantes acude en taxi. Para moverse por Almaty lo habitual es recurrir a aplicaciones como Yandex Go, y los conductores conocen la plaza por su nombre en kazajo, Respublika alany. En la calle Satpaev hay además una parada de autobús nueva.
 - **Comportamiento**: al tratarse de un memorial de Estado, no está bien visto subirse al pedestal ni a las figuras. En las grandes fechas, la policía patrulla la zona.
 
 En diciembre de 1986, la plaza fue también escenario de las protestas de Jeltoqsan, que los vecinos de más edad de Almaty aún recuerdan. Por eso el lugar pide detenerse con calma ante los relieves, más que hacerse un selfi rápido y marcharse.

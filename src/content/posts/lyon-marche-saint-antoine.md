@@ -1,6 +1,6 @@
 ---
 title: 'Marché Saint-Antoine: Lyon Travel Guide (4.6★)'
-description: Marché Saint-Antoine is the open-air riverside market that runs along the Quai des Célestins in Lyon's Presqu'île, a working food market rather than. 4.6★ (335 reviews). What visitors say, hours, and tips.
+description: Marché Saint-Antoine is the open-air riverside market that runs along the Quai des Célestins in Lyon's Presqu'île, a working food market rather than a tourist attraction. 4.6★ (335 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: hidden-gem
@@ -54,7 +54,7 @@ faq:
     a: Carry some cash and small change. Several smaller producer stalls are cash-preferred, especially at opening, though larger stalls often take cards.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-26'
 ---
 ## Why go
 

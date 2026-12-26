@@ -1,6 +1,6 @@
 ---
 title: "Salta-Mirador: Travel Guide"
-description: "Salta-Mirador is a small viewpoint on the slope of Cerro San Bernardo, on Av."
+description: Salta-Mirador is a small viewpoint on the slope of Cerro San Bernardo, looking west over Salta's city grid and the Lerma Valley. It is quieter than the cable-car summit.
 country: "Argentina"
 region: "Salta"
 category: "attraction"
@@ -33,7 +33,7 @@ place:
 tags:
   - "salta"
   - "night view"
-quickAnswer: "Salta-Mirador is a small viewpoint on the slope of Cerro San Bernardo, on Av. Ciudad de Asunción in Salta's San Bernardo area, looking west over the city grid and the Lerma Valley. It's quieter than the cable-car summit. Allow 30–45 minutes, and come late in the day if you want the sun setting behind the city."
+quickAnswer: Salta-Mirador is a small viewpoint on the slope of Cerro San Bernardo, on Av. Ciudad de Asunción in Salta's San Bernardo area, looking west over the city grid and the Lerma Valley. It's quieter than the cable-car summit. Allow 30–45 minutes, and come late in the day if you want the sun setting behind the city.
 faq:
   - q: "How do I get to Salta-Mirador?"
     a: "It's on Av. Ciudad de Asunción on Cerro San Bernardo, above Salta's San Bernardo neighbourhood. A taxi or remis is the easiest way, and you should arrange your ride back in advance. The cable car from Parque San Martín and the stairway near the Monumento a Güemes go to the summit, not to this viewpoint."
@@ -47,6 +47,7 @@ faq:
     a: "The Teleférico San Bernardo and the summit, the Monumento a Güemes, the Convento de San Bernardo, and the centre around Plaza 9 de Julio. For an evening of folk music, the peñas on Calle Balcarce are a short taxi ride away."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A ledge above the grid

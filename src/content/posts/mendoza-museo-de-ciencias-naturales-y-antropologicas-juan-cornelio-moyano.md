@@ -2,7 +2,7 @@
 title: >-
   Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano: Mendoza
   Travel Guide
-description: The Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano sits on Av. 4.6★ (6,863 reviews). What visitors say, hours, and tips.
+description: The Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano stands by the lake in Parque General San Martín. 4.6★ (6,863 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mendoza
 category: attraction
@@ -76,7 +76,7 @@ faq:
       Portones del Parque gates are all within Parque General San Martín.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-26'
+updatedDate: '2026-12-26'
 ---
 
 ## A museum at the end of a lakeside walk

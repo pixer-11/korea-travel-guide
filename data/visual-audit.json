@@ -1492,6 +1492,12 @@
   "reason": "publish gate: Mountain ski resort view matches Shymbulak landscape",
   "at": "2026-12-22T08:12:15.008Z"
  },
+ "almaty-tulpar-retro-car-museum\u0001https://fastly.4sqi.net/img/general/original/81836665_ux4iDlvaBLh696LdAHvebSMQbVUSqhxBSwTznkVNTt4.jpg": {
+  "slug": "almaty-tulpar-retro-car-museum",
+  "verdict": "MATCH",
+  "reason": "publish gate: Retro car museum interior with vintage vehicles on display",
+  "at": "2026-12-26T08:04:32.794Z"
+ },
  "altyn-emel-aktau-mountains\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Chalk_Mountains._Aktau_Mountains._Altyn-Emel_National_Park._Kazakhstan%2C_April_2025_02.jpg/3840px-Chalk_Mountains._Aktau_Mountains._Altyn-Emel_National_Park._Kazakhstan%2C_April_2025_02.jpg": {
   "slug": "altyn-emel-aktau-mountains",
   "verdict": "MATCH",
@@ -9157,12 +9163,6 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows venue interior seating, bar area, representative of place",
   "at": "2026-12-24T08:21:43.212Z"
- },
- "charyn-retro-museum\u0001https://fastly.4sqi.net/img/general/original/81836665_ux4iDlvaBLh696LdAHvebSMQbVUSqhxBSwTznkVNTt4.jpg": {
-  "slug": "charyn-retro-museum",
-  "verdict": "MATCH",
-  "reason": "publish gate: Retro car museum interior with vintage vehicles on display",
-  "at": "2026-12-26T08:04:32.794Z"
  },
  "chengdu-anshun-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Anshun_Bridge_Jin_River_Chengdu_night_2026_dllu.jpg/1920px-Anshun_Bridge_Jin_River_Chengdu_night_2026_dllu.jpg": {
   "slug": "chengdu-anshun-bridge",

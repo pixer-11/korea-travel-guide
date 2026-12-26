@@ -1,6 +1,6 @@
 ---
-title: "\"Ertis\": Pavlodar Travel Guide (4.7★)"
-description: "Музей \"Ertis\" is a small, consistently well-rated museum at Mikhail Isinaliev St 2 in Pavlodar, Kazakhstan, and it sees far fewer visitors than the city's larger sights."
+title: 'Ertis Museum: Pavlodar Travel Guide (4.7★)'
+description: The Ertis Museum in Pavlodar, Kazakhstan, tells the deep history of the Irtysh steppe with fossils, life-size prehistoric animals and touchscreens.
 country: "Kazakhstan"
 region: "Pavlodar"
 category: "attraction"
@@ -21,78 +21,80 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/5e047893c948c40008192ece"
 place:
-  id: "ChIJw823azA1-EIRkQ1OeynHUhw"
-  name: "Музей \"Ertis\""
-  address: "Mikhail Isinaliev St 2, Pavlodar 140000, Kazakhstan"
+  id: ChIJw823azA1-EIRkQ1OeynHUhw
+  name: Ertis Museum
+  address: Mikhail Isinaliev St 2, Pavlodar 140000, Kazakhstan
   rating: 4.7
   userRatingsTotal: 124
-  googleMapsUrl: "https://maps.google.com/?cid=2040912562128555409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2040912562128555409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 52.278972599999996
   lng: 76.93547819999999
+  phone: +7 7182 22 33 20
+  website: https://www.pavlkraimuz.kz/ru/filialy/muzej-ertis.html
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 10:00 AM – 6:00 PM'
+  hoursSource: https://www.pavlkraimuz.kz/ru/filialy/muzej-ertis.html
 tags:
   - "pavlodar"
   - "museum"
-quickAnswer: "Музей \"Ertis\" is a small, consistently well-rated museum at Mikhail Isinaliev St 2 in Pavlodar, Kazakhstan, and it sees far fewer visitors than the city's larger sights. Plan on an hour or so and check the day's hours on the museum's own page or at the door before you go. Pair it with a walk along the Irtysh embankment and the Mashkhur Jusup Mosque."
+quickAnswer: 'The Ertis Museum is a multimedia museum of nature and deep history at Isinaliev Street 2 in Pavlodar, Kazakhstan. Come for the prehistoric animals: a life-size woolly mammoth, the nearly complete skeleton of a giant deer and the local fossil seal relative Semantor. It''s open Tuesday to Sunday, 10am–6pm, and closed on Mondays. Allow about an hour, or longer with children. The older Potanin museum is a few minutes away on foot.'
 faq:
-  - q: "Where exactly is Музей \"Ertis\" in Pavlodar?"
-    a: "It is at Mikhail Isinaliev St 2, Pavlodar 140000. Enter that full address into a taxi or map app rather than the name alone, so you don't land at a different museum."
-  - q: "How long should I spend there?"
-    a: "About an hour is enough for most visitors. Allow longer if you book a guided excursion or plan to talk with the staff."
-  - q: "What are the opening hours?"
-    a: "Hours aren't fixed enough to assume. Check the museum's own page or the notice at the entrance before you go."
-  - q: "Will I find English signage?"
-    a: "Expect labels mainly in Kazakh and Russian. A translation app with camera mode helps, and guided tours are usually in Russian or Kazakh."
-  - q: "What else can I see nearby in Pavlodar?"
-    a: "Combine it with a walk on the Irtysh embankment, the Mashkhur Jusup Mosque, Annunciation Cathedral and the Potanin Regional Museum of Local History."
+  - q: What is there to see at the Ertis Museum?
+    a: 'The prehistoric animals are the highlight: a life-size woolly mammoth, a giant deer skeleton and a reconstruction of Semantor, a relative of the seals known only from Pavlodar. Other halls cover geology, minerals, the region''s nature and its first settlements.'
+  - q: What are the opening hours?
+    a: Tuesday to Sunday, 10am–6pm, without a lunch break. The museum is closed on Mondays. You can call +7 7182 22 33 20 to book a tour.
+  - q: Where exactly is it?
+    a: At Isinaliev Street 2 (улица Исиналиева, 2) in central Pavlodar. Look for the big gold letters «ERTIS» on the front.
+  - q: How long should I spend there?
+    a: About an hour. Allow longer with children, because the touchscreens hold much more than the labels do.
+  - q: Is it the same as the Potanin museum?
+    a: No, but it's a branch of it. The Potanin Regional Museum on Astana Street covers the whole history of the province and has its own mammoth skeleton. The two are only a few minutes apart on foot.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
-Pavlodar is not a city that pushes its museums at you. The streets are wide, the blocks are Soviet-planned, and the Irtysh River draws most people to the embankment. Музей "Ertis" sits at Mikhail Isinaliev St 2. Its signage uses Cyrillic and Latin script side by side, and that is the name to type into a map or show a taxi driver.
+## A woolly mammoth in an old fire station
 
-It is a modest place with a small but loyal following. Its reviews are consistently warm and few in number. For a traveller, that means a museum you can usually take in at your own pace, without a tour group in front of you.
+A shaggy mammoth with long white tusks stands in the hall. It's a life-size model, and it tells you what kind of museum this is. Ertis wants to show you what the animals of this steppe looked like, not only their bones.
 
-## Getting to Isinaliev Street
+The museum opened on 21 December 2019 in a rebuilt fire and rescue station. It's a branch of the Potanin Regional Museum. "Ertis" is the Kazakh name of the Irtysh, the river that runs past the city.
 
-Pavlodar is compact enough that taxis are the easy answer. Ride-hailing apps such as Yandex Go are widely used in Kazakhstan. Enter the full address, Mikhail Isinaliev St 2, rather than the museum name alone, so the driver doesn't end up at a different museum.
+## What to look for
 
-If you arrive by train from Astana or by air, the station and the airport both have taxis. Ask the museum or your hotel for the current city bus route, because routes in regional Kazakh cities change more often than maps catch up.
+Ten halls take you from the making of the Earth to the Middle Ages. Give the first ones the most time.
 
-## What to expect inside
+- **The giant deer.** This four-metre skeleton is the star of the collection. It was found near the village of Zhambyl, up the Irtysh from Pavlodar. Only one rib and the tips of a few bones are missing, and the museum's researchers say no other deer skeleton this complete is on show in Kazakhstan.
+- **Semantor.** A relative of the seals, with something of the otter about it. The only one ever found came out of a river cliff in Pavlodar, and the bones are in Moscow. Here you see a reconstruction of the living animal.
+- **Gusiny Perelyot** ("goose flight") is the hall named after that cliff. Three-toed horses, rhinos, giraffes and sabre-toothed cats lived here several million years ago, and scientists have dug at the site since 1928.
+- **Minerals and nature**: what lies under the steppe, and what lives on it and in its rivers today.
+- **The archaeology halls**: the first settlements of the region and its medieval history.
 
-Give it about an hour. Smaller regional museums in Kazakhstan are usually laid out as a run of connected halls, with display cases and labels mostly in Kazakh and Russian. English captions may be sparse or missing. A translation app with camera mode turns a puzzling hall into a readable one.
+The touchscreens give you the photos, figures and background that don't fit on a label.
 
-Because few people come through, staff often have time to talk. If you have even a little Russian, ask what the museum is proudest of. You will learn more from that than from walking the halls on your own. Hours aren't something to assume, so check the museum's page or the notice by the entrance before making the trip.
+## Ertis or Potanin?
 
-## At the kassa and the cloakroom
+Pavlodar has two big museums, and they stand a few minutes apart. The Potanin museum, at Astana Street 149, is the older one and runs all the way to modern Kazakhstan. Its mammoth skeleton is a childhood memory for three generations of locals. Ertis is newer and more hands-on, so it's the easier one with children.
 
-A few habits from post-Soviet museums still hold in Pavlodar, and knowing them saves an awkward moment at the door.
+If you have half a day, see both. They keep the same hours and both close on Mondays. Start with Ertis for the animals, then walk over to the Potanin museum for the people.
 
-- **Pay at the kassa first.** Tickets are bought at a small cashier's window or desk before you go in, and the current price is posted there. Carry some tenge in cash, as small venues don't always take cards.
-- **Use the garderob.** In the cold months you are expected to check heavy coats at the cloakroom. Keep the numbered tag safe.
-- **Ask before photographing.** Some Kazakh museums charge for a photo permit or ban flash. A quick "Можно фотографировать?" ("May I take photos?") settles it.
-- **Ask about an excursion.** Guided tours are often bookable, usually in Russian or Kazakh. Groups should call ahead, because a small staff can't always run one on the spot.
-- **Greet the staff.** A "Здравствуйте" or the Kazakh "Сәлеметсіз бе" when you walk in goes a long way.
+## Practical things
 
-## Pairing it with the riverfront
+- **Getting there**: order a taxi with Yandex Go to "улица Исиналиева, 2". From the Potanin museum you can walk.
+- **Language**: expect Kazakh and Russian. A translation app with a camera helps with the labels.
+- **Tours**: book ahead on +7 7182 22 33 20 or +7 7182 22 10 90.
+- **Coats**: leave winter coats at the cloakroom and keep the number you're given.
+- **Paying**: buy your ticket at the desk. Carry some cash in tenge in case the card reader is down.
 
-The museum fills a morning or an afternoon, and the rest of central Pavlodar is easy to string around it. The Irtysh embankment is the city's long riverside promenade. It's where Pavlodar walks in summer and where you get the widest views across the water.
+## Making a day of it
 
-Nearby, these are worth adding to the same day:
+From the museum, head for the Irtysh embankment, the long promenade where the city goes for its evening walk. The Mashkhur Zhusup Mosque, with its turquoise dome, and the gold-domed Annunciation Cathedral are both in the centre as well.
 
-- **Mashkhur Jusup Mosque**, with its turquoise dome shaped like a shanyrak, the crown of a yurt. It is one of the city's best-known buildings. Dress modestly, and women should bring a headscarf.
-- **Annunciation Cathedral**, Pavlodar's main Orthodox cathedral, with gilded domes.
-- **Potanin Regional Museum of Local History**, the larger museum, if one small collection leaves you wanting the bigger regional story.
-
-Do the museum first while you're fresh, then let the river walk be the slow part of the day.
-
-## Steppe weather and when to come
-
-Pavlodar has a sharply continental climate, and that shapes a visit more than any opening hour. Winters are long and bitterly cold, with wind off the open steppe. Summers are hot and dry. Late spring and early autumn give you the most comfortable walking weather between sights.
-
-In winter, an indoor stop like this becomes the centre of the day rather than an extra. Taxi straight to the door, check your coat, and take your time. Save the embankment for a short, bundled-up look afterwards. In summer, aim for the museum in the afternoon heat and the river walk once it has cooled off in the evening.
-
-## Why it earns a place on the list
-
-Most travellers pass through Pavlodar on the way to somewhere else, and its museums go unvisited. Музей "Ertis" rewards the people who stop. You get a quiet room, staff who aren't rushed, and a slower look at a regional city most guidebooks skip.
+In winter, turn the day around. Pavlodar is bitterly cold then, with wind straight off the steppe. Keep the river walk short and let the two museums be the warm part of the day.

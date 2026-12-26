@@ -83,6 +83,7 @@ faq:
     a: "The Central State Museum of Kazakhstan is a short walk away. Its Saka-era displays explain the Golden Man find that the warrior on the column is based on."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A gold rider above Republic Square
@@ -97,7 +98,7 @@ Don't just photograph the column from the road. The details are at the base.
 
 - **The bronze reliefs** around the pedestal, telling Kazakhstan's history from the steppe to independence.
 - **The figures at the foot** of the column, set around it so you walk a full circle.
-- **The long axis of the square**, laid out for parades and leading up to the city administration building.
+- **The square itself**, rebuilt in 2026 with new paving, more than 200 large trees, benches, eight ornamental pools and restored fountains.
 - **The mountain backdrop**: on clear days the snowy ridge sits behind the gold figure, which gives you the classic shot.
 
 Allow 20–40 minutes. The square is a short walk from the Central State Museum of Kazakhstan, which covers the Saka finds and makes the gold warrior easier to read.
@@ -110,11 +111,11 @@ Try not to arrive between 1pm and 5pm on a Saturday or Sunday. That is when the 
 
 ## Photographing among the wedding parties
 
-The square works like a big civic living room. Expect these:
+The square works like a big civic living room. The 2026 rebuild added playgrounds, cycle lanes and two amphitheatres to it. Expect these:
 
 - **Wedding parties** often stop at landmarks like this one for photos, especially on weekends. Give them room and wait for their turn to end.
 - **Public holidays** bring crowds and staging. Independence Day on 16 December and Nauryz in late March use the square for events, and parts may be fenced off.
-- **Getting there**: most visitors come by taxi. Ride-hailing apps such as Yandex Go are the usual way around Almaty, and drivers know the square by its Kazakh name, Respublika alany.
+- **Getting there**: most visitors come by taxi. Ride-hailing apps such as Yandex Go are the usual way around Almaty, and drivers know the square by its Kazakh name, Respublika alany. There's also a new bus stop on Satpaev Street.
 - **Behaviour**: this is a state memorial, so climbing on the pedestal or the figures is frowned on. Police patrol the area on big days.
 
 The square was also the scene of the December 1986 Jeltoqsan protests, which older Almaty residents still remember. A quiet look at the reliefs suits the place better than a quick selfie and leaving.

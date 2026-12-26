@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: salta-salta-mirador
-srcHash: 'cc2a482dde6c'
+srcHash: 'a2deb431109b'
 title: 살타 미라도르 여행 가이드
 description: 살타 미라도르는 산베르나르도 언덕(Cerro San Bernardo) 비탈의 대로변에 자리한 작은 전망대입니다.
 quickAnswer: 살타 미라도르(Salta-Mirador)는 살타 산베르나르도 지역의 시우다드 데 아순시온 대로(Av. Ciudad de Asunción)에 있는 작은 전망대입니다. 산베르나르도 언덕(Cerro San Bernardo) 비탈에 자리하고 있어, 서쪽으로 바둑판처럼 반듯한 시가지와 레르마 계곡이 내려다보입니다. 케이블카로 오르는 정상보다 한결 한적합니다. 머무는 시간은 30–45분 정도면 충분하며, 도시 너머로 해가 지는 모습을 보고 싶다면 늦은 오후에 찾으시길 권합니다.

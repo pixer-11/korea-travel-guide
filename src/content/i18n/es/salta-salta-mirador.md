@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: salta-salta-mirador
-srcHash: 'cc2a482dde6c'
+srcHash: 'a2deb431109b'
 title: 'Salta-Mirador: guía de viaje'
 description: En la ladera del cerro San Bernardo, sobre la Av. Ciudad de Asunción, se encuentra Salta-Mirador, un pequeño balcón natural con vistas a la ciudad.
 quickAnswer: En la ladera del cerro San Bernardo, sobre la Av. Ciudad de Asunción y en la zona de San Bernardo, se encuentra Salta-Mirador. Desde este pequeño mirador se contempla hacia el oeste la cuadrícula de Salta y el valle de Lerma. Es un lugar más tranquilo que la cumbre a la que llega el teleférico. Calcule entre 30 y 45 minutos de visita y, si desea ver el sol ponerse detrás de la ciudad, acuda a última hora de la tarde.

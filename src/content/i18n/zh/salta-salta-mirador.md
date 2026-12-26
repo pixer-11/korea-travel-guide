@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: salta-salta-mirador
-srcHash: 'cc2a482dde6c'
+srcHash: 'a2deb431109b'
 title: 萨尔塔观景台（Salta-Mirador）旅行指南
 description: 萨尔塔观景台是圣贝尔纳多山（Cerro San Bernardo）山坡上的一处小型观景点，位于Av. Ciudad de Asunción路旁。
 quickAnswer: 萨尔塔观景台是一处小型观景点，位于萨尔塔圣贝尔纳多片区的Av. Ciudad de Asunción路旁，在圣贝尔纳多山（Cerro San Bernardo）的山坡上。从这里向西望去，棋盘般的城市街区和莱尔马谷地（Lerma Valley）尽收眼底。这里比缆车直达的山顶清静得多。游览约需30–45分钟。想看夕阳落到城市背后，就傍晚再来。

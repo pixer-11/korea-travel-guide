@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: astana-palace-of-peace-and-reconciliation
-srcHash: 'a86c90130a2c'
+srcHash: '5d296f667a66'
 title: 'Palacio de la Paz y la Reconciliación: guía de viaje de Astaná'
-description: En la avenida Tauelsizdik, junto a la plaza de la Independencia y en la orilla izquierda de Astaná, se alza el Palacio de la Paz y la Reconciliación, una pirámide de vidrio y acero que alberga una sala de ópera, una sala de conferencias y varias plantas de exposiciones. 4.5★ (2,027 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En la avenida Tauelsizdik, junto a la plaza de la Independencia y en la orilla izquierda de Astaná, se alza el Palacio de la Paz y la Reconciliación, una pirámide de vidrio y acero que alberga una sala de ópera, una sala de conferencias y varias plantas de exposiciones. Abre a las 10am y, tanto entre semana como en fin de semana, la franja más tranquila es la de 10am–11am. Si va en sábado o domingo, procure no llegar entre las 2pm y las 6pm.
+description: En la avenida Tauelsizdik, junto a la plaza de la Independencia y en la orilla derecha de Astaná, se alza el Palacio de la Paz y la Reconciliación, una pirámide de vidrio y acero que alberga una sala de ópera, una sala de conferencias y varias plantas de exposiciones. 4.5★ (2,027 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: En la avenida Tauelsizdik, junto a la plaza de la Independencia y en la orilla derecha de Astaná, se alza el Palacio de la Paz y la Reconciliación, una pirámide de vidrio y acero que alberga una sala de ópera, una sala de conferencias y varias plantas de exposiciones. Abre a las 10am y, tanto entre semana como en fin de semana, la franja más tranquila es la de 10am–11am. Si va en sábado o domingo, procure no llegar entre las 2pm y las 6pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Palacio de la Paz y la Reconciliación?
     a: Por lo general, la hora con menos gente es la de 10am–11am, tanto entre semana como en fin de semana. Los sábados y domingos conviene no llegar entre las 2pm y las 6pm, ya que es cuando más se llenan los ascensores y la sala de la cúspide.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay visitas guiadas en inglés?
     a: Sí. Las visitas se ofrecen en kazajo y en ruso, y a determinadas horas hay guías de habla inglesa. Al llegar, pregunte en la taquilla, donde también figuran los precios y el horario vigentes.
   - q: ¿Qué más se puede ver en los alrededores?
-    a: La plaza de la Independencia, con el monumento Kazak Eli, la mezquita Hazrat Sultan y el Palacio de las Artes Shabyt forman parte del mismo conjunto de la orilla izquierda. A un breve trayecto en taxi se encuentra el Khan Shatyr, otra obra de Foster.
+    a: La plaza de la Independencia, con el monumento Kazak Eli, la mezquita Hazrat Sultan y el Palacio de las Artes Shabyt forman parte del mismo conjunto de la orilla derecha. El Khan Shatyr, otra obra de Foster, está al otro lado del río, a un trayecto en taxi.
 ---
 
 ## Una pirámide en la estepa
@@ -57,9 +57,9 @@ Casi todos los visitantes recorren el interior con guía. Las visitas salen de l
 
 Conviene conocer un par de palabras. En kazajo, «palacio» se dice «Saraı», y muchos vecinos llaman al edificio simplemente «la Pirámide» (Piramida, en ruso). Cualquier taxista lo reconocerá por ese nombre.
 
-## Cómo llegar a la orilla izquierda
+## Cómo llegar a la orilla derecha
 
-La pirámide se encuentra en la orilla izquierda, el distrito de Astaná que concentra las instituciones de gobierno y los monumentos. Está al final de la avenida Tauelsizdik, junto a la plaza de la Independencia. Lo más cómodo es recurrir a una aplicación de transporte como Yandex Go: basta con introducir la dirección o «Palacio de la Paz y la Reconciliación» para que el conductor le deje cerca del montículo.
+La pirámide se encuentra en la orilla derecha del río Ishim (Esil), no entre las torres de la orilla izquierda que rodean Bayterek. Está en la avenida Tauelsizdik, junto a la plaza de la Independencia. Lo más cómodo es recurrir a una aplicación de transporte como Yandex Go: basta con introducir la dirección o «Palacio de la Paz y la Reconciliación» para que el conductor le deje cerca del montículo.
 
 La avenida también cuenta con autobuses urbanos. En la web oficial del palacio y en los planificadores de rutas locales encontrará las líneas actuales desde el centro. Aunque el recinto es abierto y se recorre bien a pie, los inviernos de Astaná son duros, así que en los meses fríos pida que le dejen lo más cerca posible de la entrada.
 
@@ -70,6 +70,6 @@ En torno a la plaza se alzan varios grandes conjuntos monumentales, y la pirámi
 - **El monumento Kazak Eli** ocupa la propia plaza de la Independencia: una alta columna blanca rematada por un samruk, el ave dorada.
 - **La mezquita Hazrat Sultan** es una de las mayores de Asia Central, y sus cúpulas blancas se divisan desde los jardines del palacio.
 - **El Palacio de las Artes Shabyt**, un edificio cilíndrico de color azul, pertenece al mismo conjunto que rodea la plaza.
-- **El Khan Shatyr** es el gigantesco centro comercial en forma de tienda que diseñó Foster. Si quiere ver juntas las dos obras del arquitecto, está a un breve trayecto en taxi por la orilla izquierda.
+- **El Khan Shatyr** es el gigantesco centro comercial en forma de tienda que diseñó Foster. Está en la orilla izquierda: si quiere ver las dos obras del arquitecto en un mismo día, basta con cruzar el río en taxi.
 
 Un buen orden consiste en empezar por la pirámide a la hora de apertura, seguir por la plaza y el monumento y dejar la mezquita para el final. Así, cuando las multitudes del fin de semana lleguen a la pirámide, usted ya habrá visto la vidriera.

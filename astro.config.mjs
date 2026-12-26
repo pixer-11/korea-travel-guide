@@ -618,6 +618,9 @@ export function regionRedirects() {
     ['pisac-pisac', 'pisac-parque-arqueologico-pisac'],
     ['jumeirah-dubai-old-village', 'dubai-dubai-old-city'],
     ['taiping-taiping-lake-garden', 'taiping-taiping-lake-gardens'],
+    // Same guide, right address: the car museum is in Konaev, on the road out of Almaty.
+    // It was filed under Charyn, a canyon 170 km away (26 Dec, the day it was published).
+    ['charyn-retro-museum', 'almaty-tulpar-retro-car-museum'],
   ];
   // Resolve one hop at build time: when the KEPT twin is itself quarantined,
   // pointing at it produced a 301→301 chain ending wherever the draft rule

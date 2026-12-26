@@ -1,67 +1,57 @@
 ---
 lang: es
 slug: pavlodar-ertis
-srcHash: '1fe5a5acf638'
-title: '«Ertis»: guía de viaje de Pavlodar (4.7★)'
-description: En Mikhail Isinaliev St 2, en Pavlodar (Kazajistán), el pequeño Museo «Ertis» (Музей "Ertis") mantiene valoraciones excelentes de forma constante y recibe muchos menos visitantes que los grandes atractivos de la ciudad.
-quickAnswer: En Mikhail Isinaliev St 2, en Pavlodar (Kazajistán), el pequeño Museo «Ertis» (Музей "Ertis") mantiene valoraciones excelentes de forma constante y recibe muchos menos visitantes que los grandes atractivos de la ciudad. Basta con reservarle una hora aproximadamente. Antes de ir, compruebe el horario del día en la página del propio museo o en el aviso de la entrada. Para completar la jornada, combínelo con un paseo por el malecón del Irtish y una visita a la mezquita Mashhur Yusup (Mashkhur Jusup).
+srcHash: '44305c6636e7'
+title: 'Museo Ertis: guía de viaje de Pavlodar (4.7★)'
+description: El Museo Ertis de Pavlodar (Kazajistán) cuenta el pasado remoto de la estepa del Irtish con fósiles, animales prehistóricos a tamaño real y pantallas táctiles.
+quickAnswer: 'El Museo Ertis, en la calle Isinaliev 2 de Pavlodar (Kazajistán), es un museo multimedia de naturaleza y prehistoria. Lo mejor son los animales: un mamut lanudo a tamaño real, el esqueleto casi completo de un ciervo gigante y el Semantor, un pariente de las focas que solo se ha encontrado aquí. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Calcule una hora, o más si va con niños. El museo Potanin, más antiguo, queda a pocos minutos a pie.'
 faq:
-  - q: ¿Dónde se encuentra exactamente el Museo «Ertis» de Pavlodar?
-    a: Está en Mikhail Isinaliev St 2, Pavlodar 140000. Introduzca esa dirección completa en la aplicación de taxi o de mapas, y no solo el nombre, para no acabar en otro museo.
+  - q: ¿Qué se puede ver en el Museo Ertis?
+    a: 'Lo más llamativo son los animales prehistóricos: un mamut lanudo a tamaño real, el esqueleto de un ciervo gigante y la reconstrucción del Semantor, un pariente de las focas conocido solo en Pavlodar. Otras salas tratan la geología, los minerales, la naturaleza de la región y sus primeros poblados.'
+  - q: ¿Cuál es el horario?
+    a: De martes a domingo, de 10am a 6pm, sin pausa a mediodía. Los lunes cierra. Para reservar una visita guiada, llame al +7 7182 22 33 20.
+  - q: ¿Dónde está exactamente?
+    a: En la calle Isinaliev 2 (улица Исиналиева, 2), en el centro de Pavlodar. En la fachada se lee «ERTIS» en grandes letras doradas.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: A la mayoría de los visitantes les basta con una hora aproximadamente. Si reserva una visita guiada o quiere conversar con el personal, cuente con algo más de tiempo.
-  - q: ¿Cuál es el horario de apertura?
-    a: El horario no es lo bastante fijo como para darlo por sentado. Antes de ir, consulte la página del propio museo o el aviso de la entrada.
-  - q: ¿Hay información en inglés?
-    a: Las cartelas están principalmente en kazajo y en ruso. Resulta muy útil una aplicación de traducción que funcione con la cámara, y las visitas guiadas suelen ofrecerse en ruso o en kazajo.
-  - q: ¿Qué más se puede ver cerca en Pavlodar?
-    a: Puede combinarlo con un paseo por el malecón del Irtish, la mezquita Mashhur Yusup (Mashkhur Jusup), la catedral de la Anunciación y el Museo Regional de Historia Local Potanin.
+    a: Alrededor de una hora. Con niños calcule más, porque las pantallas táctiles contienen mucho más que las cartelas.
+  - q: ¿Es lo mismo que el museo Potanin?
+    a: No, aunque es una de sus sedes. El Museo Regional Potanin, en la calle Astana, abarca la historia de toda la provincia y tiene su propio esqueleto de mamut. Entre uno y otro hay pocos minutos a pie.
 ---
 
-Pavlodar no es una ciudad que exhiba sus museos a cada paso. Sus calles son anchas, sus manzanas responden a la planificación soviética y la mayoría de la gente acaba en el malecón, atraída por el río Irtish. En Mikhail Isinaliev St 2 se encuentra el Museo «Ertis» (Музей "Ertis"). Su rótulo combina el alfabeto cirílico y el latino, y ese es precisamente el nombre que conviene escribir en el mapa o enseñar al taxista.
+## Un mamut lanudo en un antiguo parque de bomberos
 
-Se trata de un museo modesto, con un público reducido pero fiel. Las reseñas son pocas, aunque siempre elogiosas. Para el viajero, esto se traduce en un lugar que por lo general puede recorrerse sin prisas y sin ningún grupo organizado delante.
+En el vestíbulo espera un mamut peludo de largos colmillos blancos. Es un modelo a tamaño real y deja claro qué clase de museo es este: quiere enseñar cómo eran los animales de la estepa, y no solo sus huesos.
 
-## Cómo llegar a la calle Isinaliev
+El museo abrió el 21 de diciembre de 2019 en un antiguo edificio de bomberos y rescate reformado. Es una sede del Museo Regional Potanin. «Ertis» es el nombre kazajo del Irtish, el río que pasa junto a la ciudad.
 
-Por su tamaño, Pavlodar se recorre cómodamente en taxi. En Kazajistán se usan mucho las aplicaciones de transporte con conductor, como Yandex Go. Conviene introducir la dirección completa, Mikhail Isinaliev St 2, y no solo el nombre del museo; así se evita que el conductor le deje en otro museo distinto.
+## En qué fijarse
 
-Tanto en la estación, si llega en tren desde Astaná, como en el aeropuerto, si viaja en avión, encontrará taxis. Para el autobús urbano, pregunte en el museo o en su hotel qué línea funciona en ese momento: en las ciudades de provincia kazajas los recorridos cambian con más frecuencia de lo que se actualizan los mapas.
+Diez salas llevan desde la formación de la Tierra hasta la Edad Media. Dedique más tiempo a las primeras.
 
-## Qué encontrará dentro
+- **El ciervo gigante.** Este esqueleto de cuatro metros es la estrella de la colección. Apareció cerca del pueblo de Zhambyl, Irtish arriba desde Pavlodar. Solo le faltan una costilla y las puntas de algunos huesos, y los investigadores del museo aseguran que en Kazajistán no se expone ningún otro esqueleto de ciervo tan completo.
+- **El Semantor.** Un pariente de las focas con algo de nutria. El único hallado hasta ahora salió de un acantilado del río en Pavlodar, y sus huesos están en Moscú. Aquí se ve una reconstrucción del animal vivo.
+- **Gusiny Perelyot** («el paso de los gansos») es la sala que lleva el nombre de ese acantilado. Hace varios millones de años vivían allí caballos de tres dedos, rinocerontes, jirafas y felinos de dientes de sable, y se excava desde 1928.
+- **Minerales y naturaleza**: lo que hay bajo la estepa y lo que vive hoy en ella y en sus ríos.
+- **Las salas de arqueología**: los primeros poblados de la región y su historia medieval.
 
-Calcule alrededor de una hora. Los museos regionales pequeños de Kazajistán suelen organizarse en una sucesión de salas comunicadas entre sí, con vitrinas y cartelas redactadas sobre todo en kazajo y en ruso. Los textos en inglés escasean o directamente no existen. Con una aplicación de traducción que funcione con la cámara, cualquier sala desconcertante se vuelve comprensible.
+Las pantallas táctiles ofrecen las fotos, los datos y el contexto que no caben en una cartela.
 
-Como acuden pocos visitantes, el personal suele tener tiempo para conversar. Si chapurrea algo de ruso, pregunte de qué pieza o colección se siente más orgulloso el museo: aprenderá más así que recorriendo las salas por su cuenta. El horario no debe darse por supuesto, de modo que consulte la página del museo o el aviso junto a la entrada antes de desplazarse.
+## ¿Ertis o Potanin?
 
-## En la taquilla y el guardarropa
+Pavlodar tiene dos grandes museos y están a pocos minutos a pie. El Potanin, en la calle Astana 149, es el más antiguo y llega hasta el Kazajistán actual. Su esqueleto de mamut es un recuerdo de infancia para tres generaciones de vecinos. El Ertis es más nuevo e interactivo, así que resulta más cómodo con niños.
 
-En Pavlodar perviven algunas costumbres propias de los museos postsoviéticos. Conocerlas le ahorrará más de un momento incómodo en la puerta.
+Si dispone de medio día, vea los dos. Tienen el mismo horario y ambos cierran los lunes. Empiece en el Ertis por los animales y camine después hasta el Potanin para conocer la historia de la gente.
 
-- **Pague primero en la taquilla (kassa).** La entrada se compra antes de pasar, en una pequeña ventanilla o mostrador donde figura el precio vigente. Lleve algunos tenges en efectivo, porque los establecimientos pequeños no siempre aceptan tarjeta.
-- **Deje el abrigo en el guardarropa (garderob).** En los meses fríos se espera que el visitante deje allí las prendas de abrigo gruesas. Guarde bien la ficha numerada.
-- **Pida permiso antes de hacer fotos.** Algunos museos kazajos cobran un permiso fotográfico o prohíben el flash. Basta con preguntar «Можно фотографировать?» («¿Puedo hacer fotos?») para salir de dudas.
-- **Infórmese sobre las visitas guiadas.** Muchas veces pueden reservarse, normalmente en ruso o en kazajo. Los grupos deben llamar con antelación, ya que una plantilla tan reducida no siempre puede organizarlas en el momento.
-- **Salude al personal.** Un «Здравствуйте» o el kazajo «Сәлеметсіз бе» al entrar causa muy buena impresión.
+## Cuestiones prácticas
 
-## Cómo combinarlo con la ribera
+- **Cómo llegar**: pida un taxi con Yandex Go a «улица Исиналиева, 2». Desde el museo Potanin se puede ir a pie.
+- **Idioma**: las cartelas están en kazajo y en ruso. Una aplicación que traduzca con la cámara ayuda mucho.
+- **Visitas guiadas**: resérvelas en el +7 7182 22 33 20 o el +7 7182 22 10 90.
+- **Abrigos**: en invierno deje el abrigo en el guardarropa y conserve el número que le den.
+- **Pago**: la entrada se compra en el mostrador. Lleve algo de efectivo en tenges por si no funciona el lector de tarjetas.
 
-El museo ocupa una mañana o una tarde, y el resto del centro de Pavlodar se organiza fácilmente a su alrededor. El malecón del Irtish es el largo paseo fluvial de la ciudad. Allí sale a pasear Pavlodar en verano, y desde allí se disfruta de las vistas más amplias sobre el agua.
+## Para completar el día
 
-Muy cerca hay otros lugares que merece la pena sumar a la misma jornada:
+Al salir, vaya al malecón del Irtish, el largo paseo al que acude toda la ciudad por la tarde. En el centro están también la mezquita Mashkhur Zhusup, de cúpula turquesa, y la catedral de la Anunciación, de cúpulas doradas.
 
-- **Mezquita Mashhur Yusup (Mashkhur Jusup)**, cuya cúpula turquesa reproduce la forma de un shanyrak, la corona de la yurta. Es uno de los edificios más conocidos de la ciudad. Se recomienda vestir con recato, y las mujeres deben llevar un pañuelo para cubrirse la cabeza.
-- **Catedral de la Anunciación**, el principal templo ortodoxo de Pavlodar, coronado por cúpulas doradas.
-- **Museo Regional de Historia Local Potanin**, de mayores dimensiones, por si una colección pequeña le deja con ganas de conocer la historia de la región en toda su amplitud.
-
-Visite primero el museo, cuando aún tenga energías, y deje el paseo junto al río como el momento pausado del día.
-
-## El clima de la estepa y la mejor época para ir
-
-El clima de Pavlodar es marcadamente continental, y eso condiciona la visita más que cualquier horario. Los inviernos son largos y de un frío intenso, con el viento que llega desde la estepa abierta. Los veranos, en cambio, son calurosos y secos. A finales de primavera y a principios de otoño el tiempo resulta más agradable para caminar de un punto a otro.
-
-En invierno, una parada bajo techo como esta deja de ser un complemento y pasa a convertirse en el eje de la jornada. Vaya en taxi hasta la misma puerta, deje el abrigo y tómese su tiempo. Después, abríguese bien y reserve el malecón para un breve vistazo. En verano, lo ideal es refugiarse en el museo durante el calor de la tarde y pasear junto al río al anochecer, cuando ya ha refrescado.
-
-## Por qué merece un lugar en la lista
-
-La mayoría de los viajeros solo atraviesan Pavlodar de camino a otro destino, y sus museos se quedan sin visitantes. Quienes sí se detienen encuentran su recompensa en el Museo «Ertis»: salas tranquilas, un personal sin prisas y una mirada más pausada a una ciudad de provincia que casi todas las guías pasan por alto.
+En invierno, dele la vuelta al plan. En Pavlodar hace entonces un frío intenso, con el viento que llega directo de la estepa. Acorte el paseo junto al río y deje los dos museos para entrar en calor.

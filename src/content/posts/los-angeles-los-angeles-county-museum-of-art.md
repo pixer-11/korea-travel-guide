@@ -1,6 +1,6 @@
 ---
 title: 'Los Angeles County Museum of Art: Travel Guide (4.6★)'
-description: LACMA sprawls across 20 acres on Wilshire Boulevard, anchored by the Broad Contemporary Art Museum and the iconic Urban Light lamppost installation out. 4.6★ (21,406 reviews). What visitors say, hours, and tips.
+description: LACMA, on Wilshire Boulevard in Los Angeles, shows its permanent collection in the David Geffen Galleries, opened in 2026, beside BCAM and Urban Light. 4.6★ (21,406 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: attraction
@@ -17,11 +17,10 @@ heroImage:
 place:
   id: ChIJsXqcyjy5woARNz6sOh0ZmwA
   name: Los Angeles County Museum of Art
-  address: '5905 Wilshire Blvd, Los Angeles, CA 90036, USA'
+  address: 5905 Wilshire Blvd, Los Angeles, CA 90036, USA
   rating: 4.6
   userRatingsTotal: 21406
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=43656234719264311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=43656234719264311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.0639323
   lng: -118.3592293
@@ -36,8 +35,6 @@ place:
     - 'Sunday: 10:00 AM – 7:00 PM'
   busyness:
     updated: 2026-08-09T00:00:00.000Z
-    weekdayQuiet:
-      - 18
     weekendBusy:
       - 12
       - 13
@@ -47,73 +44,78 @@ place:
       - 17
       - 18
     venueId: ven_41776d5a30684f73367a4e52416f7735796a79637158734a496843
+  website: https://www.lacma.org/
 tags:
   - los angeles
   - art gallery
-quickAnswer: LACMA sprawls across 20 acres on Wilshire Boulevard, anchored by the Broad Contemporary Art Museum and the iconic Urban Light lamppost installation out front. It's open daily except Wednesday, with the calmest weekday hours between 6pm and 7pm. Weekends stay busy from noon straight through closing, so aim for a morning visit instead. Give yourself at least three hours to cover even a fraction of the permanent collection.
+quickAnswer: LACMA is the big art museum on Wilshire Boulevard in Los Angeles. Its permanent collection fills the David Geffen Galleries, a single raised floor that crosses the boulevard and opened in spring 2026. BCAM and the Resnick Pavilion hold the exhibitions. It's closed on Wednesdays, and weekends stay busy from noon until closing, so book a timed ticket and come at opening time. Allow at least three hours.
 faq:
   - q: How much time should I budget for a visit?
-    a: Plan for at least three hours if you want to see more than one or two wings — the campus spans several separate buildings across 20 acres.
+    a: At least three hours for the David Geffen Galleries and one exhibition. The Geffen floor alone has more than 80 displays and no fixed route, so pick a few things you really want to see.
   - q: What's the quietest time to visit?
-    a: Weekday evenings between 6pm and 7pm are the calmest window, right before closing on Monday, Tuesday, and Thursday.
+    a: 'Come at opening: 11am on weekdays, 10am at weekends. On Saturdays and Sundays the museum is busy from noon until it closes at 7pm.'
   - q: Is LACMA closed on any day?
-    a: Yes, it's closed all day Wednesday. Friday hours run latest, until 8pm, while weekends open earlier at 10am.
+    a: Yes, every Wednesday, plus Thanksgiving and Christmas Day. Friday is the late day, until 8pm. The museum sometimes closes early around holidays or for a private event, so check its website in the week you go.
   - q: How do I get there without driving?
-    a: Take the D Line (Purple Metro) to Wilshire/Fairfax station, or the Metro 20 or 720 bus, both of which stop right on Wilshire Blvd outside the museum.
+    a: Take the Metro D Line to Wilshire/Fairfax, the station that opened right by the museum in May 2026. Metro buses 20 and 720 also stop on Wilshire Boulevard within half a block.
   - q: Do I need a ticket to see Urban Light?
-    a: No, the lamppost installation sits outside the paid galleries, right along Wilshire Boulevard, and is visible and free to walk through anytime.
+    a: No. It stands outdoors on the Wilshire Boulevard side and is open around the clock. The lamps come on at dusk and go off at dawn.
 aiGenerated: true
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-26'
 ---
 
-You see it before you park: rows of restored cast-iron lampposts glowing amber even at midday, planted in neat grids on a gravel lot. This is Chris Burden's *Urban Light*, and it's the reason half the Instagram photos of Los Angeles exist. It's also free to walk through, visible right from the Wilshire Boulevard sidewalk, no ticket required.
+You'll probably see LACMA's most famous work before you see the museum. On the Wilshire Boulevard side stand 202 cast-iron street lamps from the 1920s, set in tight rows like the columns of a temple. This is Chris Burden's *Urban Light*. You can walk through it at any hour without a ticket, and the lamps come on at dusk.
 
-Behind it sits LACMA proper, not one building but a scattered campus of them, the largest encyclopedic art museum in the western United States. The Broad Contemporary Art Museum (BCAM) holds much of the modern and contemporary work. The Resnick Pavilion runs the big rotating shows. Levitated Mass, Michael Heizer's 340-ton granite boulder suspended over a walkway, sits just south of the lampposts.
+Behind it, the museum has changed completely. The David Geffen Galleries opened in spring 2026: a long, curving building of concrete and glass by the Swiss architect Peter Zumthor. It is raised off the ground and carries one huge gallery floor right across Wilshire Boulevard. If your guidebook is older than that, its floor plan is out of date.
+
+## What to look for in the new building
+
+All the art is on one level, upstairs, and you can go up from either side of the boulevard. There is no first room and no last room. The opening display groups the works around four bodies of water: the Atlantic, the Mediterranean, the Indian Ocean and the Pacific. So a Dutch painting can hang beside a twentieth-century photograph. There are more than 80 of these displays.
+
+A few works the museum picked out for the opening:
+
+- **Georges de La Tour, *The Magdalen with the Smoking Flame***: a woman alone with a lamp, painted in the 1630s.
+- **Henri Matisse, *La Gerbe***: a wall of coloured leaves in ceramic, from 1953.
+- **Vincent van Gogh, *Tarascon Stagecoach***: painted in 1888 and new to the collection.
+- **Francis Bacon, *Three Studies of Lucian Freud***: the triptych from 1969.
+- **The art of the Ancient Americas**: the first thing you meet, whichever stairs you take.
+
+Displays change, so ask at the desk if you've come for one particular work.
+
+The galleries along the edge have windows from floor to ceiling, with daylight and the city as part of the view. The inner rooms are much darker, so give your eyes a minute when you step from one to the other. QR codes open curators' notes and audio in many languages. Bring headphones.
+
+## The rest of the campus
+
+- **BCAM** (the Broad Contemporary Art Museum) holds the big contemporary pieces. Look for Chris Burden's *Metropolis II*, a model city with toy cars streaming through it, and Richard Serra's *Band*, a ribbon of steel you can walk into.
+- **The Resnick Pavilion** is one large hall for temporary exhibitions.
+- **Levitated Mass** is Michael Heizer's 340-ton boulder, set above a sloping walkway on the lawn north of the Resnick Pavilion. You can walk under it without a ticket from sunrise to sunset, except when it rains.
+- **The Pavilion for Japanese Art** has been closed for renovation since 2018. Don't plan your day around it.
 
 ## Getting there
 
-LACMA sits at 5905 Wilshire Blvd, in the Miracle Mile district, flanked by the La Brea Tar Pits next door.
+The museum is at 5905 Wilshire Boulevard, on the stretch known as Miracle Mile.
 
-- **Metro**: the D Line (Purple) Wilshire/Fairfax station drops you within a few blocks.
-- **Bus**: Metro Local 20 and 720 both run along Wilshire and stop directly outside.
-- **Driving**: there's a pay parking structure on-site, but street parking nearby fills fast, especially on weekends.
-
-Give yourself at least a five-minute buffer walking in from any transit stop. The campus is wide, and the entrance isn't always obvious from the street.
-
-## What to see
-
-The permanent collection spans Islamic art, Latin American art, photography, costume and textiles, and a strong Korean art wing, genuinely global in scope. Don't try to see everything in one pass.
-
-Highlights worth prioritizing:
-
-- **Urban Light**, the lamppost field, best photographed at dusk when they switch on
-- **Levitated Mass**. Walk underneath the suspended boulder itself
-- **BCAM's upper floors**, major postwar and contemporary names
-- **Japanese Pavilion**, a quieter, glass-walled building often overlooked by first-timers
-
-Rotating special exhibitions usually carry a separate ticket, so check what's on before you plan your route through the galleries.
+- **Metro**: the D Line stops at Wilshire/Fairfax, right by the museum. The station only opened in May 2026, so older directions still tell you to change to a bus.
+- **Bus**: lines 20 and 720 run along Wilshire and stop within half a block.
+- **Car**: the museum's garage is on 6th Street, just east of Fairfax Avenue, and it's open every day. Street parking nearby fills up fast at weekends.
 
 ## When to go
 
-LACMA closes all day Wednesday, so don't build a visit around that. Friday evenings stretch to 8pm, and weekends open earlier, at 10am, running to 7pm.
+The doors open at 11am on weekdays and 10am at weekends. They close at 6pm on Monday, Tuesday and Thursday, at 8pm on Friday, and at 7pm on Saturday and Sunday. Wednesday is a full closing day.
 
-Weekday afternoons the calmest stretch is 6pm to 7pm, right near closing on Monday, Tuesday and Thursday, good if you want the galleries closer to empty. Weekends stay crowded from noon straight through to closing, so if you're coming Saturday or Sunday, arrive at opening rather than midday.
+Weekends are crowded from noon until the end, so be there when it opens. If you like company, choose a Friday between April and October instead. There's live jazz on the plaza in the early evening.
 
-## Why it's worth the time
+## Tickets, bags and lunch
 
-This is one of the most-visited museums in the country, and the collection size backs that up. You could return a dozen times and still find rooms you missed. It's not an off-the-beaten-path find; it's a major, well-reviewed institution, and it draws crowds accordingly.
+- **Book a timed ticket online.** You can also buy one on the spot, but time slots do sell out.
+- **The second Tuesday of every month is free for everyone.** You still need a ticket, so reserve it early.
+- **Residents of Los Angeles County** get in free on weekdays after 3pm. Bring an ID that shows your address.
+- **Leave the big bag.** Anything of 11 by 14 inches (28 by 36 cm) or more can't go into the galleries. The Ticket Office looks after bags and coats.
+- **Photos** are fine, but without flash, tripods or selfie sticks.
+- **Food**: Erewhon, on the campus, sells coffee, pastries, smoothies and light meals. You can also bring a picnic, as long as you eat it outside.
 
-The upside of that popularity: the programming stays ambitious, with film screenings, concerts, and traveling exhibitions on top of the permanent galleries. Budget half a day if you want more than a surface pass.
+## What's next door
 
-## How to visit like a local
+LACMA shares Hancock Park with two neighbours. The Academy Museum of Motion Pictures, on the corner of Fairfax, makes a natural second half of the day if you love films. The museum at the La Brea Tar Pits closed in July 2026 for about two years of building work. The park around it stays open, though some paths close as the work moves along.
 
-Buy tickets online ahead of a weekend visit. The walk-up line at the entrance plaza can stretch long by late morning. Membership is popular among regulars precisely because it skips that line and includes free general admission year-round.
-
-Payment inside is card-first, though cash still works at the café and gift shop. Tipping isn't expected anywhere on-site.
-
-- Skip the general-admission photo scrum at Urban Light by shooting it right at dusk, when the lamps switch on and daytime crowds start thinning
-- Wednesday is a full closure, not a light day. Don't show up
-- Enter through the BCAM side if the main plaza entrance has a line; museum staff can usually redirect you
-- Pack a layer for the Resnick Pavilion, which runs cooler than the outdoor plaza
-
-The single biggest tourist mistake here is treating LACMA like a two-hour stop. The campus is genuinely large, spread across multiple freestanding buildings, and the walk between them alone eats time. Locals who visit regularly tend to pick one or two wings per trip rather than trying to rush the whole thing.
+If you only have an hour, skip the ticket and stay outdoors. Walk through Urban Light, go round the Geffen building, and finish under Levitated Mass. All of it is free.

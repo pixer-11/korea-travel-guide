@@ -1,6 +1,6 @@
 ---
 title: 'EL PATIO DE SAN LUIS: Where to Eat in Puebla (4.1★)'
-description: EL PATIO DE SAN LUIS is a mid-range Mexican restaurant at Av. 10 Ote. 4.1★ (1,905 reviews). What visitors say, hours, and tips.
+description: EL PATIO DE SAN LUIS is a mid-range Mexican restaurant at Av. 10 Ote. 2 in Puebla's Centro histórico, about five blocks north of the Zócalo. 4.1★ (1,905 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Puebla
 category: restaurant
@@ -57,7 +57,7 @@ faq:
     a: Templo de Santo Domingo and the Capilla del Rosario, the Zócalo and cathedral, the Biblioteca Palafoxiana, and El Parián market with the Barrio del Artista. All of them are a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-26'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/3426465_GlhXvs9On6RFH6gZXlPoSV3_pfKKcHMtUaPrHmSHI0Q.jpg
   credit: 'Photo: Foursquare user content (Patio de San Luis)'

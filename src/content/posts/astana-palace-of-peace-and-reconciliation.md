@@ -1,6 +1,6 @@
 ---
 title: "Palace of Peace and Reconciliation: Astana Travel Guide"
-description: "The Palace of Peace and Reconciliation in Astana is the glass-and-steel pyramid on Tauelsizdik Avenue, on the Left Bank beside Independence Square, and it holds an opera hall, a conference chamber and exhibition floors. 4.5★ (2,027 reviews). What visitors say, hours, and tips."
+description: The Palace of Peace and Reconciliation in Astana is the glass-and-steel pyramid on Tauelsizdik Avenue, on the right bank beside Independence Square, and it holds an opera hall, a conference chamber and exhibition floors. 4.5★ (2,027 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Astana"
 category: "attraction"
@@ -54,20 +54,21 @@ place:
 tags:
   - "astana"
   - "historic site"
-quickAnswer: "The Palace of Peace and Reconciliation in Astana is the glass-and-steel pyramid on Tauelsizdik Avenue, on the Left Bank beside Independence Square, and it holds an opera hall, a conference chamber and exhibition floors. It opens at 10am, and 10am–11am is the quietest hour on weekdays and weekends alike. On weekends, try not to arrive between 2pm and 6pm."
+quickAnswer: The Palace of Peace and Reconciliation in Astana is the glass-and-steel pyramid on Tauelsizdik Avenue, on the right bank beside Independence Square, and it holds an opera hall, a conference chamber and exhibition floors. It opens at 10am, and 10am–11am is the quietest hour on weekdays and weekends alike. On weekends, try not to arrive between 2pm and 6pm.
 faq:
-  - q: "When is the quietest time to visit the Palace of Peace and Reconciliation?"
-    a: "10am–11am is usually the quietest hour, on weekdays and weekends alike. On weekends, try not to arrive between 2pm and 6pm, when the lifts and the apex chamber are busiest."
-  - q: "What are the opening hours?"
-    a: "It usually opens at 10am and closes at 6pm, seven days a week. Check the official site before a holiday or a congress, when access can change."
-  - q: "How long do I need inside?"
-    a: "About an hour to an hour and a half for a guided tour from the opera hall level to the apex. Add twenty minutes to walk round the outside and see the pyramid from Independence Square."
-  - q: "Are tours available in English?"
-    a: "Yes. Tours run in Kazakh and Russian, with English-speaking guides at set times. Ask at the ticket desk on arrival, where the current prices and schedule are also posted."
-  - q: "What else is nearby?"
-    a: "Independence Square with the Kazakh Eli Monument, the Hazrat Sultan Mosque and the Shabyt Palace of Arts are all in the same Left Bank ensemble. Khan Shatyr, another Foster building, is a short taxi ride away."
+  - q: When is the quietest time to visit the Palace of Peace and Reconciliation?
+    a: 10am–11am is usually the quietest hour, on weekdays and weekends alike. On weekends, try not to arrive between 2pm and 6pm, when the lifts and the apex chamber are busiest.
+  - q: What are the opening hours?
+    a: It usually opens at 10am and closes at 6pm, seven days a week. Check the official site before a holiday or a congress, when access can change.
+  - q: How long do I need inside?
+    a: About an hour to an hour and a half for a guided tour from the opera hall level to the apex. Add twenty minutes to walk round the outside and see the pyramid from Independence Square.
+  - q: Are tours available in English?
+    a: Yes. Tours run in Kazakh and Russian, with English-speaking guides at set times. Ask at the ticket desk on arrival, where the current prices and schedule are also posted.
+  - q: What else is nearby?
+    a: Independence Square with the Kazakh Eli Monument, the Hazrat Sultan Mosque and the Shabyt Palace of Arts are all part of the same ensemble on the right bank. Khan Shatyr, another Foster building, is a taxi ride away on the other side of the river.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A pyramid on the steppe
@@ -109,9 +110,9 @@ Most visitors see the interior on a guided tour. Tours leave from the ticket des
 
 A few phrases help. "Saraı" is Kazakh for palace, and many locals simply call the building "the Pyramid" (Piramida in Russian). Any taxi driver will know it by that name.
 
-## Finding it on the Left Bank
+## Finding it on the right bank
 
-The pyramid stands on the Left Bank, Astana's government and monument district. It sits at the end of Tauelsizdik Avenue beside Independence Square. Ride-hailing apps such as Yandex Go are the easiest way to get there. Enter the address or "Palace of Peace and Reconciliation", and the driver will drop you near the mound.
+The pyramid stands on the right bank of the Esil (Ishim) river, not among the Left Bank towers around Baiterek. It sits on Tauelsizdik Avenue beside Independence Square. Ride-hailing apps such as Yandex Go are the easiest way to get there. Enter the address or "Palace of Peace and Reconciliation", and the driver will drop you near the mound.
 
 City buses also serve the avenue. The palace's official site and local journey planners show the current routes from the centre. The grounds are open and walkable, but Astana winters are harsh. In cold months, get dropped as close to the entrance as you can.
 
@@ -122,6 +123,6 @@ The pyramid is one of several large set pieces around the square. Most visitors 
 - **Kazakh Eli Monument**, a tall white column topped with a golden samruk bird, stands in Independence Square itself.
 - **Hazrat Sultan Mosque**, one of the largest mosques in Central Asia, has white domes visible from the palace grounds.
 - **Shabyt Palace of Arts**, a blue cylindrical building, is part of the same ensemble around the square.
-- **Khan Shatyr**, Foster's giant tent-shaped mall, is a short taxi ride across the Left Bank if you want to see the two Foster buildings together.
+- **Khan Shatyr**, Foster's giant tent-shaped mall, is on the Left Bank, a taxi ride across the river, if you want to see both Foster buildings in one day.
 
 A good order is the pyramid at opening, the square and the monument next, and the mosque last. By the time the weekend crowds reach the pyramid, you'll already have the stained glass behind you.

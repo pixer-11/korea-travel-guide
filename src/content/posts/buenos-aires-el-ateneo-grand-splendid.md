@@ -1,6 +1,6 @@
 ---
 title: 'El Ateneo Grand Splendid: Buenos Aires Travel Guide (4.8★)'
-description: El Ateneo Grand Splendid is a 1919 theatre turned bookshop at Av. 4.8★ (103,574 reviews). What visitors say, hours, and tips.
+description: El Ateneo Grand Splendid is a 1919 theatre turned bookshop on Avenida Santa Fe. 4.8★ (103,574 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: hidden-gem
@@ -98,7 +98,7 @@ faq:
       is lined with shops in both directions.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-26'
+updatedDate: '2026-12-26'
 ---
 ## A theatre that kept its bones
 
