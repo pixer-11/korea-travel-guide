@@ -39,8 +39,9 @@ faq:
   - q: Can I pay by card?
     a: UPI QR payments are the norm in Agra, and foreign cards are less reliable at smaller outlets. Carry some rupees as backup and ask for a bill for larger purchases.
 aiGenerated: true
-draft: false
+draft: true
 photoless: true
+heldReason: generic-topic
 ---
 
 ## Rakabganj, not the Taj Ganj strip

@@ -1,6 +1,6 @@
 ---
 title: "Aurora Emporium Art Gallery: Yellowknife Travel Guide"
-description: "Aurora Emporium Art Gallery is a small art gallery and gift shop at 4701 Franklin Ave in downtown Yellowknife, on the main street linking the downtown core to Old Town."
+description: Aurora Emporium Art Gallery sells Dene, Inuit and Métis art and crafts at 4701 Franklin Ave in downtown Yellowknife, on the main street down to Old Town.
 country: "Canada"
 region: "Yellowknife"
 category: "attraction"
@@ -37,33 +37,34 @@ place:
 tags:
   - "yellowknife"
   - "museum"
-quickAnswer: "Aurora Emporium Art Gallery is a small art gallery and gift shop at 4701 Franklin Ave in downtown Yellowknife, on the main street linking the downtown core to Old Town. It currently opens 11am–6pm Tuesday to Friday, with shorter afternoon hours on Saturday, Sunday and Monday, so it slots easily into the daylight hours before a night of aurora viewing. Give it 20–45 minutes."
+quickAnswer: Aurora Emporium Art Gallery sells Dene, Inuit and Métis art and crafts at 4701 Franklin Ave in downtown Yellowknife, on the main street down to Old Town. Think carvings, birch bark baskets, moosehide work and furs. It opens 11am–6pm Tuesday to Friday, with shorter afternoon hours on Saturday, Sunday and Monday, so it fits into the daylight before a night of aurora viewing. Give it 20–45 minutes.
 faq:
-  - q: "Where is Aurora Emporium Art Gallery?"
-    a: "At 4701 Franklin Ave in downtown Yellowknife, on the main avenue that runs down to Old Town. It's walkable from most downtown hotels."
-  - q: "What are the opening hours?"
-    a: "Currently 11am–6pm Tuesday to Friday, 12pm–5pm on Monday and Saturday, and 1pm–5pm on Sunday. Small shops can change their hours, so check before a special trip."
-  - q: "How long should I spend there?"
-    a: "Around 20–45 minutes is enough to browse. Pair it with the Prince of Wales Northern Heritage Centre or a walk down to Old Town."
-  - q: "Can I fit it in around aurora viewing?"
-    a: "Yes. Aurora tours usually go out late at night, and the shop's afternoon hours leave the evening free."
-  - q: "What else is nearby?"
-    a: "The Prince of Wales Northern Heritage Centre and the Legislative Assembly on Frame Lake, plus Old Town and the Bush Pilots Monument at the bottom of Franklin Avenue."
+  - q: Where is Aurora Emporium Art Gallery?
+    a: At 4701 Franklin Ave in downtown Yellowknife, on the main avenue that runs down to Old Town. It's walkable from most downtown hotels.
+  - q: What are the opening hours?
+    a: 11am–6pm Tuesday to Friday, 12pm–5pm on Monday and Saturday, and 1pm–5pm on Sunday. Small shops can change their hours, so call +1 867-688-0111 before a special trip.
+  - q: How long should I spend there?
+    a: Around 20–45 minutes is enough to browse. Pair it with the Prince of Wales Northern Heritage Centre or a walk down to Old Town.
+  - q: Can I fit it in around aurora viewing?
+    a: Yes. Aurora tours usually go out late at night, and the shop's afternoon hours leave the evening free.
+  - q: What else is nearby?
+    a: The Prince of Wales Northern Heritage Centre and the Legislative Assembly on Frame Lake, plus Old Town and the Bush Pilots Monument at the bottom of Franklin Avenue.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-26'
 ---
 
 ## A shop on Franklin Avenue
 
 Franklin Avenue is Yellowknife's spine. It runs downhill from the downtown office blocks toward Old Town and Great Slave Lake, and Aurora Emporium Art Gallery sits at number 4701, in the downtown stretch.
 
-This is a small, low-key stop. Google lists it as a gift shop, and the name tells you art is the point. It has a modest number of reviews, but they rate it consistently well. That puts it a little under the radar: a place you drop into between bigger sights rather than a destination with queues.
+This is a small, low-key stop with a clear focus. The gallery is northern-owned and sells Indigenous art and crafts from the Dene, Inuit and Métis of the Northwest Territories. Look for stone and bone carvings, birch bark baskets, moosehide work, furs, buffalo and muskox leather, and original paintings, with ordinary souvenirs alongside. The people who've reviewed it rate it well. It's a place to drop into between bigger sights, not one with queues.
 
 What's actually on the walls and shelves changes. Go in expecting to browse, not to tick off a fixed collection.
 
 ## Timing your visit
 
-Check the day before you set out, because the hours vary across the week. The current schedule is:
+The hours change with the day of the week, so check them before you set out:
 
 - **Tuesday to Friday:** 11am–6pm
 - **Monday and Saturday:** 12pm–5pm
@@ -95,6 +96,7 @@ Practical points:
 - **Tipping:** you don't tip in retail shops.
 - **Prices:** check the tag or ask at the counter. Don't assume small items are cheap or large ones are out of reach.
 - **Getting it home:** for larger or fragile pieces, ask about packing or shipping before you pay rather than discovering airline limits at the check-in desk.
+- **Fur, hide and bone:** some countries restrict what you can bring in, so check your own country's rules before you buy.
 - **Photos:** ask before photographing artwork. Images of an artist's work are part of their living.
 
 Winter visitors should also budget time for layers. Peeling off a parka in a small room takes a minute, and you'll want your hands free to look properly.

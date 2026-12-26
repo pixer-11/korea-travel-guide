@@ -1,55 +1,60 @@
 ---
 lang: es
 slug: phuket-day-night-of-phuket
-srcHash: '9f8a74ae3eef'
+srcHash: 'a1fa94a231a8'
 title: 'Day & Night Of Phuket: dónde comer'
-description: Day & Night Of Phuket es un restaurante tailandés informal y de mucho movimiento en Talat Yai, el casco antiguo de Phuket (Phuket Old Town), conocido sobre todo por sus platos del sur de Tailandia y de mariscos a precios moderados para la ciudad (nivel de precio 2 de Google).
-quickAnswer: Day & Night Of Phuket es un restaurante tailandés informal y de mucho movimiento en Talat Yai, el casco antiguo de Phuket, conocido sobre todo por sus platos del sur de Tailandia y de mariscos a precios moderados para la ciudad (nivel de precio 2 de Google). Con una calificación de 4.7 basada en más de 4,700 reseñas, es una opción confiable tanto para un almuerzo rápido después de recorrer las casas-tienda sino-portuguesas como para una cena más tranquila antes de acercarse al mercado nocturno. Conviene ir a media tarde-noche (entre las 5:30 y las 6:30 pm) para evitar la hora pico de la cena y aprovechar todavía la luz del día en las coloridas calles del casco antiguo.
+description: Day & Night Of Phuket es café, restaurante y bar en un edificio antiguo reformado de dos plantas, en Dibuk Road, en Phuket Old Town, con platos tailandeses, pizza y carnes. Con 4.7★ (5,305 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
+quickAnswer: Day & Night Of Phuket es café, restaurante y bar a la vez, en un edificio antiguo reformado de Dibuk Road, en Phuket Old Town. La carta reúne platos tailandeses, pizza, carnes y tartas, así que resuelve la cena de un grupo que no se pone de acuerdo. Abre todos los días a las 11am. A mediodía y a media tarde suele estar tranquilo. Se llena a partir de las 8pm entre semana y desde las 6pm los fines de semana, cuando conviene reservar.
 faq:
-  - q: ¿Dónde está exactamente Day & Night Of Phuket?
-    a: Se encuentra en Talat Yai, dentro del distrito de Mueang Phuket, la zona que se conoce popularmente como el casco antiguo de Phuket (Phuket Old Town), famosa por sus casas-tienda sino-portuguesas y por la calle peatonal dominical de Lard Yai.
-  - q: ¿Cómo llego sin auto?
-    a: Grab (la app de transporte) o un taxi con taxímetro son las opciones más sencillas, ya que Phuket no cuenta con metro ni tren. Desde Patong el trayecto ronda los 30-45 minutos; desde el aeropuerto, cerca de una hora.
-  - q: ¿Cuánto cuesta comer ahí?
-    a: 'El lugar se ubica en el nivel de precio 2 de Google, es decir, un precio moderado: hay que esperar la cuenta típica de un restaurante tailandés de gama media, ni de puesto callejero ni de alta cocina. Conviene confirmar los precios del menú en el sitio, ya que pueden cambiar.'
-  - q: ¿Cuál es el mejor horario para ir?
-    a: El almuerzo entre las 12:00 y la 1:30 pm o la cena entre las 5:30 y las 6:30 pm permiten evitar las horas de mayor afluencia. De noviembre a febrero el clima es más fresco y seco, ideal para combinar la comida con un paseo por el casco antiguo.
-  - q: ¿Qué hacer cerca después de comer?
-    a: Se puede caminar por Thalang Road y Soi Rommani para admirar la arquitectura del casco antiguo y el arte callejero, visitar la Casa Chinpracha (Chinpracha House) o planear la visita para un domingo por la noche y así llegar caminando en pocos minutos hasta la calle peatonal de Lard Yai.
+  - q: ¿Qué tipo de comida sirve?
+    a: Tailandesa y europea. La parte tailandesa incluye platos del sur y de Phuket. El resto es pizza, carnes, cafetería y repostería. En las reseñas se repiten la panceta crujiente, el curry de cangrejo y la pizza margarita.
+  - q: ¿Dónde está?
+    a: En Dibuk Road, en Phuket Old Town, cerca del centro comercial Limelight Avenue. Thalang Road, donde se monta el mercado callejero de los domingos, queda a unos minutos a pie.
+  - q: ¿Hace falta reservar?
+    a: Es buena idea para cenar en fin de semana, y cualquier noche si van en grupo. El teléfono es +66 76 219 788.
+  - q: ¿Cuándo hay menos gente?
+    a: Por lo general, de 11am a 2pm todos los días y, entre semana, también de 3pm a 5pm. Las horas de más gente son a partir de las 8pm entre semana y a partir de las 6pm los fines de semana.
+  - q: ¿Cómo se llega sin coche?
+    a: Pida un Grab o un taxi y diga que va a Dibuk Road. Son unos 30 a 45 minutos desde Patong y cerca de una hora desde el aeropuerto. Si ya está en Phuket Old Town, puede ir andando.
 ---
 
-## Por qué ir
+Se reconoce desde lejos. El edificio tiene dos plantas, una fachada de ladrillo y enlucido amarillo, una torre de cristal sobre la puerta y toldos de rayas encima de las mesas de la terraza. Los dueños llaman a ese estilo «castillo vintage». Era un edificio antiguo de Dibuk Road hasta que en 2020 lo reformó Day & Night, una pequeña cadena del sur de Tailandia.
 
-El casco antiguo de Phuket no anda escaso de restaurantes que persiguen "likes" de Instagram con comida mediocre, así que un local con calificación de 4.7 en más de 4,700 reseñas merece atención. Day & Night Of Phuket, ubicado en la zona de Talat Yai, dentro del distrito de Mueang Phuket, se ha ganado su reputación a la manera tradicional: cocina tailandesa constante, porciones generosas y un menú que no se siente simplificado para turistas.
+Dentro hay suelos de baldosa con dibujos, lámparas de araña en la planta de arriba y plantas por todas partes. La decoración es una colección de objetos europeos antiguos: maletas, cámaras, brújulas, teléfonos. Se presenta como café, restaurante y bar a la vez, y la gente lo usa así. Unos vienen a tomar café y tarta por la tarde, otros a cenar en familia y otros a tomar una copa con música en directo.
 
-El nombre ya sugiere su atractivo: funciona igual de bien como parada de mediodía para recargar energías después de recorrer los edificios patrimoniales de Thalang Road, que como base nocturna antes de dirigirse a la calle peatonal de Phuket (Lard Yai), que abre los domingos por la tarde-noche en ese mismo núcleo histórico.
+## Qué pedir
 
-## Cómo llegar
+La carta es larga y va de la cocina tailandesa a la europea.
 
-Talat Yai se encuentra en el corazón del casco antiguo de Phuket, el distrito famoso por su arquitectura sino-portuguesa, sus casas-tienda cerradas convertidas en cafeterías y los murales escondidos en callejones laterales. Phuket no tiene sistema ferroviario, así que la mayoría de los visitantes llega en scooter alquilada, Grab o taxi con taxímetro. Desde Patong o las playas de la costa oeste, el trayecto suele tomar entre 30 y 45 minutos, dependiendo del tráfico en la Ruta 4020 (Thepkrasattri Road).
+- **Tailandés:** hay también platos del sur y de Phuket. La panceta crujiente y el curry de cangrejo salen una y otra vez en las reseñas.
+- **Europeo:** las pizzas se hacen en un horno de piedra y las carnes tienen su propio apartado. Gustan la margarita y la hamburguesa smash.
+- **Dulces:** bingsu de mango (hielo raspado) y coulant de chocolate.
+- **Bebidas:** café de día y una larga lista de copas por la noche.
 
-Desde el Aeropuerto Internacional de Phuket conviene calcular cerca de una hora. Estacionar en el casco antiguo resulta complicado los fines de semana, sobre todo cerca de Thalang Road y Soi Rommani, por lo que llegar en Grab o taxi y caminar el último tramo suele ser menos estresante que buscar un lugar para el auto.
+La web del restaurante destaca el phalo tom saep, el guiso a las cinco especias en versión picante y ácida, y el bingsu con bi ko moi, el postre de arroz glutinoso negro de Phuket. La carta puede cambiar, así que pregunte si viene por un plato en concreto.
 
-## Qué comer
-
-Dado el nivel de precio (moderado, más o menos el mismo rango que un restaurante tailandés de gama media, ni puesto callejero ni alta cocina), el menú gira en torno a los sabores del sur de Tailandia y los mariscos al estilo Phuket: platos que recurren a la cúrcuma, la nuez de la india y ese perfil agrio-picante tan característico de la región.
-
-La identidad culinaria de Phuket mezcla influencias tailandesas, chinas hokkien y malayo-peranakanas, herencia del pasado minero y comercial de la isla, así que vale la pena buscar en el menú esos platos de cruce cultural: fideos salteados al estilo hokkien, curries con base de coco y mariscos frescos preparados de forma sencilla, con ajo, chile o limón.
-
-Con un volumen de reseñas tan alto, las porciones y la consistencia son claramente parte del atractivo. No se trata de un local que atiende tres mesas por noche, así que la alta rotación en la cocina ayuda a mantener los platos frescos.
+Es una solución cómoda cuando uno quiere curry y otro quiere pizza. Los precios son intermedios para Phuket: más que un puesto callejero y menos que el restaurante de un hotel.
 
 ## Cuándo ir
 
-El "Day & Night" del nombre describe bien cómo aprovechar el restaurante, ya que funciona tanto para el público del almuerzo como para el de la cena. Para almorzar, conviene apuntar entre las 12:00 y la 1:30 pm, antes de que el calor del mediodía llegue a su punto máximo, y luego refugiarse en algún café con aire acondicionado o en un museo (el Museo del Hotel Thavorn y el Museo Phuket Thai Hua quedan a poca distancia caminando dentro del casco antiguo).
+Abre todos los días a las 11am y cierra hacia medianoche. Si va tarde, pregunte hasta qué hora sirve la cocina.
 
-Para cenar, el horario de 5:30 a 6:30 pm evita la hora pico de 7:30 a 9 pm que satura a la mayoría de los restaurantes del casco antiguo cuando regresan los grupos que pasaron el día en la playa. Si la visita cae en domingo, cenar antes de que abra la calle peatonal de Lard Yai (por lo general, de media tarde a noche) permite comer primero y luego recorrer con calma los puestos de comida callejera y artesanías, sin hacer ambas cosas con el estómago vacío o demasiado lleno.
+- **Tranquilo:** de 11am a 2pm todos los días, y de 3pm a 5pm entre semana.
+- **Lleno:** a partir de las 8pm entre semana y desde las 6pm los fines de semana.
 
-De noviembre a febrero, Phuket disfruta del clima más fresco y seco del año, ideal para caminar después por el casco antiguo; de abril a octubre el calor y la humedad aumentan, por lo que conviene priorizar un horario temprano o tardío para comer.
+Un buen momento para llegar es un poco antes de la puesta de sol. Tendrá mesa cuando aún hay calma y verá el edificio tanto a la luz del día como iluminado. En fin de semana, llame antes al +66 76 219 788. Si viene por la música en directo, pregunte por ella al reservar.
 
-## Alrededores y consejos
+## Cómo llegar
 
-La cuadrícula de calles de Talat Yai invita a un paseo tranquilo: los rincones más fotogénicos del casco antiguo se concentran en Thalang Road, Dibuk Road y Soi Rommani, todos a entre 10 y 15 minutos caminando. Vale la pena combinar la comida con una visita a la Casa Chinpracha (Chinpracha House) o con el recorrido de arte callejero del casco antiguo de Phuket, dos referentes consolidados de la zona.
+El restaurante está en Dibuk Road, cerca del centro comercial Limelight Avenue. Desde Thalang Road, la calle principal de Phuket Old Town, son unos 500 metros a pie.
 
-Las reservas no suelen ser necesarias para este tipo de restaurante y este rango de precio, pero, dado el volumen de reseñas, llegar justo a la hora de apertura del servicio elegido reduce los tiempos de espera.
+- **Desde Patong:** de 30 a 45 minutos en Grab o taxi, según el tráfico.
+- **Desde el aeropuerto:** cerca de una hora.
+- **En moto o coche:** en Phuket Old Town cuesta aparcar, sobre todo en fin de semana. Si va a beber, vaya directamente en taxi.
 
-Como ocurre con la mayoría de los restaurantes independientes en Tailandia, conviene confirmar localmente, o a través de su contacto indicado, los horarios de apertura vigentes y cualquier detalle sobre los precios del menú, ya que estos datos cambian con más frecuencia que la comida misma.
+## Antes o después
+
+- **Thalang Road y Soi Rommanee:** las hileras de casas comerciales más conocidas, a un corto paseo.
+- **Mercado callejero de Lard Yai:** los domingos, desde el final de la tarde, Thalang Road se cierra al tráfico y se llena de puestos de comida y artesanía. Coma antes del mercado o bastante después, porque todo el barrio se llena.
+- **Museo Thai Hua:** la historia de las familias chinas de Phuket, en una antigua escuela de Krabi Road.
+- **Mirador de Khao Rang:** un parque en lo alto de una colina, justo al noroeste de la ciudad, con vistas sobre los tejados. Está a un trayecto corto y combina bien con una cena temprana aquí.

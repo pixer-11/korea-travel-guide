@@ -1,58 +1,74 @@
 ---
 lang: es
 slug: toronto-pocket-planet-canada
-srcHash: '09bd033f65f5'
+srcHash: '2201d06c7968'
 title: 'Pocket Planet Canada: guía de viaje de Toronto (4.9★)'
-description: Pocket Planet Canada es una atracción situada en 10 Dundas St E, en la esquina de Yonge con Dundas, en pleno centro de Toronto y a pocos pasos de la estación Dundas de la Línea 1. Con 4.9★ (4,024 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: Pocket Planet Canada es una atracción situada en 10 Dundas St E, en la esquina de Yonge con Dundas, en pleno centro de Toronto y a pocos pasos de la estación Dundas de la Línea 1. Entre semana, la franja más tranquila suele ser de 10am a 12pm. Conviene evitar los fines de semana entre las 12pm y las 6pm, que es cuando más gente acude. Actualmente cierra a las 9pm de jueves a sábado.
+description: Pocket Planet Canada, antes Little Canada, muestra todo el país en miniatura y en movimiento, dos plantas por debajo del cruce de Yonge con Dundas, en el centro de Toronto. Con 4.9★ (4,024 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
+quickAnswer: Pocket Planet Canada, antes Little Canada, es un mundo en miniatura bajo techo en 10 Dundas St E, en el centro de Toronto. Sus ocho zonas van de las cataratas del Niágara al Norte, con trenes en marcha y una luz que pasa del día a la noche. Abre todos los días a las 10am y cierra a las 6pm de domingo a miércoles y a las 9pm de jueves a sábado. Calcule unas dos horas. Los fines de semana, la franja de 12pm a 6pm suele ser la más concurrida.
 faq:
-  - q: ¿Dónde se encuentra Pocket Planet Canada?
-    a: Está en 10 Dundas St E (también figura como 319 Yonge St), Toronto, ON M5B 2G9, en la esquina noreste de Yonge con Dundas, frente al CF Toronto Eaton Centre.
-  - q: ¿Cómo se llega en transporte público?
-    a: Tome la Línea 1 (Yonge–University) hasta la estación Dundas, cuya salida da al mismo cruce. El tranvía 505 Dundas también para en Yonge, y la estación Queen queda a unos cinco minutos a pie hacia el sur.
-  - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana suele haber menos gente de 10am a 12pm, y también de 6pm a 7pm los jueves y viernes. En fin de semana, la franja más tranquila es de 6pm a 9pm, pero solo el sábado, ya que el domingo cierra a las 6pm. Evite los fines de semana entre las 12pm y las 6pm.
-  - q: ¿Abre por la tarde-noche?
-    a: Por ahora cierra a las 9pm de jueves a sábado y a las 6pm de domingo a miércoles. Consulte en la web oficial los cambios de horario en días festivos.
-  - q: ¿Qué más hay cerca?
-    a: El CF Toronto Eaton Centre está justo enfrente. El Elgin and Winter Garden Theatre y el Massey Hall quedan a pocos minutos a pie, y por Queen Street West se llega a Old City Hall y Nathan Phillips Square.
+  - q: ¿Es el mismo sitio que Little Canada?
+    a: Sí. La empresa británica Pocket Planet compró Little Canada en 2026 y le puso su nombre. El Canadá en miniatura sigue ahí, y quienes lo construyeron siguen vinculados al proyecto.
+  - q: ¿Cuánto dura la visita?
+    a: Unas dos horas. Los jueves, viernes y sábados cierra a las 9pm, pero la última entrada es a las 8pm. Los demás días, entre antes de las 4pm si quiere disponer de las dos horas.
+  - q: ¿Por dónde se entra?
+    a: Hay una puerta a pie de calle en 319 Yonge St. También puede entrar por 10 Dundas St E y bajar por la escalera mecánica hasta la planta B1. Si necesita ascensor, use la entrada de Dundas, tome los ascensores públicos que hay detrás del Starbucks hasta la B1 y pulse el botón de llamada.
+  - q: ¿Cuándo hay menos gente?
+    a: Entre semana, lo más tranquilo suele ser de 10am a 12pm, y los jueves y viernes también de 6pm a 7pm. Evite los fines de semana de 12pm a 6pm. El sábado, a partir de las 6pm suele volver la calma.
+  - q: ¿Se puede comer dentro, o salir y volver a entrar?
+    a: Ninguna de las dos cosas. No se vende comida y solo se puede llevar una botella de agua reutilizable. La entrada vale para un único acceso, así que coma antes. El CF Toronto Eaton Centre, al otro lado de la calle, tiene zonas de restauración.
 ---
 
-## En Yonge con Dundas, una planta más arriba
+Si busca Little Canada, es aquí. La empresa británica Pocket Planet la compró en 2026 y cambió el cartel. Lo que la gente viene a ver sigue en su sitio: Canadá en miniatura, repartido en unos 4,200 m² (45,000 pies cuadrados) bajo uno de los cruces más concurridos de Toronto.
 
-Se encuentra en el cruce más bullicioso de Toronto. Su dirección es 10 Dundas St E, aunque también figura como 319 Yonge St. Ocupa, por tanto, parte del gran bloque comercial del lado noreste de Yonge con Dundas, frente a la plaza pública de las pantallas gigantes.
+Ahí abajo nada se está quieto. Los trenes circulan, los coches se mueven solos, el agua corre y la luz pasa despacio del día a la noche, y vuelta a empezar. Viven allí más de 40,000 personas diminutas, así que cuanto más despacio camine, más cosas encontrará.
 
-Pocket Planet Canada está catalogada como atracción turística y, con más de 4,000 reseñas, recibe valoraciones muy altas de forma constante. Su nombre evoca un mundo reducido a pequeña escala. Como las exposiciones de este tipo de atracciones van cambiando, le recomendamos consultar en la web oficial qué se exhibe antes de ir.
+## Qué verá
 
-No es ningún secreto, sino un lugar muy conocido. Cuente con encontrarse a otros visitantes y elija bien el momento de su visita.
+Son ocho zonas y con ellas se recorre el país de costa a costa:
 
-## Cómo llegar a 10 Dundas East
+- **Little Toronto**: su Torre CN mide 3.7 m (12 pies) de alto.
+- **Little Niagara** y **Little Golden Horseshoe**: las cataratas y las ciudades que rodean el extremo oeste del lago Ontario.
+- **Little Ottawa** y **Petit Québec**: la capital y su vecina francófona.
+- **Little East Coast, Little West Coast y Little North**: los bordes del mapa.
 
-El metro es la forma más sencilla de llegar.
+Los maquetistas han escondido bromas por todas partes: escenas de cine, superhéroes, caras famosas. Los niños tienen además una misión. Un alce llamado Maurice se oculta en varios rincones, y el plano que le entregan trae las pistas.
 
-- **Metro:** la estación Dundas de la Línea 1 (Yonge–University) tiene salida justo en el cruce. Siga las indicaciones hacia Dundas Street East.
-- **Tranvía:** la línea 505 Dundas tiene parada en Yonge Street.
-- **A pie:** queda a unos cinco minutos al norte de la estación Queen. Si llueve o nieva, puede hacer todo el trayecto por dentro del CF Toronto Eaton Centre.
-- **En coche:** aparcar en el centro es caro y difícil, así que es preferible usar el transporte público siempre que se pueda.
+También puede escanearse y convertirse en una figura diminuta. Se paga aparte de la entrada. El aeropuerto en miniatura está previsto para 2027.
 
-## Cómo esquivar las aglomeraciones del sábado por la tarde
+## Cómo encontrar la entrada
 
-Acertar con la hora mejora mucho la visita. Por ahora abre todos los días a las 10am. De domingo a miércoles cierra a las 6pm, y de jueves a sábado, a las 9pm.
+Todo está bajo tierra, en la planta B2, así que no busque una fachada de museo.
 
-- **Entre semana:** de 10am a 12pm suele haber menos gente, de modo que llegar a la hora de apertura es la opción más segura.
-- **Tardes entre semana:** de 6pm a 7pm también hay calma, aunque solo jueves y viernes, ya que lunes, martes y miércoles cierra a las 6pm.
-- **Fines de semana:** procure no llegar entre las 12pm y las 6pm. Es la franja de mayor afluencia, y también la plaza exterior se llena.
-- **Tardes de fin de semana:** de 6pm a 9pm suele estar tranquilo, pero solo el sábado, porque el domingo cierra a las 6pm.
+- **Metro:** tome la Línea 1 hasta la estación TMU, que se llamó Dundas hasta diciembre de 2025. Desde el andén en dirección norte, siga la salida hacia 10 Dundas East.
+- **Tranvía:** el 505 Dundas para en Yonge con Dundas. Vaya a la esquina noreste.
+- **A pie:** hay una puerta a pie de calle en 319 Yonge St. También puede entrar por 10 Dundas St E y bajar por la escalera mecánica hasta la planta B1.
+- **Sillas de ruedas y carritos:** use la entrada de Dundas, tome los ascensores públicos que hay detrás del Starbucks hasta la B1 y pulse el botón de llamada. Alguien del personal le acompañará abajo.
+- **Coche:** el aparcamiento Green P está bajo la plaza de enfrente, en 20 Dundas Square.
 
-El pago funciona como en el resto de Canadá: casi en todas partes se acepta tarjeta y pago sin contacto, y en las atracciones con entrada no se deja propina. Consulte en la web oficial si es necesario reservar franja horaria y cuáles son los precios vigentes. Compruebe también los horarios de los días festivos, que pueden diferir del calendario semanal.
+## Horario y horas más tranquilas
 
-## Qué ver en los alrededores
+Abre todos los días a las 10am. Cierra a las 6pm de domingo a miércoles y a las 9pm de jueves a sábado, días en que la última entrada es a las 8pm. El día de Navidad está cerrado. El horario cambia a menudo en puentes, festivos y eventos privados, así que mire la web oficial, pocketplanet.ca, el día anterior.
 
-Todo lo que hay cerca queda a menos de diez minutos a pie.
+- **Entre semana:** lo más tranquilo suele ser de 10am a 12pm. La hora de más gente ronda las 3pm.
+- **Jueves y viernes por la tarde:** de 6pm a 7pm suele volver la calma.
+- **Fines de semana:** la gente se concentra de 12pm a 6pm. El sábado, vaya a partir de las 6pm; el domingo, a la hora de apertura.
 
-- **CF Toronto Eaton Centre:** justo al otro lado de Dundas. Tiene zonas de restauración y una galería con techo de cristal que se extiende hacia el sur hasta Queen Street.
-- **Elgin and Winter Garden Theatre:** un poco más abajo por Yonge Street. Es uno de los últimos teatros de dos salas superpuestas que siguen en funcionamiento.
-- **Massey Hall:** la histórica sala de conciertos de Toronto, hacia el este por Shuter Street.
-- **Old City Hall y Nathan Phillips Square:** hacia el oeste por Queen Street. En la plaza se encuentra el letrero de Toronto y, en invierno, una pista de patinaje.
+## Antes de comprar la entrada
 
-Gracias al horario ampliado de jueves a sábado, resulta fácil organizar un plan de tarde: visite Pocket Planet Canada después de las 6pm y, al salir, contemple ya de noche las pantallas iluminadas de Yonge con Dundas.
+- **Reserve si va en un día concurrido.** Hay taquilla, pero las entradas pueden agotarse.
+- **Tenga clara la fecha.** Las entradas de la web oficial no se reembolsan. Solo se puede cambiar el día, hasta 48 horas antes.
+- **Lleve tarjeta o móvil.** No se acepta efectivo.
+- **Coma antes.** Dentro no se vende comida y solo se puede llevar una botella de agua reutilizable. La entrada vale para un único acceso, de modo que no podrá salir a almorzar y volver.
+- **Los menores de 13 años** deben ir con un adulto.
+
+## Qué ver después en los alrededores
+
+Todo queda a unos diez minutos a pie, o menos.
+
+- **Sankofa Square:** la antigua Yonge-Dundas Square, con su muro de pantallas gigantes, está al otro lado de la calle.
+- **CF Toronto Eaton Centre:** también enfrente. Tiene zonas de restauración y una galería con techo de cristal que llega por el sur hasta Queen Street.
+- **Elgin and Winter Garden Theatre:** un poco más abajo por Yonge Street. Son dos teatros, uno encima del otro.
+- **Massey Hall:** la histórica sala de conciertos de Toronto, en Shuter Street.
+- **Old City Hall y Nathan Phillips Square:** hacia el oeste por Queen Street. En la plaza está el letrero de Toronto y, en invierno, una pista de patinaje.
+
+También es un buen plan para la noche. Si entra hacia las 6pm un jueves, viernes o sábado, al volver a la calle encontrará encendidas las pantallas de la plaza.

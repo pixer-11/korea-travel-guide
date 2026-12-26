@@ -1,9 +1,6 @@
 ---
 title: 'Day & Night Of Phuket: Where to Eat'
-description: >-
-  Day & Night Of Phuket is a casual, high-volume Thai restaurant in Talat Yai,
-  Phuket Old Town, best known for southern Thai and seafood dishes at moderate,
-  mid-range prices for the city (Google's price level 2).
+description: Day & Night Of Phuket is a two-storey café, restaurant and bar in a converted old building on Dibuk Road, Phuket Old Town, with Thai dishes, pizza and steaks. 4.7★ (5,305 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Phuket
 category: restaurant
@@ -21,12 +18,11 @@ gallery: []
 place:
   id: ChIJTUM8PVAxUDARxWCTIkMihDw
   name: Day & Night Of Phuket
-  address: 'Talat Yai, Mueang Phuket District, Phuket 83000, Thailand'
+  address: 1/5 Dibuk Rd, Talat Yai, Mueang Phuket District, Phuket 83000, Thailand
   rating: 4.7
   userRatingsTotal: 5305
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4360648010939719877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4360648010939719877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 7.885960900000001
   lng: 98.39106079999999
@@ -62,61 +58,65 @@ place:
     - 'Friday: 11:00 AM – 12:00 AM'
     - 'Saturday: 11:00 AM – 12:00 AM'
     - 'Sunday: 11:00 AM – 12:00 AM'
+  addressSource: https://www.khaosanroad.com/places/day-night-of-phuket
+  website: https://www.dayandnight.co.th/phuket/
 tags:
   - phuket
   - local restaurant
-quickAnswer: >-
-  Day & Night Of Phuket is a casual, high-volume Thai restaurant in Talat Yai,
-  Phuket Old Town, best known for southern Thai and seafood dishes at moderate,
-  mid-range prices for the city (Google's price level 2). With a 4.7 rating from
-  over 4,700 reviews, it's a reliable pick for both a quick lunch after
-  exploring the Sino-Portuguese shophouses and a longer dinner before hitting
-  the night market. Go early evening (around 5:30–6:30 pm) to avoid the dinner
-  rush and to still catch daylight on Old Town's colorful streets.
+quickAnswer: Day & Night Of Phuket is a café, restaurant and bar in a converted old building on Dibuk Road, in Phuket Old Town. The menu covers Thai dishes, pizza, steaks and cakes, so it suits a group that can't agree on dinner. It opens at 11am every day. Lunch and mid-afternoon are usually calm. It fills up after 8pm on weekdays and from 6pm at weekends, when it's wise to book.
 faq:
-  - q: Where exactly is Day & Night Of Phuket located?
-    a: It's in Talat Yai, within Mueang Phuket District — the neighborhood commonly called Phuket Old Town, known for Sino-Portuguese shophouses and the Sunday Lard Yai walking street.
+  - q: What kind of food does it serve?
+    a: Thai and European. The Thai side includes southern and Phuket dishes. The rest is pizza, steak, café food and baking. Reviewers often pick out the crispy pork belly, the crab curry and the margherita pizza.
+  - q: Where is it?
+    a: On Dibuk Road in Phuket Old Town, near the Limelight Avenue mall. Thalang Road, where the Sunday walking street market is held, is a few minutes away on foot.
+  - q: Do I need to book?
+    a: It's a good idea for dinner at the weekend, and on any evening if you're a group. The number is +66 76 219 788.
+  - q: When is it quiet?
+    a: Usually from 11am to 2pm every day, and on weekdays from 3pm to 5pm as well. The busiest hours are after 8pm on weekdays and after 6pm at weekends.
   - q: How do I get there without a car?
-    a: Grab (ride-hailing) or metered taxi are the easiest options since Phuket has no metro or train system. From Patong expect about 30–45 minutes; from the airport, closer to an hour.
-  - q: How much does a meal cost?
-    a: It sits at Google's price level 2, meaning moderate pricing. Expect a mid-range Thai restaurant bill rather than street-stall or fine-dining prices. Confirm current menu prices on-site since they can change.
-  - q: What's the best time to visit?
-    a: Lunch around 12:00–1:30 pm or dinner around 5:30–6:30 pm avoids peak crowds. November to February offers the coolest, driest weather for combining the meal with a walk through Old Town.
-  - q: What should I do nearby afterward?
-    a: Walk Thalang Road and Soi Rommani for Old Town architecture and street art, visit Chinpracha House, or time your visit for Sunday evening to catch Lard Yai Walking Street a short stroll away.
+    a: Call a Grab or a taxi and ask for Dibuk Road. It takes about 30 to 45 minutes from Patong and close to an hour from the airport. If you're already in the old town, you can walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-01'
+updatedDate: '2026-12-26'
 ---
 
-## Why go
+You'll spot it from down the street. The building has two floors, a front of brick and yellow plaster, a glass tower over the door and striped awnings above the café tables. The owners call the style a vintage castle. It was an old building on Dibuk Road until 2020, when Day & Night, a small chain from southern Thailand, converted it.
 
-Old Town Phuket isn't short on restaurants chasing Instagram likes with mediocre food, so a spot holding a 4.7 rating across more than 4,700 reviews is worth noting. Day & Night Of Phuket, tucked into the Talat Yai area of Mueang Phuket District, has built its reputation the old-fashioned way: consistent Thai cooking, generous portions, and a menu that doesn't feel dumbed down for tourists.
+Inside there are patterned tiles, chandeliers on the upper floor and plants everywhere. The decoration is a collection of old European things: suitcases, cameras, compasses, telephones. It calls itself a café, a restaurant and a bar in one, and people use it that way. Some come for coffee and cake in the afternoon, some for a family dinner, and some for a drink and live music.
 
-The name suggests its appeal, it works equally well as a midday refuel spot after wandering Thalang Road's heritage buildings, or as an evening base before you head toward Phuket Walking Street (Lard Yai), which runs Sunday evenings along the same historic core.
+## What to order
 
-## Getting there
+The menu is long, and it runs from Thai to European.
 
-Talat Yai sits in the heart of Phuket Old Town, the district famous for Sino-Portuguese architecture, shuttered shophouses turned cafes, and murals tucked into side alleys. There's no rail system in Phuket, so most visitors arrive by rented scooter, Grab, or metered taxi. If you're coming from Patong or the west coast beaches, expect roughly a 30–45 minute drive depending on traffic on Route 4020/Thepkrasattri Road.
+- **Thai:** there are southern and Phuket dishes among them. The crispy pork belly and the crab curry come up again and again in reviews.
+- **European:** the pizzas go into a stone oven, and steaks have a section of their own. Reviewers like the margherita and the smash burger.
+- **Sweet things:** mango bingsu (shaved ice) and chocolate lava cake.
+- **Drinks:** coffee by day, then a long list of drinks in the evening.
 
-From Phuket International Airport, budget closer to an hour. Parking in Old Town is tight on weekends, especially near Thalang Road and Soi Rommani, so arriving by Grab or taxi and walking the last stretch is usually less stressful than hunting for a spot.
+The restaurant's own website points to phalo tom saep, the five-spice stew in a hot and sour version, and to bingsu topped with bi ko moi, Phuket's black sticky rice pudding. The menu can change, so ask if you're coming for one dish.
 
-## What to eat
-
-Given the price level (moderate, roughly the same bracket as a mid-range Thai restaurant rather than a street stall or fine-dining venue), expect a menu built around southern Thai flavors and Phuket-style seafood, think dishes leaning on turmeric, cashew nuts, and the sour-spicy profile the region is known for. Phuket's culinary identity blends Thai, Chinese Hokkien, and Malay-Peranakan influences, a legacy of the island's tin-mining and trading past, so look for the crossover dishes on the menu: Hokkien-style stir-fried noodles, curries with a coconut base, and fresh seafood prepared simply with garlic, chili, or lime.
-
-Because reviewer volume is this high, portions and consistency are clearly part of the draw. This isn't a place serving three tables a night, so kitchen turnover tends to keep dishes fresh.
+It's a handy answer when one of you wants curry and another wants pizza. Prices are in the middle for Phuket: more than a street stall, less than a hotel restaurant.
 
 ## When to go
 
-"Day & Night" in the name is a fair description of how to use it, the restaurant suits both lunch and dinner crowds. For lunch, aim for 12:00–1:30 pm before the midday heat peaks, then retreat into an air-conditioned café or museum (the Thavorn Hotel Museum and Phuket Thai Hua Museum are both a short walk into Old Town).
+It opens at 11am every day and closes around midnight. If you're coming late, ask when the kitchen stops.
 
-For dinner, 5:30–6:30 pm beats the 7:30–9 pm rush that hits most Old Town restaurants once the day-trip crowds return from the beaches. If your visit lands on a Sunday, timing dinner before Lard Yai Walking Street opens (usually late afternoon into evening) lets you eat first, then browse street food stalls and local crafts without doing both on an empty or overly full stomach.
+- **Calm:** 11am to 2pm every day, and 3pm to 5pm on weekdays.
+- **Busy:** after 8pm on weekdays, and from 6pm at weekends.
 
-November through February brings Phuket's coolest, driest weather and the most comfortable conditions for walking Old Town afterward; April through October is hotter and wetter, so an early or late dining slot matters more.
+A little before sunset is a good time to arrive. You'll get a table while it's still calm, and you'll see the building both by daylight and lit up. At the weekend, call ahead on +66 76 219 788. If you're coming for the live music, ask about it when you book.
 
-## Nearby & tips
+## Getting there
 
-Talat Yai's grid of streets rewards a slow walk, Old Town's photogenic corners cluster around Thalang Road, Dibuk Road, and Soi Rommani, all within 10–15 minutes on foot. Pair a meal here with a stop at Chinpracha House or the Phuket Old Town street art trail, both established fixtures of the district. Reservations aren't typically required at this price and style of restaurant, but given the review volume, arriving right at opening for your chosen meal service reduces wait times.
+The restaurant is on Dibuk Road, near the Limelight Avenue mall. From Thalang Road, the main street of the old town, it's about 500 metres on foot.
 
-As with most independent restaurants in Thailand, confirm current opening hours and any menu price specifics locally or via their listed contact, since these details shift more often than the food itself.
+- **From Patong:** 30 to 45 minutes by Grab or taxi, depending on traffic.
+- **From the airport:** close to an hour.
+- **By scooter or car:** parking in the old town is tight, above all at the weekend. If you want a drink, take a taxi anyway.
+
+## Before or after
+
+- **Thalang Road and Soi Rommanee:** the best-known rows of old shophouses, a short walk away.
+- **Lard Yai walking street:** on Sundays, from late afternoon, Thalang Road closes to traffic and fills with food and craft stalls. Eat before the market or well after it, because the whole quarter gets busy.
+- **Thai Hua Museum:** the story of Phuket's Chinese families, in a former school on Krabi Road.
+- **Khao Rang:** the hilltop park just northwest of town, for a view over the roofs. It's a short ride, and it goes well with an early dinner here.
