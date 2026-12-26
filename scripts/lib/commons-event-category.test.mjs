@@ -46,3 +46,20 @@ test('pickPerformerCategory: namesakes are told apart by the guide, or not at al
     'Babymonster (musical group from South Korea)', 'one musical match needs no evidence');
   assert.equal(pickPerformerCategory('Khalid', ['Khalid (politician)', 'Khalid Sheikh']), null, 'not a musical category');
 });
+
+// 2026-12-26: one category, two championships. The figure skating guide wore a speed skater.
+test('namesSiblingEvent: this event\'s own name with one word inside it changed', async () => {
+  const { namesSiblingEvent } = await import('./commons.mjs');
+  const isu = 'ISU Four Continents Figure Skating Championships 2027';
+  assert.ok(namesSiblingEvent('ISU Four Continents Speed Skating Championships 2022 Centre de glaces Quebec 14', isu));
+  assert.ok(namesSiblingEvent('FIDE World FR Chess Championship 2019 - Wesley So', 'FIDE World Cadet Chess Championship 2026'));
+  for (const [file, name, why] of [
+    ['2019 ISU Four Continents Figure Skating Championships Anaheim', isu, 'a past edition'],
+    ['2020 Four Continents Championships Seoul ladies podium', isu, 'a shorter name names no other event'],
+    ['BNP Paribas Paris Masters 2015 final', 'Rolex Paris Masters', 'another sponsor in front'],
+    ['Babymetal - US Tour 2019 01', 'BABYMETAL World Tour 2026', 'an act is itself on every tour'],
+    ['Crowd at the 2023 Lucca Comics and Games', 'Lucca Comics and Games', 'the event itself'],
+    ['Start of the marathon', 'Bangkok Marathon', 'too short to tell'],
+    ['', isu, 'no name'],
+  ]) assert.equal(namesSiblingEvent(file, name), false, why);
+});

@@ -798,6 +798,27 @@ export function eventCategoryFits(title, name, region = '') {
   if (words.every((w) => place.has(w))) return false;
   return words.some((w) => place.has(w) && own.has(w));
 }
+/**
+ * Does the file spell out this event's own name with ONE word inside it changed?
+ * Category:Four Continents Championships holds the figure skaters and the speed
+ * skaters. On 2026-12-23 it gave the figure skating guide "ISU Four Continents
+ * SPEED Skating Championships 2022": the category fitted, and vision saw a skater.
+ * The changed word stands between words that agree, so another sponsor in front is
+ * still the same event. A touring act is itself on every tour ("Babymetal US Tour").
+ * Against the 1,684 event heroes of that day it refuses one, rightly: an adults'
+ * chess final on the World Cadet championship.
+ */
+export function namesSiblingEvent(file, name) {
+  if (/\b(tour|concert|live|fan ?meeting|showcase)\b/i.test(name)) return false;
+  const clean = (s) => allWords(s).filter((w) => !CAT_GLUE.has(w) && !/^\d+(st|nd|rd|th)?$/.test(w)).map(singular);
+  const own = clean(name);
+  const words = clean(file);
+  for (let i = 0; own.length > 2 && i + own.length <= words.length; i++) {
+    const off = own.flatMap((w, k) => (w === words[i + k] ? [] : [k]));
+    if (off.length === 1 && off[0] > 0 && off[0] < own.length - 1) return true;
+  }
+  return false;
+}
 export async function eventCategoryPhotos(name, { region = '', limit = 8 } = {}) {
   const n = String(name ?? '').trim();
   if (!n) return [];
@@ -822,6 +843,7 @@ export async function eventCategoryPhotos(name, { region = '', limit = 8 } = {})
     for (const t of [...years, `Category:${cat}`]) {
       const pages = (await commonsJson(fileQuery(t)))?.query?.pages ?? {};
       out.push(...Object.values(pages).map(pageToCandidate).filter(Boolean).filter(usableFile)
+        .filter((c) => !namesSiblingEvent(c.title, n))
         .sort((a, b) => (b.w || 0) - (a.w || 0))
         .map((c) => ({ ...c, via: 'event-category', category: t.replace(/^Category:/, '') })));
       if (out.length >= limit) break;
