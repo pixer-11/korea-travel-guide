@@ -51,7 +51,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A museum built into a fortress
 
 The Macao Museum is underground. Most of its galleries are cut into the hill beneath Mount Fortress, the Jesuit fort built in the early 1600s above what is now the Ruins of St. Paul's. You go in at the foot of thick stone ramparts and walk down into cool, low-lit rooms that run back into the slope.
@@ -86,7 +85,7 @@ From Senado Square, the walk to St. Paul's along Rua de São Paulo and the lanes
 
 ## Slipping past the St. Paul's crowd
 
-Most tour groups stop at the ruins, take their photos and turn back down the hill. The museum, a few minutes' climb higher, gets a fraction of that traffic. That makes it one of the quieter cultural stops in the historic centre. Here is how to make the most of the gap:
+Most tour groups stop at the ruins, take their photos and turn back down the hill. The museum, a few minutes' climb higher, gets a fraction of that traffic. That makes it one of the quieter cultural stops in the historic centre. A few ways to make the most of that quiet:
 
 - **Go in the morning.** Doors open at 10am. Arriving at opening usually puts you ahead of the midday rush on the steps below.
 - **Skip Mondays.** The museum is closed all day Monday. It is open the same hours, 10am to 6pm, every other day, weekends included.

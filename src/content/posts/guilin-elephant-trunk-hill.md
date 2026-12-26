@@ -70,7 +70,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-19'
 ---
-
 The hill looks exactly like its name promises, which is rarer than you'd think with these things. A karst outcrop rises from the riverbank and curves down into the water in one long grey-white sweep, and where the trunk would dip to drink, the rock has hollowed itself into a genuine arch you can see straight through, called Water-Moon Cave locally because the reflection under a full moon supposedly forms a perfect circle.
 
 ## Where it stands in the city
@@ -98,7 +97,7 @@ Spring and autumn give Guilin its clearest, least humid air, which matters here 
 
 ## Getting a quiet look at a busy icon
 
-This is one of Guilin's signature sights, so tour groups do stop here, usually mid-morning after breakfast and before lunch. Because it's currently under the radar compared to giants like Reed Flute Cave, arriving right at opening or in the last hour of daylight can still get you a stretch of riverbank without a crowd in the frame.
+This is one of Guilin's signature sights, so tour groups do stop here, usually mid-morning after breakfast and before lunch. Even so, arriving right at opening or in the last hour of daylight can still get you a stretch of riverbank without a crowd in the frame.
 
 Locals and regular visitors treat the far riverbank, away from the main entrance plaza, as the calmer spot to just sit and look at the hill rather than photograph it. Vendors near the entrance sell drinks and snacks at fairly standard tourist-park prices; card and mobile payment (WeChat Pay, Alipay) are the norm, though it helps to carry a little cash as backup.
 

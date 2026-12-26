@@ -42,7 +42,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Six riders, one course, no second chances
 
 Snowboard cross is the loudest discipline on a World Cup calendar. Riders start together from a row of gates and drop into a course of banked turns, rollers and kickers. Whoever crosses the line first moves on.
@@ -82,7 +81,7 @@ Race schedules in snow sports move with the weather. Organisers sometimes shift 
 
 ## Food and evenings between race days
 
-Georgian mountain food is heavy and warming. Menus in Gudauri restaurants typically include these:
+Georgian mountain food is heavy and warming, built around a few staples:
 
 - **Khinkali:** pleated dumplings filled with spiced meat and broth. You hold the knot, bite, sip the broth, and leave the knot on the plate.
 - **Khachapuri:** cheese-filled bread. The Adjarian version comes boat-shaped with an egg and butter in the middle.

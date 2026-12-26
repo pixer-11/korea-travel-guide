@@ -58,7 +58,7 @@ The bazaar sits in Seyhan, the central district on the west bank of the Seyhan R
 - **Taşköprü**, the Roman-era stone bridge across the Seyhan
 - **Sabancı Merkez Camii**, the large riverside mosque with six minarets, visible from much of the centre
 
-Flights now land at Çukurova International Airport, which replaced the old city-centre airport in 2024. It lies a fair drive west of town, and taxis and transfers cover the trip. On festival nights the old-town streets fill up, and taxis and walking are far simpler than finding parking.
+Flights now land at Çukurova International Airport. It lies a fair drive west of town, and taxis and transfers cover the trip. On festival nights the old-town streets fill up, and taxis and walking are far simpler than finding parking.
 
 ## What lands on the table
 

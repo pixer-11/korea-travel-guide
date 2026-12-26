@@ -44,7 +44,7 @@ draft: false
 ---
 ## Two nights in Ilsan
 
-LANY was set to play Goyang on October 3 and 4, 2026. The American pop band announced two shows at KINTEX, the Korea International Exhibition Center. It sits in Ilsanseo-gu, the planned new-town side of Goyang, about an hour from central Seoul by subway.
+LANY is set to play Goyang on October 3 and 4, 2026. The American pop band announced two shows at KINTEX, the Korea International Exhibition Center. It sits in Ilsanseo-gu, the planned new-town side of Goyang, about an hour from central Seoul by subway.
 
 KINTEX is not a purpose-built arena. It is a pair of huge exhibition buildings, Exhibition Center 1 and Exhibition Center 2. Their halls turn into concert floors with a stage at one end, a flat standing area and seating blocks. That layout shapes the night: sightlines depend far more on the section than they would in a raked stadium.
 
@@ -82,7 +82,7 @@ Tickets were sold through the official ticketing platform named in the promoter'
 
 Standing tickets in Korea usually carry an entry number. Staff call numbers in blocks, so a low number puts a fan near the barrier and a high number puts them further back. Showing up early does not move anyone up the order. Being there when the block is called is what counts.
 
-Here is how fans typically handle the day:
+A few practical points make the day easier:
 
 - **Merch.** Merchandise lines at KINTEX shows often open well before doors.
 - **Bags.** Bag rules vary by show, and lockers around big venues fill fast. A small crossbody bag saves trouble.

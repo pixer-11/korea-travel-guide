@@ -47,7 +47,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 Look up before you look at the shop windows. Above the neon signs and racks of discounted trainers, Shangxiajiu runs under a continuous row of qilou: shophouses whose upper floors jut out over the pavement on columns, forming a covered arcade. It was built that way so you could shop through Guangzhou's downpours and midday heat. It still works exactly as designed.
 
 This is old Guangzhou's Xiguan, the "Western Pass" district in Liwan, once the city's merchant quarter. The street is officially a stitched-together run of Shangjiu Road, Xiajiu Road and Dishifu Road, which is where the name comes from. Today it is part fashion bazaar, part snack crawl, part architecture lesson.
@@ -70,11 +69,11 @@ Step out into the middle of the street to see a facade properly. Under the arcad
 
 ## Eating your way down Dishifu Road
 
-Food is the strongest reason to come hungry. The Dishifu Road end has long been home to some of Guangzhou's best-known old names. Lianxianglou is famous for lotus-seed paste and mooncakes. Taotaoju is a classic dim sum tea house. Both have operated in the Xiguan area for generations.
+Food is the strongest reason to come hungry. The Dishifu Road end has long been home to some of Guangzhou's best-known old names. Lianxianglou and Taotaoju are both long-established names here, each with its own specialities. Both have operated in the Xiguan area for generations.
 
 Dessert is the local speciality. Look for shops selling the two Cantonese milk puddings:
 
-- **Shuang pi nai** (double-skin milk), a chilled, silky steamed milk custard; Nanxin on Dishifu Road is the name most people cite.
+- **Shuang pi nai** (double-skin milk), a chilled, silky steamed milk custard, is a dessert worth seeking out along Dishifu Road.
 - **Jiang zhuang nai** (ginger milk curd), hot milk set by fresh ginger juice, with a sharp, warming bite.
 
 Fill the gaps with street snacks from the counters along the arcade:
@@ -93,7 +92,7 @@ A few habits help:
 - **Choose your tea first.** Pu'er and jasmine are the safe defaults.
 - **Tap two fingers on the table** when someone tops up your cup; it's a quiet thank-you.
 - **Leave the teapot lid ajar** or tip it sideways when you want more hot water. Staff will refill it.
-- **Order a few dishes at a time.** Har gow, siu mai and char siu bao are the classic opening round.
+- **Order a few dishes at a time**, adding more as you go.
 
 ## Shopping without the hassle
 

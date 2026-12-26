@@ -94,4 +94,4 @@ That seafront promenade runs for kilometres past pebble beach, palms and cycle l
 
 Adjara is the region Batumi sits in. It gave Georgia its most famous dish: Adjaruli khachapuri, a boat-shaped bread filled with molten cheese and topped with an egg and a slab of butter. You stir the egg and butter into the cheese, then tear off the crust to dip.
 
-It is heavy food, and coaches tend to keep it for evenings after a round rather than lunches before one. Lighter options include grilled Black Sea fish and lobio, a bean stew served in a clay pot. Cards are widely accepted in Batumi's restaurants. Georgian lari in cash is handy for taxis that don't use an app and for market stalls. A service charge often appears on restaurant bills already.
+It is heavy food, and coaches tend to keep it for evenings after a round rather than lunches before one. Lighter options include grilled Black Sea fish and lobio, a bean stew served in a clay pot. Cards are accepted at most restaurants in Batumi. Georgian lari in cash is handy for taxis that don't use an app and for market stalls.

@@ -48,7 +48,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A seawall that faces the morning
 
 The water is on your east side here, and that changes everything. Dumaguete's boulevard runs along the edge of the bay with nothing between you and the Tañon Strait. The sun comes up out of the sea, not behind buildings. The extension carries that promenade further along the bay, past the stretch most visitors stop at.
@@ -85,7 +84,7 @@ Treat this as part of a longer loop, not a destination you take a tricycle to an
 - **Sit on the seawall, but watch the edge.** Families do it all evening. There is no rail on every section, and the drop is to rock and water.
 - **Dress for the town.** Dumaguete is a conservative, church-going city. Swimwear belongs on a beach, not on the promenade.
 
-Street food carts usually set up along the boulevard toward evening. Look for skewers grilled to order and fish balls dipped from a shared sauce jar. Point, pay, and eat standing up.
+Street food carts usually set up along the boulevard toward evening. Point, pay, and eat standing up.
 
 ## What to pair it with
 

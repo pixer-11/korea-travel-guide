@@ -41,7 +41,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 Picture a hangar-sized hall where the aisles are lined with books stacked spine-up on tables, most of them in Arabic. Publishers' banners hang over every stand. People push wheeled suitcases down the aisles, and those suitcases are for carrying books home, not clothes. This is the Cairo International Book Fair, which has been held every year since 1969 and is one of the largest book fairs in the Arab world.
 
 ## Fourteen days of paper in New Cairo
@@ -98,7 +97,7 @@ A few habits regulars share:
 
 - **A rolling bag or sturdy tote**, because Arabic hardbacks are heavy and the halls are long
 - **Photos of covers or ISBNs** of titles you are hunting for, to show at stands
-- **A few phrases**: "fi kitab…?" (do you have the book…?) gets you a long way
+- **A few phrases**: "fi kitab…?" (is there a book…?) gets you a long way
 - **Patience at signings**, where queues form around the better-known authors
 
 Prices appear on the books or on stand signs. They vary so much between publishers that comparing a few stands before buying is common.

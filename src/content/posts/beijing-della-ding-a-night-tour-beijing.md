@@ -46,7 +46,7 @@ This is a concert for people who know the words. Della Ding (丁当) brings her 
 
 Ding is a Taiwanese singer whose reputation rests on big, aching Mandopop ballads. Songs like 我爱他, 猜不透 and 手掌心 are the ones mainland audiences tend to sing back at full volume. Expect a room built around her voice: long held notes, slow builds and an arena that goes quiet before each chorus.
 
-The setlist and supporting acts are not part of the public schedule here. The fixed points are the date, the 19:00 start and the venue.
+The setlist and supporting acts are not part of the public schedule here. The fixed points are the date, the start time and the venue.
 
 ## Capital Indoor Stadium, an arena with Olympic history
 
@@ -72,7 +72,7 @@ Security works like an airport-lite screening, with bags scanned and liquids oft
 
 A few habits are common at Mandopop arena shows:
 
-- Fans usually arrive an hour or more before the 19:00 start to clear security and buy merchandise
+- Fans usually arrive an hour or more before the show starts to clear security and buy merchandise
 - Phones stay up for the hits, while the quieter songs get a hushed, still crowd
 - Singalongs are expected, and loud ones are welcome on the best-known choruses
 - Mobile payment (WeChat Pay or Alipay) is the default at stalls, and foreign cards linked to these apps work for most purchases
@@ -87,4 +87,4 @@ For a quicker meal, the Xizhimen area to the south-east has malls and food court
 
 ## Where the schedule lives
 
-Concert listings in mainland China are sold through the major ticketing platforms and the promoter's official channels, and that is where ticket tiers and seat maps appear. Prices vary by tier and section, and the platform listing is where those figures are posted. The fixed details for this stop are the date, December 19, 2026, the 19:00 start and Capital Indoor Stadium as the venue.
+Concert listings in mainland China are sold through the major ticketing platforms and the promoter's official channels, and that is where ticket tiers and seat maps appear. Prices vary by tier and section, and the platform listing is where those figures are posted. The fixed details for this stop are the date, December 19, 2026, the start time and Capital Indoor Stadium as the venue.

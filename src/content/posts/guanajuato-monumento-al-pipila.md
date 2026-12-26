@@ -99,7 +99,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-10-04'
 ---
-
 ## A miner with a torch over the city
 
 The statue honours a miner. Juan José de los Reyes Martínez, known as El Pípila, is remembered for an act on 28 September 1810, early in the War of Independence. He strapped a stone slab to his back as a shield and set fire to the wooden door of the Alhóndiga de Granaditas, the granary where royalist troops had barricaded themselves.
@@ -128,7 +127,7 @@ Railings run along the edge, and stalls sell snacks and souvenirs nearby. After 
 
 Mornings are the quiet window. Footfall is lowest from 7am to 10am on weekdays and from 7am to 9am on weekends. At that time you can stand at the railing without people behind you, and the low light falls across the facades.
 
-Try not to arrive on a weekend between 11am and 11pm. That's the busiest stretch, and the funicular queue backs up into Plaza Constancia. If sunset is your goal, go on a weekday and get to the terrace a good half hour early to claim a spot at the railing.
+Try to avoid arriving on a weekend around midday. That's the busiest stretch, and the funicular queue backs up into Plaza Constancia. If sunset is your goal, go on a weekday and get to the terrace a good half hour early to claim a spot at the railing.
 
 - Carry small cash for the funicular booth and the stalls.
 - Take photos of the statue from the terrace side, where you can get the city behind it.

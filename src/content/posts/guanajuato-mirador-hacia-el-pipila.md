@@ -67,7 +67,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A torch-bearer over the rooftops
 
 The statue faces the city, so you see its back as you climb. El Pípila is carved in pinkish cantera stone, a torch raised in one fist. Juan José de los Reyes Martínez, a miner, is remembered for strapping a stone slab to his back on 28 September 1810. With that shield he reached the door of the Alhóndiga de Granaditas and set it alight.
@@ -97,7 +96,7 @@ Thirty to forty-five minutes covers the views, photos and a snack. Give it longe
 
 Small things make this visit easier:
 
-- **Carry small peso notes.** The funicular booth and the snack and souvenir stalls along the terrace mostly deal in cash.
+- **Carry small peso notes.** Cash is the easiest way to cover any small purchases around the terrace.
 - **Ride down, not just up, at night.** The alleys are steep and unevenly lit after dark. Use the funicular while it runs, or walk down in a group.
 - **Shoot from the side rails.** The centre spot in front of the statue jams first. The edges of the terrace frame the basilica just as well.
 - **Pair it with the Alhóndiga.** Walk down, then cross town to the Alhóndiga de Granaditas. You'll be standing at the building El Pípila set on fire, now the regional history museum.

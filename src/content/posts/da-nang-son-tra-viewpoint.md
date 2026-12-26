@@ -76,7 +76,7 @@ Give the full loop 3–4 hours. Give the café itself 45 minutes to an hour, whi
 
 ## How a Son Tra café stop works
 
-Order before you sit down, or wait for staff to come to your table. Smaller cafés in Da Nang do both, so watch what the table next to you does. Point at the menu if you need to. "Một cà phê sữa đá" gets you one iced milk coffee.
+Order before you sit down, or wait for staff to come to your table. Smaller cafés in Da Nang do both, so watch what the table next to you does. Point at the menu if you need to. Asking for one iced milk coffee is usually enough to get started.
 
 Bring Vietnamese dong in small notes. Many cafés now also show a bank QR code at the till, but foreign cards often can't use it. Tipping isn't expected. Rounding up is fine.
 

@@ -50,7 +50,7 @@ Nancy Ajram has spent more than two decades as one of the biggest names in Arabi
 
 Ajram's catalogue spans early-career hits like "Ah W Noss" and "Yatabtab Wa Dallaa" through to her more recent radio staples. A headline arena date typically draws a set that leans on the songs audiences already know by heart. Shows of this kind usually feature a full band and a stage production scaled for a large indoor arena.
 
-The show was a seated-and-standing arena date, with one stage instead of several. Arabic pop concerts in Dubai tend to draw a mixed crowd of UAE residents and visitors flying in specifically for the date, since Gulf tour stops for top-tier Lebanese and Egyptian pop stars are relatively rare.
+The show was a seated-and-standing arena date, with a single stage. Arabic pop concerts in Dubai tend to draw a mixed crowd of UAE residents and visitors flying in specifically for the date, since Gulf tour stops for top-tier Lebanese and Egyptian pop stars are relatively rare.
 
 ## Coca-Cola Arena and how to reach it
 

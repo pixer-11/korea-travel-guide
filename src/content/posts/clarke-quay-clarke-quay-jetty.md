@@ -115,7 +115,7 @@ Walk a few steps further to see the historical markers along the promenade that 
 
 ## When to go
 
-Late afternoon (around 5-6:30pm) is the sweet spot: heat has eased, the light is good for photos, and you can watch the transition as the quay's decorative canopy and bridge lighting come on at dusk. Early morning (before 9am) is the quietest time if you just want the pier and river to yourself, since the bars and cruise crowds haven't arrived yet.
+Late afternoon (around 5-6:30pm) is the sweet spot: heat has eased, the light is good for photos, and you can watch the transition as the quay's decorative canopy and bridge lighting come on at dusk. Mornings tend to be quieter if you just want the pier and river to yourself, since the bars and cruise crowds haven't arrived yet.
 
 Avoid weekend evenings after 8pm if you want a calm look at the jetty. That's when the quay's nightlife crowd peaks and the promenade gets dense with foot traffic.
 

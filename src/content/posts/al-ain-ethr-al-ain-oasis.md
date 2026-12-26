@@ -91,7 +91,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'
 ---
-
 ## Why go
 
 Al Ain Oasis is one of the oldest continuously cultivated landscapes in the UAE, a 3,000-plus-acre expanse of date palms threaded with the traditional *falaj* irrigation channels that earned the oasis its UNESCO World Heritage listing in 2011. Most visitors come for the shaded walking trails and the Al Ain Oasis Eco-Centre, but few expect to find a genuinely well-made coffee inside the grounds.
@@ -106,7 +105,7 @@ If you're coming from Abu Dhabi city or Dubai, Al Ain is roughly a 90-minute to 
 
 ## What to see and drink
 
-Order-wise, expect the specialty-coffee staples, espresso, flat white, pour-over, and often a seasonal or Arabic-inflected drink using local dates or cardamom, a nod to the surrounding groves. Portions and pricing shift over time, so treat any menu figure you see online as approximate and confirm on-site rather than planning around it. Beyond the counter, the draw is the setting: many outlets like this one lean into oasis views or a courtyard framed by palm trunks and irrigation channels, letting you sip while looking at 4,000-year-old *falaj* engineering still doing its job.
+Order-wise, expect the specialty-coffee staples, espresso, flat white, pour-over, and often a seasonal or Arabic-inflected drink using local dates or cardamom, a nod to the surrounding groves. Portions and pricing shift over time, so treat any menu figure you see online as approximate and confirm on-site rather than planning around it. Beyond the counter, the draw is the setting: many outlets like this one lean into oasis views or a courtyard framed by palm trunks and irrigation channels, letting you sip while looking at historic *falaj* engineering still doing its job.
 
 After your coffee, walk the marked oasis paths, they loop past date, mango, and fig trees, with small placards explaining the falaj system's gravity-fed channels. The full oasis walk can take anywhere from 30 minutes to over an hour depending on the route you pick.
 

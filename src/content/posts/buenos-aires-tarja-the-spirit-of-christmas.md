@@ -77,4 +77,4 @@ A seated concert here follows theatre habits more than gig habits. These are the
 - **Applause:** Argentine audiences tend to sing along and chant a performer's name between songs. Football-style "olé, olé" chants are common at international concerts in Argentina.
 - **Phones:** filming a whole set blocks the people behind in a raked theatre. Most people keep it to a clip or two.
 
-Dinner usually comes after a show. Porteños eat late, and the parrillas and pizzerías along Avenida Corrientes, a few blocks south, serve well past 11pm. Many concertgoers end the night with a slice of fugazzeta there rather than eating beforehand.
+Dinner usually comes after a show. Porteños eat late, and the parrillas and pizzerías along Avenida Corrientes, a few blocks south, serve well past 11pm. Many concertgoers end the night with a slice of fugazzeta there.

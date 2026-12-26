@@ -59,12 +59,11 @@ draft: false
 photoless: true
 updatedDate: '2026-11-24'
 ---
-
 ## Why Talbing-Go
 
 Hahoe Folk Village draws visitors for its UNESCO-listed thatched and tile-roofed houses, the Nakdong River's oxbow bend, and the Hahoe Mask Museum, which houses the wooden talchum (mask dance) masks that gave the village its fame. Talbing-Go sits right at the museum, making it the natural stop for a meal that bookends a museum visit or a village walk without a special detour.
 
-With a 4.6 rating from 119 reviews and a moderate price level, it has built a solid reputation among the steady stream of day-trippers who pass through this corner of Pungcheon-myeon.
+With a moderate price level, it has built a solid reputation among the steady stream of day-trippers who pass through this corner of Pungcheon-myeon.
 
 The name itself nods to the "tal" (mask) heritage of the area, appropriate for a restaurant standing in the shadow of the mask museum's collection.
 

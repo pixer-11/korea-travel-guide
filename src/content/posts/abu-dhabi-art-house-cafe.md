@@ -112,13 +112,13 @@ There's no metro system in Abu Dhabi, so a taxi or ride-hailing app (Careem or U
 
 ## What to see and eat
 
-The draw is the split identity: half art gallery, half café. Etihad Modern Art Gallery showcases contemporary Emirati and regional art, and the cafe threads through and around the exhibition space, so a coffee here doubles as a mini gallery visit. On the menu, expect all-day breakfast plates (think shakshuka-style eggs, avocado toast, pancakes), a solid sandwich selection, fresh juices, and specialty coffee and tea, moderately priced, reflecting its café-with-ambition positioning rather than a budget grab-and-go spot.
+The draw is the split identity: half art gallery, half café. Etihad Modern Art Gallery showcases contemporary Emirati and regional art, and the cafe threads through and around the exhibition space, so a coffee here doubles as a mini gallery visit. On the menu, expect all-day breakfast plates, a solid sandwich selection, fresh juices, and specialty coffee and tea, moderately priced, reflecting its café-with-ambition positioning rather than a budget grab-and-go spot.
 
 Portions and presentation lean toward the Instagram-friendly, but the food holds up as a genuine brunch destination rather than just a backdrop. Plan for 45 minutes to an hour if you're just eating, or up to 90 minutes if you want to properly explore the gallery walls between courses.
 
 ## When to go
 
-Weekday mornings (roughly 9–11 a.m.) tend to be the calmest window, before the lunch crowd and before weekend brunch traffic builds. Fridays and Saturdays are consistently the busiest, especially late morning into early afternoon, so a table might mean a wait. Abu Dhabi's cooler months, from November through March, make any outdoor or courtyard seating far more comfortable; if you're visiting in summer, aim for the air-conditioned indoor gallery seating and go earlier to avoid the midday heat during the walk from your car or taxi.
+Weekday mornings (roughly 9–11 a.m.) tend to be the calmest window, before the lunch crowd and before weekend brunch traffic builds. Fridays and Saturdays are consistently the busiest, so a table might mean a wait. Abu Dhabi's cooler months, from November through March, make any outdoor or courtyard seating far more comfortable; if you're visiting in summer, aim for the air-conditioned indoor gallery seating and go earlier to avoid the midday heat during the walk from your car or taxi.
 
 ## How to visit like a local
 

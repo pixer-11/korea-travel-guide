@@ -50,10 +50,9 @@ eventOrganizer:
   name: 100x Hospitality
   url: https://www.100xhospitality.com
 ---
-
 ## Folk-pop at a beach resort
 
-Picture Noah Kahan's Vermont songs played on the Caribbean coast in January. That's the idea behind Out of the Blue. It's a destination festival, so the music, the beds and the beach are all inside one resort. Fans don't drive home after the encore. They walk back to their rooms.
+Picture Noah Kahan's Vermont songs played on the Caribbean coast in January. That's the idea behind the Out of the Blue Festival. It's a destination festival, so the music, the beds and the beach are all inside one resort. Fans don't drive home after the encore. They walk back to their rooms.
 
 Kahan grew up in Strafford, Vermont. His 2022 album *Stick Season* made him one of the biggest singer-songwriters in folk-pop, and his songs are full of small towns, long winters and family. Hearing those songs while the sea rolls in nearby is the whole joke of the event, and most of its appeal.
 

@@ -74,16 +74,15 @@ faq:
 aiGenerated: true
 updatedDate: '2026-12-01'
 ---
-
 ## Why go
 
 Telok Ayer Street is one of the best-preserved stretches of shophouse architecture in Chinatown, and My Awesome Cafe occupies one of these restored units, mixing exposed brick, salvaged furniture, and warm lighting into a space that feels more like a friend's well-decorated living room than a formal restaurant. The menu leans into handcrafted salads and sandwiches with a rotating wine and spirits list, which explains why it draws both the laptop-and-latte weekday crowd and a livelier dinner-and-drinks set on weekends.
 
-With a 4.7 rating across nearly 7,900 reviews, it's firmly one of the neighborhood's most talked-about cafes rather than a quiet local secret. Plan around the crowds rather than expecting to beat them.
+With a 4.7 rating from many reviews, it's firmly one of the neighborhood's most talked-about cafes rather than a quiet local secret. Plan around the crowds rather than expecting to beat them.
 
 ## Getting there
 
-The cafe sits at 202 Telok Ayer St, Singapore 068639, in the heart of Chinatown's Telok Ayer conservation district. The closest MRT station is Telok Ayer (Downtown Line), roughly a 5-minute walk. Take Exit A and head north along Telok Ayer Street, passing Thian Hock Keng Temple on your left. Alternatively, Tanjong Pagar MRT (East-West Line) is about a 10-minute walk from the opposite direction via Amoy Street.
+The cafe sits at 202 Telok Ayer St, Singapore 068639, within Chinatown's Telok Ayer conservation district. The closest MRT station is Telok Ayer (Downtown Line), roughly a 5-minute walk. Take Exit A and head north along Telok Ayer Street, passing Thian Hock Keng Temple on your left. Alternatively, Tanjong Pagar MRT (East-West Line) is about a 10-minute walk from the opposite direction via Amoy Street.
 
 Both routes are flat, shaded by shophouse facades for parts of the way, and walkable in normal daytime heat. Street parking along Telok Ayer and Amoy is metered and limited, so the train is the more reliable option, especially at lunch when the area is busy with office workers.
 
@@ -104,4 +103,3 @@ Given the venue's very-popular status, the smartest move is timing, not secrecy.
 Payment is almost always by card or mobile pay (PayNow, Grab Pay, and contactless cards are widely accepted across Singapore cafes), and tipping is not customary, a service charge, if any, is usually already built into the bill, so there's no need to leave extra cash. Order at your table once seated rather than at a counter, and if you want a specific salad or sandwich that's proven popular based on the review count, asking staff which dish is the current favorite is a normal and welcomed question.
 
 The most common visitor mistake is treating this as a quick coffee stop and rushing in without a table wait buffer, build in 15–20 minutes of flexibility, especially on Friday and Saturday evenings. Afterward, use the location to explore on foot: Thian Hock Keng Temple, Nagore Dargah, and the Amoy Street hawker stalls are all within a few minutes' walk, making this a natural anchor for a half-day Chinatown-and-CBD wander rather than a standalone destination.
-

@@ -54,6 +54,23 @@
    }
   ]
  },
+ "abu-dhabi-art-house-cafe": {
+  "steps": [
+   {
+    "from": "6da6b3636be4",
+    "to": "fb116204f728",
+    "at": "2026-12-26T18:42:43.498Z",
+    "removed": [
+     "The draw is the split identity: half art gallery, half café. Etihad Modern Art Gallery showcases contemporary Emirati and regional art, and the cafe threads through and around the exhibition space, so a coffee here doubles as a mini gallery visit. On the menu, expect all-day breakfast plates (think shakshuka-style eggs, avocado toast, pancakes), a solid sandwich selection, fresh juices, and specialty coffee and tea, moderately priced, reflecting its café-with-ambition positioning rather than a budget grab-and-go spot.",
+     "Weekday mornings (roughly 9–11 a.m.) tend to be the calmest window, before the lunch crowd and before weekend brunch traffic builds. Fridays and Saturdays are consistently the busiest, especially late morning into early afternoon, so a table might mean a wait. Abu Dhabi's cooler months, from November through March, make any outdoor or courtyard seating far more comfortable; if you're visiting in summer, aim for the air-conditioned indoor gallery seating and go earlier to avoid the midday heat during the walk from your car or taxi."
+    ],
+    "added": [
+     "The draw is the split identity: half art gallery, half café. Etihad Modern Art Gallery showcases contemporary Emirati and regional art, and the cafe threads through and around the exhibition space, so a coffee here doubles as a mini gallery visit. On the menu, expect all-day breakfast plates, a solid sandwich selection, fresh juices, and specialty coffee and tea, moderately priced, reflecting its café-with-ambition positioning rather than a budget grab-and-go spot.",
+     "Weekday mornings (roughly 9–11 a.m.) tend to be the calmest window, before the lunch crowd and before weekend brunch traffic builds. Fridays and Saturdays are consistently the busiest, so a table might mean a wait. Abu Dhabi's cooler months, from November through March, make any outdoor or courtyard seating far more comfortable; if you're visiting in summer, aim for the air-conditioned indoor gallery seating and go earlier to avoid the midday heat during the walk from your car or taxi."
+    ]
+   }
+  ]
+ },
  "abu-dhabi-bredx-festival-bryson-tiller-central-cee": {
   "steps": [
    {
@@ -145,6 +162,23 @@
      "- **From Abu Dhabi's international airport:** roughly 10 minutes by taxi.\n- **From central Abu Dhabi (Corniche, Al Maryah Island):** about 25–30 minutes by road.\n- **From Dubai:** around 1 hour 15 minutes on the E11 by car. Many fans make the trip down for a night show.\n- **Taxis:** the cream-and-white Abu Dhabi taxis are metered. Ride-hailing apps such as Careem and Uber also operate across the island.",
      "- **Lightsticks:** fans carry their official ones. SEVENTEEN fans use the CARATBONG, and (G)I-DLE fans have their own. At multi-act shows, people usually stay through other groups' sets out of courtesy rather than leave between them.\n- **Fan chants:** Gulf audiences learn the Korean fanchants and sing them loudly. Regulars know them by heart.\n- **Dress:** concert wear is relaxed. Malls and public areas on Yas still expect shoulders and knees covered, so many fans bring a layer for the walk in and out.\n- **Behaviour:** public displays of affection and public drunkenness are taken seriously here. Alcohol is served only in licensed venues.\n- **Filming:** phone clips are normal at K-pop shows. Professional cameras and drones are a different matter and are generally restricted.\n- **Leaving:** taxi ranks build up straight after a stadium-sized finale. Fans often walk toward Yas Mall or a hotel lobby and call a ride from there, where pickups move faster.",
      "November is the start of the pleasant season. Days are warm, often around 30°C, and evenings are comfortable outdoors. Fans in town for a show tend to fill the daytime with:"
+    ]
+   }
+  ]
+ },
+ "abu-dhabi-flavors-grill-abu-dhabi": {
+  "steps": [
+   {
+    "from": "11f20b2a8030",
+    "to": "6953f4e8d7b5",
+    "at": "2026-12-26T18:42:43.499Z",
+    "removed": [
+     "Payment is typically by card or cash, as with most standalone restaurants in the area; carrying some cash as a backup is sensible since smaller eateries in the port district don't always guarantee card machines are working. Tipping isn't obligatory in the UAE but rounding up or leaving 10% is common and appreciated when service has been attentive. The most common visitor mistake is treating this as a quick 20-minute stop, with mixed grill platters cooked to order and a restaurant this busy, budget closer to 45–60 minutes from ordering to finishing.",
+     "If you don't speak Arabic, staff in this touristed dining scene are used to English-speaking customers, so ordering by dish name (mixed grill, shish tawook, kofta) works fine without needing local phrases."
+    ],
+    "added": [
+     "Payment is typically by card or cash, as with most standalone restaurants in the area; carrying some cash as a backup is sensible since smaller eateries in the port district don't always guarantee card machines are working. Tipping isn't obligatory in the UAE but rounding up or leaving 10% is common and appreciated when service has been attentive. The most common visitor mistake is treating this as a quick 20-minute stop; with mixed grill platters cooked to order and a restaurant this busy, allow more time than you would for a quick bite.",
+     "If you don't speak Arabic, staff at busy grill restaurants like this are generally used to English-speaking customers, so ordering by dish name (mixed grill, shish tawook, kofta) works fine without needing local phrases."
     ]
    }
   ]
@@ -423,6 +457,17 @@
      "The Spartan World Championship was scheduled for four days in November 2026, on the dunes southeast of Abu Dhabi. It is the top event on the Spartan calendar, and its start corrals are built for international racers who qualified or trained for this race all season.",
      "The basics were simple. The event was scheduled for four days in November 2026, in the Al Wathba Desert near Abu Dhabi. Everything else, from which distances fell on which day to how elite qualification worked, came from Spartan itself."
     ]
+   },
+   {
+    "from": "af115fe1c44c",
+    "to": "da2375aafe4a",
+    "at": "2026-12-26T18:42:43.500Z",
+    "removed": [
+     "The Spartan World Championship was scheduled for four days in November 2026, on the dunes southeast of Abu Dhabi. It is the top event on the Spartan calendar, and its start corrals are built for international racers who qualified or trained for this race all season."
+    ],
+    "added": [
+     "The Spartan World Championship was scheduled for four days in November 2026, in the Al Wathba Desert near Abu Dhabi. It is the top event on the Spartan calendar, and its start corrals are built for international racers who qualified or trained for this race all season."
+    ]
    }
   ]
  },
@@ -569,6 +614,17 @@
      "December nights in Adana are cool even though the days are mild. Layers suit the evening, since most of it happens outdoors. This is also a working bazaar district, where pavements are uneven and lanes are narrow.",
      "Sunday mornings in Adana suit a slow walk along the river. Taşköprü crosses the Seyhan, and the Sabancı Merkez Camii grounds lie a short stroll away. A bowl of tripe soup or a glass of şalgam is the local morning cure."
     ]
+   },
+   {
+    "from": "e16af55c2e58",
+    "to": "77bd24c8fab6",
+    "at": "2026-12-26T18:42:43.502Z",
+    "removed": [
+     "Flights now land at Çukurova International Airport, which replaced the old city-centre airport in 2024. It lies a fair drive west of town, and taxis and transfers cover the trip. On festival nights the old-town streets fill up, and taxis and walking are far simpler than finding parking."
+    ],
+    "added": [
+     "Flights now land at Çukurova International Airport. It lies a fair drive west of town, and taxis and transfers cover the trip. On festival nights the old-town streets fill up, and taxis and walking are far simpler than finding parking."
+    ]
    }
   ]
  },
@@ -697,6 +753,51 @@
    }
   ]
  },
+ "ajman-ajman-museum": {
+  "steps": [
+   {
+    "from": "20ea2e63c6df",
+    "to": "89a73f7fa6b3",
+    "at": "2026-12-26T18:42:43.503Z",
+    "removed": [
+     "Ajman Museum is well-known rather than obscure, so don't expect an empty building, but crowd patterns are predictable and easy to work around. Arrive at opening or in the last hour before closing to dodge the coach-tour window, and note that ticket booths in Ajman's municipal attractions typically accept both cash (UAE dirhams) and card, so either works. There's rarely a long queue, but if a school group arrives, it's worth touring the galleries in reverse order to stay ahead of the crowd rather than waiting behind it."
+    ],
+    "added": [
+     "Ajman Museum is well-known rather than obscure, so don't expect an empty building, but crowd patterns are predictable and easy to work around. Visiting outside the busiest midday hours makes for a calmer walkthrough, and note that ticket booths in Ajman's municipal attractions typically accept both cash (UAE dirhams) and card, so either works. There's rarely a long queue, but if a school group arrives, it's worth touring the galleries in reverse order to stay ahead of the crowd rather than waiting behind it."
+    ]
+   }
+  ]
+ },
+ "al-ain-al-fanar-restaurant-cafe": {
+  "steps": [
+   {
+    "from": "23acd7598cd4",
+    "to": "6b64c640ea70",
+    "at": "2026-12-26T18:42:43.504Z",
+    "removed": [
+     "Given the venue's popularity, timing matters more than usual. Lunch service tends to peak between 1pm and 3pm, especially on weekends (Thursday–Saturday in the UAE), so an earlier lunch around 12:30–1pm or a later one closer to 3pm will mean shorter waits. Dinner gets busy after 8pm, particularly during cooler months (November–March) when outdoor and souq foot traffic increases in Al Ain generally."
+    ],
+    "added": [
+     "Given the venue's popularity, timing matters more than usual. Lunch service gets busiest on weekends (Thursday–Saturday in the UAE), so arriving outside the busiest stretch will mean shorter waits. Dinner gets busy after 8pm, particularly during cooler months (November–March) when outdoor and souq foot traffic increases in Al Ain generally."
+    ]
+   }
+  ]
+ },
+ "al-ain-ethr-al-ain-oasis": {
+  "steps": [
+   {
+    "from": "639920bb3487",
+    "to": "441a76305706",
+    "at": "2026-12-26T18:42:43.506Z",
+    "removed": [
+     "Order-wise, expect the specialty-coffee staples, espresso, flat white, pour-over, and often a seasonal or Arabic-inflected drink using local dates or cardamom, a nod to the surrounding groves. Portions and pricing shift over time, so treat any menu figure you see online as approximate and confirm on-site rather than planning around it. Beyond the counter, the draw is the setting: many outlets like this one lean into oasis views or a courtyard framed by palm trunks and irrigation channels, letting you sip while looking at 4,000-year-old *falaj* engineering still doing its job."
+    ],
+    "added": [
+     "Order-wise, expect the specialty-coffee staples, espresso, flat white, pour-over, and often a seasonal or Arabic-inflected drink using local dates or cardamom, a nod to the surrounding groves. Portions and pricing shift over time, so treat any menu figure you see online as approximate and confirm on-site rather than planning around it. Beyond the counter, the draw is the setting: many outlets like this one lean into oasis views or a courtyard framed by palm trunks and irrigation channels, letting you sip while looking at historic *falaj* engineering still doing its job."
+    ]
+   }
+  ]
+ },
  "alanya-alanya-seyir-terasi": {
   "steps": [
    {
@@ -791,6 +892,23 @@
    }
   ]
  },
+ "alcaniz-motogp-aragon-grand-prix": {
+  "steps": [
+   {
+    "from": "3a845a2262da",
+    "to": "7e728b94c2bc",
+    "at": "2026-12-26T18:42:43.507Z",
+    "removed": [
+     "MotorLand Aragón is one of the more technical, fan-friendly tracks on the MotoGP calendar, a 5.3 km circuit with a long back straight, tight infield chicanes, and grandstands that give a genuine sightline advantage over some of the sport's bigger, more sprawling venues. The Aragon Grand Prix was set for August 28–30, 2026, a full three-day weekend of free practice, qualifying, and races across MotoGP, Moto2, and Moto3, plus the supporting series that typically fill out the schedule.",
+     "The August 28–30 dates sat in the heart of Aragón's hot late-summer stretch, daytime temperatures in the region can climb into the mid-30s Celsius at that time of year. Practice sessions run Friday, qualifying Saturday, and the main races Sunday afternoon, with MotoGP in the headline slot."
+    ],
+    "added": [
+     "MotorLand Aragón is one of the more technical, fan-friendly tracks on the MotoGP calendar, a 5.3 km circuit with a long back straight, tight infield chicanes, and grandstands that give a genuine sightline advantage over some of the sport's bigger, more sprawling venues. The Aragon Grand Prix is scheduled for August 28–30, 2026, a full three-day weekend of free practice, qualifying, and races across MotoGP, Moto2, and Moto3, plus the supporting series that typically fill out the schedule.",
+     "The August 28–30 dates fall during Aragón's hot late-summer stretch, when daytime temperatures in the region can climb into the mid-30s Celsius. Practice sessions run Friday, qualifying Saturday, and the main races Sunday afternoon, with MotoGP in the headline slot."
+    ]
+   }
+  ]
+ },
  "alishan-fenqihu-old-street": {
   "steps": [
    {
@@ -828,6 +946,21 @@
     ],
     "added": [
      "Give yourself 2.5 to 4 hours for a there-and-back walk at an unhurried pace, more if you continue on to Pontone or Scala and come back by bus. The trail is rocky, sometimes slick with spray, and involves real elevation gain, so this isn't a stroll in sandals; trail runners or hiking shoes make a genuine difference here."
+    ]
+   }
+  ]
+ },
+ "andong-talbing-go": {
+  "steps": [
+   {
+    "from": "8eaefcebba08",
+    "to": "fbf86200f86e",
+    "at": "2026-12-26T18:42:43.509Z",
+    "removed": [
+     "With a 4.6 rating from 119 reviews and a moderate price level, it has built a solid reputation among the steady stream of day-trippers who pass through this corner of Pungcheon-myeon."
+    ],
+    "added": [
+     "With a moderate price level, it has built a solid reputation among the steady stream of day-trippers who pass through this corner of Pungcheon-myeon."
     ]
    }
   ]
@@ -921,6 +1054,17 @@
     ],
     "added": [
      "- **The badge stays visible at all times.** Security checks it at every internal checkpoint, not just the gate.\n- **A refillable water bottle and a power bank are standard kit.** Plenary sessions often overrun the published finish, and sockets near seating fill up first.\n- **Cards work almost everywhere.** Turkish shops and restaurants take them widely, though small cafés and dolmuş minibuses still prefer Turkish lira in cash.\n- **Tipping is modest.** Rounding up or leaving around 5–10% is the norm in restaurants. In a çay ocağı tea counter, people simply hand over coins.\n- **Two words go a long way.** \"Thank you\" and \"the bill, please\" cover most evenings."
+    ]
+   },
+   {
+    "from": "0c90f2ca5a21",
+    "to": "aacf9bcd3867",
+    "at": "2026-12-26T18:42:43.510Z",
+    "removed": [
+     "- **The badge stays visible at all times.** Security checks it at every internal checkpoint, not just the gate.\n- **A refillable water bottle and a power bank are standard kit.** Plenary sessions often overrun the published finish, and sockets near seating fill up first.\n- **Cards work almost everywhere.** Turkish shops and restaurants take them widely, though small cafés and dolmuş minibuses still prefer Turkish lira in cash.\n- **Tipping is modest.** Rounding up or leaving around 5–10% is the norm in restaurants. In a çay ocağı tea counter, people simply hand over coins.\n- **Two words go a long way.** \"Thank you\" and \"the bill, please\" cover most evenings."
+    ],
+    "added": [
+     "- **The badge stays visible at all times.** Security checks it at every internal checkpoint, not just the gate.\n- **A refillable water bottle and a power bank are standard kit.** Plenary sessions often overrun the published finish, and sockets near seating fill up first.\n- **Cards work almost everywhere.** Turkish shops and restaurants take them widely, though small cafés and dolmuş minibuses still prefer Turkish lira in cash.\n- **Tipping is modest.** Rounding up is common in restaurants. In a çay ocağı tea counter, people simply hand over coins.\n- **Two words go a long way.** \"Thank you\" and \"the bill, please\" cover most evenings."
     ]
    }
   ]
@@ -1669,6 +1813,21 @@
    }
   ]
  },
+ "bali-cure-bali": {
+  "steps": [
+   {
+    "from": "2bbb2821e601",
+    "to": "3506f8961910",
+    "at": "2026-12-26T18:42:43.512Z",
+    "removed": [
+     "As a resort restaurant attached to a new luxury property, Cure Bali likely serves both lunch and dinner, with dinner the more natural showcase for a tasting-menu-driven concept. Evenings in Canggu also come with cooler temperatures and, depending on the restaurant's setting within the resort, potential sunset or evening ambiance worth timing for. Because it is newly launched and generating buzz, expect early interest from both tourists and Bali's expat dining crowd, booking a table well ahead of your trip, rather than deciding spontaneously, is the safer approach."
+    ],
+    "added": [
+     "As a resort restaurant attached to a new luxury property, Cure Bali is positioned as a dinner destination, with dinner the more natural showcase for a tasting-menu-driven concept. Evenings in Canggu also come with cooler temperatures and, depending on the restaurant's setting within the resort, potential sunset or evening ambiance worth timing for. Because it is newly launched and generating buzz, expect early interest from both tourists and Bali's expat dining crowd, booking a table well ahead of your trip, rather than deciding spontaneously, is the safer approach."
+    ]
+   }
+  ]
+ },
  "bandung-playlist-rewind-festival-2026": {
   "steps": [
    {
@@ -2002,6 +2161,21 @@
    }
   ]
  },
+ "bangkok-blue-25th-anniversary-tour-bangkok": {
+  "steps": [
+   {
+    "from": "884c5a59eb4f",
+    "to": "46ca44878616",
+    "at": "2026-12-26T18:42:43.513Z",
+    "removed": [
+     "A mall venue has its own rhythm. Here is how Bangkok concert nights at Emsphere tend to work."
+    ],
+    "added": [
+     "A mall venue has its own rhythm. Here is how a show night at Emsphere tends to unfold."
+    ]
+   }
+  ]
+ },
  "bangkok-bts-world-tour-arirang-in-bangkok": {
   "steps": [
    {
@@ -2085,6 +2259,17 @@
      "The usual show-night kit for a Bangkok stadium concert:",
      "- The ticket in the official app, plus the matching ID\n- A charged phone, with a Grab or Bolt account already set up\n- An ARMY Bomb with fresh batteries, already paired\n- Water and a hand fan for the hot concrete stands, where bag rules allow them\n- A meeting point agreed with friends, because mobile data often struggles once the bowl is full",
      "Gate times and entry rules usually vary from night to night at multi-show stadium runs like this one."
+    ]
+   },
+   {
+    "from": "1fdb2b8b2a9d",
+    "to": "e748838aaf76",
+    "at": "2026-12-26T18:42:43.514Z",
+    "removed": [
+     "The real problem is the end of the night. When 50,000 people leave the stadium at the same moment, the roads around the complex jam. A common tactic is to walk 15 to 20 minutes away from the stadium before hailing a ride. Fans usually head for Ramkhamhaeng University or the Hua Mak station area."
+    ],
+    "added": [
+     "The real problem is the end of the night. When a full stadium empties at the same moment, the roads around the complex jam. A common tactic is to walk 15 to 20 minutes away from the stadium before hailing a ride. Fans usually head for Ramkhamhaeng University or the Hua Mak station area."
     ]
    }
   ]
@@ -2263,6 +2448,23 @@
     ],
     "added": [
      "The museum is closed Mondays and Tuesdays, so plan your visit for Wednesday through Sunday. The museum offers free guided tours in English on select days, with Thai tours more frequent. Check the schedule posted at the entrance or ask at the ticket counter when you arrive, since these can shift. Mornings are cooler and calmer than afternoons, and going earlier also means better natural light for the murals in the un-air-conditioned pavilions."
+    ]
+   }
+  ]
+ },
+ "bangkok-saladaeng": {
+  "steps": [
+   {
+    "from": "037dd7e89886",
+    "to": "029cddf592f1",
+    "at": "2026-12-26T18:42:43.514Z",
+    "removed": [
+     "The \"four zones\" structure means Saladaeng isn't a single bar counter with tables radiating out. Expect distinct areas that likely shift in mood from lounge-like seating to a more open-air bar-facing section with direct skyline views, given the format of comparable social clubs in the region. The Fritz Hansen furniture is the throughline: pieces like the Egg Chair or Swan Chair scattered through a rooftop setting is a deliberate design statement, aimed at a crowd that treats the venue as much as a design destination as a drinking one.",
+     "Sunset and the hour after are the obvious draw for any high-floor Bangkok venue, Bangkok's sun sets year-round between roughly 6:00 and 6:45 pm, with the coolest, clearest air typically from November through February during the dry season. Rainy season (roughly June to October) brings dramatic cloud cover that can make for striking photos but also real risk of a washed-out view, so build in flexibility if visiting outdoors matters to you."
+    ],
+    "added": [
+     "The \"four zones\" structure means Saladaeng isn't a single bar counter with tables radiating out. Expect distinct areas that likely shift in mood from lounge-like seating to a more open-air bar-facing section with direct skyline views, given the format of comparable social clubs in the region. The Fritz Hansen furniture is the throughline: pieces like the Egg Chair or Swan Chair scattered through a rooftop setting make a deliberate design statement, aimed at a crowd that treats the venue as much as a design destination as a drinking one.",
+     "Sunset and the hour after are the obvious draw for any high-floor Bangkok venue, with the coolest, clearest air typically from November through February during the dry season. Rainy season (roughly June to October) brings dramatic cloud cover that can make for striking photos but also real risk of a washed-out view, so build in flexibility if visiting outdoors matters to you."
     ]
    }
   ]
@@ -2491,6 +2693,17 @@
     "added": [
      "The 2026 edition had no single date. The format has no wristband and no festival ground. Every concert is a separate night in a real hall with its own ticket, so audiences pick the artists they want and skip the rest.",
      "The 2026 programme ran across multiple dates, and each concert sold its own ticket. Tickets were sold per concert rather than as a festival pass. L'Auditori also carries the concerts it hosts in its own season programme."
+    ]
+   },
+   {
+    "from": "b6e40cf2d6d7",
+    "to": "61bbf8c18cd2",
+    "at": "2026-12-26T18:42:43.515Z",
+    "removed": [
+     "The 2026 edition had no single date. The format has no wristband and no festival ground. Every concert is a separate night in a real hall with its own ticket, so audiences pick the artists they want and skip the rest."
+    ],
+    "added": [
+     "The 2026 edition ran across multiple dates rather than a single one. The format has no wristband and no festival ground. Every concert is a separate night in a real hall with its own ticket, so audiences pick the artists they want and skip the rest."
     ]
    }
   ]
@@ -2922,6 +3135,17 @@
     "added": [
      "Picture rows of tables with boards and clocks. Behind each one sits a child whose feet may not reach the floor. That is the FIDE World Cadet Chess Championship, and the 2026 edition was set to take place in Batumi, Georgia, from November 21 to 29, 2026."
     ]
+   },
+   {
+    "from": "9d2746b836d5",
+    "to": "f1f5a5194c52",
+    "at": "2026-12-26T18:42:43.516Z",
+    "removed": [
+     "It is heavy food, and coaches tend to keep it for evenings after a round rather than lunches before one. Lighter options include grilled Black Sea fish and lobio, a bean stew served in a clay pot. Cards are widely accepted in Batumi's restaurants. Georgian lari in cash is handy for taxis that don't use an app and for market stalls. A service charge often appears on restaurant bills already."
+    ],
+    "added": [
+     "It is heavy food, and coaches tend to keep it for evenings after a round rather than lunches before one. Lighter options include grilled Black Sea fish and lobio, a bean stew served in a clay pot. Cards are accepted at most restaurants in Batumi. Georgian lari in cash is handy for taxis that don't use an app and for market stalls."
+    ]
    }
   ]
  },
@@ -2992,6 +3216,21 @@
     ],
     "added": [
      "This is a concert for people who know the words. Della Ding (丁当) brings her 'A Night Tour' to Beijing on Saturday, December 19, 2026. The Chinese title, 夜游2.0, carries a \"2.0\" that marks it as a second chapter of the Night Tour name."
+    ]
+   },
+   {
+    "from": "c2e85f3920e1",
+    "to": "6fe5750d7b14",
+    "at": "2026-12-26T18:42:43.517Z",
+    "removed": [
+     "The setlist and supporting acts are not part of the public schedule here. The fixed points are the date, the 19:00 start and the venue.",
+     "- Fans usually arrive an hour or more before the 19:00 start to clear security and buy merchandise\n- Phones stay up for the hits, while the quieter songs get a hushed, still crowd\n- Singalongs are expected, and loud ones are welcome on the best-known choruses\n- Mobile payment (WeChat Pay or Alipay) is the default at stalls, and foreign cards linked to these apps work for most purchases",
+     "Concert listings in mainland China are sold through the major ticketing platforms and the promoter's official channels, and that is where ticket tiers and seat maps appear. Prices vary by tier and section, and the platform listing is where those figures are posted. The fixed details for this stop are the date, December 19, 2026, the 19:00 start and Capital Indoor Stadium as the venue."
+    ],
+    "added": [
+     "The setlist and supporting acts are not part of the public schedule here. The fixed points are the date, the start time and the venue.",
+     "- Fans usually arrive an hour or more before the show starts to clear security and buy merchandise\n- Phones stay up for the hits, while the quieter songs get a hushed, still crowd\n- Singalongs are expected, and loud ones are welcome on the best-known choruses\n- Mobile payment (WeChat Pay or Alipay) is the default at stalls, and foreign cards linked to these apps work for most purchases",
+     "Concert listings in mainland China are sold through the major ticketing platforms and the promoter's official channels, and that is where ticket tiers and seat maps appear. Prices vary by tier and section, and the platform listing is where those figures are posted. The fixed details for this stop are the date, December 19, 2026, the start time and Capital Indoor Stadium as the venue."
     ]
    }
   ]
@@ -3406,38 +3645,16 @@
  "berlin-mustafa-s-gemuse-kebap": {
   "steps": [
    {
-    "from": "866ad63a65e5",
-    "to": "07bcd9865bfa",
-    "at": "2026-11-14T18:43:29.585Z",
+    "from": "747351d6c1b9",
+    "to": "2b41de7381a4",
+    "at": "2026-12-26T18:42:43.518Z",
     "removed": [
-     "It is among the most-reviewed kebab stands in Berlin, and reviewers have rated it well over a very large number of visits. That popularity shapes the whole visit. Don't come expecting a quiet discovery. Expect a well-organised queue of travellers, students and Kreuzbergers, all waiting to eat the same thing.",
-     "The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm. On Thursday and Sunday it stays open later into the evening."
+     "The name tells you the point of the place. *Gemüse* means vegetables, and the summary sums it up as hearty chicken kebabs with grilled veggies. The grilled vegetables are what set it apart from the usual döner stuffing of raw salad and sauce.",
+     "The surrounding streets fill a few hours easily. A few doors along Mehringdamm is **Curry 36**, one of Berlin's best-known currywurst stands. Plenty of visitors pair the two on a single street-food crawl, so split portions if you plan to try both."
     ],
     "added": [
-     "It is among the most-reviewed kebab stands in Berlin, and reviewers have rated it highly across a large number of visits. That popularity shapes the whole visit. Don't come expecting a quiet discovery. Expect a well-organised queue of travellers, students and Kreuzbergers, all waiting to eat the same thing.",
-     "The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm. Thursday and Sunday hours are posted at the kiosk itself, so check before you plan around them."
-    ]
-   },
-   {
-    "from": "07bcd9865bfa",
-    "to": "4bd9d69fc88f",
-    "at": "2026-11-28T18:44:49.833Z",
-    "removed": [
-     "The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm. Thursday and Sunday hours are posted at the kiosk itself, so check before you plan around them."
-    ],
-    "added": [
-     "The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm. Thursday and Sunday hours vary, so check before you plan around them."
-    ]
-   },
-   {
-    "from": "4bd9d69fc88f",
-    "to": "3cc82b317341",
-    "at": "2026-12-12T18:43:31.175Z",
-    "removed": [
-     "The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm. Thursday and Sunday hours vary, so check before you plan around them."
-    ],
-    "added": [
-     "The schedule runs late into the night, and the kiosk is built for after-dark appetites. Monday to Wednesday it opens from 11am to 11:30pm."
+     "The name tells you the point of the place. *Gemüse* means vegetables, and vegetables are the point here. The grilled vegetables are what set it apart from the usual döner stuffing of raw salad and sauce.",
+     "The surrounding streets fill a few hours easily. A short walk along Mehringdamm brings you to **Curry 36**, one of Berlin's best-known currywurst stands. Plenty of visitors pair the two on a single street-food crawl, so split portions if you plan to try both."
     ]
    }
   ]
@@ -3565,6 +3782,17 @@
     ],
     "added": [
      "Buy your ticket at the counter rather than worrying about advance booking; this isn't a venue that regularly sells out. Don't rush straight past the outdoor dry dock to get inside; it's easy to treat it as mere approach and miss what's actually one of the most memorable parts of the visit, descend into it and look up at the walls."
+    ]
+   },
+   {
+    "from": "eb4ae2bf2164",
+    "to": "28d27e1b309b",
+    "at": "2026-12-26T18:42:43.520Z",
+    "removed": [
+     "The museum is open most days of the week, though it's worth confirming the exact hours before you go. Plan around that if your itinerary is tight on time. Crowd patterns show weekends staying busy across the entire opening window, so if you're visiting on a Saturday or Sunday, don't expect a lull later in the day. Weekday mornings, shortly after the 11am opening, are the more comfortable option if your schedule allows it."
+    ],
+    "added": [
+     "The museum is open across most of the week. Plan around that if your itinerary is tight on time. Crowd patterns show weekends staying busy across the entire opening window, so if you're visiting on a Saturday or Sunday, don't expect a lull later in the day. Weekday mornings, shortly after the 11am opening, are the more comfortable option if your schedule allows it."
     ]
    }
   ]
@@ -4231,6 +4459,21 @@
    }
   ]
  },
+ "buenos-aires-pitbull-buenos-aires": {
+  "steps": [
+   {
+    "from": "4eba8151a575",
+    "to": "9b01c8f7798c",
+    "at": "2026-12-26T18:42:43.521Z",
+    "removed": [
+     "Inside, the arena has its own rules on bags, food and cameras, which the venue's website sets out. Attendees usually travel light and keep a phone, an ID and a payment card in a front pocket. A crowded campo on a Saturday night is no place for a backpack."
+    ],
+    "added": [
+     "Inside, the arena has its own rules on bags, food and cameras, which the venue's website sets out. Attendees usually travel light, keeping just a phone, an ID and a payment card in a pocket, since a crowded campo on a Saturday night is no place for a backpack."
+    ]
+   }
+  ]
+ },
  "buenos-aires-primavera-sound-buenos-aires": {
   "steps": [
    {
@@ -4420,6 +4663,17 @@
     "added": [
      "- **Acomodadores:** ushers walk each person to a numbered seat.\n- **Timing:** fans of a singer with this kind of following typically gather in the lobby well before the house opens. The merch table usually draws its crowd at that point too.\n- **Applause:** Argentine audiences tend to sing along and chant a performer's name between songs. Football-style \"olé, olé\" chants are common at international concerts in Argentina.\n- **Phones:** filming a whole set blocks the people behind in a raked theatre. Most people keep it to a clip or two."
     ]
+   },
+   {
+    "from": "292b015095e5",
+    "to": "8e6894a60109",
+    "at": "2026-12-26T18:42:43.522Z",
+    "removed": [
+     "Dinner usually comes after a show. Porteños eat late, and the parrillas and pizzerías along Avenida Corrientes, a few blocks south, serve well past 11pm. Many concertgoers end the night with a slice of fugazzeta there rather than eating beforehand."
+    ],
+    "added": [
+     "Dinner usually comes after a show. Porteños eat late, and the parrillas and pizzerías along Avenida Corrientes, a few blocks south, serve well past 11pm. Many concertgoers end the night with a slice of fugazzeta there."
+    ]
    }
   ]
  },
@@ -4539,6 +4793,21 @@
    }
   ]
  },
+ "bunol-la-tomatina": {
+  "steps": [
+   {
+    "from": "f79f48e0a42f",
+    "to": "a448d1cbdbae",
+    "at": "2026-12-26T18:42:43.523Z",
+    "removed": [
+     "The 2026 edition was set for August 26, 2026, the last Wednesday of August as per tradition, as part of Buñol's week-long Fiestas de Buñol in honor of San Luis Bertrán and the Virgen de los Desamparados. The tomato fight itself is a single-morning event, typically starting around late morning once a greased pole (the *palo jabón*) is climbed to release a ham fixed at the top. A traditional signal that the fight can begin."
+    ],
+    "added": [
+     "The 2026 edition was set for August 26, 2026, the last Wednesday of August as per tradition, as part of Buñol's week-long Fiestas de Buñol in honor of San Luis Bertrán and the Virgen de los Desamparados. The tomato fight itself is a single-morning event, typically starting around late morning once a greased pole (the *palo jabón*) is climbed to retrieve a ham placed at the top. A traditional signal that the fight can begin."
+    ]
+   }
+  ]
+ },
  "bunol-posada-venta-pilar": {
   "steps": [
    {
@@ -4553,6 +4822,19 @@
      "The kitchen leans into Valencian tradition rather than reinventing it. Look for arroz al horno alongside stews built on local game and the cured hams and cheeses that show up on nearly every table as a starter. Portions are generous rather than composed for a photo.",
      "Book a table if you're coming for lunch on a weekend or anywhere near festival dates. This is a well-known address, not an undiscovered one, and walk-ins can mean a wait. Spanish lunch service runs late by international standards, so arriving earlier can mean a calmer room and quicker attention from staff."
     ]
+   }
+  ]
+ },
+ "buriram-buriram-marathon": {
+  "steps": [
+   {
+    "from": "58bfe5d2cb5d",
+    "to": "e67f07feb202",
+    "at": "2026-12-26T18:42:43.524Z",
+    "removed": [
+     "Entry fees are posted there too, alongside the cut-off times for each distance."
+    ],
+    "added": []
    }
   ]
  },
@@ -4636,6 +4918,21 @@
    }
   ]
  },
+ "busan-gamcheon-culture-village": {
+  "steps": [
+   {
+    "from": "f001daa35394",
+    "to": "4849100e1be0",
+    "at": "2026-12-26T18:42:43.525Z",
+    "removed": [
+     "Gamcheon Culture Village earns its 4.4-star rating and near-33,000 reviews for good reason: it's one of the most photogenic corners of Busan, a hillside maze of blue, pink, and yellow houses stacked above the harbor, laced with painted stairways, murals, and pocket-sized galleries. The village began as a refugee settlement in the 1950s (many residents were followers of the Taegeukdo religion who fled during the Korean War), and its current identity as an \"art village\" dates to a 2009 public arts project that invited students and artists to repaint facades and install sculptures throughout the maze of alleys."
+    ],
+    "added": [
+     "Gamcheon Culture Village earns its 4.4-star rating for good reason: it's one of the most photogenic corners of Busan, a hillside maze of blue, pink, and yellow houses stacked above the harbor, laced with painted stairways, murals, and pocket-sized galleries. The village began as a refugee settlement in the 1950s (many residents were followers of the Taegeukdo religion who fled during the Korean War), and its current identity as an \"art village\" dates to a 2009 public arts project that invited students and artists to repaint facades and install sculptures throughout the maze of alleys."
+    ]
+   }
+  ]
+ },
  "busan-haedong-yonggungsa-temple": {
   "steps": [
    {
@@ -4666,39 +4963,34 @@
    }
   ]
  },
+ "busan-namaste-haeundae": {
+  "steps": [
+   {
+    "from": "0e5468e9225c",
+    "to": "4400d174089e",
+    "at": "2026-12-26T18:42:43.526Z",
+    "removed": [
+     "Busan's Haeundae district is best known for its wide sandy beach, seafood stalls, and high-rise hotel views, but tucked into the grid of side streets behind the sand is Namaste Haeundae, an Indian and Nepali kitchen that has built a loyal following among both expats and Korean diners craving something other than kimchi and grilled fish. With a 4.8 rating across more than 3,200 reviews, it's one of the more consistently praised international restaurants in the neighborhood, a reliable stop if you've been eating Korean food for days and want a change of pace, or if you're simply craving a well-made curry after a morning at the beach.",
+     "Expect a menu built around North Indian tandoori classics and Nepali-influenced curries: butter chicken, chicken tikka masala, saag paneer, and various dal preparations show up often in reviews, alongside freshly baked naan (garlic and cheese versions are common crowd-pleasers) and tandoori-grilled meats. Vegetarian and vegan diners tend to have an easier time here than at most Korean restaurants nearby, since paneer- and lentil-based dishes are core to the menu rather than an afterthought."
+    ],
+    "added": [
+     "Busan's Haeundae district is best known for its wide sandy beach, seafood stalls, and high-rise hotel views, but tucked into the grid of side streets behind the sand is Namaste Haeundae, an Indian and Nepali kitchen that has built a loyal following among both expats and Korean diners craving something other than kimchi and grilled fish. With a 4.8 rating from many diners, it's one of the more consistently praised international restaurants in the neighborhood, a reliable stop if you've been eating Korean food for days and want a change of pace, or if you're simply craving a well-made curry after a morning at the beach.",
+     "Expect a menu built around North Indian tandoori classics and Nepali-influenced curries: an assortment of curries and tandoori dishes, and various dal preparations show up often in reviews, alongside freshly baked naan and tandoori-grilled meats. Vegetarian and vegan diners tend to have an easier time here than at most Korean restaurants nearby, since paneer- and lentil-based dishes are core to the menu rather than an afterthought."
+    ]
+   }
+  ]
+ },
  "byron-bay-bangalow-heritage-house-museum": {
   "steps": [
    {
-    "from": "b02770c2fe1b",
-    "to": "3f40e06e7b7d",
-    "at": "2026-11-14T18:43:29.590Z",
+    "from": "b7bad8228dfc",
+    "to": "d79d518b7ab2",
+    "at": "2026-12-26T18:42:43.527Z",
     "removed": [
-     "- **The village's name.** Bangalow was once known as Byron Creek. The current name is generally traced to an Aboriginal word for a local palm.\n- **Timber and dairy.** Red cedar first brought settlers into the hinterland. Dairying sustained the town for generations afterwards.\n- **Main-street life.** Byron Street's shopfront rows, built with deep verandahs, trace the town's main-street history."
-    ],
-    "added": [
-     "- **The village's name.** Bangalow was once known as Byron Creek. The current name is generally traced to an Aboriginal word for a local palm.\n- **Timber and dairy.** Red cedar first brought settlers into the hinterland. Dairying sustained the town for generations afterwards.\n- **Main-street life.** Byron Street's shopfront rows, built with deep verandahs, still define the town's main street."
-    ]
-   },
-   {
-    "from": "3f40e06e7b7d",
-    "to": "11cfa58f42d7",
-    "at": "2026-11-28T18:44:49.849Z",
-    "removed": [
-     "- **The village's name.** Bangalow was once known as Byron Creek. The current name is generally traced to an Aboriginal word for a local palm.\n- **Timber and dairy.** Red cedar first brought settlers into the hinterland. Dairying sustained the town for generations afterwards.\n- **Main-street life.** Byron Street's shopfront rows, built with deep verandahs, still define the town's main street."
-    ],
-    "added": [
-     "- **The village's name.** Bangalow was once known as Byron Creek. The current name is generally traced to an Aboriginal word for a local palm.\n- **Timber and dairy.** Red cedar first brought settlers into the hinterland. Dairying sustained the town for generations afterwards.\n- **Main-street life.** The old shopfront rows along Byron Street, built with deep verandahs, still define the town's main street today."
-    ]
-   },
-   {
-    "from": "11cfa58f42d7",
-    "to": "c904d5c11ebe",
-    "at": "2026-12-12T18:43:31.183Z",
-    "removed": [
-     "- **The village's name.** Bangalow was once known as Byron Creek. The current name is generally traced to an Aboriginal word for a local palm.\n- **Timber and dairy.** Red cedar first brought settlers into the hinterland. Dairying sustained the town for generations afterwards.\n- **Main-street life.** The old shopfront rows along Byron Street, built with deep verandahs, still define the town's main street today."
-    ],
-    "added": [
      "- **The village's name.** Bangalow was once known as Byron Creek. The current name is generally traced to an Aboriginal word for a local palm.\n- **Timber and dairy.** Red cedar first brought settlers into the hinterland. Dairying sustained the town for generations afterwards.\n- **Main-street life.** The old shopfront rows, built with deep verandahs, still define Byron Street today."
+    ],
+    "added": [
+     "- **The village's name.** Bangalow was once known as Byron Creek. The current name is generally traced to an Aboriginal word for a local palm.\n- **Timber and dairy.** Red cedar first brought settlers into the hinterland. Dairying sustained the town for generations afterwards.\n- **Main-street life.** The old shopfront rows, built with deep verandahs, still define Byron Street."
     ]
    }
   ]
@@ -4801,6 +5093,21 @@
    }
   ]
  },
+ "cairo-cairo-international-book-fair": {
+  "steps": [
+   {
+    "from": "98518eea7a9f",
+    "to": "3bd6292849c6",
+    "at": "2026-12-26T18:42:43.528Z",
+    "removed": [
+     "- **A rolling bag or sturdy tote**, because Arabic hardbacks are heavy and the halls are long\n- **Photos of covers or ISBNs** of titles you are hunting for, to show at stands\n- **A few phrases**: \"fi kitab…?\" (do you have the book…?) gets you a long way\n- **Patience at signings**, where queues form around the better-known authors"
+    ],
+    "added": [
+     "- **A rolling bag or sturdy tote**, because Arabic hardbacks are heavy and the halls are long\n- **Photos of covers or ISBNs** of titles you are hunting for, to show at stands\n- **A few phrases**: \"fi kitab…?\" (is there a book…?) gets you a long way\n- **Patience at signings**, where queues form around the better-known authors"
+    ]
+   }
+  ]
+ },
  "cairo-cairo-international-film-festival": {
   "steps": [
    {
@@ -4860,6 +5167,19 @@
     ],
     "added": [
      "The Cairo International Film Festival runs for ten days each November. The festival began in 1976, which makes it Egypt's oldest film festival and one of the longest-running in the Arab world."
+    ]
+   },
+   {
+    "from": "21527c124f2f",
+    "to": "de44145d68d8",
+    "at": "2026-12-26T18:42:43.529Z",
+    "removed": [
+     "The Cairo International Film Festival runs for ten days each November. The festival began in 1976, which makes it Egypt's oldest film festival and one of the longest-running in the Arab world.",
+     "The 2026 edition was based at the Cairo Opera House, with a full programme and daily screening schedule spread across its halls."
+    ],
+    "added": [
+     "The Cairo International Film Festival takes place each November. The festival began in 1976, which makes it Egypt's oldest film festival and one of the longest-running in the Arab world.",
+     "The festival is based at the Cairo Opera House, with a full programme and daily screening schedule spread across its halls."
     ]
    }
   ]
@@ -5115,6 +5435,36 @@
    }
   ]
  },
+ "cancun-out-of-the-blue-festival-noah-kahan": {
+  "steps": [
+   {
+    "from": "7fca775927e1",
+    "to": "7dacb8ce879b",
+    "at": "2026-12-26T18:42:43.530Z",
+    "removed": [
+     "Picture Noah Kahan's Vermont songs played on the Caribbean coast in January. That's the idea behind Out of the Blue. It's a destination festival, so the music, the beds and the beach are all inside one resort. Fans don't drive home after the encore. They walk back to their rooms."
+    ],
+    "added": [
+     "Picture Noah Kahan's Vermont songs played on the Caribbean coast in January. That's the idea behind the Out of the Blue Festival. It's a destination festival, so the music, the beds and the beach are all inside one resort. Fans don't drive home after the encore. They walk back to their rooms."
+    ]
+   }
+  ]
+ },
+ "cappelle-la-grande-cappelle-la-grande-international-open-chess": {
+  "steps": [
+   {
+    "from": "3d0325aec564",
+    "to": "ef7bd280bbe2",
+    "at": "2026-12-26T18:42:43.530Z",
+    "removed": [
+     "The dates are Saturday 27 February to Friday 5 March 2027. That makes it the 43rd edition, organised as always by the local club, L'Échiquier Cappellois. The programme fills seven days, from a Saturday start to a Friday finish."
+    ],
+    "added": [
+     "The tournament runs for a week in late winter, organised as always by the local club, L'Échiquier Cappellois. The programme fills seven days, from a Saturday start to a Friday finish."
+    ]
+   }
+  ]
+ },
  "causeway-bay-east-coast-park-precinct": {
   "steps": [
    {
@@ -5279,6 +5629,19 @@
     ],
     "added": [
      "Most Chennai shops and cafés accept UPI payments, but small vendors and autos are often cash-only, so visitors should carry some cash for the day."
+    ]
+   },
+   {
+    "from": "e3fb359289d1",
+    "to": "58dc675d0364",
+    "at": "2026-12-26T18:42:43.531Z",
+    "removed": [
+     "## Eight days, one trophy",
+     "Most Chennai shops and cafés accept UPI payments, but small vendors and autos are often cash-only, so visitors should carry some cash for the day."
+    ],
+    "added": [
+     "# Eight days, one trophy",
+     "Visitors are usually best off carrying some cash for the day, since acceptance of digital payments can vary from place to place in the city."
     ]
    }
   ]
@@ -5455,16 +5818,16 @@
  "chicago-billy-goat-tavern-the-original": {
   "steps": [
    {
-    "from": "392657ad4bdc",
-    "to": "5a49a64a6293",
-    "at": "2026-12-12T18:43:31.190Z",
+    "from": "e1888eb828c1",
+    "to": "cb335c9b1546",
+    "at": "2026-12-26T18:42:43.532Z",
     "removed": [
-     "This is a well-known stop on the tourist circuit now, not a hidden find, so the trick isn't discovery (it's timing. Go early. The weekday morning lull is your best shot at ordering without a line snaking toward the stairs. Cash still moves fastest here, though cards are accepted; either way, have your order ready before you reach the counter, because the grill staff move quickly and appreciate quick, direct answers (\"cheeseburger, cheese, no onions\") said plainly, no hesitation).",
-     "Don't expect table service: you order at the counter, take a number or wait for your name, and bus your own tray after. The classic rookie mistake is treating it like a sit-down burger joint and asking for substitutions or a menu explanation. You'll get a good-natured but firm \"no\" and hold up the line behind you. Budget 30–45 minutes total, snap your photo of the wall of press clippings and Bill Murray-era memorabilia, then free up your table for the next round of hungry office workers and tourists filing down the stairs."
+     "Weekends stay busy nearly all day, with the heaviest crush from noon to 10pm, worth avoiding if you want to actually get a seat rather than eat standing at the counter. If you can only come on a weekend, aim for the morning hours before 11am.",
+     "This is a well-known stop on the tourist circuit now, not a hidden find, so the trick isn't discovery, it's timing. Go early. The weekday morning lull is your best shot at ordering without a line snaking toward the stairs. Cash still moves fastest here, though cards are accepted; either way, have your order ready before you reach the counter, because the grill staff move quickly and appreciate quick, direct answers (\"cheeseburger, cheese, no onions\") said plainly, no hesitation)."
     ],
     "added": [
-     "This is a well-known stop on the tourist circuit now, not a hidden find, so the trick isn't discovery, it's timing. Go early. The weekday morning lull is your best shot at ordering without a line snaking toward the stairs. Cash still moves fastest here, though cards are accepted; either way, have your order ready before you reach the counter, because the grill staff move quickly and appreciate quick, direct answers (\"cheeseburger, cheese, no onions\") said plainly, no hesitation).",
-     "Don't expect table service: you order at the counter, take a number or wait for your name, and bus your own tray after. The classic rookie mistake is treating it like a sit-down burger joint and asking for substitutions or a menu explanation. You'll get a good-natured but firm \"no\" and hold up the line behind you. Keep your visit brief, snap your photo of the wall of press clippings and Bill Murray-era memorabilia, then free up your table for the next round of hungry office workers and tourists filing down the stairs."
+     "Weekends stay busy nearly all day, with the heaviest crush from noon to 2pm, worth avoiding if you want to actually get a seat rather than eat standing at the counter. If you can only come on a weekend, aim for the morning hours before 11am.",
+     "This is a well-known stop on the tourist circuit now, not a hidden find, so the trick isn't discovery, it's timing. Go early. The weekday morning lull is your best shot at ordering without a line snaking toward the stairs. Cash still moves fastest here, though cards are accepted; either way, have your order ready before you reach the counter, because the grill staff move quickly and appreciate quick, direct answers (\"cheeseburger, cheese, no onions\")."
     ]
    }
   ]
@@ -5487,36 +5850,14 @@
  "chicago-garfield-park-conservatory": {
   "steps": [
    {
-    "from": "0630dc5f3c92",
-    "to": "b5fc853ef41d",
-    "at": "2026-11-14T18:43:29.593Z",
+    "from": "9ba33501a426",
+    "to": "0f794c50dd79",
+    "at": "2026-12-26T18:42:43.533Z",
     "removed": [
-     "Driving works too: there's a parking lot on site, and street parking along Central Park Avenue is usually manageable outside weekend peak hours. The surrounding Garfield Park itself has 184 acres of parkland to wander through, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool, worth a look if the weather's decent and you want to extend the visit."
+     "Garfield Park itself, at 184 acres, is worth folding into the same trip if you have a car or don't mind a short walk. The fishing lagoon and athletic fields sit a few minutes from the conservatory entrance, and the park's open lawns make a good spot to decompress after the density of the glasshouses."
     ],
     "added": [
-     "Driving works too: there's a parking lot on site, and street parking along Central Park Avenue is usually manageable outside weekend peak hours. The surrounding Garfield Park itself spans 184 acres to wander through, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool, worth a look if the weather's decent and you want to extend the visit."
-    ]
-   },
-   {
-    "from": "b5fc853ef41d",
-    "to": "16c8742d910e",
-    "at": "2026-11-28T18:44:49.857Z",
-    "removed": [
-     "Driving works too: there's a parking lot on site, and street parking along Central Park Avenue is usually manageable outside weekend peak hours. The surrounding Garfield Park itself spans 184 acres to wander through, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool, worth a look if the weather's decent and you want to extend the visit."
-    ],
-    "added": [
-     "Driving works too: there's a parking lot on site, and street parking along Central Park Avenue is usually manageable outside weekend peak hours. The surrounding Garfield Park itself spans 184 acres, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool to wander through, worth a look if the weather's decent and you want to extend the visit."
-    ]
-   },
-   {
-    "from": "16c8742d910e",
-    "to": "c1b1f0f59082",
-    "at": "2026-12-12T18:43:31.194Z",
-    "removed": [
-     "Driving works too: there's a parking lot on site, and street parking along Central Park Avenue is usually manageable outside weekend peak hours. The surrounding Garfield Park itself spans 184 acres, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool to wander through, worth a look if the weather's decent and you want to extend the visit."
-    ],
-    "added": [
-     "Driving works too: there's a parking lot on site, and street parking along Central Park Avenue is usually manageable outside weekend peak hours. The surrounding Garfield Park itself spans 184 acres, including a fishing lagoon, athletic fields, tennis courts and an outdoor pool, worth a look if the weather's decent and you want to extend the visit."
+     "Garfield Park itself is worth folding into the same trip if you have a car or don't mind a short walk. The fishing lagoon and athletic fields sit a few minutes from the conservatory entrance, and the park's open lawns make a good spot to decompress after the density of the glasshouses."
     ]
    }
   ]
@@ -5603,6 +5944,25 @@
    }
   ]
  },
+ "chinatown-chinatown-complex": {
+  "steps": [
+   {
+    "from": "ba62b07a1cf6",
+    "to": "02cec72d9e0f",
+    "at": "2026-12-26T18:42:43.534Z",
+    "removed": [
+     "The complex sits at 335 Smith Street, in the heart of Chinatown. The closest MRT stop is Chinatown Station (NE Line/Downtown Line), Exit A, from which it's roughly a 5-8 minute walk down Pagoda Street and onto Smith Street. Outram Park Station (East-West/North-East/Thomson-East Coast Lines) is a slightly longer walk but an easy backup if you're coming from that direction. Once on Smith Street, look for the market's plain, boxy exterior. It doesn't scream \"attraction,\" which is part of why first-timers sometimes walk past it.",
+     "Weekday mornings before 11am are calmest, since the market and food stalls open early and the lunch office crowd hasn't arrived yet. The worst crush is weekday lunch (12-1:30pm) and weekend late mornings, when both tourists and residents converge. A mid-afternoon visit, around 2-4pm, is the easiest window if you want to try the famous stalls without a long wait, though be aware some vendors sell out or close once their day's batch is gone, especially the Michelin-listed ones.",
+     "The most common tourist mistake is joining the longest queue on principle: some of the best food here comes from stalls with modest lines simply because they're less Instagrammed, and prices climb faster at the famous names, so weigh a 20-minute wait against trying something less hyped nearby."
+    ],
+    "added": [
+     "The complex sits at 335 Smith Street, in Chinatown. The closest MRT stop is Chinatown Station (NE Line/Downtown Line), Exit A, from which it's roughly a 5-8 minute walk down Pagoda Street and onto Smith Street. Outram Park Station (East-West/North-East/Thomson-East Coast Lines) is a slightly longer walk but an easy backup if you're coming from that direction. Once on Smith Street, look for the market's plain, boxy exterior. It doesn't scream \"attraction,\" which is part of why first-timers sometimes walk past it.",
+     "Weekday mornings before 11am are calmest, since the market and food stalls open early and the lunch office crowd hasn't arrived yet. The worst crush is weekday lunch (12-1:30pm) and weekend late mornings, when both tourists and residents converge. A mid-afternoon visit tends to be calmer if you want to try the famous stalls without a long wait, though be aware some vendors sell out or close once their day's batch is gone, especially the Michelin-listed ones.",
+     "The most common tourist mistake is joining the longest queue on principle: some of the best food here comes from stalls with modest lines simply because they're less Instagrammed, and prices tend to run higher at the famous names, so weigh a 20-minute wait against trying something less hyped nearby."
+    ]
+   }
+  ]
+ },
  "chinatown-city-view": {
   "steps": [
    {
@@ -5614,6 +5974,23 @@
     ],
     "added": [
      "- **Drinking outdoors has a curfew.** Singapore's liquor laws restrict drinking alcohol in public places during late-night hours. A beer at the railing late at night can get you fined, so finish it at a licensed bar.\n- **Litter gets fined.** Bins are spread out along the promenade. Hold onto your rubbish until you reach one.\n- **Tripods are fine, but keep them out of the way.** Set up against the railing, not across the walkway, because joggers and commuters use the quay as a through route.\n- **Leave the front edge to others once you're done.** When the light show starts, it's polite to step back after your photos so the people behind you get a turn."
+    ]
+   }
+  ]
+ },
+ "chinatown-my-awesome-cafe": {
+  "steps": [
+   {
+    "from": "1bfc310b32c1",
+    "to": "983ce23ae6c3",
+    "at": "2026-12-26T18:42:43.536Z",
+    "removed": [
+     "With a 4.7 rating across nearly 7,900 reviews, it's firmly one of the neighborhood's most talked-about cafes rather than a quiet local secret. Plan around the crowds rather than expecting to beat them.",
+     "The cafe sits at 202 Telok Ayer St, Singapore 068639, in the heart of Chinatown's Telok Ayer conservation district. The closest MRT station is Telok Ayer (Downtown Line), roughly a 5-minute walk. Take Exit A and head north along Telok Ayer Street, passing Thian Hock Keng Temple on your left. Alternatively, Tanjong Pagar MRT (East-West Line) is about a 10-minute walk from the opposite direction via Amoy Street."
+    ],
+    "added": [
+     "With a 4.7 rating from many reviews, it's firmly one of the neighborhood's most talked-about cafes rather than a quiet local secret. Plan around the crowds rather than expecting to beat them.",
+     "The cafe sits at 202 Telok Ayer St, Singapore 068639, within Chinatown's Telok Ayer conservation district. The closest MRT station is Telok Ayer (Downtown Line), roughly a 5-minute walk. Take Exit A and head north along Telok Ayer Street, passing Thian Hock Keng Temple on your left. Alternatively, Tanjong Pagar MRT (East-West Line) is about a 10-minute walk from the opposite direction via Amoy Street."
     ]
    }
   ]
@@ -5996,36 +6373,44 @@
  "cinque-terre-punta-mesco": {
   "steps": [
    {
-    "from": "c5acf7c23791",
-    "to": "2a366fbdf6eb",
-    "at": "2026-11-14T18:43:29.599Z",
+    "from": "33e1eacfad80",
+    "to": "f5ff143d1c32",
+    "at": "2026-12-26T18:42:43.537Z",
     "removed": [
-     "Punta Mesco gets far fewer people than the paths between the five villages. The steps put off a lot of day-trippers, which is the main reason. Here is how to make the most of it."
+     "Stand on Fegina beach in Monterosso and look west. A dark green ridge drops straight into the sea, with the concrete Gigante statue carved into the rocks at its foot. That ridge is Punta Mesco. It is the reason Monterosso's long beach curves the way it does, and it is the best free viewpoint over the whole Cinque Terre coast."
     ],
     "added": [
-     "Punta Mesco gets far fewer people than the paths between the five villages. The steps put off a lot of day-trippers, which is the main reason. Here is how to make the most of it:"
+     "Stand on Fegina beach in Monterosso and look west. A dark green ridge drops straight into the sea, with the concrete Gigante statue rising from the rocks at its foot. That ridge is Punta Mesco. It is the reason Monterosso's long beach curves the way it does, and it is the best free viewpoint over the whole Cinque Terre coast."
     ]
-   },
+   }
+  ]
+ },
+ "clarke-quay-clarke-quay-jetty": {
+  "steps": [
    {
-    "from": "2a366fbdf6eb",
-    "to": "081b8283925e",
-    "at": "2026-11-28T18:44:49.863Z",
+    "from": "a1ca27fd5a2f",
+    "to": "20d74cb636a2",
+    "at": "2026-12-26T18:42:43.538Z",
     "removed": [
-     "Punta Mesco gets far fewer people than the paths between the five villages. The steps put off a lot of day-trippers, which is the main reason. Here is how to make the most of it:"
+     "Late afternoon (around 5-6:30pm) is the sweet spot: heat has eased, the light is good for photos, and you can watch the transition as the quay's decorative canopy and bridge lighting come on at dusk. Early morning (before 9am) is the quietest time if you just want the pier and river to yourself, since the bars and cruise crowds haven't arrived yet."
     ],
     "added": [
-     "Punta Mesco gets far fewer people than the paths between the five villages. The steps put off a lot of day-trippers, which is the main reason. Here is how to make the most of the quiet:"
+     "Late afternoon (around 5-6:30pm) is the sweet spot: heat has eased, the light is good for photos, and you can watch the transition as the quay's decorative canopy and bridge lighting come on at dusk. Mornings tend to be quieter if you just want the pier and river to yourself, since the bars and cruise crowds haven't arrived yet."
     ]
-   },
+   }
+  ]
+ },
+ "clarke-quay-home-dawn-cafe-clarke-quay": {
+  "steps": [
    {
-    "from": "081b8283925e",
-    "to": "049b44503742",
-    "at": "2026-12-12T18:43:31.200Z",
+    "from": "484c066c13cb",
+    "to": "ec8449962c13",
+    "at": "2026-12-26T18:42:43.539Z",
     "removed": [
-     "Punta Mesco gets far fewer people than the paths between the five villages. The steps put off a lot of day-trippers, which is the main reason. Here is how to make the most of the quiet:"
+     "Clarke Quay's reputation is built on nightlife, neon-lit shophouses, riverside bars, and the covered \"Cloud Forest\" canopy over the main strip. Home Dawn Cafe @ Clarke Quay offers a different register entirely: a calmer, daytime-friendly café tucked into Block 3A River Valley Road, one row back from the main tourist flow. With a 4.5 rating across nearly 900 reviews, it has built a steady following without becoming a fixture on the typical Clarke Quay bar-hop itinerary, making it a genuinely good option if you want the neighborhood's riverside setting without the club-district crowd."
     ],
     "added": [
-     "Punta Mesco gets far fewer people than the paths between the five villages. The steps put off a lot of day-trippers, which is the main reason. A few ways to make the most of the quiet:"
+     "Clarke Quay's reputation is built on nightlife, neon-lit shophouses, riverside bars, and the covered \"Cloud Forest\" canopy over the main strip. Home Dawn Cafe @ Clarke Quay offers a different register entirely: a calmer, daytime-friendly café tucked into Block 3A River Valley Road, one row back from the main tourist flow. It has built a steady following without becoming a fixture on the typical Clarke Quay bar-hop itinerary, making it a genuinely good option if you want the neighborhood's riverside setting without the club-district crowd."
     ]
    }
   ]
@@ -6280,16 +6665,14 @@
  "da-nang-son-tra-viewpoint": {
   "steps": [
    {
-    "from": "ea69aead75d1",
-    "to": "7d82f8f55413",
-    "at": "2026-12-12T18:43:31.203Z",
+    "from": "57a9c00a9afa",
+    "to": "78e57f6d668e",
+    "at": "2026-12-26T18:42:43.540Z",
     "removed": [
-     "The view gets top billing, and the name says so. Son Tra Viewpoint is listed on Google as a coffee shop in Son Tra district, the part of Da Nang that sits east of the Han River and runs up onto the forested Son Tra Peninsula. Nearly everyone who reviews it gives it top marks. The total number of reviews is still small, so you are early to this one.",
-     "The menu, seating and specialities are the shop's business, so look at what's on the counter when you arrive. Prices are mid-range for Da Nang, and they're on the menu."
+     "Order before you sit down, or wait for staff to come to your table. Smaller cafés in Da Nang do both, so watch what the table next to you does. Point at the menu if you need to. \"Một cà phê sữa đá\" gets you one iced milk coffee."
     ],
     "added": [
-     "The view gets top billing, and the name says so. Son Tra Viewpoint is listed on Google as a coffee shop in Son Tra district, the part of Da Nang that sits east of the Han River and runs up onto the forested Son Tra Peninsula. Nearly everyone who reviews it gives it top marks. The total number of reviews is still small, so it's still a relatively undiscovered spot.",
-     "The menu, seating and specialities are the shop's business, so look at what's on the counter when you arrive. Expect prices typical of Da Nang cafés."
+     "Order before you sit down, or wait for staff to come to your table. Smaller cafés in Da Nang do both, so watch what the table next to you does. Point at the menu if you need to. Asking for one iced milk coffee is usually enough to get started."
     ]
    }
   ]
@@ -6740,6 +7123,17 @@
     "added": [
      "Nancy Ajram has spent more than two decades as one of the biggest names in Arabic pop, and a Dubai arena date is the kind of show that tends to become a citywide singalong. A Dubai show like this is typically held at Coca-Cola Arena, the emirate's main indoor arena."
     ]
+   },
+   {
+    "from": "773ffc5c3fc4",
+    "to": "a416ca76b42a",
+    "at": "2026-12-26T18:42:43.541Z",
+    "removed": [
+     "The show was a seated-and-standing arena date, with one stage instead of several. Arabic pop concerts in Dubai tend to draw a mixed crowd of UAE residents and visitors flying in specifically for the date, since Gulf tour stops for top-tier Lebanese and Egyptian pop stars are relatively rare."
+    ],
+    "added": [
+     "The show was a seated-and-standing arena date, with a single stage. Arabic pop concerts in Dubai tend to draw a mixed crowd of UAE residents and visitors flying in specifically for the date, since Gulf tour stops for top-tier Lebanese and Egyptian pop stars are relatively rare."
+    ]
    }
   ]
  },
@@ -6803,6 +7197,21 @@
     ],
     "added": [
      "Race categories, distances, registration and the route are all handled by the event organiser. This guide doesn't list them, since those details weren't confirmed for us."
+    ]
+   }
+  ]
+ },
+ "dumaguete-rizal-boulevard-extension": {
+  "steps": [
+   {
+    "from": "9547da7866f3",
+    "to": "c9dc5e0a957b",
+    "at": "2026-12-26T18:42:43.542Z",
+    "removed": [
+     "Street food carts usually set up along the boulevard toward evening. Look for skewers grilled to order and fish balls dipped from a shared sauce jar. Point, pay, and eat standing up."
+    ],
+    "added": [
+     "Street food carts usually set up along the boulevard toward evening. Point, pay, and eat standing up."
     ]
    }
   ]
@@ -7091,6 +7500,21 @@
    }
   ]
  },
+ "foxborough-bts-world-tour": {
+  "steps": [
+   {
+    "from": "0c55bb9f0374",
+    "to": "b745c8a4245d",
+    "at": "2026-12-26T18:42:43.543Z",
+    "removed": [
+     "Foxborough's leg of the tour was a big deal for a simple reason: it was BTS's first world tour since the members completed their mandatory South Korean military service, and Gillette Stadium was one of only a handful of North American venues on the run. The Foxborough dates (August 5–6, 2026) sat early in a 79-date global tour, with the group also playing AT&T Stadium in Arlington, Texas on August 15–16."
+    ],
+    "added": [
+     "Foxborough's leg of the tour was a big deal for a simple reason: it was BTS's first world tour since the members completed their mandatory South Korean military service, and Gillette Stadium was one of only a handful of North American venues on the run. The Foxborough dates (August 5–6, 2026) sat early in a 79-date global tour that went on to other major North American stadiums."
+    ]
+   }
+  ]
+ },
  "frankfurt-am-main-frankfurt-marathon": {
   "steps": [
    {
@@ -7333,6 +7757,21 @@
    }
   ]
  },
+ "fukuoka-fuglen-coffee-keyakidori": {
+  "steps": [
+   {
+    "from": "0bdb6a814ad4",
+    "to": "eaf552ea4d3c",
+    "at": "2026-12-26T18:42:43.544Z",
+    "removed": [
+     "As the light changes and evening comes on, the room reportedly turns over into bar service, a signature Fuglen move that transforms the same counter and stools into a cocktail setting. Because this Fukuoka branch only opened in May 2026, treat any specific drink names, prices, or exact opening and closing times as unconfirmed. Check Fuglen's official channels or a recent visitor report before you commit to a plan around it."
+    ],
+    "added": [
+     "As the light changes and evening comes on, the room reportedly turns over into bar service, a signature Fuglen move that transforms the same counter and stools into a cocktail setting. Because this Fukuoka branch is a recent addition, treat any specific drink names, prices, or exact opening and closing times as unconfirmed. Check Fuglen's official channels or a recent visitor report before you commit to a plan around it."
+    ]
+   }
+  ]
+ },
  "fukuoka-fukuoka-christmas-market-christmas-advent": {
   "steps": [
    {
@@ -7566,25 +8005,14 @@
  "genoa-galata-museo-del-mare": {
   "steps": [
    {
-    "from": "b5ac9344d677",
-    "to": "d02eae91743e",
-    "at": "2026-11-14T18:43:38.241Z",
+    "from": "d77fd27f9ece",
+    "to": "52fe07bc5819",
+    "at": "2026-12-26T18:42:43.545Z",
     "removed": [
-     "Opening hours are the same every day of the week, 10am to 7pm, with last entry usually an hour before close, so this isn't a place with an early-morning or late-evening slot to exploit. Weekdays run quieter throughout the full 10am–7pm window. Weekends are a different story: 12pm to 6pm is consistently the busiest stretch, with school groups and cruise-ship passengers stacking up at the ticket counter and submarine entrance."
-    ],
-    "added": [
-     "Opening hours are the same every day of the week, 10am to 7pm, so this isn't a place with an early-morning or late-evening slot to exploit. Weekdays run quieter throughout the full 10am–7pm window. Weekends are a different story: 12pm to 6pm is consistently the busiest stretch, with school groups and cruise-ship passengers stacking up at the ticket counter and submarine entrance."
-    ]
-   },
-   {
-    "from": "d02eae91743e",
-    "to": "c290c064bbe2",
-    "at": "2026-12-05T18:42:39.541Z",
-    "removed": [
-     "If you're only in Genoa on a Saturday or Sunday, arrive within the first half hour of opening, before the 12pm surge, or come after 6pm knowing you'll be rushed toward closing. Given the museum's very high review volume and reputation, it does not function as an under-the-radar stop; treat it as a headline attraction and plan around its crowds rather than expecting to have it to yourself."
-    ],
-    "added": [
      "If you're only in Genoa on a Saturday or Sunday, arrive within the first half hour of opening, before the 12pm surge, or come after 6pm and accept a shorter visit before closing. Given the museum's very high review volume and reputation, it does not function as an under-the-radar stop; treat it as a headline attraction and plan around its crowds rather than expecting to have it to yourself."
+    ],
+    "added": [
+     "If you're only in Genoa on a Saturday or Sunday, arrive within the first half hour of opening, before the 12pm surge, or visit during the last hour before closing and accept a shorter visit. Given the museum's very high review volume and reputation, it does not function as an under-the-radar stop; treat it as a headline attraction and plan around its crowds rather than expecting to have it to yourself."
     ]
    }
   ]
@@ -7717,51 +8145,6 @@
  "gimhae-gimhae-buncheon-ceramics-festival": {
   "steps": [
    {
-    "from": "dbe2e48c4bcf",
-    "to": "0cb058d8c48a",
-    "at": "2026-11-11T07:59:52.212Z",
-    "removed": [
-     "[DESCRIPTION] The Gimhae Buncheon Ceramics Festival takes place in Gimhae, South Korea, from November 6–10, 2026, as a five-day celebration of buncheong, the traditional Korean slip-coated stoneware.",
-     "[QUICK ANSWER] The Gimhae Buncheon Ceramics Festival takes place in Gimhae, South Korea, from November 6–10, 2026, as a five-day celebration of buncheong, the traditional Korean slip-coated stoneware. Dates, venue and any ticketing details sit with the festival organiser. Earlier editions centred on Jillye-myeon, the pottery district on Gimhae's western side, and the Clayarch Gimhae Museum of Art is also in Jillye.",
-     "[FAQ 1] Q: When is the Gimhae Buncheon Ceramics Festival in 2026? A: It runs from Friday, November 6 to Tuesday, November 10, 2026, in Gimhae, South Korea. Five days gives you a full weekend plus two weekdays.",
-     "[FAQ 2] Q: Where is the festival held? A: The festival organiser's official site lists the venue. Earlier editions were held around the Gimhae Buncheong Pottery Museum in Jillye-myeon, the pottery district on Gimhae's western side. The Clayarch Gimhae Museum of Art is in the same district.",
-     "[FAQ 3] Q: How do I get there from Busan? A: The Busan–Gimhae Light Rail runs from Sasang in Busan into central Gimhae. From there, most visitors take a taxi or city bus out to Jillye. A taxi is the easiest option if you are carrying pottery home.",
-     "Picture a tea bowl the colour of wet slate, brushed over with white slip so fast that you can still count the bristle marks. That bowl is buncheong. Gimhae has made this kind of pottery for centuries, and for five days each November the city puts its working potters and their tables out in the open.",
-     "At the tables you will see the same decorating techniques again and again. Knowing their names makes it much easier to talk with the potters:",
-     "The 2026 edition runs from Friday, November 6 to Tuesday, November 10. That puts both a full weekend and two weekdays inside the window.",
-     "Ceramics festivals in Korea tend to be busiest on the Saturday and Sunday, when families come out from Busan and Changwon. The Friday and the Monday–Tuesday tail usually move at a slower pace, which gives you more time at each potter's table.",
-     "Early November in South Gyeongsang is autumn proper. Mornings and evenings are cool, so most visitors wear a layer they can take off at midday. The festival is mostly an outdoor event of stalls and demonstrations, and a light jacket makes a long afternoon much easier.",
-     "Gimhae's ceramics are concentrated in Jillye-myeon, a semi-rural district on the western edge of the city. Earlier editions of the festival were held around the Gimhae Buncheong Pottery Museum (김해분청도자관) in Jillye. The organiser's official site lists this year's venue, dates and any ticketing details.",
-     "Together the two museums put the history of the craft and its contemporary, building-scale uses within the same district. Attendees often combine the festival grounds with a Clayarch visit on the same day.",
-     "- **Ask before you lift.** A quick gesture toward the piece and \"만져 봐도 돼요?\" (*manjyeo bwado dwaeyo?*, \"may I touch it?\") is the polite way. Use both hands, one under the base.\n- **Turn it over.** Most potters stamp or sign the foot, and Korean buyers look there first. The foot ring also tells you how the piece was trimmed.\n- **Talk technique.** Naming the decoration (\"inhwa?\") usually opens a real conversation, even with very little shared language.\n- **Pay simply.** Card payment is widespread in South Korea, and mobile payment is common too. A small amount of cash still helps at a table run by a single maker.\n- **No tipping.** Tips are not part of Korean retail culture. Saying \"감사합니다\" (*gamsahamnida*) is enough.",
-     "Prices are set by each potter and are marked at the table or given on request. Pieces range from everyday rice bowls and cups to large display jars. Hands-on clay sessions have featured at past editions, and families tend to queue for those first.",
-     "A soft tote bag is the most useful thing to bring. Festival bags fill up quickly, and the walk back to a taxi or bus stop can be longer than it looks.",
-     "Jillye is a fair distance west of the light rail line. From central Gimhae, most visitors take a taxi or a city bus out to the pottery district, and taxis are the simplest choice when you are carrying ceramics home. From Busan, the usual route is the light rail into Gimhae, then a taxi onward.",
-     "Gimhae was the seat of Geumgwan Gaya, one of the Gaya confederacy kingdoms. Its old centre makes a good second day after the festival.",
-     "Seeing the Gaya pottery in the National Museum after a day among the buncheong tables shows you two thousand years of local clay. Busan's coast is also close, so many visitors stay in Busan and come over to Gimhae for the day."
-    ],
-    "added": [
-     "[DESCRIPTION] The Gimhae Buncheon Ceramics Festival was set for November 6–10, 2026, in Gimhae, South Korea, as a five-day celebration of buncheong slip-coated stoneware.",
-     "[QUICK ANSWER] The Gimhae Buncheon Ceramics Festival was set for November 6–10, 2026, in Gimhae, South Korea, as a five-day celebration of buncheong, the traditional Korean slip-coated stoneware. Earlier editions centred on Jillye-myeon, the pottery district on Gimhae's western side. The Clayarch Gimhae Museum of Art is also in Jillye.",
-     "[FAQ 1] Q: When is the Gimhae Buncheon Ceramics Festival in 2026? A: The 2026 festival was set for Friday, November 6 to Tuesday, November 10, in Gimhae, South Korea. The five days covered a full weekend plus two weekdays.",
-     "[FAQ 2] Q: Where is the festival held? A: Earlier editions were held around the Gimhae Buncheong Pottery Museum in Jillye-myeon, the pottery district on Gimhae's western side. The Clayarch Gimhae Museum of Art is in the same district.",
-     "[FAQ 3] Q: How do I get there from Busan? A: The Busan–Gimhae Light Rail runs from Sasang in Busan into central Gimhae. From there, most visitors take a taxi or city bus out to Jillye. A taxi is the easiest option for anyone carrying pottery home.",
-     "Picture a tea bowl the colour of wet slate, brushed over with white slip so fast that you can still count the bristle marks. That bowl is buncheong. Gimhae has made this kind of pottery for centuries, and its November festival puts the city's working potters and their tables out in the open.",
-     "The same decorating techniques appear again and again on buncheong tables. Knowing their names makes it much easier to talk with the potters:",
-     "The 2026 edition was set for Friday, November 6 to Tuesday, November 10. That put both a full weekend and two weekdays inside the window.",
-     "Ceramics festivals in Korea tend to be busiest on the Saturday and Sunday, when families come out from Busan and Changwon. Weekdays usually move at a slower pace, with more time at each potter's table.",
-     "Early November in South Gyeongsang is autumn proper. Mornings and evenings are cool, and most people wear a layer they can take off at midday. The festival is traditionally an outdoor event of stalls and demonstrations, and a light jacket makes a long afternoon much easier.",
-     "Gimhae's ceramics are concentrated in Jillye-myeon, a semi-rural district on the western edge of the city. Earlier editions of the festival were held around the Gimhae Buncheong Pottery Museum (김해분청도자관) in Jillye.",
-     "Together the two museums put the history of the craft and its contemporary, building-scale uses within the same district. Festival visitors often combine the pottery stalls with a Clayarch visit on the same day.",
-     "- **Ask before you lift.** A quick gesture toward the piece and \"만져 봐도 돼요?\" (*manjyeo bwado dwaeyo?*, \"may I touch it?\") is the polite way. Use both hands, one under the base.\n- **Turn it over.** Most potters stamp or sign the foot, and Korean buyers look there first. The foot ring also shows how the piece was trimmed.\n- **Talk technique.** Naming the decoration (\"inhwa?\") usually opens a real conversation, even with very little shared language.\n- **Pay simply.** Card payment is widespread in South Korea, and mobile payment is common too. A small amount of cash still helps at a table run by a single maker.\n- **No tipping.** Tips are not part of Korean retail culture. Saying \"감사합니다\" (*gamsahamnida*) is enough.",
-     "Prices are set by each potter and are usually marked at the table or given on request. Pieces range from everyday rice bowls and cups to large display jars. Hands-on clay sessions have featured at past editions, and families tend to queue for those first.",
-     "A soft tote bag is the most useful thing to have at a pottery fair. Festival bags fill up quickly, and the walk back to a taxi or bus stop can be longer than it looks.",
-     "Jillye is a fair distance west of the light rail line. From central Gimhae, most visitors take a taxi or a city bus out to the pottery district, and taxis are the simplest choice for anyone carrying ceramics. From Busan, the usual route is the light rail into Gimhae, then a taxi onward.",
-     "Gimhae was the seat of Geumgwan Gaya, one of the Gaya confederacy kingdoms. Its old centre pairs naturally with the pottery district.",
-     "The Gaya pottery in the National Museum and the buncheong of Jillye together span two thousand years of local clay. Busan's coast is also close, and many visitors stay in Busan and come over to Gimhae for the day."
-    ]
-   },
-   {
     "from": "0cb058d8c48a",
     "to": "6064e1bc3b9f",
     "at": "2026-11-21T18:45:24.725Z",
@@ -7830,6 +8213,17 @@
     ],
     "added": [
      "The concert takes place on **April 2, 2027**. It was originally planned for a different date later in 2026, before shifting to the spring."
+    ]
+   },
+   {
+    "from": "9b0ba1bad77e",
+    "to": "2e6efc634b52",
+    "at": "2026-12-26T18:42:43.546Z",
+    "removed": [
+     "The concert takes place on **April 2, 2027**. It was originally planned for a different date later in 2026, before shifting to the spring."
+    ],
+    "added": [
+     "The concert takes place on **April 2, 2027**. It was originally planned for a different date, before shifting to the spring."
     ]
    }
   ]
@@ -8004,6 +8398,17 @@
      "- A broad-brimmed hat and SPF 50+ sunscreen, reapplied through the day\n- A refillable water bottle\n- A light rain jacket for storm cells\n- Flat shoes that grip, because course paths turn slick after rain",
      "The coast fills the evenings. Burleigh Head National Park has a short walking track around the headland. The beachfront bars at Burleigh Heads and Kirra are a short drive from most course-side accommodation."
     ]
+   },
+   {
+    "from": "b4a3f229851e",
+    "to": "6ec442752a53",
+    "at": "2026-12-26T18:42:43.547Z",
+    "removed": [
+     "The championship goes back to 1905, which makes it one of the country's oldest professional titles. Adam Scott won it on the Gold Coast in 2013, at RACV Royal Pines Resort in Benowa. That course hosted a long run of editions through the 2010s."
+    ],
+    "added": [
+     "The championship has a long history, making it one of the country's oldest professional titles. Adam Scott won it on the Gold Coast in 2013, at RACV Royal Pines Resort in Benowa. That course hosted a long run of editions through the 2010s."
+    ]
    }
   ]
  },
@@ -8020,6 +8425,68 @@
     "added": [
      "- **Greet the attendant first.** \"Gamarjoba\" (hello) works, and \"madloba\" (thank you) on the way out is always noticed.\n- **Language:** older staff may speak more Georgian or Russian than English. A translation app with downloaded Georgian makes questions possible.\n- **Paying:** buy your ticket at the desk. Small regional museums don't always take cards, so carry some lari in cash. Check the ticket price when you arrive.\n- **Photography:** ask before you take pictures. Some rooms or pieces may be off limits, and asking tends to start a conversation.\n- **Lights and doors:** in quieter museums, rooms are sometimes unlocked or lit only when a visitor arrives. Wait a moment instead of wandering ahead.",
      "The museum works best as one part of a full day. One sequence that works well for a single day:"
+    ]
+   }
+  ]
+ },
+ "goyang-charlie-puth-seoul-2026": {
+  "steps": [
+   {
+    "from": "fde2528ca830",
+    "to": "4e1254f473c5",
+    "at": "2026-12-26T18:42:43.548Z",
+    "removed": [
+     "The move locals use for any big Gyeongsam or Gyeonggi-area stadium event is simple: they don't rush for the very first train. They let the initial crush clear from the platform nearest the venue, use the extra minutes to grab water or find a restroom, and usually board a train just as full but far less chaotic than the one right at encore's end."
+    ],
+    "added": [
+     "The move locals use for any big Gyeonggi-area stadium event is simple: they don't rush for the very first train. They let the initial crush clear from the platform nearest the venue, use the extra minutes to grab water or find a restroom, and usually board a train just as full but far less chaotic than the one right at encore's end."
+    ]
+   }
+  ]
+ },
+ "goyang-lany-concert": {
+  "steps": [
+   {
+    "from": "301d3ddf23d3",
+    "to": "48335123ffdd",
+    "at": "2026-12-26T18:42:43.548Z",
+    "removed": [
+     "LANY was set to play Goyang on October 3 and 4, 2026. The American pop band announced two shows at KINTEX, the Korea International Exhibition Center. It sits in Ilsanseo-gu, the planned new-town side of Goyang, about an hour from central Seoul by subway.",
+     "Here is how fans typically handle the day:"
+    ],
+    "added": [
+     "LANY is set to play Goyang on October 3 and 4, 2026. The American pop band announced two shows at KINTEX, the Korea International Exhibition Center. It sits in Ilsanseo-gu, the planned new-town side of Goyang, about an hour from central Seoul by subway.",
+     "A few practical points make the day easier:"
+    ]
+   }
+  ]
+ },
+ "guadalajara-centro-historico-de-guadalajara": {
+  "steps": [
+   {
+    "from": "c385093dd863",
+    "to": "6e5005c2aaee",
+    "at": "2026-12-26T18:42:43.549Z",
+    "removed": [
+     "Inside, José Clemente Orozco's murals cover the chapel, with *The Man of Fire* in the central dome. Look straight up. Orozco also painted the Palacio de Gobierno on Plaza de Armas, where a huge Miguel Hidalgo with a raised torch fills the main staircase. Count on 45 minutes for Cabañas and 20 for the Palacio."
+    ],
+    "added": [
+     "Inside, José Clemente Orozco's murals cover the chapel, with *The Man of Fire* in the central dome. Look straight up. Orozco also painted the Palacio de Gobierno on Plaza de Armas, where a huge Miguel Hidalgo with a raised torch fills the main staircase. Give yourself time to take in both sets of murals without rushing."
+    ]
+   }
+  ]
+ },
+ "guadalajara-fiestas-de-octubre-guadalajara": {
+  "steps": [
+   {
+    "from": "6af3a7da027c",
+    "to": "27314fad04e8",
+    "at": "2026-12-26T18:42:43.550Z",
+    "removed": [
+     "At a charreada, people stand and cheer for a clean piece of roping and stay quiet while a rider is setting up. When a mariachi plays at a table, the table pays per song, and the number of songs is agreed before they start."
+    ],
+    "added": [
+     "At a charreada, people stand and cheer for a clean piece of roping and stay quiet while a rider is setting up. When a mariachi plays at a table, the table pays per song, and the price is agreed before each song begins."
     ]
    }
   ]
@@ -8079,6 +8546,115 @@
    }
   ]
  },
+ "guanajuato-mercado-hidalgo": {
+  "steps": [
+   {
+    "from": "a0afb0e70377",
+    "to": "7051891844ed",
+    "at": "2026-12-26T18:42:43.551Z",
+    "removed": [
+     "- **Carry pesos in small notes.** Many food counters and craft stalls work in cash. Card readers are less common.\n- **Sit and order at the counter.** At a fonda, take a stool and ask what is on today. Staff usually call out the dishes. You pay when you finish.\n- **Ask for a taste.** \"¿Me da una probadita?\" works at cheese and sweet stalls.\n- **Bargain gently upstairs only.** Asking for a little off on several items is normal in the craft gallery. Do not haggle over food.\n- **Ask before photographing a vendor.** The building is fair game, but stallholders are working."
+    ],
+    "added": [
+     "- **Carry pesos in small notes.** Many food counters and craft stalls work in cash. Card readers are less common.\n- **Sit and order at the counter.** At a fonda, take a stool and ask what is on today. Staff usually call out the dishes. You pay when you finish.\n- **Ask for a taste.** A polite request for a small sample is normal at cheese and sweet stalls.\n- **Bargain gently upstairs only.** Asking for a little off on several items is normal in the craft gallery. Do not haggle over food.\n- **Ask before photographing a vendor.** The building is fair game, but stallholders are working."
+    ]
+   }
+  ]
+ },
+ "guanajuato-mirador-hacia-el-pipila": {
+  "steps": [
+   {
+    "from": "97bf689aad7c",
+    "to": "fe36bed3e1ee",
+    "at": "2026-12-26T18:42:43.552Z",
+    "removed": [
+     "- **Carry small peso notes.** The funicular booth and the snack and souvenir stalls along the terrace mostly deal in cash.\n- **Ride down, not just up, at night.** The alleys are steep and unevenly lit after dark. Use the funicular while it runs, or walk down in a group.\n- **Shoot from the side rails.** The centre spot in front of the statue jams first. The edges of the terrace frame the basilica just as well.\n- **Pair it with the Alhóndiga.** Walk down, then cross town to the Alhóndiga de Granaditas. You'll be standing at the building El Pípila set on fire, now the regional history museum."
+    ],
+    "added": [
+     "- **Carry small peso notes.** Cash is the easiest way to cover any small purchases around the terrace.\n- **Ride down, not just up, at night.** The alleys are steep and unevenly lit after dark. Use the funicular while it runs, or walk down in a group.\n- **Shoot from the side rails.** The centre spot in front of the statue jams first. The edges of the terrace frame the basilica just as well.\n- **Pair it with the Alhóndiga.** Walk down, then cross town to the Alhóndiga de Granaditas. You'll be standing at the building El Pípila set on fire, now the regional history museum."
+    ]
+   }
+  ]
+ },
+ "guanajuato-monumento-al-pipila": {
+  "steps": [
+   {
+    "from": "52f9f6cc845b",
+    "to": "e7e74463c367",
+    "at": "2026-12-26T18:42:43.553Z",
+    "removed": [
+     "Try not to arrive on a weekend between 11am and 11pm. That's the busiest stretch, and the funicular queue backs up into Plaza Constancia. If sunset is your goal, go on a weekday and get to the terrace a good half hour early to claim a spot at the railing."
+    ],
+    "added": [
+     "Try to avoid arriving on a weekend around midday. That's the busiest stretch, and the funicular queue backs up into Plaza Constancia. If sunset is your goal, go on a weekday and get to the terrace a good half hour early to claim a spot at the railing."
+    ]
+   }
+  ]
+ },
+ "guangzhou-guangzhou-international-light-festival": {
+  "steps": [
+   {
+    "from": "a9219de56a7e",
+    "to": "d5981c639663",
+    "at": "2026-12-26T18:42:43.553Z",
+    "removed": [
+     "Light festivals in Guangzhou pull very large crowds. Weekend evenings are usually the heaviest, and weekday nights are noticeably easier. Here is how regulars usually handle it:"
+    ],
+    "added": [
+     "Light festivals in Guangzhou pull very large crowds. Weekend evenings are usually the heaviest, and weekday nights are noticeably easier. A few things make the evening smoother:"
+    ]
+   }
+  ]
+ },
+ "guangzhou-shangxiajiu-commercial-pedestrian-street": {
+  "steps": [
+   {
+    "from": "268d33c758c6",
+    "to": "40bf3c11c42a",
+    "at": "2026-12-26T18:42:43.554Z",
+    "removed": [
+     "Food is the strongest reason to come hungry. The Dishifu Road end has long been home to some of Guangzhou's best-known old names. Lianxianglou is famous for lotus-seed paste and mooncakes. Taotaoju is a classic dim sum tea house. Both have operated in the Xiguan area for generations.",
+     "- **Shuang pi nai** (double-skin milk), a chilled, silky steamed milk custard; Nanxin on Dishifu Road is the name most people cite.\n- **Jiang zhuang nai** (ginger milk curd), hot milk set by fresh ginger juice, with a sharp, warming bite.",
+     "- **Choose your tea first.** Pu'er and jasmine are the safe defaults.\n- **Tap two fingers on the table** when someone tops up your cup; it's a quiet thank-you.\n- **Leave the teapot lid ajar** or tip it sideways when you want more hot water. Staff will refill it.\n- **Order a few dishes at a time.** Har gow, siu mai and char siu bao are the classic opening round."
+    ],
+    "added": [
+     "Food is the strongest reason to come hungry. The Dishifu Road end has long been home to some of Guangzhou's best-known old names. Lianxianglou and Taotaoju are both long-established names here, each with its own specialities. Both have operated in the Xiguan area for generations.",
+     "- **Shuang pi nai** (double-skin milk), a chilled, silky steamed milk custard, is a dessert worth seeking out along Dishifu Road.\n- **Jiang zhuang nai** (ginger milk curd), hot milk set by fresh ginger juice, with a sharp, warming bite.",
+     "- **Choose your tea first.** Pu'er and jasmine are the safe defaults.\n- **Tap two fingers on the table** when someone tops up your cup; it's a quiet thank-you.\n- **Leave the teapot lid ajar** or tip it sideways when you want more hot water. Staff will refill it.\n- **Order a few dishes at a time**, adding more as you go."
+    ]
+   }
+  ]
+ },
+ "gudauri-fis-snowboard-world-cup-gudauri-snowboard-cross": {
+  "steps": [
+   {
+    "from": "31ee3d2e176c",
+    "to": "80981a81840c",
+    "at": "2026-12-26T18:42:43.555Z",
+    "removed": [
+     "Georgian mountain food is heavy and warming. Menus in Gudauri restaurants typically include these:"
+    ],
+    "added": [
+     "Georgian mountain food is heavy and warming, built around a few staples:"
+    ]
+   }
+  ]
+ },
+ "guilin-elephant-trunk-hill": {
+  "steps": [
+   {
+    "from": "339f1fa9361a",
+    "to": "c65ff91e1e6b",
+    "at": "2026-12-26T18:42:54.776Z",
+    "removed": [
+     "This is one of Guilin's signature sights, so tour groups do stop here, usually mid-morning after breakfast and before lunch. Because it's currently under the radar compared to giants like Reed Flute Cave, arriving right at opening or in the last hour of daylight can still get you a stretch of riverbank without a crowd in the frame."
+    ],
+    "added": [
+     "This is one of Guilin's signature sights, so tour groups do stop here, usually mid-morning after breakfast and before lunch. Even so, arriving right at opening or in the last hour of daylight can still get you a stretch of riverbank without a crowd in the frame."
+    ]
+   }
+  ]
+ },
  "gurugram-fred-again-india-debut-tour": {
   "steps": [
    {
@@ -8125,6 +8701,38 @@
    }
   ]
  },
+ "gyeongju-donggung-palace-wolji-pond": {
+  "steps": [
+   {
+    "from": "218ff2b51401",
+    "to": "733d434d5272",
+    "at": "2026-12-26T18:43:07.775Z",
+    "removed": [
+     "The adjoining Wolji Pond Exhibition Hall (sometimes labeled the Donggung and Wolji Relics Exhibition) displays recovered artifacts and models showing how the full complex once looked, worth 15–20 minutes if you want context before or after the outdoor loop.",
+     "This is one of Gyeongju's signature attractions, not a secret, so plan around the crowds rather than expecting to avoid them entirely. The calmest window is right at opening for the evening lighting. Arrive as the sky is still blue rather than fully dark, since that's when photographers cluster most densely. Entry is typically via ticket booths near the main gate; buy on the spot rather than expecting online-only sales, and have cash or a card ready, as both are commonly accepted at Korean cultural sites."
+    ],
+    "added": [
+     "The adjoining Wolji Pond Exhibition Hall (sometimes labeled the Donggung and Wolji Relics Exhibition) displays recovered artifacts and models showing how the full complex once looked, worth a stop if you want context before or after the outdoor loop.",
+     "This is one of Gyeongju's signature attractions, not a secret, so plan around the crowds rather than expecting to avoid them entirely. The calmest window is just before the evening lighting begins. Arrive as the sky is still blue rather than fully dark, since that's when photographers cluster most densely. Entry is typically via ticket booths near the main gate; buy on the spot rather than expecting online-only sales, and have cash or a card ready, as both are commonly accepted at Korean cultural sites."
+    ]
+   }
+  ]
+ },
+ "ha-long-bay-quang-ninh-museum": {
+  "steps": [
+   {
+    "from": "ea100095c7b7",
+    "to": "c686d1d377ca",
+    "at": "2026-12-26T18:43:19.482Z",
+    "removed": [
+     "Weekends are a different story: expect a steady flow of visitors from 9am straight through to closing at 5pm, with no real lull. If a weekend visit is your only option, arriving right at 8am opening still beats midday."
+    ],
+    "added": [
+     "Weekends are a different story: expect a steady flow of visitors from 9am through to closing at 5pm. If a weekend visit is your only option, arriving right at 8am opening still beats midday."
+    ]
+   }
+  ]
+ },
  "ha-long-halong-bay-heritage-marathon": {
   "steps": [
    {
@@ -8162,6 +8770,21 @@
      "In Vietnam, mass-participation road races usually start very early to beat the heat, often before dawn. Bib collection at races here is normally held in person before race day, and runners show the ID they registered with.",
      "- **Cash** covers street food, phở stalls and small shops.\n- **Cards** are accepted at hotels and larger restaurants.\n- **Tipping** isn't customary, but rounding up for drivers and guides is appreciated.",
      "Along race courses here, spectators shout *\"cố lên!\"*, which roughly means \"keep going\", and runners often shout it back. Bay cruises leave from the Bai Chay side for close views of the karsts, including Sung Sot Cave and Ti Top Island. Several hours on a boat is easy on tired legs."
+    ]
+   }
+  ]
+ },
+ "hac-sa-macao-museum": {
+  "steps": [
+   {
+    "from": "18fdf08f2b67",
+    "to": "0ca53462e140",
+    "at": "2026-12-26T18:43:31.014Z",
+    "removed": [
+     "Most tour groups stop at the ruins, take their photos and turn back down the hill. The museum, a few minutes' climb higher, gets a fraction of that traffic. That makes it one of the quieter cultural stops in the historic centre. Here is how to make the most of the gap:"
+    ],
+    "added": [
+     "Most tour groups stop at the ruins, take their photos and turn back down the hill. The museum, a few minutes' climb higher, gets a fraction of that traffic. That makes it one of the quieter cultural stops in the historic centre. A few ways to make the most of that quiet:"
     ]
    }
   ]
@@ -13916,61 +14539,6 @@
      "[QUICK ANSWER] Alamillo Park (Parque del Alamillo) in Seville is a sprawling green space on the west bank of the Guadalquivir, split into two halves by the old riverbed. It's open daily 7am–8pm, best tackled early: weekdays 7am–10am or weekends 7am–9am are the quiet windows before the crowds land from 11am onward. Rent a bike, walk the wetland trails, or bring a picnic; give it at least two hours.",
      "[FAQ 2] Q: What is the quietest time to visit? A: Weekdays between 7am and 10am, or weekends between 7am and 9am. After that, especially on weekends, crowds build and stay heavy until the park closes at 8pm.",
      "The park opens at 7am and closes at 8pm every day of the week. Weekday mornings between 7am and 10am are the calmest stretch, before joggers and cyclists thicken the paths. On weekends the quiet window is even tighter: 7am to 9am, after which crowds build steadily and stay heavy from 11am right through to closing. If you want empty paths and good light for photos of the bridge, an early weekday visit beats any weekend slot."
-    ]
-   }
-  ]
- },
- "shanghai-china-international-import-expo-ciie": {
-  "steps": [
-   {
-    "from": "9b9d506bb6b5",
-    "to": "4e3d2e5a12cb",
-    "at": "2026-11-11T08:00:29.503Z",
-    "removed": [
-     "[DESCRIPTION] The 9th China International Import Expo (CIIE) runs November 5-10, 2026, at the National Exhibition and Convention Center (NECC) in Shanghai's Qingpu District, next to the Hongqiao transport hub.",
-     "[QUICK ANSWER] The 9th China International Import Expo (CIIE) runs November 5-10, 2026, at the National Exhibition and Convention Center (NECC) in Shanghai's Qingpu District, next to the Hongqiao transport hub. It is a trade fair hosted by the Ministry of Commerce and the Shanghai Municipal Government. Entry works through advance real-name registration, not walk-up tickets, so confirm dates, venue and admission on the official CIIE site.",
-     "[FAQ 1] Q: When is CIIE 2026? A: The 9th China International Import Expo runs November 5-10, 2026. Confirm the exact schedule, including which days are open to which visitor categories, on the official CIIE site.",
-     "[FAQ 2] Q: Where is the CIIE venue and how do I get there? A: It is at the National Exhibition and Convention Center (NECC) in Shanghai's Qingpu District. Take Metro Line 2 to National Exhibition and Convention Center station (formerly Xujing East). Hongqiao Railway Station and Hongqiao Airport Terminal 2 are a few stops east on the same line.",
-     "[FAQ 3] Q: Can I buy tickets at the door? A: No. CIIE uses advance real-name registration through its official channels, and your passport details must match your registration. Check the official site for current visitor categories and requirements.",
-     "[FAQ 4] Q: How long should I plan to spend at CIIE? A: Serious buyers often spend two or three days because the four-leaf-clover complex is enormous. If you have one day, choose one or two exhibition areas and book meetings in advance so you are not wandering.",
-     "The 9th edition runs **November 5 to 10, 2026**. Like every edition since the first in 2018, it fills the National Exhibition and Convention Center on Shanghai's western edge. Confirm timing, admission rules and any schedule changes on the official CIIE site before you book anything.",
-     "That layout shapes your whole day. Halls connect through long internal walkways, and walking from one leaf to the opposite one takes real time. Plan your route by hall number, not by what you happen to pass.",
-     "The **Hongqiao International Economic Forum** runs alongside the halls. That is where the policy speeches and panel sessions happen.",
-     "Line 2 of the Shanghai Metro does the work. Get off at **National Exhibition and Convention Center station**, which you may see listed under its old name, Xujing East. Exits lead almost straight to the complex.",
-     "The site sits right beside the Hongqiao hub, which helps a lot. Hongqiao Railway Station and Hongqiao Airport Terminal 2 are both a few stops east on Line 2. If you are coming by high-speed rail from Beijing, Hangzhou or Nanjing, you can be at the halls without crossing the city.",
-     "From Pudong Airport the trip is far longer, since it runs the full width of Shanghai. Line 2 runs end to end, but give it well over an hour. Taxis and ride-hailing work too. During expo week, though, roads near the venue often see controls and drop-off restrictions, and the metro is usually the more predictable choice.",
-     "You cannot simply turn up and buy a ticket at the door. CIIE runs on advance **real-name registration**. Exhibitors, professional buyers, media and visitors all apply for credentials through the official channels.",
-     "What to have ready:",
-     "- **Your passport.** The name on your registration must match your ID exactly, because credentials are checked against it at entry.\n- **A company affiliation** if you are registering as a professional visitor or buyer.\n- **A recent photo** in the format the registration system asks for.",
-     "Whether there is a public-access day, and who qualifies, has differed between editions. Check the official CIIE site for the current categories rather than relying on older articles. Security at the gates works much like an airport, with bag screening and badge checks. Leave space in your morning for it.",
-     "- **Book meetings before you arrive.** Exhibitors fill their calendars early. Use the official matchmaking tools or email stands directly, and give each meeting a hall and stand number.\n- **Bring plenty of business cards**, ideally with Chinese on the reverse. You will still hand them over with both hands, and you will get through more than you expect.\n- **Set up mobile payment.** Venue food outlets and most of Shanghai run on Alipay and WeChat Pay. Both apps now let foreign visitors link an international card, and setting this up before you fly saves trouble at the first café counter.\n- **Install a translation app** that works offline. Many stand staff speak English, but partners and suppliers may not.\n- **Group your day by leaf.** Cover one wing of the clover in the morning and another after lunch. Zig-zagging between them wastes time.",
-     "Arriving close to opening usually means shorter security lines than the mid-morning wave of delegations. The opening day tends to be dominated by the official ceremony and VIP movements, so serious buyers often schedule meetings for the days after.",
-     "The hotel squeeze comes from geography. Everyone wants to sleep near the NECC, and properties around the Hongqiao business district fill quickly in early November. Book as early as your plans allow.",
-     "If Hongqiao is full, stay anywhere along Line 2. Jing'an and People's Square are a straight run west to the venue. The East Nanjing Road area puts you near **the Bund** for evenings, at the cost of a longer commute.",
-     "Early November is generally mild, cool weather in Shanghai, good for walking. The heavy summer humidity is long gone. Pack a layer, though, because you will move between heated halls and cooler evenings outside."
-    ],
-    "added": [
-     "[DESCRIPTION] The 9th China International Import Expo (CIIE) was set for November 5-10, 2026, at Shanghai's National Exhibition and Convention Center in Qingpu.",
-     "[QUICK ANSWER] The 9th China International Import Expo (CIIE) was set for November 5-10, 2026, at the National Exhibition and Convention Center (NECC) in Shanghai's Qingpu District, next to the Hongqiao transport hub. It is a trade fair hosted by the Ministry of Commerce and the Shanghai Municipal Government. Entry worked through advance real-name registration, not walk-up tickets.",
-     "[FAQ 1] Q: When is CIIE 2026? A: The 9th China International Import Expo was set for November 5-10, 2026, at the National Exhibition and Convention Center in Shanghai. Access on each day depended on visitor category.",
-     "[FAQ 2] Q: Where is the CIIE venue and how do I get there? A: It is at the National Exhibition and Convention Center (NECC) in Shanghai's Qingpu District. Metro Line 2 stops at National Exhibition and Convention Center station (formerly Xujing East). Hongqiao Railway Station and Hongqiao Airport Terminal 2 are a few stops east on the same line.",
-     "[FAQ 3] Q: Can I buy tickets at the door? A: No. Entry to CIIE was by advance real-name registration, and passport details had to match the registration. Visitor categories and requirements have differed between editions.",
-     "[FAQ 4] Q: How long should I plan to spend at CIIE? A: Serious buyers often spend two or three days, because the four-leaf-clover complex is enormous. Visitors with a single day usually focus on one or two exhibition areas and line up meetings in advance rather than wandering.",
-     "The 9th edition was set for **November 5 to 10, 2026**, at the National Exhibition and Convention Center on Shanghai's western edge. The NECC has hosted every edition since the first in 2018.",
-     "That layout shapes a visit. Halls connect through long internal walkways, and walking from one leaf to the opposite one takes real time. Regular visitors route their day by hall number, not by what they happen to pass.",
-     "The **Hongqiao International Economic Forum** usually runs alongside the halls. That is where the policy speeches and panel sessions happen.",
-     "Line 2 of the Shanghai Metro does the work. The stop is **National Exhibition and Convention Center station**, sometimes still listed under its old name, Xujing East. Exits lead almost straight to the complex.",
-     "The site sits right beside the Hongqiao hub, which helps a lot. Hongqiao Railway Station and Hongqiao Airport Terminal 2 are both a few stops east on Line 2. Travellers on high-speed rail from Beijing, Hangzhou or Nanjing can reach the halls without crossing the city.",
-     "From Pudong Airport the trip is far longer, since it spans the full width of Shanghai. Line 2 runs end to end, but the journey takes well over an hour. Taxis and ride-hailing work too. During expo week, though, roads near the venue often see controls and drop-off restrictions, and the metro is usually the more predictable choice.",
-     "There was no buying a ticket at the door. Entry to the 2026 expo was by advance **real-name registration**. The registration system covered exhibitors, professional buyers, media and visitors.",
-     "Registration asked for:",
-     "- **A passport.** The name on the registration had to match the ID exactly, because credentials are checked against it at entry.\n- **A company affiliation** for anyone registering as a professional visitor or buyer.\n- **A recent photo** in the format the registration system required.",
-     "Whether there is a public-access day, and who qualifies, has differed between editions. Security at the gates typically works much like an airport, with bag screening and badge checks, and it can take a while in the morning.",
-     "- **Meetings set up in advance.** Exhibitors fill their calendars early. Regular visitors use the official matchmaking tools or email stands directly, and note a hall and stand number for each meeting.\n- **Plenty of business cards**, ideally with Chinese on the reverse. Cards are still handed over with both hands, and most visitors get through more than they expect.\n- **Mobile payment.** Venue food outlets and most of Shanghai run on Alipay and WeChat Pay. Both apps now let foreign visitors link an international card, and setting this up before flying saves trouble at the first café counter.\n- **An offline translation app.** Many stand staff speak English, but partners and suppliers may not.\n- **One leaf at a time.** Covering one wing of the clover in the morning and another after lunch beats zig-zagging between them.",
-     "Security lines are usually shorter close to opening than during the mid-morning wave of delegations. The opening day tends to be dominated by the official ceremony and VIP movements, so serious buyers often schedule meetings for the days after.",
-     "The hotel squeeze comes from geography. Everyone wants to sleep near the NECC, and properties around the Hongqiao business district typically fill quickly in early November.",
-     "When Hongqiao is full, anywhere along Line 2 works. Jing'an and People's Square are a straight run west to the venue. The East Nanjing Road area sits near **the Bund** for evenings, at the cost of a longer commute.",
-     "Early November is generally mild, cool weather in Shanghai, good for walking. The heavy summer humidity is long gone. A layer helps, though, since visitors move between heated halls and cooler evenings outside."
     ]
    }
   ]

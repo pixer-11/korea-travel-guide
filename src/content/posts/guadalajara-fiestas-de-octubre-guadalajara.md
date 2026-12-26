@@ -81,7 +81,7 @@ Cash still matters here. Food and craft stalls mostly want Mexican pesos in smal
 
 Families usually come in the late afternoon and stay into the night. The air cools once the sun goes down and the rides and stages light up. October is the tail end of the rainy season, so a light jacket handles both a shower and the cooler evenings.
 
-At a charreada, people stand and cheer for a clean piece of roping and stay quiet while a rider is setting up. When a mariachi plays at a table, the table pays per song, and the number of songs is agreed before they start.
+At a charreada, people stand and cheer for a clean piece of roping and stay quiet while a rider is setting up. When a mariachi plays at a table, the table pays per song, and the price is agreed before each song begins.
 
 For the Catrina parade, people stake out kerbside spots well before it passes. Many paint their own faces: white base, black eye sockets, flowers on the cheeks. Face painters at the fair usually offer the same look for anyone without makeup.
 

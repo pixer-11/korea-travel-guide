@@ -83,7 +83,7 @@ Concertgoers usually eat before heading to the stadium rather than relying on op
 
 Every stadium show in the Seoul metro area shares the same after-midnight problem: tens of thousands of people trying to funnel onto the same handful of train lines and bus routes at once. Goyang is no exception, and this is the hardest part of the night.
 
-The move locals use for any big Gyeongsam or Gyeonggi-area stadium event is simple: they don't rush for the very first train. They let the initial crush clear from the platform nearest the venue, use the extra minutes to grab water or find a restroom, and usually board a train just as full but far less chaotic than the one right at encore's end.
+The move locals use for any big Gyeonggi-area stadium event is simple: they don't rush for the very first train. They let the initial crush clear from the platform nearest the venue, use the extra minutes to grab water or find a restroom, and usually board a train just as full but far less chaotic than the one right at encore's end.
 
 Groups often agree on a meeting point away from the main exit before a show starts. Phone signal near a stadium exit with a crowd this size can be unreliable exactly when it matters most.
 

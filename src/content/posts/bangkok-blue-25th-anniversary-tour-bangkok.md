@@ -43,7 +43,6 @@ eventOrganizer:
   name: Live Nation Tero
   url: https://www.livenationtero.co.th/en/event/blue-25th-anniversary-tour-bangkok-tickets-edp1701587
 ---
-
 ## Twenty-five years of "All Rise"
 
 Blue started as a boy band. Now they're touring a quarter-century of hits.
@@ -86,7 +85,7 @@ After the encore, the BTS is still the easy way out. Most fans walk straight bac
 
 ## Show night at UOB Live
 
-A mall venue has its own rhythm. Here is how Bangkok concert nights at Emsphere tend to work.
+A mall venue has its own rhythm. Here is how a show night at Emsphere tends to unfold.
 
 - **Tickets:** Thai promoters typically sell through e-ticket platforms. Fans usually carry their ticket QR code on their phone and screenshot it, since mall signal can drop in crowded foyers.
 - **ID:** Ticketed shows in Thailand often ask for ID that matches the booking name. Foreign visitors normally carry a passport for this.

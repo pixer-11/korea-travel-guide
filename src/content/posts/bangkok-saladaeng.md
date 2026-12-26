@@ -30,7 +30,6 @@ faq:
 aiGenerated: true
 photoless: true
 ---
-
 ## Why go
 
 Saladaeng occupies the 42nd floor of the office tower at Dusit Central Park, one of Bangkok's most anticipated new mixed-use developments on Silom-Rama IV, near Lumpini Park. What sets it apart from the city's crowded rooftop-bar scene isn't just altitude. It's the design pedigree. The space is furnished with more than 100 pieces from Fritz Hansen, the Danish furniture house behind icons like the Egg Chair and Series 7, arranged across four distinct zones rather than one uniform bar layout.
@@ -45,13 +44,13 @@ Given the development's scale and prominence, taxis and ride-hailing apps (Grab 
 
 ## What to expect inside
 
-The "four zones" structure means Saladaeng isn't a single bar counter with tables radiating out. Expect distinct areas that likely shift in mood from lounge-like seating to a more open-air bar-facing section with direct skyline views, given the format of comparable social clubs in the region. The Fritz Hansen furniture is the throughline: pieces like the Egg Chair or Swan Chair scattered through a rooftop setting is a deliberate design statement, aimed at a crowd that treats the venue as much as a design destination as a drinking one.
+The "four zones" structure means Saladaeng isn't a single bar counter with tables radiating out. Expect distinct areas that likely shift in mood from lounge-like seating to a more open-air bar-facing section with direct skyline views, given the format of comparable social clubs in the region. The Fritz Hansen furniture is the throughline: pieces like the Egg Chair or Swan Chair scattered through a rooftop setting make a deliberate design statement, aimed at a crowd that treats the venue as much as a design destination as a drinking one.
 
 At 42 floors up, sightlines should take in the green expanse of Lumpini Park below and a wide stretch of the Silom and Sathorn skylines, reason enough to time a visit for dusk, when the transition from daylight to lit-up skyline happens gradually rather than missing one or the other entirely.
 
 ## When to go
 
-Sunset and the hour after are the obvious draw for any high-floor Bangkok venue, Bangkok's sun sets year-round between roughly 6:00 and 6:45 pm, with the coolest, clearest air typically from November through February during the dry season. Rainy season (roughly June to October) brings dramatic cloud cover that can make for striking photos but also real risk of a washed-out view, so build in flexibility if visiting outdoors matters to you.
+Sunset and the hour after are the obvious draw for any high-floor Bangkok venue, with the coolest, clearest air typically from November through February during the dry season. Rainy season (roughly June to October) brings dramatic cloud cover that can make for striking photos but also real risk of a washed-out view, so build in flexibility if visiting outdoors matters to you.
 
 As a freshly opened venue attached to one of Bangkok's most-discussed new developments, expect strong initial demand, weeknights are the more relaxed option versus Friday and Saturday evenings.
 

@@ -66,7 +66,7 @@ The usual options, roughly from most to least predictable:
 - **Grab or Bolt straight to the stadium.** This is easy going in. Coming out, surge pricing and gridlock on Ramkhamhaeng Road are normal after big shows.
 - **A metered taxi.** This is fine for the trip there. After a show, drivers often refuse to use the meter or refuse the trip.
 
-The real problem is the end of the night. When 50,000 people leave the stadium at the same moment, the roads around the complex jam. A common tactic is to walk 15 to 20 minutes away from the stadium before hailing a ride. Fans usually head for Ramkhamhaeng University or the Hua Mak station area.
+The real problem is the end of the night. When a full stadium empties at the same moment, the roads around the complex jam. A common tactic is to walk 15 to 20 minutes away from the stadium before hailing a ride. Fans usually head for Ramkhamhaeng University or the Hua Mak station area.
 
 ## Tickets without getting burned
 

@@ -134,6 +134,6 @@ Because it's a working conservatory and not just a display, some rooms run warme
 
 ## Beyond the glass
 
-Garfield Park itself, at 184 acres, is worth folding into the same trip if you have a car or don't mind a short walk. The fishing lagoon and athletic fields sit a few minutes from the conservatory entrance, and the park's open lawns make a good spot to decompress after the density of the glasshouses.
+Garfield Park itself is worth folding into the same trip if you have a car or don't mind a short walk. The fishing lagoon and athletic fields sit a few minutes from the conservatory entrance, and the park's open lawns make a good spot to decompress after the density of the glasshouses.
 
 The neighborhood around the conservatory is residential and quiet outside park hours, so plan your visit around the conservatory's own schedule rather than expecting nearby cafes or shops to fill dead time before or after.

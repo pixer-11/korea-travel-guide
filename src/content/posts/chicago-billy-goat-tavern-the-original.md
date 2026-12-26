@@ -107,10 +107,10 @@ Portions are modest and prices stay budget-friendly, in keeping with its reputat
 
 Billy Goat is open long hours (from 7am on weekdays (9am weekends) until midnight most nights, and until 1:30am Thursday through Saturday), so it works equally well as a breakfast burger stop or a late-night bite after a show. Typical foot-traffic shows the calmest window is weekday mornings between 7am and 10am, before the lunch office crowd and tour groups arrive.
 
-Weekends stay busy nearly all day, with the heaviest crush from noon to 10pm, worth avoiding if you want to actually get a seat rather than eat standing at the counter. If you can only come on a weekend, aim for the morning hours before 11am.
+Weekends stay busy nearly all day, with the heaviest crush from noon to 2pm, worth avoiding if you want to actually get a seat rather than eat standing at the counter. If you can only come on a weekend, aim for the morning hours before 11am.
 
 ## How to visit like a local
 
-This is a well-known stop on the tourist circuit now, not a hidden find, so the trick isn't discovery, it's timing. Go early. The weekday morning lull is your best shot at ordering without a line snaking toward the stairs. Cash still moves fastest here, though cards are accepted; either way, have your order ready before you reach the counter, because the grill staff move quickly and appreciate quick, direct answers ("cheeseburger, cheese, no onions") said plainly, no hesitation).
+This is a well-known stop on the tourist circuit now, not a hidden find, so the trick isn't discovery, it's timing. Go early. The weekday morning lull is your best shot at ordering without a line snaking toward the stairs. Cash still moves fastest here, though cards are accepted; either way, have your order ready before you reach the counter, because the grill staff move quickly and appreciate quick, direct answers ("cheeseburger, cheese, no onions").
 
 Don't expect table service: you order at the counter, take a number or wait for your name, and bus your own tray after. The classic rookie mistake is treating it like a sit-down burger joint and asking for substitutions or a menu explanation. You'll get a good-natured but firm "no" and hold up the line behind you. Keep your visit brief, snap your photo of the wall of press clippings and Bill Murray-era memorabilia, then free up your table for the next round of hungry office workers and tourists filing down the stairs.

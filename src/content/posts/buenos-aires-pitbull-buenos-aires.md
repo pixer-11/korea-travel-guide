@@ -46,7 +46,6 @@ eventOrganizer:
   name: Live Nation
   url: https://www.livenation.lat/event/pitbull-i-m-back-buenos-aires-tickets-edp1709098
 ---
-
 ## One Saturday in February
 
 The date is Saturday, February 13, 2027. The venue is Movistar Arena, the indoor arena on Humboldt street in Villa Crespo, and the performer is Pitbull, the Miami rapper who has spent two decades billing himself as Mr. Worldwide.
@@ -110,4 +109,4 @@ Leaving is the bottleneck. When the house lights come up, thousands of people po
 
 Regulars usually walk five or six blocks towards Corrientes or into Palermo before calling a car. Others ride a city bus, since many lines run through the night. The Subte does not run all night, so a late finish often rules it out for the trip home.
 
-Inside, the arena has its own rules on bags, food and cameras, which the venue's website sets out. Attendees usually travel light and keep a phone, an ID and a payment card in a front pocket. A crowded campo on a Saturday night is no place for a backpack.
+Inside, the arena has its own rules on bags, food and cameras, which the venue's website sets out. Attendees usually travel light, keeping just a phone, an ID and a payment card in a pocket, since a crowded campo on a Saturday night is no place for a backpack.

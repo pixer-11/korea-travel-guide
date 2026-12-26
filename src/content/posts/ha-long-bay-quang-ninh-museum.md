@@ -78,7 +78,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-05'
 ---
-
 ## Why go
 
 You come for the building before you even think about the exhibits. Quang Ninh Museum is a black-mirrored cube perched right on the waterfront, its glass panels reflecting sky and sea so the whole structure seems to dissolve depending on the light.
@@ -110,7 +109,7 @@ Signage includes English translations throughout, though some captions are more 
 
 Aim for a weekday morning. Crowd data for the museum shows the quietest stretch runs from 8am to 12pm on weekdays, right as the doors open, before tour groups filter in.
 
-Weekends are a different story: expect a steady flow of visitors from 9am straight through to closing at 5pm, with no real lull. If a weekend visit is your only option, arriving right at 8am opening still beats midday.
+Weekends are a different story: expect a steady flow of visitors from 9am through to closing at 5pm. If a weekend visit is your only option, arriving right at 8am opening still beats midday.
 
 Note the midday closure, the museum shuts from 12pm to 1pm daily for lunch, so don't plan to arrive right at noon expecting to walk straight in.
 
@@ -129,4 +128,3 @@ A few practical notes:
 - Modest, comfortable clothing is fine. There's no strict dress code, but it's an air-conditioned indoor space so bring a light layer
 
 Since the museum is very much on the mainstream circuit rather than a hidden find, the real "local" move is timing your visit well, not seeking out a secret entrance or backdoor tip.
-

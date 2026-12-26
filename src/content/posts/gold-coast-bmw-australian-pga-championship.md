@@ -43,7 +43,7 @@ draft: false
 
 The 2026 edition was scheduled across five days in late November. The tournament is part of the DP World Tour. Its Australasian swing brings European-tour fields to Australian courses at the start of the southern summer.
 
-The championship goes back to 1905, which makes it one of the country's oldest professional titles. Adam Scott won it on the Gold Coast in 2013, at RACV Royal Pines Resort in Benowa. That course hosted a long run of editions through the 2010s.
+The championship has a long history, making it one of the country's oldest professional titles. Adam Scott won it on the Gold Coast in 2013, at RACV Royal Pines Resort in Benowa. That course hosted a long run of editions through the 2010s.
 
 The PGA of Australia organises the championship. The 2026 edition was planned for the Gold Coast, keeping the tournament in its familiar southeast Queensland setting.
 

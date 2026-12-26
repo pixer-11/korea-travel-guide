@@ -47,7 +47,7 @@ Tenjin and Yakuin are both well connected by Fukuoka's subway network, and eithe
 
 By day, picture the Fuglen formula that's worked in Oslo and Tokyo: a small, design-conscious room, pour-over and espresso-based coffee, and a pace that encourages you to sit rather than grab-and-go. Mid-century Scandinavian furniture typically anchors these spaces, a stool at the counter, a shelf of coffee bags, the quiet hiss of an espresso machine rather than blaring music.
 
-As the light changes and evening comes on, the room reportedly turns over into bar service, a signature Fuglen move that transforms the same counter and stools into a cocktail setting. Because this Fukuoka branch only opened in May 2026, treat any specific drink names, prices, or exact opening and closing times as unconfirmed. Check Fuglen's official channels or a recent visitor report before you commit to a plan around it.
+As the light changes and evening comes on, the room reportedly turns over into bar service, a signature Fuglen move that transforms the same counter and stools into a cocktail setting. Because this Fukuoka branch is a recent addition, treat any specific drink names, prices, or exact opening and closing times as unconfirmed. Check Fuglen's official channels or a recent visitor report before you commit to a plan around it.
 
 ## The neighborhood around it
 

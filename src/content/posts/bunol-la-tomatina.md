@@ -49,7 +49,7 @@ The appeal isn't refined cultural spectacle. It's pure, communal, slightly absur
 
 ## When it happens
 
-The 2026 edition was set for August 26, 2026, the last Wednesday of August as per tradition, as part of Buñol's week-long Fiestas de Buñol in honor of San Luis Bertrán and the Virgen de los Desamparados. The tomato fight itself is a single-morning event, typically starting around late morning once a greased pole (the *palo jabón*) is climbed to release a ham fixed at the top. A traditional signal that the fight can begin.
+The 2026 edition was set for August 26, 2026, the last Wednesday of August as per tradition, as part of Buñol's week-long Fiestas de Buñol in honor of San Luis Bertrán and the Virgen de los Desamparados. The tomato fight itself is a single-morning event, typically starting around late morning once a greased pole (the *palo jabón*) is climbed to retrieve a ham placed at the top. A traditional signal that the fight can begin.
 
 The schedule, start times, and event logistics came from the official La Tomatina website and Buñol's tourism office.
 

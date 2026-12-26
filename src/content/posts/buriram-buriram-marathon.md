@@ -41,7 +41,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A marathon that ends where MotoGP bikes race
 
 Picture the finish here: a Grade 1 racetrack. Chang International Circuit is the home of the Thai MotoGP round, and its wide asphalt, painted kerbs and towering grandstands are not what most road runners expect at the end of 42 kilometres. The Buriram Marathon uses the circuit as its hub. That gives the race a scale and polish that few provincial events in Thailand can match.
@@ -58,8 +57,6 @@ Everything official sits on one site, burirammarathon.com:
 - Race schedule and start times
 - Course maps for the marathon, half and 10K
 - Bib collection and expo arrangements
-
-Entry fees are posted there too, alongside the cut-off times for each distance.
 
 ## Chang International Circuit and the town around it
 

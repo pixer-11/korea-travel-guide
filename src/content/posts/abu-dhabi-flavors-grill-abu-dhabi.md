@@ -91,7 +91,6 @@ faq:
 aiGenerated: true
 updatedDate: '2026-11-21'
 ---
-
 ## Why go
 
 Flavors Grill Abu Dhabi has built one of the largest review counts of any restaurant in the emirate (north of 39,000 ratings averaging 4.9 stars), which puts it firmly in "very popular" territory rather than a quiet local secret. The draw is straightforward: live charcoal grills, generous mixed platters, and a menu built around Levantine and Gulf-style grilled meats served fast and hot. It's the kind of place where the volume of repeat custom does the marketing, not a design magazine spread or a celebrity chef.
@@ -118,9 +117,9 @@ The cooler months of November through March also make outdoor or open-air seatin
 
 Given the crowd this restaurant already pulls, the smartest move isn't looking for a secret entrance or off-hours trick that doesn't exist. It's timing your visit around the two predictable rush windows (Thursday–Saturday dinner, and the 8–10pm slot generally) and going instead on a weekday afternoon. Walk-ins are the norm at grill houses like this in Mina Zayed rather than formal reservations, so arriving slightly before typical meal times (noon or 6pm) improves your odds of immediate seating.
 
-Payment is typically by card or cash, as with most standalone restaurants in the area; carrying some cash as a backup is sensible since smaller eateries in the port district don't always guarantee card machines are working. Tipping isn't obligatory in the UAE but rounding up or leaving 10% is common and appreciated when service has been attentive. The most common visitor mistake is treating this as a quick 20-minute stop, with mixed grill platters cooked to order and a restaurant this busy, budget closer to 45–60 minutes from ordering to finishing.
+Payment is typically by card or cash, as with most standalone restaurants in the area; carrying some cash as a backup is sensible since smaller eateries in the port district don't always guarantee card machines are working. Tipping isn't obligatory in the UAE but rounding up or leaving 10% is common and appreciated when service has been attentive. The most common visitor mistake is treating this as a quick 20-minute stop; with mixed grill platters cooked to order and a restaurant this busy, allow more time than you would for a quick bite.
 
-If you don't speak Arabic, staff in this touristed dining scene are used to English-speaking customers, so ordering by dish name (mixed grill, shish tawook, kofta) works fine without needing local phrases.
+If you don't speak Arabic, staff at busy grill restaurants like this are generally used to English-speaking customers, so ordering by dish name (mixed grill, shish tawook, kofta) works fine without needing local phrases.
 
 ## Nearby to pair with your visit
 

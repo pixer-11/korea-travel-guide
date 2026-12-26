@@ -97,7 +97,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-21'
 ---
-
 ## Why go
 
 Al Fanar Restaurant & Cafe has built one of the strongest reputations of any restaurant in Al Ain, holding a 4.8 rating across more than 8,000 reviews, an unusually high volume for a regional eatery, and a signal that it consistently satisfies both residents and visitors passing through the UAE's "Garden City." The draw is straightforward Emirati and Gulf Arabic home-style cooking: slow-cooked lamb and chicken machboos (spiced rice with meat), harees (a wheat-and-meat porridge traditionally served during Ramadan and weddings), grilled meats, and fresh Arabic bread baked in-house.
@@ -118,7 +117,7 @@ Portions here lean generous, so a group of three or four can often share two or 
 
 ## When to go
 
-Given the venue's popularity, timing matters more than usual. Lunch service tends to peak between 1pm and 3pm, especially on weekends (Thursday–Saturday in the UAE), so an earlier lunch around 12:30–1pm or a later one closer to 3pm will mean shorter waits. Dinner gets busy after 8pm, particularly during cooler months (November–March) when outdoor and souq foot traffic increases in Al Ain generally.
+Given the venue's popularity, timing matters more than usual. Lunch service gets busiest on weekends (Thursday–Saturday in the UAE), so arriving outside the busiest stretch will mean shorter waits. Dinner gets busy after 8pm, particularly during cooler months (November–March) when outdoor and souq foot traffic increases in Al Ain generally.
 
 If your schedule is flexible, a weekday lunch is the calmest window. As with most independently run restaurants, hours can shift around public holidays and Ramadan, so it's worth confirming current opening times before making a special trip.
 

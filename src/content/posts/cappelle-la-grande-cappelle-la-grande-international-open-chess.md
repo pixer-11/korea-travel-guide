@@ -30,7 +30,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A town of eight thousand, a week of clocks
 
 Cappelle-la-Grande is easy to miss on a map. It sits in the flat Flemish lowland just south of Dunkirk, between canals, motorway junctions and the port's industrial edge. For one week each late winter, its main hall fills with rows of chessboards and the steady tap of hands on clocks.
@@ -39,7 +38,7 @@ The Open International de Cappelle-la-Grande has been held since the mid-1980s. 
 
 ## The 43rd edition: dates and format
 
-The dates are Saturday 27 February to Friday 5 March 2027. That makes it the 43rd edition, organised as always by the local club, L'Échiquier Cappellois. The programme fills seven days, from a Saturday start to a Friday finish.
+The tournament runs for a week in late winter, organised as always by the local club, L'Échiquier Cappellois. The programme fills seven days, from a Saturday start to a Friday finish.
 
 The event is a Swiss-system open. Players are not knocked out; each round pairs people with similar scores, so the top boards tighten as the week goes on. The organiser publishes the round times, the pairings and the registration conditions, and those are where any player or spectator finds the exact daily schedule.
 

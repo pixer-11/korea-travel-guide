@@ -109,7 +109,7 @@ It is among the most-reviewed kebab stands in Berlin, and reviewers have rated i
 
 ## What goes in the bread
 
-The name tells you the point of the place. *Gemüse* means vegetables, and the summary sums it up as hearty chicken kebabs with grilled veggies. The grilled vegetables are what set it apart from the usual döner stuffing of raw salad and sauce.
+The name tells you the point of the place. *Gemüse* means vegetables, and vegetables are the point here. The grilled vegetables are what set it apart from the usual döner stuffing of raw salad and sauce.
 
 The kebab is chicken in toasted flatbread with the hot vegetables piled in. The fillings that made it famous are well documented, though you should check the board at the hatch for today's options:
 
@@ -147,6 +147,6 @@ From Hermannplatz or Neukölln, the U7 runs straight there. Buses also run along
 
 ## Making a Kreuzberg afternoon of it
 
-The surrounding streets fill a few hours easily. A few doors along Mehringdamm is **Curry 36**, one of Berlin's best-known currywurst stands. Plenty of visitors pair the two on a single street-food crawl, so split portions if you plan to try both.
+The surrounding streets fill a few hours easily. A short walk along Mehringdamm brings you to **Curry 36**, one of Berlin's best-known currywurst stands. Plenty of visitors pair the two on a single street-food crawl, so split portions if you plan to try both.
 
 Walk south and west and you reach the **Bergmannkiez**, with its cafés, secondhand shops and the Marheineke Markthalle. A little further on is **Viktoriapark**. Its hill has the Kreuzberg monument and views north over the city, and it's a good place to sit down with a kebab you carried from the kiosk. On a warm day the walk to the top takes about 15 minutes.

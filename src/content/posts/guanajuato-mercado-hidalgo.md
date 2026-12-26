@@ -75,7 +75,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-10-07'
 ---
-
 ## Iron, glass and a clock tower
 
 Look up before you look at the stalls. Mercado Hidalgo is a single long hall of riveted iron columns and trusses under a high roof. Light falls through the glass onto the aisles. A stone facade with a clock tower faces Avenida Juárez. The market opened in 1910, in time for the centenary of Mexican independence.
@@ -99,7 +98,7 @@ This is one of the most-visited stops in town, so treat it as busy, not secret. 
 
 - **Carry pesos in small notes.** Many food counters and craft stalls work in cash. Card readers are less common.
 - **Sit and order at the counter.** At a fonda, take a stool and ask what is on today. Staff usually call out the dishes. You pay when you finish.
-- **Ask for a taste.** "¿Me da una probadita?" works at cheese and sweet stalls.
+- **Ask for a taste.** A polite request for a small sample is normal at cheese and sweet stalls.
 - **Bargain gently upstairs only.** Asking for a little off on several items is normal in the craft gallery. Do not haggle over food.
 - **Ask before photographing a vendor.** The building is fair game, but stallholders are working.
 

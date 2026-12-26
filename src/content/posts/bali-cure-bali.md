@@ -69,7 +69,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'
 ---
-
 ## Why Cure Bali is worth the trip
 
 Andrew Walsh built his reputation on Cure in Singapore, a Michelin-starred restaurant known for marrying precise European cooking with the depth of Asian flavor profiles. Bringing that concept to Bali (and specifically to a brand-new luxury property, the Regent Bali Canggu) is a genuine milestone rather than a franchise copy-paste. This is Walsh's first move outside Singapore, and for a destination that already has a crowded fine-dining scene, a chef of this caliber choosing Canggu signals how seriously the island's culinary reputation is being taken internationally. For visitors, that means a rare chance to eat food shaped by Michelin-level technique without needing to leave Bali.
@@ -86,7 +85,7 @@ Because this is a newly opened restaurant, avoid relying on secondhand menu desc
 
 ## Best time to visit
 
-As a resort restaurant attached to a new luxury property, Cure Bali likely serves both lunch and dinner, with dinner the more natural showcase for a tasting-menu-driven concept. Evenings in Canggu also come with cooler temperatures and, depending on the restaurant's setting within the resort, potential sunset or evening ambiance worth timing for. Because it is newly launched and generating buzz, expect early interest from both tourists and Bali's expat dining crowd, booking a table well ahead of your trip, rather than deciding spontaneously, is the safer approach.
+As a resort restaurant attached to a new luxury property, Cure Bali is positioned as a dinner destination, with dinner the more natural showcase for a tasting-menu-driven concept. Evenings in Canggu also come with cooler temperatures and, depending on the restaurant's setting within the resort, potential sunset or evening ambiance worth timing for. Because it is newly launched and generating buzz, expect early interest from both tourists and Bali's expat dining crowd, booking a table well ahead of your trip, rather than deciding spontaneously, is the safer approach.
 
 ## Pair it with the neighborhood
 

@@ -79,10 +79,9 @@ faq:
 aiGenerated: true
 updatedDate: '2026-11-29'
 ---
-
 ## Why go
 
-Busan's Haeundae district is best known for its wide sandy beach, seafood stalls, and high-rise hotel views, but tucked into the grid of side streets behind the sand is Namaste Haeundae, an Indian and Nepali kitchen that has built a loyal following among both expats and Korean diners craving something other than kimchi and grilled fish. With a 4.8 rating across more than 3,200 reviews, it's one of the more consistently praised international restaurants in the neighborhood, a reliable stop if you've been eating Korean food for days and want a change of pace, or if you're simply craving a well-made curry after a morning at the beach.
+Busan's Haeundae district is best known for its wide sandy beach, seafood stalls, and high-rise hotel views, but tucked into the grid of side streets behind the sand is Namaste Haeundae, an Indian and Nepali kitchen that has built a loyal following among both expats and Korean diners craving something other than kimchi and grilled fish. With a 4.8 rating from many diners, it's one of the more consistently praised international restaurants in the neighborhood, a reliable stop if you've been eating Korean food for days and want a change of pace, or if you're simply craving a well-made curry after a morning at the beach.
 
 ## Getting there
 
@@ -92,7 +91,7 @@ If you're coming straight from the sand, the restaurant is set back just a block
 
 ## What to eat
 
-Expect a menu built around North Indian tandoori classics and Nepali-influenced curries: butter chicken, chicken tikka masala, saag paneer, and various dal preparations show up often in reviews, alongside freshly baked naan (garlic and cheese versions are common crowd-pleasers) and tandoori-grilled meats. Vegetarian and vegan diners tend to have an easier time here than at most Korean restaurants nearby, since paneer- and lentil-based dishes are core to the menu rather than an afterthought.
+Expect a menu built around North Indian tandoori classics and Nepali-influenced curries: an assortment of curries and tandoori dishes, and various dal preparations show up often in reviews, alongside freshly baked naan and tandoori-grilled meats. Vegetarian and vegan diners tend to have an easier time here than at most Korean restaurants nearby, since paneer- and lentil-based dishes are core to the menu rather than an afterthought.
 
 Portions are generally sized for sharing, so a table of two or three ordering a couple of curries, a naan basket, and rice is a common approach. With a moderate price level, it sits comfortably between cheap street food and a splurge dinner, reasonable for the quality and portion sizes reported.
 

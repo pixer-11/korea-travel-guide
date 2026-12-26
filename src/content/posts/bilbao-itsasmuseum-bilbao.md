@@ -114,7 +114,7 @@ If you'd rather not walk, Bilbao's tram line (Euskotran) stops near the Euskaldu
 
 ## When to go
 
-The museum is open most days of the week, though it's worth confirming the exact hours before you go. Plan around that if your itinerary is tight on time. Crowd patterns show weekends staying busy across the entire opening window, so if you're visiting on a Saturday or Sunday, don't expect a lull later in the day. Weekday mornings, shortly after the 11am opening, are the more comfortable option if your schedule allows it.
+The museum is open across most of the week. Plan around that if your itinerary is tight on time. Crowd patterns show weekends staying busy across the entire opening window, so if you're visiting on a Saturday or Sunday, don't expect a lull later in the day. Weekday mornings, shortly after the 11am opening, are the more comfortable option if your schedule allows it.
 
 ## How to visit like a local
 

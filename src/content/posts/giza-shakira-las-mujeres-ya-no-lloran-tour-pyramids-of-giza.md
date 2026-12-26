@@ -53,7 +53,7 @@ On April 2, 2027, Shakira plays this ground as part of her Las Mujeres Ya No Llo
 
 ## The date, and why it moved
 
-The concert takes place on **April 2, 2027**. It was originally planned for a different date later in 2026, before shifting to the spring.
+The concert takes place on **April 2, 2027**. It was originally planned for a different date, before shifting to the spring.
 
 The move changes the night itself. Early April on the Giza plateau usually brings warm, dry days. After sunset the desert air cools quickly, so many concertgoers carry a light layer for the later part of the show. Nights at the end of November would have felt colder.
 

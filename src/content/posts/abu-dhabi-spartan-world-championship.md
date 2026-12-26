@@ -41,7 +41,7 @@ draft: false
 
 Obstacles feel different on soft sand. On packed dirt in the mountains, a Spartan course tests grip and lungs. In the Al Wathba Desert, every step between obstacles also costs you, because your feet sink and slide back on each climb.
 
-The Spartan World Championship was scheduled for four days in November 2026, on the dunes southeast of Abu Dhabi. It is the top event on the Spartan calendar, and its start corrals are built for international racers who qualified or trained for this race all season.
+The Spartan World Championship was scheduled for four days in November 2026, in the Al Wathba Desert near Abu Dhabi. It is the top event on the Spartan calendar, and its start corrals are built for international racers who qualified or trained for this race all season.
 
 Any Spartan course uses a set of standard obstacles that racers learn to recognise:
 

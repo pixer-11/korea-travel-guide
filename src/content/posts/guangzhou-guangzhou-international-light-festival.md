@@ -38,7 +38,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Lights on a river island
 
 Haixinsha is a narrow island in the Pearl River. It lies in Tianhe District at the southern tip of the Zhujiang New Town axis, with Canton Tower on the bank directly opposite. The park gets its name from the 2010 Asian Games, whose opening ceremony was staged here on the water.
@@ -63,7 +62,7 @@ Many visitors walk in from the north instead. From Huacheng Square, the axis run
 
 ## Working the crowds on festival nights
 
-Light festivals in Guangzhou pull very large crowds. Weekend evenings are usually the heaviest, and weekday nights are noticeably easier. Here is how regulars usually handle it:
+Light festivals in Guangzhou pull very large crowds. Weekend evenings are usually the heaviest, and weekday nights are noticeably easier. A few things make the evening smoother:
 
 - **Payment:** Food stalls and vendors work almost entirely on Alipay and WeChat Pay. Many foreign visitors link an international card to one of them. Tipping isn't customary.
 - **Metro:** Every Guangzhou metro station runs bag scanners at the entrance. On busy nights the APM fills up, so plenty of people get off at Canton Tower or near Huacheng Square and walk.

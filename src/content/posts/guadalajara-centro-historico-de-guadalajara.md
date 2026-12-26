@@ -64,7 +64,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## A cross of plazas around one cathedral
 
 The two yellow-tiled spires are your compass. They top the Catedral de Guadalajara, whose original towers fell in the 1818 earthquake and were replaced in the 1850s with the neo-Gothic points you see now. Four plazas surround the cathedral in a rough cross, so you can walk all of them without crossing a major road.
@@ -78,7 +77,7 @@ The two yellow-tiled spires are your compass. They top the Catedral de Guadalaja
 
 Past the theatre, the pedestrian Plaza Tapatía runs about half a kilometre of stone paving, fountains and sculpture. At its end is the Hospicio Cabañas. It was built as an orphanage in the early 1800s and is now a UNESCO World Heritage Site.
 
-Inside, José Clemente Orozco's murals cover the chapel, with *The Man of Fire* in the central dome. Look straight up. Orozco also painted the Palacio de Gobierno on Plaza de Armas, where a huge Miguel Hidalgo with a raised torch fills the main staircase. Count on 45 minutes for Cabañas and 20 for the Palacio.
+Inside, José Clemente Orozco's murals cover the chapel, with *The Man of Fire* in the central dome. Look straight up. Orozco also painted the Palacio de Gobierno on Plaza de Armas, where a huge Miguel Hidalgo with a raised torch fills the main staircase. Give yourself time to take in both sets of murals without rushing.
 
 Just south of Cabañas is Mercado San Juan de Dios (also called Mercado Libertad). It has three floors: produce and food stalls, then leather, electronics and crafts.
 
