@@ -212,6 +212,10 @@ h1, h2 { text-wrap: balance; }
 html:lang(ja) { --by-phrase: auto-phrase; } /* Chrome and Edge break Japanese between phrases; elsewhere the line above is ignored */
 /* Chrome and Edge find Japanese phrases themselves; HeadlineText.astro does it for the rest. */
 :is(h1, h2, h3, h4, summary, button, label, dt, th, strong, b):lang(ja) { word-break: auto-phrase; }
+/* A phrase can be one long katakana word. When the line is narrower than the word it may break after all:
+   "プライバシーポリシー" pushed the whole page 11px sideways on a 320px phone, the day-trip link of
+   ローテンブルク・オプ・デア・タウバー 27px (2026-12-26). Not for captions: their parts would shrink instead. */
+:is(h1, h2, h3, h4, .daytrip-link):lang(ja) { overflow-wrap: anywhere; }
 
 .wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: 1.5rem; }
 
@@ -1740,10 +1744,12 @@ main:focus { outline: none; }
 .daytrip-link a {
   display: inline-flex; align-items: center; gap: 0.45rem;
   font-weight: 650; color: var(--ink); text-decoration: none;
-  border: 1px solid var(--line-strong); border-radius: 999px;
+  border: 1px solid var(--line-strong); border-radius: 1.5rem;
   padding: 0.55rem 1rem; background: var(--surface);
 }
 .daytrip-link a:hover { border-color: var(--accent); color: var(--accent-text); }
+/* On a phone the cities go under the title: side by side they were two narrow columns in an oval (2026-12-26). */
+.daytrip-t { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.45rem; min-width: 0; line-height: 1.5; }
 .daytrip-n { font-weight: 500; color: var(--muted); font-size: 0.88rem; }
 
 /* ── Mobile legibility + thumb targets (2026-08-22) ──────────────────────

@@ -398,7 +398,7 @@ const features = [
   .ixh-card-head small { font-size: 0.875rem; font-weight: 700; opacity: .9; min-height: 1em; }
   .ixh-card-head:has(img) small { align-self: flex-start; padding: .1rem .6rem; border-radius: var(--r-pill); background: rgba(20, 16, 12, .66); opacity: 1; }
   .ixh-pick-body, .ixh-card-head-in { text-shadow: 0 1px 6px rgba(20, 16, 12, .55); }
-  .ixh-card-head h2 { font-family: var(--font-display); font-size: 1.9rem; margin: 0 0 .4rem; color: #fff; }
+  .ixh-card-head h2 { font-family: var(--font-display); font-size: min(8vw, 1.9rem); margin: 0 0 .4rem; color: #fff; } /* 8vw: "クライストチャーチ" fits a 320px card */
   .ixh-tags { display: flex; flex-wrap: wrap; gap: .3rem; }
   .ixh-tags span { font-size: 0.8125rem; font-weight: 700; padding: .2rem .6rem; border-radius: var(--r-pill); background: rgba(255, 255, 255, .2); }
   .ixh-card-body { padding: 1.1rem 1.3rem 1.3rem; }

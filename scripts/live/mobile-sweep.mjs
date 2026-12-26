@@ -7,6 +7,10 @@
 // min-width) in 17 files. A sample of each page type, every language, at the
 // narrowest common phone width, so the next one is found here instead.
 //
+// Rothenburg ob der Tauber is here for its Japanese name: nineteen katakana that
+// broke only between phrases pushed its page 27px sideways, and no page of this
+// list noticed (2026-12-26).
+//
 // The 12px phone floor is read here too (2026-11-08). The rule from 08-22 listed
 // selectors, nothing measured it, and every component born after it was outside
 // it: post labels at 10.9-11.8px on every guide, 8 other templates below that.
@@ -14,7 +18,7 @@
 // Run: node scripts/live/mobile-sweep.mjs [base]
 import { launch, BASE, verdict, chosen } from './lib.mjs';
 
-const PATHS = chosen(['', 'destinations', 'destinations/japan', 'destinations/spain', 'regions', 'regions/seoul', 'regions/ho-chi-minh-city', 'regions/barcelona',
+const PATHS = chosen(['', 'destinations', 'destinations/japan', 'destinations/spain', 'regions', 'regions/seoul', 'regions/ho-chi-minh-city', 'regions/barcelona', 'regions/rothenburg-ob-der-tauber',
   'continents/europe', 'posts/seoul-gyeongbokgung-palace', 'posts/nara-nara-park', 'itinerary', 'itinerary/tokyo-3-days', 'events', 'events/japan', 'essentials', 'essentials/visa',
   'essentials/japan', 'tools/best-time', 'tools/when-to-go', 'tools/when-to-go/japan', 'tools/holiday-overlap', 'tools/whats-closed', 'tools/esim', 'tools/esim/japan', 'my-trip',
   'free/trip-checklist', 'flights', 'newsletter', 'about', 'privacy', 'contact', 'methodology', 'terms', 'day-trips/seoul']);

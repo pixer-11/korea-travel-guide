@@ -352,8 +352,11 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
       {dayTripHub && (
         <p class="daytrip-link">
           <a href={localizePath(`/day-trips/${dayTripHub.slug}`, lang)}>
-            <Emoji name="compass" /> {t('detour.title').replace('{city}', localizePlace(region, lang))}
-            <span class="daytrip-n">({dayTripHub.neighbors.map((n) => localizePlace(n.region, lang)).slice(0, 3).join(' · ')})</span>
+            <Emoji name="compass" />
+            <span class="daytrip-t">
+              <span>{t('detour.title').replace('{city}', localizePlace(region, lang))}</span>
+              <span class="daytrip-n">({dayTripHub.neighbors.map((n) => localizePlace(n.region, lang)).slice(0, 3).join('\u00a0· ')})</span>
+            </span>
           </a>
         </p>
       )}
