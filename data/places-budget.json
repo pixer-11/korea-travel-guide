@@ -1,8 +1,9 @@
 {
  "date": "2026-12-26",
- "spent": 5,
+ "spent": 7,
  "byJob": {
-  "publish": 5
+  "publish": 5,
+  "quality": 2
  },
  "search": {
   "spent": 13,
@@ -10,5 +11,5 @@
    "fill": 13
   }
  },
- "updated": "2026-12-26T08:04:32.979Z"
+ "updated": "2026-12-26T08:38:14.995Z"
 }
