@@ -98,6 +98,6 @@ Budget an hour for the towers themselves, or fold them into a half-day loop thro
 
 ## How to visit like a local
 
-Skip the midday weekend rush, locals crossing the gardens tend to pass through in the early morning or as the evening cools down, the earlier of which lines up with the quieter 10am–11am opening hour the crowd data shows. There's no formal booking system typically required for a visit this size; you simply queue at the entrance and pay on arrival, so bring small change or a card since ticket booths at Valencia's monuments often prefer contactless payment.
+Skip the midday weekend rush. Locals crossing the gardens tend to pass through in the early morning or as the evening cools down, and the first hour after opening, 10am–11am, is the quietest. There's no formal booking system typically required for a visit this size; you simply queue at the entrance and pay on arrival, so bring small change or a card since ticket booths at Valencia's monuments often prefer contactless payment.
 
 Dress for stairs: the spiral staircase is stone, uneven in places, and has no elevator, so flat shoes matter more here than at almost any other stop in the old town. The mistake most visitors make is treating this as a five-minute photo op from the plaza below. The real payoff is on top, so give yourself the full climb rather than admiring the towers only from street level. Confirm same-day opening hours and admission price locally before you go, since municipal monuments in Valencia periodically adjust both.

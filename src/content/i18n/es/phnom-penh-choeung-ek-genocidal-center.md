@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-choeung-ek-genocidal-center
-srcHash: '4e3f2bf18d45'
+srcHash: '2f699f6ad20b'
 title: 'Centro Genocida de Choeung Ek: Guía de viaje de Phnom Penh (4,6★)'
 description: 'El Centro Genocida de Choeung Ek, los llamados "Campos de la Muerte" en el extremo sur de Phnom Penh, abre todos los días de 7:30 a 17:30. 4,6★ (2.194 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Centro Genocida de Choeung Ek, los llamados "Campos de la Muerte" en el extremo sur de Phnom Penh, abre todos los días de 7:30 a 17:30. El momento de mayor tranquilidad es entre las 8:00 y las 9:00, tanto en días laborables como en fin de semana, así que llegar temprano garantiza una visita más reflexiva. Conviene reservar entre 90 minutos y dos horas, incluida la audioguía, y evitar la avalancha de visitantes que se produce los fines de semana entre las 11:00 y las 13:00.
@@ -40,7 +40,7 @@ Busca el "árbol de la muerte", donde antes se colocaban altavoces que reproduc�
 
 ## Cuándo ir
 
-El recinto abre a las 7:30 y cierra a las 17:30 todos los días de la semana. Los datos de afluencia muestran que el momento más tranquilo es entre las 8:00 y las 9:00, tanto en días laborables como en fin de semana.
+El recinto abre a las 7:30 y cierra a las 17:30 todos los días de la semana. El momento más tranquilo suele ser entre las 8:00 y las 9:00, tanto en días laborables como en fin de semana.
 
 Después de esa franja, las mañanas de fin de semana se llenan rápidamente: el tramo de mayor concurrencia va de 11:00 a 13:00, cuando varios grupos turísticos suelen coincidir en los senderos. Si solo puedes ir un sábado o domingo, llega justo a la hora de apertura.
 

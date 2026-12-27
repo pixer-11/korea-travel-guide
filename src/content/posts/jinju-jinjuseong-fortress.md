@@ -111,7 +111,7 @@ Jinju National Museum, inside the grounds, covers the Imjin War and is a good, a
 
 ## When to go
 
-The fortress keeps the same hours every day of the week, but the museum inside closes on Mondays. Weekdays are quiet across the entire opening window. You can turn up anytime between 9 and 6 and expect breathing room. Weekends are a different story: the calm window is early, 9am to 10am, before the crowd data shows things picking up sharply from 11am through closing. If a weekend visit is your only option, get there at opening.
+The fortress keeps the same hours every day of the week, but the museum inside closes on Mondays. Weekdays are quiet across the entire opening window. You can turn up anytime between 9 and 6 and expect breathing room. Weekends are a different story: the calm window is early, 9am to 10am, before things pick up sharply from 11am through closing. If a weekend visit is your only option, get there at opening.
 
 ## How to visit like a local
 

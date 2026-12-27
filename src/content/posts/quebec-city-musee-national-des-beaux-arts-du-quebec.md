@@ -63,7 +63,7 @@ faq:
   - q: When is the quietest time to visit the Musée national des beaux-arts du Québec?
     a: On weekdays between 10am and 11am, right after opening. Avoid weekends between 11am and 5pm, when it's busiest.
   - q: Is the museum open on Mondays?
-    a: Not at the moment. It's closed on Mondays and opens 10am–5pm Tuesday to Sunday. Hours shift around holidays and certain seasons, so check the official site for the month you're visiting.
+    a: No. It's closed on Mondays and opens 10am–5pm Tuesday to Sunday, with a late evening until 9pm on the first Wednesday of the month. Hours shift around holidays and certain seasons, so check the official site for the month you're visiting.
   - q: How do I get there from Old Quebec?
     a: Leave the walled city through Porte Saint-Louis and walk west along Grande Allée past the Parliament building. It takes about 20 minutes. RTC buses also run along Grande Allée and René-Lévesque Boulevard.
   - q: How long should I spend at the museum?
@@ -72,7 +72,7 @@ faq:
     a: The Plains of Abraham and a Martello tower are right behind the museum. The Jardin Jeanne-d'Arc is a few minutes' walk east, and Avenue Cartier, with its cafés and the Halles Cartier market, is a short walk north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-07'
+updatedDate: '2026-12-28'
 ---
 
 ## Four buildings, one ticket
@@ -108,9 +108,9 @@ Touring and temporary exhibitions take up much of the Lassonde Pavilion. Check t
 
 ## Beating the weekend wave
 
-Monday is the day that catches people out. The museum is closed on Mondays and opens 10am–5pm the rest of the week. Like most museums, it shifts its hours at certain times of year and around holidays, so confirm on the official site for the month you're visiting.
+Monday is the day that catches people out. The museum is closed on Mondays and opens 10am–5pm the rest of the week. On the first Wednesday of the month it stays open until 9pm. Like most museums, it shifts its hours at certain times of year and around holidays, so confirm on the official site for the month you're visiting.
 
-Based on our crowd data, it's quietest on weekdays between 10am and 11am. If you can, be at the door at opening on a Tuesday to Friday. You'll get the Riopelle and Pellan rooms nearly to yourself for the first hour.
+It's quietest on weekdays between 10am and 11am. If you can, be at the door at opening on a Tuesday to Friday. You'll get the Riopelle and Pellan rooms nearly to yourself for the first hour.
 
 Avoid arriving between 11am and 5pm on a weekend, which covers almost the whole Saturday and Sunday opening day. That's when ticket lines and the big temporary shows fill up. If a weekend is your only option, go straight to the most popular exhibition first and save the permanent collection for later.
 

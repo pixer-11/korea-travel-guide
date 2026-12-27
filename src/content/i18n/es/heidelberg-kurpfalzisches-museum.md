@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: heidelberg-kurpfalzisches-museum
-srcHash: '4b8445938c28'
+srcHash: '5f84daf71912'
 title: 'Kurpfälzisches Museum: guía de viaje de Heidelberg (4.5★)'
 description: El Kurpfälzisches Museum, museo municipal de Heidelberg, ocupa el barroco Palais Morass, en la Hauptstraße 97, dentro de la zona peatonal del casco antiguo y a unos 10 minutos a pie al este de Bismarckplatz. Con una valoración de 4.5★ (992 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El museo municipal de Heidelberg, el Kurpfälzisches Museum, se aloja en el barroco Palais Morass, en la Hauptstraße 97. Está en plena zona peatonal del casco antiguo (Altstadt), a unos 10 minutos a pie al este de Bismarckplatz. Como los fines de semana hay mucha afluencia entre las 11:00 y las 18:00, conviene llegar a la apertura, a las 10:00, o elegir un día laborable. Abre de martes a domingo y cierra los lunes.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Kurpfälzisches Museum?
     a: Los fines de semana, la mayor afluencia se concentra entre las 11:00 y las 18:00, de modo que el sábado o el domingo conviene llegar a la apertura, a las 10:00. Si va entre semana, de martes a viernes, evitará por completo las horas punta del fin de semana.
   - q: ¿Abre el Kurpfälzisches Museum los lunes?
-    a: Por ahora, no. Cierra los lunes y abre de martes a domingo, de 10:00 a 18:00. Como el horario del museo cambia a lo largo del año y en los días festivos, consulte antes la web oficial.
+    a: No. Cierra los lunes y abre de martes a domingo, de 10:00 a 18:00. Como el horario del museo cambia a lo largo del año y en los días festivos, consulte antes la web oficial.
   - q: ¿Cómo se llega al Kurpfälzisches Museum?
     a: Se encuentra en la Hauptstraße 97, en el casco antiguo de Heidelberg (Heidelberg-Altstadt). Tome un tranvía o un autobús hasta Bismarckplatz y, desde allí, camine unos 10 minutos hacia el este por la Hauptstraße, que es peatonal.
   - q: ¿Cuánto tiempo hay que dedicarle?

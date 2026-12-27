@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: semey-istanbul-picnik
-srcHash: 'a743ff2f234d'
+srcHash: 'af505dfad917'
 title: '이스탄불-피크닉(ISTANBUL-PICNIK): 세메이에서 찾은 튀르키예 음식점 (4.4★)'
 description: 카자흐스탄 세메이의 B. Momyshuly St 3에 있는 튀르키예 음식점 이스탄불-피크닉은 매일 오전 8시부터 오후 11시까지 영업합니다. 평점 4.4★(리뷰 835개)인 이곳의 방문객 후기와 영업시간, 이용 팁을 정리했습니다.
 quickAnswer: 이스탄불-피크닉(ISTANBUL-PICNIK)은 카자흐스탄 세메이의 B. Momyshuly St 3에 있는 튀르키예 음식점이며, 매일 오전 8시부터 오후 11시까지 문을 엽니다. 가장 한산한 시간은 평일 오전 8시에서 11시 사이입니다. 주말에는 오후 12시부터 9시까지 손님이 가장 많으니 이 시간대는 피하시는 편이 좋습니다.

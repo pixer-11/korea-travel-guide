@@ -50,4 +50,4 @@ Este es un lugar de culto con una comunidad religiosa activa, no un decorado par
 
 Puedes visitar la iglesia y el claustro con guía o por tu cuenta, y en los meses de más afluencia estos turnos pueden completarse, así que conviene consultar el horario y plantearse reservar, o llegar temprano, en lugar de dar por hecho que se podrá entrar sin más. En la tienda se puede pagar la miel, el aceite de lavanda y los licores monásticos en tarjeta o en efectivo.
 
-Como es, sin exagerar, uno de los lugares más visitados del Luberon, la verdadera estrategia "de local" no es buscar una entrada secreta, sino organizar la visita según los datos de afluencia: ve a la apertura y tendrás algo muy parecido al valle solitario que buscaban los monjes.
+Como es, sin exagerar, uno de los lugares más visitados del Luberon, la verdadera estrategia "de local" no es buscar una entrada secreta, sino elegir bien la hora: ve a la apertura y tendrás algo muy parecido al valle solitario que buscaban los monjes.

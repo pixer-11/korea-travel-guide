@@ -105,7 +105,7 @@ Practical points:
 
 - **Tickets**: buy them at the entrance or through the museum's official website. The current price is posted there.
 - **Hours**: the museum opens daily from 9am to 7pm. On December 24, 25 and 31 and January 1, it closes at 6pm.
-- **Timing**: you have no crowd forecast to plan around, but arriving close to opening usually puts you ahead of the tour groups that come in from Miraflores later in the morning.
+- **Timing**: arriving close to opening usually puts you ahead of the tour groups that come in from Miraflores later in the morning.
 - **Language**: staff at the front desk are used to international visitors. A "buenos días" at the counter is still the normal courtesy.
 
 In Peru, tipping a taxi driver is not expected. Card payment is normal at the museum itself.

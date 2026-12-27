@@ -105,7 +105,7 @@ Like most dim sum houses, you order by marking a paper slip with the quantity of
 
 ## When to go
 
-The restaurant's own foot-traffic data gives a clear answer: on weekdays it stays even-keeled across the full 9am–9pm window, so any weekday visit is relatively low-stress. Weekends are a different story. Arrive between 9am and 10am and you'll likely walk straight to a table, but from 11am until 7pm the queue is the busiest stretch of the week. If a weekend visit is your only option, treat that opening hour as the target, not brunch time.
+On weekdays it stays even-keeled from 9am to 9pm, so any weekday visit is relatively low-stress. Weekends are a different story. Arrive between 9am and 10am and you'll likely walk straight to a table, but from 11am until 7pm the queue is the busiest stretch of the week. If a weekend visit is your only option, treat that opening hour as the target, not brunch time.
 
 ## Getting there
 

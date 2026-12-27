@@ -81,7 +81,7 @@ faq:
   - q: How long should I spend at The View from The Shard?
     a: 'Allow about an hour, including security and both viewing levels: the indoor galleries on floors 68–69 and the partly open-air floor 72.'
   - q: Is it open every day?
-    a: Not at the moment. It's closed on Monday and Tuesday, open 11am–7pm Wednesday to Friday and Sunday, and 10am–10pm on Saturday. Last entry is an hour before closing. Hours change with the season and for events, so check the calendar on the official site.
+    a: Not always. In winter it's usually closed on Monday and Tuesday, except in school holidays, and open 11am–7pm Wednesday to Friday and Sunday, and 10am–10pm on Saturday. Last entry is an hour before closing. Hours change with the season and for events, so check the calendar on the official site.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'

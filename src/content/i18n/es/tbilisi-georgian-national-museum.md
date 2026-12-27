@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-georgian-national-museum
-srcHash: '6ce1a4d83594'
+srcHash: 'a129802f472b'
 title: 'Museo Nacional de Georgia: guía de viaje de Tiflis (4.4★)'
 description: En pleno centro de Tiflis, a pocos pasos de la estación de metro Plaza de la Libertad (Línea 1), se encuentra el Museo Nacional de Georgia, en 3 Shota Rustaveli Ave. Con una valoración de 4.4★ (6,338 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: 'El Museo Nacional de Georgia está en 3 Shota Rustaveli Ave, en el centro de Tiflis y a poca distancia a pie de la estación de metro Plaza de la Libertad (Línea 1). Conviene reservar entre dos y tres horas para recorrer sus tres grandes atractivos: el oro antiguo del Tesoro Arqueológico, los fósiles de homínidos de Dmanisi y la Sala de la Ocupación Soviética. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega en metro al Museo Nacional de Georgia?
     a: Tome la Línea 1 hasta la estación Plaza de la Libertad (Tavisuplebis Moedani). Desde allí, en pocos minutos a pie llegará a 3 Shota Rustaveli Ave, junto a la misma plaza.
   - q: ¿Abre el Museo Nacional de Georgia los lunes?
-    a: Por ahora, no. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Dado que los horarios pueden variar según la temporada y en días festivos, consulte la web oficial antes de su visita.
+    a: No. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Dado que los horarios pueden variar según la temporada y en días festivos, consulte la web oficial antes de su visita.
   - q: ¿Cuánto tiempo conviene dedicar al museo?
     a: Calcule entre dos y tres horas. Solo el Tesoro Arqueológico puede llevar una hora, y las exposiciones temporales alargan la visita.
   - q: ¿Cuáles son los imprescindibles?

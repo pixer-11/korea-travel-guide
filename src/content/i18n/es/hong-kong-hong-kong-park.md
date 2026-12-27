@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-park
-srcHash: '50f46d324459'
+srcHash: '56fafe1ce18a'
 title: 'Hong Kong Park: Guía de viaje (4.5★)'
 description: Hong Kong Park es un rincón verde de acceso gratuito en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Forsgate. 4.5★ (2,408 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: 'Hong Kong Park es un rincón verde de acceso gratuito en Central, conocido sobre todo por su pajarera, el paseo de la cascada y el invernadero Forsgate. Si puedes, ve un día entre semana por la mañana: el parque abre de 6am a 11pm todos los días y es más tranquilo por la mañana y por la tarde-noche, mientras que los fines de semana se llena rápido entre las 10am y las 5pm.'
@@ -52,7 +52,7 @@ Otros rincones que vale la pena buscar:
 
 El parque está abierto todos los días, de 6am a 11pm, así que no hay realmente un horario de "cierre" del que preocuparse. Temprano por la mañana es cuando verás grupos de tai chi y corredores usando los senderos antes de que aprie el calor.
 
-Los patrones de afluencia aquí son constantes más que con picos bruscos. Las mañanas y tardes-noche entre semana se mantienen tranquilas, e incluso los fines de semana el parque sigue siendo manejable fuera del tramo de 10am a 5pm, que es cuando familias, fotógrafos y grupos turísticos convergen todos a la vez en la pajarera y la cascada.
+Aquí la afluencia es constante, sin picos bruscos. Las mañanas y tardes-noche entre semana se mantienen tranquilas, e incluso los fines de semana el parque sigue siendo manejable fuera del tramo de 10am a 5pm, que es cuando familias, fotógrafos y grupos turísticos convergen todos a la vez en la pajarera y la cascada.
 
 Si quieres tener el invernadero y la pajarera casi para ti solo, procura ir justo después de que abran a las 9am. Ambos cierran todos los días a las 5pm.
 

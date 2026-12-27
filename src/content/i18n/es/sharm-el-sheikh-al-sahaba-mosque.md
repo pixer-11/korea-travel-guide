@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sharm-el-sheikh-al-sahaba-mosque
-srcHash: '94923ff4c262'
+srcHash: 'e3202cba920f'
 title: 'Mezquita Al-Sahaba: guía de viaje de Sharm el-Sheij (4.8★)'
 description: Junto al Mercado Viejo, en el distrito de Sharm El Maya, se alza la mezquita Al-Sahaba, cuyas cúpulas de piedra clara y sus dos minaretes son el gran emblema del Sharm antiguo. Con 4.8★ (4,634 reseñas), reunimos aquí las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En el distrito de Sharm El Maya, pegada al Mercado Viejo, se levanta la mezquita Al-Sahaba, cuyas cúpulas de piedra clara y sus dos minaretes son la principal referencia del Sharm antiguo. Abre de 10am–10pm. Las franjas más tranquilas suelen ser de 10am–2pm y de 9pm–10pm. Los fines de semana conviene evitar el intervalo de 6pm–9pm, que es cuando más gente acude.
@@ -60,7 +60,7 @@ Pacte la tarifa del taxi antes de subir. Aquí los conductores no suelen poner e
 
 La mezquita abre todos los días de 10am–10pm. Las mezquitas modifican el acceso de visitantes en función de las oraciones y las festividades religiosas, de modo que conviene informarse allí antes de hacer el desplazamiento expresamente.
 
-La previsión de afluencia habitual de BestTime señala dos franjas tranquilas. La primera va de 10am–2pm, cualquier día de la semana. La segunda, de 9pm–10pm, cuando la iluminación ya está encendida y el bullicio de la tarde ha pasado.
+Suele haber dos franjas tranquilas. La primera va de 10am–2pm, cualquier día de la semana. La segunda, de 9pm–10pm, cuando la iluminación ya está encendida y el bullicio de la tarde ha pasado.
 
 Procure no llegar entre las 6pm y las 9pm los fines de semana. A esas horas la plaza se llena de grupos organizados y de familias que vienen del mercado.
 

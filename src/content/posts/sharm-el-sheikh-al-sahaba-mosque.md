@@ -119,7 +119,7 @@ Agree the taxi fare before you get in. Drivers here often don't use the meter, a
 
 The mosque is open 10am–10pm daily. Mosques adjust visitor access around prayers and religious holidays, so check locally before making a special trip.
 
-BestTime's forecast of typical foot traffic points to two quiet windows. The first is 10am–2pm, any day of the week. The second is 9pm–10pm, when the lights are on but the evening rush has passed.
+There are usually two quiet windows. The first is 10am–2pm, any day of the week. The second is 9pm–10pm, when the lights are on but the evening rush has passed.
 
 Try not to arrive between 6pm and 9pm on weekends. That is when the square fills with tour groups and families coming over from the market.
 

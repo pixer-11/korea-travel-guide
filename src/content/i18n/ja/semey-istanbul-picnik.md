@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: semey-istanbul-picnik
-srcHash: 'a743ff2f234d'
+srcHash: 'af505dfad917'
 title: イスタンブール・ピクニック（ISTANBUL-PICNIK）：セメイで味わうトルコ料理（4.4★）
 description: カザフスタン・セメイのB. Momyshuly St 3にあるトルコ料理店、イスタンブール・ピクニック（ISTANBUL-PICNIK）。毎日午前8時から午後11時まで営業しており、評価は4.4★（835件）です。訪れた人の声や営業時間、行く前に知っておきたいポイントをまとめました。
 quickAnswer: イスタンブール・ピクニック（ISTANBUL-PICNIK）は、カザフスタン・セメイのB. Momyshuly St 3にあるトルコ料理店です。毎日午前8時から午後11時まで営業しています。いちばん落ち着いているのは平日の午前8時〜11時です。週末は正午〜午後9時が最も混み合うので、この時間帯は避けるのがおすすめです。

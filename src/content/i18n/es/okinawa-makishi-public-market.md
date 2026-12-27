@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okinawa-makishi-public-market
-srcHash: '08b9ad9d4a1c'
+srcHash: 'bdf564010fb3'
 title: 'Mercado Público de Makishi: Guía de Viaje de Okinawa (4.1★)'
 description: 'El Mercado Público de Makishi se encuentra en el distrito de Matsuo, en Naha, a una calle de la calle Kokusai, y abre de 8:00 a 22:00 los días de apertura. 4.1★ (3,241 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Público de Makishi se encuentra en el distrito de Matsuo, en Naha, a una calle de la calle Kokusai, y abre de 8:00 a 22:00 los días de apertura. Es un lugar conocido, no un secreto, así que los fines de semana se llena entre las 11:00 y las 20:00; conviene llegar justo a las 8:00 para moverse con soltura entre los puestos. Calcule unos 45 minutos para recorrerlo, más si sube a comer al piso de arriba.
@@ -26,7 +26,7 @@ En la planta baja, fíjese en los peces de arrecife enteros, como el irabucha, y
 
 ## Cuándo ir
 
-El mercado abre de 8:00 a 22:00, aunque cada puesto tiene su horario. Para ciertos productos de la planta baja se admiten encargos de cocina hasta las 19:45. Los restaurantes aceptan pedidos a la carta hasta las 20:00. Los patrones de afluencia muestran que los fines de semana son los más concurridos entre las 11:00 y las 20:00, así que conviene llegar antes de las 11:00 para recorrer los puestos sin hacer cola. Entre semana, las mañanas suelen ser más tranquilas que el mediodía y el final de la tarde. Por las noches, después de las 20:00, el ambiente se despeja a medida que los vendedores empiezan a guardar los productos perecederos.
+El mercado abre de 8:00 a 22:00, aunque cada puesto tiene su horario. Para ciertos productos de la planta baja se admiten encargos de cocina hasta las 19:45. Los restaurantes aceptan pedidos a la carta hasta las 20:00. Los fines de semana hay más gente entre las 11:00 y las 20:00, así que conviene llegar antes de las 11:00 para recorrer los puestos sin hacer cola. Entre semana, las mañanas suelen ser más tranquilas que el mediodía y el final de la tarde. Por las noches, después de las 20:00, el ambiente se despeja a medida que los vendedores empiezan a guardar los productos perecederos.
 
 Se trata de una parada muy conocida dentro de los itinerarios de Naha, no de un rincón sin descubrir, así que al mediodía suelen pasar grupos turísticos y visitantes de cruceros. Conviene organizar la visita en torno a la aglomeración de los fines de semana entre las 11:00 y las 20:00, en lugar de esperar tener el lugar para uno solo.
 

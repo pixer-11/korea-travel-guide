@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-musee-national-des-beaux-arts-du-quebec
-srcHash: 'b3606ee3a89f'
+srcHash: 'd371e42c5482'
 title: 'Musée national des beaux-arts du Québec: guía de viaje de la ciudad de Quebec'
 description: En el 179 Grande Allée Ouest de la ciudad de Quebec, junto a las Llanuras de Abraham (Plaines d'Abraham) y a unos 20 minutos a pie de las puertas del casco antiguo, se encuentra el Musée national des beaux-arts du Québec. Con una valoración de 4.6★ (4,687 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y varios consejos.
 quickAnswer: En el 179 Grande Allée Ouest de la ciudad de Quebec, en el límite de las Llanuras de Abraham (Plaines d'Abraham), se alza el Musée national des beaux-arts du Québec, a unos 20 minutos a pie de las puertas del casco antiguo. Abre de martes a domingo, de 10am–5pm, y cierra los lunes. Las mañanas de entre semana, de 10am a 11am, son el momento más tranquilo; los fines de semana, de 11am a 5pm, el de mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Musée national des beaux-arts du Québec?
     a: Entre semana, de 10am a 11am, justo después de la apertura. Los fines de semana entre las 11am y las 5pm, cuando hay más gente, conviene evitarlos.
   - q: ¿Abre el museo los lunes?
-    a: Por ahora no. El museo cierra los lunes y abre de martes a domingo, de 10am–5pm. Como el horario cambia en torno a los festivos y en determinadas temporadas, consulte la web oficial para el mes de su visita.
+    a: No. El museo cierra los lunes y abre de martes a domingo, de 10am–5pm. El primer miércoles de cada mes abre hasta las 9pm. Como el horario cambia en torno a los festivos y en determinadas temporadas, consulte la web oficial para el mes de su visita.
   - q: ¿Cómo se llega desde el casco antiguo de Quebec?
     a: Salga del recinto amurallado por la Porte Saint-Louis y camine hacia el oeste por la Grande Allée, dejando atrás el edificio del Parlamento. El trayecto dura unos 20 minutos. También pasan autobuses de la RTC por la Grande Allée y por el bulevar René-Lévesque.
   - q: ¿Cuánto tiempo hay que dedicar al museo?
@@ -51,7 +51,7 @@ Buena parte del Pabellón Lassonde está dedicada a exposiciones temporales e it
 
 ## Cómo esquivar la avalancha del fin de semana
 
-El lunes es el día que más sorprende a los visitantes. El museo cierra ese día y abre de 10am–5pm el resto de la semana. Como ocurre en la mayoría de los museos, el horario varía en ciertas épocas del año y en torno a los días festivos, así que confírmelo en la web oficial para el mes de su visita.
+El lunes es el día que más sorprende a los visitantes. El museo cierra ese día y abre de 10am–5pm el resto de la semana. El primer miércoles de cada mes abre hasta las 9pm. Como ocurre en la mayoría de los museos, el horario varía en ciertas épocas del año y en torno a los días festivos, así que confírmelo en la web oficial para el mes de su visita.
 
 Según nuestros datos de afluencia, la franja más tranquila es la de 10am a 11am entre semana. Si le es posible, preséntese a la hora de apertura un día de martes a viernes: durante la primera hora tendrá las salas de Riopelle y Pellan prácticamente para usted.
 

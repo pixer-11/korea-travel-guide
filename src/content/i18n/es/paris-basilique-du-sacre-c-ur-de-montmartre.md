@@ -36,7 +36,7 @@ La cripta, situada bajo la basílica, permanece cerrada al público salvo en oca
 
 ## Cuándo ir
 
-Entre semana también puede haber mucha gente durante el día. El fin de semana conviene elegir bien la hora: los datos de afluencia de la plaza muestran que solo está realmente tranquila entre las 7:00 y las 10:00 los sábados y domingos, antes de que la afluencia aumente progresivamente hasta alcanzar su máximo entre las 11:00 y las 21:00.
+Entre semana también puede haber mucha gente durante el día. El fin de semana conviene elegir bien la hora: la plaza solo está realmente tranquila entre las 7:00 y las 10:00 los sábados y domingos, antes de que la afluencia aumente progresivamente hasta alcanzar su máximo entre las 11:00 y las 21:00.
 
 Si tienes decidido visitarlo en fin de semana, llegar a la apertura o cerca de ella es la mejor estrategia: tendrás las escaleras y la terraza casi para ti solo, además de una luz matutina más suave para fotografiar la cúpula. Incluso entre semana pueden formarse colas para entrar entre las 10:30 y las 17:00.
 

@@ -67,7 +67,7 @@ faq:
   - q: What are the opening hours for Cactus Valley?
     a: It's open daily from 8:00 AM to 6:00 PM, seven days a week.
   - q: When is the quietest time to visit?
-    a: Between 8am and 10am, on both weekdays and weekends. Crowd data shows this is consistently the calmest window.
+    a: Between 8am and 10am, on both weekdays and weekends. This is usually the calmest time.
   - q: How long should I plan to spend there?
     a: About 45 minutes to an hour is enough to walk the terraces and browse the stalls, unless you linger over plant shopping.
   - q: How do I get to Cactus Valley?
@@ -105,7 +105,7 @@ The strawberry and passion fruit stands are a nice pairing with the cacti theme,
 
 ## When to go
 
-The garden opens daily from 8am to 6pm, giving you a full day window. Crowd data shows it's quietest between 8am and 10am, both on weekdays and weekends. That's your best shot at photos without other visitors in frame.
+The garden opens daily from 8am to 6pm, giving you a full day window. It's quietest between 8am and 10am, both on weekdays and weekends. That's your best shot at photos without other visitors in frame.
 
 Weekends get busy from 11am through 5pm, when tour buses and day-trippers from Kuala Lumpur pack the terraces. If you can only visit on a Saturday or Sunday, arriving right at opening is the move.
 

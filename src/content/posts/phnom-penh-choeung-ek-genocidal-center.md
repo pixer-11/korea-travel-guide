@@ -115,7 +115,7 @@ Look for the "killing tree," where loudspeakers once played music to muffle soun
 
 ## When to go
 
-The grounds open at 7:30am and close at 5:30pm every day of the week. Crowd data shows the calmest window is 8am to 9am, whether you visit on a weekday or weekend.
+The grounds open at 7:30am and close at 5:30pm every day of the week. The calmest time is usually 8am to 9am, whether you visit on a weekday or weekend.
 
 Weekend mornings fill up fast after that. The busiest stretch runs from 11am to 1pm, when several tour groups tend to overlap on the paths. If you can only go on a Saturday or Sunday, arrive right at opening.
 

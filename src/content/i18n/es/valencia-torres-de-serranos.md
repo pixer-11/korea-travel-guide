@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-torres-de-serranos
-srcHash: '151d616cbffe'
+srcHash: '0b0aca9d2c5b'
 title: 'Torres de Serranos: guía para visitarlas en Valencia (4.6★)'
 description: 'Las Torres de Serranos, puerta gótica del siglo XIV, custodiaban la antigua entrada a la Valencia medieval. Merece la pena dedicarles una hora: tras subir su escalera de caracol, la azotea ofrece una panorámica de los jardines del antiguo cauce del Turia y de las cúpulas de azulejos del casco antiguo. 4.6★ (51,818 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Las Torres de Serranos, puerta gótica del siglo XIV, custodiaban la antigua entrada a la Valencia medieval. Merece la pena dedicarles una hora: tras subir su escalera de caracol, la azotea ofrece una panorámica de los jardines del antiguo cauce del Turia y de las cúpulas de azulejos del casco antiguo. La franja más tranquila es de 10am a 11am todos los días (y los sábados, también de 2pm a 3pm). Las aglomeraciones llegan los sábados entre el mediodía y las 2pm y de 3pm a 6pm, y los domingos entre el mediodía y el cierre de las 2pm, así que el fin de semana conviene ir a primera hora (o a última, si es sábado). La entrada es económica y algunos días suele ser gratuita, aunque es mejor confirmar el horario y el precio vigentes antes de ir. Entre la subida y el rato en lo alto, la visita lleva unos 45–60 minutos.'
@@ -54,7 +54,7 @@ Reserve una hora para las torres o inclúyalas en una ruta de media jornada por 
 
 ## Cómo visitarlas como un valenciano
 
-Evite las aglomeraciones del mediodía en fin de semana. Los valencianos que cruzan los jardines suelen pasar por aquí a primera hora o cuando refresca al atardecer, y la primera hora coincide con la franja más tranquila de 10am–11am que reflejan los datos de afluencia. Para un monumento de este tamaño no suele hacer falta reserva: basta con hacer cola en la entrada y pagar allí mismo. Lleve monedas o tarjeta, ya que las taquillas de los monumentos valencianos suelen preferir el pago sin contacto.
+Evite las aglomeraciones del mediodía en fin de semana. Los valencianos que cruzan los jardines suelen pasar por aquí a primera hora o cuando refresca al atardecer, y la primera hora tras la apertura, de 10am a 11am, es la más tranquila. Para un monumento de este tamaño no suele hacer falta reserva: basta con hacer cola en la entrada y pagar allí mismo. Lleve monedas o tarjeta, ya que las taquillas de los monumentos valencianos suelen preferir el pago sin contacto.
 
 Vístase pensando en los escalones. La escalera de caracol es de piedra, irregular en algunos tramos, y no hay ascensor, así que el calzado plano importa aquí más que en casi cualquier otro rincón del casco antiguo. El error más habitual es quedarse cinco minutos en la plaza para hacer la foto y marcharse. Lo mejor está arriba, de modo que no se limite a admirar las torres desde la calle y suba hasta el final.
 

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: wan-chai-kelly-and-walsh
-srcHash: '6542e847bda8'
+srcHash: '872a1a9cbcf0'
 title: ケリー・アンド・ウォルシュ（Kelly and Walsh）：湾仔エリア旅行ガイド
 description: ケリー・アンド・ウォルシュ（Kelly and Walsh）は、香港島の湾仔（ワンチャイ）寄りに位置する金鐘（アドミラルティ）のショッピングモール、パシフィック・プレイス（Pacific Place）の中にある独立系の英語書店です。所在地はShop 216, 88 Queenswayです。
 quickAnswer: ケリー・アンド・ウォルシュ（Kelly and Walsh）は、香港島の湾仔（ワンチャイ）寄りにある金鐘（アドミラルティ）のショッピングモール、パシフィック・プレイス（Pacific Place）に入っている独立系の英語書店です。所在地はShop 216, 88 Queenswayです。専門書や英語書籍のほか、話題のベストセラーもそろえています。営業時間は毎日午前11時–午後7時30分です。混雑予測によると週末は午前11時〜午後7時の人出が多いため、できれば平日に訪れることをおすすめします。

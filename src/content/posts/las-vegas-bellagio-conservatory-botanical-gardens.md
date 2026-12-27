@@ -84,7 +84,7 @@ faq:
   - q: Is the Bellagio Conservatory free?
     a: Yes, there's no admission fee and no ticket required. It's a public walkway inside the Bellagio hotel, with free access to the displays outside scheduled changeovers.
   - q: When is the quietest time to visit?
-    a: Between 7am and 9am, on both weekdays and weekends, based on typical crowd patterns. After 11am on weekends it gets noticeably busier and stays that way until around 11pm.
+    a: Between 7am and 9am, on both weekdays and weekends. After 11am on weekends it gets noticeably busier and stays that way until around 11pm.
   - q: How long should I spend there?
     a: Most people walk through in 15 to 20 minutes. Give it closer to 30 minutes if you want to study the seasonal details and any moving elements like the dragon or carousel.
   - q: How do I get to the Conservatory from the Strip?
@@ -117,7 +117,7 @@ At night the space is lit artificially and the mood shifts, especially around th
 
 ## When to go if you don't want company
 
-This is one of the most visited free attractions on the Strip, and it draws a constant stream of hotel guests, casino floor traffic and tour groups, so don't expect a quiet garden. The quietest window in the forecast is 7am to 9am, on both weekdays and weekends, before the casino floor fully wakes up.
+This is one of the most visited free attractions on the Strip, and it draws a constant stream of hotel guests, casino floor traffic and tour groups, so don't expect a quiet garden. The quietest time is usually 7am to 9am, on both weekdays and weekends, before the casino floor fully wakes up.
 
 Weekend afternoons and evenings are the opposite: crowds build steadily from around 11am and stay heavy until 11pm, with the walkway sometimes backing up as people stop to photograph each scene. If you're set on an uncrowded look, an early breakfast at Bellagio followed by a walk through around 7:30am is close to your best shot.
 

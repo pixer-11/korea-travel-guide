@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-saladaeng
-srcHash: '029cddf592f1'
+srcHash: '37412a648033'
 title: Saladaeng en Bangkok
 description: Saladaeng es un club social y bar en la azotea, ubicado en el piso 42 de la torre de oficinas Dusit Central Park en Bangkok.
 quickAnswer: Saladaeng es un club social y bar en la azotea, ubicado en el piso 42 de la torre de oficinas Dusit Central Park en Bangkok. Se divide en cuatro zonas temáticas con vistas al perfil urbano y reúne más de 100 piezas de mobiliario Fritz Hansen. Se trata de un lugar recién inaugurado y con fuerte impronta de diseño, ideal para visitar en una noche entre semana, cuando el ambiente es más tranquilo y la luz del atardecer se aprecia mejor antes de que caiga la noche. Conviene reservar con antelación, vestir de manera smart-casual y confirmar los horarios y la política de reservas vigentes antes de subir.
@@ -24,7 +24,7 @@ En el piso 42 de la torre de oficinas de Dusit Central Park —uno de los desarr
 
 Más de 100 piezas de Fritz Hansen, la casa danesa de mobiliario responsable de íconos como la Egg Chair y la Series 7, visten el espacio, repartidas en cuatro zonas bien diferenciadas en lugar de un único bar de diseño uniforme.
 
-Eso le da a Saladaeng una personalidad dividida: en parte club social, en parte muestra de diseño, en parte mirador panorámico sobre el perfil urbano de Bangkok. Para quienes quieren ver dónde se cruzan hoy la arquitectura contemporánea, la cultura del diseño y la vida nocturna de Bangkok, este lugar es una respuesta genuinamente actual.
+Eso le da a Saladaeng una personalidad dividida: en parte club social, en parte muestra de diseño, en parte mirador panorámico sobre el perfil urbano de Bangkok. Para ver cómo se cruzan la arquitectura contemporánea, la cultura del diseño y la vida nocturna de Bangkok, es un buen lugar por donde empezar.
 
 ## Dónde queda y cómo llegar
 

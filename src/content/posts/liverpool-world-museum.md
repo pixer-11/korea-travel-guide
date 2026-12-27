@@ -50,7 +50,7 @@ faq:
   - q: How do I get to World Museum from Liverpool Lime Street station?
     a: Walk out towards St George's Hall, cross the road and head up William Brown Street. The museum is on the right, next to the Central Library and the Walker Art Gallery. It's a walk of a few minutes.
   - q: Is World Museum open on Mondays?
-    a: Not at the moment. It opens 10am–5pm Tuesday to Sunday and is closed on Mondays. Hours can change for holidays and through the year, so check the National Museums Liverpool website before you go.
+    a: No. It opens 10am–5pm Tuesday to Sunday and is closed on Mondays. Hours can change for holidays and through the year, so check the National Museums Liverpool website before you go.
   - q: Do I need to book tickets?
     a: Not for general entry, which is free and needs no booking. Planetarium shows run at set times with limited seats, so check the official website or the front desk when you arrive to see whether a show needs a ticket.
   - q: How long should I spend at World Museum?

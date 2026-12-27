@@ -123,7 +123,7 @@ Avoid midday on weekends entirely if you can. That's when tour buses from the re
 This is a well-visited, ticketed attraction, not a hidden find, so the smart approach is timing, not secrecy.
 
 - **Book ahead**: buy cable car tickets online in advance where possible; walk-up queues during peak hours can run over an hour.
-- **Go early or late**: 9:30am opening or the 5–6pm window are consistently the calmest, per foot-traffic data. Weekends are worst 11am–4pm.
+- **Go early or late**: the 9:30am opening and the 5–6pm window are the calmest. Weekends are worst 11am–4pm.
 - **Pay by card or cash** at the ticket counter; both are accepted, but having cash speeds up small transactions at the base station cafés.
 - **Dress light but bring a layer**: the summit is noticeably cooler and windier than the coast.
 - **Check the weather first**: the SkyCab occasionally pauses operations in high winds or storms, common in the afternoon during monsoon months (roughly April to October).

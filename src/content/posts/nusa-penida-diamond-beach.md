@@ -116,7 +116,7 @@ Give yourself a good two hours minimum, twenty minutes down, unhurried beach tim
 
 ## When to go
 
-Gates run 6am to 6pm every day, so there's no early sunrise or late sunset access. Crowd data for the beach shows it stays relatively calm from 7am–9am and 4pm–6pm on both weekdays and weekends.
+Gates run 6am to 6pm every day, so there's no early sunrise or late sunset access. The beach is usually calmer from 7am–9am and 4pm–6pm, on both weekdays and weekends.
 
 The exception is 10am to 3pm on weekends, when tour groups and day-trippers stack up on the staircase and sand. If you can, aim for the first or last couple of hours the gate is open.
 
@@ -124,7 +124,7 @@ Dry season, roughly April through October, usually brings drier steps, but large
 
 ## How to visit like a local
 
-Diamond Beach is firmly on the Nusa Penida circuit now, not a quiet find, so the smart move is timing rather than hoping for solitude. Arrive close to 6am opening or after 3pm, matching the crowd data's low-traffic window, and you'll get long stretches of empty sand.
+Diamond Beach is firmly on the Nusa Penida circuit now, not a quiet find, so the smart move is timing rather than hoping for solitude. Arrive close to the 6am opening or after 4pm, when fewer people come, and you'll get long stretches of empty sand.
 
 Pay at the warungs in cash, small denominations, since change can be scarce this far from a bank. There's typically no formal entry fee to the beach itself, but parking and staircase-adjacent stalls run small, informal charges; keep some rupiah loose for that.
 

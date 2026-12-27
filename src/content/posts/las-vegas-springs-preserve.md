@@ -70,7 +70,7 @@ faq:
   - q: How long should I plan for a visit?
     a: Budget 3–4 hours to properly cover the outdoor trails, botanical gardens, and both museums. If you're short on time, an hour is enough to walk the wetlands trail and gardens alone.
   - q: When is the best time to go to avoid crowds?
-    a: Go right at 9am opening, particularly on Mondays, Thursdays, and Fridays (it's closed Tuesdays and Wednesdays) — foot traffic peaks from 10am to 2pm, so the first hour beats the rush. On weekends the forecast flags no quiet hour, and the whole 9am–4pm window stays busy.
+    a: 'Go right at 9am opening, particularly on Mondays, Thursdays, and Fridays (it''s closed Tuesdays and Wednesdays) — foot traffic peaks from 10am to 2pm, so the first hour beats the rush. On weekends there''s no quiet hour: it stays busy from 9am to 4pm.'
   - q: Is Springs Preserve good to visit in summer?
     a: The trails are mostly unshaded, so summer afternoons (often over 38°C/100°F) can be tough going. Spring and fall, or an early-morning summer visit right at opening, make for a far more comfortable walk.
 aiGenerated: true

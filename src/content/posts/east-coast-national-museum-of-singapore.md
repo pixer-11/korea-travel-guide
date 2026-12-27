@@ -93,7 +93,7 @@ The Life in Singapore galleries, about everyday life over the past hundred years
 
 ## When to go
 
-The museum opens daily at 10am and closes at 7pm, with no day off during the week. Ticket sales end at 6pm, the last entry to Singapore Odyssea is at 6:15pm, and the other galleries admit visitors until 6:30pm. Crowd patterns are consistent: weekdays stay quieter across the full 10am–7pm window.
+The museum opens daily at 10am and closes at 7pm, with no day off during the week. Ticket sales end at 6pm, the last entry to Singapore Odyssea is at 6:15pm, and the other galleries admit visitors until 6:30pm. Weekdays stay quieter from 10am right through to 7pm.
 
 Weekends are busiest between 11am and 6pm, so if you're visiting on a Saturday or Sunday, try to arrive right at 10am. Late afternoon on a weekday, after the school-trip groups clear out, tends to be the calmest stretch of all.
 

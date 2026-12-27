@@ -98,7 +98,7 @@ When you're inside, use the mall directories near the escalators and look for Sh
 
 ## Timing your browse
 
-The schedule is simple at the moment. Kelly and Walsh opens **11am–7:30pm, seven days a week**, which includes Sundays and Mondays. Hours can change on public holidays, so check before you make a special trip.
+The schedule is simple. Kelly and Walsh opens **11am–7:30pm, seven days a week**, which includes Sundays and Mondays. Hours can change on public holidays, so check before you make a special trip.
 
 The crowd forecast gives one clear warning. On weekends the shop is typically busiest **from 11am to 7pm**, which is nearly its whole day. If you want the shelves to yourself, go on a weekday instead. It also pairs well with an early dinner: arrive mid-afternoon and you still have plenty of time before the 7:30pm close.
 

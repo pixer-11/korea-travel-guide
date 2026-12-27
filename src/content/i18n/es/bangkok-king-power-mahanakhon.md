@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-king-power-mahanakhon
-srcHash: '69f1cd5c30ab'
+srcHash: '88fe85fbfd4a'
 title: 'King Power Mahanakhon: Guía de viaje de Bangkok (4.7★)'
 description: 'King Power Mahanakhon es el rascacielos de cristal pixelado con la "muesca" de Bangkok, en Naradhiwas Rajanagarindra Road, en Silom, sede del mirador más alto de Tailandia (SkyWalk) a 314 metros, con suelo de cristal y bar en la azotea al aire libre. 4.7★ (30,649 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: King Power Mahanakhon es el rascacielos de cristal pixelado con la "muesca" de Bangkok, en Naradhiwas Rajanagarindra Road, en Silom, sede del mirador más alto de Tailandia (SkyWalk) a 314 metros, con suelo de cristal y bar en la azotea al aire libre. Toma el BTS hasta la estación Chong Nonsi y entra directamente por la salida conectada al skywalk. Ve una tarde despejada, cerca del atardecer, para ver cómo el cielo pasa del ocaso al horizonte nocturno iluminado de la ciudad; entre semana hay poca afluencia (10am–11am y 10pm–11pm), pero se dispara especialmente los fines de semana entre las 5pm y las 7pm, así que un horario más temprano o más tardío te dará más espacio junto al cristal.
@@ -38,7 +38,7 @@ Es una verdadera prueba de valor y hay quienes se niegan siquiera a pisarlo. Deb
 
 ## Cuándo ir
 
-El atardecer es el atractivo evidente: el mirador te permite ver cómo Bangkok pasa del dorado brumoso del día a una cuadrícula de neón y faros de coches, mientras el río cambia de marrón a negro y capta el reflejo de la luz de los puentes. Aun así, los datos de afluencia confirman lo que ya sospechan los habituales: se trata de una atracción concurrida durante todo el día, con la mayor aglomeración los fines de semana entre las 5pm y las 7pm, justo cuando todos los demás tienen la misma idea de ver el atardecer.
+El atardecer es el atractivo evidente: el mirador te permite ver cómo Bangkok pasa del dorado brumoso del día a una cuadrícula de neón y faros de coches, mientras el río cambia de marrón a negro y capta el reflejo de la luz de los puentes. Aun así, es una atracción concurrida durante todo el día, con la mayor aglomeración los fines de semana entre las 5pm y las 7pm, justo cuando todos los demás tienen la misma idea de ver el atardecer.
 
 Si quieres tener el suelo de cristal casi para ti unos segundos más y esperas más cortas en los elevadores, procura ir en día de semana, o justo a la apertura o más tarde por la noche; después de las 8pm el mirador adquiere un ritmo más tranquilo y atmosférico, con luces de la ciudad en lugar de una multitud peleando por el mismo lugar junto a la barandilla.
 

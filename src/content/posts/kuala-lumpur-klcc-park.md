@@ -124,7 +124,7 @@ Avoid weekend evenings between 5pm and 10pm if you dislike crowds. That's when t
 
 ## How to visit like a local
 
-KLCC Park is heavily visited, so the trick isn't finding a secret entrance. It's timing your visit around the crowd data. Early risers get the park mostly to themselves; if photos without a hundred strangers in frame matter to you, come before 9am.
+KLCC Park is heavily visited, so the trick isn't finding a secret entrance. It's picking the right hour. Early risers get the park mostly to themselves; if photos without a hundred strangers in frame matter to you, come before 9am.
 
 Entry is free and there's no ticket booth or turnstile, so there's nothing to queue for beyond good sightlines at fountain time. Locals treat the jogging track seriously in the early hours, so keep to the outer path if you're strolling rather than exercising.
 

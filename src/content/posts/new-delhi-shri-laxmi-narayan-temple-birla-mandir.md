@@ -106,7 +106,7 @@ Connaught Place is about 2km east, so many visitors fold Birla Mandir into a hal
 
 The temple opens daily at 4:30am and closes at 9pm. From Monday to Saturday the gates shut from 1:30pm to 2:30pm, but there's no midday break on Sundays.
 
-Weekday mornings between 7am and 9am are the quietest window in the forecast, with soft light on the sandstone and far fewer people underfoot. At weekends crowds build from 10am, so an early arrival matters more here than almost anywhere else in Delhi.
+Weekday mornings between 7am and 9am are usually the quietest, with soft light on the sandstone and far fewer people underfoot. At weekends crowds build from 10am, so an early arrival matters more here than almost anywhere else in Delhi.
 
 Major Hindu festivals, especially Janmashtami and Diwali, draw large crowds and add extra decoration and evening activity, atmospheric, but not the moment for a calm wander.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nice-parc-national-du-mercantour
-srcHash: 'ec428d59cd28'
+srcHash: 'b77137878a38'
 title: 'Parque nacional del Mercantour: guía de viaje desde Niza (4,7★)'
 description: 'El parque nacional del Mercantour abarca 67.900 hectáreas de valles junto a la frontera italiana, al norte de Niza. Para conseguir mapas y consejos sobre rutas conviene empezar por la oficina administrativa de la calle Rue d''Italie 23, en Niza, y no por el propio parque. 4,7★ (12.866 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El parque nacional del Mercantour abarca 67.900 hectáreas a lo largo de la frontera entre Provenza y los Alpes. Para conseguir mapas y consejos sobre rutas conviene empezar por la oficina administrativa de la calle Rue d''Italie 23, en Niza, y no por el propio parque. El parque no tiene una entrada única: hay que subir en coche hasta valles como el Vésubie, el Roya o el Tinée y elegir allí el inicio de una ruta. Los fines de semana el tráfico es constante de 7:00 a 20:00, así que salir temprano importa más que el valle que se escoja.'
@@ -42,7 +42,7 @@ No conviene pensar en el Mercantour como un destino único, sino como cinco o se
 
 La reputación de 4,7 estrellas del parque se debe en parte a que rara vez se percibe masificado, pero el tráfico del fin de semana es una realidad. Los sábados y domingos, los coches entran sin parar en los valles más populares desde las 7:00 hasta las 20:00. En julio y agosto, los aparcamientos de inicios de ruta como el Lac de Vens o la Madone de Fenestre se llenan a media mañana.
 
-Conviene llegar antes de las 8:00 o, si el horario lo permite, cambiar la visita a un día entre semana; no existen datos concretos sobre el patrón de afluencia entre semana, pero cualquiera que haya conducido por estas carreteras en ambos momentos nota de inmediato la caída de tráfico que se produce después del domingo.
+Conviene llegar antes de las 8:00 o, si el horario lo permite, cambiar la visita a un día entre semana; pasado el domingo, el tráfico en las carreteras de acceso baja de forma notable.
 
 ## Orientarse como quien ya ha conducido por aquí
 

@@ -1,6 +1,6 @@
 ---
 title: 'Quattro Canti: Palermo Travel Guide (4.7★)'
-description: Quattro Canti sits at the exact crossing of Palermo's two oldest main streets, Via Maqueda and Via Vittorio Emanuele, right where the four historic quarters of the old city meet. 4.7★ (31,746 reviews). What visitors say, hours, and tips.
+description: Quattro Canti sits at the exact crossing of Palermo's two main historic streets, Via Maqueda and Via Vittorio Emanuele, right where the four historic quarters of the old city meet. 4.7★ (31,746 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Palermo
 category: attraction
@@ -75,13 +75,7 @@ place:
 tags:
   - palermo
   - historic site
-quickAnswer: >-
-  Quattro Canti sits at the exact crossing of Palermo's two oldest main streets,
-  Via Maqueda and Via Vittorio Emanuele, right where the four historic quarters
-  of the old city meet. It's open all day, every day, with no ticket and no
-  gate, but the calmest window to actually see the carvings is 7am to 9am before
-  the tour groups and traffic close in. Give it ten to fifteen minutes on foot,
-  longer if you fold in the connecting Piazza Pretoria fountain one block away.
+quickAnswer: Quattro Canti sits at the exact crossing of Palermo's two main historic streets, Via Maqueda and Via Vittorio Emanuele, right where the four historic quarters of the old city meet. It's open all day, every day, with no ticket and no gate, but the calmest window to actually see the carvings is 7am to 9am before the tour groups and traffic close in. Give it ten to fifteen minutes on foot, longer if you fold in the connecting Piazza Pretoria fountain one block away.
 faq:
   - q: What exactly is Quattro Canti and where is it?
     a: It's a Baroque octagonal intersection, officially Piazza Villena, where Palermo's two main historic streets, Via Maqueda and Via Vittorio Emanuele, cross in the old city centre. Each of its four curved corners has a river fountain and statues of a season, a Spanish king and a patron saint stacked in tiers.
@@ -90,7 +84,7 @@ faq:
   - q: When is it quietest to visit?
     a: Both weekdays and weekends, the calmest window is 7am to 9am, before shops open and crowds build. Try to avoid 11am to 11pm on weekends, when it's busiest.
   - q: How long should I spend here?
-    a: Ten to fifteen minutes covers a proper look at all four corners. Most visitors fold it into a longer walk toward Piazza Pretoria and the Cattedrale di Palermo, which are both within a couple minutes on foot.
+    a: 'Ten to fifteen minutes covers a proper look at all four corners. Most visitors fold it into a longer walk: Piazza Pretoria is just around the corner, and the Cattedrale di Palermo is about 500 metres to the west.'
   - q: What's nearby worth combining with a visit?
     a: Piazza Pretoria and its large fountain are one block away, the Cattedrale di Palermo is a short walk west, and the Vucciria market quarter is a few minutes north for a follow-on lunch stop.
 aiGenerated: true
@@ -108,7 +102,7 @@ Look up before you look around. The detail is carved a full storey above street 
 
 ## Why it sits where it does
 
-The intersection was engineered under Spanish viceroy Vicenzo Vila, hence the piazza's formal name, and finished around 1620 as part of a broader Baroque remodeling of the city's spine. Via Maqueda itself was a new artery, sliced through older neighbourhoods to connect the port to the political centre. Quattro Canti was the ceremonial hinge where the new street met the old east-west route, and it was built to be seen from a moving carriage or a walking procession, not just admired from a fixed viewpoint.
+The crossing was built between 1609 and 1620 as part of a broader Baroque remodeling of the city's spine. Its formal name, Piazza Villena (also spelled Vigliena), honours the Spanish viceroy who ordered it, Juan Fernández Pacheco, Marquis of Villena. Via Maqueda was then a brand-new street, cut through older neighbourhoods and named after an earlier viceroy, the Duke of Maqueda. Quattro Canti was the ceremonial hinge where the new street met the old east-west route, and it was built to be seen from a moving carriage or a walking procession, not just admired from a fixed viewpoint.
 
 That's still true. It rewards a slow 360-degree turn on foot far more than a static photo from one corner.
 

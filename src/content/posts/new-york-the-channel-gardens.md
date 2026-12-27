@@ -103,7 +103,7 @@ It's also an easy five-minute walk from Fifth Avenue/53rd St on the E line, whic
 
 There's no gate and no closing time. The Channel Gardens are a public passage open 24 hours, every day, so there's technically no wrong hour. But "open" and "pleasant" aren't the same thing in this part of Midtown. Weekend afternoons around 5–6pm are the peak crush, when tourist foot traffic from the plaza and the tree (in season) backs up into the narrow garden path.
 
-If you want the flowerbeds and pools without shuffling past a wall of people, aim for before 9am, when the flow is markedly lighter, early morning especially, before the shops and the rink crowd arrive. On weekdays the forecast flags no quiet hour at all, and the busy stretch runs from 9am to 6pm.
+If you want the flowerbeds and pools without shuffling past a wall of people, aim for before 9am, when the flow is markedly lighter, early morning especially, before the shops and the rink crowd arrive. On weekdays there's no quiet hour at all, and it stays busy from 9am to 6pm.
 
 ## How to visit like a local
 

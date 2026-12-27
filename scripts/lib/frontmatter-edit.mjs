@@ -164,3 +164,14 @@ export function editFrontmatter(raw, changes) {
 
   return text;
 }
+
+/**
+ * The guide without its hero photo. A place guide has to say that it goes out
+ * without one: validate-content reads a bare missing hero as a broken page and
+ * stops the publish (twice on 2026-12-27, after a photo was rejected by hand).
+ * An event may always go out without a photo, so it carries no mark.
+ */
+export function withoutHero(raw) {
+  const event = readFrontmatter(raw)?.category === 'event';
+  return editFrontmatter(raw, { heroImage: DELETE, ...(event ? {} : { photoless: true }) });
+}

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-alter-hof
-srcHash: '8eefdf737bc4'
+srcHash: '522b9976fd80'
 title: 'Alter Hof: guía de viaje de Múnich (4.4★)'
 description: En pleno casco antiguo de Múnich, a pocos minutos a pie al norte de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Con una valoración de 4.4★ (1,020 reseñas), aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno casco antiguo (Altstadt) de Múnich, a pocos minutos a pie al norte de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Sus cinco alas rodean un patio tranquilo. La bodega abovedada abre de lunes a sábado, 10am–6pm, y cierra los domingos. Calcule entre 30–45 minutos para la visita y aprovéchela para conocer también la Hofbräuhaus y la Alte Münze, que quedan a la vuelta de la esquina.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Alter Hof?
     a: Tome la U3, la U6 o cualquier línea de S-Bahn del centro hasta Marienplatz. Desde allí, en unos cinco minutos a pie hacia el este, llegará a la Burgstraße, donde un arco da acceso al patio de Alter Hof 1.
   - q: ¿Abre el Alter Hof los domingos?
-    a: Por ahora, no. La exposición de la bodega abovedada abre de lunes a sábado, 10am–6pm, y cierra los domingos. Como los horarios pueden cambiar según la temporada y en torno a los días festivos, consulte la web oficial de la administración de palacios de Baviera antes de ir.
+    a: No. La exposición de la bodega abovedada abre de lunes a sábado, 10am–6pm, y cierra los domingos. Como los horarios pueden cambiar según la temporada y en torno a los días festivos, consulte la web oficial de la administración de palacios de Baviera antes de ir.
   - q: ¿Cuánto tiempo se necesita para visitar el Alter Hof?
     a: Calcule entre 30–45 minutos. Es tiempo suficiente para recorrer el patio, ver el mirador del Affenturm y visitar la exposición multimedia de la bodega gótica.
   - q: ¿Qué es el Affenturm?

@@ -543,7 +543,7 @@
  "istanbul-istanbul-archaeological-museums": {
   "bodyHash": "01c597b13e31",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "phnom-penh-royal-palace-park": {
@@ -907,9 +907,9 @@
   "result": null
  },
  "phnom-penh-choeung-ek-genocidal-center": {
-  "bodyHash": "3541368cd334",
+  "bodyHash": "c7a131c66f13",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:21.220Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "battambang-banan-temple": {
@@ -1005,7 +1005,7 @@
  "fukuoka-kushida-shrine": {
   "bodyHash": "d062c364dbc4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:00:47.783Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "jakarta-selamat-datang-monument": {
@@ -1115,7 +1115,7 @@
  "turin-museo-nazionale-dell-automobile": {
   "bodyHash": "31f8b30e252c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "kampong-glam-malay-heritage-centre": {
@@ -1641,7 +1641,7 @@
  "manila-baluarte-de-san-diego": {
   "bodyHash": "51d1e498858f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "nukus-cake-bumer": {
@@ -1762,9 +1762,9 @@
   "result": null
  },
  "bukhara-bolo-hauz-mosque": {
-  "bodyHash": "464d7bc23d1e",
+  "bodyHash": "39c3a85c7c10",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "samarkand-afrasiyab-museum": {
@@ -1780,9 +1780,9 @@
   "result": null
  },
  "bukhara-chor-minor-monument": {
-  "bodyHash": "c426014e077e",
+  "bodyHash": "2fac73f10a7e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:46.932Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "bukhara-bukhara-tower": {
@@ -2196,7 +2196,7 @@
  "manila-national-museum-of-fine-arts": {
   "bodyHash": "cfaef78bbe15",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "can-tho-can-tho-museum": {
@@ -2729,9 +2729,9 @@
   "result": null
  },
  "langkawi-langkawi-sky-bridge": {
-  "bodyHash": "411b0d5fc767",
+  "bodyHash": "b2317fa2cc74",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "tiong-bahru-tiong-bahru-market": {
@@ -2958,9 +2958,9 @@
   "result": null
  },
  "new-delhi-safdarjung-tomb-delhi": {
-  "bodyHash": "2b2303983c3d",
+  "bodyHash": "f2092f019ffc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:19.603Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "udaipur-pichola-lake-udaipur": {
@@ -3024,9 +3024,9 @@
   "result": null
  },
  "new-delhi-shri-laxmi-narayan-temple-birla-mandir": {
-  "bodyHash": "8279aba61f5c",
+  "bodyHash": "2af0c2135466",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "kolkata-dakshineswar-kali-temple": {
@@ -3274,19 +3274,10 @@
   "result": null
  },
  "phnom-penh-central-market": {
-  "bodyHash": "2ff4de6de9d1",
+  "bodyHash": "3f3cf6fd73bb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:43.716Z",
-  "result": {
-   "category": "hidden-gem",
-   "region": "Phnom Penh",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "a friendly counter-offer at 40 to 50 percent of the asking price is a normal starting point"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "austin-radha-madhav-dham": {
   "bodyHash": "bacc0d42685e",
@@ -3525,9 +3516,9 @@
   "result": null
  },
  "milan-parco-sempione": {
-  "bodyHash": "baee484404c8",
+  "bodyHash": "6b811a2c3c71",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:55:10.193Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "shanghai-fuxing-park": {
@@ -4031,9 +4022,9 @@
   }
  },
  "kuala-lumpur-klcc-park": {
-  "bodyHash": "b667842b70a3",
+  "bodyHash": "a893135c840f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "dumaguete-balinsasayao-twin-lakes-natural-park": {
@@ -4094,9 +4085,9 @@
   "result": null
  },
  "las-vegas-bellagio-conservatory-botanical-gardens": {
-  "bodyHash": "a814a78b2a6e",
+  "bodyHash": "4bf21eed51dd",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:17:31.923Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "xi-an-bell-tower-of-xi-an": {
@@ -4236,7 +4227,7 @@
  "causeway-bay-east-coast-park-precinct": {
   "bodyHash": "3babb3511a37",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:55:10.193Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "strasbourg-parc-de-l-orangerie": {
@@ -5417,9 +5408,9 @@
   "result": null
  },
  "palermo-quattro-canti": {
-  "bodyHash": "27082cdf40be",
+  "bodyHash": "f531a8f68bc2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:55:10.193Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "avignon-the-bridge-of-avignon": {
@@ -5884,24 +5875,10 @@
   "result": null
  },
  "wan-chai-kam-s-roast-goose": {
-  "bodyHash": "176d80579ec0",
+  "bodyHash": "a87308015a54",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
-  "result": {
-   "slug": "wan-chai-kam-s-roast-goose",
-   "category": "restaurant",
-   "region": "Wan Chai",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "the calmest window in the forecast runs from noon through 9pm, steadier than the sharp lunch spike you'd expect"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Weekday lunch (12pm–2pm) and early weekend dinner tend to be the busiest stretches."
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "causeway-bay-fashion-walk-food-street": {
   "bodyHash": "85df24c5589a",
@@ -6379,9 +6356,9 @@
   "result": null
  },
  "okinawa-makishi-public-market": {
-  "bodyHash": "34c6cc3ac63d",
+  "bodyHash": "8832df24b22c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:24.405Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "pattaya-pattaya-park-night-market": {
@@ -6747,9 +6724,9 @@
   "result": null
  },
  "miami-bayside-marketplace": {
-  "bodyHash": "4a379174f64e",
+  "bodyHash": "40057d237a58",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:55:10.193Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "da-nang-con-market": {
@@ -6783,9 +6760,9 @@
   "result": null
  },
  "mumbai-fashion-street": {
-  "bodyHash": "4e9ba5f56f62",
+  "bodyHash": "89958702167f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:31:07.267Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "hong-kong-central-market": {
@@ -7047,20 +7024,10 @@
   "result": null
  },
  "granada-jardines-del-triunfo": {
-  "bodyHash": "a347ddbf5dce",
+  "bodyHash": "bc155cfd184c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:31:17.739Z",
-  "result": {
-   "slug": "granada-jardines-del-triunfo",
-   "category": "attraction",
-   "region": "Granada",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "From 11am until 10pm, this is one of the more heavily used green spaces"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "florence-boboli-gardens": {
   "bodyHash": "83bff7c1f4e7",
@@ -7119,9 +7086,9 @@
   "result": null
  },
  "nice-parc-national-du-mercantour": {
-  "bodyHash": "dbbb2abb54e0",
+  "bodyHash": "1b83bab9e1b1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "rome-pantheon": {
@@ -7253,9 +7220,9 @@
   "result": null
  },
  "east-coast-national-museum-of-singapore": {
-  "bodyHash": "a67de13452e8",
+  "bodyHash": "b66889c77990",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:31:44.152Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "goa-goa-market": {
@@ -7375,7 +7342,7 @@
  "bugis-bugis-street": {
   "bodyHash": "25fbe809cdb4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:31:48.393Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "fethiye-gemiler-island": {
@@ -7417,7 +7384,7 @@
  "bukhara-ark-of-bukhara": {
   "bodyHash": "93ce9118933a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:31:49.829Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "kenting-eluanbi-lighthouse": {
@@ -7503,20 +7470,10 @@
   "result": null
  },
  "nusa-penida-diamond-beach": {
-  "bodyHash": "30db0624c1f9",
+  "bodyHash": "b6dfe6cf1772",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:56:05.044Z",
-  "result": {
-   "slug": "nusa-penida-diamond-beach",
-   "category": "attraction",
-   "region": "Nusa Penida",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "calm from 7am–9am and 4pm–6pm on both weekdays and weekends"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "kochi-fort-kochi-beach": {
   "bodyHash": "20baca879428",
@@ -7587,9 +7544,9 @@
   "result": null
  },
  "hong-kong-hong-kong-park": {
-  "bodyHash": "de5877ab03a6",
+  "bodyHash": "629f5f362cbb",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "hong-kong-hong-kong-observation-wheel": {
@@ -7621,7 +7578,7 @@
  "sha-tin-ten-thousand-buddhas-monastery": {
   "bodyHash": "648d7a1b9c27",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "jordan-jordan-valley-park": {
@@ -8517,9 +8474,9 @@
   "result": null
  },
  "cameron-highlands-cactus-valley": {
-  "bodyHash": "44a0338e1b87",
+  "bodyHash": "94b2e8b53ad3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "damyang-dodamsambong-peaks": {
@@ -8743,9 +8700,9 @@
   "result": null
  },
  "leipzig-leipzig-panometer": {
-  "bodyHash": "d1063657260f",
+  "bodyHash": "95eb70153276",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "stuttgart-old-castle": {
@@ -11266,7 +11223,7 @@
  "busan-yongdusan-park": {
   "bodyHash": "c307435deec3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T17:55:10.193Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "los-angeles-the-last-bookstore": {
@@ -13077,9 +13034,9 @@
   }
  },
  "dusseldorf-japanese-garden": {
-  "bodyHash": "1a6dcd3893b4",
+  "bodyHash": "67faa45db961",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "mexico-city-bosque-de-chapultepec": {
@@ -14111,28 +14068,10 @@
   "result": null
  },
  "rothenburg-ob-der-tauber-marktplatz-rothenburg-ob-der-tauber": {
-  "bodyHash": "4397a20b1e4b",
+  "bodyHash": "41e78887af75",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:43.403Z",
-  "result": {
-   "slug": "rothenburg-ob-der-tauber-marktplatz-rothenburg-ob-der-tauber",
-   "category": "hidden-gem",
-   "region": "Rothenburg ob der Tauber",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "more than three litres of wine in one go"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "a staircase of about 220 steps climbs to a 60-metre platform"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Give the square itself 20 minutes."
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "dresden-the-grand-garden-of-dresden": {
   "bodyHash": "a4745b736e8c",
@@ -14587,7 +14526,7 @@
  "manchester-the-old-wellington": {
   "bodyHash": "687f10a2f8e7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:54:52.737Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "kolkata-kolkata-rajbari": {
@@ -15230,7 +15169,7 @@
  "belfast-st-george-s-market": {
   "bodyHash": "857afe0b8083",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:42:37.521Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "canberra-old-bus-depot-markets": {
@@ -15388,7 +15327,7 @@
  "munich-alter-hof": {
   "bodyHash": "af873078f810",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:06.446Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "heidelberg-schlossgarten-heidelberg": {
@@ -15446,7 +15385,7 @@
  "cairns-rusty-s-markets": {
   "bodyHash": "477076485097",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:23.129Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "edinburgh-national-museum-of-scotland": {
@@ -15464,7 +15403,7 @@
  "heidelberg-kurpfalzisches-museum": {
   "bodyHash": "9ea79ba01d7c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:07.632Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "tsonjin-boldog-danzanravjaa-museum": {
@@ -16698,18 +16637,8 @@
  "kurashiki-kurashiki-bikan-historical-quarter": {
   "bodyHash": "57c2a0d767bf",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:17:06.841Z",
-  "result": {
-   "slug": "kurashiki-kurashiki-bikan-historical-quarter",
-   "category": "hidden-gem",
-   "region": "Kurashiki",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The quietest windows in the forecast are 7am–8am and 10pm–11pm on both weekdays and weekends."
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "okayama-hayashibara-museum-of-art": {
   "bodyHash": "ebf5f2ceb5bc",
@@ -17310,9 +17239,9 @@
   "result": null
  },
  "lima-larco-museum": {
-  "bodyHash": "ef45182eb16f",
+  "bodyHash": "2703e3dfdada",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-07T22:16:45.607Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "queenstown-kiwi-park-queenstown": {
@@ -17828,20 +17757,10 @@
   "result": null
  },
  "quebec-city-musee-national-des-beaux-arts-du-quebec": {
-  "bodyHash": "83a0d379c7ae",
+  "bodyHash": "65079fd63ce5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:10.092Z",
-  "result": {
-   "slug": "quebec-city-musee-national-des-beaux-arts-du-quebec",
-   "category": "attraction",
-   "region": "Quebec City",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "table service gets around 15%"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "montreal-montreal-museum-of-fine-arts": {
   "bodyHash": "556eb08dddee",
@@ -19146,7 +19065,7 @@
  "tbilisi-georgian-national-museum": {
   "bodyHash": "046979596234",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:33.569Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "tbilisi-mtatsminda-park": {
@@ -19491,9 +19410,9 @@
   "result": null
  },
  "liverpool-world-museum": {
-  "bodyHash": "8c0d3c68dd0d",
+  "bodyHash": "8c56edd5bb54",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:39.405Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "monterrey-mercado-juarez": {
@@ -21739,18 +21658,8 @@
  "buenos-aires-don-julio-parrilla": {
   "bodyHash": "6f6530b56a91",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:52.981Z",
-  "result": {
-   "slug": "buenos-aires-don-julio-parrilla",
-   "category": "restaurant",
-   "region": "Buenos Aires",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Crowds peak on weekends from 1pm–2pm and 7pm–11pm"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "purmamarca-cerro-de-los-siete-colores": {
   "bodyHash": "eed819df9dc3",
@@ -23076,9 +22985,9 @@
   "result": null
  },
  "barcelona-la-colmena": {
-  "bodyHash": "9dff67fdc3cb",
+  "bodyHash": "214144724dfc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.003Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "taipei-addiction-aquatic-development": {
@@ -23140,9 +23049,9 @@
   }
  },
  "san-francisco-tartine-bakery": {
-  "bodyHash": "6f035f5d09df",
+  "bodyHash": "5b486c4e5882",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "new-orleans-french-market": {
@@ -23154,7 +23063,7 @@
  "gyeongju-seongdong-market": {
   "bodyHash": "b9159e219e95",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T03:14:35.601Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "lyon-marche-saint-antoine": {
@@ -23164,9 +23073,9 @@
   "result": null
  },
  "chiang-rai-king-mangrai-monument": {
-  "bodyHash": "3e23dbee67d3",
+  "bodyHash": "a80a3e8ba222",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:52.641Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "san-francisco-the-painted-ladies": {
@@ -23270,20 +23179,10 @@
   "result": null
  },
  "valencia-torres-de-serranos": {
-  "bodyHash": "caaed021801b",
+  "bodyHash": "5bdb25998091",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.719Z",
-  "result": {
-   "slug": "valencia-torres-de-serranos",
-   "category": "attraction",
-   "region": "Valencia",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "ticket booths at Valencia's monuments often prefer contactless payment"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "busan-museum-1": {
   "bodyHash": "639dd65e573d",
@@ -25999,9 +25898,9 @@
   "result": null
  },
  "sharm-el-sheikh-al-sahaba-mosque": {
-  "bodyHash": "5076ba4546d2",
+  "bodyHash": "f1199ff9fa7e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-14T18:39:00.636Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "aswan-old-cataract-aswan": {
@@ -27281,18 +27180,8 @@
  "london-the-view-from-the-shard": {
   "bodyHash": "db81c7343e43",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:38:23.131Z",
-  "result": {
-   "slug": "london-the-view-from-the-shard",
-   "category": "attraction",
-   "region": "London",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "the editors' own line holds"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "auckland-8th-continent-marathon-half-marathon-auckland": {
   "bodyHash": "5b90c9946556",
@@ -28499,7 +28388,7 @@
  "chicago-field-museum": {
   "bodyHash": "0113d8fde2d4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:53:22.601Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "chiang-mai-chiang-mai-national-museum": {
@@ -28525,9 +28414,9 @@
   }
  },
  "florence-galleria-dell-accademia-di-firenze": {
-  "bodyHash": "88af80d3b321",
+  "bodyHash": "36c8aa3f428b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T05:01:38.088Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "jeju-jeju-national-museum": {
@@ -28658,9 +28547,9 @@
   "result": null
  },
  "wan-chai-kelly-and-walsh": {
-  "bodyHash": "9c5f5bec9fe1",
+  "bodyHash": "dcaf7e444865",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:38:58.164Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "davao-national-museum-of-the-philippines-davao": {
@@ -29950,9 +29839,9 @@
   "result": null
  },
  "bangkok-king-power-mahanakhon": {
-  "bodyHash": "c4018f34ba39",
+  "bodyHash": "3de43c52564d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "new-york-conservatory-garden": {
@@ -29974,9 +29863,9 @@
   "result": null
  },
  "bangkok-the-temple-of-the-emerald-buddha": {
-  "bodyHash": "ab7127df9641",
+  "bodyHash": "46de2dbb8dc1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T05:01:38.088Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "new-york-american-museum-of-natural-history": {
@@ -30306,9 +30195,9 @@
   }
  },
  "shanghai-people-s-park": {
-  "bodyHash": "f356838b0a64",
+  "bodyHash": "67559fac0a0d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "madrid-temple-of-debod": {
@@ -30408,20 +30297,10 @@
   }
  },
  "new-york-the-channel-gardens": {
-  "bodyHash": "ba2ee1ec32f3",
+  "bodyHash": "e57cbfd5d67a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:36.081Z",
-  "result": {
-   "slug": "new-york-the-channel-gardens",
-   "category": "attraction",
-   "region": "New York",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "Christmas tree at the far end. The water features themselves are shallow art deco basins, and if you look at the stonework and the bronze details on the flanking buildings you're getting a fairly pure dose of 1930s Rockefeller Center design) the same era"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "los-angeles-old-los-angeles-zoo": {
   "bodyHash": "2dd44993eabc",
@@ -31768,15 +31647,15 @@
   "result": null
  },
  "barcelona-park-guell": {
-  "bodyHash": "d7a0666339f8",
+  "bodyHash": "88c778ddfd5e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.003Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "rome-trevi-fountain": {
   "bodyHash": "e7540036ccd6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "hong-kong-nan-lian-garden": {
@@ -31822,7 +31701,7 @@
  "mumbai-leopold-cafe": {
   "bodyHash": "c55a9637bf84",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "chicago-billy-goat-tavern-the-original": {
@@ -31864,9 +31743,9 @@
   "result": null
  },
  "jinju-jinjuseong-fortress": {
-  "bodyHash": "9804a07c9112",
+  "bodyHash": "727ba8d46f03",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "new-york-central-park": {
@@ -32008,24 +31887,10 @@
   }
  },
  "hong-kong-tim-ho-wan-central": {
-  "bodyHash": "54e7ee60afcf",
+  "bodyHash": "7ec3513066ec",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.004Z",
-  "result": {
-   "slug": "hong-kong-tim-ho-wan-central",
-   "category": "restaurant",
-   "region": "Hong Kong",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "Payment is straightforward (cash or card, no tipping culture to navigate beyond a modest service charge that may already be added to the bill."
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Budget 20 to 40 minutes at the table"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "suncheon-suncheon-bay-national-garden": {
   "bodyHash": "f65def73b9aa",
@@ -32058,9 +31923,9 @@
   }
  },
  "florence-basilica-of-santa-croce-in-florence": {
-  "bodyHash": "2dd961e6625d",
+  "bodyHash": "fabd1946897e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T08:59:22.967Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "seattle-chihuly-garden-and-glass": {
@@ -32124,29 +31989,15 @@
   "result": null
  },
  "paris-basilique-du-sacre-c-ur-de-montmartre": {
-  "bodyHash": "05f988d212da",
+  "bodyHash": "2bc57f549e6e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.005Z",
-  "result": {
-   "slug": "paris-basilique-du-sacre-c-ur-de-montmartre",
-   "category": "attraction",
-   "region": "Paris",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "then walk the residential streets just west of the basilica) Rue Cortot, Rue de l'Abreuvoir, where the crowds thin out within a couple of blocks."
-    },
-    {
-     "type": "other-glaring",
-     "quote": "those lines are typically to the side of the main entrance. Cash and card are both accepted for the paid areas."
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "paris-notre-dame-cathedral-of-paris": {
-  "bodyHash": "2879eb1337e1",
+  "bodyHash": "715d680a72cc",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T05:01:38.088Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "suzhou-humble-administrator-s-garden": {
@@ -32326,24 +32177,10 @@
   "result": null
  },
  "provence-abbaye-notre-dame-de-senanque": {
-  "bodyHash": "8843362e7f93",
+  "bodyHash": "2d5a8ecc443c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.005Z",
-  "result": {
-   "slug": "provence-abbaye-notre-dame-de-senanque",
-   "category": "hidden-gem",
-   "region": "Provence",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "(that's the narrow window everyone is chasing, and it's also when crowds are heaviest."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "dress modestly (covered shoulders, no beachwear (you'll be turned away in swimwear straight off a Luberon lake), and don't walk into the lavender rows for photos)"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "hyderabad-golconda-fort": {
   "bodyHash": "0bcd1ad145ba",
@@ -32354,7 +32191,7 @@
  "las-vegas-springs-preserve": {
   "bodyHash": "1a00d0eb74e3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "ibiza-castle-of-ibiza": {
@@ -32588,20 +32425,10 @@
   "result": null
  },
  "new-orleans-napoleon-house": {
-  "bodyHash": "a5ed56590ed8",
+  "bodyHash": "556a274796b1",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.006Z",
-  "result": {
-   "slug": "new-orleans-napoleon-house",
-   "category": "restaurant",
-   "region": "New Orleans",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "it's steady from opening straight through closing on both weekdays and weekends, but the crunch point to avoid is 3pm to 8pm on weekends"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "udaipur-ambrai-ghat": {
   "bodyHash": "a3585db3f3e5",
@@ -32612,7 +32439,7 @@
  "las-vegas-peppermill-restaurant-and-fireside-lounge": {
   "bodyHash": "75b2c2979136",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T19:16:13.174Z",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  },
  "marseille-port-antique": {
@@ -38244,25 +38071,10 @@
   }
  },
  "bangkok-saladaeng": {
-  "bodyHash": "3cd8e9030193",
+  "bodyHash": "b62ed7779adf",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
-  "result": {
-   "slug": "bangkok-saladaeng",
-   "category": "trendy",
-   "region": "Bangkok",
-   "image": "NO HERO",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Bangkok's sun sets year-round between roughly 6:00 and 6:45 pm"
-    },
-    {
-     "type": "other-glaring",
-     "quote": "pieces like the Egg Chair or Swan Chair scattered through a rooftop setting is a deliberate design statement"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "bangkok-somsak": {
   "bodyHash": "2c399357439d",
@@ -39444,18 +39256,8 @@
  "semey-istanbul-picnik": {
   "bodyHash": "4cd529f32d27",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.078Z",
-  "result": {
-   "slug": "semey-istanbul-picnik",
-   "category": "restaurant",
-   "region": "Semey",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Avoid:** weekends from 12pm to 9pm"
-    }
-   ]
-  }
+  "at": "2026-12-27T20:22:30.269Z",
+  "result": null
  },
  "astana-military-historical-museum": {
   "bodyHash": "40afc8d16a7d",
@@ -41539,6 +41341,12 @@
   "bodyHash": "fde55d296644",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T19:16:13.174Z",
+  "result": null
+ },
+ "kanazawa-kourin-sushi": {
+  "bodyHash": "dfc88d5e436d",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T20:22:30.269Z",
   "result": null
  }
 }

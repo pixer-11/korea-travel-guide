@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: miami-bayside-marketplace
-srcHash: '4b454d557db5'
+srcHash: '4cf6cebcd6ee'
 title: 'Bayside Marketplace: guía de viaje de Miami (4,5★)'
 description: 'Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, justo entre Bayfront Park y el Kaseya Center. 4,5★ (81.203 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Bayside Marketplace es el complejo comercial y gastronómico al aire libre situado junto a la bahía de Biscayne, en el 401 de Biscayne Blvd, en pleno centro de Miami, justo entre Bayfront Park y el Kaseya Center. Es un lugar muy visitado, nada escondido, así que conviene ir un día laborable a primera hora, justo después de la apertura a las 10 de la mañana, si se quiere tener los muelles y los paseos para uno solo. Calcule una hora para recorrerlo con calma, o dos o tres si añade un paseo en barco o una comida frente al agua.
@@ -33,7 +33,7 @@ Nada de esto es un secreto. Con más de 80.000 reseñas, Bayside es una de las p
 
 ## Cuándo ir
 
-El complejo abre de lunes a jueves de 10 de la mañana a 10 de la noche, los viernes y sábados de 10 de la mañana a 11 de la noche y los domingos de 11 de la mañana a 9 de la noche. El patrón de afluencia es bastante constante: entre semana el ritmo se mantiene estable desde la apertura hasta el cierre, mientras que los fines de semana el ambiente se anima notablemente a partir de la 1 de la tarde.
+El complejo abre de lunes a jueves de 10 de la mañana a 10 de la noche, los viernes y sábados de 10 de la mañana a 11 de la noche y los domingos de 11 de la mañana a 9 de la noche. Entre semana el ritmo se mantiene estable desde la apertura hasta el cierre, mientras que los fines de semana el ambiente se anima notablemente a partir de la 1 de la tarde.
 
 Para disfrutar de los muelles y los paseos sin agobios de gente, lo mejor es llegar justo a las 10 de la mañana un día laborable. El horario más corto del domingo, de 11 de la mañana a 9 de la noche, también suele resultar más tranquilo que el ambiente nocturno de viernes y sábado.
 

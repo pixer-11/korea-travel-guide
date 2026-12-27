@@ -45,7 +45,7 @@ faq:
   - q: How do I get to the Georgian National Museum by metro?
     a: Take Line 1 to Liberty Square (Tavisuplebis Moedani) station. From there it is a few minutes' walk to 3 Shota Rustaveli Ave, just off the square.
   - q: Is the Georgian National Museum open on Mondays?
-    a: Not at the moment. It opens Tuesday to Sunday, 10am–6pm, and closes on Mondays. Hours can change by season and on holidays, so check the official site before you go.
+    a: No. It opens Tuesday to Sunday, 10am–6pm, and closes on Mondays. Hours can change by season and on holidays, so check the official site before you go.
   - q: How long should I spend at the museum?
     a: Plan on two to three hours. The Archaeological Treasury alone can take an hour, and temporary exhibitions add more.
   - q: What are the highlights?

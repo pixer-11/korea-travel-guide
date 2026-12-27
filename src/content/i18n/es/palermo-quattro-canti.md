@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: palermo-quattro-canti
-srcHash: '52e1f8abe951'
+srcHash: '4577976c6465'
 title: 'Quattro Canti: guía de viaje de Palermo (4,7★)'
-description: 'Quattro Canti se encuentra en el cruce exacto de las dos calles principales más antiguas de Palermo, Via Maqueda y Via Vittorio Emanuele, justo donde se unen los cuatro barrios históricos del casco antiguo. 4,7★ (31.746 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Quattro Canti se encuentra en el cruce exacto de las dos calles principales más antiguas de Palermo, Via Maqueda y Via Vittorio Emanuele, justo donde se unen los cuatro barrios históricos del casco antiguo. Está abierto todo el día, todos los días, sin entrada ni verja, aunque el momento más tranquilo para contemplar de verdad las tallas es entre las 7:00 y las 9:00, antes de que lleguen los grupos turísticos y el tráfico se intensifique. Basta con dedicarle entre diez y quince minutos a pie, algo más si se añade la cercana fuente de Piazza Pretoria, a solo una manzana.
+description: 'Quattro Canti se encuentra en el cruce exacto de las dos grandes calles históricas de Palermo, Via Maqueda y Via Vittorio Emanuele, justo donde se unen los cuatro barrios históricos del casco antiguo. 4,7★ (31.746 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Quattro Canti se encuentra en el cruce exacto de las dos grandes calles históricas de Palermo, Via Maqueda y Via Vittorio Emanuele, justo donde se unen los cuatro barrios históricos del casco antiguo. Está abierto todo el día, todos los días, sin entrada ni verja, aunque el momento más tranquilo para contemplar de verdad las tallas es entre las 7:00 y las 9:00, antes de que lleguen los grupos turísticos y el tráfico se intensifique. Basta con dedicarle entre diez y quince minutos a pie, algo más si se añade la cercana fuente de Piazza Pretoria, a solo una manzana.
 faq:
   - q: ¿Qué es exactamente Quattro Canti y dónde se encuentra?
     a: Se trata de un cruce barroco de planta octogonal, cuyo nombre oficial es Piazza Villena, donde se cortan las dos calles históricas principales de Palermo, Via Maqueda y Via Vittorio Emanuele, en pleno centro del casco antiguo. Cada una de sus cuatro esquinas curvas alberga, en niveles superpuestos, una fuente que representa un río y las estatuas de una estación del año, un rey español y una santa patrona.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo conviene visitarlo para evitar las aglomeraciones?
     a: Tanto entre semana como los fines de semana, la franja más tranquila va de las 7:00 a las 9:00, antes de que abran los comercios y se junte la gente. Conviene evitar el tramo de 11:00 a 23:00 los fines de semana, cuando hay más afluencia.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con diez o quince minutos se pueden observar bien las cuatro esquinas. La mayoría de los visitantes lo incluye dentro de un paseo más largo hacia Piazza Pretoria y la Cattedrale di Palermo, ambas a apenas un par de minutos a pie.
+    a: 'Con diez o quince minutos se pueden observar bien las cuatro esquinas. La mayoría de los visitantes lo incluye en un paseo más largo: Piazza Pretoria está a la vuelta de la esquina y la Cattedrale di Palermo, a unos 500 metros al oeste.'
   - q: ¿Qué otros lugares cercanos merece la pena combinar con la visita?
     a: Piazza Pretoria, con su gran fuente, está a una manzana de distancia; la Cattedrale di Palermo queda a un corto paseo hacia el oeste, y el barrio del mercado de la Vucciria se encuentra a pocos minutos hacia el norte, ideal para parar a comer después.
 ---
@@ -28,7 +28,7 @@ Conviene mirar hacia arriba antes que a los lados: los detalles están tallados 
 
 ## Por qué está ubicado precisamente ahí
 
-El cruce se diseñó bajo el mandato del virrey español Vicenzo Vila, de ahí el nombre oficial de la plaza, y se terminó hacia 1620 como parte de una remodelación barroca más amplia del eje principal de la ciudad. Via Maqueda era en sí misma una nueva arteria, abierta a través de barrios más antiguos para conectar el puerto con el centro político.
+El cruce se construyó entre 1609 y 1620 como parte de una remodelación barroca más amplia del eje principal de la ciudad. Su nombre oficial, Piazza Villena (también escrito Vigliena), recuerda al virrey español que lo mandó hacer, Juan Fernández Pacheco, marqués de Villena. Via Maqueda era entonces una calle recién abierta a través de barrios más antiguos y lleva el nombre de un virrey anterior, el duque de Maqueda.
 
 Quattro Canti funcionaba como la bisagra ceremonial donde esa calle nueva se encontraba con la vieja ruta este-oeste, y se construyó pensando en que se contemplara desde un carruaje en movimiento o durante una procesión a pie, no solo desde un punto fijo.
 

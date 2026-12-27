@@ -7,7 +7,7 @@ description: Peppermill Restaurant and Fireside Lounge, en el 2985 Las Vegas Blv
 quickAnswer: Peppermill Restaurant and Fireside Lounge, en el 2985 Las Vegas Blvd S, es un clásico combo de diner y lounge del Strip, conocido sobre todo por su lounge de cócteles con fogata y sus porciones descomunales. Ve a las 7am. De 7am a 8am es el momento más tranquilo todos los días de la semana, ya que por lo demás el lugar está lleno desde media mañana hasta casi la medianoche los fines de semana. Está abierto 24 horas de jueves a domingo, así que una mesa a las 2am también es una opción real.
 faq:
   - q: ¿Cuáles son las horas más tranquilas para visitar?
-    a: Los datos de afluencia muestran que de 7am a 8am es el momento más tranquilo todos los días de la semana, incluidos los fines de semana. Los fines de semana el lugar se mantiene ocupado desde media mañana hasta alrededor de las 11pm, así que evita ese tramo si quieres una mesa sin esperar.
+    a: De 7am a 8am es el momento más tranquilo todos los días de la semana, incluidos los fines de semana. Los fines de semana el lugar se mantiene ocupado desde media mañana hasta alrededor de las 11pm, así que evita ese tramo si quieres una mesa sin esperar.
   - q: ¿Peppermill está abierto hasta tarde o las 24 horas?
     a: De jueves a domingo está abierto las 24 horas. De lunes a miércoles abre de 7am a 2am y la última hora para sentarse a la mesa es la 1:15am.
   - q: ¿Cómo llego a Peppermill sin auto?

@@ -74,7 +74,7 @@ faq:
   - q: How do I get to Leopold Cafe from Mumbai's train stations?
     a: It's about a 15–20 minute taxi or auto-rickshaw ride from both Churchgate and CST stations, since Colaba itself isn't on the suburban rail network. It's a short walk from the Gateway of India and Taj Mahal Palace hotel.
   - q: When is the quietest time to visit?
-    a: Between 7:30am and 12pm, whether on a weekday or weekend, based on typical foot-traffic patterns. Avoid weekend afternoons and evenings, roughly 3pm to 11pm, when it's consistently busiest.
+    a: Between 7:30am and 12pm, whether on a weekday or weekend. Avoid weekend afternoons and evenings, roughly 3pm to 11pm, when it's consistently busiest.
   - q: How much time should I plan for a visit?
     a: Budget 45–90 minutes for a meal or drinks. It works well as a breakfast stop, a lunch break mid-sightseeing, or a longer evening sit with cocktails.
   - q: What's nearby that I can combine with a visit?

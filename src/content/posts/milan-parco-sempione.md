@@ -94,7 +94,7 @@ Paved paths loop the whole park, so a full circuit on foot takes about an hour; 
 
 ## When to go
 
-Hours run from 6am to midnight every day from April to September and from 6am to 10pm from October to March, giving early joggers and late-evening walkers plenty of time. Crowd patterns are steep here: weekends from 11am to 9pm draw the heaviest foot traffic, with families, tour groups from the castle, and picnic crowds filling the lawns near the lake.
+Hours run from 6am to midnight every day from April to September and from 6am to 10pm from October to March, giving early joggers and late-evening walkers plenty of time. Weekends from 11am to 9pm draw the biggest crowds, with families, tour groups from the castle, and picnic crowds filling the lawns near the lake.
 
 Both weekday and weekend mornings from 7am to 9am stay noticeably calmer, and the quiet returns from 9pm until the gates close. If you want the lake and lawns without jostling for space, arrive before 11am or come back after 9pm when the lit paths empty out.
 

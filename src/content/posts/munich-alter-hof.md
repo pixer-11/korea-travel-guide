@@ -46,7 +46,7 @@ faq:
   - q: How do I get to Alter Hof?
     a: Take the U3, the U6 or any central S-Bahn line to Marienplatz. From there it's about a five-minute walk east to Burgstraße, where an archway opens into the courtyard at Alter Hof 1.
   - q: Is Alter Hof open on Sundays?
-    a: Not at the moment. The vaulted cellar exhibition opens Monday to Saturday, 10am–6pm, and is closed on Sundays. Hours can change with the season and around holidays, so check the Bavarian palace administration's official site before you go.
+    a: No. The vaulted cellar exhibition opens Monday to Saturday, 10am–6pm, and is closed on Sundays. Hours can change with the season and around holidays, so check the Bavarian palace administration's official site before you go.
   - q: How long should I spend at Alter Hof?
     a: Allow 30–45 minutes. That covers the courtyard, the Affenturm oriel and the multimedia exhibition in the Gothic cellar.
   - q: What is the Affenturm?

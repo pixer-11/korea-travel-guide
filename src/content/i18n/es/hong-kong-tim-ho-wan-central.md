@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-tim-ho-wan-central
-srcHash: '7600f529e329'
+srcHash: '41de52c9c022'
 title: 'Tim Ho Wan (Central): Dónde comer en Hong Kong'
 description: Tim Ho Wan en Central está dentro del vestíbulo de la estación de MTR Hong Kong Station (Shop 12A & 12B, Level 1), abierto todos los días de 9am a 9pm, así que puedes comer antes o después del Airport Express sin necesidad de salir a la calle.
 quickAnswer: 'Tim Ho Wan en Central está dentro del vestíbulo de la estación de MTR Hong Kong Station (Shop 12A & 12B, Level 1), abierto todos los días de 9am a 9pm, así que puedes comer antes o después del Airport Express sin necesidad de salir a la calle. Ve justo a la apertura o, los fines de semana, antes de las 10am: después de las 11am la máquina de tickets de turno se convierte en la única forma sensata de entrar, y las filas se mantienen hasta las 7pm. Pidas lo que pidas, no te vayas sin los bollos horneados de cerdo asado (baked BBQ pork buns) y los rollos de fideos de arroz; sigue siendo un dim sum económico, con pago en efectivo o tarjeta, y con 20 a 40 minutos alcanza para una comida completa.'
@@ -40,7 +40,7 @@ Los precios están en el rango económico para Central, y esa es parte de la raz
 
 ## Cuándo ir
 
-Los propios datos de afluencia de clientes del restaurante dan una respuesta clara: los días de semana se mantiene estable durante toda la franja de 9am a 9pm, así que visitar entre semana es relativamente tranquilo. Los fines de semana son otra historia: llega entre las 9am y las 10am y probablemente puedas ir directo a una mesa, pero de 11am a 7pm la fila es la más intensa de toda la semana.
+Los días de semana se mantiene estable durante toda la franja de 9am a 9pm, así que visitar entre semana es relativamente tranquilo. Los fines de semana son otra historia: llega entre las 9am y las 10am y probablemente puedas ir directo a una mesa, pero de 11am a 7pm la fila es la más intensa de toda la semana.
 
 Si visitar en fin de semana es tu única opción, apunta a esa primera hora de apertura, no al horario de brunch.
 

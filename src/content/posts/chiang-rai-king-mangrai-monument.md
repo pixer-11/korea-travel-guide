@@ -101,7 +101,7 @@ If you're staying near the night bazaar or the bus terminal, it's a short, flat 
 
 ## When to go
 
-Data on foot traffic here shows a clear pattern: the calmest window, on both weekdays and weekends, is 7am to 8am, before the junction fills with commuters and the statue draws its steady stream of worshippers. On weekends, traffic and visitor numbers stay elevated from 10am all the way through 10pm, so if you're hoping for a quiet moment to look, photograph, or simply sit with the statue, plan around that stretch rather than into it.
+The calmest hour, on both weekdays and weekends, is 7am to 8am, before the junction fills with commuters and the statue draws its steady stream of worshippers. On weekends, traffic and visitor numbers stay elevated from 10am all the way through 10pm, so if you're hoping for a quiet moment to look, photograph, or simply sit with the statue, plan around that stretch rather than into it.
 
 Early morning also happens to be when the light is softest for photos, with the bronze catching a warm glow before the tropical sun climbs and flattens the color.
 

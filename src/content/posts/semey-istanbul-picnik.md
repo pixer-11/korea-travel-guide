@@ -68,16 +68,16 @@ tags:
   - "street food"
 quickAnswer: ISTANBUL-PICNIK is a Turkish restaurant at B. Momyshuly St 3 in Semey, Kazakhstan, open from 8am to 11pm every day. It's calmest on weekday mornings between 8am and 11am. At weekends, try not to arrive between 12pm and 9pm, when it's busiest.
 faq:
-  - q: "Where is ISTANBUL-PICNIK in Semey?"
-    a: "It's at B. Momyshuly St 3, Semey 070000. Use the address in a ride-hailing app or show it to a taxi driver."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays it's quietest between 8am and 11am, and again between 10pm and 11pm. At weekends the calm windows are 8am to 12pm and 10pm to 11pm. Avoid weekends from 12pm to 9pm, its busiest stretch."
-  - q: "What are the opening hours?"
-    a: "This week it's open from 8am to 11pm every day, Monday to Sunday."
-  - q: "What kind of food does it serve?"
-    a: "It's a Turkish restaurant. Check the menu on the day for what's served. Classic Turkish dishes include lentil soup, lahmacun, pide, kebabs, and tea with baklava."
-  - q: "Can I pay by card?"
-    a: "Cards are widely accepted in Kazakh cities, and many locals pay with Kaspi QR. Check whether a service charge is already on the bill before you tip."
+  - q: Where is ISTANBUL-PICNIK in Semey?
+    a: It's at B. Momyshuly St 3, Semey 070000. Use the address in a ride-hailing app or show it to a taxi driver.
+  - q: When is the quietest time to visit?
+    a: On weekdays it's quietest between 8am and 11am, and again between 10pm and 11pm. At weekends the calm windows are 8am to 12pm and 10pm to 11pm. Avoid weekends from 12pm to 9pm, its busiest stretch.
+  - q: What are the opening hours?
+    a: It's open from 8am to 11pm every day, Monday to Sunday.
+  - q: What kind of food does it serve?
+    a: It's a Turkish restaurant. Check the menu on the day for what's served. Classic Turkish dishes include lentil soup, lahmacun, pide, kebabs, and tea with baklava.
+  - q: Can I pay by card?
+    a: Cards are widely accepted in Kazakh cities, and many locals pay with Kaspi QR. Check whether a service charge is already on the bill before you tip.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'

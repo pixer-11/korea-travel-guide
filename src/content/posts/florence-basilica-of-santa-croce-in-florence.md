@@ -65,7 +65,7 @@ faq:
   - q: How long should I spend at Santa Croce?
     a: Plan 60–90 minutes for the church, tombs, and Pazzi Chapel; add 20–30 minutes if you want to see the museum, cloisters, and leather school.
   - q: When is the quietest time to visit?
-    a: Foot-traffic data shows 9:30am–11am, right after opening, is calmest on weekdays and Saturdays. On Sundays, when the basilica opens later at 2pm, arriving right at opening is your best bet. Avoid Saturday afternoons between 1pm and 5pm, when it's busiest.
+    a: 9:30am–11am, right after opening, is usually calmest on weekdays and Saturdays. On Sundays, when the basilica opens later at 2pm, arriving right at opening is your best bet. Avoid Saturday afternoons between 1pm and 5pm, when it's busiest.
   - q: What are the opening hours?
     a: The complex is open from 9:30am to 5:30pm Monday to Saturday and from 2pm to 5:30pm on Sundays due to morning services. Last admission is at 5pm, and the basilica itself closes at 5:20pm. On designated free-entry days, the complex opens at 2pm and last admission is at 4:30pm. The complex closes on Christmas Day. Always check the official schedule before visiting, as hours can shift around holidays.
   - q: How do I get to Santa Croce from the train station?
@@ -98,7 +98,7 @@ Santa Croce sits at Piazza di Santa Croce, 16, on the eastern edge of the histor
 
 ## When to go
 
-The complex opens at 9:30am Monday to Saturday and at 2pm on Sundays, and closes at 5:30pm. Last admission is at 5pm. Typical foot-traffic patterns show the calmest window is 9:30am–11am on weekdays and Saturdays. Arrive right at the opening bell and you'll have long stretches of the nave and the Pazzi Chapel nearly to yourself. On Sundays the basilica opens at 2pm, and even the first half hour can be busy.
+The complex opens at 9:30am Monday to Saturday and at 2pm on Sundays, and closes at 5:30pm. Last admission is at 5pm. The calmest time is usually 9:30am–11am on weekdays and Saturdays. Arrive right at the opening bell and you'll have long stretches of the nave and the Pazzi Chapel nearly to yourself. On Sundays the basilica opens at 2pm, and even the first half hour can be busy.
 
 Weekend afternoons, especially from 1pm to 5pm on Saturdays and from 2pm to 5pm on Sundays, are the peak crush. If a Sunday visit is your only option, go as close to the 2pm opening as you can.
 

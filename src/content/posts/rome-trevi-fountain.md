@@ -57,7 +57,7 @@ faq:
   - q: Is there an entrance fee for Trevi Fountain?
     a: You can view the fountain from the piazza for free, but most non-residents need a ticket to reach the basin. Buy one online or by card at the entrance. If you're claiming an exemption, bring proof of eligibility, including ID if you live in Rome or its metropolitan area.
   - q: What's the quietest time to visit?
-    a: Between 9am and 11am, on both weekdays and weekends, based on typical foot-traffic. You'll get real space at the railing rather than a wall of phones.
+    a: Between 9am and 11am, on both weekdays and weekends. You'll get real space at the railing rather than a wall of phones.
   - q: How do I get there by metro?
     a: Take Line A to Barberini station, then walk about 10 minutes downhill, or use Spanish Steps station (also Line A) and walk through the shopping streets.
   - q: How long should I spend at the fountain?

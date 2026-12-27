@@ -95,7 +95,7 @@ Downstairs, look for whole reef fish such as irabucha and unusual pork cuts incl
 
 ## When to go
 
-The market opens 8am to 10pm on trading days. Shop hours vary. Last orders are 7:45pm for cooking eligible downstairs purchases and 8pm for restaurant dishes. Crowd patterns show weekends busiest from 11am to 8pm, so arrive before 11am to shop stalls without queuing. Weekday mornings are generally quieter than lunchtime and late afternoon. Evenings after 8pm thin out as stall owners start packing perishables.
+The market opens 8am to 10pm on trading days. Shop hours vary. Last orders are 7:45pm for cooking eligible downstairs purchases and 8pm for restaurant dishes. Weekends are busiest from 11am to 8pm, so arrive before 11am to shop stalls without queuing. Weekday mornings are generally quieter than lunchtime and late afternoon. Evenings after 8pm thin out as stall owners start packing perishables.
 
 This is a well-known stop on Naha itineraries, not an undiscovered spot, so tour groups and cruise-ship visitors do pass through midday. Plan around the 11am–8pm weekend crush rather than expecting to have it to yourself.
 

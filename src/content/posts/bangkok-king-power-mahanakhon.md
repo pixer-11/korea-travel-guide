@@ -94,7 +94,7 @@ It's a genuine test of nerve, and some people refuse to step on it at all. You m
 
 ## When to go
 
-Sunset is the obvious draw. The deck lets you watch Bangkok flip from hazy daytime gold to a grid of neon and headlights, the river turning from brown to black and catching the reflected light of the bridges. That said, the crowd data backs up what regulars already suspect: this is a busy attraction throughout the day, with the heaviest crush on weekends between 5pm and 7pm, exactly when everyone else has the same sunset idea.
+Sunset is the obvious draw. The deck lets you watch Bangkok flip from hazy daytime gold to a grid of neon and headlights, the river turning from brown to black and catching the reflected light of the bridges. That said, this is a busy attraction throughout the day, with the heaviest crush on weekends between 5pm and 7pm, exactly when everyone else has the same sunset idea.
 
 If you want the glass floor to yourself for a few extra seconds and shorter waits at the lifts, aim for a weekday or come near opening or later in the evening. After 8pm the deck settles down and you can enjoy the city lights without fighting for a spot at the railing.
 

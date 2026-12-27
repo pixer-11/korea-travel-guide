@@ -66,7 +66,7 @@ faq:
   - q: When is the quietest time to visit the Kurpfälzisches Museum?
     a: Weekends are busiest from 11am to 6pm, so on a Saturday or Sunday arrive at the 10am opening. A weekday visit, Tuesday to Friday, avoids the weekend peak altogether.
   - q: Is the Kurpfälzisches Museum open on Mondays?
-    a: Not at the moment. It is closed on Monday and opens 10am to 6pm Tuesday to Sunday. Museum hours change during the year and on holidays, so check the official website first.
+    a: No. It is closed on Mondays and opens 10am to 6pm Tuesday to Sunday. Museum hours change during the year and on holidays, so check the official website first.
   - q: How do I get to the Kurpfälzisches Museum?
     a: It is at Hauptstraße 97 in Heidelberg-Altstadt. Take a tram or bus to Bismarckplatz, then walk about 10 minutes east along the pedestrian Hauptstraße.
   - q: How long should I spend there?

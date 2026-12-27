@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-central-market
-srcHash: '15bc65fd13cf'
+srcHash: '39c3aa16a7ec'
 title: 'Mercado Central: Guía de Viaje de Phnom Penh (4,4★)'
 description: 'El Mercado Central (Phsar Thmei) se encuentra en el centro de Phnom Penh, en la calle 51, a cinco minutos a pie del centro comercial Sorya, y su momento más tranquilo es entre las 7 y las 9 de la mañana, cualquier día de la semana. 4,4★ (911 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Central (Phsar Thmei) se encuentra en el centro de Phnom Penh, en la calle 51, a cinco minutos a pie del centro comercial Sorya, y su momento más tranquilo es entre las 7 y las 9 de la mañana, cualquier día de la semana. Los fines de semana la afluencia crece rápido entre las 10 de la mañana y las 4 de la tarde, así que si quiere ver la cúpula art déco y los puestos de joyería sin codearse con la multitud, conviene llegar apenas abre. El mercado abre todos los días de 7am a 5pm, y los habitantes locales todavía lo llaman Phsar Thmei, el "Mercado Nuevo".
@@ -45,7 +45,7 @@ Conviene ir antes de las 9am si se quiere conseguir asiento sin esperar, y calcu
 
 ## La franja tranquila que realmente usan locales y vendedores
 
-El patrón de afluencia en este lugar es constante: el tramo más tranquilo va de 7am a 9am, tanto entre semana como los fines de semana, justo después de que abren las puertas. Los fines de semana en particular, conviene evitar llegar entre las 10am y las 4pm, cuando los grupos de turistas y las multitudes de compradores llenan los pasillos y la zona de la cúpula se convierte en un cuello de botella.
+El tramo más tranquilo va de 7am a 9am, tanto entre semana como los fines de semana, justo después de que abren las puertas. Los fines de semana en particular, conviene evitar llegar entre las 10am y las 4pm, cuando los grupos de turistas y las multitudes de compradores llenan los pasillos y la zona de la cúpula se convierte en un cuello de botella.
 
 Que pase desapercibido no significa que esté vacío, pero el Mercado Central todavía no ha sido absorbido por el turismo masivo que ha transformado otros lugares de Phnom Penh, y en las primeras horas de la mañana sigue sintiéndose, ante todo, como un mercado de trabajo y solo después como una atracción. Los vendedores están armando su mercadería, barriendo el frente de sus puestos, y los mostradores de oro bajo la cúpula todavía están cerrados o apenas iluminados. Si le interesa fotografiar la cúpula sin gente de por medio, este es el momento.
 

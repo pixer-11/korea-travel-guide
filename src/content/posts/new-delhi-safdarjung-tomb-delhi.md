@@ -90,7 +90,7 @@ It's also an easy add-on if you're already near Lodhi Garden or Humayun's Tomb. 
 
 ## When to go
 
-The complex normally opens daily from sunrise to sunset. For the India Biennale, from 4 December 2026 through 21 March 2027, visiting hours are 7am to 9pm. Crowd data shows weekdays between 9am and 11am are the calmest window, and weekends stay relatively quiet until noon too.
+The complex normally opens daily from sunrise to sunset. For the India Biennale, from 4 December 2026 through 21 March 2027, visiting hours are 7am to 9pm. Weekdays between 9am and 11am are usually the calmest, and weekends stay fairly quiet until noon too.
 
 Avoid weekend afternoons, especially after 4pm, when local visitors and families arrive in numbers and the garden paths and platform get noticeably busier. Cooler months (October through March) are the more comfortable season generally, since Delhi's summer sun makes the shadeless central lawn tough going by midday.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: langkawi-langkawi-sky-bridge
-srcHash: '8bf586219d19'
+srcHash: 'a9c1df1b5d3a'
 title: 'Puente Sky Bridge de Langkawi: Guía de viaje (4.6★)'
 description: 'El Sky Bridge de Langkawi es un puente colgante curvo de 125 metros en la cima del Gunung Mat Cincang, al que se llega en el teleférico SkyCab desde Oriental Village. 4.6★ (20.877 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Sky Bridge de Langkawi es un puente colgante curvo de 125 metros situado en la cima del Gunung Mat Cincang, al que se accede mediante el teleférico SkyCab desde Oriental Village. Abre todos los días de 9:30 a 18:00; conviene ir justo a la apertura o durante la última hora (17:00-18:00) para evitar las multitudes, ya que entre las 11:00 y las 16:00 los fines de semana se llena mucho. Conviene reservar medio día, contando las colas del teleférico.
@@ -55,7 +55,7 @@ Si es posible, hay que evitar por completo el mediodía de los fines de semana, 
 Se trata de una atracción muy visitada y con entrada de pago, no de un lugar secreto, así que la clave está en elegir bien el momento, no en buscar secretos.
 
 - **Reserva con antelación**: compra las entradas del teleférico en línea siempre que sea posible; en las horas punta, las colas sin reserva previa pueden superar la hora de espera.
-- **Ve temprano o al final del día**: según los datos de afluencia, la apertura a las 9:30 o la franja de 17:00 a 18:00 son sistemáticamente las más tranquilas; los fines de semana, lo peor es entre las 11:00 y las 16:00.
+- **Ve temprano o al final del día**: la apertura a las 9:30 y la franja de 17:00 a 18:00 son los momentos más tranquilos; los fines de semana, lo peor es entre las 11:00 y las 16:00.
 - **Paga con tarjeta o en efectivo** en la taquilla; se aceptan ambas formas de pago, aunque llevar efectivo agiliza las compras pequeñas en las cafeterías de la estación base.
 - **Vístete con ropa ligera pero lleva una capa de abrigo**: en la cima hace notablemente más fresco y hay más viento que en la costa.
 - **Consulta antes el pronóstico del tiempo**: el SkyCab a veces suspende el servicio por vientos fuertes o tormentas, algo habitual por la tarde durante los meses de monzón (aproximadamente de abril a octubre).

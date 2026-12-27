@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mumbai-fashion-street
-srcHash: 'de6728f201af'
+srcHash: '7f5afcec2501'
 title: 'Fashion Street: Guía de viaje de Bombay (Mumbai) (4.0★)'
-description: 'Fashion Street, en Churchgate, Bombay (Mumbai), es la hilera de puestos callejeros situada frente al Bombay Gymkhana, en New Marine Lines, abierta todos los días de 10:00 a 22:00. 4.0★ (43.292 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Fashion Street, en Churchgate, Bombay (Mumbai), es la hilera de puestos callejeros situada frente al Bombay Gymkhana, en New Marine Lines, abierta todos los días de 10:00 a 22:00. Cuenta con más de 43.000 reseñas y siempre está concurrida, así que conviene ir entre semana por la mañana, de 10:00 a 13:00, si se quiere tener espacio para curiosear con calma. Evite las tardes de fin de semana después de las 14:00, cuando el lugar está a rebosar hasta el cierre.
+description: 'Fashion Street, en Churchgate, Bombay (Mumbai), es la hilera de puestos callejeros situada frente al Bombay Gymkhana, en MG Road, abierta todos los días de 10:00 a 22:00. 4.0★ (43.292 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Fashion Street, en Churchgate, Bombay (Mumbai), es la hilera de puestos callejeros situada frente al Bombay Gymkhana, en MG Road, abierta todos los días de 10:00 a 22:00. Cuenta con más de 43.000 reseñas y siempre está concurrida, así que conviene ir entre semana por la mañana, de 10:00 a 13:00, si se quiere tener espacio para curiosear con calma. Evite las tardes de fin de semana después de las 14:00, cuando el lugar está a rebosar hasta el cierre.
 faq:
   - q: ¿Cómo se llega a Fashion Street en Bombay?
-    a: Caminando cinco minutos desde la estación de Churchgate (línea Western) o diez minutos desde CST (línea Central). Se encuentra en Mahapalika Marg, frente al Bombay Gymkhana.
+    a: Caminando cinco minutos desde la estación de Churchgate (línea Western) o diez minutos desde CST (línea Central). Se encuentra en Mahatma Gandhi Road (MG Road), frente al Bombay Gymkhana.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Las mañanas entre semana, de 10:00 a 13:00, son las más tranquilas, seguidas de cerca por las mañanas de fin de semana antes del mediodía. Conviene evitar el fin de semana de 14:00 a 21:00, la franja de mayor afluencia.
   - q: ¿Qué se vende en Fashion Street?
@@ -20,14 +20,14 @@ faq:
 
 ## Qué es realmente Fashion Street
 
-Se trata de una hilera de unos 400 puestos cubiertos por idénticas lonas verdes, que se extiende a lo largo de Mahapalika Marg entre Churchgate y CST. Su nombre oficial es Mahatma Jyotiba Phule Market, aunque nadie lo llama así. En los puestos se vende ropa de excedentes y rechazos de exportación —vaqueros, camisetas, kurtas, bolsos—, es decir, el sobrante y los descartes de fábricas textiles que confeccionan para marcas extranjeras. Las tallas son poco uniformes, ya que los lotes varían de un puesto a otro.
+Se trata de una hilera de unos 400 puestos cubiertos por idénticas lonas verdes, que se extiende a lo largo de MG Road entre Churchgate y CST. En los puestos se vende ropa de excedentes y rechazos de exportación —vaqueros, camisetas, kurtas, bolsos—, es decir, el sobrante y los descartes de fábricas textiles que confeccionan para marcas extranjeras. Las tallas son poco uniformes, ya que los lotes varían de un puesto a otro.
 
 ## Cómo llegar y ubicarse
 
-La estación de Churchgate (terminal de Western Railway) queda a cinco minutos a pie; CST, en la dirección contraria, a diez minutos. El mercado discurre frente al Bombay Gymkhana y al St. Xavier's College, por la acera que da al Cross Maidan. No hay una entrada única: basta con empezar a caminar por la hilera, ya que los puestos se suceden sin interrupción a lo largo de casi un kilómetro.
+La estación de Churchgate (terminal de Western Railway) queda a cinco minutos a pie; CST, en la dirección contraria, a diez minutos. El mercado discurre por la acera del Cross Maidan, con el Bombay Gymkhana y el Azad Maidan al otro lado de la calle. No hay una entrada única: basta con empezar a caminar por la hilera, ya que los puestos se suceden sin interrupción a lo largo de varios cientos de metros.
 
 - Estaciones más cercanas: Churchgate (línea Western) o CST (línea Central)
-- Punto de referencia: Bombay Gymkhana, lado de New Marine Lines
+- Punto de referencia: Bombay Gymkhana, al otro lado de la calle
 - Mejor tramo según lo que se busque: la ropa predomina en el extremo cercano a CST, mientras que los bolsos y cinturones se concentran cerca de Churchgate
 
 ## El regateo y el ritmo de los puestos

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-klcc-park
-srcHash: '87795f46f127'
+srcHash: 'b345dc2a8cdb'
 title: 'Parque KLCC: Guía de viaje de Kuala Lumpur (4,7★)'
 description: 'El Parque KLCC es la zona verde de 20 hectáreas a los pies de las Torres Petronas, abierta todos los días de 6:00 a 22:00, famosa por sus espectáculos coreografiados de fuentes y las vistas del Lake Symphony hacia las torres. 4,7★ (64.557 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque KLCC es la zona verde de 20 hectáreas a los pies de las Torres Petronas, abierta todos los días de 6:00 a 22:00, famosa por sus espectáculos coreografiados de fuentes y las vistas del Lake Symphony hacia las torres. Conviene ir entre las 7:00 y las 9:00-10:00 si se quieren los senderos y el parque infantil sin gente; los fines de semana, a partir de las 17:00, se llena rápido de fotógrafos que persiguen el atardecer sobre el perfil urbano. Lleve agua, use sandalias para la piscina infantil y calcule una hora para recorrer el circuito y ver un espectáculo de fuentes.
@@ -54,7 +54,7 @@ Si no le gustan las aglomeraciones, evite las tardes-noches de fin de semana ent
 
 ## Cómo visitarlo como un local
 
-El Parque KLCC recibe muchísimas visitas, así que el truco no está en encontrar una entrada secreta, sino en ajustar el horario de la visita según los datos de afluencia. Quienes madrugan prácticamente tienen el parque para ellos solos; si le importa hacer fotos sin un centenar de desconocidos en el encuadre, venga antes de las 9:00.
+El Parque KLCC recibe muchísimas visitas, así que el truco no está en encontrar una entrada secreta, sino en elegir bien la hora. Quienes madrugan prácticamente tienen el parque para ellos solos; si le importa hacer fotos sin un centenar de desconocidos en el encuadre, venga antes de las 9:00.
 
 La entrada es gratuita y no hay taquilla ni torniquete, así que no hay más cola que hacer que la de conseguir buena visibilidad a la hora de la fuente. Los locales se toman muy en serio la pista de correr en las primeras horas del día, así que, si va a pasear en lugar de hacer ejercicio, mantenga el sendero exterior.
 

@@ -107,7 +107,7 @@ That history is easy to miss if you just snap a photo and move on. Look at the b
 
 ## When to go
 
-Chor Minor is open every day from 8am to 8pm, so there's no risk of arriving to a locked gate. Crowd data shows the quietest window is 8am to 10am, on both weekdays and weekends, before the tour buses reach this side of the old town.
+Chor Minor is open every day from 8am to 8pm, so there's no risk of arriving to a locked gate. The quietest time is usually 8am to 10am, on both weekdays and weekends, before the tour buses reach this side of the old town.
 
 Midday brings the heaviest foot traffic, especially in the warmer months when Bukhara's heat pushes visitors toward shaded, central attractions like this one. Early morning light also does the tilework more favors than the flat glare of noon.
 

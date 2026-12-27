@@ -97,7 +97,7 @@ None of this is undiscovered. With over 80,000 reviews, Bayside is one of the mo
 
 ## When to go
 
-The complex opens from 10am to 10pm Monday to Thursday, from 10am to 11pm on Friday and Saturday, and from 11am to 9pm on Sunday. Crowd patterns are consistent: weekdays stay fairly steady from opening until close, while weekends get noticeably busier from 1pm onward.
+The complex opens from 10am to 10pm Monday to Thursday, from 10am to 11pm on Friday and Saturday, and from 11am to 9pm on Sunday. Weekdays stay fairly steady from opening until close, while weekends get noticeably busier from 1pm onward.
 
 If you want the docks and walkways without shoulder-to-shoulder foot traffic, arrive right at 10am on a weekday. Sunday's shorter 11am–9pm schedule also tends to feel calmer than the Friday and Saturday night crowds.
 

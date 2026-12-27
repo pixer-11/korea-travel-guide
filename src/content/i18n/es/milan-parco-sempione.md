@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-parco-sempione
-srcHash: 'e41b3d83a889'
+srcHash: 'fc971cecce3b'
 title: 'Parco Sempione: guía de viaje de Milán (4,6★)'
 description: 'El Parco Sempione se extiende detrás del Castillo Sforzesco, en pleno centro de Milán, y abre todos los días a partir de las 6:00, con entrada gratuita. 4,6★ (86.880 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parco Sempione se extiende detrás del Castillo Sforzesco, en pleno centro de Milán, y abre todos los días a partir de las 6:00, con entrada gratuita. De abril a septiembre cierra a medianoche y de octubre a marzo, a las 22:00. Es el parque más grande y más visitado de la ciudad, por lo que los fines de semana entre las 11:00 y las 21:00 se llena rápidamente; conviene ir antes de las 11:00 o después de las 21:00 para encontrar espacio libre en el césped. Calcule entre 1 y 2 horas para un recorrido que pase por el Arco della Pace y la Torre Branca.
@@ -36,7 +36,7 @@ Caminos pavimentados recorren todo el parque en bucle, así que dar la vuelta co
 
 ## Cuándo ir
 
-El parque abre todos los días de 6:00 a medianoche de abril a septiembre y de 6:00 a 22:00 de octubre a marzo, lo que deja tiempo de sobra tanto para salir a correr a primera hora como para pasear hasta bien entrada la noche. Aquí los patrones de afluencia son marcados: los fines de semana, entre las 11:00 y las 21:00, se concentra el mayor tránsito de gente, con familias, grupos turísticos que llegan desde el castillo y grupos de pícnic que ocupan el césped cerca del lago.
+El parque abre todos los días de 6:00 a medianoche de abril a septiembre y de 6:00 a 22:00 de octubre a marzo, lo que deja tiempo de sobra tanto para salir a correr a primera hora como para pasear hasta bien entrada la noche. Los fines de semana, entre las 11:00 y las 21:00, es cuando hay más gente, con familias, grupos turísticos que llegan desde el castillo y grupos de pícnic que ocupan el césped cerca del lago.
 
 Tanto en días laborables como en fines de semana, las mañanas de 7:00 a 9:00 son notablemente más tranquilas, y esa calma vuelve a las 21:00 y se mantiene hasta que se cierran las puertas. Si se busca disfrutar del lago y del césped sin aglomeraciones, conviene llegar antes de las 11:00 o volver después de las 21:00, cuando los senderos iluminados quedan casi vacíos.
 

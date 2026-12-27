@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-trevi-fountain
-srcHash: '0eaea48b0c94'
+srcHash: 'e5fc51126c4f'
 title: 'Fontana de Trevi: Guía de viaje de Roma (4.7★)'
 description: 'Puedes ver la Fontana de Trevi gratis a cualquier hora desde la plaza, en el centro de Roma, pero conviene ir entre las 9:00 y las 11:00 para apreciar de verdad el trabajo en piedra de estilo rococó en lugar de la parte de atrás de mil teléfonos. 4.7★ (536,334 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Puedes ver la Fontana de Trevi gratis a cualquier hora desde la plaza, en el centro de Roma, pero conviene ir entre las 9:00 y las 11:00 para apreciar de verdad el trabajo en piedra de estilo rococó en lugar de la parte de atrás de mil teléfonos. Es una parada de 15 minutos para la clásica foto con la moneda, o de una hora si te entretienes con un helado y las calles de alrededor. Para lanzar la moneda desde el borde de la piscina necesitas una entrada, salvo que vivas en Roma. Ten en cuenta que los lunes y viernes la zona de la piscina suele abrir a las 11:30, así que, si quieres ir temprano esos dos días, tendrás que llegar justo a esa hora de apertura más tardía.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Hay que pagar entrada para la Fontana de Trevi?
     a: Puedes ver la fontana gratis desde la plaza, pero la mayoría de los no residentes necesitan una entrada para llegar al borde de la piscina. Cómprala en línea o paga con tarjeta en el acceso. Si solicitas una exención, lleva la documentación que acredite que tienes derecho a ella, incluido un documento de identidad si vives en Roma o en su área metropolitana.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: 'Entre las 9:00 y las 11:00, tanto en días de semana como en fin de semana, según la afluencia habitual de visitantes: tendrás espacio real junto a la baranda en lugar de una pared de teléfonos.'
+    a: 'Entre las 9:00 y las 11:00, tanto en días de semana como en fin de semana: tendrás espacio real junto a la baranda en lugar de una pared de teléfonos.'
   - q: ¿Cómo llego en metro?
     a: Toma la Línea A hasta la estación Barberini y camina unos 10 minutos cuesta abajo, o usa la estación Spanish Steps (también Línea A) y camina por las calles comerciales.
   - q: ¿Cuánto tiempo debería dedicarle a la fontana?

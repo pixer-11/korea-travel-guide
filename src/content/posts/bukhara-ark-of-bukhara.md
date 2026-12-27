@@ -62,7 +62,7 @@ faq:
   - q: What are the opening hours?
     a: It's open daily from 9am to 6pm. Hours can shift around local holidays, so confirm locally if visiting during a festival period.
   - q: When is the quietest time to visit?
-    a: Between 9am and 10am, on both weekdays and weekends, based on typical foot-traffic patterns. Try to avoid 5pm–6pm on weekends, when it's busiest before closing.
+    a: Between 9am and 10am, on both weekdays and weekends. Try to avoid 5pm–6pm on weekends, when it's busiest before closing.
   - q: How do I get to the Ark from Bukhara's old town?
     a: It's a 15–20 minute walk from Lyabi-Hauz and the covered bazaars along Afrosiab Street. Taxis and ride-hail apps also know it as "Ark Fortress" or "Ark qal'asi."
   - q: What else is nearby?

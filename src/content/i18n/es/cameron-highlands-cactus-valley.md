@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cameron-highlands-cactus-valley
-srcHash: '42507d26c317'
+srcHash: 'ba370b443434'
 title: 'Cactus Valley: Guía de viaje de Cameron Highlands (4.0★)'
 description: Cactus Valley es un jardín escalonado en la ladera de una colina en Brinchang, repleto de cactus, fucsias y puestos de fruta, abierto todos los días de 8:00 a 18:00. 4.0★ (1,356 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: Cactus Valley es un jardín escalonado en la ladera de una colina en Brinchang, repleto de cactus, fucsias y puestos de fruta, abierto todos los días de 8:00 a 18:00. Ve justo a la apertura (es más tranquilo de 8:00 a 10:00 tanto entre semana como los fines de semana) y evita la avalancha de 11:00 a 17:00 los fines de semana. Calcula una hora, usa calzado con buen agarre para las pendientes y lleva efectivo para los puestos de fruta.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario de apertura de Cactus Valley?
     a: Está abierto todos los días de 8:00 AM a 6:00 PM, los siete días de la semana.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
-    a: 'Entre las 8am y las 10am, tanto entre semana como los fines de semana: los datos de afluencia muestran que esta es la franja consistentemente más tranquila.'
+    a: 'Entre las 8am y las 10am, tanto entre semana como los fines de semana: suele ser la franja más tranquila.'
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Entre 45 minutos y una hora es suficiente para recorrer las terrazas y curiosear en los puestos, a menos que te entretengas comprando plantas.
   - q: ¿Cómo se llega a Cactus Valley?
@@ -45,7 +45,7 @@ Los puestos de fresas y maracuyá combinan bien con la temática de los cactus: 
 
 ## Cuándo ir
 
-El jardín abre todos los días de 8am a 6pm, dándote una ventana de todo el día. Los datos de afluencia muestran que está más tranquilo entre las 8am y las 10am, tanto entre semana como los fines de semana. Esa es tu mejor oportunidad para fotos sin otros visitantes en el cuadro.
+El jardín abre todos los días de 8am a 6pm, dándote una ventana de todo el día. Está más tranquilo entre las 8am y las 10am, tanto entre semana como los fines de semana. Esa es tu mejor oportunidad para fotos sin otros visitantes en el cuadro.
 
 Los fines de semana se llena de 11am a 5pm, cuando los autobuses de turistas y excursionistas de un día desde Kuala Lumpur abarrotan las terrazas. Si solo puedes visitar un sábado o domingo, llegar justo a la apertura es la jugada.
 

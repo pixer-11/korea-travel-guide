@@ -123,7 +123,7 @@ Go before 9am if you want a seat without waiting, and expect to eat for the equi
 
 ## The quiet window locals and vendors actually use
 
-Crowd patterns here are consistent: the calmest stretch is 7am to 9am, on both weekdays and weekends, right after the gates open. On weekends specifically, avoid arriving between 10am and 4pm, when tour groups and shopping crowds fill the aisles and the dome area turns into a bottleneck.
+The calmest stretch is 7am to 9am, on both weekdays and weekends, right after the gates open. On weekends specifically, avoid arriving between 10am and 4pm, when tour groups and shopping crowds fill the aisles and the dome area turns into a bottleneck.
 
 Under-the-radar doesn't mean empty, but Central Market hasn't been swallowed by the mass tourism that's reshaped some of Phnom Penh's other sights, and the early morning hours here still feel like a working market first, an attraction second. Vendors are setting up stock, sweeping their stall fronts, and the gold counters under the dome are still shuttered or half-lit. If photography of the dome without crowds in frame matters to you, this is the window.
 

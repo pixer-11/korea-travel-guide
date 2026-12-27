@@ -14,7 +14,7 @@
 // The guide stays published (events publish photoless by policy; the card
 // shows the brand plate). The patrol may fill it again — with another photo.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { readFrontmatter, editFrontmatter, DELETE } from './lib/frontmatter-edit.mjs';
+import { readFrontmatter, withoutHero } from './lib/frontmatter-edit.mjs';
 import { recordHeroVerdict } from './lib/vision-check.mjs';
 
 const slugs = (process.argv[2] || '').split(',').map((s) => s.trim()).filter(Boolean);
@@ -33,7 +33,7 @@ for (const slug of slugs) {
   const url = readFrontmatter(raw)?.heroImage?.url;
   if (!url) { console.log(`· ${slug}: no hero to reject`); continue; }
   await recordHeroVerdict(slug, url, 'MISMATCH', `hand-reviewed: ${reason}`.slice(0, 200));
-  writeFileSync(path, editFrontmatter(raw, { heroImage: DELETE }));
+  writeFileSync(path, withoutHero(raw));
   if (proof[slug]?.url === url) delete proof[slug];
   if (reviewed[slug] === url) delete reviewed[slug];
   console.log(`✓ ${slug}: hero removed and recorded as rejected — ${decodeURIComponent(url.split('/').pop())}`);

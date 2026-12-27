@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wan-chai-kelly-and-walsh
-srcHash: '6542e847bda8'
+srcHash: '872a1a9cbcf0'
 title: 别发书店（Kelly and Walsh）：湾仔旅行指南
 description: 别发书店（Kelly and Walsh）是一家独立英文书店，位于香港岛湾仔一侧金钟的太古广场（Pacific Place）商场内，地址为金钟道88号216号铺。
 quickAnswer: 别发书店（Kelly and Walsh）是一家独立英文书店，坐落在香港岛湾仔一侧的金钟，具体位置是太古广场（Pacific Place）商场内的金钟道88号216号铺。店里主营专业书籍、英文图书和畅销书，每天营业，时间为上午11点至晚上7点半。人流预测显示，周末上午11点至晚上7点客流量都很大，条件允许的话最好挑工作日前往。

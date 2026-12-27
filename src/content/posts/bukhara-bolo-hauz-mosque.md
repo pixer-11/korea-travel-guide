@@ -97,7 +97,7 @@ Bolo Hauz sits right by the Ark fortress on Bukhara's western side, an easy 15-2
 
 The mosque's hours run long, 4:30am to 9:30pm most days, with a later 10am start on Mondays. That width matters: it means you can fold a visit around the Ark without rushing.
 
-Crowd patterns here run light overall, since Bolo Hauz doesn't pull the tour-bus numbers that hit the Ark or Poi Kalyan complex next door. For the quietest look at the columns, aim for early morning from Tuesday to Sunday, well before the tour groups from the Ark and Poi Kalyan start moving through.
+It's rarely crowded here, since Bolo Hauz doesn't pull in the tour buses that stop at the Ark or the Poi Kalyan complex. For the quietest look at the columns, aim for early morning from Tuesday to Sunday, well before the tour groups from the Ark and Poi Kalyan start moving through.
 
 ## How to visit like a local
 

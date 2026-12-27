@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wan-chai-kelly-and-walsh
-srcHash: '6542e847bda8'
+srcHash: '872a1a9cbcf0'
 title: 'Kelly and Walsh: guía de viaje de Wan Chai'
 description: Kelly and Walsh es una librería independiente de libros en inglés situada en el centro comercial Pacific Place, en el Shop 216 de 88 Queensway. Se encuentra en Admiralty, en la zona de Wan Chai de la isla de Hong Kong.
 quickAnswer: En el centro comercial Pacific Place de Admiralty, junto a Wan Chai, en la isla de Hong Kong, se encuentra Kelly and Walsh. Esta librería independiente de libros en inglés ocupa el Shop 216 de 88 Queensway. Su fondo reúne títulos especializados, libros en inglés y superventas. Abre todos los días de la semana de 11am a 7:30pm. Si puede, vaya entre semana, porque según la previsión de afluencia los fines de semana hay mucha gente de 11am a 7pm.

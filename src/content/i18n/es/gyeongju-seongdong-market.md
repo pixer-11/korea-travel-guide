@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario del mercado Seongdong?
     a: Abre todos los días de la semana, de 5:00 a 19:00, sin días de cierre indicados.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Según los datos de afluencia, el mercado está más tranquilo entre las 7:00 y las 9:00 y entre las 18:00 y las 19:00, tanto entre semana como en fin de semana. Para recorrerlo con más comodidad, lo ideal es ir un día laborable por la mañana, entre las 7:00 y las 9:00.
+    a: El mercado está más tranquilo entre las 7:00 y las 9:00 y entre las 18:00 y las 19:00, tanto entre semana como en fin de semana. Para recorrerlo con más comodidad, lo ideal es ir un día laborable por la mañana, entre las 7:00 y las 9:00.
   - q: ¿Cuándo conviene evitar la visita?
     a: Las tardes de fin de semana entre las 10:00 y las 18:00 son el tramo de mayor actividad, cuando coinciden compradores locales y visitantes; conviene evitarlas si buscas moverte con holgura.
   - q: ¿Cómo llegar al mercado Seongdong sin coche?

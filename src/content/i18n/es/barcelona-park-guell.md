@@ -9,7 +9,7 @@ faq:
   - q: ¿Hace falta entrada para visitar el Park Güell?
     a: Para visitar el parque, incluidos los senderos boscosos y la Zona Monumental —la terraza de mosaico, la fuente del dragón y la sala hipóstila—, hay que comprar por internet una entrada con hora reservada de antemano. Suele agotarse, sobre todo en temporada alta.
   - q: ¿A qué hora conviene ir para evitar las aglomeraciones?
-    a: Los datos de afluencia muestran que los fines de semana el momento de mayor afluencia es entre las 11:00 y las 15:00, así que lo mejor es reservar el primer turno de entrada. Entre semana, en cambio, la afluencia se mantiene bastante estable durante todo el día.
+    a: Los fines de semana el momento de mayor afluencia es entre las 11:00 y las 15:00, así que lo mejor es reservar el primer turno de entrada. Entre semana, en cambio, la afluencia se mantiene bastante estable durante todo el día.
   - q: ¿Cómo se llega al Park Güell en metro?
     a: Hay que tomar la Línea 3 (verde) hasta la estación de Lesseps o Vallcarca y luego caminar entre 15 y 20 minutos cuesta arriba; en Vallcarca hay escaleras mecánicas al aire libre que ayudan con la subida. Al parque en sí no entra ningún vehículo.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
@@ -40,7 +40,7 @@ Si vas a recorrer tanto la Zona Monumental como el resto del parque, calcula ent
 
 ## Cuándo ir
 
-El horario varía algo según la temporada, así que conviene comprobar los horarios vigentes antes de ir. Los datos de afluencia del recinto muestran que los fines de semana el pico se concentra entre las 11:00 y las 15:00, la franja que conviene evitar si es posible. En fin de semana, el momento más tranquilo es justo al abrir, antes de que lleguen los autobuses de turistas.
+El horario varía algo según la temporada, así que conviene comprobar los horarios vigentes antes de ir. Los fines de semana el pico se concentra entre las 11:00 y las 15:00, la franja que conviene evitar si es posible. En fin de semana, el momento más tranquilo es justo al abrir, antes de que lleguen los autobuses de turistas.
 
 Entre semana, en cambio, la afluencia se mantiene bastante pareja durante todo el día, por lo que una visita entre semana, a casi cualquier hora, es la opción más cómoda si el horario lo permite.
 

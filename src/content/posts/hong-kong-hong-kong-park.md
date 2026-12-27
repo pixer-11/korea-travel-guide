@@ -115,7 +115,7 @@ Other pieces worth finding:
 
 The park is open every day from 6am to 11pm, so there's plenty of time to fit in a visit. Early morning is when you'll see tai chi groups and joggers using the paths before the heat sets in.
 
-Crowd patterns here are steady rather than spiky. Weekday mornings and evenings stay quiet, and even weekends run calm outside the 10am–5pm stretch, which is when families, photographers, and tour groups converge on the aviary and waterfall at once.
+The flow of visitors here is steady rather than spiky. Weekday mornings and evenings stay quiet, and even weekends run calm outside the 10am–5pm stretch, which is when families, photographers, and tour groups converge on the aviary and waterfall at once.
 
 If you want the conservatory and aviary mostly to yourself, aim for just after they open at 9am. Both close at 5pm every day.
 

@@ -60,12 +60,12 @@ place:
 tags:
   - shanghai
   - hidden gem
-quickAnswer: People's Park is a genuinely restful green pocket in the middle of People's Square, wedged between the Shanghai Museum, the Shanghai Urban Planning Exhibition Center, and a wall of skyscrapers on Nanjing Xi Lu. Go on foot from People's Square Station (Lines 1, 2, 8) and aim for 7am–9am, when foot traffic is at its lowest and the park still belongs to the tai chi crowd and dog-walkers. Budget 45 minutes to an hour for a loop around the pond and the wooded paths, plus another 30–45 minutes for a coffee at the Barbarossa lakeside cafe.
+quickAnswer: People's Park is a genuinely restful green pocket in the middle of People's Square, wedged between the Shanghai Museum, the Shanghai Urban Planning Exhibition Center, and a wall of skyscrapers on Nanjing Xi Lu. Go on foot from People's Square Station (Lines 1, 2, 8) and aim for 7am–9am, when it's at its emptiest and the park still belongs to the tai chi crowd and dog-walkers. Budget 45 minutes to an hour for a loop around the pond and the wooded paths, plus another 30–45 minutes for a coffee at the Barbarossa lakeside cafe.
 faq:
   - q: How do I get to People's Park?
     a: Take Metro Lines 1, 2, or 8 to People's Square Station. Several exits open directly onto the park. It's also an easy 15–20 minute walk west from the Bund along Nanjing Road.
   - q: What is the quietest time to visit?
-    a: Weekdays between 7am and 8am, or weekends between 7am and 9am, based on typical foot-traffic data. Weekend crowds build steadily and the park stays busy from about 10am until it closes at 10pm.
+    a: Weekdays between 7am and 8am, or weekends between 7am and 9am. Weekend crowds build steadily and the park stays busy from about 10am until it closes at 10pm.
   - q: How much time should I plan for a visit?
     a: About 45 minutes to an hour for a full loop of the pond and wooded paths; add another 30–45 minutes if you stop at the Barbarossa lakeside cafe.
   - q: Is there an entrance fee?
@@ -97,7 +97,7 @@ People's Park sits directly on People's Square, and People's Square Station (Lin
 
 ## When to go
 
-The park is quietest on weekdays between 7am and 8am and on weekends between 7am and 9am. Those early windows are when you'll have the paths and the pond largely to yourself, aside from the regular tai chi groups. On weekends, traffic builds steadily and stays heavy from around 10am until the park closes at 10pm, so if you want the calm version of the park rather than the busy one, come before the day gets going. An hour is enough to see everything; two if you linger over coffee at Barbarossa.
+The park is quietest on weekdays between 7am and 8am and on weekends between 7am and 9am. Those early windows are when you'll have the paths and the pond largely to yourself, aside from the regular tai chi groups. On weekends, the crowds build steadily and it stays busy from around 10am until the park closes at 10pm, so if you want the calm version of the park rather than the busy one, come before the day gets going. An hour is enough to see everything; two if you linger over coffee at Barbarossa.
 
 ## How to visit like a local
 

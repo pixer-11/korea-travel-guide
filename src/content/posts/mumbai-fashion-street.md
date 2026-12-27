@@ -1,9 +1,6 @@
 ---
 title: 'Fashion Street: Mumbai Travel Guide (4.0★)'
-description: >-
-  Fashion Street in Churchgate, Mumbai, is the stretch of roadside stalls
-  opposite Bombay Gymkhana on New Marine Lines, open daily 10am–10pm. 4.0★
-  (43,292 reviews). What visitors say, hours, and tips.
+description: Fashion Street in Churchgate, Mumbai, is the stretch of roadside stalls opposite Bombay Gymkhana on MG Road, open daily 10am–10pm. 4.0★ (43,292 reviews). What visitors say, hours, and tips.
 country: India
 region: Mumbai
 category: hidden-gem
@@ -64,51 +61,33 @@ place:
 tags:
   - mumbai
   - local market
-quickAnswer: >-
-  Fashion Street in Churchgate, Mumbai, is the stretch of roadside stalls
-  opposite Bombay Gymkhana on New Marine Lines, open daily 10am–10pm. It's well
-  over 43,000 reviews strong and always busy, so go weekday mornings between
-  10am and 1pm if you want room to actually browse. Skip weekend afternoons
-  after 2pm, when it's packed solid until closing.
+quickAnswer: Fashion Street in Churchgate, Mumbai, is the stretch of roadside stalls opposite Bombay Gymkhana on MG Road, open daily 10am–10pm. It's well over 43,000 reviews strong and always busy, so go weekday mornings between 10am and 1pm if you want room to actually browse. Skip weekend afternoons after 2pm, when it's packed solid until closing.
 faq:
   - q: How do I get to Fashion Street in Mumbai?
-    a: >-
-      Walk five minutes from Churchgate station (Western Line) or ten minutes
-      from CST (Central Line). It's on Mahapalika Marg, opposite Bombay
-      Gymkhana.
+    a: Walk five minutes from Churchgate station (Western Line) or ten minutes from CST (Central Line). It's on Mahatma Gandhi Road (MG Road), opposite Bombay Gymkhana.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekday mornings between 10am and 1pm are calmest, with weekend mornings
-      before noon a close second. Avoid weekends from 2pm to 9pm, the busiest
-      window.
+    a: Weekday mornings between 10am and 1pm are calmest, with weekend mornings before noon a close second. Avoid weekends from 2pm to 9pm, the busiest window.
   - q: What does Fashion Street sell?
-    a: >-
-      Mostly export-surplus and export-reject clothing: jeans, t-shirts, kurtas,
-      dresses and bags, sold from around 400 open-air stalls under green
-      tarpaulin covers.
+    a: 'Mostly export-surplus and export-reject clothing: jeans, t-shirts, kurtas, dresses and bags, sold from around 400 open-air stalls under green tarpaulin covers.'
   - q: Can I bargain and how do I pay?
-    a: >-
-      Yes, bargaining is expected; counter at roughly half the first quote. Cash
-      is most common, though many stalls now accept UPI QR payments.
+    a: Yes, bargaining is expected; counter at roughly half the first quote. Cash is most common, though many stalls now accept UPI QR payments.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      Oval Maidan and the Kala Ghoda gallery and cafe district are both a short
-      walk away, along with Churchgate's colonial-era railway building.
+    a: Oval Maidan and the Kala Ghoda gallery and cafe district are both a short walk away, along with Churchgate's colonial-era railway building.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## What Fashion Street actually is
 
-This is a line of roughly 400 stalls under identical green tarpaulins, running along Mahapalika Marg between Churchgate and CST. Officially it's Mahatma Jyotiba Phule Market, but nobody calls it that. Stalls sell export-surplus and export-reject clothing: jeans, t-shirts, kurtas, bags, the overflow and rejects from garment factories that stitch for foreign labels. Sizes run inconsistent since batches vary stall to stall.
+This is a line of roughly 400 stalls under identical green tarpaulins, running along MG Road between Churchgate and CST. Stalls sell export-surplus and export-reject clothing: jeans, t-shirts, kurtas, bags, the overflow and rejects from garment factories that stitch for foreign labels. Sizes run inconsistent since batches vary stall to stall.
 
 ## Getting there and getting your bearings
 
-Churchgate station (Western Railway terminus) is a five-minute walk; CST is ten minutes the other direction. The market runs opposite Bombay Gymkhana and St. Xavier's College, along the pavement facing Cross Maidan. There's no single entrance: you just start walking the row and stalls blur into each other for close to a kilometre.
+Churchgate station (Western Railway terminus) is a five-minute walk; CST is ten minutes the other direction. The market runs along the pavement beside Cross Maidan, with Bombay Gymkhana and Azad Maidan across the road. There's no single entrance: you just start walking the row, and one stall blurs into the next for several hundred metres.
 
 - Nearest stations: Churchgate (Western Line) or CST (Central Line)
-- Landmark to aim for: Bombay Gymkhana, New Marine Lines side
+- Landmark to aim for: Bombay Gymkhana, across the road
 - Best stretch for clothing vs. accessories: clothing dominates the CST end, bags and belts cluster nearer Churchgate
 
 ## Bargaining and the rhythm of the stalls

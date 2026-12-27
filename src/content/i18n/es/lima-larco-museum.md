@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-larco-museum
-srcHash: '6d0546ee448e'
+srcHash: '898537d45160'
 title: 'Museo Larco: guía de viaje de Lima (4.8★)'
 description: 'En el distrito limeño de Pueblo Libre, una casona del siglo XVIII alberga el Museo Larco, una de las colecciones privadas de arte precolombino más conocidas del Perú, con su célebre sala de cerámica erótica. 4.8★ (18,055 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el distrito limeño de Pueblo Libre, una casona del siglo XVIII alberga el Museo Larco, una de las colecciones privadas de arte precolombino más conocidas del Perú, con su célebre sala de cerámica erótica. Conviene dedicarle entre 2 y 3 horas. Desde Miraflores, lo práctico es llegar en taxi o con una aplicación de transporte. El horario habitual es de 9:00 a 19:00, con cierres anticipados en algunas fechas de Navidad y Año Nuevo.
@@ -63,7 +63,7 @@ Información práctica:
 
 - **Entradas**: se compran en la taquilla o en la web oficial del museo, donde figura el precio vigente.
 - **Horario**: abre todos los días de 9:00 a 19:00. El 24, 25 y 31 de diciembre y el 1 de enero cierra a las 18:00.
-- **Cuándo ir**: no hay previsión de afluencia que sirva de referencia, pero llegar poco después de la apertura suele permitir adelantarse a los grupos organizados que vienen de Miraflores a media mañana.
+- **Cuándo ir**: llegar poco después de la apertura suele permitir adelantarse a los grupos organizados que vienen de Miraflores a media mañana.
 - **Idioma**: el personal de recepción está acostumbrado a recibir visitantes extranjeros. Aun así, lo cortés es saludar con un «buenos días» en el mostrador.
 
 En el Perú no se acostumbra dar propina a los taxistas. En el museo se puede pagar con tarjeta sin problema.

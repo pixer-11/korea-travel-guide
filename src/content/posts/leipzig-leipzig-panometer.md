@@ -91,7 +91,7 @@ You come in through an exhibition ring on the ground floor. Panels, objects and 
 
 ## Timing your visit and getting in
 
-The crowd pattern is clear. On weekdays it stays quiet from 10am until last admission at 4pm, so a Tuesday or Wednesday morning is the easy choice. On weekends the drum fills between 11am and 4pm, and the tower stairs get crowded. If Saturday or Sunday is your only option, come right at opening, 10am, and get an early stretch to yourself.
+On weekdays it stays quiet from 10am until last admission at 4pm, so a Tuesday or Wednesday morning is the easy choice. On weekends the drum fills between 11am and 4pm, and the tower stairs get crowded. If Saturday or Sunday is your only option, come right at opening, 10am, and get an early stretch to yourself.
 
 The Panometer normally opens daily from 10am to 5pm, with last admission at 4pm. It closes on Christmas Eve and opens from 10am to 3pm on New Year's Eve. Most visitors book online and show the ticket on their phone at the door. Germany still runs on cash more than many countries do, so carry some euros as a fallback.
 

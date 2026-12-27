@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: semey-istanbul-picnik
-srcHash: 'a743ff2f234d'
+srcHash: 'af505dfad917'
 title: ISTANBUL-PICNIK：塞梅伊哪里吃（4.4★）
 description: ISTANBUL-PICNIK是哈萨克斯坦塞梅伊的一家土耳其餐厅，地址为B. Momyshuly St 3，每天早上8点至晚上11点营业，评分4.4★（835条评价）。本文汇总食客评价、营业时间和实用建议。
 quickAnswer: ISTANBUL-PICNIK是哈萨克斯坦塞梅伊的一家土耳其餐厅，位于B. Momyshuly St 3，每天早上8点至晚上11点营业。工作日上午8点到11点客人最少。周末中午12点到晚上9点是高峰，最好避开。

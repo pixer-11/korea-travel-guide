@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-chor-minor-monument
-srcHash: '37e27817d1ae'
+srcHash: '2de20121fa24'
 title: 'Monumento Chor Minor: Guía de viaje de Bujará (4,6★)'
 description: 'Chor Minor es una pequeña portada de cuatro torres escondida en una callejuela residencial, a pocos minutos a pie al este de Lyabi-Hauz, en Bujará. 4,6★ (2.556 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Chor Minor es una pequeña portada de cuatro torres escondida en una callejuela residencial, a pocos minutos a pie al este de Lyabi-Hauz, en Bujará. Abre todos los días de 8:00 a 20:00, la visita apenas lleva de 15 a 20 minutos y el momento más tranquilo es entre las 8:00 y las 10:00, antes de que lleguen los grupos turísticos y los vendedores de recuerdos. Combínala con un paseo por la mahalla circundante para vivir la experiencia completa.
@@ -46,7 +46,7 @@ Esa historia pasa fácilmente desapercibida si uno se limita a hacer una foto y 
 
 ## Cuándo ir
 
-Chor Minor abre todos los días de 8:00 a 20:00, así que no hay riesgo de llegar y encontrar la puerta cerrada. Los datos de afluencia muestran que el tramo más tranquilo es de 8:00 a 10:00, tanto entre semana como los fines de semana, antes de que los autobuses turísticos lleguen a esta parte del casco antiguo.
+Chor Minor abre todos los días de 8:00 a 20:00, así que no hay riesgo de llegar y encontrar la puerta cerrada. El tramo más tranquilo suele ser de 8:00 a 10:00, tanto entre semana como los fines de semana, antes de que los autobuses turísticos lleguen a esta parte del casco antiguo.
 
 El mayor tránsito de visitantes se concentra a mediodía, sobre todo en los meses más cálidos, cuando el calor de Bujará empuja a la gente hacia atracciones céntricas y con sombra como esta. Además, la luz de la mañana temprano favorece mucho más los azulejos que el resplandor plano del mediodía.
 

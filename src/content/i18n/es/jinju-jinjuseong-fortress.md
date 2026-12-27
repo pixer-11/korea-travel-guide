@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jinju-jinjuseong-fortress
-srcHash: '98c0afafad24'
+srcHash: 'e4c6baf7bc80'
 title: 'Fortaleza de Jinjuseong: Guía de viaje de Jinju (4,5★)'
 description: 'La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días de 9:00 a 18:00, sede del Museo Nacional de Jinju, el pabellón Chokseongnu y vistas al río Namgang. 4,5★ (4.185 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días de 9:00 a 18:00, sede del Museo Nacional de Jinju, el pabellón Chokseongnu y vistas al río Namgang. Calcula entre 1,5 y 2 horas, lleva calzado adecuado para caminar sobre la muralla y, si vas un fin de semana, llega justo a las 9:00, ya que el flujo de visitantes aumenta rápidamente después de las 11:00. Entre semana, todo el horario de 9:00 a 18:00 se mantiene tranquilo sin problemas.
@@ -44,7 +44,7 @@ El Museo Nacional de Jinju, dentro del recinto, ofrece exposiciones sobre la Gue
 
 ## Cuándo ir
 
-La fortaleza mantiene el mismo horario todos los días de la semana, pero el museo que hay en su interior cierra los lunes. Entre semana está tranquila durante todo el horario de apertura: puedes presentarte en cualquier momento entre las 9:00 y las 18:00 y esperar espacio de sobra. Los fines de semana son otra historia: el tramo tranquilo es temprano, de 9:00 a 10:00, antes de que los datos de afluencia muestren un aumento marcado a partir de las 11:00 y hasta el cierre. Si un fin de semana es tu única opción, llega a la apertura.
+La fortaleza mantiene el mismo horario todos los días de la semana, pero el museo que hay en su interior cierra los lunes. Entre semana está tranquila durante todo el horario de apertura: puedes presentarte en cualquier momento entre las 9:00 y las 18:00 y esperar espacio de sobra. Los fines de semana son otra historia: el tramo tranquilo es temprano, de 9:00 a 10:00, antes de que la afluencia aumente con fuerza a partir de las 11:00 y hasta el cierre. Si un fin de semana es tu única opción, llega a la apertura.
 
 ## Cómo visitarla como un local
 

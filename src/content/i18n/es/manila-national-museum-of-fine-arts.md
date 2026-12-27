@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto cuesta entrar al Museo Nacional de Bellas Artes?
     a: La entrada a los museos nacionales filipinos es gratuita desde hace mucho tiempo. Hay que llevar un documento de identidad vigente y presentarlo al registrarse, ya sea personalmente o a través del representante del grupo. Los grupos de 20 personas o más deben reservar a través del sistema en línea del museo con al menos tres días hábiles de antelación.
   - q: ¿Cuál es el mejor horario para evitar las multitudes?
-    a: Los datos de afluencia muestran que el tramo más tranquilo es de 9:00 a 11:00, tanto entre semana como los fines de semana. Las tardes de fin de semana, de 13:00 a 17:00, son el momento de mayor concurrencia, así que conviene evitarlo si se busca más tranquilidad.
+    a: El tramo más tranquilo es de 9:00 a 11:00, tanto entre semana como los fines de semana. Las tardes de fin de semana, de 13:00 a 17:00, son el momento de mayor concurrencia, así que conviene evitarlo si se busca más tranquilidad.
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
     a: Conviene calcular al menos dos horas para recorrer bien las principales galerías de arte filipino y la sala del Spoliarium. Conviene reservar tiempo extra para las exposiciones de historia natural y arqueología, ya que cada una se encuentra en un museo distinto de las inmediaciones.
   - q: ¿Cómo se llega en transporte público?
@@ -45,7 +45,7 @@ Desde allí, conviene recorrer las galerías de maestros filipinos de los siglos
 
 El museo mantiene el mismo horario todos los días de la semana: de 9:00 a 18:00, sin día de cierre indicado. Esa regularidad facilita la planificación, aunque también hace que los fines de semana atraigan un flujo constante de visitantes.
 
-Los datos de afluencia muestran que el tramo más tranquilo va de 9:00 a 11:00, tanto entre semana como los fines de semana. Si solo se puede ir un sábado o domingo, conviene llegar justo a la apertura, ya que de 13:00 a 17:00 las galerías se llenan bastante.
+El tramo más tranquilo va de 9:00 a 11:00, tanto entre semana como los fines de semana. Si solo se puede ir un sábado o domingo, conviene llegar justo a la apertura, ya que de 13:00 a 17:00 las galerías se llenan bastante.
 
 Las mañanas de entre semana, justo después de la apertura, son en general la mejor opción: menos grupos escolares, menos autobuses turísticos y la sala del Spoliarium casi en exclusiva para uno mismo.
 

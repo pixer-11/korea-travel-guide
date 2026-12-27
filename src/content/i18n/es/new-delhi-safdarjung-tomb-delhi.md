@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-safdarjung-tomb-delhi
-srcHash: 'd80ae4b3c958'
+srcHash: '6d198286a03e'
 title: 'Tumba de Safdarjung, Delhi: guía de viaje de Nueva Delhi (4.4★)'
 description: 'La Tumba de Safdarjung es un mausoleo ajardinado de la época mogol situado en el centro-sur de Delhi, que normalmente abre todos los días desde el amanecer hasta la puesta del sol. Valoración de 4.4★ (16.691 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Tumba de Safdarjung es un mausoleo ajardinado de la época mogol situado en el centro-sur de Delhi, que normalmente abre todos los días desde el amanecer hasta la puesta del sol. Conviene ir entre semana, de 9:00 a 11:00, para disfrutar casi en soledad de la tumba de arenisca y mármol y de sus jardines charbagh, ya que las tardes de fin de semana a partir de las 16:00 son cuando más gente se reúne. Calcule entre 45 y 60 minutos de visita, más si sube a las terrazas para ver los jardines desde arriba.
@@ -42,7 +42,7 @@ También resulta fácil incluirla en la ruta si ya se está cerca del Jardín Lo
 
 ## Cuándo ir
 
-El complejo suele abrir todos los días desde el amanecer hasta la puesta del sol. Durante la Bienal de la India, del 4 de diciembre de 2026 al 21 de marzo de 2027, abre de 7:00 a 21:00. Los datos de afluencia muestran que entre semana, de 9:00 a 11:00, es cuando hay menos gente, y que los fines de semana también se mantiene relativamente tranquilo hasta el mediodía.
+El complejo suele abrir todos los días desde el amanecer hasta la puesta del sol. Durante la Bienal de la India, del 4 de diciembre de 2026 al 21 de marzo de 2027, abre de 7:00 a 21:00. Entre semana, de 9:00 a 11:00, suele ser cuando hay menos gente, y los fines de semana también se mantiene relativamente tranquilo hasta el mediodía.
 
 Conviene evitar las tardes de fin de semana, sobre todo a partir de las 16:00, cuando llegan en masa visitantes locales y familias y tanto los senderos del jardín como la plataforma se notan más concurridos. Los meses más frescos, de octubre a marzo, son en general la temporada más cómoda, ya que con el sol del verano en Delhi el césped central, sin sombra, se hace difícil de sobrellevar a mediodía.
 

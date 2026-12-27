@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: semey-istanbul-picnik
-srcHash: 'a743ff2f234d'
+srcHash: 'af505dfad917'
 title: 'ISTANBUL-PICNIK: dónde comer en Semey (4.4★)'
 description: En la calle B. Momyshuly St 3 de Semey (Kazajistán) se encuentra ISTANBUL-PICNIK, un restaurante turco que abre todos los días de 8 a. m. a 11 p. m. Tiene una valoración de 4.4★ (835 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la calle B. Momyshuly St 3 de Semey (Kazajistán) se encuentra ISTANBUL-PICNIK, un restaurante turco que abre todos los días de 8 a. m. a 11 p. m. Los momentos más tranquilos son las mañanas de entre semana, de 8 a. m. a 11 a. m. El fin de semana conviene no llegar entre las 12 p. m. y las 9 p. m., cuando se registra la mayor afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, la mayor calma se da de 8 a. m. a 11 a. m. y de nuevo de 10 p. m. a 11 p. m. Los fines de semana, las franjas tranquilas son de 8 a. m. a 12 p. m. y de 10 p. m. a 11 p. m. Conviene evitar los fines de semana de 12 p. m. a 9 p. m., su periodo de mayor afluencia.
   - q: ¿Cuál es el horario?
-    a: Esta semana abre todos los días, de lunes a domingo, de 8 a. m. a 11 p. m.
+    a: Abre todos los días, de lunes a domingo, de 8 a. m. a 11 p. m.
   - q: ¿Qué tipo de comida sirve?
     a: Es un restaurante turco. Para saber qué se sirve, consulte la carta del día. Entre los platos clásicos de la cocina turca figuran la sopa de lentejas, el lahmacun, el pide, los kebabs y el té con baklava.
   - q: ¿Se puede pagar con tarjeta?

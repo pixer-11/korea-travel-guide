@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import matter from 'gray-matter';
 import yaml from 'js-yaml';
-import { editFrontmatter, DELETE } from './frontmatter-edit.mjs';
+import { editFrontmatter, withoutHero, DELETE } from './frontmatter-edit.mjs';
 
 const BODY = '\n## Why go\n\n' + 'word '.repeat(80) + '\n';
 const file = (fm, body = BODY) => `---\n${fm}\n---\n${body}`;
@@ -112,4 +112,12 @@ test('the file keeps its own line ending, CRLF or LF, all the way through', asyn
   assert.ok(!/[^\r]\n/.test(out), JSON.stringify(out.slice(0, 80)));
   const lf = editFrontmatter(crlf.replace(/\r\n/g, '\n'), { draft: true });
   assert.ok(!lf.includes('\r'));
+});
+
+test('a place guide that loses its photo says so; an event guide carries no mark', () => {
+  const hero = 'heroImage:\n  url: https://upload.wikimedia.org/x.jpg\n  credit: Someone';
+  const place = matter(withoutHero(file(`title: A\ncategory: restaurant\n${hero}\ndraft: false`))).data;
+  assert.deepEqual(place, { title: 'A', category: 'restaurant', draft: false, photoless: true });
+  const event = matter(withoutHero(file(`title: A\ncategory: event\n${hero}`))).data;
+  assert.deepEqual(event, { title: 'A', category: 'event' });
 });

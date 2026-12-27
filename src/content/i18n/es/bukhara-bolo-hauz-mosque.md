@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-bolo-hauz-mosque
-srcHash: '5cd813967e19'
+srcHash: '9ffbacd2506a'
 title: 'Mezquita Bolo Hauz: guía de viaje de Bujará (4,8★)'
 description: 'La mezquita Bolo Hauz se alza en el extremo noroeste de la fortaleza del Ark de Bujará, frente a un largo estanque de piedra que da nombre al lugar ("bolo hauz" significa "junto al estanque"). 4,8★ (987 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: La mezquita Bolo Hauz se alza en el extremo noroeste de la fortaleza del Ark de Bujará, frente a un largo estanque de piedra que da nombre al lugar ("bolo hauz" significa "junto al estanque"). Se trata de una mezquita en activo, no de un museo, así que conviene vestir con recato y contar con que los horarios de oración condicionen la visita. Para disfrutar de una visita lo más tranquila posible, conviene ir de 7 a 10 h de martes a viernes o de 7 a 11 h los fines de semana y combinar la visita con la de la fortaleza del Ark, justo al otro lado de la plaza.

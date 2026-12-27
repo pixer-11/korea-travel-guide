@@ -46,7 +46,7 @@ Date una hora completa una vez que llegues arriba para recorrer bien las terraza
 
 El monasterio mantiene el mismo horario todos los días de la semana, de 9am a 5pm, así que no hay un horario temprano en la mañana o tarde en la noche que aprovechar. Lo que sí puedes controlar es qué día y a qué hora vas.
 
-Las mañanas y tardes entre semana se mantienen consistentemente tranquilas: la previsión de afluencia lo confirma, con las horas de 9am a 5pm entre semana mostrando poco movimiento en general. Los fines de semana la historia es distinta, con un aumento constante de visitantes desde las 9am que se mantiene alto hasta cerca de las 4pm.
+Entre semana, de 9am a 5pm, suele haber poca gente. Los fines de semana la historia es distinta, con un aumento constante de visitantes desde las 9am que se mantiene alto hasta cerca de las 4pm.
 
 Si solo puedes ir un sábado o domingo, llega justo a la apertura a las 9am o cuenta con compartir la escalera con más gente.
 

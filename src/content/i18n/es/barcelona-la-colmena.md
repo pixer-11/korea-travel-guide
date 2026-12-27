@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-la-colmena
-srcHash: '87f328dd6585'
+srcHash: 'c6cc82097368'
 title: 'La Colmena: Guía de viaje de Barcelona (4,5★)'
 description: 'La Colmena es un histórico mostrador de repostería en la Plaça de l''Àngel, justo en el límite del Barrio Gótico, abierto todos los días de 9:00 a 21:00. 4,5★ (1.848 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Colmena es un histórico mostrador de repostería en la Plaça de l''Àngel, justo en el límite del Barrio Gótico, abierto todos los días de 9:00 a 21:00. Ve por el turrón, la fruta escarchada y las galletas de estilo tradicional, no a tomar un café sentado: no hay mesas, solo un mostrador de mármol y una cola. Los fines de semana están más tranquilos entre las 9:00 y las 12:00; evita pasar entre las 16:00 y las 20:00 en sábado o domingo, cuando el mostrador se llena.'
@@ -48,6 +48,6 @@ Las tardes de fin de semana son lo contrario: la afluencia sube de forma constan
 
 Trátala como los locales tratan cualquier institución de venta en mostrador: ten una idea bastante clara de lo que quieres antes de llegar al frente, porque la cola avanza rápido y el personal no está ahí para guiarte en una degustación pausada. Señala lo que te llame la atención en la vitrina, pide un peso ("cien gramos" es una cantidad habitual para pedir) o una cajita pequeña, y paga con tarjeta o en efectivo: ambas opciones se aceptan sin problema.
 
-No es un lugar para sentarse a una mesa y charlar; no la hay. Como se trata de una parada muy conocida tanto para visitantes como para locales que hacen sus compras de fiestas, el mayor error es llegar a las 17:00 de un sábado esperando entrar y salir rápido: esa es exactamente la franja que los datos de afluencia señalan como la más concurrida.
+No es un lugar para sentarse a una mesa y charlar; no la hay. Como se trata de una parada muy conocida tanto para visitantes como para locales que hacen sus compras de fiestas, el mayor error es llegar a las 17:00 de un sábado esperando entrar y salir rápido: esa es exactamente la franja más concurrida.
 
 Pasa mejor por la mañana y considera la visita como una parada de cinco a diez minutos: el tiempo justo para elegir, pagar y volver a salir a la plaza con tu caja bajo el brazo.

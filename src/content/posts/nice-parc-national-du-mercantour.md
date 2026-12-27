@@ -95,7 +95,7 @@ Ibex, chamois and golden eagles live throughout the park, but sightings cluster 
 
 ## Weekend crowds and when to skip them
 
-The park holds up its 4.7-star reputation partly because it rarely feels overrun, but weekend traffic is real. Cars stream into the popular valleys from 7am straight through to 8pm on Saturdays and Sundays. Parking at trailheads like Lac de Vens or Madone de Fenestre fills by mid-morning in July and August. Arrive before 8am or shift your visit to a weekday if your schedule allows; weekday crowd patterns aren't tracked here, but the sheer drop-off in cars on the access roads after Sunday is obvious to anyone who's driven them both days.
+The park holds up its 4.7-star reputation partly because it rarely feels overrun, but weekend traffic is real. Cars stream into the popular valleys from 7am straight through to 8pm on Saturdays and Sundays. Parking at trailheads like Lac de Vens or Madone de Fenestre fills by mid-morning in July and August. Arrive before 8am, or shift your visit to a weekday if your schedule allows: once Sunday is over, there are noticeably fewer cars on the access roads.
 
 ## Getting oriented like someone who's driven this before
 
