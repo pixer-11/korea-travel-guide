@@ -52,6 +52,7 @@ faq:
   - q: How do I get to The Dome by public transport?
     a: Lanyon Place station is about a ten-minute walk away. Several Glider and city bus routes also stop on the streets around the city centre near Victoria Square.
 aiGenerated: true
+draft: true
 ---
 
 ## A glass lid over the shopping centre

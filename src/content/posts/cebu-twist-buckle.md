@@ -43,6 +43,7 @@ place:
   businessStatus: OPERATIONAL
   lat: 10.3184854
   lng: 123.9051896
+  phone: '+63 898 600 3168'
 ---
 
 You find it by following the queue. That's usually how a brand-new SM Supermalls tenant announces itself in Cebu: not with signage you can see from across the atrium, but with a line of people holding up their phones to film a churro being piped fresh into oil.
