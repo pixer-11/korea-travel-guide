@@ -43508,6 +43508,18 @@
   "reason": "third tier (owner rule 2026-09-11): 파일명이 행사장(Taipei Arena)을 가리킨다",
   "at": "2026-09-13T16:21:51.573Z"
  },
+ "taipei-xiang-se\u0001https://fastly.4sqi.net/img/general/original/10285101__yKltpyA1oUZ3YWbihuz4g8MwPwwKXAAm-9UgBQfR90.jpg": {
+  "slug": "taipei-xiang-se",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up of dishes on table, not venue itself",
+  "at": "2026-12-27T19:36:26.333Z"
+ },
+ "taipei-xiang-se\u0001https://fastly.4sqi.net/img/general/original/1413525084_sFoviEHd-8Z8SCmLQjOGtIZzmZUwsUEMJL1d2lgYrtE.jpg": {
+  "slug": "taipei-xiang-se",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Photo of a sign, not the venue itself",
+  "at": "2026-12-27T19:36:25.079Z"
+ },
  "taipei-xiang-se\u0001https://fastly.4sqi.net/img/general/original/4492675_wxtsVmW2PBb7SUFUPOKUrBx-FlvtTRi1kB_TJKXPPg0.jpg": {
   "slug": "taipei-xiang-se",
   "verdict": "MISMATCH",
