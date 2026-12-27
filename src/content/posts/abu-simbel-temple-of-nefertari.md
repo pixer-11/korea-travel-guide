@@ -1,6 +1,6 @@
 ---
 title: "Temple of Nefertari: Abu Simbel Travel Guide (4.8★)"
-description: The Temple of Nefertari in Abu Simbel is the smaller of the two rock-cut temples that Ramesses II built on the shore of Lake Nasser. 4.8★ (672 reviews). What visitors say, hours, and tips.
+description: The Temple of Nefertari in Abu Simbel is the smaller of two rock-cut temples built by Ramesses II, now on the shore of Lake Nasser. 4.8★ (672 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Abu Simbel"
 category: "hidden-gem"
@@ -20,27 +20,28 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_and_Nefertari,_Abu_Simbel,_AG,_EGY_(48016731172).jpg"
 place:
-  id: "ChIJPZbWtP-pOhQRFI33UMk0rxs"
-  name: "Temple of Nefertari"
-  address: "8JQG+3M8, Abu Simbel, Aswan Governorate 1211501, Egypt"
+  id: ChIJPZbWtP-pOhQRFI33UMk0rxs
+  name: Temple of Nefertari
+  address: 8JQG+3M8, Abu Simbel, Aswan Governorate 1211501, Egypt
   rating: 4.8
   userRatingsTotal: 672
-  googleMapsUrl: "https://maps.google.com/?cid=1994871199199890708&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1994871199199890708&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.3376624
   lng: 31.6266889
   openingHours:
-    - "Monday: 6:30 AM – 4:00 PM"
-    - "Tuesday: 6:30 AM – 4:00 PM"
-    - "Wednesday: 6:30 AM – 4:00 PM"
-    - "Thursday: 6:30 AM – 4:00 PM"
-    - "Friday: 6:30 AM – 4:00 PM"
-    - "Saturday: 6:30 AM – 4:00 PM"
-    - "Sunday: 6:30 AM – 4:00 PM"
+    - 'Monday: 6:00 AM – 5:00 PM'
+    - 'Tuesday: 6:00 AM – 5:00 PM'
+    - 'Wednesday: 6:00 AM – 5:00 PM'
+    - 'Thursday: 6:00 AM – 5:00 PM'
+    - 'Friday: 6:00 AM – 5:00 PM'
+    - 'Saturday: 6:00 AM – 5:00 PM'
+    - 'Sunday: 6:00 AM – 5:00 PM'
+  hoursSource: https://egymonuments.gov.eg/en/archaeological-sites/abu-simbel
 tags:
   - "abu simbel"
   - "hidden gem"
-quickAnswer: The Temple of Nefertari in Abu Simbel is the smaller of the two rock-cut temples that Ramesses II built on the shore of Lake Nasser. It stands about 100 metres north of the Great Temple and shares its site entry. Most visitors rush through it, so save 30–45 minutes for it alone. Google lists it as open 6:30am–4pm, and arriving early in the day helps you dodge the strongest desert heat.
+quickAnswer: The Temple of Nefertari in Abu Simbel is the smaller of two rock-cut temples built by Ramesses II, now on the shore of Lake Nasser. It stands about 100 metres north of the Great Temple and shares its site entry. Most visitors rush through it, so save 30–45 minutes for it alone. The site opens at 6am, with last entry at 4pm, and arriving early in the day helps you dodge the strongest desert heat.
 faq:
   - q: How do I get to the Temple of Nefertari from Aswan?
     a: Either drive about 280 km south through the desert, which takes around three and a half hours each way, or take a short flight from Aswan to Abu Simbel airport and then a transfer. Most day tours leave Aswan before dawn.
@@ -49,11 +50,12 @@ faq:
   - q: How long should I spend at the Temple of Nefertari?
     a: The temple is small, so 30–45 minutes is enough to study the facade, the Hathor pillars and the reliefs. Plan two to three hours for the whole Abu Simbel site.
   - q: What are the opening hours?
-    a: Google lists 6:30am–4pm every day. Hours at Egyptian monuments change with the season and around holidays, so check the official site before you travel.
+    a: The site opens at 6am and closes at 5pm every day. Last entry is at 4pm all year, Ramadan included.
   - q: Does the Sun Festival happen at Nefertari's temple?
     a: No. On 22 February and 22 October the sunrise lights the sanctuary of the Great Temple next door. Expect much bigger crowds across the whole site on those days.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 Six stone figures step out of the cliff toward the water. Four are Ramesses II and two are his queen, Nefertari, and all six stand at the same height, about ten metres. In Egyptian royal sculpture a queen is usually carved knee-high beside her husband. Here she is his equal in scale. That single choice is the reason to walk the extra hundred metres past the Great Temple.
@@ -90,7 +92,7 @@ From the entrance a paved path leads along the lakeshore. The Great Temple comes
 
 Most visitors are hurried, and that works in your favour. The tour groups arriving from Aswan usually head straight for the Great Temple and spend most of their limited time there. Reverse the order. Walk to Nefertari's temple first, and you will often have the hall nearly to yourself for a few minutes.
 
-- **Hours:** Google shows 6:30am–4pm every day. Hours at Egyptian monuments shift with the season and around holidays, so check the official site before you go.
+- **Hours:** 6am–5pm every day, with last entry at 4pm.
 - **Tickets:** one site ticket covers both temples. Current prices are posted at the ticket office and on the official site. Rules for photography inside the temples have changed before, so ask at the gate.
 - **Heat:** there is almost no shade along the shore path. Bring water and a hat, and visit early whenever you can.
 - **Sun Festival:** on 22 February and 22 October the sunrise lights the inner sanctuary of the Great Temple, not this one. Those mornings are the busiest of the year.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: luxor-ramesseum
-srcHash: 'c89b71501b80'
+srcHash: '0c7af5b053c1'
 title: 'Rameseum: guía de viaje de Luxor (4.7★)'
 description: En Al Qarna, en la orilla occidental de Luxor, se levanta el Rameseum, templo funerario de Ramsés II. Con una valoración de 4.7★ (969 reseñas), reunimos la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: 'En Al Qarna, en la orilla occidental de Luxor, se encuentra el Rameseum (Ramesseum), templo funerario de Ramsés II. Recibe muchos menos visitantes que el Valle de los Reyes y guarda dos tesoros: el coloso derribado que inspiró el «Ozymandias» de Shelley y los relieves de la batalla de Qadesh. Su horario es de 6am–5pm. Calcule entre 60–90 minutos de visita y evite los fines de semana de 10am a 3pm, que es cuando suele haber más gente.'
+quickAnswer: 'En Al Qarna, en la orilla occidental de Luxor, se encuentra el Rameseum (Ramesseum), templo funerario de Ramsés II. Recibe muchos menos visitantes que el Valle de los Reyes y guarda dos tesoros: el coloso derribado que inspiró el «Ozymandias» de Shelley y los relieves de la batalla de Qadesh. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno. Calcule 60–90 minutos de visita y evite los fines de semana de 10am a 3pm, que es cuando suele haber más gente.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Rameseum?
-    a: La previsión de afluencia no señala una franja concreta de calma. Sí indica que los fines de semana entre las 10am y las 3pm suele concentrarse más gente, así que conviene evitar esas horas. Si llega temprano, poco después de la apertura actual a las 6am, disfrutará de un aire más fresco y de una luz más favorable para los relieves.
+    a: Los fines de semana suele haber más gente entre las 10am y las 3pm, así que evite esas horas. Si llega poco después de la apertura, a las 6am, disfrutará de un aire más fresco y de una luz más favorable para los relieves.
   - q: ¿Cómo se llega al Rameseum desde la ciudad de Luxor?
     a: Para pasar a la orilla occidental puede tomar el transbordador público o una lancha a motor, o bien cruzar el puente de Luxor en taxi. El templo está en Al Qarna, a poca distancia en coche de los Colosos de Memnón. Antes de cruzar, pregunte en su hotel o a su conductor dónde se venden actualmente las entradas del Rameseum.
   - q: ¿Cuánto tiempo hay que dedicar al Rameseum?
@@ -28,7 +28,7 @@ Todo el recinto comparte esas proporciones y ese estado de ruina. Los pilonos ap
 
 De estas piedras rotas nacieron dos poemas ingleses. En el siglo I a. C., el historiador griego Diodoro Sículo describió una «Tumba de Ozymandias», nombre que procede de la versión griega de User-maat-re, el nombre de trono de Ramsés. Percy Bysshe Shelley leyó aquel relato y en 1817 compuso su soneto. Desde entonces, sus «enormes piernas de piedra sin tronco» quedaron unidas para siempre a este lugar.
 
-El momento en que se escribió el poema no es casual. Por aquellas fechas se enviaba a Londres un gigantesco busto esculpido procedente del Rameseum, conocido como el Joven Memnón y que hoy se expone en el Museo Británico. El coloso que se ve en el suelo es, por tanto, solo una parte de lo que salió de este templo. Merece la pena dedicar dos minutos a leer el soneto antes de ir; releerlo junto al torso resulta mucho más conmovedor.
+El momento en que se escribió el poema no es casual. Por aquellas fechas se enviaba a Londres un gigantesco busto esculpido procedente del Rameseum, conocido como el Joven Memnón y que hoy se expone en el Museo Británico. El coloso que se ve derribado en el suelo es otra estatua y nunca salió del templo. Merece la pena dedicar dos minutos a leer el soneto antes de ir; releerlo junto al torso resulta mucho más conmovedor.
 
 En el segundo patio, fíjese en lo siguiente:
 
@@ -66,7 +66,7 @@ De los guardas depende cuánto llegue a ver. El recinto está vigilado por guard
 
 Si prefiere recorrerlo solo, basta con un amable «la, shukran» («no, gracias»). Dígalo una vez, sonría y siga caminando. Por muy tentadora que sea la foto, no se suba a la estatua derribada ni a los pilares.
 
-La otra mitad del éxito está en el horario. El recinto abre a las 6am y cierra a las 5pm. Como los horarios de los templos de Luxor varían según la temporada, consulte en la web oficial de antigüedades egipcias los de este mes. Procure no llegar en fin de semana entre las 10am y las 3pm, que es cuando suele haber más afluencia. A ello se suma un sol de mediodía implacable sobre la piedra al descubierto.
+La otra mitad del éxito está en el horario. El recinto abre todos los días a las 6am. La última entrada es a las 5pm en verano y a las 4pm en invierno y durante el Ramadán. Procure no llegar en fin de semana entre las 10am y las 3pm, que es cuando suele haber más afluencia. A ello se suma un sol de mediodía implacable sobre la piedra al descubierto.
 
 Lo más sencillo es ir temprano, antes de las 10am, cuando la luz rasante realza los relieves. Fuera de la sala hipóstila apenas hay sombra, así que lleve agua y sombrero. Calcule entre 60–90 minutos, o más si quiere leer con calma los muros de Qadesh.
 

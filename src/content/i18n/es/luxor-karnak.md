@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-karnak
-srcHash: '13abd25b3e17'
+srcHash: '0dbdf407c78d'
 title: 'Karnak: guía de viaje de Luxor (4.8★)'
 description: En la orilla oriental de Luxor, a unos 3 km al norte del templo de Luxor, se alza Karnak, un inmenso complejo de más de 200 construcciones agrupadas en torno al templo de Amón-Ra y su gran sala hipóstila. Con una valoración de 4.8★ (31,442 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: En la orilla oriental de Luxor, a unos 3 km al norte del templo de Luxor, se encuentra Karnak, un inmenso complejo de templos en el que más de 200 construcciones se agrupan en torno al templo de Amón-Ra y su gran sala hipóstila. Abre de 6am a 5pm, y la franja más tranquila suele ser de 7am a 8am. Reserve entre 3 y 4 horas para la visita y procure entrar antes de que lleguen los autocares del fin de semana, que suelen concentrarse entre las 9am y la 1pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Karnak?
     a: Tanto entre semana como en fin de semana, la calma suele reinar de 7am a 8am. Los fines de semana conviene evitar las franjas de mayor afluencia, que van de las 9am a la 1pm y de las 3pm a las 4pm.
   - q: ¿Cuál es el horario de Karnak?
-    a: Abre de 6am a 5pm. Como el horario varía a lo largo del año y en algunos días festivos, consulte en la web oficial de antigüedades de Egipto el horario vigente este mes.
+    a: Abre todos los días a las 6am y cierra a las 5pm. La última entrada es a las 4pm todo el año, incluido el Ramadán.
   - q: ¿Cuánto tiempo hace falta para visitar Karnak?
     a: El recinto de Amón-Ra requiere entre 3 y 4 horas, incluidos la gran sala hipóstila, el obelisco de Hatshepsut y el lago sagrado. Si quiere ver también el Museo al Aire Libre o el templo de Jonsu, necesitará más tiempo.
   - q: ¿Cómo se llega a Karnak desde el templo de Luxor?
@@ -46,7 +46,7 @@ Al sur se extiende el lago sagrado, de forma rectangular, donde se purificaban l
 
 En pocos lugares de Luxor importa tanto elegir bien la hora. Tanto entre semana como en fin de semana, la franja más tranquila va de 7am a 8am. Como las puertas abren a las 6am, si llega a la apertura disfrutará de una primera hora sosegada en la sala hipóstila.
 
-Los fines de semana, evite llegar entre las 9am y la 1pm, cuando los grupos organizados invaden el eje principal. Suele haber un segundo pico de afluencia entre las 3pm y las 4pm. El horario varía a lo largo del año, así que antes de ir consulte en la web oficial de antigüedades de Egipto el horario de este mes.
+Los fines de semana, evite llegar entre las 9am y la 1pm, cuando los grupos organizados invaden el eje principal. Suele haber un segundo pico de afluencia entre las 3pm y las 4pm. El templo cierra a las 5pm y la última entrada es a las 4pm, así que, para disponer de tres a cuatro horas de visita, procure llegar a primera hora de la tarde como muy tarde.
 
 Algunas costumbres que conviene conocer:
 

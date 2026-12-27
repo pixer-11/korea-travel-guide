@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-elephantine
-srcHash: 'd247f6a88fae'
+srcHash: '8b173ded41f0'
 title: 'Elefantina: guía de viaje de Asuán (4.6★)'
 description: 'Frente a la Corniche de Asuán, en pleno Nilo, se encuentra la pequeña isla de Elefantina, a la que se llega con un breve trayecto en transbordador público o en faluca. 4.6★ (180 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Frente a la Corniche de Asuán, en pleno Nilo, se encuentra la pequeña isla de Elefantina, a la que se llega con un breve trayecto en transbordador público o en faluca. Conviene dedicarle de dos a tres horas. En el extremo sur esperan las ruinas de la antigua Abu y el nilómetro, y después merece la pena pasear sin prisa por Siou y Koti, dos aldeas nubias de casas pintadas. En verano es mejor ir a primera hora de la mañana. Entre octubre y abril, cuando el calor da tregua, la isla entera se recorre a pie sin dificultad.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Elefantina?
     a: De dos a tres horas bastan para ver las ruinas de Abu y el nilómetro y pasear por las aldeas de Siou y Koti. Si además quiere dar un paseo en faluca o visitar la isla Kitchener, reserve medio día.
   - q: ¿Cuál es la mejor época del año para visitarla?
-    a: De octubre a abril es cuando la isla se recorre a pie con más comodidad. En los meses de verano es preferible ir a primera hora de la mañana, ya que en las ruinas apenas hay sombra.
+    a: De octubre a abril es cuando la isla se recorre a pie con más comodidad. En los meses de verano es preferible ir a primera hora de la mañana, ya que en las ruinas apenas hay sombra. El yacimiento arqueológico abre a las 8am y cierra a las 4pm.
   - q: ¿Se puede pasear libremente por las aldeas nubias?
     a: Sí. No hay ningún control de acceso y los callejones están abiertos a los paseantes. Aun así, son las casas de sus habitantes, de modo que conviene vestir con recato, saludar al pasar y pedir permiso antes de fotografiar a alguien.
   - q: ¿Qué más hay cerca?
@@ -84,7 +84,7 @@ Asuán es una de las ciudades más calurosas de Egipto. De octubre a abril, la i
 
 A última hora de la tarde, la luz más cálida baña los muros pintados de las aldeas y las rocas de granito. Es además el momento ideal para regresar en faluca mientras el sol se pone tras la orilla occidental.
 
-Para las ruinas, el nilómetro y una vuelta por las aldeas bastan de dos a tres horas. Si dispone de más tiempo, puede completar la visita con algunas paradas cercanas:
+Para las ruinas, el nilómetro y una vuelta por las aldeas bastan de dos a tres horas. Puede recorrer las aldeas a pie a cualquier hora, pero el yacimiento arqueológico del extremo sur de la isla abre de 8am a 4pm, así que visite primero las ruinas. Si dispone de más tiempo, puede completar la visita con algunas paradas cercanas:
 
 - **La isla Kitchener (Jardín Botánico de Asuán)**, a un corto trayecto en barco hacia el oeste
 - **Las Tumbas de los Nobles**, en Qubbet el-Hawa, en la orilla occidental

@@ -19,41 +19,43 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Gayer-Anderson_Museum_(70588).jpg"
 place:
-  id: "ChIJp0luK01HWBQRf55ldlCn9LE"
-  name: "Gayer-Anderson Museum"
-  address: "أحمد بن طولون طولون، 27H2+88P، As Sayedah، El Sayeda Zeinab, Cairo Governorate 4261342, Egypt"
+  id: ChIJp0luK01HWBQRf55ldlCn9LE
+  name: Gayer-Anderson Museum
+  address: أحمد بن طولون طولون، 27H2+88P، As Sayedah، El Sayeda Zeinab, Cairo Governorate 4261342, Egypt
   rating: 4.6
   userRatingsTotal: 1970
-  googleMapsUrl: "https://maps.google.com/?cid=12823058003056238207&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=12823058003056238207&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 30.0283434
   lng: 31.250815199999995
-  phone: "+20 2 23647822"
+  phone: +20 2 23647822
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://egymonuments.gov.eg/en/museums/gayer-anderson-museum
 tags:
   - "cairo"
   - "hidden gem"
-quickAnswer: The Gayer-Anderson Museum is a pair of joined Ottoman-era houses in Sayeda Zeinab, Cairo, built against the outer wall of the Mosque of Ibn Tulun. It opens 9am–5pm every day of the week, though museum hours shift, so check the gate or the official site. Allow about an hour, and pair it with Ibn Tulun next door.
+quickAnswer: The Gayer-Anderson Museum is a pair of joined Ottoman-era houses in Sayeda Zeinab, Cairo, built against the outer wall of the Mosque of Ibn Tulun. It opens 9am–5pm every day of the week, with last entry at 4pm. Allow about an hour, and pair it with Ibn Tulun next door.
 faq:
   - q: How do I get to the Gayer-Anderson Museum?
     a: 'Take Metro Line 1 to Sayeda Zeinab, then walk about 15–20 minutes east. Or take a taxi to the Mosque of Ibn Tulun: the museum''s entrance is on the mosque''s outer wall.'
   - q: How long should I spend there?
     a: About an hour for the house and the roof terrace. Add another 30–45 minutes for the Mosque of Ibn Tulun next door.
   - q: What are the opening hours?
-    a: It opens 9am–5pm every day. Museum hours change through the year and on holidays, so check the official site or the gate before you go.
+    a: It opens 9am–5pm every day. Last entry is at 4pm, or at 2pm during Ramadan.
   - q: Should I tip the guides inside?
     a: Custodians often show visitors around and expect a small tip in cash. Carry small Egyptian pound notes, or politely say no if you'd rather go round alone.
   - q: What else is nearby?
     a: The Mosque of Ibn Tulun shares a wall with the museum. The Sultan Hassan and Al-Rifa'i mosques and the Citadel are a short walk north-east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## Two houses, one wall
 
@@ -79,7 +81,7 @@ The nearest metro stop is Sayeda Zeinab (Line 1). From there it's a 15–20 minu
 Within walking distance you have:
 
 - **The Mosque of Ibn Tulun:** finished in 879 and one of the oldest mosques in Cairo in its original form. Its vast courtyard and outside-stair minaret are right beside you.
-- **Sultan Hassan and Al-Rifa'i mosques:** a short walk north at Midan Salah al-Din.
+- **Sultan Hassan and Al-Rifa'i mosques:** a short walk north-east, at Midan Salah al-Din.
 - **The Citadel of Saladin:** on the ridge above those two mosques.
 
 ## Making the most of an hour here
@@ -88,4 +90,4 @@ Buy your ticket at the window by the entrance. The current price is posted there
 
 Custodians often guide you through rooms you might miss. They unlock a door, point out the view through a mashrabiya, then expect a small tip. Carry low-denomination Egyptian pound notes, because change is scarce. If you'd rather explore on your own, a polite "la, shukran" (no, thank you) is fine.
 
-Plan the day in order: Ibn Tulun first, then this museum, then the mosques at Salah al-Din. Morning light is softest on the mosque courtyard and the stone is cooler underfoot. Dress for a mosque visit, with shoulders and knees covered and a scarf for women, so you don't need to change between stops. Check the posted closing time before you set out, as hours can vary.
+Plan the day in order: Ibn Tulun first, then this museum, then the mosques at Salah al-Din. Morning light is softest on the mosque courtyard and the stone is cooler underfoot. Dress for a mosque visit, with shoulders and knees covered and a scarf for women, so you don't need to change between stops. Last entry to the museum is at 4pm, or at 2pm during Ramadan, so be there by then.

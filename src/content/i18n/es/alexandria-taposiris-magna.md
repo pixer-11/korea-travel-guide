@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: alexandria-taposiris-magna
-srcHash: '24200c7fc4e8'
+srcHash: '5cc01517d322'
 title: 'Taposiris Magna: guía de viaje de Alejandría (4.5★)'
 description: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. Con una valoración de 4.5★ (167 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. Se trata de un templo ptolemaico consagrado a Osiris, junto al cual se levanta una torre con forma de faro. Para recorrer ambos bastan dos horas. Según la previsión de BestTime, entre semana los momentos más tranquilos son de 4pm a 5pm y de 6pm a 8pm. Conviene evitar, en cambio, las mañanas del fin de semana, de 7am a 12pm.
+quickAnswer: A unos 45 km al oeste del centro de Alejandría, cerca de Borg El Arab, Taposiris Magna se alza sobre una loma de piedra caliza en Abusir. Se trata de un templo ptolemaico consagrado a Osiris, junto al cual se levanta una torre con forma de faro. Para recorrer ambos bastan dos horas. Vaya con luz de día y evite las mañanas de los sábados y domingos, que suelen ser las de mayor afluencia.
 faq:
   - q: ¿Cómo se llega a Taposiris Magna desde Alejandría?
     a: Lo más práctico es tomar un taxi o un coche de una aplicación de transporte y dirigirse hacia el oeste por la Carretera Costera Internacional, en dirección a Marsa Matruh. El trayecto es de unos 45 km y dura aproximadamente una hora. Pida al conductor que le espere, ya que en Abusir cuesta mucho encontrar transporte de vuelta.
   - q: ¿Cuál es el momento más tranquilo para la visita?
-    a: Según la previsión de BestTime, entre semana hay menos gente de 4pm a 5pm y de 6pm a 8pm. Los fines de semana, las franjas más tranquilas van de 12pm a 3pm y de 9pm a 11pm. Es mejor evitar la de 7am a 12pm del fin de semana, que suele ser la de mayor afluencia.
+    a: Entre semana, el momento más tranquilo suele ser alrededor de las 4pm. Los sábados y domingos, la afluencia disminuye entre las 12pm y las 3pm. Esos dos días, evite la franja de 7am a 12pm, que suele ser la más concurrida.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 1.5 y 2 horas para recorrer el recinto del templo, subir al pilono y contemplar la torre del faro de Abusir.
   - q: ¿Se encuentra aquí la tumba de Cleopatra?
@@ -40,13 +40,13 @@ Al no haber transporte público que resulte práctico, necesitará un coche. Lo 
 - **Combinación con otros destinos:** justo al oeste comienzan los complejos de playa de la Costa Norte. El aeropuerto de Borg El Arab también queda cerca, por lo que este lugar es una buena parada al llegar o al marcharse.
 - **Tiempo de visita:** con 1.5–2 horas podrá ver el templo y la torre sin prisas.
 
-Google indica que el yacimiento abre las 24 horas. En la práctica, sin embargo, los guardas y la taquilla siguen un horario diurno. Infórmese allí mismo antes de planear una visita fuera de las horas de luz.
+Los guardas y la taquilla siguen un horario diurno, así que planee la visita para las horas de luz.
 
 ## Un paseo por las murallas de Abusir
 
-El momento elegido importa sobre todo el fin de semana. Según la previsión de afluencia habitual de BestTime, sábados y domingos la franja más concurrida va de 7am a 12pm, cuando llegan en coche las familias alejandrinas y los grupos escolares. Entre las 12pm y las 3pm el público suele disminuir.
+El momento elegido importa sobre todo el fin de semana. Los sábados y domingos, la franja más concurrida suele ser la de 7am a 12pm y la afluencia disminuye entre las 12pm y las 3pm.
 
-Entre semana, los momentos más tranquilos son de 4pm a 5pm y de 6pm a 8pm. Si va a última hora de la tarde en un día laborable, además, el sol estará más bajo sobre la loma. El terreno es caliza al descubierto y apenas tiene sombra, así que lleve agua y sombrero.
+Entre semana, el momento más tranquilo es alrededor de las 4pm. Si va a última hora de la tarde, además, el sol estará más bajo sobre la loma. El terreno es caliza al descubierto y apenas tiene sombra, así que lleve agua y sombrero.
 
 - **Entradas:** se pagan en la puerta. El precio vigente figura allí y en las páginas oficiales de venta de entradas a los monumentos de Egipto.
 - **Guardas:** es posible que los guardas del yacimiento se ofrezcan a abrirle alguna zona o a mostrarle los pozos funerarios. Lo normal es agradecérselo con una pequeña propina en libras egipcias, de modo que conviene llevar billetes pequeños.

@@ -32,18 +32,19 @@ tags:
   - "Elephantine Island"
 quickAnswer: "Elephantine is a small island in the Nile directly opposite Aswan's Corniche, reached by a short public ferry or a felucca. Give it two to three hours: the ruins of ancient Abu and the Nilometer at the southern end, then a slow walk through the painted Nubian villages of Siou and Koti. In summer go early in the morning; the cooler months from October to April make the whole island easy to walk."
 faq:
-  - q: "How do I get to Elephantine from Aswan?"
-    a: "Take a public ferry from the landings on Aswan's Corniche. One lands near the ruins and museum at the southern end, and another serves the Nubian villages. You can also hire a felucca or motorboat, but agree the route and price before you board."
-  - q: "How long should I spend on Elephantine?"
-    a: "Two to three hours covers the ruins of Abu, the Nilometer and a walk through the villages of Siou and Koti. If you want a felucca ride or a visit to Kitchener's Island as well, allow half a day."
-  - q: "What is the best time of year to visit?"
-    a: "October to April is the most comfortable time to walk the island. In the summer months, go early in the morning, because the ruins have very little shade."
-  - q: "Can I walk around the Nubian villages freely?"
-    a: "Yes. There is no gate and the lanes are open to walkers. These are people's homes, though, so dress modestly, greet people as you pass and ask before you photograph anyone."
-  - q: "What else is nearby?"
-    a: "From Elephantine it is a short boat ride to Kitchener's Island (Aswan Botanical Garden) and to the Tombs of the Nobles at Qubbet el-Hawa on the west bank. The Corniche in central Aswan is right at the ferry landings."
+  - q: How do I get to Elephantine from Aswan?
+    a: Take a public ferry from the landings on Aswan's Corniche. One lands near the ruins and museum at the southern end, and another serves the Nubian villages. You can also hire a felucca or motorboat, but agree the route and price before you board.
+  - q: How long should I spend on Elephantine?
+    a: Two to three hours covers the ruins of Abu, the Nilometer and a walk through the villages of Siou and Koti. If you want a felucca ride or a visit to Kitchener's Island as well, allow half a day.
+  - q: What is the best time of year to visit?
+    a: October to April is the most comfortable time to walk the island. In the summer months, go early in the morning, because the ruins have very little shade. The archaeological site opens at 8am and closes at 4pm.
+  - q: Can I walk around the Nubian villages freely?
+    a: Yes. There is no gate and the lanes are open to walkers. These are people's homes, though, so dress modestly, greet people as you pass and ask before you photograph anyone.
+  - q: What else is nearby?
+    a: From Elephantine it is a short boat ride to Kitchener's Island (Aswan Botanical Garden) and to the Tombs of the Nobles at Qubbet el-Hawa on the west bank. The Corniche in central Aswan is right at the ferry landings.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 Stand on Aswan's Corniche and look across the water. The long, low island in front of you, with granite boulders at its southern tip and palm trees along its spine, is Elephantine. It is close enough to see people on it and far enough that the traffic noise of the city drops away once you land.
@@ -112,7 +113,7 @@ Aswan is one of the hottest cities in Egypt. Between October and April the islan
 
 Late afternoon gives the warmest light on the painted village walls and the granite boulders. It also lines you up for a felucca back across the river as the sun drops behind the west bank.
 
-Plan two to three hours for the ruins, the Nilometer and a loop through the villages. If you want more, combine it with a few nearby stops:
+Plan two to three hours for the ruins, the Nilometer and a loop through the villages. The villages are always open to walkers, but the archaeological site at the southern end is open from 8am to 4pm, so see the ruins first. If you want more, combine it with a few nearby stops:
 
 - **Kitchener's Island (Aswan Botanical Garden)**, just west by boat
 - **Tombs of the Nobles** at Qubbet el-Hawa on the west bank

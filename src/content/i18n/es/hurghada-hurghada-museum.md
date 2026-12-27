@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hurghada-hurghada-museum
-srcHash: '47786c2789de'
+srcHash: '40c21874ce04'
 title: 'Museo de Hurghada: guía de viaje (4.4★)'
 description: El Museo de Hurghada, situado en El-Nasr, es el museo de antigüedades de esta ciudad turística y reúne piezas egipcias que abarcan desde la época faraónica hasta la islámica. Con una valoración de 4.4★ (1,962 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En El-Nasr, en Hurghada, se encuentra el museo de antigüedades de esta ciudad turística, cuyas piezas recorren la historia de Egipto desde la época faraónica hasta la islámica. Abre en dos turnos diarios, de 10am a 1pm y de 5 a 10pm. Los fines de semana, la franja más tranquila es la de 9pm a 10pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Hurghada?
-    a: Los fines de semana suele haber menos gente entre las 9pm y las 10pm. Conviene evitar las franjas de 11am a 1pm y de 5pm a 8pm, que suelen ser las de mayor afluencia. No hay previsiones disponibles para los días laborables.
+    a: Los fines de semana suele haber menos gente entre las 9pm y las 10pm. Conviene evitar las franjas de 11am a 1pm y de 5pm a 8pm, que suelen ser las de mayor afluencia. Los días laborables suele haber más gente de 11am a 1pm y de 5pm a 9pm.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días en dos turnos, de 10am a 1pm y de 5pm a 10pm, y permanece cerrado entre la 1pm y las 5pm. Como el horario puede variar según la temporada y en días festivos, consulte la información oficial antes de ir.
+    a: Abre todos los días en dos turnos, de 10am a 1pm y de 5pm a 10pm, y permanece cerrado entre la 1pm y las 5pm. El último acceso al turno de mañana es a mediodía. Durante el Ramadán, el turno de tarde comienza a las 8pm.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con 1–1.5 horas aproximadamente podrá recorrer las salas con calma.
   - q: ¿Cómo se llega al Museo de Hurghada?
@@ -34,9 +34,9 @@ La dirección es El-Nasr, Hurghada 1. El museo no está en la franja de complejo
 - Mediante una aplicación de transporte, con la que se evita regatear
 - Con un paquete contratado en el mostrador de excursiones, a menudo combinado con una visita por la ciudad
 
-El horario es lo que más sorprende a los visitantes. Según Google, el museo abre todos los días en dos turnos, **de 10am a 1pm y de 5pm a 10pm**, y entre uno y otro permanece cerrado. Si llega fuera de esas franjas, podría tener que esperar varias horas hasta la siguiente apertura.
+El horario es lo que más sorprende a los visitantes. El museo abre todos los días en dos turnos, **de 10am a 1pm y de 5pm a 10pm**, y entre uno y otro permanece cerrado. Si llega fuera de esas franjas, podría tener que esperar varias horas hasta la siguiente apertura.
 
-Los horarios de los museos pueden cambiar según la temporada y en días festivos, por lo que le recomendamos consultar la información oficial del mes en curso antes de ir.
+El último acceso al turno de mañana es a mediodía. Durante el Ramadán, el turno de tarde comienza a las 8pm en lugar de las 5pm.
 
 ## Cómo esquivar a los grupos organizados el fin de semana
 
@@ -44,7 +44,7 @@ Los fines de semana siguen una pauta muy clara. **Los sábados y domingos, evite
 
 La franja más tranquila del fin de semana es la de **9pm a 10pm**, es decir, la última hora del turno de tarde. Como el margen es de apenas una hora, procure llegar a las 9pm en punto y dirigirse directamente a las salas que más le interesen.
 
-No hay previsiones para los días laborables. Aun así, lo más sensato es acudir en el turno de tarde, después de pasar el día en la playa: el edificio cuenta con aire acondicionado y para entonces ya habrá pasado el calor del mediodía.
+Los días laborables, las franjas de mayor afluencia suelen ser de 11am a 1pm y de 5pm a 9pm. Aun así, lo más sensato es acudir en el turno de tarde, después de pasar el día en la playa: el edificio cuenta con aire acondicionado y para entonces ya habrá pasado el calor del mediodía.
 
 ## Entradas, cámaras y normas de comportamiento
 

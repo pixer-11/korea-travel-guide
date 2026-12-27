@@ -20,32 +20,33 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Odeon_at_Kom_el_Dikka_(I).jpg"
 place:
-  id: "ChIJKaHaVOvD9RQRuJH_pNRJkTo"
-  name: "Kom el Dikka"
-  address: "5WV3+QVR, Ismail Mahana, Kom Ad Dakah Gharb, Al Attarin, Alexandria Governorate 5371040, Egypt"
+  id: ChIJKaHaVOvD9RQRuJH_pNRJkTo
+  name: Kom el Dikka
+  address: 5WV3+QVR, Ismail Mahana, Kom Ad Dakah Gharb, Al Attarin, Alexandria Governorate 5371040, Egypt
   rating: 4.3
   userRatingsTotal: 191
-  googleMapsUrl: "https://maps.google.com/?cid=4220235503472972216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4220235503472972216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 31.1944778
   lng: 29.904631199999997
   openingHours:
-    - "Monday: 8:00 AM – 5:00 PM"
-    - "Tuesday: 8:00 AM – 5:00 PM"
-    - "Wednesday: 8:00 AM – 5:00 PM"
-    - "Thursday: 8:00 AM – 5:00 PM"
-    - "Friday: 8:00 AM – 5:00 PM"
-    - "Saturday: 8:00 AM – 5:00 PM"
-    - "Sunday: 8:00 AM – 5:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://egymonuments.gov.eg/en/archaeological-sites/kom-el-dikka
 tags:
   - "alexandria"
   - "old quarter"
-quickAnswer: Kom el Dikka is a sunken Roman archaeological site in central Alexandria, a short walk from Misr railway station and Horreya Road. It holds a small marble theatre, late-Roman lecture halls, baths and the bird mosaics of the Villa of the Birds. It is open 8am–5pm daily, and 1.5–2 hours covers it comfortably.
+quickAnswer: Kom el Dikka is a sunken Roman archaeological site in central Alexandria, a short walk from Misr railway station and Horreya Road. It holds a small marble theatre, late-Roman lecture halls, baths and the bird mosaics of the Villa of the Birds. It is open 9am–5pm daily, and 1.5–2 hours covers it comfortably.
 faq:
   - q: Where is Kom el Dikka and how do I get there?
     a: It is in the Al Attarin district of central Alexandria, just off Horreya Road and a short walk from Misr railway station. Taxis and ride-hail apps know it by name. From the Corniche, it is about fifteen minutes on foot up Nabi Daniel Street.
   - q: What are the opening hours?
-    a: 8am–5pm every day. Hours at Egyptian archaeological sites can change around holidays and Ramadan, so check before you go.
+    a: 9am–5pm every day, with last entry at 4pm. During Ramadan last entry is at 3pm.
   - q: How long should I spend at Kom el Dikka?
     a: Allow 1.5–2 hours to see the theatre, lecture halls, baths, the Villa of the Birds mosaics and the garden of statues raised from the harbour.
   - q: Is the Villa of the Birds included in the ticket?
@@ -54,6 +55,7 @@ faq:
     a: The Alexandria National Museum is a short walk away on Horreya Road, and the Attarine market is right next door. Pompey's Pillar and the Catacombs of Kom el Shoqafa are a short taxi ride southwest.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A Roman city below the traffic
@@ -84,7 +86,7 @@ Near the entrance, an open-air garden holds granite and limestone pieces raised 
 
 ## Walking the site well
 
-The site rewards a slow pace and a little planning. It is open 8am–5pm every day, but archaeological sites in Egypt can shift hours around holidays and Ramadan, so check before you set out. Arriving near opening usually beats any tour groups and the midday glare off the pale stone.
+The site rewards a slow pace and a little planning. It is open 9am–5pm every day, with last entry at 4pm, or at 3pm during Ramadan. Arriving near opening usually beats any tour groups and the midday glare off the pale stone.
 
 - **Tickets:** buy at the gate; current prices are posted there
 - **Payment:** carry Egyptian pounds in small notes in case card payment is unavailable

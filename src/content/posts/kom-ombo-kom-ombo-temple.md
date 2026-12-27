@@ -22,22 +22,13 @@ gallery: []
 place:
   id: ChIJpdcaWLEPNhQR_CT0Asrvvzw
   name: Kom Ombo Temple
-  address: 'Nagoa Ash Shatb, Markaz Kom Ombo, Aswan Governorate 1281301, Egypt'
+  address: Nagoa Ash Shatb, Markaz Kom Ombo, Aswan Governorate 1281301, Egypt
   rating: 4.7
   userRatingsTotal: 6123
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4377481013739398396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4377481013739398396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.452133200000002
   lng: 32.9284319
-  openingHours:
-    - 'Monday: 7:00 AM – 9:00 PM'
-    - 'Tuesday: 7:00 AM – 9:00 PM'
-    - 'Wednesday: 7:00 AM – 9:00 PM'
-    - 'Thursday: 7:00 AM – 9:00 PM'
-    - 'Friday: 7:00 AM – 9:00 PM'
-    - 'Saturday: 7:00 AM – 9:00 PM'
-    - 'Sunday: 7:00 AM – 9:00 PM'
   busyness:
     updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
@@ -60,11 +51,6 @@ place:
       - 13
       - 14
       - 15
-      - 16
-      - 17
-      - 18
-      - 19
-      - 20
     weekendBusy:
       - 16
       - 17
@@ -72,38 +58,33 @@ place:
       - 19
       - 20
     venueId: ven_777a76767273413054435f5251684e50454c57616364704a496843
+  openingHours:
+    - 'Monday: 7:00 AM – 9:00 PM'
+    - 'Tuesday: 7:00 AM – 9:00 PM'
+    - 'Wednesday: 7:00 AM – 9:00 PM'
+    - 'Thursday: 7:00 AM – 9:00 PM'
+    - 'Friday: 7:00 AM – 9:00 PM'
+    - 'Saturday: 7:00 AM – 9:00 PM'
+    - 'Sunday: 7:00 AM – 9:00 PM'
+  hoursSource: https://egymonuments.gov.eg/en/monuments/kom-ombo-temple
 tags:
   - kom ombo
   - hidden gem
 quickAnswer: Kom Ombo Temple sits on a bend of the Nile at Kom Ombo, about 45km north of Aswan, and it is the only major Egyptian temple built as two mirrored halves, one for the crocodile god Sobek and one for the falcon god Haroeris. It opens 7am–9pm. It's calmest 7am–9am and 11am–1pm on weekdays, so avoid weekend evenings from 4pm–9pm, when the cruise boats are in.
 faq:
   - q: When is the quietest time to visit Kom Ombo Temple?
-    a: >-
-      On weekdays it's typically calmest 7am–9am and 11am–1pm. At weekends it
-      stays quiet from 7am–4pm, then gets busiest from 4pm–9pm as cruise groups
-      arrive.
+    a: On weekdays it's typically calmest 7am–9am and 11am–1pm. At weekends it stays quiet from 7am–4pm, then gets busiest from 4pm–9pm as cruise groups arrive.
   - q: How long do I need at Kom Ombo Temple?
-    a: >-
-      Allow 1–1.5 hours for the double temple, the Nilometer and the Crocodile
-      Museum next door. Give it longer if you want to study the reliefs closely.
+    a: Allow 1–1.5 hours for the double temple, the Nilometer and the Crocodile Museum next door. Give it longer if you want to study the reliefs closely.
   - q: How do I get to Kom Ombo Temple from Aswan?
-    a: >-
-      It's about 45km north of Aswan, roughly an hour by car or taxi. Most
-      visitors arrive by Nile cruise, which docks right below the temple, or on
-      a road trip combined with Edfu.
+    a: It's about 45km north of Aswan, roughly an hour by car or taxi. Most visitors arrive by Nile cruise, which docks right below the temple, or on a road trip combined with Edfu.
   - q: Can I visit Kom Ombo Temple at night?
-    a: >-
-      At the moment it opens until 9pm and is floodlit after dark. Hours change
-      through the year, so confirm on the official antiquities site before you
-      plan an evening visit.
+    a: It stays open until 9pm and is floodlit after dark. Last entry is at 8pm all year, Ramadan included.
   - q: What is the temple famous for?
-    a: >-
-      It's a symmetrical double temple dedicated to Sobek and Haroeris. It's
-      known for the relief often read as surgical instruments, its Nilometer,
-      and the mummified sacred crocodiles in the adjoining museum.
+    a: It's a symmetrical double temple dedicated to Sobek and Haroeris. It's known for the relief often read as surgical instruments, its Nilometer, and the mummified sacred crocodiles in the adjoining museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-10'
+updatedDate: '2026-12-27'
 ---
 
 ## Two temples under one roof
@@ -130,7 +111,7 @@ Most visitors come on a Nile cruise between Luxor and Aswan. The landing stage s
 
 The temple stands a few kilometres outside Kom Ombo town, among sugarcane fields. If you travel independently, a taxi or pre-arranged driver from Aswan is simpler than local transport. Edfu's Temple of Horus lies further north and pairs naturally with this one in a single day.
 
-Google lists 7am–9pm every day. Opening hours at Egyptian antiquities sites shift with the season and around holidays, so check the Ministry of Tourism and Antiquities site for this month's times.
+The temple is open 7am–9pm every day, with last entry at 8pm all year, Ramadan included.
 
 ## Beating the cruise-boat tide
 

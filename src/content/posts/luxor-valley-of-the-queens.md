@@ -18,22 +18,14 @@ gallery: []
 place:
   id: ChIJP32G5TcWSRQR0m4PRgyYXSc
   name: Valley of the Queens
-  address: 'PHHV+368, Luxor, Luxor Governorate 1340410, Egypt'
+  address: PHHV+368, Luxor, Luxor Governorate 1340410, Egypt
   rating: 4.5
   userRatingsTotal: 2414
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2836590518795726546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2836590518795726546&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.7276584
   lng: 32.5930858
-  openingHours:
-    - 'Monday: 6:00 AM – 5:00 PM'
-    - 'Tuesday: 6:00 AM – 5:00 PM'
-    - 'Wednesday: 6:00 AM – 5:00 PM'
-    - 'Thursday: 6:00 AM – 5:00 PM'
-    - 'Friday: 6:00 AM – 5:00 PM'
-    - 'Saturday: 6:00 AM – 5:00 PM'
-    - 'Sunday: 6:00 AM – 5:00 PM'
+  hoursOmitted: last entry changes with the season and during Ramadan
 tags:
   - luxor
   - Valley of the Queens
@@ -44,14 +36,14 @@ faq:
   - q: Is the tomb of Nefertari included in the standard ticket?
     a: No. Nefertari's tomb (QV66) needs a separate premium ticket and has strictly limited time inside. Current prices are posted at the ticket office and on the official Egyptian antiquities ticketing site.
   - q: What are the opening hours, and when should I go?
-    a: It opens 6am to 5pm, but West Bank hours shift through the year, so check the official site for this month's times. Arriving early gives cooler air, and you usually get there before tour groups coming over from the Valley of the Kings.
+    a: It opens at 6am every day. Last entry is at 5pm in summer and at 4pm in winter and during Ramadan. Arriving early gives cooler air, and you usually get there before tour groups coming over from the Valley of the Kings.
   - q: How long do I need at the Valley of the Queens?
     a: Allow about 1.5–2 hours to see the open tombs, and longer if you add Nefertari. It fits easily into a half day with Medinet Habu and Deir el-Medina nearby.
   - q: Which tombs are open to visitors?
     a: Only a few are open at any time, and they rotate. Amenherkhepshef (QV55), Khaemwaset (QV44) and Titi (QV52) are often open. Check the list at the gate on the day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 The road ends in a dead-end wadi of pale limestone. Low cliffs close in on three sides, and the walkways are swept gravel. Small doorways lead into the rock, each fronted by a metal gate and a little shaded sign. From the car park you see almost nothing of what you came for. Everything is underground.
@@ -90,7 +82,7 @@ Plan for it:
 
 The valley is on the West Bank, across the Nile from Luxor town and Karnak. Most visitors cross by the road bridge south of the city in a taxi or with a hired driver. You can also take the local public ferry from the East Bank corniche near Luxor Temple, then pick up a taxi on the far side.
 
-From the West Bank landing, the road runs inland through sugar cane fields past the Colossi of Memnon. The Valley of the Queens is a few minutes beyond, at the foot of the Theban hills. There's no meaningful public transport into the wadi itself, so arrange your driver to wait for you.
+From the West Bank landing, the road runs inland through sugar cane fields past the Colossi of Memnon. The Valley of the Queens is a few minutes beyond, at the foot of the Theban hills. There's no meaningful public transport into the wadi itself, so arrange for your driver to wait for you.
 
 ## Tickets, guards and baksheesh at the tomb doors
 
@@ -107,7 +99,7 @@ Ticket prices change, and the current rates are posted at the ticket office and 
 
 ## Beating the heat in the wadi
 
-The open valley has almost no shade, and the limestone reflects the sun back at you. It opens at 6am and closes at 5pm every day. Opening times on the West Bank shift through the year, though, so confirm this month's hours on the official site before you set out.
+The open valley has almost no shade, and the limestone reflects the sun back at you. It opens at 6am every day. Last entry is at 5pm in summer and at 4pm in winter and during Ramadan.
 
 Arriving close to opening means cooler air on the walk between tombs. Tour groups often do the Valley of the Kings first and reach the Queens later in the morning, so an early start usually puts you ahead of them. Allow 1.5–2 hours, longer if you add Nefertari.
 
@@ -122,4 +114,4 @@ The valley sits close to several other sites, which makes it easy to build a hal
 - **Colossi of Memnon**: the two seated statues of Amenhotep III, on the road back toward the Nile
 - **The Ramesseum**: Ramesses II's mortuary temple, a little further north
 
-Pairing the princes' tombs with their father's temple at Medinet Habu ties the day together. The same king who painted himself guiding his sons here built that temple a few kilometres away.
+Pairing the princes' tombs with their father's temple at Medinet Habu ties the day together. The same king who is shown guiding his sons here built that temple a few kilometres away.

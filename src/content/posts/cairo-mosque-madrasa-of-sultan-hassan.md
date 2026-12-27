@@ -39,12 +39,12 @@ place:
 tags:
   - "cairo"
   - "Mosque-Madrasa of Sultan Hassan"
-quickAnswer: The Mosque-Madrasa of Sultan Hassan stands on Midan Salah al-Din in Cairo's El Khalifa district, directly below the Citadel and facing Al-Rifa'i Mosque. It opens 9am–5pm, though a working mosque's hours shift with prayers and holidays, so check before going. Allow about an hour, dress with shoulders and knees covered, and pair it with Al-Rifa'i across the street.
+quickAnswer: The Mosque-Madrasa of Sultan Hassan stands on Midan Salah al-Din in Cairo's El Khalifa district, directly below the Citadel and facing Al-Rifa'i Mosque. It opens 9am–5pm, with last entry at 4pm. Allow about an hour, dress with shoulders and knees covered, and pair it with Al-Rifa'i across the street.
 faq:
   - q: How do I get to the Mosque-Madrasa of Sultan Hassan?
     a: Take a taxi or ride-hailing car to Midan Salah al-Din (Midan al-Qal'a), the square below the Citadel. No metro station is conveniently close. On foot, you can walk south from Bab Zuwayla along Darb al-Ahmar.
   - q: What are the opening hours?
-    a: Google lists 9am–5pm. Hours change with prayer times, Ramadan and religious holidays, and visitors are asked to pause during prayers, especially the Friday midday prayer. Check before you go.
+    a: It opens 9am–5pm every day. Last entry is at 4pm, or at 3pm during Ramadan. Visitors are asked to pause during prayers, especially the Friday midday prayer.
   - q: What should I wear?
     a: Cover your shoulders and knees. Women should bring a headscarf. You will take off your shoes or wear cloth covers before stepping onto the courtyard stone.
   - q: How long should I spend there?
@@ -53,6 +53,7 @@ faq:
     a: Al-Rifa'i Mosque faces it directly, and the Citadel of Saladin with the Mosque of Muhammad Ali is just uphill. The Blue Mosque of Aqsunqur is about ten minutes' walk north along Bab al-Wazir.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A Stone Cliff Below the Citadel
@@ -65,7 +66,7 @@ Sultan an-Nasir Hasan began the building in 1356. It was still unfinished when h
 
 A dim, angled corridor turns you away from the street. Then you are in the open courtyard, the *sahn*, paved in stone and open to the sky. An ablution fountain under a domed canopy sits at its centre.
 
-Four enormous vaulted halls, the iwans, open off each side. Each one housed a teaching school for one of the four Sunni schools of law:
+Four enormous vaulted halls, the iwans, open off it, one on each side. Each one housed a teaching school for one of the four Sunni schools of law:
 
 - **Shafi'i**
 - **Hanafi**
@@ -98,7 +99,7 @@ This is a place of prayer first and a monument second. The visit goes smoothly w
 - **Tickets:** buy at the kiosk at the entrance. The current price is posted there, and the ticket has commonly covered Al-Rifa'i as well, so ask.
 - **Attendants:** custodians may offer to show you the echo in an iwan or point out details. This is offered in exchange for a tip. A polite "la, shukran" (no, thank you) is fine if you'd rather wander alone.
 
-Google lists 9am–5pm. Hours here shift through the year, around Ramadan, and on religious holidays. Arriving soon after opening usually beats the tour groups that work the Citadel loop later in the morning.
+The mosque opens 9am–5pm every day, with last entry at 4pm, or at 3pm during Ramadan. Arriving soon after opening usually beats the tour groups that work the Citadel loop later in the morning.
 
 ## Across the Square and Up the Hill
 

@@ -24,22 +24,13 @@ gallery:
 place:
   id: ChIJbYRFqhYWSRQRy7x0-8trRYI
   name: Ramesseum
-  address: 'Al Qarna, Luxor Governorate 1341711, Egypt'
+  address: Al Qarna, Luxor Governorate 1341711, Egypt
   rating: 4.7
   userRatingsTotal: 969
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9387027522164931787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9387027522164931787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.7281487
   lng: 32.6104348
-  openingHours:
-    - 'Monday: 6:00 AM – 5:00 PM'
-    - 'Tuesday: 6:00 AM – 5:00 PM'
-    - 'Wednesday: 6:00 AM – 5:00 PM'
-    - 'Thursday: 6:00 AM – 5:00 PM'
-    - 'Friday: 6:00 AM – 5:00 PM'
-    - 'Saturday: 6:00 AM – 5:00 PM'
-    - 'Sunday: 6:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-09T00:00:00.000Z
     weekdayBusy:
@@ -54,40 +45,25 @@ place:
       - 13
       - 14
     venueId: ven_4959527274382d307837795251525357596871465259624a496843
+  hoursOmitted: last entry changes with the season and during Ramadan
 tags:
   - luxor
   - Ramesseum
-quickAnswer: The Ramesseum is the mortuary temple of Ramesses II at Al Qarna on Luxor's West Bank. It sees far fewer visitors than the Valley of the Kings, and it holds the fallen colossus behind Shelley's "Ozymandias" and carved scenes of the Battle of Qadesh. It opens 6am–5pm, so plan 60–90 minutes and avoid weekends between 10am and 3pm, when it usually gets busiest.
+quickAnswer: The Ramesseum is the mortuary temple of Ramesses II at Al Qarna on Luxor's West Bank. It sees far fewer visitors than the Valley of the Kings, and it holds the fallen colossus behind Shelley's "Ozymandias" and carved scenes of the Battle of Qadesh. It opens at 6am, with last entry at 5pm in summer and at 4pm in winter. Plan 60–90 minutes and avoid weekends between 10am and 3pm, when it usually gets busiest.
 faq:
   - q: When is the quietest time to visit the Ramesseum?
-    a: >-
-      The crowd forecast doesn't name a quietest window. It does say weekends
-      are usually busiest between 10am and 3pm, so avoid those hours. An early
-      arrival soon after the current 6am opening gives you cooler air and better
-      light on the reliefs.
+    a: Weekends are usually busiest between 10am and 3pm, so avoid those hours. Arriving soon after the 6am opening gives you cooler air and better light on the reliefs.
   - q: How do I get to the Ramesseum from Luxor city?
-    a: >-
-      Cross to the West Bank by public ferry, motorboat, or taxi over the Luxor
-      Bridge. The temple is at Al Qarna, a short drive from the Colossi of
-      Memnon. Ask your hotel or driver where Ramesseum tickets are currently
-      sold before you cross.
+    a: Cross to the West Bank by public ferry, motorboat, or taxi over the Luxor Bridge. The temple is at Al Qarna, a short drive from the Colossi of Memnon. Ask your hotel or driver where Ramesseum tickets are currently sold before you cross.
   - q: How long should I spend at the Ramesseum?
-    a: >-
-      Plan 60–90 minutes. That covers the fallen colossus, the Qadesh and Dapur
-      reliefs, the hypostyle hall and the mud-brick storerooms at the back.
+    a: Plan 60–90 minutes. That covers the fallen colossus, the Qadesh and Dapur reliefs, the hypostyle hall and the mud-brick storerooms at the back.
   - q: Is the Ramesseum the statue from Shelley's 'Ozymandias'?
-    a: >-
-      Yes, it's the site linked to the poem. Shelley drew on Diodorus Siculus's
-      description of the 'Tomb of Ozymandias'. The fallen granite colossus of
-      Ramesses II still lies in the second court.
+    a: Yes, it's the site linked to the poem. Shelley drew on Diodorus Siculus's description of the 'Tomb of Ozymandias'. The fallen granite colossus of Ramesses II still lies in the second court.
   - q: What else is nearby on the West Bank?
-    a: >-
-      Medinet Habu, Deir el-Medina, the Colossi of Memnon, Deir el-Bahari and
-      the Valley of the Kings are all a short drive away. That makes it easy to
-      fit the Ramesseum into a full West Bank day.
+    a: Medinet Habu, Deir el-Medina, the Colossi of Memnon, Deir el-Bahari and the Valley of the Kings are all a short drive away. That makes it easy to fit the Ramesseum into a full West Bank day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-27'
 ---
 
 ## A King Lying on His Face
@@ -100,7 +76,7 @@ Everything here is on that scale and in that condition. The pylons are cracked a
 
 Two English poems came out of this broken stone. In the first century BC the Greek historian Diodorus Siculus described a "Tomb of Ozymandias", taking the name from a Greek rendering of Ramesses' throne name, User-maat-re. Percy Bysshe Shelley read that account and wrote his sonnet in 1817. Its "vast and trunkless legs of stone" have been tied to this site ever since.
 
-The poem's timing matters. Around the same time, a huge carved bust from the Ramesseum was being shipped to London. It is known as the Younger Memnon and it is now in the British Museum. So the colossus you see on the ground is only part of what left this temple. Reading the sonnet before you go is worth the two minutes; reading it again beside the torso hits harder.
+The poem's timing matters. Around the same time, a huge carved bust from the Ramesseum was being shipped to London. It is known as the Younger Memnon and it is now in the British Museum. The fallen colossus you see on the ground is a different statue, and it never left the temple. Reading the sonnet before you go is worth the two minutes; reading it again beside the torso hits harder.
 
 Look for these in the second court:
 
@@ -138,7 +114,7 @@ The guardians decide how much you see. Uniformed guards, called ghaffirs, watch 
 
 A polite "la, shukran" (no, thank you) works if you'd rather wander alone. Say it once, smile, and keep walking. Don't climb on the fallen statue or the pillars, however tempting the photo.
 
-Timing is the other half. The site opens at 6am and closes at 5pm. Hours across Luxor's temples move with the season, so check the official Egyptian antiquities site for this month's times. Try not to arrive on a weekend between 10am and 3pm, which is when it usually gets busiest. On top of that, the midday sun on open stone is punishing.
+Timing is the other half. The site opens at 6am every day. Last entry is at 5pm in summer and at 4pm in winter and during Ramadan. Try not to arrive on a weekend between 10am and 3pm, which is when it usually gets busiest. On top of that, the midday sun on open stone is punishing.
 
 The easy win is to go early, before 10am, when the low light shows up the reliefs. There's very little shade outside the hypostyle hall, so bring water and a hat. Allow 60–90 minutes, longer if you want to read the Qadesh walls properly.
 

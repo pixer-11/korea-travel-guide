@@ -19,61 +19,49 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Taposiris_Magna_Lighthouse.JPG"
 place:
-  id: "ChIJYWFD786G9RQRM4YoExk4c5Q"
-  name: "Taposiris Magna"
-  address: "WGW9+FF8, ADH Dheraa Al Bahri, Borg El Arab, Alexandria Governorate 5217120, Egypt"
+  id: ChIJYWFD786G9RQRM4YoExk4c5Q
+  name: Taposiris Magna
+  address: WGW9+FF8, ADH Dheraa Al Bahri, Borg El Arab, Alexandria Governorate 5217120, Egypt
   rating: 4.5
   userRatingsTotal: 167
-  googleMapsUrl: "https://maps.google.com/?cid=10696955220281820723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10696955220281820723&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 30.946167
   lng: 29.518694000000004
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
   busyness:
-    updated: 2026-11-11
+    updated: 2026-11-11T00:00:00.000Z
     weekdayQuiet:
       - 16
-      - 18
-      - 19
     weekendQuiet:
-      - 7
-      - 11
       - 12
       - 13
       - 14
-      - 21
-      - 22
     weekendBusy:
       - 7
       - 8
       - 9
       - 10
       - 11
-    venueId: "ven_513563346b78456f59344d5251523947363837444657594a496843"
+    venueId: ven_513563346b78456f59344d5251523947363837444657594a496843
+  hoursOmitted: no posted opening hours; the ticket window keeps daytime hours
 tags:
   - "alexandria"
   - "historic site"
-quickAnswer: "Taposiris Magna sits on a limestone ridge at Abusir, near Borg El Arab, about 45 km west of central Alexandria. It's a Ptolemaic temple of Osiris with a lighthouse-shaped tower beside it, and two hours is enough for both. BestTime's forecast puts the quietest weekday windows at 4pm–5pm and 6pm–8pm, and weekend mornings from 7am–12pm are the ones to avoid."
+quickAnswer: Taposiris Magna sits on a limestone ridge at Abusir, near Borg El Arab, about 45 km west of central Alexandria. It's a Ptolemaic temple of Osiris with a lighthouse-shaped tower beside it, and two hours is enough for both. Go in daylight, and avoid Saturday and Sunday mornings, which are usually the busiest.
 faq:
-  - q: "How do I get to Taposiris Magna from Alexandria?"
-    a: "Take a taxi or ride-hail car west along the International Coastal Road towards Marsa Matruh. It's about 45 km and roughly an hour's drive. Ask the driver to wait, because return rides are hard to find out at Abusir."
-  - q: "When is the quietest time to visit?"
-    a: "According to BestTime's forecast, the quietest weekday windows are 4pm–5pm and 6pm–8pm. On weekends it's 12pm–3pm and 9pm–11pm. Avoid 7am–12pm on weekends, which is usually the busiest stretch."
-  - q: "How long should I spend there?"
-    a: "Allow 1.5–2 hours to walk the temple enclosure, climb the pylon and see the Abusir lighthouse tower."
-  - q: "Is this where Cleopatra's tomb is?"
-    a: "Kathleen Martínez's team is searching for it here, but no tomb has been confirmed. Active dig areas may be fenced off."
-  - q: "What else is nearby?"
-    a: "Borg El Arab Airport is close by, and the North Coast beach resorts begin just to the west. That makes the site an easy stop on the way to or from either."
+  - q: How do I get to Taposiris Magna from Alexandria?
+    a: Take a taxi or ride-hail car west along the International Coastal Road towards Marsa Matruh. It's about 45 km and roughly an hour's drive. Ask the driver to wait, because return rides are hard to find out at Abusir.
+  - q: When is the quietest time to visit?
+    a: Weekday afternoons around 4pm are usually the quietest. On Saturdays and Sundays the crowd thins out between 12pm and 3pm. Avoid the mornings from 7am to 12pm on those two days, which are usually the busiest.
+  - q: How long should I spend there?
+    a: Allow 1.5–2 hours to walk the temple enclosure, climb the pylon and see the Abusir lighthouse tower.
+  - q: Is this where Cleopatra's tomb is?
+    a: Kathleen Martínez's team is searching for it here, but no tomb has been confirmed. Active dig areas may be fenced off.
+  - q: What else is nearby?
+    a: Borg El Arab Airport is close by, and the North Coast beach resorts begin just to the west. That makes the site an easy stop on the way to or from either.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A temple on the ridge at Abusir
@@ -98,13 +86,13 @@ There's no useful public transport, so you'll need a car. The usual route is wes
 - **Pairing:** the beach resorts of the North Coast begin just west of here. Borg El Arab Airport is also close, which makes this a good stop on your way in or out.
 - **Time on site:** 1.5–2 hours covers the temple and the tower without rushing.
 
-Google lists the site as open 24 hours. In practice the guards and the ticket window keep daytime schedules, so check locally before you plan anything outside daylight.
+The guards and the ticket window keep daytime schedules, so plan your visit for daylight.
 
 ## Walking the walls at Abusir
 
-Timing counts most on weekends. BestTime's forecast of typical foot traffic puts the busiest stretch at 7am–12pm on Saturdays and Sundays. That's when Alexandrian families and school groups drive out. Weekend crowds usually thin between 12pm and 3pm.
+Timing counts most on weekends. The busiest stretch is usually 7am–12pm on Saturdays and Sundays, and the crowds thin out between 12pm and 3pm.
 
-On weekdays the quietest windows are 4pm–5pm and 6pm–8pm. A late-afternoon weekday visit also means lower sun over the ridge. The ground is open limestone with almost no shade, so bring water and a hat.
+On weekdays the quietest time is around 4pm. A late-afternoon visit also means lower sun over the ridge. The ground is open limestone with almost no shade, so bring water and a hat.
 
 - **Tickets:** pay at the gate. The current price is posted there and on Egypt's official antiquities ticketing pages.
 - **Guards:** site guards may offer to unlock a section or point out burial shafts. A small tip in Egyptian pounds is the normal thanks, so carry low-value notes.

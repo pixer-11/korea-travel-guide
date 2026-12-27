@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cairo-saladin-citadel
-srcHash: '461809e6b813'
+srcHash: '39c590e7387a'
 title: 'Ciudadela de Saladino: guía de viaje de El Cairo (4.6★)'
-description: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Su horario es de 8am–5pm. Con 4.6★ y 37,076 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Su horario es de 8am–5pm. Lo más tranquilo suele ser la franja de 8am–9am y la de 4pm–5pm. Conviene evitar los fines de semana entre las 10am y las 3pm. Para recorrer la Mezquita de Muhammad Ali, las mezquitas más antiguas y las murallas occidentales, calcule unas 2–3 horas.
+description: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Abre a las 8am (a las 9am en verano) y la última entrada es a las 4pm. Con 4.6★ y 37,076 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
+quickAnswer: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Abre a las 8am (a las 9am en verano) y la última entrada es a las 4pm. La primera hora tras la apertura suele ser la más tranquila. Conviene evitar los fines de semana entre las 10am y las 3pm. Para recorrer la Mezquita de Muhammad Ali, las mezquitas más antiguas y las murallas occidentales, calcule unas 2–3 horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Ciudadela de Saladino?
-    a: Tanto entre semana como en fin de semana, las horas más tranquilas suelen ser de 8am–9am y de 4pm–5pm. Procure no llegar un fin de semana entre las 10am y las 3pm, cuando se concentra la mayor afluencia.
+    a: Tanto entre semana como en fin de semana, la primera hora tras la apertura suele ser la más tranquila. Después de las 4pm vuelve a haber poca gente, pero la última entrada es a las 4pm, o a las 3:30pm durante el Ramadán, así que procure estar dentro para entonces. Procure no llegar un fin de semana entre las 10am y las 3pm, cuando se concentra la mayor afluencia.
   - q: ¿Cuánto tiempo conviene dedicar a la Ciudadela?
     a: Reserve 2–3 horas. Le bastarán para ver la Mezquita de Muhammad Ali, las de al-Nasir Muhammad y Suleyman Pasha, el mirador de la terraza occidental y, de paso, algún museo.
   - q: ¿Cómo se llega a la Ciudadela de Saladino?
@@ -49,7 +49,7 @@ Al asomarse a la balaustrada junto a la Mezquita de Muhammad Ali, El Cairo se de
 
 Más allá se extiende hacia el Nilo un bosque de alminares, antenas parabólicas y azoteas planas. Cuando se disipa la bruma, las pirámides de Guiza asoman tenuemente en el horizonte. Muchos días no llegan a verse, así que una vista despejada debe tomarse como un golpe de suerte y no como algo garantizado.
 
-A última hora de la tarde la luz de este lado es más suave. Como coincide con la franja tranquila de 4pm–5pm, a esa hora disfrutará a la vez de un cielo más amable y de una terraza con menos gente.
+A última hora de la tarde la luz de este lado es más suave. Después de las 4pm también disminuye la afluencia. La última entrada al recinto es a las 4pm, o a las 3:30pm durante el Ramadán, así que llegue antes y quédese hasta el cierre.
 
 ## Cómo subir a la colina
 
@@ -57,11 +57,11 @@ Ninguna estación de metro queda a una distancia cómoda a pie, y la subida desd
 
 Si ya está recorriendo El Cairo islámico, lo ideal es subir en coche y bajar después a pie. Desde la Mezquita del Sultán Hasán, un conductor le dejará en la puerta en pocos minutos. En hora punta el tráfico de Salah Salem puede volverse muy lento, así que calcule margen suficiente antes del cierre.
 
-El recinto abre de 8am–5pm todos los días de la semana. Los horarios de los monumentos egipcios cambian según la temporada y en algunos días festivos, por lo que conviene consultar los de este mes en la web oficial del Ministerio de Turismo y Antigüedades.
+El recinto abre todos los días a las 8am, o a las 9am en verano, y cierra a las 5pm. La última entrada es a las 4pm, o a las 3:30pm durante el Ramadán.
 
 ## Normas de visita en las mezquitas y entradas oficiales
 
-**Horarios.** Tanto entre semana como en fin de semana, las horas más tranquilas suelen ser de 8am–9am y de 4pm–5pm. Evite presentarse los fines de semana entre las 10am y las 3pm, cuando los grupos de autocar y las excursiones escolares abarrotan los patios de las mezquitas. En Egipto el fin de semana cae en viernes y sábado. Los viernes, las mezquitas en activo pueden cerrar a los turistas en torno a la oración del mediodía.
+**Horarios.** Tanto entre semana como en fin de semana, la primera hora tras la apertura suele ser la más tranquila. Evite presentarse los fines de semana entre las 10am y las 3pm, cuando los grupos de autocar y las excursiones escolares abarrotan los patios de las mezquitas. En Egipto el fin de semana cae en viernes y sábado. Los viernes, las mezquitas en activo pueden cerrar a los turistas en torno a la oración del mediodía.
 
 **Dentro de las mezquitas:**
 - Descálcese a la puerta. Normalmente hay encargados que vigilan el calzado, y es costumbre dejarles una pequeña propina en billetes locales.
@@ -81,4 +81,4 @@ Más que como excursión independiente, la Ciudadela funciona mejor como punto c
 - **Museo Gayer-Anderson**: dos casas comunicadas de época otomana, junto a Ibn Tulun.
 - **Parque Al-Azhar**: un jardín en ladera situado al norte, con vistas hacia la Ciudadela.
 
-Un buen orden es empezar por la Ciudadela a las 8am, bajar a las mezquitas a media mañana y dejar Ibn Tulun para después de comer. Así, cuando lleguen las horas de más afluencia del mediodía, ya habrá terminado la visita a la colina.
+Un buen orden es empezar por la Ciudadela a la hora de apertura, bajar a las mezquitas a media mañana y dejar Ibn Tulun para después de comer. Así, cuando lleguen las horas de más afluencia del mediodía, ya habrá terminado la visita a la colina.

@@ -57,7 +57,7 @@ faq:
   - q: When is the quietest time to visit Edfu Temple?
     a: Weekdays are typically quietest between 8am and 10am, and weekends between 9am and 10am. Large cruise groups usually fill the courtyard outside those windows.
   - q: What are Edfu Temple's opening hours?
-    a: It opens at 7am (6am on Wednesdays and Sundays) and closes at 5pm. Hours shift through the year, so check the official antiquities site for this month's times.
+    a: It opens at 7am (6am on Wednesdays and Sundays) and closes at 5pm. Last entry is at 4pm all year, Ramadan included.
   - q: How long do I need at Edfu Temple?
     a: Plan on 1.5–2 hours to see the pylon, courtyard, hypostyle halls, sanctuary and the Horus-and-Seth reliefs in the outer ambulatory.
   - q: How do I get to Edfu Temple from the cruise boat?
@@ -66,7 +66,7 @@ faq:
     a: Yes. Edfu is about 110 km south of Luxor and is a common stop on day tours by car between Luxor and Aswan, often paired with Kom Ombo.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-09'
+updatedDate: '2026-12-27'
 ---
 
 ## A temple with its roof still on
@@ -94,7 +94,7 @@ Coming independently? Edfu is a common stop on Luxor–Aswan day tours by car. I
 
 ## Beating the cruise crowds
 
-This is one of the busiest sights on the Nile, so timing matters more than anything else. Weekdays are usually quietest from 8am to 10am, and weekends from 9am to 10am. The gates open at 7am, or 6am on Wednesdays and Sundays. Hours shift through the year, so check the official antiquities site before you go.
+This is one of the busiest sights on the Nile, so timing matters more than anything else. Weekdays are usually quietest from 8am to 10am, and weekends from 9am to 10am. The gates open at 7am, or 6am on Wednesdays and Sundays. The last visitors are let in at 4pm.
 
 - **Fix the calèche fare before you climb in.** Agree whether it covers waiting time and the ride back.
 - **Expect baksheesh.** Guards may offer to point out a carving or let you into a side chamber, then expect a tip in return. Carry small Egyptian pound notes, or politely say no up front.

@@ -1,6 +1,6 @@
 ---
 title: 'Saladin Citadel: Cairo Travel Guide (4.6★)'
-description: Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa district, above Islamic Cairo. It opens 8am–5pm. 4.6★ (37,092 reviews). What visitors say, hours, and tips.
+description: Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa district, above Islamic Cairo. It opens at 8am (9am in summer), with last entry at 4pm. 4.6★ (37,092 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Cairo
 category: attraction
@@ -25,31 +25,18 @@ gallery:
 place:
   id: ChIJY-3CkKxAWBQRby736eSW2y8
   name: Saladin Citadel
-  address: 'Al Abageyah, El Khalifa, Cairo Governorate 4252360, Egypt'
+  address: Al Abageyah, El Khalifa, Cairo Governorate 4252360, Egypt
   rating: 4.6
   userRatingsTotal: 37092
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3448515849604247151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3448515849604247151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 30.028745699999998
   lng: 31.2597144
   phone: +20 2 25121735
-  openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-10T00:00:00.000Z
-    weekdayQuiet:
-      - 8
-      - 16
-    weekendQuiet:
-      - 8
-      - 16
+    weekdayQuiet: []
+    weekendQuiet: []
     weekendBusy:
       - 10
       - 11
@@ -57,39 +44,25 @@ place:
       - 13
       - 14
     venueId: ven_38793257536536333779625251425741784b6b43332d594a496843
+  hoursOmitted: opens an hour later in summer; last entry is an hour before closing
 tags:
   - cairo
   - historic site
-quickAnswer: Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa district, above Islamic Cairo. It opens 8am–5pm. The quietest times are usually 8am–9am and 4pm–5pm, and weekends between 10am and 3pm are the hours to avoid. Plan on 2–3 hours for the Muhammad Ali Mosque, the older mosques and the western ramparts.
+quickAnswer: Saladin Citadel sits on a spur of the Muqattam Hills in Cairo's El Khalifa district, above Islamic Cairo. It opens at 8am (9am in summer), with last entry at 4pm. The first hour after opening is usually the quietest, and weekends between 10am and 3pm are the hours to avoid. Plan on 2–3 hours for the Muhammad Ali Mosque, the older mosques and the western ramparts.
 faq:
   - q: When is the quietest time to visit Saladin Citadel?
-    a: >-
-      The quietest hours are usually 8am–9am and 4pm–5pm, on weekdays and
-      weekends alike. Try not to arrive between 10am and 3pm on weekends, when
-      the crowds are at their peak.
+    a: The first hour after opening is usually the quietest, on weekdays and weekends alike. It's quiet again after 4pm, but last entry is at 4pm, or at 3:30pm during Ramadan, so be inside by then. Try not to arrive between 10am and 3pm on weekends, when the crowds are at their peak.
   - q: How long should I spend at the Citadel?
-    a: >-
-      Allow 2–3 hours. That covers the Muhammad Ali Mosque, the mosques of
-      al-Nasir Muhammad and Suleyman Pasha, the western terrace view and a quick
-      look at one museum.
+    a: Allow 2–3 hours. That covers the Muhammad Ali Mosque, the mosques of al-Nasir Muhammad and Suleyman Pasha, the western terrace view and a quick look at one museum.
   - q: How do I get to Saladin Citadel?
-    a: >-
-      Take a taxi, Uber or Careem and ask for the visitor entrance on Salah
-      Salem Road. No metro station is within easy walking distance, and the walk
-      up from Islamic Cairo climbs along busy roads.
+    a: Take a taxi, Uber or Careem and ask for the visitor entrance on Salah Salem Road. No metro station is within easy walking distance, and the walk up from Islamic Cairo climbs along busy roads.
   - q: What should I wear to the Citadel's mosques?
-    a: >-
-      Cover your shoulders and knees, and remove your shoes at the mosque doors.
-      Women should bring a scarf to cover their hair, although loaners are
-      sometimes available at the entrance.
+    a: Cover your shoulders and knees, and remove your shoes at the mosque doors. Women should bring a scarf to cover their hair, although loaners are sometimes available at the entrance.
   - q: Can you see the pyramids from the Citadel?
-    a: >-
-      On clear days the Giza pyramids are faintly visible from the western
-      terrace beside the Muhammad Ali Mosque. Cairo's haze often hides them, so
-      don't count on it.
+    a: On clear days the Giza pyramids are faintly visible from the western terrace beside the Muhammad Ali Mosque. Cairo's haze often hides them, so don't count on it.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-10'
+updatedDate: '2026-12-27'
 ---
 ## A fortress built to watch for Crusaders
 
@@ -122,7 +95,7 @@ Walk to the balustrade beside the Muhammad Ali Mosque and Cairo opens out below 
 
 Past them stretches a forest of minarets, satellite dishes and flat rooftops running toward the Nile. When the haze lifts, the Giza pyramids show up faintly on the far horizon. Many days they don't appear, so take a clear view as luck rather than a promise.
 
-The light on this side is softest in the late afternoon. That lines up neatly with the 4pm–5pm quiet window, so you get a gentler sky and fewer people on the terrace together.
+The light on this side is softest in the late afternoon. The crowd thins out after 4pm as well. Last entry is at 4pm, or at 3:30pm during Ramadan, so arrive before then and stay until the site closes.
 
 ## Getting up the hill
 
@@ -130,11 +103,11 @@ No metro station puts you within easy walking distance, and the climb from Islam
 
 If you are already exploring Islamic Cairo, ride up and walk down afterward. From the Sultan Hassan Mosque, a driver can have you at the gate in a few minutes. Traffic on Salah Salem can slow down sharply at rush hour, so leave yourself time before closing.
 
-The site opens 8am–5pm every day of the week. Hours at Egyptian monuments shift with the season and on some holidays, so check this month's times on the official Ministry of Tourism and Antiquities site.
+The site opens every day at 8am, or at 9am in summer, and closes at 5pm. Last entry is at 4pm, or at 3:30pm during Ramadan.
 
 ## Mosque etiquette and official tickets
 
-**Timing.** The quietest hours are typically 8am–9am and 4pm–5pm, on weekdays and weekends alike. Weekends between 10am and 3pm are when coach groups and school trips fill the mosque courtyards, so don't show up then. Egypt's weekend falls on Friday and Saturday. On Fridays, the working mosques may close to sightseers around midday prayer.
+**Timing.** The first hour after opening is typically the quietest, on weekdays and weekends alike. Weekends between 10am and 3pm are when coach groups and school trips fill the mosque courtyards, so don't show up then. Egypt's weekend falls on Friday and Saturday. On Fridays, the working mosques may close to sightseers around midday prayer.
 
 **Inside the mosques:**
 - Take your shoes off at the door. Attendants usually watch them, and leaving a small tip in local notes is normal.
@@ -154,4 +127,4 @@ The Citadel works best as the high point of a longer day in historic Cairo, not 
 - **Gayer-Anderson Museum**: two linked Ottoman-era houses beside Ibn Tulun.
 - **Al-Azhar Park**: a hillside garden to the north, with views back toward the Citadel.
 
-A good order is the Citadel at 8am, the mosques below by late morning, and Ibn Tulun after lunch. That puts the busiest midday hours on the hill behind you.
+A good order is the Citadel at opening, the mosques below by late morning, and Ibn Tulun after lunch. That puts the busiest midday hours on the hill behind you.

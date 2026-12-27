@@ -20,32 +20,33 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Unfinished_obelisk_in_Aswan_-_03.jpg"
 place:
-  id: "ChIJP6ozXKpkNhQRxoYwGxoXv6E"
-  name: "Unfinished Obelisk"
-  address: "3VGW+RCF, Luxor - Aswan, Sheyakhah Oula, Aswan, Aswan Governorate 1241771, Egypt"
+  id: ChIJP6ozXKpkNhQRxoYwGxoXv6E
+  name: Unfinished Obelisk
+  address: 3VGW+RCF, Luxor - Aswan, Sheyakhah Oula, Aswan, Aswan Governorate 1241771, Egypt
   rating: 4.3
   userRatingsTotal: 5788
-  googleMapsUrl: "https://maps.google.com/?cid=11655059761550886598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=11655059761550886598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 24.0768973
   lng: 32.895437
   openingHours:
-    - "Monday: 7:00 AM – 4:00 PM"
-    - "Tuesday: 7:00 AM – 4:00 PM"
-    - "Wednesday: 7:00 AM – 4:00 PM"
-    - "Thursday: 7:00 AM – 4:00 PM"
-    - "Friday: 7:00 AM – 4:00 PM"
-    - "Saturday: 7:00 AM – 4:00 PM"
-    - "Sunday: 7:00 AM – 4:00 PM"
+    - 'Monday: 7:00 AM – 4:00 PM'
+    - 'Tuesday: 7:00 AM – 4:00 PM'
+    - 'Wednesday: 7:00 AM – 4:00 PM'
+    - 'Thursday: 7:00 AM – 4:00 PM'
+    - 'Friday: 7:00 AM – 4:00 PM'
+    - 'Saturday: 7:00 AM – 4:00 PM'
+    - 'Sunday: 7:00 AM – 4:00 PM'
+  hoursSource: https://egymonuments.gov.eg/en/monuments/the-unfinished-obelisk
 tags:
   - "aswan"
   - "Unfinished Obelisk"
-quickAnswer: 'The Unfinished Obelisk lies in Aswan''s ancient Northern Quarries, a short taxi ride south of the city centre near the Fatimid Cemetery and the Nubian Museum. Plan 30–60 minutes and come early: the site opens at 7am and closes at 4pm, and the open granite gives almost no shade by midday. Hours shift through the year, so check the official antiquities site before you go.'
+quickAnswer: 'The Unfinished Obelisk lies in Aswan''s ancient Northern Quarries, a short taxi ride south of the city centre near the Fatimid Cemetery and the Nubian Museum. Plan 30–60 minutes and come early: the site opens at 7am and closes at 4pm, with last entry at 3pm, and the open granite gives almost no shade by midday.'
 faq:
   - q: How long do I need at the Unfinished Obelisk?
     a: Most visitors spend 30–60 minutes. That covers the walkway around the obelisk, the raised viewing platform and the tool-marked quarry faces nearby.
   - q: What time does the Unfinished Obelisk open?
-    a: It opens at 7am and closes at 4pm. Hours change with the season, so check the official Egyptian antiquities site for this month's times.
+    a: It opens at 7am and closes at 4pm every day. Last entry is at 3pm all year, Ramadan included.
   - q: How do I get there from central Aswan?
     a: Take a taxi or go with a tour driver. The site is in the Northern Quarries on the southern edge of town, near the Fatimid Cemetery and the Nubian Museum. Agree the fare before you set off.
   - q: What can I combine it with?
@@ -54,6 +55,7 @@ faq:
     a: Hardly any. The quarry is open granite that reflects the heat, so go early in the day and bring a hat and plenty of water.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A monument still lying in the ground
@@ -83,7 +85,7 @@ Plenty of people fit it into a morning loop with the Aswan High Dam and Philae T
 
 This is a very popular site with very little shade. The quarry is bare granite in a bowl, and it reflects the sun back at you. The site opens at 7am, and arriving near then gives you the coolest air and the best odds of reaching the viewing platform before the tour coaches. Those coaches tend to follow the same High Dam and Philae circuit.
 
-The listed closing time is 4pm, though hours change with the season. Don't plan a late-afternoon visit without checking first. In the hottest months, a dawn start isn't optional. Bring a hat and more water than you think 45 minutes needs.
+The site closes at 4pm and lets the last visitors in at 3pm, so don't plan a late-afternoon visit. In the hottest months, a dawn start isn't optional. Bring a hat and more water than you think 45 minutes needs.
 
 ## Ticket office, guards and the bazaar lane
 

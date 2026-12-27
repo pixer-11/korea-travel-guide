@@ -79,11 +79,11 @@ faq:
     a: Plan on 20–40 minutes for the museum. Add about an hour if you're also visiting the Temple of Kom Ombo, which most people do.
   - q: What will I see inside?
     a: Mummified crocodiles in glass cases, crocodile eggs and embalmed hatchlings, clay coffins, and images of the crocodile god Sobek, all in one dim room.
-  - q: What is the museum open?
-    a: Google lists it as open 7am–9pm every day of the week. Hours at Egyptian sites shift with the season and on holidays, so confirm with the official antiquities website or at the temple ticket office.
+  - q: When is the museum open?
+    a: It opens at 7am every day and stays open into the evening. The temple, where you buy the ticket, closes at 9pm and lets its last visitors in at 8pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-27'
 ---
 
 ## Sobek's Own Collection
@@ -109,7 +109,7 @@ Most people come one of three ways:
 - **Road from Aswan:** about 45 km north, usually on a day trip that also takes in Edfu.
 - **Kom Ombo town:** a short taxi or tuk-tuk ride from the town centre and the railway station.
 
-Google lists the museum as open 7am–9pm every day of the week. Hours at Egyptian antiquities sites change with the season and on holidays, so check the official antiquities website or ask at the temple ticket office before you plan a late visit.
+The museum opens at 7am every day and stays open into the evening. The temple, where you buy the ticket, closes at 9pm and lets its last visitors in at 8pm, so plan a late visit around that.
 
 ## Timing Around the Cruise Boats
 

@@ -1,6 +1,6 @@
 ---
 title: 'Valley of the Kings: Luxor Travel Guide (4.8★)'
-description: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It's open 6am–5pm. 4.8★ (23,784 reviews). What visitors say, hours, and tips.
+description: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It opens at 6am, with last entry at 5pm in summer and at 4pm in winter. 4.8★ (23,784 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction
@@ -24,31 +24,20 @@ gallery:
 place:
   id: ChIJ1_7etYo9SRQR2qnjovbMj3E
   name: Valley of the Kings
-  address: 'Luxor, Luxor Governorate 1340420, Egypt'
+  address: Luxor, Luxor Governorate 1340420, Egypt
   rating: 4.8
   userRatingsTotal: 23784
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8182984407622330842&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8182984407622330842&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.7401643
   lng: 32.601411
-  openingHours:
-    - 'Monday: 6:00 AM – 5:00 PM'
-    - 'Tuesday: 6:00 AM – 5:00 PM'
-    - 'Wednesday: 6:00 AM – 5:00 PM'
-    - 'Thursday: 6:00 AM – 5:00 PM'
-    - 'Friday: 6:00 AM – 5:00 PM'
-    - 'Saturday: 6:00 AM – 5:00 PM'
-    - 'Sunday: 6:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
       - 15
-      - 16
     weekendQuiet:
       - 14
       - 15
-      - 16
     weekendBusy:
       - 7
       - 8
@@ -56,13 +45,14 @@ place:
       - 10
       - 11
     venueId: ven_45336a4d62766f6a6e713252515253396f597465375f314a496843
+  hoursOmitted: last entry changes with the season and during Ramadan
 tags:
   - luxor
   - Valley of the Kings
-quickAnswer: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It's open 6am–5pm. The quietest window is usually 3pm–5pm on weekdays and 2pm–5pm at weekends, while weekend mornings from 7am to 12pm are the busiest.
+quickAnswer: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It opens at 6am, with last entry at 5pm in summer and at 4pm in winter. The quietest time is usually from 3pm on weekdays and from 2pm at weekends, while weekend mornings from 7am to 12pm are the busiest.
 faq:
   - q: When is the quietest time to visit the Valley of the Kings?
-    a: It's usually calmest from 3pm to 5pm on weekdays and from 2pm to 5pm at weekends. Avoid weekend mornings from 7am to 12pm, which are the busiest. Arrive early enough in the afternoon that the ticket office is still selling tickets.
+    a: It's usually calmest from 3pm on weekdays and from 2pm at weekends. Avoid weekend mornings from 7am to 12pm, which are the busiest. In winter and during Ramadan the last visitors are let in at 4pm, so leave yourself enough time for the tombs.
   - q: How do I get to the Valley of the Kings from Luxor?
     a: Cross to the West Bank by the Luxor Bridge, the public ferry or a motorboat. Then take a taxi past the Colossi of Memnon and up into the hills. Many visitors hire a driver for the day to combine it with Hatshepsut's temple and Medinet Habu.
   - q: Is Tutankhamun's tomb included in the standard ticket?
@@ -70,10 +60,10 @@ faq:
   - q: How long should I spend there?
     a: Plan on two to three hours for the standard tombs plus one add-on. Allow half a day if you want to see several of the separately ticketed tombs.
   - q: What are the opening hours?
-    a: It's open 6am–5pm every day. Hours on the West Bank shift through the year, so check the official site for the current month before you go.
+    a: It opens at 6am every day. Last entry is at 5pm in summer and at 4pm in winter and during Ramadan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A valley cut for the dead
@@ -107,9 +97,9 @@ Taxis can be hired for the morning or the whole day, and drivers will wait while
 
 ## Getting past the tour-bus wave
 
-Timing matters more here than at almost any other site in Luxor. The site opens 6am–5pm, though hours on the West Bank shift through the year, so confirm on the official Egyptian tourism site before you go. Weekend mornings from 7am to 12pm are the busiest stretch, when coach groups fill the corridors and queues build at the most popular doors.
+Timing matters more here than at almost any other site in Luxor. The site opens at 6am every day. Last entry is at 5pm in summer and at 4pm in winter and during Ramadan. Weekend mornings from 7am to 12pm are the busiest stretch, when coach groups fill the corridors and queues build at the most popular doors.
 
-It's usually calmest between 3pm and 5pm on weekdays and from 2pm to 5pm at weekends. The catch is the afternoon heat, which is fierce in summer. Ticket sales and individual tombs may stop before the gate closes, so don't leave it until the last hour.
+It's usually calmest from 3pm on weekdays and from 2pm at weekends. The catch is the afternoon heat, which is fierce in summer. Some tombs may close before the gate does, so don't leave it until the last hour.
 
 ## Rules at the gate and in the corridors
 
@@ -126,4 +116,4 @@ A small electric tram runs from the visitor centre up to the tomb area. It's wor
 
 Bring more water than you think you need, plus a hat and sunglasses. The limestone reflects the glare from every side. Wear shoes with grip: some corridors are steep, with ramps and narrow stairs.
 
-If you want the valley at its quietest and coolest, a dawn hot-air balloon over the West Bank lets you see the ridge from above first. Get to the gate after the coach groups leave, and you'll often have a painted burial chamber nearly to yourself.
+A dawn hot-air balloon over the West Bank lets you see the ridge from above before you visit the valley. Get to the gate after the coach groups leave, and you'll often have a painted burial chamber nearly to yourself.

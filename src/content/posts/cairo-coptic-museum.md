@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Coptic_Museum_in_Cairo.jpg"
 place:
-  id: "ChIJXUJDVhBHWBQRGhaSpp8pe1w"
-  name: "Coptic Museum"
-  address: "3 Mari Gerges, Kom Ghorab, Old Cairo, Cairo Governorate 4244001, Egypt"
+  id: ChIJXUJDVhBHWBQRGhaSpp8pe1w
+  name: Coptic Museum
+  address: 3 Mari Gerges, Kom Ghorab, Old Cairo, Cairo Governorate 4244001, Egypt
   rating: 4.5
   userRatingsTotal: 1707
-  googleMapsUrl: "https://maps.google.com/?cid=6663965839295911450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6663965839295911450&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 30.005764499999998
   lng: 31.2303972
-  phone: "+20 2 23628766"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +20 2 23628766
   busyness:
-    updated: 2026-11-09
+    updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
       - 9
     weekendQuiet:
@@ -47,7 +39,16 @@ place:
       - 12
       - 13
       - 14
-    venueId: "ven_77316570387070536168475251425748426856444a55584a496843"
+    venueId: ven_77316570387070536168475251425748426856444a55584a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://egymonuments.gov.eg/en/museums/the-coptic-museum
 tags:
   - "cairo"
   - "Coptic Museum"
@@ -58,13 +59,14 @@ faq:
   - q: When is the quietest time to visit?
     a: Between 9am and 10am, on both weekdays and weekends. Avoid weekends from 12pm to 3pm, when it is busiest.
   - q: What are the opening hours?
-    a: It opens 9am–5pm every day. Hours can change around holidays and Ramadan, so confirm on the official ministry site before you go.
+    a: It opens 9am–5pm every day, with last entry at 4pm. During Ramadan last entry is at 2pm.
   - q: How long should I spend there?
     a: Allow 1.5–2 hours for the museum. Add another 1–2 hours for the Hanging Church, Abu Serga and Ben Ezra Synagogue nearby.
   - q: What should I not miss?
     a: The Nag Hammadi codices, the al-Mudil Psalter, the carved stone from the Bawit and Saqqara monasteries, and the woven Coptic textiles.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Through the gate on Mari Gerges
@@ -87,7 +89,7 @@ The labels are in English and Arabic but brief. Background reading beforehand he
 
 ## Timing and the walk around it
 
-The museum opens 9am–5pm every day. Museum hours in Egypt can change around holidays and Ramadan, so check the official Ministry of Tourism and Antiquities listings before you go. Crowds are lightest from 9am to 10am on both weekdays and weekends.
+The museum opens 9am–5pm every day. Last entry is at 4pm, or at 2pm during Ramadan. Crowds are lightest from 9am to 10am on both weekdays and weekends.
 
 Try not to arrive between 12pm and 3pm on weekends. That is when tour groups doing a half-day loop of Coptic Cairo arrive together and the textile rooms get crowded. Leave the museum for last, after the churches, and you will meet those groups head-on.
 

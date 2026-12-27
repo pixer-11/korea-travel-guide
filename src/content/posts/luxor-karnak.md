@@ -23,22 +23,13 @@ gallery:
 place:
   id: ChIJzcD-KJIVSRQR2FnCCMDoGsc
   name: Karnak
-  address: 'Karnak, Luxor, Luxor Governorate, Egypt'
+  address: Karnak, Luxor, Luxor Governorate, Egypt
   rating: 4.8
   userRatingsTotal: 31442
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14347035474420455896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14347035474420455896&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.718834599999997
   lng: 32.6572703
-  openingHours:
-    - 'Monday: 6:00 AM – 5:00 PM'
-    - 'Tuesday: 6:00 AM – 5:00 PM'
-    - 'Wednesday: 6:00 AM – 5:00 PM'
-    - 'Thursday: 6:00 AM – 5:00 PM'
-    - 'Friday: 6:00 AM – 5:00 PM'
-    - 'Saturday: 6:00 AM – 5:00 PM'
-    - 'Sunday: 6:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
@@ -52,6 +43,15 @@ place:
       - 12
       - 15
     venueId: ven_6373476f444d43436e46325251525356494a4b2d44637a4a496843
+  openingHours:
+    - 'Monday: 6:00 AM – 5:00 PM'
+    - 'Tuesday: 6:00 AM – 5:00 PM'
+    - 'Wednesday: 6:00 AM – 5:00 PM'
+    - 'Thursday: 6:00 AM – 5:00 PM'
+    - 'Friday: 6:00 AM – 5:00 PM'
+    - 'Saturday: 6:00 AM – 5:00 PM'
+    - 'Sunday: 6:00 AM – 5:00 PM'
+  hoursSource: https://egymonuments.gov.eg/en/archaeological-sites/karnak
 tags:
   - luxor
   - Karnak Temple
@@ -60,7 +60,7 @@ faq:
   - q: When is the quietest time to visit Karnak?
     a: It's usually calmest between 7am and 8am, on weekdays and weekends alike. Try not to arrive between 9am and 1pm or 3pm and 4pm on weekends, which are the busiest windows.
   - q: What are Karnak's opening hours?
-    a: It opens 6am–5pm. Hours change through the year and on some holidays, so check the official Egyptian antiquities website for this month's times.
+    a: It opens at 6am and closes at 5pm every day. Last entry is at 4pm all year, Ramadan included.
   - q: How long do I need at Karnak?
     a: Allow 3–4 hours for the Precinct of Amun-Ra, including the Great Hypostyle Hall, Hatshepsut's obelisk and the Sacred Lake. Add more time for the Open Air Museum or the Temple of Khonsu.
   - q: How do I get to Karnak from Luxor Temple?
@@ -68,7 +68,7 @@ faq:
   - q: Is there shade at Karnak?
     a: Not much. The Hypostyle Hall and the gateways give some cover, but most of the site is open stone. Bring plenty of water and a hat, and visit in the morning.
 aiGenerated: true
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-27'
 ---
 
 ## Through the avenue of rams
@@ -99,7 +99,7 @@ To the south is the rectangular Sacred Lake, where priests purified themselves. 
 
 Timing matters more here than at almost any other site in Luxor. It's calmest from 7am to 8am on weekdays and weekends alike. The gates open at 6am, so arriving at opening gives you a quiet first hour in the Hypostyle Hall.
 
-Try not to arrive between 9am and 1pm on weekends. That's when the tour groups fill the main axis. A second peak usually comes between 3pm and 4pm. Opening hours shift through the year, so check the official Egyptian antiquities website for this month's times before you go.
+Try not to arrive between 9am and 1pm on weekends. That's when the tour groups fill the main axis. A second peak usually comes between 3pm and 4pm. The temple closes at 5pm and lets the last visitors in at 4pm, so with three to four hours to fill you want to arrive by early afternoon at the latest.
 
 Some habits worth knowing:
 

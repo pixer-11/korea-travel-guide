@@ -25,24 +25,13 @@ gallery:
 place:
   id: ChIJYd_aHsQVSRQRJJBTvfwQ07s
   name: Luxor Museum
-  address: >-
-    PJ5V+2RV, Kornish Al Nile, Luxor City, Luxor, Luxor Governorate 1362503,
-    Egypt
+  address: PJ5V+2RV, Kornish Al Nile, Luxor City, Luxor, Luxor Governorate 1362503, Egypt
   rating: 4.6
   userRatingsTotal: 8256
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13534179982872645668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13534179982872645668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.707613199999997
   lng: 32.6445491
-  openingHours:
-    - 'Monday: 9:00 AM – 2:00 PM, 5:00 – 8:00 PM'
-    - 'Tuesday: 9:00 AM – 2:00 PM, 5:00 – 8:00 PM'
-    - 'Wednesday: 9:00 AM – 2:00 PM, 5:00 – 8:00 PM'
-    - 'Thursday: 9:00 AM – 2:00 PM, 5:00 – 8:00 PM'
-    - 'Friday: 9:00 AM – 2:00 PM, 5:00 – 8:00 PM'
-    - 'Saturday: 9:00 AM – 2:00 PM, 5:00 – 8:00 PM'
-    - 'Sunday: 9:00 AM – 2:00 PM, 5:00 – 8:00 PM'
   busyness:
     updated: 2026-11-10T00:00:00.000Z
     weekdayBusy:
@@ -52,20 +41,20 @@ place:
     weekendBusy:
       - 11
       - 12
-      - 13
       - 17
       - 18
       - 19
     venueId: ven_7337305177667654424a4a5251525356517348615f64594a496843
+  hoursOmitted: two sessions a day; last entry changes with the season and during Ramadan
 tags:
   - luxor
   - hidden gem
-quickAnswer: Luxor Museum sits on the Corniche in Luxor City, between Luxor Temple and Karnak. It shows a tightly curated collection of statues, temple reliefs and two royal mummies in dim, spotlit halls, and most visitors need 1.5–2 hours. It opens 9am–2pm and again 5pm–8pm, so try to avoid weekends between 11am–2pm and 5pm–8pm, which are its usual busiest hours.
+quickAnswer: Luxor Museum sits on the Corniche in Luxor City, between Luxor Temple and Karnak. It shows a tightly curated collection of statues, temple reliefs and two royal mummies in dim, spotlit halls, and most visitors need 1.5–2 hours. It opens in two sessions, from 9am and again from 5pm. Try to avoid weekends between 11am and 2pm and after 5pm, which are its usual busiest hours.
 faq:
   - q: When is the quietest time to visit Luxor Museum?
-    a: The forecast doesn't name a specific quiet window. It does flag weekends 11am–2pm and 5pm–8pm as the busiest hours. On weekends, go in the first couple of hours after the 9am opening. Weekdays avoid those weekend peaks altogether.
+    a: Weekends between 11am and 2pm and after 5pm are usually the busiest hours. On weekends, go in the first couple of hours after the 9am opening. On weekdays the evening session is usually the busier one.
   - q: What are the opening hours?
-    a: It opens in two sessions, 9am–2pm and 5pm–8pm, with a closure in between. Hours change with the season and around holidays, so check the official Egyptian antiquities site before you go.
+    a: It opens in two sessions with a break in the afternoon. The morning session starts at 9am, with last entry at 1pm in winter and at noon in summer. The evening session starts at 5pm, with last entry at 8pm in winter and at 7pm in summer.
   - q: How long should I spend at Luxor Museum?
     a: Allow about 1.5–2 hours. Give the most time to the cachette hall with its Luxor Temple statues and to the royal mummies hall.
   - q: How do I get there from Luxor Temple?
@@ -74,7 +63,7 @@ faq:
     a: Don't miss the red quartzite statue of Amenhotep III in the cachette hall, the Thutmose III statue, the calcite statue of Amenhotep III with Sobek, the reconstructed Akhenaten talatat wall, and the two royal mummies.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-27'
 ---
 
 Most of Luxor has you squinting at sandstone in hard sunlight. Luxor Museum turns that around. The halls are kept dark, and each statue stands under its own beam of light, so a pharaoh's face comes out of the black at eye level, close enough to read the chisel marks.
@@ -106,11 +95,11 @@ The surrounding displays cover the military campaigns of the early New Kingdom, 
 
 ## The split-shift day
 
-The museum runs two sessions. It opens 9am–2pm, closes through the hottest part of the afternoon, and reopens 5pm–8pm. Museum hours in Egypt shift with the season and around holidays, so confirm this month's times on the official Egyptian antiquities site before you plan around them.
+The museum runs two sessions. It opens at 9am, closes through the hottest part of the afternoon, and reopens at 5pm. Last entry is at 1pm and 8pm in winter, at noon and 7pm in summer, and at 1pm and 7pm during Ramadan.
 
 That afternoon gap works in your favour. You can spend a morning on the West Bank tombs, rest through the heat, and visit here once the sun is low. In the evening the Corniche fills with walkers and horse carriages, so an evening visit fits neatly before dinner by the river.
 
-Weekends are the exception. BestTime's forecast flags weekend 11am–2pm and 5pm–8pm as the busiest stretches, which covers most of both sessions. On a Saturday or Sunday, aim for the first couple of hours after the 9am opening, before that busy window starts.
+Weekends are busier. The busiest stretches are usually 11am–2pm and 5pm–8pm, which covers most of both sessions. On a Saturday or Sunday, aim for the first couple of hours after the 9am opening, before that busy window starts.
 
 ## Getting there along the Corniche
 

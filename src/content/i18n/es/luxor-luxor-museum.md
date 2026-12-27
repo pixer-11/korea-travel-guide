@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: luxor-luxor-museum
-srcHash: 'e0fe6b827bb3'
+srcHash: 'f3c849eade99'
 title: 'Museo de Luxor: guía de viaje (4.6★)'
 description: A orillas del Nilo, en la Corniche de Luxor, el Museo de Luxor se encuentra entre el templo de Luxor y Karnak. Con una valoración de 4.6★ (8,256 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Museo de Luxor está en la Corniche de la ciudad de Luxor, entre el templo de Luxor y Karnak. Reúne una colección muy cuidada de estatuas, relieves de templos y dos momias reales, expuestas en salas en penumbra e iluminadas con focos. A la mayoría de los visitantes les bastan entre 1.5 y 2 horas. Abre de 9am a 2pm y de nuevo de 5pm a 8pm. Conviene evitar los fines de semana de 11am a 2pm y de 5pm a 8pm, que suelen ser sus horas de mayor afluencia.
+quickAnswer: El Museo de Luxor está en la Corniche de la ciudad de Luxor, entre el templo de Luxor y Karnak. Reúne una colección muy cuidada de estatuas, relieves de templos y dos momias reales, expuestas en salas en penumbra e iluminadas con focos. A la mayoría de los visitantes les bastan entre 1.5 y 2 horas. Abre en dos sesiones, la primera a las 9am y la segunda a las 5pm. Los fines de semana, procure evitar la franja de 11am a 2pm y las horas posteriores a las 5pm, que suelen ser las de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Luxor?
-    a: La previsión no señala ninguna franja tranquila concreta, pero sí indica que las horas de mayor afluencia son los fines de semana de 11am a 2pm y de 5pm a 8pm. Si va en fin de semana, llegue en las dos primeras horas tras la apertura de las 9am. Entre semana se evitan por completo esos picos.
+    a: Las horas de mayor afluencia suelen ser los fines de semana de 11am a 2pm y después de las 5pm. Si va en fin de semana, llegue en las dos primeras horas tras la apertura de las 9am. Entre semana, la sesión de la tarde suele ser la de mayor afluencia.
   - q: ¿Cuál es el horario?
-    a: Abre en dos sesiones, de 9am a 2pm y de 5pm a 8pm, con un cierre entre ambas. El horario cambia según la temporada y en torno a los días festivos, así que consulte la web oficial de antigüedades egipcias antes de ir.
+    a: Abre en dos sesiones, con una pausa por la tarde. La sesión de la mañana empieza a las 9am y la última entrada es a la 1pm en invierno y al mediodía en verano. La sesión de la tarde empieza a las 5pm y la última entrada es a las 8pm en invierno y a las 7pm en verano.
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Luxor?
     a: Calcule entre 1.5 y 2 horas. Reserve la mayor parte del tiempo para la sala del escondite, con las estatuas del templo de Luxor, y para la sala de las momias reales.
   - q: ¿Cómo se llega desde el templo de Luxor?
@@ -47,11 +47,11 @@ Las vitrinas que las rodean, con armas y otros objetos afines, abordan las campa
 
 ## Una jornada en dos turnos
 
-El museo funciona en dos sesiones. Abre de 9am a 2pm, cierra durante las horas más calurosas de la tarde y vuelve a abrir de 5pm a 8pm. En Egipto, el horario de los museos varía según la temporada y en torno a los días festivos, así que confirme el de este mes en la web oficial de antigüedades egipcias antes de organizar su visita.
+El museo funciona en dos sesiones. Abre a las 9am, cierra durante las horas más calurosas de la tarde y vuelve a abrir a las 5pm. La última entrada de cada sesión es a la 1pm y a las 8pm en invierno, al mediodía y a las 7pm en verano, y a la 1pm y a las 7pm durante el Ramadán.
 
 Esa pausa de mediodía juega a su favor. Puede dedicar la mañana a las tumbas de la orilla occidental, descansar durante el calor y venir aquí cuando el sol ya esté bajo. Al caer la tarde, la Corniche se llena de paseantes y de coches de caballos, por lo que una visita vespertina encaja a la perfección antes de cenar junto al río.
 
-Los fines de semana son la excepción. Según la previsión de BestTime, las franjas de más afluencia son de 11am a 2pm y de 5pm a 8pm, lo que abarca la mayor parte de ambas sesiones. Si va en sábado o domingo, procure llegar en las dos primeras horas tras la apertura de las 9am, antes de que empiece la aglomeración.
+Los fines de semana hay más gente. Las franjas de mayor afluencia suelen ser de 11am a 2pm y de 5pm a 8pm, lo que abarca la mayor parte de ambas sesiones. Si va en sábado o domingo, procure llegar en las dos primeras horas tras la apertura de las 9am, antes de que empiece la aglomeración.
 
 ## Cómo llegar por la Corniche
 

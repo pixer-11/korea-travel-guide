@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kom-ombo-crocodile-museum
-srcHash: 'ed8c8266eda4'
+srcHash: 'ce94537a2723'
 title: 'Museo del Cocodrilo: guía de viaje de Kom Ombo (4.3★)'
 description: Junto al Templo de Kom Ombo, en la orilla oriental del Nilo y a unos 45 km al norte de Asuán, el Museo del Cocodrilo reúne cocodrilos momificados vinculados a Sobek, el dios del templo. Con 4.3★ (617 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Junto al Templo de Kom Ombo, en la orilla oriental del Nilo y a unos 45 km al norte de Asuán, se encuentra el Museo del Cocodrilo. En él se conservan cocodrilos momificados vinculados a Sobek, el dios al que estaba consagrado el templo. La visita lleva entre 20–40 minutos. Entre semana, las horas más tranquilas van de 9am a 11am y de 1pm a 2pm. En fin de semana conviene evitar la franja de 4pm–9pm, que es cuando llegan los pasajeros de los cruceros.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué se puede ver en su interior?
     a: En una única sala en penumbra se exponen cocodrilos momificados en vitrinas, huevos de cocodrilo, crías embalsamadas, sarcófagos de arcilla e imágenes de Sobek, el dios cocodrilo.
   - q: ¿Cuál es el horario del museo?
-    a: Según Google, abre todos los días de la semana de 7am a 9pm. Como los horarios de los yacimientos egipcios varían según la temporada y en los días festivos, conviene confirmarlos en la web oficial de antigüedades o en la taquilla del templo.
+    a: Abre todos los días a las 7am y permanece abierto hasta la noche. El templo, donde se compra la entrada, cierra a las 9pm y admite a los últimos visitantes a las 8pm.
 ---
 
 ## La colección del propio Sobek
@@ -41,7 +41,7 @@ Casi todo el mundo llega por una de estas tres vías:
 - **Por carretera desde Asuán:** son unos 45 km hacia el norte, normalmente en una excursión de un día que incluye también Edfu.
 - **Desde la ciudad de Kom Ombo:** el trayecto en taxi o en tuk-tuk desde el centro y la estación de ferrocarril es corto.
 
-Según Google, el museo abre todos los días de la semana de 7am a 9pm. Los horarios de los yacimientos arqueológicos egipcios cambian con la temporada y en los días festivos, así que, antes de planear una visita a última hora, consulte la web oficial de antigüedades o pregunte en la taquilla del templo.
+El museo abre todos los días a las 7am y permanece abierto hasta la noche. El templo, donde se compra la entrada, cierra a las 9pm y admite a los últimos visitantes a las 8pm, así que tenga en cuenta ese horario si planea una visita a última hora.
 
 ## Cómo esquivar a los cruceros
 
