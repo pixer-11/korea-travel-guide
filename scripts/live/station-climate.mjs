@@ -82,6 +82,16 @@ await Promise.all(['Japan', 'United States', countries[day % countries.length]].
   say(status === 200 && rows.length >= need && !wrong.length, `${p} ${rows.length} cities${rows.length < need ? ` of ${need}` : ''}${wrong.length ? `, ${wrong[0].slug} reads ${wrong[0].got}` : ', each its own station'}`);
 }));
 
+// Where people come for the very months the colours call best avoided, the city's
+// page says so under its year: ski towns, ice festivals, Christmas markets (12-28).
+const winter = Object.entries(JSON.parse(readFileSync(path.join(ROOT, 'data/winter-seasons.json'), 'utf8')).cities);
+await Promise.all(LANGS.map(async (l, i) => {
+  const [city, line] = winter[(day + i * 4) % winter.length];
+  const p = at(l, `/regions/${slugify(city)}/`);
+  const { status, html } = await page(p);
+  say(status === 200 && html.includes(line[l]), `${p} ${status === 200 ? 'says what its winter is for' : status}`);
+}));
+
 // Nothing left unfilled, and nobody credited with figures that are not theirs.
 const nasa = Object.values(facts).some((f) => f.climateSource === 'nasa');
 await Promise.all(LANGS.flatMap((l) => ['/tools/when-to-go/', '/tools/when-to-go/taiwan/', '/tools/when-to-go/peru/july/', '/essentials/italy/', '/flights/', '/methodology/', '/regions/osaka/'].map(async (p) => {

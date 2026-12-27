@@ -17,6 +17,7 @@ import { eligibleCountries, monthComfort } from '../lib/when-to-go.mjs';
 import { cityClimate } from '../lib/city-climate';
 import CityYears from './CityYears.astro';
 import countryFactsData from '../../data/country-facts.json';
+import winterSeasons from '../../data/winter-seasons.json';
 import { useTranslations, localizePath, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
 import { withArticle } from '../i18n/country-article.mjs';
@@ -87,6 +88,10 @@ const info = getRegionInfo(region, lang);
 // When to come, from the city's own weather station: the answer among the facts at
 // the top, the year it comes from further down. No station, neither (2026-12-24).
 const wx = await cityClimate(country, region);
+// Ranked by mild, dry weather alone, Banff's ski months come out "best avoided". Where
+// people come for the cold, one line under the year says so (2026-12-28).
+const season = wx ? (winterSeasons.cities as any)[wx.region] : null;
+const seasonLine = season?.country === wx?.country ? season?.[lang] : null;
 const easyMonths = wx ? monthSpan((monthComfort(wx.months) ?? []).filter((x: any) => x.band === 'good').map((x: any) => x.m), lang) : '';
 
 // Itinerary flywheel (task 8): surface a matching itinerary prominently at the
@@ -458,7 +463,8 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
             <section class="rh-year" id="year">
               <h2>{t('wtg.bestTimeCard').replace('{country}', localizePlace(wx.region, lang))}</h2>
               <CityYears cities={[wx]} lang={lang} names={false} legend />
-              <p class="rh-year-src">{t('wtg.high')}, °C. {climateCredit(wx, lang, (x) => localizePlace(x, lang))}</p>
+              {seasonLine && <p class="rh-year-season">{seasonLine}</p>}
+              <p class="rh-year-src">{t('wtg.high')}, °C. {t('wtg.weatherOnly')} {climateCredit(wx, lang, (x) => localizePlace(x, lang))}</p>
             </section>
           )}
           {wtgCountryHref && (
@@ -495,6 +501,7 @@ const dayTripHub = buildDayTrips(allPosts).find((h) => h.city === region) ?? nul
   .region-facts a { text-decoration: underline; text-underline-offset: 3px; }
   .rh-year { margin: 2.75rem 0 0; scroll-margin-top: 5rem; }
   .rh-year h2 { font-size: clamp(1.4rem, 2.6vw, 1.75rem); margin-bottom: 1rem; }
+  .rh-year-season { margin: 1rem 0 0; max-width: var(--max-prose); }
   .rh-year-src { margin: .7rem 0 0; font-size: .8125rem; color: var(--muted); }
   .rh-ended { margin-top: 1.4rem; border-top: 1px solid var(--line); }
   .rh-ended summary { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.7rem 0; font-weight: 650; color: var(--ink-soft); cursor: pointer; }
