@@ -11,7 +11,7 @@ faq:
   - q: ¿Hay costo de entrada u horario fijo?
     a: 'No existe boleto ni portón formal: el sitio permanece abierto las 24 horas todos los días. Esto también significa que no hay salvavidas ni instalaciones, así que conviene visitarlo con luz de día y llevar agua y comida propias.'
   - q: ¿Cuál es el mejor momento para ir por las vistas o la observación de aves?
-    a: La mañana temprano, entre las 6:30 y las 9:00, y la tarde hacia el atardecer, entre las 5:00 y las 6:30, ofrecen la mejor luz y mayor actividad de aves. En general, de octubre a febrero el clima es más fresco y despejado.
+    a: La mañana temprano, entre las 6:30 y las 9:00, y la tarde hacia el atardecer, entre las 17:00 y las 18:30, ofrecen la mejor luz y mayor actividad de aves. En general, de octubre a febrero el clima es más fresco y despejado.
   - q: ¿Cuánto tiempo conviene planear para la visita?
     a: La mayoría de los visitantes pasa entre 2 y 3 horas en la represa misma, pero conviene reservar medio día en total si se incluye el trayecto desde Bengaluru.
   - q: ¿Se permite nadar en la represa?
@@ -49,7 +49,7 @@ El nivel del agua varía mucho según el monzón. Justo después de las lluvias,
 
 La represa permanece abierta las 24 horas, todos los días, sin portón de entrada formal, así que el horario de la visita depende enteramente de la luz del día y de las preferencias de cada quien. La mañana temprano, entre las 6:30 y las 9:00, ofrece luz suave, mayor actividad de aves y mucha menos gente.
 
-El otro momento ideal es la tarde hacia el atardecer, entre las 5:00 y las 6:30, especialmente de octubre a febrero, cuando el aire es más fresco y el cielo está más despejado. Conviene evitar las horas centrales del verano, cuando las rocas y el matorral circundantes ofrecen poca sombra.
+El otro momento ideal es la tarde hacia el atardecer, entre las 17:00 y las 18:30, especialmente de octubre a febrero, cuando el aire es más fresco y el cielo está más despejado. Conviene evitar las horas centrales del verano, cuando las rocas y el matorral circundantes ofrecen poca sombra.
 
 Los fines de semana atraen a un número notablemente mayor de personas que van de picnic o en grupos de motociclistas, sobre todo hacia media mañana. Si se busca encontrar el lugar casi vacío, vale la pena planear una visita entre semana.
 

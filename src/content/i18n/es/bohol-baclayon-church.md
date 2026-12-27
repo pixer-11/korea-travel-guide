@@ -4,12 +4,12 @@ slug: bohol-baclayon-church
 srcHash: '851d9b5e4bc7'
 title: 'Iglesia de Baclayon: Guía de viaje de Bohol (4.4★)'
 description: 'A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las iglesias de piedra más antiguas de Filipinas. Los jesuitas la levantaron con bloques de coral y la terminaron en 1727. 4.4★ (2.801 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las iglesias de piedra más antiguas de Filipinas. Los jesuitas la levantaron con bloques de coral y la terminaron en 1727. Es una parroquia activa donde se celebran varias misas los domingos. El Museo de la Iglesia de Baclayon, justo al lado, alberga reliquias y vestimentas, abre por la mañana (8:30–11:30h) y por la tarde (1:30–4:30h) y cierra los martes y los domingos.
+quickAnswer: A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las iglesias de piedra más antiguas de Filipinas. Los jesuitas la levantaron con bloques de coral y la terminaron en 1727. Es una parroquia activa donde se celebran varias misas los domingos. El Museo de la Iglesia de Baclayon, justo al lado, alberga reliquias y vestimentas, abre por la mañana (8:30–11:30h) y por la tarde (13:30–16:30h) y cierra los martes y los domingos.
 faq:
   - q: ¿Cómo se llega a la iglesia de Baclayon desde Tagbilaran?
     a: Se encuentra a unos 8 km al este de la ciudad de Tagbilaran, a un trayecto de 15 a 20 minutos aproximadamente en triciclo, habal-habal o auto particular por la carretera costera. La mayoría de los tours por el interior de Bohol la incluyen como parada.
   - q: ¿Cuáles son los horarios de apertura?
-    a: El horario anunciado, de 8:30 a 11:30h de la mañana y de 1:30 a 4:30h de la tarde, corresponde al museo, que cierra los martes y los domingos. La iglesia es una parroquia activa y también abre para las misas, de las que se celebran varias los domingos.
+    a: El horario anunciado, de 8:30 a 11:30h y de 13:30 a 16:30h, corresponde al museo, que cierra los martes y los domingos. La iglesia es una parroquia activa y también abre para las misas, de las que se celebran varias los domingos.
   - q: ¿Hay que pagar entrada?
     a: El acceso a la iglesia en sí suele ser gratuito, pero el museo contiguo, que alberga reliquias religiosas, normalmente cobra una pequeña tarifa aparte; conviene llevar efectivo en pesos.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -47,7 +47,7 @@ Conviene reservar entre 20 y 30 minutos para el museo, si está abierto durante 
 
 ## Cuándo ir
 
-El horario partido que verá anunciado, de 8:30 a 11:30h de la mañana y de 1:30 a 4:30h de la tarde, corresponde al museo, que cierra los martes y los domingos. La iglesia es una parroquia activa y los domingos se celebran varias misas. Si también quiere visitar el museo, venga uno de los otros cinco días de la semana.
+El horario partido que verá anunciado, de 8:30 a 11:30h y de 13:30 a 16:30h, corresponde al museo, que cierra los martes y los domingos. La iglesia es una parroquia activa y los domingos se celebran varias misas. Si también quiere visitar el museo, venga uno de los otros cinco días de la semana.
 
 Por la mañana entra una luz más suave por las ventanas y el ambiente es más fresco, lo que hace más agradable detenerse un rato en el interior de piedra coralina. Para tener la nave prácticamente para uno mismo, conviene llegar hacia las 8:30h, cuando abre el museo, antes de que empiecen a llegar los grupos de las excursiones diarias.
 
@@ -57,7 +57,7 @@ La vestimenta importa: esta es una parroquia activa, no una pieza de museo, así
 
 La entrada a la iglesia en sí suele ser gratuita, aunque el museo contiguo generalmente cobra una pequeña tarifa aparte; conviene llevar billetes pequeños en pesos, ya que el pago con tarjeta no es habitual en un pueblo de este tamaño.
 
-Al tratarse de un lugar conocido que suele incluirse en itinerarios grupales, tanto la franja de media mañana justo después de la apertura como la de media tarde después de las 3:00h suelen ser más tranquilas que el ajetreo previo al almuerzo, a última hora de la mañana. Conviene hablar en voz baja dentro del templo, ya que sigue utilizándose para bautizos, bodas y la devoción diaria, y no solo para el turismo.
+Al tratarse de un lugar conocido que suele incluirse en itinerarios grupales, tanto la franja de media mañana justo después de la apertura como la de media tarde, a partir de las 15:00h, suelen ser más tranquilas que el ajetreo previo al almuerzo, a última hora de la mañana. Conviene hablar en voz baja dentro del templo, ya que sigue utilizándose para bautizos, bodas y la devoción diaria, y no solo para el turismo.
 
 El error más común entre los visitantes es tratarla como una simple parada para tomar fotos y saltarse por completo el museo: las vestimentas y los santos que alberga aportan un contexto que la fachada por sí sola no puede ofrecer. Lo recomendable es dedicarle unos 45 minutos en total, no solo 10.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cairns-cairns-museum
-srcHash: '7588e72b0d6f'
+srcHash: 'a56107cc7603'
 title: 'Museo de Cairns (Cairns Museum): guía de viaje (4.5★)'
 description: 'En la esquina de Lake Street con Shields Street, sobre el paseo peatonal City Place de Cairns City, el Museo de Cairns reúne objetos, fotografías y documentos de archivo que narran la vida en el trópico. Tiene 4.5★ (703 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la esquina de Lake Street con Shields Street, sobre el paseo peatonal City Place de Cairns City, el Museo de Cairns reúne objetos, fotografías y documentos de archivo que narran la vida en el trópico. Abre de lunes a sábado de 10am a 4pm y cierra los domingos. Conviene evitar el sábado de 12pm a 4pm, su franja de mayor afluencia, y reservar alrededor de una hora para la visita.
+quickAnswer: En la esquina de Lake Street con Shields Street, sobre el paseo peatonal City Place de Cairns City, el Museo de Cairns reúne objetos, fotografías y documentos de archivo que narran la vida en el trópico. Normalmente abre de lunes a sábado de 10am a 4pm y cierra los domingos y algunos festivos. Conviene evitar el sábado de 12pm a 4pm, su franja de mayor afluencia, y reservar alrededor de una hora para la visita.
 faq:
   - q: ¿Dónde se encuentra exactamente el Museo de Cairns?
     a: En 93/105 Lake St, Cairns City. Ocupa el edificio de la antigua School of Arts, de 1907, situado en el paseo peatonal City Place, en la esquina de Lake Street con Shields Street.
   - q: ¿Abre el Museo de Cairns los domingos?
-    a: No. Su horario es de lunes a sábado de 10am a 4pm, y los domingos permanece cerrado.
+    a: No. Su horario es de lunes a sábado de 10am a 4pm, y los domingos permanece cerrado. También cierra el día de Navidad, el Boxing Day, el día de Año Nuevo, el Viernes Santo y el Día de Anzac.
   - q: ¿Cuándo hay más gente y qué momento conviene evitar?
     a: La franja de mayor afluencia es el sábado de 12pm a 4pm. Para una visita más tranquila, vaya entre semana o llegue el sábado a las 10am, a la hora de apertura.
   - q: ¿Cuánto tiempo hace falta?
@@ -37,7 +37,7 @@ Con una hora basta para verlo todo sin prisas, y a los aficionados a la historia
 
 ## Cómo organizar la visita según el horario y la afluencia
 
-El museo abre de lunes a sábado, de 10am a 4pm. **Los domingos está cerrado**, algo que pilla desprevenido a más de uno que planea un fin de semana tranquilo. Como cierra a las 4pm, quien llegue después de las 3pm tendrá que recorrer las últimas salas a toda prisa.
+El museo abre de lunes a sábado, de 10am a 4pm. **Los domingos está cerrado**, algo que pilla desprevenido a más de uno que planea un fin de semana tranquilo. También cierra el día de Navidad, el Boxing Day, el día de Año Nuevo, el Viernes Santo y el Día de Anzac. Como cierra a las 4pm, quien llegue después de las 3pm tendrá que recorrer las últimas salas a toda prisa.
 
 El sábado de 12pm a 4pm es el momento de mayor afluencia, así que lo mejor es evitarlo si se puede. Entre semana, o el sábado nada más abrir a las 10am, habrá mucho más espacio.
 

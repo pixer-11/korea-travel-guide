@@ -1,6 +1,6 @@
 ---
 title: 'National Museum of Marine Biology & Aquarium: Kenting Travel Guide'
-description: The National Museum of Marine Biology & Aquarium sits in Checheng Township, about a 20-minute drive north of Kenting town, and is open daily 9am–6pm. 4.6★ (46,166 reviews). What visitors say, hours, and tips.
+description: The National Museum of Marine Biology & Aquarium sits in Checheng Township, about a 20-minute drive north of Kenting town. It usually opens 9am–5pm and is closed most Tuesdays. 4.6★ (46,166 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Kenting
 category: attraction
@@ -25,33 +25,22 @@ gallery:
 place:
   id: ChIJL-PBocS5cTQRxKGnoxLUwj8
   name: National Museum of Marine Biology & Aquarium
-  address: 'No. 2, Houwan Rd, Checheng Township, Pingtung County, Taiwan 944'
+  address: No. 2, Houwan Rd, Checheng Township, Pingtung County, Taiwan 944
   rating: 4.6
   userRatingsTotal: 46166
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4594467746391499204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4594467746391499204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.0460159
   lng: 120.6989058
   phone: +886 8 882 5678
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
     updated: 2026-08-19T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
       - 16
-      - 17
     weekendQuiet:
       - 9
-      - 17
     weekendBusy:
       - 11
       - 12
@@ -60,50 +49,32 @@ place:
       - 15
       - 16
     venueId: ven_386a77554c786f6e474b78525154633553636f42502d4c4a496843
+  hoursOmitted: Opening hours and Tuesday closures vary with the season.
 tags:
   - kenting
   - museum
-quickAnswer: >-
-  The National Museum of Marine Biology & Aquarium sits in Checheng Township,
-  about a 20-minute drive north of Kenting town, and is open daily 9am–6pm.
-  Budget half a day to see the coral reef tank, the walk-through tunnel and the
-  polar/penguin exhibits properly. Arrive right at 9am or after 5pm to skip the
-  worst of the weekend crush, which peaks 11am–5pm.
+quickAnswer: The National Museum of Marine Biology & Aquarium sits in Checheng Township, about a 20-minute drive north of Kenting town. It usually opens 9am–5pm and is closed most Tuesdays. Budget half a day to see the coral reef tank, the walk-through tunnel and the polar/penguin exhibits properly. Arrive right at 9am to skip the worst of the weekend crush, which peaks between 11am and 5pm.
 faq:
   - q: How do I get to the museum without a car?
-    a: >-
-      Direct public transit is limited. Most visitors book a shuttle bus from
-      Kaohsiung High Speed Rail Station or arrange transport from Kenting town,
-      or rent a scooter and drive Highway 26.
+    a: Direct public transit is limited. Most visitors book a shuttle bus from Kaohsiung High Speed Rail Station or arrange transport from Kenting town, or rent a scooter and drive Highway 26.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 3–4 hours to properly see the three main halls, the underwater
-      tunnel, and catch a 3-D theater show without feeling rushed.
+    a: Budget 3–4 hours to properly see the three main halls, the underwater tunnel, and catch a 3-D theater show without feeling rushed.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest right around opening at 9am and
-      again after 4pm; weekends get busiest between 11am and 5pm, so plan around
-      that window.
+    a: Both weekdays and weekends are calmest right around opening at 9am. Weekends get busiest between 11am and 5pm, so plan around that window.
   - q: Is it open every day?
-    a: >-
-      Yes, it keeps the same hours daily, 9am to 6pm, with no weekly closing day
-      — though it's worth confirming on the official site before a holiday
-      visit.
+    a: No. It normally opens from 9am to 5pm and closes on Tuesdays. In July and August and over the Lunar New Year holiday it opens every day until 6pm, and it also opens on Tuesdays in the winter school holiday. Ticket sales end an hour before closing.
   - q: What's nearby if I want to combine it with other stops?
-    a: >-
-      It sits about 20 minutes north of Kenting town along the coast road, so
-      many visitors pair it with a beach stop or continue on to Kenting's main
-      strip afterward.
+    a: It sits about 20 minutes north of Kenting town along the coast road, so many visitors pair it with a beach stop or continue on to Kenting's main strip afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-27'
 ---
 
 ## Why this place, not just another aquarium
 
 You notice the scale before anything else. This isn't a mall aquarium bolted onto a shopping complex. It's a national research institution with its own campus of pavilions facing the Taiwan Strait, and the building itself, with its sail-like white roofline, is visible from the coast road well before you arrive.
 
-Inside, the ambition shows. Three separate main halls cover Waters of Taiwan, the Coral Kingdom, and Cold/Polar Seas, each with its own mood, lighting, and soundtrack of pumps and filtered daylight.
+Inside, the ambition shows. Three separate main halls cover Waters of Taiwan, the Coral Kingdom, and Waters of the World, each with its own mood, lighting, and soundtrack of pumps and filtered daylight.
 
 ## Getting there
 
@@ -121,15 +92,15 @@ Start with the Coral Kingdom hall, where the reef tank glows blue-green and parr
 
 The main draw is the underwater tunnel, a long acrylic corridor where sharks and rays glide overhead while schools of silver fish wheel around you in tight, synchronized turns. It's one of the longer viewing tunnels of its kind in Asia, and the crowd naturally slows to a shuffle here, phones up, necks craned.
 
-The Cold/Polar Seas section is the surprise: penguins waddle behind glass in a chilled room that hits you with a wall of cold air the moment you step in, a deliberate contrast after the humid tropical halls. Beluga-adjacent and polar fish displays round this section out.
+The polar section of Waters of the World is the surprise. Penguins waddle behind glass in a chilled room that hits you with a wall of cold air the moment you step in, a deliberate contrast after the humid tropical halls. Beluga-adjacent and polar fish displays round this section out.
 
 Don't skip the 3-D theater if it's running a show during your visit. It's included in most ticket options and gives your legs a break partway through.
 
 ## When to go
 
-The museum keeps the same hours every day of the week, 9am to 6pm, so there's no early-closing day to plan around.
+The museum normally opens from 9am to 5pm and closes on Tuesdays, with longer daily hours in July and August. Ticket sales end an hour before closing, so don't leave it late.
 
-Crowd patterns are consistent: weekends get busiest between 11am and 5pm, when tour buses and family groups stack up at the tunnel and touch pools. Both weekdays and weekends are calmest right at opening through the full day if you avoid that midday weekend window, arriving at 9am sharp or after 4pm gives you noticeably more breathing room at the tunnel and feeding displays.
+Crowd patterns are consistent: weekends get busiest between 11am and 5pm, when tour buses and family groups stack up at the tunnel and touch pools. Both weekdays and weekends are calmest right at opening, so arriving at 9am sharp gives you noticeably more breathing room at the tunnel and feeding displays.
 
 Summer holidays (July–August) and Chinese New Year bring the heaviest domestic tourist traffic; a weekday visit outside these windows is the easiest way to get photos without a wall of heads in frame.
 
@@ -137,10 +108,10 @@ Summer holidays (July–August) and Chinese New Year bring the heaviest domestic
 
 This is a genuinely popular, well-reviewed institution, not a quiet find, so the smart move is timing rather than hoping for empty rooms.
 
-- Arrive at opening (9am) or after 4pm, both weekday and weekend crowds thin out then, per typical visitor patterns
+- Arrive at opening at 9am, when both weekday and weekend crowds are thinnest
 - Avoid 11am–5pm on weekends specifically, when the tunnel and touch-pool areas bottleneck hardest
 - Buy tickets online in advance during peak season to skip the counter queue
-- Bring a light layer. The Cold/Polar Seas hall is kept noticeably chilled compared to the tropical halls
+- Bring a light layer. The polar section of Waters of the World is kept noticeably chilled compared to the tropical halls
 - Pace yourself: budget 3–4 hours minimum to see all three main halls plus the tunnel and theater without rushing
 - Check current ticket prices and any show times for the 3-D theater on the museum's official site before you go, since these details shift seasonally
 

@@ -69,14 +69,14 @@ faq:
   - q: What time is quietest to visit?
     a: Weekdays between 8am and 10am are calmest. On weekends only the 8am–9am slot stays quiet; from 10am onward crowds build and stay heavy until closing.
   - q: How much time should I set aside?
-    a: 'Plan 45–60 minutes: 20 minutes for the main cave hall and murals, plus time for the roughly 300-step climb to the hilltop pavilion if you want the view.'
+    a: Plan 45 to 60 minutes, allowing 20 minutes for the main cave hall and murals, plus time to climb the 385 steep steps to the viewpoint.
   - q: Is there an entrance fee?
     a: Entry is by donation rather than a fixed ticket price. Bring small ringgit notes for the donation box at the entrance.
   - q: Can I combine this with other sights nearby?
     a: Yes, Sam Poh Tong and Kek Lok Tong, two other cave temples, are a short drive away, making it easy to see three of Ipoh's limestone temples in one half-day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -93,20 +93,20 @@ Look up and you'll spot stalactites the temple builders left untouched, incorpor
 
 - The main cave hall with murals and multiple Buddha statues
 - A rear passage leading to a smaller connected cavern
-- A steep staircase (roughly 300 steps) climbing through a rock crevice to the hilltop
+- A staircase of 385 steep steps climbing through a rock crevice to the hilltop viewpoint
 - A hilltop pavilion with views over Ipoh's karst limestone landscape
 
-That staircase is not optional if you want the view, and it's genuinely steep, narrow steps, some uneven, with handrails but little shade. Wear shoes with grip, not flip-flops.
+You'll need to climb the staircase for the view. The steps are steep and narrow, some uneven, with handrails but little shade. Wear shoes with grip, not flip-flops.
 
 ## Getting there
 
-Perak Cave Temple sits in Kawasan Perindustrian Tasek, a few kilometres north of Ipoh's old town, on Jalan Kuala Kangsar. There's no MRT or rail line here, Ipoh's train station is downtown, well away from the temple.
+Perak Cave Temple sits in Kawasan Perindustrian Tasek, a few kilometres north of Ipoh's old town, on Jalan Kuala Kangsar. There's no MRT or rail line here. Ipoh's train station is in the city centre, well away from the temple.
 
 Most visitors arrive by Grab (Malaysia's ride-hailing app), taxi, or rental car. It's roughly a 10–15 minute drive from the old town or the railway station, and there's free parking on site if you're self-driving. Many people pair it with nearby Sam Poh Tong or Kek Lok Tong, two other cave temples a short drive away, making a half-day loop of Ipoh's limestone temples.
 
 ## When to go
 
-The temple opens daily from 8am to 4:30pm, so plan your visit inside that window, arriving even a little after 4:30pm means a locked gate.
+The temple opens daily from 8am to 4:30pm, so plan your visit within that window. Arrive even a little after 4:30pm and you'll find the gate locked.
 
 Weekday mornings between 8am and 10am are the quietest stretch, with fewer tour buses and a cooler cave interior before midday heat builds outside. On weekends, only the narrow 8am–9am slot stays calm.
 
@@ -118,7 +118,7 @@ Come early and dress modestly. This is an active place of worship, not a photo b
 
 Entry is by donation rather than a fixed ticket price; small denomination ringgit notes are the norm, dropped into the box near the entrance. Card payment isn't the culture here. Bring cash for the donation box and for the snack and drink stalls near the car park.
 
-Perak Tong draws steady coach-tour traffic, so it's well-visited rather than a quiet local secret, timing your visit matters more than seeking it out at an off hour nobody else knows.
+Perak Tong draws steady coach-tour traffic, so it's well visited. Timing your visit matters more than seeking out a quiet hour nobody else knows about.
 
 The staircase to the top is where most tourists give up halfway; locals who climb it regularly pace themselves, pause at the shaded ledges, and carry water rather than buying it at the summit, since there's no stall up there.
 

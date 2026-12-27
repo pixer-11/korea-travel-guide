@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: bologna-basilica-di-san-petronio
-srcHash: 'b40cc6d8a17f'
+srcHash: '6c39ec15e32e'
 title: 'Basílica de San Petronio: guía de viaje de Bolonia (4,5★)'
 description: 'La Basílica de San Petronio se encuentra en la Piazza Maggiore, en pleno centro de Bolonia, y abre todos los días de 10:00 a 18:00. 4,5★ (6.509 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
-quickAnswer: 'La Basílica de San Petronio se encuentra en la Piazza Maggiore, en pleno centro de Bolonia, y abre todos los días de 10:00 a 18:00. Es el templo más visitado de Bolonia, así que conviene organizar la visita en función de las multitudes: tanto entre semana como los fines de semana, la franja más tranquila va de 14:00 a 15:00, mientras que los sábados y domingos se mantiene concurrida de 10:00 a 18:00. La entrada a la nave principal es gratuita; calcule entre 30 y 45 minutos, más si decide pagar el pequeño suplemento para acceder a las capillas o a las terrazas.'
+quickAnswer: La Basílica de San Petronio se encuentra en la Piazza Maggiore, en pleno centro de Bolonia, y abre todos los días de 10:00 a 18:00. Es el templo más visitado de Bolonia, así que conviene planificar la visita para evitar las aglomeraciones. La hora más tranquila es de 14:00 a 15:00 todos los días, y los fines de semana hay mucha gente el resto del día. La entrada a la nave principal es gratuita. Calcule entre 30 y 45 minutos, algo más si visita las tres capillas que requieren una entrada aparte.
 faq:
   - q: ¿Es gratuita la entrada a la Basílica de San Petronio?
-    a: Sí, tanto la nave principal como las 22 capillas laterales son gratuitas. Solo se paga un pequeño suplemento aparte si se desea un acceso más cercano a las capillas o subir a las terrazas de la azotea.
+    a: Sí, la entrada a la nave principal es gratuita. Las capillas Bolognini, San Sebastiano y San Vincenzo Ferrer forman parte de un recorrido con entrada aparte.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10:00 a 18:00, sin variaciones según el día de la semana. Conviene confirmar el horario vigente antes de la visita, ya que en ocasiones las iglesias cierran por celebraciones religiosas o eventos.
+    a: Abre todos los días de 10:00 a 18:00, con último acceso a las 17:50. Las capillas de pago abren todos los días de 10:00 a 17:30, con último acceso a las 17:15. Conviene confirmar el horario vigente antes de la visita, ya que en ocasiones las iglesias cierran por celebraciones religiosas o eventos.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Tanto entre semana como los fines de semana, la franja más tranquila es de 14:00 a 15:00. Los fines de semana se mantiene concurrida el resto del día, de 10:00 a 18:00.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Entre 30 y 45 minutos para recorrer la nave y las capillas. Si además se visitan las terrazas de la azotea o se observa con calma la línea meridiana, conviene sumar entre 20 y 30 minutos más.
+    a: Calcule entre 30 y 45 minutos para recorrer la nave y reserve algo más de tiempo si visita las tres capillas que requieren una entrada aparte. Si se observa con detenimiento el reloj de sol de la Línea Meridiana, conviene sumar entre 20 y 30 minutos más.
   - q: ¿Qué hay cerca de la basílica?
     a: La basílica da a la Piazza Maggiore. Tanto el Palazzo d'Accursio como la Fontana de Neptuno están a apenas dos minutos a pie, por lo que resulta fácil visitarlos en la misma parada.
 ---
@@ -30,23 +30,24 @@ Cada una de las 22 capillas fue financiada por un gremio o una familia noble dis
 
 Por el centro del suelo se extiende la Línea Meridiana, un largo reloj de sol. En su día sirvió para calibrar los relojes de toda la ciudad y, los días soleados, todavía funciona.
 
-- Nave principal y capillas: entrada gratuita
-- Pequeño suplemento para el acceso cercano a las capillas y para las terrazas
-- Las terrazas ofrecen una vista elevada sobre los tejados de la Piazza Maggiore
+- La entrada a la nave principal es gratuita
+- Las capillas Bolognini, San Sebastiano y San Vincenzo Ferrer requieren una entrada aparte
+- Los grupos de 15 personas o más deben reservar con antelación el recorrido por las capillas
+- La terraza panorámica ha cerrado definitivamente
 
 ## Cuándo ir
 
-Abre todos los días de 10:00 a 18:00, sin excepciones según el día de la semana. Al ser uno de los lugares más visitados de Bolonia, la nave se llena con rapidez los fines de semana.
+Abre todos los días de 10:00 a 18:00, con último acceso a las 17:50. Las capillas de pago cierran a las 17:30, con último acceso a las 17:15. Al ser uno de los lugares más visitados de Bolonia, la nave se llena con rapidez los fines de semana.
 
 - Momento más tranquilo: de 14:00 a 15:00, tanto entre semana como el fin de semana
 - Momento de mayor afluencia: los fines de semana, fuera de esa franja de 14:00 a 15:00
 - Mejor estrategia: llegar justo a la apertura, a las 10:00, o volver durante la calma de las 14:00
 
-Conviene dedicar al interior al menos 30 minutos; si se visitan las terrazas o se recorren las capillas con calma, hay que sumar entre 20 y 30 minutos más.
+Conviene dedicar al interior al menos 30 minutos y sumar entre 20 y 30 minutos más si se recorren las capillas con calma.
 
 ## Cómo comportarse: sigue siendo una iglesia en funcionamiento
 
-No se trata de un museo, sino de una parroquia activa, y así debe tratarse. Hombros y rodillas cubiertos, sin sombrero, voz baja y nada de comer en el interior.
+No se trata de un museo, sino de una parroquia activa, y así debe tratarse. Hombros y rodillas cubiertos, sin sombrero, voz baja y nada de comer en el interior. No se permite entrar con maletas ni con otro tipo de equipaje.
 
 - Por lo general se permite fotografiar sin flash en la nave, aunque algunas capillas lo restringen
 - Los horarios de misa tienen prioridad sobre las visitas turísticas; el recorrido se detiene durante las celebraciones

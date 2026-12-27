@@ -56,24 +56,25 @@ tags:
 quickAnswer: The Royal Ontario Museum sits at Bloor Street West and Queen's Park in Toronto, beside Museum Station on Line 1. It is Canada's big natural history and world cultures museum, and it is open Tuesday to Sunday, 10am–5:30pm, closed Monday. Weekends are packed from 11am to 5pm, so go on a weekday or be at the door when it opens at 10am.
 faq:
   - q: How do I get to the Royal Ontario Museum by subway?
-    a: Take Line 1 (Yonge–University) to Museum Station, which is right next to the entrance at 100 Queens Park. St. George Station (Lines 1 and 2) is one stop away and also a short walk.
+    a: Take Line 1 (Yonge–University) to Museum Station, which is right next to the Weston Entrance at 100 Queen's Park. St. George Station (Lines 1 and 2) is one stop away and also a short walk.
   - q: When is the quietest time to visit?
     a: Skip weekends between 11am and 5pm, when it is at its busiest. A weekday works better. If it has to be a weekend, arrive for the 10am opening and see the dinosaurs first.
   - q: Is the ROM open on Mondays?
-    a: Not at the moment. It is closed on Mondays and open Tuesday to Sunday, 10am–5:30pm. Hours change with the seasons and on holidays, so check the official website before you go.
+    a: No. It is closed on Mondays and normally open Tuesday to Sunday, 10am–5:30pm. On the third Tuesday of each month there's also a free evening from 4pm to 8:30pm, for which you need to book a ticket. Hours change with the seasons and on holidays, so check the official website before you go.
   - q: How long should I spend at the Royal Ontario Museum?
     a: Give it three to four hours to see both natural history and world cultures properly. With about 90 minutes, focus on the Age of Dinosaurs galleries and one culture gallery, such as the Chinese or Egyptian collections.
   - q: What else is near the ROM?
     a: The Gardiner Museum is across Queen's Park, and the Bata Shoe Museum is a short walk west on Bloor Street. The University of Toronto campus is just south, and Yorkville's cafés and shops are a few blocks northeast.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A crystal stuck onto a 1914 museum
 
 You can't miss the building. Aluminium and glass shards stick out over Bloor Street West at sharp angles. This is the Michael Lee-Chin Crystal, Daniel Libeskind's addition that opened in 2007. Behind it stands the original heritage building, which opened in 1914.
 
-You enter through the Crystal at 100 Queens Park. Inside, the angles carry on: walls lean, display cases tilt, and the stairs go up through the gaps between galleries. Museum Station on Line 1 (Yonge–University) puts you out about a minute from the door. St. George Station, where Lines 1 and 2 meet, is one stop away.
+You enter through the Weston Entrance at 100 Queen's Park. The Crystal's doors on Bloor Street are closed for building work and due to reopen in May 2027. Inside, the angles carry on: walls lean, display cases tilt, and the stairs go up through the gaps between galleries. Museum Station on Line 1 (Yonge–University) puts you out about a minute from the door. St. George Station, where Lines 1 and 2 meet, is one stop away.
 
 ## Which galleries to see first
 
@@ -89,9 +90,9 @@ Two floors of natural history and two of world cultures take three to four hours
 
 ## Getting in ahead of the weekend crowd
 
-Weekends are where the ROM gets hard work. From 11am to 5pm on Saturdays and Sundays the dinosaur hall and the Crystal lobby fill up, and families with strollers back up at the lifts. If a weekend is your only option, be in line for the 10am opening and visit the dinosaurs first, before the crowds.
+Weekends are where the ROM gets hard work. From 11am to 5pm on Saturdays and Sundays the dinosaur hall fills up, and families with strollers back up at the lifts. If a weekend is your only option, be in line for the 10am opening and visit the dinosaurs first, before the crowds.
 
-Opening hours change with the seasons and on holidays, so check the official site for this month's schedule before you go. The museum is closed every Monday and opens 10am–5:30pm the other six days.
+Opening hours change with the seasons and on holidays, so check the official site for this month's schedule before you go. The museum is closed on Mondays and normally opens 10am–5:30pm Tuesday to Sunday, with a free evening until 8:30pm on the third Tuesday of each month.
 
 Buy a timed ticket online and you skip the ticket desk and walk straight to the entrance scanner. Ticket prices and special-exhibition add-ons are listed on the ROM website. Card and mobile payment are normal here, like most places in Toronto. There's a coat check, and in winter it saves you carrying a parka through four floors.
 

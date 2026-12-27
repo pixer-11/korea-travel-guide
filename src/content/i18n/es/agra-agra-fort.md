@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-agra-fort
-srcHash: 'fc821f078f40'
+srcHash: '5c400ad9b6a4'
 title: 'Fuerte de Agra: Guía de viaje'
 description: El Fuerte de Agra (Agra Fort) es la ciudadela mogol de arenisca roja a orillas del río Yamuna, a unos 2,5 km del Taj Mahal. Planea de 2 a 2,5 horas, ve justo a la apertura para evitar tanto el calor como las multitudes de autobuses turísticos, y entra por la Puerta Amar Singh (Amar Singh Gate), la única entrada pública.
 quickAnswer: El Fuerte de Agra (Agra Fort) es la ciudadela mogol de arenisca roja a orillas del río Yamuna, a unos 2,5 km del Taj Mahal. Planea de 2 a 2,5 horas, ve justo a la apertura para evitar tanto el calor como las multitudes de autobuses turísticos, y entra por la Puerta Amar Singh (Amar Singh Gate), la única entrada pública. Es uno de los monumentos más visitados de Agra, así que llegar temprano o a última hora de la tarde marca una verdadera diferencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo debo destinar al Fuerte de Agra?
     a: Calcula entre 2 y 2,5 horas para ver los patios principales, los palacios y las terrazas que dan al Yamuna sin apresurarte.
   - q: ¿Cuál es la mejor hora del día para evitar las multitudes?
-    a: Ve justo a la apertura por la mañana, o en la última hora o dos antes del cierre; a media mañana y primeras horas de la tarde es cuando los grupos turísticos y las multitudes alcanzan su punto máximo.
+    a: Ve por la mañana justo cuando abran o, si prefieres ir a última hora de la tarde, llega al menos dos horas antes del cierre; a media mañana y primeras horas de la tarde es cuando los grupos turísticos y las multitudes alcanzan su punto máximo.
   - q: ¿Cómo llego del Fuerte de Agra al Taj Mahal?
     a: Están a unos 2,5 km de distancia; un auto-rickshaw o taxi tarda unos 10 minutos, y es habitual visitar ambos el mismo día.
   - q: ¿Qué entrada debo usar?
@@ -26,7 +26,7 @@ Si caminas lo suficiente, llegas a la última vista de Shah Jahan: un balcón de
 
 ## Cómo llegar
 
-El fuerte se encuentra en la orilla occidental del Yamuna, en la zona de Rakabganj, a unos 2,5 km al noroeste del Taj Mahal, lo bastante cerca como para que un rickshaw o un breve trayecto en auto entre ambos tarde diez minutos. La estación de tren de Agra Cantonment (Agra Cantonment railway station) está a unos 6 km; desde allí, los autos con tarifa prepagada y los taxis van directamente al fuerte.
+El fuerte se encuentra en la orilla occidental del Yamuna, en la zona de Rakabganj, a unos 2,5 km al noroeste del Taj Mahal, lo bastante cerca como para que un rickshaw o un breve trayecto en auto entre ambos tarde diez minutos. La estación de tren de Agra Cantonment (Agra Cantonment railway station) está a unos 3 km y desde allí puedes ir directamente al fuerte en auto con tarifa prepagada o en taxi.
 
 Si te alojas cerca de Sadar Bazaar o Taj Ganj, un auto-rickshaw es la opción más sencilla: acuerda la tarifa antes de subir, o usa una app de transporte si tienes señal. Hay una única entrada pública, la Puerta Amar Singh (Amar Singh Gate), en el lado sur, y el control de seguridad ahí puede tardar unos minutos, así que deja margen de tiempo.
 
@@ -48,7 +48,7 @@ La temporada de monzones (julio-agosto) es más tranquila pero húmeda, con chub
 
 Este es uno de los monumentos más visitados de Agra, así que la verdadera habilidad está en el momento elegido, no en descubrir secretos. Llega lo más cerca posible de la apertura: los grupos turísticos desde Delhi suelen llegar a media mañana, y a primera hora de la tarde los patios cerca del Palacio de Jahangir y el Khas Mahal se congestionan de verdad.
 
-Una visita a última hora de la tarde, una o dos horas antes del cierre, es la otra buena franja horaria, cuando la luz tiñe la arenisca de un rojo más intenso y la mayoría de los grupos en autobús ya se han marchado. Compra tu entrada en la taquilla o, más rápido, en línea con antelación: los visitantes extranjeros pagan una tarifa de entrada distinta y más alta que los ciudadanos indios, y tener el ticket impreso o digital listo evita la cola en la puerta.
+La otra buena opción es llegar al menos dos horas antes del cierre, cuando la luz tiñe la arenisca de un rojo más intenso y la mayoría de los grupos que llegan en autobús ya se han marchado. Compra tu entrada en la taquilla o, más rápido, en línea con antelación: los visitantes extranjeros pagan una tarifa de entrada distinta y más alta que los ciudadanos indios, y tener el ticket impreso o digital listo evita la cola en la puerta.
 
 Contratar a uno de los guías autorizados que esperan cerca de la entrada vale la pena aquí: la arquitectura gana mucho con contexto, y un buen guía señalará detalles —caligrafía persa, canales de agua, el lugar exacto del cautiverio de Shah Jahan— que de otro modo pasarían desapercibidos. En la taquilla suelen aceptar tanto efectivo como tarjeta, pero lleva algunos billetes pequeños para comprar agua o postales a los vendedores fuera de la puerta.
 

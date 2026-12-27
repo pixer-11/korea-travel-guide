@@ -37,7 +37,7 @@ faq:
   - q: How much time should I budget for Agra Fort?
     a: Plan on roughly 2 to 2.5 hours to see the main courtyards, palaces, and the Yamuna-facing terraces without rushing.
   - q: What's the best time of day to avoid crowds?
-    a: Go right at opening in the morning, or in the last hour or two before closing. Mid-morning to early afternoon is when tour groups and crowds peak.
+    a: Go right at opening in the morning, or arrive at least two hours before closing for a late-afternoon visit. Mid-morning to early afternoon is when tour groups and crowds peak.
   - q: How do I get from Agra Fort to the Taj Mahal?
     a: They're about 2.5km apart; an auto-rickshaw or taxi takes around 10 minutes, and it's a common pairing on the same day.
   - q: Which entrance do I use?
@@ -46,7 +46,7 @@ faq:
     a: Yes, foreign tourists pay a higher entry fee than Indian citizens. Check current rates online or at the counter before visiting, since prices are updated periodically.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -57,7 +57,7 @@ Walk far enough in and you reach Shah Jahan's own final view: a marble balcony w
 
 ## Getting there
 
-The fort sits on the Yamuna's western bank in the Rakabganj area, roughly 2.5km northwest of the Taj Mahal, close enough that a rickshaw or short auto ride between the two takes ten minutes. Agra Cantonment railway station is about 6km away; from there, prepaid autos and taxis run straight to the fort. If you're staying near Sadar Bazaar or Taj Ganj, an auto-rickshaw is the easiest option, agree the fare before you get in, or use a ride app if you have signal.
+The fort sits on the Yamuna's western bank in the Rakabganj area, roughly 2.5km northwest of the Taj Mahal, close enough that a rickshaw or short auto ride between the two takes ten minutes. Agra Cantonment railway station is about 3km away, with prepaid autos and taxis running straight to the fort. If you're staying near Sadar Bazaar or Taj Ganj, an auto-rickshaw is the easiest option, agree the fare before you get in, or use a ride app if you have signal.
 
 There's a single public entrance, the Amar Singh Gate on the south side, and security screening here can take a few minutes, so build in some slack.
 
@@ -65,7 +65,7 @@ There's a single public entrance, the Amar Singh Gate on the south side, and sec
 
 Once through the gate, the ramp climbs past double ramparts nearly 70 feet high. This was a working fortress as much as a palace. Inside, head for Jahangir's Palace, a red sandstone courtyard building blending Hindu and Central Asian motifs, then the Khas Mahal, a white marble pavilion with a curved Bengali-style roof overlooking manicured gardens. Don't skip the Sheesh Mahal (Mirror Palace), where tiny convex mirror fragments once turned candlelight into a starfield. Peer through the grated windows even if the interior is roped off.
 
-The Diwan-i-Khas (Hall of Private Audience) and Diwan-i-Am (Hall of Public Audience) show the shift from martial red sandstone to the refined white marble Shah Jahan preferred, and from the Musamman Burj tower you get that famous long-distance view of the Taj through the haze. Give yourself a solid two hours minimum, rushing it means missing the quieter side courtyards where the crowds thin out.
+The Diwan-i-Khas (Hall of Private Audience) and Diwan-i-Am (Hall of Public Audience) show the shift from martial red sandstone to the refined white marble Shah Jahan preferred, and from the Musamman Burj tower you get that famous long-distance view of the Taj through the haze. Give yourself a solid two hours minimum. Rushing it means missing the quieter side courtyards where the crowds thin out.
 
 ## When to go
 
@@ -73,7 +73,7 @@ Agra's heat builds fast after 10am for most of the year, and the fort has little
 
 ## How to visit like a local
 
-This is one of Agra's most heavily visited monuments, so the real skill is timing, not secrecy. Arrive as close to opening as you can, tour groups from Delhi typically roll in mid-morning, and by early afternoon the courtyards near Jahangir's Palace and the Khas Mahal get genuinely congested. A late-afternoon visit, an hour or two before closing, is the other good window, when the light turns the sandstone a deeper red and coach groups have mostly left.
+This is one of Agra's most heavily visited monuments, so the real skill is timing, not secrecy. Arrive as close to opening as you can, tour groups from Delhi typically roll in mid-morning, and by early afternoon the courtyards near Jahangir's Palace and the Khas Mahal get genuinely congested. The other good option is to arrive at least two hours before closing, when the light turns the sandstone a deeper red and coach groups have mostly left.
 
 Buy your ticket at the counter or, faster, online in advance. Foreign visitors pay a separate, higher entry fee than Indian nationals, and having a printed or digital ticket ready avoids the line at the gate. Hiring one of the licensed guides stationed near the entrance is worth it here: the architecture rewards context, and a good guide will point out details (Persian calligraphy, water channels, the exact spot of Shah Jahan's imprisonment) that are easy to walk past otherwise.
 

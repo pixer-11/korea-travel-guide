@@ -1,6 +1,6 @@
 ---
 title: 'Japanese Garden: Düsseldorf Travel Guide (4.4★)'
-description: The Japanese Garden in Düsseldorf sits inside Nordpark in the city's northern district (Stadtbezirk 5), at Kaiserswerther Str. 4.4★ (6,978 reviews). What visitors say, hours, and tips.
+description: The Japanese Garden in Düsseldorf sits inside Nordpark in the city's northern district (Stadtbezirk 5), on Stockumer Kirchstr. 4.4★ (6,978 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Düsseldorf
 category: attraction
@@ -54,36 +54,20 @@ place:
 tags:
   - düsseldorf
   - park
-quickAnswer: >-
-  The Japanese Garden in Düsseldorf sits inside Nordpark in the city's northern
-  district (Stadtbezirk 5), at Kaiserswerther Str. 380, a short walk from the
-  Nordpark/Aquazoo U-Bahn stop on lines U78 and U79. It's open around the clock,
-  and an unhurried loop takes 30 to 60 minutes. Try not to come on a weekend
-  between 11am and 7pm, which is when it's busiest.
+quickAnswer: The Japanese Garden in Düsseldorf sits inside Nordpark in the city's northern district (Stadtbezirk 5), on Stockumer Kirchstraße, a short walk from the Nordpark/Aquazoo U-Bahn stop on lines U78 and U79. It's open around the clock, and an unhurried loop takes 30 to 60 minutes. Try not to come on a weekend between 11am and 7pm, which is when it's busiest.
 faq:
   - q: How do I get to the Japanese Garden in Düsseldorf?
-    a: >-
-      Take U-Bahn line U78 or U79 to Nordpark/Aquazoo, then walk a few minutes
-      into Nordpark. The address is Kaiserswerther Str. 380, 40474 Düsseldorf.
+    a: Take U-Bahn line U78 or U79 to Nordpark/Aquazoo, then walk a few minutes into Nordpark. The address is Stockumer Kirchstraße, 40474 Düsseldorf.
   - q: When is the quietest time to visit?
-    a: >-
-      The forecast flags no standout quiet hour; the garden is busiest on weekdays from 1pm to 4pm and on weekends from 11am to 7pm.
-      Avoid those windows. At the weekend, arriving before 11am is your best bet.
+    a: The forecast flags no standout quiet hour; the garden is busiest on weekdays from 1pm to 4pm and on weekends from 11am to 7pm. Avoid those windows. At the weekend, arriving before 11am is your best bet.
   - q: How long should I spend there?
-    a: >-
-      A slow loop of the garden takes 30 to 60 minutes. Add an hour or two if
-      you also want to walk Nordpark or visit the Aquazoo Löbbecke Museum next
-      door.
+    a: A slow loop of the garden takes 30 to 60 minutes. Add an hour or two if you also want to walk Nordpark or visit the Aquazoo Löbbecke Museum next door.
   - q: Is the garden open every day?
-    a: >-
-      Yes. It's listed as open 24 hours, seven days a week. Daylight is still
-      the best time to go, because the paths run close to the water.
+    a: Yes. It's listed as open 24 hours, seven days a week. Daylight is still the best time to go, because the paths run close to the water.
   - q: What's the best season to see it?
-    a: >-
-      Autumn for maple colour, spring for fresh green and flowering shrubs.
-      Winter shows off the stonework and the shape of the pond.
+    a: Autumn for maple colour, spring for fresh green and flowering shrubs. Winter shows off the stonework and the shape of the pond.
 aiGenerated: true
-updatedDate: '2026-10-07'
+updatedDate: '2026-12-27'
 ---
 
 ## A pocket of Japan inside Nordpark
@@ -137,7 +121,7 @@ Nordpark is a public park and the listed hours don't mention a ticket desk. If t
 
 Take the U-Bahn. Lines U78 and U79 stop at **Nordpark/Aquazoo**, and from there it's a few minutes' walk into the park. The U78 also continues to Messe Düsseldorf, the trade-fair grounds, so the garden is an easy escape if you're in town for a fair.
 
-The address for maps is Kaiserswerther Str. 380, 40474 Düsseldorf. It's in the city's northern district, between the centre and the airport. On a bike, the Rhine riverside path gets you close.
+The address for maps is Stockumer Kirchstraße, 40474 Düsseldorf. The garden is in the north-western corner of Nordpark. It's in the city's northern district, between the centre and the airport. On a bike, the Rhine riverside path gets you close.
 
 Allow 30 minutes for a single loop, or an hour if you like to sit and watch the water. Add more if you'll be walking the rest of Nordpark.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Istanbul Archaeological Museums: Travel Guide (4.6★)'
-description: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am to 9pm. 4.6★ (22,131 reviews). What visitors say, hours, and tips.
+description: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am to 6:30pm. 4.6★ (22,131 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Istanbul
 category: attraction
@@ -25,38 +25,22 @@ gallery:
 place:
   id: ChIJQbdCWr-5yhQRKTjvSx6RF7M
   name: Istanbul Archaeological Museums
-  address: 'Cankurtaran, 34122 Fatih/İstanbul, Türkiye'
+  address: Cankurtaran, 34122 Fatih/İstanbul, Türkiye
   rating: 4.6
   userRatingsTotal: 22131
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12904942816562460713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12904942816562460713&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.0116855
   lng: 28.9813305
   phone: +90 212 520 77 40
-  openingHours:
-    - 'Monday: 9:00 AM – 9:00 PM'
-    - 'Tuesday: 9:00 AM – 9:00 PM'
-    - 'Wednesday: 9:00 AM – 9:00 PM'
-    - 'Thursday: 9:00 AM – 9:00 PM'
-    - 'Friday: 9:00 AM – 9:00 PM'
-    - 'Saturday: 9:00 AM – 9:00 PM'
-    - 'Sunday: 9:00 AM – 9:00 PM'
   busyness:
     updated: 2026-08-28T00:00:00.000Z
-    weekdayQuiet:
-      - 9
-      - 18
-      - 19
-      - 20
+    weekdayQuiet: [9]
     weekdayBusy:
       - 13
       - 14
       - 15
-    weekendQuiet:
-      - 9
-      - 19
-      - 20
+    weekendQuiet: [9]
     weekendBusy:
       - 12
       - 13
@@ -65,44 +49,33 @@ place:
       - 16
       - 17
     venueId: ven_4d374652367853766a544b52516879352d7257436462514a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 6:30 PM'
+    - 'Tuesday: 9:00 AM – 6:30 PM'
+    - 'Wednesday: 9:00 AM – 6:30 PM'
+    - 'Thursday: 9:00 AM – 6:30 PM'
+    - 'Friday: 9:00 AM – 6:30 PM'
+    - 'Saturday: 9:00 AM – 6:30 PM'
+    - 'Sunday: 9:00 AM – 6:30 PM'
+  hoursSource: https://muze.gov.tr/muze-detay?DistId=IAR&SectionId=IAR01
 tags:
   - istanbul
   - museum
-quickAnswer: >-
-  The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer
-  gardens of Topkapı Palace in Fatih, and are open daily from 9am to 9pm.
-  Weekends get packed between 12pm and 6pm, so aim for a weekday morning or
-  early evening instead. Budget two to three hours for the three buildings and
-  the sarcophagus halls, especially the Alexander Sarcophagus.
+quickAnswer: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am to 6:30pm. Weekends get packed between 12pm and 6pm, so aim for a weekday morning instead. The ticket office closes at 5:30pm. Budget two to three hours for the three buildings and the sarcophagus halls, especially the Alexander Sarcophagus.
 faq:
   - q: How do I get to the Istanbul Archaeological Museums?
-    a: >-
-      They're in Cankurtaran, Fatih, just inside the outer gardens below Topkapı
-      Palace. The closest tram stop is Gülhane on the T1 line, about a 5-10
-      minute walk through Gülhane Park.
+    a: They're in Cankurtaran, Fatih, just inside the outer gardens below Topkapı Palace. The closest tram stop is Gülhane on the T1 line, about a 5-10 minute walk through Gülhane Park.
   - q: How much time should I plan for a visit?
-    a: >-
-      Two to three hours covers the main building, the Tiled Kiosk, and the
-      Ancient Orient Museum. If you're short on time, prioritize the main
-      building's Alexander Sarcophagus hall.
+    a: Two to three hours covers the main building, the Tiled Kiosk, and the Ancient Orient Museum. If you're short on time, prioritize the main building's Alexander Sarcophagus hall.
   - q: When is the quietest time to visit?
-    a: >-
-      The museum is calmer on weekdays and in the early morning or evening;
-      weekends between 12pm and 6pm see the heaviest crowds, so avoid that
-      window if you can.
+    a: Weekday mornings are calmest. Weekends between 12pm and 6pm see the heaviest crowds, so avoid that window if you can.
   - q: Is it worth combining with Topkapı Palace?
-    a: >-
-      Yes, they're a few minutes apart and pair naturally into a half-day loop
-      with Gülhane Park. Many visitors do the palace first, then the museums as
-      a quieter follow-up.
+    a: Yes, they're a few minutes apart and pair naturally into a half-day loop with Gülhane Park. Many visitors do the palace first, then the museums as a quieter follow-up.
   - q: Do I need to buy tickets in advance?
-    a: >-
-      It's not usually necessary given the museum's size relative to crowds, but
-      buying through official channels like e-Devlet or the on-site counter
-      avoids inflated prices from street sellers nearby.
+    a: It's not usually necessary given the museum's size relative to crowds, but buying through official channels like e-Devlet or the on-site counter avoids inflated prices from street sellers nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-27'
 ---
 You come to the Istanbul Archaeological Museums expecting one building and find three, plus a garden scattered with column capitals and stone lions like a lapidary graveyard. The complex sits just below Topkapı Palace's outer walls in Cankurtaran, and most visitors stumble onto it almost by accident, mid-way between the palace and Gülhane Park.
 
@@ -116,7 +89,7 @@ It's a good decompression zone before the main galleries, and a rare chance to t
 
 ## The main building's showstopper
 
-Inside the main building, everything leads toward one room: the Alexander Sarcophagus. Despite the name, it wasn't Alexander's, but its carved battle friezes are among the finest Hellenistic relief work anywhere, still holding traces of original paint if you look closely at the folds.
+Inside the main building, everything leads toward the hall housing the Alexander Sarcophagus. Despite the name, it wasn't Alexander's, but its carved battle friezes are among the finest Hellenistic relief work anywhere, still holding traces of original paint if you look closely at the folds.
 
 Give this hall real time. The surrounding rooms hold sarcophagi from Sidon, royal necropolis finds, and Roman-era statuary that most visitors rush past on their way back outside.
 
@@ -142,8 +115,8 @@ Weekends tend to be busier, so a weekday visit or an early morning start gives y
 
 Buy tickets at the counter or through Turkey's official e-Devlet or museum ticketing apps rather than from street vendors near Sultanahmet, who often upsell combined tours you don't need. Cash and card are both accepted at the gate.
 
-There's no dress code here unlike the nearby mosques, so skip the scarf-and-cover-up routine you'd plan for Blue Mosque. Signage is in Turkish and English, but a lot of first-time visitors miss the Tiled Kiosk entirely because it's across an open courtyard and looks like a separate attraction.
+Unlike the nearby mosques, the museums have no dress code, so you can skip the scarf and cover-up you'd plan for the Blue Mosque. Signage is in Turkish and English, but a lot of first-time visitors miss the Tiled Kiosk entirely because it's across an open courtyard and looks like a separate attraction.
 
 Cross over anyway. It's included in the same ticket and it's one of the highlights, not an add-on.
 
-The museum stays open until 9pm every day, which is later than most Istanbul museums and worth using. An evening visit after the tour buses clear out from Topkapı gives you the sarcophagus hall almost to yourself, with softer light through the tall windows.
+The ticket office closes at 5:30pm and the museum at 6:30pm, every day of the week. With two to three hours to fill, that means arriving by mid-afternoon at the latest, and a weekday morning is the best time to have the sarcophagus hall almost to yourself.

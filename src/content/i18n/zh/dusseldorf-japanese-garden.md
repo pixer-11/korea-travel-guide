@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: dusseldorf-japanese-garden
-srcHash: 'fa86bce836fa'
+srcHash: 'bb80a87bcd9c'
 title: 杜塞尔多夫日本庭园旅行指南（4.4★）
-description: 杜塞尔多夫日本庭园坐落在城北第5区（Stadtbezirk 5）的北公园（Nordpark）内，地址为Kaiserswerther Str.。4.4★（6,978条评价）：游客评价、开放时间与游览贴士一览。
-quickAnswer: 杜塞尔多夫日本庭园位于城北第5区（Stadtbezirk 5）的北公园（Nordpark）内，地址是Kaiserswerther Str. 380。乘地铁U78、U79线到Nordpark/Aquazoo站，下车步行片刻即到。庭园全天开放，慢慢绕一圈需要30到60分钟。周末11点到19点是人最多的时段，最好避开。
+description: 杜塞尔多夫日本庭园坐落在城北第5区（Stadtbezirk 5）的北公园（Nordpark）内，地址为Stockumer Kirchstr.。4.4★（6,978条评价）：游客评价、开放时间与游览贴士一览。
+quickAnswer: 杜塞尔多夫日本庭园位于城北第5区（Stadtbezirk 5）的北公园（Nordpark）内，地址是Stockumer Kirchstraße。乘地铁U78、U79线到Nordpark/Aquazoo站，下车步行片刻即到。庭园全天开放，慢慢绕一圈需要30到60分钟。周末11点到19点是人最多的时段，最好避开。
 faq:
   - q: 怎样前往杜塞尔多夫日本庭园？
-    a: 乘坐地铁U78或U79线到Nordpark/Aquazoo站，下车后步行几分钟进入北公园即到。地址：Kaiserswerther Str. 380, 40474 Düsseldorf。
+    a: 乘坐地铁U78或U79线到Nordpark/Aquazoo站，下车后步行几分钟进入北公园即到。地址：Stockumer Kirchstraße, 40474 Düsseldorf。
   - q: 什么时候去人最少？
     a: 预测中没有特别清静的时段，高峰是工作日13点到16点和周末11点到19点。请尽量避开这些时段。周末前往的话，11点前到最为理想。
   - q: 游览需要多长时间？
@@ -69,7 +69,7 @@ faq:
 
 建议乘坐地铁。U78和U79线在**Nordpark/Aquazoo**站停靠，下车步行几分钟就能进入公园。U78线还通往杜塞尔多夫展览中心（Messe Düsseldorf），来参展的话，抽空到这里躲个清静十分方便。
 
-地图导航可输入地址Kaiserswerther Str. 380, 40474 Düsseldorf。庭园位于城北区，在市中心和机场之间。骑自行车的话，沿莱茵河畔的骑行道就能到附近。
+地图导航可输入地址Stockumer Kirchstraße, 40474 Düsseldorf。庭园位于北公园的西北角。庭园位于城北区，在市中心和机场之间。骑自行车的话，沿莱茵河畔的骑行道就能到附近。
 
 绕园一圈预留30分钟即可；如果喜欢坐下来看看水，就留出一个小时。若还打算逛逛北公园其他地方，时间要再多留一些。
 

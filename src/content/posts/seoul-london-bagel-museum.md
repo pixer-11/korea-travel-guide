@@ -26,23 +26,23 @@ heroImage:
 place:
   id: ChIJKw66zRCjfDURuaw9qYPdI-k
   name: London Bagel Museum Anguk
-  address: '20 Bukchon-ro 4-gil, Jongno District, Seoul, South Korea'
+  address: 20 Bukchon-ro 4-gil, Jongno District, Seoul, South Korea
   rating: 4.1
   userRatingsTotal: 2475
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16799514592571927737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16799514592571927737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.579182599999996
   lng: 126.98615199999999
-  openingHours:
-    - 'Monday: 7:00 AM – 6:00 PM'
-    - 'Tuesday: 7:00 AM – 6:00 PM'
-    - 'Wednesday: 7:00 AM – 6:00 PM'
-    - 'Thursday: 7:00 AM – 6:00 PM'
-    - 'Friday: 7:00 AM – 6:00 PM'
-    - 'Saturday: 7:00 AM – 6:00 PM'
-    - 'Sunday: 7:00 AM – 6:00 PM'
   priceLevel: 2
+  openingHours:
+    - 'Monday: 7:30 AM – 7:00 PM'
+    - 'Tuesday: 7:30 AM – 7:00 PM'
+    - 'Wednesday: 7:30 AM – 7:00 PM'
+    - 'Thursday: 7:30 AM – 7:00 PM'
+    - 'Friday: 7:30 AM – 7:00 PM'
+    - 'Saturday: 7:30 AM – 7:00 PM'
+    - 'Sunday: 7:30 AM – 7:00 PM'
+  hoursSource: https://www.londonbagelmuseum.com/brand/london-bagel-museum.html
 tags:
   - seoul
   - new & trending
@@ -56,32 +56,18 @@ quickAnswer: >-
   the experience.
 faq:
   - q: How early should I arrive to avoid a long wait?
-    a: >-
-      Regulars aiming for the original Anguk branch often show up before opening
-      time to join the 'open run.' Weekday mornings are generally less crowded
-      than weekends.
+    a: Regulars aiming for the original Anguk branch often show up before opening time to join the 'open run.' The branch opens daily from 7:30am to 7pm but closes early if the bread sells out. Weekday mornings are generally less crowded than weekends.
   - q: What's the nearest subway station?
-    a: >-
-      Anguk Station on Line 3 is closest to the flagship location; exits toward
-      Bukchon (typically Exit 2 or 3) lead you into the surrounding lanes where
-      the bakery sits.
+    a: Anguk Station on Line 3 is closest to the flagship location; exits toward Bukchon (typically Exit 2 or 3) lead you into the surrounding lanes where the bakery sits.
   - q: Do I need a reservation?
-    a: >-
-      Historically this has been a walk-in, queue-based bakery, but policies for
-      viral Seoul spots change often. Check recent reviews or the bakery's
-      social media shortly before your visit to confirm current procedures.
+    a: Historically this has been a walk-in, queue-based bakery, but policies for viral Seoul spots change often. Check recent reviews or the bakery's social media shortly before your visit to confirm current procedures.
   - q: How long should I plan to spend there?
-    a: >-
-      Between queueing and browsing the bagel selection, budget at least 30-60
-      minutes beyond the wait time itself, more on weekends.
+    a: Allow 30–60 minutes to browse the bagel selection once you're inside, plus time for the queue, which can be longer at weekends.
   - q: What else can I do nearby if the line is too long?
-    a: >-
-      The bakery's Anguk location is close to Bukchon Hanok Village,
-      Changdeokgung Palace, and Insadong's shopping streets, all good
-      alternatives while you decide whether to queue.
+    a: The bakery's Anguk location is close to Bukchon Hanok Village, Changdeokgung Palace, and Insadong's shopping streets, all good alternatives while you decide whether to queue.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-18'
+updatedDate: '2026-12-27'
 ---
 
 ## Why London Bagel Museum Is Worth Knowing About
@@ -102,7 +88,7 @@ This is not a grab-a-coffee-and-go kind of café. The defining feature of London
 
 The space itself tends to reflect the same aesthetic sensibility seen across Seoul's trendiest bakeries, clean, minimal, and built for a quick but memorable visit rather than long lounging.
 
-Because exact hours, reservation policies, and prices shift frequently, as they do for most viral food spots, confirm current opening times and whether same-day queuing is still the only option before planning your trip. Some trending Seoul bakeries introduce online reservation windows or number-ticket systems once demand peaks, so it's worth checking recent visitor reports or the official social media accounts shortly before you go.
+The Anguk branch opens daily from 7:30am to 7pm but closes early if the bread sells out. Before planning your trip, confirm whether same-day queuing is still the only option. Some trending Seoul bakeries introduce online reservation windows or number-ticket systems once demand peaks, so it's worth checking recent visitor reports or the official social media accounts shortly before you go.
 
 ## Tips for Visiting Without the Stress
 
@@ -113,4 +99,4 @@ Because exact hours, reservation policies, and prices shift frequently, as they 
 
 ## Nearby & Practical Notes
 
-Beyond Bukchon, the Anguk area offers easy walking access to Insadong's craft and antique shops, making it simple to build a half-day itinerary around the bakery visit. If your schedule doesn't allow for queueing, check whether a newer branch closer to your accommodation has shorter lines, as the brand has grown, wait times have varied noticeably by location.
+Beyond Bukchon, the Anguk area offers easy walking access to Insadong's craft and antique shops, making it simple to build a half-day itinerary around the bakery visit. If your schedule doesn't allow for queueing, check whether a newer branch closer to your accommodation has shorter queues. As the brand has grown, waiting times have varied noticeably by location.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-the-national-gallery
-srcHash: '2a10a576cb61'
+srcHash: 'fc18f9405c3e'
 title: 'National Gallery de Londres: guía de viaje (4.8★)'
 description: 'En el lado norte de Trafalgar Square, en pleno centro de Londres y a pocos minutos a pie de la estación de Charing Cross, se encuentra la National Gallery. Valoración de 4.8★ (64,690 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La National Gallery ocupa el lado norte de Trafalgar Square, en el centro de Londres, a pocos minutos a pie de la estación de Charing Cross. La entrada a la colección permanente es gratuita. Los momentos más tranquilos son de 10am a 11am y, entre semana, de nuevo a partir de las 5pm. Conviene evitar los fines de semana entre las 12pm y las 5pm, cuando se registra la mayor afluencia.
@@ -22,30 +22,30 @@ faq:
 
 Suba los escalones del pórtico y dese la vuelta. Frente a usted se alza la Columna de Nelson; a la izquierda, St Martin-in-the-Fields, y Whitehall se aleja en dirección al Parlamento. La larga fachada de piedra que queda a su espalda es obra de William Wilkins y se terminó en la década de 1830. Con sus columnas y su pequeña cúpula, el edificio ocupa todo el lado norte de la plaza.
 
-Al cruzar la entrada principal, mire al suelo. Los rellanos están cubiertos de mosaicos de Boris Anrep, sobre los que muchos visitantes pasan sin reparar en ellos. Más arriba, bajo techos con lucernarios, las salas se suceden unas a otras, con paredes de color y pesados marcos dorados. Es un edificio pensado para recorrerlo sin prisa.
+La entrada principal está en el ala Sainsbury, en el extremo oeste de Trafalgar Square. Una vez dentro, busque los rellanos de la escalera que hay detrás del pórtico y mire al suelo. Los rellanos están cubiertos de mosaicos de Boris Anrep, sobre los que muchos visitantes pasan sin reparar en ellos. Más arriba, bajo techos con lucernarios, las salas se suceden unas a otras, con paredes de color y pesados marcos dorados. Es un edificio pensado para recorrerlo sin prisa.
 
-## Siete siglos en un solo recorrido
+## Siete siglos de pintura europea
 
-La colección sigue, a grandes rasgos, un orden cronológico. Arranca con los retablos de fondo dorado del siglo XIII y llega hasta principios del XX, de modo que es posible seguir la evolución de la pintura europea a lo largo de esos siglos sin tener que volver sobre sus pasos. Entre las obras célebres que merece la pena buscar destacan:
+La colección sigue, a grandes rasgos, un orden cronológico. Arranca con los retablos de fondo dorado del siglo XIII y llega hasta principios del XX. Varias salas están cerradas por obras, así que en algunos tramos quizá tenga que volver sobre sus pasos. Entre las obras célebres que merece la pena buscar destacan:
 
-- **Jan van Eyck, *El matrimonio Arnolfini***: fíjese en el diminuto espejo convexo de la pared del fondo.
+- **Jan van Eyck, *El matrimonio Arnolfini***: fíjese en el diminuto espejo convexo de la pared del fondo. Hasta el 11 de abril de 2027 se exhibe en la exposición *Van Eyck: The Portraits*, para la que se necesita una entrada aparte.
 - **Hans Holbein, *Los embajadores***: colóquese a la derecha del cuadro y la mancha de la parte inferior se convertirá en una calavera.
 - **Leonardo da Vinci, *La Virgen de las rocas***
 - **Velázquez, *La Venus del espejo***
 - **Turner, *El Temerario remolcado a dique seco***, y **Constable, *El carro de heno***, dos clásicos de la pintura británica
 - **Van Gogh, *Los girasoles***, que suele reunir a más público que ninguna otra obra
 
-De vez en cuando los cuadros cambian de sala o se prestan a otras instituciones. Si va en busca de una obra concreta, consulte antes el plano en línea o pregunte en el mostrador de información.
+Algunos cuadros han cambiado de sala durante las obras y otros se prestan de vez en cuando a otras instituciones. Si va en busca de una obra concreta, consulte antes el plano en línea o pregunte en el mostrador de información.
 
 ## Cuándo ir
 
-El horario es de 10am a 6pm de sábado a jueves, y los viernes se amplía hasta las 9pm. Los museos modifican sus horarios en festivos y con motivo de eventos especiales, así que conviene consultar la web oficial antes de planear una visita concreta.
+El horario es de 10am a 7pm de sábado a jueves, y los viernes se amplía hasta las 9pm. El museo cierra el 1 de enero y del 24 al 26 de diciembre. Los museos modifican sus horarios en festivos y con motivo de eventos especiales, así que conviene consultar la web oficial antes de planear una visita concreta.
 
-La afluencia suele seguir una pauta muy clara. Cualquier día, la franja más tranquila es de 10am a 11am, por lo que llegar a la hora de apertura compensa. Entre semana el ambiente suele calmarse de nuevo a partir de las 5pm. Los viernes, la franja de 5pm a 7pm es una buena opción, y aún quedan tres horas de apertura nocturna antes del cierre.
+La afluencia suele seguir una pauta muy clara. Cualquier día, la franja más tranquila es de 10am a 11am, por lo que llegar a la hora de apertura compensa. Entre semana el ambiente suele calmarse de nuevo a partir de las 5pm. Los viernes, la franja de 5pm a 7pm es una buena opción, y al terminar aún quedan dos horas para el cierre, a las 9pm.
 
 Procure evitar los fines de semana entre las 12pm y las 5pm. Esas tardes atraen a las multitudes, y ante *Los girasoles* pueden formarse varias filas de visitantes.
 
-## Cómo llegar al pórtico
+## Cómo llegar al ala Sainsbury
 
 La dirección del museo es Trafalgar Square, WC2N 5DN, y casi todos los trayectos terminan en la plaza:
 

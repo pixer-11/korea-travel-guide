@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kolkata-dakshineswar-kali-temple
-srcHash: 'e72e1c750361'
+srcHash: '8db4d84990ef'
 title: 'Templo de Dakshineswar Kali: guía de viaje de Calcuta (4,7★)'
-description: El templo de Dakshineswar Kali se alza en la orilla oriental del río Hooghly, al norte de Calcuta, y abre todos los días de 5:00 a 12:30 y de 15:30 a 19:30. Reseñas, horarios y consejos de 4,7★ (105.330 opiniones).
-quickAnswer: El templo de Dakshineswar Kali se alza en la orilla oriental del río Hooghly, al norte de Calcuta, y abre todos los días de 5:00 a 12:30 y de 15:30 a 19:30. Para evitar las aglomeraciones, conviene ir justo a la apertura o entre semana durante el momento más tranquilo, de 7:00 a 8:00, ya que los fines de semana el templo permanece concurrido de 8:00 a 19:00. Conviene reservar entre 1 y 1,5 horas para la visita, vestir con recato y tener en cuenta que hay que dejar el calzado en un mostrador antes de entrar.
+description: El templo de Dakshineswar Kali se encuentra en la orilla oriental del río Hooghly, en el norte de Calcuta, y abre todos los días de 6:30 a 12:30 y de 15:30 a 19:30. Reseñas, horarios y consejos de 4,7★ (105.330 opiniones).
+quickAnswer: El templo de Dakshineswar Kali se encuentra en la orilla oriental del río Hooghly, en el norte de Calcuta, y abre todos los días de 6:30 a 12:30 y de 15:30 a 19:30. Para evitar las aglomeraciones, conviene ir justo a la apertura o entre semana durante el momento más tranquilo, de 7:00 a 8:00, ya que los fines de semana el templo permanece concurrido de 8:00 a 12:30 y de 15:30 a 19:00. Conviene reservar entre 1 y 1,5 horas para la visita, vestir con recato y tener en cuenta que hay que dejar el calzado en un mostrador antes de entrar.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 5:00 a 12:30 y de 15:30 a 19:30, con un cierre entre ambos turnos. Este horario se mantiene igual toda la semana, aunque conviene comprobar siempre si hay cambios por días de festival antes de ir.
+    a: Abre todos los días de 6:30 a 12:30 y de 15:30 a 19:30, con un cierre entre ambos turnos. Este horario se mantiene igual toda la semana, aunque conviene comprobar siempre si hay cambios por días de festival antes de ir.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, la franja de menor afluencia va de las 7:00 a las 8:00 de la mañana. Los fines de semana, en cambio, el templo permanece concurrido desde las 8:00 hasta las 19:00, así que en esos días lo mejor es llegar lo más cerca posible de la apertura, a las 5:00.
+    a: Entre semana, la franja de menor afluencia va de las 7:00 a las 8:00 de la mañana. Los fines de semana, en cambio, el templo permanece concurrido de 8:00 a 12:30 y de 15:30 a 19:00, así que en esos días lo mejor es llegar lo más cerca posible de la apertura, a las 6:30.
   - q: ¿Cómo se llega en transporte público?
     a: Tomando la Línea Azul del metro de Calcuta hasta la estación de Dakshineswar, su terminal norte; desde la salida, el templo queda a poca distancia a pie.
   - q: ¿Cuánto tiempo conviene dedicar a la visita del templo?
@@ -38,9 +38,9 @@ El ghat junto al río también merece unos minutos: pasan botes a la deriva, los
 
 ## Cuándo ir
 
-El templo mantiene el mismo horario partido todos los días de la semana: de 5:00 a 12:30 y luego de 15:30 a 19:30, con el cierre correspondiente en el intervalo. Conviene organizar la visita en torno a esa pausa, ya que llegar a la 1 de la tarde significa encontrar la puerta cerrada y tener que esperar.
+El templo mantiene el mismo horario partido todos los días de la semana. Abre de 6:30 a 12:30 y de 15:30 a 19:30, y permanece cerrado entre ambos turnos. Conviene organizar la visita en torno a esa pausa, ya que llegar a la 1 de la tarde significa encontrar la puerta cerrada y tener que esperar.
 
-Entre semana, la franja de las 7:00 a las 8:00 de la mañana es el momento más tranquilo del día, justo después de que baje el ajetreo de la apertura. Los fines de semana son otra historia: la afluencia se mantiene alta desde las 8:00 hasta las 19:00 sin interrupción, así que quienes visiten el templo en sábado o domingo deberían llegar lo más cerca posible de la apertura, a las 5:00.
+Entre semana, la franja de las 7:00 a las 8:00 de la mañana es el momento más tranquilo del día, justo después de que baje el ajetreo de la apertura. Los fines de semana son otra historia. La afluencia se mantiene alta de 8:00 a 12:30 y de 15:30 a 19:00, así que quienes visiten el templo en sábado o domingo deberían llegar lo más cerca posible de la apertura, a las 6:30.
 
 Los viernes y los días de festival —sobre todo durante la temporada de Kali Puja y Durga Puja— traen las mayores multitudes de todas. Si hay margen de fechas, una visita entre semana y fuera de los grandes festivales resulta mucho más cómoda.
 
@@ -48,7 +48,7 @@ Los viernes y los días de festival —sobre todo durante la temporada de Kali P
 
 Se trata de uno de los lugares religiosos más visitados de Calcuta, no de un rincón tranquilo, así que conviene organizarse en función del flujo de gente en lugar de esperar encontrar soledad.
 
-- **Llegar temprano.** La apertura a las 5:00 o el momento de calma entre semana, de 7:00 a 8:00, son las mejores opciones para encontrar una fila más corta hacia el santuario interior.
+- **Llegar temprano.** La apertura a las 6:30 o el momento de calma entre semana, de 7:00 a 8:00, son las mejores opciones para encontrar una fila más corta hacia el santuario interior.
 - **Vestir con recato.** Es recomendable cubrir hombros y rodillas; no existe un código de vestimenta estricto que se haga cumplir, pero es una muestra de respeto en cualquier templo dedicado a Kali.
 - **Descalzarse antes de entrar.** Junto a la puerta principal hay mostradores gratuitos para dejar el calzado; dar una pequeña propina al encargado es costumbre, aunque no obligatorio.
 - **Evitar a los intermediarios.** Cerca de la entrada, sacerdotes o guías pueden ofrecer paquetes de puja de entrada rápida "especial"; el templo en sí no exige contratar un guía de pago, y las ofrendas pueden comprarse en los mostradores del interior.

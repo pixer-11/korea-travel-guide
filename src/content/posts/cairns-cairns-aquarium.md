@@ -47,10 +47,10 @@ place:
 tags:
   - cairns
   - top attraction
-quickAnswer: Cairns Aquarium sits at 5 Florence St in Cairns City, a short walk from the Esplanade, and holds more than 16,000 specimens across 9 ecosystems, from inland rivers out to the reef. Our crowd data shows the building is quietest between 9:30am and 3:30pm. On weekends, avoid 11am–2pm, when it's at its busiest.
+quickAnswer: Cairns Aquarium sits at 5 Florence St in Cairns City, a short walk from the Esplanade, and holds more than 16,000 specimens across 9 ecosystems, from inland rivers out to the reef. Weekdays stay fairly even all day. On weekends, avoid 11am–2pm, when it's at its busiest.
 faq:
   - q: When is the quietest time to visit Cairns Aquarium?
-    a: Crowd data shows 9:30am–3:30pm is the quietest window on both weekdays and weekends. On weekends, avoid 11am–2pm, which is the busiest period. Aim for the first part of the morning or after 2pm.
+    a: On weekdays no hour stands out, so come when it suits you. On weekends, aim for the 9:30am opening to get a head start on the busiest stretch from 11am to 2pm.
   - q: How long should I spend at Cairns Aquarium?
     a: Plan on two to three hours to get through all 9 ecosystems, catch a scheduled talk and stop at the eatery. Families with young children often stay longer.
   - q: How do I get to Cairns Aquarium?
@@ -61,6 +61,7 @@ faq:
     a: The Esplanade Lagoon and boardwalk, the Cairns Night Markets and the Reef Fleet Terminal, where reef boats depart, are all within easy walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## Rainforest to reef under one roof
 
@@ -74,15 +75,15 @@ The address is 5 Florence St, Cairns City, inside the compact CBD grid.
 
 - **On foot:** most central hotels and hostels are a walk of under 15 minutes away. From the Esplanade, head inland along Florence St.
 - **Pair it with:** the Esplanade Lagoon and boardwalk, a few blocks toward the water, and the Cairns Night Markets for dinner afterwards.
-- **Reef day tie-in:** the Reef Fleet Terminal is at the southern end of the Esplanade. The aquarium makes an easy half-day before an early boat or after a late return.
+- **Reef day tie-in:** the Reef Fleet Terminal is at the southern end of the Esplanade. Plan your aquarium visit for a separate day if your reef boat leaves early and returns late.
 
 The aquarium is open daily from 9:30am to 3:30pm. Check the official Cairns Aquarium website before you go, including on public holidays.
 
 ## Timing the tanks
 
-Our crowd data is clear about when to go. On weekdays, foot traffic stays light across the whole 9:30am–3:30pm stretch, so any time of day works.
+On weekdays no hour is much busier than another, so any time of day works.
 
-Weekends are harder. Try not to arrive in the middle of the day. That's when family groups fill the galleries and the eatery gets crowded. Go for the first part of the morning or come after 2pm, and you'll have more room at the glass for photos without other people's reflections.
+Weekends are harder. Try not to arrive in the middle of the day. That's when family groups fill the galleries and the eatery gets crowded. Go at the 9:30am opening for more room at the glass for photos without other people's reflections.
 
 ## Getting more from your visit
 

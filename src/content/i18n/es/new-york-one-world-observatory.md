@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-one-world-observatory
-srcHash: 'ee1f9725219f'
+srcHash: '55a54ee8b846'
 title: 'One World Observatory: Guía de viaje de Nueva York (4.7★)'
 description: One World Observatory se encuentra en los pisos 100-102 de One World Trade Center, en Lower Manhattan, al que se accede mediante un ascensor de alta velocidad que forma parte de la experiencia en sí. 4.7★ (26,316 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: One World Observatory se encuentra en los pisos 100-102 de One World Trade Center, en Lower Manhattan, al que se accede mediante un ascensor de alta velocidad que forma parte de la experiencia en sí. Compra las entradas con horario asignado en línea con antelación, procura ir durante la primera hora tras la apertura o la última hora antes del atardecer para encontrar las filas más cortas y la mejor luz, y reserva entre 1.5 y 2 horas para la visita completa.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula entre 1.5 y 2 horas en total, incluyendo unos 15-20 minutos para el control de seguridad, el breve filme 'See Forever' y el tiempo en ambos pisos de observación (100 y 102).
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
-    a: La primera hora después de la apertura o la última hora antes del cierre suelen ser las más tranquilas. El atardecer es el horario con entradas más solicitado, así que si quieres una gran luz sin la mayor aglomeración, reserva la hora justo antes de esa franja.
+    a: La primera hora después de la apertura o la última hora antes del cierre suelen ser las más tranquilas. El último acceso es a las 8:15 de la noche. El atardecer es el horario con entradas más solicitado, así que si quieres una gran luz sin la mayor aglomeración, reserva la hora justo antes de esa franja.
   - q: ¿Necesito reservar las entradas con antelación?
     a: Sí, se recomienda encarecidamente. Las entradas con horario asignado se venden en línea, y la disponibilidad sin reserva previa, especialmente los fines de semana y días festivos, es limitada y suele tener un precio más alto.
   - q: ¿Qué hay cerca si quiero combinar esta visita con otros lugares?
@@ -32,13 +32,13 @@ La estación World Trade Center del tren E está incluso más cerca, y sale a la
 
 ## Qué ver y hacer
 
-Una vez arriba, el mirador principal abarca los pisos 100 a 102. El piso 102 comienza con "See Forever", un breve filme proyectado en una pantalla enorme que termina cuando la pantalla se eleva y desaparece para revelar el auténtico horizonte detrás de ella, un momento teatral deliberado que siempre provoca una reacción audible entre el público. De ahí bajas a los pisos de observación principales, donde las pantallas digitales "City Pulse" te permiten señalar cualquier edificio o punto de referencia para ver su nombre e historia, algo útil si no distingues el horizonte de Nueva Jersey del de Brooklyn.
+Una vez arriba, el mirador principal abarca los pisos 100 a 102. El piso 102 comienza con "See Forever", un breve filme proyectado en una pantalla enorme que termina cuando la pantalla se eleva y desaparece para revelar el auténtico horizonte detrás de ella, un momento teatral deliberado que siempre provoca una reacción audible entre el público. De ahí bajas a los pisos de observación principales, donde los guías, conocidos como Tour Ambassadors, ofrecen las presentaciones interactivas de "City Pulse" sobre lugares emblemáticos, algo útil si no distingues el horizonte de Nueva Jersey del de Brooklyn.
 
-El piso 100 tiene las vistas más despejadas y los restaurantes —incluyendo una opción de comida sentada y otra más informal para llevar—, así que vale la pena programar un café o una comida que coincida con el atardecer si tu entrada lo permite. Lleva un teléfono con función de cámara gran angular si tienes uno; el cristal está impecable y las vistas alcanzan entre 40 y 50 millas (64-80 km) en un día despejado, abarcando cinco estados.
+El piso 100 ofrece las vistas más despejadas y en el piso 101 está ONE Dine, el restaurante con servicio de mesa. Si tu entrada lo permite, vale la pena hacer coincidir la comida con el atardecer. Lleva un teléfono con función de cámara gran angular si tienes uno; el cristal está impecable y las vistas alcanzan entre 40 y 50 millas (64-80 km) en un día despejado, abarcando cinco estados.
 
 ## Cuándo ir
 
-Procura ir durante la primera hora tras la apertura o la última hora antes del cierre; ambas franjas suelen tener filas más cortas y una luz radicalmente distinta, ya que la neblina matutina da paso a una visibilidad más nítida más tarde en el día. El atardecer es el horario más solicitado con diferencia, así que si quieres esa vista dorada sobre el río Hudson sin la mayor aglomeración, reserva la hora justo antes en lugar del horario exacto del atardecer.
+Procura ir durante la primera hora tras la apertura o, si quieres hacer la visita completa por la noche, llega a más tardar a las 7 de la noche. El último acceso es a las 8:15 de la noche. Ambas franjas suelen tener filas más cortas y una luz radicalmente distinta, ya que la neblina matutina da paso a una visibilidad más nítida más tarde en el día. El atardecer es el horario más solicitado con diferencia, así que si quieres esa vista dorada sobre el río Hudson sin la mayor aglomeración, reserva la hora justo antes en lugar del horario exacto del atardecer.
 
 Las mañanas de entre semana en otoño e invierno suelen ser, en general, el momento más tranquilo, ya que los grupos escolares y el tráfico de temporada alta (verano, semanas de vacaciones) elevan considerablemente el volumen de visitantes. Al tratarse de una de las atracciones más visitadas de la ciudad, y sistemáticamente una de las mejor valoradas, espera un control de seguridad similar al de un aeropuerto, lo que añade entre 15 y 20 minutos que conviene incluir en tu planificación.
 

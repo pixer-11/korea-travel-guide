@@ -1,6 +1,6 @@
 ---
 title: 'Tophane Clock Tower: Bursa Travel Guide (4.7★)'
-description: Tophane Clock Tower sits in Tophane Park on the edge of Bursa's old citadel, a 15-meter neoclassical tower rebuilt in 1905 that's free to visit any hour, day or night. 4.7★ (27,128 reviews). What visitors say, hours, and tips.
+description: Tophane Clock Tower sits in Tophane Park on the edge of Bursa's old citadel, a 33-metre neoclassical tower rebuilt in 1905 that's free to visit any hour, day or night. 4.7★ (27,128 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Bursa
 category: attraction
@@ -62,13 +62,7 @@ place:
 tags:
   - bursa
   - top attraction
-quickAnswer: >-
-  Tophane Clock Tower sits in Tophane Park on the edge of Bursa's old citadel, a
-  15-meter neoclassical tower rebuilt in 1905 that's free to visit any hour, day
-  or night. Go between 7am and 10am on weekdays (7am–9am weekends) to have the
-  terrace and its Uludağ views nearly to yourself, since it fills up from 11am
-  through evening on weekends. Budget 30–45 minutes, more if you linger for the
-  sunset views over the Nilüfer Valley.
+quickAnswer: Tophane Clock Tower sits in Tophane Park on the edge of Bursa's old citadel, a 33-metre neoclassical tower rebuilt in 1905 that's free to visit any hour, day or night. Go between 7am and 10am on weekdays (7am–9am weekends) to have the terrace and its Uludağ views nearly to yourself, since it fills up from 11am through evening on weekends. Budget 30–45 minutes, more if you linger for the sunset views over the Nilüfer Valley.
 faq:
   - q: Is there an entry fee for Tophane Clock Tower?
     a: No, it's a free public park and viewpoint with no ticket or gate. It's open 24 hours every day.
@@ -82,7 +76,7 @@ faq:
     a: The tombs of the first two Ottoman sultans are a two-minute walk, and Ulu Cami plus the Koza Han bazaar are about 15–20 minutes downhill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -92,7 +86,7 @@ Tophane Park sits on the ridge of Bursa's old citadel (Hisar), and the ground si
 
 ## What you're actually looking at
 
-The tower itself is a slim neoclassical column. Cream-colored stone, a clock face on each side, a small onion-domed cap, it photographs cleanly against the sky.
+The tower itself is a slim neoclassical column. With its cream-colored stone, a clock face on each side and a small onion-domed cap, it photographs cleanly against the sky.
 
 It stands where a Byzantine watchtower and later an Ottoman gunpowder store ("tophane" means cannon foundry) once stood, which is where the neighborhood gets its name. Walk the short loop around it and you'll pass the tombs of Osman and Orhan Gazi, the first two Ottoman sultans, just steps away.
 

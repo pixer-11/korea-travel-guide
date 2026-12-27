@@ -1,6 +1,6 @@
 ---
 title: 'Palacio Real de la Granja Garden: Segovia Travel Guide'
-description: The Palacio Real de la Granja Garden sits in Real Sitio de San Ildefonso, about 11km southeast of Segovia city, open daily 10am–8pm. 4.6★ (2,013 reviews). What visitors say, hours, and tips.
+description: The Palacio Real de la Granja Garden sits in Real Sitio de San Ildefonso, about 11km southeast of Segovia city, open daily from 10am. 4.6★ (2,013 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Segovia
 category: attraction
@@ -24,57 +24,32 @@ gallery:
 place:
   id: ChIJ42TCFeRBQQ0Rv9usWoTtZJ8
   name: Palacio Real de la Granja Garden
-  address: 'Pl. de España, S/N, 40100 Real Sitio de San Ildefonso, Segovia, Spain'
+  address: Pl. de España, S/N, 40100 Real Sitio de San Ildefonso, Segovia, Spain
   rating: 4.6
   userRatingsTotal: 2013
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11485566102414351295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11485566102414351295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.8976256
   lng: -4.0044137
-  openingHours:
-    - 'Monday: 10:00 AM – 8:00 PM'
-    - 'Tuesday: 10:00 AM – 8:00 PM'
-    - 'Wednesday: 10:00 AM – 8:00 PM'
-    - 'Thursday: 10:00 AM – 8:00 PM'
-    - 'Friday: 10:00 AM – 8:00 PM'
-    - 'Saturday: 10:00 AM – 8:00 PM'
-    - 'Sunday: 10:00 AM – 8:00 PM'
+  hoursOmitted: Garden closing times vary by season.
 tags:
   - segovia
   - park
-quickAnswer: >-
-  The Palacio Real de la Granja Garden sits in Real Sitio de San Ildefonso,
-  about 11km southeast of Segovia city, open daily 10am–8pm. Come for the
-  fountain shows, which typically run on select afternoons in summer, and budget
-  two to three hours to cover the parterres and woodland groves. It's well-known
-  and busy on show days, so arrive at opening if you want the paths quiet.
+quickAnswer: The Palacio Real de la Granja Garden sits in Real Sitio de San Ildefonso, about 11km southeast of Segovia city, open daily from 10am. Come for the fountain shows, which typically run on select afternoons in summer, and budget two to three hours to cover the parterres and woodland groves. It's well-known and busy on show days, so arrive at opening if you want the paths quiet.
 faq:
   - q: How do I get to the Palacio Real de la Granja Garden from Segovia?
-    a: >-
-      It's about an 11km, 20-minute drive southeast of Segovia city via the
-      CL-601, or you can take a local bus service that runs to San Ildefonso.
+    a: It's about an 11km, 20-minute drive southeast of Segovia city via the CL-601, or you can take a local bus service that runs to San Ildefonso.
   - q: Do the fountains run every day?
-    a: >-
-      No. The 26 fountains perform on a limited fountain-show calendar, usually
-      tied to specific dates and summer weekends, so check the official schedule
-      before visiting if that's your main reason to go.
+    a: No. The 26 fountains perform on a limited fountain-show calendar, usually tied to specific dates and summer weekends, so check the official schedule before visiting if that's your main reason to go.
   - q: What are the opening hours?
-    a: >-
-      The garden is open daily from 10:00 AM to 8:00 PM year-round; confirm this
-      hasn't changed seasonally before your trip.
+    a: The garden opens daily at 10am. It closes at 6pm from November to February, 6:30pm in March and October, 8pm from 1 April to 15 June and in September, and 9pm from 16 June to 31 August.
   - q: How long should I plan for a visit?
-    a: >-
-      Two to three hours covers the garden's parterres and woodland avenues; add
-      an extra hour if you're also touring the palace interior.
-  - q: 'Is it crowded, and when''s the best time to go?'
-    a: >-
-      It's a well-known stop on Segovia day trips, especially busy on
-      fountain-show weekends. Arriving right at the 10am opening gets you ahead
-      of the tour-bus crowds.
+    a: Two to three hours covers the garden's parterres and woodland avenues; add an extra hour if you're also touring the palace interior.
+  - q: Is it crowded, and when's the best time to go?
+    a: It's a well-known stop on Segovia day trips, especially busy on fountain-show weekends. Arriving right at the 10am opening gets you ahead of the tour-bus crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-27'
 ---
 
 ## What you're walking into
@@ -87,10 +62,10 @@ The layout is French formal garden grafted onto Spanish terrain: clipped parterr
 
 - Address: Pl. de España, S/N, 40100 Real Sitio de San Ildefonso, Segovia
 - From Segovia city, it's roughly a 20-minute drive or a local bus along the CL-601
-- Open daily, 10:00 AM to 8:00 PM, year-round
-- The garden and palace have separate tickets; the garden alone is the cheaper option and worth doing even if you skip the palace interior
+- Open daily from 10:00 AM, closing between 6:00 PM in winter and 9:00 PM in high summer
+- You only need a garden ticket during monumental fountain shows, and the garden is worth visiting even if you skip the palace interior
 
-Confirm current prices and any seasonal hour changes on the official site before you go, since royal sites adjust these periodically.
+Check the fountain show dates before you go so you know whether you'll need a garden ticket.
 
 ## Timing it around the fountains
 
@@ -102,7 +77,7 @@ This is a well-known stop on the Segovia day-trip circuit, not a quiet find, so 
 
 ## Making the most of a short visit
 
-Pace yourself: the palace-to-woods gradient means the walk back uphill is the tiring part, not the descent.
+Pace yourself on the uphill walk from the palace towards the woodland avenues.
 
 - Start at the palace facade and work down through the formal parterres first
 - Save the Cascada Nueva and the upper woodland avenues for last, when crowds thin

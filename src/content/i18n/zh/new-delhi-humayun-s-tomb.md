@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-delhi-humayun-s-tomb
-srcHash: '177f41d4d1c2'
+srcHash: 'a9c5f5a43f7f'
 title: 胡马雍陵：新德里旅行指南
 description: 胡马雍陵（Humayun's Tomb）是德里最伟大的莫卧儿建筑之一——泰姬陵的红砂岩“前身”，坐落在马图拉路（Mathura Road）旁一座围墙环绕的波斯式花园中，位于尼扎穆丁（Nizamuddin）。
 quickAnswer: 胡马雍陵是德里最伟大的莫卧儿建筑之一——泰姬陵的红砂岩“前身”，坐落在马图拉路（Mathura Road）旁一座围墙环绕的波斯式花园中，位于尼扎穆丁（Nizamuddin）。这里非常受欢迎，建议选在工作日开门时段前往，以避开旅游大巴和正午的酷热。安排1.5到2小时游览时间，还可以顺路参观附近的尼扎穆丁圣陵（Nizamuddin Dargah）或神达苗圃（Sunder Nursery），凑成充实的半日行程。
@@ -24,13 +24,13 @@ faq:
 
 ## 交通方式
 
-陵墓坐落在尼扎穆丁东区（Nizamuddin East）的马图拉路（Mathura Road）上，紧邻中世纪的哈兹拉特·尼扎穆丁圣陵建筑群（Hazrat Nizamuddin Dargah）。最近的地铁站是紫线（Violet Line）上的贾瓦哈拉尔·尼赫鲁体育场站（Jawaharlal Nehru Stadium），步行约15-20分钟；也可以从JLN体育场/尼扎穆丁一带乘坐人力三轮车（auto-rickshaw），花小钱几分钟即可到达。如果乘火车前来，尼扎穆丁火车站（Nizamuddin Railway Station，市郊铁路线上）则更近。大多数游客选择打车软件叫车或乘三轮车前往，可直接抵达东侧的售票入口。
+陵墓坐落在尼扎穆丁东区（Nizamuddin East）的马图拉路（Mathura Road）上，与中世纪的哈兹拉特·尼扎穆丁圣陵建筑群（Hazrat Nizamuddin Dargah）隔路相望。最近的地铁站是紫线（Violet Line）上的贾瓦哈拉尔·尼赫鲁体育场站（Jawaharlal Nehru Stadium），步行约15-20分钟；也可以从JLN体育场/尼扎穆丁一带乘坐人力三轮车（auto-rickshaw），花小钱几分钟即可到达。如果乘火车前来，尼扎穆丁火车站（Nizamuddin Railway Station，市郊铁路线上）则更近。大多数游客会用打车软件叫车或乘三轮车前往，从尼扎穆丁圣陵对面的马图拉路一侧进入。
 
 ## 内部景观
 
 过了售票口，小径穿过一座典型波斯式查尔巴格（charbagh）花园——四个方块区域，水渠成直角交汇，陵墓正居中央。登上砂岩台基，便到达主室，胡马雍的衣冠冢（cenotaph）就置于穹顶之下，其方位与地下墓室中真正的墓穴相对应，那墓室至今仍在使用。穿过拱门时不妨抬头看看：镂空的贾利石屏（jaali）在地面投下几何形状的阴影，随着一天光线的变化而移动。
 
-这里不只有一座陵墓——在园区内漫步，你还会发现伊萨汗陵（Isa Khan Tomb，比胡马雍陵更古老，是洛迪王朝（Lodi）时期的八角形建筑，自带一座下沉式花园）、理发师之墓（Barber's Tomb），以及阿拉伯驿站（Arab Serai，曾是参与此地建设的波斯工匠的住所）。如果想看的不只是主陵墓，至少要留出90分钟。
+这里不只有一座陵墓。在园区内漫步，你还会发现伊萨汗陵（Isa Khan's Tomb）、理发师之墓（Barber's Tomb），以及阿拉伯驿站（Arab Serai），后者曾是参与此地建设的波斯工匠的住所。伊萨汗陵比胡马雍陵更古老，这座八角形陵墓建于苏尔王朝（Sur）时期的1547–1548年，采用洛迪王朝（Lodi）的建筑风格，拥有独立的下沉式花园。如果想看的不只是主陵墓，至少要留出90分钟。
 
 ## 最佳游览时间
 

@@ -1,6 +1,6 @@
 ---
 title: 'Palace of Khudáyár Khán: Kokand Travel Guide (4.7★)'
-description: The Palace of Khudáyár Khán, on Istiqlol St 1 in Kokand, is open daily 9am–10pm and rarely feels crowded. Go weekdays 9am–11am or weekend mornings before noon for the quietest look at its tiled courtyards. 4.7★ (987 reviews). What visitors say, hours, and tips.
+description: The Palace of Khudáyár Khán, at 2 Istiqlol Street in Kokand, is open daily 9am–10pm and rarely feels crowded. Go weekdays 9am–11am or weekend mornings before noon for the quietest look at its tiled courtyards. 4.7★ (987 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Kokand
 category: attraction
@@ -59,7 +59,7 @@ place:
 tags:
   - kokand
   - top attraction
-quickAnswer: The Palace of Khudáyár Khán, on Istiqlol St 1 in Kokand, is open daily 9am–10pm and rarely feels crowded. Go weekdays 9am–11am or weekend mornings before noon for the quietest look at its tiled courtyards. Budget 60–90 minutes to see the surviving rooms and museum displays. It's an easy add-on to a Fergana Valley trip and still flies under most tourists' radar.
+quickAnswer: The Palace of Khudáyár Khán, at 2 Istiqlol Street in Kokand, is open daily 9am–10pm and rarely feels crowded. Go weekdays 9am–11am or weekend mornings before noon for the quietest look at its tiled courtyards. Budget 60–90 minutes to see the surviving rooms and museum displays. It's an easy add-on to a Fergana Valley trip and still flies under most tourists' radar.
 faq:
   - q: What are the opening hours?
     a: The palace is open daily from 9:00 AM to 10:00 PM, with no weekly closing day.
@@ -73,7 +73,7 @@ faq:
     a: Yes, the Jami Mosque and the mausoleum of Modari Khan are both within walking distance, making it easy to build a half-day around Kokand's old town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-27'
 ---
 ## First impression
 
@@ -93,7 +93,7 @@ A small museum now fills several of the rooms, with displays on Kokand's khanate
 
 Kokand sits in the Fergana Valley, roughly a 4-5 hour drive or train ride from Tashkent. Most visitors base themselves in Fergana city or Rishtan and day-trip in, since Kokand's own sights cluster tightly enough for a single morning.
 
-The palace stands at Istiqlol St 1, right in the town center. From Kokand's main square it's a walkable distance, a taxi or short stroll past low Soviet-era buildings gets you there without hassle.
+The palace stands at 2 Istiqlol Street, right in the town center. From Kokand's main square it's a walkable distance, a taxi or short stroll past low Soviet-era buildings gets you there without hassle.
 
 Pair the visit with the nearby Jami Mosque and the mausoleum of Modari Khan, both within easy reach on foot, to make a fuller half-day of Kokand's old town.
 
@@ -105,7 +105,7 @@ The palace opens daily from 9am to 10pm, so there's no rush to arrive at dawn. T
 - Weekend mornings, 9am–12pm: still calm, a good backup if you're only passing through on a Saturday or Sunday
 - Weekends, 12pm–10pm: the busiest window, local families and tour groups fill the courtyard
 
-Given the long evening hours, a late-afternoon visit after the weekend crowds thin out is another quiet option worth considering.
+If you're visiting at the weekend, aim for the morning before the courtyard fills up.
 
 ## How to visit like a local
 

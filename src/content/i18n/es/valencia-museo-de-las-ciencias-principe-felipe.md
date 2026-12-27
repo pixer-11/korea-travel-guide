@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: valencia-museo-de-las-ciencias-principe-felipe
-srcHash: 'f590082ab8b4'
+srcHash: 'cb851c01fd61'
 title: 'Museo de las Ciencias Príncipe Felipe: guía de viaje de Valencia'
 description: 'Con sus nervaduras de hormigón y su piel de cristal, el Museo de las Ciencias Príncipe Felipe es el gran museo científico de la Ciudad de las Artes y de las Ciencias de Valencia. Recorrer sus tres plantas de exposiciones interactivas lleva unas 2–3 horas. Valoración de 4.4★ (59,240 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Con sus nervaduras de hormigón y su piel de cristal, el Museo de las Ciencias Príncipe Felipe es el gran museo científico de la Ciudad de las Artes y de las Ciencias de Valencia. Calcule unas 2–3 horas para recorrer sus tres plantas de exposiciones interactivas. Entre semana hay poca gente durante todo el horario de apertura (10am–7pm). En fin de semana conviene evitar la franja de 11am–7pm, que es la más concurrida, y llegar nada más abrir, entre las 10am–11am. Para llegar, tome la Línea 3 o la Línea 5 del metro hasta Alameda; desde allí quedan unos 20 minutos a pie (o un trayecto en autobús) por el parque que ocupa el antiguo cauce del Turia.
+quickAnswer: Con sus nervaduras de hormigón y su piel de cristal, el Museo de las Ciencias Príncipe Felipe es el gran museo científico de la Ciudad de las Artes y de las Ciencias de Valencia. Calcule unas 2–3 horas para recorrer sus tres plantas de exposiciones interactivas. Entre semana hay poca gente durante todo el día. En fin de semana conviene evitar las aglomeraciones a partir de las 11am y llegar nada más abrir, entre las 10am y las 11am. Para llegar, tome la Línea 3 o la Línea 5 del metro hasta Alameda; desde allí quedan unos 20 minutos a pie (o un trayecto en autobús) por el parque que ocupa el antiguo cauce del Turia.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo de las Ciencias Príncipe Felipe?
     a: Para una visita completa, calcule entre 2–3 horas. Las familias con niños que quieren probar todos los módulos interactivos suelen quedarse media jornada, sobre todo si combinan la visita con el Oceanogràfic, que está justo al lado.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: Entre semana hay tranquilidad durante todo el horario de apertura, de 10am–7pm. En fin de semana, evite la franja de 11am–7pm, que es la de mayor afluencia, y llegue nada más abrir, entre las 10am y las 11am, cuando hay menos gente.
+    a: Entre semana hay tranquilidad durante todo el horario de apertura. En fin de semana, evite la franja de mayor afluencia, que empieza a las 11am, y llegue nada más abrir, entre las 10am y las 11am, cuando hay menos gente. Fuera del verano, el museo abre de 10am a 6pm de domingo a viernes y de 10am a 8pm los sábados, festivos y vísperas de festivo. En verano abre todos los días de 10am a 9pm.
   - q: ¿Cómo se llega en transporte público?
     a: Tome la Línea 3 o la Línea 5 del metro hasta la estación de Alameda. Desde allí, un paseo de unos 20 minutos por el Jardín del Turia, el parque que ocupa el antiguo cauce del río, le llevará hasta el complejo de la Ciudad de las Artes y de las Ciencias.
   - q: ¿Es recomendable comprar las entradas con antelación?
@@ -40,7 +40,7 @@ Si prefiere no caminar, hay autobuses urbanos que van directamente desde el cent
 
 ## Cuándo ir
 
-La afluencia de público del museo facilita mucho la elección del momento. Entre semana, el número de visitantes se mantiene razonable durante todo el horario de 10am–7pm, de modo que no hay horas punta que esquivar y puede ir cuando mejor le convenga. Los fines de semana ocurre justo lo contrario: entre las 11am y las 7pm, familias y grupos organizados llenan las salas y en los módulos interactivos se forman colas rápidamente.
+La afluencia de público del museo facilita mucho la elección del momento. Entre semana, el número de visitantes se mantiene razonable durante todo el horario de apertura, de modo que no hay horas punta que esquivar. Los fines de semana, a partir de las 11am, las familias y los grupos organizados llenan las salas y en los módulos interactivos se forman colas rápidamente. La hora de cierre varía según la temporada y el día, así que consulte el calendario del museo para la fecha de su visita.
 
 Si solo puede ir en fin de semana, procure llegar en la primera hora tras la apertura, de 10am a 11am. Es el momento con menos gente y podrá probar las exposiciones sin esperar.
 

@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: zhangjiajie-zhangjiajie-national-forest-park
-srcHash: 'b94bb637e397'
+srcHash: '5370989aabed'
 title: 'Parque Forestal Nacional de Zhangjiajie: Guía de viaje (4.7★)'
 description: 'El Parque Forestal Nacional de Zhangjiajie es un paraíso de columnas de arenisca que inspiró las montañas flotantes de "Avatar". Reserva un día completo, o dos, para recorrer el Ascensor Bailong y el teleférico de Yangjiajie en la Zona Escénica de Wulingyuan. 4.7★ (1.363 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Parque Forestal Nacional de Zhangjiajie es un paraíso de columnas de arenisca que inspiró las montañas flotantes de "Avatar". Conviene reservar un día completo, o incluso dos, para recorrer el Ascensor Bailong y el teleférico de Yangjiajie por la Zona Escénica de Wulingyuan. Si puedes, ve temprano los fines de semana: el parque tiene mucha afluencia de 7:00 a 9:00, de 10:00 a 13:00 y de 22:00 a 23:00 los sábados y domingos, por lo que los tramos más tranquilos suelen ser de 13:00 a 14:00, de 15:00 a 17:00 y de 19:00 a 22:00. Instálate en la ciudad de Zhangjiajie o en el pueblo de Wulingyuan, y calcula casi una semana completa si quieres combinar la visita con la pasarela de cristal del monte Tianmen, que se encuentra en otra zona de la ciudad.'
+quickAnswer: El Parque Forestal Nacional de Zhangjiajie es un paraíso de columnas de arenisca que inspiró las montañas flotantes de "Avatar". Conviene reservar un día completo, o incluso dos, para recorrer el Ascensor Bailong y el teleférico de Yangjiajie por la Zona Escénica de Wulingyuan. Los fines de semana el parque tiene mucha afluencia de 7:00 a 9:00 y de 10:00 a 13:00, así que, si puedes, procura ir en las franjas más tranquilas, de 13:00 a 14:00 o de 15:00 a 17:00. Instálate en la ciudad de Zhangjiajie o en el pueblo de Wulingyuan, y calcula casi una semana completa si quieres combinar la visita con la pasarela de cristal del monte Tianmen, que se encuentra en otra zona de la ciudad.
 faq:
   - q: ¿Cuánto tiempo debería dedicar al Parque Forestal Nacional de Zhangjiajie?
     a: Con un día completo basta para cubrir lo más destacado usando el teleférico y el ascensor, pero si dispones de dos días podrás repartirlos entre Yuanjiajie/Tianzi y las zonas más tranquilas de Yangjiajie y el Arroyo del Látigo Dorado, sin tener que apresurarte.
   - q: ¿Cuándo hay menos gente?
-    a: Los fines de semana el parque tiene mucha afluencia de 7:00 a 9:00, de 10:00 a 13:00 y de 22:00 a 23:00; los tramos más tranquilos son de 13:00 a 14:00, de 15:00 a 17:00 y de 19:00 a 22:00. Entre semana, lo mejor suele ser llegar justo cuando abren las puertas, para evitar aglomeraciones.
+    a: Los fines de semana el parque tiene mucha afluencia de 7:00 a 9:00 y de 10:00 a 13:00. Los tramos más tranquilos son de 13:00 a 14:00 y de 15:00 a 17:00. Entre semana, lo mejor suele ser llegar justo cuando abren las puertas, para evitar aglomeraciones.
   - q: ¿Es el mismo lugar que la pasarela de cristal del monte Tianmen?
     a: No. El monte Tianmen, con su pasarela colgada del acantilado y su pasarela de cristal, es una montaña aparte, cercana a la ciudad de Zhangjiajie. El Parque Forestal Nacional de Zhangjiajie es otro emplazamiento distinto, dentro de la Zona Escénica de Wulingyuan, célebre por sus columnas de arenisca.
   - q: ¿Cómo me muevo dentro del parque?
     a: Lo mejor es usar la red interna de autobuses lanzadera, que conecta las principales zonas escénicas (Yuanjiajie, el monte Tianzi y Yangjiajie). Los teleféricos y el Ascensor Bailong tienen un coste adicional al de la entrada, pero ahorran mucha caminata y muchos escalones.
   - q: ¿Qué debo llevar o ponerme?
-    a: Es imprescindible calzado de senderismo resistente, ya que los senderos tienen escalones de piedra húmeda y, en algunas rutas, miles de peldaños. Lleva también una capa ligera para la lluvia, efectivo y alguna aplicación de pago móvil para los puestos de comida.
+    a: Es imprescindible calzado de senderismo resistente, ya que los senderos tienen escalones de piedra húmeda y, en algunas rutas, miles de peldaños. Lleva también una capa ligera para la lluvia, efectivo y alguna aplicación de pago móvil para los puestos de comida. Lleva contigo el documento de identidad original con el que hiciste la reserva. Si eres extranjero, es tu pasaporte.
 ---
 
 ## Por qué ir
@@ -48,11 +48,11 @@ Usa calzado de senderismo de verdad. Los senderos son de escalones de piedra, a 
 
 La primavera (abril-mayo) y el otoño (octubre-noviembre) traen los cielos más despejados y las temperaturas más agradables para caminar. El verano es caluroso, húmedo y está abarrotado de grupos turísticos nacionales; el invierno puede traer niebla y algo de hielo en los senderos más altos, pero también caminos casi vacíos y vistas de una atmósfera inquietante y hermosa.
 
-Los fines de semana el parque tiene mucha afluencia de 7:00 a 9:00, de 10:00 a 13:00 y de 22:00 a 23:00, así que si visitas en sábado o domingo, ten en cuenta que los tramos más tranquilos suelen ser de 13:00 a 14:00, de 15:00 a 17:00 y de 19:00 a 22:00. Entre semana, llegar justo cuando abren las puertas suele ser la opción con menos gente.
+Los fines de semana el parque tiene mucha afluencia de 7:00 a 9:00 y de 10:00 a 13:00, así que si lo visitas en sábado o domingo, ten en cuenta que los tramos más tranquilos suelen ser de 13:00 a 14:00 y de 15:00 a 17:00. Entre semana, llegar justo cuando abren las puertas suele ser la opción con menos gente.
 
 ## Cómo visitarlo como un local
 
-Compra la entrada con antelación por internet o en la puerta principal; suele ser válida para varios días, algo que tanto los locales como los visitantes recurrentes aprovechan para repartir la visita en dos mañanas tranquilas en lugar de afrontar una sola jornada agotadora.
+Para cada visita debes reservar con antelación a tu nombre la puerta de acceso y la franja horaria, incluso si vuelves a entrar con una entrada de varios días. Lleva el documento de identidad original con el que hiciste la reserva para la verificación facial en la puerta. La entrada al parque suele ser válida durante varios días, así que puedes repartir la visita en dos mañanas más tranquilas.
 
 Los teleféricos y el Ascensor Bailong tienen un coste adicional, aparte de la entrada, y las colas para el ascensor pueden alargarse bastante al mediodía. Conviene ir a primera hora o ya avanzada la tarde.
 

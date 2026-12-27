@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nha-trang-po-nagar-temple
-srcHash: '0508dc780a46'
+srcHash: 'd86ece8d2e03'
 title: 'Templo Po Nagar: Guía de viaje de Nha Trang'
 description: Po Nagar es un conjunto de torres de ladrillo cham construidas entre los siglos VIII y XIII, situado sobre una pequeña colina en la orilla norte del río Cai, en Nha Trang.
 quickAnswer: Po Nagar es un conjunto de torres de ladrillo cham construidas entre los siglos VIII y XIII, situado sobre una pequeña colina en la orilla norte del río Cai, en Nha Trang. Reserva entre 45 y 90 minutos, ve a primera hora de la mañana o al final de la tarde para evitar el calor y las multitudes, y combina la visita con un paseo por el puente Xom Bong o una parada en los puestos de marisco junto al río. La entrada tiene un pequeño coste que se paga en la puerta; viste con recato, ya que sigue siendo un lugar de culto activo tanto para visitantes cham como vietnamitas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: Sí, se cobra una tarifa modesta en la puerta; lleva billetes pequeños de dong vietnamita, ya que los precios pueden cambiar y conviene confirmarlos al llegar.
   - q: ¿Cuál es la mejor época del día o del año para visitarlo?
-    a: Temprano por la mañana o al final de la tarde evita tanto el calor como las multitudes de autobuses turísticos; la estación seca (aproximadamente de enero a agosto) ofrece el clima más estable.
+    a: A primera hora de la mañana o al final de la tarde evitas tanto el calor como las aglomeraciones de los grupos que llegan en autobús. El templo abre todos los días de 6:00 a 17:30. La estación seca, aproximadamente de enero a agosto, ofrece el clima más estable.
   - q: ¿Qué debo saber o llevar puesto antes de la visita?
     a: Po Nagar es un lugar de culto activo para visitantes cham y vietnamitas, así que viste con recato (hombros y rodillas cubiertos) y mantén un tono respetuoso cerca de la torre principal, donde se realizan ofrendas y se quema incienso.
 ---
@@ -26,7 +26,7 @@ La construcción se extendió a lo largo de varios siglos, desde aproximadamente
 
 ## Cómo llegar
 
-Po Nagar se encuentra en el 61 Hai Tháng Tư, en la zona de Bắc Nha Trang (Nha Trang Norte), en la orilla norte del río Cai, justo antes del puente Xom Bong. Desde la zona turística principal de Tran Phu o los hoteles frente a la playa, el trayecto en taxi o Grab dura entre 10 y 15 minutos, o unos 20-25 minutos a pie si no te importa el calor.
+Po Nagar se encuentra en el 61 Hai Tháng Tư, en la zona de Bắc Nha Trang (Nha Trang Norte), en la orilla norte del río Cai, justo al cruzar el puente Xom Bong desde el centro de la ciudad. Desde la zona turística principal de Tran Phu o los hoteles frente a la playa, el trayecto en taxi o Grab dura entre 10 y 15 minutos, o unos 20-25 minutos a pie si no te importa el calor.
 
 Muchos visitantes combinan el trayecto con una bicicleta o moto alquilada, ya que el templo es fácil de alcanzar cruzando el puente Xom Bong desde el centro de la ciudad y girando a la derecha por la orilla del río. Nha Trang no cuenta con tren ni metro, así que los taxis, las aplicaciones de transporte y los breves trayectos en xe om (mototaxi) son las opciones habituales. Cerca de la entrada hay aparcamiento para motos por una pequeña tarifa.
 
@@ -40,7 +40,7 @@ A veces se ofrecen representaciones tradicionales de danza cham en una sala cerc
 
 ## Cuándo ir
 
-Temprano por la mañana (antes de las 9:00) o al final de la tarde (después de las 16:00) son los mejores momentos, tanto por la luz más suave sobre los relieves de arenisca como para evitar el calor del mediodía y las multitudes de autobuses turísticos, ya que Po Nagar figura en la mayoría de los itinerarios turísticos de la ciudad.
+Los mejores momentos son a primera hora de la mañana, de 6:00 a 9:00, o al final de la tarde, hacia las 16:00, tanto por la luz más suave sobre los relieves de arenisca como para evitar el calor del mediodía y las aglomeraciones de los grupos que llegan en autobús, ya que Po Nagar figura en la mayoría de los itinerarios turísticos de la ciudad. El templo cierra a las 17:30.
 
 La estación seca, aproximadamente de enero a agosto, ofrece el clima más estable; de septiembre a diciembre hay más lluvias y algunas tormentas ocasionales. Al tratarse de un lugar religioso activo, evita vestimenta demasiado informal: llevar los hombros y las rodillas cubiertos es lo respetuoso, y en la entrada a veces se pueden pedir prestadas simples prendas para cubrirse si hace falta.
 

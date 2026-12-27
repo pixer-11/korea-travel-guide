@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: izmir-clock-tower-of-izmir
-srcHash: 'd193cdf6a20c'
+srcHash: '67d451fe9721'
 title: 'Torre del Reloj de Esmirna (İzmir): Guía de viaje de Esmirna'
-description: 'La Torre del Reloj (Saat Kulesi) se encuentra en el centro de la plaza Konak, en Esmirna, justo junto al paseo marítimo y el intercambiador de tranvía/ferry de Konak Pier: es una parada de cinco minutos, mejor integrada en un paseo más largo por el frente marítimo que como destino en sí misma.'
-quickAnswer: 'La Torre del Reloj (Saat Kulesi) se encuentra en el centro de la plaza Konak, en Esmirna, justo junto al paseo marítimo y el intercambiador de tranvía/ferry de Konak Pier: es una parada de cinco minutos, mejor integrada en un paseo más largo por el frente marítimo que como destino en sí misma. Ve temprano por la mañana o después del atardecer, cuando la plaza se vacía y la torre se ilumina; el mediodía y las tardes de fin de semana traen los grupos turísticos más numerosos y las filas para fotos.'
+description: 'La Torre del Reloj (Saat Kulesi) se encuentra en el centro de la plaza Konak, en Esmirna, justo junto al paseo marítimo y la terminal de ferris de Konak İskelesi: es una parada breve que conviene incluir en un paseo más largo por el frente marítimo en lugar de tomarla como destino en sí misma.'
+quickAnswer: 'La Torre del Reloj (Saat Kulesi) se encuentra en el centro de la plaza Konak, en Esmirna, justo junto al paseo marítimo y la terminal de ferris de Konak İskelesi: es una parada breve que conviene incluir en un paseo más largo por el frente marítimo en lugar de tomarla como destino en sí misma. Ve temprano por la mañana o después del atardecer, cuando la plaza se vacía y la torre se ilumina; el mediodía y las tardes de fin de semana traen los grupos turísticos más numerosos y las filas para fotos.'
 faq:
   - q: ¿Cómo llego a la Torre del Reloj de Esmirna?
     a: Toma el tranvía de İzmir (İzmir Tramway) hasta la parada Konak, o llega en ferry a Konak İskelesi; ambas opciones te dejan a un par de minutos a pie. El metro de İzmir también conecta cerca de allí.
@@ -26,9 +26,9 @@ Construida en 1901 para conmemorar el 25.º aniversario de la subida al trono de
 
 ## Cómo llegar
 
-La torre se alza en la calle Atatürk Caddesi, en el distrito de Konak, justo en el borde de la plaza Konak, frente al mar. La forma más fácil de llegar es el tranvía de İzmir: baja en la parada Konak y verás la torre nada más pisar el andén. Si llegas en ferry (una manera realmente agradable de hacerlo), la terminal de Konak İskelesi está a dos minutos a pie, con embarcaciones que cruzan la bahía regularmente desde Karşıyaka y Bostanlı.
+La torre se alza en el centro de la plaza Konak, en el distrito de Konak, frente al mar. La forma más fácil de llegar es el tranvía de İzmir: baja en la parada Konak y verás la torre nada más pisar el andén. Si llegas en ferry (una manera realmente agradable de hacerlo), la terminal de Konak İskelesi está a dos minutos a pie, con embarcaciones que cruzan la bahía regularmente desde Karşıyaka y Bostanlı.
 
-Quienes viajen en metro también pueden llegar a Konak a través de las estaciones de Çankaya o las cercanas a Konak en el metro de İzmir, y luego caminar hacia el mar. Sea cual sea tu forma de llegar, te encontrarás en uno de los nodos de transporte más concurridos de la ciudad, así que espera ruido, vendedores y un flujo constante de gente en lugar de una llegada tranquila.
+También puedes bajarte en la estación Konak del metro de İzmir y luego caminar hacia el mar. Sea cual sea tu forma de llegar, te encontrarás en uno de los nodos de transporte más concurridos de la ciudad, así que espera ruido, vendedores y un flujo constante de gente en lugar de una llegada tranquila.
 
 ## Qué ver alrededor
 

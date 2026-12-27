@@ -68,15 +68,15 @@ faq:
       shorter wait.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-27'
 ---
 Most visitors expect a quiet backstreet shrine and instead find a full working monastery: shaved-headed monks crossing courtyards, incense smoke curling out of a bronze cauldron, chanting drifting from the main hall. This is still an active place of worship, not a roped-off relic, and that changes how you should move through it.
 
-The temple takes its name from two Burmese white jade statues brought to Shanghai by the monk Huigen in the 1880s. The larger, a seated Buddha nearly two meters tall, sits upstairs in its own hall and is the reason most people come. A smaller reclining jade Buddha, carved from a single block, rests in a separate room nearby. Photography of both is generally not allowed, so look rather than shoot.
+The temple takes its name from two Burmese white jade statues brought back to China by the monk Huigen in 1899. The larger, a seated Buddha nearly two meters tall, sits upstairs in its own hall and is the reason most people come. A smaller reclining jade Buddha, carved from a single block, rests in a separate room nearby. Photography of both is generally not allowed, so look rather than shoot.
 
 ## Finding your way through the halls
 
-Walk in through the main gate on An Yuan Lu and you move through a sequence of courtyards, each opening onto a hall dedicated to different figures: the Heavenly Kings, Sakyamuni, then the Grand Hall with its rows of arhat statues. The jade Buddhas are held in halls toward the back, up a short staircase, slightly separate from the main flow.
+Walk in through the main gate on An Yuan Lu and you move through a sequence of courtyards, passing the Hall of the Heavenly Kings before reaching the Grand Hall with Sakyamuni Buddha at its centre and rows of arhat statues. The jade Buddhas are held in halls toward the back, up a short staircase, slightly separate from the main flow.
 
 Don't rush the sequence. The layout follows a traditional Chinese Buddhist temple plan, oldest and most ceremonial halls set deepest, and walking it in order gives the visit some shape instead of feeling like a scavenger hunt for the jade statues.
 
@@ -84,7 +84,7 @@ Don't rush the sequence. The layout follows a traditional Chinese Buddhist templ
 
 Shanghai's headline stops are the Bund and Yu Garden, so this temple, tucked into a residential stretch of Jing'an/Putuo away from the river, doesn't make every first-timer's list. That works in your favor: courtyards here rarely feel crowded even when the temple is clearly active and well-used by regular worshippers.
 
-Come on a weekday morning shortly after opening if you want the halls closest to empty. Weekends and the first and fifteenth days of the lunar calendar bring noticeably more worshippers, since those dates carry religious significance for regular temple-goers.
+Come on a weekday morning shortly after opening if you want the halls closest to empty. Weekends and the first and fifteenth days of each lunar month bring noticeably more worshippers, since those dates carry religious significance for regular temple-goers.
 
 ## Burning incense without getting it wrong
 
@@ -108,4 +108,4 @@ Meals here run mid-range for Shanghai, not cheap street food but far from a splu
 
 The temple sits at 170 An Yuan Lu, and the nearest metro stop is Jiangning Road on Line 13, followed by a short walk. Taxis and ride-hailing apps know the temple by name, which is often the simplest route if you're coming from downtown.
 
-Set aside 60 to 90 minutes: enough time to move through the courtyards without rushing, see both jade Buddhas, and stop at the vegetarian restaurant before heading out. Confirm current opening hours and any admission fee before you go, since both can shift with little notice at active religious sites.
+Set aside 60 to 90 minutes to explore the courtyards and see both jade Buddhas, then add extra time if you're eating at the vegetarian restaurant. Confirm current opening hours and any admission fee before you go, since both can shift with little notice at active religious sites.

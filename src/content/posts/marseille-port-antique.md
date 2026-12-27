@@ -56,29 +56,17 @@ tags:
 quickAnswer: Jardin des Vestiges (Port Antique) is a small sunken park behind the Centre Bourse shopping mall in Marseille's 1st arrondissement, where you can walk right up to the actual Greek city walls and a stretch of Roman road, all set below street level in a quiet green pocket. It's open Tuesday to Sunday, 9:30am–6pm (closed Monday), and needs only 20–30 minutes. Fold it into a walk from the Vieux-Port to Le Panier. Weekend afternoons draw the most people, so an earlier start keeps it peaceful.
 faq:
   - q: How much time should I budget for Port Antique (Jardin des Vestiges)?
-    a: >-
-      20–30 minutes is enough for most visitors; history enthusiasts reading
-      every panel might stretch it to 45 minutes.
+    a: 20–30 minutes is enough for most visitors; history enthusiasts reading every panel might stretch it to 45 minutes.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's a free public garden with open access during opening hours — no
-      ticket or booking required.
+    a: No, it's a free public garden with open access during opening hours — no ticket or booking required.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Sunday, 9:30am–6pm. It's closed all day Monday, so plan your
-      visit around that.
+    a: Tuesday to Sunday, 9:30am–6pm. It's closed all day Monday, so plan your visit around that.
   - q: When is it least crowded?
-    a: >-
-      Weekend afternoons between 10am and 6pm draw the most visitors, so a
-      weekday morning shortly after the 9:30am opening is your best bet for a
-      quiet visit.
+    a: Weekends between 10am and 6pm draw the most visitors, so a weekday morning shortly after the 9:30am opening is your best bet for a quiet visit.
   - q: What's nearby if I want to combine it with other sights?
-    a: >-
-      It's a short walk from the Vieux-Port, the Centre Bourse mall (which also
-      houses the Musée d'Histoire de Marseille), and the Le Panier neighborhood,
-      making it easy to fold into a half-day loop of the old city center.
+    a: It's a short walk from the Vieux-Port, the Centre Bourse mall (which also houses the Musée d'Histoire de Marseille), and the Le Panier neighborhood, making it easy to fold into a half-day loop of the old city center.
 aiGenerated: true
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-27'
 ---
 You come down a short flight of steps off Rue Henri Barbusse, past the flank of the Centre Bourse mall, and the traffic noise just drops away. Below you is a sunken lawn scattered with stone: a curved line of massive limestone blocks, the worn ruts of a paved road, the stump of a tower. It doesn't look like much from the railing above, which is exactly why so many people walk past it without noticing.
 
@@ -100,11 +88,11 @@ The entrance is easy to miss the first time since it's set below street level, s
 
 Inside, wooden walkways and gravel paths loop around the main features: a stretch of the old Roman road with its wheel-worn stones, sections of the Greek defensive wall dating to the city's founding era, and remnants of a tower and the ancient harbor's edge, since this whole area was originally shoreline before later silting and construction pushed the sea back.
 
-Information panels (in French, with some English) sketch out what you're looking at and how it fits into ancient Massalia's layout. Bring ten minutes of patience and it rewards you, the low relief and quiet let you actually read the stones instead of skimming past them.
+Information panels (in French, with some English) sketch out what you're looking at and how it fits into ancient Massalia's layout. Give it ten minutes and it rewards you. The low relief and quiet let you actually read the stones instead of skimming past them.
 
 ## When to go
 
-The garden keeps regular opening hours, and is closed all day Monday, so don't plan a Monday detour here. Weekend afternoons, especially between 10am and 6pm, are the busiest stretch, with the mall crowd next door spilling toward it, so if you want the place closer to yourself, aim for a weekday morning soon after opening. Spring and early autumn mornings are pleasant for lingering on a bench; midsummer midday can get hot with little shade over the stone.
+The garden keeps regular opening hours, and is closed all day Monday, so don't plan a Monday detour here. Weekends, especially between 10am and 6pm, are the busiest stretch, with the mall crowd next door spilling toward it, so if you want the place closer to yourself, aim for a weekday morning soon after opening. Spring and early autumn mornings are pleasant for lingering on a bench; midsummer midday can get hot with little shade over the stone.
 
 ## How to visit like a local
 

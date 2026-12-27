@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: dusseldorf-japanese-garden
-srcHash: 'fa86bce836fa'
+srcHash: 'bb80a87bcd9c'
 title: 'Jardín Japonés de Düsseldorf: guía de viaje (4.4★)'
-description: 'En pleno Nordpark, dentro del distrito norte de Düsseldorf (Stadtbezirk 5), se encuentra el Jardín Japonés, en Kaiserswerther Str. Valoración de 4.4★ con 6,970 reseñas: opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Japonés (Japanischer Garten) de Düsseldorf ocupa un rincón del Nordpark, en el distrito norte de la ciudad (Stadtbezirk 5). Su dirección es Kaiserswerther Str. 380 y queda a pocos minutos a pie de la parada de metro (U-Bahn) Nordpark/Aquazoo, donde paran las líneas U78 y U79. Permanece abierto a todas horas, y recorrerlo con calma lleva entre 30 y 60 minutos. Conviene evitar los fines de semana entre las 11am y las 7pm, que es cuando más gente hay.
+description: 'En pleno Nordpark, dentro del distrito norte de Düsseldorf (Stadtbezirk 5), se encuentra el Jardín Japonés, en Stockumer Kirchstr. Valoración de 4.4★ con 6,978 reseñas: opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Japonés (Japanischer Garten) de Düsseldorf ocupa un rincón del Nordpark, en el distrito norte de la ciudad (Stadtbezirk 5). Su dirección es Stockumer Kirchstraße y queda a pocos minutos a pie de la parada de metro (U-Bahn) Nordpark/Aquazoo, donde paran las líneas U78 y U79. Permanece abierto a todas horas, y recorrerlo con calma lleva entre 30 y 60 minutos. Conviene evitar los fines de semana entre las 11am y las 7pm, que es cuando más gente hay.
 faq:
   - q: ¿Cómo se llega al Jardín Japonés de Düsseldorf?
-    a: Tome la línea U78 o U79 del metro (U-Bahn) hasta Nordpark/Aquazoo y, desde allí, camine unos minutos hasta el interior del Nordpark. La dirección es Kaiserswerther Str. 380, 40474 Düsseldorf.
+    a: Tome la línea U78 o U79 del metro (U-Bahn) hasta Nordpark/Aquazoo y, desde allí, camine unos minutos hasta el interior del Nordpark. La dirección es Stockumer Kirchstraße, 40474 Düsseldorf.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: 'La previsión no marca ninguna franja tranquila; las de mayor afluencia son entre semana, de 1pm a 4pm, y los fines de semana, de 11am a 7pm. Conviene evitarlas. En fin de semana, lo mejor es llegar antes de las 11am.'
+    a: La previsión no marca ninguna franja tranquila; las de mayor afluencia son entre semana, de 1pm a 4pm, y los fines de semana, de 11am a 7pm. Conviene evitarlas. En fin de semana, lo mejor es llegar antes de las 11am.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Recorrer el jardín sin prisas lleva entre 30 y 60 minutos. Sume una o dos horas si quiere pasear también por el Nordpark o visitar el vecino Aquazoo Löbbecke Museum.
   - q: ¿Abre el jardín todos los días?
@@ -69,7 +69,7 @@ El Nordpark es un parque público y en el horario indicado no figura ninguna taq
 
 Lo más práctico es el metro (U-Bahn). Las líneas U78 y U79 paran en **Nordpark/Aquazoo**, desde donde se llega al parque en pocos minutos a pie. La U78 continúa además hasta Messe Düsseldorf, el recinto ferial, de modo que el jardín resulta una escapada cómoda si está en la ciudad por una feria.
 
-Para los mapas, la dirección es Kaiserswerther Str. 380, 40474 Düsseldorf. Se encuentra en el distrito norte de la ciudad, entre el centro y el aeropuerto. En bicicleta, el carril que bordea el Rin le deja muy cerca.
+Para los mapas, la dirección es Stockumer Kirchstraße, 40474 Düsseldorf. El jardín ocupa la esquina noroeste del Nordpark. Se encuentra en el distrito norte de la ciudad, entre el centro y el aeropuerto. En bicicleta, el carril que bordea el Rin le deja muy cerca.
 
 Calcule 30 minutos para una sola vuelta, o una hora si le gusta sentarse a mirar el agua. Añada más tiempo si piensa recorrer el resto del Nordpark.
 

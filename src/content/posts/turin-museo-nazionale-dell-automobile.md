@@ -1,6 +1,6 @@
 ---
 title: 'Museo Nazionale dell''Automobile: Turin Travel Guide (4.7★)'
-description: Museo Nazionale dell'Automobile (MAUTO) sits on Corso Unità d'Italia along the Po river, a short tram ride south of central Turin. 4.7★ (24,292 reviews). What visitors say, hours, and tips.
+description: Museo Nazionale dell'Automobile (MAUTO) sits on Corso Unità d'Italia along the Po river, south of central Turin near Lingotto. 4.7★ (24,292 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Turin
 category: attraction
@@ -58,26 +58,21 @@ place:
 tags:
   - turin
   - museum
-quickAnswer: >-
-  Museo Nazionale dell'Automobile (MAUTO) sits on Corso Unità d'Italia along the
-  Po river, a short tram ride south of central Turin. It's very popular, so aim
-  for a weekday morning between 10am and 11am, when galleries are calmest, and
-  budget two to three hours. It's open Monday only until 2pm, but 10am–7pm every
-  other day of the week.
+quickAnswer: Museo Nazionale dell'Automobile (MAUTO) sits on Corso Unità d'Italia along the Po river, south of central Turin near Lingotto. It's very popular, so aim for a weekday morning between 10am and 11am, when galleries are calmest, and budget two to three hours. It's open Monday only until 2pm, but 10am–7pm every other day of the week.
 faq:
   - q: How do I get to Museo Nazionale dell'Automobile from central Turin?
-    a: Take tram line 4, which stops close to the entrance on Corso Unità d'Italia. It's a quick ride from Porta Nuova station and the city center.
+    a: Take Metro Line 1 from Porta Nuova station to Lingotto. It's about a nine-minute walk from there via Via Nizza and Via Garessio.
   - q: What is the quietest time to visit?
-    a: Weekday mornings between 10am and 11am are the calmest, according to typical foot-traffic data. Weekend afternoons from 11am to 6pm are the busiest, so avoid that window if you can.
+    a: Weekday mornings between 10am and 11am are the calmest, according to typical foot-traffic data. Weekends from 11am to 6pm are the busiest, so avoid that window if you can.
   - q: How long should I plan for a visit?
     a: Most visitors spend two to three hours moving through the galleries. Car enthusiasts or anyone catching a special exhibition should allow longer.
   - q: What are the opening hours?
-    a: The museum runs 10am–7pm Tuesday through Sunday. Monday is shorter, closing at 2pm, so plan accordingly if visiting at the start of the week.
+    a: The museum runs 10am–7pm Tuesday through Sunday. Monday is shorter, closing at 2pm, so plan accordingly if visiting at the start of the week. The ticket office closes an hour earlier, usually at 1pm on Monday and 6pm Tuesday to Sunday.
   - q: Is it worth combining with other Turin attractions?
-    a: Yes, it sits near Parco del Valentino and the Borgo Medievale along the Po, and is a moderate walk or tram ride from the Egyptian Museum and Mole Antonelliana.
+    a: Yes, it sits near Parco del Valentino along the Po, and is a moderate walk or tram ride from the Egyptian Museum and Mole Antonelliana. The Borgo Medievale and Rocca are closed for works, and no reopening date has been announced.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -99,7 +94,7 @@ Give yourself two to three hours minimum; car enthusiasts often stay longer. The
 
 ## Getting there
 
-The museum sits on Corso Unità d'Italia, on the south bank of the Po, a bit removed from the historic center. Tram line 4 stops close to the entrance, and it's the easiest way in if you're coming from Porta Nuova or the city core.
+The museum sits on Corso Unità d'Italia, on the south bank of the Po, a bit removed from the historic center. From Porta Nuova, take Metro Line 1 to Lingotto, then walk about nine minutes via Via Nizza and Via Garessio.
 
 Drivers will find on-site or street parking nearby, though weekends near the river can get tight. If you're combining it with other sights, it pairs naturally with a longer loop that includes the Parco del Valentino, a pleasant walk or short ride away.
 
@@ -107,7 +102,7 @@ Drivers will find on-site or street parking nearby, though weekends near the riv
 
 MAUTO is genuinely one of Turin's most-visited attractions, and the crowd data backs that up. Weekends between 11am and 6pm are consistently the busiest stretch, with tour groups and families filling the galleries.
 
-For a calmer visit, aim for a weekday morning, specifically the 10am to 11am window right after opening, when the ramp and early galleries are still uncluttered. Note that Monday is a short day. The museum closes at 2pm rather than staying open into the evening. Every other day it runs 10am to 7pm, so a late afternoon visit midweek works well too.
+For a calmer visit, aim for a weekday morning, specifically the 10am to 11am window right after opening, when the ramp and early galleries are still uncluttered. Note that Monday is a short day. The museum closes at 2pm rather than staying open into the evening. Every other day it runs 10am to 7pm, so a late afternoon visit midweek works well too. The ticket office closes an hour before the museum, usually at 1pm on Monday and 6pm Tuesday to Sunday.
 
 ## How to visit like a local
 
@@ -117,10 +112,10 @@ Because this is a heavily visited museum rather than a hidden find, the smart mo
 - **Go early on a weekday.** The 10–11am slot is measurably the quietest; you'll get the suspended-car ramp mostly to yourself for photos.
 - **Avoid Saturday and Sunday 11am–6pm** if you can. That's the peak window locals and repeat visitors know to dodge.
 - **Don't rush the top floor.** Most visitors move fast through the modern design section near the end and miss it. It's where the fashion and film crossover exhibits usually live.
-- **Skip the audioguide rush at the entrance**, pick it up, then double back to the first gallery once the entrance crowd has thinned a few minutes in.
+- **Skip the audioguide rush at the entrance.** Wait a few minutes for the crowd to thin, then pick up your audioguide and head back to the first gallery.
 
 The most common mistake is treating this as a quick add-on stop between other sights. The design staging rewards slow walking, and rushing it means missing exactly what makes MAUTO different from a typical transport museum.
 
 ## Nearby, if you have time
 
-The riverside setting means you can turn this into a half-day out. Walk north along the Po into Parco del Valentino for greenery and the mock-medieval Borgo Medievale, or continue toward the center for Turin's grand piazzas and cafés. If you're museum-hopping, Turin's Egyptian Museum and the Mole Antonelliana are both easily reachable by tram or a moderate walk, making a car-museum morning and a culture-heavy afternoon an easy combination.
+The riverside setting means you can turn this into a half-day out. Walk north along the Po into Parco del Valentino for greenery, or continue towards the centre for Turin's grand piazzas and cafés. The Borgo Medievale and Rocca are closed for works, and no reopening date has been announced. If you're museum-hopping, Turin's Egyptian Museum and the Mole Antonelliana are both easily reachable by tram or a moderate walk, making a car-museum morning and a culture-heavy afternoon an easy combination.

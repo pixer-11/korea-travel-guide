@@ -40,21 +40,21 @@ place:
 tags:
   - "wellington"
   - "Te Papa Tongarewa"
-quickAnswer: The Museum of New Zealand Te Papa Tongarewa sits on the Wellington waterfront at 55 Cable Street, Te Aro, about a 15-minute flat walk from Wellington Railway Station. It opens 10am–6pm. Give it three to four hours for the colossal squid, the Rongomaraeroa marae and the Toi Art galleries, and check the official site for this month's hours and any charges.
+quickAnswer: The Museum of New Zealand Te Papa Tongarewa sits on the Wellington waterfront at 55 Cable Street, Te Aro, about a 15-minute flat walk from Wellington Railway Station. It opens from 10am to 6pm every day except Christmas Day. Give it three to four hours for the colossal squid, the Rongomaraeroa marae and the Toi Art galleries. International visitors aged 16 and over need an entry ticket, available online or at the museum.
 faq:
   - q: How long do I need at Te Papa?
     a: Three to four hours covers Te Taiao Nature, the Rongomaraeroa marae and Toi Art. With only two hours, focus on the colossal squid and the marae.
   - q: How do I get to Te Papa from Wellington Railway Station?
     a: It's about a 15-minute flat walk south along the waterfront past Queens Wharf to 55 Cable Street. Buses on Courtenay Place stop a block away.
   - q: What are the opening hours?
-    a: It opens 10am–6pm. Hours change around holidays and events, so check the official Te Papa website before you go.
+    a: It opens from 10am to 6pm every day except Christmas Day.
   - q: Is there anything to know about visiting the marae?
-    a: Yes. Take your shoes off before entering the carved meeting house, keep your voice low, and follow any photography signs. Hosts on the floor can explain protocol.
+    a: Yes. You can keep your shoes on at Rongomaraeroa, but keep your voice low, and follow any photography signs. Hosts on the floor can explain protocol.
   - q: What's near Te Papa?
     a: Oriental Bay beach and Cuba Street are each about 10 minutes' walk away. Wellington Museum is on Queens Wharf, and the Cable Car leaves from Lambton Quay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Six floors on the harbour edge
@@ -76,11 +76,11 @@ You need three to four hours to see all of it without rushing. With two hours, p
 
 ## Moving through the marae and galleries
 
-Te Papa treats the marae as a living space, not a display. Before you step into the meeting house your shoes come off, and visitors keep their voices down inside. Ask before photographing taonga (treasured objects) in areas where signs request it. Staff wearing name badges, called hosts, will explain protocol if you ask.
+Te Papa treats the marae as a living space, not a display. You don't have to take your shoes off to visit it, and visitors keep their voices down inside. Ask before photographing taonga (treasured objects) in areas where signs request it. Staff wearing name badges, called hosts, will explain protocol if you ask.
 
-Daily guided tours and family activities start from the ground floor information desk. Signing up there is the quickest way to make sense of the Māori collections. Payment in the shop and cafés is contactless card as standard. Tipping is not expected in New Zealand. Go at the 10am opening if you can: you get about an hour before school groups fill the nature galleries.
+Sign up for daily guided tours at the Level 2 ticket desk. Family activities start from the ground floor information desk. Taking a guided tour is the quickest way to make sense of the Māori collections. Payment in the shop and cafés is contactless card as standard. Tipping is not expected in New Zealand. Go at the 10am opening if you can: you get about an hour before school groups fill the nature galleries.
 
-The museum is open 10am–6pm every day. Museum hours shift around holidays and special events, so check the official Te Papa site before you go. Entry charges and paid exhibitions are listed on the same site.
+The museum is open from 10am to 6pm every day except Christmas Day. International visitors aged 16 and over need an entry ticket, available online or at the museum.
 
 ## Getting there and what's next door
 

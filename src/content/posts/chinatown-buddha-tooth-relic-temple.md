@@ -75,30 +75,18 @@ quickAnswer: >-
   minutes to an hour, more if you linger in the rooftop garden.
 faq:
   - q: How much does it cost to enter the Buddha Tooth Relic Temple?
-    a: >-
-      Entry is free. There's a donation box near the entrance, and contributions
-      are optional, not required.
+    a: Entry is free. There's a donation box near the entrance, and contributions are optional, not required.
   - q: What's the nearest MRT station?
-    a: >-
-      Chinatown MRT (exits A/E area) is about a 5-7 minute walk. The temple is
-      at 288 South Bridge Road.
+    a: Maxwell MRT on the Thomson–East Coast Line is the nearest station. Chinatown MRT is about a five to seven minute walk away. The temple is at 288 South Bridge Road.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends are calmest from 7am to 10am, right after the
-      7am opening. Try to avoid 11am to 4pm on weekends, when it's busiest.
+    a: Both weekdays and weekends are calmest from 7am to 10am, right after the 7am opening. Try to avoid 11am to 4pm on weekends, when it's busiest.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour, covering the main hall, museum
-      floors and rooftop garden. Add extra time if the Buddhist culture museum
-      interests you.
+    a: Most visitors spend 45 minutes to an hour, covering the main hall, museum and rooftop garden. Add extra time if the Buddhas of the World Museum interests you.
   - q: Is there a dress code?
-    a: >-
-      Yes, shoulders and knees should be covered. Shawls are typically available
-      to borrow at the entrance if needed, and shoes come off before certain
-      upper rooms.
+    a: Yes, shoulders and knees should be covered. Shawls are typically available to borrow at the entrance if needed, and shoes come off before certain upper rooms.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-27'
 ---
 Four storeys of dark timber and red lacquer rise above the shophouses on South Bridge Road, built in the style of Tang dynasty temples even though the building itself is only from 2007. It's easy to spot: the roofline alone, tiered and heavy with carved eaves, stands out from the low, pastel-painted shopfronts around it in the heart of Chinatown.
 
@@ -108,13 +96,13 @@ Inside, the ground floor holds the main hall, where a large seated Buddha Maitre
 
 The temple's namesake relic, said to be a tooth of the historical Buddha, sits in a stupa on the top floor, cast in gold and kept behind glass in a room visitors can enter but not photograph.
 
-One floor down is a quieter payoff: a rooftop garden with a large prayer wheel, bonsai trees and a viewing deck looking over Chinatown's roofs. It's one of the few genuinely peaceful spots in this part of the district, and worth the extra flight of stairs.
+Climb one of the four corner staircases from the fourth floor to reach a quieter spot, a rooftop garden with a large prayer wheel, bonsai trees and a viewing deck looking over Chinatown's roofs. It's one of the few genuinely peaceful spots in this part of the district, and worth the extra flight of stairs.
 
-## The museum floors in between
+## The museum and Aranya Hall
 
-The second and third floors house a Buddhist culture museum, with galleries of statues, manuscripts and ritual objects from across Asia. None of it feels rushed or crammed in; the rooms are laid out gallery-style, with English signage explaining what you're looking at.
+The third floor houses the Buddhas of the World Museum, with galleries of statues, manuscripts and ritual objects from across Asia. The second floor houses the Aranya Hall for classes and more Buddhist artefacts. None of it feels rushed or crammed in; the rooms are laid out gallery-style, with English signage explaining what you're looking at.
 
-Give yourself time here rather than treating it as a corridor between the ground floor and the roof. Most visitors spend 45 minutes to an hour total in the building; add 15 minutes if the museum floors interest you.
+Give yourself time here rather than treating it as a corridor between the ground floor and the roof. Most visitors spend 45 minutes to an hour total in the building, so add 15 minutes if the museum interests you.
 
 ## Getting there and getting in
 

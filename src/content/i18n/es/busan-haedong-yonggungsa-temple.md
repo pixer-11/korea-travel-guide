@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: busan-haedong-yonggungsa-temple
-srcHash: '6ac0f6c4ddfd'
+srcHash: '530154bd68ed'
 title: 'Templo Haedong Yonggungsa: Guía de viaje de Busan (4.5★)'
 description: 'A diferencia de la mayoría de los templos coreanos, escondidos entre montañas, Haedong Yonggungsa es un templo budista construido sobre roca volcánica en plena costa noreste de Busan, justo encima del oleaje. Calificación 4.5★ (28,354 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A diferencia de la mayoría de los templos coreanos, escondidos entre montañas, Haedong Yonggungsa es un templo budista construido sobre roca volcánica en plena costa noreste de Busan, justo encima del oleaje. Abre todos los días de 4am a 8pm y la entrada es gratuita. Los días de semana hay menos gente entre las 7am y las 8pm; los fines de semana se llena entre las 9am y las 6pm, así que conviene llegar temprano.
+quickAnswer: A diferencia de la mayoría de los templos coreanos, escondidos entre montañas, Haedong Yonggungsa es un templo budista construido sobre roca volcánica en plena costa noreste de Busan, justo encima del oleaje. La entrada es gratuita y el templo abre todos los días de 4:30am a 7:20pm. El último ingreso es a las 6:50pm. Los días de semana, cuando menos gente hay es de 7am a 9am. Los fines de semana se llena entre las 9am y las 6pm, así que conviene llegar temprano.
 faq:
   - q: ¿Cómo llego a Haedong Yonggungsa sin auto?
-    a: Toma el autobús 181 desde Haeundae o el centro de Busanjin; te lleva directamente al templo. También puedes llegar en metro hasta la estación de Haeundae (línea 2) y de ahí tomar un taxi o el autobús 181.
+    a: Toma el autobús 181 frente a la salida 7 de la estación de Haeundae para ir directamente al templo. Desde el centro de Busanjin, toma la línea 2 del metro hasta la estación de Haeundae y allí cambia al autobús o toma un taxi.
   - q: ¿Hay que pagar entrada?
     a: 'No se requiere ningún boleto oficial: la entrada es gratuita, aunque cerca de los salones principales suele haber cajas de donación para quienes deseen colaborar.'
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Tanto entre semana como los fines de semana, el horario más tranquilo es de 7am a 8pm. Los fines de semana se llena entre las 9am y las 6pm, así que conviene llegar temprano o ir un día de semana para evitar los grupos turísticos.
+    a: Tanto entre semana como los fines de semana, el horario más tranquilo es de 7am a 9am. Los fines de semana se llena entre las 9am y las 6pm, así que conviene llegar temprano o ir un día de semana para evitar los grupos turísticos.
   - q: ¿Cuánto tiempo debería quedarme en el templo?
     a: Calcula entre 1 y 1.5 horas para recorrer todo el camino, desde el túnel del zodiaco hasta el salón principal y la terraza del Buda dorado.
   - q: ¿Qué hay cerca si quiero extender el recorrido?
@@ -28,7 +28,7 @@ Fundado en 1376 durante la dinastía Goryeo, se aferra a los acantilados rocosos
 
 El templo se encuentra en Gijang, un distrito bastante alejado del centro de Busan, así que hay que calcular tiempo suficiente para el trayecto.
 
-Desde Haeundae o Busanjin, el autobús 181 lleva directamente al templo: es la opción más sencilla y deja cerca de la entrada. También se puede tomar el metro hasta la estación de Haeundae (línea 2) y desde ahí continuar en taxi o en el autobús 181.
+En la estación de Haeundae, toma el autobús 181 frente a la salida 7 para ir directamente al templo. Es la opción más sencilla y te deja cerca de la entrada. Desde Busanjin, toma la línea 2 del metro hasta la estación de Haeundae y desde ahí continúa en taxi o en el autobús 181.
 
 Una vez allí, hay que caminar. Un camino empinado baja desde la puerta de entrada hacia el mar, atravesando un túnel flanqueado por las doce estatuas de piedra del zodiaco, antes de que se abra el complejo del templo más abajo.
 
@@ -48,11 +48,11 @@ Cerca del agua, los escalones de piedra se mojan y se vuelven resbaladizos, sobr
 
 ## Cuándo ir
 
-El templo abre temprano, de 4am a 8pm todos los días de la semana, así que hay mucha más flexibilidad de la que las multitudes podrían sugerir.
+El templo abre todos los días de 4:30am a 7:20pm, así que tienes mucha más flexibilidad de la que podrías imaginar al ver tanta gente. El último ingreso es a las 6:50pm.
 
 Los fines de semana se llena hacia el mediodía, con autobuses turísticos que llegan uno tras otro. Si es posible, conviene ir un día de semana o llegar justo a la hora de apertura.
 
-El momento más tranquilo, tanto en días de semana como en fines de semana, es temprano por la mañana, antes de las 9am, o por la tarde, después de las 6pm, fuera de ese pico del mediodía en fin de semana. Además, la luz de la mañana temprano sobre el agua es, sencillamente, la mejor para tomar fotos, antes de que aparezca la neblina.
+Para disfrutar de una visita tranquila, ve antes de las 9am o poco después de las 6pm. Si quieres disponer de una hora completa antes del cierre, llega a más tardar a las 6:20pm. Además, la luz de primera hora de la mañana sobre el agua, antes de que aparezca la neblina, es sencillamente la mejor para tomar fotos.
 
 ## Cómo visitarlo como un local
 

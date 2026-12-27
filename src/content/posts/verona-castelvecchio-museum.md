@@ -67,35 +67,21 @@ quickAnswer: >-
   sculpture halls, painting galleries and the ramparts walk.
 faq:
   - q: How do I get to Castelvecchio Museum in Verona?
-    a: >-
-      It's on Corso Castelvecchio in central Verona, a 10-15 minute walk from
-      Piazza Bra or the Arena, right next to the Castelvecchio bridge over the
-      Adige. Verona's historic center is walkable, so most visitors arrive on
-      foot from the old town.
+    a: It's on Corso Castelvecchio in central Verona, a 10-15 minute walk from Piazza Bra or the Arena, right next to the Castelvecchio bridge over the Adige. Verona's historic center is walkable, so most visitors arrive on foot from the old town.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Sunday, 10am to 6pm. It's closed all day Monday, so plan around
-      that if Monday is your only free morning in Verona.
+    a: Tuesday to Sunday, 10am to 6pm, with last entry at 5:15pm. It's closed all day Monday, so plan around that if Monday is your only free morning in Verona. It also closes on 25 December and 1 January.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Weekends get busy from 11am to 6pm. Go right at 10am opening, ideally on a
-      weekday, to see the Scarpa-designed rooms and the Cangrande statue without
-      competing with tour groups.
+    a: Weekends get busy from 11am to 6pm. Go right at 10am opening, ideally on a weekday, to see the Scarpa-designed rooms and the Cangrande statue without competing with tour groups.
   - q: How long should I plan to spend there?
-    a: >-
-      Around 90 minutes for a brisk visit, up to two hours if you want to read
-      labels, walk the full rampart section and pause in the courtyards.
+    a: Around 90 minutes for a brisk visit, up to two hours if you want to read labels, walk the full rampart section and pause in the courtyards.
   - q: What's nearby if I want to combine this with other sights?
-    a: >-
-      The Ponte Scaligero fortified bridge is attached directly to the museum.
-      Piazza Bra, the Arena, and Verona's old town are a 10-15 minute walk away,
-      making it easy to pair with a half-day loop of the historic center.
+    a: The Ponte Scaligero fortified bridge is attached directly to the museum. Piazza Bra, the Arena, and Verona's old town are a 10-15 minute walk away, making it easy to pair with a half-day loop of the historic center.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-27'
 ---
 
-This is a fortress first and a museum second, and the building tells you that before you reach a single painting. Cangrande della Scala had it built in the 1350s as a castle and family stronghold, and the crenellated walls, brick courtyards and the attached Ponte Scaligero over the Adige still read as military architecture rather than a purpose-built gallery.
+This is a fortress first and a museum second, and the building tells you that before you reach a single painting. Cangrande II della Scala had it built in the 1350s as a castle and family stronghold, and the crenellated walls, brick courtyards and the attached Ponte Scaligero over the Adige still read as military architecture rather than a purpose-built gallery.
 
 The interior is the work of Carlo Scarpa, who restored the war-damaged complex between 1958 and 1964. His renovation is now as studied as the collection itself: raw concrete meets medieval stone, steel rods hold up freestanding statues in mid-air, and windows get cut into walls at odd angles just to frame a courtyard view or a single sculpture.
 
@@ -113,7 +99,7 @@ Give it 90 minutes if you're moving briskly, closer to two hours if you read lab
 
 ## Timing your visit
 
-It's open Tuesday through Sunday, 10am to 6pm, and closed all day Monday, so don't build a Monday morning stop into your itinerary.
+It's open Tuesday through Sunday, 10am to 6pm, and closed all day Monday, so don't build a Monday morning stop into your itinerary. Last entry is at 5:15pm, which is too late for an unhurried visit anyway.
 
 Weekends get busy between 11am and 6pm, when day-trippers from Lake Garda and coach groups both tend to land. Getting there right at 10am, especially Tuesday to Thursday, is the simplest way to walk the ramparts without queuing behind a tour group. Late afternoon on a weekday is the other quiet window worth trying if mornings don't suit.
 
@@ -128,4 +114,4 @@ Rooms zigzag between the old castle's original chambers and newer additions, wit
 - The exit near the Ponte Scaligero lets you walk straight onto the bridge, worth the extra ten minutes for the river view
 - Photography is generally allowed without flash; check current signage at the entrance for any special exhibition restrictions
 
-Given the venue's popularity, tickets rarely sell out, but arriving outside the Saturday-Sunday midday rush still buys you room to actually look at the Scarpa details instead of shuffling past them.
+Despite the museum's popularity, tickets rarely sell out, but arriving outside the weekend midday rush still gives you room to look at the Scarpa details instead of shuffling past them.

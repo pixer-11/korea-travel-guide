@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chinatown-buddha-tooth-relic-temple
-srcHash: '14e8cfada650'
+srcHash: 'f0466e520cc4'
 title: 'Templo de la Reliquia del Diente de Buda: Guía de Viaje por Chinatown (4,6★)'
 description: 'El Templo de la Reliquia del Diente de Buda en Chinatown, Singapur, abre a diario de 7:00 a 17:00, y el momento más tranquilo para visitarlo es justo a la apertura, entre las 7:00 y las 10:00, antes de que lleguen los grupos turísticos. 4,6★ (12.503 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de la Reliquia del Diente de Buda en Chinatown, Singapur, abre a diario de 7:00 a 17:00, y el momento más tranquilo para visitarlo es justo a la apertura, entre las 7:00 y las 10:00, antes de que lleguen los grupos turísticos. La entrada es gratuita (con donativo opcional), se encuentra en South Bridge Road a poca distancia a pie de la estación Chinatown MRT, y alberga un jardín en la azotea, un museo de reliquias budistas y una sala con una estupa en el último piso. Conviene reservar entre 45 minutos y una hora, más si se demora en el jardín de la azotea.
@@ -9,11 +9,11 @@ faq:
   - q: ¿Cuánto cuesta entrar al Templo de la Reliquia del Diente de Buda?
     a: La entrada es gratuita. Hay una caja de donativos cerca de la entrada, y las contribuciones son opcionales, no obligatorias.
   - q: ¿Cuál es la estación de MRT más cercana?
-    a: La estación Chinatown MRT (zona de salidas A/E) queda a unos 5-7 minutos a pie. El templo se encuentra en 288 South Bridge Road.
+    a: La estación más cercana es Maxwell MRT, en la línea Thomson–East Coast. La estación Chinatown MRT queda a unos cinco a siete minutos a pie. El templo se encuentra en 288 South Bridge Road.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Tanto entre semana como los fines de semana, el momento más tranquilo va de 7:00 a 10:00, justo después de la apertura a las 7:00. Conviene evitar el horario de 11:00 a 16:00 los fines de semana, cuando hay más afluencia.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: La mayoría de los visitantes dedica entre 45 minutos y una hora, recorriendo el salón principal, los pisos del museo y el jardín de la azotea. Si el museo de cultura budista le interesa, conviene sumar más tiempo.
+    a: La mayoría de los visitantes dedica entre 45 minutos y una hora a recorrer el salón principal, el museo y el jardín de la azotea. Si le interesa el Museo de los Budas del Mundo (Buddhas of the World Museum), conviene reservar algo más de tiempo.
   - q: ¿Existe un código de vestimenta?
     a: Sí, hay que cubrirse los hombros y las rodillas. Por lo general hay chales disponibles para pedir prestados en la entrada si se necesitan, y el calzado debe quitarse antes de entrar en ciertas salas superiores.
 ---
@@ -26,13 +26,13 @@ En el interior, la planta baja alberga el salón principal, donde un gran Buda M
 
 La reliquia que da nombre al templo, un diente que según se dice perteneció al Buda histórico, reposa en una estupa en el último piso, fundida en oro y resguardada tras un cristal, en una sala que se puede visitar pero no fotografiar.
 
-Un piso más abajo aguarda una recompensa más serena: un jardín en la azotea con una gran rueda de oración, bonsáis y una terraza mirador con vistas a los tejados de Chinatown. Es uno de los pocos rincones genuinamente apacibles de esta zona del barrio, y bien vale la subida de un tramo extra de escaleras.
+Desde el cuarto piso, suba por una de las cuatro escaleras situadas en las esquinas para llegar a un rincón más tranquilo, un jardín en la azotea con una gran rueda de oración, bonsáis y una terraza mirador con vistas a los tejados de Chinatown. Es uno de los pocos rincones genuinamente apacibles de esta zona del barrio, y bien vale la subida de un tramo extra de escaleras.
 
-## Los pisos del museo, entre medio
+## El museo y el salón Aranya
 
-El segundo y el tercer piso albergan un museo de cultura budista, con galerías de estatuas, manuscritos y objetos rituales procedentes de toda Asia. Nada se siente apresurado ni amontonado: las salas están dispuestas al estilo de una galería de arte, con carteles en inglés que explican lo que se está observando.
+El tercer piso alberga el Museo de los Budas del Mundo (Buddhas of the World Museum), con galerías de estatuas, manuscritos y objetos rituales procedentes de toda Asia. En el segundo piso se encuentra el salón Aranya (Aranya Hall), donde se imparten clases y se exponen más piezas de arte budista. Nada se siente apresurado ni amontonado: las salas están dispuestas al estilo de una galería de arte, con carteles en inglés que explican lo que se está observando.
 
-Conviene dedicarle tiempo a esta zona en lugar de tratarla como un simple pasillo entre la planta baja y la azotea. La mayoría de los visitantes pasa en total entre 45 minutos y una hora en el edificio; si los pisos del museo le interesan, conviene sumar 15 minutos más.
+Conviene dedicarle tiempo a esta zona en lugar de tratarla como un simple pasillo entre la planta baja y la azotea. La mayoría de los visitantes pasa en total entre 45 minutos y una hora en el edificio, así que, si le interesa el museo, reserve 15 minutos más.
 
 ## Cómo llegar y entrar
 

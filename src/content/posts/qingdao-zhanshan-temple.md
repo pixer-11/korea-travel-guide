@@ -33,49 +33,30 @@ place:
 tags:
   - qingdao
   - historic site
-quickAnswer: >-
-  Zhanshan Temple sits on Zhi Quan Lu in Shinan District, Qingdao, on the lower
-  slopes of Zhan Shan hill near Qingdao's TV Tower. It's a working Buddhist
-  temple built in 1945, not yet on the mass-tourist circuit, so you can expect a
-  calm, uncrowded visit. Plan on 45 minutes to an hour, best done in the morning
-  before the incense burners get busy with regular worshippers.
+quickAnswer: Zhanshan Temple sits on Zhi Quan Lu in Shinan District, Qingdao, on the lower slopes of Zhan Shan hill near Qingdao's TV Tower. It's a working Buddhist temple founded in 1934, not yet on the mass-tourist circuit, so you can expect a calm, uncrowded visit. Plan on 45 minutes to an hour, best done in the morning before the incense burners get busy with regular worshippers.
 faq:
   - q: How do I get to Zhanshan Temple in Qingdao?
-    a: >-
-      Take a taxi or ride-hailing car to 2 Zhi Quan Lu, Shinan District, near
-      the base of Zhan Shan hill close to Qingdao's TV Tower. There's no direct
-      metro stop, so a short taxi ride plus a brief uphill walk is the standard
-      approach.
+    a: Take a taxi or ride-hailing car to 4 Zhiquan Road, Shinan District, near the base of Zhan Shan hill close to Qingdao's TV Tower. There's no direct metro stop, so a short taxi ride plus a brief uphill walk is the standard approach.
   - q: How much time should I spend there?
-    a: >-
-      Budget 45 minutes to an hour to see the stupa, bell tower, Buddha hall and
-      prayer halls without rushing, plus extra time if you want to sit in the
-      courtyard.
+    a: Budget 45 minutes to an hour to see the stupa, bell tower, Buddha hall and prayer halls without rushing, plus extra time if you want to sit in the courtyard.
   - q: Is there an entrance fee?
-    a: >-
-      There's no fixed ticket price for the grounds; small cash donations are
-      customary if you light incense at the altars.
+    a: There's no fixed ticket price for the grounds; small cash donations are customary if you light incense at the altars.
   - q: When is the best time to visit?
-    a: >-
-      Weekday mornings are quietest since the temple isn't on the main
-      group-tour circuit yet. Weekends bring more local worshippers, especially
-      around midday, if you'd rather see it in active use.
+    a: Weekday mornings are quietest since the temple isn't on the main group-tour circuit yet. Weekends bring more local worshippers, especially around midday, if you'd rather see it in active use.
   - q: What else is nearby?
-    a: >-
-      Qingdao's TV Tower sits on the same hill, Zhan Shan, making it easy to
-      combine both in one outing.
+    a: Qingdao's TV Tower sits on the same hill, Zhan Shan, making it easy to combine both in one outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-27'
 ---
 
 ## What you're looking at
 
-Zhanshan Temple dates to 1945, making it modern by Chinese temple standards but still a genuine working monastery, not a reconstruction for tourists. The complex climbs the base of Zhan Shan hill in Shinan District, with a stupa, a bell tower, a Buddha hall and several prayer halls arranged across rising terraces. Monks and lay worshippers use the halls daily, so you'll hear chanting or smell incense smoke depending on the hour. It holds a strong 4.5 rating from visitors, though it stays well off the main Qingdao tourist trail.
+Zhanshan Temple dates to 1934, making it modern by Chinese temple standards but still a genuine working monastery, not a reconstruction for tourists. The complex climbs the base of Zhan Shan hill in Shinan District, with a stupa, a bell tower, a Buddha hall and several prayer halls arranged across rising terraces. Monks and lay worshippers use the halls daily, so you'll hear chanting or smell incense smoke depending on the hour. It holds a strong 4.5 rating from visitors, though it stays well off the main Qingdao tourist trail.
 
 ## Finding it and getting in
 
-The address is 2 Zhi Quan Lu, Shinan District, close to Qingdao's TV Tower on Zhan Shan, one of the city's low central hills. Taxis know it by name; if using a ride-hailing app, enter "Zhanshan Temple" or "湛山寺" directly, since street numbering nearby is inconsistent. There's no metro station right at the door, so a taxi or bus plus a short uphill walk is the practical route. Wear shoes you can slip off easily, since some halls require removing footwear before entering.
+The address is 4 Zhiquan Road, Shinan District, close to Qingdao's TV Tower on Zhan Shan, one of the city's low central hills. Taxis know it by name; if using a ride-hailing app, enter "Zhanshan Temple" or "湛山寺" directly, since street numbering nearby is inconsistent. There's no metro station right at the door, so a taxi or bus plus a short uphill walk is the practical route. Wear shoes you can slip off easily, since some halls require removing footwear before entering.
 
 ## Walking the grounds
 

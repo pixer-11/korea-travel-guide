@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: konya-konya-tropical-butterfly-garden
-srcHash: 'a94b60a9f38e'
+srcHash: 'c26124f1b45c'
 title: 'Jardín Tropical de Mariposas de Konya: Guía de Viaje (4,6★)'
 description: 'El Jardín Tropical de Mariposas de Konya (Konya Tropical Butterfly Garden, en Selçuklu, en el extremo norte de Konya) es un parque tropical de cúpula de cristal donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. 4,6★ (30.634 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Tropical de Mariposas de Konya (en Selçuklu, en el extremo norte de Konya) es un parque tropical de cúpula de cristal donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. Abre de martes a domingo, de 9:30 a 17:30, y cierra los lunes; con muchísimo más de 100.000 visitantes que lo han reseñado en conjunto, hay que esperar aglomeraciones reales los fines de semana entre las 10:00 y las 17:00. Calcula entre 1,5 y 2 horas, y ve justo a la apertura en día de semana para la visita más tranquila.
+quickAnswer: El Jardín Tropical de Mariposas de Konya (en Selçuklu, en el extremo norte de Konya) es un parque tropical de cúpula de cristal donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. Abre de martes a domingo de 9:00 a 17:00 y cierra los lunes. Prepárate para grandes aglomeraciones los fines de semana entre las 10:00 y las 17:00. Calcula entre 1,5 y 2 horas, y ve justo a la apertura en día de semana para la visita más tranquila.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: De martes a domingo, de 9:30 a 17:30. El jardín permanece cerrado todo el día los lunes.
+    a: De martes a domingo de 9:00 a 17:00. El jardín permanece cerrado todo el día los lunes.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas de días de semana, justo a la apertura a las 9:30, suelen ser las más tranquilas. Los fines de semana hay mucha afluencia durante toda la franja de 10:00 a 17:00, así que evita esas horas si puedes.
+    a: Entre semana, el momento más tranquilo suele ser justo cuando abre el jardín, a las 9:00. Los fines de semana hay mucha afluencia durante toda la franja de 10:00 a 17:00, así que evita esas horas si puedes.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes pasa entre 1,5 y 2 horas recorriendo la cúpula, el museo de insectos y el área infantil sin prisas.
   - q: ¿Cómo llego desde el centro de Konya?
@@ -45,7 +45,7 @@ Los autobuses públicos circulan por Selçuklu desde el centro de Konya, aunque 
 
 ## Cuándo ir
 
-El jardín cierra los lunes, así que no incluyas una visita en lunes en tu itinerario. El resto de los días abre de 9:30 a 17:30.
+El jardín cierra los lunes, así que no incluyas una visita en lunes en tu itinerario. El resto de los días abre de 9:00 a 17:00.
 
 Los fines de semana hay mucha afluencia, con las mayores aglomeraciones entre las 10:00 y las 17:00, es decir, prácticamente toda la franja de apertura de un sábado o domingo. Si tu horario permite algo de flexibilidad, una visita en día de semana es mucho más cómoda, especialmente justo después de la apertura.
 
@@ -53,7 +53,7 @@ Las mariposas están más activas —volando en lugar de descansar— cuando la 
 
 ## Cómo visitarlo como un local
 
-Esta es una de las atracciones familiares más visitadas de Konya, no un rincón tranquilo por descubrir, así que planifica en función de las multitudes en lugar de esperar evitarlas por completo. Las mañanas de días de semana justo después de la apertura a las 9:30 son tu mejor oportunidad de encontrar senderos vacíos.
+Esta es una de las atracciones familiares más visitadas de Konya, no un rincón tranquilo por descubrir, así que planifica en función de las multitudes en lugar de esperar evitarlas por completo. Si quieres encontrar los senderos vacíos, lo mejor es ir entre semana por la mañana, justo después de que abra el jardín a las 9:00.
 
 Algunas notas prácticas:
 

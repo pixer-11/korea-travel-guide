@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: inverness-urquhart-castle
-srcHash: 'f1fed608d409'
+srcHash: '0bf3013ced1d'
 title: 'Castillo de Urquhart: guía de viaje de Inverness (4.5★)'
-description: A orillas del lago Ness, justo al sur de Drumnadrochit, se alza el castillo de Urquhart. Desde Inverness se llega en unos 25 minutos en coche por la A82, y abre todos los días de 9:30am a 4:30pm. Con 4.5★ (29,272 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: A orillas del lago Ness, justo al sur de Drumnadrochit, se alza el castillo de Urquhart. Desde Inverness se llega en unos 25 minutos en coche por la A82, y abre todos los días de 9:30am a 4:30pm. Los fines de semana, la hora más tranquila va de 10am a 11am. Entre la 1pm y las 4pm se concentra la mayor afluencia, así que conviene reservar una entrada con horario y llegar temprano. Para ver la película, recorrer las ruinas y bajar a la orilla hacen falta unas dos horas.
+description: A orillas del lago Ness, justo al sur de Drumnadrochit, se alza el castillo de Urquhart. Desde Inverness se llega en unos 25 minutos en coche por la A82. El castillo abre a las 9:30am y cierra a las 4:30pm en invierno y más tarde en los meses cálidos. Con 4.5★ (29,272 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: A orillas del lago Ness, justo al sur de Drumnadrochit, se alza el castillo de Urquhart. Desde Inverness se llega en unos 25 minutos en coche por la A82. El castillo abre a las 9:30am y cierra a las 4:30pm en invierno y más tarde en los meses cálidos. Los fines de semana, la hora más tranquila va de 10am a 11am. Entre la 1pm y las 4pm se concentra la mayor afluencia, así que conviene reservar una entrada con horario y llegar temprano. Para ver la película, recorrer las ruinas y bajar a la orilla hacen falta unas dos horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el castillo de Urquhart?
     a: Los fines de semana, la hora más tranquila va de 10am a 11am. Es mejor evitar la franja de 1pm a 4pm de los fines de semana, que es la de mayor afluencia porque coinciden los autocares de excursiones y los pasajeros de los cruceros.
   - q: ¿Cómo se llega al castillo de Urquhart desde Inverness sin coche?
     a: Los autocares de Scottish Citylink que cubren la ruta entre Inverness y Fort William por la A82 paran a la entrada del castillo. Además, varios cruceros por el lago Ness que salen desde el extremo de Inverness hacen escala en el embarcadero del castillo.
   - q: ¿Cuál es el horario del castillo de Urquhart?
-    a: Abre todos los días de 9:30am a 4:30pm. Como la última entrada se permite antes del cierre, conviene llegar con bastante antelación a las 4:30pm.
+    a: El castillo abre normalmente a las 9:30am. Cierra a las 4:30pm de noviembre a marzo, a las 8:15pm de abril a agosto, a las 6pm en septiembre y a las 5pm en octubre. La última entrada es una hora antes del cierre. El 25 y el 26 de diciembre permanece cerrado y el 24 de diciembre y el 1 de enero tiene horario reducido.
   - q: ¿Cuánto tiempo hay que dedicar al castillo de Urquhart?
     a: Calcule unas dos horas para ver la película del centro de visitantes, bajar a pie, subir a la torre Grant y acercarse a la orilla. Si le apetece sentarse en la cafetería o hacer fotos, añada algo más de tiempo.
   - q: ¿Qué se puede visitar cerca del castillo de Urquhart?
@@ -28,7 +28,7 @@ Es entonces cuando las ruinas se despliegan a sus pies. Los muros de piedra gris
 
 Pocos castillos de Escocia reciben tantas visitas como este, y buena parte de su fama se debe al entorno. El lugar está fortificado desde la época medieval. En 1509 se concedió a la familia Grant, y gran parte de la piedra que hoy se ve data de entonces. En 1692, las tropas del gobierno volaron la casa de la guardia para que los jacobitas no pudieran aprovecharla, y el castillo nunca llegó a reconstruirse.
 
-La visita sigue un orden establecido:
+Este es el orden habitual de la visita, aunque si llega temprano puede dejar la película para la salida:
 
 - **La película**: en el centro de visitantes se proyecta un breve audiovisual, al final del cual la pantalla se eleva y deja ver el castillo a través del ventanal. No se la pierda antes de bajar.
 - **El sendero de bajada**: una rampa desciende hasta las ruinas. Es firme, aunque en algunos tramos tiene bastante pendiente, así que reserve tiempo para la subida de vuelta.
@@ -38,7 +38,7 @@ La visita sigue un orden establecido:
 
 ## Cómo llegar a Drumnadrochit
 
-El castillo se encuentra junto a la A82, a unos 3,2 km al sur del pueblo de Drumnadrochit y a unos 23 km al suroeste de Inverness. En coche, basta con seguir en línea recta la orilla norte del lago. El aparcamiento está en el propio recinto y por la tarde puede llenarse.
+El castillo se encuentra junto a la A82, a unos 3,2 km al sur del pueblo de Drumnadrochit y a unos 23 km al suroeste de Inverness. En coche, basta con seguir en línea recta la orilla norte del lago. El aparcamiento está en el propio recinto y por la tarde puede llenarse. Es obligatorio reservar la plaza en línea, ya que la entrada por sí sola no garantiza una plaza de aparcamiento. Puede hacerlo al reservar la entrada.
 
 El coche no es imprescindible. Los autocares de Scottish Citylink que hacen la ruta entre Inverness y Fort William paran a la entrada del castillo. Además, varios cruceros por el lago Ness que salen desde el extremo de Inverness atracan en el embarcadero del propio castillo, de modo que es posible llegar en barco y volver en autobús.
 
@@ -46,7 +46,7 @@ El coche no es imprescindible. Los autocares de Scottish Citylink que hacen la r
 
 Aquí la hora de llegada pesa más que en la mayoría de los castillos. Los fines de semana, la franja más tranquila es de **10am a 11am**. Procure no presentarse **entre la 1pm y las 4pm los fines de semana**: en esas horas coinciden los grupos de autocar y los pasajeros de los cruceros, y en la escalera de la torre se forman atascos.
 
-El recinto abre a las 9:30am y cierra a las 4:30pm todos los días de la semana. Como la última entrada se permite antes del cierre, no conviene dejar la visita para última hora de la tarde. Esta norma se aplica en todas las temporadas que abarca el horario vigente.
+El recinto abre normalmente a las 9:30am y cierra a las 4:30pm de noviembre a marzo, a las 8:15pm de abril a agosto, a las 6pm en septiembre y a las 5pm en octubre. La última entrada es una hora antes del cierre, así que en invierno llegue a más tardar a las 3:30pm. El castillo permanece cerrado el 25 y el 26 de diciembre.
 
 Algunas costumbres facilitan la visita:
 

@@ -50,33 +50,18 @@ quickAnswer: >-
   light, and budget about 1.5-2 hours for the full visit.
 faq:
   - q: How do I get to One World Observatory by subway?
-    a: >-
-      Take the A, C, J, Z, 2, 3, 4, or 5 train to Fulton St, or the E train
-      directly to World Trade Center station (which surfaces at the Oculus).
-      Both leave you a short, well-signed walk from the entrance at 117 West St.
+    a: Take the A, C, J, Z, 2, 3, 4, or 5 train to Fulton St, or the E train directly to World Trade Center station (which surfaces at the Oculus). Both leave you a short, well-signed walk from the entrance at 117 West St.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 1.5 to 2 hours total, including roughly 15-20 minutes for security
-      screening, the short 'See Forever' film, and time on both observation
-      floors (100 and 102).
+    a: Budget 1.5 to 2 hours total, including roughly 15-20 minutes for security screening, the short 'See Forever' film, and time on both observation floors (100 and 102).
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      The first hour after opening or the last hour before closing tend to be
-      quietest. Sunset is the single most popular ticketed slot, so book the
-      hour just before it if you want great light without the peak crush.
+    a: The first hour after opening or the last hour before closing tend to be quietest. Last admission is at 8:15pm. Sunset is the single most popular ticketed slot, so book the hour just before it if you want great light without the peak crush.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Yes, it's strongly recommended. Timed-entry tickets are sold online and
-      walk-up availability, especially on weekends and holidays, is limited and
-      often pricier.
+    a: Yes, it's strongly recommended. Timed-entry tickets are sold online and walk-up availability, especially on weekends and holidays, is limited and often pricier.
   - q: What's nearby if I want to combine this with other sights?
-    a: >-
-      The 9/11 Memorial & Museum and the Oculus transit hub/shopping center are
-      both immediately adjacent, and Battery Park and the Statue of Liberty
-      ferry terminal are a short walk or bus ride south.
+    a: The 9/11 Memorial & Museum and the Oculus transit hub/shopping center are both immediately adjacent, and Battery Park and the Statue of Liberty ferry terminal are a short walk or bus ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-24'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -91,13 +76,13 @@ One World Trade Center stands at 117 West St in Lower Manhattan, on the site of 
 
 ## What to see and do
 
-Once you're up top, the main deck spans floors 100 to 102. Floor 102 opens with "See Forever," a short film projected across a massive screen that ends with the screen lifting away to reveal the real skyline behind it. A deliberate bit of theater that gets an audible reaction from the room every time. From there you move down to the main observation floors, where digital "City Pulse" screens let you point at any building or landmark and pull up its name and history, useful if you can't tell New Jersey's skyline from Brooklyn's.
+Once you're up top, the main deck spans floors 100 to 102. Floor 102 opens with "See Forever," a short film projected across a massive screen that ends with the screen lifting away to reveal the real skyline behind it. A deliberate bit of theater that gets an audible reaction from the room every time. From there you move down to the main observation floors, where Tour Ambassadors lead interactive "City Pulse" presentations about famous landmarks, useful if you can't tell New Jersey's skyline from Brooklyn's.
 
-Floor 100 has the widest open sightlines and the restaurants, including a sit-down dining option and a more casual grab-and-go spot, so it's worth timing a coffee or a meal to coincide with sunset if your ticket allows. Bring a phone with a wide-angle camera setting if you have one; the glass is clean and the views stretch over 40-50 miles on a clear day, taking in five states.
+Floor 100 has the widest open sightlines, and the sit-down restaurant ONE Dine is on floor 101, so it's worth timing a meal to coincide with sunset if your ticket allows. Bring a phone with a wide-angle camera setting if you have one; the glass is clean and the views stretch over 40-50 miles on a clear day, taking in five states.
 
 ## When to go
 
-Aim for either the first hour after opening or the final hour before closing. Both tend to have shorter lines and dramatically different light, with morning haze giving way to sharper visibility later in the day. Sunset is the single most popular slot, so if you want that golden-hour view over the Hudson without the densest crowds, book the hour just before it rather than the exact sunset slot.
+Aim for the first hour after opening or arrive by 7pm for a full evening visit. Last admission is at 8:15pm. Both tend to have shorter lines and dramatically different light, with morning haze giving way to sharper visibility later in the day. Sunset is the single most popular slot, so if you want that golden-hour view over the Hudson without the densest crowds, book the hour just before it rather than the exact sunset slot.
 
 Weekday mornings in fall and winter are generally the calmest stretch overall, since school groups and peak tourist season traffic (summer, holiday weeks) push volumes up considerably. Because this is one of the most-visited attractions in the city, and consistently one of the best-rated, expect security screening similar to an airport, which adds 15-20 minutes you should build into your schedule.
 

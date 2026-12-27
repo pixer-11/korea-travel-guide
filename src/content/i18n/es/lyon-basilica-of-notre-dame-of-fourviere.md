@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lyon-basilica-of-notre-dame-of-fourviere
-srcHash: '51222d854048'
+srcHash: '5333ba96ce8b'
 title: 'Basílica de Notre-Dame de Fourvière: Guía de viaje de Lyon'
 description: Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h) o al atardecer, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes.
-quickAnswer: 'Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h) o al atardecer, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes. Toma el funicular ("la Ficelle") desde la estación de metro Vieux Lyon hasta la parada Fourvière: el trayecto dura dos minutos y te ahorra una subida empinada. Calcula entre 45 y 60 minutos para el interior y la terraza, más si añades el pequeño museo arqueológico o los teatros romanos de al lado.'
+quickAnswer: 'Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h) o al atardecer, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes. Toma el funicular ("la Ficelle") desde la estación de metro Vieux Lyon hasta la parada Fourvière: el trayecto dura dos minutos y te ahorra una subida empinada. Calcula entre 45 y 60 minutos para el interior y la terraza, más si añades el pequeño museo de arte sacro o los teatros romanos de al lado.'
 faq:
   - q: ¿Cómo se llega a la Basílica de Fourvière desde el centro de Lyon?
     a: Toma el metro hasta Vieux Lyon (Línea D) y luego sube en el funicular ('la Ficelle') hasta la parada Fourvière, un trayecto de unos dos minutos. Un billete de transporte TCL estándar cubre el funicular.
   - q: ¿Es gratis entrar en la basílica?
     a: Sí, la entrada a la nave y a la cripta de la basílica es gratuita. El Musée d'Art Sacré anexo puede tener una entrada con un pequeño coste; conviene comprobar el precio actual antes de ir, ya que puede cambiar.
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
-    a: Ve justo a la apertura por la mañana o en la hora previa a la puesta de sol. El mediodía y las primeras horas de la tarde atraen el mayor tráfico de autocares turísticos, especialmente en verano.
+    a: Ve por la mañana antes de las 10h o en la hora previa a la puesta de sol. La cripta solo abre de 8:30h a 18:30h, así que si vas al atardecer en verano no podrás visitarla. El mediodía y las primeras horas de la tarde atraen el mayor tráfico de autocares turísticos, especialmente en verano.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula entre 45 y 60 minutos solo para la basílica y las vistas desde la terraza. Suma 1-2 horas más si quieres incluir el museo de arte y los teatros romanos cercanos.
   - q: ¿Qué más merece la pena ver cerca?
@@ -32,7 +32,7 @@ Se puede subir en coche, pero el aparcamiento cerca de Place de Fourvière es li
 
 ## Qué ver
 
-En el interior, mira hacia arriba: los mosaicos del techo narran el papel de la Virgen María en la historia de Francia, incluyendo un panel que conmemora a Juana de Arco. El coro y las capillas laterales están cargados de simbolismo —ángeles, santos y emblemas cívicos trabajados en casi cada superficie—, un contraste deliberado con la cripta gótica, relativamente sencilla, dedicada a San José, que resulta más serena y mucho menos ornamentada.
+Busca los seis mosaicos narrativos de las paredes laterales de la iglesia superior. Los tres de la pared sur relatan el papel de la Virgen María en la historia de Francia e incluyen un panel en homenaje a Juana de Arco. El coro y las capillas laterales están cargados de simbolismo —ángeles, santos y emblemas cívicos trabajados en casi cada superficie—, un contraste deliberado con la cripta gótica, relativamente sencilla, dedicada a San José, que resulta más serena y mucho menos ornamentada.
 
 Sal a la explanada para la verdadera recompensa: un panorama sin obstáculos sobre los tejados de Lyon, la confluencia de los ríos Ródano y Saône y, en días despejados, la silueta de los Alpes y el Mont Blanc en el horizonte. El pequeño Musée d'Art Sacré, anexo a la basílica, alberga vestimentas, relicarios y obras de arte vinculadas a la historia del lugar, y merece 20 minutos si buscas contexto más allá de la arquitectura.
 
@@ -40,7 +40,7 @@ Cuesta abajo se encuentran los teatros romanos (Théâtres Romains de Fourvière
 
 ## Cuándo ir
 
-Este es uno de los lugares más visitados de Lyon, y se nota: grupos turísticos y autocares se concentran al mediodía y a primera hora de la tarde, especialmente en verano. Llegar justo a la apertura por la mañana, o subir para captar la última luz antes del atardecer, te da una basílica notablemente más tranquila y una terraza que puedes disfrutar de verdad sin tener que pelear por un sitio en la barandilla.
+Este es uno de los lugares más visitados de Lyon, y se nota: grupos turísticos y autocares se concentran al mediodía y a primera hora de la tarde, especialmente en verano. Si llegas temprano por la mañana o subes para captar la última luz antes de la puesta de sol, encontrarás la basílica mucho más tranquila y podrás disfrutar de verdad de la terraza sin tener que pelear por un sitio en la barandilla. La basílica abre a las 7h y cierra a las 20h, salvo los domingos, cuando cierra a las 21h. La cripta tiene un horario más reducido, de 8:30h a 18:30h.
 
 Las tardes-noche son también cuando se enciende la iluminación exterior, algo que merece una visita aparte desde Vieux Lyon para contemplar las torres iluminadas desde abajo.
 

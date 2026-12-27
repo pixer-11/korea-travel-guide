@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: victoria-the-butchart-gardens
-srcHash: '585473bb96b4'
+srcHash: '514e2ab796da'
 title: 'The Butchart Gardens: guía de viaje de Victoria (4.8★)'
 description: The Butchart Gardens se encuentra en 800 Benvenuto Ave, en Brentwood Bay, en la península de Saanich, a unos 20 km al norte del centro de Victoria. Con una valoración de 4.8★ (29,782 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: The Butchart Gardens se encuentra en 800 Benvenuto Ave, en Brentwood Bay, en la península de Saanich, a unos 20 km al norte del centro de Victoria. Sus 22 hectáreas de jardines temáticos rodean una antigua cantera de piedra caliza. Si busca senderos tranquilos, venga un día laborable entre las 10am y las 11am. Los fines de semana, en cambio, conviene evitar la franja de 11am a 4pm, que suele ser la de mayor afluencia.
+quickAnswer: The Butchart Gardens se encuentra en 800 Benvenuto Ave, en Brentwood Bay, en la península de Saanich, a unos 20 km al norte del centro de Victoria. Sus 22 hectáreas de jardines temáticos rodean una antigua cantera de piedra caliza. Fuera de la temporada navideña, si quiere recorrer los senderos cuando están más tranquilos, venga un día laborable entre las 10am y las 11am. Los fines de semana, en cambio, conviene evitar la franja de 11am a 4pm, que suele ser la de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar The Butchart Gardens?
-    a: Lo más tranquilo suele ser la primera hora tras la apertura de los días laborables, entre las 10am y las 11am. Los fines de semana, la mayor afluencia se concentra normalmente de 11am a 4pm. Le conviene, por tanto, llegar justo a las 10am o elegir un día entre semana.
+    a: Fuera de la temporada navideña, el momento más tranquilo suele ser entre las 10am y las 11am de los días laborables. Los fines de semana, la mayor afluencia se concentra normalmente de 11am a 4pm. Le conviene, por tanto, llegar a la hora de apertura o elegir un día entre semana.
   - q: ¿Cómo se llega a The Butchart Gardens desde el centro de Victoria?
     a: Los jardines están en 800 Benvenuto Ave, Brentwood Bay, a unos 20 km al norte del centro. En coche se tarda aproximadamente 30 minutos y el recinto cuenta con aparcamiento propio. Desde el centro también sale la línea 75 de BC Transit, y desde el Inner Harbour parten excursiones en autocar.
   - q: ¿Cuánto tiempo hay que dedicar a The Butchart Gardens?
     a: Para recorrer el circuito completo sin prisas, calcule entre dos y tres horas. En ese tiempo podrá ver el Jardín Hundido y los jardines de rosas, japonés, italiano y mediterráneo. Si ha reservado el té de la tarde en el Dining Room, añada algo más de tiempo.
   - q: ¿Cuál es el horario actual?
-    a: Según Google, el horario es de 10am a 4:30pm todos los días. Como cambia a lo largo del año y en algunas épocas se celebran actos nocturnos, consulte la web oficial de The Butchart Gardens para conocer el calendario de este mes.
+    a: El horario de las puertas de acceso varía según la estación. Durante la mayor parte de 2027 abren a las 9am o a las 10am y cierran entre las 4pm y las 5pm. Del 1 de junio al 15 de septiembre, de miércoles a domingo, cierran a las 10pm. Hasta el 6 de enero rige el horario navideño, de 3pm a 9pm. Los jardines permanecen cerrados del 18 al 31 de enero de 2027.
   - q: ¿Cuál es la mejor época para la visita?
     a: La primavera es ideal para ver tulipanes y otras flores de bulbo. En verano lucen las rosas y los parterres están en plenitud, aunque es también la temporada con más gente. En otoño destacan los arces japoneses teñidos de rojo. El invierno es más tranquilo y el protagonismo recae en los invernaderos y las plantas de hoja perenne.
 ---
@@ -54,7 +54,9 @@ Los jardines cambian radicalmente a lo largo del año. Todas las estaciones mere
 - **Otoño**: los arces japoneses se tiñen de rojo y los senderos resultan más despejados.
 - **Invierno**: con los parterres desnudos, el protagonismo pasa al diseño del jardín, a las plantas de hoja perenne y a los invernaderos.
 
-El horario también varía según la estación. Según Google, abre de 10am a 4:30pm todos los días de la semana. Desde hace años, el calendario de los jardines incluye aperturas nocturnas y actos de temporada, así que consulte la web oficial de The Butchart Gardens para conocer la programación de este mes antes de descartar una visita más tardía.
+El horario también varía según la estación. Los horarios que figuran a continuación corresponden a las puertas de acceso. Hasta el 6 de enero de 2027, en temporada navideña, abren de 3pm a 9pm. Del 18 al 31 de enero los jardines permanecen cerrados por completo.
+
+Durante el resto de 2027, las puertas abren de 10am a 4:30pm del 7 al 17 de enero y durante todo febrero y noviembre, de 9am a 4pm en marzo y octubre, y de 9am a 5pm en abril, mayo y la segunda quincena de septiembre. Del 1 de junio al 15 de septiembre abren a las 9am y cierran a las 5pm los lunes y martes y a las 10pm de miércoles a domingo.
 
 ## Cómo llegar a Brentwood Bay
 
@@ -66,9 +68,9 @@ Desde el Inner Harbour salen además varias excursiones en autocar. Son cómodas
 
 ## Cómo adelantarse a los autocares en el Jardín Hundido
 
-Nada influye tanto en la visita como el momento elegido. La franja más tranquila suele ser la primera hora tras la apertura de los días laborables, de 10am a 11am. Si llega entonces, disfrutará del mirador y de los senderos de la cantera antes de que aparquen los autocares.
+Nada influye tanto en la visita como el momento elegido. Fuera de la temporada navideña, la franja más tranquila suele ser la de 10am a 11am de los días laborables. Si llega entonces, disfrutará del mirador y de los senderos de la cantera antes de que aparquen los autocares.
 
-Los fines de semana no hay ningún momento de calma. La mayor afluencia suele concentrarse de 11am a 4pm, es decir, casi toda la jornada. Procure no venir un sábado o un domingo por la tarde. Si el fin de semana es su única opción, preséntese en la entrada a las 10am y diríjase directamente al Jardín Hundido mientras todavía está más tranquilo.
+Los fines de semana no hay ningún momento de calma. La mayor afluencia suele concentrarse de 11am a 4pm. Procure no venir un sábado o un domingo por la tarde. Si el fin de semana es su única opción, preséntese en la entrada a la hora de apertura y diríjase directamente al Jardín Hundido mientras todavía está más tranquilo.
 
 Algunas costumbres le facilitarán la jornada:
 

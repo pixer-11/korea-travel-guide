@@ -26,22 +26,13 @@ gallery:
 place:
   id: ChIJa4qtrmdOZjURguRnUl7UqSg
   name: Cheomseongdae Observatory
-  address: '839-1 Inwang-dong, Gyeongju, Gyeongsangbuk-do, South Korea'
+  address: 839-1 Inwang-dong, Gyeongju, Gyeongsangbuk-do, South Korea
   rating: 4.5
   userRatingsTotal: 20773
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2930106534155773058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2930106534155773058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.8347306
   lng: 129.2190014
-  openingHours:
-    - 'Monday: 9:00 AM – 10:00 PM'
-    - 'Tuesday: 9:00 AM – 10:00 PM'
-    - 'Wednesday: 9:00 AM – 10:00 PM'
-    - 'Thursday: 9:00 AM – 10:00 PM'
-    - 'Friday: 9:00 AM – 10:00 PM'
-    - 'Saturday: 9:00 AM – 10:00 PM'
-    - 'Sunday: 9:00 AM – 10:00 PM'
   busyness:
     updated: 2026-09-21T00:00:00.000Z
     weekdayQuiet:
@@ -59,8 +50,8 @@ place:
       - 18
       - 19
       - 20
-      - 21
     venueId: ven_67537155376c556e52756752556a5a4f646d72747134614a496843
+  hoursOmitted: Closing time varies between summer and winter.
 tags:
   - gyeongju
   - viewpoint
@@ -98,12 +89,12 @@ faq:
       walking or short-ride distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-27'
 ---
 
 ## What you're actually looking at
 
-Cheomseongdae is a stone tower a little over nine meters tall, built from 362 stones stacked into a bottle shape that narrows toward a square opening near the top. That stone count isn't decorative: it matches the days in a lunar year, and the structure is arranged in 27 rows, said to mark the fact that Queen Seondeok, under whose reign it was built in the 7th century, was the 27th ruler of Silla.
+Cheomseongdae is a stone tower a little over nine metres tall, built from around 365 stones stacked into a bottle shape that narrows towards a square opening near the top. The stones represent the days in a year. The 27 rows are said to mark the fact that Queen Seondeok, under whose reign it was built in the 7th century, was the 27th ruler of Silla.
 
 It's one of the oldest surviving astronomical structures in East Asia. There's no staircase you can climb and no interior to enter; you view it from the surrounding lawn, walking a full loop to see how the base squares off before the cylinder rises.
 
@@ -115,7 +106,7 @@ The scale is part of the point: this was a working instrument, not a monument bu
 
 ## Getting there and timing your visit
 
-Cheomseongdae sits at 839-1 Inwang-dong, an easy walk from central Gyeongju and from the burial mounds of Tumuli Park. It's open daily from 9am to 10pm, which means it's one of the few historic sites in the city you can visit after dark.
+Cheomseongdae sits at 839-1 Inwang-dong, an easy walk from central Gyeongju and from the burial mounds of Tumuli Park. It's open daily from 9am to 10pm in summer and from 9am to 9pm in winter, making it one of the few historic sites in the city you can visit after dark.
 
 - Weekday mornings, 9am to noon, are the quietest stretch
 - On weekends, arrive right at 9am; the calm window closes fast, lasting only until about 10am
@@ -126,7 +117,7 @@ Cheomseongdae sits at 839-1 Inwang-dong, an easy walk from central Gyeongju and 
 
 The floodlit night view is Cheomseongdae's signature experience and a reason to build it into an evening walk rather than a rushed daytime stop. The stone glows pale gold against the sky, and the surrounding field, unlit itself, makes the tower the only bright thing in view.
 
-Because it's open until 10pm daily, you can pair it with dinner in town and still make it here before closing. Weekend evenings still draw crowds for the same reason, so a weekday night visit gets you closer to having the field to yourself.
+If you're pairing it with dinner in town, leave time to get here before closing at 10pm in summer or 9pm in winter. Weekend evenings still draw crowds for the same reason, so a weekday night visit gets you closer to having the field to yourself.
 
 ## Combining it with the rest of Wolseong
 
@@ -134,7 +125,7 @@ Cheomseongdae is rarely visited alone. It sits within walking distance of Gyeong
 
 - Tumuli Park (Daereungwon), with its grass-covered royal tombs, is a short walk away
 - Donggung Palace and Wolji Pond, especially striking lit up at night, sit further along the same corridor
-- Gyeongju National Museum is within reasonable walking or a short ride
+- Gyeongju National Museum is within reasonable walking distance or a short ride away
 
 Most visitors string these together into a single afternoon-into-evening loop, ending at the pond after dark.
 

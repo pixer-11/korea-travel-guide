@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tokyo-tokyo-tower
-srcHash: '3f4ed31a1a71'
+srcHash: 'debf256b4019'
 title: 'Torre de Tokio: Guía de viaje'
 description: La Torre de Tokio, en el distrito de Shibakoen (Minato City), se disfruta mejor en una tarde despejada, para ver cómo el atardecer se funde con el perfil nocturno de la ciudad desde el Main Deck (150 m) o desde el más caro Top Deck (250 m).
-quickAnswer: La Torre de Tokio, en el distrito de Shibakoen (Minato City), se disfruta mejor en una tarde despejada, para ver cómo el atardecer se funde con el perfil nocturno de la ciudad desde el Main Deck (150 m) o desde el más caro Top Deck (250 m). Reserva entre 60 y 90 minutos, camina de 10 a 15 minutos desde las estaciones de Akabanebashi u Onarimon, y compra las entradas al Top Deck online con antelación para evitar la fila. Más que por la eficiencia, vale la pena por la silueta inspirada en la Torre Eiffel y por el encanto retro y sin pretensiones que la distingue de la más moderna Tokyo Skytree.
+quickAnswer: La Torre de Tokio, en el distrito de Shibakoen (Minato City), se disfruta mejor en una tarde despejada, para ver cómo el atardecer se funde con el perfil nocturno de la ciudad desde el Main Deck (150 m) o desde el más caro Top Deck (250 m). Reserva entre 60 y 90 minutos para la visita, calcula unos 5 minutos a pie desde la estación de Akabanebashi o entre 6 y 8 minutos desde la de Onarimon y compra las entradas al Top Deck online con antelación para evitar parte de la fila. Más que por la eficiencia, vale la pena por la silueta inspirada en la Torre Eiffel y por el encanto retro y sin pretensiones que la distingue de la más moderna Tokyo Skytree.
 faq:
   - q: ¿Cómo llego a la Torre de Tokio en tren?
     a: Toma la línea Toei Oedo hasta la estación Akabanebashi y camina unos 5 minutos, o usa Onarimon/Kamiyacho en las líneas Toei Mita/Hibiya, a unos 6-8 minutos a pie.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Es mejor visitar la Torre de Tokio o el Tokyo Skytree?
     a: La Torre de Tokio es más céntrica, más antigua y más económica, con un encanto retro y fácil de combinar con el Templo Zojoji; el Skytree es más alto y moderno, con vistas panorámicas más alejadas del centro de la ciudad. Muchos visitantes eligen uno según lo que mejor encaje en su itinerario, en lugar de visitar ambos.
   - q: ¿Cuál es la mejor hora del día y época del año para ir?
-    a: La última hora de la tarde hacia el anochecer, para ver la transición de la luz del día a la iluminación nocturna, y el invierno, por ser la época con más probabilidades de ver el Monte Fuji gracias al aire más despejado y seco.
+    a: La última hora de la tarde hacia el anochecer, para ver la transición de la luz del día a la iluminación nocturna, y el invierno, por ser la época con más probabilidades de ver el Monte Fuji gracias al aire más despejado y seco. El último acceso al Top Deck es a las 22:15 y al Main Deck a las 22:30.
   - q: ¿Debería comprar las entradas con antelación?
     a: Sí, especialmente para el Top Deck, que utiliza entradas con horario fijo vendidas online y que permiten evitar parte de la fila de acceso directo; consulta el sitio web oficial de la Torre de Tokio para conocer los precios y horarios.
 ---
@@ -34,7 +34,7 @@ La estación Shiba-koen (línea Toei Mita) también es una buena opción y te de
 
 La torre cuenta con dos niveles de observación. El Main Deck, a 150 metros, es la experiencia estándar: paneles de piso de cristal para una vista hacia abajo que provoca un ligero vértigo, zonas de cafetería y tiendas de regalos que venden todo tipo de artículos con forma de torre. El Top Deck, que supera los 150 metros y alcanza cerca de 250 metros, requiere una entrada aparte y más cara, e incluye una breve experiencia guiada/digital antes de llegar a la plataforma, con vistas amplias hacia la Bahía de Tokio, Roppongi y, en días despejados, el Monte Fuji al suroeste.
 
-Reserva entre 60 y 90 minutos en total; más si te quedas a hacer fotos durante la hora dorada. En la base, FootTown alberga restaurantes, un pequeño acuario y atracciones rotativas de colaboración con personajes (One Piece y otras franquicias de anime han tenido presencia aquí durante años), buenas opciones si viajas con niños o si esperas a que pase la lluvia.
+Reserva entre 60 y 90 minutos en total; más si te quedas a hacer fotos durante la hora dorada. En la base, FootTown alberga restaurantes y atracciones temporales que van cambiando, fruto de colaboraciones con personajes de One Piece y otras series de anime, entre otros. Son buenas opciones si viajas con niños o si esperas a que pase la lluvia.
 
 ## Cuándo ir
 
@@ -46,6 +46,6 @@ Las mañanas de días laborables, justo a la apertura, son las más tranquilas s
 
 El Templo Zojoji, un importante templo budista de la escuela Jodo-shu con una impresionante puerta principal (el Sanmon, una de las estructuras de madera más antiguas de Tokio), se encuentra justo al lado de la torre y es una parada natural para combinar, especialmente para la clásica foto de la pagoda del templo enmarcada por la torre. El propio Shiba Park ofrece senderos para caminar y un contraste más tranquilo y verde frente a las multitudes de la torre.
 
-En cuanto a las entradas, vale la pena comprar el acceso al Top Deck online con antelación: incluye un horario de entrada asignado y permite evitar buena parte de la fila que se forma para las entradas al Main Deck sin reserva. Los precios y horarios cambian periódicamente, así que confirma las tarifas actuales en el sitio oficial antes de tu viaje en lugar de guiarte por guías antiguas.
+En cuanto a las entradas, vale la pena comprar el acceso al Top Deck online con antelación: incluye un horario de entrada asignado y permite evitar buena parte de la fila que se forma para las entradas al Main Deck sin reserva. Ambas plataformas abren a las 9:00. El Main Deck cierra a las 23:00, con último acceso a las 22:30, y el Top Deck cierra a las 22:45, con último acceso a las 22:15.
 
 Si te preocupa el presupuesto, ten en cuenta que el Main Deck por sí solo es considerablemente más barato y ofrece igualmente una excelente vista panorámica del centro de Tokio.

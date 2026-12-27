@@ -62,39 +62,21 @@ place:
 tags:
   - bologna
   - historic site
-quickAnswer: >-
-  Basilica di San Petronio sits on Piazza Maggiore in central Bologna, open
-  daily 10am–6pm. It's Bologna's most visited church, so plan around the crowds:
-  weekday and weekend afternoons between 2pm and 3pm are the calmest window,
-  while weekends stay busy 10am to 6pm. Entry to the main nave is free; budget
-  30–45 minutes, more if you pay the small extra fee for the chapels or the
-  terraces.
+quickAnswer: Basilica di San Petronio sits on Piazza Maggiore in central Bologna, open daily 10am–6pm. It's Bologna's most visited church, so plan around the crowds. The calmest hour is 2pm to 3pm every day, and weekends are busy the rest of the day. Entry to the main nave is free. Budget 30–45 minutes, more if you visit the three separately ticketed chapels.
 faq:
   - q: Is entry to Basilica di San Petronio free?
-    a: >-
-      Yes, the main nave and 22 side chapels are free. There's a small separate
-      fee only if you want closer chapel access or to go up to the rooftop
-      terraces.
+    a: Yes, entry to the main nave is free. The Bolognini, San Sebastiano and San Vincenzo Ferrer chapels are on a separate ticketed route.
   - q: What are the opening hours?
-    a: >-
-      Daily, 10am to 6pm, with no variation by day of the week. Confirm current
-      hours before visiting, as churches occasionally close for services or
-      events.
+    a: Daily from 10am to 6pm, with last admission at 5:50pm. The ticketed chapels open daily from 10am to 5:30pm, with last admission at 5:15pm. Confirm current hours before visiting, as churches occasionally close for services or events.
   - q: When is the quietest time to visit?
-    a: >-
-      Both weekdays and weekends see the calmest window between 2pm and 3pm.
-      Weekends stay busy the rest of the day, 10am to 6pm.
+    a: Both weekdays and weekends see the calmest window between 2pm and 3pm. Weekends stay busy the rest of the day, 10am to 6pm.
   - q: How long should I plan to spend there?
-    a: >-
-      About 30–45 minutes for the nave and chapels. Add another 20–30 minutes if
-      you're visiting the rooftop terraces or the Meridian Line sundial closely.
+    a: Allow 30–45 minutes for the nave and extra time if you visit the three ticketed chapels. Add another 20–30 minutes if you're looking closely at the Meridian Line sundial.
   - q: What's nearby?
-    a: >-
-      The basilica faces Piazza Maggiore. Palazzo d'Accursio and the Fountain of
-      Neptune are both within a two-minute walk, easy to see in the same stop.
+    a: The basilica faces Piazza Maggiore. Palazzo d'Accursio and the Fountain of Neptune are both within a two-minute walk, easy to see in the same stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-27'
 ---
 ## What you're looking at
 
@@ -108,23 +90,24 @@ Each of the 22 chapels was funded by a different Bologna guild or noble family, 
 
 Down the centre of the floor runs the Meridian Line, a long sundial once used to calibrate clocks across the city and still functional on sunny days.
 
-- Main nave and chapels: free entry
-- Small fee for closer chapel access and the rooftop terraces
-- Terraces offer an elevated view over Piazza Maggiore's rooftops
+- Entry to the main nave is free
+- The Bolognini, San Sebastiano and San Vincenzo Ferrer chapels require a separate ticket
+- Groups of 15 or more must book the chapel route in advance
+- The panoramic terrace has closed permanently
 
 ## When to go
 
-Open every day, 10am to 6pm, no exceptions by day of week. It's consistently one of Bologna's most-visited sights, so the nave fills fast on weekends.
+Open every day from 10am to 6pm, with last admission at 5:50pm. The ticketed chapels close at 5:30pm, with last admission at 5:15pm. It's consistently one of Bologna's most-visited sights, so the nave fills fast on weekends.
 
 - Quietest: 2pm–3pm, both weekdays and weekends
 - Busiest: weekends, outside that 2pm–3pm window
 - Best plan: arrive right at 10am opening, or return in the 2pm lull
 
-Give the interior 30 minutes minimum; add 20–30 more if you're doing the terraces or a slow lap of the chapels.
+Give the interior 30 minutes minimum and add 20–30 more if you're doing a slow lap of the chapels.
 
 ## Moving through like it's still a working church
 
-This is an active parish church, not a museum, so treat it that way. Shoulders and knees covered, hats off, voices low, and no eating inside.
+This is an active parish church, not a museum, so treat it that way. Shoulders and knees covered, hats off, voices low, and no eating inside. You can't enter with suitcases or other luggage.
 
 - Photography is generally allowed without flash in the nave; some chapels restrict it
 - Mass times take priority over sightseeing; sightseeing pauses during services

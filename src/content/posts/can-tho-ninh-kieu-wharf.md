@@ -88,7 +88,7 @@ faq:
       weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -100,7 +100,7 @@ You come here for the water, not for any single monument. The Mekong Delta's big
 
 The wharf sits right in central Ninh Kieu district, at 106 Đường Hai Bà Trưng, an easy walk from most hotels in town. If you're staying anywhere near Hai Ba Trung or Chau Van Liem streets, you can be there in ten minutes on foot.
 
-From farther out, a Grab taxi or motorbike-taxi is cheap and simple, just tell the driver "bến Ninh Kiều." Can Tho's airport is about 10km away, so most visitors arrive by road from Ho Chi Minh City, roughly a 3-4 hour drive or a short flight.
+From farther out, a Grab taxi or motorbike-taxi is cheap and simple, just tell the driver "bến Ninh Kiều." Can Tho's airport is about 10km away. From Ho Chi Minh City, it's roughly a three to four hour drive or a short flight.
 
 ## What to see and do
 
@@ -117,7 +117,7 @@ The real draw for most travelers is booking a boat here to see the floating mark
 
 Early morning, around 6-8am, gives you soft light on the water and a fraction of the crowd. The air is cooler too, which matters in Can Tho's humidity.
 
-Weekend evenings are the opposite experience. Foot traffic peaks in the evening, roughly 6pm to 9pm, on Saturdays and Sundays, when the whole promenade fills with families, food carts, and strolling couples. It's lively, but if you want breathing room, avoid that window.
+Weekend evenings are the opposite experience. Foot traffic peaks in the evening, roughly 5pm to 11pm, on Saturdays and Sundays, when the whole promenade fills with families, food carts, and strolling couples. It's lively, but if you want breathing room, avoid that window.
 
 Because the wharf is open 24 hours every day, there's no wrong time to show up, just a busier and a quieter one.
 

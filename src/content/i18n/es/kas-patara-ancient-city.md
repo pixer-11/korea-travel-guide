@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kas-patara-ancient-city
-srcHash: '11d1de88ab71'
+srcHash: '05cb10d454f5'
 title: 'Ciudad Antigua de Patara: guía de viaje de Kaş (4,6★)'
 description: 'Entre Kalkan y Kaş, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. 4,6★ (7.873 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Entre Kalkan y Kaş, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. Resérvale medio día: dos o tres horas para las ruinas y luego tiempo para nadar. Lo mejor es llegar a primera hora de la mañana, ya que el sitio abre a las 8:00 y se mantiene más tranquilo durante la mañana que en la franja de mayor afluencia de los fines de semana, entre las 12:00 y las 18:00.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle a Patara?
     a: Calcula entre dos y tres horas solo para las ruinas. Si además vas a la playa, resérvate medio día en total.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Tanto entre semana como los fines de semana, las horas más tranquilas se dan dentro de la franja de 8:00 a 23:00; el pico de afluencia se concentra específicamente entre las 12:00 y las 18:00 los fines de semana, así que lo mejor es llegar cerca de la apertura.
+    a: A primera hora de la mañana, cualquier día de la semana. Los fines de semana, la mayor afluencia se concentra entre las 12:00 y las 18:00, así que lo mejor es que llegues cerca de la hora de apertura, a las 8:00.
   - q: ¿Cómo se puede llegar a Patara sin coche?
     a: En temporada circulan dolmuş (minibuses compartidos) desde Kalkan y desde Kaş hasta el desvío de Patara, y también se puede tomar un taxi para un trayecto corto desde cualquiera de los dos pueblos.
   - q: ¿Se pueden visitar las ruinas y la playa en la misma salida?

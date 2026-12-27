@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: istanbul-istanbul-archaeological-museums
-srcHash: 'fbfb8b21917c'
+srcHash: '4faca3b5df60'
 title: 'Museos Arqueológicos de Estambul: Guía de Viaje (4.6★)'
-description: 'Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 21:00. 4.6★ (22.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 21:00. Los fines de semana se llenan entre las 12:00 y las 18:00, así que conviene ir un día de semana por la mañana o al final de la tarde. Reserva entre dos y tres horas para recorrer los tres edificios y las salas de sarcófagos, en especial el Sarcófago de Alejandro.
+description: 'Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 18:30. 4.6★ (22.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 18:30. Los fines de semana se llenan entre las 12:00 y las 18:00, así que conviene ir un día de semana por la mañana. La taquilla cierra a las 17:30. Reserva entre dos y tres horas para recorrer los tres edificios y las salas de sarcófagos, en especial el Sarcófago de Alejandro.
 faq:
   - q: ¿Cómo se llega a los Museos Arqueológicos de Estambul?
     a: Se encuentran en Cankurtaran, Fatih, justo dentro de los jardines exteriores bajo el Palacio de Topkapı. La parada de tranvía más cercana es Gülhane, en la línea T1, a unos 5-10 minutos caminando por el Parque Gülhane.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre dos y tres horas alcanzan para ver el edificio principal, el Pabellón de las Baldosas y el Museo del Oriente Antiguo. Si el tiempo es limitado, conviene priorizar la sala del Sarcófago de Alejandro en el edificio principal.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: El museo está más tranquilo los días de semana y a primera hora de la mañana o al final de la tarde; los fines de semana entre las 12:00 y las 18:00 registran la mayor afluencia, así que conviene evitar esa franja si es posible.
+    a: Las mañanas de los días de semana son las más tranquilas. La mayor afluencia se registra los fines de semana entre las 12:00 y las 18:00, así que evita esa franja si puedes.
   - q: ¿Vale la pena combinarlo con el Palacio de Topkapı?
     a: Sí, están separados por pocos minutos y se combinan de forma natural en un recorrido de medio día junto con el Parque Gülhane. Muchos visitantes hacen primero el palacio y luego los museos, como una continuación más tranquila.
   - q: ¿Es necesario comprar las entradas con anticipación?
@@ -60,4 +60,4 @@ Aquí no hay código de vestimenta, a diferencia de las mezquitas cercanas, así
 
 Cruza igualmente. Está incluido en la misma entrada y es uno de los puntos más destacados, no un simple añadido.
 
-El museo permanece abierto hasta las 21:00 todos los días, un horario más amplio que el de la mayoría de los museos de Estambul y que conviene aprovechar. Una visita por la tarde, una vez que se han ido los autobuses de turistas de Topkapı, permite disfrutar la sala del sarcófago casi en soledad, con una luz más suave entrando por los grandes ventanales.
+Todos los días de la semana, la taquilla cierra a las 17:30 y el museo a las 18:30. Como la visita lleva entre dos y tres horas, llega a media tarde a más tardar. Si quieres tener la sala de los sarcófagos casi para ti solo, lo mejor es ir un día de semana por la mañana.

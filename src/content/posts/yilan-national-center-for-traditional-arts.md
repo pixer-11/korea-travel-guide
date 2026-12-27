@@ -1,6 +1,6 @@
 ---
 title: 'National Center for Traditional Arts: Yilan Travel Guide'
-description: The National Center for Traditional Arts sits on the Dongshan River in Wujie Township, just outside Yilan City, open daily 9am–6pm. 4.4★ (40,226 reviews). What visitors say, hours, and tips.
+description: The National Center for Traditional Arts sits on the Dongshan River in Wujie Township, just outside Yilan City, and opens from 9am to 6pm every day except Lunar New Year's Eve. 4.4★ (40,226 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Yilan
 category: hidden-gem
@@ -59,21 +59,21 @@ place:
 tags:
   - yilan
   - local market
-quickAnswer: The National Center for Traditional Arts sits on the Dongshan River in Wujie Township, just outside Yilan City, open daily 9am–6pm. It's a sprawling cultural village of Qing- and Japanese-era-style streets, craft workshops, puppet and glove-puppet theatres, and riverside food stalls. Plan on three to four hours. Weekdays are calmest all day; weekends between 10am and 5pm draw the biggest crowds, so arrive right at opening if you're visiting Saturday or Sunday.
+quickAnswer: The National Center for Traditional Arts sits on the Dongshan River in Wujie Township, just outside Yilan City, and opens from 9am to 6pm every day except Lunar New Year's Eve. It's a sprawling cultural village of Qing- and Japanese-era-style streets, craft workshops, puppet and glove-puppet theatres, and riverside food stalls. Plan on three to four hours. Weekdays are calmest all day; weekends between 10am and 5pm draw the biggest crowds, so arrive right at opening if you're visiting Saturday or Sunday.
 faq:
   - q: How long should I spend at the National Center for Traditional Arts?
     a: Plan on three to four hours to see the craft lanes, catch a puppet or opera performance, and walk the riverside promenade. A half day lets you linger in workshops.
   - q: What's the quietest time to visit?
     a: Weekdays are calm throughout the full 9am–6pm opening hours. If you can only go on a weekend, arrive right at 9am to beat the 10am–5pm rush.
   - q: How do I get there without a car?
-    a: Taxi from Yilan Train Station takes about 15 minutes. Seasonal shuttle buses also run from Yilan or Luodong station on weekends and holidays. Confirm current schedules before you go.
+    a: A taxi from Yilan Train Station takes about 15 minutes. Seasonal shuttle buses also run from Yilan or Luodong station on weekends and holidays. Confirm current schedules before you go.
   - q: Is there an entrance fee?
     a: Admission and any special exhibit pricing can change, so check the official site or ask locally before your visit rather than assuming a fixed rate.
   - q: What should I eat there?
     a: Look for Yilan-style scallion pancakes and glutinous rice sweets from the stalls along the main craft lane — both are regional specialties worth trying on site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -94,14 +94,14 @@ Inside, the village splits into themed lanes: Wenchang Street for crafts, a wate
 - **Heping Bridge**, the arched footbridge over the Dongshan River, best for a wide photo of the whole complex.
 - **Formosa Puppet Art Museum area**, glove-puppet (budaixi) demonstrations, a Taiwanese art form with centuries of history.
 - **Craft workshops**, indigo dyeing, paper umbrella painting, and traditional pastry-making, most with hands-on stations.
-- **Xiqu Center / outdoor theatres**, scheduled Taiwanese opera and puppet shows throughout the day.
+- **Chiang Wei-Shui Theater Hall and the outdoor theatres**, with scheduled Taiwanese opera and puppet shows throughout the day.
 - **Snack stalls**. Look for regional Yilan snacks along the lanes if you want a quick bite between workshops.
 
 Give yourself three to four hours minimum. If you want to catch a full performance schedule or linger in the workshops, a half day is more realistic.
 
 ## When to go
 
-The center is open every day, 9am to 6pm, with no weekday variation. That daily consistency makes planning easy, but timing within the day still matters a lot here.
+The center opens every day except Lunar New Year's Eve, from 9am to 6pm. On Mondays the Exhibition Hall opens only at noon and the Chiang Wei-Shui Theater Hall at 1:30pm, so another day gives you more to see. Timing within the day matters a lot here too.
 
 Weekends between 10am and 5pm are the busiest stretch, with tour groups and family crowds filling the main lanes. Weekday visits stay calm across the entire 9am–6pm window, so if your schedule allows a Tuesday or Wednesday, take it.
 
@@ -114,8 +114,8 @@ This is one of Taiwan's most-visited cultural sites, so the smart move is beatin
 - **Arrive at 9am**, especially on weekends. The first hour before tour buses arrive is the closest you'll get to empty lanes.
 - **Weekdays are calm all day**, not just in the morning, if your trip dates are flexible.
 - **Pay by mobile or card** at most craft stalls and larger shops; smaller food vendors may prefer cash, so carry some in Taiwan dollars.
-- **Check the daily performance board** near the entrance when you arrive, puppet and opera show times shift, and locals plan their loop around them rather than the other way around.
+- **Check the daily performance board** near the entrance when you arrive. Puppet and opera show times shift, and locals plan their loop around them.
 - **Skip the main lane at midday on weekends** and cut through the riverside promenade instead; it's the same route with far less foot traffic.
-- The common tourist mistake is treating this as a quick one-hour photo stop. The workshops and performances are the actual substance, rushing through misses most of what makes it worthwhile.
+- The common tourist mistake is treating this as a quick one-hour photo stop. The workshops and performances are the main draw, so rushing through means missing most of what makes the visit worthwhile.
 
 Wear shoes you don't mind getting a little dusty; the lanes are brick and gravel, and the site is large enough that you'll cover real ground between the river paths and the craft streets.

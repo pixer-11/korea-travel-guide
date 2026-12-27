@@ -1,6 +1,6 @@
 ---
 title: 'Jinjuseong Fortress: Jinju Travel Guide (4.5★)'
-description: Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily 9am–6pm, home to the Gyeongnam National University museum, Chokseongnu pavilion, and views over the Namgang River. 4.5★ (4,185 reviews). What visitors say, hours, and tips.
+description: Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily 9am–6pm, home to Jinju National Museum, Chokseongnu pavilion, and views over the Namgang River. 4.5★ (4,185 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jinju
 category: hidden-gem
@@ -57,13 +57,7 @@ place:
 tags:
   - jinju
   - hidden gem
-quickAnswer: >-
-  Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily
-  9am–6pm, home to the Gyeongnam National University museum, Chokseongnu
-  pavilion, and views over the Namgang River. Budget 1.5–2 hours, wear good
-  shoes for the wall-top walk, and if you're coming on a weekend, arrive right
-  at 9am — foot traffic climbs fast after 11am. On weekdays the whole 9am–6pm
-  stretch stays comfortably quiet.
+quickAnswer: Jinjuseong Fortress is Jinju's riverside stone-walled castle, open daily 9am–6pm, home to Jinju National Museum, Chokseongnu pavilion, and views over the Namgang River. Budget 1.5–2 hours, wear good shoes for the wall-top walk, and if you're coming on a weekend, arrive right at 9am — foot traffic climbs fast after 11am. On weekdays the whole 9am–6pm stretch stays comfortably quiet.
 faq:
   - q: How long should I spend at Jinjuseong Fortress?
     a: >-
@@ -89,17 +83,17 @@ faq:
       card; check the current price locally since it can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-27'
 ---
-You come up from the riverside path and the first thing you see is stone, grey, weathered, stacked in long curving courses that follow the natural bend of the Namgang River rather than fighting it. That's the tell that this wall is old and rebuilt many times: 1,760 meters of it, tracing the original medieval perimeter, with the modern city humming on one side and the slow green water on the other.
+You come up from the riverside path and the first thing you see is stone, grey, weathered, stacked in long curving courses that follow the natural bend of the Namgang River rather than fighting it. That's the tell that this wall is old and has been rebuilt many times. All 1,760 meters trace the original medieval perimeter, with the modern city humming on one side and the slow green water on the other.
 
 Locals just call it Jinjuseong, "seong" simply meaning fortress, and it doesn't need a foreign name to feel monumental.
 
 ## Why go
 
-This isn't a reconstructed film-set castle with a single keep and a gift shop. Jinjuseong is a walkable historical district: stone ramparts you climb onto and walk along, several restored pavilions, shaded lawns where families spread out mats, and the Gyeongnam National University-run museum that lays out the fortress's role in the brutal 16th-century Imjin War sieges against Japanese forces.
+This isn't a reconstructed film-set castle with a single keep and a gift shop. Jinjuseong is a walkable historical district: stone ramparts you climb onto and walk along, several restored pavilions, shaded lawns where families spread out mats, and Jinju National Museum, which lays out the fortress's role in the brutal 16th-century Imjin War sieges against Japanese forces.
 
-The pavilion Chokseongnu, perched on a rock outcrop directly above the river, is the visual anchor, its wooden eaves framed against the water below are the image most people carry out with them. There's also a shrine and monument to Nongae, the gisaeng who, according to well-known local history, leapt into the river with an enemy general to keep him from escaping after the city fell in 1593.
+The pavilion Chokseongnu, perched on a rock outcrop directly above the river, is the visual anchor. Its wooden eaves framed against the water below are the image most people carry out with them. There's also a shrine and monument to Nongae, the gisaeng who, according to well-known local history, leapt into the river with an enemy general to keep him from escaping after the city fell in 1593.
 
 Whether or not you know the story going in, the plaque and the small pavilion marking the spot make it stick.
 
@@ -113,14 +107,14 @@ There's no subway system in Jinju, so local buses or a taxi are your practical o
 
 Give yourself 1.5 to 2 hours, more if you want to sit by the river or read every museum panel. Walk the wall itself first. It's the spine of the whole visit and gives you sweeping views down onto the water and across to the modern skyline. Chokseongnu pavilion is worth lingering at rather than photographing and moving on; it's where the fortress's identity as both a military site and a place of grief and memory comes together.
 
-The Gyeongnam National University Museum inside the grounds houses artifacts from the sieges and is a good, air-conditioned pause if you're visiting in summer heat. Come the Jinju Namgang Yudeung (Lantern) Festival, typically held in autumn, the fortress grounds and the river below fill with floating paper lanterns, a completely different atmosphere from a quiet weekday walk, and worth timing your trip around if festivals interest you.
+Jinju National Museum, inside the grounds, covers the Imjin War and is a good, air-conditioned pause if you're visiting in summer heat. It's closed on Mondays. Come the Jinju Namgang Yudeung (Lantern) Festival, typically held in autumn, the fortress grounds and the river below fill with floating paper lanterns, a completely different atmosphere from a quiet weekday walk, and worth timing your trip around if festivals interest you.
 
 ## When to go
 
-The fortress keeps the same hours every day of the week, so there's no day to avoid on account of closures. Weekdays are quiet across the entire opening window. You can turn up anytime between 9 and 6 and expect breathing room. Weekends are a different story: the calm window is early, 9am to 10am, before the crowd data shows things picking up sharply from 11am through closing. If a weekend visit is your only option, get there at opening.
+The fortress keeps the same hours every day of the week, but the museum inside closes on Mondays. Weekdays are quiet across the entire opening window. You can turn up anytime between 9 and 6 and expect breathing room. Weekends are a different story: the calm window is early, 9am to 10am, before the crowd data shows things picking up sharply from 11am through closing. If a weekend visit is your only option, get there at opening.
 
 ## How to visit like a local
 
-This is a well-known, well-visited site in Jinju, not an undiscovered corner, so the useful local skill here is timing rather than secrecy. Go early (9am on any day, or before 10am specifically if it's a weekend), and you'll have the wall-top paths and Chokseongnu's viewpoint largely to yourself before tour groups and families arrive. Entry to Korean historical sites like this is typically a modest admission fee, paid in cash or by card at a small ticket booth near the main gate; confirm the current price on arrival since these do get periodically adjusted.
+This is a well-known, well-visited site in Jinju, not an undiscovered corner, so the useful local skill here is timing rather than secrecy. Go early (9am on any day, or before 10am specifically if it's a weekend), and you'll have the wall-top paths and Chokseongnu's viewpoint largely to yourself before tour groups and families arrive. Korean historical sites like this typically charge a modest admission fee, payable in cash or by card at a small ticket booth near the main gate. Confirm the current fee on arrival as it can change.
 
 Wear shoes with grip. The stone steps up onto the ramparts are uneven and can be slick after rain. The mistake most visitors make is treating this as a 20-minute photo stop; the site rewards a slower loop that includes the museum and the Nongae shrine, not just the postcard view from the pavilion. Combine it with a walk along the riverside park just outside the walls, where locals jog and cycle in the evening, for a fuller sense of how the fortress sits inside the living city rather than apart from it.

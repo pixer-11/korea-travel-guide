@@ -1,21 +1,21 @@
 ---
 lang: zh
 slug: dempsey-hill-singapore-botanic-gardens
-srcHash: '0c6b22508045'
+srcHash: 'ff498b1dbae1'
 title: 新加坡植物园：登布西山（Dempsey Hill）旅行指南（4.7★）
 description: 新加坡植物园是位于登布西山（Dempsey Hill）边缘的免费联合国教科文组织世界遗产公园，占地82公顷，每日凌晨5点至午夜开放。4.7★（47,023条评价）。看看游客怎么说，以及开放时间和实用贴士。
-quickAnswer: 新加坡植物园是位于登布西山（Dempsey Hill）边缘的免费联合国教科文组织世界遗产公园，占地82公顷，每日凌晨5点至午夜开放。建议早点前往——周末最好在早上9点前——以避开人群，然后从国家胡姬花园（National Orchid Garden）出发，环绕到天鹅湖（Swan Lake）一带游览。行程建议预留两到三小时，如果之后想在登普西悠闲享用早午餐，时间可以再宽裕一些。
+quickAnswer: 新加坡植物园是位于登布西山（Dempsey Hill）边缘的免费联合国教科文组织世界遗产公园，占地82公顷，每日凌晨5点至午夜开放。建议早点前往，避开人群，等国家胡姬花园（National Orchid Garden）早上8点30分一开园就从这里开始游览，再往天鹅湖（Swan Lake）方向绕行一圈。行程建议预留两到三小时，如果之后想在登普西悠闲享用早午餐，时间可以再宽裕一些。
 faq:
   - q: 游览植物园应该预留多长时间？
     a: 以轻松的节奏游览主要草坪、天鹅湖（Swan Lake）和国家胡姬花园（National Orchid Garden），两到三小时足够。植物爱好者常常会花上大半天时间。
   - q: 什么时候游客最少？
     a: 工作日和周末在早上7点到8点和晚上9点到11点之间都最为平静；周末上午9点到晚上8点是人流高峰期，建议尽量避开。
   - q: 如何乘坐公共交通前往？
-    a: 乘坐地铁环线（Circle Line）到植物园站（Botanic Gardens station），从B出口（Exit B）出站，即可直达丹戎巴葛门（Tanglin Gate）入口。
+    a: 去东陵门（Tanglin Gate），乘坐地铁汤申–东海岸线（Thomson–East Coast Line）到纳皮尔站（Napier station）；去武吉知马（Bukit Timah）一端，则乘坐地铁环线（Circle Line）到植物园站（Botanic Gardens station）。
   - q: 入场是免费的吗？
     a: 是的，主园区每日凌晨5点至午夜均可免费入场。只有园内的国家胡姬花园（National Orchid Garden）需要收取门票费用——出发前请查询最新票价。
   - q: 游玩之后附近有哪里可以吃饭？
-    a: 登布西山（Dempsey Hill）距离纳森门（Nassim Gate）或丹戎巴葛门（Tanglin Gate）步行5-10分钟，聚集着不少中高档餐厅，多设在改造后的殖民时期建筑内。
+    a: 登布西山（Dempsey Hill）距离纳森门（Nassim Gate）或东陵门（Tanglin Gate）步行5-10分钟，聚集着不少中高档餐厅，多设在改造后的殖民时期建筑内。
 ---
 
 ## 为什么值得一去
@@ -24,21 +24,21 @@ faq:
 
 ## 你会看到什么
 
-从国家胡姬花园（National Orchid Garden）开始游览——这是免费公园内一个需要另外购票的区域，各种颜色艳丽得不可思议的杂交兰花沿着棚架攀爬，头顶是一片绿荫。从这里沿小径向下，便可抵达天鹅湖（Swan Lake），这是新加坡最古老的人工湖，湖面上真的有天鹅悠游巡弋。
+国家胡姬花园（National Orchid Garden）是免费公园内需要另外购票的区域，早上8点30分开园，最晚入场时间为下午6点。一片绿荫下，各种颜色艳丽得不可思议的杂交兰花沿着园内的棚架向上攀爬。从这里沿小径向下，便可抵达天鹅湖（Swan Lake），这是新加坡最古老的人工湖，湖面上真的有天鹅悠游巡弋。
 
 值得留意的还有：
 - 日晷花园（Sundial Garden）的开阔草坪，是歇脚的好地方
 - 音乐花园（Music Garden）附近的香灰莉树（Tembusu tree）。它那根低矮、盘根错节的树枝是很受欢迎的拍照点
-- 音乐亭（Bandstand），一座建在小山丘上的维多利亚时期凉亭
+- 音乐亭（Bandstand），一座1930年建在小山丘上的凉亭
 - 姜花园（Ginger Garden），种满了赫蕉和火炬姜
 
 园内的雕塑作品并非集中展示，而是零星散布各处——你可能会在小径上毫无预兆地撞见一尊正迈步前行的铜像。
 
 ## 交通方式
 
-植物园紧邻登布西山（Dempsey Hill），因此很适合把两处安排在同一次出行中。乘坐地铁环线（Circle Line）到植物园站（Botanic Gardens MRT station），从B出口（Exit B）出站，几乎能直接抵达丹戎巴葛门（Tanglin Gate）入口。
+植物园紧邻登布西山（Dempsey Hill），因此很适合把两处安排在同一次出行中。去东陵门（Tanglin Gate），乘坐地铁汤申–东海岸线（Thomson–East Coast Line）到纳皮尔站（Napier MRT station）。地铁环线（Circle Line）的植物园站（Botanic Gardens MRT station）位于植物园靠近武吉知马（Bukit Timah）的一端。
 
-如果你是从登布西山（Dempsey Hill）出发，沿纳皮尔路（Napier Road）步行约10分钟即可到达纳森门（Nassim Gate）或丹戎巴葛门（Tanglin Gate），路程平坦好走。植物园设有多个入口——丹戎巴葛门（Tanglin）、纳森门（Nassim）、武吉知马门（Bukit Timah）、克鲁尼门（Cluny）——建议提前确认哪个入口离你的目的地最近。
+如果你是从登布西山（Dempsey Hill）出发，沿纳皮尔路（Napier Road）步行约10分钟即可到达纳森门（Nassim Gate）或东陵门（Tanglin Gate），路程平坦好走。植物园设有多个入口——东陵门（Tanglin）、纳森门（Nassim）、武吉知马门（Bukit Timah）、克鲁尼门（Cluny）——建议提前确认哪个入口离你的目的地最近。
 
 ## 最佳游览时间
 

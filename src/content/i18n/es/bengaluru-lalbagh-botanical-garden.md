@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bengaluru-lalbagh-botanical-garden
-srcHash: 'e5664a6308b6'
+srcHash: 'fdd6ac0279da'
 title: 'Jardín Botánico de Lalbagh: guía de viaje de Bengaluru (4.4★)'
-description: Situado en el sur de Bengaluru, el Jardín Botánico de Lalbagh ocupa 97 hectáreas y abre a diario de 5am a 7pm; la mejor hora para recorrerlo es entre las 7am y las 11am de un día laborable, cuando hay menos gente. Con una valoración de 4.4★ (180,401 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: 'El Jardín Botánico de Lalbagh ocupa 97 hectáreas en el sur de Bengaluru y abre todos los días de 5am a 7pm. Conviene visitarlo entre semana, de 7am a 11am, cuando reina la calma. Hay tres paradas imprescindibles: la Casa de Cristal, inspirada en el Crystal Palace de Londres; la roca de gneis peninsular, de 3,000 millones de años, y el jardín de topiaria. Como los fines de semana se llena a partir de la 1pm, es preferible ir a primera hora de la mañana.'
+description: Situado en el sur de Bengaluru, el Jardín Botánico de Lalbagh ocupa 97 hectáreas y abre normalmente a diario de 6am a 7pm, con acceso para el público general a partir de las 9am. Para recorrerlo con más tranquilidad, procure ir entre las 9am y las 11am de un día laborable. Con una valoración de 4.4★ (180,401 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+quickAnswer: 'El Jardín Botánico de Lalbagh ocupa 97 hectáreas en el sur de Bengaluru y abre normalmente todos los días de 6am a 7pm, con acceso para el público general a partir de las 9am. Para recorrerlo con más tranquilidad, procure ir entre semana, de 9am a 11am. Hay tres paradas imprescindibles: la Casa de Cristal, inspirada en el Crystal Palace de Londres; la roca de gneis peninsular, de 3,000 millones de años, y el jardín de topiaria. Como los fines de semana se llena a partir de la 1pm, es preferible ir a primera hora de la mañana.'
 faq:
   - q: ¿Cuál es el horario?
-    a: Lalbagh abre todos los días de 5:00 AM a 7:00 PM, incluidos los fines de semana y la mayoría de los festivos.
+    a: El horario habitual de Lalbagh es de 6:00 AM a 7:00 PM todos los días, con última entrada a las 6:30 PM. Durante las exposiciones florales de enero y agosto, las puertas se abren a las 7:00 AM.
   - q: ¿Cuándo hay menos gente?
-    a: Las mañanas de los días laborables, entre las 7am y las 11am, son las más tranquilas. Los sábados y domingos la afluencia aumenta de 1pm a 7pm, de modo que, si va en fin de semana, procure llegar antes del mediodía.
+    a: Para una visita general, lo mejor es ir entre semana, de 9am a 11am. Las horas anteriores están reservadas a los paseantes y corredores. Los sábados y domingos la afluencia aumenta de 1pm a 7pm, de modo que, si va en fin de semana, procure llegar antes del mediodía.
   - q: ¿Cómo se llega a Lalbagh en metro?
     a: Tome la Línea Verde hasta la estación de Lalbagh. Desde allí, la Puerta Oeste del parque queda a poca distancia a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -47,17 +47,17 @@ Si va en metro, la estación de Lalbagh, en la Línea Verde, le deja a pocos min
 
 ## Cuándo ir
 
-El jardín abre a las 5am y cierra a las 7pm todos los días de la semana. Por las mañanas, los senderos son territorio de los paseantes y corredores de Bengaluru. Entre semana hay bastante menos gente que los fines de semana: el aire es más fresco, la luz favorece las fotografías y los caminos cercanos a la Casa de Cristal están casi vacíos.
+El jardín abre normalmente todos los días de 6am a 7pm, con última entrada a las 6:30pm. La franja de 6am a 9am está reservada a los paseantes y corredores, que tienen los senderos para ellos hasta que comienza la visita general a las 9am. Entre semana hay bastante menos gente que los fines de semana: el aire es más fresco, la luz favorece las fotografías y los caminos cercanos a la Casa de Cristal están casi vacíos.
 
 Los fines de semana, el panorama cambia por completo. La afluencia crece sin pausa y alcanza su punto álgido de 1pm a 7pm, cuando llegan en masa familias y grupos y se llenan los céspedes principales. Si no le queda más remedio que ir en fin de semana, procure llegar antes del mediodía.
 
-Enero y agosto son los meses de mayor afluencia del año, debido a las exposiciones florales. El espectáculo bien vale la visita, pero cuente con hacer cola en la propia Casa de Cristal.
+Enero y agosto son los meses de mayor afluencia del año, debido a las exposiciones florales. Los días de exposición, las puertas se abren a las 7am. El espectáculo bien vale la visita, pero cuente con hacer cola en la propia Casa de Cristal.
 
 ## Cómo visitarlo como un local
 
 Lalbagh no es ningún secreto: figura entre los lugares más visitados de Bengaluru. Por eso, en lugar de pretender esquivar las multitudes por completo, conviene organizarse en función de ellas.
 
-- **Madrugue.** Los habituales acuden entre las 5am y las 8am para dar unas vueltas antes de que lleguen el calor y los grupos de turistas.
+- **Madrugue.** Los habituales acuden entre las 6am y las 8am, o a partir de las 7am los días de exposición floral, para dar unas vueltas antes de que lleguen el calor y los grupos de turistas.
 - **Pague la entrada en efectivo.** Como las tarifas son módicas y en la taquilla pueden tardar en darle el cambio, lleve billetes pequeños.
 - **Evite la Puerta Oeste principal los fines de semana.** Para ahorrarse la cola, los vecinos suelen entrar por las puertas de Siddapura o de Double Road, que son más tranquilas.
 - **Lleve calzado cómodo de verdad.** Los senderos son de grava y en algunos tramos el firme es irregular; además, 97 hectáreas dan para muchos kilómetros.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taichung-taichung-lecheng-temple
-srcHash: '0523bcec0e3e'
+srcHash: '34e22aeb3614'
 title: 'Templo Lecheng de Taichung: Guía de viaje (4,8★)'
 description: 'El Templo Lecheng se encuentra en la calle Hanxi, en el distrito East de Taichung, abierto todos los días de 6:30 a 22:00, y merece una visita de 30 a 45 minutos para admirar sus vigas talladas, columnas de dragones y salas de culto escalonadas. 4,8★ (10.949 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo Lecheng se encuentra en la calle Hanxi, en el distrito East de Taichung, abierto todos los días de 6:30 a 22:00, y merece una visita de 30 a 45 minutos para admirar sus vigas talladas, columnas de dragones y salas de culto escalonadas. Suele haber bastante afluencia, así que conviene llegar justo a la apertura o después de las 19:00 para evitar la aglomeración de los fines de semana entre las 9:00 y las 19:00. La entrada es gratuita; basta con llevar algo de dinero suelto para el incienso o las ofrendas si se desea participar.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto cuesta visitar el Templo Lecheng?
     a: La entrada es gratuita. Si se enciende incienso o se hace una ofrenda, es costumbre dejar una pequeña donación voluntaria, aunque no es obligatoria.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Tanto entre semana como los fines de semana, la calma predomina en la franja de 7:00 a 22:00; los datos de afluencia muestran que el tramo más concurrido es específicamente de 9:00 a 19:00 los fines de semana, así que la mejor opción es ir temprano por la mañana o por la tarde-noche.
+    a: Entre las 7:00 y las 8:00 o después de las 21:00, cualquier día de la semana. La franja de mayor afluencia es la de 9:00 a 19:00 los fines de semana, así que la mejor opción es ir temprano por la mañana o por la tarde-noche.
   - q: ¿Cómo llegar al Templo Lecheng sin coche?
     a: No hay una estación de metro (MRT) directa; las opciones más sencillas son el taxi, las aplicaciones de transporte privado o alquilar una scooter o una YouBike desde el centro de Taichung. Al buscar la dirección, use la de la calle Hanxi, en el distrito East.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -45,7 +45,7 @@ Todavía no existe una línea de metro (MRT) que llegue directamente hasta esta 
 
 El templo abre temprano, a las 6:30, y permanece abierto hasta las 22:00 todos los días de la semana, sin ningún día de cierre que deba tenerse en cuenta.
 
-Los fines de semana la afluencia se vuelve notable entre las 9:00 y las 19:00, cuando coinciden los grupos turísticos y las familias locales. Para disfrutar de las salas con más tranquilidad, lo mejor es acudir entre las 7:00 y las 22:00 en días laborables más tranquilos, o bien entrar justo después de la apertura, antes de que aumente el tránsito del día.
+Los fines de semana la afluencia se vuelve notable entre las 9:00 y las 19:00, cuando coinciden los grupos turísticos y las familias locales. Para disfrutar de las salas con más tranquilidad, lo mejor es acudir entre semana o bien entrar justo después de la apertura, antes de que aumente la afluencia de visitantes.
 
 La mañana temprano es también el momento en que el templo se muestra en su faceta más auténtica: los fieles habituales encienden el primer incienso del día, las salas aún conservan el frescor de la noche y la luz entra baja por las puertas principales.
 

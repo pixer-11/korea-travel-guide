@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ipoh-perak-cave-temple
-srcHash: '8a96e9eb8806'
+srcHash: 'f0bce0b76086'
 title: 'Templo de la Cueva Perak: guía de viaje de Ipoh (4,4★)'
 description: 'El Templo de la Cueva Perak (Perak Tong) se encuentra en Jalan Kuala Kangsar, justo al norte del centro de Ipoh, abierto todos los días de 8:00 a 16:30. 4,4★ (3.971 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Templo de la Cueva Perak (Perak Tong) se encuentra en Jalan Kuala Kangsar, justo al norte del centro de Ipoh, y abre todos los días de 8:00 a 16:30. Conviene ir temprano: los días de semana el ambiente es más tranquilo entre las 8:00 y las 10:00, mientras que los fines de semana solo el tramo de 8:00 a 9:00 se mantiene despejado antes de que llegue la afluencia de público durante la tarde. Conviene reservar entre 45 y 60 minutos para visitar el santuario de la cueva y subir la empinada escalera que lleva al mirador con vistas sobre el valle calizo de Ipoh.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario más tranquilo para la visita?
     a: Entre semana, el tramo de 8:00 a 10:00 es el más tranquilo. Los fines de semana solo se mantiene despejado el horario de 8:00 a 9:00; a partir de las 10:00 la afluencia aumenta y se mantiene alta hasta el cierre.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: 'Lo recomendable es calcular entre 45 y 60 minutos: unos 20 minutos para el salón principal de la cueva y sus murales, además del tiempo necesario para subir los aproximadamente 300 escalones hasta el pabellón de la cima, si se quiere disfrutar de la vista.'
+    a: Conviene reservar entre 45 y 60 minutos en total, contando 20 minutos para el salón principal de la cueva y sus murales, más el tiempo necesario para subir los 385 escalones de la empinada escalera que lleva al mirador.
   - q: ¿Hay que pagar entrada?
     a: El acceso es mediante donativo, no existe un precio fijo de entrada. Conviene llevar billetes pequeños de ringgit para depositarlos en la caja de donativos situada junto a la entrada.
   - q: ¿Se puede combinar esta visita con otros lugares cercanos?
@@ -32,7 +32,7 @@ Si se mira hacia arriba, se pueden distinguir estalactitas que los constructores
 
 - El salón principal de la cueva, con murales y numerosas estatuas de Buda
 - Un pasadizo posterior que conduce a una caverna más pequeña y conectada
-- Una empinada escalera (unos 300 escalones) que asciende a través de una hendidura rocosa hasta la cima
+- Una empinada escalera de 385 escalones que asciende por una hendidura en la roca hasta el mirador de la cima
 - Un pabellón en la cima con vistas sobre el paisaje calizo (karst) de Ipoh
 
 Esa escalera no es opcional si se quiere disfrutar de la vista, y es realmente empinada: escalones estrechos, algunos irregulares, con pasamanos pero muy poca sombra. Conviene llevar calzado con buen agarre, no sandalias.

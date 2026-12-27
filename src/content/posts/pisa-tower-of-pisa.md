@@ -1,6 +1,6 @@
 ---
 title: 'Tower of Pisa: Travel Guide (4.7★)'
-description: The Leaning Tower is open daily from 9am to 6pm, and it's genuinely worth climbing, not just photographing. 4.7★ (205,931 reviews). What visitors say, hours, and tips.
+description: The Leaning Tower opens at 9am every day, and it's worth climbing, not just photographing. 4.7★ (205,931 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Pisa
 category: attraction
@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJzYhOxKaR1RIRA_xU1bGp7DI
   name: Tower of Pisa
-  address: 'Piazza del Duomo, 56126 Pisa PI, Italy'
+  address: Piazza del Duomo, 56126 Pisa PI, Italy
   rating: 4.7
   userRatingsTotal: 205931
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3669494377653533699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3669494377653533699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.722952
   lng: 10.396597
   phone: +39 050 835011
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
     updated: 2026-08-11T00:00:00.000Z
     weekdayQuiet:
@@ -72,10 +63,11 @@ place:
       - 15
       - 16
     venueId: ven_4944377047623155785f415249523152614b784f68597a4a496843
+  hoursOmitted: Closing time changes with the season.
 tags:
   - pisa
   - top attraction
-quickAnswer: The Leaning Tower is open daily from 9am to 6pm, and it's genuinely worth climbing, not just photographing. Book your timed-entry ticket online in advance for a specific climb slot, and aim for the first hour after opening or the last before closing. Weekends between 11am and 5pm are when the Piazza dei Miracoli gets packed.
+quickAnswer: 'The Leaning Tower opens at 9am every day. Closing time moves with the season, from 6pm or 7pm in winter to 10pm between 17 June and 31 August. It''s worth climbing, not just photographing: book a timed ticket online in advance, and aim for the first hour after opening or the last before closing. Weekends between 11am and 5pm are when the Piazza dei Miracoli gets packed.'
 faq:
   - q: Do I need to book tickets in advance?
     a: Yes. Entry to the tower is by timed slot, and climb tickets frequently sell out days ahead in spring and summer. Book online through the official Opera della Primaziale Pisana site rather than relying on walk-up availability.
@@ -84,11 +76,11 @@ faq:
   - q: How long does the tower visit take?
     a: The climb itself is about 30 minutes round trip up and down 251 steps, but budget closer to 45 minutes to an hour with queuing. Add another hour or so if you also want to see the Duomo and Baptistery.
   - q: Can young children climb the tower?
-    a: Children under 8 are not permitted on the climb for safety reasons, and anyone climbing should be comfortable with narrow, uneven spiral stairs.
+    a: Children can climb from the calendar year in which they turn 8, and anyone under 18 has to be with an adult. Bring ID that shows a child's age. Everyone should be comfortable with narrow, uneven spiral stairs.
   - q: What else is nearby worth seeing?
     a: The Duomo, Baptistery, and Camposanto monumental cemetery all sit within the same Piazza del Duomo complex. Combined tickets covering multiple sites are usually better value than the tower alone.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Why the lean still stops you in your tracks
@@ -99,7 +91,7 @@ Construction started in 1173, and the ground gave way almost immediately. The ti
 
 ## Getting there and getting oriented
 
-The Piazza del Duomo sits at the northern edge of Pisa's old city, a 20-minute walk from Pisa Centrale train station, or a short ride on the LAM Rossa bus if you'd rather not walk it.
+The Piazza del Duomo sits at the northern edge of Pisa's old city, a 20-minute walk from Pisa Centrale train station, or a short ride on bus 1+ (the old LAM Rossa line) from the station to the Torre stop.
 
 If you're flying in, Pisa International Airport is just 3km away, one of the closest airports to any major landmark in Europe, reachable by taxi or the PisaMover shuttle connecting to the train station.
 
@@ -111,9 +103,9 @@ Climbing is the whole point, and it's not just a photo op from below. You buy a 
 
 The staircase narrows and curves oddly as you climb, your body instinctively correcting for the slant. It's disorienting in a way no photo captures. At the top, the bells (the tower is actually a campanile, the cathedral's bell tower) ring out over the rooftops of Pisa, and the view stretches to the Apuan Alps on a clear day.
 
-- Tickets are sold for specific entry times, often days or weeks ahead in high season
-- Children under 8 aren't permitted to climb, for safety reasons
-- Bags and backpacks generally need to be checked before you go up
+- Tickets are sold for specific entry times, often days or weeks ahead in high season. Be on time, because latecomers aren't let in or refunded
+- Children can climb from the calendar year in which they turn 8, and under-18s need an adult with them
+- Bags of any size, handbags included, stay in the cloakroom while you climb
 - The climb takes about 30 minutes round trip, plus queueing time
 
 ## Beyond the tower

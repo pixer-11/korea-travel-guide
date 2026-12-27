@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kota-kinabalu-atkinson-clock-tower
-srcHash: 'e5e93c66a2bf'
+srcHash: 'bf3cf74a9239'
 title: 'Torre del Reloj Atkinson: guía de viaje de Kota Kinabalu (4,3★)'
 description: 'La Torre del Reloj Atkinson es un pequeño hito de madera de 1905 situado en Signal Hill Road, en pleno centro de Kota Kinabalu, y merece una parada de 10 a 15 minutos camino de la plataforma de observación de Signal Hill. 4,3★ (1.660 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Torre del Reloj Atkinson es un pequeño hito de madera de 1905 situado en Signal Hill Road, en pleno centro de Kota Kinabalu, y merece una parada de 10 a 15 minutos camino de la plataforma de observación de Signal Hill. Abre todos los días de 7:00 a 19:00 y se puede ver desde fuera de forma gratuita. Lo mejor es ir a mediodía entre semana (el momento más tranquilo es de 12:00 a 13:00) o en cualquier hora del fin de semana, ya que los datos de afluencia muestran que los sábados y domingos se mantiene la calma durante todo el día.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo hay que reservar para visitar la Torre del Reloj Atkinson?
     a: Unos 10-15 minutos para la torre en sí. La mayoría de los visitantes la combinan con la cercana plataforma de observación de Signal Hill, con lo que la visita total dura entre media hora y una hora.
   - q: ¿Hay que pagar entrada?
-    a: No, se puede ver gratis desde la calle y los alrededores; no hay taquilla ni verja.
+    a: No, se puede ver gratis desde la calle y los alrededores. En la torre del reloj no hay taquilla ni verja. Para recorrer el sendero elevado Signal Hill Trail hasta la plataforma de observación hace falta una entrada aparte y hay que registrar tanto la entrada como la salida mediante un código QR.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, de 12:00 a 13:00, es cuando hay más calma. Los fines de semana la afluencia se mantiene bastante estable durante todo el día (de 7:00 a 19:00), aunque las horas de mayor concurrencia suelen ser de 9:00 a 12:00 y de 13:00 a 18:00.
   - q: ¿Cómo se llega desde el centro de Kota Kinabalu?
@@ -30,7 +30,7 @@ No hay que esperar un museo ni una taquilla: no los hay. Simplemente se sube, se
 
 La estructura de madera conserva su mecanismo de reloj original, de cuerda manual, que el ayuntamiento mantiene en funcionamiento. De cerca se aprecia la ensambladura sencilla y las rejillas de listones, pensadas para la circulación del aire en el calor tropical más que para el lucimiento colonial.
 
-La mayoría de los visitantes la combinan con el breve pero empinado paseo por Signal Hill Road hasta la plataforma de observación de Signal Hill, unos minutos más adelante. Desde allí se obtiene una amplia vista sobre el puerto de Kota Kinabalu y, más allá, el mar de la China Meridional.
+La mayoría de los visitantes la combinan con el breve pero empinado paseo por Signal Hill Road hasta la plataforma de observación de Signal Hill, unos minutos más adelante. Desde la azotea se disfruta de una amplia panorámica del puerto de Kota Kinabalu y, más allá, del mar de la China Meridional, aunque las obras de mejora pueden limitar el acceso a algunas zonas del mirador. Aún no se ha anunciado la fecha de finalización de las obras.
 
 ## Cómo llegar
 
@@ -54,7 +54,7 @@ No se trata de un rincón escondido, sino de una parada muy conocida dentro de l
 
 - **Momento más tranquilo:** el calor del mediodía reduce de forma natural el número de visitantes, por lo que ir en esa franja suele resultar más tranquilo que hacerlo a primera hora de la mañana o al atardecer.
 - **Fines de semana:** la afluencia se mantiene estable y manejable durante toda la franja de 7:00 a 19:00, aunque los tramos de mayor actividad suelen ser de 9:00 a 12:00 y de 13:00 a 18:00.
-- **Coste y pago:** la visita es gratuita; no hay entradas ni vendedores en el lugar, así que conviene llevar agua en lugar de dinero en efectivo.
+- **Coste y pago:** la visita a la torre del reloj es gratuita y no hay vendedores en el lugar, así que conviene llevar agua. Para subir a la plataforma de observación por el sendero elevado Signal Hill Trail se necesita una entrada aparte, que hay que escanear tanto al entrar como al salir.
 - **Comportamiento:** se trata de un monumento conmemorativo en funcionamiento y de un pequeño jardín público, no de un decorado para fotos, así que hay que respetar las zonas acordonadas y no subirse a la base para las imágenes.
 - **Nombre local:** los habitantes de la zona y los taxistas la conocen simplemente como "la torre del reloj" cerca de Signal Hill (Bukit Bendera), así que conviene usar esa expresión al pedir indicaciones.
 
@@ -64,7 +64,7 @@ El error más habitual entre los visitantes es tratarla como un destino independ
 
 Como la visita a la torre en sí es breve, conviene combinarla con los alrededores del casco antiguo:
 
-- **Plataforma de observación de Signal Hill**: unos minutos más arriba, mejor al atardecer.
+- **Plataforma de observación de Signal Hill**: unos minutos más arriba, mejor al atardecer, aunque algunas zonas pueden estar cerradas por obras de mejora.
 - **Gaya Street**: la calle del mercado dominical matutino queda a un corto paseo.
 - **Rotonda de Atkinson y casas-tienda del casco antiguo**: merecen un paseo tranquilo antes o después.
 

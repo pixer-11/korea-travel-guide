@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-castle-clinton-national-monument
-srcHash: 'd5116d54cf38'
+srcHash: '3e8cab0759e5'
 title: 'Castle Clinton National Monument: guía de viaje de Nueva York'
 description: Castle Clinton National Monument se encuentra en la punta sur de Battery Park, en Manhattan, justo junto al agua. 4.4★ (21,632 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: 'Castle Clinton National Monument se encuentra en la punta sur de Battery Park, en Manhattan, justo junto al agua. La entrada es gratuita y merece 20-30 minutos por tu cuenta: la mayoría de la gente pasa por aquí simplemente para comprar los billetes del ferry a la Estatua de la Libertad/Ellis Island, así que llega a primera hora de la mañana, antes de que se formen las colas del ferry, si realmente quieres recorrer el fuerte con calma.'
@@ -40,7 +40,7 @@ Busca las troneras originales para cañones que todavía se ven en los muros. Co
 
 ## Cuándo ir
 
-Ve justo cuando abren el parque y las ventanillas de billetes, antes de que lleguen los grupos turísticos y los pasajeros de cruceros a la cola del ferry: las mañanas son, en general, más tranquilas en esta punta de Manhattan. Por las tardes, especialmente en verano, la plaza exterior se llena de colas para el control de seguridad previo al ferry.
+Ve justo cuando abre el fuerte, a las 7:45am, antes de que lleguen los grupos turísticos y los pasajeros de cruceros a la cola del ferry. El fuerte cierra a las 5pm y permanece cerrado el Día de Acción de Gracias y el día de Navidad. Las mañanas son, en general, más tranquilas en esta punta de Manhattan. Por las tardes, especialmente en verano, la plaza exterior se llena de colas para el control de seguridad previo al ferry.
 
 Como el fuerte es completamente al aire libre en su patio, una mañana despejada te da mejor luz para fotografiar el puerto y la Estatua de la Libertad desde el borde del parque, y te permite quedarte un rato en lugar de dejarte arrastrar por la cola.
 
@@ -52,4 +52,4 @@ El propio Battery Park merece un paseo tranquilo: el carrusel SeaGlass (SeaGlass
 
 Evita por completo la cola de venta de billetes in situ comprando los billetes del ferry de Statue Cruises en línea con antelación; este es, sin duda, el mayor ahorro de tiempo, ya que las colas sin reserva en las ventanillas de Castle Clinton pueden alargarse mucho en las mañanas de más afluencia. Si solo quieres ver el fuerte y no vas a tomar el ferry, no necesitas billete en absoluto: la entrada para recorrer Castle Clinton y Battery Park es gratuita, y los locales a menudo lo atraviesan como un atajo tranquilo hacia el paseo marítimo, más que como una parada turística.
 
-No cometas el error habitual de pensar que esto es Ellis Island en sí: es el punto de salida, no el destino, y confundir ambos lugares suele provocar carreras de última hora. Aquí se realiza el control de seguridad (similar al de un aeropuerto) antes de subir al ferry, así que lleva poco equipaje. No hay código de vestimenta ni normas especiales para la ventanilla de billetes: la cola del ferry funciona por orden de llegada, y en los quioscos se puede pagar tanto en efectivo como con tarjeta.
+No cometas el error habitual de pensar que esto es Ellis Island en sí: es el punto de salida, no el destino, y confundir ambos lugares suele provocar carreras de última hora. Aquí se realiza el control de seguridad (similar al de un aeropuerto) antes de subir al ferry, así que lleva poco equipaje. No hay código de vestimenta ni normas especiales para la ventanilla de billetes, y en los quioscos se puede pagar tanto en efectivo como con tarjeta. Preséntate en el control de seguridad a la hora que figura en tu billete. Esa hora no te garantiza plaza en una salida concreta del ferry.

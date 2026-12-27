@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-treehouse-cafe-bar
-srcHash: '32da2c1bc9d1'
+srcHash: '1f42f740920b'
 title: 'Treehouse Cafe & Bar: guía de viaje de Bangkok'
 description: Escondido en Sukhumvit Soi 31, en el distrito de Watthana, Treehouse Cafe & Bar es un café con temática de jungla que conviene visitar en tarde de entre semana, para hacerse con una mesa entre enredaderas y luces de hadas antes de que llegue el gentío nocturno.
-quickAnswer: Escondido en Sukhumvit Soi 31, en el distrito de Watthana, Treehouse Cafe & Bar es un café con temática de jungla que conviene visitar en tarde de entre semana, para hacerse con una mesa entre enredaderas y luces de hadas antes de que llegue el gentío nocturno. Se llega caminando en 10-15 minutos desde la estación Phrom Phong del BTS (o en un breve trayecto en taxi), y con una calificación de 4.9 sobre más de 2,600 reseñas, conviene reservar con antelación o llegar temprano los fines de semana. Calcula entre 1 y 1.5 horas para tomar café y hacer fotos, más tiempo si te quedas a cenar y tomar algo.
+quickAnswer: Escondido en Sukhumvit Soi 31, en el distrito de Watthana, Treehouse Cafe & Bar es un café con temática de jungla que conviene visitar en tarde de entre semana, para hacerse con una mesa entre enredaderas y luces de hadas antes de que llegue el gentío nocturno. Se llega caminando en 10-15 minutos desde la estación Phrom Phong del BTS (o en un breve trayecto en taxi), y con una calificación de 4.8 basada en más de 2,600 reseñas, conviene reservar con antelación o llegar temprano los fines de semana. Calcula entre 1 y 1.5 horas para tomar café y hacer fotos, más tiempo si te quedas a cenar y tomar algo.
 faq:
   - q: ¿Cómo llego a Treehouse Cafe & Bar sin auto?
     a: Toma la línea Sukhumvit del BTS hasta la estación Phrom Phong y camina unos 10-15 minutos hacia el norte por Sukhumvit Soi 31, o pide un taxi o Grab que te lleve directo a 20 Sukhumvit 31.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería planear quedarme?
     a: Calcula al menos entre 1 y 1.5 horas para tomar café, hacer fotos y recorrer el espacio; más tiempo si te quedas a cenar por completo o a tomar algo.
   - q: ¿Necesito reservar?
-    a: No siempre es obligatorio, pero dada la popularidad del lugar (4.9 estrellas, más de 2,600 reseñas), se recomienda reservar con antelación o llegar temprano los fines de semana por la noche.
+    a: No siempre es obligatorio, pero dada la popularidad del lugar (4.8 estrellas, más de 2,600 reseñas), se recomienda reservar con antelación o llegar temprano los fines de semana por la noche.
 ---
 
 ## Por qué ir
@@ -26,7 +26,7 @@ Es un lugar que luce espectacular en fotos, pero también un sitio legítimo par
 
 ## Cómo llegar
 
-La dirección es 20 Sukhumvit 31, en Khwaeng Khlong Tan Nuea, distrito de Watthana, uno de los rincones más transitables y populares entre extranjeros de Bangkok, ubicado entre los corredores de Sukhumvit y Ploenchit. La manera más sencilla de llegar es a través de la **estación Phrom Phong del BTS** (línea Sukhumvit), desde donde hay una caminata de unos 10-15 minutos hacia el norte, adentrándose en la red de callejones de Soi 31.
+El café también se conoce como Treehouse Social Club, así que puedes encontrarlo bajo cualquiera de los dos nombres. La dirección es 20 Sukhumvit 31, en Khwaeng Khlong Tan Nuea, distrito de Watthana, uno de los rincones más transitables y populares entre extranjeros de Bangkok, ubicado entre los corredores de Sukhumvit y Ploenchit. La manera más sencilla de llegar es a través de la **estación Phrom Phong del BTS** (línea Sukhumvit), desde donde hay una caminata de unos 10-15 minutos hacia el norte, adentrándose en la red de callejones de Soi 31.
 
 Si prefieres evitar la caminata bajo el calor de Bangkok, un taxi con taxímetro o un Grab desde la estación toma solo unos minutos.
 

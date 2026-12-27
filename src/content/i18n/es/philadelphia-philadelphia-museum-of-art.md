@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philadelphia-philadelphia-museum-of-art
-srcHash: '9f84580b07be'
+srcHash: '9182bd7f520b'
 title: 'Museo de Arte de Filadelfia: guía de viaje (4,8★)'
 description: 'El Museo de Arte de Filadelfia se encuentra en 2600 Benjamin Franklin Parkway, en el extremo occidental de Center City, sobre el río Schuylkill. 4,8★ (23.706 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Arte de Filadelfia se encuentra en 2600 Benjamin Franklin Parkway, en el extremo occidental de Center City, sobre el río Schuylkill. Cierra los martes y miércoles, abre hasta las 8:45pm los viernes (el momento más tranquilo y mejor iluminado para la visita) y se llena todo el día de 10am a 5pm los fines de semana, así que conviene planear una tarde de viernes o una mañana de lunes o jueves. Para la colección permanente basta con reservar entre dos y tres horas, más si se quiere vivir con calma la experiencia completa de la escalinata de Rocky.
@@ -26,7 +26,7 @@ Incluso antes de comprar la entrada, el edificio ya cumple su función: la escal
 
 ## Subiendo la escalinata que todos conocen
 
-Los 72 escalones que llevan a la entrada este son los mismos que Sylvester Stallone subió corriendo en *Rocky*, y al pie de la escalinata hay una estatua de bronce de Rocky para las fotos. Hay gente que trota por los escalones, posa con los brazos en alto y hace fila para su turno aunque nunca vaya a entrar al museo.
+Los 72 escalones que llevan a la entrada este son los mismos que Sylvester Stallone subió corriendo en *Rocky*, y en lo alto de la escalinata hay una estatua de bronce de Rocky para las fotos. La estatua que está cerca del pie de la escalinata es la de Joe Frazier. Hay gente que trota por los escalones, posa con los brazos en alto y hace fila para su turno aunque nunca vaya a entrar al museo.
 
 Si solo se dispone de diez minutos, esto es gratuito y no requiere entrada. Pero la colección que hay detrás de esas puertas es la verdadera razón para volver.
 
@@ -38,7 +38,7 @@ Si solo se dispone de diez minutos, esto es gratuito y no requiere entrada. Pero
 
 Más allá del vestíbulo, el museo alberga alrededor de 240.000 obras que abarcan 2.000 años de historia, organizadas a grandes rasgos por región y período en dos plantas más el ala moderna. La colección europea es el pilar central, con un sólido conjunto de pintura renacentista y barroca, además de un claustro francés completo del siglo XII reconstruido en el interior.
 
-No hay que perderse la sala de armas y armaduras, una auténtica casa de té japonesa trasladada pieza por pieza, y una galería de arte nativo americano que en los últimos años ha sido renovada de forma sustancial. El ala de arte moderno y contemporáneo, inaugurada en 2021, ofrece a Cy Twombly, a Marcel Duchamp y a un programa rotativo de exposiciones especiales un espacio propio que el edificio antiguo nunca tuvo.
+No hay que perderse la sala de armas y armaduras, una auténtica casa de té japonesa trasladada pieza por pieza, y una galería de arte nativo americano que en los últimos años ha sido renovada de forma sustancial. El ala de arte moderno y contemporáneo, inaugurada en 2021, ofrece a la obra de Cy Twombly y a un programa rotativo de exposiciones especiales un espacio propio que el edificio antiguo nunca tuvo. La sala de Marcel Duchamp cerrará después del 31 de enero de 2027 y está previsto que vuelva a abrir en la segunda mitad de ese año.
 
 Conviene reservar al menos dos horas para ver lo más destacado sin apuros; un recorrido completo por todo el museo se acerca más a las cuatro horas.
 

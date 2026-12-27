@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jaipur-sheesh-mahal-amber-fort
-srcHash: '0eab6998fc43'
+srcHash: '0050e2329816'
 title: 'Sheesh Mahal, Fuerte Amber: Guía de viaje de Jaipur (4,6★)'
-description: 'El Sheesh Mahal se encuentra dentro de los aposentos reales privados del Fuerte Amber, abierto todos los días de 8:00 a 17:30. 4,6★ (6.398 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Sheesh Mahal se encuentra dentro de los aposentos reales privados del Fuerte Amber, abierto todos los días de 8:00 a 17:30. Para evitar las multitudes de autobuses turísticos que lo inundan a media mañana, conviene ir justo a la apertura o después de las 15:30, y conviene llevar una linterna pequeña o usar la del teléfono para apreciar bien el brillo del mosaico de espejos.
+description: 'El Sheesh Mahal se encuentra dentro de los aposentos reales privados del Fuerte Amber, que abre todos los días y amplía su horario en verano. 4,6★ (6.398 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Sheesh Mahal se encuentra dentro de los aposentos reales privados del Fuerte Amber, que abre todos los días y amplía su horario en verano. Para evitar las multitudes de autobuses turísticos que lo inundan a media mañana, conviene ir justo a la apertura o después de las 15:30, y conviene llevar una linterna pequeña o usar la del teléfono para apreciar bien el brillo del mosaico de espejos.
 faq:
   - q: ¿Cuál es el horario de apertura del Sheesh Mahal en el Fuerte Amber?
-    a: El Fuerte Amber, incluido el Sheesh Mahal, abre todos los días de 8:00 a 17:30. No existe un horario separado para el palacio de espejos, ya que forma parte del complejo principal del fuerte.
+    a: El Fuerte Amber, incluido el Sheesh Mahal, abre todos los días y cierra a las 18:00 durante la mayor parte del año. El horario de verano introducido en abril de 2026 fue de 7:00 a 20:00, así que, antes de planear una salida temprana, consulte el horario de la fecha de su visita. No existe un horario separado para el palacio de espejos, ya que forma parte del complejo principal del fuerte.
   - q: ¿Cuál es el momento con menos afluencia para visitarlo?
-    a: Conviene llegar justo a la apertura, a las 8:00, o después de las 15:30. Al mediodía, sobre todo entre las 11:00 y las 14:00, se registra la mayor afluencia de autobuses turísticos y la cola más larga para entrar en la sala de espejos.
+    a: Conviene llegar justo a la apertura o después de las 15:30. Al mediodía, sobre todo entre las 11:00 y las 14:00, se registra la mayor afluencia de autobuses turísticos y la cola más larga para entrar en la sala de espejos.
   - q: ¿Cómo se llega al Fuerte Amber desde la ciudad de Jaipur?
     a: Se encuentra a unos 11 km al norte del centro de Jaipur, un trayecto de aproximadamente 25 a 40 minutos en taxi, mototaxi (auto-rickshaw) o autobús urbano desde las cercanías de Hawa Mahal.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -38,7 +38,7 @@ La mayoría de los visitantes combina un taxi o un jeep compartido con la subida
 
 El Sheesh Mahal es una sala dentro de un complejo más amplio, así que conviene reservar tiempo para verla en su contexto.
 
-- **Jai Mandir**: la sala de espejos propiamente dicha, cerca del célebre panel de mármol tallado conocido como la "Flor Mágica"
+- **Jai Mandir**: el complejo que alberga el Sheesh Mahal, cerca del célebre panel de mármol tallado conocido como la "Flor Mágica"
 - **Sukh Niwas**: la cámara de refrigeración de enfrente, antiguamente alimentada por un rudimentario sistema de canales de agua a modo de aire acondicionado
 - **Ganesh Pol**: la ornamentada puerta con frescos que se atraviesa para llegar a los aposentos privados
 - **Patio Zenana**: las habitaciones de las mujeres, dispuestas alrededor de un jardín central
@@ -47,9 +47,9 @@ Con luz natural directa, el mosaico de espejos parece casi plano. Basta acercar 
 
 ## Cuándo ir
 
-El fuerte abre a las 8:00 y cierra a las 17:30 todos los días, y ese margen horario es la mejor herramienta para planificar la visita.
+El fuerte cierra a las 18:00 durante la mayor parte del año y más tarde en verano. El margen entre la apertura y el cierre es la mejor referencia para planificar la visita.
 
-Temprano por la mañana, antes de las 9:00, se disfruta de luz suave en los patios y de un Sheesh Mahal casi vacío. La tarde, después de las 15:30, es la otra franja tranquila, con el beneficio añadido de la luz dorada sobre el lago y las colinas circundantes.
+A primera hora de la mañana, justo a la apertura, se disfruta de luz suave en los patios y de un Sheesh Mahal casi vacío. La tarde, después de las 15:30, es la otra franja tranquila, con el beneficio añadido de la luz dorada sobre el lago y las colinas circundantes.
 
 A mediodía se concentra el mayor tránsito de grupos turísticos, y la estrecha entrada del Sheesh Mahal puede generar cola solo para poder entrar. Los meses de invierno (de octubre a marzo) ofrecen las temperaturas más agradables para la caminata cuesta arriba; en verano, las tardes en Rajastán se vuelven brutalmente calurosas.
 

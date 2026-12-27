@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: paris-palace-of-versailles
-srcHash: '8646de620dcf'
+srcHash: 'd47b4e5b1731'
 title: 'Palacio de Versalles: Guía de viaje de París'
-description: 'Ve un martes, miércoles o viernes, llega justo a las 9am cuando abren las puertas, y reserva online con antelación una entrada con horario asignado: Versalles cierra los lunes y el resto de la semana abre de 9am a 5:30pm.'
-quickAnswer: 'Ve un martes, miércoles o viernes, llega justo a las 9am cuando abren las puertas, y reserva online con antelación una entrada con horario asignado: Versalles cierra los lunes y el resto de la semana abre de 9am a 5:30pm. Evita llegar entre las 11am y las 5pm los fines de semana, cuando el patio y la Galería de los Espejos se llenan de gente. Reserva un día completo: la mitad para el palacio y la otra mitad para los jardines y la finca de María Antonieta.'
+description: 'Ve un martes, miércoles o viernes, llega justo a las 9am cuando abren las puertas, y reserva online con antelación una entrada con horario asignado: Versalles cierra los lunes. El resto de la semana abre a las 9am y cierra a las 5:30pm en invierno y a las 6:30pm en verano.'
+quickAnswer: 'Ve un martes, miércoles o viernes, llega justo a las 9am cuando abren las puertas, y reserva online con antelación una entrada con horario asignado: Versalles cierra los lunes. El resto de la semana abre a las 9am y cierra a las 5:30pm en invierno y a las 6:30pm en verano. Evita llegar entre las 11am y las 5pm los fines de semana, cuando el patio y la Galería de los Espejos se llenan de gente. Reserva un día completo: la mitad para el palacio y la otra mitad para los jardines y la finca de María Antonieta.'
 faq:
   - q: ¿Necesito reservar las entradas con antelación?
-    a: Sí, se recomienda encarecidamente reservar online una entrada con horario asignado con antelación. Las colas sin reserva en la entrada del palacio pueden superar la hora de espera, especialmente los fines de semana.
+    a: Sí, todas las personas que entren al palacio deben reservar una franja horaria. Solo la reserva online te garantiza el acceso dentro de la media hora siguiente a la hora reservada.
   - q: ¿Cuál es el mejor día y hora para visitarlo y evitar las multitudes?
     a: Ve un martes, miércoles o viernes y llega justo a la apertura, a las 9am. Evita los fines de semana entre las 11am y las 5pm, cuando el palacio y el patio están en su momento de mayor afluencia.
   - q: ¿Cómo llego a Versalles desde el centro de París?
-    a: Toma el RER C hasta la estación Versailles Château – Rive Gauche (unos 35–45 minutos desde paradas del centro de París como Saint-Michel Notre-Dame o Invalides), y luego camina unos minutos hasta las puertas del palacio. Asegúrate de que tu billete cubra la Zona 4.
+    a: Toma el RER C hasta la estación Versailles Château – Rive Gauche (unos 35–45 minutos desde paradas del centro de París como Saint-Michel Notre-Dame o Invalides), y luego camina unos minutos hasta las puertas del palacio. Un billete estándar Metro-Train-RER cubre el trayecto desde París sin que tengas que elegir una zona.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Planea un día completo. Dedica de 2 a 3 horas al interior del palacio y otras 3 a 4 horas a los jardines, el Gran Canal y los palacios de Trianon y el Hameau si quieres ver toda la finca.
   - q: ¿Versalles abre todos los días?
-    a: No, cierra los lunes, y también el 1 de enero, el 1 de mayo y el 25 de diciembre. De martes a domingo abre de 9:00 a 17:30, sin horario nocturno, así que planifica tu llegada en consecuencia.
+    a: El palacio y el Trianon cierran los lunes, pero los jardines y el parque abren todos los días. El palacio también cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. De martes a domingo abre a las 9:00 y cierra a las 17:30 del 2 de noviembre al 31 de marzo y a las 18:30 del 1 de abril al 1 de noviembre. La última entrada es 45 minutos antes del cierre.
 ---
 
 ## Por qué ir
@@ -30,7 +30,7 @@ Versalles se encuentra en la Place d'Armes, en la localidad de Versalles, a unos
 
 Los trenes salen con frecuencia desde paradas del centro de París como Saint-Michel Notre-Dame, Invalides y Champ de Mars, y el trayecto dura entre 35 y 45 minutos aproximadamente, según dónde subas.
 
-Un billete estándar de Metro/RER de París que cubra la Zona 4 sirve para este trayecto; un billete normal solo válido dentro de la ciudad no funciona, así que revisa la tarifa antes de validar. Si prefieres evitar el tren, los servicios de SNCF desde Gare Montparnasse o Gare Saint-Lazare hasta Versailles Chantiers también son una opción, seguidos de un paseo de 20 minutos o un breve trayecto en autobús.
+Un billete estándar Metro-Train-RER cubre este trayecto desde París sin que tengas que elegir una zona. Si prefieres evitar el RER, puedes tomar un tren de SNCF desde Gare Montparnasse hasta Versailles Chantiers o desde Gare Saint-Lazare hasta Versailles Rive Droite. Desde cualquiera de las dos estaciones, te quedan 20 minutos a pie o un breve trayecto en autobús.
 
 ## Qué ver
 
@@ -42,14 +42,14 @@ Afuera, los jardines diseñados por André Le Nôtre se extienden en parterres g
 
 ## Cuándo ir
 
-Versalles cierra los lunes y abre de martes a domingo. También cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. Organiza tu visita en función de eso, porque no hay un horario alternativo temprano ni nocturno al que recurrir. Los fines de semana son los momentos de mayor aglomeración, con el patio y las Grandes Habitaciones más concurridos entre las 11am y las 5pm; si solo puedes ir un sábado o domingo, llega justo a la apertura o espera hasta la última hora o dos antes del cierre.
+El palacio y el Trianon cierran los lunes, pero los jardines y el parque abren todos los días. El palacio también cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. En invierno cierra a las 5:30pm y del 1 de abril al 1 de noviembre, a las 6:30pm. Los últimos visitantes entran 45 minutos antes del cierre. Los fines de semana son los días de mayor afluencia y el patio y las Grandes Habitaciones están más concurridos entre las 11am y las 5pm, así que, si solo puedes ir un sábado o domingo, llega justo a la apertura, a las 9am.
 
 Entre semana, especialmente los martes, miércoles y viernes, suele respirarse mejor ambiente. Los días en que se celebra el Espectáculo de las Fuentes Musicales (de primavera a otoño, según un calendario estacional publicado), los jardines se llenan más, pero realmente vale la pena organizar la visita en torno a ese evento. Consulta el calendario oficial antes de ir, ya que no se celebra a diario.
 
 ## Cómo visitarlo como un local
 
-Reserva online una entrada con horario asignado antes de ir. Las colas sin reserva en el propio palacio pueden consumir más de una hora de tu día, y reservar con antelación evita eso por completo. Dirígete directamente a la Galería de los Espejos y a las Grandes Habitaciones a primera hora de la mañana, y deja los jardines, la finca de Trianon y el Hameau para primera hora de la tarde, una vez que las multitudes de los autobuses turísticos se hayan concentrado en el palacio principal.
+Todas las personas que entren al palacio deben reservar una franja horaria. Reserva online antes de ir para asegurarte de que podrás entrar dentro de la media hora siguiente a la hora reservada. Dirígete directamente a la Galería de los Espejos y a las Grandes Habitaciones a primera hora de la mañana, y deja los jardines, la finca de Trianon y el Hameau para primera hora de la tarde, una vez que las multitudes de los autobuses turísticos se hayan concentrado en el palacio principal.
 
-La mayoría de los pagos aquí — entradas, puestos de comida, alquiler de barcas en el jardín — se aceptan tanto con tarjeta como en efectivo, así que no lleves más efectivo del necesario. El error de etiqueta que cometen la mayoría de los visitantes es intentar "hacerlo todo" (palacio, jardines, ambos Trianon) en dos horas apresuradas; los locales y visitantes habituales lo tratan como una excursión de día completo, y a menudo llevan un picnic para los jardines en lugar de comer en el lugar.
+La mayoría de los pagos aquí — entradas, puestos de comida, alquiler de barcas en el jardín — se aceptan tanto con tarjeta como en efectivo, así que no lleves más efectivo del necesario. El error de etiqueta que comete la mayoría de los visitantes es intentar "hacerlo todo" (palacio, jardines, ambos Trianon) en dos horas y a toda prisa. Los locales y los visitantes habituales se lo toman como una excursión de día completo y a menudo llevan un picnic para disfrutarlo en el parque o en la zona de los Marmousets, el único lugar de los jardines formales donde se permite hacer picnic.
 
 Si la movilidad es una preocupación, ten en cuenta que la finca es enorme y en su mayoría al aire libre — caminar cómodamente es inevitable, con o sin entradas de horario asignado.

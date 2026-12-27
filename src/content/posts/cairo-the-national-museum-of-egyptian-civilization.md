@@ -20,25 +20,17 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Emblems_of_kingship;_National_Museum_of_Egyptian_Civilization,_Cairo_(52087096306).jpg"
 place:
-  id: "ChIJj57jY2hHWBQRXRSPb0RY4MI"
-  name: "The National Museum of Egyptian Civilization"
-  address: "Ein as Seirah, Old Cairo, Cairo Governorate 4245001, Egypt"
+  id: ChIJj57jY2hHWBQRXRSPb0RY4MI
+  name: The National Museum of Egyptian Civilization
+  address: Ein as Seirah, Old Cairo, Cairo Governorate 4245001, Egypt
   rating: 4.7
   userRatingsTotal: 30801
-  googleMapsUrl: "https://maps.google.com/?cid=14042320689093874781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14042320689093874781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 30.008592900000004
   lng: 31.248239299999998
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
   busyness:
-    updated: 2026-11-09
+    updated: 2026-11-09T00:00:00.000Z
     weekdayQuiet:
       - 9
     weekendQuiet:
@@ -47,7 +39,16 @@ place:
     weekendBusy:
       - 13
       - 14
-    venueId: "ven_494d34595230625053525852514257486832596a37356a4a496843"
+    venueId: ven_494d34595230625053525852514257486832596a37356a4a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM, 6:00 – 9:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://nmec.gov.eg/opening-hours/
 tags:
   - "cairo"
   - "National Museum of Egyptian Civilization"
@@ -65,6 +66,7 @@ faq:
     a: "Coptic Cairo is a short ride away: the Hanging Church, the Coptic Museum and the Ben Ezra Synagogue, plus the Mosque of Amr ibn al-As in Fustat."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## One building, every era
@@ -79,7 +81,7 @@ Inside, the layout is simple. A big central exhibition hall tells Egypt's histor
 
 The mummies are kept underground, away from the daylight of the main floor. You walk down into a darkened gallery built to feel like a passage through a rock-cut tomb. Each king or queen lies alone in a climate-controlled glass case, with a low pool of light on the body and the room dark around it.
 
-These are the remains of New Kingdom rulers whose names you know from temple walls in Luxor. Among them:
+These are the remains of kings and queens of the New Kingdom and the decades just before it, whose names you know from temple walls in Luxor. Among them:
 
 - **Ramesses II**, the builder behind Abu Simbel
 - **Hatshepsut**, the female pharaoh of Deir el-Bahari
@@ -112,7 +114,7 @@ The NMEC is very popular, so timing matters more than almost anything else. Best
 - **Weekends:** quietest 9am–11am
 - **Avoid:** weekends from 1pm–3pm, when school groups and families usually fill the mummy hall
 
-Google lists the museum as open 9am–5pm every day of the week. Museum hours in Egypt shift around holidays and Ramadan, so check the official NMEC site for this month's schedule. Going at opening also gets you to the mummies before the tour coaches arrive. That's the difference between a quiet room and a shuffling line past the glass.
+The museum opens daily from 9am to 5pm, with the last tickets sold at 4pm. On Fridays it reopens from 6pm to 9pm, with the last tickets at 8pm. Museum hours in Egypt shift around holidays and Ramadan, so check the official NMEC site for this month's schedule. Going at opening also gets you to the mummies before the tour coaches arrive. That's the difference between a quiet room and a shuffling line past the glass.
 
 ## Inside the gates: tickets, cameras, guides
 

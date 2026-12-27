@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: giza-the-grand-egyptian-museum
-srcHash: '189ee8aaa67a'
+srcHash: '2d9cc39af57a'
 title: 'Gran Museo Egipcio: guía de viaje de Guiza (4.7★)'
 description: A unos 2 km de la meseta de las Pirámides, el Gran Museo Egipcio se levanta junto a la carretera desértica El Cairo–Alejandría, en Guiza. Con 4.7★ (29,707 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
-quickAnswer: A unos 2 km de la meseta de las Pirámides, el Gran Museo Egipcio se levanta junto a la carretera desértica El Cairo–Alejandría, en Guiza. Abre de 9am a 6pm, y los miércoles y sábados prolonga su horario hasta las 9pm. Según la previsión de BestTime, las horas más tranquilas son de 9am a 11am, además del sábado por la tarde-noche de 6pm a 9pm. Conviene evitar las tardes del fin de semana entre la 1pm y las 5pm.
+quickAnswer: A unos 2 km de la meseta de las Pirámides, el Gran Museo Egipcio se levanta junto a la carretera desértica El Cairo–Alejandría, en Guiza. Abre de 9am a 6pm, y los miércoles y sábados prolonga su horario hasta las 9pm. Las horas más tranquilas para llegar son de 9am a 11am y los sábados desde las 6pm hasta las 8pm, hora del último acceso. Conviene evitar las tardes del fin de semana entre la 1pm y las 5pm.
 faq:
   - q: ¿Cuándo hay menos gente en el Gran Museo Egipcio?
-    a: La previsión de BestTime señala la franja de 9am a 11am como la más tranquila de todos los días. También hay poca afluencia los miércoles de 6pm a 7pm y los sábados de 6pm a 9pm. Las tardes del fin de semana, entre la 1pm y las 5pm, son las de mayor afluencia, así que es mejor evitarlas.
+    a: La previsión de BestTime señala la franja de 9am a 11am como la más tranquila de todos los días. También hay poca afluencia los miércoles de 6pm a 7pm. Los sábados, procure llegar entre las 6pm y las 8pm. Las tardes del fin de semana, entre la 1pm y las 5pm, son las de mayor afluencia, así que es mejor evitarlas.
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre de 9am a 6pm, y los miércoles y sábados cierra a las 9pm. Como el horario puede variar según la temporada y en torno a los días festivos, consulte la web oficial antes de ir.
+    a: El museo abre de 9am a 6pm, y los miércoles y sábados cierra a las 9pm. El último acceso es a las 5pm la mayoría de los días y a las 8pm los miércoles y sábados. Como el horario puede variar según la temporada y en torno a los días festivos, consulte la web oficial antes de ir.
   - q: ¿Cómo se llega al Gran Museo Egipcio?
     a: El museo se encuentra en Guiza, junto a la carretera desértica El Cairo–Alejandría y a unos 2 km de la meseta de las Pirámides. Desde el centro de El Cairo, lo más sencillo es tomar un taxi o recurrir a aplicaciones de transporte como Uber y Careem. Calcule un margen extra por el tráfico.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -59,7 +59,7 @@ Cuente con medio día como mínimo. Un día completo no es demasiado, sobre todo
 
 Merece la pena organizar la visita en función de una particularidad del horario. El museo abre de 9am a 6pm la mayoría de los días, pero los miércoles y sábados no cierra hasta las 9pm. Como el horario cambia a lo largo del año y en torno a los días festivos, consulte en la web oficial el calendario del mes.
 
-En esas noches de cierre tardío el museo respira. Según la previsión de BestTime, el sábado de 6pm a 9pm es uno de los momentos más tranquilos de la semana, y el miércoles de 6pm a 7pm también hay poca gente.
+En esas noches de cierre tardío el museo respira. La tarde-noche del sábado es uno de los momentos más tranquilos de la semana, así que llegue entre las 6pm y las 8pm. El último acceso es una hora antes del cierre de las salas. El miércoles de 6pm a 7pm también hay poca gente.
 
 El resto de los días las salas cierran a las 6pm y el último acceso es una hora antes, de modo que si llega a última hora de la tarde dispondrá de muy poco tiempo.
 

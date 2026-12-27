@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: london-natural-history-museum
-srcHash: '21254fea74ad'
+srcHash: 'a17cbd8aed44'
 title: 'Museo de Historia Natural de Londres: guía de viaje (4.6★)'
-description: El Museo de Historia Natural (Natural History Museum), en South Kensington, abre todos los días de 10:00 a 17:50 y la entrada general es gratuita. Con 4.6★ (39.624 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Museo de Historia Natural (Natural History Museum), situado en el barrio londinense de South Kensington, abre todos los días de 10:00 a 17:50, y la entrada general es gratuita. La hora más tranquila, tanto entre semana como en fin de semana, va de 10:00 a 11:00, así que conviene llegar entonces. Los fines de semana entre las 12:00 y las 16:00 hay que evitarlos, porque es cuando más gente acude. Para ver los dinosaurios, la ballena del Hintze Hall y las Galerías de la Tierra, reserve entre tres y cuatro horas.
+description: El Museo de Historia Natural (Natural History Museum), en South Kensington, Londres, abre casi todos los días de 10:00 a 17:50 y la entrada general es gratuita. Con 4.6★ (39.624 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
+quickAnswer: El Museo de Historia Natural (Natural History Museum), situado en el barrio londinense de South Kensington, abre casi todos los días de 10:00 a 17:50 y la entrada general es gratuita. La hora más tranquila, tanto entre semana como en fin de semana, va de 10:00 a 11:00, así que conviene llegar entonces. Los fines de semana entre las 12:00 y las 16:00 hay que evitarlos, porque es cuando más gente acude. Para ver los dinosaurios, la ballena del Hintze Hall y las Galerías de la Tierra, reserve entre tres y cuatro horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Historia Natural?
     a: De 10:00 a 11:00, tanto entre semana como en fin de semana, es decir, la primera hora tras la apertura. Conviene evitar los fines de semana de 12:00 a 16:00, que son las horas de mayor afluencia.
   - q: ¿Cuál es el horario?
-    a: Abre los siete días de la semana, de 10:00 a 17:50.
+    a: Abre los siete días de la semana de 10:00 a 17:50, excepto del 24 al 26 de diciembre.
   - q: ¿Hace falta reservar?
     a: La entrada general es gratuita. Aun así, se recomienda reservar una franja horaria gratuita en la web oficial, sobre todo los fines de semana y en vacaciones escolares. Las exposiciones de pago, como Wildlife Photographer of the Year, se reservan y se pagan aparte. El precio vigente figura en la web oficial.
   - q: ¿Cuál es la estación de metro más cercana?
@@ -40,11 +40,11 @@ Para lo esencial, calcule entre tres y cuatro horas. Las familias que se detiene
 
 Al tratarse de uno de los museos más visitados de Londres, elegir bien el momento marca una gran diferencia. La hora más tranquila es de 10:00 a 11:00, tanto entre semana como en fin de semana, es decir, justo después de la apertura. Vaya directamente a la sala de los dinosaurios antes de que se forme cola en la pasarela.
 
-Procure no llegar un fin de semana entre las 12:00 y las 16:00. Son las horas de mayor afluencia: hay colas en las entradas y mucha gente alrededor del T. rex. El museo abre todos los días de la semana de 10:00 a 17:50. Como segunda opción, la última hora de la tarde de un día laborable es razonable, aunque el cierre a las 17:50 acorta ese tramo final.
+Procure no llegar un fin de semana entre las 12:00 y las 16:00. Son las horas de mayor afluencia: hay colas en las entradas y mucha gente alrededor del T. rex. El museo abre todos los días de 10:00 a 17:50, excepto del 24 al 26 de diciembre. Como segunda opción, la última hora de la tarde de un día laborable es razonable, aunque el cierre a las 17:50 acorta ese tramo final.
 
 - **Reserve una franja horaria gratuita** en la web del museo, sobre todo para fines de semana y vacaciones escolares. Quienes llegan con reserva suelen entrar antes que quienes se presentan sin ella.
-- **Elija bien la puerta:** hay dos entradas. La de Cromwell Road da al Hintze Hall. La de Exhibition Road conduce a la escalera mecánica de las Galerías de la Tierra y suele tener menos cola.
-- **Hay control de seguridad para los bolsos** en ambas puertas. Si lleva uno pequeño, pasará más rápido.
+- **Elija bien la puerta:** hay tres entradas principales. La de Cromwell Road da al Hintze Hall. La de Exhibition Road conduce a la escalera mecánica de las Galerías de la Tierra y suele tener menos cola. La tercera entrada está en Queen's Gate.
+- **Hay control de seguridad para los bolsos** en las entradas. Si lleva uno pequeño, pasará más rápido.
 - **Se agradecen los donativos** en las urnas y los terminales sin contacto repartidos por las salas, aunque la entrada sea gratuita.
 - **Las exposiciones de pago** tienen un precio aparte, que puede consultarse en la web oficial y en los mostradores del interior.
 

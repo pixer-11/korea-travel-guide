@@ -94,7 +94,7 @@ faq:
       Center City.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2026-12-27'
 ---
 ## Why this building stops people on the Parkway
 
@@ -104,7 +104,7 @@ Before you even buy a ticket, the building itself is doing work: the scale, the 
 
 ## Climbing the steps everyone knows
 
-The 72 steps up to the east entrance are the ones Sylvester Stallone ran in *Rocky*, and a bronze Rocky statue stands at the base for photos. People jog the steps, pose with arms raised, and queue for a turn even if they never set foot inside.
+The 72 steps up to the east entrance are the ones Sylvester Stallone ran in *Rocky*, and a bronze Rocky statue stands at the top for photos. The statue near the bottom is Joe Frazier. People jog the steps, pose with arms raised, and queue for a turn even if they never set foot inside.
 
 If you only have ten minutes, this is free and doesn't require a ticket. But the collection behind those doors is the real reason to come back.
 
@@ -116,7 +116,7 @@ If you only have ten minutes, this is free and doesn't require a ticket. But the
 
 Beyond the entry hall, the museum holds around 240,000 objects spanning 2,000 years, arranged loosely by region and period across two floors plus the modern wing. The European collection is the anchor, with strong holdings of Renaissance and Baroque painting alongside a complete 12th-century French cloister reassembled indoors.
 
-Look for the arms and armor hall, a real Japanese teahouse brought over piece by piece, and a Native American gallery that's been substantially reworked in recent years. The modern and contemporary wing, added in 2021, gives Cy Twombly, Marcel Duchamp, and a rotating slate of special exhibitions dedicated space that the old building never had.
+Look for the arms and armor hall, a real Japanese teahouse brought over piece by piece, and a Native American gallery that's been substantially reworked in recent years. The modern and contemporary wing, added in 2021, gives Cy Twombly and a rotating slate of special exhibitions dedicated space that the old building never had. The Marcel Duchamp room closes after 31 January 2027 and is due back in the second half of the year.
 
 Give yourself at least two hours to see highlights without rushing; a full circuit of everything is closer to four.
 
@@ -134,7 +134,7 @@ Because weekends run busy the entire 10am–5pm window, Friday evening after 5pm
 
 The museum sits at the far northwestern end of the Parkway, a stretch not well served by subway. Most visitors take one of a few routes:
 
-- **SEPTA bus 32 or 38** run along the Parkway and stop close to the front steps
+- **SEPTA buses 32 and 38** run along the Parkway and stop close to the front steps
 - **Phlash purple trolley bus**, a seasonal tourist loop connecting Old City, Rittenhouse, and the museum
 - **On foot or bike** from Center City, about a 25 to 35 minute walk or a flat 10 minute ride along the Schuylkill River Trail
 - **Driving**, with a pay lot directly behind the museum and metered street parking along the Parkway, though weekend spots go fast

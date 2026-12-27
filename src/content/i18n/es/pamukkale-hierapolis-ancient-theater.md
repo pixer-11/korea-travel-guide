@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pamukkale-hierapolis-ancient-theater
-srcHash: '31ca38684897'
+srcHash: '8e836c704cc6'
 title: 'Teatro Antiguo de Hierápolis: Guía de Viaje de Pamukkale (4,9★)'
 description: 'El Teatro Antiguo de Hierápolis se alza en la ladera que domina las terrazas de travertino de Pamukkale y es el teatro romano mejor conservado de la región: destaca por su edificio escénico, que aún conserva dos plantas de altura, y por las vistas hacia las terrazas blancas y el valle de Denizli. 4,9★ (4.887 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Teatro Antiguo de Hierápolis se alza en la ladera que domina las terrazas de travertino de Pamukkale y es el teatro romano mejor conservado de la región: destaca por su edificio escénico, que aún conserva dos plantas de altura, y por las vistas hacia las terrazas blancas y el valle de Denizli. Dedícale entre 45 y 60 minutos, y ve a primera hora de la mañana o a última de la tarde para evitar tanto el sol de mediodía como las aglomeraciones de grupos turísticos. La entrada está incluida en el billete del parque arqueológico de Hierápolis-Pamukkale, sin coste adicional.'
@@ -13,9 +13,9 @@ faq:
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: 'A primera hora de la mañana, justo después de la apertura, o durante las últimas dos horas antes del cierre: la ladera no tiene sombra, y el sol de mediodía junto con los grupos turísticos hacen la visita mucho menos agradable.'
   - q: ¿Cómo se llega al teatro desde las puertas de entrada?
-    a: Desde la puerta norte, cerca de la Piscina Antigua, hay unos 15-20 minutos de subida a pie; desde la puerta sur, cerca de la necrópolis, el ascenso es más corto.
+    a: La puerta sur es la más cercana. Desde la Piscina Antigua, en el centro del yacimiento, hay unos 10 minutos de subida a pie. Desde la puerta norte, primero tienes que atravesar la necrópolis y seguir por la calle principal de la ciudad antigua, lo que lleva 20 minutos o más.
   - q: ¿Qué más merece la pena ver cerca?
-    a: El Martyrium de San Felipe y la Necrópolis de Hierápolis están a poca distancia a pie y conviene combinarlos con la visita al teatro.
+    a: El Martyrium de San Felipe está a un corto paseo y la necrópolis se extiende a lo largo del camino hacia la puerta norte. Merece la pena visitar ambos lugares junto con el teatro.
 ---
 
 ## Por qué este teatro detiene a los visitantes en seco
@@ -30,11 +30,11 @@ El teatro data del siglo II d. C.: se construyó bajo Adriano y se amplió bajo 
 
 Sube hasta la fila más alta y date la vuelta. La vista se extiende sobre las ruinas blancas y dispersas de Hierápolis, la llanura del valle del Licos y, en los días claros, la cresta donde brillan los travertinos de Pamukkale. Es uno de los pocos puntos del recinto desde donde se contempla de un vistazo toda la ciudad antigua.
 
-Observa de cerca el muro escénico: uno de los puntos destacados es un friso que representa el mito de Apolo y Ártemis, junto con dedicatorias a emperadores romanos. Buena parte se ha reconstruido a partir de fragmentos hallados dispersos por el yacimiento.
+Fíjate en la decoración tallada en el muro escénico y en las dedicatorias a los emperadores romanos. Los relieves originales, entre ellos el que representa el mito de Apolo y Ártemis, se conservan en el Museo de Arqueología de Hierápolis, junto a la Piscina Antigua, así que visítalo también. Buena parte se ha reconstruido a partir de fragmentos hallados dispersos por el yacimiento.
 
 ## Cómo llegar
 
-El teatro se encuentra dentro del parque arqueológico de Hierápolis-Pamukkale, en la colina que domina las terrazas de travertino, cerca del centro de la ciudad antigua. Desde la puerta norte, próxima a la Piscina Antigua, hay una subida de unos 15-20 minutos a pie; el trayecto es más corto si se entra por la puerta sur, cerca de la necrópolis.
+El teatro se encuentra dentro del parque arqueológico de Hierápolis-Pamukkale, en la colina que domina las terrazas de travertino, cerca del centro de la ciudad antigua. La entrada más cercana es la puerta sur. Desde la Piscina Antigua, en el centro del yacimiento, la subida a pie lleva unos 10 minutos. Si entras por la puerta norte, primero tienes que atravesar la necrópolis y seguir por la calle principal de la ciudad antigua, lo que lleva 20 minutos o más.
 
 No existe una entrada aparte: el acceso está cubierto por el billete general de Hierápolis-Pamukkale. Lleva calzado adecuado, ya que el camino de subida es de piedra irregular y puede resultar resbaladizo en algunos tramos incluso sin agua.
 

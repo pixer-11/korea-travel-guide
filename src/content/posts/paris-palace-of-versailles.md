@@ -1,6 +1,6 @@
 ---
 title: 'Palace of Versailles: Paris Travel Guide'
-description: Go on a Tuesday, Wednesday or Friday, arrive right at 9am when the gates open, and book a timed-entry ticket online in advance. Versailles is closed Mondays and runs 9am–5:30pm the rest of the week.
+description: Go on a Tuesday, Wednesday or Friday, arrive right at 9am when the gates open, and book a timed-entry ticket online in advance. Versailles is closed on Mondays. On other days it opens at 9am and closes at 5:30pm in winter or 6:30pm in summer.
 country: France
 region: Paris
 category: attraction
@@ -60,33 +60,33 @@ place:
 tags:
   - paris
   - Palace of Versailles
-quickAnswer: 'Go on a Tuesday, Wednesday or Friday, arrive right at 9am when the gates open, and book a timed-entry ticket online in advance. Versailles is closed Mondays and runs 9am–5:30pm the rest of the week. Avoid arriving between 11am and 5pm on weekends, when the courtyard and Hall of Mirrors get seriously congested. Set aside a full day: half for the palace, half for the gardens and Marie-Antoinette''s estate.'
+quickAnswer: 'Go on a Tuesday, Wednesday or Friday, arrive right at 9am when the gates open, and book a timed-entry ticket online in advance. Versailles is closed on Mondays. On other days it opens at 9am and closes at 5:30pm in winter or 6:30pm in summer. Avoid arriving between 11am and 5pm on weekends, when the courtyard and Hall of Mirrors get seriously congested. Set aside a full day: half for the palace, half for the gardens and Marie-Antoinette''s estate.'
 faq:
   - q: Do I need to book tickets in advance?
-    a: Yes, booking a timed-entry ticket online ahead of time is strongly recommended. Walk-up lines at the palace entrance can take well over an hour, especially on weekends.
+    a: Yes, everyone entering the palace must reserve a time slot. Only booking online guarantees admission within half an hour of your reserved time.
   - q: What's the best day and time to visit to avoid crowds?
     a: Go on a Tuesday, Wednesday, or Friday and arrive right at 9am opening. Avoid weekends between 11am and 5pm, when the palace and courtyard are at their busiest.
   - q: How do I get to Versailles from central Paris?
-    a: Take RER C to Versailles Château – Rive Gauche station (about 35–45 minutes from central Paris stops like Saint-Michel Notre-Dame or Invalides), then walk a few minutes to the palace gates. Make sure your ticket covers Zone 4.
+    a: Take RER C to Versailles Château – Rive Gauche station (about 35–45 minutes from central Paris stops like Saint-Michel Notre-Dame or Invalides), then walk a few minutes to the palace gates. A standard Metro-Train-RER ticket covers the journey from Paris without having to select a zone.
   - q: How much time should I set aside?
     a: Plan for a full day. Give the palace interior 2–3 hours, then allow another 3–4 hours for the gardens, Grand Canal, and the Trianon palaces and Hameau if you want to see the full estate.
   - q: Is Versailles open every day?
-    a: No, it's closed on Mondays, and also on 1 January, 1 May and 25 December. Tuesday through Sunday it's open 9:00 AM to 5:30 PM, with no late-night hours, so plan your arrival accordingly.
+    a: The palace and the Trianon are closed on Mondays, but the gardens and park open every day. The palace also closes on 1 January, 1 May and 25 December. From Tuesday to Sunday it opens at 9am and closes at 5:30pm from 2 November to 31 March, or at 6:30pm from 1 April to 1 November. Last admission is 45 minutes before closing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
 You step off the RER and the first thing that hits you is the sheer scale of the place before you've even reached the gates, gilded ironwork, a cobbled courtyard the size of a small town square, and a facade that keeps unfolding as you walk toward it. This is Louis XIV's old hunting lodge turned into the most extravagant royal address in Europe, and it still shows: gold leaf catching the light on the gates, marble busts lining the entrance, the low murmur of a few thousand people all craning their necks at once.
 
-It's one of the most-reviewed attractions in the country, and for good reason, few places anywhere pack this much sculpted history, painted ceiling, and manicured garden into a single visit.
+It's one of the most-reviewed attractions in the country, and for good reason. Few places anywhere pack this much sculpted history, painted ceiling and manicured garden into a single visit.
 
 ## Getting there
 
-Versailles sits at Place d'Armes in the town of Versailles, about 20km southwest of central Paris. The easiest route is RER C to Versailles Château – Rive Gauche station, which drops you a short, well-signed walk from the palace gates, follow the crowd, you genuinely cannot get lost. Trains run frequently from central Paris stops like Saint-Michel Notre-Dame, Invalides, and Champ de Mars, and the ride takes roughly 35–45 minutes depending on where you board.
+Versailles sits at Place d'Armes in the town of Versailles, about 20km southwest of central Paris. The easiest route is RER C to Versailles Château – Rive Gauche station, a short, well-signposted walk from the palace gates. Follow the crowd and you genuinely cannot get lost. Trains run frequently from central Paris stops like Saint-Michel Notre-Dame, Invalides, and Champ de Mars, and the ride takes roughly 35–45 minutes depending on where you board.
 
-A standard Paris Métro/RER ticket covering Zone 4 works for this; a regular city-only ticket does not, so check the fare before you tap in. If you'd rather skip the train, SNCF services from Gare Montparnasse or Gare Saint-Lazare to Versailles Chantiers also work, followed by a 20-minute walk or short bus ride.
+A standard Metro-Train-RER ticket covers this journey from Paris without having to select a zone. If you'd rather skip the RER, SNCF trains run from Gare Montparnasse to Versailles Chantiers or from Gare Saint-Lazare to Versailles Rive Droite, followed by a 20-minute walk or short bus ride.
 
 ## What to see
 
@@ -96,14 +96,14 @@ Outside, the gardens designed by André Le Nôtre stretch out in geometric parte
 
 ## When to go
 
-Versailles is closed on Mondays, and open Tuesday through Sunday. It also shuts on 1 January, 1 May and 25 December. Plan around that, because there's no early or late slot to fall back on. Weekends are the worst crunch, with the courtyard and state apartments busiest between 11am and 5pm; if you can only come on a Saturday or Sunday, get there right at opening or hold out until the last hour or two before closing.
+The palace and the Trianon are closed on Mondays, but the gardens and park open every day. It also shuts on 1 January, 1 May and 25 December. The palace closes at 5:30pm in winter and 6:30pm from 1 April to 1 November, and the last visitors go in 45 minutes before that. Weekends are the worst crunch, with the courtyard and state apartments busiest between 11am and 5pm, so if you can only come on a Saturday or Sunday, get there right at the 9am opening.
 
 Weekdays, especially Tuesday, Wednesday, and Friday, tend to breathe easier. On days when the Musical Fountains Show runs (spring through autumn, on a published seasonal schedule), the gardens get busier but it's genuinely worth timing a visit around. Check the official calendar before you go since it doesn't run daily.
 
 ## How to visit like a local
 
-Book a timed-entry ticket online before you go. Walk-up ticket lines at the palace itself can eat over an hour of your day, and pre-booking sidesteps that entirely. Head straight for the Hall of Mirrors and State Apartments first thing in the morning, then save the gardens, Trianon estate, and Hameau for the early afternoon once the tour-bus crowds have settled into the main palace.
+Everyone entering the palace must reserve a time slot. Book online before you go to guarantee admission within half an hour of your reserved time. Head straight for the Hall of Mirrors and State Apartments first thing in the morning, then save the gardens, Trianon estate, and Hameau for the early afternoon once the tour-bus crowds have settled into the main palace.
 
-Most transactions here (tickets, food carts, garden boat rental) take card as easily as cash, so don't over-prepare with cash you won't need. The etiquette mistake most visitors make is trying to "do" everything (palace, gardens, both Trianons) in two rushed hours; locals and regular visitors treat it as a full-day outing, often bringing a picnic for the gardens rather than eating on-site.
+Most transactions here (tickets, food carts, garden boat rental) take card as easily as cash, so don't over-prepare with cash you won't need. The etiquette mistake most visitors make is trying to "do" everything (palace, gardens, both Trianons) in two rushed hours. Locals and regular visitors treat it as a full-day outing, often bringing a picnic for the park or the Marmousets area, the only place in the formal gardens where picnics are allowed.
 
-If mobility is a concern, note that the estate is enormous and mostly outdoors, comfortable walking is unavoidable, timed tickets or not.
+If mobility is a concern, bear in mind that the estate is enormous and mostly outdoors. There's plenty of walking involved, timed tickets or not.

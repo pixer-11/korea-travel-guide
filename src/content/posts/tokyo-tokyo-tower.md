@@ -44,43 +44,21 @@ place:
 tags:
   - tokyo
   - top attraction
-quickAnswer: >-
-  Tokyo Tower, in Minato City's Shibakoen district, is best visited on a clear
-  late afternoon so you catch sunset melting into the night skyline from the
-  Main Deck (150m) or the pricier Top Deck (250m). Budget 60-90 minutes, walk
-  10-15 minutes from Akabanebashi or Onarimon stations, and buy Top Deck tickets
-  online in advance to skip the line. It's less about efficiency than the
-  Eiffel-Tower-inspired silhouette and the retro, unpretentious charm compared
-  to the newer Tokyo Skytree.
+quickAnswer: Tokyo Tower, in Minato City's Shibakoen district, is best visited on a clear late afternoon so you catch sunset melting into the night skyline from the Main Deck (150m) or the pricier Top Deck (250m). Budget 60-90 minutes, allow about 5 minutes to walk from Akabanebashi Station or 6-8 minutes from Onarimon, and buy Top Deck tickets online in advance to skip part of the queue. It's less about efficiency than the Eiffel-Tower-inspired silhouette and the retro, unpretentious charm compared to the newer Tokyo Skytree.
 faq:
   - q: How do I get to Tokyo Tower by train?
-    a: >-
-      Take the Toei Oedo Line to Akabanebashi Station and walk about 5 minutes,
-      or use Onarimon/Kamiyacho on the Toei Mita/Hibiya lines, roughly 6-8
-      minutes on foot.
+    a: Take the Toei Oedo Line to Akabanebashi Station and walk about 5 minutes, or use Onarimon/Kamiyacho on the Toei Mita/Hibiya lines, roughly 6-8 minutes on foot.
   - q: How much time should I plan for a visit?
-    a: >-
-      Allow 60-90 minutes for the Main Deck or both decks combined; add extra
-      time at golden hour if you want daytime and night photos.
+    a: Allow 60-90 minutes for the Main Deck or both decks combined; add extra time at golden hour if you want daytime and night photos.
   - q: Is Tokyo Tower or Tokyo Skytree better to visit?
-    a: >-
-      Tokyo Tower is more central, older, and cheaper with a retro charm and
-      easy pairing with Zojoji Temple; Skytree is taller and more modern with
-      panoramic views further from the city center. Many visitors pick one based
-      on which fits their itinerary rather than visiting both.
+    a: Tokyo Tower is more central, older, and cheaper with a retro charm and easy pairing with Zojoji Temple; Skytree is taller and more modern with panoramic views further from the city center. Many visitors pick one based on which fits their itinerary rather than visiting both.
   - q: What's the best time of day and year to go?
-    a: >-
-      Late afternoon into evening for the daylight-to-illumination transition,
-      and winter for the best odds of seeing Mount Fuji thanks to clearer, drier
-      air.
+    a: Late afternoon into evening for the daylight-to-illumination transition, and winter for the best odds of seeing Mount Fuji thanks to clearer, drier air. Last admission is at 10:15pm for the Top Deck and 10:30pm for the Main Deck.
   - q: Should I buy tickets in advance?
-    a: >-
-      Yes, especially for the Top Deck, which uses timed-entry tickets sold
-      online and helps you skip part of the walk-up queue; check the official
-      Tokyo Tower website for current prices and hours.
+    a: Yes, especially for the Top Deck, which uses timed-entry tickets sold online and helps you skip part of the walk-up queue; check the official Tokyo Tower website for current prices and hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -99,14 +77,14 @@ If arriving from central Tokyo, a taxi from Roppongi or Shimbashi takes about 10
 
 The tower has two observation levels. The Main Deck at 150 meters is the standard experience, glass floor panels for a slightly vertigo-inducing look straight down, café seating, and gift shops selling tower-shaped everything. The Top Deck at 150m-plus (topping out near 250m) requires a separate, pricier ticket and includes a short guided/digital experience before you reach the platform, with sweeping views toward Tokyo Bay, Roppongi, and on clear days, Mount Fuji to the southwest.
 
-Give yourself 60-90 minutes total; longer if you linger for photos at golden hour. At the base, FootTown houses restaurants, a small aquarium, and rotating character-collaboration attractions (One Piece and other anime tie-ins have run here for years), good options if traveling with kids or waiting out a rain delay.
+Give yourself 60-90 minutes total; longer if you linger for photos at golden hour. At the base, FootTown houses restaurants and rotating character-collaboration attractions, including One Piece and other anime tie-ins, good options if travelling with kids or waiting out a rain delay.
 
 ## When to go
 
-Late afternoon into early evening is the sweet spot: you get daylight views transitioning into the tower's nightly illumination, which changes seasonally and for special events (look for pink lighting around cherry blossom season and warm orange year-round as the default scheme). Weekday mornings right at opening are the quietest if crowds bother you more than lighting. Winter is genuinely the best season for visibility, cold, dry air makes Fuji sightings far more likely than in summer's haze. Avoid weekend evenings and national holidays if you want breathing room on the Main Deck.
+Late afternoon into early evening is the sweet spot: you get daylight views transitioning into the tower's nightly illumination, which changes seasonally and for special events (look for pink lighting around cherry blossom season and warm orange year-round as the default scheme). Weekday mornings right at opening are the quietest if crowds bother you more than lighting. Winter is genuinely the best season for visibility because cold, dry air makes Fuji sightings far more likely than in summer's haze. Avoid weekend evenings and national holidays if you want breathing room on the Main Deck.
 
 ## Nearby & tips
 
-Zojoji Temple, a major Jodo-shu Buddhist temple with a striking main gate (Sanmon, one of Tokyo's oldest wooden structures), sits right beside the tower and makes a natural combined stop, especially for the classic photo of the temple's pagoda framed against the tower. Shiba Park itself offers walking paths and a quieter, greener contrast to the tower's crowds. For tickets, buying Top Deck admission online in advance is worth it, it comes with a timed entry slot and bypasses a chunk of the line that forms for walk-up Main Deck tickets.
+Zojoji Temple, a major Jodo-shu Buddhist temple with a striking main gate (Sanmon, one of Tokyo's oldest wooden structures), sits right beside the tower and makes a natural combined stop, especially for the classic photo of the temple's pagoda framed against the tower. Shiba Park itself offers walking paths and a quieter, greener contrast to the tower's crowds. Buying Top Deck admission online in advance is worth it. You get a timed entry slot and bypass part of the queue for walk-up Main Deck tickets.
 
-Prices and hours shift periodically, so confirm current rates on the official site before your trip rather than relying on older guidebooks. If budget-conscious, note the Main Deck alone is considerably cheaper and still delivers a strong panoramic view of central Tokyo.
+Both decks open at 9am. The Main Deck closes at 11pm with last admission at 10:30pm, and the Top Deck closes at 10:45pm with last admission at 10:15pm. If budget-conscious, note the Main Deck alone is considerably cheaper and still delivers a strong panoramic view of central Tokyo.

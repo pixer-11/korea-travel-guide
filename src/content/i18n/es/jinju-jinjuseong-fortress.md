@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jinju-jinjuseong-fortress
-srcHash: '32671fd7f1dd'
+srcHash: '98c0afafad24'
 title: 'Fortaleza de Jinjuseong: Guía de viaje de Jinju (4,5★)'
-description: 'La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días de 9:00 a 18:00, sede del museo de la Universidad Nacional de Gyeongnam, el pabellón Chokseongnu y vistas al río Namgang. 4,5★ (4.185 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días de 9:00 a 18:00, sede del museo de la Universidad Nacional de Gyeongnam, el pabellón Chokseongnu y vistas al río Namgang. Calcula entre 1,5 y 2 horas, lleva calzado adecuado para caminar sobre la muralla y, si vas un fin de semana, llega justo a las 9:00, ya que el flujo de visitantes aumenta rápidamente después de las 11:00. Entre semana, todo el horario de 9:00 a 18:00 se mantiene tranquilo sin problemas.
+description: 'La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días de 9:00 a 18:00, sede del Museo Nacional de Jinju, el pabellón Chokseongnu y vistas al río Namgang. 4,5★ (4.185 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Fortaleza de Jinjuseong es el castillo amurallado de piedra a orillas del río en Jinju, abierto todos los días de 9:00 a 18:00, sede del Museo Nacional de Jinju, el pabellón Chokseongnu y vistas al río Namgang. Calcula entre 1,5 y 2 horas, lleva calzado adecuado para caminar sobre la muralla y, si vas un fin de semana, llega justo a las 9:00, ya que el flujo de visitantes aumenta rápidamente después de las 11:00. Entre semana, todo el horario de 9:00 a 18:00 se mantiene tranquilo sin problemas.
 faq:
   - q: ¿Cuánto tiempo debería dedicar a la Fortaleza de Jinjuseong?
     a: Calcula entre 1,5 y 2 horas para recorrer la muralla, el pabellón Chokseongnu y el museo; añade más tiempo si quieres relajarte junto al río o asistir a algún evento.
@@ -24,7 +24,7 @@ Los locales simplemente la llaman Jinjuseong —"seong" significa sencillamente 
 
 ## Por qué ir
 
-Esto no es un castillo reconstruido tipo set de cine, con una sola torre y una tienda de regalos. Jinjuseong es un distrito histórico que se recorre a pie: murallas de piedra a las que puedes subir y caminar, varios pabellones restaurados, céspedes con sombra donde las familias extienden sus esteras, y el museo gestionado por la Universidad Nacional de Gyeongnam, que expone el papel de la fortaleza en los brutales asedios de la Guerra de Imjin del siglo XVI contra las fuerzas japonesas.
+Esto no es un castillo reconstruido tipo set de cine, con una sola torre y una tienda de regalos. Jinjuseong es un distrito histórico que se recorre a pie: murallas de piedra a las que puedes subir y caminar, varios pabellones restaurados, céspedes con sombra donde las familias extienden sus esteras, y el Museo Nacional de Jinju, que explica el papel de la fortaleza en los brutales asedios que sufrió a manos de las fuerzas japonesas durante la Guerra de Imjin, en el siglo XVI.
 
 El pabellón Chokseongnu, encaramado en un afloramiento rocoso justo encima del río, es el punto focal visual: sus aleros de madera enmarcados contra el agua de abajo son la imagen que la mayoría se lleva consigo. También hay un santuario y un monumento a Nongae, la gisaeng que, según una conocida tradición local, se lanzó al río junto con un general enemigo para impedir que escapara tras la caída de la ciudad en 1593.
 
@@ -40,11 +40,11 @@ Jinju no cuenta con sistema de metro, así que los autobuses locales o un taxi s
 
 Dedica entre 1,5 y 2 horas, más si quieres sentarte junto al río o leer todos los paneles del museo. Recorre primero la muralla en sí: es el eje de toda la visita y ofrece vistas panorámicas sobre el agua y hacia el perfil moderno de la ciudad. Vale la pena detenerse en el pabellón Chokseongnu en lugar de solo fotografiarlo y seguir de largo; es donde convergen la identidad de la fortaleza como emplazamiento militar y como lugar de duelo y memoria.
 
-El Museo de la Universidad Nacional de Gyeongnam, dentro del recinto, alberga artefactos de los asedios y es una buena pausa con aire acondicionado si visitas en el calor del verano. Durante el Festival de Faroles del Namgang de Jinju (Jinju Namgang Yudeung), que suele celebrarse en otoño, el recinto de la fortaleza y el río de abajo se llenan de faroles de papel flotantes, un ambiente completamente distinto al de un tranquilo paseo entre semana, y vale la pena planificar el viaje en torno a él si los festivales te interesan.
+El Museo Nacional de Jinju, dentro del recinto, ofrece exposiciones sobre la Guerra de Imjin y, gracias al aire acondicionado, es un buen lugar para hacer una pausa si vas en pleno calor del verano. Cierra los lunes. Durante el Festival de Faroles del Namgang de Jinju (Jinju Namgang Yudeung), que suele celebrarse en otoño, el recinto de la fortaleza y el río de abajo se llenan de faroles de papel flotantes, un ambiente completamente distinto al de un tranquilo paseo entre semana, y vale la pena planificar el viaje en torno a él si los festivales te interesan.
 
 ## Cuándo ir
 
-La fortaleza mantiene el mismo horario todos los días de la semana, así que no hay ningún día que evitar por cierre. Entre semana está tranquila durante todo el horario de apertura: puedes presentarte en cualquier momento entre las 9:00 y las 18:00 y esperar espacio de sobra. Los fines de semana son otra historia: el tramo tranquilo es temprano, de 9:00 a 10:00, antes de que los datos de afluencia muestren un aumento marcado a partir de las 11:00 y hasta el cierre. Si un fin de semana es tu única opción, llega a la apertura.
+La fortaleza mantiene el mismo horario todos los días de la semana, pero el museo que hay en su interior cierra los lunes. Entre semana está tranquila durante todo el horario de apertura: puedes presentarte en cualquier momento entre las 9:00 y las 18:00 y esperar espacio de sobra. Los fines de semana son otra historia: el tramo tranquilo es temprano, de 9:00 a 10:00, antes de que los datos de afluencia muestren un aumento marcado a partir de las 11:00 y hasta el cierre. Si un fin de semana es tu única opción, llega a la apertura.
 
 ## Cómo visitarla como un local
 

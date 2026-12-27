@@ -1,6 +1,6 @@
 ---
 title: 'Nurullaboy Palace: Khiva Travel Guide (4.3★)'
-description: Nurullaboy Palace sits just outside Khiva's walled old town, Itchan Kala, a short walk north of the Palvan Darvoza gate. 4.3★ (340 reviews). What visitors say, hours, and tips.
+description: Nurullaboy Palace sits just outside Khiva's walled old town, Itchan Kala, a short walk north of the west gate, Ota Darvoza. 4.3★ (340 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Khiva
 category: attraction
@@ -57,45 +57,30 @@ place:
 tags:
   - khiva
   - art gallery
-quickAnswer: >-
-  Nurullaboy Palace sits just outside Khiva's walled old town, Itchan Kala, a
-  short walk north of the Palvan Darvoza gate. It's open daily from 9am to 6pm
-  and stays quiet all weekend, so there's rarely a line at the ticket window.
-  Budget 45 minutes to an hour, and pair it with a walk back into Itchan Kala
-  since most tour groups skip this palace entirely.
+quickAnswer: Nurullaboy Palace sits just outside Khiva's walled old town, Itchan Kala, a short walk north of the west gate, Ota Darvoza. It's open daily from 9am to 6pm and stays quiet all weekend, so there's rarely a line at the ticket window. Budget 45 minutes to an hour, and pair it with a walk back into Itchan Kala since most tour groups skip this palace entirely.
 faq:
   - q: Where exactly is Nurullaboy Palace in Khiva?
-    a: >-
-      It's just outside the walled old town, Itchan Kala, north of the Palvan
-      Darvoza gate, about a 10-15 minute walk from inside the walls.
+    a: It's just outside the walled old town, Itchan Kala, north of the west gate, Ota Darvoza, about a 10-15 minute walk from inside the walls.
   - q: What are the opening hours?
-    a: >-
-      It's open daily, including weekends, from 9am to 6pm, with no midday
-      closure.
+    a: It's open daily, including weekends, from 9am to 6pm, with no midday closure.
   - q: When is it quietest to visit?
-    a: >-
-      Weekends stay quiet throughout the full 9am-6pm window, so there's no need
-      to time your visit around crowds here.
+    a: Weekends stay quiet throughout the full 9am-6pm window, so there's no need to time your visit around crowds here.
   - q: How long should I spend there?
-    a: >-
-      Most visitors need 45 minutes to an hour to walk through the reception
-      hall, harem courtyard, and museum rooms.
+    a: Most visitors need 45 minutes to an hour to walk through the reception hall, harem courtyard, and museum rooms.
   - q: Do I need a separate ticket from the Itchan Kala entry pass?
-    a: >-
-      Yes, Nurullaboy Palace has its own ticket window and isn't covered by the
-      general Itchan Kala monument pass, so bring cash.
+    a: Yes, Nurullaboy Palace has its own ticket window and isn't covered by the general Itchan Kala monument pass, so bring cash.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-27'
 ---
 
-Most visitors to Khiva never leave the walled city, so Nurullaboy Palace tends to sit half-empty even on weekends. That's its main appeal: a late-19th-century khan's residence with European-style stucco ceilings and mirrored halls, and almost nobody in the rooms with you.
+Most visitors to Khiva never leave the walled city, so Nurullaboy Palace tends to sit half-empty even on weekends. That's its main appeal: an early-20th-century khan's residence with European-style stucco ceilings and mirrored halls, and almost nobody in the rooms with you.
 
 The palace was built in the early 1900s for Muhammad Rahim Khan II's son, Asfandiyar Khan, at a point when Khiva's rulers were borrowing decor ideas from Russian and European visitors. That shows immediately. The reception rooms have painted plaster ceilings, chandeliers, and imported furniture that look out of place next to the carved wooden pillars and blue-tiled facades you'll have just seen inside Itchan Kala.
 
 ## Finding it outside the old walls
 
-Nurullaboy Palace stands outside Itchan Kala's fortifications, north of the Palvan Darvoza gate, at coordinates marked 99J4+P9C in Khiva. It's a walkable 10 to 15 minutes from the old town's northern entrance, past low mudbrick houses and a couple of tea stalls.
+Nurullaboy Palace stands outside Itchan Kala's fortifications, about 500 metres north of the west gate, Ota Darvoza, at coordinates marked 99J4+P9C in Khiva. It's an easy walk from the gate, past low mudbrick houses and a couple of tea stalls.
 
 There's no metro or bus system to speak of in Khiva. Most people arrive on foot from their guesthouse, or by taxi if they're coming straight from the train station or airport on the day they arrive.
 
@@ -127,6 +112,6 @@ Tickets are bought at a small window near the entrance, in cash, and are separat
 
 ## Combining it with the rest of Khiva
 
-Nurullaboy Palace works best as a bookend to a day inside Itchan Kala rather than a standalone destination. Walk out through Palvan Darvoza, see the palace, then loop back for lunch near the old town's tea houses.
+Nurullaboy Palace works best as a bookend to a day inside Itchan Kala rather than a standalone destination. Walk out through the west gate, Ota Darvoza, see the palace, then loop back for lunch near the old town's tea houses.
 
-Given its under-the-radar status compared to Khiva's headline sites, it's a reasonable stop even if you're short on time, since you won't lose half an hour standing in a queue. Visitors with only a single day in Khiva often skip it for that reason, which is exactly why it stays this uncrowded.
+Given its under-the-radar status compared to Khiva's headline sites, it's a reasonable stop even if you're short on time, since you won't lose half an hour standing in a queue. Visitors with only a single day in Khiva often skip it, which helps explain why it stays this uncrowded.

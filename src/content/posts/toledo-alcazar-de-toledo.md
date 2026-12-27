@@ -59,46 +59,26 @@ place:
 tags:
   - toledo
   - museum
-quickAnswer: >-
-  The Alcázar de Toledo sits on the highest point of Toledo's old town, a
-  squared granite fortress that now holds the Museo del Ejército (Army Museum).
-  It's open Tuesday to Sunday, 10am to 5pm, closed Mondays, and gets busiest on
-  weekends between 11am and 5pm, so an opening-time or late-afternoon visit
-  works best. Budget two to three hours for the museum collections, more if you
-  want to read every panel on the 1936 siege.
+quickAnswer: The Alcázar de Toledo sits on the highest point of Toledo's old town, a squared granite fortress that now holds the Museo del Ejército (Army Museum). It's normally open Tuesday to Sunday from 10am to 5pm, closed Mondays, and gets busiest on weekends between 11am and 5pm, so an opening-time visit works best. Budget two to three hours for the museum collections, bearing in mind that the Restoration of the Monarchy and 20th-century galleries are closed for renovation.
 faq:
   - q: What are the Alcázar de Toledo's opening hours?
-    a: >-
-      Tuesday to Sunday, 10am to 5pm. It's closed all day Monday. Hours can
-      shift around Spanish public holidays, so check the official site before
-      visiting.
+    a: Regular hours are Tuesday to Sunday from 10am to 5pm. Last admission is at 4:30pm, and staff begin clearing the galleries at 4:45pm. The museum normally closes on Mondays and closes each year on 1 and 6 January, 1 May and 24, 25 and 31 December. Check the official website for exceptional Monday openings.
   - q: How do I get to the Alcázar from central Toledo?
-    a: >-
-      It's a 10-minute uphill walk from Plaza de Zocodover, the city's main
-      square. From Toledo train station it's about 20 minutes on foot, uphill
-      the whole way, or a short taxi.
+    a: It's a 10-minute uphill walk from Plaza de Zocodover, the city's main square. From Toledo train station it's about 20 minutes on foot, uphill the whole way, or a short taxi ride.
   - q: How long should I plan to spend inside?
-    a: >-
-      Two to three hours covers the main galleries and the 1936 siege exhibits
-      properly. If you're short on time, a focused visit of about an hour hits
-      the highlights.
+    a: Two to three hours covers the main galleries that are open. If you're short on time, a focused visit of about an hour hits the highlights.
   - q: When should I go to avoid crowds?
-    a: >-
-      Avoid weekends between 11am and 5pm, when tour groups and day-trippers
-      from Madrid cluster here. A weekday visit, or arriving right at 10am
-      opening, is calmer.
+    a: Avoid weekends between 11am and 5pm, when tour groups and day-trippers from Madrid cluster here. A weekday visit, or arriving right at 10am opening, is calmer.
   - q: Is it worth booking tickets in advance?
-    a: >-
-      Yes, given how popular the site is year-round. Booking a timed ticket
-      online saves queueing at the door, particularly on weekends.
+    a: Yes, given how popular the site is year-round. Booking a timed ticket online saves queueing at the door, particularly on weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-27'
 ---
 
 You see the Alcázar long before you reach it: a square-cut block of pale stone on the city's highest ridge, visible from the train station, from the bridges, from almost anywhere in the Tagus valley below. Toledo was built around this hill by the Romans, and every power that followed, Visigoths, Moors, Castilian kings, put a fortress here. What stands now is largely a 16th-century rebuild ordered by Charles V, though the walls have been patched and rebuilt again since, most extensively after the building was gutted in 1936.
 
-That siege is the reason many Spaniards know the name at all. Nationalist forces held out here for two months during the Civil War while Republican troops besieged and shelled the building to ruins. The museum inside doesn't shy away from this; entire rooms are given over to the siege, with photographs, telegrams and the shattered original masonry left visible in places.
+That siege is the reason many Spaniards know the name at all. Nationalist forces held out here for two months during the Civil War while Republican troops besieged and shelled the building to ruins. Gallery H6, which covers the 20th century, is closed for renovation together with H5 on the Restoration of the Monarchy, and no reopening date has been announced.
 
 ## What's actually inside
 
@@ -110,7 +90,7 @@ The building now houses the Museo del Ejército, Spain's national army museum, a
 - The preserved office and command post used during the 1936 siege
 - Rotating temporary exhibitions on the ground floor
 
-Give yourself two to three hours if you read labels and watch the short documentary footage on the siege. An hour is enough for a fast pass through the highlights.
+Give yourself two to three hours if you read the labels throughout the open galleries. An hour is enough for a fast pass through the highlights.
 
 ## Getting there and orientation
 
@@ -120,7 +100,7 @@ Drivers should aim for one of the paid car parks near Puerta de Bisagra rather t
 
 ## When to go
 
-The Alcázar is closed on Mondays, open Tuesday through Sunday from 10am to 5pm. Confirm hours before you go, since museums here occasionally shift schedules around holidays.
+The Alcázar is normally closed on Mondays and open Tuesday to Sunday from 10am to 5pm. Last admission is at 4:30pm, and staff start clearing the galleries at 4:45pm. It opens on a few holiday Mondays, so check the official website.
 
 Weekends between 11am and 5pm are the busiest stretch, with tour groups and day-trippers from Madrid filling the entrance hall and the central courtyard at the same time. If you can, go on a weekday, or aim for the first hour after opening on any day before the coach groups arrive.
 
@@ -128,7 +108,7 @@ Weekends between 11am and 5pm are the busiest stretch, with tour groups and day-
 
 Given the volume of visitors this place gets, year-round, buying a timed ticket online in advance is worth the few minutes it takes, especially for weekend visits. At the door, tickets are sold at a counter just inside the main gate, and there's usually a separate queue for those who've already booked.
 
-Once inside, the museum is arranged over several floors around a central Renaissance courtyard, itself worth a slow look for the classical arcades and stone staircase. Free audio guides or included information panels (check current terms at the ticket desk) are in Spanish and English; if you want context on the 1936 siege specifically, look for the dedicated rooms on the upper floors rather than expecting it woven through every gallery.
+Once inside, the museum is arranged over several floors around a central Renaissance courtyard, itself worth a slow look for the classical arcades and stone staircase. Audio guides or information panels are in Spanish and English. If you're particularly interested in the 1936 siege, bear in mind that the 20th-century gallery is closed.
 
 ## Combining it with the rest of Toledo
 

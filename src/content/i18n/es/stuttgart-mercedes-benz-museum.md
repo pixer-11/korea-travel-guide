@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: stuttgart-mercedes-benz-museum
-srcHash: '017e9b490bbd'
+srcHash: '674c8a877a41'
 title: 'Museo Mercedes-Benz: guía de viaje de Stuttgart (4.8★)'
-description: El Museo Mercedes-Benz se encuentra en Mercedesstraße 100, en el barrio de Stuttgart-Bad Cannstatt, junto al Mercedes-Benz Arena, y abre de martes a domingo de 9am a 6pm. Con 4.8★ (57,134 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: El Museo Mercedes-Benz se encuentra en Mercedesstraße 100, en Stuttgart-Bad Cannstatt, junto al Mercedes-Benz Arena. Abre de martes a domingo de 9am a 6pm y cierra los lunes. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 5pm. Si va en sábado o domingo, preséntese a las 9am; si puede, elija un día laborable y resérvese entre tres y cuatro horas.
+description: El Museo Mercedes-Benz se encuentra en Mercedesstraße 100, en el barrio de Stuttgart-Bad Cannstatt, junto al MHPArena Stuttgart, y abre de martes a domingo de 9am a 6pm. Con 4.8★ (57,134 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
+quickAnswer: El Museo Mercedes-Benz se encuentra en Mercedesstraße 100, en Stuttgart-Bad Cannstatt, junto al MHPArena Stuttgart. Abre de martes a domingo de 9am a 6pm y cierra los lunes. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 5pm. Si va en sábado o domingo, preséntese a las 9am; si puede, elija un día laborable y resérvese entre tres y cuatro horas.
 faq:
   - q: ¿Cuál es el horario del Museo Mercedes-Benz?
-    a: 'Abre de martes a domingo, de 9am a 6pm, y cierra los lunes. Procure llegar al menos tres horas antes del cierre: al tratarse de un recorrido en un solo sentido, es difícil visitar con prisas las plantas inferiores.'
+    a: 'Abre de martes a domingo, de 9am a 6pm, y cierra los lunes. La taquilla cierra a las 5pm y la última entrada es a las 5:20pm, aunque ya tenga su entrada. Procure llegar al menos tres horas antes del cierre: al tratarse de un recorrido en un solo sentido, es difícil visitar con prisas las plantas inferiores.'
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Evite los fines de semana entre las 11am y las 5pm, que es la franja de mayor afluencia. Si su visita cae en sábado o domingo, llegue a la apertura de las 9am. Por lo general, un día laborable resulta la opción más cómoda.
   - q: ¿Cómo se llega al Museo Mercedes-Benz en transporte público?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto dura la visita?
     a: Calcule entre tres y cuatro horas para seguir las salas Leyenda, asomarse a las salas Colección y detenerse con calma ante la exposición de las Flechas de Plata. Una visita rápida lleva unas dos horas.
   - q: ¿Qué más se puede ver en los alrededores?
-    a: Justo al lado se encuentra el Mercedes-Benz Arena y, un poco más allá, el recinto festivo del Cannstatter Wasen. El casco antiguo de Bad Cannstatt y sus manantiales de aguas minerales quedan a un corto trayecto, mientras que el Museo Porsche se halla en Zuffenhausen, al otro lado de la ciudad.
+    a: Justo al lado se encuentra el MHPArena Stuttgart y, un poco más allá, el recinto festivo del Cannstatter Wasen. El casco antiguo de Bad Cannstatt y sus manantiales de aguas minerales quedan a un corto trayecto, mientras que el Museo Porsche se halla en Zuffenhausen, al otro lado de la ciudad.
 ---
 
 Una cápsula plateada lo eleva por un hueco de hormigón desnudo hasta lo más alto del edificio. Al abrirse las puertas, se entra en una sala en penumbra donde aguarda un caballo. Aquí la historia del automóvil comienza precisamente por aquello que vino a sustituir. A partir de ese momento, todo es descenso: nueve niveles de suaves rampas que recorren más de 130 años de ingeniería.
@@ -69,10 +69,10 @@ Se trata de uno de los museos con más reseñas de Alemania, y suele llenarse. L
 - **Pague con tarjeta.** Es el medio de pago habitual en la taquilla, en la tienda y en la cafetería.
 - **Deje el equipaje voluminoso en el guardarropa.** Las rampas son largas y, hacia el cuarto nivel, la mochila empieza a pesar.
 
-No planee llegar a última hora de la tarde. Las puertas se cierran a las 6pm y, al tratarse de un recorrido en un solo sentido, acabaría pasando a toda prisa por las plantas inferiores, que albergan los coches modernos y la sala de competición.
+No planee llegar a última hora de la tarde. La taquilla cierra a las 5pm y la última entrada es a las 5:20pm, aunque ya tenga su entrada. La exposición cierra a las 6pm y, al tratarse de un recorrido en un solo sentido, acabaría pasando a toda prisa por las plantas inferiores, que albergan los coches modernos y la sala de competición.
 
 ## Después de la última rampa: Bad Cannstatt y alrededores
 
-El museo está rodeado de recintos deportivos y festivos. Justo al lado se alza el Mercedes-Benz Arena, el estadio del VfB Stuttgart. Algo más allá se extiende el **Cannstatter Wasen**, la gran explanada que acoge la Fiesta de la Primavera de Stuttgart y, en otoño, el Cannstatter Volksfest, una de las mayores fiestas de la cerveza de Alemania.
+El museo está rodeado de recintos deportivos y festivos. Justo al lado se alza el MHPArena Stuttgart, el estadio del VfB Stuttgart. Algo más allá se extiende el **Cannstatter Wasen**, la gran explanada que acoge la Fiesta de la Primavera de Stuttgart y, en otoño, el Cannstatter Volksfest, una de las mayores fiestas de la cerveza de Alemania.
 
 Si le apetece ver algo distinto de los coches, el casco antiguo de Bad Cannstatt y sus manantiales de aguas minerales quedan a un corto trayecto; su tradición balnearia se remonta a varios siglos atrás. Si, por el contrario, desea seguir con los motores, el **Museo Porsche** se encuentra en Zuffenhausen, en el otro extremo de la ciudad. Muchos visitantes combinan ambos museos en un mismo fin de semana, aunque en un solo día resultaría una sobredosis de cromados.

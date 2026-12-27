@@ -20,26 +20,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:2002-04-Glasgow-Kibble-Palace-04.jpg"
 place:
-  id: "ChIJrRZlm8tFiEgREc4Z4w1Z1FY"
-  name: "Kibble Palace"
-  address: "Botanic Gardens, Glasgow G12 0UE, UK"
+  id: ChIJrRZlm8tFiEgREc4Z4w1Z1FY
+  name: Kibble Palace
+  address: Botanic Gardens, Glasgow G12 0UE, UK
   rating: 4.8
   userRatingsTotal: 873
-  googleMapsUrl: "https://maps.google.com/?cid=6256723698504027665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6256723698504027665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 55.878833799999995
   lng: -4.2882259
-  phone: "+44 141 276 1614"
-  openingHours:
-    - "Monday: 10:00 AM – 5:45 PM"
-    - "Tuesday: 10:00 AM – 5:45 PM"
-    - "Wednesday: 10:00 AM – 5:45 PM"
-    - "Thursday: 10:00 AM – 5:45 PM"
-    - "Friday: 10:00 AM – 5:45 PM"
-    - "Saturday: 10:00 AM – 5:45 PM"
-    - "Sunday: 10:00 AM – 5:45 PM"
+  phone: +44 141 276 1614
   busyness:
-    updated: 2026-10-01
+    updated: 2026-10-01T00:00:00.000Z
     weekdayQuiet:
       - 10
     weekendBusy:
@@ -48,24 +40,26 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_5946315a3177345a346345526745694674386d6c5a52724a496843"
+    venueId: ven_5946315a3177345a346345526745694674386d6c5a52724a496843
+  hoursOmitted: The glasshouse has seasonal closing times.
 tags:
   - "glasgow"
   - "hidden gem"
-quickAnswer: "Kibble Palace is the domed Victorian glasshouse inside Glasgow Botanic Gardens in the West End, a short walk from Hillhead subway station. It opens daily from 10am to 5:45pm and is calmest between 10am and 11am on weekdays. Avoid weekends between 11am and 4pm, when it is at its busiest."
+quickAnswer: Kibble Palace is the domed Victorian glasshouse inside Glasgow Botanic Gardens in the West End, a short walk from Hillhead subway station. It opens daily at 10am and is calmest between 10am and 11am on weekdays. It closes at 6pm in summer, and in winter you should plan to finish by 4pm. Avoid weekends between 11am and 4pm, when it is at its busiest.
 faq:
-  - q: "When is the quietest time to visit Kibble Palace?"
-    a: "Weekdays between 10am and 11am are the quietest. Avoid weekends between 11am and 4pm, the busiest period."
-  - q: "What are Kibble Palace's opening hours?"
-    a: "It opens daily from 10am to 5:45pm, the same hours every day of the week."
-  - q: "How do I get to Kibble Palace by public transport?"
-    a: "Take the Glasgow Subway to Hillhead, then walk about ten minutes north up Byres Road to the Botanic Gardens gate on Great Western Road. Buses along Great Western Road also stop at the gates."
-  - q: "How long should I spend there?"
-    a: "About 30 minutes for the glasshouse itself. Allow an hour or two if you add the Main Range glasshouses and the walk along the River Kelvin."
-  - q: "What is nearby?"
-    a: "Byres Road and Ashton Lane, the University of Glasgow, and Kelvingrove Art Gallery and Museum. You can reach Kelvingrove on foot along the Kelvin Walkway."
+  - q: When is the quietest time to visit Kibble Palace?
+    a: Weekdays between 10am and 11am are the quietest. Avoid weekends between 11am and 4pm, the busiest period.
+  - q: What are Kibble Palace's opening hours?
+    a: It opens daily at 10am and closes at 6pm in summer. In winter, plan to finish by 4pm.
+  - q: How do I get to Kibble Palace by public transport?
+    a: Take the Glasgow Subway to Hillhead, then walk about ten minutes north up Byres Road to the Botanic Gardens gate on Great Western Road. Buses along Great Western Road also stop at the gates.
+  - q: How long should I spend there?
+    a: About 30 minutes for the glasshouse itself. Allow an hour or two if you add the Main Range glasshouses and the walk along the River Kelvin.
+  - q: What is nearby?
+    a: Byres Road and Ashton Lane, the University of Glasgow, and Kelvingrove Art Gallery and Museum. You can reach Kelvingrove on foot along the Kelvin Walkway.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## A palace that travelled by water
 
@@ -95,7 +89,7 @@ The University of Glasgow's Gilbert Scott tower is a short walk south. Ashton La
 
 ## Timing it for a quiet glasshouse
 
-The glasshouse is open daily from 10am to 5:45pm, the same hours every day. Typical foot traffic shows the quietest window is 10am to 11am on weekdays. Arrive at opening and you may have the tree ferns largely to yourself.
+The glasshouse opens daily at 10am and closes at 6pm in summer. In winter, plan to finish by 4pm. Typical foot traffic shows the quietest window is 10am to 11am on weekdays. Arrive at opening and you may have the tree ferns largely to yourself.
 
 Weekends between 11am and 4pm are the time to avoid. That is when families and West End strollers fill the circular paths. The gardens outside close later than the glasshouse, so don't save Kibble for the end of a long afternoon walk.
 
@@ -104,4 +98,4 @@ This remains a quieter stop next to Glasgow's big museums. A few habits help:
 - **Keep to the paths.** The beds and pond edges are fragile, and the statues are not for climbing.
 - **Photograph without blocking.** The paths are narrow, so step aside for tripods and prams.
 - **Check events first.** The dome sometimes hosts concerts and exhibitions. The Glasgow Botanic Gardens pages on the city council site list closures.
-- **Pair it sensibly.** Do the glass first, then walk the Kelvin down to Kelvingrove Art Gallery and Museum.
+- **Pair it sensibly.** Visit the glasshouse first, then walk along the Kelvin down to Kelvingrove Art Gallery and Museum.

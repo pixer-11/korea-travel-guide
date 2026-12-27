@@ -57,25 +57,25 @@ place:
 tags:
   - bukhara
   - Bolo Hauz Mosque
-quickAnswer: Bolo Hauz Mosque sits on the northwestern edge of Bukhara's Ark fortress, facing a long stone pool that gives the site its name ("bolo hauz" means "by the pool"). It's a working mosque, not a museum, so dress modestly and expect prayer times to shape your visit. Go early (weekdays 7-10am or weekends 7-11am are quietest) and pair it with the Ark fortress just across the square.
+quickAnswer: Bolo Hauz Mosque sits on the northwestern edge of Bukhara's Ark fortress, facing a long stone pool that gives the site its name ("bolo hauz" means "by the pool"). It's a working mosque, not a museum, so dress modestly and expect prayer times to shape your visit. Go from 7am to 10am Tuesday to Friday or from 7am to 11am at weekends for the quietest visit, and pair it with the Ark fortress just across the square.
 faq:
   - q: How do I get to Bolo Hauz Mosque?
     a: It's a 15-20 minute walk from Lyabi Hauz plaza in central Bukhara, right beside the Ark fortress. Taxis and local tuk-tuks also serve this part of the old city.
   - q: What are the opening hours?
     a: Most days it's open 4:30am to 9:30pm; Mondays it opens later, at 10am. Hours can shift around holidays, so it's worth a quick check before you go.
   - q: When is the quietest time to visit?
-    a: Weekdays between 7am and 10am, or 7am to 11am on weekends. Arriving in this window means fewer people around the columns and pool.
+    a: From 7am to 10am Tuesday to Friday, or from 7am to 11am at weekends. Arriving in this window means fewer people around the columns and pool.
   - q: Is there an entrance fee?
     a: Unlike the Ark or Poi Kalyan, Bolo Hauz typically has no formal ticket booth. A donation box near the entrance is the usual way to contribute.
   - q: How long should I spend there?
     a: 20 to 30 minutes is enough to see the courtyard, columns, and mihrab tilework without rushing. It pairs easily with a longer visit to the Ark next door.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-27'
 ---
 You see the wooden columns before anything else. Twenty slender pillars, carved and painted in blues and ochres that have faded just enough to look earned, hold up a ceiling of muqarnas vaulting so dense it seems to drip downward like frozen honey.
 
-This is Bolo Hauz Mosque, built in 1712 as the official mosque for Bukhara's ruling emirs, who worshipped here on Fridays without having to leave the citadel. The Ark fortress looms just across the open square, close enough that you can walk between the two in under five minutes.
+This is Bolo Hauz Mosque, built in 1712 as the official mosque for Bukhara's ruling emirs, who worshipped here on Fridays. The Ark fortress looms just across the open square, close enough that you can walk between the two in under five minutes.
 
 ## Why this mosque still matters
 
@@ -97,18 +97,18 @@ Bolo Hauz sits right by the Ark fortress on Bukhara's western side, an easy 15-2
 
 The mosque's hours run long, 4:30am to 9:30pm most days, with a later 10am start on Mondays. That width matters: it means you can fold a visit around the Ark without rushing.
 
-Crowd patterns here run light overall, since Bolo Hauz doesn't pull the tour-bus numbers that hit the Ark or Poi Kalyan complex next door. For the quietest look at the columns, aim for early morning, well before the tour groups from the Ark and Poi Kalyan start moving through.
+Crowd patterns here run light overall, since Bolo Hauz doesn't pull the tour-bus numbers that hit the Ark or Poi Kalyan complex next door. For the quietest look at the columns, aim for early morning from Tuesday to Sunday, well before the tour groups from the Ark and Poi Kalyan start moving through.
 
 ## How to visit like a local
 
 Treat it as an active mosque first, sightseeing second. Shoulders and knees covered, shoes off before stepping onto the carpeted prayer area, and a quieter voice than you'd use outside.
 
-Friday midday is prayer time for the local congregation, come outside that window if you want unobstructed access to the columns and mihrab. Early morning, before the Ark's ticket booths even open, is when you'll likely have the courtyard to yourself.
+Friday midday is prayer time for the local congregation. Come outside that window if you want unobstructed access to the columns and mihrab. Early morning from Tuesday to Sunday, before the Ark's ticket booths even open, is when you'll likely have the courtyard to yourself.
 
 There's usually no separate ticket booth or turnstile at Bolo Hauz itself, unlike the paid monuments nearby. A small donation box near the entrance is the norm, and cash in small notes is the easiest way to contribute. Photography is generally fine in the courtyard; ask before photographing anyone at prayer.
 
-The mistake most visitors make is treating Bolo Hauz as a five-minute add-on before the Ark and rushing the ceiling. Sit on the edge of the pool for a few minutes first, the reflection of the painted columns in the water is half the reason this spot has stayed a favorite subject for painters and photographers for over a century.
+The mistake most visitors make is treating Bolo Hauz as a five-minute add-on before the Ark and rushing the ceiling. Sit on the edge of the pool for a few minutes first. The reflection of the painted columns in the water is half the reason this spot has stayed a favorite subject for painters and photographers for over a century.
 
 ## Nearby, in the same hour
 
-Once you've circled the mosque, the Ark fortress entrance is right across the square, and the Zindan (old prison) and Bukhara History Museum sit within its walls. Poi Kalyan, with its towering minaret and Kalyan Mosque, is a 10-minute walk southeast, making Bolo Hauz a natural first or last stop on a half-day loop through Bukhara's old citadel district.
+Once you've circled the mosque, the Ark fortress entrance is right across the square, with the Bukhara History Museum inside its walls. Leave the fortress to reach the Zindan, the old prison about 100 metres northeast of the Ark. Poi Kalyan, with its towering minaret and Kalyan Mosque, is a 10-minute walk southeast, making Bolo Hauz a natural first or last stop on a half-day loop through Bukhara's old citadel district.

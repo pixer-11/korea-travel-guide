@@ -55,20 +55,21 @@ place:
 tags:
   - "almaty"
   - "park"
-quickAnswer: "Ile-Alatau National Park is the mountain park on Almaty's southern edge, entered through gorges such as Big Almaty Gorge and Medeu, and the best time to go at the weekend is 9am–12pm. Saturday and Sunday afternoons, 12pm–6pm, are when the roads and viewpoints fill up. Choose one gorge, pay the ecological fee at the ranger checkpoint and allow at least half a day."
+quickAnswer: Ile-Alatau National Park is the mountain park on Almaty's southern edge, entered through gorges such as Big Almaty Gorge and Medeu, and the best time to go at the weekend is 9am–12pm. Saturday and Sunday afternoons, 12pm–6pm, are when the roads and viewpoints fill up. Choose one gorge, pay the ecological fee at the ranger checkpoint and allow at least half a day. Big Almaty Lake needs a full day, because private cars and taxis can't go up to it.
 faq:
-  - q: "How do I get to Ile-Alatau National Park from central Almaty?"
-    a: "Most visitors take a ride-hailing taxi (Yandex Go is the usual app) or a tour minibus. Ask for the gorge you want, such as Big Almaty Lake ('BAO') or Medeu, rather than the park office address. Arrange your ride back before you go up, because cars are scarce at the top."
-  - q: "When is the quietest time to visit?"
-    a: "At weekends, it's calmest from 9am to 12pm. Avoid Saturday and Sunday from 12pm to 6pm, when the roads and viewpoints are busiest."
-  - q: "How long should I spend in the park?"
-    a: "Allow half a day for Big Almaty Lake and a full day for a proper hike in a gorge such as Aksay or Butakovka. Choosing one gorge works better than trying to cover several."
-  - q: "What is the best season to visit?"
-    a: "June to September for green meadows and the lake at its brightest, and early autumn for yellow birch and aspen. Winter is mostly about skiing at Shymbulak. Road access changes with the season, so check the park's official site before you go."
-  - q: "Can I swim in Big Almaty Lake?"
-    a: "No. The lake is a reservoir that supplies Almaty's drinking water, so swimming isn't allowed and parts of the shore are fenced off. Most people go up for the view from the slope above the dam."
+  - q: How do I get to Ile-Alatau National Park from central Almaty?
+    a: Most visitors take a ride-hailing taxi (Yandex Go is the usual app) or a tour minibus. Give the driver the name of the gorge you want, not the park office address. For Big Almaty Lake a taxi takes you only as far as the GES-2 fork or the lower park checkpoint, because the road beyond is closed to private cars, motorcycles and e-bikes, and you walk from there. Arrange your ride back to town before you set off, because it's hard to find a car up there.
+  - q: When is the quietest time to visit?
+    a: At weekends, it's calmest from 9am to 12pm. Avoid Saturday and Sunday from 12pm to 6pm, when the roads and viewpoints are busiest.
+  - q: How long should I spend in the park?
+    a: Half a day is enough for Medeu and Shymbulak if you don't ski. Allow a full day for Big Almaty Lake, which you reach on foot, or for a proper hike in a gorge such as Aksay or Butakovka. Choosing one gorge works better than trying to cover several.
+  - q: What is the best season to visit?
+    a: June to September for green meadows and the lake at its brightest, and early autumn for yellow birch and aspen. Winter is mostly about skiing at Shymbulak. From November to April the lake lies under ice, and the way up is snowy with a risk of avalanches. Road access changes with the season, so check the park's official site before you go.
+  - q: Can I swim in Big Almaty Lake?
+    a: No. The lake supplies Almaty's drinking water, so swimming is banned, and you may not go near the shore or the dam either. You look at it from the viewpoints above.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Where Almaty's streets give out
@@ -81,25 +82,29 @@ The draw is how close it all is. Dark Tian Shan spruces grow up the slopes in na
 
 The park is a set of valleys, not a single trail. Each gorge runs south from the city and has its own character:
 
-- **Big Almaty Gorge:** the road up to Big Almaty Lake, the park's best-known view.
-- **Medeu and Shymbulak:** the high-altitude skating rink and the ski resort on the park's edge, with a cable car climbing above them.
+- **Big Almaty Gorge:** the long walk up to Big Almaty Lake, the park's best-known view. The road is closed to private cars.
+- **Medeu and Shymbulak:** the ski resort on the park's edge, with a cable car up from Medeu. The high-altitude skating rink at Medeu is closed while it's rebuilt, with completion planned for the end of 2027.
 - **Butakovka:** a forested valley with a waterfall walk that suits families.
 - **Kim-Asar:** a short, steep ridge walk above Medeu with views back over the city.
 - **Aksay:** a longer valley with routes heading towards the high passes.
 
-If you only have half a day, pick one gorge and do it properly. Try to fit in three and you'll spend most of the day in a taxi.
+If you only have half a day, pick one gorge and do it properly, and leave Big Almaty Lake for a day with more time. Try to fit in three and you'll spend most of the day in a taxi.
 
 ## Big Almaty Lake
 
 The lake is the photo everyone comes for. It's a turquoise reservoir at roughly 2,500m, sitting in a bowl of bare peaks. The colour comes from glacial flour held in the water, and it changes from milky green to deep blue as the summer goes on.
 
-The lake supplies Almaty's drinking water, so swimming isn't allowed and parts of the shore are fenced off. Most visitors climb the slope above the dam for the classic shot of the water with the peaks behind it. The air is noticeably thinner up here. Walk slowly, especially if you came straight up from the city that morning.
+You can't drive there. The road has been closed to private cars since 2020, and since April 2026 motorcycles, e-scooters and e-bikes are banned as well. A taxi takes you to the GES-2 fork or the lower park checkpoint, and city bus 28 runs to the Kokshoky stop in the gorge. By the paved road it's about 15km on foot from the bottom, with more than 1,000m of climbing. Count on 4 to 6 hours up and 3 to 4 hours down.
+
+The signposted Marmar trail is much shorter, at about 5.3km. It was finished in December 2026, and the city recommends it to walkers. It has steps with handrails on the steep parts, three viewpoints and shelters. Check the forecast, start early and leave enough time to be down before dark.
+
+The lake supplies Almaty's drinking water, so swimming is banned and you may not go near the shore or the dam. You look at it from the viewpoints above. Carry your passport, because the lake is in a border area. The air is noticeably thinner up here. Walk slowly, especially if you came straight up from the city that morning.
 
 ## Checkpoints, taxis and trail manners
 
-Every gorge has a ranger checkpoint at the park boundary. That's where you pay the ecological fee. The current rate is posted at the booth and on the park's official site. Keep some ID on you while you're in the park.
+Every gorge has a ranger checkpoint at the park boundary. That's where you pay the ecological fee. The current rate is posted at the booth and on the park's official site. Keep your passport on you while you're in the park.
 
-Most people get there by ride-hailing taxi, with Yandex Go the usual app in Almaty, or on a tour minibus from the centre. Drivers know the gorge names better than any street address. Ask for "BAO", short for Bolshoe Almatinskoe Ozero, rather than the park office on Abay Street.
+Most people get there by ride-hailing taxi, with Yandex Go the usual app in Almaty, or on a tour minibus from the centre. Drivers know the gorge names better than any street address, so don't give them the park office on Abay Street. For the lake, say "BAO", short for Bolshoe Almatinskoe Ozero, and expect to be dropped at the barrier. Before you book a tour to the lake, ask how far its vehicle goes and how much of the way you walk.
 
 Getting a car back down is the hard part. Agree a waiting time with your driver, or book the return before you lose signal. On the trails, the expectations are simple:
 
@@ -125,4 +130,4 @@ The mountains are a different climate from the city below. Pack for altitude:
 - **Water and snacks:** the cafés are mostly around Medeu and Shymbulak, with little in the other gorges.
 - **Shoes with grip:** the paths are gravel and loose stone, not paving.
 
-Allow half a day for the lake and a full day for a proper hike in any of the gorges.
+Allow a full day for the lake or for a proper hike in any of the gorges, and half a day for Medeu and Shymbulak without skiing.

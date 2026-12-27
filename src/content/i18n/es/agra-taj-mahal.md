@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: agra-taj-mahal
-srcHash: '819ac31eb687'
+srcHash: '162d230bb21e'
 title: 'Taj Mahal: guía de viaje de Agra (4,6★)'
 description: 'El Taj Mahal se encuentra en Agra, en el barrio de Tajganj, en la orilla sur del río Yamuna. 4,6★ (253.866 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Taj Mahal se encuentra en Agra, en el barrio de Tajganj, en la orilla sur del río Yamuna. Se trata de un monumento muy visitado, así que conviene reservar las entradas con horario fijo por internet y elegir el turno del amanecer para evitar tanto el calor como las aglomeraciones. Calcule entre dos y tres horas de visita, más si hace cola para entrar a la cámara interior del mausoleo.
+quickAnswer: El Taj Mahal se encuentra en Agra, en el barrio de Tajganj, en la orilla sur del río Yamuna. Se trata de un monumento muy visitado, así que conviene reservar las entradas con horario fijo por internet y elegir el turno del amanecer para evitar tanto el calor como las aglomeraciones. Calcule entre dos y tres horas de visita, incluida la cola para entrar en la cámara interior del mausoleo. Con una entrada ordinaria puede permanecer en el recinto un máximo de tres horas.
 faq:
   - q: ¿Cómo consigo las entradas para el Taj Mahal?
     a: Reserve con antelación por internet a través del portal oficial de venta de entradas de la ASI. Los visitantes extranjeros pagan una tarifa más alta que los ciudadanos indios, y la reserva online permite evitar la cola en la taquilla.
   - q: ¿A qué hora conviene visitarlo para evitar las multitudes?
-    a: Llegue justo cuando abren las puertas, al amanecer. A partir de media mañana llegan los grupos organizados, y las colas para entrar en la cámara interior del mausoleo se alargan al máximo hacia el mediodía.
+    a: Esté en la puerta a la hora de apertura, media hora antes de la salida del sol. A partir de media mañana llegan los grupos organizados, y las colas para entrar en la cámara interior del mausoleo se alargan al máximo hacia el mediodía.
   - q: ¿El Taj Mahal cierra algún día?
     a: Tradicionalmente cierra los viernes por las oraciones en la mezquita del recinto. Conviene confirmar los días de cierre actuales antes del viaje, ya que los horarios pueden cambiar.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
-    a: Entre dos y tres horas bastan para recorrer los jardines, la plataforma principal y el interior del mausoleo. Añada más tiempo si quiere hacer cola para entrar en la cámara interior o fotografiar el monumento desde distintos ángulos.
+    a: Entre dos y tres horas bastan para recorrer los jardines y la plataforma principal, hacer cola para entrar en la cámara interior y sacar fotos. La entrada ordinaria tiene una validez de tres horas y, si se queda más tiempo, tendrá que pagar un suplemento al salir.
   - q: ¿Cómo se llega al Taj Mahal desde el centro de Agra?
     a: La estación de tren de Agra Cantt está a unos 6 km de distancia; tome un taxi de tarifa prepagada o un mototaxi (auto-rickshaw) hasta las puertas de Tajganj, ya que los vehículos privados no pueden acercarse directamente al complejo.
 ---
 
 ## La primera vista de la cúpula
 
-Se accede por una de las tres puertas (este, oeste o sur), que conducen hasta la Gran Puerta de arenisca roja, la Darwaza-i-Rauza. Al atravesar su arco, la cúpula de mármol blanco aparece enmarcada como en una fotografía. El emperador mogol Shah Jahan construyó el complejo en el siglo XVII como mausoleo para su esposa Mumtaz Mahal, y las obras tardaron unas dos décadas en completarse.
+Se accede por la puerta este o la puerta oeste. La puerta sur es solo de salida. Ambas entradas conducen hasta la Gran Puerta de arenisca roja, la Darwaza-i-Rauza. Al atravesar su arco, la cúpula de mármol blanco aparece enmarcada como en una fotografía. El emperador mogol Shah Jahan construyó el complejo en el siglo XVII como mausoleo para su esposa Mumtaz Mahal, y las obras tardaron unas dos décadas en completarse.
 
 La simetría lo es todo aquí. Los cuatro minaretes se inclinan levemente hacia afuera en las esquinas, una solución de ingeniería pensada para que, en caso de terremoto, cayeran alejándose de la tumba. Los jardines están divididos en cuatro cuadrantes por canales de agua de mármol elevados, siguiendo el trazado persa charbagh, concebido para reflejar el paraíso.
 
@@ -40,11 +40,11 @@ Al otro lado del río, el jardín inacabado de Mehtab Bagh ofrece una vista desp
 - La estación de tren más cercana es Agra Cantt, a unos 6 km de distancia; hay mototaxis (auto-rickshaws) y taxis de tarifa prepagada que llegan hasta Tajganj.
 - Antes de subir a la plataforma de mármol se entregan cubrezapatos, o bien hay que ir descalzo.
 
-Conviene reservar al menos entre dos y tres horas para la visita. Los fotógrafos suelen quedarse más tiempo para captar cómo cambia la luz sobre la cúpula entre el amanecer y la media mañana.
+Conviene reservar entre dos y tres horas para la visita. La luz sobre la cúpula cambia desde el amanecer hasta media mañana, así que los fotógrafos suelen aprovechar las tres horas completas que permite la entrada ordinaria.
 
 ## Cómo visitarlo como un local
 
-Olvídese de encontrar un momento de tranquilidad: este es uno de los monumentos más visitados del mundo, así que lo mejor es planear la visita en torno a las multitudes en lugar de esperar evitarlas. Entrar al amanecer, justo cuando abren las puertas, es lo más parecido a tener algo de espacio antes de que lleguen los autobuses de turistas a media mañana.
+Olvídese de encontrar un momento de tranquilidad: este es uno de los monumentos más visitados del mundo, así que lo mejor es planear la visita en torno a las multitudes en lugar de esperar evitarlas. Entrar justo cuando abren las puertas, media hora antes de la salida del sol, es lo más parecido a tener algo de espacio antes de que lleguen los autobuses de turistas a media mañana.
 
 Cerca de las taquillas se agrupan los guías; conviene acordar el precio antes de empezar y tener en cuenta que los guías certificados por la ASI llevan una credencial identificativa. Es habitual dar una pequeña propina en efectivo tanto a los guías como a los encargados de los cubrezapatos.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taiyuan-yingze-park
-srcHash: '2dbc68dfed20'
+srcHash: 'fd26cc427ea1'
 title: 'Parque Yingze: Guía de viaje de Taiyuan'
 description: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, Taiyuan, a poca distancia en taxi o autobús al oeste del centro de la ciudad.
-quickAnswer: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, Taiyuan, a poca distancia en taxi o autobús al oeste del centro de la ciudad. Se trata de un gran parque público construido alrededor de un lago, frecuentado por los habitantes locales para sus paseos matutinos más que por turistas, por lo que no tendrá que lidiar con multitudes ni siquiera los fines de semana. Los fines de semana, el momento más tranquilo para visitarlo es cualquier hora entre las 9:00 y las 20:00, evitando el tramo de mayor afluencia, de 14:00 a 20:00.
+quickAnswer: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, Taiyuan, a poca distancia en taxi o autobús al oeste del centro de la ciudad. Se trata de un gran parque público construido alrededor de un lago, más popular entre los habitantes locales para sus paseos matutinos que como parada en los circuitos turísticos. Los fines de semana, venga entre las 9:00 y las 11:00, ya que la mayor afluencia se concentra de 14:00 a 20:00.
 faq:
   - q: ¿Cómo se llega al parque Yingze en Taiyuan?
     a: Se ubica en el número 218 de Ying Ze Da Jie, en el distrito de Yingze, y se puede llegar en taxi, con una aplicación de transporte privado o en los autobuses urbanos que circulan por Yingze Da Jie.
   - q: ¿Qué se puede hacer en el parque Yingze?
     a: Se puede recorrer el sendero que bordea el lago (de 45 minutos a una hora), observar o unirse a los grupos que practican tai chi por la mañana, pasear en bote de pedales por el lago durante los meses más cálidos y caminar por los jardines de rocalla.
   - q: ¿Cuál es el mejor momento para visitarlo con tranquilidad?
-    a: Los fines de semana se puede pasear cómodamente entre las 9:00 y las 20:00; conviene llegar antes de las 14:00 para evitar el tramo de mayor afluencia del fin de semana, que va de 14:00 a 20:00.
+    a: Los fines de semana, de 9:00 a 11:00. Llegue, como muy tarde, antes de las 14:00, ya que la franja de mayor afluencia del fin de semana va de 14:00 a 20:00.
   - q: ¿Hay que pagar entrada?
     a: Los parques públicos de este tamaño en China suelen ser gratuitos, aunque puede haber pequeñas tarifas para los botes de pedales o para algunas secciones especiales de jardines; conviene confirmar las normas vigentes al llegar.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -34,11 +34,11 @@ Una vez dentro, la señalización está mayormente en chino, por lo que descarga
 
 ## Cuándo ir
 
-Según los patrones de visita previstos, los fines de semana se puede pasear cómodamente en cualquier momento entre las 9:00 y las 20:00. El tramo de mayor afluencia los fines de semana va de 14:00 a 20:00, cuando llegan familias y grupos después del almuerzo, así que una visita más temprana durante el fin de semana permite evitar esa acumulación de gente.
+Los fines de semana, la franja más tranquila es la de 9:00 a 11:00. El tramo de mayor afluencia va de 14:00 a 20:00, cuando llegan familias y grupos después del almuerzo, así que una visita más temprana durante el fin de semana permite evitar esa acumulación de gente.
 
 Con una calificación de 4.4 basada en un número modesto pero constante de reseñas, se trata de un parque que los habitantes locales usan a diario y no de una parada dominada por grupos turísticos; para quienes visitan Taiyuan, sigue siendo un lugar poco conocido.
 
-La primavera y el otoño son las estaciones más agradables para dar un paseo largo, dado que Shanxi tiene veranos calurosos e inviernos fríos y secos. En cualquier época del año, ir temprano por la mañana tiene su recompensa: los grupos de tai chi y senderos más tranquilos, antes de que el calor del mediodía atraiga a más paseantes.
+La primavera y el otoño son las estaciones más agradables para dar un paseo largo, dado que Shanxi tiene veranos calurosos e inviernos fríos y secos. En cualquier época del año, si va temprano por la mañana, podrá ver a los grupos que practican tai chi y dar un paseo antes de que llegue el calor del mediodía.
 
 ## Cómo integrarse en el paseo junto al lago
 

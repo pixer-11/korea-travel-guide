@@ -7,7 +7,7 @@ description: 'The Palm Fountain se encuentra en The Pointe, en Palm Jumeirah, co
 quickAnswer: The Palm Fountain se encuentra en The Pointe, en Palm Jumeirah, con espectáculos todas las noches de 18:00 a 22:30 (los sábados y domingos se extiende hasta medianoche). Conviene llegar antes de las 19:30 para conseguir un sitio junto a la barandilla antes de los primeros grandes espectáculos, y aprovechar para cenar en alguno de los restaurantes frente al agua de The Pointe. Ver el espectáculo es gratis, y una vez cae la noche las funciones se repiten aproximadamente cada 30 minutos.
 faq:
   - q: ¿Cuáles son los horarios de los espectáculos de The Palm Fountain?
-    a: La plaza en sí permanece abierta de 6:00 a 22:30 de lunes a viernes, y de 6:00 a medianoche los sábados y domingos. Una vez oscurece, los espectáculos se repiten a intervalos durante toda la noche; conviene confirmar el horario vigente en el lugar, ya que puede cambiar.
+    a: La plaza en sí permanece abierta de 18:00 a 22:30 de lunes a viernes, y de 18:00 a medianoche los sábados y domingos. Una vez oscurece, los espectáculos se repiten a intervalos durante toda la noche; conviene confirmar el horario vigente en el lugar, ya que puede cambiar.
   - q: ¿Hay que pagar entrada?
     a: No, ver los espectáculos de la fuente es gratuito. Solo se gasta dinero si se come o se bebe en alguno de los restaurantes del paseo de The Pointe.
   - q: ¿Cómo se llega a The Palm Fountain sin coche?

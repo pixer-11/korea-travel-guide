@@ -96,7 +96,7 @@ faq:
       Deichtorhallen contemporary art halls are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-27'
 ---
 
 ## Three buildings, one ticket
@@ -115,12 +115,12 @@ Nearby hangs *The Sea of Ice*, Friedrich's grinding pile of pack-ice slabs with 
 
 Start early in the chronology and the light changes. The Grabow Altarpiece by Master Bertram dates from 1379–83. It was made for Hamburg's St. Petri church, and its painted creation scenes are full of tiny animals. Master Francke's work from the early 1400s sits close by, a reminder that Hamburg was a serious Hanseatic city long before it was a modern port.
 
-From there the Dutch rooms bring Rembrandt and his contemporaries. Then the nineteenth-century French and German galleries pick up the thread. You will find:
+From there the Dutch rooms bring Rembrandt and his contemporaries. Then the nineteenth-century French and German galleries pick up the thread. Parts of this route are closed for renovations running into 2027, and no reopening date has been announced for all the affected rooms. You will find:
 
 - Édouard Manet's *Nana*, the painting rejected by the 1877 Salon
 - Max Liebermann, the Berlin Impressionist the museum collected early
 - Edvard Munch, including his *Madonna*
-- German Expressionists, rebuilt after the Nazi-era "degenerate art" seizures
+- A collection of German Expressionist works rebuilt after the Nazi-era "degenerate art" seizures
 
 Much of this collecting began under Alfred Lichtwark, director from 1886 to 1914. He pushed the museum to buy living artists and Hamburg subjects.
 

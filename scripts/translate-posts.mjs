@@ -31,6 +31,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { fixCjkBold, brokenBoldLine, literalBoldCount } from './lib/cjk-bold.mjs';
+import { faqInStep } from './lib/faq-in-step.mjs';
 import { dashBody, dashFields } from './lib/dash-prose.mjs';
 import { unstarFields } from './lib/stray-asterisks.mjs';
 import { solarEveFields } from './lib/new-years-eve.mjs';
@@ -808,7 +809,7 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
     title: out.title,
     description: out.description || out.title,
     ...(out.quickAnswer ? { quickAnswer: out.quickAnswer } : {}),
-    faq: Array.isArray(out.faq) ? out.faq.filter((f) => f?.q && f?.a) : [],
+    faq: faqInStep(out.faq, data.faq),
   };
   // Korean/Japanese write ranges with a tilde ("4~5월", "11시~12시"). In Markdown a
   // tilde is the strikethrough marker, so two of them in one paragraph struck out

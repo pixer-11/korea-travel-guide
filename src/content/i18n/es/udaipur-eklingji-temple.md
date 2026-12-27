@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: udaipur-eklingji-temple
-srcHash: 'd5c8dd659872'
+srcHash: '63d6317ecebd'
 title: 'Templo de Eklingji: Guía de Viaje de Udaipur (4.8★)'
 description: 'El templo de Eklingji se encuentra a unos 22 km al norte de Udaipur, en Kailashpuri, y solo abre en tres franjas horarias al día: de 5 a 9h, de 11 a 13h y de 17 a 19:30h. 4.8★ (5.008 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El templo de Eklingji se encuentra a unos 22 km al norte de Udaipur, en Kailashpuri, y solo abre en tres franjas horarias al día: de 5 a 9h, de 11 a 13h y de 17 a 19:30h. Conviene ir a primera hora de la mañana o al atardecer para el aarti (ceremonia de oración), cuando el santuario de mármol negro se llena de campanas, humo de incienso y luz de lámparas de aceite. Calcule entre 45 y 90 minutos, más el tiempo de desplazamiento, y vista de forma recatada, ya que se trata de un templo en activo y no de un museo.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: No se exige un ticket formal para el acceso general; es costumbre dejar una pequeña donación en el santuario, aunque no es obligatoria.
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
-    a: Calcule entre 45 minutos y una hora para ver el santuario principal y recorrer los santuarios más pequeños del patio, además del tiempo de desplazamiento desde Udaipur.
+    a: Calcule entre 45 y 90 minutos para ver el santuario principal y los santuarios más pequeños del patio, además del tiempo de desplazamiento desde Udaipur.
   - q: ¿Se pueden visitar sitios cercanos en el mismo viaje?
     a: 'Sí: los templos en ruinas de Nagda y los templos de Sas-Bahu están cerca y suelen combinarse con la visita a Eklingji.'
 ---
@@ -46,7 +46,7 @@ Reserve entre 45 minutos y una hora para recorrer los pequeños santuarios del p
 
 Si puede madrugar, llegue dentro de la franja de 5 a 9h: la luz es suave, el patio está más fresco y el aarti matutino suele desarrollarse con menos prisas que el vespertino. La franja de 17 a 19:30h es la otra opción principal, y es cuando el templo se siente más animado, ya que coincide con la puesta de sol.
 
-Evite intentar visitarlo durante el intervalo de 13 a 17h, ya que el templo permanece simplemente cerrado y no hay ningún lugar sombreado cerca donde esperar cómodamente. Los lunes suelen atraer algo más de afluencia debido a la vinculación real del templo, así que, si busca una visita más tranquila, mejor opte por una mañana entre semana.
+Evite intentar visitarlo durante el intervalo de 13 a 17h, ya que el templo permanece simplemente cerrado y no hay ningún lugar sombreado cerca donde esperar cómodamente. Los lunes suelen atraer algo más de afluencia debido a la vinculación real del templo, así que, si busca una visita más tranquila, opte por una mañana de martes a viernes.
 
 ## Cómo visitarlo como un local
 
@@ -54,6 +54,6 @@ Vista como lo haría para cualquier templo hindú en funcionamiento: hombros y r
 
 Los artículos de cuero (cinturones, carteras, bolsos) por lo general no están permitidos en el interior, así que es mejor dejarlos en el vehículo y no en la entrada. No existe una taquilla formal para turistas; la entrada es gratuita, aunque es costumbre —y se agradece, sin ser obligatorio— dejar una pequeña donación en el santuario.
 
-Las normas sobre fotografía son estrictas en torno al santuario interior, y a menudo se pide dejar el teléfono con el personal de seguridad o en el vehículo. Se trata de un lugar de peregrinación muy conocido, no de un rincón inexplorado, por lo que los horarios de aarti congregan a devotos genuinos: quédese en la parte trasera del patio en lugar de abrirse paso hacia delante, y siga el ejemplo de quienes lo rodean en vez de fotografiar la ceremonia en sí.
+Las normas sobre fotografía son estrictas en torno al santuario interior. Está prohibido llevar teléfonos móviles en todo el recinto del templo, incluso si están apagados. Se trata de un lugar de peregrinación muy conocido, no de un rincón inexplorado, por lo que los horarios de aarti congregan a devotos genuinos: quédese en la parte trasera del patio en lugar de abrirse paso hacia delante, y siga el ejemplo de quienes lo rodean en vez de fotografiar la ceremonia en sí.
 
 Si solo puede hacer una visita, que sea la del aarti vespertino: la transición de la luz del día a la oscuridad iluminada por lámparas dentro del santuario de mármol negro es, sin duda, el momento más memorable que vivirá aquí.

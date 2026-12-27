@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: qingdao-zhanshan-temple
-srcHash: '4a188be4a065'
+srcHash: '04ba2f4f55f3'
 title: 'Templo Zhanshan: guía de viaje de Qingdao'
 description: El templo Zhanshan se encuentra en Zhi Quan Lu, en el distrito de Shinan, Qingdao, en las laderas bajas del monte Zhan Shan, cerca de la Torre de Televisión de Qingdao.
-quickAnswer: El templo Zhanshan se encuentra en Zhi Quan Lu, en el distrito de Shinan, Qingdao, en las laderas bajas del monte Zhan Shan, cerca de la Torre de Televisión de Qingdao. Se trata de un templo budista en activo, construido en 1945, que todavía no forma parte del circuito turístico masivo, por lo que la visita suele ser tranquila y sin aglomeraciones. Conviene reservar entre 45 minutos y una hora, preferiblemente por la mañana, antes de que los incensarios se llenen de fieles habituales.
+quickAnswer: El templo Zhanshan se encuentra en Zhi Quan Lu, en el distrito de Shinan, Qingdao, en las laderas bajas del monte Zhan Shan, cerca de la Torre de Televisión de Qingdao. Se trata de un templo budista en activo, fundado en 1934, que todavía no forma parte del circuito turístico masivo, por lo que la visita suele ser tranquila y sin aglomeraciones. Conviene reservar entre 45 minutos y una hora, preferiblemente por la mañana, antes de que los incensarios se llenen de fieles habituales.
 faq:
   - q: ¿Cómo se llega al templo Zhanshan en Qingdao?
-    a: Lo mejor es tomar un taxi o un coche de aplicación hasta el número 2 de Zhi Quan Lu, en el distrito de Shinan, cerca de la base del monte Zhan Shan y de la Torre de Televisión de Qingdao. Como no hay parada de metro directa, lo habitual es combinar un breve trayecto en taxi con una corta caminata cuesta arriba.
+    a: Lo mejor es tomar un taxi o un coche de aplicación hasta el número 4 de Zhiquan Road, en el distrito de Shinan, cerca de la base del monte Zhan Shan y de la Torre de Televisión de Qingdao. Como no hay parada de metro directa, lo habitual es combinar un breve trayecto en taxi con una corta caminata cuesta arriba.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Conviene calcular entre 45 minutos y una hora para recorrer sin prisas la estupa, el campanario, el salón de Buda y los salones de oración, y algo más de tiempo si se quiere permanecer un rato en el patio.
   - q: ¿Hay que pagar entrada?
@@ -20,13 +20,13 @@ faq:
 
 ## Qué es este lugar
 
-El templo Zhanshan data de 1945, lo que lo convierte en relativamente moderno para los estándares de los templos chinos, aunque no por ello deja de ser un monasterio en pleno funcionamiento y no una reconstrucción pensada para turistas. El conjunto asciende por la base del monte Zhan Shan, en el distrito de Shinan, con una estupa, un campanario, un salón de Buda y varios salones de oración distribuidos en terrazas escalonadas.
+El templo Zhanshan data de 1934, lo que lo convierte en relativamente moderno para los estándares de los templos chinos, aunque no por ello deja de ser un monasterio en pleno funcionamiento y no una reconstrucción pensada para turistas. El conjunto asciende por la base del monte Zhan Shan, en el distrito de Shinan, con una estupa, un campanario, un salón de Buda y varios salones de oración distribuidos en terrazas escalonadas.
 
 Monjes y fieles laicos utilizan a diario estos espacios, por lo que, según la hora, es posible escuchar cánticos o percibir el humo del incienso. Cuenta con una sólida valoración de 4,5 por parte de los visitantes, pese a mantenerse bastante al margen de la ruta turística habitual de Qingdao.
 
 ## Cómo llegar y acceder
 
-La dirección es Zhi Quan Lu n.º 2, distrito de Shinan, cerca de la Torre de Televisión de Qingdao, en el monte Zhan Shan, una de las colinas bajas del centro de la ciudad. Los taxistas lo conocen por su nombre; si se utiliza una aplicación de transporte, conviene escribir directamente "Zhanshan Temple" o "湛山寺", ya que la numeración de las calles cercanas no es del todo coherente.
+La dirección es Zhiquan Road n.º 4, distrito de Shinan, cerca de la Torre de Televisión de Qingdao, en el monte Zhan Shan, una de las colinas bajas del centro de la ciudad. Los taxistas lo conocen por su nombre; si se utiliza una aplicación de transporte, conviene escribir directamente "Zhanshan Temple" o "湛山寺", ya que la numeración de las calles cercanas no es del todo coherente.
 
 Al no haber estación de metro justo a la puerta, la opción práctica es llegar en taxi o autobús y completar el trayecto con una breve caminata cuesta arriba. Es recomendable llevar calzado fácil de quitar, ya que algunos salones exigen descalzarse antes de entrar.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: edinburgh-princes-street-gardens
-srcHash: 'ba0416bb0d88'
+srcHash: 'dd536902e6fd'
 title: 'Jardines de Princes Street: guía de viaje de Edimburgo (4.7★)'
 description: En pleno centro de Edimburgo, los Jardines de Princes Street (Princes Street Gardens) ocupan un largo valle verde entre Princes Street, en la Ciudad Nueva, y la roca sobre la que se alza el castillo, a pocos pasos de la estación de Waverley. Con 4.7★ (27,301 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En pleno centro de Edimburgo, los Jardines de Princes Street (Princes Street Gardens) ocupan un largo valle verde entre Princes Street, en la Ciudad Nueva, y la Castle Rock, la roca que sostiene el castillo de Edimburgo. La estación de Waverley queda a pocos pasos. Las horas más tranquilas son de 7am–10am cualquier día y, entre semana, también de 8pm–9pm. Los fines de semana conviene evitar la franja de 12pm–8pm, cuando el césped se llena de gente.
+quickAnswer: En pleno centro de Edimburgo, los Jardines de Princes Street (Princes Street Gardens) ocupan un largo valle verde entre Princes Street, en la Ciudad Nueva, y la Castle Rock, la roca que sostiene el castillo de Edimburgo. La estación de Waverley queda a pocos pasos. Las horas más tranquilas son de 7am a 10am todos los días. Los fines de semana conviene evitar las tardes, cuando el césped se llena de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar los Jardines de Princes Street?
-    a: De 7am–10am, cualquier día. Entre semana vuelve a haber calma de 8pm–9pm. Evite los fines de semana de 12pm–8pm, que es cuando más gente hay.
+    a: De 7am a 10am, cualquier día. Evite las tardes de los fines de semana, que es cuando más gente hay.
   - q: ¿Cómo se llega a los Jardines de Princes Street?
     a: La estación de Waverley da directamente a los Jardines del Este, y el tranvía tiene paradas a lo largo de Princes Street. Desde la Ciudad Vieja, se puede bajar a pie por el Mound o por las escaleras situadas bajo el castillo.
   - q: ¿Cuál es el horario?
-    a: Las puertas abren de 7am–9:35pm, pero el horario varía según la estación y algunas zonas cierran durante los eventos. Antes de ir, consulte la web del Ayuntamiento de Edimburgo (City of Edinburgh Council).
+    a: Las puertas abren a las 7am. En invierno cierran a última hora de la tarde, a las 6pm como muy tarde, y el resto del año, al anochecer. Algunas zonas cierran durante los eventos. Antes de ir, consulte la web del Ayuntamiento de Edimburgo (City of Edinburgh Council).
   - q: ¿Cuánto tiempo conviene dedicarles?
-    a: Reserve 1–2 horas para recorrer los Jardines del Este y los del Oeste. Necesitará más tiempo si sube los 287 peldaños del monumento a Scott o visita la Scottish National Gallery, en el Mound.
+    a: Reserve 1–2 horas para recorrer los Jardines del Este y los del Oeste. Necesitará más tiempo si sube los 221 peldaños del monumento a Scott o visita la Scottish National Gallery, en el Mound.
   - q: ¿Qué hay cerca?
     a: El castillo de Edimburgo se alza justo encima. En el Mound se encuentran la Scottish National Gallery y la Royal Scottish Academy; en el extremo oeste, la iglesia de St Cuthbert. La Royal Mile queda a una breve subida.
 ---
@@ -31,7 +31,7 @@ Los jardines quedan divididos en dos por el Mound, un terraplén de tierra sobre
 
 Como casi todos los monumentos se alinean junto a los senderos principales, basta con dar una vuelta para verlos prácticamente todos.
 
-- **Monumento a Scott (Scott Monument):** esta aguja victoriana, ennegrecida por el hollín, se erigió en honor de sir Walter Scott. Una estrecha escalera interior de 287 peldaños sube hasta sus miradores. Las entradas se venden en la base.
+- **Monumento a Scott (Scott Monument):** esta aguja victoriana, ennegrecida por el hollín, se erigió en honor de sir Walter Scott. Una estrecha escalera interior de 221 peldaños sube hasta sus miradores. Las entradas se venden en la base.
 - **Reloj floral (Floral Clock):** se halla en el acceso a los Jardines del Oeste desde el Mound. Cada año se vuelve a plantar y lleva marcando la hora desde 1903.
 - **Fuente Ross (Ross Fountain):** una recargada fuente de hierro fundido, restaurada hace pocos años, que tiene como telón de fondo la muralla del castillo.
 - **Wojtek, el oso soldado:** una escultura de bronce dedicada al oso que sirvió en el ejército polaco durante la Segunda Guerra Mundial.
@@ -41,11 +41,11 @@ En el extremo occidental se alzan la iglesia de St Cuthbert y su cementerio. Par
 
 ## Cuándo ir
 
-Este es uno de los espacios verdes más visitados de Escocia, de modo que el momento elegido importa. La franja más tranquila es de 7am–10am, todos los días de la semana. Entre semana, la calma vuelve de 8pm–9pm.
+Este es uno de los espacios verdes más visitados de Escocia, de modo que el momento elegido importa. La franja más tranquila es de 7am a 10am todos los días de la semana.
 
-Los fines de semana, evite el horario de 12pm–8pm. Es el periodo de mayor afluencia: no queda un banco libre y el césped bajo el castillo se llena de gente de pícnic.
+Evite las tardes de los fines de semana. Es el periodo de mayor afluencia: no queda un banco libre y el césped bajo el castillo se llena de gente de pícnic.
 
-Las puertas abren de 7am–9:35pm, aunque el horario del parque cambia según la estación. Consulte en la web del Ayuntamiento de Edimburgo (City of Edinburgh Council) el horario del mes en curso. En invierno, los Jardines del Este acogen el mercado navideño. Por Hogmanay, la Nochevieja escocesa, los Jardines del Oeste se convierten en recinto de conciertos con entrada, por lo que algunas zonas se cierran.
+Las puertas abren a las 7am. En invierno cierran a última hora de la tarde, a las 6pm como muy tarde, y el resto del año, al anochecer. Consulte en la web del Ayuntamiento de Edimburgo (City of Edinburgh Council) el horario del mes en curso. En invierno, los Jardines del Este acogen el mercado navideño. Por Hogmanay, la Nochevieja escocesa, los Jardines del Oeste se convierten en recinto de conciertos con entrada, por lo que algunas zonas se cierran.
 
 ## Disfrutar de los jardines como un edimburgués
 

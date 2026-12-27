@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: washington-dc-united-states-botanic-garden
-srcHash: '690a3e2aea9c'
+srcHash: '5beb842be4a0'
 title: 'Jardín Botánico de Estados Unidos: guía de viaje de Washington DC'
-description: 'El Jardín Botánico de Estados Unidos se encuentra en Maryland Avenue SW, al pie del Capitolio, y la entrada es gratuita todos los días de 10 a 17 h. 4.8★ (18.897 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Botánico de Estados Unidos se encuentra en Maryland Avenue SW, al pie del Capitolio, y la entrada es gratuita todos los días de 10 a 17 h. Los fines de semana se llena rápido, así que conviene ir entre las 10 y las 11 de la mañana, justo tras la apertura, si se quiere disfrutar a solas de la jungla de cristal del Invernadero. Se trata de una parada muy popular, por lo que hay que contar con bastante afluencia al mediodía los sábados y domingos, y reservar entre 60 y 90 minutos para la visita.
+description: 'El Jardín Botánico de Estados Unidos se encuentra en Maryland Avenue SW, al pie del Capitolio, y la entrada es gratuita de 10 a 17 h todos los días excepto el día de Navidad. 4.8★ (18.897 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Botánico de Estados Unidos se encuentra en Maryland Avenue SW, al pie del Capitolio, y la entrada es gratuita de 10 a 17 h todos los días excepto el día de Navidad. Los fines de semana se llena rápido, así que conviene ir entre las 10 y las 11 de la mañana, justo tras la apertura, si se quiere disfrutar a solas de la jungla de cristal del Invernadero. Se trata de una parada muy popular, por lo que hay que contar con bastante afluencia al mediodía los sábados y domingos, y reservar entre 60 y 90 minutos para la visita.
 faq:
   - q: ¿Es gratuita la entrada al Jardín Botánico de Estados Unidos?
-    a: Sí, la entrada es gratuita todos los días y no hace falta reservar entrada. Abre a diario de 10 a 17 h.
+    a: Sí, el acceso es gratuito y no hace falta sacar entrada. El Invernadero abre de 10 a 17 h. El Jardín Nacional al aire libre abre a las 7:30 h y cierra a las 17 h, salvo del 1 de abril al 15 de septiembre, cuando cierra a las 19 h. Ambos cierran el día de Navidad.
   - q: ¿Cuál es el mejor momento para evitar aglomeraciones?
-    a: Entre semana el ambiente se mantiene tranquilo durante todo el horario de 10 a 17 h. Los fines de semana, conviene llegar entre las 10 y las 11 de la mañana, antes de que aumente la afluencia al mediodía.
+    a: Entre semana, el Invernadero está tranquilo durante todo su horario de apertura, de 10 a 17 h. Los fines de semana, conviene llegar entre las 10 y las 11 de la mañana, antes de que aumente la afluencia al mediodía.
   - q: ¿Cuál es la estación de metro más cercana?
     a: Federal Center SW, servida por las líneas Blue, Orange y Silver, está a poca distancia a pie de la entrada del jardín en Maryland Avenue SW.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -28,9 +28,9 @@ Si se viene desde los museos Smithsonian, el paseo hacia el este por el Mall es 
 
 ## Dentro del invernadero
 
-Al cruzar las puertas, la temperatura y la humedad cambian de inmediato: el Invernadero está dividido en salas independientes, cada una con su propio microclima. La sala de la Jungla cuenta con una pasarela elevada de dos pisos que sitúa al visitante a la altura de las hojas de palmera y las epífitas adheridas a los troncos de los árboles.
+Al cruzar las puertas, la temperatura y la humedad cambian de inmediato: el Invernadero está dividido en salas independientes, cada una con su propio microclima. Desde la entreplanta elevada de la sala de los Trópicos (The Tropics), las hojas de palmera y las epífitas adheridas a los troncos de los árboles quedan a la altura de los ojos.
 
-En otras zonas se encuentra una sala del Desierto repleta de cactus y suculentas, una sala de Plantas Medicinales organizada según lo que trata cada especie, y un pabellón de Orquídeas que rota su exhibición para que casi siempre haya alguna floreciendo. La sala de Especies Raras y Amenazadas es más pequeña y fácil de pasar de largo, pero merece la pena detenerse en ella, ya que alberga plantas extintas o casi desaparecidas en estado silvestre.
+En otras zonas se encuentra una sala del Desierto repleta de cactus y suculentas, una sala de Plantas Medicinales organizada según lo que trata cada especie, y un pabellón de Orquídeas que rota su exhibición para que casi siempre haya alguna floreciendo. La galería de Conservación Vegetal (Plant Conservation) es más pequeña y es fácil pasar de largo, pero merece la pena detenerse en ella porque alberga plantas extintas o casi desaparecidas en estado silvestre.
 
 ## La breve temporada del jardín de mariposas
 
@@ -40,25 +40,25 @@ En invierno el jardín sigue en pie, pero no se observa la misma actividad. Conv
 
 ## Cómo evitar las aglomeraciones del fin de semana
 
-Se trata de uno de los jardines botánicos más visitados del país, y los fines de semana lo demuestran. El patrón de afluencia aquí es claro: entre semana el ambiente se mantiene manejable durante todo el horario de 10 a 17 h, pero los fines de semana la afluencia se dispara entre el mediodía y las 17 h.
+Se trata de uno de los jardines botánicos más visitados del país, y los fines de semana lo demuestran. Entre semana, el Invernadero se puede recorrer sin grandes aglomeraciones de 10 a 17 h, pero los fines de semana la afluencia se dispara entre el mediodía y las 17 h.
 
-Si la visita es un sábado o domingo, conviene llegar justo a la apertura y aprovechar la franja de 10 a 11 h antes del pico del mediodía. Una visita entre semana, a casi cualquier hora, es la opción más sencilla si el horario lo permite.
+Si la visita es un sábado o domingo, conviene llegar justo cuando abre el Invernadero y aprovechar la franja de 10 a 11 h antes del pico de afluencia del mediodía. Una visita entre semana, a casi cualquier hora, es la opción más sencilla si el horario lo permite.
 
-- Entre semana: tranquilo todo el día, de 10 a 17 h
+- Entre semana: el Invernadero está tranquilo de 10 a 17 h
 - Fin de semana temprano: de 10 a 11 h es el momento más calmado
 - Fin de semana a evitar: de mediodía a 17 h hay mucha afluencia
 
-## El Jardín Nacional y su vista desde la azotea
+## El Jardín Nacional y la azotea del Invernadero
 
-Al oeste del Invernadero, el Jardín Nacional (National Garden) al aire libre incluye un Jardín de Rosas, un Jardín Regional con especies nativas del Atlántico Medio y un Jardín Acuático de las Primeras Damas con un estanque reflectante circular. Es un buen lugar para relajarse después del aire cálido y húmedo del Invernadero.
+Al oeste del Invernadero, el Jardín Nacional (National Garden) al aire libre incluye un Jardín de Rosas, un Jardín Regional con especies nativas del Atlántico Medio y un Jardín Acuático de las Primeras Damas con un estanque reflectante circular. El Jardín Nacional abre antes que el Invernadero, a las 7:30 h. Es un buen lugar para relajarse después del aire cálido y húmedo del Invernadero.
 
 No conviene saltarse el jardín de la azotea del Invernadero si está abierto durante la visita; se trata de un espacio más pequeño, pero ofrece una vista elevada poco habitual hacia la cúpula del Capitolio. El personal en la entrada puede indicar si ese día está accesible.
 
 ## Cómo leer las etiquetas de las plantas como un experto en horticultura
 
-Cada ejemplar del Invernadero lleva una pequeña etiqueta con su nombre común, su nombre científico y su región de origen, el mismo sistema que emplean los jardines botánicos de todo el mundo. Vale la pena dedicar tiempo a leer algunas en cada sala; es la forma más rápida de entender por qué el dosel de la sala de la Jungla luce tan distinto de la extensión a ras de suelo de la sala del Desierto.
+Cada ejemplar del Invernadero lleva una pequeña etiqueta con su nombre común, su nombre científico y su región de origen, el mismo sistema que emplean los jardines botánicos de todo el mundo. Vale la pena dedicar tiempo a leer algunas en cada sala. Es la forma más rápida de entender por qué el dosel vegetal de la sala de los Trópicos es tan distinto de la vegetación que se extiende a ras de suelo en la sala del Desierto.
 
-En general, la fotografía está permitida en todo el recinto, aunque los trípodes pueden resultar incómodos en los pasillos más estrechos de la jungla durante las horas de mayor afluencia. Si una sala se siente abarrotada, lo mejor es volver a ella más tarde durante la visita en lugar de forzar el paso; el recorrido es lo bastante compacto como para que regresar apenas cueste tiempo.
+En general, la fotografía está permitida en todo el recinto, pero para usar trípode se necesita un permiso y su uso está prohibido durante las horas de mayor afluencia. Conviene solicitar el permiso con al menos una semana de antelación, ya que no se garantiza que se conceda el mismo día. Si una sala se siente abarrotada, lo mejor es volver a ella más tarde durante la visita en lugar de forzar el paso; el recorrido es lo bastante compacto como para que regresar apenas cueste tiempo.
 
 ## Cómo planificar aprovechando la entrada gratuita
 

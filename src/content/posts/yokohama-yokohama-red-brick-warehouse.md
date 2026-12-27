@@ -27,60 +27,41 @@ gallery:
 place:
   id: ChIJSXGAhfhcGGARcz3MKth9lJQ
   name: Yokohama Red Brick Warehouse
-  address: '1-chōme-1-1 Shinkō, Naka Ward, Yokohama, Kanagawa 231-0001, Japan'
+  address: 1-chōme-1-1 Shinkō, Naka Ward, Yokohama, Kanagawa 231-0001, Japan
   rating: 4.1
   userRatingsTotal: 44921
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10706320581550947699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10706320581550947699&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.452632099999995
   lng: 139.6428944
   phone: +81 45-227-2002
   openingHours:
-    - 'Monday: 11:00 AM – 8:00 PM'
-    - 'Tuesday: 11:00 AM – 8:00 PM'
-    - 'Wednesday: 11:00 AM – 8:00 PM'
-    - 'Thursday: 11:00 AM – 8:00 PM'
-    - 'Friday: 11:00 AM – 8:00 PM'
-    - 'Saturday: 11:00 AM – 8:00 PM'
-    - 'Sunday: 11:00 AM – 8:00 PM'
+    - 'Monday: 10:00 AM – 8:00 PM'
+    - 'Tuesday: 10:00 AM – 8:00 PM'
+    - 'Wednesday: 10:00 AM – 8:00 PM'
+    - 'Thursday: 10:00 AM – 8:00 PM'
+    - 'Friday: 10:00 AM – 8:00 PM'
+    - 'Saturday: 10:00 AM – 8:00 PM'
+    - 'Sunday: 10:00 AM – 8:00 PM'
+  hoursSource: https://www.yokohama-akarenga.jp/faq/
 tags:
   - yokohama
   - local market
-quickAnswer: >-
-  Yokohama Red Brick Warehouse (Yokohama Akarenga Soko) sits in the Shinko
-  waterfront district of Naka Ward, a short walk from Minato Mirai and
-  Bashamichi Station. Both buildings are open daily from 11am to 8pm, and it's
-  genuinely crowded, so aim for a weekday late morning if you want to browse the
-  shops without shuffling through a queue. Budget about 90 minutes for the two
-  warehouses, more if there's a seasonal market running on the plaza outside.
+quickAnswer: Yokohama Red Brick Warehouse (Yokohama Akarenga Soko) sits in the Shinko waterfront district of Naka Ward, a short walk from Minato Mirai and Bashamichi Station. Building 1 is open daily from 10am to 7pm and Building 2 from 11am to 8pm, and it's genuinely crowded, so aim for a weekday late morning if you want to browse the shops without shuffling through a queue. Budget about 90 minutes for the two warehouses, more if there's a seasonal market running on the plaza outside.
 faq:
   - q: What's the nearest station to the Red Brick Warehouse?
-    a: >-
-      Bashamichi Station on the Minatomirai Line is closest, about a 10-minute
-      walk toward the harbor. Nihon-odori Station on the same line is a similar
-      distance.
+    a: Bashamichi Station on the Minatomirai Line is closest, about a 10-minute walk toward the harbor. Nihon-odori Station on the same line is a similar distance.
   - q: What are the opening hours?
-    a: >-
-      Both buildings are open daily from 11am to 8pm, with no variation by day
-      of the week.
+    a: Building 1 is open daily from 10am to 7pm and Building 2 from 11am to 8pm, with no variation by day of the week.
   - q: How long should I plan to spend there?
-    a: >-
-      Around 90 minutes covers both buildings and the plaza at a normal pace.
-      Add extra time if a seasonal market or festival is running outside.
+    a: Around 90 minutes covers both buildings and the plaza at a normal pace. Add extra time if a seasonal market or festival is running outside.
   - q: Is it crowded?
-    a: >-
-      Yes, it's one of the most-visited spots on the Yokohama waterfront.
-      Weekday late mornings are noticeably calmer than weekends or evenings
-      after 6pm.
+    a: Yes, it's one of the most-visited spots on the Yokohama waterfront. Weekday late mornings are noticeably calmer than weekends or evenings after 6pm.
   - q: What else is nearby?
-    a: >-
-      Landmark Tower, Cup Noodles Museum, and the Cosmo World ferris wheel are
-      all within a 15-20 minute walk, and Yamashita Park is an easy add to the
-      south.
+    a: Landmark Tower, Cup Noodles Museum, and the Cosmo World ferris wheel are all within a 15-20 minute walk, and Yamashita Park is an easy add to the south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 
 Two long brick buildings sit end to end on a pier in Yokohama's Shinko district, facing the harbor where cargo ships once tied up. That's the whole premise: this was a customs warehouse for the Port of Yokohama, built in the early twentieth century, and it's now a shopping and event space without having lost the shape of what it was.
@@ -109,11 +90,11 @@ Even with nothing scheduled, the plaza gives you a clean, unobstructed view acro
 
 ## Handling the crowds
 
-This is one of the most visited attractions on the Yokohama waterfront, not a quiet find, and weekends bring real crowds, especially when a seasonal market is running on the plaza. If you want the buildings closer to empty, go on a weekday morning shortly after the 11am opening.
+This is one of the most visited attractions on the Yokohama waterfront, not a quiet find, and weekends bring real crowds, especially when a seasonal market is running on the plaza. If you want the buildings closer to empty, go on a weekday morning shortly after Building 2 opens at 11am, when both buildings are open.
 
 Evenings after 6pm get busier again as the harbor lights come on and the plaza fills with people out for a walk after dinner. If your priority is photos of the brick facade lit up at night, accept the crowd as part of the scene rather than fighting it.
 
-Both buildings close at 8pm every day of the week, with no early or late exceptions, so don't plan a post-dinner browse expecting the shops to still be open. Check any specific store's hours separately since some close earlier than the building itself.
+Building 1 closes at 7pm and Building 2 at 8pm, so don't plan a post-dinner browse expecting the shops to still be open. Check any specific store's hours separately since some close earlier than the building itself.
 
 ## Pairing it with the rest of the waterfront
 

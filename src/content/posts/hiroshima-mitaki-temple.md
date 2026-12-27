@@ -63,14 +63,14 @@ faq:
   - q: How long should I plan to spend there?
     a: Most visitors spend 45 minutes to just over an hour walking the main paths; add extra time to reach the upper waterfalls, which see fewer visitors.
   - q: When is the quietest time to visit?
-    a: Foot-traffic data shows it stays calm across an 8am-5pm window on both weekdays and weekends; try to avoid Saturday and Sunday between 9am and 4pm when it's busiest.
+    a: On weekdays it stays calm all day, most of all right at 8am and after 4pm. On Saturday and Sunday come at 8am, because 9am to 4pm is the busiest stretch.
   - q: Is there an entrance fee?
     a: There's no formal ticket booth; a small donation at the entrance box is customary, so it's worth carrying some cash.
   - q: What's the best time of year to visit?
     a: Mid-November to early December for fall foliage around the pagoda and waterfalls; spring offers fresh greenery and light cherry blossoms near the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Mitaki Temple is worth the detour
@@ -93,13 +93,13 @@ Higher up, the pagoda stands in a small clearing, its dark wood and curved eaves
 
 ## When to go
 
-Fall foliage (mid-November into early December) is the signature season, when the maples around the pagoda and waterfalls turn vivid red against the dark stone and cedar. Spring brings a quieter show of fresh green and scattered cherry blossoms near the entrance. According to foot-traffic patterns, the temple stays calm through an 8am–5pm window on both weekdays and weekends, genuinely rare for a foliage-season attraction in Japan, though weekend crowds do build between 9am and 4pm, so arriving right at opening or after mid-afternoon gives you the emptiest paths and best light for photos, especially filtering through the trees in early morning.
+Fall foliage (mid-November into early December) is the signature season, when the maples around the pagoda and waterfalls turn vivid red against the dark stone and cedar. Spring brings a quieter show of fresh green and scattered cherry blossoms near the entrance. Weekdays are the calmer choice. On weekends the crowds build between 9am and 4pm, so arrive right at the 8am opening for the emptiest paths and the best light through the trees.
 
 ## How to visit like a local
 
-There's no ticket booth turnstile or timed-entry system, you simply walk in, though a small donation box near the entrance is customary, and change is worth carrying for this. Bow slightly at the main gate before entering, as you would at any Shingon temple, and keep voices low near the Hondo and the atomic bomb memorial pagoda, which locals treat as a place of quiet reflection rather than a photo backdrop.
+There's no ticket booth, turnstile or timed-entry system. You simply walk in, though it's customary to leave a small donation in the box near the entrance, so bring some change. Bow slightly at the main gate before entering, as you would at any Shingon temple, and keep voices low near the Hondo and the atomic bomb memorial pagoda, which locals treat as a place of quiet reflection rather than a photo backdrop.
 
-The biggest mistake visitors make is treating Mitaki as a quick 20-minute add-on between the Peace Park and dinner; the paths reward slower walking, and the upper waterfalls are easy to miss if you turn back too soon. Wear shoes you can slip off easily for the temple hall, and bring a bit of cash for the small tea house near the entrance selling local sweets, cards aren't the norm here.
+The biggest mistake visitors make is treating Mitaki as a quick 20-minute add-on between the Peace Park and dinner; the paths reward slower walking, and the upper waterfalls are easy to miss if you turn back too soon. Wear shoes you can slip off easily for the temple hall, and bring a bit of cash for the small tea house near the entrance selling local sweets. Cards aren't the norm here.
 
 Combine the visit with a walk back down through the residential streets toward Mitaki Station rather than retracing your steps exactly, since the neighborhood itself offers a low-key look at everyday Hiroshima life away from the memorial sites downtown.
 

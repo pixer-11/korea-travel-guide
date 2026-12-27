@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: abu-dhabi-louvre-abu-dhabi
-srcHash: 'b8d3fa635e65'
+srcHash: 'abafbc683900'
 title: 'Louvre Abu Dabi: Guía de Viaje (4.7★)'
 description: 'El Louvre Abu Dabi, situado en la isla de Saadiyat, merece medio día completo: entre 2 y 3 horas para las galerías, más el tiempo necesario para recorrer la cúpula y el paseo marítimo. 4.7★ (40.583 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
-quickAnswer: 'El Louvre Abu Dabi, situado en la isla de Saadiyat, merece medio día completo: entre 2 y 3 horas para las galerías, más el tiempo necesario para recorrer la cúpula y el paseo marítimo. Cierra los lunes, y abre de 10:00 a 18:30 de martes a jueves, y hasta las 20:30 de viernes a domingo. En fin de semana la previsión no marca ninguna franja tranquila y hay mucha afluencia de 10:00 a 19:00, así que conviene llegar después de las 19:00, antes del cierre de las 20:30.'
+quickAnswer: 'El Louvre Abu Dabi, situado en la isla de Saadiyat, merece medio día completo: entre 2 y 3 horas para las galerías, más el tiempo necesario para recorrer la cúpula y el paseo marítimo. Las galerías abren de 10:00 a 18:30 de lunes a jueves y hasta las 20:30 de viernes a domingo. Los fines de semana hay mucha afluencia de 10:00 a 19:00, así que llegue a más tardar a las 17:30 para recorrer todas las galerías o poco después de las 19:00 para una visita más breve.'
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar el Louvre Abu Dabi?
     a: Calcule un mínimo de dos a tres horas para las galerías permanentes, y prácticamente medio día si además quiere ver una exposición temporal, pasear por el paseo marítimo o comer en el propio recinto.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: Los fines de semana, la previsión de afluencia no marca ninguna franja tranquila. La multitud empieza a crecer desde el mismo momento de la apertura y se mantiene hasta las 19:00, así que llegar después de las 19:00, antes del cierre de las 20:30, es la mejor opción.
+    a: Los fines de semana, la previsión de afluencia no marca ninguna franja tranquila. Los fines de semana la afluencia sigue siendo alta hasta alrededor de las 19:00, así que para una visita breve lo mejor es llegar poco después de las 19:00. La taquilla cierra a las 19:30 y la última entrada es a las 20:00.
   - q: ¿El Louvre Abu Dabi cierra algún día?
-    a: Sí, permanece cerrado todo el lunes. Abre de 10:00 a 18:30 de martes a jueves, y de 10:00 a 20:30 de viernes a domingo.
+    a: No, las galerías abren todos los días a las 10:00. Cierran a las 18:30 de lunes a jueves y a las 20:30 de viernes a domingo, con última entrada media hora antes del cierre. El museo antes cerraba los lunes y algunas páginas todavía lo indican, así que si tiene previsto ir ese día, consulte el calendario de venta de entradas.
   - q: ¿Cómo se llega a la isla de Saadiyat sin coche?
     a: No existe una línea de metro directa hasta la isla de Saadiyat, así que la mayoría de los visitantes toma un taxi, un servicio de VTC o un traslado organizado. El trayecto desde el centro de Abu Dabi dura entre 20 y 30 minutos.
   - q: ¿Conviene reservar las entradas con antelación?
@@ -45,9 +45,9 @@ En el exterior, el museo está literalmente rodeado de agua: el Golfo llega hast
 
 ## Cuándo ir
 
-El museo permanece cerrado todo el lunes, así que conviene no planear la visita ese día. De martes a jueves abre de 10:00 a 18:30; de viernes a domingo el horario se extiende hasta las 20:30, algo que vale la pena aprovechar si se quiere ver la cúpula iluminada al atardecer.
+Las galerías abren de 10:00 a 18:30 de lunes a jueves. De viernes a domingo permanecen abiertas hasta las 20:30. La última entrada es media hora antes del cierre y la taquilla cierra una hora antes. La zona bajo la cúpula permanece abierta hasta la medianoche, con última entrada a las 23:00, así que puede ver la cúpula iluminada cualquier noche.
 
-Los fines de semana la afluencia aumenta rápidamente, y la multitud crece desde el mismo momento de la apertura. Si quiere evitar las aglomeraciones, llegue después de las 19:00 en fin de semana o, si lo prefiere, visítelo un día entre semana después de las 17:00.
+Los fines de semana la afluencia aumenta rápidamente, y la multitud crece desde el mismo momento de la apertura. Para una visita breve, llegue poco después de las 19:00 en fin de semana o poco después de las 17:00 entre semana. Para recorrer las galerías, llegue al menos dos o tres horas antes del cierre.
 
 ## Dónde comer
 
@@ -57,7 +57,7 @@ Si prefiere comer fuera del recinto, la isla de Saadiyat cuenta con algunos beac
 
 ## Cómo visitarlo como un local
 
-El Louvre Abu Dabi es una de las atracciones más visitadas de los Emiratos Árabes Unidos, así que conviene tratarlo como el museo concurrido que es, no como un hallazgo tranquilo. La clave para evitar las aglomeraciones está en el horario: conviene ir después de las 19:00 en fin de semana, o después de las 17:00 entre semana, en lugar de acudir en las horas de más afluencia, que empiezan con la apertura de las 10:00.
+El Louvre Abu Dabi es una de las atracciones más visitadas de los Emiratos Árabes Unidos, así que conviene tratarlo como el museo concurrido que es, no como un hallazgo tranquilo. Para una visita más tranquila y breve, vaya poco después de las 19:00 en fin de semana o poco después de las 17:00 entre semana. Si quiere ver las galerías permanentes, reserve al menos dos o tres horas antes del cierre.
 
 Compre la entrada en línea con antelación: es la forma habitual en que los residentes y locales visitan el museo, ya que permite saltarse por completo la cola de la taquilla y dirigirse directamente al control de seguridad. En el recinto se puede pagar con tarjeta o pago móvil casi tanto como en efectivo.
 

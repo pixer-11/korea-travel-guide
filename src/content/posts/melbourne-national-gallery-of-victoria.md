@@ -44,12 +44,12 @@ place:
 tags:
   - melbourne
   - museum
-quickAnswer: The National Gallery of Victoria is on St Kilda Road in Southbank, Melbourne, about a 10-minute walk south of Flinders Street Station over Princes Bridge. It opens 10am to 5pm every day. Go on a weekday, when it stays calm right through opening hours, and try not to arrive after midday on weekends, when crowds build until closing.
+quickAnswer: The National Gallery of Victoria is on St Kilda Road in Southbank, Melbourne, about a 10-minute walk south of Flinders Street Station over Princes Bridge. It opens from 10am to 5pm every day except Christmas Day. Go on a weekday, when it stays calm right through opening hours, and try not to arrive after midday on weekends, when crowds build until closing.
 faq:
   - q: When is the quietest time to visit the National Gallery of Victoria?
     a: Weekdays. The gallery stays calm the whole time it's open on weekdays, 10am to 5pm. Weekends are busiest from 12pm to 5pm, so if you have to go on a Saturday or Sunday, get there at the 10am opening.
   - q: What are the opening hours?
-    a: It opens every day from 10am to 5pm. Check the official NGV website before you go, in case exhibition times or holiday closures change.
+    a: It opens from 10am to 5pm every day except Christmas Day. Check the official NGV website before you go, in case exhibition times or holiday closures change.
   - q: How do I get to NGV International from Flinders Street Station?
     a: Walk south across Princes Bridge and continue along St Kilda Road past the Arts Centre spire. It takes about 10 minutes. Many trams also run along St Kilda Road and stop near the gallery.
   - q: How long should I spend there?
@@ -58,7 +58,7 @@ faq:
     a: 'Most of it is at The Ian Potter Centre: NGV Australia at Federation Square, north of the river. NGV International on St Kilda Road focuses on international art, including European, Asian and design collections.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-27'
 photoless: true
 heroImage:
   url: https://live.staticflickr.com/4123/4893171248_5048685530_b.jpg
@@ -102,7 +102,7 @@ This is one of the most visited galleries in the country, and weekends show it. 
 The fix is simple. On weekdays the gallery stays quiet for the whole day, from the 10am opening through to 5pm. If a weekend is your only chance, arrive when the doors open at 10am, see the main exhibition first and leave the permanent collection until later.
 
 - Choose a timed slot when you book an exhibition online, and book your weekend visit ahead.
-- Large bags and backpacks may need to go to the cloakroom. Pack light and you'll get in faster.
+- At NGV International, you must leave backpacks, large bags and umbrellas in the cloakroom. Pack light and you'll get in faster.
 - Photography without flash is usually fine in the permanent collection. Ticketed shows often ban it, so check the signs at each exhibition entrance.
 - Card and phone payments are normal at the ticket desks, shop and cafés.
 
@@ -110,7 +110,7 @@ The fix is simple. On weekdays the gallery stays quiet for the whole day, from t
 
 Allow half a day. The free permanent collection takes two to three hours at a steady pace, and a major exhibition adds another one or two. Last entry is before the 5pm close, so a 3pm arrival is a rushed visit.
 
-Entry to the permanent collection is free. Exhibition prices are listed on the official NGV website and at the ticket desks. For a full art day, add NGV Australia at Federation Square, which also opens 10am to 5pm.
+Entry to the permanent collection is free. Exhibition prices are listed on the official NGV website and at the ticket desks. For a full art day, add NGV Australia at Federation Square, which keeps the same hours.
 
 ## After the gallery, along St Kilda Road
 

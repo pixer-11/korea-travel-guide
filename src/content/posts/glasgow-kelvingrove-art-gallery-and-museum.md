@@ -58,15 +58,10 @@ place:
 tags:
   - glasgow
   - museum
-quickAnswer: >-
-  Kelvingrove Art Gallery and Museum sits on Argyle Street in Glasgow's West
-  End, beside Kelvingrove Park and a short walk from Kelvinhall Subway station.
-  General entry is free, and it's calmest on weekdays between 10am and 12pm or
-  4pm and 5pm; weekend afternoons from 12pm to 5pm are the busiest stretch. Give
-  it two to three hours.
+quickAnswer: Kelvingrove Art Gallery and Museum sits on Argyle Street in Glasgow's West End, beside Kelvingrove Park and a short walk from Kelvinhall Subway station. General entry is free, and it's calmest on weekdays from opening until noon or from 4pm to 5pm. Weekend afternoons from noon to 5pm are the busiest stretch. Give it two to three hours.
 faq:
   - q: When is the quietest time to visit Kelvingrove Art Gallery and Museum?
-    a: On weekdays it's calmest between 10am and 12pm and from 4pm to 5pm. Weekend afternoons, from 12pm to 5pm, are the busiest. Note that it opens at 11am on Fridays and Sundays.
+    a: On weekdays it's calmest from opening until noon and from 4pm to 5pm. Weekend afternoons, from 12pm to 5pm, are the busiest. Note that it opens at 11am on Fridays and Sundays.
   - q: How do I get to Kelvingrove by public transport?
     a: Take the Glasgow Subway to Kelvinhall, then walk a few minutes east along Argyle Street. Partick station, served by both the Subway and ScotRail, is a slightly longer walk.
   - q: How long should I spend at Kelvingrove?
@@ -77,7 +72,7 @@ faq:
     a: Kelvingrove Park is right behind it, and the University of Glasgow and its Hunterian Museum are just up the hill. The Finnieston restaurant strip is on Argyle Street, and the Riverside Museum is a walk down the River Kelvin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2026-12-27'
 ---
 
 ## Red sandstone and a hall full of heads
@@ -98,7 +93,7 @@ The collection mixes art and natural history on purpose. Painting galleries sit 
 
 ## Beating the weekend crush
 
-Timing makes a big difference here. The typical foot-traffic is clear: on weekdays it's calmest between 10am and 12pm, and again from 4pm to 5pm. Try not to arrive on a Saturday or Sunday after 12pm, because from then until the 5pm close the halls fill with families and the Dalí room gets crowded.
+Timing makes a big difference here. The typical foot-traffic pattern is clear. On weekdays it's calmest from opening until noon, and again from 4pm to 5pm. Try not to arrive on a Saturday or Sunday after 12pm, because from then until the 5pm close the halls fill with families and the Dalí room gets crowded.
 
 Watch the opening times. It opens at 10am Monday to Thursday and on Saturday, but at 11am on Friday and Sunday. That makes a Tuesday or Wednesday at 10am the best slot for an empty Centre Hall. Hours can change around holidays, so check Glasgow Life's official site before you go.
 

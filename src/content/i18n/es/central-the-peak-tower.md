@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: central-the-peak-tower
-srcHash: 'c49f0ca5305f'
+srcHash: '2ad5e4157957'
 title: 'The Peak Tower: guía de viaje de Central (4.4★)'
-description: En lo alto del pico Victoria (Victoria Peak), sobre el distrito de Central, en la isla de Hong Kong, The Peak Tower alberga la estación superior del Peak Tram, tiendas, Madame Tussauds y el mirador Sky Terrace 428. Con 4.4★ (32,077 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En lo alto del pico Victoria (Victoria Peak), sobre el distrito de Central, en la isla de Hong Kong, se alza The Peak Tower. El edificio acoge la estación superior del Peak Tram, varias tiendas, Madame Tussauds y el mirador Sky Terrace 428. Abre de 7am–11pm. Para evitar las largas colas del funicular, conviene ir a primera hora de la mañana o entre semana. Si quiere disfrutar de la vista del puerto sin pagar la terraza, recorra a pie Lugard Road.
+description: Justo por debajo de la cima del pico Victoria (Victoria Peak), sobre el distrito de Central, en la isla de Hong Kong, The Peak Tower alberga la estación superior del Peak Tram, tiendas, Madame Tussauds y el mirador Sky Terrace 428. Con 4.4★ (32,077 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: Justo por debajo de la cima del pico Victoria (Victoria Peak), sobre el distrito de Central, en la isla de Hong Kong, se alza The Peak Tower. El edificio acoge la estación superior del Peak Tram, varias tiendas, Madame Tussauds y el mirador Sky Terrace 428. Abre de 7am–11pm. Para evitar las largas colas del funicular, conviene ir a primera hora de la mañana o entre semana. Si quiere disfrutar de la vista del puerto sin pagar la terraza, recorra a pie Lugard Road.
 faq:
   - q: ¿Cómo se llega a The Peak Tower desde Central?
-    a: Tome el metro (MTR) hasta la estación de Central, salga por la Exit J2 y camine cuesta arriba entre 10–15 minutos a través de Chater Garden hasta la estación inferior del Peak Tram, en Garden Road. El autobús 15, que sale de Exchange Square, también para justo debajo de la torre.
+    a: Tome el metro (MTR) hasta la estación de Central, salga por la Exit J2 y camine cuesta arriba entre 10–15 minutos a través de Chater Garden hasta la estación inferior del Peak Tram, en Garden Road. El autobús 15, que sale de Exchange Square, para dentro de The Peak Galleria, al otro lado de la plaza frente a la torre.
   - q: ¿Cuál es el horario de The Peak Tower?
     a: Según la información publicada, el edificio abre todos los días de 7am–11pm. Sky Terrace 428, Madame Tussauds y los restaurantes pueden tener horarios propios, por lo que conviene consultar la web oficial antes de ir.
   - q: ¿Cuál es el mejor momento para evitar las colas?
@@ -30,7 +30,7 @@ El trayecto forma parte de la experiencia. La mayoría de los visitantes toma el
 
 El funicular asciende por una pendiente tan pronunciada que, vistos desde las ventanillas, los edificios parecen inclinarse. Para contemplar el puerto durante la subida, siéntese en el lado derecho. Existen también otras alternativas:
 
-- **El autobús 15**, que sale de Central (Exchange Square), sube por las curvas cerradas de Peak Road y para justo debajo de la torre.
+- **El autobús 15**, que sale de Exchange Square, en Central, sube por las curvas cerradas de Peak Road y para dentro de The Peak Galleria, al otro lado de la plaza frente a la torre.
 - **En taxi**, desde cualquier punto de Central, se llega hasta la entrada principal del Peak.
 - **A pie**, el sendero de Old Peak Road parte de Mid-Levels y obliga a una hora de dura subida entre árboles, con el consiguiente sudor.
 

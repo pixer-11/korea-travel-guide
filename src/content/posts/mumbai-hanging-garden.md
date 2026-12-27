@@ -76,11 +76,11 @@ faq:
     a: There's no direct train station. Take a taxi or app-cab up Malabar Hill's Ridge Road, since autorickshaws aren't permitted on this stretch.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
-Hanging Garden crowns Malabar Hill, one of Mumbai's oldest and wealthiest neighborhoods, and it's built directly over a British-era water reservoir. That's the "hanging" part, the whole terraced garden floats above the tank, not over any cliff.
+Hanging Garden crowns Malabar Hill, one of Mumbai's oldest and wealthiest neighborhoods, and it's built directly over a British-era water reservoir. That's the "hanging" part. The whole terraced garden floats above the tank, not over any cliff.
 
 You come here for two things: the topiary and the view. Hedges are clipped into elephants, camels, and giant birds, a Victorian-era design gimmick that somehow still charms every generation of visitors who walk past them.
 
@@ -101,7 +101,7 @@ Walk the full loop of hedges first. The topiary animals are the postcard shot, e
 - Topiary garden: elephant, camel, and bird shapes clipped from hedges
 - Sea-facing terrace: views toward the Arabian Sea and, at night, the Marine Drive shoreline
 - Children's play corner and shaded benches for a rest
-- A small boot-shaped structure that's a favorite photo spot for kids
+- The Old Woman's Boot, a favourite photo spot for kids, is across the road in Kamala Nehru Park
 
 Bring a bottle of water and comfortable shoes. The paths are paved but slope gently, and there's very little shade in the open sections at midday.
 

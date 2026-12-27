@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marseille-port-antique
-srcHash: '4d7524574b16'
+srcHash: 'af4c3c575623'
 title: 'Port Antique: Guía de viaje de Marsella'
 description: El Jardin des Vestiges (Port Antique) es un pequeño parque hundido detrás del centro comercial Centre Bourse, en el primer distrito (1er arrondissement) de Marsella, donde puedes acercarte directamente a las auténticas murallas griegas y a un tramo de calzada romana, todo situado por debajo del nivel de la calle en un tranquilo rincón verde.
 quickAnswer: El Jardin des Vestiges (Port Antique) es un pequeño parque hundido detrás del centro comercial Centre Bourse, en el primer distrito (1er arrondissement) de Marsella, donde puedes acercarte directamente a las auténticas murallas griegas y a un tramo de calzada romana, todo situado por debajo del nivel de la calle en un tranquilo rincón verde. Abre de martes a domingo, de 9:30 a 18:00 (cerrado los lunes), y basta con 20-30 minutos para visitarlo; puedes incluirlo en un paseo desde el Vieux-Port hasta Le Panier. Las tardes de fin de semana son cuando más gente hay, así que empezar más temprano te dejará el lugar más tranquilo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: De martes a domingo, de 9:30 a 18:00. Está cerrado todo el día los lunes, así que planifica tu visita teniendo esto en cuenta.
   - q: ¿Cuándo hay menos gente?
-    a: Las tardes de fin de semana, entre las 10:00 y las 18:00, son cuando más visitantes recibe, así que una mañana entre semana, poco después de la apertura a las 9:30, es tu mejor opción para disfrutarlo con tranquilidad.
+    a: Los fines de semana, entre las 10:00 y las 18:00, es cuando más visitantes recibe, así que una mañana entre semana, poco después de la apertura a las 9:30, es tu mejor opción para disfrutarlo con tranquilidad.
   - q: ¿Qué hay cerca por si quiero combinarlo con otros lugares?
     a: Está a poca distancia a pie del Vieux-Port, del centro comercial Centre Bourse (que también alberga el Musée d'Histoire de Marseille) y del barrio de Le Panier, por lo que es fácil incluirlo en una ruta de medio día por el casco antiguo de la ciudad.
 ---
@@ -44,7 +44,7 @@ Unos paneles informativos (en francés, con algo de inglés) explican qué se es
 
 ## Cuándo ir
 
-El jardín mantiene un horario estable de martes a domingo, de 9:30 a 18:00, y permanece cerrado todo el día los lunes, así que no planees una escapada aquí en lunes. Las tardes de fin de semana, sobre todo entre las 10:00 y las 18:00, son el tramo con más gente, ya que el público del centro comercial de al lado se desborda hacia el jardín, así que si quieres tenerlo casi para ti solo, apunta a una mañana entre semana poco después de la apertura.
+El jardín mantiene un horario estable de martes a domingo, de 9:30 a 18:00, y permanece cerrado todo el día los lunes, así que no planees una escapada aquí en lunes. Los fines de semana, sobre todo entre las 10:00 y las 18:00, es cuando más gente hay, ya que el público del centro comercial de al lado se desborda hacia el jardín, así que si quieres tenerlo casi para ti solo, apunta a una mañana entre semana poco después de la apertura.
 
 Las mañanas de primavera y principios de otoño son agradables para quedarse un rato en un banco; a mediodía en pleno verano puede hacer calor, con poca sombra sobre la piedra.
 

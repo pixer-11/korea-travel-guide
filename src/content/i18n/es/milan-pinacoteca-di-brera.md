@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: milan-pinacoteca-di-brera
-srcHash: 'e7bda8ffa910'
+srcHash: '61f8c4f85b2c'
 title: 'Pinacoteca de Brera: Guía de viaje de Milán (4,7★)'
 description: 'La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Lanza (línea 2) y Montenapoleone (línea 3). 4,7★ (36.124 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Lanza (línea 2) y Montenapoleone (línea 3). En unas dos horas se pueden ver el escorzado "Cristo muerto" de Mantegna, el retablo Montefeltro de Piero della Francesca y "Los desposorios de la Virgen" de Rafael. Conviene ir justo a la apertura o después de las 18:00 para evitar la aglomeración de fin de semana que se forma entre las 10:00 y las 18:00.
+quickAnswer: La Pinacoteca de Brera es la gran galería renacentista de Milán, instalada en el piso superior de un palacio del siglo XVII en el barrio de Brera, a poca distancia a pie de las estaciones de metro Lanza (línea 2) y Montenapoleone (línea 3). En unas dos horas se pueden ver el escorzado "Cristo muerto" de Mantegna, el retablo Montefeltro de Piero della Francesca y "Los desposorios de la Virgen" de Rafael. Conviene ir justo a la apertura para evitar las aglomeraciones que se forman los fines de semana entre las 10:00 y las 18:00.
 faq:
   - q: ¿Cómo se llega a la Pinacoteca de Brera en transporte público?
     a: Se puede tomar la línea M2 (verde) hasta Lanza, la M3 (amarilla) hasta Montenapoleone o la M1 (roja) hasta Cairoli, y caminar de 10 a 15 minutos hacia el barrio de Brera hasta Via Brera 28. Los tranvías 1, 2, 12 y 14 paran cerca, en Via Cusani, y el autobús 61, en Via Pontaccio.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: La mayoría de los visitantes dedica entre 90 minutos y 2 horas; la colección es lo bastante compacta como para verla con detenimiento sin necesidad de dedicarle el día entero.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Los datos de afluencia muestran que tanto los días laborables como los fines de semana son más tranquilos de 18:00 a 19:00 (los lunes está cerrada), aunque los días laborables hay más afluencia entre las 12:00 y las 17:00 y los fines de semana se produce una aglomeración notable entre las 10:00 y las 18:00. Conviene llegar cerca de la apertura o después de las 18:00 para evitarla.
+    a: Los datos de afluencia muestran que los días laborables hay más público entre las 12:00 y las 17:00 y que los fines de semana se forman grandes aglomeraciones entre las 10:00 y las 18:00. Para evitarlas, conviene llegar hacia las 8:30, hora de apertura. La última entrada es a las 18:00, así que no es posible dejar la visita para más tarde. La Pinacoteca cierra los lunes, el 1 de enero, el 1 de mayo y el 25 de diciembre.
   - q: ¿Cuáles son las obras imprescindibles?
     a: El 'Cristo muerto' de Mantegna, el retablo Montefeltro de Piero della Francesca, 'Los desposorios de la Virgen' de Rafael, 'La cena de Emaús' de Caravaggio y 'El beso' de Hayez son las piezas más destacadas que buscan primero la mayoría de los visitantes.
   - q: ¿Qué más hay cerca?
@@ -38,13 +38,13 @@ Conviene reservar al menos noventa minutos, o dos horas si se quiere contemplar 
 
 ## Cuándo ir
 
-Según los patrones de afluencia previstos, tanto los días laborables como los fines de semana son más tranquilos de 18:00 a 19:00, aunque los días laborables hay más afluencia entre las 12:00 y las 17:00 y los fines de semana se produce un aumento notable entre las 10:00 y las 18:00, cuando los grupos turísticos y los visitantes de un día se concentran en las salas principales. Conviene llegar cerca de la apertura o después de las 18:00 en fin de semana, o bien elegir una mañana entre semana, para disfrutar de las salas de Mantegna y Rafael con más tranquilidad.
+La Pinacoteca abre de martes a domingo de 8:30 a 19:15, con última entrada a las 18:00. Según los patrones habituales de afluencia, los días laborables hay más público entre las 12:00 y las 17:00 y los fines de semana la afluencia aumenta considerablemente entre las 10:00 y las 18:00, cuando los grupos turísticos y los visitantes de un día se concentran en las salas principales. Para disfrutar de las salas de Mantegna y Rafael con más tranquilidad, conviene llegar cerca de la hora de apertura si se va en fin de semana, o bien elegir una mañana entre semana.
 
 Las mañanas de primavera y principios de otoño son agradables para prolongar la visita después en el patio de Brera o por las calles cercanas, pero el museo en sí es también un buen plan para un día de lluvia en cualquier época del año, ya que todo transcurre en interiores y sin prisas.
 
 ## Cómo visitarlo como un local
 
-Conviene comprar la entrada en línea con antelación siempre que sea posible: se evita la cola en taquilla y, en una mañana tranquila, permite entrar en pocos minutos. En taquilla se acepta tanto efectivo como tarjeta, aunque hoy en día casi todo el mundo paga con tarjeta sin contacto. En un museo estatal italiano no se espera propina en ningún caso.
+Es necesario reservar una franja horaria a través de Brera Booking, incluso el primer domingo de cada mes. Si se hace la reserva en línea antes de ir, en una mañana tranquila se puede entrar en pocos minutos. En taquilla se acepta tanto efectivo como tarjeta, aunque hoy en día casi todo el mundo paga con tarjeta sin contacto. En un museo estatal italiano no se espera propina en ningún caso.
 
 Los italianos y los visitantes habituales suelen recorrer el museo con una guía o con el plano gratuito del propio museo en lugar de una visita guiada, y se detienen más tiempo en las salas de Mantegna y de Hayez; conviene seguir ese mismo instinto en vez de recorrer todas las salas con la misma prisa.
 

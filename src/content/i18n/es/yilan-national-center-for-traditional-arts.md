@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: yilan-national-center-for-traditional-arts
-srcHash: '5383f2187832'
+srcHash: '02690958db92'
 title: 'Centro Nacional de Artes Tradicionales: guía de viaje de Yilan'
-description: 'El Centro Nacional de Artes Tradicionales se encuentra a orillas del río Dongshan, en el municipio de Wujie, a las afueras de la ciudad de Yilan, y abre todos los días de 9:00 a 18:00. 4,4★ (40.226 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
-quickAnswer: A orillas del río Dongshan, en el municipio de Wujie, justo a las afueras de la ciudad de Yilan, se extiende el Centro Nacional de Artes Tradicionales, abierto todos los días de 9:00 a 18:00. Se trata de un extenso poblado cultural con calles de estilo Qing y de época japonesa, talleres artesanales, teatros de marionetas y de guante, y puestos de comida junto al río; conviene reservar entre tres y cuatro horas para la visita. Los días entre semana son los más tranquilos durante todo el horario, mientras que los fines de semana, entre las 10:00 y las 17:00, se concentra la mayor afluencia de visitantes, así que si vas un sábado o domingo, lo mejor es llegar justo a la apertura.
+description: 'El Centro Nacional de Artes Tradicionales se encuentra a orillas del río Dongshan, en el municipio de Wujie, a las afueras de la ciudad de Yilan, y abre todos los días de 9:00 a 18:00, salvo la víspera del Año Nuevo lunar. 4,4★ (40.226 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
+quickAnswer: A orillas del río Dongshan, en el municipio de Wujie, justo a las afueras de la ciudad de Yilan, se extiende el Centro Nacional de Artes Tradicionales, abierto todos los días de 9:00 a 18:00, salvo la víspera del Año Nuevo lunar. Se trata de un extenso poblado cultural con calles de estilo Qing y de época japonesa, talleres artesanales, teatros de marionetas y de guante, y puestos de comida junto al río; conviene reservar entre tres y cuatro horas para la visita. Los días entre semana son los más tranquilos durante todo el horario, mientras que los fines de semana, entre las 10:00 y las 17:00, se concentra la mayor afluencia de visitantes, así que si vas un sábado o domingo, lo mejor es llegar justo a la apertura.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Centro Nacional de Artes Tradicionales?
     a: Conviene reservar entre tres y cuatro horas para recorrer las calles de artesanía y presenciar algún espectáculo de marionetas u ópera, además de pasear por el malecón junto al río. Dedicarle medio día permite detenerse con más calma en los talleres.
@@ -37,14 +37,14 @@ En el interior, el poblado se organiza en calles temáticas: Wenchang Street, de
 - **Puente Heping (Heping Bridge)**: el puente peatonal en arco sobre el río Dongshan, ideal para conseguir una foto panorámica de todo el complejo.
 - **Zona del Museo del Arte de Marionetas Formosa (Formosa Puppet Art Museum)**: demostraciones de marionetas de guante (budaixi), una forma de arte taiwanesa con siglos de historia.
 - **Talleres artesanales**: tinte índigo, pintura de sombrillas de papel y elaboración de repostería tradicional, la mayoría con estaciones interactivas.
-- **Centro Xiqu / teatros al aire libre**: representaciones programadas de ópera taiwanesa y espectáculos de marionetas a lo largo del día.
+- **Teatro Chiang Wei-Shui y teatros al aire libre**: representaciones de ópera taiwanesa y espectáculos de marionetas programados a lo largo del día.
 - **Puestos de comida**: conviene buscar los bocados típicos de Yilan repartidos por las calles si apetece comer algo rápido entre taller y taller.
 
 Conviene reservar un mínimo de tres a cuatro horas. Si además quieres seguir toda la programación de espectáculos o detenerte con calma en los talleres, lo más realista es dedicarle medio día.
 
 ## Cuándo ir
 
-El centro abre todos los días de 9:00 a 18:00, sin variaciones entre semana y fin de semana. Esa regularidad diaria facilita la planificación, aunque el momento del día en que se visita sigue siendo determinante.
+El centro abre todos los días de 9:00 a 18:00, salvo la víspera del Año Nuevo lunar. Los lunes, la sala de exposiciones no abre hasta el mediodía y el Teatro Chiang Wei-Shui hasta las 13:30, así que si vas otro día podrás ver más cosas. Aquí también importa mucho a qué hora llegues.
 
 El tramo de mayor afluencia son los fines de semana entre las 10:00 y las 17:00, cuando grupos turísticos y familias llenan las calles principales. Entre semana, en cambio, la calma se mantiene durante todo el horario de 9:00 a 18:00, así que si tu itinerario lo permite, conviene elegir un martes o un miércoles.
 

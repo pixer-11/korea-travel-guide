@@ -1,6 +1,6 @@
 ---
 title: 'Bartram''s Garden: Philadelphia Travel Guide (4.6★)'
-description: Bartram's Garden, on the Schuylkill River in Southwest Philadelphia, is a 45-acre National Historic Landmark that's free to walk through daily from 9am to 4pm. 4.6★ (2,261 reviews). What visitors say, hours, and tips.
+description: Bartram's Garden, on the Schuylkill River in Southwest Philadelphia, is a 45-acre National Historic Landmark that's free to walk through daily from sunrise to sunset. 4.6★ (2,261 reviews). What visitors say, hours, and tips.
 country: United States
 region: Philadelphia
 category: attraction
@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJmTX_74TGxokRtJ5tELv_3ms
   name: Bartram's Garden
-  address: '5400 Lindbergh Blvd., Philadelphia, PA 19143, USA'
+  address: 5400 Lindbergh Blvd., Philadelphia, PA 19143, USA
   rating: 4.6
   userRatingsTotal: 2261
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7772931185787641524&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7772931185787641524&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.9327414
   lng: -75.21220149999999
   phone: +1 215-729-5281
-  openingHours:
-    - 'Monday: 9:00 AM – 4:00 PM'
-    - 'Tuesday: 9:00 AM – 4:00 PM'
-    - 'Wednesday: 9:00 AM – 4:00 PM'
-    - 'Thursday: 9:00 AM – 4:00 PM'
-    - 'Friday: 9:00 AM – 4:00 PM'
-    - 'Saturday: 9:00 AM – 4:00 PM'
-    - 'Sunday: 9:00 AM – 4:00 PM'
   busyness:
     updated: 2026-09-11T00:00:00.000Z
     weekdayQuiet:
@@ -53,43 +44,25 @@ place:
       - 14
       - 15
     venueId: ven_736d335f764c4574354a74526b6f78475434375f58546d4a496843
+  hoursOmitted: The grounds open from sunrise to sunset, and vehicle access and Welcome Center hours vary by season.
 tags:
   - philadelphia
   - park
-quickAnswer: >-
-  Bartram's Garden, on the Schuylkill River in Southwest Philadelphia, is a
-  45-acre National Historic Landmark that's free to walk through daily from 9am
-  to 4pm. It's busiest on weekends from 10am to 4pm, so weekday mornings between
-  9 and 10am are your best bet for empty paths. Budget 90 minutes to two hours
-  if you want to see the historic house, the river trail, and the community
-  farm.
+quickAnswer: Bartram's Garden, on the Schuylkill River in Southwest Philadelphia, is a 45-acre National Historic Landmark that's free to walk through daily from sunrise to sunset. It's busiest on weekends from 10am to 4pm, so weekday mornings between 9 and 10am are your best bet for empty paths. Budget 90 minutes to two hours if you want to see the historic house from outside, the river trail and the community farm.
 faq:
   - q: Is Bartram's Garden free to visit?
-    a: >-
-      Yes, walking the grounds is free. Guided tours of the historic house may
-      have a separate fee, so check at the visitor center when you arrive.
+    a: Yes, walking the grounds is free. The historic house opens only for special events.
   - q: What's the quietest time to visit Bartram's Garden?
-    a: >-
-      Weekday mornings between 9am and 10am are the calmest window. Weekends
-      from 10am to 4pm draw the biggest crowds, so avoid that stretch if you
-      want the paths to yourself.
+    a: Weekday mornings between 9am and 10am are the calmest window. Weekends from 10am to 4pm draw the biggest crowds, so avoid that stretch if you want the paths to yourself.
   - q: How do I get to Bartram's Garden without a car?
-    a: >-
-      SEPTA's route 36 trolley and several bus lines stop within walking
-      distance of the garden at 5400 Lindbergh Blvd. It's not directly at a
-      station, so allow extra walking time.
+    a: SEPTA's Route 36 trolley stops right at the main entrance at 54th Street and Lindbergh Boulevard.
   - q: Can you kayak at Bartram's Garden?
-    a: >-
-      Yes, the on-site community boathouse offers free kayak and canoe rentals
-      on the Schuylkill River, typically on weekends in warmer months. Confirm
-      the current schedule online before you go, as it varies seasonally.
+    a: Yes, the community boathouse offers scheduled kayaking and rowing sessions on the Schuylkill River, with equipment and instruction provided. Confirm the current schedule online before you go, as it varies seasonally.
   - q: How long should I plan for a visit?
-    a: >-
-      Most visitors spend 90 minutes to two hours covering the historic trees,
-      the river trail, the wetland boardwalk, and the community farm area.
+    a: Most visitors spend 90 minutes to two hours covering the historic trees, the river trail, the wetland boardwalk, and the community farm area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2026-12-27'
 ---
 
 John Bartram bought this land along the Schuylkill River in 1728 and spent the next four decades filling it with plants he collected on trips through the American colonies. He was self-taught, a Quaker farmer who became the botanist King George III hired to send back specimens from the New World. The stone house he built by hand still stands here, and so does a lot of what he planted.
@@ -98,7 +71,7 @@ That's the thing that separates Bartram's Garden from a normal city park: severa
 
 ## Walking the grounds
 
-Start at the visitor center near the parking lot, then let the paths pull you downhill toward the river. The layout isn't formal or symmetrical the way a European botanical garden might be; Bartram planted according to what interested him botanically, not for visual effect, so the garden reads as a series of discoveries rather than a grid.
+Start near the car park and let the paths pull you downhill towards the river. The Welcome Center and public toilets are closed until they reopen on 15 January 2027. The layout isn't formal or symmetrical the way a European botanical garden might be; Bartram planted according to what interested him botanically, not for visual effect, so the garden reads as a series of discoveries rather than a grid.
 
 Give yourself time near the water. A wide lawn slopes down to the Schuylkill, and there's a tidal wetland boardwalk where you can watch herons working the shallows at low tide. The historic house and outbuildings, including a barn and a seed house, sit on a rise above the river and are worth the short detour even if you only look at them from outside.
 
@@ -115,31 +88,31 @@ This is also a stretch of Southwest Philadelphia that's seen real disinvestment,
 
 ## River access and the boathouse
 
-Bartram's Garden runs its own community boathouse with free kayak and canoe rentals during the warmer months, generally on weekends. This is one of the only points on this stretch of the Schuylkill where you can get on the water without owning your own boat or joining a club. Check current rental days and hours before you go, since the schedule shifts seasonally and isn't guaranteed daily.
+Bartram's Garden runs its own community boathouse, with kayaks, rowing boats and instruction provided during scheduled public boating sessions. This is one of the only points on this stretch of the Schuylkill where you can get on the water without owning your own boat or joining a club. Check the boating schedule before you go, since sessions vary by season.
 
 Paddling out from here gives you a view of the garden and the old house from the water, which is roughly the angle from which supply boats and visitors would have approached in Bartram's own time.
 
 ## Getting there and avoiding the weekend crush
 
-The garden sits at 5400 Lindbergh Blvd., a few miles southwest of Center City, and driving with free onsite parking is the most straightforward way in. SEPTA's route 36 trolley and several bus lines run within walking distance if you're relying on transit, though it's not a short walk from the nearest station.
+The garden sits at 5400 Lindbergh Blvd., a few miles southwest of Center City, and driving with free onsite parking is the most straightforward way in. SEPTA's Route 36 trolley stops right at the main entrance at 54th Street and Lindbergh Boulevard.
 
-It's open every day from 9am to 4pm. Weekends draw the heaviest crowds, especially from 10am to 4pm, so if you want the paths and the riverbank to yourself, come on a weekday morning right at opening.
+The grounds are open to pedestrians every day from sunrise to sunset. Vehicle gates normally open from 9am to 9pm from April to October and from 9am to 6pm from November to March, and stay shut on city holidays. Weekends draw the heaviest crowds, especially from 10am to 4pm, so if you want the paths and the riverbank to yourself, come on a weekday between 9am and 10am.
 
 - Quietest window: weekdays, 9am–10am
 - Busiest window: weekends, 10am–4pm
-- Best for photos without other visitors in frame: weekday, first hour
+- For photos without other visitors in frame, try a weekday between 9am and 10am
 
 ## What to actually do once you're inside
 
 Most visitors default to wandering, which works, but a few things reward a bit of planning:
 
-- Ask at the visitor center whether a guided house tour is running that day; the interior of Bartram's house is only viewable on a tour, not by walking in.
+- Plan to admire Bartram's house from outside unless you're attending a special event that opens the interior.
 - Bring a picnic. The lawn above the river is open for it and there's no food service to rely on if you get hungry.
-- Check the boathouse schedule online before arriving if you want to paddle; showing up without confirming a rental window is the most common way people miss it.
+- Check the boathouse schedule online before arriving if you want to join a kayaking or rowing session.
 - Wear shoes that can handle mud near the wetland boardwalk after rain.
 
 ## Seasonal notes
 
 Spring brings flowering trees and the most dramatic color in the garden beds; John Bartram was, after all, a plant collector first, so the seasonal blooms here trace back to species he specifically sought out. Fall gives you the payoff on the mature trees, the Bartram oak included, with color that's less curated and more simply what a 300-year-old tree does in October.
 
-Confirm hours before visiting, particularly around holidays, since the posted schedule can shift for events or maintenance days even though the standard week runs 9am to 4pm every day.
+The Welcome Center normally opens from 9:30am to 4:30pm on Fridays and Saturdays from 16 January to 31 March. From 1 April through the first weekend in December, it keeps the same hours from Thursday to Monday.

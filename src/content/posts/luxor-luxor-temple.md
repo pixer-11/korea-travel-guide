@@ -75,7 +75,7 @@ faq:
   - q: When is the quietest time to visit Luxor Temple?
     a: Typically 7am–11am, on both weekdays and weekends. Avoid weekends from 4pm to 8pm, which is usually the busiest stretch.
   - q: What are Luxor Temple's opening hours?
-    a: 6:00am–8:00pm every day of the week. Egyptian sites adjust their hours through the year, so confirm on the official antiquities ticketing site before you go.
+    a: The temple closes at 8pm every day, with last admission at 7pm. If you plan to arrive before 7am, check the opening time first.
   - q: How long do I need at Luxor Temple?
     a: Allow about 1.5 to 2 hours to walk from the Ramesses II pylon to the sanctuary at the back. Add more time if you're staying on to see the floodlights come on at dusk.
   - q: Is it better to visit Luxor Temple in the day or at night?
@@ -84,7 +84,7 @@ faq:
     a: Karnak is about 3km north. You can follow the Avenue of Sphinxes on foot, or take a taxi or calèche along the Corniche. The Luxor Museum is on the way.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-11'
+updatedDate: '2026-12-27'
 ---
 
 ## Between a Pharaoh's Knees
@@ -117,7 +117,7 @@ If you want to visit the mosque itself, enter from the street side, not from ins
 
 ## Morning Stone or Evening Floodlights
 
-The temple opens 6:00am–8:00pm, but Egyptian sites adjust their hours through the year. Check the current times on the official antiquities ticketing site before you set off.
+The temple closes at 8pm, with last admission at 7pm all year, including Ramadan. If you plan to arrive before 7am, check the opening time before you set off.
 
 Expect two very different visits. The quietest window is 7am–11am, on weekdays and weekends alike. The low sun puts the reliefs in sharp relief and the paving is still cool. From May to September that early start matters, because Luxor afternoons get properly hot.
 
@@ -133,7 +133,7 @@ From Luxor railway station, it's a short walk west towards the Nile. Taxis and r
 
 ## Guards, Guides and the Folded Banknote
 
-The ticket price is posted at the office by the entrance and on the official ticketing site. Card payment is increasingly common at Egyptian sites, but check before you rely on it. Keep small notes for tips anyway.
+The ticket price is posted at the office by the entrance and on the official ticketing site. Many Egyptian sites have moved to card payment, so bring a bank card as well as some cash. Keep small notes for tips anyway.
 
 A few habits make the visit smoother:
 

@@ -68,6 +68,7 @@ faq:
     a: Plaza de Capuchinos and its Cristo de los Faroles, the Iglesia de Santa Marina and the Torre de la Malmuerta are all a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## Twelve Courtyards Behind One Door
 
@@ -104,7 +105,7 @@ Some practical points:
 
 It's busy here, especially at weekends. The calmest time is 10am–11am on weekdays, right at opening. You'll have the courtyards nearly to yourself before the groups arrive.
 
-At weekends, try not to come between 11am and 3pm, or between 5pm and 6pm. That's when the patios fill and photos get harder. On Saturday the quieter window falls between those two busy periods, roughly 3pm–5pm. That doesn't work on Sunday, because the palace closes at 3pm.
+At weekends, try not to come between 11am and 3pm, or between 5pm and 6pm. That's when the patios fill and photos get harder. On Saturday the quieter window falls between those two busy periods, roughly 3pm–4pm. That doesn't work on Sunday, because the palace closes at 3pm.
 
 It opens 10am–7pm from Tuesday to Saturday and 10am–3pm on Sunday, and it's closed on Mondays. Like many Andalusian sights, it changes its hours through the year, especially in the hottest summer months. The official site has this month's times.
 

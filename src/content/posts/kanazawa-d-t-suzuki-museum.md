@@ -60,18 +60,12 @@ place:
 tags:
   - kanazawa
   - museum
-quickAnswer: >-
-  The D.T. Suzuki Museum in Kanazawa's Hondamachi district is dedicated to the
-  Zen Buddhist scholar D.T. Suzuki, who was born in the city. It's open Tuesday
-  to Sunday, 9:30am–5pm (closed Mondays), and weekends stay busy from 10am to
-  5pm, so an early or late weekday visit gets you the water mirror garden in
-  near-silence. Budget 45–75 minutes; it pairs easily with Kenroku-en and
-  Kanazawa Castle Park nearby.
+quickAnswer: The D.T. Suzuki Museum in Kanazawa's Hondamachi district is dedicated to the Zen Buddhist scholar D.T. Suzuki, who was born in the city. It's usually open Tuesday to Sunday from 9:30am to 5pm, and weekends stay busy from 10am to 5pm, so an early weekday visit gets you the water mirror garden in near-silence. Budget 45–75 minutes; it pairs easily with Kenroku-en and Kanazawa Castle Park nearby.
 faq:
   - q: What are the D.T. Suzuki Museum's opening hours?
-    a: Tuesday through Sunday, 9:30am–5pm. It's closed all day Monday, so plan around that if you're combining it with other Kanazawa sights.
+    a: Tuesday to Sunday from 9:30am to 5pm, with last admission at 4:30pm. It's closed on Mondays unless Monday is a public holiday, when it closes on the next weekday instead. The annual New Year break runs from 28 December to 4 January inclusive.
   - q: When is the quietest time to visit?
-    a: Weekday mornings, especially Tuesday or Wednesday right after the 9:30am opening. Weekends stay busy from 10am to 5pm, so avoid that window if you want the Contemplative Space to yourself.
+    a: Weekday mornings, especially Wednesday right after the 9:30am opening. Weekends stay busy from 10am to 5pm, so avoid that window if you want the Contemplative Space to yourself.
   - q: How long should I spend at the museum?
     a: Most visitors need 45 minutes to an hour. Add extra time if you plan to sit by the Water Mirror Garden, which is the main reason to visit unhurried.
   - q: Is the museum easy to combine with other Kanazawa attractions?
@@ -80,7 +74,7 @@ faq:
     a: Daisetsu Teitaro Suzuki was a Kanazawa-born scholar who introduced Zen Buddhism to Western audiences through his writing. The museum, designed by architect Yoshio Taniguchi, was built in his honor near his birthplace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -105,9 +99,9 @@ It's compact, so allow 45 minutes to an hour inside. Add extra time if you want 
 
 ## When to go
 
-The museum runs Tuesday through Sunday, 9:30am to 5pm, and is closed all day Monday. Weekends draw the steadiest crowds, especially from 10am to 5pm, so if quiet matters to you, aim for a weekday.
+The museum usually opens Tuesday to Sunday from 9:30am to 5pm, with last admission at 4:30pm. If Monday is a public holiday, the museum closes on the next weekday instead. It closes every year from 28 December to 4 January inclusive. Weekends draw the steadiest crowds, especially from 10am to 5pm, so if quiet matters to you, aim for a weekday.
 
-Early morning on a Tuesday or Wednesday, right after opening, is your best shot at having the Contemplative Space nearly to yourself. Overcast days work particularly well here, the flat light makes the water mirror even stiller, and the concrete walls lose their glare.
+Early morning on a Wednesday, right after opening, is your best shot at having the Contemplative Space nearly to yourself. Overcast days work particularly well here. The flat light makes the water mirror even stiller, and the concrete walls lose their glare.
 
 Rain isn't a reason to skip it, either. The covered walkways and the sound of water on the pool's surface suit the mood of the place.
 
@@ -118,7 +112,7 @@ This is a well-known stop on Kanazawa's cultural circuit, not a secret, so plan 
 - **Go early or go midweek.** Weekday mornings beat the 10am–5pm weekend crush by a wide margin.
 - **Move slowly and stay quiet.** This isn't enforced, but the design invites it, and the other visitors around you will already be doing the same.
 - **Sit in the Contemplative Space longer than feels necessary.** Most visitors give it two minutes and move on; give it ten.
-- **Pay at the entrance desk**, card and cash are both generally accepted, but carrying some cash is a safe habit anywhere in Kanazawa's smaller cultural sites.
+- **Pay at the entrance desk.** Card and cash are both generally accepted, but carrying some cash is a safe habit anywhere in Kanazawa's smaller cultural sites.
 - **Don't skip the Learning Space** even if you know nothing about Zen Buddhism or Suzuki's writing. The short video gives context that makes the Contemplative Space land differently.
 - The biggest mistake visitors make is treating this like a quick photo stop between Kenroku-en and lunch. It rewards unhurried attention far more than a five-minute walkthrough.
 

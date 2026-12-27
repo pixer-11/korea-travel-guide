@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: putrajaya-putra-mosque
-srcHash: 'ace93977dd9c'
+srcHash: '25c3bc65c1ab'
 title: 'Mezquita Putra: Guía de Viaje de Putrajaya (4,7★)'
 description: 'La Mezquita Putra, en el Precinto 1 de Putrajaya, es el emblemático edificio de cúpula rosada situado justo al borde del lago Putrajaya. Abre a visitantes no musulmanes casi todos los días de 9:00 a 18:00 (los viernes solo de 15:00 a 18:00, ya que el mediodía es hora de oración). 4,7★ (25.153 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Mezquita Putra, en el Precinto 1 de Putrajaya, es el emblemático edificio de cúpula rosada situado justo al borde del lago Putrajaya. Abre a visitantes no musulmanes casi todos los días de 9:00 a 18:00 (los viernes solo de 15:00 a 18:00, ya que el mediodía es hora de oración). Es una de las paradas más populares en cualquier excursión de un día a Putrajaya, así que conviene llegar lo más cerca posible de la hora de apertura para disfrutar del patio y las vistas al lago sin la avalancha de autobuses turísticos. Lleve un pañuelo o tome prestada una de las túnicas que se ofrecen a la entrada, ya que dentro es obligatorio vestir de forma recatada, cubriendo brazos, piernas y cabello.
+quickAnswer: La Mezquita Putra, en el Precinto 1 de Putrajaya, es el emblemático edificio de cúpula rosada situado justo al borde del lago Putrajaya. Abre a visitantes no musulmanes casi todos los días de 9:00 a 18:00 (los viernes solo de 15:00 a 18:00, ya que el mediodía es hora de oración). Es una de las paradas más populares en cualquier excursión de un día a Putrajaya, así que conviene llegar lo más cerca posible de la hora de apertura para disfrutar del patio y las vistas al lago sin la avalancha de autobuses turísticos. Los hombres deben cubrirse los hombros y las rodillas y las mujeres, los brazos, las piernas y el cabello. En la entrada hay túnicas y pañuelos para la cabeza a disposición de los visitantes.
 faq:
   - q: ¿Cuál es el horario de visita de la Mezquita Putra?
     a: De 9:00 a 18:00 de lunes a jueves y de sábado a domingo. Los viernes solo abre a visitantes de 15:00 a 18:00, ya que la mañana está reservada para la oración del viernes.
   - q: ¿Es necesario vestir de una forma determinada?
-    a: Sí. Es necesario cubrir los hombros, los brazos, las piernas y, en el caso de las mujeres, el cabello. Si se llega sin la vestimenta adecuada, en la entrada se entregan gratis túnicas moradas y pañuelos para la cabeza.
+    a: Sí. Los hombres deben cubrirse los hombros y las rodillas y las mujeres deben cubrirse los brazos, las piernas y el cabello. Si se llega sin la vestimenta adecuada, en la entrada se entregan gratis túnicas moradas y pañuelos para la cabeza.
   - q: ¿Cómo se llega a la Mezquita Putra sin coche?
     a: Se puede tomar el KLIA Transit o un autobús hasta Putrajaya Sentral; desde allí es un corto paseo a pie o un breve trayecto local hasta el Precinto 1, donde se encuentra la mezquita, junto al lago.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -18,7 +18,7 @@ faq:
     a: Al ser una parada muy popular en los itinerarios por Putrajaya, los mediodías de fin de semana atraen a grupos turísticos. Llegar justo a la apertura, a las 9:00, o en las últimas horas antes del cierre a las 18:00, es la mejor opción para una visita más tranquila.
 ---
 
-Hormigón de tono rosado, no mármol rosa: esa es la primera sorpresa que depara la famosa cúpula de la Mezquita Putra. Está moldeada para imitar el granito rosa que se usa en las grandes mezquitas de Irán, y vista desde el otro lado del lago Putrajaya, con la luz de última hora de la tarde, realmente parece resplandecer. Toda la estructura se asienta sobre una plataforma que se adentra en el agua junto al complejo administrativo Perdana Putra, de modo que la cúpula, el lago y el minarete rosado quedan alineados en casi cualquier fotografía tomada desde el paseo.
+La primera sorpresa que depara la famosa cúpula de la Mezquita Putra es que está hecha de fibra de vidrio reforzada y revestida de teselas de mosaico. Vista desde el otro lado del lago Putrajaya, con la luz de última hora de la tarde, realmente resplandece. Toda la estructura se asienta sobre una plataforma que se adentra en el agua junto al complejo administrativo Perdana Putra, de modo que la cúpula, el lago y el minarete rosado quedan alineados en casi cualquier fotografía tomada desde el paseo.
 
 ## Qué es realmente lo que se está viendo
 
@@ -26,7 +26,7 @@ La mezquita se terminó en 1999, como parte de la construcción de Putrajaya en 
 
 Junto a ella se alza un minarete de 116 metros, inspirado en la Mezquita de Sheikh Omar de Bagdad, con cinco terrazas que representan los cinco pilares del islam.
 
-En el interior, la sala principal de oración es un espacio único y vastísimo, sin columnas, con suelo de mármol e iluminado por lámparas de araña colgadas lo bastante bajo como para apreciar sus detalles. A los visitantes no musulmanes generalmente se les reserva una zona señalizada al fondo y a lo largo del patio, no las primeras filas, algo habitual en las mezquitas en funcionamiento.
+En el interior, la sala principal de oración es un espacio vastísimo y alfombrado, con doce columnas que sostienen la cúpula principal y lámparas de araña colgadas lo bastante bajo como para apreciar sus detalles. A los visitantes no musulmanes generalmente se les reserva una zona señalizada al fondo y a lo largo del patio, no las primeras filas, algo habitual en las mezquitas en funcionamiento.
 
 ## Cómo llegar y cuándo planear la visita
 
@@ -43,13 +43,13 @@ Al ser uno de los lugares más visitados de Putrajaya, el mediodía de los fines
 
 La vestimenta recatada es obligatoria para todos los que entran, y esto se controla en la puerta, no es una simple sugerencia. Los hombres deben cubrirse los hombros y las rodillas; las mujeres, los brazos, las piernas y el cabello.
 
-Si se presenta con pantalón corto o una camiseta sin mangas, no hay de qué preocuparse: en la entrada se entregan gratis túnicas moradas y pañuelos para la cabeza a quienes los necesiten. Habrá que hacer una breve fila para recogerlos y devolverlos a la salida. Antes de entrar en la sala de oración hay que descalzarse, así que conviene llevar un calzado fácil de poner y quitar; además, hay que contar con que el suelo de mármol estará realmente frío incluso al mediodía.
+Si se presenta con pantalón corto o una camiseta sin mangas, no hay de qué preocuparse: en la entrada se entregan gratis túnicas moradas y pañuelos para la cabeza a quienes los necesiten. Habrá que hacer una breve fila para recogerlos y devolverlos a la salida. Antes de entrar en la sala de oración, que está alfombrada, hay que descalzarse, así que conviene llevar un calzado fácil de poner y quitar.
 
 ## Cómo recorrerla con respeto
 
 Está permitido fotografiar en el patio y en las zonas designadas para visitantes, pero conviene bajar el teléfono y hablar en voz baja cerca de quienes están orando. Hay que evitar caminar justo delante de las personas mientras rezan y mantenerse en los senderos delimitados por cuerdas, en lugar de acercarse al mihrab.
 
-No existe una tarifa de entrada fija en una mezquita en funcionamiento como esta, aunque el alquiler de túnicas y cualquier caja de donativos estarán claramente señalizados en la entrada; conviene confirmar las condiciones vigentes al llegar, ya que estos detalles pueden cambiar.
+No hay una tarifa de entrada fija y en la entrada puede pedir prestada gratis una túnica o un pañuelo para la cabeza.
 
 ## Más allá de la mezquita
 

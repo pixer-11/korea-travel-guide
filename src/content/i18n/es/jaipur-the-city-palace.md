@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jaipur-the-city-palace
-srcHash: '011cce9c5c52'
+srcHash: '18d9d70388f9'
 title: 'Palacio de la Ciudad de Jaipur (City Palace): guía de viaje (4,4★)'
-description: 'El Palacio de la Ciudad se encuentra en pleno corazón de la Ciudad Rosa de Jaipur, abre todos los días de 9:30 a 19:30 y requiere entre dos y tres horas para recorrerlo con calma. 4,4★ (60.463 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Palacio de la Ciudad se encuentra en pleno corazón de la Ciudad Rosa de Jaipur, abre todos los días de 9:30 a 19:30 y requiere entre dos y tres horas para recorrerlo con calma. Conviene ir justo a la apertura o entre las 10:00 y las 11:00 en día laborable, cuando hay menos gente, ya que los fines de semana entre el mediodía y las 18:00 se llena de visitantes. Aprovechando que ya se está en la zona, es buena idea combinar la visita con un paseo por el Gangori Bazaar.
+description: 'El Palacio de la Ciudad se encuentra en pleno corazón de la Ciudad Rosa de Jaipur, abre de 9:30 a 18:30 y requiere entre dos y tres horas para recorrerlo con calma. 4,4★ (60.463 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Palacio de la Ciudad se encuentra en pleno corazón de la Ciudad Rosa de Jaipur, abre de 9:30 a 18:30 y requiere entre dos y tres horas para recorrerlo con calma. Conviene ir justo a la apertura o entre las 10:00 y las 11:00 en día laborable, cuando hay menos gente, ya que los fines de semana entre el mediodía y las 18:00 se llena de visitantes. Aprovechando que ya se está en la zona, es buena idea combinar la visita con un paseo por el Gangori Bazaar.
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al Palacio de la Ciudad?
-    a: Conviene calcular entre dos y tres horas para el recorrido estándar del museo, y más si se añade la visita a los pisos superiores del Chandra Mahal con la entrada de "esplendor real".
+    a: Conviene calcular entre dos y tres horas para el recorrido estándar del museo y algo más si se añade la visita a los pisos superiores con el Chandra Mahal Royal Tour. Las entradas para el tour solo se pueden comprar en la taquilla del museo.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, de 10:00 a 11:00, es cuando menos afluencia hay. Conviene evitar los fines de semana de mediodía a 18:00, franja en la que se concentran más visitantes.
   - q: ¿Cómo se llega al Palacio de la Ciudad?
@@ -28,19 +28,19 @@ Las portadas de arenisca rosa dan paso a salones con columnas de mármol y patio
 
 El palacio se encuentra dentro de las murallas de la Ciudad Rosa, en Gangori Bazaar Road, y resulta muy fácil llegar caminando desde el Hawa Mahal o el Jantar Mantar, ambos a solo cinco minutos a pie. Los autorickshaws y los taxis suelen dejar a los pasajeros en la puerta de Atish Pol o en la de Virendra Pol.
 
-Abre todos los días, de 9:30 a 19:30, por lo que no existe un día concreto en el que permanezca cerrado. Sin embargo, las taquillas suelen dejar de vender entradas antes de la hora de cierre, así que no conviene presentarse justo a las 19:30 esperando poder entrar.
+El museo abre de 9:30 a 18:30, salvo el Dhulandi, el segundo día de Holi, en que permanece cerrado. Las últimas entradas se venden a las 18:00. El programa nocturno Museum at Night, que se ofrece por separado, está suspendido temporalmente.
 
-Normalmente hay entradas escalonadas: una entrada estándar al museo del palacio y otra más cara, la de "esplendor real", que da acceso a alas adicionales como los pisos superiores del Chandra Mahal. Los precios y lo que incluye cada entrada cambian de un año a otro, así que conviene consultar el tablón de tarifas oficial o la página web antes de ir, en lugar de fiarse de una cifra antigua.
+Hay dos tipos de entrada, la estándar al museo del palacio y la del Chandra Mahal Royal Tour, que incluye la visita a los pisos superiores. Las entradas para el Royal Tour solo se venden en la taquilla del museo. Los precios y lo que incluye cada entrada cambian de un año a otro, así que conviene consultar el tablón de tarifas oficial o la página web antes de ir, en lugar de fiarse de una cifra antigua.
 
 ## Qué ver en el interior
 
 Conviene reservar entre dos y tres horas para recorrer el complejo sin prisas y hacerle justicia.
 
-- **Mubarak Mahal**: el palacio de recepción, hoy convertido en museo del vestido y los textiles, con prendas reales que se remontan varias generaciones atrás.
+- **Mubarak Mahal**: el palacio de recepción, que alberga la Galería Textil, cerrada por obras de restauración desde marzo de 2026. Aún no se ha anunciado la fecha de reapertura.
 - **Diwan-i-Khas**: una sala con suelo de mármol que alberga dos enormes urnas de plata, consideradas entre los mayores objetos de plata del mundo, que en su día se usaron para transportar agua sagrada del Ganges.
 - **Puerta del Pavo Real y Pritam Niwas Chowk**: el rincón más fotografiado del palacio, sobre todo con la luz suave del atardecer.
 - **Sileh Khana**: un arsenal de espadas, dagas y armas de fuego que pertenecieron a gobernantes rajput y mogoles.
-- **Chandra Mahal**: el palacio residencial de siete plantas, que solo se puede visitar parcialmente con la entrada ampliada.
+- **Chandra Mahal**: el palacio residencial de siete plantas, cuyos pisos superiores solo se pueden visitar con el Royal Tour.
 
 Textiles, armas, miniaturas pintadas e instrumentos astronómicos: la colección refleja siglos de vida cortesana rajput y va mucho más allá del mobiliario real.
 
@@ -62,4 +62,4 @@ Conviene comprar la entrada en la taquilla y no a los vendedores que rondan las 
 - Es mejor evitar la aglomeración de los fines de semana entre el mediodía y las 18:00. Llegando a las 9:30 en día laborable se pueden recorrer los patios sin agobios ni multitudes.
 - Combinar la visita con el Jantar Mantar y el Hawa Mahal, ambos a poca distancia a pie, permite completar una mañana entera dedicada a la Ciudad Rosa.
 
-La mayoría de los visitantes trata el Palacio de la Ciudad como una simple parada fotográfica en la Puerta del Pavo Real y sigue su camino. Vale la pena, en cambio, tomarse su tiempo: el arsenal y el museo textil son, en realidad, donde reside la verdadera riqueza de la colección.
+La mayoría de los visitantes trata el Palacio de la Ciudad como una simple parada fotográfica en la Puerta del Pavo Real y sigue su camino. Vale la pena, en cambio, tomarse su tiempo: mientras la Galería Textil permanezca cerrada por obras de restauración, merece mucho la pena dedicarle algo más de tiempo al arsenal.

@@ -54,12 +54,12 @@ place:
 tags:
   - stanley
   - hidden gem
-quickAnswer: Stanley Market is a warren of narrow covered lanes on Hong Kong's south side, packed with stalls selling clothing, silk, souvenirs and knock-off designer goods. It's calmest in the 10am–7pm window on both weekdays and weekends. Just avoid the weekend crush between 12pm and 5pm. Give it an hour or two, then wander down to Stanley's waterfront for the real payoff.
+quickAnswer: Stanley Market is a warren of narrow covered lanes on Hong Kong's south side, packed with stalls selling clothing, silk, souvenirs and knock-off designer goods. It's calmest right at 10am on any day. On weekends, avoid the crush between 12pm and 5pm. Give it an hour or two, then wander down to Stanley's waterfront for the real payoff.
 faq:
   - q: How do I get to Stanley Market from Central?
     a: Take bus 6, 6X, 6A or 260 from the Exchange Square bus terminus in Central. The ride takes about 25–30 minutes and drops you right near Stanley New Street.
   - q: When is the quietest time to visit?
-    a: Both weekdays and weekends stay calm from 10am to 7pm. Just avoid weekends between 12pm and 5pm, when tour groups and day-trippers pack the lanes.
+    a: Right at 10am on any day of the week, or after 6pm on a weekday. Avoid weekends between 12pm and 5pm, when tour groups and day-trippers pack the lanes.
   - q: How long should I spend at the market?
     a: An hour is enough for a browse; give it two if you plan to bargain properly. Pair it with a walk to the waterfront and Murray House afterward.
   - q: Should I bargain, and how much?
@@ -68,7 +68,7 @@ faq:
     a: Stanley's waterfront promenade, the relocated colonial-era Murray House with its harbour-view restaurants, and the seaside Tin Hau Temple are all a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-27'
 ---
 ## Why Stanley Market is worth the trip
 
@@ -113,12 +113,12 @@ Plan on an hour for the market itself, longer if you're bargaining seriously or 
 
 ## How to visit like a local
 
-Cash still moves faster than cards here, most stallholders accept it without hesitation, though some now take mobile payments for larger items. Carry small notes; it speeds up haggling and avoids awkward change disputes.
+Cash still moves faster than cards here. Most stallholders accept it without hesitation, though some now take mobile payments for larger items. Carry small notes; it speeds up haggling and avoids awkward change disputes.
 
-Bargaining is the local etiquette, not an insult. Start at roughly half the quoted price and meet somewhere in the middle, vendors expect the back-and-forth and often enjoy it more than a silent transaction.
+Bargaining is the local etiquette, not an insult. Start at roughly half the quoted price and meet somewhere in the middle. Vendors expect the back-and-forth and often enjoy it more than a silent transaction.
 
 The mistake most visitors make is treating the market as the entire destination and leaving straight after. Locals treat it as a warm-up: browse the lanes, then walk five minutes to the waterfront for the actual view and a sit-down meal.
 
-Avoid the narrow main alley between noon and 5pm on weekends if you dislike crowds, duck into the side lanes instead, where the same vendors sell at the same prices with far less elbow-to-elbow squeezing.
+Avoid the narrow main alley between noon and 5pm on weekends if you dislike crowds. Duck into the side lanes instead, where the same vendors sell at the same prices with far less elbow-to-elbow squeezing.
 
 Wear something you can layer or peel off easily; the covered lanes trap heat, especially from spring through early autumn, and there's little airflow once you're deep inside.

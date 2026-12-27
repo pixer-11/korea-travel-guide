@@ -63,33 +63,18 @@ quickAnswer: >-
   a weekday morning if you can.
 faq:
   - q: What are the opening hours?
-    a: >-
-      Tuesday through Sunday, 10am to 4:30pm. The garden is closed on Mondays.
-      Hours can shift around holidays, so check the official City Park site
-      before visiting.
+    a: Tuesday through Sunday, 10am to 4:30pm, with last entry at 4pm. It closes an hour earlier on some days, such as Fridays and Saturdays in December. The garden is closed on Mondays. Hours can shift around holidays, so check the official City Park site before visiting.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings tend to be calmest. Weekends from 10am to 4pm are the
-      busiest window, so avoid that stretch if you want a quieter walk through
-      the greenhouses.
+    a: Weekday mornings tend to be calmest. Weekends from 10am to 4pm are the busiest window, so avoid that stretch if you want a quieter walk through the greenhouses.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 90 minutes to two hours, especially if you linger in
-      the orchid house and cactus collection rather than just walking the
-      outdoor paths.
+    a: Most visitors spend 90 minutes to two hours, especially if you linger in the orchid house and cactus collection rather than just walking the outdoor paths.
   - q: How do I get there without a car?
-    a: >-
-      Take the Canal Street Streetcar (Cemeteries line) to City Park, then walk
-      about 10–15 minutes through the park to the garden entrance at 5 Victory
-      Ave.
+    a: Take the Canal–City Park streetcar to the end of the line near the New Orleans Museum of Art, then walk about 10–15 minutes through the park to the garden entrance at 5 Victory Ave. Don't take a car marked Cemeteries, which ends at a different stop.
   - q: Is it worth combining with other City Park attractions?
-    a: >-
-      Yes, the New Orleans Museum of Art sits right nearby, and City Park's
-      oak-lined paths and Train Garden make for an easy add-on to the same
-      visit.
+    a: Yes, the New Orleans Museum of Art sits right nearby, and City Park's oak-lined paths and, on weekends, the Train Garden make for an easy add-on to the same visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -103,9 +88,9 @@ It's rated among the most-loved attractions in the city, and once you're inside 
 
 The garden sits inside City Park, at 5 Victory Ave, on the north side of the park near the New Orleans Museum of Art.
 
-- **By car:** paid parking lots ring the park; the closest are off Victory Avenue, a short walk from the garden entrance.
-- **By streetcar:** the Canal Street Streetcar (Cemeteries line) runs to City Park; from the end of the line it's a 10–15 minute walk through the park to the garden.
-- **By bike:** City Park has rental bike stands, and cycling in is one of the more pleasant ways to arrive, the park's live oak allées make for a scenic ride.
+- **By car:** free parking is available throughout the park. The closest car parks are off Victory Avenue, a short walk from the garden entrance.
+- **By streetcar:** the Canal–City Park line ends near the New Orleans Museum of Art, and from there it's a 10–15 minute walk through the park to the garden.
+- **By bike:** City Park has rental bike stands, and cycling in is one of the more pleasant ways to arrive. The park's live oak allées make for a scenic ride.
 
 ## What to see
 
@@ -116,22 +101,22 @@ Don't rush the greenhouses. They're where the collection gets specific. Look for
 - The **conservatory of two sisters**, a glass pavilion good for a shaded pause
 - **Seasonal plant sales**, held periodically and worth timing a visit around if you're a gardener yourself
 
-Outside, follow the garden's original WPA-era paths past reflecting pools and sculpture gardens. The Train Garden, a miniature railway winding through scaled-down local landmarks, is a highlight if you're visiting with kids.
+Outside, follow the garden's original WPA-era paths past reflecting pools and sculpture gardens. The Train Garden, a miniature railway winding through scaled-down local landmarks, is a highlight if you're visiting with kids. The trains run only on Saturdays and Sundays.
 
 ## When to go
 
-The garden operates on a set schedule with a weekly closing day. Confirm hours on the official site before you go, since seasonal adjustments do happen around holidays.
+The garden opens at 10am from Tuesday to Sunday and closes at 4:30pm, with last entry at 4pm. On some days it closes at 3:30pm, as it does on Fridays and Saturdays in December. Confirm hours on the official site before you go, since seasonal adjustments do happen around holidays.
 
 Weekends tend to be the busiest time to visit, so if your schedule allows it, go on a weekday morning instead. Spring is the showcase season for camellias and azaleas, but the greenhouses make this a worthwhile stop even in the muggier summer months when you'll appreciate the shade and air conditioning inside them.
 
 ## How to visit like a local
 
-Buy your ticket at the entrance kiosk or ahead online if that option is available that season, lines are short outside peak weekend hours, so there's rarely a need to rush.
+Buy your ticket at the entrance kiosk or online in advance if that option is available that season. Lines are short outside peak weekend hours, so there's rarely a need to rush.
 
 Cash and card are both accepted at the gate. This isn't a hidden spot; it's a well-known, well-reviewed City Park anchor, so the practical move is timing rather than secrecy.
 
 - Arrive right at 10am on a weekday to get the paths to yourself
-- Bring water, shade is good, but Louisiana humidity is relentless most of the year
+- Bring water. There's plenty of shade, but Louisiana humidity is relentless most of the year
 - Pair your visit with the adjacent New Orleans Museum of Art or a walk through the rest of City Park, since your garden ticket doesn't cover either
 - Wear shoes you don't mind getting a little damp near the fountains and pools
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jaipur-albert-hall-museum
-srcHash: '9e4035bbd11a'
+srcHash: '769d049be392'
 title: 'Museo Albert Hall: Guía de Viaje de Jaipur (4,5★)'
 description: 'El Museo Albert Hall se encuentra dentro del Jardín Ram Niwas, en el centro de Jaipur, y abre todos los días de 9:00 a 20:00. 4,5★ (74.304 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo Albert Hall se encuentra dentro del Jardín Ram Niwas, en el centro de Jaipur, y abre todos los días de 9:00 a 20:00. Conviene llegar justo a la apertura —entre semana de 9:00 a 11:00, o los fines de semana de 9:00 a 10:00 son los momentos más tranquilos— y calcular entre 1 y 1,5 horas para ver la momia egipcia, las miniaturas pintadas y la fachada del edificio iluminada al atardecer. Es el museo más concurrido de la ciudad, así que es mejor evitar presentarse después de las 11:00 los fines de semana.
+quickAnswer: El Museo Albert Hall se encuentra dentro del Jardín Ram Niwas, en el centro de Jaipur, y abre todos los días de 9:00 a 20:00. Conviene llegar justo a la apertura —entre semana de 9:00 a 11:00, o los fines de semana de 9:00 a 10:00 son los momentos más tranquilos— y calcular entre 1 y 1,5 horas para ver la momia egipcia y las miniaturas pintadas. Para ver la fachada iluminada, conviene volver cuando ya haya oscurecido. Está previsto un cierre prolongado por obras de renovación, así que conviene comprobar que el museo esté abierto antes de ir. Es el museo más concurrido de la ciudad, así que es mejor evitar presentarse después de las 11:00 los fines de semana.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre todos los días de la semana, de 9:00 a 20:00, sin día de cierre semanal, aunque conviene confirmar el horario vigente antes de ir.
+    a: Hasta ahora, el museo ha abierto todos los días de 9:00 a 20:00. Está previsto un cierre por obras de renovación que se calcula que durará 21 meses, pero aún no se han anunciado las fechas, así que conviene comprobar si está abierto antes de ir.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, el momento de mayor calma es de 9:00 a 11:00. Los fines de semana la ventana tranquila es más corta, solo de 9:00 a 10:00, antes de que se llene de gente el resto del día.
+    a: Cuando el museo está abierto, las horas más tranquilas entre semana son de 9:00 a 11:00. Los fines de semana la ventana tranquila es más corta, solo de 9:00 a 10:00, antes de que se llene de gente el resto del día.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes pasa entre 60 y 90 minutos, más si se detienen en las galerías de pintura en miniatura y textiles o esperan para ver la momia.
   - q: ¿Cómo se llega desde la ciudad vieja?
@@ -26,7 +26,7 @@ De día, la piedra arenisca brilla con un tono dorado y miel. Al caer la noche, 
 
 ## Qué hay dentro
 
-La colección es un auténtico gabinete de curiosidades, reunido a lo largo de más de un siglo. El recorrido pasa por galerías de miniaturas pintadas de Rajastán, alfombras de la época mogol y objetos de latón y metal, antes de llegar a la pieza favorita del público.
+La colección es un auténtico gabinete de curiosidades, reunido a lo largo de más de un siglo. Las galerías de miniaturas pintadas de Rajastán, alfombras de la época mogol y objetos de latón y otros metales conducen a la pieza favorita del público.
 
 Se trata de la momia egipcia, guardada en su propia sala en penumbra en el piso superior, que suele formar una pequeña fila propia durante las mañanas. Otros puntos destacados que merecen tiempo:
 
@@ -46,15 +46,15 @@ Si se camina desde la ciudad vieja, hay que entrar por la puerta principal del J
 
 ## Cuándo ir
 
-El museo abre todos los días de 9:00 a 20:00, sin cierre semanal, lo que da flexibilidad para elegir el horario. Última hora de la tarde, una o dos horas antes del cierre, es un buen momento para ver tanto los interiores con luz natural como la iluminación nocturna, sin tener que esperar.
+Hasta ahora, el museo ha abierto todos los días de 9:00 a 20:00, sin cierre semanal. Están previstas unas obras de renovación que, según las estimaciones, obligarán a cerrar el museo durante 21 meses. Aún no se han anunciado las fechas, así que conviene comprobar si estará abierto antes de organizar el día en torno a la visita. Cuando las galerías están abiertas, la última hora de la tarde es un buen momento para ver tanto los interiores con luz natural como la iluminación nocturna, sin tener que esperar.
 
 Vale la pena prestar atención a los patrones de afluencia, ya que este es sistemáticamente uno de los lugares más visitados de Jaipur. Entre semana, el momento de mayor calma es de 9:00 a 11:00. Los fines de semana, esa ventana tranquila es aún más estrecha —solo de 9:00 a 10:00— antes de que todo se llene rápidamente.
 
-Conviene evitar llegar un fin de semana por la tarde, en la medida de lo posible. Desde las 11:00 y hasta el cierre a las 20:00, los fines de semana se mantienen concurridos, y la galería de la momia en particular puede acumular una fila que avanza con lentitud.
+Conviene evitar llegar un fin de semana por la tarde, en la medida de lo posible. Los fines de semana hay mucha gente desde las 11:00 hasta el cierre, y la galería de la momia en particular puede acumular una fila que avanza con lentitud.
 
 ## Cómo visitarlo como un local
 
-Conviene llegar justo a las 9:00, sobre todo los fines de semana, y dirigirse primero a la galería de la momia egipcia antes de que se forme la fila. Este es, sin exagerar, uno de los lugares más visitados de Jaipur, así que la clave está en adelantarse a la multitud, no en buscar una entrada secreta.
+Si el museo está abierto, conviene llegar justo a la hora de apertura, sobre todo los fines de semana, y dirigirse primero a la galería de la momia egipcia antes de que se forme la fila. Este es, sin exagerar, uno de los lugares más visitados de Jaipur, así que la clave está en adelantarse a la multitud, no en buscar una entrada secreta.
 
 - **Entradas**: se compran directamente en la taquilla del lugar; suelen aceptarse tanto tarjeta como efectivo, pero conviene confirmar el precio vigente allí mismo, ya que se revisa periódicamente.
 - **Tarifa de cámara**: algunas secciones cobran un pequeño recargo por fotografiar; conviene preguntar en la ventanilla de entradas.

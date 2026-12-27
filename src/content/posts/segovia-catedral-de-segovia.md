@@ -26,34 +26,20 @@ gallery:
 place:
   id: ChIJWTuwrsY-QQ0RB4jqJkSxspo
   name: Catedral de Segovia
-  address: 'C. Marqués del Arco, 1, 40001 Segovia, Spain'
+  address: C. Marqués del Arco, 1, 40001 Segovia, Spain
   rating: 4.7
   userRatingsTotal: 27046
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11147166933964195847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11147166933964195847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.9502161
   lng: -4.1253059
   phone: +34 921 46 22 05
-  openingHours:
-    - 'Monday: 9:00 AM – 9:30 PM'
-    - 'Tuesday: 9:00 AM – 9:30 PM'
-    - 'Wednesday: 9:00 AM – 9:30 PM'
-    - 'Thursday: 9:00 AM – 9:30 PM'
-    - 'Friday: 9:00 AM – 9:30 PM'
-    - 'Saturday: 9:00 AM – 9:30 PM'
-    - 'Sunday: 1:30 – 9:30 PM'
   busyness:
     updated: 2026-09-11T00:00:00.000Z
     weekdayQuiet:
-      - 9
       - 10
-      - 19
-      - 20
     weekendQuiet:
-      - 9
       - 10
-      - 20
     weekendBusy:
       - 12
       - 13
@@ -61,50 +47,32 @@ place:
       - 15
       - 16
       - 17
-      - 18
-      - 19
-      - 20
     venueId: ven_6f707378536b4a716a3442523051512d597372777554574a496843
+  hoursOmitted: Hours change between summer and winter.
 tags:
   - segovia
   - historic site
-quickAnswer: >-
-  The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor,
-  its honey-colored spires visible from most approach roads into the city. It's
-  open 9am–9:30pm Monday through Saturday and 1:30–9:30pm Sunday, and weekends
-  get busy from noon onward, so an early or Sunday-afternoon visit is calmer.
-  Budget 45 minutes to an hour for the nave, cloister and chapels.
+quickAnswer: The Catedral de Segovia sits at the top of Segovia's old town on Plaza Mayor, its honey-colored spires visible from most approach roads into the city. From late April to mid-September it's open from 9am to 9:30pm, and for the rest of the year from 9:30am to 6:30pm. On Sundays it doesn't open until 1:30pm. Weekends get busy from noon onward, so a weekday morning is calmer. Budget 45 minutes to an hour for the nave, cloister and chapels.
 faq:
   - q: Where exactly is the cathedral and what's the nearest landmark?
-    a: >-
-      It faces Plaza Mayor in Segovia's old town, at C. Marqués del Arco, 1.
-      It's a short walk from the Alcázar at one end of the old town and the
-      Roman aqueduct at the other.
+    a: It faces Plaza Mayor in Segovia's old town, at C. Marqués del Arco, 1. It's a short walk from the Alcázar at one end of the old town and the Roman aqueduct at the other.
   - q: What are the opening hours?
-    a: >-
-      9:00 AM–9:30 PM Monday through Saturday, and 1:30 PM–9:30 PM on Sundays.
-      Confirm hours haven't changed for holidays before visiting.
+    a: From about 21 April to 17 September it's 9am to 9:30pm from Monday to Saturday and 1:30pm to 9:30pm on Sunday. For the rest of the year it's 9:30am to 6:30pm, and 1:30pm to 6:30pm on Sunday. Last entry is 30 minutes before closing, and there's no sightseeing during services.
   - q: When is it quietest?
-    a: >-
-      Any time within the 9am–9pm window on weekdays or weekends is relatively
-      calm. Avoid Saturday and Sunday from noon onward, when crowds peak.
+    a: On weekdays, from opening until about 11am. On Saturday come before 11am too, because the weekend crowds peak from noon onward.
   - q: How long should I plan for the visit?
-    a: >-
-      45 minutes to an hour covers the nave, chapels, cloister and small museum.
-      Add 30–45 minutes if you also do the tower climb.
+    a: 45 minutes to an hour covers the nave, chapels, cloister and small museum. Add 30–45 minutes if you also do the tower climb.
   - q: Is the tower climb included in the regular ticket?
-    a: >-
-      No, it's typically a separate ticket with timed entry slots. Ask at the
-      ticket booth for current tower schedule and pricing.
+    a: No. The tower is a guided visit with its own ticket. Tours start at 10:30am, 12pm, 1:30pm, 3pm and 4:30pm, and there are later ones in summer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-27'
 ---
 ## What you're looking at
 
 This is the last major Gothic cathedral built in Spain, finished in the 1500s and 1600s after the previous one, closer to the Alcázar, was wrecked in a revolt. Locals still call it "the Lady of Cathedrals" for its scale and its pale limestone towers, which top out over 88 meters. Inside, the nave is unusually tall and narrow, with ribbed vaulting that pulls your eye straight up rather than forward.
 
-The stained glass is the headline feature the reviews single out: window after window dated to the 1300s, glowing amber and blue depending on the hour. Side chapels hold retablos, tombs and paintings accumulated over five centuries, so the walk around the ambulatory turns into a small art crawl.
+The stained glass is the headline feature: 157 windows, most of them from the 1500s and 1600s, glowing amber and blue depending on the hour. Side chapels hold retablos, tombs and paintings accumulated over five centuries, so the walk around the ambulatory turns into a small art crawl.
 
 ## Cloister, museum, tower
 
@@ -118,17 +86,17 @@ A separate tower climb is usually offered for an extra fee, with guided timed sl
 
 ## Timing your visit around the crowds
 
-This is one of Segovia's most-visited sites, so it never feels empty, but the hours themselves stay consistent: weekday mornings are the calm stretch, while Saturdays and Sundays from noon onward pull the heaviest foot traffic as day-trippers from Madrid arrive.
+This is one of Segovia's most-visited sites, so it never feels empty. Weekday mornings are the calm stretch, while Saturdays and Sundays from noon onward pull the heaviest foot traffic as day-trippers from Madrid arrive.
 
-Sunday opens late, at 1:30pm, which actually works in your favor if you come right at opening before the afternoon crowd builds. On any other day, arriving close to 9am gets you the nave largely to yourself before tour groups start filing in.
+Sunday opens late, at 1:30pm. On any other day, arriving right at opening gets you the nave largely to yourself before tour groups start filing in.
 
 ## Getting in and moving through respectfully
 
-Entry is by ticket at a booth just inside the main door on Plaza Mayor side; card payment is standard practice here. There's no need to book far ahead outside of peak summer weekends, but buying on-site does mean queuing behind whichever tour bus arrived first.
+Buy your ticket at the booth just inside the main door on the Plaza Mayor side. Card payment is standard practice here. There's no need to book far ahead outside of peak summer weekends, but buying on-site does mean queuing behind whichever tour bus arrived first.
 
 - Dress modestly: shoulders and knees covered, as it's an active place of worship
 - Keep voices low near the choir and altar during services
 - Photography is generally fine without flash; tripods are usually not
 - Follow the marked one-way route through chapels and cloister rather than backtracking
 
-Mass is still held here, so check posted times if you want to avoid touring mid-service, or attend if you'd rather experience the space as it's actually used.
+Mass is still held here, so check posted times and plan your sightseeing around services, or attend Mass if you'd like to experience the space as it's actually used.

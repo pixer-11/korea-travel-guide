@@ -1,6 +1,6 @@
 ---
 title: 'The City Palace: Jaipur Travel Guide (4.4★)'
-description: The City Palace sits at the heart of Jaipur's Pink City, open daily 9:30am–7:30pm, and needs a solid two to three hours to see properly. 4.4★ (60,463 reviews). What visitors say, hours, and tips.
+description: The City Palace sits at the heart of Jaipur's Pink City, open 9:30am to 6:30pm, and needs a solid two to three hours to see properly. 4.4★ (60,463 reviews). What visitors say, hours, and tips.
 country: India
 region: Jaipur
 category: attraction
@@ -25,25 +25,14 @@ gallery:
 place:
   id: ChIJwbAghgu0bTkRYHt9ATEVgEQ
   name: The City Palace
-  address: >-
-    Gangori Bazaar, J.D.A. Market, Kanwar Nagar, Jaipur, Jaipur Nagar Nigam
-    Area, Rajasthan 302002, India
+  address: Gangori Bazaar, J.D.A. Market, Kanwar Nagar, Jaipur, Jaipur Nagar Nigam Area, Rajasthan 302002, India
   rating: 4.4
   userRatingsTotal: 60463
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4935968491820645216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4935968491820645216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 26.925794300000003
   lng: 75.8236714
   phone: +91 141 408 8888
-  openingHours:
-    - 'Monday: 9:30 AM – 7:30 PM'
-    - 'Tuesday: 9:30 AM – 7:30 PM'
-    - 'Wednesday: 9:30 AM – 7:30 PM'
-    - 'Thursday: 9:30 AM – 7:30 PM'
-    - 'Friday: 9:30 AM – 7:30 PM'
-    - 'Saturday: 9:30 AM – 7:30 PM'
-    - 'Sunday: 9:30 AM – 7:30 PM'
   busyness:
     updated: 2026-08-17T00:00:00.000Z
     weekdayQuiet:
@@ -56,40 +45,33 @@ place:
       - 16
       - 17
     venueId: ven_5145675645544139744859526b546230756768674162774a496843
+  openingHours:
+    - 'Monday: 9:30 AM – 6:30 PM'
+    - 'Tuesday: 9:30 AM – 6:30 PM'
+    - 'Wednesday: 9:30 AM – 6:30 PM'
+    - 'Thursday: 9:30 AM – 6:30 PM'
+    - 'Friday: 9:30 AM – 6:30 PM'
+    - 'Saturday: 9:30 AM – 6:30 PM'
+    - 'Sunday: 9:30 AM – 6:30 PM'
+  hoursSource: https://citypalace.org/visit
 tags:
   - jaipur
   - historic site
-quickAnswer: >-
-  The City Palace sits at the heart of Jaipur's Pink City, open daily
-  9:30am–7:30pm, and needs a solid two to three hours to see properly. Go right
-  at opening or in the 10am–11am window on a weekday, when it's quietest;
-  weekends between noon and 6pm get packed. Combine it with a walk through
-  Gangori Bazaar afterward since you're already there.
+quickAnswer: The City Palace sits at the heart of Jaipur's Pink City, open 9:30am to 6:30pm, and needs a solid two to three hours to see properly. Go right at opening or in the 10am–11am window on a weekday, when it's quietest; weekends between noon and 6pm get packed. Combine it with a walk through Gangori Bazaar afterward since you're already there.
 faq:
   - q: How long should I spend at the City Palace?
-    a: >-
-      Plan on two to three hours for the standard museum route, longer if you
-      add the Chandra Mahal upper floors with the royal grandeur ticket.
+    a: Plan on two to three hours for the standard museum route, longer if you add the upper floors on the Chandra Mahal Royal Tour. Tour tickets are available only at the museum ticket counter.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekdays between 10am and 11am see the least foot traffic. Avoid weekends
-      from noon to 6pm, when crowds peak.
+    a: Weekdays between 10am and 11am see the least foot traffic. Avoid weekends from noon to 6pm, when crowds peak.
   - q: How do I get to the City Palace?
-    a: >-
-      It's inside the Pink City walls on Gangori Bazaar Road, walkable from Hawa
-      Mahal and Jantar Mantar, or reachable by autorickshaw or taxi to Virendra
-      Pol gate.
+    a: It's inside the Pink City walls on Gangori Bazaar Road, walkable from Hawa Mahal and Jantar Mantar, or reachable by autorickshaw or taxi to Virendra Pol gate.
   - q: Is the City Palace still a royal residence?
-    a: >-
-      Yes, part of it remains the private residence of Jaipur's royal family,
-      while the rest operates as a public museum.
+    a: Yes, part of it remains the private residence of Jaipur's royal family, while the rest operates as a public museum.
   - q: What's nearby to combine with the visit?
-    a: >-
-      Jantar Mantar observatory and Hawa Mahal are both a five-minute walk away,
-      making a natural half-day Pink City loop.
+    a: Jantar Mantar observatory and Hawa Mahal are both a five-minute walk away, making a natural half-day Pink City loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-27'
 ---
 
 ## Why the City Palace still matters
@@ -102,21 +84,21 @@ Pink sandstone gateways give way to marble-columned halls and courtyards painted
 
 The palace sits inside the Pink City walls, on Gangori Bazaar Road, easy to reach on foot from Hawa Mahal or Jantar Mantar, both a five-minute walk away. Autorickshaws and taxis drop passengers at Atish Pol or Virendra Pol gate.
 
-It's open every day, 9:30am to 7:30pm, so there's no day to avoid for closures. Ticket counters typically stop selling entry before the final closing time, so don't roll up right at 7:30 expecting to get in.
+The museum opens from 9:30am to 6:30pm except on Dhulandi, the second day of Holi, when it's closed. Last tickets are sold at 6pm. The separate Museum at Night programme is temporarily closed.
 
-There are usually tiered tickets: a standard palace-museum entry, and a pricier "royal grandeur" pass that unlocks extra wings like the Chandra Mahal's upper floors. Prices and exact inclusions shift from year to year, so check the official rate board or website before you go rather than relying on an old figure.
+There are two kinds of ticket: standard palace-museum entry, and the Chandra Mahal Royal Tour, which includes the upper floors. Royal Tour tickets are sold only at the museum ticket counter. Prices and exact inclusions shift from year to year, so check the official rate board or website before you go rather than relying on an old figure.
 
 ## What to see inside
 
 Budget two to three hours to do the complex justice without rushing.
 
-- **Mubarak Mahal** – the reception palace, now a costume and textile museum with royal garments dating back generations.
+- **Mubarak Mahal** – the reception palace and home of the Textile Gallery, which closed for restoration in March 2026. No reopening date has been announced.
 - **Diwan-i-Khas** – a marble-floored hall holding two enormous silver urns, reportedly among the largest silver objects in the world, once used to carry holy Ganges water.
 - **Peacock Gate & Pritam Niwas Chowk** – the most photographed corner of the palace, especially in the soft late-afternoon light.
 - **Sileh Khana** – an armory of swords, daggers, and firearms that belonged to Rajput and Mughal rulers.
-- **Chandra Mahal** – the seven-storey residential palace, partly open only with the upgraded ticket.
+- **Chandra Mahal** – the seven-storey residential palace, with its upper floors open only on the Royal Tour.
 
-Textiles, weapons, miniature paintings, astronomical instruments, the collection reflects centuries of Rajput court life, not just royal furniture.
+With its textiles, weapons, miniature paintings and astronomical instruments, the collection reflects centuries of Rajput court life beyond the royal furniture.
 
 ## When to go
 
@@ -136,4 +118,4 @@ Buy your ticket at the counter rather than from touts hovering near the gates. T
 - Skip the noon-to-6pm weekend crunch. A 9:30am arrival on a weekday gets you the courtyards without the elbow-to-elbow crowds.
 - Pair the visit with Jantar Mantar and Hawa Mahal, both a short walk away, to make a full Pink City morning of it.
 
-Most visitors treat the City Palace as a quick photo stop at the Peacock Gate and move on. Slow down instead. The armory and textile museum inside are where the depth of the collection actually lives.
+Most visitors treat the City Palace as a quick photo stop at the Peacock Gate and move on. Slow down instead. The armoury is well worth a longer look while the Textile Gallery is closed for restoration.

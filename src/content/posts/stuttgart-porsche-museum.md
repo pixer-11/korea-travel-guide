@@ -59,18 +59,19 @@ tags:
   - "museum"
 quickAnswer: "The Porsche Museum in Stuttgart-Zuffenhausen sits at Porscheplatz 1, directly opposite the S6 stop Neuwirtshaus (Porscheplatz), and opens Tuesday to Sunday from 9am to 6pm. It is closed on Mondays. Allow two to three hours, and avoid weekends between 11am and 5pm, when it is at its busiest."
 faq:
-  - q: "When is the quietest time to visit the Porsche Museum?"
-    a: "Our crowd data shows weekends are busiest between 11am and 5pm, so avoid that window. A weekday visit, Tuesday to Friday, arriving at the 9am opening, is the best way to get ahead of the groups."
-  - q: "How do I get to the Porsche Museum by public transport?"
-    a: "Take the S6 from Stuttgart Hauptbahnhof toward Weil der Stadt and get off at Neuwirtshaus (Porscheplatz), about ten minutes out. The museum is directly opposite the station."
-  - q: "Is the Porsche Museum open on Mondays?"
-    a: "No. It is closed on Mondays and open Tuesday to Sunday from 9am to 6pm."
-  - q: "How long should I spend at the Porsche Museum?"
-    a: "Plan for two to three hours to see the exhibition hall and the workshop windows and to stop at the shop. Add more time if you have booked a Werk 1 factory tour."
-  - q: "Can I visit the Porsche and Mercedes-Benz museums on the same day?"
-    a: "Yes. The Mercedes-Benz Museum is in Untertürkheim, about 30–40 minutes away by public transport, so do one in the morning and one in the afternoon."
+  - q: When is the quietest time to visit the Porsche Museum?
+    a: Our crowd data shows weekends are busiest between 11am and 5pm, so avoid that window. A weekday visit, Tuesday to Friday, arriving at the 9am opening, is the best way to get ahead of the groups.
+  - q: How do I get to the Porsche Museum by public transport?
+    a: Take the S6 from Stuttgart Hauptbahnhof toward Weil der Stadt and get off at Neuwirtshaus (Porscheplatz), about ten minutes out. The museum is directly opposite the station.
+  - q: Is the Porsche Museum open on Mondays?
+    a: No. It normally opens Tuesday to Sunday from 9am to 6pm. The whole museum is also closed for refurbishment from 18 to 29 January 2027.
+  - q: How long should I spend at the Porsche Museum?
+    a: Plan for two to three hours to see the exhibition hall and the workshop windows and to stop at the shop. Add more time if you have booked a Werk 1 factory tour.
+  - q: Can I visit the Porsche and Mercedes-Benz museums on the same day?
+    a: Yes. The Mercedes-Benz Museum is in Untertürkheim, about 30–40 minutes away by public transport, so do one in the morning and one in the afternoon.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A white block on three legs
@@ -102,9 +103,9 @@ Driving works too, since there is a car park underneath the building. The Merced
 The museum is one of Stuttgart's best-known attractions, and the crowds show it. Weekends between 11am and 5pm are when it is busiest, with school groups and families filling the escalator and the lines for tickets.
 
 - **Go on a weekday** if you can. Tuesday to Friday it opens at 9am, and arriving at opening usually puts you ahead of the tour coaches.
-- **Don't come on Monday.** It is closed all day.
+- **Don't come on Monday.** It is normally closed all day. The whole museum is also closed for refurbishment from 18 to 29 January 2027.
 - **Buy tickets online** from the official Porsche Museum site. Current prices are posted there and at the foyer counter. Card payment is standard.
-- **Factory tours** of Werk 1 run separately and must be booked in advance through the museum. Don't expect to join one on the day.
+- **Factory tours** of Werk 1 run separately, and not at weekends or in school holidays. You can ask at the ticket counter for places left that day, but every other tour has to be booked ahead.
 - **Walk the hall in date order.** The layout is built as a timeline, so starting at the oldest cars makes the 911 section easier to follow.
 - **Leave time for the shop** on the way out. It sells scale models, books and branded clothing, and it fills up at the same times as the galleries.
 

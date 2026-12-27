@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kolkata-indian-museum
-srcHash: '1c5c7be90ef4'
+srcHash: 'f95916c63ab7'
 title: 'Museo Indio: Guía de viaje de Calcuta (4,5★)'
-description: 'El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y las barandillas budistas de Bharhut. 4,5★ (58.654 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y las barandillas budistas de Bharhut. Abre de 10:00 a 18:00 todos los días excepto los lunes. Conviene llegar justo a la apertura, sobre todo los fines de semana, ya que las aglomeraciones aumentan rápido entre las 12:00 y las 18:00; el momento más tranquilo es entre las 10:00 y las 11:00.
+description: 'El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. 4,5★ (58.654 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. Abre de 10:00 a 18:00 todos los días excepto los lunes. Conviene llegar justo a la apertura, sobre todo los fines de semana, ya que las aglomeraciones aumentan rápido entre las 12:00 y las 18:00; el momento más tranquilo es entre las 10:00 y las 11:00.
 faq:
   - q: ¿Cuánto tiempo debo reservar para el Museo Indio?
-    a: Calcule entre dos y tres horas para recorrer bien las galerías principales, incluidas la momia, las barandillas de Bharhut y la sala de geología.
+    a: Calcule entre dos y tres horas para recorrer bien las galerías principales, incluidos la momia, el esqueleto de ballena y la sala de geología.
   - q: ¿Cuál es el horario de apertura?
     a: Abre de 10:00 a 18:00 de martes a domingo, y permanece cerrado todo el lunes.
   - q: ¿Cuándo hay menos aglomeración?
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué visitarlo
 
-Fundado en 1814, el Museo Indio es el más antiguo de Asia y uno de los más grandes del mundo. Solo por su tamaño ya merece la visita: seis galerías repartidas en dos plantas alrededor de un frondoso patio central, cada una un auténtico universo de historia natural y cultural de la India.
+Fundado en 1814, el Museo Indio es el más antiguo de Asia y uno de los más grandes del mundo. Solo por su tamaño ya merece la visita: más de veinte galerías y zonas de exposición repartidas en dos plantas alrededor de un frondoso patio central, cada una un auténtico universo de historia natural y cultural de la India.
 
-Se viene por la momia, pero uno se queda por todo lo demás: huevos de dinosaurio fosilizados, un esqueleto de ballena suspendido del techo y barandillas de piedra de la Estupa de Bharhut, del siglo II a. C., talladas con algunas de las escenas narrativas budistas más antiguas que se conservan.
+Se viene por la momia, pero uno se queda por los huevos de dinosaurio fosilizados, el esqueleto de ballena suspendido del techo y la colección de meteoritos.
 
 ## Qué ver dentro
 
@@ -30,12 +30,13 @@ El edificio en sí es una construcción colonial de estilo italianizante que env
 
 Lo más destacado, por orden de prioridad:
 - La galería de la momia egipcia, generalmente la mayor atracción para familias y grupos escolares
-- La Galería Bharhut, con barandillas de arenisca y pilares de entrada más antiguos que la mayoría de las catedrales europeas
 - La sala de geología y meteoritos, que incluye fragmentos de meteorito de buen tamaño
 - Las secciones egipcia, de antropología y de arte, con textiles, bronces y miniaturas mogolas
 - La sala de esqueletos, con un esqueleto completo de ballena colgado del techo
 
-Conviene reservar al menos dos horas; si se quiere leer bien los carteles explicativos, mejor calcular tres.
+Conviene reservar al menos dos horas, o cerca de tres si se quieren leer detenidamente los carteles explicativos.
+
+Las galerías de Bharhut, Gandhara, Numismática, Evolución y Cultura Humanas, Siwalik y Long Archaeology permanecen cerradas por el momento y aún no se han anunciado las fechas de reapertura.
 
 ## Cómo llegar
 
@@ -58,7 +59,7 @@ Este es uno de los lugares más visitados de Calcuta, no un rincón desconocido,
 - **Llegue a la hora de apertura.** Con más de 50.000 reseñas registradas y una afluencia constante durante todo el año, las galerías se llenan rápido en cuanto llegan las familias y los grupos turísticos, pasado el mediodía.
 - **Compre las entradas en la taquilla del propio museo**; las colas avanzan, pero lo hacen más rápido antes de las 11:00. Conviene llevar algo de efectivo para la entrada y para posibles cargos por cámara o teléfono, ya que los precios cambian periódicamente y es mejor confirmarlos en la puerta.
 - **Las bolsas y mochilas grandes** suelen tener que pasar por el control de seguridad o dejarse en un guardarropa; conviene ir lo más ligero posible.
-- **Siga la señalización numerada de las galerías** en lugar de intentar verlo todo de una vez; el recorrido no sigue un orden estrictamente cronológico, y quienes lo visitan con regularidad suelen elegir dos o tres galerías por visita en vez de recorrer las seis a toda prisa.
+- **Siga la señalización numerada de las galerías** en lugar de intentar verlo todo de una vez. El recorrido no sigue un orden estrictamente cronológico y los vecinos que visitan el museo con regularidad suelen elegir dos o tres galerías por visita en vez de recorrerlas todas a toda prisa.
 - **El patio central** ofrece un verdadero respiro; si las salas se sienten abarrotadas, es buen momento para salir un rato y luego retomar la visita.
 - El error más común entre los turistas es presentarse un lunes, dando por hecho que un museo tan conocido abre todos los días. No es así.
 

@@ -20,26 +20,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Japanese_Garden_in_Butchart_Gardens_-_Victoria_(2651490660).jpg"
 place:
-  id: "ChIJvzOu-Blsj1QRBKwRKIb3mW8"
-  name: "The Butchart Gardens"
-  address: "800 Benvenuto Ave, Brentwood Bay, BC V8M 1J8, Canada"
+  id: ChIJvzOu-Blsj1QRBKwRKIb3mW8
+  name: The Butchart Gardens
+  address: 800 Benvenuto Ave, Brentwood Bay, BC V8M 1J8, Canada
   rating: 4.8
   userRatingsTotal: 29782
-  googleMapsUrl: "https://maps.google.com/?cid=8041730765216656388&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=8041730765216656388&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 48.563576499999996
   lng: -123.47062609999999
-  phone: "+1 250-652-4422"
-  openingHours:
-    - "Monday: 10:00 AM – 4:30 PM"
-    - "Tuesday: 10:00 AM – 4:30 PM"
-    - "Wednesday: 10:00 AM – 4:30 PM"
-    - "Thursday: 10:00 AM – 4:30 PM"
-    - "Friday: 10:00 AM – 4:30 PM"
-    - "Saturday: 10:00 AM – 4:30 PM"
-    - "Sunday: 10:00 AM – 4:30 PM"
+  phone: +1 250-652-4422
   busyness:
-    updated: 2026-11-06
+    updated: 2026-11-06T00:00:00.000Z
     weekdayQuiet:
       - 10
     weekendBusy:
@@ -48,24 +40,26 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_38576d3362494b52774b425251316a736c422d754f7a764a496843"
+    venueId: ven_38576d3362494b52774b425251316a736c422d754f7a764a496843
+  hoursOmitted: Admission gate hours change with the season.
 tags:
   - "victoria"
   - "park"
-quickAnswer: "The Butchart Gardens sits at 800 Benvenuto Ave in Brentwood Bay, on the Saanich Peninsula about 20 km north of downtown Victoria. It covers 22 hectares of themed gardens built around a former limestone quarry. Go on a weekday between 10am and 11am for the calmest paths, and avoid weekends from 11am to 4pm, the usual peak."
+quickAnswer: The Butchart Gardens sits at 800 Benvenuto Ave in Brentwood Bay, on the Saanich Peninsula about 20 km north of downtown Victoria. It covers 22 hectares of themed gardens built around a former limestone quarry. Outside the Christmas season, go on a weekday between 10am and 11am for the calmest paths, and avoid weekends from 11am to 4pm, the usual peak.
 faq:
   - q: When is the quietest time to visit The Butchart Gardens?
-    a: Weekdays between 10am and 11am, the first hour after opening, are usually the calmest. On weekends the busiest hours typically run from 11am to 4pm, so either arrive right at 10am or come on a weekday.
+    a: Outside the Christmas season, weekdays between 10am and 11am are usually the calmest. On weekends the busiest hours typically run from 11am to 4pm, so either arrive at opening time or come on a weekday.
   - q: How do I get to The Butchart Gardens from downtown Victoria?
     a: The gardens are at 800 Benvenuto Ave, Brentwood Bay, about 20 km north of downtown. The drive takes roughly 30 minutes and there is parking on site. BC Transit route 75 runs from downtown, and coach tours leave from the Inner Harbour.
   - q: How long should I spend at The Butchart Gardens?
     a: Allow two to three hours to walk the full circuit at an easy pace. That covers the Sunken, Rose, Japanese, Italian and Mediterranean gardens. Add more time if you are booking afternoon tea in the Dining Room.
   - q: What are the current opening hours?
-    a: Google lists 10am to 4:30pm every day. Hours change through the seasons and there are evening events at some times of year, so check the official Butchart Gardens site for this month's schedule.
+    a: Gate hours change with the season. In 2027 they open at 9am or 10am and close between 4pm and 5pm for most of the year, with a 10pm close from Wednesday to Sunday between 1 June and 15 September. Through 6 January the Christmas hours are 3pm to 9pm. The gardens are closed from 18 to 31 January 2027.
   - q: What is the best season to visit?
     a: Spring is best for tulips and other bulbs, and summer for roses and full beds, though summer brings the biggest crowds. Autumn is best for the red Japanese maples. Winter is quieter, and the greenhouses and evergreens carry the visit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A Garden Planted Inside a Hole in the Ground
@@ -104,7 +98,9 @@ The gardens change sharply through the year. Each season is worth coming for, bu
 - **Autumn**: the Japanese maples turn red and the paths feel more spacious.
 - **Winter**: the beds are bare, so the structure, evergreens and greenhouses carry the visit.
 
-Opening hours change with the seasons as well. Google lists 10am to 4:30pm every day of the week. Evening openings and seasonal events have been part of the gardens' calendar for years, so check the official Butchart Gardens site for this month's schedule before you rule out a later visit.
+Opening hours change with the seasons as well. The times below are for the entrance gates. Through 6 January 2027, the Christmas season, they open from 3pm to 9pm. The gardens close completely from 18 to 31 January.
+
+For the rest of 2027 the gates open from 10am to 4:30pm from 7 to 17 January and throughout February and November, from 9am to 4pm in March and October, and from 9am to 5pm in April, May and the second half of September. From 1 June to 15 September they open at 9am and close at 5pm on Mondays and Tuesdays and 10pm from Wednesday to Sunday.
 
 ## Getting to Brentwood Bay
 
@@ -116,9 +112,9 @@ Several coach tours also run from the Inner Harbour. They are convenient, but th
 
 ## Beating the Tour Coaches to the Sunken Garden
 
-Timing makes the biggest difference to your visit. Usually the calmest window is 10am to 11am on weekdays, the first hour after opening. Arrive then and you get the lookout and the quarry paths before the coaches pull in.
+Timing makes the biggest difference to your visit. Outside the Christmas season, the calmest window is usually 10am to 11am on weekdays. Arrive then and you get the lookout and the quarry paths before the coaches pull in.
 
-On weekends there is no quiet stretch. The busiest hours usually run from 11am to 4pm, which is almost the whole day. Try not to plan a Saturday or Sunday afternoon here. If a weekend is your only option, be at the gate at 10am and walk straight to the Sunken Garden while it is still calmer.
+On weekends there is no quiet stretch. The busiest hours usually run from 11am to 4pm. Try not to plan a Saturday or Sunday afternoon here. If a weekend is your only option, be at the gate at opening time and walk straight to the Sunken Garden while it is still calmer.
 
 A few habits make the day easier:
 

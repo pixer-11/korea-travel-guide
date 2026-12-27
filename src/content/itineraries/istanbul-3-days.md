@@ -25,7 +25,7 @@ itinerary:
       - slug: istanbul-hagia-sophia-grand-mosque
         slot: morning
         why: Visit the mosque early on a weekday if you can, before the crowds arrive. Check prayer times beforehand, as visitors can only go inside at certain times.
-        dwellMin: 53
+        dwellMin: 38
         walkToNext:
           km: 0.5
           minutes: 7

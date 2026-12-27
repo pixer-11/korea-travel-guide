@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: birmingham-shri-venkateswara-balaji-temple-tividale
-srcHash: '40f3ecf75d2a'
+srcHash: '972b0c364264'
 title: 'Templo Shri Venkateswara (Balaji) de Tividale: guía de viaje de Birmingham'
 description: El templo Shri Venkateswara (Balaji) se encuentra en el 101 de Dudley Road East, en Tividale (Oldbury), a unos 13 km al oeste del centro de Birmingham. Con una valoración de 4.9★ (10,613 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: 'El templo Shri Venkateswara (Balaji) se encuentra en el 101 de Dudley Road East, en Tividale (Oldbury), a unos 13 km al oeste del centro de Birmingham. Los fines de semana hay mucha gente de 10am a 9pm, así que lo mejor es acudir un día laborable, ya sea por la mañana (9am–1pm) o por la tarde (5pm–9pm). Conviene organizarse en torno al cierre del mediodía: de lunes a viernes cierra de 1pm a 5pm, y los fines de semana, de 2:30pm a 4pm.'
+quickAnswer: El templo Shri Venkateswara (Balaji) se encuentra en el 101 de Dudley Road East, en Tividale (Oldbury), a unos 13 km al oeste del centro de Birmingham. Para disfrutar de una visita más tranquila, acuda entre semana, salvo festivos, de 9am a 1pm o a partir de las 5pm. Los fines de semana y festivos, el templo cierra de 2:30pm a 4pm. La franja de tarde termina a las 8:30pm de noviembre a marzo y a las 9pm de abril a octubre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el templo Balaji de Tividale?
-    a: 'Entre semana, porque los sábados y domingos hay mucha afluencia de 10am a 9pm. De lunes a viernes el templo abre en dos franjas: de 9am a 1pm y de 5pm a 9pm.'
+    a: Los fines de semana hay mucha afluencia desde las 10am hasta el cierre del mediodía y de nuevo por la tarde, así que elija un día entre semana que no sea festivo. Entre semana, el templo abre de 9am a 1pm y vuelve a abrir a las 5pm, hasta las 8:30pm de noviembre a marzo o hasta las 9pm de abril a octubre.
   - q: ¿Abre el templo durante todo el día?
-    a: No. De lunes a viernes cierra de 1pm a 5pm, y los sábados y domingos, de 2:30pm a 4pm. Procure llegar dentro de una de las dos franjas de apertura.
+    a: No. De lunes a viernes, salvo festivos, cierra de 1pm a 5pm, y los fines de semana y festivos, de 2:30pm a 4pm. Procure llegar dentro de una de las dos franjas de apertura.
   - q: ¿Pueden visitarlo personas que no sean hindúes? ¿Se organizan visitas guiadas?
     a: Sí. Todos los visitantes son bienvenidos, siempre que vistan con recato y se descalcen. Las visitas guiadas deben reservarse con antelación a través del propio templo.
   - q: ¿Cómo se llega desde Birmingham?
@@ -28,8 +28,10 @@ El recinto es amplio y alberga numerosos santuarios, cada uno dedicado a su prop
 
 Son muchos los visitantes que no saben que el templo cierra unas horas a mediodía y se lo encuentran cerrado. Este es el horario:
 
-- **De lunes a viernes:** de 9am a 1pm y de 5pm a 9pm
-- **Sábados y domingos:** de 9am a 2:30pm y de 4pm a 9pm
+- **De lunes a viernes, salvo festivos:** abre de 9am a 1pm y vuelve a abrir a las 5pm.
+- **Fines de semana y festivos:** abre de 9am a 2:30pm y vuelve a abrir a las 4pm.
+
+Todos los días cierra a las 8:30pm de noviembre a marzo y a las 9pm de abril a octubre.
 
 Los fines de semana hay mucha afluencia durante toda la franja de la mañana y también durante toda la de la tarde. Si desea contemplar cada santuario con calma, elija un día laborable. Para recorrerlo calcule entre 45 minutos y una hora, y algo más si se queda a presenciar una puja.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: toronto-cn-tower
-srcHash: '19ddf9b3ca54'
+srcHash: 'c2b9fccc02f4'
 title: 'Torre CN: guía de viaje de Toronto (4.6★)'
 description: La Torre CN se alza en el extremo sur del centro de Toronto, en 290 Bremner Blvd, a pocos minutos a pie de Union Station por la pasarela cubierta SkyWalk. Con 4.6★ (89,946 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
-quickAnswer: La Torre CN se alza en el extremo sur del centro de Toronto, en 290 Bremner Blvd, y se llega desde Union Station en un breve paseo a cubierto por la pasarela SkyWalk. Los momentos más tranquilos son de 9am a 11am entre semana y de 9am a 10am los fines de semana. En cambio, los sábados y domingos de 12pm a 9pm suele haber mucha gente. Lo recomendable es reservar una entrada con hora en la web oficial y calcular entre 90 minutos y dos horas de visita.
+quickAnswer: La Torre CN se alza en el extremo sur del centro de Toronto, en 290 Bremner Blvd, y se llega desde Union Station en un breve paseo a cubierto por la pasarela SkyWalk. La franja más tranquila es de 10am a 11am entre semana. En cambio, los sábados y domingos de 12pm a 9pm suele haber mucha gente. Lo recomendable es reservar una entrada con hora en la web oficial y calcular entre 90 minutos y dos horas de visita.
 faq:
   - q: ¿Cuál es el mejor momento para visitar la Torre CN sin aglomeraciones?
-    a: Entre semana, la franja más tranquila va de 9am a 11am; los fines de semana, de 9am a 10am. Conviene evitar los sábados y domingos de 12pm a 9pm, cuando más gente hay.
+    a: Entre semana, la franja más tranquila va de 10am a 11am. Conviene evitar los sábados y domingos de 12pm a 9pm, cuando más gente hay.
   - q: ¿Cómo se llega en metro a la Torre CN?
     a: Hay que tomar la Línea 1 (Yonge–University) hasta Union Station. Allí, siga las indicaciones hacia la SkyWalk, una pasarela cerrada que desemboca al pie de la torre, en Bremner Blvd.
   - q: ¿Cuánto tiempo se necesita para visitar la Torre CN?
-    a: Para recorrer el LookOut Level, el suelo de cristal y la terraza exterior bastan entre 90 minutos y dos horas. Si piensa subir al SkyPod, hacer el EdgeWalk o comer en el 360 Restaurant, reserve más tiempo.
+    a: Para recorrer el LookOut Level, el suelo de cristal y la terraza exterior bastan entre 90 minutos y dos horas. Si piensa subir a The Top, hacer el EdgeWalk o comer en el 360 Restaurant, reserve más tiempo.
   - q: ¿Qué horario tiene la Torre CN?
-    a: Según Google, abre todos los días de 9am a 9:30pm. Como el horario puede variar según la temporada o por eventos, consulte la web oficial de la Torre CN antes de ir.
+    a: En invierno, los miradores abren todos los días de 10am a 11pm, con última entrada a las 9pm. Como el horario puede variar según la temporada o por eventos, consulte la web oficial de la Torre CN antes de ir.
   - q: ¿Qué más se puede ver cerca de la Torre CN?
     a: Junto a la torre se encuentran el Ripley's Aquarium of Canada y el Rogers Centre, y al otro lado de la explanada está Roundhouse Park. Unos minutos a pie hacia el sur llevan al paseo marítimo de Queens Quay y a los ferris que van a las islas de Toronto.
 ---
@@ -42,7 +42,7 @@ Los ascensores ya marcan el tono de la visita. Con su frontal de cristal, recorr
 - **LookOut Level (346 m):** es el anillo interior principal, con ventanales que van del suelo al techo. Los días despejados se distinguen las islas de Toronto, el aeropuerto de la isla y un largo tramo de costa.
 - **Suelo de cristal (342 m):** es un panel de vidrio reforzado sobre el que puede ponerse de pie, sentarse o tumbarse. Entre usted y la explanada, allá abajo, no hay nada más. Casi todo el mundo se aventura con un solo pie primero.
 - **SkyTerrace exterior:** también en el nivel 342, está protegida por una malla de seguridad. Desde ella se siente el viento y se oye el tráfico allá abajo.
-- **SkyPod (447 m):** a esta plataforma, más pequeña y más alta, se sube en un ascensor aparte. Tiene un coste adicional, pero merece la pena si quiere llegar hasta lo más alto.
+- **The Top (447 m):** a esta plataforma, más pequeña y más alta, se sube en un ascensor aparte. Tiene un coste adicional, pero merece la pena si quiere llegar hasta lo más alto.
 
 El **EdgeWalk** es un paseo con arnés por el borde exterior de la cápsula principal y solo funciona en temporada. Es imprescindible reservarlo con antelación en la web oficial.
 
@@ -56,7 +56,7 @@ Consulte la página de reservas del propio restaurante para saber qué incluye s
 
 Pocas atracciones de Canadá acumulan tantas reseñas como esta, y las colas lo demuestran. Se forman en el control de seguridad, en los ascensores y en el suelo de cristal. Por eso, elegir bien el momento es lo más importante.
 
-- **Vaya temprano.** Entre semana, la franja más tranquila va de 9am a 11am. Los fines de semana el margen es más corto: de 9am a 10am.
+- **Vaya temprano.** Entre semana, la franja más tranquila va de 10am a 11am. Los fines de semana, procure reservar el primer turno, a las 10am.
 - **Evite las tardes del fin de semana.** Los sábados y domingos, de 12pm a 9pm, las colas crecen y no bajan. Si solo puede ir en fin de semana, preséntese en la puerta para el primer turno.
 - **Compre en línea una entrada con hora.** Los precios y las distintas categorías de entrada figuran en la web oficial de la Torre CN. Reservar con antelación le ahorra la cola de la taquilla.
 - **Viaje ligero.** Todos los visitantes pasan un control de seguridad similar al de un aeropuerto, y las bolsas grandes retrasan el paso e incluso pueden ser rechazadas.
@@ -66,8 +66,8 @@ En todo el edificio se paga habitualmente con tarjeta o sin contacto. En Canadá
 
 ## Planifique la visita según la luz
 
-Google indica que la torre abre todos los días de la semana de 9am a 9:30pm. El horario de los miradores varía según la temporada y con motivo de eventos especiales, así que consulte el calendario del mes en la web oficial antes de ir.
+En invierno, los miradores abren todos los días de 10am a 11pm, con última entrada a las 9pm. El horario de los miradores varía según la temporada y con motivo de eventos especiales, así que consulte el calendario del mes en la web oficial antes de ir.
 
-Para el LookOut y el suelo de cristal, calcule entre 90 minutos y dos horas, y algo más si añade el SkyPod o una comida. Muchos visitantes llegan con luz de día y se quedan hasta la noche para ver cómo se encienden las luces de la ciudad.
+Para el LookOut y el suelo de cristal, calcule entre 90 minutos y dos horas, y algo más si añade la subida a The Top o una comida. Muchos visitantes llegan con luz de día y se quedan hasta la noche para ver cómo se encienden las luces de la ciudad.
 
 Ya en tierra firme, por las noches las luces LED del fuste cambian de color, a menudo con motivo de festividades o causas solidarias. El mejor lugar para contemplarlas es el paseo marítimo de Queens Quay o el ferri de regreso desde las islas de Toronto.

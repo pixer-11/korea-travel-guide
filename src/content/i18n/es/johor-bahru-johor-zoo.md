@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: johor-bahru-johor-zoo
-srcHash: '12c9003429c5'
+srcHash: 'a5383818e682'
 title: 'Zoológico de Johor: Guía de viaje de Johor Bahru'
 description: El Zoológico de Johor (Johor Zoo) es un pequeño parque zoológico municipal de estilo tradicional en Taman Istana, Johor Bahru, conocido sobre todo por dar de comer a los camellos, los paseos en poni y los botes a pedales, más que por hábitats modernos.
 quickAnswer: El Zoológico de Johor (Johor Zoo) es un pequeño parque zoológico municipal de estilo tradicional en Taman Istana, Johor Bahru, conocido sobre todo por dar de comer a los camellos, los paseos en poni y los botes a pedales, más que por hábitats modernos. Ve un día de semana por la mañana, justo a la apertura, para evitar tanto el calor como las multitudes familiares del fin de semana; calcula entre dos y tres horas, y combínalo con la cercana Mezquita Estatal Sultan Abu Bakar y el Museo Real Abu Bakar.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Con dos a tres horas es suficiente para recorrer todo el recinto sin prisas, incluyendo tiempo para dar de comer a los camellos, un paseo en poni o un paseo en bote a pedales por el lago.
   - q: ¿Cuál es el mejor momento para visitar y evitar multitudes y calor?
-    a: 'Las mañanas de los días de semana, poco después de la apertura, son lo mejor: los animales están más activos antes del calor del mediodía y hay menos familias locales. Si es posible, evita las semanas de vacaciones escolares en Malasia y los fines de semana.'
+    a: Lo mejor es ir un día de semana por la mañana, poco después de la apertura. Fuera de las vacaciones escolares, el zoológico cierra los martes. Los animales están más activos antes del calor del mediodía y hay menos familias locales. Si es posible, evita las semanas de vacaciones escolares en Malasia y los fines de semana.
   - q: ¿Necesito dinero en efectivo?
     a: Sí, lleva billetes pequeños de ringgit. Extras como la comida para los camellos, los paseos en poni y los paseos en bote suelen pagarse en efectivo en el momento, en pequeños kioscos, y la aceptación de tarjetas allí es irregular.
   - q: ¿Qué más puedo ver cerca del zoológico?
@@ -38,7 +38,7 @@ Hay un área de juegos para cuando los animales dejan de ser una novedad para lo
 
 ## Cuándo ir
 
-El calor ecuatorial de Malasia es el verdadero factor a considerar aquí, más que los detalles del horario de apertura. Las mañanas, poco después de la apertura, son notablemente más frescas y los animales están más activos; muchos animales del zoológico duermen durante el calor del mediodía, así que una visita temprana significa menos tiempo caminando frente a criaturas somnolientas y escondidas.
+El calor ecuatorial de Malasia es lo que realmente marca la hora de tu visita. El último acceso es una hora antes del cierre, a las 17:00 en horario diurno y a las 22:00 los días que abre el zoológico nocturno. Las mañanas, poco después de la apertura, son notablemente más frescas y los animales están más activos; muchos animales del zoológico duermen durante el calor del mediodía, así que una visita temprana significa menos tiempo caminando frente a criaturas somnolientas y escondidas.
 
 Las mañanas de los días de semana, fuera de las vacaciones escolares, son tu mejor opción para un paseo más tranquilo y con menos gente. Las vacaciones escolares en Malasia (especialmente hacia fin de año, y los descansos más cortos a mitad de año) traen un notable aumento de familias locales, así que si puedes, evita esas semanas o llega justo a la apertura.
 

@@ -71,39 +71,27 @@ quickAnswer: >-
   opening or after 9pm.
 faq:
   - q: How do I get to N Seoul Tower?
-    a: >-
-      Take the Namsan cable car from Myeong-dong station (Line 4), catch a free
-      shuttle bus from Myeong-dong or Jongno, or hike up through Namsan Park in
-      30–40 minutes.
+    a: From Myeong-dong Station on Line 4, walk or take the free shuttle to the lower station of the Namsan cable car. You can also take bus 01A or 01B, or hike up through Namsan Park in 30–40 minutes. The buses don't take cash, so bring a transport card.
   - q: What is the quietest time to visit?
-    a: >-
-      On weekdays it stays steady from 10am to 10pm with no real lull. On
-      weekends the calmest window is 10pm to 11pm, just before closing.
+    a: On weekdays it stays steady from 10am to 10pm with no real lull. On weekends the calmest window is 10pm to 11pm, just before closing.
   - q: What are the opening hours?
-    a: >-
-      10am to 10:30pm Monday through Friday, and 10am to 11pm on Saturday and
-      Sunday.
+    a: 10am to 10:30pm Monday through Friday, and 10am to 11pm on Saturday and Sunday.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 60–90 minutes on the observation deck and padlock
-      terrace; add extra time if you're eating at the revolving restaurant.
+    a: Most visitors spend 60–90 minutes on the observation deck and padlock terrace; add extra time if you're eating at the revolving restaurant.
   - q: What's nearby if I arrive early?
-    a: >-
-      Namsan Park surrounds the base with walking paths and old fortress wall
-      sections from the Joseon Dynasty, good for filling time before the tower
-      opens.
+    a: Namsan Park surrounds the base with walking paths and old fortress wall sections from the Joseon Dynasty, good for filling time before the tower opens.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## Getting up the mountain
 
-N Seoul Tower stands on Namsan Mountain, at 105 Namsangongwon-gil in Yongsan District. Three ways up: the Namsan cable car from Myeong-dong station (Line 4), a free shuttle bus from Myeong-dong or Jongno, or the hiking paths through Namsan Park.
+N Seoul Tower stands on Namsan Mountain, at 105 Namsangongwon-gil in Yongsan District. Three ways up: the Namsan cable car, bus 01A or 01B, or the hiking paths through Namsan Park. From Myeong-dong Station on Line 4, walk or take the free shuttle to the lower cable car station. The buses don't take cash, so bring a transport card.
 
 Cable car lines form fast on clear weekends. Hiking takes 30–40 minutes from the base and costs nothing but legs; the trail passes the old fortress wall sections still standing from the Joseon Dynasty.
 
-Built in 1980, the tower predates most of Seoul's skyline. It was originally a broadcast relay tower before opening to the public as an observation deck.
+Completed in July 1975, the tower predates most of Seoul's skyline. It was originally a broadcast relay tower before opening to the public as an observation deck.
 
 ## What's actually up there
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: florence-basilica-of-santa-maria-novella
-srcHash: 'e73fe5acb01b'
+srcHash: '7fb41dc16852'
 title: 'Basílica de Santa Maria Novella: guía de viaje de Florencia'
-description: 'La Basílica de Santa Maria Novella ocupa su propia plaza en Florencia, a poca distancia a pie de la estación de tren de Santa Maria Novella, y conviene visitarla justo a la apertura entre semana, entre las 9:00 y las 10:00, antes de que lleguen los grupos turísticos. 4.7★ (33.115 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Basílica de Santa Maria Novella ocupa su propia plaza en Florencia, a poca distancia a pie de la estación de tren de Santa Maria Novella, y conviene visitarla justo a la apertura entre semana, entre las 9:00 y las 10:00, antes de que lleguen los grupos turísticos. La entrada es de pago e incluye la iglesia, los claustros y el museo; ten en cuenta que los viernes (11:00–17:30) y los domingos (13:00–17:00) el horario es más reducido. Calcula entre 45 y 60 minutos solo para los frescos, y más tiempo si añades el Claustro Verde y la Capilla Española.
+description: 'La Basílica de Santa Maria Novella ocupa su propia plaza en Florencia, a poca distancia a pie de la estación de tren de Santa Maria Novella, y conviene visitarla de lunes a jueves entre las 9:00 y las 10:00, antes de que lleguen los grupos turísticos. 4.7★ (33.115 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Basílica de Santa Maria Novella ocupa su propia plaza en Florencia, a poca distancia a pie de la estación de tren de Santa Maria Novella, y conviene visitarla de lunes a jueves entre las 9:00 y las 10:00, antes de que lleguen los grupos turísticos. La entrada es de pago e incluye la iglesia, los claustros y el museo; ten en cuenta que los viernes (11:00–17:30) y los domingos (13:00–17:00) el horario es más reducido. Calcula entre 45 y 60 minutos solo para los frescos, y más tiempo si añades el Claustro Verde y la Capilla Española.
 faq:
   - q: ¿Cómo se llega a la Basílica de Santa Maria Novella?
     a: Está en la Piazza di Santa Maria Novella, a dos minutos a pie de la estación de tren de Firenze Santa Maria Novella, y se puede llegar fácilmente caminando desde el Duomo o desde los Uffizi en unos 10-15 minutos.
   - q: ¿Cuál es el momento con menos gente para visitarla?
-    a: Entre semana, de 9:00 a 10:00, justo después de la apertura, es el momento más tranquilo. Los fines de semana hay mucha afluencia desde las 11:00 hasta el cierre, así que conviene evitar el mediodía del sábado si es posible.
+    a: Salvo en las festividades religiosas, el momento más tranquilo es de lunes a jueves de 9:00 a 10:00, justo después de la apertura. Los sábados hay mucha afluencia desde las 11:00 hasta el cierre y los domingos durante todo el horario de apertura, así que conviene evitar el mediodía del sábado si es posible.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Calcula entre 45 y 60 minutos para la nave y los frescos principales, o hasta 90 minutos si visitas también el Claustro Verde, la Capilla Española y el museo, incluidos en la misma entrada.
   - q: ¿El horario de apertura es el mismo todos los días?
-    a: No. De lunes a jueves abre de 9:00 a 17:30, el viernes abre más tarde, de 11:00 a 17:30, el sábado el horario es de 9:00 a 17:00, y el domingo abre solo por la tarde, de 13:00 a 17:00.
+    a: No. Abre de lunes a jueves de 9:00 a 17:30, los viernes de 11:00 a 17:30, los sábados de 9:00 a 17:00 y los domingos de 13:00 a 17:00. En las festividades religiosas se aplica el horario de los domingos y en las vísperas suele aplicarse el de los sábados. El Viernes Santo y el Sábado Santo se reservan para la oración y no se admiten visitas turísticas. El último acceso es una hora antes del cierre.
   - q: ¿Qué hay cerca por si dispongo de más tiempo?
     a: La Officina Profumo-Farmaceutica di Santa Maria Novella, una histórica farmacia y perfumería, está a la vuelta de la esquina, y el mercado Mercato Centrale queda a poca distancia caminando hacia el noreste.
 ---
@@ -43,7 +43,9 @@ Una única entrada da acceso a la basílica, los claustros, la sala capitular y 
 - **Sábado:** de 9:00 a 17:00
 - **Domingo:** solo por la tarde, de 13:00 a 17:00, según los horarios de misa
 
-El momento de menos afluencia es entre las 9:00 y las 10:00 entre semana, justo al abrir, antes de que los autocares y las visitas escolares llenen la nave. Los fines de semana la afluencia se mantiene alta desde las 11:00 hasta el cierre, así que si solo puedes ir un sábado, conviene llegar en la primera hora o planificar la visita evitando las horas centrales de la tarde.
+En las festividades religiosas se aplica el horario de los domingos y el día anterior suele aplicarse el de los sábados. El Viernes Santo y el Sábado Santo se reservan para la oración y no se admiten visitas turísticas. El último acceso es una hora antes del cierre.
+
+El momento de menos afluencia es de lunes a jueves entre las 9:00 y las 10:00, justo al abrir, antes de que los grupos que llegan en autocar y las visitas escolares llenen la nave. Los sábados hay mucha afluencia desde las 11:00 hasta el cierre y los domingos durante toda la tarde, así que si solo puedes ir un sábado, conviene llegar en la primera hora o planificar la visita teniendo en cuenta las aglomeraciones de la tarde.
 
 ## Cómo leer la Capilla Tornabuoni sin guía
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bengaluru-bengaluru-fort
-srcHash: '671f6902a291'
+srcHash: 'fa24f89ad79c'
 title: 'Fuerte de Bengaluru: Guía de viaje (4.0★)'
 description: 'La puerta que aún se conserva del Fuerte de Bengaluru se encuentra en Krishna Rajendra Road, en New Tharagupet, cerca del Mercado de la Ciudad de Bengaluru, y abre a diario de 8:30 a 17:30. 4.0★ (27.028 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: La puerta que aún se conserva del Fuerte de Bengaluru está en Krishna Rajendra Road, en New Tharagupet, cerca del Mercado de la Ciudad de Bengaluru, y abre a diario de 8:30 a 17:30. Conviene ir justo a la apertura, ya que tanto entre semana como los fines de semana el momento más tranquilo es entre las 9:00 y las 10:00; en cambio, es mejor evitar la avalancha del fin de semana entre las 11:00 y las 16:00. Con 20 o 30 minutos basta, y la visita combina de forma natural con un paseo más largo por el barrio comercial que la rodea.
 faq:
   - q: ¿Cuánto tiempo necesito para visitar el Fuerte de Bengaluru?
-    a: 'Con 20 a 30 minutos es suficiente: se trata de una única puerta que sobrevive del fuerte, no de un complejo completo, así que la mayoría de los visitantes lo trata como una parada rápida y no como una excursión larga.'
+    a: 'Con 20 a 30 minutos es suficiente: del antiguo fuerte solo se conservan una puerta y algunos tramos de muralla, así que la mayoría de los visitantes lo trata como una parada rápida y no como una excursión larga.'
   - q: ¿Cuál es el horario de apertura?
     a: La puerta abre todos los días de 8:30 a 17:30, sin variaciones según el día de la semana. Organice su visita dentro de ese horario.
   - q: ¿Cuál es el momento más tranquilo para ir?
@@ -20,15 +20,15 @@ faq:
 
 ## Por qué ir
 
-Aquí se viene a ver una única puerta de piedra tallada, no una fortaleza extensa. El Fuerte de Bengaluru rodeó en su día la ciudad antigua con murallas de tierra y, más tarde, con muros de piedra, pero siglos de crecimiento urbano se tragaron casi todo el conjunto. Lo que queda es esta puerta de la época de Mysore, con sus bloques de granito desgastados en los bordes, situada de manera casi incongruente en medio del tráfico y los puestos del mercado de New Tharagupet.
+Aquí se viene a ver una puerta de piedra tallada y el recinto amurallado que hay detrás, no una fortaleza extensa. El Fuerte de Bengaluru rodeó en su día la ciudad antigua con murallas de tierra y, más tarde, con muros de piedra, pero siglos de crecimiento urbano se tragaron casi todo el conjunto. Entre las estructuras que se conservan figura esta puerta de la época de Mysore, con sus bloques de granito desgastados en los bordes, situada de manera casi incongruente en medio del tráfico y los puestos del mercado de New Tharagupet.
 
 ## Qué se ve en realidad
 
-La puerta en sí es todo el atractivo. Sus gruesos muros de piedra se curvan formando un estrecho pasaje abovedado, tallado con motivos florales y geométricos desgastados por el tiempo, típicos de la arquitectura militar de Mysore de finales del siglo XVIII.
+Empiece por la propia puerta. Sus gruesos muros de piedra se curvan formando un estrecho pasaje abovedado, tallado con motivos florales y geométricos desgastados por el tiempo, típicos de la arquitectura militar de Mysore de finales del siglo XVIII.
 
-Si se observa de cerca la piedra junto al arco, todavía pueden distinguirse detalles decorativos que han sobrevivido a los monzones, la contaminación y dos siglos de tránsito peatonal. No hay taquilla, ni museo, ni centro de interpretación. Es un monumento independiente al que uno se acerca, fotografía y, si hay alguna placa, lee.
+Si se observa de cerca la piedra junto al arco, todavía pueden distinguirse detalles decorativos que han sobrevivido a los monzones, la contaminación y dos siglos de tránsito peatonal. No hay taquilla, ni museo, ni centro de interpretación. Una vez fotografiada la puerta, crúcela para entrar en el recinto rodeado de muros de granito, donde hay un pequeño templo dedicado a Ganesha. La antigua mazmorra está cerrada al público.
 
-No hay que esperar murallas que se extiendan a lo lejos. El resto del fuerte (muros, bastiones, foso) fue desmantelado o quedó sepultado bajo construcciones posteriores hace mucho tiempo, de modo que esta puerta es, en esencia, toda la visita.
+No hay que esperar murallas que se extiendan a lo lejos. Gran parte del fuerte se desmanteló o quedó cubierta por otras construcciones hace mucho tiempo, y hoy solo se puede visitar una pequeña parte del conjunto.
 
 ## Cómo llegar
 

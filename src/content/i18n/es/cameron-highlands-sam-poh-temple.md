@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cameron-highlands-sam-poh-temple
-srcHash: '6cf6a9da80e2'
+srcHash: '5c638cf01e80'
 title: 'Templo Sam Poh: Guía de Viaje de Cameron Highlands (4.4★)'
 description: 'El Templo Sam Poh es un gran complejo budista de colores vivos situado a las afueras de Brinchang, abierto todos los días de 8:00 a 17:00 con entrada gratuita. 4.4★ (1.410 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Templo Sam Poh es un gran complejo budista de colores vivos situado a las afueras de Brinchang, abierto todos los días de 8:00 a 17:00 con entrada gratuita. El ambiente es más tranquilo entre semana o justo a las 8:00 los fines de semana; conviene evitar el tramo de 10:00 a 16:00 los sábados y domingos, cuando llegan los grupos turísticos. Calcule entre 45 minutos y una hora para la visita, y combínela con la cercana granja de fresas o la plantación de té Boh.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Entre semana el ambiente es tranquilo durante todo el día. Los fines de semana conviene ir entre las 8:00 y las 9:00, justo a la apertura, antes de que llegue la afluencia de visitantes de 10:00 a 16:00.
   - q: ¿Cómo llegar sin coche?
-    a: Se puede ir caminando desde el centro de Brinchang, y desde Tanah Rata basta un corto trayecto en Grab o taxi (o una caminata de 20 a 30 minutos).
+    a: Se puede ir caminando desde el centro de Brinchang. Desde Tanah Rata, a unos 5 km, tome un Grab o un taxi.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Entre 45 minutos y una hora es suficiente para recorrer sin prisas la puerta, los patios, el salón principal y la terraza superior.
 ---
@@ -38,7 +38,7 @@ Los fotógrafos suelen detenerse más tiempo junto a la puerta, cuyo tejado de a
 
 ## Cómo llegar
 
-El Templo Sam Poh se encuentra en Jalan Pecah Batu, a las afueras del pueblo de Brinchang, lo bastante cerca como para llegar a pie desde la mayoría de los alojamientos de la zona. Desde Tanah Rata, el trayecto en taxi o Grab es corto, o bien se puede subir caminando en unos 20 a 30 minutos.
+El Templo Sam Poh se encuentra en Jalan Pecah Batu, a las afueras del pueblo de Brinchang, lo bastante cerca como para llegar a pie desde la mayoría de los alojamientos de la zona. Si viene de Tanah Rata, a unos 5 km por carretera, tome un taxi o un Grab, ya que queda demasiado lejos para ir dando un paseo corto.
 
 Muchos visitantes lo incluyen en un recorrido junto con la Big Red Strawberry Farm y la plantación de té Boh Sungai Palas, ambas a poca distancia en coche cuesta arriba. Los autobuses y taxis compartidos que se dirigen hacia el pueblo de Brinchang pasan cerca del desvío.
 

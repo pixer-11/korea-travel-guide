@@ -40,12 +40,12 @@ place:
 tags:
   - "yellowknife"
   - "Prince of Wales Northern Heritage Centre"
-quickAnswer: "The Prince of Wales Northern Heritage Centre is the territorial museum of the Northwest Territories. It sits at 4750 48 St on the shore of Frame Lake, a short walk from downtown Yellowknife and next door to the Legislative Assembly. Plan on 1.5–2 hours. It is closed Mondays and stays open until 8:30pm on Thursdays, so that evening is the easy one to pair with a night out chasing the aurora."
+quickAnswer: The Prince of Wales Northern Heritage Centre is the territorial museum of the Northwest Territories. It sits at 4750 48 St on the shore of Frame Lake, a short walk from downtown Yellowknife and next door to the Legislative Assembly. Plan on 1.5–2 hours. It closes on ordinary Mondays and on Christmas Day and New Year's Day, but opens on other statutory holidays. Late openings until 8:30pm on Thursdays and the last Saturday of each month make it easy to pair a visit with a night out chasing the aurora.
 faq:
   - q: Where is the Prince of Wales Northern Heritage Centre and how do I get there?
     a: It is at 4750 48 St on the shore of Frame Lake, next to the NWT Legislative Assembly. From downtown Yellowknife it is a short, flat walk, and the Frame Lake Trail passes close by. There is parking on site.
   - q: What days is it closed?
-    a: It is closed on Mondays and opens 10am–5pm Tuesday to Sunday, with a late opening until 8:30pm on Thursdays. Hours can change with the season and on holidays, so check the official site before you go.
+    a: It opens Tuesday to Sunday from 10am to 5pm, staying open until 8:30pm on Thursdays and the last Saturday of each month. It opens on Mondays only if they're statutory holidays. It's closed on Christmas Day and New Year's Day.
   - q: How long should I spend there?
     a: Most visitors need 1.5–2 hours for the permanent galleries. Allow more if a temporary exhibition interests you or you plan to walk part of the Frame Lake Trail afterwards.
   - q: Can I see the NWT Archives as a visitor?
@@ -55,6 +55,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## A museum on the edge of Frame Lake
@@ -84,11 +85,11 @@ The Frame Lake Trail loops around the lake past the building. In summer that mak
 
 ## Timing your visit
 
-It opens 10am–5pm Tuesday to Sunday and is closed Mondays. Thursday is the exception, running until 8:30pm. Museum hours often shift with the seasons and around holidays, so check the official site for this month's schedule before you set out.
+It opens Tuesday to Sunday from 10am to 5pm. On Thursdays and the last Saturday of each month, it stays open until 8:30pm. It's closed on Christmas Day and New Year's Day.
 
 The Thursday late opening matters in aurora season. Night tours usually leave late in the evening, which gives your afternoon and early evening a warm indoor stop. Most visitors take 1.5–2 hours. Allow longer if a temporary exhibition catches your interest.
 
-If you only have a Monday free, go somewhere else. The doors will be locked.
+If you only have a Monday free, the museum opens on statutory holidays other than Christmas Day and New Year's Day. On ordinary Mondays the doors are locked.
 
 ## Inside the galleries: parkas, objects and manners
 

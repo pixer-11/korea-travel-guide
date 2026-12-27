@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: zhangjiajie-huangshizhai
-srcHash: '128e829a52a2'
+srcHash: '0b58be0ced9c'
 title: 'Huangshizhai: guía de viaje de Zhangjiajie'
 description: En el distrito de Wulingyuan, dentro del Parque Forestal Nacional de Zhangjiajie, se alza Huangshizhai, una cumbre de arenisca con la cima plana.
 quickAnswer: En el distrito de Wulingyuan, dentro del Parque Forestal Nacional de Zhangjiajie, se alza Huangshizhai, una cumbre de arenisca con la cima plana. Al circuito de miradores se sube en teleférico o por una larga escalinata de piedra. Recibe menos visitantes que Yuanjiajie. Conviene dedicarle media jornada, llegar temprano y combinarlo con el arroyo del Látigo Dorado, al que se accede por la misma entrada del parque.
 faq:
   - q: ¿Cómo se llega a Huangshizhai desde la ciudad de Zhangjiajie?
-    a: Desde la estación central de autobuses de Zhangjiajie salen autobuses hacia la entrada del Parque Forestal de Zhangjiajie; el trayecto dura alrededor de una hora. Una vez cruzada la puerta, siga las indicaciones hacia el teleférico de Huangshizhai o hacia el sendero. Si llega a la estación de alta velocidad de Zhangjiajie Oeste, lo más sencillo es tomar un taxi.
+    a: Desde la estación central de autobuses de Zhangjiajie salen autobuses hacia la entrada del Parque Forestal de Zhangjiajie; el trayecto dura alrededor de una hora. Debe reservar con antelación tanto el acceso por esta puerta, la Puerta Sur, como la hora de entrada. Una vez cruzada la puerta, siga las indicaciones hacia el teleférico de Huangshizhai o hacia el sendero. Si llega a la estación de alta velocidad de Zhangjiajie Oeste, lo más sencillo es tomar un taxi.
   - q: ¿Es mejor subir a Huangshizhai en teleférico o a pie?
     a: La mayoría de los visitantes sube en teleférico y baja por la escalinata de piedra, con lo que reserva fuerzas para el circuito del borde. Subir andando todo el trayecto supone miles de escalones irregulares, y a un caminante en buena forma suele llevarle un par de horas.
   - q: ¿Cuánto tiempo hace falta para visitar Huangshizhai?
     a: Calcule entre tres y cuatro horas para la subida, el circuito de la cumbre y el descenso. Si después quiere recorrer el arroyo del Látigo Dorado, que parte de la misma entrada, llenará sin problema el día entero.
   - q: ¿Qué conviene llevar?
-    a: El pasaporte es imprescindible, porque las entradas van vinculadas a él y vuelven a comprobarse dentro del parque. Configure Alipay o WeChat Pay antes del viaje y use calzado que se agarre bien a la piedra mojada. Lleve la comida en una bolsa cerrada, ya que los macacos arrebatan todo lo que vean suelto.
+    a: Lleve el pasaporte original con el que hizo la reserva, porque las entradas van vinculadas a él y vuelven a comprobarse dentro del parque. Configure Alipay o WeChat Pay antes del viaje y use calzado que se agarre bien a la piedra mojada. Lleve la comida en una bolsa cerrada, ya que los macacos arrebatan todo lo que vean suelto.
   - q: ¿Qué hay cerca de Huangshizhai?
     a: El arroyo del Látigo Dorado nace cerca de la misma puerta del Parque Forestal. Yuanjiajie, el ascensor Bailong y la montaña Tianzi quedan más al norte, dentro del parque, y lo ideal es reservarlos para otro día con una entrada de varias jornadas.
 ---
@@ -34,7 +34,7 @@ Huangshizhai se encuentra en el sector sur del parque, junto a la entrada princi
 - **Desde la estación de Zhangjiajie Oeste (alta velocidad):** puede tomar un taxi o el autobús de enlace hacia la zona del Parque Forestal.
 - **Una vez dentro:** siga las indicaciones hacia el teleférico de Huangshizhai o hacia el sendero, que arranca muy cerca.
 
-Con una sola entrada al parque se accede a la zona paisajística principal, y normalmente sirve para varios días. El teleférico se paga aparte. Los precios vigentes figuran en la taquilla y en la web oficial del parque.
+Con una sola entrada al parque se accede a la zona paisajística principal, y normalmente sirve para varios días. Para seguir esta ruta, debe reservar con antelación el acceso por la Puerta Sur y la hora de entrada. Cada vez que vuelva al parque, tendrá que reservar de nuevo una puerta de acceso y una franja horaria. El teleférico se paga aparte. Los precios vigentes figuran en la taquilla y en la web oficial del parque.
 
 ## Subir en teleférico, bajar a pie
 
@@ -54,7 +54,7 @@ Entre un mirador y otro, el sendero discurre bajo los árboles y, de repente, se
 
 Unas cuantas costumbres le facilitarán la jornada:
 
-- **Lleve siempre el pasaporte.** En la puerta, la entrada de los visitantes extranjeros queda vinculada al pasaporte, a menudo con registro de huella dactilar. Prepárese para mostrar ambos de nuevo en los controles de reingreso.
+- **Lleve siempre el pasaporte.** El parque utiliza el reconocimiento facial en la puerta de acceso y los visitantes extranjeros deben llevar el pasaporte original con el que hicieron la reserva. Prepárese para pasar los mismos controles cada vez que vuelva a entrar.
 - **Pague con el móvil.** En los quioscos y en el teleférico se usan habitualmente Alipay y WeChat Pay. Las dos aplicaciones admiten ya tarjetas extranjeras, así que configure una antes de llegar.
 - **Prescinda de las sillas de manos si no las necesita.** En la escalinata esperan porteadores que ofrecen llevar a los visitantes. Acuerde las condiciones antes de sentarse o rechácelos con cortesía.
 - **No deje la comida a la vista.** Los macacos rhesus merodean por los senderos y no dudan en arrebatar cualquier bolsa que cuelgue. No les dé de comer.

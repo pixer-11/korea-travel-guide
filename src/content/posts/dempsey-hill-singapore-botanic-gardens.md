@@ -61,21 +61,21 @@ place:
 tags:
   - dempsey hill
   - top attraction
-quickAnswer: Singapore Botanic Gardens is a free, 82-hectare UNESCO World Heritage park at the edge of Dempsey Hill, open daily from 5am to midnight. Go early (before 9am on weekends) to avoid the crowds, then start at the National Orchid Garden and loop toward Swan Lake. Budget two to three hours, more if you want to linger over brunch in Dempsey afterward.
+quickAnswer: Singapore Botanic Gardens is a free, 82-hectare UNESCO World Heritage park at the edge of Dempsey Hill, open daily from 5am to midnight. Go early to avoid the crowds, start at the National Orchid Garden when it opens at 8:30am and loop towards Swan Lake. Budget two to three hours, more if you want to linger over brunch in Dempsey afterward.
 faq:
   - q: How much time should I budget for the gardens?
     a: Two to three hours covers the main lawns, Swan Lake, and the National Orchid Garden at an easy pace. Plant enthusiasts often spend half a day.
   - q: When is the quietest time to visit?
     a: Weekdays and weekends are both calmest between 7am and 8am and between 9pm and 11pm; try to avoid 9am to 8pm on weekends, when crowds peak.
   - q: How do I get there by public transport?
-    a: Take the Circle Line MRT to Botanic Gardens station and exit via Exit B, which puts you right at the Tanglin Gate entrance.
+    a: Take the Thomson–East Coast Line to Napier station for Tanglin Gate, or the Circle Line to Botanic Gardens station for the Bukit Timah end.
   - q: Is entry free?
     a: Yes, the main gardens are free to enter daily from 5am to midnight. Only the National Orchid Garden inside charges an admission fee. Check current pricing before visiting.
   - q: What's nearby if I want to eat afterward?
     a: Dempsey Hill is a 5-10 minute walk from the Nassim or Tanglin gates and has a cluster of mid-range to upscale restaurants in converted colonial buildings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -83,19 +83,19 @@ You don't need a ticket or an itinerary to feel the pull of this place. Singapor
 
 ## What you'll actually see
 
-Start at the National Orchid Garden, a paid enclosure within the free park, where hybrid orchids in impossible colors climb trellises under a green canopy. From there, paths drop down toward Swan Lake, the oldest man-made lake in Singapore, its surface genuinely patrolled by swans.
+The National Orchid Garden, a paid enclosure within the free park, opens at 8:30am, with last entry at 6pm. Hybrid orchids in impossible colours climb its trellises under a green canopy. From there, paths drop down toward Swan Lake, the oldest man-made lake in Singapore, its surface genuinely patrolled by swans.
 
 Look for:
 - The Sundial Garden's open lawns, good for a breather
 - Tembusu tree near the Music Garden, with a low, gnarled branch that's a popular photo spot
-- Bandstand, a Victorian-era gazebo on a small hill
+- Bandstand, a gazebo built in 1930 on a small hill
 - Ginger Garden, thick with heliconias and torch ginger
 
 Sculptures are tucked throughout rather than clustered. You'll come across bronze figures mid-stride on a path with no warning.
 
 ## Getting there
 
-The gardens sit right against Dempsey Hill, so it's easy to combine both in one outing. Take the Circle Line to Botanic Gardens MRT station and use Exit B, which drops you almost directly at the Tanglin Gate entrance.
+The gardens sit right against Dempsey Hill, so it's easy to combine both in one outing. For Tanglin Gate, take the Thomson–East Coast Line to Napier MRT station. The Circle Line's Botanic Gardens station is at the Bukit Timah end.
 
 If you're coming from Dempsey Hill itself, it's a flat 10-minute walk down Napier Road to the Nassim or Tanglin Gate. Multiple entrances (Tanglin, Nassim, Bukit Timah, Cluny) mean it's worth checking which is closest to where you actually want to end up.
 
@@ -117,6 +117,6 @@ This is one of Singapore's most-visited attractions, so beating the crowds is th
 
 Entry to the main gardens is free; only the National Orchid Garden charges admission, so confirm current pricing before you go. Bring a reusable water bottle; refill stations are scattered near the visitor centres.
 
-Wear proper walking shoes, not sandals, paths are paved but the park is genuinely large and shadeless stretches add up. The most common tourist mistake is treating this as a quick 45-minute photo stop; locals treat it as a proper morning or evening outing, often pairing it with brunch or dinner up at Dempsey Hill.
+Wear proper walking shoes rather than sandals. The paths are paved, but the park is large and the shadeless stretches add up. The most common tourist mistake is treating this as a quick 45-minute photo stop; locals treat it as a proper morning or evening outing, often pairing it with brunch or dinner up at Dempsey Hill.
 
 Cycling isn't allowed inside most of the gardens, so don't bring a bike expecting to ride through. It's a walking park through and through.

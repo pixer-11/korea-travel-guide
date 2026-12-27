@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bengaluru-bengaluru-palace
-srcHash: 'c0bb75e92763'
+srcHash: '79e23708a8d5'
 title: 'Palacio de Bengaluru: guía de viaje'
-description: El Palacio de Bengaluru, en Palace Road, en pleno centro de la ciudad, es una residencia real de estilo Tudor construida en la década de 1880 e inspirada en el castillo de Windsor, en Inglaterra.
-quickAnswer: El Palacio de Bengaluru, en Palace Road, en pleno centro de la ciudad, es una residencia real de estilo Tudor construida en la década de 1880 e inspirada en el castillo de Windsor (Windsor Castle), en Inglaterra, con torreones fortificados, interiores de madera tallada y jardines cuidados que hoy albergan conciertos y eventos. Reserva entre 60 y 90 minutos para el recorrido interior con audioguía, más tiempo extra si quieres pasear por los jardines. Es una parada muy popular, así que conviene ir en la primera hora tras la apertura un día de semana para evitar las tandas de grupos turísticos que llegan a media mañana.
+description: El Palacio de Bengaluru, en Palace Road, en pleno centro de la ciudad, es una residencia real de estilo Tudor construida en 1878 e inspirada en el castillo de Windsor, en Inglaterra.
+quickAnswer: El Palacio de Bengaluru, en Palace Road, en pleno centro de la ciudad, es una residencia real de estilo Tudor construida en 1878 e inspirada en el castillo de Windsor (Windsor Castle), en Inglaterra, con torreones fortificados, interiores de madera tallada y jardines cuidados que hoy albergan conciertos y eventos. Reserva entre 60 y 90 minutos para el recorrido interior con audioguía, más tiempo extra si quieres pasear por los jardines. Es una parada muy popular, así que conviene ir en la primera hora tras la apertura un día de semana para evitar las tandas de grupos turísticos que llegan a media mañana.
 faq:
   - q: ¿Cuánto tiempo debería dedicar al Palacio de Bengaluru?
     a: Calcula entre 60 y 90 minutos para el recorrido interior con audioguía; añade otra hora o más si además quieres caminar por los jardines o usar el parque de atracciones del recinto.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Ve justo después de la apertura, entre semana. Es una atracción muy popular, y los grupos turísticos y las multitudes del fin de semana aumentan de forma constante durante la última parte de la mañana y por la tarde.
   - q: ¿Cómo se llega al Palacio de Bengaluru en transporte público?
-    a: Toma la línea verde (Green Line) del Namma Metro hasta la estación Mantri Square Sampige Road y luego camina o toma un breve trayecto en auto-rickshaw (unos 15-20 minutos a pie) hasta el palacio, en Palace Road.
+    a: Toma la línea verde (Green Line) del Namma Metro hasta la estación Mantri Square Sampige Road y luego toma un auto-rickshaw para recorrer los últimos 4 km aproximadamente hasta el palacio, en Palace Road.
   - q: ¿Se permite fotografiar dentro del palacio?
     a: Sí, normalmente pagando una tarifa extra por cámara en la puerta, junto con la entrada. Lleva algo de efectivo, ya que las tarifas y normas pueden cambiar.
   - q: ¿Hay otras cosas que hacer en el recinto además del recorrido por el palacio?
@@ -20,13 +20,13 @@ faq:
 
 ## Por qué ir
 
-Se ve el palacio mucho antes de llegar a su puerta: torreones de piedra gris y almenas que se alzan sobre el tráfico de Palace Road, con un aire medieval algo insólito frente a las torres de oficinas de cristal de Bengaluru. Construido en la década de 1880 para la familia real Wadiyar y inspirado deliberadamente en el castillo de Windsor (Windsor Castle), es uno de los pocos lugares de la ciudad donde la vida cortesana de Mysore del siglo XIX sigue siendo tangible: corredores revestidos de teca, retratos al óleo desvaídos, vidrio belga y techos pintados con escenas mitológicas.
+Se ve el palacio mucho antes de llegar a su puerta: torreones de piedra gris y almenas que se alzan sobre el tráfico de Palace Road, con un aire medieval algo insólito frente a las torres de oficinas de cristal de Bengaluru. El reverendo J. Garrett construyó el palacio en 1878 y, más tarde, la familia real Wadiyar lo compró y lo amplió. Inspirado deliberadamente en el castillo de Windsor (Windsor Castle), es uno de los pocos lugares de la ciudad donde la vida cortesana de Mysore del siglo XIX sigue siendo tangible: corredores revestidos de teca, retratos al óleo desvaídos, vidrio belga y techos pintados con escenas mitológicas.
 
 Ya no es un palacio en funcionamiento —buena parte de él funciona hoy como recinto para eventos y conciertos—, pero el recorrido interior y los extensos jardines de 18 hectáreas siguen ofreciendo una idea sólida y tangible de la historia real de Karnataka, sin necesidad de hacer una excursión de un día fuera de la ciudad.
 
 ## Cómo llegar
 
-El palacio se encuentra en Palace Road, en el centro de Bengaluru, un punto de referencia fácil de ubicar desde casi cualquier parte de la ciudad. La parada de Namma Metro más cercana es Mantri Square Sampige Road, en la línea verde (Green Line), a unos 15-20 minutos caminando o un breve trayecto en auto-rickshaw desde ahí. La mayoría de los visitantes llega en auto-rickshaw o taxi: el tráfico en las calles cercanas (Palace Road, Jayamahal Road) puede ser intenso a casi cualquier hora, así que conviene tener en cuenta posibles retrasos si vienes desde zonas más alejadas como Indiranagar o Koramangala. Hay aparcamiento en el propio recinto para quienes conducen su vehículo.
+El palacio se encuentra en Palace Road, en el centro de Bengaluru, un punto de referencia fácil de ubicar desde casi cualquier parte de la ciudad. La parada de Namma Metro más cercana es Mantri Square Sampige Road, en la línea verde (Green Line). Está a unos 4 km del palacio, así que toma un auto-rickshaw desde allí. La mayoría de los visitantes llega en auto-rickshaw o taxi: el tráfico en las calles cercanas (Palace Road, Jayamahal Road) puede ser intenso a casi cualquier hora, así que conviene tener en cuenta posibles retrasos si vienes desde zonas más alejadas como Indiranagar o Koramangala. Hay aparcamiento en el propio recinto para quienes conducen su vehículo.
 
 ## Qué ver
 
@@ -42,7 +42,7 @@ Las mañanas, justo después de la apertura, son el momento más tranquilo: el c
 
 ## Cómo visitarlo como un local
 
-Compra tu entrada en la taquilla al llegar, sin asumir que la reserva en línea es obligatoria: las colas avanzan con bastante rapidez entre semana, aunque los fines de semana pueden acumularse, así que reserva tiempo extra si vas un sábado o domingo. La audioguía está incluida en la entrada estándar y merece la pena usarla con calma en lugar de apresurarse: la mayoría de los visitantes la termina en 20 minutos y se pierde la mitad de los detalles de las salas de estado.
+Compra tu entrada en la taquilla al llegar, sin asumir que la reserva en línea es obligatoria: las colas avanzan con bastante rapidez entre semana, aunque los fines de semana pueden acumularse, así que reserva tiempo extra si vas un sábado o domingo. Pregunta en la taquilla si tu entrada incluye la audioguía. Merece la pena escucharla con calma, ya que la mayoría de los visitantes la termina en 20 minutos y se pierde la mitad de los detalles de los salones de gala.
 
 La fotografía y el video en el interior suelen tener una tarifa de cámara aparte que se cobra en la puerta, así que lleva algo de efectivo aunque pagues la entrada principal con tarjeta. El error más común de los turistas aquí es tratarlo como una simple foto rápida desde la calle: lo verdaderamente interesante está dentro, y conviene preguntar antes de ir por los jardines detrás del palacio (a menudo cerrados durante conciertos o eventos privados), ya que el acceso puede variar de un día a otro.
 

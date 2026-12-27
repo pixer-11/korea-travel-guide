@@ -1,16 +1,16 @@
 ---
 lang: es
 slug: new-orleans-the-national-wwii-museum
-srcHash: 'f3d87daa8f87'
+srcHash: '7b574f2d4d7b'
 title: 'El Museo Nacional de la Segunda Guerra Mundial: Guía de viaje de Nueva Orleans (4.8★)'
-description: El Museo Nacional de la Segunda Guerra Mundial (The National WWII Museum) se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto todos los días de 9am a 5pm. 4.8★ (31,168 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: El Museo Nacional de la Segunda Guerra Mundial se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto todos los días de 9am a 5pm. Reserva medio día completo (4-5 horas) para recorrer bien todos los pabellones, y ve justo a las 9am o después de las 3pm para evitar la aglomeración de mediodía en los fines de semana (el horario más concurrido es de 12pm a 3pm). Se trata de un museo muy popular y con gran afluencia de visitantes, así que reserva entradas con horario asignado en línea antes de ir.
+description: El Museo Nacional de la Segunda Guerra Mundial (The National WWII Museum) se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto de 9am a 5pm, salvo algunos días festivos. 4.8★ (31,168 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: El Museo Nacional de la Segunda Guerra Mundial se encuentra en el Warehouse District de Nueva Orleans, en 945 Magazine St, abierto de 9am a 5pm, salvo algunos días festivos. Reserva medio día completo (4-5 horas) para recorrer bien todos los pabellones y ve justo a las 9am para adelantarte a las aglomeraciones del mediodía de los fines de semana (el horario más concurrido es de 12pm a 3pm). Se trata de un museo muy popular y con gran afluencia de visitantes, así que reserva entradas con horario asignado en línea antes de ir.
 faq: []
 ---
 
 ## Por qué ir
 
-Sientes la magnitud antes de comprenderla del todo. Lanchas de desembarco del tamaño de una locomotora cuelgan sobre tu cabeza, una auténtica lancha Higgins se encuentra a la altura de tus ojos, y el sonido de los noticiarios de la época flota entre los edificios. Esto no es una sala de vitrinas de cristal: son cinco pabellones conectados, diseñados para llevarte a través de la guerra en orden cronológico, desde la movilización hasta la victoria.
+Sientes la magnitud antes de comprenderla del todo. Lanchas de desembarco del tamaño de una locomotora cuelgan sobre tu cabeza, una réplica de una lancha Higgins se encuentra a la altura de tus ojos, y el sonido de los noticiarios de la época flota entre los edificios. Esto no es una sala de vitrinas de cristal: es un complejo de pabellones conectados, diseñado para llevarte a través de la guerra en orden cronológico, desde la movilización hasta la victoria.
 
 La conexión con la lancha Higgins es clave aquí: estas embarcaciones de desembarco se fabricaron en Nueva Orleans, lo que en parte explica por qué el museo tiene su sede en esta ciudad y no en Washington. El propio Ken Burns narra partes de la experiencia, y el nivel de detalle es tan denso que tanto los aficionados a la historia como los visitantes casuales terminan diciendo que lo subestimaron.
 
@@ -22,7 +22,7 @@ Si vas en auto, hay un estacionamiento de pago en el propio predio, aunque tambi
 
 ## Qué ver y comer
 
-Empieza por el Louisiana Memorial Pavilion para orientarte, y luego avanza hacia las galerías Road to Berlin y Road to Tokyo, que dividen la guerra en dos recorridos inmersivos. No te pierdas:
+Empieza por el Louisiana Memorial Pavilion para orientarte, y luego avanza hacia las galerías Road to Berlin y Road to Tokyo, que dividen la guerra en dos recorridos inmersivos. La exhibición del Día D en el primer pabellón está cerrada por obras de renovación y su reapertura está prevista para 2027. No te pierdas:
 
 - **La experiencia del submarino**: una recreación para recorrer a pie, con pasillos angostos y pings de sonar, que te sumerge en la claustrofobia de la guerra submarina
 - **Los aviones restaurados del Boeing Center**: un B-17 y un Zero japonés suspendidos en ángulos que hacen que el hangar cobre vida
@@ -32,9 +32,9 @@ En la planta baja, el restaurante American Sector y el Soda Shop resuelven el al
 
 ## Cuándo ir
 
-El museo mantiene un horario diario constante, así que no hay una franja temprana o tardía que perseguir. Lo que sí puedes controlar es el ritmo del día: los fines de semana, el momento de mayor concurrencia es entre las 12pm y las 3pm, cuando los grupos turísticos y las familias se concentran en los pabellones principales.
+El museo abre de 9am a 5pm, así que no hay horarios especiales de apertura temprana ni de cierre tardío que puedas aprovechar. Cierra el día de Mardi Gras, el Día de Acción de Gracias, Nochebuena y Navidad. Lo que sí puedes controlar es el ritmo del día: los fines de semana, el momento de mayor concurrencia es entre las 12pm y las 3pm, cuando los grupos turísticos y las familias se concentran en los pabellones principales.
 
-Llega justo a la apertura o después de las 3pm y podrás recorrer las galerías a tu propio ritmo, en lugar de avanzar arrastrando los pies detrás de una multitud. Las mañanas de días laborables son tan tranquilas como las de fin de semana, así que un martes a las 9am es prácticamente el momento más silencioso que encontrarás aquí.
+Llega justo a la apertura para recorrer el museo sin prisa, o después de las 3pm si solo piensas dar una vuelta rápida. Las mañanas de días laborables son tan tranquilas como las de fin de semana, así que un martes a las 9am es prácticamente el momento más silencioso que encontrarás aquí.
 
 ## Cómo visitarlo como un local
 

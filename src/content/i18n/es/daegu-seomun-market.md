@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daegu-seomun-market
-srcHash: 'a1690af96d7e'
+srcHash: '07ef765429e1'
 title: 'Mercado Seomun: Guía de viaje de Daegu (4.2★)'
 description: 'El mercado Seomun, en Jung-gu, Daegu, es el mercado tradicional más grande de la ciudad: un laberinto de puestos cubiertos durante el día y una calle de comida nocturna independiente. 4.2★ (18.726 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado Seomun, en Jung-gu, Daegu, es el mercado tradicional más grande de la ciudad: un laberinto de puestos cubiertos durante el día y una calle de comida nocturna independiente. Es muy popular, así que los fines de semana se llena rápido entre las 11:00 y las 17:00; ir justo a la apertura, a las 9:00, en un día de semana, es la opción más tranquila. Conviene reservar al menos dos o tres horas si se quiere recorrer tanto las secciones diurnas de telas y artículos como los puestos de comida de la noche.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario del mercado Seomun?
     a: El mercado cubierto abre todos los días de la semana de 9:00 a 18:00, sin variaciones según el día. La calle de comida nocturna, que funciona por separado, sigue un calendario estacional propio, así que conviene consultar localmente si estará abierta en la fecha de tu visita.
   - q: ¿Cuál es el momento más tranquilo para visitar el mercado Seomun?
-    a: Los días de semana y las mañanas de fin de semana son tranquilos durante todo el horario de 9:00 a 18:00. El único momento que conviene evitar son las tardes de fin de semana entre las 11:00 y las 17:00, cuando los pasillos se llenan de verdad.
+    a: Cualquier día de la semana, entre las 9:00 y las 11:00 o en la última hora antes de las 18:00. Los fines de semana conviene evitar la franja de 11:00 a 17:00, cuando los pasillos se llenan de verdad.
   - q: ¿Cómo se llega al mercado Seomun en Daegu?
     a: Se encuentra en 45 Keunjang-ro 26-gil, en Jung-gu, a un trayecto sencillo en autobús o taxi desde el centro de Daegu y desde la estación de Daegu (Daegu Station). Varias líneas de autobús urbano paran justo en los límites del mercado.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -43,7 +43,7 @@ En estos puestos se venden brochetas de carne, hotteok (panqueques dulces rellen
 
 El mercado cubierto mantiene un horario diario estable, de 9:00 a 18:00 todos los días de la semana, así que no existe una franja de madrugada ni nocturna diferente que perseguir.
 
-Los patrones de afluencia aquí son inusualmente parejos: tanto los días de semana como las mañanas de fin de semana permanecen tranquilos durante toda la franja de 9:00 a 18:00. La excepción son los fines de semana entre las 11:00 y las 17:00, cuando los pasillos se llenan de verdad y avanzar con una bolsa de compras por las naves de textiles se vuelve lento.
+Entre semana, la afluencia es inusualmente pareja, y los momentos más tranquilos son de 9:00 a 11:00 y justo antes del cierre. La excepción son los fines de semana entre las 11:00 y las 17:00, cuando los pasillos se llenan de verdad y avanzar con una bolsa de compras por las naves de textiles se vuelve lento.
 
 Si el plan es recorrer con calma las secciones de telas y artículos, lo mejor es elegir un día de semana, o bien visitar el fin de semana antes de las 11:00 o después de las 17:00.
 

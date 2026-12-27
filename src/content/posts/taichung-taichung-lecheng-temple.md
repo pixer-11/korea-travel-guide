@@ -68,31 +68,18 @@ tags:
 quickAnswer: Lecheng Temple sits on Hanxi Street in Taichung's East District, open daily 6:30am–10pm, and it's worth 30–45 minutes to see the carved beams, dragon pillars, and layered shrine halls. It's genuinely busy. Try to arrive right at opening or after 7pm to avoid the 9am–7pm weekend crush. No admission fee; just bring small change for incense or offerings if you want to take part.
 faq:
   - q: How much does it cost to visit Lecheng Temple?
-    a: >-
-      There's no admission fee. If you light incense or make an offering, a
-      small optional donation is customary but not required.
+    a: There's no admission fee. If you light incense or make an offering, a small optional donation is customary but not required.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays and weekends are both calmest across the 7am–10pm window; the
-      crowd data shows the busiest stretch is specifically 9am–7pm on weekends,
-      so early morning or evening is your best bet.
+    a: Between 7am and 8am or after 9pm, on any day of the week. The busiest stretch is 9am–7pm on weekends, so early morning or evening is your best bet.
   - q: How do I get to Lecheng Temple without a car?
-    a: >-
-      There's no direct MRT station; taxis, ride-hailing apps, or a rented
-      scooter/YouBike from central Taichung are the easiest options. Use the
-      address on Hanxi St, East District, when searching.
+    a: There's no direct MRT station; taxis, ride-hailing apps, or a rented scooter/YouBike from central Taichung are the easiest options. Use the address on Hanxi St, East District, when searching.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30–45 minutes taking in the roof carvings, altar
-      halls, and shrines. Add extra time if you're visiting during an active
-      ceremony.
+    a: Most visitors spend 30–45 minutes taking in the roof carvings, altar halls, and shrines. Add extra time if you're visiting during an active ceremony.
   - q: Is it okay for tourists to walk around during prayers?
-    a: >-
-      Yes, but move quietly, avoid the center of the entrance threshold, and be
-      mindful with photography around worshippers actively praying.
+    a: Yes, but move quietly, avoid the center of the entrance threshold, and be mindful with photography around worshippers actively praying.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -122,7 +109,7 @@ There's no dedicated MRT line reaching this address yet, so most visitors arrive
 
 The temple opens early, 6:30am, and stays open until 10pm every day of the week. There's no closed day to plan around.
 
-Weekends get genuinely crowded between 9am and 7pm, when tour groups and local families overlap. If you want the halls closer to yourself, aim for the window from 7am to 10pm on quieter weekdays, or slip in right after opening before the day's foot traffic builds.
+Weekends get genuinely crowded between 9am and 7pm, when tour groups and local families overlap. If you want the halls closer to yourself, come on a weekday, or slip in right after opening before the day's foot traffic builds.
 
 Early morning is also when you'll see the temple at its most functional, regulars lighting the first incense of the day, the halls still cool, the light coming in low through the front doors.
 

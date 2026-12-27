@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: auckland-sky-tower
-srcHash: 'cf32c7892548'
+srcHash: '82c25b818e47'
 title: 'Sky Tower: guía de viaje de Auckland (4.6★)'
 description: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Con 4.6★ (22,203 reseñas), aquí encontrará qué dicen los visitantes, el horario y consejos prácticos.'
-quickAnswer: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Abre a las 9:30am y cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. Conviene comprar las entradas por internet, elegir un día despejado y reservar entre 1–2 horas solo para los miradores.'
+quickAnswer: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Abre a las 9:30am y cierra entre las 8pm y las 9:30pm, según la temporada y el día de la semana. Conviene comprar las entradas por internet, elegir un día despejado y reservar entre 1–2 horas solo para los miradores.'
 faq:
   - q: ¿Cómo se llega a la Sky Tower desde el paseo marítimo o la estación de tren?
     a: Si llega en tren, tome la salida de Victoria Street West de la estación de Te Waihorotiu. Desde el paseo marítimo, suba por Queen Street o Albert Street hasta la esquina de Victoria Street West con Federal Street. Además, muchos autobuses urbanos paran a una o dos manzanas.
   - q: ¿Cuál es el horario de la Sky Tower?
-    a: Abre todos los días a las 9:30am. Cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. Como el horario puede variar a lo largo del año, consulte en la web oficial el calendario vigente y la hora de último acceso.
+    a: Abre todos los días a las 9:30am. En diciembre y enero cierra a las 9:30pm. De abril a septiembre cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. El resto de los meses cierra a las 8pm de lunes a jueves y a las 9:30pm de viernes a domingo. El último acceso es 45 minutos antes del cierre.
   - q: ¿Cuánto tiempo conviene dedicar a la Sky Tower?
     a: Calcule entre 1–2 horas para el mirador principal, a 186 metros, y el Sky Deck, a 220 metros. El SkyWalk añade algo más de una hora, y el SkyJump, preparación incluida, alrededor de una hora.
   - q: ¿Cuál es el mejor momento para subir?
@@ -35,7 +35,7 @@ Si el día está despejado, la vista alcanza unos 80 kilómetros. Al recorrer lo
 - Al sur, **Maungawhau / Mount Eden** y **Maungakiekie / One Tree Hill**, dos de los numerosos conos volcánicos de la ciudad
 - Casi en vertical, los veleros amarrados en **Viaduct Harbour**
 
-Más arriba, a 220 metros, se encuentra el Sky Deck, el nivel más alto abierto al público. Es más pequeño y tranquilo, y sus cristales sin juntas hacen que el panorama parezca menos enmarcado. Para recorrer bien ambos niveles conviene calcular una hora, o algo más si se detiene en los paneles informativos o en la cafetería.
+Más arriba, a 220 metros, se encuentra el Sky Deck, el nivel más alto abierto al público. La entrada general no da acceso a este nivel, así que, si quiere subir, elija la que incluye el Sky Deck. Es más pequeño y tranquilo, y sus cristales sin juntas hacen que el panorama parezca menos enmarcado. Para recorrer bien ambos niveles conviene calcular una hora, o algo más si se detiene en los paneles informativos o en la cafetería.
 
 ## La cornisa a 192 metros
 
@@ -43,7 +43,7 @@ De esta parte es de la que todo el mundo habla al volver. Justo por encima del m
 
 En el **SkyWalk** se camina por una cornisa que rodea el exterior de la cápsula. Mide alrededor de 1,2 metros de ancho y carece de barandilla. Los participantes llevan un arnés de cuerpo entero sujeto a un cable superior, mientras un guía los anima a inclinarse sobre la ciudad. Contando la preparación del equipo, la experiencia dura algo más de una hora.
 
-El **SkyJump** es lo que los folletos suelen llamar puenting, aunque en rigor se trata de un salto base guiado por cables: se desciende 192 metros sujeto a un cable, a velocidades de hasta unos 85 kilómetros por hora. Unos cables guía impiden el balanceo. El aterrizaje se hace sobre una diana situada en la base, junto a la calle, donde los acompañantes pueden ver la llegada.
+El **SkyJump** parece un salto de puenting, pero es un salto base guiado por cables: se desciende 192 metros sujeto a un cable, a velocidades de hasta unos 85 kilómetros por hora. Unos cables guía impiden el balanceo. El aterrizaje se hace sobre una diana situada en la base, junto a la calle, donde los acompañantes pueden ver la llegada.
 
 Contemplar los saltos desde dentro es ya un espectáculo gratuito: los saltadores pasan frente a los ventanales del mirador como un borrón de mono naranja.
 
@@ -51,7 +51,7 @@ Contemplar los saltos desde dentro es ya un espectáculo gratuito: los saltadore
 
 La oferta gastronómica de la torre se concentra en la cápsula. El local más conocido es **Orbit 360° Dining**, un restaurante giratorio que completa una vuelta entera, lentamente, más o menos cada hora mientras usted come. Da tiempo de sobra para que, entre plato y plato, el paisaje pase del puente del puerto a los conos volcánicos.
 
-Los precios son elevados: aquí se paga la mesa junto a la ventana, no una ganga. Para cenar es imprescindible reservar, y al hacerlo conviene preguntar si existe algún código de vestimenta. La reserva de comida suele incluir la subida, por lo que puede sustituir a la entrada al mirador; confírmelo al reservar.
+Los precios son elevados: aquí se paga la mesa junto a la ventana, no una ganga. Para cenar es imprescindible reservar, y al hacerlo conviene preguntar si existe algún código de vestimenta. No dé por hecho que la reserva en el restaurante sustituye a la entrada al mirador. Al reservar, pregunte qué incluye.
 
 ## Cómo subir sin hacer cola
 
@@ -65,9 +65,7 @@ Algunas costumbres facilitan mucho la visita:
 
 ## Cuándo aprovechar la luz
 
-La hora de la puesta de sol en Auckland varía mucho a lo largo del año. En pleno invierno el sol se pone hacia las 5pm, así que una visita a última hora de la tarde permite ver en una sola subida la luz del día, el crepúsculo y el encendido de las luces de la ciudad. En pleno verano anochece tarde, casi a la hora de cierre actual de la torre.
-
-Antes de planificar la visita en función del atardecer, consulte en la web oficial el horario de este mes y la hora de último acceso.
+La hora de la puesta de sol en Auckland varía mucho a lo largo del año. En pleno invierno el sol se pone hacia las 5pm, así que una visita a última hora de la tarde permite ver en una sola subida la luz del día, el crepúsculo y el encendido de las luces de la ciudad. En pleno verano el sol se pone hacia las 8:40pm y el último acceso es a las 8:45pm, así que suba al menos una hora antes de la puesta de sol.
 
 De noche, la propia torre merece una mirada desde fuera. El fuste y la cápsula se iluminan con colores que cambian según las festividades, los acontecimientos deportivos o las causas solidarias del momento. Vista desde el parque Albert (Albert Park) o desde el paseo marítimo, suele sorprender más de lo esperado.
 

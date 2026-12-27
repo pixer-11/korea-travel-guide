@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bali-secret-garden-village
-srcHash: '22c0897c6f24'
+srcHash: 'ff32172f11ac'
 title: 'Secret Garden Village: guía de viaje por Bali'
-description: Secret Garden Village es un parque cultural apto para familias situado en la carretera Denpasar–Bedugul, en Baturiti, Tabanan, a unas 90 minutos–2 horas al norte de Denpasar/Seminyak y a 20–30 minutos al sur del templo Ulun Danu Beratan, en Bedugul.
-quickAnswer: 'En Baturiti, Tabanan, sobre la carretera Denpasar–Bedugul, encontrarás Secret Garden Village, un parque cultural apto para familias que queda a unas 90 minutos–2 horas al norte de Denpasar/Seminyak y a unos 20–30 minutos al sur del templo Ulun Danu Beratan, en Bedugul. A pesar del nombre, no se trata de ningún secreto: es una atracción muy conocida y visitada (calificación de 4.6 con más de 5,500 reseñas), construida en torno a la historia, la artesanía y los jardines balineses. Conviene reservar entre 2 y 3 horas y combinar la visita con una excursión de un día a Bedugul. Lo mejor es ir un día entre semana por la mañana, para evitar las aglomeraciones de los buses turísticos.'
+description: Secret Garden Village es una atracción ideal para familias situada en la carretera Denpasar–Bedugul, en Baturiti, Tabanan, a unas 90 minutos–2 horas al norte de Denpasar/Seminyak y a 20–30 minutos al sur del templo Ulun Danu Beratan, en Bedugul.
+quickAnswer: 'En Baturiti, Tabanan, sobre la carretera Denpasar–Bedugul, encontrarás Secret Garden Village, una atracción ideal para familias que queda a unas 90 minutos–2 horas al norte de Denpasar/Seminyak y a unos 20–30 minutos al sur del templo Ulun Danu Beratan, en Bedugul. A pesar del nombre, no se trata de ningún secreto: es una atracción muy conocida y visitada (calificación de 4.6 con más de 5,500 reseñas), centrada en los productos de belleza y a base de hierbas, la producción de café y la gastronomía. Conviene reservar entre 2 y 3 horas y combinar la visita con una excursión de un día a Bedugul. Lo mejor es ir un día entre semana por la mañana, para evitar las aglomeraciones de los buses turísticos.'
 faq:
   - q: ¿Cómo se llega a Secret Garden Village sin auto propio?
     a: El transporte público prácticamente no cubre esta zona, así que casi todos los visitantes llegan en auto particular, con chofer contratado o como parte de un tour de un día que también incluye Bedugul y el templo Ulun Danu Beratan.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Lo ideal es planear entre 2 y 3 horas para recorrer los jardines, ver las exhibiciones culturales y comer algo o comprar recuerdos, en lugar de una parada rápida de 20 minutos.
+    a: Lo ideal es planear entre 2 y 3 horas para recorrer los jardines, visitar el museo de productos de belleza y a base de hierbas, ver demostraciones de cómo se procesa el café y comer algo o comprar recuerdos, en lugar de una parada rápida de 20 minutos.
   - q: ¿Cuál es el mejor momento del día para evitar las multitudes?
     a: Conviene ir justo a la apertura o después de las 3 p.m. en un día entre semana, ya que entre media mañana y primera hora de la tarde es cuando suelen llegar los buses turísticos y los grupos grandes.
   - q: ¿Vale la pena combinarlo con otras atracciones de Bedugul?
@@ -20,11 +20,11 @@ faq:
 
 ## Por qué ir
 
-En las tierras altas y frescas de Baturiti, en la regencia de Tabanan, sobre la carretera principal Denpasar–Bedugul (Jl. Raya Denpasar Bedugul, Km 36), se encuentra Secret Garden Village. Se trata de una atracción de carácter educativo centrada en la historia y la cultura de Indonesia y Bali, distribuida en jardines paisajísticos que incluyen estaciones de artesanía, exhibiciones culturales, locales de comida y tiendas.
+En las tierras altas y frescas de Baturiti, en la regencia de Tabanan, sobre la carretera principal Denpasar–Bedugul (Jl. Raya Denpasar Bedugul, Km 36), se encuentra Secret Garden Village. Se trata de una atracción de carácter educativo centrada en los productos de belleza, los usos tradicionales de las hierbas y la producción de café. Entre sus jardines cuidadosamente diseñados se distribuyen un museo, una pequeña fábrica, restaurantes y tiendas.
 
 Aunque el nombre sugiere un hallazgo escondido, en realidad es una parada firmemente establecida dentro del circuito de Bedugul: tiene una calificación de 4.6 basada en más de 5,500 reseñas y recibe un flujo constante de tráfico turístico, sobre todo de grupos que van camino a Bedugul y al templo Ulun Danu Beratan o que vuelven de allí.
 
-Vale la pena ir tanto por el aire de montaña —Baturiti está a mayor altitud que la costa, por lo que las temperaturas son notablemente más frescas que en Kuta o Seminyak— como por la posibilidad de tener una introducción curada y fácil de asimilar al patrimonio balinés, sin necesidad de contratar un guía.
+Vale la pena ir tanto por el aire de montaña —Baturiti está a mayor altitud que la costa, por lo que las temperaturas son notablemente más frescas que en Kuta o Seminyak— como por la oportunidad de conocer de forma sencilla los usos tradicionales de las hierbas y el proceso de producción del café.
 
 ## Cómo llegar
 
@@ -36,7 +36,7 @@ Como el lugar está directamente sobre la autopista, resulta muy sencillo para c
 
 ## Qué ver y hacer
 
-La visita combina exhibiciones culturales que explican las costumbres, ceremonias y artefactos históricos de Bali, junto con áreas de artesanía interactivas o de demostración (el batik, el tejido o la elaboración de comida tradicional son actividades típicas de este tipo de parque cultural). Los propios jardines están diseñados pensando en la fotografía, con plantas tropicales y pequeñas construcciones que evocan la arquitectura balinesa tradicional. Puestos de comida y una tienda de artesanías y souvenirs completan el recorrido, de modo que es posible comer y comprar regalos sin salir del lugar.
+Encontrarás un museo y una pequeña fábrica dedicados a los productos de belleza y a base de hierbas, además de demostraciones de cómo se procesa el café. Los propios jardines están diseñados pensando en la fotografía, con plantas tropicales y pequeñas construcciones que evocan la arquitectura balinesa tradicional. Los restaurantes del lugar y una tienda de productos de belleza completan el recorrido, de modo que es posible comer y comprar regalos sin salir del lugar.
 
 Conviene reservar entre 2 y 3 horas para recorrer el terreno, leer las exhibiciones y hacer una pausa para comer algo: no es una foto rápida de 20 minutos, pero tampoco un destino para pasar el día entero.
 
@@ -52,6 +52,6 @@ Más que un hallazgo secreto o poco conocido, se trata de una atracción muy pop
 
 La mayoría de las transacciones en el lugar —entrada, puestos de comida y compras en la tienda— se resuelven fácilmente en efectivo, ya que muchos vendedores pequeños todavía prefieren las rupias indonesias, aunque cada vez se aceptan más los pagos con tarjeta y códigos QR (como QRIS); de todos modos, conviene llevar algunos billetes pequeños de rupias.
 
-El código de vestimenta es informal, aunque se agradece cierta modestia dado el enfoque cultural del lugar; las capas livianas funcionan bien considerando el clima más fresco. El error más común entre los visitantes es tratar esta parada como algo rápido y recorrerla apurados en 15 minutos: las exhibiciones merecen un ritmo más pausado, y en realidad conviene dejar Ulun Danu Beratan o el Jardín Botánico para después, una vez que se le hayan dedicado las 2 o 3 horas completas a esta visita.
+Puedes vestir de manera informal y, como el clima es más fresco, conviene llevar varias capas de ropa liviana. El error más común entre los visitantes es tratar esta parada como algo rápido y recorrerla apurados en 15 minutos: las exhibiciones merecen un ritmo más pausado, y en realidad conviene dejar Ulun Danu Beratan o el Jardín Botánico para después, una vez que se le hayan dedicado las 2 o 3 horas completas a esta visita.
 
 Antes de salir, conviene confirmar los horarios de apertura y el precio de la entrada vigentes, ya que estos detalles pueden cambiar según la temporada.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-hanging-garden
-srcHash: '825a07c48439'
+srcHash: '6b8b9f465e35'
 title: 'Hanging Garden: guía de viaje de Bombay (4,2★)'
 description: 'El Hanging Garden (también llamado Pherozeshah Mehta Gardens) corona Malabar Hill en Bombay y abre todos los días de 5:00 a 21:00; conviene visitarlo temprano por la mañana o justo después del amanecer para disfrutar de aire fresco y vistas despejadas del mar Arábigo. 4,2★ (38.142 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Hanging Garden (también llamado Pherozeshah Mehta Gardens) corona Malabar Hill en Bombay y abre todos los días de 5:00 a 21:00. Lo mejor es visitarlo temprano por la mañana o justo después del amanecer, cuando el aire es fresco y las vistas del mar Arábigo son más claras. Conviene evitar las tardes de fin de semana, ya que entre las 15:00 y las 21:00 es cuando más gente hay. La entrada es gratuita y una visita dura entre 45 minutos y una hora.
@@ -41,7 +41,7 @@ Conviene recorrer primero todo el circuito de setos: las figuras de topiario son
 - Jardín de topiario: figuras de elefantes, camellos y pájaros recortadas en los setos
 - Terraza frente al mar: vistas hacia el mar Arábigo y, de noche, hacia la costa de Marine Drive
 - Rincón infantil con juegos y bancos a la sombra para descansar
-- Una pequeña estructura con forma de bota, uno de los rincones favoritos para las fotos de los niños
+- La Bota de la Anciana (Old Woman's Boot), uno de los rincones favoritos de los niños para hacerse fotos, está al otro lado de la calle, en el Kamala Nehru Park
 
 Conviene llevar una botella de agua y calzado cómodo: los senderos están pavimentados pero tienen una pendiente suave, y en las zonas abiertas apenas hay sombra al mediodía.
 

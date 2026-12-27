@@ -25,24 +25,15 @@ gallery:
       https://commons.wikimedia.org/wiki/File:Vimanam_on_Lord_Murugan%27s_shrine_at_Shri_Venkateswara_(Balaji)_Temple_United_Kingdom.jpg
 place:
   id: ChIJ7xBFuX-XcEgRoImlH5YoPOA
-  name: 'Shri Venkateswara (Balaji) Temple, Tividale'
-  address: '101 Dudley Rd E, Tividale, Oldbury B69 3DU, UK'
+  name: Shri Venkateswara (Balaji) Temple, Tividale
+  address: 101 Dudley Rd E, Tividale, Oldbury B69 3DU, UK
   rating: 4.9
   userRatingsTotal: 10613
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16157834188339644832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16157834188339644832&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 52.5133313
   lng: -2.0300477
   phone: +44 121 544 2256
-  openingHours:
-    - 'Monday: 9:00 AM – 1:00 PM, 5:00 – 9:00 PM'
-    - 'Tuesday: 9:00 AM – 1:00 PM, 5:00 – 9:00 PM'
-    - 'Wednesday: 9:00 AM – 1:00 PM, 5:00 – 9:00 PM'
-    - 'Thursday: 9:00 AM – 1:00 PM, 5:00 – 9:00 PM'
-    - 'Friday: 9:00 AM – 1:00 PM, 5:00 – 9:00 PM'
-    - 'Saturday: 9:00 AM – 2:30 PM, 4:00 – 9:00 PM'
-    - 'Sunday: 9:00 AM – 2:30 PM, 4:00 – 9:00 PM'
   busyness:
     updated: 2026-10-10T00:00:00.000Z
     weekendBusy:
@@ -56,40 +47,25 @@ place:
       - 19
       - 20
     venueId: ven_414f506f5935486c6d496f52674563582d5875464278374a496843
+  hoursOmitted: Evening closing times vary by season.
 tags:
   - birmingham
   - historic site
-quickAnswer: >-
-  Shri Venkateswara (Balaji) Temple, Tividale stands at 101 Dudley Road East in
-  Tividale, Oldbury, about 8 miles west of Birmingham city centre. Go on a
-  weekday morning (9am–1pm) or evening (5pm–9pm), because weekends stay busy
-  from 10am to 9pm. Weekdays it closes 1pm–5pm, and weekends 2:30pm–4pm, so plan
-  around that gap.
+quickAnswer: Shri Venkateswara (Balaji) Temple, Tividale stands at 101 Dudley Road East in Tividale, Oldbury, about 8 miles west of Birmingham city centre. For a quieter visit, go on a weekday outside bank holidays, from 9am to 1pm or from 5pm. On weekends and bank holidays, the temple closes from 2:30pm to 4pm. Evening sessions end at 8:30pm from November to March and 9pm from April to October.
 faq:
   - q: When is the quietest time to visit Balaji Temple Tividale?
-    a: >-
-      Weekends are busy from 10am to 9pm, so choose a weekday. Weekday sessions
-      run 9am–1pm and 5pm–9pm.
+    a: Weekends are busy from 10am until the midday break and again in the evening, so choose a weekday outside bank holidays. Weekday sessions run from 9am to 1pm and from 5pm until 8:30pm from November to March or 9pm from April to October.
   - q: Is the temple open all day?
-    a: >-
-      No. It closes 1pm–5pm on weekdays and 2:30pm–4pm on Saturdays and Sundays.
-      Arrive within one of the two sessions.
-  - q: 'Can non-Hindus visit, and are tours available?'
-    a: >-
-      Yes. Visitors are welcome if they dress modestly and remove their shoes.
-      Guided tours must be booked in advance with the temple.
+    a: No. It closes from 1pm to 5pm on ordinary weekdays and from 2:30pm to 4pm on weekends and bank holidays. Arrive within one of the two sessions.
+  - q: Can non-Hindus visit, and are tours available?
+    a: Yes. Visitors are welcome if they dress modestly and remove their shoes. Guided tours must be booked in advance with the temple.
   - q: How do I get there from Birmingham?
-    a: >-
-      Drive via the M5 (junction 2, Oldbury) to 101 Dudley Rd E, B69 3DU.
-      Alternatively, take a train from New Street to Sandwell & Dudley or Dudley
-      Port, then a taxi or local bus for the last stretch.
+    a: Drive via the M5 (junction 2, Oldbury) to 101 Dudley Rd E, B69 3DU. Alternatively, take a train from New Street to Sandwell & Dudley or Dudley Port, then a taxi or local bus for the last stretch.
   - q: What else is nearby?
-    a: >-
-      The Black Country Living Museum and Dudley Castle and Zoo are a few miles
-      west in Dudley. Both are good for the hours when the temple is closed.
+    a: The Black Country Living Museum and Dudley Castle and Zoo are a few miles west in Dudley. Both are good for the hours when the temple is closed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2026-12-27'
 ---
 ## A Tirupati temple in the Black Country
 
@@ -99,10 +75,7 @@ Inside, the complex is spacious and holds many shrines, each with its own deity.
 
 ## Timing around the midday close
 
-The temple closes for a few hours in the middle of the day, and plenty of visitors miss it. Opening hours:
-
-- **Monday–Friday:** 9am–1pm and 5pm–9pm
-- **Saturday–Sunday:** 9am–2:30pm and 4pm–9pm
+The temple closes for a few hours in the middle of the day, and plenty of visitors miss it. On ordinary weekdays, it opens from 9am to 1pm and reopens at 5pm. On weekends and bank holidays, it opens from 9am to 2:30pm and reopens at 4pm. Every evening it closes at 8:30pm from November to March and 9pm from April to October.
 
 Weekends are busy throughout both the morning and evening sessions. If you want space to look at each shrine properly, come on a weekday. Allow 45 minutes to an hour for a walk-round, and longer if you stay for a puja.
 

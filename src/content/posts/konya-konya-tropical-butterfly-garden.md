@@ -16,23 +16,14 @@ gallery: []
 place:
   id: ChIJ7SyncCeP0BQRt0FvygZcOTo
   name: Konya Tropical Butterfly Garden
-  address: 'Parsana, İsmail Kaya Cd. NO:244, 42250 Selçuklu/Konya, Türkiye'
+  address: Parsana, İsmail Kaya Cd. NO:244, 42250 Selçuklu/Konya, Türkiye
   rating: 4.6
   userRatingsTotal: 30634
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4195485712108175799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4195485712108175799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.9483683
   lng: 32.4615916
   phone: +90 332 211 11 20
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 9:30 AM – 5:30 PM'
-    - 'Wednesday: 9:30 AM – 5:30 PM'
-    - 'Thursday: 9:30 AM – 5:30 PM'
-    - 'Friday: 9:30 AM – 5:30 PM'
-    - 'Saturday: 9:30 AM – 5:30 PM'
-    - 'Sunday: 9:30 AM – 5:30 PM'
   busyness:
     updated: 2026-08-13T00:00:00.000Z
     weekendBusy:
@@ -44,22 +35,24 @@ place:
       - 15
       - 16
     venueId: ven_6f544f635a67797646307452514230506543636e7953374a496843
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://konyatropikalkelebekbahcesi.com/public/tr/contacts
 tags:
   - konya
   - hidden gem
-quickAnswer: >-
-  Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya)
-  is a glass-domed tropical park where thousands of free-flying butterflies
-  drift through humid, plant-choked air alongside an insect museum. It's open
-  Tuesday to Sunday, 9:30am–5:30pm, closed Mondays — with well over 100,000
-  combined visitors reviewing it, expect real crowds on weekends between 10am
-  and 5pm. Budget 1.5–2 hours, go right at opening on a weekday for the calmest
-  visit.
+quickAnswer: Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya) is a glass-domed tropical park where thousands of free-flying butterflies drift through humid, plant-choked air alongside an insect museum. It's open Tuesday to Sunday from 9am to 5pm and closed Mondays. Expect real crowds on weekends between 10am and 5pm. Budget 1.5–2 hours, go right at opening on a weekday for the calmest visit.
 faq:
   - q: What are the opening hours?
-    a: Tuesday through Sunday, 9:30am–5:30pm. The garden is closed all day Monday.
+    a: Tuesday to Sunday from 9am to 5pm. The garden is closed all day Monday.
   - q: When is the quietest time to visit?
-    a: Weekday mornings right at the 9:30am opening tend to be calmest. Weekends are busy throughout the full 10am–5pm window, so avoid those hours if you can.
+    a: Weekday mornings right at the 9am opening tend to be calmest. Weekends are busy throughout the full 10am–5pm window, so avoid those hours if you can.
   - q: How long should I plan to spend there?
     a: Most visitors spend 1.5 to 2 hours walking the dome, insect museum and children's area at an unhurried pace.
   - q: How do I get there from central Konya?
@@ -68,7 +61,7 @@ faq:
     a: Yes, there's a dedicated children's activity area and educational programs on metamorphosis alongside the main butterfly dome and insect museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -98,7 +91,7 @@ Public buses run through Selçuklu from central Konya, though routes shift perio
 
 ## When to go
 
-The garden is closed on Mondays, so don't build a Monday visit into your itinerary. On all other days it runs 9:30am to 5:30pm.
+The garden is closed on Mondays, so don't build a Monday visit into your itinerary. On all other days it's open from 9am to 5pm.
 
 Weekends get genuinely busy, with the heaviest crowds landing between 10am and 5pm, essentially the entire open window on a Saturday or Sunday. If your schedule allows any flexibility, a weekday visit is far more comfortable, especially right after opening.
 
@@ -106,7 +99,7 @@ Butterflies are most active, flying rather than resting, when the dome is warmes
 
 ## How to visit like a local
 
-This is one of Konya's most-visited family attractions, not a quiet back-lane discovery, so plan around the crowds rather than expecting to avoid them entirely. Weekday mornings just after the 9:30am opening are your best shot at empty paths.
+This is one of Konya's most-visited family attractions, not a quiet back-lane discovery, so plan around the crowds rather than expecting to avoid them entirely. Weekday mornings just after the 9am opening are your best shot at empty paths.
 
 A few practical notes:
 

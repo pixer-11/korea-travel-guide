@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: yilan-lanyang-museum
-srcHash: 'ed1beaa02320'
+srcHash: 'c75415b0cdb6'
 title: 'Museo Lanyang: guía de viaje de Yilan (4,4★)'
 description: 'El Museo Lanyang se alza junto a los antiguos humedales del puerto de Wushi, en el municipio de Toucheng, con una fachada inclinada, a modo de acantilado, que parece brotar directamente de un estanque reflectante. 4,4★ (23.057 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Lanyang se alza junto a los antiguos humedales del puerto de Wushi, en el municipio de Toucheng, con una fachada inclinada, a modo de acantilado, que parece brotar directamente de un estanque reflectante. Abre todos los días de 9:00 a 17:00, excepto los miércoles, y los fines de semana la afluencia se dispara entre las 10:00 y las 17:00, así que lo ideal es ir un día laborable justo a la apertura. Conviene reservar entre dos y tres horas para recorrer las tres plantas y el paseo elevado sobre el humedal.
+quickAnswer: El Museo Lanyang se alza junto a los antiguos humedales del puerto de Wushi, en el municipio de Toucheng, con una fachada inclinada, a modo de acantilado, que parece brotar directamente de un estanque reflectante. Abre de 9:00 a 17:00 y suele cerrar los miércoles. Los fines de semana, la mayor afluencia se concentra entre las 10:00 y las 17:00, así que lo ideal es ir un día laborable por la mañana, justo a la apertura. Conviene reservar entre dos y tres horas para recorrer las cuatro plantas y el paseo elevado sobre el humedal.
 faq:
   - q: ¿Cómo se llega al Museo Lanyang sin coche?
-    a: Lo mejor es tomar el tren hasta la estación de Toucheng, en la línea de Yilan, y desde allí un breve trayecto en taxi (unos 10-15 minutos) hasta el museo. No existe una ruta de autobús directa que resulte práctica para la mayoría de los visitantes.
+    a: Lo mejor es tomar el tren hasta la estación de Toucheng, en la línea de Yilan, y desde allí un breve trayecto en taxi (unos 10-15 minutos) hasta el museo. Desde la estación de Toucheng, los autobuses 131 y 1766 paran en el Museo Lanyang o en el puerto de Wushi, y los fines de semana también lo hace el de la línea roja 1.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas entre semana, justo a la apertura a las 9:00, son las más tranquilas. Los fines de semana hay mucha afluencia entre las 10:00 y las 17:00, así que conviene evitar esa franja si se busca más calma.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Entre dos y tres horas bastan para recorrer las tres plantas de exposición y dar un paseo por el paseo elevado del humedal.
+    a: Entre dos y tres horas bastan para recorrer las cuatro plantas de exposición y dar un paseo por el paseo elevado del humedal.
   - q: ¿Abre el museo todos los días?
-    a: Sí, abre de 9:00 a 17:00 todos los días excepto los miércoles, cuando permanece cerrado. Conviene confirmar siempre el horario antes de ir, ya que los museos a veces lo ajustan por festivos.
+    a: Abre de 9:00 a 17:00 y cierra los miércoles, salvo que sean festivos nacionales. También cierra la víspera del Año Nuevo lunar y el día anterior a la víspera. La venta de entradas termina a las 16:30 y el último acceso es a las 16:50.
   - q: ¿Qué más hay cerca del Museo Lanyang?
-    a: Cerca se encuentran el banco de arena de Waisanding y la calle antigua de Toucheng, lo que permite combinarlos fácilmente en una excursión de medio día por el municipio de Toucheng.
+    a: La calle antigua de Toucheng está cerca, así que es fácil combinar ambas visitas en una excursión de medio día por el municipio de Toucheng.
 ---
 
 ## Por qué ir
@@ -28,22 +28,22 @@ Es una de las piezas de arquitectura contemporánea más fotografiadas de Taiwá
 
 El museo se encuentra en el municipio de Toucheng, justo en el punto donde el antiguo puerto de Wushi se unía al mar, a unos 15 minutos en coche del centro de Yilan o de la estación de Toucheng, en la línea ferroviaria de Yilan.
 
-Quienes no viajen en coche encontrarán en el taxi desde la estación de Toucheng la opción más sencilla, ya que el museo queda algo lejos para ir a pie con equipaje. Muchos visitantes lo incluyen en una excursión de un día que también abarca el cercano banco de arena de Waisanding o la calle antigua de Toucheng.
+Si no se viaja en coche, desde la estación de Toucheng se puede tomar un taxi, el autobús 131 o el 1766, o bien el de la línea roja 1 los fines de semana. Hay que bajarse en el Museo Lanyang o en el puerto de Wushi. El museo queda algo lejos para ir a pie con equipaje. Muchos visitantes lo incluyen en una excursión de un día que también abarca la calle antigua de Toucheng.
 
 Hay un aparcamiento en el propio recinto, aunque se llena rápido las tardes de fin de semana.
 
 ## Qué hay dentro
 
-Las salas permanentes se organizan como un recorrido de la montaña al mar, que traza la geología de Yilan, la cultura indígena kavalan, el asentamiento han y las tradiciones pesqueras costeras a lo largo de tres plantas.
+Las salas permanentes proponen un recorrido que va de la montaña al mar y continúa hasta la Sala del Tiempo. A lo largo de cuatro plantas se exploran la geología de Yilan, la cultura indígena kavalan, el asentamiento han y las tradiciones pesqueras costeras.
 
 No hay que perderse:
 
 - Réplicas a tamaño real de una vivienda tradicional kavalan y de un barco de pesca de madera
 - La recreación de una calle de Yilan de la época colonial japonesa
 - Exposiciones temporales rotativas en la planta baja, que cambian cada pocos meses
-- Una zona infantil interactiva con paneles táctiles pensada para el descubrimiento práctico
+- Una sala infantil de arqueología con actividades prácticas. Hay que recoger un turno numerado en el recinto, a partir de las 9:00 para las sesiones de la mañana o de las 12:30 para las de la tarde. Cada sesión dura 45 minutos y tiene un aforo máximo de 50 personas. Conviene llevar calcetines, ya que hay que descalzarse
 
-La sección dedicada a la montaña, en la planta superior, emplea madera e iluminación cálida; para cuando se llega a las salas de temática oceánica del sótano, la paleta vira hacia tonos azules fríos y la banda sonora ambiental cambia a olas y viento. Es una secuencia deliberada y bien medida, no un simple laberinto de vitrinas.
+La sección dedicada a la montaña, en la planta superior, emplea madera e iluminación cálida. Al bajar a la exposición dedicada al mar, en la planta 2, la paleta vira hacia tonos azules fríos y el sonido ambiental da paso al rumor de las olas y el viento. El recorrido termina en la Sala del Tiempo, en la planta 1. Es una secuencia deliberada y bien medida, no un simple laberinto de vitrinas.
 
 ## El humedal exterior
 
@@ -55,7 +55,7 @@ La luz de última hora de la tarde sobre el estanque, con la oscura fachada del 
 
 El museo recibe una gran afluencia los fines de semana, con el tramo de mayor actividad entre las 10:00 y las 17:00 los sábados y domingos.
 
-Si es posible, conviene visitarlo un día laborable por la mañana, poco después de la apertura a las 9:00: así se tiene el vestíbulo y la sala principal prácticamente en exclusiva antes de que lleguen los grupos turísticos. Hay que recordar que permanece cerrado todo el día los miércoles, así que no conviene incluir una parada en miércoles dentro de un itinerario entre semana.
+Si es posible, conviene visitarlo un día laborable por la mañana, poco después de la apertura a las 9:00: así se tiene el vestíbulo y la sala principal prácticamente en exclusiva antes de que lleguen los grupos turísticos. Hay que recordar que cierra los miércoles, salvo que sean festivos nacionales, así que conviene evitar ese día al planificar una visita entre semana. La venta de entradas termina a las 16:30.
 
 Entre dos y tres horas alcanzan para recorrer las salas permanentes, ver una exposición temporal y dar un paseo tranquilo por el paseo elevado del humedal.
 

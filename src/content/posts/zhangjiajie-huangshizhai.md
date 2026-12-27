@@ -30,18 +30,19 @@ tags:
   - "old quarter"
 quickAnswer: "Huangshizhai is a flat-topped sandstone summit inside Zhangjiajie National Forest Park, in Zhangjiajie's Wulingyuan District. You reach the viewing loop by cable car or by a long stone-stair climb. It draws fewer people than Yuanjiajie, so give it half a day, start early, and pair it with Golden Whip Stream at the same park entrance."
 faq:
-  - q: "How do I get to Huangshizhai from Zhangjiajie city?"
-    a: "Take a bus from Zhangjiajie's central bus station to the Zhangjiajie Forest Park entrance, which takes about an hour. Inside the gate, follow signs to the Huangshizhai cable car or the footpath. From Zhangjiajie West high-speed rail station, a taxi is the simplest option."
-  - q: "Should I take the cable car or hike up Huangshizhai?"
-    a: "Most visitors ride the cable car up and walk the stone stairs down, which saves energy for the rim loop. Climbing the whole way up takes most fit walkers a couple of hours over thousands of uneven steps."
-  - q: "How long do I need at Huangshizhai?"
-    a: "Allow three to four hours, covering the ascent, the summit loop and the descent. If you want to walk Golden Whip Stream from the same entrance afterwards, you can easily fill a full day."
-  - q: "What should I bring?"
-    a: "Bring your passport, since tickets are tied to it and checked again inside the park. Set up Alipay or WeChat Pay, wear shoes that grip wet stone, and carry food in a closed bag because macaques snatch loose ones."
-  - q: "What is near Huangshizhai?"
-    a: "Golden Whip Stream starts near the same Forest Park gate. Yuanjiajie, the Bailong Elevator and Tianzi Mountain are further north in the park, and they're best kept for another day on a multi-day ticket."
+  - q: How do I get to Huangshizhai from Zhangjiajie city?
+    a: Take a bus from Zhangjiajie's central bus station to the Zhangjiajie Forest Park entrance, which takes about an hour. You must reserve this entrance, the South Gate, and an entry time in advance. Inside the gate, follow signs to the Huangshizhai cable car or the footpath. From Zhangjiajie West high-speed rail station, a taxi is the simplest option.
+  - q: Should I take the cable car or hike up Huangshizhai?
+    a: Most visitors ride the cable car up and walk the stone stairs down, which saves energy for the rim loop. Climbing the whole way up takes most fit walkers a couple of hours over thousands of uneven steps.
+  - q: How long do I need at Huangshizhai?
+    a: Allow three to four hours, covering the ascent, the summit loop and the descent. If you want to walk Golden Whip Stream from the same entrance afterwards, you can easily fill a full day.
+  - q: What should I bring?
+    a: Bring the original passport you booked with, since tickets are tied to it and checked again inside the park. Set up Alipay or WeChat Pay, wear shoes that grip wet stone, and carry food in a closed bag because macaques snatch loose ones.
+  - q: What is near Huangshizhai?
+    a: Golden Whip Stream starts near the same Forest Park gate. Yuanjiajie, the Bailong Elevator and Tianzi Mountain are further north in the park, and they're best kept for another day on a multi-day ticket.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A table of rock above the pillars
@@ -60,7 +61,7 @@ Huangshizhai sits in the southern part of the park, close to the main Zhangjiaji
 - **From Zhangjiajie West station (high-speed rail):** take a taxi or the bus link toward the Forest Park area.
 - **Inside the gate:** follow the signs for the Huangshizhai cable car, or for the footpath that starts nearby.
 
-One park ticket covers the core scenic area, and it is usually valid for several days. The cable car is ticketed separately. Current prices are posted at the gate and on the park's official site.
+One park ticket covers the core scenic area, and it is usually valid for several days. You must reserve the South Gate and an entry time in advance for this route, and book an entrance and time slot again for each return visit. The cable car is ticketed separately. Current prices are posted at the gate and on the park's official site.
 
 ## Up by cable, down on foot
 
@@ -80,7 +81,7 @@ Between platforms, the path runs under trees and opens onto the edge without war
 
 A few habits make the day easier:
 
-- **Carry your passport.** At the gate, foreign visitors' tickets are tied to their passport, often with a fingerprint scan. Expect to show both again at re-entry points.
+- **Carry your passport.** The park uses facial verification at the gate, and foreign visitors must carry the original passport they booked with. Expect the same checks again at re-entry points.
 - **Pay by phone.** Alipay and WeChat Pay are standard at kiosks and the cable car. Both now take foreign cards, so set one up before you arrive.
 - **Ignore the sedan chairs unless you need them.** Bearers wait on the stair route offering lifts. Agree terms before you sit down, or wave them off politely.
 - **Keep food out of sight.** Rhesus macaques work the trails here and will grab a dangling bag. Don't feed them.

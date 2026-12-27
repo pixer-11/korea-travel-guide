@@ -60,14 +60,14 @@ faq:
   - q: How much time should I plan for a visit?
     a: Two to three hours is enough to walk the full grounds without rushing, including time for camel feeding, a pony ride, or a paddle boat around the lake.
   - q: When is the best time to visit to avoid crowds and heat?
-    a: Weekday mornings shortly after opening are best. Animals are more active before the midday heat and there are fewer local families around. Avoid Malaysian school holiday weeks and weekends if possible.
+    a: Weekday mornings shortly after opening are best. Outside the school holidays the zoo is closed on Tuesdays. Animals are more active before the midday heat and there are fewer local families around. Avoid Malaysian school holiday weeks and weekends if possible.
   - q: Do I need cash?
     a: Yes, bring small ringgit notes. Extras like camel feed, pony rides, and boat rides are typically paid in cash on the spot at small kiosks, and card acceptance there is inconsistent.
   - q: What else can I see near the zoo?
     a: The Sultan Abu Bakar State Mosque and the Royal Abu Bakar Museum are both close by in the Istana Gardens area, making it easy to combine all three into one half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -90,7 +90,7 @@ There's a playground for when the animals lose their novelty for the under-8 cro
 
 ## When to go
 
-Malaysia's equatorial heat is the real scheduling factor here, not opening-hour trivia. Mornings, shortly after opening, are markedly cooler and the animals are more active, many zoo animals nap through the midday heat, so an early visit means less walking past drowsy, hidden creatures. Weekday mornings outside school holidays are your best bet for a calmer, less crowded walk. Malaysian school holidays (particularly around year-end, and shorter mid-year breaks) bring a noticeable spike in local families, so if you can, avoid those weeks or arrive right at opening.
+Malaysia's equatorial heat is the real scheduling factor here. Last admission is an hour before closing, at 5pm by day and 10pm on the evenings when the night zoo opens. Mornings, shortly after opening, are markedly cooler and the animals are more active. Many zoo animals nap through the midday heat, so an early visit means less walking past drowsy, hidden creatures. Weekday mornings outside school holidays are your best bet for a calmer, less crowded walk. Malaysian school holidays (particularly around year-end, and shorter mid-year breaks) bring a noticeable spike in local families, so if you can, avoid those weeks or arrive right at opening.
 
 ## How to visit like a local
 

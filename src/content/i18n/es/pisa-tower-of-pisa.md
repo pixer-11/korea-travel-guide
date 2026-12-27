@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: pisa-tower-of-pisa
-srcHash: '027b4e311a51'
+srcHash: 'f7507223a51e'
 title: 'Torre de Pisa: guía de viaje (4.7★)'
-description: La Torre inclinada abre todos los días de 9am a 6pm y merece la pena subirla, no solo fotografiarla. 4.7★ (205,931 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: La Torre inclinada abre todos los días de 9am a 6pm, y subir a lo alto vale tanto la pena como fotografiarla desde abajo. Conviene reservar por internet con antelación una entrada con hora fija para el ascenso e intentar ir durante la primera hora tras la apertura o la última antes del cierre. Los fines de semana, entre las 11am y las 5pm, la Piazza dei Miracoli se llena de gente.
+description: La Torre inclinada abre todos los días a las 9am y merece la pena subirla, no solo fotografiarla. 4.7★ (205,931 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: La Torre inclinada abre todos los días a las 9am. La hora de cierre varía según la temporada, desde las 6pm o las 7pm en invierno hasta las 10pm entre el 17 de junio y el 31 de agosto. Merece la pena subir a la torre, no solo fotografiarla. Reserve con antelación por internet una entrada con hora fija e intente ir durante la primera hora tras la apertura o la última antes del cierre. Los fines de semana, entre las 11am y las 5pm, la Piazza dei Miracoli se llena de gente.
 faq:
   - q: ¿Hay que reservar las entradas con antelación?
     a: Sí. El acceso a la torre se hace por turnos con hora fija, y en primavera y verano las entradas para subir suelen agotarse con varios días de antelación. Es mejor reservar en la web oficial de la Opera della Primaziale Pisana que confiar en encontrar plaza en taquilla.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo lleva la visita a la torre?
     a: Subir y bajar sus 251 escalones lleva unos 30 minutos, pero con la espera conviene calcular entre 45 minutos y una hora. Si además quiere ver el Duomo y el Baptisterio, añada aproximadamente otra hora.
   - q: ¿Pueden subir los niños pequeños?
-    a: Por motivos de seguridad, los menores de 8 años no pueden subir a la torre. Además, quien suba debe sentirse cómodo en una escalera de caracol estrecha y con peldaños irregulares.
+    a: Los niños pueden subir desde el inicio del año natural en que cumplen 8 años, y los menores de 18 años deben ir acompañados de un adulto. Lleve un documento de identidad que acredite la edad del niño. Quien suba debe sentirse cómodo en una escalera de caracol estrecha y con peldaños irregulares.
   - q: ¿Qué más merece la pena ver en los alrededores?
     a: En el mismo conjunto de la Piazza del Duomo se encuentran el Duomo, el Baptisterio y el cementerio monumental del Camposanto. Las entradas combinadas para varios monumentos suelen salir más a cuenta que la de la torre sola.
 ---
@@ -26,7 +26,7 @@ Las obras comenzaron en 1173 y el terreno cedió casi enseguida: la torre empez�
 
 ## Cómo llegar y orientarse
 
-La Piazza del Duomo se encuentra en el extremo norte del casco antiguo de Pisa. Desde la estación de tren de Pisa Centrale hay 20 minutos a pie, aunque quien prefiera no caminar puede tomar el autobús LAM Rossa, que hace el trayecto en poco tiempo.
+La Piazza del Duomo se encuentra en el extremo norte del casco antiguo de Pisa. Desde la estación de tren de Pisa Centrale hay 20 minutos a pie, o puede tomar en la estación el autobús 1+ (la antigua línea LAM Rossa), que en poco tiempo le llevará hasta la parada Torre.
 
 Si llega en avión, el Aeropuerto Internacional de Pisa está a solo 3km, lo que lo convierte en uno de los aeropuertos europeos más cercanos a un gran monumento. Se puede ir en taxi o en el lanzadera PisaMover, que lo une con la estación de tren.
 
@@ -38,9 +38,9 @@ Lo esencial de la visita es subir, no limitarse a hacer la foto desde abajo. Tra
 
 A medida que se asciende, la escalera se estrecha y gira de forma extraña, y el cuerpo compensa la inclinación de manera instintiva. Ninguna foto transmite esa sensación de desorientación. Arriba, las campanas resuenan sobre los tejados de Pisa, pues la torre es en realidad el campanario de la catedral. En los días despejados, la vista alcanza los Alpes Apuanos.
 
-- Las entradas se venden para una hora concreta y, en temporada alta, a menudo con días o semanas de antelación
-- Por motivos de seguridad, los menores de 8 años no pueden subir
-- Por lo general hay que dejar bolsos y mochilas en consigna antes de subir
+- Las entradas se venden para una hora concreta y, en temporada alta, a menudo con días o semanas de antelación. Sea puntual, porque si llega tarde no podrá entrar ni se le devolverá el dinero
+- Los niños pueden subir desde el inicio del año natural en que cumplen 8 años, y los menores de 18 años deben ir acompañados de un adulto
+- Durante la subida hay que dejar en consigna todas las bolsas y mochilas, independientemente de su tamaño, incluidos los bolsos de mano
 - Subir y bajar lleva unos 30 minutos, sin contar el tiempo de espera
 
 ## Más allá de la torre

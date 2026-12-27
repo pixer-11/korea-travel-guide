@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: verona-giusti-garden
-srcHash: 'e1ce3e8b6521'
+srcHash: '609bd61b547c'
 title: 'Giardino Giusti: Guía de Viaje de Verona (4,5★)'
 description: 'El Giardino Giusti, en el barrio veronés de Veronetta, al otro lado del Adigio desde el centro histórico, es un jardín escalonado del siglo XVI famoso por su avenida de cipreses recortados y por la gruta de piedra con rostro que asoma desde la colina. 4,5★ (6.305 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Giardino Giusti, en el barrio veronés de Veronetta, al otro lado del Adigio desde el centro histórico, es un jardín escalonado del siglo XVI famoso por su avenida de cipreses recortados y por la gruta de piedra con rostro que asoma desde la colina. Abre todos los días de 9:00 a 19:00, y el momento más tranquilo es entre las 9:00 y las 10:00, antes de que lleguen los grupos turísticos hacia el mediodía; los fines de semana se mantiene concurrido de mediodía a las 18:00. Conviene reservar una hora, quizá noventa minutos si se sube hasta el mirador de la parte alta.
+quickAnswer: El Giardino Giusti, en el barrio veronés de Veronetta, al otro lado del Adigio desde el centro histórico, es un jardín escalonado del siglo XVI famoso por su avenida de cipreses recortados y por la gruta de piedra con rostro que asoma desde la colina. El horario varía según la temporada y el momento más tranquilo es justo después de la apertura, antes de que lleguen los grupos turísticos hacia el mediodía. Las tardes de fin de semana siguen siendo concurridas. Conviene reservar una hora, quizá noventa minutos si se sube hasta el mirador de la parte alta.
 faq:
   - q: ¿Cómo se llega al Giardino Giusti desde el centro de Verona?
     a: Son unos 15-20 minutos a pie desde la Piazza Bra y la Arena. Hay que cruzar el Adigio por el Ponte Nuovo o el Ponte Navi hacia el barrio de Veronetta; la entrada está en Via Giardino Giusti.
   - q: ¿Cuál es el momento más tranquilo para visitar el Giardino Giusti?
-    a: Tanto en días de semana como en fines de semana, la franja entre las 9:00 y las 10:00 (justo tras la apertura) es la más calmada. Las tardes de fin de semana, de mediodía a las 18:00, son las más concurridas, así que conviene evitar llegar entonces si es posible.
+    a: Tanto entre semana como los fines de semana, el momento más tranquilo es justo después de la apertura. En invierno el jardín abre de 10:00 a 17:00, con último acceso a las 16:00. De mayo a septiembre abre de 9:00 a 19:00, con último acceso a las 18:00. Las tardes de fin de semana son las más concurridas, así que conviene evitar llegar entonces si es posible.
   - q: ¿Cuánto tiempo conviene dedicar al Giardino Giusti?
     a: Conviene reservar entre 60 y 90 minutos. Ese tiempo permite recorrer el parterre inferior, la avenida de cipreses, la gruta y la subida hasta el mirador, desde donde se disfruta de la vista sobre los tejados de Verona.
   - q: ¿Es un jardín accesible o hay que subir mucho?
@@ -42,13 +42,15 @@ Esta suele ser también la zona más tranquila del jardín, simplemente porque n
 
 ## Cuándo ir si se quieren los senderos en soledad
 
-El Giardino Giusti forma parte habitual del circuito de excursiones de un día por Verona, y está lo bastante cerca de la Arena y la Piazza Bra como para que los grupos organizados lo incluyan en un itinerario de tarde. Los patrones de afluencia aquí son bastante constantes: tanto en días de semana como en fines de semana, la franja más tranquila es de 9:00 a 10:00, justo después de la apertura.
+El Giardino Giusti forma parte habitual del circuito de excursiones de un día por Verona, y está lo bastante cerca de la Arena y la Piazza Bra como para que los grupos organizados lo incluyan en un itinerario de tarde. Tanto entre semana como los fines de semana, el momento más tranquilo es justo después de la apertura, a las 10:00 en invierno o a las 9:00 de mayo a septiembre.
 
-Las tardes de fin de semana, sobre todo entre las 12:00 y las 18:00, son el tramo de mayor afluencia, y el parterre inferior y la zona de la gruta se llenan primero por ser los más cercanos a la entrada. Quien visite el jardín en sábado o domingo debería procurar llegar a la apertura, o bien esperar a después de las 18:00, para disfrutar la avenida de cipreses casi en soledad.
+Las tardes de fin de semana son el tramo de mayor afluencia, y el parterre inferior y la zona de la gruta se llenan primero por ser los más cercanos a la entrada. Quien visite el jardín en sábado o domingo debería procurar llegar a la apertura para disfrutar de la avenida de cipreses casi en soledad.
 
-- Momento más tranquilo: de 9:00 a 10:00, cualquier día
-- Momento de mayor afluencia: tardes de fin de semana, de 12:00 a 18:00
-- Horario diario: de 9:00 a 19:00
+- Momento más tranquilo: justo después de la apertura, cualquier día
+- Momento de mayor afluencia: tardes de fin de semana
+- Invierno: de 10:00 a 17:00
+- De mayo a septiembre: de 9:00 a 19:00
+- El último acceso es una hora antes del cierre y el jardín permanece cerrado el 25 de diciembre
 
 ## Leer el jardín como lo hacía la familia Giusti
 
@@ -60,7 +62,7 @@ Saber esto de antemano cambia la forma de recorrer el jardín. En vez de apresur
 
 El Giardino Giusti se encuentra en la orilla oriental del Adigio, a unos 15-20 minutos a pie de la Piazza Bra y la Arena, cruzando por el Ponte Nuovo o el Ponte Navi. No existe un aparcamiento propio junto al jardín, así que la mayoría de los visitantes llega a pie o en autobús local desde el centro histórico.
 
-Al tratarse de una parada muy popular dentro del circuito turístico de Verona, y no de un rincón poco conocido, no conviene esperar soledad en el parterre principal a mediodía. La solución está en el horario, no en buscar una entrada secundaria: lo mejor es acudir a la apertura, o bien reservar la visita como un cierre de tarde tranquilo después de la Arena y la Piazza delle Erbe, en lugar de hacerla al mediodía.
+Al tratarse de una parada muy popular dentro del circuito turístico de Verona, y no de un rincón poco conocido, no conviene esperar soledad en el parterre principal a mediodía. La solución está en el horario, no en buscar una entrada secundaria: lo mejor es acudir a la apertura o bien pasar un rato tranquilo por la tarde después de visitar la Arena y la Piazza delle Erbe, siempre que se llegue a la entrada al menos una hora antes del cierre.
 
 Algunas notas prácticas para la visita:
 

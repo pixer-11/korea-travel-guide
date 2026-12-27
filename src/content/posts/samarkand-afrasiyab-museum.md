@@ -72,7 +72,7 @@ faq:
     a: Bibi-Khanym Mosque and Shah-i-Zinda necropolis are both a short drive away, and the Afrasiyab mound itself is right behind the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -88,11 +88,11 @@ The museum stands on Toshkent yo'li, on the edge of the Afrasiyab archaeological
 
 Most visitors combine it with the Bibi-Khanym Mosque and the Shah-i-Zinda necropolis, both a few minutes away by car. If you're walking from the Registan, plan on 20-25 minutes uphill.
 
-Taxis and ride-hailing apps are cheap and easy in Samarkand, just confirm the driver knows "Afrasiyab muzeyi" rather than the mound itself, since both share the name.
+Taxis and ride-hailing apps are cheap and easy in Samarkand. Just confirm the driver knows you mean "Afrasiyab muzeyi" rather than the mound itself, since both share the name.
 
 ## What you'll see inside
 
-The ground floor sets the timeline: flint tools, pottery shards, and burial ossuaries pulled from the surrounding mound, which has been continuously inhabited since roughly the 7th century BC.
+The ground floor sets the timeline: flint tools, pottery shards, and burial ossuaries pulled from the surrounding mound. The old city stood there from roughly the 7th century BC until Genghis Khan's army destroyed it in the 13th century.
 
 Coins trace the city's changing rulers (Greek, Sogdian, Arab, Timurid) in a handful of display cases that reward slow reading if you like numismatics.
 

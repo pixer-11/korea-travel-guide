@@ -1,9 +1,6 @@
 ---
 title: 'The National WWII Museum: New Orleans Travel Guide (4.8★)'
-description: >-
-  The National WWII Museum sits in New Orleans' Warehouse District at 945
-  Magazine St, open daily 9am–5pm. 4.8★ (31,168 reviews). What visitors say,
-  hours, and tips.
+description: The National WWII Museum sits in New Orleans' Warehouse District at 945 Magazine St, open 9am–5pm except on a few holidays. 4.8★ (31,168 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -61,20 +58,15 @@ place:
 tags:
   - new orleans
   - museum
-quickAnswer: >-
-  The National WWII Museum sits in New Orleans' Warehouse District at 945
-  Magazine St, open daily 9am–5pm. Budget a full half-day (4-5 hours) to cover
-  all the pavilions properly, and go right at 9am or after 3pm to dodge the
-  midday weekend crush (busiest 12pm–3pm). This is a very popular,
-  heavily-visited museum, so book timed tickets online before you go.
+quickAnswer: The National WWII Museum sits in New Orleans' Warehouse District at 945 Magazine St, open 9am–5pm except on a few holidays. Budget a full half-day (4-5 hours) to cover all the pavilions properly, and go right at 9am to get ahead of the midday weekend crush (busiest 12pm–3pm). This is a very popular, heavily-visited museum, so book timed tickets online before you go.
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
-You feel the scale before you understand it. Locomotive-sized landing craft hang overhead, a real Higgins boat sits at eye level, and the noise of newsreel footage drifts between buildings. This isn't a room of glass cases. It's five connected pavilions built to move you through the war chronologically, from mobilization to victory.
+You feel the scale before you understand it. Locomotive-sized landing craft hang overhead, a replica Higgins boat sits at eye level, and the noise of newsreel footage drifts between buildings. This isn't a room of glass cases. It's a campus of connected pavilions built to move you through the war chronologically, from mobilization to victory.
 
 The Higgins boat connection matters here: these landing craft were built in New Orleans, which is part of why the museum anchors in this city rather than Washington. Ken Burns himself narrates parts of the experience, and the detail is dense enough that history buffs and casual visitors both leave saying they underestimated it.
 
@@ -86,7 +78,7 @@ Driving in, there's a paid parking garage on-site, though street parking and nea
 
 ## What to see and eat
 
-Start at the Louisiana Memorial Pavilion for orientation, then move into the Road to Berlin and Road to Tokyo galleries, which split the war into two immersive tracks. Don't skip:
+Start at the Louisiana Memorial Pavilion for orientation, then move into the Road to Berlin and Road to Tokyo galleries, which split the war into two immersive tracks. The D-Day exhibit in the first pavilion is closed for renovation and is due to reopen in 2027. Don't skip:
 
 - **The submarine experience**, a walk-through re-creation with tight corridors and sonar pings that puts you inside the claustrophobia of undersea warfare
 - **Boeing Center's restored aircraft**, a B-17 and Japanese Zero suspended at angles that make the hangar feel alive
@@ -96,9 +88,9 @@ Downstairs, the American Sector restaurant and the Soda Shop handle lunch if you
 
 ## When to go
 
-The museum keeps consistent daily hours, so there's no early or late window to chase. What you can control is the day's rhythm: weekends get busiest between 12pm and 3pm, when tour groups and families cluster in the main pavilions.
+The museum opens from 9am to 5pm, so there's no early or late window to chase. It closes on Mardi Gras Day, Thanksgiving, Christmas Eve and Christmas Day. What you can control is the day's rhythm: weekends get busiest between 12pm and 3pm, when tour groups and families cluster in the main pavilions.
 
-Arrive right at opening or after 3pm and you'll move through galleries at your own pace instead of shuffling behind a crowd. Weekday mornings run just as calm as weekend mornings, so a Tuesday at 9am is about as quiet as this place gets.
+Arrive right at opening for an unhurried visit, or after 3pm if you're only planning a short look around. Weekday mornings run just as calm as weekend mornings, so a Tuesday at 9am is about as quiet as this place gets.
 
 ## How to visit like a local
 

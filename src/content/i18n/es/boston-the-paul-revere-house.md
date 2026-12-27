@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: boston-the-paul-revere-house
-srcHash: '67165b1efd23'
+srcHash: '6027beed7d82'
 title: 'La Casa de Paul Revere: guía de viaje de Boston (4.5★)'
 description: 'La Casa de Paul Revere se encuentra en el 19 de N Square, en el North End de Boston, sobre el Freedom Trail, a pocos minutos a pie de Faneuil Hall. 4.5★ (5,161 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Casa de Paul Revere se encuentra en el 19 de N Square, en el North End de Boston, sobre el Freedom Trail, a pocos minutos a pie de Faneuil Hall. Abre todos los días de 10:00 a 17:15, y el momento más tranquilo para visitarla es justo a la apertura entre semana; los fines de semana se llena entre las 11:00 y las 16:00, así que si solo tiene libre un sábado o domingo, conviene apuntar a la franja de 10:00 a 11:00. Calcule entre 20 y 30 minutos para la visita, ya que se trata de una casa pequeña que se recorre habitación por habitación, no de un museo extenso.
+quickAnswer: La Casa de Paul Revere se encuentra en el 19 de N Square, en el North End de Boston, sobre el Freedom Trail, a pocos minutos a pie de Faneuil Hall. Abre a las 10:00 y cierra a las 16:15 del 1 de noviembre al 14 de abril y a las 17:15 del 15 de abril al 31 de octubre. Los lunes de enero a marzo permanece cerrada. El momento más tranquilo para visitarla es justo al abrir entre semana o de 10:00 a 11:00 los sábados y domingos, antes de que empiece a llenarse. Calcule entre 20 y 30 minutos para la visita, ya que se trata de una casa pequeña que se recorre habitación por habitación, no de un museo extenso.
 faq:
   - q: ¿Dónde se encuentra exactamente la Casa de Paul Revere?
     a: Está en el 19 de N Square, en el North End de Boston, sobre el Freedom Trail, a unos 5 minutos a pie de la estación de Haymarket (líneas Naranja y Verde).
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Entre semana, el flujo de visitantes se mantiene bastante constante de 10:00 a 17:00. Los fines de semana, la franja más tranquila es de 10:00 a 11:00, justo después de la apertura; luego, de 11:00 a 16:00, se llena de gente.
+    a: Los días entre semana en que abre la casa, el flujo de visitantes se mantiene bastante constante desde las 10:00 hasta el cierre. Los fines de semana, la franja más tranquila es de 10:00 a 11:00, justo después de la apertura; luego, de 11:00 a 16:00, se llena de gente.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de los visitantes pasa entre 20 y 30 minutos dentro, ya que se trata de una casa pequeña con solo un puñado de habitaciones, además de un pequeño edificio con exhibiciones.
   - q: ¿Cuál es el horario de apertura?
-    a: La casa abre todos los días de 10:00 a 17:15. Conviene confirmar el horario vigente antes de la visita, ya que los museos pequeños a veces lo ajustan por festivos o eventos.
+    a: La casa abre de 10:00 a 16:15 del 1 de noviembre al 14 de abril y de 10:00 a 17:15 del 15 de abril al 31 de octubre. Cierra los lunes de enero a marzo, así como el Día de Acción de Gracias, Nochebuena, Navidad y Año Nuevo.
   - q: ¿Qué más hay cerca para combinar con esta visita?
     a: Tanto la Old North Church como la iglesia de Saint Stephen están a poca distancia a pie hacia el norte, lo que permite armar fácilmente un pequeño recorrido a pie sobre la Guerra de Independencia por el North End.
 ---
@@ -36,7 +36,8 @@ La casa es una parada en el tramo de ladrillo rojo del Freedom Trail, así que l
 
 - Parada de metro (T) más cercana: Haymarket (líneas Naranja y Verde), a unos 5 minutos a pie
 - También se puede llegar desde North Station (líneas Naranja/Verde y trenes de cercanías), a unos 10 minutos a pie
-- Abierto todos los días de 10:00 a 17:15, con última entrada normalmente antes del cierre
+- Abierto de 10:00 a 16:15 del 1 de noviembre al 14 de abril y de 10:00 a 17:15 del 15 de abril al 31 de octubre
+- Cerrado los lunes de enero a marzo, así como el Día de Acción de Gracias, Nochebuena, Navidad y Año Nuevo
 
 Al ser una de las casas históricas más visitadas de la ciudad, los fines de semana las pequeñas salas se llenan rápido. El tramo más tranquilo es de 10:00 a 11:00 los sábados y domingos; después de las 11:00 y hasta media tarde puede esperarse afluencia constante de gente hasta cerca del cierre. Entre semana, suele haber menos gente a lo largo de todo el día, por lo que no hace tanta falta apresurarse a llegar a la apertura.
 
@@ -59,11 +60,11 @@ La iglesia de Saint Stephen y la Old North Church, donde se colgaron los faroles
 
 ## Comprar entradas y recorrer la casa
 
-Las entradas se venden en el pequeño edificio de acceso junto a la casa; los fines de semana por la tarde pueden formarse filas allí, ya que las habitaciones solo admiten a un número limitado de personas a la vez. En el mostrador se acepta tanto efectivo como tarjeta.
+Los grupos de 10 personas o más deben reservar con antelación. Los grupos más pequeños pueden comprar las entradas en el pequeño edificio de acceso junto a la casa, donde los fines de semana por la tarde pueden formarse filas, ya que las habitaciones solo admiten a un número limitado de personas a la vez. En el mostrador se acepta tanto efectivo como tarjeta.
 
-No existe una estructura estricta de visita guiada: se recorren las habitaciones al propio ritmo, siguiendo el flujo natural entre una sala y otra en lugar de una ruta señalizada. Por lo general se permite tomar fotografías dentro sin flash, aunque el personal lo advertirá si alguna sala en particular lo restringe.
+No existe una estructura estricta de visita guiada: se recorren las habitaciones al propio ritmo, siguiendo el flujo natural entre una sala y otra en lugar de una ruta señalizada. Puede tomar fotografías para uso personal en el patio al aire libre, pero está prohibido hacer fotos dentro de los edificios históricos, incluso sin flash.
 
-Como los techos son bajos y los vanos de las puertas estrechos, la casa no es especialmente adecuada para cochecitos; si visita el lugar con niños pequeños, es preferible llevarlos en portabebés o dejar que caminen, en lugar de intentar pasar un cochecito por las habitaciones.
+No se permiten cochecitos en las salas de exposición. Deje el suyo en la zona del patio destinada a los cochecitos y, si va con niños pequeños, considere llevarlos en brazos o dejar que caminen.
 
 ## Antes de ir
 

@@ -1,32 +1,32 @@
 ---
 lang: es
 slug: boryeong-national-museum-of-korea
-srcHash: 'd936d0da4d07'
+srcHash: 'e04c08e4e2e6'
 title: 'Museo Nacional de Corea: Guía de viaje de Seúl (4,7★)'
 description: El Museo Nacional de Corea está en el distrito de Yongsan, Seúl, en Seobinggo-ro 137, justo al lado de la estación de Ichon. Descubre su valoración de 4,7★ (29.631 reseñas), horarios y consejos prácticos.
-quickAnswer: El Museo Nacional de Corea está en el distrito de Yongsan, Seúl, en Seobinggo-ro 137, justo al lado de la estación de Ichon. Abre de 9:30 a 17:30 la mayoría de los días, con horario extendido hasta las 21:00 los miércoles y sábados. Lo mejor es ir un día laborable por la tarde (entre las 10:00 y las 18:00) para evitar la avalancha del fin de semana, que alcanza su punto máximo entre el mediodía y las 18:00.
+quickAnswer: El Museo Nacional de Corea está en el distrito de Yongsan, Seúl, en Seobinggo-ro 137, justo al lado de la estación de Ichon. Abre de 9:30 a 17:30 la mayoría de los días, con horario extendido hasta las 21:00 los miércoles y sábados. Lo mejor es ir un día laborable entre las 10:00 y las 17:00 para evitar la avalancha del fin de semana, que alcanza su punto máximo los sábados desde el mediodía hasta las 18:00 y los domingos desde el mediodía hasta el cierre.
 faq:
   - q: ¿De verdad el Museo Nacional de Corea está en Boryeong?
     a: 'No: está en el distrito de Yongsan, Seúl, cerca de la estación de Ichon. Boryeong es una ciudad costera distinta, a más de dos horas de distancia.'
   - q: ¿Cómo se llega al Museo Nacional de Corea?
-    a: Toma la línea 4 del metro de Seúl o la línea Gyeongui-Jungang hasta la estación de Ichon, salida 2, y luego camina a través del Parque Familiar de Yongsan hasta la entrada.
+    a: Toma la línea 4 del metro de Seúl o la línea Gyeongui-Jungang hasta la estación de Ichon, salida 2, y luego camina 150 metros en dirección al Parque Familiar de Yongsan.
   - q: ¿Cuál es el horario de apertura?
-    a: De 9:30 a 17:30 los lunes, martes, jueves, viernes y domingos; de 9:30 a 21:00 los miércoles y sábados, para quienes quieran visitarlo por la noche.
+    a: El museo abre de 9:30 a 17:30 los lunes, martes, jueves, viernes y domingos, y de 9:30 a 21:00 los miércoles y sábados. El último acceso es a las 17:00, salvo los miércoles y sábados, cuando es a las 20:30. Cierra el 1 de enero, el día del Año Nuevo lunar y el día de Chuseok. Las salas permanentes suelen cerrar el primer lunes de marzo, junio, septiembre y diciembre.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
-    a: Los días laborables entre las 10:00 y las 18:00 son los más tranquilos. Los fines de semana, la franja de 20:00 a 21:00 (dentro del horario extendido de miércoles y sábado) es la excepción tranquila; conviene evitar el mediodía a las 18:00 en fin de semana, el tramo con más afluencia.
+    a: Los días laborables, el horario más tranquilo es de 10:00 a 17:00. Los fines de semana, la excepción son los sábados por la noche, cuando hay poca gente hacia las 20:00. Evita las horas de mayor afluencia, desde el mediodía hasta las 18:00 los sábados y desde el mediodía hasta el cierre los domingos.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Calcula entre dos y tres horas solo para la colección permanente; si te interesa alguna exposición temporal, suma más tiempo, ya que estas requieren una entrada aparte de pago.
+    a: Calcula entre dos y tres horas solo para la colección permanente; si te interesa alguna exposición temporal, suma más tiempo, ya que algunas requieren una entrada aparte.
 ---
 
 ## Un referente de Seúl
 
 El Museo Nacional de Corea se encuentra en el distrito de Yongsan, en pleno centro de Seúl.
 
-Se llega a él atravesando el Parque Familiar de Yongsan, junto a un largo estanque reflectante que devuelve la imagen de la silueta baja y casi amurallada del edificio. La construcción se terminó en 2005 con unas dimensiones deliberadamente monumentales, pensadas para transmitir que el patrimonio cultural de Corea merecía un hogar de esa grandeza.
+Se llega a él pasando junto a un largo estanque reflectante que devuelve la imagen de la silueta baja y casi amurallada del edificio. La construcción se terminó en 2005 con unas dimensiones deliberadamente monumentales, pensadas para transmitir que el patrimonio cultural de Corea merecía un hogar de esa grandeza.
 
 ## Cómo llegar
 
-Toma la línea 4 del metro de Seúl o la línea Gyeongui-Jungang hasta la estación de Ichon, salida 2. Desde allí, un breve paseo señalizado a través del parque te lleva hasta el museo.
+Toma la línea 4 del metro de Seúl o la línea Gyeongui-Jungang hasta la estación de Ichon, salida 2. Desde allí, solo tienes que caminar un poco en dirección al Parque Familiar de Yongsan. También puedes tomar el paso subterráneo Museum Nadeulgil, que conecta directamente la estación con el museo.
 
 - Línea 4: estación de Ichon, salida 2
 - Línea Gyeongui-Jungang: misma estación, misma salida
@@ -36,7 +36,7 @@ Toma la línea 4 del metro de Seúl o la línea Gyeongui-Jungang hasta la estaci
 
 Las salas permanentes recorren desde la cerámica prehistórica hasta la vida cortesana de la dinastía Joseon, pasando por la historia militar y el arte budista. La pagoda de piedra de diez pisos procedente del templo Gyeongcheonsa domina el atrio; se distingue a través del cristal incluso antes de comprar la entrada, que por cierto no hace falta para la colección permanente.
 
-Conviene reservar al menos dos o tres horas. El Bodhisattva Pensativo de bronce dorado, expuesto en una sala en penumbra dedicada solo a él, atrae a un público silencioso que se queda allí más tiempo que en cualquier otro rincón del edificio. Las exposiciones temporales, que sí tienen entrada de pago, rotan en un ala aparte y suelen incluir préstamos de otras colecciones nacionales.
+Conviene reservar al menos dos o tres horas. El Bodhisattva Pensativo de bronce dorado, expuesto en una sala en penumbra dedicada solo a él, atrae a un público silencioso que se queda allí más tiempo que en cualquier otro rincón del edificio. Las exposiciones temporales, algunas de las cuales requieren una entrada aparte, rotan en un ala aparte y suelen incluir préstamos de otras colecciones nacionales.
 
 ## Cuándo ir
 
@@ -45,15 +45,17 @@ El horario cambia según el día, así que conviene comprobarlo antes de planifi
 - Lunes, martes, jueves, viernes y domingo: de 9:30 a 17:30
 - Miércoles y sábado: de 9:30 a 21:00
 
-El horario extendido de los miércoles y sábados por la noche es la mejor opción si se quiere disfrutar de las obras con espacio de verdad. Las visitas entre semana, entre las 10:00 y las 18:00, suelen ser más tranquilas que las de fin de semana.
+El horario extendido de los miércoles y sábados por la noche es la mejor opción si se quiere disfrutar de las obras con espacio de verdad. El último acceso es a las 20:30 esas dos noches y a las 17:00 los demás días. Las visitas entre semana, entre las 10:00 y las 17:00, suelen ser más tranquilas que las de fin de semana.
 
-El fin de semana es otra historia. Entre el mediodía y las 18:00 del sábado y el domingo, las salas principales se llenan de familias y grupos escolares, y el atrio de la pagoda puede llegar a sentirse como un andén de tren en hora punta. Quien tenga decidido ir en fin de semana debería llegar en la última hora antes del cierre del sábado, cuando el ambiente suele calmarse.
+El museo cierra el 1 de enero, el día del Año Nuevo lunar y el día de Chuseok. Las salas permanentes suelen cerrar el primer lunes de marzo, junio, septiembre y diciembre, aunque las exposiciones al aire libre permanecen abiertas.
+
+El fin de semana es otra historia. Los sábados desde el mediodía hasta las 18:00 y los domingos desde el mediodía hasta el cierre, las salas principales se llenan de familias y grupos escolares, y el atrio de la pagoda puede llegar a sentirse como un andén de tren en hora punta. Quien tenga decidido ir en fin de semana debería llegar en la última hora antes del cierre del sábado, cuando el ambiente suele calmarse.
 
 ## Cómo visitarlo como un local
 
 El museo es, sin lugar a dudas, una de las atracciones más visitadas de Seúl, así que conviene ir con esa expectativa en mente en lugar de esperar encontrarlo vacío.
 
-- **Elige bien el momento**: las mañanas y primeras tardes de los días laborables (de 10:00 a 18:00) son las más tranquilas; las tardes de fin de semana (mediodía a 18:00) son el momento de mayor afluencia y conviene evitarlas.
+- **Elige bien el momento**: el horario más tranquilo es de 10:00 a 17:00 los días laborables. Evita las tardes del fin de semana a partir del mediodía, cuando hay más afluencia.
 - **Aprovecha el horario nocturno de miércoles o sábado**: quedarse después de las 18:00 reduce notablemente la multitud, mientras las salas permanecen totalmente iluminadas y abiertas.
 - **Paga con tarjeta**: como casi todas las instituciones de Seúl, el museo funciona prácticamente sin efectivo; las tarjetas de transporte T-money y las tarjetas de crédito habituales se aceptan en todas partes, incluidos la cafetería y la tienda de regalos.
 - **Si vas con poco tiempo, salta la cola de las exposiciones temporales**: la colección permanente es gratuita y reúne lo más destacado; deja las exposiciones de pago para una próxima visita si la fila es larga.

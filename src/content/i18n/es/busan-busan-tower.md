@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: busan-busan-tower
-srcHash: 'f15ba469966a'
+srcHash: '6fa9314d772a'
 title: 'Torre de Busan: Guía de viaje (4.2★)'
 description: La Torre de Busan se alza sobre el Parque Yongdusan, en Jung-gu, y ofrece una vista de 360 grados sobre el puerto, los tejados de Nampo-dong y las colinas circundantes, todo por el precio de un breve trayecto en ascensor. 4.2★ (9.998 reseñas). Qué opinan los visitantes, horarios y consejos.
-quickAnswer: 'La Torre de Busan se alza sobre el Parque Yongdusan (Yongdusan Park), en Jung-gu, y ofrece una vista de 360 grados sobre el puerto, los tejados de Nampo-dong y las colinas circundantes, todo por el precio de un breve trayecto en ascensor. Abre todos los días de 10am a 10pm y se llena los fines de semana por la tarde: ve un día de semana, o después de las 9pm los fines de semana, cuando las multitudes ya han disminuido pero la torre sigue iluminada. Reserva una hora, incluyendo la caminata de subida por el parque.'
+quickAnswer: 'La Torre de Busan se alza sobre el Parque Yongdusan (Yongdusan Park), en Jung-gu, y ofrece una vista de 360 grados sobre el puerto, los tejados de Nampo-dong y las colinas circundantes, todo por el precio de un breve trayecto en ascensor. Abre todos los días de 10am a 10pm y se llena los fines de semana por la tarde: ve un día de semana o, si vas el fin de semana, a las 9pm, cuando ya hay menos gente pero la torre sigue iluminada. El último acceso es a las 9:30pm. Reserva una hora, incluyendo la caminata de subida por el parque.'
 faq:
   - q: ¿Cuál es el horario de la Torre de Busan?
-    a: Abre todos los días de 10am a 10pm, sin cierre al mediodía.
+    a: Abre todos los días de 10am a 10pm, sin cierre al mediodía y con último acceso a las 9:30pm.
   - q: ¿Cuál es el mejor momento para ir sin aglomeraciones?
-    a: Los días de semana son tranquilos durante todo el horario de 10am a 10pm. Los fines de semana, la última hora antes del cierre (9pm–10pm) es el tramo más tranquilo.
+    a: Los días de semana hay poca gente durante todo el horario de apertura. Los fines de semana, llega a las 9pm para disfrutar de la hora más tranquila, justo antes del cierre.
   - q: ¿Cómo llego a la Torre de Busan sin coche?
     a: Toma la Línea 1 del Metro de Busan hasta la estación de Nampo (Nampo Station), utiliza la Salida 1 o la 7, y luego camina unos 10 minutos cuesta arriba a través del Parque Yongdusan, o usa el acceso de escaleras mecánicas/ascensor cerca de la Plaza BIFF (BIFF Square).
   - q: ¿Cuánto tiempo debería planear para la visita?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-La Torre de Busan (Busan Tower) ya no es la estructura más alta de la ciudad, pero sigue siendo la mejor ubicada. Con 118 metros de altura, encumbrada en lo alto del Parque Yongdusan (Yongdusan Park), en pleno centro de Jung-gu, te eleva por encima del entramado de callejuelas de Nampo-dong y te ofrece el puerto en una sola panorámica ininterrumpida.
+La Torre de Busan (Busan Tower) ya no es la estructura más alta de la ciudad, pero sigue siendo la mejor ubicada. Con 120 metros de altura, encumbrada en lo alto del Parque Yongdusan (Yongdusan Park), en pleno centro de Jung-gu, te eleva por encima del entramado de callejuelas de Nampo-dong y te ofrece el puerto en una sola panorámica ininterrumpida.
 
 En una tarde despejada puedes distinguir las grúas portuarias del Puerto de Busan, la curva de la costa hacia Gwangalli y las bajas colinas verdes que rodean la ciudad. Por la noche, el mirador se transforma por completo: una caja de cristal suspendida sobre una alfombra de letreros de neón y luces de ferris.
 
@@ -43,9 +43,9 @@ Debajo del mirador, el propio Parque Yongdusan merece una vuelta tranquila: hay 
 
 ## Cuándo ir
 
-La torre funciona de 10am a 10pm todos los días de la semana, así que no hay que planear en torno a aglomeraciones de primera hora o de última hora de la noche. Las visitas en días de semana son tranquilas casi durante todo el horario de apertura.
+La torre abre todos los días de la semana de 10am a 10pm, con último acceso a las 9:30pm. Las visitas en días de semana son tranquilas casi durante todo el horario de apertura.
 
-Los fines de semana son otra historia. Las multitudes aumentan progresivamente y alcanzan su punto máximo entre el mediodía y las 8pm; esa es la franja que conviene evitar si no quieres compartir el mirador con varios grupos de turistas a la vez. Si solo tienes disponibilidad un sábado o domingo, apunta a después de las 9pm: la última hora antes del cierre es sistemáticamente el tramo más tranquilo del fin de semana.
+Los fines de semana son otra historia. Las multitudes aumentan progresivamente y alcanzan su punto máximo entre el mediodía y las 8pm; esa es la franja que conviene evitar si no quieres compartir el mirador con varios grupos de turistas a la vez. Si solo puedes ir un sábado o domingo, procura llegar a las 9pm, ya que la última hora antes del cierre es siempre la más tranquila del fin de semana.
 
 El atardecer es el atractivo obvio, y no decepciona, pero también es cuando el mirador está más lleno, cualquier día que sea. Si las fotografías te importan más que el atardecer en sí, ven una o dos horas después de que oscurezca: las luces de la ciudad ya están encendidas y la multitud suele haberse dispersado.
 
@@ -56,7 +56,7 @@ La Torre de Busan está firmemente en el circuito turístico, así que no espere
 - Compra las entradas en el quiosco de la base o en las máquinas; el pago con tarjeta es lo habitual, pero el efectivo sigue funcionando
 - Las horas diurnas de los días de semana son la franja más tranquila de toda la semana: no hace falta apurarse a la hora de apertura
 - Evita el sábado y el domingo entre el mediodía y las 8pm, cuando los grupos turísticos se amontonan en el ascensor
-- Si los fines de semana son tu única opción, ve después de las 9pm para encontrar el mirador casi vacío antes del cierre
+- Si los fines de semana son tu única opción, ve a las 9pm para encontrar el mirador casi vacío antes del cierre
 - Olvida el taxi y sube caminando por el Parque Yongdusan: así es como la mayoría de los lugareños llegan a la torre
 - Combina la visita con un paseo por la cercana Plaza BIFF (BIFF Square) o el Mercado Gukje (Gukje Market), ambos a poca distancia cuesta abajo
 

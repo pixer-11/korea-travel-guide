@@ -216,7 +216,8 @@ const TRANSLATION_FLAG = {
   'cjk-leak': '스페인어 번역에 한글·한자·가나가 섞임',
   // 11-01: TRUNCATED-DESCRIPTION 이 "번역 점검 필요 (코드)"로 갔다. audit-translations
   // 가 내는 코드 전부를 대조해 빠진 4종을 함께 넣는다.
-  'TRUNCATED-DESCRIPTION': '검색 요약문(description)이 문장 중간에서 잘림',
+  'TRUNCATED-DESCRIPTION': '검색 요약문(description)이 문장 중간에서 잘렸거나 끝에 마침표가 없음',
+  'FAQ-NOT-IN-ENGLISH': '영어 글에 없는 질문답이 번역에만 있음',
   'MISSING-SRCHASH': '원문 확인 표시(srcHash)가 없어 원문이 바뀌어도 재번역되지 않음',
   'TOOL-SPILL': 'AI 도구 출력이 번역문에 그대로 유출됨',
   'PLACEHOLDER-BODY': '본문이나 답변이 "placeholder" 한 단어뿐임',
@@ -272,7 +273,8 @@ export function koIssueLine(raw) {
     [/^TILDE unescaped/, () => '물결표(~)가 그대로 있어 본문 일부가 취소선으로 보임'],
     // 2026-08-02 저녁 보고가 "실행 로그 확인 필요" 18줄로 온 원인 — 어제 새로
     // 생긴 검사 코드 2종이 여기 미등록이었다. 새 검사를 추가하면 이 표도 함께.
-    [/TRUNCATED-DESCRIPTION/, () => '검색 요약문이 문장 중간에서 잘림'],
+    [/TRUNCATED-DESCRIPTION/, () => '검색 요약문이 문장 중간에서 잘렸거나 끝에 마침표가 없음'],
+    [/FAQ-NOT-IN-ENGLISH/, () => '영어 글에 없는 질문답이 번역에만 있음'],
     [/TOOL-SPILL/, () => 'AI 도구 출력이 글에 그대로 유출됨 (페이지 깨짐)'],
     [/ENDED-EVENT-FUTURE-TENSE/, () => '끝난 행사인데 본문이 아직 예정처럼 쓰여 있음'],
     [/ENDED-EVENT-PRESENT-TENSE/, () => '끝난 행사인데 영어 원문이 아직 "열린다"처럼 현재형으로 쓰여 있음'],

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hamburg-hamburger-kunsthalle
-srcHash: '4aa864629e7d'
+srcHash: '5349d14444f1'
 title: 'Hamburger Kunsthalle: guía de viaje de Hamburgo (4.6★)'
 description: En el Glockengießerwall, en pleno casco antiguo (Altstadt) de Hamburgo y a pocos pasos de la estación central (Hauptbahnhof), se alza la Hamburger Kunsthalle. Con 4.6★ (12,531 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
 quickAnswer: En el Glockengießerwall, en pleno casco antiguo (Altstadt) de Hamburgo y a pocos pasos de la estación central (Hauptbahnhof), se encuentra la Hamburger Kunsthalle. Sus tres edificios están comunicados entre sí y reúnen arte de todas las épocas, desde retablos medievales hasta fotografía contemporánea. Entre sus obras figura «El caminante sobre el mar de nubes», de Caspar David Friedrich. Lo ideal es ir un jueves, porque ese día cierra a las 9pm y la franja de 6pm–7pm es la más tranquila. Conviene evitar los fines de semana entre las 11am y las 6pm.
@@ -34,7 +34,7 @@ Muy cerca cuelga *El mar de hielo*, en el que Friedrich amontona bloques de hiel
 
 Si empieza por el principio de la cronología, notará que la luz cambia. El retablo de Grabow, obra del maestro Bertram, data de 1379–83. Se realizó para la iglesia de San Pedro (St. Petri) de Hamburgo, y sus escenas pintadas de la creación rebosan de diminutos animales. Muy cerca se exponen las obras del maestro Francke, de principios del siglo XV, que recuerdan que Hamburgo fue una importante ciudad hanseática mucho antes de convertirse en un puerto moderno.
 
-A continuación, las salas holandesas reúnen a Rembrandt y a sus contemporáneos, y las galerías francesas y alemanas del siglo XIX toman después el relevo. Allí encontrará:
+A continuación, las salas holandesas reúnen a Rembrandt y a sus contemporáneos, y las galerías francesas y alemanas del siglo XIX toman después el relevo. Algunos tramos de este recorrido están cerrados por obras de renovación que se prolongarán hasta 2027. Aún no se ha anunciado una fecha para la reapertura de todas las salas afectadas. Allí encontrará:
 
 - *Nana*, el cuadro de Édouard Manet que el Salón de 1877 rechazó
 - Obras de Max Liebermann, impresionista berlinés al que el museo empezó a coleccionar muy pronto

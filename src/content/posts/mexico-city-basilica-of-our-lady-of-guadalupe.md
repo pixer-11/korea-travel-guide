@@ -43,38 +43,23 @@ quickAnswer: >-
   pilgrimage day.
 faq:
   - q: How do I get to the Basilica of Our Lady of Guadalupe by Metro?
-    a: >-
-      Take Metro Line 6 to La Villa-Basílica station, then walk a short way to
-      the plaza. From the historic centre, take Line 3 north and change to Line
-      6 at Deportivo 18 de Marzo.
+    a: Take Metro Line 6 to La Villa-Basílica station, then walk a short way to the plaza. From the historic centre, take Line 3 north and change to Line 6 at Deportivo 18 de Marzo.
   - q: How long should I spend at the basilica?
-    a: >-
-      Two to three hours lets you see the modern basilica and the tilma, the
-      tilting Old Basilica, the climb up Tepeyac hill to the Capilla del
-      Cerrito, and the tiled Capilla del Pocito.
+    a: Two to three hours lets you see the modern basilica and the tilma, visit the tilting Old Basilica, climb Tepeyac hill to the Capilla del Cerrito and explore the tiled Capilla del Pocito.
   - q: How do I see the image of the Virgin up close?
-    a: >-
-      The tilma hangs behind the altar of the modern basilica. You view it from
-      moving walkways set into the floor below the altar. Flash photography
-      isn't allowed.
+    a: The tilma hangs behind the altar of the modern basilica. You view it from moving walkways set into the floor below the altar. Flash photography isn't allowed.
   - q: Should I visit on 12 December?
-    a: >-
-      Only if you want to see the huge feast-day pilgrimage. Millions arrive
-      around 11 and 12 December and the area is extremely crowded. Any other
-      time of year is much easier for sightseeing.
+    a: Only if you want to see the huge feast-day pilgrimage. Millions arrive around 11 and 12 December and the area is extremely crowded. Any other time of year is much easier for sightseeing.
   - q: Is there a dress code?
-    a: >-
-      It's a working church, so wear clothes that cover your shoulders, take
-      your hat off inside, and keep quiet during Mass, which runs throughout the
-      day.
+    a: It's a working church. You won't be let into the churches or chapels in shorts above the knee, miniskirts, revealing tops, strappy shirts or caps, and you should keep quiet during Mass, which runs throughout the day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2026-12-27'
 ---
 
 ## A plaza built for millions
 
-The plaza is enormous, and it has to be. It is called the Plaza Mariana, and the space is laid out for the millions of pilgrims who reach this corner of northern Mexico City every year. Families walk in carrying framed images of the Virgin. Some pilgrims cross the last stretch of stone on their knees.
+The plaza is enormous, and it has to be. It is called the Atrio de las Américas, and the space is laid out for the millions of pilgrims who reach this corner of northern Mexico City every year. Plaza Mariana is the newer extension beside it. Families walk in carrying framed images of the Virgin. Some pilgrims cross the last stretch of stone on their knees.
 
 Around the edge you'll see the history of the shrine in stone and concrete. The circular modern basilica, with its sweeping green roof, sits beside the older baroque church. That older church leans visibly because it has sunk into the soft lakebed soil. Behind both rises Tepeyac hill. Tradition holds that the Virgin appeared to Juan Diego here in 1531.
 
@@ -100,7 +85,7 @@ On the way down, look for the Capilla del Pocito. This small 18th-century baroqu
 
 This is a working place of worship before it is a sight, and the people around you are mostly pilgrims. The basilica draws very large crowds all year. Plan your visit around that.
 
-- **Dress for a church.** Shoulders covered and no hats inside is the norm.
+- **Dress for a church.** You can't enter the churches or chapels in shorts above the knee, miniskirts, revealing tops, strappy shirts or caps.
 - **Keep the aisles clear.** If you see pilgrims on their knees, give them room. Don't photograph them up close.
 - **Entry to the basilica needs no ticket.** The Museo de la Basílica, with its walls of painted ex-voto thank-you panels, has its own entrance. Its price is posted there.
 - **Go early on a weekday.** Arriving early usually puts you ahead of the tour groups and the big parish pilgrimages, which tend to fill weekends.

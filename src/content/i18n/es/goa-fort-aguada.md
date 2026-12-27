@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: goa-fort-aguada
-srcHash: '50e258e8babd'
+srcHash: 'caa146284aec'
 title: 'Fuerte Aguada: Guía de viaje de Goa'
 description: El Fuerte Aguada (Fort Aguada) se encuentra en el promontorio sobre la playa de Sinquerim, en la desembocadura del río Mandovi, a unos 30–40 minutos en taxi del aeropuerto de Dabolim/Goa y 15 minutos de Panaji.
-quickAnswer: El Fuerte Aguada (Fort Aguada) se encuentra en el promontorio sobre la playa de Sinquerim, en la desembocadura del río Mandovi, a unos 30–40 minutos en taxi del aeropuerto de Dabolim/Goa y 15 minutos de Panaji. Ve temprano por la mañana (antes de las 9:30am) o al final de la tarde, hacia el atardecer, para evitar la avalancha de autobuses turísticos, y reserva entre 1 y 1.5 horas para recorrer las murallas y el faro. Es un lugar realmente muy visitado, no un secreto, así que conviene planificar en torno a las multitudes en lugar de esperar soledad.
+quickAnswer: El Fuerte Aguada (Fort Aguada) se encuentra en el promontorio sobre la playa de Sinquerim, en la desembocadura del río Mandovi, a unos 30–40 minutos en taxi del aeropuerto de Dabolim/Goa y 15 minutos de Panaji. Ve justo a la hora de apertura, a las 9:30am, para evitar la avalancha de autobuses turísticos, y reserva entre 1 y 1.5 horas para recorrer las murallas y la zona del faro. Es un lugar realmente muy visitado, no un secreto, así que conviene planificar en torno a las multitudes en lugar de esperar soledad.
 faq:
   - q: ¿Cómo llego al Fuerte Aguada sin coche?
     a: 'Toma un taxi o un coche por aplicación desde cualquier punto del norte de Goa (North Goa): son unos 30–40 minutos desde el aeropuerto de Dabolim y 15–20 minutos desde Panaji. Alquilar una scooter también es habitual si te alojas en Candolim, Calangute o Sinquerim, todos a un corto trayecto.'
   - q: ¿Cuánto tiempo debo reservar?
-    a: Calcula entre 60 y 90 minutos para recorrer con calma las murallas, la zona del faro y la antigua cárcel, más tiempo adicional si quieres bajar después a la playa de Sinquerim.
+    a: Calcula entre 60 y 90 minutos para recorrer con calma las murallas y la zona del faro. Reserva más tiempo si quieres visitar el Aguad Port & Jail Complex, que es una atracción aparte, o bajar después a pie a la playa de Sinquerim.
   - q: ¿Cuándo hay menos gente?
     a: Justo a la hora de apertura por la mañana tienes más posibilidades de encontrar menos gente; al final de la tarde, cerca del atardecer, es cuando más bonito se ve, pero también es el momento de mayor afluencia, ya que atrae al mismo público que busca la misma luz.
   - q: ¿Hay tarifa de entrada?
@@ -36,7 +36,7 @@ No hay estación de tren cercana, así que el transporte privado, las aplicacion
 
 ## Qué ver
 
-Calcula alrededor de 60–90 minutos. Empieza en el fuerte inferior, cerca del faro y de la zona de la antigua cárcel portuguesa (parte del complejo se usó como cárcel central hasta hace relativamente poco), y luego recorre el muro perimetral hacia los baluartes orientados al mar, donde los cañones todavía apuntan hacia el agua. El faro original de cuatro pisos está cerrado al público, pero la estructura del faro más nuevo, cercana, es un extra fotogénico.
+Calcula alrededor de 60–90 minutos. Empieza cerca del faro y luego recorre el muro perimetral hacia los baluartes orientados al mar, donde los cañones todavía apuntan hacia el agua. La antigua cárcel portuguesa es una atracción aparte, el Aguad Port & Jail Complex, que abre todos los días de 10am a 8pm. El faro original de cuatro pisos está cerrado al público, pero la estructura del faro más nuevo, cercana, es un extra fotogénico.
 
 Busca el antiguo sistema de cisternas de agua dulce excavado en la roca, un recordatorio de que esto fue un puesto de abastecimiento en funcionamiento, no solo un enclave defensivo. Los senderos irregulares de laterita y las plataformas abiertas hacen que un calzado plano y con buen agarre sea más útil que uno elegante.
 
@@ -48,7 +48,7 @@ De noviembre a febrero es la temporada climáticamente más agradable, con aire 
 
 ## Cómo visitarlo como un local
 
-El Fuerte Aguada acumula más de 100.000 reseñas de visitantes, y no es casualidad: es uno de los lugares más visitados del norte de Goa, justo al lado de la playa de Sinquerim y cerca del resort Taj Fort Aguada, así que no esperes encontrar una ruina tranquila para ti solo. La estrategia realista es programar la visita con cuidado: llega justo a la apertura o en las últimas dos horas antes del atardecer, cuando los autobuses turísticos ya se han dispersado.
+El Fuerte Aguada acumula más de 100.000 reseñas de visitantes, y no es casualidad: es uno de los lugares más visitados del norte de Goa, justo al lado de la playa de Sinquerim y cerca del resort Taj Fort Aguada, así que no esperes encontrar una ruina tranquila para ti solo. Lo más práctico es llegar justo a la hora de apertura para evitar los autobuses turísticos.
 
 La entrada suele tener un coste modesto, fijado por el gobierno; lleva efectivo en billetes pequeños, ya que los datáfonos no siempre funcionan en la puerta. No existe realmente un sistema de "reserva"; se accede solo presentándose en el lugar, así que llegar fuera de las horas pico del mediodía ayuda más que intentar planificar con antelación. Combina la visita con un paseo posterior hasta la playa de Sinquerim, o continúa hacia el norte por la carretera costera hasta Candolim; la mayoría de los visitantes tratan el fuerte como una parada de una hora aproximadamente dentro de un día de playa más largo, en lugar de un destino en sí mismo.
 

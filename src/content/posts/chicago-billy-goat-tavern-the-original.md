@@ -74,7 +74,7 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings between 7am and 10am are the quietest window based on typical foot traffic. Weekends stay busy most of the day, with the heaviest crowds from noon to 10pm.
   - q: How do I get to the original Billy Goat Tavern?
-    a: It's on the lower level of North Michigan Avenue near the Wrigley Building and Michigan Avenue Bridge. Look for a stairwell marked for Lower Michigan Avenue. The Grand and Chicago CTA Red/Brown/Purple Line stops are each about a 10-12 minute walk.
+    a: It's on the lower level of North Michigan Avenue near the Wrigley Building and Michigan Avenue Bridge. Look for a stairwell marked for Lower Michigan Avenue. Grand on the CTA Red Line and Chicago on the Brown and Purple Lines are each about 10–12 minutes away on foot.
   - q: What should I order?
     a: The double cheeseburger ('cheezborger') with a side of chips and a soda is the classic order. There are no french fries on the menu, only chips.
   - q: How much does it cost and how do I pay?
@@ -83,9 +83,9 @@ faq:
     a: Most visits run 30-45 minutes. It's a stand-and-eat or quick-table counter, not a lingering sit-down meal, and it's a popular stop so tables turn over fast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-27'
 ---
-You find it almost by accident. Walking along North Michigan Avenue near the river, you spot a small, easy-to-miss stairwell sign pointing down into the lower level of the street, the famous "Lower Wacker" tier of Chicago's double-decked roads. Descend, and the light changes: fluorescent tubes instead of daylight, exposed pipes overhead, the low rumble of traffic passing on the level above. This is Billy Goat Tavern, the original location, tucked into Lower 430 North Michigan Avenue since the 1960s, and it looks like it hasn't redecorated since.
+You find it almost by accident. Walking along North Michigan Avenue near the river, you spot a small, easy-to-miss stairwell sign pointing down to Lower Michigan Avenue. Descend, and the light changes: fluorescent tubes instead of daylight, exposed pipes overhead, the low rumble of traffic passing on the level above. This is Billy Goat Tavern, the original location, tucked into Lower 430 North Michigan Avenue since the 1960s, and it looks like it hasn't redecorated since.
 
 ## Why go
 
@@ -107,7 +107,7 @@ Portions are modest and prices stay budget-friendly, in keeping with its reputat
 
 Billy Goat is open long hours (from 7am on weekdays (9am weekends) until midnight most nights, and until 1:30am Thursday through Saturday), so it works equally well as a breakfast burger stop or a late-night bite after a show. Typical foot-traffic shows the calmest window is weekday mornings between 7am and 10am, before the lunch office crowd and tour groups arrive.
 
-Weekends stay busy nearly all day, with the heaviest crush from noon to 2pm, worth avoiding if you want to actually get a seat rather than eat standing at the counter. If you can only come on a weekend, aim for the morning hours before 11am.
+Weekends stay busy nearly all day, with the heaviest crush from noon to 10pm, worth avoiding if you want to actually get a seat rather than eat standing at the counter. If you can only come on a weekend, aim for the morning hours before 11am.
 
 ## How to visit like a local
 

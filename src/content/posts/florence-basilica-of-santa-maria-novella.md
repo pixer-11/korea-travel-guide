@@ -1,6 +1,6 @@
 ---
 title: 'Basilica of Santa Maria Novella: Florence Travel Guide'
-description: The Basilica of Santa Maria Novella sits on its own piazza in Florence, a short walk from Santa Maria Novella train station, and is best visited right at opening on a weekday, between 9am and 10am, before tour groups arrive. 4.7★ (33,115 reviews). What visitors say, hours, and tips.
+description: The Basilica of Santa Maria Novella sits on its own piazza in Florence, a short walk from Santa Maria Novella train station, and is best visited between 9am and 10am Monday to Thursday, before tour groups arrive. 4.7★ (33,115 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Florence
 category: attraction
@@ -56,43 +56,21 @@ place:
 tags:
   - florence
   - historic site
-quickAnswer: >-
-  The Basilica of Santa Maria Novella sits on its own piazza in Florence, a
-  short walk from Santa Maria Novella train station, and is best visited right
-  at opening on a weekday, between 9am and 10am, before tour groups arrive.
-  Entry is ticketed and covers the church, cloisters and museum; note the
-  shorter Friday (11am–5:30pm) and Sunday (1pm–5pm) hours. Budget 45–60 minutes
-  for the frescoes alone, longer if you add the Green Cloister and Spanish
-  Chapel.
+quickAnswer: The Basilica of Santa Maria Novella sits on its own piazza in Florence, a short walk from Santa Maria Novella train station, and is best visited between 9am and 10am Monday to Thursday, before tour groups arrive. Entry is ticketed and covers the church, cloisters and museum; note the shorter Friday (11am–5:30pm) and Sunday (1pm–5pm) hours. Budget 45–60 minutes for the frescoes alone, longer if you add the Green Cloister and Spanish Chapel.
 faq:
   - q: How do I get to the Basilica of Santa Maria Novella?
-    a: >-
-      It's on Piazza di Santa Maria Novella, a two-minute walk from Firenze
-      Santa Maria Novella train station, and easily reached on foot from the
-      Duomo or the Uffizi in about 10-15 minutes.
+    a: It's on Piazza di Santa Maria Novella, a two-minute walk from Firenze Santa Maria Novella train station, and easily reached on foot from the Duomo or the Uffizi in about 10-15 minutes.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekdays between 9am and 10am, right after opening, is the calmest window.
-      Weekends stay busy from 11am until closing, so avoid midday Saturday if
-      you can.
+    a: The calmest window is between 9am and 10am Monday to Thursday, right after opening, except on religious holidays. Saturdays stay busy from 11am until closing and Sundays for the whole opening time, so avoid midday Saturday if you can.
   - q: How long should I spend inside?
-    a: >-
-      Plan on 45-60 minutes for the nave and main frescoes, or up to 90 minutes
-      if you also visit the Green Cloister, Spanish Chapel and museum, which are
-      covered by the same ticket.
+    a: Plan on 45-60 minutes for the nave and main frescoes, or up to 90 minutes if you also visit the Green Cloister, Spanish Chapel and museum, which are covered by the same ticket.
   - q: Are the opening hours the same every day?
-    a: >-
-      No. Monday to Thursday it's open 9am-5:30pm, Friday it opens later at
-      11am-5:30pm, Saturday runs 9am-5pm, and Sunday it's open afternoon only,
-      1pm-5pm.
+    a: No. Monday to Thursday it's open from 9am to 5:30pm, Friday from 11am to 5:30pm, Saturday from 9am to 5pm and Sunday from 1pm to 5pm. Religious holidays follow Sunday hours and their eves normally follow Saturday hours. Good Friday and Holy Saturday are reserved for prayer, with no tourist visits. Last admission is one hour before closing.
   - q: What's nearby if I have extra time?
-    a: >-
-      The Officina Profumo-Farmaceutica di Santa Maria Novella, a historic
-      pharmacy and perfumery, is just around the corner, and the Mercato
-      Centrale food hall is a short walk northeast.
+    a: The Officina Profumo-Farmaceutica di Santa Maria Novella, a historic pharmacy and perfumery, is just around the corner, and the Mercato Centrale food hall is a short walk northeast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-27'
 ---
 
 Most visitors arrive at this piazza already tired, dragging suitcases from the train station two minutes away, and almost walk past the church without looking up. That would be a mistake: the marble facade in front of you is one of the clearest lessons in Renaissance geometry in the city, and the paintings inside rival anything in the Uffizi.
@@ -120,11 +98,13 @@ A single ticket covers the basilica, the cloisters, the chapterhouse and the sma
 - **Saturday:** 9am–5pm
 - **Sunday:** afternoon only, 1pm–5pm, reflecting Mass schedules
 
-The quietest window is 9am to 10am on weekdays, right at opening, before coach groups and school tours fill the nave. Weekends get busy from 11am through to closing, so if you're only free on a Saturday, come in the first hour or plan around the afternoon crowds.
+Religious holidays follow Sunday hours, and the day before normally follows Saturday hours. Good Friday and Holy Saturday are kept for prayer, with no tourist visits. Last admission is one hour before closing.
+
+The quietest window is 9am to 10am Monday to Thursday, right at opening, before coach groups and school tours fill the nave. Saturdays get busy from 11am through to closing and Sundays for the whole afternoon, so if you're only free on a Saturday, come in the first hour or plan around the afternoon crowds.
 
 ## Reading the Tornabuoni Chapel without a guide
 
-Ghirlandaio's frescoes reward five extra minutes of looking rather than a quick photo and move on. Each scene nominally depicts a biblical event but is staged like a contemporary Florentine street or interior, full of portraits of the Tornabuoni family who commissioned the work.
+Spend five extra minutes looking at Ghirlandaio's frescoes rather than taking a quick photo and moving on. Each scene nominally depicts a biblical event but is staged like a contemporary Florentine street or interior, full of portraits of the Tornabuoni family who commissioned the work.
 
 Look for the same faces recurring across different scenes: Ghirlandaio reused his patrons as models throughout the cycle. It's a rare, direct look at how a 15th-century Florentine banking family wanted to be remembered, dressed in their own fashions inside biblical settings.
 

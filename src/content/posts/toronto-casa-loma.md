@@ -64,9 +64,10 @@ faq:
   - q: Are the Casa Loma gardens open all year?
     a: No. The gardens are only open in season, so they can be closed even when the castle is open. Check the official website before you go if the gardens are a priority.
   - q: What are Casa Loma's opening hours?
-    a: It opens daily from 9:30am to 5pm. Hours change through the year and around holidays and events, so check the official site for this month's schedule.
+    a: It opens daily from 9:30am to 5pm, with last admission at 4:30pm. Hours change through the year and around holidays and events, so check the official site for this month's schedule.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 Toronto has very few hills, and on one of them a financier built himself a castle. Casa Loma sits on the ridge above the Annex. From its towers you can see the whole downtown grid running down to the lake. It went up between 1911 and 1914 for Sir Henry Pellatt. He kept it for barely a decade before money trouble forced him out.
@@ -100,7 +101,7 @@ Upstairs are the suites of Sir Henry and Lady Pellatt. They show how the family 
 
 These are the two parts people talk about afterwards, and both are easy to miss if you hurry.
 
-- **The towers:** Narrow staircases lead up to the Norman and Scottish towers. The last stretch is tight and steep. Your reward is an open view south over the city with the CN Tower in the middle.
+- **The towers:** Narrow staircases lead up to the Norman and Scottish towers. The Scottish Tower closes earlier than the house, at 3pm from Wednesday to Friday and 1pm at weekends, so climb that one first. The last stretch is tight and steep. Your reward is an open view south over the city with the CN Tower in the middle.
 - **The tunnel:** A passage of about 800 feet runs from the basement, under the street, to the **stables**. Pellatt's horses had stalls of polished mahogany and floors of tile, which tells you a lot about the man.
 - **The potting shed and carriage room:** These are at the stable end, so leave yourself time to walk back
 
@@ -118,7 +119,7 @@ The rooms are grand, but the corridors and tower stairs aren't, and that decides
 
 - **Book ahead:** Buy tickets on the official Casa Loma website, where the current prices are posted. That saves you queueing at the desk.
 - **Go top-down:** Head up to the towers first while the stairs are clear, then work your way down to the tunnel and stables.
-- **Watch the clock:** Opening hours are 9:30am to 5pm every day, but they change through the year and around holidays and private events. The official site has this month's times.
+- **Watch the clock:** Regular opening hours are from 9:30am to 5pm every day, with last admission at 4:30pm, but hours change through the year and around holidays and private events. The official site has this month's times.
 - **Allow time:** Give yourself 2 to 3 hours. If you arrive late in the afternoon, you'll rush the stables, which are at the far end.
 
 ## Pairing It With the Neighbourhood

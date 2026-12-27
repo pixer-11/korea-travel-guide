@@ -1204,6 +1204,9 @@ jobs:
         run: |
           [ -z "$TELEGRAM_BOT_TOKEN" ] && exit 0
           MSG=$(node scripts/audit-hero-titles.mjs 2>&1 | grep -E '^(vantage|unusable)' | node scripts/tg-clip.mjs 10 || true)
+          # The step above may have settled what this one asks again: a warning without a
+          # single line under it went out on 2026-12-27.
+          [ -z "$MSG" ] && exit 0
           # The tool says on each line what happens to the photo next.
           TXT=$(printf '⚠️ 대표사진의 파일 이름이 그 장소 사진이 아니라고 말합니다\n%s' "$MSG")
           curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \

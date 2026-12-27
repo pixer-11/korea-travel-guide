@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-delhi-lodhi-garden
-srcHash: 'dcd5c96353a9'
+srcHash: 'eb9a5bc57191'
 title: 'Jardín Lodhi: guía de viaje de Nueva Delhi (4.6★)'
-description: 'En pleno centro de Delhi, el Jardín Lodhi ocupa 36 hectáreas salpicadas de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Conviene ir nada más abrir (5am–8am), antes de que lleguen el calor y la gente. 4.6★ (59,138 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Delhi, el Jardín Lodhi ocupa 36 hectáreas salpicadas de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Lo ideal es llegar nada más abrir (5am–8am), antes de que aprieten el calor y las multitudes. Abre todos los días de 5am a 8pm y la entrada es gratuita. Entre semana, la franja más tranquila va de 7am a 10am. Los fines de semana se llena enseguida a partir de la 1pm, así que merece la pena organizarse para madrugar.
+description: 'En pleno centro de Delhi, el Jardín Lodhi ocupa 36 hectáreas salpicadas de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Conviene ir nada más abrir, antes de que lleguen el calor y la gente. 4.6★ (59,138 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En pleno centro de Delhi, el Jardín Lodhi ocupa 36 hectáreas salpicadas de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Lo ideal es llegar nada más abrir, antes de que aprieten el calor y las multitudes. La entrada es gratuita y el jardín abre todos los días de 5am a 8pm de abril a septiembre y de 6am a 8pm de octubre a marzo. Entre semana, la franja más tranquila va de 7am a 10am. Los fines de semana se llena enseguida a partir de la 1pm, así que merece la pena organizarse para madrugar.
 faq:
   - q: ¿Hay que pagar entrada para visitar el Jardín Lodhi?
     a: No. La entrada es gratuita y libre para todo el mundo durante el horario del parque.
   - q: ¿Cuál es el horario del Jardín Lodhi?
-    a: Abre todos los días de 5:00 AM a 8:00 PM. El horario es el mismo entre semana y los fines de semana.
+    a: Abre todos los días de 5:00 AM a 8:00 PM de abril a septiembre y de 6:00 AM a 8:00 PM de octubre a marzo. El horario es el mismo entre semana y los fines de semana.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Entre semana, la franja más tranquila es de 7am a 10am. Los fines de semana la calma dura menos, solo de 7am a 8am, y a partir de ahí la afluencia no deja de crecer a lo largo de la tarde.
   - q: ¿Cómo se llega al Jardín Lodhi en metro?
@@ -44,7 +44,7 @@ Otra alternativa es la estación de metro de Khan Market, también próxima a la
 
 ## Cuándo ir
 
-El jardín abre todos los días de la semana de 5am a 8pm, y los fines de semana no tienen un horario distinto. A primera hora se está realmente mejor que en ningún otro momento, y no solo por la luz.
+El jardín abre a las 5am de abril a septiembre y a las 6am de octubre a marzo. Cierra todos los días a las 8pm y el horario no cambia los fines de semana. A primera hora se está realmente mejor que en ningún otro momento, y no solo por la luz.
 
 Entre semana, la menor afluencia se da entre las 7am y las 10am. Los fines de semana hay que afinar todavía más, porque la calma se reduce a la franja de 7am-8am. A partir de ahí la gente va llegando sin parar, y la mayor aglomeración va de la 1pm hasta el cierre.
 

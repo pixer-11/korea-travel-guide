@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: khiva-nurullaboy-palace
-srcHash: '389754b3f4b8'
+srcHash: 'a07650b39a1a'
 title: 'Palacio de Nurullaboy: Guía de Viaje de Jiva (4,3★)'
-description: 'El Palacio de Nurullaboy se encuentra justo a las afueras del casco antiguo amurallado de Jiva, Itchan Kala, a poca distancia al norte de la puerta Palvan Darvoza. 4,3★ (340 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Palacio de Nurullaboy se encuentra justo a las afueras del casco antiguo amurallado de Jiva, Itchan Kala, a poca distancia al norte de la puerta Palvan Darvoza. Abre todos los días de 9:00 a 18:00 y permanece tranquilo incluso los fines de semana, por lo que rara vez hay cola en la taquilla. Reserve entre 45 minutos y una hora para la visita y combínela con un paseo de regreso a Itchan Kala, ya que la mayoría de los grupos turísticos se saltan por completo este palacio.
+description: 'El Palacio de Nurullaboy se encuentra justo a las afueras del casco antiguo amurallado de Jiva, Itchan Kala, a un corto paseo hacia el norte desde la puerta oeste, Ota Darvoza. 4,3★ (340 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: El Palacio de Nurullaboy se encuentra justo a las afueras del casco antiguo amurallado de Jiva, Itchan Kala, a un corto paseo hacia el norte desde la puerta oeste, Ota Darvoza. Abre todos los días de 9:00 a 18:00 y permanece tranquilo incluso los fines de semana, por lo que rara vez hay cola en la taquilla. Reserve entre 45 minutos y una hora para la visita y combínela con un paseo de regreso a Itchan Kala, ya que la mayoría de los grupos turísticos se saltan por completo este palacio.
 faq:
   - q: ¿Dónde está exactamente el Palacio de Nurullaboy en Jiva?
-    a: Se encuentra justo fuera del casco antiguo amurallado, Itchan Kala, al norte de la puerta Palvan Darvoza, a unos 10-15 minutos a pie desde el interior de las murallas.
+    a: Se encuentra justo fuera del casco antiguo amurallado, Itchan Kala, al norte de la puerta oeste, Ota Darvoza, a unos 10-15 minutos a pie desde el interior de las murallas.
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días, incluidos los fines de semana, de 9:00 a 18:00, sin cierre a mediodía.
   - q: ¿Cuándo hay menos afluencia para visitarlo?
@@ -18,13 +18,13 @@ faq:
     a: Sí, el Palacio de Nurullaboy tiene su propia taquilla y no está incluido en el pase general de monumentos de Itchan Kala, así que lleve efectivo.
 ---
 
-La mayoría de los visitantes de Jiva nunca sale de la ciudad amurallada, por lo que el Palacio de Nurullaboy suele estar medio vacío incluso los fines de semana. Ese es precisamente su atractivo principal: una residencia de kan de finales del siglo XIX con techos de estuco de estilo europeo y salones con espejos, y casi nadie más recorriendo las habitaciones junto a usted.
+La mayoría de los visitantes de Jiva nunca sale de la ciudad amurallada, por lo que el Palacio de Nurullaboy suele estar medio vacío incluso los fines de semana. Ese es precisamente su atractivo principal: una residencia de kan de principios del siglo XX con techos de estuco de estilo europeo y salones con espejos, y casi nadie más recorriendo las habitaciones junto a usted.
 
 El palacio se construyó a principios del siglo XX para Asfandiyar Kan, hijo de Muhammad Rahim Kan II, en una época en que los gobernantes de Jiva tomaban prestadas ideas decorativas de visitantes rusos y europeos. Eso se nota de inmediato. Las salas de recepción tienen techos de yeso pintado, arañas de luces y muebles importados que resultan casi fuera de lugar junto a los pilares de madera tallada y las fachadas de azulejos azules que acaba de ver dentro de Itchan Kala.
 
 ## Cómo llegar, ya que queda fuera de las murallas antiguas
 
-El Palacio de Nurullaboy se alza fuera de las fortificaciones de Itchan Kala, al norte de la puerta Palvan Darvoza, en las coordenadas marcadas como 99J4+P9C en Jiva. Se llega caminando en unos 10 a 15 minutos desde la entrada norte del casco antiguo, pasando junto a casas bajas de adobe y un par de puestos de té.
+El Palacio de Nurullaboy se alza fuera de las fortificaciones de Itchan Kala, a unos 500 metros al norte de la puerta oeste, Ota Darvoza, en las coordenadas marcadas como 99J4+P9C en Jiva. Desde la puerta se llega fácilmente a pie, pasando junto a casas bajas de adobe y un par de puestos de té.
 
 En Jiva prácticamente no existe metro ni red de autobuses. La mayoría de la gente llega a pie desde su alojamiento, o en taxi si viene directamente desde la estación de tren o el aeropuerto el mismo día de su llegada.
 
@@ -56,6 +56,6 @@ Las entradas se compran en una pequeña taquilla junto al acceso, en efectivo, y
 
 ## Cómo combinarlo con el resto de Jiva
 
-El Palacio de Nurullaboy funciona mejor como remate de un día dentro de Itchan Kala que como destino independiente. Salga por la puerta Palvan Darvoza, visite el palacio y luego vuelva sobre sus pasos para almorzar cerca de las casas de té del casco antiguo.
+El Palacio de Nurullaboy funciona mejor como remate de un día dentro de Itchan Kala que como destino independiente. Salga a pie por la puerta oeste, Ota Darvoza, visite el palacio y luego regrese al casco antiguo para almorzar cerca de las casas de té.
 
-Dado que pasa bastante desapercibido frente a los sitios más destacados de Jiva, es una parada razonable incluso si anda escaso de tiempo, ya que no perderá media hora haciendo cola. Los visitantes que solo disponen de un día en Jiva a menudo se lo saltan por esa misma razón, y precisamente por eso sigue estando tan poco concurrido.
+Dado que pasa bastante desapercibido frente a los sitios más destacados de Jiva, es una parada razonable incluso si anda escaso de tiempo, ya que no perderá media hora haciendo cola. Los visitantes que solo disponen de un día en Jiva a menudo se lo saltan, lo que explica en parte por qué sigue estando tan poco concurrido.

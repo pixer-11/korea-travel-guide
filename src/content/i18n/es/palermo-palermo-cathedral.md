@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: palermo-palermo-cathedral
-srcHash: '24086a19c4fe'
+srcHash: '41b3befaf0e8'
 title: 'Catedral de Palermo: Guía de viaje (4.7★)'
-description: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a diario de 7:00 a 19:00. 4.7★ (52,601 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a diario de 7:00 a 19:00. Conviene ir justo a la apertura —entre semana de 7 a 9h o los fines de semana de 7 a 10h son los horarios más tranquilos—, ya que las multitudes aumentan rápido entre las 11:00 y las 17:00, especialmente los fines de semana. La nave es de entrada gratuita; las tumbas reales, el tesoro, la cripta y las terrazas de la azotea tienen cada una una pequeña tarifa aparte.
+description: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a las 7:00, salvo los domingos, cuando abre a las 8:00, y cierra a las 19:00. 4.7★ (52,601 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: La Catedral de Palermo, en Via Vittorio Emanuele, en pleno centro histórico, abre a las 7:00, salvo los domingos, cuando abre a las 8:00, y cierra a las 19:00. Ve justo a la apertura, ya que la afluencia aumenta rápidamente entre las 11:00 y las 17:00, especialmente los fines de semana. Las horas más tranquilas son de 7:00 a 9:00 entre semana y antes de las 10:00 los fines de semana. La entrada a la nave es gratuita. Para visitar las tumbas reales, el tesoro, la cripta y las terrazas de la azotea necesitas entrada, y hay una entrada combinada que incluye la azotea, el tesoro y la cripta.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: La Catedral de Palermo abre a diario de 7:00 a 19:00, sin cierre a mediodía.
+    a: La catedral abre a las 7:00 de lunes a sábado y a las 8:00 los domingos, y cierra a las 19:00. La azotea, el tesoro y la cripta abren más tarde, a las 9:30, o a las 10:00 los domingos. Si vas a visitarla un domingo, consulta antes la web oficial, ya que la iglesia a veces cierra a primera hora de la tarde.
   - q: ¿Cuándo es el momento más tranquilo para visitarla?
-    a: Entre semana de 7 a 9h, o los fines de semana de 7 a 10h, son los horarios más tranquilos. Intenta evitar el tramo de 11:00 a 17:00 los fines de semana, cuando hay más afluencia.
+    a: Los horarios más tranquilos son de 7:00 a 9:00 entre semana, de 7:00 a 10:00 los sábados y de 8:00 a 10:00 los domingos. Intenta evitar el tramo de 11:00 a 17:00 los fines de semana, cuando hay más afluencia.
   - q: ¿La entrada es gratuita?
-    a: Entrar a la nave principal es gratis. Las tumbas reales, el tesoro, la cripta y las terrazas de la azotea requieren cada una una entrada aparte y económica que se compra en la puerta.
+    a: Entrar a la nave principal es gratis. Para visitar las tumbas reales, el tesoro, la cripta y las terrazas de la azotea necesitas entrada. Hay una entrada combinada que incluye la azotea, la cripta, los ábsides y el tesoro.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Calcula entre 45 minutos y una hora si visitas la nave más una o dos secciones de pago; suma tiempo extra si subes a las terrazas de la azotea.
   - q: ¿Cómo llego hasta allí?
@@ -32,29 +32,29 @@ Si vienes en autobús, varias líneas municipales de AMAT paran a un par de cuad
 
 ## Qué ver en el interior
 
-La nave en sí es gratuita y está abierta a todos los visitantes durante el horario de apertura. Una vez dentro, conviene reservar algo más de tiempo y presupuesto para las pequeñas tarifas aparte de las secciones que hacen especial a esta catedral.
+La nave en sí es gratuita y está abierta a todos los visitantes durante el horario de apertura. Una vez dentro, reserva algo más de tiempo para visitar las secciones de pago que hacen especial a esta catedral.
 
 - **Tumbas reales**: sarcófagos de Roger II, Federico II y otros gobernantes normandos y Hohenstaufen
 - **Tesoro**: la corona del siglo XIII de Constanza de Aragón, incrustada de joyas, y otras insignias reales
 - **Cripta**: piedra más antigua bajo la iglesia principal, incluidas tumbas de arzobispos
 - **Terrazas de la azotea**: se sube por escaleras estrechas para ver las cúpulas de cerca y disfrutar de una vista amplia sobre los tejados de Palermo hasta el mar
 
-Cada sección suele tener su propio boleto de precio modesto, a veces vendido como pase combinado en la entrada. Confirma los precios actuales en el lugar, ya que pueden variar.
+Hay una entrada combinada que incluye las terrazas de la azotea, la cripta, los ábsides y el tesoro. Los visitantes de 11 a 17 años deben ir acompañados de un adulto en la azotea.
 
 ## Cuándo ir
 
-La catedral abre todos los días de 7:00 a 19:00, sin cierre a mediodía que haya que planificar. Ese horario continuo hace que sea fácil incluirla en un paseo matutino o vespertino por el casco antiguo.
+La catedral abre a las 7:00 de lunes a sábado y a las 8:00 los domingos, y cierra a las 19:00. Las zonas de pago abren de 9:30 a 17:00 de lunes a jueves, de 9:30 a 18:00 los viernes y sábados y de 10:00 a 18:00 los domingos. La última subida a la azotea es 35 minutos antes del cierre.
 
-Las multitudes aumentan de forma constante a lo largo del día. El tramo más tranquilo es de 7 a 9h entre semana y de 7 a 10h los fines de semana, antes de que lleguen los grupos turísticos. Intenta evitar el horario de 11:00 a 17:00 los fines de semana, cuando tanto la plaza exterior como las zonas de pago del interior se llenan rápidamente.
+Las multitudes aumentan de forma constante a lo largo del día. Las horas más tranquilas son de 7:00 a 9:00 entre semana, de 7:00 a 10:00 los sábados y de 8:00 a 10:00 los domingos, antes de que lleguen los grupos turísticos. Intenta evitar el horario de 11:00 a 17:00 los fines de semana, cuando tanto la plaza exterior como las zonas de pago del interior se llenan rápidamente.
 
 Ir temprano por la mañana también significa mejor luz a través de las ventanas sobre el mármol de las tumbas, y la oportunidad de escuchar tus propios pasos sobre el suelo de piedra antes de que lleguen las multitudes.
 
 ## Cómo visitarla como un local
 
-Esta es una de las iglesias más visitadas de Sicilia, no un rincón tranquilo, así que elegir bien el horario hace más que cualquier otro consejo. Llega a la apertura, a las 7:00, o justo después si puedes: es el mismo edificio, pero sin colas.
+Esta es una de las iglesias más visitadas de Sicilia, no un rincón tranquilo, así que elegir bien el horario hace más que cualquier otro consejo. Si puedes, llega a la hora de apertura o justo después, a las 7:00 o a las 8:00 los domingos. Verás el mismo edificio sin hacer cola, aunque la azotea y el tesoro abren más tarde.
 
 - Viste con recato: se espera que hombros y rodillas estén cubiertos, como en cualquier iglesia siciliana en activo
-- Compra las entradas para las tumbas, el tesoro o la azotea en el mostrador de la entrada en lugar de online: no existe un sistema de reserva anticipada muy utilizado
+- Compra las entradas para el tesoro o la azotea en la taquilla de la catedral o en su tienda oficial en línea y comprueba antes que la azotea esté abierta, ya que hay obras de restauración
 - En las taquillas suelen aceptarse tanto tarjeta como efectivo
 - Mantén la voz baja cerca del altar y las tumbas; aquí todavía se celebran misas y oficios, y las visitas se pausan durante ellos
 - Evita los puestos de souvenirs justo a la puerta y camina una cuadra más por Via Vittorio Emanuele para encontrar cafés con mejor relación calidad-precio

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: segovia-palacio-real-de-la-granja-garden
-srcHash: '7b5354ebe569'
+srcHash: 'f4757b622409'
 title: 'Jardín del Palacio Real de La Granja: Guía de viaje de Segovia'
-description: 'El Jardín del Palacio Real de La Granja se encuentra en el Real Sitio de San Ildefonso, a unos 11 km al sureste de la ciudad de Segovia, y abre todos los días de 10:00 a 20:00. 4,6★ (2.013 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín del Palacio Real de La Granja se encuentra en el Real Sitio de San Ildefonso, a unos 11 km al sureste de la ciudad de Segovia, y abre todos los días de 10:00 a 20:00. Conviene ir por los espectáculos de fuentes, que suelen celebrarse ciertas tardes de verano, y hay que reservar entre dos y tres horas para recorrer los parterres y las arboledas. Es un lugar muy conocido y concurrido los días de espectáculo, así que si se quieren los caminos tranquilos conviene llegar a la apertura.
+description: 'El Jardín del Palacio Real de La Granja se encuentra en el Real Sitio de San Ildefonso, a unos 11 km al sureste de la ciudad de Segovia, y abre todos los días a partir de las 10:00. 4,6★ (2.013 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín del Palacio Real de La Granja se encuentra en el Real Sitio de San Ildefonso, a unos 11 km al sureste de la ciudad de Segovia, y abre todos los días a partir de las 10:00. Conviene ir por los espectáculos de fuentes, que suelen celebrarse ciertas tardes de verano, y hay que reservar entre dos y tres horas para recorrer los parterres y las arboledas. Es un lugar muy conocido y concurrido los días de espectáculo, así que si se quieren los caminos tranquilos conviene llegar a la apertura.
 faq:
   - q: ¿Cómo se llega al Jardín del Palacio Real de La Granja desde Segovia?
     a: Está a unos 11 km al sureste de la ciudad de Segovia, a unos 20 minutos en coche por la CL-601, aunque también se puede tomar un autobús local que llega hasta San Ildefonso.
   - q: ¿Las fuentes funcionan todos los días?
     a: No. Las 26 fuentes solo funcionan según un calendario limitado de espectáculos, normalmente vinculado a fechas concretas y fines de semana de verano, así que conviene consultar el horario oficial antes de ir si ese es el motivo principal de la visita.
   - q: ¿Cuál es el horario de apertura?
-    a: El jardín abre todos los días de 10:00 a 20:00 durante todo el año; conviene confirmar que no haya cambiado por temporada antes del viaje.
+    a: El jardín abre todos los días a las 10:00. Cierra a las 18:00 de noviembre a febrero, a las 18:30 en marzo y octubre, a las 20:00 del 1 de abril al 15 de junio y en septiembre, y a las 21:00 del 16 de junio al 31 de agosto.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre dos y tres horas bastan para recorrer los parterres y las avenidas arboladas del jardín; conviene sumar una hora más si también se visita el interior del palacio.
   - q: ¿Hay mucha gente y cuál es el mejor momento para ir?
@@ -28,10 +28,10 @@ El trazado combina el jardín formal francés con el terreno español: parterres
 
 - Dirección: Pl. de España, S/N, 40100 Real Sitio de San Ildefonso, Segovia
 - Desde la ciudad de Segovia, el trayecto es de unos 20 minutos en coche o en autobús local por la CL-601
-- Abre todos los días, de 10:00 a 20:00, durante todo el año
-- El jardín y el palacio tienen entradas separadas; la entrada solo al jardín es la opción más económica y merece la pena incluso si se decide no visitar el interior del palacio
+- Abre todos los días a partir de las 10:00 y la hora de cierre varía entre las 18:00 en invierno y las 21:00 en pleno verano
+- Solo hace falta entrada para el jardín durante los espectáculos de las fuentes monumentales, y merece la pena visitarlo incluso si se decide no entrar en el palacio
 
-Antes de ir, conviene confirmar los precios vigentes y posibles cambios de horario según la temporada en la web oficial, ya que los sitios reales suelen ajustarlos periódicamente.
+Antes de ir, conviene consultar las fechas de los espectáculos de las fuentes para saber si hará falta una entrada para el jardín.
 
 ## Cómo organizar la visita en torno a las fuentes
 
@@ -43,7 +43,7 @@ Se trata de una parada muy conocida dentro del circuito de excursiones de un dí
 
 ## Cómo aprovechar al máximo una visita corta
 
-Conviene dosificar el esfuerzo: dado el desnivel entre el palacio y el bosque, lo más cansado es la subida de vuelta, no el descenso inicial.
+Conviene dosificar el esfuerzo en la subida desde el palacio hacia las avenidas arboladas del bosque.
 
 - Empezar por la fachada del palacio y bajar primero por los parterres formales
 - Dejar la Cascada Nueva y las avenidas boscosas de la parte alta para el final, cuando ya hay menos gente

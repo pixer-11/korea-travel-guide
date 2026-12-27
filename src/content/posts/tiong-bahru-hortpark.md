@@ -64,41 +64,21 @@ place:
 tags:
   - tiong bahru
   - park
-quickAnswer: >-
-  HortPark in Tiong Bahru is a free, 23-hectare gardening park just off
-  Alexandra Road, open daily from 6am to 11pm. It's best known for its themed
-  demonstration gardens, a gardening retail shop, and a European restaurant
-  tucked among the greenery. The quietest hours run 7am–11pm on both weekdays
-  and weekends, but weekend crowds build fast between 10am and 9pm, so an early
-  or late visit works best.
+quickAnswer: HortPark in Tiong Bahru is a free, 23-hectare gardening park just off Alexandra Road, open daily from 6am to 11pm. It's best known for its themed demonstration gardens, a gardening retail shop, and a European restaurant tucked among the greenery. Weekdays are quiet. On weekends the crowds build fast between 10am and 9pm, so an early or late visit works best.
 faq:
   - q: Is HortPark free to enter?
-    a: >-
-      Yes, walking through the themed gardens and grounds is free. You only pay
-      if you shop at the gardening retail store or eat at the on-site European
-      restaurant.
+    a: Yes, walking through the themed gardens and grounds is free. You only pay if you shop at the gardening retail store or eat at the on-site European restaurant.
   - q: What are HortPark's opening hours?
-    a: >-
-      It's open daily from 6am to 11pm, with no separate closing day, making it
-      easy to fit in early morning or evening visits.
+    a: It's open daily from 6am to 11pm, with no separate closing day, making it easy to fit in early morning or evening visits.
   - q: When is HortPark quietest?
-    a: >-
-      It stays calm from 7am to 11pm on both weekdays and weekends. The one
-      stretch to avoid is 10am–9pm on weekends, when it gets noticeably busier
-      with families and Southern Ridges walkers.
+    a: Between 7am and 8am or after 10pm, on any day of the week. The stretch to avoid is 10am–9pm on weekends, when it gets noticeably busier with families and Southern Ridges walkers.
   - q: How do I get to HortPark without a car?
-    a: >-
-      The nearest MRT stations are Redhill (East-West Line) and Telok Blangah
-      (Circle Line), each about a 15-20 minute walk away. A taxi or ride-hail
-      drop-off at Hyderabad Road is faster.
+    a: The nearest MRT stations are Redhill (East-West Line) and Telok Blangah (Circle Line), each about a 15-20 minute walk away. A taxi or ride-hail drop-off at Hyderabad Road is faster.
   - q: Can I combine HortPark with other attractions nearby?
-    a: >-
-      Yes, it sits at one end of the Southern Ridges trail, which connects to
-      Mount Faber, Telok Blangah Hill Park, and Kent Ridge Park, making it a
-      natural start or end point for a longer walk.
+    a: Yes, it sits at one end of the Southern Ridges trail, which connects to Mount Faber, Telok Blangah Hill Park, and Kent Ridge Park, making it a natural start or end point for a longer walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-27'
 ---
 HortPark sits on a sloped stretch of land off Hyderabad Road, wedged between the Alexandra Arch and the start of the Southern Ridges trail system. It doesn't look like a typical Singapore park from the entrance: no single sweeping lawn, but a series of themed garden "rooms" stepped down the hillside, each demonstrating a different landscaping style. That layout is deliberate. This is the National Parks Board's hub for home gardening ideas, and it's built to be walked slowly, plot by plot.
 
@@ -116,9 +96,9 @@ The park's restaurant offers a sit-down menu in a setting that's unusually elega
 
 ## Timing your visit around the crowds
 
-HortPark is open daily from 6am to 11pm, and unlike a lot of Singapore's parks, it stays genuinely calm across most of that window. Weekdays run quiet from 7am right through to closing at 11pm. The exception is the weekend stretch between 10am and 9pm, when day-trippers and families heading toward the Southern Ridges trails pass through in bigger numbers.
+HortPark is open daily from 6am to 11pm, and on weekdays it stays calm all day. The exception is the weekend stretch between 10am and 9pm, when day-trippers and families heading toward the Southern Ridges trails pass through in bigger numbers.
 
-If you want the plots largely to yourself, an early weekday morning or an evening visit after 9pm on a weekend both fit comfortably within the quiet window. Because HortPark isn't tucked away, it draws a steady, well-known crowd rather than being an under-the-radar find, so treat the busy midday weekend slot as one to route around rather than something you'll have to yourself.
+If you want the plots largely to yourself, both early weekday mornings and weekend evenings after 9pm fall comfortably within the quiet window. Because HortPark isn't tucked away, it draws a steady, well-known crowd rather than being an under-the-radar find, so treat the busy midday weekend slot as one to route around rather than something you'll have to yourself.
 
 ## Getting there and connecting onward
 

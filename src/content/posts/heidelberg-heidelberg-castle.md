@@ -1,6 +1,6 @@
 ---
 title: 'Heidelberg Castle: Travel Guide (4.7★)'
-description: Heidelberg Castle is a red sandstone ruin on the wooded slope above Heidelberg's Altstadt, open daily from 9am to 6pm. 4.7★ (66,001 reviews). What visitors say, hours, and tips.
+description: Heidelberg Castle is a red sandstone ruin on the wooded slope above Heidelberg's Altstadt, usually open 9am to 6pm. 4.7★ (66,001 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Heidelberg
 category: attraction
@@ -61,42 +61,21 @@ place:
 tags:
   - heidelberg
   - top attraction
-quickAnswer: >-
-  Heidelberg Castle is a red sandstone ruin on the wooded slope above
-  Heidelberg's Altstadt, open daily from 9am to 6pm. Go on a weekday, which
-  stays quiet from 9am to 6pm, or arrive at 9am on a weekend before the 11am–6pm
-  rush. Take the Bergbahn funicular from Kornmarkt, or walk up the steep Burgweg
-  in about 15–20 minutes.
+quickAnswer: Heidelberg Castle is a red sandstone ruin on the wooded slope above Heidelberg's Altstadt, usually open 9am to 6pm. Go on a weekday, when it's quiet from 9am to 5pm, or arrive at 9am on a weekend before the 11am–6pm rush. Take the Bergbahn funicular from Kornmarkt, or walk up the steep Burgweg in about 15–20 minutes. A replacement bus runs instead of the funicular from 4 October 2027 to 7 April 2028.
 faq:
   - q: When is the quietest time to visit Heidelberg Castle?
-    a: >-
-      On weekdays it stays quiet all day, from 9am to 6pm. On weekends only 9am
-      to 10am is calm, so try not to arrive after 11am on a Saturday or Sunday.
-      From 11am to 6pm is the busiest stretch.
+    a: On weekdays it stays quiet all day, so aim to arrive between 9am and 5pm. On weekends only 9am to 10am is calm, so try not to arrive after 11am on a Saturday or Sunday. From 11am to 6pm is the busiest stretch.
   - q: What are Heidelberg Castle's opening hours?
-    a: >-
-      It is open every day of the week from 9am to 6pm. Interior guided tours
-      run at set times within those hours, so ask at the ticket desk when you
-      arrive.
+    a: The courtyard, viewing terrace and barrel cellar normally open daily from 9am to 6pm. The ticket office closes at 5:15pm and last admission is at 5:30pm. Interior guided tours run at set times within those hours, so ask at the ticket desk when you arrive.
   - q: How do I get up to Heidelberg Castle?
-    a: >-
-      Take the Bergbahn funicular from its lower station next to Kornmarkt in
-      the Altstadt. You can also walk up the steep, cobbled Burgweg in about
-      15–20 minutes. From the main station, bus 33 runs to the Bergbahn and
-      Rathaus stops.
+    a: Take the Bergbahn funicular from its lower station next to Kornmarkt in the Altstadt. From 4 October 2027 to 7 April 2028 the whole line is closed for bridge repairs, and a replacement bus connects Kornmarkt, Schloss and Molkenkur. You can also walk up the steep, cobbled Burgweg in about 15–20 minutes. From the main station, bus 33 runs to the Bergbahn and Rathaus stops.
   - q: How long should I spend at the castle?
-    a: >-
-      Allow two to three hours for the courtyard, the Heidelberg Tun, the German
-      Pharmacy Museum and the Scheffel Terrace view. Add another hour if you
-      take the funicular on to the Königstuhl.
+    a: Allow two to three hours for the courtyard, the Heidelberg Tun, the German Pharmacy Museum and the Scheffel Terrace view. Add another hour if you take the funicular on to the Königstuhl, when it's running.
   - q: What else is nearby?
-    a: >-
-      The Old Bridge, the Church of the Holy Spirit and the Hauptstraße shopping
-      street are all a short walk below the castle. Across the Neckar, the
-      Philosophers' Walk looks straight back at the castle.
+    a: The Old Bridge, the Church of the Holy Spirit and the Hauptstraße shopping street are all a short walk below the castle. Across the Neckar, the Philosophers' Walk looks straight back at the castle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2026-12-27'
 ---
 
 ## A ruin that turns pink in the afternoon
@@ -119,7 +98,7 @@ Walking down is the easy half, so many visitors ride up and stroll back.
 
 You enter the castle courtyard through a cluster of buildings from different centuries. The Renaissance façade of the Ottheinrich Building is lined with carved statues. The Friedrich Building next to it has rows of Palatine rulers standing in niches. Much of the stonework is open to the sky, so you can see straight through window frames to the trees behind.
 
-Inside the Ottheinrich Building, the German Pharmacy Museum (Deutsches Apotheken-Museum) holds old apothecary rooms, jars and distilling equipment. It is small and easy to walk through, and it rewards a slow look.
+Inside the Ottheinrich Building, the German Pharmacy Museum (Deutsches Apotheken-Museum) holds old apothecary rooms, jars and distilling equipment. It is small and easy to walk through, and it rewards a slow look. The museum opens at 10am and closes at 6pm, or at 5:30pm from 7 January to 31 March, with last entry 20 minutes before.
 
 Downstairs is the Heidelberg Tun, the huge wine barrel the castle is known for. A wooden staircase takes you up onto its top. Opposite stands the figure of Perkeo, the court jester, who according to legend drank enormous amounts of the barrel's wine.
 
@@ -137,9 +116,9 @@ Plan on two to three hours for the courtyard, the barrel, the museum and the ter
 
 ## Beating the weekend crowd up the hill
 
-On weekends, timing matters more than anything else. Saturdays and Sundays are calm only from 9am to 10am. From 11am to 6pm the courtyard, the barrel staircase and the funicular queue fill up. Weekdays stay quiet from 9am to 6pm, so a Monday-to-Friday visit gives you room at any hour.
+On weekends, timing matters more than anything else. Saturdays and Sundays are calm only from 9am to 10am. From 11am to 6pm the courtyard, the barrel staircase and the funicular queue fill up. Weekdays stay quiet throughout the day, so a Monday-to-Friday arrival between 9am and 5pm gives you room to explore.
 
-The opening hours are the same every day, 9am to 6pm. On a weekend, be at Kornmarkt shortly before 9am. Ride up first, see the Tun and the courtyard while they are empty, and save the outdoor terraces for later, when the crowds are inside.
+The courtyard, viewing terrace and barrel cellar normally open daily from 9am to 6pm. The ticket office closes at 5:15pm and last admission is at 5:30pm. On 31 December the castle closes at 2pm, with last admission at 1:30pm, and on 1 January it opens at 11am. On a weekend, be at Kornmarkt shortly before 9am. Ride up first, see the Tun and the courtyard while they are empty, and save the outdoor terraces for later, when the crowds are inside.
 
 A few practical habits help:
 

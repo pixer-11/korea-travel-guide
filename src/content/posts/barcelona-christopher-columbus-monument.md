@@ -39,17 +39,10 @@ place:
 tags:
   - barcelona
   - historic site
-quickAnswer: >-
-  The Columbus Monument sits at the harbor end of La Rambla, where Barcelona's
-  most famous street meets the sea — a 60-metre cast-iron and stone column from
-  1888 with a statue of Christopher Columbus on top, one arm outstretched toward
-  the water. It's free to admire from the plaza, but if you want to ride the
-  tiny lift up to the viewing platform, go right at 8:30am when it opens, since
-  it's a very popular stop and the daily window closes at 2:30pm. Budget 20–30
-  minutes unless you queue for the lift, which can take longer.
+quickAnswer: The Columbus Monument sits at the harbor end of La Rambla, where Barcelona's most famous street meets the sea — a 60-metre cast-iron and stone column from 1888 with a statue of Christopher Columbus on top, one arm outstretched toward the water. It's free to admire from the plaza, but if you want to ride the tiny lift up to the viewing platform, go right at 8:30am when it opens, since it's a very popular stop and last admission is normally at 1:30pm. Budget 20–30 minutes unless you queue for the lift, which can take longer.
 faq:
   - q: What are the opening hours for the viewing platform?
-    a: 8:30 AM to 2:30 PM every day of the week, with no evening access. The plaza and monument exterior can be viewed at any time.
+    a: Normally 8:30am to 2:30pm every day, with last admission at 1:30pm and the last lift at 2pm. The viewpoint closes on 1 and 6 January, 11 September and 24 and 25 December, and it closes early around the Christmas holidays. The plaza and monument exterior can be viewed at any time.
   - q: How do I get there by metro?
     a: Take Line 3 (green) to Drassanes station. It's about a two-minute walk from the exit to Plaça Portal de la Pau, right at the harbor end of La Rambla.
   - q: How long should I plan to spend here?
@@ -60,7 +53,7 @@ faq:
     a: Port Vell marina and the Rambla de Mar footbridge to Maremagnum and the Barcelona Aquarium are steps away, and Golondrinas harbor-tour boats depart from the adjacent dock.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-27'
 ---
 ## Why it's here
 
@@ -78,11 +71,11 @@ The Golondrinas harbor-tour boats depart from docks right beside the monument, a
 
 Up close, the base rewards a slow circle on foot: bronze reliefs depict scenes from Columbus's voyages, and the four corners are guarded by seated lion figures that generations of visitors have posed astride for photos. Inside the column's base is a small lift that carries visitors up to a viewing platform just beneath the statue's feet. The payoff is a wide-angle look back up La Rambla on one side and out over the fishing boats and cruise-ship berths of Port Vell on the other.
 
-It's a short ride and a tight platform, not a long visit, but the vantage point is unlike anything else in this part of the city since almost nothing else nearby lets you look down on the harbor. Note that access to the lift and platform runs only within a limited daily opening window in the morning, so afternoon or evening plans to go up won't work, the plaza and statue itself remain visible and photographable at any hour, but the interior closes at 2:30pm sharp.
+It's a short ride and a tight platform, not a long visit, but the vantage point is unlike anything else in this part of the city since almost nothing else nearby lets you look down on the harbor. The plaza and statue can be seen and photographed at any hour, but the inside normally closes at 2:30pm, and the last visitors are let in at 1:30pm.
 
 ## When to go
 
-Given the hours end at 2:30pm daily, treat this as a morning stop. Arriving close to 8:30am, right at opening, is your best chance of getting the lift with little or no wait, since this is one of the most-visited monuments in the city and the plaza fills in steadily as the morning goes on, especially once cruise groups and Rambla foot traffic pick up after 10am.
+Given the early last admission, treat this as a morning stop. Arriving close to 8:30am, right at opening, is your best chance of getting the lift with little or no wait, since this is one of the most-visited monuments in the city and the plaza fills in steadily as the morning goes on, especially once cruise groups and Rambla foot traffic pick up after 10am.
 
 Midday in high summer also means direct sun with almost no shade in the plaza, so an early visit is more comfortable as well as quieter.
 

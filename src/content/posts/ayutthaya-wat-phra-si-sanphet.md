@@ -72,7 +72,7 @@ faq:
   - q: How much time should I budget for Wat Phra Si Sanphet?
     a: Plan on 45–60 minutes to walk the platform, view all three chedis from multiple angles, and read the site markers. Add extra time if you're combining it with the adjacent Wihan Phra Mongkhon Bophit.
   - q: When is the quietest time to visit?
-    a: The site is calmer throughout its 8am–6:30pm hours on both weekdays and weekends compared to the 10am–5pm weekend window, when day-trip crowds from Bangkok peak. Arriving near opening or after 5pm on weekends is your best bet for space to yourself.
+    a: Weekdays, most of all from 8am to 10am and after 5pm. On weekends the day-trip crowds from Bangkok peak between 10am and 5pm, so arrive near the 8am opening or after 5pm for space to yourself.
   - q: How do I get to Wat Phra Si Sanphet from Bangkok?
     a: Take a train or minivan to Ayutthaya (about 75–90 minutes), then a tuk-tuk or rented bicycle across to the historic island where the temple sits, a 15–20 minute ride from the town center near the train station.
   - q: What should I wear?
@@ -81,7 +81,7 @@ faq:
     a: Wihan Phra Mongkhon Bophit sits right next door with a large seated Buddha, and Wat Mahathat and Wat Ratchaburana are both a short bike or tuk-tuk ride away within Ayutthaya Historic Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-27'
 ---
 You see the three chedis before you see anything else. They rise in a line above the treetops as you approach from Naresuan Road, bell-shaped and the color of old terracotta, and it's only once you're through the gate and standing on the open field of the former palace grounds that you understand the scale of what's left. There's no roof, no walls to speak of, just brick platforms, headless Buddha images, and stubs of columns that once held up a royal residence.
 
@@ -89,7 +89,7 @@ That absence is the point. This was the spiritual center of the Ayutthaya Kingdo
 
 ## Why this place matters
 
-Wat Phra Si Sanphet sat inside the royal palace compound itself, which set it apart from every other temple in the city, with no monks ever living here, since it functioned purely as a royal chapel for the kings to make merit and hold state ceremony. The three chedis you're looking at were built to enshrine the ashes of three Ayutthaya kings, and the temple once held a 16-meter standing Buddha sheathed in gold, a detail worth knowing because it explains why Burmese forces stripped and melted the gold cladding off the statue when they sacked the city in 1767.
+Wat Phra Si Sanphet sat inside the royal palace compound itself, which set it apart from every other temple in the city. No monks lived here, as it served purely as a royal chapel where kings made merit and held state ceremonies. The three chedis you're looking at were built to enshrine the ashes of three Ayutthaya kings, and the temple once held a 16-meter standing Buddha sheathed in gold, a detail worth knowing because it explains why Burmese forces stripped and melted the gold cladding off the statue when they sacked the city in 1767.
 
 Walking the grounds today, past low brick foundations that once marked out halls and shrines, you're essentially tracing the footprint of a palace that no longer exists above knee height.
 
@@ -101,7 +101,7 @@ If you're touring by tuk-tuk for the day, this temple is usually stop one or two
 
 ## What you'll actually see
 
-Beyond the three chedis, look for the smaller votive stupas lining the base of the platform, several still holding fragments of stucco relief. Walk the perimeter rather than cutting straight through, the back side of the chedis, away from the main photo crowd, gives you a quieter angle and a sense of just how large the base platform is.
+Beyond the three chedis, look for the smaller votive stupas lining the base of the platform, several still holding fragments of stucco relief. Walk the perimeter rather than cutting straight through. The back of the chedis, away from the main photo crowd, gives you a quieter angle and a sense of just how large the base platform is.
 
 There's a viewing point near the front where the three towers line up almost symmetrically; it's the shot everyone takes, but it's popular for a reason. Give the whole site 45 minutes if you're moving quickly, an hour if you want to read the information boards and circle the far side.
 
@@ -113,6 +113,6 @@ Early morning also means softer light and cooler temperatures, which matters her
 
 ## How to visit like a local
 
-Buy your ticket at the entrance booth, and expect the line to move slowly when tour groups arrive in clusters. Dress matters: this remains a former royal and sacred site, so shoulders and knees should be covered, and there's no dedicated cover-up rental at the gate, so sort this out before you arrive. Wear shoes you can slip off easily, since some platforms request bare feet.
+Buy your ticket at the entrance booth, and expect the line to move slowly when tour groups arrive in clusters. Dress matters: this remains a former royal and sacred site, so shoulders and knees should be covered, and there's no dedicated cover-up rental at the gate, so sort this out before you arrive. Wear shoes you can slip off easily, as you may need to go barefoot on some platforms.
 
-The mistake most first-time visitors make is treating this as a five-minute photo stop and rushing to the next ruin, slow down, walk the full loop, and you'll notice brick details and Buddha fragments most people miss in the rush toward the three-chedi photo spot. Combine it with Wihan Phra Mongkhon Bophit immediately next door, home to a large seated Buddha, for a natural two-stop visit that takes under ninety minutes total.
+The mistake most first-time visitors make is treating this as a five-minute photo stop and rushing to the next ruin. Slow down, walk the full loop and you'll notice brick details and Buddha fragments most people miss in the rush toward the three-chedi photo spot. Combine it with Wihan Phra Mongkhon Bophit immediately next door, home to a large seated Buddha, for a natural two-stop visit that takes under ninety minutes total.

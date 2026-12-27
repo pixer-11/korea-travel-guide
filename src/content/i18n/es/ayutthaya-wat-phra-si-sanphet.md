@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ayutthaya-wat-phra-si-sanphet
-srcHash: '25dd65e14d6f'
+srcHash: '20ded680677f'
 title: 'Wat Phra Si Sanphet: Guía de viaje de Ayutthaya (4.7★)'
 description: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. 4.7★ (13.880 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. Dedíquele entre 45 y 60 minutos, y venga justo a la apertura o después de media tarde para evitar los autobuses de turistas; combínelo con el cercano Wihan Phra Mongkhon Bophit, justo al lado. Los fines de semana la afluencia es mayor entre las 10:00 y las 17:00, así que conviene evitar esa franja, aunque el recinto abre en realidad de 8:00 a 18:30 todos los días.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo debo reservar para visitar Wat Phra Si Sanphet?
     a: Calcule entre 45 y 60 minutos para recorrer la plataforma, contemplar los tres chedis desde distintos ángulos y leer los carteles informativos del sitio. Si piensa combinarlo con el cercano Wihan Phra Mongkhon Bophit, añada un poco más de tiempo.
   - q: ¿Cuál es el mejor momento para visitarlo sin aglomeraciones?
-    a: El recinto resulta más tranquilo durante todo su horario, de 8:00 a 18:30, tanto entre semana como los fines de semana, en comparación con la franja de 10:00 a 17:00 los fines de semana, cuando se concentran los visitantes que llegan de excursión desde Bangkok. Llegar cerca de la apertura o después de las 17:00 en fin de semana es la mejor opción para tener el lugar más para usted.
+    a: Entre semana, sobre todo de 8:00 a 10:00 y después de las 17:00. Los fines de semana, la mayor afluencia de excursionistas de Bangkok se concentra entre las 10:00 y las 17:00, así que llegue cerca de la hora de apertura, a las 8:00, o después de las 17:00 para disfrutar del recinto casi en solitario.
   - q: ¿Cómo se llega a Wat Phra Si Sanphet desde Bangkok?
     a: Tome un tren o una furgoneta hasta Ayutthaya (unos 75-90 minutos) y desde allí un tuk-tuk o una bicicleta alquilada para cruzar hasta la isla histórica donde se encuentra el templo, a 15-20 minutos en trayecto desde el centro de la ciudad, cerca de la estación de tren.
   - q: ¿Qué debo ponerme para la visita?

@@ -1,6 +1,6 @@
 ---
 title: 'Lingaraj Temple: Bhubaneswar Travel Guide (4.7★)'
-description: Lingaraj Temple in Old Town, Bhubaneswar is open daily from 6:30am to 7:30pm, and the calmest window to visit is 7am–8am, any day of the week. 4.7★ (45,531 reviews). What visitors say, hours, and tips.
+description: Lingaraj Temple in Old Town, Bhubaneswar opens early every morning, closes for a midday break and opens again until about 9pm. The calmest window to visit is 7am–8am, any day of the week. 4.7★ (45,531 reviews). What visitors say, hours, and tips.
 country: India
 region: Bhubaneswar
 category: attraction
@@ -25,24 +25,13 @@ gallery:
 place:
   id: ChIJB8j_yCanGToRzaJWlPhFKCE
   name: Lingaraj Temple
-  address: >-
-    Lingaraj Temple Rd, Lingaraj Nagar, Old Town, Bhubaneswar, Odisha 751002,
-    India
+  address: Lingaraj Temple Rd, Lingaraj Nagar, Old Town, Bhubaneswar, Odisha 751002, India
   rating: 4.7
   userRatingsTotal: 45531
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2389236536262959821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2389236536262959821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 20.238451899999998
   lng: 85.8337767
-  openingHours:
-    - 'Monday: 6:30 AM – 7:30 PM'
-    - 'Tuesday: 6:30 AM – 7:30 PM'
-    - 'Wednesday: 6:30 AM – 7:30 PM'
-    - 'Thursday: 6:30 AM – 7:30 PM'
-    - 'Friday: 6:30 AM – 7:30 PM'
-    - 'Saturday: 6:30 AM – 7:30 PM'
-    - 'Sunday: 6:30 AM – 7:30 PM'
   busyness:
     updated: 2026-09-11T00:00:00.000Z
     weekdayQuiet:
@@ -55,19 +44,15 @@ place:
       - 17
       - 18
     venueId: ven_45434b4668506c574a617a526f54476e6143795f6a38424a496843
+  hoursOmitted: The temple closes for a midday break, and official sources give different opening times.
 tags:
   - bhubaneswar
   - historic site
-quickAnswer: >-
-  Lingaraj Temple in Old Town, Bhubaneswar is open daily from 6:30am to 7:30pm,
-  and the calmest window to visit is 7am–8am, any day of the week. Avoid rolling
-  up between 5pm and 7pm on weekends, when the compound fills up fastest. Note
-  that the main sanctum is reserved for Hindus and Indic-faith visitors, but the
-  outer platform gives non-Hindus a full view of the 11th-century tower.
+quickAnswer: Lingaraj Temple in Old Town, Bhubaneswar opens early every morning, closes for a midday break and opens again until about 9pm. The calmest window to visit is 7am–8am, any day of the week. Avoid rolling up between 5pm and 7pm on weekends, when the compound fills up fastest. Only Hindus may enter the temple complex, but the outer platform gives everyone else a full view of the 11th-century tower.
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-27'
 ---
 
 Lingaraj Temple sits on a walled compound in Old Town, a part of Bhubaneswar that still feels like a separate settlement from the newer state capital built around it. The main tower, or deul, rises about 55 metres over the courtyard, carved from local sandstone and laterite blocks that have gone soft grey and green with a thousand years of monsoons.
@@ -80,13 +65,13 @@ The temple is dedicated to Harihara, a combined form of Shiva and Vishnu, which 
 
 The temple sits on Lingaraj Temple Rd in Old Town, a short auto-rickshaw ride from Bhubaneswar's main railway station or Kalinga Stadium area. There's no metro line here; taxis and autos are the normal way in, and most drivers know the temple by name.
 
-Opening hours run 6:30am to 7:30pm every day of the week, so there's no early or late exception to plan around. Give yourself 45 minutes to an hour inside if you want to walk the perimeter and take in the smaller shrines, closer to 20 minutes if you're just viewing the main tower from the platform.
+The temple opens early in the morning, closes from about 12:30pm to 3:30pm and then stays open until about 9pm, every day of the week. If you're going inside, allow 45 minutes to an hour to walk the perimeter and take in the smaller shrines. Closer to 20 minutes is enough if you're just viewing the main tower from the platform.
 
 ## The platform, and who can go where
 
-Non-Hindu visitors are not permitted inside the main sanctum, a rule that has held here for decades and is enforced by temple staff at the threshold. Instead, there's a raised viewing platform just outside the boundary wall, built specifically so visitors can see the tower and courtyard activity without entering.
+Only Hindus may enter the temple complex, a rule that has held here for decades and is enforced by temple staff. Instead, there's a raised viewing platform just outside the boundary wall, built specifically so visitors can see the tower and courtyard activity without entering.
 
-This isn't a workaround or a consolation prize, it's the accepted way most outside visitors experience the temple, and guides stationed near the platform will point out the assembly hall and sanctum roofline from there. Bring a zoom lens or binoculars if the carving detail is what you're after, since the platform sits at some distance from the tower itself.
+The platform is the accepted way most outside visitors experience the temple. Guides stationed nearby will point out the assembly hall and sanctum roofline from there. Bring a zoom lens or binoculars if the carving detail is what you're after, since the platform sits at some distance from the tower itself.
 
 ## Beating the weekend crush
 
@@ -101,12 +86,12 @@ Dress modestly: covered shoulders and knees for both men and women, nothing slee
 A few practical notes locals and repeat visitors follow:
 
 - Small denomination notes are useful for donations to individual shrine priests along the walk
-- Photography is generally restricted near the inner sanctum, though the platform view is usually fine to photograph
+- Photography is banned inside the temple, and mobile phones aren't allowed on the premises
 - Priests may offer to guide you around for a fee; agreeing to a price upfront avoids confusion later
 - The stone courtyard gets hot underfoot by mid-morning in dry season, so early visits are kinder on bare feet
 
 ## Beyond the main tower
 
-The compound holds dozens of subsidiary shrines packed into the courtyard, dedicated to various forms of Shiva, Parvati, and other deities, along with a sacred tank called Bindusagar just outside the temple walls. Many visitors walk the short distance to Bindusagar after Lingaraj, since local tradition holds that the tank's water carries a drop from every sacred body of water in India.
+The courtyard holds dozens of subsidiary shrines dedicated to various forms of Shiva, Parvati and other deities. The sacred tank called Bindusagar lies just outside the temple walls. Many visitors walk the short distance to Bindusagar after Lingaraj, since local tradition holds that the tank's water carries a drop from every sacred body of water in India.
 
 If you're building a half-day around Old Town's temple cluster, Mukteswar Temple and Rajarani Temple are both within easy reach and worth pairing with Lingaraj for a fuller sense of Kalinga-era stonework across different centuries.

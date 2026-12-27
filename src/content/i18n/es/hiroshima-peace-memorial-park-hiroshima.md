@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: hiroshima-peace-memorial-park-hiroshima
-srcHash: '8f98a696fbd4'
+srcHash: '7225b3ed8ef6'
 title: 'Parque Memorial de la Paz: Guía de viaje de Hiroshima'
 description: El Parque Memorial de la Paz se encuentra en un delta triangular en el centro de Hiroshima, a 15 minutos en tranvía desde la estación de Hiroshima.
-quickAnswer: El Parque Memorial de la Paz se encuentra en un delta triangular en el centro de Hiroshima, a 15 minutos en tranvía desde la estación de Hiroshima. Reserva entre 2 y 3 horas para recorrer los terrenos, ver la Cúpula de la Bomba Atómica al otro lado del río y visitar el Museo Memorial de la Paz; ve a primera hora de la mañana o a última de la tarde para evitar las aglomeraciones de grupos turísticos y el calor del verano. La entrada al parque en sí es gratuita y está abierto todo el año.
+quickAnswer: El Parque Memorial de la Paz se encuentra en un delta triangular en el centro de Hiroshima, a 15 minutos en tranvía desde la estación de Hiroshima. Reserva entre 2 y 3 horas para recorrer los terrenos, ver la Cúpula de la Bomba Atómica al otro lado del río y visitar el Museo Memorial de la Paz. Ve a primera hora de la mañana o a última de la tarde para evitar las aglomeraciones de grupos turísticos y el calor del verano. Durante la primera hora de apertura y, como mínimo, la última hora y media antes del cierre, solo pueden entrar al museo quienes hayan reservado en línea. La entrada al parque en sí es gratuita y está abierto todo el año.
 faq:
   - q: ¿Cómo llego al Parque Memorial de la Paz desde la estación de Hiroshima?
     a: Toma el tranvía Hiroden, Línea 2 o 6, hasta la parada Genbaku Dome-mae (unos 15–20 minutos), o camina aproximadamente 20–25 minutos por el centro de la ciudad.
   - q: ¿Hay una tarifa de entrada al parque?
-    a: Los terrenos del parque y los monumentos al aire libre son de acceso gratuito en cualquier momento. Solo el Museo Memorial de la Paz cobra una entrada aparte, de precio modesto, así que confirma los horarios y precios actuales antes de ir.
+    a: Los terrenos del parque y los monumentos al aire libre son de acceso gratuito en cualquier momento. Solo el Museo Memorial de la Paz cobra una entrada aparte, de precio modesto. Cierra todos los años el 30 y el 31 de diciembre y durante unos días a mediados de febrero.
   - q: ¿Cuánto tiempo debería reservar?
-    a: Reserva entre 2 y 3 horas para los monumentos del parque, la Cúpula de la Bomba Atómica y un paseo por la zona, más otros 60–90 minutos si vas a visitar el Museo Memorial de la Paz.
+    a: Reserva entre 2 y 3 horas en total para visitar los monumentos del parque, la Cúpula de la Bomba Atómica y el Museo Memorial de la Paz, incluidos 60–90 minutos para ver las exposiciones del museo.
   - q: ¿Cuál es el mejor momento del día o del año para visitarlo?
-    a: A primera hora de la mañana o a última de la tarde se evitan las aglomeraciones de grupos turísticos; la primavera trae cerezos en flor a lo largo del río, y el 6 de agosto es el aniversario, concurrido pero significativo, del bombardeo.
+    a: Para evitar las aglomeraciones de grupos turísticos, lo mejor es ir a primera hora de la mañana o a última de la tarde. Para entrar al museo a esas horas necesitas reservar en línea. En primavera florecen los cerezos a lo largo del río, y el 6 de agosto se conmemora el aniversario del bombardeo, una fecha muy concurrida pero de gran significado.
   - q: ¿Qué más hay cerca?
-    a: El Jardín Shukkeien y el Castillo de Hiroshima están a poca distancia a pie o en tranvía, y la isla de Miyajima se puede alcanzar en menos de una hora combinando tranvía y ferry o en ferry directo.
+    a: El Jardín Shukkeien y el Castillo de Hiroshima están a poca distancia a pie o en tranvía, y para llegar a la isla de Miyajima puedes ir en tranvía o en tren hasta Miyajimaguchi y allí tomar el ferry.
 ---
 
 ## Por qué ir
@@ -40,7 +40,7 @@ El vecino **Salón Memorial Nacional de la Paz por las Víctimas de la Bomba At�
 
 ## Cuándo ir
 
-El parque está abierto todo el año y las zonas al aire libre no tienen coste de entrada (la entrada al museo tiene un precio aparte, modesto; consulta los horarios y tarifas actuales en el sitio oficial del museo antes de tu visita, ya que se revisan periódicamente). A primera hora de la mañana, justo después de la apertura, y a última hora de la tarde antes del atardecer, suele haber menos gente que al mediodía, cuando llegan los autobuses turísticos.
+El parque está abierto todo el año y las zonas al aire libre no tienen coste de entrada. El museo cierra todos los años el 30 y el 31 de diciembre y, por cambios de exposición, hacia mediados de febrero. Abre a las 7:30 y cierra a las 18:00 de diciembre a febrero, a las 19:00 de marzo a julio y de septiembre a noviembre, y a las 20:00 en agosto. El 5 y el 6 de agosto amplía el horario hasta las 21:00. La última entrada es 30 minutos antes del cierre. A primera hora de la mañana y a última hora de la tarde, antes de que se ponga el sol, suele haber menos gente en el parque que al mediodía, cuando llegan los autobuses turísticos. Para acceder a las exposiciones permanentes del museo de 7:30 a 8:30 o, como mínimo, en los últimos 90 minutos antes del cierre, debes reservar en línea con antelación.
 
 El propio 6 de agosto atrae grandes multitudes por la Ceremonia Conmemorativa de la Paz anual, un momento conmovedor pero concurrido; si prefieres tranquilidad, evita esa fecha. Los cerezos en flor de primavera a lo largo de los senderos junto al río y el interior con aire acondicionado del museo en verano son buenas razones para visitarlo fuera del periodo de la ceremonia. El invierno es frío pero está libre de multitudes.
 
@@ -48,4 +48,4 @@ El propio 6 de agosto atrae grandes multitudes por la Ceremonia Conmemorativa de
 
 El famoso okonomiyaki de Hiroshima —con capas de fideos, a diferencia de la versión de Osaka— se encuentra fácilmente en los callejones gastronómicos de Nagata-ya u Okonomimura, a poca distancia en tranvía. El Jardín Shukkeien, un jardín paisajístico de la era Edo, y el Castillo de Hiroshima están a unos 20 minutos a pie o a un corto trayecto en tranvía o autobús, lo que los convierte en una combinación natural de medio día con el parque. La torre principal del castillo cerró al público en marzo de 2026; el foso y el recinto siguen abiertos.
 
-La isla de Miyajima y su famoso torii flotante son un complemento popular, alcanzable mediante una combinación de tranvía y ferry o en ferry directo de JR desde la estación de Hiroshima en menos de una hora.
+La isla de Miyajima y su famoso torii flotante son una excursión muy popular para completar la visita. Puedes combinar el tranvía y el ferry o tomar la línea Sanyo de JR desde la estación de Hiroshima hasta la de Miyajimaguchi y allí hacer transbordo al ferry de JR.

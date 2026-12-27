@@ -62,21 +62,21 @@ place:
 tags:
   - milan
   - museum
-quickAnswer: The Pinacoteca di Brera is Milan's great Renaissance picture gallery, tucked on the upper floor of a 17th-century palazzo in the Brera district, a short walk from Lanza (metro Line 2) or Montenapoleone (Line 3). Expect Mantegna's foreshortened "Dead Christ," Piero della Francesca's Montefeltro altarpiece and Raphael's "Marriage of the Virgin" in two hours or so. Go right at opening or after 6pm to skip the weekend crush that builds 10am–6pm.
+quickAnswer: The Pinacoteca di Brera is Milan's great Renaissance picture gallery, tucked on the upper floor of a 17th-century palazzo in the Brera district, a short walk from Lanza (metro Line 2) or Montenapoleone (Line 3). Expect Mantegna's foreshortened "Dead Christ," Piero della Francesca's Montefeltro altarpiece and Raphael's "Marriage of the Virgin" in two hours or so. Go right at opening to skip the weekend crush that builds between 10am and 6pm.
 faq:
   - q: How do I get to the Pinacoteca di Brera by public transport?
     a: Take the M2 (green) line to Lanza, the M3 (yellow) line to Montenapoleone or the M1 (red) line to Cairoli, then walk 10–15 minutes into the Brera district to Via Brera 28. Trams 1, 2, 12 and 14 stop close by on Via Cusani, and bus 61 stops on Via Pontaccio.
   - q: How long should I plan for a visit?
     a: Most visitors spend 90 minutes to 2 hours; the collection is compact enough to see thoroughly without a full-day commitment.
   - q: When is the quietest time to visit?
-    a: Foot-traffic data shows both weekdays and weekends are calmest from 6pm to 7pm (it is closed on Mondays), while weekdays get busiest between 12pm and 5pm and weekends see a real crowd build-up between 10am and 6pm. Arrive near opening or after 6pm to avoid it.
+    a: Foot-traffic data shows weekdays get busiest between 12pm and 5pm, and weekends see a real crowd build-up between 10am and 6pm. Arrive near opening at 8:30am to avoid it. Last admission is at 6pm, so a late visit won't work. The gallery is closed on Mondays, 1 January, 1 May and 25 December.
   - q: What are the must-see works?
     a: Mantegna's 'Dead Christ,' Piero della Francesca's Montefeltro Altarpiece, Raphael's 'Marriage of the Virgin,' Caravaggio's 'Supper at Emmaus,' and Hayez's 'The Kiss' are the highlights most visitors seek out first.
   - q: What else is nearby?
     a: The Brera district's artisan streets, Sforza Castle (a short walk via Cairoli), and the Duomo (about 15–20 minutes on foot) all pair well with a Pinacoteca visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -99,13 +99,13 @@ Raphael's "Marriage of the Virgin," an early masterpiece with a perfectly constr
 
 ## When to go
 
-According to typical visitor patterns, both weekdays and weekends are calmest from 6pm to 7pm, while weekdays get busiest between 12pm and 5pm and weekends see a real surge between 10am and 6pm, when tour groups and day-trippers cluster in the main halls. Aim to arrive close to opening or after 6pm on a weekend, or pick a weekday morning, to have the Mantegna and Raphael rooms with breathing room.
+The gallery opens Tuesday to Sunday from 8:30am to 7:15pm, with last admission at 6pm. According to typical visitor patterns, weekdays get busiest between 12pm and 5pm and weekends see a real surge between 10am and 6pm, when tour groups and day-trippers cluster in the main halls. Aim to arrive close to opening on a weekend, or pick a weekday morning, to have the Mantegna and Raphael rooms with breathing room.
 
 Spring and early autumn mornings are pleasant for lingering afterward in the Brera courtyard or the surrounding streets, but the museum itself is a good rainy-day plan any season since everything is indoors and unhurried.
 
 ## How to visit like a local
 
-Buy your ticket online in advance if you can. It avoids the ticket-desk line and, on a slow morning, gets you inside within minutes. Cash and card are both accepted at the desk, but tapping a card is now the norm for nearly everyone. There's no tipping expected anywhere in an Italian state museum. Italians and regular visitors tend to move through with a guidebook or the museum's own free floor plan rather than a guided tour, pausing longest in the Mantegna and Hayez rooms. Follow that instinct rather than rushing every gallery equally.
+You need to reserve a slot through Brera Booking, even on the first Sunday of the month. Do it online before you go, and on a slow morning you're inside within minutes. Cash and card are both accepted at the desk, but tapping a card is now the norm for nearly everyone. There's no tipping expected anywhere in an Italian state museum. Italians and regular visitors tend to move through with a guidebook or the museum's own free floor plan rather than a guided tour, pausing longest in the Mantegna and Hayez rooms. Follow that instinct rather than rushing every gallery equally.
 
 The most common visitor mistake is treating Brera as a quick stop bolted onto a Duomo day and rushing it in twenty minutes; the collection rewards slowing down precisely because it's small enough to actually look, not just walk past. Note that the building also houses the Accademia di Belle Arti, Milan's fine arts academy, so don't be surprised to see students sketching in the courtyard. It's a working academy as much as a museum.
 

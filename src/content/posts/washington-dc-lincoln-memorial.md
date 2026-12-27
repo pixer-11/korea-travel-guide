@@ -69,40 +69,21 @@ place:
 tags:
   - washington dc
   - historic site
-quickAnswer: >-
-  The Lincoln Memorial in Washington DC sits at the west end of the National
-  Mall, facing the Reflecting Pool and the Washington Monument. It's open 24
-  hours daily and free to enter, with the calmest window between 7am and 9am on
-  both weekdays and weekends; expect heavy crowds from 10am to 10pm on weekends.
-  Budget 45–60 minutes to climb the steps, see the statue and read the inscribed
-  speeches.
+quickAnswer: The Lincoln Memorial in Washington DC sits at the west end of the National Mall, facing the Reflecting Pool and the Washington Monument. The steps and statue chamber are open 24 hours daily without a ticket, with the calmest window between 7am and 9am on both weekdays and weekends. Expect heavy crowds from 10am to 10pm on weekends. Budget 45–60 minutes to climb the steps, see the statue and read the inscribed speeches.
 faq:
   - q: What are the opening hours for the Lincoln Memorial?
-    a: >-
-      It's open 24 hours every day of the week, with no admission fee and no
-      ticket required.
+    a: The steps and statue chamber are open 24 hours every day of the week without a ticket. The museum underneath needs a timed ticket and keeps shorter hours.
   - q: When is the quietest time to visit?
-    a: >-
-      Foot traffic is lowest between 7am and 9am on both weekdays and weekends.
-      Weekends from 10am to 10pm are the busiest stretch, so avoid arriving then
-      if you want fewer crowds.
+    a: Foot traffic is lowest between 7am and 9am on both weekdays and weekends. Weekends from 10am to 10pm are the busiest stretch, so avoid arriving then if you want fewer crowds.
   - q: How do I get to the Lincoln Memorial without driving?
-    a: >-
-      The nearest Metro station is Foggy Bottom-GWU on the Blue, Orange and
-      Silver lines, about a 20-minute walk. The DC Circulator's National Mall
-      route also stops nearby.
+    a: The nearest Metro station is Foggy Bottom-GWU on the Blue, Orange and Silver lines, about a 20-minute walk. The DC Circulator bus no longer runs.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 45 minutes to an hour, enough time to read both
-      inscribed speeches, view the murals, and take photos from the steps.
+    a: Most visitors spend 45 minutes to an hour, enough time to read both inscribed speeches, view the murals, and take photos from the steps.
   - q: What else is nearby?
-    a: >-
-      The Vietnam Veterans Memorial and Korean War Veterans Memorial are both a
-      short walk away, and the Martin Luther King Jr. Memorial is about 10
-      minutes on foot along the Tidal Basin.
+    a: The Vietnam Veterans Memorial and Korean War Veterans Memorial are both a short walk away, and the Martin Luther King Jr. Memorial is about 10 minutes on foot along the Tidal Basin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-27'
 ---
 ## Getting your bearings
 
@@ -120,16 +101,16 @@ Above each text, muted murals by Jules Guerin depict allegorical figures represe
 
 This is one of the most-visited monuments in the country, so timing matters more than at quieter sites. Foot traffic is lightest between 7am and 9am on both weekdays and weekends, before tour buses and school groups arrive.
 
-Try to avoid the busiest midday stretch on weekends if you want the steps and chamber to yourself for photos. Since the site never closes, an early-morning or after-dark visit also means softer light and a genuinely different atmosphere than the midday crush.
+Try to avoid the busiest midday stretch on weekends if you want the steps and chamber to yourself for photos. Since the steps and statue chamber never close, an early-morning or after-dark visit also means softer light and a genuinely different atmosphere than the midday crush.
 
-## Getting there without a car
+## Getting there
 
 - **Metro:** Foggy Bottom-GWU (Blue, Orange, Silver lines) is the closest station, about a 20-minute walk east through the Mall.
-- **Circulator bus:** The National Mall route stops within a few minutes' walk of the memorial steps.
+- **Circulator bus:** This service ended in December 2024, so ignore older advice to take it.
 - **Driving:** Limited street parking exists along Ohio Drive SW near the Potomac; it fills fast on weekends.
 - **Walking:** From the Washington Monument, it's roughly a 20–25 minute stroll along the Reflecting Pool.
 
-There's no fee to enter, and no ticket or reservation is required at any hour.
+You don't need a ticket for the steps or statue chamber. For the museum and undercroft on the lower level, book a timed ticket through Recreation.gov or collect a same-day one at the Korean War Veterans Memorial. The undercroft opens from 9am to 9pm from March to October and from 9am to 8pm from November to February, with last entry an hour before closing. It closes on 4 July, 25 December and one maintenance day each month.
 
 ## What locals do differently
 

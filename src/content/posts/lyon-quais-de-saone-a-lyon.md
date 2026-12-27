@@ -88,7 +88,7 @@ faq:
       Basilica is a short uphill walk or funicular ride from the quay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -99,13 +99,13 @@ Locals cycle it, run it, or just sit on the low stone wall with a sandwich. It's
 
 ## Getting there
 
-The stretch along Quai Fulchiron sits in the 5th arrondissement, right below Vieux Lyon and the Fourvière hill. The nearest metro is Vieux Lyon on Line D, from there it's a two-minute walk down to the water.
+The stretch along Quai Fulchiron sits in the 5th arrondissement, right below Vieux Lyon and the Fourvière hill. The nearest metro is Vieux Lyon on Line D. From there it's a two-minute walk down to the water.
 
 If you're coming from Bellecour or the Presqu'île, cross the Saône on the Pont Bonaparte or Pont Maréchal Juin and you'll land almost directly on the quay. Vélo'v bike stations are dotted along the route if you'd rather cover more ground on two wheels.
 
 ## What to see and do
 
-Walking is the whole activity here, and it rewards unhurried pace. Look up as you go, this side of the river gives you some of the best angles on Fourvière Basilica perched above the rooftops.
+Walking is the whole activity here, and it rewards an unhurried pace. Look up as you go. This side of the river gives you some of the best angles on Fourvière Basilica perched above the rooftops.
 
 A few things worth building into your walk:
 
@@ -120,7 +120,7 @@ In summer, the quay becomes an open-air lounge after dark, with people gathered 
 
 Because it's open 24 hours, there's no wrong time to show up, but crowd patterns shift a lot through the day. Weekday mornings between 7am and 8am are the quietest window, just you, the water, and maybe a rowing crew.
 
-Weekends are busier overall, though 8am to noon still offers a calmer stretch before the afternoon fills in. Avoid strolling here on weekend evenings if you want space to yourself, foot traffic stays heavy from around 7am right through to 11pm as locals turn out for evening walks and riverside drinks.
+Weekends are busier overall, though 8am to noon still offers a calmer stretch before the afternoon fills in. Avoid strolling here on weekend evenings if you want space to yourself. Foot traffic stays heavy from around noon right through to 11pm as locals turn out for evening walks and riverside drinks.
 
 Spring and early autumn are ideal for temperature, but the quay works year-round since it's outdoors and unstaffed, no tickets, no closing gates.
 
@@ -130,7 +130,7 @@ Treat it as a walk, not a sight to check off. Locals use these quays as a daily 
 
 - Go early on weekdays (7–8am) for near-empty paths and soft light on the water
 - No entry fee and no set hours, so there's nothing to book or queue for
-- Bring your own coffee or picnic; there are no vendors directly on the quay itself
+- Bring your own coffee or picnic, as stalls only occasionally set up along the banks
 - Pair the walk with a coffee stop in Vieux Lyon rather than expecting cafés riverside
 - Watch for cyclists. The path is shared, and locals move fast on it
 

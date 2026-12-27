@@ -44,42 +44,26 @@ place:
 tags:
   - bukit timah
   - museum
-quickAnswer: >-
-  Former Ford Factory in Bukit Timah is the art deco building where the British
-  surrendered Singapore to Japan on 15 February 1942, now a compact museum run
-  by the National Archives. It's open Tuesday to Sunday, 9am to 5:30pm, closed
-  Mondays; plan on 45-60 minutes. It stays under the radar compared to Bukit
-  Timah's nature reserve crowds nearby, so weekday mornings are near-empty.
+quickAnswer: Former Ford Factory in Bukit Timah is the art deco building where the British surrendered Singapore to Japan on 15 February 1942, now a compact museum run by the National Archives. It's open Tuesday to Sunday from 9am to 5:30pm, except on the first day of Chinese New Year. Plan on 45 to 60 minutes. It stays under the radar compared to Bukit Timah's nature reserve crowds nearby, so weekday mornings are near-empty.
 faq:
   - q: How do I get to the Former Ford Factory without a car?
-    a: >-
-      Take the Downtown Line to Beauty World MRT, then walk 15-20 minutes along
-      Upper Bukit Timah Road, or catch a connecting bus that stops closer to the
-      entrance.
+    a: Take the Downtown Line to Hume MRT. From Exit 1, it's a three-minute walk to the museum.
   - q: How long should I plan for a visit?
-    a: >-
-      Most visitors need 45-60 minutes to go through the permanent WWII
-      exhibition at a comfortable pace.
+    a: Most visitors need 45-60 minutes to go through the permanent WWII exhibition at a comfortable pace.
   - q: What are the opening hours?
-    a: >-
-      Tuesday to Sunday, 9am to 5:30pm. It's closed every Monday, so check your
-      dates before planning a trip out this way.
-  - q: 'Is it busy, and when''s the quietest time to go?'
-    a: >-
-      It's well-known but far less crowded than the adjacent nature reserve.
-      Weekday mornings shortly after opening tend to be the calmest.
+    a: Tuesday to Sunday from 9am to 5:30pm, with last admission to the galleries at 5pm. It's closed on Mondays and the first day of Chinese New Year.
+  - q: Is it busy, and when's the quietest time to go?
+    a: It's well-known but far less crowded than the adjacent nature reserve. Weekday mornings shortly after opening tend to be the calmest.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Bukit Timah Nature Reserve is directly across the road for a hike, and
-      hawker stalls along Upper Bukit Timah Road cover food before or after.
+    a: Bukit Timah Nature Reserve is directly across the road for a hike, and hawker stalls along Upper Bukit Timah Road cover food before or after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-27'
 ---
 
 ## What you're looking at
 
-This low, cream-coloured building at 351 Upper Bukit Timah Road was the Ford Motor Company's first Southeast Asian assembly plant, opened in 1941. Ten months later it hosted one of the war's pivotal moments: Lieutenant-General Arthur Percival signed the British surrender here on 15 February 1942, handing Singapore to General Yamashita Tomoyuki. The Japanese used it afterward as a repair depot. Today the National Archives of Singapore runs it as a permanent WWII exhibition called "Surviving the Japanese Occupation."
+This low, cream-coloured building at 351 Upper Bukit Timah Road was the Ford Motor Company's first Southeast Asian assembly plant, opened in October 1941. About four months later, on 15 February 1942, Lieutenant-General Arthur Percival signed the British surrender here, handing Singapore to General Yamashita Tomoyuki. During the Japanese occupation, Nissan used the factory to assemble military vehicles. Today the National Archives of Singapore runs it as a permanent WWII exhibition called "Surviving the Japanese Occupation."
 
 The building itself is worth studying before you even walk in: long horizontal windows, curved corners, a factory floor plan still legible under the gallery fit-out. That industrial shell is part of the story, not just a container for it.
 
@@ -93,9 +77,9 @@ Exhibits move chronologically through the fall of Malaya, the surrender, and the
 
 ## Getting there and timing it right
 
-There's no MRT station at the door. The nearest is Beauty World (Downtown Line), about a 15-20 minute walk, or a short bus ride along Upper Bukit Timah Road. Drivers will find limited on-site parking; the roadside can fill up on weekends when hikers are also headed to nearby Bukit Timah Nature Reserve.
+The nearest MRT station is Hume on the Downtown Line. Take Exit 1 for a three-minute walk to the museum. Drivers will find limited on-site parking; the roadside can fill up on weekends when hikers are also headed to nearby Bukit Timah Nature Reserve.
 
-Hours run Tuesday to Sunday, 9am to 5:30pm; it's closed all day Monday. Because it sits next to one of Singapore's most-visited nature reserves but isn't itself a hiking stop, it draws a fraction of that foot traffic. Arriving right after opening on a weekday is your best shot at having galleries largely to yourself.
+The museum opens Tuesday to Sunday from 9am to 5:30pm, with last admission at 5pm. It closes on Mondays and the first day of Chinese New Year. If you need to pay for admission, bring a credit card, as cash, American Express and Diners are not accepted. Because it sits next to one of Singapore's most-visited nature reserves but isn't itself a hiking stop, it draws a fraction of that foot traffic. Arriving right after opening on a weekday is your best shot at having galleries largely to yourself.
 
 ## Making the most of a short visit
 

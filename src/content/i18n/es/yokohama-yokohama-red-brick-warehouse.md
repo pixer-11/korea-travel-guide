@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: yokohama-yokohama-red-brick-warehouse
-srcHash: 'cbebb8469e0a'
+srcHash: 'a1ace709baff'
 title: 'Almacenes de Ladrillo Rojo de Yokohama: Guía de Viaje (4.1★)'
 description: 'Los Almacenes de Ladrillo Rojo de Yokohama (Yokohama Akarenga Soko) se encuentran en el distrito costero de Shinko, en el barrio de Naka, a poca distancia a pie de Minato Mirai y de la estación de Bashamichi. 4.1★ (44.921 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Los Almacenes de Ladrillo Rojo de Yokohama (Yokohama Akarenga Soko) se encuentran en el distrito costero de Shinko, en el barrio de Naka, a poca distancia a pie de Minato Mirai y de la estación de Bashamichi. Ambos edificios abren todos los días de 11:00 a 20:00, y suele haber bastante gente, así que conviene ir a última hora de la mañana en un día de semana si se quiere recorrer las tiendas sin hacer cola. Conviene reservar unos 90 minutos para visitar los dos almacenes, y algo más si hay algún mercado de temporada en la plaza exterior.
+quickAnswer: Los Almacenes de Ladrillo Rojo de Yokohama (Yokohama Akarenga Soko) se encuentran en el distrito costero de Shinko, en el barrio de Naka, a poca distancia a pie de Minato Mirai y de la estación de Bashamichi. El Edificio 1 abre todos los días de 10:00 a 19:00 y el Edificio 2 de 11:00 a 20:00. Suele haber bastante gente, así que conviene ir a última hora de la mañana en un día de semana si se quiere recorrer las tiendas sin hacer cola. Conviene reservar unos 90 minutos para visitar los dos almacenes, y algo más si hay algún mercado de temporada en la plaza exterior.
 faq:
   - q: ¿Cuál es la estación más cercana a los Almacenes de Ladrillo Rojo?
     a: La más cercana es la estación de Bashamichi, en la línea Minatomirai, a unos 10 minutos a pie en dirección al puerto. La estación de Nihon-odori, en la misma línea, queda a una distancia similar.
   - q: ¿Cuál es el horario de apertura?
-    a: Ambos edificios abren todos los días de 11:00 a 20:00, sin variaciones según el día de la semana.
+    a: El Edificio 1 abre todos los días de 10:00 a 19:00 y el Edificio 2 de 11:00 a 20:00, sin variaciones según el día de la semana.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Unos 90 minutos son suficientes para recorrer ambos edificios y la plaza a un ritmo normal. Conviene añadir más tiempo si hay algún mercado de temporada o festival en el exterior.
   - q: ¿Hay mucha gente?
@@ -44,11 +44,11 @@ Incluso sin ninguna actividad programada, la plaza ofrece una vista despejada de
 
 ## Cómo lidiar con las multitudes
 
-Se trata de uno de los lugares más visitados del frente marítimo de Yokohama, no de un rincón tranquilo y poco conocido, y los fines de semana suele haber bastante afluencia, sobre todo cuando hay algún mercado de temporada en la plaza. Para encontrar los edificios casi vacíos, lo mejor es ir un día de semana por la mañana, poco después de la apertura a las 11:00.
+Se trata de uno de los lugares más visitados del frente marítimo de Yokohama, no de un rincón tranquilo y poco conocido, y los fines de semana suele haber bastante afluencia, sobre todo cuando hay algún mercado de temporada en la plaza. Para encontrar los edificios casi vacíos, lo mejor es ir un día de semana por la mañana, poco después de que abra el Edificio 2 a las 11:00, cuando ya están abiertos los dos.
 
 Por las tardes, a partir de las 18:00, vuelve a aumentar la afluencia de gente, ya que se encienden las luces del puerto y la plaza se llena de personas que salen a caminar después de cenar. Si el objetivo es fotografiar la fachada de ladrillo iluminada por la noche, conviene aceptar la multitud como parte de la escena en lugar de intentar evitarla.
 
-Ambos edificios cierran a las 20:00 todos los días de la semana, sin excepciones ni horarios especiales, así que no conviene planear una visita después de cenar esperando que las tiendas sigan abiertas. Conviene consultar por separado el horario de cada tienda, ya que algunas cierran antes que el propio edificio.
+El Edificio 1 cierra a las 19:00 y el Edificio 2 a las 20:00, así que no conviene planear una visita después de cenar esperando que las tiendas sigan abiertas. Conviene consultar por separado el horario de cada tienda, ya que algunas cierran antes que el propio edificio.
 
 ## Cómo combinarlo con el resto del frente marítimo
 

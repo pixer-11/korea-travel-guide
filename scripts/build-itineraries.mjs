@@ -183,6 +183,11 @@ export function structuralIssues({ label, city, country, days, result, posts }) 
   return validateItineraryData(label, plan, new Map(posts.map((p) => [p.id, p])), posts).filter((i) => !isProseFixable([i]));
 }
 
+/** A longer stay the city cannot fill yet, with no page on the site that it would have replaced. */
+export function tooThinYet({ onSite, broken }) {
+  return !onSite && broken.length > 0 && broken.every((i) => i.startsWith('DAY-TOTAL-TOO-SHORT'));
+}
+
 export function stopSlugSet(daysArr) {
   return new Set(daysArr.flatMap((d) => d.stops.map((s) => s.slug)));
 }
@@ -1052,6 +1057,14 @@ async function processVariant({ city, country, days, cityPosts, gone = new Map()
 
   const broken = structuralIssues({ label, city, country, days, result, posts: cityPosts });
   if (broken.length) {
+    // A city that has just reached the count for a longer stay may still not fill every day of
+    // it. No page is lost and no text was ordered; it is tried again as the city gains guides.
+    // Reported as a failure, it told the owner twice in half an hour that a step had broken
+    // (Ho Chi Minh City, 5 days, 2026-12-27).
+    if (tooThinYet({ onSite: existsSync(filePath), broken })) {
+      console.log(`  · ${variantId} — not enough to fill every day yet: ${broken.join('; ')}`);
+      return { created: false, isNewFile: false, planned: false };
+    }
     console.error(`VALIDATE-FAILED ${label} — the plan itself has ${broken.length} issue(s), nothing written and no text ordered:`);
     for (const issue of broken) console.error(`  • ${issue}`);
     process.exitCode = 1;

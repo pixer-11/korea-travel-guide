@@ -50,7 +50,7 @@ faq:
   - q: When is the quietest time to visit the Fitzwilliam Museum?
     a: Avoid weekends between 11am and 5pm, which is the busiest period. The calmer options are Tuesday to Friday, or Saturday between the 10am opening and 11am. On Sunday it only opens at 12:00, so all of Sunday falls in the busy window.
   - q: Is the Fitzwilliam Museum open on Mondays?
-    a: No, it is closed on Mondays. From Tuesday to Saturday it opens 10:00 AM to 5:00 PM, and on Sunday from 12:00 to 5:00 PM.
+    a: No, it is closed on Mondays. From Tuesday to Saturday it opens 10:00 AM to 5:00 PM, and on Sunday from 12:00 to 5:00 PM. It also closes from 24 to 26 December, on New Year's Eve and on New Year's Day.
   - q: How long should I spend at the Fitzwilliam?
     a: Allow two to three hours to see both the paintings upstairs and the antiquities downstairs. With one hour, pick just one of the two.
   - q: How do I get to the Fitzwilliam Museum from Cambridge station?
@@ -59,7 +59,7 @@ faq:
     a: Peterhouse is next door. The Polar Museum on Lensfield Road is a few minutes away. The Botanic Garden and King's College Chapel are each roughly a 10-minute walk, the garden to the south and the chapel to the north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-30'
+updatedDate: '2026-12-27'
 ---
 ## Through the lions on Trumpington Street
 
@@ -83,7 +83,7 @@ Allow two to three hours to see it properly. If you have only one hour, choose b
 
 ## Beating the weekend crush
 
-Weekends are the problem. The busiest stretch runs from 11am to 5pm on both Saturday and Sunday. On Sunday the doors don't open until 12:00, so that crowded stretch covers the whole of Sunday opening.
+Weekends are the problem. The busiest stretch runs from 11am to 5pm on Saturday and from noon to 5pm on Sunday. On Sunday the doors don't open until 12:00, so that crowded stretch covers the whole of Sunday opening.
 
 Opening hours break down like this:
 

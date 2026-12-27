@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: marina-bay-gardens-by-the-bay
-srcHash: '33ad1999b84d'
+srcHash: '234c051033cc'
 title: 'Gardens by the Bay: Guía de viaje de Marina Bay'
 description: Gardens by the Bay es un parque frente al mar de 101 hectáreas en Marina Bay, conocido sobre todo por el imponente Supertree Grove y los dos invernaderos climatizados, Flower Dome y Cloud Forest.
-quickAnswer: Gardens by the Bay es un parque frente al mar de 101 hectáreas en Marina Bay, conocido sobre todo por el imponente Supertree Grove y los dos invernaderos climatizados, Flower Dome y Cloud Forest. Las zonas al aire libre (Supertree Grove, Bay East Garden, Dragonfly Lake) son gratuitas; los invernaderos y el OCBC Skyway cobran entrada aparte, así que conviene reservar medio día para ver tanto lo destacado en interiores como en exteriores y organizar la visita en torno al espectáculo de luces Garden Rhapsody de las 7:45pm y las 8:45pm.
+quickAnswer: Gardens by the Bay es un parque frente al mar de 101 hectáreas en Marina Bay, conocido sobre todo por el imponente Supertree Grove y los dos invernaderos climatizados, Flower Dome y Cloud Forest. Las zonas al aire libre (Supertree Grove, Dragonfly Lake y el paseo de Bay East) son gratuitas; los invernaderos y el OCBC Skyway cobran entrada aparte, así que conviene reservar medio día para ver tanto lo destacado en interiores como en exteriores y organizar la visita en torno al espectáculo de luces Garden Rhapsody de las 7:45pm y las 8:45pm.
 faq:
   - q: ¿Cómo llego a Gardens by the Bay en MRT?
-    a: Toma la Circle Line o la Downtown Line hasta la estación Bayfront MRT y sigue el enlace subterráneo directo hasta los jardines; es una caminata corta y cubierta. La estación Marina Bay MRT (Circle, North-South, Thomson-East Coast Lines) queda a 10–15 minutos a pie por el paseo frente al mar.
+    a: Toma la Circle Line o la Downtown Line hasta la estación Bayfront MRT y sigue el pasaje subterráneo desde la salida B. Luego sal al exterior y cruza el Dragonfly Bridge o el Meadow Bridge para entrar a los jardines. La estación Marina Bay MRT (Circle, North-South, Thomson-East Coast Lines) queda a 10–15 minutos a pie por el paseo frente al mar.
   - q: ¿Gardens by the Bay es gratis?
-    a: Las zonas al aire libre —Supertree Grove, Bay East Garden, Dragonfly Lake— tienen entrada gratuita. Flower Dome, Cloud Forest y el OCBC Skyway requieren entradas pagas por separado, que es mejor reservar en línea con anticipación para un horario determinado.
+    a: Las zonas al aire libre —Supertree Grove, Dragonfly Lake y el paseo de Bay East— tienen entrada gratuita. La excepción son los eventos nocturnos con entrada propia, como Christmas Wonderland en diciembre, cuando después de las 5:30pm solo pueden acceder a Supertree Grove quienes tengan entrada para el evento. Flower Dome, Cloud Forest y el OCBC Skyway requieren entradas pagas por separado, que es mejor reservar en línea con anticipación para un horario determinado.
   - q: ¿Cuánto tiempo debería reservar para la visita?
-    a: 'Planea al menos medio día: entre 45 y 60 minutos aproximadamente para cada uno de Flower Dome y Cloud Forest, más tiempo para el Skyway y un paseo por Supertree Grove, especialmente si quieres ver el espectáculo de luces nocturno.'
+    a: Planea al menos medio día y calcula entre 45 y 60 minutos para recorrer Flower Dome y otro tanto para Cloud Forest, más el tiempo para el Skyway y un paseo por Supertree Grove. Si vas por la noche, el último ingreso suele ser a las 8pm en Cloud Forest y a las 8:30pm en Flower Dome y el Skyway.
   - q: ¿A qué hora es el espectáculo de luces de los Supertrees?
     a: Garden Rhapsody normalmente se presenta dos veces por noche, alrededor de las 7:45pm y las 8:45pm, aunque los horarios pueden variar según la temporada; conviene revisar el cronograma oficial al llegar.
   - q: ¿Qué más hay cerca?
@@ -26,7 +26,7 @@ Con una calificación de 4.7 en más de 158,000 reseñas, es una de las atraccio
 
 ## Cómo llegar
 
-Los jardines se encuentran en 18 Marina Gardens Dr, sobre terrenos ganados al mar entre el Marina Reservoir y el Marina Barrage. El acceso más sencillo es la estación Bayfront MRT (Circle y Downtown Lines), que conecta directamente mediante un enlace subterráneo cubierto con los jardines y con Marina Bay Sands. Desde Bayfront, sigue las señales hacia la salida de Gardens by the Bay: es una caminata corta y con aire acondicionado, algo útil dado el calor y la humedad de Singapur.
+Los jardines se encuentran en 18 Marina Gardens Dr, sobre terrenos ganados al mar entre el Marina Reservoir y el Marina Barrage. El acceso más sencillo es la estación Bayfront MRT (Circle y Downtown Lines), que también conecta con Marina Bay Sands. En Bayfront, sigue el pasaje subterráneo desde la salida B. El último tramo es al aire libre y cruza el Dragonfly Bridge o el Meadow Bridge para entrar a los jardines.
 
 Como alternativa, la estación Marina Bay MRT (Circle, North-South y Thomson-East Coast Lines) queda a 10–15 minutos a pie por el paseo frente al mar, una opción agradable temprano por la mañana o al atardecer. Los autobuses y taxis/servicios de transporte privado dejan a los pasajeros cerca de la entrada Meadow, la más cercana a Bay South Garden, donde suelen empezar la mayoría de los visitantes primerizos.
 
@@ -38,11 +38,11 @@ Los dos invernaderos son lo más destacado de las zonas interiores de pago. Flow
 
 Cada invernadero toma aproximadamente entre 45 y 60 minutos de recorrido sin apuro; combinado con los jardines exteriores, conviene reservar al menos medio día.
 
-Más allá de las zonas con entrada, Dragonfly Lake y Bay East Garden ofrecen áreas verdes gratuitas y más tranquilas, con vistas del perfil urbano hacia el Distrito Central de Negocios, y el césped de Meadow ocasionalmente acoge eventos al aire libre y festivales gastronómicos.
+Más allá de las zonas de pago, Dragonfly Lake ofrece áreas verdes gratuitas y más tranquilas, con vistas del perfil urbano hacia el Distrito Central de Negocios, y el césped de Meadow ocasionalmente acoge eventos al aire libre y festivales gastronómicos. Bay East Garden está cerrado por obras de remodelación y se espera que vuelva a abrir en 2027, aunque aún no se ha anunciado la fecha exacta. El paseo y la zona bajo el Benjamin Sheares Bridge siguen abiertos al público.
 
 ## Cuándo ir
 
-El clima ecuatorial de Singapur implica calor y humedad constantes, así que la mañana temprano (los jardines suelen abrir las zonas exteriores desde alrededor de las 5am) o el final de la tarde hacia la noche resultan más cómodos que el mediodía. Las visitas nocturnas permiten disfrutar del espectáculo de luces Garden Rhapsody, generalmente alrededor de las 7:45pm y las 8:45pm, y ver los Supertrees en su momento más fotogénico.
+El clima ecuatorial de Singapur implica calor y humedad constantes, así que es más cómodo ir temprano por la mañana (las zonas exteriores abren a las 5am) o entre el final de la tarde y la noche que al mediodía. Los dos invernaderos y el Skyway abren de 9am a 9pm, con último ingreso a las 8pm en Cloud Forest y a las 8:30pm en Flower Dome y el Skyway. Casi todos los meses, cada una de las tres atracciones cierra un día por mantenimiento, así que consulta el calendario de los jardines antes de comprar tu entrada. Las visitas nocturnas permiten disfrutar del espectáculo de luces Garden Rhapsody, generalmente alrededor de las 7:45pm y las 8:45pm, y ver los Supertrees en su momento más fotogénico.
 
 Las visitas entre semana, especialmente de martes a jueves, suelen ser más tranquilas que los fines de semana y los períodos de vacaciones escolares. Los chubascos son comunes durante todo el año, así que un paraguas compacto resulta más útil que intentar calcular una "temporada seca".
 
@@ -50,7 +50,7 @@ Las visitas entre semana, especialmente de martes a jueves, suelen ser más tran
 
 Como se trata de una atracción muy visitada y de primer nivel, y no de un secreto tranquilo, la estrategia práctica al estilo local pasa por elegir bien el horario más que por descubrir algo oculto. Reserva en línea con anticipación las entradas de Flower Dome, Cloud Forest y el OCBC Skyway para un horario específico; así es como los visitantes habituales evitan las filas en las taquillas que se forman a media mañana.
 
-La mayoría de los locales tratan las zonas exteriores gratuitas (Supertree Grove, los lagos, Bay East) como un paseo nocturno o una ruta para correr, más que como una parada turística diurna, y llegan una vez que ha pasado el peor calor. Dentro del recinto se favorecen los pagos sin efectivo: las tarjetas y los pagos móviles (incluido PayNow) son habituales en las taquillas y las cafeterías.
+La mayoría de los locales usan las zonas exteriores gratuitas que rodean los lagos y se extienden a lo largo del paseo de Bay East para pasear o correr al anochecer, más que como una parada turística diurna, y llegan una vez que ha pasado el peor calor. Dentro del recinto se favorecen los pagos sin efectivo: las tarjetas y los pagos móviles (incluido PayNow) son habituales en las taquillas y las cafeterías.
 
 El error más común de los visitantes es intentar ver ambos invernaderos y el Skyway en el mismo itinerario apretado junto con Marina Bay Sands o el Merlion; los jardines por sí solos ocupan cómodamente entre tres y cuatro horas, así que conviene combinarlos con una sola parada cercana más, como el Marina Barrage, en lugar de intentar abarcar todo el recorrido del frente marítimo en un solo día.
 

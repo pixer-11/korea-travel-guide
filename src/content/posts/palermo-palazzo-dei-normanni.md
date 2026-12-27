@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJRT-UYGTvGRMRxSv7Jhaj7HE
   name: Palazzo dei Normanni
-  address: 'Piazza del Parlamento, 1, 90129 Palermo PA, Italy'
+  address: Piazza del Parlamento, 1, 90129 Palermo PA, Italy
   rating: 4.5
   userRatingsTotal: 28915
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8209115536328174533&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8209115536328174533&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 38.1109199
   lng: 13.3534896
   phone: +39 091 705 5611
-  openingHours:
-    - 'Monday: 8:30 AM – 4:30 PM'
-    - 'Tuesday: 8:30 AM – 4:30 PM'
-    - 'Wednesday: 8:30 AM – 4:30 PM'
-    - 'Thursday: 8:30 AM – 4:30 PM'
-    - 'Friday: 8:30 AM – 4:30 PM'
-    - 'Saturday: 8:30 AM – 4:30 PM'
-    - 'Sunday: 8:30 AM – 1:00 PM'
   busyness:
     updated: 2026-09-12T00:00:00.000Z
     weekdayBusy:
@@ -51,43 +42,33 @@ place:
     weekendBusy:
       - 11
     venueId: ven_4548376a61684a37765378524d524776544759552d54524a496843
+  openingHours:
+    - 'Monday: 8:30 AM – 4:30 PM'
+    - 'Tuesday: 8:30 AM – 4:30 PM'
+    - 'Wednesday: 8:30 AM – 4:30 PM'
+    - 'Thursday: 8:30 AM – 4:30 PM'
+    - 'Friday: 8:30 AM – 4:30 PM'
+    - 'Saturday: 8:30 AM – 4:30 PM'
+    - 'Sunday: 8:30 AM – 12:30 PM'
+  hoursSource: https://www.federicosecondo.org/visita/
 tags:
   - palermo
   - museum
-quickAnswer: >-
-  Palazzo dei Normanni sits at the top of Palermo's Corso Vittorio Emanuele, and
-  the two things every visitor is chasing are the Cappella Palatina's gold
-  mosaics and a same-day ticket. It's open daily, though Sundays only run until
-  1pm, and it's well-visited enough that weekends between 11am and noon get
-  tight; go earlier, around 9am, or between 1pm and 2pm on a Saturday, for a calmer look at
-  the chapel.
+quickAnswer: Palazzo dei Normanni sits at the top of Palermo's Corso Vittorio Emanuele, and the two things every visitor is chasing are the Cappella Palatina's gold mosaics and a same-day ticket. It's open daily except on 25 December and 1 January, with last admission at 12:30pm on Sundays and public holidays. Weekends between 11am and noon get tight, so go around 9am or between 1pm and 2pm on a Saturday for a calmer look at the chapel.
 faq:
   - q: How much time should I budget for Palazzo dei Normanni?
-    a: >-
-      Plan on about an hour total: 20-25 minutes for the Cappella Palatina
-      alone, plus time for the Sala di Ruggero and any temporary exhibitions, if
-      they're open that day.
+    a: 'Plan on about an hour total: 20-25 minutes for the Cappella Palatina alone, plus time for the Sala di Ruggero and any temporary exhibitions, if they''re open that day.'
   - q: What are the opening hours?
-    a: >-
-      Monday to Saturday it's open 8:30am to 4:30pm; Sunday hours are shorter,
-      8:30am to 1pm only, so don't plan a Sunday afternoon visit.
+    a: Palace admission starts at 8:30am, with last entry at 4:30pm Monday to Saturday and 12:30pm on Sundays and public holidays. The whole complex closes on 25 December and 1 January. The chapel opens from 9am to 5pm Monday to Friday, from 8:30am to 5pm on Saturday and from 8:30am to 9:30am and 11:30am to 1pm on Sunday.
   - q: When is it quietest?
-    a: >-
-      On weekends, 9am to 10am runs calmer, as does 1pm to 2pm on Saturdays; try to avoid 11am to
-      noon on Saturdays and Sundays, when crowds peak.
+    a: On Saturdays, 9am to 10am and 1pm to 2pm run calmer. On Sundays, aim for 9am before the chapel closes for worship at 9:30am. Try to avoid 11am to noon on Saturdays and Sundays, when crowds peak.
   - q: Can I always see the Royal Apartments and Sala di Ruggero?
-    a: >-
-      Not guaranteed. The building still houses Sicily's regional parliament, so
-      certain rooms close on sitting days without notice; ask at the ticket desk
-      when you arrive.
+    a: Not guaranteed. The building still houses Sicily's regional parliament, and the Royal Apartments normally close on Tuesdays and Wednesdays. Thursday access can vary, so check the official website for your date.
   - q: How do I get there from central Palermo?
-    a: >-
-      It's a 15-20 minute walk from Quattro Canti down Corso Vittorio Emanuele,
-      passing Palermo Cathedral along the way; several buses also stop near
-      Piazza Indipendenza close to the entrance.
+    a: It's a 15-20 minute walk from Quattro Canti down Corso Vittorio Emanuele, passing Palermo Cathedral along the way; several buses also stop near Piazza Indipendenza close to the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-18'
+updatedDate: '2026-12-27'
 ---
 
 This is Sicily's oldest royal residence, and also its seat of government today, which is why half the building is roped off behind metal detectors and the other half is covered floor to ceiling in Byzantine gold. The Sicilian Regional Assembly meets in rooms upstairs from a 12th-century chapel. Few palaces anywhere ask you to hold both facts in your head at once.
@@ -100,7 +81,7 @@ Entry is on the square itself, through a courtyard where the ticket line forms. 
 
 ## The Cappella Palatina, and why you came
 
-The chapel is why the palace draws crowds who otherwise skip Sicilian government buildings. Commissioned by King Roger II around 1140, it packs three decorative traditions into one room: Byzantine mosaics on the walls and dome, a carved wooden muqarnas ceiling built by Arab craftsmen, and Norman-Romanesque architecture holding it all up.
+The chapel is why the palace draws crowds who otherwise skip Sicilian government buildings. Tank tops, shorts and miniskirts aren't allowed inside. Commissioned by King Roger II around 1140, it packs three decorative traditions into one room: Byzantine mosaics on the walls and dome, a carved wooden muqarnas ceiling built by Arab craftsmen, and Norman-Romanesque architecture holding it all up.
 
 The mosaics run wall to wall in gold ground, telling Old and New Testament scenes with a Christ Pantocrator staring down from the apse. Look up before you look around. The ceiling is a honeycomb of painted wooden cells, a technique imported from North Africa and found nowhere else in a Christian church at this scale.
 
@@ -110,11 +91,11 @@ Give the chapel itself 20 to 25 minutes minimum; it rewards slow looking more th
 
 Beyond the chapel, a staircase leads to the Sala di Ruggero, a room with 12th-century mosaics of hunting scenes, lions, peacocks, and palm trees, entirely secular in subject where the chapel below is sacred. This is one of the few surviving Norman-era rooms outside the chapel itself.
 
-Access to the Royal Apartments depends on parliamentary business. Because the Assembly still sits here, certain rooms close without notice on sitting days. If seeing the Sala di Ruggero matters to you, ask at the ticket desk when you arrive rather than assuming it's included.
+Access to the Royal Apartments depends on parliamentary business. The apartments normally close on Tuesdays and Wednesdays, and Thursday access can vary. If seeing the Sala di Ruggero matters to you, ask at the ticket desk when you arrive rather than assuming it's included.
 
 ## Working around the parliament's schedule
 
-Hours run 8:30am to 4:30pm Monday through Saturday, and only 8:30am to 1pm on Sunday, so a Sunday afternoon plan will find the doors shut. Build in roughly an hour for the chapel and apartments combined, more if you linger over the mosaics or catch a temporary exhibition in the palace's other halls.
+Palace admission starts at 8:30am, with last entry at 4:30pm Monday to Saturday and 12:30pm on Sundays and public holidays. The whole complex closes on 25 December and 1 January. The chapel opens from 9am to 5pm Monday to Friday and from 8:30am to 5pm on Saturday. On Sundays it opens from 8:30am to 9:30am, then again after Mass from 11:30am to 1pm. Build in roughly an hour for the chapel and apartments combined, more if you linger over the mosaics or catch a temporary exhibition in the palace's other halls.
 
 Because this is a functioning government building, not just a museum, expect occasional closures of specific rooms for official events. This isn't a quirk to work around so much as a fact to accept: check the current situation at the ticket desk rather than planning around a fixed floor plan.
 
@@ -122,7 +103,7 @@ Because this is a functioning government building, not just a museum, expect occ
 
 The palace is a well-visited stop on Palermo's main tourist route, and it earns that popularity, so don't expect to have the chapel to yourself. Weekend crowds build steadily and peak between 11am and noon; that hour is worth avoiding if you can help it.
 
-Weekend mornings from 9am to 10am, or 1pm to 2pm on a Saturday, run noticeably calmer, based on the crowd forecast. Weekday visits spread the crowd out more evenly across the day. Either way, arriving close to the 8:30am opening gives you the best shot at photographing the mosaics without a shuffling line of tour groups between you and the apse.
+Saturdays from 9am to 10am or 1pm to 2pm run noticeably calmer. On Sundays, aim for 9am before the chapel closes for worship at 9:30am. Weekday visits spread the crowd out more evenly across the day. Arriving close to the chapel's opening time, 9am on weekdays and 8:30am at weekends, gives you the best shot at photographing the mosaics without a shuffling line of tour groups between you and the apse.
 
 ## Reading the muqarnas ceiling without a guide
 

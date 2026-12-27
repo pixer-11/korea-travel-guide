@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hyderabad-chowmahalla-palace
-srcHash: '21460d55d76b'
+srcHash: '731fa7b148bf'
 title: 'Palacio de Chowmahalla: Guía de Viaje de Hyderabad'
 description: El Palacio de Chowmahalla, antigua sede del poder de los Nizams cerca de Charminar, en el casco antiguo de Hyderabad, se disfruta mejor una mañana de entre semana justo a la apertura, para evitar las multitudes de autobuses turísticos y el calor del mediodía.
-quickAnswer: El Palacio de Chowmahalla, antigua sede del poder de los Nizams cerca de Charminar, en el casco antiguo de Hyderabad, se disfruta mejor una mañana de entre semana justo a la apertura, para evitar las multitudes de autobuses turísticos y el calor del mediodía. Reserva unas dos horas para recorrer los cuatro patios, la sala de audiencias Khilwat Mubarak y la colección de coches antiguos, y ve en autorickshaw o caminando desde Charminar/Laad Bazaar en lugar de intentar ir en coche. Es un sitio patrimonial muy visitado y de entrada con ticket, no un hallazgo escondido, así que elegir bien el momento de la visita importa más que encontrarlo.
+quickAnswer: El Palacio de Chowmahalla, antigua sede del poder de los Nizams cerca de Charminar, en el casco antiguo de Hyderabad, se disfruta mejor una mañana de entre semana justo a la apertura, para evitar las multitudes de autobuses turísticos y el calor del mediodía. Reserva unas dos horas para recorrer los dos patios, la sala de audiencias Khilwat Mubarak y la colección de coches antiguos, y ve en autorickshaw o caminando desde Charminar/Laad Bazaar en lugar de intentar ir en coche. Es un sitio patrimonial muy visitado y de entrada con ticket, no un hallazgo escondido, así que elegir bien el momento de la visita importa más que encontrarlo.
 faq:
   - q: ¿Cómo se llega al Palacio de Chowmahalla?
     a: Está en el casco antiguo de Hyderabad, en Khilwath Road, a poca distancia a pie (menos de 10 minutos) al sur de Charminar y Laad Bazaar. La mayoría de los visitantes llega en autorickshaw desde donde se alojan, ya que el estacionamiento en la calle cerca del palacio es limitado.
   - q: ¿Cuánto tiempo debería pasar en el palacio?
-    a: Calcula unas dos horas para ver bien los cuatro patios, la sala de audiencias Khilwat Mubarak, la galería de textiles y la colección de coches antiguos sin apresurarte.
+    a: Calcula unas dos horas para ver bien los dos patios, la sala de audiencias Khilwat Mubarak, la galería de textiles y la colección de coches antiguos sin apresurarte.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Ve justo a la hora de apertura una mañana de entre semana. Este es uno de los monumentos más visitados de Hyderabad, así que los grupos turísticos y las multitudes de fin de semana se acumulan rápido a media mañana y se mantienen numerosas durante toda la tarde.
   - q: ¿Qué más hay cerca?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Se viene a Chowmahalla por ese momento en que cruzas la puerta y el ruido de Khilwath Road simplemente desaparece. Cuatro patios se despliegan en secuencia, cada uno más silencioso y solemne que el anterior, hasta llegar al Khilwat Mubarak, la sala de audiencias donde los Nizams de Hyderabad recibían a la corte bajo hileras de arañas de cristal. Las arcadas de color amarillo pálido, los estanques reflectantes que recorren el centro del piso de mármol, la enorme escala del lugar: esto es lo que queda de una dinastía que gobernó uno de los estados principescos más ricos de la India previa a la independencia, y todavía se percibe como una sede activa de poder, más que como una simple pieza de museo.
+Se viene a Chowmahalla por ese momento en que cruzas la puerta y el ruido de Khilwath Road simplemente desaparece. Dos patios se suceden uno tras otro hasta que llegas al Khilwat Mubarak, la sala de audiencias donde los Nizams de Hyderabad recibían a la corte bajo hileras de arañas de cristal. Las arcadas de color amarillo pálido, los estanques reflectantes que recorren el centro del piso de mármol, la enorme escala del lugar: esto es lo que queda de una dinastía que gobernó uno de los estados principescos más ricos de la India previa a la independencia, y todavía se percibe como una sede activa de poder, más que como una simple pieza de museo.
 
 ## Cómo llegar
 
@@ -32,7 +32,7 @@ Las calles del casco antiguo se estrechan bastante cerca del palacio, y el estac
 
 Empieza en el Khilwat Mubarak, la pieza central del palacio, donde el Nizam recibía a sus visitantes y donde su trono de mármol todavía se encuentra bajo un techo de arañas de cristal belgas: intenta contarlas y perderás la cuenta mucho antes de llegar a la pared del fondo. Desde ahí, el recorrido continúa por el Council Hall (Salón del Consejo), una torre del reloj que ha mantenido una precisión notable desde el siglo XIX, y una galería de trajes y textiles con los brocados y turbantes que realmente usaba la familia real.
 
-No te pierdas el patio que alberga la colección de coches antiguos: una flota de viejos Rolls-Royce del Nizam y otros clásicos, estacionados como si esperaran que él saliera en cualquier momento. El patio de Bara Imam, la sección más antigua que se conserva del palacio, tiene una quietud que no se encuentra en las salas frontales más concurridas; la luz entra de otra manera por sus arcos al final de la tarde.
+No te pierdas el patio que alberga la colección de coches antiguos: una flota de viejos Rolls-Royce del Nizam y otros clásicos, estacionados como si esperaran que él saliera en cualquier momento. El Patio Sur, la parte más antigua del conjunto, alberga cuatro palacios. En el Patio Norte, el largo corredor llamado Bara Imam tiene una quietud que no se encuentra en las salas más concurridas de la entrada. Al final de la tarde, la luz entra de otra manera por sus arcos.
 
 ## Cuándo ir
 
@@ -42,7 +42,7 @@ Las mañanas de invierno (de noviembre a febrero) son las más agradables en cua
 
 ## Cómo visitarlo como un local
 
-Compra tu entrada en la taquilla cerca del acceso; suelen aceptar tanto efectivo como tarjeta, pero conviene llevar algo de efectivo de respaldo, ya que los lectores de tarjeta en sitios patrimoniales pueden fallar. Los permisos de fotografía para cámaras (no para celulares) normalmente tienen un costo adicional, así que decide antes de hacer la fila si vas a llevar una cámara propia.
+Compra tu entrada en la taquilla cerca del acceso; suelen aceptar tanto efectivo como tarjeta, pero conviene llevar algo de efectivo de respaldo, ya que los lectores de tarjeta en sitios patrimoniales pueden fallar. El permiso de fotografía del palacio solo cubre el uso de celulares, así que no cuentes con poder usar una cámara aparte.
 
 Como se trata de una parada muy transitada en cualquier itinerario por Hyderabad, el error más común de los visitantes es tratarla como un complemento rápido de 20 minutos a la visita de Charminar; apresurar el paso por el Khilwat Mubarak significa perderse por completo la galería de textiles y el patio de los coches, ambos con mucho que ofrecer si se recorren con calma.
 

@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJS9HC895RqEcR_IovsNVoDng
   name: Berlin Cathedral
-  address: 'Am Lustgarten, 10178 Berlin, Germany'
+  address: Am Lustgarten, 10178 Berlin, Germany
   rating: 4.6
   userRatingsTotal: 47952
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8650967201218530044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8650967201218530044&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 52.5190608
   lng: 13.401078
   phone: +49 30 20269136
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 12:00 – 5:00 PM'
   busyness:
     updated: 2026-10-05T00:00:00.000Z
     weekdayQuiet:
@@ -56,6 +47,15 @@ place:
       - 15
       - 16
     venueId: ven_676e446f564e73766f495f5263457152353938434839534a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 12:00 PM – 6:00 PM'
+  hoursSource: https://www.berlinerdom.de/besuchen-wissen/service/besucherservice/
 tags:
   - berlin
   - historic site
@@ -67,32 +67,18 @@ quickAnswer: >-
   9am–10am on Saturday; avoid weekends from 11am–5pm, when it is busiest.
 faq:
   - q: When is the quietest time to visit Berlin Cathedral?
-    a: >-
-      Weekdays from 9am to 11am, and Saturdays from 9am to 10am. Try not to come
-      at weekends between 11am and 5pm, the busiest stretch. On Sunday it opens
-      only at 12pm, so the whole visiting day falls in that busy window.
+    a: Weekdays from 9am to 11am, and Saturdays from 9am to 10am. Try not to come at weekends between 11am and 5pm, the busiest stretch. On Sunday it opens only at 12pm, so almost the whole visiting day falls in that busy window.
   - q: How do I get to Berlin Cathedral?
-    a: >-
-      Take the U5 to Museumsinsel, a few minutes' walk away. Buses 100 and 300
-      stop at Lustgarten, right in front. Hackescher Markt S-Bahn station (S3,
-      S5, S7, S9) is about ten minutes' walk across the Spree.
+    a: Take the U5 to Museumsinsel, a few minutes' walk away. Buses 100 and 300 stop at Lustgarten, right in front. Hackescher Markt S-Bahn station (S3, S5, S7, S9) is about ten minutes' walk across the Spree.
   - q: How long should I spend at Berlin Cathedral?
-    a: >-
-      Allow one and a half to two hours to see the Sermon Church, climb the 270
-      steps to the dome walkway and walk through the Hohenzollern crypt.
+    a: Allow one and a half to two hours to see the Sermon Church, climb the 270 steps to the dome walkway and walk through the Hohenzollern crypt.
   - q: What are the opening hours?
-    a: >-
-      Monday to Friday 9am–6pm, Saturday 9am–5pm and Sunday 12pm–5pm. Services
-      and concerts can close parts of the building, so check the official
-      calendar before you go.
+    a: Monday to Saturday from 9am to 6pm and Sunday from 12pm to 6pm. Last admission is one hour before closing, normally at 5pm. Services and concerts can close parts of the building, so check the official calendar before you go.
   - q: Is the dome climb hard?
-    a: >-
-      It is 270 steps on a staircase that gets narrow in places, with no lift to
-      the top. Most reasonably fit visitors manage it in 20 to 30 minutes,
-      including the walk around the outside of the dome.
+    a: It is 270 steps on a staircase that gets narrow in places, with no lift to the top. Most reasonably fit visitors manage it in 20 to 30 minutes, including the walk around the outside of the dome.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2026-12-27'
 ---
 ## A green dome over the Lustgarten
 
@@ -145,15 +131,15 @@ It is low, dim and quieter than the church above. Most people walk through in 15
 
 These are the practical rules that matter here.
 
-**Time it by the crowd figures.** Weekdays are calmest from 9am to 11am, and Saturdays from 9am to 10am. Don't plan a weekend visit for 11am to 5pm. Those are the busiest hours, and on Sunday that is the entire visiting day.
+**Time it by the crowd figures.** Weekdays are calmest from 9am to 11am, and Saturdays from 9am to 10am. Don't plan a weekend visit for 11am to 5pm. Those are the busiest hours, and on Sunday that is almost the entire visiting day.
 
-**Know the hours.** It opens 9am–6pm Monday to Friday and 9am–5pm on Saturday. On Sunday it opens only from 12pm to 5pm, because the morning belongs to worship. On a two-day weekend trip, go on Saturday at 9am.
+**Know the hours.** It opens from 9am to 6pm Monday to Saturday. On Sunday it opens from 12pm to 6pm, because the morning belongs to worship. Last admission is one hour before closing, normally at 5pm. On a two-day weekend trip, go on Saturday at 9am.
 
 **Buy before you queue.** Tickets are sold at the entrance and on the cathedral's official website, which also lists current prices. Booking ahead means you join the entry line rather than the ticket line.
 
 **Behave as you would in church.** Services, prayers and concerts take place throughout the year. Parts of the building may close to sightseers while they happen, so check the official calendar on the day. Keep your voice down in the Sermon Church, and take your hat off.
 
-**Consider a concert instead.** The Sauer organ is played at services and at organ recitals. Hearing it fill the dome tells you more than any photograph of the pipes.
+**Consider a concert instead.** The Sauer organ is played at services and at organ recitals, except during restoration work planned from early January to 21 March 2027. Hearing it fill the dome tells you more than any photograph of the pipes.
 
 ## After the Dom: the island on your doorstep
 

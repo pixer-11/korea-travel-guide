@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malang-museum-angkut
-srcHash: '3cf52a55dcf0'
+srcHash: '9b2cd4905766'
 title: 'Museum Angkut: Guía de viaje de Malang (4,7★)'
 description: 'El Museum Angkut, en Batu, cerca de Malang, es un museo temático de transporte y decorados de cine donde coches clásicos, tanques y motocicletas conviven con escenografías a escala real de Hollywood, Europa y Las Vegas. 4,7★ (58.706 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museum Angkut, en Batu, cerca de Malang, es un museo temático de transporte y decorados de cine donde coches clásicos, tanques y motocicletas conviven con escenografías a escala real de Hollywood, Europa y Las Vegas. Abre todos los días de 12 del mediodía a 8 de la tarde, y el momento más tranquilo es justo después de la apertura entre semana; los fines de semana, la afluencia crece rápido entre las 14:00 y las 19:00. Reserva entre tres y cuatro horas, y ve por la tarde-noche para disfrutar de la zona de Vegas Land iluminada con neones.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicar al Museum Angkut?
     a: Calcula entre tres y cuatro horas para recorrer sin prisas las salas de vehículos y las zonas temáticas de decorados de cine, como Hollywood y Las Vegas Land.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana la tranquilidad se mantiene en toda la franja de apertura, de 12 a 20 horas. Los fines de semana, la última hora, de 19:00 a 20:00, es el momento con menos gente.
+    a: Entre semana la tranquilidad se mantiene en toda la franja de apertura, de 12 a 20 horas. Los fines de semana, llega a mediodía para evitar las aglomeraciones de la tarde o quédate hasta la última hora, de 19:00 a 20:00, que es cuando hay menos gente. Si necesitas canjear tu entrada, llega antes de las 19:00.
   - q: ¿Cuándo conviene evitar la visita?
     a: Si es posible, evita las tardes de fin de semana entre las 14:00 y las 19:00; es cuando los grupos turísticos y las familias generan las esperas más largas en los puntos fotográficos.
   - q: ¿Cómo se llega desde la ciudad de Malang?
@@ -26,7 +26,7 @@ A partir de ahí, el museo se vuelve cinematográfico: una zona de Hollywood con
 
 ## Cómo llegar a Batu desde Malang
 
-El Museum Angkut se encuentra en Jl. Sultan Agung No.2, Ngaglik, en Kota Batu, a unos 20 o 25 minutos en coche desde el centro de Malang, aunque el trayecto se alarga con el tráfico de fin de semana al subir la colina hacia Batu.
+El Museum Angkut se encuentra en Jl. Terusan Sultan Agung No. 2, Ngaglik, en Kota Batu, a unos 20 o 25 minutos en coche desde el centro de Malang, aunque el trayecto se alarga con el tráfico de fin de semana al subir la colina hacia Batu.
 
 - Grab o Gojek desde la ciudad de Malang cubren la ruta con fiabilidad y son la opción más sencilla para viajeros solos o parejas.
 - Alquilar un coche o una moto da más flexibilidad si vas a combinar la visita con otras atracciones de Batu, como Jatim Park o Selecta.
@@ -40,7 +40,7 @@ El museo abre todos los días a mediodía y cierra a las 8 de la tarde, así que
 
 Entre semana, toda la franja de 12 a 20 horas se mantiene relativamente tranquila, por lo que cualquier tarde de un día laborable es una apuesta segura si tu agenda lo permite. Los fines de semana son otra historia: la afluencia aumenta de forma constante a partir de las 14:00 y se mantiene alta hasta las 19:00, justo cuando los autobuses de turistas y las familias recorren las zonas de Hollywood y Vegas.
 
-Si solo puedes ir un sábado o un domingo, apunta a la última hora, de 19:00 a 20:00, cuando la gente empieza a dispersarse y, además, los decorados iluminados con neón lucen mejor. Llegar justo a mediodía en fin de semana también te permite evitar lo peor de la avalancha de media tarde.
+Si solo puedes ir un sábado o un domingo, llega justo a mediodía para evitar lo peor de las aglomeraciones de media tarde. Si prefieres ir al anochecer, llega antes de las 19:00 para canjear tu entrada y quédate hasta la última hora, cuando la gente empieza a dispersarse y, además, los decorados iluminados con neón lucen mejor.
 
 ## Qué llevar y cómo funcionan las entradas
 
@@ -57,7 +57,7 @@ El Museum Angkut está diseñado en torno a las fotos, y con más de 50.000 opin
 
 En los puntos con más gente rige una norma tácita de rotación rápida: haz tus dos o tres fotos, apártate y deja paso al siguiente grupo. Aplicar esto en la réplica de la escalera del Titanic y en la calle principal de Hollywood mantiene el flujo y evita la tensión que surge cuando alguien se instala para una sesión de fotos completa.
 
-Visitar por la tarde-noche resuelve buena parte de este problema de forma natural, ya que la calma posterior a las 19:00 los fines de semana, sumada a la tranquilidad habitual entre semana, reduce la competencia por el mismo ángulo. Si quieres las fotos de Vegas Land con neones y sin gente en el encuadre, esa franja tardía es tu mejor opción.
+Visitar por la tarde-noche resuelve buena parte de este problema de forma natural, ya que la calma posterior a las 19:00 los fines de semana, sumada a la tranquilidad habitual entre semana, reduce la competencia por el mismo ángulo. Si quieres las fotos de Vegas Land con neones y sin gente en el encuadre, quédate hasta esa última hora.
 
 ## A dónde ir después
 

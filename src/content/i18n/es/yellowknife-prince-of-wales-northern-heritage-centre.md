@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: yellowknife-prince-of-wales-northern-heritage-centre
-srcHash: 'c1dd10757bfa'
+srcHash: 'ab8df1b90e28'
 title: 'Prince of Wales Northern Heritage Centre: guía de viaje de Yellowknife'
 description: El Prince of Wales Northern Heritage Centre es el museo territorial de los Territorios del Noroeste. Con una valoración de 4.7★ (911 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: El Prince of Wales Northern Heritage Centre es el museo territorial de los Territorios del Noroeste. Se encuentra en 4750 48 St, a orillas del lago Frame, junto a la Asamblea Legislativa y a poca distancia a pie del centro de Yellowknife. Calcule entre 1.5 y 2 horas para recorrerlo. Cierra los lunes, y los jueves permanece abierto hasta las 8:30pm, por lo que ese día resulta el más cómodo para combinar la visita con una salida nocturna en busca de la aurora boreal.
+quickAnswer: El Prince of Wales Northern Heritage Centre es el museo territorial de los Territorios del Noroeste. Se encuentra en 4750 48 St, a orillas del lago Frame, junto a la Asamblea Legislativa y a poca distancia a pie del centro de Yellowknife. Calcule entre 1.5 y 2 horas para recorrerlo. Cierra los lunes no festivos, el día de Navidad y el de Año Nuevo, pero abre los demás festivos oficiales. Los jueves y el último sábado de cada mes permanece abierto hasta las 8:30pm, lo que facilita combinar la visita con una salida nocturna en busca de la aurora boreal.
 faq:
   - q: ¿Dónde está el Prince of Wales Northern Heritage Centre y cómo se llega?
     a: Se encuentra en 4750 48 St, a orillas del lago Frame y junto a la Asamblea Legislativa de los Territorios del Noroeste. Desde el centro de Yellowknife se llega con un paseo corto y llano, y el sendero del lago Frame pasa muy cerca. Dispone de aparcamiento en el propio recinto.
   - q: ¿Qué días cierra?
-    a: Cierra los lunes. De martes a domingo abre de 10am a 5pm, y los jueves amplía su horario hasta las 8:30pm. Los horarios pueden variar según la temporada y en días festivos, así que consulte el sitio oficial antes de ir.
+    a: Abre de martes a domingo de 10am a 5pm y amplía su horario hasta las 8:30pm los jueves y el último sábado de cada mes. Los lunes solo abre si son festivos oficiales. Cierra el día de Navidad y el de Año Nuevo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes necesita entre 1.5 y 2 horas para recorrer las salas permanentes. Reserve más tiempo si le interesa alguna exposición temporal o si piensa recorrer después parte del sendero del lago Frame.
   - q: ¿Pueden los visitantes consultar los Archivos de los Territorios del Noroeste?
@@ -45,11 +45,11 @@ El sendero del lago Frame (Frame Lake Trail) rodea el lago y pasa junto al edifi
 
 ## Cuándo ir
 
-Abre de martes a domingo, de 10am a 5pm, y cierra los lunes. La excepción es el jueves, cuando el horario se amplía hasta las 8:30pm. Los horarios de los museos suelen variar según la temporada y en torno a los días festivos, de modo que antes de salir consulte en el sitio oficial el calendario del mes en curso.
+Abre de martes a domingo, de 10am a 5pm. Los jueves y el último sábado de cada mes permanece abierto hasta las 8:30pm. Cierra el día de Navidad y el de Año Nuevo.
 
 La apertura prolongada de los jueves cobra importancia en temporada de auroras. Las excursiones nocturnas suelen salir a última hora de la noche, y el museo le ofrece un refugio cálido para la tarde y el comienzo de la noche. La mayoría de los visitantes dedica entre 1.5 y 2 horas a la visita. Reserve más tiempo si alguna exposición temporal despierta su interés.
 
-Si solo tiene libre un lunes, busque otro plan: encontrará las puertas cerradas.
+Si solo tiene libre un lunes, podrá visitar el museo si ese día es festivo oficial, salvo en Navidad y Año Nuevo. Los lunes no festivos encontrará las puertas cerradas.
 
 ## En las salas: parkas, objetos y normas de cortesía
 

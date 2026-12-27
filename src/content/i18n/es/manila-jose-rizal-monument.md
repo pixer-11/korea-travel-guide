@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: manila-jose-rizal-monument
-srcHash: '77568e14c0e4'
+srcHash: 'b2ef6f795085'
 title: 'Monumento a José Rizal: Guía de viaje de Manila (4.6★)'
-description: 'El Monumento a José Rizal se encuentra en el extremo de Roxas Boulevard del parque Rizal, en Ermita, Manila, y permanece abierto las 24 horas, aunque el cambio de guardia y la mejor luz se dan a primera hora de la mañana o cerca del atardecer. 4.6★ (3,252 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Monumento a José Rizal se encuentra en el extremo de Roxas Boulevard del parque Rizal, en Ermita, Manila, y permanece abierto las 24 horas, aunque el cambio de guardia y la mejor luz se dan a primera hora de la mañana o cerca del atardecer. Al tratarse de un lugar muy conocido, los fines de semana de 7:00 a 23:00 son los momentos de mayor afluencia, así que conviene ir un día laborable por la mañana. Calcule entre 30 y 45 minutos para el monumento en sí, más tiempo si además recorre el parque que lo rodea.
+description: 'El Monumento a José Rizal se encuentra en el extremo de Roxas Boulevard del parque Rizal, en Ermita, Manila, y permanece abierto de 5:00 a 22:00, aunque el cambio de guardia y la mejor luz se dan a primera hora de la mañana o cerca del atardecer. 4.6★ (3,252 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Monumento a José Rizal se encuentra en el extremo de Roxas Boulevard del parque Rizal, en Ermita, Manila, y permanece abierto de 5:00 a 22:00, aunque el cambio de guardia y la mejor luz se dan a primera hora de la mañana o cerca del atardecer. Al tratarse de un lugar muy conocido, los fines de semana de 7:00 a 22:00 son los momentos de mayor afluencia, así que conviene ir un día laborable por la mañana. Calcule entre 30 y 45 minutos para el monumento en sí, más tiempo si además recorre el parque que lo rodea.
 faq:
   - q: ¿Cuánto cuesta visitar el Monumento a José Rizal?
     a: 'Nada: es un monumento público y gratuito dentro del parque Rizal, sin entrada ni para el monumento ni para la plaza que lo rodea.'
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Los fines de semana de 7:00 a 23:00 son el tramo de mayor afluencia, así que una mañana entre semana ofrece mucho más espacio alrededor del monumento.
+    a: Los fines de semana de 7:00 a 22:00 son el tramo de mayor afluencia, así que una mañana entre semana ofrece mucho más espacio alrededor del monumento.
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos leyendo las placas y viendo la ceremonia de la guardia, y más tiempo si además continúan por el resto del parque Rizal.
   - q: ¿Cómo llegar en transporte público?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-Esto no es solo una estatua: es el lugar exacto donde el héroe nacional de Filipinas fue fusilado en 1896. Se viene aquí para pisar el mismo sitio donde ocurrió esa historia, no solo para contemplar una figura de bronce sobre un pedestal.
+Esto no es solo una estatua: es la tumba del héroe nacional de Filipinas. Para pisar el lugar exacto donde Rizal fue fusilado el 30 de diciembre de 1896, diríjase al cercano Light and Sound Complex.
 
 El monumento en sí es de escala modesta: una escultura de bronce de José Rizal de pie, con un abrigo largo y un libro en la mano, respaldada por un obelisco de granito. Lo que le da fuerza es el entorno: una plaza abierta frente a la bahía de Manila, con el murmullo lejano del tráfico de Roxas Boulevard a la espalda y, la mayoría de los días, grupos de escolares sentados con las piernas cruzadas sobre el pavimento durante alguna excursión.
 
@@ -34,7 +34,7 @@ El monumento marca el extremo suroeste del parque Rizal (Luneta), justo donde Ro
 
 ## Qué verá
 
-El monumento se alza dentro de un pequeño estanque reflectante, a menudo rodeado por una baja cerca de cadena, con dos guardias ceremoniales apostados cerca. Placas de bronce en la base narran las últimas palabras de Rizal y la historia de su ejecución en ese mismo lugar.
+El monumento se alza dentro de un pequeño estanque reflectante, a menudo rodeado por una baja cerca de cadena, con dos guardias ceremoniales apostados cerca. Las placas de bronce de la base recogen las últimas palabras de Rizal y relatan cómo fue ejecutado cerca de allí.
 
 Detrás del monumento, una llama eterna y un relieve escultórico que representa su muerte añaden peso a la visita. Alrededor, el parque Rizal se abre en amplios prados, fuentes y un jardín chino y japonés a poca distancia a pie.
 
@@ -48,7 +48,7 @@ Llegue unos minutos antes y ubíquese cerca de la cerca: la ceremonia atrae ráp
 
 ## Cuándo ir
 
-El monumento permanece abierto las 24 horas todos los días, así que no hay horario de puertas que respetar. Aun así, la experiencia cambia bastante según el momento en que se visite.
+El parque Rizal abre de 5:00 a 22:00 todos los días, incluidos los festivos. Aun así, la experiencia cambia bastante según el momento en que se visite.
 
 - **Primera hora de la mañana (6:00-8:00):** Aire más fresco, corredores dando vueltas al parque y una luz más suave para las fotos.
 - **Mediodía:** Sol directo y poca sombra; conviene llevar agua y sombrero.

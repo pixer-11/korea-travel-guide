@@ -20,6 +20,7 @@ import {
   stopsHashOf,
   itineraryRegions,
   structuralIssues,
+  tooThinYet,
   fallbackWhy,
   parkIfStopGone,
   symmetricDiffSize,
@@ -551,6 +552,20 @@ test('structuralIssues: a sound plan has none, although nothing is written yet',
 test('structuralIssues: names what no text can mend', () => {
   assert.match(check(solved(['a', 'morning', 120], ['b', 'lunch', 60], ['gone', 'afternoon', 120])).join('\n'), /MISSING-POST/);
   assert.match(check(solved(['b', 'lunch', 60], ['d', 'lunch', 60], ['a', 'morning', 120])).join('\n'), /STOP-MISPLACED/);
+});
+
+test('tooThinYet: a first longer stay that cannot fill a day is not a failure', () => {
+  const short = 'DAY-TOTAL-TOO-SHORT: ho-chi-minh-city-5-days.md — day 2 totals 178 min (floor 240)';
+  assert.equal(tooThinYet({ onSite: false, broken: [short] }), true);
+  assert.equal(tooThinYet({ onSite: true, broken: [short] }), false, 'a page people read must not go stale in silence');
+  assert.equal(tooThinYet({ onSite: false, broken: [short, 'MISSING-POST: x'] }), false, 'a plan that is wrong is a fault of ours');
+  assert.equal(tooThinYet({ onSite: false, broken: [] }), false);
+});
+
+test('tooThinYet: the words are the ones the validator writes', () => {
+  const posts = TEST_POSTS.map((p) => ({ ...p, body: 'Allow 60 minutes here.' }));
+  const broken = structuralIssues({ label: 'testcity-1-days.md', city: 'TestCity', country: 'Testland', days: 1, result: solved(['a', 'morning', 60], ['b', 'lunch', 60], ['c', 'afternoon', 60]), posts });
+  assert.equal(tooThinYet({ onSite: false, broken }), true, broken.join(' | '));
 });
 
 // ── the title people find the page by ──────────────────────────────────────

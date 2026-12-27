@@ -1,6 +1,6 @@
 ---
 title: 'Urquhart Castle: Inverness Travel Guide (4.5★)'
-description: Urquhart Castle sits on the shore of Loch Ness just south of Drumnadrochit, about a 25-minute drive down the A82 from Inverness, and it's open daily from 9:30am to 4:30pm. 4.5★ (29,272 reviews). What visitors say, hours, and tips.
+description: Urquhart Castle sits on the shore of Loch Ness just south of Drumnadrochit, about a 25-minute drive down the A82 from Inverness. It opens at 9:30am and closes at 4:30pm in winter, later in the warmer months. 4.5★ (29,272 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Inverness
 category: hidden-gem
@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJC2d4AeITj0gR8C09zc8mYZk
   name: Urquhart Castle
-  address: 'Drumnadrochit, Inverness IV63 6XJ, UK'
+  address: Drumnadrochit, Inverness IV63 6XJ, UK
   rating: 4.5
   userRatingsTotal: 29272
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11052157634487332336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11052157634487332336&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 57.32413989999999
   lng: -4.442001299999999
   phone: +44 1456 450551
-  openingHours:
-    - 'Monday: 9:30 AM – 4:30 PM'
-    - 'Tuesday: 9:30 AM – 4:30 PM'
-    - 'Wednesday: 9:30 AM – 4:30 PM'
-    - 'Thursday: 9:30 AM – 4:30 PM'
-    - 'Friday: 9:30 AM – 4:30 PM'
-    - 'Saturday: 9:30 AM – 4:30 PM'
-    - 'Sunday: 9:30 AM – 4:30 PM'
   busyness:
     updated: 2026-10-01T00:00:00.000Z
     weekdayBusy:
@@ -52,43 +43,25 @@ place:
       - 14
       - 15
     venueId: ven_6b5a596d38637a393043385267306a54496541346432434a496843
+  hoursOmitted: Closing times change with the season.
 tags:
   - inverness
   - hidden gem
-quickAnswer: >-
-  Urquhart Castle sits on the shore of Loch Ness just south of Drumnadrochit,
-  about a 25-minute drive down the A82 from Inverness, and it's open daily from
-  9:30am to 4:30pm. On weekends the calmest hour is 10am–11am, and from 1pm to
-  4pm the site is at its fullest, so book a timed ticket and arrive early. Give
-  yourself two hours for the film, the ruin and the shoreline.
+quickAnswer: Urquhart Castle sits on the shore of Loch Ness just south of Drumnadrochit, about a 25-minute drive down the A82 from Inverness. It opens at 9:30am and closes at 4:30pm in winter, later in the warmer months. On weekends the calmest hour is 10am–11am, and from 1pm to 4pm the site is at its fullest, so book a timed ticket and arrive early. Give yourself two hours for the film, the ruin and the shoreline.
 faq:
   - q: When is the quietest time to visit Urquhart Castle?
-    a: >-
-      On weekends the quietest hour is 10am to 11am. Avoid 1pm to 4pm on
-      weekends, the busiest stretch, when coach tours and cruise passengers
-      overlap.
+    a: On weekends the quietest hour is 10am to 11am. Avoid 1pm to 4pm on weekends, the busiest stretch, when coach tours and cruise passengers overlap.
   - q: How do I get to Urquhart Castle from Inverness without a car?
-    a: >-
-      Scottish Citylink coaches on the Inverness to Fort William route along the
-      A82 stop at the castle entrance. Several Loch Ness cruises from the
-      Inverness end also stop at the castle's jetty.
+    a: Scottish Citylink coaches on the Inverness to Fort William route along the A82 stop at the castle entrance. Several Loch Ness cruises from the Inverness end also stop at the castle's jetty.
   - q: What are Urquhart Castle's opening hours?
-    a: >-
-      It's open every day from 9:30am to 4:30pm. Last entry is before closing
-      time, so arrive well before 4:30pm.
+    a: The castle normally opens at 9:30am. It closes at 4:30pm from November to March, 8:15pm from April to August, 6pm in September and 5pm in October. Last entry is an hour before closing. It's closed on 25 and 26 December and keeps shorter hours on 24 December and 1 January.
   - q: How long should I spend at Urquhart Castle?
-    a: >-
-      Allow about two hours for the visitor centre film, the walk down, the
-      Grant Tower climb and the shoreline. Add time if you want to sit in the
-      café or take photos.
+    a: Allow about two hours for the visitor centre film, the walk down, the Grant Tower climb and the shoreline. Add time if you want to sit in the café or take photos.
   - q: What is there to see near Urquhart Castle?
-    a: >-
-      Drumnadrochit and the Loch Ness Centre are a few minutes north. Fort
-      Augustus and the Caledonian Canal locks are further south on the A82, and
-      Inverness is about half an hour's drive away.
+    a: Drumnadrochit and the Loch Ness Centre are a few minutes north. Fort Augustus and the Caledonian Canal locks are further south on the A82, and Inverness is about half an hour's drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-27'
 ---
 
 ## A ruin on a headland
@@ -101,7 +74,7 @@ Then the ruin opens out below you. Grey stone walls run the length of a rocky pr
 
 This is one of the most-visited castles in Scotland, and the setting explains most of that. The site has been fortified since the medieval period. The Grant family were granted it in 1509, and much of the stonework you see dates from their time. In 1692 government troops blew up the gatehouse so that Jacobites could not use it, and the castle was never rebuilt.
 
-The visit runs in a set order:
+Here's the usual order for a visit, though early arrivals can save the film for the way out:
 
 - **The film**: a short screening inside the visitor centre ends with the screen lifting away to show the castle through the window. Catch it before you head down.
 - **The path down**: a sloped walkway drops to the ruin. It is steady but steep in places, so allow time for the climb back up.
@@ -109,9 +82,9 @@ The visit runs in a set order:
 - **The Grant Tower**: climb the narrow stair for the highest view over the loch. It's the part of the visit people queue for.
 - **The shoreline**: small paths lead down to the water at the foot of the walls.
 
-## Getting to Drumnadrochit
+## Getting to Urquhart Castle
 
-The castle is on the A82, about two miles south of Drumnadrochit village and roughly 14 miles southwest of Inverness. If you're driving, it's a straight run along the loch's north shore. The car park is on site, and in the afternoon it can fill.
+The castle is on the A82, about two miles south of Drumnadrochit village and roughly 14 miles southwest of Inverness. If you're driving, it's a straight run along the loch's north shore. The car park is on site, and in the afternoon it can fill. You must book parking online, which you can do when booking your ticket, as admission alone doesn't reserve a space.
 
 You don't need a car. Scottish Citylink coaches on the Inverness to Fort William route stop at the castle entrance. Several Loch Ness cruises from the Inverness end also call at the castle's own jetty, so you can arrive by water and leave by bus.
 
@@ -119,7 +92,7 @@ You don't need a car. Scottish Citylink coaches on the Inverness to Fort William
 
 Timing matters more here than at most castles. On weekends the quietest window is **10am to 11am**. Try not to arrive between **1pm and 4pm on weekends**; that's when coach tours and cruise passengers overlap and the tower stair backs up.
 
-Doors open at 9:30am every day of the week and close at 4:30pm. Last entry comes before closing, so don't plan a late-afternoon drop-in. That rule holds in every season the current schedule covers.
+Doors normally open at 9:30am and close at 4:30pm from November to March, 8:15pm from April to August, 6pm in September and 5pm in October. Last entry is an hour before closing, so arrive by 3:30pm in winter. The castle is closed on 25 and 26 December.
 
 A few habits make it smoother:
 

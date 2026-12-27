@@ -1,6 +1,6 @@
 ---
 title: 'Indian Museum: Kolkata Travel Guide (4.5★)'
-description: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and Bharhut Buddhist railings. 4.5★ (58,654 reviews). What visitors say, hours, and tips.
+description: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and whale skeleton. 4.5★ (58,654 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction
@@ -65,36 +65,28 @@ place:
 tags:
   - kolkata
   - museum
-quickAnswer: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and Bharhut Buddhist railings. It's open 10am–6pm every day except Monday. Arrive right at opening, especially on weekends, since crowds build fast between 12pm and 6pm. The calmest window is 10am–11am.
+quickAnswer: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and whale skeleton. It's open 10am–6pm every day except Monday. Arrive right at opening, especially on weekends, since crowds build fast between 12pm and 6pm. The calmest window is 10am–11am.
 faq:
   - q: How much time should I set aside for the Indian Museum?
-    a: >-
-      Plan on two to three hours to see the main galleries properly, including
-      the mummy, Bharhut railings and geology hall.
+    a: Plan on two to three hours to see the main galleries properly, including the mummy, whale skeleton and geology hall.
   - q: What are the opening hours?
-    a: 'It''s open 10am–6pm Tuesday through Sunday, and closed all day Monday.'
+    a: It's open 10am–6pm Tuesday through Sunday, and closed all day Monday.
   - q: When is it least crowded?
-    a: >-
-      On weekends, the quietest window is 10am–11am right after opening. Crowds
-      build steadily from noon and stay heavy until closing at 6pm.
+    a: On weekends, the quietest window is 10am–11am right after opening. Crowds build steadily from noon and stay heavy until closing at 6pm.
   - q: How do I get there by public transport?
-    a: >-
-      Take the Blue Line to Esplanade Metro Station, then walk about 10-15
-      minutes to Jawaharlal Nehru Road.
+    a: Take the Blue Line to Esplanade Metro Station, then walk about 10-15 minutes to Jawaharlal Nehru Road.
   - q: What's within walking distance afterward?
-    a: >-
-      New Market and Park Street are both a short walk away for food and
-      shopping, while the Victoria Memorial is a quick cab ride south.
+    a: New Market and Park Street are both a short walk away for food and shopping, while the Victoria Memorial is a quick cab ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
-Founded in 1814, the Indian Museum is the oldest museum in Asia and one of the largest in the world. Its scale alone is worth the visit, six galleries spread across two floors circling a leafy central courtyard, each one a rabbit hole of Indian natural and cultural history.
+Founded in 1814, the Indian Museum is the oldest museum in Asia and one of the largest in the world. Its scale alone is worth the visit, with more than twenty galleries and display areas spread across two floors circling a leafy central courtyard, each one a rabbit hole of Indian natural and cultural history.
 
-You come for the mummy, but you stay for everything else: fossilised dinosaur eggs, a whale skeleton suspended overhead, and stone railings from the 2nd-century-BCE Bharhut Stupa carved with some of the earliest narrative Buddhist art in existence.
+You come for the mummy, but you stay for the fossilised dinosaur eggs, the whale skeleton suspended overhead and the meteorite collection.
 
 ## What to see inside
 
@@ -102,12 +94,13 @@ The building itself is a colonial-era Italianate structure wrapped around a cour
 
 Highlights to prioritize:
 - The Egyptian mummy gallery, usually the single biggest draw for families and school groups
-- The Bharhut Gallery, with sandstone railings and gateway pillars older than most European cathedrals
 - The geological and meteorite hall, including sizeable meteorite fragments
 - The Egyptian, Anthropology and Art sections, covering textiles, bronzes and Mughal miniature paintings
 - The skeleton hall, with a full whale skeleton hanging from the ceiling
 
-Give yourself at least two hours; if you want to read the labels properly, closer to three.
+Give yourself at least two hours, or closer to three if you want to read the labels properly.
+
+The Bharhut, Gandhara, Coin, Human Evolution & Culture, Siwalik and Long Archaeology galleries are closed for now, with no reopening dates announced.
 
 ## Getting there
 
@@ -130,7 +123,7 @@ This is one of Kolkata's most-visited landmarks, not a hidden find, so the smart
 - **Arrive at opening.** With well over 50,000 reviews logged and steady year-round footfall, the galleries fill up fast once families and tour groups arrive after midday.
 - **Buy tickets at the counter on-site**; queues move but move faster before 11am. Carry small cash for the entry fee and any camera/phone charges, since prices change periodically and are best confirmed at the gate.
 - **Bags and large backpacks** often need to go through security or a cloakroom check, travel light if you can.
-- **Follow the numbered gallery signage** rather than trying to see everything at once; the layout isn't strictly chronological, and locals who visit regularly tend to pick two or three galleries per trip rather than rushing all six.
+- **Follow the numbered gallery signage** rather than trying to see everything at once. The layout isn't strictly chronological, and locals who visit regularly tend to pick two or three galleries per trip rather than rushing through them all.
 - **The courtyard** in the centre is a genuine breather, use it if the halls feel crowded, then head back in.
 - The most common tourist mistake is turning up on a Monday, having assumed a museum this famous stays open daily. It doesn't.
 

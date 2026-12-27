@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-jade-buddha-temple
-srcHash: '87dd4b90e27f'
+srcHash: '6bd394311e67'
 title: 'Templo del Buda de Jade: guía de viaje de Shanghái (4,7★)'
 description: 'El Templo del Buda de Jade se encuentra en An Yuan Lu, en la zona de Putuo/Jing''an de Shanghái, y funciona como monasterio activo más que como pieza de museo, por lo que pasa desapercibido frente a las grandes atracciones de la ciudad. 4,7★ (1.111 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo del Buda de Jade se encuentra en An Yuan Lu, en la zona de Putuo/Jing'an de Shanghái, y funciona como monasterio activo más que como pieza de museo, por lo que pasa desapercibido frente a las grandes atracciones de la ciudad. Conviene reservar entre 60 y 90 minutos para ver las dos estatuas de jade, los salones y el restaurante vegetariano. Las mañanas de entre semana, justo tras la apertura, son el momento más tranquilo para visitarlo.
@@ -20,11 +20,11 @@ faq:
 
 La mayoría de los visitantes espera encontrar un pequeño santuario escondido en una callejuela y, en cambio, se topa con un monasterio en pleno funcionamiento: monjes de cabeza rapada cruzando los patios, humo de incienso que se eleva desde un caldero de bronce, cánticos que llegan desde el salón principal. Este sigue siendo un lugar de culto activo, no una reliquia acordonada, y eso cambia la forma en que conviene recorrerlo.
 
-El templo debe su nombre a dos estatuas de jade blanco birmano que el monje Huigen trajo a Shanghái en la década de 1880. La más grande, un Buda sentado de casi dos metros de altura, se encuentra en la planta superior, en un salón propio, y es el motivo por el que llega la mayoría de los visitantes. Cerca de allí, en una sala aparte, descansa un Buda de jade reclinado de menor tamaño, tallado en un solo bloque. Por lo general no está permitido fotografiar ninguna de las dos estatuas, así que conviene limitarse a contemplarlas.
+El templo debe su nombre a dos estatuas de jade blanco birmano que el monje Huigen trajo de vuelta a China en 1899. La más grande, un Buda sentado de casi dos metros de altura, se encuentra en la planta superior, en un salón propio, y es el motivo por el que llega la mayoría de los visitantes. Cerca de allí, en una sala aparte, descansa un Buda de jade reclinado de menor tamaño, tallado en un solo bloque. Por lo general no está permitido fotografiar ninguna de las dos estatuas, así que conviene limitarse a contemplarlas.
 
 ## Cómo orientarse entre los salones
 
-Se entra por la puerta principal, en An Yuan Lu, y desde ahí se atraviesa una sucesión de patios, cada uno con un salón dedicado a distintas figuras: los Reyes Celestiales, Sakyamuni y, después, el Gran Salón con sus hileras de estatuas de arhats. Los budas de jade se guardan en los salones del fondo, tras subir una breve escalera, algo apartados del recorrido principal.
+Al entrar por la puerta principal, en An Yuan Lu, se atraviesa una sucesión de patios y se pasa por el Salón de los Reyes Celestiales antes de llegar al Gran Salón, con el Buda Sakyamuni en el centro y sus hileras de estatuas de arhats. Los budas de jade se guardan en los salones del fondo, tras subir una breve escalera, algo apartados del recorrido principal.
 
 No conviene apresurar el recorrido. La disposición sigue el trazado tradicional de un templo budista chino, con los salones más antiguos y ceremoniales situados en la parte más profunda, y recorrerlo en orden le da a la visita una estructura, en lugar de convertirse en una simple búsqueda de las estatuas de jade.
 
@@ -56,4 +56,4 @@ Los precios aquí son de rango medio para Shanghái: no es comida callejera bara
 
 El templo se encuentra en el número 170 de An Yuan Lu, y la estación de metro más cercana es Jiangning Road, en la línea 13, seguida de un breve trayecto a pie. Los taxis y las aplicaciones de transporte conocen el templo por su nombre, lo cual suele ser la opción más sencilla si se viene desde el centro.
 
-Reserve entre 60 y 90 minutos: tiempo suficiente para recorrer los patios sin prisas, ver las dos estatuas de Buda de jade y detenerse en el restaurante vegetariano antes de salir. Conviene confirmar el horario de apertura vigente y si hay alguna tarifa de entrada antes de ir, ya que ambos datos pueden cambiar con poco aviso en lugares religiosos activos como este.
+Reserve entre 60 y 90 minutos para recorrer los patios y ver las dos estatuas de Buda de jade. Si piensa comer en el restaurante vegetariano, añada tiempo extra. Conviene confirmar el horario de apertura vigente y si hay alguna tarifa de entrada antes de ir, ya que ambos datos pueden cambiar con poco aviso en lugares religiosos activos como este.

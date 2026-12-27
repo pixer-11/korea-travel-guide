@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cambridge-the-fitzwilliam-museum
-srcHash: '7793fa5bc80a'
+srcHash: '6ebfff51d666'
 title: 'Museo Fitzwilliam: guía de viaje de Cambridge (4.7★)'
 description: El Museo Fitzwilliam, que alberga el arte y las antigüedades de la Universidad de Cambridge, se encuentra en Trumpington Street, a 10 minutos a pie al sur del King's College. Con una valoración de 4.7★ (9,491 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Trumpington Street, a 10 minutos a pie al sur del King's College, se alza el Museo Fitzwilliam (Fitzwilliam Museum), donde la Universidad de Cambridge reúne sus colecciones de arte y antigüedades. Conviene reservar entre dos y tres horas para la visita. Tenga en cuenta que cierra los lunes y que los domingos no abre hasta el mediodía. Los fines de semana, entre las 11am y las 5pm, es cuando más gente acude, así que es mejor evitar esa franja. Las salas están más tranquilas si llega el sábado a las 10am, a la hora de apertura, o si lo visita cualquier día entre martes y viernes.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Fitzwilliam?
     a: La mayor afluencia se concentra los fines de semana entre las 11am y las 5pm, por lo que es mejor evitar esa franja. Encontrará más calma de martes a viernes o el sábado entre la apertura, a las 10am, y las 11am. Como el domingo no abre hasta las 12:00, todo el horario dominical coincide con las horas de mayor afluencia.
   - q: ¿Abre el Museo Fitzwilliam los lunes?
-    a: No, los lunes permanece cerrado. De martes a sábado abre de 10:00 AM a 5:00 PM, y el domingo, de 12:00 a 5:00 PM.
+    a: No, los lunes permanece cerrado. De martes a sábado abre de 10:00 AM a 5:00 PM, y el domingo, de 12:00 a 5:00 PM. También cierra del 24 al 26 de diciembre, en Nochevieja y el día de Año Nuevo.
   - q: ¿Cuánto tiempo debo dedicar al Fitzwilliam?
     a: Para recorrer tanto las pinturas de la planta superior como las antigüedades de la planta baja, calcule entre dos y tres horas. Si solo dispone de una hora, elija una de las dos plantas.
   - q: ¿Cómo se llega al Museo Fitzwilliam desde la estación de Cambridge?
@@ -40,7 +40,7 @@ Para verlo con calma, calcule entre dos y tres horas. Si solo dispone de una, te
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-El problema son los fines de semana. Tanto el sábado como el domingo, la mayor afluencia se registra entre las 11am y las 5pm. Como el domingo las puertas no se abren hasta las 12:00, esa franja concurrida abarca todo el horario dominical.
+El problema son los fines de semana. La mayor afluencia se registra el sábado de 11am a 5pm y el domingo del mediodía a las 5pm. Como el domingo las puertas no se abren hasta las 12:00, esa franja concurrida abarca todo el horario dominical.
 
 El horario se reparte así:
 

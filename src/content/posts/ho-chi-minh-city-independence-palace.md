@@ -57,43 +57,21 @@ place:
 tags:
   - ho chi minh city
   - old quarter
-quickAnswer: >-
-  Independence Palace sits in Ben Thanh, District 1, Ho Chi Minh City. It's the
-  1960s presidential palace where South Vietnam's government ended on 30 April
-  1975, and it's open 7am to 6pm every day. Weekdays are quietest at any hour.
-  At weekends, skip 8am to 12pm and come between 5pm and 6pm instead, giving
-  yourself about two hours.
+quickAnswer: Independence Palace sits in Ben Thanh, District 1, Ho Chi Minh City. It's the 1960s presidential palace where South Vietnam's government ended on 30 April 1975, and it's open 7am to 6pm every day. Weekdays are quietest at any hour. At weekends, skip 8am to 12pm and arrive by 4pm to give yourself two hours before closing.
 faq:
   - q: When is the quietest time to visit Independence Palace?
-    a: >-
-      Weekdays are quietest across the whole day, from 7am to 6pm. At weekends,
-      5pm to 6pm is the calmest window. Avoid 8am to 12pm on Saturday and
-      Sunday, which is the busiest stretch.
+    a: Weekdays are quietest across the whole day, from 7am to 6pm. At weekends, 5pm to 6pm is the calmest window, but arrive by 4pm if you want two hours inside. Avoid 8am to 12pm on Saturday and Sunday, which is the busiest stretch.
   - q: What are the opening hours?
-    a: >-
-      The palace is open 7am to 6pm every day, Monday through Sunday. It's
-      sometimes used for official events, so check ahead if your day is tightly
-      planned.
+    a: The palace is open 7am to 6pm every day, Monday through Sunday. It's sometimes used for official events, so check ahead if your day is tightly planned.
   - q: How long do I need at Independence Palace?
-    a: >-
-      Allow 90 minutes to two hours. That covers the ground and upper floors,
-      the rooftop helipad, the basement bunker and a walk on the lawn by the
-      tanks.
+    a: Allow 90 minutes to two hours. That covers the ground and upper floors, the rooftop helipad, the basement bunker and a walk on the lawn by the tanks.
   - q: How do I get to Independence Palace?
-    a: >-
-      It's in Ben Thanh, District 1. Take a Grab to the Nam Kỳ Khởi Nghĩa Street
-      gate (ask for Dinh Độc Lập), or walk about 15 minutes from Ben Thanh
-      Station on Metro Line 1. Most central District 1 hotels are within walking
-      distance.
+    a: It's in Ben Thanh, District 1. Take a Grab to the Nam Kỳ Khởi Nghĩa Street gate (ask for Dinh Độc Lập), or walk about 15 minutes from Ben Thanh Station on Metro Line 1. Most central District 1 hotels are within walking distance.
   - q: What else is nearby?
-    a: >-
-      Notre-Dame Cathedral Basilica and the Central Post Office are about ten
-      minutes' walk up Lê Duẩn Boulevard. The War Remnants Museum is a short
-      walk northwest, Bến Thành Market is about 15 minutes south, and Tao Đàn
-      Park is right next to the grounds.
+    a: Notre-Dame Cathedral Basilica and the Central Post Office are about ten minutes' walk up Lê Duẩn Boulevard. The War Remnants Museum is a short walk northwest, Bến Thành Market is about 15 minutes south, and Tao Đàn Park is right next to the grounds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2026-12-27'
 ---
 
 A wide green lawn rolls away from a pale concrete building. Two tanks are parked on the grass. They are replicas of the tanks that broke through the front gates on 30 April 1975. Within hours of that moment, the Republic of Vietnam had ceased to exist.
@@ -129,7 +107,7 @@ The ceilings are low and the walls are painted in flat institutional colours. On
 
 ## The tank at the gate
 
-Everything here points back to 30 April 1975. North Vietnamese tanks rolled down what is now Nam Kỳ Khởi Nghĩa Street and smashed through the iron gates. Troops raised a flag on the roof. The photographs of that morning are some of the best-known images of the war, and the original tanks are national treasures, now kept elsewhere.
+Everything here points back to 30 April 1975. North Vietnamese tanks came down Thống Nhất Boulevard, now Lê Duẩn Street, and smashed through the iron gates. Troops raised a flag on the roof. The photographs of that morning are some of the best-known images of the war, and the original tanks are national treasures, now kept elsewhere.
 
 Stand on the lawn facing the gates and the scene is easy to picture. The display boards around the grounds tell this story from the official Vietnamese point of view. That's worth knowing so you read them in context. Here the war's end is presented as reunification, not as a fall.
 
@@ -137,14 +115,14 @@ Stand on the lawn facing the gates and the scene is easy to picture. The display
 
 Hours run 7am to 6pm every day of the week. The crowd pattern is unusually clear. **On weekdays the palace is at its quietest across the whole 7am to 6pm window**, so any weekday slot works.
 
-Weekends are different. **Don't arrive between 8am and 12pm on Saturday or Sunday.** That's the peak, with tour groups and families filling the bunker corridors. The calmest weekend window is 5pm to 6pm. That's a short visit, though, so start as close to 5pm as you can and see the bunker first.
+Weekends are different. **Don't arrive between 8am and 12pm on Saturday or Sunday.** That's the peak, with tour groups and families filling the bunker corridors. The calmest weekend window is 5pm to 6pm. That's a short visit, though, so start as close to 5pm as you can and see the bunker first. For the full two hours, arrive by 4pm.
 
 Some practical notes:
 
 - The visitor entrance is on Nam Kỳ Khởi Nghĩa Street. Tickets are sold at the gate, and the current price is posted there and on the palace's official website.
 - An audio guide is available. It's worth having, because the room signs say very little.
 - The palace is still used now and then for official receptions. Check before you go if your schedule is tight.
-- Dress as you would for a government building. Shoulders covered and no beachwear avoids awkward looks.
+- Dress as you would for a government building. Cover your shoulders and avoid beachwear to save yourself awkward looks.
 - Allow 90 minutes to two hours for the full route.
 
 ## Getting there and what's next door

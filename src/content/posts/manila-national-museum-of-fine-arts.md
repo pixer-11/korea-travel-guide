@@ -58,25 +58,25 @@ tags:
 quickAnswer: The National Museum of Fine Arts sits in Rizal Park's museum row in Ermita, open daily 9am–6pm, and it's free to enter. Go right at opening on a weekday (foot traffic is lowest between 9am and 11am) and budget at least two hours for the Spoliarium hall and the upper galleries alone. Weekend afternoons from 1pm to 5pm get noticeably busier, so plan around that window if you can.
 faq:
   - q: How much does it cost to enter the National Museum of Fine Arts?
-    a: Entry has historically been free at Philippine national museums, but policies can change, so confirm current admission on the museum's official channels before visiting.
+    a: Entry has long been free at Philippine national museums. Bring a valid ID, which you or your group representative show at registration. Groups of 20 or more must book through the museum's online system at least three working days ahead.
   - q: What is the quietest time to visit?
     a: Foot-traffic data shows 9am–11am is calmest, both on weekdays and weekends. Weekend afternoons from 1pm to 5pm are the busiest stretch, so avoid that window if you want breathing room.
   - q: How long should I spend at the museum?
-    a: Plan on at least two hours to see the main Filipino art galleries and the Spoliarium hall properly. Add another hour or more if you want to cover the natural history and archaeology sections too.
+    a: Plan on at least two hours to see the main Filipino art galleries and the Spoliarium hall properly. Allow extra time for natural history and archaeology, each in a separate museum nearby.
   - q: How do I get there by public transport?
     a: Take LRT Line 1 to United Nations Avenue Station and walk about ten minutes north to P. Burgos Avenue in Ermita, right at the edge of Rizal Park.
   - q: Is it worth visiting the other museums nearby?
     a: Yes, the National Museum of Anthropology and National Museum of Natural History sit in the same complex, but each deserves its own visit rather than rushing all three in one day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
 This is the old Legislative Building, and you feel it the moment you walk in. Neoclassical columns, a grand staircase, ceilings that swallow sound. The building itself is half the exhibit before you've seen a single canvas.
 
-The collection spans Filipino fine art, archaeology, botany, and natural history under one roof. It's genuinely massive, and the crowds reflect that: this is one of Manila's most-visited cultural sites, not a quiet insider's find.
+The collection here focuses on Filipino fine art. For archaeology, head to the National Museum of Anthropology, and for botany and natural history, visit the National Museum of Natural History. It's genuinely massive, and the crowds reflect that: this is one of Manila's most-visited cultural sites, not a quiet insider's find.
 
 ## Getting there
 
@@ -91,24 +91,24 @@ Head straight for the second floor first. Juan Luna's *Spoliarium* dominates its
 From there, work through the galleries of 19th- and 20th-century Filipino masters (Hidalgo, Amorsolo, Luna's contemporaries) hung in high-ceilinged rooms with tall windows that flood the corridors with natural light by midmorning.
 
 - **Spoliarium Hall**, the museum's centerpiece, ground yourself here before anything else
-- **Old Senate Session Hall**, preserved chamber with its original fittings intact
+- **Old Senate Session Hall**, reopened in 2012 after two years of restoration
 - **Contemporary Filipino art wing**, a good contrast after the older academic paintings
-- **Natural history and archaeology sections**, easy to skip if you're short on time, but worth a look if you have two-plus hours
+- **Nearby museums**, worth a separate visit for natural history and archaeology
 
 ## When to go
 
 The museum keeps the same hours every day of the week: 9am to 6pm, no closing day listed. That consistency makes planning easy, but it also means weekends draw a steady crowd.
 
-Data on foot traffic shows the calmest window is 9am to 11am, on both weekdays and weekends. If you can only come on a Saturday or Sunday, get there right at opening, by 1pm through 5pm, the galleries fill up considerably.
+Data on foot traffic shows the calmest window is 9am to 11am, on both weekdays and weekends. If you can only come on a Saturday or Sunday, get there right at opening. The galleries fill up considerably between 1pm and 5pm.
 
 Weekday mornings right after opening are your best bet overall: fewer school groups, fewer tour buses, and the Spoliarium hall mostly to yourself.
 
 ## How to visit like a local
 
-Entry has been free at Philippine national museums for years, but confirm this hasn't changed before you go, since policies can shift. There's no need to book ahead, you simply walk in, though bag checks at the entrance can create a short line during peak hours.
+Entry has been free at Philippine national museums for years. Individual visitors can walk in with a valid ID, though bag checks at the entrance can create a short line during peak hours. Groups of 20 or more must book at least three working days ahead.
 
-Because this is a heavily visited site rather than a hidden find, the real skill is timing, not discovery. Arrive at 9am, see the Spoliarium and second-floor galleries before the tour groups arrive, then decide if you have energy left for natural history downstairs.
+Because this is a heavily visited site rather than a hidden find, the real skill is timing, not discovery. Arrive at 9am, see the Spoliarium and second-floor galleries before the tour groups arrive, then decide if you have energy left for the nearby National Museum of Natural History.
 
-Wear comfortable shoes. The building is enormous and mostly stairs and marble floors, with limited seating between galleries. Photography is generally allowed without flash, but tripods and professional setups usually need prior permission, so travel light with just a phone or small camera.
+Wear comfortable shoes. The building is enormous and mostly stairs and marble floors, with limited seating between galleries. Photography is generally allowed without flash, but you must leave tripods and selfie sticks in baggage storage, so travel light with just a phone or small camera.
 
 The mistake most first-timers make is trying to see all three museums in the complex back to back. Pick one, do it properly, and come back another day for the rest. A rushed two-hour sprint through all three buildings tends to leave people with sore feet and no real memory of what they saw.

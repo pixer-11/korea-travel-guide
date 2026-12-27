@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: stanley-stanley-market
-srcHash: 'b0c678a3bdf7'
+srcHash: 'e8cd308ac1db'
 title: 'Mercado de Stanley: Guía de Viaje (4,0★)'
 description: 'El mercado de Stanley es un laberinto de callejones estrechos y techados en el sur de la isla de Hong Kong, repleto de puestos que venden ropa, seda, souvenirs y imitaciones de marcas de diseñador. 4,0★ (8.795 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El mercado de Stanley es un laberinto de callejones estrechos y techados en el sur de la isla de Hong Kong, repleto de puestos que venden ropa, seda, souvenirs y imitaciones de marcas de diseñador. Tanto entre semana como los fines de semana, el tramo más tranquilo va de las 10:00 a las 19:00; basta con evitar la aglomeración del fin de semana entre las 12:00 y las 17:00. Dedícale una hora o dos y luego baja paseando hasta el paseo marítimo de Stanley, que es donde realmente vale la pena.
+quickAnswer: El mercado de Stanley es un laberinto de callejones estrechos y techados en el sur de la isla de Hong Kong, repleto de puestos que venden ropa, seda, souvenirs y imitaciones de marcas de diseñador. El momento más tranquilo es a las 10:00 en punto, cualquier día de la semana. Los fines de semana, evita las aglomeraciones entre las 12:00 y las 17:00. Dedícale una hora o dos y luego baja paseando hasta el paseo marítimo de Stanley, que es donde realmente vale la pena.
 faq:
   - q: ¿Cómo se llega al mercado de Stanley desde Central?
     a: Toma el autobús 6, 6X, 6A o 260 desde la terminal de autobuses de Exchange Square, en Central. El trayecto dura entre 25 y 30 minutos y te deja justo cerca de Stanley New Street.
   - q: ¿Cuál es el momento menos concurrido para visitarlo?
-    a: Tanto entre semana como los fines de semana suele haber calma entre las 10:00 y las 19:00. Solo hay que evitar los fines de semana entre las 12:00 y las 17:00, cuando los grupos turísticos y los excursionistas de un día llenan los callejones.
+    a: A las 10:00 en punto cualquier día de la semana, o después de las 18:00 entre semana. Evita los fines de semana entre las 12:00 y las 17:00, cuando los grupos turísticos y los excursionistas de un día llenan los callejones.
   - q: ¿Cuánto tiempo conviene dedicarle al mercado?
     a: Con una hora basta para curiosear; si piensas regatear en serio, calcula dos. Después, combínalo con un paseo hasta el malecón y Murray House.
   - q: ¿Conviene regatear, y cuánto?

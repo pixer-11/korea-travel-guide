@@ -1,6 +1,6 @@
 ---
 title: 'Natural History Museum: London Travel Guide (4.6★)'
-description: The Natural History Museum in South Kensington, London, opens daily from 10:00am to 5:50pm, and general admission is free. 4.6★ (39,624 reviews). What visitors say, hours, and tips.
+description: The Natural History Museum in South Kensington, London, opens from 10am to 5:50pm almost every day, and general admission is free. 4.6★ (39,624 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: London
 category: attraction
@@ -58,38 +58,21 @@ place:
 tags:
   - london
   - museum
-quickAnswer: >-
-  The Natural History Museum in South Kensington, London, opens daily from
-  10:00am to 5:50pm, and general admission is free. Arrive between 10am and
-  11am, its quietest hour on both weekdays and weekends, and avoid weekends from
-  12pm to 4pm, when it is at its busiest. Allow three to four hours to see the
-  dinosaurs, the whale in Hintze Hall and the Earth Galleries.
+quickAnswer: The Natural History Museum in South Kensington, London, opens from 10am to 5:50pm almost every day, and general admission is free. Arrive between 10am and 11am, its quietest hour on both weekdays and weekends, and avoid weekends from 12pm to 4pm, when it is at its busiest. Allow three to four hours to see the dinosaurs, the whale in Hintze Hall and the Earth Galleries.
 faq:
   - q: When is the quietest time to visit the Natural History Museum?
-    a: >-
-      Between 10am and 11am, on both weekdays and weekends. That is the first
-      hour after opening. Avoid weekends from 12pm to 4pm, which are the busiest
-      hours.
+    a: Between 10am and 11am, on both weekdays and weekends. That is the first hour after opening. Avoid weekends from 12pm to 4pm, which are the busiest hours.
   - q: What are the opening hours?
-    a: '10:00am to 5:50pm, seven days a week.'
+    a: 10am to 5:50pm, seven days a week, except from 24 to 26 December.
   - q: Do I need to book?
-    a: >-
-      General admission is free. Booking a free timed slot on the official
-      website is recommended, especially at weekends and in school holidays.
-      Ticketed exhibitions such as Wildlife Photographer of the Year are booked
-      and priced separately. The current price is on the official site.
+    a: General admission is free. Booking a free timed slot on the official website is recommended, especially at weekends and in school holidays. Ticketed exhibitions such as Wildlife Photographer of the Year are booked and priced separately. The current price is on the official site.
   - q: What's the nearest Tube station?
-    a: >-
-      South Kensington, on the District, Circle and Piccadilly lines. A signed
-      pedestrian subway runs from the station to the Exhibition Road entrance.
+    a: South Kensington, on the District, Circle and Piccadilly lines. A signed pedestrian subway runs from the station to the Exhibition Road entrance.
   - q: How long should I spend there?
-    a: >-
-      Allow three to four hours for Hintze Hall, the Dinosaurs gallery, the
-      Earth Galleries and Mammals. Families often stay most of the day. The
-      Science Museum and the V&A are next door if you have time left.
+    a: Allow three to four hours for Hintze Hall, the Dinosaurs gallery, the Earth Galleries and Mammals. Families often stay most of the day. The Science Museum and the V&A are next door if you have time left.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-27'
 ---
 
 ## Under the whale in Hintze Hall
@@ -114,11 +97,11 @@ Allow three to four hours for the highlights. Families who stay for the hands-on
 
 This is one of London's most visited museums, so timing makes a big difference. The quietest hour is 10am to 11am, on weekdays and at weekends. That is the hour right after opening. Go straight to Dinosaurs before the queue on the walkway builds up.
 
-Try not to arrive on a weekend between 12pm and 4pm. Those are the busiest hours, with queues at the entrances and crowds around the T. rex. The museum is open 10:00am to 5:50pm every day of the week. Late afternoon on a weekday is a reasonable second choice. Note that the last part of the day is cut short by the 5:50pm closing.
+Try not to arrive on a weekend between 12pm and 4pm. Those are the busiest hours, with queues at the entrances and crowds around the T. rex. The museum is open from 10am to 5:50pm every day except 24 to 26 December. Late afternoon on a weekday is a reasonable second choice. Note that the last part of the day is cut short by the 5:50pm closing.
 
 - **Book a free timed slot** on the museum's website, especially for weekends and school holidays. Visitors with a booking usually get in faster than those who walk up.
-- **Pick your door:** there are two entrances. The Cromwell Road entrance opens into Hintze Hall. The Exhibition Road entrance leads to the Earth Galleries escalator, and its queue is often shorter.
-- **Bags go through security** at both doors. Bring a small bag and you'll get through faster.
+- **Pick your door:** there are three main entrances. The Cromwell Road entrance opens into Hintze Hall. The Exhibition Road entrance leads to the Earth Galleries escalator, and its queue is often shorter. The third is on Queen's Gate.
+- **Bags go through security** at the entrances. Bring a small bag and you'll get through faster.
 - **Donations are welcome** at boxes and contactless points around the halls, though admission is free.
 - **Ticketed exhibitions** are priced separately. The current price is on the official site and at the desks inside.
 

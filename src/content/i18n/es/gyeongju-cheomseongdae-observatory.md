@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-cheomseongdae-observatory
-srcHash: '4c4464ac85a5'
+srcHash: '222e49db166a'
 title: 'Observatorio Cheomseongdae: guía de viaje de Gyeongju (4,5★)'
 description: 'El observatorio Cheomseongdae se encuentra en el distrito de Wolseong, en Gyeongju, dentro del parque llano que une el Parque Tumuli con los terrenos del Palacio Donggung y el estanque Wolji. 4,5★ (20.773 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El observatorio Cheomseongdae se encuentra en el distrito de Wolseong, en Gyeongju, dentro del parque llano que une el Parque Tumuli con los terrenos del Palacio Donggung y el estanque Wolji. Se trata de una torre de piedra baja y con forma de botella que se contempla desde fuera, sin poder subir a ella; lo mejor es verla a la apertura o justo después del atardecer, cuando se encienden los focos. Las mañanas de días laborables, entre las 9:00 y el mediodía, son el momento más tranquilo, mientras que las tardes de fin de semana a partir de la 1:00 p. m. reúnen a la mayor cantidad de gente.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué se ve realmente
 
-El Cheomseongdae es una torre de piedra de poco más de nueve metros de altura, construida con 362 piedras apiladas en forma de botella que se va estrechando hacia una abertura cuadrada cerca de la cima. Ese número de piedras no es decorativo: coincide con los días del año lunar, y la estructura está organizada en 27 hileras, que se dice representan el hecho de que la reina Seondeok, bajo cuyo reinado se construyó en el siglo VII, fue la vigésimo séptima gobernante de Silla.
+El Cheomseongdae es una torre de piedra de poco más de nueve metros de altura, construida con unas 365 piedras apiladas en forma de botella que se va estrechando hacia una abertura cuadrada cerca de la cima. Las piedras representan los días del año. Se dice que las 27 hileras aluden a que la reina Seondeok, bajo cuyo reinado se construyó la torre en el siglo VII, fue la vigésima séptima gobernante de Silla.
 
 Se trata de una de las estructuras astronómicas más antiguas que se conservan en Asia Oriental. No hay escalera para subir ni interior al que entrar: se contempla desde el césped que la rodea, y conviene caminar todo el perímetro para apreciar cómo la base se vuelve cuadrada antes de que se eleve el cuerpo cilíndrico.
 
@@ -32,7 +32,7 @@ Esa escala tiene su razón de ser: se trataba de un instrumento funcional, no de
 
 ## Cómo llegar y cuándo visitarlo
 
-El Cheomseongdae está en 839-1 Inwang-dong, a poca distancia a pie tanto del centro de Gyeongju como de los montículos funerarios del Parque Tumuli. Abre todos los días de 9:00 a 22:00, lo que lo convierte en uno de los pocos sitios históricos de la ciudad que se pueden visitar de noche.
+El Cheomseongdae está en 839-1 Inwang-dong, a poca distancia a pie tanto del centro de Gyeongju como de los montículos funerarios del Parque Tumuli. Abre todos los días de 9:00 a 22:00 en verano y de 9:00 a 21:00 en invierno, lo que lo convierte en uno de los pocos sitios históricos de la ciudad que se pueden visitar de noche.
 
 - Las mañanas de días laborables, de 9:00 al mediodía, son el tramo más tranquilo
 - Los fines de semana conviene llegar justo a las 9:00, ya que la calma se acaba pronto y dura solo hasta aproximadamente las 10:00
@@ -43,7 +43,7 @@ El Cheomseongdae está en 839-1 Inwang-dong, a poca distancia a pie tanto del ce
 
 La imagen nocturna iluminada por los focos es la experiencia más característica del Cheomseongdae y una buena razón para incluirla en un paseo vespertino en lugar de una visita apresurada de día. La piedra brilla con un tono dorado pálido contra el cielo, y como el campo que lo rodea no tiene iluminación propia, la torre se convierte en el único punto luminoso a la vista.
 
-Como permanece abierto todos los días hasta las 22:00, se puede combinar con una cena en la ciudad y aun así llegar antes del cierre. Las noches de fin de semana siguen atrayendo a bastante gente por el mismo motivo, así que una visita nocturna entre semana ofrece más posibilidades de tener el campo casi para uno mismo.
+Si combina la visita con una cena en la ciudad, deje tiempo suficiente para llegar antes del cierre, a las 22:00 en verano o a las 21:00 en invierno. Las noches de fin de semana siguen atrayendo a bastante gente por el mismo motivo, así que una visita nocturna entre semana ofrece más posibilidades de tener el campo casi para uno mismo.
 
 ## Cómo combinarlo con el resto de Wolseong
 

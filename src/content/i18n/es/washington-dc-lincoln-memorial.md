@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: washington-dc-lincoln-memorial
-srcHash: '7c30135ee4b2'
+srcHash: '8156115f97b0'
 title: 'Lincoln Memorial: Guía de viaje de Washington DC (4.8★)'
 description: 'El Lincoln Memorial, en Washington DC, se alza en el extremo oeste del National Mall, frente al Reflecting Pool y al Washington Monument. 4.8★ (54.287 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Lincoln Memorial, en Washington DC, se alza en el extremo oeste del National Mall, frente al Reflecting Pool y al Washington Monument. Permanece abierto las 24 horas del día y la entrada es gratuita; el momento más tranquilo para visitarlo es entre las 7 y las 9 de la mañana, tanto entre semana como los fines de semana, mientras que de 10am a 10pm los fines de semana hay mucha afluencia. Conviene reservar entre 45 y 60 minutos para subir las escalinatas, contemplar la estatua y leer los discursos grabados en piedra.
+quickAnswer: El Lincoln Memorial, en Washington DC, se alza en el extremo oeste del National Mall, frente al Reflecting Pool y al Washington Monument. Las escalinatas y la cámara donde se encuentra la estatua están abiertas las 24 horas del día sin necesidad de boleto. El momento más tranquilo para visitarlas es entre las 7 y las 9 de la mañana, tanto entre semana como los fines de semana. Los fines de semana hay mucha afluencia de 10am a 10pm. Conviene reservar entre 45 y 60 minutos para subir las escalinatas, contemplar la estatua y leer los discursos grabados en piedra.
 faq:
   - q: ¿Cuál es el horario de apertura del Lincoln Memorial?
-    a: Permanece abierto las 24 horas todos los días de la semana, sin costo de entrada ni necesidad de boleto.
+    a: Las escalinatas y la cámara donde se encuentra la estatua están abiertas las 24 horas todos los días de la semana sin necesidad de boleto. El museo del nivel inferior requiere un boleto con horario asignado y tiene un horario de apertura más reducido.
   - q: ¿Cuál es el mejor momento para visitarlo sin mucha gente?
     a: La afluencia es menor entre las 7 y las 9 de la mañana, tanto entre semana como los fines de semana. El tramo más concurrido es el de los fines de semana entre las 10am y las 10pm, así que conviene evitarlo si se busca menos gente.
   - q: ¿Cómo llegar al Lincoln Memorial sin conducir?
-    a: La estación de metro más cercana es Foggy Bottom-GWU, en las líneas Blue, Orange y Silver, a unos 20 minutos a pie. La ruta del National Mall del autobús DC Circulator también tiene una parada cerca.
+    a: La estación de metro más cercana es Foggy Bottom-GWU, en las líneas Blue, Orange y Silver, a unos 20 minutos a pie. El autobús DC Circulator ya no circula.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 45 minutos y una hora, tiempo suficiente para leer los dos discursos grabados, ver los murales y tomar fotografías desde las escalinatas.
   - q: ¿Qué otros lugares hay cerca?
@@ -34,16 +34,16 @@ Sobre cada texto, los murales de tonos apagados pintados por Jules Guerin repres
 
 Se trata de uno de los monumentos más visitados del país, así que aquí elegir bien el horario importa más que en sitios menos concurridos. La afluencia es menor entre las 7 y las 9 de la mañana, tanto entre semana como los fines de semana, antes de que lleguen los autobuses turísticos y los grupos escolares.
 
-Para tener las escalinatas y la cámara casi para uno mismo y poder fotografiar con calma, conviene evitar el tramo del mediodía los fines de semana, que es el más concurrido. Como el monumento nunca cierra, visitarlo muy temprano por la mañana o después del anochecer también permite disfrutar de una luz más suave y de un ambiente muy distinto al bullicio del mediodía.
+Para tener las escalinatas y la cámara casi para uno mismo y poder fotografiar con calma, conviene evitar el tramo del mediodía los fines de semana, que es el más concurrido. Como las escalinatas y la cámara donde se encuentra la estatua nunca cierran, visitarlas muy temprano por la mañana o después del anochecer también permite disfrutar de una luz más suave y de un ambiente muy distinto al bullicio del mediodía.
 
-## Cómo llegar sin coche
+## Cómo llegar
 
 - **Metro:** la estación más cercana es Foggy Bottom-GWU (líneas Blue, Orange y Silver), a unos 20 minutos a pie cruzando el Mall hacia el este.
-- **Autobús Circulator:** la ruta del National Mall tiene una parada a pocos minutos a pie de las escalinatas del monumento.
+- **Autobús Circulator:** el servicio terminó en diciembre de 2024, así que conviene ignorar las recomendaciones antiguas de tomar este autobús.
 - **En coche:** hay estacionamiento limitado en la calle a lo largo de Ohio Drive SW, cerca del Potomac, aunque se llena rápido los fines de semana.
 - **A pie:** desde el Washington Monument, el paseo bordeando el Reflecting Pool toma unos 20 a 25 minutos.
 
-La entrada es gratuita y no se necesita boleto ni reserva a ninguna hora.
+No se necesita boleto para acceder a las escalinatas ni a la cámara donde se encuentra la estatua. Para visitar el museo y la estructura subterránea (undercroft) del nivel inferior, hay que reservar un boleto con horario asignado en Recreation.gov o recoger uno para el mismo día en el Korean War Veterans Memorial. El undercroft abre de 9am a 9pm de marzo a octubre y de 9am a 8pm de noviembre a febrero. El último acceso es una hora antes del cierre. Cierra el 4 de julio, el 25 de diciembre y un día al mes por mantenimiento.
 
 ## Lo que hacen distinto los residentes
 

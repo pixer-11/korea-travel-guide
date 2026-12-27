@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-the-national-museum-of-egyptian-civilization
-srcHash: 'adaae51a6d39'
+srcHash: '7f13b975305d'
 title: 'Museo Nacional de la Civilización Egipcia: guía de viaje de El Cairo'
 description: Junto al lago de Ain el-Sira, en Fustat (El Cairo Viejo), se alza el Museo Nacional de la Civilización Egipcia. Con una valoración de 4.7★ (30,801 reseñas), repasamos la opinión de los visitantes, el horario y algunos consejos prácticos.
 quickAnswer: Junto al lago de Ain el-Sira, en Fustat (El Cairo Viejo), se alza el Museo Nacional de la Civilización Egipcia. Alberga la Sala de las Momias Reales y una gran galería principal que recorre la historia de Egipto desde la prehistoria hasta la época moderna. Conviene dedicarle 2–3 horas y llegar temprano. La afluencia suele ser menor entre semana de 9am a 10am y los fines de semana de 9am a 11am. En cambio, es mejor evitar los fines de semana de 1pm a 3pm.
@@ -30,7 +30,7 @@ La distribución interior es sencilla. En una amplia sala de exposición central
 
 Las momias se conservan bajo tierra, lejos de la luz natural de la planta principal. Para llegar hasta ellas se desciende a una galería en penumbra, concebida para evocar el recorrido por una tumba excavada en la roca. Cada rey o reina reposa en solitario dentro de una vitrina con control climático. Una tenue luz ilumina el cuerpo mientras el resto de la estancia permanece a oscuras.
 
-Son los restos de soberanos del Imperio Nuevo cuyos nombres resultan familiares por los muros de los templos de Luxor. Entre ellos figuran:
+Son los restos de reyes y reinas del Imperio Nuevo y de las décadas inmediatamente anteriores, cuyos nombres le resultarán familiares por las inscripciones en los muros de los templos de Luxor. Entre ellos figuran:
 
 - **Ramsés II**, artífice de Abu Simbel
 - **Hatshepsut**, la mujer faraón de Deir el-Bahari
@@ -63,7 +63,7 @@ Dada la enorme popularidad del NMEC, elegir bien la hora es casi lo más importa
 - **Fines de semana:** más tranquilo de 9am a 11am
 - **Evite:** los fines de semana de 1pm a 3pm, cuando los grupos escolares y las familias suelen llenar la sala de las momias
 
-Google indica que el museo abre todos los días de la semana de 9am a 5pm. Como los horarios de los museos egipcios cambian en días festivos y durante el Ramadán, consulte el horario del mes en la web oficial del NMEC. Llegar a la hora de apertura le permitirá, además, ver las momias antes de que lleguen los autocares de los circuitos organizados. Así disfrutará de una sala en calma en lugar de avanzar en fila, a paso lento, ante las vitrinas.
+El museo abre todos los días de 9am a 5pm y las últimas entradas se venden a las 4pm. Los viernes vuelve a abrir de 6pm a 9pm y las últimas entradas se venden a las 8pm. Como los horarios de los museos egipcios cambian en días festivos y durante el Ramadán, consulte el horario del mes en la web oficial del NMEC. Llegar a la hora de apertura le permitirá, además, ver las momias antes de que lleguen los autocares de los circuitos organizados. Así disfrutará de una sala en calma en lugar de avanzar en fila, a paso lento, ante las vitrinas.
 
 ## Ya dentro: entradas, cámaras y guías
 

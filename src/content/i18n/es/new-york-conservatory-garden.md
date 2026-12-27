@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: new-york-conservatory-garden
-srcHash: '37395b13ee0a'
+srcHash: '44cb42f3ec4e'
 title: 'Conservatory Garden: Guía de viaje de Nueva York (4.8★)'
 description: 'Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 2,4 hectáreas dividido en secciones italiana, francesa e inglesa, abierto de 8am a 8pm. 4.8★ (2,964 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 2,4 hectáreas dividido en secciones italiana, francesa e inglesa, abierto de 8am a 8pm. Es uno de los rincones más tranquilos del parque: los datos de afluencia muestran que entre semana de 2pm a 8pm y los fines de semana de 1pm a 8pm son los momentos de menos gente, así que conviene visitarlo a media tarde en lugar de una mañana de fin de semana en verano. Basta con 45 minutos a una hora, más si uno se queda un rato junto a las fuentes.'
+quickAnswer: Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 2,4 hectáreas dividido en secciones italiana, francesa e inglesa, abierto de 8am a 8pm. Es uno de los rincones más tranquilos del parque. Según las previsiones de afluencia, las horas más tranquilas son de 2pm a 4pm entre semana y de 1pm a 3pm los fines de semana, así que conviene visitarlo a primera hora de la tarde en lugar de una mañana de fin de semana en verano. Basta con 45 minutos a una hora, más si uno se queda un rato junto a las fuentes.
 faq:
   - q: ¿Cómo se llega al Conservatory Garden?
     a: Se entra a Central Park por la 5th Avenue con la calle 105, a través de la Vanderbilt Gate. En metro, se puede tomar la línea 6 hasta la calle 103 (y caminar hacia el norte) o las líneas 2/3 hasta Central Park North–110th Street.
   - q: ¿Se paga entrada?
     a: 'No, el acceso es gratuito: el jardín está abierto al público todos los días de 8am a 8pm, igual que el resto de Central Park.'
   - q: ¿Cuál es el momento con menos gente para visitarlo?
-    a: Entre semana, el momento más tranquilo va de 2pm a 8pm, y los fines de semana, de 1pm a 8pm. Antes de las 7pm los fines de semana suele ser cuando hay más gente, así que conviene evitar las mañanas de sábado o domingo si se busca tranquilidad.
+    a: Entre semana, el momento más tranquilo va de 2pm a 4pm, y los fines de semana, de 1pm a 3pm. Si se busca tranquilidad, conviene evitar las mañanas de los sábados y domingos.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: 'La mayoría de los visitantes dedica entre 45 minutos y una hora a recorrer las tres secciones del jardín: la italiana, la francesa y la inglesa. Conviene sumar más tiempo si se piensa sentar junto a las fuentes o al estanque de nenúfares.'
   - q: ¿Qué otros lugares cercanos se pueden combinar con la visita?
@@ -40,9 +40,9 @@ Hacia el otoño, los crisantemos toman el Jardín Francés, y hasta en invierno 
 
 ## Cuándo ir
 
-El jardín abre todos los días de 8am a 8pm, y vale la pena planear la visita según la afluencia de gente. Los fines de semana la mayor concurrencia va de 8am a 7pm, cuando las fuentes y los parterres en flor atraen a fotógrafos, paseadores de perros y familias de picnic; así que para sentir el lugar más parecido a una tarde entre semana cualquiera, conviene ir después de la 1pm, ya que las horas más tranquilas los fines de semana son de 1pm a 8pm.
+El jardín abre todos los días de 8am a 8pm, y vale la pena planear la visita según la afluencia de gente. Los fines de semana hay más gente, cuando las fuentes y los parterres en flor atraen a fotógrafos, paseadores de perros y familias de picnic; así que para sentir el lugar más parecido a una tarde entre semana cualquiera, conviene ir entre la 1pm y las 3pm.
 
-Entre semana, el momento de menor afluencia va de 2pm a 8pm, lo que convierte a media tarde —después de los corredores matutinos y antes del cierre— en el punto ideal. Las mañanas y el mediodía entre semana suelen tener más movimiento en comparación.
+Entre semana, el momento de menor afluencia va de 2pm a 4pm, cuando ya hace rato que se han ido quienes salen a correr por la mañana. Las mañanas y el mediodía entre semana suelen tener más movimiento en comparación.
 
 ## Cómo visitarlo como un local
 

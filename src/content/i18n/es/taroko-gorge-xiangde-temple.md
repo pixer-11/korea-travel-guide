@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taroko-gorge-xiangde-temple
-srcHash: 'f7fcf727ac1d'
+srcHash: '31428592d976'
 title: 'Templo Xiangde: Guía de viaje de la Garganta de Taroko (4,5★)'
 description: 'El Templo Xiangde se alza sobre la aldea de Tianxiang, en la Garganta de Taroko, y se llega tras una empinada subida de 15 a 20 minutos desde el puente colgante cercano al albergue católico. 4,5★ (1.310 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El Templo Xiangde se alza sobre la aldea de Tianxiang, en la Garganta de Taroko, y se puede visitar, pero la carretera que lleva hasta allí solo abre a horas fijas. En diciembre de 2026, la carretera 8 hasta Tianxiang abre cinco veces al día y permanece cerrada de 18:30 a 6:30, así que consulte el aviso de carreteras del parque nacional el mismo día de la visita. Desde el puente colgante rojo hay una empinada subida de 15 a 20 minutos. El templo abre todos los días de 8:00 a 16:00; calcule entre 45 minutos y una hora para la ida y vuelta.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: El Templo Xiangde abre todos los días de 8:00 a 16:00, sin día de cierre indicado. Conviene terminar la visita bastante antes de las 16:00 para tener tiempo de bajar.
   - q: ¿Cuándo hay menos gente?
-    a: Toda la franja de 8:00 a 16:00 suele ser tranquila tanto entre semana como los fines de semana. La única excepción es el sábado y el domingo entre las 10:00 y las 14:00, las horas más concurridas de la semana.
+    a: Entre semana hay tranquilidad durante todo el día, sobre todo a las 8:00 y después de las 15:00. Los sábados y domingos evite la franja de 10:00 a 14:00, las horas más concurridas de la semana.
   - q: ¿Cuánto dura la visita?
     a: Calcule entre 45 minutos y una hora de ida y vuelta desde el puente de Tianxiang, incluyendo la subida, un vistazo al santuario y la pagoda, y el descenso. El autobús 1141 espera unos 75 minutos en Tianxiang, así que da tiempo.
   - q: ¿Hay algo cerca?
@@ -47,7 +47,7 @@ Con una calificación de 4,5 sobre más de mil reseñas, es una de las paradas m
 
 El horario de apertura es de 8:00 a 16:00 todos los días, sin día de cierre indicado, así que conviene planear la subida para terminar bastante antes de las 16:00, ya que el descenso también lleva tiempo. Los fines de semana el mayor ajetreo se concentra entre las 10:00 y las 14:00.
 
-Tanto las mañanas de entre semana como las de fin de semana, justo a las 8:00, se mantienen tranquilas en comparación; los datos de afluencia señalan que toda la franja de 8:00 a 16:00 suele ser tranquila, salvo por ese pico de mediodía del fin de semana. Para quienes se alojan en Tianxiang, subir temprano, antes de que los demás terminen de desayunar, es la forma más sencilla de tener la terraza para uno mismo.
+A las 8:00 en punto hay tranquilidad cualquier día de la semana. Para quienes se alojan en Tianxiang, subir temprano, antes de que los demás terminen de desayunar, es la forma más sencilla de tener la terraza para uno mismo.
 
 Para una excursión de un día, conviene planificar a partir de la carretera. Quien sube en coche entre las 6:30 y las 8:00 tiene toda la mañana en Tianxiang y puede bajar cuando la carretera abre a las 12:00. El autobús 1141 sale de la estación de autobuses de Hualien (花蓮轉運站) a las 6:25 y a las 11:50, llega a Tianxiang hacia las 8:33 y las 13:15 y espera unos 75 minutos. El templo y la pagoda llevan en total alrededor de una hora.
 

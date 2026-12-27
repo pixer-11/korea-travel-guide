@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: dempsey-hill-singapore-botanic-gardens
-srcHash: '0c6b22508045'
+srcHash: 'ff498b1dbae1'
 title: 'Jardines Botánicos de Singapur: Guía de viaje de Dempsey Hill (4.7★)'
 description: 'Los Jardines Botánicos de Singapur son un parque gratuito de 82 hectáreas declarado Patrimonio de la Humanidad por la UNESCO, ubicado al borde de Dempsey Hill y abierto todos los días de 5:00 a 24:00. 4.7★ (47.023 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Los Jardines Botánicos de Singapur son un parque gratuito de 82 hectáreas declarado Patrimonio de la Humanidad por la UNESCO, situado al borde de Dempsey Hill y abierto todos los días de 5:00 a 24:00. Conviene llegar temprano —antes de las 9:00 los fines de semana— para evitar las multitudes, y luego comenzar por el Jardín Nacional de Orquídeas antes de dirigirse hacia el Lago de los Cisnes (Swan Lake). Hay que reservar entre dos y tres horas, o más si después se quiere disfrutar de un brunch con calma en Dempsey.
+quickAnswer: Los Jardines Botánicos de Singapur son un parque gratuito de 82 hectáreas declarado Patrimonio de la Humanidad por la UNESCO, situado al borde de Dempsey Hill y abierto todos los días de 5:00 a 24:00. Llega temprano para evitar las multitudes, empieza por el Jardín Nacional de Orquídeas en cuanto abra a las 8:30 y sigue el recorrido circular hacia el Lago de los Cisnes (Swan Lake). Hay que reservar entre dos y tres horas, o más si después se quiere disfrutar de un brunch con calma en Dempsey.
 faq:
   - q: ¿Cuánto tiempo debería reservar para visitar los jardines?
     a: Entre dos y tres horas alcanzan para recorrer con calma el césped principal, el Lago de los Cisnes y el Jardín Nacional de Orquídeas. Quienes son aficionados a las plantas suelen dedicarle media jornada.
   - q: ¿Cuál es el momento más tranquilo para visitarlos?
     a: Tanto entre semana como los fines de semana, el ambiente es más calmado entre las 7:00 y las 8:00 y entre las 21:00 y las 23:00; conviene evitar el horario de 9:00 a 20:00 los fines de semana, cuando la afluencia llega a su punto máximo.
   - q: ¿Cómo llego en transporte público?
-    a: Toma el MRT por la línea Circle hasta la estación Botanic Gardens y sal por la Salida B, que te deja justo en la entrada de Tanglin Gate.
+    a: Para llegar a Tanglin Gate, toma la línea Thomson–East Coast hasta la estación Napier, o bien toma la línea Circle hasta la estación Botanic Gardens si quieres ir al extremo de Bukit Timah.
   - q: ¿La entrada es gratuita?
     a: Sí, el acceso a los jardines principales es gratuito todos los días de 5:00 a 24:00. Solo el Jardín Nacional de Orquídeas, en su interior, cobra entrada; conviene revisar el precio vigente antes de ir.
   - q: ¿Qué hay cerca para comer después?
@@ -24,19 +24,19 @@ No hace falta comprar una entrada ni planear un itinerario para sentir el encant
 
 ## Qué vas a encontrar realmente
 
-Conviene empezar por el Jardín Nacional de Orquídeas, un recinto de pago dentro del parque gratuito, donde orquídeas híbridas de colores casi imposibles trepan por enrejados bajo un dosel verde. Desde allí, los senderos descienden hacia el Lago de los Cisnes (Swan Lake), el lago artificial más antiguo de Singapur, cuya superficie recorren, en efecto, cisnes de verdad.
+El Jardín Nacional de Orquídeas, un recinto de pago dentro del parque gratuito, abre a las 8:30 y admite la última entrada a las 18:00. Bajo un dosel verde, orquídeas híbridas de colores casi imposibles trepan por sus enrejados. Desde allí, los senderos descienden hacia el Lago de los Cisnes (Swan Lake), el lago artificial más antiguo de Singapur, cuya superficie recorren, en efecto, cisnes de verdad.
 
 No te pierdas:
 - El césped abierto del Jardín del Reloj de Sol (Sundial Garden), ideal para hacer una pausa
 - El árbol tembusu cerca del Jardín de la Música (Music Garden): su rama baja y retorcida es un rincón muy popular para hacer fotos
-- El Bandstand, un quiosco de música de estilo victoriano sobre una pequeña colina
+- El Bandstand, un quiosco de música construido en 1930 sobre una pequeña colina
 - El Jardín del Jengibre (Ginger Garden), repleto de heliconias y jengibre antorcha
 
 Las esculturas no están agrupadas, sino repartidas por todo el parque: es fácil toparse de pronto con figuras de bronce a mitad de zancada en medio de un sendero.
 
 ## Cómo llegar
 
-Los jardines lindan directamente con Dempsey Hill, así que es fácil combinar ambas visitas en una sola salida. Toma la línea Circle (Circle Line) hasta la estación Botanic Gardens y sal por la Salida B, que te deja casi justo en la entrada de Tanglin Gate.
+Los jardines lindan directamente con Dempsey Hill, así que es fácil combinar ambas visitas en una sola salida. Para llegar a Tanglin Gate, toma la línea Thomson–East Coast hasta la estación de MRT Napier. La estación Botanic Gardens de la línea Circle (Circle Line) está en el extremo de Bukit Timah.
 
 Si vienes desde el propio Dempsey Hill, son 10 minutos a pie por Napier Road, sin cuestas, hasta Nassim Gate o Tanglin Gate. Como hay varias entradas —Tanglin, Nassim, Bukit Timah y Cluny—, vale la pena comprobar cuál queda más cerca de tu destino dentro del parque.
 

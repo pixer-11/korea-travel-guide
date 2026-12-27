@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-humayun-s-tomb
-srcHash: '177f41d4d1c2'
+srcHash: 'a9c5f5a43f7f'
 title: 'Tumba de Humayun: Guía de viaje de Nueva Delhi'
 description: 'La Tumba de Humayun es uno de los grandes monumentos mogoles de Delhi: la precursora en arenisca roja del Taj Mahal, situada en un jardín amurallado de estilo persa junto a Mathura Road, en Nizamuddin.'
 quickAnswer: 'La Tumba de Humayun es uno de los grandes monumentos mogoles de Delhi: la precursora en arenisca roja del Taj Mahal, situada en un jardín amurallado de estilo persa junto a Mathura Road, en Nizamuddin. Es muy popular, así que procura llegar a la hora de apertura en un día de semana para evitar los autobuses turísticos y el calor del mediodía. Reserva entre 1,5 y 2 horas, y combínala con la cercana Nizamuddin Dargah o con Sunder Nursery para completar una media jornada más completa.'
@@ -26,15 +26,15 @@ No tiene los incrustados de mármol ni las multitudes dentro de multitudes de Ag
 
 ## Cómo llegar
 
-La tumba se encuentra en Mathura Road, en la zona de Nizamuddin East, junto al complejo de santuarios medievales de Hazrat Nizamuddin Dargah. La estación de metro más cercana es Jawaharlal Nehru Stadium, en la Línea Violeta, a unos 15–20 minutos caminando; también puedes tomar un auto-rickshaw desde JLN Stadium o Nizamuddin, que te llevará en pocos minutos por una tarifa pequeña.
+La tumba se encuentra en Mathura Road, en la zona de Nizamuddin East, frente al complejo de santuarios medievales de Hazrat Nizamuddin Dargah. La estación de metro más cercana es Jawaharlal Nehru Stadium, en la Línea Violeta, a unos 15–20 minutos caminando; también puedes tomar un auto-rickshaw desde JLN Stadium o Nizamuddin, que te llevará en pocos minutos por una tarifa pequeña.
 
-La estación de tren Nizamuddin Railway Station, en la línea de trenes suburbanos, está aún más cerca si viajas en tren. La mayoría de los visitantes llega en taxi por aplicación o en auto-rickshaw, que dejan justo en la entrada de venta de boletos, en el lado este.
+La estación de tren Nizamuddin Railway Station, en la línea de trenes suburbanos, está aún más cerca si viajas en tren. La mayoría de los visitantes llega en taxi solicitado por aplicación o en auto-rickshaw por el lado de Mathura Road, frente a la Nizamuddin Dargah.
 
 ## Qué verás por dentro
 
 Tras la puerta de acceso, el camino atraviesa un jardín trazado según el clásico patrón persa *charbagh*: cuatro cuadrantes, canales de agua que se cruzan en ángulos rectos, con la tumba justo en el centro. Sube el podio de arenisca y llegarás a la cámara principal, donde el cenotafio de Humayun reposa bajo la cúpula, orientado de manera que la tumba real se encuentra debajo, en una cripta en funcionamiento.
 
-Mira hacia arriba al pasar por los arcos: las celosías *jaali* proyectan sombras geométricas en el suelo que cambian a lo largo del día. El complejo no es solo una tumba: paseando por los terrenos encontrarás la Tumba de Isa Khan (más antigua que la de Humayun, una estructura octogonal de la era Lodi con su propio jardín hundido), la Tumba del Barbero y el Arab Serai, que en su momento alojó a los artesanos persas que trabajaron en el lugar. Reserva al menos 90 minutos si quieres ver algo más que el edificio principal.
+Mira hacia arriba al pasar por los arcos: las celosías *jaali* proyectan sombras geométricas en el suelo que cambian a lo largo del día. El complejo alberga más de una tumba. Al pasear por el recinto encontrarás la Tumba de Isa Khan, la Tumba del Barbero y el Arab Serai, que en su momento alojó a los artesanos persas que trabajaron en el lugar. La Tumba de Isa Khan, de planta octogonal y más antigua que la de Humayun, se construyó entre 1547 y 1548, durante el período Sur, en estilo Lodi, y cuenta con su propio jardín hundido. Reserva al menos 90 minutos si quieres ver algo más que el edificio principal.
 
 ## Cuándo ir
 

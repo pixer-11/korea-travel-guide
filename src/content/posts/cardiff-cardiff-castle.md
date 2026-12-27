@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJ2bdx468cbkgRc2a8GS-hBUQ
   name: Cardiff Castle
-  address: 'Castle St, Cardiff CF10 3RB, UK'
+  address: Castle St, Cardiff CF10 3RB, UK
   rating: 4.6
   userRatingsTotal: 23100
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4901500993129965171&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4901500993129965171&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.482231299999995
   lng: -3.1811767
   phone: +44 29 2087 8100
-  openingHours:
-    - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
     updated: 2026-09-30T00:00:00.000Z
     weekdayQuiet:
@@ -54,42 +45,25 @@ place:
       - 15
       - 16
     venueId: ven_515542682d53473861326352676b6263383634786462324a496843
+  hoursOmitted: Closing times and last admission vary by season.
 tags:
   - cardiff
   - top attraction
-quickAnswer: >-
-  Cardiff Castle sits on Castle Street in Cardiff city centre, a short walk from
-  both Cardiff Central and Queen Street stations. It combines Roman walls, a
-  Norman keep and William Burges's lavish Victorian Gothic interiors. It is open
-  daily until 5pm, and the calmest times are 10am–11am on weekdays and 9am–10am
-  at weekends, before the 11am–5pm weekend crush.
+quickAnswer: Cardiff Castle sits on Castle Street in Cardiff city centre, a short walk from both Cardiff Central and Queen Street stations. It combines Roman walls, a Norman keep and William Burges's lavish Victorian Gothic interiors. It closes at 6pm from March to October and at 5pm from November to February. The calmest times are from 10am to 11am on weekdays and from 9am to 10am at weekends, before the weekend crowds build at 11am.
 faq:
   - q: When is the quietest time to visit Cardiff Castle?
-    a: >-
-      On weekdays it is calmest from 10am–11am, just after opening. At weekends
-      the quietest window is 9am–10am. Try not to arrive between 11am and 5pm on
-      Saturday or Sunday, when it is at its busiest.
+    a: On weekdays it is calmest from 10am–11am, just after opening. At weekends the quietest window is 9am–10am. Try not to arrive between 11am and 5pm on Saturday or Sunday, when it is at its busiest.
   - q: What are Cardiff Castle's opening hours?
-    a: >-
-      It opens 10am–5pm Monday to Friday and 9am–5pm on Saturday and Sunday.
-      Check the official website for event-day changes before you go.
+    a: It opens at 10am on weekdays and 9am at weekends. From March to October it closes at 6pm, with last admission at 5pm. From November to February it closes at 5pm, with last admission at 4pm. The castle closes on 1 January, 25 December and 26 December. Check the official website for event-day changes before you go.
   - q: How do I get to Cardiff Castle from the train station?
-    a: >-
-      The castle is on Castle Street, CF10 3RB. From Cardiff Central, walk north
-      up St Mary Street for roughly ten to fifteen minutes. Queen Street station
-      is a similar walk away to the east.
+    a: The castle is on Castle Street, CF10 3RB. From Cardiff Central, walk north up St Mary Street for roughly ten to fifteen minutes. Queen Street station is a similar walk away to the east.
   - q: How long should I spend at Cardiff Castle?
-    a: >-
-      Allow two to three hours for the house interiors, the Norman keep and the
-      wartime tunnels. Allow longer if you join a guided house tour.
+    a: Allow two to three hours for the house interiors, the Norman keep and the wartime tunnels. Allow longer if you join a guided house tour.
   - q: What is there to do near Cardiff Castle?
-    a: >-
-      You can walk the carved Animal Wall on Castle Street, explore Bute Park
-      behind the castle, or head to National Museum Cardiff and City Hall in
-      Cathays Park. The Victorian arcades and Cardiff Market are just south.
+    a: You can walk the carved Animal Wall on Castle Street, explore Bute Park behind the castle, or head to National Museum Cardiff and City Hall in Cathays Park. The Victorian arcades and Cardiff Market are just south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-30'
+updatedDate: '2026-12-27'
 ---
 Cardiff's shopping streets run straight into a stone wall. At the top of St Mary Street, the traffic turns along Castle Street and a long curtain of masonry takes over, broken by a gatehouse and a clock tower. Cardiff Castle is not tucked away somewhere. It is the city's centre of gravity, and you reach it by walking out of a shop door.
 
@@ -107,7 +81,7 @@ The house interiors are the reason people who have seen plenty of castles still 
 
 Expect:
 
-- **The Clock Tower**, with its Summer and Winter Smoking Rooms decorated in gilding, painted tiles and carved figures
+- **The Clock Tower**, with its gilding, painted tiles and carved figures. The guided House Tour includes the Winter Smoking Room. The Summer Smoking Room requires a separate Clock Tower tour, normally available on weekends and bank holidays from April to September.
 - **The Arab Room**, with a gilded, honeycombed ceiling
 - **The Banqueting Hall**, lined with murals of the castle's medieval story
 - **The Library**, carved and shelved in dark wood
@@ -129,11 +103,11 @@ Today you can walk through them. They are long, dim and low, with displays and r
 
 ## When to go, and when not to
 
-The castle opens at 10am from Monday to Friday. On Saturday and Sunday it opens an hour earlier, at 9am. Every day it closes at 5pm.
+The castle opens at 10am from Monday to Friday. On Saturday and Sunday it opens an hour earlier, at 9am. From March to October it closes at 6pm, with last admission at 5pm. From November to February it closes at 5pm, with last admission at 4pm.
 
 The quietest window on weekdays is 10am–11am, right after the gates open. At weekends it is 9am–10am. Take that early slot seriously on a Saturday or Sunday. From 11am to 5pm at weekends the grounds are at their busiest, and the house rooms are too narrow to take a crowd comfortably.
 
-Allow two to three hours if you want the house, the keep and the tunnels. Add more if you join a guided tour. Arriving after mid-afternoon leaves you rushing towards the 5pm close.
+Allow two to three hours if you want the house, the keep and the tunnels. Add more if you join a guided tour. Arriving after mid-afternoon leaves you rushing, especially in winter when the castle closes at 5pm.
 
 ## Getting through the gatehouse early
 

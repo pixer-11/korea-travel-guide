@@ -72,25 +72,25 @@ quickAnswer: >-
   once you factor in cable car queues.
 faq:
   - q: How do you get to the Langkawi Sky Bridge?
-    a: You take the SkyCab cable car from Oriental Village in Burau Bay, on Langkawi's northwest coast. It's a two-stage cable car ride of about 15 minutes, followed by a short walk to the bridge.
+    a: You take the SkyCab cable car from Oriental Village in Burau Bay, on Langkawi's northwest coast. It's a two-stage cable car ride of about 15 minutes, followed by a 10-minute walk on a jungle trail with steps, or a ride on the SkyGlide lift, which has its own ticket.
   - q: What are the opening hours?
-    a: The Sky Bridge and SkyCab operate daily from 9:30am to 6:00pm. There are no reduced days. Hours are the same all week.
+    a: The Sky Bridge and SkyCab normally run daily from 9:30am to 6pm. On a couple of days each month, maintenance pushes the opening back to noon, and everything closes for about two weeks once a year, from 8 to 21 July in 2027. Check the operator's calendar for your date.
   - q: When is the quietest time to visit?
     a: Both weekdays and weekends are calmest between 5pm and 6pm, right before closing. Weekend crowds peak between 11am and 4pm, so avoid that window if you can.
   - q: How long should I plan for the visit?
-    a: Budget at least half a day. The cable car and bridge crossing itself takes under an hour, but queues at busy times can add significantly more.
+    a: Budget at least half a day. The cable car ride and bridge crossing together take under an hour, but queues at busy times can add significantly more.
   - q: Is the cable car ticket the same as the bridge ticket?
-    a: Yes, the SkyCab cable car ticket is what gets you up the mountain and includes access to the Sky Bridge; there's no separate entry fee once you're at the top.
+    a: Not always. The operator sells SkyBridge as an add-on or in a combo with the cable car, so check that your SkyCab ticket includes the bridge before you pay. The SkyGlide lift between the cable car and the bridge has its own ticket, sold at the Top Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
 You come for one view: a curved steel walkway hanging 100 metres above the rainforest canopy, with the Andaman Sea and Thai islands spread out beyond it. The bridge itself curves like a drawn bow, anchored to the mountain by a single pylon. Look down through the mesh grating and you see treetops, not safety railing.
 
-It's one of Langkawi's most visited attractions for good reason, the combination of engineering and geology here is genuinely rare.
+It's one of Langkawi's most visited attractions for good reason. The combination of engineering and geology here is genuinely rare.
 
 ## Getting there
 
@@ -98,7 +98,7 @@ The Sky Bridge sits atop Gunung Mat Cincang, and you can't drive to it. You reac
 
 - Base station: Oriental Village, Burau Bay
 - Journey: two cable car sections, roughly 15 minutes total
-- Top station to bridge: a short uphill walk on a paved path
+- Cable car to bridge: a 10-minute jungle trail with steps that can be slippery after rain, or the SkyGlide lift
 
 Most visitors combine a taxi or rental car to Oriental Village with the cable car ticket, which is sold separately from the bridge itself but required to reach it.
 
@@ -112,7 +112,7 @@ On a clear day you can see across to Thailand's Tarutao islands. On a hazier one
 
 ## When to go
 
-The bridge and cable car run daily from 9:30am to 6:00pm. Weekend crowds build steadily and peak between 11am and 4pm, when queues for the cable car can stretch well past the platform.
+The bridge and cable car normally run daily from 9:30am to 6pm, but maintenance days start at noon, so check the operator's calendar before you set out. Weekend crowds build steadily and peak between 11am and 4pm, when queues for the cable car can stretch well past the platform.
 
 Arrive right at 9:30am if you want the cabin and bridge close to yourself. The quietest window on both weekdays and weekends is 5pm–6pm, right before closing. The light is softer then too, good for photos over the sea.
 

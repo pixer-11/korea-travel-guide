@@ -130,6 +130,10 @@ async function auditFrontmatter(root, lang, file, fm, body = '', includeDrafts =
   for (const key of ['quickAnswer', 'description', 'title']) {
     if (fmField(srcFm, key) && !fmField(fm, key)) flags.push([`MISSING-${key}`, key]);
   }
+  // And the other way round: a question only the translation answers is one the translator
+  // made up, and no correction of the English ever reaches it.
+  const asked = (head) => (head.match(/^\s*-\s+q:/gm) ?? []).length;
+  if (asked(fm) > asked(srcFm)) flags.push(['FAQ-NOT-IN-ENGLISH', `${asked(srcFm)} → ${asked(fm)}`]);
   return flags;
 }
 

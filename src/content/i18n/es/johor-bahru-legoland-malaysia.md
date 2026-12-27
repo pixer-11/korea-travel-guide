@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: johor-bahru-legoland-malaysia
-srcHash: '8f8beb94bc5e'
+srcHash: 'c27e84a09f78'
 title: 'LEGOLAND Malaysia: guía de viaje a Johor Bahru (4.4★)'
-description: 'LEGOLAND Malaysia, en Iskandar Puteri (Johor Bahru), abre de 10:00 a 18:00 todos los días excepto los miércoles. Valoración de 4.4★ (28.896 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: LEGOLAND Malaysia, en Iskandar Puteri (Johor Bahru), abre de 10:00 a 18:00 todos los días excepto los miércoles. Conviene reservarle un día completo (6-7 horas) para recorrer el parque temático, el Water Park y el acuario Sea Life, y llegar justo a la apertura para adelantarse a las multitudes de las vacaciones escolares. Está a unos 30-40 minutos en coche desde los pasos fronterizos de Woodlands o Johor Bahru.
+description: 'En LEGOLAND Malaysia, en Iskandar Puteri (Johor Bahru), el parque temático suele cerrar los miércoles y el Water Park, los martes. Valoración de 4.4★ (28.896 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En LEGOLAND Malaysia, en Iskandar Puteri (Johor Bahru), el parque temático suele cerrar los miércoles y el Water Park, los martes. Conviene reservarle un día completo (6-7 horas) para recorrer el parque temático, el Water Park y el acuario Sea Life, y llegar justo a la apertura para adelantarse a las multitudes de las vacaciones escolares. Está a unos 30-40 minutos en coche desde los pasos fronterizos de Woodlands o Johor Bahru.
 faq:
   - q: ¿Cuál es el horario de LEGOLAND Malaysia?
-    a: Abre de 10:00 a 18:00 todos los días de la semana, salvo los miércoles, cuando el parque cierra por completo. Conviene confirmar siempre en la web oficial antes de viajar, ya que el horario puede variar en fechas festivas.
+    a: El parque temático suele abrir de 10:00 a 18:00 y cerrar los miércoles. El Water Park, en cambio, cierra los martes. En algunos periodos festivos se amplía el horario, así que conviene consultar el calendario del parque para la fecha de la visita.
   - q: ¿Cómo se llega a LEGOLAND Malaysia desde Singapur?
     a: El trayecto dura entre 30 y 40 minutos en coche desde los controles fronterizos de Woodlands o Tuas. Los fines de semana y días festivos también circulan autobuses directos que cruzan la frontera, o bien se puede ir en coche y usar el aparcamiento del recinto.
   - q: ¿Cuánto tiempo conviene dedicarle a LEGOLAND Malaysia?
     a: Lo ideal es reservar un día completo, unas 6-7 horas, sobre todo si se quiere combinar el parque temático con el Water Park o el acuario Sea Life. Intentar hacer los tres en una sola visita con niños pequeños resulta agotador.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Conviene llegar justo a la apertura, a las 10:00, un martes o un jueves, fuera de las vacaciones escolares de Malasia y Singapur. Los fines de semana y las vacaciones escolares son cuando hay más aglomeración.
+    a: Conviene llegar justo a la apertura, a las 10:00, un lunes o un jueves, cuando abren ambos parques, fuera de las vacaciones escolares de Malasia y Singapur. Los fines de semana y las vacaciones escolares son cuando hay más aglomeración.
   - q: ¿Merece la pena alojarse en el hotel LEGOLAND?
     a: Resulta muy práctico, ya que está a poca distancia a pie de las puertas del parque y tiene una decoración pensada para niños, algo ideal para familias que van a pasar varios días en el parque. Si la visita es de un solo día, también funciona bien alojarse en la ciudad de Johor Bahru y moverse en coche o con Grab.
 ---
@@ -36,22 +36,22 @@ Muchos visitantes se alojan directamente en el hotel LEGOLAND, a poca distancia 
 
 El complejo son en realidad tres parques en uno: el parque temático LEGOLAND, el Water Park y el acuario Sea Life. Si se piensa pasar el día entero, suele convenir más una entrada combinada que cubra dos o los tres.
 
-Dentro del parque temático hay siete zonas temáticas, entre ellas:
+Estas son cuatro de las ocho zonas temáticas del parque temático LEGOLAND.
 
 - **Miniland**: réplicas a escala hechas con LEGO de monumentos del sudeste asiático; la mejor hora para fotografiarlas es a última hora de la tarde, con luz más suave.
-- **LEGO Technic**: aquí se encuentra Project X, la montaña rusa más rápida del parque.
+- **LEGO Technic**: aquí se encuentra la montaña rusa The Great LEGO Race.
 - **LEGO Kingdoms**: una zona de ambientación medieval con una montaña rusa temática de dragones, apta para los más pequeños.
 - **Imagination Zone**: estaciones interactivas donde los niños se sientan a construir con piezas de LEGO reales.
 
-El Water Park, justo al lado, tiene toboganes y una piscina de olas, así que conviene llevar traje de baño aunque no se tenga pensado usarlo. Sea Life es más pequeño y funciona bien como pausa a la sombra y con aire acondicionado durante las horas de más calor de la tarde.
+El Water Park, justo al lado, tiene toboganes y una piscina de olas, así que conviene llevar traje de baño aunque no se tenga pensado usarlo. En las atracciones del Water Park no se permiten trajes de baño con cremalleras, hebillas, remaches o adornos metálicos al descubierto. Sea Life es más pequeño y funciona bien como pausa a la sombra y con aire acondicionado durante las horas de más calor de la tarde.
 
 ## Cuándo ir
 
-El parque abre de 10:00 a 18:00 todos los días excepto los miércoles, cuando cierra por completo; conviene verificarlo antes de reservar transporte o alojamiento si la visita cae en miércoles.
+El parque temático abre de 10:00 a 18:00 y suele cerrar los miércoles, mientras que el Water Park cierra los martes. Los días de cierre pueden cambiar en torno a los festivos, así que conviene consultar el calendario de ambos parques antes de reservar transporte o alojamiento.
 
 El clima de Johor Bahru es cálido y húmedo durante todo el año, con tormentas frecuentes por la tarde entre noviembre y enero. Las mañanas de días de semana, fuera de las vacaciones escolares de Malasia y Singapur, son sistemáticamente los momentos más tranquilos para visitar el parque.
 
-Si solo se puede elegir un día de la semana, lo mejor es un martes o un jueves, en el intervalo entre las multitudes del fin de semana y el repunte que empieza a notarse el viernes.
+Si solo se puede elegir un día de la semana, lo mejor es ir el jueves, entre los cierres de mitad de semana y el repunte de visitantes del viernes, cuando se acerca el fin de semana.
 
 ## Cómo visitarlo como un local
 

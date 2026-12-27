@@ -63,16 +63,16 @@ faq:
   - q: How long should I spend at Patara?
     a: Plan on two to three hours for the ruins alone. If you're adding the beach, allow half a day total.
   - q: When is the quietest time to visit?
-    a: Both weekdays and weekends are calmest within the 8am–11pm window; the crowd spike is specifically 12pm–6pm on weekends, so arriving near opening is your best bet.
+    a: Early morning, on any day of the week. The crowds peak from 12pm to 6pm on weekends, so arriving near the 8am opening is your best bet.
   - q: How do I get to Patara without a car?
     a: Seasonal dolmuş (shared minibuses) run from both Kalkan and Kas to the Patara turnoff, or you can take a short taxi ride from either town.
   - q: Can I visit the ruins and the beach in one trip?
-    a: Yes, the same ticket road leads to both. Most visitors do the ruins first, then walk down to the beach to swim afterward.
+    a: Yes, the same entrance road leads to both. Most visitors do the ruins first, then walk down to the beach to swim afterward.
   - q: What should I bring?
     a: Water, sun protection, closed shoes for uneven paths, and a swimsuit if you plan to hit the beach afterward. Cash as backup for the entrance fee is a good idea.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-27'
 ---
 ## Why Patara is worth the detour
 
@@ -119,6 +119,6 @@ Patara draws heavy visitor numbers, so the goal here isn't finding a quiet secre
 - **Go before noon**, ideally close to the 8am opening, and avoid the 12pm–6pm weekend window entirely if you can.
 - **Pay at the entrance booth**, card and cash are both generally accepted, but carry some cash as backup since machines occasionally go down in rural sites like this.
 - **Wear closed shoes**, not sandals, paths are uneven stone and sun-baked dirt, not paved walkway.
-- **Combine with the beach**: bring a swimsuit and towel under your clothes so you're not carrying extra gear through the ruins.
+- **Combine with the beach**: wear your swimsuit under your clothes and bring a towel.
 - The common mistake is treating this as a quick photo stop. Patara rewards slow walking. Budget at least two hours for the ruins alone, more if you're adding the beach.
 - Confirm current opening hours and ticket prices before you go, since these can shift seasonally.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: davao-philippine-eagle-center
-srcHash: 'a6831551c985'
+srcHash: '1ef794d8b824'
 title: 'Centro del Águila Filipina: Guía de viaje de Davao'
 description: El Centro del Águila Filipina se encuentra en Malagos, a unos 45–60 minutos del centro de Davao, y abre todos los días de 8:00 a. m. a 4:30 p. m.
 quickAnswer: 'El Centro del Águila Filipina se encuentra en Malagos, a unos 45–60 minutos del centro de Davao, y abre todos los días de 8:00 a. m. a 4:30 p. m. Calcula entre 1.5 y 2 horas para recorrer el sendero boscoso que pasa junto a los recintos con cúpulas de malla, y ve una mañana entre semana si puedes: es un lugar conocido, pero está lo suficientemente alejado de la ciudad como para que rara vez se sienta abarrotado. Combínalo con el cercano Malagos Garden Resort o la finca de chocolate para armar una excursión de medio día.'
@@ -22,7 +22,7 @@ faq:
 
 Lo escuchas antes de verlo: un graznido áspero, casi prehistórico, que resuena entre los árboles mientras caminas por el sendero de grava. Luego, a través de la malla metálica de un imponente recinto que emula el dosel del bosque, lo distingues: un águila filipina, una de las rapaces más grandes y raras del planeta, posada e inmóvil, con esa cresta desgreñada que capta la luz. Esto no es un zoológico en el sentido convencional.
 
-El Centro del Águila Filipina (Philippine Eagle Center) es una instalación activa de conservación y cría ubicada en las estribaciones del monte Apo, y las aves que se ven aquí —algunas rescatadas tras sufrir heridas de bala, otras criadas en cautiverio— forman parte de un esfuerzo de décadas por evitar que la especie desaparezca por completo. Se cree que sobreviven en estado silvestre menos de unos pocos cientos de parejas reproductoras, lo que hace que estar a pocos metros de una de estas aves se sienta menos como turismo y más como presenciar algo genuinamente precario.
+El Centro del Águila Filipina (Philippine Eagle Center) es un centro de conservación en activo situado en las estribaciones del monte Apo. Las aves que ves aquí, algunas rescatadas tras sufrir heridas de bala y otras nacidas en cautiverio, forman parte de un esfuerzo de décadas por evitar que la especie desaparezca por completo. Se cree que sobreviven en estado silvestre menos de unos pocos cientos de parejas reproductoras, lo que hace que estar a pocos metros de una de estas aves se sienta menos como turismo y más como presenciar algo genuinamente precario.
 
 ## Cómo llegar
 
@@ -38,7 +38,7 @@ El centro está organizado como un sendero peatonal sombreado y boscoso, no como
 
 Las águilas son, por supuesto, el gran atractivo: presta atención a la enorme envergadura cuando una extiende las alas, a sus penetrantes ojos de color azul pálido y a la cresta de plumas que se abre en abanico cuando el ave está alerta.
 
-Una pequeña instalación de cría y un área de observación se encuentran más adentro del recinto, y el personal o la señalización explican el programa de cría en cautiverio que, desde la fundación del centro, ha producido varios polluelos de águila. Reserva entre 1.5 y 2 horas para recorrer todo el circuito sin prisas, más si te gusta leer cada uno de los letreros.
+Las águilas que ves en Malagos no participan en el programa de reproducción. En febrero de 2024, las águilas reproductoras fueron trasladadas al National Bird Breeding Sanctuary, en Barangay Eden. El santuario está cerrado al público. Reserva entre 1.5 y 2 horas para recorrer todo el circuito sin prisas, más si te gusta leer cada uno de los letreros.
 
 ## Cuándo ir
 

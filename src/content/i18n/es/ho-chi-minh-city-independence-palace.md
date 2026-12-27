@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ho-chi-minh-city-independence-palace
-srcHash: '7a352a395dc8'
+srcHash: '4c63bb90bd12'
 title: 'Palacio de la Independencia: guía de viaje de Ciudad Ho Chi Minh (4.5★)'
 description: El Palacio de la Independencia se encuentra en Ben Thanh, Distrito 1, Ciudad Ho Chi Minh. Con 4.5★ y 48,653 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Palacio de la Independencia se encuentra en Ben Thanh, Distrito 1, Ciudad Ho Chi Minh. Este palacio presidencial de los años sesenta fue el escenario donde, el 30 de abril de 1975, llegó a su fin el gobierno de Vietnam del Sur. Abre todos los días de 7am a 6pm. Entre semana hay poca afluencia a cualquier hora. Los fines de semana conviene evitar la franja de 8am a 12pm y acudir entre las 5pm y las 6pm. Calcule unas dos horas para la visita.
+quickAnswer: El Palacio de la Independencia se encuentra en Ben Thanh, Distrito 1, Ciudad Ho Chi Minh. Este palacio presidencial de los años sesenta fue el escenario donde, el 30 de abril de 1975, llegó a su fin el gobierno de Vietnam del Sur. Abre todos los días de 7am a 6pm. Entre semana hay poca afluencia a cualquier hora. Los fines de semana, evite la franja de 8am a 12pm y llegue a más tardar a las 4pm para disponer de dos horas antes del cierre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Palacio de la Independencia?
-    a: Entre semana hay poca gente durante toda la jornada, de 7am a 6pm. Los fines de semana, la franja más tranquila va de 5pm a 6pm. Evite el sábado y el domingo de 8am a 12pm, cuando se concentra la mayor afluencia.
+    a: Entre semana hay poca gente durante toda la jornada, de 7am a 6pm. Los fines de semana, la franja más tranquila va de 5pm a 6pm, pero si quiere pasar dos horas dentro, llegue a más tardar a las 4pm. Evite el sábado y el domingo de 8am a 12pm, cuando se concentra la mayor afluencia.
   - q: ¿Cuál es el horario de apertura?
     a: El palacio abre todos los días, de lunes a domingo, de 7am a 6pm. Como en ocasiones acoge actos oficiales, conviene consultarlo con antelación si lleva el día muy ajustado.
   - q: ¿Cuánto tiempo necesito para visitar el Palacio de la Independencia?
@@ -51,7 +51,7 @@ Los techos son bajos y las paredes lucen colores planos de aire institucional. L
 
 ## El tanque de la entrada
 
-Todo en este lugar remite al 30 de abril de 1975. Aquel día, los tanques norvietnamitas avanzaron por la actual calle Nam Kỳ Khởi Nghĩa y echaron abajo las puertas de hierro, y los soldados izaron una bandera en la azotea. Las fotografías de aquella mañana figuran entre las imágenes más conocidas de la guerra. Los tanques originales, considerados tesoros nacionales, se conservan hoy en otro lugar.
+Todo en este lugar remite al 30 de abril de 1975. Aquel día, los tanques norvietnamitas avanzaron por el bulevar Thống Nhất, hoy calle Lê Duẩn, y echaron abajo las puertas de hierro, y los soldados izaron una bandera en la azotea. Las fotografías de aquella mañana figuran entre las imágenes más conocidas de la guerra. Los tanques originales, considerados tesoros nacionales, se conservan hoy en otro lugar.
 
 Basta con situarse en el césped, frente a las puertas, para imaginar la escena. Los paneles informativos repartidos por los jardines narran estos hechos desde la perspectiva oficial vietnamita, algo que conviene tener presente para leerlos en su contexto: aquí el final de la guerra se presenta como una reunificación y no como una caída.
 
@@ -59,7 +59,7 @@ Basta con situarse en el césped, frente a las puertas, para imaginar la escena.
 
 El palacio abre todos los días de la semana, de 7am a 6pm. La afluencia sigue un patrón muy definido. **Entre semana, el palacio está tranquilo durante toda la franja de 7am a 6pm**, de modo que cualquier hora de un día laborable es buena.
 
-Los fines de semana la situación cambia. **No llegue entre las 8am y las 12pm del sábado o del domingo.** Es la hora punta, cuando los grupos organizados y las familias abarrotan los pasillos del búnker. La franja más tranquila del fin de semana va de 5pm a 6pm. Como deja poco margen, procure empezar lo más cerca posible de las 5pm y visite primero el búnker.
+Los fines de semana la situación cambia. **No llegue entre las 8am y las 12pm del sábado o del domingo.** Es la hora punta, cuando los grupos organizados y las familias abarrotan los pasillos del búnker. La franja más tranquila del fin de semana va de 5pm a 6pm. Como deja poco margen, procure empezar lo más cerca posible de las 5pm y visite primero el búnker. Para disponer de dos horas completas, llegue a más tardar a las 4pm.
 
 Algunos consejos prácticos:
 

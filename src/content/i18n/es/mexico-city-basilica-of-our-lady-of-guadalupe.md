@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-basilica-of-our-lady-of-guadalupe
-srcHash: 'c818716a928b'
+srcHash: '49e7d2853b61'
 title: 'Basílica de Nuestra Señora de Guadalupe: guía de viaje de la Ciudad de México'
 description: 'La Basílica de Nuestra Señora de Guadalupe se encuentra en la Villa de Guadalupe, en la alcaldía Gustavo A. Madero de la Ciudad de México, a unos 6 km al norte del Zócalo. 4.8★ (188,181 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Basílica de Nuestra Señora de Guadalupe se encuentra en la Villa de Guadalupe, en la alcaldía Gustavo A. Madero de la Ciudad de México, a unos 6 km al norte del Zócalo. Lo más sencillo es tomar la Línea 6 del Metro hasta la estación La Villa-Basílica y caminar un breve trecho. Conviene reservar entre dos y tres horas para recorrer la basílica moderna, la Antigua Basílica, visiblemente inclinada, y las capillas del cerro del Tepeyac. Para evitar las peores aglomeraciones, llegue temprano un día entre semana. Tenga presente, además, que el 12 de diciembre se celebra la gran peregrinación del año.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Es buena idea ir el 12 de diciembre?
     a: Solo si desea presenciar la gran peregrinación de la fiesta. Hacia el 11 y el 12 de diciembre llegan millones de personas y la zona se satura. Para hacer turismo, cualquier otra fecha del año resulta mucho más cómoda.
   - q: ¿Hay algún código de vestimenta?
-    a: Se trata de un templo en pleno uso, así que lleve ropa que cubra los hombros, quítese el sombrero en el interior y guarde silencio durante las misas, que se celebran a lo largo de todo el día.
+    a: Se trata de un templo en pleno uso. No le permitirán entrar en las iglesias ni en las capillas con pantalones cortos por encima de la rodilla, minifalda, prendas superiores muy reveladoras, camisetas de tirantes o gorra. Guarde silencio durante las misas, que se celebran a lo largo de todo el día.
 ---
 
 ## Una plaza pensada para millones
 
-La plaza es inmensa, y no podría ser de otra manera. Se llama Plaza Mariana y su trazado responde a los millones de peregrinos que cada año llegan a este rincón del norte de la Ciudad de México. Hay familias que entran con imágenes enmarcadas de la Virgen en brazos, y algunos peregrinos recorren de rodillas el último tramo de piedra.
+La plaza es inmensa, y no podría ser de otra manera. Se llama Atrio de las Américas y está diseñado para recibir a los millones de peregrinos que cada año llegan a este rincón del norte de la Ciudad de México. La Plaza Mariana, situada a su lado, es una ampliación más reciente. Hay familias que entran con imágenes enmarcadas de la Virgen en brazos, y algunos peregrinos recorren de rodillas el último tramo de piedra.
 
 En el perímetro, la piedra y el concreto cuentan la historia del santuario. Junto a la antigua iglesia barroca se levanta la basílica moderna, de planta circular y amplio techo verde. El templo antiguo está visiblemente inclinado porque se ha hundido en el blando suelo del antiguo lecho lacustre. Detrás de ambos se alza el cerro del Tepeyac, donde, según la tradición, la Virgen se le apareció a Juan Diego en 1531.
 
@@ -46,7 +46,7 @@ Al bajar, busque la Capilla del Pocito. Esta pequeña capilla barroca del siglo 
 
 Antes que un atractivo turístico, este es un lugar de culto en pleno uso, y quienes le rodean son, en su mayoría, peregrinos. La basílica recibe multitudes durante todo el año, de modo que conviene planificar la visita teniéndolo en cuenta.
 
-- **Vístase como para entrar en una iglesia.** Lo habitual es llevar los hombros cubiertos y quitarse el sombrero en el interior.
+- **Vístase como para entrar en una iglesia.** No puede entrar en las iglesias ni en las capillas con pantalones cortos por encima de la rodilla, minifalda, prendas superiores muy reveladoras, camisetas de tirantes o gorra.
 - **No obstruya los pasillos.** Deje espacio a los peregrinos que avanzan de rodillas y no los fotografíe de cerca.
 - **La entrada a la basílica no requiere boleto.** El Museo de la Basílica, cuyas paredes están cubiertas de exvotos pintados en agradecimiento, tiene acceso propio, donde se indica el precio.
 - **Vaya temprano un día entre semana.** Llegar a primera hora suele permitirle adelantarse a los grupos turísticos y a las grandes peregrinaciones parroquiales, que tienden a concentrarse los fines de semana.

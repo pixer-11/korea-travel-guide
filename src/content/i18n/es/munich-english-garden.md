@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-english-garden
-srcHash: '60be95010a76'
+srcHash: '5b6e75c334f3'
 title: 'Jardín Inglés: guía de viaje de Múnich (4.7★)'
 description: Al norte del casco antiguo de Múnich, entre Schwabing y el Isar, se extiende el Jardín Inglés (Englischer Garten), un inmenso parque del siglo XVIII que alberga la ola surfeable del Eisbach, la cervecería al aire libre de la Torre China y el Seehaus, a orillas del lago. Con 4.7★ (69,743 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Al norte del casco antiguo de Múnich, entre Schwabing y el Isar, se extiende el Jardín Inglés (Englischer Garten), un inmenso parque del siglo XVIII. En su interior se encuentran la ola surfeable del Eisbach, la cervecería al aire libre de la Torre China y el Seehaus, junto al lago. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que entre las 11am y las 9pm hay mucha afluencia. Conviene, por tanto, madrugar si se quieren disfrutar los senderos y las vistas desde el Monopteros. Para llegar a la zona central del parque, lo más práctico es bajarse en las estaciones Universität o Giselastraße de las líneas U3/U6; al extremo sur se puede ir a pie desde Odeonsplatz.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar al Jardín Inglés?
     a: Medio día basta para recorrer a pie el trayecto que va de los surfistas del Eisbach al Monopteros, la Torre China y el Seehaus, junto al lago, con una parada en alguna cervecería al aire libre. Si además quiere conocer la mitad norte, más tranquila, resulta más sensato alquilar una bicicleta y reservar el día entero, ya que el parque cuenta con 78km de caminos.
   - q: ¿Se puede nadar en el Eisbach?
-    a: No es recomendable. La corriente es muy fuerte, el canal desemboca en túneles y ya se han ahogado personas en él. Es preferible contemplar a los surfistas desde el puente de Prinzregentenstraße.
+    a: No. Está prohibido bañarse en los arroyos del parque. La corriente es muy fuerte, el canal desemboca en túneles y ya se han ahogado personas en él. Es preferible contemplar a los surfistas desde el puente de Prinzregentenstraße.
   - q: ¿Se puede llevar comida propia a las cervecerías al aire libre?
     a: Sí. En las cervecerías bávaras tradicionales, como las de la Torre China o la del lago, está permitido sacar su propia merienda en las mesas de autoservicio sin mantel. Las mesas con mantel o servicio de camarero están reservadas a quienes consumen lo que ofrece el local, y la bebida se compra siempre en el mostrador.
 ---
@@ -28,11 +28,11 @@ Hoy en día, el parque se extiende a lo largo de buena parte de la ribera occide
 
 ## La ola estática de Prinzregentenstraße
 
-Casi todos los visitantes empiezan por el Eisbach. Junto a la Haus der Kunst, en el punto en que Prinzregentenstraße cruza el canal, el agua sale con fuerza por debajo del puente y forma una ola estática. Durante todo el año, surfistas enfundados en neopreno se turnan para cabalgarla: esperan en ambas orillas y se lanzan al agua de uno en uno.
+Casi todos los visitantes empiezan por el Eisbach. Junto a la Haus der Kunst, en el punto en que Prinzregentenstraße cruza el canal, el agua sale con fuerza por debajo del puente y forma una ola estática. Los surfistas enfundados en neopreno esperan su turno en ambas orillas y se lanzan a la ola de uno en uno. La ola desapareció en noviembre de 2025 y desde mayo de 2026 se permite de nuevo surfear en ella, aunque su forma sigue variando.
 
-El espectáculo se contempla desde la barandilla del puente o desde el borde de piedra del canal. Prácticamente a cualquier hora del día se puede ver buen surf.
+El espectáculo se contempla desde la barandilla del puente o desde el borde de piedra del canal. Cuando la ola está en buenas condiciones, se puede ver buen surf prácticamente a cualquier hora del día.
 
-Eso sí, no confunda el Eisbach con una zona de baño. La corriente es muy fuerte, el canal desemboca en túneles y ya se han ahogado personas en él. A lo largo de las orillas hay carteles que advierten del peligro.
+Eso sí, no nade en el Eisbach. El baño está prohibido, la corriente es muy fuerte, el canal desemboca en túneles y ya se han ahogado personas en él. A lo largo de las orillas hay carteles que advierten del peligro.
 
 ## De la colina del Monopteros a la Torre China
 
@@ -69,7 +69,7 @@ Las cervecerías al aire libre del parque tienen sus propias normas:
 - **Lleve algo de efectivo.** Aunque la tarjeta se acepta cada vez más, los quioscos pequeños y los mostradores más antiguos siguen prefiriendo el efectivo.
 - **Los precios están a la vista en los mostradores.** Consulte los paneles antes de pedir.
 
-Los caminos son compartidos y los ciclistas circulan deprisa. Camine por un lateral y preste atención a los timbres. Los muniqueses solo hacen barbacoas en las zonas señalizadas y se llevan la basura a casa.
+Los caminos son compartidos y los ciclistas circulan deprisa. Camine por un lateral y preste atención a los timbres. En el parque no se permite hacer barbacoas ni encender fuego, así que lleve comida fría para el pícnic y llévese la basura a casa.
 
 ## Accesos y desplazamientos
 

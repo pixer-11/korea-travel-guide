@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seoul-n-seoul-tower
-srcHash: '2659b2cb0fc3'
+srcHash: 'a7bf6d6a188a'
 title: 'Torre N Seoul: Guía de viaje (4,5★)'
 description: 'La Torre N Seoul se alza sobre el monte Namsan, en el distrito de Yongsan (Seúl), a la que se llega en teleférico o por sendero de senderismo desde Myeong-dong. 4,5★ (69.416 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Torre N Seoul se alza sobre el monte Namsan, en el distrito de Yongsan (Seúl), y se puede llegar en teleférico o por un sendero de senderismo desde Myeong-dong. Abre todos los días a las 10:00, y cierra a las 22:30 entre semana y a las 23:00 los fines de semana. Los días laborables son los más tranquilos durante toda la jornada; los fines de semana se llena entre las 11:00 y las 21:00, así que conviene ir justo al abrir o después de las 21:00.
 faq:
   - q: ¿Cómo se llega a la Torre N Seoul?
-    a: Se puede tomar el teleférico de Namsan desde la estación de Myeong-dong (Línea 4), subir en el autobús gratuito de enlace desde Myeong-dong o Jongno, o caminar por el Parque Namsan, lo que toma entre 30 y 40 minutos.
+    a: Desde la estación de Myeong-dong (Línea 4) se puede ir a pie o en el autobús gratuito de enlace hasta la estación inferior del teleférico de Namsan. También se puede tomar el autobús 01A o 01B, o subir a pie por el Parque Namsan en 30 o 40 minutos. Los autobuses no aceptan efectivo, así que hay que llevar una tarjeta de transporte.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Entre semana la afluencia se mantiene constante de 10:00 a 22:00, sin un momento de calma especial. Los fines de semana, la franja más tranquila es de 22:00 a 23:00, justo antes del cierre.
   - q: ¿Cuáles son los horarios de apertura?
@@ -20,11 +20,11 @@ faq:
 
 ## Cómo subir la montaña
 
-La Torre N Seoul se encuentra en el monte Namsan, en 105 Namsangongwon-gil, distrito de Yongsan. Hay tres formas de subir: el teleférico de Namsan desde la estación de Myeong-dong (Línea 4), un autobús gratuito de enlace desde Myeong-dong o Jongno, o los senderos que atraviesan el Parque Namsan.
+La Torre N Seoul se encuentra en el monte Namsan, en 105 Namsangongwon-gil, distrito de Yongsan. Hay tres formas de subir: el teleférico de Namsan, el autobús 01A o 01B, o los senderos que atraviesan el Parque Namsan. Desde la estación de Myeong-dong (Línea 4) se puede ir a pie o en el autobús gratuito de enlace hasta la estación inferior del teleférico. Los autobuses no aceptan efectivo, así que hay que llevar una tarjeta de transporte.
 
 Las colas del teleférico se forman rápido los fines de semana despejados. Caminar toma entre 30 y 40 minutos desde la base y no cuesta nada más que esfuerzo; el sendero pasa junto a los tramos de la antigua muralla que aún se conservan de la dinastía Joseon.
 
-Construida en 1980, la torre es anterior a buena parte del perfil urbano de Seúl. Originalmente fue una torre repetidora de radiodifusión antes de abrirse al público como mirador.
+Terminada en julio de 1975, la torre es anterior a la mayoría de los edificios que conforman el perfil urbano de Seúl. Originalmente fue una torre repetidora de radiodifusión antes de abrirse al público como mirador.
 
 ## Qué hay realmente allí arriba
 

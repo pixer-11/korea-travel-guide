@@ -76,10 +76,10 @@ faq:
   - q: How long should I spend at the museum?
     a: Most visitors need one and a half to two hours to see the dinosaur atrium and main galleries without rushing. It's a compact museum, so it works well as a half-day activity.
   - q: Is the museum open every day?
-    a: It's closed on Mondays. Tuesday through Sunday it runs 10am to 6pm, with last entry usually about an hour before closing.
+    a: It's closed on Mondays, even when a public holiday falls on one. Tuesday through Sunday it runs 10am to 6pm, with last admission at 4:30pm.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-27'
 ---
 
 ## Getting your bearings
@@ -92,11 +92,11 @@ Treat it as a standalone half-day trip, ideally paired with a wander through the
 
 The atrium's real stars are Apollonia, Prince and Twinky, a trio of mounted diplodocid sauropod skeletons dating back roughly 150 million years. They were excavated in Wyoming and are among the most complete sauropod specimens ever found together. Standing beneath them, you get a genuine sense of scale that photos never quite capture.
 
-Beyond the dinosaurs, the museum holds over a million specimens, though only a fraction are on public display at any time. Expect taxidermied Southeast Asian mammals, coral and shell collections, and preserved reptiles arranged by habitat rather than strict taxonomy. Labels lean scientific but readable, aimed at curious adults as much as school groups.
+Beyond the dinosaurs, the museum holds over a million specimens, though only a fraction are on public display at any time. Expect coral and shell collections and preserved reptiles arranged by habitat rather than strict taxonomy. The whole Mammal Zone has been closed for renovation since 24 November 2026, and no reopening date has been announced. Labels lean scientific but readable, aimed at curious adults as much as school groups.
 
 ## Planning around the opening hours
 
-The museum is closed on Mondays, so don't build a Monday visit into your itinerary. On all other days it runs 10am to 6pm, with last entry typically an hour or so before closing.
+The museum is closed on Mondays, so don't build a Monday visit into your itinerary. On all other days it runs 10am to 6pm, with last admission at 4:30pm. Visitors are let in for sessions starting at 10am, 1pm and 4pm, and once inside you can stay until closing.
 
 Weekend afternoons get busy between 11am and 6pm, largely from families and school holiday crowds. If you can visit on a weekday, especially right at the 10am opening, you'll have the galleries largely to yourself for the first hour.
 
@@ -116,7 +116,7 @@ Driving is straightforward too, with paid parking available on campus near the U
 
 Plan for one and a half to two hours if you want to read exhibits properly rather than skim. The museum is compact enough not to exhaust you, but dense enough to reward a slower pace through each gallery.
 
-- Start at the atrium dinosaurs before crowds build, then work through the mammal and marine galleries in sequence.
+- Start at the atrium dinosaurs before crowds build, then work through the marine galleries in sequence.
 - Check the ground floor for any temporary exhibition, which rotates periodically.
 - The gift shop near the entrance stocks natural history books and specimen-themed souvenirs worth a browse on the way out.
 - Photography is generally allowed in main galleries; flash and tripods are usually restricted, so check posted signs.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bugis-lee-kong-chian-natural-history-museum-singapore
-srcHash: '68d9cf93fd73'
+srcHash: 'af9ab8f0011f'
 title: 'Museo de Historia Natural Lee Kong Chian, Singapur: Guía de viaje'
 description: 'El Museo de Historia Natural Lee Kong Chian se encuentra en el campus de Kent Ridge de la Universidad Nacional de Singapur, al oeste de la isla, así que conviene calcular bien el tiempo del trayecto desde el centro. Valoración de 4,6★ (2.732 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Historia Natural Lee Kong Chian se encuentra en el campus de Kent Ridge de la Universidad Nacional de Singapur, al oeste de la isla, así que conviene calcular bien el tiempo del trayecto desde el centro. Su gran atractivo son los tres esqueletos montados de dinosaurios diplodócidos, apodados Apollonia, Prince y Twinky, junto a amplias galerías de especímenes conservados. Lo mejor es ir un día laborable por la mañana, antes de las 11h, para evitar la afluencia de fin de semana, que se concentra entre las 11h y las 18h.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la visita del museo?
     a: La mayoría de los visitantes necesita entre hora y media y dos horas para ver el atrio de los dinosaurios y las galerías principales sin prisas. Al tratarse de un museo compacto, funciona muy bien como actividad de medio día.
   - q: ¿Abre el museo todos los días?
-    a: No, permanece cerrado los lunes. De martes a domingo abre de 10h a 18h, y la última entrada suele ser aproximadamente una hora antes del cierre.
+    a: No, permanece cerrado los lunes, incluso si son festivos. De martes a domingo abre de 10h a 18h, y la última entrada es a las 16:30h.
 ---
 
 ## Ubicación y cómo orientarse
@@ -28,11 +28,11 @@ Conviene planificarlo como una excursión independiente de medio día, idealment
 
 Las verdaderas estrellas del atrio son Apollonia, Prince y Twinky, un trío de esqueletos montados de saurópodos diplodócidos con una antigüedad aproximada de 150 millones de años. Fueron excavados en Wyoming y se encuentran entre los especímenes de saurópodo más completos jamás hallados juntos. De pie bajo ellos, uno percibe una sensación real de escala que ninguna fotografía logra transmitir del todo.
 
-Más allá de los dinosaurios, el museo conserva más de un millón de especímenes, aunque solo una parte se exhibe al público en cada momento. Entre las piezas destacan mamíferos disecados del sudeste asiático, colecciones de coral y conchas, y reptiles conservados organizados por hábitat más que por taxonomía estricta. Los rótulos tienen un tono científico pero accesible, pensado tanto para adultos curiosos como para grupos escolares.
+Más allá de los dinosaurios, el museo conserva más de un millón de especímenes, aunque solo una parte se exhibe al público en cada momento. Entre las piezas destacan las colecciones de coral y conchas y los ejemplares de reptiles conservados, agrupados por hábitat más que por criterios taxonómicos estrictos. Toda la zona de mamíferos permanece cerrada por reformas desde el 24 de noviembre de 2026 y aún no se ha anunciado la fecha de reapertura. Los rótulos tienen un tono científico pero accesible, pensado tanto para adultos curiosos como para grupos escolares.
 
 ## Cómo organizar la visita según el horario
 
-El museo permanece cerrado los lunes, así que no conviene incluir ese día en el itinerario. El resto de la semana abre de 10h a 18h, y la última entrada suele ser aproximadamente una hora antes del cierre.
+El museo permanece cerrado los lunes, así que no conviene incluir ese día en el itinerario. El resto de la semana abre de 10h a 18h, y la última entrada es a las 16:30h. El acceso se organiza en turnos que comienzan a las 10h, a las 13h y a las 16h. Una vez dentro, puede quedarse hasta el cierre.
 
 Las tardes de fin de semana, entre las 11h y las 18h, se llenan de familias y grupos aprovechando las vacaciones escolares. Si puede visitarlo un día laborable, sobre todo justo a la apertura, a las 10h, tendrá las galerías prácticamente para usted durante la primera hora.
 
@@ -52,7 +52,7 @@ Ir en coche también es sencillo, ya que hay aparcamiento de pago dentro del cam
 
 Conviene reservar entre hora y media y dos horas si se quiere leer bien las exhibiciones en lugar de recorrerlas por encima. El museo es lo bastante compacto como para no resultar agotador, pero a la vez lo bastante denso como para recompensar un ritmo pausado en cada galería.
 
-- Empiece por los dinosaurios del atrio antes de que llegue el grueso de visitantes y continúe después, en orden, por las galerías de mamíferos y de vida marina.
+- Empiece por los dinosaurios del atrio antes de que llegue el grueso de visitantes y recorra después, en orden, las galerías de vida marina.
 - Revise la planta baja por si hay alguna exposición temporal, ya que estas van rotando periódicamente.
 - La tienda de regalos cerca de la entrada vende libros de historia natural y recuerdos temáticos con especímenes, y merece un vistazo antes de salir.
 - Por lo general, se permite fotografiar en las galerías principales, aunque suele estar restringido el uso de flash y trípodes; conviene revisar la señalización expuesta.

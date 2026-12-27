@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-luxor-temple
-srcHash: 'c6cc2ccb8043'
+srcHash: '1bf9188982fe'
 title: 'Templo de Luxor: guía de viaje (4.8★)'
 description: En plena Corniche del centro de Luxor, en la orilla oriental del Nilo, se alza el Templo de Luxor, a pocos minutos a pie de la mayoría de los hoteles y de la estación de tren. Con una valoración de 4.8★ (35,392 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: 'En plena Corniche del centro de Luxor, en la orilla oriental del Nilo, se alza el Templo de Luxor, a pocos minutos a pie de la mayoría de los hoteles y de la estación de tren. Los momentos más tranquilos suelen darse cada día entre las 7am y las 11am. La mayor afluencia se concentra los fines de semana de 4pm a 8pm: si desea contemplar el templo iluminado al anochecer, cuente con encontrar gente. Sea cual sea la hora elegida, reserve unas dos horas para la visita.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Templo de Luxor?
     a: Por lo general, de 7am a 11am, tanto entre semana como en fin de semana. Conviene evitar los fines de semana de 4pm a 8pm, cuando suele registrarse la mayor afluencia.
   - q: ¿Qué horario tiene el Templo de Luxor?
-    a: Abre todos los días de la semana de 6:00am a 8:00pm. Como los recintos arqueológicos egipcios modifican sus horarios a lo largo del año, compruébelos en la web oficial de venta de entradas de antigüedades antes de ir.
+    a: El templo cierra todos los días a las 8:00pm y la última admisión es a las 7:00pm. Si tiene previsto llegar antes de las 7:00am, compruebe primero la hora de apertura.
   - q: ¿Cuánto tiempo se necesita para ver el Templo de Luxor?
     a: Calcule entre 1.5 y 2 horas para recorrerlo desde el pilono de Ramsés II hasta el santuario del fondo. Si piensa quedarse a ver cómo se encienden los focos al atardecer, añada algo más de tiempo.
   - q: ¿Es mejor visitar el Templo de Luxor de día o de noche?
@@ -48,7 +48,7 @@ Para visitar la mezquita hay que entrar por la calle y no desde el interior del 
 
 ## Piedra matinal o focos nocturnos
 
-El templo abre de 6:00am a 8:00pm, aunque los recintos arqueológicos egipcios cambian de horario a lo largo del año. Antes de salir, consulte el horario vigente en la web oficial de venta de entradas de antigüedades.
+El templo cierra a las 8:00pm y la última admisión es a las 7:00pm durante todo el año, incluido el Ramadán. Si tiene previsto llegar antes de las 7:00am, consulte la hora de apertura antes de salir.
 
 Prepárese para dos experiencias muy distintas. La franja más tranquila va de 7am a 11am, tanto entre semana como en fin de semana. Con el sol bajo, los relieves cobran un gran contraste y las losas del suelo aún están frescas. Entre mayo y septiembre madrugar resulta fundamental, porque por la tarde en Luxor el calor aprieta de verdad.
 
@@ -64,7 +64,7 @@ Desde la estación de ferrocarril de Luxor basta con caminar un poco hacia el oe
 
 ## Vigilantes, guías y el billete doblado
 
-El precio de la entrada figura tanto en la taquilla junto al acceso como en la web oficial de venta de entradas. Aunque cada vez más recintos egipcios aceptan tarjeta, compruébelo antes de confiar en ello. En cualquier caso, lleve billetes pequeños para las propinas.
+El precio de la entrada figura tanto en la taquilla junto al acceso como en la web oficial de venta de entradas. Muchos recintos arqueológicos egipcios han pasado al pago con tarjeta, así que lleve una tarjeta bancaria además de algo de efectivo. En cualquier caso, lleve billetes pequeños para las propinas.
 
 Algunas costumbres le harán la visita más llevadera:
 

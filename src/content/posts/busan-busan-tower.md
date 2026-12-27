@@ -47,29 +47,20 @@ place:
 tags:
   - busan
   - viewpoint
-quickAnswer: Busan Tower sits atop Yongdusan Park in Jung-gu, giving you a 360-degree view over the harbor, Nampo-dong rooftops, and the hills beyond for the price of a short elevator ride. It's open daily 10am–10pm and gets packed on weekend afternoons. Go on a weekday, or after 9pm on weekends, when the crowds have thinned but the tower's still lit up. Budget an hour, including the walk up through the park.
+quickAnswer: Busan Tower sits atop Yongdusan Park in Jung-gu, giving you a 360-degree view over the harbor, Nampo-dong rooftops, and the hills beyond for the price of a short elevator ride. It's open daily 10am–10pm and gets packed on weekend afternoons. Go on a weekday, or at 9pm on weekends, when the crowds have thinned but the tower's still lit up. Last admission is at 9:30pm. Budget an hour, including the walk up through the park.
 faq:
   - q: What are Busan Tower's opening hours?
-    a: 'It''s open every day from 10am to 10pm, with no midday closure.'
+    a: It's open every day from 10am to 10pm, with no midday closure and last admission at 9:30pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays are calm throughout the full 10am–10pm window. On weekends, the
-      last hour before closing (9–10pm) is the quietest stretch.
+    a: Weekdays are calm throughout opening hours. On weekends, arrive at 9pm to enjoy the quietest hour before closing.
   - q: How do I get to Busan Tower without a car?
-    a: >-
-      Take Busan Metro Line 1 to Nampo Station, use Exit 1 or 7, then walk about
-      10 minutes uphill through Yongdusan Park, or use the escalator/elevator
-      access near BIFF Square.
+    a: Take Busan Metro Line 1 to Nampo Station, use Exit 1 or 7, then walk about 10 minutes uphill through Yongdusan Park, or use the escalator/elevator access near BIFF Square.
   - q: How long should I plan for a visit?
-    a: >-
-      About an hour total, including the walk through Yongdusan Park, time on
-      the observation deck, and a coffee stop if you want one.
+    a: About an hour total, including the walk through Yongdusan Park, time on the observation deck, and a coffee stop if you want one.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      BIFF Square and Gukje Market are both a short walk downhill from the park,
-      making it easy to pair the tower with street food and shopping.
+    a: BIFF Square and Gukje Market are both a short walk downhill from the park, making it easy to pair the tower with street food and shopping.
 aiGenerated: true
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-27'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Busan_Tower_Busan_%2845023977584%29.jpg/3840px-Busan_Tower_Busan_%2845023977584%29.jpg
@@ -83,7 +74,7 @@ heroImage:
 
 ## Why go
 
-Busan Tower isn't the tallest structure in the city anymore, but it's still the best-placed one. At 118 meters, perched on Yongdusan Park's hilltop in the middle of Jung-gu, it puts you above the tangle of Nampo-dong's alleys and gives you the harbor in one unbroken sweep.
+Busan Tower isn't the tallest structure in the city anymore, but it's still the best-placed one. At 120 metres, perched on Yongdusan Park's hilltop in the middle of Jung-gu, it puts you above the tangle of Nampo-dong's alleys and gives you the harbor in one unbroken sweep.
 
 On a clear afternoon you can trace the container cranes at Busan Port, the curve of the coast toward Gwangalli, and the low green hills that ring the city. At night the deck turns into something else entirely, a glass box hanging over a carpet of neon signage and ferry lights.
 
@@ -95,7 +86,7 @@ If the climb doesn't appeal, an escalator and elevator system runs up from stree
 
 ## What to see and do
 
-The observation deck wraps the full circumference of the tower, so there's no bad side, just walk the loop and let the view change.
+The observation deck wraps the full circumference of the tower, so there's no bad side. Just walk the loop and let the view change.
 
 - Look north for Busan Station and the hillside neighborhoods climbing behind it
 - Look south toward the harbor, Yeongdo Island, and the bridges linking them
@@ -106,9 +97,9 @@ Below the deck, Yongdusan Park itself is worth a slow lap. There's a bell pavili
 
 ## When to go
 
-The tower runs 10am to 10pm every day of the week, so there's no early-morning or late-night rush to plan around. Weekday visits are calm pretty much the entire time it's open.
+The tower opens from 10am to 10pm every day of the week, with last admission at 9:30pm. Weekday visits are calm pretty much the entire time it's open.
 
-Weekends are a different story. Crowds build steadily and peak between noon and 8pm. That's the window to avoid if you don't want to share the deck with several tour groups at once. If you're only free on a Saturday or Sunday, aim for after 9pm; the last hour before closing is consistently the quietest stretch of the weekend.
+Weekends are a different story. Crowds build steadily and peak between noon and 8pm. That's the window to avoid if you don't want to share the deck with several tour groups at once. If you're only free on a Saturday or Sunday, aim to arrive at 9pm, as the last hour before closing is consistently the quietest stretch of the weekend.
 
 Sunset is the obvious draw, and it does deliver, but it's also when the deck is most crowded on any given day. If photographs matter more to you than the sunset itself, come an hour or two after dark instead. The city lights are already on and the crowd has usually moved on.
 
@@ -116,10 +107,10 @@ Sunset is the obvious draw, and it does deliver, but it's also when the deck is 
 
 Busan Tower is firmly on the tourist circuit now, so don't expect a quiet secret spot. Plan around the crowds rather than hoping to dodge them entirely.
 
-- Buy tickets at the base kiosk or via the machines; card payment is standard, cash still works
+- Buy tickets at the base kiosk or via the machines. Card payment is standard, but cash still works
 - Weekday daytime hours are the calmest window all week, no need to rush the opening bell
 - Avoid Saturday and Sunday between noon and 8pm, when tour groups stack up at the elevator
-- If weekends are your only option, go after 9pm for a near-empty deck before closing
+- If weekends are your only option, go at 9pm for a near-empty deck before closing
 - Skip the taxi and walk up through Yongdusan Park. It's how most locals reach the tower anyway
 - Combine the visit with a wander through nearby BIFF Square or Gukje Market, both a short walk downhill
 

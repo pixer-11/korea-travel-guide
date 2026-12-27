@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: luxor-mortuary-temple-of-hatshepsut
-srcHash: 'cbe49c452a85'
+srcHash: '80c6a33b54c0'
 title: 'Templo funerario de Hatshepsut: guía de viaje de Luxor (4.7★)'
 description: En Deir el-Bahari, en la orilla occidental de Luxor, el templo funerario de Hatshepsut levanta tres terrazas porticadas, una sobre otra, al pie de un escarpado acantilado de caliza. Con 4.7★ (24,123 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En Deir el-Bahari, en la orilla occidental de Luxor, el templo funerario de Hatshepsut levanta tres terrazas porticadas, una sobre otra, al pie de un escarpado acantilado de caliza. Abre de 6am–5pm. Entre semana, los momentos más tranquilos son de 7am–9am y de 4pm–5pm. Conviene evitar los fines de semana entre las 9am y las 2pm, cuando llegan los grupos organizados.
+quickAnswer: En Deir el-Bahari, en la orilla occidental de Luxor, el templo funerario de Hatshepsut levanta tres terrazas porticadas, una sobre otra, al pie de un escarpado acantilado de caliza. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno y durante el ramadán. El momento más tranquilo es de 7am a 9am entre semana, así que conviene evitar los fines de semana entre las 9am y las 2pm, cuando llegan los grupos organizados.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el templo funerario de Hatshepsut?
-    a: Entre semana, la afluencia es menor de 7am–9am y de 4pm–5pm. Los fines de semana, de 7am–8am y de 4pm–5pm. La franja de mayor afluencia es la de los fines de semana entre las 9am y las 2pm, así que es mejor evitarla.
+    a: Entre semana, la afluencia es menor de 7am a 9am. Los fines de semana, de 7am a 8am. En verano, la hora de 4pm a 5pm también es tranquila tanto entre semana como los fines de semana. La franja de mayor afluencia es la de los fines de semana entre las 9am y las 2pm, así que es mejor evitarla.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de la semana de 6am–5pm. Como los yacimientos de la orilla occidental modifican sus horarios a lo largo del año, se recomienda consultar la web oficial del Ministerio de Turismo y Antigüedades antes de ir.
+    a: Abre todos los días de la semana a las 6am. La última entrada es a las 5pm en verano y a las 4pm en invierno y durante el ramadán. Como los yacimientos de la orilla occidental modifican sus horarios a lo largo del año, se recomienda consultar la web oficial del Ministerio de Turismo y Antigüedades antes de ir.
   - q: ¿Cómo se llega desde el centro de Luxor?
     a: Puede cruzar a la orilla occidental en el transbordador público o en lancha a motor y seguir después en taxi. También es posible ir en coche por el puente de Luxor, situado al sur de la ciudad. El templo se halla en Deir el-Bahari, en la zona de Al Qarna.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -38,9 +38,9 @@ Fíjese también en las figuras borradas a cincel. Tras la muerte de la reina, s
 
 ## Cómo esquivar las aglomeraciones
 
-Al estar orientado al este, el templo recibe de lleno el sol de la mañana en la fachada, algo que encaja bien con la previsión de afluencia. Entre semana, las horas más tranquilas son de 7am–9am y de 4pm–5pm; los fines de semana, de 7am–8am y de 4pm–5pm.
+Al estar orientado al este, el templo recibe de lleno el sol de la mañana en la fachada, algo que encaja bien con la previsión de afluencia. Las horas más tranquilas son de 7am a 9am entre semana y de 7am a 8am los fines de semana. En verano también hay poca gente de 4pm a 5pm.
 
-Procure no llegar un fin de semana entre las 9am y las 2pm. A esas horas, los grupos que llegan en autocar abarrotan las rampas y bajo los pórticos ya no queda sombra. El horario es de 6am–5pm, aunque los yacimientos de la orilla occidental lo ajustan a lo largo del año. En la web del Ministerio de Turismo y Antigüedades encontrará los horarios de este mes.
+Procure no llegar un fin de semana entre las 9am y las 2pm. A esas horas, los grupos que llegan en autocar abarrotan las rampas y bajo los pórticos ya no queda sombra. El templo abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno y durante el ramadán. En la web del Ministerio de Turismo y Antigüedades encontrará los horarios de este mes.
 
 Calcule 1–1.5 horas de visita. En las terrazas apenas hay sombra, y el camino desde el centro de visitantes es largo y está a pleno sol. Al amanecer, antes de entrar, a menudo pueden verse globos aerostáticos flotando sobre la orilla occidental.
 
@@ -48,6 +48,6 @@ Calcule 1–1.5 horas de visita. En las terrazas apenas hay sombra, y el camino 
 
 La mayoría de los visitantes cruzan desde la orilla oriental en el transbordador público o en una lancha a motor alquilada y continúan en taxi. Otros prefieren ir en coche por el puente de Luxor, al sur de la ciudad. La visita se combina fácilmente con la del Valle de los Reyes, que queda justo detrás de la misma cresta. Quien esté en buena forma puede ir de uno a otro por un sendero que atraviesa las colinas tebanas.
 
-Las entradas se compran en la taquilla situada junto al acceso; los precios figuran allí y en la web oficial. Un pequeño tren lleva a los visitantes desde el centro de visitantes hasta la explanada del templo. Lleve billetes pequeños de libras egipcias: dentro de las capillas, los vigilantes suelen ofrecerse a señalar algún relieve o un buen ángulo para la foto, y si acepta, esperarán una propina (*bakshish*).
+Compre las entradas con tarjeta bancaria en la taquilla situada junto al acceso. No se admite el pago en efectivo para las entradas. Un pequeño tren lleva a los visitantes desde el centro de visitantes hasta la explanada del templo. Lleve billetes pequeños de libras egipcias: dentro de las capillas, los vigilantes suelen ofrecerse a señalar algún relieve o un buen ángulo para la foto, y si acepta, esperarán una propina (*bakshish*).
 
 Lo ideal es subir primero por las rampas e ir bajando después. Así llegará a la terraza superior antes que los grupos y hará el descenso con más frescor. No se suba a los bloques ni toque las superficies pintadas: el color de la capilla de Anubis ha resistido tres milenios y medio.

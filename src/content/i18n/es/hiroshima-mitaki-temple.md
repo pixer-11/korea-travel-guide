@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-mitaki-temple
-srcHash: '40d18d9fb829'
+srcHash: '05b38b5340b7'
 title: 'Templo Mitaki: Guía de viaje de Hiroshima (4,6★)'
 description: 'El templo Mitaki (Mitaki-ji) es un templo budista Shingon rodeado de bosque y alimentado por cascadas, escondido en un barranco sobre la estación de Mitaki, a unos 10 minutos en tren JR desde la estación de Hiroshima: un contrapunto tranquilo al Parque Memorial de la Paz. 4,6★ (1.325 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El templo Mitaki (Mitaki-ji) es un templo budista Shingon rodeado de bosque y alimentado por cascadas, escondido en un barranco sobre la estación de Mitaki, a unos 10 minutos en tren JR desde la estación de Hiroshima: un contrapunto tranquilo al Parque Memorial de la Paz. Conviene reservar entre 45 y 75 minutos para recorrer los senderos de piedra cubiertos de musgo, que pasan junto a tres cascadas, una pagoda de tres pisos y cientos de estatuas de Jizo desgastadas por el tiempo. El templo abre de 8:00 a 17:00 y suele estar tranquilo entre semana, aunque puede llenarse entre las 9:00 y las 16:00 los sábados y domingos, así que lo mejor es visitarlo a primera hora o al final de la tarde.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 45 minutos y poco más de una hora recorriendo los senderos principales; conviene añadir tiempo extra para llegar hasta las cascadas superiores, que reciben menos visitantes.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los datos de afluencia muestran que se mantiene tranquilo en la franja de 8:00 a 17:00 tanto en días de semana como en fines de semana; conviene evitar el sábado y el domingo entre las 9:00 y las 16:00, cuando hay más gente.
+    a: Entre semana, el templo está tranquilo todo el día, sobre todo a las 8:00 en punto y después de las 16:00. Los sábados y domingos conviene llegar a las 8:00, ya que la franja de mayor afluencia va de las 9:00 a las 16:00.
   - q: ¿Hay que pagar entrada?
     a: No existe una taquilla formal; es costumbre dejar una pequeña donación en la caja de la entrada, así que conviene llevar algo de efectivo.
   - q: ¿Cuál es la mejor época del año para visitarlo?
@@ -42,9 +42,9 @@ La mayoría de los visitantes pasa aquí entre 45 minutos y poco más de una hor
 
 ## Cuándo ir
 
-El follaje otoñal, de mediados de noviembre a principios de diciembre, es la temporada estrella, cuando los arces alrededor de la pagoda y las cascadas se vuelven de un rojo vivo que contrasta con la piedra oscura y los cedros. La primavera trae un espectáculo más discreto de verde fresco y algunos cerezos en flor cerca de la entrada. Según los patrones de afluencia, el templo se mantiene tranquilo en la franja de 8:00 a 17:00 tanto en días de semana como en fines de semana, algo realmente poco habitual para una atracción en temporada de follaje en Japón, aunque las multitudes de fin de semana aumentan entre las 9:00 y las 16:00.
+El follaje otoñal, de mediados de noviembre a principios de diciembre, es la temporada estrella, cuando los arces alrededor de la pagoda y las cascadas se vuelven de un rojo vivo que contrasta con la piedra oscura y los cedros. La primavera trae un espectáculo más discreto de verde fresco y algunos cerezos en flor cerca de la entrada. Entre semana se disfruta de más tranquilidad. Los fines de semana, la afluencia aumenta entre las 9:00 y las 16:00.
 
-Por eso, llegar justo a la apertura o después de media tarde garantiza los senderos más vacíos y la mejor luz para fotografiar, sobre todo cuando se filtra entre los árboles a primera hora de la mañana.
+Por eso, conviene llegar justo cuando abre el templo, a las 8:00, para encontrar los senderos lo más despejados posible y disfrutar de la mejor luz que se filtra entre los árboles.
 
 ## Cómo visitarlo como un local
 

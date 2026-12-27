@@ -22,13 +22,10 @@ gallery:
 place:
   id: ChIJN3odlehIYA0RIewSjEPxEw0
   name: Museo de las Ciencias Príncipe Felipe
-  address: >-
-    Ciudad de las Artes y de las Ciencias, Av. del Professor López Piñero, 7,
-    Quatre Carreres, 46013 Valencia, Spain
+  address: Ciudad de las Artes y de las Ciencias, Av. del Professor López Piñero, 7, Quatre Carreres, 46013 Valencia, Spain
   rating: 4.4
   userRatingsTotal: 59240
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=942362019465718817&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=942362019465718817&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.4561074
   lng: -0.35208419999999996
@@ -44,26 +41,18 @@ place:
       - 15
       - 16
       - 17
-      - 18
     venueId: ven_3077457850456a53776549523041594968656c646f334e4a496843
   phone: +34 961 97 46 86
-  openingHours:
-    - 'Monday: 10:00 AM – 7:00 PM'
-    - 'Tuesday: 10:00 AM – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 7:00 PM'
-    - 'Thursday: 10:00 AM – 7:00 PM'
-    - 'Friday: 10:00 AM – 7:00 PM'
-    - 'Saturday: 10:00 AM – 7:00 PM'
-    - 'Sunday: 10:00 AM – 7:00 PM'
+  hoursOmitted: Closing times vary by season, day of the week and public holidays.
 tags:
   - valencia
   - museum
-quickAnswer: The Museo de las Ciencias Príncipe Felipe is the striking ribbed-glass-and-concrete science museum anchoring Valencia's Ciudad de las Artes y de las Ciencias. Plan on 2–3 hours to cover its three levels of hands-on exhibits. Weekdays it stays quiet all day (10am–7pm); on weekends, skip the crowded 11am–7pm stretch and go right at opening, 10am–11am, instead. Reach it via Metro Línea 3 or 5 to Alameda, then a 20-minute walk (or bus) along the old Turia riverbed park.
+quickAnswer: The Museo de las Ciencias Príncipe Felipe is the striking ribbed-glass-and-concrete science museum anchoring Valencia's Ciudad de las Artes y de las Ciencias. Plan on 2–3 hours to cover its three levels of hands-on exhibits. Weekdays it stays quiet all day. On weekends, skip the crowds from 11am onwards and go right at opening, 10am to 11am, instead. Reach it via Metro Línea 3 or 5 to Alameda, then a 20-minute walk (or bus) along the old Turia riverbed park.
 faq:
   - q: How long should I spend at the Museo de las Ciencias Príncipe Felipe?
     a: Plan on 2–3 hours for a solid visit; families with kids who want to try every interactive station often spend a half-day, especially if combining it with the Oceanogràfic next door.
   - q: What's the best time to visit to avoid crowds?
-    a: Weekdays are calm throughout the full 10am–7pm opening period. On weekends, avoid 11am–7pm when it's busiest and instead arrive right at opening, between 10am and 11am, when crowds are thinnest.
+    a: Weekdays are calm throughout opening hours. On weekends, avoid the busiest stretch from 11am onwards and instead arrive right at opening, between 10am and 11am, when crowds are thinnest. Outside summer, the museum opens from 10am to 6pm Sunday to Friday and from 10am to 8pm on Saturdays, public holidays and their eves. In summer it opens daily from 10am to 9pm.
   - q: How do I get there by public transport?
     a: Take Metro Línea 3 or Línea 5 to Alameda station, then walk about 20 minutes through the Jardín del Turia riverbed park to reach the Ciudad de las Artes y de las Ciencias complex.
   - q: Should I book tickets in advance?
@@ -72,7 +61,7 @@ faq:
     a: Definitely. The Oceanogràfic aquarium and the Hemisfèric planetarium are both within the same complex, a short walk across the plaza, and many visitors buy combo tickets to see two or three venues in one day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -81,7 +70,7 @@ Long before you reach the entrance, the building itself starts the show. Félix 
 
 ## What to see and do
 
-Inside, the museum trades hushed reverence for noise and motion. You'll find a foucault pendulum swinging slowly in the atrium, a genetics gallery where you can trace DNA models by hand, and a hall dedicated to the physics of everyday motion (gyroscopes, pulleys, levers) that keeps kids occupied for a solid hour. Look for the Chromosome Forest, a permanent installation of oversized glass chromosome sculptures that's become one of the building's quiet signature images.
+Inside, the museum trades hushed reverence for noise and motion. You'll find a Foucault pendulum swinging slowly in the atrium, a genetics gallery where you can trace DNA models by hand, and a hall dedicated to the physics of everyday motion (gyroscopes, pulleys, levers) that keeps kids occupied for a solid hour. Look for the Chromosome Forest, a permanent installation of oversized glass chromosome sculptures that's become one of the building's quiet signature images.
 
 Temporary exhibitions rotate through a large hall near the entrance and often focus on space exploration, the human body, or climate science, with English-language signage alongside Spanish and Valencian. Budget two to three hours minimum; families with curious kids often stretch that to a full half-day, especially if you pair it with the neighboring Oceanogràfic or Hemisfèric planetarium, both a short walk across the plaza.
 
@@ -93,14 +82,14 @@ If you'd rather not walk, city buses run directly to the complex from the center
 
 ## When to go
 
-The museum's own foot-traffic patterns make the timing decision easy. On weekdays, crowds stay manageable across the entire 10am–7pm stretch, so there's no real rush-hour to dodge. Arrive whenever suits your schedule. Weekends are the opposite story: between 11am and 7pm the halls fill with families and tour groups, and the interactive stations queue up fast. If a weekend is your only option, aim for the first hour after opening, 10am to 11am, when the crowds are thinnest and you can actually get your hands on the exhibits without waiting.
+The museum's own foot-traffic patterns make the timing decision easy. On weekdays, crowds stay manageable throughout opening hours, so there's no real rush-hour to dodge. On weekends, the halls fill with families and tour groups from 11am onwards, and queues build quickly at the interactive stations. Closing time changes with the season and the day, so check the museum's calendar for your date. If a weekend is your only option, aim for the first hour after opening, 10am to 11am, when the crowds are thinnest and you can actually get your hands on the exhibits without waiting.
 
 Spring and early autumn bring the most comfortable temperatures for the walk over from Alameda; midsummer afternoons in Valencia get hot enough that the shaded riverbed park route is worth timing for morning or evening.
 
 ## How to visit like a local
 
-Buy timed-entry tickets online in advance rather than queuing at the door, the museum's popularity (it's one of the most-reviewed attractions in the city) means walk-up lines build fast, especially on weekends and school holidays. Combo tickets bundling the science museum with the Oceanogràfic and Hemisfèric are usually the better value if you're visiting more than one venue, so decide your itinerary before you buy.
+Buy timed-entry tickets online in advance rather than queuing at the door. The museum's popularity means queues build quickly, especially on weekends and school holidays. Combo tickets bundling the science museum with the Oceanogràfic and Hemisfèric are usually the better value if you're visiting more than one venue, so decide your itinerary before you buy.
 
-Inside, most visitors pay by card or contactless mobile payment at the cafés and gift shop, cash isn't necessary. The most common visitor mistake is treating this as a quick add-on stop after the Oceanogràfic; the exhibits reward slower exploration, and rushing through in under an hour means missing most of the hands-on stations. Locals with young kids often time visits for that quiet opening-hour window specifically, arriving right when the doors open rather than fighting the midday crush.
+Inside, most visitors pay by card or contactless mobile payment at the cafés and gift shop, so cash isn't necessary. The most common visitor mistake is treating this as a quick add-on stop after the Oceanogràfic; the exhibits reward slower exploration, and rushing through in under an hour means missing most of the hands-on stations. Locals with young kids often time visits for that quiet opening-hour window specifically, arriving right when the doors open rather than fighting the midday crush.
 
-Wear comfortable shoes for the walk from Alameda, and if you're visiting in July or August, start early or go in the cooler evening hours, the plaza's white concrete reflects a lot of heat by midafternoon.
+Wear comfortable shoes for the walk from Alameda, and if you're visiting in July or August, start early or go in the cooler evening hours. The plaza's white concrete reflects a lot of heat by mid-afternoon.

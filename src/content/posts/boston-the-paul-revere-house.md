@@ -24,28 +24,18 @@ gallery:
 place:
   id: ChIJtT5ZHIlw44kRzCtDBAjPP3A
   name: The Paul Revere House
-  address: '19 N Square, Boston, MA 02113, USA'
+  address: 19 N Square, Boston, MA 02113, USA
   rating: 4.5
   userRatingsTotal: 5161
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8088411089118899148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8088411089118899148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 42.363738999999995
   lng: -71.05369999999999
   phone: +1 617-523-2338
-  openingHours:
-    - 'Monday: 10:00 AM – 5:15 PM'
-    - 'Tuesday: 10:00 AM – 5:15 PM'
-    - 'Wednesday: 10:00 AM – 5:15 PM'
-    - 'Thursday: 10:00 AM – 5:15 PM'
-    - 'Friday: 10:00 AM – 5:15 PM'
-    - 'Saturday: 10:00 AM – 5:15 PM'
-    - 'Sunday: 10:00 AM – 5:15 PM'
   busyness:
     updated: 2026-09-12T00:00:00.000Z
     weekdayQuiet:
       - 10
-      - 16
     weekendQuiet:
       - 10
     weekendBusy:
@@ -55,43 +45,25 @@ place:
       - 14
       - 15
     venueId: ven_413350506a41424474437a526b3434776c49485a3554744a496843
+  hoursOmitted: Closing times vary by season, with Monday closures from January to March.
 tags:
   - boston
   - historic site
-quickAnswer: >-
-  The Paul Revere House sits at 19 N Square in Boston's North End, on the
-  Freedom Trail a few minutes' walk from Faneuil Hall. It's open daily 10am to
-  5:15pm, and the calmest visit is right at opening on a weekday; weekends get
-  busy from 11am to 4pm, so aim for the 10-11am window if you're only free on a
-  Saturday or Sunday. Budget 20-30 minutes inside, since it's a small,
-  room-by-room house rather than a sprawling museum.
+quickAnswer: The Paul Revere House sits at 19 N Square in Boston's North End, on the Freedom Trail a few minutes' walk from Faneuil Hall. It opens at 10am and closes at 4:15pm from 1 November to 14 April and at 5:15pm from 15 April to 31 October. It's closed on Mondays from January to March. The calmest visit is right at opening on a weekday, or from 10am to 11am on a Saturday or Sunday before the crowds build. Budget 20-30 minutes inside, since it's a small, room-by-room house rather than a sprawling museum.
 faq:
   - q: Where exactly is the Paul Revere House?
-    a: >-
-      It's at 19 N Square in Boston's North End, on the Freedom Trail, about a
-      5-minute walk from Haymarket station (Orange and Green Lines).
+    a: It's at 19 N Square in Boston's North End, on the Freedom Trail, about a 5-minute walk from Haymarket station (Orange and Green Lines).
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays, foot traffic stays fairly steady from 10am to 5pm. On
-      weekends, the calmest window is 10am to 11am, right after opening; it gets
-      busy from 11am to 4pm.
+    a: On weekdays when the house is open, foot traffic stays fairly steady from 10am until closing. On weekends, the calmest window is 10am to 11am, right after opening; it gets busy from 11am to 4pm.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 20-30 minutes inside, since it's a small house with
-      just a handful of rooms plus a small exhibit building.
+    a: Most visitors spend 20-30 minutes inside, since it's a small house with just a handful of rooms plus a small exhibit building.
   - q: What are the opening hours?
-    a: >-
-      The house is open daily from 10:00 AM to 5:15 PM. Confirm current hours
-      before visiting, since small museums sometimes adjust for holidays or
-      events.
+    a: The house opens from 10am to 4:15pm from 1 November to 14 April and from 10am to 5:15pm from 15 April to 31 October. It's closed on Mondays from January to March and on Thanksgiving, Christmas Eve, Christmas Day and New Year's Day.
   - q: What else is nearby worth combining with this visit?
-    a: >-
-      The Old North Church and Saint Stephen's Church are both a short walk
-      north, making it easy to build a short Revolutionary War walking loop
-      through the North End.
+    a: The Old North Church and Saint Stephen's Church are both a short walk north, making it easy to build a short Revolutionary War walking loop through the North End.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-27'
 ---
 The house leans slightly over North Square, its dark clapboard and diamond-pane windows looking nothing like the brick townhouses around it. That's the point: this is Boston's oldest surviving downtown structure, built around 1680, decades before Paul Revere ever owned it. By the time he rode out from here on the night of April 18, 1775, the house was already close to a century old.
 
@@ -109,7 +81,8 @@ The house is a stop on the Freedom Trail's red brick line, so most visitors arri
 
 - Nearest T stop: Haymarket (Orange and Green Lines), about a 5-minute walk
 - Also reachable from North Station (Orange/Green Lines and commuter rail), roughly 10 minutes on foot
-- Open daily, 10:00 AM to 5:15 PM, with last entry typically before closing
+- Open from 10am to 4:15pm from 1 November to 14 April and from 10am to 5:15pm from 15 April to 31 October
+- Closed on Mondays from January to March and on Thanksgiving, Christmas Eve, Christmas Day and New Year's Day
 
 Because it's one of the most visited historic houses in the city, weekends fill the small rooms fast. The quietest stretch is 10am to 11am on Saturdays and Sundays; after 11am and through mid-afternoon, expect a steady crowd until closer to closing. On weekdays, crowds tend to be lighter throughout the day, so there's less need to rush there at opening.
 
@@ -132,11 +105,11 @@ Saint Stephen's Church and the Old North Church, where the "one if by land, two 
 
 ## Buying tickets and moving through the house
 
-Tickets are sold at the small entrance building next to the house itself; lines can form here on weekend afternoons since the rooms only hold so many people at once.
+Groups of 10 or more must book in advance. Smaller parties can buy tickets at the small entrance building next to the house, where queues can form on weekend afternoons since the rooms only hold so many people at once.
 
-There's no strict guided tour structure, you move through the rooms at your own pace, following the natural room-to-room flow rather than a marked route. Photography is generally allowed inside without flash, though staff will remind you if a particular room restricts it.
+There's no strict guided tour structure. You move through the rooms at your own pace, following the natural room-to-room flow rather than a marked route. You can take personal photos in the outdoor courtyard, but photography inside the historic buildings is prohibited, even without flash.
 
-Because ceilings are low and doorways narrow, the house isn't especially stroller-friendly; if you're visiting with young kids, consider babywearing or letting them walk rather than pushing a stroller through the rooms.
+Strollers aren't allowed in the exhibit spaces. Leave yours in the courtyard stroller parking area and consider carrying young children or letting them walk.
 
 ## Before you go
 

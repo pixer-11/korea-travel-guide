@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-delhi-shri-laxmi-narayan-temple-birla-mandir
-srcHash: '1556ccee56ba'
+srcHash: 'e23a1bcab23b'
 title: 'Templo Shri Laxmi Narayan (Birla Mandir): guía de viaje de Nueva Delhi'
-description: 'El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso al mediodía de 13:30 a 14:30 h. 4,6★ (18.429 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso al mediodía de 13:30 a 14:30 h. El momento más tranquilo es entre semana por la mañana, de 7 a 9 h; los fines de semana, en cambio, hay mucho movimiento desde las 10 h hasta el cierre, así que conviene empezar temprano. Calcule entre 45 y 60 minutos de visita, use calzado fácil de quitar y tenga en cuenta que deberá dejarlo en un mostrador gratuito cerca de la entrada.
+description: 'El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso de 13:30 a 14:30 h excepto los domingos. 4,6★ (18.429 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Birla Mandir (templo Shri Laxmi Narayan) se encuentra en Mandir Marg, cerca de Gole Market, y abre a diario de 4:30 a 21:00 h, con un descanso de 13:30 a 14:30 h excepto los domingos. El momento más tranquilo es entre semana por la mañana, de 7 a 9 h. Los fines de semana empieza a haber mucho movimiento a partir de las 10 h, así que conviene empezar temprano. Calcule entre 45 y 60 minutos de visita, use calzado fácil de quitar y tenga en cuenta que deberá dejarlo en un mostrador gratuito cerca de la entrada.
 faq:
   - q: ¿Cuál es el horario del Birla Mandir?
-    a: Abre a diario de 4:30 a 13:30 h y luego de nuevo de 14:30 a 21:00 h. El templo cierra durante esa hora intermedia, así que conviene organizar la visita en torno a ese descanso.
+    a: De lunes a sábado abre de 4:30 a 13:30 h y de 14:30 a 21:00 h. Los domingos abre de 4:30 a 21:00 h sin interrupción.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas entre semana, de 7 a 9 h, son las más tranquilas. Los fines de semana hay mucha afluencia desde las 10 h hasta el cierre, por lo que conviene evitar ese tramo si se busca espacio para recorrer el lugar con calma.
+    a: Las mañanas entre semana, de 7 a 9 h, son las más tranquilas. Los fines de semana la afluencia aumenta a partir de las 10 h, así que llegue antes si quiere recorrer el lugar con holgura.
   - q: ¿Cómo se llega en metro?
     a: Se puede tomar la Línea Azul hasta la estación RK Ashram Marg o Jhandewalan; ambas quedan a unos 15-20 minutos a pie del templo, sobre Mandir Marg.
   - q: ¿Se cobra entrada?
@@ -43,9 +43,9 @@ Connaught Place queda a unos 2 km al este, por lo que muchos visitantes incluyen
 
 ## Cuándo ir
 
-El templo abre a diario a las 4:30 h y cierra a las 21:00 h, con un descanso al mediodía de 13:30 a 14:30 h; conviene planificar la visita teniendo en cuenta ese intervalo, ya que las puertas realmente se cierran en ese momento.
+El templo abre a diario a las 4:30 h y cierra a las 21:00 h. De lunes a sábado las puertas se cierran de 13:30 a 14:30 h, pero los domingos no hay descanso al mediodía.
 
-Las mañanas entre semana, de 7 a 9 h, son el período más tranquilo según la previsión, con luz suave sobre la arenisca y mucha menos gente circulando. Los fines de semana la situación cambia por completo: la afluencia aumenta a partir de las 10 h y se mantiene alta hasta el cierre, de modo que llegar temprano importa aquí más que en casi cualquier otro lugar de Delhi.
+Las mañanas entre semana, de 7 a 9 h, son el período más tranquilo según la previsión, con luz suave sobre la arenisca y mucha menos gente circulando. Los fines de semana la afluencia aumenta a partir de las 10 h, de modo que llegar temprano importa aquí más que en casi cualquier otro lugar de Delhi.
 
 Las grandes festividades hindúes, en especial Janmashtami y Diwali, atraen multitudes y suman decoración adicional y actividad nocturna: son momentos llenos de ambiente, pero no los más indicados para un paseo tranquilo.
 

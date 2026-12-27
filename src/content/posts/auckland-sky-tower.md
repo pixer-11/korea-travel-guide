@@ -26,32 +26,24 @@ gallery:
 place:
   id: ChIJJdxLbfBHDW0Rh5OtgMO10QI
   name: Sky Tower
-  address: 'Victoria Street West, Auckland CBD, Auckland 1010, New Zealand'
+  address: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand
   rating: 4.6
   userRatingsTotal: 22203
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=203143309490492295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=203143309490492295&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -36.848448
   lng: 174.762191
   phone: +64 9 363 6000
-  openingHours:
-    - 'Monday: 9:30 AM – 8:00 PM'
-    - 'Tuesday: 9:30 AM – 8:00 PM'
-    - 'Wednesday: 9:30 AM – 8:00 PM'
-    - 'Thursday: 9:30 AM – 8:00 PM'
-    - 'Friday: 9:30 AM – 8:30 PM'
-    - 'Saturday: 9:30 AM – 8:30 PM'
-    - 'Sunday: 9:30 AM – 8:30 PM'
+  hoursOmitted: Closing times change with the season.
 tags:
   - auckland
   - top attraction
-quickAnswer: Sky Tower sits on Victoria Street West in Auckland CBD. It is a 328-metre needle with glass-floored observation decks, the SkyWalk and SkyJump at 192 metres, and a revolving restaurant. It opens from 9:30am, closing at 8pm Monday to Thursday and 8:30pm Friday to Sunday. Book tickets online, go on a clear day, and leave about 1–2 hours for the decks alone.
+quickAnswer: Sky Tower sits on Victoria Street West in Auckland CBD. It is a 328-metre needle with glass-floored observation decks, the SkyWalk and SkyJump at 192 metres, and a revolving restaurant. It opens at 9:30am and closes between 8pm and 9:30pm, depending on the season and the day. Book tickets online, go on a clear day, and leave about 1–2 hours for the decks alone.
 faq:
   - q: How do I get to Sky Tower from the waterfront or train station?
     a: Take the Victoria Street West exit at Te Waihorotiu Station or walk uphill from the waterfront via Queen Street or Albert Street, to the corner of Victoria Street West and Federal Street in Auckland CBD. Many city buses stop within a block or two.
   - q: What are Sky Tower's opening hours?
-    a: It opens at 9:30am every day. It closes at 8pm Monday to Thursday and 8:30pm Friday to Sunday. Hours can change through the year, so check the official site for the current schedule and last entry.
+    a: It opens at 9:30am every day. In December and January it closes at 9:30pm. From April to September it closes at 8pm Monday to Thursday and 8:30pm Friday to Sunday, and in the months between at 8pm Monday to Thursday and 9:30pm Friday to Sunday. Last entry is 45 minutes before closing.
   - q: How long should I spend at Sky Tower?
     a: Allow 1–2 hours for the main observation level at 186 metres and the Sky Deck at 220 metres. Add a little over an hour for the SkyWalk, or around an hour for the SkyJump including preparation.
   - q: When is the best time to go up?
@@ -60,7 +52,7 @@ faq:
     a: Yes, booking ahead is strongly recommended for all three, especially at weekends and for dinner at Orbit 360° Dining. Prices and availability are listed on the official Sky Tower website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## A Needle Over the Harbour City
@@ -80,7 +72,7 @@ On a clear day you can see for about 80 kilometres. Go round the windows and pic
 - **Maungawhau / Mount Eden** and **Maungakiekie / One Tree Hill**, two of the city's many volcanic cones, to the south
 - The yachts in **Viaduct Harbour**, almost directly below
 
-Above that is the Sky Deck at 220 metres, the highest public level. It is smaller and quieter, with seamless glass that makes the panorama feel less framed. Allow an hour to circle both levels properly, more if you stop at the information panels or the café.
+Above that is the Sky Deck at 220 metres, the highest public level. The standard ticket doesn't cover it, so choose the one with the Sky Deck if you want to go up. It is smaller and quieter, with seamless glass that makes the panorama feel less framed. Allow an hour to circle both levels properly, more if you stop at the information panels or the café.
 
 ## The Ledge at 192 Metres
 
@@ -88,7 +80,7 @@ This is the part people come back talking about. Two adventure activities run fr
 
 **SkyWalk** sends you out onto a ledge around the outside of the pod. It is about 1.2 metres wide, with no handrail. You wear a full-body harness clipped to an overhead line, and a guide coaxes you into leaning out over the city. It takes a little over an hour, including kit-up.
 
-**SkyJump** is the one the editorial blurbs call bungee. Strictly, it is a wire-guided base jump: you drop 192 metres on a cable at up to about 85 kilometres per hour. Guide wires keep you from swinging, and you land on a target at the base, beside the street, where friends can watch you come down.
+**SkyJump** looks like a bungee jump but is a wire-guided base jump: you drop 192 metres on a cable at up to about 85 kilometres per hour. Guide wires keep you from swinging, and you land on a target at the base, beside the street, where friends can watch you come down.
 
 Watching from inside is free entertainment of its own. Jumpers fall past the observation windows in a blur of orange jumpsuit.
 
@@ -96,7 +88,7 @@ Watching from inside is free entertainment of its own. Jumpers fall past the obs
 
 The tower's dining sits in the pod. The best known is **Orbit 360° Dining**, a revolving restaurant that makes a slow full turn while you eat, roughly once an hour. That is long enough for the view to change from the harbour bridge to the volcanic cones between courses.
 
-The pricing is on the high end. The appeal is the window table, not a bargain. Booking ahead is essential for dinner, and you should ask about any dress expectations when you reserve. A meal booking usually includes your ride up, so it can replace a separate deck ticket. Confirm that when you book.
+The pricing is on the high end. The appeal is the window table, not a bargain. Booking ahead is essential for dinner, and you should ask about any dress expectations when you reserve. Don't count on a meal booking to replace a deck ticket. Ask what it covers when you reserve.
 
 ## Getting Up Without the Queue
 
@@ -110,7 +102,7 @@ A few habits make the visit smoother here:
 
 ## Timing the Light
 
-Auckland's sunset moves a long way through the year. In midwinter it comes around 5pm, so a late-afternoon visit gives you daylight, dusk and the city lights coming on in one trip. In midsummer the sun sets late, close to the tower's current closing times. Check the official site for this month's hours and last-entry time before planning around sunset.
+Auckland's sunset moves a long way through the year. In midwinter it comes around 5pm, so a late-afternoon visit gives you daylight, dusk and the city lights coming on in one trip. In midsummer the sun sets at around 8:40pm and last entry is at 8:45pm, so go up at least an hour before.
 
 From outside, the tower itself is worth watching after dark. The shaft and pod are lit in colours that change for holidays, sporting events and causes. The view from Albert Park or the waterfront is often better than you'd expect.
 

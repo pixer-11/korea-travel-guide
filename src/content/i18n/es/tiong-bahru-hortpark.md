@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tiong-bahru-hortpark
-srcHash: '2841a1dd4a5d'
+srcHash: 'b1060b6ca2ad'
 title: 'HortPark: Guía de viaje de Tiong Bahru (4,5★)'
 description: 'HortPark, en Tiong Bahru, es un parque de jardinería de 23 hectáreas, gratuito, ubicado junto a Alexandra Road y abierto todos los días de 6:00 a 23:00. 4,5★ (3.296 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: HortPark, en Tiong Bahru, es un parque de jardinería de 23 hectáreas, gratuito, ubicado junto a Alexandra Road y abierto todos los días de 6:00 a 23:00. Es conocido sobre todo por sus jardines temáticos de demostración, una tienda de artículos de jardinería y un restaurante europeo escondido entre la vegetación. Las horas más tranquilas son de 7:00 a 23:00 tanto entre semana como los fines de semana, aunque los fines de semana la afluencia aumenta rápidamente entre las 10:00 y las 21:00, por lo que conviene visitarlo temprano por la mañana o al final del día.
+quickAnswer: HortPark, en Tiong Bahru, es un parque de jardinería de 23 hectáreas, gratuito, ubicado junto a Alexandra Road y abierto todos los días de 6:00 a 23:00. Es conocido sobre todo por sus jardines temáticos de demostración, una tienda de artículos de jardinería y un restaurante europeo escondido entre la vegetación. Entre semana hay poca gente. Los fines de semana la afluencia aumenta rápidamente entre las 10:00 y las 21:00, por lo que conviene visitarlo temprano por la mañana o al final del día.
 faq:
   - q: ¿La entrada a HortPark es gratuita?
     a: Sí, recorrer a pie los jardines temáticos y los terrenos del parque es gratis. Solo se paga si se compra en la tienda de jardinería o se come en el restaurante europeo del recinto.
   - q: ¿Cuál es el horario de HortPark?
     a: Abre todos los días de 6:00 a 23:00, sin día de cierre semanal, lo que facilita organizar visitas tanto por la mañana temprano como por la noche.
   - q: ¿Cuándo hay menos gente en HortPark?
-    a: Se mantiene tranquilo de 7:00 a 23:00 tanto entre semana como en fin de semana. El único tramo que conviene evitar es el de 10:00 a 21:00 los fines de semana, cuando se nota notablemente más concurrido por familias y personas que recorren Southern Ridges.
+    a: Entre las 7:00 y las 8:00 o después de las 22:00, cualquier día de la semana. El tramo que conviene evitar es el de 10:00 a 21:00 los fines de semana, cuando se nota notablemente más concurrido por familias y personas que recorren Southern Ridges.
   - q: ¿Cómo llego a HortPark sin coche?
     a: Las estaciones de MRT más cercanas son Redhill (línea East-West) y Telok Blangah (línea Circle), cada una a unos 15-20 minutos caminando. Un taxi o un servicio de transporte con app hasta Hyderabad Road resulta más rápido.
   - q: ¿Puedo combinar HortPark con otras atracciones cercanas?
@@ -36,7 +36,7 @@ El restaurante del parque ofrece un menú de mesa en un entorno inusualmente ele
 
 ## Cómo planear la visita según la afluencia
 
-HortPark abre todos los días de 6:00 a 23:00 y, a diferencia de muchos parques de Singapur, se mantiene realmente tranquilo durante casi todo ese horario. Entre semana hay poca gente desde las 7:00 hasta el cierre, a las 23:00. La excepción es la franja de los fines de semana entre las 10:00 y las 21:00, cuando pasan más visitantes de un día y familias que se dirigen hacia los senderos de Southern Ridges.
+HortPark abre todos los días de 6:00 a 23:00 y entre semana se mantiene tranquilo todo el día. La excepción es la franja de los fines de semana entre las 10:00 y las 21:00, cuando pasan más visitantes de un día y familias que se dirigen hacia los senderos de Southern Ridges.
 
 Si quieres tener las parcelas casi para ti solo, tanto una mañana temprano entre semana como una visita después de las 21:00 en fin de semana encajan bien dentro del horario tranquilo. Como HortPark no es un lugar escondido, atrae a un público numeroso y conocido en lugar de ser un hallazgo poco frecuentado, así que conviene evitar la franja concurrida del mediodía de fin de semana en vez de esperar tenerla en exclusiva.
 

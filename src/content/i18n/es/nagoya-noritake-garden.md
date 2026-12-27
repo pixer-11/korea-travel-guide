@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: nagoya-noritake-garden
-srcHash: 'fe1ebdd1e229'
+srcHash: 'f45d9aa77cd0'
 title: 'Noritake Garden: Guía de viaje de Nagoya'
 description: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama.
-quickAnswer: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama, con un pequeño museo, una chimenea de horno en funcionamiento, talleres artesanales, jardines y una tienda que vende vajilla Noritake. Calcula entre 1,5 y 2 horas, y ve una mañana entre semana para ver a los artesanos del taller trabajar sin aglomeraciones. La entrada a los jardines en sí suele ser gratuita o de bajo costo, con una pequeña tarifa aparte para el museo/centro de artesanía; confirma los precios vigentes antes de ir.
+quickAnswer: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama, con un pequeño museo, antiguas chimeneas de los hornos, talleres artesanales, jardines y una tienda que vende vajilla Noritake. Calcula entre 1,5 y 2 horas y ve por la mañana, de martes a viernes, para ver trabajar a los artesanos del taller sin aglomeraciones. La entrada a los jardines en sí suele ser gratuita o de bajo costo, con una pequeña tarifa aparte para el museo/centro de artesanía; confirma los precios vigentes antes de ir.
 faq:
   - q: ¿Cómo llego a Noritake Garden desde la estación de Nagoya (Nagoya Station)?
     a: Toma la línea de metro Higashiyama una parada hasta la estación de Kamejima (Kamejima Station), y luego camina unos 10-15 minutos siguiendo la chimenea de ladrillo, visible desde lejos. También se puede llegar caminando directamente desde la estación de Nagoya en unos 20-25 minutos, o en un breve trayecto en taxi.
   - q: ¿Cuánto tiempo debo reservar para la visita?
-    a: Entre 1,5 y 2 horas alcanzan para recorrer el museo, los jardines y la tienda a un ritmo tranquilo. Suma entre 30 y 60 minutos más si quieres probar un taller práctico de pintura o cerámica en el Craft Center.
+    a: Entre 1,5 y 2 horas alcanzan para recorrer el museo, los jardines y la tienda a un ritmo tranquilo. Suma entre 30 y 60 minutos más si quieres probar un taller práctico de pintura o cerámica en el Craft Center. La inscripción al taller de pintura cierra a las 16:00.
   - q: ¿Hay que pagar entrada?
     a: El jardín y los terrenos son, por lo general, gratuitos o de muy bajo costo para recorrer, mientras que el museo y los talleres artesanales suelen cobrar tarifas adicionales pequeñas. Los precios y horarios pueden cambiar, así que conviene confirmar en la entrada o en el sitio oficial antes de ir.
   - q: ¿Cuál es la mejor época del año para visitarlo?
@@ -28,13 +28,13 @@ Es una verdadera joya escondida para quienes recorren Nagoya más allá del circ
 
 El jardín se ubica en 3-chōme-1-36 Noritakeshinmachi, en Nishi Ward. La forma más sencilla de llegar es tomar la línea de metro Higashiyama hasta la estación de Kamejima (Kamejima Station), desde donde hay una caminata de aproximadamente 10-15 minutos siguiendo las señales hacia la chimenea de ladrillo que se ve por encima de los tejados; esa chimenea es un buen punto de referencia si te desorientas.
 
-Como alternativa, la estación de Nagoya (Nagoya Station) —el principal centro de trenes JR/Meitetsu/Kintetsu— está a solo 1,5-2 km, por lo que también es viable ir en taxi o caminar unos 20-25 minutos si ya te encuentras en esa zona. El autobús turístico Meguru de Nagoya normalmente no para aquí, así que el metro es la ruta más confiable.
+Como alternativa, la estación de Nagoya (Nagoya Station) —el principal centro de trenes JR/Meitetsu/Kintetsu— está a solo 1,5-2 km, por lo que también es viable ir en taxi o caminar unos 20-25 minutos si ya te encuentras en esa zona. El autobús turístico Meguru de Nagoya también para aquí. Tómalo en la parada 11 de la terminal de autobuses de la estación de Nagoya y bájate en Noritake Garden West, a seis minutos a pie del jardín. Si vienes del castillo o de Sakae, bájate en Noritake Garden.
 
 ## Qué ver y hacer
 
 Reserva al menos 90 minutos, más si quieres probar alguna actividad artesanal. Lo más destacado incluye:
 
-- **La antigua chimenea de ladrillo y los edificios de horno**: restos de la fábrica original de las eras Meiji y Taisho, conservados como pieza central del terreno.
+- **Las seis bases de chimeneas que se conservan y los edificios de los hornos**: restos de la fábrica original de las eras Meiji y Taisho, conservados como pieza central del terreno.
 - **Noritake Museum**: exhibe la historia de la compañía y porcelana decorativa Old Noritake de principios de 1900 hasta la década de 1940, apreciada por los coleccionistas por sus motivos Art Déco y Art Nouveau pintados a mano.
 - **Craft Center**: áreas de taller con paredes de vidrio donde se puede observar a los artesanos pintar platos a mano y aplicar detalles en hoja de oro; varios mostradores ofrecen experiencias prácticas de pintura o decoración de cerámica por una tarifa modesta, ideales como actividad de una hora con niños o como plan para un día de lluvia.
 - **Jardines y estanques**: céspedes ajardinados, canteros de flores de temporada y pequeños estanques que conectan los edificios, agradables para un recorrido pausado incluso si te saltas las exhibiciones de pago.
@@ -43,7 +43,7 @@ Reserva al menos 90 minutos, más si quieres probar alguna actividad artesanal. 
 
 ## Cuándo ir
 
-La primavera (con cerezos en flor a lo largo de los senderos del jardín, aproximadamente entre fines de marzo y principios de abril) y el otoño (koyo, el follaje de noviembre) son las temporadas más fotogénicas, pero el sitio resulta agradable prácticamente todo el año, ya que gran parte está cubierta o a la sombra. Las mañanas entre semana son las más tranquilas; los fines de semana pueden traer familias y grupos escolares a los talleres artesanales.
+La primavera (con cerezos en flor a lo largo de los senderos del jardín, aproximadamente entre fines de marzo y principios de abril) y el otoño (koyo, el follaje de noviembre) son las temporadas más fotogénicas, pero el sitio resulta agradable prácticamente todo el año, ya que gran parte está cubierta o a la sombra. Las mañanas de martes a viernes son las más tranquilas, mientras que los fines de semana pueden acudir familias y grupos escolares a los talleres artesanales. El museo y el Craft Center abren de 10:00 a 17:00, con cierre de inscripciones para el taller de pintura a las 16:00, y la tienda permanece abierta hasta las 18:00. El día de cierre habitual es el lunes, pero si es feriado, el cierre se traslada al siguiente día hábil.
 
 Como parte del complejo está bajo techo, también funciona bien como alternativa en un día lluvioso en Nagoya, cuando el turismo al aire libre resulta menos atractivo.
 

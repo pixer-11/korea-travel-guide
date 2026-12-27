@@ -68,7 +68,7 @@ faq:
     a: Spring (March–May) and autumn (September–November) offer the most pleasant weather and best scenery; go on weekday mornings to avoid the heaviest tour-group crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -78,20 +78,20 @@ UNESCO inscribed nine of them together in 1997 and 2000 under the umbrella title
 
 ## What to see
 
-Three gardens consistently top itineraries. The Humble Administrator's Garden (Zhuozheng Yuan), in the northeast of the old city, is the largest and generally considered the finest, with a sprawling water-centered layout, bamboo groves, and the Fragrant Isle boat-shaped pavilion. Allow at least 1.5 hours. The Lingering Garden (Liu Yuan), on the western edge of town, is prized for its intricate rockery work and the towering Cloud-Capped Peak limestone formation, plus a long sequence of covered corridors with calligraphy-inscribed walls.
+Three gardens consistently top itineraries. The Humble Administrator's Garden (Zhuozheng Yuan), in the northeast of the old city, is the largest and generally considered the finest, with a sprawling water-centered layout, bamboo groves, and the Fragrant Isle boat-shaped pavilion. Allow at least 1.5 hours. The Lingering Garden (Liu Yuan), on the western edge of town, is prized for its intricate rockery work and the towering Cloud-Capped Peak limestone formation, plus a long sequence of covered corridors with calligraphy-inscribed walls. Places are limited, so book a timed slot through Suzhou Garden Tourism's website or WeChat account.
 
 The Master of the Nets Garden (Wangshi Yuan), tucked in the south of the old city, is the smallest of the major gardens but often cited as the most tightly composed. Its scale makes it easier to absorb in one visit, and in warmer months it hosts evening garden performances of Kunqu opera and pingtan storytelling. Other components of the UNESCO listing, such as the Garden of Cultivation (Yi Pu), the Couple's Garden Retreat (Ou Yuan), and the Retreat and Reflection Garden (Tui Si Yuan) in nearby Tongli, see far fewer visitors and reward those who want quiet over checklist completeness.
 
 ## Getting there
 
-The gardens are spread across Gusu District in the old city, so no single subway stop serves all of them. Suzhou Metro Line 4 has a stop near the Humble Administrator's Garden and the adjacent Suzhou Museum and Lion Grove Garden cluster; Line 2's Shilu station is a reasonable jumping-off point for the Lingering Garden with a short taxi or bus ride.
+Most of the gardens are spread across Gusu District in the old city, and no single metro stop serves them all. Suzhou Metro Line 4 has a stop near the Humble Administrator's Garden and the adjacent Suzhou Museum and Lion Grove Garden cluster; Line 2's Shilu station is a reasonable jumping-off point for the Lingering Garden with a short taxi or bus ride.
 
 Given the distances between sites, many visitors base themselves in the old city and use taxis, ride-hailing apps, or the local bus network to hop between gardens rather than relying purely on the metro. Suzhou is roughly 25–30 minutes from Shanghai by high-speed rail, making a day trip from Shanghai entirely workable if you limit yourself to two gardens.
 
 ## When to go
 
-Each garden sells individual admission tickets, priced at a mid-range level for the city and varying by site and season; confirm current prices and hours on official Suzhou tourism channels before visiting, as they're adjusted periodically. Spring and autumn offer the most comfortable weather and the best light for photography among the rockeries and reflecting ponds; summer brings heat and humidity but also lush greenery, while winter thins the crowds considerably. Arrive at opening time, especially at the Humble Administrator's Garden, since domestic tour groups arrive in large numbers by mid-morning.
+Each garden sells individual admission tickets, priced at a mid-range level for the city and varying by site and season; confirm current prices and hours on official Suzhou tourism channels before visiting, as they're adjusted periodically. Spring and autumn offer the most comfortable weather and the best light for photography among the rockeries and reflecting ponds; summer brings heat and humidity but also lush greenery, while winter thins the crowds considerably. Aim for opening time, especially at the Humble Administrator's Garden, since domestic tour groups arrive in large numbers by mid-morning. For the Humble Administrator's Garden, book a timed ticket online one to seven days in advance and bring the ID you registered when booking.
 
 ## Nearby & tips
 
-Pair a garden visit with the Suzhou Museum (designed by I.M. Pei), a short walk from the Humble Administrator's Garden, or with a stroll along Pingjiang Road, a canal-side historic street lined with teahouses. If time allows, the water town of Tongli, about 20 km southeast, holds the Retreat and Reflection Garden and makes a good half-day extension. Wear flat shoes, stone paths and low thresholds throughout the gardens are uneven, and carry a paper or offline map, since garden layouts are deliberately non-linear and GPS signal can be unreliable within the walled compounds.
+Pair a garden visit with the Suzhou Museum (designed by I.M. Pei), a short walk from the Humble Administrator's Garden, or with a stroll along Pingjiang Road, a canal-side historic street lined with teahouses. The museum's main building requires a separate timed reservation. If time allows, the water town of Tongli, about 20 km southeast, holds the Retreat and Reflection Garden and makes a good half-day extension. Wear flat shoes, as stone paths and low thresholds throughout the gardens are uneven. Carry a paper or offline map, since garden layouts are deliberately non-linear and the GPS signal can be unreliable within the walled compounds.

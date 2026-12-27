@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: zhangjiajie-zhangjiajie-glass-bridge
-srcHash: 'eb5d7bc9deac'
+srcHash: '4dc32dc9c927'
 title: 'Puente de Cristal de Zhangjiajie: Guía de viaje (4.6★)'
-description: El Puente de Cristal de Zhangjiajie (Zhangjiajie Glass Bridge) atraviesa el Gran Cañón de Zhangjiajie en el distrito de Wulingyuan, suspendido a unos 300 metros sobre el fondo del cañón con una pasarela transparente de cristal. 4.6★ (3.178 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: El Puente de Cristal de Zhangjiajie (Zhangjiajie Glass Bridge) atraviesa el Gran Cañón de Zhangjiajie en el distrito de Wulingyuan, suspendido a unos 300 metros sobre el fondo del cañón con una pasarela transparente de cristal. Planifica una visita de medio día combinando el puente con los senderos del cañón que hay debajo, y reserva tu entrada con horario fijo por internet con antelación, ya que el número de visitantes diarios está limitado. Ve un día de semana por la mañana para evitar lo peor de las aglomeraciones que se forman en esta conocida atracción.
+description: El Puente de Cristal de Zhangjiajie (Zhangjiajie Glass Bridge) atraviesa el Gran Cañón de Zhangjiajie en el condado de Cili, suspendido a unos 300 metros sobre el fondo del cañón con una pasarela transparente de cristal. 4.6★ (3.178 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: El Puente de Cristal de Zhangjiajie (Zhangjiajie Glass Bridge) atraviesa el Gran Cañón de Zhangjiajie en el condado de Cili, suspendido a unos 300 metros sobre el fondo del cañón con una pasarela transparente de cristal. Planifica una visita de medio día combinando el puente con los senderos del cañón que hay debajo, y reserva tu entrada con horario fijo por internet con antelación, ya que el número de visitantes diarios está limitado. Ve un día de semana por la mañana para evitar lo peor de las aglomeraciones que se forman en esta conocida atracción.
 faq:
   - q: ¿Cómo consigo entradas para el Puente de Cristal de Zhangjiajie?
     a: Reserva por internet con antelación a través del sitio oficial del Gran Cañón de Zhangjiajie o de una plataforma como Trip.com, ya que el aforo diario es limitado y las entradas sin reserva pueden agotarse, sobre todo los fines de semana y días festivos.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor época para visitarlo y disfrutar de buenas vistas?
     a: La primavera (abril–mayo) y el otoño (septiembre–noviembre) ofrecen los cielos más despejados. Evita las fiestas nacionales chinas, como la Semana Dorada de octubre, cuando las multitudes alcanzan su punto máximo.
   - q: ¿El Puente de Cristal es lo mismo que el Parque Forestal Nacional de Zhangjiajie?
-    a: No, es un lugar independiente dentro del Área Escénica del Gran Cañón de Zhangjiajie, en el distrito de Wulingyuan. El Parque Forestal, con las montañas de Avatar, requiere una entrada y un acceso diferentes.
+    a: No, es un lugar independiente dentro del Área Escénica del Gran Cañón de Zhangjiajie, en el condado de Cili, junto al área escénica de Wulingyuan. El Parque Forestal, con las montañas de Avatar, requiere una entrada y un acceso diferentes.
   - q: ¿Qué debería llevar o ponerme?
     a: Lleva tu pasaporte para comprar la entrada, algo de efectivo como respaldo de WeChat Pay o Alipay, y calzado cómodo, ya que es obligatorio cubrir los zapatos con fundas de tela antes de cruzar la plataforma de cristal.
 ---
@@ -24,9 +24,9 @@ No tanto caminas por este puente como te convences a ti mismo de hacerlo. La pla
 
 ## Cómo llegar
 
-El puente se encuentra dentro del Área Escénica del Gran Cañón de Zhangjiajie, en el distrito de Wulingyuan, al noreste del centro de la ciudad de Zhangjiajie. La mayoría de los visitantes se alojan en la ciudad de Zhangjiajie o en el pueblo de Wulingyuan y toman un taxi o el autobús lanzadera del área escénica hasta la entrada del cañón.
+El puente se encuentra dentro del Área Escénica del Gran Cañón de Zhangjiajie, en el municipio de Sanguansi, condado de Cili, al noreste del centro de la ciudad de Zhangjiajie. La mayoría de los visitantes se alojan en la ciudad de Zhangjiajie o en el pueblo de Wulingyuan y toman un taxi o el autobús lanzadera del área escénica hasta la entrada del cañón.
 
-Desde allí, un breve trayecto en lanzadera y algo de caminata te llevan hasta el propio puente. Este es un lugar distinto del Parque Forestal Nacional de Zhangjiajie (con las montañas de Avatar y la Montaña de Tianmen), así que comprueba bien qué entrada cubre tu ticket.
+Desde allí, un breve trayecto en lanzadera y algo de caminata te llevan hasta el propio puente. Este es un lugar distinto tanto del Parque Forestal Nacional de Zhangjiajie, con sus montañas de Avatar, como de la Montaña de Tianmen, así que comprueba bien por qué acceso puedes entrar con tu ticket.
 
 ## Qué esperar en el puente
 
@@ -55,6 +55,6 @@ Esta es una atracción muy conocida, no un hallazgo secreto, y la gestión de la
 
 ## Notas prácticas y qué hay cerca
 
-Combina el puente con un paseo por el propio Gran Cañón de Zhangjiajie, conocido por sus pasarelas suspendidas y sus cascadas, al que se accede con la misma entrada. Si dispones de días adicionales, el Parque Forestal Nacional de Zhangjiajie y el teleférico de la Montaña de Tianmen son excursiones aparte que merece la pena planificar con su propio calendario, no el mismo día.
+Combina el puente con un paseo por el propio Gran Cañón de Zhangjiajie, conocido por sus pasarelas suspendidas y sus cascadas, al que se accede con la misma entrada. Si dispones de días adicionales, el Parque Forestal Nacional de Zhangjiajie y la Montaña de Tianmen son dos excursiones aparte que merece la pena planificar por separado, cada una en un día distinto.
 
 Los baños públicos y los puestos de comida se concentran cerca de la plaza de entrada y no en el propio puente, así que úsalos antes de hacer la cola. Confirma los horarios de apertura y los precios de las entradas antes de ir, ya que ambos pueden cambiar según la temporada y los cierres por mantenimiento.

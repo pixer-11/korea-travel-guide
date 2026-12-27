@@ -78,7 +78,7 @@ faq:
   - q: How much time should I budget for the Atkinson Clock Tower?
     a: About 10–15 minutes for the tower itself. Most visitors combine it with the nearby Signal Hill Observatory Platform for a half-hour to an hour total.
   - q: Is there an entrance fee?
-    a: No, it's free to view from the street and surrounding grounds. There's no ticket booth or gate.
+    a: No, it's free to view from the street and surrounding grounds. There's no ticket booth or gate at the clock tower. The elevated Signal Hill Trail to the observatory requires a separate ticket and QR check-in and check-out.
   - q: When is the quietest time to visit?
     a: Weekdays between 12pm and 1pm are the calmest. On weekends, crowds stay fairly steady all day (7am–7pm), with the busiest hours generally 9am to 12pm and 1pm to 6pm.
   - q: How do I get there from downtown Kota Kinabalu?
@@ -87,7 +87,7 @@ faq:
     a: The Signal Hill Observatory Platform is a few minutes further uphill, and Gaya Street's market area is an easy walk away — both pair well with a clock tower visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-27'
 ---
 ## Why it's worth the short detour
 
@@ -101,7 +101,7 @@ Don't expect a museum or a ticket booth. There isn't one. You walk up, look at t
 
 The wooden frame still holds its original clock mechanism, hand-wound and kept running by the city council. Up close you notice the simple joinery and slatted vents, built for airflow in the tropical heat rather than colonial grandeur.
 
-Most visitors pair it with the short, steep walk up Signal Hill Road to the Signal Hill Observatory Platform a few minutes further on. From there you get a wide rooftop view over KK's harbor and the South China Sea beyond.
+Most visitors pair it with the short, steep walk up Signal Hill Road to the Signal Hill Observatory Platform a few minutes further on. From there you get a wide rooftop view over KK's harbour and the South China Sea beyond, though improvement works may restrict access to parts of the viewpoint. No completion date has been announced.
 
 ## Getting there
 
@@ -123,9 +123,9 @@ Midday heat is the real obstacle here, not crowds. Kota Kinabalu sits close to t
 
 This isn't a hidden spot, it's a well-known stop on KK's short list of historic landmarks, so plan around the crowds rather than expecting solitude.
 
-- **Quietest time:** the midday heat naturally thins out foot traffic, so visiting outside that stretch tends to feel calmer than the early morning or evening windows.
+- **Quietest time:** the midday heat naturally thins out foot traffic, so midday tends to feel calmer than early morning or evening.
 - **Weekends:** crowd patterns stay steady and manageable across the whole 7am–7pm window, though the busiest stretches are generally 9am to 12pm and 1pm to 6pm.
-- **Cost and payment:** it's free to view; no tickets, no vendors on site, so bring water rather than cash.
+- **Cost and payment:** the clock tower is free to view, with no vendors on site, so bring water. The raised Signal Hill Trail up to the observatory needs its own ticket, which you scan on the way in and out.
 - **Etiquette:** it's a working memorial and small public garden, not a photo prop. Keep off any roped-off sections and don't climb the base for pictures.
 - **Local name:** locals and taxi drivers know it simply as "the clock tower" near Signal Hill (Bukit Bendera), so use that phrasing if asking for directions.
 
@@ -135,7 +135,7 @@ The most common visitor mistake is treating it as a standalone destination worth
 
 Since the tower itself is quick, pair it with the surrounding old-town sights:
 
-- **Signal Hill Observatory Platform**, a few minutes further uphill, best at sunset.
+- **Signal Hill Observatory Platform**, a few minutes further uphill, best at sunset, though improvement works may close parts of it.
 - **Gaya Street**. The Sunday morning market street is a short walk away.
 - **Atkinson roundabout and old town shophouses**, worth a slow wander before or after.
 

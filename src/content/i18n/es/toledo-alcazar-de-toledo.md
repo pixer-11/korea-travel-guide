@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: toledo-alcazar-de-toledo
-srcHash: 'c085e34cb6b1'
+srcHash: '7299c8b4a68c'
 title: 'Alcázar de Toledo: Guía de viaje (4,6★)'
 description: 'El Alcázar de Toledo corona el punto más alto del casco antiguo toledano: una fortaleza de granito de planta cuadrada que hoy alberga el Museo del Ejército. 4,6★ (40.588 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Alcázar de Toledo corona el punto más alto del casco antiguo toledano: una fortaleza de granito de planta cuadrada que hoy alberga el Museo del Ejército. Abre de martes a domingo, de 10:00 a 17:00, permanece cerrado los lunes y registra su mayor afluencia los fines de semana entre las 11:00 y las 17:00, por lo que conviene visitarlo a la apertura o a última hora de la tarde. Conviene reservar entre dos y tres horas para recorrer las colecciones del museo, más aún si se quiere leer con detenimiento todos los paneles sobre el asedio de 1936.'
+quickAnswer: 'El Alcázar de Toledo corona el punto más alto del casco antiguo toledano: una fortaleza de granito de planta cuadrada que hoy alberga el Museo del Ejército. Por lo general, abre de martes a domingo, de 10:00 a 17:00, y cierra los lunes. Registra su mayor afluencia los fines de semana entre las 11:00 y las 17:00, por lo que lo mejor es visitarlo a la hora de apertura. Conviene reservar entre dos y tres horas para recorrer las colecciones del museo, teniendo en cuenta que las salas dedicadas a la Restauración de la Monarquía y al siglo XX están cerradas por obras de renovación.'
 faq:
   - q: ¿Cuál es el horario del Alcázar de Toledo?
-    a: Abre de martes a domingo, de 10:00 a 17:00. Permanece cerrado todo el día los lunes. El horario puede variar en días festivos españoles, así que conviene consultar la web oficial antes de la visita.
+    a: El horario habitual es de martes a domingo, de 10:00 a 17:00. El último acceso es a las 16:30 y el personal empieza a desalojar las salas a las 16:45. El museo cierra normalmente los lunes y todos los años los días 1 y 6 de enero, 1 de mayo y 24, 25 y 31 de diciembre. Conviene consultar la web oficial para saber qué lunes abre de forma excepcional.
   - q: ¿Cómo se llega al Alcázar desde el centro de Toledo?
     a: Se llega en una caminata cuesta arriba de 10 minutos desde la Plaza de Zocodover, la plaza principal de la ciudad. Desde la estación de tren de Toledo son unos 20 minutos a pie, todo el trayecto en subida, o bien un breve trayecto en taxi.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Entre dos y tres horas bastan para recorrer bien las galerías principales y las salas dedicadas al asedio de 1936. Si el tiempo apremia, una visita centrada en lo más destacado puede resolverse en aproximadamente una hora.
+    a: Entre dos y tres horas bastan para recorrer las galerías principales que están abiertas. Si el tiempo apremia, una visita centrada en lo más destacado puede resolverse en aproximadamente una hora.
   - q: ¿Cuándo conviene ir para evitar las aglomeraciones?
     a: Conviene evitar los fines de semana entre las 11:00 y las 17:00, cuando se concentran aquí los grupos turísticos y los visitantes que llegan de Madrid para el día. Una visita entre semana, o llegar justo a la apertura de las 10:00, resulta más tranquila.
   - q: ¿Merece la pena reservar entradas con antelación?
@@ -22,7 +22,7 @@ El Alcázar se deja ver mucho antes de llegar hasta él: un bloque de piedra cla
 
 Lo que se conserva hoy es, en gran parte, una reconstrucción del siglo XVI ordenada por Carlos V, aunque los muros se han reparado y reconstruido varias veces desde entonces, sobre todo tras quedar el edificio destruido en 1936.
 
-Ese asedio es, para muchos españoles, la razón por la que el nombre les resulta familiar. Las fuerzas nacionales resistieron aquí durante dos meses en plena Guerra Civil, mientras las tropas republicanas sitiaban el edificio y lo reducían a ruinas a fuerza de bombardeos. El museo que alberga hoy no elude este episodio: salas enteras están dedicadas al asedio, con fotografías, telegramas y tramos de mampostería original destrozada que se dejan a la vista.
+Ese asedio es, para muchos españoles, la razón por la que el nombre les resulta familiar. Las fuerzas nacionales resistieron aquí durante dos meses en plena Guerra Civil, mientras las tropas republicanas sitiaban el edificio y lo reducían a ruinas a fuerza de bombardeos. La sala H6, dedicada al siglo XX, y la H5, dedicada a la Restauración de la Monarquía, están cerradas por obras de renovación y aún no se ha anunciado la fecha de reapertura.
 
 ## Qué hay realmente dentro
 
@@ -34,7 +34,7 @@ El edificio alberga hoy el Museo del Ejército, el museo militar nacional de Esp
 - El despacho y puesto de mando original que se usó durante el asedio de 1936
 - Exposiciones temporales rotativas en la planta baja
 
-Conviene reservar entre dos y tres horas si se leen los rótulos y se ven los breves documentales sobre el asedio. Una hora basta para un recorrido rápido por lo más destacado.
+Conviene reservar entre dos y tres horas si se leen los rótulos de todas las salas abiertas. Una hora basta para un recorrido rápido por lo más destacado.
 
 ## Cómo llegar y orientarse
 
@@ -46,7 +46,7 @@ Quienes viajen en coche deberían dirigirse a uno de los aparcamientos de pago c
 
 ## Cuándo ir
 
-El Alcázar cierra los lunes y abre de martes a domingo, de 10:00 a 17:00. Conviene confirmar el horario antes de la visita, ya que los museos de la ciudad a veces ajustan sus horarios con motivo de los días festivos.
+El Alcázar cierra normalmente los lunes y abre de martes a domingo, de 10:00 a 17:00. El último acceso es a las 16:30 y el personal empieza a desalojar las salas a las 16:45. Abre algunos lunes festivos, por lo que conviene consultar la web oficial.
 
 El tramo de mayor afluencia son los fines de semana entre las 11:00 y las 17:00, cuando los grupos organizados y los visitantes que llegan de Madrid para el día llenan a la vez el vestíbulo de entrada y el patio central. Si es posible, conviene ir entre semana, o bien aprovechar la primera hora tras la apertura, cualquier día, antes de que lleguen los autocares con grupos.
 
@@ -54,7 +54,7 @@ El tramo de mayor afluencia son los fines de semana entre las 11:00 y las 17:00,
 
 Dado el volumen de visitantes que recibe este lugar durante todo el año, merece la pena dedicar los pocos minutos que lleva comprar una entrada con hora asignada por internet, sobre todo para las visitas de fin de semana. En la puerta, las entradas se venden en un mostrador justo después de la puerta principal, y suele haber una cola separada para quienes ya han reservado.
 
-Una vez dentro, el museo se distribuye en varias plantas alrededor de un patio central renacentista que merece por sí solo una mirada pausada, por sus arcadas clásicas y su escalinata de piedra. Las audioguías gratuitas o los paneles informativos incluidos (conviene confirmar las condiciones vigentes en el mostrador de entradas) están en español e inglés; quien busque información específica sobre el asedio de 1936 debe dirigirse a las salas dedicadas a este episodio en las plantas superiores, en lugar de esperar encontrarla repartida por todas las galerías.
+Una vez dentro, el museo se distribuye en varias plantas alrededor de un patio central renacentista que merece por sí solo una mirada pausada, por sus arcadas clásicas y su escalinata de piedra. Las audioguías o los paneles informativos están en español e inglés. Quien tenga especial interés en el asedio de 1936 debe tener en cuenta que la sala dedicada al siglo XX está cerrada.
 
 ## Combinarlo con el resto de Toledo
 

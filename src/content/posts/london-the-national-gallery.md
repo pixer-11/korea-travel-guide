@@ -19,26 +19,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:The_National_Gallery,_London,_UK.jpg"
 place:
-  id: "ChIJeclqF84EdkgRtKAjTmWFr0I"
-  name: "The National Gallery"
-  address: "Trafalgar Square, London WC2N 5DN, UK"
+  id: ChIJeclqF84EdkgRtKAjTmWFr0I
+  name: The National Gallery
+  address: Trafalgar Square, London WC2N 5DN, UK
   rating: 4.8
   userRatingsTotal: 64690
-  googleMapsUrl: "https://maps.google.com/?cid=4805205997576757428&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4805205997576757428&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.508928999999995
   lng: -0.128299
-  phone: "+44 20 7747 2885"
-  openingHours:
-    - "Monday: 10:00 AM – 6:00 PM"
-    - "Tuesday: 10:00 AM – 6:00 PM"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: 10:00 AM – 6:00 PM"
-    - "Friday: 10:00 AM – 9:00 PM"
-    - "Saturday: 10:00 AM – 6:00 PM"
-    - "Sunday: 10:00 AM – 6:00 PM"
+  phone: +44 20 7747 2885
   busyness:
-    updated: 2026-11-18
+    updated: 2026-11-18T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 17
@@ -51,7 +43,16 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_49307246576d546a414b7452676b6445343846716c63654a496843"
+    venueId: ven_49307246576d546a414b7452676b6445343846716c63654a496843
+  openingHours:
+    - 'Monday: 10:00 AM – 7:00 PM'
+    - 'Tuesday: 10:00 AM – 7:00 PM'
+    - 'Wednesday: 10:00 AM – 7:00 PM'
+    - 'Thursday: 10:00 AM – 7:00 PM'
+    - 'Friday: 10:00 AM – 9:00 PM'
+    - 'Saturday: 10:00 AM – 7:00 PM'
+    - 'Sunday: 10:00 AM – 7:00 PM'
+  hoursSource: https://www.nationalgallery.org.uk/visiting/plan-your-visit
 tags:
   - "london"
   - "art gallery"
@@ -69,36 +70,37 @@ faq:
     a: "The National Portrait Gallery is next door, and St Martin-in-the-Fields, with its crypt café, is across Trafalgar Square. You can also walk to Covent Garden, Leicester Square and Whitehall."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Up the steps from Trafalgar Square
 
 Climb the portico steps and look back. Nelson's Column rises straight ahead, St Martin-in-the-Fields stands to your left, and Whitehall runs off towards Parliament. The long stone front behind you is William Wilkins' building, finished in the 1830s. Its columns and small dome cover the whole north side of the square.
 
-Inside the main entrance, look down. The landings are covered in Boris Anrep's mosaics, and plenty of visitors walk across them without noticing. Above, the galleries open one into the next under skylit ceilings. The walls are coloured and the gilt frames are heavy. It's a building made for walking slowly.
+The main entrance is the Sainsbury Wing, at the western end of Trafalgar Square. Once you're inside, find the staircase landings behind the portico and look down. The landings are covered in Boris Anrep's mosaics, and plenty of visitors walk across them without noticing. Above, the galleries open one into the next under skylit ceilings. The walls are coloured and the gilt frames are heavy. It's a building made for walking slowly.
 
-## Seven centuries in one loop
+## Seven centuries of European painting
 
-The collection runs roughly in chronological order. It takes you from the gold-backed altarpieces of the 1200s up to the early 1900s, and you can follow European painting across those centuries without going back on yourself. Some famous paintings worth finding:
+The collection runs roughly in chronological order. It takes you from the gold-backed altarpieces of the 1200s up to the early 1900s. Building work has closed several rooms, so you may have to double back in places. Some famous paintings worth finding:
 
-- **Jan van Eyck, *The Arnolfini Portrait***: notice the tiny convex mirror on the back wall.
+- **Jan van Eyck, *The Arnolfini Portrait***: notice the tiny convex mirror on the back wall. Until 11 April 2027 it hangs in *Van Eyck: The Portraits*, which needs its own ticket.
 - **Hans Holbein, *The Ambassadors***: stand off to the right and the smear at the bottom turns into a skull.
 - **Leonardo da Vinci, *The Virgin of the Rocks***
 - **Velázquez, *The Rokeby Venus***
 - **Turner, *The Fighting Temeraire***, and **Constable, *The Hay Wain***, two classics of British painting
 - **Van Gogh, *Sunflowers***, which usually has the biggest crowd in front of it
 
-Paintings get moved or lent out from time to time. Check the online floor plan or ask at the information desk before you set off after one particular work.
+Some paintings have moved during the building work, and others are lent out from time to time. Check the online floor plan or ask at the information desk before you set off after one particular work.
 
 ## Timing your visit
 
-Opening hours are 10am–6pm Saturday to Thursday, with a late close at 9pm on Fridays. Museums change their hours around holidays and special events, so check the official site before a specific trip.
+Opening hours are 10am to 7pm Saturday to Thursday, with a late close at 9pm on Fridays. The gallery closes on 1 January and from 24 to 26 December. Museums change their hours around holidays and special events, so check the official site before a specific trip.
 
-Crowds usually follow a clear pattern. On any day, the quietest stretch is 10am–11am, so arriving at opening pays off. On weekdays it tends to quieten again from 5pm. On Fridays, 5pm–7pm is a good window, with three late hours still left before closing.
+Crowds usually follow a clear pattern. On any day, the quietest stretch is 10am–11am, so arriving at opening pays off. On weekdays it tends to quieten again from 5pm. On Fridays, 5pm to 7pm is a good window, with two hours still left before closing at 9pm.
 
 Try to avoid weekends between 12pm and 5pm. Those afternoons bring the crowds, and the people around *Sunflowers* can stand several deep.
 
-## Getting to the portico
+## Getting to the Sainsbury Wing
 
 The gallery's address is Trafalgar Square, WC2N 5DN, and most routes end on the square:
 

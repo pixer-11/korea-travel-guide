@@ -66,43 +66,21 @@ place:
 tags:
   - marina bay
   - hidden gem
-quickAnswer: >-
-  Gardens by the Bay is a 101-hectare waterfront park in Marina Bay, best known
-  for the towering Supertree Grove and the two cooled conservatories, Flower
-  Dome and Cloud Forest. Outdoor areas (Supertree Grove, Bay East Garden,
-  Dragonfly Lake) are free; the conservatories and OCBC Skyway charge separate
-  admission, so budget half a day to see both indoor and outdoor highlights and
-  time your visit around the 7:45pm and 8:45pm Garden Rhapsody light show.
+quickAnswer: Gardens by the Bay is a 101-hectare waterfront park in Marina Bay, best known for the towering Supertree Grove and the two cooled conservatories, Flower Dome and Cloud Forest. Outdoor areas (Supertree Grove, Dragonfly Lake, the Bay East promenade) are free; the conservatories and OCBC Skyway charge separate admission, so budget half a day to see both indoor and outdoor highlights and time your visit around the 7:45pm and 8:45pm Garden Rhapsody light show.
 faq:
   - q: How do I get to Gardens by the Bay by MRT?
-    a: >-
-      Take the Circle or Downtown Line to Bayfront MRT Station and follow the
-      underground link directly to the gardens; it's a short, covered walk.
-      Marina Bay MRT (Circle, North-South, Thomson-East Coast Lines) is a 10–15
-      minute walk along the waterfront.
+    a: Take the Circle or Downtown Line to Bayfront MRT Station, follow the underground linkway from Exit B, then come outside and cross Dragonfly Bridge or Meadow Bridge into the gardens. Marina Bay MRT (Circle, North-South, Thomson-East Coast Lines) is a 10–15 minute walk along the waterfront.
   - q: Is Gardens by the Bay free?
-    a: >-
-      The outdoor areas (Supertree Grove, Bay East Garden, Dragonfly Lake) are
-      free to enter. Flower Dome, Cloud Forest, and the OCBC Skyway require
-      separate paid tickets, best booked online in advance for a timed slot.
+    a: The outdoor areas (Supertree Grove, Dragonfly Lake, the Bay East promenade) are free to enter. The exception is an evening event with its own ticket, such as Christmas Wonderland in December, which closes the Grove to everyone else after 5:30pm. Flower Dome, Cloud Forest, and the OCBC Skyway require separate paid tickets, best booked online in advance for a timed slot.
   - q: How much time should I budget?
-    a: >-
-      Plan at least half a day: roughly 45–60 minutes each for Flower Dome and
-      Cloud Forest, plus time for the Skyway and a stroll through Supertree
-      Grove, especially if you want to catch the evening light show.
+    a: Plan at least half a day, allowing roughly 45–60 minutes each for Flower Dome and Cloud Forest, plus time for the Skyway and a stroll through Supertree Grove. For an evening visit, last admission is normally at 8pm for Cloud Forest and 8:30pm for Flower Dome and the Skyway.
   - q: What time is the Supertree light show?
-    a: >-
-      Garden Rhapsody typically runs twice nightly, around 7:45pm and 8:45pm,
-      though timings can shift seasonally. Check the official schedule on
-      arrival.
+    a: Garden Rhapsody typically runs twice nightly, around 7:45pm and 8:45pm, though timings can shift seasonally. Check the official schedule on arrival.
   - q: What else is nearby?
-    a: >-
-      Marina Bay Sands, the ArtScience Museum, and Merlion Park are all within a
-      10–20 minute walk, making it easy to combine a gardens visit with an
-      evening Marina Bay waterfront circuit.
+    a: Marina Bay Sands, the ArtScience Museum, and Merlion Park are all within a 10–20 minute walk, making it easy to combine a gardens visit with an evening Marina Bay waterfront circuit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -113,7 +91,7 @@ With a 4.7 rating across more than 158,000 reviews, it's one of the most visited
 
 ## Getting there
 
-The gardens sit at 18 Marina Gardens Dr, on reclaimed land between the Marina Reservoir and Marina Barrage. The easiest access is Bayfront MRT Station (Circle and Downtown Lines), which connects directly via a covered underground link to the gardens and to Marina Bay Sands. From Bayfront, follow signs for Gardens by the Bay exit. It's a short, air-conditioned walk, useful given Singapore's heat and humidity.
+The gardens sit at 18 Marina Gardens Dr, on reclaimed land between the Marina Reservoir and Marina Barrage. The easiest access is Bayfront MRT Station on the Circle and Downtown Lines, which also connects to Marina Bay Sands. From Bayfront, follow the underground linkway from Exit B. The last stretch is outdoors, across Dragonfly Bridge or Meadow Bridge into the gardens.
 
 Alternatively, Marina Bay MRT Station (Circle, North-South, and Thomson-East Coast Lines) is a 10–15 minute walk along the waterfront promenade, a pleasant option in the early morning or evening. Buses and taxis/ride-hail drop off near the Meadow entrance closest to Bay South Garden, where most first-time visitors start.
 
@@ -123,17 +101,17 @@ Bay South is the largest and most visited of the three gardens (the others are B
 
 The two conservatories are the paid indoor highlights. Flower Dome, a Guinness-certified record holder for the world's largest glass greenhouse, replicates a cool, dry Mediterranean and semi-arid climate and rotates seasonal flower displays. Cloud Forest recreates a cool, moist mountain environment around a 35-meter indoor waterfall, with a spiraling walkway through mist-covered vegetation. Each conservatory takes roughly 45–60 minutes to explore at an unhurried pace; combined with the outdoor gardens, allow at least half a day.
 
-Beyond the ticketed zones, Dragonfly Lake and Bay East Garden offer free, quieter greenery with skyline views back toward the Central Business District, and the Meadow lawn occasionally hosts open-air events and food festivals.
+Beyond the ticketed zones, Dragonfly Lake offers free, quieter greenery with skyline views back toward the Central Business District, and the Meadow lawn occasionally hosts open-air events and food festivals. Bay East Garden is closed for redevelopment and is expected to reopen in 2027, though no exact date has been announced. The promenade and the area under Benjamin Sheares Bridge remain accessible.
 
 ## When to go
 
-Singapore's equatorial climate means heat and humidity are constant, so early morning (gardens typically open from around 5am for outdoor areas) or late afternoon into evening is more comfortable than midday. Evening visits let you catch the Garden Rhapsody light show, usually around 7:45pm and 8:45pm, and see the Supertrees at their most photogenic. Weekday visits, especially Tuesday to Thursday, tend to be calmer than weekends and school holidays. Rain showers are common year-round, so a compact umbrella is more useful than trying to time around "dry season."
+Singapore's equatorial climate means heat and humidity are constant, so early morning (outdoor areas open at 5am) or late afternoon into evening is more comfortable than midday. Both conservatories and the Skyway open from 9am to 9pm, with last admission at 8pm for Cloud Forest and 8:30pm for Flower Dome and the Skyway. Each of the three also closes for maintenance on one day in most months, so check the garden's calendar before you buy a ticket. Evening visits let you catch the Garden Rhapsody light show, usually around 7:45pm and 8:45pm, and see the Supertrees at their most photogenic. Weekday visits, especially Tuesday to Thursday, tend to be calmer than weekends and school holidays. Rain showers are common year-round, so a compact umbrella is more useful than trying to time around "dry season."
 
 ## How to visit like a local
 
-Because this is a heavily visited, headline attraction rather than a quiet local secret, the practical local-style move is timing rather than discovery. Book Flower Dome, Cloud Forest, and OCBC Skyway tickets online in advance for a specific time slot. This is how regular visitors avoid the ticket-counter queues that build up by mid-morning. Most locals treat the free outdoor areas (Supertree Grove, the lakes, Bay East) as an evening stroll or jogging route rather than a daytime tourist stop, arriving after the worst heat has passed.
+Because this is a heavily visited, headline attraction rather than a quiet local secret, the practical local-style move is timing rather than discovery. Book Flower Dome, Cloud Forest, and OCBC Skyway tickets online in advance for a specific time slot. This is how regular visitors avoid the ticket-counter queues that build up by mid-morning. Most locals treat the free outdoor areas around the lakes and along the Bay East promenade as an evening stroll or jogging route rather than a daytime tourist stop, arriving after the worst heat has passed.
 
-Payment inside is cashless-friendly, cards and mobile payment (including PayNow) are standard at ticket counters and cafés. The most common visitor mistake is trying to see both conservatories and the Skyway on the same tight timeline as Marina Bay Sands or the Merlion, the gardens alone comfortably fill three to four hours, so pair them with just one other nearby stop, such as the Marina Barrage, rather than cramming in a full waterfront circuit in one day.
+Cards and mobile payments (including PayNow) are standard at ticket counters and cafés. The most common visitor mistake is trying to see both conservatories and the Skyway on the same tight timeline as Marina Bay Sands or the Merlion. The gardens alone comfortably fill three to four hours, so pair them with just one other nearby stop, such as the Marina Barrage, rather than cramming in a full waterfront circuit in one day.
 
 ## Nearby
 

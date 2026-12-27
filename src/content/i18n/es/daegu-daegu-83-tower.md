@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: daegu-daegu-83-tower
-srcHash: 'd2bbcdd78f7c'
+srcHash: '21a994ae7196'
 title: 'Torre Daegu 83: Guía de viaje'
 description: La Torre Daegu 83 es el mirador emblemático dentro del Parque Duryu, en el distrito de Dalseo, ideal para visitar al atardecer y disfrutar de vistas de la ciudad que se extienden hasta las montañas circundantes.
 quickAnswer: La Torre Daegu 83 es el mirador emblemático dentro del Parque Duryu (Duryu Park), en el distrito de Dalseo (Dalseo District), ideal para visitar al atardecer y disfrutar de vistas de la ciudad que se extienden hasta las montañas circundantes, combinándolo con un paseo nocturno por la zona de la fuente y el parque de atracciones. Calcula unas 2-3 horas, incluyendo el parque, y consulta los precios de las entradas en línea antes de ir, ya que cambian periódicamente.
 faq:
   - q: ¿Cómo llego a la Torre Daegu 83 sin coche?
-    a: Toma la línea 2 de metro (subway Line 2) hasta la estación Duryu (Duryu Station) y camina unos 10-15 minutos hacia el Parque Duryu (Duryu Park) en dirección a la torre, que es visible desde la mayor parte del parque. El monorraíl de la línea 3 no para en Duryu; si llegas en él, cambia a la línea 2 en la estación Cheongna Hill. Varios autobuses urbanos también dan servicio al parque.
+    a: Toma la línea 2 de metro (subway Line 2) hasta la estación Duryu (Duryu Station) y adéntrate en el Parque Duryu (Duryu Park) caminando unos 10-15 minutos cuesta arriba hacia la torre, que se ve desde la mayor parte del parque. El monorraíl de la línea 3 no para en Duryu; si llegas en él, cambia a la línea 2 en la estación Cheongna Hill. Varios autobuses urbanos también dan servicio al parque.
   - q: ¿Cuánto cuesta subir a la torre?
     a: La entrada ha cambiado con el tiempo, así que consulta la página oficial de la Torre Daegu 83 o del turismo del Parque Duryu para conocer los precios actuales antes de tu visita, en lugar de guiarte por cifras antiguas.
   - q: ¿Cuánto tiempo debo reservar para la visita?
@@ -24,7 +24,7 @@ La Torre Daegu 83 (Daegu 83 Tower) es lo más parecido que tiene la ciudad a un 
 
 Con una calificación de 4.4 sobre más de 5,000 reseñas, es una parada muy apreciada tanto por quienes visitan la ciudad por primera vez como por los propios habitantes de Daegu, que suelen traer aquí a sus visitas de fuera precisamente por las vistas.
 
-A diferencia de la Torre N Seúl (N Seoul Tower), la Torre 83 no se alza sobre una montaña, sino que surge directamente de un parque urbano llano, lo que hace que la subida y la recompensa se sientan distintas: pasas de las vistas del parque infantil y el lago a nivel del suelo a un panorama urbano amplio e ininterrumpido en el tiempo que dura un rápido trayecto en ascensor.
+La Torre 83 se alza en las laderas del Duryusan, junto a E-World. En un rápido trayecto en ascensor pasas de ver el parque infantil y el lago a ras de suelo a disfrutar de una amplia panorámica de la ciudad sin obstáculos.
 
 ## Cómo llegar
 
@@ -32,11 +32,11 @@ La torre se encuentra dentro del Parque Duryu (Duryu Park), en 200 Duryugongwon-
 
 Si vienes en el monorraíl de la línea 3 (Line 3), cambia a la línea 2 en la estación Cheongna Hill; Duryu es la tercera parada. También hay varios autobuses urbanos que se detienen justo en los límites del parque. Si vienes desde el centro de Daegu (Dongseong-ro o la zona del mercado Seomun), un trayecto en taxi tarda unos 15-20 minutos, según el tráfico.
 
-Una vez dentro del parque, sigue las indicaciones hacia la torre: es visible desde casi cualquier punto del Parque Duryu, así que perderse no es realmente un problema. Calcula entre 5 y 10 minutos de caminata desde las puertas principales del parque hasta la base de la torre.
+Una vez dentro del parque, sigue las indicaciones hacia la torre: es visible desde casi cualquier punto del Parque Duryu, así que perderse no es realmente un problema. Calcula entre 5 y 10 minutos de caminata cuesta arriba desde las puertas principales del parque hasta la base de la torre.
 
 ## Qué ver y hacer
 
-El principal atractivo es el mirador situado cerca de la parte superior de la sección octogonal, que ofrece vistas con paredes de cristal sobre el distrito de Dalseo (Dalseo District) y más allá. En días despejados, la visibilidad alcanza a distinguir las cordilleras que rodean la cuenca de Daegu. El mirador cuenta con un restaurante y una cafetería, por lo que resulta perfectamente posible tomarse un café o una comida ligera mientras se disfruta de las vistas, en lugar de tratarlo como una simple parada fotográfica.
+El principal atractivo es el mirador situado cerca de la parte superior de la sección octogonal, que ofrece vistas con paredes de cristal sobre el distrito de Dalseo (Dalseo District) y más allá. En días despejados, la visibilidad alcanza a distinguir las cordilleras que rodean la cuenca de Daegu. El mirador de la planta 77 cuenta con una cafetería donde puedes tomarte un café sin prisa mientras disfrutas de las vistas. El restaurante de carnes está en la planta 78 y la zona de restauración, en la planta 3.
 
 Antes o después de la torre, merece la pena visitar el propio Parque Duryu (Duryu Park). Cuenta con una gran fuente musical (la Fuente Duryu / Duryu Fountain), un pequeño parque de atracciones (Duryu Waterpark / E-World, junto a la torre), senderos para caminar y exhibiciones florales de temporada; los cerezos en flor en primavera y los festivales de crisantemos en otoño son especialmente destacados.
 

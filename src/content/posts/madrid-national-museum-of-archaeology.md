@@ -1,6 +1,6 @@
 ---
 title: 'National Museum of Archaeology: Madrid Travel Guide (4.7★)'
-description: Madrid's National Archaeological Museum (Museo Arqueológico Nacional, MAN) sits on Calle de Serrano in the Salamanca district, next to the National Library, and packs in everything from Iberian sculpture and Roman mosaics to Islamic pottery and a full-scale replica of the Altamira cave. 4.7★ (29,282 reviews). What visitors say, hours, and tips.
+description: Madrid's National Archaeological Museum (Museo Arqueológico Nacional, MAN) sits on Calle de Serrano in the Salamanca district, next to the National Library, and packs in everything from Iberian sculpture and Roman mosaics to Islamic pottery and a replica of part of the Altamira cave ceiling. 4.7★ (29,282 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Madrid
 category: attraction
@@ -56,49 +56,42 @@ place:
 tags:
   - madrid
   - museum
-quickAnswer: >-
-  Madrid's National Archaeological Museum (Museo Arqueológico Nacional, MAN)
-  sits on Calle de Serrano in the Salamanca district, next to the National
-  Library, and packs in everything from Iberian sculpture and Roman mosaics to
-  Islamic pottery and a full-scale replica of the Altamira cave. Give it two to
-  three hours, go on a weekday evening around 6:30–7:30pm when it's quietest,
-  and expect to queue if you arrive on a weekend morning. It's an easy pairing
-  with Retiro park or the Golden Triangle museums, all within walking distance.
+quickAnswer: Madrid's National Archaeological Museum (Museo Arqueológico Nacional, MAN) sits on Calle de Serrano in the Salamanca district, next to the National Library, and packs in everything from Iberian sculpture and Roman mosaics to Islamic pottery and a replica of part of the Altamira cave ceiling. Give it two to three hours, arrive around 5pm to 6pm from Tuesday to Friday to catch the quieter evening hours, and expect to queue if you arrive on a weekend morning. It's an easy pairing with Retiro park or the Golden Triangle museums, all within walking distance.
 faq:
   - q: How much time should I budget for the National Archaeological Museum?
     a: Plan on two to three hours for the highlights (Dama de Elche, Roman mosaics, Altamira replica, Islamic pottery); history enthusiasts can easily spend half a day.
   - q: What's the closest metro station?
     a: Serrano on Line 4 is closest, just a couple of minutes' walk. Retiro on Line 2 is about 10-12 minutes away through the park.
   - q: When is the museum quietest?
-    a: Weekday evenings between 6pm and 8pm see the fewest visitors. Weekends, especially Saturday between 10am and 8pm, are the busiest window, so aim for opening time (9:30am) or later afternoon if visiting on a Saturday; on Sundays the museum closes at 3pm, so an early visit is best.
+    a: Evenings from 6pm, Tuesday to Friday, see the fewest visitors. The ticket desk closes at 7:45pm. Weekends, especially Saturday between 10am and 8pm, are the busiest window, so aim for opening time (9:30am) or later afternoon if visiting on a Saturday; on Sundays and public holidays the museum closes at 3pm, so an early visit is best.
   - q: Can I combine this with other Madrid museums in one day?
     a: Yes, the Prado, Thyssen-Bornemisza, and Reina Sofía are all within a 15-20 minute walk down Paseo del Prado, and Retiro park is five to ten minutes away for a break in between.
   - q: Is the famous Altamira cave art the real thing?
-    a: No, it's a full-scale, faithful replica in the museum's basement. The actual Altamira cave in Cantabria is closed to general public visits to preserve the paintings, so this is the most accessible way to see them up close.
+    a: No, it's a replica of part of the painted ceiling, in an underground chamber in the museum garden. The actual Altamira cave in Cantabria is closed to general public visits to preserve the paintings, so this is the most accessible way to see them up close.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
-You come up out of the Salamanca district's grid of shuttered boutiques and quiet apartment blocks and suddenly there's this long neoclassical façade on Serrano, columns and pale stone, looking more like a ministry than a museum. That's deliberate, the building dates to the 1860s, built to house the royal collections, and it still has the bones of a nineteenth-century palace of learning: high ceilings, long galleries, natural light pooling on stone floors.
+You come up out of the Salamanca district's grid of shuttered boutiques and quiet apartment blocks and suddenly there's this long neoclassical façade on Serrano, columns and pale stone, looking more like a ministry than a museum. That's deliberate. Built in the 1860s to house the royal collections, the building still has the bones of a nineteenth-century palace of learning, with high ceilings, long galleries and natural light pooling on stone floors.
 
 Inside, the scale of what's collected catches people off guard. This isn't a single-civilization museum. You move from Paleolithic flint tools to Iberian warrior sculpture to Roman mosaics lifted whole from Hispania's villas, then into Visigothic votive crowns and Islamic lusterware, and it keeps going into the medieval and early modern period. Few museums in Europe let you walk this much continuous human history in one afternoon.
 
 ## Getting there
 
-The museum sits at Calle de Serrano, 13, in Salamanca, directly beside the Biblioteca Nacional (they share the same building complex, though separate entrances). The closest metro is Serrano on Line 4. Walk out and you're a couple of minutes from the entrance. Retiro station on Line 2 also works, about a 10–12 minute walk through the northern edge of the park. If you're coming from Sol or Gran Vía, it's a straightforward 20-minute walk east, or a short bus ride up Calle de Alcalá or Serrano itself.
+The museum sits at Calle de Serrano, 13, in Salamanca, directly beside the Biblioteca Nacional. They share the same building complex but have separate entrances. The closest metro is Serrano on Line 4. Walk out and you're a couple of minutes from the entrance. Retiro station on Line 2 also works, about a 10–12 minute walk through the northern edge of the park. If you're coming from Sol or Gran Vía, it's a straightforward 20-minute walk east, or a short bus ride up Calle de Alcalá or Serrano itself.
 
 ## What to see
 
-Start on the lower floor with prehistory and the Iberian pieces. The Dama de Elche and Dama de Baza are here, two of the most-recognized sculptures in Spanish archaeology, both worth slowing down for. The Roman galleries hold mosaics pulled from villas around the country, along with bronzes and glasswork that show how thoroughly Romanized Hispania became. Don't skip the reproduction of the Altamira cave paintings in the basement. The original cave in Cantabria is closed to casual visitors, so this scaled replica, with its bison rendered in ochre and charcoal, is as close as most people will get.
+Start on the ground floor with prehistory, then head up to the first floor for the Iberian pieces. The Dama de Elche and Dama de Baza are here, two of the most-recognized sculptures in Spanish archaeology, both worth slowing down for. The Roman galleries hold mosaics pulled from villas around the country, along with bronzes and glasswork that show how thoroughly Romanized Hispania became. Don't skip the reproduction of part of Altamira's painted ceiling, in an underground chamber in the museum garden. The original cave in Cantabria is closed to casual visitors, so this replica, with its bison rendered in ochre and charcoal, is as close as most people will get.
 
 The Islamic and medieval rooms upstairs are quieter but shouldn't be rushed: the ataifor bowls and carved ivories from Al-Andalus are some of the finest Islamic-era pieces on public display in Spain.
 
 ## When to go
 
-The museum tends to be busiest on weekends, so if you're visiting Saturday or Sunday, try to arrive right at opening or push your visit later in the afternoon to avoid the thickest crowds. Weekday evenings are generally the calm window, giving you long empty stretches in front of the mosaics and sculpture halls.
+The museum tends to be busiest on weekends, so if you're visiting Saturday or Sunday, try to arrive right at opening, or on a Saturday push your visit later in the afternoon to avoid the thickest crowds. It's closed on Mondays and on 1 and 6 January, 1 May, and 24, 25 and 31 December. On Sundays and other public holidays it closes at 3pm, with the ticket desk closing 15 minutes earlier. Evenings from Tuesday to Friday are generally the calm window, giving you long empty stretches in front of the mosaics and sculpture halls.
 
 If your schedule is flexible, a weekday visit generally beats a weekend one across the board. Two to three hours covers the highlights properly; history-minded visitors could easily spend half a day.
 

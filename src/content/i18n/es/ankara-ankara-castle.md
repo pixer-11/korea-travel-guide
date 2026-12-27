@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ankara-ankara-castle
-srcHash: '394cb4738c2b'
+srcHash: 'fea7d80598ba'
 title: 'Castillo de Ankara: Guía de viaje'
 description: El Castillo de Ankara (Ankara Kalesi) corona el antiguo distrito de Kale sobre una colina rocosa que domina el centro de la ciudad. Sube a última hora de la tarde para disfrutar de vistas panorámicas sobre los tejados y minaretes de Ankara, y calcula entre 1,5 y 2 horas para recorrer las murallas, las torres y las callejuelas del barrio histórico en su interior.
 quickAnswer: El Castillo de Ankara (Ankara Kalesi) corona el antiguo distrito de Kale sobre una colina rocosa que domina el centro de la ciudad. Sube a última hora de la tarde para disfrutar de vistas panorámicas sobre los tejados y minaretes de Ankara, y calcula entre 1,5 y 2 horas para recorrer las murallas, las torres y las callejuelas del barrio histórico en su interior. La entrada a las murallas y calles es gratuita (algunos miradores de las torres pueden cobrar una pequeña tarifa), y se trata de un lugar muy visitado, así que las mañanas entre semana son más tranquilas que las tardes de fin de semana.
 faq:
   - q: ¿Cómo llego al Castillo de Ankara desde el centro de la ciudad?
-    a: Toma el tren ligero Ankaray o un autobús urbano hasta la plaza Ulus (Ulus Square), y desde allí sube caminando unos 15–20 minutos por la zona de Atpazarı siguiendo las murallas; un taxi también puede dejarte cerca de la puerta superior.
+    a: Toma la línea M1 del metro hasta Ulus o un autobús urbano hasta la plaza Ulus (Ulus Square) y desde allí sube a pie unos 15–20 minutos por la zona de Atpazarı siguiendo las murallas. Un taxi también puede dejarte cerca de la puerta superior.
   - q: ¿Hay que pagar entrada para el Castillo de Ankara?
     a: Recorrer las murallas y explorar las calles del barrio de Kale es gratuito; algunos miradores de torres individuales o pequeñas paradas de museo cercanas pueden cobrar una tarifa modesta, así que conviene confirmar los precios vigentes al llegar.
   - q: ¿Cuánto tiempo debería planear pasar allí?
@@ -28,7 +28,7 @@ Lo que atrae a casi 23.000 personas al año en reseñas no es una pieza concreta
 
 ## Cómo llegar
 
-El castillo se alza sobre Ulus, el antiguo núcleo comercial de Ankara, en el distrito de Altındağ. La forma más sencilla de llegar es dirigirse primero a la plaza Ulus (Ulus Square) —la línea de tren ligero Ankaray de Ankara para allí, y varias líneas de autobús urbano también convergen en ese punto— y luego subir a pie por la zona de Atpazarı, siguiendo las señales y las propias murallas que se elevan.
+El castillo se alza sobre Ulus, el antiguo núcleo comercial de Ankara, en el distrito de Altındağ. La forma más sencilla de llegar es tomar la línea M1 del metro hasta Ulus o una de las varias líneas de autobús urbano que llegan a la plaza Ulus (Ulus Square) y luego subir a pie por la zona de Atpazarı, siguiendo las señales y las propias murallas que se alzan ante ti.
 
 Son aproximadamente 15–20 minutos a pie desde la plaza Ulus, en su mayoría cuesta arriba por calles empedradas, por lo que no resulta apto para cochecitos ni sillas de ruedas en la mayor parte del trayecto. Los taxis pueden dejarte más cerca de la puerta superior si prefieres evitar la subida. El cercano Anıtkabir y el Museo de las Civilizaciones de Anatolia (Museum of Anatolian Civilizations), ambos grandes atractivos de Ankara, están lo bastante cerca como para combinarlos en la misma salida.
 

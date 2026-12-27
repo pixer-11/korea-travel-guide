@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kokand-palace-of-khudayar-khan
-srcHash: '3a50f01010ea'
+srcHash: '803be713a37f'
 title: 'Palacio de Khudáyár Khán: guía de viaje de Kokand (4.7★)'
-description: 'El Palacio de Khudáyár Khán, en Istiqlol St 1 en Kokand, abre todos los días de 9am a 10pm y rara vez está lleno de gente: ve entre semana de 9am a 11am o en fines de semana por la mañana antes del mediodía para ver con calma sus patios de azulejos. 4.7★ (987 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Palacio de Khudáyár Khán, en Istiqlol St 1 en Kokand, abre todos los días de 9am a 10pm y rara vez está lleno de gente: ve entre semana de 9am a 11am o en fines de semana por la mañana antes del mediodía para ver con calma sus patios de azulejos. Calcula entre 60 y 90 minutos para recorrer las salas que se conservan y las exhibiciones del museo. Es un complemento fácil para un viaje al Valle de Fergana y todavía pasa bastante desapercibido para la mayoría de los turistas.'
+description: 'El Palacio de Khudáyár Khán, en el número 2 de la calle Istiqlol de Kokand, abre todos los días de 9am a 10pm y rara vez está lleno de gente: ve entre semana de 9am a 11am o en fines de semana por la mañana antes del mediodía para ver con calma sus patios de azulejos. 4.7★ (987 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El Palacio de Khudáyár Khán, en el número 2 de la calle Istiqlol de Kokand, abre todos los días de 9am a 10pm y rara vez está lleno de gente: ve entre semana de 9am a 11am o en fines de semana por la mañana antes del mediodía para ver con calma sus patios de azulejos. Calcula entre 60 y 90 minutos para recorrer las salas que se conservan y las exhibiciones del museo. Es un complemento fácil para un viaje al Valle de Fergana y todavía pasa bastante desapercibido para la mayoría de los turistas.'
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: El palacio abre todos los días de 9:00 a 22:00, sin día de cierre semanal.
@@ -36,7 +36,7 @@ Un pequeño museo ocupa ahora varias de las salas, con exhibiciones sobre la his
 
 Kokand se encuentra en el Valle de Fergana, a unas 4-5 horas en auto o en tren desde Tashkent. La mayoría de los visitantes se alojan en la ciudad de Fergana o en Rishtan y hacen una excursión de un día, ya que los sitios de interés propios de Kokand están lo bastante concentrados como para verlos en una sola mañana.
 
-El palacio se ubica en Istiqlol St 1, justo en el centro de la ciudad. Desde la plaza principal de Kokand queda a una distancia caminable: un taxi o un breve paseo pasando edificios bajos de la era soviética te lleva hasta allí sin complicaciones.
+El palacio se ubica en el número 2 de la calle Istiqlol, justo en el centro de la ciudad. Desde la plaza principal de Kokand queda a una distancia caminable: un taxi o un breve paseo pasando edificios bajos de la era soviética te lleva hasta allí sin complicaciones.
 
 Combina la visita con la cercana Mezquita Jami y el mausoleo de Modari Khan, ambos a poca distancia a pie, para completar una media jornada más plena en el casco antiguo de Kokand.
 
@@ -48,7 +48,7 @@ El palacio abre todos los días de 9am a 10pm, así que no hay necesidad de lleg
 - Mañanas de fin de semana, de 9am a 12pm: todavía hay calma, una buena opción de respaldo si solo estás de paso un sábado o domingo
 - Fines de semana, de 12pm a 10pm: la franja de mayor afluencia, con familias locales y grupos turísticos llenando el patio
 
-Dados los horarios de apertura hasta la noche, una visita a última hora de la tarde, una vez que se dispersa la multitud del fin de semana, es otra opción tranquila que vale la pena considerar.
+Si vas el fin de semana, procura ir por la mañana, antes de que se llene el patio.
 
 ## Cómo visitarlo como un local
 

@@ -60,26 +60,21 @@ place:
 tags:
   - yilan
   - museum
-quickAnswer: >-
-  Lanyang Museum sits on the edge of the old Wushi Harbor wetlands in Toucheng
-  Township, its slanted, cliff-like facade rising straight out of a reflecting
-  pond. It's open daily 9am–5pm except Wednesdays, and weekend crowds peak
-  10am–5pm, so aim for a weekday morning right at opening. Budget two to three
-  hours to cover all three floors plus the wetland boardwalk outside.
+quickAnswer: Lanyang Museum sits on the edge of the old Wushi Harbor wetlands in Toucheng Township, its slanted, cliff-like facade rising straight out of a reflecting pond. It's open from 9am to 5pm and usually closes on Wednesdays. Weekend crowds peak from 10am to 5pm, so aim for a weekday morning right at opening. Budget two to three hours to cover all four floors plus the wetland boardwalk outside.
 faq:
   - q: How do I get to Lanyang Museum without a car?
-    a: Take the train to Toucheng Station on the Yilan line, then a short taxi ride (about 10-15 minutes) to the museum. There's no direct bus route that's convenient for most visitors.
+    a: Take the train to Toucheng Station on the Yilan line, then a short taxi ride (about 10-15 minutes) to the museum. Buses 131 and 1766 from Toucheng Station stop at Lanyang Museum or Wushi Harbor, and the Red 1 does at weekends.
   - q: When is the quietest time to visit?
     a: Weekday mornings right at the 9am opening are calmest. Weekends get busy from 10am to 5pm, so avoid that window if you want breathing room.
   - q: How much time should I plan for a visit?
-    a: Two to three hours covers the three exhibition floors and a walk around the wetland boardwalk outside.
+    a: Two to three hours covers the four exhibition floors and a walk around the wetland boardwalk outside.
   - q: Is the museum open every day?
-    a: It's open 9am-5pm daily except Wednesdays, when it's closed. Always double-check hours before visiting, as museums occasionally adjust schedules for holidays.
+    a: It's open from 9am to 5pm and closes on Wednesdays unless they're national holidays. It also closes on Lunar New Year's Eve and the preceding day. Ticket sales end at 4:30pm and last admission is at 4:50pm.
   - q: What else is near Lanyang Museum?
-    a: The Waisanding sandbar and Toucheng's old street are both nearby, making this an easy pairing for a half-day trip in Toucheng Township.
+    a: Toucheng's old street is nearby, making this an easy pairing for a half-day trip in Toucheng Township.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -92,22 +87,22 @@ It's one of Taiwan's most photographed pieces of contemporary architecture, and 
 
 The museum sits in Toucheng Township, right where the old Wushi Harbor met the sea, about a 15-minute drive from Yilan's town center or Toucheng Station on the Yilan rail line.
 
-If you're not driving, a taxi from Toucheng Station is the easiest option. The museum is a bit far to walk with luggage. Many visitors fold it into a day trip that also covers the nearby Waisanding sandbar or Toucheng's old street.
+If you're not driving, take a taxi from Toucheng Station, or bus 131 or 1766, or the Red 1 at weekends. Get off at Lanyang Museum or Wushi Harbor. The museum is a bit far to walk with luggage. Many visitors fold it into a day trip that also covers Toucheng's old street.
 
 There's an on-site car park, which fills up fast on weekend afternoons.
 
 ## What's inside
 
-The permanent galleries are arranged as a journey from mountain to sea, tracing Yilan's geology, indigenous Kavalan culture, Han settlement, and coastal fishing traditions across three floors.
+The permanent galleries are arranged as a journey from mountain to sea and on to the Time Gallery, tracing Yilan's geology, indigenous Kavalan culture, Han settlement, and coastal fishing traditions across four floors.
 
 Look for:
 
 - Full-scale replicas of a traditional Kavalan dwelling and a wooden fishing boat
 - A recreated Yilan street scene from the Japanese colonial era
 - Rotating special exhibitions on the ground floor, which change every few months
-- A hands-on children's discovery zone with interactive, tactile displays
+- A hands-on children's archaeology hall. Pick up a numbered ticket on site, from 9am for the morning or 12:30pm for the afternoon, for a 45-minute session limited to 50 people. Bring socks, because shoes come off
 
-The top floor's mountain-themed section uses timber and warm lighting; by the time you descend to the ocean-themed basement galleries, the palette shifts to cool blues and the ambient soundtrack turns to waves and wind. It's a deliberate, well-paced sequence, not just a maze of glass cases.
+The top floor's mountain-themed section uses timber and warm lighting. By the time you descend to the sea exhibition on floor 2, the palette shifts to cool blues and the ambient soundtrack turns to waves and wind. The route ends in the Time Gallery on floor 1. It's a deliberate, well-paced sequence, not just a maze of glass cases.
 
 ## The wetland outside
 
@@ -119,13 +114,13 @@ Late afternoon light on the pond, with the building's dark facade mirrored in th
 
 The museum draws heavy weekend crowds, with the busiest stretch running from 10am to 5pm on Saturdays and Sundays.
 
-If you can, visit on a weekday morning shortly after the 9am opening. You'll get the lobby and main hall largely to yourself before tour groups arrive. Remember it's closed all day Wednesday, so don't build a Wednesday stop into a weekday itinerary.
+If you can, visit on a weekday morning shortly after the 9am opening. You'll get the lobby and main hall largely to yourself before tour groups arrive. Remember it's closed on Wednesdays unless they're national holidays, so don't build a Wednesday stop into a weekday itinerary. Ticket sales end at 4:30pm.
 
 Two to three hours covers the permanent galleries, a special exhibition, and a slow lap of the wetland boardwalk.
 
 ## How to visit like a local
 
-This is a well-visited, well-reviewed museum, not a hidden find, treat it accordingly and plan around the crowds rather than expecting to have it to yourself.
+This is a well-visited, well-reviewed museum, not a hidden find. Plan around the crowds rather than expecting to have it to yourself.
 
 - **Beat the weekend rush**: arrive at or just after 9am opening, especially Saturday–Sunday, before the 10am surge.
 - **Buy tickets on arrival**: lines move quickly on weekdays; queues form at the ticket counter on weekend mornings.

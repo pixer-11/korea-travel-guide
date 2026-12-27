@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-quais-de-saone-a-lyon
-srcHash: 'd534226ab7e5'
+srcHash: '1b36705e05b5'
 title: 'Quais de Saône: Guía de viaje de Lyon (4,5★)'
 description: 'Los Quais de Saône son el paseo fluvial de Lyon a lo largo del Quai Fulchiron, en el distrito 5, abierto las 24 horas y de acceso libre en cualquier momento. 4,5★ (240 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: 'Los Quais de Saône son el paseo fluvial de Lyon a lo largo del Quai Fulchiron, en el distrito 5, abierto las 24 horas y de acceso libre en cualquier momento. Conviene ir temprano: entre semana el momento más tranquilo es de 7 a 8 de la mañana, y los fines de semana de 8 a 12, antes de que lleguen corredores, ciclistas y grupos de picnic. Para pasear entre el Vieux Lyon y el tramo sur, más tranquilo, del Saona, hay que reservar una hora o dos.'
@@ -47,7 +47,7 @@ En verano, tras la puesta del sol el muelle se convierte en una especie de terra
 
 Como está abierto las 24 horas, no hay un mal momento para visitarlo, aunque la afluencia cambia bastante según la hora del día. Entre semana, de 7 a 8 de la mañana es cuando hay menos gente: solo tú, el agua y quizá algún equipo de remo.
 
-Los fines de semana hay más ambiente en general, aunque de 8 de la mañana a mediodía todavía se disfruta de un rato más tranquilo antes de que llegue la multitud de la tarde. Si buscas un momento para ti solo, evita pasear aquí las tardes de fin de semana: el tránsito de gente se mantiene alto desde alrededor de las 7 de la mañana hasta las 11 de la noche, cuando los vecinos salen a caminar o a tomar algo junto al río.
+Los fines de semana hay más ambiente en general, aunque de 8 de la mañana a mediodía todavía se disfruta de un rato más tranquilo antes de que llegue la multitud de la tarde. Si buscas un momento para ti solo, evita pasear aquí las tardes de fin de semana: la afluencia de gente se mantiene alta desde aproximadamente el mediodía hasta las 11 de la noche, cuando los vecinos salen a caminar o a tomar algo junto al río.
 
 La primavera y principios de otoño son las mejores épocas por la temperatura, pero el muelle funciona todo el año, ya que es un espacio al aire libre y sin personal: no hay entradas ni horarios de cierre.
 
@@ -57,7 +57,7 @@ Hay que vivirlo como un paseo, no como una atracción para tachar de la lista. L
 
 - Ve temprano entre semana (de 7 a 8 de la mañana) para encontrar los caminos casi vacíos y una luz suave sobre el agua
 - No hay entrada ni horario fijo, así que no hace falta reservar ni hacer cola
-- Lleva tu propio café o picnic, ya que no hay puestos de venta justo en el muelle
+- Lleva tu propio café o picnic, ya que solo de vez en cuando se instalan puestos a lo largo de las orillas
 - Mejor combinar el paseo con una parada para tomar café en el Vieux Lyon que esperar encontrar cafeterías junto al río
 - Presta atención a los ciclistas: el camino es compartido y los vecinos circulan rápido
 

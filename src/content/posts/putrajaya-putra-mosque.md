@@ -47,51 +47,30 @@ place:
 tags:
   - putrajaya
   - historic site
-quickAnswer: >-
-  Putra Mosque in Putrajaya's Precinct 1 is the pink-domed landmark that sits
-  right on the edge of Putrajaya Lake, and it's open to non-Muslim visitors most
-  days from 9am to 6pm (Fridays it only opens 3–6pm for visitors, since midday
-  is prayer time). It's a very popular stop on any Putrajaya day trip, so arrive
-  as close to opening as you can to get the courtyard and lakefront views
-  without the tour-bus crush. Bring a scarf or borrow one of the provided robes,
-  since modest dress covering arms, legs and hair is required inside.
+quickAnswer: Putra Mosque in Putrajaya's Precinct 1 is the pink-domed landmark that sits right on the edge of Putrajaya Lake, and it's open to non-Muslim visitors most days from 9am to 6pm (Fridays it only opens 3–6pm for visitors, since midday is prayer time). It's a very popular stop on any Putrajaya day trip, so arrive as close to opening as you can to get the courtyard and lakefront views without the tour-bus crush. Men need to cover their shoulders and knees, and women their arms, legs and hair. Robes and headscarves are available at the entrance.
 faq:
   - q: What are Putra Mosque's visiting hours?
-    a: >-
-      9am–6pm Monday through Thursday and Saturday–Sunday. On Fridays it's open
-      to visitors only 3pm–6pm, since the morning is reserved for Friday
-      prayers.
+    a: 9am–6pm Monday through Thursday and Saturday–Sunday. On Fridays it's open to visitors only 3pm–6pm, since the morning is reserved for Friday prayers.
   - q: Do I need to dress a certain way?
-    a: >-
-      Yes. Shoulders, arms, legs and (for women) hair need to be covered. Free
-      purple robes and headscarves are provided at the entrance if you arrive
-      underdressed.
+    a: Yes. Men need to cover their shoulders and knees, and women need to cover their arms, legs and hair. Free purple robes and headscarves are provided at the entrance if you arrive underdressed.
   - q: How do I get to Putra Mosque without a car?
-    a: >-
-      Take KLIA Transit or a bus to Putrajaya Sentral, then it's a short walk or
-      a quick local ride to Precinct 1 where the mosque sits on the lakefront.
+    a: Take KLIA Transit or a bus to Putrajaya Sentral, then it's a short walk or a quick local ride to Precinct 1 where the mosque sits on the lakefront.
   - q: How long should I plan for a visit?
-    a: >-
-      Around 45 minutes to an hour for the mosque itself, plus extra time if you
-      want to walk the lakefront promenade or photograph the Putra Bridge
-      nearby.
+    a: Around 45 minutes to an hour for the mosque itself, plus extra time if you want to walk the lakefront promenade or photograph the Putra Bridge nearby.
   - q: When is it least crowded?
-    a: >-
-      It's a very popular stop on Putrajaya itineraries, so weekend middays
-      bring tour groups. Arriving right at 9am opening or in the last couple of
-      hours before 6pm closing is your best bet for a quieter visit.
+    a: It's a very popular stop on Putrajaya itineraries, so weekend middays bring tour groups. Arriving right at 9am opening or in the last couple of hours before 6pm closing is your best bet for a quieter visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-27'
 ---
 
-Rose-coloured concrete rather than pink marble, that's the first surprise about Putra Mosque's famous dome. It's cast to look like the pink granite used in Iran's great mosques, and from across Putrajaya Lake in late afternoon light it genuinely does glow. The whole structure sits on a platform jutting into the water next to the Perdana Putra administrative complex, so the dome, the lake and the pink minaret line up in almost every photo taken from the promenade.
+The first surprise about Putra Mosque's famous dome is that it's made of reinforced fibreglass finished with mosaic tiles. From across Putrajaya Lake in late afternoon light it genuinely does glow. The whole structure sits on a platform jutting into the water next to the Perdana Putra administrative complex, so the dome, the lake and the pink minaret line up in almost every photo taken from the promenade.
 
 ## What you're actually looking at
 
 The mosque was completed in 1999 as part of Putrajaya's construction as Malaysia's administrative capital, and it can hold around 15,000 worshippers at once. The main dome takes design cues from Persian and Moorish mosque architecture rather than the Malay wooden-mosque tradition you see elsewhere in the country. A 116-metre minaret stands beside it, styled after the Sheikh Omar Mosque in Baghdad, with five terraces representing the five pillars of Islam.
 
-Inside, the main prayer hall is a single vast column-free space, floored in marble and lit by chandeliers hung low enough that you can make out the detailing. Non-Muslim visitors are generally kept to a marked viewing area at the back and along the courtyard, not the front rows, which is standard practice at working mosques.
+Inside, the main prayer hall is a vast carpeted space with twelve columns supporting the main dome and chandeliers hung low enough that you can make out the detailing. Non-Muslim visitors are generally kept to a marked viewing area at the back and along the courtyard, not the front rows, which is standard practice at working mosques.
 
 ## Getting there and timing your visit
 
@@ -108,13 +87,13 @@ Because it's one of the most visited landmarks in Putrajaya, midday on weekends 
 
 Modest dress is compulsory for everyone entering, and this is enforced at the entrance rather than loosely suggested. Men need to cover shoulders and knees; women need arms, legs and hair covered.
 
-If you show up in shorts or a sleeveless top, don't worry: purple robes and headscarves are handed out free at the entrance for visitors who need them. You'll queue briefly to collect one and hand it back on the way out. Shoes come off before the prayer hall, so wear something easy to slip on and off, and expect the marble floors to be genuinely cold even at midday.
+If you show up in shorts or a sleeveless top, don't worry: purple robes and headscarves are handed out free at the entrance for visitors who need them. You'll queue briefly to collect one and hand it back on the way out. Shoes come off before the carpeted prayer hall, so wear something easy to slip on and off.
 
 ## Moving through respectfully
 
 Photography is allowed in the courtyard and designated visitor zones, but keep phones down and voices low near anyone praying. Avoid walking directly in front of people mid-prayer, and stick to the roped-off viewing paths rather than wandering toward the mihrab.
 
-There's no fixed entry fee to expect at a working mosque like this, though robe rental and any donation box will be clearly signed at the entrance; confirm current arrangements on arrival since these details can shift.
+There's no fixed entry fee, and you can borrow a robe or headscarf free at the entrance.
 
 ## Beyond the mosque itself
 

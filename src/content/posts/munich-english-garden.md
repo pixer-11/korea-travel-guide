@@ -70,12 +70,12 @@ faq:
   - q: How much time should I spend in the English Garden?
     a: Plan on half a day to walk from the Eisbach surfers to the Monopteros, the Chinese Tower and the Seehaus on the lake, with a beer garden stop. To see the quieter northern half, a bike and a full day make more sense, since the park has 78km of paths.
   - q: Can I swim in the Eisbach?
-    a: It's not a good idea. The current is strong and the channel runs into tunnels, and people have drowned there. Watch the surfers from the Prinzregentenstraße bridge instead.
+    a: No. Bathing in the park's streams is banned. The current is strong, the channel runs into tunnels, and people have drowned there. Watch the surfers from the Prinzregentenstraße bridge instead.
   - q: Can I bring my own food to the beer gardens?
     a: Yes. In traditional Bavarian beer gardens such as those at the Chinese Tower and on the lake, you can bring a picnic to the bare self-service tables. Tables with cloths or table service are for buying from the house, and drinks are bought at the counter.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Meadows Where Soldiers Once Drilled
@@ -88,11 +88,11 @@ Today the park stretches far up the Isar's west bank, and it is commonly describ
 
 ## The Standing Wave at Prinzregentenstraße
 
-Most visitors start at the Eisbach. Just beside the Haus der Kunst, where Prinzregentenstraße crosses the channel, the water rushes out from under the bridge. It forms a standing wave, and surfers in wetsuits ride it all year round. They wait their turn on both banks and drop in one at a time.
+Most visitors start at the Eisbach. Just beside the Haus der Kunst, where Prinzregentenstraße crosses the channel, the water rushes out from under the bridge. It forms a standing wave, and surfers in wetsuits wait their turn on both banks and drop in one at a time. The wave vanished in November 2025 and has been open to surfers again since May 2026, though its shape still varies.
 
-You watch from the bridge railing or the stone edge. You can see good surfing here at almost any hour of daylight.
+You watch from the bridge railing or the stone edge. When the wave is running well, you can see good surfing here at almost any hour of daylight.
 
-Don't treat the Eisbach as a swimming spot. The current is strong, the channel runs into tunnels, and people have drowned in it. Signs warn about this along the banks.
+Don't swim in the Eisbach. Bathing is banned, the current is strong, the channel runs into tunnels, and people have drowned in it. Signs warn about this along the banks.
 
 ## From the Monopteros Hill to the Chinese Tower
 
@@ -129,7 +129,7 @@ The beer gardens inside the park have their own rules:
 - **Carry some cash.** Cards are more common than they used to be, but small kiosks and older counters still prefer cash.
 - **Prices are posted at the counters.** Check the boards before you order.
 
-On the paths, cyclists move fast and paths are shared. Walk to the side, and listen for bells. Locals barbecue only in marked zones, and they take their rubbish home.
+On the paths, cyclists move fast and paths are shared. Walk to the side, and listen for bells. Barbecues and open fires aren't allowed in the park, so bring a cold picnic and take your rubbish home.
 
 ## Getting In and Getting Around
 

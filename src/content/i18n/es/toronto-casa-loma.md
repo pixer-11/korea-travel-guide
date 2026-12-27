@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-casa-loma
-srcHash: '5643fa5aac80'
+srcHash: 'b51f10cabfb0'
 title: 'Casa Loma: guía de viaje de Toronto (4.5★)'
 description: 'En lo alto de la colina que domina el barrio de The Annex, en Toronto, se alza Casa Loma, un castillo de 1914 situado en 1 Austin Terrace. Desde la estación Dupont de la Línea 1 se llega con un breve paseo y la subida por las escaleras Baldwin (Baldwin Steps). Valoración de 4.5★ (34,893 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de la colina que domina The Annex, en Toronto, se encuentra Casa Loma, un castillo de 1914 con dirección en 1 Austin Terrace. Para llegar basta con un breve paseo desde la estación Dupont de la Línea 1 y una subida por las escaleras Baldwin (Baldwin Steps). Recorrer las salas, las torres, el túnel y las caballerizas lleva entre 2 y 3 horas. Lo habitual es que haya más tranquilidad de 10am a 11am. Conviene evitar las tardes del fin de semana, de 12pm a 5pm.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Los jardines de Casa Loma abren todo el año?
     a: No. Los jardines solo abren en temporada, de modo que pueden estar cerrados aunque el castillo esté abierto. Si visitarlos es una prioridad para usted, consulte la web oficial antes de ir.
   - q: ¿Cuál es el horario de Casa Loma?
-    a: Abre todos los días de 9:30am a 5pm. El horario varía a lo largo del año y en torno a festivos y eventos, así que conviene consultar en la web oficial el correspondiente a este mes.
+    a: Abre todos los días de 9:30am a 5pm, con último acceso a las 4:30pm. El horario varía a lo largo del año y en torno a festivos y eventos, así que conviene consultar en la web oficial el correspondiente a este mes.
 ---
 
 Toronto apenas tiene colinas, y en una de ellas un financiero decidió construirse un castillo. Casa Loma ocupa la cresta que domina el barrio de The Annex, y desde sus torres se contempla toda la cuadrícula del centro descendiendo hasta el lago. Las obras se realizaron entre 1911 y 1914 por encargo de Sir Henry Pellatt, que apenas lo disfrutó una década antes de que los problemas económicos lo obligaran a marcharse.
@@ -49,7 +49,7 @@ En el piso superior se encuentran las suites de Sir Henry y Lady Pellatt. Permit
 
 Son las dos partes de las que más se habla después de la visita, y es fácil pasarlas por alto si se va con prisa.
 
-- **Las torres:** unas escaleras estrechas suben hasta la torre normanda y la torre escocesa. El último tramo es angosto y empinado, pero la recompensa es una amplia vista hacia el sur sobre la ciudad, con la CN Tower en el centro.
+- **Las torres:** unas escaleras estrechas suben hasta la torre normanda y la torre escocesa. La torre escocesa cierra antes que la casa, a las 3pm de miércoles a viernes y a la 1pm los fines de semana, así que suba primero a esa torre. El último tramo es angosto y empinado, pero la recompensa es una amplia vista hacia el sur sobre la ciudad, con la CN Tower en el centro.
 - **El túnel:** desde el sótano, un pasadizo de unos 240 metros cruza por debajo de la calle hasta las **caballerizas**. Los caballos de Pellatt tenían cuadras de caoba pulida y suelos de baldosa, un detalle que dice mucho del personaje.
 - **El cobertizo de jardinería y la cochera:** están junto a las caballerizas, así que conviene reservar tiempo para el camino de vuelta
 
@@ -67,7 +67,7 @@ Las salas son majestuosas, pero los pasillos y las escaleras de las torres no lo
 
 - **Compre con antelación:** las entradas se venden en la web oficial de Casa Loma, donde figuran los precios vigentes, y así se ahorra la cola de la taquilla.
 - **Empiece por arriba:** suba primero a las torres, mientras las escaleras están despejadas, y después vaya bajando hasta el túnel y las caballerizas.
-- **Atento al horario:** abre todos los días de 9:30am a 5pm, pero el horario varía a lo largo del año y en torno a festivos y eventos privados. En la web oficial se publica el de este mes.
+- **Atento al horario:** el horario habitual es de 9:30am a 5pm todos los días, con último acceso a las 4:30pm, pero varía a lo largo del año y en torno a festivos y eventos privados. En la web oficial se publica el de este mes.
 - **Calcule el tiempo:** dedíquele entre 2 y 3 horas. Si llega a última hora de la tarde, tendrá que ver con prisas las caballerizas, que quedan en el extremo más alejado.
 
 ## Qué más ver en los alrededores

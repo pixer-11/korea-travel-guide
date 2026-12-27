@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: langkawi-langkawi-sky-bridge
-srcHash: '3c0607d3195d'
+srcHash: '8bf586219d19'
 title: 'Puente Sky Bridge de Langkawi: Guía de viaje (4.6★)'
 description: 'El Sky Bridge de Langkawi es un puente colgante curvo de 125 metros en la cima del Gunung Mat Cincang, al que se llega en el teleférico SkyCab desde Oriental Village. 4.6★ (20.877 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Sky Bridge de Langkawi es un puente colgante curvo de 125 metros situado en la cima del Gunung Mat Cincang, al que se accede mediante el teleférico SkyCab desde Oriental Village. Abre todos los días de 9:30 a 18:00; conviene ir justo a la apertura o durante la última hora (17:00-18:00) para evitar las multitudes, ya que entre las 11:00 y las 16:00 los fines de semana se llena mucho. Conviene reservar medio día, contando las colas del teleférico.
 faq:
   - q: ¿Cómo se llega al Sky Bridge de Langkawi?
-    a: Se toma el teleférico SkyCab desde Oriental Village, en Burau Bay, en la costa noroeste de Langkawi. El trayecto consta de dos tramos y dura unos 15 minutos, seguido de una breve caminata hasta el puente.
+    a: Se toma el teleférico SkyCab desde Oriental Village, en Burau Bay, en la costa noroeste de Langkawi. El trayecto en teleférico consta de dos tramos y dura unos 15 minutos. Desde allí, puedes caminar 10 minutos por un sendero con escalones en plena selva o tomar el ascensor SkyGlide, que requiere un billete aparte.
   - q: ¿Cuál es el horario de apertura?
-    a: 'El Sky Bridge y el SkyCab funcionan todos los días de 9:30 a 18:00. No hay días con horario reducido: el horario es el mismo toda la semana.'
+    a: El Sky Bridge y el SkyCab funcionan normalmente todos los días de 9:30 a 18:00. Un par de días al mes, la apertura se retrasa hasta el mediodía por mantenimiento, y una vez al año todas las instalaciones cierran durante unas dos semanas, del 8 al 21 de julio en 2027. Consulta el calendario del operador para la fecha de tu visita.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Tanto entre semana como los fines de semana, el momento más tranquilo es entre las 17:00 y las 18:00, justo antes del cierre. Los fines de semana, la afluencia alcanza su punto máximo entre las 11:00 y las 16:00, así que conviene evitar esa franja si es posible.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Conviene reservar al menos medio día. El trayecto en teleférico y el cruce del puente en sí llevan menos de una hora, pero las colas en los momentos de mayor afluencia pueden alargar bastante la visita.
   - q: ¿La entrada del teleférico es la misma que la del puente?
-    a: 'Sí: el billete del teleférico SkyCab es lo que permite subir a la montaña e incluye el acceso al Sky Bridge; una vez arriba, no hay ninguna entrada adicional que pagar.'
+    a: No siempre. El operador ofrece la entrada al Sky Bridge como extra o en un paquete combinado con el teleférico, así que comprueba que tu billete del SkyCab incluya el acceso al puente antes de pagar. El ascensor SkyGlide, que conecta el teleférico con el puente, requiere un billete aparte que se vende en la estación superior (Top Station).
 ---
 
 ## Por qué ir
@@ -30,7 +30,7 @@ El Sky Bridge se encuentra en la cima del Gunung Mat Cincang, así que no se pue
 
 - Estación base: Oriental Village, Burau Bay
 - Trayecto: dos tramos de teleférico, unos 15 minutos en total
-- De la estación superior al puente: una breve caminata cuesta arriba por un sendero pavimentado
+- Del teleférico al puente: 10 minutos a pie por un sendero con escalones en plena selva, que puede estar resbaladizo después de la lluvia, o en el ascensor SkyGlide
 
 La mayoría de los visitantes combinan un taxi o un coche de alquiler hasta Oriental Village con el billete del teleférico, que se vende por separado del puente pero es imprescindible para llegar hasta él.
 
@@ -44,7 +44,7 @@ En un día despejado se puede ver hasta las islas tailandesas de Tarutao. Si hay
 
 ## Cuándo ir
 
-El puente y el teleférico funcionan todos los días de 9:30 a 18:00. Los fines de semana la afluencia aumenta de forma constante y alcanza su punto máximo entre las 11:00 y las 16:00, momento en que las colas para el teleférico pueden extenderse bastante más allá de la plataforma.
+El puente y el teleférico funcionan normalmente todos los días de 9:30 a 18:00, pero los días de mantenimiento abren al mediodía, así que consulta el calendario del operador antes de salir. Los fines de semana la afluencia aumenta de forma constante y alcanza su punto máximo entre las 11:00 y las 16:00, momento en que las colas para el teleférico pueden extenderse bastante más allá de la plataforma.
 
 Conviene llegar justo a las 9:30 si se quiere tener la cabina y el puente casi para uno mismo. La franja más tranquila, tanto entre semana como el fin de semana, es de 17:00 a 18:00, justo antes del cierre; además, la luz es más suave a esa hora, ideal para fotografiar el mar.
 

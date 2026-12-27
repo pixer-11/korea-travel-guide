@@ -59,12 +59,12 @@ faq:
   - q: Is there an entry fee?
     a: No formal ticket is required for general entry; a small donation at the shrine is customary but not mandatory.
   - q: How long should I spend there?
-    a: Plan for 45 minutes to an hour to see the main sanctum and walk the courtyard's smaller shrines, plus travel time from Udaipur.
+    a: Plan for 45–90 minutes to see the main sanctum and the courtyard's smaller shrines, plus travel time from Udaipur.
   - q: Can I visit nearby sites on the same trip?
     a: Yes, Nagda's ruined temples and the Sas-Bahu temples are close by and commonly combined with an Eklingji visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Eklingji Temple matters
@@ -95,7 +95,7 @@ Set aside 45 minutes to an hour to walk the courtyard's smaller shrines after th
 
 Arrive for the 5–9am window if you can manage an early start. The light is soft, the courtyard is cooler, and the morning aarti tends to be less rushed than the evening one. The 5–7:30pm slot is the other main option, and it's when the temple feels most alive, timed to coincide with sunset.
 
-Avoid trying to visit during the 1–5pm gap. The temple is simply closed, and there's nowhere shaded nearby to wait it out comfortably. Mondays can draw a slightly larger crowd given the temple's royal association, so if you want a calmer visit, aim for a weekday morning instead.
+Avoid trying to visit during the 1–5pm gap. The temple is simply closed, and there's nowhere shaded nearby to wait it out comfortably. Mondays can draw a slightly larger crowd given the temple's royal association, so if you want a calmer visit, aim for a morning from Tuesday to Friday.
 
 ## How to visit like a local
 
@@ -103,6 +103,6 @@ Dress the way you would for any working Hindu temple: shoulders and knees covere
 
 Leather items (belts, wallets, bags) are typically not allowed inside, so leave them in your vehicle rather than at the gate. There's no formal ticket booth for tourists; entry is free, though a small donation at the shrine is customary and appreciated rather than expected.
 
-Photography rules are strict around the inner sanctum, and phones are often required to be left with security or in your vehicle. This is a well-known pilgrimage site, not an undiscovered spot, so the aarti times do draw genuine devotees, stand toward the back of the courtyard rather than pushing forward, and follow the lead of people around you rather than photographing the ceremony itself.
+Photography rules are strict around the inner sanctum. Mobile phones are banned anywhere on the temple premises, even when switched off. This is a well-known pilgrimage site, so aarti draws plenty of devotees. Stand toward the back of the courtyard rather than pushing forward, and follow the lead of people around you rather than photographing the ceremony itself.
 
-If you only have one visit in you, make it the evening aarti, the transition from daylight to lamp-lit dark inside the black marble sanctum is the single most memorable stretch of time you'll spend here.
+If you only have one visit in you, make it the evening aarti. The transition from daylight to lamp-lit darkness inside the black marble sanctum is the single most memorable stretch of time you'll spend here.

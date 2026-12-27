@@ -1,6 +1,6 @@
 ---
 title: "The Peak Tower: Central Travel Guide (4.4★)"
-description: The Peak Tower sits at the top of Victoria Peak, above Central on Hong Kong Island, and holds the upper Peak Tram terminus, shops, Madame Tussauds and the Sky Terrace 428 viewing deck. 4.4★ (32,077 reviews). What visitors say, hours, and tips.
+description: The Peak Tower sits just below the summit of Victoria Peak, above Central on Hong Kong Island, and holds the upper Peak Tram terminus, shops, Madame Tussauds and the Sky Terrace 428 viewing deck. 4.4★ (32,077 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Central"
 category: "attraction"
@@ -40,10 +40,10 @@ place:
 tags:
   - "central"
   - "night view"
-quickAnswer: The Peak Tower sits at the top of Victoria Peak, above Central on Hong Kong Island, and holds the upper Peak Tram terminus, shops, Madame Tussauds and the Sky Terrace 428 viewing deck. The building is open 7am–11pm. Come early in the morning or on a weekday to skip the long tram queues, and walk Lugard Road if you want the harbour view without paying for the terrace.
+quickAnswer: The Peak Tower sits just below the summit of Victoria Peak, above Central on Hong Kong Island, and holds the upper Peak Tram terminus, shops, Madame Tussauds and the Sky Terrace 428 viewing deck. The building is open 7am–11pm. Come early in the morning or on a weekday to skip the long tram queues, and walk Lugard Road if you want the harbour view without paying for the terrace.
 faq:
   - q: How do I get to The Peak Tower from Central?
-    a: Take the MTR to Central station, leave by Exit J2 and walk 10–15 minutes uphill through Chater Garden to the Peak Tram lower terminus on Garden Road. Bus 15 from Exchange Square also stops directly under the tower.
+    a: Take the MTR to Central station, leave by Exit J2 and walk 10–15 minutes uphill through Chater Garden to the Peak Tram lower terminus on Garden Road. Bus 15 from Exchange Square stops inside Peak Galleria, across the plaza from the tower.
   - q: What are The Peak Tower's opening hours?
     a: The building is listed as open 7am–11pm every day. Sky Terrace 428, Madame Tussauds and the restaurants may keep their own hours, so check the official site before you go.
   - q: When is the best time to visit to avoid queues?
@@ -54,6 +54,7 @@ faq:
     a: Allow about half a day for the tram ride, the terrace and a meal. Add an hour if you want to walk the 3.5 km Lugard Road and Harlech Road loop.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 ## A wok on the ridge
 
@@ -67,7 +68,7 @@ Getting there is part of the visit. Most people take the Peak Tram from the lowe
 
 The tram climbs steeply, and the buildings outside the windows appear to lean as it goes. Sit on the right-hand side going up for the harbour view. Your other options:
 
-- **Bus 15** from Central (Exchange Square) winds up the hairpins on Peak Road and stops right under the tower.
+- **Bus 15** from Exchange Square in Central winds up the hairpins on Peak Road and stops inside Peak Galleria, across the plaza from the tower.
 - **Taxi** from anywhere in Central drops you at the Peak's main entrance.
 - **On foot**, the Old Peak Road path from Mid-Levels is a steep, sweaty hour through the trees.
 

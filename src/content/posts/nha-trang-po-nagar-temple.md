@@ -24,11 +24,10 @@ gallery:
 place:
   id: ChIJUfK4YYxncDERfB2v8ZdvXxE
   name: Po Nagar Temple
-  address: '61 Hai Tháng Tư, Bắc Nha Trang, Khánh Hòa 650000, Vietnam'
+  address: 61 Hai Tháng Tư, Bắc Nha Trang, Khánh Hòa 650000, Vietnam
   rating: 4.5
   userRatingsTotal: 32437
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1251841919817817468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1251841919817817468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 12.265366499999999
   lng: 109.1953678
@@ -46,13 +45,14 @@ place:
       - 11
     venueId: ven_45785876645a3876324266524544636e785959344b66554a496843
   openingHours:
-    - 'Monday: 6:00 AM – 6:00 PM'
-    - 'Tuesday: 6:00 AM – 6:00 PM'
-    - 'Wednesday: 6:00 AM – 6:00 PM'
-    - 'Thursday: 6:00 AM – 6:00 PM'
-    - 'Friday: 6:00 AM – 6:00 PM'
-    - 'Saturday: 6:00 AM – 6:00 PM'
-    - 'Sunday: 6:00 AM – 6:00 PM'
+    - 'Monday: 6:00 AM – 5:30 PM'
+    - 'Tuesday: 6:00 AM – 5:30 PM'
+    - 'Wednesday: 6:00 AM – 5:30 PM'
+    - 'Thursday: 6:00 AM – 5:30 PM'
+    - 'Friday: 6:00 AM – 5:30 PM'
+    - 'Saturday: 6:00 AM – 5:30 PM'
+    - 'Sunday: 6:00 AM – 5:30 PM'
+  hoursSource: https://dulichso.khanhhoa.gov.vn/article/thap-ba-po-nagar-77f
 tags:
   - nha trang
   - top attraction
@@ -72,12 +72,12 @@ faq:
   - q: Is there an entrance fee?
     a: Yes, a modest ticket fee is charged at the gate. Bring small Vietnamese dong notes, as prices can change and are best confirmed on arrival.
   - q: What's the best time of day or year to visit?
-    a: Early morning or late afternoon avoids both the heat and tour-bus crowds; the dry season (roughly January–August) offers the most reliable weather.
+    a: Early morning or late afternoon avoids both the heat and tour-bus crowds. The temple is open daily from 6am to 5:30pm. The dry season, roughly January to August, offers the most reliable weather.
   - q: What should I wear or know before visiting?
     a: Po Nagar is an active place of worship for Cham and Vietnamese visitors, so dress modestly (shoulders and knees covered) and keep noise respectful near the main tower where incense and offerings take place.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Po Nagar matters
@@ -88,21 +88,21 @@ Construction spanned several centuries, from around the 8th century through the 
 
 ## Getting there
 
-Po Nagar sits at 61 Hai Tháng Tư, in the Bắc Nha Trang (North Nha Trang) area, on the north bank of the Cai River, just before the Xom Bong Bridge. From the main tourist strip along Tran Phu or the beachfront hotels, it's roughly a 10–15 minute taxi or Grab ride, or about a 20–25 minute walk if you don't mind the heat.
+Po Nagar sits at 61 Hai Tháng Tư, in the Bắc Nha Trang (North Nha Trang) area, on the north bank of the Cai River, just across Xom Bong Bridge from the city centre. From the main tourist strip along Tran Phu or the beachfront hotels, it's roughly a 10–15 minute taxi or Grab ride, or about a 20–25 minute walk if you don't mind the heat.
 
 Many visitors combine the trip with a rented bicycle or motorbike, since the temple is easy to reach by crossing Xom Bong Bridge from the city center and turning right along the riverbank. There's no train or metro system in Nha Trang, so taxis, ride-hailing apps, or short xe om (motorbike taxi) rides are the standard options. Parking for motorbikes is available near the entrance for a small fee.
 
 ## What to see and do
 
-Budget 45 minutes to an hour for a straightforward visit, or up to 90 minutes if you linger over the small on-site museum and exhibition rooms, which display Cham artifacts, photographs, and information panels on the kingdom's history and the towers' restoration. Climb the stone staircase up the hill to reach the main tower cluster, the elevation gives decent views back over the river and the fishing boats docked along the Cai.
+Budget 45 minutes to an hour for a straightforward visit, or up to 90 minutes if you linger over the small on-site museum and exhibition rooms, which display Cham artifacts, photographs, and information panels on the kingdom's history and the towers' restoration. Climb the stone staircase up the hill to reach the main tower cluster. From there you get decent views back over the river and the fishing boats docked along the Cai.
 
-Inside the main kalan, look for the black stone statue of the goddess seated with ten arms, along with carved lingas and sandstone reliefs on the exterior walls depicting dancers and mythological scenes. The other three towers are smaller but worth a look for their brickwork and carved doorways, which show Cham building techniques that used no visible mortar. Traditional Cham dance performances are sometimes staged in a hall near the entrance a few times a day, worth checking the schedule board when you arrive, since timings vary.
+Inside the main kalan, look for the black stone statue of the seated goddess with ten arms. Outside, look for carved lingas and sandstone reliefs depicting dancers and mythological scenes. The other three towers are smaller but worth a look for their brickwork and carved doorways, which show Cham building techniques that used no visible mortar. Traditional Cham dance performances are sometimes staged in a hall near the entrance a few times a day, worth checking the schedule board when you arrive, since timings vary.
 
 ## When to go
 
-Early morning (before 9am) or late afternoon (after 4pm) are the best windows, both for softer light on the sandstone carvings and to dodge the midday heat and tour-bus crowds, since Po Nagar is a fixture on most city sightseeing itineraries. The dry season, roughly January through August, brings the most reliable weather; September through December sees more rain and occasional storms.
+Early morning from 6am to 9am or late afternoon around 4pm are the best windows, both for softer light on the sandstone carvings and to dodge the midday heat and tour-bus crowds, since Po Nagar is a fixture on most city sightseeing itineraries. The temple closes at 5:30pm. The dry season, roughly January through August, brings the most reliable weather; September through December sees more rain and occasional storms.
 
-Because it's an active religious site, avoid overly casual dress, shoulders and knees covered is respectful, and simple cover-ups are sometimes available to borrow at the entrance if needed.
+Because it's an active religious site, dress modestly and keep your shoulders and knees covered. Simple cover-ups are sometimes available to borrow at the entrance if needed.
 
 ## Nearby and practical tips
 

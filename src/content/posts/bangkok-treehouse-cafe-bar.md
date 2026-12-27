@@ -66,39 +66,20 @@ place:
 tags:
   - bangkok
   - trendy cafe
-quickAnswer: >-
-  Treehouse Cafe & Bar is a jungle-themed café tucked down Sukhumvit Soi 31 in
-  Watthana, best visited on a weekday afternoon to snag a table among the vines
-  and fairy lights before the evening crowd arrives. It's a 10–15 minute walk
-  (or short taxi ride) from Phrom Phong BTS, and with a 4.9 rating from over
-  2,600 reviews, it's worth booking ahead or arriving early on weekends. Budget
-  1–1.5 hours for coffee and photos, longer if you stay for dinner and drinks.
+quickAnswer: Treehouse Cafe & Bar is a jungle-themed café tucked down Sukhumvit Soi 31 in Watthana, best visited on a weekday afternoon to snag a table among the vines and fairy lights before the evening crowd arrives. It's a 10–15 minute walk (or short taxi ride) from Phrom Phong BTS, and with a 4.8 rating from over 2,600 reviews, it's worth booking ahead or arriving early on weekends. Budget 1–1.5 hours for coffee and photos, longer if you stay for dinner and drinks.
 faq:
   - q: How do I get to Treehouse Cafe & Bar without a car?
-    a: >-
-      Take the BTS Sukhumvit Line to Phrom Phong station, then walk about 10–15
-      minutes north into Sukhumvit Soi 31, or grab a short taxi/Grab ride
-      directly to 20 Sukhumvit 31.
+    a: Take the BTS Sukhumvit Line to Phrom Phong station, then walk about 10–15 minutes north into Sukhumvit Soi 31, or grab a short taxi/Grab ride directly to 20 Sukhumvit 31.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Weekday afternoons, roughly 2–5pm, tend to be quieter. Weekend evenings
-      draw the biggest crowds given its high review volume and photogenic setup.
+    a: Weekday afternoons, roughly 2–5pm, tend to be quieter. Weekend evenings draw the biggest crowds given its high review volume and photogenic setup.
   - q: Is it more of a café or a bar?
-    a: >-
-      Both — it operates as a coffee and dessert spot by day and shifts into a
-      cocktail bar atmosphere in the evening, with a food menu spanning Thai and
-      Western dishes.
+    a: Both — it operates as a coffee and dessert spot by day and shifts into a cocktail bar atmosphere in the evening, with a food menu spanning Thai and Western dishes.
   - q: How long should I plan to stay?
-    a: >-
-      Budget at least 1–1.5 hours for coffee, photos, and browsing the space;
-      longer if you're staying for a full dinner or drinks.
+    a: Budget at least 1–1.5 hours for coffee, photos, and browsing the space; longer if you're staying for a full dinner or drinks.
   - q: Do I need a reservation?
-    a: >-
-      It's not always required, but given the venue's popularity (4.9 stars,
-      2,600+ reviews), booking ahead or arriving early is recommended for
-      weekend evenings.
+    a: It's not always required, but given the venue's popularity (4.8 stars, 2,600+ reviews), booking ahead or arriving early is recommended for weekend evenings.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -107,7 +88,7 @@ Bangkok has no shortage of concept cafés, but Treehouse Cafe & Bar has earned a
 
 ## Getting there
 
-The address is 20 Sukhumvit 31, in Khwaeng Khlong Tan Nuea, Watthana district, one of Bangkok's most walkable, expat-friendly pockets, sandwiched between the Sukhumvit and Ploenchit corridors. The easiest approach is via **Phrom Phong BTS station** (Sukhumvit Line), from which it's roughly a 10–15 minute walk north into the Soi 31 network of smaller lanes. If you'd rather skip the walk in Bangkok's heat, a metered taxi or Grab from the station takes just a few minutes.
+The café also goes by the name Treehouse Social Club, so you may find it listed under either. The address is 20 Sukhumvit 31, in Khwaeng Khlong Tan Nuea, Watthana district, one of Bangkok's most walkable, expat-friendly pockets, sandwiched between the Sukhumvit and Ploenchit corridors. The easiest approach is via **Phrom Phong BTS station** (Sukhumvit Line), from which it's roughly a 10–15 minute walk north into the Soi 31 network of smaller lanes. If you'd rather skip the walk in Bangkok's heat, a metered taxi or Grab from the station takes just a few minutes.
 
 The interchange of Asok BTS and Sukhumvit MRT (Blue Line) is about as close, so use whichever line suits you. Given the soi (side-street) address, expect to duck off the main road into a quieter, tree-lined residential lane. This is typical of Bangkok's best-hidden cafés and part of the charm.
 
@@ -127,4 +108,4 @@ Given the sky-high review count, arriving without a reservation on a Friday or S
 
 Sukhumvit Soi 31 and the surrounding Soi 33 and Soi 39 lanes are dotted with quiet residential streets, boutique restaurants, and other café hideaways, making this a good area to wander before or after your visit rather than rushing in and out. Phrom Phong itself sits near EmQuartier and Emporium malls, useful if you want air-conditioned shopping or a food court fallback nearby.
 
-Wear breathable clothing, much of the seating is semi-outdoor and Bangkok's humidity is constant regardless of season, and bring a portable charger if you're planning an extended photo session, since natural light fades fast under the canopy after dusk. Budget at least an hour, longer if you're staying for a full meal or cocktails.
+Wear breathable clothing, as much of the seating is semi-outdoor and Bangkok is humid year-round. Bring a portable charger if you're planning an extended photo session, since natural light fades fast under the canopy after dusk. Budget at least an hour, longer if you're staying for a full meal or cocktails.

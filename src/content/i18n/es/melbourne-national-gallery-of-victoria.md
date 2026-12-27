@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: melbourne-national-gallery-of-victoria
-srcHash: 'a472ac54572e'
+srcHash: '3731d0be6b51'
 title: 'Galería Nacional de Victoria (National Gallery of Victoria): guía de viaje de Melbourne (4.7★)'
 description: La Galería Nacional de Victoria se encuentra en St Kilda Road, en el barrio de Southbank (Melbourne). Desde la estación de Flinders Street se llega en unos 10 minutos a pie hacia el sur, cruzando el puente Princes. Tiene una valoración de 4.7★ con 26,244 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: La Galería Nacional de Victoria (National Gallery of Victoria) se encuentra en St Kilda Road, en el barrio de Southbank (Melbourne). Desde la estación de Flinders Street se llega en unos 10 minutos a pie hacia el sur, cruzando el puente Princes (Princes Bridge). Abre todos los días de 10am a 5pm. Entre semana hay poca gente durante todo el horario de apertura, así que conviene ir esos días. Los fines de semana, en cambio, la afluencia crece desde el mediodía hasta el cierre, por lo que es mejor no llegar más tarde de esa hora.
+quickAnswer: La Galería Nacional de Victoria (National Gallery of Victoria) se encuentra en St Kilda Road, en el barrio de Southbank (Melbourne). Desde la estación de Flinders Street se llega en unos 10 minutos a pie hacia el sur, cruzando el puente Princes (Princes Bridge). Abre de 10am a 5pm todos los días excepto el día de Navidad. Entre semana hay poca gente durante todo el horario de apertura, así que conviene ir esos días. Los fines de semana, en cambio, la afluencia crece desde el mediodía hasta el cierre, por lo que es mejor no llegar más tarde de esa hora.
 faq:
   - q: ¿Cuándo hay menos gente en la Galería Nacional de Victoria?
     a: Entre semana, cuando la galería permanece tranquila durante todo el horario de apertura, de 10am a 5pm. Los sábados y domingos la mayor afluencia se da de 12pm a 5pm. Si solo puede ir en fin de semana, llegue a las 10am, justo cuando abren las puertas.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10am a 5pm. Antes de ir, consulte la web oficial de la NGV, ya que el horario de las exposiciones puede cambiar y en algunos días festivos la galería cierra.
+    a: Abre de 10am a 5pm todos los días excepto el día de Navidad. Antes de ir, consulte la web oficial de la NGV, ya que el horario de las exposiciones puede cambiar y en algunos días festivos la galería cierra.
   - q: ¿Cómo se llega a NGV International desde la estación de Flinders Street?
     a: 'Cruce el puente Princes en dirección sur y siga por St Kilda Road. Tras dejar atrás la aguja del Arts Centre llegará a la galería. El trayecto dura unos 10 minutos. Otra opción es el tranvía: por St Kilda Road circulan muchas líneas que paran cerca.'
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -50,7 +50,7 @@ Esta es una de las galerías más visitadas del país, y los fines de semana se 
 La solución es sencilla. Entre semana la galería está tranquila durante toda la jornada, desde que abre a las 10am hasta las 5pm. Si solo puede ir en fin de semana, llegue a las 10am, justo a la apertura, visite primero la exposición principal y deje la colección permanente para después.
 
 - Reserve con antelación si va en fin de semana y, cuando compre por internet la entrada a una exposición, elija una franja horaria.
-- Es posible que deba dejar las bolsas grandes y las mochilas en el guardarropa. Si va ligero de equipaje, entrará antes.
+- En NGV International debe dejar las mochilas, las bolsas grandes y los paraguas en el guardarropa. Si va ligero de equipaje, entrará antes.
 - En la colección permanente suele estar permitido hacer fotos sin flash. En las exposiciones de pago, en cambio, a menudo está prohibido, así que fíjese en los carteles de cada entrada.
 - En las taquillas, la tienda y las cafeterías se acepta con normalidad el pago con tarjeta o con el móvil.
 
@@ -58,7 +58,7 @@ La solución es sencilla. Entre semana la galería está tranquila durante toda 
 
 Reserve media jornada. A buen ritmo, la colección permanente, que es gratuita, se recorre en dos o tres horas, y una gran exposición añade una o dos más. La última entrada es antes del cierre de las 5pm, de modo que si llega a las 3pm tendrá que ir con prisas.
 
-La entrada a la colección permanente es gratuita. Los precios de las exposiciones figuran en la web oficial de la NGV y en las taquillas. Si quiere dedicar el día entero al arte, sume la visita a NGV Australia, en Federation Square, que también abre de 10am a 5pm.
+La entrada a la colección permanente es gratuita. Los precios de las exposiciones figuran en la web oficial de la NGV y en las taquillas. Si quiere dedicar el día entero al arte, sume la visita a NGV Australia, en Federation Square, que tiene el mismo horario.
 
 ## Después de la galería, por St Kilda Road
 

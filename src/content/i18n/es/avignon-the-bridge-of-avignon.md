@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: avignon-the-bridge-of-avignon
-srcHash: '88c5c6dfea94'
+srcHash: 'ea33c8e312f8'
 title: 'El Puente de Aviñón: guía de viaje (4.3★)'
 description: 'El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano, justo a los pies del Palacio de los Papas, y hoy solo conserva cuatro de sus arcos originales. 4.3★ (21,499 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano, justo a los pies del Palacio de los Papas (Palais des Papes), y hoy solo conserva cuatro de sus arcos originales. Abre todos los días de 9:00 a 19:00. Para visitarlo con más calma, lo ideal es ir entre semana de 9:00 a 11:00, antes de que lleguen los grupos organizados. Calcule entre 30 y 45 minutos y, si también piensa ver el Palacio de los Papas, compre la entrada combinada.
+quickAnswer: El Puente de Aviñón (Pont Saint-Bénézet) se alza sobre el Ródano, justo a los pies del Palacio de los Papas (Palais des Papes), y hoy solo conserva cuatro de sus arcos originales. Abre todos los días con un horario que varía según la temporada. Para visitarlo con más calma, lo ideal es ir entre semana, desde la apertura hasta las 11:00, antes de que lleguen los grupos organizados. Calcule entre 30 y 45 minutos y, si también piensa ver el Palacio de los Papas, compre la entrada combinada.
 faq:
   - q: ¿Cuánto tiempo se necesita para visitar el Puente de Aviñón?
     a: La mayoría de los visitantes dedica entre 30 y 45 minutos, audioguía incluida. Si desea disfrutar con calma de las vistas del río o recorrer las murallas cercanas, calcule algo más de tiempo.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, la franja más tranquila es de 9:00 a 11:00; los fines de semana, procure ir de 9:00 a 12:00. Evite los fines de semana por la tarde, de 14:00 a 19:00, cuando hay más afluencia.
+    a: Entre semana, la franja más tranquila va desde la apertura hasta las 11:00. Los fines de semana, procure ir entre la apertura y las 12:00. El puente abre a las 9:00 o a las 10:00 según la temporada. Evite los fines de semana por la tarde, desde las 14:00 hasta el cierre, cuando hay más afluencia.
   - q: ¿Se puede cruzar el puente de un lado a otro?
     a: No. De los 22 arcos originales solo quedan cuatro, y el puente se interrumpe a mitad del Ródano. Por tanto, no es posible llegar a pie a Villeneuve-lès-Avignon a través de él.
   - q: ¿Merece la pena combinar la visita con el Palacio de los Papas?
@@ -34,7 +34,7 @@ Sobre uno de los arcos que se conservan se encuentra una pequeña capilla de dos
 
 Ya no es posible cruzar a la otra orilla. El recorrido consiste en avanzar sobre los arcos supervivientes, contemplar el Ródano que corre por debajo y volver la vista hacia la ciudad amurallada y el Palacio de los Papas. Esa panorámica de ambos es precisamente lo que atrae a los visitantes.
 
-La audioguía explica la construcción del puente, sus derrumbes y reconstrucciones, y su curiosa segunda vida como canción popular. Merece la pena utilizarla, porque en el lugar no hay ninguna otra explicación de lo que se está viendo.
+La audioguía explica la construcción del puente, sus derrumbes y reconstrucciones, y su curiosa segunda vida como canción popular. Merece la pena utilizarla. Además, las pantallas multimedia muestran reconstrucciones en 3D del puente en distintas épocas.
 
 Reserve entre 30 y 45 minutos. La visita es breve, pero conviene no ir con prisas: la luz sobre el agua y la perspectiva del Palacio de los Papas bien valen unos minutos más.
 
@@ -42,10 +42,10 @@ Reserve entre 30 y 45 minutos. La visita es breve, pero conviene no ir con prisa
 
 Es uno de los lugares más visitados de Aviñón, y se nota, sobre todo los fines de semana por la tarde.
 
-- Las horas más tranquilas son entre semana, de 9:00 a 11:00
-- Los fines de semana, la franja más tranquila va de 9:00 a 12:00
-- Evite los fines de semana de 14:00 a 19:00, cuando se concentra más gente
-- El puente abre todos los días del año, de 9:00 a 19:00
+- Las horas más tranquilas son entre semana, desde la apertura hasta las 11:00
+- Los fines de semana hay menos gente desde la apertura hasta las 12:00
+- Evite los fines de semana desde las 14:00 hasta el cierre, cuando se concentra más gente
+- El puente abre todos los días, de 9:00 a 19:00 de marzo a octubre y de 10:00 a 17:00 o 18:00 en invierno
 
 La forma más sencilla de disfrutar de las vistas casi en solitario es llegar justo a la hora de apertura un día laborable, antes de que aparezcan los grupos en autocar que visitan el vecino Palacio de los Papas.
 
@@ -53,7 +53,7 @@ La forma más sencilla de disfrutar de las vistas casi en solitario es llegar ju
 
 El puente se encuentra en el Boulevard du Rhône, al pie de las murallas, a un agradable paseo de 10-15 minutos del centro y del Palacio de los Papas. No dispone de aparcamiento propio. Las opciones habituales son el Parking des Italiens y el Parking de l'Île Piot, situados al otro lado del río; desde Île Piot sale además un autobús lanzadera hacia el centro.
 
-Las taquillas están en la entrada, en el lado de la ciudad. Si va a visitar también el Palacio de los Papas, que queda a pocos minutos, la entrada combinada suele salir más a cuenta. Los precios y las ofertas combinadas varían de un año a otro, así que consulte antes la web oficial de turismo de Aviñón o la del Palacio de los Papas.
+Las taquillas están en la entrada, en el lado de la ciudad. La venta de entradas en taquilla termina 30 minutos antes del cierre del puente. Si va a visitar también el Palacio de los Papas, que queda a pocos minutos, la entrada combinada suele salir más a cuenta. Los precios y las ofertas combinadas varían de un año a otro, así que consulte antes la web oficial de turismo de Aviñón o la del Palacio de los Papas.
 
 ## Cómo entender las ruinas
 

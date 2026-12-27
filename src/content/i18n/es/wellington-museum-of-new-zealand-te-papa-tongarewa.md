@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: wellington-museum-of-new-zealand-te-papa-tongarewa
-srcHash: 'dc329088780d'
+srcHash: '04e37614934b'
 title: 'Museo de Nueva Zelanda Te Papa Tongarewa: guía de viaje de Wellington'
 description: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se encuentra el Museo de Nueva Zelanda Te Papa Tongarewa, a unos 15 minutos a pie y sin cuestas desde la estación de ferrocarril. Con una valoración de 4.7★ (26,440 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se alza el Museo de Nueva Zelanda Te Papa Tongarewa. Desde la estación de ferrocarril de Wellington (Wellington Railway Station) se llega en unos 15 minutos a pie por terreno llano. Abre de 10am–6pm. Reserve entre tres y cuatro horas para ver el calamar colosal, el marae Rongomaraeroa y las galerías de Toi Art, y consulte en la web oficial el horario de este mes y las posibles tarifas.
+quickAnswer: En pleno paseo marítimo de Wellington, en el 55 de Cable Street (Te Aro), se alza el Museo de Nueva Zelanda Te Papa Tongarewa. Desde la estación de ferrocarril de Wellington (Wellington Railway Station) se llega en unos 15 minutos a pie por terreno llano. Abre todos los días de 10am a 6pm, excepto el día de Navidad. Reserve entre tres y cuatro horas para ver el calamar colosal, el marae Rongomaraeroa y las galerías de Toi Art. Los visitantes internacionales de 16 años o más necesitan una entrada, que pueden adquirir por internet o en el museo.
 faq:
   - q: ¿Cuánto tiempo hace falta para visitar Te Papa?
     a: Con tres o cuatro horas se recorren Te Taiao Nature, el marae Rongomaraeroa y Toi Art. Si solo dispone de dos horas, céntrese en el calamar colosal y en el marae.
   - q: ¿Cómo se llega a Te Papa desde la estación de ferrocarril de Wellington?
     a: 'Basta con caminar hacia el sur por el paseo marítimo, dejando atrás Queens Wharf, hasta el 55 de Cable Street: son unos 15 minutos por terreno llano. Los autobuses que circulan por Courtenay Place paran a una manzana.'
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 10am–6pm. Como el horario varía en festivos y durante eventos, conviene consultar la web oficial de Te Papa antes de ir.
+    a: Abre todos los días de 10am a 6pm, excepto el día de Navidad.
   - q: ¿Hay que tener algo en cuenta al visitar el marae?
-    a: Sí. Antes de entrar en la casa de reuniones tallada hay que descalzarse; dentro se habla en voz baja y deben respetarse las indicaciones sobre fotografía. Los anfitriones de sala pueden explicarle el protocolo.
+    a: Sí. En Rongomaraeroa puede entrar con el calzado puesto, pero hable en voz baja y respete las indicaciones sobre fotografía. Los anfitriones de sala pueden explicarle el protocolo.
   - q: ¿Qué hay cerca de Te Papa?
     a: Tanto la playa de Oriental Bay como Cuba Street quedan a unos 10 minutos a pie. El Museo de Wellington está en Queens Wharf, y el funicular sale de Lambton Quay.
 ---
@@ -37,11 +37,11 @@ Para verlo todo sin prisas hacen falta entre tres y cuatro horas. Si solo tiene 
 
 ## Cómo recorrer el marae y las galerías
 
-Para Te Papa, el marae no es una pieza de exposición, sino un espacio vivo. Antes de entrar en la casa de reuniones hay que quitarse el calzado, y en su interior los visitantes hablan en voz baja. En las zonas donde así lo indiquen los carteles, pida permiso antes de fotografiar los taonga (objetos considerados tesoros). El personal identificado con tarjeta, al que se conoce como anfitriones, le explicará el protocolo si lo solicita.
+Para Te Papa, el marae no es una pieza de exposición, sino un espacio vivo. No hace falta descalzarse para visitarlo y, en su interior, los visitantes hablan en voz baja. En las zonas donde así lo indiquen los carteles, pida permiso antes de fotografiar los taonga (objetos considerados tesoros). El personal identificado con tarjeta, al que se conoce como anfitriones, le explicará el protocolo si lo solicita.
 
-Desde el mostrador de información de la planta baja parten cada día visitas guiadas y actividades para familias. Apuntarse allí es la forma más rápida de comprender las colecciones maoríes. En la tienda y en las cafeterías se paga habitualmente con tarjeta sin contacto. En Nueva Zelanda no se acostumbra a dejar propina. Si puede, llegue a la apertura de las 10am: dispondrá de una hora aproximadamente antes de que los grupos escolares llenen las galerías de naturaleza.
+Apúntese a las visitas guiadas diarias en la taquilla del nivel 2. Las actividades para familias parten del mostrador de información de la planta baja. Hacer una visita guiada es la forma más rápida de comprender las colecciones maoríes. En la tienda y en las cafeterías se paga habitualmente con tarjeta sin contacto. En Nueva Zelanda no se acostumbra a dejar propina. Si puede, llegue a la apertura de las 10am: dispondrá de una hora aproximadamente antes de que los grupos escolares llenen las galerías de naturaleza.
 
-El museo abre todos los días de 10am–6pm. Como el horario cambia en festivos y con motivo de eventos especiales, consulte la web oficial de Te Papa antes de ir. En esa misma página figuran las tarifas de entrada y las exposiciones de pago.
+El museo abre todos los días de 10am a 6pm, excepto el día de Navidad. Los visitantes internacionales de 16 años o más necesitan una entrada, que pueden adquirir por internet o en el museo.
 
 ## Cómo llegar y qué hay en los alrededores
 
