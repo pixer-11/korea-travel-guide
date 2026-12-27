@@ -1,0 +1,3278 @@
+{
+ "abu-dhabi-3fils-abu-dhabi": {
+  "at": "2026-12-27",
+  "query": "3Fils Abu Dhabi",
+  "results": [
+   {
+    "id": "ChIJmaqWlo5lXj4RVQtyY29ooNA",
+    "name": "3Fils - Abu Dhabi",
+    "address": "Al Bateen - W35 - Abu Dhabi - United Arab Emirates",
+    "rating": 4.8,
+    "userRatingsTotal": 2044,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15033130383781792597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 24.452331299999997,
+    "lng": 54.336073,
+    "openingHours": [
+     "Monday: 12:00 PM – 12:00 AM",
+     "Tuesday: 12:00 PM – 12:00 AM",
+     "Wednesday: 12:00 PM – 12:00 AM",
+     "Thursday: 12:00 PM – 12:00 AM",
+     "Friday: 12:00 PM – 12:00 AM",
+     "Saturday: 12:00 PM – 12:00 AM",
+     "Sunday: 12:00 PM – 12:00 AM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+971 56 591 1772",
+    "website": "https://3fils.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "abu-dhabi-isabel-mayfair": {
+  "at": "2026-12-27",
+  "query": "Isabel Mayfair Abu Dhabi",
+  "results": [
+   {
+    "id": "ChIJJw1OrDhnXj4RfVz3PUlM1b0",
+    "name": "Isabel Mayfair",
+    "address": "The Galleria - 107 Hamouda Bin Ali Al Dhaheri St - Al Maryah Island - MI10 - Abu Dhabi - United Arab Emirates",
+    "rating": 4.7,
+    "userRatingsTotal": 180,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13678923320663694461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 24.5020948,
+    "lng": 54.3882371,
+    "openingHours": [
+     "Monday: 12:00 PM – 12:00 AM",
+     "Tuesday: 12:00 PM – 12:00 AM",
+     "Wednesday: 12:00 PM – 12:00 AM",
+     "Thursday: 12:00 PM – 12:00 AM",
+     "Friday: 12:00 PM – 2:00 AM",
+     "Saturday: 12:00 PM – 2:00 AM",
+     "Sunday: 12:00 – 11:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+971 2 562 0045",
+    "website": "https://www.isabelabudhabi.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "abu-dhabi-saikindo": {
+  "at": "2026-12-27",
+  "query": "Saikindō Abu Dhabi",
+  "results": [
+   {
+    "id": "ChIJM1W-nhBnXj4RjatWp8DYAEU",
+    "name": "Saikindō",
+    "address": "Abu Dhabi Global Market - Second St - Al Maryah Island - MI1 - Abu Dhabi - United Arab Emirates",
+    "rating": 4.4,
+    "userRatingsTotal": 91,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4972212310569823117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 24.5027875,
+    "lng": 54.3877745,
+    "openingHours": [
+     "Monday: 5:00 PM – 1:00 AM",
+     "Tuesday: 5:00 PM – 1:00 AM",
+     "Wednesday: 5:00 PM – 1:00 AM",
+     "Thursday: 5:00 PM – 2:00 AM",
+     "Friday: 5:00 PM – 2:00 AM",
+     "Saturday: 5:00 PM – 2:00 AM",
+     "Sunday: 5:00 PM – 1:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "lounge_bar",
+     "cocktail_bar",
+     "bar_and_grill",
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "night_club",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+971 2 333 2222",
+    "website": "https://www.fourseasons.com/abudhabi/dining/lounges/saikindo/?utm_source=google&utm_medium=organicsearch&utm_campaign=tor-abs-fab-mid-seo-na&utm_content=na-na&utm_term=na",
+    "gate": "ok"
+   }
+  ]
+ },
+ "bali-cocomo-canggu": {
+  "at": "2026-12-27",
+  "query": "Cocomo Canggu Bali",
+  "results": [
+   {
+    "id": "ChIJeabni4dH0i0R4bGo0GqBarQ",
+    "name": "Cocomo Canggu",
+    "address": "Jl. Pantai Batu Bolong No.99, Canggu, Kec. Kuta Utara, Kabupaten Badung, Bali 80351, Indonesia",
+    "rating": 4.8,
+    "userRatingsTotal": 1481,
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "googleMapsUrl": "https://maps.google.com/?cid=13000345570125591009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.6560724,
+    "lng": 115.1313258,
+    "primaryType": "asian_fusion_restaurant",
+    "types": [
+     "asian_fusion_restaurant",
+     "asian_restaurant",
+     "fusion_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+62 812-3078-0186",
+    "website": "http://linktr.ee/CocomoCanggu",
+    "gate": "closed (businessStatus=CLOSED_PERMANENTLY)"
+   }
+  ]
+ },
+ "bali-motel-mexicola-uluwatu": {
+  "at": "2026-12-27",
+  "query": "Motel Mexicola Uluwatu: Where to Eat Bali",
+  "results": [
+   {
+    "id": "ChIJ09M4LXNF0i0RIAFFu0bVZbE",
+    "name": "Motel Mexicola | Uluwatu",
+    "address": "Jl. Pantai Bingin No.8, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia",
+    "rating": 4.7,
+    "userRatingsTotal": 374,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12782857617127309600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.8148127,
+    "lng": 115.1129608,
+    "openingHours": [
+     "Monday: 11:00 AM – 12:00 AM",
+     "Tuesday: 11:00 AM – 12:00 AM",
+     "Wednesday: 11:00 AM – 12:00 AM",
+     "Thursday: 11:00 AM – 12:00 AM",
+     "Friday: 11:00 AM – 12:00 AM",
+     "Saturday: 11:00 AM – 12:00 AM",
+     "Sunday: 11:00 AM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "cocktail_bar",
+     "taco_restaurant",
+     "mexican_restaurant",
+     "family_restaurant",
+     "event_venue",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+62 819-5062-026",
+    "website": "https://motelmexicola.info/uluwatu/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "bali-oryn": {
+  "at": "2026-12-27",
+  "query": "ORYn: Where to Eat Bali",
+  "results": [
+   {
+    "id": "ChIJ-cCKbmQ90i0RlXeaqflMifc",
+    "name": "ORYn Wood-Fired Restaurant",
+    "address": "Jl. Monkey Forest, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia",
+    "rating": 5,
+    "userRatingsTotal": 227,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17836872434353600405&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.513983,
+    "lng": 115.2605674,
+    "openingHours": [
+     "Monday: 5:00 PM – 12:00 AM",
+     "Tuesday: 5:00 PM – 12:00 AM",
+     "Wednesday: 5:00 PM – 12:00 AM",
+     "Thursday: 5:00 PM – 12:00 AM",
+     "Friday: 5:00 PM – 1:00 AM",
+     "Saturday: 5:00 PM – 1:00 AM",
+     "Sunday: 5:00 PM – 1:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "cocktail_bar",
+     "steak_house",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+62 821-3846-186",
+    "website": "https://orynbali.com/",
+    "gate": "name mismatch — \"ORYn: Where to Eat\" vs result name \"ORYn Wood-Fired Restaurant\""
+   }
+  ]
+ },
+ "bali-sana-uluwatu": {
+  "at": "2026-12-27",
+  "query": "SANA Uluwatu: Where to Eat Bali",
+  "results": [
+   {
+    "id": "ChIJsbo0bWZF0i0RKmEDZTQnhqg",
+    "name": "Sana Uluwatu",
+    "address": "Jl. Buana Sari, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia",
+    "rating": 4.9,
+    "userRatingsTotal": 178,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12143436551237624106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.813839800000002,
+    "lng": 115.1168416,
+    "openingHours": [
+     "Monday: 7:00 AM – 11:00 PM",
+     "Tuesday: 7:00 AM – 11:00 PM",
+     "Wednesday: 7:00 AM – 11:00 PM",
+     "Thursday: 7:00 AM – 11:00 PM",
+     "Friday: 7:00 AM – 11:00 PM",
+     "Saturday: 7:00 AM – 11:00 PM",
+     "Sunday: 7:00 AM – 11:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+62 823-2647-7529",
+    "website": "https://sanauluwatu.com/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJXyYU1IlP0i0R-pRRFKQpdzo",
+    "name": "Artisan - Uluwatu",
+    "address": "Jl. Labuansait No.10, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia",
+    "rating": 4.7,
+    "userRatingsTotal": 3372,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4212881761120654586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.8163584,
+    "lng": 115.0928944,
+    "openingHours": [
+     "Monday: 7:00 AM – 11:00 PM",
+     "Tuesday: 7:00 AM – 11:00 PM",
+     "Wednesday: 7:00 AM – 11:00 PM",
+     "Thursday: 7:00 AM – 11:00 PM",
+     "Friday: 7:00 AM – 11:00 PM",
+     "Saturday: 7:00 AM – 11:00 PM",
+     "Sunday: 7:00 AM – 11:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "cocktail_bar",
+     "mediterranean_restaurant",
+     "family_restaurant",
+     "australian_restaurant",
+     "coffee_shop",
+     "cafe",
+     "italian_restaurant",
+     "european_restaurant",
+     "bakery",
+     "food_store",
+     "bar",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "phone": "+62 822-6661-5155",
+    "website": "http://www.artisangroup.id/",
+    "gate": "name mismatch — \"SANA Uluwatu: Where to Eat\" vs result name \"Artisan - Uluwatu\""
+   },
+   {
+    "id": "ChIJtyJyXP9P0i0RUiHHL26xoUM",
+    "name": "ULU Garden",
+    "address": "53MV+98P ULU TRIBE, Jl. Pantai Padang-Padang, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia",
+    "rating": 4.8,
+    "userRatingsTotal": 3924,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4873371358597685586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.816528,
+    "lng": 115.093373,
+    "openingHours": [
+     "Monday: 7:00 AM – 10:00 PM",
+     "Tuesday: 7:00 AM – 10:00 PM",
+     "Wednesday: 7:00 AM – 10:00 PM",
+     "Thursday: 7:00 AM – 10:00 PM",
+     "Friday: 7:00 AM – 10:00 PM",
+     "Saturday: 7:00 AM – 10:00 PM",
+     "Sunday: 7:00 AM – 10:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+62 813-3954-5241",
+    "website": "https://ulutribe.com/ulu-garden/?utm_source=google&utm_medium=gmb&utm_campaign=bio",
+    "gate": "name mismatch — \"SANA Uluwatu: Where to Eat\" vs result name \"ULU Garden\""
+   }
+  ]
+ },
+ "bali-seta-coffee-library": {
+  "at": "2026-12-27",
+  "query": "Seta Coffee Library Bali",
+  "results": [
+   {
+    "id": "ChIJx2vSs8JB0i0R9Sxea1zmEL8",
+    "name": "Seta Coffee Studio",
+    "address": "Jl. Karang Sari No.1, Sanur, Denpasar Selatan, Kota Denpasar, Bali 80228, Indonesia",
+    "rating": 4.9,
+    "userRatingsTotal": 436,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13767757345484319989&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.7025724,
+    "lng": 115.26133560000001,
+    "openingHours": [
+     "Monday: 7:00 AM – 7:00 PM",
+     "Tuesday: 7:00 AM – 7:00 PM",
+     "Wednesday: 7:00 AM – 7:00 PM",
+     "Thursday: 7:00 AM – 7:00 PM",
+     "Friday: 7:00 AM – 7:00 PM",
+     "Saturday: 7:00 AM – 7:00 PM",
+     "Sunday: 7:00 AM – 7:00 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "phone": "+62 821-4782-2549",
+    "website": "https://setacoffee.id/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJKSS85lM90i0RXa721Id8V94",
+    "name": "Seta Coffee - UBUD",
+    "address": "Jl. Raya Pengosekan, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia",
+    "rating": 4.9,
+    "userRatingsTotal": 456,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16021411122229194333&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.5187192,
+    "lng": 115.26327590000001,
+    "openingHours": [
+     "Monday: 7:00 AM – 7:00 PM",
+     "Tuesday: 7:00 AM – 7:00 PM",
+     "Wednesday: 7:00 AM – 7:00 PM",
+     "Thursday: 7:00 AM – 7:00 PM",
+     "Friday: 7:00 AM – 7:00 PM",
+     "Saturday: 7:00 AM – 7:00 PM",
+     "Sunday: 7:00 AM – 7:00 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "phone": "+62 813-3793-4387",
+    "website": "http://setacoffee.id/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "bangkok-cherry-olive-cocktail-club": {
+  "at": "2026-12-27",
+  "query": "Cherry Olive Cocktail Club Bangkok",
+  "results": [
+   {
+    "id": "ChIJXYrKuqqf4jARXVzllGywpCU",
+    "name": "Cherry Olive Cocktail Club",
+    "address": "10 Convent Rd, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand",
+    "rating": 4.8,
+    "userRatingsTotal": 115,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2712486855984897117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.7271606,
+    "lng": 100.53331639999999,
+    "openingHours": [
+     "Monday: 6:00 PM – 1:00 AM",
+     "Tuesday: 6:00 PM – 1:00 AM",
+     "Wednesday: 6:00 PM – 1:00 AM",
+     "Thursday: 6:00 PM – 1:00 AM",
+     "Friday: 6:00 PM – 1:00 AM",
+     "Saturday: 6:00 PM – 1:00 AM",
+     "Sunday: 6:00 PM – 1:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+66 92 663 9462",
+    "gate": "ok"
+   }
+  ]
+ },
+ "bangkok-etcha": {
+  "at": "2026-12-27",
+  "query": "etcha: Where to Eat Bangkok",
+  "results": [
+   {
+    "id": "ChIJeY8lii2f4jARa9-Po0Ov8g8",
+    "name": "etcha",
+    "address": "7th Floor, Chatrium Grand Bangkok, 728 Thanon Phetchaburi, Khwaeng Thanon Phetchaburi, Khet Ratchathewi, Krung Thep Maha Nakhon 10400, Thailand",
+    "rating": 4.7,
+    "userRatingsTotal": 83,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1149173559974682475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.749887300000001,
+    "lng": 100.5348944,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 6:00 – 10:00 PM",
+     "Wednesday: 6:00 – 10:00 PM",
+     "Thursday: 6:00 – 10:00 PM",
+     "Friday: 6:00 – 10:00 PM",
+     "Saturday: 6:00 – 10:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+66 2 126 7999",
+    "website": "https://www.etchabkk.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "bangkok-iris-wild-iris": {
+  "at": "2026-12-27",
+  "query": "Iris & Wild Iris Bangkok",
+  "results": [
+   {
+    "id": "ChIJUQdenN2Z4jARpfZYbRwuB7I",
+    "name": "Iris & Wild Iris @SO",
+    "address": "2 N Sathon Rd, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand",
+    "rating": 4.8,
+    "userRatingsTotal": 179,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12828272763216656037&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.7261236,
+    "lng": 100.5433589,
+    "openingHours": [
+     "Monday: 5:00 PM – 12:00 AM",
+     "Tuesday: 5:00 PM – 12:00 AM",
+     "Wednesday: 5:00 PM – 12:00 AM",
+     "Thursday: 5:00 PM – 12:00 AM",
+     "Friday: 5:00 PM – 1:00 AM",
+     "Saturday: 5:00 PM – 1:00 AM",
+     "Sunday: 5:00 PM – 12:00 AM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+66 2 624 0000",
+    "website": "https://so-hotels.com/en/bangkok/restaurants-and-bars/iris-wild-iris/?triggerSevenrooms=true",
+    "gate": "ok"
+   }
+  ]
+ },
+ "bangkok-namsu-namsu-shan-izakaya": {
+  "at": "2026-12-27",
+  "query": "Namsu (Namsu Shan Izakaya) Bangkok",
+  "results": [
+   {
+    "id": "ChIJyXMteQCZ4jAR5Mi7Ge_gD2k",
+    "name": "Namsu Shan Kitchen",
+    "address": "2nd Floor, 6 Soi Sangchai, Khwaeng Phra Khanong, Khet Khlong Toei, Krung Thep Maha Nakhon 10110, Thailand",
+    "rating": 4.8,
+    "userRatingsTotal": 103,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7570516816166635748&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.721761299999999,
+    "lng": 100.57832669999999,
+    "openingHours": [
+     "Monday: 5:00 – 11:00 PM",
+     "Tuesday: 5:00 – 11:00 PM",
+     "Wednesday: 5:00 – 11:00 PM",
+     "Thursday: 5:00 – 11:00 PM",
+     "Friday: 5:00 PM – 12:00 AM",
+     "Saturday: 5:00 PM – 12:00 AM",
+     "Sunday: 5:00 PM – 12:00 AM"
+    ],
+    "primaryType": "burmese_restaurant",
+    "types": [
+     "burmese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+66 97 109 4699",
+    "gate": "ok"
+   }
+  ]
+ },
+ "barcelona-bar-super": {
+  "at": "2026-12-27",
+  "query": "Bar Super Barcelona",
+  "results": [
+   {
+    "id": "ChIJue8nDACjpBIRca9_URDJBms",
+    "name": "Bar Super",
+    "address": "Plaça de Santa Caterina, 3, Ciutat Vella, 08003 Barcelona, Spain",
+    "rating": 4.2,
+    "userRatingsTotal": 244,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7712072483842535281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.3855922,
+    "lng": 2.1785064,
+    "openingHours": [
+     "Monday: 7:30 PM – 12:00 AM",
+     "Tuesday: 7:30 PM – 12:00 AM",
+     "Wednesday: 7:30 PM – 12:00 AM",
+     "Thursday: 7:30 PM – 12:00 AM",
+     "Friday: 1:15 PM – 12:00 AM",
+     "Saturday: 1:15 PM – 12:00 AM",
+     "Sunday: 1:45 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 930 25 67 26",
+    "website": "https://barsuper.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "barcelona-chambacu": {
+  "at": "2026-12-27",
+  "query": "Chambacú: Where to Eat Barcelona",
+  "results": [
+   {
+    "id": "ChIJr5xmzVyjpBIRv7qpCHRbUB8",
+    "name": "Chambacu Restaurant",
+    "address": "Carrer de Muntaner, 185, Eixample, 08036 Barcelona, Spain",
+    "rating": 4.9,
+    "userRatingsTotal": 292,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2256403967232293567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.392580699999996,
+    "lng": 2.1511538,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Wednesday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Thursday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Friday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Saturday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "colombian_restaurant",
+     "latin_american_restaurant",
+     "cocktail_bar",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 722 18 48 83",
+    "website": "https://www.chambacurestaurant.com/",
+    "gate": "name mismatch — \"Chambacú: Where to Eat\" vs result name \"Chambacu Restaurant\""
+   }
+  ]
+ },
+ "barcelona-osteria-condal": {
+  "at": "2026-12-27",
+  "query": "Osteria Condal: Where to Eat Barcelona",
+  "results": [
+   {
+    "id": "ChIJ8VIZZQCjpBIR7uu_8O71uhc",
+    "name": "Osteria Condal",
+    "address": "Avinguda del Paral·lel, 164, Eixample, Eixample, 08015 Barcelona, Spain",
+    "rating": 4.9,
+    "userRatingsTotal": 71,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1709949415130655726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.3751923,
+    "lng": 2.1569241999999997,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 7:30 – 10:00 PM",
+     "Wednesday: 7:30 – 10:00 PM",
+     "Thursday: 7:30 – 10:00 PM",
+     "Friday: 1:00 – 2:30 PM, 8:00 – 10:00 PM",
+     "Saturday: 1:00 – 2:30 PM, 8:00 – 10:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "mediterranean_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 936 83 69 98",
+    "website": "https://osteriacondal.es/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "barcelona-parada-torres": {
+  "at": "2026-12-27",
+  "query": "Parada Torres, Mercat de Santa Caterina (Barcelona): What to Order & When to Go Barcelona",
+  "results": [
+   {
+    "id": "ChIJNxb70xqjpBIRROR-36JmJSs",
+    "name": "PARADA TORRES - MERCAT DE SANTA CATERINA",
+    "address": "Mercat de Santa Caterina – Parada Torres, Av. de Francesc Cambó, 16, Ciutat Vella, 08003 Barcelona, Spain",
+    "rating": 4.6,
+    "userRatingsTotal": 1884,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3109003967489565764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.3865956,
+    "lng": 2.1783382,
+    "openingHours": [
+     "Monday: 12:00 PM – 12:00 AM",
+     "Tuesday: 12:00 PM – 12:00 AM",
+     "Wednesday: 12:00 PM – 12:00 AM",
+     "Thursday: 12:00 PM – 12:00 AM",
+     "Friday: 12:00 PM – 1:00 AM",
+     "Saturday: 12:00 PM – 1:00 AM",
+     "Sunday: 12:00 PM – 12:00 AM"
+    ],
+    "primaryType": "spanish_restaurant",
+    "types": [
+     "spanish_restaurant",
+     "bar",
+     "mediterranean_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://www.paradatorres.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "barcelona-romo": {
+  "at": "2026-12-27",
+  "query": "Romo: Where to Eat Barcelona",
+  "results": [
+   {
+    "id": "ChIJ01mm2dujpBIRqIid6jKhHtk",
+    "name": "Romo | Pizza Barcelona",
+    "address": "Carrer de Buenos Aires, 28, Eixample, 08036 Barcelona, Spain",
+    "rating": 4.7,
+    "userRatingsTotal": 938,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15645119395588311208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.391867,
+    "lng": 2.1465056,
+    "openingHours": [
+     "Monday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Tuesday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Wednesday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Thursday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Friday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Saturday: 1:00 – 3:30 PM, 7:30 – 11:00 PM",
+     "Sunday: 1:00 – 3:30 PM, 7:30 – 11:00 PM"
+    ],
+    "primaryType": "pizza_restaurant",
+    "types": [
+     "pizza_restaurant",
+     "pizza_delivery",
+     "meal_delivery",
+     "food_delivery",
+     "meal_takeaway",
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 930 38 07 46",
+    "website": "http://romopizza.com/?utm_source=gmb&utm_medium=organic&utm_campaign=gmb_website",
+    "gate": "name mismatch — \"Romo: Where to Eat\" vs result name \"Romo | Pizza Barcelona\""
+   },
+   {
+    "id": "ChIJZQKuEx6jpBIRAttn9_8h0Dk",
+    "name": "RAO Restaurant",
+    "address": "Carrer de les Sitges, 3, Ciutat Vella, 08001 Barcelona, Spain",
+    "rating": 4.8,
+    "userRatingsTotal": 2904,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4165867038568864514&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.384267099999995,
+    "lng": 2.1696744,
+    "openingHours": [
+     "Monday: 6:30 PM – 12:00 AM",
+     "Tuesday: 6:30 PM – 12:00 AM",
+     "Wednesday: 6:30 PM – 12:00 AM",
+     "Thursday: 6:30 PM – 12:00 AM",
+     "Friday: 6:30 PM – 12:00 AM",
+     "Saturday: 6:30 PM – 12:00 AM",
+     "Sunday: 6:30 PM – 12:00 AM"
+    ],
+    "primaryType": "tapas_restaurant",
+    "types": [
+     "tapas_restaurant",
+     "spanish_restaurant",
+     "bar",
+     "mediterranean_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 655 59 70 21",
+    "website": "https://raobcn.com/",
+    "gate": "name mismatch — \"Romo: Where to Eat\" vs result name \"RAO Restaurant\""
+   },
+   {
+    "id": "ChIJe_Cry_KjpBIREXfeY7LgaNg",
+    "name": "Roma Reial Barcelona",
+    "address": "Pl. Reial, 11, Ciutat Vella, 08002 Barcelona, Spain",
+    "rating": 4.6,
+    "userRatingsTotal": 2150,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15593960766554666769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.3801363,
+    "lng": 2.1758898,
+    "openingHours": [
+     "Monday: 12:00 PM – 3:00 AM",
+     "Tuesday: 12:00 PM – 3:00 AM",
+     "Wednesday: 12:00 PM – 3:00 AM",
+     "Thursday: 12:00 PM – 3:00 AM",
+     "Friday: 12:00 PM – 3:00 AM",
+     "Saturday: 12:00 PM – 3:30 AM",
+     "Sunday: 12:00 PM – 3:30 AM"
+    ],
+    "primaryType": "mediterranean_restaurant",
+    "types": [
+     "mediterranean_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 933 17 61 97",
+    "website": "https://romareialbcn.com/",
+    "gate": "name mismatch — \"Romo: Where to Eat\" vs result name \"Roma Reial Barcelona\""
+   }
+  ]
+ },
+ "barcelona-superauto": {
+  "at": "2026-12-27",
+  "query": "Superauto Barcelona",
+  "results": [
+   {
+    "id": "ChIJ17kpdrWjpBIRGnw9km3ioqU",
+    "name": "Superauto",
+    "address": "Carrer del Rosselló, 182, Eixample, 08008 Barcelona, Spain",
+    "rating": 4.3,
+    "userRatingsTotal": 407,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11935350922718051354&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.3924264,
+    "lng": 2.1565505,
+    "openingHours": [
+     "Monday: 9:00 AM – 12:00 AM",
+     "Tuesday: 9:00 AM – 12:00 AM",
+     "Wednesday: 9:00 AM – 12:00 AM",
+     "Thursday: 9:00 AM – 12:30 AM",
+     "Friday: 9:00 AM – 1:00 AM",
+     "Saturday: 9:00 AM – 1:00 AM",
+     "Sunday: 9:00 AM – 11:00 PM"
+    ],
+    "primaryType": "fusion_restaurant",
+    "types": [
+     "fusion_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 636 69 68 05",
+    "website": "https://grupolabalabusta.com/es/superauto/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "barcelona-tru": {
+  "at": "2026-12-27",
+  "query": "Trü Barcelona",
+  "results": [
+   {
+    "id": "ChIJpQx3VvqjpBIRDpCGg1Oxh1I",
+    "name": "TRÜ",
+    "address": "Carrer de Còrsega, 232, Eixample, 08036 Barcelona, Spain",
+    "rating": 4.7,
+    "userRatingsTotal": 229,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5946916805213065230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.392627000000005,
+    "lng": 2.1543584,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 7:30 – 11:45 PM",
+     "Wednesday: 7:30 – 11:45 PM",
+     "Thursday: 7:30 – 11:45 PM",
+     "Friday: 1:30 – 4:30 PM, 7:30 – 11:45 PM",
+     "Saturday: 1:30 – 4:30 PM, 7:30 – 11:45 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "spanish_restaurant",
+    "types": [
+     "spanish_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 932 37 69 98",
+    "website": "https://trubarcelona.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "beijing-arabica-baitasi-store": {
+  "at": "2026-12-27",
+  "query": "% Arabica Baitasi Store Beijing",
+  "results": [
+   {
+    "id": "ChIJjSL-AMCs8TUR-UWEt_X79Jo",
+    "name": "Arabica Coffee Roasters",
+    "address": "WCVQ+JPC, Dongcheng, Beijing, China, 100007",
+    "rating": 4.7,
+    "userRatingsTotal": 14,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11165826408922760697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 39.944061999999995,
+    "lng": 116.43926099999999,
+    "primaryType": "food_store",
+    "types": [
+     "food_store",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "phone": "+86 10 6413 1488",
+    "website": "https://arabica.coffee/en/",
+    "gate": "name mismatch — \"% Arabica Baitasi Store\" vs result name \"Arabica Coffee Roasters\""
+   },
+   {
+    "id": "ChIJ8ZZSJrit8TUR9NHb5guLmsw",
+    "name": "ARABICA COFFEE",
+    "address": "China, Bei Jing Shi, Chao Yang Qu, 使馆区瑜舍酒店（三里屯路） 邮政编码: 100027",
+    "rating": 4.1,
+    "userRatingsTotal": 7,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14743249213384806900&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 39.9373404,
+    "lng": 116.45466119999999,
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"% Arabica Baitasi Store\" vs result name \"ARABICA COFFEE\""
+   },
+   {
+    "id": "ChIJRXFC_UtT8DURGB5h86fF-pg",
+    "name": "Barista Coffee Roasters",
+    "address": "WCX7+9CV, Wu Dao Ying Hu Tong, 国子监 Dong Cheng Qu, Bei Jing Shi, China, 100011",
+    "rating": 4.1,
+    "userRatingsTotal": 8,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11023340363076148760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 39.948479,
+    "lng": 116.413549,
+    "openingHours": [
+     "Monday: 10:00 AM – 12:00 AM",
+     "Tuesday: 10:00 AM – 12:00 AM",
+     "Wednesday: 10:00 AM – 11:30 PM",
+     "Thursday: 10:00 AM – 11:30 PM",
+     "Friday: 10:00 AM – 12:00 AM",
+     "Saturday: 10:00 AM – 12:00 AM",
+     "Sunday: 10:00 AM – 12:00 AM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"% Arabica Baitasi Store\" vs result name \"Barista Coffee Roasters\""
+   }
+  ]
+ },
+ "berlin-fukagawa": {
+  "at": "2026-12-27",
+  "query": "Fukagawa: Where to Eat Berlin",
+  "results": [
+   {
+    "id": "ChIJk-p1EABPqEcRHA6upyuuYqc",
+    "name": "Fukagawa Ramen",
+    "address": "Wörther Str. 22, 10405 Berlin, Germany",
+    "rating": 4.6,
+    "userRatingsTotal": 787,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12061394254571638300&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 52.5356158,
+    "lng": 13.421145899999999,
+    "openingHours": [
+     "Monday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Tuesday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Wednesday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Thursday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Friday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Saturday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Sunday: 12:00 – 5:00 PM, 6:00 – 11:00 PM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+49 1520 6669229",
+    "website": "https://fukagawa.de/",
+    "gate": "name mismatch — \"Fukagawa: Where to Eat\" vs result name \"Fukagawa Ramen\""
+   },
+   {
+    "id": "ChIJU_K9trhPqEcRutVFJ7U_MWA",
+    "name": "Fukagawa Ramen XBerg",
+    "address": "Prinzessinnenstraße 17, 10969 Berlin, Germany",
+    "rating": 4.6,
+    "userRatingsTotal": 1481,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6931391348780422586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 52.502894399999995,
+    "lng": 13.412295,
+    "openingHours": [
+     "Monday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Tuesday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Wednesday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Thursday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Friday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Saturday: 12:00 – 5:00 PM, 6:00 – 11:00 PM",
+     "Sunday: 12:00 – 5:00 PM, 6:00 – 11:00 PM"
+    ],
+    "primaryType": "ramen_restaurant",
+    "types": [
+     "ramen_restaurant",
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+49 1520 6669229",
+    "website": "https://www.fukagawa.de/",
+    "gate": "name mismatch — \"Fukagawa: Where to Eat\" vs result name \"Fukagawa Ramen XBerg\""
+   }
+  ]
+ },
+ "berlin-pamela": {
+  "at": "2026-12-27",
+  "query": "Pamela Berlin",
+  "results": [
+   {
+    "id": "ChIJ5Z9HNchRqEcRSIZNbAzDC8Y",
+    "name": "Pamela",
+    "address": "Charlottenstraße 59, 10117 Berlin, Germany",
+    "rating": 4.8,
+    "userRatingsTotal": 2835,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14270714302377592392&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 52.512518299999996,
+    "lng": 13.3907796,
+    "openingHours": [
+     "Monday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+     "Tuesday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+     "Wednesday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+     "Thursday: 12:00 – 3:00 PM, 5:00 – 11:00 PM",
+     "Friday: 12:00 – 11:30 PM",
+     "Saturday: 12:00 – 11:30 PM",
+     "Sunday: 12:00 – 4:30 PM, 5:30 – 11:00 PM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "pizza_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://www.bigmammagroup.com/de/italienische-restaurants/pamela?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJ3wuTXllaqEcRXL5XanTz9a0",
+    "name": "Pamela Wolf",
+    "address": "Potsdamer Str. 31 A, 12205 Berlin, Germany",
+    "rating": 4.9,
+    "userRatingsTotal": 14,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12535192819181534812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 52.4401976,
+    "lng": 13.297967199999999,
+    "primaryType": "travel_agency",
+    "types": [
+     "travel_agency",
+     "point_of_interest",
+     "service",
+     "establishment"
+    ],
+    "phone": "+49 30 13009870",
+    "website": "http://pema-reisen.de/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJieLs00I7ZUERWZdTZeRe0yM",
+    "name": "Pabst Pamela",
+    "address": "Mohriner Allee 118b, 12347 Berlin, Germany",
+    "rating": 4.8,
+    "userRatingsTotal": 39,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2581511346458957657&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 52.440467399999996,
+    "lng": 13.417211499999999,
+    "openingHours": [
+     "Monday: 9:00 AM – 6:00 PM",
+     "Tuesday: 9:00 AM – 6:00 PM",
+     "Wednesday: 9:00 AM – 6:00 PM",
+     "Thursday: 9:00 AM – 6:00 PM",
+     "Friday: 9:00 AM – 1:00 PM",
+     "Saturday: Closed",
+     "Sunday: Closed"
+    ],
+    "primaryType": "lawyer",
+    "types": [
+     "lawyer",
+     "point_of_interest",
+     "consultant",
+     "service",
+     "establishment"
+    ],
+    "phone": "+49 30 936215521",
+    "website": "http://www.pamelapabst.de/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "birmingham-blacklock-birmingham": {
+  "at": "2026-12-27",
+  "query": "Blacklock: Where to Eat Birmingham",
+  "results": [
+   {
+    "id": "ChIJlQzHu0i9cEgRD1k7U52pIl0",
+    "name": "Blacklock Birmingham",
+    "address": "4 St Philip's Pl, Birmingham B3 2PP, UK",
+    "rating": 4.7,
+    "userRatingsTotal": 437,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6711112887906818319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 52.4815976,
+    "lng": -1.8976742999999998,
+    "openingHours": [
+     "Monday: 12:00 – 9:30 PM",
+     "Tuesday: 12:00 – 9:30 PM",
+     "Wednesday: 12:00 – 9:30 PM",
+     "Thursday: 12:00 – 9:30 PM",
+     "Friday: 12:00 – 10:30 PM",
+     "Saturday: 12:00 – 10:30 PM",
+     "Sunday: 11:45 AM – 8:00 PM"
+    ],
+    "primaryType": "steak_house",
+    "types": [
+     "steak_house",
+     "cocktail_bar",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+44 121 655 0211",
+    "website": "https://theblacklock.com/restaurants/birmingham/?utm_source=google&utm_medium=organic&utm_campaign=gbp_profile",
+    "gate": "ok"
+   }
+  ]
+ },
+ "busan-billie-jean": {
+  "at": "2026-12-27",
+  "query": "Billie Jean Busan",
+  "results": [
+   {
+    "id": "ChIJo-ANTWiNaDUR8stpFQyL_ro",
+    "name": "Billie Jean",
+    "address": "22 Dalmaji-gil, Jung-dong, Haeundae, Busan, South Korea",
+    "rating": 3.8,
+    "userRatingsTotal": 566,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13474360019154226162&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.1619592,
+    "lng": 129.16713310000003,
+    "openingHours": [
+     "Monday: 8:00 PM – 5:00 AM",
+     "Tuesday: 8:00 PM – 5:00 AM",
+     "Wednesday: 8:00 PM – 5:00 AM",
+     "Thursday: 8:00 PM – 5:00 AM",
+     "Friday: 8:00 PM – 5:00 AM",
+     "Saturday: 8:00 PM – 5:00 AM",
+     "Sunday: 8:00 PM – 5:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 51-742-0297",
+    "website": "https://www.instagram.com/billiejean_haeundae",
+    "gate": "ok"
+   }
+  ]
+ },
+ "busan-seafood": {
+  "at": "2026-12-27",
+  "query": "Seafood Busan",
+  "results": [
+   {
+    "id": "ChIJudkrFArpaDURbbCzajeQs0c",
+    "name": "Jagalchi Market",
+    "address": "52 Jagalchihaean-ro, Jung-gu, Busan, South Korea",
+    "rating": 4,
+    "userRatingsTotal": 27729,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5166631765211852909&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.0966339,
+    "lng": 129.0307965,
+    "openingHours": [
+     "Monday: 9:00 AM – 9:00 PM",
+     "Tuesday: 9:00 AM – 9:00 PM",
+     "Wednesday: 9:00 AM – 9:00 PM",
+     "Thursday: 9:00 AM – 9:00 PM",
+     "Friday: 9:00 AM – 9:00 PM",
+     "Saturday: 9:00 AM – 9:00 PM",
+     "Sunday: 9:00 AM – 9:00 PM"
+    ],
+    "primaryType": "market",
+    "types": [
+     "tourist_attraction",
+     "market",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 51-245-2594",
+    "gate": "name mismatch — \"Seafood\" vs result name \"Jagalchi Market\""
+   },
+   {
+    "id": "ChIJO7OXHQDtaDURH_sTVsFRJaA",
+    "name": "Cheongchun Jogae Pocha Gwangan branch",
+    "address": "38-1 Namcheonbada-ro, Suyeong-gu, Busan, South Korea",
+    "rating": 4.9,
+    "userRatingsTotal": 2213,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11539719511021452063&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.1481874,
+    "lng": 129.1142712,
+    "openingHours": [
+     "Monday: 11:30 AM – 1:00 AM",
+     "Tuesday: 11:30 AM – 1:00 AM",
+     "Wednesday: 11:30 AM – 1:00 AM",
+     "Thursday: 11:30 AM – 1:00 AM",
+     "Friday: 11:00 AM – 2:00 AM",
+     "Saturday: 11:00 AM – 2:00 AM",
+     "Sunday: 11:00 AM – 1:00 AM"
+    ],
+    "primaryType": "seafood_restaurant",
+    "types": [
+     "seafood_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Seafood\" vs result name \"Cheongchun Jogae Pocha Gwangan branch\""
+   },
+   {
+    "id": "ChIJMW3xmleNaDUR-t0z4QHcvuY",
+    "name": "하이수산 영도",
+    "address": "46 Jeoryeong-ro 19beon-gil, Yeongdo-gu, Busan, South Korea",
+    "rating": 4.8,
+    "userRatingsTotal": 231,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16626968774929800698&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.0917275,
+    "lng": 129.0421594,
+    "openingHours": [
+     "Monday: 11:00 AM – 9:30 PM",
+     "Tuesday: 11:00 AM – 9:30 PM",
+     "Wednesday: 11:00 AM – 9:30 PM",
+     "Thursday: 11:00 AM – 9:30 PM",
+     "Friday: 11:00 AM – 9:30 PM",
+     "Saturday: 11:00 AM – 9:30 PM",
+     "Sunday: 11:00 AM – 9:30 PM"
+    ],
+    "primaryType": "seafood_restaurant",
+    "types": [
+     "seafood_restaurant",
+     "korean_restaurant",
+     "market",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 51-414-0434",
+    "website": "https://www.instagram.com/hiseafood_busan",
+    "gate": "name mismatch — \"Seafood\" vs result name \"하이수산 영도\""
+   }
+  ]
+ },
+ "canggu-aged-and-butchered": {
+  "at": "2026-12-27",
+  "query": "Aged and Butchered Canggu",
+  "results": [
+   {
+    "id": "ChIJhRTJjaJH0i0RVB1qO8lWdeE",
+    "name": "Aged + Butchered Canggu - Bali",
+    "address": "Jl. Pantai Berawa No.99, Tibubeneng, Kec. Kuta Utara, Kabupaten Badung, Bali 80361, Indonesia",
+    "rating": 4.7,
+    "userRatingsTotal": 558,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16245986653094157652&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -8.660769199999999,
+    "lng": 115.13946729999999,
+    "openingHours": [
+     "Monday: 5:00 – 10:15 PM",
+     "Tuesday: 5:00 – 10:15 PM",
+     "Wednesday: 5:00 – 10:15 PM",
+     "Thursday: 5:00 – 10:15 PM",
+     "Friday: 5:00 – 11:15 PM",
+     "Saturday: 5:00 – 11:15 PM",
+     "Sunday: 5:00 – 10:15 PM"
+    ],
+    "primaryType": "steak_house",
+    "types": [
+     "steak_house",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+62 819-2254-785",
+    "website": "https://agedandbutchered.com/bali",
+    "gate": "city mismatch — address \"Jl. Pantai Berawa No.99, Tibubeneng, Kec. Kuta Utara, Kabupaten Badung, Bali 80361, Indonesia\" doesn't mention \"Canggu\" and no centroid available for this region (address-only match required)"
+   }
+  ]
+ },
+ "cebu-twist-buckle": {
+  "at": "2026-12-27",
+  "query": "Twist & Buckle Cebu",
+  "results": [
+   {
+    "id": "ChIJoZ7oewCZqTMRj1016QHrmPc",
+    "name": "Twist & Buckle",
+    "address": "165 A. S. Fortuna St, Mandaue, 6014 Cebu, Philippines",
+    "rating": 3.8,
+    "userRatingsTotal": 19,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17841268317268303247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.3184854,
+    "lng": 123.9051896,
+    "primaryType": "dessert_shop",
+    "types": [
+     "dessert_shop",
+     "confectionery",
+     "food_store",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "phone": "+63 898 600 3168",
+    "website": "https://www.facebook.com/profile.php?id=61566589421103&mibextid=ZbWKwL",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJJTrOMACZqTMREo_XppIh9W4",
+    "name": "Twist & Buckle - SM City Cebu",
+    "address": "XX87+6FG San Antonio Satellite Public Market, Central Nautical Hwy, Bogo City, 6000 Cebu, Philippines",
+    "rating": 3.8,
+    "userRatingsTotal": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7995333627214270226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.3114241,
+    "lng": 123.91875859999999,
+    "primaryType": "dessert_shop",
+    "types": [
+     "dessert_shop",
+     "confectionery",
+     "food_store",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "website": "https://www.facebook.com/TwistAndBucklePH",
+    "gate": "ok"
+   }
+  ]
+ },
+ "chicago-gingie": {
+  "at": "2026-12-27",
+  "query": "Gingie Chicago",
+  "results": [
+   {
+    "id": "ChIJ5dzTYwAtDogRAcf_hGpSUTg",
+    "name": "Gingie",
+    "address": "707 N Wells St, Chicago, IL 60654, USA",
+    "rating": 4.8,
+    "userRatingsTotal": 491,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4058115356688893697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.8952029,
+    "lng": -87.6339478,
+    "openingHours": [
+     "Monday: 5:00 – 10:00 PM",
+     "Tuesday: 5:00 – 10:00 PM",
+     "Wednesday: 5:00 – 10:00 PM",
+     "Thursday: 5:00 – 10:00 PM",
+     "Friday: 5:00 – 10:30 PM",
+     "Saturday: 5:00 – 10:30 PM",
+     "Sunday: 5:00 – 10:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 312-600-6305",
+    "website": "https://www.gingiechicago.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "da-nang-nhang-nuong": {
+  "at": "2026-12-27",
+  "query": "Nhắng Nướng: Where to Eat Da Nang",
+  "results": [
+   {
+    "id": "ChIJZ7STs9UZQjERIckq_pMlVRE",
+    "name": "Nhắng Nướng",
+    "address": "1054 Ng. Quyền, An Hải, Đà Nẵng 550000, Vietnam",
+    "rating": 4.2,
+    "userRatingsTotal": 553,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1248945789219817761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 16.0608027,
+    "lng": 108.2343115,
+    "openingHours": [
+     "Monday: 4:00 PM – 12:00 AM",
+     "Tuesday: 4:00 PM – 12:00 AM",
+     "Wednesday: 4:00 PM – 12:00 AM",
+     "Thursday: 4:00 PM – 12:00 AM",
+     "Friday: 4:00 PM – 12:00 AM",
+     "Saturday: 4:00 PM – 12:00 AM",
+     "Sunday: 4:00 PM – 12:00 AM"
+    ],
+    "primaryType": "barbecue_restaurant",
+    "types": [
+     "barbecue_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 905 899 715",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJXVObGwAZQjERn5hmslDOWL0",
+    "name": "Nhắng nướng quán cơ sở 2",
+    "address": "130 Nguyễn Tri Phương, Thanh Khê, Đà Nẵng 550000, Vietnam",
+    "rating": 4.5,
+    "userRatingsTotal": 74,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13643881917104691359&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 16.0609488,
+    "lng": 108.2047496,
+    "openingHours": [
+     "Monday: 3:00 PM – 12:00 AM",
+     "Tuesday: 3:00 PM – 12:00 AM",
+     "Wednesday: 3:00 PM – 12:00 AM",
+     "Thursday: 3:00 PM – 12:00 AM",
+     "Friday: 3:00 PM – 12:00 AM",
+     "Saturday: 3:00 PM – 12:00 AM",
+     "Sunday: 3:00 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 905 899 715",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJ-UgnY_QXQjERJTTHpNvcFNw",
+    "name": "Bếp Cuốn Đà Nẵng",
+    "address": "31-33 Trần Bạch Đằng, An Hải, Đà Nẵng 550000, Vietnam",
+    "rating": 4.9,
+    "userRatingsTotal": 19595,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15858543023798826021&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 16.0579628,
+    "lng": 108.2451505,
+    "openingHours": [
+     "Monday: 10:30 AM – 9:00 PM",
+     "Tuesday: 10:30 AM – 9:00 PM",
+     "Wednesday: 10:30 AM – 9:00 PM",
+     "Thursday: 10:30 AM – 9:00 PM",
+     "Friday: 10:30 AM – 9:00 PM",
+     "Saturday: 10:30 AM – 9:00 PM",
+     "Sunday: 10:30 AM – 9:00 PM"
+    ],
+    "primaryType": "vietnamese_restaurant",
+    "types": [
+     "vietnamese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 702 689 989",
+    "website": "https://www.facebook.com/DINNER.LUNCH.BEPCUON/",
+    "gate": "name mismatch — \"Nhắng Nướng: Where to Eat\" vs result name \"Bếp Cuốn Đà Nẵng\""
+   }
+  ]
+ },
+ "damyang-bamboo-forest": {
+  "at": "2026-12-27",
+  "query": "Bamboo Forest Damyang",
+  "results": [
+   {
+    "id": "ChIJe8P5p_LqcTURrVA5YOtPKRk",
+    "name": "Juknokwon",
+    "address": "119 Jungnogwon-ro, Damyang-eup, Damyang, Jeollanam-do, South Korea",
+    "rating": 4.4,
+    "userRatingsTotal": 11306,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1813068197343613101&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.3266303,
+    "lng": 126.9853868,
+    "openingHours": [
+     "Monday: 9:00 AM – 6:00 PM",
+     "Tuesday: 9:00 AM – 6:00 PM",
+     "Wednesday: 9:00 AM – 6:00 PM",
+     "Thursday: 9:00 AM – 6:00 PM",
+     "Friday: 9:00 AM – 6:00 PM",
+     "Saturday: 9:00 AM – 6:00 PM",
+     "Sunday: 9:00 AM – 6:00 PM"
+    ],
+    "primaryType": "park",
+    "types": [
+     "tourist_attraction",
+     "park",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 61-380-2680",
+    "website": "https://www.juknokwon.go.kr/",
+    "gate": "name mismatch — \"Bamboo Forest\" vs result name \"Juknokwon\""
+   },
+   {
+    "id": "ChIJCx5EyxvCcTURWbBm04iWibI",
+    "name": "Damyang Bamboo Park",
+    "address": "148 Binaedong-gil, Geumseong-myeon, Damyang, Jeollanam-do, South Korea",
+    "rating": 3.5,
+    "userRatingsTotal": 107,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12864979324966973529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.336310499999996,
+    "lng": 127.0480254,
+    "openingHours": [
+     "Monday: 9:00 AM – 6:00 PM",
+     "Tuesday: 9:00 AM – 6:00 PM",
+     "Wednesday: 9:00 AM – 6:00 PM",
+     "Thursday: 9:00 AM – 6:00 PM",
+     "Friday: 9:00 AM – 6:00 PM",
+     "Saturday: 9:00 AM – 6:00 PM",
+     "Sunday: 9:00 AM – 6:00 PM"
+    ],
+    "primaryType": "park",
+    "types": [
+     "park",
+     "tourist_attraction",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 61-383-9291",
+    "website": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8b108ddc-d6fe-421a-a2da-5b1de649c19e",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJu-_une3qcTURL0vrYsyfx64",
+    "name": "Damyang Bamboo Festival",
+    "address": "Damyang-eup, Damyang-gun, Jeollanam-do, South Korea",
+    "rating": 4.3,
+    "userRatingsTotal": 72,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12594210583146613551&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.323917,
+    "lng": 126.98539000000001,
+    "primaryType": "event_venue",
+    "types": [
+     "event_venue",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 61-380-3151",
+    "website": "http://www.bamboofestival.co.kr",
+    "gate": "ok"
+   }
+  ]
+ },
+ "delhi-nisaba": {
+  "at": "2026-12-27",
+  "query": "NISABA: Where to Eat Delhi",
+  "results": [
+   {
+    "id": "ChIJFeBdwXjjDDkRDoklpxo61Q8",
+    "name": "NISABA",
+    "address": "Humayun World Heritage Site Museum, Nizamuddin, National Zoological Park, Sundar Nagar, New Delhi, Delhi 110013, India",
+    "rating": 4.5,
+    "userRatingsTotal": 377,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1140881966756104462&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 28.594393099999998,
+    "lng": 77.2441018,
+    "openingHours": [
+     "Monday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM",
+     "Tuesday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM",
+     "Wednesday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM",
+     "Thursday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM",
+     "Friday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM",
+     "Saturday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM",
+     "Sunday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+91 98109 06091",
+    "website": "https://nisabarestaurant.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "dubai-gymkhana-dubai": {
+  "at": "2026-12-27",
+  "query": "Gymkhana Dubai",
+  "results": [
+   {
+    "id": "ChIJdRP15pBDXz4Riactm6HYFwk",
+    "name": "Gymkhana Dubai",
+    "address": "Gate Village Building - 07 - Zaa'beel Second - DIFC - Dubai - United Arab Emirates",
+    "rating": 4.6,
+    "userRatingsTotal": 227,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=655230459410491273&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 25.213551,
+    "lng": 55.2832893,
+    "openingHours": [
+     "Monday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM",
+     "Tuesday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM",
+     "Wednesday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM",
+     "Thursday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM",
+     "Friday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM",
+     "Saturday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM",
+     "Sunday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+971 4 575 4974",
+    "website": "https://gymkhanarestaurants.com/dubai/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "dubai-nobu-the-link-one-za-abeel": {
+  "at": "2026-12-27",
+  "query": "Nobu (The Link, One Za'abeel) Dubai",
+  "results": [
+   {
+    "id": "ChIJS5tOU4dDXz4RY8LgK7wSLjI",
+    "name": "Nobu One Za'abeel",
+    "address": "One - The Link - 24th floor - زعبيل الأولى - زعبيل - دبي - United Arab Emirates",
+    "rating": 4.6,
+    "userRatingsTotal": 298,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3615848150224388707&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 25.2275781,
+    "lng": 55.290918999999995,
+    "openingHours": [
+     "Monday: 12:00 – 3:30 PM, 6:00 PM – 12:00 AM",
+     "Tuesday: 12:00 – 3:30 PM, 6:00 PM – 12:00 AM",
+     "Wednesday: 12:00 – 3:30 PM, 6:00 PM – 12:00 AM",
+     "Thursday: 12:00 – 3:30 PM, 6:00 PM – 12:00 AM",
+     "Friday: 12:00 – 3:30 PM, 6:00 PM – 2:00 AM",
+     "Saturday: 12:00 – 3:30 PM, 6:00 PM – 2:00 AM",
+     "Sunday: 12:00 – 3:30 PM, 6:00 PM – 12:00 AM"
+    ],
+    "primaryType": "asian_fusion_restaurant",
+    "types": [
+     "asian_fusion_restaurant",
+     "lounge_bar",
+     "night_club",
+     "bar",
+     "fusion_restaurant",
+     "asian_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+971 4 666 1617",
+    "website": "https://www.nobuonezaabeel.com/?utm_medium=organic-search&utm_source=gbp&utm_campaign=gbp_ao_y_nobuoooz_pri-mkt_wt__br__kz&utm_content=__&utm_term=&utm_id=bmsip3",
+    "gate": "ok"
+   }
+  ]
+ },
+ "dubai-suteki": {
+  "at": "2026-12-27",
+  "query": "Sutēki: Where to Eat Dubai",
+  "results": [
+   {
+    "id": "ChIJc0GKQN5rXz4R0iw8Ad2BryU",
+    "name": "Sutēki",
+    "address": "Bay Marina - Marina Promenade - Dubai Harbour - Dubai - United Arab Emirates",
+    "rating": 4.7,
+    "userRatingsTotal": 104,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2715531886536174802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 25.096861600000004,
+    "lng": 55.143678099999995,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 6:00 PM – 12:00 AM",
+     "Wednesday: 6:00 PM – 12:00 AM",
+     "Thursday: 6:00 PM – 12:00 AM",
+     "Friday: 6:00 PM – 12:00 AM",
+     "Saturday: 6:00 PM – 12:00 AM",
+     "Sunday: 6:00 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+971 4 332 6730",
+    "website": "https://sutekidubai.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "edinburgh-barry-fish": {
+  "at": "2026-12-27",
+  "query": "Barry Fish: Where to Eat Edinburgh",
+  "results": [
+   {
+    "id": "ChIJwXv9w4y5h0gRAS4ie742tv8",
+    "name": "Barry Fish",
+    "address": "62 Shore, Leith, Edinburgh EH6 6RA, UK",
+    "rating": 4.9,
+    "userRatingsTotal": 1140,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=18425975117170486785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 55.975091199999994,
+    "lng": -3.1711373999999997,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 5:00 – 10:00 PM",
+     "Wednesday: 5:00 – 10:00 PM",
+     "Thursday: 5:00 – 10:00 PM",
+     "Friday: 12:00 – 2:00 PM, 5:00 – 10:00 PM",
+     "Saturday: 12:00 – 2:00 PM, 5:00 – 10:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+44 131 625 0000",
+    "website": "https://barryfish.co.uk/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "fukuoka-fuglen-coffee-keyakidori": {
+  "at": "2026-12-27",
+  "query": "Fuglen Coffee Keyakidori Fukuoka",
+  "results": [
+   {
+    "id": "ChIJrR81NnGTQTURmPGYEp8eBdY",
+    "name": "FUGLEN KEYAKI DŌRI",
+    "address": "3-chōme-10-38 Akasaka, Chuo Ward, Fukuoka, 810-0042, Japan",
+    "rating": 4.4,
+    "userRatingsTotal": 83,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15421766167560778136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 33.5832292,
+    "lng": 130.3878454,
+    "openingHours": [
+     "Monday: 7:00 AM – 10:00 PM",
+     "Tuesday: 7:00 AM – 10:00 PM",
+     "Wednesday: 7:00 AM – 12:00 AM",
+     "Thursday: 7:00 AM – 12:00 AM",
+     "Friday: 7:00 AM – 12:00 AM",
+     "Saturday: 7:00 AM – 12:00 AM",
+     "Sunday: 7:00 AM – 10:00 PM"
+    ],
+    "primaryType": "food_store",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://fuglencoffee.jp/",
+    "gate": "name mismatch — \"Fuglen Coffee Keyakidori\" vs result name \"FUGLEN KEYAKI DŌRI\""
+   },
+   {
+    "id": "ChIJKX39tuWRQTURGIZ835jjSFQ",
+    "name": "FUGLEN FUKUOKA",
+    "address": "Japan, 〒812-0013 Fukuoka, Hakata Ward, Hakataekihigashi, 1-chōme−18−３３ 博多イーストテラス １階",
+    "rating": 4.4,
+    "userRatingsTotal": 1106,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6073354343233127960&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 33.5901097,
+    "lng": 130.4250722,
+    "openingHours": [
+     "Monday: 7:00 AM – 8:00 PM",
+     "Tuesday: 7:00 AM – 8:00 PM",
+     "Wednesday: 7:00 AM – 8:00 PM",
+     "Thursday: 7:00 AM – 8:00 PM",
+     "Friday: 7:00 AM – 10:00 PM",
+     "Saturday: 8:00 AM – 10:00 PM",
+     "Sunday: 8:00 AM – 10:00 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+81 92-292-9155",
+    "website": "https://fuglen.no/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "guadalajara-alcalde": {
+  "at": "2026-12-27",
+  "query": "Alcalde: Where to Eat Guadalajara",
+  "results": [
+   {
+    "id": "ChIJSxhI0W6uKIQRLbizqZhTQuQ",
+    "name": "Restaurante Alcalde",
+    "address": "Av. México 2903, Vallarta Nte., 44690 Guadalajara, Jal., Mexico",
+    "rating": 4.6,
+    "userRatingsTotal": 1788,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16447800704257734701&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 20.6793273,
+    "lng": -103.3897964,
+    "openingHours": [
+     "Monday: 1:30 – 11:00 PM",
+     "Tuesday: 1:30 – 11:00 PM",
+     "Wednesday: 1:30 – 11:00 PM",
+     "Thursday: 1:30 – 11:00 PM",
+     "Friday: 1:30 – 11:00 PM",
+     "Saturday: 1:30 – 11:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "mexican_restaurant",
+    "types": [
+     "mexican_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+52 33 3615 7400",
+    "website": "https://alcalde.com.mx/",
+    "gate": "name mismatch — \"Alcalde: Where to Eat\" vs result name \"Restaurante Alcalde\""
+   },
+   {
+    "id": "ChIJI7isV6uxKIQRO9VZx4RdRYQ",
+    "name": "Restaurante Los Ilustres",
+    "address": "Av. Alcalde 118, Zona Centro, 44100 Guadalajara, Jal., Mexico",
+    "rating": 4.6,
+    "userRatingsTotal": 2264,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9531127011261142331&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 20.6781676,
+    "lng": -103.34733489999999,
+    "openingHours": [
+     "Monday: 8:00 AM – 10:00 PM",
+     "Tuesday: 8:00 AM – 10:00 PM",
+     "Wednesday: 8:00 AM – 10:00 PM",
+     "Thursday: 8:00 AM – 10:00 PM",
+     "Friday: 8:00 AM – 10:00 PM",
+     "Saturday: 8:00 AM – 10:00 PM",
+     "Sunday: 8:00 AM – 6:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "coffee_shop",
+     "cafe",
+     "bakery",
+     "food_store",
+     "bar",
+     "food",
+     "point_of_interest",
+     "store",
+     "establishment"
+    ],
+    "phone": "+52 33 1711 6071",
+    "website": "http://losilustres.mx/",
+    "gate": "name mismatch — \"Alcalde: Where to Eat\" vs result name \"Restaurante Los Ilustres\""
+   },
+   {
+    "id": "ChIJ06ucO7uxKIQRBIOa-J2DY3o",
+    "name": "Casa Dolores - Paseo Alcalde",
+    "address": "Av. Alcalde 22, Centro, 44100 Guadalajara, Jal., Mexico",
+    "rating": 4.3,
+    "userRatingsTotal": 2067,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=8819037209825542916&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 20.679998299999998,
+    "lng": -103.34698329999999,
+    "openingHours": [
+     "Monday: 8:00 AM – 10:00 PM",
+     "Tuesday: 8:00 AM – 10:00 PM",
+     "Wednesday: 8:00 AM – 10:00 PM",
+     "Thursday: 8:00 AM – 10:00 PM",
+     "Friday: 8:00 AM – 10:00 PM",
+     "Saturday: 8:00 AM – 10:00 PM",
+     "Sunday: 8:00 AM – 7:00 PM"
+    ],
+    "primaryType": "mexican_restaurant",
+    "types": [
+     "mexican_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+52 33 1001 8581",
+    "website": "https://casadolores.mx/",
+    "gate": "name mismatch — \"Alcalde: Where to Eat\" vs result name \"Casa Dolores - Paseo Alcalde\""
+   }
+  ]
+ },
+ "gyeongju-history": {
+  "at": "2026-12-27",
+  "query": "History Gyeongju",
+  "results": [
+   {
+    "id": "ChIJRawRj0NOZjURV-Bwn4zSng4",
+    "name": "Gyeongju National Museum",
+    "address": "186 Iljeong-ro, Gyeongju, Gyeongsangbuk-do, South Korea",
+    "rating": 4.6,
+    "userRatingsTotal": 13551,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1053510864263503959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.8293965,
+    "lng": 129.2279056,
+    "openingHours": [
+     "Monday: 10:00 AM – 6:00 PM",
+     "Tuesday: 10:00 AM – 6:00 PM",
+     "Wednesday: 10:00 AM – 6:00 PM",
+     "Thursday: 10:00 AM – 6:00 PM",
+     "Friday: 10:00 AM – 6:00 PM",
+     "Saturday: 10:00 AM – 6:00 PM",
+     "Sunday: 10:00 AM – 6:00 PM"
+    ],
+    "primaryType": "museum",
+    "types": [
+     "tourist_attraction",
+     "museum",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 54-740-7500",
+    "website": "https://gyeongju.museum.go.kr/",
+    "gate": "name mismatch — \"History\" vs result name \"Gyeongju National Museum\""
+   },
+   {
+    "id": "ChIJa4qtrmdOZjURguRnUl7UqSg",
+    "name": "Cheomseongdae Observatory",
+    "address": "839-1 Inwang-dong, Gyeongju, Gyeongsangbuk-do, South Korea",
+    "rating": 4.5,
+    "userRatingsTotal": 20779,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2930106534155773058&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.8347306,
+    "lng": 129.2190014,
+    "openingHours": [
+     "Monday: 9:00 AM – 10:00 PM",
+     "Tuesday: 9:00 AM – 10:00 PM",
+     "Wednesday: 9:00 AM – 10:00 PM",
+     "Thursday: 9:00 AM – 10:00 PM",
+     "Friday: 9:00 AM – 10:00 PM",
+     "Saturday: 9:00 AM – 10:00 PM",
+     "Sunday: 9:00 AM – 10:00 PM"
+    ],
+    "primaryType": "historical_place",
+    "types": [
+     "historical_place",
+     "tourist_attraction",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://korean.visitkorea.or.kr/detail/detail_view.do?cotid=9d506d09-62ec-40d4-87a2-a0fd35b25b80&utm_source=googlemap",
+    "gate": "name mismatch — \"History\" vs result name \"Cheomseongdae Observatory\""
+   },
+   {
+    "id": "ChIJOSwEWVxOZjURM3FRl1V9wSw",
+    "name": "Cheonmachong",
+    "address": "14 Gyerim-ro, Hwangnam-dong, Gyeongju, Gyeongsangbuk-do, South Korea",
+    "rating": 4.4,
+    "userRatingsTotal": 4393,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3224996614738374963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.8385785,
+    "lng": 129.2105215,
+    "openingHours": [
+     "Monday: 9:00 AM – 6:00 PM",
+     "Tuesday: 9:00 AM – 6:00 PM",
+     "Wednesday: 9:00 AM – 6:00 PM",
+     "Thursday: 9:00 AM – 6:00 PM",
+     "Friday: 9:00 AM – 6:00 PM",
+     "Saturday: 9:00 AM – 6:00 PM",
+     "Sunday: 9:00 AM – 6:00 PM"
+    ],
+    "types": [
+     "historical_landmark",
+     "tourist_attraction",
+     "historical_place",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+82 54-750-8660",
+    "website": "https://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?menuNo=211&classId=TOUR&itemId=T0000005",
+    "gate": "name mismatch — \"History\" vs result name \"Cheonmachong\""
+   }
+  ]
+ },
+ "ho-chi-minh-city-6seven-restaurant": {
+  "at": "2026-12-27",
+  "query": "6Seven Restaurant: Where to Eat Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJ_Ub2SdcldTERgmRXRewo7Ok",
+    "name": "6Seven Restaurant",
+    "address": "68 Đ. Số 23, Tân Mỹ, Hồ Chí Minh 700000, Vietnam",
+    "rating": 4.5,
+    "userRatingsTotal": 240,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16855892500581672066&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.7148474,
+    "lng": 106.7294878,
+    "openingHours": [
+     "Monday: 6:30 AM – 10:00 PM",
+     "Tuesday: 6:30 AM – 10:00 PM",
+     "Wednesday: 6:30 AM – 10:00 PM",
+     "Thursday: 6:30 AM – 10:00 PM",
+     "Friday: 6:30 AM – 10:00 PM",
+     "Saturday: 6:30 AM – 10:00 PM",
+     "Sunday: 6:30 AM – 10:00 PM"
+    ],
+    "primaryType": "steak_house",
+    "types": [
+     "steak_house",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 911 236 767",
+    "website": "https://6seven.vn/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-a-by-tung": {
+  "at": "2026-12-27",
+  "query": "A by TUNG Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJKX8tRwkpdTERV87b3PtSHg4",
+    "name": "Å by TUNG",
+    "address": "31-33 Đặng Dung, Tân Định, Hồ Chí Minh 70000, Vietnam",
+    "rating": 4.8,
+    "userRatingsTotal": 924,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1017341807527972439&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.792513999999999,
+    "lng": 106.6905869,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 6:00 – 11:30 PM",
+     "Wednesday: 6:00 – 11:30 PM",
+     "Thursday: 6:00 – 11:30 PM",
+     "Friday: 6:00 – 11:30 PM",
+     "Saturday: 6:00 – 11:30 PM",
+     "Sunday: 6:00 – 11:30 PM"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 982 808 533",
+    "website": "https://www.abytung.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-banh-canh-cua-ba-ba": {
+  "at": "2026-12-27",
+  "query": "Bánh Canh Cua Bà Ba: Where to Eat Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJ9fj-0j0vdTERBjWey60OKL8",
+    "name": "Crab noodle Ba ba",
+    "address": "84/6 Nguyễn Biểu, Chợ Quán, Hồ Chí Minh, Vietnam",
+    "rating": 4.6,
+    "userRatingsTotal": 1580,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13774275599920936198&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.755167799999999,
+    "lng": 106.68458199999999,
+    "openingHours": [
+     "Monday: 8:00 AM – 8:00 PM",
+     "Tuesday: 8:00 AM – 8:00 PM",
+     "Wednesday: 8:00 AM – 8:00 PM",
+     "Thursday: 8:00 AM – 8:00 PM",
+     "Friday: 8:00 AM – 8:00 PM",
+     "Saturday: 8:00 AM – 8:00 PM",
+     "Sunday: 8:00 AM – 8:00 PM"
+    ],
+    "primaryType": "bistro",
+    "types": [
+     "bistro",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 902 994 946",
+    "website": "https://www.facebook.com/banhcanhcuababa",
+    "gate": "name mismatch — \"Bánh Canh Cua Bà Ba: Where to Eat\" vs result name \"Crab noodle Ba ba\""
+   }
+  ]
+ },
+ "ho-chi-minh-city-com-tam-nguyen-van-cu": {
+  "at": "2026-12-27",
+  "query": "Cơm Tấm Nguyễn Văn Cừ: Where to Eat Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJceyE634vdTERO_tDiCJDyJw",
+    "name": "Cơm tấm Nguyễn Văn Cừ",
+    "address": "74 Nguyễn Văn Cừ, Cầu Ông Lãnh, Hồ Chí Minh, Vietnam",
+    "rating": 3.5,
+    "userRatingsTotal": 2582,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11297353480852994875&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.756867,
+    "lng": 106.685172,
+    "openingHours": [
+     "Monday: 7:00 AM – 3:00 PM",
+     "Tuesday: 7:00 AM – 3:00 PM",
+     "Wednesday: 7:00 AM – 3:00 PM",
+     "Thursday: 7:00 AM – 3:00 PM",
+     "Friday: 7:00 AM – 3:00 PM",
+     "Saturday: 7:00 AM – 3:00 PM",
+     "Sunday: 7:00 AM – 3:00 PM"
+    ],
+    "primaryType": "korean_restaurant",
+    "types": [
+     "korean_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 28 6680 7474",
+    "website": "https://comtamnguyenvancu.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-do-1-lon-quan": {
+  "at": "2026-12-27",
+  "query": "Đô 1 Lon Quán Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJQcwTFzApdTERXDP3rVRjpuA",
+    "name": "Đô 1 Lon",
+    "address": "513/37 Phạm Văn Đồng, phường 13, Bình Thạnh ( Ngã tư, Đ. Đặng Thuỳ Trâm và Đường Ray, Bình Thạnh, Hồ Chí Minh, Vietnam",
+    "rating": 4.2,
+    "userRatingsTotal": 101,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16187735125976888156&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.8243032,
+    "lng": 106.7039524,
+    "openingHours": [
+     "Monday: 4:00 – 11:50 PM",
+     "Tuesday: 4:00 – 11:50 PM",
+     "Wednesday: 4:00 – 11:50 PM",
+     "Thursday: 4:00 – 11:50 PM",
+     "Friday: 4:00 – 11:50 PM",
+     "Saturday: 4:00 – 11:50 PM",
+     "Sunday: 4:00 – 11:50 PM"
+    ],
+    "primaryType": "brewpub",
+    "types": [
+     "brewpub",
+     "cafeteria",
+     "pub",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 788 555 564",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-gem-cafe": {
+  "at": "2026-12-27",
+  "query": "GEM Café Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJUyiYJNopdTERbwIsc_WjV1M",
+    "name": "GEM Cafe",
+    "address": "8 Nguyễn Bỉnh Khiêm, Phường, Sài Gòn, Hồ Chí Minh 70000, Vietnam",
+    "rating": 3.5,
+    "userRatingsTotal": 337,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6005448902716424815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.7901358,
+    "lng": 106.7023754,
+    "openingHours": [
+     "Monday: 7:30 AM – 10:00 PM",
+     "Tuesday: 7:30 AM – 10:00 PM",
+     "Wednesday: 7:30 AM – 10:00 PM",
+     "Thursday: 7:30 AM – 10:00 PM",
+     "Friday: 7:30 AM – 10:00 PM",
+     "Saturday: 7:30 AM – 10:00 PM",
+     "Sunday: 7:30 AM – 10:00 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 901 335 553",
+    "website": "http://facebook.com/gemcafe.com.vn",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-ippudo-le-thanh-ton": {
+  "at": "2026-12-27",
+  "query": "IPPUDO Le Thanh Ton Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJzdCbRRMvdTERldt5s0n_L-4",
+    "name": "Ramen IPPUDO Le Thanh Ton",
+    "address": "17/5 Lê Thánh Tôn, Sài Gòn, Hồ Chí Minh 700000, Vietnam",
+    "rating": 4.9,
+    "userRatingsTotal": 7297,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17163217396941052821&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.7801253,
+    "lng": 106.7044579,
+    "openingHours": [
+     "Monday: 11:00 AM – 12:00 AM",
+     "Tuesday: 11:00 AM – 12:00 AM",
+     "Wednesday: 11:00 AM – 12:00 AM",
+     "Thursday: 11:00 AM – 12:00 AM",
+     "Friday: 11:00 AM – 12:00 AM",
+     "Saturday: 11:00 AM – 12:00 AM",
+     "Sunday: 11:00 AM – 12:00 AM"
+    ],
+    "primaryType": "ramen_restaurant",
+    "types": [
+     "ramen_restaurant",
+     "noodle_shop",
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 1900 633337",
+    "website": "https://www.tablecheck.com/en/ippudo-hcm-le-thanh-ton/reserve/landing",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-la-scene": {
+  "at": "2026-12-27",
+  "query": "La Scène Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJX94rhvEpdTERi0re-O9gi3k",
+    "name": "La Scène - French Bistro x HiFi Listening Room",
+    "address": "27 Trần Quang Long, Thạnh Mỹ Tây, Hồ Chí Minh, Vietnam",
+    "rating": 4.9,
+    "userRatingsTotal": 226,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=8758200484140829323&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.791896,
+    "lng": 106.7114742,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 5:00 PM – 12:00 AM",
+     "Wednesday: 5:00 PM – 12:00 AM",
+     "Thursday: 5:00 PM – 12:00 AM",
+     "Friday: 5:00 PM – 2:00 AM",
+     "Saturday: 11:30 AM – 2:00 AM",
+     "Sunday: 11:30 AM – 12:00 AM"
+    ],
+    "primaryType": "french_restaurant",
+    "types": [
+     "french_restaurant",
+     "european_restaurant",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 369 349 294",
+    "website": "https://taplink.cc/lascene",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-ngam-cafe": {
+  "at": "2026-12-27",
+  "query": "Ngam Cafe Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJtWNaUgAvdTER9SyDZFiSmx4",
+    "name": "ngâm CAFE",
+    "address": "193/19 Nam Kỳ Khởi Nghĩa, Xuân Hòa, Hồ Chí Minh, Vietnam",
+    "rating": 4.2,
+    "userRatingsTotal": 2725,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2205517350869085429&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.7864405,
+    "lng": 106.6861926,
+    "openingHours": [
+     "Monday: Open 24 hours",
+     "Tuesday: Open 24 hours",
+     "Wednesday: Open 24 hours",
+     "Thursday: Open 24 hours",
+     "Friday: Open 24 hours",
+     "Saturday: Open 24 hours",
+     "Sunday: Open 24 hours"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 774 639 061",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJtbQcWQAvdTERTFx-pvVFC60",
+    "name": "Nhâm Café",
+    "address": "91/1 Hoà Hưng, Hòa Hưng, Hồ Chí Minh, Vietnam",
+    "rating": 4.2,
+    "userRatingsTotal": 3490,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12469136914667953228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.778996699999999,
+    "lng": 106.67482439999999,
+    "openingHours": [
+     "Monday: Open 24 hours",
+     "Tuesday: Open 24 hours",
+     "Wednesday: Open 24 hours",
+     "Thursday: Open 24 hours",
+     "Friday: Open 24 hours",
+     "Saturday: Open 24 hours",
+     "Sunday: Open 24 hours"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 982 784 657",
+    "gate": "name mismatch — \"Ngam Cafe\" vs result name \"Nhâm Café\""
+   },
+   {
+    "id": "ChIJs5nFud4udTER7zMITe9vHn8",
+    "name": "Ngẫm Cafe",
+    "address": "120/6 Trần Quốc Thảo, Xuân Hòa, Hồ Chí Minh 02888, Vietnam",
+    "rating": 4.6,
+    "userRatingsTotal": 173,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9159881765698417647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.785470900000002,
+    "lng": 106.68363749999999,
+    "openingHours": [
+     "Monday: 8:00 AM – 10:00 PM",
+     "Tuesday: 8:30 AM – 10:00 PM",
+     "Wednesday: 8:00 AM – 10:00 PM",
+     "Thursday: 8:00 AM – 10:00 PM",
+     "Friday: 8:00 AM – 10:00 PM",
+     "Saturday: 8:00 AM – 10:00 PM",
+     "Sunday: 8:00 AM – 10:00 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-nham-cafe": {
+  "at": "2026-12-27",
+  "query": "Nhâm Café Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJtbQcWQAvdTERTFx-pvVFC60",
+    "name": "Nhâm Café",
+    "address": "91/1 Hoà Hưng, Hòa Hưng, Hồ Chí Minh, Vietnam",
+    "rating": 4.2,
+    "userRatingsTotal": 3490,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12469136914667953228&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.778996699999999,
+    "lng": 106.67482439999999,
+    "openingHours": [
+     "Monday: Open 24 hours",
+     "Tuesday: Open 24 hours",
+     "Wednesday: Open 24 hours",
+     "Thursday: Open 24 hours",
+     "Friday: Open 24 hours",
+     "Saturday: Open 24 hours",
+     "Sunday: Open 24 hours"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 982 784 657",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-nom": {
+  "at": "2026-12-27",
+  "query": "NÔM: Where to Eat Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJBXnLukwpdTER55hjwySd-9w",
+    "name": "NÔM Dining",
+    "address": "53 Đ. Trần Nhật Duật, Tân Định, Hồ Chí Minh 71008, Vietnam",
+    "rating": 4.9,
+    "userRatingsTotal": 487,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15923493688720988391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.7940484,
+    "lng": 106.68962719999999,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 4:00 – 11:00 PM",
+     "Wednesday: 4:00 – 11:00 PM",
+     "Thursday: 4:00 – 11:00 PM",
+     "Friday: 4:00 – 11:00 PM",
+     "Saturday: 4:00 – 11:00 PM",
+     "Sunday: 4:00 – 11:00 PM"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 375 302 053",
+    "website": "https://nomdining.com/",
+    "gate": "name mismatch — \"NÔM: Where to Eat\" vs result name \"NÔM Dining\""
+   },
+   {
+    "id": "ChIJcwyUxjgvdTERFwXMvGKDY0U",
+    "name": "Bếp Mẹ Ỉn",
+    "address": "136/9 Lê Thánh Tôn, Bến Thành, Hồ Chí Minh, Vietnam",
+    "rating": 4.6,
+    "userRatingsTotal": 13878,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4999984471408903447&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.7738567,
+    "lng": 106.6980798,
+    "openingHours": [
+     "Monday: 10:30 AM – 10:30 PM",
+     "Tuesday: 10:30 AM – 10:30 PM",
+     "Wednesday: 10:30 AM – 10:30 PM",
+     "Thursday: 10:30 AM – 10:30 PM",
+     "Friday: 10:30 AM – 10:30 PM",
+     "Saturday: 10:30 AM – 10:30 PM",
+     "Sunday: 10:30 AM – 10:30 PM"
+    ],
+    "primaryType": "vietnamese_restaurant",
+    "types": [
+     "vietnamese_restaurant",
+     "family_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 28 2211 1119",
+    "website": "https://bep.mein.vn/",
+    "gate": "name mismatch — \"NÔM: Where to Eat\" vs result name \"Bếp Mẹ Ỉn\""
+   },
+   {
+    "id": "ChIJT6hkLNYpdTERqbm5Pi4esfo",
+    "name": "SÂM Saigon",
+    "address": "51 Đ. Trần Nhật Duật, Tân Định, Hồ Chí Minh 70000, Vietnam",
+    "rating": 4.9,
+    "userRatingsTotal": 843,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=18064252764329458089&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.793999,
+    "lng": 106.68960539999999,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 6:00 PM – 12:00 AM",
+     "Wednesday: 6:00 PM – 12:00 AM",
+     "Thursday: 6:00 PM – 12:00 AM",
+     "Friday: 6:00 PM – 12:00 AM",
+     "Saturday: 5:30 PM – 12:00 AM",
+     "Sunday: 5:30 PM – 12:00 AM"
+    ],
+    "primaryType": "asian_fusion_restaurant",
+    "types": [
+     "asian_fusion_restaurant",
+     "asian_restaurant",
+     "fusion_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 392 880 951",
+    "website": "https://sam-saigon.com/en",
+    "gate": "name mismatch — \"NÔM: Where to Eat\" vs result name \"SÂM Saigon\""
+   }
+  ]
+ },
+ "ho-chi-minh-city-om-nuong-ba-son": {
+  "at": "2026-12-27",
+  "query": "OM Nướng Ba Son: Where to Eat Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJXXowUWsvdTER2yc9iA_RfxU",
+    "name": "OM Nướng - Ba Son",
+    "address": "Công viên Bờ Sông, Thủ Thiêm, An Khánh, Hồ Chí Minh, Vietnam",
+    "rating": 4.5,
+    "userRatingsTotal": 2209,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1549186661479163867&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.778712800000001,
+    "lng": 106.7109589,
+    "openingHours": [
+     "Monday: 4:30 – 11:45 PM",
+     "Tuesday: 4:30 – 11:45 PM",
+     "Wednesday: 4:30 – 11:45 PM",
+     "Thursday: 4:30 – 11:45 PM",
+     "Friday: 4:30 – 11:45 PM",
+     "Saturday: 4:30 – 11:45 PM",
+     "Sunday: 4:30 – 11:45 PM"
+    ],
+    "primaryType": "barbecue_restaurant",
+    "types": [
+     "barbecue_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 1900 255869",
+    "website": "http://omnuong.vn/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-pot-au-pho-2-0": {
+  "at": "2026-12-27",
+  "query": "Pot au Phở 2.0 Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJQfXuDQAvdTERRuUR8Xuwujw",
+    "name": "POT AU PHO 2.0",
+    "address": "91 Tôn Thất Đạm, Sài Gòn, Hồ Chí Minh, Vietnam",
+    "rating": 4.7,
+    "userRatingsTotal": 53,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4376004034315806022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.771765,
+    "lng": 106.70287499999999,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 5:00 – 11:30 PM",
+     "Thursday: 5:00 – 11:30 PM",
+     "Friday: 5:00 – 11:30 PM",
+     "Saturday: 5:00 – 9:30 PM",
+     "Sunday: 5:00 – 11:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-raum-brunch-cafe": {
+  "at": "2026-12-27",
+  "query": "Raum Brunch Cafe: Where to Eat Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJf5dULuwldTERhbtf7fImTZo",
+    "name": "Raum Brunch Cafe - Tan My",
+    "address": "27 Đường số 16, Khu đô thị Phú Mỹ Hưng, Tân Mỹ, Hồ Chí Minh, Vietnam",
+    "rating": 4.3,
+    "userRatingsTotal": 485,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11118585879854037893&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.723896,
+    "lng": 106.7290105,
+    "openingHours": [
+     "Monday: 8:00 AM – 9:00 PM",
+     "Tuesday: 8:00 AM – 9:00 PM",
+     "Wednesday: 8:00 AM – 9:00 PM",
+     "Thursday: 8:00 AM – 9:00 PM",
+     "Friday: 8:00 AM – 9:00 PM",
+     "Saturday: 8:00 AM – 9:00 PM",
+     "Sunday: 8:00 AM – 9:00 PM"
+    ],
+    "primaryType": "brunch_restaurant",
+    "types": [
+     "brunch_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 784 421 080",
+    "website": "https://www.instagram.com/raum.brunchcafe/",
+    "gate": "name mismatch — \"Raum Brunch Cafe: Where to Eat\" vs result name \"Raum Brunch Cafe - Tan My\""
+   }
+  ]
+ },
+ "ho-chi-minh-city-saigon-zoo-and-botanical-gardens": {
+  "at": "2026-12-27",
+  "query": "Saigon Zoo and Botanical Gardens (Thao Cam Vien) Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJx7wwM0svdTERjuH2a9dkuU0",
+    "name": "Saigon Zoo & Botanical Gardens",
+    "address": "2 Nguyễn Bỉnh Khiêm, Sài Gòn, Hồ Chí Minh 700000, Vietnam",
+    "rating": 4.3,
+    "userRatingsTotal": 37634,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5600618488004010382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.787334399999999,
+    "lng": 106.70505659999999,
+    "openingHours": [
+     "Monday: 7:00 AM – 6:30 PM",
+     "Tuesday: 7:00 AM – 6:30 PM",
+     "Wednesday: 7:00 AM – 6:30 PM",
+     "Thursday: 7:00 AM – 6:30 PM",
+     "Friday: 7:00 AM – 6:30 PM",
+     "Saturday: 7:00 AM – 6:30 PM",
+     "Sunday: 7:00 AM – 6:30 PM"
+    ],
+    "primaryType": "zoo",
+    "types": [
+     "zoo",
+     "tourist_attraction",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 28 3829 1425",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-social-club-rooftop-bar": {
+  "at": "2026-12-27",
+  "query": "Social Club Rooftop Bar Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJO9BqXjYvdTERVrVlBcU1Ccc",
+    "name": "Social Club Rooftop Bar",
+    "address": "76 78 Nguyễn Thị Minh Khai, St, Xuân Hòa, Hồ Chí Minh 70000, Vietnam",
+    "rating": 4.6,
+    "userRatingsTotal": 2918,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14342053608653436246&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.7824226,
+    "lng": 106.6973331,
+    "openingHours": [
+     "Monday: 3:00 PM – 12:00 AM",
+     "Tuesday: 3:00 PM – 12:00 AM",
+     "Wednesday: 3:00 PM – 12:00 AM",
+     "Thursday: 3:00 PM – 12:00 AM",
+     "Friday: 3:00 PM – 1:00 AM",
+     "Saturday: 3:00 PM – 1:00 AM",
+     "Sunday: 3:00 PM – 12:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 28 3989 8888",
+    "website": "https://www.hoteldesartssaigon.com/restaurants-bars/social-club-rooftop-bar/?utm_source=google&utm_medium=organic&utm_campaign=gbp-social-club",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-the-running-bean": {
+  "at": "2026-12-27",
+  "query": "The Running Bean Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJ6Uq31EYvdTERN7N12l_J-yo",
+    "name": "The Running Bean - Coffee and Brunch",
+    "address": "115 Hồ Tùng Mậu, Sài Gòn, Hồ Chí Minh 70000, Vietnam",
+    "rating": 4.7,
+    "userRatingsTotal": 6228,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3097290582271570743&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.772858399999999,
+    "lng": 106.7032662,
+    "openingHours": [
+     "Monday: 7:30 AM – 10:00 PM",
+     "Tuesday: 7:30 AM – 10:00 PM",
+     "Wednesday: 7:30 AM – 10:00 PM",
+     "Thursday: 7:30 AM – 10:00 PM",
+     "Friday: 7:30 AM – 10:00 PM",
+     "Saturday: 7:30 AM – 10:00 PM",
+     "Sunday: 7:30 AM – 10:00 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "brunch_restaurant",
+     "dessert_shop",
+     "confectionery",
+     "food_store",
+     "restaurant",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 28 3915 0055",
+    "website": "https://www.ampersand.vn/therunningbeansg",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJbZibl2QvdTERpAnl0Vxjk5Q",
+    "name": "The Running Bean - Coffee and Brunch",
+    "address": "33 Mạc Thị Bưởi, Sài Gòn, Hồ Chí Minh 70000, Vietnam",
+    "rating": 4.7,
+    "userRatingsTotal": 3674,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10706009989499390372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.775248999999999,
+    "lng": 106.704888,
+    "openingHours": [
+     "Monday: 7:30 AM – 10:00 PM",
+     "Tuesday: 7:30 AM – 10:00 PM",
+     "Wednesday: 7:30 AM – 10:00 PM",
+     "Thursday: 7:30 AM – 10:00 PM",
+     "Friday: 7:30 AM – 10:00 PM",
+     "Saturday: 7:30 AM – 10:00 PM",
+     "Sunday: 7:30 AM – 10:00 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "brunch_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 28 7300 3633",
+    "website": "https://www.ampersand.vn/therunningbeansg",
+    "gate": "ok"
+   }
+  ]
+ },
+ "ho-chi-minh-city-yakiuo-ishikawa": {
+  "at": "2026-12-27",
+  "query": "Yakiuo Ishikawa Ho Chi Minh City",
+  "results": [
+   {
+    "id": "ChIJm2HwIwAvdTEROBjNeKjzFyU",
+    "name": "Yakiuo Ishikawa Saigon",
+    "address": "38 Thái Văn Lung, Sài Gòn, Hồ Chí Minh 700000, Vietnam",
+    "rating": 4.9,
+    "userRatingsTotal": 1113,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2672872808774441016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 10.780332999999999,
+    "lng": 106.703633,
+    "openingHours": [
+     "Monday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+     "Tuesday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+     "Wednesday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+     "Thursday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+     "Friday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+     "Saturday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM",
+     "Sunday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 933 828 768",
+    "website": "https://yakiuosaigon.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "hoi-an-ancient-town": {
+  "at": "2026-12-27",
+  "query": "Hoi An Ancient Town: Vietnam Travel Guide Hoi An",
+  "results": [
+   {
+    "id": "ChIJLUlfw30OQjER32jWkRuwRAo",
+    "name": "Hoi An Night Market",
+    "address": "3 Nguyễn Hoàng, An Hội, Hội An, Đà Nẵng, Vietnam",
+    "rating": 4.4,
+    "userRatingsTotal": 50454,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=739909871252957407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 15.875503,
+    "lng": 108.3262087,
+    "openingHours": [
+     "Monday: 9:00 AM – 10:00 PM",
+     "Tuesday: 9:00 AM – 10:00 PM",
+     "Wednesday: 9:00 AM – 10:00 PM",
+     "Thursday: 9:00 AM – 10:00 PM",
+     "Friday: 9:00 AM – 10:00 PM",
+     "Saturday: 9:00 AM – 10:00 PM",
+     "Sunday: 9:00 AM – 10:00 PM"
+    ],
+    "types": [
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Hoi An Ancient Town: Vietnam Travel Guide\" vs result name \"Hoi An Night Market\""
+   },
+   {
+    "id": "ChIJV1gLTkAPQjERv9iLGPKG9T4",
+    "name": "Hoi An Private Tour Guides",
+    "address": "186/16 Trần Phú, Old Town, Hội An, Đà Nẵng, Vietnam",
+    "rating": 5,
+    "userRatingsTotal": 222,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4536680573997668543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 15.877592700000001,
+    "lng": 108.32629759999999,
+    "openingHours": [
+     "Monday: 9:30 AM – 3:30 PM",
+     "Tuesday: 9:30 AM – 3:30 PM",
+     "Wednesday: 9:30 AM – 3:30 PM",
+     "Thursday: 9:30 AM – 3:30 PM",
+     "Friday: 9:30 AM – 3:30 PM",
+     "Saturday: 9:30 AM – 3:30 PM",
+     "Sunday: 9:30 AM – 3:30 PM"
+    ],
+    "types": [
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+84 932 199 923",
+    "website": "http://www.hoianprivatetourguides.com/",
+    "gate": "name mismatch — \"Hoi An Ancient Town: Vietnam Travel Guide\" vs result name \"Hoi An Private Tour Guides\""
+   },
+   {
+    "id": "ChIJO2IS0c8NQjER2VreJxjkLjQ",
+    "name": "Venus Travel - Hoi An Tour Operator & Vietnam DMC",
+    "address": "429A Cửa Đại, Hội An Đông, Đà Nẵng 560000, Vietnam",
+    "rating": 5,
+    "userRatingsTotal": 3710,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3760193531300174553&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 15.8802339,
+    "lng": 108.3392203,
+    "openingHours": [
+     "Monday: 7:00 AM – 9:00 PM",
+     "Tuesday: 7:00 AM – 9:00 PM",
+     "Wednesday: 7:00 AM – 9:00 PM",
+     "Thursday: 7:00 AM – 9:00 PM",
+     "Friday: 7:00 AM – 9:00 PM",
+     "Saturday: 7:00 AM – 9:00 PM",
+     "Sunday: 7:00 AM – 9:00 PM"
+    ],
+    "primaryType": "tour_agency",
+    "types": [
+     "tourist_information_center",
+     "tour_agency",
+     "travel_agency",
+     "transportation_service",
+     "point_of_interest",
+     "service",
+     "establishment"
+    ],
+    "phone": "+84 905 775 088",
+    "website": "http://venusvietnamtravel.com/",
+    "gate": "name mismatch — \"Hoi An Ancient Town: Vietnam Travel Guide\" vs result name \"Venus Travel - Hoi An Tour Operator & Vietnam DMC\""
+   }
+  ]
+ },
+ "hoi-an-central-market-hoi-an": {
+  "at": "2026-12-27",
+  "query": "Hoi An Central Market: Vietnam Travel Guide Hoi An",
+  "results": [
+   {
+    "id": "ChIJ1-8yI5QPQjERpwGEmxgjVH4",
+    "name": "Central Market Hội An",
+    "address": "49 Nguyễn Phúc Tần, An Hội, Hội An, Đà Nẵng 50000, Vietnam",
+    "rating": 4.9,
+    "userRatingsTotal": 471,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9102939335417921959&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 15.875027000000001,
+    "lng": 108.32617200000001,
+    "openingHours": [
+     "Monday: 9:00 AM – 9:00 PM",
+     "Tuesday: 9:00 AM – 9:00 PM",
+     "Wednesday: 9:00 AM – 9:00 PM",
+     "Thursday: 9:00 AM – 9:00 PM",
+     "Friday: 9:00 AM – 9:00 PM",
+     "Saturday: 9:00 AM – 9:00 PM",
+     "Sunday: 9:00 AM – 9:00 PM"
+    ],
+    "primaryType": "store",
+    "types": [
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Hoi An Central Market: Vietnam Travel Guide\" vs result name \"Central Market Hội An\""
+   },
+   {
+    "id": "ChIJLUlfw30OQjER32jWkRuwRAo",
+    "name": "Hoi An Night Market",
+    "address": "3 Nguyễn Hoàng, An Hội, Hội An, Đà Nẵng, Vietnam",
+    "rating": 4.4,
+    "userRatingsTotal": 50454,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=739909871252957407&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 15.875503,
+    "lng": 108.3262087,
+    "openingHours": [
+     "Monday: 9:00 AM – 10:00 PM",
+     "Tuesday: 9:00 AM – 10:00 PM",
+     "Wednesday: 9:00 AM – 10:00 PM",
+     "Thursday: 9:00 AM – 10:00 PM",
+     "Friday: 9:00 AM – 10:00 PM",
+     "Saturday: 9:00 AM – 10:00 PM",
+     "Sunday: 9:00 AM – 10:00 PM"
+    ],
+    "types": [
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Hoi An Central Market: Vietnam Travel Guide\" vs result name \"Hoi An Night Market\""
+   },
+   {
+    "id": "ChIJVfhFpH8OQjERIOvtW3KGo0A",
+    "name": "Central Market Food Hall",
+    "address": "48 Đ. Bạch Đằng, Old Town, Hội An, Đà Nẵng, Vietnam",
+    "rating": 4.4,
+    "userRatingsTotal": 50,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4657714265357937440&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 15.876133999999999,
+    "lng": 108.33057409999999,
+    "primaryType": "asian_restaurant",
+    "types": [
+     "asian_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "name mismatch — \"Hoi An Central Market: Vietnam Travel Guide\" vs result name \"Central Market Food Hall\""
+   }
+  ]
+ },
+ "hong-kong-ankoma": {
+  "at": "2026-12-27",
+  "query": "Ankôma: Where to Eat Hong Kong",
+  "results": [
+   {
+    "id": "ChIJ_dxUj-ABBDQRWKxp3BLM9D8",
+    "name": "Ankoma",
+    "address": "Hong Kong, Hong Kong Island, Causeway Bay, Hoi Ping Rd, 1號16/F, CUBUS",
+    "rating": 4.5,
+    "userRatingsTotal": 81,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4608532700086250584&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.277810799999997,
+    "lng": 114.18527359999999,
+    "openingHours": [
+     "Monday: 6:30 – 11:00 PM",
+     "Tuesday: 6:30 – 11:00 PM",
+     "Wednesday: 6:30 – 11:00 PM",
+     "Thursday: 6:30 – 11:00 PM",
+     "Friday: 6:30 – 11:00 PM",
+     "Saturday: 6:30 – 11:00 PM",
+     "Sunday: 6:30 – 11:00 PM"
+    ],
+    "primaryType": "french_restaurant",
+    "types": [
+     "french_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+852 2981 1688",
+    "website": "https://linktr.ee/hkankoma",
+    "gate": "name mismatch — \"Ankôma: Where to Eat\" vs result name \"Ankoma\""
+   }
+  ]
+ },
+ "hong-kong-canton-library": {
+  "at": "2026-12-27",
+  "query": "Canton Library: Where to Eat Hong Kong",
+  "results": [
+   {
+    "id": "ChIJaz91WgQBBDQR5nI577v4cj4",
+    "name": "The Canton Library",
+    "address": "29/F, One Peking, Peking Rd, Tsim Sha Tsui, Kowloon, Hong Kong",
+    "rating": 4.9,
+    "userRatingsTotal": 247,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4499932463752639206&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.2960514,
+    "lng": 114.1699584,
+    "openingHours": [
+     "Monday: 5:30 PM – 12:00 AM",
+     "Tuesday: 5:30 PM – 12:00 AM",
+     "Wednesday: 5:30 PM – 12:00 AM",
+     "Thursday: 5:30 PM – 12:00 AM",
+     "Friday: 5:30 PM – 12:00 AM",
+     "Saturday: 12:00 – 3:00 PM, 5:30 PM – 12:00 AM",
+     "Sunday: 12:00 – 3:00 PM, 5:30 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+852 2982 0628",
+    "website": "https://thecantonlibrary.com.hk/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "hong-kong-falco": {
+  "at": "2026-12-27",
+  "query": "Falco Hong Kong",
+  "results": [
+   {
+    "id": "ChIJ4YKTBdkBBDQRZ9M5pW6d1fA",
+    "name": "FALCO",
+    "address": "G/F, 5 Wa Ln, Sheung Wan, Hong Kong Island, Hong Kong",
+    "rating": 4.7,
+    "userRatingsTotal": 61,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17353949837686068071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.285676,
+    "lng": 114.1485804,
+    "openingHours": [
+     "Monday: 11:30 AM – 10:00 PM",
+     "Tuesday: 11:30 AM – 10:00 PM",
+     "Wednesday: 11:30 AM – 10:00 PM",
+     "Thursday: 11:30 AM – 10:00 PM",
+     "Friday: 11:30 AM – 11:00 PM",
+     "Saturday: 9:00 AM – 11:00 PM",
+     "Sunday: 9:00 AM – 9:00 PM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+852 5291 2232",
+    "website": "https://www.falcohk.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "hong-kong-fello": {
+  "at": "2026-12-27",
+  "query": "Fello Hong Kong",
+  "results": [
+   {
+    "id": "ChIJ05CS8PQBBDQRwH66Bik4g8g",
+    "name": "Fello",
+    "address": "43-55 Wyndham St, Central, Hong Kong Island, Hong Kong",
+    "rating": 4.2,
+    "userRatingsTotal": 45,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14448453778392383168&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.2809447,
+    "lng": 114.1548919,
+    "openingHours": [
+     "Monday: 5:00 PM – 12:00 AM",
+     "Tuesday: 5:00 PM – 12:00 AM",
+     "Wednesday: 5:00 PM – 12:00 AM",
+     "Thursday: 5:00 PM – 2:00 AM",
+     "Friday: 5:00 PM – 2:00 AM",
+     "Saturday: 5:00 PM – 2:00 AM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+852 6117 8721",
+    "gate": "ok"
+   }
+  ]
+ }
+}

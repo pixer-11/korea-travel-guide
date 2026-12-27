@@ -1,5 +1,64 @@
-SKIPPED (closed (businessStatus=CLOSED_PERMANENTLY)): seoul-cafe-3-stripes-seoul.md
-SKIPPED (closed (businessStatus=CLOSED_PERMANENTLY)): seoul-hakusi.md
-SKIPPED (name mismatch — "Seongsu Cafes" vs result name "Highline"): seoul-seongsu-cafes.md
+ok: abu-dhabi-3fils-abu-dhabi.md ← 3Fils - Abu Dhabi · OPERATIONAL · 4.8
+ok: abu-dhabi-isabel-mayfair.md ← Isabel Mayfair · OPERATIONAL · 4.7
+ok: abu-dhabi-saikindo.md ← Saikindō · OPERATIONAL · 4.4
+closed: bali-cocomo-canggu.md ← Cocomo Canggu · CLOSED_PERMANENTLY · 4.8
+ok: bali-motel-mexicola-uluwatu.md ← Motel Mexicola | Uluwatu · OPERATIONAL · 4.7
+name mismatch: bali-oryn.md ← ORYn Wood-Fired Restaurant · OPERATIONAL · 5
+ok: bali-sana-uluwatu.md ← Sana Uluwatu · OPERATIONAL · 4.9
+ok: bali-seta-coffee-library.md ← Seta Coffee Studio · OPERATIONAL · 4.9
+ok: bangkok-cherry-olive-cocktail-club.md ← Cherry Olive Cocktail Club · OPERATIONAL · 4.8
+ok: bangkok-etcha.md ← etcha · OPERATIONAL · 4.7
+ok: bangkok-iris-wild-iris.md ← Iris & Wild Iris @SO · OPERATIONAL · 4.8
+ok: bangkok-namsu-namsu-shan-izakaya.md ← Namsu Shan Kitchen · OPERATIONAL · 4.8
+ok: barcelona-bar-super.md ← Bar Super · OPERATIONAL · 4.2
+name mismatch: barcelona-chambacu.md ← Chambacu Restaurant · OPERATIONAL · 4.9
+ok: barcelona-osteria-condal.md ← Osteria Condal · OPERATIONAL · 4.9
+ok: barcelona-parada-torres.md ← PARADA TORRES - MERCAT DE SANTA CATERINA · OPERATIONAL · 4.6
+name mismatch: barcelona-romo.md ← Romo | Pizza Barcelona · OPERATIONAL · 4.7
+ok: barcelona-superauto.md ← Superauto · OPERATIONAL · 4.3
+ok: barcelona-tru.md ← TRÜ · OPERATIONAL · 4.7
+name mismatch: beijing-arabica-baitasi-store.md ← Arabica Coffee Roasters · OPERATIONAL · 4.7
+name mismatch: berlin-fukagawa.md ← Fukagawa Ramen · OPERATIONAL · 4.6
+ok: berlin-pamela.md ← Pamela · OPERATIONAL · 4.8
+ok: birmingham-blacklock-birmingham.md ← Blacklock Birmingham · OPERATIONAL · 4.7
+ok: busan-billie-jean.md ← Billie Jean · OPERATIONAL · 3.8
+name mismatch: busan-seafood.md ← Jagalchi Market · OPERATIONAL · 4
+city mismatch: canggu-aged-and-butchered.md ← Aged + Butchered Canggu - Bali · OPERATIONAL · 4.7
+ok: cebu-twist-buckle.md ← Twist & Buckle · OPERATIONAL · 3.8
+ok: chicago-gingie.md ← Gingie · OPERATIONAL · 4.8
+ok: da-nang-nhang-nuong.md ← Nhắng Nướng · OPERATIONAL · 4.2
+name mismatch: damyang-bamboo-forest.md ← Juknokwon · OPERATIONAL · 4.4
+ok: delhi-nisaba.md ← NISABA · OPERATIONAL · 4.5
+ok: dubai-gymkhana-dubai.md ← Gymkhana Dubai · OPERATIONAL · 4.6
+ok: dubai-nobu-the-link-one-za-abeel.md ← Nobu One Za'abeel · OPERATIONAL · 4.6
+ok: dubai-suteki.md ← Sutēki · OPERATIONAL · 4.7
+ok: edinburgh-barry-fish.md ← Barry Fish · OPERATIONAL · 4.9
+name mismatch: fukuoka-fuglen-coffee-keyakidori.md ← FUGLEN KEYAKI DŌRI · OPERATIONAL · 4.4
+name mismatch: guadalajara-alcalde.md ← Restaurante Alcalde · OPERATIONAL · 4.6
+name mismatch: gyeongju-history.md ← Gyeongju National Museum · OPERATIONAL · 4.6
+ok: ho-chi-minh-city-6seven-restaurant.md ← 6Seven Restaurant · OPERATIONAL · 4.5
+ok: ho-chi-minh-city-a-by-tung.md ← Å by TUNG · OPERATIONAL · 4.8
+name mismatch: ho-chi-minh-city-banh-canh-cua-ba-ba.md ← Crab noodle Ba ba · OPERATIONAL · 4.6
+ok: ho-chi-minh-city-com-tam-nguyen-van-cu.md ← Cơm tấm Nguyễn Văn Cừ · OPERATIONAL · 3.5
+ok: ho-chi-minh-city-do-1-lon-quan.md ← Đô 1 Lon · OPERATIONAL · 4.2
+ok: ho-chi-minh-city-gem-cafe.md ← GEM Cafe · OPERATIONAL · 3.5
+ok: ho-chi-minh-city-ippudo-le-thanh-ton.md ← Ramen IPPUDO Le Thanh Ton · OPERATIONAL · 4.9
+ok: ho-chi-minh-city-la-scene.md ← La Scène - French Bistro x HiFi Listening Room · OPERATIONAL · 4.9
+ok: ho-chi-minh-city-ngam-cafe.md ← ngâm CAFE · OPERATIONAL · 4.2
+ok: ho-chi-minh-city-nham-cafe.md ← Nhâm Café · OPERATIONAL · 4.2
+name mismatch: ho-chi-minh-city-nom.md ← NÔM Dining · OPERATIONAL · 4.9
+ok: ho-chi-minh-city-om-nuong-ba-son.md ← OM Nướng - Ba Son · OPERATIONAL · 4.5
+ok: ho-chi-minh-city-pot-au-pho-2-0.md ← POT AU PHO 2.0 · OPERATIONAL · 4.7
+name mismatch: ho-chi-minh-city-raum-brunch-cafe.md ← Raum Brunch Cafe - Tan My · OPERATIONAL · 4.3
+ok: ho-chi-minh-city-saigon-zoo-and-botanical-gardens.md ← Saigon Zoo & Botanical Gardens · OPERATIONAL · 4.3
+ok: ho-chi-minh-city-social-club-rooftop-bar.md ← Social Club Rooftop Bar · OPERATIONAL · 4.6
+ok: ho-chi-minh-city-the-running-bean.md ← The Running Bean - Coffee and Brunch · OPERATIONAL · 4.7
+ok: ho-chi-minh-city-yakiuo-ishikawa.md ← Yakiuo Ishikawa Saigon · OPERATIONAL · 4.9
+name mismatch: hoi-an-ancient-town.md ← Hoi An Night Market · OPERATIONAL · 4.4
+name mismatch: hoi-an-central-market-hoi-an.md ← Central Market Hội An · OPERATIONAL · 4.9
+name mismatch: hong-kong-ankoma.md ← Ankoma · OPERATIONAL · 4.5
+ok: hong-kong-canton-library.md ← The Canton Library · OPERATIONAL · 4.9
+ok: hong-kong-falco.md ← FALCO · OPERATIONAL · 4.7
+ok: hong-kong-fello.md ← Fello · OPERATIONAL · 4.2
 
-GEOCODE RESULT: attached 0, skipped 3 of 3
+GEOCODE RESULT: looked up 62 (ok 44, closed 1, name mismatch 16, city mismatch 1), 62 on file, room was 62

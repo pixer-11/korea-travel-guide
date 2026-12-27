@@ -7,10 +7,11 @@
   "refresh": 35
  },
  "search": {
-  "spent": 13,
+  "spent": 75,
   "byJob": {
-   "fill": 13
+   "fill": 13,
+   "other": 62
   }
  },
- "updated": "2026-12-26T19:36:11.426Z"
+ "updated": "2026-12-27T00:25:31.499Z"
 }
