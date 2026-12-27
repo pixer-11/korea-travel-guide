@@ -1204,7 +1204,8 @@ jobs:
         run: |
           [ -z "$TELEGRAM_BOT_TOKEN" ] && exit 0
           MSG=$(node scripts/audit-hero-titles.mjs 2>&1 | grep -E '^(vantage|unusable)' | node scripts/tg-clip.mjs 10 || true)
-          TXT=$(printf '⚠️ 대표사진이 장소를 제대로 안 보여줍니다\n아래 글은 사진 교체 대기열에 넣었습니다.\n%s' "$MSG")
+          # The tool says on each line what happens to the photo next.
+          TXT=$(printf '⚠️ 대표사진의 파일 이름이 그 장소 사진이 아니라고 말합니다\n%s' "$MSG")
           curl -s "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
             --data-urlencode chat_id="$TELEGRAM_CHAT_ID" \
             --data-urlencode "text=$TXT" >/dev/null || true
