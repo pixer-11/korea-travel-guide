@@ -4423,7 +4423,6 @@
   "oskemen-imbeer\u0001https://fastly.4sqi.net/img/general/original/109331466_1ROXRrD72jADmurxuNT4MQTp3e5oEbQxZ6tJC8Jx50A.jpg": 1920,
   "shymkent-istanbul-cafe\u0001https://fastly.4sqi.net/img/general/original/32285223_nPnSo31huqbIMq9P-TR3s88387yuHRyirpTmOhi1igw.jpg": 2048,
   "semey-istanbul-picnik\u0001https://fastly.4sqi.net/img/general/original/34142949_1G09Q9aJQjTBYL7rWvuQ42M3WCCnDPqKO2OArensuLo.jpg": 1920,
-  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": 3840,
   "el-nido-cadlao-lagoon\u0001https://upload.wikimedia.org/wikipedia/commons/d/d1/Topography_of_Cadlao_Lagoon.jpg": 2866,
   "jaipur-market-jaipur\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg/3840px-Jaipur-Tripolia_Bazar-Bedspread_shop-20131017.jpg": 3840,
   "naples-city-view\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Naples_%2817341321139%29.jpg/3840px-Naples_%2817341321139%29.jpg": 3840,
@@ -4503,7 +4502,10 @@
   "shymkent-karashash-ana-mausoleum\u0001https://fastly.4sqi.net/img/general/original/34408156_0U2XBO798qCSpnMGhZlX49QzZLDwAyNUFaZdodN7xQQ.jpg": 1920,
   "almaty-independence-monument-golden-warrior-monument\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B._%D0%98%D1%8E%D0%BB%D1%8C%2C_2015_%D0%B3%D0%BE%D0%B4%D0%B0.JPG/3840px-%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8_%D0%B2_%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B._%D0%98%D1%8E%D0%BB%D1%8C%2C_2015_%D0%B3%D0%BE%D0%B4%D0%B0.JPG": 3840,
   "almaty-arbat-almaty\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Almaty_Arbat%2C_autumn_2022.jpg/3840px-Almaty_Arbat%2C_autumn_2022.jpg": 3840,
-  "almaty-ile-alatau-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Big_Almaty_Lake_%28Bolshaya_Almatinka%29_in_June.jpg/1920px-Big_Almaty_Lake_%28Bolshaya_Almatinka%29_in_June.jpg": 1920
+  "almaty-ile-alatau-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Big_Almaty_Lake_%28Bolshaya_Almatinka%29_in_June.jpg/1920px-Big_Almaty_Lake_%28Bolshaya_Almatinka%29_in_June.jpg": 1920,
+  "altyn-emel-tamgaly-tas-petroglyphs\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Tamgaly-Tas_Petroglyphs.JPG/3840px-Tamgaly-Tas_Petroglyphs.JPG": 3840,
+  "karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse\u0001https://fastly.4sqi.net/img/general/original/48382350_UsBa1ofmxHASgf4JltVExwTrGKGChoIKCNBQGvqrynU.jpg": 1920,
+  "mangystau-otpan-tau\u0001https://fastly.4sqi.net/img/general/original/41878607_CslxA_m3qXzdYmTVVEpF7kNVNYWkw7HdxQ8w0NIs-6s.jpg": 1220
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -5067,5 +5069,5 @@
    "flaggedAt": "2026-12-26"
   }
  },
- "updated": "2026-12-27T07:42:56.936Z"
+ "updated": "2026-12-27T08:22:47.048Z"
 }
