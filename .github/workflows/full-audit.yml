@@ -177,6 +177,8 @@ jobs:
           run "AI 냄새"        node scripts/audit-ai-tells.mjs
           run "은퇴 리다이렉트" node scripts/audit-retired-redirects.mjs
           run "타이포그래피"    node scripts/audit-typography.mjs
+          # "오전 11시"가 번역에서 "오후 11시"가 된 문장(12-27, 20편). 번역기가 먼저 되묻고, 여기서는 남은 것을 알린다.
+          run "번역 시각"      node scripts/audit-clock-flips.mjs
           exit $fail
 
       # Two of the three are measurements by design and exit 0 whatever they

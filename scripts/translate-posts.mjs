@@ -37,6 +37,7 @@ import { solarEveFields } from './lib/new-years-eve.mjs';
 import { REGISTER } from './lib/register.mjs';
 import { localizeEnglishDates } from './lib/localize-dates.mjs';
 import { localizeClock } from './lib/localize-clock.mjs';
+import { flippedTimes } from './lib/clock-flip.mjs';
 import { metricUnits } from './lib/metric-units.mjs';
 import { plainHours } from './lib/plain-hours.mjs';
 import { keepHeadingLevels } from './lib/body-normalize.mjs';
@@ -220,6 +221,7 @@ RULES
 ${cityName ? `- This site calls ${data.region} "${cityName}" in ${langName}: use exactly that name for the place, in the title too. A station, company or festival that has the name in it keeps its own official form.
 ` : ''}${data.oddLetters?.length ? `- A previous attempt wrote ${data.oddLetters.map((o) => `"${o.letter}" (in "${o.around}")`).join(', ')}, which ${langName} does not normally use. Where it is a slip for another letter, or a letter of the other script, write the right one; keep it only where it really is part of a name.
 ` : ''}${data.talkFeedback?.length ? `- A previous attempt argued with itself on the page (${data.talkFeedback.map((q) => `"${q}"`).join(', ')}). Settle it first and write only the final wording: no correction, no "the original says", no note.
+` : ''}${data.clockFeedback?.length ? `- A previous attempt moved a clock time to the other half of the day: ${data.clockFeedback.map((f) => `"${f.said}" for "${f.english}"`).join(', ')}. "Weekend afternoons from 11am" still starts at 11 in the morning, whatever the words around it say. Write every time in the half of the day the source gives.
 ` : ''}${data.ended ? `- This event has ALREADY TAKEN PLACE. The source is written as a record of what was announced; keep it that way.
   · TENSE: English can state a date without a tense ("The dates are September 3 and 4"), but Korean, Japanese and Chinese must choose one, and choosing the present makes a finished event read as upcoming. Write it as a record of what was announced, in the past — but say "scheduled" ONCE. Repeated ("was scheduled… was to be held… was planned…") it reads as a plan that fell through, and nothing says this one did.${ENDED_SCHEDULE[langName] ? `\n  · ${langName}: ${ENDED_SCHEDULE[langName]}` : ''}
   · But do NOT claim the event actually happened. "the schedule was" is right; "was held", "took place", "went ahead" are outcomes the source does not state.${data.tenseFeedback?.length ? `
@@ -566,6 +568,20 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
       return translateOne(langCode, srcId, { ...data, oddLetters: strange.slice(0, 6) }, hash, attempt + 1);
     }
     console.log(`     · ${langCode}/${srcId} — unusual letter kept: ${strange.slice(0, 4).map((o) => `${o.letter} (${o.around})`).join(', ')}`);
+  }
+
+  // The right digits in the wrong half of the day: "weekends from 11am" as 下午11点
+  // (lib/clock-flip, 12-27). Asked about ONCE, by name, then kept: a rule read the
+  // sentence, and a missing page is worse than one question too many. A patch is not
+  // asked: its other paragraphs were compared when they were written.
+  const flipped = msg.patched ? [] : flippedTimes(data, out, langCode);
+  if (flipped.length) {
+    const list = flipped.slice(0, 3).map((f) => `${f.said} for ${f.english}`).join(', ');
+    if (!data.clockFeedback && attempt < 3) {
+      console.log(`     ↻ ${langCode}/${srcId} — a clock time changed halves of the day (${list}), asking once more (attempt ${attempt + 1})`);
+      return translateOne(langCode, srcId, { ...data, clockFeedback: flipped.slice(0, 6) }, hash, attempt + 1);
+    }
+    console.log(`     ⚠ ${langCode}/${srcId} — clock times still read twelve hours off the English: ${list} (written)`);
   }
 
   // A ** that does not render. fixCjkBold (at write time, below) repairs the

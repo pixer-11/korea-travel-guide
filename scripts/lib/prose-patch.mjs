@@ -262,6 +262,32 @@ CURRENT ${langName.toUpperCase()} TEXT
 ${translationBody}`;
 }
 
+// A figure as a reader would act on it: "10pm" and "10am" are two facts, and so
+// are Monday and Tuesday.
+const FIGURE = /\d[\d,.:]*(?:\s?[ap]m\b)?|\b(?:mon|tues|wednes|thurs|fri|satur|sun)day(?=s?\b)/gi;
+function figures(text) {
+  const seen = new Map();
+  for (const [hit] of String(text ?? '').matchAll(FIGURE)) {
+    const key = hit.toLowerCase().replace(/\s/g, '').replace(/[,.:]+(?=(?:[ap]m)?$)/, '');
+    seen.set(key, (seen.get(key) || 0) + 1);
+  }
+  return seen;
+}
+
+/**
+ * Figures a repair wrote that the article did not have (or not that often).
+ *
+ * The prompt says "never invent a replacement fact", and eight weekly batches
+ * still turned "the heaviest crush from noon to 10pm" into "to 2pm", "the
+ * quieter window is 3pm–4pm" into "roughly 3pm–5pm" and "The 2027 edition" into
+ * "The 2026 edition" (6 of 466 repairs, read back on 2026-12-27). A repair may
+ * take a figure out or say it in words; it has no source to write a new one.
+ */
+export function newFigures(out, body) {
+  const had = figures(body);
+  return [...figures(out)].filter(([key, n]) => n > (had.get(key) || 0)).map(([key]) => key);
+}
+
 /**
  * Tidy a repaired body the model handed back, or refuse it.
  *
@@ -280,5 +306,7 @@ export function cleanRepairOutput(out, body) {
   const fences = (s) => (String(s).match(/^-{3,}[ \t]*$/gm) || []).length;
   let text = String(out ?? '').replace(/^\s*-{3,}[ \t]*\r?\n/, '');
   if (fences(text) > fences(body)) return { reason: 'the rewrite added a bare "---" line the article never had' };
+  const added = newFigures(text, body);
+  if (added.length) return { reason: `the rewrite wrote figures the article never had (${added.slice(0, 4).join(', ')})` };
   return { out: keepHeadingLevels(text, body) };
 }

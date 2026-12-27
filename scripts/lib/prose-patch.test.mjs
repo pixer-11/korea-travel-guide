@@ -149,6 +149,21 @@ test('cleanRepairOutput strips the echoed prompt separator and refuses new fence
 // 2026-10-06: the ended-event rewrite edits the description, Quick Answer and
 // FAQ answers as well as the body. Patches now work on all of them as one
 // marked text; anything that disturbs a marker falls back to full translation.
+test('a repair may drop a figure or say it in words, never write a new one', async () => {
+  const { cleanRepairOutput, newFigures } = await import('./prose-patch.mjs');
+  // The three live cases of 2026-12-27.
+  assert.deepEqual(newFigures('The heaviest crush is from noon to 2pm.', 'The heaviest crush is from noon to 10pm.'), ['2pm']);
+  assert.deepEqual(newFigures('Busy 5pm–6pm. The quieter window is roughly 3pm–5pm.', 'Busy 5pm–6pm. The quieter window is 3pm–4pm.'), ['5pm'], 'a figure used once more than before is a new one');
+  assert.deepEqual(newFigures('The 2026 edition runs from 27 to 31 December 2026.', 'The 2027 edition runs from 27 to 31 December 2026.'), ['2026']);
+  assert.deepEqual(newFigures('Open until 10pm.', 'Open until 10am.'), ['10pm'], 'the half of the day is part of the figure');
+  assert.deepEqual(newFigures('Closed on Tuesdays.', 'Closed on Mondays.'), ['tuesday']);
+  // What a repair is for.
+  assert.deepEqual(newFigures('Go early. It is a local favourite.', 'Go at 7am. Rated 4.6 by 119 visitors, it is a local favourite.'), []);
+  assert.deepEqual(newFigures('Open 9am to 5pm, closed on Monday.', 'Closed on Mondays. Open 9 am to 5 pm,'), [], 'the order and the spacing are free');
+  assert.ok('reason' in cleanRepairOutput('## Why go\n\nOpen until 9pm.', '## Why go\n\nOpen until 8pm.'));
+  assert.deepEqual(cleanRepairOutput('## Why go\n\nOpen late.', '## Why go\n\nOpen until 8pm.'), { out: '## Why go\n\nOpen late.' });
+});
+
 test('docOf and fieldsOf round-trip every translatable field', async () => {
   const { docOf, fieldsOf } = await import('./prose-patch.mjs');
   const f = { description: '설명', quickAnswer: '한 줄 답', faq: [{ q: '언제?', a: '10월.' }, { q: '어디?', a: '광장.\n두 줄.' }], body: '첫 문단.\n\n## 제목\n\n둘째 문단.' };
