@@ -47892,5 +47892,89 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
+ },
+ "es/altyn-emel-tamgaly-tas-petroglyphs": {
+  "hash": "b3cfd4dc92a6",
+  "score": 0,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T08:17:35.302Z"
+ },
+ "es/karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse": {
+  "hash": "3dcb0e4d83ce",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Los monumentos a Tsoi tienen sus propias normas no escritas, y aquí también se respetan",
+  "at": "2026-12-27T08:17:36.097Z"
+ },
+ "es/mangystau-otpan-tau": {
+  "hash": "1f85bb891d50",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Las sombras de las nubes, deslizándose por la estepa, dan la verdadera medida de su inmensidad.",
+  "at": "2026-12-27T08:17:37.108Z"
+ },
+ "ja/altyn-emel-tamgaly-tas-petroglyphs": {
+  "hash": "25aa8b0e5e00",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "数千年にわたり、人々がこの同じ川辺で足を止め、岩に痕跡を残してきたことになります。",
+  "at": "2026-12-27T08:17:38.006Z"
+ },
+ "ja/karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse": {
+  "hash": "36b4a4ebaac0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "カラガンダのバス路線や街路の把握にかけては、たいていの海外製アプリよりも頼りになります。",
+  "at": "2026-12-27T08:17:38.985Z"
+ },
+ "ja/mangystau-otpan-tau": {
+  "hash": "f959f69040c1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "博物館の開館時間は、信頼できる公開情報がありません。",
+  "at": "2026-12-27T08:17:44.395Z"
+ },
+ "ko/altyn-emel-tamgaly-tas-petroglyphs": {
+  "hash": "e4721c7eaf87",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "일리강 기슭까지 가는 법",
+  "at": "2026-12-27T08:17:45.104Z"
+ },
+ "ko/karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse": {
+  "hash": "fae0c3fb6553",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "주말 오전 11시 전에 가야 밝은 날과 텅 빈 받침대를 함께 누릴 수 있습니다.",
+  "at": "2026-12-27T08:17:53.715Z"
+ },
+ "ko/mangystau-otpan-tau": {
+  "hash": "32cedb3b01fc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "오트판 타우(Otpan Tau)가 솟은 곳은 대부분 평탄한 땅입니다... 눈에 걸리는 것이 거의 없습니다.",
+  "at": "2026-12-27T08:17:57.933Z"
+ },
+ "zh/altyn-emel-tamgaly-tas-petroglyphs": {
+  "hash": "52b5f108d151",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "进入无信号区之前，先把地址代码3X6W+GFG输入地图应用。",
+  "at": "2026-12-27T08:17:59.052Z"
+ },
+ "zh/karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse": {
+  "hash": "71842204613a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "用应用叫出租车是最省事的去法。",
+  "at": "2026-12-27T08:17:59.762Z"
+ },
+ "zh/mangystau-otpan-tau": {
+  "hash": "557ab06efa48",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "离开主路后，曼格斯套各地的手机信号时有时无。",
+  "at": "2026-12-27T08:19:09.916Z"
  }
 }

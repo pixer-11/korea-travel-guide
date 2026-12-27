@@ -1522,6 +1522,12 @@
   "reason": "publish gate: Striped eroded mountain landscape matches Aktau's distinctive formations",
   "at": "2026-12-22T08:12:15.117Z"
  },
+ "altyn-emel-tamgaly-tas-petroglyphs\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Tamgaly-Tas_Petroglyphs.JPG/3840px-Tamgaly-Tas_Petroglyphs.JPG": {
+  "slug": "altyn-emel-tamgaly-tas-petroglyphs",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows carved petroglyphs on rock, matches Tamgaly-Tas site",
+  "at": "2026-12-27T08:13:30.408Z"
+ },
  "altyn-emel-the-singing-dune\u0001https://upload.wikimedia.org/wikipedia/commons/4/4f/210723_Altyn_Emel_Singing_Dune_came_2.jpg": {
   "slug": "altyn-emel-the-singing-dune",
   "verdict": "MATCH",
@@ -21103,6 +21109,12 @@
   "reason": "publish gate: Bear in zoo enclosure, representative animal exhibit photo",
   "at": "2026-12-22T08:12:14.536Z"
  },
+ "karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse\u0001https://fastly.4sqi.net/img/general/original/48382350_UsBa1ofmxHASgf4JltVExwTrGKGChoIKCNBQGvqrynU.jpg": {
+  "slug": "karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows the actual statue/monument at its location",
+  "at": "2026-12-27T08:13:30.364Z"
+ },
  "kas-kas\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/View_Kas.jpg/1920px-View_Kas.jpg": {
   "slug": "kas-kas",
   "verdict": "MATCH",
@@ -26913,6 +26925,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Interior dining room matching article's described restaurant decor",
   "at": "2026-12-24T08:21:43.030Z"
+ },
+ "mangystau-otpan-tau\u0001https://fastly.4sqi.net/img/general/original/41878607_CslxA_m3qXzdYmTVVEpF7kNVNYWkw7HdxQ8w0NIs-6s.jpg": {
+  "slug": "mangystau-otpan-tau",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows Otpan Tau monument, statues, and viewpoint structures",
+  "at": "2026-12-27T08:13:30.306Z"
  },
  "mangystau-sherkala\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Sherqala.jpg/1920px-Sherqala.jpg": {
   "slug": "mangystau-sherkala",
