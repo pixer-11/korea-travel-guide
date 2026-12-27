@@ -158,28 +158,29 @@
     "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
     "cardiff-the-cardiff-market",
     "denpasar-galungan-and-kuningan",
-    "christchurch-world-buskers-festival"
+    "christchurch-world-buskers-festival",
+    "istanbul-fenerbahce-beko-vs-real-madrid-euroleague"
   ],
-  "lastSentDay": "2026-12-27",
+  "lastSentDay": "2026-12-28",
   "material": {
-    "day": "2026-12-27",
-    "slug": "christchurch-world-buskers-festival",
-    "title": "World Buskers Festival: Dates, Tickets & Venue (Christchurch)",
+    "day": "2026-12-28",
+    "slug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
+    "title": "Fenerbahçe Beko vs Real Madrid (EuroLeague): Dates, Tickets & Venue (Istanbul)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-27-christchurch-world-buskers-festival-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-27-christchurch-world-buskers-festival-2.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-28-istanbul-fenerbahce-beko-vs-real-madrid-euroleague-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-28-istanbul-fenerbahce-beko-vs-real-madrid-euroleague-2.jpg"
     ],
-    "igCaption": "Chalk a circle on the pavement, sit down, and let the show begin — Christchurch's World Buskers Festival turns the whole city centre into a stage from January 21-31, 2027. Free street shows run\n\n#Christchurch #NewZealand #events #travel #wanderatlas\n📷 Photo: GregTheBusker / Wikimedia Commons (CC BY 2.0) (edited)",
-    "thOption": "When the hat comes round at the end of an outdoor show, do you drop in notes, coins, or just scan the QR code? At World Buskers Festival, the pitch is part of the performance.",
-    "link": "https://wanderatlasguides.com/posts/christchurch-world-buskers-festival/"
+    "igCaption": "Yellow and navy vs all-white: Fenerbahçe Beko host Real Madrid at Ülker Sports and Event Hall on January 29, 2027. Expect a packed lower bowl, nonstop chants, and whistles raining down during Real Madrid's free throws.\n\n#Istanbul #Turkey #events #Fenerbahçe #RealMad\n📷 Photo: Zafer / Wikimedia Commons (CC BY-SA 4.0) (edited)",
+    "thOption": "Fenerbahçe Beko won the EuroLeague in 2017 right here in Istanbul, and Real Madrid holds more European titles than any other club. Who do you think takes this one at Ülker Sports and Event Hall?",
+    "link": "https://wanderatlasguides.com/posts/istanbul-fenerbahce-beko-vs-real-madrid-euroleague/"
   },
   "social": {
-    "thDay": "2026-12-27",
-    "thId": "18140678002664804",
-    "igDay": "2026-12-25",
-    "igId": "17915978154310124",
-    "thSlug": "christchurch-world-buskers-festival",
-    "igSlug": "cardiff-the-cardiff-market",
+    "thDay": "2026-12-28",
+    "thId": "18142013101735800",
+    "igDay": "2026-12-28",
+    "igId": "18125498920948253",
+    "thSlug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
+    "igSlug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
     "history": [
       {
         "day": "2026-10-10",
@@ -1535,7 +1536,25 @@
         "day": "2026-12-21",
         "slug": "sunshine-coast-aussie-world",
         "thId": "17972936061018277",
-        "igId": "18052598102832593"
+        "igId": "18052598102832593",
+        "insights": {
+          "at": "2026-12-28",
+          "th": {
+            "views": 14,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-22",
@@ -1568,6 +1587,12 @@
         "day": "2026-12-27",
         "slug": "christchurch-world-buskers-festival",
         "thId": "18140678002664804"
+      },
+      {
+        "day": "2026-12-28",
+        "slug": "istanbul-fenerbahce-beko-vs-real-madrid-euroleague",
+        "thId": "18142013101735800",
+        "igId": "18125498920948253"
       }
     ]
   }
