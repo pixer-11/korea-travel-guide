@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-cafe-apa-katya-gorelnik-visit-center
-srcHash: '7e9901cc53c4'
+srcHash: '01a000dd58bc'
 title: 'Cafe Apa Katya: guía de viaje de Almaty (4.6★)'
 description: El Cafe Apa Katya es la cafetería de montaña del centro de visitantes de Gorelnik, unos 2 km más arriba de la pista de Medeu, en las afueras de Almaty. La carretera está cerrada hasta finales de marzo de 2028, así que se sube a pie por la Senda de los Estudiantes. 4.6★ (435 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Cafe Apa Katya es la cafetería del centro de visitantes de Gorelnik, en las montañas, unos 2 km más arriba de la pista de Medeu, en las afueras de Almaty. Sirve desayunos, sándwiches y, los fines de semana, plov, con mesas al aire libre frente a las cumbres. La carretera está cerrada a coches y peatones hasta finales de marzo de 2028, de modo que se llega a pie por la Senda de los Estudiantes, que empieza en la última parada de los autobuses 12 y 21. Llame al +7 701 710 9559 antes de salir.

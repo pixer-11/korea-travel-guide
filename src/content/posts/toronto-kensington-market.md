@@ -45,6 +45,7 @@ faq:
     a: "Chinatown runs along Spadina Avenue on the market's eastern edge. The Art Gallery of Ontario and Grange Park are a short walk east on Dundas Street West, and the University of Toronto is just north of College Street."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A neighbourhood of front porches turned shopfronts
@@ -53,7 +54,7 @@ Kensington Market is not a hall with stalls. It is a few blocks of Victorian and
 
 The streets are narrow and the sidewalks narrower. Augusta Avenue, Kensington Avenue, Baldwin Street and Nassau Street carry most of the trade. Painted walls and murals cover the side elevations, and the whole thing fits inside a rough rectangle you can cross on foot in ten minutes. Then you spend three hours not crossing it.
 
-The listing at 88 Nassau Street sits in the middle of that grid. It is a sensible pin to drop on your map before you go.
+88 Nassau Street sits in the middle of that grid, so it makes a sensible pin to drop on your map before you go.
 
 ## How the market got its many accents
 
@@ -87,7 +88,7 @@ No subway line stops inside the market, so streetcars do the work. Your main opt
 - **510 Spadina streetcar:** runs between Spadina station (Lines 1 and 2) and Union station; get off at Nassau Street or Baldwin Street and walk west.
 - **505 Dundas streetcar:** stops along the market's southern edge on Dundas Street West.
 - **506 Carlton streetcar:** runs along College Street on the northern edge.
-- **On foot:** St. Patrick station (Line 1) is a walk of roughly 15 minutes west along Dundas, passing the Art Gallery of Ontario.
+- **On foot:** from St. Patrick station (Line 1), walk west along Dundas for roughly 15 minutes, passing the Art Gallery of Ontario.
 
 Driving is a poor choice. The streets are tight, often one-way, and parking is scarce. Cycling works well, with bike racks and Bike Share Toronto docks around the edges.
 
@@ -99,7 +100,7 @@ A few habits make a visit smoother:
 
 - **Payment:** most shops take tap cards, but a few small counters prefer cash, so carry a little.
 - **Tax:** Ontario's 13% HST is usually added at the till, not printed on the tag.
-- **Tipping:** at sit-down cafés and bars, 15 to 20 percent is standard in Toronto; counter takeaway is optional.
+- **Tipping:** at sit-down cafés and bars, 15 to 20 percent is standard in Toronto. Tipping for takeaway at the counter is optional.
 - **Bargaining:** vintage and second-hand shops sometimes negotiate on bigger pieces, while food shops do not.
 
 Bring a tote bag. Produce and grocery shops assume you will carry things home, and you will. Step aside to the curb when you stop to look, because the sidewalks are often only one person wide.

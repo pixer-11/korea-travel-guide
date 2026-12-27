@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nape-macau-fisherman-s-wharf
-srcHash: '51fe169f958e'
+srcHash: 'e0708e55e5cc'
 title: 'Fisherman''s Wharf de Macao: guía de viaje por NAPE (4.1★)'
 description: En la Av. Dr. Sun Yat Sen, dentro de NAPE y a poca distancia a pie de la Terminal de Ferris del Puerto Exterior, se encuentra el Fisherman's Wharf de Macao. Con 4.1★ (6,505 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
 quickAnswer: En la Av. Dr. Sun Yat Sen, dentro de NAPE y a poca distancia a pie de la Terminal de Ferris del Puerto Exterior, se encuentra el Fisherman's Wharf de Macao. Su recinto al aire libre abre las 24 horas y reúne junto al puerto fachadas temáticas de inspiración europea y china, un anfiteatro de estilo romano, hoteles, un casino, tiendas y restaurantes. Calcule entre 1 y 2 horas de visita, y si quiere ver las fachadas iluminadas, llegue al atardecer.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Fisherman's Wharf de Macao desde el ferri de Hong Kong?
     a: A pie. La Terminal de Ferris del Puerto Exterior queda a unos diez minutos caminando por el paseo marítimo de la Av. Dr. Sun Yat Sen, en NAPE.
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información disponible, el recinto abre las 24 horas todos los días. Las tiendas, los restaurantes y las atracciones del interior tienen horarios propios, así que consulte cada uno antes de ir.
+    a: El recinto está abierto las 24 horas. Las tiendas, los restaurantes y las atracciones del interior tienen horarios propios, así que consulte cada uno antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una o dos horas puede recorrer el Anfiteatro Romano, Legend Wharf y el barrio de la dinastía Tang. Si piensa comer allí, reserve más tiempo.
   - q: ¿Cuál es el mejor momento para visitarlo?

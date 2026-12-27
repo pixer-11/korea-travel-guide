@@ -62,7 +62,7 @@ place:
 tags:
   - "astana"
   - "top attraction"
-quickAnswer: "Lovers Park in Astana is a small, well-rated public park on the city's Left Bank, a short walk from the Khan Shatyr tent. It is currently listed as open around the clock with no ticket. On weekends it's calmest between 7am and 11am, and busiest from 3pm to 9pm."
+quickAnswer: Lovers Park in Astana is a small, well-rated public park on the city's Left Bank, a short walk from the Khan Shatyr tent. It's open around the clock and there's no ticket. On weekends it's calmest between 7am and 11am, and busiest from 3pm to 9pm.
 faq:
   - q: When is the quietest time to visit Lovers Park in Astana?
     a: On weekends it's calmest between 7am and 11am. Try to avoid 3pm to 9pm on Saturdays and Sundays, when the benches and photo spots are busiest.

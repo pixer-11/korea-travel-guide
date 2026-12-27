@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-hongqiao-market
-srcHash: '03591a9dd549'
+srcHash: 'b1afafc5fb2a'
 title: 'Mercado Hongqiao: Guía de viaje de Pekín (4.1★)'
 description: 'El mercado Hongqiao es un edificio comercial de varias plantas en Dongcheng, Pekín, situado justo enfrente de la puerta este del Templo del Cielo, al otro lado de la avenida Tiantan Donglu, y es célebre sobre todo por sus perlas. 4.1★ (722 reseñas): lo que opinan los visitantes, horarios y consejos prácticos.'
 quickAnswer: El mercado Hongqiao es un edificio comercial de varias plantas en Dongcheng, Pekín, situado justo enfrente de la puerta este del Templo del Cielo, al otro lado de la avenida Tiantan Donglu, y es célebre sobre todo por sus perlas. Tome la Línea 5 hasta la estación de Tiantandongmen, calcule entre 1,5 y 2 horas para la visita y prepárese para regatear en cada compra. Conviene comprobar el horario del mercado antes de ir.
@@ -72,7 +72,7 @@ El metro es la ruta más sencilla. Tome la **Línea 5 hasta la estación de Tian
 
 Desde el centro de Pekín, la Línea 5 conecta con la Línea 1 en Dongdan y con la Línea 2 en Chongwenmen. Ambos transbordos son rápidos desde la zona de Wangfujing. Si se toma un taxi o un DiDi, conviene introducir la dirección en caracteres chinos para evitar cualquier confusión con Shanghái.
 
-Aquí no se indican horarios de apertura del mercado, así que conviene comprobar el horario vigente antes de ir. Como muchos centros comerciales de Pekín, funciona en horario diurno de venta al público, no como mercado nocturno.
+Es un mercado diurno, no nocturno. Vaya por la mañana o por la tarde y compruebe el horario vigente antes de salir.
 
 ## Cómo combinarlo con el Templo del Cielo
 

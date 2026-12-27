@@ -47,7 +47,7 @@ faq:
   - q: How do I get to Singapore Skyline View?
     a: Take the MRT to Bayfront Station on the Circle or Downtown Line. Follow the signs to The Shoppes at Marina Bay Sands and go out the waterfront side to the promenade at 10 Bayfront Ave. You can also walk over the Helix Bridge from the Marina Centre side.
   - q: When is the quietest time to visit?
-    a: There's no weekday data. On weekends the quietest window is listed as 7am–8am, and the busiest are 4pm–5pm and 8pm–11pm, so weekend mornings are the best bet. Avoid weekend evenings if you want space at the railing.
+    a: There's no weekday data. On weekends it's usually quietest from 7am to 8am and busiest from 4pm to 5pm and 8pm to 11pm, so weekend mornings are the best bet. Avoid weekend evenings if you want space at the railing.
   - q: Is it open at night?
     a: Yes. It's open 24 hours every day. That means you can come late for the lit-up skyline after the 8pm–11pm weekend rush has cleared.
   - q: How long should I spend there?
@@ -83,7 +83,7 @@ Coming from the Marina Centre side, you can cross the Helix Bridge. Its steel st
 
 There's no weekday crowd data for this spot, but the weekend figures are clear. On weekends the busiest stretches run from 4pm–5pm and 8pm–11pm. That's when the sunset crowd and the evening light-show audience line the waterfront.
 
-The quietest weekend window is listed as 7am–8am, so the safe reading is mornings. Arrive between 7am and 8am and you'll have the railing almost to yourself, with soft light falling on the towers opposite.
+The quietest hour at the weekend is usually 7am–8am, so mornings are the safe choice. Arrive between 7am and 8am and you'll have the railing almost to yourself, with soft light falling on the towers opposite.
 
 Night is the classic view, as the office towers stay lit over the black water. If you want the night skyline without the crowd, come late, after the 11pm weekend peak has cleared.
 

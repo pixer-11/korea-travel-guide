@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-park
-srcHash: 'e1817c5e2cc0'
+srcHash: '4e2ea40d3fa0'
 title: 'Parque de Hac Sa: guía de viaje (4.2★)'
 description: Detrás de la playa de arena negra que da nombre a la zona, en la Estrada Nova de Hac Sa (Coloane, Macao), se extiende el Parque de Hac Sa. Con 4.2★ (139 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: El Parque de Hac Sa (Hac Sa Park) se encuentra en la Estrada Nova de Hac Sa, en Coloane (Macao), justo detrás de la playa de Hac Sa (Hac Sa Beach), cuya arena negra da nombre a toda la zona. Según la información disponible, el recinto permanece abierto las 24 horas. Para llegar, lo más sencillo es tomar un autobús público desde la península de Macao, Taipa o Cotai y bajarse en la parada de la playa de Hac Sa. Si piensa combinar el césped, la playa y una comida en los alrededores, reserve media jornada. Antes de ir, consulte por separado los horarios de la piscina y de las demás instalaciones.
+quickAnswer: El Parque de Hac Sa (Hac Sa Park) se encuentra en la Estrada Nova de Hac Sa, en Coloane (Macao), justo detrás de la playa de Hac Sa (Hac Sa Beach), cuya arena negra da nombre a toda la zona. El recinto permanece abierto las 24 horas. Para llegar, lo más sencillo es tomar un autobús público desde la península de Macao, Taipa o Cotai y bajarse en la parada de la playa de Hac Sa. Si piensa combinar el césped, la playa y una comida en los alrededores, reserve media jornada. Antes de ir, consulte por separado los horarios de la piscina y de las demás instalaciones.
 faq:
   - q: ¿Cómo se llega al Parque de Hac Sa en transporte público?
     a: Hay que tomar un autobús hasta la parada de la playa de Hac Sa, en Coloane. Desde hace años, las líneas 25 y 26A cubren este trayecto desde la península, Taipa y Cotai. En la web de la DSAT puede consultar las líneas vigentes. El parque está justo detrás de la playa.
   - q: ¿El Parque de Hac Sa abre por la noche?
-    a: Según la información disponible, el recinto abre las 24 horas, todos los días. Sin embargo, la piscina y las demás instalaciones tienen horarios propios y más reducidos, así que conviene consultarlos antes de ir. La mayoría de la gente lo visita de día.
+    a: El recinto permanece abierto las 24 horas, todos los días. Sin embargo, la piscina y las demás instalaciones tienen horarios propios y más reducidos, así que conviene consultarlos antes de ir. La mayoría de la gente lo visita de día.
   - q: ¿Cuál es la mejor época del año para visitarlo?
     a: De octubre a diciembre suele hacer el tiempo más agradable para ir de pícnic y pasear. El verano es la temporada de baño, pero hace calor y mucha humedad. Además, las señales de tifón pueden obligar a cerrar las playas.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -51,7 +51,7 @@ Este parque invita a jornadas largas y sin prisas, así que organícese en conse
 - **Báñese solo donde lo indiquen las banderas.** En verano hay socorristas vigilando la playa. El agua es poco profunda, pero turbia, como en todo el estuario.
 - **Entre semana hay más calma.** Es lógico esperar más gente los fines de semana de verano y los días festivos, cuando familias de todo Macao se acercan a la costa.
 
-Aunque oficialmente el parque abre las 24 horas, nadie lo necesita a medianoche. Lo que se viene a buscar aquí es la luz del día. Además, la piscina y las demás instalaciones tienen horarios propios y más reducidos.
+Aunque el parque está abierto las 24 horas, nadie lo necesita a medianoche. Lo que se viene a buscar aquí es la luz del día. Además, la piscina y las demás instalaciones tienen horarios propios y más reducidos.
 
 ## Cuando el tiempo acompaña
 

@@ -39,7 +39,7 @@ place:
 tags:
   - "niagara falls"
   - "old quarter"
-quickAnswer: The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, cross the Rainbow Bridge with a passport or another document accepted for entry to the US. It's an open-air monument listed as open 24 hours. You'll need 15–20 minutes, and it's best seen in daylight so you can read the marker, then paired with Niagara Falls State Park.
+quickAnswer: The Old Stone Chimney sits in Niagara Falls, New York, on the American side of the river, so if you're staying in Niagara Falls, Canada, cross the Rainbow Bridge with a passport or another document accepted for entry to the US. It's an open-air monument you can see at any hour. You'll need 15–20 minutes, and it's best seen in daylight so you can read the marker, then paired with Niagara Falls State Park.
 faq:
   - q: Is the Old Stone Chimney in Canada or the US?
     a: It's in the US, in Niagara Falls, New York (NY 14303). From Niagara Falls, Canada, cross the Rainbow Bridge with your passport and any US entry authorisation your nationality requires.

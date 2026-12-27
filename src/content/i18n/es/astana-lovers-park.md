@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: astana-lovers-park
-srcHash: '275da30832b5'
+srcHash: '7cb0b4440e77'
 title: 'Parque de los Enamorados (Lovers Park): guía de viaje de Astaná (4.6★)'
 description: En la Margen Izquierda de Astaná, a pocos pasos de la gran carpa de Khan Shatyr, se encuentra el Parque de los Enamorados, un pequeño parque público muy bien valorado.
-quickAnswer: En la Margen Izquierda de Astaná, a pocos pasos de la gran carpa de Khan Shatyr, se encuentra el Parque de los Enamorados (Lovers Park), un pequeño parque público muy bien valorado. Según la información publicada, abre las 24 horas y la entrada es libre. Los fines de semana, la franja más tranquila va de las 7:00 a las 11:00, mientras que entre las 15:00 y las 21:00 se registra la mayor afluencia.
+quickAnswer: En la Margen Izquierda de Astaná, a pocos pasos de la gran carpa de Khan Shatyr, se encuentra el Parque de los Enamorados (Lovers Park), un pequeño parque público muy bien valorado. Abre las 24 horas y la entrada es libre. Los fines de semana, la franja más tranquila va de las 7:00 a las 11:00, mientras que entre las 15:00 y las 21:00 se registra la mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque de los Enamorados de Astaná?
     a: Los fines de semana, el parque está más sereno entre las 7:00 y las 11:00. Conviene evitar los sábados y domingos de 15:00 a 21:00, cuando los bancos y los rincones para fotografiarse están más concurridos.

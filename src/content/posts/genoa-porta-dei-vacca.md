@@ -24,63 +24,32 @@ gallery:
 place:
   id: ChIJa_EZLeJD0xIRNqu7N_Zw-fU
   name: Porta dei Vacca
-  address: 'Via del Campo, 16124 Genova GE, Italy'
+  address: Via del Campo, 16124 Genova GE, Italy
   rating: 4.3
   userRatingsTotal: 281
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17724322011292609334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17724322011292609334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 44.412952700000005
   lng: 8.9271646
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: Closed'
-    - 'Thursday: Closed'
-    - 'Friday: Closed'
-    - 'Saturday: Closed'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursOmitted: A city gate over a public street; no opening hours apply.
 tags:
   - genoa
   - old quarter
-quickAnswer: >-
-  Porta dei Vacca is a 12th-century city gate at the western end of Via del
-  Campo in Genoa's old town, a short walk from Porto Antico and Genova Principe
-  station. Its listed hours are Sunday and Monday, 9am to 5pm, and it is closed
-  Tuesday to Saturday, so plan your proper visit for one of those two days.
-  Allow 20 to 30 minutes for the gate, or an hour if you also walk Via del Campo
-  and Via Prè.
+quickAnswer: Porta dei Vacca is a 12th-century city gate at the western end of Via del Campo in Genoa's old town, a short walk from Porto Antico and Genova Principe station. The arch spans a public street, so you can walk through it on any day, at any hour. Allow 20 to 30 minutes for the gate, or an hour if you also walk Via del Campo and Via Prè.
 faq:
   - q: When is Porta dei Vacca open?
-    a: >-
-      Its listed hours are Sunday and Monday, 9am to 5pm. It is listed as closed
-      Tuesday to Saturday, so plan your visit for a Sunday or Monday and check
-      the listing shortly before you go.
+    a: At all times. The arch spans a public street, so there's no ticket and no closing day. Daylight shows the stone best.
   - q: How do I get to Porta dei Vacca?
-    a: >-
-      It is at the western end of Via del Campo in Genoa's old town. Genova
-      Principe station is roughly a ten-minute walk away, and Darsena metro stop
-      is a few minutes away. From Porto Antico and the Aquarium, walk northwest
-      along the waterfront.
+    a: It is at the western end of Via del Campo in Genoa's old town. Genova Principe station is roughly a ten-minute walk away, and Darsena metro stop is a few minutes away. From Porto Antico and the Aquarium, walk northwest along the waterfront.
   - q: How long should I spend there?
-    a: >-
-      Allow 20 to 30 minutes for the gate itself. Allow an hour or two if you
-      combine it with Via del Campo, Via Prè, the Commenda di San Giovanni di
-      Prè and the Darsena.
+    a: Allow 20 to 30 minutes for the gate itself. Allow an hour or two if you combine it with Via del Campo, Via Prè, the Commenda di San Giovanni di Prè and the Darsena.
   - q: What is the connection to Fabrizio De André?
-    a: >-
-      The gate stands at the end of Via del Campo, the street De André named a
-      song after on his 1967 album. At Via del Campo 29 rosso, a small space is
-      dedicated to him and the Genoese songwriters. Check its hours separately.
+    a: The gate stands at the end of Via del Campo, the street De André named a song after on his 1967 album. At Via del Campo 29 rosso, a small space is dedicated to him and the Genoese songwriters. Check its hours separately.
   - q: How is it different from Porta Soprana?
-    a: >-
-      Both gates were part of the 1155 Barbarossa walls and share the same
-      design of a single arch between two towers. Porta Soprana guarded the
-      eastern approach. Porta dei Vacca guarded the western coastal approach and
-      is tucked among houses at the working port edge of the old town.
+    a: Both gates were part of the 1155 Barbarossa walls and share the same design of a single arch between two towers. Porta Soprana guarded the eastern approach. Porta dei Vacca guarded the western coastal approach and is tucked among houses at the working port edge of the old town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-29'
+updatedDate: '2026-12-28'
 ---
 Two stone towers rise from the end of a narrow Genoese street, with a pointed arch between them. Via del Campo is barely wide enough for a delivery van, and it runs straight into that arch. Walk through and the medieval city ends. On the far side are the traffic of the port road and the open sky over the harbour.
 
@@ -112,11 +81,11 @@ The street behind the gate has a fame of its own. Fabrizio De André, Genoa's gr
 
 Admirers of De André leave notes and small tributes along the street. At Via del Campo 29 rosso, a small space is dedicated to him and to the Genoese school of songwriters. Check its hours separately, because they are not the gate's hours. Walking the length of the street to reach the arch is the best way to arrive.
 
-## Sunday and Monday only
+## Any day, in good light
 
-The timing is unusual, and it matters. The gate's listed hours are **Sunday and Monday, 9am to 5pm**, with it closed the rest of the week. Plan your visit for one of those two days and get there well before 5pm, so you have enough light and time to explore.
+The gate has no closing day. The arch spans the street, and people walk under it all day on their way between the old town and the port. Come in daylight if you can, because the plants and animals carved on the column capitals are hard to make out after dark.
 
-If you are in Genoa midweek, move your old-town walk to the weekend and stop here as part of it. Check the listing again shortly before you go, because heritage sites in the city sometimes change their access.
+That makes it an easy stop on any old-town walk. The small museums and churches along the way keep their own hours, so check those instead.
 
 ## Getting there from the port and Principe
 

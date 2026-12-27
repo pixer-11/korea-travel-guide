@@ -53,6 +53,7 @@ faq:
     a: Yes. Walk clockwise around the temple, stupas and ovoo cairns. Take off your hat indoors, don't point your feet at the altar or at monks, and ask before taking photos inside the temple.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Ruins on Both Banks of the Ongi
@@ -82,7 +83,7 @@ The ruins are spread out, so you'll be on uneven ground. Here's how to see them 
 
 The temple is small, and you'll get round it in minutes. Inside you'll find the usual furnishings of a Mongolian Buddhist temple: butter lamps, painted images and offerings laid out in front of the altar. If monks are present, you may arrive during chanting.
 
-The temple and museum keep the listed hours, which are 9am–5pm every day. As at most places of worship, those hours can change through the year and on religious holidays. Ask at your ger camp or check with your driver before you go. Plan to reach the temple well before 5pm so you aren't standing at a closed door.
+The temple and museum are usually open 9am–5pm every day. As at most places of worship, those hours can change through the year and on religious holidays. Ask at your ger camp or check with your driver before you go. Plan to reach the temple well before 5pm so you aren't standing at a closed door.
 
 ## Temple Manners on the Ongi River
 

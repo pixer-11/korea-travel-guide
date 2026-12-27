@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-the-wharf-mooloolaba
-srcHash: 'c3db3abbccb0'
+srcHash: '315504b51fed'
 title: 'The Wharf Mooloolaba: guía de viaje de la Sunshine Coast (4.5★)'
 description: A orillas del río, en el 123 Parkyn Parade de Mooloolaba (Sunshine Coast), The Wharf Mooloolaba reúne en un mismo paseo de madera el acuario SEA LIFE Sunshine Coast, restaurantes junto al agua y los puntos de salida de los cruceros por el puerto. Con una valoración de 4.5★ (3,303 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
 quickAnswer: En el 123 Parkyn Parade de Mooloolaba, en la Sunshine Coast, se encuentra The Wharf Mooloolaba, un recinto de restauración y ocio situado junto al río. En su paseo de madera conviven el acuario SEA LIFE Sunshine Coast, varios restaurantes con vistas al agua y los puntos de embarque de los cruceros por el puerto. El recinto abre todos los días de 6:30am a 11pm, aunque cada establecimiento tiene su propio horario. Es un buen lugar para tomar un café temprano o cenar al atardecer. Si además piensa visitar el acuario, reserve entre 2 y 4 horas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hay aparcamiento en The Wharf Mooloolaba?
     a: Sí. El recinto dispone de aparcamiento propio con acceso desde Parkyn Parade. Los límites de tiempo y las tarifas, si las hay, figuran en los carteles de la entrada, así que revíselos al llegar.
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información publicada, el recinto abre todos los días de 6:30am a 11pm. Sin embargo, cada restaurante y cafetería tiene su propio horario, al igual que SEA LIFE Sunshine Coast, por lo que conviene consultar el del local que piense visitar.
+    a: El recinto suele abrir todos los días de 6:30am a 11pm. Sin embargo, cada restaurante y cafetería tiene su propio horario, al igual que SEA LIFE Sunshine Coast, por lo que conviene consultar el del local que piense visitar.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para comer y dar un paseo por el puerto deportivo basta con una hora, más o menos. Si suma la visita a SEA LIFE Sunshine Coast, que por sí sola lleva unas dos horas, calcule entre 2 y 4 horas.
   - q: ¿Cuál es la mejor época para ver ballenas desde Mooloolaba?
@@ -47,7 +47,7 @@ Desde la Mooloolaba Esplanade y la playa principal, el trayecto a pie es cómodo
 
 ## El ritmo del día en The Wharf
 
-El horario publicado del recinto es de 6:30am a 11pm todos los días, pero se trata solo del margen general. Cada cafetería y restaurante fija su propio horario, y SEA LIFE también. Consulte el del local que le interese, no solo el del recinto.
+El recinto suele abrir de 6:30am a 11pm todos los días, pero ese es el horario máximo. Cada cafetería y restaurante fija su propio horario, y SEA LIFE también. Consulte el del local que le interese, no solo el del recinto.
 
 A primera hora apetece tomar un café y pasear sin prisa junto a los barcos, que es también cuando suelen zarpar los pesqueros y las embarcaciones de alquiler. Hacia el mediodía llegan las familias que van al acuario, sobre todo durante las vacaciones escolares de Queensland.
 
@@ -74,4 +74,4 @@ The Wharf funciona mejor como parada de un recorrido que como destino para pasar
 - **Point Cartwright**: el cabo con faro situado al otro lado del río, cuyos miradores se asoman a la costa.
 - **Alexandra Headland**: la siguiente playa hacia el norte, a la que se llega por el sendero costero.
 
-Un orden razonable sería darse un baño por la mañana en la playa de Mooloolaba, visitar el acuario en las horas centrales del día y volver después paseando a The Wharf para cenar temprano junto al agua.
+Un orden razonable sería darse un baño por la mañana en la playa de Mooloolaba, visitar el acuario en las horas centrales del día y dar después un paseo por el puerto deportivo antes de cenar temprano junto al agua.

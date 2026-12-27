@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-natural-bridge-springbrook-national-park
-srcHash: '99197ca96427'
+srcHash: '2f0f20945ddb'
 title: 'Natural Bridge, Parque Nacional de Springbrook: guía de viaje de la Gold Coast'
 description: En el valle de Numinbah, junto a Bakers Rd y a una hora de coche de la Gold Coast hacia el interior, se encuentra Natural Bridge, en el Parque Nacional de Springbrook. Con una valoración de 4.8★ (4,439 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Natural Bridge se encuentra en el Parque Nacional de Springbrook, junto a Bakers Rd, en el valle de Numinbah. Desde la Gold Coast se llega en aproximadamente una hora de coche hacia el interior. El mejor momento para visitarlo es de 7am a 8am, la franja más tranquila tanto entre semana como en fin de semana. Los fines de semana de 10am a 10pm hay mucha más gente, en parte porque por la noche se suman quienes acuden a ver las luciérnagas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto se tarda en recorrer el sendero de Natural Bridge?
     a: El circuito mide aproximadamente 1 km y discurre por un camino pavimentado con escalones. Calcule entre 45 minutos y una hora, o algo más si se queda de noche para ver las luciérnagas.
   - q: ¿Se pueden ver las luciérnagas? ¿Cuándo?
-    a: Sí. Al caer la noche, las luciérnagas iluminan el techo de la cueva, y el sendero figura como abierto las 24 horas. Donde más brillan es en los meses cálidos y húmedos, aproximadamente de diciembre a marzo. Lleve una linterna con filtro rojo y no use flash.
+    a: Sí. Al caer la noche, las luciérnagas iluminan el techo de la cueva, y el sendero está abierto las 24 horas. Donde más brillan es en los meses cálidos y húmedos, aproximadamente de diciembre a marzo. Lleve una linterna con filtro rojo y no use flash.
   - q: ¿Cómo se llega a Natural Bridge desde la Gold Coast?
     a: Desde Nerang, tome en coche la Nerang–Murwillumbah Road, que atraviesa el valle de Numinbah, y siga las indicaciones hacia Bakers Rd. Desde Surfers Paradise se tarda alrededor de una hora. Como no hay transporte público, quien no disponga de coche deberá contratar una excursión.
   - q: ¿Está permitido bañarse en Natural Bridge?
@@ -28,7 +28,7 @@ El paraje pertenece al sector de Natural Bridge del Parque Nacional de Springbro
 
 El recorrido es corto: unos 1 km por un camino pavimentado con escalones, que la mayoría completa en entre 45 minutos y una hora. El sendero desciende por la selva subtropical, cruza por encima del arco, se adentra en la caverna y vuelve a subir hasta el aparcamiento.
 
-Por la noche, el techo de la cueva se ilumina. Allí vive una de las colonias de luciérnagas más conocidas de la región, y en la roca se refugia además una colonia de murciélagos. El resplandor alcanza su máxima intensidad en los meses cálidos y húmedos, aproximadamente de diciembre a marzo. Como el sendero figura abierto las 24 horas, puede recorrerse de noche por cuenta propia.
+Por la noche, el techo de la cueva se ilumina. Allí vive una de las colonias de luciérnagas más conocidas de la región, y en la roca se refugia además una colonia de murciélagos. El resplandor alcanza su máxima intensidad en los meses cálidos y húmedos, aproximadamente de diciembre a marzo. Como el sendero está abierto las 24 horas, puede recorrerse de noche por cuenta propia.
 
 Está prohibido bañarse en la poza y en el arroyo. Permanezca en el camino y detrás de las barandillas.
 
@@ -48,7 +48,7 @@ En el valle se pierde la cobertura móvil, así que descargue el mapa antes de s
 
 Natural Bridge es un lugar muy conocido y suele llenarse. La franja más tranquila es de 7am a 8am, cualquier día de la semana; a esa hora es frecuente tener el mirador para uno solo.
 
-No vaya en fin de semana. Es el periodo de mayor afluencia, porque coinciden los visitantes diurnos con quienes acuden de noche a ver las luciérnagas. Si lo que le interesa son las luciérnagas, una tarde entre semana estará menos concurrida que un sábado.
+Evite ir los fines de semana entre las 10am y las 10pm. Es el periodo de mayor afluencia, porque coinciden los visitantes diurnos con quienes acuden de noche a ver las luciérnagas. Si lo que le interesa son las luciérnagas, una tarde entre semana estará menos concurrida que un sábado.
 
 Las normas para observar las luciérnagas son estrictas, pero fáciles de cumplir:
 

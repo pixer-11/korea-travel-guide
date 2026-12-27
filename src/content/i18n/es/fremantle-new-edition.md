@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-new-edition
-srcHash: 'f482816a50a0'
+srcHash: 'f58d058944e0'
 title: 'New Edition: guía de viaje de Fremantle (4.8★)'
 description: 'En el número 41 de High St, en el West End de Fremantle, se encuentra la librería independiente New Edition, a pocos minutos a pie de la estación de tren y de la Round House. Valoración de 4.8★ (569 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 41 de High St, en pleno West End de Fremantle, se encuentra New Edition, una librería independiente situada a pocos minutos a pie de la estación de tren de Fremantle y de la Round House. Abre todos los días de 9am–9pm, de modo que se puede visitar tanto de día como después de cenar. Conviene confirmar el horario antes de acudir a última hora y reservar entre 30 y 60 minutos para recorrerla con calma.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a New Edition desde Perth?
     a: Lo más sencillo es tomar el tren de la línea Fremantle hasta la última parada, la estación de Fremantle. Desde allí, en menos de 15 minutos a pie se llega al número 41 de High St, en el West End. El autobús gratuito CAT también recorre el centro de la ciudad.
   - q: ¿Cuál es el horario de New Edition?
-    a: Según la información publicada, abre de lunes a domingo de 9am–9pm. Como los horarios pueden cambiar, es recomendable consultarlos antes de ir, sobre todo si se piensa visitar por la noche.
+    a: Abre de lunes a domingo de 9am–9pm. Como los horarios pueden cambiar, es recomendable consultar la web de la librería antes de ir, sobre todo si se piensa visitar por la noche.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para echar un vistazo rápido bastan unos 30 minutos; para curiosear a fondo, mejor una hora. Encaja sin dificultad en un paseo por el West End.
   - q: ¿Qué hay cerca de New Edition en Fremantle?
@@ -42,7 +42,7 @@ Lo más singular de esta librería es su horario. New Edition abre los siete dí
 
 Eso permite organizar la visita de otra manera, sin tener que encajarla en una jornada de turismo. Se puede cenar pescado con patatas fritas junto al puerto o en algún local de South Terrace y subir después hasta High Street.
 
-Cuando los visitantes de un día regresan a Perth, el West End se vacía, y pocas formas hay mejores de cerrar la velada que un escaparate iluminado y unas cuantas estanterías. Como los horarios pueden variar, es aconsejable consultarlos antes de planear una visita nocturna.
+Cuando los visitantes de un día regresan a Perth, el West End se vacía, y pocas formas hay mejores de cerrar la velada que un escaparate iluminado y unas cuantas estanterías. Como los horarios pueden variar, es aconsejable consultar la web de la librería antes de planear una visita nocturna.
 
 ## Curiosear sin estorbar
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: manchester-alexandra-park
-srcHash: '98bb97e1a66d'
+srcHash: '52bcb20b5c1d'
 title: 'Alexandra Park: guía de viaje de Mánchester (4.6★)'
-description: En el sur de Mánchester, entre Whalley Range y Moss Side, el parque victoriano Alexandra Park ocupa 24 hectáreas en Russell Street. Tiene un lago, campos deportivos y zonas de juego infantiles, y abre todos los días de 6am a medianoche. Con una valoración de 4.6★ (4,571 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
-quickAnswer: En el sur de Mánchester, entre Whalley Range y Moss Side, el parque victoriano Alexandra Park ocupa 24 hectáreas en Russell Street. Cuenta con un lago, campos deportivos y zonas de juego infantiles, y abre todos los días de 6am a medianoche. Entre semana el ambiente es tranquilo de 7am–9am y de 10pm–11pm. El fin de semana, en cambio, la mayor afluencia se concentra de 8am–6pm, así que conviene ir temprano o al anochecer si se quieren tener los senderos casi para uno mismo.
+description: En el sur de Mánchester, entre Whalley Range y Moss Side, el parque victoriano Alexandra Park ocupa 24 hectáreas en Russell Street. Tiene un lago, campos deportivos y zonas de juego infantiles, y abre todos los días desde el amanecer hasta el anochecer. Con una valoración de 4.6★ (4,571 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
+quickAnswer: En el sur de Mánchester, entre Whalley Range y Moss Side, el parque victoriano Alexandra Park ocupa 24 hectáreas en Russell Street. Cuenta con un lago, campos deportivos y zonas de juego infantiles, y abre todos los días del amanecer al anochecer. Entre semana, el momento más tranquilo es de 7am a 9am. Los fines de semana hay más gente de 8am a 6pm, así que, si quiere tener los senderos para usted solo, conviene ir temprano o, en verano, a última hora de la tarde, cuando aún hay luz.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Alexandra Park?
-    a: Entre semana, el parque está tranquilo de 7am–9am y de 10pm–11pm. Los fines de semana la mayor afluencia se da de 8am–6pm, así que, si busca calma, vaya antes de las 8am o después de las 6pm.
+    a: Entre semana, el parque está tranquilo de 7am a 9am. Los fines de semana la mayor afluencia se da de 8am a 6pm, así que, si busca calma, vaya antes de las 8am o, en verano, después de las 6pm.
   - q: ¿Cuál es el horario de Alexandra Park?
-    a: Según el horario publicado, abre todos los días de la semana de 6am a medianoche.
+    a: Abre todos los días de la semana del amanecer al anochecer.
   - q: ¿Cómo se llega a Alexandra Park desde el centro de Mánchester?
     a: El parque se encuentra en Princess Road, a unos tres kilómetros al sur del centro. Los autobuses que circulan por Princess Road paran cerca de su extremo este. La dirección es 180 Russell St, M16 7JL.
   - q: ¿Cuánto tiempo conviene dedicar a Alexandra Park?
@@ -43,14 +43,14 @@ El resto del año, el carácter del parque lo define el uso cotidiano de los vec
 
 ## Cuándo pasear por Alexandra Park
 
-Según el horario publicado, las puertas abren de 6am a medianoche los siete días de la semana. Hay, por tanto, margen de sobra para esquivar las horas de mayor afluencia:
+El parque abre del amanecer al anochecer los siete días de la semana. Hay, por tanto, margen para esquivar las horas de mayor afluencia:
 
-- **Entre semana:** reina la tranquilidad de 7am–9am y de 10pm–11pm, así que casi cualquier momento es bueno.
-- **Fines de semana:** según nuestros datos de afluencia, el ambiente también es tranquilo de 7am–8am y de 9pm–11pm, aunque la franja más concurrida va de 8am–6pm. Si un sábado o un domingo quiere encontrar un banco libre junto al lago, procure no llegar a media mañana ni a media tarde.
-- **Madrugar:** los fines de semana, entre las 6am y las 8am, podrá disfrutar de los senderos antes de que llegue la gente.
+- **Entre semana:** reina la tranquilidad de 7am a 9am y la mayor afluencia se da de 3pm a 4pm.
+- **Fines de semana:** el ambiente es tranquilo de 7am a 8am y hay bastante gente de 8am a 6pm. Si un sábado o un domingo quiere encontrar un banco libre junto al lago, procure no llegar a media mañana ni a media tarde.
+- **Madrugar:** si llega antes de las 8am los fines de semana, podrá disfrutar de los senderos antes de que se llenen de gente.
 
 Algunas costumbres le ayudarán a integrarse. Cerca de las zonas de juego y de las aves del lago, mantenga al perro bajo control. Como las praderas soportan mucho uso, tire la basura en las papeleras o llévesela a casa después del pícnic. Ciclistas y peatones comparten los senderos, de modo que circule por la izquierda y preste atención en los paseos principales.
 
 La forma más sencilla de llegar es en autobús. Las líneas que recorren Princess Road unen el centro de la ciudad con el extremo este del parque. Si va en coche, busque aparcamiento en las calles residenciales de los alrededores de Russell Street (M16 7JL) y lea bien las señales, ya que las restricciones cambian de una calle a otra.
 
-Al caer la noche, las praderas quedan mucho menos iluminadas que los senderos principales. Para un paseo nocturno, no se aparte de los paseos y salga con tiempo de sobra antes del cierre de medianoche.
+El parque cierra al anochecer. Reserve los paseos de última hora de la tarde para los meses en que los días son más largos y emprenda el regreso antes de que oscurezca.

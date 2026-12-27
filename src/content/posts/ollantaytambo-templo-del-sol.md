@@ -20,40 +20,40 @@ gallery: []
 place:
   id: ChIJ_zmhmWnqbZERcgD2wyC8mtI
   name: Templo del sol
-  address: 'PPVM+34M, Ollantaytambo 08676, Peru'
+  address: PPVM+34M, Ollantaytambo 08676, Peru
   rating: 4.8
   userRatingsTotal: 1018
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15175648743290962034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15175648743290962034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -13.257278399999999
   lng: -72.2672098
   openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+    - 'Monday: 7:00 AM – 6:00 PM'
+    - 'Tuesday: 7:00 AM – 6:00 PM'
+    - 'Wednesday: 7:00 AM – 6:00 PM'
+    - 'Thursday: 7:00 AM – 6:00 PM'
+    - 'Friday: 7:00 AM – 6:00 PM'
+    - 'Saturday: 7:00 AM – 6:00 PM'
+    - 'Sunday: 7:00 AM – 6:00 PM'
+  hoursSource: https://www.ytuqueplanes.com/blog-viajero/cusco/ollantaytambo-el-ultimo-pueblo-inka-viviente-que-tienes-que-visitar
 tags:
   - ollantaytambo
   - historic site
-quickAnswer: The Templo del sol sits at the top of the Inca terraces of the Ollantaytambo archaeological site in Peru's Sacred Valley, a short walk from the town's main plaza. Its best-known feature is a wall of six huge pink stone monoliths. The site opens 8:00 AM to 5:00 PM, but hours change through the year. Arriving at opening usually puts you at the top before the day tours from Cusco come in.
+quickAnswer: The Templo del sol sits at the top of the Inca terraces of the Ollantaytambo archaeological site in Peru's Sacred Valley, a short walk from the town's main plaza. Its best-known feature is a wall of six huge pink stone monoliths. The site is open 7am to 6pm every day. Arriving at opening usually puts you at the top before the day tours from Cusco come in.
 faq:
   - q: What are the opening hours of the Templo del sol in Ollantaytambo?
-    a: The archaeological site is listed as open 8:00 AM to 5:00 PM. Archaeological sites in the Cusco region change hours through the year and on some holidays, so check the official site or ask at the gate before you go.
+    a: The archaeological site is open 7am to 6pm every day. Archaeological sites in the Cusco region can change their hours on some holidays, so ask at the gate or at your hotel before you go.
   - q: How long does it take to visit the Temple of the Sun?
     a: Allow two to three hours for the whole site. The climb up the terraces to the temple takes about 20–30 minutes at a steady pace, and the altitude of roughly 2,800 metres slows most people down.
   - q: Do I need a special ticket?
     a: Ollantaytambo is included in the Boleto Turístico del Cusco, the combined tourist ticket for Cusco and Sacred Valley sites. Current prices and circuit options are posted at the ticket office and on the official site.
   - q: When is the best time to visit?
-    a: Early morning, right at the current 8:00 AM opening, usually beats the day tours from Cusco and gives you morning light over the valley. If you want to tie your visit to the solstice alignments, Inca ceremony was most closely linked to the June solstice.
+    a: Early morning, right at the 7am opening, usually beats the day tours from Cusco and gives you morning light over the valley. If you want to tie your visit to the solstice alignments, Inca ceremony was most closely linked to the June solstice.
   - q: What else is nearby?
     a: You can see the Kachiqhata quarry, where the pink stone came from, across the river. The Pinkuylluna storehouses are on the opposite hillside, and the Inca street grid of Ollantaytambo town is a short walk away. Ollantaytambo station has trains to Aguas Calientes for Machu Picchu.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-26'
+updatedDate: '2026-12-28'
 ---
 
 ## Six stones at the top of the stairs
@@ -93,12 +93,12 @@ You don't need to come on the solstice to understand it. Stand at the top in the
 
 ## Getting in before the tour buses
 
-Day tours from Cusco usually pass through Ollantaytambo as one stop in a long loop of the Sacred Valley. That tends to push them onto the terraces later in the morning and into the afternoon. If you're sleeping in town, being at the gate at the current 8:00 AM opening is the simplest way to have the monoliths largely to yourself.
+Day tours from Cusco usually pass through Ollantaytambo as one stop in a long loop of the Sacred Valley. That tends to push them onto the terraces later in the morning and into the afternoon. If you're sleeping in town, being at the gate at the 7am opening is the simplest way to have the monoliths largely to yourself.
 
 How entry works:
 
 - **Tickets:** Ollantaytambo is included in the Boleto Turístico del Cusco, the combined tourist ticket for Cusco and Sacred Valley sites. Check current prices and which circuits include it at the ticket office or the official site.
-- **Hours:** the site is listed as open 8:00 AM to 5:00 PM. Archaeological sites here change hours with the season and on some holidays, so confirm on the day.
+- **Hours:** the site is open 7am to 6pm every day. Hours can change on some holidays, so confirm on the day.
 - **Guides:** licensed guides usually wait near the entrance. Agree on the fee and the length of the tour before you start walking.
 - **On the stones:** don't climb on the walls or the loose blocks, and stick to the marked paths. Staff will call you back if you step over the ropes.
 

@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: perth-mindeerup
-srcHash: '583e4b720190'
+srcHash: '05f7e51c2e14'
 title: Mindeerup：珀斯旅行指南（4.7★）
 description: Mindeerup位于南珀斯（South Perth）的南珀斯滨河大道（South Perth Esplanade），是一处免费开放、可随意漫步的河畔景点，隔着天鹅河与珀斯城市天际线相望。评分4.7★（119条评价），本文汇总游客评价、开放时间与游览建议。
-quickAnswer: Mindeerup坐落在南珀斯的南珀斯滨河大道（South Perth Esplanade）上，免费开放，可随意漫步，隔着天鹅河正对珀斯城市天际线。据标注，这里24小时开放。建议傍晚前来，一直待到黄昏，看城市灯火次第亮起，之后从门兹街码头（Mends Street Jetty）搭渡轮返回伊丽莎白码头（Elizabeth Quay）。
+quickAnswer: Mindeerup坐落在南珀斯的南珀斯滨河大道（South Perth Esplanade）上，免费开放，可随意漫步，隔着天鹅河正对珀斯城市天际线。这里全天开放。建议傍晚前来，一直待到黄昏，看城市灯火次第亮起，之后从门兹街码头（Mends Street Jetty）搭渡轮返回伊丽莎白码头（Elizabeth Quay）。
 faq:
   - q: 从珀斯市中心怎么去Mindeerup？
     a: 在伊丽莎白码头栈桥（Elizabeth Quay Jetty）搭乘Transperth渡轮，前往南珀斯的门兹街码头（Mends Street Jetty）。航程很短，码头就在南珀斯滨河大道上。也可以经纳罗斯桥（Narrows Bridge）上的共享步道步行或骑行过河，或乘坐途经米尔角路（Mill Point Road）的公交。
   - q: 什么时候去Mindeerup最好？
     a: 傍晚到黄昏。滨河大道隔着天鹅河正对市区，白天能看到高楼，日落时夕阳落向国王公园和纳罗斯桥方向，天黑后还能看到天际线灯火通明。
   - q: Mindeerup晚上开放吗？
-    a: 开放。据标注，这里每天24小时开放。天黑后尽量走有照明的步道；如果打算坐船回伊丽莎白码头，记得查好末班渡轮时间。
+    a: 开放。这里是一段可以自由出入的河岸，随时都能来。天黑后尽量走有照明的步道；如果打算坐船回伊丽莎白码头，记得查好末班渡轮时间。
   - q: 在那里需要待多久？
     a: 只看风景的话，二十分钟就够了。如果搭渡轮过河，沿河岸走到米尔角的老磨坊，再留下来看日落，则需要预留两到三个小时。
   - q: 附近还有什么？

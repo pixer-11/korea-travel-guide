@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kurashiki-achi-shrine
-srcHash: 'ce625a7a76de'
+srcHash: 'cead6e652559'
 title: 'Santuario Achi: guía de viaje de Kurashiki (4.4★)'
 description: 'En lo alto de la colina Tsurugatayama, sobre el Barrio Histórico de Bikan de Kurashiki, se alza el Santuario Achi, al que se sube por una empinada escalinata de piedra desde las calles de los canales de Honmachi. 4.4★ (2,513 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de la colina Tsurugatayama, sobre el Barrio Histórico de Bikan de Kurashiki, se alza el Santuario Achi, al que se llega por una empinada escalinata de piedra desde las calles de los canales de Honmachi. Según el horario publicado, abre de 9am a 5pm. Los días laborables, la franja más tranquila suele ser de 4pm a 5pm, mientras que los fines de semana la afluencia se mantiene alta durante toda la jornada, de 9am a 5pm.
+quickAnswer: En lo alto de la colina Tsurugatayama, sobre el Barrio Histórico de Bikan de Kurashiki, se alza el Santuario Achi, al que se llega por una empinada escalinata de piedra desde las calles de los canales de Honmachi. Puede visitarlo a cualquier hora, y el mostrador de amuletos y sellos abre de 9am a 5pm. Los días laborables, la franja más tranquila suele ser de 4pm a 5pm, mientras que los fines de semana la afluencia se mantiene alta durante toda la jornada, de 9am a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Santuario Achi?
     a: La calma suele reinar los días laborables entre las 4pm y las 5pm. Los fines de semana, en cambio, la afluencia tiende a ser alta durante todo el horario, de 9am a 5pm, así que conviene elegir un día entre semana.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 45 minutos y una hora para la subida, los pabellones, las rocas sagradas y las vistas sobre el casco antiguo. Si la glicinia está en flor, reserve algo más de tiempo.
   - q: ¿Se puede ver la puesta de sol desde el Santuario Achi?
-    a: El santuario es famoso por sus atardeceres sobre Kurashiki. El horario publicado es de 9am a 5pm, pero puede variar según la estación. Antes de organizar la visita en torno a la puesta de sol, consulte en la web oficial el horario del mes en que viaje.
+    a: Sí. El santuario es famoso por sus atardeceres sobre Kurashiki y se puede acceder al recinto a cualquier hora, así que puede ir a ver la puesta de sol en cualquier época del año.
 ---
 
 ## Sobre los tejados de Honmachi
@@ -34,11 +34,11 @@ Son tres los motivos que llevan a la gente a subir la colina, y cada uno merece 
 
 ## Cuándo subir
 
-Según el horario publicado, abre todos los días de 9am a 5pm. El horario del santuario, y sobre todo el de su oficina, puede variar según la estación y en los días de festividad, así que consulte la web oficial para el mes de su visita.
+Puede subir a pie a cualquier hora para rezar. El mostrador de amuletos y sellos abre todos los días de 9am a 5pm, y las ceremonias de oración se celebran de 9am a 3:15pm.
 
 Lo complicado son los fines de semana. Los sábados y domingos la afluencia suele mantenerse alta desde las 9am hasta las 5pm, por lo que compartirá la escalinata y el mirador con mucha gente. Si puede, vaya mejor un día laborable.
 
-La franja más tranquila suele ser de 4pm a 5pm entre semana. A esa hora, además, la luz cae más baja y cálida sobre los tejados. A finales de otoño y en invierno, cuando los días son cortos, el sol se pone poco antes del cierre. En los demás meses, pregunte en la oficina del santuario o consulte la web oficial antes de planear una visita al atardecer.
+La franja más tranquila suele ser de 4pm a 5pm entre semana. A esa hora, además, la luz cae más baja y cálida sobre los tejados. El recinto no cierra, así que puede quedarse a ver la puesta de sol en cualquier época del año. La escalinata de piedra es empinada, así que lleve una linterna pequeña para la bajada.
 
 ## En el pabellón de ofrendas
 

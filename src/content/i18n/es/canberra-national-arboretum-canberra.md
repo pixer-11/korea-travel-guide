@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: canberra-national-arboretum-canberra
-srcHash: '959ed460ea54'
+srcHash: 'da6e97f3b769'
 title: 'Arboreto Nacional: guía de viaje de Canberra (4.7★)'
-description: En Forest Drive, al oeste de Canberra y a pocos minutos en coche del centro, se encuentra el Arboreto Nacional de Canberra, abierto todos los días de 9am a 4pm según su horario oficial. Con 4.7★ (8,169 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Arboreto Nacional de Canberra (National Arboretum Canberra) se encuentra en Forest Drive, en la zona oeste de la ciudad y a pocos minutos en coche del centro. Según su horario oficial, abre todos los días de 9am a 4pm. Lo ideal es ir entre semana, porque de 9am a 4pm reina la tranquilidad. Los fines de semana se llena de 10am a 4pm; si solo puede ir un sábado o un domingo, procure llegar a las 9am.
+description: En Forest Drive, al oeste de Canberra y a pocos minutos en coche del centro, se encuentra el Arboreto Nacional de Canberra. El recinto al aire libre abre temprano todos los días y el Village Centre funciona de 9am a 4pm. Con 4.7★ (8,169 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: El Arboreto Nacional de Canberra (National Arboretum Canberra) se encuentra en Forest Drive, en la zona oeste de la ciudad y a pocos minutos en coche del centro. El recinto al aire libre abre temprano todos los días y el Village Centre funciona de 9am a 4pm. Lo ideal es ir entre semana, porque reina la tranquilidad durante todo el día. Los fines de semana se llena de 10am a 4pm, así que, si solo puede ir un sábado o un domingo, procure llegar a más tardar a las 9am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Arboreto Nacional de Canberra?
-    a: Entre semana hay calma durante toda la jornada, de 9am a 4pm. La mayor afluencia se concentra los fines de semana de 10am a 4pm, así que, si va un sábado o un domingo, conviene llegar a la apertura de las 9am.
+    a: Entre semana hay calma durante toda la jornada. La mayor afluencia se concentra los fines de semana de 10am a 4pm, así que, si va un sábado o un domingo, conviene llegar a más tardar a las 9am.
   - q: ¿Cómo se llega al Arboreto Nacional?
     a: Se accede por Forest Drive, desde la Tuggeranong Parkway y cerca del enlace de Glenloch (Glenloch Interchange), a pocos minutos en coche al oeste de Civic. Lo más cómodo es ir en coche propio o en un vehículo con conductor contratado por aplicación. Los ciclistas pueden llegar por los carriles del extremo occidental del lago Burley Griffin. Las condiciones de aparcamiento vigentes figuran en los carteles del aparcamiento.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para subir a Dairy Farmers Hill, recorrer un par de bosques y visitar el Village Centre, calcule entre dos y tres horas. Si solo quiere ver el parque infantil, la colección de bonsáis y la cafetería, le bastará con una hora.
   - q: ¿Cuál es el horario de apertura?
-    a: Según el horario oficial, abre de 9am a 4pm los siete días de la semana. La cafetería y la tienda del Village Centre también cierran a las 4pm.
+    a: El recinto al aire libre abre todos los días de 7am a 5:30pm y, durante el horario de verano (de octubre a principios de abril), de 6am a 8:30pm. El Village Centre, con su cafetería y su tienda, y la colección de bonsáis abren de 9am a 4pm y cierran el 25 de diciembre.
   - q: ¿Es un buen plan con niños?
     a: Sí. Junto al Village Centre se encuentra el Pod Playground, un parque infantil cuyas casas en los árboles imitan bellotas y frutos de banksia gigantes y están unidas por puentes de cuerda. Además, en las praderas situadas más abajo sobra espacio para un pícnic.
 ---
@@ -68,10 +68,10 @@ Algunas costumbres ayudan a que la visita resulte más fluida:
 - **Pague sin contacto.** En toda Canberra lo habitual es pagar con tarjeta o con el móvil, y en el mostrador nadie espera propina
 - **Protéjase del sol y del viento.** Los bosques jóvenes apenas dan sombra y la loma queda expuesta a cualquier viento que sople
 
-Organícese para terminar antes de las 4pm. A esa hora concluye el horario oficial todos los días de la semana, y también cierran la cafetería y la tienda.
+La cafetería, la tienda y la colección de bonsáis cierran a las 4pm todos los días de la semana. El recinto al aire libre permanece abierto hasta más tarde, hasta las 5:30pm o, durante el horario de verano, hasta las 8:30pm.
 
 ## Qué estación elegir
 
 El otoño es la época de mayor colorido. En abril y mayo cambian de color los árboles caducifolios de Canberra, y con ellos los bosques caducifolios de las laderas. La primavera trae floración y brotes nuevos. Las mañanas de invierno pueden ser heladas y muy despejadas, ideales para disfrutar de las vistas desde el mirador.
 
-En verano es cuando más se nota la falta de sombra. Vaya a las 9am, lleve agua y pase las horas centrales del día en el Village Centre. Sea cual sea la estación, los alcornoques y los cedros conservan siempre su verdor.
+En verano es cuando más se nota la falta de sombra. Vaya temprano, ya que durante el horario de verano las puertas se abren a las 6am. Lleve agua y pase las horas centrales del día en el Village Centre. Sea cual sea la estación, los alcornoques y los cedros conservan siempre su verdor.

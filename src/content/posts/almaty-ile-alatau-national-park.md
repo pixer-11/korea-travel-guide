@@ -69,7 +69,7 @@ faq:
     a: No. The lake supplies Almaty's drinking water, so swimming is banned, and you may not go near the shore or the dam either. You look at it from the viewpoints above.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Where Almaty's streets give out
@@ -94,7 +94,7 @@ If you only have half a day, pick one gorge and do it properly, and leave Big Al
 
 The lake is the photo everyone comes for. It's a turquoise reservoir at roughly 2,500m, sitting in a bowl of bare peaks. The colour comes from glacial flour held in the water, and it changes from milky green to deep blue as the summer goes on.
 
-You can't drive there. The road has been closed to private cars since 2020, and since April 2026 motorcycles, e-scooters and e-bikes are banned as well. A taxi takes you to the GES-2 fork or the lower park checkpoint, and city bus 28 runs to the Kokshoky stop in the gorge. By the paved road it's about 15km on foot from the bottom, with more than 1,000m of climbing. Count on 4 to 6 hours up and 3 to 4 hours down.
+You can't drive there. The road has been closed to private cars since 2020, and motorcycles, e-scooters and e-bikes have been banned as well since April 2026. A taxi takes you to the GES-2 fork or the lower park checkpoint, and city bus 28 runs to the Kokshoky stop in the gorge. By the paved road it's about 15km on foot from the bottom, with more than 1,000m of climbing. Count on 4 to 6 hours up and 3 to 4 hours down.
 
 The signposted Marmar trail is much shorter, at about 5.3km. It was finished in December 2026, and the city recommends it to walkers. It has steps with handrails on the steep parts, three viewpoints and shelters. Check the forecast, start early and leave enough time to be down before dark.
 
@@ -117,7 +117,7 @@ Getting a car back down is the hard part. Agree a waiting time with your driver,
 
 Weekends are when the park gets busy. The calmest weekend hours are 9am–12pm. Try not to arrive between 12pm and 6pm on a Saturday or Sunday, when the mountain roads, car parks and viewpoints are at their fullest. Get to the checkpoint early and plan to be heading down around lunchtime.
 
-Weekdays are usually easier because the city is at work. The checkpoints are listed as open around the clock, but road access changes with the season. Snow and rockfall can close the higher routes, so check the park's official site for this month's conditions.
+Weekdays are usually easier because the city is at work. The checkpoints work around the clock, but road access changes with the season. Snow and rockfall can close the higher routes, so check the park's official site for this month's conditions.
 
 June to September brings green meadows and the lake at its brightest. Early autumn turns the birch and aspen yellow. In winter the action moves to the ski slopes at Shymbulak.
 

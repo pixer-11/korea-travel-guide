@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-cartel-ushuaia
-srcHash: 'e0ffbd1e0705'
+srcHash: '344aa30ad3a8'
 title: 'Cartel de Ushuaia: guía de viaje (4.8★)'
 description: El Cartel de Ushuaia es un letrero al aire libre con el nombre de la ciudad, situado en la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego), y la parada obligada para la foto del «fin del mundo». Tiene una valoración de 4.8★ (3,709 reseñas). Aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego) se alza el Cartel de Ushuaia, un letrero al aire libre que forma con grandes letras el nombre de la ciudad y que se ha convertido en la parada clásica para la foto del «fin del mundo». Puede visitarlo a cualquier hora y ponerse delante del cartel no cuesta nada. Como suele haber que esperar un poco a que las letras queden libres, conviene reservarle entre 15 y 20 minutos y aprovechar para pasear junto a la bahía.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Suele haber mucha gente?
     a: Es una de las paradas fotográficas más famosas de Ushuaia, así que encontrará a otros visitantes, sobre todo cuando hay barcos en el puerto. La gente se turna de forma espontánea y es frecuente que unos fotografíen a otros.
   - q: ¿Qué más hay cerca?
-    a: En la costa están el Muelle Turístico, punto de salida de las excursiones en barco por el canal Beagle, y el Museo Marítimo y del Presidio. Para comer y hacer compras, lo mejor es la avenida San Martín. El Parque Nacional Tierra del Fuego y el Tren del Fin del Mundo quedan al oeste de la ciudad y requieren otra media jornada.
+    a: En la costa están el Muelle Turístico, punto de salida de las excursiones en barco por el canal Beagle, y el Museo Marítimo y del Presidio. Para comer y hacer compras, suba a la avenida San Martín. El Parque Nacional Tierra del Fuego y el Tren del Fin del Mundo quedan al oeste de la ciudad y requieren otra media jornada.
 ---
 
 ## La prueba de que llegó al sur
@@ -38,7 +38,7 @@ Desde el Aeropuerto Internacional Malvinas Argentinas, el trayecto en taxi hasta
 
 ## Luz, viento y el mejor momento
 
-Al tratarse de un cartel al aire libre que figura como abierto las 24 horas, elegir el momento depende sobre todo de la luz y del tiempo. Durante el verano austral, de diciembre a febrero, anochece muy tarde, y después de cenar todavía se disfruta de una luz larga y suave. En invierno los días son cortos y las montañas suelen estar nevadas, lo que ofrece un fondo más nítido.
+El cartel está al aire libre y se puede visitar a cualquier hora, así que el momento de la visita depende de la luz y del tiempo. Durante el verano austral, de diciembre a febrero, anochece muy tarde, y después de cenar todavía se disfruta de una luz larga y suave. En invierno los días son cortos y las montañas suelen estar nevadas, lo que ofrece un fondo más nítido.
 
 Aquí el viento del canal sopla sin descanso. Lleve una prenda cortavientos y sujete bien el teléfono. Como el tiempo cambia en un instante, si al pasar ve las cumbres despejadas, haga la foto en ese mismo momento.
 

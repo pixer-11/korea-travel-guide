@@ -1,6 +1,6 @@
 ---
 title: 'Mount Rinjani National Park: Lombok Travel Guide (4.7★)'
-description: Mount Rinjani National Park in Senaru, North Lombok, is Indonesia's second-highest volcano and the island's main multi-day trekking destination, best tackled between April and December when trails are dry and open. 4.7★ (1,834 reviews). What visitors say, hours, and tips.
+description: Mount Rinjani National Park in Senaru, North Lombok, is home to Indonesia's second-highest volcano and is the island's main multi-day trekking destination, best tackled between April and December when trails are dry and open. 4.7★ (1,834 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Lombok
 category: attraction
@@ -23,34 +23,18 @@ gallery:
 place:
   id: ChIJ3f___z_NzS0RYcKdlU9Vb_g
   name: Mount Rinjani National Park
-  address: >-
-    Semeru, Senaru, Kec. Bayan, Kabupaten Lombok Utara, Nusa Tenggara Bar.
-    83354, Indonesia
+  address: Semeru, Senaru, Kec. Bayan, Kabupaten Lombok Utara, Nusa Tenggara Bar. 83354, Indonesia
   rating: 4.7
   userRatingsTotal: 1834
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17901620844121932385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17901620844121932385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -8.4254297
   lng: 116.39580269999999
-  openingHours:
-    - 'Monday: 7:00 AM – 7:30 PM'
-    - 'Tuesday: 7:00 AM – 7:00 PM'
-    - 'Wednesday: 7:00 AM – 7:00 PM'
-    - 'Thursday: 7:00 AM – 7:00 PM'
-    - 'Friday: 7:00 AM – 7:00 PM'
-    - 'Saturday: 7:00 AM – 7:00 PM'
-    - 'Sunday: 7:00 AM – 7:00 PM'
+  hoursOmitted: Trekking check-in runs 7am-3pm; the park has no single closing time.
 tags:
   - lombok
   - park
-quickAnswer: >-
-  Mount Rinjani National Park in Senaru, North Lombok, is Indonesia's
-  second-highest volcano and the island's main multi-day trekking destination,
-  best tackled between April and December when trails are dry and open.
-  Registration gates run 7am to 7pm daily (7:30pm Mondays), but the summit push
-  itself starts well before dawn regardless of park hours. Budget two to four
-  days and go with a licensed guide; solo trekking isn't permitted.
+quickAnswer: Mount Rinjani National Park in Senaru, North Lombok, is home to Indonesia's second-highest volcano and is the island's main multi-day trekking destination, best tackled between April and December when trails are dry and open. Trekkers check in at the entrance gate between 7am and 3pm, and the summit push itself starts well before dawn from the camp. Budget two to four days and go with a licensed guide; solo trekking isn't permitted.
 faq:
   - q: How long does the Mount Rinjani trek take?
     a: >-
@@ -78,7 +62,7 @@ faq:
       temperatures despite Lombok's tropical lowlands.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-28'
 ---
 ## What you're actually climbing
 
@@ -88,7 +72,7 @@ The rim trek to Senaru crater view is a doable two-day trip for reasonably fit h
 
 ## When the gates are actually open
 
-Trekking is officially closed from roughly January through March, Lombok's wet season, when trails turn to mud and landslide risk shuts routes down. The dry window, April to December, is when almost all guided treks run. Park entry hours are listed as 7am to 7pm daily (7:30pm Mondays), but that governs registration and daytime access, not the summit attempt itself, which leaves camp well before dawn, in the middle of the night, to catch sunrise from the top.
+Trekking is officially closed from roughly January through March, Lombok's wet season, when trails turn to mud and landslide risk shuts routes down. The dry window, April to December, is when almost all guided treks run. Trekkers check in at the entrance gate between 7am and 3pm, so don't arrive at the trailhead in the late afternoon. The summit attempt itself leaves camp well before dawn, in the middle of the night, to catch sunrise from the top.
 
 Peak trekking months are July and August, plus the days around Indonesian public holidays; book guides and porters a few weeks ahead if you're aiming for that window.
 
@@ -97,7 +81,7 @@ Peak trekking months are July and August, plus the days around Indonesian public
 Independent trekking inside the park isn't allowed. Every hike goes through a registered trekking organizer, who supplies a licensed guide, porters, tents, food, and the park permit as part of the package.
 
 - Compare two or three operators in Senaru or Sembalun village before booking; prices and porter loads vary
-- A standard 2D1N package covers Senaru crater rim only; 3D2N or 4D3N packages cross the summit and lake
+- A standard 2D1N package covers the Senaru crater rim only. 3D2N or 4D3N packages cross the summit and lake
 - Porters carry tents, stoves and food; you carry a daypack with water, layers and a headlamp
 - Pack for near-freezing summit temperatures even though Senaru sits in tropical heat
 

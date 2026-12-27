@@ -46,58 +46,34 @@ place:
 tags:
   - sukhothai
   - historic site
-quickAnswer: >-
-  Wat Si Chum sits in Sukhothai Historical Park's outer zone, northwest of the
-  main walled city, and it's open daily from 7:30 AM to 5:00 PM. Come for the
-  49-foot seated Buddha, Phra Achana, wedged inside a roofless stone mondop with
-  a narrow slit for viewing its face from outside. Since it's a very popular
-  stop on the park's north loop, aim for early morning or late afternoon to
-  avoid tour groups clustering at midday.
+quickAnswer: Wat Si Chum sits in Sukhothai Historical Park's outer zone, northwest of the main walled city, and it's open daily from 7:30 AM to 5:00 PM. Come for the 15-meter seated Buddha, Phra Achana, wedged inside a roofless stone mondop with a narrow slit for viewing its face from outside. Since it's a very popular stop on the park's north loop, aim for early morning or late afternoon to avoid tour groups clustering at midday.
 faq:
   - q: What are the opening hours for Wat Si Chum?
-    a: >-
-      Daily from 7:30 AM to 5:00 PM, with no variation by day of the week
-      according to current listed hours. Confirm before visiting since park
-      hours can shift seasonally.
-  - q: >-
-      How do I get to Wat Si Chum from the main Sukhothai Historical Park
-      entrance?
-    a: >-
-      It's in the park's north zone, about 15-20 minutes by rented bicycle or
-      via the park's tram loop from the central Wat Mahathat area. A tuk-tuk or
-      taxi round trip covering the north zone temples together is also common.
+    a: Daily from 7:30 AM to 5:00 PM, on every day of the week. Confirm before visiting since park hours can shift seasonally.
+  - q: How do I get to Wat Si Chum from the main Sukhothai Historical Park entrance?
+    a: It's in the park's north zone, about 15-20 minutes by rented bicycle or via the park's tram loop from the central Wat Mahathat area. A tuk-tuk or taxi round trip covering the north zone temples together is also common.
   - q: What is the famous feature inside Wat Si Chum?
-    a: >-
-      A 49-foot seated Buddha, Phra Achana, housed inside a roofless stone
-      mondop. A narrow slot in the front wall frames the statue's face and
-      hands, making it the park's most photographed view.
+    a: A 15-meter seated Buddha, Phra Achana, housed inside a roofless stone mondop. A narrow slot in the front wall frames the statue's face and hands, making it the park's most photographed view.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Arrive close to the 7:30 AM opening, before tour buses reach the north
-      zone. Late afternoon, around 4pm, also thins out as groups shift toward
-      sunset viewing at Wat Mahathat. Midday brings the heaviest bus traffic and
-      flattest light.
+    a: Arrive close to the 7:30 AM opening, before tour buses reach the north zone. Crowds also thin out in the late afternoon, around 4pm, as groups head toward Wat Mahathat for sunset. Midday brings the heaviest bus traffic and flattest light.
   - q: How long should I spend at Wat Si Chum?
-    a: >-
-      Twenty to thirty minutes is enough for the site itself, longer if you're
-      waiting for a clear shot through the slot. Pair it with nearby Wat Phra
-      Phai Luang to make the trip to the north zone worthwhile.
+    a: Twenty to thirty minutes is enough for the site itself, longer if you're waiting for a clear shot through the slot. Pair it with nearby Wat Phra Phai Luang to make the trip to the north zone worthwhile.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-28'
 ---
 
-Most of Sukhothai's temples give you the whole Buddha at once. Wat Si Chum makes you work for it: a slot in a wall, a shaft of light, then gilded fingers and a face that's fifteen stories of stone looking straight back down at you.
+Most of Sukhothai's temples give you the whole Buddha at once. Wat Si Chum makes you work for it: a slot in a wall, a shaft of light, then gilded fingers and the face of a 15-metre seated Buddha looking straight back down at you.
 
 ## The mondop and the slot in the wall
 
-The temple's main structure is a square mondop, a boxy stone chamber with walls over three meters thick and a ceiling open to the sky. Inside sits Phra Achana, a seated Buddha roughly 49 feet tall, plastered and gilded, built to fit its housing so exactly that only the hands and a slice of the face are visible from most angles.
+The temple's main structure is a square mondop, a boxy stone chamber with walls over three meters thick and a ceiling open to the sky. Inside sits Phra Achana, a seated Buddha roughly 15 meters (49 feet) tall, plastered and gilded, built to fit its housing so exactly that only the hands and a slice of the face are visible from most angles.
 
 That famous slot is a narrow vertical opening in the front wall, deliberately built so pilgrims approaching from outside see the Buddha's eyes emerge from the darkness before they see anything else. It's the single most photographed detail in the park, and it reads better in person than in any photo: the eyes seem lit from within, though it's just the open ceiling doing its work.
 
 ## Why the roof is missing
 
-Locals and guides will tell you the open ceiling isn't decay, it's original design or at least an accepted long-standing feature, since a roof over a 49-foot seated figure this size would need engineering the Sukhothai builders didn't have. Rain gets in. So does full daylight at midday, which changes how the statue looks hour to hour.
+Locals and guides will tell you the open ceiling isn't decay, it's original design or at least an accepted long-standing feature, since a roof over a 15-meter seated figure this size would need engineering the Sukhothai builders didn't have. Rain gets in. So does full daylight at midday, which changes how the statue looks hour to hour.
 
 Early morning, low sun angles into the chamber and catches the gilding on the hands first. By midday the light is flat and directly overhead, less flattering, more people underfoot.
 
@@ -121,7 +97,7 @@ The site itself is compact: one main mondop, the surrounding stone walls, and a 
 
 Wat Si Chum is open every day from 7:30 AM to 5:00 PM, and it draws heavy tour bus traffic because it's one of the park's signature images. It's a very popular stop, not a quiet back corner of the ruins, so treat the crowds as something to route around rather than something to avoid entirely.
 
-Arriving close to opening, before the day-tour buses have worked their way to the north zone, is the simplest way to get a few minutes with the slot view uncrowded. Late afternoon, closer to 4pm, tends to thin out again as groups head back for sunset viewing at Wat Mahathat instead.
+Arriving close to opening, before the day-tour buses have worked their way to the north zone, is the simplest way to get a few minutes with the slot view uncrowded. Crowds tend to thin out again in the late afternoon, closer to 4pm, as groups head back to Wat Mahathat for sunset.
 
 Midday brings the worst combination: peak heat, peak light flatness inside the mondop, and peak bus arrivals. If you're combining Si Chum with other north-zone temples like Wat Phra Phai Luang, doing the loop in the first or last hour of opening works better than squeezing it into a lunchtime circuit.
 

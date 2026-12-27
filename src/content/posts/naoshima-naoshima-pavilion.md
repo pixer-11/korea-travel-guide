@@ -61,7 +61,7 @@ place:
 tags:
   - "naoshima"
   - "night view"
-quickAnswer: "Naoshima Pavilion is a walk-in sculpture of white stainless-steel mesh beside Miyanoura Port on Naoshima, a few minutes on foot from the ferry terminal. It's listed as open 24 hours, and on weekends it's usually calmest 7am–9am and 11am–4pm; try to avoid 8pm–11pm, the busiest stretch. Plan on 15–30 minutes, longer if you wait for good light on the water."
+quickAnswer: Naoshima Pavilion is a walk-in sculpture of white stainless-steel mesh beside Miyanoura Port on Naoshima, a few minutes on foot from the ferry terminal. You can visit at any hour, and on weekends it's usually calmest 7am–9am and 11am–4pm; try to avoid 8pm–11pm, the busiest stretch. Plan on 15–30 minutes, longer if you wait for good light on the water.
 faq:
   - q: "Where exactly is Naoshima Pavilion?"
     a: "It's on the waterfront near Miyanoura Port, Naoshima's main ferry terminal. It's a short walk from where the boats from Uno and Takamatsu dock."

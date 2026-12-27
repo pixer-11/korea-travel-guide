@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-adelaide-botanic-garden
-srcHash: 'fab8f60b0678'
+srcHash: '356ad4e188e2'
 title: 'Jardín Botánico de Adelaida: guía de viaje (4.7★)'
 description: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico, a pocos minutos a pie o en tranvía de Rundle Mall. Con 4.7★ (10,832 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico (Adelaide Botanic Garden), al que se llega desde Rundle Mall con un breve trayecto en tranvía o dando un paseo. Conviene reservarle entre dos y tres horas para conocer la Casa de las Palmeras, el Conservatorio del Bicentenario, el pino de Wollemi y el Museo de Botánica Económica. Abre todos los días del año, a las 7:15 entre semana y a las 9:00 los fines de semana. Cierra a las 18:30 de octubre a marzo y a las 17:30 de abril a septiembre.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué no hay que perderse?
     a: La selva tropical cubierta del Conservatorio del Bicentenario, la Casa de las Palmeras de 1877, el pino de Wollemi y el Museo Santos de Botánica Económica, el último museo de su clase que queda en el mundo.
   - q: ¿Se puede llevar comida para hacer un pícnic?
-    a: Sí. Es habitual comer en las praderas y, además, dentro del jardín hay cafeterías. Si las papeleras están llenas, llévese su basura.
+    a: Sí. Es habitual comer en las praderas y, además, dentro del jardín hay cafeterías. Deje en casa las bebidas alcohólicas, las barbacoas y las pelotas, ya que el jardín no permite llevarlas. Si las papeleras están llenas, llévese su basura.
 ---
 
 ## Vidrio, hierro y una selva bajo una cúpula

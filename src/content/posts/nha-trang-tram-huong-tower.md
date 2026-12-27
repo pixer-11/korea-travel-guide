@@ -60,7 +60,7 @@ place:
 tags:
   - "nha trang"
   - "viewpoint"
-quickAnswer: Tram Huong Tower stands on the Tran Phu beachfront in central Nha Trang, rising from the 2/4 Square (Quảng trường 2 tháng 4) opposite the main city beach. It's listed as open 24 hours because it is a public square. Weekdays between 7am and 8am are the quietest window, while weekends from 4pm to 11pm are the busiest.
+quickAnswer: Tram Huong Tower stands on the Tran Phu beachfront in central Nha Trang, rising from the 2/4 Square (Quảng trường 2 tháng 4) opposite the main city beach. It stands on a public square, so you can see it at any hour. Weekdays between 7am and 8am are the quietest window, while weekends from 4pm to 11pm are the busiest.
 faq:
   - q: When is the quietest time to visit Tram Huong Tower?
     a: Weekdays between 7am and 8am are typically the calmest. Avoid weekends from 4pm to 11pm, when the square is at its busiest.
@@ -71,9 +71,10 @@ faq:
   - q: How long should I spend there?
     a: 20–40 minutes covers photos and a walk around the square. Add the beach, the night market or the Po Nagar Cham Towers to fill a morning or evening.
   - q: Can you go inside the tower?
-    a: Interior access has varied over the years, so ask at the base or at your hotel. Most visitors come to see and photograph the tower from the open square, which is listed as open 24 hours.
+    a: Interior access has varied over the years, so ask at the base or at your hotel. Most visitors come to see and photograph the tower from the open square, which never closes.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## An orange lotus on the seafront
@@ -86,13 +87,13 @@ The tower is the centrepiece of 2/4 Square, named for 2 April, the date Nha Tran
 
 The address is simply Trần Phú at Quảng trường 2 tháng 4. Any driver in Nha Trang knows it, and it sits right in the middle of the long beachfront strip.
 
-- **From Cam Ranh International Airport:** about 35 km south, roughly 45 minutes by taxi or Grab along the coast road.
+- **From Cam Ranh International Airport:** the airport is about 35 km south of the tower, roughly 45 minutes by taxi or Grab along the coast road.
 - **From central hotels:** most of the Tran Phu and backpacker-area hotels are within a 5–20 minute walk along the promenade.
 - **By ride-hailing:** Grab cars and motorbikes work well here. Type "Tháp Trầm Hương" to avoid pins dropping on the wrong stretch of beach.
 
 ## When to come, and when to stay away
 
-The square is listed as open 24 hours, so timing comes down to crowds and light. It's calmest between 7am and 8am on weekdays. The beach faces east, so early morning puts soft light on the petals with the bay glowing behind them, and you can frame shots without strangers in them.
+The square never closes, so timing comes down to crowds and light. It's calmest between 7am and 8am on weekdays. The beach faces east, so early morning puts soft light on the petals with the bay glowing behind them, and you can frame shots without strangers in them.
 
 Try not to arrive between 4pm and 11pm at weekends; that's when the plaza fills. Families come out once the heat drops and vendors set up, and the tower gets lit after dark. If an evening view is the point, go on a weeknight instead.
 
@@ -102,7 +103,7 @@ Midday is the hardest time to be here. The plaza is open paving with little shad
 
 Nha Trang's beachfront runs on an early clock. Locals swim and exercise on the sand at first light, long before most visitors are up, and the promenade gets busy again after sunset. Fitting your visit around that rhythm makes it far more pleasant.
 
-- **Paying:** street snacks, drinks and balloon or toy sellers around the square deal in cash (Vietnamese đồng), in small notes. Cards are for the hotels across the road.
+- **Paying:** sellers of street snacks, drinks, balloons and toys around the square deal in cash (Vietnamese đồng), in small notes. Cards are for the hotels across the road.
 - **Photos:** people queue informally for the classic straight-on shot. Take yours and step aside; nobody minds a quick turn.
 - **Events:** on public holidays and festival nights the square may be fenced for stages. Check local listings if you are travelling around Tết or a national holiday.
 - **Entry:** whether any part of the tower's interior is open changes over time. Ask at the base or your hotel rather than relying on old reviews.

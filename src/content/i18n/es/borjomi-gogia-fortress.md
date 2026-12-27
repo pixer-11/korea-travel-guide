@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: borjomi-gogia-fortress
-srcHash: 'f3e152e35f0d'
+srcHash: 'ebae370fc4ca'
 title: 'Fortaleza de Gogia: guía de viaje de Borjomi (4.5★)'
 description: 'Sobre una colina de Borjomi (Georgia) se alzan las ruinas medievales de la Fortaleza de Gogia, a las que se sube a pie desde la calle Giorgi Saakadze. Valoración de 4.5★ (262 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de una colina sobre Borjomi (Georgia) se conservan las ruinas medievales de la Fortaleza de Gogia, a las que se llega a pie desde la calle Giorgi Saakadze. El recinto está abierto las 24 horas. Allí arriba le esperan murallas de piedra y una vista panorámica de la ciudad y del valle del Mtkvari. Calcule entre 1 y 2 horas para la ida y la vuelta. Suba de día, con agua y un calzado adecuado, e introduzca el código plus R9RG+HH7 en su aplicación de mapas.
@@ -30,7 +30,7 @@ La otra mitad de la recompensa es la vista. Desde la colina se dominan los tejad
 
 ## La subida desde la calle Saakadze
 
-La fortaleza aparece registrada en el código R9RG+HH7, en la calle Giorgi Saakadze. Ese código plus es la referencia más fiable para orientarse, así que introdúzcalo en Google Maps o en una aplicación similar antes de salir de su alojamiento. Los nombres de las calles de Borjomi no siempre se distinguen bien sobre el terreno, y la señalización hacia la fortaleza es escasa.
+La fortaleza se encuentra en la calle Giorgi Saakadze y su código plus es R9RG+HH7. Ese código plus es la referencia más fiable para orientarse, así que introdúzcalo en Google Maps o en una aplicación similar antes de salir de su alojamiento. Los nombres de las calles de Borjomi no siempre se distinguen bien sobre el terreno, y la señalización hacia la fortaleza es escasa.
 
 No se trata de un paseo asfaltado, sino de una cuesta por terreno irregular. Estos consejos le facilitarán la subida:
 

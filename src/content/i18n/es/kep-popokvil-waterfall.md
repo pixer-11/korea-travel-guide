@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kep-popokvil-waterfall
-srcHash: '1bd6603efd2e'
+srcHash: '7c6227decc4e'
 title: 'Cascada de Popokvil: guía de viaje de Kampot (4.0★)'
 description: En el Parque Nacional de Bokor, sobre la meseta que domina Kampot, se encuentra la cascada de Popokvil. Con 4.0★ (1,091 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: La cascada de Popokvil se encuentra en el Parque Nacional de Bokor, en la meseta que se alza sobre Kampot. Un sendero une sus dos saltos. La época de más afluencia es la estación de lluvias (aproximadamente de mayo a octubre), que es cuando de verdad corre el agua. Conviene ir temprano, porque a media tarde la niebla y la lluvia de montaña ya se han apoderado del parque.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a Popokvil?
     a: Bastan una o dos horas para recorrer el sendero y ver ambos saltos. La mayoría de los visitantes la incluye en un circuito de media jornada junto con la estación de montaña de Bokor (Bokor Hill Station) y la iglesia que corona la colina cercana.
   - q: ¿El parque abre todo el día?
-    a: Oficialmente, el Parque Nacional de Bokor abre las 24 horas. Sin embargo, al caer la noche no hay iluminación ni servicios, y es preferible conducir por la carretera de montaña con luz natural, a ser posible antes de que lleguen las nubes y la lluvia de la tarde.
+    a: El parque no tiene hora de cierre, pero al caer la noche no hay iluminación ni servicios, y es preferible conducir por la carretera de montaña con luz natural, a ser posible antes de que lleguen las nubes y la lluvia de la tarde.
   - q: ¿Qué más se puede ver en los alrededores?
     a: Dentro del parque, sobre la misma carretera de acceso, se encuentran la abandonada estación de montaña de Bokor, una antigua iglesia católica y Wat Sampov Pram. Juntos forman una excursión de un día muy sencilla de organizar desde Kep o Kampot.
 ---
@@ -24,7 +24,7 @@ A la cascada de Popokvil, situada en lo alto de la meseta de Bokor, se sube desd
 
 Su dirección (M352+GG2, Phumi Pôpôk Vil) corresponde a un punto en pleno corazón del Parque Nacional de Bokor, muy cerca de los demás grandes atractivos del parque: la abandonada estación de montaña de Bokor (Bokor Hill Station), la antigua iglesia católica y Wat Sampov Pram. Como los cuatro lugares comparten la misma carretera de acceso, la mayoría de los visitantes los recorre en un único circuito.
 
-Ningún autobús público sube a la montaña. En la práctica, solo quedan dos opciones: alquilar una moto en Kampot o reservar un tuk-tuk con circuito organizado.
+Ningún autobús público sube a la montaña. Alquile una moto en Kampot o reserve un tuk-tuk o un coche para salir desde allí.
 
 ## Qué encontrará en la cascada
 
@@ -41,7 +41,7 @@ Si la cascada es el motivo principal de su visita, compruebe en qué estación v
 
 ## Cuándo ir
 
-Oficialmente, el parque no cierra nunca y figura como abierto las 24 horas todos los días. Pero eso no deja de ser un tecnicismo: de noche no hay ni iluminación ni servicios, y lo recomendable es recorrer de día una carretera que, al fin y al cabo, es de montaña.
+El parque en sí no cierra nunca, pero eso no deja de ser un tecnicismo. De noche no hay ni iluminación ni servicios, y la carretera es de montaña, por lo que conviene recorrerla de día.
 
 Debido a la altitud de Bokor, el tiempo cambia en un abrir y cerrar de ojos. Las mañanas suelen ser más despejadas. Entre el comienzo y la mitad de la tarde, en cambio, llegan las nubes y la lluvia, y la visibilidad en la meseta puede quedar prácticamente reducida a nada.
 

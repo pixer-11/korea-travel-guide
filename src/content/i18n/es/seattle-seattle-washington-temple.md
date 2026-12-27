@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seattle-seattle-washington-temple
-srcHash: '97f1634ccb79'
+srcHash: '56528092c025'
 title: 'Templo de Seattle Washington: Guía de viaje (4,9★)'
 description: 'El Templo de Seattle Washington se encuentra en Bellevue, en el 2808 148th Ave SE, y no en la propia Seattle, así que conviene planear el trayecto en auto o con servicio de transporte privado. 4,9★ (1.803 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de Seattle Washington se encuentra en Bellevue, en el 2808 148th Ave SE, y no en la propia Seattle, así que conviene planear el trayecto en auto o con servicio de transporte privado. Permanece cerrado los domingos y lunes, y el resto de la semana abre aproximadamente entre las 5:30 o 6:30 a. m. y las 8:15 p. m. Los fines de semana suele haber mucha afluencia entre las 8:00 a. m. y las 8:00 p. m., por lo que las primeras horas de la mañana o una tarde entre semana cerca del cierre suelen ser momentos más tranquilos.
@@ -32,7 +32,7 @@ Dado que el interior está reservado para las ordenanzas de la iglesia y no est�
 
 ## Cómo evitar el ajetreo del fin de semana
 
-Los fines de semana suelen atraer más visitantes, en su mayoría familias y miembros de la iglesia que asisten a servicios religiosos o llevan a sus hijos a conocer los jardines. Para disfrutar de un paseo más tranquilo, lo ideal es ir un día entre semana justo a la apertura: a las 5:30 a. m. los martes, miércoles o sábados, o a las 6:30 a. m. los jueves y viernes.
+Los fines de semana suelen atraer más visitantes, en su mayoría familias y miembros de la iglesia que asisten a servicios religiosos o llevan a sus hijos a conocer los jardines. Para disfrutar de un paseo más tranquilo, lo ideal es ir un día entre semana justo a la apertura: a las 5:30 a. m. los martes y miércoles, o a las 6:30 a. m. los jueves y viernes.
 
 La luz de la mañana también favorece las fotografías del exterior blanco del edificio y de los jardines, y además hay menos autos en el pequeño estacionamiento. Las tardes cercanas al cierre de las 8:15 p. m. son otra opción con menos afluencia, sobre todo si se evita el pico del sábado.
 
@@ -40,6 +40,6 @@ La luz de la mañana también favorece las fotografías del exterior blanco del 
 
 Se trata de un templo activo, no de un museo, por lo que se espera un vestuario y un comportamiento discretos y respetuosos. Los visitantes pueden recorrer los jardines exteriores con total libertad, siempre que lo hagan con respeto: no son apropiados aquí ni las conversaciones en voz alta, ni el uso de drones, ni los pícnics sobre el césped.
 
-En general, no hay problema en fotografiar el exterior y los jardines, pero conviene ser considerado con quienes llegan para asistir a servicios o ceremonias. No se cobra entrada ni es necesario reservar, ya que los jardines están abiertos al público durante el horario indicado sin necesidad de trámite previo.
+En general, no hay problema en fotografiar el exterior y los jardines, pero conviene ser considerado con quienes llegan para asistir a servicios o ceremonias. No se cobra entrada ni hay que comprar billete por adelantado, ya que los jardines están abiertos al público sin necesidad de reserva.
 
 Si se desea combinar esta visita con otros lugares de Bellevue, tanto el Jardín Botánico de Bellevue (Bellevue Botanical Garden) como la zona comercial del centro de Bellevue quedan a poca distancia en auto, lo que permite dedicar una mañana tranquila al templo y aprovechar la tarde para otros planes.

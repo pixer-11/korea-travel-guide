@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-ile-alatau-national-park
-srcHash: 'e98f003bed01'
+srcHash: '3acd858c593a'
 title: 'Parque Nacional Ile-Alatau: guía de viaje de Almaty (4,7★)'
 description: El Parque Nacional Ile-Alatau, en el extremo sur de Almaty, es un parque de montaña al que se accede por gargantas como la del Gran Almaty o la de Medeu. Los fines de semana conviene ir de 9:00 a 12:00. Tiene una valoración de 4,7★ (19.205 reseñas). Aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: En el extremo sur de Almaty se extiende el Parque Nacional Ile-Alatau, un parque de montaña al que se entra por gargantas como la del Gran Almaty o la de Medeu. Los fines de semana, la mejor franja para visitarlo va de 9:00 a 12:00. Las tardes del sábado y del domingo, entre las 12:00 y las 18:00, las carreteras y los miradores se llenan de gente. Lo más sensato es elegir una sola garganta, abonar la tasa ecológica en el puesto de control de los guardas y reservar como mínimo medio día. Para el Gran Lago de Almaty hace falta una jornada completa, ya que no se puede subir hasta él en coche particular ni en taxi.
@@ -63,7 +63,7 @@ Lo complicado es encontrar coche para bajar. Acuerde con el conductor un tiempo 
 
 Es los fines de semana cuando el parque se llena. Las horas más tranquilas de sábado y domingo van de 9:00 a 12:00. Procure no llegar entre las 12:00 y las 18:00, cuando las carreteras de montaña, los aparcamientos y los miradores están a rebosar. Lo ideal es presentarse temprano en el control y empezar a bajar hacia la hora de comer.
 
-Entre semana suele haber menos gente, porque la ciudad está trabajando. Aunque los controles figuran como abiertos las 24 horas, el acceso por carretera varía según la estación. La nieve y los desprendimientos pueden cerrar las rutas más altas, de modo que conviene consultar en la web oficial del parque el estado de este mes.
+Entre semana suele haber menos gente, porque la ciudad está trabajando. Aunque los controles funcionan las 24 horas, el acceso por carretera varía según la estación. La nieve y los desprendimientos pueden cerrar las rutas más altas, de modo que conviene consultar en la web oficial del parque el estado de este mes.
 
 De junio a septiembre los prados están verdes y el lago luce su color más intenso. A principios de otoño, los abedules y los álamos temblones se tiñen de amarillo. En invierno, la actividad se traslada a las pistas de esquí de Shymbulak.
 

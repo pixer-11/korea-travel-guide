@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-long-chao-kok-coastal-trail
-srcHash: 'cc2208e8f35a'
+srcHash: '1938bb96936d'
 title: 'Sendero costero de Long Chao Kok en Hac Sá: guía de viaje de Hac Sa'
 description: 'Este breve paseo por el litoral de Coloane, en Macao, sale del extremo oriental de la playa de Hac Sa y bordea la costa de granito hasta el cabo de Long Chao Kok. 4.6★ (171 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: El sendero costero de Long Chao Kok en Hac Sá (Hac Sá Long Chao Kok Coastal Trail) es una ruta corta que parte del extremo oriental de la playa de Hac Sa, en Coloane (Macao), y recorre la costa de granito hasta el cabo de Long Chao Kok. El camino está siempre abierto, aunque el mejor momento para recorrerlo es una mañana fresca y seca entre octubre y diciembre. Conviene ir de día y llevar agua. Con las paradas, calcule entre una y dos horas de paseo sin dificultad.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al sendero costero de Long Chao Kok en Hac Sá?
     a: Tome el autobús 21A, 25 o 26A hasta la parada de la playa de Hac Sa, en Coloane, y camine hasta el extremo oriental de la playa, donde el sendero abandona la arena. Antes de viajar, consulte las líneas vigentes en la web de la DSAT. Para la vuelta puede costar encontrar taxi.
   - q: ¿Cuál es la mejor época para recorrerlo?
-    a: De octubre a diciembre el aire es más seco, las vistas son más nítidas y las temperaturas, más agradables. En verano hace calor y mucha humedad, y además es temporada de tifones, así que, si va entonces, salga temprano. Aunque figura como abierto las 24 horas, el sendero no tiene iluminación, por lo que conviene hacerlo de día.
+    a: De octubre a diciembre el aire es más seco, las vistas son más nítidas y las temperaturas, más agradables. En verano hace calor y mucha humedad, y además es temporada de tifones, así que, si va entonces, salga temprano. El sendero no tiene hora de cierre, pero tampoco tiene iluminación, así que recórralo de día.
   - q: ¿Cuánto se tarda en hacer el recorrido?
     a: La mayoría de la gente dedica entre una y dos horas, contando el rato que pasa sentada en las rocas del cabo de Long Chao Kok. Si después quiere bañarse o comer en la playa de Hac Sa, reserve más tiempo.
   - q: ¿Es un sendero difícil?
@@ -56,7 +56,7 @@ Es el lugar natural para dar media vuelta y un buen sitio para sentarse un rato.
 
 ## Cuándo ir y con qué luz
 
-Aunque el sendero figura como abierto a todas horas, es mejor recorrerlo de día. No hay iluminación, las rocas son irregulares y la cobertura del móvil puede fallar.
+Aunque el sendero no tiene hora de cierre, planifique la caminata para hacerla de día. No hay iluminación, las rocas son irregulares y la cobertura del móvil puede fallar.
 
 - **De octubre a diciembre:** la temporada clásica de senderismo en Macao. El aire es más seco, el cielo está más despejado y la vista alcanza más lejos.
 - **De enero a marzo:** hace más fresco y el cielo suele estar gris, con lloviznas que vuelven resbaladizo el granito.

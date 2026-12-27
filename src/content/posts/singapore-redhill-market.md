@@ -41,20 +41,21 @@ place:
 tags:
   - "singapore"
   - "local market"
-quickAnswer: "Redhill Market sits at 79 Redhill Lane in Singapore's Bukit Merah district, a short walk from Redhill MRT on the East-West Line. It's a working wet market selling meat, fish, vegetables and fruit, with cooked-food stalls alongside. Go in the morning for the market trade. The building is listed as open 24 hours, but each stall keeps its own hours."
+quickAnswer: Redhill Market sits at 79 Redhill Lane in Singapore's Bukit Merah district, a short walk from Redhill MRT on the East-West Line. It's a working wet market selling meat, fish, vegetables and fruit, with cooked-food stalls alongside. Go in the morning for the market trade. The building stays open around the clock, but each stall keeps its own hours.
 faq:
-  - q: "How do I get to Redhill Market by MRT?"
-    a: "Take the East-West Line to Redhill station (EW18). The market is at 79 Redhill Lane, a short walk through the surrounding estate."
-  - q: "What time should I go to Redhill Market?"
-    a: "Go in the morning for the wet market, when the fish, meat and produce stalls are fully trading. The building is listed as open 24 hours, but each cooked-food stall keeps its own hours and rest days."
-  - q: "How long should I spend at Redhill Market?"
-    a: "About 30 minutes to walk the wet market, or around an hour if you also eat at the cooked-food stalls."
-  - q: "Can I pay by card or phone?"
-    a: "Some stalls show SGQR or PayNow codes for mobile payment, but not all of them. Bring small notes and coins as a backup."
-  - q: "What's nearby?"
-    a: "Tiong Bahru is one MRT stop east. Its Art Deco housing estate and Tiong Bahru Market make it an easy add-on to the same outing."
+  - q: How do I get to Redhill Market by MRT?
+    a: Take the East-West Line to Redhill station (EW18). The market is at 79 Redhill Lane, a short walk through the surrounding estate.
+  - q: What time should I go to Redhill Market?
+    a: Go in the morning for the wet market, when the fish, meat and produce stalls are fully trading. The building stays open around the clock, but each cooked-food stall keeps its own hours and rest days.
+  - q: How long should I spend at Redhill Market?
+    a: About 30 minutes to walk the wet market, or around an hour if you also eat at the cooked-food stalls.
+  - q: Can I pay by card or phone?
+    a: Some stalls show SGQR or PayNow codes for mobile payment, but not all of them. Bring small notes and coins as a backup.
+  - q: What's nearby?
+    a: Tiong Bahru is one MRT stop east. Its Art Deco housing estate and Tiong Bahru Market make it an easy add-on to the same outing.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A market built for the flats around it
@@ -73,9 +74,9 @@ Take the MRT to Redhill station (EW18) on the East-West Line. From there it's a 
 
 ## When the stalls are actually running
 
-The building is listed as open 24 hours, every day of the week. The trade inside keeps its own clock. Wet markets in Singapore do their real business early, when shoppers come for the freshest fish and meat. Many produce stalls start packing up by around midday.
+The building stays open around the clock, every day of the week. The trade inside keeps its own clock. Wet markets in Singapore do their real business early, when shoppers come for the freshest fish and meat. Many produce stalls start packing up by around midday.
 
-Cooked-food stalls keep different hours. Some focus on breakfast and lunch, and others open for dinner. Each stall sets its own rest days, so a shuttered shutter doesn't mean the whole market is closed. If you have a particular stall in mind, check it before you make the trip.
+Cooked-food stalls keep different hours. Some focus on breakfast and lunch, and others open for dinner. Each stall sets its own rest days, so a shuttered stall doesn't mean the whole market is closed. If you have a particular stall in mind, check it before you make the trip.
 
 ## Eating and shopping the hawker way
 

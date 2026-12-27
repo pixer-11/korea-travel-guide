@@ -75,14 +75,14 @@ faq:
   - q: When is the quietest time to visit?
     a: On weekdays, from 7am to 8am and after 6pm. While the road is closed, a weekday morning is the practical choice, because you want daylight for the walk. Weekends are busy from 8am to 7pm.
   - q: What are the opening hours?
-    a: The café is listed as open from 7am every day, until 9pm or 10pm depending on where you look. While the road is closed, phone ahead if you plan to arrive early or late.
+    a: The café opens at 7am every day. Sources differ on the closing time, 9pm or 10pm. While the road is closed, phone ahead if you plan to arrive early or late.
   - q: How do I get there from central Almaty?
     a: Take bus 12 from the stop opposite Hotel Kazakhstan, or bus 21, to the last stop by the Medeu dam, then walk up the Student Trail to the visitor centre. A taxi can take you only as far as Medeu. Allow up to two hours for the climb from the bus stop.
   - q: What can I combine it with nearby?
     a: The Gorelnik hot spring and the gorge with its two waterfalls are right beside it. Shymbulak is a separate outing, by gondola from Medeu.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 ---
 
 ## Named after a teacher

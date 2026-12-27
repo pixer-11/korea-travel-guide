@@ -63,11 +63,11 @@ faq:
   - q: How long should I spend there?
     a: A slow loop of the garden takes 30 to 60 minutes. Add an hour or two if you also want to walk Nordpark or visit the Aquazoo Löbbecke Museum next door.
   - q: Is the garden open every day?
-    a: Yes. It's listed as open 24 hours, seven days a week. Daylight is still the best time to go, because the paths run close to the water.
+    a: Yes. It's open around the clock, every day. Daylight is still the best time to go, because the paths run close to the water.
   - q: What's the best season to see it?
     a: Autumn for maple colour, spring for fresh green and flowering shrubs. Winter shows off the stonework and the shape of the pond.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## A pocket of Japan inside Nordpark
@@ -103,7 +103,7 @@ There's one figure that matters here. On weekends the garden is busiest from 11a
 
 If you can only come at the weekend, arrive before 11am. Early morning light on the pond is also more flattering than harsh midday sun. The forecast flags no standout quiet hour on weekdays, and 1pm to 4pm is the busiest stretch. Still, a garden like this usually feels calmer on a weekday before 1pm, while office workers and schools are busy, than it does on a free Saturday afternoon.
 
-The listed hours are 24 hours a day, every day. Even so, a garden built around water and uneven stone edges is best seen in daylight. Come when you can actually see where the path meets the pond.
+The garden is open around the clock, every day. Even so, a garden built around water and uneven stone edges is best seen in daylight. Come when you can actually see where the path meets the pond.
 
 ## Walking the garden without disturbing it
 
@@ -115,7 +115,7 @@ This is a garden built for looking, and visitors behave accordingly. Do the same
 - **Give photographers a beat.** The bridges are the most-photographed spots. People usually take turns, so wait your turn and then move on.
 - **Picnics belong in Nordpark.** Spread your blanket on the big lawns outside and keep the garden itself for walking.
 
-Nordpark is a public park and the listed hours don't mention a ticket desk. If that changes, the rules will be posted at the entrance.
+Nordpark is a public park, and there's no ticket desk at the garden.
 
 ## Getting to Nordpark
 

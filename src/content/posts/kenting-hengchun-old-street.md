@@ -16,40 +16,34 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJ0TvLis6wcTQR5Cw7itPdrRY"
-  name: "Hengchun Old Street"
-  address: "946, Taiwan, Pingtung County, Hengchun Township, Fude Rd, 中山路"
+  id: ChIJ0TvLis6wcTQR5Cw7itPdrRY
+  name: Hengchun Old Street
+  address: 946, Taiwan, Pingtung County, Hengchun Township, Fude Rd, 中山路
   rating: 4.2
   userRatingsTotal: 4666
-  googleMapsUrl: "https://maps.google.com/?cid=1634206140432329956&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1634206140432329956&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.0033907
   lng: 120.74349240000001
-  openingHours:
-    - "Monday: 8:00 AM – 10:00 PM"
-    - "Tuesday: 8:00 AM – 10:00 PM"
-    - "Wednesday: 8:00 AM – 10:00 PM"
-    - "Thursday: 8:00 AM – 10:00 PM"
-    - "Friday: 8:00 AM – 10:00 PM"
-    - "Saturday: 8:00 AM – 10:00 PM"
-    - "Sunday: 8:00 AM – 10:00 PM"
+  hoursOmitted: A public street; each shop keeps its own hours.
 tags:
   - "kenting"
   - "local market"
-quickAnswer: "Hengchun Old Street is the food-stall strip along Zhongshan Road inside the walled old town of Hengchun, about 20 minutes' drive north of Kenting Main Street. The street is open 8am to 10pm every day. Go for a snack crawl and a walk to the Qing-era city gates, and plan a Sunday evening if you want the nearby night market too."
+quickAnswer: Hengchun Old Street is the food-stall strip along Zhongshan Road inside the walled old town of Hengchun, about 20 minutes' drive north of Kenting Main Street. It's a public street, and each shop keeps its own hours. Go for a snack crawl and a walk to the Qing-era city gates, and plan a Sunday evening if you want the nearby night market too.
 faq:
-  - q: "How far is Hengchun Old Street from Kenting Main Street?"
-    a: "About 20 minutes by car or scooter. Local buses also connect the Hengchun bus transfer station with Kenting Main Street."
-  - q: "How do I get to Hengchun Old Street without a car?"
-    a: "Take the Kenting Express bus from Kaohsiung, which connects with Zuoying HSR station, and get off at the Hengchun bus transfer station. From there it's a short walk into the walled old town and along Zhongshan Road."
-  - q: "What are the opening hours of Hengchun Old Street?"
-    a: "The street is listed as open 8am to 10pm every day of the week. Individual stalls set their own hours and may have rest days, so check a specific shop before making a special trip."
-  - q: "Is there a night market on Hengchun Old Street?"
-    a: "A Sunday night market sets up nearby, so Sunday evening is the best time to go if you want both the old street shops and extra market stalls."
-  - q: "What else is there to see near Hengchun Old Street?"
-    a: "The Qing-era city walls and their four gates are a short walk away. Hengchun was walled in 1875, and the gates are among the best preserved in Taiwan. Plan an extra hour to walk the circuit."
+  - q: How far is Hengchun Old Street from Kenting Main Street?
+    a: About 20 minutes by car or scooter. Local buses also connect the Hengchun bus transfer station with Kenting Main Street.
+  - q: How do I get to Hengchun Old Street without a car?
+    a: Take the Kenting Express bus from Kaohsiung, which connects with Zuoying HSR station, and get off at the Hengchun bus transfer station. From there it's a short walk into the walled old town and along Zhongshan Road.
+  - q: What are the opening hours of Hengchun Old Street?
+    a: It's a public street, so you can walk it at any time. Shops and stalls usually trade from the morning until about 10pm, but each sets its own hours and some take rest days, so check a specific shop before making a special trip.
+  - q: Is there a night market on Hengchun Old Street?
+    a: A Sunday night market sets up nearby, so Sunday evening is the best time to go if you want both the old street shops and extra market stalls.
+  - q: What else is there to see near Hengchun Old Street?
+    a: The Qing-era city walls and their four gates are a short walk away. Hengchun was walled in 1875, and the gates are among the best preserved in Taiwan. Plan an extra hour to walk the circuit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A food street inside a walled town
@@ -69,7 +63,7 @@ Things to look for:
 - **Noodle and rice counters** where the menu is a board on the wall and the bowls come out in minutes
 - **Shaved ice and fruit stalls**, which you'll want in the heat of a Pingtung afternoon
 
-Since the street opens at 8am, breakfast works too. Morning is when the town does its own errands before the day-trippers drive up from the beaches.
+Some food counters open early, so breakfast works too. Morning is when the town does its own errands before the day-trippers drive up from the beaches.
 
 ## Walking out to the gates
 
@@ -100,7 +94,7 @@ Time it around your beach days:
 - **Late afternoon into dinner** combines the gates in softer light with a meal after
 - **Winter (roughly October to March)** brings the *luoshan feng* (落山風), the strong downslope wind the peninsula is famous for. It's bracing on the walls, so bring a layer.
 
-The street is open 8am to 10pm daily. Individual shops keep their own hours and some close for a midweek rest day, so don't count on one particular stall being open.
+The street itself has no closing time. Individual shops keep their own hours and some close for a midweek rest day, so don't count on one particular stall being open.
 
 ## How long to give it
 

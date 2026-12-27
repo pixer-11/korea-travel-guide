@@ -51,7 +51,7 @@ faq:
   - q: Where exactly is L'Antiquaire Buffet?
     a: At 95 Rue Saint-Paul in Lower Town (Basse-Ville), in the Old Port district of Quebec City. It's a short walk from Place Royale, the Musée de la civilisation and the Gare du Palais train station.
   - q: Is breakfast really served all day?
-    a: Yes. Breakfast runs from opening to close. The hours are 6am–9pm every day, but check the current listing before you go, since hours can change.
+    a: Yes. Breakfast runs from opening to close. The hours are 6am–9pm every day, but check before you go, since hours can change.
   - q: Do I need a reservation?
     a: It's a casual diner, and most people just walk in. To avoid a wait, go early, ideally soon after the 6am opening and before the Lower Town tour crowds arrive. Weekend brunch hours are the likeliest time to queue.
   - q: How should I tip and pay?
@@ -60,7 +60,7 @@ faq:
     a: Walk Rue Saint-Paul's antique shops, visit the Musée de la civilisation, or head to Place Royale and Quartier Petit-Champlain. From there, the Old Quebec Funicular takes you up to Dufferin Terrace and the Château Frontenac.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-27'
 ---
 
 ## Canadian breakfasts served all day
@@ -105,7 +105,7 @@ Tipping follows the Canadian norm: around 15–20% on the pre-tax bill is standa
 
 ## A table before the cruise crowds
 
-The doors open at 6am and close at 9pm, seven days a week. That's an unusually early start for the Old Port. Hours can change, so check the listing before an early run.
+The doors open at 6am and close at 9pm, seven days a week. That's an unusually early start for the Old Port. Hours can change, so check them before an early run.
 
 There's no crowd forecast for this diner, so use the obvious pattern. Lower Town fills up through the morning as walking tours, day-trippers and, in cruise season, ship passengers come down to Place Royale and Petit-Champlain. A table before that wave usually means no wait. Weekend brunch hours are the likeliest time to queue.
 

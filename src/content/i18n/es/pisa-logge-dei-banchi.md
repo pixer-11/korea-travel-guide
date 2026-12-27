@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisa-logge-dei-banchi
-srcHash: '190a2730e282'
+srcHash: 'fea6a34976e2'
 title: 'Logge dei Banchi: Guía de viaje de Pisa (4.3★)'
 description: 'Las Logge dei Banchi son una logia de piedra abierta en el centro de Pisa, en Via di Banchi, en el extremo sur del Ponte di Mezzo, donde Corso Italia se encuentra con el Arno. 4.3★ (1,324 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Las Logge dei Banchi son una logia de piedra abierta en el centro de Pisa, en Via di Banchi, en el extremo sur del Ponte di Mezzo, donde Corso Italia se encuentra con el Arno. La entrada es gratuita y permanece abierta las 24 horas. Los fines de semana, el momento de mayor calma va de las 7 a las 8 de la mañana, mientras que la mayor afluencia se da entre las 11am y las 11pm.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo llego desde la estación de Pisa Centrale?
     a: Basta con caminar hacia el norte por Corso Italia durante unos 15 minutos. La logia queda a la izquierda, en Via di Banchi 5, justo antes del Ponte di Mezzo.
   - q: ¿Está abierta por la noche?
-    a: Sí. Se trata de una arcada pública sin cerramientos laterales, con horario de apertura de 24 horas todos los días. El paseo junto al río, a su lado, resulta ideal para una caminata nocturna.
+    a: Sí. Se trata de una arcada pública sin cerramientos laterales, así que puede entrar a cualquier hora. El paseo junto al río, a su lado, resulta ideal para una caminata nocturna.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con diez o quince minutos basta para recorrer la arcada en sí. Conviene sumar tiempo para el Palazzo Gambacorti, justo enfrente, y para un paseo por el Lungarno.
   - q: ¿Queda lejos de la Torre Inclinada?
@@ -36,7 +36,7 @@ Diez o quince minutos bastan para recorrer los arcos propiamente dichos. Funcion
 
 ## Cómo usar la arcada al estilo pisano
 
-Es un espacio público, no un monumento tras una verja: no hay entrada ni puerta, y figura con horario de apertura de 24 horas todos los días.
+Es un espacio público, no un monumento tras una verja: no hace falta entrada ni hay puerta, así que está abierto a todas horas.
 
 - **Cuándo ir:** los fines de semana conviene llegar entre las 7am y las 8am, cuando los arcos están casi vacíos y la piedra luce mejor para las fotografías. Conviene evitar el tramo de 11am a 11pm los sábados y domingos si se busca espacio, ya que es cuando la multitud de compradores de Corso Italia inunda el lugar.
 - **Mercados y eventos:** de vez en cuando la logia acoge puestos y eventos. Si hay alguno instalado, lo mejor es recorrer los pasillos sin invadir las mesas de los vendedores.

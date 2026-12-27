@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: el-gouna-orange-bay
-srcHash: 'a1cb1966aa1f'
+srcHash: 'e58ff2ddb2ac'
 title: 'Orange Bay: guía de viaje desde El Gouna (4.4★)'
 description: 'En la isla de Giftun, a un trayecto en barco de la costa entre El Gouna y Hurghada, se encuentra Orange Bay, una playa de arena célebre por sus aguas claras y poco profundas, el esnórquel y el almuerzo junto al mar. 4.4★ (14,310 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la isla de Giftun, a un trayecto en barco de la costa entre El Gouna y Hurghada, se encuentra Orange Bay, una playa de arena célebre por sus aguas claras y poco profundas, el esnórquel y el almuerzo junto al mar. Solo se llega en una excursión organizada en barco, que suele contratarse en el propio hotel de El Gouna o con un centro de buceo o una agencia. Como la playa abre de 6am–6pm, conviene elegir un barco temprano para aprovechar al máximo la estancia en la isla.
+quickAnswer: En la isla de Giftun, a un trayecto en barco de la costa entre El Gouna y Hurghada, se encuentra Orange Bay, una playa de arena célebre por sus aguas claras y poco profundas, el esnórquel y el almuerzo junto al mar. Solo se llega en una excursión organizada en barco, que suele contratarse en el propio hotel de El Gouna o con un centro de buceo o una agencia. Elegir un barco que salga temprano le permitirá pasar el mayor tiempo posible en la isla.
 faq:
   - q: ¿Cómo se llega a Orange Bay desde El Gouna?
     a: Al estar en la isla de Giftun, a Orange Bay solo se puede llegar en barco. La mayoría de los visitantes contrata una excursión organizada a través de su hotel de El Gouna o de una agencia. Estas salidas suelen incluir la recogida en el hotel y parten de los puertos deportivos de Hurghada o de El Gouna.
   - q: ¿Cuál es el horario de Orange Bay?
-    a: Según la información publicada, abre todos los días de la semana de 6am–6pm. No obstante, el tiempo real en la playa depende del horario del barco, y como el horario de apertura puede variar, conviene confirmarlo con la agencia.
+    a: La isla no tiene un horario fijo de apertura al público. El tiempo que pueda pasar en la playa depende del horario del barco, así que confirme las horas de salida y regreso con su agencia.
   - q: ¿Cuánto tiempo hay que reservar para la excursión a Orange Bay?
     a: Lo mejor es dedicarle el día entero. Una excursión típica comprende la travesía, una parada para hacer esnórquel en el arrecife, varias horas de playa con almuerzo y el regreso a última hora de la tarde.
   - q: ¿Es Orange Bay adecuada para niños y para quienes no saben nadar?
@@ -41,11 +41,11 @@ Los precios vigentes se los facilitará la agencia o la recepción de su hotel. 
 
 ## El reloj del barco: así transcurre el día en Orange Bay
 
-La jornada se rige por el horario del barco. Aunque la playa abre de 6am–6pm, el tiempo sobre la arena depende de cuándo atraca el barco y de cuándo zarpa. Lo habitual es salir por la mañana, parar en un arrecife, pasar varias horas en la playa y regresar a última hora de la tarde.
+La jornada se rige por el horario del barco. El tiempo sobre la arena depende de cuándo atraca el barco y de cuándo zarpa. Lo habitual es salir por la mañana, parar en un arrecife, pasar varias horas en la playa y regresar a última hora de la tarde.
 
 Por eso vale la pena madrugar y apuntarse a las primeras salidas. Así se llega a la isla antes que los barcos posteriores y se disfruta durante más tiempo de las aguas someras casi en exclusiva.
 
-Como los horarios pueden cambiar, consulte el programa vigente con su agencia. En los días indicados la isla cierra a las 6pm, de modo que no cuente con ver la puesta de sol desde la playa salvo que la agencia le confirme un regreso más tardío.
+Como los horarios de los barcos pueden cambiar, consulte el programa vigente con su agencia. No cuente con ver la puesta de sol desde la playa salvo que la agencia le confirme un regreso más tardío.
 
 ## En el agua
 

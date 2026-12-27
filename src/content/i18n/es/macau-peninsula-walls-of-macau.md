@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-walls-of-macau
-srcHash: 'e027963c5918'
+srcHash: 'fd5f41b94c9d'
 title: 'Murallas de Macao: guía de viaje de la península de Macao (4.2★)'
 description: 'Las Murallas de Macao (Walls of Macau) conservan un tramo de la antigua muralla del siglo XVI en la península de Macao, a pocos pasos de las Ruinas de San Pablo, dentro del Centro Histórico de Macao. 4.2★ (101 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la península de Macao, a pocos pasos de las Ruinas de San Pablo, sigue en pie un tramo de la muralla que rodeaba la ciudad en el siglo XVI. Estas Murallas de Macao (Walls of Macau) forman parte del Centro Histórico de Macao. Su material es el chunambo, una mezcla compactada de arena, tierra, piedras, paja de arroz y conchas de ostra. El recinto permanece abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 4pm; conviene evitar la de 6pm–11pm, cuando la zona registra más afluencia.
@@ -56,7 +56,7 @@ Una vez arriba, diríjase al lateral y a la parte trasera de la fachada, hacia e
 
 La muralla rara vez está abarrotada; el problema es la escalinata que hay que subir para llegar a ella. Los fines de semana, la franja más tranquila va de 7am a 4pm, y quien madruga encuentra la escalera y el patio del templo casi vacíos. Es mejor evitar las tardes y noches del fin de semana, de 6pm a 11pm, cuando la zona alcanza su máxima afluencia y las callejuelas de abajo se llenan.
 
-El recinto carece de verja y figura como abierto las 24 horas. Puede acudir con las primeras luces y ver la muralla antes de que abran las tiendas de la Rua de São Paulo.
+El recinto carece de verja, así que puede ver la muralla a cualquier hora. Puede acudir con las primeras luces y ver la muralla antes de que abran las tiendas de la Rua de São Paulo.
 
 Algunas recomendaciones para la visita:
 
@@ -69,7 +69,7 @@ Algunas recomendaciones para la visita:
 
 Reserve entre 10 y 20 minutos para la muralla. Es tiempo suficiente para descifrar sus capas, asomarse al templo y contemplar la parte trasera de la fachada de San Pablo, donde se aprecian los soportes de acero que la sostienen. Lo ideal es integrarla como una parada más en un recorrido matinal por el Centro Histórico.
 
-En las inmediaciones, todo a pocos minutos a pie:
+En las inmediaciones o de regreso, al bajar la cuesta:
 
 - **Fortaleza del Monte (Fortaleza do Monte):** levantada por los jesuitas a principios del siglo XVII en la colina situada justo al este de las ruinas; conserva sus cañones y ofrece vistas de toda la península
 - **Museo de Macao:** dentro del recinto de la fortaleza, repasa el pasado comercial y colonial de la ciudad

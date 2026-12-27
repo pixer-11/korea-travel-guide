@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: melbourne-melbourne-skydeck
-srcHash: '056e9532820d'
+srcHash: 'a1b35b7d73a9'
 title: 'Melbourne Skydeck: guía de viaje (4.5★)'
 description: En la planta 88 de la Eureka Tower, en 7 Riverside Quay (Southbank), se encuentra el Melbourne Skydeck, el mirador público más alto de la ciudad. Con una valoración de 4.5★ (17,602 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En la planta 88 de la Eureka Tower, en 7 Riverside Quay (Southbank), se encuentra el Melbourne Skydeck, el mirador público más alto de la ciudad. Entre semana, el momento más tranquilo abarca de 12pm a 9pm. Los fines de semana conviene ir entre las 8pm y las 9pm y evitar la hora punta, que va de 2pm a 9pm.
+quickAnswer: En la planta 88 de la Eureka Tower, en 7 Riverside Quay (Southbank), se encuentra el Melbourne Skydeck, el mirador público más alto de la ciudad. Entre semana suele haber poca gente durante todo el día. Los fines de semana conviene ir antes de las 2pm, ya que el mirador registra su máxima afluencia de 2pm a 9pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Melbourne Skydeck?
-    a: Entre semana hay poca gente de 12pm a 9pm. Los fines de semana, la franja tranquila se reduce a la última hora antes del cierre, de 8pm a 9pm. Es preferible no acudir un sábado o un domingo entre las 2pm y las 9pm, que es cuando se concentra más público.
+    a: Entre semana suele haber poca gente durante todo el día. Los fines de semana, venga antes de las 2pm. La mayor afluencia se registra de 2pm a 9pm.
   - q: ¿Cómo se llega al Melbourne Skydeck?
     a: Desde la estación de Flinders Street, cruce el río Yarra por el puente Evan Walker o por el Princes Bridge y camine hacia el oeste por Southbank hasta 7 Riverside Quay. El paseo dura unos diez minutos.
   - q: ¿Cuánto tiempo conviene dedicar al Skydeck?
@@ -15,7 +15,7 @@ faq:
   - q: ¿La entrada al Skydeck incluye The Edge?
     a: No. Para The Edge hace falta una entrada aparte, que puede comprar junto con el acceso al mirador en la web oficial del Melbourne Skydeck, donde figuran los precios vigentes.
   - q: ¿Cuál es el horario de apertura?
-    a: El horario cambia según la temporada y los eventos programados, así que le recomendamos consultar la web oficial del Melbourne Skydeck antes de ir.
+    a: Suele abrir a mediodía y, en torno a Navidad y Año Nuevo, a las 10am. En verano abre hasta las 10pm, con última entrada a las 9:30pm. El horario cambia según la temporada y los eventos programados, así que le recomendamos consultar la web oficial del Melbourne Skydeck antes de ir.
 ---
 
 ## Una corona dorada sobre Southbank
@@ -43,9 +43,9 @@ La experiencia es breve y no apta para todo el mundo. Muchas personas con vérti
 
 ## Cuándo hay menos gente
 
-Entre semana no hay complicaciones. Según nuestros datos de afluencia, el mirador se mantiene tranquilo de 12pm a 9pm, por lo que una visita a mediodía o al atardecer suele resultar relajada. Tendrá sitio junto a los ventanales y apenas esperará para entrar en The Edge.
+Entre semana no hay complicaciones. El mirador suele estar tranquilo durante todo el día, por lo que entre semana se puede disfrutar de una visita relajada a mediodía o al atardecer. Tendrá sitio junto a los ventanales y apenas esperará para entrar en The Edge.
 
-Los fines de semana la cosa se complica. Los sábados y domingos, entre las 2pm y las 9pm, el mirador registra su máxima afluencia, así que es mejor no llegar en esa franja. Es entonces cuando la gente se agolpa junto a las repisas de las ventanas y la cola de The Edge se alarga. El momento tranquilo del fin de semana llega de 8pm a 9pm, justo antes del cierre: la ciudad ya está iluminada y la mayoría de los visitantes se ha marchado.
+Los fines de semana la cosa se complica. Los sábados y domingos, entre las 2pm y las 9pm, el mirador registra su máxima afluencia, así que es mejor no llegar en esa franja. Es entonces cuando la gente se agolpa junto a las repisas de las ventanas y la cola de The Edge se alarga. Es mejor que venga antes de las 2pm. En verano, cuando el mirador abre hasta las 10pm, la última hora también es más tranquila y la ciudad ya está iluminada.
 
 ## Cómo llegar a Riverside Quay
 

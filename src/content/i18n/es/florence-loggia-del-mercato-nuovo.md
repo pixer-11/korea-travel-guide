@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: florence-loggia-del-mercato-nuovo
-srcHash: '516f2cd38096'
+srcHash: 'fc4e4907befd'
 title: 'Loggia del Mercato Nuovo: guía de viaje de Florencia (4,3★)'
 description: 'La Loggia del Mercato Nuovo es un mercado cubierto del siglo XVI en pleno centro de Florencia, entre la Piazza della Repubblica y el Ponte Vecchio, famoso por su fuente de bronce con forma de jabalí conocida como Il Porcellino. 4,3★ (4.581 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: La Loggia del Mercato Nuovo es un mercado cubierto del siglo XVI situado en pleno centro de Florencia, entre la Piazza della Repubblica y el Ponte Vecchio, y debe su fama a la fuente de bronce con forma de jabalí conocida como Il Porcellino. Abre a diario de 9:00 a 18:00, y los fines de semana el momento más tranquilo es entre las 9:00 y las 10:00. Esa hora es tu mejor oportunidad para frotar el hocico del jabalí sin tener una cola detrás.
+quickAnswer: La Loggia del Mercato Nuovo es un mercado cubierto del siglo XVI situado en pleno centro de Florencia, entre la Piazza della Repubblica y el Ponte Vecchio, y debe su fama a la fuente de bronce con forma de jabalí conocida como Il Porcellino. La logia está abierta a la calle y los puestos abren a diario. Los fines de semana, el momento más tranquilo es entre las 9:00 y las 10:00. Esa hora es tu mejor oportunidad para frotar el hocico del jabalí sin tener una cola detrás.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Loggia del Mercato Nuovo?
-    a: Los fines de semana, la franja más tranquila es de 9:00 a 10:00, justo al abrir. Después, a lo largo del día se acumulan grupos y se forma cola en la fuente del Porcellino.
+    a: Los fines de semana, la franja más tranquila es de 9:00 a 10:00. Después, a lo largo del día se acumulan grupos y se forma cola en la fuente del Porcellino.
   - q: ¿Cuál es el horario de apertura?
-    a: Figura como abierto todos los días de 9:00 a 18:00, y unos minutos más los domingos. Los puestos del mercado pueden recoger en horarios ligeramente distintos, así que conviene llegar bastante antes del cierre.
+    a: Los puestos abren todos los días, por lo general de 9:00 a 18:00 aproximadamente. Cada puesto recoge a una hora un poco distinta, así que, si quieres hacer compras, llega bastante antes de las 18:00. La logia está abierta a la calle, de modo que también puedes ver el jabalí más tarde.
   - q: ¿En qué consiste la tradición del Porcellino?
     a: Se frota el hocico del jabalí de bronce para asegurar el regreso a Florencia. Después se deja caer una moneda desde su boca. Si la moneda pasa por la rejilla de abajo, significa buena suerte. Las monedas se recogen con fines benéficos.
   - q: ¿Es original la estatua del Porcellino?
@@ -54,7 +54,7 @@ La arquitectura se aprecia mejor una vez que los vendedores recogen sus puestos.
 
 ## Cómo llegar primero al hocico del jabalí
 
-La logia abre todos los días de 9:00 a 18:00. Los domingos, el horario se extiende unos minutos más allá de las seis. Como se encuentra en pleno recorrido peatonal entre el Duomo y el Ponte Vecchio, los grupos empiezan a llegar en masa desde media mañana.
+Los puestos suelen abrir todos los días de 9:00 a 18:00 aproximadamente. Como la logia se encuentra en pleno recorrido peatonal entre el Duomo y el Ponte Vecchio, los grupos empiezan a llegar en masa desde media mañana.
 
 Los fines de semana, el momento más tranquilo es entre las 9:00 y las 10:00. Si se llega a esa hora, la fuente suele estar libre, los pasillos despejados y es posible ver el disco de mármol sin que nadie lo esté pisando. Más tarde se forma una fila junto al hocico; la mayoría espera con paciencia, frota, suelta su moneda y sigue camino.
 

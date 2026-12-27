@@ -69,29 +69,18 @@ quickAnswer: >-
   busiest from 11am to 11pm.
 faq:
   - q: When is the quietest time to visit Logge dei Banchi?
-    a: >-
-      On weekends, the quietest window is 7am to 8am. Try not to come between
-      11am and 11pm on Saturdays and Sundays, when crowds from Corso Italia fill
-      the arcade.
+    a: On weekends, the quietest window is 7am to 8am. Try not to come between 11am and 11pm on Saturdays and Sundays, when crowds from Corso Italia fill the arcade.
   - q: How do I get there from Pisa Centrale station?
-    a: >-
-      Walk north up Corso Italia for about 15 minutes. The loggia is on the left
-      at Via di Banchi 5, just before Ponte di Mezzo.
+    a: Walk north up Corso Italia for about 15 minutes. The loggia is on the left at Via di Banchi 5, just before Ponte di Mezzo.
   - q: Is it open at night?
-    a: >-
-      Yes. It is an open-sided public arcade, listed as open 24 hours every day.
-      The riverfront beside it makes a good evening stroll.
+    a: Yes. It's an open-sided public arcade, so you can walk in at any hour. The riverfront beside it makes a good evening stroll.
   - q: How long should I spend there?
-    a: >-
-      Ten to fifteen minutes is enough for the arcade itself. Add time for
-      Palazzo Gambacorti opposite and a walk along the Lungarno.
+    a: Ten to fifteen minutes is enough for the arcade itself. Add time for Palazzo Gambacorti opposite and a walk along the Lungarno.
   - q: Is it far from the Leaning Tower?
-    a: >-
-      It is about a 20-minute walk. Cross Ponte di Mezzo and follow Borgo
-      Stretto north to Piazza dei Miracoli.
+    a: It is about a 20-minute walk. Cross Ponte di Mezzo and follow Borgo Stretto north to Piazza dei Miracoli.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-27'
 ---
 
 ## A Medici trading hall on the river
@@ -112,7 +101,7 @@ Ten to fifteen minutes covers the arches themselves. It works best as a pause on
 
 ## Using the arcade the way Pisa does
 
-It is a public space, not a monument behind a gate. There is no ticket and no door, and it is listed as open 24 hours, every day.
+It is a public space, not a monument behind a gate. There's no ticket and no door, so it's open at all hours.
 
 - **Timing:** on weekends, come between 7am and 8am, when the arches are close to empty and the stone is at its best for photographs. Avoid 11am to 11pm on Saturdays and Sundays if you want space. That is when Corso Italia's shopping crowd pours through.
 - **Markets and events:** the loggia hosts stalls and events from time to time. If one is set up, walk the aisles and keep clear of the traders' tables.

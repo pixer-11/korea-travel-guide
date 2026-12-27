@@ -117,7 +117,7 @@ The lookout itself is small: a railing, a slight widening of the road, and the s
 - **Carry a light for the walk back.** After dark, your phone torch helps on the shadowy stretches under the trees.
 - **Expect mosquitoes** in the warmer months, given all the vegetation.
 
-The site is listed as open 24 hours. Late at night it's quiet and calm, but bring company or at least a charged phone.
+The road is open at all hours. Late at night it's quiet and calm, but bring company or at least a charged phone.
 
 ## Carrying on around the loop
 

@@ -46,7 +46,7 @@ faq:
   - q: How do I get to New Edition from Perth?
     a: Take the Fremantle line train to its last stop, Fremantle station. From there, walk under 15 minutes into the West End to 41 High St. The free CAT bus also loops the town centre.
   - q: What are New Edition's opening hours?
-    a: It's listed as open 9am–9pm, Monday to Sunday. Hours can change, so check the current listing before you go, especially for an evening visit.
+    a: It's open 9am–9pm, Monday to Sunday. Hours can change, so check the shop's website before you go, especially for an evening visit.
   - q: How long should I spend there?
     a: Allow about 30 minutes for a quick look and an hour for a proper browse. It fits easily into a walk around the West End.
   - q: What's near New Edition in Fremantle?
@@ -55,6 +55,7 @@ faq:
     a: Street parking in the West End is short-stay and enforced. A paid town-centre car park is usually easier. Arriving by train avoids parking altogether.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A bookshop on Fremantle's oldest shopping street
@@ -81,7 +82,7 @@ The opening hours are this shop's quirk. New Edition opens 9am–9pm, seven days
 
 That changes how you can use it. You don't have to squeeze it into a sightseeing day. Have fish and chips by the harbour or eat on South Terrace, then walk up to High Street afterwards.
 
-Once the day-trippers have gone back to Perth, the West End empties out. A lit shop window and a few shelves are a good way to end the evening. Hours can change, so check the current listing before planning a visit after dark.
+Once the day-trippers have gone back to Perth, the West End empties out. A lit shop window and a few shelves are a good way to end the evening. Hours can change, so check the shop's website before planning a visit after dark.
 
 ## Browsing without hovering
 
@@ -113,7 +114,7 @@ One easy route: start at the Round House, walk east along High Street and stop a
 
 There's no published foot-traffic forecast for this shop, so plan around the town's own rhythm instead. Fremantle fills up on weekends, especially on market days. Weekday mornings around High Street are generally calmer than Saturday afternoons, and the evening hours give you an easy alternative to the daytime crowds.
 
-Give it 30 minutes if you're just looking around. Allow an hour if you browse the way most book-lovers do, one spine leading to another. Unlike the beach and the Round House lookout, the shop is indoors, so it's a good shelter in Perth's winter rain or a hot summer afternoon.
+Give it 30 minutes if you're just looking around. Allow an hour if you browse the way most book-lovers do, one spine leading to another. Unlike the beach and the Round House lookout, the shop is indoors, so it's a good shelter in Perth's winter rain or on a hot summer afternoon.
 
 ## Before you set out
 

@@ -70,6 +70,7 @@ faq:
     a: "Ten to 20 minutes covers the wall and the neighbouring Na Tcha Temple. Mount Fortress, the Museum of Macau and the Museum of Sacred Art and Crypt are all a few minutes' walk away, so it fits easily into a Historic Centre morning."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A wall made of mud and oyster shell
@@ -110,7 +111,7 @@ From the top of the stairs, head to the side and rear of the facade toward Na Tc
 
 The wall itself is rarely crowded. The problem is the stairway you climb to reach it. On weekends the quietest stretch is 7am to 4pm, and an early start gives you the stairs and the temple courtyard with the fewest people around. Avoid weekend evenings from 6pm to 11pm, when the area is at its busiest and the lanes below fill up.
 
-The site has no gate and is listed as open 24 hours. You can come at first light and see the wall before the shops on Rua de São Paulo have opened.
+The site has no gate, so you can see it at any hour. You can come at first light and see the wall before the shops on Rua de São Paulo have opened.
 
 A few things worth knowing on the spot:
 
@@ -123,7 +124,7 @@ A few things worth knowing on the spot:
 
 Give the wall 10 to 20 minutes. That's enough to read the layers, step into the temple and look back at the rear of the St. Paul's facade, where you can see the steel supports that hold it up. The wall works best as one stop in a morning loop around the Historic Centre.
 
-Nearby, all within a few minutes' walk:
+Nearby, or on your way back downhill:
 
 - **Mount Fortress (Fortaleza do Monte):** built by the Jesuits in the early 1600s on the hill just east of the ruins, with cannons and views across the peninsula
 - **Museum of Macau:** inside the fortress grounds, covering the city's trading and colonial past

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: mexico-city-mexico-city-metropolitan-cathedral
-srcHash: '25e3c886a097'
+srcHash: 'd8f4898d563f'
 title: 'Catedral Metropolitana de la Ciudad de México: guía de viaje (4.7★)'
 description: En el Centro Histórico, todo el lado norte del Zócalo (Plaza de la Constitución) lo ocupa la Catedral Metropolitana de la Ciudad de México, que abre a diario de 9am a 5:30pm. Tiene 4.7★ con 24,262 reseñas. Aquí encontrará horarios, consejos y la opinión de quienes ya la han visitado.
-quickAnswer: En el Centro Histórico, todo el lado norte del Zócalo (Plaza de la Constitución) lo ocupa la Catedral Metropolitana de la Ciudad de México. Según el horario publicado, abre todos los días de 9am a 5:30pm. Entre semana y también los fines de semana, las horas más tranquilas van de 9am a 11am. Conviene evitar las tardes de sábado y domingo, de 12pm a 5pm, porque es cuando más gente hay. Para recorrer el interior basta con una hora, aunque necesitará más si suma el Templo Mayor, que está justo al lado.
+quickAnswer: En el Centro Histórico, todo el lado norte del Zócalo (Plaza de la Constitución) lo ocupa la Catedral Metropolitana de la Ciudad de México. Abre todos los días de 9am a 5:30pm. Entre semana y también los fines de semana, las horas más tranquilas van de 9am a 11am. Conviene evitar las tardes de sábado y domingo, de 12pm a 5pm, porque es cuando más gente hay. Para recorrer el interior basta con una hora, aunque necesitará más si suma el Templo Mayor, que está justo al lado.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Catedral Metropolitana de la Ciudad de México?
     a: De 9am a 11am, tanto entre semana como en fin de semana. Conviene evitar los sábados y domingos de 12pm a 5pm, que es la franja de mayor afluencia.

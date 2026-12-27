@@ -56,35 +56,18 @@ quickAnswer: >-
   chance at photos without the crowds.
 faq:
   - q: Is the Centro Cívico in Bariloche open at night?
-    a: >-
-      Yes. The square is listed as open 24 hours, so you can walk the arcades
-      and see the lake view at any hour. The Museo de la Patagonia inside the
-      complex keeps its own hours, so check them before you go.
+    a: Yes. The square never closes, so you can walk the arcades and see the lake view at any hour. The Museo de la Patagonia inside the complex keeps its own hours, so check them before you go.
   - q: How long should I spend at the Centro Cívico?
-    a: >-
-      About 30 minutes for the square, the arcades and photos. Allow an hour or
-      more if you visit the Museo de la Patagonia Francisco P. Moreno or stop at
-      the tourist office to plan excursions.
+    a: About 30 minutes for the square, the arcades and photos. Allow an hour or more if you visit the Museo de la Patagonia Francisco P. Moreno or stop at the tourist office to plan excursions.
   - q: When is the best time to visit for photos?
-    a: >-
-      Early morning, before tour groups and student trips arrive, is the easiest
-      time to photograph the square without crowds. For snow on the slate roofs,
-      come in winter (roughly June to September). The town is at its fullest
-      during the July school holidays.
+    a: Early morning, before tour groups and student trips arrive, is the easiest time to photograph the square without crowds. For snow on the slate roofs, come in winter (roughly June to September). The town is at its fullest during the July school holidays.
   - q: What is there to do near the Centro Cívico?
-    a: >-
-      Calle Mitre, the main street full of chocolate shops, starts right at the
-      square. The Costanera lakefront runs below it, and the stone Catedral de
-      Nuestra Señora del Nahuel Huapi is a few blocks east.
+    a: Calle Mitre, the main street full of chocolate shops, starts right at the square. The Costanera lakefront runs below it, and the stone Catedral de Nuestra Señora del Nahuel Huapi is a few blocks east.
   - q: Why is the Roca statue often covered in graffiti?
-    a: >-
-      General Julio Argentino Roca led the Conquest of the Desert campaigns that
-      took Patagonia from Indigenous peoples. Many people, especially Mapuche
-      communities, contest the statue, and the square is a regular site of
-      protest.
+    a: General Julio Argentino Roca led the Conquest of the Desert campaigns that took Patagonia from Indigenous peoples. Many people, especially Mapuche communities, contest the statue, and the square is a regular site of protest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-26'
+updatedDate: '2026-12-27'
 ---
 
 Grey-green stone walls, dark timber balconies and steep slate roofs form a horseshoe around a paved plaza. The open side faces Lake Nahuel Huapi, with the Andes beyond. Most visitors to Bariloche end up here within an hour of arriving, because this is where the town begins: kilometre zero, the town hall, the tourist office and the main museum all sit around one square.

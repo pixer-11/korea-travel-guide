@@ -72,31 +72,18 @@ quickAnswer: >-
   to 10pm are the busiest, and that includes the evening glow-worm crowd.
 faq:
   - q: When is the quietest time to visit Natural Bridge?
-    a: >-
-      7am–8am is the quietest hour on both weekdays and weekends. Avoid weekends
-      between 10am and 10pm, the busiest period.
+    a: 7am–8am is the quietest hour on both weekdays and weekends. Avoid weekends between 10am and 10pm, the busiest period.
   - q: How long does the Natural Bridge walk take?
-    a: >-
-      The loop is roughly 1 km on a sealed path with steps. Allow 45 minutes to
-      an hour, or longer if you stay at night to watch the glow worms.
-  - q: 'Can you see the glow worms, and when?'
-    a: >-
-      Yes. The glow worms light up the cave roof after dark, and the track is
-      listed as open 24 hours. The display is strongest in warm, humid months,
-      roughly December to March. Use a red-filtered torch and no flash.
+    a: The loop is roughly 1 km on a sealed path with steps. Allow 45 minutes to an hour, or longer if you stay at night to watch the glow worms.
+  - q: Can you see the glow worms, and when?
+    a: Yes. The glow worms light up the cave roof after dark, and the track is open around the clock. The display is strongest in warm, humid months, roughly December to March. Use a red-filtered torch and no flash.
   - q: How do I get to Natural Bridge from the Gold Coast?
-    a: >-
-      Drive from Nerang along the Nerang–Murwillumbah Road through the Numinbah
-      Valley and follow the signs to Bakers Rd. It takes about an hour from
-      Surfers Paradise. There is no public transport, so if you don't have a
-      car, go with a tour.
+    a: Drive from Nerang along the Nerang–Murwillumbah Road through the Numinbah Valley and follow the signs to Bakers Rd. It takes about an hour from Surfers Paradise. There is no public transport, so if you don't have a car, go with a tour.
   - q: Can you swim at Natural Bridge?
-    a: >-
-      No. Swimming in the plunge pool and Cave Creek is banned. Stay on the path
-      and behind the railings.
+    a: No. Swimming in the plunge pool and Cave Creek is banned. Stay on the path and behind the railings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-29'
+updatedDate: '2026-12-28'
 ---
 ## A creek that falls through a cave roof
 
@@ -108,7 +95,7 @@ The site belongs to the Natural Bridge section of Springbrook National Park. Tha
 
 The circuit is short, roughly 1 km, on a sealed path with steps. Most people take 45 minutes to an hour. The path goes down through subtropical rainforest, across the top of the arch, into the cavern and back up to the car park.
 
-At night the cave roof lights up. It is home to one of the region's best-known glow-worm colonies, and a colony of bats roosts in the rock too. The glow is strongest in the warm, humid months, roughly December to March. The track is listed as open 24 hours, so you can walk it after dark on your own.
+At night the cave roof lights up. It is home to one of the region's best-known glow-worm colonies, and a colony of bats roosts in the rock too. The glow is strongest in the warm, humid months, roughly December to March. The track is open around the clock, so you can walk it after dark on your own.
 
 Swimming in the pool and the creek is banned. Stay on the path and behind the railings.
 
@@ -128,7 +115,7 @@ Phone reception drops out in the valley. Download your map before you leave the 
 
 Natural Bridge is well known, and it fills up. The calmest window is 7am–8am, every day of the week. At that hour you can often have the viewing platform to yourself.
 
-Don't turn up on a weekend. That is the busiest stretch, and it covers both the daytime visitors and the after-dark glow-worm walkers. If you want the glow worms, a weekday evening will be less crowded than a Saturday.
+Avoid weekends between 10am and 10pm. That is the busiest stretch, and it covers both the daytime visitors and the after-dark glow-worm walkers. If you want the glow worms, a weekday evening will be less crowded than a Saturday.
 
 Glow-worm etiquette is strict and easy to follow:
 

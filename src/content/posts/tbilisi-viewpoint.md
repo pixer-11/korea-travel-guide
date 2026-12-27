@@ -31,12 +31,7 @@ place:
 tags:
   - tbilisi
   - viewpoint
-quickAnswer: >-
-  Viewpoint is a small, consistently well rated lookout on Tbilisi's western
-  hills: its plus code (MQW2+XR) sits above the Vake district, on the same
-  wooded ridge as Turtle Lake. It's listed as open 24 hours and doesn't get many
-  visitors. Load the plus code into your map app, go in late afternoon or around
-  sunset for the best light, and plan on 30–60 minutes.
+quickAnswer: 'Viewpoint is a small, consistently well rated lookout on Tbilisi''s western hills: its plus code (MQW2+XR) sits above the Vake district, on the same wooded ridge as Turtle Lake. You can go at any hour, and it doesn''t get many visitors. Load the plus code into your map app, go in late afternoon or around sunset for the best light, and plan on 30–60 minutes.'
 faq:
   - q: Where exactly is Viewpoint in Tbilisi?
     a: Its plus code is MQW2+XR. That puts it on the hills on the western edge of the city above Vake, in the same area as Turtle Lake. Search the plus code, not the word "viewpoint", or your map may send you to a different lookout.
@@ -91,7 +86,7 @@ Because you're looking east, late afternoon works well here. The setting sun lig
 
 Winter has short days and colder wind on the ridge. Even so, a clear day after rain can give the cleanest views of the year.
 
-The 24-hour listing doesn't mean the path is lit or easy after dark. If you stay for the city lights, bring a phone torch and know your route down before you start. Go with someone else if you can.
+There's no closing time, but that doesn't mean the path is lit or easy after dark. If you stay for the city lights, bring a phone torch and know your route down before you start. Go with someone else if you can.
 
 ## Up here at dusk
 

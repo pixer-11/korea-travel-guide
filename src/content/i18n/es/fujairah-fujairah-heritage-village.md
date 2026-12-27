@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: fujairah-fujairah-heritage-village
-srcHash: '2973e9893a9f'
+srcHash: 'bc495689f3a7'
 title: 'Aldea Patrimonial de Fujairah: guía de viaje (4.5★)'
 description: En Al Sharyah, a las afueras de la ciudad de Fujairah, la Aldea Patrimonial de Fujairah es un museo al aire libre dedicado a la vida tradicional de la costa este. Tiene una valoración de 4.5★ (179 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En Al Sharyah, a las afueras de la ciudad de Fujairah, se encuentra la Aldea Patrimonial de Fujairah (Fujairah Heritage Village), un museo al aire libre que recrea la vida tradicional de la costa este. Casi todos los días abre de 8am a 6:30pm, aunque los viernes solo lo hace de 2:30 a 6:30pm. Calcule alrededor de una hora de visita y, en los meses más frescos (de octubre a abril), procure llegar temprano. Muy cerca están el Fuerte de Fujairah y los Jardines de Ain Al Madhab, que combinan muy bien con la aldea.
+quickAnswer: En Al Sharyah, a las afueras de la ciudad de Fujairah, se encuentra la Aldea Patrimonial de Fujairah (Fujairah Heritage Village), un museo al aire libre que recrea la vida tradicional de la costa este. Abre de 8am a 6pm, aunque los viernes es posible que solo abra por la tarde. Calcule alrededor de una hora de visita y, en los meses más frescos (de octubre a abril), procure llegar temprano. Muy cerca están el Fuerte de Fujairah y los Jardines de Ain Al Madhab, que combinan muy bien con la aldea.
 faq:
   - q: ¿Cuál es el horario de la Aldea Patrimonial de Fujairah?
-    a: De sábado a miércoles abre de 8am a 6:30pm, y los viernes solo de 2:30pm a 6:30pm. Los jueves figura como abierta 24 horas, pero al ser un recinto al aire libre se aprecia mejor con luz natural.
+    a: Según la oficina de turismo de Fujairah, el horario es de 8am a 6pm. Los viernes es posible que solo abra por la tarde, después de la oración del mediodía, así que compruebe el horario antes de ir un viernes por la mañana.
   - q: ¿Cuánto tiempo conviene dedicar a la Aldea Patrimonial de Fujairah?
     a: Para la aldea basta con una hora aproximadamente. Si añade el Fuerte de Fujairah, el Museo de Fujairah y los Jardines de Ain Al Madhab, tendrá media jornada de visita cómoda.
   - q: ¿Cómo se llega a la Aldea Patrimonial de Fujairah desde Dubái?
     a: En coche se tarda unas dos horas, y el último tramo atraviesa las montañas del Hajar por la autopista Sheikh Khalifa bin Zayed. Si no dispone de coche, tome un autobús interurbano hasta Fujairah y, desde allí, un taxi para el corto trayecto hasta Al Sharyah.
   - q: ¿Cuál es la mejor época del año para visitarla?
-    a: De octubre a abril, cuando se puede pasear al aire libre con comodidad. En verano, conviene llegar cerca de la apertura de las 8am para evitar lo peor del calor, algo que no es posible los viernes.
+    a: De octubre a abril, cuando se puede pasear al aire libre con comodidad. En verano, conviene llegar hacia las 8am, cuando abre la aldea, para evitar lo peor del calor.
   - q: ¿Qué ropa es la más adecuada?
     a: Ropa discreta que cubra hombros y rodillas, además de sombrero y protector solar. Lleve agua, porque entre una exposición y otra apenas hay sombra.
 ---
@@ -40,9 +40,9 @@ Se trata de un lugar de dimensiones modestas. Le sacará el máximo partido si l
 
 ## El horario y el sol
 
-El horario tiene una peculiaridad que pilla desprevenido a más de uno. De sábado a miércoles, la aldea abre de 8am a 6:30pm. Los viernes, en cambio, solo abre de 2:30pm a 6:30pm, después de la oración del mediodía, de modo que quien se acerque un viernes por la mañana se encontrará la puerta cerrada.
+Según la oficina de turismo de Fujairah, el horario es de 8am a 6pm. Los viernes conviene volver a comprobarlo. Es posible que las puertas solo se abran por la tarde, después de la oración del mediodía, así que no vaya en coche un viernes por la mañana sin preguntar antes.
 
-Los jueves figura como abierta 24 horas. Aun así, conviene planificar la visita dentro del horario habitual, porque se trata de un recinto al aire libre que se aprecia mejor con luz natural.
+La aldea es un recinto al aire libre y se aprecia mejor con luz natural.
 
 El calor pesa más que el horario. Aproximadamente de mayo a septiembre, las horas centrales del día resultan agotadoras y apenas hay sombra. Si llega poco después de las 8am, disfrutará de una luz más suave sobre las montañas y de un paseo mucho más agradable. Entre octubre y abril, cualquier hora de apertura es buena para una visita cómoda.
 

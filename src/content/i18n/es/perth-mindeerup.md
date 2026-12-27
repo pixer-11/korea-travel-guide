@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: perth-mindeerup
-srcHash: '583e4b720190'
+srcHash: '05f7e51c2e14'
 title: 'Mindeerup: guía de viaje de Perth (4.7★)'
 description: A orillas del río Swan, en South Perth Esplanade (South Perth), Mindeerup es un rincón de acceso libre con el perfil urbano de Perth en la otra orilla. Tiene 4.7★ (119 reseñas). Aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: Mindeerup es un rincón ribereño de South Perth Esplanade, en South Perth, que puede recorrerse libremente y desde el que se contempla, al otro lado del río Swan, el perfil urbano de Perth. Figura como abierto las 24 horas. Lo ideal es llegar a última hora de la tarde y quedarse hasta el anochecer, cuando se encienden las luces de la ciudad. Después, el ferri de Mends Street Jetty le devolverá a Elizabeth Quay.
+quickAnswer: Mindeerup es un rincón ribereño de South Perth Esplanade, en South Perth, que puede recorrerse libremente y desde el que se contempla, al otro lado del río Swan, el perfil urbano de Perth. Está abierto a todas horas. Lo ideal es llegar a última hora de la tarde y quedarse hasta el anochecer, cuando se encienden las luces de la ciudad. Después, el ferri de Mends Street Jetty le devolverá a Elizabeth Quay.
 faq:
   - q: ¿Cómo se llega a Mindeerup desde el centro de Perth?
     a: En Elizabeth Quay Jetty sale el ferri de Transperth hacia Mends Street Jetty, en South Perth. La travesía es breve y el embarcadero se encuentra en la misma South Perth Esplanade. También puede cruzar a pie o en bicicleta por el sendero compartido del Narrows Bridge, o tomar un autobús por Mill Point Road.
   - q: ¿Cuál es el mejor momento para visitar Mindeerup?
     a: Desde última hora de la tarde hasta el anochecer. Como la Esplanade mira hacia la ciudad desde la otra orilla del río Swan, verá primero los rascacielos a plena luz del día, luego la puesta de sol sobre Kings Park y el Narrows Bridge y, ya de noche, el perfil urbano iluminado.
   - q: ¿Mindeerup está abierto por la noche?
-    a: Sí. Figura como abierto las 24 horas, todos los días. Cuando oscurezca, no se aparte de los senderos iluminados. Si piensa regresar en barco a Elizabeth Quay, consulte antes a qué hora sale el último ferri.
+    a: Sí. Es un tramo de la ribera de libre acceso, así que puede venir a cualquier hora. Cuando oscurezca, no se aparte de los senderos iluminados. Si piensa regresar en barco a Elizabeth Quay, consulte antes a qué hora sale el último ferri.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para contemplar la vista bastan veinte minutos. Si cruza en ferri, recorre la ribera hasta el Old Mill de Mill Point y se queda a ver el atardecer, calcule entre dos y tres horas.
   - q: ¿Qué más hay en los alrededores?

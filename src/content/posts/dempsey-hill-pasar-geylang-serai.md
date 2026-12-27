@@ -65,7 +65,7 @@ faq:
     a: It stays relatively under-the-radar for tourists. Weekday mornings before 9am are calmest; weekends and Ramadan season bring the biggest crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-02'
+updatedDate: '2026-12-28'
 ---
 ## A market that plays by its own rules
 
@@ -100,7 +100,7 @@ If you're coming from Dempsey Hill, factor in the crosstown trip: a taxi or ride
 
 ## When to go
 
-Listed hours show the building itself open 24 hours, but that refers to the structure and some access points, not the stalls.
+The building itself stays open around the clock, but the stalls inside keep much shorter hours.
 
 Realistically, the wet market and most food stalls keep daytime hours and wind down well before evening. By mid-afternoon many vendors have packed up and the fish counters are hosed down and closed.
 
@@ -108,11 +108,11 @@ Go on a weekday morning if you want the market at its most functional and least 
 
 ## How to visit like a local
 
-Arrive early, when the hawker stalls are freshly cooked, not sitting under heat lamps.
+Arrive early, when the food at the hawker stalls is freshly cooked and hasn't been sitting under heat lamps.
 
 Bring small cash. Many stalls, especially the older fabric and spice vendors, still don't take cards, though some hawker counters now accept PayNow or card payments.
 
-- Don't haggle aggressively at the wet market. A polite ask for a small discount is fine, loud bargaining is not the local style here
+- Don't haggle aggressively at the wet market. A polite request for a small discount is fine, but loud bargaining is not the local style here
 - Order food in short, direct phrases ("one nasi padang") rather than over-explaining
 - Skip the queue stress: if a stall has a long line, it's usually because the food is worth the wait, not because it's a tourist trap
 - Wear shoes you don't mind getting a little wet. The market floor is hosed down regularly

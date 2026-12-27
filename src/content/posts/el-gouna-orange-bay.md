@@ -16,33 +16,26 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJI4f6_rKGUhQRfiHq2oCIxhs"
-  name: "Orange Bay"
-  address: "Giftun island, Red Sea Governorate, Egypt"
+  id: ChIJI4f6_rKGUhQRfiHq2oCIxhs
+  name: Orange Bay
+  address: Giftun island, Red Sea Governorate, Egypt
   rating: 4.4
   userRatingsTotal: 14310
-  googleMapsUrl: "https://maps.google.com/?cid=2001437171422732670&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2001437171422732670&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 27.208128799999997
   lng: 33.9271854
-  phone: "+20 10 01717737"
-  openingHours:
-    - "Monday: 6:00 AM – 6:00 PM"
-    - "Tuesday: 6:00 AM – 6:00 PM"
-    - "Wednesday: 6:00 AM – 6:00 PM"
-    - "Thursday: 6:00 AM – 6:00 PM"
-    - "Friday: 6:00 AM – 6:00 PM"
-    - "Saturday: 6:00 AM – 6:00 PM"
-    - "Sunday: 6:00 AM – 6:00 PM"
+  phone: +20 10 01717737
+  hoursOmitted: Reached by boat; no public opening hours.
 tags:
   - "el gouna"
   - "hidden gem"
-quickAnswer: Orange Bay is a sand beach on Giftun Island, a boat ride off the coast between El Gouna and Hurghada, known for clear, shallow water, snorkeling and lunch on the sand. You get there on an organised boat day trip, usually booked through your El Gouna hotel or a dive or tour operator. The beach is open 6am–6pm, so an early boat gives you the most time on the island.
+quickAnswer: Orange Bay is a sand beach on Giftun Island, a boat ride off the coast between El Gouna and Hurghada, known for clear, shallow water, snorkeling and lunch on the sand. You get there on an organised boat day trip, usually booked through your El Gouna hotel or a dive or tour operator. An early boat gives you the most time on the island.
 faq:
   - q: How do I get to Orange Bay from El Gouna?
     a: Orange Bay is on Giftun Island, so you can only get there by boat. Most visitors book an organised day trip through their El Gouna hotel or a tour operator. Trips often include hotel pickup and leave from Hurghada or El Gouna's marinas.
   - q: What are Orange Bay's opening hours?
-    a: It is listed as open 6am–6pm every day of the week. Your actual time on the beach depends on your boat's schedule, and hours can change, so confirm with your operator.
+    a: The island has no set public hours. Your time on the beach depends on your boat's schedule, so confirm the departure and return times with your operator.
   - q: How long should I plan for an Orange Bay trip?
     a: Plan on a full day. A typical trip includes the crossing, a reef snorkel stop, several hours on the beach with lunch, and a return in the late afternoon.
   - q: Is Orange Bay good for non-swimmers and children?
@@ -51,6 +44,7 @@ faq:
     a: It is a very popular day trip, and several boats land through the day. To get more time before it fills up, book an early departure on a weekday.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A white strip in a blue sea
@@ -76,11 +70,11 @@ The operator or your hotel desk will give you current prices. They change with t
 
 ## The boat clock: how an Orange Bay day runs
 
-Your day runs on the boat's timetable. The beach is open 6am–6pm, but your time on the sand is set by when the boat lands and when it leaves. A typical trip has a morning departure, a reef stop, several hours on the beach and a return in the late afternoon.
+Your day runs on the boat's timetable. Your time on the sand is set by when the boat lands and when it leaves. A typical trip has a morning departure, a reef stop, several hours on the beach and a return in the late afternoon.
 
 Because of that, the early departures are worth the alarm. They land you on the island before the later boats arrive. You also have the shallows to yourself for longer.
 
-Hours can change, so check the current schedule with your operator. The island closes at 6pm on the listed days. Do not plan on watching sunset from the beach unless the operator confirms a later return.
+Boat times can change, so check the current schedule with your operator. Do not plan on watching sunset from the beach unless the operator confirms a later return.
 
 ## In the water
 

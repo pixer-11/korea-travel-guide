@@ -15,41 +15,35 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJORj4q4D49D4RnuK7-5-nCYs"
-  name: "Fujairah Heritage Village"
-  address: "Al Sharyah - Fujairah - United Arab Emirates"
+  id: ChIJORj4q4D49D4RnuK7-5-nCYs
+  name: Fujairah Heritage Village
+  address: Al Sharyah - Fujairah - United Arab Emirates
   rating: 4.5
   userRatingsTotal: 179
-  googleMapsUrl: "https://maps.google.com/?cid=10018723151627412126&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10018723151627412126&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 25.137091599999998
   lng: 56.337325299999996
-  phone: "+971 9 222 9085"
-  openingHours:
-    - "Monday: 8:00 AM – 6:30 PM"
-    - "Tuesday: 8:00 AM – 6:30 PM"
-    - "Wednesday: 8:00 AM – 6:30 PM"
-    - "Thursday: Open 24 hours"
-    - "Friday: 2:30 – 6:30 PM"
-    - "Saturday: 8:00 AM – 6:30 PM"
-    - "Sunday: 8:00 AM – 6:30 PM"
+  phone: +971 9 222 9085
+  hoursOmitted: Official hours 8am-6pm; Friday opening is not confirmed.
 tags:
   - "fujairah"
   - "old quarter"
-quickAnswer: "Fujairah Heritage Village is an open-air museum of traditional east-coast life in Al Sharyah, on the edge of Fujairah city. It opens 8am to 6:30pm most days but only 2:30 to 6:30pm on Fridays. Allow about an hour, go early in the cooler months (October to April), and pair it with Fujairah Fort and Ain Al Madhab Gardens nearby."
+quickAnswer: Fujairah Heritage Village is an open-air museum of traditional east-coast life in Al Sharyah, on the edge of Fujairah city. It's open 8am to 6pm, but on Fridays it may open only in the afternoon. Allow about an hour, go early in the cooler months (October to April), and pair it with Fujairah Fort and Ain Al Madhab Gardens nearby.
 faq:
-  - q: "What are the opening hours of Fujairah Heritage Village?"
-    a: "Saturday to Wednesday it opens 8am to 6:30pm. On Friday it opens only 2:30pm to 6:30pm. Thursday is listed as open 24 hours, but it is an outdoor site best seen in daylight."
-  - q: "How long should I spend at Fujairah Heritage Village?"
-    a: "About an hour is enough for the village itself. Add Fujairah Fort, Fujairah Museum and Ain Al Madhab Gardens and you have an easy half day."
-  - q: "How do I get to Fujairah Heritage Village from Dubai?"
-    a: "Driving takes around two hours, finishing on the Sheikh Khalifa bin Zayed Highway through the Hajar Mountains. Without a car, take an intercity bus to Fujairah and then a short taxi to Al Sharyah."
-  - q: "When is the best time of year to visit?"
-    a: "October to April, when it is comfortable to walk outdoors. In summer, arrive close to the 8am opening (not possible on Fridays) to avoid the worst of the heat."
-  - q: "What should I wear?"
-    a: "Modest clothing that covers your shoulders and knees, plus a hat and sunscreen. Bring water, as there is little shade between the exhibits."
+  - q: What are the opening hours of Fujairah Heritage Village?
+    a: Fujairah's tourism office gives the hours as 8am to 6pm. On Fridays it may open only in the afternoon, after midday prayers, so check before a Friday morning trip.
+  - q: How long should I spend at Fujairah Heritage Village?
+    a: About an hour is enough for the village itself. Add Fujairah Fort, Fujairah Museum and Ain Al Madhab Gardens and you have an easy half day.
+  - q: How do I get to Fujairah Heritage Village from Dubai?
+    a: Driving takes around two hours, finishing on the Sheikh Khalifa bin Zayed Highway through the Hajar Mountains. Without a car, take an intercity bus to Fujairah and then a short taxi to Al Sharyah.
+  - q: When is the best time of year to visit?
+    a: October to April, when it is comfortable to walk outdoors. In summer, arrive close to the 8am opening to avoid the worst of the heat.
+  - q: What should I wear?
+    a: Modest clothing that covers your shoulders and knees, plus a hat and sunscreen. Bring water, as there is little shade between the exhibits.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Palm fronds against the Hajar
@@ -74,9 +68,9 @@ The scale is modest. Treat it as a primer that makes the rest of the emirate eas
 
 ## Working around the clock and the sun
 
-The schedule has one quirk that catches people out. Saturday to Wednesday the gates open 8am to 6:30pm. On Friday it opens only from 2:30pm to 6:30pm, after midday prayers, so a Friday morning trip ends at a closed gate.
+Fujairah's tourism office gives the hours as 8am to 6pm. Friday is the day to double-check. The gates may open only in the afternoon, after midday prayers, so don't drive out on a Friday morning without asking first.
 
-Thursday is listed as open 24 hours. Even so, the village is outdoors and best seen in daylight, so plan for normal visiting hours.
+The village is outdoors and best seen in daylight.
 
 Heat is the bigger factor. From roughly May to September, the middle of the day here is punishing and shade is scarce. Arriving soon after 8am gives you softer light on the mountains and a much more pleasant walk. Between October and April you can visit comfortably at almost any open hour.
 

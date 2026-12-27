@@ -48,13 +48,14 @@ faq:
   - q: What is the best time to visit?
     a: Go just after sunrise or in the late afternoon into dusk. The deck has almost no shade at midday, and at dusk the city lights come on across the lake.
   - q: Is the bridge open at night?
-    a: Yes. It is a public road crossing and is listed as open 24 hours.
+    a: Yes. It's a public road crossing, so you can walk across at any hour.
   - q: How long should I spend there?
     a: 20–40 minutes is enough for the bridge itself. Most people combine it with Putra Mosque, Perdana Putra and a lake cruise for a half day in Presint 1.
   - q: Can I fly a drone here?
     a: Plan not to. The bridge is in the government precinct near the Prime Minister's office and official residence, and drone flying there is restricted.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A crossing on the quiet side of Presint 1

@@ -57,18 +57,18 @@ place:
 tags:
   - "guanajuato"
   - "night view"
-quickAnswer: "Mirador de Rayas is a viewpoint on the Carretera Panorámica above Guanajuato city, in the old Mellado mining district, looking down over the painted houses that fill the ravine. It's listed as open 24 hours, but weekends from 11am to 11pm are its busiest stretch. Go on a weekday, or before 11am on a weekend, and take a taxi up rather than climbing from the centre."
+quickAnswer: Mirador de Rayas is a viewpoint on the Carretera Panorámica above Guanajuato city, in the old Mellado mining district, looking down over the painted houses that fill the ravine. You can go at any hour, but weekends from 11am to 11pm are its busiest stretch. Go on a weekday, or before 11am on a weekend, and take a taxi up rather than climbing from the centre.
 faq:
-  - q: "When is the quietest time to visit Mirador de Rayas?"
-    a: "Weekends from 11am to 11pm are the busiest stretch, so go on a weekday or before 11am on a Saturday or Sunday to avoid the crowds at the railing."
-  - q: "How do I get to Mirador de Rayas from central Guanajuato?"
-    a: "A taxi along the Carretera Panorámica is the easiest way up, and you can ask the driver to wait. Walking up from the centre is steep and tiring at Guanajuato's altitude, so if you hike up, take a taxi back down."
-  - q: "Is it worth going at night?"
-    a: "The lit-up city below is beautiful after dark, and the lookout is listed as open 24 hours. Come and go by taxi, though, and arrange your ride back in advance, because it's a roadside spot on the edge of town."
-  - q: "How long should I spend there?"
-    a: "About 20–30 minutes is enough for the view and photos. Stay longer if you're waiting for sunset or for the city lights to come on."
-  - q: "What's nearby?"
-    a: "The Mellado mining district is right around it. Further along the Panorámica is Valenciana, with the Templo de San Cayetano and its mine tours, which pairs well with Rayas in a half-day loop."
+  - q: When is the quietest time to visit Mirador de Rayas?
+    a: Weekends from 11am to 11pm are the busiest stretch, so go on a weekday or before 11am on a Saturday or Sunday to avoid the crowds at the railing.
+  - q: How do I get to Mirador de Rayas from central Guanajuato?
+    a: A taxi along the Carretera Panorámica is the easiest way up, and you can ask the driver to wait. Walking up from the centre is steep and tiring at Guanajuato's altitude, so if you hike up, take a taxi back down.
+  - q: Is it worth going at night?
+    a: The lit-up city below is beautiful after dark, and the lookout never closes. Come and go by taxi, though, and arrange your ride back in advance, because it's a roadside spot on the edge of town.
+  - q: How long should I spend there?
+    a: About 20–30 minutes is enough for the view and photos. Stay longer if you're waiting for sunset or for the city lights to come on.
+  - q: What's nearby?
+    a: The Mellado mining district is right around it. Further along the Panorámica is Valenciana, with the Templo de San Cayetano and its mine tours, which pairs well with Rayas in a half-day loop.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'

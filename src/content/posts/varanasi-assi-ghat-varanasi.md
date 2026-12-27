@@ -67,13 +67,14 @@ faq:
   - q: How do I get to Assi Ghat?
     a: Take an auto-rickshaw or e-rickshaw to Assi crossing in Shivala, then walk a short way to the river. It's about 2 km from Banaras Hindu University. Banaras station is the nearest railhead.
   - q: Is Assi Ghat open at night?
-    a: Yes. It's listed as open 24 hours, and the evening aarti and weekend nights draw the biggest crowds.
+    a: Yes. The ghat never closes, and the evening aarti and weekend nights draw the biggest crowds.
   - q: What time does the morning ceremony start?
     a: Subah-e-Banaras starts before sunrise, so the time shifts with the season. Check locally the day before.
   - q: What's near Assi Ghat?
     a: Tulsi Ghat is the next ghat north. Further along the river are Harishchandra, Dashashwamedh and Manikarnika ghats, reachable by boat or a riverside walk of about an hour. Banaras Hindu University is roughly 2 km inland.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Where the Ghats Begin

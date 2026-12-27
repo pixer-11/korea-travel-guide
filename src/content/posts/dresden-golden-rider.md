@@ -79,12 +79,12 @@ faq:
   - q: How long should I spend at the statue?
     a: Most people stay 15–30 minutes. That's enough to walk round the plinth, take photos and read up on the history. Add an hour or two if you carry on along Hauptstraße or down to the Elbe meadows.
   - q: Can I visit the Golden Rider at night?
-    a: Yes. It stands in an open public square, listed as open 24 hours, so you can walk past at any time on your way to or from the Neustadt.
+    a: Yes. It stands in an open public square, so you can walk past at any time on your way to or from the Neustadt.
   - q: Who is the Golden Rider?
     a: Augustus the Strong, Elector of Saxony and King August II of Poland. He's shown as a Roman Caesar on horseback. The gilded copper statue dates from 1736 and was regilded in a restoration finished in 2003.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-15'
+updatedDate: '2026-12-27'
 ---
 ## A king in gold, mid-stride
 
@@ -120,7 +120,7 @@ The crowd figures here are typical foot traffic, and they're clear about when to
 
 That weekend stretch is long. It covers lunchtime, the afternoon walk over the bridge and the evening crowd heading into the Neustadt bars. Try not to plan a weekend photo stop after noon. People stand in front of the plinth taking selfies, and tour groups gather at the base while their guide explains the king.
 
-The square is open ground, open 24 hours as listed, so an early start won't run into a locked gate. You also get the Hauptstraße avenue almost to yourself before the shops open.
+The square is open ground, so an early start won't run into a locked gate. You also get the Hauptstraße avenue almost to yourself before the shops open.
 
 ## Standing at the plinth: tickets, bikes and manners
 

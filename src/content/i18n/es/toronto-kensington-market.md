@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kensington-market
-srcHash: '957089ebe68d'
+srcHash: 'd84a72afced8'
 title: 'Kensington Market: guía de viaje de Toronto (4.5★)'
 description: 'En pleno centro de Toronto, junto a Chinatown, Kensington Market forma una pequeña cuadrícula de calles estrechas y comerciales delimitada por Spadina Avenue, Bathurst Street, College Street y Dundas Street West. 4.5★ (426 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Toronto, junto a Chinatown, Kensington Market forma una pequeña cuadrícula de calles estrechas y comerciales delimitada por Spadina Avenue, Bathurst Street, College Street y Dundas Street West. Para llegar, tome el tranvía 510 Spadina o el 505 Dundas. Calcule entre dos y tres horas para recorrerlo a pie y, si prefiere las calles sin coches, venga en verano un domingo peatonal (Pedestrian Sunday).
@@ -24,7 +24,7 @@ Kensington Market no es una nave cubierta llena de puestos. Lo componen unas poc
 
 Las calles son estrechas, y las aceras, todavía más. Augusta Avenue, Kensington Avenue, Baldwin Street y Nassau Street concentran la mayor parte del comercio. Las fachadas laterales están cubiertas de pintura y murales. Todo el conjunto cabe en un rectángulo irregular que se atraviesa a pie en diez minutos, aunque lo normal es pasarse tres horas sin llegar al otro lado.
 
-La dirección de referencia, 88 Nassau Street, queda en el centro de esa cuadrícula, por lo que resulta un buen punto que marcar en el mapa antes de salir.
+88 Nassau Street queda en el centro de esa cuadrícula, así que conviene marcar esa dirección en el mapa antes de salir.
 
 ## Cómo el mercado reunió tantos acentos
 

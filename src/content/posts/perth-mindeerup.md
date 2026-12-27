@@ -45,39 +45,18 @@ place:
 tags:
   - perth
   - hidden gem
-quickAnswer: >-
-  Mindeerup is a free-to-wander riverside spot on South Perth Esplanade in South
-  Perth, facing the Perth city skyline across the Swan River. It's listed as
-  open 24 hours. Come in the late afternoon and stay through dusk as the city
-  lights come on, then pair it with the Mends Street Jetty ferry back to
-  Elizabeth Quay.
+quickAnswer: Mindeerup is a free-to-wander riverside spot on South Perth Esplanade in South Perth, facing the Perth city skyline across the Swan River. It's open at all hours. Come in the late afternoon and stay through dusk as the city lights come on, then pair it with the Mends Street Jetty ferry back to Elizabeth Quay.
 faq:
   - q: How do I get to Mindeerup from central Perth?
-    a: >-
-      Take the Transperth ferry from Elizabeth Quay Jetty to Mends Street Jetty
-      in South Perth. It's a short crossing, and the jetty sits right on South
-      Perth Esplanade. You can also walk or cycle over the Narrows Bridge shared
-      path, or take a bus along Mill Point Road.
+    a: Take the Transperth ferry from Elizabeth Quay Jetty to Mends Street Jetty in South Perth. It's a short crossing, and the jetty sits right on South Perth Esplanade. You can also walk or cycle over the Narrows Bridge shared path, or take a bus along Mill Point Road.
   - q: When is the best time to visit Mindeerup?
-    a: >-
-      Late afternoon through dusk. The Esplanade faces the city across the Swan
-      River, so you see the towers in daylight, the sunset toward Kings Park and
-      the Narrows Bridge, and then the skyline lighting up after dark.
+    a: Late afternoon through dusk. The Esplanade faces the city across the Swan River, so you see the towers in daylight, the sunset toward Kings Park and the Narrows Bridge, and then the skyline lighting up after dark.
   - q: Is Mindeerup open at night?
-    a: >-
-      Yes. It's listed as open 24 hours, every day. Stick to lit paths after
-      dark and check the last ferry time if you plan to return to Elizabeth Quay
-      by boat.
+    a: Yes. It's an open stretch of foreshore, so you can come at any hour. Stick to lit paths after dark and check the last ferry time if you plan to return to Elizabeth Quay by boat.
   - q: How long should I spend there?
-    a: >-
-      Twenty minutes covers the view. Allow two to three hours if you ferry
-      across, walk the foreshore to the Old Mill at Mill Point and stay for
-      sunset.
+    a: Twenty minutes covers the view. Allow two to three hours if you ferry across, walk the foreshore to the Old Mill at Mill Point and stay for sunset.
   - q: What else is nearby?
-    a: >-
-      Mends Street Jetty and the cafés on Mends Street, the Old Mill at Mill
-      Point, Sir James Mitchell Park along the river to the east, and Perth Zoo
-      on Labouchere Road.
+    a: Mends Street Jetty and the cafés on Mends Street, the Old Mill at Mill Point, Sir James Mitchell Park along the river to the east, and Perth Zoo on Labouchere Road.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
@@ -91,7 +70,7 @@ It's a named foreshore attraction, not a building. Mindeerup is on South Perth E
 
 The name fits the pattern of Noongar place names, where the "-up" ending, as in Joondalup or Nannup, usually marks a place. Any interpretive signs on site will tell you what the name means and why it was chosen. Read those rather than trusting a guidebook's paraphrase.
 
-It's a small, quiet listing, visited far less than Kings Park or Elizabeth Quay. The few people who do review it rate it very highly. That gap is the reason to come.
+It's a small, quiet spot, visited far less than Kings Park or Elizabeth Quay. The few people who do review it rate it very highly. That gap is the reason to come.
 
 ## The skyline from the south bank
 

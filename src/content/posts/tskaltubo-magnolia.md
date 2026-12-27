@@ -40,7 +40,7 @@ faq:
   - q: How do I get to Magnolia from Kutaisi?
     a: 'Tskaltubo is roughly a 20-minute drive northwest of Kutaisi. Daytime marshrutkas run between the towns, and taxis or ride-hailing apps like Bolt are easier at night. Show the driver the Georgian address: ზაქარია ფალიაშვილის ქუჩა 1.'
   - q: What kind of food does Magnolia serve?
-    a: It is listed as an Eastern European restaurant in the mid-range price bracket. Ask staff for their recommendations, and look out for Imeretian regional staples such as imeruli khachapuri, pkhali and mtsvadi.
+    a: It's an Eastern European restaurant with mid-range prices. Ask staff for their recommendations, and look out for Imeretian regional staples such as imeruli khachapuri, pkhali and mtsvadi.
   - q: Should I tip at Magnolia?
     a: 'Check the bill first: many Georgian restaurants add a service charge. If there isn''t one, rounding up for good service is the usual gesture.'
   - q: What is there to do nearby before dinner?

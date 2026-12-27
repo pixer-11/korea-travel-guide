@@ -61,7 +61,7 @@ place:
 tags:
   - "cusco"
   - "park"
-quickAnswer: "Orellana Pumaqchupan Park sits at Av. El Sol 954 in Cusco, at the lower end of the avenue in the Pumaqchupan area, an easy walk downhill from Qorikancha and the Plaza de Armas. It's a small, rarely visited public park listed as open 24 hours. Weekdays it's quietest at 7am–8am; avoid weekends 8am–11am and 4pm–11pm, when it's busiest."
+quickAnswer: Orellana Pumaqchupan Park sits at Av. El Sol 954 in Cusco, at the lower end of the avenue in the Pumaqchupan area, an easy walk downhill from Qorikancha and the Plaza de Armas. It's a small, rarely visited public park, open around the clock. Weekdays it's quietest at 7am–8am; avoid weekends 8am–11am and 4pm–11pm, when it's busiest.
 faq:
   - q: Where exactly is Orellana Pumaqchupan Park?
     a: It's at Av. El Sol 954, Cusco 08002, in the Pumaqchupan area at the lower end of Avenida El Sol, south of Qorikancha.

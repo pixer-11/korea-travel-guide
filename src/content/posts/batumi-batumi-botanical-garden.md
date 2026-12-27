@@ -40,7 +40,7 @@ place:
 tags:
   - batumi
   - Batumi Botanical Garden
-quickAnswer: 'Batumi Botanical Garden sits on Green Cape (Mtsvane Kontskhi), about 9 km north of central Batumi, and runs down a steep hillside to the Black Sea. Give it at least three hours. Plan your route around the hills: arrive near the 9am opening, start from the top and walk down. The hours shown run 9am to 8pm daily, but they change with the season, so check the official site before you go.'
+quickAnswer: 'Batumi Botanical Garden sits on Green Cape (Mtsvane Kontskhi), about 9 km north of central Batumi, and runs down a steep hillside to the Black Sea. Give it at least three hours. Plan your route around the hills: arrive near the 9am opening, start from the top and walk down. It''s open 9am to 8pm daily, but hours change with the season, so check the official site before you go.'
 faq:
   - q: How far is Batumi Botanical Garden from the city centre?
     a: It is on Green Cape (Mtsvane Kontskhi), about 9 km north of central Batumi. A taxi or Bolt is quickest. Buses and minibuses also run along the coast road, and the Mtsvane Kontskhi railway halt is at the foot of the garden.
@@ -51,10 +51,10 @@ faq:
   - q: What is the best time of year to visit?
     a: Spring, from March to May, brings magnolias, camellias and rhododendrons into flower. Autumn has good colour and milder weather. Summer is hot, humid and busy.
   - q: What are the opening hours?
-    a: It is listed as open 9am to 8pm every day. Hours change through the year, so check the official site for the current month before you go.
+    a: It is open 9am to 8pm every day. Hours change through the year, so check the official site for the current month before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-19'
+updatedDate: '2026-12-28'
 ---
 
 ## A garden built on a cliff

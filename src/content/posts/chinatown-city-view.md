@@ -36,7 +36,7 @@ place:
 tags:
   - "chinatown"
   - "viewpoint"
-quickAnswer: City View is a free waterfront viewpoint at Customs House, 70 Collyer Quay, in Singapore's financial district near Chinatown, looking straight across the water at Marina Bay Sands. It's listed as open 24 hours. Come after dark for the skyline and the Spectra light-and-water show across the bay (check the official Marina Bay Sands site for show times), then walk 10 minutes inland to Lau Pa Sat for dinner.
+quickAnswer: City View is a free waterfront viewpoint at Customs House, 70 Collyer Quay, in Singapore's financial district near Chinatown, looking straight across the water at Marina Bay Sands. It's open at all hours. Come after dark for the skyline and the Spectra light-and-water show across the bay (check the official Marina Bay Sands site for show times), then walk 10 minutes inland to Lau Pa Sat for dinner.
 faq:
   - q: Which MRT station is closest to City View at Customs House?
     a: Downtown station on the Downtown Line (DT17) is the nearest. Raffles Place on the East-West and North-South Lines is a few minutes further inland. From either one, walk toward the water and follow signs for Collyer Quay.
@@ -87,7 +87,7 @@ Show times change, so check the Marina Bay Sands website on the day. Get to the 
 
 ## Day versus night
 
-City View is listed as open 24 hours, and as an open waterfront it's easy to drop by at any time. Each part of the day gives you a different view.
+City View is an open waterfront, so it's easy to drop by at any time. Each part of the day gives you a different view.
 
 - **Morning:** the light is behind you, so the towers across the bay are lit from the front. Office workers stream along the quay toward Raffles Place.
 - **Midday:** the heat and glare off the water are at their worst. There's little shade on the open promenade.

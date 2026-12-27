@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-huka-falls
-srcHash: '66634abcc32f'
+srcHash: '2d032e79cbda'
 title: 'Cataratas Huka: guía de viaje de Taupō (4.8★)'
 description: 'Las cataratas Huka (Huka Falls) se encuentran en Wairakei, muy cerca de Taupō por el norte. Una pasarela atraviesa el desfiladero en el que se estrecha el río Waikato, que precipita hasta 220.000 litros de agua por segundo. Valoración de 4.8★ (13,106 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Las cataratas Huka (Huka Falls) se encuentran en Wairakei, muy cerca de Taupō por el norte. Una pasarela atraviesa el desfiladero en el que se estrecha el río Waikato, que precipita hasta 220.000 litros de agua por segundo. Desde el aparcamiento bastan entre 30 y 45 minutos para recorrerlas. También puede llegar a pie por la orilla del río desde Spa Thermal Park. Conviene ir temprano, antes de que lleguen los autocares turísticos.
@@ -38,7 +38,7 @@ Qué encontrará:
 
 ## Cómo llegar desde Taupō
 
-Las cataratas quedan a unos 5 minutos en coche al norte del centro de Taupō. Tome la State Highway 1 hacia el norte y desvíese por Huka Falls Road, que pasa junto a las cataratas y el desvío de Huka Lodge. La dirección figura como Wairakei, la zona geotérmica situada al norte de la ciudad.
+Las cataratas quedan a unos 5 minutos en coche al norte del centro de Taupō. Tome la State Highway 1 hacia el norte y desvíese por Huka Falls Road, que pasa junto a las cataratas y el desvío de Huka Lodge. La dirección corresponde a Wairakei, la zona geotérmica situada al norte de la ciudad.
 
 Aun así, llegar a pie resulta más agradable. El sendero Huka Falls Walkway arranca en Spa Thermal Park, en County Avenue, y sigue el río hacia el norte, casi siempre entre matorrales de kānuka y con el agua a la vista. A paso tranquilo se tarda alrededor de una hora por trayecto. Cerca del inicio, el arroyo termal de Otumuheke desemboca en las frías aguas del Waikato. Allí se bañan tanto los vecinos como los visitantes, y a la vuelta es la mejor parada de todo el paseo.
 

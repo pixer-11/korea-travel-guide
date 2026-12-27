@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: colmar-maison-pfister
-srcHash: 'f10f6070a531'
+srcHash: '953196647f54'
 title: 'Casa Pfister (Maison Pfister): guía de viaje de Colmar (4.7★)'
 description: La Casa Pfister, levantada en 1537, es una casa renacentista pintada que se encuentra en el 11 Rue des Marchands, en el casco antiguo de Colmar, a pocos minutos a pie de la Colegiata de San Martín (Collégiale Saint-Martin). Tiene una valoración de 4.7★ con 866 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: En pleno casco antiguo de Colmar, en el 11 Rue des Marchands, se alza la Casa Pfister (Maison Pfister), una casa renacentista pintada que data de 1537. La Colegiata de San Martín (Collégiale Saint-Martin) queda a pocos minutos a pie. Entre semana hay poca gente a cualquier hora entre las 10am y las 7pm, mientras que los fines de semana conviene evitar la franja de 12pm a 5pm. La fachada se ve en 15 a 20 minutos, así que lo ideal es incluirla en un paseo hacia la Pequeña Venecia (Petite Venise).
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Casa Pfister?
-    a: Entre semana hay poca gente durante todo el horario indicado, de 10am a 7pm. Los fines de semana, la mayor afluencia se concentra entre las 12pm y las 5pm, así que conviene evitar esa franja. El sábado y el domingo, antes del mediodía o después de las 5pm, el ambiente es mucho más tranquilo.
+    a: Entre semana hay poca gente durante todo el día. Los fines de semana, la mayor afluencia se concentra entre las 12pm y las 5pm, así que conviene evitar esa franja. El sábado y el domingo, antes del mediodía o después de las 5pm, el ambiente es mucho más tranquilo.
   - q: ¿Se puede visitar el interior de la Casa Pfister?
-    a: No es un museo. En la planta baja hay una tienda que abre todos los días de 10am a 7pm. Lo que atrae a los visitantes son la fachada pintada, la galería de madera y el mirador en esquina, y todo ello puede contemplarse desde la calle a cualquier hora.
+    a: No es un museo. En la planta baja hay una tienda que suele abrir todos los días de 10am a 7pm. Lo que atrae a los visitantes son la fachada pintada, la galería de madera y el mirador en esquina, y todo ello puede contemplarse desde la calle a cualquier hora.
   - q: ¿Cómo se llega a la Casa Pfister desde la estación de Colmar?
     a: Hay que caminar entre 15 y 20 minutos, aproximadamente, hacia el noreste, atravesando el Champ de Mars en dirección a la Colegiata de San Martín. La casa se encuentra en el 11 Rue des Marchands, en la esquina con la Rue Mercière, a poca distancia de la iglesia.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -54,10 +54,10 @@ La Rue des Marchands es estrecha y sigue siendo una calle comercial en pleno uso
 
 - **Haga las fotos desde la esquina,** y no desde el centro de la calle. Por ella circulan furgonetas de reparto y bicicletas, y la acera es muy estrecha.
 - **Salude con un «bonjour» al entrar en la tienda.** La planta baja funciona como comercio, y en Francia es costumbre saludar al personal al entrar y despedirse con un «au revoir» al salir. Entrar sin decir nada se considera de mala educación.
-- **Tenga presente que es un edificio en uso.** No hay interior museístico que visitar. La tienda abre de 10am a 7pm todos los días de la semana, y la fachada puede verse desde la calle a cualquier hora.
+- **Tenga presente que es un edificio en uso.** No hay interior museístico que visitar. La tienda suele abrir de 10am a 7pm, y la fachada puede verse desde la calle a cualquier hora.
 - **En las tiendas de Colmar se aceptan tarjetas** casi en todas partes. Aun así, es prudente llevar algunos euros en efectivo para compras pequeñas.
 
-Donde de verdad puede sacar ventaja es en la elección del momento. Entre semana hay poca gente durante todo el día, de 10am a 7pm. Los fines de semana, en cambio, la situación cambia. De 12pm a 5pm, los grupos organizados que recorren el circuito del casco antiguo se agolpan en la esquina y resulta difícil conseguir una foto despejada. Si llega el sábado o el domingo antes del mediodía, o bien después de las 5pm, compartirá la vista casi únicamente con quienes han salido de compras.
+Donde de verdad puede sacar ventaja es en la elección del momento. Entre semana hay poca gente durante todo el día. Los fines de semana, en cambio, la situación cambia. De 12pm a 5pm, los grupos organizados que recorren el circuito del casco antiguo se agolpan en la esquina y resulta difícil conseguir una foto despejada. Si llega el sábado o el domingo antes del mediodía, o bien después de las 5pm, compartirá la vista casi únicamente con quienes han salido de compras.
 
 ## Cada estación, un momento distinto
 
@@ -65,7 +65,7 @@ Colmar cambia de carácter a lo largo del año, y la casa también ofrece un asp
 
 Desde finales de noviembre y durante todo diciembre, los mercados navideños invaden el casco antiguo. Las plazas que rodean San Martín y el Koïfhus se llenan de luces y de gente, y bajo las farolas la fachada pintada parece resplandecer. Si viaja en esas fechas, reserve la visita a la casa para las mañanas entre semana.
 
-La primavera y el comienzo del otoño son más tranquilos. El sol bajo ilumina los murales y los colores se distinguen con nitidez. En verano, los días son más largos y los visitantes, más numerosos. A cambio, a partir de las 5pm se disfruta de la luz del atardecer, cuando ya ha disminuido la afluencia del fin de semana.
+La primavera y el comienzo del otoño son más tranquilos. El sol bajo ilumina los murales y los colores se distinguen con nitidez. En verano, los días son los más largos del año y hay muchos visitantes. A cambio, a partir de las 5pm se disfruta de la luz del atardecer, cuando ya ha disminuido la afluencia del fin de semana.
 
 ## Un paseo a partir de la esquina
 

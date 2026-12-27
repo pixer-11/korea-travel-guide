@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cordoba-roman-bridge-of-cordoba
-srcHash: 'f3cca3b7c3b8'
+srcHash: '24b38a136408'
 title: 'Puente Romano de Córdoba: guía de viaje de Córdoba (4.7★)'
 description: 'En pleno centro de Córdoba, el Puente Romano salva el Guadalquivir entre la Mezquita-Catedral y la Torre de la Calahorra. La mejor franja para recorrerlo es de 7am–9am, cuando hay menos gente tanto entre semana como en fin de semana. 4.7★ (33,499 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Córdoba, el Puente Romano salva el Guadalquivir entre la Mezquita-Catedral y la Torre de la Calahorra. Conviene recorrerlo de 7am–9am, que es cuando menos gente hay, tanto entre semana como en fin de semana. Es exclusivamente peatonal y, según la información publicada, permanece abierto las 24 horas. Lo más aconsejable es evitar los fines de semana entre las 12pm y las 10pm, la franja en la que suele registrar mayor afluencia.
+quickAnswer: En pleno centro de Córdoba, el Puente Romano salva el Guadalquivir entre la Mezquita-Catedral y la Torre de la Calahorra. Conviene recorrerlo de 7am–9am, que es cuando menos gente hay, tanto entre semana como en fin de semana. Es exclusivamente peatonal y puede cruzarlo a cualquier hora. Lo más aconsejable es evitar los fines de semana entre las 12pm y las 10pm, la franja en la que suele registrar mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Puente Romano de Córdoba?
     a: De 7am a 9am, tanto entre semana como en fin de semana. Conviene evitar los fines de semana entre las 12pm y las 10pm, que es cuando suele haber más gente.

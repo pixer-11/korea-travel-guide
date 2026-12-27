@@ -81,10 +81,10 @@ faq:
   - q: How long should I spend at Place Royale?
     a: Allow 30–45 minutes for the square, the church exterior and the Fresque des Québécois mural. Allow longer if you go into the church or combine it with Quartier Petit Champlain.
   - q: Is Place Royale open at night?
-    a: Yes. It's a public square and it's listed as open 24 hours. The 10pm–11pm window on weekends is one of its quietest times.
+    a: Yes. It's a public square, so you can walk through at any hour. The 10pm–11pm window on weekends is one of its quietest times.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-07'
+updatedDate: '2026-12-28'
 ---
 
 ## Where Quebec Began
@@ -95,19 +95,19 @@ The square is small enough to cross in under a minute. Steep-roofed stone houses
 
 The whole of Old Québec has been a UNESCO World Heritage Site since 1985. Few corners of it look this much like 17th-century New France. Most of the buildings you see were restored or rebuilt in the second half of the 20th century, following the old foundations and the French colonial style.
 
-## A Church Named for Two Sieges
+## A Church Named for Two Victories
 
 That church is Notre-Dame-des-Victoires. Construction began in 1688, and it is often described as the oldest stone church in North America. It stands on the site of Champlain's Habitation.
 
 The name tells you about its early years. The church was first dedicated as Notre-Dame-de-la-Victoire after the city held off the English fleet under William Phips in 1690. In 1711 a second English fleet, under Admiral Walker, was wrecked in a storm on the St. Lawrence before it could attack. After that the name went plural.
 
-British bombardment in 1759 left the church a shell, and it was rebuilt afterwards. Inside, look up: a model ship hangs from the nave ceiling, a votive offering that was common in seafaring parishes. It is still a working parish church, so visiting hours depend on services. Check the parish listing before you plan around going inside.
+British bombardment in 1759 left the church a shell, and it was rebuilt afterwards. Inside, look up: a model ship hangs from the nave ceiling, a votive offering that was common in seafaring parishes. It is still a working parish church, so visiting hours depend on services. Check the parish website before you plan around going inside.
 
 ## Reading the Square
 
 Spend ten minutes looking at the details. They're most of what makes the square worth the visit.
 
-- **The Louis XIV bust.** It's a bronze copy of the king. A bust of Louis XIV was first set up here in the 1680s, and the square took the name "Place Royale" from it.
+- **The Louis XIV bust.** It's a bronze likeness of the king. A bust of Louis XIV was first set up here in the 1680s, and the square took the name "Place Royale" from it.
 - **The rooftops.** Count the firewalls between houses and the thick chimney stacks. They were a building response to the fires that repeatedly burned through the early Lower Town.
 - **The Fresque des Québécois.** It's around the corner where Rue Notre-Dame meets Côte de la Montagne. This trompe-l'œil mural covers the whole side of a building and shows figures from Quebec's history along with the city's seasons.
 - **The shopfronts.** Cafés and boutiques fill the ground floors around the edges, so you can sit and look at the square rather than just walk through it.

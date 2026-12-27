@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-stanley-park
-srcHash: 'a7d111a72fb4'
+srcHash: '5ea5c60b6516'
 title: 'Stanley Park: guía de viaje de Vancouver (4.8★)'
 description: En el extremo de la península del centro, más allá del West End, se encuentra Stanley Park, el mayor parque urbano de Vancouver, rodeado por completo por un paseo marítimo de unos 9 km. Con una valoración de 4.8★ (49,000 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
 quickAnswer: En el extremo de la península del centro, más allá del West End, se encuentra Stanley Park, el mayor parque urbano de Vancouver, rodeado por completo por un paseo marítimo de unos 9 km. Si quiere tener el camino casi para usted solo, vaya entre semana de 7am a 10am o el fin de semana de 7am a 9am. Conviene evitar las tardes del fin de semana, de 11am a 8pm.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega a Stanley Park sin coche?
     a: Desde el centro se llega caminando en 15–20 minutos por Georgia Street o Denman Street. También puede tomar el autobús 19 de TransLink hasta Stanley Park Loop. Los establecimientos de alquiler de bicicletas se concentran en Denman Street, cerca de la entrada.
   - q: ¿Cuál es el horario del parque?
-    a: Figura como abierto de 6am a 10pm. Las atracciones del interior, como el Acuario de Vancouver (Vancouver Aquarium), tienen su propio horario de temporada, así que le recomendamos consultar sus webs oficiales antes de ir.
+    a: Abre de 6am a 10pm. Las atracciones del interior, como el Acuario de Vancouver (Vancouver Aquarium), tienen su propio horario de temporada, así que le recomendamos consultar sus webs oficiales antes de ir.
 ---
 
 ## Un bosque donde termina el centro
@@ -26,7 +26,7 @@ Desde la ciudad se entra bordeando Lost Lagoon, una laguna poco profunda junto a
 
 ## La vuelta por el paseo marítimo
 
-La mayoría de los visitantes viene por el paseo marítimo (seawall), un circuito llano y asfaltado de unos 9 km con carriles separados para peatones y para ruedas. Si se sale de Coal Harbour en el sentido de las agujas del reloj, el recorrido pasa por los siguientes puntos:
+La mayoría de los visitantes viene por el paseo marítimo (seawall), un circuito llano y asfaltado de unos 9 km con carriles separados para peatones y para ruedas. Si se sale de Coal Harbour en sentido contrario a las agujas del reloj, el recorrido pasa por los siguientes puntos:
 
 - **Los tótems de Brockton Point**, la parada más fotografiada del parque
 - **El Nine O'Clock Gun**, un cañón que todavía se dispara cada tarde a las 9pm

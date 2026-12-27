@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-the-bealey
-srcHash: '0ee449bc96e1'
+srcHash: '9c8da26da800'
 title: 'The Bealey: guía de viaje de Christchurch (4.1★)'
 description: En el 263 de Bealey Avenue, al norte del centro de Christchurch, The Bealey es un bar restaurante informal donde se sirven pasta, filetes y platos neozelandeses mientras el deporte suena en las pantallas. Tiene 4.1★ con 1,558 reseñas; aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el 263 de Bealey Avenue, justo en el límite norte del centro de Christchurch (Central City), se encuentra The Bealey, un bar restaurante informal con pasta, filetes y platos neozelandeses en la carta y deporte en las pantallas. Abre todos los días de 7am–11pm. Los días laborables, la franja más tranquila suele ser de 7am–12pm. Los fines de semana conviene no llegar entre las 3pm y las 10pm, que es cuando más gente suele haber.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida sirve The Bealey?
     a: Es un bar restaurante informal que ofrece pasta, filetes y platos neozelandeses, con deporte en la televisión. Sus precios son moderados.
   - q: ¿Cuál es el horario?
-    a: Según la información publicada, abre todos los días de 7am–11pm. Como el horario puede variar, compruebe los datos actualizados antes de ir. Si piensa cenar tarde, pregunte hasta qué hora funciona la cocina.
+    a: Abre todos los días de 7am a 11pm. Como el horario puede variar, consulte su web antes de ir. Si piensa cenar tarde, pregunte hasta qué hora funciona la cocina.
   - q: ¿Hay que dejar propina en The Bealey?
     a: En Nueva Zelanda no se espera propina, aunque se agradece dejar algo si el servicio ha sido bueno. Lo habitual es pagar con tarjeta o sin contacto. Si se aplica algún recargo por tarjeta de crédito o por día festivo, suele indicarse en la carta o en la caja.
 ---
@@ -38,7 +38,7 @@ En las televisiones se emite deporte, de modo que los días de partido los comen
 
 ## Cómo elegir la hora
 
-El horario es amplio. Según la información publicada, abre los siete días de la semana de 7am–11pm, lo que lo convierte en una buena opción temprana en un día de viaje. Como el horario puede cambiar, compruebe los datos actualizados antes de ir. Si llega tarde, conviene preguntar también hasta qué hora sirve la cocina, ya que puede cerrar antes que el bar.
+El horario es amplio. Abre los siete días de la semana de 7am a 11pm, así que es una buena opción para comer temprano en un día de viaje. Como el horario puede cambiar, consulte su web antes de ir. Si llega tarde, conviene preguntar también hasta qué hora sirve la cocina, ya que puede cerrar antes que el bar.
 
 Entre semana, los momentos más tranquilos suelen ser de 7am–12pm y, de nuevo, de 10pm–11pm. Los fines de semana esas franjas se acortan: de 7am–10am y, después, de 10pm–11pm.
 
@@ -66,4 +66,4 @@ La ubicación se presta a pasar el día entero por la zona. En el extremo oeste 
 
 Empiece temprano. Por la mañana, pasee por Hagley Park y el Jardín Botánico; después, coma en The Bealey aprovechando la calma de los días laborables antes de las 12pm. Encontrará mesa y podrá comer sin prisas antes de regresar a la ciudad.
 
-También puede dejarlo para el final de la jornada. Tras un fin de semana de visitas, llegue pasadas las 10pm, cuando ya ha pasado la hora de más afluencia y el local está más tranquilo, aunque antes compruebe que la cocina sigue abierta. En cualquier caso, reserve alrededor de una hora para comer, o más si hay un partido que quiera ver hasta el final.
+También puede dejarlo para el final de la jornada. Tras un fin de semana de visitas, llegue hacia las 10pm, cuando ya ha pasado la hora de más afluencia y el local está más tranquilo, aunque antes compruebe que la cocina sigue abierta. En cualquier caso, reserve alrededor de una hora para comer, o más si hay un partido que quiera ver hasta el final.

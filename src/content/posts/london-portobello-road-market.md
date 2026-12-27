@@ -25,22 +25,21 @@ gallery:
 place:
   id: ChIJG1YB2m4RdkgRsetv9D40NGY
   name: Portobello Road Market
-  address: 'London W11 1LJ, UK'
+  address: London W11 1LJ, UK
   rating: 4.5
   userRatingsTotal: 29338
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=7364568735651195825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=7364568735651195825&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.5170002
   lng: -0.205847
   openingHours:
-    - 'Monday: 8:00 AM – 7:00 PM'
-    - 'Tuesday: 8:00 AM – 7:00 PM'
-    - 'Wednesday: 8:00 AM – 7:00 PM'
-    - 'Thursday: 8:00 AM – 7:00 PM'
-    - 'Friday: 8:00 AM – 7:00 PM'
-    - 'Saturday: 8:00 AM – 7:00 PM'
-    - 'Sunday: 8:00 AM – 7:00 PM'
+    - 'Monday: 8:00 AM – 7:00 PM'
+    - 'Tuesday: 8:00 AM – 7:00 PM'
+    - 'Wednesday: 8:00 AM – 7:00 PM'
+    - 'Thursday: 8:00 AM – 7:00 PM'
+    - 'Friday: 8:00 AM – 7:00 PM'
+    - 'Saturday: 8:00 AM – 7:00 PM'
+    - 'Sunday: Closed'
   busyness:
     updated: 2026-10-08T00:00:00.000Z
     weekdayQuiet:
@@ -59,44 +58,25 @@ place:
       - 16
       - 17
     venueId: ven_59474e303444397674657352676b6452346d32425931474a496843
+  hoursSource: https://www.visitportobello.com/visit/opening-times
 tags:
   - london
   - local market
-quickAnswer: >-
-  Portobello Road Market runs north through Notting Hill, London W11. Start at
-  the Notting Hill Gate end, among the antiques stalls, and walk up to the
-  Westway and Golborne Road. The quietest window is 8am to 10am on any day;
-  avoid weekends between 10am and 6pm, when the antiques stretch is shoulder to
-  shoulder.
+quickAnswer: Portobello Road Market runs north through Notting Hill, London W11. Start at the Notting Hill Gate end, among the antiques stalls, and walk up to the Westway and Golborne Road. The market runs Monday to Saturday, 8am to 7pm, and is closed on Sundays. The quietest window is 8am to 10am; avoid Saturdays between 10am and 6pm, when the antiques stretch is shoulder to shoulder.
 faq:
   - q: When is the quietest time to visit Portobello Road Market?
-    a: >-
-      Between 8am and 10am, on both weekdays and weekends. Avoid weekends from
-      10am to 6pm, which is the busiest stretch.
+    a: Between 8am and 10am, on weekdays and on Saturdays. Avoid Saturdays from 10am to 6pm, which is the busiest stretch. The street market is closed on Sundays.
   - q: Which Tube station is best for Portobello Road Market?
-    a: >-
-      Notting Hill Gate (Central, Circle and District lines) puts you at the
-      antiques end. Ladbroke Grove (Hammersmith & City and Circle lines) is
-      closer to the food stalls, the Westway and Golborne Road. Arrive at one
-      and leave from the other.
+    a: Notting Hill Gate (Central, Circle and District lines) puts you at the antiques end. Ladbroke Grove (Hammersmith & City and Circle lines) is closer to the food stalls, the Westway and Golborne Road. Arrive at one and leave from the other.
   - q: What day is best for antiques?
-    a: >-
-      Saturday, when the antiques dealers fill the southern end between Chepstow
-      Villas and Elgin Crescent. The street is listed as open daily from 8am to
-      7pm, but far fewer stalls trade on weekdays.
+    a: Saturday, when the antiques dealers fill the southern end between Chepstow Villas and Elgin Crescent. Market hours are 8am to 7pm, Monday to Saturday. Friday and Saturday are the full market, and far fewer stalls trade from Monday to Thursday.
   - q: How long should I spend at Portobello Road Market?
-    a: >-
-      Plan two to three hours to walk from Notting Hill Gate to Golborne Road at
-      a browsing pace. Allow more if you want to dig through the antiques
-      arcades or stop for lunch.
+    a: Plan two to three hours to walk from Notting Hill Gate to Golborne Road at a browsing pace. Allow more if you want to dig through the antiques arcades or stop for lunch.
   - q: What's nearby?
-    a: >-
-      The Notting Hill Bookshop on Blenheim Crescent and the Electric Cinema are
-      both just off the market or on it. Holland Park and Kensington Gardens are
-      both a short walk south of Notting Hill Gate.
+    a: The Notting Hill Bookshop on Blenheim Crescent and the Electric Cinema are both just off the market or on it. Holland Park and Kensington Gardens are both a short walk south of Notting Hill Gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2026-12-28'
 ---
 
 ## A Street That Changes as You Walk
@@ -124,13 +104,13 @@ The market has a rough geography. Use it to decide where to spend your time.
 - **Under the Westway:** vintage clothing, records and flea-market odds and ends in the shade of the A40 flyover.
 - **Golborne Road:** the market's north end, where the area's Portuguese and Moroccan communities show in the cafés and stalls, with Trellick Tower looming above.
 
-## Beating the Weekend Crush
+## Beating the Saturday Crush
 
-This is one of London's best-known markets, and on Saturdays it feels like it. The quietest window is 8am to 10am, on weekdays and at weekends alike. Arrive then and you can actually stop at a stall without being nudged along.
+This is one of London's best-known markets, and on Saturdays it feels like it. The quietest window is 8am to 10am, on weekdays and on Saturdays alike. Arrive then and you can actually stop at a stall without being nudged along.
 
-Try not to turn up on a weekend between 10am and 6pm. That's when the antiques stretch slows to a shuffle and photos of the coloured houses come with strangers in them. If Saturday is your only day, take the Tube to Notting Hill Gate for 8am.
+Try not to turn up on a Saturday between 10am and 6pm. That's when the antiques stretch slows to a shuffle and photos of the coloured houses come with strangers in them. If Saturday is your only day, take the Tube to Notting Hill Gate for 8am.
 
-The street is listed as open 8am to 7pm every day. How many stalls trade varies a lot by day, though. Saturday is the big antiques day, and weekdays are mostly the general market and the shops. Check the official market website before you go if a particular section matters to you.
+Market hours are 8am to 7pm, Monday to Saturday. How many stalls trade varies a lot by day, though. Friday and Saturday are the full market, with Saturday the big antiques day. Monday to Thursday is mostly fruit and veg, household goods and the shops. On Sundays the street market is closed, apart from the Christmas markets in December, and it usually closes on bank holiday Mondays too. Portobello Green, under the Westway, does open on Sundays, from 10am to 6pm. Check the official market website before you go if a particular section matters to you.
 
 ## Haggling, Paying and Other Street Manners
 

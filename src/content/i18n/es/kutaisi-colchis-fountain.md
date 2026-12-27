@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kutaisi-colchis-fountain
-srcHash: '7f5d10a59378'
+srcHash: '1733604635bf'
 title: 'Fuente de la Cólquida: guía de viaje de Kutaisi (4.7★)'
 description: 'En pleno centro de Kutaisi (Georgia), la Fuente de la Cólquida preside la plaza de David el Constructor. Valoración de 4.7★ con 4,326 reseñas: opiniones de visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Kutaisi (Georgia), la Fuente de la Cólquida preside la plaza de David el Constructor. Sus figuras doradas reproducen antiguos objetos colquídeos, en su mayoría hallados en el yacimiento arqueológico de Vani. Como la plaza está abierta a todas horas, puede acercarse gratis cuando quiera y completar la visita con el Puente Blanco y el Bazar Verde, ambos a pocos minutos a pie.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente la Fuente de la Cólquida en Kutaisi?
     a: Ocupa el centro de la plaza de David el Constructor (Davit Aghmashenebeli Square), frente al Teatro Dramático Meskhishvili. A pocos minutos a pie quedan el Puente Blanco y el Bazar Verde.
   - q: ¿Se puede visitar la Fuente de la Cólquida de noche?
-    a: Sí. La plaza es un espacio público y figura como abierta las 24 horas, así que puede ir a cualquier hora. Eso sí, es posible que el agua esté cortada en los meses fríos o durante los trabajos de mantenimiento.
+    a: Sí. La plaza es un espacio público, así que puede ir a cualquier hora. Eso sí, es posible que el agua esté cortada en los meses fríos o durante los trabajos de mantenimiento.
   - q: ¿Qué representan las estatuas doradas?
     a: Son copias ampliadas de antiguos objetos colquídeos, procedentes sobre todo del yacimiento arqueológico de Vani. Evocan la tradición orfebre de la región y el mito del vellocino de oro.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -54,4 +54,4 @@ En georgiano se llama Kolkhetis Shadrevani (კოლხეთის შად�
 - **Las aplicaciones de transporte funcionan.** Bolt opera en Kutaisi y le ahorra regatear el precio del taxi.
 - **Pague el café con tarjeta.** Los cafés de la plaza suelen aceptarla. Guarde algunos laris en efectivo para los puestos del Bazar Verde.
 
-Aunque la plaza figura como abierta las 24 horas, el agua puede estar cortada por mantenimiento o en los meses fríos. Si su intención es ver los surtidores en marcha, consulte la información local antes de ir. Por ser una de las paradas más conocidas de la ciudad, por aquí pasan grupos organizados. A primera hora de la mañana resulta más fácil fotografiar el oro sin nadie delante.
+Puede ver la escultura a cualquier hora, pero el agua puede estar cortada por mantenimiento o en los meses fríos. Si su intención es ver los surtidores en marcha, consulte la información local antes de ir. Por ser una de las paradas más conocidas de la ciudad, por aquí pasan grupos organizados. A primera hora de la mañana resulta más fácil fotografiar el oro sin nadie delante.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lombok-mount-rinjani-national-park
-srcHash: '1dfed633c453'
+srcHash: 'e2c75050741b'
 title: 'Parque Nacional Monte Rinjani: Guía de Viaje de Lombok (4,7★)'
 description: 'El Parque Nacional Monte Rinjani, en Senaru, al norte de Lombok, alberga el segundo volcán más alto de Indonesia y es el gran destino de trekking de varios días en la isla; conviene recorrerlo entre abril y diciembre, cuando los senderos están secos y transitables. 4,7★ (1.834 reseñas): esto es lo que dicen los visitantes, además de horarios y consejos.'
-quickAnswer: El Parque Nacional Monte Rinjani, en Senaru, al norte de Lombok, alberga el segundo volcán más alto de Indonesia y es el gran destino de trekking de varios días en la isla; conviene recorrerlo entre abril y diciembre, cuando los senderos están secos y transitables. Las puertas de registro abren de 7:00 a 19:00 todos los días (hasta las 19:30 los lunes), aunque el ascenso final a la cumbre arranca mucho antes del amanecer, sin importar el horario del parque. Conviene reservar entre dos y cuatro días y contratar un guía autorizado, ya que no se permite el trekking en solitario.
+quickAnswer: El Parque Nacional Monte Rinjani, en Senaru, al norte de Lombok, alberga el segundo volcán más alto de Indonesia y es el gran destino de trekking de varios días en la isla; conviene recorrerlo entre abril y diciembre, cuando los senderos están secos y transitables. Los excursionistas se registran en la puerta de entrada entre las 7:00 y las 15:00, y el ascenso final a la cumbre arranca desde el campamento mucho antes del amanecer. Conviene reservar entre dos y cuatro días y contratar un guía autorizado, ya que no se permite el trekking en solitario.
 faq:
   - q: ¿Cuánto dura el trekking al Monte Rinjani?
     a: La caminata hasta el mirador del cráter en Senaru suele hacerse en 2 días y 1 noche. Para llegar a la cumbre y al lago Segara Anak, generalmente se necesitan de 3 a 4 días, con 2 o 3 noches.
@@ -28,7 +28,7 @@ La caminata hasta el mirador del cráter de Senaru es un trayecto de dos días p
 
 ## Cuándo están realmente abiertas las puertas
 
-El trekking permanece oficialmente cerrado, aproximadamente, de enero a marzo, la temporada de lluvias en Lombok, cuando los senderos se convierten en barro y el riesgo de deslizamientos obliga a cerrar las rutas. La ventana seca, de abril a diciembre, es cuando se realizan prácticamente todas las excursiones guiadas. El horario de entrada al parque figura de 7:00 a 19:00 todos los días (hasta las 19:30 los lunes), pero eso rige el registro y el acceso durante el día, no el intento de cumbre en sí, que sale del campamento mucho antes del amanecer, en plena noche, para alcanzar la cima a tiempo para ver salir el sol.
+El trekking permanece oficialmente cerrado, aproximadamente, de enero a marzo, la temporada de lluvias en Lombok, cuando los senderos se convierten en barro y el riesgo de deslizamientos obliga a cerrar las rutas. La ventana seca, de abril a diciembre, es cuando se realizan prácticamente todas las excursiones guiadas. Los excursionistas se registran en la puerta de entrada entre las 7:00 y las 15:00, así que no llegue al inicio del sendero a última hora de la tarde. Para el ascenso final a la cumbre se sale del campamento mucho antes del amanecer, en plena noche, para alcanzar la cima a tiempo para ver salir el sol.
 
 Los meses de mayor afluencia son julio y agosto, además de los días cercanos a los feriados nacionales de Indonesia; conviene reservar guías y porteadores con unas semanas de antelación si se apunta a esas fechas.
 

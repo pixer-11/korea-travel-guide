@@ -20,33 +20,31 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Crystal_Cascades,_Cairns_Water_Supply_Inlet_QUT-7272-1.jpg"
 place:
-  id: "ChIJP1rNcDBjeGkRhYfdTPuj2m0"
-  name: "Crystal Cascades"
-  address: "Redlynch Intake Rd, Redlynch QLD 4870, Australia"
+  id: ChIJP1rNcDBjeGkRhYfdTPuj2m0
+  name: Crystal Cascades
+  address: Redlynch Intake Rd, Redlynch QLD 4870, Australia
   rating: 4.7
   userRatingsTotal: 1948
-  googleMapsUrl: "https://maps.google.com/?cid=7915819594778773381&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=7915819594778773381&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -16.9619569
   lng: 145.6797182
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-09-28
+    updated: 2026-09-28T00:00:00.000Z
     weekdayBusy:
       - 12
       - 13
       - 14
       - 15
-    weekendQuiet:
-      - 20
-      - 21
+    weekendQuiet: []
     weekendBusy:
       - 9
       - 10
@@ -57,24 +55,25 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_306d326a75505464665968526b47656a4244634e7231504a496843"
+    venueId: ven_306d326a75505464665968526b47656a4244634e7231504a496843
 tags:
   - "cairns"
   - "hidden gem"
-quickAnswer: "Crystal Cascades is a chain of small rainforest waterfalls and freshwater swimming holes on Freshwater Creek in Redlynch, about 20 minutes' drive from central Cairns, reached by a short paved walk from the car park at the end of Redlynch Intake Road. On weekends it is busiest from 9am to 6pm. The only quiet weekend window in the data is 8pm to 10pm, after dark, so for a swim go on a weekday or arrive before the weekend daytime peak."
+quickAnswer: Crystal Cascades is a chain of small rainforest waterfalls and freshwater swimming holes on Freshwater Creek in Redlynch, about 20 minutes' drive from central Cairns, reached by a short paved walk from the car park at the end of Redlynch Intake Road. On weekends it is busiest from 9am to 6pm. For a swim, go on a weekday or arrive before the weekend peak starts.
 faq:
-  - q: "When is the quietest time to visit Crystal Cascades?"
-    a: "On weekends it's calmest from 8pm to 10pm, but that's after dark and not suitable for swimming. Avoid weekends between 9am and 6pm, when it's busiest. For a daytime swim, a weekday is the better bet."
-  - q: "How do I get to Crystal Cascades from Cairns?"
-    a: "Drive about 20 minutes (roughly 14 km) west through Redlynch to the car park at the end of Redlynch Intake Road. No public transport goes to the car park, so drive or take a taxi."
-  - q: "How long is the walk to the pools?"
-    a: "The paved path runs a little over a kilometre along Freshwater Creek to the top pool and is mostly flat. Allow two to three hours for the walk, a swim and a picnic."
-  - q: "Is it safe to swim at Crystal Cascades?"
-    a: "Yes, in the permitted areas, if you're careful. Don't jump or dive, stay out of signposted sections, wear grippy shoes, and keep out of the water after heavy rain because the creek floods quickly in the wet season."
-  - q: "Is Crystal Cascades open every day?"
-    a: "Yes, it's listed as open 24 hours, seven days a week. Check the Cairns Regional Council website for closures after heavy rain."
+  - q: When is the quietest time to visit Crystal Cascades?
+    a: A weekday is the better bet for a swim. Weekends are busiest between 9am and 6pm, so arrive before 9am if you can only come then.
+  - q: How do I get to Crystal Cascades from Cairns?
+    a: Drive about 20 minutes (roughly 14 km) west through Redlynch to the car park at the end of Redlynch Intake Road. No public transport goes to the car park, so drive or take a taxi.
+  - q: How long is the walk to the pools?
+    a: The paved path runs a little over a kilometre along Freshwater Creek to the top pool and is mostly flat. Allow two to three hours for the walk, a swim and a picnic.
+  - q: Is it safe to swim at Crystal Cascades?
+    a: Yes, in the permitted areas, if you're careful. Don't jump or dive, stay out of signposted sections, wear grippy shoes, and keep out of the water after heavy rain because the creek floods quickly in the wet season.
+  - q: Is Crystal Cascades open every day?
+    a: Yes, but come in daylight. Check the Cairns Regional Council website for closures after heavy rain.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 ## Granite, green water and a paved path
 
@@ -109,7 +108,7 @@ The dry months, around May to October, bring lower, clearer water and cooler air
 
 It's a well-known local swimming spot, and weekends show it. Try to arrive before 9am on a Saturday or Sunday. The car park fills and the pools near the start of the path get crowded.
 
-The only quiet weekend window is 8pm to 10pm. That's after dark in a rainforest gorge, so it suits a short torchlit walk, not a swim. For swimming, a weekday is the better choice, or arrive early before the weekend rush.
+For swimming, a weekday is the better choice. Skip the evenings, because a rainforest gorge is no place to swim after dark.
 
 How Cairns uses the place:
 

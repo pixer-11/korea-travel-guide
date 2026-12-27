@@ -48,32 +48,18 @@ quickAnswer: >-
   the park's mountain fog and rain build up by mid-afternoon.
 faq:
   - q: How do I get to Popokvil Waterfall?
-    a: >-
-      Take the Bokor plateau road that climbs from Kampot. There's no public
-      bus; rent a motorbike or arrange a tuk-tuk/car from Kampot.
+    a: Take the Bokor plateau road that climbs from Kampot. There's no public bus; rent a motorbike or arrange a tuk-tuk/car from Kampot.
   - q: When is the best time to see the waterfall flowing?
-    a: >-
-      Aim for the wet season, roughly May to October, when both tiers run full.
-      In the dry season (November–April) the water can slow to a trickle or dry
-      up entirely.
+    a: Aim for the wet season, roughly May to October, when both tiers run full. In the dry season (November–April) the water can slow to a trickle or dry up entirely.
   - q: How long should I spend at Popokvil?
-    a: >-
-      An hour or two covers the walking trail and both tiers. Most visitors fold
-      it into a half-day loop with Bokor Hill Station and the nearby hilltop
-      church.
+    a: An hour or two covers the walking trail and both tiers. Most visitors fold it into a half-day loop with Bokor Hill Station and the nearby hilltop church.
   - q: Is the park open all day?
-    a: >-
-      Bokor National Park is listed as open 24 hours, but there's no lighting or
-      services after dark and the mountain road is best driven in daylight,
-      ideally before afternoon cloud and rain move in.
+    a: The park has no closing time, but there's no lighting or services after dark and the mountain road is best driven in daylight, ideally before afternoon cloud and rain move in.
   - q: What else is nearby?
-    a: >-
-      The abandoned Bokor Hill Station, an old Catholic church, and Wat Sampov
-      Pram are all on the same access road inside the park, making an easy
-      combined day trip from Kep or Kampot.
+    a: The abandoned Bokor Hill Station, an old Catholic church, and Wat Sampov Pram are all on the same access road inside the park, making an easy combined day trip from Kep or Kampot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 ---
 
 ## Getting to Bokor National Park
@@ -82,7 +68,7 @@ Popokvil Waterfall is up on the Bokor plateau, reached by a paved road that clim
 
 The address (M352+GG2, Phumi Pôpôk Vil) sits deep inside Bokor National Park, alongside the park's other big draws: the abandoned Bokor Hill Station, the old Catholic church, and Wat Sampov Pram. Most visitors combine all four in one loop, since they're on the same access road.
 
-There's no public bus up the mountain. Renting a motorbike from Kampot or booking a tour tuk-tuk are the two realistic options.
+There's no public bus up the mountain. Rent a motorbike or arrange a tuk-tuk or car from Kampot.
 
 ## What you'll find at the falls
 
@@ -99,11 +85,11 @@ If you're planning around the waterfall specifically, check which season you're 
 
 ## Timing your visit
 
-The park itself never closes, it's listed as open 24 hours every day, but that's a technicality: there's no lighting or facilities overnight, and the road is a mountain route best driven in daylight.
+The park itself never closes, but that's a technicality. There's no lighting or facilities overnight, and the road is a mountain route best driven in daylight.
 
 Bokor's elevation means weather turns fast. Mornings tend to be clearer; by early-to-mid afternoon, cloud and rain roll in and can cut visibility to almost nothing on the plateau.
 
-Rated 4 stars across just over a thousand reviews, it's well-regarded but still described as under-the-radar rather than a headline stop, most Kampot-area itineraries treat it as a bonus stop after the hill station rather than the main event.
+Rated 4 stars across just over a thousand reviews, it's well regarded but still described as under the radar. Most Kampot-area itineraries treat it as a bonus stop after the hill station rather than the main event.
 
 ## Making the most of a Bokor day trip
 

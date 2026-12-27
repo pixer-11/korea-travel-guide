@@ -73,9 +73,10 @@ faq:
   - q: How do I get to Stanley Park without a car?
     a: Walk 15–20 minutes from downtown along Georgia or Denman Street, or take TransLink bus 19 to Stanley Park Loop. Bike rentals cluster on Denman Street near the entrance.
   - q: What are the park's opening hours?
-    a: It's listed as open 6am–10pm. Attractions inside, like the Vancouver Aquarium, set their own seasonal hours, so check their official sites before going.
+    a: It's open 6am–10pm. Attractions inside, like the Vancouver Aquarium, set their own seasonal hours, so check their official sites before going.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A forest at the end of downtown
@@ -86,7 +87,7 @@ The way in from the city is past Lost Lagoon. It is a shallow body of water by t
 
 ## Around the seawall
 
-The seawall is the reason most people come. It is a paved, flat loop of roughly 9 km, with separate lanes for walkers and wheels. Going clockwise from Coal Harbour, you pass:
+The seawall is the reason most people come. It is a paved, flat loop of roughly 9 km, with separate lanes for walkers and wheels. Going counter-clockwise from Coal Harbour, you pass:
 
 - **Brockton Point totem poles**, the most photographed stop in the park
 - **The Nine O'Clock Gun**, a cannon that still fires every evening at 9pm

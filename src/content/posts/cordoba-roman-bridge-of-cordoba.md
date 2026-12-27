@@ -63,7 +63,7 @@ place:
 tags:
   - "cordoba"
   - "night view"
-quickAnswer: The Roman Bridge of Córdoba crosses the Guadalquivir between the Mezquita-Catedral and the Torre de la Calahorra in central Córdoba, and the best time to walk it is 7am–9am, its quietest window on both weekdays and weekends. It is pedestrian-only and listed as open 24 hours. Avoid weekends from 12pm to 10pm, when it is usually at its busiest.
+quickAnswer: The Roman Bridge of Córdoba crosses the Guadalquivir between the Mezquita-Catedral and the Torre de la Calahorra in central Córdoba, and the best time to walk it is 7am–9am, its quietest window on both weekdays and weekends. It's pedestrian-only, and you can cross it at any hour. Avoid weekends from 12pm to 10pm, when it is usually at its busiest.
 faq:
   - q: When is the quietest time to visit the Roman Bridge of Córdoba?
     a: 7am–9am, both on weekdays and at weekends. Avoid weekends from 12pm to 10pm, when it is usually at its busiest.

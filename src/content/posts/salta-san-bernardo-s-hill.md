@@ -44,7 +44,7 @@ place:
 tags:
   - salta
   - top attraction
-quickAnswer: 'San Bernardo''s Hill (Cerro San Bernardo) rises straight out of eastern Salta, and you can reach the summit viewpoint by cable car from Parque San Martín or by a long stone stairway that starts behind the Güemes Monument. Plan on 2–3 hours: ride up, spend an hour at the top, walk down. The site lists 9:00 AM – 7:00 PM daily, but check the cable car''s own hours before you go because they can change through the year.'
+quickAnswer: 'San Bernardo''s Hill (Cerro San Bernardo) rises straight out of eastern Salta, and you can reach the summit viewpoint by cable car from Parque San Martín or by a long stone stairway that starts behind the Güemes Monument. Plan on 2–3 hours: ride up, spend an hour at the top, walk down. The cable car runs 9am to 7pm daily, but check before you go because the hours can change through the year.'
 faq:
   - q: How do I get to the top of San Bernardo's Hill?
     a: Take the cable car from Parque San Martín on Avenida Hipólito Yrigoyen, or climb the stairway that starts behind the Güemes Monument at the top of Paseo Güemes. A paved road also lets taxis drive to the summit.
@@ -53,12 +53,12 @@ faq:
   - q: How much time should I set aside for the visit?
     a: 'Allow 2–3 hours: the ride or climb up, an hour at the summit lookouts, gardens and café, and the walk down.'
   - q: What are the opening hours?
-    a: It is listed as 9:00 AM – 7:00 PM daily. Cable car and summit hours can change with the season, so confirm on the official site or at the base station before you go.
+    a: The cable car runs from 9am to 7pm daily, and the staircase behind the Güemes monument is open from 7am to 8pm. Hours can change with the season, so confirm on the official site or at the base station before you go.
   - q: What else is nearby?
     a: Parque San Martín sits at the cable car base. Plaza 9 de Julio, the cathedral and the Museo de Arqueología de Alta Montaña are about a 20-minute walk west along Paseo Güemes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## A green wall at the end of the street
@@ -67,9 +67,9 @@ From almost anywhere in central Salta, you look east and the street ends in a hi
 
 The summit sits roughly 300 metres above the city. That is enough height to flatten Salta into a map of terracotta roofs, church domes and the green square of Plaza 9 de Julio. Behind it, the Lerma Valley spreads west toward the first folds of the Andes.
 
-## Two ways up, one better way down
+## Three ways up, one better way down
 
-You have a choice, and most visitors use both.
+Most visitors use both the cable car and the stairway.
 
 - **The cable car (teleférico):** the base station is at Parque San Martín, on Avenida Hipólito Yrigoyen, a 15-minute walk from Plaza 9 de Julio. Cabins climb the slope in under ten minutes, and the ride itself gives you the city unfolding below your feet.
 - **The stairway:** it starts at the top of Paseo Güemes, behind the Monumento a Güemes. It is a stepped stone path of more than a thousand steps, lined with Stations of the Cross. Expect 45 minutes to an hour of steady climbing.
@@ -93,7 +93,7 @@ Give the summit at least an hour. Walk the full rim of the lookouts, because the
 
 ## Timing the hill and the light
 
-The hill is open 9:00 AM – 7:00 PM every day. Hours for the cable car and the summit can shift with the season, so confirm on the official tourism site or at the base station before you plan around a specific time.
+The cable car runs from 9am to 7pm every day, and the staircase behind the Güemes monument is open from 7am to 8pm. Both can shift with the season, so confirm on the official tourism site or at the base station before you plan around a specific time.
 
 This is one of the most visited spots in Salta, and it fills predictably. Arriving close to opening usually beats the tour groups that come through after breakfast. Late afternoon brings warmer light on the rooftops, though you should leave enough margin for the walk down before the gates close.
 

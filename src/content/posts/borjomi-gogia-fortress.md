@@ -65,7 +65,7 @@ The view is the other half of the reward. From the hill you look down on Borjomi
 
 ## The climb from Saakadze Street
 
-The fortress is listed at R9RG+HH7 on Giorgi Saakadze St. That plus code is the most reliable thing to navigate by, so paste it into Google Maps or a similar app before you leave your guesthouse. Street names in Borjomi can be hard to spot on the ground, and signage for the fortress is limited.
+The fortress is at plus code R9RG+HH7, on Giorgi Saakadze St. That plus code is the most reliable thing to navigate by, so paste it into Google Maps or a similar app before you leave your guesthouse. Street names in Borjomi can be hard to spot on the ground, and signage for the fortress is limited.
 
 Plan for an uphill walk on uneven ground, not a paved promenade. Things that make it easier:
 

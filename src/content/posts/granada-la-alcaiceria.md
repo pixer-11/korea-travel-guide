@@ -54,33 +54,18 @@ quickAnswer: >-
   minutes' walk.
 faq:
   - q: Where exactly is La Alcaicería in Granada?
-    a: >-
-      It's in the Centro district, entered from Calle Reyes Católicos 12. The
-      lanes run between the Cathedral and Capilla Real on one side and Calle
-      Zacatín on the other, a minute from Plaza Bib-Rambla.
+    a: It's in the Centro district, entered from Calle Reyes Católicos 12. The lanes run between the Cathedral and Capilla Real on one side and Calle Zacatín on the other, a minute from Plaza Bib-Rambla.
   - q: Is La Alcaicería open at night?
-    a: >-
-      Yes. The lanes are public streets and listed as open 24 hours, so you can
-      walk through at any time. The individual shops keep their own hours, so
-      come during the day if you want to buy.
+    a: Yes. The lanes are public streets, so you can walk through at any time. The individual shops keep their own hours, so come during the day if you want to buy.
   - q: How long should I spend there?
-    a: >-
-      About 20–40 minutes covers the lanes at a browsing pace. Add the Capilla
-      Real, the Madraza and the Corral del Carbón next door and you have a
-      two-hour walk through the centre.
+    a: About 20–40 minutes covers the lanes at a browsing pace. Add the Capilla Real, the Madraza and the Corral del Carbón next door and you have a two-hour walk through the centre.
   - q: Can I bargain in the shops?
-    a: >-
-      Prices are usually marked. A polite, modest offer can work on larger items
-      or when you buy several pieces, but haggling is lighter here than in North
-      African souks.
+    a: Prices are usually marked. A polite, modest offer can work on larger items or when you buy several pieces, but haggling is lighter here than in North African souks.
   - q: What is worth buying there?
-    a: >-
-      Look for taracea (inlaid wood boxes and boards), Granada-style ceramics,
-      and brass-and-glass lanterns. Much of the stock is imported, so ask where
-      a piece was made if you want something truly local.
+    a: Look for taracea (inlaid wood boxes and boards), Granada-style ceramics, and brass-and-glass lanterns. Much of the stock is imported, so ask where a piece was made if you want something truly local.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-04'
+updatedDate: '2026-12-27'
 ---
 
 ## A bazaar folded into three lanes

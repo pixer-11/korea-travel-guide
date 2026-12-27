@@ -73,7 +73,7 @@ faq:
       go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-01'
+updatedDate: '2026-12-28'
 ---
 
 ## Shophouses from the tin boom
@@ -112,4 +112,4 @@ Sunday evening changes Thalang Road. The Lard Yai walking street closes it to tr
 
 This is a well-known stop, not a secret, and tour groups pass through at midday. Behave as you would in a neighbourhood people actually live in. Many shophouses are still homes, so don't step into doorways for photos. Remove your shoes at shrine thresholds where you see others doing it. Small street vendors take cash, and QR payment is common. Tipping at noodle stalls isn't expected.
 
-A note on the listing itself: the map pin shared by this name also carries a hotel description. This guide covers the district. If you're booking a room, confirm the property directly.
+Several places to stay use the name of the old town. This guide covers the district, so if you're booking a room, check the property's own address first.

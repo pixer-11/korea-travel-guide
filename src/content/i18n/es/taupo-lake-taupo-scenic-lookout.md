@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-lake-taupo-scenic-lookout
-srcHash: '49f290eb5edf'
+srcHash: 'cf227665b73e'
 title: 'Lake Taupo Scenic Lookout: guía de viaje (4.5★)'
 description: El mirador Lake Taupo Scenic Lookout se encuentra en Wharewaka, en el extremo sur de Taupō, y ofrece vistas sobre el mayor lago de Nueva Zelanda, con los volcanes del Parque Nacional de Tongariro al fondo. Tiene una valoración de 4.5★ (290 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En Wharewaka, en el extremo sur de Taupō, el mirador Lake Taupo Scenic Lookout se asoma al mayor lago de Nueva Zelanda, con los volcanes del Parque Nacional de Tongariro al fondo. Está abierto las 24 horas. Entre semana suele haber menos gente de 10am a 11am, y los fines de semana, de 7am a 9am o de 8pm a 11pm. La visita dura entre 15 y 30 minutos, aunque puede alargarse si decide esperar a que las nubes dejen ver las cumbres.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de la gente se queda entre 15 y 30 minutos. Calcule algo más si quiere esperar a que se despejen las montañas o si piensa acercarse también a la playa de Five Mile Bay, que está justo al sur.
   - q: ¿El mirador está abierto por la noche?
-    a: Figura como abierto las 24 horas, y las noches de fin de semana, de 8pm a 11pm, son de los momentos más tranquilos. Lleve una linterna y ropa de abrigo, porque junto al lago refresca mucho por la noche.
+    a: Puede hacer una parada a cualquier hora, y las noches de fin de semana, de 8pm a 11pm, son de los momentos más tranquilos. Lleve una linterna y ropa de abrigo, porque junto al lago refresca mucho por la noche.
 ---
 
 ## Agua hasta donde alcanza la vista
@@ -50,7 +50,7 @@ Los fines de semana es cuando más se llena. Procure no llegar entre las **9am y
 
 La mejor opción es venir temprano el fin de semana. Por la mañana el aire sobre el lago suele estar en calma, y el Ruapehu acostumbra a verse más despejado antes de que las nubes de la tarde se acumulen sobre el parque nacional.
 
-## De noche en la orilla sur del lago
+## De noche en el mirador de Wharewaka
 
 Que esté abierto toda la noche tiene sus ventajas. Los fines de semana, entre las 8pm y las 11pm, hay poca gente, en parte porque a la mayoría de los visitantes no se le ocurre volver después de la puesta de sol. Lejos de las luces del centro, en las noches sin luna el cielo sobre el lago se vuelve realmente oscuro.
 
@@ -60,7 +60,7 @@ Lleve una linterna o use la del móvil, y manténgase alejado de cualquier borde
 
 Este lugar se concibe como una parada breve y no como un sitio donde pasar horas. Unos cuantos hábitos ayudan a que siga siendo así:
 
-- **Aparque completamente fuera de la calzada** y deje sitio para el siguiente coche. Casi nadie se queda más de unos minutos.
+- **Aparque completamente fuera de la calzada** y deje sitio para el siguiente coche.
 - **Haga sus fotos y luego apártese.** El mejor ángulo hacia las montañas está muy solicitado, así que no se quede plantado en él mientras revisa las imágenes.
 - **No cuente con comprar comida ni café aquí.** Abastézcase antes en el centro o en la zona del pueblo que da a Five Mile Bay.
 - **Llévese su basura.** La Promesa Tiaki (Tiaki Promise) de Nueva Zelanda pide a los visitantes que dejen los lugares tal como los encontraron, y un mirador sin personal depende de que todos lo cumplan.
@@ -68,7 +68,7 @@ Este lugar se concibe como una parada breve y no como un sitio donde pasar horas
 
 En Nueva Zelanda el uso de drones está estrictamente regulado, y el aeropuerto queda cerca de esta parte del pueblo. Infórmese de la normativa antes de hacer volar uno.
 
-## Una ruta circular por la orilla sur
+## Una ruta circular desde Wharewaka
 
 El mirador cobra más sentido como una parada dentro de un recorrido corto. Justo al sur, Five Mile Bay tiene una playa de arena larga y poco profunda, uno de los sitios de Taupō donde resulta más fácil meterse en el lago. Más adelante, la carretera hacia Waitahanui bordea la orilla y ofrece nuevas vistas del lago, con pescadores con mosca metidos en el agua en las desembocaduras de los ríos.
 

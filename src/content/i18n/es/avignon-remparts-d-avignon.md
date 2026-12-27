@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: avignon-remparts-d-avignon
-srcHash: '2538a43a5698'
+srcHash: 'dfb8c0c16fb1'
 title: 'Murallas de Aviñón (Remparts d''Avignon): guía de viaje (4.5★)'
 description: Las murallas de Aviñón, levantadas en piedra en el siglo XIV, rodean el casco antiguo de la ciudad. Tienen una valoración de 4.5★ (526 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Las murallas de Aviñón (Remparts d'Avignon) son el cerco de piedra del siglo XIV que rodea el casco antiguo. Se extienden a lo largo de unos 4.3 km y en su recorrido se abren puertas como la Porte de la République, situada justo frente a la estación de Avignon-Centre. Desde la calle pueden contemplarse a cualquier hora. El acceso figura de lunes a sábado, de 9am a 6pm, y los domingos permanece cerrado. El mejor tramo para recorrer a pie es el que va del Pont Saint-Bénézet al Rocher des Doms, sobre el Ródano.
+quickAnswer: Las murallas de Aviñón (Remparts d'Avignon) son el cerco de piedra del siglo XIV que rodea el casco antiguo. Se extienden a lo largo de unos 4.3 km y en su recorrido se abren puertas como la Porte de la République, situada justo frente a la estación de Avignon-Centre. Desde la calle pueden contemplarse a cualquier hora. Las murallas están abiertas todos los días y el acceso es gratuito. El mejor tramo para recorrer a pie es el que va del Pont Saint-Bénézet al Rocher des Doms, sobre el Ródano.
 faq:
   - q: ¿Cuándo se puede acceder a las murallas de Aviñón?
-    a: El acceso figura de lunes a sábado, de 9am a 6pm. Los domingos permanece cerrado. El exterior de la muralla y sus puertas pueden recorrerse a cualquier hora.
+    a: Todos los días del año, de forma gratuita. Puede recorrer el exterior de la muralla y cruzar sus puertas a cualquier hora. El tramo al que se puede subir comienza en la entrada del Pont Saint-Bénézet, así que recorra esa parte de día, mientras la entrada esté abierta.
   - q: ¿Se puede caminar por lo alto de las murallas de Aviñón?
     a: Solo en un tramo corto. El sector accesible sube desde el Pont Saint-Bénézet hacia el Rocher des Doms y se asoma al Ródano. La mayor parte del circuito de 4.3 km no puede recorrerse por arriba.
   - q: ¿Cómo se llega a la muralla desde la estación de tren?
@@ -51,9 +51,9 @@ Aquí es la muralla la que sale a su encuentro. Si llega en tren regional a **Av
 
 Quien viaje en coche debe quedarse fuera del recinto. Lo mejor es dejarlo en alguno de los aparcamientos de la ronda y entrar a pie por la puerta más cercana, ya que las estrechas calles del interior no están pensadas para los vehículos. Para llegar al tramo ribereño, diríjase a la Porte de l'Oulle o baje por la Rue Ferruce hasta el puente.
 
-## Cuándo ir: el domingo y el mistral
+## La luz del día y el mistral
 
-El acceso figura de **lunes a sábado, de 9am a 6pm**, y permanece **cerrado los domingos**. Si solo dispone de un domingo libre en Aviñón, aún podrá recorrer el exterior de la muralla, aunque sin la subida sobre el río.
+Las murallas pueden visitarse gratis todos los días del año, incluidos los domingos. La subida al tramo que domina el río comienza en la entrada del Pont Saint-Bénézet, así que recorra esa parte de día, mientras la entrada esté abierta.
 
 El otro factor que conviene tener en cuenta es el mistral. Este viento del norte, fuerte y frío, sopla con frecuencia valle del Ródano abajo y castiga sobre todo las zonas altas y expuestas, como el adarve y el Rocher des Doms. Los días de mistral, lleve una prenda de abrigo y sujete bien el sombrero.
 
@@ -67,7 +67,7 @@ La muralla recibe muchos menos visitantes que el palacio y el puente. No es raro
 - **Divida la vuelta completa en etapas.** El circuito entero lleva entre 1 y 1.5 horas a paso tranquilo. La mayoría recorre un día el lado del río y otro día las puertas del este.
 - **Fotografíela desde la otra orilla.** La estampa clásica, con la muralla, el puente y el palacio en un mismo encuadre, se obtiene desde la isla de la Barthelasse. Hasta allí llega una pequeña lanzadera fluvial que sale de las inmediaciones de la Porte de l'Oulle; pregunte en el embarcadero si está en servicio.
 - **Salude antes de preguntar.** Si necesita que le indiquen el camino en alguna tienda junto a la muralla, empiece con un *bonjour*. En la Provenza, omitirlo se considera una descortesía.
-- **Fíjese bien en la taquilla.** El acceso a lo alto de la muralla va ligado al recinto del puente. Los precios vigentes y las posibles entradas combinadas se anuncian en la entrada del Pont Saint-Bénézet y en la web oficial.
+- **Si solo quiere recorrer la muralla, no compre entrada.** La subida comienza en la entrada del Pont Saint-Bénézet, pero recorrer el adarve es gratis. Solo necesita entrada para salir al puente.
 
 ## Después de la muralla
 

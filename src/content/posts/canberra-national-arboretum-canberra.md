@@ -1,6 +1,6 @@
 ---
 title: 'National Arboretum: Canberra Travel Guide (4.7★)'
-description: National Arboretum Canberra sits on Forest Drive in the western part of Canberra, a short drive from the city centre, and its listed hours are 9am to 4pm every day. 4.7★ (8,169 reviews). What visitors say, hours, and tips.
+description: National Arboretum Canberra sits on Forest Drive in the western part of Canberra, a short drive from the city centre. The grounds open early every day, and the Village Centre runs from 9am to 4pm. 4.7★ (8,169 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Canberra
 category: attraction
@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJyeout2VeNAARo8dTDDhVS3Y
   name: National Arboretum Canberra
-  address: 'Forest Dr, Australian Capital Territory 2611, Australia'
+  address: Forest Dr, Australian Capital Territory 2611, Australia
   rating: 4.7
   userRatingsTotal: 8169
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8524000418942142371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8524000418942142371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -35.2878936
   lng: 149.069267
   phone: +61 2 6207 8484
-  openingHours:
-    - 'Monday: 9:00 AM – 4:00 PM'
-    - 'Tuesday: 9:00 AM – 4:00 PM'
-    - 'Wednesday: 9:00 AM – 4:00 PM'
-    - 'Thursday: 9:00 AM – 4:00 PM'
-    - 'Friday: 9:00 AM – 4:00 PM'
-    - 'Saturday: 9:00 AM – 4:00 PM'
-    - 'Sunday: 9:00 AM – 4:00 PM'
   busyness:
     updated: 2026-10-01T00:00:00.000Z
     weekdayQuiet:
@@ -55,43 +46,25 @@ place:
       - 14
       - 15
     venueId: ven_593353566844445464386f5241414e65563274756f65794a496843
+  hoursOmitted: Grounds 7am-5:30pm, or 6am-8:30pm in daylight saving time; Village Centre 9am-4pm (nationalarboretum.act.gov.au).
 tags:
   - canberra
   - park
-quickAnswer: >-
-  National Arboretum Canberra sits on Forest Drive in the western part of
-  Canberra, a short drive from the city centre, and its listed hours are 9am to
-  4pm every day. The best time to go is a weekday, when it stays quiet all day
-  from 9am to 4pm. On weekends it fills up from 10am to 4pm, so arrive at 9am if
-  Saturday or Sunday is your only option.
+quickAnswer: National Arboretum Canberra sits on Forest Drive in the western part of Canberra, a short drive from the city centre. The grounds open early every day, and the Village Centre runs from 9am to 4pm. The best time to go is a weekday, when it stays quiet all day. On weekends it fills up from 10am to 4pm, so arrive by 9am if Saturday or Sunday is your only option.
 faq:
   - q: When is the quietest time to visit National Arboretum Canberra?
-    a: >-
-      Weekdays are quiet all day, from 9am to 4pm. Weekends are busiest from
-      10am to 4pm, so on a Saturday or Sunday arrive at the 9am opening.
+    a: Weekdays are quiet all day. Weekends are busiest from 10am to 4pm, so on a Saturday or Sunday arrive by 9am.
   - q: How do I get to the National Arboretum?
-    a: >-
-      It is on Forest Drive, off the Tuggeranong Parkway near the Glenloch
-      Interchange, a short drive west of Civic. Driving or a rideshare is
-      easiest, and cyclists can come along the paths at the western end of Lake
-      Burley Griffin. Car park signs show the current parking arrangements.
+    a: It is on Forest Drive, off the Tuggeranong Parkway near the Glenloch Interchange, a short drive west of Civic. Driving or a rideshare is easiest, and cyclists can come along the paths at the western end of Lake Burley Griffin. Car park signs show the current parking arrangements.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours to walk up Dairy Farmers Hill, see a couple of
-      forests and visit the Village Centre. An hour is enough for the
-      playground, the bonsai collection and the café.
+    a: Allow two to three hours to walk up Dairy Farmers Hill, see a couple of forests and visit the Village Centre. An hour is enough for the playground, the bonsai collection and the café.
   - q: What are the opening hours?
-    a: >-
-      The listed hours are 9am to 4pm, seven days a week. The café and shop in
-      the Village Centre close at 4pm too.
+    a: The grounds are open every day from 7am to 5:30pm, and from 6am to 8:30pm during daylight saving time (October to early April). The Village Centre, with its café and shop, and the bonsai collection open from 9am to 4pm and close on 25 December.
   - q: Is it good for children?
-    a: >-
-      Yes. The Pod Playground next to the Village Centre has giant acorn and
-      banksia pod treehouses joined by rope bridges, and the lawns below have
-      plenty of room for a picnic.
+    a: Yes. The Pod Playground next to the Village Centre has giant acorn and banksia pod treehouses joined by rope bridges, and the lawns below have plenty of room for a picnic.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-01'
+updatedDate: '2026-12-28'
 ---
 ## A Hillside Planted in Rows
 
@@ -138,15 +111,15 @@ The arboretum is busy, especially at weekends. The crowd data is simple: weekday
 These habits make a visit go more smoothly:
 
 - **Arrive at 9am on weekends.** You get an hour before the rush
-- **Walk the hill first, eat later.** Climbing Dairy Farmers Hill in the cool of the morning avoids the heat, then come back for coffee
+- **Walk the hill first, eat later.** Climb Dairy Farmers Hill in the cool of the morning to avoid the heat, then come back for coffee
 - **Picnic on the lawns.** Families spread rugs on the grass below the Village Centre, which takes pressure off the café
 - **Pay by tap.** Cards and phone payments are standard across Canberra, and nobody expects a tip at the counter
 - **Pack sun and wind protection.** The young forests give little shade, and the ridge catches whatever wind is blowing
 
-Leave yourself time before 4pm. That is when the listed hours end every day of the week, and the café and shop close with them.
+The café, the shop and the bonsai collection close at 4pm, every day of the week. The grounds stay open longer: until 5:30pm, or until 8:30pm during daylight saving time.
 
 ## Choosing Your Season
 
 Autumn gives you the most colour. Canberra's deciduous trees turn in April and May, and the deciduous forests on the slopes do too. Spring brings blossom and new growth. Winter mornings can be frosty and very clear, which suits the lookout views.
 
-Summer is when the lack of shade matters most. Go at 9am, carry water and spend your midday in the Village Centre. Whatever the season, the cork oaks and cedars stay green.
+Summer is when the lack of shade matters most. Go early, because the gates open at 6am during daylight saving time. Carry water and spend your midday in the Village Centre. Whatever the season, the cork oaks and cedars stay green.

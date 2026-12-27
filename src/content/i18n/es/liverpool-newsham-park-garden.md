@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: liverpool-newsham-park-garden
-srcHash: '4addc78d87dc'
+srcHash: '00f345be2bd8'
 title: 'Newsham Park & Garden: guía de viaje de Liverpool (4.4★)'
 description: 'Fundado en 1868, Newsham Park & Garden es un parque victoriano situado en la zona de Tuebrook y Fairfield, a unos 3,2 km al este del centro de Liverpool. Lo articulan un lago de pesca, amplias praderas de césped y grandes edificios antiguos que lo bordean. Valoración de 4.4★ (2,385 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: Fundado en 1868, Newsham Park & Garden es un parque victoriano situado en la zona de Tuebrook y Fairfield, a unos 3,2 km al este del centro de Liverpool. Lo articulan un lago de pesca, amplias praderas de césped y grandes edificios antiguos que lo bordean. Para dar la vuelta al lago y recorrer los senderos conviene reservar entre una y dos horas. Su horario figura como 7am–10pm, aunque puede variar a lo largo del año, de modo que le recomendamos comprobarlo si piensa ir a última hora.
+quickAnswer: Fundado en 1868, Newsham Park & Garden es un parque victoriano situado en la zona de Tuebrook y Fairfield, a unos 3,2 km al este del centro de Liverpool. Lo articulan un lago de pesca, amplias praderas de césped y grandes edificios antiguos que lo bordean. Para dar la vuelta al lago y recorrer los senderos conviene reservar entre una y dos horas. Vaya de día, ya que algunos sectores del perímetro quedan solitarios al anochecer.
 faq:
   - q: ¿Dónde se encuentra Newsham Park & Garden en Liverpool?
     a: Está en Gardner's Drive, Liverpool L6 7UN, en la zona de Tuebrook y Fairfield, a unos 3,2 km al este del centro, entre Kensington y West Derby.
   - q: ¿Cuál es el horario de apertura?
-    a: Figura como 7am–10pm. Como el horario del parque puede variar a lo largo del año, consulte la web del Ayuntamiento de Liverpool (Liverpool City Council) si piensa ir muy temprano o a última hora.
+    a: El horario que suele indicarse es de 7am a 10pm. Como el horario del parque puede variar a lo largo del año, consulte la web del Ayuntamiento de Liverpool (Liverpool City Council) si piensa ir muy temprano o a última hora.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una o dos horas basta para rodear el lago, recorrer las avenidas principales y echar un vistazo a los edificios victorianos del perímetro. Si lleva un pícnic o va con niños a la zona de juegos, reserve más tiempo.
   - q: ¿Se puede entrar en el Newsham Park Hospital?
@@ -51,9 +51,9 @@ A pie desde Lime Street, el trayecto dura unos 40 minutos y transcurre casi por 
 
 Ante todo, este es un parque de barrio, y las normas de convivencia se derivan de ello. Cerca de los puestos de pesca, no se salga de los caminos. Hay perros por todas partes, de modo que mantenga el suyo bajo control junto a la zona infantil y las aves. La pesca requiere un permiso específico, por lo que conviene informarse en el ayuntamiento antes de traer la caña.
 
-La entrada es gratuita y no hay taquilla: basta con entrar. Los servicios son escasos, así que lleve su propia bebida y algo de comer, y si las papeleras están llenas, llévese la basura a casa. Las mañanas, a partir de la apertura a las 7am, suelen ser terreno de corredores y paseadores de perros, mientras que las tardes soleadas de fin de semana atraen a las familias a las praderas y a la zona de juegos.
+La entrada es gratuita y no hay taquilla: basta con entrar. Los servicios son escasos, así que lleve su propia bebida y algo de comer, y si las papeleras están llenas, llévese la basura a casa. Las primeras horas de la mañana suelen ser terreno de corredores y paseadores de perros, mientras que las tardes soleadas de fin de semana atraen a las familias a las praderas y a la zona de juegos.
 
-Plantéese la visita como un paseo diurno. Aunque el horario oficial se prolonga hasta las 10pm, los caminos son largos y algunos sectores del perímetro quedan muy solitarios al anochecer. Para una primera visita, resulta más cómodo dar la vuelta antes de que oscurezca.
+Plantéese la visita como un paseo diurno. Los caminos son largos y algunos sectores del perímetro quedan solitarios al anochecer. Para una primera visita, resulta más cómodo dar la vuelta antes de que oscurezca.
 
 ## Anfield y Stanley Park como complemento
 

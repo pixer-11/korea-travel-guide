@@ -81,7 +81,7 @@ faq:
   - q: How do I get to Duchess in New Cairo?
     a: Take an Uber or Careem, since the Cairo Metro doesn't serve this part of New Cairo. Give the driver the plus code 2FHV+CGG or the address N Teseen (North 90th Street), New Cairo 1. From downtown, allow 45 minutes to over an hour depending on traffic.
   - q: Is Duchess good for breakfast or for dinner?
-    a: It is listed as a breakfast restaurant, so mornings are its strength. It does stay open until 11:30pm, so a late meal is possible too.
+    a: It's a breakfast restaurant first, so mornings are its strength. It does stay open until 11:30pm, so a late meal is possible too.
   - q: Can I pay by card, and should I tip?
     a: Cards are widely accepted in New Cairo restaurants. Check the bill for a service charge, then leave a little cash for your waiter, as is customary in Cairo.
 aiGenerated: true
@@ -93,7 +93,7 @@ updatedDate: '2026-12-27'
 
 New Cairo is a long way from the Nile. Head east past the Ring Road and the old city's tangle gives way to wide boulevards and gated compounds. Office blocks and malls sit back from the road behind car parks. North Teseen, which everyone calls North 90th Street, is one of the main spines through it, and Duchess has its address here.
 
-It is listed as a breakfast restaurant and priced in the mid-range. Its reviews are consistently strong, and it has built up well over a thousand of them. It is known in New Cairo without being overrun. For a visitor staying out east, or one passing through on the way to the airport, it is a quieter alternative to the big mall food courts.
+It's known for breakfast and priced in the mid-range. Its reviews are consistently strong, and it has built up well over a thousand of them. It is known in New Cairo without being overrun. For a visitor staying out east, or one passing through on the way to the airport, it is a quieter alternative to the big mall food courts.
 
 ## Early breakfasts and late dinners
 

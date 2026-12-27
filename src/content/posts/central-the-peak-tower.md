@@ -19,24 +19,25 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:View_from_Peak_Tower_(Victoria_Harbour),_2006_(01).jpg"
 place:
-  id: "ChIJR1J4iXMABDQRqBwOAYY2gAo"
-  name: "The Peak Tower"
-  address: "128 Peak Rd, The Peak, Hong Kong Island, Hong Kong"
+  id: ChIJR1J4iXMABDQRqBwOAYY2gAo
+  name: The Peak Tower
+  address: 128 Peak Rd, The Peak, Hong Kong Island, Hong Kong
   rating: 4.4
   userRatingsTotal: 32077
-  googleMapsUrl: "https://maps.google.com/?cid=756664686569462952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=756664686569462952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.271235700000002
   lng: 114.1499638
-  phone: "+852 2849 0668"
+  phone: +852 2849 0668
   openingHours:
-    - "Monday: 7:00 AM – 11:00 PM"
-    - "Tuesday: 7:00 AM – 11:00 PM"
-    - "Wednesday: 7:00 AM – 11:00 PM"
-    - "Thursday: 7:00 AM – 11:00 PM"
-    - "Friday: 7:00 AM – 11:00 PM"
-    - "Saturday: 7:00 AM – 11:00 PM"
-    - "Sunday: 7:00 AM – 11:00 PM"
+    - 'Monday: 7:00 AM – 11:00 PM'
+    - 'Tuesday: 7:00 AM – 11:00 PM'
+    - 'Wednesday: 7:00 AM – 11:00 PM'
+    - 'Thursday: 7:00 AM – 11:00 PM'
+    - 'Friday: 7:00 AM – 11:00 PM'
+    - 'Saturday: 7:00 AM – 11:00 PM'
+    - 'Sunday: 7:00 AM – 11:00 PM'
+  hoursSource: https://www.thepeak.com.hk/en/getting-to-the-peak/transportation
 tags:
   - "central"
   - "night view"
@@ -45,7 +46,7 @@ faq:
   - q: How do I get to The Peak Tower from Central?
     a: Take the MTR to Central station, leave by Exit J2 and walk 10–15 minutes uphill through Chater Garden to the Peak Tram lower terminus on Garden Road. Bus 15 from Exchange Square stops inside Peak Galleria, across the plaza from the tower.
   - q: What are The Peak Tower's opening hours?
-    a: The building is listed as open 7am–11pm every day. Sky Terrace 428, Madame Tussauds and the restaurants may keep their own hours, so check the official site before you go.
+    a: The building is open 7am–11pm every day, and Sky Terrace 428 on the roof is open 8:30am–10pm. The Peak Tram runs from 7:30am to 11pm. Madame Tussauds and the restaurants keep their own hours.
   - q: When is the best time to visit to avoid queues?
     a: Early mornings and weekdays usually beat the tour groups and weekend crowds. Late afternoon into sunset is the busiest stretch, and the tram queue back down after dark can be long, so many people take bus 15 down instead.
   - q: Can I see the view without paying for Sky Terrace 428?
@@ -54,7 +55,7 @@ faq:
     a: Allow about half a day for the tram ride, the terrace and a meal. Add an hour if you want to walk the 3.5 km Lugard Road and Harlech Road loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 ## A wok on the ridge
 
@@ -76,19 +77,19 @@ The tram climbs steeply, and the buildings outside the windows appear to lean as
 
 The tower has several floors with different uses. The lower levels hold gift shops, Peak Tram merchandise and chain eateries. Madame Tussauds Hong Kong also has a floor here, with wax figures of Cantopop stars and film actors alongside the international names.
 
-On the upper levels you'll find sit-down restaurants with windows facing the harbour, which are worth booking if you want a table at dusk. Sky Terrace 428 is ticketed separately from the building. Check the official site for current prices and terrace hours, because the terrace doesn't necessarily keep the same hours as the tower.
+On the upper levels you'll find sit-down restaurants with windows facing the harbour, which are worth booking if you want a table at dusk. Sky Terrace 428 is ticketed separately from the building. Check the official site for current prices. The terrace is open 8:30am–10pm, so it closes an hour before the tower does.
 
 ## Beating the tram queue
 
 This is one of Hong Kong's busiest sights, and the queue is the part most visitors complain about. A few things help:
 
-- **Go early.** The building opens at 7am. If you arrive soon after, you'll usually be ahead of the tour groups and day-trippers who come late morning.
+- **Go early.** The building opens at 7am and the terrace at 8:30am. If you arrive soon after, you'll usually be ahead of the tour groups and day-trippers who come late morning.
 - **Pick a weekday.** On weekends and public holidays, local families join the tourists.
 - **Use an Octopus card** for the tram and bus. Tapping in is the normal way to pay, and it saves you a stop at the ticket window.
 - **Ride the bus down.** The queue for the tram back down can be as long as the one going up, especially after dark. Bus 15 back to Central often moves faster.
 - **Mind the sunset crush.** Everyone wants the moment the city lights come on, so the terrace railing fills up well before dusk.
 
-Sunset is popular for a reason, and the evening view is the one on the postcards. You'll have more space for photos if you get up in daylight and stay into the evening. With the building open until 11pm, you aren't racing a closing time.
+Sunset is popular for a reason, and the evening view is the one on the postcards. You'll have more space for photos if you get up in daylight and stay into the evening. The terrace stays open until 10pm, so you aren't racing a closing time.
 
 ## The free view next door
 

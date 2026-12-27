@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-duchess
-srcHash: '94a6f456e4bf'
+srcHash: '2bf000ec4a66'
 title: 'Duchess: dónde comer en El Cairo (4.8★)'
 description: En el Nuevo Cairo, en el extremo oriental de la ciudad, Duchess es un restaurante de desayunos de precio medio situado en North Teseen (North 90th Street). Abre todos los días de 7:30am a 11:30pm. Con 4.8★ y 1,362 reseñas, aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el Nuevo Cairo, en el extremo oriental de la ciudad, Duchess es un restaurante de desayunos de precio medio situado en North Teseen (North 90th Street). Abre todos los días de 7:30am a 11:30pm. Los momentos más tranquilos suelen ser de 8am a 10am entre semana y de 8am a 12pm los fines de semana. Conviene evitar los fines de semana entre las 12pm y las 10pm, cuando se llenan las mesas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a Duchess, en el Nuevo Cairo?
     a: Lo mejor es pedir un Uber o un Careem, porque el metro de El Cairo no llega a esta parte del Nuevo Cairo. Indique al conductor el código plus 2FHV+CGG o la dirección N Teseen (North 90th Street), New Cairo 1. Desde el centro, calcule entre 45 minutos y más de una hora, según el tráfico.
   - q: ¿Duchess es mejor para desayunar o para cenar?
-    a: Figura como restaurante de desayunos, así que su punto fuerte son las mañanas. Aun así, permanece abierto hasta las 11:30pm, por lo que también es posible ir a comer tarde.
+    a: Es ante todo un restaurante de desayunos, así que su punto fuerte son las mañanas. Aun así, permanece abierto hasta las 11:30pm, por lo que también es posible ir a comer tarde.
   - q: ¿Se puede pagar con tarjeta? ¿Hay que dejar propina?
     a: Las tarjetas se aceptan ampliamente en los restaurantes del Nuevo Cairo. Compruebe si la cuenta incluye un cargo por servicio y, después, deje algo de efectivo para el camarero, como es costumbre en El Cairo.
 ---
@@ -22,7 +22,7 @@ faq:
 
 El Nuevo Cairo queda muy lejos del Nilo. Al dejar atrás la carretera de circunvalación (Ring Road) en dirección este, la maraña de la ciudad antigua cede el paso a amplios bulevares y urbanizaciones cerradas. Los edificios de oficinas y los centros comerciales se retiran de la calzada, detrás de sus aparcamientos. North Teseen, a la que todo el mundo llama North 90th Street (calle 90 Norte), es uno de los grandes ejes que atraviesan el barrio, y es ahí donde se encuentra Duchess.
 
-Figura como restaurante de desayunos, con precios de gama media. Ha acumulado bastante más de mil reseñas y casi todas son muy favorables. Goza de buena fama en el Nuevo Cairo sin estar abarrotado. Si se aloja en la zona este o pasa por allí camino del aeropuerto, ofrece una alternativa más tranquila que las grandes zonas de restauración de los centros comerciales.
+Es conocido por sus desayunos y tiene precios de gama media. Ha acumulado bastante más de mil reseñas y casi todas son muy favorables. Goza de buena fama en el Nuevo Cairo sin estar abarrotado. Si se aloja en la zona este o pasa por allí camino del aeropuerto, ofrece una alternativa más tranquila que las grandes zonas de restauración de los centros comerciales.
 
 ## Desayunos tempranos y cenas tardías
 

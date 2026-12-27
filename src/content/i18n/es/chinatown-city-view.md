@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chinatown-city-view
-srcHash: '9310c0b53eb3'
+srcHash: '17f025d9837d'
 title: 'City View: guía de viaje de Chinatown'
 description: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el distrito financiero de Singapur, cerca de Chinatown, justo frente a Marina Bay Sands, al otro lado de la bahía.
-quickAnswer: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el distrito financiero de Singapur, cerca de Chinatown, justo frente a Marina Bay Sands, al otro lado de la bahía. Figura como abierto las 24 horas. Lo ideal es venir de noche para contemplar el perfil urbano y Spectra, el espectáculo de luz y agua que se celebra al otro lado de la bahía (consulte los horarios en la web oficial de Marina Bay Sands). Después, a 10 minutos a pie tierra adentro, Lau Pa Sat es una buena opción para cenar.
+quickAnswer: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el distrito financiero de Singapur, cerca de Chinatown, justo frente a Marina Bay Sands, al otro lado de la bahía. Está abierto a todas horas. Lo ideal es venir de noche para contemplar el perfil urbano y Spectra, el espectáculo de luz y agua que se celebra al otro lado de la bahía (consulte los horarios en la web oficial de Marina Bay Sands). Después, a 10 minutos a pie tierra adentro, Lau Pa Sat es una buena opción para cenar.
 faq:
   - q: ¿Cuál es la estación de MRT más cercana a City View, en Customs House?
     a: La más próxima es la estación Downtown, en la línea Downtown (DT17). Raffles Place, en las líneas Este-Oeste y Norte-Sur, queda unos minutos más hacia el interior. Desde cualquiera de las dos, camine hacia el agua siguiendo las indicaciones de Collyer Quay.
@@ -53,7 +53,7 @@ Los horarios varían, de modo que conviene consultar la web de Marina Bay Sands 
 
 ## De día o de noche
 
-City View figura como abierto las 24 horas y, al tratarse de un paseo marítimo al aire libre, resulta fácil acercarse a cualquier hora. Cada momento del día ofrece una vista distinta.
+City View es un paseo marítimo al aire libre, por lo que resulta fácil acercarse a cualquier hora. Cada momento del día ofrece una vista distinta.
 
 - **Por la mañana:** con el sol a la espalda, las torres de la orilla opuesta reciben la luz de frente. Por el muelle desfilan los oficinistas camino de Raffles Place.
 - **A mediodía:** es el peor momento por el calor y el reflejo del sol en el agua. El paseo, muy despejado, apenas ofrece sombra.

@@ -65,18 +65,19 @@ tags:
   - "old quarter"
 quickAnswer: "Squero Vecio is a small, rarely visited stop on Calle del Squero in Venice's Castello sestiere. The name is Venetian for \"old boatyard\", and it is open to walk past at any hour. On weekdays it is calmest from 6pm to 8pm. Avoid weekends between 11am and 9pm, when it is at its busiest."
 faq:
-  - q: "When is the quietest time to visit Squero Vecio?"
-    a: "On weekdays it is quietest between 6pm and 8pm. On weekends, avoid 11am to 9pm, the busiest period. Go before 11am for the calmest visit."
-  - q: "Is Squero Vecio open all the time?"
-    a: "Yes. It is listed as open 24 hours every day of the week, because it is an outdoor spot on a public street, not a ticketed site."
-  - q: "How do I find Squero Vecio?"
-    a: "Search for Calle del Squero, 6304, Castello in a map app. Venice numbers buildings by sestiere, so the door numbers may not run in order. The nearest vaporetto options in Castello include Fondamente Nove, San Zaccaria and Ospedale, followed by a walk."
-  - q: "How long should I spend there?"
-    a: "Allow about 15 to 20 minutes on site, plus time to find it. It works best as part of a longer walk through Castello, perhaps including the Arsenale."
-  - q: "Can I see a working gondola boatyard in Venice?"
-    a: "Yes. The Squero di San Trovaso in Dorsoduro is still active. You watch it from the fondamenta across Rio di San Trovaso, not from inside the yard."
+  - q: When is the quietest time to visit Squero Vecio?
+    a: On weekdays it is quietest between 6pm and 8pm. On weekends, avoid 11am to 9pm, the busiest period. Go before 11am for the calmest visit.
+  - q: Is Squero Vecio open all the time?
+    a: Yes. It's an outdoor spot on a public street, not a ticketed site, so you can stop by at any hour.
+  - q: How do I find Squero Vecio?
+    a: Search for Calle del Squero, 6304, Castello in a map app. Venice numbers buildings by sestiere, so the door numbers may not run in order. The nearest vaporetto options in Castello include Fondamente Nove, San Zaccaria and Ospedale, followed by a walk.
+  - q: How long should I spend there?
+    a: Allow about 15 to 20 minutes on site, plus time to find it. It works best as part of a longer walk through Castello, perhaps including the Arsenale.
+  - q: Can I see a working gondola boatyard in Venice?
+    a: Yes. The Squero di San Trovaso in Dorsoduro is still active. You watch it from the fondamenta across Rio di San Trovaso, not from inside the yard.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A street named for a boatyard
@@ -91,7 +92,7 @@ It helps to know what you are picturing. A traditional squero had a ramp sloping
 
 The word is often traced to *squara*, the carpenter's square. That fits a craft where a single gondola is assembled from a few hundred shaped pieces in several kinds of wood. Only a handful of squeri still work today. Most are remembered only through names like this one.
 
-Keep your expectations honest. This is a small listed stop in a lived-in neighbourhood, not a museum with a ticket desk. Its low review count reflects that. Come for the place-name, the canal-side setting and the story, and it rewards the short detour.
+Keep your expectations honest. This is a small stop in a lived-in neighbourhood, not a museum with a ticket desk. Its low review count reflects that. Come for the place-name, the canal-side setting and the story, and it rewards the short detour.
 
 ## Finding it in Castello
 
@@ -107,9 +108,9 @@ From any of them, the final stretch is on foot through narrow calli and over sma
 
 ## Picking your hour
 
-The site is listed as open 24 hours, so timing is up to you. Typical foot traffic shows the quietest weekday window runs from **6pm to 8pm**. That is a good fit for an early-evening walk before dinner in the neighbourhood.
+You can see it from the street at any hour, so timing is up to you. On weekdays it's usually quietest from **6pm to 8pm**. That is a good fit for an early-evening walk before dinner in the neighbourhood.
 
-Weekends are harder. The busiest stretch is **11am to 9pm**, so avoid the middle of a Saturday or Sunday if you want the lane to yourself. The weekend's quietest window is listed as 8am to 11pm, which overlaps with the busy period. In practice, the early-morning end of it, before 11am, is the safer choice.
+Weekends are harder. The busiest stretch is **11am to 9pm**, so avoid the middle of a Saturday or Sunday if you want the lane to yourself. Before 11am is the calmest time to come.
 
 ## Treading lightly on a residential lane
 
@@ -127,4 +128,4 @@ In short, walk through the way a resident would: briefly, quietly and without bl
 
 If the name makes you curious, Castello is the right sestiere to follow it. The **Arsenale**, the Venetian Republic's great state shipyard, lies within the same district. Its fortified land gate, guarded by stone lions, is worth a walk along the canal beside it.
 
-To see a working boatyard, cross the city to the **Squero di San Trovaso** in Dorsoduro. It is one of the few still in use. You watch it from the fondamenta across Rio di San Trovaso, not from inside the yard. Seeing both places on one day shows you a trade that once filled the city and now survives at a single canal.
+To see a working boatyard, cross the city to the **Squero di San Trovaso** in Dorsoduro. It is one of the few still in use. You watch it from the fondamenta across Rio di San Trovaso, not from inside the yard. Seeing both places on one day shows you a trade that once filled the city and now survives in a handful of boatyards.

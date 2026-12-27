@@ -42,18 +42,19 @@ tags:
   - "old quarter"
 quickAnswer: "Victoria Square in Birmingham city centre (B1 1BD) is a free, open-access civic plaza at the top of New Street, framed by the Victorian Council House and the colonnaded Town Hall. Plan 20–40 minutes to see the Floozie in the Jacuzzi sculpture, the Queen Victoria statue and the facades, then walk on to Chamberlain Square. The Town Hall tram stop is next to it, and Birmingham New Street station is a short walk downhill."
 faq:
-  - q: "How do I get to Victoria Square, Birmingham?"
-    a: "Take the West Midlands Metro to the Town Hall stop, right at the square. Or walk up New Street from Birmingham New Street station. Snow Hill and Moor Street stations are also within walking distance."
-  - q: "Is Victoria Square open at night?"
-    a: "Yes. It is a public square listed as open 24 hours. In the evening the Council House and Town Hall facades are floodlit."
-  - q: "How long should I spend at Victoria Square?"
-    a: "Allow 20–40 minutes for the sculptures and buildings. Add an hour or more if you continue to Chamberlain Square, Colmore Row and St Philip's Cathedral."
-  - q: "What is the Floozie in the Jacuzzi?"
-    a: "It is the local nickname for The River, a bronze reclining figure by Dhruva Mistry. It was installed in 1993, when the square was pedestrianised."
-  - q: "What is near Victoria Square?"
-    a: "Birmingham Town Hall, the Council House, Chamberlain Square and the Paradise development are all next to it. New Street's shops, Colmore Row and St Philip's Cathedral are a few minutes' walk away."
+  - q: How do I get to Victoria Square, Birmingham?
+    a: Take the West Midlands Metro to the Town Hall stop, right at the square. Or walk up New Street from Birmingham New Street station. Snow Hill and Moor Street stations are also within walking distance.
+  - q: Is Victoria Square open at night?
+    a: Yes. It's a public square with no gate. In the evening the Council House and Town Hall facades are floodlit.
+  - q: How long should I spend at Victoria Square?
+    a: Allow 20–40 minutes for the sculptures and buildings. Add an hour or more if you continue to Chamberlain Square, Colmore Row and St Philip's Cathedral.
+  - q: What is the Floozie in the Jacuzzi?
+    a: It is the local nickname for The River, a bronze reclining figure by Dhruva Mistry. It was installed in 1993, when the square was pedestrianised.
+  - q: What is near Victoria Square?
+    a: Birmingham Town Hall, the Council House, Chamberlain Square and the Paradise development are all next to it. New Street's shops, Colmore Row and St Philip's Cathedral are a few minutes' walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Stone, bronze and a reclining giantess
@@ -64,7 +65,7 @@ Below her, Mistry's two *Guardians* sit like sphinxes beside the steps. Queen Vi
 
 ## The buildings around the edge
 
-Two facades set the scale here:
+Look out for these around the square:
 
 - **The Council House** (1879): honey-coloured stone, a pediment mosaic and a clock tower locals call Big Brum.
 - **Birmingham Town Hall** (opened 1834): a Roman temple of Anglesey marble, modelled on the Temple of Castor and Pollux in Rome. It is still a working concert venue.
@@ -77,7 +78,7 @@ Stand at the Town Hall's columns and look back down New Street. You can see how 
 Victoria Square is a public space, open 24 hours, with no gate or ticket.
 
 - **Tram:** the Town Hall stop on the West Midlands Metro is at the square's edge.
-- **Rail:** Birmingham New Street is a short uphill walk along New Street. Snow Hill and Moor Street are both walkable too.
+- **Rail:** from Birmingham New Street station it's a short uphill walk along New Street. Snow Hill and Moor Street are both walkable too.
 - **Time needed:** 20–40 minutes for the square alone. Allow longer if you add Chamberlain Square and the Jewellery Quarter beyond.
 
 Early mornings feel spacious, before the shops on New Street open and foot traffic builds. After dark the Council House and Town Hall are floodlit, and the sandstone and marble look very different. In late autumn and December, Birmingham's Christmas market has traditionally spread through this part of the centre. Check the city's events listings for the current layout.

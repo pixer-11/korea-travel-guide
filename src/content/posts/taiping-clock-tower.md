@@ -41,7 +41,7 @@ faq:
   - q: How long do I need at the Taiping Clock Tower?
     a: About 20–30 minutes covers the exterior and a stop at the visitor information centre. Use it as the starting point for a half-day walk through the old town.
   - q: Is the Clock Tower open at night?
-    a: The exterior is listed as open 24 hours, so you can see it any time. The visitor information centre inside keeps its own office hours, so check those before relying on the desk.
+    a: You can see the exterior from the street at any time. The visitor information centre inside keeps its own office hours, so check those before relying on the desk.
   - q: What is the best time of day to visit?
     a: Mornings. Taiping is known for heavy afternoon rain, so going before lunch gives you the best chance of dry streets and clear photos.
   - q: How do I get there from Taiping railway station?
@@ -50,6 +50,7 @@ faq:
     a: The old town shophouses surround it. The Larut Matang Hawker Centre and the Perak Museum are nearby, and the Taiping Lake Gardens and Taiping Zoo are a short drive away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A tower that kept the town's time

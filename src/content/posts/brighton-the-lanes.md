@@ -45,6 +45,7 @@ faq:
     a: "The Royal Pavilion and Brighton Museum and Art Gallery are just off East Street. Brighton Town Hall is on the southern edge, the seafront is a short walk downhill and Brighton Palace Pier is a few minutes further east."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A street plan older than the seaside
@@ -57,7 +58,7 @@ This is the oldest part of the city. The street pattern goes back to Brighthelms
 
 Brighton Square is the small paved courtyard that serves as this landmark's reference point. It is newer than the lanes around it and is reached through gaps between buildings, not from any main road. That's why plenty of people walk the area without ever noticing it.
 
-The square makes a useful anchor. Once you've found it, branch out along the alleys that radiate from it, then come back when you lose your bearings. The listing pin is fairly modest. The streets around it are packed with shops, but the square itself is easy to miss, and that makes it a calmer place to stop.
+The square makes a useful anchor. Once you've found it, branch out along the alleys that radiate from it, then come back when you lose your bearings. The streets around it are packed with shops, but the square itself is easy to miss, and that makes it a calmer place to stop.
 
 ## What to look for as you walk
 

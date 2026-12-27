@@ -48,7 +48,7 @@ tags:
 quickAnswer: Mercado Artesanal de Písac fills the streets around the main plaza of Pisac, a Sacred Valley town about an hour's drive from Cusco, with stalls of alpaca knitwear, ceramics and silver. It trades 9am–5pm every day. Pair it with the Inca ruins on the ridge above town for a half-day trip.
 faq:
   - q: What are the market's opening hours?
-    a: It is listed as open 9am–5pm every day of the week. Individual stalls set their own pace, so some may pack up early.
+    a: It usually trades from about 9am to 5pm, every day of the week. Individual stalls set their own pace, so some may pack up early.
   - q: How do I get to Pisac from Cusco?
     a: Pisac is about 33 km from Cusco along the Sacred Valley road. Shared colectivos and vans run there, taxis can be hired, and most Sacred Valley day tours stop in town.
   - q: Is Sunday the best day to visit?
@@ -59,7 +59,7 @@ faq:
     a: Plan on cash in Peruvian soles. Small notes help, because many stalls struggle to break large ones.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-28'
 ---
 
 ## Stalls under the plaza tree
@@ -78,7 +78,7 @@ The range is wide, and quality varies a lot from one stall to the next. Look for
 - **Silver and stone jewellery**, much of it set with turquoise-coloured stone
 - **Produce stands** at the edges, selling Andean corn, potatoes and fruit
 
-Rub a "baby alpaca" label between your fingers before you believe it. Real alpaca feels soft and slightly cool. Synthetic blends feel squeaky or shiny. Hand-woven pieces have small irregularities, and machine-made ones repeat perfectly.
+Rub the fabric between your fingers before you believe a "baby alpaca" label. Real alpaca feels soft and slightly cool. Synthetic blends feel squeaky or shiny. Hand-woven pieces have small irregularities, and machine-made ones repeat perfectly.
 
 ## Haggling without the haggle
 

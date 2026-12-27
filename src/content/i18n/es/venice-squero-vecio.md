@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: venice-squero-vecio
-srcHash: '506ae809df34'
+srcHash: '1bd61e3377d2'
 title: 'Squero Vecio: guía de viaje de Venecia'
 description: En la Calle del Squero, dentro del sestiere veneciano de Castello, se encuentra Squero Vecio, un rincón pequeño y poco visitado.
 quickAnswer: En la Calle del Squero, dentro del sestiere veneciano de Castello, se encuentra Squero Vecio, un rincón pequeño y poco visitado. Su nombre significa «astillero viejo» en veneciano y, como está en plena calle, puede pasarse por delante a cualquier hora. Entre semana, el momento más tranquilo va de las 6pm a las 8pm. Conviene evitar los fines de semana entre las 11am y las 9pm, cuando se registra la mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Squero Vecio?
     a: Entre semana, la franja más tranquila va de las 6pm a las 8pm. Los fines de semana hay que evitar el periodo de 11am a 9pm, que es el de mayor afluencia. Si busca la máxima calma, vaya antes de las 11am.
   - q: ¿Squero Vecio está abierto siempre?
-    a: Sí. Figura como abierto las 24 horas todos los días de la semana, ya que se trata de un lugar al aire libre en una calle pública y no de un recinto con entrada.
+    a: Sí. Es un lugar al aire libre en una calle pública y no un recinto con entrada, así que puede pasar por allí a cualquier hora.
   - q: ¿Cómo se llega a Squero Vecio?
     a: Busque Calle del Squero, 6304, Castello en una aplicación de mapas. En Venecia los edificios se numeran por sestiere, de modo que los números de los portales pueden no seguir un orden correlativo. Entre las paradas de vaporetto más próximas en Castello figuran Fondamente Nove, San Zaccaria y Ospedale; desde cualquiera de ellas hay que continuar a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -30,7 +30,7 @@ Conviene saber qué se está imaginando. El squero tradicional contaba con una r
 
 Suele relacionarse la palabra con *squara*, la escuadra del carpintero. El origen encaja con un oficio en el que cada góndola se arma con unos cuantos centenares de piezas talladas en varios tipos de madera. Hoy apenas siguen en activo unos pocos squeri, y de la mayoría solo queda el recuerdo en nombres como este.
 
-Es mejor no hacerse falsas ilusiones. No se trata de un museo con taquilla, sino de un pequeño punto señalado en un barrio habitado, y el escaso número de reseñas lo refleja. Si lo que le atrae es el topónimo, el entorno junto al canal y la historia que encierra, el breve desvío merecerá la pena.
+Es mejor no hacerse falsas ilusiones. No se trata de un museo con taquilla, sino de una pequeña parada en un barrio habitado, y el escaso número de reseñas lo refleja. Si lo que le atrae es el topónimo, el entorno junto al canal y la historia que encierra, el breve desvío merecerá la pena.
 
 ## Cómo encontrarlo en Castello
 
@@ -46,9 +46,9 @@ Desde cualquiera de ellos, el último tramo se recorre a pie por estrechas calli
 
 ## Cuándo ir
 
-Como el lugar figura abierto las 24 horas, el horario queda a su elección. Según la afluencia habitual de peatones, la franja más tranquila entre semana va de las **6pm a las 8pm**, un momento idóneo para pasear al atardecer antes de cenar en el barrio.
+Puede verlo desde la calle a cualquier hora, así que usted elige cuándo ir. Entre semana, la franja más tranquila suele ser de las **6pm a las 8pm**, un momento idóneo para pasear al atardecer antes de cenar en el barrio.
 
-Los fines de semana resultan más complicados. La mayor afluencia se concentra de **11am a 9pm**, así que, si quiere tener el callejón para usted solo, evite el mediodía del sábado o del domingo. La franja más tranquila del fin de semana figura como de 8am a 11pm, pero se solapa con el periodo de más movimiento. En la práctica, lo más seguro es acudir a primera hora de la mañana, antes de las 11am.
+Los fines de semana resultan más complicados. La mayor afluencia se concentra de **11am a 9pm**, así que, si quiere tener el callejón para usted solo, evite el mediodía del sábado o del domingo. El momento más tranquilo para ir es antes de las 11am.
 
 ## Discreción en una calle residencial
 
@@ -66,4 +66,4 @@ En resumen, recórralo como lo haría un vecino: de paso, en silencio y sin esto
 
 Si el nombre le despierta la curiosidad, Castello es el sestiere indicado para seguir indagando. En el mismo barrio se encuentra el **Arsenal**, el gran astillero estatal de la República de Venecia. Merece la pena pasear junto al canal que bordea su puerta de tierra fortificada, custodiada por leones de piedra.
 
-Para ver un astillero en funcionamiento hay que cruzar la ciudad hasta el **Squero di San Trovaso**, en Dorsoduro, uno de los pocos que siguen en uso. No se visita por dentro: se contempla desde la fondamenta situada al otro lado del Rio di San Trovaso. Visitar ambos lugares en un mismo día permite descubrir un oficio que antaño llenaba la ciudad y que hoy sobrevive junto a un único canal.
+Para ver un astillero en funcionamiento hay que cruzar la ciudad hasta el **Squero di San Trovaso**, en Dorsoduro, uno de los pocos que siguen en uso. No se visita por dentro: se contempla desde la fondamenta situada al otro lado del Rio di San Trovaso. Visitar ambos lugares en un mismo día permite descubrir un oficio que antaño llenaba la ciudad y que hoy sobrevive en un puñado de astilleros.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: stanley-stanley-main-street
-srcHash: '950be4d46973'
+srcHash: '602d034d0f72'
 title: 'Stanley Main Street: Guía de viaje (4.2★)'
 description: 'Stanley Main Street es la franja de restaurantes junto al mar en Stanley, al sur de la isla de Hong Kong, donde restaurantes y bares dan directamente a la bahía de Stanley. 4.2★ (538 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Stanley Main Street es la franja de restaurantes junto al mar en Stanley, al sur de la isla de Hong Kong, donde restaurantes y bares dan directamente a la bahía de Stanley. Figura como abierta de 11:00 a 22:00 todos los días. Los fines de semana la afluencia llega a su punto máximo entre la 1pm y las 8pm, así que conviene ir entre las 9pm y las 10pm si se busca una mesa tranquila junto al agua.
+quickAnswer: Stanley Main Street es la franja de restaurantes junto al mar en Stanley, al sur de la isla de Hong Kong, donde restaurantes y bares dan directamente a la bahía de Stanley. Es una vía pública y se cierra al tráfico de vehículos los viernes por la tarde y por la noche, los fines de semana y los días festivos. Los fines de semana la afluencia llega a su punto máximo entre la 1pm y las 8pm, así que conviene ir entre las 9pm y las 10pm si se busca una mesa tranquila junto al agua.
 faq:
   - q: ¿Cómo se llega a Stanley Main Street desde Central?
     a: Se puede tomar el autobús 6, el 6X o el más rápido 260 desde Exchange Square, en Central, hasta la terminal de Stanley Village, y desde allí bajar caminando por Stanley Market hasta el paseo marítimo. Stanley no cuenta con estación de MTR.
   - q: ¿Cuál es el mejor momento para evitar las multitudes en Stanley Main Street?
-    a: Los fines de semana, el horario más tranquilo es de 9pm a 10pm. Conviene evitar la franja de 1pm a 8pm los fines de semana, que es cuando hay más gente. La calle figura como abierta de 11am a 10pm todos los días.
+    a: Los fines de semana, el horario más tranquilo es de 9pm a 10pm. Conviene evitar la franja de 1pm a 8pm los fines de semana, que es cuando hay más gente. Es una vía pública y cada restaurante tiene su propio horario. Se cierra al tráfico de vehículos los viernes de 7pm a 11pm y los sábados, domingos y días festivos de 11am a 11pm.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Recorrer la calle en sí toma solo unos minutos, pero conviene reservar entre dos y tres horas si se suma una comida, Murray House, Blake Pier y Stanley Market.
   - q: ¿Hay que dejar propina en los restaurantes?

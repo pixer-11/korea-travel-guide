@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-portico-of-octavia
-srcHash: '4811c7ba7072'
+srcHash: '82d6fae42a02'
 title: 'Pórtico de Octavia: guía de viaje de Roma (4,7★)'
 description: 'El Pórtico de Octavia se alza a la entrada del Gueto judío de Roma, en la Via del Portico d''Ottavia, a poca distancia a pie de Largo di Torre Argentina y del Teatro de Marcelo. 4,7★ (2.903 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Pórtico de Octavia se alza a la entrada del Gueto judío de Roma, en la Via del Portico d'Ottavia, a poca distancia a pie de Largo di Torre Argentina y del Teatro de Marcelo. Se trata de una ruina al aire libre que puede visitarse a cualquier hora. Los momentos de menor afluencia son de 7 a 8 de la mañana entre semana y de 7 a 10 de la mañana los fines de semana; conviene evitar los fines de semana de 12 del mediodía a 10 de la noche, cuando hay más gente.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitar el Pórtico de Octavia sin aglomeraciones?
     a: Entre semana, el momento de menor afluencia va de 7 a 8 de la mañana, y los fines de semana, de 7 a 10 de la mañana. Es mejor evitar los fines de semana entre las 12 del mediodía y las 10 de la noche, cuando más gente hay.
   - q: ¿Se puede visitar el Pórtico de Octavia por la noche?
-    a: Sí. Al tratarse de un monumento al aire libre situado en una calle pública, figura como abierto las 24 horas, así que se puede pasar junto a él o subir a la pasarela de observación a cualquier hora.
+    a: Sí. Al tratarse de un monumento al aire libre situado en una calle pública, se puede pasar junto a él o subir a la pasarela de observación a cualquier hora.
   - q: ¿Cómo se llega hasta allí?
     a: No hay ninguna estación de metro cerca. Se puede tomar el tranvía 8 hasta Arenula/Cairoli y caminar unos minutos, o ir a pie desde Piazza Venezia por la Via del Teatro di Marcello, un trayecto de unos diez minutos.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?

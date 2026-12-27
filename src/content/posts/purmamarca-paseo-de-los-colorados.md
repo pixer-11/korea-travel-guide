@@ -42,18 +42,19 @@ tags:
   - "park"
 quickAnswer: "Paseo de los Colorados is a dirt-track loop of roughly 3 km through rust-red rock formations on the edge of Purmamarca, in Argentina's Jujuy province. You can walk it in about an hour to an hour and a half, starting from the village streets. Go in the early morning or late afternoon, when low sun deepens the reds and the heat at 2,300 metres is easier to bear."
 faq:
-  - q: "How long does it take to walk Paseo de los Colorados?"
-    a: "The loop is roughly 3 km and takes about 1–1.5 hours at an easy pace, longer if you stop often for photos. Driving it takes only a few minutes."
-  - q: "What is the best time of day to walk it?"
-    a: "Early morning or late afternoon, when low sun brings out the reds and the heat is easier. The path is listed as open 24 hours but has no lighting, so finish before dark."
-  - q: "How do I get to the start from Purmamarca?"
-    a: "Walk from the main plaza towards the western edge of the village and follow the signs. The street turns to dirt and the red formations start almost immediately. Both ends of the loop lead back into town."
-  - q: "Is it suitable during the rainy season?"
-    a: "The dry months, roughly April to November, are the most reliable. Summer storms can send mud and water through the gullies, so check the weather and ask locally before setting out."
-  - q: "What else is nearby?"
-    a: "In Purmamarca itself you have the plaza artisan market, the 17th-century Iglesia de Santa Rosa de Lima and the Cerro de los Siete Colores. Further away are Salinas Grandes via Ruta 52, and Tilcara and Humahuaca to the north on Ruta 9."
+  - q: How long does it take to walk Paseo de los Colorados?
+    a: The loop is roughly 3 km and takes about 1–1.5 hours at an easy pace, longer if you stop often for photos. Driving it takes only a few minutes.
+  - q: What is the best time of day to walk it?
+    a: Early morning or late afternoon, when low sun brings out the reds and the heat is easier. The path has no gate, but it has no lighting either, so finish before dark.
+  - q: How do I get to the start from Purmamarca?
+    a: Walk from the main plaza towards the western edge of the village and follow the signs. The street turns to dirt and the red formations start almost immediately. Both ends of the loop lead back into town.
+  - q: Is it suitable during the rainy season?
+    a: The dry months, roughly April to November, are the most reliable. Summer storms can send mud and water through the gullies, so check the weather and ask locally before setting out.
+  - q: What else is nearby?
+    a: In Purmamarca itself you have the plaza artisan market, the 17th-century Iglesia de Santa Rosa de Lima and the Cerro de los Siete Colores. Further away are Salinas Grandes via Ruta 52, and Tilcara and Humahuaca to the north on Ruta 9.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A red maze at the village edge

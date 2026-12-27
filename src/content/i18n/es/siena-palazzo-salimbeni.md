@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: siena-palazzo-salimbeni
-srcHash: '17bdef3d180e'
+srcHash: '0d580b340537'
 title: 'Palazzo Salimbeni: Guía de viaje de Siena (4,6★)'
 description: 'El Palazzo Salimbeni se alza en la Piazza Salimbeni de Siena, a pocos minutos a pie al norte de la Piazza del Campo, y es la sede histórica del Monte dei Paschi di Siena, el banco en activo más antiguo del mundo. 4,6★ (3.062 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Palazzo Salimbeni se alza en la Piazza Salimbeni de Siena, a pocos minutos a pie al norte de la Piazza del Campo, y es la sede histórica del Monte dei Paschi di Siena, el banco en activo más antiguo del mundo. No es posible visitar el interior de manera informal, pero la propia plaza está abierta todos los días de 9:00 a 12:30 y merece diez minutos tranquilos para contemplar la fachada y la estatua de Sallustio Bandini. Conviene ir por la mañana, antes de que las tiendas de Banchi di Sopra se llenen de gente, ya que después del almuerzo apenas queda nada que ver, puesto que el horario de apertura de la plaza termina a las 12:30.
+quickAnswer: El Palazzo Salimbeni se alza en la Piazza Salimbeni de Siena, a pocos minutos a pie al norte de la Piazza del Campo, y es la sede histórica del Monte dei Paschi di Siena, el banco en activo más antiguo del mundo. No es posible visitar el interior de manera informal, pero la plaza que hay delante es pública y está siempre abierta, y merece la pena dedicar diez minutos a contemplar con calma la fachada y la estatua de Sallustio Bandini. Conviene ir por la mañana, antes de que las tiendas de Banchi di Sopra se llenen de gente.
 faq:
   - q: ¿Se puede entrar en el Palazzo Salimbeni?
     a: No; se trata de la sede en funcionamiento del banco Monte dei Paschi di Siena, no de un museo, por lo que no hay acceso general del público al interior. La visita se limita a la plaza y a la fachada.
   - q: ¿Cuál es el horario de apertura del Palazzo Salimbeni?
-    a: La plaza figura como abierta todos los días de 9:00 a 12:30, un horario que refleja el momento en que el espacio está más animado y mejor iluminado, y no un horario de entrada con ticket.
+    a: La plaza es pública, así que puede ver el palacio y la estatua a cualquier hora. El edificio sigue siendo la sede central de un banco en activo y no está abierto a las visitas por libre.
   - q: ¿Cómo se llega al Palazzo Salimbeni desde la Piazza del Campo?
     a: Es un paseo llano y sencillo de 5 a 7 minutos hacia el norte por la Via Banchi di Sopra, la principal calle peatonal comercial de Siena, sin cuestas ni escaleras.
   - q: ¿Cuánto tiempo conviene dedicar al Palazzo Salimbeni?
@@ -30,13 +30,13 @@ Lo que se visita es la Piazza Salimbeni, la plaza cerrada que el palacio conform
 
 En el centro se levanta una estatua del siglo XIX dedicada a Sallustio Bandini, el economista sienés, colocada de modo que las almenas del palacio la enmarcan desde atrás. Es una escena compacta y autocontenida, con buena luz por la mañana y apenas afluencia de gente incluso en las épocas de mayor turismo en Siena.
 
-## Por qué el horario resulta extraño
+## Cuándo ir
 
-El horario indicado, de 9:00 a 12:30 todos los días, suele desconcertar. No se trata de un monumento con taquilla y hora de cierre: la plaza es un espacio público siempre accesible físicamente, pero esa franja de 9:00 a 12:30 es cuando el lugar se siente "abierto", en el sentido de formar parte activa de la vida de la calle.
+Aquí no hay taquilla ni hora de cierre. La plaza es un espacio público, así que puede entrar a cualquier hora.
 
-Las tiendas de Banchi di Sopra abren, el tránsito peatonal por la plaza aumenta y la luz incide sobre la fachada en su mejor ángulo. Si se llega después del almuerzo, los mismos edificios parecen cerrados y sin vida, ya que es la hora en que tradicionalmente los comercios sieneses bajan la persiana durante varias horas.
+El mejor momento es por la mañana. Abren las tiendas de Banchi di Sopra, la gente empieza a cruzar la plaza y la luz incide sobre la fachada en su mejor ángulo. Después del almuerzo, algunos comercios de Siena cierran durante unas horas y la calle se queda más tranquila.
 
-Conviene planificar la visita con la misma regla que para cualquier plaza de Siena: por la mañana funciona; a media tarde, no.
+Si no le viene bien ir por la mañana, deténgase cuando pase por allí. Solo le llevará entre cinco y diez minutos.
 
 ## Cómo leer la fachada
 

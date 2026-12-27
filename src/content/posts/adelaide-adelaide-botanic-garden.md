@@ -40,10 +40,10 @@ faq:
   - q: What should I not miss?
     a: The Bicentennial Conservatory's indoor rainforest, the 1877 Palm House, the Wollemi pine and the Santos Museum of Economic Botany, the last museum of its kind in the world.
   - q: Can I bring a picnic?
-    a: Yes. Picnics on the lawns are common, and there are cafés inside the garden too. Take your rubbish with you when bins are full.
+    a: Yes. Picnics on the lawns are common, and there are cafés inside the garden too. Leave alcohol, barbecues and balls at home, because the garden doesn't allow them. Take your rubbish with you when bins are full.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Glass, iron and a rainforest under a dome

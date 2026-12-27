@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paihia-bay-of-islands-vintage-railway
-srcHash: '9521ee9f3147'
+srcHash: '8effd5e3ecfa'
 title: 'Bay of Islands Vintage Railway: guía de viaje desde Paihia (4.6★)'
 description: 'El Bay of Islands Vintage Railway sale del número 102 de Gillies Street, en Kawakawa, a pocos minutos en coche de Paihia hacia el interior. Su fama se debe a que los trenes circulan por el centro mismo de la calle principal del pueblo. 4.6★ (558 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Bay of Islands Vintage Railway sale del número 102 de Gillies Street, en Kawakawa, a pocos minutos en coche de Paihia hacia el interior. Su fama se debe a que los trenes circulan por el centro mismo de la calle principal del pueblo. El recinto abre de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm. Los trenes, sin embargo, tienen su propio horario de salidas, así que conviene consultar la web oficial del ferrocarril antes de ponerse en camino. Reserve media jornada y aproveche para conocer los baños Hundertwasser (Hundertwasser Toilets), que quedan a dos pasos.
+quickAnswer: El Bay of Islands Vintage Railway sale del número 102 de Gillies Street, en Kawakawa, a pocos minutos en coche de Paihia hacia el interior. Su fama se debe a que los trenes circulan por el centro mismo de la calle principal del pueblo. El horario de los trenes cambia según la temporada, así que consulte la web oficial del ferrocarril y haga su reserva antes de salir en coche. Reserve media jornada y aproveche para conocer los baños Hundertwasser (Hundertwasser Toilets), que quedan a dos pasos.
 faq:
   - q: ¿Cómo se llega al Bay of Islands Vintage Railway desde Paihia?
     a: Hay que conducir unos 20 minutos hacia el interior por la carretera estatal 11 (State Highway 11) hasta Kawakawa, donde enlaza con la carretera estatal 1 (State Highway 1). La estación se encuentra en el 102 de Gillies Street, la calle principal. Lo más práctico es ir en coche o contratar una excursión con recogida.
   - q: ¿Cuándo funciona el tren?
-    a: El recinto abre de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm. Las salidas de los trenes siguen un horario aparte que puede variar según la temporada, por lo que es aconsejable consultar la web oficial el mismo día.
+    a: Guíese por el horario de los trenes, que cambia según la temporada. En verano salen de Kawakawa dos trenes al día, a las 11am y a las 2:30pm, los siete días de la semana. Los servicios privados y las escalas de cruceros pueden alterar el horario, así que consulte el calendario de reservas en la web oficial.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: El trayecto en sí es breve. Si además quiere visitar los baños Hundertwasser y Te Hononga, a un corto paseo por Gillies Street, y las cercanas cuevas de gusanos luminosos de Kawiti (Kawiti Glowworm Caves), calcule media jornada.
   - q: ¿Suele haber mucha gente?
@@ -46,11 +46,11 @@ Otras formas de llegar:
 
 ## Cómo interpretar el horario antes de ir
 
-El horario de apertura de la estación no coincide con el de salida de los trenes. El recinto figura como abierto de lunes a jueves de 8am–5pm y de viernes a domingo de 9:30am–3:30pm; es decir, el fin de semana la jornada es más corta.
+Organice la visita en función del horario de los trenes, no del de apertura de la estación. En verano salen de Kawakawa dos trenes al día, a las 11am y a las 2:30pm, los siete días de la semana.
 
-Las líneas históricas como esta suelen modificar sus días de servicio según la temporada. Además, los trayectos dependen de la disponibilidad de los equipos de voluntarios y del material rodante. En la web oficial del ferrocarril se publican los horarios de salida, las tarifas y los recorridos especiales. Consúltela el mismo día de la visita, no la semana anterior.
+Las líneas históricas como esta suelen modificar sus días de servicio según la temporada. Además, los trayectos dependen de la disponibilidad de los equipos de voluntarios y del material rodante. En la web oficial del ferrocarril se publican los horarios de salida, las tarifas y los recorridos especiales. Reserve allí también sus plazas, ya que los servicios privados y las escalas de cruceros pueden hacer que se agoten las plazas de un tren o que se modifique el servicio.
 
-Si va en fin de semana, procure llegar bastante antes de las 3:30pm. Esos días el recinto cierra antes, y si se retrasa podría acabar viendo partir el último tren desde el andén.
+Llegue a la estación 15 minutos antes de la salida de su tren. Si pierde el de la tarde, no habrá otro ese día.
 
 ## El embarque en Gillies Street
 

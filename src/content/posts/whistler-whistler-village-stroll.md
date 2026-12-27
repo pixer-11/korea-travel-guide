@@ -47,13 +47,14 @@ faq:
   - q: How long does it take to walk the Village Stroll?
     a: A relaxed loop takes about an hour. Plan on longer if you stop at Olympic Plaza, browse the shops or sit on a patio.
   - q: Is the Village Stroll open at night?
-    a: Yes. It's a public pedestrian walkway and is listed as open 24 hours. Shop and restaurant hours are separate, so check each one.
+    a: Yes. It's a public pedestrian walkway, so you can walk it at any hour. Shop and restaurant hours are separate, so check each one.
   - q: Where should I park to visit the Village Stroll?
     a: Most day visitors use the public day lots off Blackcomb Way, a short walk from the village. Current rates and rules are posted at the lots and on the Resort Municipality of Whistler website.
   - q: What is there to do near the Village Stroll?
     a: The Whistler Village Gondola, Olympic Plaza, the Audain Art Museum and the Squamish Lil'wat Cultural Centre are all within walking distance, and the paved Valley Trail runs through the area.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A street with no cars, built for ski boots

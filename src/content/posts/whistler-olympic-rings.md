@@ -69,7 +69,7 @@ faq:
   - q: When is the quietest time to visit the Olympic Rings in Whistler?
     a: On weekends it is quietest from 7am to 8am and from 12pm to 1pm. Avoid 1pm to 11pm on weekends, the busiest stretch, when people queue for photos.
   - q: Are the Olympic Rings open at night?
-    a: Yes. The sculpture stands in open-air Whistler Olympic Plaza and is listed as open 24 hours, with no gate or ticket.
+    a: Yes. The sculpture stands in open-air Whistler Olympic Plaza, with no gate or ticket, so you can see it at any hour.
   - q: Where exactly are the rings?
     a: In Whistler Olympic Plaza at 4163 Village Stroll, inside the pedestrian-only Whistler Village and a few minutes' walk from the Whistler and Blackcomb gondola bases.
   - q: Where do I park to see the Olympic Rings?
@@ -78,6 +78,7 @@ faq:
     a: About 15–30 minutes for photos. Add time for the winter skating rink or a summer event, or for the nearby Audain Art Museum and Whistler Public Library.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Five rings, one medal plaza
@@ -103,7 +104,7 @@ The sculpture is a public artwork in an open plaza, so there is no ticket, no ga
 
 Expect a loose, informal queue in the busy hours. Groups take turns standing in front of the rings, so keep your session short when others are waiting. Offering to take a photo for the group behind you is common, and they will usually do the same for you. Climbing on the sculpture is discouraged.
 
-For the full ring with the peaks above it, stand well back toward the far side of the plaza. A wide-angle setting helps. In winter the rink boards can get into the frame, so shoot from a slight angle.
+To fit all five rings in the frame with the peaks above them, stand well back toward the far side of the plaza. A wide-angle setting helps. In winter the rink boards can get into the frame, so shoot from a slight angle.
 
 ## Around the plaza
 

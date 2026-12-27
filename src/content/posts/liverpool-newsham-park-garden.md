@@ -37,12 +37,12 @@ place:
 tags:
   - "liverpool"
   - "park"
-quickAnswer: Newsham Park & Garden is a Victorian park in Liverpool's Tuebrook and Fairfield area, about two miles east of the city centre, founded in 1868 and built around a fishing lake, wide lawns and big old buildings along its edges. Plan on one to two hours for a loop of the lake and paths. It's listed as open 7am–10pm, but park hours can shift through the year, so check before you set out late.
+quickAnswer: Newsham Park & Garden is a Victorian park in Liverpool's Tuebrook and Fairfield area, about two miles east of the city centre, founded in 1868 and built around a fishing lake, wide lawns and big old buildings along its edges. Plan on one to two hours for a loop of the lake and paths. Come in daylight, because some of the edges are quiet after dark.
 faq:
   - q: Where is Newsham Park & Garden in Liverpool?
     a: It's on Gardner's Drive, Liverpool L6 7UN, in the Tuebrook and Fairfield area about two miles east of the city centre, between Kensington and West Derby.
   - q: What are the opening hours?
-    a: It's listed as open 7am–10pm. Park hours can change through the year, so check the Liverpool City Council website before an early or late visit.
+    a: Opening times are usually given as 7am–10pm. Park hours can change through the year, so check the Liverpool City Council website before an early or late visit.
   - q: How long should I spend there?
     a: One to two hours is enough for a loop of the lake, the main avenues and a look at the Victorian buildings on the edges. Allow longer if you're bringing a picnic or children for the playground.
   - q: Can I go inside Newsham Park Hospital?
@@ -51,6 +51,7 @@ faq:
     a: Anfield stadium and Stanley Park are a short bus ride or about half an hour's walk north. Expect heavy traffic and crowds on Liverpool FC match days.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A Victorian park on the city's east side
@@ -86,9 +87,9 @@ On foot from Lime Street it's a walk of roughly 40 minutes, mostly through ordin
 
 This is a local park first, and the etiquette follows from that. Keep to the paths near the angling pegs. Dogs are everywhere, so keep yours under control near the playground and the wildfowl. Fishing has its own permit arrangements, so check with the city council before you bring a rod.
 
-There's no admission charge or ticket desk. You just walk in. Facilities are limited, so bring your own drinks and snacks, and take your rubbish home if the bins are full. Mornings after the 7am opening tend to belong to runners and dog walkers. Sunny weekend afternoons draw families to the lawns and playground.
+There's no admission charge or ticket desk. You just walk in. Facilities are limited, so bring your own drinks and snacks, and take your rubbish home if the bins are full. Early mornings tend to belong to runners and dog walkers. Sunny weekend afternoons draw families to the lawns and playground.
 
-Treat it as a daytime walk. The listed hours run until 10pm, but the paths are long and some of the edges are quiet after dark. A circuit before dusk is the more comfortable choice for a first visit.
+Treat it as a daytime walk. The paths are long, and some of the edges are quiet after dark. A circuit before dusk is the more comfortable choice for a first visit.
 
 ## Pairing it with Anfield and Stanley Park
 

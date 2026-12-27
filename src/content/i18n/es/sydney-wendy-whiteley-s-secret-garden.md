@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-wendy-whiteley-s-secret-garden
-srcHash: '90c071da05cd'
+srcHash: '772b0d03a2fd'
 title: 'Jardín Secreto de Wendy Whiteley: guía de viaje de Sídney (4.8★)'
 description: 'En Lavender Bay, North Sydney, junto a Luna Park y a unos 10 minutos a pie de la estación de Milsons Point, se encuentra el Jardín Secreto de Wendy Whiteley, un jardín público gratuito que nunca cierra. Valoración de 4.8★ (3,711 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Secreto de Wendy Whiteley (Wendy Whiteley's Secret Garden) es un jardín público de acceso gratuito y abierto a todas horas. Está en Lavender Bay, North Sydney, al lado de Luna Park y a unos 10 minutos a pie de la estación de Milsons Point. La mayor afluencia se registra los fines de semana entre las 9am y las 6pm; si va entre semana, o bien temprano o a última hora durante el fin de semana, tendrá los bancos y los atisbos del puerto casi solo para usted. Calcule entre 45 minutos y una hora, o algo más si lleva comida para un pícnic.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Evite los fines de semana entre las 9am y las 6pm, la franja de mayor afluencia según la previsión. Entre semana suele haber más calma. Si va en fin de semana, llegue antes de las 9am o después de las 6pm, con luz suficiente para recorrer los senderos empinados.
   - q: ¿Está abierto el jardín por la noche?
-    a: Figura como abierto las 24 horas todos los días y no tiene puerta. Aun así, los senderos son empinados, irregulares y muy sombríos, de modo que la visita de día es, con diferencia, la más segura y la que más se disfruta.
+    a: No tiene puerta, así que puede visitarlo a cualquier hora. Aun así, los senderos son empinados, irregulares y muy sombríos, de modo que la visita de día es, con diferencia, la más segura y la que más se disfruta.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con 45 minutos o una hora basta para recorrer todos los senderos y contemplar las vistas del puerto. Si lleva un pícnic para las zonas de césped de abajo, quédese más rato.
   - q: ¿Qué más hay por los alrededores?
@@ -51,7 +51,7 @@ Por el borde del jardín pasan los trenes que van y vienen de Milsons Point, y s
 
 El jardín se llena los fines de semana. Según la afluencia habitual, la franja de más movimiento va de **9am a 6pm los sábados y domingos**. A esas horas, los mejores bancos están ocupados y por los senderos estrechos se avanza despacio y en fila india.
 
-Si solo puede ir en fin de semana, acuda antes de las 9am o después de las 6pm. Aunque figura como abierto las 24 horas, los senderos son empinados y están en sombra, así que conviene llegar con luz suficiente para ver dónde se pisa.
+Si solo puede ir en fin de semana, acuda antes de las 9am o después de las 6pm. El jardín no tiene puerta ni hora de cierre, pero los senderos son empinados y están en sombra, así que conviene llegar con luz suficiente para ver dónde se pisa.
 
 En general, entre semana es mejor opción, y es más probable que encuentre un claro para usted solo.
 

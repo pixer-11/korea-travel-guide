@@ -45,43 +45,21 @@ place:
 tags:
   - mong kok
   - old quarter
-quickAnswer: >-
-  618 Shanghai Street in Mong Kok is a row of pre-war Kowloon shophouses that
-  Hong Kong's Urban Renewal Authority restored and turned into a dining and
-  retail block. It is open daily from 11am to 11pm, and the listed address is
-  2/F, 618 Shanghai St. Walk west from Mong Kok MTR, give yourself 30 to 60
-  minutes, and check the current tenant list before you go, because the shops
-  and restaurants inside change.
+quickAnswer: 618 Shanghai Street in Mong Kok is a row of pre-war Kowloon shophouses that Hong Kong's Urban Renewal Authority restored and turned into a dining and retail block. It is open daily from 11am to 11pm, and the address is 618 Shanghai Street. Walk west from Mong Kok MTR, give yourself 30 to 60 minutes, and check the current tenant list before you go, because the shops and restaurants inside change.
 faq:
   - q: What is 618 Shanghai Street?
-    a: >-
-      It is a row of pre-war tong lau shophouses on Shanghai Street in Mong Kok.
-      The Urban Renewal Authority restored them and converted them into a block
-      of shops and restaurants. The listed address is 2/F, 618 Shanghai St, Mong
-      Kok, Kowloon.
+    a: It is a row of pre-war tong lau shophouses on Shanghai Street in Mong Kok. The Urban Renewal Authority restored them and converted them into a block of shops and restaurants. The address is 618 Shanghai Street, Mong Kok, Kowloon.
   - q: How do I get there from the MTR?
-    a: >-
-      Take the Tsuen Wan or Kwun Tong line to Mong Kok station. Leave towards
-      Argyle Street and Langham Place, then walk west past Nathan Road to
-      Shanghai Street. The walk takes about five to ten minutes.
+    a: Take the Tsuen Wan or Kwun Tong line to Mong Kok station. Leave towards Argyle Street and Langham Place, then walk west past Nathan Road to Shanghai Street. The walk takes about five to ten minutes.
   - q: What are the opening hours?
-    a: >-
-      The block is listed as open every day from 11am to 11pm, with no closing
-      day. Individual restaurants inside may stop serving earlier, so check with
-      the tenant you plan to visit.
+    a: The block is open every day from 11am to 11pm, with no closing day. Individual restaurants inside may stop serving earlier, so check with the tenant you plan to visit.
   - q: How long should I spend there?
-    a: >-
-      Allow 30 to 60 minutes to look at the façade and walk the floors. Allow
-      longer if you eat inside. Most visitors combine it with a walk south along
-      Shanghai Street towards Yau Ma Tei and Temple Street Night Market.
+    a: Allow 30 to 60 minutes to look at the façade and walk the floors. Allow longer if you eat inside. Most visitors combine it with a walk south along Shanghai Street towards Yau Ma Tei and Temple Street Night Market.
   - q: What else is nearby?
-    a: >-
-      Langham Place is close to Mong Kok MTR. Ladies' Market on Tung Choi Street
-      is east across Nathan Road. The kitchenware shops of lower Shanghai Street
-      and Temple Street Night Market are a walk south in Yau Ma Tei.
+    a: Langham Place is close to Mong Kok MTR. Ladies' Market on Tung Choi Street is east across Nathan Road. The kitchenware shops of lower Shanghai Street and Temple Street Night Market are a walk south in Yau Ma Tei.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-11'
+updatedDate: '2026-12-28'
 ---
 
 ## A Row of Tong Lau That Survived
@@ -102,9 +80,9 @@ Then go inside and notice how the old structures meet the newer circulation adde
 
 ## Up to the Second Floor
 
-The listed address is the 2/F. Don't stop at the ground-floor units; take the stairs or lift up. The upper floors are where you best understand the original shophouses, as the old living spaces now hold shops or tables.
+Don't stop at the ground-floor units; take the stairs or lift up. The upper floors are where you best understand the original shophouses, as the old living spaces now hold shops or tables.
 
-What fills those floors depends on the current tenants. Since opening, the block has held a changing mix of restaurants, cafés and small retailers, and leases turn over. Before you plan a meal around a particular name, check the directory posted at the entrance or the venue's own listing.
+What fills those floors depends on the current tenants. Since opening, the block has held a changing mix of restaurants, cafés and small retailers, and leases turn over. Before you plan a meal around a particular name, check the directory posted at the entrance or the venue's own website.
 
 Reviews are generally positive and consistently decent. Treat it as a pleasant, slightly unusual stop rather than a destination in its own right.
 
@@ -135,7 +113,7 @@ A few habits make the visit smoother:
 - **Pay the Hong Kong way.** An Octopus card or a bank card works in most modern shops and cafés. Keep some cash for smaller traditional shops along the rest of the street.
 - **Don't add a tip on top.** Hong Kong sit-down restaurants usually put a service charge on the bill. Rounding up is optional, and nobody expects you to leave extra.
 - **Ask before you photograph inside.** The façade is public, but individual shops are private businesses. A quick gesture at your camera is usually enough.
-- **Expect a wait at peak mealtimes.** In Hong Kong restaurants, staff typically seat you, take your party size and may share tables. Wait at the door rather than walking in to claim a seat.
+- **Expect a wait at peak mealtimes.** In Hong Kong restaurants, staff typically ask how many are in your party and may seat you at a shared table. Wait at the door rather than walking in to claim a seat.
 - **Use the stairs.** The lifts are small and slow in old-structure buildings like this, and walking up lets you see each floor.
 
 Speaking a few words of Cantonese helps but isn't needed. Staff in Mong Kok are used to visitors who point and smile.

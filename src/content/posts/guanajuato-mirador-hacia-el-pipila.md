@@ -59,19 +59,20 @@ faq:
   - q: When is the quietest time to visit?
     a: On weekends it's calmest from 7am–9am and again from 3pm–4pm. Avoid 9am–1pm, 7pm–8pm and 10pm–11pm, which are the usual peaks.
   - q: Can I visit at night?
-    a: Yes. The lookout is listed as open 24 hours, and the city looks good lit up. The funicular has its own hours, which are posted at the station, so check them before you rely on it to get down.
+    a: Yes. The lookout never closes, and the city looks good lit up. The funicular has its own hours, which are posted at the station, so check them before you rely on it to get down.
   - q: How long should I spend there?
     a: About 30–45 minutes for the views and photos. Add 20 minutes or so if you walk up or down.
   - q: What's nearby?
     a: Teatro Juárez and Jardín de la Unión are at the foot of the hill. The Basilica, the University of Guanajuato and the Alhóndiga de Granaditas, the building El Pípila set on fire, are all within walking distance.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 ## A torch-bearer over the rooftops
 
 The statue faces the city, so you see its back as you climb. El Pípila is carved in pinkish cantera stone, a torch raised in one fist. Juan José de los Reyes Martínez, a miner, is remembered for strapping a stone slab to his back on 28 September 1810. With that shield he reached the door of the Alhóndiga de Granaditas and set it alight.
 
-That act opened the first major insurgent victory of the War of Independence. The monument honours it from the slope of Cerro de San Miguel. Below the terrace railing, the whole centre packs into one ravine:
+That act paved the way for the first major insurgent victory of the War of Independence. The monument honours it from the slope of Cerro de San Miguel. Below the terrace railing, the whole centre packs into one ravine:
 
 - The yellow-and-red Basilica of Our Lady of Guanajuato
 - The white facade and steps of the University of Guanajuato
@@ -86,9 +87,9 @@ The free route is on foot. Signed alleys such as Callejón del Calvario climb fr
 
 ## Timing the light and the crowd
 
-The lookout is listed as open 24 hours. It's quietest on weekends from 7am–9am, when the valley is still in soft light and the terrace is nearly empty. A second calm window comes from 3pm–4pm.
+The lookout is open at all hours. It's quietest on weekends from 7am–9am, when the valley is still in soft light and the terrace is nearly empty. A second calm window comes from 3pm–4pm.
 
-Try not to arrive between 9am and 1pm on a weekend. That's when the terrace railing gets three people deep. Evenings bring two more surges, at 7pm–8pm and 10pm–11pm, as people come up for the lit-up domes. If you want night views, go just before 7pm and leave before the second rush.
+Try not to arrive between 9am and 1pm on a weekend. That's when the terrace railing gets three people deep. Evenings bring two more surges, at 7pm–8pm and 10pm–11pm, as people come up for the lit-up domes. If you want night views without the crush, go after 8pm and leave before 10pm.
 
 Thirty to forty-five minutes covers the views, photos and a snack. Give it longer if you walk both ways.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: birmingham-victoria-square
-srcHash: '4d205fd0519b'
+srcHash: 'b1ec96d137bf'
 title: 'Victoria Square: guía de viaje de Birmingham (4.7★)'
 description: 'En lo alto de New Street, en pleno centro de Birmingham (B1 1BD), se abre Victoria Square, una plaza cívica gratuita y de acceso libre que enmarcan la victoriana Council House y el Town Hall con su columnata. Valoración de 4.7★ (151 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de New Street, en pleno centro de Birmingham (B1 1BD), se abre Victoria Square, una plaza cívica gratuita y de acceso libre que enmarcan la victoriana Council House y el Town Hall con su columnata. Con 20–40 minutos basta para ver la escultura conocida como Floozie in the Jacuzzi, la estatua de la reina Victoria y las fachadas; después puede seguir a pie hasta Chamberlain Square. La parada de tranvía Town Hall está justo al lado, y la estación de Birmingham New Street queda a un corto paseo cuesta abajo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a Victoria Square, en Birmingham?
     a: La parada Town Hall del West Midlands Metro está en la misma plaza. También puede subir a pie por New Street desde la estación de Birmingham New Street. Las estaciones de Snow Hill y Moor Street quedan igualmente a poca distancia andando.
   - q: ¿Está abierta Victoria Square por la noche?
-    a: Sí. Al ser una plaza pública, figura como abierta las 24 horas. Al caer la tarde, las fachadas de la Council House y del Town Hall se iluminan con focos.
+    a: Sí. Es una plaza pública sin puertas de acceso. Al caer la tarde, las fachadas de la Council House y del Town Hall se iluminan con focos.
   - q: ¿Cuánto tiempo conviene dedicar a Victoria Square?
     a: Para las esculturas y los edificios bastan 20–40 minutos. Si continúa hacia Chamberlain Square, Colmore Row y la catedral de San Felipe (St Philip's Cathedral), cuente con una hora más como mínimo.
   - q: ¿Qué es la Floozie in the Jacuzzi?
@@ -26,7 +26,7 @@ Más abajo, junto a la escalinata, los dos *Guardians* de Mistry montan guardia 
 
 ## Los edificios que la rodean
 
-Son dos fachadas las que marcan la escala del lugar:
+Al recorrer la plaza, fíjese en estos lugares:
 
 - **La Council House** (1879): piedra de tono miel, un mosaico en el frontón y una torre del reloj a la que los vecinos llaman Big Brum.
 - **El Birmingham Town Hall** (inaugurado en 1834): un templo romano de mármol de Anglesey inspirado en el templo de Cástor y Pólux de Roma. Sigue funcionando como sala de conciertos.
@@ -39,7 +39,7 @@ Colóquese entre las columnas del Town Hall y mire hacia atrás, New Street abaj
 Victoria Square es un espacio público abierto las 24 horas, sin verjas ni entradas.
 
 - **Tranvía:** la parada Town Hall del West Midlands Metro está en el borde mismo de la plaza.
-- **Tren:** desde Birmingham New Street se llega con un corto paseo cuesta arriba por New Street. Snow Hill y Moor Street también quedan a distancia razonable a pie.
+- **Tren:** desde la estación de Birmingham New Street se llega con un corto paseo cuesta arriba por New Street. Snow Hill y Moor Street también quedan a distancia razonable a pie.
 - **Tiempo necesario:** 20–40 minutos solo para la plaza. Si añade Chamberlain Square y, más allá, el Jewellery Quarter, reserve más tiempo.
 
 A primera hora de la mañana, antes de que abran los comercios de New Street y aumente el gentío, la plaza se percibe amplia y despejada. De noche, con la Council House y el Town Hall iluminados, la arenisca y el mármol cobran un aspecto muy distinto. A finales de otoño y en diciembre, el mercado navideño de Birmingham suele extenderse por esta zona del centro; consulte la agenda municipal de eventos para conocer la distribución de cada año.

@@ -84,26 +84,15 @@ quickAnswer: >-
   best-known walls.
 faq:
   - q: When is the quietest time to see Penang Street Art?
-    a: >-
-      7am to 9am, on weekdays and weekends alike. Avoid 10am to 11pm on
-      weekends, when queues build at the famous murals.
+    a: 7am to 9am, on weekdays and weekends alike. Avoid 10am to 11pm on weekends, when queues build at the famous murals.
   - q: Is Penang Street Art open at night?
-    a: >-
-      Yes. The murals are outdoors on public streets and listed as open 24
-      hours, but daylight is best for photos.
+    a: Yes. The murals are outdoors on public streets, so you can see them at any hour, but daylight is best for photos.
   - q: How long does the mural walk take?
-    a: >-
-      Allow two to three hours to cover Armenian Street, Cannon Street, Ah Quee
-      Street and Beach Street on foot, plus stops.
+    a: Allow two to three hours to cover Armenian Street, Cannon Street, Ah Quee Street and Beach Street on foot, plus stops.
   - q: How do I get to the murals?
-    a: >-
-      Take the ferry from Butterworth to Weld Quay and walk, or ride the free
-      CAT shuttle bus around the heritage zone. You can also book a Grab to
-      Armenian Street.
+    a: Take the ferry from Butterworth to Weld Quay and walk, or ride the free CAT shuttle bus around the heritage zone. You can also book a Grab to Armenian Street.
   - q: What else is near the street art?
-    a: >-
-      Khoo Kongsi, Kapitan Keling Mosque, Chew Jetty and Cheong Fatt Tze Mansion
-      are all within walking distance in George Town's old quarter.
+    a: Khoo Kongsi, Kapitan Keling Mosque, Chew Jetty and Cheong Fatt Tze Mansion are all within walking distance in George Town's old quarter.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'

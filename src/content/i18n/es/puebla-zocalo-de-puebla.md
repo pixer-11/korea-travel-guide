@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puebla-zocalo-de-puebla
-srcHash: '5131c4baf880'
+srcHash: '915caf912a21'
 title: 'Zócalo de Puebla: guía de viaje (4.7★)'
 description: Plaza principal del Centro Histórico de Puebla, el Zócalo tiene la catedral en su costado sur y portales en los otros tres. Con 4.7★ (110,044 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Zócalo es la plaza principal del Centro Histórico de Puebla. La catedral de la ciudad ocupa su costado sur y en los otros tres se alinean los portales. Abre las 24 horas y recorrerlo no cuesta nada. Si busca tranquilidad, vaya entre las 7am y las 9am. Los fines de semana, de 12pm–11pm, se llena de gente, así que conviene evitar esa franja.
@@ -9,7 +9,7 @@ faq:
   - q: ¿A qué hora está más tranquilo el Zócalo de Puebla?
     a: Entre las 7am y las 9am, tanto entre semana como en fin de semana. Los fines de semana de 12pm–11pm hay más gente que en cualquier otro momento, así que más vale evitarlos.
   - q: ¿Se puede visitar el Zócalo de noche?
-    a: 'Sí. Figura como abierto las 24 horas todos los días, de modo que puede pasear por la plaza cuando ya ha oscurecido. La catedral, en cambio, tiene su propio horario: consúltelo en la entrada.'
+    a: 'Sí. La plaza nunca cierra, de modo que puede pasear por ella cuando ya ha oscurecido. La catedral, en cambio, tiene su propio horario: consúltelo en la entrada.'
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una hora le alcanza para recorrer la plaza y entrar un momento en la catedral. Si además quiere conocer la Biblioteca Palafoxiana, Santo Domingo y la Calle de los Dulces, resérvese medio día.
   - q: ¿Cómo se llega desde la Ciudad de México?
@@ -26,7 +26,7 @@ El centro de la plaza está trazado con andadores y bancas a la sombra de los á
 
 ## Horarios y momentos de mayor afluencia
 
-La plaza figura como abierta las 24 horas, todos los días de la semana. Al tratarse de un espacio público sin rejas, la fachada de la catedral puede contemplarse tanto al amanecer como de noche.
+La plaza en sí nunca cierra. Al tratarse de un espacio público sin rejas, la fachada de la catedral puede contemplarse tanto al amanecer como de noche.
 
 - **Más tranquilo:** de 7am–9am, entre semana y también en fin de semana. Es el mejor momento para fotografiar la fuente y las torres sin gente de por medio.
 - **Más concurrido:** los fines de semana de 12pm–11pm. No queda una banca libre y los vendedores ocupan los andadores. Si solo puede ir en sábado o domingo, madrugue o prepárese para compartir la plaza.

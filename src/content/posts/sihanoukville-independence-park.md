@@ -75,12 +75,12 @@ faq:
       stop, so it's a calm break from the beach strip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-27'
 ---
 
 Independence Park sits on the hill above Occheuteal Beach, built around the stupa-shaped Independence Monument that Cambodia raised to mark its 1953 break from French rule. The monument itself, a tiered concrete tower styled after Angkorian temple spires, is the whole reason the park exists; everything else is grass, paths and a view.
 
-There's no ticket booth and no gate that locks, since it's listed as open 24 hours every day. That also means there's no official cutoff for lighting or upkeep after dark, so most visitors treat it as a daytime and dusk spot rather than a place to linger post-midnight.
+There's no ticket booth and no gate that locks, so you can walk in at any hour. That also means there's no official cutoff for lighting or upkeep after dark, so most visitors treat it as a daytime and dusk spot rather than a place to linger post-midnight.
 
 ## The monument and the view
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: granada-la-alcaiceria
-srcHash: '054d3f0f4427'
+srcHash: '837552136bd4'
 title: 'La Alcaicería: guía de viaje de Granada (4.5★)'
 description: 'En pleno Centro de Granada, junto a la Catedral y la Capilla Real, se encuentra La Alcaicería, el antiguo barrio nazarí del mercado de la seda: unas pocas callejuelas estrechas a las que se entra desde la calle Reyes Católicos. Valoración de 4.5★ (659 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno Centro de Granada, encajada entre la Catedral y la Capilla Real, se encuentra La Alcaicería, el antiguo barrio nazarí del mercado de la seda. Son unas pocas callejuelas estrechas a las que se accede desde la calle Reyes Católicos. Al tratarse de vías públicas, pueden recorrerse a cualquier hora, aunque cada tienda tiene su propio horario. Bastan entre 20–40 minutos para verla, y conviene combinar la visita con la Capilla Real, la plaza de Bib-Rambla y el Corral del Carbón, todos a pocos minutos a pie.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente La Alcaicería en Granada?
     a: Está en el distrito Centro y se entra por la calle Reyes Católicos 12. Sus callejuelas discurren entre la Catedral y la Capilla Real, por un lado, y la calle Zacatín, por el otro. La plaza de Bib-Rambla queda a un minuto.
   - q: ¿Se puede visitar La Alcaicería de noche?
-    a: Sí. Como sus callejuelas son vías públicas, figuran como abiertas las 24 horas y pueden recorrerse en cualquier momento. Cada tienda, sin embargo, fija su propio horario, de modo que si piensa comprar es mejor ir de día.
+    a: Sí. Como sus callejuelas son vías públicas, pueden recorrerse en cualquier momento. Cada tienda, sin embargo, fija su propio horario, de modo que si piensa comprar es mejor ir de día.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con unos 20–40 minutos se recorren las callejuelas sin prisa, curioseando. Si se suman la Capilla Real, la Madraza y el Corral del Carbón, que están al lado, sale un paseo de dos horas por el centro.
   - q: ¿Se puede regatear en las tiendas?

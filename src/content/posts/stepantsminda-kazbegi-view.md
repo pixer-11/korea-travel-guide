@@ -62,7 +62,7 @@ updatedDate: '2026-12-27'
 
 Stepantsminda is built around one view. Mount Kazbek's glaciated cone rises above 5,000 metres to the west. Gergeti Trinity Church, a 14th-century stone church, sits alone on the green ridge between the town and the peak.
 
-Kazbegi View is listed as a hotel at plus code MJ2X+PM2, on an unnamed road in town. It's a quiet, little-known option with consistently good reviews, nothing like the big hotel brands. The reason to stay overnight is simple: day-trippers from Tbilisi leave by late afternoon, so the town and the mountain get noticeably calmer in the evening and early morning.
+Kazbegi View is a hotel at plus code MJ2X+PM2, on an unnamed road in town. It's a quiet, little-known option with consistently good reviews, nothing like the big hotel brands. The reason to stay overnight is simple: day-trippers from Tbilisi leave by late afternoon, so the town and the mountain get noticeably calmer in the evening and early morning.
 
 ## The road up from Tbilisi
 

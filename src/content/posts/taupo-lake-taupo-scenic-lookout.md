@@ -74,9 +74,10 @@ faq:
   - q: How long should I spend there?
     a: Most people stay 15–30 minutes. Allow longer if you're waiting for cloud to lift off the mountains, or if you're adding Five Mile Bay beach just to the south.
   - q: Is the lookout open at night?
-    a: It's listed as open 24 hours, and weekend evenings from 8pm–11pm are among the quietest times. Bring a light and warm layers, because nights by the lake get cold.
+    a: You can stop at any hour, and weekend evenings from 8pm to 11pm are among the quietest times. Bring a light and warm layers, because nights by the lake get cold.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Water to the edge of the sky
@@ -111,17 +112,17 @@ Weekends are when it fills up. Try not to arrive between **9am and 3pm** on a Sa
 
 The early weekend slot is the best one. Morning air over the lake is often still. Ruapehu tends to be clearer before the afternoon cloud builds over the national park.
 
-## After dark on the lake's southern shore
+## After dark at the Wharewaka lookout
 
 Being open all night has its uses. The 8pm–11pm weekend window is quiet partly because most visitors don't think to come back after sunset. Away from the town-centre lights, the sky over the lake gets properly dark on moonless nights.
 
-Bring a torch or use your phone light, and stay back from any edge you can't see clearly. In winter and on the shoulder seasons, Taupō nights get cold quickly. The air off the lake will cut through a light jacket.
+Bring a torch or use your phone light, and stay back from any edge you can't see clearly. In winter and during the shoulder seasons, Taupō nights get cold quickly. The air off the lake will cut through a light jacket.
 
 ## Pulling in without blocking the view
 
 People treat this place as a short stop, not somewhere to linger for hours. A few habits keep it that way:
 
-- **Park fully off the road** and leave room for the next car. Most people only stay for a few minutes.
+- **Park fully off the road** and leave room for the next car.
 - **Take your photos, then step aside.** The best angle onto the mountains is popular, so don't stand in it while you scroll through your shots.
 - **Don't plan to buy food or coffee here.** Get supplies in the town centre or at Five Mile Bay's end of town before you come.
 - **Take your rubbish with you.** New Zealand's Tiaki Promise asks visitors to leave places as they found them, and an unstaffed lookout depends on people doing that.
@@ -129,7 +130,7 @@ People treat this place as a short stop, not somewhere to linger for hours. A fe
 
 Drones are tightly regulated in New Zealand, and the airport is close to this side of town. Check the rules before you put one up.
 
-## Making a loop of the southern shore
+## Making a loop from Wharewaka
 
 The lookout works best as one stop in a short loop. Five Mile Bay, just to the south, has a long, shallow, sandy beach and is one of the easier places in Taupō to wade into the lake. Further on, the road toward Waitahanui follows the shoreline, with more lake views and fly-fishers standing in the river mouths.
 

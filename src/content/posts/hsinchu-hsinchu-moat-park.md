@@ -60,7 +60,7 @@ place:
 tags:
   - "hsinchu"
   - "night view"
-quickAnswer: "Hsinchu Moat Park is a long, narrow green strip that follows the old Qing-era city moat through Hsinchu's East District, a short walk from Hsinchu Station and Yingxi Gate (the East Gate). It is listed as open 24 hours. On weekends it's calmest between 7am and 8am and busiest from 11am to 10pm, so go early if you want the paths to yourself."
+quickAnswer: Hsinchu Moat Park is a long, narrow green strip that follows the old Qing-era city moat through Hsinchu's East District, a short walk from Hsinchu Station and Yingxi Gate (the East Gate). It's open around the clock. On weekends it's calmest between 7am and 8am and busiest from 11am to 10pm, so go early if you want the paths to yourself.
 faq:
   - q: When is the quietest time to visit Hsinchu Moat Park?
     a: On weekends it's typically calmest between 7am and 8am. Avoid 11am–10pm on Saturdays and Sundays, which is usually the busiest stretch.
@@ -99,7 +99,7 @@ Hsinchu Station is the easy anchor. The 1913 Japanese-era building is the oldest
 
 - **By TRA train:** Hsinchu Station on the Western Line.
 - **From the High Speed Rail:** HSR Hsinchu Station is out in Zhubei. Transfer to the TRA Liujia Line, which runs straight into Hsinchu Station.
-- **Mapping it:** the listed address sits where Zhongyang Road meets Fuhou Street, on the northern stretch of the park.
+- **Mapping it:** the address is where Zhongyang Road meets Fuhou Street, on the northern stretch of the park.
 - **Payment:** an EasyCard covers the TRA and local buses.
 
 ## Seven o'clock on a Saturday

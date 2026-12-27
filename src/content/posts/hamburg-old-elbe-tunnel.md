@@ -1,6 +1,6 @@
 ---
 title: 'Old Elbe Tunnel: Hamburg Travel Guide (4.7★)'
-description: The Old Elbe Tunnel (St. Pauli Elbtunnel) runs under the Elbe from St. Pauli-Landungsbrücken in Hamburg to Steinwerder on the south bank, and it's listed as open 24 hours. 4.7★ (39,896 reviews). What visitors say, hours, and tips.
+description: The Old Elbe Tunnel (St. Pauli Elbtunnel) runs under the Elbe from St. Pauli-Landungsbrücken in Hamburg to Steinwerder on the south bank, and it's open around the clock. 4.7★ (39,896 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Hamburg
 category: attraction
@@ -68,12 +68,7 @@ place:
 tags:
   - hamburg
   - historic site
-quickAnswer: >-
-  The Old Elbe Tunnel (St. Pauli Elbtunnel) runs under the Elbe from St.
-  Pauli-Landungsbrücken in Hamburg to Steinwerder on the south bank, and it's
-  listed as open 24 hours. Weekdays are quiet from 7am to 11pm. On weekends, go
-  between 7am and 8am, because crowds build from 10am to 11pm. Allow about an
-  hour for the walk there and back plus the skyline view from the far side.
+quickAnswer: The Old Elbe Tunnel (St. Pauli Elbtunnel) runs under the Elbe from St. Pauli-Landungsbrücken in Hamburg to Steinwerder on the south bank, and it's open around the clock. Weekdays are quiet from 7am to 11pm. On weekends, go between 7am and 8am, because crowds build from 10am to 11pm. Allow about an hour for the walk there and back plus the skyline view from the far side.
 faq:
   - q: When is the quietest time to visit the Old Elbe Tunnel?
     a: On weekdays it's quiet from 7am to 11pm. On weekends, the calm window is 7am to 8am. Avoid weekends between 10am and 11pm, which is the busiest stretch.
@@ -82,12 +77,12 @@ faq:
   - q: How long does it take to walk through?
     a: Each tube is a little over 400 metres long, so it takes about 10 minutes each way. Allow around an hour if you want to look at the tiles and enjoy the skyline view from Steinwerder.
   - q: Is it open at night?
-    a: It's open day and night, every day. Renovation work sometimes closes one tube or a lift, so check before a late visit.
+    a: It's open day and night, every day except New Year's Eve, when it closes from 9pm to 4am. Renovation work sometimes closes one tube or a lift, so check before a late visit.
   - q: What else can I combine it with?
     a: A HADAG harbour ferry from the Landungsbrücken piers makes a good loop with the tunnel. St. Michaelis, the Rickmer Rickmers museum ship and the Elbphilharmonie are all within walking distance on the north bank.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Down Through the Copper Dome
@@ -117,7 +112,7 @@ From left to right you can pick out the Landungsbrücken pier halls, the spire o
 
 ## Timing the Crossing
 
-The tunnel is open at all hours, every day. That flexibility helps, because weekends are when it gets crowded.
+The tunnel is open at all hours, every day. The one exception is New Year's Eve, when it closes from 9pm to 4am. That flexibility helps, because weekends are when it gets crowded.
 
 On weekdays it's quiet across a long stretch, from 7am to 11pm. On Saturdays and Sundays the quiet window shrinks to 7am–8am. Try not to arrive between 10am and 11pm on a weekend. That's when tour groups and day-trippers fill the lifts and the tubes turn into a slow-moving procession.
 

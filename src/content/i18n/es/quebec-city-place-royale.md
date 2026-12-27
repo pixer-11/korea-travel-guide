@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-place-royale
-srcHash: 'b7fcf9b34d02'
+srcHash: '61cf55abdfe1'
 title: 'Place Royale: guía de viaje de la ciudad de Quebec (4.7★)'
 description: En la Ciudad Baja (Basse-Ville) del Viejo Quebec, sobre el terreno donde Samuel de Champlain fundó la ciudad en 1608, se encuentra Place Royale, una pequeña plaza empedrada. Con una valoración de 4.7★ (2,756 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y varios consejos.
 quickAnswer: Place Royale es una pequeña plaza empedrada de la Ciudad Baja (Basse-Ville) del Viejo Quebec. Ocupa el terreno donde Samuel de Champlain fundó la ciudad en 1608. Permanece abierta a todas horas, y los fines de semana los momentos más tranquilos son de 7am–8am y de 10pm–11pm. Conviene evitar la franja de 11am–8pm del fin de semana, cuando se llena de gente.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a Place Royale?
     a: Calcule entre 30 y 45 minutos para recorrer la plaza, ver el exterior de la iglesia y contemplar el mural de la Fresque des Québécois. Necesitará más tiempo si entra en la iglesia o si aprovecha para visitar también el Quartier Petit Champlain.
   - q: ¿Está abierta Place Royale por la noche?
-    a: Sí. Al tratarse de una plaza pública, figura como abierta las 24 horas. De hecho, la franja de 10pm–11pm del fin de semana es una de las más tranquilas.
+    a: Sí. Al tratarse de una plaza pública, puede cruzarla a cualquier hora. De hecho, la franja de 10pm–11pm del fin de semana es una de las más tranquilas.
 ---
 
 ## Donde nació Quebec
@@ -26,13 +26,13 @@ La plaza es tan pequeña que se cruza en menos de un minuto. La rodean por compl
 
 Todo el Viejo Quebec forma parte del Patrimonio de la Humanidad de la UNESCO desde 1985, pero pocos de sus rincones evocan tan fielmente la Nueva Francia del siglo XVII. La mayoría de los edificios que se ven hoy se restauraron o reconstruyeron durante la segunda mitad del siglo XX, respetando los antiguos cimientos y el estilo colonial francés.
 
-## Una iglesia que debe su nombre a dos asedios
+## Una iglesia que debe su nombre a dos victorias
 
 Esa iglesia es Notre-Dame-des-Victoires. Su construcción comenzó en 1688 y suele considerarse la iglesia de piedra más antigua de Norteamérica. Se levanta en el mismo solar que ocupaba la Habitation de Champlain.
 
 Su nombre resume sus primeros años de historia. En un principio se consagró como Notre-Dame-de-la-Victoire, después de que la ciudad resistiera en 1690 el ataque de la flota inglesa al mando de William Phips. En 1711, una segunda flota inglesa, dirigida por el almirante Walker, naufragó en el San Lorenzo a causa de una tormenta antes de poder atacar. A partir de entonces, el nombre pasó al plural.
 
-Los bombardeos británicos de 1759 la dejaron reducida a sus muros, y más tarde fue reconstruida. Una vez dentro, mire hacia arriba: del techo de la nave cuelga la maqueta de un barco, una ofrenda votiva muy habitual en las parroquias de tradición marinera. Como sigue en funcionamiento como iglesia parroquial, el horario de visitas depende de los oficios. Si quiere entrar, consulte la información de la parroquia antes de organizar la visita.
+Los bombardeos británicos de 1759 la dejaron reducida a sus muros, y más tarde fue reconstruida. Una vez dentro, mire hacia arriba: del techo de la nave cuelga la maqueta de un barco, una ofrenda votiva muy habitual en las parroquias de tradición marinera. Como sigue en funcionamiento como iglesia parroquial, el horario de visitas depende de los oficios. Si quiere entrar, consulte la página web de la parroquia antes de organizar la visita.
 
 ## Cómo leer la plaza
 

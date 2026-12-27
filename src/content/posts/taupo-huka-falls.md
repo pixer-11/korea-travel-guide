@@ -45,6 +45,7 @@ faq:
     a: "Aratiatia Rapids, with its scheduled dam releases, Craters of the Moon geothermal walk, Huka Prawn Park and Wairakei Terraces are all a few minutes' drive away in the Wairakei area."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A wide river forced through a slot
@@ -67,7 +68,7 @@ What you'll find:
 
 ## Getting there from Taupō
 
-The falls are about a 5-minute drive north of central Taupō. Take State Highway 1 north and turn onto Huka Falls Road, which runs past the falls and the Huka Lodge turn-off. The address is listed as Wairakei, the geothermal area north of town.
+The falls are about a 5-minute drive north of central Taupō. Take State Highway 1 north and turn onto Huka Falls Road, which runs past the falls and the Huka Lodge turn-off. The address is in Wairakei, the geothermal area north of town.
 
 The better approach is on foot. The Huka Falls Walkway starts at Spa Thermal Park on County Avenue and follows the river north, mostly through kānuka scrub with the water in view. Allow about an hour each way at a relaxed pace. Near the start, Otumuheke Stream is a hot stream where it meets the cold Waikato. Locals and visitors both soak there, and on the way back it's the best stop of the walk.
 

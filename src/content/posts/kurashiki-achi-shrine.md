@@ -23,23 +23,22 @@ gallery:
 place:
   id: ChIJm4wn0DhWUTURnE-3zlklpf8
   name: Achi Shrine
-  address: '12-1 Honmachi, Kurashiki, Okayama 710-0054, Japan'
+  address: 12-1 Honmachi, Kurashiki, Okayama 710-0054, Japan
   rating: 4.4
   userRatingsTotal: 2513
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18421170918479318940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18421170918479318940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.597481699999996
   lng: 133.7734765
   phone: +81 86-425-4898
   openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
     updated: 2026-11-07T00:00:00.000Z
     weekdayQuiet:
@@ -54,10 +53,11 @@ place:
       - 15
       - 16
     venueId: ven_3866706c6b6c7a332d456e52555455576844306e77346d4a496843
+  hoursSource: https://achi.or.jp/guidance/access/
 tags:
   - kurashiki
   - top attraction
-quickAnswer: Achi Shrine sits on Tsurugatayama hill above the Bikan Historical Quarter in Kurashiki, a steep stone-stair climb from the canal streets of Honmachi. It is listed as open 9am–5pm. The quietest window is usually 4pm–5pm on weekdays, and weekends tend to stay busy all day from 9am to 5pm.
+quickAnswer: Achi Shrine sits on Tsurugatayama hill above the Bikan Historical Quarter in Kurashiki, a steep stone-stair climb from the canal streets of Honmachi. You can visit at any hour, and the counter for charms and seals is open 9am–5pm. The quietest window is usually 4pm–5pm on weekdays, and weekends tend to stay busy all day from 9am to 5pm.
 faq:
   - q: When is the quietest time to visit Achi Shrine?
     a: Weekdays between 4pm and 5pm are usually the calmest. On weekends it tends to stay busy the whole time from 9am to 5pm, so a weekday visit is the better bet.
@@ -68,10 +68,10 @@ faq:
   - q: How long should I spend there?
     a: Allow 45 minutes to an hour for the climb, the halls, the sacred boulders and the view over the old town. Allow more if the wisteria is in bloom.
   - q: Can I see the sunset from Achi Shrine?
-    a: The shrine is known for its sunset views over Kurashiki. It lists hours of 9am–5pm, and those can change by season, so check the official site for the month you are visiting before planning around sunset.
+    a: Yes. The shrine is known for its sunset views over Kurashiki, and you can visit the grounds at any hour, so a sunset visit works in any season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-07'
+updatedDate: '2026-12-28'
 ---
 
 ## Above the rooftops of Honmachi
@@ -90,11 +90,11 @@ Three things draw people up the hill. Each rewards a slightly different kind of 
 
 ## Timing your climb
 
-The listed schedule is 9am–5pm every day. Shrine hours, and especially the shrine office hours, can shift with the season and on festival days. Check the official site for the month you are going.
+You can walk up to worship at any hour. The counter for charms and seals is open 9am–5pm every day, and formal prayers are held from 9am to 3:15pm.
 
 Weekends are the hard part. Foot traffic typically stays high from 9am right through to 5pm on Saturdays and Sundays, so you will be sharing the stairs and the viewpoint. If you can, go on a weekday instead.
 
-The calmest window is usually 4pm–5pm on weekdays. That late slot also gives you lower, warmer light over the rooftops. In late autumn and winter, when the days are short, sunset comes close to the end of the listed hours. In other months, ask the shrine office or check the official site before planning a sunset visit.
+The calmest window is usually 4pm–5pm on weekdays. That late slot also gives you lower, warmer light over the rooftops. The grounds don't close, so you can stay on for the sunset in any season. The stone stairs are steep, so bring a small light for the way down.
 
 ## At the offering hall
 

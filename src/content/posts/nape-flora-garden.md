@@ -1,6 +1,6 @@
 ---
 title: "Flora Garden: NAPE Travel Guide (4.2★)"
-description: Flora Garden (Jardim da Flora) is a free-to-wander park on Avenida de Sidónio Pais in Macau's NAPE listing, at the foot of Guia Hill, best known as the base of the tiny Guia Cable Car. 4.2★ (597 reviews). What visitors say, hours, and tips.
+description: Flora Garden (Jardim da Flora) is a free-to-wander park on Avenida de Sidónio Pais in Macau, at the foot of Guia Hill, best known as the base of the tiny Guia Cable Car. 4.2★ (597 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "NAPE"
 category: "attraction"
@@ -64,12 +64,12 @@ place:
 tags:
   - "nape"
   - "park"
-quickAnswer: "Flora Garden (Jardim da Flora) is a free-to-wander park on Avenida de Sidónio Pais in Macau's NAPE listing, at the foot of Guia Hill, best known as the base of the tiny Guia Cable Car. The grounds are open 24 hours. On weekends the quietest window is 7am–8am, and from 10am to 9pm is when it fills up."
+quickAnswer: Flora Garden (Jardim da Flora) is a free-to-wander park on Avenida de Sidónio Pais in Macau, at the foot of Guia Hill, best known as the base of the tiny Guia Cable Car. The grounds are open 24 hours. On weekends the quietest window is 7am–8am, and from 10am to 9pm is when it fills up.
 faq:
   - q: When is the quietest time to visit Flora Garden?
     a: On weekends it's calmest from 7am to 8am. Avoid 10am to 9pm on Saturdays and Sundays, when the garden is at its busiest and the cable car queue gets longer.
   - q: Is Flora Garden open at night?
-    a: Yes. The park is listed as open 24 hours, every day. The Guia Cable Car runs on its own shorter schedule, so check its hours at the station before you go.
+    a: Yes. The park is open 24 hours, every day. The Guia Cable Car runs on its own shorter schedule, so check its hours at the station before you go.
   - q: How long should I spend there?
     a: Allow 30 to 45 minutes for the garden. Add an hour or more to ride the cable car up and look round Guia Fortress, Guia Chapel and Guia Lighthouse.
   - q: How do I get to Flora Garden?
@@ -78,6 +78,7 @@ faq:
     a: Guia Fortress and its lighthouse are at the top of the cable car. Lou Lim Ieoc Garden and Tap Seac Square are a short walk away at street level.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A villa garden at the bottom of a hill

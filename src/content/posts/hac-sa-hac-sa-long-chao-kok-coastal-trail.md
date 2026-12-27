@@ -42,18 +42,19 @@ tags:
   - "hidden gem"
 quickAnswer: "The Hac Sá Long Chao Kok Coastal Trail is a short shoreline hike that starts at the eastern end of Hac Sa beach on Coloane, Macau, and follows the granite coast out to the Long Chao Kok headland. The path never closes, but the best time is a dry, cool morning between October and December. Go in daylight, bring water, and plan on an easy hour or two with stops."
 faq:
-  - q: "How do I get to the Hac Sá Long Chao Kok Coastal Trail?"
-    a: "Take bus 21A, 25 or 26A to the Hac Sa Beach stop on Coloane, then walk to the eastern end of the beach, where the trail leaves the sand. Check current routes on the DSAT site before you travel. Taxis can be hard to find for the return trip."
-  - q: "When is the best time to hike it?"
-    a: "October to December brings the driest air, the clearest views and the most comfortable temperatures. Summer is hot, humid and typhoon season, so start early if you go then. The trail is listed as open 24 hours, but it is unlit, so walk it in daylight."
-  - q: "How long does the walk take?"
-    a: "Most people spend about one to two hours, including time sitting on the rocks at the Long Chao Kok headland. Add time for a swim or a meal at Hac Sa beach afterwards."
-  - q: "Is the trail difficult?"
-    a: "It is a moderate coastal walk with steps, paved sections and stretches of bare granite. Fitness matters less than footing, so wear shoes with good grip, because the rock gets slippery when it's wet."
-  - q: "What is there to do nearby?"
-    a: "Hac Sa beach and the Hac Sa Sports and Recreation Park are right at the trailhead, and Fernando's Portuguese restaurant is on the beach. Coloane Village, with the Chapel of St. Francis Xavier and the original Lord Stow's Bakery, is a short ride west."
+  - q: How do I get to the Hac Sá Long Chao Kok Coastal Trail?
+    a: Take bus 21A, 25 or 26A to the Hac Sa Beach stop on Coloane, then walk to the eastern end of the beach, where the trail leaves the sand. Check current routes on the DSAT site before you travel. Taxis can be hard to find for the return trip.
+  - q: When is the best time to hike it?
+    a: October to December brings the driest air, the clearest views and the most comfortable temperatures. Summer is hot and humid, and it's also typhoon season, so start early if you go then. The trail has no closing time, but it is unlit, so walk it in daylight.
+  - q: How long does the walk take?
+    a: Most people spend about one to two hours, including time sitting on the rocks at the Long Chao Kok headland. Add time for a swim or a meal at Hac Sa beach afterwards.
+  - q: Is the trail difficult?
+    a: It is a moderate coastal walk with steps, paved sections and stretches of bare granite. Fitness matters less than footing, so wear shoes with good grip, because the rock gets slippery when it's wet.
+  - q: What is there to do nearby?
+    a: Hac Sa beach and the Hac Sa Sports and Recreation Park are right at the trailhead, and Fernando's Portuguese restaurant is on the beach. Coloane Village, with the Chapel of St. Francis Xavier and the original Lord Stow's Bakery, is a short ride west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Where the Black Sand Gives Out
@@ -94,7 +95,7 @@ It is a natural turnaround and a good place to sit. Bring something to eat; nobo
 
 ## Choosing Your Season and Light
 
-The trail is listed as open around the clock, but treat it as a daylight walk. The path is not lit, the rocks are uneven, and phone signal can be patchy.
+The trail has no closing time, but treat it as a daylight walk. The path is not lit, the rocks are uneven, and phone signal can be patchy.
 
 - **October to December:** the classic hiking window in Macau. Air is drier, skies are clearer and the views go furthest.
 - **January to March:** cooler and often grey, with drizzle that makes the granite slippery.

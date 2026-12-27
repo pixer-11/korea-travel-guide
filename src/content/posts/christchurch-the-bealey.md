@@ -74,11 +74,12 @@ faq:
   - q: What kind of food does The Bealey serve?
     a: It's a casual eatery and bar with pasta, steak and New Zealand mains, and sport on TV. Prices are mid-range.
   - q: What are the opening hours?
-    a: It's listed as open 7am–11pm every day. Hours can change, so check its current listing before you go. If you're eating late, ask how late the kitchen serves.
+    a: It's open 7am–11pm every day. Hours can change, so check its website before you go. If you're eating late, ask how late the kitchen serves.
   - q: Should I tip at The Bealey?
     a: Tipping isn't expected in New Zealand, though leaving something for good service is appreciated. Card and contactless payments are standard. Any credit card or public holiday surcharge is normally shown on the menu or at the till.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Where the grid ends
@@ -101,7 +102,7 @@ Sport plays on the TVs, so on match days the commentary will be in the backgroun
 
 ## Picking your hour
 
-The hours are long. It's listed as open 7am–11pm all seven days, which makes it a useful early option on a travel day. Opening hours can change, so check its current listing before you go. If you're arriving late, it's also worth asking how late the kitchen serves, as that can differ from the bar.
+The hours are long. It's open 7am–11pm all seven days, which makes it a useful early option on a travel day. Opening hours can change, so check its website before you go. If you're arriving late, it's also worth asking how late the kitchen serves, as that can differ from the bar.
 
 Weekdays are usually quietest from 7am–12pm and again from 10pm–11pm. On weekends the calm windows are shorter: 7am–10am, then 10pm–11pm.
 
@@ -129,4 +130,4 @@ The setting is useful for a full day out. Hagley Park sits at the western end of
 
 Start early. Walk through Hagley Park and the Botanic Gardens in the morning, then eat at The Bealey during the quiet weekday stretch before 12pm. You'll get a table and an easy meal before heading back into the city.
 
-Or use it to end the day. After a weekend of sightseeing, come in after 10pm, when the busy period has eased and the room is quieter, but check the kitchen is still serving first. Either way, budget about an hour for a meal, or longer if there's a match you want to see out.
+Or use it to end the day. After a weekend of sightseeing, come in around 10pm, when the busy period has eased and the room is quieter, but check the kitchen is still serving first. Either way, budget about an hour for a meal, or longer if there's a match you want to see out.

@@ -77,31 +77,18 @@ quickAnswer: >-
   heaviest.
 faq:
   - q: When is the quietest time to visit the Zócalo de Puebla?
-    a: >-
-      Go between 7am and 9am, on weekdays or weekends. Steer clear of weekends
-      from 12pm–11pm, which is the busiest stretch.
+    a: Go between 7am and 9am, on weekdays or weekends. Steer clear of weekends from 12pm–11pm, which is the busiest stretch.
   - q: Is the Zócalo open at night?
-    a: >-
-      Yes. It's listed as open 24 hours every day, so you can walk the square
-      after dark. The cathedral keeps its own hours, so check those at the door.
+    a: Yes. The square never closes, so you can walk it after dark. The cathedral keeps its own hours, so check those at the door.
   - q: How long should I spend there?
-    a: >-
-      About an hour covers the square and a look inside the cathedral. Plan half
-      a day if you'll add the Biblioteca Palafoxiana, Santo Domingo and Calle de
-      los Dulces.
+    a: About an hour covers the square and a look inside the cathedral. Plan half a day if you'll add the Biblioteca Palafoxiana, Santo Domingo and Calle de los Dulces.
   - q: How do I get there from Mexico City?
-    a: >-
-      Buses take about two hours and arrive at Puebla's CAPU terminal. From
-      there, a taxi or app ride gets you to the Centro Histórico, where the
-      Zócalo is.
+    a: Buses take about two hours and arrive at Puebla's CAPU terminal. From there, a taxi or app ride gets you to the Centro Histórico, where the Zócalo is.
   - q: What's near the square?
-    a: >-
-      The Biblioteca Palafoxiana is just behind the cathedral. The Capilla del
-      Rosario at Templo de Santo Domingo is a few blocks north, and Callejón de
-      los Sapos is to the east.
+    a: The Biblioteca Palafoxiana is just behind the cathedral. The Capilla del Rosario at Templo de Santo Domingo is a few blocks north, and Callejón de los Sapos is to the east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-28'
 ---
 
 ## A square set by the cathedral
@@ -112,7 +99,7 @@ The middle of the square is laid out in tree-shaded paths and benches. They lead
 
 ## Hours, and when the crowds come
 
-The square itself is listed as open 24 hours, all week. It's a public plaza with no gate, so you can see the cathedral facade at dawn or after dark.
+The square itself never closes. It's a public plaza with no gate, so you can see the cathedral facade at dawn or after dark.
 
 - **Quietest:** 7am–9am on both weekdays and weekends. This is when you'll get clear photos of the fountain and the towers.
 - **Busiest:** weekends from 12pm–11pm. The benches fill and vendors crowd the paths. If you only have a Saturday or Sunday, go early or expect to share the square.
@@ -124,7 +111,7 @@ The cathedral sets its own hours, and those change. Check them at the door befor
 Weekends draw a lot of local families as well as visitors. These habits will save you some friction:
 
 - **Carry small peso notes and coins.** You'll want them for the balloon sellers, snack carts and shoe-shiners on the square. Card payment is more likely at the sit-down cafés under the arcades.
-- **Order a table under the portales.** Coffee or a plate of *chalupas* gets you a seat facing the cathedral. Waiters won't hurry you, so ask for *la cuenta* when you're ready to pay. Tipping table service is the norm in Mexico.
+- **Ask for a table under the portales.** Coffee or a plate of *chalupas* gets you a seat facing the cathedral. Waiters won't hurry you, so ask for *la cuenta* when you're ready to pay. Tipping table service is the norm in Mexico.
 - **Enter the cathedral quietly.** Take your hat off, keep your voice down, and don't use flash during Mass. Shoulders covered is the respectful choice.
 - **Watch your phone on weekend afternoons.** That's when the plaza is most packed.
 

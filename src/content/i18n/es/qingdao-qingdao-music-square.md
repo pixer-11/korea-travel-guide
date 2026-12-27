@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: qingdao-qingdao-music-square
-srcHash: '29f73223841d'
+srcHash: '13e030f73722'
 title: 'Plaza de la Música de Qingdao: guía de viaje'
 description: Frente a la bahía de Fushan, en la calle Aomen (avenida Macao) del distrito de Shinan, se extiende la Plaza de la Música de Qingdao, una amplia explanada abierta junto al mar y a pocos pasos de la Plaza del Cuatro de Mayo.
 quickAnswer: Frente a la bahía de Fushan, en la calle Aomen (avenida Macao) del distrito de Shinan, se extiende la Plaza de la Música de Qingdao, una amplia explanada abierta junto al mar y a pocos pasos de la Plaza del Cuatro de Mayo. Puede visitarse a cualquier hora del día o de la noche. Los fines de semana, los momentos más tranquilos van de 8am–9am y de 10am–11am. Conviene evitar las franjas de 11am–12pm, 3pm–5pm y 8pm–9pm, cuando suele llenarse de gente.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega en metro a la Plaza de la Música de Qingdao?
     a: Las líneas 2 y 3 llevan hasta la estación de Wusi Guangchang (Plaza del Cuatro de Mayo). Desde allí hay que bajar al paseo marítimo y seguir la calle Aomen (avenida Macao) a lo largo de la bahía de Fushan hasta la plaza.
   - q: ¿Se puede visitar la Plaza de la Música de Qingdao de noche?
-    a: Sí. Es una plaza pública que figura como abierta las 24 horas. Al anochecer pueden verse iluminadas las torres de la calle Aomen, aunque entre las 8pm y las 9pm suele haber mucha gente.
+    a: Sí. Es una plaza pública sin horario de cierre. Al anochecer pueden verse iluminadas las torres de la calle Aomen, aunque entre las 8pm y las 9pm suele haber mucha gente.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para la plaza en sí bastan entre 30 minutos y una hora. Si se combina con la Plaza del Cuatro de Mayo y el Centro Olímpico de Vela, el paseo por el frente de la bahía ocupa media jornada.
   - q: ¿Qué hay cerca de la Plaza de la Música de Qingdao?

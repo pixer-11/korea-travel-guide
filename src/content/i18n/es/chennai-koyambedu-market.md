@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: chennai-koyambedu-market
-srcHash: 'f0dd279719e7'
+srcHash: '6aa0d72cf661'
 title: 'Mercado de Koyambedu: Guía de Viaje de Chennai (4,1★)'
 description: 'El mercado de Koyambedu es el enorme mercado mayorista de verduras, frutas y flores de Chennai, situado en Koyambedu, junto a la terminal de autobuses CMBT y a poca distancia a pie de la estación de metro Koyambedu, en la Línea Verde. 4,1★ (8.410 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El mercado de Koyambedu es el enorme mercado mayorista de verduras, frutas y flores de Chennai, situado en Koyambedu, junto a la terminal de autobuses CMBT y a poca distancia a pie de la estación de metro Koyambedu, en la Línea Verde. Figura como abierto las 24 horas todos los días. El comercio mayorista alcanza su punto más intenso en las horas oscuras previas al amanecer, cuando los camiones nocturnos descargan la mercancía, así que conviene ir temprano para ver el espectáculo completo, o a última hora de la mañana si se prefiere más espacio para caminar.
+quickAnswer: El mercado de Koyambedu es el enorme mercado mayorista de verduras, frutas y flores de Chennai, situado en Koyambedu, junto a la terminal de autobuses CMBT y a poca distancia a pie de la estación de metro Koyambedu, en la Línea Verde. La actividad comercial continúa día y noche. El comercio mayorista alcanza su punto más intenso en las horas oscuras previas al amanecer, cuando los camiones nocturnos descargan la mercancía, así que conviene ir temprano para ver el espectáculo completo, o a última hora de la mañana si se prefiere más espacio para caminar.
 faq:
   - q: ¿Cuál es el horario del mercado de Koyambedu?
-    a: Figura como abierto las 24 horas, todos los días de la semana. El comercio mayorista es más intenso antes del amanecer, cuando los camiones descargan la mercancía llegada durante la noche.
+    a: Se compra y se vende las 24 horas, todos los días de la semana. El comercio mayorista es más intenso antes del amanecer, cuando los camiones descargan la mercancía llegada durante la noche.
   - q: ¿Cómo llego al mercado de Koyambedu en metro?
     a: Tome la Línea Verde (Línea 2) hasta la estación Koyambedu Metro, la parada más cercana. La estación CMBT, en la misma línea, también queda cerca. Para las visitas antes del amanecer, use un auto-rickshaw o un coche de aplicación, ya que el metro no circula a esas horas.
   - q: ¿Qué zona del mercado de Koyambedu conviene visitar?
@@ -20,7 +20,7 @@ faq:
 
 ## Un mercado que nunca cierra sus puertas
 
-El mercado de Koyambedu funciona durante toda la noche. Su horario oficial es de 24 horas, los siete días de la semana, algo lógico dada la naturaleza de un mercado mayorista. Los productos de granjas de todo Tamil Nadu y de los estados vecinos llegan en camión durante la noche. Los comerciantes deben revenderlos a minoristas, cocinas de hoteles y vendedores ambulantes antes de que la ciudad despierte.
+Como es habitual en los mercados mayoristas, el de Koyambedu funciona durante toda la noche. Los productos de granjas de todo Tamil Nadu y de los estados vecinos llegan en camión durante la noche. Los comerciantes deben revenderlos a minoristas, cocinas de hoteles y vendedores ambulantes antes de que la ciudad despierte.
 
 Esto no es un mercado turístico disfrazado para visitantes. Es la cadena de suministro alimentario de Chennai, desplegada en naves de concreto y pasillos abiertos. Se viene aquí para ver cómo se alimenta una ciudad de millones de habitantes. El tiempo se pasa esquivando carretillas de mano y aprendiendo los nombres en tamil de las verduras.
 

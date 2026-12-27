@@ -1,6 +1,6 @@
 ---
 title: 'Horti Leonini: Siena Travel Guide (4.4★)'
-description: Horti Leonini is a small Renaissance garden in San Quirico d'Orcia, on the Via Francigena between Siena and Montalcino, open daily 8am to 7pm and free to enter. 4.4★ (1,134 reviews). What visitors say, hours, and tips.
+description: Horti Leonini is a small Renaissance garden in San Quirico d'Orcia, on the Via Francigena between Siena and Montalcino, open every day and free to enter. 4.4★ (1,134 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Siena
 category: attraction
@@ -24,67 +24,44 @@ gallery:
 place:
   id: ChIJr6dYjvZlKRMRX2S_BJSlEUM
   name: Horti Leonini
-  address: 'Piazza della Libertà, 53027 San Quirico d''Orcia SI, Italy'
+  address: Piazza della Libertà, 53027 San Quirico d'Orcia SI, Italy
   rating: 4.4
   userRatingsTotal: 1134
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4832825930298647647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4832825930298647647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.0586111
   lng: 11.604533
   phone: +39 0577 899711
-  openingHours:
-    - 'Monday: 8:00 AM – 7:00 PM'
-    - 'Tuesday: 8:00 AM – 7:00 PM'
-    - 'Wednesday: 8:00 AM – 7:00 PM'
-    - 'Thursday: 8:00 AM – 7:00 PM'
-    - 'Friday: 8:00 AM – 7:00 PM'
-    - 'Saturday: 8:00 AM – 7:00 PM'
-    - 'Sunday: 8:00 AM – 7:00 PM'
+  hoursOmitted: 8am-7:30pm in daylight saving time, 9am-5:30pm in winter (comunesanquirico.it).
 tags:
   - siena
   - park
-quickAnswer: >-
-  Horti Leonini is a small Renaissance garden in San Quirico d'Orcia, on the Via
-  Francigena between Siena and Montalcino, open daily 8am to 7pm and free to
-  enter. It's an easy 20-minute stop rather than a destination in itself:
-  boxwood parterres laid out in 1580, a raised terrace, and a view over the town
-  walls. Go late afternoon, when the day-trip buses to Pienza and Montepulciano
-  have already passed through.
+quickAnswer: 'Horti Leonini is a small Renaissance garden in San Quirico d''Orcia, on the Via Francigena between Siena and Montalcino, open every day and free to enter. It''s an easy 20-minute stop rather than a destination in itself: boxwood parterres laid out in 1580, a raised terrace, and a view over the town walls. Go late afternoon, when the day-trip buses to Pienza and Montepulciano have already passed through.'
 faq:
   - q: Is Horti Leonini free to visit?
-    a: >-
-      Yes, there's no admission fee and no ticket booth; the gate on Piazza
-      della Libertà is simply open during listed hours.
+    a: Yes, there's no admission fee and no ticket booth; the gate on Piazza della Libertà is simply open during the day.
   - q: What are the opening hours?
-    a: '8am to 7pm daily, every day of the week, with no midday closure listed.'
+    a: Daily from 8am to 7:30pm during daylight saving time (late March to late October), and from 9am to 5:30pm the rest of the year.
   - q: How much time should I budget?
-    a: >-
-      15 to 20 minutes covers the lower parterres and the upper wooded terrace
-      at a relaxed pace.
+    a: 15 to 20 minutes covers the lower parterres and the upper wooded terrace at a relaxed pace.
   - q: When is it quietest?
-    a: >-
-      Late afternoon, after coach tours passing through San Quirico d'Orcia have
-      moved on toward Montepulciano or Pienza.
+    a: Late afternoon, after coach tours passing through San Quirico d'Orcia have moved on toward Montepulciano or Pienza.
   - q: What else is nearby?
-    a: >-
-      San Quirico's town walls and collegiate church are steps away; Bagno
-      Vignoni's thermal baths are about 4km, and Sant'Antimo Abbey around 20
-      minutes by car.
+    a: San Quirico's town walls and collegiate church are steps away; Bagno Vignoni's thermal baths are about 4km, and Sant'Antimo Abbey around 20 minutes by car.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-28'
 ---
 
 Most people driving the SR2 between Siena and Montalcino stop in San Quirico d'Orcia for a coffee and never notice the garden sits right behind the main piazza. Horti Leonini is easy to miss because it hides in plain sight: a low arched gate off Piazza della Libertà opens straight onto clipped box hedges laid out like a green carpet.
 
 The design dates to 1580, commissioned by Diomede Leoni, a local noble with connections to Michelangelo. The lower section is pure Italian Renaissance geometry: symmetrical boxwood parterres split by gravel paths, centred on a small statue. Climb the steps at the back and the garden turns informal, with holm oaks, a wooded upper terrace, and a walk along the old town walls.
 
-There's no ticket booth and no crowd control because there's rarely a queue. At 1,104 reviews and a 4.4 rating, it's well liked but still under-the-radar compared to the Val d'Orcia's bigger draws like Pienza's historic centre or the abbey at Sant'Antimo, twenty minutes south.
+There's no ticket booth and no crowd control because there's rarely a queue. With a 4.4 rating, it's well liked but still under-the-radar compared to the Val d'Orcia's bigger draws like Pienza's historic centre or the abbey at Sant'Antimo, twenty minutes south.
 
 ## Walking the two levels
 
-Enter from Piazza della Libertà; the gate is unlocked during opening hours, 8am to 7pm every day of the week.
+Enter from Piazza della Libertà; the gate is open from 8am to 7:30pm during daylight saving time (late March to late October), and from 9am to 5:30pm in winter.
 
 The lower garden takes five minutes to cross. The upper terrace, reached by a short flight of stone steps, is where the actual view is: rooftops, the collegiate church's Romanesque facade, and the Orcia valley beyond the walls.
 

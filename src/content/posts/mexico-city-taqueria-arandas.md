@@ -76,28 +76,17 @@ quickAnswer: >-
   11pm, when it is at its busiest.
 faq:
   - q: When is the quietest time to visit Taqueria Arandas?
-    a: >-
-      Between 7am and 10am, on weekdays and weekends alike. Avoid weekends from
-      12pm to 11pm, which is the busiest stretch.
+    a: Between 7am and 10am, on weekdays and weekends alike. Avoid weekends from 12pm to 11pm, which is the busiest stretch.
   - q: Is Taqueria Arandas open late at night?
-    a: 'Yes. It is listed as open 24 hours, seven days a week.'
+    a: Yes. It's open 24 hours, seven days a week.
   - q: How do I get there by Metro?
-    a: >-
-      Allende station (Line 2) is the closest, a couple of blocks north.
-      Zócalo/Tenochtitlan (Line 2) and Bellas Artes (Lines 2 and 8) are also a
-      short walk along Avenida 5 de Mayo.
+    a: Allende station (Line 2) is the closest, a couple of blocks north. Zócalo/Tenochtitlan (Line 2) and Bellas Artes (Lines 2 and 8) are also a short walk along Avenida 5 de Mayo.
   - q: What kind of food does it serve?
-    a: >-
-      Casual taco-truck-style fare at budget-to-mid-range prices. It's a
-      no-frills outpost of a long-running chain. Prices are posted on the menu
-      at the counter.
+    a: Casual taco-truck-style fare at budget-to-mid-range prices. It's a no-frills outpost of a long-running chain. Prices are posted on the menu at the counter.
   - q: What's nearby?
-    a: >-
-      The Zócalo, the Metropolitan Cathedral, the Templo Mayor, the Casa de los
-      Azulejos, the Torre Latinoamericana and the Palacio de Bellas Artes are
-      all within walking distance.
+    a: The Zócalo, the Metropolitan Cathedral, the Templo Mayor, the Casa de los Azulejos, the Torre Latinoamericana and the Palacio de Bellas Artes are all within walking distance.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Tacos on Avenida 5 de Mayo
@@ -118,7 +107,7 @@ The street is flat and easy on foot. That makes it simple to fit a meal between 
 
 ## When the room empties out
 
-The doors never close. Every day of the week is listed as open 24 hours, so you can come for breakfast, a late lunch or a 3am stop on your way back from Garibaldi.
+The doors never close. It's open 24 hours every day of the week, so you can come for breakfast, a late lunch or a 3am stop on your way back from Garibaldi.
 
 Crowds are another matter. Typical foot traffic shows that 7am to 10am is the quietest window on weekdays and weekends alike. Avoid weekends from 12pm to 11pm. That's the peak, when tables fill and the counter backs up. A weekday visit outside lunch hour is your best bet if you want to sit down.
 

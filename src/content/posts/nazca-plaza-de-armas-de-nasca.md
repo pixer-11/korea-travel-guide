@@ -71,7 +71,7 @@ faq:
   - q: When is the quietest time to visit Plaza de Armas de Nasca?
     a: It's quietest between 7am and 8am, both on weekdays and at weekends. On weekends, the busiest times are 10am–3pm and 4pm–11pm.
   - q: Is the plaza open at night?
-    a: Yes. It's a public square that's listed as open 24 hours, with no gate or ticket. It stays busy into the evening, especially at weekends.
+    a: Yes. It's a public square with no gate or ticket. It stays busy into the evening, especially at weekends.
   - q: How long should I spend at the plaza?
     a: 20–40 minutes is enough to walk the paths and take photos. Many visitors come back several times, because it's the central meeting point between Nazca Lines excursions.
   - q: How do I get from the plaza to the Nazca Lines?
@@ -80,6 +80,7 @@ faq:
     a: Museo Antonini, the Nasca culture museum, is within walking distance. The Cantalloc aqueducts and Chauchilla Cemetery are short drives out of town and are often combined on one tour.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## The square every trip to Nazca passes through

@@ -40,10 +40,10 @@ place:
 tags:
   - chennai
   - local market
-quickAnswer: Koyambedu Market is Chennai's huge wholesale market for vegetables, fruit and flowers in Koyambedu, next to the CMBT bus terminus and a short walk from Koyambedu Metro Station on the Green Line. It is listed as open 24 hours every day. Wholesale trade is heaviest in the dark hours before dawn, when the overnight trucks unload, so go early for the full spectacle and late morning if you want more room to walk.
+quickAnswer: Koyambedu Market is Chennai's huge wholesale market for vegetables, fruit and flowers in Koyambedu, next to the CMBT bus terminus and a short walk from Koyambedu Metro Station on the Green Line. Trading goes on around the clock. Wholesale trade is heaviest in the dark hours before dawn, when the overnight trucks unload, so go early for the full spectacle and late morning if you want more room to walk.
 faq:
   - q: What are Koyambedu Market's opening hours?
-    a: It is listed as open 24 hours, every day of the week. Wholesale trading is most intense before dawn, when overnight trucks unload their produce.
+    a: It trades around the clock, every day of the week. Wholesale trading is most intense before dawn, when overnight trucks unload their produce.
   - q: How do I get to Koyambedu Market by metro?
     a: Take the Green Line (Line 2) to Koyambedu Metro Station, the closest stop. CMBT station on the same line is also nearby. For pre-dawn visits, take an auto-rickshaw or ride-hail cab, because the metro is not running then.
   - q: Which section of Koyambedu Market is best for visitors?
@@ -54,12 +54,12 @@ faq:
     a: Wear closed shoes you can wash. Floors are often wet and covered in produce and flower waste, and during the October to December monsoon the open areas can get muddy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-28'
 ---
 
 ## A market that never locks its gates
 
-Koyambedu Market runs through the night. Its listed hours are 24 hours, seven days a week, and that fits how a wholesale market works. Produce from farms across Tamil Nadu and the neighbouring states comes in by lorry overnight. Traders have to sell it on to retailers, hotel kitchens and street vendors before the city wakes up.
+Koyambedu Market runs through the night, as wholesale markets do. Produce from farms across Tamil Nadu and the neighbouring states comes in by lorry overnight. Traders have to sell it on to retailers, hotel kitchens and street vendors before the city wakes up.
 
 This is not a tourist market dressed up for visitors. It is Chennai's food supply chain, laid out in concrete sheds and open lanes. You come to see how a city of millions gets fed. You will spend your time dodging handcarts and learning the Tamil names for vegetables.
 

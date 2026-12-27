@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tbilisi-viewpoint
-srcHash: '3b3ba54a049f'
+srcHash: 'e25d1574613c'
 title: 'Viewpoint: guía de viaje de Tiflis'
 description: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga.
-quickAnswer: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga. Figura como abierto las 24 horas y recibe pocos visitantes. Introduzca el código plus en su aplicación de mapas y suba a última hora de la tarde o hacia el atardecer, cuando la luz es mejor. Reserve entre 30 y 60 minutos para la visita.
+quickAnswer: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga. Puede ir a cualquier hora y el mirador recibe pocos visitantes. Introduzca el código plus en su aplicación de mapas y suba a última hora de la tarde o hacia el atardecer, cuando la luz es mejor. Reserve entre 30 y 60 minutos para la visita.
 faq:
   - q: ¿Dónde está exactamente Viewpoint en Tiflis?
     a: Su código plus es MQW2+XR, lo que lo sitúa en las colinas del extremo occidental de la ciudad, por encima de Vake y en la misma zona que el lago de la Tortuga. Busque el código plus y no la palabra «viewpoint»; de lo contrario, el mapa podría llevarle a otro mirador.
@@ -55,7 +55,7 @@ Como la vista se orienta al este, la última hora de la tarde resulta ideal: el 
 
 En invierno los días son cortos y en la loma sopla un viento más frío. Aun así, una jornada clara después de la lluvia puede regalar las vistas más limpias del año.
 
-Que figure como abierto las 24 horas no significa que el camino esté iluminado ni que sea cómodo de noche. Si se queda para ver las luces de la ciudad, lleve la linterna del móvil y tenga claro el camino de bajada antes de emprenderlo. Si puede, vaya acompañado.
+No hay hora de cierre, pero eso no significa que el camino esté iluminado ni que sea fácil recorrerlo de noche. Si se queda para ver las luces de la ciudad, lleve la linterna del móvil y tenga claro el camino de bajada antes de emprenderlo. Si puede, vaya acompañado.
 
 ## Al caer la tarde
 

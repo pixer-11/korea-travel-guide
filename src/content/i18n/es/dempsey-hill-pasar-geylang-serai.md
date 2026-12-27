@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dempsey-hill-pasar-geylang-serai
-srcHash: 'af95f140d534'
+srcHash: 'e869671e62a3'
 title: 'Pasar Geylang Serai: guía de viaje de Singapur'
 description: Pasar Geylang Serai es un mercado húmedo y centro de puestos de comida en el distrito de Geylang Serai, en el lado este de Singapur, a poca distancia a pie de la estación de MRT Paya Lebar.
 quickAnswer: Pasar Geylang Serai es un mercado húmedo y centro de puestos de comida en el distrito de Geylang Serai, en el lado este de Singapur, a poca distancia a pie de la estación de MRT Paya Lebar. Abre las 24 horas, pero los puestos del mercado y el centro de comida en realidad solo funcionan desde primera hora de la mañana hasta primeras horas de la tarde. Conviene ir antes de las 9 de la mañana entre semana para disfrutar de un ambiente tranquilo y del pescado más fresco.
@@ -51,7 +51,7 @@ Si se viene desde Dempsey Hill, hay que contar con el trayecto de un extremo a o
 
 ## Cuándo ir
 
-Los horarios publicados indican que el edificio permanece abierto las 24 horas, pero eso se refiere a la estructura y a algunos accesos, no a los puestos.
+El edificio permanece abierto las 24 horas, pero los puestos del interior tienen un horario mucho más reducido.
 
 En la práctica, el mercado húmedo y la mayoría de los puestos de comida funcionan en horario diurno y van cerrando mucho antes del anochecer. A media tarde, muchos vendedores ya han recogido y los mostradores de pescado están limpiados a manguera y cerrados.
 

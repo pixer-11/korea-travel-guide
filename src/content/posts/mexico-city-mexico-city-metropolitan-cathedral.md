@@ -1,6 +1,6 @@
 ---
 title: 'Mexico City Metropolitan Cathedral: Travel Guide (4.7★)'
-description: The Mexico City Metropolitan Cathedral fills the north side of the Zócalo (Plaza de la Constitución) in the Centro Histórico, and its listed hours are 9am to 5:30pm every day. 4.7★ (24,288 reviews). What visitors say, hours, and tips.
+description: The Mexico City Metropolitan Cathedral fills the north side of the Zócalo (Plaza de la Constitución) in the Centro Histórico, and it's open 9am to 5:30pm every day. 4.7★ (24,288 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Mexico City
 category: attraction
@@ -62,13 +62,7 @@ place:
 tags:
   - mexico city
   - top attraction
-quickAnswer: >-
-  The Mexico City Metropolitan Cathedral fills the north side of the Zócalo
-  (Plaza de la Constitución) in the Centro Histórico, and its listed hours are
-  9am to 5:30pm every day. Go between 9am and 11am, which is the quietest window
-  on both weekdays and weekends. Avoid weekend afternoons from 12pm to 5pm, when
-  it is at its busiest. Allow about an hour inside, longer if you add the Templo
-  Mayor next door.
+quickAnswer: The Mexico City Metropolitan Cathedral fills the north side of the Zócalo (Plaza de la Constitución) in the Centro Histórico, and it's open 9am to 5:30pm every day. Go between 9am and 11am, which is the quietest window on both weekdays and weekends. Avoid weekend afternoons from 12pm to 5pm, when it is at its busiest. Allow about an hour inside, longer if you add the Templo Mayor next door.
 faq:
   - q: When is the quietest time to visit the Mexico City Metropolitan Cathedral?
     a: >-
@@ -96,7 +90,7 @@ faq:
       street leads west to the Palacio de Bellas Artes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2026-12-28'
 ---
 
 ## A facade that took centuries

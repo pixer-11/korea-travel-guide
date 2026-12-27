@@ -15,33 +15,26 @@ heroImage:
     y: 35
 gallery: []
 place:
-  id: "ChIJiZoTpgO9C20RtjcCGIAxiRk"
-  name: "Bay of Islands Vintage Railway"
-  address: "102 Gillies Street, Kawakawa 0210, New Zealand"
+  id: ChIJiZoTpgO9C20RtjcCGIAxiRk
+  name: Bay of Islands Vintage Railway
+  address: 102 Gillies Street, Kawakawa 0210, New Zealand
   rating: 4.6
   userRatingsTotal: 558
-  googleMapsUrl: "https://maps.google.com/?cid=1840056348985931702&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1840056348985931702&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -35.3801931
   lng: 174.06443539999998
-  phone: "+64 9 404 0684"
-  openingHours:
-    - "Monday: 8:00 AM – 5:00 PM"
-    - "Tuesday: 8:00 AM – 5:00 PM"
-    - "Wednesday: 8:00 AM – 5:00 PM"
-    - "Thursday: 8:00 AM – 5:00 PM"
-    - "Friday: 9:30 AM – 3:30 PM"
-    - "Saturday: 9:30 AM – 3:30 PM"
-    - "Sunday: 9:30 AM – 3:30 PM"
+  phone: +64 9 404 0684
+  hoursOmitted: Trains run to a seasonal timetable (bayofislandsvintagerailway.org.nz).
 tags:
   - "paihia"
   - "old quarter"
-quickAnswer: The Bay of Islands Vintage Railway runs from 102 Gillies Street in Kawakawa, a short drive inland from Paihia, and it is best known for trains running right down the middle of the town's main street. The site opens 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday, but train departures follow their own timetable, so check the railway's official site before you drive over. Allow half a day and pair it with the Hundertwasser Toilets a few steps away.
+quickAnswer: The Bay of Islands Vintage Railway runs from 102 Gillies Street in Kawakawa, a short drive inland from Paihia, and it is best known for trains running right down the middle of the town's main street. Trains run to a timetable that changes with the season, so check the railway's official site and book before you drive over. Allow half a day and pair it with the Hundertwasser Toilets a few steps away.
 faq:
   - q: How do I get to the Bay of Islands Vintage Railway from Paihia?
     a: Drive about 20 minutes inland on State Highway 11 to Kawakawa, where it meets State Highway 1. The station is at 102 Gillies Street, on the main street. A car or tour pick-up is the practical option.
   - q: When does the railway run?
-    a: The site is open 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday. Train departures run to a separate timetable that can change with the season, so check the official website on the day.
+    a: Go by the train timetable, which changes with the season. In summer, two trains a day leave Kawakawa, at 11am and 2:30pm, seven days a week. Charters and cruise-ship days can change it, so check the booking calendar on the official website.
   - q: How long should I allow?
     a: The ride itself is short. Plan a half-day if you add the Hundertwasser Toilets and Te Hononga, which are a short walk along Gillies Street, plus the nearby Kawiti Glowworm Caves.
   - q: Is it busy?
@@ -50,6 +43,7 @@ faq:
     a: The Hundertwasser Toilets and Te Hononga are on the same street. Kawiti Glowworm Caves are just outside town, and the Twin Coast Cycle Trail runs toward Opua. Paihia and the Waitangi Treaty Grounds are about 20 minutes away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 Kawakawa has railway tracks laid along its main road. Not beside it, not behind the shops: down the centre of Gillies Street, with parked cars, the post shop and the pie counters lined up on either side. The Bay of Islands Vintage Railway runs its heritage trains along that line. Most visitors staying in Paihia drive straight past on their way north and never see it.
@@ -74,17 +68,17 @@ Kawakawa is roughly a 20-minute drive south-west of Paihia. Head inland on State
 
 Other ways to arrive:
 
-- **By bike:** the Twin Coast Cycle Trail (Pou Herenga Tai) follows old rail corridor between Kawakawa and Opua. Riders can combine a stretch of trail with the train.
+- **By bike:** the Twin Coast Cycle Trail (Pou Herenga Tai) follows the old rail corridor between Kawakawa and Opua. Riders can combine a stretch of trail with the train.
 - **From the south:** drivers coming up State Highway 1 from Whangārei pass straight through Kawakawa, so it is an easy stop before you reach the coast.
 - **Parking:** park on or near Gillies Street. Keep clear of the tracks, which are live when the train runs.
 
 ## Reading the timetable before you go
 
-The station's opening hours and the train's departure times are not the same thing. The site is listed as open 8am–5pm Monday to Thursday and 9:30am–3:30pm Friday to Sunday, so weekend days are shorter.
+Plan around the train, not the station's opening hours. In summer, two trains a day leave Kawakawa, at 11am and 2:30pm, seven days a week.
 
-Heritage lines like this one usually change their running days with the season. Services also depend on volunteer crews and on which rolling stock is available. Departure times, ticket prices and any special event runs are posted on the railway's official website. Check it on the day you plan to go, not the week before.
+Heritage lines like this one usually change their running days with the season. Services also depend on volunteer crews and on which rolling stock is available. Departure times, ticket prices and any special event runs are posted on the railway's official website. Book your seats there too, because charters and cruise-ship days can fill or change a service.
 
-On a weekend, aim to arrive well before 3:30pm. The site closes earlier then, and a late start can leave you watching the last departure from the platform.
+Be at the station 15 minutes before your train. If you miss the afternoon departure, there isn't a later one that day.
 
 ## Boarding on Gillies Street
 

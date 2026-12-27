@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: nape-flora-garden
-srcHash: 'dcb349b3bd4f'
+srcHash: '0f77eaa30914'
 title: 'Jardín de Flora: guía de viaje por NAPE (4.2★)'
-description: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre de la zona de NAPE, en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. Con una valoración de 4.2★ (597 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
-quickAnswer: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre de la zona de NAPE, en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. El recinto permanece abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que de 10am a 9pm se llena de gente.
+description: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. Con una valoración de 4.2★ (597 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
+quickAnswer: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. El recinto permanece abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que de 10am a 9pm se llena de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín de Flora?
     a: Los fines de semana, la calma reina entre las 7am y las 8am. Conviene evitar la franja de 10am a 9pm los sábados y domingos, ya que es cuando el jardín registra más afluencia y crece la cola del teleférico.
   - q: ¿El Jardín de Flora abre por la noche?
-    a: Sí. Según la información disponible, el parque abre las 24 horas, todos los días. El teleférico de Guia, en cambio, tiene un horario propio y más reducido, así que le recomendamos consultarlo en la estación antes de ir.
+    a: Sí. El parque está abierto las 24 horas, todos los días. El teleférico de Guia, en cambio, tiene un horario propio y más reducido, así que le recomendamos consultarlo en la estación antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para el jardín bastan entre 30 y 45 minutos. Si además quiere subir en teleférico y recorrer la Fortaleza de Guia, la Capilla de Guia y el Faro de Guia, calcule una hora más como mínimo.
   - q: ¿Cómo se llega al Jardín de Flora?

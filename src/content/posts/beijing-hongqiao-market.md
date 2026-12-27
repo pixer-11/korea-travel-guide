@@ -47,6 +47,7 @@ faq:
     a: "The Temple of Heaven's east gate is directly across the road, so the two fit easily into one day. Qianmen Street and the Dashilar hutongs are a short ride west for food and an evening stroll."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Across the road from the Temple of Heaven
@@ -75,7 +76,7 @@ Quality varies enormously, often within a single counter. A few checks help you 
 
 - **Roundness:** roll the strand slowly across the glass. Near-round pearls roll smoothly, while baroque or off-round ones wobble.
 - **Lustre:** good pearls throw back a sharp reflection of the overhead lights. Dull, chalky surfaces mean lower grade.
-- **Surface:** look for pits, rings and blemishes. A few on a budget strand are normal. Many means it's cheap stock.
+- **Surface:** look for pits, rings and blemishes. A few on a budget strand are normal. If there are many, it's cheap stock.
 - **The tooth test:** real pearls feel slightly gritty when rubbed gently against your front teeth. Glass or plastic feels smooth.
 - **Matching:** hold the strand up and check that size and colour stay consistent from clasp to clasp.
 
@@ -103,7 +104,7 @@ The subway is the simplest route. Take **Line 5 to Tiantandongmen Station** (天
 
 From central Beijing, Line 5 connects with Line 1 at Dongdan and with Line 2 at Chongwenmen. Both are quick transfers from the Wangfujing area. If you take a taxi or a DiDi, enter the address in Chinese characters to avoid any Shanghai mix-up.
 
-No opening hours are listed for the market here, so check current times before heading over. Like many Beijing malls, it runs on daytime retail hours rather than as a night market.
+It's a daytime market, not a night market. Go in the morning or afternoon, and check the current times before heading over.
 
 ## Pairing it with the Temple of Heaven
 

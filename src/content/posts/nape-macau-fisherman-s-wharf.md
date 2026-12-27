@@ -48,28 +48,18 @@ quickAnswer: >-
   and come at dusk if you want the facades lit up.
 faq:
   - q: How do I get to Macau Fisherman's Wharf from the Hong Kong ferry?
-    a: >-
-      Walk. The Outer Harbour Ferry Terminal is roughly ten minutes away on foot
-      along the waterfront on Av. Dr. Sun Yat Sen, NAPE.
+    a: Walk. The Outer Harbour Ferry Terminal is roughly ten minutes away on foot along the waterfront on Av. Dr. Sun Yat Sen, NAPE.
   - q: What are the opening hours?
-    a: >-
-      The grounds are listed as open 24 hours every day. Shops, restaurants and
-      attractions inside keep their own hours, so check each one before you go.
+    a: The grounds are open around the clock. Shops, restaurants and attractions inside keep their own hours, so check each one before you go.
   - q: How long should I spend there?
-    a: >-
-      One to two hours covers a walk past the Roman Amphitheatre, Legend Wharf
-      and the Tang Dynasty quarter. Allow longer if you are eating here.
+    a: One to two hours covers a walk past the Roman Amphitheatre, Legend Wharf and the Tang Dynasty quarter. Allow longer if you are eating here.
   - q: When is the best time to visit?
-    a: >-
-      Dusk and evening, when the themed facades are floodlit and the heat has
-      eased. Summer middays on the open promenade can be uncomfortable.
+    a: Dusk and evening, when the themed facades are floodlit and the heat has eased. Summer middays on the open promenade can be uncomfortable.
   - q: What is nearby?
-    a: >-
-      The Kun Iam statue and the Macau Science Center are further along the NAPE
-      waterfront. The peninsula's casino hotels are a short walk inland.
+    a: The Kun Iam statue and the Macau Science Center are further along the NAPE waterfront. The peninsula's casino hotels are a short walk inland.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-27'
 ---
 
 ## A harbourfront built as a stage set

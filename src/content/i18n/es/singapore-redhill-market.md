@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: singapore-redhill-market
-srcHash: '9bf439864111'
+srcHash: 'f11632423276'
 title: 'Redhill Market: guía de viaje de Singapur (4,2★)'
 description: 'Redhill Market está en 79 Redhill Lane, en el distrito de Bukit Merah de Singapur, a poca distancia a pie de la estación de MRT Redhill, en la línea East-West. 4,2★ (3.648 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: Redhill Market está en 79 Redhill Lane, en el distrito de Bukit Merah de Singapur, a poca distancia a pie de la estación de MRT Redhill, en la línea East-West. Es un mercado húmedo en pleno funcionamiento, donde se vende carne, pescado, verduras y fruta, además de puestos de comida preparada. Conviene ir por la mañana para ver el mercado en plena actividad. El edificio figura como abierto las 24 horas, aunque cada puesto tiene su propio horario.
+quickAnswer: Redhill Market está en 79 Redhill Lane, en el distrito de Bukit Merah de Singapur, a poca distancia a pie de la estación de MRT Redhill, en la línea East-West. Es un mercado húmedo en pleno funcionamiento, donde se vende carne, pescado, verduras y fruta, además de puestos de comida preparada. Conviene ir por la mañana para ver el mercado en plena actividad. El edificio permanece abierto las 24 horas, aunque cada puesto tiene su propio horario.
 faq:
   - q: ¿Cómo se llega a Redhill Market en MRT?
     a: Hay que tomar la línea East-West hasta la estación Redhill (EW18). El mercado está en 79 Redhill Lane, a poca distancia a pie atravesando el barrio residencial.
   - q: ¿A qué hora conviene ir a Redhill Market?
-    a: Lo mejor es ir por la mañana para ver el mercado húmedo, cuando los puestos de pescado, carne y productos frescos están en plena actividad. El edificio figura como abierto las 24 horas, pero cada puesto de comida preparada tiene su propio horario y sus propios días de descanso.
+    a: Lo mejor es ir por la mañana para ver el mercado húmedo, cuando los puestos de pescado, carne y productos frescos están en plena actividad. El edificio permanece abierto las 24 horas, pero cada puesto de comida preparada tiene su propio horario y sus propios días de descanso.
   - q: ¿Cuánto tiempo hay que dedicar a Redhill Market?
     a: Unos 30 minutos para recorrer el mercado húmedo, o alrededor de una hora si además se come en los puestos de comida preparada.
   - q: ¿Se puede pagar con tarjeta o con el móvil?
@@ -34,7 +34,7 @@ Hay que tomar el MRT hasta la estación Redhill (EW18), en la línea East-West. 
 
 ## Cuándo funcionan realmente los puestos
 
-El edificio figura como abierto las 24 horas, todos los días de la semana. Sin embargo, la actividad interior sigue su propio ritmo. Los mercados húmedos de Singapur hacen su verdadero negocio temprano, cuando los compradores buscan el pescado y la carne más frescos. Muchos puestos de productos frescos empiezan a recoger hacia el mediodía.
+El edificio permanece abierto las 24 horas, todos los días de la semana. Sin embargo, la actividad interior sigue su propio ritmo. Los mercados húmedos de Singapur hacen su verdadero negocio temprano, cuando los compradores buscan el pescado y la carne más frescos. Muchos puestos de productos frescos empiezan a recoger hacia el mediodía.
 
 Los puestos de comida preparada manejan otros horarios. Algunos se centran en el desayuno y el almuerzo, mientras que otros abren para la cena. Cada puesto fija sus propios días de descanso, así que encontrar una persiana bajada no significa que todo el mercado esté cerrado. Si se tiene en mente un puesto en particular, conviene comprobar su horario antes de ir.
 

@@ -36,20 +36,21 @@ place:
 tags:
   - "hac sa"
   - "top attraction"
-quickAnswer: "Hac Sa Park sits on Estrada Nova de Hac Sa in Coloane, Macau, directly behind Hac Sa Beach, the black-sand beach that gives the area its name. The grounds are listed as open 24 hours, and the easiest way in is a public bus from the Macau Peninsula, Taipa or Cotai to the Hac Sa Beach stop. Plan on half a day if you'll combine lawns, beach and a meal nearby, and check pool and facility hours separately before you go."
+quickAnswer: Hac Sa Park sits on Estrada Nova de Hac Sa in Coloane, Macau, directly behind Hac Sa Beach, the black-sand beach that gives the area its name. The grounds are open around the clock, and the easiest way in is a public bus from the Macau Peninsula, Taipa or Cotai to the Hac Sa Beach stop. Plan on half a day if you'll combine lawns, beach and a meal nearby, and check pool and facility hours separately before you go.
 faq:
-  - q: "How do I get to Hac Sa Park by public transport?"
-    a: "Take a bus to the Hac Sa Beach stop on Coloane. Routes 25 and 26A have long served it from the Peninsula, Taipa and Cotai. Check the DSAT website for current routes. The park is right behind the beach."
-  - q: "Is Hac Sa Park open at night?"
-    a: "The grounds are listed as open 24 hours every day. The swimming pool and other facilities keep their own shorter hours, so check those before you go. Most people visit in daylight."
-  - q: "When is the best time of year to visit?"
-    a: "October to December usually has the most comfortable weather for picnics and walking. Summer is the swimming season, but it's hot and humid, and typhoon signals can close beaches."
-  - q: "How long should I spend there?"
-    a: "A couple of hours is enough for the park and a walk on the beach. Give it half a day if you'll add a meal at Fernando's or a stop in Coloane Village."
-  - q: "What else is near Hac Sa Park?"
-    a: "Hac Sa Beach is next door and Fernando's restaurant is at the end of the beach. Cheoc Van Beach and Coloane Village, with the Chapel of St. Francis Xavier and Lord Stow's Bakery, are a short bus ride west."
+  - q: How do I get to Hac Sa Park by public transport?
+    a: Take a bus to the Hac Sa Beach stop on Coloane. Routes 25 and 26A have long served it from the Peninsula, Taipa and Cotai. Check the DSAT website for current routes. The park is right behind the beach.
+  - q: Is Hac Sa Park open at night?
+    a: The grounds are open around the clock, every day. The swimming pool and other facilities keep their own shorter hours, so check those before you go. Most people visit in daylight.
+  - q: When is the best time of year to visit?
+    a: October to December usually has the most comfortable weather for picnics and walking. Summer is the swimming season, but it's hot and humid, and typhoon signals can close beaches.
+  - q: How long should I spend there?
+    a: A couple of hours is enough for the park and a walk on the beach. Give it half a day if you'll add a meal at Fernando's or a stop in Coloane Village.
+  - q: What else is near Hac Sa Park?
+    a: Hac Sa Beach is next door and Fernando's restaurant is at the end of the beach. Cheoc Van Beach and Coloane Village, with the Chapel of St. Francis Xavier and Lord Stow's Bakery, are a short bus ride west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Shade first, sea second
@@ -85,7 +86,7 @@ The park is a place for long, slow days, so plan for one. Here's how a day out u
 - **Swim only where the flags say so.** Lifeguards watch the beach in summer. The water is shallow but murky, as it is everywhere around the estuary.
 - **Weekdays are calmer.** It's reasonable to expect more people on summer weekends and public holidays, when families from across Macau come out to the coast.
 
-The park is listed as open around the clock, but nobody needs it at midnight. Daylight is what you're here for, and the pool and other facilities keep their own shorter hours.
+The park is open around the clock, but nobody needs it at midnight. Daylight is what you're here for, and the pool and other facilities keep their own shorter hours.
 
 ## When the weather is on your side
 

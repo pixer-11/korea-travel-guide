@@ -55,7 +55,7 @@ faq:
   - q: When is the quietest time to visit?
     a: Avoid weekends between 9am and 6pm, which is the busiest period in the forecast. Weekdays are generally calmer. On a weekend, come before 9am or after 6pm, with enough daylight left for the steep paths.
   - q: Is the garden open at night?
-    a: It's listed as open 24 hours every day, with no gate. The paths are steep, uneven and heavily shaded, though, so daylight is by far the safest and most rewarding time to go.
+    a: There's no gate, so you can visit at any hour. The paths are steep, uneven and heavily shaded, though, so daylight is by far the safest and most rewarding time to go.
   - q: How long should I spend there?
     a: 45 minutes to an hour is enough to walk all the paths and take in the harbour views. Stay longer if you bring a picnic for the lower lawns.
   - q: What else is nearby?
@@ -70,6 +70,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
 ---
 
 ## A garden grown on railway land
@@ -105,7 +106,7 @@ Trains to and from Milsons Point run along the edge of the garden. Their rumble 
 
 Weekends are when the garden fills. Typical foot traffic shows the busiest stretch is **9am to 6pm on Saturdays and Sundays**. That's when the good benches are taken, and the narrow paths turn into slow single-file walks.
 
-If a weekend is your only option, come before 9am or after 6pm. The garden is listed as open 24 hours. The paths are steep and shaded, though, so arrive with enough daylight to see your footing.
+If a weekend is your only option, come before 9am or after 6pm. The garden has no gate and no closing time. The paths are steep and shaded, though, so arrive with enough daylight to see your footing.
 
 Weekdays are the better bet in general. You're more likely to find a clearing to yourself.
 

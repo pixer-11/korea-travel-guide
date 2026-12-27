@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-moat-park
-srcHash: 'b4c1d9034a83'
+srcHash: '0e4062dc040e'
 title: 'Parque del Foso de Hsinchu: guía de viaje (4.3★)'
 description: Entre la estación de Hsinchu y la Puerta Yingxi (la Puerta Este), en el distrito Este de la ciudad, se extiende el Parque del Foso de Hsinchu, una larga y estrecha franja verde que sigue el antiguo foso de la dinastía Qing. Con una valoración de 4.3★ (3,300 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: A pocos pasos de la estación de Hsinchu y de la Puerta Yingxi (la Puerta Este), el Parque del Foso de Hsinchu (Hsinchu Moat Park) recorre el distrito Este de la ciudad como una larga y estrecha franja verde trazada sobre el antiguo foso de la época Qing. Figura como abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que la mayor afluencia se concentra entre las 11am y las 10pm; si desea pasear sin apenas gente, conviene madrugar.
+quickAnswer: A pocos pasos de la estación de Hsinchu y de la Puerta Yingxi (la Puerta Este), el Parque del Foso de Hsinchu (Hsinchu Moat Park) recorre el distrito Este de la ciudad como una larga y estrecha franja verde trazada sobre el antiguo foso de la época Qing. Está abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que la mayor afluencia se concentra entre las 11am y las 10pm; si desea pasear sin apenas gente, conviene madrugar.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque del Foso de Hsinchu?
     a: Los fines de semana suele haber menos gente entre las 7am y las 8am. Los sábados y domingos, la franja de 11am–10pm es habitualmente la más concurrida, así que conviene evitarla.
@@ -40,7 +40,7 @@ La estación de Hsinchu es la referencia más cómoda. Su edificio, de 1913 y de
 
 - **En tren de la TRA:** estación de Hsinchu, en la línea Occidental.
 - **Desde el tren de alta velocidad:** la estación de alta velocidad de Hsinchu queda en Zhubei, a las afueras. Allí puede hacer transbordo a la línea Liujia de la TRA, que llega directamente a la estación de Hsinchu.
-- **Para ubicarlo en el mapa:** la dirección que figura corresponde al cruce de la calle Zhongyang (Zhongyang Road) con la calle Fuhou (Fuhou Street), en el tramo norte del parque.
+- **Para ubicarlo en el mapa:** la dirección corresponde al cruce de la calle Zhongyang (Zhongyang Road) con la calle Fuhou (Fuhou Street), en el tramo norte del parque.
 - **Pago:** la tarjeta EasyCard sirve tanto para la TRA como para los autobuses urbanos.
 
 ## Las siete de la mañana de un sábado

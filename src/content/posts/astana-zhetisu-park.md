@@ -1,6 +1,6 @@
 ---
 title: "Zhetisu Park: Astana Travel Guide (4.7★)"
-description: Zhetisu Park in Astana is a very popular, consistently well-rated city park that is listed as open 24 hours.
+description: Zhetisu Park in Astana is a very popular, consistently well-rated city park that stays open around the clock.
 country: "Kazakhstan"
 region: "Astana"
 category: "attraction"
@@ -62,7 +62,7 @@ place:
 tags:
   - "astana"
   - "park"
-quickAnswer: Zhetisu Park in Astana is a very popular, consistently well-rated city park that is listed as open 24 hours. On weekends, go between 7am and 9am for the quietest paths, and avoid 2pm–9pm, when it usually fills up. Use the plus code 4CPQ+8J8 in your taxi app or map to get there.
+quickAnswer: Zhetisu Park in Astana is a very popular, consistently well-rated city park that stays open around the clock. On weekends, go between 7am and 9am for the quietest paths, and avoid 2pm–9pm, when it usually fills up. Use the plus code 4CPQ+8J8 in your taxi app or map to get there.
 faq:
   - q: When is the quietest time to visit Zhetisu Park?
     a: On weekends, 7am–9am is usually the calmest window. Avoid 2pm–9pm on Saturdays and Sundays, when it's typically busiest.

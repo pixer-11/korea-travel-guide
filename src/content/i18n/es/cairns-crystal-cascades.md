@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cairns-crystal-cascades
-srcHash: '3638e25893b8'
+srcHash: '458b1eb41cf8'
 title: 'Crystal Cascades: guía de viaje de Cairns (4.7★)'
 description: 'En Redlynch, a unos 20 minutos en coche del centro de Cairns, el arroyo Freshwater Creek forma Crystal Cascades, una sucesión de pequeñas cascadas y pozas de agua dulce en plena selva tropical. Se llega desde el aparcamiento situado al final de Redlynch Intake Road por un breve sendero pavimentado. 4.7★ (1,948 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En Redlynch, a unos 20 minutos en coche del centro de Cairns, el arroyo Freshwater Creek forma Crystal Cascades, una sucesión de pequeñas cascadas y pozas de agua dulce en plena selva tropical. Se accede por un breve sendero pavimentado que parte del aparcamiento situado al final de Redlynch Intake Road. Los fines de semana, la mayor afluencia se concentra entre las 9am y las 6pm. Según los datos, el único momento tranquilo del fin de semana es de 8pm a 10pm, ya de noche; por eso, si quiere bañarse, conviene ir entre semana o llegar antes de la hora punta diurna del fin de semana.
+quickAnswer: En Redlynch, a unos 20 minutos en coche del centro de Cairns, el arroyo Freshwater Creek forma Crystal Cascades, una sucesión de pequeñas cascadas y pozas de agua dulce en plena selva tropical. Se accede por un breve sendero pavimentado que parte del aparcamiento situado al final de Redlynch Intake Road. Los fines de semana, la mayor afluencia se concentra entre las 9am y las 6pm. Si quiere bañarse, vaya entre semana o llegue antes de que empiece la hora punta del fin de semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Crystal Cascades?
-    a: Los fines de semana, la calma llega de 8pm a 10pm, pero a esa hora ya es de noche y no es momento para bañarse. Evite los sábados y domingos entre las 9am y las 6pm, cuando hay más gente. Si quiere bañarse de día, lo más recomendable es ir entre semana.
+    a: Si quiere bañarse, lo más recomendable es ir entre semana. Los fines de semana hay más gente entre las 9am y las 6pm, así que, si solo puede ir en fin de semana, llegue antes de las 9am.
   - q: ¿Cómo se llega a Crystal Cascades desde Cairns?
     a: 'En coche se tarda unos 20 minutos: hay que recorrer hacia el oeste unos 14 km, atravesar Redlynch y seguir hasta el aparcamiento del final de Redlynch Intake Road. Ningún transporte público llega hasta el aparcamiento, así que tendrá que ir en coche o en taxi.'
   - q: ¿Cuánto se tarda en llegar a pie hasta las pozas?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es seguro bañarse en Crystal Cascades?
     a: 'Sí, siempre que se bañe en las zonas permitidas y con precaución. No salte ni se tire de cabeza, respete los tramos señalizados y lleve calzado que agarre bien. Tras lluvias intensas, no se meta en el agua: durante la temporada de lluvias, el arroyo se desborda con gran rapidez.'
   - q: ¿Crystal Cascades abre todos los días?
-    a: Sí, figura como abierto las 24 horas, los siete días de la semana. Tras lluvias intensas, consulte en la web del Ayuntamiento Regional de Cairns (Cairns Regional Council) si hay cierres.
+    a: Sí, pero vaya de día. Tras lluvias intensas, consulte en la web del Ayuntamiento Regional de Cairns (Cairns Regional Council) si hay cierres.
 ---
 
 ## Granito, aguas verdes y un sendero pavimentado
@@ -51,7 +51,7 @@ En los meses secos, más o menos de mayo a octubre, el caudal baja, el agua est�
 
 Es un lugar de baño muy popular entre los vecinos, y los fines de semana se nota. Procure llegar antes de las 9am un sábado o un domingo: el aparcamiento se llena y las pozas próximas al inicio del sendero se abarrotan.
 
-El único momento tranquilo del fin de semana es de 8pm a 10pm. A esa hora ya ha anochecido en el desfiladero, así que se presta a un breve paseo con linterna, no a un baño. Para bañarse, lo mejor es ir entre semana o, si va en fin de semana, llegar temprano, antes de la avalancha.
+Para bañarse, lo mejor es ir entre semana. Evite ir al caer la tarde, ya que un desfiladero en plena selva tropical no es lugar para bañarse una vez que oscurece.
 
 Así aprovechan el lugar los habitantes de Cairns:
 

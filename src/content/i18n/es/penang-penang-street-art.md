@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: penang-penang-street-art
-srcHash: 'cb387b46d03e'
+srcHash: 'ef0fe6ceee85'
 title: 'Arte urbano de Penang: guía de viaje (4.4★)'
 description: 'Por todo el casco antiguo de George Town, declarado Patrimonio de la Humanidad por la UNESCO, se reparten los murales y las caricaturas de hierro forjado del arte urbano de Penang, y sus callejuelas pueden recorrerse gratis a cualquier hora. 4.4★ (12,357 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Por todo el casco antiguo de George Town, declarado Patrimonio de la Humanidad por la UNESCO, se reparten los murales y las caricaturas de hierro forjado del arte urbano de Penang, y sus callejuelas pueden recorrerse gratis a cualquier hora. El mejor momento para ir es entre las 7am y las 9am, sea cual sea el día de la semana, porque es cuando menos gente hay. Los fines de semana, de 10am a 11pm, habrá que hacer cola para fotografiar las paredes más conocidas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ver el arte urbano de Penang?
     a: De 7am a 9am, tanto entre semana como en fin de semana. Conviene evitar la franja de 10am a 11pm los fines de semana, cuando se forman colas ante los murales más famosos.
   - q: ¿Se puede ver el arte urbano de Penang por la noche?
-    a: Sí. Los murales están al aire libre, en la vía pública, y figuran como abiertos las 24 horas, aunque para las fotos es preferible la luz del día.
+    a: Sí. Los murales están al aire libre, en la vía pública, así que se pueden ver a cualquier hora, aunque para las fotos es preferible la luz del día.
   - q: ¿Cuánto dura el recorrido por los murales?
     a: Recorrer a pie Armenian Street, Cannon Street, Ah Quee Street y Beach Street lleva de dos a tres horas, a las que hay que sumar las paradas.
   - q: ¿Cómo se llega a los murales?

@@ -24,64 +24,47 @@ gallery:
 place:
   id: ChIJvaGztvy_YoYR_kQUKTQuLAw
   name: Paseo Santa Lucía
-  address: 'C. Diego de Montemayor 543-539, Centro, 64000 Monterrey, N.L., Mexico'
+  address: C. Diego de Montemayor 543-539, Centro, 64000 Monterrey, N.L., Mexico
   rating: 4.8
   userRatingsTotal: 1106
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=877126828992775422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=877126828992775422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.6709747
   lng: -100.3061182
   openingHours:
-    - 'Monday: 10:00 AM – 9:00 PM'
-    - 'Tuesday: 10:00 AM – 9:00 PM'
-    - 'Wednesday: 10:00 AM – 9:00 PM'
-    - 'Thursday: 10:00 AM – 9:00 PM'
-    - 'Friday: 10:00 AM – 9:00 PM'
-    - 'Saturday: 10:00 AM – 9:00 PM'
-    - 'Sunday: 10:00 AM – 9:00 PM'
+    - 'Monday: 10:00 AM – 9:30 PM'
+    - 'Tuesday: 10:00 AM – 9:30 PM'
+    - 'Wednesday: 10:00 AM – 9:30 PM'
+    - 'Thursday: 10:00 AM – 9:30 PM'
+    - 'Friday: 10:00 AM – 9:30 PM'
+    - 'Saturday: 10:00 AM – 9:30 PM'
+    - 'Sunday: 10:00 AM – 9:30 PM'
+  hoursSource: https://www.nuevoleon.travel/paseo-santa-lucia/
 tags:
   - monterrey
   - hidden gem
-quickAnswer: >-
-  Paseo Santa Lucía is a 2.5 km man-made river walk in Centro, Monterrey,
-  running from the Macroplaza museums east to Parque Fundidora. Go late
-  afternoon to walk or take the boat. Daily hours are 10am to 9pm, and evening
-  light under the bridges with Cerro de la Silla on the skyline is the best
-  part.
+quickAnswer: Paseo Santa Lucía is a 2.5 km man-made river walk in Centro, Monterrey, running from the Macroplaza museums east to Parque Fundidora. Go late afternoon to walk or take the boat. Boats run daily from 10am to 9:30pm, and evening light under the bridges with Cerro de la Silla on the skyline is the best part.
 faq:
   - q: Where does Paseo Santa Lucía start and end?
-    a: >-
-      The western end is on Calle Diego de Montemayor in Centro, behind the
-      Museo de Historia Mexicana at the Macroplaza. The eastern end is at Parque
-      Fundidora, near Horno 3. The canal is roughly 2.5 km long.
+    a: The western end is on Calle Diego de Montemayor in Centro, behind the Museo de Historia Mexicana at the Macroplaza. The eastern end is at Parque Fundidora, near Horno 3. The canal is roughly 2.5 km long.
   - q: How do I get there by metro?
-    a: >-
-      For the western end, take Line 2 to Zaragoza station and walk east across
-      the Macroplaza to the museums. For the eastern end, Line 1's Parque
-      Fundidora station is the closest stop.
+    a: For the western end, take Line 2 to Zaragoza station and walk east across the Macroplaza to the museums. For the eastern end, Line 1's Parque Fundidora station is the closest stop.
   - q: What are the opening hours?
-    a: '10am to 9pm every day, Monday through Sunday, with no shorter days listed.'
+    a: The state tourism board gives 10am to 9:30pm, every day of the week.
   - q: How long should I spend there?
-    a: >-
-      Walking the full length takes about 40 minutes to an hour. Plan two to
-      three hours if you're adding the boat, a museum at the Macroplaza or time
-      in Parque Fundidora.
+    a: Walking the full length takes about 40 minutes to an hour. Plan two to three hours if you're adding the boat, a museum at the Macroplaza or time in Parque Fundidora.
   - q: What is the best time of year to visit?
-    a: >-
-      November to February is the most comfortable time for walking. In the hot
-      months, roughly May to September, start in the late afternoon or take the
-      boat instead of walking.
+    a: November to February is the most comfortable time for walking. In the hot months, roughly May to September, start in the late afternoon or take the boat instead of walking.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-11'
+updatedDate: '2026-12-28'
 ---
 
 ## A river built on a founding spring
 
 Monterrey never had a river walk. It built one. Paseo Santa Lucía is a canal of still, clear water roughly 2.5 kilometres long. It runs from the edge of the Macroplaza, in the city's Centro, east to the old steelworks at Parque Fundidora.
 
-The name comes from the Ojo de Agua de Santa Lucía, the springs beside which Diego de Montemayor founded the city in 1596. The street on the address carries his name. The canal opened in 2007, built for the Universal Forum of Cultures that the city hosted that year.
+The name comes from the Ojo de Agua de Santa Lucía, the springs beside which Diego de Montemayor founded the city in 1596. The street in the address carries his name. The canal opened in 2007, built for the Universal Forum of Cultures that the city hosted that year.
 
 ## What the walk actually feels like
 
@@ -99,7 +82,7 @@ The boat suits you better than the walk if:
 - you are travelling with children or anyone who can't walk far
 - you want to take photos of the bridges from water level
 
-Boats run within the listed hours of 10am to 9pm, every day of the week. Check the current fare at the ticket booth by the landing.
+Boats run from 10am to 9:30pm, every day of the week. Ask at the landing when the last one leaves. Check the current fare at the ticket booth by the landing.
 
 ## Getting to the Macroplaza end
 
@@ -113,9 +96,9 @@ Allow 40 minutes to an hour to walk the full length at an easy pace. That leaves
 
 ## Timing the light, the heat and the hours
 
-The paseo is listed as open from 10am to 9pm, seven days a week. That schedule is the same on every day, Sundays included.
+The state tourism board gives the hours as 10am to 9:30pm, seven days a week, Sundays included.
 
-Monterrey summers are fierce, and the canal has stretches with little shade. From roughly May to September, a late-afternoon start makes sense. You walk as the sun drops and finish around dusk at Fundidora, before the 9pm close. In the cooler months, from November to February, a morning walk after the 10am opening works comfortably.
+Monterrey summers are fierce, and the canal has stretches with little shade. From roughly May to September, a late-afternoon start makes sense. You walk as the sun drops and finish around dusk at Fundidora, before the park closes at 10pm. In the cooler months, from November to February, a morning walk after the 10am opening works comfortably.
 
 ## Walking the canal without the hassle
 

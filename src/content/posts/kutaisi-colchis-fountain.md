@@ -38,18 +38,19 @@ tags:
   - "top attraction"
 quickAnswer: "Colchis Fountain stands on David the Builder Square in central Kutaisi, Georgia. Its gilded figures copy ancient Colchian artefacts, mostly finds from the Vani archaeological site. The square is open around the clock, so you can walk past for free at any hour and pair it with the White Bridge and the Green Bazaar, both a few minutes away on foot."
 faq:
-  - q: "Where exactly is the Colchis Fountain in Kutaisi?"
-    a: "It's in the centre of David the Builder Square (Davit Aghmashenebeli Square), opposite the Meskhishvili Drama Theatre. The White Bridge and the Green Bazaar are a few minutes' walk away."
-  - q: "Is the Colchis Fountain open at night?"
-    a: "The square is listed as open 24 hours and is public space, so you can visit at any hour. The water may be switched off in the colder months or for maintenance."
-  - q: "What do the gold statues represent?"
-    a: "They're enlarged copies of ancient Colchian artefacts, mostly from the Vani archaeological site. They refer to the region's metalwork and the Golden Fleece myth."
-  - q: "How long should I spend there?"
-    a: "Fifteen to twenty minutes is enough for the fountain itself. Allow half a day if you're adding the White Bridge, the Green Bazaar and Bagrati Cathedral."
-  - q: "How do I get there from Kutaisi airport?"
-    a: "The airport is about 20 km west of the centre. Airport buses, taxis and Bolt all run into town. Ask for the fountain, or 'Shadrevani'."
+  - q: Where exactly is the Colchis Fountain in Kutaisi?
+    a: It's in the centre of David the Builder Square (Davit Aghmashenebeli Square), opposite the Meskhishvili Drama Theatre. The White Bridge and the Green Bazaar are a few minutes' walk away.
+  - q: Is the Colchis Fountain open at night?
+    a: The square is public space, so you can visit at any hour. The water may be switched off in the colder months or for maintenance.
+  - q: What do the gold statues represent?
+    a: They're enlarged copies of ancient Colchian artefacts, mostly from the Vani archaeological site. They refer to the region's metalwork and the Golden Fleece myth.
+  - q: How long should I spend there?
+    a: Fifteen to twenty minutes is enough for the fountain itself. Allow half a day if you're adding the White Bridge, the Green Bazaar and Bagrati Cathedral.
+  - q: How do I get there from Kutaisi airport?
+    a: The airport is about 20 km west of the centre. Airport buses, taxis and Bolt all run into town. Ask for the fountain, or 'Shadrevani'.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Gold Figures on a Traffic Circle
@@ -88,4 +89,4 @@ In Georgian it's the Kolkhetis Shadrevani (კოლხეთის შადრ
 - **Ride-hailing works.** Bolt runs in Kutaisi and saves you haggling over a taxi fare.
 - **Pay for coffee by card.** Cafés around the square usually take cards. Keep some lari in cash for the Green Bazaar stalls.
 
-The square is listed as open 24 hours, but the water may be switched off for maintenance or in the colder months. If you've come for the fountains running, check local listings before you go. This is one of the best-known stops in town, so tour groups pass through. Early morning is the easiest time to get photos of the gold with nobody in front of it.
+You can see the sculpture at any hour, but the water may be switched off for maintenance or in the colder months. If you've come for the fountains running, check local listings before you go. This is one of the best-known stops in town, so tour groups pass through. Early morning is the easiest time to get photos of the gold with nobody in front of it.

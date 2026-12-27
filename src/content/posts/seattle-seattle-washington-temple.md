@@ -97,7 +97,7 @@ faq:
       during open hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-28'
 ---
 ## Finding it in Bellevue, not Seattle
 
@@ -113,7 +113,7 @@ Because the interior is reserved for church ordinances and not open to the gener
 
 ## Beating the weekend rush
 
-Weekends tend to bring more visitor traffic, largely families and church members attending services or bringing children to see the grounds. If you want a quieter walk, aim for a weekday morning right at opening, either the 5:30 AM slot on Tuesday, Wednesday, or Saturday, or the 6:30 AM slot Thursday and Friday.
+Weekends tend to bring more visitor traffic, largely families and church members attending services or bringing children to see the grounds. If you want a quieter walk, aim for a weekday morning right at opening: 5:30 AM on Tuesday and Wednesday, or 6:30 AM on Thursday and Friday.
 
 Early light also flatters the white exterior and grounds for photos, with fewer cars in the small parking area. Evenings near the 8:15 PM close are another lower-traffic option, especially outside the Saturday peak.
 
@@ -121,6 +121,6 @@ Early light also flatters the white exterior and grounds for photos, with fewer 
 
 This is an active house of worship, not a museum, so dress and behavior expectations lean modest and quiet. Visitors are welcome to walk the exterior grounds respectfully; loud conversation, drones, or picnicking on the lawns aren't appropriate here.
 
-Photography of the exterior and grounds is generally fine, but be mindful of people arriving for services or ceremonies. There's no admission fee and no ticket to book, since the grounds are open to the public during listed hours without reservation.
+Photography of the exterior and grounds is generally fine, but be mindful of people arriving for services or ceremonies. There's no admission fee and no ticket to book, because the grounds are open to the public without a reservation.
 
 If you're combining this with other Bellevue stops, the Bellevue Botanical Garden and downtown Bellevue's shopping district are both within a short drive, making it easy to pair a quiet morning here with an afternoon elsewhere.

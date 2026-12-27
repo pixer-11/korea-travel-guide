@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: guanajuato-mirador-de-rayas
-srcHash: 'c32f35db18c5'
+srcHash: 'bd2da5e1eaf9'
 title: 'Mirador de Rayas: guía de viaje de Guanajuato (4.7★)'
 description: Sobre la Carretera Panorámica, en el antiguo distrito minero de Mellado, el Mirador de Rayas domina las casas pintadas que llenan la cañada de Guanajuato. Con 4.7★ (1,386 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: Desde la Carretera Panorámica, en lo alto de la ciudad de Guanajuato, el Mirador de Rayas se asoma a las casas pintadas que llenan la cañada. Se encuentra en el antiguo distrito minero de Mellado. Aunque figura como abierto las 24 horas, la mayor afluencia se concentra los fines de semana de 11am a 11pm. Lo ideal es visitarlo entre semana o, si va en fin de semana, antes de las 11am. Para subir, conviene tomar un taxi en lugar de hacer la cuesta a pie desde el centro.
+quickAnswer: Desde la Carretera Panorámica, en lo alto de la ciudad de Guanajuato, el Mirador de Rayas se asoma a las casas pintadas que llenan la cañada. Se encuentra en el antiguo distrito minero de Mellado. Puede ir a cualquier hora, pero la mayor afluencia se concentra los fines de semana de 11am a 11pm. Lo ideal es visitarlo entre semana o, si va en fin de semana, antes de las 11am. Para subir, conviene tomar un taxi en lugar de hacer la cuesta a pie desde el centro.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Mirador de Rayas?
     a: La mayor afluencia se concentra los fines de semana de 11am a 11pm. Para evitar las aglomeraciones en el barandal, vaya entre semana o antes de las 11am si lo visita en sábado o domingo.
   - q: ¿Cómo se llega al Mirador de Rayas desde el centro de Guanajuato?
     a: La forma más cómoda de subir es en taxi por la Carretera Panorámica, y puede pedirle al conductor que le espere. Desde el centro, la subida a pie es empinada y cansa mucho a la altitud de Guanajuato; si decide hacerla caminando, baje después en taxi.
   - q: ¿Vale la pena ir de noche?
-    a: La ciudad iluminada es preciosa al anochecer, y el mirador figura como abierto las 24 horas. Aun así, conviene ir y volver en taxi y acordar el regreso con antelación, ya que se trata de un punto junto a la carretera, en las afueras de la ciudad.
+    a: Al anochecer, la ciudad iluminada a sus pies es preciosa, y el mirador nunca cierra. Aun así, conviene ir y volver en taxi y acordar el regreso con antelación, ya que se trata de un punto junto a la carretera, en las afueras de la ciudad.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para contemplar la vista y tomar fotografías bastan unos 20–30 minutos. Quédese más si quiere esperar la puesta de sol o ver cómo se encienden las luces de la ciudad.
   - q: ¿Qué hay cerca?

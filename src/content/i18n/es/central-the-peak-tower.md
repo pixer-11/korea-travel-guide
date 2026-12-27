@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-the-peak-tower
-srcHash: '2ad5e4157957'
+srcHash: 'f07d514ca5d3'
 title: 'The Peak Tower: guía de viaje de Central (4.4★)'
 description: Justo por debajo de la cima del pico Victoria (Victoria Peak), sobre el distrito de Central, en la isla de Hong Kong, The Peak Tower alberga la estación superior del Peak Tram, tiendas, Madame Tussauds y el mirador Sky Terrace 428. Con 4.4★ (32,077 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Justo por debajo de la cima del pico Victoria (Victoria Peak), sobre el distrito de Central, en la isla de Hong Kong, se alza The Peak Tower. El edificio acoge la estación superior del Peak Tram, varias tiendas, Madame Tussauds y el mirador Sky Terrace 428. Abre de 7am–11pm. Para evitar las largas colas del funicular, conviene ir a primera hora de la mañana o entre semana. Si quiere disfrutar de la vista del puerto sin pagar la terraza, recorra a pie Lugard Road.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a The Peak Tower desde Central?
     a: Tome el metro (MTR) hasta la estación de Central, salga por la Exit J2 y camine cuesta arriba entre 10–15 minutos a través de Chater Garden hasta la estación inferior del Peak Tram, en Garden Road. El autobús 15, que sale de Exchange Square, para dentro de The Peak Galleria, al otro lado de la plaza frente a la torre.
   - q: ¿Cuál es el horario de The Peak Tower?
-    a: Según la información publicada, el edificio abre todos los días de 7am–11pm. Sky Terrace 428, Madame Tussauds y los restaurantes pueden tener horarios propios, por lo que conviene consultar la web oficial antes de ir.
+    a: El edificio abre todos los días de 7am a 11pm y Sky Terrace 428, en la azotea, de 8:30am a 10pm. El Peak Tram funciona de 7:30am a 11pm. Madame Tussauds y los restaurantes tienen sus propios horarios.
   - q: ¿Cuál es el mejor momento para evitar las colas?
     a: Las primeras horas de la mañana y los días laborables suelen librarle de los grupos organizados y de las multitudes del fin de semana. La franja de mayor afluencia va de última hora de la tarde hasta el atardecer. Además, de noche la cola para bajar en funicular puede ser larga, de modo que muchos visitantes optan por descender en el autobús 15.
   - q: ¿Se puede disfrutar de la vista sin pagar Sky Terrace 428?
@@ -38,19 +38,19 @@ El funicular asciende por una pendiente tan pronunciada que, vistos desde las ve
 
 Cada una de las plantas de la torre tiene una función distinta. En los niveles inferiores se concentran las tiendas de regalos, los artículos del Peak Tram y los locales de comida de cadenas. Madame Tussauds Hong Kong ocupa también una planta, donde las figuras de cera de estrellas del cantopop y actores de cine comparten espacio con celebridades internacionales.
 
-En los pisos superiores hay restaurantes con servicio de mesa y ventanales orientados al puerto; si desea cenar al anochecer, vale la pena reservar. La entrada a Sky Terrace 428 se paga aparte. Como el horario de la terraza no coincide necesariamente con el de la torre, consulte en la web oficial los precios y horarios vigentes.
+En los pisos superiores hay restaurantes con servicio de mesa y ventanales orientados al puerto; si desea cenar al anochecer, vale la pena reservar. La entrada a Sky Terrace 428 se paga aparte. Consulte los precios vigentes en la web oficial. La terraza abre de 8:30am a 10pm, por lo que cierra una hora antes que la torre.
 
 ## Cómo esquivar la cola del funicular
 
 Se trata de uno de los lugares más concurridos de Hong Kong, y las colas son la principal queja de los visitantes. Hay algunas cosas que ayudan:
 
-- **Madrugue.** El edificio abre a las 7am. Si llega poco después, normalmente se adelantará a los grupos organizados y a los excursionistas, que suelen llegar a media mañana.
+- **Madrugue.** El edificio abre a las 7am y la terraza a las 8:30am. Si llega poco después, normalmente se adelantará a los grupos organizados y a los excursionistas, que suelen llegar a media mañana.
 - **Elija un día laborable.** Los fines de semana y festivos, a los turistas se suman las familias locales.
 - **Pague con la tarjeta Octopus** tanto el funicular como el autobús. Es la forma habitual de pago y le ahorra pasar por la taquilla.
 - **Baje en autobús.** La cola para descender en funicular puede ser tan larga como la de subida, sobre todo de noche. El autobús 15 de regreso a Central suele ser más rápido.
 - **Cuidado con la aglomeración del atardecer.** Todo el mundo quiere presenciar el momento en que se encienden las luces de la ciudad, así que la barandilla de la terraza se llena mucho antes de que oscurezca.
 
-La fama del atardecer está justificada: la vista nocturna es la que aparece en las postales. Aun así, tendrá más espacio para hacer fotos si sube con luz de día y se queda hasta la noche. Dado que el edificio cierra a las 11pm, no tendrá que apresurarse.
+La fama del atardecer está justificada: la vista nocturna es la que aparece en las postales. Aun así, tendrá más espacio para hacer fotos si sube con luz de día y se queda hasta la noche. La terraza permanece abierta hasta las 10pm, así que no tendrá que apresurarse.
 
 ## La vista gratuita de al lado
 

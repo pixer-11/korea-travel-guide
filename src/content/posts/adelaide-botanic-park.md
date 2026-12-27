@@ -25,13 +25,13 @@ place:
   lng: 138.6107008
   phone: +61 8 8222 9311
   openingHours:
-    - 'Monday: 7:30 AM – 5:30 PM'
-    - 'Tuesday: 7:30 AM – 5:30 PM'
-    - 'Wednesday: 7:30 AM – 5:30 PM'
-    - 'Thursday: 7:30 AM – 5:30 PM'
-    - 'Friday: 7:30 AM – 5:30 PM'
-    - 'Saturday: 9:00 AM – 5:30 PM'
-    - 'Sunday: 9:00 AM – 5:30 PM'
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
     updated: 2026-10-01T00:00:00.000Z
     weekdayQuiet:
@@ -48,6 +48,7 @@ place:
       - 15
       - 16
     venueId: ven_5956324f45735f58504e56526f47734a446a53664b5f394a496843
+  hoursSource: https://www.botanicgardens.sa.gov.au/visit/botanic-park-tainmuntilla/plan-your-visit-botanic-park
 tags:
   - adelaide
   - park
@@ -56,15 +57,16 @@ faq:
   - q: When is the quietest time to visit Botanic Park?
     a: On weekdays it stays quiet from 8am to 5pm. On weekends, come between 9am and 10am. It's busiest on Saturdays and Sundays from 11am to 5pm, when the shady spots under the figs fill up.
   - q: What are Botanic Park's opening hours?
-    a: Monday to Friday, 7:30am to 5:30pm. Saturday and Sunday, 9:00am to 5:30pm. Ticketed evening events like outdoor cinema have their own access set by the organisers.
+    a: The park is open all day, every day, and it's free. Only the Adelaide Botanic Garden next door has gates and set hours. During ticketed events such as WOMADelaide and the outdoor cinema, parts of the park are fenced off.
   - q: How do I get to Botanic Park from the Adelaide CBD?
-    a: Walk east along North Terrace and turn up Frome Road towards Plane Tree Drive, or take the North Terrace tram to the Botanic Garden end. The free Adelaide Connector bus also loops through the area.
+    a: Walk east along North Terrace and turn up Frome Road towards Plane Tree Drive, or take the North Terrace tram to the Botanic Garden end. The free City Connector bus also loops through the area.
   - q: Is Botanic Park the same as the Adelaide Botanic Garden?
     a: No, but they sit side by side and paths join them. The Botanic Garden is the planted, curated garden with glasshouses. Botanic Park is the open lawn with the giant Moreton Bay figs, used for picnics and events like WOMADelaide.
   - q: What's nearby?
     a: Adelaide Zoo is on Plane Tree Drive right beside the park. The River Torrens path is just north. The Art Gallery of South Australia, the South Australian Museum and the State Library line North Terrace a short walk west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 Botanic Park has no flowerbeds to speak of. It's grass and giant trees, nothing else. Massive Moreton Bay figs spread their limbs low over the lawn, their grey buttress roots fanning out across the ground like poured concrete. The shade underneath is deep enough that the grass thins out under the canopy.
 
@@ -82,7 +84,7 @@ You won't need a car. Here's how most people get there:
 
 - **Tram:** the North Terrace line runs east to the Botanic Garden end of the terrace. From there it's a short walk through or around the garden.
 - **On foot:** from Rundle Mall, head east along North Terrace and turn up Frome Road. It's an easy, flat walk.
-- **Free city bus:** the Adelaide Connector loops past the East End and North Terrace.
+- **Free city bus:** the City Connector loops past the East End and North Terrace.
 - **By car:** parking near the zoo and garden fills fast on weekends. Check signs for time limits.
 
 Coming from the zoo? Walk out the gate onto Plane Tree Drive and the park is right there.
@@ -109,20 +111,20 @@ The park works on a few simple habits. Use them and your visit will go smoothly:
 
 - **Bring your own food.** You won't find a food court on the lawn. Most people pack lunch, or pick up supplies from the city before walking over.
 - **Take a rug or low chairs.** The grass is kept for sitting on, and the shade moves through the day.
-- **Check the signs before opening alcohol.** Rules can differ across Adelaide's parklands and change during events.
+- **Leave alcohol and the barbecue at home.** The park allows neither, and that includes portable gas cookers. Dogs are welcome on a lead.
 - **Take your rubbish out.** Bins fill quickly on busy weekends, and the birds will find anything you leave behind.
 - **Leave room for others.** On crowded weekend afternoons, people expect you not to fence off a whole stretch of shade.
 
-Timing makes the biggest difference. On weekdays, the park stays quiet, so you can take your pick of the shade. Weekends are a different story. Try not to arrive after 11am on a Saturday or Sunday, because from then until 5pm the best spots under the figs are taken. If a weekend is your only option, come at opening and aim for 9am to 10am.
+Timing makes the biggest difference. On weekdays, the park stays quiet, so you can take your pick of the shade. Weekends are a different story. Try not to arrive after 11am on a Saturday or Sunday, because from then until 5pm the best spots under the figs are taken. If a weekend is your only option, aim for 9am to 10am.
 
 ## Hours and how long to stay
 
-The park keeps set hours:
+The park is open all day, every day, and it's free. Two things to know:
 
-- **Monday to Friday:** 7:30am to 5:30pm
-- **Saturday and Sunday:** 9:00am to 5:30pm
+- **Toilets:** there are none in the park itself. Use the ones in the Botanic Garden next door while the garden is open.
+- **Event days:** parts of the park are fenced off, and you need a ticket to get in there.
 
-You can't make an early start on weekends. If you're planning a dawn walk or a pre-work coffee under the trees, go on a weekday. Event nights have separate access arranged by the organisers.
+That makes it a good place for a dawn walk or a pre-work coffee under the trees, on any day of the week.
 
 Give the park itself an hour if you're passing through, or half a day with a picnic. If you add the Botanic Garden and a riverside stroll, you have a full, low-effort day close to the CBD.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: urgench-ulli-hovli
-srcHash: '6bd2d16d7d74'
+srcHash: '68e5591e6319'
 title: 'Ulli Hovli: guía de viaje de Urgench'
 description: Ulli Hovli, en Urgench, es una pequeña casa-museo tradicional de Jorezm ubicada en una mahalla (barrio residencial) en las afueras de la ciudad; lo mejor es visitarla temprano un fin de semana, entre las 7:00 y las 9:00, cuando reina más calma.
-quickAnswer: Ulli Hovli, en Urgench, es una pequeña casa-museo tradicional de Jorezm situada en una mahalla (barrio residencial) en las afueras de la ciudad; conviene visitarla temprano un fin de semana, entre las 7:00 y las 9:00, cuando está más tranquila. Aunque figura como abierta las 24 horas todos los días, en realidad se trata de un patio con un cuidador y no de una atracción con personal y horarios fijos, así que las mañanas de fin de semana antes de las 11:00 son la mejor opción para tener las salas para uno mismo. Calcule entre 30 y 45 minutos de visita; combina bien con un recorrido de medio día por otros sitios de muros de barro de Jorezm.
+quickAnswer: Ulli Hovli, en Urgench, es una pequeña casa-museo tradicional de Jorezm situada en una mahalla (barrio residencial) en las afueras de la ciudad; conviene visitarla temprano un fin de semana, entre las 7:00 y las 9:00, cuando está más tranquila. Es una casa con patio y un cuidador, no un museo con personal y un horario anunciado, así que visítela de día. Para tener las salas para usted solo, lo mejor es ir una mañana de fin de semana antes de las 11:00. Calcule entre 30 y 45 minutos de visita; combina bien con un recorrido de medio día por otros sitios de muros de barro de Jorezm.
 faq:
   - q: ¿Cuál es el horario de apertura de Ulli Hovli?
-    a: Figura como abierto las 24 horas todos los días, pero esto responde a que se trata de un conjunto de estilo residencial con un cuidador y no a un museo con horario de personal. Conviene planificarlo como una visita diurna y no como algo para ver de noche.
+    a: No hay un horario de museo publicado. Se trata de un conjunto de estilo residencial con un cuidador, así que conviene visitarlo de día y no después de que anochezca.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana, la franja más tranquila va de las 7:00 a las 9:00. La afluencia aumenta a lo largo del día y alcanza su punto máximo entre las 11:00 y las 23:00 los sábados y domingos, así que conviene llegar antes de las 11:00 si se visita en fin de semana.
   - q: ¿Cómo se llega a Ulli Hovli desde el centro de Urgench?
@@ -40,7 +40,7 @@ Urgench es en sí misma el centro de transporte de la región de Jorezm y la pue
 
 ## Cuándo ir
 
-El lugar está abierto las 24 horas todos los días, pero esto responde a su condición de conjunto de estilo residencial con un cuidador, no a la de un museo con horario publicado, así que no conviene planear una visita nocturna esperando encontrar personal o iluminación.
+Se trata de un conjunto de estilo residencial con un cuidador, no de un museo con horario publicado, así que no conviene planear una visita nocturna esperando encontrar personal o iluminación.
 
 La afluencia de fin de semana aumenta de forma constante y alcanza su máximo en algún momento entre las 11:00 y las 23:00, así que quien visite el lugar en sábado o domingo debería llegar antes de las 11:00. La franja tranquila los fines de semana va de las 7:00 a las 9:00, cuando el patio está vacío y la luz es baja y uniforme, ideal tanto para observar de cerca el trabajo en madera como para fotografiar sin otros visitantes en el encuadre.
 

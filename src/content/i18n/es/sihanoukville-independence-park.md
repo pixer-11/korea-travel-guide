@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sihanoukville-independence-park
-srcHash: '067e0933306a'
+srcHash: 'ae2b8ea4fb14'
 title: 'Parque de la Independencia: guía de viaje de Sihanoukville (4,3★)'
 description: 'El Parque de la Independencia en Sihanoukville es el parque en la colina que rodea el Monumento a la Independencia en Victory Hill, abierto las 24 horas y de entrada gratuita. 4,3★ (383 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque de la Independencia en Sihanoukville es el parque en la colina que rodea el Monumento a la Independencia en Victory Hill, abierto las 24 horas y de entrada gratuita. Es un lugar tranquilo y poco conocido, alejado del circuito de autobuses turísticos, ideal para visitar al atardecer o temprano por la mañana y disfrutar de las vistas al mar sobre el Golfo de Tailandia. Basta con 20-30 minutos, a menos que se quede a contemplar la vista con calma.
@@ -20,7 +20,7 @@ faq:
 
 El Parque de la Independencia se extiende en la colina que domina la playa de Occheuteal (Occheuteal Beach), construido alrededor del Monumento a la Independencia con forma de estupa que Camboya levantó para conmemorar su ruptura con el dominio francés en 1953. El monumento en sí, una torre escalonada de hormigón inspirada en las agujas de los templos de Angkor, es la razón de ser del parque; todo lo demás son césped, senderos y una vista.
 
-No hay taquilla ni verja que se cierre, ya que el parque figura como abierto las 24 horas todos los días. Eso también significa que no existe un horario oficial de iluminación o mantenimiento tras el anochecer, por lo que la mayoría de los visitantes lo consideran un lugar para el día y el atardecer, más que para quedarse pasada la medianoche.
+No hay taquilla ni verja que se cierre con llave, así que puede entrar a cualquier hora. Eso también significa que no existe un horario oficial de iluminación o mantenimiento tras el anochecer, por lo que la mayoría de los visitantes lo consideran un lugar para el día y el atardecer, más que para quedarse pasada la medianoche.
 
 ## El monumento y la vista
 

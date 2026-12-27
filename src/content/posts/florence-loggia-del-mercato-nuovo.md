@@ -29,28 +29,21 @@ place:
   lat: 43.7699893
   lng: 11.254278099999999
   phone: +39 339 327 1143
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:09 PM'
   busyness:
     updated: 2026-09-26T00:00:00.000Z
     weekendQuiet:
       - 9
     venueId: ven_6b646e336370585a64554a524d684b55425154776d55484a496843
+  hoursOmitted: An open arcade; the market stalls set their own times.
 tags:
   - florence
   - local market
-quickAnswer: The Loggia del Mercato Nuovo is a 16th-century covered market in central Florence, between Piazza della Repubblica and the Ponte Vecchio, and it is famous for the bronze boar fountain known as Il Porcellino. It opens daily from 9am to 6pm, and on weekends it is quietest from 9am to 10am. That hour is your best chance of rubbing the boar's snout without a queue behind you.
+quickAnswer: The Loggia del Mercato Nuovo is a 16th-century covered market in central Florence, between Piazza della Repubblica and the Ponte Vecchio, and it is famous for the bronze boar fountain known as Il Porcellino. The arcade is open to the street, and the stalls trade every day. On weekends it is quietest from 9am to 10am. That hour is your best chance of rubbing the boar's snout without a queue behind you.
 faq:
   - q: When is the quietest time to visit the Loggia del Mercato Nuovo?
-    a: On weekends the quietest window is 9am to 10am, right when it opens. After that, walking groups and a line at the Porcellino fountain build up through the day.
+    a: On weekends the quietest window is 9am to 10am. After that, walking groups and a line at the Porcellino fountain build up through the day.
   - q: What are the opening hours?
-    a: It is listed as open daily from 9am to 6pm, and a few minutes later on Sunday. Market stalls may pack up at slightly different times, so plan to arrive well before closing.
+    a: The stalls trade every day, usually from about 9am to 6pm. They pack up at slightly different times, so arrive well before six if you want to shop. The arcade itself is open to the street, so you can see the boar later too.
   - q: What is the Porcellino tradition?
     a: You rub the bronze boar's snout so that you'll return to Florence. Then you drop a coin from its mouth. If the coin falls through the grate below, it means good luck. The coins are collected for charity.
   - q: Is the Porcellino statue the original?
@@ -59,6 +52,7 @@ faq:
     a: Ponte Vecchio is about five minutes south. Piazza della Repubblica is at the top of Via Calimala, and Orsanmichele, Palazzo Davanzati and Piazza della Signoria are each a few minutes' walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 ## A market hall with no walls
 
@@ -96,7 +90,7 @@ The architecture is best seen after the vendors pack up. The stalls go away and 
 
 ## Getting to the boar's nose first
 
-The loggia is open every day from 9am to 6pm. The Sunday listing runs a few minutes past six. Because it is in the middle of the walking route between the Duomo and the Ponte Vecchio, groups pour through it from mid-morning onwards.
+The stalls usually trade from about 9am to 6pm, every day. Because the loggia is in the middle of the walking route between the Duomo and the Ponte Vecchio, groups pour through it from mid-morning onwards.
 
 On weekends the calmest time is 9am to 10am. Come then and the fountain is usually free, the aisles are clear, and you can find the marble disc without people walking over it. Later in the day a line forms at the snout. Most people wait politely, rub, drop their coin and move along.
 

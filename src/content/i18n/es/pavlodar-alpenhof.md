@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pavlodar-alpenhof
-srcHash: '8dc139e8ec16'
+srcHash: '99919d652381'
 title: 'Alpenhof: dónde comer en Pavlodar (4.7★)'
 description: En la Ulitsa Kudaybergena Suraganova 19 de Pavlodar se encuentra Alpenhof, una cervecería con elaboración propia y precios moderados que figura entre los locales mejor valorados de la ciudad, tanto para comer como para beber.
 quickAnswer: En la Ulitsa Kudaybergena Suraganova 19 de Pavlodar se encuentra Alpenhof, una cervecería con elaboración propia y precios moderados que figura de forma constante entre los locales mejor valorados de la ciudad, tanto para comer como para beber. Abre todos los días de 12 del mediodía a medianoche. La franja más tranquila suele ser la de 12pm–1pm. Si no ha reservado, evite el fin de semana entre las 5pm–11pm.
@@ -20,7 +20,7 @@ faq:
 
 ## Un nombre alemán en la calle Suraganov
 
-En alemán, Alpenhof significa «granja alpina», un nombre que en una ciudad de la estepa kazaja a orillas del Irtish deja clara la propuesta desde el primer momento. El local, situado en la Ulitsa Kudaybergena Suraganova 19, está catalogado como cervecería con elaboración propia: aquí se viene por la cerveza, y la cocina está pensada para acompañarla.
+En alemán, Alpenhof significa «granja alpina», un nombre que en una ciudad de la estepa kazaja a orillas del Irtish deja clara la propuesta desde el primer momento. Es una cervecería con elaboración propia situada en la Ulitsa Kudaybergena Suraganova 19, así que aquí se viene por la cerveza, y la cocina está pensada para acompañarla.
 
 En Pavlodar goza de buena fama, con bastante más de mil reseñas y una puntuación alta que se mantiene en el tiempo. Aun así, la mayoría de los visitantes no lo conoce. Para lo que se estila en la ciudad, sus precios son moderados: se paga una comida en condiciones, sentado a la mesa, y no un tentempié de cafetería.
 

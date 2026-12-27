@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: huaraz-mirador-de-rataquenua
-srcHash: 'a1ae3df880b1'
+srcHash: 'd3cf8cadc0bc'
 title: 'Mirador de Rataquenua: guía de viaje de Huaraz (4.3★)'
 description: En lo alto de una colina del extremo sureste de Huaraz, una gran cruz señala el Mirador de Rataquenua. Con una valoración de 4.3★ (980 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos prácticos.
 quickAnswer: Una gran cruz corona el Mirador de Rataquenua, situado en lo alto de una colina del extremo sureste de Huaraz. Desde allí se contempla la ciudad entera y, al fondo, los glaciares de la Cordillera Blanca. Puede subir a pie una mañana despejada como caminata de aclimatación o tomar un taxi por la carretera; en cualquier caso, conviene ir de día y acompañado.
@@ -40,7 +40,7 @@ Lleve agua, protector solar y una prenda de abrigo. A esta altitud el sol pega c
 
 ## Subir con seguridad
 
-Al tratarse de una ladera abierta, el lugar figura como abierto las 24 horas. Eso no significa que la noche sea un buen momento para ir.
+Es una ladera abierta sin horario de cierre. Eso no significa que la noche sea un buen momento para ir.
 
 En el sendero más solitario, el que queda por encima de las últimas casas, se han denunciado robos a caminantes que iban solos. Los guías locales y los hostales coinciden en sus recomendaciones:
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bariloche-centro-civico-bariloche
-srcHash: 'a1ea76ee5704'
+srcHash: 'f83f4867b816'
 title: 'Centro Cívico: guía de viaje de Bariloche (4.6★)'
 description: El Centro Cívico es la plaza principal de San Carlos de Bariloche. Construida en piedra y madera, se encuentra en Libertad 56, a orillas del lago Nahuel Huapi, y permanece abierta las 24 horas. Tiene una valoración de 4.6★ (12,348 reseñas). Aquí encontrará lo que opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: El Centro Cívico es la plaza principal de San Carlos de Bariloche. Construida en piedra y madera, se encuentra en Libertad 56, a orillas del lago Nahuel Huapi, y está abierta a cualquier hora del día y de la noche. Con una hora basta para recorrer las galerías y visitar el Museo de la Patagonia antes de bajar a la costa del lago o seguir por la calle Mitre. Es uno de los lugares más concurridos de la ciudad, así que, si quiere fotografiarlo sin multitudes, lo mejor es ir a primera hora de la mañana.
 faq:
   - q: ¿El Centro Cívico de Bariloche está abierto de noche?
-    a: Sí. La plaza figura como abierta las 24 horas, de modo que puede recorrer las galerías y contemplar el lago a cualquier hora. El Museo de la Patagonia, situado dentro del conjunto, tiene su propio horario, por lo que conviene consultarlo antes de ir.
+    a: Sí. La plaza nunca cierra, de modo que puede recorrer las galerías y contemplar el lago a cualquier hora. El Museo de la Patagonia, situado dentro del conjunto, tiene su propio horario, por lo que conviene consultarlo antes de ir.
   - q: ¿Cuánto tiempo hace falta para visitar el Centro Cívico?
     a: Para la plaza, las galerías y las fotos bastan unos 30 minutos. Si piensa visitar el Museo de la Patagonia Francisco P. Moreno o pasar por la oficina de turismo para organizar excursiones, calcule una hora o más.
   - q: ¿Cuál es el mejor momento para hacer fotos?

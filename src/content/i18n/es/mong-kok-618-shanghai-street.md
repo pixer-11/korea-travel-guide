@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: mong-kok-618-shanghai-street
-srcHash: '2a30e3aeb2f7'
+srcHash: 'b1d1119807dc'
 title: '618 Shanghai Street: guía de viaje de Mong Kok (4.0★)'
 description: 'En Mong Kok, el 618 Shanghai Street es una hilera de casas-tienda de Kowloon anteriores a la guerra que la Autoridad de Renovación Urbana de Hong Kong restauró y convirtió en un conjunto de restaurantes y comercios. Valoración de 4.0★ (520 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno Mong Kok, el 618 Shanghai Street reúne una hilera de casas-tienda de Kowloon anteriores a la guerra, restauradas por la Autoridad de Renovación Urbana de Hong Kong y reconvertidas en un conjunto de restaurantes y comercios. Abre todos los días de 11am a 11pm y su dirección oficial es 2/F, 618 Shanghai St. Se llega a pie desde la estación de MTR de Mong Kok caminando hacia el oeste. Conviene reservar entre 30 y 60 minutos para la visita y consultar antes qué locales hay en ese momento, porque las tiendas y los restaurantes del interior van cambiando.
+quickAnswer: En pleno Mong Kok, el 618 Shanghai Street reúne una hilera de casas-tienda de Kowloon anteriores a la guerra, restauradas por la Autoridad de Renovación Urbana de Hong Kong y reconvertidas en un conjunto de restaurantes y comercios. Abre todos los días de 11am a 11pm y su dirección es 618 Shanghai Street. Se llega a pie desde la estación de MTR de Mong Kok caminando hacia el oeste. Conviene reservar entre 30 y 60 minutos para la visita y consultar antes qué locales hay en ese momento, porque las tiendas y los restaurantes del interior van cambiando.
 faq:
   - q: ¿Qué es el 618 Shanghai Street?
-    a: Se trata de una hilera de casas-tienda de tipo tong lau, anteriores a la guerra, situada en Shanghai Street, en Mong Kok. La Autoridad de Renovación Urbana las restauró y las convirtió en un conjunto de tiendas y restaurantes. Su dirección oficial es 2/F, 618 Shanghai St, Mong Kok, Kowloon.
+    a: Se trata de una hilera de casas-tienda de tipo tong lau, anteriores a la guerra, situada en Shanghai Street, en Mong Kok. La Autoridad de Renovación Urbana las restauró y las convirtió en un conjunto de tiendas y restaurantes. Su dirección es 618 Shanghai Street, Mong Kok, Kowloon.
   - q: ¿Cómo se llega desde el MTR?
     a: Hay que tomar la línea Tsuen Wan o la Kwun Tong hasta la estación de Mong Kok. Desde allí, salga en dirección a Argyle Street y Langham Place y camine hacia el oeste, dejando atrás Nathan Road, hasta llegar a Shanghai Street. El trayecto a pie dura entre cinco y diez minutos.
   - q: ¿Cuál es el horario?
-    a: Según la información oficial, el edificio abre todos los días de 11am a 11pm, sin día de cierre. Es posible que algunos restaurantes del interior dejen de servir antes, así que conviene consultarlo con el local que piense visitar.
+    a: El edificio abre todos los días de 11am a 11pm, sin día de cierre. Es posible que algunos restaurantes del interior dejen de servir antes, así que conviene consultarlo con el local que piense visitar.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para contemplar la fachada y recorrer las plantas bastan entre 30 y 60 minutos, aunque si decide comer allí necesitará más tiempo. La mayoría de los visitantes aprovecha para bajar después a pie por Shanghai Street hacia Yau Ma Tei y el mercado nocturno de Temple Street.
   - q: ¿Qué más hay cerca?
@@ -36,9 +36,9 @@ Una vez dentro, observe cómo se unen las estructuras antiguas con los nuevos re
 
 ## Subir a la segunda planta
 
-La dirección oficial corresponde a la 2/F, de modo que no se quede en los locales de la planta baja y suba por la escalera o en ascensor. Es en los pisos superiores donde mejor se entienden las casas-tienda originales, ya que los antiguos espacios de vivienda albergan hoy tiendas o mesas.
+No se quede en los locales de la planta baja; suba por la escalera o en ascensor. Es en los pisos superiores donde mejor se entienden las casas-tienda originales, ya que los antiguos espacios de vivienda albergan hoy tiendas o mesas.
 
-Lo que encuentre en esas plantas dependerá de los inquilinos del momento. Desde su apertura, el conjunto ha acogido una oferta cambiante de restaurantes, cafeterías y pequeños comercios, y los contratos de alquiler se renuevan con frecuencia. Si piensa organizar una comida en torno a un local concreto, consulte primero el directorio de la entrada o la ficha del propio establecimiento.
+Lo que encuentre en esas plantas dependerá de los inquilinos del momento. Desde su apertura, el conjunto ha acogido una oferta cambiante de restaurantes, cafeterías y pequeños comercios, y los contratos de alquiler se renuevan con frecuencia. Si piensa organizar una comida en torno a un local concreto, consulte primero el directorio de la entrada o la página web del propio establecimiento.
 
 Las reseñas suelen ser positivas y coinciden en calificarlo como correcto. Más que un destino en sí mismo, conviene verlo como una parada agradable y algo singular.
 

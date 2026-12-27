@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kenting-hengchun-old-street
-srcHash: '915bed12d0e5'
+srcHash: '160d6fc0472b'
 title: 'Calle Vieja de Hengchun: guía de viaje de Kenting (4,2★)'
 description: 'La Calle Vieja de Hengchun es la hilera de puestos de comida que recorre la calle Zhongshan, dentro del casco amurallado de Hengchun, unos 20 minutos en coche al norte de la calle principal de Kenting. 4,2★ (4.666 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Calle Vieja de Hengchun es la hilera de puestos de comida que recorre la calle Zhongshan, dentro del casco amurallado de Hengchun, unos 20 minutos en coche al norte de la calle principal de Kenting. La calle abre todos los días de 8:00 a 22:00. Conviene ir a probar bocados callejeros y a pasear hasta las puertas de la muralla de la era Qing; si además se quiere aprovechar el mercado nocturno cercano, lo mejor es planear la visita para un domingo por la noche.
+quickAnswer: La Calle Vieja de Hengchun es la hilera de puestos de comida que recorre la calle Zhongshan, dentro del casco amurallado de Hengchun, unos 20 minutos en coche al norte de la calle principal de Kenting. Es una vía pública y cada establecimiento tiene su propio horario. Conviene ir a probar bocados callejeros y a pasear hasta las puertas de la muralla de la era Qing; si además se quiere aprovechar el mercado nocturno cercano, lo mejor es planear la visita para un domingo por la noche.
 faq:
   - q: ¿A qué distancia está la Calle Vieja de Hengchun de la calle principal de Kenting?
     a: A unos 20 minutos en coche o en escúter. Los autobuses locales también conectan la estación de transbordo de autobuses de Hengchun con la calle principal de Kenting.
   - q: ¿Cómo se llega a la Calle Vieja de Hengchun sin coche?
     a: Se puede tomar el autobús Kenting Express desde Kaohsiung, que conecta con la estación de alta velocidad de Zuoying, y bajar en la estación de transbordo de autobuses de Hengchun. Desde allí es un corto paseo hasta el casco antiguo amurallado y la calle Zhongshan.
   - q: ¿Cuál es el horario de la Calle Vieja de Hengchun?
-    a: La calle figura como abierta todos los días de la semana de 8:00 a 22:00. Cada puesto establece su propio horario y puede tener días de descanso, así que conviene comprobar el de un local concreto antes de hacer un viaje especial.
+    a: Es una vía pública, así que se puede recorrer a cualquier hora. Las tiendas y los puestos suelen abrir por la mañana y cerrar hacia las 22:00, pero cada uno fija su propio horario y algunos tienen días de descanso. Si se va a hacer el viaje expresamente para visitar un local concreto, conviene consultar antes su horario.
   - q: ¿Hay un mercado nocturno en la Calle Vieja de Hengchun?
     a: Cerca se instala un mercado nocturno los domingos, así que el domingo por la noche es el mejor momento para ir si se quieren aprovechar tanto los comercios de la calle vieja como los puestos adicionales del mercado.
   - q: ¿Qué más se puede ver cerca de la Calle Vieja de Hengchun?
@@ -35,7 +35,7 @@ Algunas cosas que buscar:
 - **Puestos de fideos y arroz**, donde el menú es una pizarra en la pared y los cuencos salen en minutos
 - **Puestos de hielo raspado y fruta**, muy de agradecer en el calor de una tarde en Pingtung
 
-Como la calle abre a las 8:00, también funciona para desayunar. La mañana es cuando el pueblo hace sus propios recados, antes de que lleguen en coche los visitantes de un día desde las playas.
+Algunos puestos de comida abren temprano, así que también es un buen lugar para desayunar. La mañana es cuando el pueblo hace sus propios recados, antes de que lleguen en coche los visitantes de un día desde las playas.
 
 ## Paseo hasta las puertas de la muralla
 
@@ -66,7 +66,7 @@ Para organizar la visita según los días de playa:
 - **La tarde hacia el anochecer** combina las puertas de la muralla con luz más suave y una cena después
 - **El invierno (aproximadamente de octubre a marzo)** trae el *luoshan feng* (落山風), el fuerte viento de ladera por el que es famosa la península. En las murallas se siente intenso, así que conviene llevar una capa de abrigo.
 
-La calle abre todos los días de 8:00 a 22:00. Cada local mantiene su propio horario y algunos cierran un día a mitad de semana por descanso, así que no conviene contar con que un puesto en concreto esté abierto.
+La calle en sí no tiene hora de cierre. Cada local mantiene su propio horario y algunos cierran un día a mitad de semana por descanso, así que no conviene contar con que un puesto en concreto esté abierto.
 
 ## Cuánto tiempo dedicarle
 

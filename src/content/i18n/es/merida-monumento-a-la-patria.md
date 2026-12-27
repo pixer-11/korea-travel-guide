@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-monumento-a-la-patria
-srcHash: '520de8fc4bc4'
+srcHash: 'c70eb3535edb'
 title: 'Monumento a la Patria: guía de viaje de Mérida (4.8★)'
 description: 'En una glorieta del Paseo de Montejo, en el Centro de Mérida, se alza el Monumento a la Patria, homenaje en piedra tallada a la historia de México obra del escultor colombiano Rómulo Rozo. 4.8★ (12,997 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una glorieta del Paseo de Montejo, en el Centro de Mérida, se alza el Monumento a la Patria, un homenaje en piedra tallada a la historia de México que firmó el escultor colombiano Rómulo Rozo. No tiene reja y permanece abierto las 24 horas. Al anochecer se ilumina, así que conviene visitarlo por la tarde-noche o a primera hora de la mañana, cuando hace menos calor, y dedicarle entre 20 y 40 minutos.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente el Monumento a la Patria en Mérida?
     a: Se ubica en el tramo norte del Paseo de Montejo, en el número 438, dentro de una glorieta del Centro de Mérida. Desde las calles que lo rodean se llega a pie por los cruces señalizados.
   - q: ¿En qué horario se puede visitar?
-    a: Al tratarse de un monumento al aire libre y sin reja, figura como abierto las 24 horas todos los días. Al caer la noche se encienden los reflectores, y muchos visitantes consideran que es el mejor momento para contemplar los relieves.
+    a: Es un monumento al aire libre y sin reja, así que puede verlo a cualquier hora. Al caer la noche se encienden los reflectores, y muchos visitantes consideran que es el mejor momento para contemplar los relieves.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 20 y 40 minutos para rodearlo por completo y observar los paneles tallados. Si además piensa recorrer el Paseo de Montejo hasta el Palacio Cantón, reserve más tiempo.
   - q: ¿Qué representa en realidad el monumento?

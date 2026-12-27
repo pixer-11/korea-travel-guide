@@ -41,7 +41,7 @@ faq:
   - q: Where is Mongol Art Gallery in Ulaanbaatar?
     a: It is in Bayanzürkh District, at BZD - 26 khoroo, Ulaanbaatar 13313. That's east of Sükhbaatar Square. Use a pinned map location along with the address when you take a taxi.
   - q: What are the opening hours?
-    a: It opens 10am–6pm Monday to Friday and 10am–5pm on Saturday and Sunday. Times can change around holidays such as Tsagaan Sar and Naadam, so check the listing before you go.
+    a: It opens 10am–6pm Monday to Friday and 10am–5pm on Saturday and Sunday. Times can change around holidays such as Tsagaan Sar and Naadam, so check with the gallery before you go.
   - q: How long should I spend there?
     a: Plan on 30–60 minutes. Allow extra time for the trip across town, because traffic on Peace Avenue can be slow at rush hour.
   - q: Can I take art I buy out of Mongolia?
@@ -50,7 +50,7 @@ faq:
     a: The Zanabazar Fine Arts Museum and the Mongolian National Modern Art Gallery on Sükhbaatar Square both pair well with it. Do those in the morning and this gallery in the afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## A gallery in the eastern district
@@ -80,6 +80,6 @@ Some practical habits help here:
 
 ## Pairing it with the city's art collections
 
-A single gallery visit pairs well with the city's major art collections. Going back to the centre, the Zanabazar Fine Arts Museum has Buddhist sculpture by the 17th-century artist-monk Zanabazar, plus classical *Mongol zurag* painting. The Mongolian National Modern Art Gallery, in the Palace of Culture on Sükhbaatar Square, covers 20th-century and contemporary Mongolian work.
+A single gallery visit pairs well with the city's major art collections. Back in the centre, the Zanabazar Fine Arts Museum has Buddhist sculpture by the 17th-century artist-monk Zanabazar, plus classical *Mongol zurag* painting. The Mongolian National Modern Art Gallery, in the Palace of Culture on Sükhbaatar Square, covers 20th-century and contemporary Mongolian work.
 
 One sequence works well. See the historical collections in the morning, eat lunch in the centre, then take a taxi east to this gallery in the afternoon. Arrive by 4pm on a weekend, since closing is 5pm, or by 5pm on a weekday. That gives you an unhurried hour before closing, and you can compare the classical tradition with what is being shown and sold now.

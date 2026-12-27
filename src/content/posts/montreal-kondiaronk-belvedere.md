@@ -51,7 +51,7 @@ faq:
   - q: How do I get to Kondiaronk Belvedere from downtown Montreal?
     a: Walk from Peel station (Green Line) up Rue Peel past Avenue des Pins to the staircase. It takes roughly 20–30 minutes uphill. For less climbing, take bus 11 from Mont-Royal station (Orange Line) to the Beaver Lake area and walk about 15–20 minutes through the park.
   - q: What are the opening hours?
-    a: It is listed as open 6am to midnight every day. Mount Royal Park hours can change through the year, so check the official City of Montréal or Les amis de la montagne site before a late visit.
+    a: It is open 6am to midnight every day. Mount Royal Park hours can change through the year, so check the official City of Montréal or Les amis de la montagne site before a late visit.
   - q: When is the best time to visit?
     a: There's no crowd forecast for the terrace. Arriving soon after the 6am opening on a weekday is your best chance of a quiet railing. Fall colours peak around late September and October, and the city lights come on after dusk.
   - q: How long should I plan for?
@@ -60,7 +60,7 @@ faq:
     a: Yes, there are paid lots near Beaver Lake and Maison Smith off Voie Camillien-Houde and Chemin Remembrance. Rates are posted at the pay stations, and it's a short forest walk from either lot to the terrace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-22'
+updatedDate: '2026-12-28'
 ---
 
 ## A balcony over downtown

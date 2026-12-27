@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cairns-the-chambers
-srcHash: '9fe52e912e48'
+srcHash: '800cf0d807d0'
 title: 'The Chambers: guía de viaje de Cairns (4.6★)'
 description: En el 21 de Spence St, en pleno Cairns City y a pocos pasos del Reef Fleet Terminal, The Chambers es un café de brunch sin pretensiones y con terraza. Tiene 4.6★ (1,098 reseñas). Aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
 quickAnswer: A pocos minutos a pie del Reef Fleet Terminal, tierra adentro, se encuentra The Chambers, un café de brunch tranquilo y con terraza situado en el 21 de Spence St, en Cairns City. Abre todos los días de 7am a 2pm, así que conviene reservarlo para el desayuno o para un almuerzo temprano. Si va a tomar un barco hacia el arrecife, llegue pronto.
 faq:
   - q: ¿Cuál es el horario de The Chambers?
-    a: Abre todos los días, de lunes a domingo, de 7am a 2pm. Como no figura ningún horario de noche, lo sensato es ir a desayunar, a tomar un brunch o a almorzar temprano.
+    a: Abre todos los días, de lunes a domingo, de 7am a 2pm. Como no abre por la noche, lo sensato es ir a desayunar, a tomar un brunch o a almorzar temprano.
   - q: ¿Puedo comer en The Chambers antes de una excursión a la Gran Barrera de Coral?
     a: Sí. Abre a las 7am y está en Spence Street, a pocos minutos a pie del Reef Fleet Terminal, de donde zarpa la mayoría de los barcos hacia el arrecife. Antes de nada, consulte la hora de embarque que le indique su operador para asegurarse de que le da tiempo a comer.
   - q: ¿La coctelería de The Chambers abre por la noche?
-    a: El horario publicado es de 7am a 2pm todos los días, así que no cuente con ir por la noche. Si le apetece un cóctel, vaya a media mañana y pregunte qué ofrece la barra ese día.
+    a: Abre de 7am a 2pm todos los días, así que no cuente con ir por la noche. Si le apetece un cóctel, vaya a media mañana y pregunte qué ofrece la barra ese día.
   - q: ¿Cómo se llega a The Chambers en Cairns?
     a: La dirección es 21 Spence St, Cairns City. Desde el Reef Fleet Terminal basta con subir por Spence Street. Si viene de Cairns Central o de la estación de tren, tendrá que bajarla. La Esplanade Lagoon queda a un corto paseo hacia el norte.
   - q: ¿Hay que dejar propina en The Chambers?
@@ -50,7 +50,7 @@ En Australia el café tiene su propio vocabulario, que también se usa en Cairns
 
 ## La cuestión de la coctelería
 
-Además del café, The Chambers cuenta con una coctelería. Muchos visitantes deducen que es un sitio para salir de noche. Sin embargo, el horario publicado es de 7am a 2pm los siete días de la semana, sin apertura nocturna.
+Además del café, The Chambers cuenta con una coctelería. Muchos visitantes deducen que es un sitio para salir de noche. Sin embargo, abre de 7am a 2pm los siete días de la semana y no abre por la noche.
 
 No se presente, por tanto, al atardecer con la idea de encontrar la barra abierta. Si lo que busca es un cóctel a la hora del brunch, lo realista es ir en la parte final de la mañana. Pregunte al personal qué cócteles ofrecen ese día y no organice la visita en torno a una bebida que solo haya visto mencionada en internet.
 

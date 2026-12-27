@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: siena-horti-leonini
-srcHash: '61b809c48821'
+srcHash: '8ec01c456a74'
 title: 'Horti Leonini: Guía de viaje de Siena (4,4★)'
-description: 'Horti Leonini es un pequeño jardín renacentista en San Quirico d''Orcia, sobre la Via Francigena entre Siena y Montalcino, abierto todos los días de 8 a 19 h y con entrada gratuita. 4,4★ (1.134 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Horti Leonini es un pequeño jardín renacentista en San Quirico d''Orcia, sobre la Via Francigena entre Siena y Montalcino, abierto todos los días de 8 a 19 h y con entrada gratuita. Se trata más de una parada rápida de 20 minutos que de un destino en sí mismo: parterres de boj trazados en 1580, una terraza elevada y una vista sobre las murallas del pueblo. Conviene ir a última hora de la tarde, cuando ya han pasado los autobuses de excursionistas rumbo a Pienza y Montepulciano.'
+description: 'Horti Leonini es un pequeño jardín renacentista en San Quirico d''Orcia, sobre la Via Francigena entre Siena y Montalcino, abierto todos los días y con entrada gratuita. 4,4★ (1.134 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'Horti Leonini es un pequeño jardín renacentista en San Quirico d''Orcia, sobre la Via Francigena entre Siena y Montalcino, abierto todos los días y con entrada gratuita. Se trata más de una parada rápida de 20 minutos que de un destino en sí mismo: parterres de boj trazados en 1580, una terraza elevada y una vista sobre las murallas del pueblo. Conviene ir a última hora de la tarde, cuando ya han pasado los autobuses de excursionistas rumbo a Pienza y Montepulciano.'
 faq:
   - q: ¿Es gratuita la visita a Horti Leonini?
-    a: Sí, no hay ninguna tarifa de entrada ni taquilla; la puerta de la Piazza della Libertà simplemente permanece abierta durante el horario indicado.
+    a: Sí, la entrada es gratuita y no hay taquilla. La puerta de la Piazza della Libertà permanece abierta durante el día.
   - q: ¿Cuál es el horario de apertura?
-    a: De 8 a 19 h todos los días de la semana, sin cierre al mediodía.
+    a: Todos los días de 8 a 19:30 h durante el horario de verano (de finales de marzo a finales de octubre) y de 9 a 17:30 h el resto del año.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: De 15 a 20 minutos bastan para recorrer con calma los parterres inferiores y la terraza arbolada superior.
   - q: ¿Cuándo hay menos gente?
@@ -22,11 +22,11 @@ La mayoría de quienes recorren la SR2 entre Siena y Montalcino se detienen en S
 
 El diseño data de 1580 y fue encargado por Diomede Leoni, un noble local vinculado a Miguel Ángel. La parte baja es geometría renacentista italiana en estado puro: parterres simétricos de boj divididos por senderos de grava, organizados en torno a una pequeña estatua. Al subir la escalinata del fondo, el jardín se vuelve más informal, con encinas, una terraza arbolada en la parte alta y un paseo junto a las antiguas murallas del pueblo.
 
-No hay taquilla ni control de aforo, simplemente porque casi nunca se forman colas. Con 1.104 reseñas y una calificación de 4,4, el jardín goza de buena fama, aunque sigue siendo poco conocido si se lo compara con los grandes atractivos del Valle de Orcia, como el centro histórico de Pienza o la abadía de Sant'Antimo, veinte minutos al sur.
+No hay taquilla ni control de aforo, simplemente porque casi nunca se forman colas. Con una calificación de 4,4, el jardín goza de buena fama, aunque sigue siendo poco conocido si se lo compara con los grandes atractivos del Valle de Orcia, como el centro histórico de Pienza o la abadía de Sant'Antimo, veinte minutos al sur.
 
 ## Recorriendo los dos niveles
 
-Se entra por la Piazza della Libertà; la puerta permanece abierta durante el horario de visita, de 8 a 19 h todos los días de la semana.
+Se entra por la Piazza della Libertà. La puerta permanece abierta de 8 a 19:30 h durante el horario de verano (de finales de marzo a finales de octubre) y de 9 a 17:30 h en invierno.
 
 Cruzar el jardín bajo lleva unos cinco minutos. La verdadera vista se encuentra en la terraza superior, a la que se llega por un corto tramo de escalones de piedra: los tejados, la fachada románica de la colegiata y, más allá de las murallas, el valle de Orcia.
 

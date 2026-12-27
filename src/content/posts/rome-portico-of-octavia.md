@@ -74,31 +74,18 @@ quickAnswer: >-
   from 12pm to 10pm are the ones to avoid.
 faq:
   - q: When is the quietest time to visit the Portico of Octavia?
-    a: >-
-      On weekdays it's quietest from 7am to 8am, and on weekends from 7am to
-      10am. Avoid weekends between 12pm and 10pm, when it's busiest.
+    a: On weekdays it's quietest from 7am to 8am, and on weekends from 7am to 10am. Avoid weekends between 12pm and 10pm, when it's busiest.
   - q: Is the Portico of Octavia open at night?
-    a: >-
-      Yes. It's an open-air monument on a public street and is listed as open 24
-      hours, so you can walk past or onto the viewing walkway at any time.
+    a: Yes. It's an open-air monument on a public street, so you can walk past or onto the viewing walkway at any time.
   - q: How do I get there?
-    a: >-
-      There's no metro nearby. Take tram 8 to Arenula/Cairoli and walk a few
-      minutes, or walk about ten minutes from Piazza Venezia along Via del
-      Teatro di Marcello.
+    a: There's no metro nearby. Take tram 8 to Arenula/Cairoli and walk a few minutes, or walk about ten minutes from Piazza Venezia along Via del Teatro di Marcello.
   - q: How long should I spend there?
-    a: >-
-      About 20 to 30 minutes for the ruin itself. Allow a few hours if you add
-      the Theatre of Marcellus, the Great Synagogue, the Jewish Museum and a
-      meal on Via del Portico d'Ottavia.
+    a: About 20 to 30 minutes for the ruin itself. Allow a few hours if you add the Theatre of Marcellus, the Great Synagogue, the Jewish Museum and a meal on Via del Portico d'Ottavia.
   - q: Are restaurants in the Ghetto open on Saturdays?
-    a: >-
-      Many kosher restaurants and shops close from Friday evening until Saturday
-      evening for Shabbat. Plan your meal for another day, or for Saturday night
-      once Shabbat has ended.
+    a: Many kosher restaurants and shops close from Friday evening until Saturday evening for Shabbat. Plan your meal for another day, or for Saturday night once Shabbat has ended.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-28'
 ---
 
 ## Columns with a church inside them
@@ -133,7 +120,7 @@ There's no metro station nearby. Tram 8 stops at Arenula/Cairoli, a short walk a
 
 ## Timing it around Shabbat and the crowds
 
-The monument is open to the street 24 hours a day, with no gate and no ticket booth. That makes early morning the obvious move. It's calmest from 7am to 8am on weekdays and from 7am to 10am on weekends, when the only other people on the walkway are neighbours heading out and delivery vans.
+The monument is open to the street 24 hours a day, with no gate and no ticket booth. That makes early morning the obvious move. It's calmest from 7am to 8am on weekdays and from 7am to 10am on weekends, when the street is mostly quiet apart from neighbours heading out and delivery vans.
 
 Try not to come between 12pm and 10pm on a weekend. That's when the lunch and dinner crowds fill the street and the walkway gets congested.
 

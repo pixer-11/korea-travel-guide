@@ -67,34 +67,18 @@ quickAnswer: >-
   then fold it into a walk to Petite Venise.
 faq:
   - q: When is the quietest time to visit Maison Pfister?
-    a: >-
-      Weekdays are quiet right through the listed hours, from 10am to 7pm. On
-      weekends, avoid 12pm to 5pm, when it gets busiest. Before noon or after
-      5pm on Saturday and Sunday is much calmer.
+    a: Weekdays are quiet right through the day. On weekends, avoid 12pm to 5pm, when it gets busiest. Before noon or after 5pm on Saturday and Sunday is much calmer.
   - q: Can you go inside Maison Pfister?
-    a: >-
-      It isn't a museum. The ground floor trades as a shop, with listed hours of
-      10am to 7pm every day. The painted façade, the wooden gallery and the
-      corner oriel are what people come for, and you can see them all from the
-      street at any time.
+    a: It isn't a museum. The ground floor trades as a shop, usually open from 10am to 7pm every day. The painted façade, the wooden gallery and the corner oriel are what people come for, and you can see them all from the street at any time.
   - q: How do I get to Maison Pfister from Colmar station?
-    a: >-
-      Walk roughly 15 to 20 minutes northeast through the Champ de Mars toward
-      the Collégiale Saint-Martin. The house is at 11 Rue des Marchands, at the
-      corner with Rue Mercière, a short walk from the church.
+    a: Walk roughly 15 to 20 minutes northeast through the Champ de Mars toward the Collégiale Saint-Martin. The house is at 11 Rue des Marchands, at the corner with Rue Mercière, a short walk from the church.
   - q: How long should I spend there?
-    a: >-
-      Give it 15 to 20 minutes to read the murals from across the street and
-      from up close. Then carry on to the Musée Bartholdi, the Koïfhus and
-      Petite Venise, which are all within easy walking distance.
+    a: Give it 15 to 20 minutes to read the murals from across the street and from up close. Then carry on to the Musée Bartholdi, the Koïfhus and Petite Venise, which are all within easy walking distance.
   - q: Is it worth seeing during the Christmas markets?
-    a: >-
-      Yes. The old town is lit up from late November through December. It's also
-      at its most crowded then, so come on a weekday morning to get a clear view
-      of the façade.
+    a: Yes. The old town is lit up from late November through December. It's also at its most crowded then, so come on a weekday morning to get a clear view of the façade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-29'
+updatedDate: '2026-12-28'
 ---
 Stand at the corner where Rue des Marchands meets Rue Mercière and tip your head back. Above you is a corner oriel, a turret-like bay jutting from the first floor. Over it runs a wooden gallery, and every stretch of plaster between the timbers is painted. Maison Pfister has stood on this corner since 1537, making it one of the oldest houses in Colmar's old town. It is also one of the most photographed.
 
@@ -132,7 +116,7 @@ Rue des Marchands is narrow and still works as a shopping street, so where you s
 
 - **Photograph from the corner,** not the middle of the lane. Delivery vans and bikes use it, and the pavement is thin.
 - **Say "bonjour" when you enter the shop.** The ground floor trades as a shop, and in France you greet staff on the way in and say "au revoir" on the way out. Walking in silently reads as rude.
-- **Remember it's a working building.** There is no museum interior to tour. The shop's listed hours are 10am to 7pm, every day of the week, and the façade is visible from the street at any time.
+- **Remember it's a working building.** There is no museum interior to tour. The shop is usually open from 10am to 7pm, and the façade is visible from the street at any time.
 - **Cards are widely accepted** in Colmar shops. For small purchases, carrying a few euros in cash is still sensible.
 
 Timing is where you can win. Weekdays are quiet right through the day, from 10am to 7pm. Weekends are a different story. Between 12pm and 5pm, tour groups working the old-town circuit stack up at the corner, and a clean photo becomes hard to get. Arrive before noon on Saturday or Sunday, or after 5pm, and you'll mostly share the view with shoppers.
@@ -143,7 +127,7 @@ Colmar changes character through the year. The house looks different in each sea
 
 From late November through December, the Christmas markets fill the old town. The squares around Saint-Martin and the Koïfhus are lit up and very crowded, and the painted façade glows under the street lights. If that's your trip, stick to weekday mornings for the house itself.
 
-Spring and early autumn are gentler. The low sun reaches the murals and the colours read clearly. Summer brings the longest days and the most visitors. It also means evening light after 5pm, when the weekend crowd has thinned.
+Spring and early autumn are gentler. The low sun reaches the murals and the colours read clearly. Summer brings the longest days and plenty of visitors. It also means evening light after 5pm, when the weekend crowd has thinned.
 
 ## A walk outward from the corner
 

@@ -20,41 +20,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Avignon_-_Cours_Jean_Jaur%C3%A8s_-_View_South_towards_Remparts_d%27Avignon.jpg"
 place:
-  id: "ChIJ19gz-b-StRIROATrgluHhDc"
-  name: "Remparts d'Avignon"
-  address: "84000 Avignon, France"
+  id: ChIJ19gz-b-StRIROATrgluHhDc
+  name: Remparts d'Avignon
+  address: 84000 Avignon, France
   rating: 4.5
   userRatingsTotal: 526
-  googleMapsUrl: "https://maps.google.com/?cid=4000471196120056888&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4000471196120056888&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.9426628
   lng: 4.8053169
-  phone: "+33 4 32 74 32 74"
-  openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: Closed"
+  phone: +33 4 32 74 32 74
+  hoursOmitted: Free city walls, open every day; they have no opening hours of their own.
 tags:
   - "avignon"
   - "old quarter"
-quickAnswer: "The Remparts d'Avignon are the 14th-century stone walls around Avignon's old town. They run for about 4.3 km past gates like the Porte de la République, right opposite Avignon-Centre station. You can see them from the street at any hour. Access is listed as 9am to 6pm Monday to Saturday and closed on Sunday, and the best stretch to see on foot is between the Pont Saint-Bénézet and the Rocher des Doms, above the Rhône."
+quickAnswer: The Remparts d'Avignon are the 14th-century stone walls around Avignon's old town. They run for about 4.3 km past gates like the Porte de la République, right opposite Avignon-Centre station. You can see them from the street at any hour. They're free and open every day, and the best stretch to see on foot is between the Pont Saint-Bénézet and the Rocher des Doms, above the Rhône.
 faq:
-  - q: "When can I access the Remparts d'Avignon?"
-    a: "Access is listed as 9am to 6pm, Monday to Saturday. It is closed on Sunday. You can walk around the outside of the walls and through the gates at any time."
-  - q: "Can I walk on top of the Avignon city walls?"
-    a: "Only on a short section. The accessible stretch climbs from the Pont Saint-Bénézet towards the Rocher des Doms and looks out over the Rhône. You can't walk along the top of most of the 4.3 km circuit."
-  - q: "How do I get to the walls from the train station?"
-    a: "From Avignon-Centre station, the Porte de la République is directly across the road. From Avignon TGV, take the shuttle train to Avignon-Centre first."
-  - q: "How long does it take to walk around the ramparts?"
-    a: "Allow 1 to 1.5 hours for the full loop at an easy pace. The wall-top section by the bridge takes about 20 to 30 minutes."
-  - q: "What is there to see near the Remparts d'Avignon?"
-    a: "The Pont Saint-Bénézet, the Rocher des Doms garden, the Palais des Papes, the Cathédrale Notre-Dame des Doms and the Place de l'Horloge are all a short walk away. Across the Rhône are the Île de la Barthelasse and Villeneuve-lès-Avignon."
+  - q: When can I access the Remparts d'Avignon?
+    a: Every day of the year, and it's free. You can walk around the outside of the walls and through the gates at any time. The stretch you can climb starts at the entrance to the Pont Saint-Bénézet, so do that part in the daytime, while the entrance is open.
+  - q: Can I walk on top of the Avignon city walls?
+    a: Only on a short section. The accessible stretch climbs from the Pont Saint-Bénézet towards the Rocher des Doms and looks out over the Rhône. You can't walk along the top of most of the 4.3 km circuit.
+  - q: How do I get to the walls from the train station?
+    a: From Avignon-Centre station, the Porte de la République is directly across the road. From Avignon TGV, take the shuttle train to Avignon-Centre first.
+  - q: How long does it take to walk around the ramparts?
+    a: Allow 1 to 1.5 hours for the full loop at an easy pace. The wall-top section by the bridge takes about 20 to 30 minutes.
+  - q: What is there to see near the Remparts d'Avignon?
+    a: The Pont Saint-Bénézet, the Rocher des Doms garden, the Palais des Papes, the Cathédrale Notre-Dame des Doms and the Place de l'Horloge are all a short walk away. Across the Rhône are the Île de la Barthelasse and Villeneuve-lès-Avignon.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 Step out of Avignon-Centre station and cross the road. You are standing under a crenellated stone wall, with the Porte de la République cut through it ahead of you. Most visitors walk straight through the gate towards the Palais des Papes. Stop and look up first. The wall you just passed under wraps the whole old town, and it has done so since the 1300s.
@@ -90,9 +84,9 @@ The walls come to you. If you arrive by regional train at **Avignon-Centre**, th
 
 If you're driving, stay outside the walls. Park in one of the car parks along the ring road and walk in through the nearest gate. The narrow streets inside are not built for cars. For the riverside stretch, walk to the Porte de l'Oulle or head down Rue Ferruce to the bridge.
 
-## Timing around Sunday and the mistral
+## Daylight and the mistral
 
-Access is listed as **9am to 6pm, Monday to Saturday**, and **closed on Sunday**. If your only free day in Avignon is a Sunday, you can still walk the outside. You won't get the climb above the river.
+The walls are free to visit every day of the year, Sundays included. The climb above the river starts at the entrance to the Pont Saint-Bénézet, so do that part in the daytime, while the entrance is open.
 
 The mistral is the other thing to plan around. This strong, cold north wind blows down the Rhône valley regularly, and it hits hardest on exposed high ground like the wall top and the Rocher des Doms. On a mistral day, bring a layer and hold onto your hat.
 
@@ -106,7 +100,7 @@ The walls get far fewer visitors than the palace and the bridge. You can often h
 - **Do the full loop in stages.** The complete circuit takes 1 to 1.5 hours at an easy pace. Most people do the river side one day and the eastern gates another.
 - **Photograph from across the river.** The classic view of the walls, bridge and palace together is from the Île de la Barthelasse. A small shuttle boat runs there from near the Porte de l'Oulle; check at the landing whether it's running.
 - **Greet before you ask.** If you need directions from someone in a shop along the walls, start with *bonjour*. In Provence, skipping it comes across as rude.
-- **Pay attention at the ticket desk.** Wall-top access is tied to the bridge site. Current prices and any combined tickets are posted at the Pont Saint-Bénézet entrance and on the official site.
+- **Skip the ticket if you only want the wall.** The climb starts at the Pont Saint-Bénézet entrance, but walking the wall is free. You only need a ticket to go out onto the bridge.
 
 ## After the walls
 

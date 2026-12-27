@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: purmamarca-paseo-de-los-colorados
-srcHash: '3e4e2a7a2583'
+srcHash: 'a6abf0d0c059'
 title: 'Paseo de los Colorados: guía de viaje de Purmamarca (4.7★)'
 description: En las afueras de Purmamarca, en la provincia argentina de Jujuy, el Paseo de los Colorados recorre unos 3 km de camino de tierra entre formaciones rocosas de color rojo óxido. Con 4.7★ (210 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En las afueras de Purmamarca, en la provincia argentina de Jujuy, el Paseo de los Colorados es un circuito de tierra de unos 3 km que serpentea entre formaciones rocosas de color rojo óxido. Se sale a pie desde las mismas calles del pueblo y la vuelta lleva entre una hora y una hora y media. Conviene recorrerlo a primera hora de la mañana o al caer la tarde: el sol bajo intensifica los rojos y el calor, a 2,300 metros de altura, se soporta mejor.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto se tarda en recorrer a pie el Paseo de los Colorados?
     a: El circuito tiene unos 3 km y a paso tranquilo se hace en 1–1.5 horas, algo más si se detiene a menudo para hacer fotos. En coche apenas se tardan unos minutos.
   - q: ¿Cuál es el mejor momento del día para hacerlo?
-    a: A primera hora de la mañana o al final de la tarde, cuando el sol bajo realza los rojos y el calor se lleva mejor. Figura como abierto las 24 horas, pero no tiene iluminación, así que conviene terminarlo antes de que anochezca.
+    a: A primera hora de la mañana o al final de la tarde, cuando el sol bajo realza los rojos y el calor se lleva mejor. El sendero no tiene verja, pero tampoco iluminación, así que termine el recorrido antes de que anochezca.
   - q: ¿Cómo se llega al inicio desde Purmamarca?
     a: Desde la plaza principal, camine hacia el extremo occidental del pueblo y siga los carteles. La calle pronto se vuelve de tierra y las formaciones rojas aparecen casi de inmediato. Ambos extremos del circuito llevan de vuelta al pueblo.
   - q: ¿Es recomendable en la temporada de lluvias?

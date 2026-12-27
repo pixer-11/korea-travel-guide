@@ -15,45 +15,47 @@ heroImage:
     y: 35
 gallery: []
 place:
-  id: "ChIJSeJKq-V6ATQRXFlg9-riCPc"
-  name: "Ruins of Saint Paul's"
-  address: "Calcada de São Paulo, Macao"
+  id: ChIJSeJKq-V6ATQRXFlg9-riCPc
+  name: Ruins of Saint Paul's
+  address: Calcada de São Paulo, Macao
   rating: 4.4
   userRatingsTotal: 26771
-  googleMapsUrl: "https://maps.google.com/?cid=17800727025982396764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17800727025982396764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.1974561
   lng: 113.5408647
   openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: 9:00 AM – 6:00 PM"
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 2:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
+  hoursSource: https://www.wh.mo/en/site/detail/18
 tags:
   - "st. lazarus quarter"
   - "top attraction"
-quickAnswer: "The Ruins of Saint Paul's sit at the top of a wide granite stairway on Calçada de São Paulo, in Macau's old town, a few minutes' walk from the St. Lazarus Quarter. The facade stands in an open square, and the crypt and religious museum behind it are listed as open 9:00 AM to 6:00 PM every day. Go early in the morning, before the tour groups walk up from Senado Square."
+quickAnswer: The Ruins of Saint Paul's sit at the top of a wide granite stairway on Calçada de São Paulo, in Macau's old town, a few minutes' walk from the St. Lazarus Quarter. The facade stands in an open square you can visit at any hour. The crypt and religious museum behind it open 9am to 6pm, with last entry at 5:30pm, but on Tuesdays they close at 2pm. Go early in the morning, before the tour groups walk up from Senado Square.
 faq:
-  - q: "How do I get to the Ruins of Saint Paul's from Senado Square?"
-    a: "Walk uphill past St. Dominic's Church and follow the signs to Rua de São Paulo, the lane of almond cookie and pork jerky shops. It comes out at the bottom of the stairway. The walk takes about 10 minutes."
-  - q: "What are the opening hours?"
-    a: "The crypt and religious museum are listed as open 9:00 AM to 6:00 PM every day, with no weekly closing day. The facade and steps are in an open square, so you can see them from outside after closing."
-  - q: "When is the best time to avoid crowds?"
-    a: "Go early. If you arrive around the 9:00 AM opening, you're usually ahead of the tour groups that walk up from Senado Square through the middle of the day."
-  - q: "How long should I spend there?"
-    a: "Give it about 45 minutes for the facade, the view from behind it and the crypt. Allow around two hours if you add Mount Fortress and the Macau Museum next door."
-  - q: "What else is nearby?"
-    a: "Na Tcha Temple and a section of the old city wall are right beside the facade. Mount Fortress and the Macau Museum are up the hill next door. Senado Square is a 10-minute walk downhill, and the St. Lazarus Quarter's cobbled lanes are a short walk east."
+  - q: How do I get to the Ruins of Saint Paul's from Senado Square?
+    a: Walk uphill past St. Dominic's Church and follow the signs to Rua de São Paulo, the lane of almond cookie and pork jerky shops. It comes out at the bottom of the stairway. The walk takes about 10 minutes.
+  - q: What are the opening hours?
+    a: The crypt and religious museum open 9am to 6pm, with last entry at 5:30pm. On Tuesdays they close at 2pm. The facade and steps are in an open square, so you can see them at any hour.
+  - q: When is the best time to avoid crowds?
+    a: Go early. If you arrive around the 9:00 AM opening, you're usually ahead of the tour groups that walk up from Senado Square through the middle of the day.
+  - q: How long should I spend there?
+    a: Give it about 45 minutes for the facade, the view from behind it and the crypt. Allow around two hours if you add Mount Fortress and the Macau Museum next door.
+  - q: What else is nearby?
+    a: Na Tcha Temple and a section of the old city wall are right beside the facade. Mount Fortress and the Macau Museum are up the hill next door. Senado Square is a 10-minute walk downhill, and the St. Lazarus Quarter's cobbled lanes are a short walk east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A church that is only a front wall
 
-It's one wall and nothing behind it. A carved granite facade rises in tiers above 68 stone steps. Through its empty window openings you see sky, not a nave.
+The front wall still stands, but the nave behind it is gone. A carved granite facade rises in tiers above 68 stone steps. Through its empty window openings you see sky, not a nave.
 
 This was the front of the Church of Mother of God, built by the Jesuits between 1602 and 1640. Next to it stood the College of St. Paul, often described as the first Western-style university in East Asia. A fire in January 1835 burned the church and college down. Only the stone front survived.
 
@@ -89,9 +91,9 @@ The lane comes out at the bottom of the stairway with the whole facade in front 
 
 ## When the doors are open
 
-The facade sits in an open square, and the steps work as a public plaza. The crypt and museum have set hours: 9:00 AM to 6:00 PM, every day of the week, with no weekly closing day.
+The facade sits in an open square, and the steps work as a public plaza. The crypt and museum have set hours: 9am to 6pm, with last entry at 5:30pm. On Tuesdays they close at 2pm.
 
-If you want to go inside, get there well before 6:00 PM. The climb, the crypt and the fortress next door take longer than you'd guess. After closing time you can still sit on the steps and look at the facade from outside.
+If you want to go inside, get there well before 5:30pm, or well before 2pm on Tuesdays. The climb, the crypt and the fortress next door take longer than you'd guess. After closing time you can still sit on the steps and look at the facade from outside.
 
 ## Getting the steps to yourself
 

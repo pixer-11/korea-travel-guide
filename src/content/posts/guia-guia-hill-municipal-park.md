@@ -41,20 +41,21 @@ place:
 tags:
   - "guia"
   - "park"
-quickAnswer: Guia Hill Municipal Park is the wooded hilltop park in Guia, the highest point on the Macau peninsula, and home to Guia Fortress, its chapel and the 1865 lighthouse. Ride the short Guia Cable Car up from Flora Garden, or walk the shaded ring path, and plan on 1.5–2 hours. The park grounds are listed as open 24 hours, but check the official site for times at the fortress and cable car.
+quickAnswer: Guia Hill Municipal Park is the wooded hilltop park in Guia, the highest point on the Macau peninsula, and home to Guia Fortress, its chapel and the 1865 lighthouse. Ride the short Guia Cable Car up from Flora Garden, or walk the shaded ring path, and plan on 1.5–2 hours. The park grounds are open around the clock, but check the official site for times at the fortress and cable car.
 faq:
   - q: How do I get to the top of Guia Hill?
     a: The easiest way is the Guia Cable Car from its lower station inside Flora Garden on Avenida de Sidónio Pais. You can also walk the shaded footpaths up from Flora Garden, or take a taxi along Estrada da Guia to the summit.
   - q: How long should I spend at Guia Hill Municipal Park?
     a: Plan on 1.5–2 hours to see the fortress, chapel, lighthouse and tunnels and walk part of the ring path. Add more time if you're pairing it with Flora Garden or Lou Lim Ieoc Garden.
   - q: Is the park open at night?
-    a: The park grounds are listed as open 24 hours. The fortress, chapel, tunnels and cable car keep separate times that change through the year, so check the official Macao tourism site first.
+    a: The park grounds are open around the clock. The fortress, chapel, tunnels and cable car keep separate times that change through the year, so check the official Macao tourism site first.
   - q: What is the best time of year to visit?
     a: October to December usually brings the clearest, driest weather and the best views. Summer is hot and humid with mosquitoes under the trees, so go early or late in the day then.
   - q: Is Guia Hill part of the UNESCO site?
     a: Yes. Guia Fortress, the Chapel of Our Lady of Guia and Guia Lighthouse are part of the Historic Centre of Macao, inscribed as a World Heritage Site in 2005.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## The green crown of the peninsula
@@ -65,9 +66,9 @@ The park wraps the whole hill. A paved road and footpaths circle it, and at the 
 
 It still gets far fewer visitors than the Ruins of St. Paul's. That makes it one of the easier heritage sites in the city to enjoy without being jostled.
 
-## Up by cable car or on foot
+## Up by cable car, on foot or by taxi
 
-There are two ways up. Which one suits you depends on your knees.
+There are three ways up. Which one suits you depends on your knees.
 
 - **Guia Cable Car:** the lower station is inside Flora Garden (Jardim da Flora) on Avenida de Sidónio Pais. The ride is often described as one of the shortest cable car lines in the world: small cabins and a quick lift over the treetops. The fare is posted at the station.
 - **On foot:** footpaths climb from Flora Garden and from the streets around the hill. The climb is steady rather than brutal, and the trees shade most of it.
@@ -97,9 +98,9 @@ The hill rewards a few simple habits.
 
 - **Treat the chapel as a church.** It is consecrated. Keep your voice down, and don't use flash near the frescoes.
 - **Go early or late in summer.** From June to September the humidity is heavy and mosquitoes gather under the trees. Repellent earns its place in your bag.
-- **Watch the typhoon signals.** When a high signal is raised, outdoor facilities and the cable car can shut. The park's 24-hour listing doesn't override that.
+- **Watch the typhoon signals.** When a high signal is raised, outdoor facilities and the cable car can shut.
 - **Go up one way, down another.** Take the cable car up, then walk down through the woods. You'll see both sides of the hill without retracing your steps.
-- **Check the inner sites separately.** The park grounds are listed as open 24 hours. The fortress, tunnels and cable car keep their own times, and these shift through the year, so check the official Macao tourism site before you go.
+- **Check the inner sites separately.** The park grounds are open around the clock. The fortress, tunnels and cable car keep their own times, and these shift through the year, so check the official Macao tourism site before you go.
 
 October to December is usually the clearest, driest season. It's the best time for long views from the lighthouse terrace.
 

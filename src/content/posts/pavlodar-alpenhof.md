@@ -71,11 +71,12 @@ faq:
     a: Yes, with a little help. Use a translation app's camera mode on the menu, and learn "pivo" (beer) and "schyot, pozhaluysta" (the bill, please).
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A German name on Suraganov Street
 
-Alpenhof means "Alpine farmstead" in German. In a Kazakh steppe city on the Irtysh, that tells you the pitch straight away. It sits at Ulitsa Kudaybergena Suraganova 19 and is listed as a brewpub, so beer is the reason to come and the food is built around drinking it.
+Alpenhof means "Alpine farmstead" in German. In a Kazakh steppe city on the Irtysh, that tells you the pitch straight away. It's a brewpub at Ulitsa Kudaybergena Suraganova 19, so beer is the reason to come and the food is built around drinking it.
 
 It's well known in Pavlodar, with well over a thousand reviews and a consistently high score. Most visitors still haven't heard of it. Prices are mid-range by local standards: you're paying for a proper sit-down meal, not a café snack.
 

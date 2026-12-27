@@ -53,35 +53,18 @@ quickAnswer: >-
   minutes.
 faq:
   - q: Where exactly is Monumento a La Patria in Mérida?
-    a: >-
-      It stands in a roundabout on Paseo de Montejo at number 438, in Mérida's
-      Centro, on the boulevard's northern stretch. You reach it on foot via
-      marked crossings from the surrounding streets.
+    a: It stands in a roundabout on Paseo de Montejo at number 438, in Mérida's Centro, on the boulevard's northern stretch. You reach it on foot via marked crossings from the surrounding streets.
   - q: What time is it open?
-    a: >-
-      It's an outdoor monument listed as open 24 hours every day, with no gate.
-      Floodlights come on after dark, and many visitors think that's the best
-      time to see the carvings.
+    a: It's an outdoor monument with no gate, so you can see it at any hour. Floodlights come on after dark, and many visitors think that's the best time to see the carvings.
   - q: How long should I spend there?
-    a: >-
-      Allow 20 to 40 minutes to walk the full circle and look at the carved
-      panels. Add more time if you're combining it with a walk down Paseo de
-      Montejo past Palacio Cantón.
+    a: Allow 20 to 40 minutes to walk the full circle and look at the carved panels. Add more time if you're combining it with a walk down Paseo de Montejo past Palacio Cantón.
   - q: What is the monument actually showing?
-    a: >-
-      Colombian artist Rómulo Rozo carved it as a homage to Mexican history in a
-      Maya-inspired style. Hundreds of figures cover the pre-Hispanic era
-      through to modern Mexico. Look for the national eagle on the front and the
-      sacred ceiba tree on the reverse.
+    a: Colombian artist Rómulo Rozo carved it as a homage to Mexican history in a Maya-inspired style. Hundreds of figures cover the pre-Hispanic era through to modern Mexico. Look for the national eagle on the front and the sacred ceiba tree on the reverse.
   - q: Is it a good stop with kids or on a bike?
-    a: >-
-      Yes, but hold children's hands when crossing, because traffic circles the
-      island. On Sunday mornings the Biciruta closes parts of Paseo de Montejo
-      to cars, which makes cycling or walking there much easier. Check the
-      current route before you go.
+    a: Yes, but hold children's hands when crossing, because traffic circles the island. On Sunday mornings the Biciruta closes parts of Paseo de Montejo to cars, which makes cycling or walking there much easier. Check the current route before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2026-12-27'
 ---
 
 ## A History Lesson Carved in the Middle of Traffic

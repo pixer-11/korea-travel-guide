@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stepantsminda-kazbegi-view
-srcHash: '4b4d21172cc7'
+srcHash: '4ec715432a64'
 title: 'Kazbegi View: guía de viaje de Stepantsminda (4.3★)'
 description: 'En una calle sin nombre de Stepantsminda, la localidad de montaña georgiana a los pies del monte Kazbek y de la iglesia de la Trinidad de Gergeti, se encuentra Kazbegi View, un alojamiento pequeño y tranquilo. Valoración de 4.3★ (264 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: 'En una calle sin nombre de Stepantsminda, la localidad de montaña georgiana a los pies del monte Kazbek y de la iglesia de la Trinidad de Gergeti, se encuentra Kazbegi View, un alojamiento pequeño y tranquilo. Lo ideal es usarlo como campamento base: suba a Gergeti a primera hora, ya sea a pie o en todoterreno 4x4, y consulte el estado de la carretera del paso de Jvari antes de salir de Tiflis.'
@@ -22,7 +22,7 @@ faq:
 
 Todo en Stepantsminda gira en torno a una única vista. Al oeste se alza, a más de 5,000 metros, el cono glaciar del monte Kazbek. Entre el pueblo y la cumbre, solitaria sobre una loma verde, se levanta la iglesia de la Trinidad de Gergeti, un templo de piedra del siglo XIV.
 
-Kazbegi View figura como hotel en el código plus MJ2X+PM2, en una calle sin nombre del pueblo. Nada tiene que ver con las grandes cadenas hoteleras: es una opción discreta y poco conocida, pero con reseñas buenas de forma constante. El motivo para hacer noche aquí es sencillo. Los excursionistas que vienen en el día desde Tiflis se marchan a media tarde, y a partir de entonces, igual que a primera hora de la mañana, tanto el pueblo como la montaña recuperan una calma muy evidente.
+Kazbegi View es un hotel situado en una calle sin nombre del pueblo, con el código plus MJ2X+PM2. Nada tiene que ver con las grandes cadenas hoteleras: es una opción discreta y poco conocida, pero con reseñas buenas de forma constante. El motivo para hacer noche aquí es sencillo. Los excursionistas que vienen en el día desde Tiflis se marchan a media tarde, y a partir de entonces, igual que a primera hora de la mañana, tanto el pueblo como la montaña recuperan una calma muy evidente.
 
 ## La carretera desde Tiflis
 

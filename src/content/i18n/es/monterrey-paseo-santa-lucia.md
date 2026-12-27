@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: monterrey-paseo-santa-lucia
-srcHash: '2056e384119c'
+srcHash: 'ddec3cb52c1b'
 title: 'Paseo Santa Lucía: guía de viaje de Monterrey (4.8★)'
 description: 'En el Centro de Monterrey, el Paseo Santa Lucía es un río artificial de 2.5 km que une los museos de la Macroplaza con el Parque Fundidora, al oriente. Tiene 4.8★ (1,106 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el Centro de Monterrey, el Paseo Santa Lucía es un río artificial de 2.5 km que va de los museos de la Macroplaza al Parque Fundidora, hacia el oriente. Conviene ir al final de la tarde, ya sea para recorrerlo a pie o en lancha. Abre a diario de 10am a 9pm. Lo mejor llega con la luz del atardecer bajo los puentes, mientras el Cerro de la Silla se recorta en el horizonte.
+quickAnswer: En el Centro de Monterrey, el Paseo Santa Lucía es un río artificial de 2.5 km que va de los museos de la Macroplaza al Parque Fundidora, hacia el oriente. Conviene ir al final de la tarde, ya sea para recorrerlo a pie o en lancha. Las lanchas operan a diario de 10am a 9:30pm. Lo mejor llega con la luz del atardecer bajo los puentes, mientras el Cerro de la Silla se recorta en el horizonte.
 faq:
   - q: ¿Dónde empieza y dónde termina el Paseo Santa Lucía?
     a: El extremo poniente se encuentra en la calle Diego de Montemayor, en el Centro, a espaldas del Museo de Historia Mexicana de la Macroplaza. El extremo oriente llega al Parque Fundidora, cerca del Horno 3. En total, el canal mide unos 2.5 km.
   - q: ¿Cómo se llega en metro?
     a: Para el extremo poniente, tome la Línea 2 hasta la estación Zaragoza y cruce la Macroplaza hacia el oriente hasta llegar a los museos. Para el extremo oriente, la parada más cercana es la estación Parque Fundidora de la Línea 1.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días, de lunes a domingo, de 10am a 9pm. No hay días con horario reducido.
+    a: Según la oficina estatal de turismo, el horario es de 10am a 9:30pm todos los días de la semana.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Recorrerlo completo a pie lleva entre 40 minutos y una hora. Si además piensa subir a la lancha, visitar algún museo de la Macroplaza o pasear por el Parque Fundidora, calcule de dos a tres horas.
   - q: ¿Cuál es la mejor época del año para visitarlo?
@@ -40,7 +40,7 @@ La lancha le convendrá más que la caminata en estos casos:
 - si viaja con niños o con alguien que no pueda caminar mucho
 - si quiere fotografiar los puentes a ras del agua
 
-Las lanchas operan dentro del horario del paseo, de 10am a 9pm, todos los días de la semana. La tarifa vigente puede consultarse en la taquilla del embarcadero.
+Las lanchas operan de 10am a 9:30pm todos los días de la semana. Pregunte en el embarcadero a qué hora sale la última. La tarifa vigente puede consultarse en la taquilla del embarcadero.
 
 ## Cómo llegar al extremo de la Macroplaza
 
@@ -54,9 +54,9 @@ A paso tranquilo, recorrer todo el canal lleva entre 40 minutos y una hora, sin 
 
 ## La luz, el calor y los horarios
 
-El paseo abre de 10am a 9pm los siete días de la semana, con el mismo horario todos los días, domingos incluidos.
+Según la oficina estatal de turismo, el paseo abre de 10am a 9:30pm los siete días de la semana, domingos incluidos.
 
-Los veranos regiomontanos son implacables, y en algunos tramos del canal apenas hay sombra. Más o menos de mayo a septiembre, lo sensato es salir al final de la tarde: así se camina mientras baja el sol y se llega a Fundidora hacia el anochecer, antes del cierre de las 9pm. En los meses más frescos, de noviembre a febrero, una caminata matutina después de la apertura de las 10am resulta muy agradable.
+Los veranos regiomontanos son implacables, y en algunos tramos del canal apenas hay sombra. Más o menos de mayo a septiembre, lo sensato es salir al final de la tarde: así se camina mientras baja el sol y se llega a Fundidora hacia el anochecer, antes de que el parque cierre a las 10pm. En los meses más frescos, de noviembre a febrero, una caminata matutina después de la apertura de las 10am resulta muy agradable.
 
 ## Consejos para recorrer el canal sin complicaciones
 

@@ -20,25 +20,17 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:To_Tei_Temple,_Stanley_Main_Street_01.jpg"
 place:
-  id: "ChIJve9uimuqBjQRMRM-GSkuJUU"
-  name: "Stanley Main Street"
-  address: "Stanley Main St, Stanley, Hong Kong Island, Hong Kong"
+  id: ChIJve9uimuqBjQRMRM-GSkuJUU
+  name: Stanley Main Street
+  address: Stanley Main St, Stanley, Hong Kong Island, Hong Kong
   rating: 4.2
   userRatingsTotal: 538
-  googleMapsUrl: "https://maps.google.com/?cid=4982439316807357233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4982439316807357233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.2186265
   lng: 114.21107269999999
-  openingHours:
-    - "Monday: 11:00 AM – 10:00 PM"
-    - "Tuesday: 11:00 AM – 10:00 PM"
-    - "Wednesday: 11:00 AM – 10:00 PM"
-    - "Thursday: 11:00 AM – 10:00 PM"
-    - "Friday: 11:00 AM – 10:00 PM"
-    - "Saturday: 11:00 AM – 10:00 PM"
-    - "Sunday: 11:00 AM – 10:00 PM"
   busyness:
-    updated: 2026-09-26
+    updated: 2026-09-26T00:00:00.000Z
     weekendQuiet:
       - 21
     weekendBusy:
@@ -49,25 +41,26 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_55554a756b53472d4d524d52516a4271756d69753965764a496843"
+    venueId: ven_55554a756b53472d4d524d52516a4271756d69753965764a496843
+  hoursOmitted: A public street; each restaurant keeps its own hours.
 tags:
   - "stanley"
   - "local market"
-quickAnswer: "Stanley Main Street is the waterfront dining strip in Stanley, on the south side of Hong Kong Island, where restaurants and bars face straight onto Stanley Bay. It's listed as open 11am to 10pm daily. On weekends the crowds peak from 1pm to 8pm, so aim for 9pm to 10pm if you want a quieter table by the water."
+quickAnswer: Stanley Main Street is the waterfront dining strip in Stanley, on the south side of Hong Kong Island, where restaurants and bars face straight onto Stanley Bay. It's a public street, closed to cars on Friday evenings, weekends and public holidays. On weekends the crowds peak from 1pm to 8pm, so aim for 9pm to 10pm if you want a quieter table by the water.
 faq:
-  - q: "How do I get to Stanley Main Street from Central?"
-    a: "Take bus 6, 6X or the faster 260 from Exchange Square in Central to the Stanley Village terminus, then walk downhill through Stanley Market to the waterfront. There is no MTR station in Stanley."
-  - q: "When is the quietest time to visit Stanley Main Street?"
-    a: "On weekends it's quietest from 9pm to 10pm. Avoid 1pm to 8pm on weekends, when it's at its busiest. The street is listed as open 11am to 10pm every day."
-  - q: "How long should I spend there?"
-    a: "The street itself takes only a few minutes to walk, but allow two to three hours if you add a meal, Murray House, Blake Pier and Stanley Market."
-  - q: "Do I need to tip at the restaurants?"
-    a: "Sit-down restaurants in Hong Kong commonly add a 10% service charge to the bill, so extra tipping isn't expected. Check the bill before adding anything."
-  - q: "What else is near Stanley Main Street?"
-    a: "Murray House and the Blake Pier pavilion sit at the western end. Stanley Market, Tin Hau Temple, Stanley Main Beach and Stanley Military Cemetery are all within walking distance."
+  - q: How do I get to Stanley Main Street from Central?
+    a: Take bus 6, 6X or the faster 260 from Exchange Square in Central to the Stanley Village terminus, then walk downhill through Stanley Market to the waterfront. There is no MTR station in Stanley.
+  - q: When is the quietest time to visit Stanley Main Street?
+    a: On weekends it's quietest from 9pm to 10pm. Avoid 1pm to 8pm on weekends, when it's at its busiest. It's a public street, and each restaurant keeps its own hours. Cars are kept out on Fridays from 7pm to 11pm, and on Saturdays, Sundays and public holidays from 11am to 11pm.
+  - q: How long should I spend there?
+    a: The street itself takes only a few minutes to walk, but allow two to three hours if you add a meal, Murray House, Blake Pier and Stanley Market.
+  - q: Do I need to tip at the restaurants?
+    a: Sit-down restaurants in Hong Kong commonly add a 10% service charge to the bill, so extra tipping isn't expected. Check the bill before adding anything.
+  - q: What else is near Stanley Main Street?
+    a: Murray House and the Blake Pier pavilion sit at the western end. Stanley Market, Tin Hau Temple, Stanley Main Beach and Stanley Military Cemetery are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## A street with the sea on one side

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: fussen-walderlebniszentrum-ziegelwies
-srcHash: 'c780aca1fca1'
+srcHash: 'f808009a5324'
 title: 'Walderlebniszentrum Ziegelwies: guía de viaje de Füssen (4.7★)'
 description: A orillas del río Lech y justo en la frontera entre Baviera y el Tirol, el Walderlebniszentrum Ziegelwies de Füssen es un centro de educación forestal con una valoración de 4.7★ (4,682 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: El Walderlebniszentrum Ziegelwies es un centro de educación forestal de Füssen situado junto al río Lech, en plena frontera entre Baviera y el Tirol. Cuenta con una exposición, senderos de aventura y el Baumkronenweg, una pasarela entre las copas de los árboles que se adentra en Austria. Según la información publicada, el recinto abre todos los días de 9:00 AM a 7:30 PM. Conviene reservarle entre dos y tres horas y combinar la visita con la cascada del Lechfall, a poca distancia a pie.
+quickAnswer: El Walderlebniszentrum Ziegelwies es un centro de educación forestal de Füssen situado junto al río Lech, en plena frontera entre Baviera y el Tirol. Cuenta con una exposición, senderos de aventura y el Baumkronenweg, una pasarela entre las copas de los árboles que se adentra en Austria. Los dos senderos forestales se pueden recorrer a cualquier hora. La pasarela entre las copas de los árboles y la exposición abren de 9:00 AM a 7:30 PM desde mayo hasta mediados de octubre, con un horario más reducido en primavera y a finales de otoño. Conviene reservarle entre dos y tres horas y combinar la visita con la cascada del Lechfall, a poca distancia a pie.
 faq:
   - q: ¿Dónde se encuentra el Walderlebniszentrum Ziegelwies y cómo se llega desde Füssen?
     a: La dirección es Tiroler Straße 10, en la carretera que sale de Füssen hacia el sur en dirección a Reutte, junto al río Lech y pegado a la frontera austriaca. Desde el casco antiguo se tarda unos 30 minutos a pie; el camino pasa por el Lechfall y cruza la pasarela peatonal de Maxsteg. Por esa misma carretera circulan también los autobuses regionales con destino a Reutte, y el centro dispone de aparcamiento propio.
   - q: ¿Cuál es el horario de apertura?
-    a: Según la información publicada, el recinto abre todos los días de 9:00 AM a 7:30 PM. El Baumkronenweg se rige por un calendario de temporada propio, por lo que conviene consultar la web oficial de Ziegelwies antes de ir.
+    a: La pasarela entre las copas de los árboles Baumkronenweg y la exposición abren todos los días de 9:00 AM a 7:30 PM del 1 de mayo al 15 de octubre, y de 10:00 AM a 4:30 PM del 16 de octubre al 25 de noviembre. En marzo abren de 10:00 AM a 4:00 PM y en abril de 10:00 AM a 4:30 PM. En invierno, el calendario de apertura varía, así que consulte la web oficial de Ziegelwies. Los dos senderos forestales se pueden recorrer a cualquier hora.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para ver la exposición, recorrer un sendero y hacer la pasarela entre las copas se necesitan entre dos y tres horas. Las familias que aprovechan los senderos de juego suelen quedarse más tiempo.
   - q: ¿De verdad la pasarela entre las copas entra en Austria?
@@ -33,7 +33,7 @@ El espacio se organiza por niveles, desde la orilla del río hasta las copas. Es
 - **El Baumkronenweg**, la pasarela entre las copas, de unos 480 metros de longitud y con una altura máxima de aproximadamente 21 metros sobre el suelo del bosque.
 - **La orilla del Lech**, con bancos de grava y bosque de ribera accesibles a pie.
 
-La mayoría de los visitantes viene sobre todo por la pasarela. Se trata de un circuito de plataformas y puentes que se balancea levemente al caminar. Tiene su propio calendario de temporada y una entrada aparte, de modo que conviene consultar la web oficial de Ziegelwies antes de organizar el día en torno a ella.
+La mayoría de los visitantes viene sobre todo por la pasarela. Está formada por plataformas y puentes y se balancea levemente al caminar. Tiene su propio calendario de temporada y una entrada aparte, de modo que conviene consultar la web oficial de Ziegelwies antes de organizar el día en torno a ella.
 
 ## Cómo llegar a Tiroler Straße 10
 
@@ -45,7 +45,7 @@ Quienes vayan en coche encontrarán aparcamiento cerca de la entrada, con las ta
 
 ## Cuándo ir
 
-El recinto abre **todos los días, de 9:00 AM a 7:30 PM**, lo que permite aprovechar las largas tardes de verano. Como abre más tarde que las taquillas de los castillos de la cercana Hohenschwangau, Ziegelwies resulta una buena parada vespertina después de la visita a Neuschwanstein.
+Del 1 de mayo al 15 de octubre, la pasarela entre las copas de los árboles y la exposición abren **todos los días, de 9:00 AM a 7:30 PM**, lo que permite aprovechar las largas tardes de verano. Del 16 de octubre al 25 de noviembre abren de 10:00 AM a 4:30 PM, en marzo de 10:00 AM a 4:00 PM y en abril de 10:00 AM a 4:30 PM. En invierno, consulte la web antes de salir. La pasarela cierra en caso de lluvias intensas, tormentas o nieve. Los dos senderos forestales permanecen abiertos todo el año, pero en invierno no se retira la nieve. Ziegelwies resulta una buena parada vespertina después de la visita a Neuschwanstein.
 
 Si piensa ver la exposición, recorrer un sendero y hacer la pasarela, cuente con dos o tres horas. Las familias con niños pequeños suelen alargar la estancia en los senderos de juego. El otoño es una época magnífica: las hayas y los alerces de las laderas que dominan el Lech cambian de color, y el espectáculo se contempla a la altura de las copas.
 
@@ -60,7 +60,7 @@ Algunas costumbres hacen la visita más agradable.
 - **Salude al personal con un «Grüß Gott»**, el saludo habitual tanto en Baviera como en el Tirol.
 - **Lleve algo de dinero en efectivo** para las compras pequeñas. En Füssen se aceptan tarjetas casi en todas partes, pero los quioscos más pequeños no siempre las admiten.
 
-Las personas con vértigo deben saber que la pasarela no tiene laterales cerrados y se mueve ligeramente. A la mayoría de los visitantes les parece suficientemente estable; aun así, si tiene dudas, recorra despacio el primer tramo antes de lanzarse al circuito completo.
+Las personas con vértigo deben saber que la pasarela no tiene laterales cerrados y se mueve ligeramente. A la mayoría de los visitantes les parece suficientemente estable, pero si tiene dudas, recorra despacio el primer tramo antes de decidir si quiere cruzar la pasarela de un extremo a otro.
 
 ## Cómo combinarlo con el resto de Füssen
 

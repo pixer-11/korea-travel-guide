@@ -50,6 +50,7 @@ faq:
     a: "Allow 3–4 hours return on foot from the centre, including time at the top. Going up by taxi and walking down shortens that considerably."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A cross above the rooftops
@@ -58,7 +59,7 @@ The big cross on the slope southeast of Huaraz is the mirador. You can see it fr
 
 Behind the city stands the Cordillera Blanca, the world's highest tropical mountain range, with its ice-capped summits in a line. Huascarán, Peru's highest peak, is up the valley to the north. The browner, snowless ridges of the Cordillera Negra close off the view to the west.
 
-It doesn't feel like an attraction with facilities. It is a bare hilltop with a cross and a lookout, and it stays quiet compared with the trailheads that fill the tour vans every morning.
+It doesn't feel like an attraction with facilities. It is a bare hilltop with a cross and a lookout, and it stays quiet compared with the trailheads where tour vans drop off walkers every morning.
 
 ## Walking up, or not
 
@@ -74,7 +75,7 @@ Bring water, sunscreen and a layer. The sun is fierce at this altitude, and the 
 
 ## Going up safely
 
-The site is listed as open 24 hours because it is an open hillside. That doesn't make night a good time to go.
+It's an open hillside with no closing time. That doesn't make night a good time to go.
 
 The quieter path above the last houses has a history of reported robberies of lone walkers. Advice from local guides and hostels is consistent:
 
@@ -89,4 +90,4 @@ Clear skies make or break this view. The dry season, roughly May to September, g
 
 In the wet months, from about December to March, the summits can stay hidden for days. Watch the range from town at breakfast, and go up the morning the peaks are showing. Plan for 3–4 hours return on foot, including time at the top.
 
-The mirador works well as a warm-up a day or two before bigger outings such as Laguna Churup or Laguna 69. It's a short, real climb that tells you how your body is coping with the altitude. If the walk leaves you pounding, push the bigger hikes back a day.
+The mirador works well as a warm-up a day or two before bigger outings such as Laguna Churup or Laguna 69. It's a short, real climb that tells you how your body is coping with the altitude. If the walk leaves your heart pounding, push the bigger hikes back a day.

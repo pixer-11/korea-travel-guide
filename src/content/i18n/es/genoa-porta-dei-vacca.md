@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: genoa-porta-dei-vacca
-srcHash: '139b23940c5c'
+srcHash: '802b6a5e5995'
 title: 'Porta dei Vacca: guía de viaje de Génova (4.3★)'
 description: 'En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. 4.3★ (281 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. Según el horario publicado, abre los domingos y los lunes de 9:00 a 17:00 y permanece cerrada de martes a sábado, así que conviene reservar uno de esos dos días para visitarla con calma. La puerta en sí requiere entre 20 y 30 minutos; si además recorre Via del Campo y Via Prè, calcule una hora.
+quickAnswer: En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. El arco se alza sobre una vía pública, así que puede pasar a pie por debajo cualquier día y a cualquier hora. La puerta en sí requiere entre 20 y 30 minutos; si además recorre Via del Campo y Via Prè, calcule una hora.
 faq:
   - q: ¿Qué días abre Porta dei Vacca?
-    a: Según el horario publicado, abre los domingos y los lunes de 9:00 a 17:00, y figura como cerrada de martes a sábado. Organice la visita para un domingo o un lunes y consulte la información poco antes de ir.
+    a: A todas horas. El arco se alza sobre una vía pública, así que no hace falta entrada ni hay día de cierre. La piedra se aprecia mejor con luz natural.
   - q: ¿Cómo se llega a Porta dei Vacca?
     a: Se encuentra en el extremo occidental de Via del Campo, en el casco antiguo de Génova. La estación de Genova Principe queda a unos diez minutos a pie, y la parada de metro Darsena, a pocos minutos. Desde el Porto Antico y el Acuario, basta con seguir el paseo marítimo en dirección noroeste.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -48,11 +48,11 @@ La calle que se extiende tras la puerta tiene fama propia. Fabrizio De André, e
 
 Los admiradores de De André dejan notas y pequeños tributos a lo largo de la calle. En Via del Campo 29 rosso hay un pequeño espacio dedicado a él y a la escuela genovesa de cantautores. Su horario no coincide con el de la puerta, así que consúltelo aparte. La mejor manera de llegar al arco es recorrer la calle de principio a fin.
 
-## Solo domingos y lunes
+## Cualquier día, con buena luz
 
-El horario es poco habitual y conviene tenerlo en cuenta. Según la información publicada, la puerta abre los **domingos y los lunes, de 9:00 a 17:00**, y permanece cerrada el resto de la semana. Organice la visita para uno de esos dos días y llegue con tiempo de sobra antes de las 17:00, para disfrutar de buena luz y recorrer la zona sin prisas.
+La puerta no tiene día de cierre. El arco cruza la calle y durante todo el día pasa gente por debajo para ir del casco antiguo al puerto y viceversa. Si puede, venga de día, porque al anochecer cuesta distinguir las plantas y los animales tallados en los capiteles de las columnas.
 
-Si pasa por Génova entre semana, deje el paseo por el casco antiguo para el fin de semana e incluya aquí una parada. Vuelva a consultar la información poco antes de ir, porque los lugares patrimoniales de la ciudad modifican a veces sus condiciones de acceso.
+Así resulta fácil incluir esta parada en cualquier paseo por el casco antiguo. Los pequeños museos y las iglesias que encontrará por el camino tienen sus propios horarios, así que son esos los que conviene consultar.
 
 ## Cómo llegar desde el puerto y desde Principe
 

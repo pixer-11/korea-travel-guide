@@ -1,6 +1,6 @@
 ---
 title: 'Alexandra Park: Manchester Travel Guide (4.6★)'
-description: Alexandra Park is a 60-acre Victorian park on Russell Street in south Manchester, between Whalley Range and Moss Side, with a lake, sports pitches and play areas, and it is open 6am to midnight every day. 4.6★ (4,571 reviews). What visitors say, hours, and tips.
+description: Alexandra Park is a 60-acre Victorian park on Russell Street in south Manchester, between Whalley Range and Moss Side, with a lake, sports pitches and play areas, and it is open from dawn to dusk every day. 4.6★ (4,571 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Manchester
 category: attraction
@@ -26,35 +26,23 @@ gallery:
 place:
   id: ChIJ8wIHyRyye0gRkB00Vn8uNuw
   name: Alexandra Park
-  address: '180 Russell St, Manchester M16 7JL, UK'
+  address: 180 Russell St, Manchester M16 7JL, UK
   rating: 4.6
   userRatingsTotal: 4571
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17020842966135348624&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17020842966135348624&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 53.451169199999995
   lng: -2.2499688
   phone: +44 161 234 4343
-  openingHours:
-    - 'Monday: 6:00 AM – 12:00 AM'
-    - 'Tuesday: 6:00 AM – 12:00 AM'
-    - 'Wednesday: 6:00 AM – 12:00 AM'
-    - 'Thursday: 6:00 AM – 12:00 AM'
-    - 'Friday: 6:00 AM – 12:00 AM'
-    - 'Saturday: 6:00 AM – 12:00 AM'
-    - 'Sunday: 6:00 AM – 12:00 AM'
   busyness:
     updated: 2026-10-03T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
-      - 22
     weekdayBusy:
       - 15
     weekendQuiet:
       - 7
-      - 21
-      - 22
     weekendBusy:
       - 8
       - 9
@@ -67,35 +55,25 @@ place:
       - 16
       - 17
     venueId: ven_77754e75386e563030426b5267306579795279484977384a496843
+  hoursOmitted: Open from dawn to dusk (Manchester City Council).
 tags:
   - manchester
   - park
-quickAnswer: Alexandra Park is a 60-acre Victorian park on Russell Street in south Manchester, between Whalley Range and Moss Side, with a lake, sports pitches and play areas, and it is open 6am to midnight every day. Weekdays stay calm 7am–9am and 10pm–11pm. At weekends the busy stretch runs 8am–6pm, so come early or in the evening if you want the paths to yourself.
+quickAnswer: Alexandra Park is a 60-acre Victorian park on Russell Street in south Manchester, between Whalley Range and Moss Side, with a lake, sports pitches and play areas, and it is open from dawn to dusk every day. Weekdays are calmest from 7am to 9am. At weekends the busy stretch runs 8am–6pm, so come early, or on a light summer evening, if you want the paths to yourself.
 faq:
   - q: When is the quietest time to visit Alexandra Park?
-    a: >-
-      On weekdays it stays quiet 7am–9am and 10pm–11pm. At weekends
-      the busiest period is 8am–6pm, so for a calm visit go before 8am or after
-      6pm.
+    a: On weekdays it stays quiet from 7am to 9am. At weekends the busiest period is 8am–6pm, so for a calm visit go before 8am or, in summer, after 6pm.
   - q: What are Alexandra Park's opening hours?
-    a: 'It is listed as open 6am to midnight, every day of the week.'
+    a: It's open from dawn to dusk, every day of the week.
   - q: How do I get to Alexandra Park from Manchester city centre?
-    a: >-
-      The park is about three kilometres south of the centre, on Princess Road.
-      Buses running along Princess Road stop near its eastern edge. The address
-      is 180 Russell St, M16 7JL.
+    a: The park is about three kilometres south of the centre, on Princess Road. Buses running along Princess Road stop near its eastern edge. The address is 180 Russell St, M16 7JL.
   - q: How long should I spend at Alexandra Park?
-    a: >-
-      Allow about an hour for a loop of the lake and perimeter. Give it longer
-      if you're using the play areas or the sports facilities.
+    a: Allow about an hour for a loop of the lake and perimeter. Give it longer if you're using the play areas or the sports facilities.
   - q: When is the Caribbean Carnival at Alexandra Park?
-    a: >-
-      The Manchester Caribbean Carnival is held here each August. Exact dates
-      and access arrangements change from year to year, so check the official
-      carnival website before you go.
+    a: The Manchester Caribbean Carnival is held here each August. Exact dates and access arrangements change from year to year, so check the official carnival website before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-28'
 ---
 
 ## A Victorian layout that still works
@@ -123,14 +101,14 @@ Outside carnival, the park's character comes from regular local use. You'll see 
 
 ## Timing your walk around Alexandra Park
 
-Gates are listed as open 6am to midnight, seven days a week. That leaves plenty of room to avoid the busy periods:
+The park is open from dawn to dusk, seven days a week. That leaves room to avoid the busy periods:
 
-- **Weekdays:** quiet 7am–9am and 10pm–11pm, so almost any time suits.
-- **Weekends:** also quiet from 7am–8am and 9pm–11pm by our crowd data, but the busiest stretch is 8am–6pm. Try not to arrive mid-morning or mid-afternoon on a Saturday or Sunday if you want an empty bench by the lake.
-- **Early starts:** 6am to 8am at weekends gives you the paths before the crowds build.
+- **Weekdays:** quiet from 7am to 9am, and busiest from 3pm to 4pm.
+- **Weekends:** quiet from 7am to 8am, then busy from 8am to 6pm. Try not to arrive mid-morning or mid-afternoon on a Saturday or Sunday if you want an empty bench by the lake.
+- **Early starts:** coming before 8am at weekends gives you the paths before the crowds build.
 
 A few habits help you blend in. Keep dogs under control near the play areas and the lake birds. Use the bins, or take your litter home after a picnic, because the lawns get heavy use. Cyclists share paths with walkers, so keep left and stay alert on the main promenades.
 
 Getting there is simplest by bus. Services along Princess Road run between the city centre and the park's eastern edge. If you drive, look for street parking on the residential roads around Russell Street (M16 7JL) and read the signs, because restrictions vary by street.
 
-After dark, the open lawns are poorly lit compared with the main paths. Stick to the promenades for an evening walk, and leave well before the midnight close.
+The park closes at dusk. Keep an evening walk for the lighter months, and start back before it gets dark.

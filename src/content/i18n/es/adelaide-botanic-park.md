@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-botanic-park
-srcHash: 'fa182a840f2c'
+srcHash: 'af6fb7adc1f1'
 title: 'Botanic Park: guía de viaje de Adelaida (4.7★)'
 description: En el East End de Adelaida, sobre Plane Tree Drive, se extiende Botanic Park, una gran pradera abierta junto al Jardín Botánico y al zoológico de la ciudad. Con una valoración de 4.7★ (2,153 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el East End de Adelaida, sobre Plane Tree Drive, se extiende Botanic Park, una gran pradera abierta junto al Jardín Botánico de Adelaida (Adelaide Botanic Garden) y al zoológico de Adelaida (Adelaide Zoo). Su fama se debe a unas higueras de Moreton Bay centenarias y a los eventos que acoge, como el festival WOMADelaide y el cine al aire libre de verano. Entre semana reina la calma durante toda la jornada (8am–5pm). Los fines de semana conviene llegar entre las 9am y las 10am, ya que de 11am a 5pm el césped se llena.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Botanic Park?
     a: Entre semana, el parque permanece tranquilo de 8am a 5pm. Los fines de semana, lo mejor es llegar entre las 9am y las 10am. La mayor afluencia se da los sábados y domingos de 11am a 5pm, cuando se ocupan los rincones sombreados bajo las higueras.
   - q: ¿Cuál es el horario de Botanic Park?
-    a: De lunes a viernes abre de 7:30am a 5:30pm, y los sábados y domingos, de 9:00am a 5:30pm. Los eventos nocturnos con entrada, como el cine al aire libre, tienen un acceso propio que fijan los organizadores.
+    a: El parque está abierto las 24 horas del día, todos los días, y la entrada es gratuita. Solo el Jardín Botánico de Adelaida, que está al lado, tiene puertas y un horario fijo. Durante los eventos con entrada, como WOMADelaide y el cine al aire libre, se vallan algunas zonas del parque.
   - q: ¿Cómo se llega a Botanic Park desde el centro de Adelaida?
-    a: A pie, avance hacia el este por North Terrace y suba por Frome Road en dirección a Plane Tree Drive. También puede tomar el tranvía de North Terrace hasta el extremo donde se encuentra el Jardín Botánico. Además, el autobús gratuito Adelaide Connector recorre la zona en circuito.
+    a: A pie, avance hacia el este por North Terrace y suba por Frome Road en dirección a Plane Tree Drive. También puede tomar el tranvía de North Terrace hasta el extremo donde se encuentra el Jardín Botánico. Además, el autobús gratuito City Connector recorre la zona en circuito.
   - q: ¿Botanic Park y el Jardín Botánico de Adelaida son lo mismo?
     a: No, aunque están uno al lado del otro y varios senderos los comunican. El Jardín Botánico es un jardín cuidadosamente plantado y con invernaderos. Botanic Park, en cambio, es la pradera abierta de las gigantescas higueras de Moreton Bay, que se utiliza para hacer pícnics y para eventos como WOMADelaide.
   - q: ¿Qué hay cerca?
@@ -34,7 +34,7 @@ No hace falta coche. Estas son las formas más habituales de llegar:
 
 - **Tranvía:** la línea de North Terrace llega en dirección este hasta el extremo de la avenida donde se encuentra el Jardín Botánico. Desde allí queda un corto paseo, ya sea atravesando el jardín o bordeándolo.
 - **A pie:** desde Rundle Mall, avance hacia el este por North Terrace y suba por Frome Road. Es un paseo cómodo y llano.
-- **Autobús urbano gratuito:** el Adelaide Connector recorre en circuito el East End y North Terrace.
+- **Autobús urbano gratuito:** el City Connector recorre en circuito el East End y North Terrace.
 - **En coche:** los fines de semana, los aparcamientos próximos al zoo y al jardín se llenan enseguida. Consulte las señales para conocer los límites de tiempo.
 
 ¿Viene del zoo? Al cruzar la puerta que da a Plane Tree Drive, tendrá el parque justo delante.
@@ -61,22 +61,22 @@ En el parque rigen unas cuantas costumbres sencillas. Si las respeta, su visita 
 
 - **Lleve su propia comida.** En la pradera no hay zona de restauración. La mayoría de la gente trae el almuerzo preparado o compra provisiones en el centro antes de acercarse caminando.
 - **Traiga una manta o sillas bajas.** El césped está pensado para sentarse en él, y la sombra va cambiando de lugar a lo largo del día.
-- **Consulte las señales antes de abrir bebidas alcohólicas.** Las normas pueden variar de un parque a otro de Adelaida y cambian durante los eventos.
+- **Deje en casa las bebidas alcohólicas y la barbacoa.** En el parque no se permite ni lo uno ni lo otro, y la prohibición se extiende a los hornillos de gas portátiles. Los perros son bienvenidos siempre que vayan con correa.
 - **Llévese la basura.** Las papeleras se llenan rápido los fines de semana concurridos, y los pájaros darán con cualquier cosa que deje atrás.
 - **Deje sitio a los demás.** Las tardes de fin de semana con mucha gente, lo que se espera es que nadie acapare todo un tramo de sombra.
 
 El momento de la visita es lo que más influye. Entre semana, el parque se mantiene tranquilo, así que podrá elegir la sombra que prefiera. Los fines de semana, en cambio, la situación es muy distinta. Procure no llegar después de las 11am un sábado o un domingo, porque desde esa hora hasta las 5pm los mejores sitios bajo las higueras ya estarán ocupados.
 
-Si solo puede ir en fin de semana, llegue a la hora de apertura e intente estar allí entre las 9am y las 10am.
+Si solo puede ir en fin de semana, intente estar allí entre las 9am y las 10am.
 
 ## Horarios y duración de la visita
 
-El parque tiene un horario fijo:
+El parque está abierto las 24 horas del día, todos los días, y la entrada es gratuita. Conviene tener en cuenta dos cosas:
 
-- **De lunes a viernes:** de 7:30am a 5:30pm
-- **Sábados y domingos:** de 9:00am a 5:30pm
+- **Aseos:** en el propio parque no hay ninguno. Utilice los del Jardín Botánico de al lado mientras esté abierto.
+- **Días de eventos:** se vallan algunas zonas del parque y se necesita entrada para acceder a ellas.
 
-Los fines de semana no es posible madrugar. Si tiene en mente un paseo al amanecer o un café bajo los árboles antes de ir a trabajar, elija un día laborable. Las noches de eventos tienen un acceso aparte, gestionado por los organizadores.
+Por eso es un buen lugar para dar un paseo al amanecer o tomar un café bajo los árboles antes de ir a trabajar, cualquier día de la semana.
 
 Si solo está de paso, dedique una hora al parque; si viene de pícnic, resérvele media jornada. Si además suma el Jardín Botánico y un paseo junto al río, tendrá un día completo y relajado a poca distancia del centro.
 

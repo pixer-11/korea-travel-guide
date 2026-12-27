@@ -26,61 +26,32 @@ gallery:
 place:
   id: ChIJP2MjMbgsKhMRraAEJ52cYBI
   name: Palazzo Salimbeni
-  address: 'Piazza Salimbeni, 1, 53100 Siena SI, Italy'
+  address: Piazza Salimbeni, 1, 53100 Siena SI, Italy
   rating: 4.6
   userRatingsTotal: 3062
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1324230489225339053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1324230489225339053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.321351199999995
   lng: 11.3309132
-  openingHours:
-    - 'Monday: 9:00 AM – 12:30 PM'
-    - 'Tuesday: 9:00 AM – 12:30 PM'
-    - 'Wednesday: 9:00 AM – 12:30 PM'
-    - 'Thursday: 9:00 AM – 12:30 PM'
-    - 'Friday: 9:00 AM – 12:30 PM'
-    - 'Saturday: 9:00 AM – 12:30 PM'
-    - 'Sunday: 9:00 AM – 12:30 PM'
+  hoursOmitted: A public square in front of a working bank; no visiting hours apply.
 tags:
   - siena
   - historic site
-quickAnswer: >-
-  Palazzo Salimbeni sits on Piazza Salimbeni in Siena, a few minutes' walk north
-  of Piazza del Campo, and it's the historic headquarters of Monte dei Paschi di
-  Siena, the world's oldest surviving bank. You can't tour the interior on a
-  casual visit, but the square itself is open daily from 9:00am to 12:30pm and
-  worth ten quiet minutes for the facade and the statue of Sallustio Bandini. Go
-  in the morning before the shops on Banchi di Sopra fill up; there isn't much
-  to see here after lunch since the piazza's open hours end at 12:30pm.
+quickAnswer: Palazzo Salimbeni sits on Piazza Salimbeni in Siena, a few minutes' walk north of Piazza del Campo, and it's the historic headquarters of Monte dei Paschi di Siena, the world's oldest surviving bank. You can't tour the interior on a casual visit, but the square in front is public and always open, and it's worth ten quiet minutes for the facade and the statue of Sallustio Bandini. Go in the morning, before the shops on Banchi di Sopra fill up.
 faq:
   - q: Can you go inside Palazzo Salimbeni?
-    a: >-
-      No, it's the working headquarters of Monte dei Paschi di Siena bank, not a
-      museum, so there's no general public access to the interior. The visit is
-      to the piazza and facade.
+    a: No, it's the working headquarters of Monte dei Paschi di Siena bank, not a museum, so there's no general public access to the interior. The visit is to the piazza and facade.
   - q: What are Palazzo Salimbeni's opening hours?
-    a: >-
-      The piazza is listed as open daily from 9:00am to 12:30pm, which reflects
-      when the square is at its most active and best lit rather than a ticketed
-      entry time.
+    a: The square is public, so you can see the palace and the statue at any hour. The building is a working bank head office and isn't open to casual visitors.
   - q: How do you get to Palazzo Salimbeni from Piazza del Campo?
-    a: >-
-      It's a flat, easy 5-7 minute walk north along Via Banchi di Sopra, Siena's
-      main pedestrian shopping street, with no hills or stairs involved.
+    a: It's a flat, easy 5-7 minute walk north along Via Banchi di Sopra, Siena's main pedestrian shopping street, with no hills or stairs involved.
   - q: How long should you spend at Palazzo Salimbeni?
-    a: >-
-      Most visitors spend 5-10 minutes here: enough time to look at the facade,
-      photograph the Bandini statue, and read the historical plaques before
-      continuing on to the Duomo or Basilica di San Domenico.
+    a: 'Most visitors spend 5-10 minutes here: enough time to look at the facade, photograph the Bandini statue, and read the historical plaques before continuing on to the Duomo or Basilica di San Domenico.'
   - q: Is Palazzo Salimbeni worth visiting?
-    a: >-
-      Yes as a brief stop on a Banchi di Sopra walk rather than a standalone
-      destination. It's a striking, uncrowded piece of neo-Gothic architecture
-      tied to the world's oldest surviving bank, best seen in the morning.
+    a: Yes as a brief stop on a Banchi di Sopra walk rather than a standalone destination. It's a striking, uncrowded piece of neo-Gothic architecture tied to the world's oldest surviving bank, best seen in the morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-28'
 ---
 
 Most people walking Via Banchi di Sopra glance right, catch a wall of dark stone battlements rising above a quiet square, and keep moving toward the Campo. That's the mistake. Palazzo Salimbeni is one of the few places in Siena where you can stand still for a few minutes and feel the medieval banking city rather than just the tourist one.
@@ -95,13 +66,13 @@ What you're visiting is Piazza Salimbeni, the enclosed square the palace anchors
 
 In the middle stands a 19th-century statue of Sallustio Bandini, the Sienese economist, positioned so it's framed by the palace battlements behind it. It's a compact, self-contained scene: good light in the morning, almost no crowds even at Siena's busiest times of year.
 
-## Why the hours look strange
+## When to come
 
-The listed opening hours, 9:00am to 12:30pm every day, throw people. This isn't a sight with a ticket booth and a closing time; the square is a public piazza that's always physically accessible, but that 9am to 12:30pm window is when the space feels "open" in the sense of being an active part of the streetscape.
+There's no ticket booth and no closing time here. The square is a public piazza, so you can walk in at any hour.
 
-Shops along Banchi di Sopra open, foot traffic through the square picks up, and the light hits the facade at its best angle. Come after lunch and the same buildings feel shuttered and dead, since this is when Sienese businesses traditionally close for several hours.
+Morning is the best time. Shops along Banchi di Sopra open, people start crossing the square, and the light hits the facade at its best angle. After lunch, some businesses in Siena close for a few hours and the street goes quieter.
 
-Plan around the same rule you'd use for any Sienese piazza: mornings work, mid-afternoon doesn't.
+If the morning doesn't fit your day, stop whenever you pass. It only takes five to ten minutes.
 
 ## Reading the facade
 

@@ -23,30 +23,22 @@ gallery:
 place:
   id: ChIJDY7XQAcKlVQRFt8dVDZu-l0
   name: Portland Saturday Market
-  address: '2 SW Naito Pkwy, Portland, OR 97204, USA'
+  address: 2 SW Naito Pkwy, Portland, OR 97204, USA
   rating: 4.5
   userRatingsTotal: 4936
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6771846169323495190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6771846169323495190&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.5226614
   lng: -122.6697468
   phone: +1 503-222-6072
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: Closed'
-    - 'Wednesday: Closed'
-    - 'Thursday: Closed'
-    - 'Friday: Closed'
-    - 'Saturday: 10:00 AM – 5:00 PM'
-    - 'Sunday: Closed'
+  hoursOmitted: 'Seasonal: Saturdays 10am-5pm, March to the last Saturday before Christmas (portlandsaturdaymarket.com).'
 tags:
   - portland
   - local market
-quickAnswer: Portland Saturday Market sets up at 2 SW Naito Pkwy in Tom McCall Waterfront Park, beside the west end of the Burnside Bridge in Portland's Old Town, with craft and gift vendors, food carts and live entertainment. The current listed schedule is Saturday only, 10am to 5pm, so check the official site before planning a Sunday visit. Take the MAX to Old Town/Chinatown or Oak St/SW 1st Ave, allow two to three hours, and arrive near 10am if you want room to browse.
+quickAnswer: Portland Saturday Market sets up at 2 SW Naito Pkwy in Tom McCall Waterfront Park, beside the west end of the Burnside Bridge in Portland's Old Town, with craft and gift vendors, food carts and live entertainment. It runs on Saturdays only, 10am to 5pm, from March to Christmas, so there's no market on Sundays or in January and February. Take the MAX to Old Town/Chinatown or Oak St/SW 1st Ave, allow two to three hours, and arrive near 10am if you want room to browse.
 faq:
   - q: What days is Portland Saturday Market open?
-    a: The current listed schedule is Saturday only, 10am to 5pm, and every other day is marked closed. It used to run Sundays as well and some listings still say so, so check the official site before planning a Sunday visit. It is also seasonal, so confirm dates in winter.
+    a: On Saturdays only, from 10am to 5pm. It used to run on Sundays as well, and some websites still say so. The season runs from March to the last Saturday before Christmas, so there's no market in January or February.
   - q: How do I get to Portland Saturday Market?
     a: Take the MAX Blue or Red Line to Old Town/Chinatown or Oak St/SW 1st Ave, each about five minutes' walk from 2 SW Naito Pkwy in Tom McCall Waterfront Park. Skidmore Fountain, the old stop beside the market, closed for good in August 2025. The market is at the west end of the Burnside Bridge. Driving works too, but waterfront parking fills up on Saturdays.
   - q: How long should I spend at the market?
@@ -57,7 +49,7 @@ faq:
     a: Yes. Vendors work under canopies and the market runs in typical Portland drizzle. Bring a hood or a compact umbrella.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## White tents along the Willamette
@@ -105,9 +97,9 @@ Coming from the east side, the walk across the Burnside Bridge drops you almost 
 
 ## Saturday means Saturday
 
-Don't let old information catch you out. The market's name has always said Saturday, but for years it also ran on Sundays, and plenty of listings still say so. The current schedule shows Saturday only, 10am to 5pm, with every other day marked closed.
+Don't let old information catch you out. The market's name has always said Saturday, but for years it also ran on Sundays, and plenty of websites still say so. It now opens on Saturdays only, 10am to 5pm.
 
-Confirm on the market's official site before you commit a Sunday to it. It's also a seasonal market, traditionally running from spring through the holiday season before closing for winter, so check dates if you're visiting in January or February.
+It's also a seasonal market. It runs from March to the last Saturday before Christmas and then closes for the winter, so there's nothing to see here in January or February. Check the first and last dates of the season on the market's official site.
 
 Portland's weather matters too. The market runs under canopies, and a light rain doesn't empty it. Bring a hood or a compact umbrella instead of skipping the trip.
 

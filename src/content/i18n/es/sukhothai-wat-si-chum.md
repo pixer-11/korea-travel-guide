@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sukhothai-wat-si-chum
-srcHash: 'b70b197abfd5'
+srcHash: '5f7a7afc1496'
 title: 'Wat Si Chum: guía de viaje de Sukhothai (4,8★)'
 description: 'Wat Si Chum se encuentra en la zona exterior del Parque Histórico de Sukhothai, al noroeste de la ciudad amurallada, y abre todos los días de 7:30 a 17:00. 4,8★ (5.347 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Wat Si Chum se encuentra en la zona exterior del Parque Histórico de Sukhothai, al noroeste de la ciudad amurallada, y abre todos los días de 7:30 a 17:00. La razón para visitarlo es el Buda sentado de 15 metros, Phra Achana, encajado dentro de un mondop de piedra sin techo, con una estrecha ranura que permite ver su rostro desde afuera. Como es una parada muy popular dentro del circuito norte del parque, conviene ir a primera hora de la mañana o al final de la tarde para evitar la aglomeración de grupos turísticos al mediodía.
 faq:
   - q: ¿Cuál es el horario de apertura de Wat Si Chum?
-    a: Abre todos los días de 7:30 a 17:00, sin variaciones según el día de la semana de acuerdo con el horario vigente. Conviene confirmarlo antes de la visita, ya que el horario del parque puede cambiar según la temporada.
+    a: Abre de 7:30 a 17:00 los siete días de la semana. Conviene confirmarlo antes de la visita, ya que el horario del parque puede cambiar según la temporada.
   - q: ¿Cómo se llega a Wat Si Chum desde la entrada principal del Parque Histórico de Sukhothai?
     a: Se encuentra en la zona norte del parque, a unos 15-20 minutos en bicicleta de alquiler o mediante el tranvía del parque desde la zona central de Wat Mahathat. También es habitual contratar un tuk-tuk o un taxi para un recorrido de ida y vuelta que incluya los templos de la zona norte.
   - q: ¿Cuál es el elemento más famoso dentro de Wat Si Chum?
@@ -18,7 +18,7 @@ faq:
     a: Entre veinte y treinta minutos bastan para recorrer el sitio, más si se espera para conseguir una foto despejada a través de la ranura. Conviene combinarlo con el cercano Wat Phra Phai Luang para aprovechar mejor el desplazamiento hasta la zona norte.
 ---
 
-La mayoría de los templos de Sukhothai muestran al Buda entero de un solo vistazo. Wat Si Chum, en cambio, obliga a ganárselo: una ranura en un muro, un haz de luz y, después, unos dedos dorados y un rostro de piedra de quince pisos de altura que devuelve la mirada desde arriba.
+La mayoría de los templos de Sukhothai muestran al Buda entero de un solo vistazo. Wat Si Chum, en cambio, obliga a ganárselo: una ranura en un muro, un haz de luz y, después, unos dedos dorados y el rostro de un Buda sentado de 15 metros de altura que le devuelve la mirada desde arriba.
 
 ## El mondop y la ranura en el muro
 

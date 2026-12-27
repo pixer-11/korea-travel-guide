@@ -1,6 +1,6 @@
 ---
 title: 'Peace Wall: Belfast Travel Guide (4.5★)'
-description: Peace Wall Belfast runs along Cupar Way in west Belfast, between the Shankill Road and the Falls Road, and the listed hours are 7am to 7pm every day. 4.5★ (4,007 reviews). What visitors say, hours, and tips.
+description: Peace Wall Belfast runs along Cupar Way in west Belfast, between the Shankill Road and the Falls Road. It stands on a public street, so you can see it on any day, but some of the gates nearby close in the evening. 4.5★ (4,007 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Belfast
 category: attraction
@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJocs3r2YIYUgRni0qXnEacAc
   name: Peace Wall Belfast
-  address: '15 Cupar Way, Belfast BT13 2RX, UK'
+  address: 15 Cupar Way, Belfast BT13 2RX, UK
   rating: 4.5
   userRatingsTotal: 4007
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=535957429870538142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=535957429870538142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 54.6009653
   lng: -5.9564281999999995
   phone: +44 7592 173372
-  openingHours:
-    - 'Monday: 7:00 AM – 7:00 PM'
-    - 'Tuesday: 7:00 AM – 7:00 PM'
-    - 'Wednesday: 7:00 AM – 7:00 PM'
-    - 'Thursday: 7:00 AM – 7:00 PM'
-    - 'Friday: 7:00 AM – 7:00 PM'
-    - 'Saturday: 7:00 AM – 7:00 PM'
-    - 'Sunday: 7:00 AM – 7:00 PM'
   busyness:
     updated: 2026-10-10T00:00:00.000Z
     weekdayQuiet:
@@ -62,15 +53,11 @@ place:
       - 15
       - 16
     venueId: ven_63416361456e587130696e52675559495932723373636f4a496843
+  hoursOmitted: A wall along a public street; no opening hours apply.
 tags:
   - belfast
   - historic site
-quickAnswer: >-
-  Peace Wall Belfast runs along Cupar Way in west Belfast, between the Shankill
-  Road and the Falls Road, and the listed hours are 7am to 7pm every day. On
-  weekdays it's calmest from 7am to 9am and from 6pm to 7pm, and busiest from 12pm to 1pm. On weekends, try not to come between 11am and
-  5pm, when the taxi tours arrive one after another. Give it 30–45 minutes and
-  bring your own marker pen if you want to add a message.
+quickAnswer: Peace Wall Belfast runs along Cupar Way in west Belfast, between the Shankill Road and the Falls Road. It stands on a public street, so you can see it on any day, but some of the gates nearby close in the evening. On weekdays it's calmest from 7am to 9am and from 6pm to 7pm, and busiest from 12pm to 1pm. On weekends, try not to come between 11am and 5pm, when the taxi tours arrive one after another. Give it 30–45 minutes and bring your own marker pen if you want to add a message.
 faq:
   - q: When is the quietest time to visit the Peace Wall?
     a: >-
@@ -99,7 +86,7 @@ faq:
       are on the other side. Everything is within walking distance of Cupar Way.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2026-12-28'
 ---
 ## Concrete below, steel above, mesh on top
 
@@ -109,7 +96,7 @@ Almost every reachable surface is covered. You'll see murals, painted slogans an
 
 ## Why a wall still divides two streets
 
-The first barriers here went up in 1969, after the riots of that August set the start of the Troubles. They were meant to be temporary. Over the following decades the Cupar Way section was extended and raised again and again, which is why it rises in layers of different materials.
+The first barriers here went up in 1969, after the riots of that August marked the start of the Troubles. They were meant to be temporary. Over the following decades the Cupar Way section was extended and raised again and again, which is why it rises in layers of different materials.
 
 To one side is the Shankill, a mostly unionist and loyalist community. To the other is the Falls, a mostly nationalist and republican one. The 1998 Good Friday Agreement ended the large-scale violence, but the walls stayed up. Some residents still say they feel safer with them standing.
 
@@ -138,7 +125,7 @@ Most visitors come on a black taxi political tour. A driver from one community, 
 
 Crowds here follow the tour schedule. On weekdays the wall is quietest from 7am to 9am and from 6pm to 7pm, and busiest from 12pm to 1pm. You'll often have long stretches of it almost to yourself.
 
-Weekends are different. Try not to arrive between 11am and 5pm on Saturday or Sunday. That's when the black taxis pull up in convoys and the groups stack up at the most photographed panels. If a weekend is your only option, go before 11am or in the last couple of hours before 7pm.
+Weekends are different. Try not to arrive between 11am and 5pm on Saturday or Sunday. That's when the black taxis pull up in convoys and the groups stack up at the most photographed panels. If a weekend is your only option, go before 11am or after 5pm.
 
 ## Walking it with respect: this is someone's back fence
 

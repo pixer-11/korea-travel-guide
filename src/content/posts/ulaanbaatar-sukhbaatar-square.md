@@ -44,7 +44,7 @@ faq:
   - q: Where exactly is Sükhbaatar Square?
     a: It is in Sükhbaatar District in central Ulaanbaatar, on the north side of Peace Avenue. The Government Palace is on its north side and the State Opera and Ballet Theatre on its east. Ulaanbaatar has no metro, so walk from central hotels or ask a taxi for "Sükhbaatar talbai."
   - q: Is the square open at night?
-    a: Yes. It is a public square and is listed as open 24 hours every day. Access can be restricted during state ceremonies or major events.
+    a: Yes. It's a public square, so you can walk across it at any hour. Access can be restricted during state ceremonies or major events.
   - q: How long should I spend there?
     a: Allow 30 minutes for the Sükhbaatar and Chinggis Khaan monuments, or about an hour to take in the surrounding buildings. Add a couple of hours if you continue to the National Museum of Mongolia next door.
   - q: Is it the same place as Chinggis Square?
@@ -53,6 +53,7 @@ faq:
     a: The National Museum of Mongolia is just northwest. The Choijin Lama Temple Museum is a short walk south across Peace Avenue, and the State Department Store is a few minutes west. Gandan Monastery is a short taxi ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A city's front room, paved in stone

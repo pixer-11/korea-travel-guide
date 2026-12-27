@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: st-lazarus-quarter-ruins-of-saint-paul-s
-srcHash: '378ab9db6530'
+srcHash: '3da09e2e7de4'
 title: 'Ruinas de San Pablo: guía de viaje del Barrio de San Lázaro'
 description: En lo alto de una amplia escalinata de granito de la Calçada de São Paulo, en el casco antiguo de Macao, se alzan las Ruinas de San Pablo, a pocos minutos a pie del Barrio de San Lázaro. Con una valoración de 4.4★ (26,771 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Las Ruinas de San Pablo (Ruínas de São Paulo) coronan una amplia escalinata de granito en la Calçada de São Paulo. Se encuentran en el casco antiguo de Macao, a pocos minutos a pie del Barrio de San Lázaro. La fachada se levanta en una plaza abierta, y tras ella están la cripta y el museo de arte sacro, cuyo horario oficial es de 9:00 AM a 6:00 PM todos los días. Lo mejor es ir a primera hora de la mañana, antes de que suban los grupos organizados desde la Plaza del Senado.
+quickAnswer: Las Ruinas de San Pablo (Ruínas de São Paulo) coronan una amplia escalinata de granito en la Calçada de São Paulo. Se encuentran en el casco antiguo de Macao, a pocos minutos a pie del Barrio de San Lázaro. La fachada se levanta en una plaza abierta que puede visitar a cualquier hora. La cripta y el museo de arte sacro, situados tras la fachada, abren de 9:00 AM a 6:00 PM, con última entrada a las 5:30 PM, pero los martes cierran a las 2:00 PM. Lo mejor es ir a primera hora de la mañana, antes de que suban los grupos organizados desde la Plaza del Senado.
 faq:
   - q: ¿Cómo se llega a las Ruinas de San Pablo desde la Plaza del Senado?
     a: Hay que subir la cuesta, dejar atrás la Iglesia de Santo Domingo y seguir las indicaciones hacia la Rua de São Paulo, la callejuela de las tiendas de galletas de almendra y cecina de cerdo. Esta calle desemboca al pie de la escalinata. El trayecto a pie dura unos 10 minutos.
   - q: ¿Cuál es el horario de apertura?
-    a: Según el horario oficial, la cripta y el museo de arte sacro abren todos los días de 9:00 AM a 6:00 PM, sin ningún día de cierre semanal. La fachada y la escalinata están en una plaza abierta, de modo que pueden contemplarse desde fuera incluso después del cierre.
+    a: La cripta y el museo de arte sacro abren de 9:00 AM a 6:00 PM, con última entrada a las 5:30 PM. Los martes cierran a las 2:00 PM. La fachada y la escalinata están en una plaza abierta, de modo que puede contemplarlas a cualquier hora.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Conviene madrugar. Quien llega hacia las 9:00 AM, a la hora de apertura, suele adelantarse a los grupos organizados, que suben desde la Plaza del Senado a lo largo de la jornada.
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
@@ -20,7 +20,7 @@ faq:
 
 ## Una iglesia reducida a su fachada
 
-No hay más que un muro, y detrás de él, nada. Sobre 68 escalones de piedra se eleva por niveles una fachada de granito labrado, y a través de sus ventanas vacías no se ve una nave, sino el cielo.
+El muro de la fachada sigue en pie, pero la nave que había detrás ha desaparecido. Sobre 68 escalones de piedra se eleva por niveles una fachada de granito labrado, y a través de sus ventanas vacías no se ve una nave, sino el cielo.
 
 Fue la portada de la Iglesia de la Madre de Dios, que los jesuitas construyeron entre 1602 y 1640. A su lado se levantaba el Colegio de San Pablo, al que a menudo se considera la primera universidad de estilo occidental de Asia Oriental. En enero de 1835, un incendio redujo a cenizas la iglesia y el colegio, y solo resistió la fachada de piedra.
 
@@ -56,9 +56,9 @@ La calle desemboca al pie de la escalinata, con la fachada entera ante los ojos.
 
 ## Horarios de apertura
 
-La fachada se encuentra en una plaza abierta y la escalinata hace las veces de espacio público. La cripta y el museo, en cambio, tienen un horario fijo: de 9:00 AM a 6:00 PM, todos los días de la semana, sin día de cierre.
+La fachada se encuentra en una plaza abierta y la escalinata hace las veces de espacio público. La cripta y el museo, en cambio, tienen un horario fijo: de 9:00 AM a 6:00 PM, con última entrada a las 5:30 PM. Los martes cierran a las 2:00 PM.
 
-Si quiere entrar, llegue con bastante antelación a las 6:00 PM, porque la subida, la cripta y la fortaleza contigua llevan más tiempo del que parece. Una vez cerrado el recinto, todavía puede sentarse en los escalones y contemplar la fachada desde fuera.
+Si quiere entrar, llegue con bastante antelación a las 5:30 PM o, los martes, a las 2:00 PM, porque la subida, la cripta y la fortaleza contigua llevan más tiempo del que parece. Una vez cerrado el recinto, todavía puede sentarse en los escalones y contemplar la fachada desde fuera.
 
 ## Cómo tener la escalinata casi para usted
 

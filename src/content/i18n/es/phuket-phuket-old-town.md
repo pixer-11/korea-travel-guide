@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phuket-phuket-old-town
-srcHash: 'e10549346cb2'
+srcHash: 'dcdc22e89100'
 title: 'Phuket Old Town: Guía de viaje (4,5★)'
 description: 'Phuket Old Town es el barrio de casas comerciales sino-portuguesas de Phuket Town, construido en torno a Thalang Road, en Talat Yai, en el lado este de la isla y alejado de las playas. 4,5★ (3.057 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Phuket Old Town es el barrio de casas comerciales sino-portuguesas de Phuket Town, construido en torno a Thalang Road, en Talat Yai, en el lado este de la isla y alejado de las playas. Las calles son públicas y permanecen abiertas las 24 horas. Conviene recorrerlas temprano por la mañana o al final de la tarde, cuando refresca, y si se quiere coincidir con el mercado callejero de Lard Yai en Thalang Road, hay que planear la visita para el domingo por la noche.
@@ -54,4 +54,4 @@ El domingo por la noche transforma Thalang Road. El mercado callejero de Lard Ya
 
 Se trata de un lugar muy conocido, no de un secreto, y a mediodía pasan por aquí grupos turísticos. Conviene comportarse como en cualquier barrio donde la gente realmente vive: muchas casas comerciales siguen siendo viviendas, así que no hay que asomarse a los portales para hacer fotos. En los umbrales de los templos hay que descalzarse cuando se vea que otros lo hacen. Los pequeños vendedores callejeros aceptan efectivo, y el pago por código QR es habitual. No se espera propina en los puestos de fideos.
 
-Una aclaración sobre la ficha del lugar: el mismo punto en el mapa que lleva este nombre también aparece asociado a la descripción de un hotel. Esta guía trata sobre el barrio en sí; si se va a reservar una habitación, conviene confirmar los datos directamente con el establecimiento.
+Varios alojamientos llevan el nombre del casco antiguo. Esta guía trata sobre el barrio en sí, así que, si va a reservar una habitación, compruebe primero la dirección del establecimiento.

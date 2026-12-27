@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: niagara-falls-old-stone-chimney
-srcHash: '129496ce4a38'
+srcHash: 'fb8b601b3cda'
 title: 'Old Stone Chimney: guía de viaje de las cataratas del Niágara (4.3★)'
 description: 'La Old Stone Chimney se encuentra en Niagara Falls (Nueva York), en la orilla estadounidense del río, así que, si se aloja en Niagara Falls (Canadá), cruce el Rainbow Bridge con el pasaporte u otro documento admitido para entrar en Estados Unidos. 4.3★ (240 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: La Old Stone Chimney se encuentra en Niagara Falls (Nueva York), en la orilla estadounidense del río, así que, si se aloja en Niagara Falls (Canadá), cruce el Rainbow Bridge con el pasaporte u otro documento admitido para entrar en Estados Unidos. Al tratarse de un monumento al aire libre, figura como abierta las 24 horas. Basta con dedicarle entre 15 y 20 minutos. Lo ideal es ir de día para poder leer la placa y completar la visita con el Niagara Falls State Park.
+quickAnswer: La Old Stone Chimney se encuentra en Niagara Falls (Nueva York), en la orilla estadounidense del río, así que, si se aloja en Niagara Falls (Canadá), cruce el Rainbow Bridge con el pasaporte u otro documento admitido para entrar en Estados Unidos. Es un monumento al aire libre que puede ver a cualquier hora. Basta con dedicarle entre 15 y 20 minutos. Lo ideal es ir de día para poder leer la placa y completar la visita con el Niagara Falls State Park.
 faq:
   - q: ¿La Old Stone Chimney está en Canadá o en Estados Unidos?
     a: Está en Estados Unidos, concretamente en Niagara Falls, Nueva York (NY 14303). Desde Niagara Falls (Canadá) hay que cruzar el Rainbow Bridge con el pasaporte y, si su nacionalidad lo exige, con la autorización de entrada a Estados Unidos correspondiente.

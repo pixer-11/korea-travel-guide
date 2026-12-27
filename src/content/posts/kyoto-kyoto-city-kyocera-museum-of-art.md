@@ -68,14 +68,14 @@ faq:
   - q: How do I get there from Kyoto Station?
     a: Take the Karasuma Line to Karasuma Oike, change to the Tozai Line for Higashiyama Station, leave by Exit 1 and walk north for about 8–10 minutes. Some city buses also stop at Okazaki Kōen Bijutsukan/Heian Jingū-mae, right beside the museum.
   - q: Is the museum open on Mondays?
-    a: It is listed as closed on Monday and open Tuesday to Sunday, 10am–6pm. Like many Japanese museums, it may open on a Monday public holiday and close the next day, so check the official calendar.
+    a: It's open Tuesday to Sunday, 10am–6pm, with last entry at 5:30pm. It closes on Mondays unless the Monday is a public holiday, and every year from 28 December to 2 January.
   - q: How long should I spend there?
     a: Allow 1.5–2 hours for one major special exhibition plus the collection rooms. Plan on half a day if you want to see two shows.
   - q: What else is nearby?
     a: The National Museum of Modern Art, Kyoto is directly opposite. Heian Shrine, the Lake Biwa Canal, ROHM Theatre Kyoto, Kyoto City Zoo and Nanzen-ji are all within about a 15-minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-28'
 ---
 
 ## The building under the big torii
@@ -112,13 +112,13 @@ Here's what works best:
 
 - Arrive at the 10am opening on Saturday or Sunday, when the first hour is the calmest part of the weekend.
 - Go on a weekday if you can. Tuesday to Friday follow the same 10am–6pm schedule.
-- Remember Monday. It is currently listed as closed. Japanese museums often open on a Monday public holiday and close the next day instead, so check the official calendar before a long weekend.
+- Remember Monday. The museum is closed unless the Monday is a public holiday.
 
-Hours shift for some exhibitions and around New Year, so confirm on the museum's site for the month you're travelling. Allow 1.5–2 hours for one major exhibition plus the collection rooms. If you're adding a second show, set aside half a day.
+The museum closes from 28 December to 2 January, and hours shift for some exhibitions, so confirm on its site for the month you're travelling. Allow 1.5–2 hours for one major exhibition plus the collection rooms. If you're adding a second show, set aside half a day.
 
 ## Getting to Okazaki
 
-The museum's address is 124 Okazaki Enshōjichō, Sakyo Ward. The Okazaki area has no station of its own, but two easy routes get you there.
+The museum's address is 124 Okazaki Enshōjichō, Sakyo Ward. The Okazaki area has no station of its own, but three easy routes get you there.
 
 - **Subway:** Take the Tozai Line to Higashiyama Station and leave by Exit 1. Walk north along Jingu-michi toward the torii; it takes about 8–10 minutes on flat pavement.
 - **City bus:** Several Kyoto City Bus routes from Kyoto Station and Shijo-Kawaramachi stop at Okazaki Kōen Bijutsukan/Heian Jingū-mae, right beside the museum. Buses on these routes fill up in peak season, so the subway is usually faster.

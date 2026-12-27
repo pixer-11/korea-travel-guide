@@ -1,6 +1,6 @@
 ---
 title: 'Jardin des Doms: Avignon Travel Guide (4.5★)'
-description: Jardin des Doms is the hilltop park directly above the Palais des Papes, open daily 7:30am–10pm, with sweeping views over the Rhône and the Pont Saint-Bénézet. 4.5★ (4,026 reviews). What visitors say, hours, and tips.
+description: Jardin des Doms is the hilltop park directly above the Palais des Papes, open daily from 7:30am, with sweeping views over the Rhône and the Pont Saint-Bénézet. 4.5★ (4,026 reviews). What visitors say, hours, and tips.
 country: France
 region: Avignon
 category: attraction
@@ -22,38 +22,24 @@ gallery:
 place:
   id: ChIJ6RWDM4nrtRIR48np_Z4EC34
   name: Jardin des Doms
-  address: '2 Mnt des Moulins, 84000 Avignon, France'
+  address: 2 Mnt des Moulins, 84000 Avignon, France
   rating: 4.5
   userRatingsTotal: 4026
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9082358154434038243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9082358154434038243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.9528428
   lng: 4.8076504
   phone: +33 4 90 80 80 00
-  openingHours:
-    - 'Monday: 7:30 AM – 10:00 PM'
-    - 'Tuesday: 7:30 AM – 10:00 PM'
-    - 'Wednesday: 7:30 AM – 10:00 PM'
-    - 'Thursday: 7:30 AM – 10:00 PM'
-    - 'Friday: 7:30 AM – 10:00 PM'
-    - 'Saturday: 7:30 AM – 10:00 PM'
-    - 'Sunday: 7:30 AM – 10:00 PM'
   busyness:
     updated: 2026-08-12T00:00:00.000Z
-    weekdayQuiet:
-      - 20
-      - 21
+    weekdayQuiet: []
     weekdayBusy:
       - 13
       - 15
       - 16
-      - 18
     weekendQuiet:
       - 8
       - 9
-      - 20
-      - 21
     weekendBusy:
       - 12
       - 13
@@ -61,27 +47,26 @@ place:
       - 15
       - 16
       - 17
-      - 18
-      - 19
     venueId: ven_34334345345a5f706e383452495274726e344d445752364a496843
+  hoursOmitted: Opens at 7:30am; closes at 6pm, 8pm or 10pm depending on the month (avignon.fr).
 tags:
   - avignon
   - top attraction
-quickAnswer: Jardin des Doms is the hilltop park directly above the Palais des Papes, open daily 7:30am–10pm, with sweeping views over the Rhône and the Pont Saint-Bénézet. Climb up in late afternoon for the best light, and go early morning or after 8pm if you want the paths to yourself. Weekends get busy from noon to 8pm. Budget 45 minutes to an hour, more if you linger by the pond or the café.
+quickAnswer: Jardin des Doms is the hilltop park directly above the Palais des Papes, open daily from 7:30am, with sweeping views over the Rhône and the Pont Saint-Bénézet. It closes at 6pm from October to March and later in the warmer months. Climb up in late afternoon for the best light, and go in the early morning if you want the paths to yourself. Weekends get busy from noon until early evening. Budget 45 minutes to an hour, more if you linger by the pond or the café.
 faq:
   - q: How do I get to Jardin des Doms?
     a: Walk up Montée des Moulins from the Palais des Papes (about 10-15 minutes on foot from Place de l'Horloge), or take the small lift/funicular near the palace if you'd rather skip the climb.
   - q: Is there an entry fee?
-    a: No, the garden is free and open to the public daily from 7:30am to 10pm.
+    a: No, the garden is free. It opens daily at 7:30am and closes at 6pm from October to March, at 8pm in April, May, August and September, and at 10pm in June and July.
   - q: When is the quietest time to visit?
-    a: On weekdays, 8pm to 10pm is calmest. On weekends the park stays relatively quiet from 8am onward, but fills up between noon and 8pm. Try to avoid that window.
+    a: Early morning, on any day. Weekends fill up between noon and the early evening, so try to avoid those hours. In June and July, when the garden stays open until 10pm, the last two hours are calm as well.
   - q: How long should I plan to spend there?
     a: 45 minutes covers the main terraces and pond; give it a full hour if you want to sit down at the café or linger over the view.
   - q: What's nearby?
     a: The Palais des Papes and Pont Saint-Bénézet are both within a short walk downhill, making the garden an easy add-on to either visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -91,7 +76,7 @@ On a clear afternoon you can see the Luberon hills smudged blue in the distance.
 
 ## Getting there
 
-The garden is a short, steep walk from the Palais des Papes, follow Montée des Moulins and let your legs do the complaining. There's also a small funicular/lift near the Papal Palace that carries visitors up the rock for those who'd rather not climb.
+The garden is a short, steep walk from the Palais des Papes. Follow Montée des Moulins and let your legs do the complaining. There's also a small funicular/lift near the Papal Palace that carries visitors up the rock for those who'd rather not climb.
 
 Either way, you arrive at the top within ten to fifteen minutes of the old town's main square, Place de l'Horloge. No car is needed; central Avignon is compact and walkable.
 
@@ -109,16 +94,16 @@ Give yourself 45 minutes for a quick loop, or a full hour if you want to sit by 
 
 ## When to go
 
-The garden opens at 7:30am and stays open until 10pm every day, which makes early morning and evening the two best windows. Weekends are busier throughout the day, with the stretch from noon to 8pm drawing the heaviest crowds, especially in summer.
+The garden opens at 7:30am all year. It closes at 6pm from October to March, at 8pm in April, May, August and September, and at 10pm in June and July. Part of it is closed for works until June 2027, so you may find some paths shut. Weekends are busier throughout the day, and noon to early evening draws the heaviest crowds, especially in summer.
 
-On weekdays, the quietest hours are 8pm to 10pm, when the day-trip crowds have cleared out and the light over the river turns gold. Late spring and early autumn bring comfortable temperatures without July's heat haze, which can dull the long-distance views.
+In June and July, the quietest weekday hours are 8pm to 10pm, when the day-trip crowds have cleared out and the light over the river turns gold. Late spring and early autumn bring comfortable temperatures without July's heat haze, which can dull the long-distance views.
 
 ## How to visit like a local
 
-Avignon's Jardin des Doms is well-known and gets busy, so timing your visit matters more than finding a secret entrance. Aim for early morning, right after 7:30am opening, or drift up after dinner before the 10pm close. Both windows are noticeably calmer.
+Avignon's Jardin des Doms is well-known and gets busy, so timing your visit matters more than finding a secret entrance. Aim for early morning, right after the 7:30am opening. In June and July you can also drift up after dinner, before the 10pm close.
 
-There's no admission fee to worry about, so you simply walk in. The café inside operates like any French park café, order at the counter.
+There's no admission fee to worry about, so you simply walk in. The café inside operates like any French park café. Order at the counter.
 
 The mistake most visitors make is treating this as a quick photo stop tacked onto the Palais des Papes. Locals treat it as a proper stroll: they walk the full loop, sit by the pond a while, and catch the view from more than one terrace, since the angle on the Rhône changes as you move around the rock.
 
-Wear shoes suited to gravel paths and a bit of a climb, and carry water in summer, shade is decent but the sun can still surprise you on the open terraces. If you're combining it with the Palais des Papes below, do the garden first while you have energy for the climb, then descend and end at the palace.
+Wear shoes suited to gravel paths and a bit of a climb, and carry water in summer. Shade is decent but the sun can still surprise you on the open terraces. If you're combining it with the Palais des Papes below, do the garden first while you have energy for the climb, then descend and end at the palace.

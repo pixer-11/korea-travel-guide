@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hamburg-old-elbe-tunnel
-srcHash: 'e5c420b23cfc'
+srcHash: 'd97007703bf4'
 title: 'Antiguo Túnel del Elba: guía de viaje de Hamburgo (4.7★)'
-description: Bajo el Elba, el Antiguo Túnel del Elba (St. Pauli Elbtunnel) une St. Pauli-Landungsbrücken, en Hamburgo, con Steinwerder, en la orilla sur, y figura como abierto las 24 horas. Con 4.7★ (39,896 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: Bajo el Elba, el Antiguo Túnel del Elba (St. Pauli Elbtunnel) une St. Pauli-Landungsbrücken, en Hamburgo, con Steinwerder, en la orilla sur, y figura como abierto las 24 horas. Entre semana hay poca gente de 7 a. m. a 11 p. m. El fin de semana conviene ir entre las 7 a. m. y las 8 a. m., ya que la afluencia aumenta de 10 a. m. a 11 p. m. Calcule alrededor de una hora para hacer el trayecto de ida y vuelta y contemplar el perfil de la ciudad desde la otra orilla.
+description: Bajo el Elba, el Antiguo Túnel del Elba (St. Pauli Elbtunnel) une St. Pauli-Landungsbrücken, en Hamburgo, con Steinwerder, en la orilla sur, y está abierto las 24 horas. Con 4.7★ (39,896 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
+quickAnswer: Bajo el Elba, el Antiguo Túnel del Elba (St. Pauli Elbtunnel) une St. Pauli-Landungsbrücken, en Hamburgo, con Steinwerder, en la orilla sur, y está abierto las 24 horas. Entre semana hay poca gente de 7 a. m. a 11 p. m. El fin de semana conviene ir entre las 7 a. m. y las 8 a. m., ya que la afluencia aumenta de 10 a. m. a 11 p. m. Calcule alrededor de una hora para hacer el trayecto de ida y vuelta y contemplar el perfil de la ciudad desde la otra orilla.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Antiguo Túnel del Elba?
     a: Entre semana hay calma de 7 a. m. a 11 p. m. Los fines de semana, la franja tranquila se reduce a la que va de 7 a. m. a 8 a. m. Evite el fin de semana entre las 10 a. m. y las 11 p. m., que es cuando más gente hay.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto se tarda en recorrerlo a pie?
     a: Cada galería mide algo más de 400 metros, de modo que se tardan unos 10 minutos en cada sentido. Si quiere fijarse en los azulejos y disfrutar de la vista de la ciudad desde Steinwerder, reserve aproximadamente una hora.
   - q: ¿Está abierto de noche?
-    a: Está abierto día y noche, todos los días. Las obras de renovación obligan a veces a cerrar una de las galerías o algún ascensor, así que conviene informarse antes de ir a última hora.
+    a: Está abierto día y noche todos los días, salvo en Nochevieja, cuando cierra de 9 p. m. a 4 a. m. Las obras de renovación obligan a veces a cerrar una de las galerías o algún ascensor, así que conviene informarse antes de ir a última hora.
   - q: ¿Con qué otras visitas se puede combinar?
     a: Un ferry portuario de HADAG desde los muelles de Landungsbrücken permite hacer un circuito redondo junto con el túnel. En la orilla norte, a poca distancia a pie, se encuentran la iglesia de San Miguel (St. Michaelis), el buque museo Rickmer Rickmers y la Elbphilharmonie.
 ---
@@ -45,7 +45,7 @@ De izquierda a derecha se distinguen los pabellones del muelle de Landungsbrück
 
 ## Cuándo cruzar
 
-El túnel está abierto todos los días a cualquier hora. Esa flexibilidad resulta útil, porque es durante el fin de semana cuando se llena de gente.
+El túnel está abierto todos los días a cualquier hora. La única excepción es Nochevieja, cuando cierra de 9 p. m. a 4 a. m. Esa flexibilidad resulta útil, porque es durante el fin de semana cuando se llena de gente.
 
 Entre semana se mantiene tranquilo durante una franja muy amplia, de 7 a. m. a 11 p. m. Los sábados y domingos, en cambio, la calma se limita al intervalo de 7 a. m. a 8 a. m. Procure no llegar en fin de semana entre las 10 a. m. y las 11 p. m., ya que a esas horas los grupos organizados y los excursionistas abarrotan los ascensores y las galerías se convierten en una lenta procesión.
 

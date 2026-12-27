@@ -40,18 +40,19 @@ tags:
   - "trendy cafe"
 quickAnswer: "The Chambers is an easygoing brunch café with a terrace at 21 Spence St in Cairns City, a short walk inland from the Reef Fleet Terminal. It opens 7am to 2pm every day, so treat it as a breakfast or early-lunch stop, and go early if you're catching a reef boat."
 faq:
-  - q: "What are The Chambers' opening hours?"
-    a: "It opens 7am to 2pm every day, Monday to Sunday. There is no evening opening listed, so plan for breakfast, brunch or an early lunch."
-  - q: "Can I eat at The Chambers before a Great Barrier Reef trip?"
-    a: "Yes. It opens at 7am and sits on Spence Street, a few minutes' walk from the Reef Fleet Terminal where most reef boats depart. Check your operator's check-in time first so you leave enough time to eat."
-  - q: "Is The Chambers' cocktail bar open at night?"
-    a: "The listed hours are 7am to 2pm daily, so don't plan an evening visit. If you want a cocktail, go in the late morning and ask what the bar is serving that day."
-  - q: "How do I get to The Chambers in Cairns?"
-    a: "It's at 21 Spence St, Cairns City. Walk up Spence Street from the Reef Fleet Terminal, or down it from Cairns Central and the railway station. The Esplanade Lagoon is a short walk north."
-  - q: "Do I need to tip at The Chambers?"
-    a: "No. Tipping isn't expected in Australia. Card and contactless payments are standard, and any card or weekend surcharge is usually shown on the menu or at the register."
+  - q: What are The Chambers' opening hours?
+    a: It opens 7am to 2pm every day, Monday to Sunday. It doesn't open in the evening, so plan for breakfast, brunch or an early lunch.
+  - q: Can I eat at The Chambers before a Great Barrier Reef trip?
+    a: Yes. It opens at 7am and sits on Spence Street, a few minutes' walk from the Reef Fleet Terminal where most reef boats depart. Check your operator's check-in time first so you leave enough time to eat.
+  - q: Is The Chambers' cocktail bar open at night?
+    a: It's open 7am to 2pm daily, so don't plan an evening visit. If you want a cocktail, go in the late morning and ask what the bar is serving that day.
+  - q: How do I get to The Chambers in Cairns?
+    a: It's at 21 Spence St, Cairns City. Walk up Spence Street from the Reef Fleet Terminal, or down it from Cairns Central and the railway station. The Esplanade Lagoon is a short walk north.
+  - q: Do I need to tip at The Chambers?
+    a: No. Tipping isn't expected in Australia. Card and contactless payments are standard, and any card or weekend surcharge is usually shown on the menu or at the register.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A terrace on Spence Street
@@ -86,7 +87,7 @@ Coffee in Australia comes in its own vocabulary, and Cairns uses it too:
 
 ## The cocktail bar question
 
-The Chambers has a cocktail bar as well as a café. Visitors often assume that means a night out. The listed hours are 7am to 2pm, seven days a week, with no evening opening.
+The Chambers has a cocktail bar as well as a café. Visitors often assume that means a night out. It's open from 7am to 2pm, seven days a week, and not in the evening.
 
 So don't turn up at dusk expecting the bar to be open. If a brunch cocktail is what you're after, the late-morning part of that window is the realistic time. Ask the staff what's on the bar list that day. Don't plan around a drink you've only seen mentioned online.
 
@@ -109,7 +110,7 @@ The Chambers is in Cairns City, the compact grid of streets behind the Esplanade
 - **From Cairns Central shopping centre and the railway station:** head down Spence Street towards the sea. The Kuranda Scenic Railway arrives at this station.
 - **From the Esplanade and Lagoon:** go south along Abbott Street or Lake Street, then turn onto Spence.
 
-Cairns is hot and humid for much of the year, and the wet season runs roughly December to March. On those months the short walk counts, and a terrace table in the morning is more comfortable than one at midday.
+Cairns is hot and humid for much of the year, and the wet season runs roughly December to March. In those months the short walk counts, and a terrace table in the morning is more comfortable than one at midday.
 
 ## On foot to the gallery and lagoon
 
@@ -121,4 +122,4 @@ The kitchen shuts at 2pm, which leaves the whole afternoon free. These are all w
 - **Marlin Marina boardwalk:** next to the Reef Fleet Terminal, good for watching the reef boats come back in the late afternoon.
 - **Cairns Night Markets:** on the Esplanade, open in the evening for when you're hungry again.
 
-A good Cairns City day starts at The Chambers at opening. Spend the late morning at the gallery, then take the lagoon when the heat peaks.
+A good Cairns City day starts at The Chambers at opening. Spend the late morning at the gallery, then head to the lagoon when the heat peaks.

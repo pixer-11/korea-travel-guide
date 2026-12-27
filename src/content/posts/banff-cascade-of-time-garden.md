@@ -25,32 +25,24 @@ gallery:
 place:
   id: ChIJHX8xRUfKcFMRfyvAhgminoI
   name: Cascade of Time Garden
-  address: 'Cave Ave, Banff, AB T1L 1K2, Canada'
+  address: Cave Ave, Banff, AB T1L 1K2, Canada
   rating: 4.7
   userRatingsTotal: 3981
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9412138433050061695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9412138433050061695&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.171378999999995
   lng: -115.5717516
   phone: +1 403-762-1550
-  openingHours:
-    - 'Monday: 8:00 AM – 11:00 PM'
-    - 'Tuesday: 8:00 AM – 11:00 PM'
-    - 'Wednesday: 8:00 AM – 11:00 PM'
-    - 'Thursday: 8:00 AM – 11:00 PM'
-    - 'Friday: 8:00 AM – 11:00 PM'
-    - 'Saturday: 8:00 AM – 11:00 PM'
-    - 'Sunday: 8:00 AM – 11:00 PM'
+  hoursOmitted: Open all year; the daily hours are not confirmed by the operator.
 tags:
   - banff
   - park
-quickAnswer: Cascade of Time Garden sits at the south end of Banff Avenue in Banff, just across the Bow River Bridge behind the stone Park Administration Building, about a 10-minute walk from downtown. It is open 8am–11pm, but hours can shift with the season, so check before a late visit. Give it 30–60 minutes, ideally in summer when the terraces are in bloom.
+quickAnswer: Cascade of Time Garden sits at the south end of Banff Avenue in Banff, just across the Bow River Bridge behind the stone Park Administration Building, about a 10-minute walk from downtown. It's open all year. Give it 30–60 minutes, ideally in summer when the terraces are in bloom.
 faq:
   - q: Where exactly is Cascade of Time Garden in Banff?
     a: It's on Cave Avenue at the south end of Banff Avenue, just across the Bow River Bridge. It surrounds the stone Banff Park Administration Building, about a 10–15 minute walk from downtown.
   - q: What are the opening hours?
-    a: It's listed as open 8am–11pm daily. Garden hours can change with the season, so check the Parks Canada site before planning a very early or late visit.
+    a: The garden is open all year. Its daily hours can change with the season, so check the Parks Canada site before planning a very early or late visit.
   - q: How long should I spend there?
     a: Most visitors spend 30–60 minutes walking the terraces and sitting by the water. Leave more time if you're adding Cave and Basin or the Bow River trail nearby.
   - q: When is the best time of year to visit?
@@ -59,7 +51,7 @@ faq:
     a: Parking near downtown Banff is limited in summer, and the rules change, so check the Town of Banff website or the signs at each lot. Walking from Banff Avenue or taking Roam Transit is usually easier. You need a Parks Canada pass to stop anywhere in the park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-23'
+updatedDate: '2026-12-28'
 ---
 ## Banff Avenue's other end
 
@@ -95,7 +87,7 @@ The beds are tended and the slopes are steep. Keep to the paths, and don't climb
 Some timing tips, based on how the town works:
 
 - **Early morning:** arriving early, before most day-trippers from Calgary have arrived, is the best time for clean photos of the terraces. Check the Parks Canada site for current opening hours.
-- **Evening:** the current late closing makes it an easy after-dinner stroll from Banff Avenue restaurants. Hours can change through the year, so check the Parks Canada site for this month's times.
+- **Evening:** in summer, when it stays light late, it makes an easy after-dinner stroll from the Banff Avenue restaurants. Hours can change through the year, so check the Parks Canada site for this month's times.
 - **Benches:** they're shared. Sit a while, then let the next people have a turn.
 
 ## When the terraces look their best

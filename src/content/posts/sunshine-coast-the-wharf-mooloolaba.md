@@ -48,14 +48,14 @@ faq:
   - q: Is there parking at The Wharf Mooloolaba?
     a: Yes, the precinct has its own car parking off Parkyn Parade. Time limits and any charges are posted on the signs at the entrance, so check them when you arrive.
   - q: What are the opening hours?
-    a: The precinct is listed as open 6:30am–11pm daily. Each restaurant, café and SEA LIFE Sunshine Coast keeps its own hours, so check the venue you plan to visit.
+    a: The precinct is usually open 6:30am–11pm daily. Each restaurant, café and SEA LIFE Sunshine Coast keeps its own hours, so check the venue you plan to visit.
   - q: How long should I spend there?
     a: Allow about an hour for a meal and a marina walk. Allow 2–4 hours if you add SEA LIFE Sunshine Coast, which takes about two hours on its own.
   - q: When is the best time for whale watching from Mooloolaba?
     a: Humpback whales pass the Sunshine Coast roughly from June to November. Cruises leave from the Mooloolaba harbour area, and booking ahead is wise in peak months.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Boardwalk, river, masts
@@ -87,7 +87,7 @@ From the Mooloolaba Esplanade and the main surf beach, it's an easy flat walk of
 
 ## Reading the day at The Wharf
 
-The precinct's listed hours run 6:30am to 11pm daily, but that's the outer limit. Individual cafés, restaurants and SEA LIFE each set their own times. Check the venue you want, not just the precinct.
+The precinct usually runs from 6:30am to 11pm daily, but that's the outer limit. Individual cafés, restaurants and SEA LIFE each set their own times. Check the venue you want, not just the precinct.
 
 Early morning suits a coffee and a slow walk past the boats. Fishing and charter boats often head out around then too. Midday brings families heading to the aquarium, especially in Queensland school holidays.
 
@@ -114,4 +114,4 @@ The Wharf works best as one stop on a loop rather than a day on its own. These a
 - **Point Cartwright**: the headland and lighthouse across the river, with lookouts toward the coast.
 - **Alexandra Headland**: the next beach north, linked by the coastal path.
 
-A sensible order is a morning swim at Mooloolaba Beach, the aquarium over the middle of the day, then a walk back to The Wharf for an early dinner on the water.
+A sensible order is a morning swim at Mooloolaba Beach, the aquarium over the middle of the day, then a walk along the marina before an early dinner on the water.

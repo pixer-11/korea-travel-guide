@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: avignon-jardin-des-doms
-srcHash: 'cf40736bd7e9'
+srcHash: 'ef9f102c563d'
 title: 'Jardin des Doms: guía de viaje de Aviñón (4,5★)'
-description: 'El Jardin des Doms es el parque situado en lo alto de la colina que domina el Palacio de los Papas, abierto todos los días de 7:30 a 22:00, con vistas panorámicas al Ródano y al puente Saint-Bénézet. 4,5★ (4.026 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardin des Doms es el parque situado en lo alto de la colina que domina el Palacio de los Papas, abierto todos los días de 7:30 a 22:00, con vistas panorámicas al Ródano y al puente Saint-Bénézet. Conviene subir a última hora de la tarde para disfrutar de la mejor luz, y acudir a primera hora de la mañana o después de las 20:00 si se busca tener los caminos para uno mismo, ya que los fines de semana el parque se llena entre el mediodía y las 20:00. Calcule entre 45 minutos y una hora, más si se entretiene junto al estanque o en la cafetería.
+description: 'El Jardin des Doms es el parque situado en lo alto de la colina que domina el Palacio de los Papas, abierto todos los días a partir de las 7:30, con vistas panorámicas al Ródano y al puente Saint-Bénézet. 4,5★ (4.026 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardin des Doms es el parque situado en lo alto de la colina que domina el Palacio de los Papas, abierto todos los días a partir de las 7:30, con vistas panorámicas al Ródano y al puente Saint-Bénézet. Cierra a las 18:00 de octubre a marzo y más tarde en los meses cálidos. Conviene subir a última hora de la tarde para disfrutar de la mejor luz y acudir a primera hora de la mañana si se busca tener los caminos para uno mismo. Los fines de semana el parque se llena entre el mediodía y el inicio del atardecer. Calcule entre 45 minutos y una hora, más si se entretiene junto al estanque o en la cafetería.
 faq:
   - q: ¿Cómo se llega al Jardin des Doms?
     a: Se sube a pie por la Montée des Moulins desde el Palacio de los Papas (unos 10-15 minutos caminando desde la Place de l'Horloge), o bien se toma el pequeño ascensor/funicular cercano al palacio si se prefiere evitar la subida.
   - q: ¿Hay que pagar entrada?
-    a: No, el jardín es gratuito y está abierto al público todos los días de 7:30 a 22:00.
+    a: No, el jardín es gratuito. Abre todos los días a las 7:30 y cierra a las 18:00 de octubre a marzo, a las 20:00 en abril, mayo, agosto y septiembre, y a las 22:00 en junio y julio.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, el tramo más tranquilo va de las 20:00 a las 22:00. Los fines de semana el parque se mantiene relativamente tranquilo desde las 8:00, pero se llena entre el mediodía y las 20:00; conviene evitar esa franja.
+    a: A primera hora de la mañana, cualquier día de la semana. Los fines de semana se llena entre el mediodía y el inicio del atardecer, así que procure evitar esas horas. En junio y julio, cuando el jardín permanece abierto hasta las 22:00, las dos últimas horas también son tranquilas.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Con 45 minutos se recorren las terrazas principales y el estanque; conviene reservar una hora completa si se quiere sentar en la cafetería o disfrutar con calma de las vistas.
   - q: ¿Qué hay cerca?
@@ -44,13 +44,13 @@ Para una vuelta rápida basta con 45 minutos; para sentarse junto al estanque y 
 
 ## Cuándo ir
 
-El jardín abre a las 7:30 y permanece abierto hasta las 22:00 todos los días, lo que convierte a la mañana temprano y al atardecer en las dos mejores franjas horarias. Los fines de semana hay más afluencia durante todo el día, y el tramo entre el mediodía y las 20:00 concentra la mayor afluencia, sobre todo en verano.
+El jardín abre a las 7:30 todo el año. Cierra a las 18:00 de octubre a marzo, a las 20:00 en abril, mayo, agosto y septiembre, y a las 22:00 en junio y julio. Una parte permanece cerrada por obras hasta junio de 2027, por lo que puede encontrar algunos caminos cortados. Los fines de semana hay más gente durante todo el día, y la mayor afluencia se concentra entre el mediodía y las primeras horas del atardecer, sobre todo en verano.
 
-Entre semana, las horas más tranquilas son de 20:00 a 22:00, cuando ya se ha ido el grueso de las excursiones de un día y la luz sobre el río se vuelve dorada. Finales de primavera y principios de otoño ofrecen temperaturas agradables, sin la calima de julio que puede deslucir las vistas de largo alcance.
+En junio y julio, las horas más tranquilas entre semana son de 20:00 a 22:00, cuando ya se ha ido el grueso de las excursiones de un día y la luz sobre el río se vuelve dorada. Finales de primavera y principios de otoño ofrecen temperaturas agradables, sin la calima de julio que puede deslucir las vistas de largo alcance.
 
 ## Cómo visitarlo como un local
 
-El Jardin des Doms de Aviñón es un lugar muy conocido y concurrido, así que aquí importa más elegir bien el momento que buscar una entrada secreta. Lo ideal es acudir a primera hora, justo tras la apertura de las 7:30, o acercarse después de cenar, antes del cierre a las 22:00: ambas franjas son notablemente más tranquilas.
+El Jardin des Doms de Aviñón es un lugar muy conocido y concurrido, así que aquí importa más elegir bien el momento que buscar una entrada secreta. Lo ideal es acudir a primera hora de la mañana, justo tras la apertura de las 7:30. En junio y julio también puede subir después de cenar, antes del cierre a las 22:00.
 
 No hay entrada que pagar, así que basta con entrar directamente. La cafetería del interior funciona como cualquier cafetería de parque francés: se pide en el mostrador.
 

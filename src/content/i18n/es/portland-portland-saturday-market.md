@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: portland-portland-saturday-market
-srcHash: '23d89c1cae3c'
+srcHash: 'de8e3158258e'
 title: 'Portland Saturday Market: guía de viaje de Portland (4,5★)'
 description: 'El Portland Saturday Market se instala en el 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park, junto al extremo oeste del puente Burnside, en el barrio de Old Town de Portland, con puestos de artesanía y regalos, food carts y espectáculos en vivo. 4,5★ (4.936 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Portland Saturday Market se instala en el 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park, junto al extremo oeste del puente Burnside, en el barrio de Old Town de Portland, con puestos de artesanía y regalos, food carts y espectáculos en vivo. El horario vigente es solo los sábados, de 10:00 a 17:00, así que conviene revisar el sitio oficial antes de planear una visita en domingo. Lo mejor es tomar el MAX hasta la estación Old Town/Chinatown u Oak St/SW 1st Ave, reservar entre dos y tres horas para el recorrido y llegar cerca de las 10:00 si se quiere curiosear con tranquilidad.
+quickAnswer: El Portland Saturday Market se instala en el 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park, junto al extremo oeste del puente Burnside, en el barrio de Old Town de Portland, con puestos de artesanía y regalos, food carts y espectáculos en vivo. Funciona solo los sábados, de 10:00 a 17:00, desde marzo hasta Navidad, así que no hay mercado los domingos ni en enero y febrero. Lo mejor es tomar el MAX hasta la estación Old Town/Chinatown u Oak St/SW 1st Ave, reservar entre dos y tres horas para el recorrido y llegar cerca de las 10:00 si se quiere curiosear con tranquilidad.
 faq:
   - q: ¿Qué días abre el Portland Saturday Market?
-    a: El horario vigente es únicamente los sábados, de 10:00 a 17:00, y el resto de los días figura como cerrado. Durante años también funcionó los domingos, y todavía algunas fuentes lo indican así, por lo que conviene revisar el sitio oficial antes de planear una visita en domingo. Además, se trata de un mercado de temporada, así que también hay que confirmar las fechas en invierno.
+    a: Solo los sábados, de 10:00 a 17:00. Antes también abría los domingos y algunos sitios web aún lo indican así. La temporada va de marzo al último sábado antes de Navidad, por lo que en enero y febrero no hay mercado.
   - q: ¿Cómo se llega al Portland Saturday Market?
     a: Conviene tomar la línea azul o roja del MAX hasta Old Town/Chinatown u Oak St/SW 1st Ave. Ambas estaciones quedan a unos cinco minutos a pie del 2 SW Naito Pkwy, dentro de Tom McCall Waterfront Park. Skidmore Fountain, la antigua parada junto al mercado, cerró definitivamente en agosto de 2025. El mercado se encuentra en el extremo oeste del puente Burnside. También se puede llegar en auto, aunque los estacionamientos junto a la costanera se llenan rápido los sábados.
   - q: ¿Cuánto tiempo conviene dedicarle al mercado?
@@ -63,9 +63,9 @@ Si se viene desde el lado este de la ciudad, cruzar a pie el puente Burnside dej
 
 ## Sábado significa sábado
 
-Conviene no dejarse engañar por información desactualizada. El nombre del mercado siempre incluyó la palabra "sábado", pero durante años también abrió los domingos, y todavía muchas fuentes lo indican así. El horario es únicamente los sábados, de 10:00 a 17:00, y el resto de los días figura como cerrado.
+Conviene no dejarse engañar por información desactualizada. El nombre del mercado siempre incluyó la palabra "sábado", pero durante años también abrió los domingos, y todavía muchos sitios web lo indican así. Ahora abre únicamente los sábados, de 10:00 a 17:00.
 
-Antes de reservar un domingo para la visita, conviene confirmar en el sitio oficial del mercado. Además, es un mercado de temporada que tradicionalmente funciona desde la primavera hasta las fiestas de fin de año, cerrando durante el invierno, así que quien visite en enero o febrero debería verificar las fechas.
+Además, es un mercado de temporada. Funciona desde marzo hasta el último sábado antes de Navidad y después cierra durante el invierno, así que en enero y febrero no hay nada que ver aquí. Consulte las fechas de inicio y fin de la temporada en el sitio oficial del mercado.
 
 El clima de Portland también entra en juego. El mercado funciona bajo carpas, y una llovizna ligera no lo vacía. Conviene llevar una capucha o un paraguas compacto en lugar de cancelar la visita.
 
