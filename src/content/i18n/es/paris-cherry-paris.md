@@ -1,74 +1,39 @@
 ---
 lang: es
 slug: paris-cherry-paris
-srcHash: '93e9d940b2f1'
+srcHash: '3e928f3c62e7'
 title: 'Cherry: guía de viaje de París'
-description: Cherry Paris es la trattoria ítaloamericana que hoy en día figura entre las reservas más difíciles de conseguir en la ciudad, conocida por sus banquetas rojas brillantes, sus luces de neón retro y una energía de trattoria neoyorquina poco habitual en el mapa gastronómico parisino.
-quickAnswer: Cherry Paris es la trattoria ítaloamericana que hoy en día figura entre las reservas más difíciles de conseguir en la ciudad, conocida por sus banquetas rojas brillantes, sus luces de neón retro y una energía de trattoria neoyorquina poco habitual en el mapa gastronómico parisino. Vale la pena ir por la pasta fresca, la burrata y los cócteles al estilo neoyorquino, y conviene reservar con antelación porque el local está muy de moda en este momento. Antes de ir, confirma directamente el horario actual y la política de reservas, ya que ambos pueden cambiar a medida que aumenta la demanda.
+description: Cherry sirve cocina italoamericana y cócteles en París. El primer turno tiene ambiente de jazz, el segundo es más animado y en la barra no hace falta reservar.
+quickAnswer: Cherry es un restaurante italoamericano con bar de cócteles en el 1 de Rue du Sabot, en el distrito 6 de París. El primer turno tiene ambiente de jazz y el segundo es más animado. La casa exige vestir con elegancia. Puede reservar la cena en la web del restaurante o pasar sin reserva a tomar una copa en la barra, donde hay pocos asientos.
 faq:
-  - q: ¿Hace falta reservar en Cherry Paris?
-    a: Sí, conviene reservar con antelación. Se le describe como uno de los locales de moda que están revolucionando la escena parisina en este momento, lo que suele traducirse en pocas plazas disponibles sin reserva, sobre todo por las noches.
-  - q: ¿Por qué platos destaca Cherry Paris en su carta?
-    a: La pasta fresca y la cremosa burrata son los platos estrella, acompañados de una carta de cócteles al estilo neoyorquino en lugar de la típica carta de vinos italianos.
-  - q: ¿Cómo es el ambiente en Cherry Paris?
-    a: 'Está decorado al estilo de una trattoria neoyorquina: banquetas rojas brillantes, iluminación de neón retro y una energía ítaloamericana muy distinta a la de un bistró francés clásico o una trattoria de estilo romano.'
-  - q: ¿Cuál es el horario de Cherry Paris?
-    a: El restaurante acaba de abrir y es posible que aún esté ajustando sus horarios. Conviene consultar la página oficial del restaurante o llamar antes de planear la visita.
-  - q: ¿Es Cherry Paris un buen lugar para ir en grupo o en una cita?
-    a: Funciona bien en ambos casos, aunque sus entrantes para compartir, como la burrata, y su barra centrada en la coctelería lo hacen más apto para un grupo o una noche animada en pareja que para una cena íntima y tranquila.
+  - q: ¿Dónde está Cherry en París?
+    a: En el 1 de Rue du Sabot, en el distrito 6.
+  - q: ¿Qué turno me conviene elegir?
+    a: El primero tiene ambiente de jazz. Si prefiere un comedor más animado, elija el segundo.
+  - q: ¿Puedo ir sin reserva solo a tomar un cóctel?
+    a: Sí. Para tomar una copa en la barra no hace falta reservar, aunque hay pocos asientos.
+  - q: ¿Hay código de vestimenta?
+    a: Sí. La casa exige vestir con estilo y elegancia.
+  - q: ¿Qué platos recomienda la casa?
+    a: La casa recomienda la pasta con salsa de vodka, la pasta cacio e pepe y la ensalada César al estilo de Nueva York. También prepara sus propias albóndigas.
 ---
 
-## Qué es Cherry en realidad
+Cherry Paris es el restaurante italoamericano y bar de cócteles de Indie Group en Saint-Germain-des-Prés. La diseñadora Sarita Posada incorporó bancos corridos al comedor y combinó madera oscura, terciopelo e iluminación tenue.
 
-Cherry Paris no es una trattoria romana clásica trasplantada a Francia. Es un local ítaloamericano, más cercano en espíritu a un supper club neoyorquino que a una osteria de barrio en Roma o Nápoles.
+## Elegir turno en Rue du Sabot
 
-Antes incluso de que llegue la comida, es la estética la que habla: banquetas rojas brillantes, letreros de neón con un resplandor retro y una iluminación tenue que favorece a todo el mundo. Da la sensación de un decorado pensado para una noche de fiesta más que para una cena tranquila, y esa es precisamente la idea.
+Cherry abrió en otoño de 2025 en el 1 de Rue du Sabot, en el distrito 6 de París. En enero de 2026, Paris Capitale cifró la capacidad del comedor en 70 comensales.
 
-Esa identidad ítaloamericana condiciona cómo conviene abordar tanto la carta como el ambiente. Hay que pensar en la contundencia de la salsa roja y el pulido de un bar de cócteles, no en la contención delicada de un menú degustación.
+El enlace de reservas para cenar de la web de Cherry lleva a SevenRooms. Según el restaurante, el primer turno tiene un ambiente de jazz y el segundo es más animado. Si prefiere un comedor con más ambiente, elija el segundo turno. La casa exige vestir con elegancia en ambos turnos.
 
-## La pasta y la burrata
+## Pasta al vodka y ensalada César al estilo de Nueva York
 
-La reputación de la cocina se sostiene sobre dos platos que aparecen siempre que se menciona el restaurante: la pasta fresca y la cremosa burrata. No es un local que persiga la novedad por sí misma, sino uno que apuesta por la comida reconfortante hecha con un cuidado evidente.
+El chef Oscar Aviles Santana dirige la cocina. Entre los platos italoamericanos que recomienda Cherry hay dos de pasta, uno con salsa de vodka y otro cacio e pepe, con queso y pimienta.
 
-La burrata suele llegar como entrante pensado para compartir, el tipo de plato que centra la mesa mientras todos repasan el resto de la carta. Aquí la pasta es la protagonista, no un plato de relleno antes de la proteína.
+El restaurante también destaca su ensalada César al estilo de Nueva York. Indie Group recomienda además las albóndigas caseras. En la carta publicada por el restaurante figura también la mozzarella de búfala.
 
-Conviene tomar la descripción de la carta como orientación. Antes de reservar, es recomendable consultar la oferta y los precios actuales de Cherry, ya que una apertura reciente y tan de moda como esta suele ajustar su carta durante el primer año.
+## Una copa sin reservar para cenar
 
-## Cócteles al estilo neoyorquino en la barra
+Para tomar una copa en la barra no necesita reservar ni la cena ni un sitio en el bar. Como hay pocos asientos, el restaurante aconseja llamar antes si quiere sentarse a tomar algo.
 
-La pasta por sí sola no basta para explicar la comparación con una trattoria neoyorquina. El resto del trabajo lo hace la carta de bebidas, construida en torno a cócteles al estilo de Nueva York y no a una lista de aperitivos estrictamente italiana.
-
-Esa combinación, una cocina ítaloamericana junto a una barra de cócteles construida sobre la coctelería estadounidense, resulta lo bastante inusual en París como para ser, por sí sola, parte del atractivo. Si eres de los que planean la noche tanto en torno a la barra como a la mesa, Cherry está pensado para ti.
-
-## Leer el ambiente: banquetas, neón y por qué queda tan bien en foto
-
-Los restaurantes que se ponen de moda rápidamente suelen tener una estética pensada tanto para la cámara del móvil como para el plato. Cherry encaja en ese patrón sin disimulo.
-
-Las banquetas rojas y la iluminación de neón no son elementos decorativos casuales: son la firma visual que circula en internet y atrae a quienes lo visitan por primera vez. Si ya has visto una foto del local antes de leer esta guía, probablemente sea por eso.
-
-Conviene ir con la idea de que se trata de un espacio diseñado para llamar la atención, así no habrá sorpresas ni decepciones ante el público que, a tu alrededor, hace exactamente lo mismo.
-
-## Reservar mesa antes de que se agote
-
-Se describe a Cherry como uno de los locales que están revolucionando la escena gastronómica parisina en este momento, una manera habitual, en el sector, de decir una sola cosa: las reservas vuelan.
-
-Algunos puntos prácticos a tener en cuenta:
-
-- Trátalo como un restaurante que exige reserva previa, no como una opción para presentarse sin avisar, especialmente en los turnos de noche.
-- Llama directamente o utiliza el canal oficial de reservas del restaurante en lugar de fiarte de plataformas externas, que pueden no reflejar la disponibilidad real.
-- Confirma los días de apertura y los horarios de servicio antes de ir, ya que los restaurantes recién abiertos suelen ajustarlos durante los primeros meses.
-- Si no consigues mesa en el horario más solicitado, pregunta por turnos más tempranos o más tardíos, un recurso habitual en los locales de moda con un número fijo de mesas.
-
-## Pedir como si fueras un habitual
-
-En un local como Cherry, lo recomendable es dejar que la burrata marque el ritmo en lugar de tratarla como un simple entrante de trámite. Pídela para compartir y, a partir de ahí, elige la pasta según lo que realmente apetezca en la mesa, no según lo que mejor quede en una foto.
-
-En cuanto a las bebidas, conviene apostar por la carta de cócteles al estilo neoyorquino en lugar de recurrir al vino por defecto, ya que es precisamente esa parte del concepto la que aporta algo realmente distinto al panorama parisino. Pregunta al personal de la barra cuál es el cóctel más representativo de la casa; una barra construida en torno a un estilo concreto suele tener una o dos bebidas de las que se siente especialmente orgullosa.
-
-Conviene vestirse pensando en una noche de fiesta y no en una cena informal. La estética de banquetas y neón sugiere un público algo más arreglado de lo habitual, y resulta más fácil integrarse que destacar por el motivo equivocado.
-
-## Cómo llegar y aprovechar la velada
-
-Antes de salir, conviene comprobar qué estación de Metro queda más cerca de la dirección de Cherry. Los distritos centrales de París cuentan con muy buena cobertura de varias líneas, y es muy probable que un restaurante tan de moda como este se encuentre a poca distancia a pie de alguna de ellas.
-
-Conviene reservar tiempo, antes o después, para pasear por el barrio en el que se encuentra Cherry; un local con esta estética suele estar rodeado de otros bares y restaurantes que merece la pena descubrir en la misma calle o en la siguiente. Lo mejor es tratar la reserva como el punto de partida de la velada, no como el plan completo.
+El bar ofrece cócteles de la casa junto a los clásicos neoyorquinos que destaca Indie Group. En la carta figuran el Dirty Martini, el Negroni y el Old Fashioned. Indie Group también destaca la bodega del restaurante y su selección de vinos.

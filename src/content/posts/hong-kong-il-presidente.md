@@ -30,6 +30,25 @@ heroImage:
     x: 50
     'y': 55
 updatedDate: '2026-12-27'
+place:
+  id: ChIJu_Sa6Z0BBDQRoRT6taqgEc8
+  name: Il Presidente
+  address: M2, 13 Duddell St, Central, Hong Kong Island, Hong Kong
+  rating: 4.6
+  userRatingsTotal: 143
+  googleMapsUrl: https://maps.google.com/?cid=14920883695513113761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 22.2797821
+  lng: 114.1567139
+  priceLevel: 4
+  openingHours:
+    - 'Monday: 12:00 – 2:00 PM, 6:00 – 11:30 PM'
+    - 'Tuesday: 12:00 – 2:00 PM, 6:00 – 11:30 PM'
+    - 'Wednesday: 12:00 – 2:00 PM, 6:00 – 11:30 PM'
+    - 'Thursday: 12:00 – 2:00 PM, 6:00 PM – 12:00 AM'
+    - 'Friday: 12:00 – 2:00 PM, 6:00 PM – 12:00 AM'
+    - 'Saturday: 6:00 PM – 12:00 AM'
+    - 'Sunday: Closed'
 ---
 
 At the top of the granite steps on Duddell Street, a sunset-orange façade marks the entrance to Il Presidente. Inside are a 70-seat dining room and a much smaller cocktail bar. The founders of Trattoria Felino in Wan Chai opened this Italian restaurant and bar in Central in August 2026.

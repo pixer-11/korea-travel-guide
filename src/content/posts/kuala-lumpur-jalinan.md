@@ -1,6 +1,6 @@
 ---
 title: 'Jalinan: Kuala Lumpur Travel Guide'
-description: Jalinan is a 2026 opening in Taman Tun Dr Ismail (TTDI), Kuala Lumpur, from the team behind Fifty Tales, reworking Malaysian staples like nasi ulam and laksa through handmade egg noodles alongside cocktails infused with banana leaf rum and curry leaf soda.
+description: Jalinan is a Malaysian noodle bar in Kuala Lumpur's TTDI, with handmade egg noodles and sharing plates. Tables are booked by WhatsApp.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
@@ -15,47 +15,64 @@ heroImage:
     'y': 65
 tags:
   - kuala lumpur
-  - new & trending
-quickAnswer: Jalinan is a 2026 opening in Taman Tun Dr Ismail (TTDI), Kuala Lumpur, from the team behind Fifty Tales, reworking Malaysian staples like nasi ulam and laksa through handmade egg noodles alongside cocktails infused with banana leaf rum and curry leaf soda. It's a dinner-and-drinks spot best suited to an evening visit with a small group; book ahead since details and hours are still settling as the restaurant beds in, and confirm current opening times and reservation policy directly before you go.
+  - local restaurant
+quickAnswer: Jalinan is a Malaysian noodle bar at 3 Lorong Datuk Sulaiman 7 in Taman Tun Dr Ismail (TTDI), Kuala Lumpur. Handmade egg noodles are the speciality, with small dishes and larger plates to share. In June 2026 the founders described the restaurant as pork-free. Use the WhatsApp link on the restaurant's website to book a table or enquire about a larger group.
 faq:
-  - q: Where exactly is Jalinan located?
-    a: It's in Taman Tun Dr Ismail (TTDI), a residential-meets-dining neighbourhood in western Kuala Lumpur known for independent restaurants and cafés.
-  - q: How do I get to TTDI without a car?
-    a: Take the MRT Kajang Line to Taman Tun Dr Ismail, then a short Grab ride for the last stretch, or come by Grab or taxi the whole way. By car, plan for roughly 20–30 minutes from areas like KLCC or Bukit Bintang, longer in traffic.
-  - q: Do I need a reservation?
-    a: As a newly opened, buzzy restaurant, booking ahead is strongly advised. Check Jalinan's social media or contact them directly for their current reservation process before visiting.
-  - q: What kind of food and drinks does Jalinan serve?
-    a: Malaysian classics like nasi ulam and laksa reworked with handmade egg noodles, paired with inventive cocktails such as banana leaf-infused rum and curry leaf soda. Expect a creative, chef-driven take rather than traditional hawker-style versions.
-  - q: What's the best time to visit?
-    a: Dinner and evening drinks suit the concept best. Since it's a recent opening, confirm the actual hours and any closed days directly before you go, as schedules can shift in the early months.
+  - q: Where is Jalinan in Kuala Lumpur?
+    a: At 3 Lorong Datuk Sulaiman 7 in Taman Tun Dr Ismail, often shortened to TTDI.
+  - q: What kind of noodles does the kitchen make?
+    a: The speciality is handmade egg noodles. In June 2026, one version came dressed in white laksa sauce with golden pomfret and fresh herbs.
+  - q: Does the restaurant serve pork?
+    a: The founders described Jalinan as pork-free in a June 2026 interview with BURO Malaysia.
+  - q: Can I get a drink without rum?
+    a: Yes. In July 2026, FirstClasse described sodas flavoured with curry leaf or assam boi. The banana-leaf-infused rum went into cocktails.
+  - q: How do I reserve for a group?
+    a: Use the WhatsApp link on Jalinan's website. The restaurant takes both table reservations and enquiries about larger groups there.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ4fAVs5JJzDERP4fMJBCVGsQ
+  name: Jalinan
+  address: 3, Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
+  rating: 4.5
+  userRatingsTotal: 193
+  googleMapsUrl: https://maps.google.com/?cid=14130770677397751615&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 3.1494163
+  lng: 101.63024240000001
+  priceLevel: 2
+  phone: +60 11-5944 3279
+  openingHours:
+    - 'Monday: 6:00 – 11:00 PM'
+    - 'Tuesday: 6:00 – 11:00 PM'
+    - 'Wednesday: Closed'
+    - 'Thursday: 6:00 – 11:00 PM'
+    - 'Friday: 6:00 – 11:00 PM'
+    - 'Saturday: 12:00 – 4:00 PM, 6:00 – 11:00 PM'
+    - 'Sunday: 12:00 – 4:00 PM, 6:00 – 11:00 PM'
+  hoursSource: https://jalinankl.com/
 ---
 
-## Why Jalinan is worth your evening
+Jalinan's founders drew the restaurant's logo to resemble 面, the Chinese character for noodles. Inside their small Malaysian noodle bar in Taman Tun Dr Ismail, the kitchen builds its dishes around handmade egg noodles.
 
-TTDI has quietly become one of Kuala Lumpur's most interesting neighbourhoods for people who actually cook here rather than just serve tourists a "cultural" version of Malaysian food, and Jalinan is the clearest sign yet of that shift. The name itself, Malay for "weaving" or "interlacing", tells you what the kitchen is doing: taking dishes every Malaysian grew up with and threading them through techniques you wouldn't normally see applied to them.
+## White laksa and smoked chilli sambal
 
-Handmade egg noodles standing in for rice in a nasi ulam. Laksa reimagined with the same broth logic but a different noodle backbone. It's the kind of reinterpretation that only works when the people doing it actually understand the original dish cold, and that pedigree comes from the team behind Fifty Tales, who've already built a name in KL's dining scene for precision without pretension.
+Alongside the noodles, the menu described by FirstClasse in July 2026 had small bites and plates for the table. The founders told BURO Malaysia in June that the kitchen was pork-free.
 
-## Getting there
+- **Dry Laksa Ulam.** In June 2026, Oriental Daily described handmade noodles tossed in white laksa sauce, with fresh herbs, golden pomfret fillet and lacto-fermented sambal.
+- **Sze Ha Century Mee.** Century egg with smoked habanero sambal from the Cameron Highlands, finished with crisp rice noodles. The inspiration came from a Hunan dish of pounded chillies.
+- **Apple Kerabu.** Apple and herbs with edible flowers, chilli paste pounded by hand, dried shrimp and crumbled tempeh.
 
-Jalinan sits in Taman Tun Dr Ismail, one of KL's leafier, more residential-feeling enclaves on the western side of the city, known for a dense cluster of independent restaurants, bakeries and cafés rather than mall food courts. TTDI has its own station, Taman Tun Dr Ismail, on the MRT Kajang Line, at the edge of the neighbourhood, so you can come by train and take a short Grab ride for the last stretch. Locals mostly treat TTDI as a driving-and-parking neighbourhood, and side streets around the main commercial strip usually have space, though it tightens up on weekend evenings.
+## Banana leaf in the rum, curry leaf in the soda
 
-If you're coming from the KLCC or Bukit Bintang area, budget a genuine 20–30 minutes depending on traffic, more during the evening rush.
+In July 2026, FirstClasse described cocktails made with rum infused with banana leaf. The sodas took their flavour from curry leaf or assam boi.
 
-## What to expect at the table
+## The people behind the noodles
 
-The menu logic here is about tension between familiar and unexpected: dishes named after the classics (laksa, nasi ulam), but constructed with a chef's hand rather than a hawker's ladle. Expect handmade noodles to be a genuine point of pride, not a garnish, and expect the kitchen to lean into herbaceous, sourish, sambal-forward Malaysian flavour profiles rather than softening them for a broader palate.
+Head chef and co-founder Aaron Khor worked with Aaron Phua and Bimmy Soh in the early days of Fifty Tales. Phua won a national barista championship in 2019. Soh trained in Melbourne and specialises in dim sum and dumplings.
 
-The drinks program is doing something similarly clever: banana leaf-infused rum and curry leaf soda aren't cocktail ingredients you'll find on a standard KL bar list, and they signal a bar team treating Malaysian pantry staples the way a mixologist elsewhere might treat botanicals or bitters. Because this is a newly opened, still-evolving menu, treat any specific dish name as a starting point for conversation with your server rather than a fixed guarantee, kitchens at this stage often tweak, rotate, and refine.
+## When to visit and how to book
 
-## When to go
+Jalinan is at 3 Lorong Datuk Sulaiman 7 in Taman Tun Dr Ismail (TTDI). It closes on Wednesdays and serves dinner only on Mondays, Tuesdays, Thursdays and Fridays. On Saturdays and Sundays, it opens for lunch and dinner, with a break between services.
 
-As a recent opening, Jalinan is still finding its rhythm, and published hours can shift in the first months as the team settles into a routine, confirm the day's opening hours and whether a reservation is required before you set out, ideally the same day. Dinner is the natural frame for a place built around cocktails and a noodle-forward menu, and TTDI's dining strip generally comes alive from early evening onward as the neighbourhood's after-work and weekend crowd fills in.
-
-## How to visit like a local
-
-KL diners exploring a new TTDI opening like this typically book ahead by phone or through the restaurant's social media rather than walking in and hoping, especially in the first stretch after opening when word is spreading fast and tables are tight. Check Jalinan's own channels for the current reservation process rather than assuming walk-ins are fine. Payment across KL's trendier restaurants is now overwhelmingly card and e-wallet friendly, though it's still sensible to carry some cash as backup; tipping isn't customary in Malaysia the way it is in the US, though a service charge is often already built into the bill, so check before adding extra.
-
-Dress code at TTDI's newer openings tends to be smart-casual rather than strict, and the neighbourhood favours a relaxed, unhurried pace. This isn't a grab-a-quick-bite spot, it's built for lingering over a cocktail between courses. The mistake visitors most often make with a place like this is treating the menu names too literally: order the nasi ulam or laksa expecting the traditional dish exactly, and you'll miss the point. Come ready for the "weaving," not a carbon copy.
+Use the WhatsApp link on Jalinan's website to reserve a table or enquire about a larger group. In the dining room, each chair has a notch where you can hang a bag or jacket.

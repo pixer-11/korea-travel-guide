@@ -30,6 +30,26 @@ heroImage:
     x: 45
     'y': 70
 updatedDate: '2026-12-27'
+place:
+  id: ChIJTfJVmfnYuxQRePr6DzWVwmQ
+  name: Scappi
+  address: Alsancak, Gazi Osman Paşa Blv. No:1, 35210 Konak/İzmir, Türkiye
+  rating: 4.3
+  userRatingsTotal: 816
+  googleMapsUrl: https://maps.google.com/?cid=7260529604408572536&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 38.427720099999995
+  lng: 27.1356489
+  priceLevel: 4
+  phone: +90 530 609 13 19
+  openingHours:
+    - 'Monday: 5:00 PM – 1:30 AM'
+    - 'Tuesday: 5:00 PM – 1:30 AM'
+    - 'Wednesday: 5:00 PM – 1:30 AM'
+    - 'Thursday: 5:00 PM – 1:30 AM'
+    - 'Friday: 5:00 PM – 1:30 AM'
+    - 'Saturday: 5:00 PM – 1:30 AM'
+    - 'Sunday: 5:00 PM – 1:30 AM'
 ---
 
 Scappi’s private terrace overlooks Kordon from the ninth floor of Swissôtel Büyük Efes in Izmir. The Italian restaurant opens daily, and drinks are available before dinner service begins.

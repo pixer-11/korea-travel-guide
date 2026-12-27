@@ -1,6 +1,6 @@
 ---
 title: 'Watermans: Sydney Travel Guide'
-description: Watermans is a new Levantine restaurant at Barangaroo, on Sydney's western CBD waterfront, from the Bentley Restaurant Group, with chef Darryl Martin in the kitchen.
+description: Watermans in Sydney's Barangaroo serves modern Greek-inspired dishes to share, with wood-fired cooking, swordfish wrapped in vine leaves and lamb shoulder.
 country: Australia
 region: Sydney
 category: trendy
@@ -8,57 +8,64 @@ pubDate: '2026-10-01'
 gallery: []
 tags:
   - sydney
-  - new & trending
-quickAnswer: Watermans is a new Levantine restaurant at Barangaroo, on Sydney's western CBD waterfront, from the Bentley Restaurant Group, with chef Darryl Martin in the kitchen. It is being tipped as one of the city's big summer openings. Order to share, aim for the whole roasted John Dory, and confirm hours and book before you go.
+  - local restaurant
+quickAnswer: Watermans is a modern Greek-inspired restaurant at R1/88 Barangaroo Avenue, Barangaroo, Sydney. The kitchen cooks seasonal Australian produce over wood and serves dishes to share, including swordfish wrapped in vine leaves. The restaurant publishes sample menus, so the dishes can change. Follow the booking link on its website to SevenRooms.
 faq:
   - q: Where is Watermans in Sydney?
-    a: Watermans is in the Barangaroo precinct on the western waterfront of the Sydney CBD. Check the restaurant's official channels for the exact street entrance.
-  - q: How do I get to Watermans by public transport?
-    a: Take the Sydney Metro to Barangaroo Station. You can also walk from Wynyard Station along Wynyard Walk, which brings you down to the Barangaroo waterfront. Ferries stop at Barangaroo Wharf.
-  - q: Do I need a reservation?
-    a: Yes, booking is strongly advised. It's a much-anticipated Bentley Restaurant Group opening tipped as a summer hit. Confirm both the reservation and current opening hours before you go.
-  - q: What should I order at Watermans?
-    a: Plan around the whole roasted John Dory and fill in with shared Levantine plates. The dish works best for a group of three or more.
-  - q: What is there to do nearby before or after dinner?
-    a: Walk north along the foreshore to Barangaroo Reserve for harbour views at sunset. Or head south along the water to Darling Harbour, or up to The Rocks for a drink.
+    a: The address is R1/88 Barangaroo Avenue, Barangaroo. Barangaroo Metro station is beneath the northern end of Hickson Road, and Wynyard station is also a short walk from the dining precinct.
+  - q: What kind of food does it serve?
+    a: The cooking takes its inspiration from modern Greek food and uses seasonal Australian produce. The kitchen has a wood-fired grill and oven, and the dishes are designed for sharing.
+  - q: Which fish dish does the restaurant recommend?
+    a: Watermans highlights swordfish wrapped in vine leaves and served with skordalia. Its menus are examples, so the selection can change.
+  - q: Is there outdoor seating?
+    a: Yes. Watermans opened with 120 seats divided between indoor and outdoor dining areas.
+  - q: How do I reserve a table?
+    a: The restaurant's website links to SevenRooms for bookings.
 aiGenerated: true
 draft: false
 photoless: true
+updatedDate: '2026-12-27'
+place:
+  id: ChIJF0AuQb-vEmsR0apLYbPuoLo
+  name: Watermans
+  address: R1/88 Barangaroo Ave, Barangaroo NSW 2000, Australia
+  rating: 4.5
+  userRatingsTotal: 129
+  googleMapsUrl: https://maps.google.com/?cid=13448010941527206609&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: -33.8630746
+  lng: 151.2018574
+  phone: +61 2 8080 9144
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 12:00 – 9:30 PM'
+    - 'Wednesday: 12:00 – 9:30 PM'
+    - 'Thursday: 12:00 – 9:30 PM'
+    - 'Friday: 12:00 – 9:30 PM'
+    - 'Saturday: 12:00 – 9:30 PM'
+    - 'Sunday: 12:00 – 3:00 PM'
 ---
 
-## A Levantine table on the western harbour
+Watermans in Barangaroo takes its cues from modern Greek food, working with Australian produce as it comes into season. A wood-fired grill and oven are at the centre of the kitchen.
 
-Barangaroo has a new reason to linger. Watermans brings Middle Eastern cooking to the precinct, a Levantine-leaning menu of plates meant for the middle of the table. The name matches Watermans Cove, the inlet on Barangaroo's southern edge. It's a fitting reference for a kitchen whose headline dish is a fish served whole.
+## A Greek menu for sharing
 
-Behind it is the Bentley Restaurant Group. Sydney diners know the group for wine-led, chef-driven rooms in the inner city. This one is a looser idea. Chef Darryl Martin runs the kitchen, and early word has Watermans down as one of the summer's big openings.
+Watermans serves dishes for the table to share. Among the restaurant's recommendations are taramasalata and grilled saganaki.
 
-## What to put on the table
+- **Swordfish.** The kitchen wraps the fish in vine leaves and serves it with skordalia.
+- **Lamb shoulder.** The lamb comes with green garlic and ladolemono.
+- **Dessert.** Watermans recommends orange and filo cake or warm loukoumades.
 
-The dish to plan around is the **whole roasted John Dory**. John Dory is a flat, firm-fleshed fish from Australian waters, prized for clean white meat that lifts off the bone in neat fillets. Served whole, it's a centrepiece for a group rather than a solo main.
+Watermans publishes sample menus, so individual dishes can change. An earlier Eastern Mediterranean menu featured whole roasted John Dory with chermoula and lamb shoulder with a pomegranate glaze. Watermans now describes its cooking as modern Greek-inspired and recommends the vine leaf-wrapped swordfish as its seafood dish.
 
-Levantine cooking covers the eastern Mediterranean: Lebanon, Syria, Jordan, Palestine. On a menu built on that tradition, you can usually expect:
+## Inside and out at Barangaroo
 
-- Dips and spreads to tear bread into
-- Grilled and roasted proteins, fish included
-- Salads sharp with herbs, lemon and sumac
-- Plates sized for sharing
+Watermans was serving diners by 5 December 2025, when Time Out Sydney reported on the opening. The restaurant opened with 120 seats spread across the indoor dining room and the outdoor area. Its website directs table bookings to SevenRooms.
 
-Menus change quickly at newly opened restaurants. Read the current menu on the restaurant's own channels before you choose your night.
+## The people behind Watermans
 
-## Getting to Barangaroo
+Watermans belongs to Bentley Restaurant Group, led by sommelier Nick Hildebrandt and chef Brent Savage. Darryl Martin, who had previously cooked at Barzaari in Marrickville, was the executive chef when Watermans opened. Bentley Restaurant Group lists two hats for Watermans in the 2026 Sydney Morning Herald Good Food Guide.
 
-The simplest way in is Barangaroo Station on the Sydney Metro, which opened in 2024 and sits beneath the precinct. Coming from the city grid, walk from Wynyard Station along Wynyard Walk. It's a covered pedestrian link that takes you straight down to the Barangaroo waterfront in a few minutes.
+## Finding Barangaroo Avenue
 
-Ferries stop at Barangaroo Wharf. That's handy if you're crossing from the North Shore or coming from Circular Quay. Make an evening of it:
-
-- **Before dinner:** walk north along the foreshore to Barangaroo Reserve, the sandstone headland park, for harbour light around sunset.
-- **After dinner:** head south along the water to Darling Harbour.
-- **For a drink nearby:** go up to The Rocks, over the ridge to the north-east.
-
-## Booking a buzzy new opening
-
-New Bentley-group openings fill quickly, especially through summer. Book ahead rather than turning up hoping for a table, and check whether the online system releases dates in batches. Hours at new restaurants often shift in the first months, so confirm opening times on the day you plan to go.
-
-Come with at least three or four people if you want the whole fish. A group can order widely and pass plates around, which is how this food is meant to be eaten. Two people can still manage it by keeping the smaller plates to a minimum.
-
-Paying works like anywhere in Sydney. Tap-to-pay cards and phones are standard. Tipping isn't expected in Australia, though rounding up for good service is welcome. Many Sydney restaurants add a surcharge on Sundays and public holidays, so look for a note at the bottom of the menu before the bill arrives.
+The restaurant's address is R1/88 Barangaroo Avenue, Barangaroo, Sydney. Barangaroo Metro station is beneath the northern end of Hickson Road. Another approach is from Wynyard station, a short walk from The Streets of Barangaroo dining precinct.

@@ -1,68 +1,71 @@
 ---
 title: 'Terracotta Osteria con Brace: Rome Travel Guide'
-description: Terracotta – Osteria con Brace is a new wood-fire osteria in Rome's Flaminio/Parioli area, near the Auditorium Parco della Musica, run by the team behind Osteria della Parola and Caligola.
+description: Terracotta Osteria con Brace in Rome cooks over a charcoal fire in the dining room, with grilled meat and pasta with tomatoes from the embers.
 country: Italy
 region: Rome
 category: trendy
 pubDate: '2026-09-02'
 tags:
   - rome
-  - new & trending
-quickAnswer: Terracotta – Osteria con Brace is a new wood-fire osteria in Rome's Flaminio/Parioli area, near the Auditorium Parco della Musica, run by the team behind Osteria della Parola and Caligola. It opened in 2026 with roughly 80 indoor seats plus an outdoor terrace, and has already built a loyal following, so book ahead if you want a table on a weekend night. Best approached as a dinner destination before or after a concert at the Auditorium.
+  - local restaurant
+quickAnswer: Terracotta Osteria con Brace is a Roman osteria at 44 Maresciallo Pilsudski, with a charcoal fire burning in the dining room. The opening menu featured pasta with ember-cooked tomatoes as well as grilled meat. There's outdoor seating and the restaurant serves lunch at weekends. Book on the restaurant's website or contact the team directly on WhatsApp.
 faq:
-  - q: Where exactly is Terracotta – Osteria con Brace located?
-    a: It's in Rome's Flaminio/Parioli area, near the Auditorium Parco della Musica and the MAXXI museum, north of the historic center.
-  - q: Do I need a reservation?
-    a: Yes, strongly recommended. It opened in 2026 and has already built a large following, with roughly 80 indoor seats, so weekend evenings fill up fast.
-  - q: What kind of food does it serve?
-    a: Traditional Italian dishes built around a live wood-and-charcoal grill (the brace), from the team behind Osteria della Parola and Caligola. Confirm the current menu directly, as it's likely to evolve.
-  - q: Is there outdoor seating?
-    a: Yes, in addition to the roughly 80 indoor seats, there's outdoor dining, useful for Rome's warmer months from late spring through early autumn.
-  - q: How do I get there, and what should I pair it with?
-    a: There's no metro stop right at the door, so a taxi or rideshare is simplest, especially at night. It pairs naturally with a concert at the Auditorium or an afternoon at MAXXI.
+  - q: Where is Terracotta Osteria con Brace?
+    a: It's at number 44 on Maresciallo Pilsudski in Rome.
+  - q: Is the charcoal grill in the kitchen?
+    a: The charcoal fire is in the dining room itself. The restaurant also has outdoor seating.
+  - q: What does the kitchen cook over the embers apart from meat?
+    a: In April 2026, Puntarella Rossa described a cannellone made with tomatoes cooked over the embers. Another pasta had a smoked filling inspired by chicken cacciatore.
+  - q: Can I go for lunch?
+    a: The restaurant serves lunch at weekends.
+  - q: How do I get a table?
+    a: The restaurant's website takes online reservations and offers direct contact through WhatsApp.
 aiGenerated: true
 photoless: true
+updatedDate: '2026-12-27'
+place:
+  id: ChIJTXrJBXBhLxMRG_kKGYRKuRI
+  name: Terracotta Osteria con Brace
+  address: Viale Maresciallo Pilsudski, 44, 00197 Roma RM, Italy
+  rating: 4.9
+  userRatingsTotal: 182
+  googleMapsUrl: https://maps.google.com/?cid=1349191494590462235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.9281885
+  lng: 12.476533
+  priceLevel: 2
+  phone: +39 393 069 2511
+  openingHours:
+    - 'Monday: 7:30 PM – 12:00 AM'
+    - 'Tuesday: 7:30 PM – 12:00 AM'
+    - 'Wednesday: 7:30 PM – 12:00 AM'
+    - 'Thursday: 7:30 PM – 12:00 AM'
+    - 'Friday: 7:30 PM – 12:00 AM'
+    - 'Saturday: 12:30 – 3:30 PM, 7:30 PM – 12:00 AM'
+    - 'Sunday: 12:30 – 3:30 PM, 7:30 PM – 12:00 AM'
 ---
-## What Terracotta actually is
 
-Terracotta – Osteria con Brace is built around one idea: the *brace*, the live wood-and-charcoal grill, sits at the center of the room rather than hidden in a back kitchen. It's the newest project from the team behind Osteria della Parola and Caligola, two names already known in Rome for treating traditional Italian cooking with a chef's precision rather than a tourist-menu shortcut. Terracotta extends that same instinct into fire cooking.
+At Terracotta Osteria con Brace in Rome, the charcoal fire burns in the dining room. Chef Davide Ribatti developed the opening menu. Meat was a central part of it, alongside pasta, vegetables and smoked ingredients.
 
-The concept leans on Roman and broader Italian tradition: cuts of meat, whole fish, vegetables, all finished over embers, with the fire doing most of the flavor work instead of sauces or heavy plating. Expect a menu that changes with what's good that week rather than a fixed laminated card. Confirm current dishes and prices directly with the restaurant before you go, since a young menu at a young restaurant shifts fast.
+## Ember-roasted tomatoes and smoked pasta filling
 
-## Where it sits in the city
+Silvia Di Pasquale described the opening menu in the April 2026 issue of Puntarella Rossa.
 
-The restaurant is in the Flaminio/Parioli area, a stretch of Rome that's more residential and green than the historic center, built around the Auditorium Parco della Musica and the MAXXI museum of contemporary art. It's a genuinely local pocket of the city: leafy streets, apartment blocks, fewer souvenir shops, more Romans going about an ordinary evening.
+- **Cannellone Terracotta.** The kitchen cooked the tomato over the embers before using it in the cannellone.
+- **Cappellaccio del Cacciatore.** The idea for the filling came from pollo alla cacciatora, or hunter's chicken. The kitchen smoked the filling for the pasta.
 
-That location matters for how you should plan the visit. This isn't a stop you stumble into between the Trevi Fountain and the Pantheon; it's a deliberate trip north of the center, best paired with something else in the neighborhood.
+## Dry-aged meat and grilled chicken
 
-- Pair dinner with a concert or event at the Auditorium Parco della Musica
-- Combine with an afternoon at MAXXI or the nearby Palazzetto dello Sport
-- Budget time for a taxi or bus ride back into the historic center afterward, since the area thins out on public transport late at night
+The kitchen has equipment that can dry-age cuts of meat for up to about 60 days.
 
-## The room and the grill
+Among the main courses Di Pasquale described in April 2026 were a young chicken grilled over the embers and tagliata di manzo, a beef steak served in slices.
 
-With about 80 indoor seats, Terracotta is sized to feel like a proper osteria rather than a cavernous production kitchen. The name signals the material palette you should expect: terracotta tones, warm surfaces, a dining room built to feel worn-in rather than showroom-new.
+## Indoor and outdoor seating
 
-Outdoor seating extends the space for warmer months, which matters in Rome from late spring through early autumn when dining al fresco is the default, not the exception. The grill itself is positioned as a visual anchor, not a hidden appliance: part of the appeal here is watching the *brace* work while you wait for your plate.
+In May 2026, DoctorWine reported that the dining room seated about 80 people, with space for another 30 to 40 outdoors. Terracotta is an Idra Holding project. The same entrepreneurs were behind two other restaurants, Osteria della Parola and Caligola.
 
-## Booking a table
+## Finding Terracotta and booking a table
 
-Terracotta is a recent opening and has already built a large following in a neighborhood that doesn't get much tourist overflow, which tells you the pull is coming from Romans themselves. That combination, a small-ish room and strong early demand, means walk-ins are a gamble, especially Thursday through Saturday evenings.
+The restaurant is at 44 Viale Maresciallo Pilsudski in Rome. Some guides write the street as Via Maresciallo Pilsudski, but it's the same place.
 
-- Reserve ahead by phone or through the restaurant's official channels; don't count on a same-day table
-- Ask specifically about outdoor seating if you want it, since it's likely allocated separately from the indoor room
-- Confirm current opening days and hours before you go, as a newly opened restaurant's schedule can still be settling
-
-## Eating like a regular, not a tourist passing through
-
-Fire-grill osterie in Rome tend to run on a rhythm: you order in courses, the *brace* dishes arrive as a centerpiece rather than a side note, and rushing the meal defeats the point. Let the staff walk you through what's coming off the grill that night rather than asking for something specific off a memory of another restaurant's menu.
-
-Tipping in Rome is not obligatory the way it is in the US; rounding up or leaving a small amount for good service is normal, and a service charge (*coperto*) may already appear on the bill. Ask if you're unsure rather than guessing.
-
-If you're coming for a pre-concert dinner, build in real buffer time. A wood-fire menu is not built for speed, and you don't want to be watching the clock between courses when the Auditorium show starts at a fixed hour.
-
-## Getting there without overthinking it
-
-Flaminio/Parioli isn't served by a metro stop directly at the door, so plan your route in advance rather than assuming a quick walk from a station. Taxis and rideshare apps are the simplest option if you're coming from the historic center, especially after dark.
-
-If you're already at the Auditorium or MAXXI, Terracotta is a short, walkable add-on to the evening rather than a separate outing, which is the most efficient way to fold it into a Rome itinerary.
+It's open for dinner and also serves lunch at weekends. You can reserve a table online through the restaurant's website or contact the restaurant directly on WhatsApp.

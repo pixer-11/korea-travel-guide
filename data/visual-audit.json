@@ -42760,6 +42760,12 @@
   "reasonKo": "역사적 골목, 야간 조명, 화분, 대만 건축",
   "at": "2026-08-03T14:39:55.810Z"
  },
+ "tainan-tainan-art-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Bright_white_the_2_Building_of_Tainan_Art_Museum_exterior_design.jpg/3840px-Bright_white_the_2_Building_of_Tainan_Art_Museum_exterior_design.jpg": {
+  "slug": "tainan-tainan-art-museum",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the guide is about the white Shigeru Ban building, and the old photo showed the other museum building — Exterior of modern art museum building, representative hero shot",
+  "at": "2026-12-27T09:09:50.823Z"
+ },
  "tainan-tainan-art-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Building_1_of_Tainan_Art_Museum.jpg/1920px-Building_1_of_Tainan_Art_Museum.jpg": {
   "slug": "tainan-tainan-art-museum",
   "verdict": "MATCH",

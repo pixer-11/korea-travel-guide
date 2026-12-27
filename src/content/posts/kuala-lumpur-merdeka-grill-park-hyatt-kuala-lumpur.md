@@ -1,25 +1,25 @@
 ---
 title: 'Merdeka Grill (Park Hyatt Kuala Lumpur): Travel Guide'
-description: Merdeka Grill is the new steakhouse-style restaurant inside Park Hyatt Kuala Lumpur, perched on the upper floors of Merdeka 118 — currently Southeast Asia's tallest building.
+description: Merdeka Grill at Park Hyatt Kuala Lumpur serves steak and seafood on the 75th floor. Its champagne brunch includes hot dishes cooked to order.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
 pubDate: '2026-08-19'
 tags:
   - kuala lumpur
-  - new & trending
-quickAnswer: Merdeka Grill is the new steakhouse-style restaurant inside Park Hyatt Kuala Lumpur, perched on the upper floors of Merdeka 118 — currently Southeast Asia's tallest building. Go for dinner to catch the skyline lit up after dark, and book ahead since it's a newly opened, high-demand address. Confirm current hours, dress code and reservation policy directly with Park Hyatt Kuala Lumpur before you go.
+  - local restaurant
+quickAnswer: Merdeka Grill is the restaurant on Level 75 of Park Hyatt Kuala Lumpur, in Menara Merdeka Maybank, Presint Merdeka 118. Floor-to-ceiling windows look out over the city. At the champagne brunch The Star reviewed in February 2026, the kitchen cooked hot dishes to order alongside a spread of seafood. Book through the hotel's website or concierge, by WhatsApp or by phone.
 faq:
-  - q: How do I get to Merdeka Grill?
-    a: It's inside Park Hyatt Kuala Lumpur, part of the Merdeka 118 tower. The closest rail stop is Merdeka station on the MRT Kajang Line, or take a taxi/Grab directly to the hotel lobby.
-  - q: Do I need a reservation?
-    a: Yes, as a recently opened, high-profile restaurant in Southeast Asia's tallest building, tables fill quickly, especially on weekend evenings. Book ahead through Park Hyatt Kuala Lumpur and confirm current hours.
-  - q: What's the best time to visit?
-    a: Evenings, so you get the skyline lit up rather than a daytime view. Weeknights are likely calmer than Friday and Saturday nights while the restaurant is newly trending.
-  - q: What should I wear?
-    a: Smart-casual or smarter. The setting is an upscale hotel restaurant with a design-forward dining room, not a casual walk-in spot.
-  - q: Is this the same as the Merdeka 118 observation deck?
-    a: No, they're separate. The observation deck has its own ticketing and entrance, distinct from the Park Hyatt's lobby access to Merdeka Grill.
+  - q: Which floor is Merdeka Grill on?
+    a: It's on Level 75 of Park Hyatt Kuala Lumpur, in Menara Merdeka Maybank, Presint Merdeka 118.
+  - q: What comes with the steak?
+    a: In September 2025, The Star described the Steak & Fries as grilled hanger steak with a mixed salad and green pepper butter.
+  - q: Is everything at the champagne brunch laid out in advance?
+    a: At the brunch The Star reviewed in February 2026, the kitchen prepared the hot dishes to order. They included grilled scallops from Hokkaido and Australian beef fillet.
+  - q: Which dish is good for sharing?
+    a: The cedarwood-roasted salmon. In October 2025, The Edge found the portion large enough for two people with moderate appetites.
+  - q: How do I reserve a table?
+    a: Use the hotel's website, contact the concierge, send a WhatsApp message or call.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/5230553_cNJaPeGPjFUTEciE_R884q60nFCc6DXPqYJT6GY1GF8.jpg
@@ -29,48 +29,43 @@ heroImage:
   focus:
     x: 55
     'y': 70
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ68HHqsdJzDERqpqKFXOeDv0
+  name: Merdeka Grill
+  address: Level 75, Park Hyatt Kuala Lumpur, KL118, Presint Merdeka 118, 50118 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
+  rating: 4.6
+  userRatingsTotal: 421
+  googleMapsUrl: https://maps.google.com/?cid=18234686158389549738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 3.1418445
+  lng: 101.7006433
+  priceLevel: 4
+  phone: +60 3-2303 2721
+  openingHours:
+    - 'Monday: 12:00 – 3:00 PM, 6:00 – 10:30 PM'
+    - 'Tuesday: 12:00 – 3:00 PM, 6:00 – 10:30 PM'
+    - 'Wednesday: 12:00 – 3:00 PM, 6:00 – 10:30 PM'
+    - 'Thursday: 12:00 – 3:00 PM, 6:00 – 10:30 PM'
+    - 'Friday: 12:00 – 3:00 PM, 6:00 – 10:30 PM'
+    - 'Saturday: 12:00 – 3:00 PM, 6:00 – 10:30 PM'
+    - 'Sunday: 12:00 – 3:00 PM, 6:00 – 10:30 PM'
 ---
 
-## Why go
+From the dining room on the 75th floor of Park Hyatt Kuala Lumpur, you can look out across the city through windows that run from floor to ceiling. When The Star visited Merdeka Grill in September 2025, the executive chef was Stig Drageide, a Norwegian chef.
 
-You come here for the sheer vertigo of the room as much as the food. Merdeka Grill sits high inside Merdeka 118, the needle-like tower that now pierces the KL skyline higher than any other building in Southeast Asia.
+## Salmon and steak at the grill
 
-The dining room itself is designed to feel like an extension of that height. Dark, ribbed walls run floor to ceiling, catching the light in grooves, while silver travertine surfaces cool everything down against the warm glow of the open kitchen. It reads more like a private members' lounge than a hotel restaurant.
+The Star described a lightly cured salmon dish served with apple, freshly pickled cucumber, horseradish and parsley. The Steak & Fries featured grilled hanger steak with green pepper butter and a mixed salad.
 
-## Getting there
+In October 2025, The Edge and Tatler Malaysia both singled out two dishes that are finished beside the table. The cedarwood-roasted salmon arrives on the block it was cooked on, then goes onto the plate with cucumber, green grapes and a caviar and smoked butter sauce. The dry-aged Chateaubriand is carved in front of you and comes with several sauces, including Béarnaise and fermented green pepper.
 
-Merdeka Grill sits inside Park Hyatt Kuala Lumpur, part of the Merdeka 118 tower in the Bukit Bintang / Imbi area of downtown KL. The tower is unmistakable from almost anywhere in the city centre, so orientation is easy even before you arrive.
+In March 2026, ExpatGo reported that Peter Teng, the head sommelier at Park Hyatt Kuala Lumpur, oversaw the hotel's wine programme.
 
-The nearest rail access is Merdeka station on the MRT Kajang Line, on Jalan Hang Jebat beside the tower. A walkway links it with Plaza Rakyat on the LRT Ampang and Sri Petaling Lines. Grab or a metered taxi is the simpler option for evening visits, since drop-off puts you right at the hotel's lobby entrance rather than a station exit.
+## How the champagne brunch works
 
-## What to expect inside
+At the brunch Abirami Durai reviewed for The Star in February 2026, the seafood spread included a tower of Arctic prawns and a selection of smoked salmon. The kitchen cooked the hot dishes to order. These included grilled Hokkaido scallops and grilled Australian beef fillet with truffle sauce and market vegetables.
 
-This is a steakhouse-style concept, built around live-fire cooking and a show kitchen you can watch from your table. The exact menu shifts as the restaurant settles into its opening months, so treat any dish list you see online as provisional rather than fixed.
+## Finding the dining room and booking
 
-What you can count on is the design doing a lot of the talking:
-
-- Ribbed dark-toned walls that absorb and bounce light unevenly, giving the room texture rather than flat glare
-- Silver travertine counters and surfaces, cool underhand and reflective under the pendant lighting
-- Sightlines toward the open kitchen, so the theatre of grilling is part of the meal
-- Windows and vantage points that put the KL skyline on display, best appreciated once the sun is down
-
-## When to go
-
-Evening is the obvious call here. The tower's height means the payoff is the city lighting up below and around you, not the daytime view alone. As a newly opened, heavily talked-about restaurant, expect strong demand on Friday and Saturday nights especially.
-
-Weeknights, particularly earlier in the evening, are likely to be calmer if you want to actually hear your table conversation over the open kitchen's activity. Because this is a fresh opening, opening hours, seating times and days of operation can still shift, confirm directly with Park Hyatt Kuala Lumpur before you plan an evening around it.
-
-## How to visit like a local
-
-Book ahead rather than walking in. New high-profile openings in KL fill their evening slots fast, especially once word spreads on local food social media, and a restaurant inside a landmark tower draws both residents and out-of-towners.
-
-Dress smart-casual to smart, this sits inside a Park Hyatt, and the design language (travertine, dark wood, low lighting) signals an upscale register rather than a casual grab-a-table steakhouse. Locals dining at hotel restaurants of this tier typically pay by card; carrying cash isn't necessary here.
-
-Ask for a table near the open kitchen or a window if the skyline view matters to you, specify this when you reserve rather than hoping for it on arrival. The most common mistake visitors make with landmark-building restaurants is treating the view as guaranteed; confirm seating location when booking.
-
-If you want the building itself rather than just the restaurant, note that Merdeka 118 also has separate observation deck ticketing. That's a different queue and entrance from the Park Hyatt's own lobby access. Don't assume one grants entry to the other.
-
-## Nearby
-
-Once you're back at street level, Bukit Bintang's shopping and hawker strips are a short ride away, along with Petaling Street and the older KL city core. Pavilion Kuala Lumpur and Lot 10 make an easy pre- or post-dinner wander if you want to stretch the evening beyond the tower itself.
+Merdeka Grill is in Menara Merdeka Maybank, in the Presint Merdeka 118 development. The closest stations are Merdeka on the MRT Kajang Line and Plaza Rakyat on the LRT Ampang and Sri Petaling lines. You can book through the Park Hyatt Kuala Lumpur website, ask the hotel concierge to reserve a table, send a WhatsApp message or call the hotel.

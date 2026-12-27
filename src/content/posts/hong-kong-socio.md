@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJgSzg7AABBDQRPfJs0qSDi7g
+  name: Socio
+  address: 17 Staunton St, Central, Hong Kong Island, Hong Kong
+  rating: 4.4
+  userRatingsTotal: 184
+  googleMapsUrl: https://maps.google.com/?cid=13297867068669751869&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 22.2820259
+  lng: 114.15289089999999
+  priceLevel: 2
+  phone: +852 9799 3652
+  openingHours:
+    - 'Monday: 6:00 PM – 12:00 AM'
+    - 'Tuesday: 6:00 PM – 1:00 AM'
+    - 'Wednesday: 6:00 PM – 1:00 AM'
+    - 'Thursday: 6:00 PM – 2:00 AM'
+    - 'Friday: 6:00 PM – 2:00 AM'
+    - 'Saturday: 6:00 PM – 2:00 AM'
+    - 'Sunday: 6:00 PM – 1:00 AM'
 ---
 
 At Socio in Hong Kong’s SoHo, the bartenders infuse gin with croissants and whisky with sugarcane husks. One of their cocktails uses vodka distilled with fish stock. The neighbourhood bar gives surplus ingredients from nearby businesses a second use in its drinks.

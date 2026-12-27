@@ -1,50 +1,43 @@
 ---
 lang: es
 slug: tashkent-socials
-srcHash: '33fa9e922abc'
+srcHash: '44c5547463ef'
 title: 'Socials: guía de viaje de Taskent'
-description: Socials es una cafetería de Taskent abierta todo el día, pensada tanto para la cámara como para el apetito, célebre por sus platos completos y sus elaborados postres que circulan sin parar por el Instagram local.
-quickAnswer: Socials es una cafetería de Taskent abierta todo el día, pensada tanto para la cámara como para el apetito, célebre por sus platos completos y sus elaborados postres que circulan sin parar por el Instagram local. Atrae a una mezcla de habituales de Taskent y viajeros de paso que buscan un lugar de encuentro social más que un café rápido. Conviene ir a almorzar o a tomar postre entre semana si se quiere mesa sin espera; antes de acudir, conviene confirmar el horario actual y si se aceptan reservas.
+description: Socials, en la calle Taras Shevchenko de Taskent, es una cafetería de desayunos y postres con mesas al aire libre y zona infantil en el sótano.
+quickAnswer: Socials es una cafetería especializada en desayunos y postres en el 38 de la calle Taras Shevchenko, en Taskent. Tiene mesas al aire libre y dos plantas interiores. En el sótano hay una zona de juegos infantiles y más mesas. Malika Baratova, de Spotted by Locals, recomienda la tarta tres leches, aunque le pareció muy dulce.
 faq:
-  - q: ¿Dónde está Socials en Taskent?
-    a: Se encuentra en uno de los distritos comerciales de Taskent más nuevos y recientemente renovados, junto a otras cafeterías y restaurantes contemporáneos. Conviene confirmar la dirección exacta antes de ir, ya que los datos de los locales recién abiertos pueden cambiar.
-  - q: ¿Se puede reservar mesa en Socials?
-    a: Si se va en grupo o durante las tardes de fin de semana, cuando la demanda de mesas es mayor, conviene llamar con antelación. Entre semana, en cambio, es probable que se pueda entrar sin reserva sin problema.
-  - q: ¿Cuál es el mejor momento para ir y evitar la espera?
-    a: Por lo general, la opción más segura es almorzar entre semana, antes de que llegue el público que sale del trabajo. Las tardes de fin de semana registran el mayor tráfico de clientes en busca de postre.
-  - q: ¿Qué pedir en Socials?
-    a: 'Los postres son lo más destacado: elaborados y pensados para compartir, por lo que conviene pedir uno junto con el plato principal en lugar de dejarlo para el final. Pregunte al personal por las especialidades del momento.'
-  - q: ¿Cómo se paga y se espera dejar propina?
-    a: El pago con tarjeta es lo habitual, aunque conviene llevar algo de efectivo (som) por si acaso. La propina no es obligatoria, pero redondear la cuenta o dejar una pequeña cantidad se agradece.
+  - q: ¿Qué Socials de Taskent tiene zona infantil?
+    a: La cafetería del 38 de la calle Taras Shevchenko tiene una zona de juegos en el sótano y mesas en esa misma planta.
+  - q: ¿Hay mesas al aire libre?
+    a: Sí. El local de Shevchenko tiene mesas fuera y dos plantas interiores.
+  - q: ¿Qué tarta merece la pena probar?
+    a: Malika Baratova, de Spotted by Locals, recomienda la tres leches. Hasta a ella, que es muy golosa, le pareció casi demasiado dulce.
+  - q: ¿Hay platos salados?
+    a: A Baratova le gustaron especialmente los tacos de Shevchenko. La carta general de Socials incluye también sopa de pollo con fideos, patatas fritas con especias y solomillo con patatas.
+  - q: ¿Dónde están los locales Minor y City?
+    a: Socials Minor está en el 86A de la avenida Amir Temur. Socials City ocupa la tercera planta de Tashkent City Mall.
 ---
 
-La escena de cafeterías de Taskent ha cambiado deprisa en los últimos años: de los comedores y salones de té de estilo soviético se ha pasado a espacios pensados para el diseño y las redes sociales. Socials encarna de lleno esa nueva ola: carta disponible todo el día, una vitrina de postres concebida para las fotos y un ambiente que se lee primero como lugar de encuentro y solo después como restaurante.
+Algunos postres de Socials llegan a la mesa dentro de una lata redonda sin fondo. Una tira de papel rodea el dulce y lo mantiene en su sitio. Al desenvolverlo, la salsa y las migas se derraman por el plato.
 
-## Qué es Socials en realidad
+## La tarta tres leches de Shevchenko
 
-No se trata de un mostrador para pedir un café y salir corriendo. Socials funciona como una cafetería de jornada completa, con servicio de desayuno, almuerzo y cena bajo un mismo techo, y una cocina que saca platos completos además de bollería y postres. Precisamente los postres son el gran reclamo, los que más fotografían los habituales: por capas, coloridos y presentados para compartirse y lucirse antes que para comerse deprisa.
+Memories Group destaca los desayunos y los postres como especialidades de Socials. En el local de la calle Taras Shevchenko, Malika Baratova, de Spotted by Locals, recomienda la tarta tres leches.
 
-El nombre del local describe bien al público que reúne, y no es solo un acierto de marketing. Los grupos se demoran ante platos compartidos, los estudiantes instalan el portátil entre comida y comida, y las mesas rotan más despacio que en un sitio de almuerzo al uso. Ese ritmo pausado forma parte del atractivo, no es un inconveniente que haya que sortear.
+Baratova se declara golosa y, aun así, la tarta le pareció casi demasiado dulce. Cada vez que visita la cafetería pide una limonada de frutas. También menciona el chai latte y el matcha latte, que se pueden pedir con bebida vegetal.
 
-## Su lugar en la ciudad
+## Tacos y otros platos salados
 
-Las cafeterías más de moda de Taskent tienden a agruparse en las zonas comerciales más nuevas y renovadas de la ciudad, más que en el casco antiguo. Cabe esperar que Socials esté rodeado de locales similares: bares de café de especialidad, cafeterías centradas en la repostería y restaurantes de diseño que han ido abriendo a medida que se expandía la cultura cafetera de la ciudad.
+Los tacos son uno de los platos principales favoritos de Baratova en el local de Shevchenko. La carta general de Socials abarca desde la sopa de pollo con fideos hasta el solomillo con patatas. Las patatas fritas se sirven condimentadas con especias.
 
-Conviene aprovechar la visita para pasear por el distrito céntrico donde se ubique, ya que estas nuevas calles de cafeterías suelen enlazarse a pie unas con otras.
+## Mesas al aire libre y zona de juegos en el sótano
 
-Al tratarse de una incorporación reciente y de moda, y no de una institución consolidada, lo mejor es confirmar directamente la dirección exacta y el horario antes de salir hacia allí. En Taskent, los locales más nuevos cambian de horario o de ubicación con más frecuencia que los ya asentados.
+La cafetería del 38 de la calle Taras Shevchenko, en Taskent, ocupa dos plantas y tiene también mesas al aire libre. La zona infantil se encuentra en el sótano. Allí hay más mesas, de modo que los adultos pueden sentarse en la misma planta mientras juegan los niños.
 
-## Cómo conseguir mesa sin esperar
+Memories Group menciona la música al describir el ambiente de Socials. En un artículo de agosto de 2025, el estudio de interiorismo Insydrium citó Socials entre sus proyectos.
 
-Socials atrae tanto a público local como a visitantes de paso, así que elegir bien el momento de la visita importa aquí más que en una cafetería de barrio tranquila.
+## Los locales Minor y City
 
-- El almuerzo entre semana, antes de la avalancha de después del trabajo, es la mejor opción para conseguir mesa sin espera.
-- Las tardes de fin de semana, cuando el público de los postres llega a su punto máximo, son el tramo de mayor afluencia; hay que contar con cola o espera para sentarse.
-- Conviene llamar con antelación o comprobar si Socials acepta reservas, sobre todo para grupos, ya que la demanda de mesas fotogénicas puede superar la disponibilidad para quienes llegan sin avisar.
-- Antes de acercarse, hay que confirmar el horario de apertura vigente; las cafeterías de jornada completa en Taskent a veces recortan el horario entre semana, cuando hay menos movimiento.
+Socials fue la primera cafetería que abrieron Davron Khamidov y Ziyovuddin Alikhonov al fundar Memories Group en Taskent en 2019.
 
-## Pedir y pagar la cuenta
-
-Conviene tratar a Socials como a cualquier cafetería moderna de Taskent: el pago con tarjeta es lo habitual en locales tan nuevos como este, aunque llevar algo de efectivo (som uzbeko) es una precaución razonable. La propina no es obligatoria, pero redondear la cuenta o dejar una pequeña cantidad por el servicio de mesa se agradece y cada vez es más habitual en este tipo de locales.
-
-No conviene dejar el postre para el final de la comida por pura costumbre; los habituales suelen pedirlo junto con el plato principal, de modo que llegue mientras la mesa todavía está llena y los platos siguen siendo objeto de fotos. Quien viaje solo y encuentre un asiento compartido o de tipo barra (si el local lo ofrece) conseguirá sitio más rápido que esperando a que se libere una mesa completa.
+Socials Minor está en el 86A de la avenida Amir Temur. Socials City ocupa la tercera planta de Tashkent City Mall.

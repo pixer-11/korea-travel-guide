@@ -1,63 +1,41 @@
 ---
 lang: es
 slug: tashkent-syrovarnya
-srcHash: 'e510bc9d66d2'
+srcHash: '155ba63d853b'
 title: 'Syrovarnya: dónde comer en Taskent'
-description: Syrovarnya es un restaurante especializado en quesos ubicado en la calle Shahrisabz, en Taskent, que se ha convertido en una de las mesas más buscadas de la ciudad para una cena romántica, gracias a su carta centrada en lácteos y a su ambiente espectacular.
-quickAnswer: Syrovarnya es un restaurante especializado en quesos ubicado en la calle Shahrisabz, en Taskent, que se ha convertido en una de las mesas más buscadas de la ciudad para una cena romántica, gracias a su carta centrada en lácteos y a su ambiente espectacular. Conviene reservar con antelación, ya que se llena rápido las noches y los fines de semana, y también confirmar el horario vigente antes de ir, porque en un lugar tan nuevo y solicitado los detalles pueden cambiar.
+description: Syrovarnya, en Taskent, elabora cinco quesos en el local y sirve pasta artesana y pizza. Guardan la mesa 15 minutos a partir de la hora reservada.
+quickAnswer: Syrovarnya es un restaurante italiano con quesería propia en el 31B de la calle Shahrisabz, en el distrito de Mirzo Ulugbek de Taskent, cerca del metro Yunus Rajabiy. Sus queseros elaboran cinco variedades, entre ellas burrata y mozzarella. Puede elegir fecha y hora en la web del restaurante y le guardarán la mesa durante 15 minutos a partir de la hora reservada. En determinados periodos pueden pedirle un depósito.
 faq:
-  - q: ¿Es necesario reservar en Syrovarnya?
-    a: Sí. Al ser uno de los locales de moda para cenas románticas, las mesas se llenan rápido, sobre todo las noches de fin de semana. Conviene reservar con antelación en lugar de presentarse sin avisar.
-  - q: ¿Por qué es conocido Syrovarnya?
-    a: Es un restaurante especializado en quesos —el nombre significa literalmente 'quesería'— conocido por sus platos centrados en lácteos y por su ambiente elegante y romántico.
-  - q: ¿Dónde está ubicado exactamente?
-    a: En la calle Shahrisabz, en el centro de Taskent, de fácil acceso en taxi o con una aplicación de transporte desde la mayoría de los hoteles del centro de la ciudad.
-  - q: ¿Cuál es el mejor momento para ir?
-    a: Por la noche, cuando cobra vida el ambiente por el que es conocido. Las cenas entre semana son la mejor opción para una visita más tranquila que las noches de fin de semana, que suelen estar más concurridas.
-  - q: ¿Conviene confirmar el horario antes de ir?
-    a: Sí. Al tratarse de un restaurante recién popularizado, los horarios y las políticas de reserva pueden cambiar, así que es recomendable confirmarlos directamente con el restaurante antes de acudir.
+  - q: ¿Dónde está Syrovarnya en Taskent?
+    a: En el 31B de la calle Shahrisabz, en el distrito de Mirzo Ulugbek, cerca de la estación de metro Yunus Rajabiy. El número del edificio se escribe 31Б en cirílico.
+  - q: ¿Qué quesos elaboran en el restaurante?
+    a: Los queseros de la casa elaboran mozzarella, burrata, stracciatella, caciotta y ricotta.
+  - q: ¿Qué hay para comer aparte del queso?
+    a: En la cocina preparan pasta a mano y hacen pizzas al horno. En el menú del festival de diciembre de 2026 también figuraban una ensalada de trucha y espaguetis con rosbif.
+  - q: ¿Cuánto tiempo me guardan la mesa si llego tarde?
+    a: Durante 15 minutos a partir de la hora que haya elegido al reservar por internet.
+  - q: ¿Tendré que dejar un depósito?
+    a: El restaurante puede pedir un depósito para las reservas de determinados periodos.
 ---
 
-## Por qué Syrovarnya destaca
+En Syrovarnya, en Taskent, se elaboran cinco tipos de queso en el mismo local donde se prepara la pasta y se hornean las pizzas. El restaurante tiene sus propios queseros y una cocina abierta al comedor principal. Si prefiere sentarse fuera de ese salón, hay una terraza cubierta con ventanales panorámicos y un espacio más pequeño en la planta de arriba.
 
-Antes de ver la carta, el propio nombre ya lo dice todo: "syrovarnya" significa "quesería" en ruso, y el queso es precisamente la razón de ser de este restaurante. No se trata de una tabla de quesos añadida como detalle a un menú europeo genérico, sino de un restaurante construido en torno al arte lácteo, algo que la escena gastronómica de Taskent no ha tardado en notar.
+## Los cinco quesos de la casa
 
-Lo que lo ha puesto en boca de toda la ciudad no es solo la comida, sino la experiencia completa: una sala pensada para quedarse un buen rato, una iluminación tenue perfecta para una cita y una cocina que genera conversación días después de la visita. Esa combinación de una cocina realmente buena junto con un ambiente que merece la pena arreglarse para disfrutar es poco frecuente en cualquier ciudad, y eso explica el revuelo que ha causado.
+La mozzarella y la burrata son dos de los quesos que se elaboran en el local. De la quesería también salen stracciatella, caciotta y ricotta. También sirven pasta hecha a mano y pizzas al horno.
 
-## Dónde se encuentra dentro de la ciudad
+El restaurante nació en colaboración con Arkadi Nóvikov y en julio de 2022 ya había estrenado su carta de desayunos. El chef Fakhriddin Shodiev se puso al frente de la cocina en 2023. En 2025, Syrovarnya recibió la distinción «Elección de los expertos» de la guía Ultima de Taskent.
 
-Syrovarnya está en la calle Shahrisabz, una de las arterias principales del centro de Taskent, en un tramo donde conviven propuestas gastronómicas nuevas con edificios de la época soviética. Es una calle donde una fachada de restaurante tan llamativa destaca claramente frente a sus vecinos.
+## Los platos del festival
 
-No hace falta organizar una salida especial solo para llegar hasta aquí: al estar tan cerca del circuito habitual de hoteles y lugares turísticos del centro de Taskent, encaja de forma natural en cualquier plan para salir por la noche.
+En diciembre de 2026, Shodiev preparó un menú para un festival bajo el nombre de «Generosidad rural». Uno de los platos combinaba pera asada con queso y gambas. Los otros dos eran una ensalada de trucha y unos espaguetis con rosbif.
 
-## Qué esperar en la mesa
+Los tres platos se ofrecieron solo durante el festival.
 
-En la carta aparece el queso en formas que no suelen combinarse: horneado, fundido, integrado en platos principales o servido como plato propio. La reputación del restaurante se basa en tratar los lácteos como protagonistas y no como simple acompañamiento, algo lo bastante inusual en la región como para justificar por sí solo la visita.
+## Reservas y 15 minutos de margen
 
-Más allá del queso, las reseñas coinciden en destacar el ambiente: una sala que transmite cuidado en cada detalle, con ese bullicio agradable de fondo que la convierte en una opción natural para aniversarios, primeras citas o cualquier salida nocturna que pida algo más elegante que lo informal.
+En la web del restaurante puede elegir el día y la hora de la reserva. Le guardan la mesa durante 15 minutos a partir de la hora reservada. La página de reservas de Family Garden advierte de que en determinadas fechas pueden pedirle un depósito.
 
-Al tratarse de un local de apertura reciente que todavía está definiendo su identidad, conviene tomar cualquier plato o precio concreto que se comente de segunda mano como una referencia orientativa y no como algo definitivo. Lo mejor es confirmar la oferta actual al hacer la reserva.
+## La dirección en la calle Shahrisabz
 
-## El mejor momento para ir
-
-En un restaurante para cenas románticas que además está en pleno auge de popularidad, las noches son claramente el momento estrella, cuando el ambiente por el que es conocido realmente cobra vida. Las noches de fin de semana serán la franja más solicitada, así que si se tiene flexibilidad de horario, una cena entre semana ofrece las mejores probabilidades de disfrutar de un ritmo más tranquilo.
-
-Dado su estatus de local de moda, no conviene dar por hecho que se puede llegar sin avisar y conseguir mesa de un momento a otro, especialmente un viernes o sábado por la noche.
-
-## Cómo visitarlo como un local
-
-Reserve con antelación. Un restaurante tan solicitado y tan reciente en Taskent completa rápido sus turnos de noche, y presentarse sin avisar un fin de semana es la forma más habitual en que los visitantes se quedan sin mesa.
-
-- Llame o escriba con antelación para reservar, idealmente con varios días de margen si se trata de una noche de fin de semana
-- Vista un poco por encima de lo informal, ya que este es un lugar pensado para una ocasión especial o una cita, más que para una comida rápida
-- Si existe una barrera de idioma, pida a su anfitrión o al conserje del hotel que ayude a confirmar la reserva en ruso o uzbeko, ya que esto puede facilitar mucho las cosas en Taskent
-- Vaya con ganas de comer queso, específicamente, porque este no es el lugar indicado si esa noche prefiere evitar los lácteos
-- Confirme directamente con el restaurante el horario de apertura vigente y la política de reservas antes de salir, ya que en los locales recién popularizados estos detalles pueden cambiar mientras se consolidan
-
-El error más habitual de quienes visitan restaurantes de este tipo es tratarlos como una parada informal y espontánea, al estilo de un puesto de kebab de barrio. El atractivo de Syrovarnya reside precisamente en ofrecer una experiencia cuidada y pensada para una ocasión especial; si se planifica la visita teniendo esto en cuenta, la noche resultará mucho más satisfactoria.
-
-## Cómo llegar y moverse por la zona
-
-La calle Shahrisabz se encuentra a poca distancia del centro de Taskent, por lo que un taxi o una aplicación de transporte desde la mayoría de los hoteles del centro debería dejarle allí sin mayor complicación. El tráfico en las arterias principales puede complicarse a primera hora de la noche, así que conviene calcular tiempo extra si se tiene una reserva a una hora concreta.
-
-Como con cualquier restaurante en pleno ascenso, vale la pena verificar la dirección exacta y los datos de contacto actuales antes de salir, ya que un local tan nuevo todavía puede estar ajustando su información en mapas y aplicaciones de reservas.
+Syrovarnya está en el 31B de la calle Shahrisabz, en el distrito de Mirzo Ulugbek de Taskent. En cirílico, la dirección se escribe ул. Шахрисабз, 31Б. La estación de metro Yunus Rajabiy está a unos 180 metros del restaurante. Su nombre en ruso es Сыроварня Ташкент.

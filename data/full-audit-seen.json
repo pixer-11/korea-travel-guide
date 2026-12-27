@@ -220,13 +220,13 @@
  "hong-kong-tanaka": {
   "bodyHash": "493a35329e5d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "izmir-scappi": {
   "bodyHash": "fe45a6b6b97f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "madrid-mache": {
@@ -254,9 +254,9 @@
   "result": null
  },
  "rome-terracotta-osteria-con-brace": {
-  "bodyHash": "9d6b0b2b3fe5",
+  "bodyHash": "c81f32d22506",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:03.839Z",
+  "at": "2026-12-27T09:09:33.887Z",
   "result": null
  },
  "shanghai-rolex-shanghai-masters": {
@@ -686,20 +686,10 @@
   "result": null
  },
  "beijing-arabica-baitasi-store": {
-  "bodyHash": "6df789e1c4ae",
+  "bodyHash": "16ed193cf12b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:36.078Z",
-  "result": {
-   "slug": "beijing-arabica-baitasi-store",
-   "category": "trendy",
-   "region": "Beijing",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Don't expect a big menu; % Arabica worldwide keeps things simple, focused on espresso-based drinks like lattes. Seating is minimal, too. The draw here is less about variety and more about the time you spend holding a cup in that courtyard, watching light move across old brick."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:08:19.226Z",
+  "result": null
  },
  "dubai-richard-marx": {
   "bodyHash": "78288212580c",
@@ -772,9 +762,9 @@
   "result": null
  },
  "marseille-au-bout-du-quai": {
-  "bodyHash": "0df43b34c9bf",
+  "bodyHash": "322a960de6c5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:17.770Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "hanoi-hanoi-jazztival-2026": {
@@ -2521,7 +2511,7 @@
  "hong-kong-il-presidente": {
   "bodyHash": "548ef5483188",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:09:33.887Z",
   "result": null
  },
  "incheon-edc-korea-electric-daisy-carnival": {
@@ -2531,9 +2521,9 @@
   "result": null
  },
  "kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur": {
-  "bodyHash": "790bd8a09578",
+  "bodyHash": "b3b3d71ef10d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:06.486Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "istanbul-gron-coffee": {
@@ -2555,9 +2545,9 @@
   "result": null
  },
  "mumbai-rameshwaram-cafe": {
-  "bodyHash": "21ef28e104a6",
+  "bodyHash": "11be47beb844",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:06.696Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "nagoya-asian-games-2026": {
@@ -2575,7 +2565,7 @@
  "paris-danico": {
   "bodyHash": "4cc21500e59e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "honolulu-aloha-festivals": {
@@ -2613,15 +2603,15 @@
   "result": null
  },
  "singapore-hachi-restaurant": {
-  "bodyHash": "16bb3a0bb979",
+  "bodyHash": "8f0e6e6e88b8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:08.068Z",
+  "at": "2026-12-27T09:12:27.549Z",
   "result": null
  },
  "tashkent-syrovarnya": {
-  "bodyHash": "2a23e6a9b9e2",
+  "bodyHash": "4039164f3118",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:11.270Z",
+  "at": "2026-12-27T09:09:33.887Z",
   "result": null
  },
  "tokyo-chiikawa-ramen-buta": {
@@ -2661,9 +2651,9 @@
   "result": null
  },
  "tainan-tainan-art-museum": {
-  "bodyHash": "10a7f9080744",
+  "bodyHash": "c5898ea1a106",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:09.813Z",
+  "at": "2026-12-27T09:11:23.568Z",
   "result": null
  },
  "da-nang-da-nang-museum-of-cham-sculpture": {
@@ -3787,7 +3777,7 @@
  "hong-kong-socio": {
   "bodyHash": "d0fded9e9fea",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "bengaluru-chet-faker-a-love-for-strangers-tour": {
@@ -3803,9 +3793,9 @@
   "result": null
  },
  "los-angeles-jacaranda": {
-  "bodyHash": "ba6b2aa3ffd9",
+  "bodyHash": "7dab1828f88f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:54:48.326Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "hanoi-gitex-vietnam": {
@@ -3873,9 +3863,9 @@
   }
  },
  "paris-cherry-paris": {
-  "bodyHash": "758f514d4ab2",
+  "bodyHash": "5a746c45a2c4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:54:50.621Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "madrid-shakira-residency-las-mujeres-ya-no-lloran-tour": {
@@ -4848,7 +4838,7 @@
  "istanbul-corvino": {
   "bodyHash": "9839a10d9b87",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "dubai-najwa-karam-live-in-dubai": {
@@ -4870,15 +4860,15 @@
   "result": null
  },
  "istanbul-lina-anatolian": {
-  "bodyHash": "22afd17d1ebe",
+  "bodyHash": "35da1bad5fd9",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:17.641Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "istanbul-sakhalin": {
   "bodyHash": "997e767ce056",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "jakarta-esa": {
@@ -4888,9 +4878,9 @@
   "result": null
  },
  "kuala-lumpur-bobby-s-burgers": {
-  "bodyHash": "4d40fdb14852",
+  "bodyHash": "e6abd05da1a8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:18.434Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "hong-kong-the-weeknd-after-hours-til-dawn-tour": {
@@ -4962,9 +4952,9 @@
   "result": null
  },
  "paris-le-grand-cafe": {
-  "bodyHash": "8fe6e02d5c94",
+  "bodyHash": "06418019b63a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:22.699Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "siem-reap-1932-raffles-grand-hotel-d-angkor": {
@@ -4992,9 +4982,9 @@
   "result": null
  },
  "taichung-sur": {
-  "bodyHash": "66a1000df47f",
+  "bodyHash": "bc845f55c722",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:23.981Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "new-york-tcs-new-york-city-marathon": {
@@ -5016,9 +5006,9 @@
   "result": null
  },
  "tashkent-socials": {
-  "bodyHash": "2ec1ca94ad4d",
+  "bodyHash": "36643df14d85",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:24.790Z",
+  "at": "2026-12-27T09:09:33.887Z",
   "result": null
  },
  "tashkent-shavi-coffee-roasters": {
@@ -6705,9 +6695,9 @@
   "result": null
  },
  "milan-nebbia": {
-  "bodyHash": "727eed354c49",
+  "bodyHash": "cfd8991f270b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:25.266Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "ho-chi-minh-city-miss-charm-2026": {
@@ -9713,13 +9703,13 @@
  "hong-kong-terrace-boulud": {
   "bodyHash": "f71a1e3d88aa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "istanbul-araf": {
   "bodyHash": "26c6e1e6ab0a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-27T02:50:00.336Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "istanbul-istanbul-marathon": {
@@ -9739,24 +9729,10 @@
   }
  },
  "istanbul-spago-istanbul": {
-  "bodyHash": "0a2f4e3526fb",
+  "bodyHash": "285aba818981",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:00.453Z",
-  "result": {
-   "slug": "istanbul-spago-istanbul",
-   "category": "trendy",
-   "region": "Istanbul",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Miso-glazed salmon"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Lamb tacos"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:08:19.226Z",
+  "result": null
  },
  "kansas-city-1587-prime": {
   "bodyHash": "ea218e043e79",
@@ -9781,9 +9757,9 @@
   }
  },
  "kuala-lumpur-suzie-wong": {
-  "bodyHash": "3467a198de69",
+  "bodyHash": "2b55b34906e2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:12.510Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "kuala-lumpur-tangga": {
@@ -9954,24 +9930,10 @@
   }
  },
  "shanghai-blossom": {
-  "bodyHash": "0cd6782827c6",
+  "bodyHash": "974272fe7f13",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:24.305Z",
-  "result": {
-   "slug": "shanghai-blossom",
-   "category": "restaurant",
-   "region": "Shanghai",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Confirm the opening hours at the same time; they weren't available when we checked."
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Plan on about an hour and a half at the table, longer if you add tea and a second round of dishes."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:08:19.226Z",
+  "result": null
  },
  "shanghai-china-international-import-expo-ciie": {
   "bodyHash": "a232c266a36f",
@@ -10052,24 +10014,10 @@
   "result": null
  },
  "sydney-watermans": {
-  "bodyHash": "bbb1055914d1",
+  "bodyHash": "426811e0e966",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:29.166Z",
-  "result": {
-   "slug": "sydney-watermans",
-   "category": "trendy",
-   "region": "Sydney",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "**whole roasted John Dory**"
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "**Before dinner:**"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:08:19.226Z",
+  "result": null
  },
  "tempe-filthy-animal": {
   "bodyHash": "dec8a0d24df0",
@@ -10078,20 +10026,10 @@
   "result": null
  },
  "tokyo-mia-mia-kuramae": {
-  "bodyHash": "d38b73672980",
+  "bodyHash": "c899f8260845",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:30.411Z",
-  "result": {
-   "slug": "tokyo-mia-mia-kuramae",
-   "category": "hidden-gem",
-   "region": "Tokyo",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "One drink and a sit-down takes 30 to 45 minutes."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:08:19.226Z",
+  "result": null
  },
  "tokyo-enhypen-world-tour-blood-saga": {
   "bodyHash": "73c7c0be2b44",
@@ -14013,9 +13951,9 @@
   "result": null
  },
  "london-kid": {
-  "bodyHash": "1571387bc6bd",
+  "bodyHash": "c07330996202",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:33.232Z",
+  "at": "2026-12-27T09:12:27.549Z",
   "result": null
  },
  "london-legado": {
@@ -14615,9 +14553,9 @@
   "result": null
  },
  "lyon-lello": {
-  "bodyHash": "c3497b086152",
+  "bodyHash": "6adc1015fc41",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:44.982Z",
+  "at": "2026-12-27T09:09:33.887Z",
   "result": null
  },
  "bangkok-bts-world-tour-arirang-in-bangkok": {
@@ -23406,9 +23344,9 @@
   }
  },
  "mandaluyong-pluck": {
-  "bodyHash": "410849363697",
+  "bodyHash": "bb3fa4b67ce2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:38.607Z",
+  "at": "2026-12-27T09:09:33.887Z",
   "result": null
  },
  "gangneung-ojukheon": {
@@ -29127,9 +29065,9 @@
   }
  },
  "kuala-lumpur-sabato-s-kimpton-naluria-kl": {
-  "bodyHash": "041e9a9386dc",
+  "bodyHash": "035dc059d80f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-21T18:43:19.718Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "chiang-mai-wat-phra-singh-woramahawihan": {
@@ -30614,9 +30552,9 @@
   "result": null
  },
  "milan-sogni": {
-  "bodyHash": "8def72110811",
+  "bodyHash": "48fdd1bf14d2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:36.078Z",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  },
  "amalfi-coast-villa-rufolo": {
@@ -30864,20 +30802,10 @@
   }
  },
  "milan-yapa": {
-  "bodyHash": "0151c4778fae",
+  "bodyHash": "122427a73cbf",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:36.080Z",
-  "result": {
-   "slug": "milan-yapa",
-   "category": "trendy",
-   "region": "Milan",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "YAPA recently expanded its footprint"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:08:19.226Z",
+  "result": null
  },
  "nantou-2026-sun-moon-lake-music-fireworks-festival": {
   "bodyHash": "3f0a01ae5120",
@@ -32486,20 +32414,10 @@
   "result": null
  },
  "san-sebastian-lotu": {
-  "bodyHash": "5e9cc2af967e",
+  "bodyHash": "ef87d15b2e40",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:50.565Z",
-  "result": {
-   "slug": "san-sebastian-lotu",
-   "category": "hidden-gem",
-   "region": "San Sebastian",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "lunch usually starts around 2pm and dinner rarely before 9pm"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:09:33.887Z",
+  "result": null
  },
  "samarkand-sirius-restaurant": {
   "bodyHash": "4bce98abcebb",
@@ -35701,20 +35619,10 @@
   "result": null
  },
  "kuala-lumpur-jalinan": {
-  "bodyHash": "d6a0f4b47f2f",
+  "bodyHash": "98a836c7f431",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
-  "result": {
-   "slug": "kuala-lumpur-jalinan",
-   "category": "trendy",
-   "region": "Kuala Lumpur",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "this isn't a grab-a-quick-bite spot, it's built for lingering over a cocktail between courses. The mistake visitors most often make with a place like this is treating the menu names too literally: order the nasi ulam or laksa expecting the traditional dish exactly, and you'll miss the point) come ready for the \"weaving,\" not a carbon copy."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:09:33.887Z",
+  "result": null
  },
  "los-angeles-regalade": {
   "bodyHash": "1c8aee2dd0cf",
@@ -35741,24 +35649,10 @@
   "result": null
  },
  "milan-langosteria-montenapoleone": {
-  "bodyHash": "a63f7744ff25",
+  "bodyHash": "a69507af5a6e",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
-  "result": {
-   "slug": "milan-langosteria-montenapoleone",
-   "category": "trendy",
-   "region": "Milan",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "(the honest move is to check the restaurant's own channels or a trusted booking platform immediately before you visit."
-    },
-    {
-     "type": "broken-markdown",
-     "quote": "plus a dedicated cocktail bar) a first for the Langosteria name."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:08:19.226Z",
+  "result": null
  },
  "milan-sandi": {
   "bodyHash": "8f3286e3856b",
@@ -35789,24 +35683,10 @@
   "result": null
  },
  "new-york-city-atomix": {
-  "bodyHash": "90e58e57b251",
+  "bodyHash": "7161c71c0ad5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
-  "result": {
-   "slug": "new-york-city-atomix",
-   "category": "restaurant",
-   "region": "New York",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "a 12-course tasting menu"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "with twelve courses over several hours"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:08:19.226Z",
+  "result": null
  },
  "nonthaburi-f-forever-1st-world-tour-in-bangkok": {
   "bodyHash": "1c0df3aeea81",
@@ -42677,6 +42557,12 @@
   "bodyHash": "eebf1d0ef07e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
+  "result": null
+ },
+ "paris-kubaba": {
+  "bodyHash": "644f2b293b02",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T09:08:19.226Z",
   "result": null
  }
 }

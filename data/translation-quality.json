@@ -945,11 +945,11 @@
   "at": "2026-09-06T11:17:24.129Z"
  },
  "es/beijing-arabica-baitasi-store": {
-  "hash": "3b46741a7590",
+  "hash": "de1cf87197ce",
   "score": 1,
   "registerBreak": false,
-  "worst": "Conviene confirmar ambos datos en los canales oficiales de la marca o en una aplicación de mapas ante",
-  "at": "2026-08-28T09:07:22.753Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/beijing-forbidden-city": {
   "hash": "a870a4dd1152",
@@ -4564,11 +4564,11 @@
   "at": "2026-08-15T03:28:27.825Z"
  },
  "es/milan-langosteria-montenapoleone": {
-  "hash": "0195dc5aca52",
+  "hash": "c2064fbc9b92",
   "score": 1,
   "registerBreak": false,
-  "worst": "reserva con toda la antelación que permita el sistema.",
-  "at": "2026-08-15T03:28:29.409Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/milan-piazza-del-duomo": {
   "hash": "766ecf88087c",
@@ -4599,11 +4599,11 @@
   "at": "2026-08-15T03:28:37.544Z"
  },
  "es/milan-yapa": {
-  "hash": "e7a5a95e59a3",
+  "hash": "da8529862ec7",
   "score": 1,
   "registerBreak": false,
-  "worst": "Se trata de un tramo genuinamente residencial y vivido de Milán",
-  "at": "2026-08-15T08:45:54.140Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/misano-adriatico-motogp-grand-prix-of-san-marino-and-the-rimini-riviera": {
   "hash": "580f2682f959",
@@ -5026,11 +5026,11 @@
   "at": "2026-08-15T10:39:36.303Z"
  },
  "es/new-york-city-atomix": {
-  "hash": "f851fe22d1f2",
+  "hash": "9d18aabdde93",
   "score": 1,
   "registerBreak": false,
-  "worst": "ha creado algo que se parece menos a un restaurante y más a un encargo privado",
-  "at": "2026-08-15T03:30:44.429Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/new-york-city-ci-siamo": {
   "hash": "e9256a35e877",
@@ -11802,11 +11802,11 @@
   "at": "2026-08-15T03:00:53.853Z"
  },
  "ja/milan-langosteria-montenapoleone": {
-  "hash": "6b5e323afaf1",
+  "hash": "e613ed97c1fe",
   "score": 1,
   "registerBreak": false,
-  "worst": "食前の散策に十分な距離にあります",
-  "at": "2026-08-15T06:28:33.378Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/milan-piazza-del-duomo": {
   "hash": "d846cc4b18da",
@@ -11830,11 +11830,11 @@
   "at": "2026-08-15T06:28:19.957Z"
  },
  "ja/milan-yapa": {
-  "hash": "f5c8e411ccea",
+  "hash": "364ff90bc373",
   "score": 1,
   "registerBreak": false,
-  "worst": "だからこそ、店内に足を踏み入れた瞬間の衝撃が際立つのがYAPAです。",
-  "at": "2026-08-15T03:01:00.481Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/mong-kok-beans-cafe": {
   "hash": "91ef4f9b6109",
@@ -12236,11 +12236,11 @@
   "at": "2026-08-15T03:02:40.331Z"
  },
  "ja/new-york-city-atomix": {
-  "hash": "ad4e465f3c18",
+  "hash": "6c360cc35faf",
   "score": 1,
   "registerBreak": false,
-  "worst": "皿自体がひとつの役割を担っており、これから乗る料理を引き立てるために形作られ、釉薬がかけられているのです。",
-  "at": "2026-08-15T03:02:21.889Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/new-york-city-ci-siamo": {
   "hash": "f549d522b69e",
@@ -18991,11 +18991,11 @@
   "at": "2026-08-15T02:26:49.624Z"
  },
  "ko/milan-langosteria-montenapoleone": {
-  "hash": "fa73bf140992",
+  "hash": "eff671362870",
   "score": 1,
   "registerBreak": false,
-  "worst": "주문을 하기도 전에 그 야심이 느껴지는데, 이는 이 주소지 자체에 이미 담겨 있는 셈입니다.",
-  "at": "2026-08-15T02:26:49.667Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/milan-piazza-del-duomo": {
   "hash": "0b7379008bc4",
@@ -19019,11 +19019,11 @@
   "at": "2026-08-15T10:32:52.277Z"
  },
  "ko/milan-yapa": {
-  "hash": "6d27a9359c24",
+  "hash": "9330c57cacd1",
   "score": 1,
   "registerBreak": false,
-  "worst": "이런 비알레를 따라 직접 운행하는 밀라노 트램 노선을 이용할 수도 있습니다.",
-  "at": "2026-08-15T02:27:05.893Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/mong-kok-beans-cafe": {
   "hash": "58eaa8c00341",
@@ -19453,11 +19453,11 @@
   "at": "2026-08-15T06:16:36.439Z"
  },
  "ko/new-york-city-atomix": {
-  "hash": "f014b08ee694",
+  "hash": "92fb1260ed27",
   "score": 1,
   "registerBreak": false,
-  "worst": "화려함보다는 아늑함을 택한 이런 구성 역시 좌석을 구하기 어려운 이유 중 하나입니다.",
-  "at": "2026-08-15T06:16:38.738Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/new-york-city-ci-siamo": {
   "hash": "64beabc29973",
@@ -22568,11 +22568,11 @@
   "at": "2026-09-06T11:18:08.814Z"
  },
  "zh/beijing-arabica-baitasi-store": {
-  "hash": "69efb9fe9098",
+  "hash": "12c979fd40b3",
   "score": 1,
   "registerBreak": false,
-  "worst": "而不是像往常那样开进购物中心或机场——后两者才是这个品牌通常的落脚地。",
-  "at": "2026-08-28T09:10:02.991Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/beijing-forbidden-city": {
   "hash": "aab130405f75",
@@ -25837,11 +25837,11 @@
   "at": "2026-08-15T04:04:05.787Z"
  },
  "zh/milan-langosteria-montenapoleone": {
-  "hash": "13f5703e8a43",
+  "hash": "b949b02b56c5",
   "score": 1,
   "registerBreak": false,
-  "worst": "游客在面对这类备受关注的新开业场所时常犯的错误，是以为它会像一家历史悠久的老字号餐厅那样运作",
-  "at": "2026-08-16T11:22:57.947Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/milan-piazza-del-duomo": {
   "hash": "9743ffe5c31e",
@@ -25865,11 +25865,11 @@
   "at": "2026-08-15T06:58:50.914Z"
  },
  "zh/milan-yapa": {
-  "hash": "cade52f7b50c",
+  "hash": "6b6c0357e472",
   "score": 1,
   "registerBreak": false,
-  "worst": "这是一条位于市中心东南方、绿树成荫的宽阔住宅区道路，比起标榜美食创意，这里更以日常的家常餐馆闻名",
-  "at": "2026-08-16T11:06:42.930Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/mong-kok-beans-cafe": {
   "hash": "a45e8ab9c543",
@@ -25977,11 +25977,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/mumbai-rameshwaram-cafe": {
-  "hash": "75130159e926",
+  "hash": "30a73445a582",
   "score": 1,
   "registerBreak": false,
-  "worst": "约上朋友，带上耐心，再空出肚子。在如今孟买的美食圈里，这是一条值得排的队。",
-  "at": "2026-08-20T08:26:51.510Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/nagoya-atsuta-horaiken-honten": {
   "hash": "2b1e7c9e3fb3",
@@ -32074,11 +32074,11 @@
   "at": "2026-11-02T08:11:31.783Z"
  },
  "ko/beijing-arabica-baitasi-store": {
-  "hash": "e551264ee599",
+  "hash": "b7e431e5a2bb",
   "score": 1,
   "registerBreak": false,
-  "worst": "최근 몇 년 사이 이 일대는 오래된 건물을 고쳐 쓰는 재생 공간의 작은 전시장으로 조용히 탈바꿈했습니다.",
-  "at": "2026-12-21T07:35:22.408Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/abu-dhabi-lewis-capaldi-and-zara-larsson-abu-dhabi-gp-after-race-concert": {
   "hash": "d7f529f6d979",
@@ -33779,7 +33779,7 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/hong-kong-simple-plan-bigger-than-you-think-tour": {
   "hash": "b1cc32cb7ad1",
@@ -33807,7 +33807,7 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/hong-kong-vaundy-asia-arena-tour-horo-in-hong-kong": {
   "hash": "c6cbce5ddcf6",
@@ -33947,7 +33947,7 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:09:33.887Z"
  },
  "ko/iloilo-jaro-metropolitan-cathedral-of-st-elizabeth-of-hungary-national-shrine-of": {
   "hash": "1a2e818eef5f",
@@ -34031,7 +34031,7 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/istanbul-gron-coffee": {
   "hash": "ff936da76897",
@@ -34080,7 +34080,7 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/istanbul-sankai-by-nagaya": {
   "hash": "1a4ee52015a9",
@@ -34097,11 +34097,11 @@
   "at": "2026-10-12T10:43:58.082Z"
  },
  "ko/istanbul-spago-istanbul": {
-  "hash": "86167376b586",
+  "hash": "cbc03f174ee7",
   "score": 1,
   "registerBreak": false,
-  "worst": "확인된 영업시간 정보는 아직 받지 못했으며, 루프톱 운영은 계절과 날씨에 따라 달라질 수 있습니다.",
-  "at": "2026-10-12T10:44:08.060Z"
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/hue-hue-festival-2026-autumn-festival": {
   "hash": "37f85588ef6d",
@@ -34136,7 +34136,7 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/ho-chi-minh-city-hai-s-restaurant": {
   "hash": "e3ad84cd8327",
@@ -34374,7 +34374,7 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/izmir-agora-of-smyrna": {
   "hash": "d50daaafd4b2",
@@ -34577,7 +34577,7 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/kanazawa-kanazawa-castle-park": {
   "hash": "76205a731add",
@@ -45441,126 +45441,126 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:09:33.887Z"
  },
  "es/hong-kong-il-presidente": {
   "hash": "b461d9a3ad28",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:09:33.887Z"
  },
  "zh/hong-kong-il-presidente": {
   "hash": "e91a85fba6cc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:09:33.887Z"
  },
  "ja/hong-kong-socio": {
   "hash": "f5219a5562e0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/hong-kong-socio": {
   "hash": "6ff8a9c8a836",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/hong-kong-socio": {
   "hash": "b432b7557d5a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/hong-kong-tanaka": {
   "hash": "b3f7f2f872a4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/hong-kong-tanaka": {
   "hash": "3ea3b776496b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/hong-kong-tanaka": {
   "hash": "7ed1bc643a78",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/hong-kong-terrace-boulud": {
   "hash": "af530b1d4de5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/hong-kong-terrace-boulud": {
   "hash": "4d33f25f5ee5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/hong-kong-terrace-boulud": {
   "hash": "be534e1d8e35",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/istanbul-araf": {
   "hash": "bdade1714842",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/istanbul-araf": {
   "hash": "b0f845e98b93",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/istanbul-araf": {
   "hash": "58df36de34de",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/istanbul-corvino": {
   "hash": "8a53b7fdf0c6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/istanbul-corvino": {
   "hash": "f76dd3327c97",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/istanbul-corvino": {
   "hash": "ec599bec592d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/istanbul-little-pika": {
   "hash": "cd503ef1afcc",
@@ -45588,42 +45588,42 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/istanbul-sakhalin": {
   "hash": "ad60fdf08966",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/istanbul-sakhalin": {
   "hash": "6d92fd41f6f1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/izmir-scappi": {
   "hash": "79ccf1447a47",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/izmir-scappi": {
   "hash": "407475a05e51",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/izmir-scappi": {
   "hash": "b58612c180dd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/rome-tribuna-campitelli": {
   "hash": "2fe2ee2f1b3e",
@@ -45658,28 +45658,28 @@
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ja/paris-danico": {
   "hash": "3b338ddf94b0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "es/paris-danico": {
   "hash": "01cabb142c3c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/paris-danico": {
   "hash": "a23c39b12815",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T02:50:00.336Z"
+  "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/paris-hando-champs-elysees": {
   "hash": "d6d3e115109b",
@@ -50573,5 +50573,789 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
+ },
+ "ja/beijing-arabica-baitasi-store": {
+  "hash": "9868af7b8145",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/istanbul-lina-anatolian": {
+  "hash": "6e643870dfe3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/istanbul-lina-anatolian": {
+  "hash": "8a42fc81c453",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/istanbul-lina-anatolian": {
+  "hash": "232ba49fd5ae",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/istanbul-lina-anatolian": {
+  "hash": "75e7f056e7c6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/istanbul-spago-istanbul": {
+  "hash": "1d0b8e41b9fb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/istanbul-spago-istanbul": {
+  "hash": "ca3c899f9305",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/istanbul-spago-istanbul": {
+  "hash": "96863dc5c721",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/kuala-lumpur-bobby-s-burgers": {
+  "hash": "81e61d58022d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/kuala-lumpur-bobby-s-burgers": {
+  "hash": "2071419c56ec",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/kuala-lumpur-bobby-s-burgers": {
+  "hash": "ace1628a6502",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/kuala-lumpur-bobby-s-burgers": {
+  "hash": "6e1fed1d9a67",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/kuala-lumpur-jalinan": {
+  "hash": "406da26de529",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ja/kuala-lumpur-jalinan": {
+  "hash": "161c71e33102",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "es/kuala-lumpur-jalinan": {
+  "hash": "01f2e5110052",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "zh/kuala-lumpur-jalinan": {
+  "hash": "b3ac1f569834",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ko/kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur": {
+  "hash": "7474bdf59334",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur": {
+  "hash": "142ab9a27bb2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur": {
+  "hash": "8f2b8b25a21d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur": {
+  "hash": "30e83a4e50b8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/kuala-lumpur-sabato-s-kimpton-naluria-kl": {
+  "hash": "8ca07e056d5d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/kuala-lumpur-sabato-s-kimpton-naluria-kl": {
+  "hash": "a6b2c797cdaa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/kuala-lumpur-sabato-s-kimpton-naluria-kl": {
+  "hash": "e29da7145a4a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/kuala-lumpur-sabato-s-kimpton-naluria-kl": {
+  "hash": "25f798a17eda",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/kuala-lumpur-suzie-wong": {
+  "hash": "936f52c4d215",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/kuala-lumpur-suzie-wong": {
+  "hash": "3239d867cbb1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/kuala-lumpur-suzie-wong": {
+  "hash": "d35c4df19ad2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/kuala-lumpur-suzie-wong": {
+  "hash": "11480b16fac6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/london-kid": {
+  "hash": "f3ab4ff739b0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:12:27.549Z"
+ },
+ "ja/london-kid": {
+  "hash": "7dae27387465",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:12:27.549Z"
+ },
+ "es/london-kid": {
+  "hash": "8e52a21ad33c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:12:27.549Z"
+ },
+ "zh/london-kid": {
+  "hash": "dc63ac27fcc8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:12:27.549Z"
+ },
+ "ko/los-angeles-jacaranda": {
+  "hash": "6665e08ecfa9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/los-angeles-jacaranda": {
+  "hash": "10a1e859d644",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/los-angeles-jacaranda": {
+  "hash": "96fc5946c725",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/los-angeles-jacaranda": {
+  "hash": "755955a74d84",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/lyon-lello": {
+  "hash": "4c2ffd945ad1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ja/lyon-lello": {
+  "hash": "69e8cf6d897f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "es/lyon-lello": {
+  "hash": "9d5d56b894c5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "zh/lyon-lello": {
+  "hash": "1fcad6f61c5b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ko/mandaluyong-pluck": {
+  "hash": "b8e4506ab9f2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ja/mandaluyong-pluck": {
+  "hash": "c36160f5e654",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "es/mandaluyong-pluck": {
+  "hash": "bc35c5f53b1f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "zh/mandaluyong-pluck": {
+  "hash": "28c30db34268",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ko/marseille-au-bout-du-quai": {
+  "hash": "67ea0045e238",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/marseille-au-bout-du-quai": {
+  "hash": "1d7878bed7d2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/marseille-au-bout-du-quai": {
+  "hash": "e009d3421f5a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/marseille-au-bout-du-quai": {
+  "hash": "9354b621ea79",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/milan-nebbia": {
+  "hash": "c715e4e01a48",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/milan-nebbia": {
+  "hash": "e26d2ffb668a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/milan-nebbia": {
+  "hash": "fb8dcdf293aa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/milan-nebbia": {
+  "hash": "d73716af7a28",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/milan-sogni": {
+  "hash": "2cc7c2fe7565",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/milan-sogni": {
+  "hash": "6f37c7ddcc3b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/milan-sogni": {
+  "hash": "a77b9edcd169",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/milan-sogni": {
+  "hash": "d3cb4d70aa15",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/mumbai-rameshwaram-cafe": {
+  "hash": "888730a6eb9a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/mumbai-rameshwaram-cafe": {
+  "hash": "f1609e786e47",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/mumbai-rameshwaram-cafe": {
+  "hash": "61026d516ab4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/new-york-city-atomix": {
+  "hash": "e62f173b0569",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/paris-cherry-paris": {
+  "hash": "39111c3cbaec",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/paris-cherry-paris": {
+  "hash": "af4f2186266b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/paris-cherry-paris": {
+  "hash": "ccf63570b763",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/paris-cherry-paris": {
+  "hash": "f5478a0316e7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/paris-kubaba": {
+  "hash": "a987baf1a4fa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/paris-kubaba": {
+  "hash": "3a9d4877a1b0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/paris-kubaba": {
+  "hash": "edd283c5c746",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/paris-kubaba": {
+  "hash": "80ed3cafc3ca",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/paris-le-grand-cafe": {
+  "hash": "3ed0f96c9b29",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/paris-le-grand-cafe": {
+  "hash": "08b907d1a5a9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/paris-le-grand-cafe": {
+  "hash": "a8f38264f41c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/paris-le-grand-cafe": {
+  "hash": "d5503299bb91",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/rome-terracotta-osteria-con-brace": {
+  "hash": "e26bffae7ceb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ja/rome-terracotta-osteria-con-brace": {
+  "hash": "418ce8339263",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "es/rome-terracotta-osteria-con-brace": {
+  "hash": "6b6be54de4d9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "zh/rome-terracotta-osteria-con-brace": {
+  "hash": "6c131164d751",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ko/san-sebastian-lotu": {
+  "hash": "53a716db3db0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ja/san-sebastian-lotu": {
+  "hash": "8bbfa17a5117",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "es/san-sebastian-lotu": {
+  "hash": "a9badabe4af0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "zh/san-sebastian-lotu": {
+  "hash": "950f25c95915",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ko/shanghai-blossom": {
+  "hash": "706cda8fc3eb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/shanghai-blossom": {
+  "hash": "a9f34e49dd76",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/shanghai-blossom": {
+  "hash": "e13df5d0fb95",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/shanghai-blossom": {
+  "hash": "e7e768929cbb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/singapore-hachi-restaurant": {
+  "hash": "e6f5812cb157",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:12:27.549Z"
+ },
+ "ja/singapore-hachi-restaurant": {
+  "hash": "e0b41adba5b6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:12:27.549Z"
+ },
+ "es/singapore-hachi-restaurant": {
+  "hash": "a2ec7b5d0a6a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:12:27.549Z"
+ },
+ "zh/singapore-hachi-restaurant": {
+  "hash": "f3c13f5e10e0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:12:27.549Z"
+ },
+ "ko/sydney-watermans": {
+  "hash": "6005605da378",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/sydney-watermans": {
+  "hash": "9c69e7e96745",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/sydney-watermans": {
+  "hash": "9538ae7fe824",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/sydney-watermans": {
+  "hash": "8b9abfbeb251",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/taichung-sur": {
+  "hash": "626ec49bc3a6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/taichung-sur": {
+  "hash": "41a54436e9a3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/taichung-sur": {
+  "hash": "31eb35e85125",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/taichung-sur": {
+  "hash": "bcc050d6ddc7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/tashkent-socials": {
+  "hash": "70761a0dcb1a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ja/tashkent-socials": {
+  "hash": "d2acc18680e1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "es/tashkent-socials": {
+  "hash": "c3b9d138481a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "zh/tashkent-socials": {
+  "hash": "b6057675900c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ko/tashkent-syrovarnya": {
+  "hash": "54bf2286e9c2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ja/tashkent-syrovarnya": {
+  "hash": "28ed5f24b0fa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "es/tashkent-syrovarnya": {
+  "hash": "bded86f116da",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "zh/tashkent-syrovarnya": {
+  "hash": "a6340cfe189b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:09:33.887Z"
+ },
+ "ko/tokyo-mia-mia-kuramae": {
+  "hash": "8e90f818ed42",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ja/tokyo-mia-mia-kuramae": {
+  "hash": "2fdf13389dac",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "es/tokyo-mia-mia-kuramae": {
+  "hash": "2a7730093aba",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "zh/tokyo-mia-mia-kuramae": {
+  "hash": "78a02b268a3b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:08:19.226Z"
+ },
+ "ko/tainan-tainan-art-museum": {
+  "hash": "a0eaae037ac7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:11:23.568Z"
+ },
+ "ja/tainan-tainan-art-museum": {
+  "hash": "782b234f50a9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:11:23.568Z"
+ },
+ "es/tainan-tainan-art-museum": {
+  "hash": "b34bbcefe478",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:11:23.568Z"
+ },
+ "zh/tainan-tainan-art-museum": {
+  "hash": "affa1f54bbcb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:11:23.568Z"
  }
 }

@@ -1,25 +1,25 @@
 ---
 title: 'Cherry: Paris Travel Guide'
-description: Cherry Paris is the Italian-American trattoria that's currently one of the hardest reservations in the city, known for glossy red banquettes, retro neon and a Manhattan-trattoria energy rare on the Paris restaurant map.
+description: Cherry in Paris serves Italian-American food and cocktails. The first sitting has a jazz feel, the second is livelier, and the bar takes walk-ins.
 country: France
 region: Paris
 category: trendy
 pubDate: '2026-09-09'
 tags:
   - paris
-  - new & trending
-quickAnswer: Cherry Paris is the Italian-American trattoria that's currently one of the hardest reservations in the city, known for glossy red banquettes, retro neon and a Manhattan-trattoria energy rare on the Paris restaurant map. Come for fresh pasta, burrata and New York-style cocktails, and book ahead since it's trending hard right now. Confirm current hours and reservation policy directly before you go, as both are likely to shift as demand grows.
+  - local restaurant
+quickAnswer: Cherry is an Italian-American restaurant and cocktail bar at 1 Rue du Sabot in the sixth arrondissement of Paris. The first sitting has a jazz atmosphere and the second is livelier. Dress smartly, as the restaurant has an explicit dress code. Reserve dinner through the restaurant's website, or drop in for a drink at the bar, where seats are limited.
 faq:
-  - q: Do I need a reservation at Cherry Paris?
-    a: Yes, book ahead. It's described as one of the trending spots shaking up the Paris scene right now, which typically means limited walk-in availability, especially in the evenings.
-  - q: What is Cherry Paris known for on the menu?
-    a: Fresh pasta and creamy burrata are the standout dishes, paired with a list of New York-style cocktails rather than a traditional Italian wine list.
-  - q: What's the vibe like at Cherry Paris?
-    a: 'It''s styled like a Manhattan trattoria: glossy red banquettes, retro neon lighting, and an Italian-American energy that''s distinct from a classic French bistro or Roman-style trattoria.'
-  - q: What are Cherry Paris's opening hours?
-    a: The restaurant opened recently, so its hours may still change. Check the restaurant's official page or call ahead before planning your visit.
-  - q: Is Cherry Paris good for a group or a date?
-    a: Both work, but its shareable starters like burrata and its cocktail-forward bar suit a group or a lively couple's night out better than a quiet, intimate dinner.
+  - q: Where is Cherry in Paris?
+    a: It's at 1 Rue du Sabot in the sixth arrondissement.
+  - q: Which sitting should I choose?
+    a: The first has a jazz atmosphere. Choose the second if you prefer a livelier room.
+  - q: Can I come just for a cocktail without booking?
+    a: Yes. The bar welcomes people without a reservation for drinks, although it has few seats.
+  - q: Is there a dress code?
+    a: Yes. The restaurant requires smart, elegant clothes.
+  - q: What does the kitchen recommend?
+    a: The house highlights pasta with vodka sauce, cacio e pepe and a New York-style Caesar salad. The meatballs are made in-house.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/514034313_7EvZAVPngbb6bbbz_rxXDkKr3LoBXcfe2xRJ8lisXMU.jpg
@@ -29,59 +29,44 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJNY2rw0Zx5kcRBP6tXIx1pug
+  name: Cherry Paris
+  address: 1 Rue du Sabot, 75006 Paris, France
+  rating: 4
+  userRatingsTotal: 187
+  googleMapsUrl: https://maps.google.com/?cid=16764215908644027908&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 48.8530971
+  lng: 2.3314779999999997
+  phone: +33 1 85 09 62 00
+  openingHours:
+    - 'Monday: 7:00 PM – 2:00 AM'
+    - 'Tuesday: 7:00 PM – 2:00 AM'
+    - 'Wednesday: 7:00 PM – 2:00 AM'
+    - 'Thursday: 7:00 PM – 2:00 AM'
+    - 'Friday: 7:00 PM – 2:00 AM'
+    - 'Saturday: 7:00 PM – 2:00 AM'
+    - 'Sunday: 12:00 – 4:00 PM, 7:00 PM – 2:00 AM'
 ---
 
-## What Cherry actually is
+Cherry Paris is Indie Group's Italian-American restaurant and cocktail bar in Saint-Germain-des-Prés. Designer Sarita Posada furnished the dining room with banquettes and used dark wood, velvet and subdued lighting throughout the space.
 
-Cherry Paris is not a classic Roman trattoria transplanted to France. It's an Italian-American room, closer in spirit to a Manhattan supper club than to a neighborhood osteria in Rome or Naples.
+## Choosing a sitting on Rue du Sabot
 
-The look does the talking before the food arrives: glossy red banquettes, neon signage with a retro glow, low lighting that flatters everyone. It reads like a set built for a night out rather than a quiet dinner, which is exactly the point.
+Cherry opened in autumn 2025 at 1 Rue du Sabot, in the sixth arrondissement of Paris. In January 2026, Paris Capitale put the dining room's capacity at 70 guests.
 
-That Italian-American identity matters for how you should approach the menu and the mood. Think red-sauce confidence and cocktail-bar polish, not delicate tasting-menu restraint.
+The dinner reservation link on Cherry's website takes you to SevenRooms. The restaurant describes the first sitting as having a jazz atmosphere and the second as livelier. Choose the later sitting if you prefer a more animated dining room. Cherry requires smart, elegant clothing at both sittings.
 
-## The pasta and the burrata
+## Vodka pasta and New York-style Caesar salad
 
-The kitchen's reputation rests on fresh pasta and creamy burrata, the two dishes that keep coming up whenever the restaurant gets mentioned. This isn't a place chasing novelty for its own sake; it's leaning into comfort food done with visible care.
+Chef Oscar Aviles Santana runs the kitchen. Among the Italian-American dishes Cherry recommends are two pasta dishes, one with vodka sauce and the other cacio e pepe, with cheese and pepper.
 
-Expect the burrata to arrive as a starter built for sharing, the kind of dish that anchors a table while everyone studies the rest of the menu. Pasta here is the main event, not a filler course before a protein.
+The restaurant also singles out its New York-style Caesar salad. Indie Group's recommendations include the meatballs, which the kitchen makes in-house. Buffalo mozzarella also appears on the restaurant's published menu.
 
-Treat the menu description as a starting point. Check Cherry's current offerings and pricing before booking, since a trending new opening like this one tends to tweak its menu in the first year.
+## A drink without a dinner reservation
 
-## New York-style cocktails at the bar
+You can stop at the bar for a drink without a dinner reservation or a separate booking for the bar. There are only a few seats at the bar, so the restaurant advises calling ahead if you would like to sit down for a drink.
 
-Pasta alone doesn't explain a Manhattan-trattoria comparison. The drinks program does the rest of the work, built around New York-style cocktails rather than a strictly Italian aperitivo list.
-
-That combination, an Italian-American kitchen paired with a cocktail bar built on American bar craft, is unusual enough in Paris to be part of the draw on its own. If you're the type who plans a night around the bar as much as the table, Cherry is built for you.
-
-## Reading the room: banquettes, neon and why it photographs so well
-
-Restaurants that trend fast usually have a look built for a phone camera as much as a plate. Cherry fits that pattern without apology.
-
-The red banquettes and neon lighting aren't incidental decor choices; they're the visual signature that circulates online and pulls in first-time visitors. If you've seen a photo of the place before reading this, that's likely why.
-
-Go in expecting a room designed to be noticed, and you won't be disappointed or surprised by the crowd doing exactly that around you.
-
-## Booking a table before it's gone
-
-Cherry is described as currently shaking up the Paris restaurant scene, which is industry shorthand for one thing: reservations move fast.
-
-A few practical points to work from:
-
-- Treat this as a book-ahead restaurant, not a walk-in option, especially for evening slots.
-- Call or use the restaurant's official booking channel directly rather than relying on third-party listings, which can lag on availability.
-- Confirm opening days and service times before you go, as new restaurants sometimes adjust their hours in the first few months.
-- If you can't get a prime-time table, ask about earlier or later seatings, a common workaround at trending spots with fixed table counts.
-
-## Ordering like you belong there
-
-The move at a room like Cherry is to let the burrata set the pace rather than treat it as a throwaway starter. Order it to share, then build the pasta course around what the table actually wants, not what looks best for a photo.
-
-On drinks, lean into the New York-style cocktail list rather than defaulting to wine, since that's the part of the concept doing something genuinely different for Paris. Ask the bar staff which cocktail is closest to the room's signature; a bar built around a specific style usually has one or two drinks it's proudest of.
-
-Dress for a night out rather than a casual dinner. The banquettes-and-neon styling suggests a crowd that's dressed up a notch, and blending in is easier than standing out in the wrong direction.
-
-## Getting there and making an evening of it
-
-Before you leave, check which Métro station is closest to Cherry's listed address. Paris's central arrondissements are well served by multiple lines, and a trending restaurant like this is very likely to sit within easy walking distance of one.
-
-Build in time before or after for a walk through whichever neighborhood Cherry sits in; a room this styled usually keeps company with other bars and restaurants worth a look on the same street or the next one over. Treat the reservation as the anchor for the evening, not the whole plan.
+The bar serves its own house cocktails alongside the New York classics highlighted by Indie Group. The list includes a Dirty Martini, a Negroni and an Old Fashioned. Indie Group also draws attention to the restaurant's wine cellar and its selection of wines.

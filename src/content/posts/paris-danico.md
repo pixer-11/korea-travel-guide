@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJP-sdWztu5kcRmKJqBJVhzfw
+  name: Danico
+  address: 6 Rue Vivienne, 75002 Paris, France
+  rating: 4.6
+  userRatingsTotal: 1283
+  googleMapsUrl: https://maps.google.com/?cid=18216323360435643032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 48.8671334
+  lng: 2.3393262
+  priceLevel: 2
+  phone: +33 1 42 21 93 71
+  openingHours:
+    - 'Monday: 5:00 PM – 2:00 AM'
+    - 'Tuesday: 5:00 PM – 2:00 AM'
+    - 'Wednesday: 5:00 PM – 2:00 AM'
+    - 'Thursday: 5:00 PM – 2:00 AM'
+    - 'Friday: 5:00 PM – 2:00 AM'
+    - 'Saturday: 5:00 PM – 2:00 AM'
+    - 'Sunday: 5:00 PM – 2:00 AM'
 ---
 
 Danico is a cocktail bar behind the Italian restaurant Daroco Bourse in Paris’s second arrondissement. Bartender Nico de Soto co-founded the bar, which opened in 2016.

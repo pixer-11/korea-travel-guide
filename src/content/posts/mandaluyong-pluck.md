@@ -1,25 +1,25 @@
 ---
 title: 'Pluck: Where to Eat in Mandaluyong'
-description: Pluck is a rotisserie chicken restaurant in NBS Park, Mandaluyong, built around koji-marinated chicken and a curated wine list.
+description: Pluck in Mandaluyong serves rotisserie chicken brined overnight and marinated in shio koji, with house-made flatbread and natural wines.
 country: Philippines
 region: Mandaluyong
 category: restaurant
 pubDate: '2026-09-02'
 tags:
   - mandaluyong
-  - new & trending
-quickAnswer: Pluck is a rotisserie chicken restaurant in NBS Park, Mandaluyong, built around koji-marinated chicken and a curated wine list. It's a newly opened, fast-rising spot for a relaxed but elevated dinner rather than a quick-service chicken joint. Book ahead if you can and confirm current hours before heading over, since new openings shift their schedules in the first months.
+  - local restaurant
+quickAnswer: Pluck is a rotisserie and wine bar in Mandaluyong, Philippines, with an open kitchen. In January 2026, Tatler previewed the signature rotisserie chicken with charred cabbage, chimichurri and chicken jus. The kitchen brines the chicken overnight before marinating it in shio koji and roasting it on a spit. The wine list includes natural wines.
 faq:
-  - q: Where exactly is Pluck located?
-    a: It's in NBS Park, a mixed-use development in Mandaluyong. Search "Pluck" directly on Google Maps since it's a recent opening and signage details are still settling.
-  - q: Do I need a reservation?
-    a: Booking ahead is the safer move at this popular new spot, especially for dinner on weekends. Call ahead or check their social channels before you go.
-  - q: What's the signature dish?
-    a: Koji-marinated rotisserie chicken, roasted until the skin is golden and deeply savory, paired with a curated wine list.
-  - q: What should I confirm before visiting?
-    a: Opening hours and reservation policy. New restaurants in Metro Manila often adjust both in their first few months, so don't rely on secondhand info.
-  - q: Is Pluck good for a casual meal or a special occasion?
-    a: Both work, but the wine pairing focus and elevated setting make it better suited to a relaxed date night or small group dinner than a quick solo meal.
+  - q: What kind of restaurant is Pluck in Mandaluyong?
+    a: It combines a rotisserie with a wine bar. The dining room has steel seating, warm orange lighting and an open kitchen.
+  - q: How is the roast chicken prepared?
+    a: In January 2026, Supernatural Wine described how the kitchen brines the chicken overnight and marinates it in shio koji before roasting. Tatler's preview listed charred cabbage, chicken jus and chimichurri alongside it.
+  - q: What else was on the menu?
+    a: In January 2026, Tatler previewed house-made flatbread with bonito butter and a cake of radish and potato with nduja salsa. Dessert included burnt-honey panna cotta with granita.
+  - q: Does Pluck serve natural wine?
+    a: Natural wines were on the list in January 2026. Butz Tenchavez put together the drinks selection for the opening.
+  - q: Who was behind the opening menu?
+    a: Tatler's January 2026 preview named Pat Curitana of Los Tacos and Ralph Sy as the chefs.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/2777214_efj_7sp7H-K3GwUSNOWh7bzjGEvDxGxbabhZIsFgNKI.jpg
@@ -29,38 +29,45 @@ heroImage:
   focus:
     x: 55
     'y': 50
+updatedDate: '2026-12-27'
+place:
+  id: ChIJm9VD3m7JlzMRJOKsKIVRraI
+  name: Pluck
+  address: 125 Pioneer St, Mandaluyong City, 1550 Metro Manila, Philippines
+  rating: 4.2
+  userRatingsTotal: 150
+  googleMapsUrl: https://maps.google.com/?cid=11722115037470188068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 14.572047
+  lng: 121.053462
+  priceLevel: 2
+  phone: +63 936 922 4438
+  openingHours:
+    - 'Monday: 5:00 – 11:00 PM'
+    - 'Tuesday: 11:00 AM – 3:00 PM, 5:00 – 11:00 PM'
+    - 'Wednesday: 11:00 AM – 3:00 PM, 5:00 – 11:00 PM'
+    - 'Thursday: 11:00 AM – 3:00 PM, 5:00 PM – 12:00 AM'
+    - 'Friday: 11:00 AM – 12:00 AM'
+    - 'Saturday: 11:00 AM – 12:00 AM'
+    - 'Sunday: 11:00 AM – 10:00 PM'
 ---
 
-## What Pluck actually is
+At Pluck in Mandaluyong, the kitchen brines its signature chicken overnight, then marinates it in shio koji before roasting it on a spit. Supernatural Wine described the two stages of preparation in January 2026, in its guide to Metro Manila restaurants serving natural wine. Pluck doubles as a rotisserie and a wine bar.
 
-Pluck is not another fast-casual rotisserie counter. It's a sit-down restaurant in NBS Park, Mandaluyong, built around a single technique done well: koji-marinated chicken, roasted until the skin turns deep gold.
+## What comes with the roast chicken
 
-Koji, the fermented rice culture used in miso and sake production, breaks down the meat's proteins slowly. The result is a bird that's noticeably more tender than a standard rotisserie chicken, with a savory depth that plain salt-and-herb marinades don't reach.
+In January 2026, Tatler announced a 9 January opening for Pluck and named Pat Curitana of Los Tacos and Ralph Sy as the chefs. Tatler's preview described the chefs' signature dish as koji-marinated rotisserie chicken served with charred cabbage, chimichurri and chicken jus.
 
-The kitchen pairs that chicken with a curated wine list, a detail that signals intent. This is a restaurant angling for a relaxed-but-elevated dinner crowd, not a grab-and-go stop.
+Pluck serves dinner, and in August 2026 the Manila Bulletin also reported on Sunday lunch here. Check the opening hours with the restaurant itself before you plan a daytime visit.
 
-## Finding it in NBS Park
+## Flatbread, potato cake and burnt honey
 
-NBS Park is a mixed-use development in Mandaluyong, and Pluck sits among its dining strip. As a recent opening, exact signage and unit numbers are still settling in, so search for it by name on Google Maps or Waze rather than relying on a street address alone.
+In its January 2026 preview, Tatler listed house-made flatbread served with bonito butter. The chefs also combined radish and potato in a savoury cake and served it with nduja salsa.
 
-Because it's new, treat the practical details as fluid:
+For dessert, the preview featured burnt-honey panna cotta with granita.
 
-- Confirm current opening hours directly before you go
-- Call or check their social channels for reservation policy
-- Ask whether walk-ins are accepted on weeknights versus weekends
+## Natural wine and an open kitchen
 
-Newly opened restaurants in Metro Manila often adjust hours and booking rules within the first few months, so don't assume last week's information still holds.
+In its January 2026 opening preview, Tatler credited Butz Tenchavez of Toka Wine with selecting the drinks for Pluck. Supernatural Wine reported that the wine list included natural wines.
 
-## Ordering like it's a wine dinner, not a chicken shop
-
-Treat the pairing as the point. Pluck's wine list is curated, meaning the by-the-glass selection is likely chosen specifically to cut through the richness of koji-roasted skin and fat.
-
-Ask your server for their pairing suggestion rather than defaulting to a familiar label. A curated list at a rotisserie-focused restaurant usually reflects deliberate choices by someone who tasted the chicken against each bottle first.
-
-Come hungry enough to share a whole bird if the format allows it. Rotisserie chicken restaurants built around a single centerpiece protein tend to reward ordering the full portion rather than splitting attention across too many small plates.
-
-## Why it's worth the trip now
-
-Pluck is early in its life as a restaurant, which cuts both ways. You get to try it before it's fully discovered and adjusts pricing or menu scope, but you also should expect some rough edges typical of a new opening: shifting hours, evolving reservation systems, occasional sold-out nights.
-
-Go in with that expectation and you'll likely leave impressed by the chicken itself. The koji marination is the technical bet the whole restaurant is built on, and it's an unusual enough approach in Manila's rotisserie scene to make Pluck worth seeking out on its own merits, wine list aside.
+In May 2026, Dito sa Pilipinas described Pluck's intimate dining room, with warm orange lighting and steel seats. The kitchen opens directly onto the dining area.

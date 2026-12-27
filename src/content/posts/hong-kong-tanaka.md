@@ -25,6 +25,26 @@ aiGenerated: true
 draft: false
 photoless: true
 updatedDate: '2026-12-27'
+place:
+  id: ChIJqQHoe7UBBDQRio_NHZTMTWo
+  name: Tanaka
+  address: 92 Wellington St, Central, Hong Kong Island, Hong Kong
+  rating: 5
+  userRatingsTotal: 7
+  googleMapsUrl: https://maps.google.com/?cid=7660003477754318730&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 22.2827895
+  lng: 114.1545558
+  priceLevel: 4
+  phone: +852 2122 9009
+  openingHours:
+    - 'Monday: 6:30 – 11:00 PM'
+    - 'Tuesday: 6:30 – 11:00 PM'
+    - 'Wednesday: 6:30 – 11:00 PM'
+    - 'Thursday: 6:30 – 11:00 PM'
+    - 'Friday: 6:30 – 11:00 PM'
+    - 'Saturday: 6:30 – 11:00 PM'
+    - 'Sunday: Closed'
 ---
 
 At TANAKA in Hong Kong, chef Satoru Tanaka buys whole cattle and serves different cuts from the same animal in a 12-course Wagyu omakase. The meal progresses from seasonal dishes to beef sushi, grilled dishes, rice and steak.

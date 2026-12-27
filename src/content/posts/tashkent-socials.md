@@ -1,25 +1,25 @@
 ---
 title: 'Socials: Tashkent Travel Guide'
-description: Socials is an all-day cafe in Tashkent built for the camera as much as the appetite, known for full meals and elaborate desserts that circulate constantly on local Instagram feeds.
+description: Socials on Taras Shevchenko Street in Tashkent serves breakfasts and elaborate desserts. The café has outdoor seating and a children's play area downstairs.
 country: Uzbekistan
 region: Tashkent
 category: trendy
 pubDate: '2026-09-16'
 tags:
   - tashkent
-  - new & trending
-quickAnswer: Socials is an all-day cafe in Tashkent built for the camera as much as the appetite, known for full meals and elaborate desserts that circulate constantly on local Instagram feeds. It draws a mixed crowd of Tashkent regulars and visiting travelers looking for a social hangout rather than a quick coffee stop. Go for lunch or dessert on a weekday if you want a table without a wait; confirm current hours and whether reservations are taken before you go.
+  - local restaurant
+quickAnswer: Socials is a breakfast and dessert café at 38 Taras Shevchenko Street in Tashkent. The café has outdoor seating and two indoor levels, with seats beside the children’s play area in the basement. Spotted by Locals writer Malika Baratova recommends the tres leches cake, though she found it exceptionally sweet.
 faq:
-  - q: Where is Socials located in Tashkent?
-    a: It's in one of Tashkent's newer, redeveloped commercial districts alongside other contemporary cafes and restaurants. Confirm the exact address before you go, as details on recently-opened spots can shift.
-  - q: Does Socials take reservations?
-    a: Call ahead if you're visiting as a group or during weekend afternoons, when demand for tables is highest. Walk-ins are likely fine on quieter weekdays.
-  - q: What's the best time to visit to avoid a wait?
-    a: Weekday lunch, before the after-work crowd arrives, is generally your safest bet. Weekend afternoons see the heaviest dessert-crowd traffic.
-  - q: What should I order at Socials?
-    a: The desserts are the standout, elaborate and built for sharing, so consider ordering one alongside your main rather than saving it for last. Ask staff about the current specials.
-  - q: How do I pay and is tipping expected?
-    a: Card payment is standard, but keep some cash (som) as backup. Tipping isn't mandatory but rounding up or leaving a small amount is appreciated.
+  - q: Which Socials in Tashkent has a children's play area?
+    a: The café at 38 Taras Shevchenko Street has a play area in the basement, with extra seating on the same level.
+  - q: Can I sit outside?
+    a: Yes. The Shevchenko café has outdoor seating as well as two indoor levels.
+  - q: Which cake should I try?
+    a: Malika Baratova of Spotted by Locals recommends the tres leches cake. Even with her sweet tooth, she found it almost too sweet.
+  - q: Is there anything savoury?
+    a: Baratova especially liked the tacos at Shevchenko. The wider Socials menu also includes chicken noodle soup, seasoned chips and fillet steak with potatoes.
+  - q: Where are the Minor and City branches?
+    a: Socials Minor is at 86A Amir Temur Avenue. Socials City is on the third floor of Tashkent City Mall.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/18892600_pekzcUlCRUCctzB96xxb9qcQehJltz0a491C9_bed9c.jpg
@@ -29,33 +29,51 @@ heroImage:
   focus:
     x: 40
     'y': 30
+updatedDate: '2026-12-27'
+place:
+  id: ChIJPRt71FCLrjgROWOSdONnPUA
+  name: Socials
+  address: Taras Shevchenko ko'chasi 38, Tashkent, Uzbekistan
+  rating: 4.7
+  userRatingsTotal: 2030
+  googleMapsUrl: https://maps.google.com/?cid=4628970218617725753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.2973083
+  lng: 69.2802545
+  addressSource: https://socialsuzb.uz/ru/branches
+  priceLevel: 2
+  phone: +998 99 008 88 11
+  openingHours:
+    - 'Monday: 6:00 AM – 3:00 AM'
+    - 'Tuesday: 6:00 AM – 3:00 AM'
+    - 'Wednesday: 6:00 AM – 3:00 AM'
+    - 'Thursday: 6:00 AM – 3:00 AM'
+    - 'Friday: 6:00 AM – 3:00 AM'
+    - 'Saturday: 6:00 AM – 3:00 AM'
+    - 'Sunday: 6:00 AM – 3:00 AM'
+  hoursSource: https://socialsuzb.uz/ru/branches
 ---
 
-Tashkent's cafe scene has shifted fast over the past few years, moving from Soviet-style canteens and teahouses toward spaces built around design and social media. Socials sits squarely in that new wave: a full-day menu, a dessert case built for photos, and a room that reads as a hangout first, a restaurant second.
+Some of the desserts at Socials come to the table in a round tin with no bottom. Inside, a ring of paper holds everything together. Unwrap it and the sauce and crumbs spill out over the plate.
 
-## What Socials actually is
+## The tres leches at Shevchenko
 
-This isn't a grab-a-coffee-and-go counter. Socials runs as an all-day cafe, meaning breakfast, lunch and dinner service under one roof, with a kitchen turning out full plates alongside pastries and desserts. The desserts are the draw locals photograph most: layered, colourful, plated to be shared and shown rather than eaten fast.
+Memories Group highlights breakfasts and desserts as Socials specialities. At the Taras Shevchenko Street branch, Malika Baratova of Spotted by Locals recommends the tres leches cake.
 
-The name is a fair description of the crowd, not just a branding choice. Groups linger over shared plates, students set up laptops between meals, and tables turn slower than at a typical lunch spot. That pace is part of the appeal, not a flaw to work around.
+Even for Baratova, who has a sweet tooth, the cake was almost too sweet. She orders a fruit lemonade whenever she visits. She also mentions chai and matcha lattes, both available with non-dairy milk.
 
-## Where it fits in the city
+## Tacos and other savoury dishes
 
-Tashkent's trendier cafes tend to cluster in the newer, redeveloped commercial pockets of the city rather than the old town. Expect Socials to sit among similar contemporary spots: specialty coffee bars, dessert-forward cafes and design-led restaurants that have opened as the city's café culture has expanded. Pair a visit with a walk through whichever central district it sits in, since these newer cafe strips are usually walkable from one to the next.
+Of the main courses she tried at Shevchenko, Baratova picked out the tacos as a favourite. The wider Socials menu runs from chicken noodle soup to fillet steak served with potatoes. The chips come seasoned with spices.
 
-Because it's a recent addition and trending rather than a fixed institution, exact address details and hours are best confirmed directly before you set out. Newer venues in Tashkent shift hours or move locations more often than long-established ones.
+## Outdoor tables and a basement play area
 
-## Getting a table without the wait
+The Shevchenko café occupies two levels at 38 Taras Shevchenko Street in Tashkent, with an outdoor seating area as well. The children's play area is in the basement. There are extra seats down there, so adults can sit on the same floor while the children play.
 
-Socials draws both a local and a visiting crowd, so timing your visit matters more here than at a quiet neighbourhood cafe.
+Memories Group mentions music as part of the atmosphere at Socials. In an August 2025 interview, the interior design firm Insydrium listed Socials among its projects.
 
-- Weekday lunch (before the after-work rush) is your best shot at a table without a wait.
-- Weekend afternoons, when the dessert crowd peaks, are the busiest stretch; expect a queue or a wait for seating.
-- Call ahead or check if Socials takes reservations, especially for groups, since demand for photogenic tables can outstrip walk-in seating.
-- Confirm current opening hours before heading over; all-day cafes in Tashkent sometimes trim hours on quieter weekdays.
+## The Minor and City branches
 
-## Ordering and settling the bill
+Socials was the café that Davron Khamidov and Ziyovuddin Alikhonov opened when they launched Memories Group in Tashkent in 2019.
 
-Treat Socials like you would any modern Tashkent cafe: card payment is standard at newer venues like this, though carrying some cash (Uzbekistani som) is a sensible backup. Tipping isn't obligatory but rounding up or leaving a small tip for table service is appreciated and increasingly normal at this kind of spot.
-
-Don't rush the dessert order to the end of the meal out of habit; regulars often order it alongside mains so it arrives while the table is still full and the plates are still being photographed. If you're travelling solo, sitting at a shared or counter-style seat (if the layout offers one) gets you in faster than waiting for a full table to free up.
+Socials Minor is at 86A Amir Temur Avenue. Socials City is on the third floor of Tashkent City Mall.

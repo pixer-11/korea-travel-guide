@@ -1,68 +1,42 @@
 ---
 lang: es
 slug: singapore-hachi-restaurant
-srcHash: '56221dd05c56'
+srcHash: 'b2fa205c8f87'
 title: 'Restaurante Hachi: dónde comer en Singapur'
-description: Hachi es un restaurante omakase centrado en el ingrediente, con una larga trayectoria en Singapur, que reabrió en 2026 en un nuevo espacio de 334 metros cuadrados en Keppel South Central, 27 años después de su fundación en 1999.
-quickAnswer: Hachi es un restaurante omakase centrado en el ingrediente, con una larga trayectoria en Singapur, que reabrió en 2026 en un nuevo espacio de 334 metros cuadrados en Keppel South Central, 27 años después de su fundación en 1999. Propone un recorrido de inspiración kaiseki repartido entre el comedor principal, una barra de chef y salas semiprivadas. Conviene reservar con antelación y confirmar directamente antes de la visita los horarios vigentes, las opciones de asiento y los precios, ya que estos detalles todavía se están definiendo tras la mudanza.
+description: Hachi Restaurant, en el barrio de Tanjong Pagar de Singapur, sirve solo omakase por la noche. Al mediodía también hay bento y cuencos de arroz.
+quickAnswer: Hachi Restaurant es un restaurante japonés situado en Keppel South Central, en Tanjong Pagar, Singapur, a un breve paseo de la estación de MRT Tanjong Pagar. Para cenar sirve exclusivamente omakase, con ocho o nueve platos a elección del cocinero. Al mediodía también ofrece bento y cuencos de arroz. Reserve en TableCheck y vista de manera informal pero elegante.
 faq:
-  - q: ¿Cómo se llega al restaurante Hachi?
-    a: Está en Keppel South Central, en el frente costero sur de Singapur, cerca de la zona de Keppel Bay/Harbourfront. La forma más directa de llegar desde el distrito central de negocios o desde Orchard Road es en taxi o con un servicio de transporte con conductor.
-  - q: ¿Hace falta reserva?
-    a: Sí. Los restaurantes de omakase centrados en el ingrediente, como este, funcionan casi por completo a base de reservas anticipadas, y es probable que el interés sea alto dada la reciente mudanza. Reserve con antelación e indique si desea la barra, el comedor principal o una sala semiprivada.
-  - q: ¿Qué hay en el menú?
-    a: 'No existe un menú fijo: el formato es progresivo y está centrado en el ingrediente, y cambia según la temporada, dentro de una secuencia de platos de inspiración kaiseki. Confirme la oferta y los precios vigentes al hacer la reserva.'
-  - q: ¿Cuánto tiempo lleva abierto Hachi?
-    a: Se fundó en 1999, lo que supone 27 años de trayectoria, y reabrió en 2026 en su nueva ubicación de Keppel South Central tras nueve meses cerrado.
-  - q: ¿Qué hay cerca por si quiero aprovechar el día?
-    a: Keppel South Central está muy cerca de la zona de Harbourfront y Keppel Bay, a poca distancia de Sentosa y de los centros comerciales y el frente marítimo de Harbourfront, ideal para combinar la comida con una salida más amplia.
+  - q: ¿Dónde está Hachi Restaurant en Singapur?
+    a: En Keppel South Central, en Hoe Chiang Road, en el barrio de Tanjong Pagar. La estación de MRT Tanjong Pagar queda a un breve paseo.
+  - q: ¿Puedo elegir platos a la carta para cenar?
+    a: Por la noche solo se sirve omakase, con ocho o nueve platos elegidos por el cocinero. Si prefiere elegir un cuenco de arroz o un bento, vaya al mediodía.
+  - q: ¿Cuántos platos incluye el omakase del mediodía?
+    a: El omakase Shun del mediodía incluye siete u ocho platos. El de la cena tiene ocho o nueve.
+  - q: ¿Se puede reservar un comedor privado para un grupo?
+    a: El comedor privado tiene capacidad para entre 12 y 16 personas. Para reservarlo se necesita una tarjeta de crédito como garantía. Los espacios semiprivados admiten entre cuatro y seis comensales.
+  - q: ¿Cómo reservo y cómo debo ir vestido?
+    a: Reserve en TableCheck. Se pide un atuendo informal pero elegante y los domingos es necesario reservar con antelación.
 ---
 
-## Por qué vale la pena conocer Hachi
+En Hachi Restaurant, el cocinero elige los platos del menú japonés omakase. Es la única opción para cenar. Al mediodía también puede pedir un bento o un cuenco de arroz con productos del mar o con wagyu.
 
-Hachi no es un recién llegado que persigue una moda. Es un restaurante que lleva desde 1999 perfeccionando en silencio el omakase japonés en Singapur, y en 2026 resurgió, tras nueve meses cerrado, en un nuevo local. Detrás de un menú construido a partir de los mejores ingredientes de cada semana hay, pues, 27 años de memoria institucional.
+## Siete u ocho platos al mediodía, ocho o nueve por la noche
 
-La reapertura tiene su importancia. Que un restaurante cierre durante casi un año para mudarse y reconstruirse no es un simple lavado de cara: implica reiniciar por completo el espacio, el flujo del servicio y la lógica de cocina, y deja claro que el equipo tenía una visión muy concreta de cómo debía funcionar la sala.
+El omakase Shun del mediodía consta de siete u ocho platos de temporada. El de la cena incluye ocho o nueve platos y suele durar entre 90 y 120 minutos. La selección del cocinero varía.
 
-## Dónde se instaló: Keppel South Central
+## El bento y los cuencos de arroz
 
-La nueva dirección se encuentra en Keppel South Central, una zona del distrito costero sur de Singapur que se ha ido llenando poco a poco de torres de oficinas y locales gastronómicos, más que de circuitos turísticos. Con cerca de 330 metros cuadrados, el espacio le da a Hachi margen para ofrecer algo más elaborado que una simple barra de sushi.
+Para el Takumi Gozen Bento, el cocinero elige un surtido de platos que se sirven en una caja bento.
 
-Antes que un formato único y fijo, hay que esperar una experiencia con el sentido de recorrido propio del kaiseki. El restaurante se organiza en tres zonas bien diferenciadas:
+- **Tokusei Kaisen Chirashi-don.** Este cuenco de arroz con productos del mar se sirve con chawanmushi y sopa caliente. Las raciones diarias son limitadas.
+- **Wagyu Souryu Don.** Combina wagyu a la parrilla y al estilo sukiyaki sobre arroz Yumepirika, con erizo de mar, huevas de salmón y caviar.
 
-- Un comedor principal, pensado para grupos y con más ambiente de sala llena
-- Una barra, probablemente los mejores asientos para ver a los chefs trabajar plato a plato
-- Salas semiprivadas, para comidas más tranquilas y recogidas
+## Barra, mesas y espacios privados
 
-Esa variedad no es habitual: la mayoría de los locales de omakase eligen un solo formato y se quedan con él.
+Además de los asientos en la barra y las mesas, hay espacios semiprivados para grupos de cuatro a seis personas. Sus grandes ventanales dan a Tanjong Pagar y permiten disfrutar del ambiente de la sala principal. El comedor privado tiene capacidad para entre 12 y 16 personas. Para reservarlo se necesita una tarjeta de crédito como garantía.
 
-## Qué significa aquí realmente "centrado en el ingrediente"
+Puede reservar en TableCheck. Se pide un atuendo informal pero elegante. Los domingos es necesario reservar con antelación.
 
-Un omakase progresivo construido en torno al ingrediente, en lugar de seguir un guion fijo de nigiri, significa que la cocina responde a lo que ha llegado ese día: pescado de temporada, producto fresco, lo que esté en su mejor momento. La influencia kaiseki sugiere, además, una sucesión pausada de platos pequeños y bien diferenciados, en lugar de una tanda rápida centrada solo en sushi.
+## El traslado a Tanjong Pagar
 
-No conviene ir esperando una selección fija de platos. Hay que ir esperando que sea la temporada, y la lectura que haga el chef de lo mejor de esa semana, lo que dicte el formato, que es, en el fondo, la esencia misma del omakase.
-
-## Cómo llegar y qué comprobar antes
-
-Keppel South Central se encuentra en el extremo sur de Singapur, cerca de la zona de Keppel Bay y Harbourfront, lo que lo convierte en una parada razonable si ya se está por Harbourfront o Sentosa. Si se viene desde el distrito central de negocios o desde Orchard Road, un taxi o un servicio de transporte con conductor es la forma más sencilla de llegar.
-
-Al tratarse de un restaurante recién reabierto en un espacio completamente nuevo, conviene tratar cada detalle práctico como provisional hasta confirmarlo directamente:
-
-- Horarios y días de servicio
-- Política de reservas y antelación necesaria
-- Precios del o de los menús omakase disponibles
-- Si es necesario solicitar expresamente la barra, el comedor principal o una sala privada
-
-Un restaurante tan reciente en su nueva ubicación todavía puede cambiar en todos estos aspectos.
-
-## Cómo visitarlo como un local
-
-El omakase en Singapur, igual que en Japón, funciona a base de reservas: presentarse sin avisar es una apuesta arriesgada en cualquier restaurante serio centrado en el ingrediente, y un nombre con 27 años de historia que reabre en un nuevo espacio es precisamente el tipo de local que se llena solo por la curiosidad que despierta. Reserve con antelación y, al hacerlo, confirme su preferencia de asiento.
-
-Para vivir la versión más interesante de la comida, pida la barra: ahí es donde se aprecian el ritmo y la técnica sobre los que se construye la estructura de inspiración kaiseki, en lugar de limitarse a recibir los platos en el comedor principal.
-
-Vista un punto por encima de lo informal: en la oferta gastronómica japonesa de gama alta de Singapur, tanto las salas semiprivadas como la barra suelen inclinarse hacia un estilo business casual, más aún teniendo en cuenta que Keppel South Central es una zona de oficinas.
-
-Hoy en día, el pago en Singapur es prácticamente siempre sin efectivo: la tarjeta y los pagos móviles (PayNow, Apple Pay) son lo habitual, y no es costumbre dejar propina en los restaurantes de Singapur, ya que el cargo por servicio suele venir ya incluido en la cuenta.
-
-El error que hay que evitar es dar por sentado que se trata del mismo espacio o formato del Hachi anterior al cierre. Nueve meses de obras y una construcción nueva de 334 metros cuadrados suelen traer consigo una sala realmente distinta y, posiblemente, un ritmo diferente en la comida. Conviene ir con curiosidad, no con nostalgia, y confirmar los detalles directamente con el restaurante antes de fijar una fecha.
+Hachi abrió en Orchard Plaza en 1999 y fue uno de los primeros restaurantes japoneses de Singapur en especializarse en omakase. Tras dejar la National Gallery, reabrió en enero de 2026 en Keppel South Central, en Hoe Chiang Road, en Tanjong Pagar, dentro del distrito financiero de Singapur. Según City Nomads, regresó todo el equipo y se mantuvo la forma de preparar el omakase. Desde la estación de MRT Tanjong Pagar hay un breve paseo hasta el edificio.

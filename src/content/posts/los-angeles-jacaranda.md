@@ -1,25 +1,25 @@
 ---
 title: 'Jacaranda: Los Angeles Travel Guide'
-description: Jacaranda is a new seasonal restaurant on Melrose Ave in Los Angeles, currently one of the buzziest names on Resy's Hit List for September 2026.
+description: Jacaranda is a 30-seat tasting-menu restaurant on Melrose Avenue in Hollywood, with California produce and a choice of wine or alcohol-free pairings.
 country: United States
 region: Los Angeles
 category: trendy
 pubDate: '2026-09-09'
 tags:
   - los angeles
-  - new & trending
-quickAnswer: Jacaranda is a new seasonal restaurant on Melrose Ave in Los Angeles, currently one of the buzziest names on Resy's Hit List for September 2026. It's a small, relaxed dinner-party-style spot, not a splashy megaclub, so book ahead as tables move fast while it's trending. Confirm current hours and reservation windows on Resy before heading over.
+  - local restaurant
+quickAnswer: Jacaranda is a fine dining restaurant on Melrose Avenue in Hollywood, Los Angeles, in the former Koast premises. Daniel Patterson and Sarah Lewitinn opened it in May 2026 with 30 seats and the idea of giving a dinner party every evening. The tasting menus come with a choice of wine or alcohol-free pairings. According to OpenTable, the restaurant initially released reservations on the first of each month for the following two months.
 faq:
-  - q: Where exactly is Jacaranda located?
-    a: 6623 Melrose Ave in Los Angeles, on a block dense with design studios, vintage shops and other restaurants.
-  - q: Do I need a reservation?
-    a: Yes, book through Resy. It's currently on Resy's Hit List for September 2026, which typically means tables go quickly.
-  - q: What kind of food does Jacaranda serve?
-    a: Seasonal fare with a relaxed, dinner-party style presentation rather than a formal tasting menu. Exact dishes shift with the season, so ask your server what's current.
-  - q: What are the hours?
-    a: The restaurant has only just opened, so its hours may still change. Check Resy or call ahead before you go.
-  - q: Is parking available nearby?
-    a: Street parking on Melrose is metered and can be tight, especially on weekends. Check side streets north and south of Melrose, or ask about valet when booking.
+  - q: Where is Jacaranda in Los Angeles?
+    a: It's on Melrose Avenue in Hollywood, in the space that used to house Koast.
+  - q: Who runs the restaurant?
+    a: Chef Daniel Patterson and his wife, Sarah Lewitinn. Before opening the restaurant, they ran a series of multicourse dinners called Jaca Social Club.
+  - q: What kind of food is on the tasting menu?
+    a: The kitchen aims to buy as much as possible from California. In May 2026, dishes included stuffed morels with potatoes and spruce tips, and soft tofu with seaweed and caviar.
+  - q: Can I have a drinks pairing without alcohol?
+    a: Yes. In June 2026, the alcohol-free selection included a sparkling kombucha flavoured with elderflower.
+  - q: When are tables released?
+    a: In May 2026, OpenTable reported that bookings opened at midnight on the first day of each month for the following two months.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/83816727_WpJswwG_6N0-hLZQCS01uh_m7j4tEG1unuF7zZWuzXM.jpg
@@ -29,37 +29,47 @@ heroImage:
   focus:
     x: 50
     'y': 40
+updatedDate: '2026-12-27'
+place:
+  id: ChIJv0OEv2e5woARyiz5NwqUUrI
+  name: Jacaranda
+  address: 6623 Melrose Ave, Los Angeles, CA 90038, USA
+  rating: 4.9
+  userRatingsTotal: 46
+  googleMapsUrl: https://maps.google.com/?cid=12849495458451107018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 34.0836367
+  lng: -118.3395059
+  priceLevel: 4
+  phone: +1 323-393-5462
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 5:30 – 8:30 PM'
+    - 'Thursday: 5:30 – 8:30 PM'
+    - 'Friday: 5:30 – 8:30 PM'
+    - 'Saturday: 5:30 – 8:30 PM'
+    - 'Sunday: 5:30 – 8:30 PM'
 ---
 
-Jacaranda sits at 6623 Melrose Ave, a stretch of the street already dense with design studios, vintage shops and long-running restaurants. It opened recently and landed almost immediately on Resy's Hit List for September 2026, the kind of placement that tends to fill a reservation book within days of being noticed.
+Before they had a dining room on Melrose Avenue, Daniel Patterson and his wife, Sarah Lewitinn, ran a series of multicourse dinners called Jaca Social Club. They carried the idea of a dinner party into Jacaranda, which opened in Hollywood on 6 May 2026 in the former home of Koast.
 
-## What Jacaranda actually is
+## California produce on the tasting menu
 
-The pitch is seasonal cooking served with what its own framing calls a dinner-party vibe. That distinguishes it from the tasting-menu formality common on this part of Melrose. Expect a menu that shifts with what's in season rather than a fixed rotation of signature dishes.
+Patterson set out to buy as much of the restaurant's produce as possible from California. On the opening menu, one course put raw vegetables alongside others cooked on the grill. What brought them together was a green juice made with yerba santa, cactus paddles and lime.
 
-The name itself nods to the jacaranda trees that bloom purple across LA neighborhoods each spring, a small, specific piece of local color rather than a generic flourish. Treat any menu specifics you hear secondhand as provisional; a kitchen this new is still adjusting weekly.
+In May 2026, OpenTable also described two of Patterson's other courses. The kitchen served soft tofu with fresh seaweed and caviar. Stuffed morels came with young potatoes and tender spruce tips.
 
-## Booking before it gets harder
+In June 2026, Carole Dixon of Wallpaper* described a steamed prawn from Kauai seasoned with saffron and habanero chilli. Dixon also described duck with a pepper crust, served with roasted blueberries.
 
-Resy is the reservation system to check first, since that's where its Hit List placement originates. Being newly opened and freshly trending is the exact combination that produces short-notice waitlists and fast-vanishing tables.
+One dessert on the opening menu featured a kumquat filled with apricot preserve.
 
-- Check Resy directly for current availability and exact hours
-- Book earlier in the week if weekend slots look gone
-- Call ahead for walk-in policy if you're in the neighborhood without a reservation
-- Confirm the address, 6623 Melrose Ave, matches your map app before driving over
+## A pairing without wine
 
-Because this is a recent opening, published hours can shift as the restaurant settles into a routine. Don't treat any hours you find online as final without a same-day check.
+In May 2026, The Infatuation reported that guests could choose a wine pairing or an alcohol-free pairing for the tasting menu. In June, Dixon listed sparkling elderflower kombucha among the restaurant's alcohol-free drinks.
 
-## Getting to Melrose Ave without the hassle
+## The dining room and reservations
 
-Street parking along Melrose is metered and competitive most evenings; side streets north and south of the avenue are your best bet if the restaurant doesn't offer valet. Rideshare drop-off is straightforward since Melrose is a major east-west corridor easy for any driver to find.
+Jacaranda opened with 30 seats on Melrose Avenue. Guests can also choose communal seating. The restaurant's website lists two tasting menus, one with twelve courses and a shorter one with six.
 
-If you're coming from Hollywood or West Hollywood, Melrose runs roughly parallel to Santa Monica Blvd and Beverly Blvd, so cross-streets like La Brea or Fairfax are useful landmarks when telling a driver where you're headed. Budget extra time for parking on weekend nights when the block gets busy with multiple restaurants and shops turning over customers at once.
-
-## Fitting it into a Melrose night
-
-Treat Jacaranda as one stop on a stretch that rewards walking. Arriving a little early lets you browse nearby vintage and design storefronts before your table's ready, rather than waiting curbside.
-
-The dinner-party atmosphere suggests smart-casual is a safer choice than overdressing. Since this is a new, in-demand kitchen, service pacing may still be finding its rhythm, so build slack into your evening rather than stacking a second reservation right after.
-
-Ask your server about the seasonal rotation when you sit down. It's the most reliable way to know what's actually being served that week, given how new and fluid the menu is likely to be.
+In May 2026, OpenTable reported that Jacaranda opened reservations on the first of each month for the following two months. The restaurant's contact page lists dinner service from Wednesday to Saturday.

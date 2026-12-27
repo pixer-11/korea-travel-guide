@@ -1,65 +1,43 @@
 ---
 lang: es
 slug: kuala-lumpur-sabato-s-kimpton-naluria-kl
-srcHash: 'f63ec89bcea0'
+srcHash: 'd025e11432e9'
 title: 'Sabato''s (Kimpton Naluria KL): guía de viaje de Kuala Lumpur'
-description: Dentro del Kimpton Naluria KL, en Tun Razak Exchange, ha abierto Sabato's, un nuevo restaurante italoamericano.
-quickAnswer: Dentro del Kimpton Naluria KL, en Tun Razak Exchange, ha abierto Sabato's, un nuevo restaurante italoamericano. Su decoración recrea una discoteca neoyorquina de los años setenta, y en la mesa mandan los platos abundantes para compartir y los clásicos con salsa de tomate. Se llega desde la estación TRX del MRT, en la línea Putrajaya. Conviene reservar, porque su popularidad crece deprisa y las cenas del fin de semana se llenan. Antes de ir, consulte directamente con el hotel el horario, la política de reservas y los precios de la carta.
+description: Sabato's es un restaurante italoamericano retro en la planta 25 del Kimpton Naluria KL, con una gramola de vinilos y lasaña para entre tres y cinco personas.
+quickAnswer: Sabato's es un restaurante italoamericano de estilo setentero en la planta 25 del Kimpton Naluria Kuala Lumpur, en Lingkaran TRX, en Tun Razak Exchange. Una gramola pone vinilos de música disco y desde el comedor se ven los rascacielos de la ciudad. La lasaña de la casa da para entre tres y cinco personas. Puede reservar mesa desde la página del restaurante en la web del hotel.
 faq:
-  - q: ¿Cómo se llega a Sabato's?
-    a: Tome la línea Putrajaya del MRT hasta la estación TRX. Desde allí hay un breve paseo hasta el Kimpton Naluria KL, en cuya planta baja se encuentra Sabato's.
-  - q: ¿Hace falta reservar?
-    a: Sí. Es un local recién abierto y muy animado, así que conviene reservar, sobre todo para las cenas del viernes y del sábado, cuando las mesas se ocupan enseguida.
-  - q: ¿Qué tipo de cocina ofrece Sabato's?
-    a: Cocina reconfortante italoamericana basada en platos para compartir y en clásicos con salsa de tomate. Se disfruta más en una mesa que reparte varios platos que comiendo en solitario.
-  - q: ¿Cómo es el ambiente y qué ropa conviene llevar?
-    a: Recrea una discoteca neoyorquina de los años setenta, con superficies de espejo, bancos corridos en tonos joya y una música muy animada. Lo mejor es vestir algo más arreglado que la ropa urbana informal.
-  - q: ¿Hay algo que hacer en los alrededores antes o después de cenar?
-    a: Tanto el TRX Park como el centro comercial TRX quedan a poca distancia a pie, por lo que resulta fácil combinarlos con la cena.
+  - q: ¿Dónde está Sabato's dentro del Kimpton Naluria KL?
+    a: En la planta 25 del hotel, en Lingkaran TRX, en Tun Razak Exchange. Para llegar en tren, el hotel indica la estación de MRT de TRX.
+  - q: ¿Para cuántas personas es la lasaña?
+    a: La Lasagne Alla Nonna da para entre tres y cinco personas. Lleva capas de ragú de ternera cocinado a fuego lento, salsa de tomate y varios quesos fundidos.
+  - q: ¿Hacen la pasta en el restaurante?
+    a: Sí. Preparan los espaguetis a mano y los sirven con albóndigas caseras, salsa de tomate y parmesano.
+  - q: ¿En qué consiste Sabato's Social Club?
+    a: Todos los días de 20:00 a 22:00 se sirven bebidas con aperitivos seleccionados para acompañarlas. La selección de bebidas cambia cada mes.
+  - q: ¿Cómo se reserva mesa?
+    a: Utilice el enlace de reservas de la página de Sabato's en la web del hotel.
 ---
 
-## Por qué ir
+En la gramola de Sabato's suenan vinilos de música disco. Desde el comedor de la planta 25 del Kimpton Naluria Kuala Lumpur se ven los rascacielos de la ciudad. La cocina se inspira en los restaurantes italoamericanos de los años setenta, donde abundaba la salsa de tomate.
 
-En el barrio de Tun Razak Exchange, en Kuala Lumpur, todo el mundo ha empezado a hablar de Sabato's. Este local italoamericano de cocina con salsa de tomate ocupa la planta baja del Kimpton Naluria KL y se presenta con el aire de una discoteca neoyorquina de los setenta. La luz es tenue y ambarina, abundan los espejos y la música invita a pedir otra ronda antes de haber terminado la primera.
+## Una lasaña para entre tres y cinco personas
 
-El sitio está pensado para salir en las fotos, pero no se queda en la estética. Las raciones son generosas y se comparten bien. Además, no esconden su contundencia: es una carta concebida para una mesa de cuatro personas que lo prueban todo entre todos.
+Una ración de Lasagne Alla Nonna da para entre tres y cinco personas. Entre las capas de pasta se intercalan ragú de ternera cocinado a fuego lento, salsa de tomate y una mezcla de quesos que se funden al cocinarse.
 
-## El ambiente
+También hay grandes fuentes para compartir y pasta de elaboración propia. Una de las especialidades son los espaguetis hechos a mano con grandes albóndigas caseras, una sabrosa salsa de tomate y abundante parmesano.
 
-Basta con dejar atrás el vestíbulo de TRX para notar que la sala cambia de temperatura. Los bancos corridos están tapizados en intensos tonos joya y los detalles de latón atrapan la luz. La barra parece sacada de un sueño febril del Studio 54.
+## Qué lleva la copa Knickerbocker Glory
 
-Hay ruido, pero del bueno: el tintineo de las copas, el murmullo de las conversaciones y los camareros que se mueven con rapidez entre mesas muy juntas. No es un lugar para una cita tranquila a media voz. La sala está hecha para la animación y, en plena hora de la cena, se llena enseguida.
+La copa Knickerbocker Glory, una de las especialidades de la casa, combina helado de stracciatella, cerezas, bayas de temporada, bizcocho esponjoso y salsa de chocolate.
 
-## Qué esperar en el plato
+## Vinos italianos y Social Club
 
-En lugar de la delicadeza de la alta cocina, Sabato's apuesta por la cocina reconfortante italoamericana. Cuente con pasta para compartir, clásicos con salsa de tomate y platos contundentes y bien salseados que se colocan en el centro de la mesa para que cada cual se sirva.
+Sabato's ofrece vinos italianos para acompañar las fuentes para compartir. En Sabato's Social Club, que se celebra a diario, se sirven aperitivos maridados con una selección de bebidas que cambia cada mes.
 
-La carta y los precios todavía cambian mientras la cocina se asienta tras la apertura, así que no se fíe de los detalles que haya leído en otros sitios. Antes de ir, confirme la oferta y las tarifas vigentes con el propio restaurante o en la web del Kimpton Naluria KL.
+## Cómo llegar a la planta 25
 
-## Cómo llegar
+El hotel está en Lingkaran TRX, en Tun Razak Exchange. Para llegar en tren, el hotel recomienda la estación de TRX de la red MRT. Cerca se encuentran The Exchange TRX y TRX City Park. El enlace de reservas de la página de Sabato's en la web del hotel lleva a SevenRooms.
 
-Sabato's se encuentra en Tun Razak Exchange (TRX), el distrito financiero y de ocio más reciente de Kuala Lumpur. El barrio se ha desarrollado en torno a la estación TRX del MRT, en la línea Sungai Buloh–Serdang–Putrajaya (MRT Putrajaya). Desde el andén hasta la entrada del vestíbulo del Kimpton Naluria hay un breve paseo.
+## Cenas y almuerzos de fin de semana
 
-Merece la pena reservar algo de tiempo para recorrer el propio TRX. Sus grandes referentes son el TRX City Park y un amplio centro comercial, de modo que una tarde de paseo por el distrito es el preludio natural de una noche en Sabato's.
-
-- Transporte más cercano: estación TRX del MRT (línea Putrajaya)
-- Ubicación: planta baja del Kimpton Naluria KL, en TRX
-- Buen complemento previo: el TRX Park o el centro comercial TRX
-
-## Cuándo ir
-
-Sabato's es un restaurante de hotel recién inaugurado y muy concurrido que atrae multitudes mientras siga siendo la comidilla de la gastronomía de Kuala Lumpur. Entre semana, a primera hora de la noche, suele haber más calma. Las cenas del viernes y del sábado son otra historia: tener reserva marca la diferencia entre conseguir mesa y marcharse sin ella.
-
-Al tratarse de un local que acaba de ponerse de moda, conviene volver a comprobar el horario y la política de reservas en los días previos a la visita. Llame con antelación o consulte los canales de reserva del propio Kimpton Naluria en lugar de fiarse de los listados de terceros.
-
-## Cómo visitarlo como un local
-
-Reserve en lugar de presentarse sin más, sobre todo para la cena. En Kuala Lumpur, las aperturas nuevas de las que todo el mundo habla llenan su agenda en poco tiempo. Un restaurante de hotel como este dará prioridad a las reservas frente a quienes lleguen sin ella en cuanto se corra la voz.
-
-Vista un punto por encima de lo informal, como pide el escenario de glamur discotequero. Se sentirá más a gusto si se pone a tono con la sala que si aparece en pantalón corto y zapatillas deportivas.
-
-Si puede, vaya en grupo. La carta gira en torno a los platos para compartir, y en una mesa de tres o cuatro personas se puede pedir más variedad y descubrir de verdad todo el abanico de la cocina en lugar de un solo plato.
-
-El pago sigue las costumbres habituales de los restaurantes de hotel en Malasia. Lo normal es pagar con tarjeta o sin contacto, y la cuenta suele incluir ya un cargo por servicio, así que no se espera una propina adicional. Si tiene dudas, pregunte directamente al camarero en lugar de adivinar.
-
-El error más común entre los visitantes es suponer que se trata del típico restaurante tranquilo del vestíbulo de un hotel. Nada más lejos. Si llega dispuesto a encontrarse ruido, animación y ambiente, lo disfrutará mucho más que si busca una cena en silencio.
+El hotel publica el horario de cenas y, según informó The Star el 1 de diciembre de 2026, Sabato's sirve cenas todos los días. El periódico también indicaba que se podía almorzar de viernes a domingo. Como el hotel solo publica el horario de tarde y noche, consulte con el restaurante antes de desplazarse para almorzar.

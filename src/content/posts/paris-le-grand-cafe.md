@@ -1,25 +1,25 @@
 ---
 title: 'Le Grand Café: Paris Travel Guide'
-description: Le Grand Café sits inside the newly renovated Grand Palais near the Louvre, and it's currently one of the hardest tables in Paris to land without planning ahead.
+description: Le Grand Café is a Paris brasserie with a 70-metre terrace facing the Petit Palais, live music indoors and an entrance on place Clemenceau.
 country: France
 region: Paris
 category: trendy
 pubDate: '2026-09-16'
 tags:
   - paris
-  - new & trending
-quickAnswer: Le Grand Café sits inside the newly renovated Grand Palais near the Louvre, and it's currently one of the hardest tables in Paris to land without planning ahead. Run by Paris Society, the group behind Loulou, Girafe and Perruche, it pairs a see-and-be-seen dining room with a cocktail bar built for lingering. Book well ahead, dress up, and confirm hours directly since a venue this new can shift its schedule.
+  - local restaurant
+quickAnswer: Le Grand Café is a brasserie in the Grand Palais in Paris, with its own entrance at 1 place Clemenceau. The terrace looks across to the Petit Palais, while the dining room and bar surround a stage for live music. You can't see the main nave of the Grand Palais from the restaurant. Book a table online through the Grand Palais website.
 faq:
-  - q: Where exactly is Le Grand Café located?
-    a: Inside the Grand Palais on the Right Bank in Paris, within easy walking distance of the Louvre and the Champs-Élysées.
-  - q: Who runs Le Grand Café?
-    a: Paris Society, the hospitality group also behind Loulou at the Louvre, Girafe near the Eiffel Tower, and Perruche on the Printemps rooftop.
-  - q: Do I need a reservation?
-    a: Yes, strongly recommended. As a new, high-demand Paris Society opening in a landmark building, tables book out well in advance, especially for weekend evenings.
-  - q: Can I just go for a drink instead of dinner?
-    a: Yes, the bar operates somewhat separately from the dining room and is a good option if the restaurant is fully booked.
-  - q: What should I check before visiting?
-    a: Confirm current opening hours and reservation policy directly with Le Grand Café or Paris Society before you go, since details can shift at a recently opened venue.
+  - q: Where is the entrance to Le Grand Café?
+    a: Enter the Rotonde Clemenceau from the street at 1 place Clemenceau. The Grand Palais recommends Champs-Élysées–Clemenceau métro station on lines 1 and 13.
+  - q: Can I see the nave of the Grand Palais from my table?
+    a: No. The view from the terrace is of the Petit Palais across the way.
+  - q: Where do the musicians play?
+    a: On a stage in the middle of the indoor dining room, with the bar and tables arranged around it.
+  - q: What sort of food does the brasserie serve?
+    a: In July 2025, Time Out described turbot quenelles with a cream and fish stock sauce, and baby squid fried with peppers and chorizo. In November 2025, The Infatuation reported that the catch of the day was prepared at the table.
+  - q: How do I reserve a table?
+    a: The Grand Palais website has an online reservation link for the brasserie.
 aiGenerated: true
 draft: false
 heroImage:
@@ -30,35 +30,47 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
+place:
+  id: ChIJD5cyBfFv5kcRRB3D70Z5PlI
+  name: Le Grand Café
+  address: 1 Pl. Clemenceau, 75008 Paris, France
+  rating: 4.1
+  userRatingsTotal: 842
+  googleMapsUrl: https://maps.google.com/?cid=5926307505243364676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 48.8670678
+  lng: 2.3131263
+  priceLevel: 4
+  phone: +33 1 85 09 40 50
+  openingHours:
+    - 'Monday: 12:00 – 3:30 PM, 7:00 – 10:30 PM'
+    - 'Tuesday: 12:00 – 3:30 PM, 7:00 – 10:30 PM'
+    - 'Wednesday: 12:00 – 3:30 PM, 7:00 – 10:30 PM'
+    - 'Thursday: 12:00 – 3:30 PM, 7:00 – 11:00 PM'
+    - 'Friday: 12:00 – 3:30 PM, 7:00 – 11:00 PM'
+    - 'Saturday: 12:00 – 3:30 PM, 7:00 – 11:00 PM'
+    - 'Sunday: 12:00 – 3:30 PM, 7:00 – 10:30 PM'
 ---
 
-Grand Palais reopened after years of restoration, and Paris Society moved fast to claim a corner of it. Le Grand Café is their answer to that address: part restaurant, part bar, built for a crowd that treats dinner as the opening act of the night.
+Le Grand Café's terrace stretches for 70 metres beneath the colonnades of the Grand Palais in Paris, facing the Petit Palais. As Antoine Besse noted in his July 2025 review for Time Out, you can't see the main nave of the Grand Palais from the restaurant.
 
-This is the same group behind Loulou at the Louvre, Girafe near the Eiffel Tower, and Perruche on the rooftop of Printemps. Each of those spots trades on a similar formula: a landmark building, a photogenic room, a menu secondary to the scene. Le Grand Café follows the pattern, but the address here outranks the rest. Few dining rooms in Paris sit under the iron-and-glass vault of a monument this size.
+## The terrace or a table by the stage
 
-## Where it sits and why the location matters
+The terrace seats about 100 people, and the dining room seats 200. The tables and bar surround a central stage where musicians play live. Joseph Dirand designed the dining room, pairing terracotta walls with marble, velvet banquettes and bevelled mirrors.
 
-The Grand Palais faces the Seine on the Right Bank, a short walk from the Louvre and the Champs-Élysées. Le Grand Café occupies part of that newly renovated shell, so the setting itself, soaring glazed ceilings and restored ironwork, does a lot of the work before a single plate arrives.
+Le Grand Café was serving guests by May 2025. Loulou Groupe runs both Le Grand Café and Loulou at the Musée des Arts Décoratifs. The group's executive chef, Benoît Dargère, created Le Grand Café's opening menu.
 
-Expect the crowd to skew dressed-up and camera-ready. This is a place people choose specifically to be seen in, not just fed in.
+## Fish at the table and a pavlova to share
 
-## The bar and what to expect from it
+In his July 2025 review for Time Out, Besse described baby squid pan-fried with peppers and chorizo. His turbot came as two quenelles with fragrant rice. The accompanying bonne-femme sauce was made with crème fraîche and fish stock.
 
-The cocktail bar draws its own crowd separate from the dinner service, built around creative, seasonally shifting drinks rather than a fixed classics list. It works well as a standalone stop if you only want a drink and a look at the room without committing to a full meal.
+Besse praised a dessert that combined affogato and tiramisu. In November 2025, Lindsey Tramuta of The Infatuation described a red berry pavlova meant for sharing. She also reported that the day's catch was prepared at the table.
 
-Le Grand Café is newly opened. Check its booking channel or the Paris Society site for hours, seating policy and menu details before you go, and reconfirm the same day if you can, since recently opened venues often adjust hours in the first months.
+## Cocktails at the bar
 
-## Booking a table without the scramble
+The cocktail list mixes familiar recipes with variations on the classics. According to Do It In Paris in May 2025, bartender Colin Field served the Bellini, Serendipity and French 76 when the brasserie opened.
 
-Trendy Paris Society openings fill up fast, and this one sits inside a monument, which only sharpens demand.
+## The entrance on place Clemenceau
 
-- Book as far ahead as the reservation system allows, ideally a couple of weeks out for weekend evenings
-- Ask specifically for a table with a view of the glass roof if that's the draw for you
-- If fully booked, try the bar for walk-in drinks rather than waiting on a cancellation
-- Dress the part; smart, put-together outfits fit the room better than casual wear
-
-## Making the most of the visit
-
-Pair it with a walk through the Grand Palais itself if there's an exhibition running, since the building often hosts art and design shows alongside its restaurants. The Louvre and Tuileries Garden are close enough to fold into the same afternoon.
-
-Arrive a little early for a drink at the bar before your table is called. It's the easiest way to take in the room without feeling rushed, and it gives you a second look at a space that photographs very differently once evening light hits the glass.
+The Grand Palais recommends taking métro line 1 or 13 to Champs-Élysées–Clemenceau. The brasserie has an entrance from the street at 1 place Clemenceau, through the Rotonde Clemenceau. The Grand Palais website takes table reservations online.

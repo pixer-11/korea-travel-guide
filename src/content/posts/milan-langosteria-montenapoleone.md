@@ -1,6 +1,6 @@
 ---
 title: 'Langosteria Montenapoleone: Milan Travel Guide'
-description: Langosteria Montenapoleone is the seafood group's new flagship inside Palazzo Fendi, in the heart of Milan's Quadrilatero della Moda, a few steps from Via Montenapoleone itself.
+description: Langosteria Montenapoleone serves seafood on the fifth floor in Milan’s fashion district, with an Italian counter below and a cocktail bar above.
 country: Italy
 region: Milan
 category: trendy
@@ -12,55 +12,60 @@ heroImage:
   source: https://foursquare.com/v/56f29273498e4d47d6f4381d
 tags:
   - milan
-  - new & trending
-quickAnswer: Langosteria Montenapoleone is the seafood group's new flagship inside Palazzo Fendi, in the heart of Milan's Quadrilatero della Moda, a few steps from Via Montenapoleone itself. It spans three floors plus a rooftop terrace and debuts the brand's first-ever cocktail bar, and it's already being talked about as one of Milan's most anticipated 2026 openings. Because it's this new and this buzzed-about, book ahead and confirm current hours before you go. Details are still settling.
+  - local restaurant
+quickAnswer: Langosteria Montenapoleone is a fifth-floor seafood restaurant at Corso Giacomo Matteotti 9 in Milan’s fashion district. The menu includes charcoal-grilled black grouper and Galician turbot with saffron sauce. For a table in the main restaurant, choose Langosteria Montenapoleone when booking. PEPE on the fourth floor and Ally’s Bar on the sixth are separate venues.
 faq:
-  - q: Where exactly is Langosteria Montenapoleone?
-    a: Inside Palazzo Fendi, within Milan's Quadrilatero della Moda fashion district, close to Via Montenapoleone. The nearest metro stop is San Babila on the M1 (red) line.
-  - q: Do I need a reservation?
-    a: Given how anticipated this opening is, yes. Book ahead through the restaurant's official channels rather than risking a walk-in, especially for evenings.
-  - q: What makes this location different from the original Langosteria?
-    a: 'It''s the group''s largest and most ambitious site yet: three floors, a rooftop terrace, and the brand''s first-ever cocktail bar, set inside the historic Palazzo Fendi rather than the original Tortona design-district space.'
-  - q: What are the opening hours and prices?
-    a: As a very recent opening, hours and pricing are still settling. Check the restaurant's official site or a reservation platform directly before you visit rather than relying on secondhand listings.
-  - q: What else can I do nearby?
-    a: Combine your visit with a wander through Via Montenapoleone and Via della Spiga's boutiques, the Giardini Pubblici Indro Montanelli, and a walk down to the Duomo and Galleria Vittorio Emanuele II, all within about 15–20 minutes on foot.
+  - q: Where is the entrance to Langosteria Montenapoleone?
+    a: The address is Corso Giacomo Matteotti 9, in Milan’s Quadrilatero della Moda. The restaurant is on the fifth floor.
+  - q: Which restaurant should I book for seafood?
+    a: Choose Langosteria Montenapoleone. PEPE, one floor below, is a separate Italian restaurant with counter seating.
+  - q: What fish dishes does the restaurant serve?
+    a: The kitchen grills black grouper over charcoal and serves Galician turbot Milanese style with saffron sauce. Blue lobster and a warm seafood salad are also on the menu.
+  - q: Can I eat outside?
+    a: The fifth-floor restaurant has 40 outdoor seats and 120 indoors.
+  - q: Where can I have a cocktail with a view?
+    a: Ally’s Bar on the sixth floor has two terraces overlooking the Milan skyline.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ2Ws1BQnHhkcRPrB_gi0QnMQ
+  name: Langosteria Montenapoleone
+  address: Corso Giacomo Matteotti, 9, 20121 Milano MI, Italy
+  rating: 4.5
+  userRatingsTotal: 406
+  googleMapsUrl: https://maps.google.com/?cid=14167216315449716798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 45.4670105
+  lng: 9.1962999
+  priceLevel: 4
+  phone: +39 02 7601 8167
+  openingHours:
+    - 'Monday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
+    - 'Tuesday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
+    - 'Wednesday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
+    - 'Thursday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
+    - 'Friday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
+    - 'Saturday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
+    - 'Sunday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
 ---
 
-## Why it's the talk of Milan
+Langosteria Montenapoleone occupies the fifth floor of Palazzo Fendi in Milan’s Quadrilatero della Moda. One floor below the seafood restaurant, you can eat Italian dishes at a counter. One floor above, you can have a cocktail overlooking Milan.
 
-Every so often a restaurant opening reshuffles the conversation in a city that already has plenty to talk about, and that's what's happening with Langosteria Montenapoleone. The Langosteria group, known across Italy for its seafood-forward menus and its original outpost in the Tortona design district, has taken over space inside Palazzo Fendi, one of the grandest addresses in Milan's fashion quarter.
+## The fifth-floor dining room
 
-Three floors, a rooftop terrace, and the brand's first cocktail bar anywhere: this isn't a satellite branch, it's a statement. You feel that ambition before you've even ordered. It's baked into the address itself.
+The entrance is at Corso Giacomo Matteotti 9. On the restaurant’s website, select Langosteria Montenapoleone to book a table through SevenRooms. The site has separate links for PEPE and Ally’s Bar. The restaurant opened in late 2025 as part of the Langosteria group founded by Enrico Buonocore.
 
-## Where it sits: the Quadrilatero della Moda
+Fendi’s architecture department designed the interiors. The dining room seats 120, with another 40 places outside. Those outdoor tables belong to the restaurant itself, a floor below the two terraces of the cocktail bar.
 
-Palazzo Fendi sits inside the Quadrilatero della Moda, the compact grid of streets bounded roughly by Via Montenapoleone, Via della Spiga, Via Sant'Andrea and Via Alessandro Manzoni. This is Milan distilled to its most polished: marble-clad boutique windows, doormen in overcoats, cars idling outside ateliers. Walking here from the Duomo takes about fifteen unhurried minutes, tracing a route past San Babila and up through streets where every façade seems freshly restored.
+## Black grouper and Galician turbot
 
-If you'd rather not walk, the closest metro stop is San Babila on the M1 (red) line, putting you within a few minutes on foot of the palazzo.
+Charcoal-grilled black grouper is one of Langosteria’s signature dishes. The kitchen prepares Galician turbot Milanese style and serves it with saffron sauce.
 
-## What to expect inside
+Two other Langosteria signatures are Tiepido di Mare, a warm seafood salad, and pappa al pomodoro, a tomato dish. The menu lists the blue lobster as Blue Lobster Nature.
 
-Because the opening is so recent, treat any menu or pricing details you read elsewhere as provisional. The honest move is to check the restaurant's own channels or a trusted booking platform immediately before you visit. What's confirmed is the shape of the place: three distinct floors under one roof, culminating in a rooftop terrace that gives you an elevated vantage over the rooftops and church spires of central Milan, plus a dedicated cocktail bar, a first for the Langosteria name.
+## PEPE downstairs, Ally’s Bar upstairs
 
-Expect the same raw-bar and seafood sensibility that built the group's reputation in Tortona, now translated into a setting dressed by one of fashion's most storied houses.
+PEPE opened on the fourth floor in January 2026, after the main restaurant. This separate Italian restaurant serves guests at three counters.
 
-## Best time to go
-
-Given the level of buzz around this opening, early evening on a weekday is generally your best bet for a calmer first impression, before the pre-dinner aperitivo crowd thickens around the Quadrilatero. Weekend evenings, especially during Milan Fashion Week or the design fairs each spring, will draw the heaviest demand, if your trip coincides with either, book as far ahead as the reservation system allows.
-
-The rooftop terrace is worth timing for golden hour, when the light softens the surrounding stonework, though as with everything here, confirm the terrace is open and operating before you plan around it.
-
-## Pair it with the neighborhood
-
-Because you're already standing in the most concentrated few blocks of luxury retail in Italy, build a proper afternoon around the meal rather than treating it as a standalone stop. Via Montenapoleone and Via della Spiga are made for an unhurried wander before or after, and the Giardini Pubblici Indro Montanelli and Via Manzoni's stately palazzi are close enough for a pre-dinner stroll.
-
-San Babila's metro exits also put you within easy reach of the Duomo and Galleria Vittorio Emanuele II if you want to bookend the visit with Milan's more classical face.
-
-## How to visit like a local
-
-Milanese diners at this level of restaurant almost always book. Walk-ins are a gamble you shouldn't take at a newly opened, high-demand address like this one, so reserve online or by phone once the restaurant's booking channel is live and stable. Dress the part: this is the Quadrilatero, where smart-casual leans toward the "smart" end, especially in the evening.
-
-Payment across Milan's upscale restaurants is overwhelmingly by card or contactless, though carrying a small amount of cash is still sensible practice anywhere in Italy. Tipping isn't obligatory the way it is in the US, rounding up or leaving a small discretionary amount for good service is the norm rather than a fixed percentage. The mistake visitors make with a buzzy new opening like this is assuming it operates like an old established trattoria; it won't have decades of settled routine yet, so double-check opening days and last-seating times directly with the restaurant, and don't be surprised if hours evolve in the first months after launch.
+Ally’s Bar occupies the sixth floor of the building, also known as Palazzo Lancia. It was the Langosteria group’s first cocktail bar. Bar manager Stefano Agostino leads the team. Both terraces here look out over the Milan skyline.

@@ -1,51 +1,43 @@
 ---
 lang: es
 slug: kuala-lumpur-jalinan
-srcHash: '1b013097200a'
+srcHash: '242262be4079'
 title: 'Jalinan: Guía de viaje de Kuala Lumpur'
-description: Jalinan es una apertura de 2026 en Taman Tun Dr Ismail (TTDI), Kuala Lumpur, del equipo detrás de Fifty Tales, que reinventa platos clásicos malasios como el.
-quickAnswer: Jalinan es una apertura de 2026 en Taman Tun Dr Ismail (TTDI), Kuala Lumpur, del equipo detrás de Fifty Tales, que reinventa platos clásicos malasios como el nasi ulam y el laksa mediante fideos de huevo hechos a mano, junto con cócteles con infusión de ron en hoja de plátano y soda de hojas de curry. Es un lugar para cenar y tomar algo, ideal para una visita nocturna en grupo reducido; conviene reservar con antelación, ya que los detalles y horarios todavía se están consolidando mientras el restaurante se asienta, así que confirma los horarios de apertura actuales y la política de reservas directamente antes de ir.
+description: Jalinan es un bar de fideos malasio en TTDI, Kuala Lumpur, con fideos de huevo hechos a mano y platos para compartir. Se reserva por WhatsApp.
+quickAnswer: Jalinan es un bar de fideos malasio en el 3 de Lorong Datuk Sulaiman 7, en Taman Tun Dr Ismail (TTDI), Kuala Lumpur. Su especialidad son los fideos de huevo hechos a mano, con pequeños bocados y platos para compartir. En junio de 2026, los fundadores explicaron que no utilizaban cerdo. Utilice el enlace de WhatsApp de la web del restaurante para reservar mesa o consultar las opciones para grupos grandes.
 faq:
-  - q: ¿Dónde está exactamente Jalinan?
-    a: Está en Taman Tun Dr Ismail (TTDI), un barrio residencial con una fuerte escena gastronómica en el oeste de Kuala Lumpur, conocido por sus restaurantes y cafés independientes.
-  - q: ¿Cómo llego a TTDI sin coche?
-    a: Toma la línea Kajang del MRT hasta Taman Tun Dr Ismail y haz el último tramo en un breve viaje en Grab, o ve todo el camino en Grab o taxi desde el centro de KL. En coche, calcula unos 20-30 minutos desde zonas como KLCC o Bukit Bintang, más tiempo si hay tráfico.
-  - q: ¿Necesito reservar?
-    a: Al tratarse de un restaurante recién abierto y muy popular, se recomienda encarecidamente reservar con antelación. Consulta las redes sociales de Jalinan o contacta directamente con ellos para conocer su proceso de reserva actual antes de ir.
-  - q: ¿Qué tipo de comida y bebida sirve Jalinan?
-    a: Clásicos malasios como el nasi ulam y el laksa reinterpretados con fideos de huevo hechos a mano, acompañados de cócteles ingeniosos como ron con infusión de hoja de plátano y soda de hojas de curry. Espera una propuesta creativa y de autor, más que versiones tradicionales al estilo de puesto callejero (hawker).
-  - q: ¿Cuál es el mejor momento para ir?
-    a: La cena y los tragos nocturnos son lo que mejor encaja con el concepto. Al ser una apertura reciente, confirma los horarios exactos y los posibles días de cierre directamente antes de ir, ya que los horarios pueden cambiar en los primeros meses.
+  - q: ¿Dónde está Jalinan en Kuala Lumpur?
+    a: En el 3 de Lorong Datuk Sulaiman 7, en Taman Tun Dr Ismail, barrio conocido por las siglas TTDI.
+  - q: ¿Qué tipo de fideos elaboran?
+    a: La especialidad son los fideos de huevo hechos a mano. En junio de 2026 había una versión con salsa blanca de laksa, pámpano dorado y hierbas frescas.
+  - q: ¿Sirven carne de cerdo?
+    a: En una entrevista de junio de 2026 con BURO Malaysia, los fundadores explicaron que Jalinan no utilizaba cerdo.
+  - q: ¿Hay bebidas sin ron?
+    a: Sí. En julio de 2026, FirstClasse describió refrescos con hoja de curry o assam boi. El ron infusionado con hoja de plátano se utilizaba en los cócteles.
+  - q: ¿Cómo se reserva para un grupo?
+    a: Utilice el enlace de WhatsApp de la web de Jalinan. Por esa vía aceptan reservas de mesas y consultas para grupos grandes.
 ---
 
-## Por qué Jalinan merece tu noche
+Los fundadores de Jalinan diseñaron el logotipo del restaurante para que se pareciera a 面, el carácter chino que significa «fideos». En su pequeño bar de cocina malasia de Taman Tun Dr Ismail, la carta gira en torno a los fideos de huevo hechos a mano.
 
-TTDI se ha convertido silenciosamente en uno de los barrios más interesantes de Kuala Lumpur para quienes realmente cocinan aquí, en lugar de servirle a los turistas una versión "cultural" de la comida malasia, y Jalinan es la señal más clara de ese cambio hasta ahora. El propio nombre —"jalinan" significa "tejido" o "entrelazado" en malayo— revela lo que hace la cocina: tomar los platos con los que todo malasio creció y entrelazarlos con técnicas que normalmente no se les aplicarían.
+## Laksa blanca y sambal de chile ahumado
 
-Fideos de huevo hechos a mano en lugar de arroz en un nasi ulam. Laksa reinventado con la misma lógica de caldo pero con una base de fideos distinta. Es el tipo de reinterpretación que solo funciona cuando quienes la hacen conocen a la perfección el plato original, y ese linaje viene del equipo detrás de Fifty Tales, que ya se ha ganado un nombre en la escena gastronómica de KL por su precisión sin pretensiones.
+Además de los fideos, la carta que describió FirstClasse en julio de 2026 incluía pequeños bocados y platos para compartir. En junio, los fundadores habían explicado a BURO Malaysia que no utilizaban cerdo en la cocina.
 
-## Cómo llegar
+- **Dry Laksa Ulam.** En junio de 2026, Oriental Daily describió este plato de fideos hechos a mano con salsa blanca de laksa, hierbas frescas, filete de pámpano dorado y sambal de fermentación láctica.
+- **Sze Ha Century Mee.** Huevo centenario con sambal de habanero ahumado de Cameron Highlands, rematado con fideos de arroz crujientes. La inspiración viene de un plato de Hunan a base de chiles machacados.
+- **Apple Kerabu.** Manzana y hierbas con flores comestibles, pasta de chile majada a mano, gambas secas y tempeh desmenuzado.
 
-Jalinan se encuentra en Taman Tun Dr Ismail, uno de los enclaves más verdes y residenciales de KL, en el lado oeste de la ciudad, conocido por una densa concentración de restaurantes independientes, panaderías y cafés, en lugar de patios de comida de centros comerciales. TTDI tiene su propia estación, Taman Tun Dr Ismail, en la línea Kajang del MRT, en el límite del barrio, así que se puede llegar en tren y hacer el último tramo en un breve viaje en Grab. Los locales suelen ir a TTDI en auto y aparcar allí, y las calles laterales cerca de la vía comercial principal suelen tener espacio, aunque se complica en las noches de fin de semana.
+## Hoja de plátano en el ron y de curry en los refrescos
 
-Si vienes desde la zona de KLCC o Bukit Bintang, calcula unos 20-30 minutos reales según el tráfico, más durante la hora punta de la tarde.
+En julio de 2026, FirstClasse describió cócteles preparados con ron infusionado con hoja de plátano. Los refrescos llevaban hoja de curry o assam boi.
 
-## Qué esperar en la mesa
+## Quiénes están detrás de los fideos
 
-La lógica del menú aquí se basa en la tensión entre lo familiar y lo inesperado: platos que llevan los nombres de los clásicos —laksa, nasi ulam— pero elaborados con mano de chef en lugar de cucharón de puesto callejero. Espera que los fideos hechos a mano sean un verdadero motivo de orgullo, no una simple guarnición, y que la cocina se incline hacia perfiles de sabor malasios herbáceos, ácidos y con mucho sambal, en lugar de suavizarlos para un paladar más amplio.
+El jefe de cocina y cofundador Aaron Khor trabajó con Aaron Phua y Bimmy Soh en los primeros años de Fifty Tales. Phua ganó un campeonato nacional de baristas en 2019. Soh se formó en Melbourne y se especializa en dim sum y empanadillas.
 
-La carta de bebidas hace algo igualmente ingenioso: el ron con infusión de hoja de plátano y la soda de hojas de curry no son ingredientes que encontrarás en la carta de coctelería habitual de KL, y son señal de un equipo de bar que trata los básicos de la despensa malasia como un mixólogo en otro lugar trataría los botánicos o los amargos (bitters).
+## Días de apertura y reservas
 
-Como se trata de un menú recién estrenado y todavía en evolución, conviene tomar cualquier nombre de plato como punto de partida para conversar con el camarero, más que como una garantía fija. Las cocinas en esta etapa suelen ajustar, rotar y perfeccionar continuamente.
+Jalinan está en el 3 de Lorong Datuk Sulaiman 7, en Taman Tun Dr Ismail (TTDI). Cierra los miércoles y solo sirve cenas los lunes, martes, jueves y viernes. Los sábados y domingos abre para comer y cenar, con una pausa entre ambos servicios.
 
-## Cuándo ir
-
-Al ser una apertura reciente, Jalinan todavía está encontrando su ritmo, y los horarios publicados pueden cambiar en los primeros meses mientras el equipo se asienta en una rutina. Confirma el horario de apertura del día y si se requiere reserva antes de salir, idealmente el mismo día. La cena es el marco natural para un lugar construido en torno a los cócteles y un menú centrado en los fideos, y la zona gastronómica de TTDI generalmente cobra vida desde el atardecer, cuando llega el público de después del trabajo y de fin de semana.
-
-## Cómo visitarlo como un local
-
-Los comensales de KL que exploran una apertura nueva como esta en TTDI suelen reservar con antelación por teléfono o a través de las redes sociales del restaurante, en lugar de presentarse sin más y confiar en la suerte, especialmente en las primeras semanas tras la apertura, cuando la voz se corre rápido y las mesas escasean. Consulta los propios canales de Jalinan para conocer el proceso de reserva actual, en lugar de dar por hecho que aceptan clientes sin reserva.
-
-El pago en los restaurantes más de moda de KL es hoy en día mayoritariamente compatible con tarjeta y monedero electrónico, aunque sigue siendo sensato llevar algo de efectivo como respaldo; no es costumbre dejar propina en Malasia como sí lo es en Estados Unidos, aunque a menudo ya se incluye un cargo por servicio en la cuenta, así que conviene comprobarlo antes de añadir algo extra.
-
-El código de vestimenta en las aperturas más nuevas de TTDI suele ser informal-elegante más que estricto, y el barrio favorece un ritmo relajado y sin prisas. Este no es un lugar para comer algo rápido, sino uno pensado para alargar la sobremesa con un cóctel entre plato y plato. El error que más suelen cometer los visitantes con un lugar así es tomarse los nombres del menú demasiado al pie de la letra: pedir el nasi ulam o el laksa esperando el plato tradicional exacto hará que se pierdan el sentido. Hay que venir listo para el "tejido", no para una copia idéntica.
+Utilice el enlace de WhatsApp de la web de Jalinan para reservar mesa o consultar las opciones para grupos grandes. Las sillas del comedor tienen una muesca para colgar el bolso o la chaqueta.

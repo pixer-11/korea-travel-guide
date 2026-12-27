@@ -1,63 +1,41 @@
 ---
 lang: es
 slug: kuala-lumpur-suzie-wong
-srcHash: 'fb4408185b32'
+srcHash: '8f77d66ef867'
 title: 'Suzie Wong: guía de viaje de Kuala Lumpur'
-description: Del equipo creador del célebre Picaro llega el renacido Suzie Wong, un bar restaurante de Kuala Lumpur concebido en torno a una amplia mesa donde primero se bebe y más tarde se baila.
-quickAnswer: Del equipo creador del célebre Picaro llega el renacido Suzie Wong, un bar restaurante de Kuala Lumpur concebido en torno a una amplia mesa donde primero se bebe y más tarde se baila. Como acaba de reabrir, conviene consultar sus canales oficiales antes de ir para confirmar la dirección, el horario y las reservas. Para volver, es mejor pedir un Grab que confiar en los trenes nocturnos.
+description: Suzie Wong combina cocina china moderna y actuaciones en directo en Kuala Lumpur. La cena tiene un único turno a las 19:30 y la edad mínima es de 21 años.
+quickAnswer: Suzie Wong organiza cenas de cocina china moderna en la planta baja de Wisma Lim Foo Yong, en el 86 de Jalan Raja Chulan, Kuala Lumpur. Los artistas recorren el comedor durante el único turno de cena, que empieza a las 19:30 en punto. Todos los asistentes deben tener al menos 21 años. Los integrantes de cada grupo deben llegar juntos antes de que empiece la cena. Reserve en SevenRooms con hasta cuatro semanas de antelación y abone un depósito con tarjeta de crédito.
 faq:
-  - q: ¿Qué es Suzie Wong en Kuala Lumpur?
-    a: Es un bar restaurante renacido de la mano del equipo que creó el célebre Picaro. Gira en torno a una amplia mesa pensada tanto para tomar algo como para bailar, y su propósito es aportar a la ciudad una nueva propuesta gastronómica.
-  - q: ¿Hace falta reservar?
-    a: Sí, conviene hacerlo con antelación, porque acaba de reabrir y es probable que se llene. Reserve a través de los canales oficiales del local y aproveche para confirmar la dirección y el horario, ya que en los locales recién inaugurados los horarios suelen cambiar.
-  - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Para cenar y tomar algo, calcule entre dos y tres horas. Si piensa quedarse al baile de última hora, necesitará más tiempo.
-  - q: ¿Cómo se vuelve a casa de madrugada?
-    a: Lo mejor es usar Grab. El LRT y el MRT cierran hacia la medianoche, y si pide el coche antes de salir del local se ahorrará la espera a la hora del cierre.
-  - q: ¿Hay que dejar propina?
-    a: Por lo general no es necesario. Muchos locales de Kuala Lumpur incluyen en la cuenta un recargo por servicio y los impuestos, así que revise primero el tique. Dejar algo más si el servicio ha sido bueno es opcional.
+  - q: ¿Puedo ir a Suzie Wong sin reservar la cena?
+    a: Para cenar es imprescindible reservar. A partir de las 22:00 puede entrar a tomar algo si queda sitio, pero esa entrada no incluye el espectáculo.
+  - q: ¿Qué pasa si se retrasa alguien del grupo?
+    a: Todos deben llegar juntos antes de las 19:30. La cena empieza a las 19:30 en punto y el servicio no se retrasa por quienes lleguen tarde.
+  - q: ¿Puedo cenar sin compañía?
+    a: Sí. Si va sin compañía, puede reservar The Tease para pedir comida y bebida a la carta. Se exige un consumo mínimo. El menú de seis platos para compartir requiere al menos dos personas.
+  - q: ¿Pueden cenar los menores de 21 años si no toman alcohol?
+    a: No. La edad mínima es de 21 años para todos, incluidos quienes elijan el maridaje sin alcohol.
+  - q: ¿Adaptan los platos a las restricciones alimentarias?
+    a: La cocina no puede preparar comidas veganas ni menús sin gluten, sin lácteos o sin huevo.
 ---
 
-## Un nombre que Kuala Lumpur ya conoce
+En Suzie Wong el espectáculo transcurre mientras se cena. A medida que sube el volumen de la música, los artistas se mueven entre las mesas. Según Tatler, han retirado el antiguo escenario y animan a los asistentes a subirse a la barra para bailar. La revista atribuye el relanzamiento de Suzie Wong al equipo de Picaro.
 
-Suzie Wong ha vuelto. El equipo de Picaro, cuyo local anterior causó furor en las redes, ha recuperado el nombre y le ha dado una imagen nueva. No lo presentan como un simple bar: según sus responsables, el objetivo es aportar a Kuala Lumpur una nueva propuesta gastronómica.
+## Un único turno para todo el comedor
 
-No es una ambición menor en una ciudad donde lo habitual es cenar en un sitio y tomar copas en otro. Aquí la idea es que un mismo espacio pase de mesa de cena a pista de baile a medida que avanza la noche.
+Para asistir a la cena hay que tener al menos 21 años, incluso si se opta por las bebidas sin alcohol. Todo el grupo debe llegar junto antes de las 19:30. La cena de cocina china moderna empieza a las 19:30 en punto y la cocina no puede retrasar el servicio por quienes lleguen tarde.
 
-## Una mesa con doble función
+Para cenar es obligatorio reservar. Las reservas se abren con cuatro semanas de antelación. Al reservar, SevenRooms carga en la tarjeta de crédito un depósito por persona. Para modificar o cancelar la reserva hay que avisar con al menos 48 horas de antelación. Suzie Wong recomienda acudir con ropa elegante.
 
-Lo que está en boca de todos es la mesa. Es amplia y se diseñó para servir de barra y de pista de baile a la vez. Lo normal es que la noche empiece con copas y platos sobre ella y termine con la gente bailando encima.
+## Seis platos para compartir o The Tease
 
-Qué implica esto para usted:
+El chef Lucas colaboró en la elaboración del menú de seis platos, pensado para compartir entre dos personas como mínimo. Incluye productos del mar, entre ellos mariscos, además de carne y verduras. Algunos platos pueden llevar ingredientes crudos. Con la opción The Climax puede acompañar los platos con un maridaje de cócteles, vino o bebidas sin alcohol.
 
-- **Llegue temprano** si quiere comer y conversar, porque la mesa es, ante todo, para cenar.
-- **Quédese hasta tarde** si lo que busca es el ambiente para el que se concibió la mesa.
-- **Vístase para ambas cosas.** Lleve un calzado con el que pueda estar de pie y una ropa que siga siendo adecuada para sentarse a cenar.
+Si va a cenar sin compañía o prefiere pedir a la carta, reserve The Tease. Se exige un consumo mínimo de comida y bebida. La cocina no puede preparar comidas veganas ni menús sin gluten, sin lácteos o sin huevo.
 
-Para saber qué se sirve en cada momento, lo mejor es consultar las redes sociales del propio local.
+## Tomar algo después de la cena
 
-## Reservas, pagos y regreso
+A partir de las 22:00, la entrada para tomar algo está sujeta al aforo del local. Las actuaciones se celebran durante la cena, así que si va a última hora no verá el espectáculo.
 
-Un local recién reabierto y respaldado por un equipo tan popular suele llenarse enseguida. Reserve con antelación a través de sus canales oficiales y aproveche para confirmar la dirección y el horario, ya que en los primeros meses tras una inauguración los horarios cambian a menudo.
+## Desde la estación de Raja Chulan
 
-Pagar en los bares de Kuala Lumpur es sencillo:
-
-- **Las tarjetas** son lo habitual en los locales con servicio de mesa. También están muy extendidos los monederos electrónicos con código QR, como DuitNow y Touch 'n Go.
-- **Revise la cuenta.** Muchos locales de la ciudad añaden un recargo por servicio y el impuesto estatal, de modo que no hace falta dejar propina aparte. Un pequeño extra por un buen servicio se agradece, pero nadie lo espera.
-- **Lleve un documento de identidad.** En Malasia la edad mínima legal para consumir alcohol es de 21 años, y algunos porteros la comprueban.
-
-El alcohol soporta en Malasia una fuerte carga fiscal. En un local de este tipo las bebidas tienden a ser caras, así que eche un vistazo a la carta antes de pedir una ronda para toda la mesa.
-
-## Cómo organizar la noche
-
-Plantéese Suzie Wong como un plan para toda la velada. Si va a cenar, cuente con dos o tres horas; si además piensa quedarse a bailar, con bastante más.
-
-Para volver:
-
-- **Grab** es el medio con el que Kuala Lumpur se desplaza de noche. Esta aplicación de vehículos con conductor, la de referencia en la región, resulta fiable para las recogidas a altas horas.
-- **Los trenes dejan de circular pronto.** El LRT y el MRT cierran hacia la medianoche, antes de que el público que sale a bailar suela marcharse.
-- **Pida el coche desde dentro.** A la hora del cierre, las recogidas a la puerta de los locales de ocio se ralentizan, así que solicítelo antes de salir a la acera.
-
-Aunque Malasia es un país de mayoría musulmana, en Kuala Lumpur los bares y la vida nocturna funcionan con total normalidad. Aun así, lo que encaja en la pista de baile conviene dejarlo allí. En la calle, mantenga una actitud discreta, sobre todo en las zonas residenciales de población diversa.
-
-Antes de salir, consulte en primer lugar las redes sociales oficiales del local. Es la fuente más fiable para confirmar la ubicación, el posible código de vestimenta, las condiciones de reserva y la carta vigente.
+Desde la estación de Raja Chulan se tarda unos cinco minutos a pie en llegar a Wisma Lim Foo Yong, en el 86 de Jalan Raja Chulan. Suzie Wong está en la planta baja del edificio.

@@ -30,6 +30,26 @@ heroImage:
     x: 35
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJBZK-1-oBBDQRO6_5VEyTncA
+  name: Terrace Boulud
+  address: 25/F, Prince's Building, 10 Chater Rd, Central, Hong Kong Island, Hong Kong
+  rating: 4.3
+  userRatingsTotal: 233
+  googleMapsUrl: https://maps.google.com/?cid=13879411582678183739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 22.2811095
+  lng: 114.159228
+  priceLevel: 4
+  phone: +852 2522 0111
+  openingHours:
+    - 'Monday: 12:00 PM – 12:00 AM'
+    - 'Tuesday: 12:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 PM – 12:00 AM'
+    - 'Friday: 12:00 PM – 12:00 AM'
+    - 'Saturday: 12:00 PM – 12:00 AM'
+    - 'Sunday: 12:00 PM – 12:00 AM'
 ---
 
 At Terrace Boulud, you can dine overlooking Victoria Harbour on the wraparound rooftop terrace or enjoy the view through the French brasserie’s floor-to-ceiling windows. The restaurant occupies the former home of SEVVA.

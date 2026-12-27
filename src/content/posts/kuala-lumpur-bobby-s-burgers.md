@@ -1,25 +1,25 @@
 ---
 title: 'Bobby''s Burgers: Kuala Lumpur Travel Guide'
-description: Bobby's Burgers sits inside The Exchange TRX mall in Kuala Lumpur, the debut Malaysian outpost from Indonesian social-media personality Bobby Saputra.
+description: Bobby's Burgers at The Exchange TRX in Kuala Lumpur serves Angus smash burgers and beef-tallow fries in a small shop with about 15 seats.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
 pubDate: '2026-09-16'
 tags:
   - kuala lumpur
-  - new & trending
-quickAnswer: Bobby's Burgers sits inside The Exchange TRX mall in Kuala Lumpur, the debut Malaysian outpost from Indonesian social-media personality Bobby Saputra. It's built around one signature item, the Angus beef Bobby's Smash Burger, and it's been drawing crowds since launch on the strength of online buzz alone. Confirm current hours and whether reservations are being taken before you go; a trending new opening like this can shift both fast.
+  - local restaurant
+quickAnswer: Bobby's Burgers is a small Indonesian burger shop near the food court at The Exchange TRX in Kuala Lumpur. A pedestrian link leads straight into the mall from Tun Razak Exchange MRT station. In April 2026, TheSmartLocal found Angus smash burgers and fries cooked in pure beef tallow on the menu. There were about 15 seats, including two at the counter where you could watch the burgers being made, though it could get smoky.
 faq:
-  - q: Where exactly is Bobby's Burgers in Kuala Lumpur?
-    a: It's inside The Exchange TRX mall in the Tun Razak Exchange district, reachable via TRX MRT station on the Kajang Line.
-  - q: What should I order?
-    a: The signature item is the Bobby's Smash Burger, made with Angus beef pressed thin on the griddle for a crisp seared crust. It's the dish the brand built its reputation on.
-  - q: Do I need a reservation?
-    a: Check Bobby's Burgers' official social media the day you plan to visit, since a newly opened, high-buzz spot may shift between walk-in only and bookable seating.
-  - q: How do I avoid a long wait?
-    a: Aim for right at mall opening or a weekday lunch lull rather than weekend evenings, when TRX foot traffic and the burger's online popularity both peak.
-  - q: Is it good for a full day out?
-    a: Yes. The Exchange TRX is a large mall with plenty of other shops and restaurants, so you can easily pair the burger with a few hours of browsing or a backup meal if the wait is long.
+  - q: How do I get to Bobby's Burgers by MRT?
+    a: Get off at Tun Razak Exchange and take the pedestrian link straight into The Exchange TRX. The shop is near the food court.
+  - q: What's in the double burger?
+    a: In April 2026, TheSmartLocal described Bobby’s Double Burger as two smashed Angus beef patties with thinly sliced onions, American cheese and pickles.
+  - q: Are the plain fries cooked in vegetable oil?
+    a: No. TheSmartLocal reported in April 2026 that the restaurant used pure beef tallow for its fries.
+  - q: Is there room to sit down?
+    a: In April 2026, TheSmartLocal reported seating for about 15 people. Two counter seats overlook the burger preparation, though the reviewer warned that it could get smoky there.
+  - q: How busy is it at lunch?
+    a: In an April 2026 review, TheSmartLocal reported that lunch was busy but orders came out relatively quickly.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/8599841_upXMZHY0r9YnaZ0p7pHD_KEmc3CyeQ24XhvHfuMZia0.jpg
@@ -29,32 +29,46 @@ heroImage:
   focus:
     x: 50
     'y': 65
+updatedDate: '2026-12-27'
+place:
+  id: ChIJAZgPdvs3zDERA6KnouHpRUw
+  name: Bobby's Burgers
+  address: C.59.0 Level Concourse, The Exchange TRX, Tun Razak Exchange, Persiaran TRX, Imbi, 55188 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
+  rating: 4.8
+  userRatingsTotal: 1970
+  googleMapsUrl: https://maps.google.com/?cid=5496056075581366787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 3.1426493
+  lng: 101.7179938
+  priceLevel: 2
+  openingHours:
+    - 'Monday: 10:00 AM – 10:00 PM'
+    - 'Tuesday: 10:00 AM – 10:00 PM'
+    - 'Wednesday: 10:00 AM – 10:00 PM'
+    - 'Thursday: 10:00 AM – 10:00 PM'
+    - 'Friday: 10:00 AM – 10:00 PM'
+    - 'Saturday: 10:00 AM – 10:00 PM'
+    - 'Sunday: 10:00 AM – 10:00 PM'
 ---
 
-## What Bobby's Burgers actually is
+At the Kuala Lumpur branch of Bobby's Burgers, even the plain fries are cooked in beef fat. In its April 2026 review, TheSmartLocal reported that the kitchen used pure beef tallow, with no other frying oil mixed in.
 
-Bobby's Burgers is the Kuala Lumpur outpost of a concept built by Bobby Saputra, an Indonesian social-media personality with a large following across the region. The brand's calling card is the Bobby's Smash Burger, made with Angus beef and flattened hard on the griddle for a crisp, lacy edge. It landed in KL riding heavy online momentum before most diners had tasted a single patty, the kind of pre-launch hype that now regularly outpaces word of mouth.
+## The double burger and two kinds of fries
 
-## Finding it inside The Exchange TRX
+The short menu centres on Angus beef smash burgers. TheSmartLocal described Bobby’s Double Burger as two Angus beef patties pressed thin on the griddle and layered with thinly sliced onions, melted American cheese and crisp pickles.
 
-The restaurant is located within The Exchange TRX, the mall anchoring the Tun Razak Exchange financial district in central Kuala Lumpur. TRX is served by its own MRT station, TRX, on the Kajang Line, putting the mall a short walk from the platform without needing a taxi or rideshare. The Exchange TRX is a large multi-level retail complex, so once inside, use the mall directory or signage to track down the unit rather than wandering floor to floor.
+Billionaire Sauce is the restaurant's own version of Thousand Island dressing. TheSmartLocal described it as tangy and creamy. On the Filthy Fries, a generous pour of the sauce covers a crumbled Angus beef patty and melted American cheese.
 
-Because opening hours and table policies for a newly launched spot can change quickly, check the restaurant's official social channels or the mall directory the same day you plan to go.
+## Watching the burgers being made
 
-## Why this one stands out
+TheSmartLocal reported that the small restaurant had room for about 15 diners. From the two seats at the counter, you can watch the cooks make the burgers right in front of you. The reviewer warned that it could get quite smoky there. If smoke bothers you, choose a seat away from the counter.
 
-Most mall burger counters don't generate a queue before the menu has even had time to prove itself; this one did. The Angus beef used in the Bobby's Smash Burger sets it apart from the mass-market patties typical of food-court burger stalls, and the smash technique, pressing the beef thin against a hot flat-top, is what gives it the seared, caramelised crust fans post about.
+Lunch was busy when the reviewer ate there, although the kitchen was getting orders out relatively quickly.
 
-Bobby Saputra's personal following has turned the opening into a regional talking point rather than a purely local one, drawing visitors who follow his content as much as burger enthusiasts hunting a new spot in TRX.
+## Who Bobby is
 
-## Getting a table without wasting your afternoon
+Content creator Ben Sumadiwiria founded the Indonesian burger brand. Bobby Saputra is the fictional billionaire he plays online, heir to an imaginary bottled-water fortune. The Kuala Lumpur shop was the brand's first venture abroad and officially opened on 26 March 2026.
 
-A brand-new, heavily hyped opening like this tends to see its sharpest crowds in the first weeks after launch and again over weekends, when mall foot traffic in TRX peaks generally.
+## From the MRT into The Exchange TRX
 
-- Check whether Bobby's Burgers is taking reservations via its social media before heading over; a trending opening often starts walk-in only, then adds booking once volume settles.
-- If reservations aren't available, arriving right when the mall opens or during a weekday lunch lull usually beats the crowd better than a weekend evening visit.
-- Have a backup plan inside The Exchange TRX; large malls like this have plenty of other dining options if the wait runs long.
-- Treat online screenshots as provisional and check the menu and prices on the board in person.
-
-Payment at Malaysian mall restaurants is almost always cash and card, with e-wallet options increasingly common; don't assume any one method without checking at the counter first.
-
+Get off at Tun Razak Exchange MRT station and follow the pedestrian link directly into The Exchange TRX. Once inside the mall, head towards the food court to find the burger shop.

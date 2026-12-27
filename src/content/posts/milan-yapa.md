@@ -1,60 +1,72 @@
 ---
 title: 'YAPA: Milan Travel Guide'
-description: YAPA is a fusion restaurant-bar on Viale Monte Nero in Milan's Porta Romana/Corso di Porta Vittoria area, built around chef Matteo Pancetti's "Nomadic Soul" concept — Japanese robatayaki grilling meets South American flavors, paired with a globally-minded cocktail list.
+description: YAPA in Milan has a counter for snacks and a restaurant with views of a Japanese grill. Matteo Pancetti’s dishes are designed for sharing.
 country: Italy
 region: Milan
 category: trendy
 pubDate: '2026-08-05'
 tags:
   - milan
-  - new & trending
-quickAnswer: YAPA is a fusion restaurant-bar on Viale Monte Nero in Milan's Porta Romana/Corso di Porta Vittoria area, built around chef Matteo Pancetti's "Nomadic Soul" concept — Japanese robatayaki grilling meets South American flavors, paired with a globally-minded cocktail list. It's best visited in the evening for the grill-and-cocktails combo, ideally with a reservation since it's a buzzy, recently expanded space. Confirm current hours and book ahead, as details shift with its fast-growing profile.
+  - local restaurant
+quickAnswer: YAPA is Matteo Pancetti’s restaurant and cocktail bar at Viale Monte Nero 34 in Milan. There’s a counter for quick bites and, to the right of the entrance, a restaurant with tables and another counter. For a view of the Japanese robatayaki grill, ask for a grill-facing counter seat. Contact the restaurant by phone or email to book.
 faq:
-  - q: Where exactly is YAPA located?
-    a: On Viale Monte Nero in Milan, in the area between Porta Romana and Corso di Porta Vittoria, southeast of the Duomo — reachable by tram along the viale or a short walk/metro ride from Porta Romana (Line 3) or San Babila (Line 1).
-  - q: Do I need a reservation?
-    a: It's strongly recommended. YAPA has built a buzzy reputation around its robatayaki grill and guest-bar cocktail collaborations, so booking ahead is safer than walking in, especially on weekend evenings.
-  - q: What's the concept — is it Japanese or South American food?
-    a: 'Both, blended: chef Matteo Pancetti''s ''Nomadic Soul'' concept combines Japanese robatayaki grilling technique with South American flavor influences, plus a globally inspired cocktail list.'
-  - q: What is 'Liquid Diaries'?
-    a: It's YAPA's ongoing collaboration series bringing in international guest bars (including New York's Double Chicken Please) to create limited-run cocktails, so the drink menu changes periodically.
-  - q: Is this a good spot for just drinks, or should I plan for a full dinner?
-    a: The room is designed for lingering over both the grill menu and cocktails, so it works best as a full evening out rather than a quick drink stop. Confirm hours and booking policy directly before you go.
+  - q: Where is YAPA in Milan?
+    a: The address is Viale Monte Nero 34. The main restaurant is to the right of the entrance.
+  - q: Where should I sit to watch the grill?
+    a: Ask for a seat facing the Japanese robatayaki grill in the main restaurant. There’s a separate counter for snacks.
+  - q: What can I order for a quick bite?
+    a: Gabriele Zanatta of Identità Golose mentioned olives, bread with tomato, an amberjack gilda and a mini tostada at the snack counter.
+  - q: Which dishes does Matteo Pancetti recommend for sharing?
+    a: He highlights a tuna tiradito with Sorrento koshu and Taggiasca olives, and the tamagoyapa, a folded omelette with dried bonito flakes and Chinese sriracha.
+  - q: How do I book a table?
+    a: Contact YAPA’s Milan restaurant by phone or use its booking email address.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/502352968_njTs29CK5JidGh00-YLX_V6IkLtv8qANKvwXSXnbaA8.jpg
   credit: 'Photo: Foursquare user content (Yapa)'
   license: foursquare
   source: https://foursquare.com/v/61d5ee4ad174785dc3c5dd3d
+updatedDate: '2026-12-27'
+place:
+  id: ChIJvT7hKj3FhkcROx3ObELHA2E
+  name: YAPA
+  address: Viale Monte Nero, 34, 20135 Milano MI, Italy
+  rating: 4.5
+  userRatingsTotal: 1002
+  googleMapsUrl: https://maps.google.com/?cid=6990650134716357947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 45.4560167
+  lng: 9.2049597
+  priceLevel: 4
+  phone: +39 349 127 4217
+  openingHours:
+    - 'Monday: 7:00 PM – 12:00 AM'
+    - 'Tuesday: 7:00 PM – 12:00 AM'
+    - 'Wednesday: 7:00 PM – 12:00 AM'
+    - 'Thursday: 7:00 PM – 12:00 AM'
+    - 'Friday: 7:00 PM – 1:30 AM'
+    - 'Saturday: 7:00 PM – 1:30 AM'
+    - 'Sunday: 7:00 PM – 12:00 AM'
 ---
 
-## Why YAPA stands out
+At YAPA in Milan, one counter serves snacks and the other is part of Matteo Pancetti’s main restaurant. From a seat facing the Japanese robatayaki grill at the restaurant counter, you can watch the chefs cook.
 
-Viale Monte Nero isn't Milan's most obvious dining strip. It's a wide, tree-lined residential road southeast of the center, more known for everyday trattorias and aperitivo bars than culinary statements. That's part of what makes YAPA feel like a jolt when you walk in. The room hums with the low roar of a robatayaki grill working through skewers and charred vegetables, smoke curling up toward the vents, while behind the bar someone is shaking or stirring a cocktail built from a recipe that might have come out of a collaboration with a bar in New York.
+## The snack counter and main dining room
 
-The kitchen, under chef Matteo Pancetti, calls its own approach "Nomadic Soul", a deliberate mash-up of Japanese grilling technique and South American flavor instincts, plated for a Milanese crowd that wants something that doesn't look or taste like anything else on the block.
+By December 2021, YAPA was already operating in the premises formerly occupied by Nuna Soul Food. When YAPA expanded in late summer 2025, it moved the entrance and introduced a separate counter for quick meals alongside the main restaurant.
 
-## What you'll find on arrival
+At Viale Monte Nero 34, the main dining room is to the right as you enter. The main dining room has both tables and counter seating. You can book by phone or email, or use the link to Superb on YAPA’s website. The restaurant lists booking@ya-pa.com as its Milan reservation address.
 
-Walk in and the open robatayaki station is the visual anchor, a Japanese-style charcoal grill where skewers of protein and vegetables cook slowly over intense, direct heat, the classic technique for this style of cooking. It's the kind of setup where you can watch the char develop in real time, which gives the whole space an open-kitchen energy even if you're seated well away from it.
+In his review for Identità Golose, Gabriele Zanatta listed four of the snacks served at the counter. They included olives, pan tomate (bread with tomato), an amberjack gilda and a mini tostada.
 
-YAPA recently expanded its footprint, so the layout now has room to breathe, useful, because this is not a quiet corner spot; it fills up and stays loud in the way genuinely popular places do.
+## Tuna tiradito and tamagoyapa
 
-The drinks program is arguably as much of a draw as the grill. YAPA runs a globally inspired cocktail list and has launched "Liquid Diaries," a rotating collaboration series that has brought in international guest bars, including Double Chicken Please from New York, one of the more talked-about cocktail bars in the US in recent years. Practically, this means the drink menu isn't static: what you're offered on a given visit may reflect whichever guest partnership is running, which is part of the appeal if you like to track what's new rather than order the same negroni everywhere.
+Pancetti designs the restaurant menu for sharing. He draws on Mediterranean, Asian and South American cooking, sometimes bringing several traditions into the same dish.
 
-## Getting there
+His Mediterranean take on tiradito pairs tuna with Sorrento koshu and Taggiasca olives. For the tamagoyapa, Pancetti makes a Japanese-style folded omelette with organic Italian eggs, katsuobushi (dried bonito flakes) and Chinese sriracha.
 
-The address sits on Viale Monte Nero, in the belt of streets between Porta Romana and Corso di Porta Vittoria, an area easy to reach on foot from the Duomo in fifteen to twenty minutes, or via Milan's tram network, which runs directly along viali like this one. If you're coming from further out, the nearest metro options are around the Porta Romana (Line 3, yellow) or San Babila (Line 1, red) stations, both a short walk or tram hop from Monte Nero.
+## Cocktails from the 80-20ml lab
 
-This is a genuinely residential, lived-in stretch of Milan. Expect apartment blocks and small shops around it, not a tourist strip, so the restaurant itself is the destination rather than a stop along a sightseeing route.
+Matias Sarli of the drinks lab 80-20ml created YAPA’s cocktail list. The restaurant describes the setting for drinks and dinner as intimate and understated.
 
-## When to go
-
-Because YAPA functions as both a dinner spot and a cocktail destination, evenings are clearly the point. This is not a lunch-counter kind of place given its grill-and-cocktail identity. Given its recent expansion and its collaboration series drawing attention from Milan's cocktail crowd, weekend nights are likely to be the busiest; if you want a calmer conversation-friendly evening, an early weeknight visit is the safer bet. Always confirm current opening hours and whether a reservation is required before you go, since details at fast-rising, recently launched venues change often.
-
-## How to visit like a local
-
-Book ahead rather than walking in, anywhere running a named chef concept and a guest-bar collaboration series is drawing a crowd that plans ahead, and Milanese diners increasingly reserve even casual-feeling spots like this one. Expect to pay by card; contactless is standard across Milan's bar and restaurant scene, though it's still wise to carry some cash as backup.
-
-If the "Liquid Diaries" series is running during your visit, ask what the current collaboration is. That's the detail regulars will be talking about, and staff will usually walk you through the concept behind it. Dress code leans smart-casual rather than dressy. The mistake visitors make is treating this as a quick pre-dinner drink stop; the room is built around lingering over the grill and a full cocktail arc, so budget a proper two-hour sitting rather than squeezing it into a rushed schedule between other plans.
-
+In May 2026, Roadbook reported on a season of guest bars called Liquid Diaries. Among the bars taking part was Double Chicken Please from New York.

@@ -1,25 +1,25 @@
 ---
 title: 'KID: London Travel Guide'
-description: KID is a new Turkish restaurant in Soho, London, from chef Sertaç Dirik and restaurateur David Carter, cooking Central Anatolian food over charcoal with British produce.
+description: KID is a modern Turkish restaurant in London's Soho serving goat cooked overnight in a wood oven. The entrance is on Bateman Street.
 country: United Kingdom
 region: London
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - london
-  - new & trending
-quickAnswer: KID is a new Turkish restaurant in Soho, London, from chef Sertaç Dirik and restaurateur David Carter, cooking Central Anatolian food over charcoal with British produce. It opened in September 2026 and critics are already calling it a future Soho cornerstone, so book ahead and check current hours and reservation details before you go.
+  - local restaurant
+quickAnswer: KID is a modern Turkish restaurant in London's Soho from chef Sertaç Dirik and restaurateur David Carter. The address is on Frith Street, but the entrance is the large concrete door on Bateman Street. The kitchen cooks the namesake goat overnight in a wood oven and pairs it with vine leaf and freekeh on the sample menu. Book online up to 28 days ahead for tables of up to seven.
 faq:
-  - q: Where is KID in London?
-    a: KID is in Soho, central London. The closest Tube stations around Soho are Tottenham Court Road, Oxford Circus, Piccadilly Circus and Leicester Square. Check the exact address on your booking confirmation.
-  - q: What kind of food does KID serve?
-    a: Turkish food based on Central Anatolian cooking, from a charcoal-led kitchen that uses British produce. Check the current menu on the restaurant's official channels, because it may change while the restaurant is new.
-  - q: Do I need a reservation at KID?
-    a: Book ahead if you can. It opened in September 2026 and has had strong praise from critics, so tables are in demand. Ask the restaurant whether it takes walk-ins.
-  - q: Who runs KID?
-    a: Chef Sertaç Dirik, from the family behind Dalston's Mangal 2, and restaurateur David Carter, known for Smokestak and Manteca.
-  - q: What can I do nearby before or after dinner?
-    a: Soho Square, Berwick Street, Old Compton Street, Chinatown and the West End theatres are all a short walk away.
+  - q: Where is the entrance to KID?
+    a: Look for the large concrete door on Bateman Street in Soho. The restaurant's postal address is on Frith Street.
+  - q: How is the goat cooked?
+    a: It cooks overnight in a wood-fired oven. The restaurant's sample menu pairs it with vine leaf and freekeh.
+  - q: Can I sit at the counter?
+    a: There are a few counter seats, according to the September 2026 review in Hot Dinners.
+  - q: How do I book for a large group?
+    a: Online reservations cover tables of up to seven. For groups of eight to 45, the restaurant offers a feasting menu.
+  - q: How much notice do I need to give if I cancel?
+    a: The restaurant asks for at least 24 hours' notice.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/137091017_yVo5olZ-BL-GrpV678Hslo-5r4ZufLQtFhAiUT2eYsg.jpg
@@ -29,64 +29,51 @@ heroImage:
   focus:
     x: 45
     'y': 60
+updatedDate: '2026-12-27'
+place:
+  id: ChIJcw73DIUFdkgRg1az408CJ0c
+  name: KID
+  address: 53-55 Frith St, London W1D 4SJ, UK
+  rating: 4.7
+  userRatingsTotal: 249
+  googleMapsUrl: https://maps.google.com/?cid=5127069242930452099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 51.513912399999995
+  lng: -0.13194509999999998
+  priceLevel: 3
+  openingHours:
+    - 'Monday: 12:00 – 3:00 PM, 5:30 – 10:30 PM'
+    - 'Tuesday: 12:00 – 3:00 PM, 5:30 – 10:30 PM'
+    - 'Wednesday: 12:00 – 3:00 PM, 5:30 – 10:30 PM'
+    - 'Thursday: 12:00 – 3:00 PM, 5:30 – 10:30 PM'
+    - 'Friday: 12:00 – 3:00 PM, 5:30 – 10:30 PM'
+    - 'Saturday: 12:00 – 3:00 PM, 5:30 – 10:30 PM'
+    - 'Sunday: Closed'
 ---
 
-Soho has plenty of places to eat, and few of them get called permanent within weeks of opening. KID did. This Turkish restaurant opened in September 2026, and critics quickly called it a future cornerstone of Soho's food scene. That's a big thing to say about a room that's still new.
+The goat that gives KID its name spends the night in a wood-fired oven. Chef Sertaç Dirik and restaurateur David Carter are the founders of this modern Turkish restaurant in London's Soho. The kitchen serves dishes from both the wood oven and the grill. The restaurant opened in September 2026.
 
-The idea is simple to state and hard to do well. Central Anatolian cooking, a charcoal-led kitchen, and British produce on the grill.
+## The concrete door on Bateman Street
 
-## Charcoal at the centre of things
+The restaurant's postal address is on Frith Street, but the entrance is on Bateman Street. In its September 2026 review, Hot Dinners directs diners along Bateman Street to a large concrete door.
 
-Charcoal is the heart of the kitchen, and that shapes everything else. Cooking over coals is about timing, smoke and char rather than sauces built up in a pan. Expect the grill to lead the menu rather than sit beside it.
+The restaurant has an L-shaped layout with a second dining room around the corner. The Hot Dinners reviewer also noted a handful of counter seats overlooking the chefs at work. Hot Dinners gave KID its award for best scene in 2026.
 
-The pairing with British produce is the interesting part. Turkish grill cooking in London has long leaned on imported staples and familiar formulas. Here the technique comes from Anatolia and the ingredients come from much closer to home.
+## From the wood oven and the grill
 
-Read the current menu on the restaurant's own channels before you go, since a new kitchen often changes things in its first months.
+The restaurant's sample menu lists the kid goat with vine leaf and freekeh. The grill selection includes Cornish squid seasoned with isot pepper.
 
-## Two names behind the pass
+- **İçli köfte** comes with aged beef and yoghurt.
+- **Börek** combines beyaz peynir, a white cheese, with kuri squash.
 
-The pairing behind KID explains a lot of the early excitement. Sertaç Dirik cooks. Londoners will know the Dirik name from Mangal 2, the family's Turkish grill in Dalston, which became one of the city's most talked-about neighbourhood restaurants.
+## Booking for seven or fewer
 
-David Carter is the restaurateur, known for Smokestak, the barbecue restaurant, and for Manteca. Both of those places are built on fire, meat and a confident, unfussy room. Put a Turkish grill chef and a fire-focused operator together in Soho and you can see why critics paid attention so fast.
+KID releases tables for up to seven people online up to 28 days in advance. The reservations page on the restaurant's website links to SevenRooms, where you can book a table for your party.
 
-## Reading the Central Anatolian accent
+## Cancellation policy
 
-Central Anatolia is Turkey's high, dry interior plateau. It covers cities such as Ankara, Konya and Kayseri, plus the rock country of Cappadocia. Its cooking is different from the meze-and-seafood picture many visitors have of Turkey, which mostly comes from the Aegean coast and Istanbul.
+If you need to cancel, KID asks for at least 24 hours' notice before your reservation. The restaurant may charge for cancellations made with less notice. The same policy applies if you miss your reservation without cancelling.
 
-The region is known for:
+## Group dining for eight to 45
 
-- **Kayseri mantı**, tiny dumplings usually served with yoghurt and spiced butter
-- **Pastırma**, cured, spice-crusted beef strongly linked to Kayseri
-- **Etli ekmek**, Konya's long, thin flatbread topped with minced meat
-- **Testi kebabı**, a Cappadocian stew cooked in a sealed clay pot that is cracked open at the table
-
-None of these is a promise of what KID serves. They are the regional vocabulary the kitchen draws on. Knowing them helps you read the menu and ask good questions. If something on it sounds unfamiliar, ask your server which part of Anatolia the dish comes from.
-
-## Booking a table while it's new
-
-A restaurant this new, with this much critical praise, fills up fast. Here's how to give yourself the best chance:
-
-- **Book ahead.** Go through the restaurant's official booking channel and treat it as a reservation-first place until you know otherwise.
-- **Check the hours before setting out.** New restaurants often adjust their schedules in the first season.
-- **Ask about walk-ins.** Some Soho restaurants hold back bar seats or counter space for people without a booking. Check KID's policy rather than assuming.
-- **Go in a small group.** Tables for two are usually easier to find in central London than tables for six.
-- **Order to share.** Anatolian and grill-led Turkish meals are usually shared across the table, so order a spread rather than one main each.
-
-On paying, London restaurants take cards and contactless almost everywhere. A discretionary service charge is often added to the bill. Read it before you add a tip, because it's easy to tip twice.
-
-## Getting into Soho
-
-Soho is small and best reached on foot from the Tube stations around its edges. Check KID's exact address on your booking confirmation and use it to plan the last few minutes of your walk.
-
-- **Tottenham Court Road** (Elizabeth, Central and Northern lines) sits at the north-east corner, near Soho Square.
-- **Oxford Circus** (Central, Victoria and Bakerloo lines) is at the north-west edge.
-- **Piccadilly Circus** (Piccadilly and Bakerloo lines) is at the south-west corner.
-- **Leicester Square** (Piccadilly and Northern lines) is to the south-east, next to Chinatown.
-
-Coming from most points, Soho is a walk of five to ten minutes. Black cabs and ride-hailing cars move slowly through its narrow, one-way streets in the evening. It's often quicker to get out on a main road such as Charing Cross Road or Regent Street and walk the rest of the way.
-
-## Around the table: an evening in Soho
-
-Dinner at KID fits easily into a Soho evening. Before you eat, Soho Square's small garden is a quiet place to wait if you're early. Berwick Street, with its long-running street market by day, has some of the neighbourhood's oldest independent shops.
-
-Afterwards, Old Compton Street is the area's late-night spine, lined with bars and cafés. Chinatown's Gerrard Street is just south across Shaftesbury Avenue, and the West End theatres are close by. If you're catching a show, book an early dinner and leave enough time for the walk. Confirm the timing with the restaurant when you reserve.
+KID offers a family-style feasting menu for groups of eight to 45 people. The dishes are served for the group to share. Parties of this size can arrange the menu through the restaurant's group dining service.

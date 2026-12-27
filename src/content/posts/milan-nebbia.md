@@ -1,25 +1,25 @@
 ---
 title: 'Nebbia: Milan Travel Guide'
-description: Nebbia is a small neo-trattoria tucked just off the Navigli canal district in Milan, a short walk from the crowds along the water.
+description: Nebbia is a modern trattoria in Milan’s Navigli, known for brioche with liver pâté and caramelised onion and for Italian cooking with Asian touches.
 country: Italy
 region: Milan
 category: hidden-gem
 pubDate: '2026-09-23'
 tags:
   - milan
-  - new & trending
-quickAnswer: Nebbia is a small neo-trattoria tucked just off the Navigli canal district in Milan, a short walk from the crowds along the water. It's known for tight, seasonal small plates, especially a piped liver pâté on toast that other Milan trattorias have since copied. Go on a weeknight if you can, book ahead, and treat it as a quieter alternative to the bars lining the canals.
+  - hidden gem
+quickAnswer: Nebbia is a modern Italian trattoria at Via Evangelista Torricelli 15 in Milan’s Navigli district, off the Naviglio Pavese canal. Its signature is liver pâté on brioche with caramelised onion. The restaurant has outdoor tables in fine weather. Nebbia closes on Mondays and Tuesdays.
 faq:
-  - q: Where exactly is Nebbia in Milan?
-    a: It's just off the Naviglio Grande in the Navigli canal district, a short walk south of Porta Genova metro station (M2, green line), set back on a quieter side street rather than right on the canal.
-  - q: Do I need a reservation?
-    a: It's best to book ahead, especially on weekends. As a widely cited reference point for Milan's neo-trattoria scene, it can fill up, so confirm hours and availability before heading over.
-  - q: What should I order?
-    a: Start with the piped liver pâté on toast, the dish most associated with Nebbia, then order a few more small plates to share across the table rather than one main course each.
-  - q: What's the best time to go to avoid the Navigli crowds?
-    a: A weeknight dinner is your easiest bet. The main canal fills with an aperitivo crowd most evenings, but Nebbia's side-street location keeps it calmer than restaurants directly on the water.
-  - q: What else is nearby?
-    a: The Naviglio Grande itself, lined with galleries and vintage shops, is a short walk away, and the last Sunday of the month brings the Navigli antiques market to the same stretch.
+  - q: Where is Nebbia in Milan?
+    a: It’s at Via Evangelista Torricelli 15 in Navigli. The street branches off Alzaia Naviglio Pavese beside the canal.
+  - q: What’s the signature dish?
+    a: Liver pâté on brioche with caramelised onion. Massimo Valeri of Secolo d’Italia also picked out Marsala and beetroot powder in the pâté.
+  - q: What sort of main courses does Nebbia serve?
+    a: Valeri tried lamb with Jerusalem artichoke purée and crisp artichokes. Passione Gourmet also recommended a version of lamb tripe with kimchi.
+  - q: Can I sit outside?
+    a: There are outdoor tables in fine weather. The original indoor dining area had 48 seats across two rooms.
+  - q: Which metro stop should I use?
+    a: Local guide Conosco un Posto suggests either Romolo or Porta Genova on the green line. It also recommends buses 90 and 91.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/360472768_gsahcuUVjY-ZYzaBwP-lumGm0W7LExn0Y5JApAfflM0.jpg
@@ -29,49 +29,55 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJP5q8ydnFhkcRmjUYA15DUx0
+  name: Nebbia
+  address: Via Evangelista Torricelli, 15, 20136 Milano MI, Italy
+  rating: 4.4
+  userRatingsTotal: 843
+  googleMapsUrl: https://maps.google.com/?cid=2113106721224799642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 45.4448882
+  lng: 9.177655200000002
+  priceLevel: 2
+  phone: +39 02 8278 1557
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 12:30 – 3:00 PM, 7:30 PM – 12:00 AM'
+    - 'Thursday: 12:30 – 3:00 PM, 7:30 PM – 12:00 AM'
+    - 'Friday: 12:30 – 3:00 PM, 7:00 PM – 12:00 AM'
+    - 'Saturday: 12:00 – 3:00 PM, 7:00 PM – 12:00 AM'
+    - 'Sunday: 12:00 – 3:00 PM, 7:30 PM – 12:00 AM'
 ---
-Walk two or three streets back from the Naviglio Grande and the crowds thin out fast. Nebbia sits in one of those quieter side streets, close enough to the canal district to reach on foot but far enough that you're not competing with the aperitivo lines for a table.
 
-## What Nebbia actually is
+At Nebbia, a modern trattoria in Milan’s Navigli district, the signature dish is brioche with liver pâté and caramelised onion. Published reviews describe a meal that follows the Italian sequence of starters, first courses, main courses and desserts.
 
-This is not a red-sauce-and-checked-tablecloth trattoria. Nebbia is usually cited as the place that kicked off Milan's neo-trattoria wave: kitchens that keep the format and informality of an old-school trattoria but run a tighter, more seasonal, small-plates menu instead of a laminated book of forty dishes.
+## The pâté on brioche
 
-The kitchen is known for small, carefully plated dishes rather than rustic, family-style spreads. That style has become something of a signature, the kind of approach other Milan kitchens now nod to when they open their own version of a modern trattoria.
+Writing in Secolo d’Italia, Massimo Valeri credited Marsala and beetroot powder with balancing the flavour of the liver pâté.
 
-Expect a short, changing list of small plates built for sharing rather than one plate per person. That format rewards going with at least one other person so you can order across the menu.
+Chefs Federico Fiore and Mattia Grilli draw particularly on the cooking of Piedmont and Campania. Ideas from elsewhere in Europe and from Asia also find their way into the dishes.
 
-## Finding it off the Navigli
+## Two ways with lamb
 
-Nebbia's whole appeal is that it sits just off the main Navigli strip, not on it. The Navigli district itself is easy to find: take the M2 (green) line to Porta Genova, then walk south toward the canals.
+For his main course, Valeri tried lamb with Jerusalem artichoke purée and crisp artichokes.
 
-From Porta Genova, the walk to the Naviglio Grande takes a few minutes. Nebbia is tucked into the quieter streets running off that main canal, away from the bar terraces and the crowds that gather there most evenings.
+Passione Gourmet singled out the lamb tripe, particularly the version served with kimchi. The review also highlighted a steak served with side dishes.
 
-Because it's set back from the water, it doesn't get the same passing foot traffic as the canal-front spots. That's part of the draw: you can eat somewhere calmer without leaving the neighbourhood.
+## Dining indoors and outside
 
-## Why it stands out from the Navigli crowd
+Chefs Federico Fiore and Mattia Grilli opened Nebbia in 2018 with their third partner, Marco Marone. Marone oversees the dining room and selects the wines.
 
-The Navigli area is dense with bars and restaurants aimed squarely at the evening crowd doing the canal-side aperitivo circuit. Nebbia is a deliberate step away from that scene, both in location and in what's on the table.
+The original layout had 48 seats across two rooms, with bare tables rather than tablecloths. In the warmer months, Nebbia also sets out tables outdoors in fine weather.
 
-Where a lot of Navigli spots lean into spritz-and-snacks, Nebbia is built around a kitchen-first menu meant to be eaten slowly over several small courses. It draws people who want a proper meal near the canals without sitting in the middle of the busiest stretch.
+## Lunch and reservations
 
-## Booking and getting a table
+Nebbia serves lunch from Wednesday to Sunday and closes on Mondays and Tuesdays. You can book by phone or follow the reservation link on Nebbia’s website to Superb.
 
-Given its reputation as the reference point for Milan's neo-trattoria scene, tables are not guaranteed on arrival. Reserve ahead where possible, and confirm current opening days and hours directly before you go, since small trattorias in Milan often shift their schedule seasonally.
+## Off the Naviglio Pavese
 
-- Book by phone or through the restaurant's own channels rather than assuming walk-in space
-- Weeknights are generally an easier bet than Friday or Saturday
-- Reconfirm the day's hours the same afternoon if you're planning a late dinner
+The address is Via Evangelista Torricelli 15. The turning for Via Torricelli is off Alzaia Naviglio Pavese, the road alongside the canal.
 
-## Eating like it's a neighbourhood spot, not a landmark
-
-Treat Nebbia the way locals treat a good trattoria: order in rounds rather than all at once, let the table share plates, and ask what's good that day if the menu is short and seasonal. Small-plate kitchens like this one often adjust what they're running based on what came in that morning.
-
-Milan diners tend to pace a small-plates meal rather than rushing through it, ordering two or three dishes to start and deciding on more once the table sees what arrives. Following that rhythm here gets you a better sense of the kitchen than ordering everything up front.
-
-Cash and card are both standard at Milan restaurants of this size, but it's worth having a card ready as the default. Tipping isn't obligatory in Italy the way it is elsewhere; rounding up or leaving small change for good service is the norm rather than a fixed percentage.
-
-## Making it part of a Navigli evening
-
-Nebbia works well as a dinner stop before or after a walk along the Naviglio Grande, especially in the early evening before the canal bars fill up. Pair it with a stroll past the district's vintage shops and art galleries, many of which stay open into the evening on the last Sunday of the month for the Navigli market.
-
-Because it sits off the main strip, it also makes a good reset point: eat somewhere quieter first, then head to the water once you're ready for the noise.
+For the metro, Milan guide Conosco un Posto suggests two stops on the green line, Romolo and Porta Genova. The other option it gives is bus 90 or 91.

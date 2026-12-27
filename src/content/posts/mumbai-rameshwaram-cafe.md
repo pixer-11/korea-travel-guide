@@ -1,6 +1,6 @@
 ---
 title: 'Rameshwaram Cafe: Mumbai Travel Guide'
-description: Rameshwaram Cafe, the Bengaluru-born South Indian chain famous for its benne (butter) dosas, has opened a Mumbai outlet and it's already drawing serious queues.
+description: Rameshwaram Cafe in Mumbai serves South Indian vegetarian food. Eat standing downstairs or sit upstairs for ghee podi idli and filter coffee.
 country: India
 region: Mumbai
 category: trendy
@@ -13,60 +13,61 @@ heroImage:
 gallery: []
 tags:
   - mumbai
-  - new & trending
-quickAnswer: Rameshwaram Cafe, the Bengaluru-born South Indian chain famous for its benne (butter) dosas, has opened a Mumbai outlet and it's already drawing serious queues. Go early on a weekday morning or expect a wait; confirm the exact address, hours, and whether reservations are possible before you head over, since a new branch's details can shift in its first months.
+  - local restaurant
+quickAnswer: Rameshwaram Cafe is a South Indian vegetarian restaurant in Unit 4-A of the Cambata Building, 42 Maharshi Karve Road, near Churchgate station in Mumbai. Downstairs you take a token, collect your food and eat standing. For a table with full service, go upstairs. In March 2026, the menu included ghee podi idli and open butter masala dosa.
 faq:
   - q: Where exactly is Rameshwaram Cafe in Mumbai?
-    a: The exact address can vary by source since this is a newly opened outlet. Check a food delivery app or search the name plus 'Mumbai' right before you go for the most current location pin.
-  - q: What's the best time to avoid the queue?
-    a: Based on the chain's Bengaluru pattern, arriving right at opening on a weekday gives you the best shot at a short wait; weekend mornings tend to be the busiest.
-  - q: What should I order?
-    a: Start with the benne (butter) dosa, the dish the chain is famous for. Beyond that, expect classic South Indian breakfast items like idli and vada.
-  - q: Do I need a reservation?
-    a: Quick-service cafés like this typically don't take reservations and run on a walk-in queue system. Confirm directly with the outlet if that's changed since opening.
-  - q: How long should I plan to spend there?
-    a: Budget extra time for the line itself. The meal is quick once seated, but the wait, especially at peak hours, can take a while.
+    a: It's in Unit 4-A of the Cambata Building at 42 Maharshi Karve Road, Churchgate. Churchgate railway station is nearby.
+  - q: Can I sit down to eat?
+    a: Yes. The first floor has tables and full service. On the ground floor, you collect your own food and eat standing.
+  - q: Do both floors start serving at the same time?
+    a: No. The ground floor starts serving before the upstairs dining room, so the earliest customers eat standing.
+  - q: What's in the ghee podi idli?
+    a: In March 2026, the café served soft idlis generously coated in ghee and tossed in a spiced chutney powder called podi.
+  - q: What else is there besides dosa?
+    a: The March 2026 menu included pongal, bisi bele bath and curd rice. Filter coffee is another of the café's specialities.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
+place:
+  id: ChIJv4fadUXR5zsRGa9SgjotY8Y
+  name: The Rameshwaram Cafe
+  address: Gnosis Food Ventures LLP Unit No 4-A Cambata Building, Church gate, Maharshi Karve Rd, Churchgate, Mumbai, Maharashtra 400020, India
+  rating: 4.3
+  userRatingsTotal: 4456
+  googleMapsUrl: https://maps.google.com/?cid=14295319371521896217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 18.9319812
+  lng: 72.8275719
+  priceLevel: 2
+  openingHours:
+    - 'Monday: 5:00 AM – 1:00 AM'
+    - 'Tuesday: 5:00 AM – 1:00 AM'
+    - 'Wednesday: 5:00 AM – 1:00 AM'
+    - 'Thursday: 5:00 AM – 1:00 AM'
+    - 'Friday: 5:00 AM – 1:00 AM'
+    - 'Saturday: 5:00 AM – 1:00 AM'
+    - 'Sunday: 5:00 AM – 1:00 AM'
 ---
 
-## Why everyone's talking about it
+Rameshwaram Cafe brought its South Indian vegetarian cooking from Bengaluru to Churchgate in Mumbai. The Indian Express describes the Mumbai restaurant as occupying two floors of the historic Eros building. Each floor has its own style of service.
 
-You've probably seen it on your feed before you've even landed in Mumbai. Rameshwaram Cafe built a cult following in Bengaluru with pre-dawn queues snaking around the block, all for a dosa crisped in butter until its edges turn lace-thin and golden.
+## Two floors, two ways to eat
 
-The Mumbai opening is the chain's bid to prove that reputation travels. For South Indian food fans in the city, it's the most talked-about counter to open in ages.
+The ground floor follows the darshini system of self-service. You collect a token, pick up your order and eat standing at the restaurant.
 
-## What the fuss is about
+For full table service, head to the first floor, where you can order from your seat and have your food brought to the table. According to Time Out, both floors serve customers every day, but the ground floor opens earlier and stays open later than the upstairs dining room. If you arrive when the café first opens, only the standing area is available.
 
-The signature dish is the benne dosa, "benne" means butter in Kannada, and it shows. The batter goes down thin on a scorching griddle, butter is spooned generously over the top, and it's folded until the surface turns deep amber and shatters slightly at the edge.
+## Ghee podi idli and the dosas
 
-Expect the rest of the menu to lean on South Indian breakfast classics (idli, vada, filter coffee) done with the same obsessive griddle technique. Treat any dish list you see online as a starting point.
+One of the café's signature dishes is ghee podi idli. A March 2026 account describes soft idlis drenched in ghee and tossed in podi, a spiced chutney powder.
 
-## Getting there
+Benne masala dosa is another of the dishes the chain is known for. The Mumbai menu in March 2026 also offered an open butter masala dosa, alongside traditional dishes such as pongal, bisi bele bath and curd rice.
 
-Mumbai's South Indian food scene is already dense, from Matunga's old-school udupi joints to Irani cafés scattered across the island city. Rameshwaram Cafe slots into that landscape as the new, viral name everyone wants to try first.
+Filter coffee is one of the café's best-known specialities. In March 2026, Time Out reported that the chain had also turned its filter coffee into soft-serve ice cream.
 
-Because outlet locations and addresses can shift as a brand expands rapidly, don't rely on secondhand posts for the exact address. Search the name plus "Mumbai" right before you go, or check food delivery apps, which tend to update location pins faster than review sites.
+## From Indiranagar to Churchgate
 
-## Crowds and timing
+Raghavendra Rao and his wife Divya Rao founded Rameshwaram Cafe. The chain began in 2021 with a modest restaurant in Indiranagar, Bengaluru, measuring about 65 square metres (700 sq ft). The Mumbai restaurant occupies roughly 740 square metres across its two floors.
 
-This is a chain whose entire origin story is about queues. The Bengaluru flagship became known for lines forming before sunrise, and Mumbai diners are showing up with the same appetite for bragging rights as for breakfast.
-
-If the Mumbai branch follows the pattern of its sister outlets, mornings, especially weekend mornings, will be the crush point. Arriving well before a typical breakfast rush, or on a weekday rather than Saturday or Sunday, is your best shot at a shorter wait.
-
-## How to visit like a local
-
-Mumbaikars who've chased down other viral food openings in the city know the drill, and it applies here too.
-
-- **Go early.** South Indian breakfast spots traditionally do their best trade before 10am. Arrive near opening if you want to avoid the worst of the line.
-- **Expect to queue standing up.** Cafés built around a single hot griddle can only turn out dosas as fast as one cook can plate them, no matter how many staff are on the floor.
-- **Order the benne dosa first, ask questions later.** It's the dish the entire brand is built on; everything else is a bonus.
-- **Carry small notes and a UPI-linked payment app.** Most quick-service South Indian cafés in India now take digital payments smoothly, but a queue is not the moment to fumble for change.
-- **Don't expect table service lounging.** These cafés move fast and turn tables quickly, eat, savor, and free up your seat for the next person in line.
-- **Confirm hours before you leave home.** New outlets often adjust their opening times in the first weeks as they gauge demand, so a quick check saves a wasted trip.
-
-## Is it worth the hype
-
-If you've never had a proper benne dosa, the answer is almost certainly yes. The butter-crisped technique is genuinely distinctive next to Mumbai's usual dosa offerings. Just go in with realistic expectations about the wait, and treat the visit as much as a cultural moment as a meal.
-
-Bring a friend, bring patience, and bring an appetite. This is one queue in Mumbai's food scene that's currently worth joining.
+You'll find it near Churchgate railway station, in Unit 4-A of the Cambata Building. The street address is 42 Maharshi Karve Road.

@@ -30,6 +30,25 @@ heroImage:
     x: 45
     'y': 45
 updatedDate: '2026-12-27'
+place:
+  id: ChIJxUyUAoTHyhQRvHcXuQDSu14
+  name: Araf
+  address: 19 Mayıs Mahallesi Sümer Sokak Sümko N Blok No:1 AG, 19 Mayıs, E İç Kapı No:2, 34742 Kadıköy/İstanbul, Türkiye
+  rating: 4.7
+  userRatingsTotal: 537
+  googleMapsUrl: https://maps.google.com/?cid=6826280560757274556&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 40.9788241
+  lng: 29.093353899999997
+  priceLevel: 4
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 7:00 – 10:00 PM'
+    - 'Thursday: 7:00 – 10:00 PM'
+    - 'Friday: 7:00 – 10:00 PM'
+    - 'Saturday: 12:00 – 4:00 PM, 7:00 – 10:00 PM'
+    - 'Sunday: 12:00 – 4:00 PM, 7:00 – 10:00 PM'
 ---
 
 At Araf, you can watch the chefs put together the very dish you're about to eat. The counter brings you close enough to follow the work around the open fire, right down to the last touches on the plate. Offal is a particular interest of the kitchen, which makes this an intriguing place to try a cut you wouldn't usually order.

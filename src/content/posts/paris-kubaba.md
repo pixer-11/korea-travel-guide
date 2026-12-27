@@ -1,6 +1,6 @@
 ---
 title: Kubaba in Paris
-description: Kubaba is a splashy new Levantine restaurant from Dalia Group's Benjamin Cohen and Julien Casbas, occupying a 360-square-metre former butcher's shop near Place du Marché Saint-Honoré in the 1st arrondissement.
+description: Kubaba in Paris serves Mediterranean and Levantine food in a former butcher's shop, with two dining rooms and a tent-inspired cocktail bar above.
 country: France
 region: Paris
 category: trendy
@@ -15,44 +15,63 @@ heroImage:
     'y': 50
 tags:
   - paris
-  - new & trending
-quickAnswer: Kubaba is a splashy new Levantine restaurant from Dalia Group's Benjamin Cohen and Julien Casbas, occupying a 360-square-metre former butcher's shop near Place du Marché Saint-Honoré in the 1st arrondissement. Go for the leopard-carpet, khaïma-tent theatrics and dishes like malka bread with cardamom-pistachio butter and tanjia-style veal, but book ahead. This is one of Paris's loudest 2026 openings and tables are scarce. Confirm current hours and reservation policy directly with the restaurant before visiting.
+  - local restaurant
+quickAnswer: Kubaba is a Mediterranean and Levantine restaurant at 3 Rue Gomboust in the first arrondissement of Paris, near Pyramides and Opéra métro stations. The ground floor has an open kitchen and a long marble counter, while the first-floor dining room is smaller and more intimate. A cocktail bar occupies the top floor. Reserve through the restaurant's website, with tailored menus available for groups of more than ten.
 faq:
-  - q: Where exactly is Kubaba located?
-    a: It's in the 1st arrondissement of Paris, near Place du Marché Saint-Honoré, occupying a former butcher's shop across three floors.
-  - q: What's the nearest metro station?
-    a: Pyramides (Line 7) and Tuileries (Line 1) are both a short walk away; Palais Royal–Musée du Louvre (Lines 1 and 7) is also close if arriving from the museum area.
-  - q: Do I need a reservation?
-    a: Given its status as one of the biggest 2026 openings in the area, booking ahead online or by phone is strongly advised, especially for weekend dinners.
-  - q: What should I order?
-    a: Standouts mentioned include the malka bread with cardamom-pistachio butter and a tanjia-style veal dish; confirm the current menu with the restaurant since details can change.
-  - q: What's nearby if I want to make a day of it?
-    a: The Louvre, Jardin des Tuileries, and Place Vendôme are all within a 10-15 minute walk, making it easy to combine with sightseeing before dinner.
+  - q: Where is Kubaba in Paris?
+    a: The entrance is at 3 Rue Gomboust in the first arrondissement. Pyramides and Opéra are nearby métro stations.
+  - q: Which floor should I choose for dinner?
+    a: The ground floor seats up to 100. A marble counter surrounds the open kitchen. The more intimate first-floor room accommodates up to 35.
+  - q: Does it serve lunch or brunch?
+    a: Yes. Kubaba serves lunch and dinner every day, with brunch at weekends.
+  - q: What comes with the malka bread?
+    a: It comes with feta and olive cream, tahini mixed with miso, and zhoug.
+  - q: Can I arrange a meal for a large group?
+    a: For groups of more than ten, the restaurant offers a choice of tailored menus. Private events can accommodate up to 150 standing guests or 160 seated diners.
 aiGenerated: true
+updatedDate: '2026-12-27'
+place:
+  id: ChIJfxqlh-pv5kcRsFcUrkBL7BQ
+  name: Kubaba
+  address: 3 Rue Gomboust, 75001 Paris, France
+  rating: 4.8
+  userRatingsTotal: 1359
+  googleMapsUrl: https://maps.google.com/?cid=1507662716432832432&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 48.867216
+  lng: 2.3330034
+  priceLevel: 2
+  phone: +33 1 40 15 07 13
+  openingHours:
+    - 'Monday: 12:00 – 2:30 PM, 7:00 PM – 12:00 AM'
+    - 'Tuesday: 12:00 – 2:30 PM, 7:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 – 2:30 PM, 7:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 – 2:30 PM, 7:00 PM – 12:30 AM'
+    - 'Friday: 12:00 – 2:30 PM, 7:00 PM – 12:30 AM'
+    - 'Saturday: 12:00 – 3:00 PM, 7:00 PM – 12:30 AM'
+    - 'Sunday: 12:00 – 3:00 PM, 7:00 PM – 12:00 AM'
 ---
 
-## Why go
+Kubaba is the third restaurant from Benjamin Cohen and Julien Casbas of Dalia Group. It opened in late January 2026 near Place du Marché Saint-Honoré, in the first arrondissement of Paris. The restaurant occupies a former butcher's shop, with two floors for dining and a cocktail bar above.
 
-Kubaba is the kind of opening Paris tends to produce every few years: a design-forward restaurant from an established hospitality group that turns a meal into a stage set. This one comes from Dalia Group's Benjamin Cohen and Julien Casbas, the team behind several of the city's more theatrical dining rooms, and it leans hard into Levantine cuisine and North African-inflected decor.
+## Two dining rooms in a former butcher's shop
 
-Spread across three floors and 360 square metres of a former butcher's shop, the space was reimagined by designer Laleh Amir Assefi with leopard-print carpeting and khaïma-tent motifs — the kind of look built for both dinner and phone cameras. With 140 seats across the building, it's large enough to anchor a night out but styled enough that it already ranks among the most talked-about restaurant launches in the 1st arrondissement for 2026.
+Architect and designer Laleh Amir Assefi designed the maximalist interior, which covers 360 square metres across three floors.
 
-## Where it is and how to get there
+On the ground floor, a long marble counter wraps around the open kitchen. This dining room seats up to 100 people. Dalia Group describes the first-floor dining room as more intimate, with space for up to 35 diners. The inspiration for the cocktail bar on the top floor was a tent known as a khaïma.
 
-The restaurant sits near Place du Marché Saint-Honoré, a pedestrianized square in the 1st arrondissement known for its glass-and-steel covered market building and a cluster of restaurants and boutiques. This puts Kubaba within easy walking distance of the Louvre, the Jardin des Tuileries, and Place Vendôme — making it a natural dinner stop after an afternoon in that museum-and-shopping corridor.
+## Malka bread and lamb to share
 
-The closest metro stations are Pyramides (Line 7) and Tuileries (Line 1), both a short walk away, with Palais Royal–Musée du Louvre (Lines 1 and 7) also within reach if you're coming from the museum side. Given the density of one-way streets around the Marché Saint-Honoré, arriving by metro or on foot is generally simpler than trying to park nearby.
+The kitchen draws on Mediterranean and Levantine cooking. Malka bread comes with a cream of feta and olives, tahini blended with miso, and zhoug. The falafel also comes with zhoug, alongside herbs, tahini and amba sauce.
 
-## What to eat and see
+For a larger dish to share, the kitchen slow-cooks a shoulder of lamb with honey and spices. Kubaba serves lunch and dinner daily and adds brunch at weekends.
 
-The menu draws on Levantine cooking with a few signature dishes already generating buzz: malka bread served with a cardamom-pistachio butter, and a tanjia-style veal dish referencing the slow-cooked Moroccan tanjia tradition. Expect a menu built around shareable plates and bread-forward starters, in keeping with the communal, tent-camp aesthetic of the room. Beyond the food, the design itself is worth the visit — the khaïma-tent styling and leopard-carpet detailing across three distinct floors give each level its own character, so it's worth asking staff whether you can see more than just your assigned floor if the restaurant isn't at capacity.
+## Booking for a group
 
-The restaurant has recently opened and is attracting considerable press coverage. Check the restaurant's official channels or a reservation platform like TheFork or Zenchef shortly before your visit to confirm current hours and menu details.
+The reservation link on Kubaba's website takes you to Zenchef. For groups of 11 or more, the restaurant offers a choice of menus tailored to the group's preferences.
 
-## When to go and how to book
+For private events, Dalia Group lists capacity separately by type of event. The restaurant can accommodate up to 150 guests for a standing reception or up to 160 for a seated dinner.
 
-New Parisian openings from established groups like Dalia typically book up fast in their first months, especially for dinner service on weekends. If you want a specific floor or a table with a view of the decor, call or book online as far in advance as possible, and consider a weekday or early dinner slot for a better chance at walk-in availability. Lunch, if offered, is often a quieter and sometimes better-value way to experience a hyped opening like this before the evening crowds and reservation pressure kick in.
+## Getting to Rue Gomboust
 
-## Nearby & tips
-
-Pair a visit with a stroll through Place du Marché Saint-Honoré itself, a good spot for coffee or an aperitif before or after your meal. The Louvre's Richelieu wing entrance and the Tuileries gardens are both within a 10–15 minute walk, making Kubaba a logical dinner landing point after a museum day. Given the leopard-and-tent decor's popularity on social media, expect the space to be busiest (and loudest) on weekend evenings; if you're after conversation over spectacle, aim for an earlier seating.
+The entrance to Kubaba is at 3 Rue Gomboust. Restaurant critic Gilles Pudlowski lists Pyramides and Opéra as the two nearby métro stations.

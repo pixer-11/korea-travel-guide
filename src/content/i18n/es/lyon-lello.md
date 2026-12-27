@@ -1,85 +1,45 @@
 ---
 lang: es
 slug: lyon-lello
-srcHash: '12cd191d1d21'
+srcHash: '7b1a1e65e983'
 title: 'Lello: dónde comer en Lyon'
-description: En pleno mercado cubierto de las Halles de Lyon Paul Bocuse, en el Cours Lafayette del 3.er distrito de Lyon, Lello reúne restaurante italiano, servicio de catering y tienda de productos gourmet.
-quickAnswer: Dentro de las Halles de Lyon Paul Bocuse, el mercado cubierto del Cours Lafayette en el 3.er distrito, Lello funciona a la vez como restaurante italiano, servicio de catering y tienda de productos gourmet. Lo dirige el chef lionés Antonello Cabras y abrió sus puertas el 31 de marzo de 2026. Desde entonces figura entre las novedades gastronómicas de Lyon que más interés despiertan. Conviene confirmar el horario y la política de reservas antes de ir.
+description: Lello sirve pasta fresca y vende productos italianos en las Halles Paul Bocuse de Lyon. Se puede reservar de martes a viernes; el fin de semana, no.
+quickAnswer: Lello reúne un restaurante italiano, una tienda de alimentación y un servicio de comidas preparadas en las Halles Paul Bocuse, en el 102 de Cours Lafayette, en el distrito 3 de Lyon. El chef Antonello Cabras sirve pasta fresca, platos de mercado y postres tradicionales. De martes a viernes puede solicitar mesa por internet para un máximo de diez personas en dos franjas a mediodía. Los sábados y domingos solo se admite a quienes se presentan en el local sin reserva.
 faq:
-  - q: ¿Dónde se encuentra exactamente Lello en Lyon?
-    a: Lello está dentro de las Halles de Lyon Paul Bocuse, en el 102 Cours Lafayette, en el 3.er distrito. Desde la estación de metro Place Guichard – Bourse du Travail (línea B) se llega en un corto paseo, y la estación de Lyon Part-Dieu queda a unos diez minutos a pie.
-  - q: ¿Qué tipo de cocina ofrece Lello?
-    a: 'Cocina italiana firmada por el chef Antonello Cabras, que la define como sincera y cercana. Lello es a la vez restaurante, servicio de catering y tienda gourmet: puede comer allí, llevarse productos italianos o informarse sobre el catering.'
-  - q: ¿Hace falta reservar mesa en Lello?
-    a: Mejor confirmarlo antes de ir. Lello abrió el 31 de marzo de 2026 y ya está dando que hablar. Consulte la ficha del restaurante o llame con antelación.
-  - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Para comer, calcule aproximadamente una hora. Si además quiere recorrer el resto de las Halles, con sus puestos de quesos, embutidos, ostras y pastelería, añada otra hora.
-  - q: ¿Qué más hay en los alrededores?
-    a: En las propias Halles encontrará Mère Richard, famosa por su queso Saint-Marcellin; Maison Sibilia, para embutidos; Sève, con chocolates y pasteles, y varios bares de ostras. Tanto la estación de Lyon Part-Dieu como la Presqu'île, al otro lado del Ródano, quedan a una distancia que se puede recorrer a pie.
+  - q: ¿Dónde está Lello en Lyon?
+    a: Dentro de las Halles Paul Bocuse, en el 102 de Cours Lafayette, en el distrito 3. El mercado recomienda la estación de metro Place Guichard o la parada Mairie du 3ème del tranvía T1.
+  - q: ¿Se puede reservar el fin de semana?
+    a: No. Los sábados y domingos solo se atiende a quienes acuden directamente al restaurante.
+  - q: ¿Cómo funcionan las reservas entre semana?
+    a: De martes a viernes puede reservar para llegar de 11:30 a 12:15 o de 13:30 a 14:30. Las solicitudes para el mismo día se admiten hasta las 11:30.
+  - q: ¿Qué puedo comprar para llevar?
+    a: La tienda vende Parmigiano Reggiano curado, carnes curadas, trufas negras y blancas, pasta seca y dulces. En el mostrador de comidas preparadas también elaboran sus propios antipasti y postres.
+  - q: ¿Cuándo se pueden probar los tagliatelle terminados dentro de un queso?
+    a: Forman parte del menú para eventos privados. El chef termina la pasta casera dentro de una rueda de Parmigiano Reggiano de 24 meses de curación.
 ---
 
-## Una mesa italiana en el mercado gastronómico de Lyon
+En las Halles Paul Bocuse de Lyon, Lello reúne un restaurante italiano con Antonello Cabras al frente de la cocina, una tienda de alimentación y un mostrador de comidas preparadas. Puede comer pasta fresca y comprar Parmigiano Reggiano curado para llevar.
 
-En Lyon se come muy en serio, y buena parte de esa oferta se concentra bajo un mismo techo: las Halles de Lyon Paul Bocuse, un edificio moderno, alargado y de poca altura situado en el Cours Lafayette. En su interior se suceden hileras de mostradores acristalados donde se venden ostras, embutidos, quesos, pasteles y vinos. Muchos de ellos disponen de taburetes para comer allí mismo.
+## Dos franjas para reservar a mediodía
 
-Desde el 31 de marzo de 2026, Lello ocupa uno de esos puestos. En un mercado conocido sobre todo por el producto francés, este recién llegado apuesta por lo italiano, y a las pocas semanas de su apertura ya se hablaba de él como una dirección a seguir de cerca.
+De martes a viernes, Lello admite reservas para llegar de 11:30 a 12:15 y de 13:30 a 14:30. Fuera de esas franjas, el restaurante indica que acuda sin reserva.
 
-Al frente está Antonello Cabras, un chef que ya goza de renombre en Lyon. Él mismo define su cocina como sincera y cercana, lo que da una idea clara de lo que se va a encontrar: una comida informal en pleno mercado, lejos de los menús degustación protocolarios. Bajo el nombre de Lello conviven tres negocios: un restaurante, un servicio de catering y una tienda de productos gourmet.
+Para mesas de hasta diez personas, utilice el formulario de la web de Lello. Las solicitudes para el mismo día se cierran a las 11:30, incluso para la segunda franja. Para grupos de más de diez personas, contacte directamente con Lello a través de su web. Los sábados y domingos solo se atiende sin reserva.
 
-## Cómo encontrarlo dentro de las Halles Paul Bocuse
+## Pasta fresca y despensa italiana
 
-Las Halles se encuentran en el 102 Cours Lafayette, en el 3.er distrito, en la orilla este del Ródano, entre la Presqu'île y el distrito de negocios de Part-Dieu. Vista desde fuera, la construcción resulta sobria y funcional, algo habitual en un mercado levantado en 1971. Todo el interés está dentro.
+Cabras sirve pasta fresca junto a platos elaborados con productos del mercado y termina la comida con postres tradicionales. En el mostrador de comidas preparadas se cocina por encargo y se elaboran antipasti y postres caseros.
 
-Cómo llegar:
+Lello trabaja directamente con productores italianos. La tienda vende Parmigiano Reggiano curado, trufas negras y blancas y carnes curadas de elaboración artesanal. En las estanterías también encontrará pasta seca y dulces italianos.
 
-- **Metro:** tome la línea B hasta Place Guichard – Bourse du Travail y camine un poco hacia el norte hasta el Cours Lafayette.
-- **Tren:** la estación de Lyon Part-Dieu queda a unos diez minutos a pie hacia el este, de modo que las Halles son una buena parada antes o después de un TGV.
-- **A pie desde la Presqu'île:** cruce el Ródano por el Pont Lafayette y siga recto por el Cours Lafayette.
+## La rueda de queso de los eventos privados
 
-Ya dentro, recorra los pasillos sin prisa. Los puestos están muy juntos, y el directorio expuesto en el mercado es la forma más rápida de localizar un mostrador concreto.
+En los eventos privados, el chef termina los tagliatelle frescos de elaboración propia dentro de una rueda de Parmigiano Reggiano de 24 meses de curación.
 
-## Restaurante, catering y tienda gourmet a la vez
+Lello admite entre 20 y 100 invitados en formato cóctel. El paquete Aperitivo incluye cicchetti, pequeños bocados italianos fríos y calientes. También hay tablas de quesos y embutidos italianos para compartir y un paquete opcional de bebidas con vinos italianos, cerveza Moretti y cócteles Spritz.
 
-Antes de ir, lo más útil es entender que Lello reúne tres negocios en uno. No es imprescindible sentarse a comer: como también es tienda gourmet, puede entrar simplemente a comprar productos italianos para llevárselos a casa o al hotel.
+En los talleres de cocina para empresas, los participantes preparan, cocinan y prueban sus propios platos con ayuda del equipo. En el taller de tiramisú cada uno se lleva a casa el postre que ha hecho.
 
-El servicio de catering está pensado para quienes organizan una reunión en Lyon. Si se aloja en un apartamento o recibe a un grupo, pregunte directamente por él. En el mostrador puede ver qué hay disponible ese día.
+## Cómo llegar a las Halles Paul Bocuse
 
-Esta versatilidad encaja muy bien con el espíritu de las Halles. Los lioneses acuden aquí a hacer la compra y a menudo se quedan a tomar un plato con una copa de vino, así que un lugar donde se pueden hacer ambas cosas responde perfectamente a esa costumbre.
-
-## Por qué importa un chef italiano en el mercado de Lyon
-
-Las Halles llevan el nombre de Paul Bocuse desde 2006, cuando se rebautizaron en homenaje al chef más identificado con la cocina lionesa. Durante décadas, comer aquí ha significado degustar los clásicos franceses del mercado, entre los que destacan como productos estrella el queso Saint-Marcellin y los embutidos lioneses.
-
-Una mesa italiana dirigida por un chef local reconocido aporta una novedad a esa oferta. Lyon siempre ha mantenido estrechos vínculos con Italia, con los Alpes y la carretera de Turín a poca distancia. Lello le permite disfrutar de una comida italiana en un edificio de marcado carácter francés.
-
-También resulta práctico si viaja en grupo y los gustos no coinciden. Mientras uno toma ostras en un puesto de marisco, otro puede sentarse en Lello, y al final todos pueden reunirse en algún mostrador de pastelería.
-
-## Comer en la barra de un mercado, al estilo lionés
-
-Las Halles tienen sus propios códigos, aunque se aprenden enseguida:
-
-- **Salude primero.** Diga «Bonjour» antes de pedir nada. En Francia, omitir el saludo se considera de mala educación, tanto en la barra de un mercado como en la mesa de un restaurante.
-- **Pregunte antes de sentarse.** En los mostradores del mercado hay pocos asientos y suelen compartirse. Antes de ocupar un taburete, pregunte «C'est libre?».
-- **Reserve, o al menos llame.** Lello es nuevo y ya está en boca de todos, así que confirme si acepta reservas antes de ir. No dé por hecho que encontrará sitio si se presenta sin avisar.
-- **Pago.** En los mercados gastronómicos franceses se acepta la tarjeta de forma generalizada. Si tiene dudas, pregunte «Je peux payer par carte ?».
-- **Propinas.** En Francia, la ley incluye el servicio en la cuenta. Dejar algunas monedas si le han atendido bien es un detalle amable, pero nadie lo espera.
-- **Agua.** En lugar de agua embotellada, puede pedir «une carafe d'eau», es decir, agua del grifo gratuita.
-
-Los horarios conviene adaptarlos al ritmo del mercado. Las Halles son ante todo un lugar de compra, por lo que los mostradores se llenan a la hora del almuerzo. Las mañanas de fin de semana son todo un ritual lionés, con familias y amigos de pie alrededor de las ostras y el vino blanco. Si busca una comida más tranquila, es preferible ir un día laborable que un sábado.
-
-## Una ruta por las Halles con Lello como parada
-
-La visita le resultará más provechosa si convierte Lello en una etapa de un recorrido más largo por el mercado. Antes o después de comer, no deje de buscar estos puestos:
-
-- **Mère Richard:** la quesería más conocida por su Saint-Marcellin.
-- **Maison Sibilia:** un puesto de charcutería con larga trayectoria, ideal para el saucisson y los embutidos curados lioneses.
-- **Sève:** chocolatero y pastelero con mostrador propio en el mercado.
-- **Los bares de ostras:** en varios puestos de marisco abren las ostras al momento, en la misma barra.
-
-Si va a comprar para llevar, deje los productos perecederos para el final. Como las Halles están a poca distancia de la estación de Part-Dieu, mucha gente llena una bolsa de quesos y embutidos antes de subir al tren, y el mostrador de la tienda de Lello encaja sin problema en esa rutina.
-
-## Antes de ir
-
-Lello no abrió hasta la primavera de 2026, y aspectos como el horario, los días de cierre o el sistema de reservas pueden cambiar mientras se asienta. Antes de ir, consulte el horario vigente en la ficha del propio restaurante y en la web de las Halles de Lyon Paul Bocuse.
-
-Lo mismo ocurre con los precios. Al llegar, eche un vistazo a la carta expuesta en el mostrador o disponible en internet. Para una comida sentado, calcule aproximadamente una hora, y añada otra si quiere recorrer el resto del mercado con calma.
+El mercado está en el 102 de Cours Lafayette, en el distrito 3 de Lyon. Si va en metro, el mercado recomienda la estación Place Guichard. Si toma el tranvía T1, la parada es Mairie du 3ème.

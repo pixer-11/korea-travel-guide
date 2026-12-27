@@ -1,25 +1,25 @@
 ---
 title: 'Suzie Wong: Kuala Lumpur Travel Guide'
-description: Suzie Wong is a revived bar and dining spot in Kuala Lumpur from the team behind the viral Picaro, rebuilt around a wide tabletop meant for drinks first and dancing later.
+description: Suzie Wong in Kuala Lumpur hosts a modern Chinese dinner party with live performances. There's one sitting, at 7:30pm, and guests must be 21 or over.
 country: Malaysia
 region: Kuala Lumpur
 category: trendy
 pubDate: '2026-10-01'
 tags:
   - kuala lumpur
-  - new & trending
-quickAnswer: Suzie Wong is a revived bar and dining spot in Kuala Lumpur from the team behind the viral Picaro, rebuilt around a wide tabletop meant for drinks first and dancing later. It's newly reopened, so check the venue's official channels for the current address, hours and reservations before you go, and book a Grab home rather than counting on late trains.
+  - local restaurant
+quickAnswer: Suzie Wong is a modern Chinese dinner party on the ground floor of Wisma Lim Foo Yong, 86 Jalan Raja Chulan, Kuala Lumpur. Performers move among the tables during the single sitting, which starts at 7:30pm sharp. Everyone must be at least 21, and your whole party must arrive together before dinner starts. Book through SevenRooms up to four weeks ahead and pay a deposit by credit card.
 faq:
-  - q: What is Suzie Wong in Kuala Lumpur?
-    a: A revived bar and dining spot from the team behind the viral Picaro. It's built around a wide tabletop designed for both drinks and dancing, and the aim is to bring a new dining scene to the city.
-  - q: Do I need a reservation?
-    a: It's newly reopened and likely to fill up, so book ahead. Use the venue's official channels, and confirm the address and opening hours when you do, because schedules at new venues often change.
-  - q: How long should I plan to spend there?
-    a: Allow two to three hours for dinner and drinks. Plan for longer if you're staying for the dancing later in the night.
-  - q: How do I get home late at night?
-    a: Use Grab. The LRT and MRT close around midnight, and ordering your ride before you step outside saves waiting at closing time.
-  - q: Should I tip?
-    a: It's usually not necessary. Many Kuala Lumpur venues add a service charge and tax to the bill, so check the receipt first. Leaving a little extra for good service is optional.
+  - q: Can I go to Suzie Wong without a dinner reservation?
+    a: Dinner is by advance reservation only. From 10pm, you may be able to get in for drinks if there's space, but that doesn't include the live show.
+  - q: What happens if someone in my party is late?
+    a: You're required to arrive together before 7:30pm. Dinner starts at 7:30pm sharp and service won't wait for latecomers.
+  - q: Can I dine alone?
+    a: Yes. Solo diners can book The Tease for à la carte food and drinks, subject to a minimum spend. The six-course sharing menu requires at least two guests.
+  - q: Can guests under 21 come for dinner without drinking alcohol?
+    a: No. The minimum age is 21 for everyone, including dinner guests choosing the alcohol-free pairing.
+  - q: Can the kitchen cater for dietary restrictions?
+    a: It cannot cater for vegan diets or meals that need to be free of gluten, dairy or eggs.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/82157707_hHDOQB3PQrvkHcSqVFuQZavMgOhGI8wB8-jp2WvFKls.jpg
@@ -29,48 +29,47 @@ heroImage:
   focus:
     x: 50
     'y': 40
+updatedDate: '2026-12-27'
+place:
+  id: ChIJkxdTEyw2zDERNUtzSIepFck
+  name: Suzie Wong
+  address: Ground Floor, Wisma Lim Foo Yong, 86, Jalan Raja Chulan, Kuala Lumpur, 50200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia
+  rating: 4.8
+  userRatingsTotal: 4198
+  googleMapsUrl: https://maps.google.com/?cid=14489673774635633461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 3.1507586
+  lng: 101.70918479999999
+  priceLevel: 4
+  phone: +60 17-226 6480
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: Closed'
+    - 'Thursday: Closed'
+    - 'Friday: 7:30 – 11:30 PM'
+    - 'Saturday: 7:30 – 11:30 PM'
+    - 'Sunday: Closed'
 ---
 
-## A name Kuala Lumpur already knows
+The show at Suzie Wong takes place while you eat. As the music gets louder, performers move among the tables. Tatler reports that the old stage has gone and that guests are encouraged to climb onto the bar to dance. Tatler credits the team behind Picaro with reviving Suzie Wong.
 
-Suzie Wong is back. The team behind Picaro, whose earlier venue went viral, has revived the name with a new look. They're pitching it as more than a bar: the stated aim is to bring a new dining scene to Kuala Lumpur.
+## One sitting for the whole room
 
-That ambition matters in a city where dinner and drinks usually happen in two places. Here the plan is one room that turns from a dinner table into a dance floor as the night goes on.
+Everyone at dinner must be at least 21, even if they're having the alcohol-free drinks. Your party must arrive together before 7:30pm. The modern Chinese dinner starts at 7:30pm sharp, and the kitchen can't hold back service for late arrivals.
 
-## The table that does two jobs
+Dinner requires an advance reservation. Bookings open four weeks ahead. When you book, SevenRooms charges your credit card a deposit for each person in your party. Give the venue at least 48 hours' notice to change or cancel a reservation. Suzie Wong also asks guests to dress up.
 
-The feature everyone talks about is the tabletop. It's wide, and it was designed for drinks and for dancing. Expect the night to move from glasses and plates on the surface to people up on it.
+## Six courses to share or The Tease
 
-What that means for you:
+Chef Lucas helped put together the six-course menu, which is designed for at least two people to share. The courses include seafood, shellfish, meat and vegetables. Some dishes may contain raw ingredients. The Climax option pairs the courses with your choice of cocktails, wine or alcohol-free drinks.
 
-- **Arrive earlier** if you want to eat and talk. The table is a dining surface first.
-- **Stay later** if you came for the energy the table was built for.
-- **Dress for both.** Shoes you can stand in, and clothes that still work at a dinner table.
+If you're dining alone or prefer to order à la carte, book The Tease. A minimum spend applies to food and drinks. The kitchen can't accommodate vegan diets or prepare meals free of gluten, dairy or eggs.
 
-The venue's own social pages are the place to see what's being served right now.
+## Coming for drinks after dinner
 
-## Booking, paying and getting home
+From 10pm, entry for drinks is subject to the venue's capacity. The performances are part of dinner, so a late-night visit won't get you into the show.
 
-A newly reopened spot with a viral team behind it tends to fill up fast. Reserve ahead through the venue's official channels, and confirm the address and opening hours when you do. Schedules at new openings often change in the first months.
+## From Raja Chulan station
 
-Payment in Kuala Lumpur bars is simple:
-
-- **Cards** are the norm at sit-down venues. QR e-wallets like DuitNow and Touch 'n Go are common too.
-- **Read the bill.** Many KL venues add a service charge plus government tax, so you don't need to tip on top. Leaving a little extra for good service is welcome but not expected.
-- **Bring ID.** The legal drinking age in Malaysia is 21, and some door staff check.
-
-Alcohol in Malaysia is heavily taxed. Drinks at a venue like this sit on the pricier side, so check the menu before you order a round for the table.
-
-## Planning the night around it
-
-Treat Suzie Wong as a whole evening. If you're there to eat, give it two to three hours. If you're staying for the dancing, plan for longer.
-
-Getting home:
-
-- **Grab** is how Kuala Lumpur gets around after dark. It's the regional ride-hailing app, and it's reliable for late pickups.
-- **Trains stop early.** The LRT and MRT close around midnight, before a dancing crowd usually leaves.
-- **Book your ride from inside.** Pickups outside nightlife venues get slow at closing time, so order before you reach the kerb.
-
-Malaysia is a majority-Muslim country, but bars and nightlife operate openly in Kuala Lumpur. Behaviour that suits the dance floor is best left there. Keep it low-key on the street outside, especially in mixed residential areas.
-
-Your first stop is the venue's official social media. It's the most reliable place to confirm the location, any dress code, reservation rules and the current menu before you head out.
+It's about five minutes on foot from Raja Chulan station to Wisma Lim Foo Yong at 86 Jalan Raja Chulan. Suzie Wong is on the ground floor of the building.

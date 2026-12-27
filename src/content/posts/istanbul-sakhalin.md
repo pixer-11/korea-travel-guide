@@ -30,6 +30,26 @@ heroImage:
     x: 47
     'y': 60
 updatedDate: '2026-12-27'
+place:
+  id: ChIJPxnFK-m3yhQRafVlOfjVppo
+  name: Sakhalin Istanbul
+  address: Levazım, Koru Sk., 34340 Beşiktaş/İstanbul, Türkiye
+  rating: 4.9
+  userRatingsTotal: 2369
+  googleMapsUrl: https://maps.google.com/?cid=11143829590066460009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.0673901
+  lng: 29.0177008
+  priceLevel: 4
+  phone: +90 530 811 88 88
+  openingHours:
+    - 'Monday: 12:00 PM – 12:00 AM'
+    - 'Tuesday: 12:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 PM – 12:00 AM'
+    - 'Friday: 12:00 PM – 12:00 AM'
+    - 'Saturday: 12:00 PM – 12:00 AM'
+    - 'Sunday: 12:00 PM – 12:00 AM'
 ---
 
 At Sakhalin, the raw bar has an aquarium alongside a refrigerated seafood display. The kitchen draws on Mediterranean and Asian cooking and buys ingredients locally. In November 2025, OGGUSTO described a dining room inspired by the colours and organic forms of the sea.

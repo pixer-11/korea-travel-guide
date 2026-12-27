@@ -1,52 +1,45 @@
 ---
 lang: es
 slug: milan-sogni
-srcHash: '14df365ff64b'
+srcHash: '662c8944c53f'
 title: 'Sogni: guía de viaje de Milán'
-description: Sogni es un restaurante y bar de cócteles de horario nocturno escondido en una callejuela oscura de Milán.
-quickAnswer: Sogni es un restaurante y bar de cócteles de horario nocturno escondido en una callejuela oscura de Milán. No tiene ningún letrero que lo anuncie y hay personal de seguridad apostado en la puerta. Más que para una cena temprana, merece la pena por su carta de cócteles de inspiración internacional y por el ambiente animado que se forma ya entrada la noche. Conviene reservar con antelación y comprobar el horario directamente con el local, porque los sitios de este tipo rara vez publican un horario fijo en internet.
+description: Sogni es un restaurante con coctelería en una antigua escuela infantil de Milán, con platos de pescado y vegetales, mesa compartida y veranda acristalada.
+quickAnswer: Sogni es un restaurante italiano y coctelería en el número 8 de Via San Calocero, en la zona de Porta Genova de Milán. Ocupa una antigua escuela infantil del siglo XIX, con una mesa compartida en el antiguo comedor y una veranda acristalada con plantas. La cocina ofrece pescado y platos vegetarianos y veganos. Puede reservar mesa en la web del restaurante.
 faq:
-  - q: ¿Cómo se encuentra Sogni si no tiene letrero?
-    a: Fíjese en el personal de seguridad y en el pequeño grupo de gente que espera en la callejuela. La entrada carece de señalización a propósito, así que confirme de antemano la dirección exacta con su hotel o con la plataforma de reservas.
-  - q: ¿Hace falta reservar?
-    a: Sí, conviene reservar con antelación. Los locales sin letrero y con seguridad en la puerta suelen funcionar con reservas o listas de invitados, no con clientes que llegan sin avisar, sobre todo a altas horas.
-  - q: ¿A qué hora conviene ir?
-    a: Sogni gira en torno a las cenas nocturnas, de modo que su mejor momento llega bastante después del horario habitual de cena en Milán. Como el horario no se publica de forma fija, compruébelo directamente con el local.
-  - q: ¿Qué ambiente tiene y qué conviene pedir?
-    a: Encontrará un público elegante y animado. La carta de cócteles, con sabores de inspiración internacional, importa tanto como la comida. Lo ideal es empezar con una copa antes de pedir una comida completa.
-  - q: ¿Es fácil conseguir un taxi para volver?
-    a: Es preferible contar con un taxi o un servicio de VTC en lugar del transporte público nocturno. Aquí lo atractivo es quedarse hasta tarde, y la calle es tranquila y oscura.
+  - q: ¿Cómo encuentro la entrada de Sogni?
+    a: Busque el número 8 de Via San Calocero, en la zona de Porta Genova. Al periodista de Roadbook le costó distinguir el edificio y se fijó en el personal de seguridad que había fuera.
+  - q: ¿Hay platos veganos para elegir?
+    a: Sí. La carta incluye platos veganos y vegetarianos junto a las propuestas de pescado.
+  - q: ¿Puedo reservar un comedor privado para un grupo?
+    a: La sala independiente llamada Scrigno admite hasta 12 personas. Se accede por un pasillo discreto.
+  - q: ¿Qué lleva el cóctel Sogni?
+    a: Penelope Vaglini, de Identità Golose, describe una mezcla de ginebra, pepino y licor de eneldo de elaboración propia.
+  - q: ¿Cómo se reserva mesa?
+    a: Utilice la opción de reserva de mesas de la web de Sogni.
 ---
 
-Sogni no quiere que nadie dé con él por casualidad. No hay ningún letrero luminoso. Solo se ve un tramo de callejuela que parece cerrado a esas horas, hasta que uno repara en el personal de la puerta y en la pequeña cola que se forma detrás.
+El empresario del sector de la moda Claudio Antonioli abrió Sogni, un restaurante italiano con coctelería, el 1 de septiembre de 2023 en la zona milanesa de Porta Genova. El edificio albergaba una escuela infantil y su antiguo comedor es hoy una de las salas del restaurante.
 
-Esa política de acceso ya da una pista de lo que espera dentro. Se trata de una dirección milanesa elegante y animada, centrada en las cenas a altas horas y en una carta de cócteles creativa y de influencias internacionales. Es uno de esos sitios donde las bebidas reciben tanta atención como los platos.
+## Cómo encontrar la antigua escuela infantil
 
-## Cómo encontrar la puerta
+El edificio de la antigua escuela data del siglo XIX. Busque el número 8 de Via San Calocero. Según la reseña de Roadbook, el edificio pasa tan desapercibido en esa calle lateral poco iluminada que el personal de seguridad del exterior ayudó a localizar la entrada.
 
-No hay escaparate que fotografiar ni una dirección bien visible en ninguna vitrina. La ubicación es discreta a propósito: una callejuela a oscuras, seguridad apostada en la entrada y un acceso que depende de si a uno lo esperan o no.
+La reseña también menciona a clientes que llegaban vestidos con mucha elegancia.
 
-Con este planteamiento, planificar tiene premio. Reserve con antelación por el canal que Sogni utilice en ese momento y vuelva a confirmar la reserva el mismo día. Los locales que funcionan así suelen cambiar los turnos de mesa o la política de acceso sin apenas previo aviso.
+## El comedor escolar, la veranda y Scrigno
 
-Si su nombre no figura en ninguna lista, no cuente con entrar por capricho pasadas las 23:00.
+En el antiguo comedor de la escuela hay una mesa compartida. La veranda combina cristal, hierro y plantas. El restaurante cuenta también con una galería de ambiente íntimo.
 
-## Por qué el local atrae a tanta gente
+Un pasillo discreto conduce a Scrigno, un comedor privado independiente con capacidad para un máximo de 12 personas.
 
-Su atractivo reside en la combinación de ambiente y oficio. Sogni se ha labrado su fama gracias a las cenas nocturnas: la cocina y la barra siguen a pleno rendimiento cuando la mayoría de los restaurantes de Milán ya han servido su última mesa.
+## Cocina italiana con pescado e ingredientes de origen vegetal
 
-La otra mitad del atractivo es la coctelería. En lugar de la típica carta de negronis y spritz, la propuesta toma referencias de todo el mundo. Detrás de la barra trabaja un equipo al que, a todas luces, se le da margen para experimentar.
+Gianluca Clerici estuvo al frente de la cocina cuando abrió Sogni. La carta de temporada interpreta la tradición italiana con un enfoque contemporáneo e incluye platos de pescado, vegetarianos y veganos.
 
-Venga con hambre, pero sobre todo por las copas y el ambiente. La gente se arregla para venir aquí; no es un sitio para picar algo rápido entre dos reuniones.
+## El cóctel que lleva el nombre del restaurante
 
-## Qué pedir y cómo vivir la noche
+Sogni acompaña cada cóctel con una selección musical. En su reseña para Identità Golose, Penelope Vaglini identificó a Matteo Paulillo como responsable del bar. Según Vaglini, el cóctel de la casa, el Sogni, combina ginebra, pepino y licor de eneldo de elaboración propia.
 
-Los vecinos de la zona y los clientes habituales viven la noche por etapas. Llegan para tomar un cóctel, dejan que el local se vaya llenando y, cuando el ritmo se asienta, piden la comida, sin precipitarse a encargar una cena completa nada más entrar.
+## Copas hasta tarde
 
-Algunos consejos prácticos para que la noche transcurra sin contratiempos:
-
-- Reserve con antelación una mesa o un sitio en la barra en lugar de presentarse sin avisar
-- Vístase para la ocasión: en locales con seguridad en la puerta como este, el personal no solo controla el aforo, sino también el ambiente
-- Pida a su anfitrión o al conserje de su hotel la dirección exacta y el procedimiento de acceso vigentes, ya que estos detalles cambian
-- Cuente con que el momento álgido llegará más tarde que el servicio de cena habitual en Milán, y organice la vuelta en taxi o VTC en lugar de depender del transporte nocturno
-
-El horario, los precios exactos y el sistema de reservas no son datos públicos fijos y pueden cambiar rápidamente en un local de moda. Por eso conviene confirmarlo todo directamente con Sogni, o a través del conserje de su hotel, antes de ir. Esa sola comprobación le ahorrará un paseo en balde por una calle muy oscura.
+El bar de Sogni sirve copas hasta bien entrada la noche. De jueves a sábado, el local cierra más tarde que el resto de la semana. Para reservar mesa, la web ofrece un enlace directo a SevenRooms.

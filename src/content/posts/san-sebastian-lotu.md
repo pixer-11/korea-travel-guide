@@ -1,25 +1,25 @@
 ---
 title: 'Lotu: San Sebastian Travel Guide'
-description: Lotu is a new restaurant in San Sebastián from the team behind Mugaritz, set inside the brand-new Hotel Palacio Bellas Artes.
+description: Lotu in San Sebastián serves classics in a former theatre box, with a separate hotel lobby bar downstairs. Breakfast requires a reservation.
 country: Spain
 region: San Sebastian
 category: hidden-gem
 pubDate: '2026-10-01'
 tags:
   - san sebastián
-  - new & trending
-quickAnswer: Lotu is a new restaurant in San Sebastián from the team behind Mugaritz, set inside the brand-new Hotel Palacio Bellas Artes. Go for seasonal menus, an unhurried, countryside-style meal and DJ sessions on the terrace. It's new, so check the current hours and book before you go.
+  - hidden gem
+quickAnswer: Lotu is a restaurant and bar at Urbieta Kalea 61 in San Sebastián, created by Andoni Luis Aduriz for IXO Grupo. The restaurant occupies a former theatre box on floor M, while the bar is in the hotel lobby on floor 0. The cooking revisits dishes from the grand dining rooms of the 20th century. The website has a reservation link and lists Lotu's phone and email contacts. Breakfast requires advance booking.
 faq:
-  - q: Who runs Lotu in San Sebastián?
-    a: The team behind Mugaritz, the restaurant led by Andoni Luis Aduriz in the hills above Errenteria. Lotu is their restaurant inside the new Hotel Palacio Bellas Artes.
-  - q: Do I need a reservation?
-    a: Book ahead. Lotu is new and has a well-known kitchen team behind it, so expect demand. Confirm current booking details on the hotel's official site.
-  - q: What kind of food does Lotu serve?
-    a: Seasonal menus served at a slow, countryside-style pace. The menu changes with the seasons, so check what's on when you book rather than relying on older online posts.
-  - q: What are Lotu's opening hours?
-    a: New restaurants often adjust their opening hours early on. Check with the restaurant or the Hotel Palacio Bellas Artes before you go, including dates for the terrace DJ sessions.
-  - q: What is there to do nearby?
-    a: Combine a meal with a walk along La Concha bay and Monte Urgull, or go on to the pintxos bars of the Parte Vieja afterwards.
+  - q: Where is Lotu in San Sebastián?
+    a: It's inside the hotel at Urbieta Kalea 61. The restaurant is on the mezzanine, marked M, and the lobby bar is at street level on floor 0.
+  - q: Do I need to book breakfast?
+    a: Yes. Breakfast is by advance reservation only and is served in the former theatre box on floor M.
+  - q: Can I go just for a drink?
+    a: There's a separate bar in the hotel lobby on floor 0. One of Lotu's inspirations is the Bellini that Hemingway drank at Harry's Bar.
+  - q: What sort of classics are on the menu?
+    a: Lotu takes inspiration from the cannelloni Truman Capote ate at Sardi's and the sole Dr Marañón ordered at Azaldegui. It also looks back to the ham and cheese toasties of Spanish neighbourhood cafés.
+  - q: Does Lotu serve lunch and dinner too?
+    a: Yes. Lotu serves breakfast, lunch and dinner, and has a bakery workshop in its kitchen.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/7929232_ZH6CkHzpk2U2IhxsE0uS9PvtPR_eVk1hDnG_rjs2y2I.jpg
@@ -29,38 +29,39 @@ heroImage:
   focus:
     x: 45
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ51SV_4qlUQ0RbusilpWh3R4
+  name: Lotu
+  address: Urbieta Kalea, 61, 20006 Donostia / San Sebastián, Gipuzkoa, Spain
+  rating: 4.4
+  userRatingsTotal: 31
+  googleMapsUrl: https://maps.google.com/?cid=2224111454831962990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 43.3138132
+  lng: -1.9803900999999997
+  addressSource: https://www.lotusansebastian.com/es/
+  priceLevel: 3
+  phone: +34 843 74 30 10
+  hoursOmitted: the restaurant, the breakfast service and the lobby bar keep different hours
 ---
 
-## Mugaritz, minus the drive
+A former theatre box in San Sebastián has become a dining room for dishes with a past. Lotu's cannelloni take inspiration from the dinners Truman Capote ate at Sardi's in New York. The menu also draws on a Spanish café staple from the 1980s, the mixto, a toasted ham and cheese sandwich served as an afternoon snack.
 
-Mugaritz sits in the green hills above Errenteria, outside the city. For years, eating with Andoni Luis Aduriz's team meant a taxi ride into Basque farmland and an afternoon booked out for the meal.
+## The theatre box upstairs, the lobby bar downstairs
 
-Lotu brings that team into San Sebastián itself. It's inside the Hotel Palacio Bellas Artes, which has only just opened. The name is a Basque word meaning "to tie" or "to connect". That fits a restaurant trying to bring a country table into a city hotel.
+Inside the hotel at Urbieta Kalea 61, head to the mezzanine, marked M, for the restaurant. The intimate dining room occupies a former theatre box called the Palco. In Spanish, palco means a theatre box.
 
-## What the table is built around
+The separate bar is on floor 0, at street level in the busy hotel lobby. It opens every day, from morning until late evening.
 
-The food is organised around the seasons. Expect the menu to change as Gipuzkoa's produce changes, so don't arrive set on a dish you saw online. Nobody has published a fixed menu, and any list you find may already be out of date.
+## Breakfast in the Palco
 
-What stays the same is the pace. Lotu describes its dining as leisurely and countryside-style. That makes it a long sit-down meal, not a quick stop on a pintxos crawl. Three things set it apart:
+Lotu serves breakfast every day in the Palco, by advance reservation only. The official website has a reservation link and lists the restaurant's phone number and email address for enquiries.
 
-- **The lineage:** it comes from the kitchen team behind one of Spain's best-known experimental restaurants.
-- **The setting:** a dining room in a brand-new hotel, not a bar counter.
-- **The terrace:** DJ sessions turn the outdoor space into somewhere to stay after you've eaten.
+The kitchen has its own bakery workshop, where the bakers make croissants. Freshly baked croissants are among the specialities Lotu highlights. The restaurant also serves lunch and dinner.
 
-## Booking a table at Lotu
+## From Capote's cannelloni to Hemingway's Bellini
 
-Lotu opened recently, so nothing about it has settled yet. Hours, terrace dates and how bookings work could all change in the first few months. Check the hotel's official website or contact the restaurant directly before you plan an evening around it.
+Andoni Luis Aduriz created Lotu for IXO Grupo. The restaurant and bar opened on the first weekend of July 2026. Aduriz's idea was to revive and reinterpret dishes associated with the great dining rooms of the 20th century.
 
-Some San Sebastián habits help here:
-
-- **Book ahead.** The best tables in this city fill early, and a new opening with the Mugaritz name will draw curious diners.
-- **Eat on Spanish time.** Locally, lunch usually starts around 2pm and dinner rarely before 9pm. An early table often means a half-empty room.
-- **Tip lightly.** Service is built into how Spain prices meals. Rounding up or leaving a little extra for good service is normal, and big percentage tips are not expected.
-- **Use a few words of Basque.** *Kaixo* (hello) and *eskerrik asko* (thank you) are noticed in Gipuzkoa, even though staff will switch to Spanish or English.
-- **Ask about the terrace.** DJ sessions run on their own schedule. Confirm the date when you book if the music is the reason you're going.
-
-## Around the evening
-
-Lotu works well as the slow, seated part of a bigger San Sebastián day. Before you eat, walk the curve of La Concha bay to Monte Urgull. After a long lunch, the pintxos bars of the Parte Vieja are close by for a last *txakoli*, the sharp local white poured from a height.
-
-If Lotu gives you a taste for the full experience, book Mugaritz itself well ahead. Its reservations open far in advance and go fast. Lotu is the lighter, easier way into the same kitchen's thinking.
+One of Lotu's fish dishes takes its cue from the sole Dr Marañón used to eat at Azaldegui. For its Bellini, Lotu cites the cocktail Hemingway drank at Harry's Bar.

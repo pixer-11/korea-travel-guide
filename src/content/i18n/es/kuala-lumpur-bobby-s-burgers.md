@@ -1,50 +1,41 @@
 ---
 lang: es
 slug: kuala-lumpur-bobby-s-burgers
-srcHash: '192ed5794e12'
+srcHash: '926c000abb60'
 title: 'Bobby''s Burgers: guía de viaje de Kuala Lumpur'
-description: Bobby's Burgers se encuentra dentro del centro comercial The Exchange TRX, en Kuala Lumpur, y es el primer local malasio del creador de contenido indonesio Bobby Saputra.
-quickAnswer: Bobby's Burgers se encuentra dentro del centro comercial The Exchange TRX, en Kuala Lumpur, y es el primer local malasio del creador de contenido indonesio Bobby Saputra. Todo gira en torno a un único plato estrella, la Bobby's Smash Burger de carne Angus, que desde su apertura atrae multitudes gracias únicamente al revuelo generado en redes sociales. Antes de ir, conviene confirmar el horario actual y si se aceptan reservas, ya que en una apertura tan mediática y reciente estos detalles pueden cambiar rápidamente.
+description: Bobby's Burgers, en The Exchange TRX de Kuala Lumpur, sirve smash burgers de angus y patatas fritas en grasa de vacuno. Tiene unas 15 plazas.
+quickAnswer: Bobby's Burgers es una pequeña hamburguesería indonesia junto a la zona de restauración de The Exchange TRX, en Kuala Lumpur. Un pasillo peatonal comunica directamente la estación de MRT Tun Razak Exchange con el centro comercial. En abril de 2026, TheSmartLocal encontró en la carta hamburguesas de angus aplastadas sobre la plancha y patatas fritas exclusivamente en grasa de vacuno. Había unas 15 plazas, dos de ellas en la barra frente a la cocina, donde podía acumularse bastante humo.
 faq:
-  - q: ¿Dónde está exactamente Bobby's Burgers en Kuala Lumpur?
-    a: Se encuentra dentro del centro comercial The Exchange TRX, en el distrito de Tun Razak Exchange, al que se llega a través de la estación de metro TRX MRT, en la línea Kajang.
-  - q: ¿Qué debería pedir?
-    a: El plato estrella es la Bobby's Smash Burger, elaborada con carne Angus prensada fina sobre la plancha para lograr una corteza dorada y crujiente. Es el plato que ha hecho famosa a la marca.
-  - q: ¿Hace falta reservar?
-    a: Conviene revisar las redes sociales oficiales de Bobby's Burgers el mismo día de la visita, ya que un local recién abierto y tan popular puede pasar de atender solo por orden de llegada a ofrecer reservas, o viceversa.
-  - q: ¿Cómo evitar una espera larga?
-    a: Lo mejor es llegar justo a la apertura del centro comercial o aprovechar la calma de un almuerzo entre semana, en lugar de ir un fin de semana por la noche, cuando coinciden el mayor tránsito de visitantes en TRX y el pico de popularidad de la hamburguesa en redes.
-  - q: ¿Es un buen plan para pasar el día?
-    a: Sí. The Exchange TRX es un centro comercial grande con muchas otras tiendas y restaurantes, así que es fácil combinar la hamburguesa con unas horas de compras o tener una opción alternativa si la espera se alarga.
+  - q: ¿Cómo llego a Bobby's Burgers en MRT?
+    a: Bájese en Tun Razak Exchange y tome el pasillo peatonal que entra directamente en The Exchange TRX. El local está cerca de la zona de restauración.
+  - q: ¿Qué lleva la hamburguesa doble?
+    a: En abril de 2026, TheSmartLocal describió la Bobby’s Double Burger con dos piezas de carne de angus aplastadas sobre la plancha, cebolla en láminas finas, queso americano y pepinillos.
+  - q: ¿Las patatas normales se fríen en aceite vegetal?
+    a: No. Según TheSmartLocal, en abril de 2026 se freían exclusivamente en grasa de vacuno.
+  - q: ¿Hay sitio para sentarse?
+    a: Según la reseña de TheSmartLocal de abril de 2026, había unas 15 plazas. Desde los dos asientos de la barra se ve cómo preparan las hamburguesas, aunque la reseña advierte de que puede acumularse bastante humo.
+  - q: ¿Se llena a la hora de comer?
+    a: Según la reseña de TheSmartLocal de abril de 2026, había bastante gente a la hora de comer, pero los pedidos salían con relativa rapidez.
 ---
 
-## Qué es realmente Bobby's Burgers
+En el local de Bobby's Burgers de Kuala Lumpur, hasta las patatas fritas sin acompañamiento se preparan con grasa de vacuno. Según la reseña de TheSmartLocal de abril de 2026, se freían exclusivamente en esa grasa, sin mezclarla con otros aceites.
 
-Bobby's Burgers es la sede en Kuala Lumpur de un concepto creado por Bobby Saputra, un creador de contenido indonesio con una amplia base de seguidores en toda la región. La carta de presentación de la marca es la Bobby's Smash Burger, elaborada con carne Angus y aplastada con fuerza sobre la plancha hasta conseguir un borde crujiente y calado.
+## La hamburguesa doble y dos tipos de patatas
 
-El local llegó a Kuala Lumpur impulsado por un enorme revuelo en internet antes de que la mayoría de los comensales hubiera probado siquiera una hamburguesa, el tipo de expectación previa al lanzamiento que hoy en día suele superar al clásico boca a boca.
+La carta es corta y se centra en las hamburguesas de angus aplastadas sobre la plancha. Según TheSmartLocal, la Bobby’s Double Burger lleva dos porciones de carne de angus prensadas en la plancha hasta dejarlas finas, cebolla en láminas finas, queso americano fundido y pepinillos crujientes.
 
-## Cómo encontrarlo dentro de The Exchange TRX
+La Billionaire Sauce es la versión de la casa de la salsa mil islas. TheSmartLocal la describe como cremosa y ligeramente ácida. Las Filthy Fries llevan carne de hamburguesa de angus desmenuzada, queso americano fundido y una generosa cantidad de esta salsa.
 
-El restaurante está ubicado dentro de The Exchange TRX, el centro comercial que da vida al distrito financiero de Tun Razak Exchange, en el centro de Kuala Lumpur. TRX cuenta con su propia estación de metro, TRX, en la línea Kajang, lo que deja al centro comercial a poca distancia a pie del andén, sin necesidad de taxi ni servicio de transporte privado.
+## La preparación de las hamburguesas a la vista
 
-The Exchange TRX es un complejo comercial grande de varios niveles, así que, una vez dentro, conviene guiarse por el directorio del centro o por la señalización para dar con el local, en lugar de recorrer los pisos sin rumbo.
+Según TheSmartLocal, el pequeño local tiene sitio para unos 15 comensales. Desde los dos asientos de la barra se ve de cerca cómo preparan las hamburguesas. La reseña advierte de que allí puede acumularse bastante humo. Si le molesta, elija un asiento alejado de la barra.
 
-Como los horarios de apertura y las políticas de mesas de un local recién inaugurado pueden cambiar rápidamente, es recomendable revisar los canales oficiales del restaurante en redes sociales o el directorio del centro comercial el mismo día de la visita.
+A la hora de comer había mucha gente, aunque los pedidos salían de la cocina con relativa rapidez.
 
-## Por qué este local destaca
+## Quién es Bobby
 
-No es habitual que un puesto de hamburguesas dentro de un centro comercial genere cola antes incluso de que el menú haya tenido tiempo de demostrar su valía, pero eso es justo lo que ha ocurrido aquí. La carne Angus que se usa en la Bobby's Smash Burger la diferencia de las hamburguesas más comunes que suelen encontrarse en los puestos de comida rápida de los centros comerciales, y la técnica del "smash" (prensar la carne fina contra una plancha muy caliente) es lo que produce esa corteza dorada y caramelizada que tanto se comparte en redes.
+El creador de contenidos Ben Sumadiwiria fundó esta marca indonesia. Bobby Saputra es el multimillonario de ficción que interpreta en internet, heredero de una fortuna imaginaria hecha con el negocio del agua embotellada. El establecimiento de Kuala Lumpur fue el primero de la marca fuera de Indonesia y se inauguró oficialmente el 26 de marzo de 2026.
 
-Los seguidores de Bobby Saputra han convertido la apertura en un tema de conversación que trasciende lo local y se comenta en toda la región, atrayendo tanto a quienes siguen su contenido como a los amantes de las hamburguesas que buscan un nuevo lugar que visitar en TRX.
+## Del MRT a The Exchange TRX
 
-## Cómo conseguir mesa sin perder la tarde
-
-Como suele ocurrir con una apertura tan nueva y tan mediática, las mayores aglomeraciones se concentran en las primeras semanas tras el lanzamiento y, después, los fines de semana, cuando el tránsito de visitantes en TRX suele alcanzar su punto máximo.
-
-- Antes de ir, conviene comprobar en las redes sociales de Bobby's Burgers si se están aceptando reservas, ya que una apertura tan popular suele empezar atendiendo solo por orden de llegada y añadir la opción de reservar más adelante, cuando baja la afluencia.
-- Si no hay reservas disponibles, llegar justo cuando abre el centro comercial o aprovechar la calma de un almuerzo entre semana suele funcionar mejor que ir un fin de semana por la noche.
-- Conviene tener un plan alternativo dentro de The Exchange TRX, ya que un centro comercial tan grande ofrece muchas otras opciones para comer si la espera se alarga demasiado.
-- Conviene tomar las capturas de pantalla que circulen en internet como una referencia provisional y consultar la carta y los precios actualizados en el local.
-
-En los restaurantes de los centros comerciales de Malasia casi siempre se puede pagar en efectivo o con tarjeta, y cada vez es más común contar también con billeteras electrónicas; aun así, es mejor no dar por sentado ningún método de pago sin confirmarlo antes en la caja.
+Bájese en la estación de MRT Tun Razak Exchange y siga el pasillo peatonal que lleva directamente a The Exchange TRX. Una vez dentro del centro comercial, diríjase hacia la zona de restauración para encontrar la hamburguesería.

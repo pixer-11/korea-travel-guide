@@ -1,25 +1,25 @@
 ---
 title: 'Syrovarnya: Where to Eat in Tashkent'
-description: Syrovarnya is a cheese-focused restaurant on Shahrisabz street in Tashkent that's become one of the city's buzziest date-night tables, known for its dramatic dairy-forward menu and atmosphere.
+description: Syrovarnya in Tashkent makes five cheeses on site and serves handmade pasta and pizza. Online bookings come with a 15-minute grace period.
 country: Uzbekistan
 region: Tashkent
 category: restaurant
 pubDate: '2026-08-19'
 tags:
   - tashkent
-  - new & trending
-quickAnswer: Syrovarnya is a cheese-focused restaurant on Shahrisabz street in Tashkent that's become one of the city's buzziest date-night tables, known for its dramatic dairy-forward menu and atmosphere. Book ahead (it fills up fast on evenings and weekends) and confirm current hours before you go, since specifics can shift at a spot this new and in demand.
+  - local restaurant
+quickAnswer: Syrovarnya is an Italian restaurant with its own cheese dairy at 31B Shahrisabz Street in Tashkent's Mirzo Ulugbek district, near Yunus Rajabiy metro station. The cheesemakers produce five varieties on site, including burrata and mozzarella. You can book a date and time on the restaurant's website, and the table is held for 15 minutes after your booking time. A deposit may apply for some dates.
 faq:
-  - q: Do I need a reservation at Syrovarnya?
-    a: Yes, as a trending date-night spot, tables fill quickly, especially on weekend evenings. Book ahead rather than walking in.
-  - q: What is Syrovarnya known for?
-    a: It's a cheese-specialty restaurant — the name literally means 'cheese dairy' — known for dairy-forward dishes and a polished, romantic atmosphere.
-  - q: Where exactly is it located?
-    a: On Shahrisabz street in central Tashkent, easily reached by taxi or ride-hailing app from most hotels in the city center.
-  - q: When is the best time to go?
-    a: Evenings, when the atmosphere it's known for comes alive. Weeknight dinners are your best bet for a calmer visit than busy weekend nights.
-  - q: Should I confirm hours before visiting?
-    a: Yes, as a newly trending restaurant, hours and reservation policies can shift, so confirm directly with the restaurant before heading over.
+  - q: Where is Syrovarnya in Tashkent?
+    a: It's at 31B Shahrisabz Street in the Mirzo Ulugbek district, near Yunus Rajabiy metro station. The building number is written 31Б in Cyrillic.
+  - q: Which cheeses are made in the restaurant?
+    a: The cheesemakers produce mozzarella, burrata, stracciatella, caciotta and ricotta on site.
+  - q: What else is there to eat?
+    a: The kitchen makes pasta by hand and bakes pizza in the oven. The December 2026 festival menu also featured trout salad and spaghetti with roast beef.
+  - q: How long will they hold my table if I'm late?
+    a: For 15 minutes after the time you selected when booking online.
+  - q: Will I need to pay a deposit?
+    a: A deposit may be required for bookings during certain periods.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/68929827_2pRKXJNmGI78dKhf19xILL_SH3AwQ46qxYQDOKRm0hA.jpg
@@ -29,46 +29,46 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJGYqdn06LrjgROiJYj0ToKBg
+  name: Syrovarnya
+  address: Shahrisabz ko'chasi 31Б, 181301, Тоshkent, Toshkent, Uzbekistan
+  rating: 4.6
+  userRatingsTotal: 1152
+  googleMapsUrl: https://maps.google.com/?cid=1740896637139034682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.311867199999995
+  lng: 69.2856216
+  phone: +998 90 815 31 31
+  openingHours:
+    - 'Monday: 9:00 AM – 12:00 AM'
+    - 'Tuesday: 9:00 AM – 12:00 AM'
+    - 'Wednesday: 9:00 AM – 12:00 AM'
+    - 'Thursday: 9:00 AM – 12:00 AM'
+    - 'Friday: 9:00 AM – 12:00 AM'
+    - 'Saturday: 9:00 AM – 12:00 AM'
+    - 'Sunday: 9:00 AM – 12:00 AM'
 ---
 
-## Why Syrovarnya stands out
+Five cheeses are made under the same roof as the pasta and pizza at Syrovarnya in Tashkent. The restaurant has its own cheesemakers, and the dining room has an open kitchen. If you'd prefer a table away from the main room, there's a covered terrace with panoramic windows and a smaller space upstairs.
 
-Walk into Syrovarnya and the name gives it away before the menu does, "syrovarnya" is Russian for "cheese dairy," and cheese is the whole point here. This isn't a side-note cheese board tacked onto a generic European menu. It's a restaurant built around dairy craft, and Tashkent's food scene has taken notice fast.
+## The five cheeses made here
 
-What's pulled it into the city's conversation isn't just the food. It's the whole package: a room designed for lingering, lighting low enough for a date, and a kitchen turning out dishes people are still talking about days later. That combination, genuinely good cooking plus a setting worth dressing up for, is rare enough in any city that it explains the buzz.
+Mozzarella and burrata are two of the cheeses produced on the premises. The dairy also makes stracciatella, caciotta and ricotta. The kitchen also serves handmade pasta and oven-baked pizza.
 
-## Where it sits in the city
+The restaurant was set up in partnership with Arkady Novikov and had introduced a breakfast menu by July 2022. Chef Fakhriddin Shodiev took charge of the kitchen in 2023. Syrovarnya received the Experts' Choice distinction in the 2025 Tashkent Ultima Guide.
 
-Syrovarnya is on Shahrisabz street, one of the arteries running through central Tashkent, in a stretch of the city that mixes newer dining concepts with older Soviet-era blocks. It's the kind of street where a striking new restaurant front stands out against its neighbors.
+## What was on the festival menu
 
-You won't need a special trip to justify coming here, it sits close enough to central Tashkent's usual orbit of hotels and sightseeing that it slots naturally into an evening out.
+In December 2026, Shodiev put together a festival menu called Rural Generosity. One of the dishes paired baked pear with cheese and prawns. The other two were a trout salad and spaghetti with roast beef.
 
-## What to expect at the table
+The three dishes were part of a limited-time festival menu.
 
-Expect cheese in forms you don't usually see paired together on one menu: baked, melted, folded into mains, served as a course of its own. The restaurant's reputation rests on treating dairy as the centerpiece rather than a garnish, which is unusual enough in the region to be worth the visit on its own.
+## Booking a table and the 15-minute limit
 
-Beyond the cheese, reviewers consistently single out the atmosphere, a room that feels considered rather than thrown together, with the kind of ambient buzz that makes it a natural pick for anniversaries, first dates, or any night out that calls for something a step up from casual.
+The restaurant's website lets you choose a date and time for your table. The restaurant holds your table for 15 minutes after your booked time. Family Garden's booking page warns that a deposit may be required for certain dates.
 
-Because it's a recently-opened spot still building out its identity, treat any specific menu items or prices you hear secondhand as a starting point rather than gospel. Confirm current offerings when you book.
+## Finding the restaurant on Shahrisabz Street
 
-## Best time to go
-
-For a date-night restaurant riding a wave of popularity, evenings are clearly the draw. That's when the atmosphere the restaurant is known for really comes alive. Weekend evenings will be the most in-demand window, so if you're flexible, a weeknight dinner is your best shot at a relaxed pace.
-
-Given its trending status, don't assume you can walk in and get a table on short notice, especially on a Friday or Saturday night.
-
-## How to visit like a local
-
-Book ahead. A restaurant this newly buzzworthy in Tashkent fills its evening slots quickly, and turning up unannounced on a weekend is the most common way visitors get turned away.
-
-- Call or message ahead to reserve, ideally a few days out for weekend evenings
-- Dress a notch above casual, this reads as a date-night, occasion-worthy spot rather than a quick bite
-- Ask your host or hotel concierge to help confirm the reservation in Russian or Uzbek if there's a language gap, since that can smooth things considerably in Tashkent
-- Go in with an appetite for cheese specifically. This isn't the place if you want to skip dairy that night
-- Confirm the current opening hours and reservation policy directly with the restaurant before you head out, since details at newly trending places shift as they settle in
-
-The mistake most visitors make with restaurants like this is treating them as a casual, spontaneous stop the way you might a neighborhood kebab spot. Syrovarnya's whole appeal is the considered, occasion-driven experience. Plan for it accordingly and you'll get far more out of the evening.
-
-## Getting there and around
-
-Shahrisabz street sits within easy reach of central Tashkent, so a taxi or ride-hailing app from most hotels in the city center should get you there without much fuss. Traffic on the main arteries can back up in the early evening, so build in a little extra time if you've booked a specific reservation slot. As with any fast-rising restaurant, it's worth double-checking the exact address and current contact details before you set off, since a spot this new can still be settling into its listings across maps and booking apps.
+Syrovarnya is at 31B Shahrisabz Street in the Mirzo Ulugbek district of Tashkent. In Cyrillic the address reads ул. Шахрисабз, 31Б. Yunus Rajabiy metro station is about 180 metres from the restaurant. The restaurant's Russian name is Сыроварня Ташкент.

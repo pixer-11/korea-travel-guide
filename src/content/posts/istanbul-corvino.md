@@ -30,6 +30,26 @@ heroImage:
     x: 50
     'y': 60
 updatedDate: '2026-12-27'
+place:
+  id: ChIJOUj69sXHyhQRU2Uu7dA-WrQ
+  name: Corvino Suadiye
+  address: Bostancı, Bağdat Cad. No:492, 34744 Kadıköy/İstanbul, Türkiye
+  rating: 4.9
+  userRatingsTotal: 347
+  googleMapsUrl: https://maps.google.com/?cid=12995768741784347987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 40.955678899999995
+  lng: 29.0898368
+  priceLevel: 4
+  phone: +90 540 544 92 92
+  openingHours:
+    - 'Monday: 12:00 PM – 12:30 AM'
+    - 'Tuesday: 12:00 PM – 12:30 AM'
+    - 'Wednesday: 12:00 PM – 12:30 AM'
+    - 'Thursday: 12:00 PM – 12:30 AM'
+    - 'Friday: 12:00 PM – 12:30 AM'
+    - 'Saturday: 12:00 PM – 12:30 AM'
+    - 'Sunday: 12:00 PM – 12:30 AM'
 ---
 
 Corvino is a modern Italian restaurant on Bağdat Caddesi in Istanbul. Italian starters come in portions intended for sharing, while the menu also covers fresh pasta, pizzas and main courses.

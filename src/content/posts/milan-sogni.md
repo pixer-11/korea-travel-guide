@@ -1,25 +1,25 @@
 ---
 title: 'Sogni: Milan Travel Guide'
-description: Sogni is a late-night restaurant and cocktail bar tucked down a darkened side street in Milan, with security posted outside and no sign announcing it.
+description: Sogni is a Milan restaurant and cocktail bar in a former nursery school, with fish and plant-based dishes, a shared table and a glass veranda.
 country: Italy
 region: Milan
 category: trendy
 pubDate: '2026-09-16'
 tags:
   - milan
-  - new & trending
-quickAnswer: Sogni is a late-night restaurant and cocktail bar tucked down a darkened side street in Milan, with security posted outside and no sign announcing it. Go for the global-inspired cocktail list and the buzzy, after-dark crowd rather than an early dinner. Book ahead and confirm current hours directly, since a door like this rarely publishes a fixed schedule online.
+  - local restaurant
+quickAnswer: Sogni is an Italian restaurant and cocktail bar at Via San Calocero 8 in Milan’s Porta Genova area. It occupies a former nineteenth-century nursery school, with a shared table in the old refectory and a glass veranda with plants. The kitchen serves fish, vegetarian and vegan dishes. Reserve a table through the restaurant’s own website.
 faq:
-  - q: How do I find Sogni if there's no sign?
-    a: Look for the security staff and small crowd outside on the side street; the entrance is intentionally unmarked, so confirm the exact address with your hotel or the booking platform beforehand.
-  - q: Do I need a reservation?
-    a: Yes, book ahead. Doors with security and no signage typically operate on reservations or guest lists rather than walk-ins, especially later at night.
-  - q: What time should I go?
-    a: Sogni is built around late-night dining, so it peaks well after typical Milan dinner hours; confirm current opening times directly since they aren't fixed publicly.
-  - q: What's the vibe and what should I order?
-    a: Expect a fashionable, buzzy crowd and a cocktail list with global-inspired flavors that's as much the point as the food; start with a drink before ordering a full meal.
-  - q: Is it easy to get a taxi home afterward?
-    a: Plan on a taxi or rideshare rather than late-night public transit, since the appeal here is staying late and the street itself is quiet and dark.
+  - q: How do I find the entrance to Sogni?
+    a: Look for number 8 on Via San Calocero in the Porta Genova area. Roadbook’s reviewer found the building easy to miss and noticed security staff outside.
+  - q: Is there a choice of vegan dishes?
+    a: Yes. The restaurant describes a menu that includes vegan and vegetarian cooking alongside fish dishes.
+  - q: Can I book a private room for a group?
+    a: The separate room called Scrigno accommodates up to 12 guests. A discreet passage leads to it.
+  - q: What’s in the Sogni cocktail?
+    a: Penelope Vaglini of Identità Golose described a mix of gin, cucumber and a house-made dill liqueur.
+  - q: How do I reserve a table?
+    a: Use the table reservation option on Sogni’s own website.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/1405191957_-k4eMLUrVTXlEEO0DDdhpuDcSjSo9fDZOz85b-tEMas.jpg
@@ -29,37 +29,51 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJrYMMCaLDhkcRTrVdqU_tk-g
+  name: Sogni
+  address: Via S. Calocero, 8, 20123 Milano MI, Italy
+  rating: 4.3
+  userRatingsTotal: 561
+  googleMapsUrl: https://maps.google.com/?cid=16758999564775437646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 45.4583727
+  lng: 9.1751337
+  priceLevel: 4
+  phone: +39 02 4547 2909
+  openingHours:
+    - 'Monday: 6:00 PM – 1:00 AM'
+    - 'Tuesday: 6:00 PM – 1:00 AM'
+    - 'Wednesday: 6:00 PM – 1:00 AM'
+    - 'Thursday: 6:00 PM – 2:00 AM'
+    - 'Friday: 6:00 PM – 2:00 AM'
+    - 'Saturday: 6:00 PM – 2:00 AM'
+    - 'Sunday: 6:00 PM – 1:00 AM'
 ---
 
-Sogni doesn't want you to find it by accident. There's no illuminated sign, just a stretch of side street that looks closed for the night until you spot the door staff and the small queue forming behind them.
+Fashion entrepreneur Claudio Antonioli opened Sogni, an Italian restaurant and cocktail bar in Milan’s Porta Genova area, on 1 September 2023. The building once housed a nursery school, and its former refectory is now one of the dining rooms.
 
-That door policy is the first clue to what's inside. This is a fashionable, buzzy Milan address built around late-night dining and an inventive, globally-influenced cocktail program, the kind of place where the drinks list gets as much attention as the plates.
+## Finding the former nursery school
 
-## Finding the door
+The former school building dates from the nineteenth century. Look for number 8 on Via San Calocero. Roadbook’s reviewer described a dimly lit side street and a building so inconspicuous that the security staff outside helped the reviewer spot the entrance.
 
-There's no shopfront to photograph and no address blasted across a storefront window. The location is deliberately low-key: a darkened side street, security stationed outside, and entry that depends on whether you're expected.
+The same writer noticed guests arriving in elaborate outfits.
 
-That setup rewards planning. Reserve ahead through whatever booking channel Sogni currently uses, and reconfirm the reservation on the day, since venues run this way often shift table times or door policy without much notice.
+## The refectory, veranda and Scrigno
 
-Don't expect to wander in on a whim after 11pm without a name on a list.
+The former school refectory has a shared table. The veranda combines glass and iron with plants, and the restaurant also has a small, intimate gallery.
 
-## Why the room draws a crowd
+A discreet passage leads to Scrigno, a separate private dining room that accommodates groups of up to 12 people.
 
-The pull here is atmosphere paired with craft. Sogni built its reputation on late-night dining, meaning the kitchen and bar are both still firing when most Milan restaurants have already flipped their last table.
+## Fish and plant-based Italian cooking
 
-The cocktail program is the other half of the draw. Expect global reference points on the menu rather than a standard Negroni-and-Spritz list, mixed by a bar team clearly given room to experiment.
+Gianluca Clerici was Sogni’s opening chef. The seasonal menu takes a contemporary approach to Italian cooking, with fish dishes as well as vegetarian and vegan options.
 
-Come hungry but come mainly for the drinks and the scene; this is a place people dress for, not a quick bite between meetings.
+## The cocktail named after the restaurant
 
-## Ordering and moving through the night
+Sogni pairs each cocktail with a selection of music. In her review for Identità Golose, Penelope Vaglini named Matteo Paulillo as bar manager. She described the signature Sogni cocktail as a blend of gin, cucumber and house-made dill liqueur.
 
-Locals and regulars treat this as a night that unfolds in stages: arrive for a cocktail, let the room fill in, order food once the pace settles rather than rushing a full meal at the door.
+## Late-night drinks
 
-A few practical notes for a smoother night:
-
-- Book a table or bar seat in advance rather than arriving unannounced
-- Dress the part; door staff at security-fronted spots like this are also gatekeeping the vibe, not just capacity
-- Ask your host or hotel concierge for the exact current address and entry process, since details like this shift
-- Expect a later peak than typical Milan dinner service, and plan transport (taxi or rideshare) for the return trip rather than relying on late transit
-
-Because specifics like opening hours, exact pricing, and the reservation system aren't fixed public knowledge and can change quickly for a trending spot, confirm all of it directly with Sogni, or through your hotel concierge, before you go. That single check will save you a wasted walk down a very dark street.
+Sogni serves drinks late into the evening. The restaurant and bar stay open later from Thursday through Saturday. For table reservations, the website links directly to SevenRooms.
