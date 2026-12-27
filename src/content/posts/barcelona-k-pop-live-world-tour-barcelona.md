@@ -16,7 +16,6 @@ eventPerformer:
   name: K-Pop Live World Tour
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - barcelona
   - event
@@ -34,6 +33,16 @@ faq:
     a: The Parc del Laberint d'Horta, with its hedge maze, is close by, as is the old village core of Horta. Gràcia's squares are an easy trip back towards the centre for a late dinner.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg
+  credit: 'Photo: 위드태민::WithTaemin随行 / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Taemin_at_K-POP_Concert_in_October_2015_02.jpg
+  focus:
+    x: 50
+    'y': 19
+    top: 5
+    bottom: 32
 ---
 
 ## A Friday night of fan chants on the Olympic hillside

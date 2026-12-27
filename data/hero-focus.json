@@ -10430,5 +10430,93 @@
    "x": 50,
    "y": 50
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Astana_DSC04245_%287709924248%29.jpg/3840px-Astana_DSC04245_%287709924248%29.jpg": {
+  "w": 3840,
+  "h": 2552,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kazakhstan%2C_Aqmola%2C_Astana_-_Chubary_microdistrict_WMID8669636.jpg": {
+  "w": 1280,
+  "h": 960,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/1/19/Bangkok_Skyline_from_Movenpick_Hotel%2C_Asok%2C_Bangkok.jpg": {
+  "w": 2048,
+  "h": 1536,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/2/27/Castell%C3%B3n_de_la_Plana%2C_Castell%C3%B3n%2C_Spain_-_panoramio_%2818%29.jpg": {
+  "w": 2048,
+  "h": 1536,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Giza_Pyramids_Bruno_Girin_2005.jpg": {
+  "w": 1280,
+  "h": 730,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/3/3b/Masjid_Umar%2C_Leicester_%28cropped%29.JPG": {
+  "w": 2165,
+  "h": 1623,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Sky_Garden%2C_London_-_2015-01-13_%281%29.jpg/3840px-Sky_Garden%2C_London_-_2015-01-13_%281%29.jpg": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Matsuyama_Matsuyama-jo_Keep_View_to_Matsuyama_22.jpg/3840px-Matsuyama_Matsuyama-jo_Keep_View_to_Matsuyama_22.jpg": {
+  "w": 3840,
+  "h": 2696,
+  "focus": {
+   "x": 50,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Mexico_City_-_Rooftop_view.jpg/3840px-Mexico_City_-_Rooftop_view.jpg": {
+  "w": 3840,
+  "h": 2880,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Bosque_de_Chapultepec_-_View_from_Northwest_terrace_-_Chapultepec_Castle_-_Mexico_2024.jpg/3840px-Bosque_de_Chapultepec_-_View_from_Northwest_terrace_-_Chapultepec_Castle_-_Mexico_2024.jpg": {
+  "w": 3840,
+  "h": 1820,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Perth_%28AU%29%2C_Elizabeth_Quay_Bridge_--_2019_--_0375-9.jpg/3840px-Perth_%28AU%29%2C_Elizabeth_Quay_Bridge_--_2019_--_0375-9.jpg": {
+  "w": 3840,
+  "h": 2767,
+  "focus": {
+   "x": 50,
+   "y": 45
+  }
  }
 }

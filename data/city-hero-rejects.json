@@ -422,5 +422,25 @@
  "Olavarría\u0001https://upload.wikimedia.org/wikipedia/commons/e/e2/Fort%C3%ADn_Olavarr%C3%ADa_-_placita_al_lado_del_Jard%C3%ADn_de_Infantes_2.JPG": {
   "reason": "Generic playground/yard, not representative city view",
   "at": "2026-12-25T19:38:57.422Z"
+ },
+ "Bangkok\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Bangkok_skyline_at_sunset%2C_Bangkok%2C_Thailand.jpg/3840px-Bangkok_skyline_at_sunset%2C_Bangkok%2C_Thailand.jpg": {
+  "reason": "Generic skyline silhouette, not recognizably Bangkok landmark",
+  "at": "2026-12-27T21:17:18.130Z"
+ },
+ "Castellón de la Plana\u0001https://upload.wikimedia.org/wikipedia/commons/b/b9/Carrer_d%27Enmig-Calle_Enmedio_%28Castell%C3%B3n_de_la_Plana%29.JPG": {
+  "reason": "Shop-lined street fragment, not representative city view",
+  "at": "2026-12-27T21:17:39.657Z"
+ },
+ "Castellón de la Plana\u0001https://upload.wikimedia.org/wikipedia/commons/7/76/Escultura_costumbrista._Museo_al_aire_libre_%28Castell%C3%B3n_de_la_Plana%29.jpg": {
+  "reason": "Main subject is a statue, not a city view",
+  "at": "2026-12-27T21:17:40.711Z"
+ },
+ "Mexico City\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Ciudad_de_M%C3%A9xico_-_Bosque_de_Chapultepec_0598.JPG/3840px-Ciudad_de_M%C3%A9xico_-_Bosque_de_Chapultepec_0598.JPG": {
+  "reason": "Silhouette sculpture of insect, not Mexico City view",
+  "at": "2026-12-27T21:18:14.086Z"
+ },
+ "Mexico City\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Ciudad_de_M%C3%A9xico_-_Bosque_de_Chapultepec_0398.jpg/3840px-Ciudad_de_M%C3%A9xico_-_Bosque_de_Chapultepec_0398.jpg": {
+  "reason": "Close-up of lion statue, not a city view",
+  "at": "2026-12-27T21:18:15.260Z"
  }
 }

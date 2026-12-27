@@ -16,6 +16,14 @@ eventPerformer:
   name: Milk Love
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Bosque_de_Chapultepec_-_View_from_Northwest_terrace_-_Chapultepec_Castle_-_Mexico_2024.jpg/3840px-Bosque_de_Chapultepec_-_View_from_Northwest_terrace_-_Chapultepec_Castle_-_Mexico_2024.jpg'
+  credit: 'Photo: José Luiz / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Bosque_de_Chapultepec_-_View_from_Northwest_terrace_-_Chapultepec_Castle_-_Mexico_2024.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - mexico city

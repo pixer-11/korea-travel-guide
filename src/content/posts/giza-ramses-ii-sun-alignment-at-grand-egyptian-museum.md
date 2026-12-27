@@ -14,6 +14,14 @@ eventOrganizer:
   name: Grand Egyptian Museum
   url: https://gem.eg/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/0/03/The_Giza_Pyramids_Bruno_Girin_2005.jpg'
+  credit: 'Photo: Bruno Girin / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:The_Giza_Pyramids_Bruno_Girin_2005.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - giza

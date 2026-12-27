@@ -16,6 +16,14 @@ eventPerformer:
   name: Kenshi Yonezu
   kind: person
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Mexico_City_-_Rooftop_view.jpg/3840px-Mexico_City_-_Rooftop_view.jpg'
+  credit: 'Photo: Emna Mizouni / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Mexico_City_-_Rooftop_view.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - mexico city

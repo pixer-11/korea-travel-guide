@@ -12,7 +12,6 @@ eventRecurring: true
 eventOffers:
   url: https://adelaidefringe.com.au/
 eventFactsAsked: true
-gallery: []
 tags:
   - adelaide
   - event
@@ -30,6 +29,14 @@ faq:
     a: The Fringe overlaps with Adelaide Festival and WOMADelaide, a busy stretch locals call Mad March. City-centre accommodation fills quickly during that period.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Disco_Cuttlefish_at_Adelaide_Fringe_Festival_2014.JPG/3840px-Disco_Cuttlefish_at_Adelaide_Fringe_Festival_2014.JPG
+  credit: 'Photo: Emma Monceaux / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Disco_Cuttlefish_at_Adelaide_Fringe_Festival_2014.JPG
+  focus:
+    x: 35
+    'y': 55
 ---
 
 ## Thirty-one days, hundreds of stages

@@ -13,6 +13,14 @@ eventVenue: Charoenkrung Creative District
 eventOffers:
   url: https://www.bmcfestival.com/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/1/19/Bangkok_Skyline_from_Movenpick_Hotel%2C_Asok%2C_Bangkok.jpg'
+  credit: 'Photo: Slyronit / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Bangkok_Skyline_from_Movenpick_Hotel,_Asok,_Bangkok.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - bangkok

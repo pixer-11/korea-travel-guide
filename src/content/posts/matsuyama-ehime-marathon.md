@@ -13,6 +13,14 @@ eventVenue: Shiroyama Park (finish); start at Ehime Prefectural Office
 eventOffers:
   url: https://ehimemarathon.jp/english/
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Matsuyama_Matsuyama-jo_Keep_View_to_Matsuyama_22.jpg/3840px-Matsuyama_Matsuyama-jo_Keep_View_to_Matsuyama_22.jpg'
+  credit: 'Photo: Zairon / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Matsuyama_Matsuyama-jo_Keep_View_to_Matsuyama_22.jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - matsuyama

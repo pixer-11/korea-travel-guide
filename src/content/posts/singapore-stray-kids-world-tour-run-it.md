@@ -16,7 +16,6 @@ eventPerformer:
   name: Stray Kids
   kind: group
 eventFactsAsked: true
-gallery: []
 tags:
   - singapore
   - event
@@ -34,6 +33,16 @@ faq:
     a: Kallang Wave Mall sits right beside the arena and has plenty of places to eat. Old Airport Road Food Centre, a well-known hawker centre, is a short taxi ride away in the same district and is a popular stop after the show.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/7/7c/191216_Stray_Kids_for_JYP_Entertainment_Audition_%281%29.png
+  credit: 'Photo: JYP Entertainment (via JYPAudition) / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:191216_Stray_Kids_for_JYP_Entertainment_Audition_(1).png
+  focus:
+    x: 49
+    'y': 27
+    top: 15
+    bottom: 38
 ---
 
 ## Two nights in Kallang

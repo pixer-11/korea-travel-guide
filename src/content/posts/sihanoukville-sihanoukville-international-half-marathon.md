@@ -16,7 +16,6 @@ eventOrganizer:
 eventOffers:
   url: https://www.cambodia-events.org/
 eventFactsAsked: true
-gallery: []
 tags:
   - sihanoukville
   - event
@@ -34,6 +33,14 @@ faq:
     a: Ochheuteal Beach has beachfront cafés and bars for breakfast after the finish. Ferries from Sihanoukville go to the islands of Koh Rong and Koh Rong Samloem if you want an extra few days.
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sihanoukville._Ochheuteal_Beach.jpg/3840px-Sihanoukville._Ochheuteal_Beach.jpg
+  credit: 'Photo: Dmitry Makeev / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Sihanoukville._Ochheuteal_Beach.jpg
+  focus:
+    x: 50
+    'y': 55
 ---
 
 ## A start line in the dark

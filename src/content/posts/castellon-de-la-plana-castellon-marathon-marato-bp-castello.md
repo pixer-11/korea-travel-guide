@@ -13,6 +13,14 @@ eventVenue: Parque Ribalta (Parc Ribalta)
 eventOffers:
   url: https://web.rockthesport.com/es/event/marato-bp-castello-2027
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/2/27/Castell%C3%B3n_de_la_Plana%2C_Castell%C3%B3n%2C_Spain_-_panoramio_%2818%29.jpg'
+  credit: 'Photo: zejijunto / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Castell%C3%B3n_de_la_Plana,_Castell%C3%B3n,_Spain_-_panoramio_(18).jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - castellón de la plana

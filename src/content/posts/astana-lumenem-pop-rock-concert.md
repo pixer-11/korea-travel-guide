@@ -16,6 +16,14 @@ eventPerformer:
   name: LUMENEM
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Astana_DSC04245_%287709924248%29.jpg/3840px-Astana_DSC04245_%287709924248%29.jpg'
+  credit: 'Photo: jtstewart / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Astana_DSC04245_(7709924248).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - astana

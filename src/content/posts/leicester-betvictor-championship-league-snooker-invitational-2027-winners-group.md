@@ -14,6 +14,14 @@ eventOrganizer:
   name: World Snooker Tour
   url: https://www.wst.tv
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/3/3b/Masjid_Umar%2C_Leicester_%28cropped%29.JPG'
+  credit: 'Photo: NotFromUtrecht / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Masjid_Umar,_Leicester_(cropped).JPG'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - leicester

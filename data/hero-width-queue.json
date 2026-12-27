@@ -4525,7 +4525,11 @@
   "tbilisi-tbilisi-grand-slam-judo\u0001https://upload.wikimedia.org/wikipedia/commons/a/a3/Tbilisi_Grand_Slam_2021.jpg": 2048,
   "venice-venice-carnival-carnevale-di-venezia\u0001https://upload.wikimedia.org/wikipedia/commons/b/b9/Costume_of_the_Venice_carnival_J1.jpg": 3435,
   "viareggio-carnevale-di-viareggio\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Cittadella_del_carnevale_di_viareggio_.jpg/3840px-Cittadella_del_carnevale_di_viareggio_.jpg": 3840,
-  "yokohama-green-expo-2027-yokohama\u0001https://upload.wikimedia.org/wikipedia/commons/9/9e/%E6%A8%AA%E6%B5%9C%E5%B8%82_%E8%84%B1%E7%82%AD%E7%B4%A0%E3%83%BBGREEN%C3%97EXPO%E6%8E%A8%E9%80%B2%E5%B1%80_%E4%B8%8A%E7%80%AC%E8%B0%B7%E6%95%B4%E5%82%99%E4%BA%8B%E5%8B%99%E6%89%80_2025%E5%B9%B412%E6%9C%8816%E6%97%A5%EF%BC%88%E7%81%AB%EF%BC%89.jpg": 3764
+  "yokohama-green-expo-2027-yokohama\u0001https://upload.wikimedia.org/wikipedia/commons/9/9e/%E6%A8%AA%E6%B5%9C%E5%B8%82_%E8%84%B1%E7%82%AD%E7%B4%A0%E3%83%BBGREEN%C3%97EXPO%E6%8E%A8%E9%80%B2%E5%B1%80_%E4%B8%8A%E7%80%AC%E8%B0%B7%E6%95%B4%E5%82%99%E4%BA%8B%E5%8B%99%E6%89%80_2025%E5%B9%B412%E6%9C%8816%E6%97%A5%EF%BC%88%E7%81%AB%EF%BC%89.jpg": 3764,
+  "adelaide-adelaide-fringe-festival-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Disco_Cuttlefish_at_Adelaide_Fringe_Festival_2014.JPG/3840px-Disco_Cuttlefish_at_Adelaide_Fringe_Festival_2014.JPG": 3840,
+  "barcelona-k-pop-live-world-tour-barcelona\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg": 1711,
+  "sihanoukville-sihanoukville-international-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sihanoukville._Ochheuteal_Beach.jpg/3840px-Sihanoukville._Ochheuteal_Beach.jpg": 3840,
+  "singapore-stray-kids-world-tour-run-it\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/191216_Stray_Kids_for_JYP_Entertainment_Audition_%281%29.png": 1802
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4807,8 +4811,8 @@
   },
   "paris-hando-champs-elysees": {
    "width": 1080,
-   "attempts": 8,
-   "nextTry": "2026-12-27",
+   "attempts": 9,
+   "nextTry": "2027-01-03",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -5089,5 +5093,5 @@
    "flaggedAt": "2026-12-26"
   }
  },
- "updated": "2026-12-27T21:10:44.198Z"
+ "updated": "2026-12-27T21:16:00.845Z"
 }

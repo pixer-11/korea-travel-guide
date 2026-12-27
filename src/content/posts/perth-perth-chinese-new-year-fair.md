@@ -16,6 +16,14 @@ eventOrganizer:
 eventOffers:
   url: https://www.eventbrite.com/e/2027-perth-chinese-new-year-fair-tickets-2005677083147?aff=ebdssbdestsearch
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Perth_%28AU%29%2C_Elizabeth_Quay_Bridge_--_2019_--_0375-9.jpg/3840px-Perth_%28AU%29%2C_Elizabeth_Quay_Bridge_--_2019_--_0375-9.jpg'
+  credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Perth_(AU),_Elizabeth_Quay_Bridge_--_2019_--_0375-9.jpg'
+  focus:
+    x: 50
+    y: 45
 gallery: []
 tags:
   - perth

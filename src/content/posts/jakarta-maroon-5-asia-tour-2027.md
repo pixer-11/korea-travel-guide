@@ -17,13 +17,13 @@ eventPerformer:
   kind: group
 eventFactsAsked: true
 heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Maroon_5_at_JIS.jpg/3840px-Maroon_5_at_JIS.jpg
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Maroon_5_live_in_Jakarta_2025.jpg/1920px-Maroon_5_live_in_Jakarta_2025.jpg
   credit: 'Photo: Netaholic13 / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Maroon_5_at_JIS.jpg
+  source: https://commons.wikimedia.org/wiki/File:Maroon_5_live_in_Jakarta_2025.jpg
   focus:
     x: 50
-    'y': 45
+    'y': 40
 gallery: []
 tags:
   - jakarta

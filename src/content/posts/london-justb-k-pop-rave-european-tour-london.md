@@ -16,6 +16,14 @@ eventPerformer:
   name: JUSTB
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Sky_Garden%2C_London_-_2015-01-13_%281%29.jpg/3840px-Sky_Garden%2C_London_-_2015-01-13_%281%29.jpg'
+  credit: 'Photo: The wub / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Sky_Garden,_London_-_2015-01-13_(1).jpg'
+  focus:
+    x: 50
+    y: 40
 gallery: []
 tags:
   - london

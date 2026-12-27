@@ -753,6 +753,12 @@
   "reason": "publish gate: Exterior of Federal Hall, Adelaide Central Market entrance",
   "at": "2026-10-13T08:14:27.281Z"
  },
+ "adelaide-adelaide-fringe-festival-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Disco_Cuttlefish_at_Adelaide_Fringe_Festival_2014.JPG/3840px-Disco_Cuttlefish_at_Adelaide_Fringe_Festival_2014.JPG": {
+  "slug": "adelaide-adelaide-fringe-festival-2027",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Illuminated art installation, Fringe Festival style",
+  "at": "2026-12-27T21:12:00.356Z"
+ },
  "adelaide-adelaide-gaol\u0001https://upload.wikimedia.org/wikipedia/commons/1/1e/Adelaide_Gaol_main_door.JPG": {
   "slug": "adelaide-adelaide-gaol",
   "verdict": "MATCH",
@@ -2077,6 +2083,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Shows pyramid structure of Palace of Peace and Reconciliation",
   "at": "2026-12-26T08:04:32.900Z"
+ },
+ "astana-scriptonite-concert-astana\u0001https://upload.wikimedia.org/wikipedia/commons/d/d7/Scriptonite.jpg": {
+  "slug": "astana-scriptonite-concert-astana",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Casual portrait, no concert context, can't verify performer",
+  "at": "2026-12-27T21:12:19.580Z"
  },
  "astana-the-shoreditch\u0001https://fastly.4sqi.net/img/general/original/20122717_d-rbj9hAK7zOYpF07LZRpQud444i3lrg7dnrQy1Yle8.jpg": {
   "slug": "astana-the-shoreditch",
@@ -4585,6 +4597,18 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Group photo likely includes event performers",
   "at": "2026-11-02T00:03:21.072Z"
+ },
+ "barcelona-k-pop-live-world-tour-barcelona\u0001https://upload.wikimedia.org/wikipedia/commons/1/1b/Taemin_at_K-POP_Concert_in_October_2015_02.jpg": {
+  "slug": "barcelona-k-pop-live-world-tour-barcelona",
+  "verdict": "MATCH",
+  "reason": "patrol replace: K-pop performer on stage with concert lighting",
+  "at": "2026-12-27T21:12:40.020Z"
+ },
+ "barcelona-k-pop-live-world-tour-barcelona\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/K-pop_7343.jpg/3840px-K-pop_7343.jpg": {
+  "slug": "barcelona-k-pop-live-world-tour-barcelona",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: K-pop retail store, not the live tour event",
+  "at": "2026-12-27T21:12:37.234Z"
  },
  "barcelona-korea-spotlight-barcelona-2026\u0001https://upload.wikimedia.org/wikipedia/commons/4/4c/DPR_Live_SXSW_Korea_Spotlight_2018.jpg": {
   "slug": "barcelona-korea-spotlight-barcelona-2026",
@@ -8681,6 +8705,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Representative interior view of Cardiff Market with stalls",
   "at": "2026-10-30T08:12:31.566Z"
+ },
+ "castellon-de-la-plana-castellon-marathon-marato-bp-castello\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Marathon_-_windmill.jpg/3840px-Marathon_-_windmill.jpg": {
+  "slug": "castellon-de-la-plana-castellon-marathon-marato-bp-castello",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Desert windmill scene unrelated to marathon event",
+  "at": "2026-12-27T21:12:56.755Z"
  },
  "catania-festa-di-sant-agata\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Sant%27Agata_2026_Piazza_Iolanda.jpg/3840px-Sant%27Agata_2026_Piazza_Iolanda.jpg": {
   "slug": "catania-festa-di-sant-agata",
@@ -13852,6 +13882,18 @@
   "reason": "publish gate: Garden pond with bridge, plausible Orman Garden scene",
   "at": "2026-11-12T07:49:26.717Z"
  },
+ "giza-ramses-ii-sun-alignment-at-grand-egyptian-museum\u0001https://upload.wikimedia.org/wikipedia/commons/0/05/Dep%C3%B3sito_de_fundaci%C3%B3n_de_Rams%C3%A9s_II_%28British_Museum%29.jpg": {
+  "slug": "giza-ramses-ii-sun-alignment-at-grand-egyptian-museum",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Small inscribed artifact, not the museum venue",
+  "at": "2026-12-27T21:13:09.500Z"
+ },
+ "giza-ramses-ii-sun-alignment-at-grand-egyptian-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Pedestal_de_una_estatua_de_Rams%C3%A9s_II_%28British_Museum%29.jpg/3840px-Pedestal_de_una_estatua_de_Rams%C3%A9s_II_%28British_Museum%29.jpg": {
+  "slug": "giza-ramses-ii-sun-alignment-at-grand-egyptian-museum",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated artifact, not venue or event",
+  "at": "2026-12-27T21:13:08.203Z"
+ },
  "giza-red-pyramid\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Rote_Pyramide_%28Dahschur%29_04.jpg/1920px-Rote_Pyramide_%28Dahschur%29_04.jpg": {
   "slug": "giza-red-pyramid",
   "verdict": "MATCH",
@@ -16729,6 +16771,30 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Trade fair signage, unrelated to FKJ concert venue",
   "at": "2026-11-05T01:45:11.412Z"
+ },
+ "hong-kong-gareth-t-coliseum-live-2027\u0001https://upload.wikimedia.org/wikipedia/commons/2/26/Gareth_Thomas_047_%2851459325537%29.jpg": {
+  "slug": "hong-kong-gareth-t-coliseum-live-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Wellington, post says Hong Kong",
+  "at": "2026-12-27T21:13:28.694Z"
+ },
+ "hong-kong-gareth-t-coliseum-live-2027\u0001https://upload.wikimedia.org/wikipedia/commons/5/5f/Gareth_Thomas_003_%2851461041730%29.jpg": {
+  "slug": "hong-kong-gareth-t-coliseum-live-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Wellington, post says Hong Kong",
+  "at": "2026-12-27T21:13:32.684Z"
+ },
+ "hong-kong-gareth-t-coliseum-live-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Gareth_Thomas_001_%2851459329097%29.jpg/3840px-Gareth_Thomas_001_%2851459329097%29.jpg": {
+  "slug": "hong-kong-gareth-t-coliseum-live-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Wellington, post says Hong Kong",
+  "at": "2026-12-27T21:13:25.787Z"
+ },
+ "hong-kong-gareth-t-coliseum-live-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Gareth_Thomas_015_%2851461040940%29.jpg/3840px-Gareth_Thomas_015_%2851461040940%29.jpg": {
+  "slug": "hong-kong-gareth-t-coliseum-live-2027",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: identity: Commons places this in Wellington, post says Hong Kong",
+  "at": "2026-12-27T21:13:35.178Z"
  },
  "hong-kong-garmin-run-hong-kong-run-asia-series\u0001https://upload.wikimedia.org/wikipedia/commons/6/60/Garmin_heart_rate_monitor.jpg": {
   "slug": "hong-kong-garmin-run-hong-kong-run-asia-series",
@@ -20102,6 +20168,12 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Concert arena stage with crowd, matches venue type",
   "at": "2026-12-27T20:49:47.572Z"
+ },
+ "jakarta-maroon-5-asia-tour-2027\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Maroon_5_live_in_Jakarta_2025.jpg/1920px-Maroon_5_live_in_Jakarta_2025.jpg": {
+  "slug": "jakarta-maroon-5-asia-tour-2027",
+  "verdict": "MATCH",
+  "reason": "performer upgrade: Maroon 5 concert stage with branding, valid event hero",
+  "at": "2026-12-27T21:17:06.192Z"
  },
  "jakarta-mayestik-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Pintu_Barat_Pasar_Mayestik.JPG/1920px-Pintu_Barat_Pasar_Mayestik.JPG": {
   "slug": "jakarta-mayestik-market",
@@ -27678,6 +27750,24 @@
   "reason": "publish gate: Shows Dogo Onsen main building with traditional architecture at dusk",
   "at": "2026-10-10T14:59:54.045Z"
  },
+ "matsuyama-ehime-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%E9%87%9D%E7%94%B0%E5%85%AC%E5%9C%92%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B3.jpg/3840px-%E9%87%9D%E7%94%B0%E5%85%AC%E5%9C%92%E3%83%96%E3%83%A9%E3%83%B3%E3%82%B3.jpg": {
+  "slug": "matsuyama-ehime-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Playground swing set, unrelated to marathon event",
+  "at": "2026-12-27T21:14:10.169Z"
+ },
+ "matsuyama-ehime-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/%E6%9D%BE%E5%B1%B1%E9%A7%85%E5%89%8D%E5%9C%B0%E4%B8%8B%E9%80%9A%E8%B7%AF_01.jpg/3840px-%E6%9D%BE%E5%B1%B1%E9%A7%85%E5%89%8D%E5%9C%B0%E4%B8%8B%E9%80%9A%E8%B7%AF_01.jpg": {
+  "slug": "matsuyama-ehime-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Underground pedestrian tunnel, unrelated to marathon venue",
+  "at": "2026-12-27T21:14:11.361Z"
+ },
+ "matsuyama-ehime-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Playground_Slide_in_Haritamachi%2C_Matsuyama_01.jpg/3840px-Playground_Slide_in_Haritamachi%2C_Matsuyama_01.jpg": {
+  "slug": "matsuyama-ehime-marathon",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Playground photo unrelated to Ehime Marathon event",
+  "at": "2026-12-27T21:14:08.860Z"
+ },
  "matsuyama-ehime-museum-of-art\u0001https://upload.wikimedia.org/wikipedia/commons/5/57/The_Museum_of_Art%2C_EHIME_-_panoramio_%281%29.jpg": {
   "slug": "matsuyama-ehime-museum-of-art",
   "verdict": "MATCH",
@@ -28398,6 +28488,30 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Shows Angel of Independence monument, the venue itself",
   "at": "2026-10-15T00:16:08.118Z"
+ },
+ "mexico-city-milk-love-teatro-metropolitan\u0001https://upload.wikimedia.org/wikipedia/commons/a/a8/Milk_%29.jpg": {
+  "slug": "mexico-city-milk-love-teatro-metropolitan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Rural landscape with drink, unrelated to theater event",
+  "at": "2026-12-27T21:14:34.511Z"
+ },
+ "mexico-city-milk-love-teatro-metropolitan\u0001https://upload.wikimedia.org/wikipedia/commons/a/a8/Milk_coolant.jpg": {
+  "slug": "mexico-city-milk-love-teatro-metropolitan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Milk tank equipment, unrelated to theater event",
+  "at": "2026-12-27T21:14:32.532Z"
+ },
+ "mexico-city-milk-love-teatro-metropolitan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Milk_on_the_Go.jpg/3840px-Milk_on_the_Go.jpg": {
+  "slug": "mexico-city-milk-love-teatro-metropolitan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Street vendor in Africa, unrelated to Mexico City theater event",
+  "at": "2026-12-27T21:14:30.690Z"
+ },
+ "mexico-city-milk-love-teatro-metropolitan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Milk_man.jpg/3840px-Milk_man.jpg": {
+  "slug": "mexico-city-milk-love-teatro-metropolitan",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Motorcycle with milk cans, unrelated to theater event",
+  "at": "2026-12-27T21:14:29.383Z"
  },
  "mexico-city-museo-nacional-de-antropologia\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/M%C3%A1scara_prehisp%C3%A1nica_-_Museo_Nacional_de_Antropolog%C3%ADa_%28M%C3%A9xico%29_08.jpg/3840px-M%C3%A1scara_prehisp%C3%A1nica_-_Museo_Nacional_de_Antropolog%C3%ADa_%28M%C3%A9xico%29_08.jpg": {
   "slug": "mexico-city-museo-nacional-de-antropologia",
@@ -34751,6 +34865,12 @@
   "reason": "publish gate: Elizabeth Quay/Mindeerup meerkat sculptures, ferry, Perth skyline",
   "at": "2026-09-28T16:48:47.225Z"
  },
+ "perth-perth-chinese-new-year-fair\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/New_Year_concert_2023.jpg/3840px-New_Year_concert_2023.jpg": {
+  "slug": "perth-perth-chinese-new-year-fair",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Unrelated orchestra performance, not Chinese New Year Fair event",
+  "at": "2026-12-27T21:14:45.314Z"
+ },
  "perth-perth-makers-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Perth_Makers_Market_at_Goolugatup_Heathcote%2C_October_2026_16.jpg/3840px-Perth_Makers_Market_at_Goolugatup_Heathcote%2C_October_2026_16.jpg": {
   "slug": "perth-perth-makers-market",
   "verdict": "MATCH",
@@ -40551,6 +40671,12 @@
   "reason": "patrol reject: audit: Harbor festival, but not Sihanoukville location",
   "at": "2026-10-15T00:41:35.923Z"
  },
+ "sihanoukville-sihanoukville-international-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sihanoukville._Ochheuteal_Beach.jpg/3840px-Sihanoukville._Ochheuteal_Beach.jpg": {
+  "slug": "sihanoukville-sihanoukville-international-half-marathon",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Ochheuteal Beach, Sihanoukville - beach umbrellas, sand, ven",
+  "at": "2026-12-27T21:14:57.889Z"
+ },
  "singapore-5-seconds-of-summer-everyone-s-a-star-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/7/7d/5_Seconds_of_Summer_Metro_Theatre_25_Nov_2012.jpg": {
   "slug": "singapore-5-seconds-of-summer-everyone-s-a-star-world-tour",
   "verdict": "MATCH",
@@ -41432,6 +41558,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Ornate colorful gopuram sculptures, recognizable Hindu temple exterior in Singapore",
   "at": "2026-08-29T13:13:06.350Z"
+ },
+ "singapore-stray-kids-world-tour-run-it\u0001https://upload.wikimedia.org/wikipedia/commons/7/7c/191216_Stray_Kids_for_JYP_Entertainment_Audition_%281%29.png": {
+  "slug": "singapore-stray-kids-world-tour-run-it",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Stray Kids group photo, plausible event promotional image",
+  "at": "2026-12-27T21:15:09.096Z"
  },
  "singapore-super-junior-83z-fancon-tour-1983\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Concert_%40_The_Star_Theatre_%2824_June_2023%29.jpg/3840px-Concert_%40_The_Star_Theatre_%2824_June_2023%29.jpg": {
   "slug": "singapore-super-junior-83z-fancon-tour-1983",
