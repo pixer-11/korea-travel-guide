@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: daegu-daegu-marathon
-srcHash: 'fc599a893d25'
+srcHash: 'f2d409cb0fab'
 title: 大邱马拉松：日期、报名与场地（大邱）
 description: 大邱马拉松的比赛日期为2027年2月28日，上午8:00鸣枪起跑。
 quickAnswer: 大邱马拉松的比赛日期为2027年2月28日，上午8:00鸣枪起跑。起点和终点都设在国债报偿运动纪念公园（Gukchae-bosang Memorial Park），赛道穿行于韩国大邱市中心。报名信息、赛事日程和赛道路线均由主办方在官网daegumarathon.daegu.go.kr上公布。
@@ -11,7 +11,7 @@ faq:
   - q: 大邱马拉松的起点和终点在哪里？
     a: 起终点都在大邱市中心的国债报偿运动纪念公园（Gukchae-bosang Memorial Park），赛道就绕行于公园周边的市中心街道。
   - q: 在哪里报名或查看参赛信息？
-    a: 报名方式、组别设置、报名费和比赛规则都公布在主办方官网daegumarathon.daegu.go.kr上，报名页面地址为daegumarathon.daegu.go.kr/korAply/index.do。
+    a: 报名方式、组别设置、报名费和比赛规则都公布在主办方官网daegumarathon.daegu.go.kr上，报名也在同一网站进行。
   - q: 怎样前往起点？
     a: 比赛期间市中心道路实行封闭，因此乘坐大邱地铁最为方便。从中央路站（1号线）和半月堂站（1号线、2号线）都可以步行到达公园。乘KTX抵达东大邱站的跑者，可换乘1号线进入市中心。
   - q: 比赛当天早上天气如何？
@@ -34,7 +34,7 @@ faq:
 
 ## 报名、成绩与官方网站
 
-赛事的一切事务都由主办方通过同一个网站处理。报名、组别详情、赛道地图和比赛当天的规则全部公布在daegumarathon.daegu.go.kr上，报名页面地址为daegumarathon.daegu.go.kr/korAply/index.do。
+赛事的一切事务都由主办方通过同一个网站处理。报名、组别详情、赛道地图和比赛当天的规则全部公布在daegumarathon.daegu.go.kr上，报名也在同一网站进行。
 
 网站以韩文为主，海外跑者一般借助浏览器的翻译功能来填写表格。报名费和各组别名额上限也公布在这个网站上，以此为唯一权威来源。
 

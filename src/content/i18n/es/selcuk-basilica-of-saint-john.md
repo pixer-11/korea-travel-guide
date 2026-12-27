@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: selcuk-basilica-of-saint-john
-srcHash: 'eca26c8ea93b'
+srcHash: '558b4ce6d87b'
 title: 'Basílica de San Juan: Guía de Viaje de Selçuk (4,7★)'
-description: 'La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario de 8:00 a 18:00. 4,7★ (3.198 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
-quickAnswer: La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario de 8:00 a 18:00. Conviene reservar entre 45 y 60 minutos para recorrer la nave en ruinas y subir hacia las vistas de la fortaleza. Se combina fácilmente con Éfeso y con la Mezquita de Isa Bey, ambos a poca distancia a pie o en coche.
+description: 'La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:30. 4,7★ (3.198 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
+quickAnswer: La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:30. Cierra a las 19:00 de abril a septiembre y a las 17:30 de octubre a marzo. Conviene reservar entre 45 y 60 minutos para recorrer la nave en ruinas y subir hacia las vistas de la fortaleza. Se combina fácilmente con Éfeso y con la Mezquita de Isa Bey, ambos a poca distancia a pie o en coche.
 faq:
   - q: ¿Cuánto tiempo necesito para visitar la Basílica de San Juan?
     a: Calcule entre 45 y 60 minutos, o más si además sube hasta las murallas de la fortaleza sobre la nave.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todo el año, de 8:00 a 18:00, así que tanto una visita por la mañana como a última hora de la tarde funcionan bien.
+    a: Abre todos los días a las 8:30. Cierra a las 19:00 de abril a septiembre y a las 17:30 de octubre a marzo.
   - q: ¿Está cerca de Éfeso?
     a: Sí, se encuentra a unos 15 minutos en taxi o dolmuş desde Éfeso, o aproximadamente a 20 minutos a pie.
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Justo después de la apertura, a las 8:00, es cuando hay menos gente y hace más fresco; el sol de mediodía sobre la colina, totalmente expuesta, aprieta bastante, sobre todo en verano.
+    a: Justo después de la apertura, a las 8:30, es cuando hay menos gente y hace más fresco; el sol de mediodía sobre la colina, totalmente expuesta, aprieta bastante, sobre todo en verano.
   - q: ¿Puedo combinarla con otros lugares de interés en Selçuk?
     a: 'Sí: está a poca distancia a pie de la Mezquita de Isa Bey y con vistas a las ruinas del Templo de Artemisa, dos lugares fáciles de sumar a la misma visita.'
 ---
@@ -45,7 +45,7 @@ Al estar en lo alto de la colina, también se obtiene una vista panorámica de l
 
 ## Cuándo ir
 
-La basílica abre todo el año, de 8:00 a 18:00, así que no hace falta averiguar el horario antes de salir. La mañana temprano, justo después de la apertura, es el momento más agradable: la colina carece de sombra y el sol de mediodía sobre el mármol blanco aprieta desde finales de primavera.
+La basílica abre todos los días a las 8:30. Cierra a las 19:00 de abril a septiembre y a las 17:30 de octubre a marzo. La mañana temprano, justo después de la apertura, es el momento más agradable: la colina carece de sombra y el sol de mediodía sobre el mármol blanco aprieta desde finales de primavera.
 
 La primavera y el otoño son las estaciones más benévolas en cuanto al clima. En verano, lo mejor es visitar antes de las 10:00 o después de las 16:00, tanto para evitar el calor como los grupos turísticos, que suelen llegar a media mañana tras terminar en Éfeso.
 

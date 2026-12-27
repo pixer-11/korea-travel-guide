@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: selcuk-ephesus-archaeological-site
-srcHash: '2754601a0f44'
+srcHash: 'd0b185a175d0'
 title: 'Sitio Arqueológico de Éfeso: Guía de viaje de Selçuk (4,8★)'
-description: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o después de las 16h para evitar la avalancha de autobuses turísticos.'
-quickAnswer: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o después de las 16h para evitar la avalancha de autobuses turísticos. Calcula al menos dos o tres horas, entra por la puerta superior (Magnesia) y camina cuesta abajo hasta la Biblioteca de Celso y el Gran Teatro. Usa calzado adecuado; las calles de mármol son resbaladizas y casi no hay sombra.'
+description: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o, en verano, después de las 16h para evitar la avalancha de autobuses turísticos.'
+quickAnswer: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o, en verano, después de las 16h para evitar la avalancha de autobuses turísticos. Calcula al menos dos o tres horas, entra por la puerta superior (Magnesia) y camina cuesta abajo hasta la Biblioteca de Celso y el Gran Teatro. Usa calzado adecuado; las calles de mármol son resbaladizas y casi no hay sombra.'
 faq:
   - q: ¿Cuánto tiempo se necesita para visitar Éfeso?
     a: Calcula dos horas para la ruta principal desde la Puerta Superior hasta la Puerta Inferior, o tres horas si añades las Casas en Terraza, que tienen entrada aparte.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo llego a Éfeso desde Selçuk sin un tour?
     a: Toma un taxi (unos 10 minutos) o un minibús dolmuş de temporada desde el otogar de Selçuk directamente hasta la Puerta Superior o Inferior del sitio.
   - q: ¿Cuándo hay menos gente en Éfeso?
-    a: Justo a las 8:00 AM, en la apertura, o después de las 4:00 PM, antes y después de que llegue la principal oleada de grupos de cruceros y autobuses turísticos procedentes de Kuşadası.
+    a: Justo a las 8:00 AM, en la apertura, o, en verano, después de las 4:00 PM, antes y después de la principal oleada de grupos de cruceros y autobuses turísticos procedentes de Kuşadası.
   - q: ¿Vale la pena visitar también el Templo de Artemisa?
     a: Es una parada rápida —solo queda una columna reconstruida en un campo cerca de la ciudad— pero muchos visitantes la combinan con el Museo Arqueológico de Éfeso en Selçuk, que conserva objetos del templo original.
 ---
@@ -34,7 +34,7 @@ Hay dos entradas: la Puerta Superior (cerca de Magnesia) y la Puerta Inferior. E
 
 ## Lo que realmente verás
 
-El sitio abre todos los días de 8:00 AM a 6:45 PM, y necesitarás al menos dos horas, tres si lo combinas con las Casas en Terraza.
+El sitio abre todos los días a las 8:00 AM. En verano permanece abierto hasta la noche. En invierno, la taquilla cierra a las 5:30 PM y el sitio a las 6:00 PM. Necesitarás al menos dos horas, tres si lo combinas con las Casas en Terraza.
 
 Puntos destacados a lo largo de la ruta principal:
 
@@ -58,7 +58,7 @@ Resérvate un día completo en Selçuk si quieres ver las ruinas más estos luga
 
 Éfeso recibe un intenso flujo de cruceros y autobuses turísticos procedentes de Kuşadası, que llegan en oleadas durante la última parte de la mañana. Es un sitio muy popular: no esperes tenerlo para ti solo, pero puedes evitar lo peor.
 
-- **Ve a la apertura (8:00 AM) o después de las 4:00 PM**: la luz es mejor para fotos y las multitudes disminuyen notablemente
+- **Ve a la apertura (8:00 AM) o, en verano, después de las 4:00 PM**: la luz es mejor para fotos y las multitudes disminuyen notablemente
 - **Compra las entradas en línea o mediante el sistema oficial e-Devlet/Müze Kart de Turquía** con antelación siempre que sea posible, para saltarte la fila de entrada
 - **Contrata un guía licenciado en la puerta** si quieres contexto histórico. Muchos locales lo hacen así en lugar de reservar con antelación, ya que los guías se agrupan en ambas entradas
 - **Lleva efectivo en billetes pequeños de lira** para el agua, las propinas del guía y el suplemento de las Casas en Terraza
@@ -68,4 +68,4 @@ Confirma los horarios de apertura y los precios de entrada actuales antes de ir,
 
 ## Cuándo ir
 
-La primavera (abril–mayo) y principios de otoño (septiembre–octubre) ofrecen días cálidos sin el calor extremo del verano, que puede ser brutal al mediodía en las calles de mármol sin sombra. El invierno es tranquilo y templado para los estándares mediterráneos, aunque algunas zonas del sitio pueden tener menos horas de luz efectiva para la visita dado el horario de cierre a las 6:45 PM.
+La primavera (abril–mayo) y principios de otoño (septiembre–octubre) ofrecen días cálidos sin el calor extremo del verano, que puede ser brutal al mediodía en las calles de mármol sin sombra. El invierno es tranquilo y templado para los estándares mediterráneos, pero oscurece pronto, así que empieza la visita a primera hora de la tarde como muy tarde.

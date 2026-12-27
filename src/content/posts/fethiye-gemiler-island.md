@@ -1,6 +1,6 @@
 ---
 title: 'Gemiler Island: Fethiye Travel Guide (4.8★)'
-description: Gemiler Island, just off the Fethiye coast near Ölüdeniz, is a boat-only, uninhabited island scattered with Byzantine ruins — churches, barrel-vaulted arcades, and a mysterious "Tomb of St. Nicholas. 4.8★ (766 reviews). What visitors say, hours, and tips.
+description: Gemiler Island, just off the Fethiye coast near Ölüdeniz, is a boat-only, uninhabited island scattered with Byzantine ruins — churches, barrel-vaulted arcades, and a mysterious "Tomb of St. Nicholas." 4.8★ (766 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Fethiye
 category: hidden-gem
@@ -19,23 +19,15 @@ heroImage:
 place:
   id: ChIJPas4bh5FwBQR35aafKqVNV4
   name: Gemiler Island
-  address: 'Gemiler Adası, Okul Sok. 4/A, 48300 Fethiye/Muğla, Türkiye'
+  address: Gemiler Adası, Okul Sok. 4/A, 48300 Fethiye/Muğla, Türkiye
   rating: 4.8
   userRatingsTotal: 766
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6788496572798375647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6788496572798375647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.554719999999996
   lng: 29.067838
   phone: +90 252 614 11 50
-  openingHours:
-    - 'Monday: 9:00 AM – 8:00 PM'
-    - 'Tuesday: 9:00 AM – 8:00 PM'
-    - 'Wednesday: 9:00 AM – 8:00 PM'
-    - 'Thursday: 9:00 AM – 8:00 PM'
-    - 'Friday: 9:00 AM – 8:00 PM'
-    - 'Saturday: 9:00 AM – 8:00 PM'
-    - 'Sunday: 9:00 AM – 9:00 PM'
+  hoursOmitted: 'closing time changes with the season: 7:30 PM April to October, 5:30 PM in winter'
 tags:
   - fethiye
   - hidden gem
@@ -55,10 +47,10 @@ faq:
   - q: Is there anywhere to buy food or water on the island?
     a: No, it's uninhabited with no shops, so bring your own water and snacks.
   - q: What's the entry cost?
-    a: There's no formal ticket booth; cost is essentially the price of your boat trip or charter, which varies by operator and season.
+    a: The ruins are a state archaeological site with a small admission fee. The bigger cost is the boat trip or charter, which varies by operator and season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-27'
 ---
 ## Why Gemiler Island is worth the boat ride
 
@@ -87,7 +79,7 @@ Most visitors reach Gemiler Island on a day-boat trip from Ölüdeniz, Fethiye h
 
 Private boat charters and small water taxis also run from Ölüdeniz beach in season. There's no bridge or ferry timetable. You're at the mercy of whoever's running the boat that day, so ask your captain how long you'll actually get ashore.
 
-The island itself is officially open daily, 9am to 8pm (Sundays until 9pm), though your actual window depends entirely on your boat's schedule.
+The site is officially open every day from 8:30am, until 7:30pm from April to October and until 5:30pm in winter, though your actual window depends entirely on your boat's schedule.
 
 ## When to go
 
@@ -107,8 +99,8 @@ Skip the big-name boat tours if you can and book a smaller private charter or wa
 - Combine it with a swim stop in the bay, since most boats anchor for exactly that
 - Ask your boat operator upfront how long you'll get on the island, since the time ashore varies from trip to trip
 
-Because it isn't yet a mass-tourism fixture, there's no ticket booth or formal entry queue, you simply land, climb, and explore at your own pace. Treat the ruins gently: nothing is roped off, so the informality is a privilege, not an invitation to climb on fragile walls.
+Because it isn't yet a mass-tourism fixture, you can explore at your own pace once you've landed and paid the small admission. Treat the ruins gently, and don't climb on the fragile walls.
 
 ## Nearby to pair with your trip
 
-Kaya Köyü's abandoned Greek village and Ölüdeniz's Blue Lagoon are both a short boat or drive away, making Gemiler an easy half-day add-on to a longer Fethiye coastal itinerary rather than a standalone destination.
+Kaya Köyü's abandoned Greek village and Ölüdeniz's Blue Lagoon are both close by on the mainland, which makes Gemiler an easy half-day add-on to a longer Fethiye coastal itinerary rather than a standalone destination.

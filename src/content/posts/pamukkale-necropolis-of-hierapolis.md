@@ -23,22 +23,14 @@ gallery:
 place:
   id: ChIJDwXcyxUSxxQRcGZtbqFBHvs
   name: Necropolis of Hierapolis
-  address: 'Unnamed Road, Develi Mahallesi, Pamukkale, 20190 Pamukkale/Denizli, Türkiye'
+  address: Unnamed Road, Develi Mahallesi, Pamukkale, 20190 Pamukkale/Denizli, Türkiye
   rating: 4.7
   userRatingsTotal: 615
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18094972514419435120&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18094972514419435120&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.9372489
   lng: 29.120415800000004
-  openingHours:
-    - 'Monday: 8:00 AM – 9:00 PM'
-    - 'Tuesday: 8:00 AM – 9:00 PM'
-    - 'Wednesday: 8:00 AM – 9:00 PM'
-    - 'Thursday: 8:00 AM – 9:00 PM'
-    - 'Friday: 8:00 AM – 9:00 PM'
-    - 'Saturday: 8:00 AM – 9:00 PM'
-    - 'Sunday: 8:00 AM – 9:00 PM'
+  hoursOmitted: 'hours change with the season: 6:30 AM to 9 PM May to September, 8 AM to 6 PM October to April'
 tags:
   - pamukkale
   - old quarter
@@ -54,14 +46,14 @@ faq:
   - q: How long should I spend in the necropolis?
     a: Allow 1–2 hours for the cemetery itself. Allow half a day or more if you continue through Frontinus Gate to the theatre, the museum and the travertine terraces.
   - q: What are the opening hours?
-    a: It opens from 8am to 9pm daily. Hours change with the season, so check the official Türkiye Müze site for the current month before you go.
+    a: The necropolis is part of the Hierapolis site, which is open every day from 6:30am to 9pm from May to September and from 8am to 6pm from October to April.
   - q: Is the necropolis included in the Pamukkale ticket?
     a: Yes, the standard Hierapolis–Pamukkale ticket covers it. Pay at the gate, where the current price is posted. The Antique Pool is charged separately.
   - q: What should I bring?
     a: Water and sun protection, because there is almost no shade along the cemetery road. Wear sturdy shoes too. The barefoot rule applies only on the travertine terraces.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-27'
 galleryAddedOn: '2026-11-08'
 ---
 
@@ -112,7 +104,7 @@ To get the cemetery largely to yourself, go early. Arriving at opening usually b
 
 ## Light, heat and timing
 
-The site opens from 8am to 9pm every day. Hours at Turkish heritage sites change with the season, though, so check the official Türkiye Müze site for this month's times before you go.
+The Hierapolis site is open every day. From May to September the gates open at 6:30am and close at 9pm. From October to April they open at 8am and close at 6pm, and the ticket office shuts at 5pm.
 
 Low sun suits the necropolis best. Raking light in the morning or late afternoon brings out the inscriptions and carved gables, while at midday everything flattens to the same pale grey. Give it 1–2 hours on its own. If you want the whole of Hierapolis plus the terraces, allow half a day or more.
 

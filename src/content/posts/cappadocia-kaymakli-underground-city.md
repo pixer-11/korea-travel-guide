@@ -1,6 +1,6 @@
 ---
 title: 'Kaymakli Underground City: Cappadocia Travel Guide (4.7★)'
-description: Kaymakli Underground City sits under the town of Kaymaklı in Cappadocia, about 20km south of Nevşehir, and it's open every day from 8:00 AM to 7:15 PM. 4.7★ (21,206 reviews). What visitors say, hours, and tips.
+description: Kaymakli Underground City sits under the town of Kaymaklı in Cappadocia, about 20km south of Nevşehir, and it's open every day from 8:00 AM. 4.7★ (21,206 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Cappadocia
 category: hidden-gem
@@ -19,35 +19,21 @@ gallery: []
 place:
   id: ChIJk9bxn8ITKhURGcquDqMYZDA
   name: Kaymakli Underground City
-  address: >-
-    Cami Kebir Mahallesi yeraltı şehri Belediye Caddesi, Hatipoğlu, 50760
-    Kaymaklı/Nevşehir Merkez/Nevşehir, Türkiye
+  address: Cami Kebir Mahallesi yeraltı şehri Belediye Caddesi, Hatipoğlu, 50760 Kaymaklı/Nevşehir Merkez/Nevşehir, Türkiye
   rating: 4.7
   userRatingsTotal: 21206
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3486939100096678425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3486939100096678425&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 38.4599279
   lng: 34.7523187
   phone: +90 384 218 25 00
-  openingHours:
-    - 'Monday: 8:00 AM – 7:15 PM'
-    - 'Tuesday: 8:00 AM – 7:15 PM'
-    - 'Wednesday: 8:00 AM – 7:15 PM'
-    - 'Thursday: 8:00 AM – 7:15 PM'
-    - 'Friday: 8:00 AM – 7:15 PM'
-    - 'Saturday: 8:00 AM – 7:15 PM'
-    - 'Sunday: 8:00 AM – 7:15 PM'
   busyness:
     updated: 2026-09-30T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 9
-      - 17
-      - 18
     weekendQuiet:
       - 8
-      - 18
     weekendBusy:
       - 10
       - 11
@@ -57,41 +43,25 @@ place:
       - 15
       - 16
     venueId: ven_41445a594d7144757163475255684b5449386e7862396b4a496843
+  hoursOmitted: 'closing time changes with the season: 7 PM April to September, 5 PM October to March'
 tags:
   - cappadocia
   - old quarter
-quickAnswer: >-
-  Kaymakli Underground City sits under the town of Kaymaklı in Cappadocia, about
-  20km south of Nevşehir, and it's open every day from 8:00 AM to 7:15 PM.
-  Weekdays are the calmest time to visit. On weekends, try to arrive before 10am
-  or after 5pm, because the tunnels fill up with tour groups between 10am and
-  5pm.
+quickAnswer: Kaymakli Underground City sits under the town of Kaymaklı in Cappadocia, about 20km south of Nevşehir, and it's open every day from 8:00 AM. It closes at 7:00 PM from April to September and at 5:00 PM from October to March. Weekdays are the calmest time to visit. On weekends, try to arrive before 10am or, in summer, after 5pm, because the tunnels fill up with tour groups between 10am and 5pm.
 faq:
   - q: When is the quietest time to visit Kaymakli Underground City?
-    a: >-
-      Weekdays are the calmest, right through opening hours (8am to 7pm). On
-      weekends, avoid 10am to 5pm. That's when tour groups crowd the narrow
-      passages, so get there at the 8:00 AM opening or after 5pm.
+    a: Weekdays are the calmest, all day long. On weekends, avoid 10am to 5pm. That's when tour groups crowd the narrow passages, so get there at the 8:00 AM opening or, from April to September, after 5pm.
   - q: What are the opening hours?
-    a: 'It''s open every day of the week from 8:00 AM to 7:15 PM.'
+    a: It opens at 8:00 AM every day of the week. It closes at 7:00 PM from April to September and at 5:00 PM from October to March. The ticket desk shuts 45 minutes earlier.
   - q: How long does a visit take?
-    a: >-
-      Most people spend 45 minutes to an hour walking the signed one-way route
-      through the four open levels. Add time if you're also going to Derinkuyu,
-      about 9km south.
+    a: Most people spend 45 minutes to an hour walking the signed one-way route through the four open levels. Add time if you're also going to Derinkuyu, about 9km south.
   - q: How do I get there without a car?
-    a: >-
-      Take a minibus (dolmuş) from Nevşehir bus station on the Derinkuyu route,
-      which stops in Kaymaklı. Or join a Green Tour from Göreme. Many of them
-      include Kaymaklı, but some go to Derinkuyu, so check.
+    a: Take a minibus (dolmuş) from Nevşehir bus station on the Derinkuyu route, which stops in Kaymaklı. Or join a Green Tour from Göreme. Many of them include Kaymaklı, but some go to Derinkuyu, so check.
   - q: Is it suitable for people who dislike tight spaces?
-    a: >-
-      The upper levels are fairly roomy. Lower down, the passages are low enough
-      that you have to stoop. If you get anxious in tight spaces, you can take
-      the exit signs early and skip the deepest stretch.
+    a: The upper levels are fairly roomy. Lower down, the passages are low enough that you have to stoop. If you get anxious in tight spaces, you can take the exit signs early and skip the deepest stretch.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-30'
+updatedDate: '2026-12-27'
 ---
 
 ## A town with its basement carved out
@@ -117,9 +87,9 @@ Stop at one of the rolling stones and see how thin the gap behind it is. It show
 
 ## Beating the tour buses underground
 
-This is one of the busiest sites in Cappadocia, and down here a crowd gets physical. The passages fit one person at a time. When a group of forty is coming the other way, everyone presses against the wall and waits.
+This is one of the busiest sites in Cappadocia, and down here a crowd gets physical. The passages fit one person at a time. When a group of forty reaches a narrow passage, everyone behind them has to wait.
 
-Weekdays are the calmest, and that holds right through opening hours, 8am to 7pm. Weekends are harder. Between 10am and 5pm the big day tours arrive, so avoid that window. Get there right at 8:00 AM, or come after 5pm (the gates close at 7:15 PM), and you'll often have a chamber to yourself.
+Weekdays are the calmest, and that holds all day. Weekends are harder. Between 10am and 5pm the big day tours arrive, so avoid that window. Get there right at 8:00 AM and you'll often have a chamber to yourself. From April to September you can also come after 5pm, since the gates close at 7:00 PM. From October to March they close at 5:00 PM.
 
 ## Moving through the tunnels without a jam
 

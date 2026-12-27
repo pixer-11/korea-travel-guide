@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: fethiye-ancient-city-of-telmessos
-srcHash: '4b4107462a97'
+srcHash: 'bd988180ffc0'
 title: 'Ciudad antigua de Telmessos: guía de viaje de Fethiye (4,5★)'
-description: 'Justo encima de la Fethiye actual, tallada en el acantilado sobre Kesikkapı, se encuentra las tumbas rupestres de Telmessos: abren todos los días de 9:00 a 19:30 y se recorren en 30-45 minutos. 4,5★ (1,006 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Justo encima de la Fethiye actual, talladas en el acantilado sobre Kesikkapı, están las tumbas rupestres de Telmessos: abren todos los días de 9:00 a 19:30 y se recorren fácilmente en 30-45 minutos. Conviene ir un día entre semana por la mañana, de 9:00 a 14:00 (o antes de las 13:00 los fines de semana), para tener casi para uno solo las escalinatas de piedra antes de que lleguen los grupos turísticos y el calor de la tarde.'
+description: 'Justo encima de la Fethiye actual, talladas en el acantilado sobre Kesikkapı, se encuentran las tumbas rupestres de Telmessos. Abren todos los días y se recorren fácilmente en 30-45 minutos. 4,5★ (1,006 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Justo encima de la Fethiye actual, talladas en el acantilado sobre Kesikkapı, están las tumbas rupestres de Telmessos. Abren todos los días y se recorren fácilmente en 30-45 minutos. El sitio abre a las 8:30 y cierra a las 19:30 de abril a octubre y a las 17:30 de noviembre a marzo. Conviene ir entre semana antes de las 14:00 (o antes de las 13:00 los fines de semana) para tener las escalinatas de piedra casi para uno solo antes de que lleguen los grupos turísticos y el calor de la tarde.
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle a Telmessos?
     a: La mayoría de los visitantes necesita entre 30 y 45 minutos para ver las tumbas principales y recorrer los senderos laterales; puede llevar más si te detienes a hacer fotos o a contemplar las vistas del puerto.
   - q: ¿Cuál es el mejor momento para ir sin aglomeraciones?
-    a: Entre semana, de 9:00 a 14:00 es cuando hay más calma; los fines de semana, conviene ir antes de la 13:00. Es mejor evitar las tardes de fin de semana (de 13:00 a 19:00), que es cuando más gente hay.
+    a: Entre semana, antes de las 14:00 es cuando hay más calma. Los fines de semana conviene ir antes de las 13:00. Es mejor evitar las tardes de fin de semana, que es cuando más gente hay.
   - q: ¿Hay que pagar entrada?
     a: Los yacimientos pequeños de tumbas rupestres licias en Turquía suelen cobrar una entrada modesta. Conviene llevar algo de efectivo de todos modos, aunque se pueda pagar con tarjeta.
   - q: ¿Cómo se llega desde el puerto de Fethiye?
@@ -44,9 +44,9 @@ Conviene llevar agua, ya que arriba, en la terraza rocosa abierta, apenas hay so
 
 ## Cuándo ir
 
-El sitio abre a las 9:00 y permanece abierto hasta las 19:30 todos los días de la semana, así que hay un margen amplio para organizar la visita. Vale la pena conocer de antemano cómo se comportan las multitudes aquí, porque la información resulta realmente útil.
+El sitio abre todos los días de la semana a las 8:30. Cierra a las 19:30 de abril a octubre y a las 17:30 de noviembre a marzo. Vale la pena conocer de antemano cómo se comportan las multitudes aquí, porque la información resulta realmente útil.
 
-Entre semana, el momento más tranquilo va de 9:00 a 14:00. Los fines de semana, lo ideal es ir de 9:00 a 13:00, porque después —sobre todo entre las 13:00 y las 19:00— los grupos turísticos y los excursionistas de un día llenan bastante los senderos.
+Entre semana, el momento más tranquilo es antes de las 14:00. Los fines de semana, lo ideal es terminar la visita para las 13:00, porque después los grupos turísticos y los excursionistas de un día llenan bastante los senderos.
 
 La media tarde también funciona, si no importa compartir la escalinata, y además la luz más suave favorece las fachadas talladas para las fotos.
 
@@ -54,7 +54,7 @@ La media tarde también funciona, si no importa compartir la escalinata, y adem�
 
 Telmessos no es una ruina vallada con entrada formal ni taquilla: está entretejida en la ladera sobre el pueblo, y los propios habitantes lo tratan como un telón de fondo tranquilo más que como una parada obligada de la lista turística. Precisamente por eso, una visita temprana se siente relajada y no impostada.
 
-- **El momento**: si es posible, conviene llegar justo a las 9:00 de un día entre semana, porque lo más probable es tener la Tumba de Amintas para uno solo a la hora de las fotos
+- **El momento**: si es posible, conviene llegar justo a la hora de apertura un día entre semana, porque lo más probable es tener la Tumba de Amintas para uno solo a la hora de las fotos
 - **Combínalo**: el Anfiteatro de Fethiye y el bazar del puerto están a un corto paseo, así que conviene combinarlos con la visita para que la subida se sienta parte de un paseo más largo y no una parada aislada
 - **Etiqueta**: se trata de antiguos lugares de enterramiento tallados en una ladera residencial, así que conviene bajar la voz cerca de las tumbas más próximas a las casas y evitar subirse a las fachadas talladas
 - **Pago**: las entradas modestas de los yacimientos licios en Turquía suelen aceptarse en efectivo, aunque cada vez es más común encontrar lectores de tarjeta; de todos modos conviene llevar algo de liras turcas como respaldo

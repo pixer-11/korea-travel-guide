@@ -32,7 +32,7 @@ faq:
   - q: Where does the Daegu Marathon start and finish?
     a: Both the start and the finish are at Gukchae-bosang (National Debt Redemption Movement) Memorial Park in central Daegu. The course runs through the downtown streets around it.
   - q: Where do I register or find entry details?
-    a: Registration, categories, fees and race rules are all published on the organiser's site, daegumarathon.daegu.go.kr. The entry page is at daegumarathon.daegu.go.kr/korAply/index.do.
+    a: Registration, categories, fees and race rules are all published on the organiser's site, daegumarathon.daegu.go.kr. The entry form is on the same site.
   - q: How do I get to the start line?
     a: Daegu Metro is the easiest way, because downtown roads close for the race. Jungangno Station (Line 1) and Banwoldang Station (Lines 1 and 2) are both a walk from the park. If you arrive by KTX at Dongdaegu Station, take Line 1 into the centre.
   - q: What is the weather like on race morning?
@@ -57,7 +57,7 @@ From there the course loops through downtown Daegu. That means wide central boul
 
 ## Entries, results and the official site
 
-The organiser runs everything through one website. Registration, category details, course maps and race-day rules are all published at daegumarathon.daegu.go.kr. The entry page is at daegumarathon.daegu.go.kr/korAply/index.do.
+The organiser runs everything through one website. Registration, category details, course maps and race-day rules are all published at daegumarathon.daegu.go.kr. The entry form is on the same site.
 
 The site is mainly in Korean. Overseas runners usually use their browser's translate feature to get through the forms. Entry fees and category limits are posted on the same site, and nowhere else is authoritative.
 

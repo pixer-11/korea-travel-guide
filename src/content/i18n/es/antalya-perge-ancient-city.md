@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: antalya-perge-ancient-city
-srcHash: '7b7a0a77a393'
+srcHash: '1a719e0fd38b'
 title: 'Ciudad antigua de Perge: guía de viaje de Antalya (4.7★)'
-description: 'Perge es una extensa ciudad grecorromana situada a unos 18 km al este de Antalya, abierta todos los días de 8:00 a 20:00, y merece fácilmente dos o tres horas de visita. 4.7★ (8.653 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
-quickAnswer: 'Perge es una extensa ciudad grecorromana situada a unos 18 km al este de Antalya, abierta todos los días de 8:00 a 20:00, y merece fácilmente dos o tres horas de visita. Conviene ir justo a la apertura o después de las 17:00 para esquivar los autobuses turísticos y el peor calor, ya que el yacimiento apenas tiene sombra. Lleve calzado adecuado: las losas de mármol de la calle porticada son irregulares y se vuelven resbaladizas cuando llueve.'
+description: 'Perge es una extensa ciudad grecorromana situada a unos 18 km al este de Antalya, abierta todos los días a partir de las 8:00, y bien merece dos o tres horas de visita. 4.7★ (8.653 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
+quickAnswer: 'Perge es una extensa ciudad grecorromana situada a unos 18 km al este de Antalya, abierta todos los días a partir de las 8:00, y bien merece dos o tres horas de visita. Conviene ir justo a la apertura o, en verano, después de las 17:00 para esquivar los autobuses turísticos y el peor calor, ya que el yacimiento apenas tiene sombra. De noviembre a abril, el yacimiento cierra a las 17:00. Lleve calzado adecuado: las losas de mármol de la calle porticada son irregulares y se vuelven resbaladizas cuando llueve.'
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar Perge?
     a: Calcule entre dos y tres horas para recorrer con calma la calle porticada, las termas, el ágora y el estadio, y algo más si además sube hasta el montículo de la acrópolis.
   - q: ¿Cuál es el momento más tranquilo para visitar?
-    a: Justo a la apertura (8:00) o después de las 17:00, antes de que el yacimiento cierre a las 20:00. Entre media mañana y primera hora de la tarde es cuando llegan los autobuses turísticos desde los hoteles de Antalya.
+    a: Justo a la apertura (8:00) o, en verano, después de las 17:00. De noviembre a abril, el yacimiento cierra a las 17:00 y la taquilla a las 16:30. Entre media mañana y primera hora de la tarde es cuando llegan los autobuses turísticos desde los hoteles de Antalya.
   - q: ¿Cómo llego a Perge sin coche?
     a: Puede tomar un autobús público desde Antalya en dirección a Aksu y luego un taxi corto o caminar hasta la entrada, o bien reservar una excursión de medio día que incluya el transporte, ya que el yacimiento no cuenta con línea directa de tranvía o metro urbano.
   - q: ¿Hay sombra o algún sitio para comer en el yacimiento?
@@ -46,7 +46,7 @@ Conviene reservar al menos dos o tres horas. Como apenas hay sombra en ningún p
 
 ## Cuándo ir
 
-Perge abre todos los días de 8:00 a 20:00, lo que ofrece un margen amplio para esquivar tanto el calor como los grupos turísticos.
+Perge abre todos los días a las 8:00. En la temporada de verano permanece abierto hasta el anochecer, lo que ofrece un margen amplio para esquivar tanto el calor como los grupos turísticos. De noviembre a abril cierra a las 17:00 y la taquilla a las 16:30.
 
 El sol mediterráneo de Antalya es intenso de junio a septiembre, y la explanada abierta del yacimiento apenas ofrece refugio. La franja más fresca y tranquila es la de primera hora de la mañana, justo a las 8:00. La tarde, después de las 17:00, funciona casi igual de bien y regala una luz más suave para fotografiar las columnatas.
 

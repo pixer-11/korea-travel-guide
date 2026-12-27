@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: konya-karatay-madrasa
-srcHash: 'fdca1168f23b'
+srcHash: 'aa301743a1c3'
 title: 'Madrasa de Karatay: guía de viaje de Konya (4.6★)'
 description: 'En el barrio de Ferhuniye, al pie de la colina de Alaeddin, se alza la madrasa de Karatay, un colegio selyúcida del siglo XIII que hoy acoge un museo de cerámica histórica. 4.6★ (2,391 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Ferhuniye de Konya, al pie de la colina de Alaeddin, se alza la madrasa de Karatay (Karatay Medresesi), un colegio selyúcida del siglo XIII convertido hoy en museo de cerámica histórica. Abre de 9am a 4:40pm (los lunes, desde las 10am), y basta con dedicarle entre 45 minutos y una hora. Conviene combinar la visita con la mezquita de Alaeddin, situada justo enfrente, y con la madrasa de İnce Minareli, en la otra ladera de la colina.
+quickAnswer: En el barrio de Ferhuniye de Konya, al pie de la colina de Alaeddin, se alza la madrasa de Karatay (Karatay Medresesi), un colegio selyúcida del siglo XIII convertido hoy en museo de cerámica histórica. Abre a las 9am (los lunes, a las 10am) y cierra a las 4:40pm de octubre a marzo y a las 6:40pm de abril a septiembre. Basta con dedicarle entre 45 minutos y una hora. Conviene combinar la visita con la mezquita de Alaeddin, situada justo enfrente, y con la madrasa de İnce Minareli, en la otra ladera de la colina.
 faq:
   - q: ¿Dónde está la madrasa de Karatay y cómo se llega?
     a: Se encuentra en el barrio de Ferhuniye, en el distrito de Selçuklu (Konya), en la ladera norte de la colina de Alaeddin y frente a la mezquita de Alaeddin. El tranvía de Konya para en Alaaddin, a poca distancia a pie, y el Museo Mevlana queda a unos 20 minutos andando hacia el este por Mevlana Caddesi.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de martes a domingo de 9am a 4:40pm, y los lunes de 10am a 4:40pm. Los horarios de los museos estatales turcos varían según la temporada y en algunas festividades, así que conviene comprobarlos en la web oficial de museos del Ministerio de Cultura antes de ir.
+    a: Abre de martes a domingo a las 9am y los lunes a las 10am. Cierra a las 4:40pm de octubre a marzo y a las 6:40pm de abril a septiembre. El horario puede variar en las festividades religiosas, así que, si su visita coincide con alguna de ellas, consulte la web oficial del museo.
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
     a: Calcule entre 45 minutos y una hora, tiempo suficiente para contemplar la cúpula de cerámica y recorrer las vitrinas con los azulejos del palacio de Kubadabad. Si además quiere ver la mezquita de Alaeddin y la madrasa de İnce Minareli, en la misma colina, añada un par de horas.
   - q: ¿Por qué es famosa la madrasa de Karatay?
@@ -67,14 +67,14 @@ El tranvía de Konya rodea la colina y tiene una parada en Alaaddin, a poca dist
 
 Se trata de una visita muy conocida, y los grupos organizados que hacen la ruta selyúcida suelen incluirla junto con el Museo Mevlana. Como la sala principal es un único espacio, un grupo de treinta personas la llena enseguida. Si llega justo a la hora de apertura, lo normal es que se adelante a los autobuses que empiezan la jornada en Mevlana.
 
-Abre de martes a domingo a las 9am y los lunes a las 10am, y cierra a las 4:40pm. Los museos estatales de Turquía modifican sus horarios según la temporada y en algunas festividades religiosas. Antes de organizar una visita a última hora de la tarde, consulte el horario del mes en la web oficial de museos del Ministerio de Cultura.
+Abre de martes a domingo a las 9am y los lunes a las 10am. Cierra a las 4:40pm de octubre a marzo y a las 6:40pm de abril a septiembre. Los museos estatales de Turquía también modifican sus horarios en algunas festividades religiosas.
 
 Algunos consejos para que la visita resulte más cómoda:
 
 - La entrada se compra en la taquilla, donde está expuesto el precio vigente, que también figura en la web oficial. Las tarjetas Museum Pass Türkiye suelen ser válidas en los museos del Ministerio como este; si tiene una, pregunte en la taquilla.
 - Por lo general se permite hacer fotos sin flash. En una sala de estas dimensiones, un trípode no le granjeará simpatías.
 - No se siente en el borde del estanque ni se apoye sobre él. Forma parte del diseño original y no es un banco.
-- Quédese un minuto inmóvil bajo el óculo. La cúpula se aprecia mucho mejor desde el centro de la sala que desde los laterales.
+- Deténgase un minuto junto al estanque y mire hacia arriba. La cúpula se aprecia mejor desde un punto cercano al centro de la sala que desde los laterales.
 
 Konya es una de las ciudades más conservadoras de Turquía. Aquí no llama la atención quien lleva hombros y rodillas cubiertos, y en cualquier caso lo necesitará para entrar en la vecina mezquita de Alaeddin. Las mujeres deben llevar un pañuelo para la mezquita, y todo el mundo se descalza a la entrada. Evite visitarla durante la oración del mediodía del viernes.
 

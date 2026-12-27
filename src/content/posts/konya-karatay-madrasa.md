@@ -19,33 +19,26 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4d45373714aa8cfac10f703d"
 place:
-  id: "ChIJqSxYOgiF0BQRBG6Co68sYfw"
-  name: "Karatay Madrasa"
-  address: "Ferhuniye, 42040 Selçuklu/Konya, Türkiye"
+  id: ChIJqSxYOgiF0BQRBG6Co68sYfw
+  name: Karatay Madrasa
+  address: Ferhuniye, 42040 Selçuklu/Konya, Türkiye
   rating: 4.6
   userRatingsTotal: 2391
-  googleMapsUrl: "https://maps.google.com/?cid=18185865903172906500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=18185865903172906500&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.8749886
   lng: 32.4928654
-  phone: "+90 332 351 19 14"
-  openingHours:
-    - "Monday: 10:00 AM – 4:40 PM"
-    - "Tuesday: 9:00 AM – 4:40 PM"
-    - "Wednesday: 9:00 AM – 4:40 PM"
-    - "Thursday: 9:00 AM – 4:40 PM"
-    - "Friday: 9:00 AM – 4:40 PM"
-    - "Saturday: 9:00 AM – 4:40 PM"
-    - "Sunday: 9:00 AM – 4:40 PM"
+  phone: +90 332 351 19 14
+  hoursOmitted: 'closing time changes with the season: 4:40 PM October to March, 6:40 PM April to September'
 tags:
   - "konya"
   - "old quarter"
-quickAnswer: Karatay Madrasa is a 13th-century Seljuk college in Konya's Ferhuniye quarter, at the foot of Alaeddin Hill, and today it is a museum of historic ceramics. It opens 9am–4:40pm (10am on Mondays), and 45 minutes to an hour is enough. Pair it with the Alaeddin Mosque across the road and the İnce Minareli Madrasa on the far side of the hill.
+quickAnswer: Karatay Madrasa is a 13th-century Seljuk college in Konya's Ferhuniye quarter, at the foot of Alaeddin Hill, and today it is a museum of historic ceramics. It opens at 9am (10am on Mondays) and closes at 4:40pm from October to March and at 6:40pm from April to September. 45 minutes to an hour is enough. Pair it with the Alaeddin Mosque across the road and the İnce Minareli Madrasa on the far side of the hill.
 faq:
   - q: Where is Karatay Madrasa and how do I get there?
     a: It is in the Ferhuniye quarter of Selçuklu, Konya, on the north side of Alaeddin Hill and facing the Alaeddin Mosque. Konya's tram stops at Alaaddin, a short walk away, and the Mevlana Museum is about 20 minutes' walk east along Mevlana Caddesi.
   - q: What are the opening hours?
-    a: It opens 9am–4:40pm Tuesday to Sunday and 10am–4:40pm on Monday. Hours for Turkish state museums change with the season and on some holidays, so confirm on the official Ministry of Culture museum site before you go.
+    a: It opens at 9am from Tuesday to Sunday and at 10am on Monday. It closes at 4:40pm from October to March and at 6:40pm from April to September. Religious holidays can change that, so check the official museum site if your visit falls on one.
   - q: How long should I spend inside?
     a: Allow 45 minutes to an hour. That gives you time under the tiled dome and around the cases of Kubadabad Palace tiles. Add a couple of hours if you're combining it with the Alaeddin Mosque and the İnce Minareli Madrasa on the same hill.
   - q: What is Karatay Madrasa famous for?
@@ -55,6 +48,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
+updatedDate: '2026-12-27'
 ---
 
 ## A dome made of night sky
@@ -106,14 +100,14 @@ Konya's tram runs around the hill, with a stop at Alaaddin a short walk from the
 
 This is a well-known stop, and tour groups doing the Seljuk circuit often take it in alongside the Mevlana Museum. The main hall is a single room, so a group of thirty fills it quickly. Arriving right at opening usually puts you ahead of buses that start their day at Mevlana.
 
-It opens at 9am Tuesday to Sunday and at 10am on Mondays, closing at 4:40pm. State museums in Turkey adjust their hours seasonally and on some religious holidays. Check the official Ministry of Culture museum site for this month's schedule before you plan around an evening.
+It opens at 9am from Tuesday to Sunday and at 10am on Mondays. It closes at 4:40pm from October to March and at 6:40pm from April to September. State museums in Turkey also change their hours on some religious holidays.
 
 A few things that make the visit smoother:
 
 - Buy your ticket at the entrance desk; the current price is posted there and on the official site. Museum Pass Türkiye cards are normally valid at Ministry museums like this one, so ask at the desk if you hold one.
 - Photography without flash is generally fine. Tripods in a room this size will not make you friends.
 - Do not sit on the rim of the pool or lean into it. It is part of the original design, not a seating ledge.
-- Stand still under the oculus for a minute. The best views of the dome come from the centre of the floor, not the edges.
+- Stand beside the pool for a minute and look up. The best views of the dome come from near the centre of the hall, not the edges.
 
 Konya is one of Turkey's more conservative cities. Dress that covers shoulders and knees attracts no attention here, and you will need it for the Alaeddin Mosque next door anyway. Women should carry a scarf for the mosque, and everyone removes shoes at its door. Skip the mosque during Friday midday prayers.
 

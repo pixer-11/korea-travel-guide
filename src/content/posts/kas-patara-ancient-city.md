@@ -25,11 +25,10 @@ gallery:
 place:
   id: ChIJzafpnyktwBQR4YsQf-mOSRU
   name: Patara Ancient City
-  address: 'Kalkan, 07960 Kaş/Antalya, Türkiye'
+  address: Kalkan, 07960 Kaş/Antalya, Türkiye
   rating: 4.6
   userRatingsTotal: 7873
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1533914281606679521&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1533914281606679521&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.2614096
   lng: 29.3154847
@@ -38,27 +37,21 @@ place:
     updated: 2026-08-20T00:00:00.000Z
     weekdayQuiet:
       - 8
-      - 20
-      - 21
-      - 22
     weekendQuiet:
       - 8
       - 9
-      - 20
-      - 21
-      - 22
     weekendBusy:
       - 12
       - 13
       - 14
       - 15
       - 16
-      - 17
     venueId: ven_5552534f6d2d665173593452514277746b796e7066617a4a496843
+  hoursOmitted: 'closing time changes with the season: 5 PM in winter, into the evening in summer'
 tags:
   - kas
   - historic site
-quickAnswer: 'Patara Ancient City sits between Kalkan and Kas on Turkey''s Lycian coast, combining a sprawling Roman-era ruin field with one of the country''s longest sandy beaches. Give it half a day: two to three hours for the ruins, then time to swim. Aim for early morning. The site opens at 8am and stays calmer through the morning than the 12pm–6pm weekend crush.'
+quickAnswer: 'Patara Ancient City sits between Kalkan and Kas on Turkey''s Lycian coast, combining a sprawling Roman-era ruin field with one of the country''s longest sandy beaches. Give it half a day: two to three hours for the ruins, then time to swim. Aim for early morning. The site opens at 8am and stays calmer through the morning than the 12pm–6pm weekend crush. In winter it closes at 5pm.'
 faq:
   - q: How long should I spend at Patara?
     a: Plan on two to three hours for the ruins alone. If you're adding the beach, allow half a day total.
@@ -108,7 +101,7 @@ If you're driving, there's a car park near the ticket booth, though it fills fas
 
 ## When to go
 
-Go early. Opening hours vary seasonally, and the calmest hours tend to fall in the early morning, both on weekdays and weekends, with the crowd surge concentrated between 12pm and 6pm on weekends.
+Go early. The ruins open at 8am every day. In winter they close at 5pm and the ticket desk shuts at 4:30pm. In summer they stay open into the evening. The calmest hours are in the early morning, on weekdays and weekends alike, and the crowds surge between 12pm and 6pm on weekends.
 
 Arriving right at opening gets you the ruins in soft morning light, before the heat sets in and before tour groups from the coast arrive. Spring and autumn are noticeably more comfortable than midsummer, when the shadeless walk between sites gets brutal by late morning.
 
@@ -117,8 +110,8 @@ Arriving right at opening gets you the ruins in soft morning light, before the h
 Patara draws heavy visitor numbers, so the goal here isn't finding a quiet secret. It's timing your visit to dodge the peak.
 
 - **Go before noon**, ideally close to the 8am opening, and avoid the 12pm–6pm weekend window entirely if you can.
-- **Pay at the entrance booth**, card and cash are both generally accepted, but carry some cash as backup since machines occasionally go down in rural sites like this.
-- **Wear closed shoes**, not sandals, paths are uneven stone and sun-baked dirt, not paved walkway.
+- **Pay at the entrance booth**. Card and cash are both generally accepted, but carry some cash as backup since machines occasionally go down in rural sites like this.
+- **Wear closed shoes**, not sandals. The paths are uneven stone and sun-baked dirt.
 - **Combine with the beach**: wear your swimsuit under your clothes and bring a towel.
 - The common mistake is treating this as a quick photo stop. Patara rewards slow walking. Budget at least two hours for the ruins alone, more if you're adding the beach.
-- Confirm current opening hours and ticket prices before you go, since these can shift seasonally.
+- Check the current closing time and ticket price before you go, since both change with the season.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ankara-an-tkabir
-srcHash: 'c378c45b41b6'
+srcHash: '506e4d8a3d51'
 title: 'Anıtkabir: Guía de viaje de Ankara'
 description: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas.
 quickAnswer: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas. Es un lugar extremadamente concurrido y muy bien valorado, así que lo ideal es ir un día de semana entre las 9:00 y las 10:00 —la franja más tranquila— y evitar las multitudes de fin de semana entre las 11:00 y las 16:00.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: No, el acceso a Anıtkabir, incluido el museo del recinto, es gratuito, lo cual es una de las razones por las que atrae a multitudes tan grandes durante todo el año.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: El momento más tranquilo es justo a la hora de apertura, a las 9:00, tanto en días de semana como en fines de semana, así que llegar a esa hora es la mejor opción. Evita los fines de semana entre las 11:00 y las 16:00, cuando las multitudes son máximas.
+    a: El momento más tranquilo es justo a la hora de apertura, a las 9:00, tanto en días de semana como en fines de semana, así que llegar a esa hora es la mejor opción. Evita los fines de semana entre las 11:00 y las 16:00, cuando hay más gente. Cierra a las 16:00 de noviembre a enero, a las 16:30 de febrero a mediados de mayo y a las 17:00 de mediados de mayo a octubre.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Reserva entre dos y tres horas para recorrer el Camino de los Leones, visitar el Salón de Honor y ver con calma el Museo de la Guerra de Independencia, algo que es fácil de subestimar.
   - q: ¿Qué hay cerca si quiero combinar la visita con algo más?
@@ -40,7 +40,7 @@ No te pierdas el Museo Atatürk y de la Guerra de Independencia, dentro del mism
 
 ## Cuándo ir
 
-Este es uno de los lugares más visitados de Turquía, y se nota: las multitudes van aumentando conforme avanza la mañana. El sitio suele estar más tranquilo justo al abrir, antes de que lleguen esas multitudes, así que ve lo más temprano que puedas en lugar de a media mañana. La afluencia es peor los fines de semana entre las 11:00 y las 16:00, cuando llegan en oleadas autobuses turísticos y grupos familiares y el Camino de los Leones se llena por completo.
+Las puertas se abren todos los días a las 9:00. Se cierran a las 16:00 de noviembre a enero, a las 16:30 de febrero a mediados de mayo y a las 17:00 de mediados de mayo a octubre. Este es uno de los lugares más visitados de Turquía, y se nota. La afluencia aumenta de forma constante conforme se acerca el mediodía. El sitio suele estar más tranquilo justo al abrir, antes de que lleguen esas multitudes, así que ve lo más temprano que puedas en lugar de a media mañana. La afluencia es peor los fines de semana entre las 11:00 y las 16:00, cuando llegan en oleadas autobuses turísticos y grupos familiares y el Camino de los Leones se llena por completo.
 
 Las mañanas de primavera y otoño también son las más agradables en cuanto al clima: el sol del verano de Ankara sobre esa plaza abierta se vuelve implacable al mediodía, y las tardes de invierno pueden ser muy ventosas allí en la colina.
 

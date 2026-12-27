@@ -1,6 +1,6 @@
 ---
 title: 'Ancient City of Telmessos: Fethiye Travel Guide (4.5★)'
-description: The rock tombs of Telmessos sit right above modern Fethiye, cut into the cliff face above Kesikkapı — open daily 9am–7:30pm and easy to see in 30–45 minutes. 4.5★ (1,006 reviews). What visitors say, hours, and tips.
+description: The rock tombs of Telmessos sit right above modern Fethiye, cut into the cliff face above Kesikkapı. They are open daily and easy to see in 30–45 minutes. 4.5★ (1,006 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Fethiye
 category: attraction
@@ -16,23 +16,14 @@ gallery: []
 place:
   id: ChIJ-U1aQV5BwBQRE2FybBeA4pg
   name: Ancient City of Telmessos
-  address: 'Kesikkapı, 123. Sk. No:12, 48300 Fethiye/Muğla, Türkiye'
+  address: Kesikkapı, 123. Sk. No:12, 48300 Fethiye/Muğla, Türkiye
   rating: 4.5
   userRatingsTotal: 1006
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11016508476593692947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11016508476593692947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.6182136
   lng: 29.1177526
   phone: +90 252 614 11 50
-  openingHours:
-    - 'Monday: 9:00 AM – 7:30 PM'
-    - 'Tuesday: 9:00 AM – 7:30 PM'
-    - 'Wednesday: 9:00 AM – 7:30 PM'
-    - 'Thursday: 9:00 AM – 7:30 PM'
-    - 'Friday: 9:00 AM – 7:30 PM'
-    - 'Saturday: 9:00 AM – 7:30 PM'
-    - 'Sunday: 9:00 AM – 7:30 PM'
   busyness:
     updated: 2026-08-11T00:00:00.000Z
     weekdayQuiet:
@@ -43,8 +34,6 @@ place:
       - 13
     weekdayBusy:
       - 16
-      - 17
-      - 18
     weekendQuiet:
       - 9
       - 11
@@ -54,41 +43,26 @@ place:
       - 14
       - 15
       - 16
-      - 18
     venueId: ven_677034416542627946324552514277423556516131552d4a496843
+  hoursOmitted: 'closing time changes with the season: 7:30 PM April to October, 5:30 PM November to March'
 tags:
   - fethiye
   - top attraction
-quickAnswer: >-
-  The rock tombs of Telmessos sit right above modern Fethiye, cut into the cliff
-  face above Kesikkapı — open daily 9am–7:30pm and easy to see in 30–45 minutes.
-  Go on a weekday morning between 9am and 2pm (or before 1pm on weekends) to
-  have the stone staircases mostly to yourself before tour groups and the
-  afternoon heat arrive.
+quickAnswer: The rock tombs of Telmessos sit right above modern Fethiye, cut into the cliff face above Kesikkapı. They are open daily and easy to see in 30–45 minutes. The site opens at 8:30am and closes at 7:30pm from April to October and at 5:30pm from November to March. Go on a weekday before 2pm (or before 1pm on weekends) to have the stone staircases mostly to yourself before tour groups and the afternoon heat arrive.
 faq:
   - q: How long should I spend at Telmessos?
-    a: >-
-      Most visitors need 30–45 minutes to see the main tombs and walk the side
-      paths, longer if you linger for photos or the harbor views.
+    a: Most visitors need 30–45 minutes to see the main tombs and walk the side paths, longer if you linger for photos or the harbor views.
   - q: What's the quietest time to visit?
-    a: >-
-      Weekdays from 9am to 2pm are calmest; on weekends, go before 1pm. Avoid
-      weekend afternoons (1pm–7pm), when it's busiest.
+    a: Weekdays before 2pm are calmest; on weekends, go before 1pm. Avoid weekend afternoons, when it's busiest.
   - q: Is there an entrance fee?
-    a: >-
-      Small Lycian rock-tomb sites in Turkey typically charge a modest entrance
-      fee. Carry some cash as backup even if card payment is available.
+    a: Small Lycian rock-tomb sites in Turkey typically charge a modest entrance fee. Carry some cash as backup even if card payment is available.
   - q: How do I get there from Fethiye harbor?
-    a: >-
-      It's a 5–10 minute walk uphill from the harbor and old bazaar, through the
-      Kesikkapı neighborhood on 123. Sokak — no taxi needed.
+    a: It's a 5–10 minute walk uphill from the harbor and old bazaar, through the Kesikkapı neighborhood on 123. Sokak — no taxi needed.
   - q: What else is nearby?
-    a: >-
-      The Fethiye Amphitheatre and the old town bazaar are both a short walk
-      downhill, making it easy to combine into one outing.
+    a: The Fethiye Amphitheatre and the old town bazaar are both a short walk downhill, making it easy to combine into one outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -116,9 +90,9 @@ Bring water; there's little shade once you're up on the open rock terrace, and t
 
 ## When to go
 
-The site opens at 9am and stays open until 7:30pm every day of the week, so you have a wide window to work with. Crowd patterns here are genuinely useful to know before you climb.
+The site opens at 8:30am every day of the week. It closes at 7:30pm from April to October and at 5:30pm from November to March. Crowd patterns here are genuinely useful to know before you climb.
 
-On weekdays, it's quietest from 9am to 2pm. On weekends, aim for 9am to 1pm; after that, especially from 1pm to 7pm, tour groups and day-trippers thicken up the paths considerably.
+On weekdays, it's quietest before 2pm. On weekends, aim to be done by 1pm; after that, tour groups and day-trippers thicken up the paths considerably.
 
 Late afternoon works too if you don't mind sharing the staircase, and the softer light flatters the carved facades for photos.
 
@@ -126,10 +100,10 @@ Late afternoon works too if you don't mind sharing the staircase, and the softer
 
 Telmessos isn't a fenced-off, ticketed ruin with a formal entrance process. It's woven into the hillside above the town, and locals treat it as a quiet backdrop rather than a checklist stop. That's part of what makes an early visit feel unhurried rather than staged.
 
-- **Timing**: go right at 9am on a weekday if you can. You'll likely have the Amyntas Tomb to yourself for photos
+- **Timing**: go right at opening on a weekday if you can. You'll likely have the Amyntas Tomb to yourself for photos
 - **Combine it**: pair the visit with the Fethiye Amphitheatre and the harbor bazaar, both a short walk away, so the climb feels like part of a longer stroll rather than a single stop
 - **Etiquette**: these are ancient burial sites cut into a residential hillside. Keep voices down near the tombs closest to houses, and don't climb onto the carved facades themselves
-- **Payment**: small entrance fees at Lycian sites in Turkey are typically cash-friendly, though card readers are increasingly common, carry some Turkish lira as backup
+- **Payment**: small entrance fees at Lycian sites in Turkey are typically payable in cash, though card readers are increasingly common. Carry some Turkish lira as backup
 - **Mistake to avoid**: don't treat it as a five-minute photo stop and rush back down. The real reward is wandering the side paths between tombs, where you'll find smaller, unlabeled rock-cuts that most visitors walk straight past
 
 Since Telmessos still flies under the radar compared to Fethiye's bigger sites, an unhurried morning visit here feels more like discovery than sightseeing.

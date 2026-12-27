@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: istanbul-istanbul-archaeological-museums
-srcHash: '4faca3b5df60'
+srcHash: '1c4f77f4acb3'
 title: 'Museos Arqueológicos de Estambul: Guía de Viaje (4.6★)'
-description: 'Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 18:30. 4.6★ (22.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días de 9:00 a 18:30. Los fines de semana se llenan entre las 12:00 y las 18:00, así que conviene ir un día de semana por la mañana. La taquilla cierra a las 17:30. Reserva entre dos y tres horas para recorrer los tres edificios y las salas de sarcófagos, en especial el Sarcófago de Alejandro.
+description: 'Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días a las 9:00. 4.6★ (22.131 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Los Museos Arqueológicos de Estambul se encuentran en Cankurtaran, dentro de los jardines exteriores del Palacio de Topkapı, en Fatih, y abren todos los días a las 9:00. Los fines de semana se llenan entre las 12:00 y las 18:00, así que conviene ir un día de semana por la mañana. Los museos cierran a las 18:30 en invierno y a las 22:00 de mayo a septiembre, y la taquilla cierra una hora antes. Reserva entre dos y tres horas para recorrer los tres edificios y las salas de sarcófagos, en especial el Sarcófago de Alejandro.
 faq:
   - q: ¿Cómo se llega a los Museos Arqueológicos de Estambul?
     a: Se encuentran en Cankurtaran, Fatih, justo dentro de los jardines exteriores bajo el Palacio de Topkapı. La parada de tranvía más cercana es Gülhane, en la línea T1, a unos 5-10 minutos caminando por el Parque Gülhane.
@@ -36,7 +36,7 @@ Dedícale tiempo de verdad a esta sala. Las habitaciones contiguas guardan sarc�
 
 - Sarcófago de Alejandro y hallazgos de la necrópolis de Sidón
 - Salas de estatuaria de Éfeso y Afrodisias
-- Exposición "Estambul a través de los tiempos" en la planta baja
+- Estatua de un león procedente del Mausoleo de Halicarnaso
 - Pabellón de las Baldosas (Çinili Köşk), el edificio de cerámica otomana
 - Museo del Oriente Antiguo, con relieves babilónicos de ladrillo esmaltado
 
@@ -48,7 +48,7 @@ El Museo del Oriente Antiguo, más pequeño y a menudo más tranquilo, conserva 
 
 ## Cómo organizar el tiempo de visita
 
-Calcula entre dos y tres horas si quieres recorrer bien los tres edificios, o menos si solo buscas ver el Sarcófago de Alejandro. El complejo se conecta con facilidad con un recorrido de medio día que incluya el Palacio de Topkapı y el Parque Gülhane.
+Calcula entre dos y tres horas si quieres recorrer bien los tres edificios, o menos si solo buscas ver el Sarcófago de Alejandro. Algunas salas están cerradas mientras se reorganizan las exposiciones, entre ellas la de los sarcófagos con columnas y las del anexo dedicadas a Estambul a través de los siglos, Chipre, Siria y Palestina. El complejo se conecta con facilidad con un recorrido de medio día que incluya el Palacio de Topkapı y el Parque Gülhane.
 
 Según la previsión de visitantes, los fines de semana entre las 12:00 y las 18:00 son el momento de mayor afluencia, así que una visita en día de semana o a primera hora de la mañana ofrece notablemente más espacio y tranquilidad frente a los grandes sarcófagos.
 
@@ -60,4 +60,4 @@ Aquí no hay código de vestimenta, a diferencia de las mezquitas cercanas, así
 
 Cruza igualmente. Está incluido en la misma entrada y es uno de los puntos más destacados, no un simple añadido.
 
-Todos los días de la semana, la taquilla cierra a las 17:30 y el museo a las 18:30. Como la visita lleva entre dos y tres horas, llega a media tarde a más tardar. Si quieres tener la sala de los sarcófagos casi para ti solo, lo mejor es ir un día de semana por la mañana.
+Los museos abren a las 9:00 todos los días de la semana. En invierno, la taquilla cierra a las 17:30 y los museos a las 18:30, así que, como la visita lleva entre dos y tres horas, llega a media tarde a más tardar. De mayo a septiembre permanecen abiertos hasta las 22:00 y las entradas se venden hasta las 21:00. Si quieres tener la sala de los sarcófagos casi para ti solo, lo mejor es ir un día de semana por la mañana.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cappadocia-zelve-open-air-museum
-srcHash: '09ed3f0f9ad7'
+srcHash: 'b4d8d547116e'
 title: 'Museo al Aire Libre de Zelve: Guía de Viaje de Capadocia (4.7★)'
 description: 'Cerca de Avanos, en Capadocia, el Museo al Aire Libre de Zelve es un extenso pueblo trogloditas abandonado que se extiende por tres valles, habitado por comunidades cristianas y musulmanas hasta 1924. 4.7★ (10.472 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Cerca de Avanos, en Capadocia, el Museo al Aire Libre de Zelve es un extenso pueblo trogloditas abandonado que se extiende por tres valles, habitado por comunidades cristianas y musulmanas hasta 1924. Abre todos los días de 8:00 a 20:00; los fines de semana se llena entre las 10:00 y las 17:00, así que conviene ir a primera hora de la mañana o después de las 17:00 para tener algo de espacio. Calcule entre 1,5 y 2 horas y lleve calzado resistente: esto es una caminata entre rocas, no un simple paseo.'
+quickAnswer: 'Cerca de Avanos, en Capadocia, el Museo al Aire Libre de Zelve es un extenso pueblo trogloditas abandonado que se extiende por tres valles, habitado por comunidades cristianas y musulmanas hasta 1924. Abre todos los días a las 8:00 y cierra a las 19:00 de abril a septiembre y a las 17:00 de octubre a marzo. Los fines de semana se llena entre las 10:00 y las 17:00, así que conviene ir a primera hora de la mañana o, en verano, después de las 17:00 para tener algo de espacio. Calcule entre 1,5 y 2 horas y lleve calzado resistente: esto es una caminata entre rocas, no un simple paseo.'
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle al Museo al Aire Libre de Zelve?
     a: Calcule entre 1,5 y 2 horas. Es un sitio grande e irregular que se extiende por tres valles, y recorrerlo en menos de una hora significa perderse el túnel, la mezquita y las capillas laterales.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: A primera hora de la mañana, justo al abrir a las 8:00, o después de las 17:00, cualquier día de la semana. Los fines de semana registran la mayor afluencia entre las 10:00 y las 17:00.
+    a: A primera hora de la mañana, justo al abrir a las 8:00, cualquier día de la semana. De abril a septiembre, cuando permanece abierto hasta las 19:00, ir después de las 17:00 es igual de recomendable. Los fines de semana registran la mayor afluencia entre las 10:00 y las 17:00.
   - q: ¿Cómo se llega a Zelve desde Göreme o Avanos?
     a: Está a unos 10 km de Göreme y a 5 km de Avanos. La mayoría de los visitantes llega en coche de alquiler, en taxi o como parada dentro de un 'Red Tour' de Capadocia que incluye también Pasabağ y Avanos.
   - q: ¿Está incluido Zelve en el Museum Pass Cappadocia?
@@ -48,15 +48,15 @@ Si piensa adentrarse en las cámaras más oscuras, lleve una linterna o use la d
 
 ## Cuándo ir
 
-El museo abre todos los días de 8:00 a 20:00, así que hay un margen amplio para organizar la visita. Los datos de afluencia muestran que los fines de semana la mayor concentración de gente se produce entre las 10:00 y las 17:00, cuando llegan los autobuses turísticos.
+El museo abre todos los días de la semana a las 8:00. Cierra a las 19:00 de abril a septiembre y a las 17:00 de octubre a marzo, y la taquilla cierra 45 minutos antes. Los fines de semana, la mayor afluencia se produce entre las 10:00 y las 17:00, cuando se concentra la llegada de autobuses turísticos.
 
-Tanto entre semana como los fines de semana, las mañanas y las últimas horas de la tarde son más tranquilas, así que conviene apuntar a la apertura o a las dos horas previas al cierre. La primavera y el otoño ofrecen las temperaturas más agradables para moverse entre las rocas; en verano, el sol del mediodía en los valles abiertos se vuelve rápidamente implacable.
+Las mañanas son más tranquilas tanto entre semana como los fines de semana, y en verano también lo son las últimas horas de la tarde, así que conviene ir justo a la apertura o en las dos horas previas al cierre. La primavera y el otoño ofrecen las temperaturas más agradables para moverse entre las rocas; en verano, el sol del mediodía en los valles abiertos se vuelve rápidamente implacable.
 
 ## Cómo visitarlo como un local
 
 Zelve forma parte firme del circuito de autobuses turísticos, así que no se trata de un rincón desconocido de Capadocia: la clave está en el momento en que se visita, no en su discreción.
 
-- **Llegue a las 8:00 o después de las 17:00.** Podrá recorrer largos tramos del sendero sin cruzarse con nadie, a pesar de que el sitio recibe mucha afluencia los fines de semana al mediodía.
+- **Llegue a las 8:00 o, en verano, después de las 17:00.** Podrá recorrer largos tramos del sendero sin cruzarse con nadie, a pesar de que el sitio recibe mucha afluencia los fines de semana al mediodía.
 - **Pague en la puerta.** Las taquillas aceptan efectivo y tarjeta; si tiene el Museum Pass Cappadocia, normalmente cubre la entrada aquí, pero conviene confirmar su vigencia antes de ir.
 - **Use calzado adecuado.** Se trata de un terreno rocoso, irregular y polvoriento, no de un suelo de museo pavimentado: mejor zapatillas deportivas o de senderismo que sandalias.
 - **Evite el cuello de botella de los tours guiados.** Los visitantes independientes pueden demorarse en los valles laterales, más tranquilos, mientras los grupos de autobús se mantienen en el camino principal: aléjese un poco de la multitud, hacia la izquierda o la derecha, para tener más espacio.

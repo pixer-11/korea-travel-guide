@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: pamukkale-hierapolis-archaeological-museum
-srcHash: '51adf6555535'
+srcHash: '1643078d1832'
 title: 'Museo Arqueológico de Hierápolis: Guía de viaje de Pamukkale'
 description: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), justo al norte de las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta.
-quickAnswer: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), justo al norte de las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta. Alberga sarcófagos, estatuas y hallazgos menores de Hierápolis y de la cercana Laodicea, y como la mayoría de los visitantes pasa de largo hacia las terrazas, se mantiene notablemente más tranquilo que el yacimiento exterior. Ve a primera hora o a media tarde, combínalo con el teatro y la necrópolis de Hierápolis, y ten en cuenta que el museo suele requerir una pequeña entrada aparte del ticket del yacimiento de Pamukkale/Hierápolis.
+quickAnswer: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), justo al norte de las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta. Alberga sarcófagos, estatuas y hallazgos menores de Hierápolis y de la cercana Laodicea, y como la mayoría de los visitantes pasa de largo hacia las terrazas, se mantiene notablemente más tranquilo que el yacimiento exterior. Ve a primera hora o a media tarde, combínalo con el teatro y la necrópolis de Hierápolis y conserva tu entrada del yacimiento, ya que el museo no cobra entrada aparte. Abre todos los días a las 8:00 y cierra a las 20:00 de mayo a septiembre y a las 17:30 en invierno.
 faq:
   - q: ¿Está incluido el museo en la entrada de Hierápolis-Pamukkale?
-    a: 'No de forma automática: el ticket general del yacimiento cubre las terrazas y las ruinas, pero el museo suele tener su propia entrada, con un coste adicional pequeño. Confirma el precio actual en la taquilla, ya que las condiciones de venta de entradas pueden cambiar.'
+    a: Sí. El museo se encuentra dentro del recinto de pago del yacimiento de Hierápolis-Pamukkale y no cobra entrada aparte.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Unos 45 minutos para una visita rápida, hasta 90 minutos si quieres leer las inscripciones y observar con detalle los sarcófagos y las esculturas.
   - q: ¿Dónde se encuentra exactamente el museo dentro del yacimiento?
@@ -40,11 +40,11 @@ La mayoría de los visitantes hace primero las terrazas, sube caminando por las 
 
 Pamukkale se llena de calor y de gente desde media mañana hasta media tarde, especialmente en verano, cuando los autobuses turísticos procedentes de Denizli y de las localidades costeras convergen en el yacimiento. El museo, al estar cubierto y algo apartado del flujo principal de turistas hacia las terrazas, es uno de los rincones más tranquilos de todo el complejo: los viajeros lo valoran de forma consistentemente alta (4,6 estrellas sobre más de 1.200 reseñas), en parte porque nunca se siente tan abarrotado como las piscinas del exterior.
 
-Las horas más tranquilas suelen ser a primera hora de la mañana, justo después de la apertura del yacimiento, o durante las últimas horas antes del cierre, momentos en los que además la luz que entra por las antiguas ventanas del baño es mejor para hacer fotos.
+El museo abre todos los días a las 8:00. De mayo a septiembre cierra a las 20:00 y en invierno a las 17:30, con el último acceso a las 17:00. Los momentos más tranquilos suelen ser a primera hora de la mañana o durante las dos últimas horas antes del cierre, cuando además la luz que entra por las antiguas ventanas del baño es mejor para hacer fotos.
 
 ## Cómo visitarlo como un local
 
-Piensa en la entrada como algo en dos niveles: el ticket general del yacimiento de Hierápolis-Pamukkale te da acceso a las ruinas y a las terrazas, pero el museo tradicionalmente ha requerido su propia entrada adicional, de coste reducido, en la puerta; comprueba el precio actual al llegar en lugar de dar por hecho que está incluido. Se paga en efectivo o con tarjeta en el mostrador; en los museos turcos no se da propina.
+Aquí una sola entrada lo cubre todo. La compras en las puertas del yacimiento de Hierápolis-Pamukkale y el museo no cobra entrada aparte. En los museos turcos no se da propina.
 
 No hay sistema de reservas ni cola real de la que hablar, ya que las multitudes se concentran todas fuera, en las terrazas: esta es una de las partes del yacimiento a la que se puede entrar sin ninguna planificación previa. La etiqueta es sencilla: nada de fotos con flash cerca de las piezas de mármol más frágiles, y hablar en voz baja en la sala de los sarcófagos, que funciona tanto como remanso de tranquilidad para el personal del museo como para los visitantes.
 

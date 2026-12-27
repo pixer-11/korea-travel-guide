@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kas-patara-ancient-city
-srcHash: '05cb10d454f5'
+srcHash: 'cc18e711953d'
 title: 'Ciudad Antigua de Patara: guía de viaje de Kaş (4,6★)'
 description: 'Entre Kalkan y Kaş, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. 4,6★ (7.873 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Entre Kalkan y Kaş, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. Resérvale medio día: dos o tres horas para las ruinas y luego tiempo para nadar. Lo mejor es llegar a primera hora de la mañana, ya que el sitio abre a las 8:00 y se mantiene más tranquilo durante la mañana que en la franja de mayor afluencia de los fines de semana, entre las 12:00 y las 18:00.'
+quickAnswer: 'Entre Kalkan y Kaş, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. Resérvale medio día: dos o tres horas para las ruinas y luego tiempo para nadar. Lo mejor es llegar a primera hora de la mañana, ya que el sitio abre a las 8:00 y se mantiene más tranquilo durante la mañana que en la franja de mayor afluencia de los fines de semana, entre las 12:00 y las 18:00. En invierno cierra a las 17:00.'
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle a Patara?
     a: Calcula entre dos y tres horas solo para las ruinas. Si además vas a la playa, resérvate medio día en total.
@@ -52,7 +52,7 @@ Quienes viajen en coche encontrarán un aparcamiento cerca de la taquilla, aunqu
 
 ## Cuándo ir
 
-Conviene ir temprano. Los horarios de apertura varían según la temporada, pero las horas más tranquilas suelen darse a primera hora de la mañana, tanto entre semana como los fines de semana, mientras que la mayor afluencia se concentra entre las 12:00 y las 18:00 los fines de semana.
+Conviene ir temprano. Las ruinas abren todos los días a las 8:00. En invierno cierran a las 17:00 y la taquilla cierra a las 16:30. En verano permanecen abiertas hasta última hora de la tarde. El momento más tranquilo es a primera hora de la mañana, tanto entre semana como los fines de semana, y los fines de semana la afluencia se dispara entre las 12:00 y las 18:00.
 
 Llegar justo a la apertura permite ver las ruinas con la suave luz de la mañana, antes de que aprieta el calor y antes de que lleguen los grupos turísticos desde la costa. La primavera y el otoño resultan notablemente más agradables que el pleno verano, cuando el paseo sin sombra entre los distintos puntos se vuelve agotador ya a media mañana.
 
@@ -65,4 +65,4 @@ Patara recibe un gran número de visitantes, así que el objetivo no es buscar u
 - **Usa calzado cerrado**, no sandalias, ya que los senderos son de piedra irregular y tierra reseca por el sol, no un camino pavimentado.
 - **Combina la visita con la playa**: lleva el bañador y la toalla bajo la ropa para no tener que cargar equipo adicional durante el recorrido por las ruinas.
 - El error más común es tratar esta visita como una simple parada para hacer fotos. Patara recompensa el paseo pausado: hay que reservar al menos dos horas solo para las ruinas, y más si se añade la playa.
-- Antes de ir, conviene confirmar los horarios de apertura y los precios de las entradas vigentes, ya que pueden variar según la temporada.
+- Antes de ir, consulta la hora de cierre y el precio de la entrada vigentes, ya que ambos cambian según la temporada.

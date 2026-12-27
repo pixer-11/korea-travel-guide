@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: alanya-alanya-archaeological-museum
-srcHash: '391902bd90ab'
+srcHash: 'a5a3eef9f3f6'
 title: 'Museo Arqueológico de Alanya: guía de viaje (4,6★)'
 description: 'Cerca del puerto, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. 4,6★ (2.269 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Cerca del puerto, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. Abre todos los días de 8:30 a 22:00, así que las tardes, cuando ya se ha dispersado el gentío de la playa, son un buen momento para ir. Calcule entre 45 y 60 minutos, y combínelo con un paseo hasta el puerto cercano o una subida al Castillo de Alanya.
+quickAnswer: Cerca del puerto, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. Abre todos los días a las 8:30. De junio a septiembre permanece abierto hasta las 21:30, así que el atardecer, cuando ya se ha dispersado el gentío de la playa, es un buen momento para ir. De octubre a abril cierra a las 17:30. Calcule entre 45 y 60 minutos, y combínelo con un paseo hasta el puerto cercano o una subida al Castillo de Alanya.
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al Museo Arqueológico de Alanya?
     a: La mayoría de los visitantes necesita entre 45 y 60 minutos para ver bien la colección; se trata de un museo compacto, no extenso.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 8:30 a 22:00, sin día de cierre semanal indicado, un horario inusualmente amplio para un museo que permite bastante flexibilidad para visitas por la tarde.
+    a: Abre todos los días de la semana a las 8:30. Cierra a las 21:30 de junio a septiembre y a las 17:30 de octubre a abril.
   - q: ¿Cómo se llega sin coche?
     a: Está a 10 o 15 minutos a pie desde la zona del puerto y de la playa de Damlataş; desde hoteles más alejados, conviene tomar un minibús dolmuş local o un taxi por la carretera costera.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Por la tarde o al anochecer, una vez que la mayoría de las visitas guiadas ya han pasado por allí antes, como parte de itinerarios que combinan el castillo y el puerto.
+    a: A última hora de la tarde o, en verano, al anochecer, una vez que la mayoría de los grupos de visitas guiadas ya han pasado por el museo como parte de sus itinerarios por el castillo y el puerto.
   - q: ¿Qué hay cerca para completar una media jornada?
     a: La Torre Roja (Kızıl Kule), el puerto antiguo, las murallas inferiores del Castillo de Alanya y la Cueva de Damlataş están todos a poca distancia a pie.
 ---
@@ -40,15 +40,15 @@ Desde hoteles más alejados, en la playa de Cleopatra o en la franja costera ori
 
 ## Cuándo ir
 
-El horario es de 8:30 a 22:00 todos los días de la semana, algo inusualmente amplio para un museo y que ofrece bastante flexibilidad. Al mediodía, en julio y agosto, el museo funciona bien como un respiro con aire acondicionado frente al calor de la playa.
+El museo abre todos los días de la semana a las 8:30. De junio a septiembre permanece abierto hasta las 21:30, una hora de cierre inusualmente tardía para un museo. De octubre a abril cierra a las 17:30. Al mediodía, en julio y agosto, el museo funciona bien como un respiro con aire acondicionado frente al calor de la playa.
 
-Las tardes después de las 18:00 suelen ser más tranquilas, ya que la mayoría de los grupos organizados incluyen el museo en itinerarios matutinos junto con el castillo y el puerto. Si lo que se busca es una sala más silenciosa para leer los carteles con calma, conviene ir más avanzado el día.
+Las tardes de verano después de las 18:00 suelen ser más tranquilas, ya que la mayoría de los grupos organizados incluyen el museo en itinerarios matutinos junto con el castillo y el puerto. Si lo que se busca es una sala más silenciosa para leer los carteles con calma, conviene ir más avanzado el día.
 
 ## Cómo visitarlo como un local
 
 Este es un punto muy conocido en el circuito turístico de Alanya, no un hallazgo secreto, así que elegir bien el momento marca una gran diferencia en la calidad de la visita.
 
-- **Vaya por la tarde o al anochecer.** Como el horario se extiende hasta las 22:00, se puede evitar la ola de autobuses turísticos de media mañana que llega justo después de que abre el castillo.
+- **Vaya a última hora de la tarde o, en verano, al anochecer.** Así evitará la oleada de autobuses turísticos que llega a media mañana, justo después de que abra el castillo.
 - **Pague con tarjeta o en efectivo.** Ambas opciones son habituales en las taquillas de los museos turcos, pero llevar algo de dinero en efectivo ayuda ante cualquier fallo del datáfono.
 - **Evite el tumulto de las visitas guiadas.** Quienes visitan por su cuenta avanzan a su propio ritmo por las salas pequeñas, mientras que los grupos numerosos pueden congestionar las vitrinas de joyería.
 - **Combínelo con el puerto.** Los locales lo consideran una parada dentro de un recorrido a pie que incluye la Torre Roja y el puerto antiguo, no un destino aislado; planifique su visita del mismo modo y aprovechará mejor el tiempo.

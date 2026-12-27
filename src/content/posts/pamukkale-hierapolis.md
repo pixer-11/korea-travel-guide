@@ -23,34 +23,19 @@ gallery:
 place:
   id: ChIJiTEUeDASxxQRMllVQmKXAZQ
   name: Hierapolis
-  address: 'Pamukkale, 20280 Pamukkale/Denizli, Türkiye'
+  address: Pamukkale, 20280 Pamukkale/Denizli, Türkiye
   rating: 4.8
   userRatingsTotal: 17935
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10664971840865524018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10664971840865524018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.9248791
   lng: 29.1232436
   phone: +90 258 241 08 66
-  openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursOmitted: 'hours change with the season: 6:30 AM to 9 PM May to September, 8 AM to 6 PM October to April'
 tags:
   - pamukkale
   - hidden gem
-quickAnswer: >-
-  Hierapolis sits directly above the white travertine terraces of Pamukkale, in
-  Denizli province in southwestern Turkey, and is included in the same ticketed
-  archaeological site — one entry covers both. Go right at opening (the gates
-  typically open around 8am) or in the last two hours before sunset to avoid the
-  tour-bus crush that fills the terraces and the Antique Pool by midday. Budget
-  three to four hours: an hour for the terraces, an hour for the theatre and
-  Plutonium, and the rest for the necropolis and museum.
+quickAnswer: 'Hierapolis sits directly above the white travertine terraces of Pamukkale, in Denizli province in southwestern Turkey, and is included in the same ticketed archaeological site — one entry covers both. Go right at opening (6:30am from May to September, 8am from October to April) or in the last two hours before sunset to avoid the tour-bus crush that fills the terraces and the Antique Pool by midday. Budget three to four hours: an hour for the terraces, an hour for the theatre and Plutonium, and the rest for the necropolis and museum.'
 faq:
   - q: How do I get to Hierapolis and Pamukkale without a tour?
     a: Fly or bus to Denizli, then take a dolmuş minibus (runs roughly every 30 minutes) 20km north to Pamukkale village, where the site's north and south gates are both walkable from the village center.
@@ -59,12 +44,12 @@ faq:
   - q: How long should I spend there?
     a: 'Plan three to four hours minimum: about an hour on the terraces, an hour at the theatre and Plutonium, and the remainder for the necropolis and museum.'
   - q: When is it least crowded?
-    a: Right at opening (around 8am) or in the final two hours before closing are calmest; midday, especially in summer, brings both peak heat and peak tour-bus traffic.
+    a: The quietest times are right at opening and in the final two hours before closing. The site is open every day from 6:30am to 9pm from May to September and from 8am to 6pm from October to April, when the ticket office shuts at 5pm. Midday, especially in summer, brings both peak heat and peak tour-bus traffic.
   - q: Do I need to take my shoes off?
     a: Yes, walking on the white travertine terraces barefoot is required to protect the mineral surface, so bring a bag to carry your shoes and a swimsuit if you plan to wade in the pools.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-25'
+updatedDate: '2026-12-27'
 ---
 ## Why Hierapolis, not just Pamukkale
 
@@ -80,18 +65,18 @@ There are two main entrances (the north (Hierapolis) gate near the theatre and m
 
 ## What to see once you're inside
 
-Start at the **Antique Pool** (Cleopatra's Pool), where fluted marble columns, toppled by an ancient earthquake, lie submerged in warm, bubbling mineral water; swimming here costs an extra fee beyond the general admission. Walk up to the **Theatre**, remarkably intact, with a carved stage building showing reliefs of Apollo and Artemis. Don't skip the **Plutonium (Ploutonion)**, a small cave opening once considered a gateway to the underworld: ancient sources describe priests entering and surviving toxic gas that killed animals almost instantly, carbon dioxide still vents from the ground here, so it's fenced and viewed from a short distance.
+Start at the **Antique Pool** (Cleopatra's Pool), where fluted marble columns, toppled by an ancient earthquake, lie submerged in warm, bubbling mineral water; swimming here costs an extra fee beyond the general admission. Walk up to the **Theatre**, remarkably intact, with a carved stage building showing reliefs of Apollo and Artemis. Don't skip the **Plutonium (Ploutonion)**, a small cave opening once considered a gateway to the underworld. Ancient sources describe priests entering and surviving toxic gas that killed animals almost instantly. Carbon dioxide still vents from the ground here, so it's fenced and viewed from a short distance.
 
-The **Necropolis**, stretching along the northern approach, is one of the most extensive ancient cemeteries anywhere, with tumulus mounds, sarcophagi, and house-shaped tombs lining a stretch of road you can walk for a good 20–30 minutes. Finish at the **Hierapolis Archaeology Museum**, housed in the old Roman baths, which holds sarcophagi reliefs, statuary, and finds from the site, a shaded, air-conditioned break after hours on white limestone.
+The **Necropolis**, stretching along the northern approach, is one of the most extensive ancient cemeteries anywhere, with tumulus mounds, sarcophagi, and house-shaped tombs lining a stretch of road you can walk for a good 20–30 minutes. Finish at the **Hierapolis Archaeology Museum**, housed in the old Roman baths. It holds sarcophagus reliefs, statuary and finds from the site, and it makes a shaded, air-conditioned break after hours on white limestone.
 
 ## When to go
 
-Because this is an open, largely shadeless plateau, midday sun between roughly 11am and 3pm is genuinely hard on the terraces, both for the crowds and the heat radiating off the white travertine. Spring (April–May) and early autumn (September–October) give warm days without peak summer heat. If you're set on summer, structure your visit around opening time or the final hours before closing, when light is softer and tour groups have mostly moved through.
+Because this is an open, largely shadeless plateau, midday sun between roughly 11am and 3pm is genuinely hard on the terraces, both for the crowds and the heat radiating off the white travertine. Spring (April–May) and early autumn (September–October) give warm days without peak summer heat. If you're set on summer, structure your visit around opening time or the final hours before closing, when light is softer and tour groups have mostly moved through. From May to September the gates open at 6:30am and close at 9pm.
 
-Winter is uncrowded and the terraces with a light dusting of snow are a genuinely different sight, though the water may be cooler.
+From October to April the site is open from 8am to 6pm, and the ticket office closes at 5pm. Winter is uncrowded and the terraces with a light dusting of snow are a genuinely different sight, though the water may be cooler.
 
 ## How to visit like a local
 
-Wear a swimsuit under your clothes and carry a bag to hold shoes, you must go barefoot on the travertine terraces to protect the mineral crust, and the walk can take 15–20 minutes over wet, occasionally slippery limestone. Because this is a very-visited site rather than an under-the-radar one, the real local knowledge is about timing, not secrecy: locals and guides alike aim for the first hour after opening or the last two hours of daylight to dodge the main coach-tour surge.
+Wear a swimsuit under your clothes and carry a bag to hold your shoes. You must go barefoot on the travertine terraces to protect the mineral crust, and the walk can take 15–20 minutes over wet, occasionally slippery limestone. This site is never a secret, so the real local knowledge is about timing. Locals and guides alike aim for the first hour after opening or the last two hours of daylight to dodge the main coach-tour surge.
 
 Bring cash in Turkish lira for small extras like the Antique Pool swim and museum entry, though card payment is increasingly accepted at ticket counters. Pack water and sun protection. There's little shade between the terraces and the theatre. The most common visitor mistake is treating Pamukkale as a 45-minute photo stop and skipping Hierapolis proper; give the ruins real time, since the theatre, necropolis, and Plutonium are as significant as the terraces themselves.

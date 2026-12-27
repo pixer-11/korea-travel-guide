@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fethiye-gemiler-island
-srcHash: '3c99e046a0c1'
+srcHash: 'a06fa74b4cd4'
 title: 'Isla de Gemiler: Guía de viaje de Fethiye (4,8★)'
 description: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". 4,8★ (766 opiniones). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". Ve en un barco de excursión diaria o en un chárter privado, lleva calzado adecuado para la subida hasta las ruinas, y procura llegar por la mañana antes de que se acumule la multitud de las excursiones en barco de la tarde.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay algún lugar para comprar comida o agua en la isla?
     a: No, está deshabitada y no hay tiendas, así que lleva tu propia agua y snacks.
   - q: ¿Cuál es el costo de entrada?
-    a: No hay una taquilla formal; el costo es esencialmente el precio de tu excursión en barco o chárter, que varía según el operador y la temporada.
+    a: Las ruinas forman parte de un sitio arqueológico estatal y la entrada cuesta poco. El gasto más importante es el de la excursión en barco o el chárter, cuyo precio varía según el operador y la temporada.
 ---
 
 ## Por qué la isla de Gemiler vale la travesía en barco
@@ -45,7 +45,7 @@ La mayoría de los visitantes llegan a la isla de Gemiler en una excursión en b
 
 También operan chárteres privados y pequeños taxis acuáticos desde la playa de Ölüdeniz en temporada. No hay puente ni horario de ferry: dependes por completo del barco que esté operando ese día, así que pregúntale al capitán cuánto tiempo tendrás realmente en tierra.
 
-La isla en sí está oficialmente abierta todos los días de 9:00 a 20:00 (los domingos hasta las 21:00), aunque tu margen real dependerá enteramente del horario de tu barco.
+Según el horario oficial, el sitio arqueológico abre todos los días a las 8:30 y cierra a las 19:30 de abril a octubre y a las 17:30 en invierno, aunque tu margen real dependerá enteramente del horario de tu barco.
 
 ## Cuándo ir
 
@@ -65,8 +65,8 @@ Si puedes, evita las grandes excursiones en barco de nombre conocido y reserva d
 - Combínalo con una parada para nadar en la bahía, ya que la mayoría de los barcos anclan justamente para eso
 - Pregunta de antemano a tu operador de barco cuánto tiempo tendrás en la isla: el tiempo en tierra varía de una excursión a otra
 
-Como todavía no es un destino de turismo masivo, no hay taquilla ni fila formal de entrada — simplemente desembarcas, subes y explora a tu propio ritmo. Trata las ruinas con cuidado: nada está acordonado, así que esta informalidad es un privilegio, no una invitación a subirse a muros frágiles.
+Como todavía no es un destino de turismo masivo, una vez que desembarques y pagues la módica entrada, podrás explorar a tu propio ritmo. Trata las ruinas con cuidado y no te subas a los muros frágiles.
 
 ## Cerca de aquí para combinar con tu visita
 
-El pueblo griego abandonado de Kaya Köyü y la Laguna Azul de Ölüdeniz están ambos a poca distancia en barco o en coche, lo que convierte a Gemiler en un fácil complemento de media jornada dentro de un itinerario costero más largo por Fethiye, más que en un destino independiente.
+El pueblo griego abandonado de Kaya Köyü y la Laguna Azul de Ölüdeniz están ambos muy cerca, en tierra firme, lo que convierte a Gemiler en un fácil complemento de media jornada dentro de un itinerario costero más largo por Fethiye, más que en un destino independiente.

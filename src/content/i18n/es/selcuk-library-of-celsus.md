@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: selcuk-library-of-celsus
-srcHash: 'fb62acb0b410'
+srcHash: 'f2462ebbadf5'
 title: 'Biblioteca de Celso: Guía de Viaje de Selçuk (4,8★)'
 description: 'La Biblioteca de Celso es la fachada de mármol de dos pisos que corona el corazón de Éfeso, y conviene organizar la visita en torno a ella: lo ideal es llegar a la apertura, a las 8:00, o los fines de semana antes de las 10:00, para verla antes de que los autobuses turísticos colmen la explanada. 4,8★ (11.067 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Biblioteca de Celso es la fachada de mármol de dos pisos que corona el corazón de Éfeso, y conviene organizar la visita en torno a ella: lo ideal es llegar a la apertura, a las 8:00, o los fines de semana antes de las 10:00, para verla antes de que los autobuses turísticos colmen la explanada. Se puede entrar tanto por la puerta superior (Puerta de Magnesia) como por la inferior (calle del Puerto), y conviene reservar medio día completo para recorrer todo el yacimiento de Éfeso. Los fines de semana el lugar se satura entre las 11:00 y las 17:00: conviene evitar esa franja si es posible.'
 faq:
   - q: ¿Cuál es el horario de la Biblioteca de Celso?
-    a: El yacimiento de Éfeso, incluida la Biblioteca de Celso, abre todos los días de 8:00 a 18:00 durante todo el año, sin cierre al mediodía.
+    a: El yacimiento de Éfeso, incluida la Biblioteca de Celso, abre todos los días a las 8:00, sin cierre al mediodía. En invierno, la taquilla cierra a las 17:30 y el yacimiento a las 18:00. En verano permanece abierto hasta la noche.
   - q: ¿Cuál es el mejor momento para visitarla sin aglomeraciones?
-    a: Entre semana la afluencia se mantiene bastante estable durante todo el horario de 8:00 a 18:00. Los fines de semana, conviene llegar entre las 8:00 y las 10:00, ya que el tramo de mayor concurrencia va de 11:00 a 17:00 y es preferible evitarlo.
+    a: Entre semana la afluencia se mantiene bastante estable durante todo el día. Los fines de semana, conviene llegar entre las 8:00 y las 10:00, ya que el tramo de mayor concurrencia va de 11:00 a 17:00 y es preferible evitarlo.
   - q: ¿Cómo se llega a la Biblioteca de Celso desde Selçuk?
     a: Se encuentra a unos 3 km del centro de Selçuk. Hay taxis y minibuses dolmuş con frecuencia, y la mayoría de los hoteles pueden organizar el traslado o una visita guiada directamente hasta las puertas de entrada de Éfeso.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -30,7 +30,7 @@ Selçuk es la localidad base, situada a unos 3 km de la entrada al yacimiento de
 
 Éfeso cuenta con dos entradas: la puerta superior, cerca de Magnesia, y la puerta inferior, en la calle del Puerto. La mayoría de los visitantes entra por la parte alta y desciende caminando, con lo que llega a la Biblioteca de Celso aproximadamente a dos tercios del recorrido. Conviene tenerlo presente: será uno de los puntos culminantes de la visita, pero no el primero.
 
-El yacimiento abre todos los días de 8:00 a 18:00. Al no haber cierre al mediodía, tanto una salida tranquila por la mañana como una llegada a última hora de la tarde encajan dentro de ese horario.
+El yacimiento abre todos los días a las 8:00 y no cierra al mediodía. En invierno, la taquilla cierra a las 17:30 y el yacimiento a las 18:00. En verano permanece abierto hasta la noche, así que también se puede llegar a última hora de la tarde.
 
 ## Lo que se puede ver de cerca
 
@@ -46,7 +46,7 @@ Justo detrás de la gran entrada de la biblioteca se encuentra la Puerta de Maze
 
 Se trata de una de las ruinas más visitadas de Turquía, y se nota. Los fines de semana, el momento más tranquilo es justo a la apertura, entre las 8:00 y las 10:00, antes de que lleguen los autobuses procedentes de los resorts de la costa. La afluencia de fin de semana alcanza su punto máximo entre las 11:00 y las 17:00, franja que conviene evitar si se dispone de algo de flexibilidad.
 
-Entre semana la afluencia es más constante a lo largo de todo el horario de 8:00 a 18:00, sin ese marcado repunte del mediodía. Si el itinerario solo permite una visita entre semana, ya se lleva ventaja frente a las aglomeraciones sin necesidad de calcular una hora concreta.
+Entre semana la afluencia es más constante a lo largo de todo el día, sin ese marcado repunte del mediodía. Si el itinerario solo permite una visita entre semana, ya se lleva ventaja frente a las aglomeraciones sin necesidad de calcular una hora concreta.
 
 La primavera y el otoño ofrecen temperaturas más suaves que el calor abrasador del verano egeo, capaz de convertir las calles de mármol sin sombra en un auténtico suplicio a primera hora de la tarde.
 

@@ -26,38 +26,22 @@ gallery:
 place:
   id: ChIJBasWfzASxxQRgC-JjjFJx10
   name: Hierapolis Archaeological Museum
-  address: 'Sümer Mahallesi, 2259. Sokak No:12, 20020 Merkez/Pamukkale/Denizli, Türkiye'
+  address: Sümer Mahallesi, 2259. Sokak No:12, 20020 Merkez/Pamukkale/Denizli, Türkiye
   rating: 4.6
   userRatingsTotal: 1306
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6757450243086299008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6757450243086299008&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.924970099999996
   lng: 29.1240555
   phone: +90 258 272 20 34
-  openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursOmitted: 'closing time changes with the season: 8 PM May to September, 5:30 PM in winter'
 tags:
   - pamukkale
   - top attraction
-quickAnswer: >-
-  The Hierapolis Archaeological Museum sits inside the old Roman baths (thermae)
-  just north of the travertine terraces, and it's worth 45-60 minutes on the way
-  to or from the ruins. It houses sarcophagi, statuary and small finds from
-  Hierapolis and nearby Laodicea, and because most visitors rush straight past
-  it to the terraces, it stays noticeably calmer than the site outside. Go early
-  or late afternoon, combine it with the Hierapolis theatre and necropolis, and
-  bring your Pamukkale/Hierapolis site ticket logic in mind since the museum
-  usually requires a separate small entrance fee.
+quickAnswer: 'The Hierapolis Archaeological Museum sits inside the old Roman baths (thermae) just north of the travertine terraces, and it''s worth 45-60 minutes on the way to or from the ruins. It houses sarcophagi, statuary and small finds from Hierapolis and nearby Laodicea, and because most visitors rush straight past it to the terraces, it stays noticeably calmer than the site outside. Go early or late afternoon, combine it with the Hierapolis theatre and necropolis, and keep your site ticket: the museum has no separate admission. It opens at 8am every day and closes at 8pm from May to September and at 5:30pm in winter.'
 faq:
   - q: Is the museum included in the Hierapolis-Pamukkale entrance ticket?
-    a: Not automatically — the main site ticket covers the terraces and ruins, but the museum has typically charged its own small separate entrance fee. Confirm current pricing at the gate since ticketing arrangements can change.
+    a: Yes. The museum stands inside the ticketed Hierapolis-Pamukkale site and charges no admission of its own.
   - q: How long should I plan to spend there?
     a: About 45 minutes for a focused visit, up to 90 minutes if you want to read the inscriptions and study the sarcophagi and statuary closely.
   - q: Where exactly is the museum located within the site?
@@ -68,7 +52,7 @@ faq:
     a: Pair the museum with the Hierapolis theatre, the necropolis (tomb-lined road), and the Antique Pool, all within walking distance inside the same archaeological site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-18'
+updatedDate: '2026-12-27'
 ---
 
 ## Why bother with a museum when you came for the terraces
@@ -91,12 +75,12 @@ Most visitors do the terraces first, walk up through the ruins, then loop past t
 
 ## When to go
 
-Pamukkale gets hot and crowded from late morning through mid-afternoon, especially in summer when tour buses from Denizli and coastal resorts converge on the site. The museum, being indoors and a few steps off the main tourist flow toward the terraces, is one of the calmer corners of the whole complex, travelers consistently rate it highly (4.6 stars over 1,200-plus reviews) partly because it never feels as swamped as the pools outside.
+Pamukkale gets hot and crowded from late morning through mid-afternoon, especially in summer when tour buses from Denizli and coastal resorts converge on the site. The museum, being indoors and a few steps off the main tourist flow toward the terraces, is one of the calmer corners of the whole complex. Travelers consistently rate it highly (4.6 stars over 1,200-plus reviews) partly because it never feels as swamped as the pools outside.
 
-Early morning, right after the site opens, or the last couple of hours before closing tend to be quietest, and the light through the old bath windows is better for photos then too.
+The museum opens at 8am every day. It closes at 8pm from May to September and at 5:30pm in winter, with last admission at 5pm. Early morning, or the last couple of hours before closing, tends to be quietest, and the light through the old bath windows is better for photos then too.
 
 ## How to visit like a local
 
-Buy your entrance thinking of it as two-tier: the general Hierapolis-Pamukkale site ticket gets you into the ruins and terraces, but the museum has traditionally required its own small additional ticket at the door. Check current pricing when you arrive rather than assuming it's bundled. Pay in cash or card at the counter; nobody tips at Turkish museums. There's no reservation system and no real queue to speak of, since the crowds are all outside at the terraces. This is one part of the site you can walk into without any advance planning.
+One ticket covers everything here. You buy it at the gates of the Hierapolis-Pamukkale site, and the museum charges no admission of its own. Nobody tips at Turkish museums. There's no reservation system and no real queue to speak of, since the crowds are all outside at the terraces. This is one part of the site you can walk into without any advance planning.
 
 The etiquette is simple: no flash photography near the more fragile marble pieces, and keep voices down in the sarcophagi hall, which doubles as a quiet respite for the museum staff as much as visitors. The mistake most tourists make is skipping the museum entirely because they've spent all their energy on photos at the terraces, but spending even half an hour here gives context to everything you just walked through, turning scattered column stumps and empty plinths at the site into recognizable gods, athletes, and Hierapolis citizens whose faces are now indoors, out of the weather, and much easier to actually see.

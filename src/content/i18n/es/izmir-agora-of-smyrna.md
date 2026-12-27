@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: izmir-agora-of-smyrna
-srcHash: '042b63b2a07e'
+srcHash: 'edb5fbe0fe4d'
 title: 'Ágora de Esmirna: Guía de Viaje de Esmirna (İzmir)'
 description: El Ágora de Esmirna, situada en el barrio de Namazgah en Konak, Esmirna (İzmir), es el mercado excavado de la ciudad romana reconstruida tras un terremoto en el año 178 d. C., con una basílica de triple arco, un patio porticado y cisternas abovedadas por las que todavía se puede caminar.
-quickAnswer: El Ágora de Esmirna, situada en el barrio de Namazgah en Konak, Esmirna (İzmir), es el mercado excavado de la ciudad romana reconstruida tras un terremoto en el año 178 d. C., con una basílica de triple arco, un patio porticado y cisternas abovedadas por las que todavía se puede caminar. Dedícale entre 45 y 75 minutos, ve por la mañana antes de que el sol caiga de lleno sobre el patio abierto, y combínalo con el cercano Bazar de Kemeraltı y Kadifekale para completar un medio día de recorrido por el Esmirna antiguo.
+quickAnswer: El Ágora de Esmirna, situada en el barrio de Namazgah en Konak, Esmirna (İzmir), es el mercado excavado de la ciudad romana reconstruida tras un terremoto en el año 178 d. C., con una basílica de triple arco, un patio porticado y cisternas abovedadas por las que todavía se puede caminar. Abre todos los días a las 8:30 y cierra a las 19:00 de abril a septiembre y a las 17:30 de octubre a marzo. Dedícale entre 45 y 75 minutos, ve por la mañana antes de que el sol caiga de lleno sobre el patio abierto, y combínalo con el cercano Bazar de Kemeraltı y Kadifekale para completar un medio día de recorrido por el Esmirna antiguo.
 faq:
   - q: ¿Cómo llego al Ágora de Esmirna sin coche?
     a: Toma el İZBAN o el metro hasta la estación de Konak y luego camina unos 15–20 minutos cuesta arriba bordeando el Bazar de Kemeraltı en dirección a Namazgah; también hay taxis y dolmuş (minibuses) que dan servicio a la zona si prefieres no caminar.
@@ -38,7 +38,7 @@ Busca los fragmentos de mármol tallado y los bloques con inscripciones reunidos
 
 ## Cuándo ir
 
-Este es un sitio al aire libre con casi ninguna sombra, así que las mañanas, aproximadamente entre las 9 y las 11, son el momento más cómodo, antes de que la piedra empiece a irradiar calor y antes de que los grupos turísticos llegados de los cruceros abarroten los senderos. La primavera en Esmirna (abril–mayo) y principios de otoño (finales de septiembre–octubre) ofrecen las temperaturas más agradables para detenerse con calma en las galerías subterráneas y leer los paneles informativos del sitio sin prisas.
+Este es un sitio al aire libre con casi ninguna sombra, así que las mañanas, aproximadamente entre las 9 y las 11, son el momento más cómodo, antes de que la piedra empiece a irradiar calor y antes de que los grupos turísticos llegados de los cruceros abarroten los senderos. El sitio abre todos los días a las 8:30. Cierra a las 19:00 de abril a septiembre y a las 17:30 de octubre a marzo, y la taquilla cierra media hora antes. La primavera en Esmirna (abril–mayo) y principios de otoño (finales de septiembre–octubre) ofrecen las temperaturas más agradables para detenerse con calma en las galerías subterráneas y leer los paneles informativos del sitio sin prisas.
 
 ## Cómo visitarlo como un local
 

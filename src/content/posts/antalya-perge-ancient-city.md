@@ -1,6 +1,6 @@
 ---
 title: 'Perge Ancient City: Antalya Travel Guide (4.7★)'
-description: Perge is a sprawling Greco-Roman city about 18km east of Antalya, open daily 8am–8pm, and easily worth two to three hours. 4.7★ (8,653 reviews). What visitors say, hours, and tips.
+description: Perge is a sprawling Greco-Roman city about 18km east of Antalya, open daily from 8am, and easily worth two to three hours. 4.7★ (8,653 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Antalya
 category: attraction
@@ -25,32 +25,24 @@ gallery:
 place:
   id: ChIJQwc3aqmBwxQRB7Tr2OhnhMY
   name: Perge Ancient City
-  address: 'Barbaros, Perge Yolu, 07112 Aksu/Antalya, Türkiye'
+  address: Barbaros, Perge Yolu, 07112 Aksu/Antalya, Türkiye
   rating: 4.7
   userRatingsTotal: 8653
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14304672566204937223&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14304672566204937223&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.9576935
   lng: 30.852606
   phone: +90 242 238 56 88
-  openingHours:
-    - 'Monday: 8:00 AM – 8:00 PM'
-    - 'Tuesday: 8:00 AM – 8:00 PM'
-    - 'Wednesday: 8:00 AM – 8:00 PM'
-    - 'Thursday: 8:00 AM – 8:00 PM'
-    - 'Friday: 8:00 AM – 8:00 PM'
-    - 'Saturday: 8:00 AM – 8:00 PM'
-    - 'Sunday: 8:00 AM – 8:00 PM'
+  hoursOmitted: 'closing time changes with the season: 5 PM November to April, evening in the summer season'
 tags:
   - antalya
   - historic site
-quickAnswer: 'Perge is a sprawling Greco-Roman city about 18km east of Antalya, open daily 8am–8pm, and easily worth two to three hours. Go right at opening or after 5pm to dodge tour buses and the worst of the heat. The site has almost no shade. Wear real shoes: the colonnaded street''s marble slabs are uneven and slick after rain.'
+quickAnswer: 'Perge is a sprawling Greco-Roman city about 18km east of Antalya, open daily from 8am, and easily worth two to three hours. Go right at opening or, in summer, after 5pm to dodge tour buses and the worst of the heat. From November to April the site closes at 5pm. The site has almost no shade. Wear real shoes: the colonnaded street''s marble slabs are uneven and slick after rain.'
 faq:
   - q: How much time should I budget for Perge?
     a: Plan on two to three hours to walk the colonnaded street, baths, agora, and stadium at an unrushed pace, more if you climb up toward the acropolis mound.
   - q: When is the quietest time to visit?
-    a: Right at opening (8am) or after 5pm, before the site closes at 8pm. Mid-morning to early afternoon is when tour buses from Antalya hotels arrive.
+    a: Right at opening (8am) or, in summer, after 5pm. From November to April the site closes at 5pm and the ticket desk at 4:30pm. Mid-morning to early afternoon is when tour buses from Antalya hotels arrive.
   - q: How do I get to Perge without a car?
     a: Take a public bus from Antalya toward Aksu, then a short taxi or walk to the entrance, or book a half-day tour that includes transport, since the site isn't served by a direct city tram or metro line.
   - q: Is there shade or anywhere to eat on site?
@@ -59,7 +51,7 @@ faq:
     a: Yes, Aspendos and its Roman theater are about 40 minutes further east and commonly paired with Perge on Antalya day tours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Perge earns the detour
@@ -90,7 +82,7 @@ Give yourself two to three hours minimum. There's little shade anywhere, so plan
 
 ## When to go
 
-Perge is open daily from 8am to 8pm, giving you a wide window to work around the heat and the tour groups.
+Perge opens at 8am every day. In the summer season it stays open into the evening, which gives you a wide window to work around the heat and the tour groups. From November to April it closes at 5pm, and the ticket desk shuts at 4:30pm.
 
 Antalya's Mediterranean sun is intense from June through September, and the site's open plain offers almost no shelter. Early morning, right at 8am, is the coolest and calmest stretch. Late afternoon, after 5pm, works nearly as well and gives you softer light for photos over the colonnades.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: pamukkale-hierapolis
-srcHash: '3b83914f2f94'
+srcHash: '061385df66b2'
 title: 'Hierápolis: Guía de viaje de Pamukkale'
 description: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares.'
-quickAnswer: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares. Ve justo a la apertura (las puertas suelen abrir alrededor de las 8am) o en las últimas dos horas antes del atardecer para evitar la avalancha de autobuses turísticos que llena las terrazas y la Piscina Antigua hacia el mediodía. Calcula entre tres y cuatro horas: una hora para las terrazas, una hora para el teatro y el Plutonium, y el resto para la necrópolis y el museo.'
+quickAnswer: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares. Ve justo a la apertura (a las 6:30am de mayo a septiembre y a las 8am de octubre a abril) o en las últimas dos horas antes del atardecer para evitar la avalancha de autobuses turísticos que llena las terrazas y la Piscina Antigua hacia el mediodía. Calcula entre tres y cuatro horas: una hora para las terrazas, una hora para el teatro y el Plutonium, y el resto para la necrópolis y el museo.'
 faq:
   - q: ¿Cómo llego a Hierápolis y Pamukkale sin un tour?
     a: Vuela o toma un autobús hasta Denizli, y desde allí toma un minibús dolmuş (que circula aproximadamente cada 30 minutos) 20 km al norte hasta el pueblo de Pamukkale, donde tanto la puerta norte como la sur del yacimiento están a poca distancia caminando del centro del pueblo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería quedarme allí?
     a: 'Planea al menos entre tres y cuatro horas: alrededor de una hora en las terrazas, una hora en el teatro y el Plutonium, y el resto para la necrópolis y el museo.'
   - q: ¿Cuándo hay menos aglomeración?
-    a: Justo a la apertura (alrededor de las 8am) o en las últimas dos horas antes del cierre son los momentos más tranquilos; el mediodía, especialmente en verano, trae tanto el calor máximo como el mayor tráfico de autobuses turísticos.
+    a: Los momentos más tranquilos son justo a la apertura y las últimas dos horas antes del cierre. El yacimiento abre todos los días de 6:30am a 9pm de mayo a septiembre y de 8am a 6pm de octubre a abril, cuando la taquilla cierra a las 5pm. El mediodía, especialmente en verano, trae tanto el calor máximo como el mayor tráfico de autobuses turísticos.
   - q: ¿Tengo que quitarme los zapatos?
     a: Sí, caminar descalzo por las terrazas blancas de travertino es obligatorio para proteger la superficie mineral, así que lleva una bolsa para cargar tus zapatos y un traje de baño si planeas meterte en las piscinas.
 ---
@@ -40,9 +40,9 @@ La **Necrópolis**, que se extiende a lo largo del acceso norte, es uno de los c
 
 Como se trata de una meseta abierta y en gran parte sin sombra, el sol del mediodía, entre aproximadamente las 11am y las 3pm, resulta realmente duro en las terrazas, tanto por las multitudes como por el calor que irradia el travertino blanco. La primavera (abril-mayo) y principios de otoño (septiembre-octubre) ofrecen días cálidos sin el calor máximo del verano.
 
-Si tienes decidido ir en verano, organiza tu visita en torno a la hora de apertura o a las últimas horas antes del cierre, cuando la luz es más suave y la mayoría de los grupos turísticos ya han pasado.
+Si tienes decidido ir en verano, organiza tu visita en torno a la hora de apertura o a las últimas horas antes del cierre, cuando la luz es más suave y la mayoría de los grupos turísticos ya han pasado. De mayo a septiembre, las puertas abren a las 6:30am y cierran a las 9pm.
 
-El invierno tiene pocas multitudes, y las terrazas con una ligera capa de nieve ofrecen una vista realmente distinta, aunque el agua puede estar más fría.
+De octubre a abril, el yacimiento abre de 8am a 6pm y la taquilla cierra a las 5pm. En invierno hay poca gente, y las terrazas con una ligera capa de nieve ofrecen una vista realmente distinta, aunque el agua puede estar más fría.
 
 ## Cómo visitarlo como un local
 

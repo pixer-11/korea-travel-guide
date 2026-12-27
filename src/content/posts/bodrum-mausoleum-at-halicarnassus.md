@@ -19,23 +19,23 @@ gallery: []
 place:
   id: ChIJlwmXEkdsvhQR0fktlJphpF4
   name: Mausoleum at Halicarnassus
-  address: 'Tepecik, Turgut Reis Cd. No:93, 48440 Bodrum/Muğla, Türkiye'
+  address: Tepecik, Turgut Reis Cd. No:93, 48440 Bodrum/Muğla, Türkiye
   rating: 4.2
   userRatingsTotal: 4248
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6819683052284672465&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6819683052284672465&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.037887399999995
   lng: 27.4241164
   phone: +90 252 316 12 19
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 8:30 AM – 5:00 PM'
-    - 'Wednesday: 8:30 AM – 5:00 PM'
-    - 'Thursday: 8:30 AM – 5:00 PM'
-    - 'Friday: 8:30 AM – 5:00 PM'
-    - 'Saturday: 8:30 AM – 5:00 PM'
-    - 'Sunday: 8:30 AM – 5:00 PM'
+    - 'Tuesday: 8:30 AM – 5:30 PM'
+    - 'Wednesday: 8:30 AM – 5:30 PM'
+    - 'Thursday: 8:30 AM – 5:30 PM'
+    - 'Friday: 8:30 AM – 5:30 PM'
+    - 'Saturday: 8:30 AM – 5:30 PM'
+    - 'Sunday: 8:30 AM – 5:30 PM'
+  hoursSource: https://www.turkishmuseums.com/museum/detail/2172-mugla-bodrum-mausoleum-anit-muzesi/2172/1
 tags:
   - bodrum
   - top attraction
@@ -71,23 +71,23 @@ What you find today is a low, stone-walled pit sunk below street level, ringed b
 
 ## What actually survives
 
-Don't expect marble lions or a stepped pyramid roof, those pieces, and the famous frieze fragments, were hauled off centuries ago by the Knights Hospitaller and built straight into the walls of Bodrum Castle (Castle of St. Peter), a fifteen-minute walk toward the harbor. What you can still study on-site is the massive rectangular foundation platform, some vaulted underground chambers believed to be the actual burial vault, a few re-erected column sections, and interpretive panels that reconstruct, in drawings, what the 45-metre stepped tomb with its four-horse marble chariot on top would have looked like.
+Don't expect marble lions or a stepped pyramid roof. Those pieces and the famous frieze fragments were hauled off centuries ago by the Knights Hospitaller and built straight into the walls of Bodrum Castle (Castle of St. Peter), a fifteen-minute walk toward the harbor. What you can still study on-site is the massive rectangular foundation platform, some vaulted underground chambers believed to be the actual burial vault, a few re-erected column sections, and interpretive panels that reconstruct, in drawings, what the 45-metre stepped tomb with its four-horse marble chariot on top would have looked like.
 
 A handful of the surviving sculptural fragments, including a colossal statue thought to be Mausolus himself, are in the British Museum, so if you've seen those before coming here, the ruin clicks into place much faster.
 
 ## Getting there
 
-The site sits in Bodrum's Tepecik neighborhood at Turgut Reis Caddesi No:93, an easy 10–15 minute walk uphill from the marina and the main tourist strip around Bodrum Castle. There's no metro in Bodrum, most visitors walk from the town center, take a short taxi, or hop on one of the local dolmuş minibuses that run along Turgut Reis Caddesi. If you're staying along Gümbet or Bitez, a taxi is the simplest option; the ride is under ten minutes.
+The site sits in Bodrum's Tepecik neighborhood at Turgut Reis Caddesi No:93, an easy 10–15 minute walk uphill from the marina and the main tourist strip around Bodrum Castle. There's no metro in Bodrum. Most visitors walk from the town center, take a short taxi, or hop on one of the local dolmuş minibuses that run along Turgut Reis Caddesi. If you're staying along Gümbet or Bitez, a taxi is the simplest option; the ride is under ten minutes.
 
 ## When to go
 
-Bodrum's coastal sun is unforgiving, and this site is essentially an open pit with little natural shade, so mornings before 11am or the last couple of hours before closing are far more comfortable than midday, especially June through September. It's a well-known stop on the Bodrum sightseeing circuit, most people fold it into the same outing as the castle and the old town bazaar, so cruise-ship days and weekend afternoons tend to bring more foot traffic through the narrow viewing paths. Spring (April–May), and early autumn (late September–October) give you daylight without peak heat.
+Bodrum's coastal sun is unforgiving, and this site is essentially an open pit with little natural shade, so mornings before 11am or the last couple of hours before closing are far more comfortable than midday, especially June through September. It's a well-known stop on the Bodrum sightseeing circuit. Most people fold it into the same outing as the castle and the old town bazaar, so cruise-ship days and weekend afternoons tend to bring more foot traffic through the narrow viewing paths. Spring (April–May), and early autumn (late September–October) give you daylight without peak heat.
 
 ## How to visit like a local
 
 Treat this as a quick, focused stop rather than a half-day excursion. Thirty to forty-five minutes is enough to read the panels, walk the perimeter, and look down into the vaulted chamber. Buy or check tickets at the entrance rather than through a tour desk; it's a straightforward walk-up site with no need to pre-book. Wear a hat and bring water. There's minimal shelter and few facilities right at the ruin itself.
 
-Pair the visit with Bodrum Castle first, since seeing the recycled Mausoleum blocks and sculptural fragments built into the castle's walls will make far more sense of what you're looking at once you get to the excavation site itself. The single biggest mistake visitors make is arriving expecting a reconstructed monument on the scale of the Parthenon, come instead with the British Museum fragments or a reconstruction drawing in mind, and the empty foundation stones start to feel less like a letdown and more like a genuine archaeological puzzle.
+Pair the visit with Bodrum Castle first, since seeing the recycled Mausoleum blocks and sculptural fragments built into the castle's walls will make far more sense of what you're looking at once you get to the excavation site itself. The single biggest mistake visitors make is arriving expecting a reconstructed monument on the scale of the Parthenon. Come instead with the British Museum fragments or a reconstruction drawing in mind, and the empty foundation stones start to feel less like a letdown and more like a genuine archaeological puzzle.
 
 Dress is casual, cash and card are both generally accepted for tickets, and there's no particular etiquette beyond staying on the marked paths around the excavated pits.
 

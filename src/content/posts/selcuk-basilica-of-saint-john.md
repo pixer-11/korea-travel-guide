@@ -1,6 +1,6 @@
 ---
 title: 'Basilica of Saint John: Selcuk Travel Guide (4.7★)'
-description: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily 8am–6pm. 4.7★ (3,198 reviews). What visitors say, hours, and tips.
+description: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily from 8:30am. 4.7★ (3,198 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Selcuk
 category: attraction
@@ -24,52 +24,40 @@ gallery:
 place:
   id: ChIJ7fJ3TVdNuRQRLPDGRqxvBRE
   name: Basilica of Saint John
-  address: 'Atatürk, St. Jean Cd. No:4, 35920 Selçuk/İzmir, Türkiye'
+  address: Atatürk, St. Jean Cd. No:4, 35920 Selçuk/İzmir, Türkiye
   rating: 4.7
   userRatingsTotal: 3198
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1226509259240828972&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1226509259240828972&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.953023
   lng: 27.3669712
   phone: +90 232 892 60 10
-  openingHours:
-    - 'Monday: 8:00 AM – 6:00 PM'
-    - 'Tuesday: 8:00 AM – 6:00 PM'
-    - 'Wednesday: 8:00 AM – 6:00 PM'
-    - 'Thursday: 8:00 AM – 6:00 PM'
-    - 'Friday: 8:00 AM – 6:00 PM'
-    - 'Saturday: 8:00 AM – 6:00 PM'
-    - 'Sunday: 8:00 AM – 6:00 PM'
+  hoursOmitted: 'closing time changes with the season: 7 PM April to September, 5:30 PM October to March'
 tags:
   - selcuk
   - viewpoint
-quickAnswer: >-
-  The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town
-  center, open daily 8am–6pm. Give it 45–60 minutes to walk the ruined nave and
-  climb toward the fortress views. It pairs easily with Ephesus and the Isa Bey
-  Mosque below, both a short walk or drive away.
+quickAnswer: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily from 8:30am. It closes at 7pm from April to September and at 5:30pm from October to March. Give it 45–60 minutes to walk the ruined nave and climb toward the fortress views. It pairs easily with Ephesus and the Isa Bey Mosque below, both a short walk or drive away.
 faq:
   - q: How much time do I need at the Basilica of Saint John?
     a: Plan on 45 to 60 minutes, or longer if you also climb to the fortress walls above the nave.
   - q: What are the opening hours?
-    a: It's open daily from 8am to 6pm year-round, so morning or late-afternoon visits both work.
+    a: It opens at 8:30am every day. It closes at 7pm from April to September and at 5:30pm from October to March.
   - q: Is it close to Ephesus?
     a: Yes, it's about 15 minutes by taxi or dolmuş from Ephesus, or roughly 20 minutes on foot.
   - q: What's the best time of day to visit?
-    a: Right after the 8am opening is quietest and coolest; midday sun on the exposed hilltop gets intense, especially in summer.
+    a: Right after the 8:30am opening is quietest and coolest; midday sun on the exposed hilltop gets intense, especially in summer.
   - q: Can I combine it with other Selcuk sights?
     a: Yes, it's a short walk from the Isa Bey Mosque and within sight of the Temple of Artemis ruins, both easy to add to the same visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-27'
 ---
 
 You climb Ayasuluk Hill on a gravel path lined with fallen marble drums, and before you reach the ticket booth you can already see the brick piers rising against the sky like the ribs of something enormous. This is the Basilica of Saint John, built in the 6th century under Emperor Justinian I on the spot tradition holds is the burial place of the apostle John.
 
 ## Why this ruin matters
 
-Justinian didn't build small. The basilica once rivaled the great cruciform churches of Constantinople, with six domes running the length of a nave as long as a football pitch. Today only the skeleton survives, earthquakes and centuries of stone-robbing left brick piers, column stumps, and a few re-erected marble columns marking where the altar once stood over John's traditional tomb.
+Justinian didn't build small. The basilica once rivaled the great cruciform churches of Constantinople, with six domes running the length of a nave as long as a football pitch. Today only the skeleton survives. Earthquakes and centuries of stone-robbing left brick piers, column stumps, and a few re-erected marble columns marking where the altar once stood over John's traditional tomb.
 
 Look for the faded fresco fragments in a side chapel and the baptistry pool near the north wall, sunk below ground level and shaped like a cross. It's easy to miss if you're not looking down.
 
@@ -92,7 +80,7 @@ The hilltop position means you also get a panoramic look at the Temple of Artemi
 
 ## When to go
 
-The basilica is open daily from 8am to 6pm year-round, so there's no need to guess at hours before setting out. Early morning, right after opening, is the most comfortable time. The hill has no shade and midday sun on white marble gets intense by late spring.
+The basilica opens at 8:30am every day. It closes at 7pm from April to September and at 5:30pm from October to March. Early morning, right after opening, is the most comfortable time. The hill has no shade and midday sun on white marble gets intense by late spring.
 
 Spring and autumn are the most forgiving seasons weather-wise. Summer visits are best done before 10am or after 4pm, both to dodge the heat and the tour groups who tend to arrive mid-morning after finishing Ephesus.
 

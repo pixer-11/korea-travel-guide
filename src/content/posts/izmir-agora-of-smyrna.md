@@ -19,33 +19,19 @@ gallery: []
 place:
   id: ChIJByxmkO_YuxQRx0f1bGicRzs
   name: Agora of Smyrna
-  address: 'Namazgah, Tarik Sari Sokağı No:29, 35240 Konak/İzmir, Türkiye'
+  address: Namazgah, Tarik Sari Sokağı No:29, 35240 Konak/İzmir, Türkiye
   rating: 4.5
   userRatingsTotal: 3872
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4271554743902750663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4271554743902750663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 38.418841
   lng: 27.1390592
   phone: +90 232 489 07 96
-  openingHours:
-    - 'Monday: 8:30 AM – 5:00 PM'
-    - 'Tuesday: 8:30 AM – 5:00 PM'
-    - 'Wednesday: 8:30 AM – 5:00 PM'
-    - 'Thursday: 8:30 AM – 5:00 PM'
-    - 'Friday: 8:30 AM – 5:00 PM'
-    - 'Saturday: 8:30 AM – 5:00 PM'
-    - 'Sunday: 8:30 AM – 5:00 PM'
+  hoursOmitted: 'closing time changes with the season: 7 PM April to September, 5:30 PM October to March'
 tags:
   - izmir
   - hidden gem
-quickAnswer: >-
-  The Agora of Smyrna, tucked into Izmir's Namazgah district in Konak, is the
-  excavated marketplace of the Roman city rebuilt after a 178 AD earthquake,
-  with a triple-arched basilica, a colonnaded courtyard, and vaulted cisterns
-  you can still walk beneath. Give it 45–75 minutes, go in the morning before
-  the sun climbs over the open courtyard, and pair it with the nearby Kemeraltı
-  Bazaar and Kadifekale for a full half-day loop through old Izmir.
+quickAnswer: The Agora of Smyrna, tucked into Izmir's Namazgah district in Konak, is the excavated marketplace of the Roman city rebuilt after a 178 AD earthquake, with a triple-arched basilica, a colonnaded courtyard, and vaulted cisterns you can still walk beneath. It opens at 8:30am every day and closes at 7pm from April to September and at 5:30pm from October to March. Give it 45–75 minutes, go in the morning before the sun climbs over the open courtyard, and pair it with the nearby Kemeraltı Bazaar and Kadifekale for a full half-day loop through old Izmir.
 faq:
   - q: How do I get to the Agora of Smyrna without a car?
     a: Take the İZBAN or metro to Konak station, then walk about 15–20 minutes uphill through the edge of Kemeraltı Bazaar toward Namazgah; taxis and dolmuş minibuses also serve the area if you'd rather skip the walk.
@@ -59,7 +45,7 @@ faq:
     a: Kemeraltı Bazaar is a short walk downhill for shopping and tea, the Izmir History and Art Museum holds statues excavated from this agora, and Kadifekale fortress overlooks the city from the hill above — all fit into a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-27'
 ---
 You come down off the busy Anafartalar Caddesi traffic, cut through a gap between low apartment blocks, and the ground just drops away, a sunken rectangle of grey-white stone, columns standing at odd heights, and suddenly the city noise thins out. That's the Agora of Smyrna, the Roman-era marketplace of ancient Smyrna, sitting several meters below the modern street grade of Konak because two thousand years of rebuilding simply buried it in place.
 
@@ -81,7 +67,7 @@ Look for the carved marble fragments and inscribed blocks gathered along the wal
 
 ## When to go
 
-This is an open-air site with almost no shade, so mornings, roughly 9–11am, are the most comfortable, before the stone starts radiating heat and before tour groups arriving from cruise excursions thicken the paths. Izmir's spring (April–May) and early autumn (late September–October) give the most comfortable temperatures for lingering over the underground galleries and reading the site's information panels without rushing.
+This is an open-air site with almost no shade, so mornings, roughly 9–11am, are the most comfortable, before the stone starts radiating heat and before tour groups arriving from cruise excursions thicken the paths. The site opens at 8:30am every day. It closes at 7pm from April to September and at 5:30pm from October to March, and the ticket desk shuts half an hour earlier. Izmir's spring (April–May) and early autumn (late September–October) give the most comfortable temperatures for lingering over the underground galleries and reading the site's information panels without rushing.
 
 ## How to visit like a local
 

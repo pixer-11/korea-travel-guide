@@ -24,31 +24,19 @@ gallery:
 place:
   id: ChIJ____v3doKhURDVATlblKsSY
   name: Zelve Open Air Museum
-  address: 'Kume Evleri No:1, 50180 Aktepe/Avanos/Nevşehir, Türkiye'
+  address: Kume Evleri No:1, 50180 Aktepe/Avanos/Nevşehir, Türkiye
   rating: 4.7
   userRatingsTotal: 10472
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2788091805249523725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2788091805249523725&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 38.6692556
   lng: 34.8633163
   phone: +90 384 213 14 47
-  openingHours:
-    - 'Monday: 8:00 AM – 8:00 PM'
-    - 'Tuesday: 8:00 AM – 8:00 PM'
-    - 'Wednesday: 8:00 AM – 8:00 PM'
-    - 'Thursday: 8:00 AM – 8:00 PM'
-    - 'Friday: 8:00 AM – 8:00 PM'
-    - 'Saturday: 8:00 AM – 8:00 PM'
-    - 'Sunday: 8:00 AM – 8:00 PM'
   busyness:
     updated: 2026-08-18T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 9
-      - 17
-      - 18
-      - 19
     weekdayBusy:
       - 12
       - 13
@@ -57,9 +45,6 @@ place:
     weekendQuiet:
       - 8
       - 9
-      - 17
-      - 18
-      - 19
     weekendBusy:
       - 10
       - 11
@@ -69,36 +54,25 @@ place:
       - 15
       - 16
     venueId: ven_5953734b6c626c544156445255684b6f6433765f5f5f5f4a496843
+  hoursOmitted: 'closing time changes with the season: 7 PM April to September, 5 PM October to March'
 tags:
   - cappadocia
   - museum
-quickAnswer: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, occupied by mixed Christian and Muslim communities until 1924. It's open daily 8am–8pm; weekends get packed 10am–5pm, so aim for early morning or after 5pm for space to breathe. Budget 1.5–2 hours and wear sturdy shoes. This is a scramble, not a stroll.
+quickAnswer: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, occupied by mixed Christian and Muslim communities until 1924. It opens at 8am every day and closes at 7pm from April to September and at 5pm from October to March. Weekends get packed 10am–5pm, so aim for early morning or, in summer, after 5pm for space to breathe. Budget 1.5–2 hours and wear sturdy shoes. This is a scramble, not a stroll.
 faq:
   - q: How long should I spend at Zelve Open Air Museum?
-    a: >-
-      Plan for 1.5 to 2 hours. It's a large, uneven site across three valleys,
-      and rushing through in under an hour means missing the tunnel, mosque, and
-      side chapels.
+    a: Plan for 1.5 to 2 hours. It's a large, uneven site across three valleys, and rushing through in under an hour means missing the tunnel, mosque, and side chapels.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning right at the 8am opening or after 5pm, on any day of the
-      week. Weekends see the heaviest crowds between 10am and 5pm.
+    a: Early morning right at the 8am opening, on any day of the week. From April to September, when it stays open until 7pm, after 5pm is just as good. Weekends see the heaviest crowds between 10am and 5pm.
   - q: How do I get to Zelve from Göreme or Avanos?
-    a: >-
-      It's about 10km from Göreme and 5km from Avanos. Most visitors come by
-      rental car, taxi, or as a stop on a Cappadocia 'Red Tour' alongside
-      Pasabag and Avanos.
+    a: It's about 10km from Göreme and 5km from Avanos. Most visitors come by rental car, taxi, or as a stop on a Cappadocia 'Red Tour' alongside Pasabag and Avanos.
   - q: Is Zelve included in the Museum Pass Cappadocia?
-    a: >-
-      It's typically covered by the regional museum pass, but pass terms change,
-      so confirm current validity at the ticket booth before relying on it.
+    a: It's typically covered by the regional museum pass, but pass terms change, so confirm current validity at the ticket booth before relying on it.
   - q: What should I wear or bring?
-    a: >-
-      Sturdy closed-toe shoes for scrambling over uneven rock, and a flashlight
-      or phone light for the darker cave interiors and the connecting tunnel.
+    a: Sturdy closed-toe shoes for scrambling over uneven rock, and a flashlight or phone light for the darker cave interiors and the connecting tunnel.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Zelve is different
@@ -131,18 +105,18 @@ Bring a flashlight or use your phone's if you plan to go deep into the darker ch
 
 ## When to go
 
-The museum runs 8am to 8pm every day of the week, so there's a wide window to work with. Crowd data shows weekends get busiest between 10am and 5pm, when tour buses cluster in.
+The museum opens at 8am every day of the week. It closes at 7pm from April to September and at 5pm from October to March, and the ticket desk shuts 45 minutes earlier. Weekends are busiest between 10am and 5pm, when the tour buses cluster in.
 
-Both weekday and weekend mornings and evenings stay calmer, so aim for right at opening or the last couple of hours before close. Spring and autumn bring the most comfortable temperatures for scrambling over rock; summer midday sun in the open valleys gets brutal fast.
+Mornings are calmer on weekdays and weekends alike, and so are summer evenings, so aim for right at opening or the last couple of hours before close. Spring and autumn bring the most comfortable temperatures for scrambling over rock; summer midday sun in the open valleys gets brutal fast.
 
 ## How to visit like a local
 
 Zelve is firmly on the tour-bus circuit now, so this isn't an undiscovered corner of Cappadocia. The trick is timing, not secrecy.
 
-- **Arrive at 8am or after 5pm.** You'll have long stretches of trail without another visitor in sight, even though the site draws heavy weekend crowds midday.
-- **Pay at the gate.** Ticket booths take cash and card; if you hold a Museum Pass Cappadocia, it typically covers entry here, confirm current validity before you go.
-- **Wear real shoes.** This is uneven, dusty rock scrambling, not paved museum flooring, trainers or hiking shoes, not sandals.
-- **Skip the guided-tour bottleneck.** Independent visitors can linger in the quieter side valleys while bus groups stick to the main path, wander left or right of the crowd for space.
+- **Arrive at 8am or, in summer, after 5pm.** You'll have long stretches of trail without another visitor in sight, even though the site draws heavy weekend crowds midday.
+- **Pay at the gate.** Ticket booths take cash and card. If you hold a Museum Pass Cappadocia, it typically covers entry here, but confirm its validity before you go.
+- **Wear real shoes.** You'll be scrambling over uneven, dusty rock. Wear trainers or hiking shoes, not sandals.
+- **Skip the guided-tour bottleneck.** Independent visitors can linger in the quieter side valleys while bus groups stick to the main path. Wander left or right of the crowd for space.
 - **The common mistake:** rushing through in 30 minutes because it's bundled into a half-day tour. Give it at least 90 minutes. The smaller passages and side chapels are easy to miss if you're moving fast.
 - **Don't climb where fencing suggests otherwise.** The rock is genuinely soft and still eroding; that's exactly what emptied the village in 1924.
 

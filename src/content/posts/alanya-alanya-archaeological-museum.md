@@ -24,68 +24,44 @@ gallery:
 place:
   id: ChIJX42N7Zyi3BQRxg5SQR3tnRY
   name: Alanya Archaeological Museum
-  address: 'Saray, İsmet Hilmi Balcı Cd. No:2, 07400, 07400 Alanya/Antalya, Türkiye'
+  address: Saray, İsmet Hilmi Balcı Cd. No:2, 07400, 07400 Alanya/Antalya, Türkiye
   rating: 4.6
   userRatingsTotal: 2269
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1629719350083718854&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1629719350083718854&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.5439422
   lng: 31.988886699999995
   phone: +90 242 513 12 28
-  openingHours:
-    - 'Monday: 8:30 AM – 10:00 PM'
-    - 'Tuesday: 8:30 AM – 10:00 PM'
-    - 'Wednesday: 8:30 AM – 10:00 PM'
-    - 'Thursday: 8:30 AM – 10:00 PM'
-    - 'Friday: 8:30 AM – 10:00 PM'
-    - 'Saturday: 8:30 AM – 10:00 PM'
-    - 'Sunday: 8:30 AM – 10:00 PM'
+  hoursOmitted: 'closing time changes with the season: 9:30 PM June to September, 5:30 PM October to April'
 tags:
   - alanya
   - museum
-quickAnswer: >-
-  Alanya Archaeological Museum, near the harbor at İsmet Hilmi Balcı Caddesi, is
-  a compact but rewarding stop for Roman-era statuary, mosaics and jewelry
-  pulled from sites across the region. It's open daily 8:30am–10pm, so evenings
-  after the beach crowds thin out are a good bet. Budget 45–60 minutes; pair it
-  with a walk to the nearby harbor or up to Alanya Castle.
+quickAnswer: Alanya Archaeological Museum, near the harbor at İsmet Hilmi Balcı Caddesi, is a compact but rewarding stop for Roman-era statuary, mosaics and jewelry pulled from sites across the region. It opens at 8:30am every day. From June to September it stays open until 9:30pm, so evenings after the beach crowds thin out are a good bet. From October to April it closes at 5:30pm. Budget 45–60 minutes; pair it with a walk to the nearby harbor or up to Alanya Castle.
 faq:
   - q: How long should I spend at Alanya Archaeological Museum?
-    a: >-
-      Most visitors need 45–60 minutes to see the collection properly; it's
-      compact rather than sprawling.
+    a: Most visitors need 45–60 minutes to see the collection properly; it's compact rather than sprawling.
   - q: What are the opening hours?
-    a: >-
-      It's open daily from 8:30am to 10pm, with no weekly closing day listed —
-      unusually long hours for a museum, giving flexibility for evening visits.
+    a: It opens at 8:30am every day of the week. It closes at 9:30pm from June to September and at 5:30pm from October to April.
   - q: How do I get there without a car?
-    a: >-
-      It's a 10–15 minute walk from the harbor and Damlataş Beach area; from
-      farther hotels, take a local dolmuş minibus or taxi along the coastal
-      road.
+    a: It's a 10–15 minute walk from the harbor and Damlataş Beach area; from farther hotels, take a local dolmuş minibus or taxi along the coastal road.
   - q: When is the quietest time to visit?
-    a: >-
-      Later afternoon or evening, after most guided tours have already moved
-      through earlier in the day as part of castle-and-harbor itineraries.
+    a: Later in the afternoon, or on a summer evening, after most guided tours have moved through as part of their castle-and-harbor itineraries.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      The Red Tower (Kızıl Kule), the old harbor, Alanya Castle's lower walls,
-      and Damlataş Cave are all within easy walking distance.
+    a: The Red Tower (Kızıl Kule), the old harbor, Alanya Castle's lower walls, and Damlataş Cave are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-24'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
 
-You don't come to this museum for scale, you come for concentration. Every case holds something worth stopping for: a marble Herakles statuette, chunky Roman-era gold rings, glass unguentaria still faintly iridescent after two thousand years underground.
+You don't come to this museum for scale. You come for concentration. Every case holds something worth stopping for: a marble Herakles statuette, chunky Roman-era gold rings, glass unguentaria still faintly iridescent after two thousand years underground.
 
 The collection draws from digs across the Alanya region, so you're seeing objects that never left the area they were made in. That local specificity is what makes the visit feel grounded rather than generic.
 
 ## What you'll see inside
 
-The layout is small enough to absorb in one loop, which works in the museum's favor, nothing here feels padded. Expect Roman sarcophagi with carved garlands, fragments of mosaic floor, coins, oil lamps, and a run of ethnographic displays covering Ottoman-era domestic life.
+The layout is small enough to absorb in one loop, which works in the museum's favor. Nothing here feels padded. Expect Roman sarcophagi with carved garlands, fragments of mosaic floor, coins, oil lamps, and a run of ethnographic displays covering Ottoman-era domestic life.
 
 The jewelry cases tend to hold people longest. Fine gold earrings and necklace clasps, some barely bigger than a fingernail, sit under glass with lighting good enough to actually see the granulation work.
 
@@ -95,23 +71,23 @@ Labels are in Turkish and English, generally enough context to place each piece 
 
 The museum sits in the Saray neighborhood on İsmet Hilmi Balcı Caddesi, a short walk inland from Alanya's harbor and the Red Tower (Kızıl Kule). If you're staying along the harbor or Damlataş Beach, it's a flat, walkable 10–15 minutes.
 
-From farther-flung hotels along Cleopatra Beach or the eastern coast strip, a taxi or the local dolmuş minibuses running along the coastal road are the easiest options. Ask your hotel which dolmuş stop is closest, routes shift slightly season to season.
+From farther-flung hotels along Cleopatra Beach or the eastern coast strip, a taxi or the local dolmuş minibuses running along the coastal road are the easiest options. Ask your hotel which dolmuş stop is closest, as routes shift slightly from season to season.
 
 ## When to go
 
-Hours run 8:30am to 10pm every day of the week, which is unusually long for a museum and gives you real flexibility. Midday in July and August, the museum works well as an air-conditioned break from the beach heat outside.
+The museum opens at 8:30am every day of the week. From June to September it stays open until 9:30pm, which is unusually late for a museum. From October to April it closes at 5:30pm. Midday in July and August, the museum works well as an air-conditioned break from the beach heat outside.
 
-Evenings after 6pm tend to be calmer, since most tour groups build the museum into morning castle-and-harbor itineraries. If you're after a quieter room to actually read the labels, aim later in the day.
+Summer evenings after 6pm tend to be calmer, since most tour groups build the museum into morning castle-and-harbor itineraries. If you're after a quieter room to actually read the labels, aim later in the day.
 
 ## How to visit like a local
 
 This is a well-known stop on Alanya's sightseeing circuit, not an undiscovered pick, so a little timing goes a long way toward a better visit.
 
-- **Go late afternoon or evening.** With hours extending to 10pm, you can dodge the mid-morning tour-bus wave that hits right after the castle opens.
+- **Go late in the afternoon, or on a summer evening.** You'll miss the mid-morning tour-bus wave that hits right after the castle opens.
 - **Pay by card or cash**. Both are standard at Turkish museum ticket counters, but carrying some small cash covers any card-reader hiccups.
 - **Skip the guided-tour scrum.** Independent visitors move at their own pace through the small rooms; large groups can bottleneck the jewelry cases.
 - **Combine it with the harbor.** Locals treat this as one stop on a walking loop that includes the Red Tower and the old harbor, rather than a standalone destination. Plan your visit the same way and you'll use your time better.
-- **Mind the tourist mistake:** rushing through in fifteen minutes. The museum rewards a slower pace, spend real time at the jewelry and sarcophagus rooms rather than speed-walking to the exit.
+- **Mind the tourist mistake:** rushing through in fifteen minutes. The museum rewards a slower pace. Spend real time in the jewelry and sarcophagus rooms rather than speed-walking to the exit.
 
 Tickets are typically bought on-site; if Turkey's Museum Pass is something you're already carrying for other regional sites, check whether it covers entry here before you go, since coverage and pricing can change year to year.
 

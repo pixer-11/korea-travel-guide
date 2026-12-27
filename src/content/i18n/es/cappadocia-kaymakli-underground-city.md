@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cappadocia-kaymakli-underground-city
-srcHash: '45053620cb44'
+srcHash: '5c24aca1b3e8'
 title: 'Ciudad subterránea de Kaymaklı: guía de viaje por Capadocia (4.7★)'
-description: Bajo la localidad de Kaymaklı, en Capadocia y a unos 20km al sur de Nevşehir, se esconde esta ciudad subterránea, abierta todos los días de 8:00 AM a 7:15 PM. Con 4.7★ (21,206 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
-quickAnswer: La ciudad subterránea de Kaymaklı se extiende bajo la localidad del mismo nombre, en Capadocia, a unos 20km al sur de Nevşehir, y abre todos los días de 8:00 AM a 7:15 PM. Entre semana es cuando hay más tranquilidad. Los fines de semana, entre las 10am y las 5pm, los grupos organizados llenan los túneles, así que lo ideal es llegar antes de las 10am o después de las 5pm.
+description: Bajo la localidad de Kaymaklı, en Capadocia y a unos 20km al sur de Nevşehir, se esconde esta ciudad subterránea, abierta todos los días a partir de las 8:00 AM. Con 4.7★ (21,206 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
+quickAnswer: La ciudad subterránea de Kaymaklı se extiende bajo la localidad del mismo nombre, en Capadocia, a unos 20km al sur de Nevşehir, y abre todos los días a las 8:00 AM. Cierra a las 7:00 PM de abril a septiembre y a las 5:00 PM de octubre a marzo. Entre semana es cuando hay más tranquilidad. Los fines de semana, entre las 10am y las 5pm, los grupos organizados llenan los túneles, así que lo ideal es llegar antes de las 10am o, en verano, después de las 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la ciudad subterránea de Kaymaklı?
-    a: Entre semana hay más calma durante todo el horario de apertura (de 8am a 7pm). Los fines de semana conviene evitar la franja de 10am a 5pm, cuando los grupos organizados abarrotan los estrechos pasadizos; lo mejor es llegar a la apertura, a las 8:00 AM, o después de las 5pm.
+    a: Entre semana hay más calma durante todo el día. Los fines de semana conviene evitar la franja de 10am a 5pm. Es cuando los grupos organizados abarrotan los estrechos pasadizos, así que lo mejor es llegar a la apertura, a las 8:00 AM, o, de abril a septiembre, después de las 5pm.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de la semana de 8:00 AM a 7:15 PM.
+    a: Abre todos los días de la semana a las 8:00 AM. Cierra a las 7:00 PM de abril a septiembre y a las 5:00 PM de octubre a marzo. La taquilla cierra 45 minutos antes.
   - q: ¿Cuánto dura la visita?
     a: La mayoría de la gente dedica entre 45 minutos y una hora a seguir el circuito señalizado de sentido único por los cuatro niveles abiertos. Si también piensa ir a Derinkuyu, a unos 9km al sur, reserve más tiempo.
   - q: ¿Cómo se llega sin coche?
@@ -41,9 +41,9 @@ Deténgase junto a una de esas piedras rodantes y fíjese en lo estrecho que es 
 
 ## Cómo esquivar los autocares bajo tierra
 
-Es uno de los lugares más concurridos de Capadocia, y aquí abajo las aglomeraciones se notan en el cuerpo. Por los pasadizos solo cabe una persona a la vez, de modo que, cuando un grupo de cuarenta viene en sentido contrario, todo el mundo se pega a la pared y espera.
+Es uno de los lugares más concurridos de Capadocia, y aquí abajo las aglomeraciones se notan en el cuerpo. Por los pasadizos solo cabe una persona a la vez, de modo que, cuando un grupo de cuarenta llega a un pasadizo estrecho, todos los que van detrás tienen que esperar.
 
-Entre semana hay más calma durante todo el horario de apertura, de 8am a 7pm. Los fines de semana la cosa se complica, porque las grandes excursiones de un día llegan entre las 10am y las 5pm, así que conviene evitar esa franja. Si llega justo a las 8:00 AM o después de las 5pm (el cierre es a las 7:15 PM), a menudo tendrá una sala para usted solo.
+Entre semana hay más calma, y así se mantiene durante todo el día. Los fines de semana la cosa se complica, porque las grandes excursiones de un día llegan entre las 10am y las 5pm, así que conviene evitar esa franja. Si llega justo a las 8:00 AM, a menudo tendrá una sala para usted solo. De abril a septiembre también puede venir después de las 5pm, ya que las puertas se cierran a las 7:00 PM. De octubre a marzo se cierran a las 5:00 PM.
 
 ## Cómo recorrer los túneles sin provocar atascos
 

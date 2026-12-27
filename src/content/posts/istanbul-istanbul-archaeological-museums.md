@@ -1,6 +1,6 @@
 ---
 title: 'Istanbul Archaeological Museums: Travel Guide (4.6★)'
-description: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am to 6:30pm. 4.6★ (22,131 reviews). What visitors say, hours, and tips.
+description: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am. 4.6★ (22,131 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Istanbul
 category: attraction
@@ -35,12 +35,14 @@ place:
   phone: +90 212 520 77 40
   busyness:
     updated: 2026-08-28T00:00:00.000Z
-    weekdayQuiet: [9]
+    weekdayQuiet:
+      - 9
     weekdayBusy:
       - 13
       - 14
       - 15
-    weekendQuiet: [9]
+    weekendQuiet:
+      - 9
     weekendBusy:
       - 12
       - 13
@@ -49,19 +51,11 @@ place:
       - 16
       - 17
     venueId: ven_4d374652367853766a544b52516879352d7257436462514a496843
-  openingHours:
-    - 'Monday: 9:00 AM – 6:30 PM'
-    - 'Tuesday: 9:00 AM – 6:30 PM'
-    - 'Wednesday: 9:00 AM – 6:30 PM'
-    - 'Thursday: 9:00 AM – 6:30 PM'
-    - 'Friday: 9:00 AM – 6:30 PM'
-    - 'Saturday: 9:00 AM – 6:30 PM'
-    - 'Sunday: 9:00 AM – 6:30 PM'
-  hoursSource: https://muze.gov.tr/muze-detay?DistId=IAR&SectionId=IAR01
+  hoursOmitted: 'closing time changes with the season: 6:30 PM in winter, 10 PM May to September'
 tags:
   - istanbul
   - museum
-quickAnswer: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am to 6:30pm. Weekends get packed between 12pm and 6pm, so aim for a weekday morning instead. The ticket office closes at 5:30pm. Budget two to three hours for the three buildings and the sarcophagus halls, especially the Alexander Sarcophagus.
+quickAnswer: The Istanbul Archaeological Museums sit in Cankurtaran, tucked into the outer gardens of Topkapı Palace in Fatih, and are open daily from 9am. Weekends get packed between 12pm and 6pm, so aim for a weekday morning instead. They close at 6:30pm in winter and at 10pm from May to September, and the ticket office shuts an hour earlier. Budget two to three hours for the three buildings and the sarcophagus halls, especially the Alexander Sarcophagus.
 faq:
   - q: How do I get to the Istanbul Archaeological Museums?
     a: They're in Cankurtaran, Fatih, just inside the outer gardens below Topkapı Palace. The closest tram stop is Gülhane on the T1 line, about a 5-10 minute walk through Gülhane Park.
@@ -95,7 +89,7 @@ Give this hall real time. The surrounding rooms hold sarcophagi from Sidon, roya
 
 - Alexander Sarcophagus and the Sidon necropolis finds
 - Ephesus and Aphrodisias statuary halls
-- Istanbul Through the Ages exhibit on the ground floor
+- Lion statue from the Mausoleum at Halicarnassus
 - Tiled Kiosk (Çinili Köşk), the Ottoman ceramics building
 - Ancient Orient Museum, with Babylonian glazed-brick reliefs
 
@@ -107,7 +101,7 @@ The Ancient Orient Museum, smaller and often quieter, holds Hittite treaties, Ba
 
 ## Pacing your visit
 
-Plan for two to three hours if you want to see all three buildings properly, less if you're only chasing the Alexander Sarcophagus. The complex connects easily to a half-day loop with Topkapı Palace and Gülhane Park.
+Plan for two to three hours if you want to see all three buildings properly, less if you're only chasing the Alexander Sarcophagus. Some rooms are closed while the displays are rearranged, among them the hall of columned sarcophagi and the annex galleries on Istanbul through the ages, Cyprus, Syria and Palestine. The complex connects easily to a half-day loop with Topkapı Palace and Gülhane Park.
 
 Weekends tend to be busier, so a weekday visit or an early morning start gives you noticeably more breathing room in front of the big sarcophagi.
 
@@ -119,4 +113,4 @@ Unlike the nearby mosques, the museums have no dress code, so you can skip the s
 
 Cross over anyway. It's included in the same ticket and it's one of the highlights, not an add-on.
 
-The ticket office closes at 5:30pm and the museum at 6:30pm, every day of the week. With two to three hours to fill, that means arriving by mid-afternoon at the latest, and a weekday morning is the best time to have the sarcophagus hall almost to yourself.
+The museums open at 9am every day of the week. In winter the ticket office closes at 5:30pm and the museums at 6:30pm, so with two to three hours to fill you need to arrive by mid-afternoon at the latest. From May to September they stay open until 10pm, with tickets sold until 9pm. A weekday morning is the best time to have the sarcophagus hall almost to yourself.

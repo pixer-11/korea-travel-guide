@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kas-lycian-civilization-museum
-srcHash: '56fb3cf58440'
+srcHash: '533f804740c4'
 title: 'Museo de la Civilización Licia: guía de viaje desde Kaş (4,7★)'
-description: 'El Museo de la Civilización Licia se encuentra en Büyükkum, a las afueras de Demre (a una hora aproximadamente de Kaş), y abre todos los días de 8:30 a 19:00. 4,7★ (1.985 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de la Civilización Licia se encuentra en Büyükkum, a las afueras de Demre (a una hora aproximadamente de Kaş), y abre todos los días de 8:30 a 19:00. Reserve entre 45 y 60 minutos para recorrer esta colección compacta pero muy bien curada de sarcófagos, monedas e inscripciones licias. Conviene ir por la mañana, antes de que lleguen los autobuses turísticos que se dirigen a Myra y a la Iglesia de San Nicolás, ambas cercanas.
+description: 'El Museo de la Civilización Licia se encuentra en Büyükkum, a las afueras de Demre (a una hora aproximadamente de Kaş), y abre todos los días a las 8:30. 4,7★ (1.985 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo de la Civilización Licia se encuentra en Büyükkum, a las afueras de Demre (a una hora aproximadamente de Kaş), y abre todos los días a las 8:30. Cierra a las 19:00 de abril a octubre y a las 17:30 de noviembre a marzo. Reserve entre 45 y 60 minutos para recorrer esta colección compacta pero muy bien curada de sarcófagos, monedas e inscripciones licias. Conviene ir por la mañana, antes de que lleguen los autobuses turísticos que se dirigen a Myra y a la Iglesia de San Nicolás, ambas cercanas.
 faq:
   - q: ¿A qué distancia está el Museo de la Civilización Licia desde Kaş?
     a: Entre 45 minutos y una hora en coche o dolmuş, ya que el museo se encuentra en Büyükkum, en las afueras de Demre, al este de Kaş siguiendo la carretera de la costa.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de los visitantes necesita entre 45 minutos y una hora, ya que se trata de un museo compacto y no de un espacio extenso.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días, incluidos los fines de semana, de 8:30 a 19:00, sin ningún día de cierre semanal.
+    a: Abre todos los días, incluidos los fines de semana, a las 8:30. Cierra a las 19:00 de abril a octubre y a las 17:30 de noviembre a marzo, y la taquilla cierra media hora antes.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Conviene ir durante la primera hora o dos tras la apertura, antes de que lleguen los grupos en autocar desde Kaş y Kalkan que hacen el recorrido combinado de Myra, la iglesia y el museo.
   - q: ¿Se puede combinar con otros lugares cercanos?
@@ -20,7 +20,7 @@ faq:
 
 La mayoría de los visitantes llega a Demre por la Iglesia de San Nicolás o por las tumbas rupestres de Myra, y el Museo de la Civilización Licia queda casi como algo secundario. Es un error. Se trata de un espacio pequeño y construido con un propósito claro, pero logra algo que los yacimientos al aire libre no pueden: explicar lo que se está viendo.
 
-El museo está en Büyükkum, en las afueras de Demre, aproximadamente a una hora en coche al este de Kaş por la carretera de la costa. La mayoría de los visitantes lo combina con Myra y con la iglesia en una excursión de un día, y la disposición del pueblo lo facilita: los tres lugares están a pocos minutos entre sí en coche o en dolmuş.
+El museo está en Büyükkum, en las afueras de Demre, aproximadamente a una hora en coche al este de Kaş por la carretera de la costa. La mayoría de los visitantes lo combina con Myra y con la iglesia en una excursión de un día, y la disposición del pueblo lo facilita: los tres lugares están a pocos minutos entre sí en coche.
 
 En el interior, la colección se organiza en torno a la civilización licia, que en su momento controló este tramo de la costa mediterránea. El recorrido pasa por fragmentos de sarcófagos tallados, relieves funerarios, monedas acuñadas con escritura licia y objetos domésticos recuperados de distintos yacimientos de la región.
 
@@ -51,7 +51,7 @@ Las salas tienen aire acondicionado, algo que conviene saber dado el calor que h
 
 ## Cuándo ir
 
-El museo mantiene el mismo horario todos los días de la semana, de 8:30 a 19:00, por lo que no hace falta planificar en torno a un día de cierre. La primavera (abril y mayo) y el principio del otoño (septiembre y octubre) ofrecen temperaturas más suaves para caminar entre los distintos puntos de Demre.
+El museo cerró por obras de renovación en febrero de 2025 y desde entonces ha vuelto a abrir sus puertas junto con las ruinas de Andriake que lo rodean. Abre todos los días de la semana a las 8:30, por lo que no hace falta tener en cuenta ningún día de cierre semanal al planificar la visita. Cierra a las 19:00 de abril a octubre y a las 17:30 de noviembre a marzo. La primavera (abril y mayo) y el principio del otoño (septiembre y octubre) ofrecen temperaturas más suaves para caminar entre los distintos puntos de Demre.
 
 En verano, conviene ir durante las primeras dos horas tras la apertura. Los grupos organizados que hacen el circuito Myra-iglesia-museo suelen llegar a media mañana, cuando arriban a la ciudad las excursiones en crucero y en autocar procedentes de Kaş y Kalkan.
 
