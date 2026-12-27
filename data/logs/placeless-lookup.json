@@ -3274,5 +3274,2757 @@
     "gate": "ok"
    }
   ]
+ },
+ "hong-kong-il-presidente": {
+  "at": "2026-12-27",
+  "query": "Il Presidente Hong Kong",
+  "results": [
+   {
+    "id": "ChIJu_Sa6Z0BBDQRoRT6taqgEc8",
+    "name": "Il Presidente",
+    "address": "M2, 13 Duddell St, Central, Hong Kong Island, Hong Kong",
+    "rating": 4.6,
+    "userRatingsTotal": 143,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14920883695513113761&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.2797821,
+    "lng": 114.1567139,
+    "openingHours": [
+     "Monday: 12:00 – 2:00 PM, 6:00 – 11:30 PM",
+     "Tuesday: 12:00 – 2:00 PM, 6:00 – 11:30 PM",
+     "Wednesday: 12:00 – 2:00 PM, 6:00 – 11:30 PM",
+     "Thursday: 12:00 – 2:00 PM, 6:00 PM – 12:00 AM",
+     "Friday: 12:00 – 2:00 PM, 6:00 PM – 12:00 AM",
+     "Saturday: 6:00 PM – 12:00 AM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "http://www.ilpresidentehk.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "hong-kong-socio": {
+  "at": "2026-12-27",
+  "query": "Socio Hong Kong",
+  "results": [
+   {
+    "id": "ChIJgSzg7AABBDQRPfJs0qSDi7g",
+    "name": "Socio Hong Kong",
+    "address": "17 Staunton St, Central, Hong Kong Island, Hong Kong",
+    "rating": 4.4,
+    "userRatingsTotal": 184,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13297867068669751869&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.2820259,
+    "lng": 114.15289089999999,
+    "openingHours": [
+     "Monday: 6:00 PM – 12:00 AM",
+     "Tuesday: 6:00 PM – 1:00 AM",
+     "Wednesday: 6:00 PM – 1:00 AM",
+     "Thursday: 6:00 PM – 2:00 AM",
+     "Friday: 6:00 PM – 2:00 AM",
+     "Saturday: 6:00 PM – 2:00 AM",
+     "Sunday: 6:00 PM – 1:00 AM"
+    ],
+    "primaryType": "bar",
+    "types": [
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+852 9799 3652",
+    "website": "https://www.sociohk.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "hong-kong-tanaka": {
+  "at": "2026-12-27",
+  "query": "TANAKA: Where to Eat Hong Kong",
+  "results": [
+   {
+    "id": "ChIJqQHoe7UBBDQRio_NHZTMTWo",
+    "name": "Tanaka HK",
+    "address": "92 Wellington St, Central, Hong Kong Island, Hong Kong",
+    "rating": 5,
+    "userRatingsTotal": 7,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7660003477754318730&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.2827895,
+    "lng": 114.1545558,
+    "openingHours": [
+     "Monday: 6:30 – 11:00 PM",
+     "Tuesday: 6:30 – 11:00 PM",
+     "Wednesday: 6:30 – 11:00 PM",
+     "Thursday: 6:30 – 11:00 PM",
+     "Friday: 6:30 – 11:00 PM",
+     "Saturday: 6:30 – 11:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+852 2122 9009",
+    "website": "https://tanakahk.com/",
+    "gate": "name mismatch — \"TANAKA: Where to Eat\" vs result name \"Tanaka HK\""
+   },
+   {
+    "id": "ChIJNx_tMKfwAzQR1vDFApIUxow",
+    "name": "Tanaka",
+    "address": "Hong Kong, New Territories, Yuen Long, 青山公路元朗段12號恆發樓地下",
+    "rating": 3.8,
+    "userRatingsTotal": 578,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=10143817828042928342&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.444237299999998,
+    "lng": 114.03153329999999,
+    "openingHours": [
+     "Monday: 12:00 – 10:30 PM",
+     "Tuesday: 12:00 – 3:30 PM, 5:30 – 10:30 PM",
+     "Wednesday: 12:00 – 3:30 PM, 5:30 – 10:30 PM",
+     "Thursday: 12:00 – 3:30 PM, 5:30 – 10:30 PM",
+     "Friday: 12:00 – 3:30 PM, 5:30 – 10:30 PM",
+     "Saturday: 12:00 – 3:30 PM, 5:30 – 10:30 PM",
+     "Sunday: 12:00 – 3:00 PM, 5:00 – 10:30 PM"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+852 2474 7874",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJLYzILgABBDQRrdCqEpCs1rs",
+    "name": "田中焼肉店​",
+    "address": "Hong Kong, Hong Kong Island, Causeway Bay, 大坑施弼街18號地下",
+    "rating": 4.4,
+    "userRatingsTotal": 22,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13535195464897056941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.2785229,
+    "lng": 114.19201869999999,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 6:00 PM – 12:00 AM",
+     "Wednesday: 6:00 PM – 12:00 AM",
+     "Thursday: 6:00 PM – 12:00 AM",
+     "Friday: 6:00 PM – 12:00 AM",
+     "Saturday: 6:00 PM – 12:00 AM",
+     "Sunday: 6:00 PM – 12:00 AM"
+    ],
+    "primaryType": "barbecue_restaurant",
+    "types": [
+     "barbecue_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+852 5241 8166",
+    "gate": "name mismatch — \"TANAKA: Where to Eat\" vs result name \"田中焼肉店​\""
+   }
+  ]
+ },
+ "hong-kong-terrace-boulud": {
+  "at": "2026-12-27",
+  "query": "Terrace Boulud: Where to Eat Hong Kong",
+  "results": [
+   {
+    "id": "ChIJBZK-1-oBBDQRO6_5VEyTncA",
+    "name": "Terrace Boulud by Mandarin Oriental",
+    "address": "25/F, Prince's Building, 10 Chater Rd, Central, Hong Kong Island, Hong Kong",
+    "rating": 4.3,
+    "userRatingsTotal": 233,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13879411582678183739&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.2811095,
+    "lng": 114.159228,
+    "openingHours": [
+     "Monday: 12:00 PM – 12:00 AM",
+     "Tuesday: 12:00 PM – 12:00 AM",
+     "Wednesday: 12:00 PM – 12:00 AM",
+     "Thursday: 12:00 PM – 12:00 AM",
+     "Friday: 12:00 PM – 12:00 AM",
+     "Saturday: 12:00 PM – 12:00 AM",
+     "Sunday: 12:00 PM – 12:00 AM"
+    ],
+    "primaryType": "french_restaurant",
+    "types": [
+     "french_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+852 2522 0111",
+    "website": "https://www.mandarinoriental.com/en/hong-kong/victoria-harbour/dine/terrace-boulud-by-mandarin-oriental",
+    "gate": "name mismatch — \"Terrace Boulud: Where to Eat\" vs result name \"Terrace Boulud by Mandarin Oriental\""
+   }
+  ]
+ },
+ "istanbul-araf": {
+  "at": "2026-12-27",
+  "query": "Araf: Where to Eat Istanbul",
+  "results": [
+   {
+    "id": "ChIJxUyUAoTHyhQRvHcXuQDSu14",
+    "name": "Araf İstanbul",
+    "address": "19 Mayıs Mahallesi Sümer Sokak Sümko N Blok No:1 AG, 19 Mayıs, E İç Kapı No:2, 34742 Kadıköy/İstanbul, Türkiye",
+    "rating": 4.7,
+    "userRatingsTotal": 537,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6826280560757274556&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.9788241,
+    "lng": 29.093353899999997,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 7:00 – 10:00 PM",
+     "Thursday: 7:00 – 10:00 PM",
+     "Friday: 7:00 – 10:00 PM",
+     "Saturday: 12:00 – 4:00 PM, 7:00 – 10:00 PM",
+     "Sunday: 12:00 – 4:00 PM, 7:00 – 10:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://app.resnuo.com/araf-istanbul",
+    "gate": "name mismatch — \"Araf: Where to Eat\" vs result name \"Araf İstanbul\""
+   },
+   {
+    "id": "ChIJhX0rzM-5yhQRY0dHbpzBl4I",
+    "name": "Ararat Terrace Restaurant & Rooftop",
+    "address": "Sultan Ahmet, Torun Sk. no : 3 D:101, 34400 Fatih/İstanbul, Türkiye",
+    "rating": 4.8,
+    "userRatingsTotal": 5813,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9410202824023164771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.0051184,
+    "lng": 28.978609099999996,
+    "openingHours": [
+     "Monday: 10:00 AM – 11:30 PM",
+     "Tuesday: 10:00 AM – 11:30 PM",
+     "Wednesday: 10:00 AM – 11:30 PM",
+     "Thursday: 10:00 AM – 11:30 PM",
+     "Friday: 10:00 AM – 11:30 PM",
+     "Saturday: 10:00 AM – 11:30 PM",
+     "Sunday: 10:00 AM – 11:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "hookah_bar",
+     "cafe",
+     "pub",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 534 299 94 14",
+    "gate": "name mismatch — \"Araf: Where to Eat\" vs result name \"Ararat Terrace Restaurant & Rooftop\""
+   },
+   {
+    "id": "ChIJkUoOdyC6yhQRvLIvOquAMbo",
+    "name": "Araf Coffee LAB",
+    "address": "Ali Kuşçu, At Pazarı Meydanı Sk. 10/A, 34083 Fatih/İstanbul, Türkiye",
+    "rating": 4.5,
+    "userRatingsTotal": 212,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13416646237817385660&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.0184243,
+    "lng": 28.9529028,
+    "openingHours": [
+     "Monday: 1:30 PM – 1:00 AM",
+     "Tuesday: 1:30 PM – 1:00 AM",
+     "Wednesday: 1:30 PM – 1:00 AM",
+     "Thursday: 1:30 PM – 1:00 AM",
+     "Friday: 1:30 PM – 1:30 AM",
+     "Saturday: 1:30 PM – 1:30 AM",
+     "Sunday: 1:30 PM – 1:30 AM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 537 284 71 41",
+    "gate": "name mismatch — \"Araf: Where to Eat\" vs result name \"Araf Coffee LAB\""
+   }
+  ]
+ },
+ "istanbul-corvino": {
+  "at": "2026-12-27",
+  "query": "Corvino: Where to Eat Istanbul",
+  "results": [
+   {
+    "id": "ChIJOUj69sXHyhQRU2Uu7dA-WrQ",
+    "name": "Corvino Suadiye",
+    "address": "Bostancı, Bağdat Cad. No:492, 34744 Kadıköy/İstanbul, Türkiye",
+    "rating": 4.9,
+    "userRatingsTotal": 347,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12995768741784347987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.955678899999995,
+    "lng": 29.0898368,
+    "openingHours": [
+     "Monday: 12:00 PM – 12:30 AM",
+     "Tuesday: 12:00 PM – 12:30 AM",
+     "Wednesday: 12:00 PM – 12:30 AM",
+     "Thursday: 12:00 PM – 12:30 AM",
+     "Friday: 12:00 PM – 12:30 AM",
+     "Saturday: 12:00 PM – 12:30 AM",
+     "Sunday: 12:00 PM – 12:30 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 540 544 92 92",
+    "website": "https://www.corvino.bar/",
+    "gate": "name mismatch — \"Corvino: Where to Eat\" vs result name \"Corvino Suadiye\""
+   }
+  ]
+ },
+ "istanbul-lina-anatolian": {
+  "at": "2026-12-27",
+  "query": "Lina Anatolian Istanbul",
+  "results": [
+   {
+    "id": "ChIJWVuihkK3yhQRLA7jTgFO8PY",
+    "name": "Lina Anatolian Kitchen",
+    "address": "The Maestro Hotel, Pürtelaş Hasan Efendi, Meclis-i Mebusan Cd. No: 45 Teras Kat, 34427 Beyoğlu/İstanbul, Türkiye",
+    "rating": 4.9,
+    "userRatingsTotal": 48,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17793807895266266668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.030223,
+    "lng": 28.988325000000003,
+    "openingHours": [
+     "Monday: 12:00 PM – 1:00 AM",
+     "Tuesday: 12:00 PM – 1:00 AM",
+     "Wednesday: 12:00 PM – 1:00 AM",
+     "Thursday: 12:00 PM – 1:00 AM",
+     "Friday: 12:00 PM – 1:00 AM",
+     "Saturday: 12:00 PM – 1:00 AM",
+     "Sunday: 12:00 PM – 1:00 AM"
+    ],
+    "primaryType": "turkish_restaurant",
+    "types": [
+     "turkish_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 212 825 00 00",
+    "website": "https://linaanatolian.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "istanbul-little-pika": {
+  "at": "2026-12-27",
+  "query": "Little Pika Istanbul",
+  "results": [
+   {
+    "id": "ChIJp-ro7XnHyhQRxEbyzcLP2ao",
+    "name": "Little Pika",
+    "address": "Suadiye, Plaj Yolu Sk. 12A, 34740 Kadıköy/İstanbul, Türkiye",
+    "rating": 4.8,
+    "userRatingsTotal": 145,
+    "priceLevel": 4,
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "googleMapsUrl": "https://maps.google.com/?cid=12311099491979773636&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.957578,
+    "lng": 29.0810371,
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 533 899 12 12",
+    "gate": "closed (businessStatus=CLOSED_PERMANENTLY)"
+   }
+  ]
+ },
+ "istanbul-mabou": {
+  "at": "2026-12-27",
+  "query": "Mabou Istanbul",
+  "results": [
+   {
+    "id": "ChIJm91zSNm5yhQReOZpCfGiygs",
+    "name": "Restaurant Mabou",
+    "address": "Asmalı Mescit, General Yazgan Sk. 8b, 34430 Beyoğlu/İstanbul, Türkiye",
+    "rating": 4.7,
+    "userRatingsTotal": 339,
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "googleMapsUrl": "https://maps.google.com/?cid=849670635841513080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.0290745,
+    "lng": 28.9739693,
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 546 936 08 32",
+    "gate": "closed (businessStatus=CLOSED_PERMANENTLY)"
+   }
+  ]
+ },
+ "istanbul-sakhalin": {
+  "at": "2026-12-27",
+  "query": "Sakhalin Istanbul",
+  "results": [
+   {
+    "id": "ChIJPxnFK-m3yhQRafVlOfjVppo",
+    "name": "Sakhalin İstanbul",
+    "address": "Levazım, Koru Sk., 34340 Beşiktaş/İstanbul, Türkiye",
+    "rating": 4.9,
+    "userRatingsTotal": 2369,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11143829590066460009&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.0673901,
+    "lng": 29.0177008,
+    "openingHours": [
+     "Monday: 12:00 PM – 12:00 AM",
+     "Tuesday: 12:00 PM – 12:00 AM",
+     "Wednesday: 12:00 PM – 12:00 AM",
+     "Thursday: 12:00 PM – 12:00 AM",
+     "Friday: 12:00 PM – 12:00 AM",
+     "Saturday: 12:00 PM – 12:00 AM",
+     "Sunday: 12:00 PM – 12:00 AM"
+    ],
+    "primaryType": "seafood_restaurant",
+    "types": [
+     "seafood_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 530 811 88 88",
+    "website": "https://sakhalin.rest/istanbul/tr",
+    "gate": "ok"
+   }
+  ]
+ },
+ "istanbul-spago-istanbul": {
+  "at": "2026-12-27",
+  "query": "Spago Istanbul",
+  "results": [
+   {
+    "id": "ChIJGZlytg23yhQRcj2LMBYXea0",
+    "name": "Spago Istanbul by Wolfgang Puck",
+    "address": "The St. Regis Istanbul, Harbiye, Mim Kemal Öke Cd. No:35, 34365 Şişli/İstanbul, Türkiye",
+    "rating": 4,
+    "userRatingsTotal": 1405,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12500047624814673266&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.04782970000001,
+    "lng": 28.992796499999997,
+    "openingHours": [
+     "Monday: 3:00 PM – 2:00 AM",
+     "Tuesday: 3:00 PM – 2:00 AM",
+     "Wednesday: 3:00 PM – 2:00 AM",
+     "Thursday: 3:00 PM – 2:00 AM",
+     "Friday: 3:00 PM – 2:00 AM",
+     "Saturday: 3:00 PM – 2:00 AM",
+     "Sunday: 3:00 PM – 2:00 AM"
+    ],
+    "primaryType": "californian_restaurant",
+    "types": [
+     "californian_restaurant",
+     "cocktail_bar",
+     "american_restaurant",
+     "restaurant",
+     "food",
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 212 368 08 08",
+    "website": "https://www.marriott.com/en-us/hotels/istxr-the-st-regis-istanbul/dining/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "izmir-scappi": {
+  "at": "2026-12-27",
+  "query": "Scappi: Where to Eat Izmir",
+  "results": [
+   {
+    "id": "ChIJTfJVmfnYuxQRePr6DzWVwmQ",
+    "name": "Scappi",
+    "address": "Alsancak, Gazi Osman Paşa Blv. No:1, 35210 Konak/İzmir, Türkiye",
+    "rating": 4.3,
+    "userRatingsTotal": 816,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7260529604408572536&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 38.427720099999995,
+    "lng": 27.1356489,
+    "openingHours": [
+     "Monday: 5:00 PM – 1:30 AM",
+     "Tuesday: 5:00 PM – 1:30 AM",
+     "Wednesday: 5:00 PM – 1:30 AM",
+     "Thursday: 5:00 PM – 1:30 AM",
+     "Friday: 5:00 PM – 1:30 AM",
+     "Saturday: 5:00 PM – 1:30 AM",
+     "Sunday: 5:00 PM – 1:30 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+90 530 609 13 19",
+    "website": "https://restaurantsandbars.accor.com/fr/restaurant/A5A6_R003?utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps",
+    "gate": "ok"
+   }
+  ]
+ },
+ "jakarta-esa": {
+  "at": "2026-12-27",
+  "query": "Esa: Where to Eat Jakarta",
+  "results": [
+   {
+    "id": "ChIJadVPFf8dai4RRM83ZusjgqM",
+    "name": "Café Batavia",
+    "address": "Jl. Kali Besar Timur 4 No.14, RT.7/RW.6, Pinangsia, Kec. Taman Sari, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11110, Indonesia",
+    "rating": 4.5,
+    "userRatingsTotal": 9803,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11782019069093859140&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.1343676,
+    "lng": 106.8127353,
+    "openingHours": [
+     "Monday: 9:00 AM – 12:00 AM",
+     "Tuesday: 9:00 AM – 12:00 AM",
+     "Wednesday: 9:00 AM – 12:00 AM",
+     "Thursday: 9:00 AM – 12:00 AM",
+     "Friday: 9:00 AM – 1:00 AM",
+     "Saturday: 7:00 AM – 1:00 AM",
+     "Sunday: 7:00 AM – 12:00 AM"
+    ],
+    "primaryType": "indonesian_restaurant",
+    "types": [
+     "indonesian_restaurant",
+     "fine_dining_restaurant",
+     "fusion_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+62 21 6915534",
+    "website": "http://www.cafebatavia.com/",
+    "gate": "name mismatch — \"Esa: Where to Eat\" vs result name \"Café Batavia\""
+   },
+   {
+    "id": "ChIJZ3XYYj70aS4RyDFzTQx4BFY",
+    "name": "Lara Djonggrang",
+    "address": "RSVP only at 0811-9108-966, Jl. Teuku Cik Ditiro No.4, RT.3/RW.2, Gondangdia, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10350, Indonesia",
+    "rating": 4.5,
+    "userRatingsTotal": 2231,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6198210981402980808&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.194135999999999,
+    "lng": 106.836232,
+    "openingHours": [
+     "Monday: 11:00 AM – 11:00 PM",
+     "Tuesday: 11:00 AM – 11:00 PM",
+     "Wednesday: 11:00 AM – 11:00 PM",
+     "Thursday: 11:00 AM – 11:00 PM",
+     "Friday: 11:00 AM – 11:00 PM",
+     "Saturday: 11:00 AM – 11:00 PM",
+     "Sunday: 11:00 AM – 11:00 PM"
+    ],
+    "primaryType": "indonesian_restaurant",
+    "types": [
+     "indonesian_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+62 811-9108-966",
+    "website": "http://www.tuguhotels.com/restaurants/jakarta/laradjonggrang/",
+    "gate": "name mismatch — \"Esa: Where to Eat\" vs result name \"Lara Djonggrang\""
+   },
+   {
+    "id": "ChIJ_02K8JbxaS4RX9G3vNqXim8",
+    "name": "PA.SO.LA Restaurant",
+    "address": "Sudirman Central Business District (SCBD, Jl. Jend. Sudirman kav 52-53, RT.5/RW.3, Senayan, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12190, Indonesia",
+    "rating": 4.6,
+    "userRatingsTotal": 571,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=8037403450720899423&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -6.2235233,
+    "lng": 106.80973019999999,
+    "openingHours": [
+     "Monday: 6:30 AM – 10:00 PM",
+     "Tuesday: 6:30 AM – 10:00 PM",
+     "Wednesday: 6:30 AM – 10:00 PM",
+     "Thursday: 6:30 AM – 10:00 PM",
+     "Friday: 6:30 AM – 10:00 PM",
+     "Saturday: 6:30 AM – 10:00 PM",
+     "Sunday: 6:30 AM – 10:00 PM"
+    ],
+    "primaryType": "buffet_restaurant",
+    "types": [
+     "buffet_restaurant",
+     "fine_dining_restaurant",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+62 21 25501993",
+    "website": "https://www.ritzcarlton.com/en/hotels/jktrt-the-ritz-carlton-jakarta-pacific-place/dining/?scid=feed67b0-9a2f-4de1-8df6-114544116108",
+    "gate": "name mismatch — \"Esa: Where to Eat\" vs result name \"PA.SO.LA Restaurant\""
+   }
+  ]
+ },
+ "kuala-lumpur-bobby-s-burgers": {
+  "at": "2026-12-27",
+  "query": "Bobby's Burgers Kuala Lumpur",
+  "results": [
+   {
+    "id": "ChIJAZgPdvs3zDERA6KnouHpRUw",
+    "name": "Bobby's Burgers",
+    "address": "C.59.0 Level Concourse, The Exchange TRX, Tun Razak Exchange, Persiaran TRX, Imbi, 55188 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.8,
+    "userRatingsTotal": 1970,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5496056075581366787&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1426493,
+    "lng": 101.7179938,
+    "openingHours": [
+     "Monday: 10:00 AM – 10:00 PM",
+     "Tuesday: 10:00 AM – 10:00 PM",
+     "Wednesday: 10:00 AM – 10:00 PM",
+     "Thursday: 10:00 AM – 10:00 PM",
+     "Friday: 10:00 AM – 10:00 PM",
+     "Saturday: 10:00 AM – 10:00 PM",
+     "Sunday: 10:00 AM – 10:00 PM"
+    ],
+    "primaryType": "hamburger_restaurant",
+    "types": [
+     "hamburger_restaurant",
+     "american_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "ok"
+   }
+  ]
+ },
+ "kuala-lumpur-jalinan": {
+  "at": "2026-12-27",
+  "query": "Jalinan Kuala Lumpur",
+  "results": [
+   {
+    "id": "ChIJ4fAVs5JJzDERP4fMJBCVGsQ",
+    "name": "Jalinan",
+    "address": "3, Lorong Datuk Sulaiman 7, Taman Tun Dr Ismail, 60000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.5,
+    "userRatingsTotal": 193,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14130770677397751615&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1494163,
+    "lng": 101.63024240000001,
+    "openingHours": [
+     "Monday: 6:00 – 11:00 PM",
+     "Tuesday: 6:00 – 11:00 PM",
+     "Wednesday: Closed",
+     "Thursday: 6:00 – 11:00 PM",
+     "Friday: Closed",
+     "Saturday: 12:00 – 4:00 PM, 6:00 – 11:00 PM",
+     "Sunday: 12:00 – 4:00 PM, 6:00 – 11:00 PM"
+    ],
+    "primaryType": "noodle_shop",
+    "types": [
+     "noodle_shop",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+60 11-5944 3279",
+    "website": "http://www.jalinankl.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "kuala-lumpur-kapitan-s-club": {
+  "at": "2026-12-27",
+  "query": "Kapitan's Club Kuala Lumpur",
+  "results": [
+   {
+    "id": "ChIJze0aZPxJzDERmnSjraJL8wE",
+    "name": "Kapitan's Club",
+    "address": "Level 3, Yap Ah Shak House, 17, Jalan Yap Ah Shak, Chow Kit, 50300 Wilayah Persekutuan, Federal Territory of Kuala Lumpur, Malaysia",
+    "rating": 4.4,
+    "userRatingsTotal": 12,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=140539175448573082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1579185,
+    "lng": 101.7005337,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 12:00 – 10:00 PM",
+     "Wednesday: 12:00 – 10:00 PM",
+     "Thursday: 12:00 – 10:00 PM",
+     "Friday: 12:00 – 10:00 PM",
+     "Saturday: 12:00 – 10:00 PM",
+     "Sunday: 12:00 – 10:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "bar",
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+60 18-268 0656",
+    "website": "https://www.kapitansclub.co/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "kuala-lumpur-merdeka-grill-park-hyatt-kuala-lumpur": {
+  "at": "2026-12-27",
+  "query": "Merdeka Grill (Park Hyatt Kuala Lumpur): Travel Guide Kuala Lumpur",
+  "results": [
+   {
+    "id": "ChIJ68HHqsdJzDERqpqKFXOeDv0",
+    "name": "Merdeka Grill",
+    "address": "Level 75, Park Hyatt Kuala Lumpur, KL118, Presint Merdeka 118, 50118 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.6,
+    "userRatingsTotal": 421,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=18234686158389549738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1418445,
+    "lng": 101.7006433,
+    "openingHours": [
+     "Monday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+     "Tuesday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+     "Wednesday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+     "Thursday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+     "Friday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+     "Saturday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+     "Sunday: 12:00 – 3:00 PM, 6:00 – 10:30 PM"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+60 3-2303 2721",
+    "website": "https://www.hyatt.com/park-hyatt/en-US/kulph-park-hyatt-kuala-lumpur/dining/merdeka-grill",
+    "gate": "ok"
+   }
+  ]
+ },
+ "kuala-lumpur-sabato-s-kimpton-naluria-kl": {
+  "at": "2026-12-27",
+  "query": "Sabato's (Kimpton Naluria KL) Kuala Lumpur",
+  "results": [
+   {
+    "id": "ChIJ-fnDKyo3zDERU9O4_J7ReEw",
+    "name": "Sabato's at Kimpton Naluria KL",
+    "address": "Kimpton Naluria, Lingkaran TRX, Tun Razak Exchange, 55188 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.6,
+    "userRatingsTotal": 142,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5510384624862810963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1425535,
+    "lng": 101.71914640000001,
+    "openingHours": [
+     "Monday: 6:00 – 10:30 PM",
+     "Tuesday: 6:00 – 10:30 PM",
+     "Wednesday: 6:00 – 10:30 PM",
+     "Thursday: 6:00 – 10:30 PM",
+     "Friday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+     "Saturday: 12:00 – 3:00 PM, 6:00 – 10:30 PM",
+     "Sunday: 12:00 – 3:00 PM, 6:00 – 10:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+60 19-850 1785",
+    "website": "https://www.sevenrooms.com/explore/sabatos/reservations/create/search?venues=sabatos,tuaitill",
+    "gate": "ok"
+   }
+  ]
+ },
+ "kuala-lumpur-suzie-wong": {
+  "at": "2026-12-27",
+  "query": "Suzie Wong Kuala Lumpur",
+  "results": [
+   {
+    "id": "ChIJkxdTEyw2zDERNUtzSIepFck",
+    "name": "Suzie Wong - Dinner Party Experience",
+    "address": "Ground Floor, Wisma Lim Foo Yong, 86, Jalan Raja Chulan, Kuala Lumpur, 50200 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.8,
+    "userRatingsTotal": 4198,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14489673774635633461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1507586,
+    "lng": 101.70918479999999,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: Closed",
+     "Thursday: Closed",
+     "Friday: 7:30 – 11:30 PM",
+     "Saturday: 7:30 – 11:30 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "cocktail_bar",
+     "performing_arts_theater",
+     "bar",
+     "live_music_venue",
+     "event_venue",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+60 17-226 6480",
+    "website": "https://sevn.ly/xozmEHEF",
+    "gate": "ok"
+   }
+  ]
+ },
+ "kuala-lumpur-tangga": {
+  "at": "2026-12-27",
+  "query": "Tangga Kuala Lumpur",
+  "results": [
+   {
+    "id": "ChIJvwZfwHxJzDERKe8j7qEBr88",
+    "name": "Tangga Café",
+    "address": "3A, Jln Sin Chew Kee, Bukit Bintang, 50150 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.5,
+    "userRatingsTotal": 41,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14965181881772142377&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1433616,
+    "lng": 101.7051207,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 11:00 AM – 7:00 PM",
+     "Wednesday: 11:00 AM – 7:00 PM",
+     "Thursday: 11:00 AM – 7:00 PM",
+     "Friday: 11:00 AM – 7:00 PM",
+     "Saturday: 9:00 AM – 7:00 PM",
+     "Sunday: 9:00 AM – 7:00 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://www.instagram.com/tangga.kl",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJu04FKjRJzDERsCbCYG8DnTc",
+    "name": "Sup Kambing Tangga Jejantas Kotaraya",
+    "address": "SUP Kambing Tangga Jejantas Kotaraya, Jalan Tun Tan Cheng Lock, City Centre, 56000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.3,
+    "userRatingsTotal": 25,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4007363020329199280&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.1452288,
+    "lng": 101.69765520000001,
+    "openingHours": [
+     "Monday: 11:00 AM – 11:00 PM",
+     "Tuesday: Closed",
+     "Wednesday: 11:00 AM – 11:00 PM",
+     "Thursday: 11:00 AM – 11:00 PM",
+     "Friday: 11:00 AM – 11:00 PM",
+     "Saturday: 11:00 AM – 11:00 PM",
+     "Sunday: 11:00 AM – 11:00 PM"
+    ],
+    "primaryType": "indonesian_restaurant",
+    "types": [
+     "indonesian_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+60 19-827 2832",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJyUQ6Hyw1zDERxb2uNFdxrBM",
+    "name": "Tangga besar desa tun razak",
+    "address": "Jalan 9/118B, Cheras, 56000 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia",
+    "rating": 4.5,
+    "userRatingsTotal": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1417632602074824133&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 3.0787758999999997,
+    "lng": 101.71752810000001,
+    "primaryType": "transportation_service",
+    "types": [
+     "transportation_service",
+     "point_of_interest",
+     "establishment"
+    ],
+    "gate": "ok"
+   }
+  ]
+ },
+ "london-kid": {
+  "at": "2026-12-27",
+  "query": "KID London",
+  "results": [
+   {
+    "id": "ChIJcw73DIUFdkgRg1az408CJ0c",
+    "name": "KİD Restaurant",
+    "address": "53-55 Frith St, London W1D 4SJ, UK",
+    "rating": 4.7,
+    "userRatingsTotal": 249,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5127069242930452099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 51.513912399999995,
+    "lng": -0.13194509999999998,
+    "openingHours": [
+     "Monday: 12:00 – 3:00 PM, 5:30 – 10:30 PM",
+     "Tuesday: 12:00 – 3:00 PM, 5:30 – 10:30 PM",
+     "Wednesday: 12:00 – 3:00 PM, 5:30 – 10:30 PM",
+     "Thursday: 12:00 – 3:00 PM, 5:30 – 10:30 PM",
+     "Friday: 12:00 – 3:00 PM, 5:30 – 10:30 PM",
+     "Saturday: 12:00 – 3:00 PM, 5:30 – 10:30 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "turkish_restaurant",
+    "types": [
+     "turkish_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "http://kid.london/",
+    "gate": "name mismatch — \"KID\" vs result name \"KİD Restaurant\""
+   }
+  ]
+ },
+ "los-angeles-broken-mouth": {
+  "at": "2026-12-27",
+  "query": "Broken Mouth Los Angeles",
+  "results": [
+   {
+    "id": "ChIJJ97LUMvHwoAR7DEavoRbe2U",
+    "name": "BROKEN MOUTH | Lee's Homestyle",
+    "address": "718 S Los Angeles St, Los Angeles, CA 90014, USA",
+    "rating": 4.9,
+    "userRatingsTotal": 774,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7312539045649330668&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.0426801,
+    "lng": -118.2506806,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 11:30 AM – 6:00 PM",
+     "Wednesday: 11:30 AM – 6:00 PM",
+     "Thursday: 11:30 AM – 6:00 PM",
+     "Friday: 11:30 AM – 6:00 PM",
+     "Saturday: 11:30 AM – 6:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "asian_fusion_restaurant",
+    "types": [
+     "asian_fusion_restaurant",
+     "asian_restaurant",
+     "fusion_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 213-418-9588",
+    "website": "http://eatbrokenmouth.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "los-angeles-jacaranda": {
+  "at": "2026-12-27",
+  "query": "Jacaranda Los Angeles",
+  "results": [
+   {
+    "id": "ChIJv0OEv2e5woARyiz5NwqUUrI",
+    "name": "Jacaranda",
+    "address": "6623 Melrose Ave, Los Angeles, CA 90038, USA",
+    "rating": 4.9,
+    "userRatingsTotal": 46,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12849495458451107018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.0836367,
+    "lng": -118.3395059,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 5:30 – 8:30 PM",
+     "Thursday: 5:30 – 8:30 PM",
+     "Friday: 5:30 – 8:30 PM",
+     "Saturday: 5:30 – 8:30 PM",
+     "Sunday: 5:30 – 8:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 323-393-5462",
+    "website": "http://www.jacaranda.la/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "los-angeles-regalade": {
+  "at": "2026-12-27",
+  "query": "Régalade Los Angeles",
+  "results": [
+   {
+    "id": "ChIJwUycEAC5woAR_XfBzVFg2WI",
+    "name": "Regalade",
+    "address": "8136 W 3rd St, Los Angeles, CA 90048, USA",
+    "rating": 4.7,
+    "userRatingsTotal": 122,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7122830190123775997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 34.072097299999996,
+    "lng": -118.36721879999999,
+    "openingHours": [
+     "Monday: 5:00 – 9:30 PM",
+     "Tuesday: 5:00 – 9:30 PM",
+     "Wednesday: 5:00 – 10:00 PM",
+     "Thursday: 5:00 – 10:00 PM",
+     "Friday: 12:00 – 10:00 PM",
+     "Saturday: 12:00 – 10:00 PM",
+     "Sunday: 12:00 – 9:30 PM"
+    ],
+    "primaryType": "french_restaurant",
+    "types": [
+     "french_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+1 323-272-4943",
+    "website": "https://www.regaladela.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "lyon-ayla": {
+  "at": "2026-12-27",
+  "query": "Ayla Lyon",
+  "results": [
+   {
+    "id": "ChIJAemDOG7r9EcRTyBTXYt6eQ4",
+    "name": "Ayla restaurant Franco Libanais",
+    "address": "11 Pl. de l'Europe, 69006 Lyon, France",
+    "rating": 4.9,
+    "userRatingsTotal": 660,
+    "priceLevel": 2,
+    "businessStatus": "CLOSED_TEMPORARILY",
+    "googleMapsUrl": "https://maps.google.com/?cid=1042999527697752143&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.764133,
+    "lng": 4.849571699999999,
+    "primaryType": "fusion_restaurant",
+    "types": [
+     "fusion_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+33 4 27 78 40 74",
+    "website": "https://ayla-restaurant.fr/",
+    "gate": "closed (businessStatus=CLOSED_TEMPORARILY)"
+   }
+  ]
+ },
+ "lyon-lello": {
+  "at": "2026-12-27",
+  "query": "Lello: Where to Eat Lyon",
+  "results": [
+   {
+    "id": "ChIJbb-BUgDr9EcRN1EJ13BFZlk",
+    "name": "Lello",
+    "address": "Halles de lyon Paul Bocuse, 102 Cr Lafayette, 69003 Lyon, France",
+    "rating": 4.8,
+    "userRatingsTotal": 89,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6441912667946438967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.7634007,
+    "lng": 4.850423,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 9:00 AM – 6:45 PM",
+     "Wednesday: 9:00 AM – 6:45 PM",
+     "Thursday: 9:00 AM – 6:45 PM",
+     "Friday: 9:00 AM – 6:45 PM",
+     "Saturday: 9:00 AM – 6:45 PM",
+     "Sunday: 9:00 AM – 3:00 PM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "grocery_store",
+     "food_store",
+     "european_restaurant",
+     "store",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://www.lello.fr/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "makati-kowloon-station": {
+  "at": "2026-12-27",
+  "query": "Kowloon Station: Where to Eat Makati",
+  "results": [
+   {
+    "id": "ChIJ11v60UnJlzMR0sz_StNWCug",
+    "name": "Kowloon Station by Lucky Dumpling",
+    "address": "Petron Edsa, corner Antonio S Arnaiz Ave, Makati City, Metro Manila, Philippines",
+    "rating": 4.6,
+    "userRatingsTotal": 29,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16720272032062754002&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 14.547246,
+    "lng": 121.026723,
+    "openingHours": [
+     "Monday: 11:00 AM – 9:00 PM",
+     "Tuesday: 11:00 AM – 9:00 PM",
+     "Wednesday: 11:00 AM – 9:00 PM",
+     "Thursday: 11:00 AM – 9:00 PM",
+     "Friday: 11:00 AM – 9:00 PM",
+     "Saturday: 11:00 AM – 9:00 PM",
+     "Sunday: 11:00 AM – 9:00 PM"
+    ],
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "dim_sum_restaurant",
+     "cantonese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+63 917 182 3588",
+    "website": "https://www.instagram.com/kowloon.station/",
+    "gate": "name mismatch — \"Kowloon Station: Where to Eat\" vs result name \"Kowloon Station by Lucky Dumpling\""
+   },
+   {
+    "id": "ChIJ09DsFT_JlzMRF6Py4DJFazA",
+    "name": "Kowloon House World' Best Dimsum",
+    "address": "2471 Belarmino St, Bangkal, Makati City, 1233 Metro Manila, Philippines",
+    "rating": 4.1,
+    "userRatingsTotal": 72,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3488958421153260311&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 14.540218,
+    "lng": 121.01227200000001,
+    "openingHours": [
+     "Monday: 9:00 AM – 10:30 PM",
+     "Tuesday: 9:00 AM – 10:30 PM",
+     "Wednesday: 9:00 AM – 10:30 PM",
+     "Thursday: 9:00 AM – 10:30 PM",
+     "Friday: 9:00 AM – 10:30 PM",
+     "Saturday: 9:00 AM – 10:30 PM",
+     "Sunday: 9:00 AM – 10:30 PM"
+    ],
+    "primaryType": "meal_takeaway",
+    "types": [
+     "meal_takeaway",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+63 2 8274 7238",
+    "website": "http://www.facebook.com/Kowloonhouse",
+    "gate": "name mismatch — \"Kowloon Station: Where to Eat\" vs result name \"Kowloon House World' Best Dimsum\""
+   },
+   {
+    "id": "ChIJ45V4VRDJlzMR-1ALSKheMWw",
+    "name": "Milky Way Cafe",
+    "address": "Milkyway, 900 Antonio Arnaiz Ave, Makati City, 1200 Metro Manila, Philippines",
+    "rating": 4.4,
+    "userRatingsTotal": 688,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=7796116506811257083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 14.550837399999997,
+    "lng": 121.0195054,
+    "openingHours": [
+     "Monday: 11:00 AM – 10:00 PM",
+     "Tuesday: 11:00 AM – 10:00 PM",
+     "Wednesday: 11:00 AM – 10:00 PM",
+     "Thursday: 11:00 AM – 10:00 PM",
+     "Friday: 11:00 AM – 10:00 PM",
+     "Saturday: 11:00 AM – 10:00 PM",
+     "Sunday: 11:00 AM – 10:00 PM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "filipino_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+63 2 8843 4124",
+    "website": "https://cafe.milkywayrestaurant.com/",
+    "gate": "name mismatch — \"Kowloon Station: Where to Eat\" vs result name \"Milky Way Cafe\""
+   }
+  ]
+ },
+ "mandaluyong-pluck": {
+  "at": "2026-12-27",
+  "query": "Pluck: Where to Eat Mandaluyong",
+  "results": [
+   {
+    "id": "ChIJm9VD3m7JlzMRJOKsKIVRraI",
+    "name": "Pluck MNL",
+    "address": "125 Pioneer St, Mandaluyong City, 1550 Metro Manila, Philippines",
+    "rating": 4.2,
+    "userRatingsTotal": 150,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=11722115037470188068&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 14.572047,
+    "lng": 121.053462,
+    "openingHours": [
+     "Monday: 5:00 – 11:00 PM",
+     "Tuesday: 11:00 AM – 3:00 PM, 5:00 – 11:00 PM",
+     "Wednesday: 11:00 AM – 3:00 PM, 5:00 – 11:00 PM",
+     "Thursday: 11:00 AM – 3:00 PM, 5:00 PM – 12:00 AM",
+     "Friday: 11:00 AM – 12:00 AM",
+     "Saturday: 11:00 AM – 12:00 AM",
+     "Sunday: 11:00 AM – 10:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+63 936 922 4438",
+    "website": "https://www.instagram.com/pluck.mnl/",
+    "gate": "name mismatch — \"Pluck: Where to Eat\" vs result name \"Pluck MNL\""
+   }
+  ]
+ },
+ "marseille-au-bout-du-quai": {
+  "at": "2026-12-27",
+  "query": "Au Bout Du Quai: Where to Eat Marseille",
+  "results": [
+   {
+    "id": "ChIJJVY9fsPAyRIRy6_7m8vATcQ",
+    "name": "Au Bout du Quai",
+    "address": "1 Av. de Saint-Jean, 13002 Marseille, France",
+    "rating": 4.6,
+    "userRatingsTotal": 1601,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14145173985368453067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 43.295580799999996,
+    "lng": 5.364799,
+    "openingHours": [
+     "Monday: 12:00 – 2:00 PM, 7:30 – 9:30 PM",
+     "Tuesday: Closed",
+     "Wednesday: Closed",
+     "Thursday: 12:00 – 2:00 PM, 7:30 – 9:30 PM",
+     "Friday: 12:00 – 2:00 PM, 7:30 – 10:00 PM",
+     "Saturday: 12:00 – 2:30 PM, 7:30 – 10:00 PM",
+     "Sunday: 12:00 – 2:30 PM"
+    ],
+    "primaryType": "french_restaurant",
+    "types": [
+     "french_restaurant",
+     "family_restaurant",
+     "fine_dining_restaurant",
+     "seafood_restaurant",
+     "diner",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+33 4 91 99 53 36",
+    "website": "https://au-bout-du-quai.fr/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "mexico-city-cobarde": {
+  "at": "2026-12-27",
+  "query": "Cobarde: Where to Eat Mexico City",
+  "results": [
+   {
+    "id": "ChIJs1uZdNP-0YUR7xEuCTGxAMM",
+    "name": "Los Cocuyos",
+    "address": "Simón Bolívar 59, Centro Histórico de la Cdad. de México, Centro, Cuauhtémoc, 06000 Ciudad de México, CDMX, Mexico",
+    "rating": 4.1,
+    "userRatingsTotal": 14435,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14051425661561475567&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.4302794,
+    "lng": -99.1387977,
+    "openingHours": [
+     "Monday: Open 24 hours",
+     "Tuesday: Open 24 hours",
+     "Wednesday: Open 24 hours",
+     "Thursday: Open 24 hours",
+     "Friday: Open 24 hours",
+     "Saturday: Open 24 hours",
+     "Sunday: Open 24 hours"
+    ],
+    "primaryType": "taco_restaurant",
+    "types": [
+     "taco_restaurant",
+     "fast_food_restaurant",
+     "mexican_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+52 55 5518 4231",
+    "gate": "name mismatch — \"Cobarde: Where to Eat\" vs result name \"Los Cocuyos\""
+   },
+   {
+    "id": "ChIJL3YX5p4D0oURNBy6EmeVXwE",
+    "name": "Cuerno Masaryk",
+    "address": "Aristóteles 124, Polanco, Polanco IV Secc, Miguel Hidalgo, 11550 Ciudad de México, CDMX, Mexico",
+    "rating": 4.8,
+    "userRatingsTotal": 18750,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=98961986753797172&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.431802599999997,
+    "lng": -99.1937655,
+    "openingHours": [
+     "Monday: 12:00 PM – 1:00 AM",
+     "Tuesday: 12:00 PM – 1:00 AM",
+     "Wednesday: 12:00 PM – 2:00 AM",
+     "Thursday: 12:00 PM – 2:00 AM",
+     "Friday: 12:00 PM – 2:00 AM",
+     "Saturday: 12:00 PM – 2:00 AM",
+     "Sunday: 12:00 PM – 12:00 AM"
+    ],
+    "primaryType": "mexican_restaurant",
+    "types": [
+     "mexican_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+52 55 3386 8713",
+    "website": "http://cuerno.mx/",
+    "gate": "name mismatch — \"Cobarde: Where to Eat\" vs result name \"Cuerno Masaryk\""
+   },
+   {
+    "id": "ChIJoXqgWgD_0YURd2FcKb8I4UU",
+    "name": "Esquina Común",
+    "address": "Fernando Montes de Oca 86, Colonia Condesa, Cuauhtémoc, 06140 Ciudad de México, CDMX, Mexico",
+    "rating": 4.7,
+    "userRatingsTotal": 329,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5035315475502621047&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 19.4138864,
+    "lng": -99.1767757,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: Closed",
+     "Thursday: 4:00 – 10:00 PM",
+     "Friday: 1:00 – 11:00 PM",
+     "Saturday: 1:00 – 10:00 PM",
+     "Sunday: 1:00 – 10:00 PM"
+    ],
+    "primaryType": "mexican_restaurant",
+    "types": [
+     "mexican_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://www.instagram.com/esquinacomun/?hl=en",
+    "gate": "name mismatch — \"Cobarde: Where to Eat\" vs result name \"Esquina Común\""
+   }
+  ]
+ },
+ "milan-la-latteria": {
+  "at": "2026-12-27",
+  "query": "La Latteria Milan",
+  "results": [
+   {
+    "id": "ChIJz1LQRrXGhkcRmv77jN3YPLg",
+    "name": "La Latteria",
+    "address": "Via S. Marco, 24, 20121 Milano MI, Italy",
+    "rating": 4,
+    "userRatingsTotal": 510,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13275724247646076570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4760646,
+    "lng": 9.188612899999999,
+    "openingHours": [
+     "Monday: 12:30 – 2:30 PM, 7:00 – 10:00 PM",
+     "Tuesday: 12:30 – 2:30 PM",
+     "Wednesday: 7:00 – 10:00 PM",
+     "Thursday: 12:30 – 2:30 PM",
+     "Friday: 7:00 – 10:00 PM",
+     "Saturday: Closed",
+     "Sunday: Closed"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "italian_restaurant",
+     "european_restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+39 02 659 7653",
+    "gate": "ok"
+   }
+  ]
+ },
+ "milan-langosteria-montenapoleone": {
+  "at": "2026-12-27",
+  "query": "Langosteria Montenapoleone Milan",
+  "results": [
+   {
+    "id": "ChIJ2Ws1BQnHhkcRPrB_gi0QnMQ",
+    "name": "Langosteria Montenapoleone",
+    "address": "Corso Giacomo Matteotti, 9, 20121 Milano MI, Italy",
+    "rating": 4.5,
+    "userRatingsTotal": 406,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14167216315449716798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4670105,
+    "lng": 9.1962999,
+    "openingHours": [
+     "Monday: 12:00 – 4:00 PM, 6:00 – 11:30 PM",
+     "Tuesday: 12:00 – 4:00 PM, 6:00 – 11:30 PM",
+     "Wednesday: 12:00 – 4:00 PM, 6:00 – 11:30 PM",
+     "Thursday: 12:00 – 4:00 PM, 6:00 – 11:30 PM",
+     "Friday: 12:00 – 4:00 PM, 6:00 – 11:30 PM",
+     "Saturday: 12:00 – 4:00 PM, 6:00 – 11:30 PM",
+     "Sunday: 12:00 – 4:00 PM, 6:00 – 11:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "point_of_interest",
+     "food",
+     "establishment"
+    ],
+    "phone": "+39 02 7601 8167",
+    "website": "https://www.langosteria.com/it/langosteria-montenapoleone",
+    "gate": "ok"
+   }
+  ]
+ },
+ "milan-nebbia": {
+  "at": "2026-12-27",
+  "query": "Nebbia Milan",
+  "results": [
+   {
+    "id": "ChIJP5q8ydnFhkcRmjUYA15DUx0",
+    "name": "Nebbia",
+    "address": "Via Evangelista Torricelli, 15, 20136 Milano MI, Italy",
+    "rating": 4.4,
+    "userRatingsTotal": 843,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2113106721224799642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4448882,
+    "lng": 9.177655200000002,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 12:30 – 3:00 PM, 7:30 PM – 12:00 AM",
+     "Thursday: 12:30 – 3:00 PM, 7:30 PM – 12:00 AM",
+     "Friday: 12:30 – 3:00 PM, 7:00 PM – 12:00 AM",
+     "Saturday: 12:00 – 3:00 PM, 7:00 PM – 12:00 AM",
+     "Sunday: 12:00 – 3:00 PM, 7:30 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "european_restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+39 02 8278 1557",
+    "website": "http://www.nebbiamilano.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "milan-sandi": {
+  "at": "2026-12-27",
+  "query": "Sandì Milan",
+  "results": [
+   {
+    "id": "ChIJnQGYDADHhkcRlMSbSMGawx4",
+    "name": "Sandì",
+    "address": "Via Francesco Hayez, 13, 20129 Milano MI, Italy",
+    "rating": 4.7,
+    "userRatingsTotal": 547,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2216785596533949588&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4753094,
+    "lng": 9.2161522,
+    "openingHours": [
+     "Monday: 12:30 – 3:30 PM",
+     "Tuesday: Closed",
+     "Wednesday: Closed",
+     "Thursday: 12:30 – 3:30 PM",
+     "Friday: 12:30 – 3:00 PM, 7:30 – 11:30 PM",
+     "Saturday: 12:30 – 3:30 PM",
+     "Sunday: 12:30 – 3:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+39 02 8204 6200",
+    "website": "https://sandiristorante.it/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "milan-sogni": {
+  "at": "2026-12-27",
+  "query": "Sogni Milan",
+  "results": [
+   {
+    "id": "ChIJrYMMCaLDhkcRTrVdqU_tk-g",
+    "name": "Sogni Milano",
+    "address": "Via S. Calocero, 8, 20123 Milano MI, Italy",
+    "rating": 4.3,
+    "userRatingsTotal": 561,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16758999564775437646&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4583727,
+    "lng": 9.1751337,
+    "openingHours": [
+     "Monday: 6:00 PM – 1:00 AM",
+     "Tuesday: 6:00 PM – 1:00 AM",
+     "Wednesday: 6:00 PM – 1:00 AM",
+     "Thursday: 6:00 PM – 2:00 AM",
+     "Friday: 6:00 PM – 2:00 AM",
+     "Saturday: 6:00 PM – 2:00 AM",
+     "Sunday: 6:00 PM – 1:00 AM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+39 02 4547 2909",
+    "website": "https://sogni.eu/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "milan-yapa": {
+  "at": "2026-12-27",
+  "query": "YAPA Milan",
+  "results": [
+   {
+    "id": "ChIJvT7hKj3FhkcROx3ObELHA2E",
+    "name": "Yapa",
+    "address": "Viale Monte Nero, 34, 20135 Milano MI, Italy",
+    "rating": 4.5,
+    "userRatingsTotal": 1002,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6990650134716357947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 45.4560167,
+    "lng": 9.2049597,
+    "openingHours": [
+     "Monday: 7:00 PM – 12:00 AM",
+     "Tuesday: 7:00 PM – 12:00 AM",
+     "Wednesday: 7:00 PM – 12:00 AM",
+     "Thursday: 7:00 PM – 12:00 AM",
+     "Friday: 7:00 PM – 1:30 AM",
+     "Saturday: 7:00 PM – 1:30 AM",
+     "Sunday: 7:00 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+39 349 127 4217",
+    "website": "http://www.ya-pa.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "mumbai-rameshwaram-cafe": {
+  "at": "2026-12-27",
+  "query": "Rameshwaram Cafe Mumbai",
+  "results": [
+   {
+    "id": "ChIJv4fadUXR5zsRGa9SgjotY8Y",
+    "name": "The Rameshwaram Cafe",
+    "address": "Gnosis Food Ventures LLP Unit No 4-A Cambata Building, Church gate, Maharshi Karve Rd, Churchgate, Mumbai, Maharashtra 400020, India",
+    "rating": 4.3,
+    "userRatingsTotal": 4456,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14295319371521896217&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 18.9319812,
+    "lng": 72.8275719,
+    "openingHours": [
+     "Monday: 5:00 AM – 1:00 AM",
+     "Tuesday: 5:00 AM – 1:00 AM",
+     "Wednesday: 5:00 AM – 1:00 AM",
+     "Thursday: 5:00 AM – 1:00 AM",
+     "Friday: 5:00 AM – 1:00 AM",
+     "Saturday: 5:00 AM – 1:00 AM",
+     "Sunday: 5:00 AM – 1:00 AM"
+    ],
+    "primaryType": "south_indian_restaurant",
+    "types": [
+     "south_indian_restaurant",
+     "indian_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "http://www.therameshwaramcafe.org/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "new-york-city-atomix": {
+  "at": "2026-12-27",
+  "query": "Atomix: Where to Eat in New York City New York",
+  "results": [
+   {
+    "id": "ChIJ3bmAHghZwokRRXYO57yLuss",
+    "name": "ATOMIX",
+    "address": "104 E 30th St, New York, NY 10016, USA",
+    "rating": 4.6,
+    "userRatingsTotal": 552,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=14680199578814150213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 40.7442317,
+    "lng": -73.9828502,
+    "openingHours": [
+     "Monday: 5:30 – 11:00 PM",
+     "Tuesday: 5:30 – 11:00 PM",
+     "Wednesday: 5:30 – 11:00 PM",
+     "Thursday: 5:30 – 11:00 PM",
+     "Friday: 5:30 – 11:00 PM",
+     "Saturday: 5:30 – 11:00 PM",
+     "Sunday: 5:30 – 11:00 PM"
+    ],
+    "primaryType": "korean_restaurant",
+    "types": [
+     "korean_restaurant",
+     "fine_dining_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "http://www.atomixnyc.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "paris-cherry-paris": {
+  "at": "2026-12-27",
+  "query": "Cherry Paris",
+  "results": [
+   {
+    "id": "ChIJNY2rw0Zx5kcRBP6tXIx1pug",
+    "name": "Cherry",
+    "address": "1 Rue du Sabot, 75006 Paris, France",
+    "rating": 4,
+    "userRatingsTotal": 187,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=16764215908644027908&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 48.8530971,
+    "lng": 2.3314779999999997,
+    "openingHours": [
+     "Monday: 7:00 PM – 2:00 AM",
+     "Tuesday: 7:00 PM – 2:00 AM",
+     "Wednesday: 7:00 PM – 2:00 AM",
+     "Thursday: 7:00 PM – 2:00 AM",
+     "Friday: 7:00 PM – 2:00 AM",
+     "Saturday: 7:00 PM – 2:00 AM",
+     "Sunday: 12:00 – 4:00 PM, 7:00 PM – 2:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+33 1 85 09 62 00",
+    "website": "https://www.cherry-paris.fr/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "paris-danico": {
+  "at": "2026-12-27",
+  "query": "Danico Paris",
+  "results": [
+   {
+    "id": "ChIJP-sdWztu5kcRmKJqBJVhzfw",
+    "name": "Danico",
+    "address": "6 Rue Vivienne, 75002 Paris, France",
+    "rating": 4.6,
+    "userRatingsTotal": 1283,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=18216323360435643032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 48.8671334,
+    "lng": 2.3393262,
+    "openingHours": [
+     "Monday: 5:00 PM – 2:00 AM",
+     "Tuesday: 5:00 PM – 2:00 AM",
+     "Wednesday: 5:00 PM – 2:00 AM",
+     "Thursday: 5:00 PM – 2:00 AM",
+     "Friday: 5:00 PM – 2:00 AM",
+     "Saturday: 5:00 PM – 2:00 AM",
+     "Sunday: 5:00 PM – 2:00 AM"
+    ],
+    "primaryType": "cocktail_bar",
+    "types": [
+     "cocktail_bar",
+     "lounge_bar",
+     "night_club",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+33 1 42 21 93 71",
+    "website": "https://daroco.com/danico/?utm_source=google&utm_medium=organic&utm_campaign=mybusiness-website-danico",
+    "gate": "ok"
+   }
+  ]
+ },
+ "paris-kubaba": {
+  "at": "2026-12-27",
+  "query": "Kubaba Paris",
+  "results": [
+   {
+    "id": "ChIJfxqlh-pv5kcRsFcUrkBL7BQ",
+    "name": "Kubaba",
+    "address": "3 Rue Gomboust, 75001 Paris, France",
+    "rating": 4.8,
+    "userRatingsTotal": 1359,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1507662716432832432&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 48.867216,
+    "lng": 2.3330034,
+    "openingHours": [
+     "Monday: 12:00 – 2:30 PM, 7:00 PM – 12:00 AM",
+     "Tuesday: 12:00 – 2:30 PM, 7:00 PM – 12:00 AM",
+     "Wednesday: 12:00 – 2:30 PM, 7:00 PM – 12:00 AM",
+     "Thursday: 12:00 – 2:30 PM, 7:00 PM – 12:30 AM",
+     "Friday: 12:00 – 2:30 PM, 7:00 PM – 12:30 AM",
+     "Saturday: 12:00 – 3:00 PM, 7:00 PM – 12:30 AM",
+     "Sunday: 12:00 – 3:00 PM, 7:00 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "cocktail_bar",
+     "brunch_restaurant",
+     "middle_eastern_restaurant",
+     "bar",
+     "mediterranean_restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+33 1 40 15 07 13",
+    "website": "https://www.daliagroup.com/kubaba-paris",
+    "gate": "ok"
+   }
+  ]
+ },
+ "paris-le-grand-cafe": {
+  "at": "2026-12-27",
+  "query": "Le Grand Café Paris",
+  "results": [
+   {
+    "id": "ChIJD5cyBfFv5kcRRB3D70Z5PlI",
+    "name": "Le Grand Café",
+    "address": "1 Pl. Clemenceau, 75008 Paris, France",
+    "rating": 4.1,
+    "userRatingsTotal": 842,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=5926307505243364676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 48.8670678,
+    "lng": 2.3131263,
+    "openingHours": [
+     "Monday: 12:00 – 3:30 PM, 7:00 – 10:30 PM",
+     "Tuesday: 12:00 – 3:30 PM, 7:00 – 10:30 PM",
+     "Wednesday: 12:00 – 3:30 PM, 7:00 – 10:30 PM",
+     "Thursday: 12:00 – 3:30 PM, 7:00 – 11:00 PM",
+     "Friday: 12:00 – 3:30 PM, 7:00 – 11:00 PM",
+     "Saturday: 12:00 – 3:30 PM, 7:00 – 11:00 PM",
+     "Sunday: 12:00 – 3:30 PM, 7:00 – 10:30 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "cocktail_bar",
+     "french_restaurant",
+     "bar",
+     "european_restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+33 1 85 09 40 50",
+    "website": "https://www.legrandcafe-paris.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "phnom-penh-mara-steak-wok-wine": {
+  "at": "2026-12-27",
+  "query": "Mara Steak, Wok & Wine Phnom Penh",
+  "results": [
+   {
+    "id": "ChIJdR62wTlRCTERujUkdE41grQ",
+    "name": "MARA",
+    "address": "House 16 AB, Maline Apartment (St. 214 Phnom Penh, Phnom Penh 12211, Cambodia",
+    "rating": 4.5,
+    "userRatingsTotal": 543,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13007017284871665082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 11.5611072,
+    "lng": 104.92582139999999,
+    "openingHours": [
+     "Monday: 4:00 PM – 12:00 AM",
+     "Tuesday: 4:00 PM – 12:00 AM",
+     "Wednesday: 4:00 PM – 12:00 AM",
+     "Thursday: 4:00 PM – 12:00 AM",
+     "Friday: 4:00 PM – 12:00 AM",
+     "Saturday: 4:00 PM – 12:00 AM",
+     "Sunday: 4:00 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "asian_fusion_restaurant",
+     "steak_house",
+     "asian_restaurant",
+     "fusion_restaurant",
+     "lounge_bar",
+     "night_club",
+     "bar",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 92 776 552",
+    "website": "https://eatapp.co/reserve/mara-restaurant-16-ab-street-214",
+    "gate": "ok"
+   }
+  ]
+ },
+ "phnom-penh-metro-hassakan": {
+  "at": "2026-12-27",
+  "query": "Metro Hassakan Phnom Penh",
+  "results": [
+   {
+    "id": "ChIJm_sQ10hRCTERWw4WR2mi2Vs",
+    "name": "Metro Hassakan",
+    "address": "House 271, Corner street 148, Preah Sisowath Quay Phnom Penh, Phnom Penh 12204, Cambodia",
+    "rating": 4.4,
+    "userRatingsTotal": 552,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6618499700445548123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 11.5699192,
+    "lng": 104.92994589999999,
+    "openingHours": [
+     "Monday: 11:00 AM – 11:30 PM",
+     "Tuesday: 11:00 AM – 11:30 PM",
+     "Wednesday: 11:00 AM – 11:30 PM",
+     "Thursday: 11:00 AM – 11:30 PM",
+     "Friday: 11:00 AM – 11:30 PM",
+     "Saturday: 11:30 AM – 11:30 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "asian_fusion_restaurant",
+    "types": [
+     "asian_fusion_restaurant",
+     "cocktail_bar",
+     "asian_restaurant",
+     "fusion_restaurant",
+     "bar",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 92 776 551",
+    "website": "https://metrokh.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "rome-terracotta-osteria-con-brace": {
+  "at": "2026-12-27",
+  "query": "Terracotta Osteria con Brace Rome",
+  "results": [
+   {
+    "id": "ChIJTXrJBXBhLxMRG_kKGYRKuRI",
+    "name": "Terracotta Osteria con Brace",
+    "address": "Viale Maresciallo Pilsudski, 44, 00197 Roma RM, Italy",
+    "rating": 4.9,
+    "userRatingsTotal": 182,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1349191494590462235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.9281885,
+    "lng": 12.476533,
+    "openingHours": [
+     "Monday: 7:30 PM – 12:00 AM",
+     "Tuesday: 7:30 PM – 12:00 AM",
+     "Wednesday: 7:30 PM – 12:00 AM",
+     "Thursday: 7:30 PM – 12:00 AM",
+     "Friday: 7:30 PM – 12:00 AM",
+     "Saturday: 12:30 – 3:30 PM, 7:30 PM – 12:00 AM",
+     "Sunday: 12:30 – 3:30 PM, 7:30 PM – 12:00 AM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+39 393 069 2511",
+    "website": "https://terracottaosteriaconbrace.it/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "rome-tribuna-campitelli": {
+  "at": "2026-12-27",
+  "query": "Tribuna Campitelli Rome",
+  "results": [
+   {
+    "id": "ChIJCX7zwUtgLxMRsenK4t3PriY",
+    "name": "Via della Tribuna di Campitelli",
+    "address": "Via della Tribuna di Campitelli, 00186 Roma RM, Italy",
+    "googleMapsUrl": "https://maps.google.com/?cid=2787393771288586673&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.8930656,
+    "lng": 12.4789469,
+    "types": [
+     "route"
+    ],
+    "gate": "ok"
+   }
+  ]
+ },
+ "samarkand-sirius-restaurant": {
+  "at": "2026-12-27",
+  "query": "Sirius Restaurant Samarkand",
+  "results": [
+   {
+    "id": "ChIJD5aGvS0ZTT8Ro5dqYqYY8CI",
+    "name": "Sirius",
+    "address": "Mironshokh Mirzo Str., 140100, Samarqand, Samarqand viloyati, Uzbekistan",
+    "rating": 4.5,
+    "userRatingsTotal": 328,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2517539294594897827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 39.6565051,
+    "lng": 66.9547165,
+    "openingHours": [
+     "Monday: 12:00 PM – 3:00 AM",
+     "Tuesday: 12:00 PM – 3:00 AM",
+     "Wednesday: 12:00 PM – 3:00 AM",
+     "Thursday: 12:00 PM – 3:00 AM",
+     "Friday: 12:00 PM – 3:00 AM",
+     "Saturday: 12:00 PM – 3:00 AM",
+     "Sunday: 12:00 PM – 3:00 AM"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+998 90 192 70 00",
+    "website": "https://instagram.com/sirius.restaurant",
+    "gate": "ok"
+   }
+  ]
+ },
+ "san-sebastian-lotu": {
+  "at": "2026-12-27",
+  "query": "Lotu San Sebastian",
+  "results": [
+   {
+    "id": "ChIJ51SV_4qlUQ0RbusilpWh3R4",
+    "name": "Lotu Jatetxea",
+    "address": "Prim Kalea, 40, 20006 Donostia / San Sebastián, Gipuzkoa, Spain",
+    "rating": 4.4,
+    "userRatingsTotal": 31,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2224111454831962990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 43.3138132,
+    "lng": -1.9803900999999997,
+    "openingHours": [
+     "Monday: 7:30 – 10:00 PM",
+     "Tuesday: Closed",
+     "Wednesday: Closed",
+     "Thursday: 7:30 – 10:00 PM",
+     "Friday: 7:30 – 10:00 PM",
+     "Saturday: 1:00 – 3:00 PM, 7:30 – 10:00 PM",
+     "Sunday: 1:00 – 3:00 PM, 7:30 – 10:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+34 843 74 30 10",
+    "website": "https://www.lotusansebastian.com/es/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "shanghai-blossom": {
+  "at": "2026-12-27",
+  "query": "Blossom: Where to Eat Shanghai",
+  "results": [
+   {
+    "id": "ChIJS46GoPBwsjURhQub9URujLg",
+    "name": "Blossom House Shanghai On The Bund",
+    "address": "No, 386 Ren Min Lu, Lujiazui, Huang Pu Qu, Shang Hai Shi, China, 200002",
+    "rating": 4.5,
+    "userRatingsTotal": 90,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13298125042175642501&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.23575,
+    "lng": 121.49825999999999,
+    "primaryType": "hotel",
+    "types": [
+     "hotel",
+     "lodging",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+86 21 6025 1688",
+    "gate": "name mismatch — \"Blossom: Where to Eat\" vs result name \"Blossom House Shanghai On The Bund\""
+   },
+   {
+    "id": "ChIJOV-7NUBwsjURQjmplH2Btts",
+    "name": "Taishengyuan Restaurant",
+    "address": "50 Huang He Lu, People's Square, Huang Pu Qu, Shang Hai Shi, China, 200003",
+    "rating": 4.4,
+    "userRatingsTotal": 16,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=15831983916432570690&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.234073000000002,
+    "lng": 121.47112100000001,
+    "openingHours": [
+     "Monday: 11:00 AM – 10:00 PM",
+     "Tuesday: 11:00 AM – 10:00 PM",
+     "Wednesday: 11:00 AM – 10:00 PM",
+     "Thursday: 11:00 AM – 10:00 PM",
+     "Friday: 11:00 AM – 10:00 PM",
+     "Saturday: 11:00 AM – 10:00 PM",
+     "Sunday: 11:00 AM – 10:00 PM"
+    ],
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "chinese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+86 21 6375 0022",
+    "website": "https://restaurant.his-j.com/jp/jp/detail/default.aspx?RESTO_CD=SHA0152",
+    "gate": "name mismatch — \"Blossom: Where to Eat\" vs result name \"Taishengyuan Restaurant\""
+   },
+   {
+    "id": "ChIJeVPwc_hvsjURh8tmZJBM7vY",
+    "name": "Fu 1088",
+    "address": "375 Zhen Ning Lu, Chang Ning Qu, China, 200025",
+    "rating": 4.3,
+    "userRatingsTotal": 98,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=17793243360830868359&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 31.2219363,
+    "lng": 121.43589490000001,
+    "primaryType": "chinese_restaurant",
+    "types": [
+     "tourist_attraction",
+     "asian_restaurant",
+     "chinese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+86 21 5239 7878",
+    "website": "https://blog.remyhouse.com/898/%E6%96%B0%E6%B4%BE%E7%B2%BE%E7%B7%BB%E6%9C%AC%E5%B9%AB%E8%8F%9C-%E7%A6%8F1088/",
+    "gate": "name mismatch — \"Blossom: Where to Eat\" vs result name \"Fu 1088\""
+   }
+  ]
+ },
+ "siem-reap-dialogue-26-street-26-dining-strip": {
+  "at": "2026-12-27",
+  "query": "Dialogue 26 Siem Reap",
+  "results": [
+   {
+    "id": "ChIJyXm79D4XEDERgY2X_CzpqlU",
+    "name": "Dialogue",
+    "address": "9V35+HF3, Street 27, Krong Siem Reap, Cambodia",
+    "rating": 4.7,
+    "userRatingsTotal": 691,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=6173002618690309505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 13.353895099999999,
+    "lng": 103.85867209999999,
+    "openingHours": [
+     "Monday: 6:30 AM – 12:00 AM",
+     "Tuesday: 6:30 AM – 12:00 AM",
+     "Wednesday: 6:30 AM – 12:00 AM",
+     "Thursday: 6:30 AM – 12:00 AM",
+     "Friday: 6:30 AM – 12:00 AM",
+     "Saturday: 6:30 AM – 12:00 AM",
+     "Sunday: 6:30 AM – 12:00 AM"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+855 81 725 518",
+    "gate": "ok"
+   }
+  ]
+ },
+ "singapore-hachi-restaurant": {
+  "at": "2026-12-27",
+  "query": "Hachi Restaurant: Where to Eat Singapore",
+  "results": [
+   {
+    "id": "ChIJLZsA1pgZ2jERtOV1BqqcmK8",
+    "name": "Hachi Restaurant",
+    "address": "10 Hoe Chiang Rd, #01-07 Keppel South Central, Singapore 089315",
+    "rating": 4.6,
+    "userRatingsTotal": 275,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12653035407164171700&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 1.2744011,
+    "lng": 103.84255259999999,
+    "openingHours": [
+     "Monday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+     "Tuesday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+     "Wednesday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+     "Thursday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+     "Friday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+     "Saturday: 12:00 – 2:30 PM, 6:00 – 11:00 PM",
+     "Sunday: Closed"
+    ],
+    "primaryType": "japanese_restaurant",
+    "types": [
+     "japanese_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+65 6734 9622",
+    "website": "http://www.hachirestaurant.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "sydney-watermans": {
+  "at": "2026-12-27",
+  "query": "Watermans Sydney",
+  "results": [
+   {
+    "id": "ChIJF0AuQb-vEmsR0apLYbPuoLo",
+    "name": "Watermans",
+    "address": "R1/88 Barangaroo Ave, Barangaroo NSW 2000, Australia",
+    "rating": 4.5,
+    "userRatingsTotal": 129,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13448010941527206609&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": -33.8630746,
+    "lng": 151.2018574,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: 12:00 – 9:30 PM",
+     "Wednesday: 12:00 – 9:30 PM",
+     "Thursday: 12:00 – 9:30 PM",
+     "Friday: 12:00 – 9:30 PM",
+     "Saturday: 12:00 – 9:30 PM",
+     "Sunday: 12:00 – 3:00 PM"
+    ],
+    "primaryType": "greek_restaurant",
+    "types": [
+     "greek_restaurant",
+     "mediterranean_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+61 2 8080 9144",
+    "website": "https://www.bentleyrestaurantgroup.com.au/watermanssydney",
+    "gate": "ok"
+   }
+  ]
+ },
+ "taichung-sur": {
+  "at": "2026-12-27",
+  "query": "Sur Taichung",
+  "results": [
+   {
+    "id": "ChIJN8xZCmc9aTQRvRLjwnUFnKw",
+    "name": "澀 Sur-",
+    "address": "400, Taiwan, Taichung City, Central District, Lüchuan Village, Zhongshan Rd, 29號3樓",
+    "rating": 4.6,
+    "userRatingsTotal": 469,
+    "priceLevel": 4,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=12437822274229441213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 24.1376739,
+    "lng": 120.6832582,
+    "openingHours": [
+     "Monday: Closed",
+     "Tuesday: Closed",
+     "Wednesday: 6:00 – 9:00 PM",
+     "Thursday: 12:00 – 2:30 PM, 6:00 – 9:00 PM",
+     "Friday: 12:00 – 2:30 PM, 6:00 – 9:00 PM",
+     "Saturday: 12:00 – 2:30 PM, 6:00 – 9:00 PM",
+     "Sunday: 12:00 – 2:30 PM, 6:00 – 9:00 PM"
+    ],
+    "primaryType": "fine_dining_restaurant",
+    "types": [
+     "fine_dining_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://www.surcuisine.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tainan-moonrock-cafe": {
+  "at": "2026-12-27",
+  "query": "Moonrock Cafe Tainan",
+  "results": [
+   {
+    "id": "ChIJ0RYVUJ13bjQRHTxc4fv1wBs",
+    "name": "MOONROCK",
+    "address": "No. 13號, Alley 42, Lane 22, Chenggong Rd, Gongyuan Village, North District, Tainan City, Taiwan 704",
+    "rating": 4.6,
+    "userRatingsTotal": 1193,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1999868696719014941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.998893,
+    "lng": 120.2100379,
+    "openingHours": [
+     "Monday: 8:00 PM – 2:00 AM",
+     "Tuesday: 8:00 PM – 2:00 AM",
+     "Wednesday: 8:00 PM – 2:00 AM",
+     "Thursday: 8:00 PM – 2:00 AM",
+     "Friday: 8:00 PM – 2:00 AM",
+     "Saturday: 8:00 PM – 2:00 AM",
+     "Sunday: 8:00 PM – 2:00 AM"
+    ],
+    "primaryType": "cocktail_bar",
+    "types": [
+     "cocktail_bar",
+     "pub",
+     "bar",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+886 6 222 9528",
+    "website": "https://inline.app/booking/moonrock/moonrock",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJ360jIk53bjQR2mLNbnvOkno",
+    "name": "夢蟲 Worm Coffee Stand (To Go Only）",
+    "address": "No. 87號, Wanchang St, 中西區 West Central District, Tainan City, Taiwan 700",
+    "rating": 4.8,
+    "userRatingsTotal": 305,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=8832348848762217178&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.9912265,
+    "lng": 120.21035949999998,
+    "openingHours": [
+     "Monday: 9:00 AM – 5:00 PM",
+     "Tuesday: Closed",
+     "Wednesday: Closed",
+     "Thursday: 9:00 AM – 5:00 PM",
+     "Friday: 9:00 AM – 5:00 PM",
+     "Saturday: 9:00 AM – 5:00 PM",
+     "Sunday: 9:00 AM – 5:00 PM"
+    ],
+    "primaryType": "coffee_stand",
+    "types": [
+     "coffee_stand",
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://instagram.com/wormcoffeestand",
+    "gate": "name mismatch — \"Moonrock Cafe\" vs result name \"夢蟲 Worm Coffee Stand (To Go Only）\""
+   },
+   {
+    "id": "ChIJw3taFcJ3bjQR0qvkFrMfO4E",
+    "name": "Moon Wave",
+    "address": "No. 36號, Lane 22, Fulian E Rd, Quannan Village, East District, Tainan City, Taiwan 701037",
+    "rating": 4.8,
+    "userRatingsTotal": 686,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=9312071508562324434&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 22.983958599999998,
+    "lng": 120.21687479999999,
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://instagram.com/moon_wave___?igshid=12xi2u9ceid93",
+    "gate": "name mismatch — \"Moonrock Cafe\" vs result name \"Moon Wave\""
+   }
+  ]
+ },
+ "tashkent-bon": {
+  "at": "2026-12-27",
+  "query": "Bon! Tashkent",
+  "results": [
+   {
+    "id": "ChIJzW__c0SLrjgRJqHJD8haPDc",
+    "name": "BON! Café",
+    "address": "Ukchi ko'chasi 5, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.6,
+    "userRatingsTotal": 850,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=3980155985993507110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.316562399999995,
+    "lng": 69.2452545,
+    "openingHours": [
+     "Monday: 7:30 AM – 10:30 PM",
+     "Tuesday: 7:30 AM – 10:30 PM",
+     "Wednesday: 7:30 AM – 10:30 PM",
+     "Thursday: 7:30 AM – 10:30 PM",
+     "Friday: 7:30 AM – 10:30 PM",
+     "Saturday: 7:30 AM – 10:30 PM",
+     "Sunday: 7:30 AM – 10:30 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+998 95 855 01 59",
+    "website": "http://www.abnmbgroup.com/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJR23fxsSKrjgR0C0GoessWg4",
+    "name": "Cafe Bon!",
+    "address": "ул. Фидокор 40, 100015, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.7,
+    "userRatingsTotal": 1621,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1034188454965423568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.295003799999996,
+    "lng": 69.2715065,
+    "openingHours": [
+     "Monday: 7:30 AM – 10:30 PM",
+     "Tuesday: 7:30 AM – 10:30 PM",
+     "Wednesday: 7:30 AM – 10:30 PM",
+     "Thursday: 7:30 AM – 10:30 PM",
+     "Friday: 7:30 AM – 10:30 PM",
+     "Saturday: 7:30 AM – 10:30 PM",
+     "Sunday: 7:30 AM – 10:30 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "bakery",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+998 99 444 18 03",
+    "website": "http://www.abnmbgroup.com/",
+    "gate": "ok"
+   },
+   {
+    "id": "ChIJMRLrFiiLrjgRp5eSgD0puro",
+    "name": "Bon!",
+    "address": "Амир Темур шоҳ кўчаси 72А, 100084, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.7,
+    "userRatingsTotal": 559,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=13455112180849612711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.330447,
+    "lng": 69.28449499999999,
+    "openingHours": [
+     "Monday: 7:30 AM – 10:30 PM",
+     "Tuesday: 7:30 AM – 10:30 PM",
+     "Wednesday: 7:30 AM – 10:30 PM",
+     "Thursday: 7:30 AM – 10:30 PM",
+     "Friday: 7:30 AM – 10:30 PM",
+     "Saturday: 7:30 AM – 10:30 PM",
+     "Sunday: 7:30 AM – 10:30 PM"
+    ],
+    "primaryType": "coffee_shop",
+    "types": [
+     "coffee_shop",
+     "cafe",
+     "bakery",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+998 95 017 30 30",
+    "website": "http://www.abnmbgroup.com/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tashkent-jumanji-restaurant": {
+  "at": "2026-12-27",
+  "query": "Jumanji Restaurant: Where to Eat Tashkent",
+  "results": [
+   {
+    "id": "ChIJSUzBVuSKrjgR4zSZoIPOkCQ",
+    "name": "Jumanji",
+    "address": "Yusuf Hos Hojib ko'chasi 62, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.4,
+    "userRatingsTotal": 795,
+    "priceLevel": 3,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=2634832846742172899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.2957003,
+    "lng": 69.2551665,
+    "openingHours": [
+     "Monday: 12:00 – 11:00 PM",
+     "Tuesday: 12:00 – 11:00 PM",
+     "Wednesday: 12:00 – 11:00 PM",
+     "Thursday: 12:00 – 11:00 PM",
+     "Friday: 12:00 – 11:00 PM",
+     "Saturday: 12:00 – 11:00 PM",
+     "Sunday: 5:00 – 11:00 PM"
+    ],
+    "primaryType": "restaurant",
+    "types": [
+     "restaurant",
+     "cafe",
+     "sushi_restaurant",
+     "japanese_restaurant",
+     "chinese_restaurant",
+     "european_restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+998 71 255 42 00",
+    "website": "http://jumanji.uz/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tashkent-socials": {
+  "at": "2026-12-27",
+  "query": "Socials Tashkent",
+  "results": [
+   {
+    "id": "ChIJPRt71FCLrjgROWOSdONnPUA",
+    "name": "Socials Cafe Shevchenko",
+    "address": "Taras Shevchenko ko'chasi 36 А, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.7,
+    "userRatingsTotal": 2030,
+    "priceLevel": 2,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4628970218617725753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.2973083,
+    "lng": 69.2802545,
+    "openingHours": [
+     "Monday: Open 24 hours",
+     "Tuesday: Open 24 hours",
+     "Wednesday: Open 24 hours",
+     "Thursday: Open 24 hours",
+     "Friday: Open 24 hours",
+     "Saturday: Open 24 hours",
+     "Sunday: Open 24 hours"
+    ],
+    "primaryType": "cafe",
+    "types": [
+     "cafe",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+998 99 008 88 11",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tashkent-syrovarnya": {
+  "at": "2026-12-27",
+  "query": "Syrovarnya: Where to Eat Tashkent",
+  "results": [
+   {
+    "id": "ChIJGYqdn06LrjgROiJYj0ToKBg",
+    "name": "Syrovarnya",
+    "address": "Shahrisabz ko'chasi 31Б, 181301, Тоshkent, Toshkent, Uzbekistan",
+    "rating": 4.6,
+    "userRatingsTotal": 1152,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=1740896637139034682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 41.311867199999995,
+    "lng": 69.2856216,
+    "openingHours": [
+     "Monday: 9:00 AM – 12:00 AM",
+     "Tuesday: 9:00 AM – 12:00 AM",
+     "Wednesday: 9:00 AM – 12:00 AM",
+     "Thursday: 9:00 AM – 12:00 AM",
+     "Friday: 9:00 AM – 12:00 AM",
+     "Saturday: 9:00 AM – 12:00 AM",
+     "Sunday: 9:00 AM – 12:00 AM"
+    ],
+    "primaryType": "italian_restaurant",
+    "types": [
+     "italian_restaurant",
+     "european_restaurant",
+     "restaurant",
+     "food",
+     "point_of_interest",
+     "establishment"
+    ],
+    "phone": "+998 90 815 31 31",
+    "website": "https://familygarden.su/syrovarnyatashkent/",
+    "gate": "ok"
+   }
+  ]
+ },
+ "tokyo-mia-mia-kuramae": {
+  "at": "2026-12-27",
+  "query": "Mia Mia Kuramae Tokyo",
+  "results": [
+   {
+    "id": "ChIJRazy6zyPGGARnx9OsqPW50A",
+    "name": "MIA MIA Kuramae",
+    "address": "2-chōme-3-2 Kojima, Taito City, Tokyo 111-0056, Japan",
+    "rating": 4.9,
+    "userRatingsTotal": 202,
+    "priceLevel": 1,
+    "businessStatus": "OPERATIONAL",
+    "googleMapsUrl": "https://maps.google.com/?cid=4676942736607027103&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "lat": 35.7050042,
+    "lng": 139.7831641,
+    "openingHours": [
+     "Monday: 7:00 AM – 10:00 PM",
+     "Tuesday: 7:00 AM – 10:00 PM",
+     "Wednesday: 7:00 AM – 10:00 PM",
+     "Thursday: 7:00 AM – 10:00 PM",
+     "Friday: 7:00 AM – 10:00 PM",
+     "Saturday: 7:00 AM – 10:00 PM",
+     "Sunday: 7:00 AM – 10:00 PM"
+    ],
+    "primaryType": "food_store",
+    "types": [
+     "cafe",
+     "bar",
+     "food_store",
+     "food",
+     "store",
+     "point_of_interest",
+     "establishment"
+    ],
+    "website": "https://www.mia-mia.tokyo/",
+    "gate": "ok"
+   }
+  ]
  }
 }

@@ -7,10 +7,11 @@
   "quality": 9
  },
  "search": {
-  "spent": 6,
+  "spent": 65,
   "byJob": {
-   "fill": 6
+   "fill": 6,
+   "other": 59
   }
  },
- "updated": "2026-12-27T08:39:54.423Z"
+ "updated": "2026-12-27T08:59:32.455Z"
 }
