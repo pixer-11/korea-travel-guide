@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: ubud-ubud-palace
-srcHash: '922c75b67a9f'
+srcHash: 'bd61c3ff2fca'
 title: 'Palacio de Ubud: Guía de Viaje (4,3★)'
 description: 'El Palacio de Ubud (Puri Saren Agung) se encuentra en plena Jalan Raya Ubud, en el cruce principal de la ciudad, y abre todos los días de 7:00 a 17:00 con entrada gratuita a los patios exteriores. 4,3★ (21.217 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Palacio de Ubud (Puri Saren Agung) se encuentra en plena Jalan Raya Ubud, en el cruce principal de la ciudad, y abre todos los días de 7:00 a 17:00 con entrada gratuita a los patios exteriores. Es uno de los lugares más visitados de Bali, así que conviene llegar justo a las 7:00 o después de las 16:00 para ver las portadas talladas sin que un grupo turístico aparezca en cada foto. Por la tarde se celebran en el patio espectáculos de danza balinesa con entrada, que suelen comenzar alrededor de las 16:00.
+quickAnswer: El Palacio de Ubud (Puri Saren Agung) se encuentra en plena Jalan Raya Ubud, en el cruce principal de la ciudad, y abre todos los días de 7:00 a 17:00 con entrada gratuita a los patios exteriores. Es uno de los lugares más visitados de Bali, así que conviene llegar justo a las 7:00 o después de las 16:00 para ver las portadas talladas sin que un grupo turístico aparezca en cada foto. Por la noche, de 19:30 a 20:30, el patio acoge un espectáculo de danza legong para el que se necesita entrada.
 faq:
   - q: ¿Cuál es el horario del Palacio de Ubud?
-    a: Abre todos los días de 7:00 a 17:00 para las visitas diurnas al patio. Los espectáculos de danza son un evento aparte, con entrada propia, que se celebra por la tarde, normalmente a partir de las 16:00, antes de que el palacio cierre a las 17:00.
+    a: Abre todos los días de 7:00 a 17:00 para las visitas diurnas al patio. El espectáculo de danza legong requiere una entrada aparte y se celebra de 19:30 a 20:30, una vez finalizadas las visitas diurnas.
   - q: ¿Hay que pagar entrada?
     a: Recorrer los patios exteriores durante el día es gratuito. Los espectáculos de danza requieren una entrada que se compra en una taquilla cerca de la entrada poco antes de la función; conviene confirmar el precio actual al llegar.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Conviene ir justo a las 7:00, cuando abre, o durante la última hora antes del cierre a las 17:00. El mediodía, aproximadamente entre las 11:00 y las 14:00, es cuando los grupos turísticos llenan más el patio.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: La mayoría de los visitantes dedica entre 20 y 30 minutos a un recorrido diurno. Si se planea quedarse a ver un espectáculo de danza, conviene calcular alrededor de una hora, más el tiempo de llegada.
+    a: La mayoría de los visitantes dedica entre 20 y 30 minutos a un recorrido diurno. Si se planea volver para ver un espectáculo de danza, conviene calcular alrededor de una hora, más el tiempo necesario para llegar con antelación.
   - q: ¿Qué hay cerca para combinar con otros lugares?
     a: El Mercado de Ubud está justo enfrente, y el Museo Puri Lukisan queda a unos 5 minutos a pie hacia el oeste. Las tiendas y cafés del centro de Ubud, a lo largo de la Jalan Raya Ubud, están todos a poca distancia a pie.
 ---
@@ -30,9 +30,9 @@ Un gran árbol baniano da sombra a una esquina del recinto, y a lo largo de los 
 
 ## Espectáculos de danza al atardecer
 
-Quien regrese antes del cierre encontrará el palacio convertido en escenario. Algunas tardes, compañías de danza balinesa actúan en el patio, normalmente a partir de las 16:00, con la legong y el barong entre las piezas que más se representan aquí.
+Quien regrese por la noche encontrará el palacio convertido en escenario. El espectáculo de danza legong se celebra en el patio de 19:30 a 20:30.
 
-Las entradas se venden en una taquilla cerca de la entrada poco antes de la función, no por internet, y los precios se han mantenido modestos para los estándares occidentales, aunque conviene confirmar la tarifa vigente y el programa de esa tarde al llegar. Las funciones suelen durar alrededor de una hora, con los músicos de gamelán sentados a un lado del patio.
+Las entradas se venden en una taquilla cerca de la entrada poco antes de la función, no por internet, y conviene confirmar el programa de esa noche al llegar. Las funciones suelen durar alrededor de una hora, con los músicos de gamelán sentados a un lado del patio.
 
 ## Cómo elegir el momento para evitar las multitudes
 

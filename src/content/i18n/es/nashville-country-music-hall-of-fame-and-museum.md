@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: nashville-country-music-hall-of-fame-and-museum
-srcHash: '265c05f9c128'
+srcHash: '8d303a674634'
 title: 'Salón de la Fama y Museo de la Música Country: Guía de viaje de Nashville'
-description: El Salón de la Fama y Museo de la Música Country se encuentra en 222 Rep. John Lewis Way S, en el centro de Nashville, abierto todos los días de 9am a 5pm. 4.6★ (20,963 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: El Salón de la Fama y Museo de la Música Country se encuentra en 222 Rep. John Lewis Way S, en el centro de Nashville, abierto todos los días de 9am a 5pm. Calcula entre dos y tres horas, más si añades el tour al Historic RCA Studio B. Las mañanas de fin de semana entre las 9am y las 10am son el momento más tranquilo; a partir de las 11am el vestíbulo se llena y sigue concurrido hasta media tarde.
+description: El Salón de la Fama y Museo de la Música Country se encuentra en 222 Rep. John Lewis Way S, en el centro de Nashville, y abre de 9am a 5pm. 4.6★ (20,963 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: El Salón de la Fama y Museo de la Música Country se encuentra en 222 Rep. John Lewis Way S, en el centro de Nashville, y abre de 9am a 5pm. Calcula entre dos y tres horas, más si añades el tour al Historic RCA Studio B. Las mañanas de fin de semana entre las 9am y las 10am son el momento más tranquilo; a partir de las 11am el vestíbulo se llena y sigue concurrido hasta media tarde.
 faq:
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Unas dos horas para las galerías principales del museo; suma entre 45 minutos y una hora si reservas el traslado al Historic RCA Studio B.
   - q: ¿A qué hora hay menos gente?
     a: Las mañanas de fin de semana entre las 9am y las 10am son las más tranquilas. Entre semana se mantiene manejable todo el día, pero los fines de semana se llena rápido de 11am a 4pm.
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre todos los días de 9am a 5pm, los siete días de la semana, sin variaciones según el día.
+    a: El museo normalmente abre todos los días de 9am a 5pm. Cierra el Día de Acción de Gracias, en Nochebuena y el día de Navidad, así como por la ceremonia anual Medallion, que suele celebrarse el tercer domingo de octubre.
   - q: ¿Cómo llego sin auto?
     a: Está en el distrito de SoBro, a poca distancia a pie de los honky-tonks de Broadway y justo frente al Bridgestone Arena. Los autobuses WeGo de Nashville también paran a pocas cuadras.
   - q: ¿El tour de RCA Studio B está incluido en la entrada?
-    a: No, es un boleto adicional que se reserva por separado en el mostrador de recepción, con traslado incluido; vale la pena reservarlo con anticipación porque los cupos son limitados.
+    a: No, solo puedes reservar el tour junto con la entrada al museo y el traslado está incluido; vale la pena reservarlo con anticipación porque los cupos son limitados.
 ---
 
 ## Por qué ir
@@ -28,14 +28,13 @@ Entras pasando por una fachada curva de vidrio pensada para evocar la aleta tras
 
 Vitrinas de vidrio guardan los objetos que hacen tangible esta historia.
 
-- El Cadillac descapotable de 1952 de Hank Williams, el mismo vinculado a su muerte
 - La limusina Cadillac de 1960 chapada en oro de Elvis Presley, con discos de oro incrustados en el techo
 - Hojas de letras manuscritas, trajes de escenario e instrumentos de época de Johnny Cash, Dolly Parton y Patsy Cline
 - La propia Rotonda del Salón de la Fama, una sala silenciosa, en penumbra y con placas de bronce que se siente casi como una capilla
 
 Pantallas táctiles interactivas te permiten reproducir grabaciones y videoclips a medida que avanzas, así que no solo lees textos en la pared: escuchas la guitarra de acero o ves el viejo clip de televisión ahí mismo.
 
-Calcula dos horas solo para el museo. Suma entre 45 minutos y una hora más si reservas el traslado hasta el Historic RCA Studio B, donde Elvis, Dolly y cientos de otros artistas grabaron de verdad; ese boleto se vende por separado en el mostrador de recepción.
+Calcula dos horas solo para el museo. Suma entre 45 minutos y una hora más si reservas el traslado hasta el Historic RCA Studio B, donde grabaron Elvis, Dolly y cientos de artistas más. Solo puedes reservar el tour junto con la entrada al museo.
 
 ## Cómo llegar
 
@@ -45,7 +44,7 @@ Si vas en auto, prepárate para usar uno de los estacionamientos de pago cercano
 
 ## Cuándo ir
 
-El museo mantiene el mismo horario todos los días de la semana: de 9am a 5pm, sin excepciones de apertura temprana o cierre tardío.
+El museo normalmente abre todos los días de 9am a 5pm. Cierra el Día de Acción de Gracias, en Nochebuena y el día de Navidad, así como por la ceremonia anual Medallion, que suele celebrarse el tercer domingo de octubre.
 
 Entre semana el flujo de visitantes es constante y manejable durante todo el día. Los fines de semana son otra historia: si consigues llegar justo a la apertura, entre las 9am y las 10am, tendrás las galerías casi para ti solo.
 

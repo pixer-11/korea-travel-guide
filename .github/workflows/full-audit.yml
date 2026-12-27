@@ -179,6 +179,8 @@ jobs:
           run "타이포그래피"    node scripts/audit-typography.mjs
           # "오전 11시"가 번역에서 "오후 11시"가 된 문장(12-27, 20편). 번역기가 먼저 되묻고, 여기서는 남은 것을 알린다.
           run "번역 시각"      node scripts/audit-clock-flips.mjs
+          # 장소 번호 없이 나온 장소 글은 매일 재확인이 못 본다(12-27: 그런 글 178편을 손으로 다시 확인했다). 새로 생긴 것만 알린다.
+          run "장소 정보 없는 글" node scripts/audit-placeless.mjs
           exit $fail
 
       # Two of the three are measurements by design and exit 0 whatever they

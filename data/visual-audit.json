@@ -14714,6 +14714,12 @@
   "reasonKo": "광저우 월수공원 정문",
   "at": "2026-08-17T13:24:56.522Z"
  },
+ "guangzhou-yuexiu-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Yuexiu_Park_Main_Gate_20260518.jpg/3840px-Yuexiu_Park_Main_Gate_20260518.jpg": {
+  "slug": "guangzhou-yuexiu-park",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the Foursquare photo came from the Yuexiu Academy venue, not the park — Main gate entrance of Yuexiu Park, representative view",
+  "at": "2026-12-27T10:18:37.691Z"
+ },
  "gudauri-ananuri-fortress-complex\u0001https://upload.wikimedia.org/wikipedia/commons/4/4c/Ananuri%2C_a_fortress_complex_on_the_Aragvi_River_featuring_churches_and_towers_dating_back_to_the_16-17th_centuries%2C_Georgia_-_53159610040.jpg": {
   "slug": "gudauri-ananuri-fortress-complex",
   "verdict": "MATCH",
@@ -28610,10 +28616,9 @@
  },
  "milan-langosteria-montenapoleone\u0001https://fastly.4sqi.net/img/general/original/2805260_4WNU5c2ZqSOKr8VRMzsNz3VQBhm5o0mykkzcGsW-7JQ.jpg": {
   "slug": "milan-langosteria-montenapoleone",
-  "verdict": "MATCH",
-  "reason": "Milan storefront with Langosteria signage visible",
-  "reasonKo": "랑고스테리아 간판이 있는 밀라노 매장",
-  "at": "2026-08-03T14:32:10.468Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the photo shows Langosteria Cafe in Galleria del Corso, not the Montenapoleone restaurant",
+  "at": "2026-12-27T10:18:20.531Z"
  },
  "milan-lubna-restaurant-bar\u0001https://fastly.4sqi.net/img/general/original/1056953_5hrbGeG6tpRe4xideMqmeQ1seu_Z5EUPh6ZPfnZ3tQw.jpg": {
   "slug": "milan-lubna-restaurant-bar",
@@ -43511,9 +43516,9 @@
  },
  "taipei-xiang-se\u0001https://fastly.4sqi.net/img/general/original/4988430_0vMo4rPbqRINq6OsZroKzyI5eq_AAb8oI56sN22CzbM.jpg": {
   "slug": "taipei-xiang-se",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Authentic Taiwanese braised meat noodle soup dish",
-  "at": "2026-11-22T19:37:57.014Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: Foursquare venue 5256905c498e0483c7b80a9e is 湘8老, another Taipei restaurant",
+  "at": "2026-12-27T10:18:20.181Z"
  },
  "taipei-xingtian-temple\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Xingtian_Temple_07.23.jpg/1920px-Xingtian_Temple_07.23.jpg": {
   "slug": "taipei-xingtian-temple",

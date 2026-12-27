@@ -1,6 +1,6 @@
 ---
 title: "Luxor Bridge: Travel Guide (4.4★)"
-description: Luxor Bridge is the road bridge over the Nile on the southern edge of Luxor, linking the East Bank city to the West Bank near El-Boghdady and Al Qarna. 4.4★ (162 reviews). What visitors say, hours, and tips.
+description: Luxor Bridge is a road bridge over the Nile on the southern edge of Luxor, linking El-Boghdady on the East Bank to Al Qarna on the West Bank. 4.4★ (162 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Luxor"
 category: "attraction"
@@ -36,31 +36,32 @@ place:
 tags:
   - "luxor"
   - "viewpoint"
-quickAnswer: "Luxor Bridge is the road bridge over the Nile on the southern edge of Luxor, linking the East Bank city to the West Bank near El-Boghdady and Al Qarna. Most visitors cross it by taxi or tour van on the way to the Colossi of Memnon and the Valley of the Kings. It's worth timing your crossing for low sun, when the river and the Theban hills show up best through the window."
+quickAnswer: Luxor Bridge is a road bridge over the Nile on the southern edge of Luxor, linking El-Boghdady on the East Bank to Al Qarna on the West Bank. Most visitors cross it by taxi or tour van on the way to the Colossi of Memnon and the Valley of the Kings. It's worth timing your crossing for low sun, when the river and the Theban hills show up best through the window.
 faq:
-  - q: "Where exactly is Luxor Bridge?"
-    a: "It crosses the Nile on the southern edge of Luxor. The western end comes down near El-Boghdady in Al Qarna, on the West Bank, a few kilometres south of the main East Bank town centre."
-  - q: "Can I walk across Luxor Bridge?"
-    a: "It's built for road traffic and is long and exposed, so walking isn't practical. If you're on foot, use the public ferry from the corniche near Luxor Temple instead."
-  - q: "Is the bridge or the ferry better for getting to the West Bank?"
-    a: "Take the ferry or a motorboat if you're just crossing from central Luxor. Take the bridge by taxi or hired car when you're doing a full day at the Valley of the Kings, Medinet Habu and the other sites."
-  - q: "Can I take photos from the bridge?"
-    a: "Shots through the car window are generally fine. Avoid photographing police checkpoints or officers, and ask first if you're unsure."
-  - q: "What's nearby on the West Bank side?"
-    a: "The Colossi of Memnon come first, then Medinet Habu, the Ramesseum, Deir el-Bahari and the Valley of the Kings in the hills beyond."
+  - q: Where exactly is Luxor Bridge?
+    a: It crosses the Nile on the southern edge of Luxor. The eastern end comes down near El-Boghdady on the East Bank, a few kilometres south of the main town centre.
+  - q: Can I walk across Luxor Bridge?
+    a: It's built for road traffic and is long and exposed, so walking isn't practical. If you're on foot, use the public ferry from the corniche near Luxor Temple instead.
+  - q: Is the bridge or the ferry better for getting to the West Bank?
+    a: Take the ferry or a motorboat if you're just crossing from central Luxor. By taxi or hired car, you can take Luxor Bridge or the Samir Farag crossing north of town for a full day at the Valley of the Kings, Medinet Habu and the other sites.
+  - q: Can I take photos from the bridge?
+    a: Egypt doesn't allow photos of bridges, so put the camera away for the crossing. The same goes for police checkpoints and officers.
+  - q: What's nearby on the West Bank side?
+    a: The Colossi of Memnon come first, then Medinet Habu, the Ramesseum, Deir el-Bahari and the Valley of the Kings in the hills beyond.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## The crossing south of town
 
-Luxor splits in two along the Nile. The East Bank holds the hotels, Luxor Temple and Karnak. The West Bank holds the tombs and mortuary temples of ancient Thebes, and Luxor Bridge is how you reach it by road.
+Luxor splits in two along the Nile. The East Bank holds the hotels, Luxor Temple and Karnak. The West Bank holds the tombs and mortuary temples of ancient Thebes, and Luxor Bridge is one way to reach it by road.
 
-The bridge sits several kilometres south of the town centre. Its western end comes down near El-Boghdady in Al Qarna. It's a long concrete road span, built for vehicles. Nobody comes here for the bridge itself. What you get is the view from the middle: wide brown water, sugarcane and palms along both banks, and the bare limestone ridge of the Theban hills ahead.
+The bridge sits several kilometres south of the town centre. Its eastern end comes down near El-Boghdady, on the Luxor side, and the western end lands in the farmland of Al Qarna. It's a long concrete road span, built for vehicles. Nobody comes here for the bridge itself. What you get is the view from the middle: wide brown water, sugarcane and palms along both banks, and the bare limestone ridge of the Theban hills ahead.
 
 ## What the drive gives you
 
-Seen from a car window, the crossing shows you how the valley is laid out. Looking north, the river runs back toward the city. On the West Bank side, green fields run right up to the edge of the desert, and you can see clearly where watered land stops and bare ground begins.
+Seen from a car window, the crossing shows you how the valley is laid out. Look north and you'll see the river running back toward the city. On the West Bank side, green fields run right up to the edge of the desert, and you can see clearly where watered land stops and bare ground begins.
 
 Once you reach the far side, the road runs west through farmland toward:
 
@@ -69,17 +70,17 @@ Once you reach the far side, the road runs west through farmland toward:
 - **The Ramesseum** and **Deir el-Bahari** (Hatshepsut's temple) further on
 - **Valley of the Kings**, up in the hills at the end of the route
 
-Google lists the bridge as open 24 hours. Early starts for the tombs mean crossing at first light, when the hills turn pink and the river is usually flat and calm.
+The bridge is open day and night. Early starts for the tombs mean crossing at first light, when the hills turn pink and the river is usually flat and calm.
 
 ## Riding over without the hassle
 
-Since the bridge is so far south, a road trip to the West Bank is a long loop. If you just need to cross, the public ferry from the corniche near Luxor Temple is far more direct. Motorboats wait at the same landing. Use the bridge when you're travelling by car with a driver for a full West Bank day.
+Since the bridge is so far south, taking it to the West Bank means a long loop. The Samir Farag crossing north of Luxor also leads to the West Bank archaeological sites. If you just need to cross, the public ferry from the corniche near Luxor Temple is far more direct. Motorboats wait at the same landing. Use the bridge when you're travelling by car with a driver for a full West Bank day.
 
 How the locals do it:
 
 - **Agree the taxi fare before you get in.** Meters are rarely used in Luxor, so settle the price and whether it's one-way or a full-day hire.
 - **Pay in Egyptian pounds, in cash.** Drivers seldom take cards, so carry small notes.
-- **Ask before photographing at checkpoints.** Police posts are common on bridge approaches in Egypt. Photos taken through the window while moving are usually fine, but don't point a camera at officers or barriers.
+- **Don't photograph the bridge.** Egypt doesn't allow photos of bridges, and police posts are common on their approaches. Keep the camera down until you're across.
 - **Don't plan to walk it.** The span is long, exposed and built for traffic. The ferry is the sensible way to cross on foot.
 
 ## Fitting it into a West Bank day

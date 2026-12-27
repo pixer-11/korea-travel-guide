@@ -16723,11 +16723,11 @@
   "at": "2026-11-23T19:43:32.783Z"
  },
  "ko/clarke-quay-artscience-museum": {
-  "hash": "3c3ef2bd5a5a",
+  "hash": "275f25e55730",
   "score": 1,
   "registerBreak": false,
-  "worst": "연꽃 모양의 건물만으로도 걸어갈 가치가 있습니다.",
-  "at": "2026-10-12T01:47:27.614Z"
+  "worst": "",
+  "at": "2026-12-27T10:45:45.387Z"
  },
  "ko/clarke-quay-clarke-quay-jetty": {
   "hash": "18ff6962b3c3",
@@ -49546,28 +49546,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/seattle-the-museum-of-flight": {
-  "hash": "0fb0618df953",
+  "hash": "abc10228d467",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/seattle-the-museum-of-flight": {
-  "hash": "d785d1650391",
+  "hash": "d98658a04c04",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/seattle-the-museum-of-flight": {
-  "hash": "e3982aa6b8c8",
+  "hash": "bbace6c476f0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/seattle-the-museum-of-flight": {
-  "hash": "e2e14d3092dc",
+  "hash": "60aa4c7d3996",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -52169,5 +52169,82 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T10:03:11.267Z"
+ },
+ "ko/mumbai-paradox-museum-mumbai": {
+  "hash": "90b31ca393ef",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:45:45.387Z"
+ },
+ "ja/mumbai-paradox-museum-mumbai": {
+  "hash": "2fc51a2f8b84",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:45:45.387Z"
+ },
+ "es/mumbai-paradox-museum-mumbai": {
+  "hash": "3717d0c6e1a1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:45:45.387Z"
+ },
+ "zh/mumbai-paradox-museum-mumbai": {
+  "hash": "b6351853aa19",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:45:45.387Z"
+ },
+ "ja/clarke-quay-artscience-museum": {
+  "hash": "932d5aebc8e9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:45:45.387Z"
+ },
+ "es/clarke-quay-artscience-museum": {
+  "hash": "64f710a05d8e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:45:45.387Z"
+ },
+ "zh/clarke-quay-artscience-museum": {
+  "hash": "e4ebd537e411",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:45:45.387Z"
+ },
+ "ko/montreal-montreal-museum-of-fine-arts": {
+  "hash": "7e95aa35126f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:47:20.021Z"
+ },
+ "ja/montreal-montreal-museum-of-fine-arts": {
+  "hash": "65de59135ff2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:47:20.021Z"
+ },
+ "es/montreal-montreal-museum-of-fine-arts": {
+  "hash": "dea6fb5cb32b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:47:20.021Z"
+ },
+ "zh/montreal-montreal-museum-of-fine-arts": {
+  "hash": "c5466ee24fcc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:47:20.021Z"
  }
 }

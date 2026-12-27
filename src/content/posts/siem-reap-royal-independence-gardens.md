@@ -61,55 +61,39 @@ place:
 tags:
   - siem reap
   - park
-quickAnswer: >-
-  Royal Independence Gardens is a public park on National Route 6 (Airport Road)
-  in Siem Reap, open 24 hours and free to enter. It's best visited in the cooler
-  early morning or after sunset, since weekends get busiest between 4pm and 10pm
-  when locals arrive for evening walks. Give it 30-45 minutes on your way
-  between the airport and downtown or Angkor.
+quickAnswer: Royal Independence Gardens is a public park on National Route 6 (Airport Road) in Siem Reap, open 24 hours and free to enter. It's best visited in the cooler early morning or after sunset, since weekends get busiest between 4pm and 10pm when locals arrive for evening walks. Give it 30 to 45 minutes on your way between town and Angkor.
 faq:
   - q: Is there an entrance fee for Royal Independence Gardens?
-    a: >-
-      No, the park is free and open to the public 24 hours a day, every day of
-      the week.
+    a: No, the park is free and open to the public 24 hours a day, every day of the week.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning, roughly 6am to 8am, is calmest. On weekends, try to avoid
-      4pm to 10pm, when local crowds peak for evening walks and group exercise.
+    a: Early morning, roughly 6am to 8am, is calmest. On weekends, try to avoid 4pm to 10pm, when local crowds peak for evening walks and group exercise.
   - q: How do I get there from the airport or town?
-    a: >-
-      It sits directly on National Route 6 (Airport Road), so any tuk-tuk, taxi,
-      or rideshare heading between the airport and downtown Siem Reap can drop
-      you there in a few minutes.
+    a: It sits directly on National Route 6, a short tuk-tuk ride from the town centre. The old airport up this road closed in 2023. Today's Siem Reap Angkor International Airport is about 50 km from town, so plan the gardens as a stop in town, not on the way to a flight.
   - q: How long should I plan to stay?
-    a: >-
-      Most visitors spend 30 to 45 minutes walking the ponds and monument,
-      longer if you linger for a snack from a cart vendor.
+    a: Most visitors spend 30 to 45 minutes walking the ponds and monument, longer if you linger for a snack from a cart vendor.
   - q: What else is nearby?
-    a: >-
-      Wat Preah Prom Rath and the Siem Reap River promenade are both a short
-      tuk-tuk ride away, making an easy combined half-day itinerary.
+    a: Wat Preah Prom Rath and the Siem Reap River promenade are both a short tuk-tuk ride away, making an easy combined half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-27'
 ---
-Royal Independence Gardens sits right on the airport road, a green buffer of shade trees and lily ponds that most visitors drive past without stopping. That's a mistake.
+Royal Independence Gardens sits right on National Route 6, a green buffer of shade trees and lily ponds that most visitors drive past without stopping. That's a mistake.
 
-As you step off the noisy tarmac of National Route 6, the traffic hum drops away almost immediately. Frangipani trees drop white blossoms onto the paths, monks in saffron robes cross between shrines, and the air smells faintly of lotus and cut grass. It's a pocket of calm between the airport and the temples.
+As you step off the noisy tarmac of National Route 6, the traffic hum drops away almost immediately. Frangipani trees drop white blossoms onto the paths, monks in saffron robes cross between shrines, and the air smells faintly of lotus and cut grass. It's a pocket of calm between town and the temples.
 
 ## Why it's worth a stop
 
 The park takes its name from Cambodia's independence from France in 1953, and a monument commemorating that history anchors one end of the grounds. Around it spread ponds thick with lotus and water lily, arched footbridges, and manicured lawns dotted with frangipani and palm.
 
-Locals come here to walk, stretch, do group aerobics at dusk, or simply sit on a bench and watch the light change over the water. It isn't a hidden find, it's a well-known civic park that Siem Reap residents genuinely use every day.
+Locals come here to walk, stretch, do group aerobics at dusk, or simply sit on a bench and watch the light change over the water. It isn't a hidden find but a well-known civic park that Siem Reap residents genuinely use every day.
 
 ## Getting there
 
-The gardens sit directly on Airport Road (National Route 6), between Siem Reap International Airport and the town center, so most visitors pass it en route to or from a flight.
+The gardens sit directly on National Route 6, a short ride from the town centre. Many visitors still know the road as Airport Road, but the airport moved about 50 km out of town in October 2023.
 
 - By tuk-tuk: a short, cheap ride from the Old Market or Pub Street area, usually 10-15 minutes.
 - By bicycle: flat, quiet roads make this an easy pedal from most guesthouses in town.
-- By car or airport taxi: ask your driver to stop briefly if you're heading to or from the airport; there's roadside space to pull over.
+- By car: ask your driver to stop briefly; there's roadside space to pull over.
 
 There's no admission fee and the gates never close, since the park is officially open 24 hours every day of the week.
 

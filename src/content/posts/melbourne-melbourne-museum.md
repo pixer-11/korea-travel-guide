@@ -1,6 +1,6 @@
 ---
 title: 'Melbourne Museum: Travel Guide (4.6★)'
-description: Melbourne Museum sits in Carlton Gardens in Carlton, beside the World Heritage-listed Royal Exhibition Building, and opens 9am to 5pm every day. 4.6★ (19,971 reviews). What visitors say, hours, and tips.
+description: Melbourne Museum sits in Carlton Gardens in Carlton, beside the World Heritage-listed Royal Exhibition Building, and usually opens 9am to 5pm. 4.6★ (19,971 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Melbourne
 category: hidden-gem
@@ -55,37 +55,21 @@ place:
 tags:
   - melbourne
   - hidden gem
-quickAnswer: >-
-  Melbourne Museum sits in Carlton Gardens in Carlton, beside the World
-  Heritage-listed Royal Exhibition Building, and opens 9am to 5pm every day.
-  Weekdays stay calm from 9am to 5pm. On weekends, arrive between 9am and 10am,
-  because it stays busy from 11am to 5pm.
+quickAnswer: Melbourne Museum sits in Carlton Gardens in Carlton, beside the World Heritage-listed Royal Exhibition Building, and usually opens 9am to 5pm. Weekdays stay calm from 9am to 5pm. On weekends, arrive between 9am and 10am, because it stays busy from 11am to 5pm.
 faq:
   - q: When is the quietest time to visit Melbourne Museum?
-    a: >-
-      Weekdays are quiet all day, from 9am to 5pm. On weekends the quiet window
-      is 9am to 10am. Try not to arrive between 11am and 5pm on Saturday or
-      Sunday, because that's the busiest stretch.
+    a: Weekdays are quiet all day, from 9am to 5pm. On weekends the quiet window is 9am to 10am. Try not to arrive between 11am and 5pm on Saturday or Sunday, because that's the busiest stretch.
   - q: What are Melbourne Museum's opening hours?
-    a: 'It opens 9am to 5pm every day of the week, with no closing day.'
+    a: It opens from 9am to 5pm daily except on Good Friday and Christmas Day.
   - q: How do I get to Melbourne Museum?
-    a: >-
-      Take tram 86 or 96 along Nicholson Street to the stop beside Carlton
-      Gardens. You can also walk about ten minutes north from Parliament Station
-      through the gardens.
+    a: Take tram 86 or 96 along Nicholson Street to the stop beside Carlton Gardens. You can also walk about ten minutes north from Parliament Station through the gardens.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours for Dinosaur Walk, Phar Lap, the Forest Gallery,
-      Bunjilaka and the Melbourne Story. Add time if you're seeing an IMAX film
-      in the same complex.
+    a: Allow two to three hours for Dinosaur Walk, Phar Lap, the Forest Gallery, Bunjilaka and the Melbourne Story. Add time if you're seeing an IMAX film in the same complex.
   - q: What's nearby?
-    a: >-
-      The World Heritage-listed Royal Exhibition Building is across the
-      forecourt. The Carlton Gardens surround both buildings, and Lygon Street's
-      cafés are a short walk west.
+    a: The World Heritage-listed Royal Exhibition Building is across the forecourt. The Carlton Gardens surround both buildings, and Lygon Street's cafés are a short walk west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-27'
 ---
 
 ## Glass, steel and a forest indoors
@@ -112,7 +96,7 @@ Weekdays are the easy option: the museum stays quiet from 9am to 5pm. Weekends a
 
 If Saturday or Sunday is your only chance, be at the door at the 9am opening. Head to Dinosaur Walk while it's clear. Save Bunjilaka and the Melbourne Story for later, since the crowds thin out in those quieter galleries.
 
-Hours are the same every day, 9am to 5pm, with no closing day. Last entry comes before 5pm, so an afternoon arrival leaves you rushing.
+Hours are the same every day, 9am to 5pm, except on Good Friday and Christmas Day, when the museum closes. Last entry comes before 5pm, so an afternoon arrival leaves you rushing.
 
 ## Getting in and around Carlton Gardens
 

@@ -5,11 +5,6 @@ country: Italy
 region: Milan
 category: trendy
 pubDate: '2026-07-29'
-heroImage:
-  url: https://fastly.4sqi.net/img/general/original/2805260_4WNU5c2ZqSOKr8VRMzsNz3VQBhm5o0mykkzcGsW-7JQ.jpg
-  credit: 'Photo: Foursquare user content (Langosteria Café)'
-  license: foursquare
-  source: https://foursquare.com/v/56f29273498e4d47d6f4381d
 tags:
   - milan
   - local restaurant
@@ -48,6 +43,7 @@ place:
     - 'Friday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
     - 'Saturday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
     - 'Sunday: 12:00 – 4:00 PM, 6:00 – 11:30 PM'
+photoless: true
 ---
 
 Langosteria Montenapoleone occupies the fifth floor of Palazzo Fendi in Milan’s Quadrilatero della Moda. One floor below the seafood restaurant, you can eat Italian dishes at a counter. One floor above, you can have a cocktail overlooking Milan.

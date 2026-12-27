@@ -30,14 +30,6 @@ place:
   lat: 33.845576799999996
   lng: 132.7655346
   phone: +81 89-921-4873
-  openingHours:
-    - "Monday: 9:00 AM – 4:30 PM"
-    - "Tuesday: 9:00 AM – 4:30 PM"
-    - "Wednesday: 9:00 AM – 4:30 PM"
-    - "Thursday: 9:00 AM – 4:30 PM"
-    - "Friday: 9:00 AM – 4:30 PM"
-    - "Saturday: 9:00 AM – 4:30 PM"
-    - "Sunday: 9:00 AM – 4:30 PM"
   busyness:
     updated: 2026-10-10T00:00:00.000Z
     weekdayQuiet:
@@ -48,24 +40,25 @@ place:
       - 13
       - 14
     venueId: ven_6f45476c3036686a756e6752557a546c762d54357a34474a496843
+  hoursOmitted: The keep's closing time varies by month.
 tags:
   - matsuyama
   - hidden gem
-quickAnswer: Matsuyama Castle sits on top of Mount Katsuyama in central Matsuyama, Ehime, and you reach it by chairlift, ropeway or a 20–30 minute walk up from the Okaido shopping street. The keep opens at 9:00 AM and closes at 4:30 PM every day of the year. On weekdays it's calmest from 9am to 10am, and on weekends you should avoid 11am to 3pm, when the crowds are heaviest.
+quickAnswer: Matsuyama Castle sits on top of Mount Katsuyama in central Matsuyama, Ehime, and you reach it by chairlift, ropeway or a 20–30 minute walk up from the Okaido shopping street. The keep opens at 9am and closes at 5pm for most of the year, at 4:30pm in December and January and at 5:30pm in August. On weekdays it's calmest from 9am to 10am, and on weekends you should avoid 11am to 3pm, when the crowds are heaviest.
 faq:
   - q: When is the quietest time to visit Matsuyama Castle?
     a: On weekdays, 9am to 10am is the quietest window, so take the first lift up. On weekends, avoid 11am to 3pm, which is the busiest stretch.
   - q: What are Matsuyama Castle's opening hours?
-    a: The keep is open 9:00 AM to 4:30 PM every day of the week. Last entry is before closing, so give yourself time to get up the hill.
+    a: It opens daily at 9am and closes at 5pm for most of the year, at 4:30pm in December and January and at 5:30pm in August. Last entry is 30 minutes before closing. The only closing day is the third Wednesday of December.
   - q: How do I get to Matsuyama Castle from Matsuyama Station?
     a: Take the Iyotetsu city tram to Okaido stop, about ten minutes, then walk a few minutes to the ropeway station. From there, ride the ropeway or chairlift, or hike one of the trails up Mount Katsuyama.
   - q: Should I take the ropeway or the chairlift?
-    a: They run side by side from the same station. The chairlift is open-air with dangling legs and gives the better views. The enclosed ropeway is better with bags, small children or in rain. Either way, expect about a ten-minute walk to the keep from the top.
+    a: They run side by side from the same station, though the chairlift is closed for repairs from 12 January to 4 March 2027. The chairlift is open-air with dangling legs and gives the better views. The enclosed ropeway is better with bags, small children or in rain. Either way, expect about a ten-minute walk to the keep from the top.
   - q: How long should I spend at Matsuyama Castle?
     a: Allow two to three hours for the ride up, the keep's interior and the summit grounds. Add time if you're walking down past Ninomaru Historic Garden.
 aiGenerated: true
 draft: false
-updatedDate: "2026-10-10"
+updatedDate: '2026-12-27'
 ---
 
 ## A castle you reach on a dangling seat
@@ -94,8 +87,8 @@ Most visitors start at the ropeway station on the east side of the hill. It's a 
 Your options from there:
 
 - **Ropeway**: enclosed, quick, and the better choice with luggage or in rain
-- **Chairlift**: open-air and slower, and the one people remember
-- **On foot**: several paved trails climb the hill, including routes from the prefectural office side and the west. Allow 20–30 minutes, and the slope is steep in places.
+- **Chairlift**: open-air and slower, and the one people remember. It's closed from 12 January to 4 March 2027
+- **On foot**: several paved trails climb the hill, including routes from the prefectural office side and the west. Allow 20–30 minutes, and the slope is steep in places. The Shinonome trail beside the ropeway is closed for tree work from 12 January to 12 March 2027, with a diversion for walkers.
 
 Both lifts drop you about ten minutes' walk below the keep. You'll still climb stone steps whichever way you go up.
 
@@ -103,13 +96,13 @@ Both lifts drop you about ten minutes' walk below the keep. You'll still climb s
 
 This place is well visited, so timing matters more than anything else. **On weekdays, the quietest window is 9am to 10am.** If you're on the first lift up, you can climb the keep's staircases without a line behind you. **On weekends, avoid 11am to 3pm.** That's when tour groups and families pile up at the gates and on the narrow interior stairs.
 
-The keep opens at 9:00 AM and closes at 4:30 PM every day of the year. Last entry comes before closing, so don't start up the hill late in the afternoon. Current ticket prices are posted at the ropeway station and the keep entrance.
+The keep opens at 9am and closes at 5pm for most of the year, at 4:30pm in December and January and at 5:30pm in August. Last entry is 30 minutes before closing, so don't start up the hill late in the afternoon. The keep shuts for a day of cleaning on the third Wednesday of December. Current ticket prices are posted at the ropeway station and the keep entrance.
 
 Inside the keep, follow these customs:
 
 - **Take your shoes off** at the entrance and carry them with you. Wear socks you're happy to be seen in.
 - **Go up and down the stairs slowly**, facing the steps on the way down, as most Japanese visitors do
-- **Keep large bags small**, because the passages are tight and there are no wide landings
+- **Leave large bags behind**, because the passages are tight and there are no wide landings
 - **Leave space at the top-floor windows** so others can take their photos too
 
 ## When the hill is at its best

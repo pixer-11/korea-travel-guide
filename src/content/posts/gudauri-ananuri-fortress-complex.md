@@ -74,12 +74,12 @@ faq:
   - q: What are the opening hours?
     a: 9am–8pm every day of the week. Hours can change with the season and for church holidays, so check before planning a late visit.
   - q: Is there a dress code?
-    a: Yes. Both churches are active Orthodox churches. Women should cover their hair and wear a skirt, and men should wear long trousers. Wraps are usually available near the door, but bring your own to be sure.
+    a: Yes. The churches are active Orthodox churches. Women should cover their hair and wear a skirt, and men should wear long trousers. Wraps are usually available near the door, but bring your own to be sure.
   - q: How long should I spend there?
     a: 45–90 minutes covers the Church of the Assumption's carved façades, the smaller church, the climb up Sheupovari tower and a walk down to the reservoir.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-24'
+updatedDate: '2026-12-27'
 ---
 
 Stone walls run down a grassy slope to turquoise water, and two church domes rise inside them. The Zhinvali Reservoir laps almost at the foot of the fortress. Cars on the Georgian Military Road slow on the bend right above it, and most of them pull in.
@@ -88,11 +88,11 @@ Ananuri is the first big stop north of Tbilisi on the road to Gudauri and Kazbeg
 
 ## A ducal stronghold on the Aragvi
 
-The complex was the seat of the Eristavis, the Dukes of Aragvi. They ruled this valley from the 13th century, and most of what stands today dates from the 16th and 17th centuries. The editorial summary calls it a castle that saw many battles, and that undersells how violent its history was.
+The complex was the seat of the Eristavis, the Dukes of Aragvi. They ruled this valley from the 13th century, and most of what stands today dates from the 16th and 17th centuries. It saw many battles, and its history was a violent one.
 
 The fortress has two parts:
 
-- **The upper fortress**, still mostly intact, holding both churches and the big square tower.
+- **The upper fortress**, still mostly intact, holding the two main churches and the big square tower.
 - **The lower fortress**, now largely ruined and partly lost below the waterline.
 
 The reservoir itself is modern. The Zhinvali dam was finished in the 1980s and flooded the old village around the walls. That is why the water now sits so close to the fortifications.
@@ -124,7 +124,7 @@ It opens 9am–8pm every day of the week. Historic sites in Georgia can change t
 
 ## Headscarves, candles and the church door
 
-Both churches are active Orthodox churches, and the dress code is applied. Women cover their hair and wear a skirt. Men wear long trousers and go in bareheaded. Wraps and scarves are usually available near the church door for anyone caught out, but carrying your own is quicker.
+The churches here are active Orthodox churches, and the dress code is applied. Women cover their hair and wear a skirt. Men wear long trousers and go in bareheaded. Wraps and scarves are usually available near the church door for anyone caught out, but carrying your own is quicker.
 
 A few habits that will make your visit easier:
 
@@ -141,7 +141,7 @@ Without a car, marshrutkas (shared minibuses) to Stepantsminda leave from Didube
 
 ## Pairing Ananuri with the rest of the road
 
-Most people spend 45–90 minutes here, enough for both churches, the tower and a walk along the water. Spend longer and you'll be eating into time for the stops further north.
+Most people spend 45–90 minutes here, enough for the churches, the tower and a walk along the water. Spend longer and you'll be eating into time for the stops further north.
 
 On the same road:
 

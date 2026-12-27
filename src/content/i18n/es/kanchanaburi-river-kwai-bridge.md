@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanchanaburi-river-kwai-bridge
-srcHash: 'd8a3aaeb2836'
+srcHash: 'cafffcf27e32'
 title: 'Puente sobre el río Kwai: guía de viaje de Kanchanaburi (4.6★)'
 description: El puente sobre el río Kwai se encuentra en Maenamkwai Road, en el extremo norte de Kanchanaburi y a unos 3 km del Cementerio de Guerra, y se puede cruzar a pie a cualquier hora. Con 4.6★ (15,153 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el extremo norte de Kanchanaburi, sobre Maenamkwai Road y a unos 3 km del Cementerio de Guerra, se alza el puente sobre el río Kwai, que puede recorrerse a pie a cualquier hora. Si quiere tener las vías prácticamente para usted solo, vaya entre semana de 7am a 9am, o de 7am a 8am el fin de semana. Los sábados y domingos entre las 9am y las 8pm conviene evitarlo, porque es cuando más gente se concentra.
@@ -32,7 +32,7 @@ Su fama mundial se debe a la película *El puente sobre el río Kwai*, de 1957. 
 
 ## Cómo llegar a Maenamkwai Road
 
-Kanchanaburi está a unos 130 km al oeste de Bangkok. Hay dos formas principales de llegar:
+Kanchanaburi está a unos 130 km al oeste de Bangkok. Puede llegar desde Bangkok en tren o autobús y moverse por la ciudad en bicicleta:
 
 - **Tren:** la línea lenta que sale de la estación de Thonburi, en Bangkok, tarda unas tres horas. Tras parar en Kanchanaburi, se detiene en la estación River Kwai Bridge, junto al mismo puente, y después continúa hacia Nam Tok.
 - **Autobús o furgoneta:** salen de la Terminal de Autobuses del Sur de Bangkok y le dejarán en la estación de autobuses de Kanchanaburi. Desde allí puede subir hacia el norte por Maenamkwai Road en songthaew o en tuk-tuk.
@@ -58,7 +58,7 @@ Algunos consejos más para la visita:
 
 No limite la visita al puente. Bajando hacia el sur por Saeng Chuto Road se llega al **Cementerio de Guerra de Kanchanaburi** (Don Rak), donde casi 7,000 prisioneros aliados reposan bajo placas de bronce alineadas en filas ordenadas. Justo enfrente se encuentra el **Thailand–Burma Railway Centre**, el museo que mejor explica en toda la ciudad cómo se construyó la línea y quiénes murieron levantándola.
 
-Más cerca del río, el **Museo de Guerra JEATH** reproduce una cabaña de bambú de prisioneros. Siguiendo la línea se llega al **viaducto de Tham Krasae**, una estructura de madera pegada a un acantilado sobre el río. Aún más lejos está **Hellfire Pass**, una trinchera excavada a mano en la roca viva que cuenta con un museo conmemorativo. Ambos lugares están en el mismo ferrocarril y son una buena excursión de un día.
+Más cerca del río, el **Museo de Guerra JEATH** reproduce una cabaña de bambú de prisioneros. Siguiendo la línea se llega al **viaducto de Tham Krasae**, una estructura de madera pegada a un acantilado sobre el río. Aún más lejos está **Hellfire Pass**, una trinchera excavada a mano en la roca viva que cuenta con un museo conmemorativo. El tren llega a Tham Krasae, pero para ir a Hellfire Pass tendrá que bajarse en Nam Tok y tomar un autobús público o buscar otro medio de transporte para los 20 km aproximadamente que quedan. Planifique con antelación el enlace para el viaje de vuelta.
 
 ## El río al caer la noche
 

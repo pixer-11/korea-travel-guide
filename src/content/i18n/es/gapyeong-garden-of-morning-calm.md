@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gapyeong-garden-of-morning-calm
-srcHash: 'ac0a5caaf4fe'
+srcHash: '1b9b3697e617'
 title: 'Jardín de la Calma Matutina: Guía de viaje de Gapyeong'
 description: El Jardín de la Calma Matutina (아침고요수목원) es un jardín botánico temático en Sang-myeon, distrito de Gapyeong, a unos 90 minutos al noreste de Seúl, al que se llega mejor en coche, autobús lanzadera o taxi desde la estación de Cheongpyeong, en la línea Gyeongchun.
 quickAnswer: El Jardín de la Calma Matutina (아침고요수목원) es un jardín botánico temático en Sang-myeon, distrito de Gapyeong, a unos 90 minutos al noreste de Seúl, al que se llega mejor en coche, autobús lanzadera o taxi desde la estación de Cheongpyeong, en la línea Gyeongchun. Con más de 17.000 reseñas y una valoración de 4.4, es un destino muy conocido, no un hallazgo escondido, así que conviene ir un día laborable por la mañana o planificar en torno a sus festivales de luces estacionales para evitar las aglomeraciones. Calcula entre dos y tres horas para recorrer todo el circuito de jardines temáticos.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Las mañanas de días laborables, justo a la apertura, son las más tranquilas. Los fines de semana y días festivos, especialmente durante la floración de primavera y el festival de luces de invierno, atraen a grandes multitudes y autobuses turísticos hacia el mediodía.
   - q: ¿Cuál es la mejor época para ir?
-    a: La primavera para las exhibiciones florales, y de finales de otoño a invierno (aproximadamente de noviembre a marzo) para el Festival de Luces, cuando el jardín se ilumina tras el anochecer. Comprueba las fechas vigentes antes de ir, ya que cambian cada año.
+    a: La primavera para disfrutar de las flores y del 4 de diciembre al 14 de marzo para el Festival de Luces, cuando el jardín se ilumina al anochecer. Durante el festival, el jardín abre de domingo a viernes de 10:00 a 21:00 y los sábados de 10:00 a 23:00. El resto del año abre todos los días de 8:30 a 19:00. El último acceso es una hora antes del cierre.
   - q: ¿Qué más hay cerca en Gapyeong?
     a: La isla Nami está a unos 20-30 minutos y suele visitarse el mismo día, junto con el pueblo temático Petite France.
 ---
 
 ## Por qué ir
 
-Aquí se viene por la coreografía del lugar, no por naturaleza salvaje, sino por naturaleza dispuesta con intención. El Jardín de la Calma Matutina se encuentra en un valle cerca del monte Cheonggye, y su nombre proviene de un antiguo epíteto poético para Corea, "Tierra de la Calma Matutina". Al entrar, uno nota cómo los senderos se curvan en lugar de ir en línea recta, llevándote de una sección temática a la siguiente: un jardín hae-oreum de hierbas ornamentales, un jardín de hierbas aromáticas donde el olor a romero y menta aplastados impregna el suelo, una colección de bonsáis podados en formas que llevan décadas tomando forma.
+Aquí se viene por la coreografía del lugar, no por naturaleza salvaje, sino por naturaleza dispuesta con intención. El Jardín de la Calma Matutina se encuentra en las laderas del monte Chungnyeong, y su nombre proviene de un antiguo epíteto poético para Corea, "Tierra de la Calma Matutina". Al entrar, uno nota cómo los senderos se curvan en lugar de ir en línea recta, llevándote de una sección temática a la siguiente: un jardín hae-oreum de hierbas ornamentales, un jardín de hierbas aromáticas donde el olor a romero y menta aplastados impregna el suelo, una colección de bonsáis podados en formas que llevan décadas tomando forma.
 
 Cada giro renueva la vista. Es el tipo de lugar diseñado para ser fotografiado, y todos a tu alrededor estarán haciendo exactamente eso.
 
@@ -32,15 +32,17 @@ Conducir toma unos 90 minutos desde el centro de Seúl por la autopista Seúl-Ch
 
 ## Qué ver
 
-El jardín se despliega como una serie de estancias más que como un espacio abierto único. El Jardín del Cielo y el Jardín Central, cerca de la entrada, ofrecen césped cuidado y arbustos podados en formas topiarias; más adentro, el Sendero Verde y el Jardín del Agua ralentizan el paso con estanques y espejos de agua. En primavera, los parterres de tulipanes y flores del Jardín Real son el gran atractivo; en verano, la vegetación se espesa en sombras profundas; y de finales de otoño a invierno, el jardín se transforma para su Festival de Luces, cuando cientos de miles de pequeñas luces convierten los senderos en algo más cercano a un parque de esculturas lumínicas que a uno botánico.
+El jardín se despliega como una serie de estancias más que como un espacio abierto único. El Jardín del Cielo y el Jardín Central, cerca de la entrada, ofrecen césped cuidado y arbustos podados en formas topiarias; más adentro, el Sendero Verde y el Jardín del Agua ralentizan el paso con estanques y espejos de agua. En primavera, el gran atractivo son los parterres de tulipanes y otras flores del Jardín Real. En verano, la vegetación se vuelve tan frondosa que da una sombra densa, y en invierno el jardín se transforma para el Festival de Luces, cuando cientos de miles de pequeñas luces dan a los senderos el aspecto de un parque de esculturas lumínicas más que de un jardín botánico.
 
-Este es hoy, posiblemente, su mayor atractivo, y se extiende aproximadamente de noviembre a marzo, aunque los horarios y las fechas exactas varían cada año, así que conviene confirmarlos con antelación. Calcula entre dos y tres horas para recorrer toda la red de senderos sin prisas, más si te detienes constantemente a hacer fotos, algo que hace casi todo el mundo.
+El festival, posiblemente el mayor atractivo del jardín, se celebra cada año del 4 de diciembre al 14 de marzo. Calcula entre dos y tres horas para recorrer toda la red de senderos sin prisas, más si te detienes constantemente a hacer fotos, algo que hace casi todo el mundo.
 
 ## Cuándo ir
 
 Como este es un destino muy visitado y bien valorado, no un lugar poco conocido, los fines de semana y los días festivos coreanos traen multitudes considerables, especialmente durante la floración de primavera y el festival de luces de invierno. Las mañanas de días laborables son tu mejor opción: llega cerca de la hora de apertura y tendrás largos tramos de sendero sin colas para fotografiarte en los puntos populares, como el césped del pino y el mirador del observatorio.
 
 Si solo puedes ir un fin de semana, procura entrar dentro de la primera hora de apertura en lugar de al mediodía, cuando los autobuses turísticos suelen llegar en oleadas.
+
+Durante el Festival de Luces, el jardín abre de domingo a viernes de 10:00 a 21:00 y los sábados de 10:00 a 23:00. El resto del año abre todos los días de 8:30 a 19:00. El último acceso es una hora antes del cierre.
 
 ## Cómo visitarlo como un local
 

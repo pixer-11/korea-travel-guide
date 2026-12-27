@@ -26,31 +26,20 @@ gallery:
 place:
   id: ChIJ8cF-6MtFiEgRwMvh3DDvPDY
   name: Glasgow Botanic Gardens
-  address: '730 Great Western Rd, Glasgow G12 0UE, UK'
+  address: 730 Great Western Rd, Glasgow G12 0UE, UK
   rating: 4.7
   userRatingsTotal: 15381
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3908261569794001856&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3908261569794001856&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 55.8797045
   lng: -4.2911776999999995
   phone: +44 141 276 1614
-  openingHours:
-    - 'Monday: 7:00 AM – 6:00 PM'
-    - 'Tuesday: 7:00 AM – 6:00 PM'
-    - 'Wednesday: 7:00 AM – 6:00 PM'
-    - 'Thursday: 7:00 AM – 6:00 PM'
-    - 'Friday: 7:00 AM – 6:00 PM'
-    - 'Saturday: 7:00 AM – 6:00 PM'
-    - 'Sunday: 7:00 AM – 6:00 PM'
   busyness:
     updated: 2026-10-13T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
       - 9
-      - 16
-      - 17
     weekdayBusy:
       - 12
       - 13
@@ -60,8 +49,6 @@ place:
       - 7
       - 8
       - 9
-      - 16
-      - 17
     weekendBusy:
       - 11
       - 12
@@ -69,30 +56,25 @@ place:
       - 14
       - 15
     venueId: ven_5944507644443368764d775267456946744d362d4663384a496843
+  hoursOmitted: The grounds close at dusk and glasshouse hours change with the season.
 tags:
   - glasgow
   - park
-quickAnswer: >-
-  Glasgow Botanic Gardens sits on Great Western Road in Glasgow's West End, a
-  short walk from Hillhead subway station, and the grounds are free to walk
-  around. Come between 7am and 10am or 4pm and 6pm for the quietest paths, and
-  avoid weekends between 11am and 4pm, when the lawns and the Kibble Palace are
-  at their busiest. Give it one to two hours, or half a day if you add the River
-  Kelvin walkway.
+quickAnswer: Glasgow Botanic Gardens sits on Great Western Road in Glasgow's West End, a short walk from Hillhead subway station, and the grounds are free to walk around. Come between 7am and 10am or, in summer, between 4pm and 6pm for the quietest paths, and avoid weekends between 11am and 4pm, when the lawns and the Kibble Palace are at their busiest. Give it one to two hours, or half a day if you add the River Kelvin walkway.
 faq:
   - q: When is the quietest time to visit Glasgow Botanic Gardens?
-    a: It's quietest between 7am and 10am and between 4pm and 6pm, on weekdays and at weekends. Avoid weekends between 11am and 4pm, the busiest time. The glasshouses usually open later than the gates, so if you want to see them, a late weekday afternoon is your best bet.
+    a: It's quietest between 7am and 10am and, in summer, between 4pm and 6pm, on weekdays and at weekends. Avoid weekends between 11am and 4pm, the busiest time. The glasshouses open at 10am, so a late weekday afternoon is your best bet in summer. In winter, arrive before 4pm.
   - q: How do I get to Glasgow Botanic Gardens by public transport?
     a: Take the Glasgow Subway to Hillhead, walk north up Byres Road to Great Western Road and cross to the gates at the corner of Queen Margaret Drive. The walk takes under ten minutes. Kelvinbridge station is also close if you walk along the River Kelvin path.
   - q: How long should I spend at Glasgow Botanic Gardens?
     a: One to two hours covers the Kibble Palace, the Main Range glasshouses and the upper lawns. Allow half a day if you want to walk the river paths or carry on along the Kelvin Walkway to Kelvingrove Park.
   - q: What are the opening hours?
-    a: The gates open from 7am to 6pm every day of the week. Hours change through the year, and the glasshouses keep shorter hours than the grounds. Check Glasgow City Council's Botanic Gardens page for current times before you go.
+    a: The grounds open from 7am to dusk every day of the week. The glasshouses open from 10am to 6pm in summer and close around 4pm in winter. Plan to arrive before 4pm in winter.
   - q: What is there to see nearby?
     a: Byres Road and Ashton Lane are a few minutes' walk south, with plenty of cafés and bars. Kelvingrove Art Gallery and Museum and the University of Glasgow are both within walking distance, either through the West End streets or along the River Kelvin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2026-12-27'
 ---
 
 ## Through the gates on Great Western Road
@@ -118,11 +100,11 @@ The air inside is noticeably damper and warmer than outside. That's welcome on a
 
 ## The Main Range and the working plot
 
-The Main Range is the long, lower glasshouse behind the Kibble Palace. It's divided into a run of separate houses, each kept at its own climate. You walk through them in order, and each door brings a change in heat and smell. The collections include orchids, begonias, tropical economic plants and desert succulents.
+The Main Range is the long, lower glasshouse behind the Kibble Palace. It's divided into a run of separate houses, each with its own climate. You walk through them in order, and each door brings a change in heat and smell. The collections include orchids, begonias, tropical economic plants and desert succulents.
 
 Outside, the gardens keep a working vegetable plot alongside the ornamental beds. It's a refreshing change from the show planting, with real crops grown in rows and changing through the seasons. It shows you what grows in the west of Scotland, not just what a glasshouse can manage.
 
-The glasshouses usually open later and close earlier than the gates. Check Glasgow City Council's Botanic Gardens page for this month's times before you plan around them.
+The glasshouses open from 10am to 6pm in summer and close around 4pm in winter. In winter, arrive before 4pm to see the Kibble Palace and Main Range.
 
 ## The station under the trees
 
@@ -140,11 +122,11 @@ If you have a full afternoon, walking along the river turns a garden visit into 
 
 ## When the gates are quietest
 
-Our crowd data is clear about this. The gardens are calmest between 7am and 10am and between 4pm and 6pm, on weekdays and weekends alike. The gates open at 7am and close at 6pm every day of the week. Park hours change through the year, so check the council's site for this month's times.
+Our crowd data is clear about this. The gardens are calmest between 7am and 10am and, in summer, between 4pm and 6pm, on weekdays and weekends alike. The gates open at 7am and close at dusk every day of the week. In winter, dusk can come well before 6pm.
 
 Try to avoid weekends between 11am and 4pm. That's when the lawns fill up with picnics and the Kibble Palace walkway gets crowded with buggies.
 
-The early window does have a catch: the glasshouses may not be open yet. If you want the glasshouses quiet, aim for late afternoon on a weekday, before they close. If you just want the grounds, early morning is unbeatable.
+The early window does have a catch because the glasshouses don't open until 10am. If you want the glasshouses quiet, aim for late afternoon on a summer weekday or arrive before 4pm in winter. If you just want the grounds, early morning is unbeatable.
 
 ## Getting there from the West End
 

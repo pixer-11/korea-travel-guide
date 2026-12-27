@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bandung-museum-geologi
-srcHash: '77041fef5c58'
+srcHash: '09457bfb8c27'
 title: 'Museo Geológico de Bandung: guía de viaje (4.7★)'
 description: 'El Museo Geológico de Bandung (Museum Geologi) está en Jl. Diponegoro, en Cihaur Geulis, a poca distancia en becak o Grab del centro de la ciudad, cerca de Gedung Sate. 4.7★ (19.047 reseñas): esto es lo que dicen los visitantes, los horarios y algunos consejos.'
-quickAnswer: El Museo Geológico de Bandung (Museum Geologi) está en Jl. Diponegoro, en Cihaur Geulis, a poca distancia en becak o Grab del centro de la ciudad, cerca de Gedung Sate. Abre de 9:00 a 15:00 de lunes a jueves, de 9:00 a 14:00 los fines de semana y permanece cerrado los viernes. Los fines de semana suele haber mucha afluencia durante todo el horario de 9:00 a 14:00, así que lo mejor es ir un día laborable por la mañana. Conviene reservar entre 60 y 90 minutos solo para las salas de fósiles y minerales.
+quickAnswer: El Museo Geológico de Bandung (Museum Geologi) está en Jl. Diponegoro, en Cihaur Geulis, a poca distancia en becak o Grab del centro de la ciudad, cerca de Gedung Sate. Abre de 9:00 a 15:00 de lunes a jueves y de 9:00 a 14:00 los fines de semana, salvo los festivos nacionales y los días de descanso colectivo decretados por el Gobierno. Los viernes permanece cerrado. Los fines de semana suele haber mucha afluencia durante todo el horario de 9:00 a 14:00, así que lo mejor es ir un día laborable por la mañana. Conviene reservar entre 60 y 90 minutos para recorrer todo el museo.
 faq:
   - q: ¿Cuál es el horario del Museo Geológico?
-    a: Abre de 9:00 a 15:00 de lunes a jueves y de 9:00 a 14:00 los sábados y domingos. Permanece cerrado todo el día los viernes.
+    a: Abre de 9:00 a 15:00 de lunes a jueves y de 9:00 a 14:00 los sábados y domingos. Permanece cerrado los viernes, los festivos nacionales de Indonesia y los días de descanso colectivo decretados por el Gobierno.
   - q: ¿Cuál es el mejor momento para visitarlo sin aglomeraciones?
     a: Las mañanas entre semana, especialmente los martes o miércoles justo después de la apertura a las 9:00, permiten evitar las multitudes del fin de semana, cuando la afluencia se mantiene alta de forma continua entre las 9:00 y las 14:00.
   - q: ¿Cómo se llega al Museo Geológico de Bandung?
@@ -20,7 +20,7 @@ faq:
 
 ## Lo que guarda un salón colonial holandés de 1928
 
-El Museum Geologi abrió sus puertas en 1928 como instituto de investigación bajo el dominio colonial holandés. El propio edificio, un largo salón de estilo Art Decó con techos altos y ventanas persianadas, sigue cumpliendo hoy la función que en otras partes de Bandung cumple el aire acondicionado: mantiene el interior fresco de forma natural. En la planta baja, el ala oeste está dedicada a la geología, con especímenes de rocas y minerales, modelos volcánicos y exhibiciones sobre la posición tectónica de Indonesia dentro del Cinturón de Fuego del Pacífico.
+El Museum Geologi abrió sus puertas el 16 de mayo de 1929, bajo el dominio colonial holandés. El propio edificio, un largo salón de estilo Art Decó con techos altos y ventanas persianadas, sigue cumpliendo hoy la función que en otras partes de Bandung cumple el aire acondicionado: mantiene el interior fresco de forma natural. En la planta baja, el ala oeste está dedicada a la geología, con especímenes de rocas y minerales, modelos volcánicos y exhibiciones sobre la posición tectónica de Indonesia dentro del Cinturón de Fuego del Pacífico.
 
 El ala este alberga la colección de paleontología: primero los fósiles de invertebrados y luego la sala de vertebrados, donde se encuentran un molde del esqueleto de un Tyrannosaurus y restos fosilizados del Hombre de Java (Homo erectus), hallados en Sangiran y Trinil. La planta superior está dedicada a la historia de la minería y a los usos económicos de los minerales en todo el territorio indonesio. Los rótulos están en bahasa indonesio e inglés.
 
@@ -34,7 +34,7 @@ La dirección es Jl. Diponegoro No. 57, en el barrio de Cihaur Geulis, dentro de
 
 ## Los horarios que suelen confundir a los visitantes
 
-El Museum Geologi tiene una semana de apertura más corta que la mayoría de las atracciones de Bandung. Abre de 9:00 a 15:00 de lunes a jueves, luego de 9:00 a 14:00 los sábados y domingos, y permanece completamente cerrado los viernes.
+El Museum Geologi tiene una semana de apertura más corta que la mayoría de las atracciones de Bandung. Abre de 9:00 a 15:00 de lunes a jueves y de 9:00 a 14:00 los sábados y domingos. Permanece cerrado los viernes, los festivos nacionales de Indonesia y los días de descanso colectivo decretados por el Gobierno.
 
 Los fines de semana son el período de mayor afluencia durante todo el horario de 9:00 a 14:00, ya que los grupos escolares y las familias llenan las salas desde temprano y se quedan hasta el cierre. Si prefieres disfrutar con más calma del molde del dinosaurio y de los fósiles del Hombre de Java, es mejor ir un martes o miércoles por la mañana.
 
@@ -42,7 +42,7 @@ Los fines de semana son el período de mayor afluencia durante todo el horario d
 
 Se trata de uno de los museos más visitados de Bandung, así que conviene planificar la visita teniendo en cuenta las multitudes en lugar de esperar evitarlas por completo. Las mañanas entre semana, justo después de la apertura a las 9:00, son más tranquilas que cualquier hora del fin de semana, ya que los sábados y domingos se mantienen concurridos hasta el cierre, a las 14:00.
 
-Tradicionalmente, la entrada se ha cobrado a un precio fijo y modesto en la recepción, preferiblemente en efectivo; conviene confirmar la tarifa vigente al llegar, ya que puede variar. En ocasiones se ofrecen explicaciones guiadas para grupos escolares, pero los visitantes individuales suelen recorrer el museo por su cuenta con ayuda de los rótulos impresos.
+Si llegas sin reserva, debes escanear el código QR de reservas y registrarte antes de comprar las entradas. Los grupos de más de 20 personas deben reservar con antelación. En ocasiones se ofrecen explicaciones guiadas para grupos escolares, pero los visitantes individuales suelen recorrer el museo por su cuenta con ayuda de los rótulos impresos.
 
 - Vestir por capas: las salas son frescas, pero los patios exteriores no lo son
 - Por lo general, se permite fotografiar sin flash cerca de los moldes de fósiles

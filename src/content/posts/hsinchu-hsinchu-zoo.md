@@ -46,17 +46,12 @@ place:
 tags:
   - hsinchu
   - top attraction
-quickAnswer: >-
-  Hsinchu Zoo, inside Hsinchu Park in the East District, is Taiwan's oldest zoo
-  — small enough to see in 90 minutes to 2 hours. It's open 9am–5pm Tuesday to
-  Sunday (closed Monday), and weekends between 10am and 5pm draw the biggest
-  crowds, so an early Tuesday or Wednesday morning visit is calmest. Combine it
-  with the adjacent Hsinchu Park and Glass Gallery for a half-day out.
+quickAnswer: Hsinchu Zoo, inside Hsinchu Park in the East District, is Taiwan's oldest zoo — small enough to see in 90 minutes to 2 hours. It's normally open from 9am to 5pm Tuesday to Sunday, and weekends between 10am and 5pm draw the biggest crowds, so an early Tuesday or Wednesday morning visit is calmest. Combine it with the adjacent Hsinchu Park and Glass Gallery for a half-day out.
 faq:
   - q: How long should I spend at Hsinchu Zoo?
     a: Plan on 90 minutes to 2 hours. It's a small, compact zoo, easily paired with a walk through the surrounding Hsinchu Park.
   - q: What days is Hsinchu Zoo closed?
-    a: It's closed every Monday. It's open 9am–5pm Tuesday through Sunday.
+    a: It's closed on Lunar New Year's Eve and on Mondays unless they fall within a run of consecutive public holidays. Regular hours are from 9am to 5pm Tuesday to Sunday.
   - q: When is the quietest time to visit?
     a: Weekday mornings, especially Tuesday or Wednesday right after the 9am opening, are calmest. Weekends get busy from 10am to 5pm, so arrive right at open if visiting then.
   - q: How do I get to Hsinchu Zoo without a car?
@@ -65,7 +60,7 @@ faq:
     a: Yes, Hsinchu Park surrounds the zoo, with ponds, a Japanese-era clock tower, and shaded lawns worth combining into a half-day visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -85,7 +80,7 @@ Driving in, there's public parking near the park you can use, though weekend spa
 
 ## What to see
 
-Don't expect a marathon. The zoo's small footprint is its main selling point, nothing here demands a full day.
+Don't expect a marathon. The zoo's small footprint is its main selling point. Nothing here demands a full day.
 
 Highlights to look for:
 
@@ -99,7 +94,7 @@ Budget 90 minutes to two hours to see it properly without rushing. Because every
 
 ## When to go
 
-The zoo runs 9am–5pm Tuesday through Sunday, and it's closed every Monday. Plan around that, since a Monday detour here will find locked gates.
+The zoo normally opens from 9am to 5pm Tuesday to Sunday. It opens on Mondays that fall within a run of consecutive public holidays and closes on Lunar New Year's Eve.
 
 Weekends are the crunch point. Data shows the crowd peaks specifically between 10am and 5pm on Saturdays and Sundays, which covers nearly the entire open window, so if you're visiting on a weekend, arriving right at 9am buys you a genuinely quieter first hour before the gates fill in.
 
@@ -112,8 +107,8 @@ Taiwan's spring and autumn bring milder temperatures for a park stroll; summer v
 This is a well-visited, well-loved city attraction, not a hidden find, so timing your visit is the real trick.
 
 - **Arrive at opening (9am)** on weekends to beat the 10am–5pm rush; weekdays are calmer all around.
-- **Pay by card or mobile payment** where possible, most Taiwanese attractions now accept EasyCard or common mobile wallets alongside cash, though carrying some small cash bills is still sensible for snacks or park vendors.
+- **Pay by card or mobile payment** where possible. Most Taiwanese attractions now accept EasyCard or common mobile wallets alongside cash, though carrying some small notes is still sensible for snacks or park vendors.
 - **No advance booking needed**. This isn't a reservation-only attraction, so just show up within opening hours.
 - **Combine it with Hsinchu Park** rather than treating the zoo as a standalone trip; locals typically stroll the park's ponds and clock tower before or after.
-- **Skip Monday entirely**. The zoo is closed, and this trips up more visitors than any other mistake.
-- Keep voices low near the sun bear and macaque enclosures, these animals react to noise, and quieter viewing gets you better, longer looks at natural behavior.
+- **Plan around Monday closures.** The zoo only opens on Mondays that fall within a run of consecutive public holidays, and this trips up more visitors than any other mistake.
+- Keep voices low near the sun bear and macaque enclosures. These animals react to noise, and quieter viewing gets you better, longer looks at natural behavior.

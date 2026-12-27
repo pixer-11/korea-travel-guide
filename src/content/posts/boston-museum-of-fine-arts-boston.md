@@ -55,42 +55,27 @@ place:
 tags:
   - boston
   - museum
-quickAnswer: >-
-  The Museum of Fine Arts, Boston sits at 465 Huntington Ave in the Fenway area,
-  next to the Longwood Medical district and a short walk from Symphony Hall.
-  It's open daily except Tuesday, with late nights until 10pm Thursday and
-  Friday, the best window to dodge weekend crowds. Weekend visits after 11am get
-  busy fast, so aim for opening or a weekday evening.
+quickAnswer: The Museum of Fine Arts, Boston sits at 465 Huntington Ave in the Fenway area, next to the Longwood Medical district and a short walk from Symphony Hall. It's normally open daily except Tuesday, with late nights until 10pm Thursday and Friday, the best window to dodge weekend crowds. Weekend visits after 11am get busy fast, so aim for opening or a weekday evening.
 faq:
   - q: What are the MFA Boston's hours?
-    a: >-
-      Open 10am–5pm Monday, Wednesday, Saturday, and Sunday; 10am–10pm Thursday
-      and Friday; closed Tuesdays.
+    a: Open from 10am to 5pm Monday, Wednesday, Saturday and Sunday, and from 10am to 10pm Thursday and Friday. Last entry is 30 minutes before closing. The museum closes on Tuesdays, New Year's Day, Patriots' Day, the Fourth of July, Thanksgiving and Christmas Day.
   - q: How do I get to the Museum of Fine Arts by train?
-    a: >-
-      Take the Green Line E branch to the Museum of Fine Arts stop, right at the
-      entrance on Huntington Ave.
+    a: Take the Green Line E branch to the Museum of Fine Arts stop, right at the entrance on Huntington Ave.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends from 11am to 5pm are the busiest window, so go right at 10am
-      opening or during Thursday/Friday evening hours instead.
+    a: Weekends from 11am to 5pm are the busiest window, so go right at 10am opening or during Thursday/Friday evening hours instead.
   - q: How long should I plan for a visit?
-    a: >-
-      Two to three hours covers a few wings; a full visit of the entire
-      collection takes a half day.
+    a: Two to three hours covers a few wings; a full visit of the entire collection takes a half day.
   - q: What's nearby if I want to extend the trip?
-    a: >-
-      The Isabella Stewart Gardner Museum is directly across the street, and
-      Symphony Hall is about a ten-minute walk north.
+    a: The Isabella Stewart Gardner Museum is directly across the street, and Symphony Hall is about a ten-minute walk north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-27'
 ---
 ## Getting there and getting in
 
 The MFA sits at 465 Huntington Ave, on the edge of the Fenway neighborhood, close to Boston's Longwood Medical Area. The Museum of Fine Arts stop on the E branch of the Green Line drops you at the front steps. Parking is limited and pricier than a taxi or rideshare on a weekend; the museum runs its own garage off Museum Road if you'd rather drive.
 
-Closed Tuesdays. Monday, Wednesday, Saturday, and Sunday run 10am to 5pm; Thursday and Friday stretch to 10pm. Those two late evenings are the easiest time to see the galleries without a crowd pressing in behind you.
+Closed Tuesdays, New Year's Day, Patriots' Day, the Fourth of July, Thanksgiving and Christmas Day. Monday, Wednesday, Saturday, and Sunday run 10am to 5pm; Thursday and Friday stretch to 10pm. Last entry is 30 minutes before closing. Those two late evenings are the easiest time to see the galleries without a crowd pressing in behind you.
 
 ## What's inside and how long to spend
 
@@ -109,7 +94,7 @@ The MFA is a very popular stop on any Boston itinerary, not a quiet local secret
 
 Arrive right at 10am on a Saturday or Sunday to get thirty minutes ahead of the bulk of visitors. Better still, use one of the Thursday or Friday nights until 10pm, when school groups and tour buses have gone home.
 
-Tickets are timed-entry online in busier seasons; buying ahead saves a line at the door. Members and Massachusetts residents get separate rate structures, so check the museum's own site for current pricing before you go, since admission costs shift year to year.
+A general admission ticket covers the whole day. Some special exhibitions need a timed ticket, and buying ahead saves a line at the door. Members and Massachusetts residents get separate rate structures, so check the museum's own site for current pricing before you go, since admission costs shift year to year.
 
 ## Eating, resting, and nearby stops
 

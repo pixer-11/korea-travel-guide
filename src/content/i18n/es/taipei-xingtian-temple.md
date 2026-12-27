@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-xingtian-temple
-srcHash: 'b85e4de7a5de'
+srcHash: '5884dce23901'
 title: 'Templo Xingtian: guía de viaje de Taipéi (4,7★)'
 description: 'El templo Xingtian se encuentra en el número 109 de la sección 2 de Minquan E Rd, en el distrito de Zhongshan, abre a diario de 4:00 a 21:00 y la entrada es gratuita. 4,7★ (19.855 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El templo Xingtian se encuentra en el número 109 de la sección 2 de Minquan E Rd, en el distrito de Zhongshan, abre a diario de 4:00 a 21:00 y la entrada es gratuita. Está dedicado a Guan Gong, la deidad de los negocios y la lealtad, por lo que es habitual ver un flujo constante de oficinistas que buscan bendiciones para su carrera y sus finanzas. Conviene ir a primera hora de la mañana o a media tarde en un día laborable para evitar las mayores aglomeraciones.
@@ -28,7 +28,7 @@ El templo rinde homenaje a Guan Gong, un general del siglo III deificado como pa
 
 La arquitectura es deliberadamente austera para tratarse de un templo: hormigón visto, colores mínimos, sin nada del pan de oro ornamentado que se encuentra en recintos más antiguos como el templo Longshan. Es algo intencional: el templo Xingtian se construyó en 1967 y se diseñó para mantener el foco en el culto, no en el espectáculo.
 
-Aun así, merece la pena detenerse ante las grandes puertas rojas y las columnas talladas con dragones de la entrada. En el interior, el salón central se organiza en torno al altar de Guan Gong, flanqueado por asistentes y enmarcado por incensarios que, al no arder ya incienso, ahora solo contienen flores.
+Aun así, merece la pena detenerse ante las grandes puertas rojas y las columnas talladas con dragones de la entrada. En el interior, el salón central se organiza en torno al altar de Guan Gong, flanqueado por asistentes. Sobre la mesa del altar hay flores y té.
 
 - Observa cómo la gente agita los palillos de bambú de la fortuna (chiuchi) y lee los papeles impresos en los mostradores laterales
 - Fíjate en los voluntarios de edad avanzada que realizan el "shou jing", un ritual de purificación que supuestamente aleja la mala suerte

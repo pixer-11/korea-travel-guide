@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-paradox-museum-mumbai
-srcHash: '49a3a210b5ba'
+srcHash: 'a019a19a8f5d'
 title: 'Museo Paradox: Guía de viaje de Bombay (4.7★)'
 description: 'El Museo Paradox de Bombay se encuentra en el distrito de Fort, escondido detrás del Bombay Gymkhana en Azad Maidan, y es una parada muy visitada por quienes buscan fotos de ilusiones ópticas en su recorrido por la ciudad. 4.7★ (21.438 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Paradox de Bombay se encuentra en el distrito de Fort, escondido detrás del Bombay Gymkhana en Azad Maidan, y es una parada muy visitada por quienes buscan fotos de ilusiones ópticas en su recorrido por la ciudad. Abre todos los días desde las 11:00, y el momento más tranquilo es por las tardes entre semana o los fines de semana justo a la apertura; conviene evitar la avalancha de entre las 14:00 y las 19:00 los fines de semana. Calcule entre 60 y 90 minutos para recorrer bien todas las salas.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Dónde está exactamente el Museo Paradox de Bombay?
     a: Se encuentra en Shreeniwas House, en H Somani Marg, Fort, detrás del Bombay Gymkhana y cerca del John Cathedral School, en Azad Maidan; a poca distancia en coche tanto de la estación de Churchgate como de la de CST.
   - q: ¿Cuál es el horario de apertura?
-    a: De 11:00 a 20:00 de lunes a viernes, y de 11:00 a 20:30 los sábados y domingos.
+    a: De 11:00 a 20:00 de lunes a viernes, y de 11:00 a 20:30 los sábados y domingos. Llegue a la hora indicada en su entrada, ya que no se permite el acceso si llega tarde.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, las tardes son tranquilas durante todo el día. Los fines de semana, conviene ir justo a la apertura, entre las 11:00 y el mediodía, y evitar la franja de 14:00 a 19:00, que es cuando más se llena.
+    a: Entre semana, el museo está tranquilo durante todo el día. Los fines de semana, conviene ir justo a la apertura, entre las 11:00 y el mediodía, y evitar la franja de 14:00 a 19:00, que es cuando más se llena.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes dedica entre 60 y 90 minutos a recorrer las salas de ilusiones, más si se detienen a conseguir la foto perfecta en cada una.
   - q: ¿Conviene reservar entradas con antelación?
@@ -30,9 +30,9 @@ Es una de las atracciones mejor valoradas de South Mumbai de forma constante, y 
 
 El museo ocupa un espacio dentro de Shreeniwas House, en H Somani Marg, en la zona de Fort, justo detrás del Bombay Gymkhana y cerca de Azad Maidan.
 
-Las estaciones ferroviarias de Churchgate y CST (Chhatrapati Shivaji Maharaj Terminus) quedan a un corto trayecto en taxi o autorickshaw, lo que hace de este museo un complemento fácil si ya se está recorriendo las calles de época colonial de Fort.
+Las estaciones ferroviarias de Churchgate y CST (Chhatrapati Shivaji Maharaj Terminus) quedan a un corto trayecto en taxi. En esta zona de Bombay no se permite la circulación de autorickshaws. Por su cercanía a ambas estaciones, es fácil incluir el museo en el recorrido si ya está explorando las calles de época colonial de Fort.
 
-El estacionamiento en la calle cerca de Azad Maidan es escaso e impredecible, sobre todo los fines de semana, por lo que la mayoría de los visitantes llega en taxi, en autorickshaw o caminando desde alguna estación cercana.
+El estacionamiento en la calle cerca de Azad Maidan es escaso e impredecible, sobre todo los fines de semana, por lo que la mayoría de los visitantes llega en taxi o caminando desde alguna estación cercana.
 
 ## Qué ver y hacer
 
@@ -47,7 +47,7 @@ Por lo general hay personal en cada sala para ayudar a encontrar el ángulo exac
 
 ## Cuándo ir
 
-El museo funciona de 11:00 a 20:00 la mayoría de los días entre semana, y permanece abierto hasta las 20:30 los sábados y domingos.
+El museo funciona de 11:00 a 20:00 la mayoría de los días entre semana, y permanece abierto hasta las 20:30 los sábados y domingos. Llegue a la hora indicada en su entrada, ya que no se permite el acceso si llega tarde.
 
 Los patrones de afluencia son bastante predecibles aquí. Entre semana, las horas suelen ser más tranquilas en general, mientras que los fines de semana solo hay una verdadera calma durante la primera hora tras la apertura, de 11:00 a mediodía.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: berlin-neues-museum
-srcHash: 'df612a380a8c'
+srcHash: '9cf222d6e497'
 title: 'Neues Museum: guía de viaje de Berlín (4.5★)'
 description: En la Isla de los Museos, dentro del distrito berlinés de Mitte, se encuentra el Neues Museum (Bodestraße 1-3). Tiene una valoración de 4.5★ sobre 15,950 reseñas. Aquí encontrará lo que cuentan los visitantes, además de horarios y consejos.
-quickAnswer: El Neues Museum se alza en la Isla de los Museos (Museumsinsel), en el distrito berlinés de Mitte, en Bodestraße 1-3. Este edificio del siglo XIX quedó dañado en la guerra y fue restaurado por David Chipperfield. Hoy guarda el busto de Nefertiti, además de arte egipcio y hallazgos prehistóricos. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Los fines de semana registran la mayor afluencia entre las 11:00 y las 18:00, de modo que conviene reservar la franja de las 10:00 o acudir entre semana.
+quickAnswer: El Neues Museum se alza en la Isla de los Museos (Museumsinsel), en el distrito berlinés de Mitte, en Bodestraße 1-3. Este edificio del siglo XIX quedó dañado en la guerra y fue restaurado por David Chipperfield. Hoy guarda el busto de Nefertiti, además de arte egipcio y hallazgos prehistóricos. Abre de martes a domingo, de 10:00 a 18:00, y suele cerrar los lunes. Los fines de semana registran la mayor afluencia entre las 11:00 y las 18:00, de modo que conviene reservar la franja de las 10:00 o acudir entre semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Neues Museum?
     a: Los fines de semana, la mayor afluencia se concentra entre las 11:00 y las 18:00, así que conviene evitar esas horas siempre que sea posible. Si va en sábado o domingo, reserve la franja de apertura de las 10:00 y empiece por Nefertiti. Una visita entre semana, de martes a viernes, resulta más relajada.
   - q: ¿Abre el Neues Museum los lunes?
-    a: No. Cierra los lunes y abre de martes a domingo, de 10:00 a 18:00.
+    a: Por lo general, no. Abre de martes a domingo, de 10:00 a 18:00, y también algunos lunes festivos.
   - q: ¿Cómo se llega al Neues Museum?
     a: Tome la U5 hasta Museumsinsel y camine hacia el norte cruzando el Lustgarten. También puede ir en S-Bahn (S3, S5, S7, S9) hasta Hackescher Markt y caminar unos diez minutos por el Friedrichsbrücke. Normalmente se entra por la James-Simon-Galerie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -65,7 +65,7 @@ El verdadero problema son los fines de semana. Los sábados y domingos, entre la
 Algunas costumbres ayudan:
 
 - Deje las bolsas grandes y los abrigos en el guardarropa o en las consignas de la James-Simon-Galerie, ya que en las salas no se admiten bolsos de gran tamaño.
-- El horario es de 10:00 a 18:00, de martes a domingo. Todos los museos de la isla cierran los lunes, así que no planifique la visita para ese día.
+- El horario es de 10:00 a 18:00, de martes a domingo. Los museos de la isla suelen cerrar los lunes, aunque el Neues Museum abre algunos lunes festivos.
 - Si piensa recorrer varios museos de la isla, consulte en la web oficial la entrada de un día para la Isla de los Museos.
 - En la sala de la cúpula, hable en voz baja; de lo contrario, los vigilantes se lo recordarán.
 

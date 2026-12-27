@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-zoo
-srcHash: 'd3fc50051dbd'
+srcHash: '910f7d1fbded'
 title: 'Zoológico de Hsinchu: Guía de viaje (4.1★)'
 description: 'Dentro del Parque Hsinchu, en el Distrito Este, el Zoológico de Hsinchu es el más antiguo de Taiwán y se recorre en solo 90 minutos a 2 horas. 4.1★ (20.073 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Dentro del Parque Hsinchu, en el Distrito Este, el Zoológico de Hsinchu es el más antiguo de Taiwán y se recorre en solo 90 minutos a 2 horas. Abre de 9:00 a 17:00 de martes a domingo (cerrado los lunes); los fines de semana, entre las 10:00 y las 17:00, es cuando más gente hay, así que lo más tranquilo es visitarlo temprano un martes o miércoles por la mañana. Combínalo con el vecino Parque Hsinchu y la Galería de Cristal para completar una media jornada de paseo.
+quickAnswer: Dentro del Parque Hsinchu, en el Distrito Este, el Zoológico de Hsinchu es el más antiguo de Taiwán y se recorre en solo 90 minutos a 2 horas. Normalmente abre de 9:00 a 17:00 de martes a domingo y los fines de semana, entre las 10:00 y las 17:00, es cuando más gente hay, así que lo más tranquilo es visitarlo temprano un martes o miércoles por la mañana. Combínalo con el vecino Parque Hsinchu y la Galería de Cristal para completar una media jornada de paseo.
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle al Zoológico de Hsinchu?
     a: Calcula entre 90 minutos y 2 horas. Es un zoológico pequeño y compacto, fácil de combinar con un paseo por el Parque Hsinchu que lo rodea.
   - q: ¿Qué días cierra el Zoológico de Hsinchu?
-    a: Cierra todos los lunes. Abre de 9:00 a 17:00 de martes a domingo.
+    a: Cierra la víspera del Año Nuevo lunar y los lunes, salvo cuando estos forman parte de una serie de días festivos consecutivos. El horario habitual es de 9:00 a 17:00 de martes a domingo.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas entre semana, sobre todo los martes o miércoles justo después de la apertura a las 9:00, son las más tranquilas. Los fines de semana hay mucha gente de 10:00 a 17:00, así que si visitas ese día, llega justo a la apertura.
   - q: ¿Cómo se llega al Zoológico de Hsinchu sin coche?
@@ -50,7 +50,7 @@ Calcula entre 90 minutos y dos horas para verlo con calma, sin prisas. Como todo
 
 ## Cuándo ir
 
-El zoológico abre de 9:00 a 17:00 de martes a domingo, y cierra todos los lunes, así que conviene tenerlo en cuenta: si apareces un lunes, te encontrarás las puertas cerradas.
+El zoológico abre normalmente de 9:00 a 17:00 de martes a domingo. Abre los lunes que forman parte de una serie de días festivos consecutivos y cierra la víspera del Año Nuevo lunar.
 
 Los fines de semana son el momento más concurrido. Los datos muestran que la afluencia se concentra justo entre las 10:00 y las 17:00 los sábados y domingos, lo que abarca casi todo el horario de apertura. Por eso, si visitas el zoológico en fin de semana, llegar a las 9:00 en punto te regala una primera hora bastante más tranquila antes de que se llene.
 
@@ -66,5 +66,5 @@ Esta es una atracción muy visitada y querida por la ciudad, no un hallazgo esco
 - **Paga con tarjeta o móvil siempre que puedas**: la mayoría de atracciones taiwanesas ya aceptan EasyCard o billeteras móviles habituales además de efectivo, aunque sigue siendo buena idea llevar algo de dinero en efectivo pequeño para tentempiés o vendedores del parque.
 - **No hace falta reservar con antelación**: no es una atracción solo por reserva, así que basta con presentarse dentro del horario de apertura.
 - **Combínalo con el Parque Hsinchu** en lugar de tratar el zoológico como una salida aparte; los locales suelen pasear por los estanques y la torre del reloj del parque antes o después de la visita.
-- **Evita por completo los lunes**: el zoológico está cerrado, y este es el error que más visitantes cometen.
+- **Ten en cuenta el cierre de los lunes al planificar tu visita.** El zoológico solo abre los lunes que forman parte de una serie de días festivos consecutivos, y pasar por alto este detalle es el error más común entre los visitantes.
 - Mantén la voz baja cerca de los recintos de los osos malayos y los macacos. Estos animales reaccionan al ruido, y observarlos en silencio permite verlos mejor y durante más tiempo con su comportamiento natural.

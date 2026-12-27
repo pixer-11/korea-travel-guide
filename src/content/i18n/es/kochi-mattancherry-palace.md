@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kochi-mattancherry-palace
-srcHash: '0748e1a6a132'
+srcHash: '964ced8e7bb2'
 title: 'Palacio de Mattancherry: Guía de viaje de Kochi (4,2★)'
 description: 'El Palacio de Mattancherry (también llamado Palacio Holandés) abre de 10:00 a 17:00 todos los días excepto los viernes, y es lo bastante pequeño como para verlo bien en 45–60 minutos. 4,2★ (20.564 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio de Mattancherry (también llamado Palacio Holandés) abre de 10:00 a 17:00 todos los días excepto los viernes, y es lo bastante pequeño como para verlo bien en 45–60 minutos. Si puedes, llega justo a la apertura, a las 10:00 (los fines de semana se llena rápido de 11:00 a 17:00) y combínalo con un paseo por Jew Town y Jew Street, justo al lado.
@@ -9,16 +9,16 @@ faq:
   - q: ¿Cuál es el horario del Palacio de Mattancherry?
     a: De 10:00 a 17:00 todos los días excepto los viernes, cuando permanece cerrado. Esto aplica toda la semana, incluidos los fines de semana.
   - q: ¿Cuánto tiempo debería dedicarle al Palacio de Mattancherry?
-    a: 'De 45 minutos a una hora es suficiente para la mayoría de los visitantes: es un edificio compacto de una sola planta, aunque los murales merecen una mirada más pausada.'
+    a: 'De 45 minutos a una hora es suficiente para la mayoría de los visitantes: es un edificio compacto de dos plantas, aunque los murales merecen una mirada más pausada.'
   - q: ¿Cuál es el momento con menos aglomeraciones para visitarlo?
-    a: Llega justo a la apertura, a las 10:00, en un día entre semana. Los fines de semana se llena especialmente de 11:00 a 17:00, así que evita ese horario si puedes.
+    a: Ve de lunes a jueves y llega justo a la apertura, a las 10:00. Los fines de semana se llena especialmente de 11:00 a 17:00, así que evita ese horario si puedes.
   - q: ¿Cómo se llega al Palacio de Mattancherry?
     a: Toma el ferry desde Ernakulam hasta el muelle de Mattancherry, y luego camina o toma un auto-rickshaw unos 10 minutos. Desde Fort Kochi es una caminata de 20–25 minutos o un breve trayecto en tuk-tuk.
   - q: ¿Qué más vale la pena visitar cerca?
     a: La Sinagoga Paradesi y las tiendas de antigüedades y especias de Jew Street están a cinco minutos a pie, lo que facilita combinarlo en un recorrido de medio día por Mattancherry.
 ---
 
-Al bajar de Bazaar Road entras en un patio bajo de muros de laterita, y el ruido de los tuk-tuks de Mattancherry desaparece casi de inmediato. Este no es un palacio de cúpulas imponentes ni puertas doradas. Es una estructura achaparrada, de un solo piso y estilo Kerala, con techo inclinado de tejas, construida originalmente por los portugueses y renovada más tarde por los holandeses, razón por la cual la mayoría aquí sigue llamándolo el Palacio Holandés.
+Al bajar de Bazaar Road entras en un patio bajo de muros de laterita, y el ruido de los tuk-tuks de Mattancherry desaparece casi de inmediato. Este no es un palacio de cúpulas imponentes ni puertas doradas. Es una estructura achaparrada, de dos pisos y estilo Kerala, con techo inclinado de tejas, construida originalmente por los portugueses y renovada más tarde por los holandeses, razón por la cual la mayoría aquí sigue llamándolo el Palacio Holandés.
 
 ## Por qué vale la pena la parada
 
@@ -35,9 +35,9 @@ Puntos destacados a buscar mientras avanzas de sala en sala:
 - El salón de coronación, con retratos de antiguos rajás de Kochi y sus palanquines reales
 - Los murales del Ramayana en la cámara central, entre los más completos del edificio
 - Palanquines reales, armas ceremoniales y trajes de coronación exhibidos en vitrinas
-- Una alcoba femenina en el piso superior, con murales más íntimos y de menor escala
+- La estancia de las damas en la planta baja, con murales más íntimos y de menor escala
 
-Los pisos son de madera y crujen al caminar; te pedirán que te quites los zapatos antes de entrar a las salas de murales, así que usa un calzado fácil de quitar.
+El piso pulido está hecho de cáscaras de coco quemadas, cal, jugos vegetales y claras de huevo. Te pedirán que te quites los zapatos antes de entrar a las salas de murales, así que usa un calzado fácil de quitar.
 
 ## Cómo llegar
 
@@ -47,7 +47,7 @@ La forma más sencilla de llegar es en ferry desde Ernakulam hasta el muelle de 
 
 ## Cuándo ir
 
-El palacio abre de 10:00 a 17:00 todos los días excepto los viernes, cuando cierra por completo, así que no planees una visita en viernes. Los fines de semana se llena especialmente entre las 11:00 y las 17:00, así que si puedes, llega justo a la apertura, a las 10:00, entre semana, para disfrutar de las salas más vacías y la mejor luz sobre los murales.
+El palacio abre de 10:00 a 17:00 todos los días excepto los viernes, cuando cierra por completo, así que no planees una visita en viernes. Los fines de semana se llena especialmente entre las 11:00 y las 17:00, así que, si puedes, ve de lunes a jueves y llega justo a la apertura, a las 10:00, para encontrar las salas lo más vacías posible y disfrutar de la mejor luz para ver los murales.
 
 Calcula entre 45 minutos y una hora dentro. Es un edificio compacto, pero los murales recompensan una mirada pausada más que un recorrido rápido.
 

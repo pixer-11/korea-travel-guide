@@ -1,6 +1,6 @@
 ---
 title: 'Yongyeon Suspension Bridge: Jeju Travel Guide'
-description: Yongyeon Suspension Bridge is a small red arched footbridge over a narrow, cliff-lined inlet in Yongdam-dong, Jeju City, best visited at dusk or after dark when the bridge, pavilion, and cliff walls are lit up and reflected in the still water.
+description: Yongyeon Suspension Bridge is a small red footbridge over a narrow, cliff-lined inlet in Jeju City. It has been closed to walkers since 2 December 2026 for repairs, so see it from the banks, best at dusk when the cliffs are lit.
 country: South Korea
 region: Jeju
 category: hidden-gem
@@ -20,39 +20,31 @@ gallery:
 place:
   id: ChIJTamoBq3kDDURccGJpkrWKZQ
   name: Yongyeon Suspension Bridge
-  address: 'Yongdam 2(i)-dong, Jeju-si, Jeju-do, South Korea'
+  address: Yongdam 2(i)-dong, Jeju-si, Jeju-do, South Korea
   rating: 4.2
   userRatingsTotal: 2712
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10676300007768441201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10676300007768441201&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 33.514886499999996
   lng: 126.51436840000001
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
+  hoursOmitted: The bridge has been closed to walkers since 2 December 2026, with no reopening date announced
 tags:
   - jeju
   - hidden gem
-quickAnswer: Yongyeon Suspension Bridge is a small red arched footbridge over a narrow, cliff-lined inlet in Yongdam-dong, Jeju City, best visited at dusk or after dark when the bridge, pavilion, and cliff walls are lit up and reflected in the still water. Budget 20–30 minutes, pair it with nearby Yongduam Rock (a 10-minute walk) and Dragon Head Coastal Road, and go on foot rather than by car since parking nearby is limited.
+quickAnswer: Yongyeon Suspension Bridge is a small red arched footbridge over a narrow, cliff-lined inlet in Yongdam-dong, Jeju City. It was closed to walkers on 2 December 2026 after a railing support came loose, and no reopening date had been announced by late December. You can still see the bridge and the lit-up cliffs from the banks at dusk. Budget 20 to 30 minutes and pair it with Yongduam Rock, a 10-minute walk away.
 faq:
   - q: How do I get to Yongyeon Suspension Bridge from Jeju Airport?
     a: It's about a 10–15 minute taxi ride from Jeju International Airport, or a similar drive/bus ride if arriving from downtown Jeju City. Tell your driver "Yongyeon" (용연) to avoid confusion with the nearby Yongduam Rock.
   - q: Is there an entrance fee?
-    a: No, the bridge and viewing platforms are free and open to the public with no ticket booth, though you should confirm current access hours locally since they can change seasonally.
+    a: No, the viewing platforms have no ticket booth and cost nothing. The bridge itself has been closed to walkers since 2 December 2026, and no reopening date had been announced by late December.
   - q: How much time should I plan for a visit?
-    a: 20–30 minutes is enough for the bridge and pavilion; add another 20–30 minutes if you walk the coastal path to Yongduam Rock as well.
+    a: 20 to 30 minutes is enough for the inlet, the pavilion and a look at the bridge. Add another 20 to 30 minutes if you walk the coastal path to Yongduam Rock as well.
   - q: What's the best time of day to visit?
     a: Sunset into early evening, when the bridge and pavilion are lit up and reflected in the calm inlet water. This is also when crowds from daytime tours have thinned out.
   - q: What else is nearby?
-    a: Yongduam (Dragon Head) Rock is a 10-minute walk along the coast, and central Jeju City with Dongmun Market and Chilsipni Food Street is about a 10–15 minute drive.
+    a: Yongduam (Dragon Head) Rock is a 10-minute walk along the coast, and central Jeju City with Dongmun Market is about a 10 to 15 minute drive.
 aiGenerated: true
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -67,22 +59,22 @@ If you're driving, street parking in the neighborhood is limited and tight, so m
 
 ## What to see and do
 
-The main draw is the bridge itself: a slim, arched suspension footbridge painted in traditional red-and-white dancheong colors, crossing the inlet at a point where the cliffs pinch together and the water below turns a deep jade-green in daylight. Cross it, then walk down to the small pavilion and viewing platforms built into the rock on either side, these give the classic postcard angle back toward the bridge with the cliff walls framing it.
+The main draw is the bridge itself: a slim, arched suspension footbridge painted in traditional red-and-white dancheong colors, crossing the inlet at a point where the cliffs pinch together and the water below turns a deep jade-green in daylight. The bridge was closed to walkers on 2 December 2026 after a cable railing support came loose, and no reopening date had been announced by late December. While it stays shut, the small pavilion and the viewing platforms built into the rock still give the classic postcard angle on the bridge with the cliff walls framing it.
 
-The inlet itself is Yongyeon proper, a tidal pool said in local lore to be where dragons once bathed, which is where the name comes from. Plan for 20–30 minutes to walk across, take photos from both banks, and read the small on-site information signage. From here it's an easy 10-minute walk west along the coast to Yongduam ("Dragon Head") Rock, a wave-eroded basalt formation resembling a dragon's head, and the paved Dragon Head Coastal Road connecting the two makes for a pleasant combined stroll of under an hour.
+The inlet itself is Yongyeon proper, a tidal pool said in local lore to be where dragons once bathed, which is where the name comes from. Plan for 20 to 30 minutes to take photos of the inlet and read the small on-site information signs. From here it's an easy 10-minute walk west along the coast to Yongduam ("Dragon Head") Rock, a wave-eroded basalt formation resembling a dragon's head, and the paved Dragon Head Coastal Road connecting the two makes for a pleasant combined stroll of under an hour.
 
 ## When to go
 
 Yongyeon is best known for its night views, and this is genuinely the smartest time to visit: the bridge and pavilion are illuminated after dark, casting warm reflections on the calm inlet water, and the crowd noise from daytime tour groups thins out considerably. Aim to arrive around sunset and stay 30–45 minutes into blue hour for the best light and photos.
 
-Spring and early autumn evenings are especially comfortable temperature-wise; summer visits are fine but more humid, and midday in July–August direct sun on the exposed platforms can be uncomfortable. Winter is quieter still and the lighting looks striking against a darker sky, though sea winds off the cliffs can be sharp.
+Spring and early autumn evenings are especially comfortable. Summer visits are fine but more humid, and the direct midday sun on the exposed platforms can be uncomfortable in July and August. Winter is quieter still and the lighting looks striking against a darker sky, though sea winds off the cliffs can be sharp.
 
 ## How to visit like a local
 
-Skip the midday rush of tour buses stopping en route to Yongduam and come instead in the hour after sunset. This is when the site is most photogenic and least congested, and it costs nothing extra to time it this way, since the bridge and grounds are free and open-air with no ticket gate. There's no entrance fee to worry about paying, so there's nothing to queue for beyond finding a clear photo spot on the bridge itself, which can briefly bottleneck at blue hour. Be patient and let people take their turn rather than crowding the railing.
+Skip the midday rush of tour buses stopping en route to Yongduam and come instead in the hour after sunset. This is when the site is most photogenic and least congested. Look for a clear photo spot overlooking the inlet at blue hour. Be patient and let people take their turn at the viewing platforms.
 
-Wear shoes with grip, since the stone platforms near the water can be slick with sea spray. The bridge sways slightly underfoot, which surprises first-time visitors, but it's a normal, stable design feature, not a safety concern. The most common visitor mistake is treating this as a long outing. It's a quick, focused stop, best enjoyed by lingering over the view rather than rushing across and leaving; combine it with Yongduam Rock and a coastal café rather than budgeting a whole afternoon here alone.
+Wear shoes with grip, since the stone platforms near the water can be slick with sea spray. Ask at your hotel or a tourist information desk whether the bridge has reopened before you plan to cross it. The most common visitor mistake is treating this as a long outing. It's a quick, focused stop, best enjoyed by lingering over the view. Combine it with Yongduam Rock and a coastal café rather than budgeting a whole afternoon here alone.
 
 ## Nearby to pair it with
 
-Beyond Yongduam Rock and the coastal walking path, the surrounding Yongdam-dong neighborhood has a run of seaside cafés and seafood restaurants with inlet or ocean views, good for a coffee before your sunset visit or a meal afterward. Jeju City's downtown area, including the Dongmun Market for street food and Chilsipni Food Street, is roughly a 10–15 minute drive away if you want to extend the evening.
+Beyond Yongduam Rock and the coastal walking path, the surrounding Yongdam-dong neighborhood has a run of seaside cafés and seafood restaurants with inlet or ocean views, good for a coffee before your sunset visit or a meal afterward. Jeju City's downtown area, including Dongmun Market for street food, is roughly a 10 to 15 minute drive away if you want to extend the evening.

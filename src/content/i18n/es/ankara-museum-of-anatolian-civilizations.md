@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: ankara-museum-of-anatolian-civilizations
-srcHash: '50d7b6fffc44'
+srcHash: '09c1f519d7f0'
 title: 'Museo de las Civilizaciones de Anatolia: guía de viaje de Ankara'
 description: 'El Museo de las Civilizaciones de Anatolia, instalado en un bazar otomano del siglo XV restaurado en el barrio de Ulus/Kale de Ankara, reúne una de las mejores colecciones del mundo de piezas hititas, frigias y neolíticas. 4,8★ (18.156 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Museo de las Civilizaciones de Anatolia ocupa un bazar otomano del siglo XV restaurado en el barrio de Ulus/Kale de Ankara y reúne una de las mejores colecciones del mundo de piezas hititas, frigias y neolíticas. Conviene reservarle entre dos y tres horas. Abre a diario de 8:30 a 21:00 (con una breve pausa de 18:45 a 19:00), y el momento más tranquilo para visitarlo es un día de semana por la tarde, entre las 19:00 y las 21:00; los fines de semana se mantiene concurrido desde la apertura hasta el cierre, con el punto más álgido entre el mediodía y las 18:00.
+quickAnswer: El Museo de las Civilizaciones de Anatolia ocupa un bazar otomano del siglo XV restaurado en el barrio de Ulus/Kale de Ankara y reúne una de las mejores colecciones del mundo de piezas hititas, frigias y neolíticas. Conviene reservarle entre dos y tres horas. En invierno abre a diario de 8:30 a 17:30, y un buen momento para visitarlo es a las 8:30 entre semana. Los fines de semana está concurrido casi todo el día y solo hay algo de calma a las 9:00.
 faq:
   - q: ¿Cuánto tiempo conviene dedicarle al Museo de las Civilizaciones de Anatolia?
     a: Conviene reservar entre dos y tres horas para ver bien la colección, y más tiempo aún si se quiere leer con calma los carteles explicativos de cada sala.
   - q: ¿Cuál es el momento más tranquilo para la visita?
-    a: Las tardes de los días de semana, entre las 19:00 y las 21:00, son el intervalo más tranquilo según la previsión. Los fines de semana el museo se mantiene concurrido prácticamente todo el día, y la mayor afluencia se da entre el mediodía y las 18:00.
+    a: Llegue a las 8:30 entre semana para adelantarse a los primeros grupos turísticos. Los fines de semana el museo se mantiene concurrido prácticamente todo el día, y la mayor afluencia se da a partir del mediodía.
   - q: ¿Cómo se llega al museo desde el centro de Ankara?
     a: Se puede tomar la línea M1 del metro hasta la estación de Ulus y subir caminando unos 15 minutos en dirección al Castillo de Ankara, o bien ir directamente en taxi hasta la calle Gözcü Sokak, en el barrio de Kale.
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre a diario de 8:30 a 18:45 y vuelve a abrir de 19:00 a 21:00, con una breve pausa entre ambos horarios. Conviene confirmar los horarios en la web oficial antes de la visita, ya que pueden cambiar por festivos.
+    a: En invierno el museo abre a diario de 8:30 a 17:30. La venta de entradas termina a las 16:45. Conviene confirmar los horarios en la web oficial antes de la visita, ya que pueden cambiar por festivos.
   - q: ¿Qué otros lugares cercanos merece la pena combinar con esta visita?
     a: El Castillo de Ankara (Ankara Kalesi) está a dos minutos a pie de la entrada y combina de forma natural con el museo, junto con las tiendas y cafés antiguos que hay dentro de las murallas de la ciudadela.
 ---
@@ -40,17 +40,17 @@ Piezas destacadas que no conviene perderse:
 - Joyas de oro y vasijas ceremoniales de la Edad del Bronce procedentes de las tumbas reales de Alacahöyük
 - Muebles de madera y fíbulas de bronce frigios, algunos de los mejor conservados de su época
 - Un patio central donde se exhiben al aire libre los monumentos de piedra de mayor tamaño
-- Las secciones romana y urartea, que completan la planta superior
+- La colección urartea de la planta superior
 
-La disposición forma un círculo aproximado alrededor de la sala principal abovedada, por lo que es difícil perderse. Conviene reservar al menos dos horas, y hasta tres si se quiere leer con detenimiento los carteles explicativos.
+Las salas de la Antigüedad clásica y de Ankara, en la planta inferior, están cerradas por obras de reparación hasta el 2 de marzo de 2027. La disposición forma un círculo aproximado alrededor de la sala principal abovedada, por lo que es difícil perderse. Conviene reservar al menos dos horas, y hasta tres si se quiere leer con detenimiento los carteles explicativos.
 
 ## Cuándo ir
 
-El museo funciona todos los días de 8:30 a 21:00, con un breve cierre entre las 18:45 y las 19:00 mientras se prepara para el turno de tarde; conviene organizar la visita teniendo en cuenta ese intervalo, en lugar de llegar justo a las 18:45.
+En invierno el museo abre todos los días de 8:30 a 17:30. Compre la entrada antes de que cierre la taquilla a las 16:45.
 
-Los fines de semana el museo se mantiene concurrido casi todo el día, y la mayor aglomeración se produce entre el mediodía y las 18:00. Los grupos turísticos llegan en oleadas en cuanto el castillo, en lo alto, empieza a llenarse.
+Los fines de semana el museo se mantiene concurrido casi todo el día, y la mayor aglomeración se produce a partir del mediodía. Los grupos turísticos llegan en oleadas en cuanto el castillo, en lo alto, empieza a llenarse.
 
-Las tardes de los días de semana son el mejor momento. Después de las 19:00 ya no quedan autobuses de turistas, el patio se vacía y por fin se puede contemplar los relieves de Çatalhöyük sin tener que avanzar a empujones siguiendo a la fila.
+Pruebe a ir una mañana entre semana. Llegue a las 8:30 para ver los relieves de Çatalhöyük antes de que lleguen los primeros grupos turísticos.
 
 ## Cómo llegar
 
@@ -62,7 +62,7 @@ En transporte público, se puede tomar la línea M1 del metro hasta la estación
 
 Este museo forma parte por completo del circuito turístico: no es un hallazgo oculto, así que conviene planear la visita en función de las multitudes en lugar de esperar evitarlas del todo.
 
-- **Mejor momento:** las tardes de los días de semana, entre las 19:00 y las 21:00, son sistemáticamente el intervalo más tranquilo según la previsión. Los fines de semana apenas se vacía, ni siquiera a primera hora de la mañana.
+- **Mejor momento:** procure llegar a la hora de apertura, a las 8:30, entre semana. Los fines de semana solo hay algo de calma a las 9:00.
 - **Entradas:** conviene comprarlas por internet con antelación si existe esa opción, o bien llegar justo a las 8:30 un día de semana para adelantarse a los primeros grupos.
 - **Marque su propio ritmo:** la sala principal abovedada es donde todos se agolpan primero; conviene adelantarse hacia las galerías laterales y volver después, cuando la multitud haya disminuido.
 - **Combínelo con otra visita:** lo ideal es subir al Castillo de Ankara justo después; la entrada queda a dos minutos a pie y las vistas sobre la Ankara antigua compensan la subida.

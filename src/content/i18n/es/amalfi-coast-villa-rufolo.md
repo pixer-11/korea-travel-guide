@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: amalfi-coast-villa-rufolo
-srcHash: 'a4e0c3f02f71'
+srcHash: 'e443be5636ff'
 title: 'Villa Rufolo: Guía de viaje de la Costa Amalfitana (4.6★)'
 description: 'Villa Rufolo se encuentra justo en la Piazza Duomo de Ravello, una villa del siglo XIII con influencia morisca cuyos jardines escalonados enmarcan una de las vistas al mar más fotografiadas de la Costa Amalfitana. 4.6★ (21,212 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Villa Rufolo se encuentra justo en la Piazza Duomo de Ravello, una villa del siglo XIII con influencia morisca cuyos jardines escalonados enmarcan una de las vistas al mar más fotografiadas de la Costa Amalfitana. Reserva entre 45 y 60 minutos para recorrer las torres, el claustro y el mirador. Las multitudes son menores de 9am a 11am y por la noche (desde las 6pm entre semana y desde las 7pm los fines de semana); los fines de semana entre el mediodía y las 5pm son el tramo más concurrido, así que procura ir antes o después de esa franja.
+quickAnswer: Villa Rufolo se encuentra justo en la Piazza Duomo de Ravello, una villa del siglo XIII con influencia morisca cuyos jardines escalonados enmarcan una de las vistas al mar más fotografiadas de la Costa Amalfitana. Reserva entre 45 y 60 minutos para recorrer las torres, el claustro y el mirador. Hay menos gente de 9am a 11am y la mayor afluencia se da los fines de semana entre el mediodía y las 5pm, así que procura ir por la mañana.
 faq:
   - q: ¿Cuánto tiempo debería pasar en Villa Rufolo?
     a: La mayoría de los visitantes necesita entre 45 minutos y una hora para recorrer el claustro, la torre y los jardines escalonados hasta el mirador (belvedere).
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Tanto en días de semana como en fines de semana, las horas más tranquilas van de 9am a 11am y por la noche (de 6pm a 8pm entre semana, de 7pm a 8pm los fines de semana); la mayor afluencia se da los fines de semana entre las 12pm y las 5pm, así que reserva antes o después de esa franja si puedes.
+    a: Tanto entre semana como los fines de semana, las horas más tranquilas van de 9am a 11am. La mayor afluencia se da los fines de semana entre el mediodía y las 5pm, así que, si puedes, ven antes del mediodía. En invierno, la villa abre todos los días de 9am a 5pm, con última entrada a las 4:30pm.
   - q: ¿Cómo llego a Villa Rufolo sin coche?
     a: Toma un autobús SITA o un taxi hasta Ravello desde Amalfi o Minori (unos 25-30 minutos); la entrada de la villa está justo en la Piazza Duomo, junto a la catedral de Ravello.
   - q: ¿Vale la pena combinar Villa Rufolo con algo más en Ravello?
@@ -44,12 +44,12 @@ Sea como sea que llegues, la entrada de Villa Rufolo está justo frente a la pla
 
 ## Cuándo ir
 
-La primavera y el principio del verano traen los jardines en plena floración, y el Festival de Ravello (aproximadamente de junio a septiembre) convierte el mirador en un escenario de conciertos, con orquestas tocando frente al mar; vale la pena organizar la visita en torno a esto si logras conseguir entradas. Según los patrones habituales de visitantes, las horas más tranquilas para recorrer los jardines son entre las 9am y las 11am y por la noche (de 6pm a 8pm entre semana, de 7pm a 8pm los fines de semana), mientras que la mayor aglomeración se produce los fines de semana entre el mediodía y las 5pm, cuando llegan en masa los excursionistas de un día desde Amalfi y Positano.
+La primavera y el principio del verano traen los jardines en plena floración, y el Festival de Ravello (aproximadamente de junio a septiembre) convierte el mirador en un escenario de conciertos, con orquestas tocando frente al mar; vale la pena organizar la visita en torno a esto si logras conseguir entradas. Según los patrones habituales de afluencia, las horas más tranquilas para recorrer los jardines son de 9am a 11am, mientras que la mayor aglomeración se produce los fines de semana entre el mediodía y las 5pm, cuando llegan en masa los excursionistas que vienen a pasar el día desde Amalfi y Positano. En invierno, la villa abre todos los días de 9am a 5pm, con última entrada a las 4:30pm.
 
-Si vas a ir un sábado o domingo, llega antes del mediodía o espera hasta después de las 5pm para disfrutar de un paso mucho más tranquilo por el claustro y las terrazas.
+Si vas a ir un sábado o domingo, llega antes del mediodía para recorrer el claustro y las terrazas con mucha más calma.
 
 ## Cómo visitarla como un local
 
-Compra tu entrada en la pequeña taquilla junto a la entrada en lugar de asumir que necesitas reservar en línea: las colas raramente son largas fuera del pico de fin de semana entre el mediodía y las 5pm. Una vez dentro, resiste la tentación de ir directo al mirador; el claustro morisco y la subida a la Torre Maggiore recompensan un ritmo más lento, y es justo ahí donde la mayoría de los visitantes apresurados se pierden por completo el detalle arquitectónico.
+Compra tu entrada en la pequeña taquilla junto a la entrada en lugar de asumir que necesitas reservar en línea: las colas raramente son largas fuera del pico de fin de semana entre el mediodía y las 5pm. Una vez dentro, resiste la tentación de ir directo al mirador. Vale la pena tomarse con calma el recorrido por el claustro morisco y la subida a la Torre Maggiore, pues es justo ahí donde a la mayoría de los visitantes que van con prisas se les escapan por completo los detalles arquitectónicos. Los niños deben tener al menos 5 años para entrar en la Torre Museo, situada en la Torre Maggiore.
 
-El propio Ravello es peatonal en su núcleo, así que usa calzado adecuado para caminos de piedra y algunos escalones. Combina la visita con un café en la Piazza Duomo después; para eso está pensada la plaza, y si solo tienes tiempo para una villa en Ravello, ten en cuenta que la famosa "Terraza del Infinito" de Villa Cimbrone está a 15 minutos a pie más adelante, formando un complemento natural con Rufolo si dispones de una mañana o tarde completa libre.
+El propio Ravello es peatonal en su núcleo, así que usa calzado adecuado para caminos de piedra y algunos escalones. Después de la visita, tómate un café en la Piazza Duomo. Si dispones de una mañana o una tarde entera, la famosa "Terraza del Infinito" de Villa Cimbrone está 15 minutos más adelante a pie y combina a la perfección con la visita a Rufolo.

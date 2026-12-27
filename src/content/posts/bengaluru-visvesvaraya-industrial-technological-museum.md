@@ -1,6 +1,6 @@
 ---
 title: 'Visvesvaraya Industrial & Technological Museum: Bengaluru Travel Guide'
-description: The Visvesvaraya Industrial & Technological Museum on Kasturba Road is Bengaluru's go-to hands-on science museum, open daily 9:30am–6pm. 4.6★ (17,651 reviews). What visitors say, hours, and tips.
+description: The Visvesvaraya Industrial & Technological Museum on Kasturba Road is Bengaluru's go-to hands-on science museum, open 9:30am–6pm. 4.6★ (17,651 reviews). What visitors say, hours, and tips.
 country: India
 region: Bengaluru
 category: attraction
@@ -58,38 +58,21 @@ place:
 tags:
   - bengaluru
   - museum
-quickAnswer: >-
-  The Visvesvaraya Industrial & Technological Museum on Kasturba Road is
-  Bengaluru's go-to hands-on science museum, open daily 9:30am–6pm. Go right at
-  opening or between 10am and 11am to beat the crowds — weekend afternoons (noon
-  to 6pm) get packed. Budget two to three hours, and pair it with a walk through
-  neighbouring Cubbon Park.
+quickAnswer: The Visvesvaraya Industrial & Technological Museum on Kasturba Road is Bengaluru's go-to hands-on science museum, open 9:30am–6pm. Go right at opening or between 10am and 11am to beat the crowds — weekend afternoons (noon to 6pm) get packed. Budget two to three hours, and pair it with a walk through neighbouring Cubbon Park.
 faq:
   - q: What are the opening hours?
-    a: >-
-      The museum is open daily, including weekends, from 9:30am to 6pm. Hours
-      are the same every day of the week, but it's worth confirming before you
-      visit in case of holiday changes.
+    a: The museum is open from 9:30am to 6pm every day except Ganesha Chaturthi and Deepavali. The ticket counter closes at 5:30pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 10am and 11am, on both weekdays and weekends, is the calmest
-      window. Avoid weekend afternoons from noon to 6pm, when it's busiest.
+    a: Between 10am and 11am, on both weekdays and weekends, is the calmest window. Avoid weekend afternoons from noon to 6pm, when it's busiest.
   - q: How long should I spend there?
-    a: >-
-      Plan for two to three hours to see the main galleries and catch a 3D/4D
-      theatre show. Add more time if you're visiting with kids who want to
-      explore every hands-on exhibit.
+    a: Plan for two to three hours to see the main galleries and catch a 3D/4D theatre show. Add more time if you're visiting with kids who want to explore every hands-on exhibit.
   - q: How do I get there by public transport?
-    a: >-
-      Take the Purple Line to Cubbon Park station, about a 10-minute walk from
-      the museum, or alight at MG Road station, which is similarly close.
+    a: Take the Purple Line to Cubbon Park station, about a 10-minute walk from the museum, or alight at MG Road station, which is similarly close.
   - q: What's nearby if I have extra time?
-    a: >-
-      Cubbon Park is a five-minute walk away and makes a good follow-up stop. MG
-      Road's shops and cafes are also within easy walking distance.
+    a: Cubbon Park is a five-minute walk away and makes a good follow-up stop. MG Road's shops and cafes are also within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -125,12 +108,12 @@ This is one of the most-visited attractions of its kind in the city, and it earn
 
 The calmest window, on both weekdays and weekends, is 10am to 11am, right after opening. If your schedule allows a weekday morning visit, you'll get the static-electricity demo stage and the space gallery largely to yourself.
 
-The museum runs the same hours every day of the week, 9:30am to 6pm, so there's no early-closing day to plan around. Still, confirm current hours before you go, since museums do occasionally adjust for holidays.
+The museum runs from 9:30am to 6pm every day except Ganesha Chaturthi and Deepavali, when it's closed. Buy your ticket before the counter closes at 5:30pm.
 
 ## How to visit like a local
 
-Arrive at opening or within that first hour, by late morning on weekends, ticket lines snake outside the entrance and gallery floors turn shoulder-to-shoulder. Tickets are sold at the counter on-site; queues move faster if you have exact change ready.
+Arrive at opening or within that first hour. By late morning on weekends, ticket lines snake outside the entrance and visitors stand shoulder to shoulder in the galleries. Tickets are sold at the counter on-site; queues move faster if you have exact change ready.
 
-Because this is a big draw for local school groups, weekday mornings during term time can also bring busloads of students, factor that in if you want a quieter experience. The 3D/4D theatre and popular hands-on stations (the generator, the mock mine) form their own micro-queues inside; peel off from the main group and hit these early rather than waiting till you've toured the whole floor.
+Because this is a big draw for local school groups, weekday mornings during term time can also bring busloads of students. Factor that in if you want a quieter experience. The 3D/4D theatre and popular hands-on stations (the generator, the mock mine) form their own micro-queues inside; peel off from the main group and hit these early rather than waiting till you've toured the whole floor.
 
-A common visitor mistake is treating this as a quick 45-minute stop, the layout rewards a slower pace, and rushing means missing the science park exhibits outside, which are easy to overlook if you don't plan for them. Combine the visit with a stroll through Cubbon Park afterward; it's a five-minute walk and a good way to decompress after the museum's buzz.
+A common visitor mistake is treating this as a quick 45-minute stop. The layout rewards a slower pace, and rushing means missing the science park exhibits outside, which are easy to overlook if you don't plan for them. Combine the visit with a stroll through Cubbon Park afterward; it's a five-minute walk and a good way to decompress after the museum's buzz.

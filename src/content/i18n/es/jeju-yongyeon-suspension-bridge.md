@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: jeju-yongyeon-suspension-bridge
-srcHash: '9b0ed7da0b70'
+srcHash: '74d87a8396c0'
 title: 'Puente colgante de Yongyeon: guía de viaje de Jeju'
-description: El puente colgante de Yongyeon es un pequeño puente peatonal en arco de color rojo que cruza una angosta ensenada bordeada de acantilados en Yongdam-dong, Jeju City, ideal para visitar al atardecer o de noche.
-quickAnswer: El puente colgante de Yongyeon es un pequeño puente peatonal en arco de color rojo que cruza una angosta ensenada bordeada de acantilados en Yongdam-dong, Jeju City. Lo mejor es visitarlo al atardecer o después de que oscurezca, cuando el puente, el pabellón y las paredes del acantilado se iluminan y se reflejan en el agua quieta. Calcula entre 20 y 30 minutos, combínalo con la cercana Roca Yongduam (a 10 minutos a pie) y la Carretera Costera Dragon Head, y ve caminando en lugar de en coche, ya que el estacionamiento cerca es limitado.
+description: El puente colgante de Yongyeon es un pequeño puente peatonal rojo que cruza una angosta ensenada bordeada de acantilados en Jeju City. Está cerrado al paso de peatones por obras de reparación desde el 2 de diciembre de 2026, así que contémplalo desde las orillas, preferiblemente al atardecer, cuando se iluminan los acantilados.
+quickAnswer: El puente colgante de Yongyeon es un pequeño puente peatonal en arco de color rojo que cruza una angosta ensenada bordeada de acantilados en Yongdam-dong, Jeju City. El 2 de diciembre de 2026 se cerró al paso de peatones tras aflojarse uno de los soportes de la baranda, y a finales de diciembre aún no se había anunciado una fecha de reapertura. Al atardecer todavía puedes ver el puente y los acantilados iluminados desde las orillas. Calcula entre 20 y 30 minutos y combina la visita con la Roca Yongduam, a 10 minutos a pie.
 faq:
   - q: ¿Cómo llego al puente colgante de Yongyeon desde el aeropuerto de Jeju?
     a: Es un trayecto en taxi de unos 10 a 15 minutos desde el Aeropuerto Internacional de Jeju, o un tiempo similar en coche o autobús si vienes desde el centro de Jeju City. Dile a tu conductor "Yongyeon" (용연) para evitar confusiones con la cercana Roca Yongduam.
   - q: ¿Hay que pagar entrada?
-    a: No, el puente y las plataformas de observación son gratuitos y de acceso público, sin taquilla, aunque conviene confirmar los horarios de acceso vigentes localmente, ya que pueden cambiar según la temporada.
+    a: No, las plataformas de observación no tienen taquilla y el acceso es gratuito. El puente está cerrado al paso de peatones desde el 2 de diciembre de 2026 y a finales de diciembre aún no se había anunciado una fecha de reapertura.
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: Entre 20 y 30 minutos son suficientes para el puente y el pabellón; suma otros 20 a 30 minutos si además recorres el sendero costero hasta la Roca Yongduam.
+    a: Entre 20 y 30 minutos son suficientes para recorrer la ensenada, visitar el pabellón y echar un vistazo al puente. Suma otros 20 a 30 minutos si además recorres el sendero costero hasta la Roca Yongduam.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: Desde el atardecer hasta el anochecer, cuando el puente y el pabellón se iluminan y se reflejan en el agua tranquila de la ensenada; además, a esa hora ya han disminuido las multitudes de los tours diurnos.
   - q: ¿Qué más hay cerca?
-    a: La Roca Yongduam (Cabeza de Dragón) está a 10 minutos a pie por la costa, y el centro de Jeju City, con el Mercado Dongmun y la calle gastronómica Chilsipni, está a unos 10-15 minutos en coche.
+    a: La Roca Yongduam (Cabeza de Dragón) está a 10 minutos a pie por la costa, y el centro de Jeju City, donde se encuentra el Mercado Dongmun, está a unos 10-15 minutos en coche.
 ---
 
 ## Por qué ir
@@ -32,9 +32,9 @@ La isla no cuenta con tren ni metro, así que las opciones son taxi, coche de al
 
 ## Qué ver y hacer
 
-El principal atractivo es el propio puente: un esbelto puente colgante en arco pintado con los tradicionales colores dancheong en rojo y blanco, que cruza la ensenada en el punto donde los acantilados se estrechan y el agua de abajo adquiere un profundo tono verde jade a la luz del día. Crúzalo y luego baja hasta el pequeño pabellón y las plataformas de observación construidas en la roca a ambos lados; estas ofrecen el clásico ángulo de postal hacia el puente, enmarcado por las paredes del acantilado.
+El principal atractivo es el propio puente: un esbelto puente colgante en arco pintado con los tradicionales colores dancheong en rojo y blanco, que cruza la ensenada en el punto donde los acantilados se estrechan y el agua de abajo adquiere un profundo tono verde jade a la luz del día. El 2 de diciembre de 2026 se cerró el puente al paso de peatones tras aflojarse uno de los soportes de la baranda de cables, y a finales de diciembre aún no se había anunciado una fecha de reapertura. Mientras siga cerrado, desde el pequeño pabellón y las plataformas de observación construidas en la roca aún puedes disfrutar de la clásica vista de postal del puente enmarcado por los acantilados.
 
-La ensenada en sí es el propio Yongyeon, una poza de marea que, según la tradición local, era donde antaño se bañaban los dragones, de ahí viene el nombre. Calcula entre 20 y 30 minutos para cruzarlo, tomar fotos desde ambas orillas y leer los pequeños carteles informativos del lugar. Desde aquí, es un sencillo paseo de 10 minutos hacia el oeste por la costa hasta la Roca Yongduam ("Cabeza de Dragón"), una formación de basalto erosionada por las olas que recuerda a la cabeza de un dragón, y la pavimentada Carretera Costera Dragon Head que conecta ambos puntos hace de este un agradable paseo combinado de menos de una hora.
+La ensenada en sí es el propio Yongyeon, una poza de marea que, según la tradición local, era donde antaño se bañaban los dragones, de ahí viene el nombre. Calcula entre 20 y 30 minutos para tomar fotos de la ensenada y leer los pequeños carteles informativos del lugar. Desde aquí, es un sencillo paseo de 10 minutos hacia el oeste por la costa hasta la Roca Yongduam ("Cabeza de Dragón"), una formación de basalto erosionada por las olas que recuerda a la cabeza de un dragón, y la pavimentada Carretera Costera Dragon Head que conecta ambos puntos hace de este un agradable paseo combinado de menos de una hora.
 
 ## Cuándo ir
 
@@ -44,10 +44,10 @@ Las tardes de primavera y principios de otoño son especialmente agradables en c
 
 ## Cómo visitarlo como un local
 
-Evita la afluencia del mediodía de los autobuses turísticos que paran de camino a Yongduam y ven mejor en la hora posterior al atardecer: es cuando el lugar resulta más fotogénico y menos concurrido, y no cuesta nada extra programarlo así, ya que el puente y los alrededores son gratuitos, al aire libre y sin puerta de acceso. No hay que preocuparse por pagar entrada, así que no hay más cola que hacer que encontrar un buen punto para fotografiar en el propio puente, lo cual puede generar breves aglomeraciones durante la hora azul; ten paciencia y deja que cada uno tome su turno en lugar de amontonarse en la baranda.
+Evita la afluencia del mediodía de los autobuses turísticos que paran de camino a Yongduam y ven mejor en la hora posterior al atardecer: es cuando el lugar resulta más fotogénico y menos concurrido. Durante la hora azul, busca un punto con vistas despejadas a la ensenada para tomar fotos. Ten paciencia y respeta el turno de los demás en las plataformas de observación.
 
-Usa calzado con buen agarre, ya que las plataformas de piedra cerca del agua pueden estar resbaladizas por la espuma del mar. El puente se balancea ligeramente al caminar, lo cual sorprende a quienes lo visitan por primera vez, pero es una característica normal y estable del diseño, no un problema de seguridad. El error más común de los visitantes es tratarlo como una excursión larga: es una parada rápida y concreta, que se disfruta mejor deteniéndose a contemplar la vista en lugar de cruzarlo con prisa e irse; combínalo con la Roca Yongduam y un café junto a la costa en lugar de reservar toda una tarde solo para esto.
+Usa calzado con buen agarre, ya que las plataformas de piedra cerca del agua pueden estar resbaladizas por la espuma del mar. Antes de planear cruzar el puente, pregunta en tu hotel o en una oficina de información turística si ya se ha reabierto al paso de peatones. El error más común de los visitantes es tratarlo como una excursión larga: es una parada breve que se disfruta más si te detienes a contemplar la vista. Combina la visita con la Roca Yongduam y un café junto a la costa en lugar de reservar toda una tarde solo para esto.
 
 ## Qué combinar cerca
 
-Además de la Roca Yongduam y el sendero costero, el vecindario de Yongdam-dong cuenta con una serie de cafés junto al mar y restaurantes de mariscos con vistas a la ensenada o al océano, ideales para tomar un café antes de la visita al atardecer o para cenar después. El centro de Jeju City, incluyendo el Mercado Dongmun para comer callejero y la calle gastronómica Chilsipni, está a unos 10-15 minutos en coche si quieres alargar la velada.
+Además de la Roca Yongduam y el sendero costero, el vecindario de Yongdam-dong cuenta con una serie de cafés junto al mar y restaurantes de mariscos con vistas a la ensenada o al océano, ideales para tomar un café antes de la visita al atardecer o para cenar después. Si quieres alargar la velada, el centro de Jeju City, donde puedes probar la comida callejera del Mercado Dongmun, está a unos 10-15 minutos en coche.

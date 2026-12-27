@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: berlin-markthalle-neun
-srcHash: '2bdee2dba21f'
+srcHash: '14a970b5ad9a'
 title: 'Markthalle Neun: guía de viaje de Berlín (4.4★)'
 description: En plena Eisenbahnstraße, en el barrio berlinés de Kreuzberg y a cinco minutos a pie de Görlitzer Bahnhof (U1/U3), se alza la Markthalle Neun, un mercado cubierto de ladrillo del siglo XIX lleno de puestos de comida, productores y largas mesas compartidas. Con una valoración de 4.4★ (20,428 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos.
-quickAnswer: En plena Eisenbahnstraße, en el barrio berlinés de Kreuzberg y a cinco minutos a pie de Görlitzer Bahnhof (U1/U3), se encuentra la Markthalle Neun, un mercado cubierto de ladrillo del siglo XIX que reúne puestos de comida, productores y largas mesas compartidas. Entre semana el ambiente es tranquilo; los sábados, en cambio, la mayor afluencia se concentra de 11am a 7pm. Abre de lunes a sábado de 9am a 8pm, aunque los jueves alarga el horario hasta las 10pm para recibir al público de la sesión nocturna de comida callejera. Los domingos permanece cerrado.
+quickAnswer: En plena Eisenbahnstraße, en el barrio berlinés de Kreuzberg y a cinco minutos a pie de Görlitzer Bahnhof (U1/U3), se encuentra la Markthalle Neun, un mercado cubierto de ladrillo del siglo XIX que reúne puestos de comida, productores y largas mesas compartidas. Entre semana el ambiente es tranquilo; los sábados, en cambio, la mayor afluencia se concentra de 11am a 7pm. Abre de lunes a sábado de 8am a 8pm, aunque los jueves alarga el horario hasta las 10pm para recibir al público de la sesión nocturna de comida callejera. Los domingos permanece cerrado.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Markthalle Neun?
-    a: Los días laborables son los más sosegados de la semana, y la franja más tranquila prevista va de 9am a 9pm, de modo que cualquier hora de apertura entre lunes y viernes resulta adecuada. Conviene evitar el sábado entre las 11am y las 7pm, cuando se alcanza el pico de afluencia.
+    a: Los días laborables son los más sosegados de la semana y la franja más tranquila va de 9am a 8pm, salvo los jueves, cuando el Street Food Thursday empieza a las 5pm. Conviene evitar el sábado entre las 11am y las 7pm, cuando se alcanza el pico de afluencia.
   - q: ¿Abre la Markthalle Neun los domingos?
-    a: No, los domingos está cerrada. De lunes a sábado abre de 9am a 8pm, y los jueves hasta las 10pm.
+    a: No, los domingos está cerrada. De lunes a sábado abre de 8am a 8pm, y los jueves hasta las 10pm.
   - q: ¿Cuál es la estación de U-Bahn más cercana?
     a: Görlitzer Bahnhof, en las líneas U1 y U3, queda a unos cinco minutos a pie. También puede llegar desde Kottbusser Tor (U1, U3, U8), aunque el paseo es algo más largo.
   - q: ¿Qué ocurre los jueves por la noche?
-    a: El mercado permanece abierto hasta las 10pm con motivo de su sesión nocturna de comida callejera, así que las noches de jueves son concurridas a propósito. Consulte la web oficial para conocer la programación de cada semana.
+    a: El Street Food Thursday se celebra de 5pm a 10pm, así que el bullicio de los jueves por la noche es precisamente lo que se busca. Consulte la web oficial para conocer la programación de cada semana.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Con una hora aproximadamente basta para comer y dar una vuelta por los puestos. Si va un jueves por la noche o piensa además hacer la compra, calcule dos horas o más.
 ---
@@ -40,9 +40,9 @@ No merece la pena ir en coche. Aparcar en las calles del barrio es complicado y 
 
 ## Cuándo hay calma y cuándo no
 
-El horario es sencillo: de lunes a sábado de 9am a 8pm, salvo los jueves, que se prolonga hasta las 10pm. **Los domingos permanece cerrado**, algo que pilla desprevenidos a muchos visitantes de fin de semana.
+El mercado abre de lunes a sábado de 8am a 8pm, con horario ampliado hasta las 10pm los jueves. **Los domingos permanece cerrado**, algo que pilla desprevenidos a muchos visitantes de fin de semana.
 
-Según la previsión de afluencia, entre semana la franja más tranquila va de 9am a 9pm. En la práctica, cualquier hora de apertura de lunes a viernes resulta cómoda. El inconveniente es el sábado. Procure no llegar entre las 11am y las 7pm, cuando los pasillos se abarrotan y encontrar mesa se vuelve difícil. Si solo dispone del sábado, acuda a las 9am, a la hora de apertura, para tomar un café y comprar pan, o bien acérquese durante la última hora.
+Entre semana, la franja más tranquila va de 9am a 8pm, salvo los jueves. Los jueves, procure llegar antes de que empiece la sesión de comida callejera a las 5pm. El inconveniente es el sábado. Procure no llegar entre las 11am y las 7pm, cuando los pasillos se abarrotan y encontrar mesa se vuelve difícil. Si solo dispone del sábado, acuda a las 10am, cuando abre el principal mercado de productores, antes de que los pasillos se llenen a las 11am. El mercado de productores termina a las 6pm.
 
 El jueves merece mención aparte. La apertura prolongada gira en torno a la sesión nocturna de comida callejera que dio fama al mercado. Durante el día reina la calma, pero la noche es animada por definición. Consulte la web oficial para saber qué se ofrece esa semana.
 
@@ -64,7 +64,7 @@ Cada puesto muestra sus precios. Eche un vistazo a las pizarras antes de hacer c
 
 Muchos visitantes vienen solo a almorzar, pero lo que distingue a este mercado son los puestos de productores. Allí se venden pan, queso, verduras, carne y productos secos a quienes hacen la compra semanal. Una mañana entre semana, la nave funciona como el mercado propio del barrio, una faceta que algunos visitantes pasan por alto.
 
-Si se aloja en un lugar con cocina, haga aquí la compra en vez de ir al supermercado. Aunque no disponga de ella, con una hogaza y algo de queso tendrá un pícnic para más tarde. Cada puesto tiene su propio horario dentro del general del mercado, así que cuanto antes llegue, más puestos encontrará abiertos.
+Si se aloja en un lugar con cocina, haga aquí la compra en vez de ir al supermercado. Aunque no disponga de ella, con una hogaza y algo de queso tendrá un pícnic para más tarde. Cada puesto tiene su propio horario dentro del horario general del mercado. El servicio habitual de comidas durante el día funciona de lunes a sábado de 11:30am a 6pm.
 
 ## Paseos por el Wrangelkiez después de la visita
 

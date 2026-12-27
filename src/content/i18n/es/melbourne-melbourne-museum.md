@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: melbourne-melbourne-museum
-srcHash: 'd7b2e08fa6d3'
+srcHash: '6e835bd2c4a9'
 title: 'Museo de Melbourne (Melbourne Museum): guía de viaje (4.6★)'
-description: En los Jardines Carlton (Carlton Gardens), junto al Edificio Real de Exposiciones, declarado Patrimonio de la Humanidad, se alza el Museo de Melbourne, abierto todos los días de 9am a 5pm. Con una valoración de 4.6★ (19,971 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En el barrio de Carlton, dentro de los Jardines Carlton (Carlton Gardens) y al lado del Edificio Real de Exposiciones (Royal Exhibition Building), declarado Patrimonio de la Humanidad, se encuentra el Museo de Melbourne (Melbourne Museum), que abre todos los días de 9am a 5pm. Entre semana se disfruta de tranquilidad durante toda la jornada, de 9am a 5pm. El fin de semana conviene llegar entre las 9am y las 10am, ya que de 11am a 5pm suele haber mucha gente.
+description: En los Jardines Carlton (Carlton Gardens), junto al Edificio Real de Exposiciones, declarado Patrimonio de la Humanidad, se alza el Museo de Melbourne, que suele abrir de 9am a 5pm. Con una valoración de 4.6★ (19,971 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
+quickAnswer: En el barrio de Carlton, dentro de los Jardines Carlton (Carlton Gardens) y al lado del Edificio Real de Exposiciones (Royal Exhibition Building), declarado Patrimonio de la Humanidad, se encuentra el Museo de Melbourne (Melbourne Museum), que suele abrir de 9am a 5pm. Entre semana se disfruta de tranquilidad durante toda la jornada, de 9am a 5pm. El fin de semana conviene llegar entre las 9am y las 10am, ya que de 11am a 5pm suele haber mucha gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Melbourne?
     a: Entre semana hay tranquilidad durante toda la jornada, de 9am a 5pm. El fin de semana, la franja más tranquila va de 9am a 10am. Procure no llegar el sábado o el domingo entre las 11am y las 5pm, que es cuando más gente hay.
   - q: ¿Cuál es el horario del Museo de Melbourne?
-    a: Abre de 9am a 5pm todos los días de la semana, sin ninguna jornada de cierre.
+    a: Abre de 9am a 5pm todos los días excepto el Viernes Santo y el día de Navidad.
   - q: ¿Cómo se llega al Museo de Melbourne?
     a: 'Los tranvías 86 y 96 recorren Nicholson Street y tienen parada junto a los Jardines Carlton (Carlton Gardens). También puede ir andando desde la estación Parliament (Parliament Station): son unos diez minutos hacia el norte a través de los jardines.'
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -42,7 +42,7 @@ Entre semana todo resulta más sencillo, porque el museo permanece tranquilo de 
 
 Si el sábado o el domingo son su única opción, preséntese en la puerta a las 9am, hora de apertura. Vaya directamente a Dinosaur Walk mientras esté despejado. Deje Bunjilaka y The Melbourne Story para más tarde: en esas salas, más tranquilas, la afluencia es menor.
 
-El horario es el mismo todos los días, de 9am a 5pm, sin jornada de cierre. El último acceso se permite antes de las 5pm, de modo que quien llega por la tarde acaba yendo con prisas.
+El horario es el mismo todos los días, de 9am a 5pm, salvo el Viernes Santo y el día de Navidad, cuando el museo permanece cerrado. El último acceso se permite antes de las 5pm, de modo que quien llega por la tarde acaba yendo con prisas.
 
 ## Cómo llegar y moverse por los Jardines Carlton
 

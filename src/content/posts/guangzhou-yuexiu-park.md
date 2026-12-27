@@ -6,20 +6,13 @@ region: Guangzhou
 category: attraction
 pubDate: '2026-08-17T08:09:21.293Z'
 heroImage:
-  url: >-
-    https://fastly.4sqi.net/img/general/original/2895870_AZS9pH2GSHJTtx83mcB3DYV45GPMX0q8qvrb_WSHlng.jpg
-  credit: 'Photo: Foursquare user content (Yuexiu Academy of Classical Learning (粤秀书院))'
-  license: foursquare
-  source: 'https://foursquare.com/v/5a73efd525ecca5ea8876118'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Yuexiu_Park_Main_Gate_20260518.jpg/3840px-Yuexiu_Park_Main_Gate_20260518.jpg
+  credit: 'Photo: Cygz / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Yuexiu_Park_Main_Gate_20260518.jpg
   focus:
     x: 50
-    'y': 35
-gallery:
-  - url: >-
-      https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Yuexiu_Park_Main_Gate_20260518.jpg/3840px-Yuexiu_Park_Main_Gate_20260518.jpg
-    credit: 'Photo: Cygz / Wikimedia Commons (CC BY-SA 4.0)'
-    license: wikimedia
-    source: 'https://commons.wikimedia.org/wiki/File:Yuexiu_Park_Main_Gate_20260518.jpg'
+    'y': 45
 place:
   id: ChIJC2nwBSD5AjQRp9XTpoGaTDE
   name: Yuexiu Park

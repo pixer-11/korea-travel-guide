@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: little-india-tekka-centre
-srcHash: '0792c0a3d6bc'
+srcHash: 'b5f395cc8b5d'
 title: 'Tekka Centre: dónde comer en Little India (4.2★)'
 description: 'Tekka Centre es el mercado húmedo y centro de puestos de comida (hawker) de Little India, en Buffalo Road, a cinco minutos a pie de la estación Little India MRT (salidas A o E). 4.2★ (23.008 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Tekka Centre es el mercado húmedo y centro de puestos de comida (hawker) de Little India, ubicado en Buffalo Road, a cinco minutos a pie de la estación Little India MRT (salidas A o E). Aquí se puede comer comida económica del sur de la India, malaya y china —biryani, roti prata, curry de cabeza de pescado— y conviene ir antes de las 11:00 o después de las 14:00 para evitar la avalancha del almuerzo.
@@ -22,7 +22,7 @@ faq:
 
 Más que un restaurante, esto es un barrio entero bajo un mismo techo. Tekka Centre es un pilar de Little India desde hace más de un siglo: el mercado en sí se remonta a 1915, aunque se trasladó al edificio actual de dos plantas en 1982.
 
-En la planta baja hay un mercado húmedo, con pescado sobre hielo, pollos enteros y montañas de okra y hojas de curry. Arriba es donde realmente se come: un extenso centro de puestos de comida (hawker centre) que ha alimentado a este barrio durante generaciones.
+En la planta baja hay un mercado húmedo, con pescado sobre hielo, pollos enteros y montañas de okra y hojas de curry. En esa misma planta hay un amplio centro de puestos de comida (hawker centre) cuyos puestos llevan generaciones dando de comer al barrio. En la planta de arriba están las tiendas.
 
 ## Cómo llegar
 
@@ -42,7 +42,7 @@ Busca:
 - **Rojak y popiah**: opciones frescas y refrescantes si los curris resultan demasiado intensos
 - **Arroz económico chino**: para quien en tu grupo prefiera algo más sencillo
 
-No esperes servicio de mesa. Pide en el mostrador del puesto, toma un número o espera a que llamen tu nombre, y lleva tú mismo la bandeja de vuelta si no hay personal de limpieza cerca.
+No esperes servicio de mesa. Pide en el mostrador del puesto, toma un número o espera a que te llamen por tu nombre y, cuando termines de comer, lleva la bandeja y la vajilla a un punto de devolución. Es la norma en los centros de puestos de comida de Singapur, incluso cuando hay personal de limpieza cerca.
 
 ## Cuándo ir
 

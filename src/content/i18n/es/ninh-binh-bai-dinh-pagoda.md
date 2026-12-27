@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ninh-binh-bai-dinh-pagoda
-srcHash: '96171928f790'
+srcHash: 'cdc63ef10121'
 title: 'Pagoda de Bai Dinh: guía de viaje de Ninh Binh (4.8★)'
-description: En las afueras del distrito de Hoa Lu, en Ninh Binh, la pagoda de Bai Dinh es el mayor complejo budista de Vietnam y abre todos los días de 7:00 a 17:30. Con una valoración de 4.8★ (25,334 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En las afueras del distrito de Hoa Lu, en Ninh Binh, se levanta la pagoda de Bai Dinh, el mayor complejo budista de Vietnam, que abre todos los días de 7:00 a 17:30. Conviene reservarle media jornada. La subida se hace en carrito de golf o en vehículo eléctrico, y después hay que contar con una hora o más para recorrer a pie los salones de los grandes budas y la galería de los 500 arhats. Lo ideal es llegar justo a la hora de apertura o después de las 15:00, porque a media mañana los autobuses turísticos llenan los patios.
+description: Situada en el barrio de Tay Hoa Lu, en la provincia de Ninh Binh, la pagoda de Bai Dinh es el mayor complejo budista de Vietnam y abre todos los días de 7:00 a 17:30. Con una valoración de 4.8★ (25,334 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: En el barrio de Tay Hoa Lu, en la provincia de Ninh Binh, se levanta la pagoda de Bai Dinh, el mayor complejo budista de Vietnam, que abre todos los días de 7:00 a 17:30. Conviene reservarle media jornada. La subida se hace en carrito de golf o en vehículo eléctrico, y después hay que contar con una hora o más para recorrer a pie los salones de los grandes budas y la galería de los 500 arhats. Lo ideal es llegar justo a la hora de apertura o después de las 15:00, porque a media mañana los autobuses turísticos llenan los patios.
 faq:
   - q: ¿Cuánto tiempo hay que dedicar a la pagoda de Bai Dinh?
     a: Para ver los salones principales y la galería hacen falta al menos 2 horas. Si además quiere subir a la estupa de la cima para contemplar el valle, calcule unas 3.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Quien espere un templo rural apacible se llevará una sorpresa: Bai Dinh es un monumento a la grandiosidad del tamaño de una montaña. El complejo se extiende por una ladera de piedra caliza de Hoa Lu y acumula varios récords del Sudeste Asiático. Aquí se encuentran el buda de bronce más alto fundido en Vietnam, la campana más grande y la galería de estatuas de arhats más larga.
+Quien espere un templo rural apacible se llevará una sorpresa: Bai Dinh es un monumento a la grandiosidad del tamaño de una montaña. El complejo se extiende por una ladera de piedra caliza de Tay Hoa Lu y acumula varios récords del Sudeste Asiático, entre ellos el buda de bronce más alto fundido en Vietnam, la campana más grande y la galería de estatuas de arhats más larga.
 
 Antes que cualquier emoción espiritual, lo que impresiona es la escala. Solo el patio principal podría albergar un campo de fútbol. A ambos lados lo flanquean pasarelas con columnas que parecen no tener fin.
 
@@ -32,7 +32,7 @@ Bai Dinh está a unos 15 km al noroeste de la ciudad de Ninh Binh. Desde la esta
 
 Como Trang An y la antigua capital de Hoa Lu quedan a solo 10-15 minutos en coche, la mayoría de los visitantes las incluye en la misma excursión de un día.
 
-Si no conduce usted mismo, lo más sencillo es alquilar una moto o contratar una excursión de un día desde Ninh Binh o desde las casas de huéspedes de Tam Coc. Ni el tren ni el autobús público le dejarán cerca.
+Si no conduce usted mismo, lo más sencillo es alquilar una moto o contratar una excursión de un día desde Ninh Binh o desde las casas de huéspedes de Tam Coc. Ningún tren pasa cerca de la pagoda.
 
 ## Qué ver
 
@@ -51,7 +51,7 @@ Para recorrer bien el complejo, calcule al menos dos horas. Si va a subir a la e
 
 Bai Dinh abre todos los días de 7:00 a 17:30. Aquí la hora elegida importa más que en casi cualquier otro lugar de Ninh Binh.
 
-Los autobuses turísticos suelen llegar a media mañana y de nuevo después de comer, y entonces se llenan los patios y la cola del vehículo eléctrico. Si llega a las 7:00 en punto o después de las 15:00, encontrará los salones mucho más despejados.
+Los autobuses turísticos suelen llegar a media mañana y de nuevo después de comer, y entonces se llenan los patios y la cola del vehículo eléctrico. Llegue a las 7:00 en punto para disfrutar de una visita más tranquila que incluya la estupa. Si se limita a los salones principales y la galería, también puede llegar entre las 15:00 y las 15:30, ya que las puertas cierran a las 17:30.
 
 Desde el Año Nuevo lunar hasta el tercer mes lunar (aproximadamente de febrero a abril) se celebra la temporada de festividades. En esas fechas, Bai Dinh se convierte en uno de los centros de peregrinación más concurridos del norte de Vietnam. El ambiente es precioso, pero las aglomeraciones son agotadoras. Si quiere contemplar las estatuas con calma, evite esos meses.
 

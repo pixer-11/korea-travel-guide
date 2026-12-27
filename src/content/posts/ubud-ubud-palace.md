@@ -45,40 +45,21 @@ place:
 tags:
   - ubud
   - historic site
-quickAnswer: >-
-  Ubud Palace (Puri Saren Agung) sits right on Jalan Raya Ubud, at the town's
-  main crossroads, and it's open daily from 7am to 5pm with free entry to the
-  outer courtyards. It's one of Bali's most-visited sights, so go right at 7am
-  or after 4pm to see the carved gateways without a tour group in every photo.
-  In the late afternoon, ticketed Balinese dance performances take place in the
-  courtyard, usually starting around 4pm.
+quickAnswer: Ubud Palace (Puri Saren Agung) sits right on Jalan Raya Ubud, at the town's main crossroads, and it's open daily from 7am to 5pm with free entry to the outer courtyards. It's one of Bali's most-visited sights, so go right at 7am or after 4pm to see the carved gateways without a tour group in every photo. In the evening, a ticketed Legong dance performance takes over the courtyard from 7:30pm to 8:30pm.
 faq:
   - q: What are Ubud Palace's opening hours?
-    a: >-
-      It's open daily from 7am to 5pm for daytime courtyard visits. Dance
-      performances are a separate ticketed event held in the late afternoon,
-      usually starting around 4pm, before the palace closes at 5pm.
+    a: It's open daily from 7am to 5pm for daytime courtyard visits. The Legong dance performance is a separate ticketed event held from 7:30pm to 8:30pm, after daytime visits have ended.
   - q: Is there an entrance fee?
-    a: >-
-      Walking through the outer courtyards during the day is free. Dance
-      performances require a ticket bought at a booth near the entrance shortly
-      before showtime; confirm the current price on arrival.
+    a: Walking through the outer courtyards during the day is free. Dance performances require a ticket bought at a booth near the entrance shortly before showtime; confirm the current price on arrival.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at 7am when it opens or in the last hour before 5pm closing.
-      Midday, roughly 11am to 2pm, is when tour groups pack the courtyard most.
+    a: Go right at 7am when it opens or in the last hour before 5pm closing. Midday, roughly 11am to 2pm, is when tour groups pack the courtyard most.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 20 to 30 minutes on a daytime walk-through. If you
-      stay for a dance performance, budget about an hour plus arrival time.
+    a: Most visitors spend 20 to 30 minutes on a daytime walk-through. If you come back for a dance performance, budget about an hour plus arrival time.
   - q: What's nearby if I want to combine this with other sights?
-    a: >-
-      Ubud Market sits directly across the street, and Puri Lukisan Museum is
-      about a 5-minute walk west. Central Ubud's shops and cafes along Jalan
-      Raya Ubud are all within easy walking distance.
+    a: Ubud Market sits directly across the street, and Puri Lukisan Museum is about a 5-minute walk west. Central Ubud's shops and cafes along Jalan Raya Ubud are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-27'
 ---
 
 Ubud Palace occupies the corner where Jalan Raya Ubud meets Jalan Suweta, and it functions as both a functioning royal residence and an open courtyard you can walk into for free during the day. The Sukawati royal family, descendants of the Ubud kings, still lives in part of the complex, which is why some inner buildings stay roped off while the front pavilions remain open to anyone who wanders in off the street.
@@ -93,9 +74,9 @@ A large banyan tree shades one corner of the grounds, and hibiscus and frangipan
 
 ## Evening dance performances
 
-Come back before the palace closes and it turns into a stage. Balinese dance troupes perform in the courtyard some afternoons, typically starting around 4pm, with legong and barong dance among the pieces most commonly staged here.
+Come back in the evening and the palace turns into a stage. The Legong dance performance runs from 7:30pm to 8:30pm in the courtyard.
 
-Tickets are sold at a booth near the entrance shortly before showtime rather than online, and prices have stayed modest by Western standards, though it's worth confirming the current rate and that afternoon's program when you arrive. Performances usually run about an hour, with gamelan musicians seated to one side of the courtyard.
+Tickets are sold at a booth near the entrance shortly before showtime rather than online, and it's worth confirming that evening's programme when you arrive. Performances usually run about an hour, with gamelan musicians seated to one side of the courtyard.
 
 ## Timing your visit around the crowds
 

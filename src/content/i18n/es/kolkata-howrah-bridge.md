@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-howrah-bridge
-srcHash: '4e1961cdcc00'
+srcHash: '49c9e836c4ea'
 title: 'Puente Howrah: Guía de viaje de Calcuta (4.6★)'
 description: 'El puente Howrah es el icónico puente cantilever de Calcuta, construido en 1943 sobre el río Hooghly, abierto las 24 horas y que se disfruta mejor al amanecer o desde un ferry fluvial que a pie entre el tráfico. 4.6★ (137,055 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El puente Howrah es el icónico puente cantilever de Calcuta, construido en 1943 sobre el río Hooghly, abierto las 24 horas y que se disfruta mejor al amanecer o desde un ferry fluvial que a pie entre el tráfico. Es un lugar sumamente visitado, así que los fines de semana durante el día (con mayor afluencia aproximadamente de 9am a 10pm) es cuando hay más gente. Dedícale entre 30 y 60 minutos, más si añades un paseo en barco o una caminata por el mercado de flores de Mullick Ghat, justo debajo del puente.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al puente Howrah en transporte público?
     a: Toma la Línea Verde del metro de Calcuta (Kolkata Metro) hasta Howrah, junto a la estación de tren al pie del extremo occidental del puente. Desde el lado de la ciudad, baja en Mahakaran, en la misma línea, y camina entre 20 y 25 minutos hasta el extremo oriental.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Los fines de semana se llena aproximadamente entre las 9am y las 10pm, así que procura ir a primera hora de la mañana, justo después del amanecer, o al anochecer, para una visita más tranquila y con mejor ambiente.
+    a: Ve a primera hora de la mañana, justo después del amanecer, para disfrutar de una visita más tranquila y con más encanto. Al anochecer se ilumina el puente, pero los fines de semana hay mucha gente aproximadamente desde las 9am hasta las 10pm.
   - q: ¿Puedo tomar fotos en el puente?
     a: No se recomienda fotografiar desde la propia calzada del puente, y el tráfico no se detiene por los peatones. Las mejores vistas se consiguen desde un ferry en el río Hooghly o desde el Millennium Park, en la orilla.
   - q: ¿Cuánto tiempo debería planear pasar aquí?
@@ -32,7 +32,7 @@ Ese volumen es precisamente el atractivo. No es un monumento silencioso, sino un
 
 Remaches del tamaño de un puño sostienen vigas pintadas de gris acero contra un cielo a menudo cubierto por la bruma del río. Abajo, en la orilla de Calcuta, el mercado de flores de Mullick Ghat derrama color y aroma sobre los escalones: caléndulas, jazmines y rosas apilados en canastas desde antes del amanecer.
 
-Los ferris avanzan a motor sobre las aguas marrones, y sus bocinas se suman al bullicio general. Carretas tiradas a mano, taxis amarillos y tranvías se abren paso unos entre otros en la calzada de arriba.
+Los ferris avanzan a motor sobre las aguas marrones, y sus bocinas se suman al bullicio general. Las carretas tiradas a mano y los taxis amarillos se abren paso entre sí en la estrechez de la calzada de arriba.
 
 - Mejor ángulo para fotos: desde un ferry o desde el lado del Millennium Park, no desde el propio puente
 - Lleva tapones para los oídos si te molesta el ruido del tráfico; es constante
@@ -58,7 +58,7 @@ Los meses de invierno (de noviembre a febrero) son más cómodos para quedarse u
 
 Nadie pasea por el puente Howrah como si fuera un tranquilo paseo junto al río; es un cruce, no un parque. Los locales caminan con determinación, se mantienen al borde de la zona peatonal y no se detienen a mitad del puente para tomar fotos.
 
-Como se trata de un lugar muy popular y con mucho tráfico, el verdadero truco está en evitar la multitud, más que en buscar un ángulo secreto. Evita el ajetreo del fin de semana durante el día y ve mejor a primera hora de la mañana o después del anochecer.
+Como se trata de un lugar muy popular y con mucho tráfico, el verdadero truco está en evitar la multitud, más que en buscar un ángulo secreto. Evita el ajetreo del fin de semana y ve con las primeras luces del día.
 
 - Toma un breve paseo en ferry desde Armenian Ghat o Fairlie Place: así consigues la clásica vista de postal sin tener que lidiar con el gentío a pie
 - Paga los ferris o rickshaws en efectivo; llevar billetes pequeños agiliza el pago

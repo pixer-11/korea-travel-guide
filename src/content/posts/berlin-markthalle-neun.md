@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJvaZWgElOqEcRElWjL2P9AZg
   name: Markthalle Neun
-  address: 'Eisenbahnstraße 42/43, 10997 Berlin, Germany'
+  address: Eisenbahnstraße 42/43, 10997 Berlin, Germany
   rating: 4.4
   userRatingsTotal: 20428
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10953314371184579858&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10953314371184579858&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 52.502134999999996
   lng: 13.4315988
   phone: +49 30 61073473
-  openingHours:
-    - 'Monday: 9:00 AM – 8:00 PM'
-    - 'Tuesday: 9:00 AM – 8:00 PM'
-    - 'Wednesday: 9:00 AM – 8:00 PM'
-    - 'Thursday: 9:00 AM – 10:00 PM'
-    - 'Friday: 9:00 AM – 8:00 PM'
-    - 'Saturday: 9:00 AM – 8:00 PM'
-    - 'Sunday: Closed'
   busyness:
     updated: 2026-10-09T00:00:00.000Z
     weekdayQuiet:
@@ -58,42 +49,33 @@ place:
       - 17
       - 18
     venueId: ven_675a413950324c6a576c45526345714f6c4567575a61764a496843
+  openingHours:
+    - 'Monday: 8:00 AM – 8:00 PM'
+    - 'Tuesday: 8:00 AM – 8:00 PM'
+    - 'Wednesday: 8:00 AM – 8:00 PM'
+    - 'Thursday: 8:00 AM – 10:00 PM'
+    - 'Friday: 8:00 AM – 8:00 PM'
+    - 'Saturday: 8:00 AM – 8:00 PM'
+    - 'Sunday: Closed'
+  hoursSource: https://markthalleneun.de/ueber/faq
 tags:
   - berlin
   - local market
-quickAnswer: >-
-  Markthalle Neun is a 19th-century brick market hall on Eisenbahnstraße in
-  Berlin's Kreuzberg, a five-minute walk from Görlitzer Bahnhof (U1/U3), filled
-  with food stalls, producers and long shared tables. Weekdays are the quiet
-  side of the week, while Saturdays are busiest from 11am to 7pm. It opens 9am
-  to 8pm Monday to Saturday, stays open until 10pm on Thursday for the evening
-  street-food crowd, and is closed on Sunday.
+quickAnswer: Markthalle Neun is a 19th-century brick market hall on Eisenbahnstraße in Berlin's Kreuzberg, a five-minute walk from Görlitzer Bahnhof (U1/U3), filled with food stalls, producers and long shared tables. Weekdays are the quiet side of the week, while Saturdays are busiest from 11am to 7pm. It opens from 8am to 8pm Monday to Saturday, stays open until 10pm on Thursday for the evening street-food crowd, and is closed on Sunday.
 faq:
   - q: When is the quietest time to visit Markthalle Neun?
-    a: >-
-      Weekdays are the quiet side of the week, with the calmest window in the forecast
-      at 9am–9pm, so any opening hour from Monday to Friday works well. Avoid
-      Saturday between 11am and 7pm, which is the busiest stretch.
+    a: Weekdays are the quiet side of the week, with the calmest window from 9am to 8pm, except on Thursdays when Street Food Thursday starts at 5pm. Avoid Saturday between 11am and 7pm, which is the busiest stretch.
   - q: Is Markthalle Neun open on Sunday?
-    a: >-
-      No. It's closed on Sunday. It opens 9am–8pm Monday to Saturday, and until
-      10pm on Thursday.
+    a: No. It's closed on Sunday. It opens from 8am to 8pm Monday to Saturday, and until 10pm on Thursday.
   - q: What's the nearest U-Bahn station?
-    a: >-
-      Görlitzer Bahnhof on the U1 and U3 is about a five-minute walk. Kottbusser
-      Tor (U1, U3, U8) is a longer walk that also works.
+    a: Görlitzer Bahnhof on the U1 and U3 is about a five-minute walk. Kottbusser Tor (U1, U3, U8) is a longer walk that also works.
   - q: What happens on Thursday evenings?
-    a: >-
-      The hall stays open until 10pm for its evening street-food session, so
-      Thursday nights are deliberately busy. Check the official website for that
-      week's programme.
+    a: Street Food Thursday runs from 5pm to 10pm, so Thursday nights are deliberately busy. Check the official website for that week's programme.
   - q: How much time should I plan?
-    a: >-
-      About an hour for a meal and a lap of the stalls. Plan for two or more on
-      a Thursday evening or if you're also shopping for groceries.
+    a: About an hour for a meal and a lap of the stalls. Plan for two or more on a Thursday evening or if you're also shopping for groceries.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-27'
 ---
 
 Iron columns hold up a roof of skylights over rows of wooden stalls. The hall is one long, high room, with produce, bread and cheese at the counters and plates of food passing between them to communal tables. This is Markthalle Neun, the ninth of the municipal market halls Berlin built in the 1890s. It still does the job it was built for: people come here to buy and eat food.
@@ -116,9 +98,9 @@ There's no point in driving. Street parking in the Kiez is tight and the U-Bahn 
 
 ## When the hall is calm and when it isn't
 
-The schedule is simple: 9am to 8pm Monday to Saturday, with Thursday running until 10pm. **Sunday it is closed**, which catches out plenty of weekend visitors.
+The hall opens from 8am to 8pm Monday to Saturday, with Thursday running until 10pm. **Sunday it is closed**, which catches out plenty of weekend visitors.
 
-The weekday crowd forecast shows the quietest stretch running 9am–9pm. In practice, that means any hour the doors are open from Monday to Friday is comfortable. Saturday is the problem. Try not to arrive between 11am and 7pm, when the aisles fill and the tables are hard to come by. If Saturday is your only day, come at the 9am opening for coffee and bread or slip in for the last hour.
+The quietest weekday stretch runs from 9am to 8pm, except on Thursdays. On Thursdays, aim to arrive before the street-food session starts at 5pm. Saturday is the problem. Try not to arrive between 11am and 7pm, when the aisles fill and the tables are hard to come by. If Saturday is your only day, come at 10am when the main producer market opens, before the aisles fill up at 11am. The market finishes at 6pm.
 
 Thursday is a special case. The late opening is built around the evening street-food session that made the hall famous. Thursday daytime is calm, but the evening is lively by design. Check the official site for what's running that week.
 
@@ -134,13 +116,13 @@ A few habits will make it smoother:
 - **Clearing up:** take your plates and glasses back rather than leaving them on the table.
 - **Language:** English works at almost every stall. "Einmal, bitte" (one, please) and pointing will get you the rest of the way.
 
-Prices are posted at each stall. Look at the boards before you queue, because some counters are snack-sized and others are a full meal.
+Prices are posted at each stall. Look at the boards before you queue, because some counters serve snacks and others offer a full meal.
 
 ## The shopping side of the hall
 
 Many visitors come only for lunch. The producer stalls are what set the hall apart. Bread, cheese, vegetables, meat and dry goods are sold to people doing their weekly shopping. On a weekday morning it's the neighbourhood's own market, and some visitors miss that side of it.
 
-If you're staying somewhere with a kitchen, shop here instead of at a supermarket. Even without one, a loaf and some cheese make a picnic for later. Opening times for individual stalls vary within the hall's hours, so the earlier you come, the more you'll find open.
+If you're staying somewhere with a kitchen, shop here instead of at a supermarket. Even without one, a loaf and some cheese make a picnic for later. Opening times for individual stalls vary within the hall's hours. Regular daytime food service runs from 11:30am to 6pm Monday to Saturday.
 
 ## Around the Wrangelkiez afterwards
 

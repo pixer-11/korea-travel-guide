@@ -43,7 +43,7 @@ faq:
   - q: How do I get to Pucará de Tilcara from Purmamarca?
     a: 'Drive or take a regional bus about 25 km north on Ruta Nacional 9 to Tilcara, roughly half an hour. From the town centre it''s about a 1 km walk: cross the bridge over the Río Huasamayo and follow the road uphill to the entrance.'
   - q: Is Pucará de Tilcara open on Mondays?
-    a: No. It is closed on Mondays and opens 9am–6:30pm from Tuesday to Sunday. Hours can change with the season and on holidays, so check the official page before you go.
+    a: No. It is closed on Mondays and opens from 9am to 6:30pm Tuesday to Sunday. Last admission is at 5:15pm. Hours can change with the season and on holidays, so check the official page before you go.
   - q: How long should I spend there?
     a: Allow 1.5–2 hours to walk the ruins, the summit monument and the botanical garden, then around 45 minutes for the archaeological museum on Tilcara's plaza.
   - q: When is the best time to visit?
@@ -52,12 +52,12 @@ faq:
     a: Tilcara is at about 2,460 m and the site involves climbing uphill on gravel. Walk slowly, drink water and take sun protection, because there's very little shade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-27'
 ---
 
 ## A town of stone above the river
 
-Low stone walls cover the whole hill. They rise in terraces above the junction of the Río Grande and the Río Huasamayo, laid in the same grey-brown rock as the slope. Narrow paths run between them, linking rooftless houses, corrals and open patios. Tall cardón cacti stand among the ruins, some of them taller than the walls.
+Low stone walls cover the whole hill. They rise in terraces above the junction of the Río Grande and the Río Huasamayo, laid in the same grey-brown rock as the slope. Narrow paths run between them, linking roofless houses, corrals and open patios. Tall cardón cacti stand among the ruins, some of them taller than the walls.
 
 This was a fortified settlement, a *pucará* in Quechua. The Omaguaca peoples of the Quebrada de Humahuaca built it and lived here long before the Spanish arrived. The site sits on a natural rise with a clear view up and down the valley. Once you reach the top, it is easy to see why it was chosen.
 
@@ -81,21 +81,21 @@ From Tilcara's centre the pucará is about a kilometre's walk. You head south-we
 
 ## Timing your climb
 
-Plan on 1.5–2 hours to walk the hill without hurrying. The site opens 9am–6:30pm from Tuesday to Sunday and closes on Mondays. Times can change with the season and on holidays, so check the official page before you set out.
+Plan on 1.5–2 hours to walk the hill without hurrying. The site opens from 9am to 6:30pm Tuesday to Sunday and closes on Mondays. Last admission is at 5:15pm. Times can change with the season and on holidays, so check the official page before you set out.
 
 The Monday closure catches out a lot of people on a Quebrada road trip. If you're staying in Purmamarca, give Monday to the Cerro de los Siete Colores or the Salinas Grandes and visit Tilcara on another day.
 
-From December to March is the rainy season. Afternoon storms often build over the mountains, so a morning visit is the safer choice. Through the dry winter months the skies are clear, but the wind on the summit can be cold.
+From December to March is the rainy season. The visitor circuit closes when it rains. Afternoon storms often build over the mountains, so a morning visit is the safer choice. Through the dry winter months the skies are clear, but the wind on the summit can be cold.
 
 ## Getting around the ticket office and the crowds
 
-This is one of the busiest stops in the Quebrada. Day tours from Jujuy and Salta regularly include it, so don't expect it to yourself. Arriving right at 9am usually puts you on the hill before the tour vans come up from the south. Late afternoon is often calmer too, once the day-trippers have moved on.
+This is one of the busiest stops in the Quebrada. Day tours from Jujuy and Salta regularly include it, so don't expect it to yourself. Arriving right at 9am usually puts you on the hill before the tour vans come up from the south. Late afternoon is often calmer too, once the day-trippers have moved on, but arrive before last admission at 5:15pm.
 
 - **Buying tickets:** there is a ticket booth at the entrance, and the current prices are posted there. Argentine residents and foreign visitors are usually charged different rates, so carry your passport.
 - **Paying:** card payment in the Quebrada can be unreliable, so ask at the booth what they accept before you queue.
 - **The museum:** the Museo Arqueológico on the plaza in Tilcara holds finds from the site. Ask whether your ticket covers both, and keep it until you've seen each.
 - **On the hill:** stay on the marked paths and don't climb on the walls. Even the rebuilt sections stand on original foundations.
-- **Guides:** you may be offered a local guide near the entrance. Agree what's covered and the fee before you start.
+- **Guides:** the university's guided visits have to be booked online. You can also walk round on your own on opening days.
 
 ## Making a day of Tilcara
 

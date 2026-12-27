@@ -75,7 +75,7 @@ faq:
   - q: When is the quietest time to visit Kings Park?
     a: On weekdays, 7am to 8am is usually the quietest hour. On weekends only 7am–8am is calm. Avoid weekends between 9am and 10pm, the busiest stretch.
   - q: Is Kings Park open at night?
-    a: Yes. The park is open 24 hours every day, and sunset and evening views from the Fraser Avenue lookout are popular. Paths through the bushland are best walked in daylight.
+    a: Yes. The park is open 24 hours every day, and sunset and evening views from the Fraser Avenue lookout are popular. The Federation Walkway opens daily from 9am to 5pm. Paths through the bushland are best walked in daylight.
   - q: How do I get to Kings Park from Perth CBD?
     a: Walk west up St Georges Terrace and Mount Street, or climb Jacob's Ladder off Cliff Street. Transperth bus route 935 also runs from the city. Check the Transperth journey planner for current stops.
   - q: How long should I spend at Kings Park?
@@ -84,7 +84,7 @@ faq:
     a: Roughly August to October. The Kings Park Festival in September is built around the flowering season. Check the official Kings Park website for each year's dates.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## A city park that is mostly bush
@@ -109,11 +109,11 @@ This is where Perth holds its Anzac Day Dawn Service on 25 April, one of the lar
 
 ## Into the canopy: the Federation Walkway
 
-The Lotterywest Federation Walkway is the best-known route through the Botanic Garden. A path leads to a glass-and-steel bridge that arches through the crowns of a stand of eucalypts. Below you are the gardens. Through the leaves you look across the river.
+The Lotterywest Federation Walkway is the best-known route through the Botanic Garden. It opens daily from 9am to 5pm. A path leads to a glass-and-steel bridge that arches through the crowns of a stand of eucalypts. Below you are the gardens. Through the leaves you look across the river.
 
 Around it, the Western Australian Botanic Garden is planted with flora from across the state. Gardens are grouped by region and habitat, so in an hour you move from Kimberley species to the southwest's banksias and kangaroo paws. Signs name the plants. Few botanic gardens anywhere focus this closely on a single state's native plants.
 
-Allow one to two hours for the walkway and garden loop. Add more time if you have children: the Rio Tinto Naturescape area is built for climbing, creek-wading and getting muddy.
+Allow one to two hours for the walkway and garden loop. Add more time if you have children, as the Rio Tinto Naturescape area is built for climbing, creek-wading and getting muddy. Naturescape closes on Mondays, on public holidays, throughout February and in dangerous weather. On opening days, hours are from 8:30am to 12:30pm in January, March, November and December, and from 9am to 4pm from April to October.
 
 ## The boab that came south
 
@@ -129,7 +129,7 @@ The park is close to the city but sits well above it. Your options:
 
 - **On foot from the CBD:** walk west along St Georges Terrace and up Mount Street. Fitness-minded locals climb Jacob's Ladder, a steep public staircase off Cliff Street, and then continue up into the park.
 - **By bus:** Transperth route 935 runs from the city to the park. Check Transperth's journey planner for current stops and timetables.
-- **By car:** there is parking along Fraser Avenue and at other car parks in the park. Read the signs on arrival, because parking rules and payment differ between areas.
+- **By car:** there is parking along Fraser Avenue and at other car parks in the park. Parking is free, but time limits differ between areas, so read the signs on arrival.
 
 Entry to the park itself is free. Paid tours or events, where they exist, are listed on the official Kings Park website.
 
@@ -137,7 +137,7 @@ Entry to the park itself is free. Paid tours or events, where they exist, are li
 
 Locals use Kings Park as a backyard, and fitting in is simple.
 
-- **Bring a picnic.** The lawns near Fraser Avenue and the Synergy Parkland fill with rugs, eskies and birthday parties. Public barbecues are dotted around the picnic areas. Clean the plate when you finish, because the next family is usually waiting.
+- **Bring a picnic.** The lawns near Fraser Avenue and May Drive Parkland fill with rugs, eskies and birthday parties. The Arthur Fairall Playground at May Drive Parkland has closed permanently. Public barbecues are dotted around the picnic areas. Clean the plate when you finish, because the next family is usually waiting.
 - **Treat the memorials as memorials.** People do not picnic, play music or climb at the Cenotaph or the Eternal Flame. Hats off and voices down feel natural there.
 - **Stay on the bush trails.** The bushland is fragile, and in warmer months snakes are part of it. Keep to marked paths, especially with children.
 - **Come up for sunset.** On fine evenings people gather at the Fraser Avenue lookout and along the escarpment as the light changes over the river and the city lights come on.
@@ -149,6 +149,6 @@ The cafés and restaurant on Fraser Avenue are handy for coffee. Prices are on t
 
 The park never closes, so timing is about crowds, not locked gates. On weekdays the park tends to be quietest from 7am to 8am and busiest from 12pm to 1pm. Outside that lunch hour, parking is usually easier and the bridge less crowded than on weekends.
 
-Weekends are a different story. Only 7am–8am is calm. From 9am to 10pm the weekend crowd is out, the lawns are full, Fraser Avenue parking is tight, and the Federation Walkway queues at its narrow points.
+Weekends are a different story. Only 7am–8am is calm. From 9am to 10pm the weekend crowd is out, the lawns are full and Fraser Avenue parking is tight. Queues form at the narrow points of the Federation Walkway until it closes at 5pm.
 
-If you only have a Saturday or Sunday, go early: be on Fraser Avenue by 7am for the view, walk the bridge before 8am, and leave as the picnic crowd arrives. Otherwise, choose a weekday. You will get the same river, the same boab and much more room.
+If you only have a Saturday or Sunday, go early. Be on Fraser Avenue by 7am for the view, then walk the bridge when it opens at 9am. Otherwise, choose a weekday. You will get the same river, the same boab and much more room.

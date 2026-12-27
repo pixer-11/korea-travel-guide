@@ -1,6 +1,6 @@
 ---
 title: 'Government Museum: Chennai Travel Guide (4.3★)'
-description: The Government Museum in Egmore is Chennai's best repository of Chola bronzes, stone sculpture and natural history, and it's open daily 10:30am–6:30pm except Fridays. 4.3★ (20,375 reviews). What visitors say, hours, and tips.
+description: The Government Museum in Egmore is Chennai's best repository of Chola bronzes, stone sculpture and natural history, usually open 10:30am–6:30pm except Fridays. 4.3★ (20,375 reviews). What visitors say, hours, and tips.
 country: India
 region: Chennai
 category: attraction
@@ -58,10 +58,10 @@ place:
 tags:
   - chennai
   - top attraction
-quickAnswer: The Government Museum in Egmore is Chennai's best repository of Chola bronzes, stone sculpture and natural history, and it's open daily 10:30am–6:30pm except Fridays. Aim for the last hour before closing (5–6pm) when it's quietest. Weekends get packed from 11am to 5pm. Budget two to three hours to cover the bronze gallery, the main Bronze/Sculpture galleries in the Pantheon Road complex, and the National Art Gallery next door.
+quickAnswer: The Government Museum in Egmore is Chennai's best repository of Chola bronzes, stone sculpture and natural history, usually open 10:30am–6:30pm except Fridays. Aim for 5pm to 6pm when it's quietest. Weekends get packed from 11am to 5pm. Budget two to three hours to cover the Bronze and Sculpture galleries in the Pantheon Road complex and the National Art Gallery next door.
 faq:
   - q: What are the opening hours?
-    a: 10:30am–6:30pm every day except Friday, when the museum is closed entirely.
+    a: The museum opens from 10:30am to 6:30pm except on Fridays, Deepavali, Pongal, 26 January, 15 August and 2 October.
   - q: When is the quietest time to visit?
     a: Between 5pm and 6pm, on both weekdays and weekends, right before closing. Weekends from 11am to 5pm are the busiest and worth avoiding if you can.
   - q: How long should I spend there?
@@ -72,7 +72,7 @@ faq:
     a: Yes, the bronze gallery alone is considered one of the best collections of Chola-era bronzes anywhere, and it pairs easily with a stop at nearby Egmore's colonial-era railway station architecture.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -94,7 +94,7 @@ Don't try to see everything. The museum has multiple standalone galleries and mo
 Prioritize:
 
 - The **Bronze Gallery**, Chola, Pallava and Vijayanagara-era bronzes, including several Nataraja and Ardhanarishvara castings
-- The **Sculpture Gallery**, Amaravati marble reliefs and early Buddhist stonework
+- The **Sculpture Gallery**, with the Amaravati limestone reliefs and early Buddhist stonework
 - The **National Art Gallery** building next door, Mughal miniatures and Tanjore paintings, housed in a striking Indo-Saracenic red building with a tiled dome
 - The **anthropology section**, Tamil Nadu's tribal artifacts and archaeological finds, less crowded and often overlooked
 
@@ -102,22 +102,22 @@ The children's section and natural history galleries are worth a pass if you've 
 
 ## When to go
 
-The museum is closed every Friday, so don't plan around it, this trips up a lot of first-time visitors who assume it runs daily.
+The museum is closed every Friday, which trips up a lot of first-time visitors who assume it runs daily. It also closes on Deepavali, Pongal, 26 January, 15 August and 2 October.
 
-On the days it's open, foot traffic builds steadily and weekends get genuinely crowded between 11am and 5pm, with school groups and families filling the sculpture and bronze halls. The quietest stretch, weekday or weekend, is the last hour before closing, 5pm to 6pm, galleries empty out and you can actually stand in front of the Nataraja bronzes without a crowd.
+On the days it's open, foot traffic builds steadily and weekends get genuinely crowded between 11am and 5pm, with school groups and families filling the sculpture and bronze halls. The quietest stretch, weekday or weekend, is from 5pm to 6pm, when galleries empty out and you can actually stand in front of the Nataraja bronzes without a crowd.
 
-If you can only come on a weekend, arrive right at 10:30am opening or hold off until after 5pm.
+If you can only come on a weekend, arrive right at the 10:30am opening. Coming after 5pm is quieter too, but it leaves time for one or two galleries only.
 
 ## How to visit like a local
 
 Given how popular this museum is, the smartest move is timing, not avoidance. This isn't an under-the-radar spot, so plan to work around the crowds rather than expect to dodge them entirely.
 
 - **Go late.** The 5–6pm window before closing is measurably calmer than the 11am–5pm weekend crush.
-- **Buy tickets at the counter, not online**. There's no reliable official booking portal, and the queue moves fast outside peak hours.
+- **Buy tickets at the counter or online.** The museum has an online booking form, and the queue at the counter moves fast outside peak hours.
 - **Carry cash in small denominations** for the entrance fee and for the separate camera fee if you want to photograph inside; card payment isn't consistently available.
 - **Wear the museum down to size.** Locals who visit regularly tend to pick two or three galleries per trip rather than attempting the whole complex in one go. The bronze and sculpture halls alone can take over an hour if you read the labels.
-- Guides loiter near the entrance offering tours, agree a price upfront if you want one, or skip it and use the gallery placards, which are reasonably detailed in English.
-- The complex is spread across several buildings with courtyards between them, so wear shoes you don't mind walking in outdoors between galleries even though each hall itself is indoor and air-conditioned.
+- Guides loiter near the entrance offering tours. Agree a price upfront if you want one, or skip the tour and use the gallery placards, which are reasonably detailed in English.
+- The complex is spread across several buildings with courtyards between them, so wear shoes suitable for walking outdoors between galleries. The galleries themselves are indoors and air-conditioned.
 
 Confirm current entry fees and any camera charges at the gate, since these do shift over time and aren't worth guessing at in advance.
 

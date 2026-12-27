@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-jim-thompson-house-museum
-srcHash: '182863611023'
+srcHash: 'ede6c6728bb7'
 title: 'Museo Casa de Jim Thompson: guía de viaje de Bangkok (4.5★)'
 description: En el soi Kasem San 2, en el distrito bangkokiano de Pathum Wan y a pocos pasos de la estación National Stadium del BTS (salida 1), se alza el Museo Casa de Jim Thompson, un conjunto de casas tradicionales de teca. Con una valoración de 4.5★ (17,765 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: En el soi Kasem San 2, dentro del distrito de Pathum Wan, en Bangkok, se encuentra el Museo Casa de Jim Thompson, un conjunto de casas tradicionales de teca situado a un breve paseo de la estación National Stadium del BTS (salida 1). Por lo general abre todos los días de 10am a 5pm. Tanto entre semana como los fines de semana, la franja más tranquila suele ser de 10am a 11am. Las casas se recorren en una visita guiada de aproximadamente una hora.
@@ -45,14 +45,14 @@ La opción que le dejará más cerca es el tren elevado BTS.
 
 Por lo general, el museo abre todos los días de 10am a 5pm. Como el horario puede variar en festivos y a lo largo del año, consulte la web oficial si piensa ir a última hora de la tarde.
 
-## Sin zapatos y sin cámaras
+## Sin zapatos y sin flash
 
 Las casas tienen sus propias normas, y los guías se encargan de que se cumplan.
 
 - **Calzado:** antes de subir a las casas hay que descalzarse. Se puede ir en calcetines, aunque conviene tener cuidado, porque los suelos de teca son lisos y resbalan.
-- **Fotografía:** dentro de las casas está prohibido hacer fotos. En el jardín y desde las terrazas, en cambio, puede fotografiar sin restricciones.
+- **Fotografía:** dentro de la casa principal puede hacer fotos sin flash. No se permiten los selfis, los retratos ni las grabaciones de vídeo. En el jardín y desde las terrazas, en cambio, puede fotografiar sin restricciones.
 - **Cómo unirse a una visita:** las visitas salen por turnos y con un número limitado de personas. En el mostrador le asignarán un horario en su idioma y deberá esperar en el jardín hasta que llamen a su grupo.
 - **Cuándo ir:** se trata de uno de los pequeños museos más visitados de Bangkok. La franja más tranquila suele ser de 10am a 11am, de modo que, si llega a la apertura de las 10am, lo más probable es que le toque un grupo reducido.
 - **Vestimenta:** no se exige un código estricto, pero hay que subir escaleras y salvar umbrales. Es preferible llevar ropa cómoda que una falda ajustada.
 
-El precio de la entrada figura en la taquilla y en la web oficial. Deje el equipaje voluminoso en las taquillas habilitadas, ya que las estancias son estrechas y están llenas de objetos frágiles.
+El precio de la entrada figura en la taquilla y en la web oficial. Antes de entrar en la casa principal, debe dejar los bolsos y mochilas de más de 20 cm en las taquillas habilitadas, ya que las estancias son estrechas y están llenas de objetos frágiles.

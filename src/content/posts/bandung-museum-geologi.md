@@ -62,41 +62,26 @@ place:
 tags:
   - bandung
   - museum
-quickAnswer: >-
-  Museum Geologi in Bandung sits on Jl. Diponegoro in Cihaur Geulis, a short
-  becak or Grab ride from the city center near Gedung Sate. It's open 9am–3pm
-  Monday–Thursday, 9am–2pm weekends, closed Fridays, and weekends run busy the
-  entire 9am–2pm window, so a weekday morning is your best bet. Budget 60–90
-  minutes for the fossil and mineral halls alone.
+quickAnswer: Museum Geologi in Bandung sits on Jl. Diponegoro in Cihaur Geulis, a short becak or Grab ride from the city center near Gedung Sate. It's open from 9am to 3pm Monday to Thursday and from 9am to 2pm at weekends, except on national holidays and designated collective leave days. It's closed on Fridays, and weekends run busy the entire 9am–2pm window, so a weekday morning is your best bet. Budget 60–90 minutes for the whole museum.
 faq:
   - q: What are Museum Geologi's opening hours?
-    a: >-
-      9am–3pm Monday to Thursday, 9am–2pm Saturday and Sunday. It's closed all
-      day Friday.
+    a: 9am–3pm Monday to Thursday, 9am–2pm Saturday and Sunday. It's closed on Fridays, Indonesian national holidays and designated collective leave days.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings, especially Tuesday or Wednesday right after 9am opening,
-      beat the weekend crowds, which stay heavy from 9am–2pm straight through.
+    a: Weekday mornings, especially Tuesday or Wednesday right after 9am opening, beat the weekend crowds, which stay heavy from 9am–2pm straight through.
   - q: How do I get to Museum Geologi in Bandung?
-    a: >-
-      It's on Jl. Diponegoro in Cihaur Geulis, directly across from Gedung Sate.
-      Grab or Gojek from central Bandung is easiest; street parking is limited.
+    a: It's on Jl. Diponegoro in Cihaur Geulis, directly across from Gedung Sate. Grab or Gojek from central Bandung is easiest; street parking is limited.
   - q: How long should I plan for the visit?
-    a: >-
-      Most visitors spend 60–90 minutes covering the geology and paleontology
-      wings on the ground floor plus the upstairs mining exhibits.
+    a: Most visitors spend 60–90 minutes covering the geology and paleontology wings on the ground floor plus the upstairs mining exhibits.
   - q: What's nearby to combine with the museum?
-    a: >-
-      Gedung Sate is right across the street; it's easy to pair both in one
-      outing through the Cibeunying Kaler area.
+    a: Gedung Sate is right across the street; it's easy to pair both in one outing through the Cibeunying Kaler area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-27'
 ---
 
 ## What's inside a 1928 Dutch colonial hall
 
-Museum Geologi opened in 1928 as a research institute under Dutch colonial rule, and the building itself, a long Art Deco hall with high ceilings and tall shuttered windows, still does the cooling work air conditioning does elsewhere in Bandung. The ground floor west wing covers geology: rock and mineral specimens, volcanic models, and displays on Indonesia's tectonic setting along the Pacific Ring of Fire.
+Museum Geologi opened on 16 May 1929 under Dutch colonial rule, and the building itself, a long Art Deco hall with high ceilings and tall shuttered windows, still does the cooling work air conditioning does elsewhere in Bandung. The ground floor west wing covers geology: rock and mineral specimens, volcanic models, and displays on Indonesia's tectonic setting along the Pacific Ring of Fire.
 
 The east wing holds the paleontology collection: invertebrate fossils, then the vertebrate hall with a cast of a Tyrannosaurus skeleton and fossilized remains of Java Man (Homo erectus), found at Sangiran and Trinil. Upstairs covers mining history and the economic uses of minerals across Indonesia. Labels are in Bahasa Indonesia and English.
 
@@ -110,7 +95,7 @@ The address is Jl. Diponegoro No.57, in Cihaur Geulis, Kecamatan Cibeunying Kale
 
 ## Hours that trip people up
 
-Museum Geologi keeps a shorter week than most Bandung attractions. It's open 9am–3pm Monday through Thursday, then 9am–2pm on Saturday and Sunday, and closed entirely on Friday.
+Museum Geologi keeps a shorter week than most Bandung attractions. It's open from 9am to 3pm Monday to Thursday, then from 9am to 2pm on Saturday and Sunday. It's closed on Fridays, Indonesian national holidays and designated collective leave days.
 
 Weekends are the busiest stretch across the whole 9am–2pm window, with school groups and family outings filling the halls early and staying late. If you want breathing room around the dinosaur cast and Java Man fossils, go on a Tuesday or Wednesday morning instead.
 
@@ -118,7 +103,7 @@ Weekends are the busiest stretch across the whole 9am–2pm window, with school 
 
 This is one of Bandung's most-visited museums, so plan around the crowds rather than expecting to dodge them entirely. Weekday mornings, right after the 9am opening, are calmer than any weekend hour, since Saturday and Sunday stay packed straight through to closing at 2pm.
 
-Entry has historically been ticketed at a small fixed price at the front desk, cash preferred; confirm the current fee on arrival since it can shift. Guided explanations sometimes run for school groups but individual visitors mostly self-guide with the printed labels.
+Walk-in visitors must scan the reservation QR code and register before buying tickets. Groups of more than 20 must book in advance. Guided explanations sometimes run for school groups but individual visitors mostly self-guide with the printed labels.
 
 - Wear layers: the halls are cool but courtyards outside are not
 - Photography is generally allowed without flash near fossil casts

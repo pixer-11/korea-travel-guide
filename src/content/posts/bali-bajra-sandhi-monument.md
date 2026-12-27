@@ -64,35 +64,18 @@ quickAnswer: >-
   lawn.
 faq:
   - q: Where exactly is Bajra Sandhi Monument located?
-    a: >-
-      It's at Jl. Raya Puputan No.142, in Renon, Denpasar Selatan, a government
-      district in southern Denpasar, Bali. It stands in the middle of Lapangan
-      Puputan Margarana, the large public square.
+    a: It's at Jl. Raya Puputan No.142, in Renon, Denpasar Selatan, a government district in southern Denpasar, Bali. It stands in the middle of Lapangan Puputan Margarana, the large public square.
   - q: What are the opening hours?
-    a: >-
-      8am to 5pm Monday through Friday, 9am to 5pm on Saturday, and a later 10am
-      to 5pm start on Sunday. Plan around the later Sunday opening if that's
-      your visit day.
+    a: 8am to 5pm Monday through Friday, 9am to 5pm on Saturday, and a later 10am to 5pm start on Sunday. Plan around the later Sunday opening if that's your visit day. The museum closes for Nyepi, Bali's day of silence.
   - q: When is the quietest time to visit on weekends?
-    a: >-
-      Crowd patterns show the busiest weekend window is 10am–11am, so aim to
-      arrive between 12pm and 3pm instead, once the late-morning rush has
-      thinned out.
+    a: Crowd patterns show the busiest weekend window is 10am–11am, so aim to arrive between 12pm and 3pm instead, once the late-morning rush has thinned out.
   - q: How long should I plan for the visit?
-    a: >-
-      An hour is enough for most people: about 30-40 minutes to walk the full
-      diorama gallery inside and read the captions, plus a short climb to the
-      balcony and a walk around the surrounding park.
-  - q: >-
-      Is Bajra Sandhi Monument worth visiting if I'm staying in Kuta or
-      Seminyak?
-    a: >-
-      It's roughly 30-40 minutes away depending on traffic, so it works best
-      paired with another stop in Denpasar rather than as a standalone trip from
-      the beach areas.
+    a: 'An hour is enough for most people: about 30-40 minutes to walk the full diorama gallery inside and read the captions, plus a short climb to the balcony and a walk around the surrounding park.'
+  - q: Is Bajra Sandhi Monument worth visiting if I'm staying in Kuta or Seminyak?
+    a: It's roughly 30-40 minutes away depending on traffic, so it works best paired with another stop in Denpasar rather than as a standalone trip from the beach areas.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-27'
 ---
 ## What you're actually looking at
 
@@ -116,11 +99,11 @@ There's no shade over most of the open lawn, so the heat by midday is real. Benc
 
 Bajra Sandhi is well known and well visited, listed among the most-reviewed landmarks in Denpasar, so you won't have it to yourself at any point. On weekends, the crowd data is specific: things tend to build through mid-morning, and the calmer window is midday into early afternoon.
 
-Hours run 8am–5pm Monday through Friday, 9am–5pm on Saturday, and a later 10am–5pm start on Sunday. If you're coming on a weekend, treat late morning as the window to avoid and early afternoon as the window to aim for instead.
+Hours run 8am–5pm Monday through Friday, 9am–5pm on Saturday, and a later 10am–5pm start on Sunday. The museum closes for Nyepi, Bali's day of silence. If you're coming on a weekend, treat late morning as the window to avoid and early afternoon as the window to aim for instead.
 
 - Weekday mornings tend to be quieter overall, before tour groups and school visits build up
 - Saturday and Sunday: skip the 10am–11am rush, go around midday to mid-afternoon instead
-- Sundays open an hour later than the rest of the week, so there's no point arriving before 10am
+- On Sundays the doors open at 10am, two hours later than on weekdays, so there's no point arriving before then
 
 ## Getting there and getting around it
 

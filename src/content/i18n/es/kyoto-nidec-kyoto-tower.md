@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kyoto-nidec-kyoto-tower
-srcHash: '01c780d332bc'
+srcHash: '9f2b42f977f3'
 title: 'Nidec Kyoto Tower: guía de viaje (4.2★)'
 description: 'Justo enfrente de la estación de Kioto, en el distrito de Shimogyō, se alza la Nidec Kyoto Tower, cuyo mirador a 100 metros ofrece la forma más rápida de abarcar de un vistazo toda la cuenca de Kioto. 4.2★ (18,629 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Justo enfrente de la estación de Kioto, en el distrito de Shimogyō (Shimogyo Ward), se alza la Nidec Kyoto Tower. Desde su mirador, situado a 100 metros de altura, se abarca de un solo vistazo toda la cuenca de Kioto, y no hay forma más rápida de hacerlo. Lo ideal es subir entre semana de 10am a 12pm, o de 10am a 11am los fines de semana. Conviene evitar las tardes del fin de semana, de 1pm a 8pm, que suelen ser las horas de mayor afluencia. Calcule entre 45 y 90 minutos y, antes de ir, consulte en la web oficial el horario de este mes.
+quickAnswer: Justo enfrente de la estación de Kioto, en el distrito de Shimogyō (Shimogyo Ward), se alza la Nidec Kyoto Tower. Desde su mirador, situado a 100 metros de altura, se abarca de un solo vistazo toda la cuenca de Kioto, y no hay forma más rápida de hacerlo. Lo ideal es subir entre semana de 10am a 12pm, o de 10am a 11am los fines de semana. Conviene evitar las tardes del fin de semana, de 1pm a 8pm, que suelen ser las horas de mayor afluencia. Calcule entre 45 y 90 minutos y tenga en cuenta que el último acceso suele ser a las 8:30pm.
 faq:
   - q: ¿Cómo se llega a la Nidec Kyoto Tower desde la estación de Kioto?
     a: Salga por la salida central Karasuma (Karasuma Central Exit), en el lado norte de la estación de Kioto. La torre se encuentra justo enfrente, al otro lado de la avenida Shiokōji-dōri, a unos dos minutos a pie. Junto a ella están también la terminal principal de autobuses urbanos y la parada Kyoto Station de la línea de metro Karasuma.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Las horas de menos gente suelen ser de 10am a 12pm entre semana y de 10am a 11am los fines de semana. Procure no ir las tardes y noches del fin de semana, de 1pm a 8pm, cuando normalmente se concentra más público.
   - q: ¿Abre por la noche?
-    a: Abre todos los días de 10am a 9pm, así que es posible visitarla al anochecer. El horario del mirador varía según la temporada y en torno a los días festivos, por lo que conviene consultar en la web oficial el horario vigente y la hora del último acceso.
+    a: El mirador abre normalmente todos los días de 10am a 9pm, con último acceso a las 8:30pm. El 16 de agosto cierra a las 6:30pm y el último acceso es a las 6pm.
   - q: ¿Cuánto tiempo hay que dedicar a la Kyoto Tower?
     a: Cuente con 45 a 90 minutos, incluida la espera del ascensor. Así tendrá tiempo de recorrer el mirador completo, utilizar los prismáticos y las guías de pantalla táctil, y localizar lugares emblemáticos como Higashi Hongan-ji, Kiyomizu-dera y Tō-ji.
   - q: ¿Qué hay cerca de la Kyoto Tower?
@@ -50,7 +50,7 @@ Esa cuadrícula es la verdadera lección. Desde lo alto se comprende cómo se tr
 
 La afluencia sigue aquí un patrón muy claro. Los momentos más tranquilos suelen ser **de 10am a 12pm entre semana** y **de 10am a 11am los fines de semana**. Los fines de semana, la gente empieza a acumularse **de 1pm a 8pm**; si llega a esas horas, lo más probable es que tenga que hacer cola para el ascensor y esperar turno ante los mejores ventanales.
 
-La torre abre todos los días de la semana de 10am a 9pm. No obstante, los miradores cambian de horario según la temporada y en torno a los festivos, así que consulte en la web oficial el horario de este mes y la hora del último acceso.
+La torre abre normalmente todos los días de 10am a 9pm, con último acceso a las 8:30pm. El 16 de agosto cierra a las 6:30pm y el último acceso es a las 6pm.
 
 La puesta de sol y la primera hora de oscuridad son los momentos más solicitados. De noche, la cuadrícula urbana se dibuja en hileras de luces y los tejados de los templos se convierten en huecos oscuros entre ellas. Los fines de semana, el atardecer coincide con la franja más concurrida, de 1pm a 8pm, de modo que si lo que busca es el crepúsculo, es preferible ir una tarde entre semana.
 

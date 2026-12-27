@@ -107,7 +107,7 @@ faq:
       labourers in 1942–43.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-27'
 ---
 
 ## Steel, sleepers and a working line
@@ -124,7 +124,7 @@ The 1957 film *The Bridge on the River Kwai* made the name famous worldwide. It 
 
 ## Getting to Maenamkwai Road
 
-Kanchanaburi is roughly 130 km west of Bangkok. You have two main ways in:
+Kanchanaburi is roughly 130 km west of Bangkok. You can come from Bangkok by train or bus, and get around town by bicycle:
 
 - **Train:** the slow line from Bangkok's Thonburi station takes about three hours. It stops at Kanchanaburi and then at River Kwai Bridge station, right beside the bridge, before it carries on toward Nam Tok.
 - **Bus or minivan:** these leave from Bangkok's Southern Bus Terminal and drop you at Kanchanaburi's town bus station. From there, take a songthaew or tuk-tuk north up Maenamkwai Road.
@@ -150,7 +150,7 @@ A few more tips for the bridge:
 
 Don't make the bridge your only stop. Head south on Saeng Chuto Road to the **Kanchanaburi War Cemetery** (Don Rak), where nearly 7,000 Allied prisoners are buried in neat rows of bronze plaques. Directly opposite is the **Thailand–Burma Railway Centre**, the clearest museum in town for understanding how the line was built and who died building it.
 
-Closer to the river, the **JEATH War Museum** recreates a bamboo prisoner hut. Further up the line, the wooden **Tham Krasae viaduct** hugs a cliff above the river. Further still is **Hellfire Pass**, a cutting dug by hand through solid rock, with a memorial museum. Both make a good day trip on the same railway.
+Closer to the river, the **JEATH War Museum** recreates a bamboo prisoner hut. Further up the line, the wooden **Tham Krasae viaduct** hugs a cliff above the river. Further still is **Hellfire Pass**, a cutting dug by hand through solid rock, with a memorial museum. The train reaches Tham Krasae, but for Hellfire Pass you'll need to get off at Nam Tok and take a public bus or arrange other transport for the remaining 20 km or so. Plan your return connection in advance.
 
 ## After dark on the river
 

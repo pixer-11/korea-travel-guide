@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: boston-public-garden
-srcHash: 'f833217dfffd'
+srcHash: '7c023b5d7a9e'
 title: 'Public Garden: Guía de viaje de Boston (4,8★)'
 description: 'El Public Garden, en la zona de Back Bay/Beacon Hill de Boston, es el jardín botánico público más antiguo del país, trazado en 1837 junto a Boston Common, y vive su momento de mayor afluencia los fines de semana de 11:00 a 20:00. 4,8★ (19.193 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Public Garden, en la zona de Back Bay/Beacon Hill de Boston, es el jardín botánico público más antiguo del país, trazado en 1837 junto a Boston Common, y vive su momento de mayor afluencia los fines de semana de 11:00 a 20:00. Si puede, visítelo entre semana o vaya a primera hora de la mañana: los botes-cisne del estanque funcionan solo por temporada, y la estatua de George Washington junto con los bronces de Make Way for Ducklings son los dos rincones que todo el mundo fotografía. Calcule entre 30 y 45 minutos para recorrerlo, más tiempo si hace fila para subir a un bote-cisne.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuándo hay menos gente en el Public Garden?
     a: Entre semana suele haber menos gente en general. Los fines de semana, el jardín suele estar más tranquilo de 7:00 a 8:00. Para una visita más activa, las mañanas de fin de semana antes de las 11:00 son más calmadas que la avalancha de 11:00 a 20:00 que se da los sábados y domingos.
   - q: ¿Los botes-cisne funcionan todo el año?
-    a: No, operan por temporada, normalmente desde la primavera hasta principios de otoño, y su servicio depende del clima. Conviene consultar de antemano si se viaja en invierno, ya que en esa época el estanque no está en funcionamiento.
+    a: No, operan por temporada, normalmente desde la primavera hasta principios de otoño, y su servicio depende del clima. En invierno no funcionan.
   - q: ¿Cómo se llega al Public Garden en transporte público?
     a: Tome la Línea Verde (ramales B, C, D o E) hasta la estación Arlington Street, que deja al pasajero justo en la entrada principal del parque, cerca de la estatua de George Washington.
   - q: ¿El Public Garden está conectado con Boston Common?
@@ -36,7 +36,7 @@ Los paseos son estacionales, normalmente desde la primavera hasta comienzos del 
 
 Junto a la entrada de Arlington Street se alza una estatua ecuestre de George Washington, inaugurada en 1869 y uno de los monumentos más antiguos del parque. Es, de forma extraoficial, la foto de "portada" que se llevan a casa la mayoría de los visitantes.
 
-Más allá de Washington, el parque alberga una pequeña constelación de estatuas y monumentos que merecen una mirada pausada en lugar de un paso apresurado: el Ether Monument, que conmemora el primer uso de la anestesia quirúrgica; un busto de Edward Everett Hale, y un memorial dedicado a una enfermera del que Boston se enorgullece discretamente desde hace un siglo. Ninguno de ellos requiere más de uno o dos minutos, pero juntos convierten el paseo en algo parecido a un museo al aire libre.
+Más allá de Washington, el parque alberga una pequeña constelación de estatuas y monumentos que merecen una mirada pausada en lugar de un paso apresurado: el Ether Monument, que conmemora el primer uso de la anestesia quirúrgica; una estatua de bronce de cuerpo entero de Edward Everett Hale, y un memorial dedicado a una enfermera del que Boston se enorgullece discretamente desde hace un siglo. Ninguno de ellos requiere más de uno o dos minutos, pero juntos convierten el paseo en algo parecido a un museo al aire libre.
 
 ## Make Way for Ducklings, la familia de bronce que todos tocan
 

@@ -90,7 +90,7 @@ faq:
       with the Frauenkirche is a short walk northwest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-27'
 ---
 
 ## A straight line through the city
@@ -121,13 +121,13 @@ There are no fixed opening hours, because the park is open 24 hours a day, every
 
 ## Beating the weekend crowds
 
-The Großer Garten is one of Dresden's most visited green spaces, and weekends make that obvious. Try not to arrive between 11am and 8pm on Saturday or Sunday. That's when the lawns fill with picnics and the Hauptallee becomes a slow stream of prams, joggers and bikes.
+The Großer Garten is one of Dresden's most visited green spaces, and weekends make that obvious. Try not to arrive between 11am and 8pm on Saturday or Sunday. That's when the designated lawns fill with picnics and the Hauptallee becomes a slow stream of prams, joggers and bikes.
 
 For the quietest visit, come between 7am and 8am on a weekend. At that hour you'll mostly share the paths with runners, and the palace facade catches the low eastern light.
 
 A few habits help you fit in:
 
 - **Stay out of bike lanes.** Cyclists use the main paths heavily and expect pedestrians to keep right.
-- **Picnic on the open meadows.** Dresdeners spread blankets there freely. Stay off the formal planted beds around the palace.
+- **Picnic only on the designated lawns.** Dresdeners spread blankets there freely. Elsewhere the park rules ask you to stay on the paths, so keep off the grass and the formal beds around the palace.
 - **Carry some cash.** Small kiosks and the railway's station ticket counters don't always take cards.
 - **Let the railway decide your route.** Many families ride one stretch and walk back, which is a good way to cover the far eastern end.

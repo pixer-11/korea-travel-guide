@@ -55,21 +55,21 @@ place:
 tags:
   - siem reap
   - hidden gem
-quickAnswer: Bayon Temple sits at the exact center of Angkor Thom in Siem Reap, open daily 7:30am–5:30pm, and it's one of the most visited monuments in the Angkor complex, so plan around the 9am–4pm weekend crush. Give it 60–90 minutes to work the upper terraces where the 200+ stone faces catch the light. Early morning or the hour before closing are your best windows for fewer crowds and softer light.
+quickAnswer: Bayon Temple sits at the exact center of Angkor Thom in Siem Reap, open daily 7:30am–5:30pm, and it's one of the most visited monuments in the Angkor complex, so plan around the 9am–4pm weekend crush. Give it 60 to 90 minutes for the carved galleries and the 200 or more stone faces. The top terrace has been shut for restoration since 2020, so ask the staff which levels are open when you arrive. Early morning or the hour before closing are your best windows for fewer crowds and softer light.
 faq:
   - q: What are Bayon Temple's opening hours?
     a: Bayon is open daily from 7:30am to 5:30pm, with no variation across the week.
   - q: When is the quietest time to visit Bayon?
     a: Right at the 7:30am opening or in the last hour or two before the 5:30pm close. Weekends between 9am and 4pm are the busiest stretch, so avoid that window if you can.
   - q: Do I need a separate ticket for Bayon?
-    a: No, Bayon is included in the general Angkor Pass (day, three-day, or week options), bought at the official ticket center outside the Angkor park, not at the temple itself.
+    a: No, Bayon is included in the general Angkor Pass, bought at the official ticket centre outside the Angkor park, not at the temple itself. You need a photograph for a three-day or seven-day pass but not for a one-day pass.
   - q: How long should I spend at Bayon?
-    a: Plan on 60 to 90 minutes to properly climb the upper terrace and see the face towers from multiple angles, plus the outer bas-relief galleries.
+    a: Plan on 60 to 90 minutes to walk the outer bas-relief galleries and see the face towers from several angles on the middle level.
   - q: What else is nearby?
     a: Bayon sits inside Angkor Thom, within walking distance of the Terrace of the Elephants, the Terrace of the Leper King, and Baphuon temple, all sharing the same walled city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Bayon stops people mid-step
@@ -80,17 +80,18 @@ It sits dead center of the walled city of Angkor Thom, and nothing else at Angko
 
 ## Getting there
 
-Bayon is inside Angkor Thom, about 1.5km north of Angkor Wat itself. Most visitors arrive by tuk-tuk or private driver as part of a wider Angkor Archaeological Park loop, Bayon usually comes right after entering through the South Gate, itself lined with giant stone figures pulling a naga serpent.
+Bayon is inside Angkor Thom, about 1.5km north of Angkor Wat itself. Most visitors arrive by tuk-tuk or private driver as part of a wider Angkor Archaeological Park loop. Bayon is usually your first stop after you enter through the South Gate, lined with giant stone figures pulling a naga serpent.
 
-You'll need the Angkor Pass (day, three-day, or week passes are sold at the official ticket center outside town, not at the temple gate). Bikes are common too; the road in from Siem Reap is flat and shaded in parts by the old forest canopy.
+You'll need the Angkor Pass, sold at the official ticket centre outside town, not at the temple gate. A photograph is compulsory for three-day and seven-day passes but not for a one-day pass. Bikes are common too; the road in from Siem Reap is flat and shaded in parts by the old forest canopy.
 
 ## What to see once you're inside
 
-The layout is dense and layered, so don't just circle it once. Go up.
+The layout is dense and layered, so don't just circle it once.
 
 - **The bas-reliefs on the outer gallery**: carved scenes of everyday Khmer life, naval battles, markets, and cockfights, running for hundreds of meters.
-- **The upper terrace**: this is where the faces cluster tightest. Walk slowly, the angles change everything.
-- **The central tower**: originally a Buddhist sanctuary, later reworked as Hindu iconoclasm swept through.
+- **The middle level**: doorways and corridors frame the face towers at close range. Walk slowly. The angles change everything.
+- **The upper terrace**: this is where the faces cluster tightest, but it has been closed for restoration since 2020. New stairs up to it were being built in August 2025, so ask at the entrance whether it has reopened.
+- **The central tower**: originally a Buddhist sanctuary, later reworked as Hindu iconoclasm swept through. It has been closed for conservation since February 2020.
 - **Face-viewing corners**: the northwest and southeast towers are less crowded but photograph just as well.
 
 Give yourself 60 to 90 minutes minimum. Rushing Bayon means missing the faces that only reveal themselves once you're at the right height and angle.
@@ -111,7 +112,7 @@ Bayon draws heavy crowds year-round, so the smartest move is timing, not avoidan
 - **Dress for a religious site.** Shoulders and knees covered. This is enforced at Angkor Thom's temples, not just suggested.
 - **Buy your pass in advance.** The Angkor Pass office is separate from the site and has its own queue; buying the afternoon before saves a morning bottleneck.
 - **Pay in US dollars.** Cambodia runs largely on USD for tourist transactions, including tuk-tuk fares and the ticket counter; small bills help.
-- **Walk the full upper terrace before you leave.** Most visitors photograph one or two faces near the entrance and move on. The quieter corners further round are just as striking and far less crowded.
+- **Walk all the way round before you leave.** Most visitors photograph one or two faces near the entrance and move on. The quieter corners further round are just as striking and far less crowded.
 - **Tip your tuk-tuk driver or guide modestly in cash** if they wait for you through a multi-temple loop; it's customary and appreciated, not obligatory.
 
-The single biggest mistake first-time visitors make is treating Bayon as a five-minute photo stop between bigger temples. It rewards slowness, climbing, circling, looking up rather than just ahead. Combine it with a walk through Angkor Thom's other structures nearby, like the Terrace of the Elephants and Baphuon, since they share the same walled enclosure and ticket entry.
+The single biggest mistake first-time visitors make is treating Bayon as a five-minute photo stop between bigger temples. It rewards slowness, circling, looking up rather than just ahead. Combine it with a walk through Angkor Thom's other structures nearby, like the Terrace of the Elephants and Baphuon, since they share the same walled enclosure and ticket entry.

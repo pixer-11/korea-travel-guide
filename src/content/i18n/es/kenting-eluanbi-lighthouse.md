@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kenting-eluanbi-lighthouse
-srcHash: 'e5a0bddbc2b9'
+srcHash: '758e230fc805'
 title: 'Faro de Eluanbi: Guía de viaje de Kenting (4.4★)'
-description: El Faro de Eluanbi (Eluanbi Lighthouse) se alza en el extremo más meridional de Taiwán, una robusta fortaleza-faro blanca rodeada de troneras y jardines tropicales, abierto de martes a domingo de 9:00 a 18:00 (cerrado los lunes). 4.4★ (15.064 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: 'El Faro de Eluanbi (Eluanbi Lighthouse) se alza en el extremo más meridional de Taiwán, una robusta fortaleza-faro blanca rodeada de troneras y jardines tropicales, abierto de martes a domingo de 9:00 a 18:00 (cerrado los lunes). Es realmente popular: espera encontrar mucha gente durante todo el día los fines de semana, así que llega justo a las 9:00 o después de las 16:00 para tener algo más de espacio. Calcula entre 45 y 60 minutos para recorrer los terrenos, subir a la terraza mirador y visitar el pequeño museo.'
+description: El Faro de Eluanbi (Eluanbi Lighthouse) se alza en el extremo más meridional de Taiwán, una robusta fortaleza-faro blanca rodeada de troneras y jardines tropicales. Suele abrir de martes a domingo a partir de las 9:00. 4.4★ (15.064 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: 'El Faro de Eluanbi (Eluanbi Lighthouse) se alza en el extremo más meridional de Taiwán, una robusta fortaleza-faro blanca rodeada de troneras y jardines tropicales. Suele abrir de martes a domingo a partir de las 9:00. Es realmente popular: espera encontrar mucha gente durante todo el día los fines de semana, así que llega justo a las 9:00 o una hora antes del cierre para tener algo más de espacio. Calcula entre 45 y 60 minutos para recorrer los terrenos, subir a la terraza mirador y visitar el pequeño museo.'
 faq:
   - q: ¿Cuál es el horario de apertura del Faro de Eluanbi?
-    a: De martes a domingo, de 9:00 a 18:00. Permanece cerrado todo el lunes, así que evita planear tu visita para ese día.
+    a: El faro abre de 9:00 a 18:00 del 1 de abril al 31 de octubre y de 9:00 a 17:00 del 1 de noviembre al 31 de marzo. Suele cerrar los lunes. Si el lunes coincide con un festivo nacional o forma parte de un puente, el cierre se traslada al día siguiente al final del periodo festivo.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: La mayoría de los visitantes necesita entre 45 y 60 minutos para recorrer los terrenos, ver el museo y llegar a la terraza mirador.
   - q: ¿Cuándo hay menos aglomeración?
-    a: Los fines de semana se mantiene concurrido desde la apertura hasta el cierre (9:00–18:00). Justo a la apertura, a las 9:00, o en la última hora antes del cierre a las 18:00 suele estar más tranquilo.
+    a: Los fines de semana se mantiene concurrido desde la apertura hasta el cierre. Suele estar más tranquilo justo al abrir, a las 9:00, o durante la última hora antes del cierre.
   - q: ¿Cómo llego sin coche?
     a: No hay tren tan al sur. El autobús Kenting Express conecta Kaohsiung y Kenting, pero probablemente necesitarás un breve trayecto en taxi desde la parada más cercana hasta la entrada.
   - q: ¿Qué más hay cerca?
@@ -45,7 +45,7 @@ Hay aparcamiento justo frente a la entrada, que se llena rápido los fines de se
 
 ## Cuándo ir
 
-El faro está abierto de martes a domingo, de 9:00 a 18:00, y cerrado todo el lunes; ten esto en cuenta si estás organizando una vuelta por la península.
+El faro abre de 9:00 a 18:00 del 1 de abril al 31 de octubre y de 9:00 a 17:00 del 1 de noviembre al 31 de marzo. Suele cerrar los lunes, pero si el lunes coincide con un festivo nacional o forma parte de un puente, el cierre se traslada al día siguiente al final del periodo festivo. Ten esto en cuenta si estás organizando una vuelta por la península.
 
 Los fines de semana suele estar concurrido de forma constante desde la apertura hasta el cierre, así que, si tienes flexibilidad, mejor ven un día entre semana. A última hora de la tarde, más o menos una hora antes del cierre, suele haber menos gente incluso en los días más concurridos, ya que los grupos turísticos se trasladan a otros puntos de la península para ver el atardecer.
 
@@ -53,7 +53,7 @@ El sol del mediodía es intenso aquí, con casi nada de sombra en el sendero cos
 
 ## Cómo visitarlo como un local
 
-Este es uno de los lugares más visitados de Kenting, no un rincón escondido, así que el objetivo es manejar la multitud en lugar de evitarla. Llega justo a las 9:00, a la apertura, o en los últimos 90 minutos antes del cierre a las 18:00, para encontrar los caminos notablemente menos concurridos y mejores fotos sin otros turistas en el encuadre.
+Este es uno de los lugares más visitados de Kenting, no un rincón escondido, así que el objetivo es manejar la multitud en lugar de evitarla. Llega justo a las 9:00, a la apertura, o en los últimos 90 minutos antes del cierre para encontrar los caminos notablemente menos concurridos y hacer mejores fotos sin otros turistas en el encuadre.
 
 La entrada se cobra en una pequeña taquilla junto a la puerta; lleva efectivo en billetes pequeños de dólares taiwaneses (NT), ya que el pago con tarjeta no siempre es fiable tan lejos del centro de Kenting. Confirma la tarifa de entrada actual antes de ir, ya que se ajusta periódicamente.
 

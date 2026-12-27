@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-the-grand-garden-of-dresden
-srcHash: '0d8febedda7f'
+srcHash: '86f6fa341ed7'
 title: 'Gran Jardín de Dresde: guía de viaje (4.8★)'
 description: 'El Gran Jardín de Dresde (Großer Garten) es un amplio parque barroco de Dresden-Altstadt, a poca distancia a pie al sureste del casco antiguo, con un palacio de verano del siglo XVII en el centro. Tiene 4.8★ (16,810 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Al sureste del casco antiguo de Dresde, a poca distancia a pie, se extiende el Gran Jardín (Großer Garten), un amplio parque barroco de Dresden-Altstadt con un palacio de verano del siglo XVII en el centro. Abre las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que la mayor afluencia se concentra entre las 11am y las 8pm.
@@ -46,13 +46,13 @@ El parque no tiene horario fijo, ya que permanece abierto las 24 horas todos los
 
 ## Cómo esquivar las aglomeraciones del fin de semana
 
-El Großer Garten es uno de los espacios verdes más concurridos de Dresde, algo que salta a la vista los fines de semana. Lo recomendable es no llegar entre las 11am y las 8pm del sábado o el domingo. A esas horas las praderas se llenan de gente de pícnic y por la Hauptallee avanza despacio un río de cochecitos, corredores y bicicletas.
+El Großer Garten es uno de los espacios verdes más concurridos de Dresde, algo que salta a la vista los fines de semana. Lo recomendable es no llegar entre las 11am y las 8pm del sábado o el domingo. A esas horas las zonas de césped habilitadas para el pícnic se llenan de gente y por la Hauptallee avanza despacio un río de cochecitos, corredores y bicicletas.
 
 Para disfrutar de la visita con calma, lo ideal es acudir un fin de semana entre las 7am y las 8am. A esa hora los caminos se comparten casi solo con quienes salen a correr, y la luz rasante del este ilumina la fachada del palacio.
 
 Algunas costumbres ayudan a integrarse:
 
 - **No invada los carriles bici.** Los ciclistas circulan mucho por los caminos principales y esperan que los peatones vayan por la derecha.
-- **Haga el pícnic en las praderas abiertas.** Los habitantes de Dresde extienden allí sus mantas con total libertad. Evite, en cambio, los parterres ajardinados que rodean el palacio.
+- **Haga el pícnic solo en las zonas de césped habilitadas para ello.** Los habitantes de Dresde extienden allí sus mantas con total libertad. En el resto del parque, las normas indican que debe mantenerse en los caminos, así que no pise el césped ni los parterres geométricos que rodean el palacio.
 - **Lleve algo de efectivo.** Los quioscos pequeños y las taquillas de las estaciones del tren no siempre aceptan tarjeta.
 - **Deje que el tren marque la ruta.** Muchas familias hacen un tramo en tren y regresan andando, una buena manera de llegar hasta el extremo oriental.

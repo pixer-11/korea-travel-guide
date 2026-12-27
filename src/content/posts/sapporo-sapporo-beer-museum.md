@@ -1,6 +1,6 @@
 ---
 title: 'Sapporo Beer Museum: Travel Guide (4.3★)'
-description: The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum, housed in a red-brick former brewery near Sapporo Garden Park. 4.3★ (19,156 reviews). What visitors say, hours, and tips.
+description: The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum, housed in a red-brick 1890 factory building in Sapporo Garden Park. 4.3★ (19,156 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Sapporo
 category: attraction
@@ -25,66 +25,49 @@ heroImage:
 place:
   id: ChIJ0fYsL4QpC18Ry-fF7_rGYBM
   name: Sapporo Beer Museum
-  address: >-
-    9-chōme-1-1 Kita 7 Jōhigashi, Higashi Ward, Sapporo, Hokkaido 065-8633,
-    Japan
+  address: 9-chōme-1-1 Kita 7 Jōhigashi, Higashi Ward, Sapporo, Hokkaido 065-8633, Japan
   rating: 4.3
   userRatingsTotal: 19156
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1396334665551701963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1396334665551701963&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.0714671
   lng: 141.3689124
   phone: +81 11-748-1876
   openingHours:
-    - 'Monday: 11:00 AM – 5:30 PM'
-    - 'Tuesday: 11:00 AM – 5:30 PM'
-    - 'Wednesday: 11:00 AM – 5:30 PM'
-    - 'Thursday: 11:00 AM – 5:30 PM'
-    - 'Friday: 11:00 AM – 5:30 PM'
-    - 'Saturday: 11:00 AM – 5:30 PM'
-    - 'Sunday: 11:00 AM – 5:30 PM'
+    - 'Monday: 11:00 AM – 6:00 PM'
+    - 'Tuesday: 11:00 AM – 6:00 PM'
+    - 'Wednesday: 11:00 AM – 6:00 PM'
+    - 'Thursday: 11:00 AM – 6:00 PM'
+    - 'Friday: 11:00 AM – 6:00 PM'
+    - 'Saturday: 11:00 AM – 6:00 PM'
+    - 'Sunday: 11:00 AM – 6:00 PM'
+  hoursSource: https://sapporo.keizai.biz/headline/5113/
 tags:
   - sapporo
   - museum
-quickAnswer: >-
-  The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum,
-  housed in a red-brick former brewery near Sapporo Garden Park. Admission to
-  the exhibits is free, daily 11:00 AM–5:30 PM, though paid tastings and tours
-  cost extra. It's very popular with tour groups, so aim for right at opening or
-  later afternoon to avoid the crush.
+quickAnswer: The Sapporo Beer Museum in Sapporo's Higashi Ward is Japan's only beer museum, housed in a red-brick 1890 factory building in Sapporo Garden Park. The museum opens from 11am to 6pm, with last entry at 5:30pm, and closes over New Year. Visitors of junior high school age or older need a ticket for a self-guided visit. It's very popular with tour groups, so aim for right at opening or later afternoon to avoid the crush.
 faq:
   - q: Is admission to the Sapporo Beer Museum free?
-    a: >-
-      Yes, entry to the exhibit floors is free. You only pay for guided tours
-      and for beer tastings in the separate tasting hall.
+    a: No. Since July 2026, visitors of junior high school age or older need a ticket for the exhibits. Guided tours and tastings in the separate tasting hall cost extra.
   - q: How do I get to the Sapporo Beer Museum from Sapporo Station?
-    a: >-
-      It's about a 10-15 minute walk from the east side of JR Sapporo Station,
-      or a short streetcar/taxi ride if you prefer not to walk.
+    a: It's about a 10-15 minute walk from the east side of JR Sapporo Station, or you can take a bus from the station to Sapporo Beer Garden if you prefer not to walk.
   - q: How long should I spend there?
-    a: >-
-      Plan on about 45-60 minutes for the self-guided exhibits, plus extra time
-      for a tasting. Two hours total covers most visits comfortably.
+    a: Plan on about 45-60 minutes for the self-guided exhibits, plus extra time for a tasting. Two hours total covers most visits comfortably.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Arrive right at the 11:00 AM opening or go in the last hour before the
-      5:30 PM close; tour groups tend to fill the middle of the day.
+    a: Arrive right at the 11am opening or around 4:30pm, an hour before last entry. Tour groups tend to fill the middle of the day.
   - q: What beer should I try at the tasting?
-    a: >-
-      Order Sapporo Classic, a maltier Hokkaido-only beer you won't easily find
-      elsewhere in Japan, plus any seasonal limited release on the menu.
+    a: Order Sapporo Classic, a maltier Hokkaido-only beer you won't easily find elsewhere in Japan, plus any seasonal limited release on the menu.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-27'
 ---
 This is where Japanese beer actually started, and the building makes no attempt to hide its age. The Sapporo Beer Museum occupies a former sugar-then-beer factory dating to 1890, all dark red brick and iron trusses, on the northeast edge of central Sapporo in Higashi Ward.
 
-You come here for the story more than a museum-shop polish. Exhibits trace Hokkaido's German-influenced brewing history through vintage equipment, old posters, and copper kettles too large to photograph in one frame. Labels are in Japanese and English, and free admission means you can wander at your own pace without an entrance fee eating into your day.
+You come here for the story more than for museum-shop polish. Exhibits trace Hokkaido's German-influenced brewing history through vintage equipment, old posters, and copper kettles too large to photograph in one frame. Labels are in Japanese and English, and a self-guided ticket lets you wander at your own pace.
 
 ## Getting there and getting oriented
 
-The museum sits at 9-chōme-1-1 Kita 7 Jōhigashi, about a 10-15 minute walk from JR Sapporo Station's east side. Alternatively, the Sapporo Streetcar or a short taxi ride drops you closer to the entrance if you'd rather not walk with a full stomach afterward.
+The museum sits at 9-chōme-1-1 Kita 7 Jōhigashi, about a 10-15 minute walk from JR Sapporo Station's east side. Alternatively, take a bus from JR Sapporo Station to the Sapporo Beer Garden stop, or a short taxi ride, if you'd rather not walk.
 
 Look for the brick smokestack visible from several blocks away; it's the easiest landmark. The museum sits within Sapporo Garden Park, so there's green space to wander before or after your visit.
 
@@ -92,17 +75,17 @@ Look for the brick smokestack visible from several blocks away; it's the easiest
 
 The self-guided route through the permanent exhibit takes most visitors about 45 minutes to an hour. Ground floor displays cover raw ingredients and the brewing process, while upper floors house historical artifacts and marketing memorabilia going back over a century.
 
-Guided tours run on a schedule and go deeper into the building's industrial history, including areas you can't reach unsupervised. Paid tastings are the real draw for most, usually poured in a hall separate from the exhibit space.
+Guided tours run on a schedule and go deeper into the building's industrial history, including areas you can't reach unsupervised. Book one online in advance. They don't normally run on Mondays. Paid tastings are the real draw for most, usually poured in a hall separate from the exhibit space.
 
-- Self-guided museum: free, \~45-60 minutes
-- Guided tour: paid, check current schedule on arrival
+- Self-guided visit: about 45-60 minutes, with a ticket needed from junior high school age
+- Guided tour: separate ticket, with a beer tasting included
 - Tasting hall: paid, cash and card generally accepted
 
 ## Beating the tour-bus crush
 
-This is one of Sapporo's most-visited attractions, and it shows in the tasting hall on weekends. Large tour groups tend to arrive mid-morning and again after lunch, so the exhibit floors can feel bottlenecked in those windows.
+This is one of Sapporo's most-visited attractions, and it shows in the tasting hall on weekends. Large tour groups tend to arrive around midday and again after lunch, so the exhibit floors can feel bottlenecked in those windows.
 
-Arriving right at 11:00 AM opening usually beats the first wave of groups. If you'd rather sip in relative quiet, target the last hour or so before the 5:30 PM close, when tour buses have typically moved on.
+Arriving right at the 11am opening usually beats the first wave of groups. If you'd rather sip in relative quiet, arrive around 4:30pm, an hour before last entry, when tour buses have typically moved on.
 
 Ordering at the tasting counter works cafeteria-style: you queue, pick your beer or flight from a posted menu, pay, then carry your own tray to a table. Nobody will walk you through it, so watch the flow for a second before joining the line.
 

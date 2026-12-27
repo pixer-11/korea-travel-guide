@@ -19,60 +19,47 @@ gallery: []
 place:
   id: ChIJ9ws3eGdO0xQRRmf05EeskZs
   name: Museum of Anatolian Civilizations
-  address: 'Kale, Gözcü Sk. No:2, 06240 Ulus/Altındağ/Ankara, Türkiye'
+  address: Kale, Gözcü Sk. No:2, 06240 Ulus/Altındağ/Ankara, Türkiye
   rating: 4.8
   userRatingsTotal: 18156
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11209930372285753158&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11209930372285753158&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.9382042
   lng: 32.8618958
   phone: +90 312 324 31 60
-  openingHours:
-    - 'Monday: 8:30 AM – 6:45 PM, 7:00 – 9:00 PM'
-    - 'Tuesday: 8:30 AM – 6:45 PM, 7:00 – 9:00 PM'
-    - 'Wednesday: 8:30 AM – 6:45 PM, 7:00 – 9:00 PM'
-    - 'Thursday: 8:30 AM – 6:45 PM, 7:00 – 9:00 PM'
-    - 'Friday: 8:30 AM – 6:45 PM, 7:00 – 9:00 PM'
-    - 'Saturday: 8:30 AM – 6:45 PM, 7:00 – 9:00 PM'
-    - 'Sunday: 8:30 AM – 6:45 PM, 7:00 – 9:00 PM'
   busyness:
     updated: 2026-08-19T00:00:00.000Z
-    weekdayQuiet:
-      - 19
-      - 20
+    weekdayQuiet: []
     weekdayBusy:
       - 14
     weekendQuiet:
       - 9
-      - 19
-      - 20
     weekendBusy:
       - 12
       - 13
       - 14
       - 15
       - 16
-      - 17
     venueId: ven_735a6b7365453530666d52525178304f644765337377394a496843
+  hoursOmitted: Opening hours vary by season.
 tags:
   - ankara
   - museum
-quickAnswer: The Museum of Anatolian Civilizations, set in a restored 15th-century Ottoman bazaar in Ankara's Ulus/Kale district, holds one of the world's great collections of Hittite, Phrygian and Neolithic artifacts. Give it two to three hours. It's open daily 8:30am–9pm (with a short break 6:45–7pm), and the calmest time to go is a weekday evening between 7 and 9pm. Weekends stay busy from open to close, peaking noon to 6pm.
+quickAnswer: The Museum of Anatolian Civilizations, set in a restored 15th-century Ottoman bazaar in Ankara's Ulus/Kale district, holds one of the world's great collections of Hittite, Phrygian and Neolithic artifacts. Give it two to three hours. In winter it's open daily from 8:30am to 5:30pm, and a good time to go is 8:30am on a weekday. Weekends are busy nearly all day, with 9am the only quieter hour.
 faq:
   - q: How long should I spend at the Museum of Anatolian Civilizations?
     a: Plan on two to three hours to see the collection properly, longer if you want to read the didactic labels in each room.
   - q: When is the quietest time to visit?
-    a: Weekday evenings between 7pm and 9pm are the calmest window in the forecast. Weekends stay busy essentially all day, with the worst crowds between noon and 6pm.
+    a: Arrive at 8:30am on a weekday to beat the first tour groups. Weekends stay busy essentially all day, with the worst crowds from noon onwards.
   - q: How do I get to the museum from central Ankara?
     a: Take metro line M1 to Ulus station and walk uphill about 15 minutes toward Ankara Castle, or take a taxi directly to Gözcü Sokak in the Kale district.
   - q: What are the opening hours?
-    a: The museum is open daily from 8:30am to 6:45pm and again from 7pm to 9pm, with a short break in between. Confirm hours on the official site before visiting, as museum schedules can shift for holidays.
+    a: In winter the museum is open daily from 8:30am to 5:30pm. Ticket sales end at 4:45pm. Confirm hours on the official site before visiting, as museum schedules can shift for holidays.
   - q: What else is nearby worth combining with this visit?
     a: Ankara Castle (Ankara Kalesi) is a two-minute walk from the entrance and pairs naturally with the museum, along with the old shops and cafes inside the citadel walls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Why this museum matters
@@ -85,7 +72,7 @@ Archaeologists and historians rank it among the finest collections of its kind a
 
 The museum occupies the Mahmut Paşa Bedesteni, a covered bazaar built in the 1460s under Mehmed the Conqueror, plus an adjoining caravanserai. Thick stone walls, brick domes overhead, a hush that feels older than the artifacts themselves.
 
-You enter near Ankara Castle (Ankara Kalesi), on a cobbled street in the Ulus district. The citadel walls are close enough to fold into the same visit, most people climb up before or after.
+You enter near Ankara Castle (Ankara Kalesi), on a cobbled street in the Ulus district. The citadel walls are close enough to fold into the same visit. Most people climb up before or after.
 
 ## What you'll actually see
 
@@ -97,17 +84,17 @@ Highlights to watch for:
 - Bronze Age gold jewelry and ceremonial vessels from Alacahöyük's royal tombs
 - Phrygian wooden furniture and bronze fibulae, some of the best-preserved of their era
 - A central courtyard where larger stone monuments sit under open sky
-- Roman and Urartian sections rounding out the top floor
+- The Urartian collection upstairs
 
-The layout is a rough circle around the domed hall, so it's hard to get lost. Budget two hours minimum; three if you read the labels closely.
+The Classical and Ankara halls downstairs are closed for repairs until 2 March 2027. The layout is a rough circle around the domed hall, so it's hard to get lost. Budget two hours minimum; three if you read the labels closely.
 
 ## When to go
 
-The museum runs daily from 8:30am to 9pm, with a short closure between 6:45 and 7pm as they reset for the evening hours. Plan around that gap rather than arriving right at 6:45.
+In winter the museum runs daily from 8:30am to 5:30pm. Buy your ticket before the counter closes at 4:45pm.
 
-Weekends stay crowded nearly the entire day, with the heaviest crush between noon and 6pm. Tour groups arrive in waves once the castle above fills up.
+Weekends stay crowded nearly the entire day, with the heaviest crush from noon onwards. Tour groups arrive in waves once the castle above fills up.
 
-Weekday evenings are your best window. After 7pm the tour buses are gone, the courtyard empties out, and you can actually stand in front of the Çatalhöyük reliefs without shuffling forward on cue.
+Try a weekday morning. Arrive at 8:30am to get to the Çatalhöyük reliefs before the first tour groups.
 
 ## Getting there
 
@@ -119,7 +106,7 @@ By public transport, take metro line M1 to Ulus station, then walk up toward the
 
 This museum is firmly on the tourist circuit. It's not a hidden find, so plan around the crowds rather than expecting to dodge them entirely.
 
-- **Best time:** weekday evenings, 7–9pm, are consistently the quietest window in the forecast. Weekends never really thin out, even early morning.
+- **Best time:** aim for opening at 8:30am on a weekday. At weekends, 9am is the only quieter hour.
 - **Tickets:** buy in advance online if the option is available, or arrive right at 8:30am on a weekday to beat the first tour groups.
 - **Pace yourself:** the domed main hall is where everyone clusters first. Skip ahead to the side galleries and loop back once the crowd thins.
 - **Combine it:** pair your visit with a walk up to Ankara Castle immediately after. The entrance is a two-minute walk and the views over old Ankara are worth the climb.

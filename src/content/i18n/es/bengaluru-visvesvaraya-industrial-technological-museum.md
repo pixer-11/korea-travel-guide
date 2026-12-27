@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bengaluru-visvesvaraya-industrial-technological-museum
-srcHash: '3544bb468a66'
+srcHash: '0b627c8d772b'
 title: 'Museo Industrial y Tecnológico Visvesvaraya: guía de viaje de Bengaluru'
-description: 'En la Kasturba Road, el Museo Industrial y Tecnológico Visvesvaraya es el museo de ciencias interactivo de referencia en Bengaluru, abierto todos los días de 9:30 a 18:00. 4.6★ (17.651 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la Kasturba Road, el Museo Industrial y Tecnológico Visvesvaraya es el museo de ciencias interactivo de referencia en Bengaluru, abierto todos los días de 9:30 a 18:00. Conviene ir justo a la apertura o entre las 10:00 y las 11:00 para evitar las aglomeraciones, ya que las tardes de fin de semana (de 12:00 a 18:00) se llenan de gente. Calcula entre dos y tres horas para la visita y aprovecha para combinarla con un paseo por el vecino Cubbon Park.
+description: 'En la Kasturba Road, el Museo Industrial y Tecnológico Visvesvaraya es el museo de ciencias interactivo de referencia en Bengaluru, abierto de 9:30 a 18:00. 4.6★ (17.651 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En la Kasturba Road, el Museo Industrial y Tecnológico Visvesvaraya es el museo de ciencias interactivo de referencia en Bengaluru, abierto de 9:30 a 18:00. Conviene ir justo a la apertura o entre las 10:00 y las 11:00 para evitar las aglomeraciones, ya que las tardes de fin de semana (de 12:00 a 18:00) se llenan de gente. Calcula entre dos y tres horas para la visita y aprovecha para combinarla con un paseo por el vecino Cubbon Park.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: El museo abre todos los días, incluidos los fines de semana, de 9:30 a 18:00. El horario es el mismo los siete días de la semana, aunque conviene confirmarlo antes de ir por si hay cambios en días festivos.
+    a: El museo abre de 9:30 a 18:00 todos los días excepto en Ganesha Chaturthi y Deepavali. La taquilla cierra a las 17:30.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: La franja más calmada, tanto entre semana como en fin de semana, es de 10:00 a 11:00. Conviene evitar las tardes de fin de semana, de 12:00 a 18:00, cuando hay más afluencia.
   - q: ¿Cuánto tiempo debería dedicarle?
@@ -52,7 +52,7 @@ Se trata de una de las atracciones más visitadas de su tipo en la ciudad, y esa
 
 La franja más tranquila, tanto entre semana como en fin de semana, es de 10:00 a 11:00, justo después de la apertura. Si tu agenda permite una visita en día laborable por la mañana, prácticamente tendrás para ti solo el escenario de la demostración de electricidad estática y la galería del espacio.
 
-El museo mantiene el mismo horario los siete días de la semana, de 9:30 a 18:00, así que no hay un día de cierre anticipado que tener en cuenta. Aun así, conviene confirmar el horario vigente antes de ir, ya que los museos a veces lo ajustan por festivos.
+El museo abre de 9:30 a 18:00 todos los días salvo en Ganesha Chaturthi y Deepavali, cuando permanece cerrado. Compra tu entrada antes de que cierre la taquilla a las 17:30.
 
 ## Cómo visitarlo como un local
 

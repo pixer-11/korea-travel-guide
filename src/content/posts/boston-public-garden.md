@@ -76,14 +76,14 @@ faq:
   - q: When is the Public Garden least crowded?
     a: Weekdays are usually calmer overall. On weekends, the garden tends to be quietest from 7am to 8am. For an active visit, weekend mornings before 11am are calmer than the 11am-to-8pm weekend rush.
   - q: Do the swan boats run year-round?
-    a: No, they operate seasonally, typically spring through early autumn, weather dependent. Check ahead if you're visiting in winter, as the lagoon is not in operation then.
+    a: No, they operate seasonally, typically spring through early autumn, weather dependent. They don't run in winter.
   - q: How do I get to the Public Garden by public transit?
     a: Take the Green Line (B, C, D, or E branch) to Arlington Street Station, which lets out right at the park's main entrance near the George Washington statue.
   - q: Is the Public Garden connected to Boston Common?
     a: Yes, they sit directly adjacent across Charles Street and are typically visited together as one continuous walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 Cross Charles Street from Boston Common and the ground changes under your feet. Boston Common is trampled grass and open lawn; the Public Garden, laid out in 1837 as the first public botanical garden in the United States, is curving gravel paths, cast-iron fencing and beds that are actually planted on a schedule, tulips in spring, cannas and salvia by midsummer.
 
@@ -91,19 +91,19 @@ The whole park is compact, about 24 acres, so you can walk every path in under a
 
 ## The lagoon and the swan boats
 
-The lagoon sits at the park's center, spanned by a small suspension bridge that's more decorative than functional, it's too short to actually need one. This is where the swan boats operate, pedal-driven flat boats shaped like swans that have been running since 1877, a Boston tradition older than most of the city's baseball records.
+The lagoon sits at the park's center, spanned by a small suspension bridge that's more decorative than functional given the short crossing. This is where the swan boats operate, pedal-driven flat boats shaped like swans that have been running since 1877, a Boston tradition older than most of the city's baseball records.
 
 Rides are seasonal, typically running from spring through early autumn, and cost a modest per-person fare with a family rate. There's usually a short line at the dock rather than a formal ticket booth.
 
 - Ride length: about 15 minutes, a slow loop around the lagoon
 - Best light: late afternoon, when the water throws back the trees on the Beacon Street side
-- Bring: cash or card for the dock, both are generally accepted
+- Bring: cash or card for the dock, as both are generally accepted
 
 ## George Washington and the statue circuit
 
 At the Arlington Street entrance stands an equestrian statue of George Washington, dedicated in 1869 and one of the park's oldest monuments. It's the unofficial "front door" shot for most visitors' photos.
 
-Beyond Washington, the park has a small constellation of other statues and memorials worth a slow look rather than a rushed pass: the Ether Monument commemorating the first use of surgical anesthesia, a bust of Edward Everett Hale, and a memorial honoring a nurse. None of these need more than a minute or two each, but together they turn a stroll into something closer to an outdoor museum.
+Beyond Washington, the park has a small constellation of other statues and memorials worth a slow look rather than a rushed pass: the Ether Monument commemorating the first use of surgical anesthesia, a full-length bronze statue of Edward Everett Hale, and a memorial honoring a nurse. None of these need more than a minute or two each, but together they turn a stroll into something closer to an outdoor museum.
 
 ## Make Way for Ducklings, the bronze family everyone touches
 
@@ -131,7 +131,7 @@ The park sits between Boston's Back Bay and Beacon Hill neighborhoods, bordered 
 
 - Entrances: Arlington Street (statue side), Charles Street (ducklings side), Boylston Street
 - On foot: it connects directly to Boston Common, so most visitors walk both in one loop
-- Facilities: benches throughout, but limited restrooms, plan around Boston Common's facilities if needed
+- Facilities: benches throughout but limited restrooms, so plan around Boston Common's facilities if needed
 - Pace: 30–45 minutes for a full loop; add 15–20 minutes if you ride the swan boats
 
-Because the Public Garden is genuinely one of the city's most popular attractions rather than a quiet local secret, don't expect to have it to yourself at any point during a warm-weather weekend. The trade-off is that it's also extremely well maintained, safe to walk after dark, and rarely overwhelming in the way a much larger park could be, its modest size means even a busy day never feels chaotic for long.
+Because the Public Garden is genuinely one of the city's most popular attractions rather than a quiet local secret, don't expect to have it to yourself at any point during a warm-weather weekend. The trade-off is that it's also extremely well maintained, safe to walk after dark, and rarely overwhelming in the way a much larger park could be. Its modest size means even a busy day never feels chaotic for long.

@@ -59,18 +59,18 @@ faq:
   - q: What are the opening hours for Mattancherry Palace?
     a: 10am–5pm every day except Friday, when it's closed. This applies across the whole week, including weekends.
   - q: How long should I spend at Mattancherry Palace?
-    a: 45 minutes to an hour is enough for most visitors. It's a compact single-storey building, though the murals reward slower viewing.
+    a: 45 minutes to an hour is enough for most visitors. It's a compact two-storey building, though the murals reward slower viewing.
   - q: When is the least crowded time to visit?
-    a: Arrive right at 10am opening on a weekday. Weekends get busy specifically from 11am to 5pm, so avoid that window if you can.
+    a: Arrive right at 10am opening from Monday to Thursday. Weekends get busy specifically from 11am to 5pm, so avoid that window if you can.
   - q: How do I get to Mattancherry Palace?
-    a: Take the ferry from Ernakulam to Mattancherry jetty, then walk or take an auto-rickshaw about 10 minutes. From Fort Kochi it's a 20–25 minute walk or short tuk-tuk ride.
+    a: Take the ferry from Ernakulam to Mattancherry jetty, then walk for about 10 minutes or take a short auto-rickshaw ride. From Fort Kochi it's a 20–25 minute walk or short tuk-tuk ride.
   - q: What else is nearby worth visiting?
     a: Paradesi Synagogue and Jew Street's antique and spice shops are a five-minute walk away, making it easy to combine into a half-day Mattancherry loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-27'
 ---
-You step off Bazaar Road into a low, laterite-walled courtyard, and the noise of Mattancherry's tuk-tuks drops away almost immediately. This isn't a palace of soaring domes or gilded gates. It's a squat, single-storey Kerala-style structure with a pitched, tiled roof, originally built by the Portuguese and later renovated by the Dutch, which is why most people here still call it the Dutch Palace.
+You step off Bazaar Road into a low, laterite-walled courtyard, and the noise of Mattancherry's tuk-tuks drops away almost immediately. This isn't a palace of soaring domes or gilded gates. It's a squat, two-storey Kerala-style structure with a pitched, tiled roof, originally built by the Portuguese and later renovated by the Dutch, which is why most people here still call it the Dutch Palace.
 
 ## Why it's worth the stop
 
@@ -87,9 +87,9 @@ Highlights to look for as you move room to room:
 - The coronation hall, with portraits of former Kochi rajas and their royal palanquins
 - The central chamber's Ramayana murals, among the most complete in the building
 - Royal palanquins, ceremonial weapons, and coronation robes displayed in glass cases
-- A women's bedchamber upstairs with more intimate, smaller-scale mural work
+- The ladies' room on the ground floor, with more intimate, smaller-scale mural work
 
-Floors are wooden and creak underfoot; you'll be asked to remove your shoes before entering the mural rooms, so wear something easy to slip off.
+The polished flooring is made from burnt coconut shells, lime, plant juices and egg whites. You'll be asked to remove your shoes before entering the mural rooms, so wear something easy to slip off.
 
 ## Getting there
 
@@ -99,7 +99,7 @@ The easiest approach is by ferry from Ernakulam to Mattancherry jetty, then a 10
 
 ## When to go
 
-The palace runs 10am to 5pm every day except Friday, when it's closed entirely. Don't plan a Friday visit around it. Weekends get busy specifically between 11am and 5pm, so if you can, arrive right at 10am opening on a weekday for the emptiest rooms and best light on the murals.
+The palace runs 10am to 5pm every day except Friday, when it's closed entirely. Don't plan a Friday visit around it. Weekends get busy specifically between 11am and 5pm, so if you can, arrive right at 10am opening from Monday to Thursday for the emptiest rooms and best light on the murals.
 
 Budget 45 minutes to an hour inside. It's a compact building, but the murals reward slow looking rather than a quick pass-through.
 

@@ -52,20 +52,21 @@ place:
 tags:
   - "birmingham"
   - "top attraction"
-quickAnswer: "National SEA LIFE Centre Birmingham sits on the canal at Brindleyplace, a short walk from Broad Street and the city centre. Its quietest window is 10am to 11am on weekdays. Try not to arrive between 12pm and 5pm at weekends, when it is at its busiest. Book a timed ticket online and allow around two hours for the ocean tunnel, penguins and otters."
+quickAnswer: National SEA LIFE Centre Birmingham sits on the canal at Brindleyplace, a short walk from Broad Street and the city centre. Its quietest window is 10am to 11am on weekdays. Try not to arrive after noon at weekends, when it is at its busiest. Book a timed ticket online and allow around two hours for the ocean tunnel, penguins and otters.
 faq:
-  - q: "When is the quietest time to visit National SEA LIFE Centre Birmingham?"
-    a: "Weekdays between 10am and 11am are the calmest, right after opening. Avoid 12pm to 5pm at weekends, when it is busiest. On Saturday you can beat some of the rush by arriving at the 9:30am opening."
-  - q: "How do I get there from Birmingham New Street?"
-    a: "Walk west via Victoria Square and Centenary Square to Brindleyplace, which takes roughly 15 to 20 minutes. You can also take the West Midlands Metro to the Brindleyplace stop on Broad Street, a few minutes' walk from the entrance at The Water's Edge, B1 2HL."
-  - q: "How long does a visit take?"
-    a: "Plan on about two hours, or closer to three with young children and several feeding talks. It closes at 4pm on weekdays, so morning starts work best."
-  - q: "What are the opening hours?"
-    a: "Monday to Friday 10am to 4pm, Saturday 9:30am to 5pm and Sunday 10am to 4:30pm. Check the official website before you go in case of seasonal changes."
-  - q: "What else is nearby?"
-    a: "The Ikon Gallery, Gas Street Basin, the canal towpaths and the Library of Birmingham are all within a short walk. So are the restaurants of Brindleyplace and Broad Street."
+  - q: When is the quietest time to visit National SEA LIFE Centre Birmingham?
+    a: Weekdays between 10am and 11am are the calmest, right after opening. Avoid the hours from noon to closing at weekends, when it is busiest. On Saturday you can beat some of the rush by arriving at the 9:30am opening.
+  - q: How do I get there from Birmingham New Street?
+    a: Walk west via Victoria Square and Centenary Square to Brindleyplace, which takes roughly 15 to 20 minutes. You can also take the West Midlands Metro to the Brindleyplace stop on Broad Street, a few minutes' walk from the entrance at The Water's Edge, B1 2HL.
+  - q: How long does a visit take?
+    a: Plan on about two hours, or closer to three with young children and several feeding talks. It closes at 4pm on weekdays, so morning starts work best.
+  - q: What are the opening hours?
+    a: In a normal week it opens from 10am to 4pm Monday to Friday, 9:30am to 5pm on Saturday and 10am to 4:30pm on Sunday. Last entry is an hour before closing. Hours are longer on some holiday dates, so check the aquarium's calendar for your day.
+  - q: What else is nearby?
+    a: The Ikon Gallery, Gas Street Basin, the canal towpaths and the Library of Birmingham are all within a short walk. So are the restaurants of Brindleyplace and Broad Street.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A glass box on the canal
@@ -81,7 +82,7 @@ The main event is the ocean tunnel. It is a full 360-degree acrylic tube, and sh
 Around it, the displays move from shallow British waters to tropical reefs. Headliners worth planning around:
 
 - **Gentoo penguins** in a chilled enclosure, best at feeding time
-- **Asian short-clawed otters**, busiest and loudest when they're fed
+- **Alaskan sea otters**, busiest and loudest when they're fed
 - **Sea turtles** in the large ocean display
 - **Rockpool and touch-style areas** where staff explain what's in front of you
 - **Jellyfish tanks**, backlit so the bells glow against the dark
@@ -96,7 +97,7 @@ The West Midlands Metro is quicker for tired legs. Its Brindleyplace stop on Bro
 
 ## Booking, timing and the tunnel shuffle
 
-This is one of Birmingham's most visited attractions, so timing matters more than anything else. It's calmest between 10am and 11am on weekdays. On weekdays it opens at 10am, so arriving at opening puts you inside the quiet hour. Weekends are a different story. Avoid 12pm to 5pm on Saturdays and Sundays, when it's at its busiest.
+This is one of Birmingham's most visited attractions, so timing matters more than anything else. It's calmest between 10am and 11am on weekdays. On weekdays it opens at 10am, so arriving at opening puts you inside the quiet hour. Weekends are a different story. Avoid the hours from noon to closing on Saturdays and Sundays, when it's at its busiest.
 
 On Saturday the doors open earlier, at 9:30am, and that head start is worth taking if a weekend is your only option. Sunday opens at 10am. Opening hours run:
 
@@ -104,11 +105,11 @@ On Saturday the doors open earlier, at 9:30am, and that head start is worth taki
 - **Saturday:** 9:30am to 5pm
 - **Sunday:** 10am to 4:30pm
 
-Book online in advance. Entry works on timed slots, and the current prices are on the official SEA LIFE website. Card and contactless payment is standard in the UK, and tipping isn't expected here. In the tunnel, the unspoken rule is to take your photo and step aside so the next family can reach the glass.
+Book online in advance. Visitors under 16 should come with someone aged 18 or over. Entry works on timed slots, and the current prices are on the official SEA LIFE website. Card and contactless payment is standard in the UK, and tipping isn't expected here. In the tunnel, the unspoken rule is to take your photo and step aside so the next family can reach the glass.
 
 ## How long to stay and what it suits
 
-Most visits take about two hours. It stretches towards three if you catch several talks or have young children who linger at the touch pools. Weekday hours close at 4pm, so a mid-afternoon arrival leaves you rushing. Starting in the morning is the better plan.
+Most visits take about two hours. It stretches towards three if you catch several talks or have young children who linger at the touch pools. The centre closes at 4pm on weekdays, so a mid-afternoon arrival leaves you rushing. Starting in the morning is the better plan.
 
 The draw is at its strongest for families with children up to about ten. The centre also offers group packages for schools and parties. Adults who come on their own tend to get the most from the tunnel and the penguins, and less from the smaller themed tanks.
 

@@ -46,14 +46,14 @@ faq:
     a: Sri Veeramakaliamman Temple, Serangoon Road's spice and sari shops, and the broader Little India district are all within a few minutes' walk of Tekka Centre.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Tekka Centre matters
 
-This isn't a restaurant so much as a whole neighborhood under one roof. Tekka Centre has anchored Little India since the market itself traces back to 1915, moving into this current two-storey building in 1982.
+This isn't a restaurant so much as a whole neighborhood under one roof. The market has anchored Little India since 1915 and moved into the current two-storey building in 1982.
 
-Downstairs is a wet market, fish on ice, whole chickens, mountains of okra and curry leaves. Upstairs is where you actually eat: a sprawling hawker centre with stalls that have fed this district for generations.
+Downstairs is a wet market with fish on ice, whole chickens, mountains of okra and curry leaves. On the same floor is a sprawling hawker centre with stalls that have fed this district for generations. Upstairs are the retail shops.
 
 ## Getting there
 
@@ -73,7 +73,7 @@ Look for:
 - **Rojak and popiah**, cooling, fresh counterpoints if the curries get too heavy
 - **Chinese economy rice**, for anyone in your group who wants something plainer
 
-Don't expect table service. Order at the stall counter, take a number or wait for your name, and carry your own tray back if there's no clearing staff nearby.
+Don't expect table service. Order at the stall counter, take a number or wait for your name, and take your tray and crockery to a return station when you finish. It's the rule in Singapore's hawker centres, even with cleaning staff around.
 
 ## When to go
 
@@ -88,13 +88,13 @@ Give yourself 45 minutes to an hour if you're just eating, longer if you want to
 Tekka Centre is firmly on the tourist map now, so the trick isn't finding it quietly. It's timing your visit well.
 
 - **Avoid peak lunch (roughly 11:30am–1:30pm)** on weekdays, when office workers from nearby Little India and Farrer Park descend en masse.
-- **Pay mostly in cash.** Many stalls still don't take cards, though some now accept PayNow or mobile payment, carry small notes to be safe.
+- **Pay mostly in cash.** Many stalls still don't take cards, though some now accept PayNow or mobile payment. Carry small notes to be safe.
 - **Scout before you queue.** Walk the full floor once before committing to a stall; portions and specialities vary more than the uniform seating suggests.
 - **Share a table.** Seating is communal and shared tables are normal. Don't wait for an empty one to yourself.
-- **Skip the "biryani vs briyani" debate** and just try both, different stalls spell and season it differently, and locals rarely agree on which is best.
+- **Skip the "biryani vs briyani" debate** and just try both. Different stalls spell and season it differently, and locals rarely agree on which is best.
 - **Tissue packets on a table mean it's taken**, a small local custom known as "chope-ing" a seat.
 
-The most common tourist mistake here is treating it like a single restaurant with one menu. It's dozens of independent stalls, each with its own specialty, queue length and rhythm, wandering first pays off far more than sitting at the first counter you see.
+The most common tourist mistake here is treating it like a single restaurant with one menu. It's dozens of independent stalls, each with its own specialty, queue length and rhythm. Wandering first pays off far more than sitting at the first counter you see.
 
 Pair your visit with a walk down Buffalo Road and onto Serangoon Road afterward, where the spice shops, garland stalls and Sri Veeramakaliamman Temple are all within a few minutes on foot.
 

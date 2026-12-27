@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: purmamarca-pucara-de-tilcara
-srcHash: '3e79d1ad576d'
+srcHash: '0372a44e7087'
 title: 'Pucará de Tilcara: guía de viaje desde Purmamarca (4.7★)'
 description: En las afueras de Tilcara, a unos 25 km al norte de Purmamarca por la Ruta Nacional 9, en la Quebrada de Humahuaca (Jujuy), se alza el Pucará de Tilcara, un poblado prehispánico en lo alto de un cerro, reconstruido en parte. Con 4.7★ (17,578 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En las afueras de Tilcara, a unos 25 km al norte de Purmamarca por la Ruta Nacional 9, en la Quebrada de Humahuaca (Jujuy), se encuentra el Pucará de Tilcara, un poblado prehispánico parcialmente reconstruido sobre un cerro. Abre de martes a domingo, de 9am a 6:30pm, y permanece cerrado los lunes. Calcule dos horas para recorrer las ruinas y el jardín botánico, y otros 45 minutos para el museo arqueológico de la plaza principal de Tilcara.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Pucará de Tilcara desde Purmamarca?
     a: 'Tilcara queda a unos 25 km al norte por la Ruta Nacional 9, a una media hora en coche o en autobús regional. Desde el centro del pueblo hay que caminar alrededor de 1 km: se cruza el puente sobre el río Huasamayo y se sigue cuesta arriba por el camino hasta la entrada.'
   - q: ¿Abre el Pucará de Tilcara los lunes?
-    a: No. Cierra los lunes y abre de martes a domingo, de 9am a 6:30pm. Como los horarios pueden variar según la temporada y en días festivos, conviene consultar la página oficial antes de ir.
+    a: No. Cierra los lunes y abre de martes a domingo, de 9am a 6:30pm. El último ingreso es a las 5:15pm. Como los horarios pueden variar según la temporada y en días festivos, conviene consultar la página oficial antes de ir.
   - q: ¿Cuánto tiempo hace falta para la visita?
     a: Recorrer las ruinas, el monumento de la cima y el jardín botánico lleva entre 1.5 y 2 horas. Al museo arqueológico de la plaza de Tilcara habrá que dedicarle después unos 45 minutos más.
   - q: ¿Cuál es la mejor época para visitarlo?
@@ -44,21 +44,21 @@ Desde el centro de Tilcara hasta el pucará hay alrededor de un kilómetro a pie
 
 ## Cuándo subir
 
-Para recorrer el cerro sin prisas, cuente con 1.5 a 2 horas. El sitio abre de martes a domingo, de 9am a 6:30pm, y cierra los lunes. Los horarios pueden variar según la temporada y en días festivos, por lo que es recomendable consultar la página oficial antes de salir.
+Para recorrer el cerro sin prisas, cuente con 1.5 a 2 horas. El sitio abre de martes a domingo, de 9am a 6:30pm, y cierra los lunes. El último ingreso es a las 5:15pm. Los horarios pueden variar según la temporada y en días festivos, por lo que es recomendable consultar la página oficial antes de salir.
 
 El cierre de los lunes sorprende a muchos viajeros que recorren la Quebrada. Si se aloja en Purmamarca, reserve ese día para el Cerro de los Siete Colores o las Salinas Grandes y deje Tilcara para otra jornada.
 
-La temporada de lluvias va de diciembre a marzo. Por la tarde suelen formarse tormentas sobre las montañas, así que lo más prudente es visitarlo por la mañana. En los meses secos del invierno el cielo está despejado, aunque en la cima el viento puede ser frío.
+La temporada de lluvias va de diciembre a marzo. Cuando llueve, se cierra el circuito de visita. Por la tarde suelen formarse tormentas sobre las montañas, así que lo más prudente es visitarlo por la mañana. En los meses secos del invierno el cielo está despejado, aunque en la cima el viento puede ser frío.
 
 ## La boletería y las multitudes
 
-Es una de las paradas más concurridas de la Quebrada. Las excursiones de un día desde Jujuy y Salta la incluyen con frecuencia, así que no espere tenerla para usted solo. Si llega justo a las 9am, lo normal es que ya esté en el cerro antes de que suban las furgonetas desde el sur. Al final de la tarde, cuando los excursionistas ya se han marchado, también suele haber más tranquilidad.
+Es una de las paradas más concurridas de la Quebrada. Las excursiones de un día desde Jujuy y Salta la incluyen con frecuencia, así que no espere tenerla para usted solo. Si llega justo a las 9am, lo normal es que ya esté en el cerro antes de que suban las furgonetas desde el sur. Al final de la tarde, cuando los excursionistas ya se han marchado, también suele haber más tranquilidad, pero llegue antes de la hora del último ingreso, a las 5:15pm.
 
 - **Entradas:** se venden en una boletería junto a la entrada, donde están expuestos los precios vigentes. Las tarifas suelen ser distintas para residentes argentinos y visitantes extranjeros, así que lleve el pasaporte.
 - **Pago:** en la Quebrada no siempre funciona el pago con tarjeta, de modo que pregunte en la boletería qué medios aceptan antes de hacer la fila.
 - **El museo:** en la plaza de Tilcara, el Museo Arqueológico guarda piezas halladas en el sitio. Pregunte si la entrada sirve para ambos lugares y consérvela hasta haber visitado los dos.
 - **En el cerro:** no se salga de los senderos señalizados ni se suba a los muros. Incluso los sectores reconstruidos se apoyan en cimientos originales.
-- **Guías:** es posible que cerca de la entrada le ofrezcan un guía local. Antes de empezar, acuerde qué incluye el recorrido y cuánto cuesta.
+- **Guías:** las visitas guiadas de la universidad deben reservarse por internet. Los días de apertura también puede recorrer el sitio a pie por su cuenta.
 
 ## Un día completo en Tilcara
 

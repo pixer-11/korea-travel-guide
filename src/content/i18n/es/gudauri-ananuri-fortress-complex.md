@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gudauri-ananuri-fortress-complex
-srcHash: '3844b0ee0182'
+srcHash: '0a92c3e14e1f'
 title: 'Complejo fortificado de Ananuri: guía de viaje desde Gudauri (4.6★)'
 description: El complejo fortificado de Ananuri se alza sobre el embalse de Zhinvali, junto a la Carretera Militar Georgiana. Queda a unos 45 km al sur de Gudauri y a unos 72 km al norte de Tiflis, así que resulta una parada cómoda entre ambas. Con una valoración de 4.6★ (16,154 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El complejo fortificado de Ananuri se alza sobre el embalse de Zhinvali, junto a la Carretera Militar Georgiana. Está a unos 45 km al sur de Gudauri y a unos 72 km al norte de Tiflis, de modo que es fácil detenerse allí en el trayecto entre una y otra. Calcule entre 45 y 90 minutos para la visita. Abre de 9am–8pm. Hay menos gente entre semana de 3pm a 8pm; conviene evitar los fines de semana entre las 10am y las 3pm, cuando llegan los grupos organizados.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Abre de 9am–8pm todos los días de la semana. Como el horario puede variar según la temporada o con motivo de las festividades religiosas, compruébelo antes de organizar una visita a última hora.
   - q: ¿Hay que respetar alguna norma de vestimenta?
-    a: Sí. Las dos iglesias siguen en activo y pertenecen al culto ortodoxo. Las mujeres deben cubrirse el cabello y llevar falda; los hombres, pantalón largo. Junto a la puerta suele haber pañuelos y telas para cubrirse, pero lo más seguro es llevar los propios.
+    a: Sí. Las iglesias siguen en activo y pertenecen al culto ortodoxo. Las mujeres deben cubrirse el cabello y llevar falda; los hombres, pantalón largo. Junto a la puerta suele haber pañuelos y telas para cubrirse, pero lo más seguro es llevar los propios.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 45 y 90 minutos bastan para contemplar las fachadas labradas de la Iglesia de la Asunción, ver la iglesia pequeña, subir a la torre Sheupovari y bajar paseando hasta el embalse.
 ---
@@ -24,11 +24,11 @@ En la ruta hacia Gudauri y Kazbegi, Ananuri es la primera gran parada al norte d
 
 ## Un bastión ducal a orillas del Aragvi
 
-El complejo fue la sede de los eristavis, los duques de Aragvi, que gobernaron este valle desde el siglo XIII. Casi todo lo que hoy se conserva data de los siglos XVI y XVII. La reseña editorial lo describe como un castillo escenario de muchas batallas, una definición que se queda corta ante lo violenta que fue su historia.
+El complejo fue la sede de los eristavis, los duques de Aragvi, que gobernaron este valle desde el siglo XIII. Casi todo lo que hoy se conserva data de los siglos XVI y XVII. Fue escenario de numerosas batallas y tuvo una historia violenta.
 
 La fortaleza consta de dos partes:
 
-- **La fortaleza superior**, todavía bastante intacta, que alberga las dos iglesias y la gran torre cuadrada.
+- **La fortaleza superior**, todavía bastante intacta, que alberga las dos iglesias principales y la gran torre cuadrada.
 - **La fortaleza inferior**, hoy en gran parte en ruinas y sumergida en parte bajo el agua.
 
 El embalse, en cambio, es moderno. La presa de Zhinvali se terminó en la década de 1980 e inundó la antigua aldea que rodeaba las murallas. Por eso el agua queda hoy tan cerca de las fortificaciones.
@@ -60,7 +60,7 @@ Abre de 9am–8pm todos los días de la semana. En Georgia, los lugares históri
 
 ## Pañuelos, velas y la puerta de la iglesia
 
-Las dos iglesias siguen en activo, son ortodoxas y en ellas se exige la norma de vestimenta. Las mujeres se cubren el cabello y llevan falda; los hombres visten pantalón largo y entran con la cabeza descubierta. Para quien llegue desprevenido suele haber telas y pañuelos junto a la puerta de la iglesia, aunque llevar los propios ahorra tiempo.
+Las iglesias del recinto siguen en activo, son ortodoxas y en ellas se exige el cumplimiento de las normas de vestimenta. Las mujeres se cubren el cabello y llevan falda; los hombres visten pantalón largo y entran con la cabeza descubierta. Para quien llegue desprevenido suele haber telas y pañuelos junto a la puerta de la iglesia, aunque llevar los propios ahorra tiempo.
 
 Algunas costumbres que le facilitarán la visita:
 
@@ -77,7 +77,7 @@ Si no dispone de coche, las marshrutkas (microbuses compartidos) con destino a S
 
 ## Ananuri y el resto de la ruta
 
-La mayoría de los visitantes pasa aquí entre 45 y 90 minutos, tiempo suficiente para ver las dos iglesias, subir a la torre y pasear junto al agua. Si se queda más, restará tiempo a las paradas que esperan más al norte.
+La mayoría de los visitantes pasa aquí entre 45 y 90 minutos, tiempo suficiente para ver las iglesias, subir a la torre y pasear junto al agua. Si se queda más, restará tiempo a las paradas que esperan más al norte.
 
 En la misma carretera se encuentran:
 

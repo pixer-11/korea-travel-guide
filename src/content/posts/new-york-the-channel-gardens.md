@@ -74,16 +74,16 @@ faq:
   - q: How long should I spend there?
     a: About 10–15 minutes for a walk-through; longer if you visit during the holiday season when the angel light displays and the nearby Christmas tree draw extra attention.
   - q: What's the nearest subway stop?
-    a: 47–50 Sts–Rockefeller Center on the B, D, F, and M lines lets you off right at the plaza; the Fifth Ave/53rd St stop on the E and M is also a short walk.
+    a: 47–50 Sts–Rockefeller Center on the B, D, F, and M lines lets you off right at the plaza; the Fifth Ave/53rd St stop, on the E and on weekdays also the F, is a short walk too.
   - q: What's nearby if I want to combine a visit?
     a: The gardens lead straight into the Rockefeller Plaza sunken rink and Prometheus statue, with Radio City Music Hall and St. Patrick's Cathedral both within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-25'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
-You come up out of the subway or round the corner from Fifth Avenue and suddenly the sidewalk crowds thin into something almost formal: a slim, tiled channel of a garden running dead straight between two limestone buildings, six shallow pools stepping down toward the plaza like a staircase made of water. This is the Channel Gardens, and the name isn't poetic license, it sits literally between the British Building (Rockefeller Center's homage to the UK) and La Maison Française, "channeling" the flow of foot traffic the way the English Channel sits between Britain and France.
+You come up out of the subway or round the corner from Fifth Avenue and suddenly the sidewalk crowds thin into something almost formal: a slim, tiled channel of a garden running dead straight between two limestone buildings, six shallow pools stepping down toward the plaza like a staircase made of water. This is the Channel Gardens, and the name isn't poetic license. The gardens sit literally between the British Building (Rockefeller Center's homage to the UK) and La Maison Française, "channeling" the flow of foot traffic the way the English Channel sits between Britain and France.
 
 It's a tiny space by New York standards, maybe 200 feet long, but it's one of the few spots in Midtown where someone has clearly, deliberately planted something beautiful and changed it with the seasons rather than just paved it over.
 
@@ -97,7 +97,7 @@ Plan on ten minutes to walk it slowly, more if you're there in December when eve
 
 The gardens sit at 45–47 Rockefeller Plaza, in the heart of the Rockefeller Center complex in Midtown Manhattan, right off Fifth Avenue between 49th and 50th Streets. The closest subway is 47–50 Sts–Rockefeller Center on the B, D, F, and M lines. Take the exit that surfaces directly onto the Rockefeller Plaza concourse and you'll walk straight into the north end of the gardens.
 
-It's also an easy five-minute walk from Fifth Avenue/53rd St on the E and M lines, or from St. Patrick's Cathedral if you're doing a Midtown walking loop that includes Radio City Music Hall a block north.
+It's also an easy five-minute walk from Fifth Avenue/53rd St on the E line, which the F joins on weekdays, or from St. Patrick's Cathedral if you're doing a Midtown walking loop that includes Radio City Music Hall a block north.
 
 ## When to go
 

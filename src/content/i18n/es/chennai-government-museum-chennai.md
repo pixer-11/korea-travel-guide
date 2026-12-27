@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: chennai-government-museum-chennai
-srcHash: 'af52c453d034'
+srcHash: '9fabea448921'
 title: 'Museo Gubernamental de Chennai: Guía de viaje (4.3★)'
-description: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola, escultura en piedra e historia natural de Chennai, y abre todos los días de 10:30 a 18:30, excepto los viernes. 4.3★ (20,375 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola, escultura en piedra e historia natural de Chennai, y abre todos los días de 10:30 a 18:30, excepto los viernes. Procura ir en la última hora antes del cierre (17:00–18:00), que es cuando hay menos gente. Los fines de semana se llena entre las 11:00 y las 17:00. Calcula entre dos y tres horas para recorrer la galería de bronces, las galerías principales de Bronce/Escultura en el complejo de Pantheon Road, y la National Art Gallery de al lado.
+description: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola, escultura en piedra e historia natural de Chennai, y suele abrir de 10:30 a 18:30, excepto los viernes. 4.3★ (20,375 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola, escultura en piedra e historia natural de Chennai, y suele abrir de 10:30 a 18:30, excepto los viernes. Procura ir entre las 17:00 y las 18:00, que es cuando hay menos gente. Los fines de semana se llena entre las 11:00 y las 17:00. Calcula entre dos y tres horas para recorrer la galería de bronces, las galerías principales de Bronce/Escultura en el complejo de Pantheon Road, y la National Art Gallery de al lado.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: De 10:30 a 18:30 todos los días excepto los viernes, cuando el museo permanece cerrado por completo.
+    a: El museo abre de 10:30 a 18:30, excepto los viernes, las festividades de Deepavali y Pongal, el 26 de enero, el 15 de agosto y el 2 de octubre.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
     a: Entre las 17:00 y las 18:00, tanto entre semana como los fines de semana, justo antes del cierre. Los fines de semana de 11:00 a 17:00 son el momento de más afluencia, y conviene evitarlo si es posible.
   - q: ¿Cuánto tiempo debería dedicarle?
@@ -37,7 +37,7 @@ No intentes verlo todo. El museo tiene varias galerías independientes y la mayo
 Prioriza:
 
 - La **Galería de Bronces**: bronces de las eras chola, pallava y vijayanagara, incluidas varias fundiciones de Nataraja y Ardhanarishvara
-- La **Galería de Escultura**: relieves en mármol de Amaravati y piezas de piedra budistas tempranas
+- La **Galería de Escultura**, con los relieves en piedra caliza de Amaravati y las esculturas en piedra de los primeros tiempos del budismo
 - El edificio de la **National Art Gallery**, justo al lado — miniaturas mogolas y pinturas de Tanjore, alojadas en un llamativo edificio indo-sarraceno rojo con cúpula de azulejos
 - La **sección de antropología**: artefactos tribales y hallazgos arqueológicos de Tamil Nadu, menos concurrida y a menudo pasada por alto
 
@@ -45,18 +45,18 @@ La sección infantil y las galerías de historia natural valen la pena si viajas
 
 ## Cuándo ir
 
-El museo cierra todos los viernes, así que no planees tu visita ese día — esto sorprende a muchos visitantes primerizos que asumen que abre todos los días.
+El museo cierra todos los viernes, algo que sorprende a muchos visitantes primerizos que dan por hecho que abre todos los días. También cierra durante las festividades de Deepavali y Pongal, el 26 de enero, el 15 de agosto y el 2 de octubre.
 
-Los días que está abierto, la afluencia aumenta de forma constante y los fines de semana se llena de verdad entre las 11:00 y las 17:00, con grupos escolares y familias que ocupan las salas de escultura y bronces. El tramo con menos gente, ya sea entre semana o en fin de semana, es la última hora antes del cierre, de 17:00 a 18:00. Las galerías se vacían y realmente puedes plantarte frente a los bronces de Nataraja sin aglomeraciones.
+Los días que está abierto, la afluencia aumenta de forma constante y los fines de semana se llena de verdad entre las 11:00 y las 17:00, con grupos escolares y familias que ocupan las salas de escultura y bronces. La franja con menos gente, tanto entre semana como los fines de semana, va de 17:00 a 18:00, cuando las galerías se vacían y puedes plantarte frente a los bronces de Nataraja sin aglomeraciones.
 
-Si solo puedes ir un fin de semana, llega justo a la apertura, a las 10:30, o espera hasta después de las 17:00.
+Si solo puedes ir un fin de semana, llega justo a la hora de apertura, a las 10:30. Después de las 17:00 también hay menos gente, pero solo te dará tiempo a recorrer una o dos galerías.
 
 ## Cómo visitarlo como un local
 
 Dado lo popular que es este museo, la jugada más inteligente es escoger bien el horario, no intentar evitar la multitud del todo. No es un sitio poco conocido, así que hay que planear en torno a las aglomeraciones más que esperar esquivarlas por completo.
 
 - **Ve tarde.** La franja de 17:00 a 18:00 antes del cierre es notablemente más tranquila que la avalancha de fin de semana entre las 11:00 y las 17:00.
-- **Compra las entradas en la taquilla, no en línea**: no hay un portal de reservas oficial confiable, y la cola avanza rápido fuera de las horas pico.
+- **Compra las entradas en la taquilla o en línea.** El museo dispone de un formulario de reserva en línea y la cola de la taquilla avanza rápido fuera de las horas pico.
 - **Lleva efectivo en billetes pequeños** para la entrada y para la tarifa aparte de la cámara si quieres fotografiar dentro; el pago con tarjeta no está siempre disponible.
 - **Ajusta tu visita a un tamaño manejable.** Los locales que visitan el museo con regularidad suelen elegir dos o tres galerías por visita en lugar de intentar recorrer todo el complejo de una vez. Solo las salas de bronces y escultura pueden llevarte más de una hora si lees las etiquetas.
 - Cerca de la entrada suelen rondar guías que ofrecen visitas guiadas — acuerda un precio de antemano si quieres contratar uno, o prescinde de ello y usa los carteles de las galerías, que son bastante detallados en inglés.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-bajra-sandhi-monument
-srcHash: '712d23ee56cf'
+srcHash: '5cc3e099f468'
 title: 'Monumento Bajra Sandhi: Guía de Viaje de Bali (4.6★)'
 description: 'El Monumento Bajra Sandhi se alza en pleno centro de Renon, un distrito gubernamental de Denpasar Selatan, dentro de un amplio parque público que los habitantes locales usan para correr y volar cometas. 4.6★ (15.967 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Monumento Bajra Sandhi se alza en pleno centro de Renon, un distrito gubernamental de Denpasar Selatan, dentro de un amplio parque público que los habitantes locales usan para correr y volar cometas. Es un lugar popular, no un secreto, así que si vas un fin de semana, procura ir entre las 12:00 y las 15:00 para evitar la aglomeración que se forma entre las 10:00 y las 11:00. Calcula una hora para recorrer las salas de dioramas del interior más una vuelta por el césped circundante.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente el Monumento Bajra Sandhi?
     a: Está en Jl. Raya Puputan No.142, en Renon, Denpasar Selatan, un distrito gubernamental del sur de Denpasar, Bali. Se levanta en pleno centro de Lapangan Puputan Margarana, la gran plaza pública.
   - q: ¿Cuál es el horario de apertura?
-    a: De 8:00 a 17:00 de lunes a viernes, de 9:00 a 17:00 los sábados, y con una apertura más tardía, a las 10:00, hasta las 17:00 los domingos. Ten en cuenta esa apertura más tardía si tu visita es en domingo.
+    a: De 8:00 a 17:00 de lunes a viernes, de 9:00 a 17:00 los sábados, y con una apertura más tardía, a las 10:00, hasta las 17:00 los domingos. Ten en cuenta esa apertura más tardía si tu visita es en domingo. El museo cierra por Nyepi, el día del silencio en Bali.
   - q: ¿Cuál es el momento más tranquilo para visitarlo en fin de semana?
     a: Los patrones de afluencia muestran que la franja de mayor concurrencia en fin de semana es de 10:00 a 11:00, así que conviene llegar entre las 12:00 y las 15:00, una vez que ha bajado el ajetreo de última hora de la mañana.
   - q: ¿Cuánto tiempo debería reservar para la visita?
@@ -40,11 +40,11 @@ La mayor parte del césped abierto carece de sombra, así que el calor a mediod�
 
 Bajra Sandhi es un lugar muy conocido y muy visitado, uno de los monumentos con más reseñas de Denpasar, así que en ningún momento lo tendrás para ti solo. Los datos de afluencia de fin de semana son concretos: la actividad tiende a aumentar a media mañana, y la franja más tranquila va de mediodía a primera hora de la tarde.
 
-El horario es de 8:00 a 17:00 de lunes a viernes, de 9:00 a 17:00 los sábados, y con una apertura más tardía, a las 10:00, los domingos, también hasta las 17:00. Si vas un fin de semana, evita la última hora de la mañana y apunta a la primera hora de la tarde.
+El horario es de 8:00 a 17:00 de lunes a viernes, de 9:00 a 17:00 los sábados, y con una apertura más tardía, a las 10:00, los domingos, también hasta las 17:00. El museo cierra por Nyepi, el día del silencio en Bali. Si vas un fin de semana, evita la última hora de la mañana y apunta a la primera hora de la tarde.
 
 - Entre semana, las mañanas suelen ser más tranquilas en general, antes de que lleguen los grupos turísticos y las visitas escolares
 - Sábado y domingo: evita el tramo de 10:00 a 11:00 y ve mejor entre el mediodía y media tarde
-- Los domingos abren una hora más tarde que el resto de la semana, así que no tiene sentido llegar antes de las 10:00
+- Los domingos abren a las 10:00, dos horas más tarde que entre semana, así que no tiene sentido llegar antes
 
 ## Cómo llegar y cómo moverse por el lugar
 

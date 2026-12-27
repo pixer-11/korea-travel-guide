@@ -1,26 +1,26 @@
 ---
 lang: es
 slug: siem-reap-royal-independence-gardens
-srcHash: 'd90555c9a9ff'
+srcHash: 'c5b576652c32'
 title: 'Jardines de la Independencia Real: guía de viaje de Siem Reap (4,4★)'
 description: 'Los Jardines de la Independencia Real son un parque público sobre la Ruta Nacional 6 (carretera del Aeropuerto) en Siem Reap, abierto las 24 horas y de entrada gratuita. 4,4★ (2.990 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Los Jardines de la Independencia Real son un parque público sobre la Ruta Nacional 6 (carretera del Aeropuerto) en Siem Reap, abierto las 24 horas y de entrada gratuita. Conviene visitarlo temprano por la mañana, cuando el calor todavía no aprieta, o después de la puesta de sol, ya que los fines de semana se llena entre las 16:00 y las 22:00 h con vecinos que salen a caminar. Basta con reservar entre 30 y 45 minutos si vas de paso entre el aeropuerto y el centro o Angkor.
+quickAnswer: Los Jardines de la Independencia Real son un parque público sobre la Ruta Nacional 6 (carretera del Aeropuerto) en Siem Reap, abierto las 24 horas y de entrada gratuita. Conviene visitarlo temprano por la mañana, cuando el calor todavía no aprieta, o después de la puesta de sol, ya que los fines de semana se llena entre las 16:00 y las 22:00 h con vecinos que salen a caminar. Reserva entre 30 y 45 minutos para visitarlo de camino entre la ciudad y Angkor.
 faq:
   - q: ¿Hay que pagar entrada para visitar los Jardines de la Independencia Real?
     a: No, el parque es gratuito y está abierto al público las 24 horas del día, todos los días de la semana.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: La mañana temprano, aproximadamente entre las 6:00 y las 8:00 h, es cuando hay más calma. Los fines de semana, conviene evitar el horario de 16:00 a 22:00 h, cuando la afluencia local llega a su punto máximo por los paseos vespertinos y el ejercicio en grupo.
   - q: ¿Cómo se llega desde el aeropuerto o desde la ciudad?
-    a: El parque está directamente sobre la Ruta Nacional 6 (carretera del Aeropuerto), así que cualquier tuk-tuk, taxi o servicio de transporte privado que circule entre el aeropuerto y el centro de Siem Reap puede dejarte allí en pocos minutos.
+    a: El parque está justo sobre la Ruta Nacional 6, a un corto trayecto en tuk-tuk desde el centro de la ciudad. El antiguo aeropuerto, que quedaba más adelante por esta carretera, cerró en 2023. El actual Aeropuerto Internacional de Siem Reap Angkor está a unos 50 km de la ciudad, así que incluye los jardines en tu recorrido por la ciudad y no de camino a tomar un vuelo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos recorriendo los estanques y el monumento, más tiempo si se detienen a comer algo en algún puesto ambulante.
   - q: ¿Qué más hay cerca?
     a: Tanto el Wat Preah Prom Rath como el paseo junto al río Siem Reap están a un corto trayecto en tuk-tuk, lo que permite armar fácilmente un itinerario combinado de medio día.
 ---
 
-Los Jardines de la Independencia Real están justo sobre la carretera del aeropuerto, una franja verde de árboles frondosos y estanques de lirios que la mayoría de los visitantes deja atrás sin detenerse. Es un error.
+Los Jardines de la Independencia Real están justo sobre la Ruta Nacional 6, una franja verde de árboles frondosos y estanques de lirios que la mayoría de los visitantes deja atrás sin detenerse. Es un error.
 
-En cuanto se deja atrás el ruidoso asfalto de la Ruta Nacional 6, el zumbido del tráfico desaparece casi al instante. Los frangipanis dejan caer flores blancas sobre los senderos, monjes con túnicas azafranadas cruzan entre los santuarios y el aire huele levemente a loto y a césped recién cortado. Es un remanso de calma entre el aeropuerto y los templos.
+En cuanto se deja atrás el ruidoso asfalto de la Ruta Nacional 6, el zumbido del tráfico desaparece casi al instante. Los frangipanis dejan caer flores blancas sobre los senderos, monjes con túnicas azafranadas cruzan entre los santuarios y el aire huele levemente a loto y a césped recién cortado. Es un remanso de calma entre la ciudad y los templos.
 
 ## Por qué vale la pena parar
 
@@ -30,11 +30,11 @@ Los vecinos vienen aquí a caminar, a estirar, a hacer aeróbicos en grupo al at
 
 ## Cómo llegar
 
-Los jardines están directamente sobre la carretera del Aeropuerto (Ruta Nacional 6), entre el Aeropuerto Internacional de Siem Reap y el centro de la ciudad, por lo que la mayoría de los visitantes pasa por aquí de camino a o desde un vuelo.
+Los jardines están justo sobre la Ruta Nacional 6, a un corto trayecto en coche desde el centro de la ciudad. Muchos visitantes aún la conocen como carretera del Aeropuerto, pero en octubre de 2023 el aeropuerto se trasladó a unos 50 km de la ciudad.
 
 - En tuk-tuk: un trayecto corto y económico desde el Mercado Viejo (Old Market) o la zona de Pub Street, normalmente de 10 a 15 minutos.
 - En bicicleta: las calles llanas y tranquilas hacen que sea fácil llegar pedaleando desde la mayoría de los alojamientos de la ciudad.
-- En coche o taxi del aeropuerto: pide al conductor que se detenga un momento si vas hacia el aeropuerto o vienes de él; hay espacio junto a la carretera para parar.
+- En coche: pide al conductor que se detenga un momento. Hay espacio junto a la carretera para parar.
 
 No hay tarifa de entrada y las puertas nunca se cierran, ya que el parque está oficialmente abierto las 24 horas, los siete días de la semana.
 

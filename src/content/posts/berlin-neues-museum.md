@@ -60,39 +60,21 @@ place:
 tags:
   - berlin
   - museum
-quickAnswer: >-
-  The Neues Museum sits on Museum Island in Berlin's Mitte district, at
-  Bodestraße 1-3. It holds the bust of Nefertiti, Egyptian art and prehistoric
-  finds inside David Chipperfield's restoration of a war-damaged 19th-century
-  building. It opens Tuesday to Sunday from 10am to 6pm and is closed Mondays;
-  weekends are busiest from 11am to 6pm, so book a 10am slot or come on a
-  weekday.
+quickAnswer: The Neues Museum sits on Museum Island in Berlin's Mitte district, at Bodestraße 1-3. It holds the bust of Nefertiti, Egyptian art and prehistoric finds inside David Chipperfield's restoration of a war-damaged 19th-century building. It opens Tuesday to Sunday from 10am to 6pm and is usually closed on Mondays. Weekends are busiest from 11am to 6pm, so book a 10am slot or come on a weekday.
 faq:
   - q: When is the quietest time to visit the Neues Museum?
-    a: >-
-      Weekends are busiest from 11am to 6pm, so avoid those hours if you can. On
-      a Saturday or Sunday, book the 10am opening slot and see Nefertiti first.
-      A weekday visit (Tuesday to Friday) is a more relaxed choice.
+    a: Weekends are busiest from 11am to 6pm, so avoid those hours if you can. On a Saturday or Sunday, book the 10am opening slot and see Nefertiti first. A weekday visit (Tuesday to Friday) is a more relaxed choice.
   - q: Is the Neues Museum open on Mondays?
-    a: No. It is closed on Mondays and open Tuesday to Sunday from 10am to 6pm.
+    a: Usually no. It opens Tuesday to Sunday from 10am to 6pm and on some public holiday Mondays.
   - q: How do I get to the Neues Museum?
-    a: >-
-      Take the U5 to Museumsinsel and walk north across the Lustgarten. You can
-      also take the S-Bahn (S3, S5, S7, S9) to Hackescher Markt and walk about
-      ten minutes over the Friedrichsbrücke. The entrance is usually through the
-      James-Simon-Galerie.
+    a: Take the U5 to Museumsinsel and walk north across the Lustgarten. You can also take the S-Bahn (S3, S5, S7, S9) to Hackescher Markt and walk about ten minutes over the Friedrichsbrücke. The entrance is usually through the James-Simon-Galerie.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours for the Egyptian and prehistory collections plus
-      the restored building. Add more time if you're visiting other Museum
-      Island museums the same day.
+    a: Allow two to three hours for the Egyptian and prehistory collections plus the restored building. Add more time if you're visiting other Museum Island museums the same day.
   - q: Can I take photos of Nefertiti?
-    a: >-
-      No. Photography is not allowed in the domed room where the bust is
-      displayed. You can take photos in most other galleries.
+    a: No. Photography is not allowed in the domed room where the bust is displayed. You can take photos in most other galleries.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-27'
 ---
 ## A ruin rebuilt around its scars
 
@@ -141,7 +123,7 @@ Weekends are the problem. From 11am to 6pm on Saturdays and Sundays the gallerie
 A few habits help:
 
 - Leave big bags and coats in the James-Simon-Galerie cloakroom or lockers. Large bags aren't allowed in the galleries.
-- Doors open at 10am and close at 6pm, Tuesday to Sunday. Every museum on the island is shut on Mondays, so don't plan a Monday visit.
+- Doors open at 10am and close at 6pm, Tuesday to Sunday. The museums on the island usually close on Mondays, though the Neues Museum opens on some public-holiday Mondays.
 - If you're seeing more than one island museum, look at the Museum Island day ticket on the official site.
 - Speak quietly in the dome room. Guards will remind you if you don't.
 

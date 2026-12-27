@@ -19,28 +19,18 @@ gallery: []
 place:
   id: ChIJSfcOLSAhe0gRiC2sI72ydFg
   name: Liverpool Cathedral
-  address: 'St James’ Mount, Liverpool L1 7AZ, UK'
+  address: St James’ Mount, Liverpool L1 7AZ, UK
   rating: 4.8
   userRatingsTotal: 16812
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6373915898053143944&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6373915898053143944&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 53.397463699999996
   lng: -2.9733025
   phone: +44 151 709 6271
-  openingHours:
-    - 'Monday: 10:00 AM – 6:00 PM'
-    - 'Tuesday: 10:00 AM – 6:00 PM'
-    - 'Wednesday: 10:00 AM – 6:00 PM'
-    - 'Thursday: 10:00 AM – 6:00 PM'
-    - 'Friday: 10:00 AM – 6:00 PM'
-    - 'Saturday: 10:00 AM – 6:00 PM'
-    - 'Sunday: 10:00 AM – 6:00 PM'
   busyness:
     updated: 2026-09-30T00:00:00.000Z
     weekdayQuiet:
       - 10
-      - 17
     weekendBusy:
       - 12
       - 13
@@ -48,47 +38,30 @@ place:
       - 15
       - 16
     venueId: ven_6746647932374973324369526730656841534c4f6366534a496843
+  hoursOmitted: The cathedral has shorter winter opening hours.
 tags:
   - liverpool
   - top attraction
-quickAnswer: >-
-  Liverpool Cathedral stands on St James' Mount at the south end of Hope Street
-  in Liverpool city centre. It is Britain's largest cathedral, with the world's
-  highest Gothic arches and a tower you can climb. It opens 10am to 6pm every
-  day; weekdays are calm all day, while weekends are busiest between 12pm and
-  5pm, so go on a weekday or at a 10am weekend opening.
+quickAnswer: Liverpool Cathedral stands on St James' Mount at the south end of Hope Street in Liverpool city centre. It is Britain's largest cathedral, with the world's highest Gothic arches and a tower you can climb. It usually opens from 10am to 6pm, but from 26 December 2026 to 12 February 2027 it closes at 4pm on weekdays and 5pm at weekends. Weekdays are calm all day, while weekends are busiest between noon and 5pm, so go on a weekday or at 10am on Saturday. On Sundays, come at noon for sightseeing.
 faq:
   - q: When is the quietest time to visit Liverpool Cathedral?
-    a: >-
-      Weekdays are quiet for the whole of opening hours, 10am to 6pm. Weekends
-      are busiest from 12pm to 5pm, so arrive at the 10am opening if Saturday or
-      Sunday is your only option.
+    a: Weekdays are quiet throughout opening hours. Weekends are busiest from noon to 5pm, so arrive at 10am on Saturday if you can. On Sundays, come at noon for sightseeing, as the morning is for worship.
   - q: What are Liverpool Cathedral's opening hours?
-    a: >-
-      It is open 10am to 6pm every day, Monday to Sunday. Services can close off
-      some areas for a short time.
+    a: It usually opens from 10am to 6pm, with Sunday sightseeing from noon. From 26 December 2026 to 12 February 2027, it closes at 4pm on weekdays and 5pm at weekends. Last entry to the cathedral is 15 minutes before closing, and the last entry to the tower is normally at 4:30pm. Services can close off some areas for a short time.
   - q: How do I get to Liverpool Cathedral from the train station?
-    a: >-
-      From Liverpool Central (Merseyrail) it is about a 15-minute uphill walk.
-      From Lime Street it is about 20 minutes. The cathedral is at the south end
-      of Hope Street on St James' Mount.
+    a: From Liverpool Central (Merseyrail) it is about a 15-minute uphill walk. From Lime Street it is about 20 minutes. The cathedral is at the south end of Hope Street on St James' Mount.
   - q: How long should I spend there?
-    a: >-
-      Allow about 90 minutes for the nave, the Lady Chapel and the gardens. Add
-      extra time for the tower, especially on a weekend afternoon.
+    a: Allow about 90 minutes for the nave, the Lady Chapel and the gardens. Add extra time for the tower, especially on a weekend afternoon.
   - q: What is nearby?
-    a: >-
-      The Metropolitan Cathedral is a 10-minute walk away at the other end of
-      Hope Street. St James' Gardens is just below the cathedral, and the
-      Georgian Quarter and Philharmonic Hall are along the way.
+    a: The Metropolitan Cathedral is a 10-minute walk away at the other end of Hope Street. St James' Gardens is just below the cathedral, and the Georgian Quarter and Philharmonic Hall are along the way.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-06'
+updatedDate: '2026-12-27'
 ---
 
 ## Red sandstone on a ridge
 
-The building is huge. Giles Gilbert Scott designed it, construction began in 1904 and the cathedral was finished in 1978. It is built of red sandstone and sits on St James' Mount above the city. Its central tower rises over 100 metres and can be seen from across the Mersey.
+The building is huge. Giles Gilbert Scott designed it. Construction began in 1904 and the cathedral was finished in 1978. It is built of red sandstone and sits on St James' Mount above the city. Its central tower rises over 100 metres and can be seen from across the Mersey.
 
 Inside, the nave opens into a single vast space under the highest Gothic arches in the world. Sound carries a long way in it. The organ is the largest in the UK, and the tower holds the highest and heaviest ring of bells anywhere.
 
@@ -99,14 +72,14 @@ Give yourself around 90 minutes, or longer if you climb the tower. Look for thes
 - **The Lady Chapel**: the first part completed, in 1910. Its scale is intimate, with stained glass and a carved reredos.
 - **The Great West Window**: the huge glass wall at the Hope Street end.
 - **Tracey Emin's "For You"**: a pink neon message installed under the west window in 2008.
-- **The Tower**: lifts and then stairs take you up to open views over the Anglican skyline, the docks and the Welsh hills on a clear day.
+- **The Tower**: lifts and then stairs take you up to open views over the city's skyline, the docks and the Welsh hills on a clear day.
 - **St James' Gardens**: a former quarry and cemetery below the cathedral's east side, reached by a sloping path.
 
 ## Timing your visit around worship
 
 This is a working Church of England cathedral, not a museum. Services go on during opening hours, and parts of the building can be roped off while they happen. Walk around quietly during a service, or join in: choral evensong is open to anyone.
 
-The doors are open 10am to 6pm every day of the week. Weekdays are quiet from opening to close, so any weekday slot works well. Try not to arrive between 12pm and 5pm on a weekend, when crowd levels peak and the tower queue is at its longest. On a Saturday or Sunday, be there at 10am.
+The doors are usually open from 10am to 6pm. From 26 December 2026 to 12 February 2027, the cathedral closes at 4pm on weekdays and 5pm at weekends. Last entry is 15 minutes before closing, and the last entry to the tower is normally at 4:30pm. Weekdays are quiet from opening to close, so any weekday slot works well. Weekend crowds peak between noon and 5pm, when the tower queue is at its longest. On Saturday, be there at 10am. On Sunday, come at noon for sightseeing, as the morning is for worship.
 
 Photography is generally fine for personal use. Put your phone away during worship and in the Lady Chapel if prayers are going on. The tower needs a ticket, and its current price is shown at the welcome desk and on the cathedral's official website. Donations toward upkeep are invited at the entrance.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-the-channel-gardens
-srcHash: '80bd8818eb6c'
+srcHash: 'ad33a59b43b3'
 title: 'Channel Gardens: Guía de viaje de Nueva York (4.7★)'
 description: 'Los Channel Gardens son el estrecho paseo de seis estanques que separa los edificios británico y francés del Rockefeller Center, y que conecta la Quinta Avenida con la plaza hundida y la pista de patinaje. 4.7★ (744 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Channel Gardens son el estrecho paseo de seis estanques que separa los edificios británico y francés del Rockefeller Center, y que conecta la Quinta Avenida con la plaza hundida y la pista de patinaje. Se puede recorrer las 24 horas y de forma gratuita en cualquier momento; los tramos más tranquilos los fines de semana son de 7:00 a 8:00, de 9:00 a 13:00 y de 20:00 a 23:00, mientras que conviene evitar la franja de 17:00 a 18:00 si se quieren disfrutar los parterres sin gente alrededor. Basta con reservar entre 10 y 15 minutos para el paseo, más si uno se detiene a contemplar las plantaciones de temporada.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Unos 10 a 15 minutos para recorrerlo; más tiempo si se visita durante la temporada navideña, cuando los ángeles iluminados y el árbol de Navidad cercano atraen aún más atención.
   - q: ¿Cuál es la estación de metro más cercana?
-    a: La estación 47–50 Sts–Rockefeller Center, servida por las líneas B, D, F y M, deja al visitante justo en la plaza; la parada de Fifth Ave/53rd St, en las líneas E y M, también queda a poca distancia caminando.
+    a: La estación 47–50 Sts–Rockefeller Center, servida por las líneas B, D, F y M, deja al visitante justo en la plaza; la parada de Fifth Ave/53rd St, donde para la línea E y, entre semana, también la F, queda igualmente a poca distancia a pie.
   - q: ¿Qué hay cerca para combinar la visita?
     a: Los jardines desembocan directamente en la plaza hundida de Rockefeller Plaza y en la estatua de Prometeo, mientras que el Radio City Music Hall y la Catedral de San Patricio quedan a solo unos minutos a pie.
 ---
@@ -36,7 +36,7 @@ Conviene calcular unos diez minutos para recorrerlo con calma, y más tiempo si 
 
 Los jardines se ubican en el 45-47 de Rockefeller Plaza, en el corazón del complejo Rockefeller Center, en pleno Midtown Manhattan, justo al lado de la Quinta Avenida, entre las calles 49 y 50. La estación de metro más cercana es 47–50 Sts–Rockefeller Center, servida por las líneas B, D, F y M: hay que tomar la salida que da directamente a la explanada de Rockefeller Plaza para llegar de frente al extremo norte de los jardines.
 
-También se puede llegar caminando cinco minutos desde Fifth Avenue/53rd St, en las líneas E y M, o desde la Catedral de San Patricio, si se está haciendo un recorrido a pie por Midtown que incluya el Radio City Music Hall, una cuadra al norte.
+También se puede llegar caminando cinco minutos desde Fifth Avenue/53rd St, donde para la línea E y, entre semana, también la F, o desde la Catedral de San Patricio, si se está haciendo un recorrido a pie por Midtown que incluya el Radio City Music Hall, una cuadra al norte.
 
 ## Cuándo ir
 

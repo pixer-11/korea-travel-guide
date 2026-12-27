@@ -65,16 +65,16 @@ faq:
   - q: Where exactly is Paradox Museum Mumbai located?
     a: It's in Shreeniwas House on H Somani Marg, Fort, behind Bombay Gymkhana and near John Cathedral School at Azad Maidan — a short ride from both Churchgate and CST stations.
   - q: What are the opening hours?
-    a: 11am–8pm Monday through Friday, and 11am–8:30pm on Saturday and Sunday.
+    a: 11am–8pm Monday through Friday, and 11am–8:30pm on Saturday and Sunday. Arrive at the time on your ticket, as late entry isn't permitted.
   - q: When is the quietest time to visit?
-    a: Weekday afternoons are calm throughout the day. On weekends, go right at opening between 11am and noon, and avoid 2pm–7pm when it gets busiest.
+    a: Weekdays are calm throughout the day. On weekends, go right at opening between 11am and noon, and avoid 2pm–7pm when it gets busiest.
   - q: How long should I plan to spend there?
     a: Most visitors spend 60–90 minutes moving through the illusion rooms, longer if you're stopping to get the perfect photo in each one.
   - q: Should I book tickets in advance?
     a: Yes, it's a very popular attraction, so booking online ahead of time is strongly recommended over walking in, especially on weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -88,9 +88,9 @@ It's one of the more consistently well-rated attractions in South Mumbai, and th
 
 The museum sits inside Shreeniwas House on H Somani Marg, in the Fort area, right behind Bombay Gymkhana and near Azad Maidan.
 
-Churchgate and CST (Chhatrapati Shivaji Maharaj Terminus) railway stations are both a short taxi or auto ride away, making this an easy add-on if you're already exploring Fort's colonial-era streets.
+Churchgate and CST (Chhatrapati Shivaji Maharaj Terminus) railway stations are both a short taxi ride away, as auto-rickshaws aren't allowed in this part of Mumbai. That makes it an easy add-on if you're already exploring Fort's colonial-era streets.
 
-Street parking near Azad Maidan is limited and unpredictable, especially on weekends, so most visitors arrive by cab, auto-rickshaw, or on foot from a nearby station.
+Street parking near Azad Maidan is limited and unpredictable, especially on weekends, so most visitors arrive by cab or on foot from a nearby station.
 
 ## What to see and do
 
@@ -105,7 +105,7 @@ Staff are usually on hand in each room to help you find the exact angle that sel
 
 ## When to go
 
-The museum runs 11am to 8pm most weekdays, and stays open until 8:30pm on Saturdays and Sundays.
+The museum runs 11am to 8pm most weekdays, and stays open until 8:30pm on Saturdays and Sundays. Arrive at the time on your ticket, as late entry isn't permitted.
 
 Crowd patterns are fairly predictable here. Weekday hours overall run quieter throughout, while weekends see a genuine lull only in that first hour after opening, from 11am to noon.
 
@@ -119,7 +119,7 @@ Book your slot online ahead of time rather than showing up and hoping. This is a
 
 Payment is almost entirely digital here; UPI and card are the norm, cash less so, in line with most ticketed attractions across Mumbai now.
 
-Wear solid colours and avoid busy patterns, the illusions photograph far better against plain clothing, and staff will often tell you this if you're wearing something distracting.
+Wear solid colours and avoid busy patterns. The illusions photograph far better against plain clothing, and staff will often tell you this if you're wearing something distracting.
 
 The biggest mistake first-timers make is rushing. Each room needs a minute or two of experimenting with angles before the illusion clicks in a photo, so don't just snap once and move on.
 

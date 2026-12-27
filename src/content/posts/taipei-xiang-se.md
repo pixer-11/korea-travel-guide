@@ -21,15 +21,8 @@ faq:
   - q: Where can I book a table?
     a: Xiang Se takes reservations online through inline.
 aiGenerated: true
-heroImage:
-  url: https://fastly.4sqi.net/img/general/original/4988430_0vMo4rPbqRINq6OsZroKzyI5eq_AAb8oI56sN22CzbM.jpg
-  credit: 'Photo: Foursquare user content (湘8老 xiang. ba. lao)'
-  license: foursquare
-  source: https://foursquare.com/v/5256905c498e0483c7b80a9e
-  focus:
-    x: 50
-    'y': 45
 updatedDate: '2026-12-27'
+photoless: true
 ---
 
 At Xiang Se (香色) in the summer of 2026, diners added a layer of colour with a stamp at each course. By the sixth course, they had completed a picture.

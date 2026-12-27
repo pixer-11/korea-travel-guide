@@ -29,14 +29,6 @@ place:
   lat: 34.3299036
   lng: 134.0457696
   phone: +81 87-833-7411
-  openingHours:
-    - "Monday: 6:00 AM – 5:30 PM"
-    - "Tuesday: 6:00 AM – 5:30 PM"
-    - "Wednesday: 6:00 AM – 5:30 PM"
-    - "Thursday: 6:00 AM – 5:30 PM"
-    - "Friday: 6:00 AM – 5:30 PM"
-    - "Saturday: 6:00 AM – 6:30 PM"
-    - "Sunday: 6:00 AM – 5:30 PM"
   busyness:
     updated: 2026-10-10T00:00:00.000Z
     weekdayQuiet:
@@ -57,15 +49,16 @@ place:
       - 14
       - 15
     venueId: ven_67377639646f514d46454652557a5572724c49533463554a496843
+  hoursOmitted: Opening and closing times vary by month.
 tags:
   - takamatsu
   - top attraction
-quickAnswer: Ritsurin Garden is a 17th-century feudal lord's stroll garden in Ritsurin-chō, Takamatsu, about 2 km south of JR Takamatsu Station, with ponds, arched bridges, a teahouse and a wooden boat ride. Its hours are 6am–5:30pm every day, except Saturday, when it stays open until 6:30pm. Come between 7am and 9am for the quietest paths, and avoid 10am–4pm on weekends, when it is busiest.
+quickAnswer: Ritsurin Garden is a 17th-century feudal lord's stroll garden in Ritsurin-chō, Takamatsu, about 2 km south of JR Takamatsu Station, with ponds, arched bridges, a teahouse and a wooden boat ride. Its hours vary by month, with opening between 5:30am and 7am and closing between 5pm and 7pm. Come between 7am and 9am for the quietest paths, and avoid 10am–4pm on weekends, when it is busiest.
 faq:
   - q: When is the quietest time to visit Ritsurin Garden?
     a: Between 7am and 9am, on both weekdays and weekends. Avoid 10am–4pm on weekends, which is the busiest stretch.
   - q: What are Ritsurin Garden's opening hours?
-    a: It opens at 6am every day. It closes at 5:30pm, except on Saturday, when it stays open until 6:30pm.
+    a: The garden opens daily from 7am to 5pm in December and January, from 7am to 5:30pm in February and from 6:30am to 6pm in March. It opens from 5:30am to 6:30pm in April, May and September, and from 5:30am to 7pm from June to August. October hours are from 6am to 5:30pm and November hours are from 6:30am to 5pm.
   - q: How do I get to Ritsurin Garden from Takamatsu Station?
     a: Take a bus south along Chūō-dōri to the east gate, or walk for about 25 minutes. You can also take the Kotoden Kotohira Line to Ritsurin-Kōen Station, or the JR Kōtoku Line to Ritsurin-Kōen-Kitaguchi Station by the north gate.
   - q: How long should I spend at Ritsurin Garden?
@@ -74,6 +67,7 @@ faq:
     a: Tamamo Park and the Takamatsu Castle ruins are near the port, and ferries to Naoshima leave from there too. There are also plenty of sanuki udon counters around the city.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Pines, ponds and Mount Shiun
@@ -91,14 +85,14 @@ Points to aim for:
 - **Hiraiho**: a small hill above the South Pond. It gives the postcard view of Engetsu-kyō bridge and the pines across the water.
 - **Engetsu-kyō**: the arched bridge whose reflection draws a full circle on calm water.
 - **Kikugetsu-tei**: the lakeside teahouse. You sit on tatami and are served matcha with a seasonal sweet, looking out over the South Pond.
-- **The wasen boat ride**: a wooden boat poled slowly around the South Pond, giving you the bridges and pines at water level.
+- **The wasen boat ride**: a wooden boat poled slowly around the South Pond, giving you the bridges and pines at water level. Children under three cannot ride, and children of primary-school age or younger must be accompanied by a guardian.
 - **Hokutei's lotus and iris ponds**: these are at their best in early summer.
 
 ## Beating the weekend crowds
 
-This is one of Shikoku's busiest sights. Plan your timing around that. The garden opens at 6am every day, and the calmest window is 7am–9am on weekdays and weekends alike. On weekends, try not to arrive between 10am and 4pm, when groups fill the narrow bridges and the Hiraiho viewpoint.
+This is one of Shikoku's busiest sights. Plan your timing around that. The garden opens between 5:30am and 7am depending on the month, and the calmest window is from 7am to 9am on weekdays and weekends alike. On weekends, try not to arrive between 10am and 4pm, when groups fill the narrow bridges and the Hiraiho viewpoint.
 
-An early start pays off twice. The ponds tend to be stillest in the morning, which is when Engetsu-kyō's reflection works best. Closing time is 5:30pm most days, except on Saturday, when the garden stays open until 6:30pm. Buy your ticket at the gate; current prices are posted there and on the official site.
+An early start pays off twice. The ponds tend to be stillest in the morning, which is when Engetsu-kyō's reflection works best. Closing time is 5pm from November to January, 5:30pm in February and October, 6pm in March, 6:30pm in April, May and September, and 7pm from June to August. Buy your ticket at the gate; current prices are posted there and on the official site.
 
 Some etiquette that matters here:
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: matsuyama-matsuyama-castle
-srcHash: 'd99302a2bc2b'
+srcHash: 'de0ba23388eb'
 title: 'Castillo de Matsuyama: guía de viaje (4.5★)'
 description: 'En pleno centro de Matsuyama (Ehime), el castillo corona el monte Katsuyama y se sube en telesilla, en teleférico o a pie en 20–30 minutos desde la calle comercial de Okaido. 4.5★ (17,272 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Matsuyama (Ehime), el castillo corona el monte Katsuyama. Para llegar hasta él puede tomar el telesilla o el teleférico, o bien subir a pie en 20–30 minutos desde la calle comercial de Okaido. La torre del homenaje abre todos los días del año de 9:00 AM a 4:30 PM. Entre semana, la franja más tranquila va de 9am a 10am; los fines de semana conviene evitar el intervalo de 11am a 3pm, cuando se concentra más gente.
+quickAnswer: En pleno centro de Matsuyama (Ehime), el castillo corona el monte Katsuyama. Para llegar hasta él puede tomar el telesilla o el teleférico, o bien subir a pie en 20–30 minutos desde la calle comercial de Okaido. La torre del homenaje abre a las 9:00 AM y cierra a las 5:00 PM durante la mayor parte del año, a las 4:30 PM en diciembre y enero y a las 5:30 PM en agosto. Entre semana, la franja más tranquila va de 9am a 10am; los fines de semana conviene evitar el intervalo de 11am a 3pm, cuando se concentra más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el castillo de Matsuyama?
     a: Entre semana, la franja más tranquila va de 9am a 10am, así que lo ideal es tomar el primer remonte. Los fines de semana, evite el intervalo de 11am a 3pm, que es el de mayor afluencia.
   - q: ¿Cuál es el horario del castillo de Matsuyama?
-    a: La torre del homenaje abre todos los días de la semana de 9:00 AM a 4:30 PM. El último acceso es anterior al cierre, de modo que conviene reservar tiempo suficiente para subir la colina.
+    a: La torre del homenaje abre todos los días a las 9:00 AM y cierra a las 5:00 PM durante la mayor parte del año, a las 4:30 PM en diciembre y enero y a las 5:30 PM en agosto. El último acceso es 30 minutos antes del cierre. El único día que permanece cerrada es el tercer miércoles de diciembre.
   - q: ¿Cómo se llega al castillo de Matsuyama desde la estación de Matsuyama?
     a: Tome el tranvía urbano de Iyotetsu hasta la parada de Okaido, un trayecto de unos diez minutos, y camine unos minutos hasta la estación del teleférico. Desde allí puede subir en teleférico o en telesilla, o bien recorrer a pie alguno de los senderos del monte Katsuyama.
   - q: ¿Es mejor el teleférico o el telesilla?
-    a: Ambos salen de la misma estación y suben en paralelo. El telesilla es descubierto, se viaja con las piernas colgando y ofrece mejores vistas. El teleférico, cerrado, resulta más práctico con equipaje, con niños pequeños o cuando llueve. En cualquier caso, desde lo alto quedan unos diez minutos a pie hasta la torre.
+    a: Ambos salen de la misma estación y suben en paralelo, aunque el telesilla estará cerrado por reparaciones del 12 de enero al 4 de marzo de 2027. El telesilla es descubierto, se viaja con las piernas colgando y ofrece mejores vistas. El teleférico, cerrado, resulta más práctico con equipaje, con niños pequeños o cuando llueve. En cualquier caso, desde lo alto quedan unos diez minutos a pie hasta la torre.
   - q: ¿Cuánto tiempo hay que dedicar al castillo de Matsuyama?
     a: Calcule entre dos y tres horas para la subida, el interior de la torre y el recinto de la cima. Si piensa bajar a pie pasando por el Jardín Histórico de Ninomaru, añada algo más de tiempo.
 ---
@@ -44,8 +44,8 @@ La mayoría de los visitantes parte de la estación del teleférico, en la verti
 Desde allí hay tres opciones:
 
 - **Teleférico**: cerrado y rápido; es la mejor alternativa si lleva equipaje o si llueve
-- **Telesilla**: al aire libre y más lento, pero es el trayecto que más se recuerda
-- **A pie**: varios senderos pavimentados suben la colina, entre ellos los que parten del lado de la sede de la prefectura y de la vertiente occidental. Calcule 20–30 minutos; en algunos tramos la pendiente es pronunciada.
+- **Telesilla**: al aire libre y más lento, pero es el trayecto que más se recuerda. Estará cerrado del 12 de enero al 4 de marzo de 2027
+- **A pie**: varios senderos pavimentados suben la colina, entre ellos los que parten del lado de la sede de la prefectura y de la vertiente occidental. Calcule 20–30 minutos. En algunos tramos la pendiente es pronunciada. El sendero de Shinonome, junto al teleférico, estará cerrado por trabajos de mantenimiento del arbolado del 12 de enero al 12 de marzo de 2027, con un desvío para los peatones.
 
 Ambos remontes le dejarán a unos diez minutos a pie de la torre. Suba como suba, le tocará salvar escalones de piedra.
 
@@ -53,13 +53,13 @@ Ambos remontes le dejarán a unos diez minutos a pie de la torre. Suba como suba
 
 Al tratarse de un lugar muy concurrido, lo más importante es elegir bien la hora. **Entre semana, la franja más tranquila es de 9am a 10am.** Si toma el primer remonte de la mañana, podrá subir las escaleras de la torre sin nadie haciendo cola detrás. **Los fines de semana, evite el intervalo de 11am a 3pm**, cuando los grupos organizados y las familias se agolpan en las puertas y en las estrechas escaleras interiores.
 
-La torre abre todos los días del año de 9:00 AM a 4:30 PM. El último acceso es anterior al cierre, así que no emprenda la subida a última hora de la tarde. Los precios vigentes de las entradas están expuestos en la estación del teleférico y en la entrada de la torre.
+La torre abre a las 9:00 AM y cierra a las 5:00 PM durante la mayor parte del año, a las 4:30 PM en diciembre y enero y a las 5:30 PM en agosto. El último acceso es 30 minutos antes del cierre, así que no emprenda la subida a última hora de la tarde. La torre permanece cerrada por limpieza durante todo el tercer miércoles de diciembre. Los precios vigentes de las entradas están expuestos en la estación del teleférico y en la entrada de la torre.
 
 Dentro de la torre conviene respetar estas costumbres:
 
 - **Descálcese** en la entrada y lleve los zapatos consigo. Póngase unos calcetines que no le importe enseñar.
 - **Suba y baje despacio** y, al bajar, hágalo de cara a los escalones, como la mayoría de los visitantes japoneses
-- **Reduzca al mínimo el bulto de su equipaje**: los pasillos son angostos y no hay rellanos amplios
+- **Deje atrás los bolsos y las mochilas grandes**: los pasillos son angostos y no hay rellanos amplios
 - **Deje sitio junto a las ventanas de la última planta** para que los demás también puedan hacer sus fotos
 
 ## La mejor época para visitar la colina

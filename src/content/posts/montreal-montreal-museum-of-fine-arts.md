@@ -57,21 +57,21 @@ place:
 tags:
   - montreal
   - museum
-quickAnswer: The Montreal Museum of Fine Arts sits on Rue Sherbrooke Ouest in Montreal's Golden Square Mile, a short walk from Guy-Concordia metro on the Green Line. Give it 2–4 hours. On weekdays it's calmest from 10am to 11am, and on Wednesdays, when it stays open until 9pm, also from 5pm to 6pm. On weekends, try not to arrive between 12pm and 5pm.
+quickAnswer: The Montreal Museum of Fine Arts sits on Rue Sherbrooke Ouest in Montreal's Golden Square Mile, a short walk from Guy-Concordia metro on the Green Line. Give it 2–4 hours. From Tuesday to Friday it's calmest from 10am to 11am. On Wednesday evenings the museum stays open until 9pm, but only for its big temporary exhibition. On weekends, try not to arrive between 12pm and 5pm.
 faq:
   - q: When is the quietest time to visit the Montreal Museum of Fine Arts?
-    a: On weekdays, 10am–11am and 5pm–6pm are the quietest windows. The 5pm–6pm slot only exists on Wednesday, when the museum stays open until 9pm. Avoid weekends between 12pm and 5pm, the busiest stretch.
+    a: From Tuesday to Friday, 10am to 11am is the quietest window for the permanent collection. The other quiet hour is 5pm to 6pm on Wednesday, when only the big temporary exhibition is open. Avoid weekends between 12pm and 5pm, the busiest stretch.
   - q: Which metro station is closest?
     a: Guy-Concordia on the Green Line is about a five-minute walk south of the museum. Peel, also on the Green Line, is a similar walk away.
   - q: Is the museum open on Mondays?
-    a: No, it's closed on Mondays. It opens 10am–5pm Tuesday to Sunday, with a late opening to 9pm on Wednesdays. Hours change around holidays, so check the official site before you go.
+    a: No, it's closed on Mondays. It opens from 10am to 5pm Tuesday to Sunday. On Wednesdays the big temporary exhibition stays open until 9pm, while the permanent collection closes at 5pm. Hours change around holidays, so check the official site before you go.
   - q: How long should I spend there?
     a: About three hours covers the Québec and Canadian galleries plus one other pavilion. Allow most of a day if you also want to see a major temporary exhibition.
   - q: What's nearby to pair with a visit?
     a: McGill University and the mansions of the Golden Square Mile are a short walk away. Rue Crescent's cafés are a few blocks south. Mount Royal park starts up the hill to the north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-22'
+updatedDate: '2026-12-27'
 ---
 
 ## Five buildings on one street
@@ -86,9 +86,9 @@ The museum's layout makes most sense from below. Underground galleries link the 
 
 What each building holds, roughly:
 
-- **Michal and Renata Hornstein Pavilion** (the 1912 marble building): the original home, built for the older collections and archaeology.
+- **Michal and Renata Hornstein Pavilion**: the original 1912 marble building, built for the older collections and archaeology. You'll find the Inuit art display on the ground floor.
 - **Jean-Noël Desmarais Pavilion** (Safdie, 1991): the main entrance and the big temporary exhibitions.
-- **Claire and Marc Bourgie Pavilion**: Québec and Canadian art, including Inuit works, in a converted church. It still has its Tiffany stained-glass windows, and Bourgie Hall concerts are held in the old nave.
+- **Claire and Marc Bourgie Pavilion**: Québec and Canadian art in a converted church. It still has its Tiffany stained-glass windows, and Bourgie Hall concerts are held in the old nave.
 - **Liliane and David M. Stewart Pavilion**: decorative arts and design.
 - **Michel de la Chenelière International Pavilion** (2016): international art across several floors.
 
@@ -96,17 +96,17 @@ Pick up a floor plan at the entrance. The levels don't line up neatly between bu
 
 ## What to see if your time is short
 
-Go for the Canadian and Québec galleries first. The museum is best known for these, and you'll struggle to find this range anywhere outside the country. Expect Group of Seven landscapes and a strong run of Inuit sculpture. There's also abstract work by the Montreal painters who signed the 1948 *Refus global*, such as Paul-Émile Borduas and Jean-Paul Riopelle.
+Go for the Canadian and Québec galleries first. The museum is best known for these, and you'll struggle to find this range anywhere outside the country. Expect Group of Seven landscapes. For Inuit sculpture, head to the ground floor of the Michal and Renata Hornstein Pavilion. There's also abstract work by the Montreal painters who signed the 1948 *Refus global*, such as Paul-Émile Borduas and Jean-Paul Riopelle.
 
 If you have another hour, cross back underground to the international collections. Then look at what's showing in the Desmarais Pavilion. Temporary exhibitions here are often the reason Montrealers come back, and the biggest ones draw queues of their own.
 
 Three hours covers the highlights at a steady walk. A full day is realistic if a major exhibition is on.
 
-## A quiet evening before office workers arrive
+## A quiet hour on Wednesday evenings
 
-The museum's late night is its timing quirk. It's open 10am–5pm Tuesday to Sunday and closed Mondays. On Wednesdays it stays open until 9pm.
+The museum's late night is its timing quirk. It's open 10am–5pm Tuesday to Sunday and closed Mondays. On Wednesdays the permanent collection closes at 5pm and only the big temporary exhibition stays open until 9pm.
 
-That evening is the best slot of the week. The weekday window from 5pm to 6pm is one of the two quietest times we have data for, and only Wednesday opening reaches it. Office workers drift in later in the evening. If you arrive straight after 5pm, the first stretch is often yours.
+For the permanent collection, come between 10am and 11am from Tuesday to Friday. For the exhibition, Wednesday from 5pm to 6pm is the other quiet window. Office workers drift in later in the evening. If you arrive straight after 5pm, the first stretch is often yours.
 
 Like most museums, the MBAM shifts its hours for holidays and exhibition runs. Check this month's schedule on the official site before you plan around the late opening.
 
@@ -114,8 +114,8 @@ Like most museums, the MBAM shifts its hours for holidays and exhibition runs. C
 
 Expect company: this is one of the most-visited sights in the city. Timing makes more difference than anything else you can do.
 
-- **Weekdays, 10am–11am** is the calmest stretch. Come at opening and head straight to the Canadian galleries.
-- **Wednesday, 5pm–6pm** is the other quiet window, as described above.
+- **Tuesday to Friday, 10am to 11am** is the calmest stretch. Come at opening and head straight to the Canadian galleries.
+- **Wednesday, 5pm to 6pm** is the other quiet window, for the temporary exhibition only.
 - **Weekends, 12pm–5pm** is the busiest stretch. If a weekend is your only option, be at the door at 10am.
 
 Book major exhibitions ahead online. Timed tickets for the big shows can sell out on weekends, and current prices and options are posted on the official site.
@@ -129,7 +129,7 @@ A few habits help the visit go smoothly:
 - **Cloakroom first.** In winter everyone arrives in a heavy parka. Check yours along with your bag, because large backpacks aren't welcome in the galleries.
 - **Cards are standard.** Tapping a card or phone is normal at the ticket desk, the shop and the café.
 - **Ask before photographing temporary shows.** Phone photos without flash are usually fine in the permanent collection. Loaned exhibitions sometimes ban photography, and signs at the entrance will say so.
-- **Look up the Bourgie Hall programme.** A concert in the old church is a separate ticketed event. It pairs well with a Wednesday evening visit.
+- **Look up the Bourgie Hall programme.** A concert in the old church is a separate ticketed event. It pairs well with a Wednesday evening visit to the exhibition.
 
 ## Getting there and the blocks around it
 

@@ -1,6 +1,6 @@
 ---
 title: 'Country Music Hall of Fame and Museum: Nashville Travel Guide'
-description: The Country Music Hall of Fame and Museum sits at 222 Rep. John Lewis Way S in downtown Nashville, open daily 9am–5pm. 4.6★ (20,963 reviews). What visitors say, hours, and tips.
+description: The Country Music Hall of Fame and Museum sits at 222 Rep. John Lewis Way S in downtown Nashville, open 9am–5pm. 4.6★ (20,963 reviews). What visitors say, hours, and tips.
 country: United States
 region: Nashville
 category: attraction
@@ -55,26 +55,21 @@ place:
 tags:
   - nashville
   - top attraction
-quickAnswer: >-
-  The Country Music Hall of Fame and Museum sits at 222 Rep. John Lewis Way S in
-  downtown Nashville, open daily 9am–5pm. Budget two to three hours, more if you
-  add the Historic RCA Studio B tour. Weekend mornings between 9am and 10am are
-  your calmest window; by 11am the lobby fills and stays busy until
-  mid-afternoon.
+quickAnswer: The Country Music Hall of Fame and Museum sits at 222 Rep. John Lewis Way S in downtown Nashville, open 9am–5pm. Budget two to three hours, more if you add the Historic RCA Studio B tour. Weekend mornings between 9am and 10am are your calmest window; by 11am the lobby fills and stays busy until mid-afternoon.
 faq:
   - q: How long should I plan to spend there?
     a: About two hours for the main museum galleries; add 45 minutes to an hour if you book the shuttle to Historic RCA Studio B.
   - q: What time is least crowded?
     a: Weekend mornings between 9am and 10am are quietest. Weekdays stay manageable all day, but weekends fill up fast from 11am to 4pm.
   - q: What are the opening hours?
-    a: The museum is open daily from 9am to 5pm, seven days a week, with no variation by day.
+    a: The museum normally opens daily from 9am to 5pm. It closes on Thanksgiving Day, Christmas Eve and Christmas Day, and for the annual Medallion ceremony, usually on the third Sunday in October.
   - q: How do I get there without a car?
     a: It's in the SoBro district, walkable from Broadway's honky-tonks and directly across from Bridgestone Arena. Nashville's WeGo buses also stop within a few blocks.
   - q: Is the RCA Studio B tour included in admission?
-    a: No, it's a separate add-on ticket booked at the front desk, with a shuttle ride included. Worth reserving early since slots are limited.
+    a: No, you can only book the tour together with museum admission, with a shuttle ride included. Worth reserving early since slots are limited.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go
@@ -87,26 +82,25 @@ You walk in past a curved glass facade meant to echo a Cadillac's tailfin, a nod
 
 Glass cases hold the objects that make the history tangible.
 
-- Hank Williams' 1952 Cadillac convertible, the one tied to his death
 - Elvis Presley's gold-plated 1960 Cadillac limousine, complete with gold records set into the ceiling
 - Handwritten lyric sheets, stage costumes, and vintage instruments from Johnny Cash, Dolly Parton, and Patsy Cline
 - The Hall of Fame Rotunda itself, a quiet, dim, bronze-plaqued room that feels almost like a chapel
 
 Interactive touchscreens let you pull up recordings and video clips as you go, so you're not just reading wall text. You're hearing the steel guitar or watching the old television clip right there.
 
-Plan on two hours for the museum alone. Add an extra 45 minutes to an hour if you book the shuttle out to Historic RCA Studio B, where Elvis, Dolly, and hundreds of others actually recorded, that ticket is sold separately at the front desk.
+Plan on two hours for the museum alone. Add an extra 45 minutes to an hour if you book the shuttle out to Historic RCA Studio B, where Elvis, Dolly, and hundreds of others actually recorded. You can only book the tour together with museum admission.
 
 ## Getting there
 
 The museum sits in the SoBro district, an easy walk from Broadway's honky-tonks and just across the street from Bridgestone Arena. If you're downtown already, you'll likely pass it on foot without trying.
 
-Driving in, expect to use one of the paid downtown garages nearby, dedicated free parking is limited. Nashville's WeGo bus network also stops within a few blocks, and most hotel concierges downtown can point you to the nearest stop.
+If you're driving in, expect to use one of the paid downtown garages nearby. Dedicated free parking is limited. Nashville's WeGo bus network also stops within a few blocks, and most hotel concierges downtown can point you to the nearest stop.
 
 ## When to go
 
-The museum keeps the same hours every day of the week: 9am to 5pm, no early or late exceptions.
+The museum normally opens daily from 9am to 5pm. It closes on Thanksgiving Day, Christmas Eve and Christmas Day, and for the annual Medallion ceremony, usually on the third Sunday in October.
 
-Weekday hours run steady with manageable crowds throughout the day. Weekends are a different story, if you can get there right at opening, between 9am and 10am, you'll have the galleries close to yourself.
+Weekday hours run steady with manageable crowds throughout the day. Weekends are a different story. If you can get there right at opening, between 9am and 10am, you'll have the galleries almost to yourself.
 
 Push past 11am on a Saturday or Sunday and it fills in fast, staying busy until around 4pm. If a weekend visit is your only option, that first hour is worth setting an alarm for.
 
@@ -116,8 +110,8 @@ Locals treat this less as a casual drop-in and more as a planned half-day, becau
 
 - Pay by card; the ticket counter and cafe both accept it, and Nashville is largely a tap-to-pay city now
 - No tipping expected inside a museum setting
-- Ask for the RCA Studio B add-on at booking if you want it, shuttle slots fill up before general admission does
-- The biggest visitor mistake is rushing the Hall of Fame Rotunda, give it a few quiet minutes rather than walking straight through
+- Ask for the RCA Studio B add-on at booking if you want it, as shuttle slots fill up before general admission does
+- The biggest visitor mistake is rushing the Hall of Fame Rotunda. Give it a few quiet minutes rather than walking straight through
 - Audio guides are worth the small add-on if you want context beyond the wall text
 
 Since this isn't an under-the-radar spot, the real local trick is timing, not secrecy. Go early, go on a weekday if your schedule allows, and treat the museum as the anchor of your morning rather than a quick stop between honky-tonks.

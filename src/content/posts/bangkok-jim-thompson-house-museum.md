@@ -82,7 +82,7 @@ faq:
       Ban Khrua, the weaving community linked to Thompson's silk business.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2026-12-27'
 ---
 ## Teak walls beside a working canal
 
@@ -111,14 +111,14 @@ The BTS Skytrain gets you closest.
 
 The museum is typically open 10am–5pm daily. Museum hours can change with holidays and over the year, so check the official site before going late in the afternoon.
 
-## Shoes off, cameras down
+## Shoes off, flash off
 
 The houses run on house rules, and guides enforce them.
 
 - **Footwear:** you take your shoes off before climbing into the houses. The teak floors are smooth, so socks are fine but can slip.
-- **Photography:** it is not allowed inside the houses. You can take photos freely in the garden and from the terraces.
+- **Photography:** you can take photos inside the main house, but not with flash. Selfies, portraits and video aren't allowed. You can take photos freely in the garden and from the terraces.
 - **Joining a tour:** tours leave in turns and group sizes are limited. At the desk you're given a tour time in your language, then you wait in the garden until it's called.
 - **Timing:** this is one of Bangkok's most visited small museums. It is usually quietest from 10am to 11am, so arrive at the 10am opening and you will likely get a smaller group.
 - **Dress:** no strict code applies, but you climb stairs and step over thresholds. Clothes you can move in work better than a tight skirt.
 
-Admission is posted at the ticket desk and on the official website. Leave large bags in the lockers provided, because the rooms are tight and full of fragile objects.
+Admission is posted at the ticket desk and on the official website. You must leave bags over 20 cm in the lockers provided before entering the main house, because the rooms are tight and full of fragile objects.

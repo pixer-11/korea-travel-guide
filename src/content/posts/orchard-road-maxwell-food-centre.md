@@ -14,12 +14,11 @@ heroImage:
 place:
   id: ChIJseQsTQ0Z2jERqpBTWF0Zf84
   name: Maxwell Food Centre
-  address: '1 Kadayanallur St, Singapore 069184'
+  address: 1 Kadayanallur St, Singapore 069184
   rating: 4.4
   userRatingsTotal: 24144
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14879639582559932586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14879639582559932586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2803361
   lng: 103.844767
@@ -45,30 +44,31 @@ place:
     venueId: ven_3438665a3046575442707152456a325a305154735165734a496843
   phone: +65 6225 5632
   openingHours:
-    - 'Monday: 8:00 AM – 10:00 PM'
-    - 'Tuesday: 8:00 AM – 10:00 PM'
-    - 'Wednesday: 8:00 AM – 10:00 PM'
-    - 'Thursday: 8:00 AM – 10:00 PM'
-    - 'Friday: 8:00 AM – 10:00 PM'
-    - 'Saturday: 8:00 AM – 10:00 PM'
-    - 'Sunday: 8:00 AM – 10:00 PM'
+    - 'Monday: 8:00 AM – 2:00 AM'
+    - 'Tuesday: 8:00 AM – 2:00 AM'
+    - 'Wednesday: 8:00 AM – 2:00 AM'
+    - 'Thursday: 8:00 AM – 2:00 AM'
+    - 'Friday: 8:00 AM – 2:00 AM'
+    - 'Saturday: 8:00 AM – 2:00 AM'
+    - 'Sunday: 8:00 AM – 2:00 AM'
+  hoursSource: https://chinatown.sg/dine/maxwell-hawker-centre/
 tags:
   - chinatown
   - street food
-quickAnswer: Maxwell Food Centre is a Chinatown hawker hall beside Maxwell MRT station, four stops from Orchard on the Thomson–East Coast Line. Go for Tian Tian Hainanese Chicken Rice and other hawker classics, arrive before noon or after 2pm to beat the lunch crush, and bring small cash. Budget 45-60 minutes and pair the trip with a walk through nearby Chinatown or Ann Siang Hill.
+quickAnswer: Maxwell Food Centre is a Chinatown hawker hall beside Maxwell MRT station, four stops from Orchard on the Thomson–East Coast Line. Go for Tian Tian Hainanese Chicken Rice, which closes on Mondays, and other hawker classics, arrive before noon or after 2pm to beat the lunch crush, and bring small cash. Budget 45-60 minutes and pair the trip with a walk through nearby Chinatown or Ann Siang Hill.
 faq:
   - q: Is Maxwell Food Centre actually on Orchard Road?
     a: No, it's in Chinatown. Take the Thomson–East Coast Line four stops from Orchard to Maxwell station, about 10 minutes, and leave by Exit 2.
   - q: How much does a meal cost?
     a: It's a budget hawker centre (low price tier), so most dishes run at typical Singapore hawker prices. Expect to spend modestly per person for a full meal of two to three dishes.
   - q: What's the must-try dish?
-    a: Tian Tian Hainanese Chicken Rice is the best-known stall, but the centre also has strong options for dim sum, char kway teow, fish soup, and popiah.
+    a: Tian Tian Hainanese Chicken Rice is the best-known stall, though it closes on Mondays. The centre also has strong options for dim sum, char kway teow, fish soup, and popiah.
   - q: How long should I plan to spend there?
     a: Allow 45-60 minutes for queuing and eating, longer if you want to sample multiple stalls or if you visit during peak lunch hours.
   - q: What's nearby if I want to extend the trip?
     a: Sri Mariamman Temple, Ann Siang Hill, and the Chinatown street markets are all within a short walk, making it easy to build a half-day itinerary around the visit.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## Why this guide exists
@@ -81,9 +81,9 @@ From Orchard MRT, take the Thomson–East Coast Line (brown) four stops to Maxwe
 
 ## What to eat
 
-Maxwell is a single-storey, open-air hawker hall packed with dozens of stalls, and it holds a 4.4 rating across more than 23,000 reviews, a strong signal for a food court of this size. The stall most visitors queue for is **Tian Tian Hainanese Chicken Rice**, known for its silky poached chicken and fragrant rice cooked in chicken stock; expect a line most of the day.
+Maxwell is a single-storey, open-air hawker hall packed with dozens of stalls, and it holds a 4.4 rating across more than 23,000 reviews, a strong signal for a food court of this size. The stall most visitors queue for is **Tian Tian Hainanese Chicken Rice**, known for its silky poached chicken and fragrant rice cooked in chicken stock; expect a line most of the day, and a closed stall on Mondays.
 
-Beyond chicken rice, look for stalls doing dim sum, char kway teow, fish soup, popiah, and Hokkien mee, the centre's editorial reputation rests on this mix of Chinese street-food staples rather than any single dish. Prices are hawker-level (this is a budget-tier venue, not fine dining), so it's normal to order two or three small plates to share across a table.
+Beyond chicken rice, look for stalls doing dim sum, char kway teow, fish soup, popiah, and Hokkien mee. The centre's reputation rests on this mix of Chinese street-food staples rather than any single dish. Prices are hawker-level (this is a budget-tier venue, not fine dining), so it's normal to order two or three small plates to share across a table.
 
 ## How to navigate the space
 
@@ -91,11 +91,11 @@ There's no single entrance to head for. The hall is a grid of stalls with shared
 
 ## When to go
 
-Lunch (roughly 11:30am-1:30pm) and dinner (6:30pm-8pm) are the peak crush, with queues at the popular stalls stretching well past 15 minutes. Weekday mid-afternoon, around 2:30-4pm, is markedly quieter, as is a visit right when stalls open in the morning for breakfast dishes like porridge and soy milk. Weekends draw both tourists and local families doing their marketing nearby, so expect the fullest tables then. The centre is a covered but open-air structure, so a rainy day off-peak can actually be a pleasant, less crowded time to visit.
+The centre opens daily from 8am to 2am, though individual stalls keep shorter hours of their own. Lunch (roughly 11:30am-1:30pm) and dinner (6:30pm-8pm) are the peak crush, with queues at the popular stalls stretching well past 15 minutes. Weekday mid-afternoon, around 2:30-4pm, is markedly quieter, as is a visit right when stalls open in the morning for breakfast dishes like porridge and soy milk. Weekends draw both tourists and local families doing their marketing nearby, so expect the fullest tables then. The centre is a covered but open-air structure, so a rainy day off-peak can actually be a pleasant, less crowded time to visit.
 
 ## How to visit like a local
 
-Maxwell is thoroughly discovered, it draws tour groups, guidebooks, and long queues daily, so there's no point pretending it's a secret. The way regulars handle it is by timing visits outside the two lunch/dinner peaks and by scouting a stall's queue length before deciding whether to wait or pivot to a shorter one nearby; the food quality across many stalls is high enough that skipping the single most famous line rarely means a worse meal.
+Maxwell is thoroughly discovered. It draws tour groups and long queues daily and features in guidebooks, so there's no point pretending it's a secret. The way regulars handle it is by timing visits outside the two lunch/dinner peaks and by scouting a stall's queue length before deciding whether to wait or pivot to a shorter one nearby; the food quality across many stalls is high enough that skipping the single most famous line rarely means a worse meal.
 
 Order by pointing at the dish name on the signboard or simply saying the dish name (e.g., "chicken rice, small"). Stall assistants are used to quick, no-frills ordering and appreciate visitors who've decided before reaching the counter. Carry small bills and coins for cash-only stalls, and treat the centre as a stop on a longer Chinatown walk. Sri Mariamman Temple, Ann Siang Hill, and the Chinatown street markets are all within a short stroll, making it easy to combine the detour from Orchard Road into a fuller afternoon.
 

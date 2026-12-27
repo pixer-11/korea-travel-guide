@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: montreal-montreal-museum-of-fine-arts
-srcHash: '10645f266b2c'
+srcHash: '32cfad34ebb5'
 title: 'Museo de Bellas Artes de Montreal: guía de viaje (4.7★)'
 description: En plena Golden Square Mile de Montreal, sobre la Rue Sherbrooke Ouest, el Museo de Bellas Artes queda a pocos minutos a pie de la estación de metro Guy-Concordia, en la línea verde. Con una valoración de 4.7★ (17,999 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
-quickAnswer: En plena Golden Square Mile de Montreal, sobre la Rue Sherbrooke Ouest, se encuentra el Museo de Bellas Artes, a pocos minutos a pie de la estación de metro Guy-Concordia, en la línea verde. Conviene reservarle entre 2 y 4 horas. Entre semana, la franja más tranquila va de 10am a 11am. Los miércoles, día en que cierra a las 9pm, también hay calma de 5pm a 6pm. El fin de semana es mejor no llegar entre las 12pm y las 5pm.
+quickAnswer: En plena Golden Square Mile de Montreal, sobre la Rue Sherbrooke Ouest, se encuentra el Museo de Bellas Artes, a pocos minutos a pie de la estación de metro Guy-Concordia, en la línea verde. Conviene reservarle entre 2 y 4 horas. De martes a viernes, la franja más tranquila va de 10am a 11am. Los miércoles por la tarde el museo permanece abierto hasta las 9pm, pero solo para visitar la gran exposición temporal. El fin de semana es mejor no llegar entre las 12pm y las 5pm.
 faq:
   - q: ¿Cuándo hay menos gente en el Museo de Bellas Artes de Montreal?
-    a: Entre semana, las franjas más tranquilas son de 10am a 11am y de 5pm a 6pm. Esta última solo es posible los miércoles, ya que ese día el museo abre hasta las 9pm. Los fines de semana, evite el intervalo de 12pm a 5pm, que es el de mayor afluencia.
+    a: De martes a viernes, la franja más tranquila para visitar la colección permanente va de 10am a 11am. La otra hora tranquila es de 5pm a 6pm los miércoles, cuando solo está abierta la gran exposición temporal. Los fines de semana, evite el intervalo de 12pm a 5pm, que es el de mayor afluencia.
   - q: ¿Cuál es la estación de metro más cercana?
     a: La estación Guy-Concordia, de la línea verde, queda a unos cinco minutos a pie al sur del museo. Peel, en la misma línea, está a una distancia parecida.
   - q: ¿Abre el museo los lunes?
-    a: No. Los lunes permanece cerrado. De martes a domingo abre de 10am a 5pm, y los miércoles prolonga el horario hasta las 9pm. Como el horario varía en los días festivos, consulte la web oficial antes de ir.
+    a: No. Los lunes permanece cerrado. De martes a domingo abre de 10am a 5pm. Los miércoles, la gran exposición temporal permanece abierta hasta las 9pm, mientras que la colección permanente cierra a las 5pm. Como el horario varía en los días festivos, consulte la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con unas tres horas se recorren las salas de arte quebequense y canadiense, además de otro pabellón. Si también quiere ver una gran exposición temporal, cuente con casi todo el día.
   - q: ¿Qué se puede visitar cerca?
@@ -30,9 +30,9 @@ La distribución del museo se comprende mejor desde abajo. Una red de salas subt
 
 A grandes rasgos, esto es lo que alberga cada edificio:
 
-- **Pabellón Michal y Renata Hornstein** (el edificio de mármol de 1912): la sede original, concebida para las colecciones más antiguas y la arqueología.
+- **Pabellón Michal y Renata Hornstein**: el edificio original de mármol de 1912, concebido para las colecciones más antiguas y la arqueología. En la planta baja encontrará la muestra de arte inuit.
 - **Pabellón Jean-Noël Desmarais** (obra de Safdie, 1991): acoge la entrada principal y las grandes exposiciones temporales.
-- **Pabellón Claire y Marc Bourgie**: dedicado al arte quebequense y canadiense, con obras inuit incluidas, ocupa una antigua iglesia reconvertida. Aún conserva sus vidrieras de Tiffany, y en la antigua nave se celebran los conciertos de la Sala Bourgie.
+- **Pabellón Claire y Marc Bourgie**: dedicado al arte quebequense y canadiense, ocupa una antigua iglesia reconvertida. Aún conserva sus vidrieras de Tiffany, y en la antigua nave se celebran los conciertos de la Sala Bourgie.
 - **Pabellón Liliane y David M. Stewart**: artes decorativas y diseño.
 - **Pabellón Internacional Michel de la Chenelière** (2016): arte internacional repartido en varias plantas.
 
@@ -40,17 +40,17 @@ Al entrar, no olvide recoger un plano. Las plantas de los distintos edificios no
 
 ## Qué ver si va con poco tiempo
 
-Empiece por las salas de arte canadiense y quebequense. Son la gran seña de identidad del museo, y difícilmente encontrará fuera del país un panorama tan completo. Hay paisajes del Grupo de los Siete y una excelente selección de escultura inuit. También se exponen obras abstractas de los pintores montrealeses que firmaron el *Refus global* en 1948, como Paul-Émile Borduas o Jean-Paul Riopelle.
+Empiece por las salas de arte canadiense y quebequense. Son la gran seña de identidad del museo, y difícilmente encontrará fuera del país un panorama tan completo. Hay paisajes del Grupo de los Siete. Para ver la escultura inuit, diríjase a la planta baja del Pabellón Michal y Renata Hornstein. También se exponen obras abstractas de los pintores montrealeses que firmaron el *Refus global* en 1948, como Paul-Émile Borduas o Jean-Paul Riopelle.
 
 Si dispone de una hora más, vuelva por los pasillos subterráneos hasta las colecciones internacionales. Después, consulte qué se exhibe en el Pabellón Desmarais. Sus exposiciones temporales son a menudo lo que hace volver a los montrealeses, y las más importantes generan sus propias colas.
 
 A paso tranquilo, tres horas bastan para ver lo esencial. Si hay en cartel una gran exposición, lo razonable es dedicarle el día entero.
 
-## Una tarde tranquila antes de que lleguen los oficinistas
+## Una hora tranquila los miércoles por la tarde
 
-La apertura nocturna es la gran particularidad del horario. El museo abre de martes a domingo de 10am a 5pm y cierra los lunes. Los miércoles, en cambio, permanece abierto hasta las 9pm.
+La apertura nocturna es la gran particularidad del horario. El museo abre de martes a domingo de 10am a 5pm y cierra los lunes. Los miércoles, la colección permanente cierra a las 5pm y solo la gran exposición temporal permanece abierta hasta las 9pm.
 
-Esa tarde es el mejor momento de la semana. Según nuestros datos, la franja de 5pm a 6pm es una de las dos más tranquilas entre semana, y solo el horario del miércoles permite aprovecharla. Los oficinistas van llegando a medida que avanza la tarde, así que, si entra justo después de las 5pm, es probable que tenga las salas casi para usted durante el primer rato.
+Para visitar la colección permanente, venga de martes a viernes, de 10am a 11am. Para la exposición, la otra franja tranquila es la de los miércoles de 5pm a 6pm. Los oficinistas van llegando a medida que avanza la tarde, así que, si entra justo después de las 5pm, es probable que tenga las salas casi para usted durante el primer rato.
 
 Como la mayoría de los museos, el MBAM modifica su horario en festivos y según el calendario de exposiciones. Antes de organizar la visita en torno a la apertura nocturna, compruebe la programación del mes en la web oficial.
 
@@ -58,8 +58,8 @@ Como la mayoría de los museos, el MBAM modifica su horario en festivos y según
 
 No estará solo: se trata de uno de los lugares más visitados de la ciudad. Lo que más influye es la hora a la que vaya.
 
-- **Entre semana, de 10am a 11am**, se disfruta de la mayor tranquilidad. Llegue a la hora de apertura y diríjase directamente a las salas canadienses.
-- **Los miércoles, de 5pm a 6pm**, se abre la otra ventana de calma, como ya se ha explicado.
+- **De martes a viernes, de 10am a 11am**, se disfruta de la mayor tranquilidad. Llegue a la hora de apertura y diríjase directamente a las salas canadienses.
+- **Los miércoles, de 5pm a 6pm**, hay otra franja tranquila, pero solo para visitar la exposición temporal.
 - **Los fines de semana, de 12pm a 5pm**, se registra la mayor afluencia. Si solo puede ir en fin de semana, preséntese en la puerta a las 10am.
 
 Para las grandes exposiciones, reserve con antelación por internet. Las entradas con hora asignada de las muestras más populares pueden agotarse los fines de semana. En la web oficial encontrará los precios y modalidades vigentes.
@@ -73,7 +73,7 @@ Algunas costumbres facilitan la visita:
 - **Primero, el guardarropa.** En invierno todo el mundo llega con un abrigo grueso. Déjelo allí junto con el bolso, ya que en las salas no se admiten mochilas grandes.
 - **Se paga con tarjeta.** En la taquilla, la tienda y la cafetería es habitual pagar acercando la tarjeta o el móvil.
 - **Pregunte antes de fotografiar las exposiciones temporales.** En la colección permanente suelen permitirse las fotos con el móvil, siempre sin flash. Algunas muestras con obras en préstamo prohíben fotografiar, y así lo indican los carteles de la entrada.
-- **Consulte la programación de la Sala Bourgie.** Los conciertos en la antigua iglesia requieren una entrada aparte y combinan muy bien con una visita el miércoles por la tarde.
+- **Consulte la programación de la Sala Bourgie.** Los conciertos en la antigua iglesia requieren una entrada aparte y combinan muy bien con una visita a la exposición el miércoles por la tarde.
 
 ## Cómo llegar y qué hay alrededor
 

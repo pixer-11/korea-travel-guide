@@ -61,29 +61,24 @@ place:
 tags:
   - abu simbel
   - top attraction
-quickAnswer: >-
-  The Abu Simbel Temples stand on the western shore of Lake Nasser in the town
-  of Abu Simbel, about 280 km south of Aswan. There are two rock-cut temples,
-  one for Ramesses II and one for Nefertari, and most visitors need two hours on
-  site. On weekdays it is usually calmest from 3pm to 5pm. On weekends the
-  7am–11am convoy rush is the time to avoid.
+quickAnswer: The Abu Simbel Temples stand on the western shore of Lake Nasser in the town of Abu Simbel, about 280 km south of Aswan. There are two rock-cut temples, one for Ramesses II and one for Nefertari, and most visitors need two hours on site. On weekdays, aim to arrive at 3pm for a quieter visit before last admission at 4pm. On weekends the 7am–11am convoy rush is the time to avoid.
 faq:
   - q: How do I get to Abu Simbel Temples from Aswan?
     a: Most people take a road transfer, about 280 km and roughly 3.5–4 hours each way, usually arranged through an Aswan hotel or agency. You can also fly to Abu Simbel Airport, a short drive from the site, or arrive on a Lake Nasser cruise.
   - q: When is the quietest time to visit?
-    a: On weekdays it's typically calmest from 3pm to 5pm. On weekends the quieter window is 12pm to 5pm. Avoid 7am to 11am on weekends, when the morning tour convoys usually arrive.
+    a: On weekdays, aim to arrive at 3pm for a quieter visit. On weekends the quieter window for arrival is from noon to 4pm. Avoid 7am to 11am on weekends, when the morning tour convoys usually arrive.
   - q: What are the opening hours?
-    a: The site opens 6am–5pm. Hours change with the season and on some holidays, so check the official site before you travel.
+    a: The site opens from 6am to 5pm, with last admission at 4pm. The same admission hours apply in summer, winter and Ramadan.
   - q: How long should I spend at the temples?
     a: Allow about two hours to see the Great Temple of Ramesses II and the Small Temple of Nefertari without rushing. Add more time if you want to walk down to the lakeshore for the full view.
   - q: When does the sun festival happen?
     a: Around 22 February and 22 October each year, the rising sun reaches the inner sanctuary and lights three of the four seated statues. Those mornings are far busier than a normal day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-09'
+updatedDate: '2026-12-27'
 ---
 
-## Four kings facing the sunrise
+## Four statues of one king, facing the sunrise
 
 Four seated figures of Ramesses II face east across Lake Nasser. Each is about 20 metres tall, and the second from the left has lost his head and torso. The upper half fell in an earthquake not long after the temple was finished, and the pieces still lie at his feet.
 
@@ -91,7 +86,7 @@ You reach the facade by walking around the side of a sandstone hill. Then the wh
 
 ## Inside the Great Temple
 
-The doorway leads straight into the hill. In the first hall, eight pillars carved as Ramesses in the pose of Osiris line the central aisle. On the walls, the Battle of Kadesh plays out in relief: chariots, archers, the Hittite camp and the king firing arrows from a moving car.
+The doorway leads straight into the hill. In the first hall, eight pillars carved as Ramesses in the pose of Osiris line the central aisle. On the walls, the Battle of Kadesh plays out in relief: chariots, archers, the Hittite camp and the king firing arrows from a moving chariot.
 
 The rooms get smaller and lower as you go deeper. At the far end is the sanctuary, where four seated gods sit side by side: Ptah, Amun-Ra, the deified Ramesses and Ra-Horakhty. The temple was laid out so that on two days each year the rising sun reaches all the way in.
 
@@ -107,7 +102,7 @@ The Small Temple stands a short walk north. It is dedicated to Hathor and to Nef
 
 Inside, the pillars carry Hathor's face with her cow ears. The reliefs show Nefertari offering to the goddesses. The space is compact, so step in when a group leaves and you get a few minutes almost alone with the carvings.
 
-## A temple that was moved uphill
+## Two temples that were moved uphill
 
 None of this sits where it was carved. When the Aswan High Dam was built, the rising lake would have flooded both temples. Between 1964 and 1968 a UNESCO-led campaign sawed them into huge blocks and rebuilt them about 65 metres higher.
 
@@ -123,10 +118,10 @@ The faster option is a flight to Abu Simbel Airport, a short drive from the site
 
 The Aswan buses shape the whole day here. Try not to arrive between 7am and 11am on a weekend. That is the usual peak, and the doorway to the Great Temple gets jammed with groups.
 
-The site opens 6am–5pm. Hours shift with the season, so check the official site for this month's times.
+The site opens from 6am to 5pm, with last admission at 4pm. The same admission hours apply in summer, winter and Ramadan.
 
-- **Weekdays:** usually calmest 3pm–5pm, when the day-trippers have left for Aswan.
-- **Weekends:** quieter from 12pm to 5pm.
+- **Weekdays:** aim to arrive at 3pm, when the day-trippers have left for Aswan.
+- **Weekends:** quieter if you arrive from noon to 4pm.
 - **Tickets:** buy at the gate or through Egypt's official ticketing site, where current prices are posted. Photography rules inside the temples have changed over the years, so ask at the ticket office.
 - **Guides:** licensed guides work the forecourt. Agree on what is included before you set off.
 

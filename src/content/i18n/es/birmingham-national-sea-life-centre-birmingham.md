@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: birmingham-national-sea-life-centre-birmingham
-srcHash: 'add91377c5bc'
+srcHash: '0893effa14d9'
 title: 'National SEA LIFE Centre de Birmingham: guía de viaje (4.2★)'
 description: A orillas del canal, en Brindleyplace y a pocos minutos a pie de Broad Street y del centro, se encuentra el National SEA LIFE Centre de Birmingham. Con una valoración de 4.2★ (15,922 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene tener en cuenta.
-quickAnswer: El National SEA LIFE Centre de Birmingham se levanta junto al canal, en Brindleyplace, a un corto paseo de Broad Street y del centro de la ciudad. La franja más tranquila es la de 10am a 11am entre semana. Durante el fin de semana, procure no llegar entre las 12pm y las 5pm, que es cuando más gente hay. Lo recomendable es comprar por internet una entrada con hora asignada y reservar unas dos horas para recorrer el túnel oceánico y ver los pingüinos y las nutrias.
+quickAnswer: El National SEA LIFE Centre de Birmingham se levanta junto al canal, en Brindleyplace, a un corto paseo de Broad Street y del centro de la ciudad. La franja más tranquila es la de 10am a 11am entre semana. Durante el fin de semana, procure no llegar después del mediodía, que es cuando más gente hay. Lo recomendable es comprar por internet una entrada con hora asignada y reservar unas dos horas para recorrer el túnel oceánico y ver los pingüinos y las nutrias.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el National SEA LIFE Centre de Birmingham?
-    a: Los días laborables, entre las 10am y las 11am, justo después de la apertura, es cuando hay más calma. Los fines de semana conviene evitar la franja de 12pm a 5pm, la de mayor afluencia. Si va en sábado, llegar a la apertura de las 9:30am le permitirá adelantarse a buena parte del gentío.
+    a: Los días laborables, entre las 10am y las 11am, justo después de la apertura, es cuando hay más calma. Los fines de semana conviene evitar la franja que va del mediodía al cierre, la de mayor afluencia. Si va en sábado, llegar a la apertura de las 9:30am le permitirá adelantarse a buena parte del gentío.
   - q: ¿Cómo se llega desde la estación de Birmingham New Street?
     a: 'A pie, en dirección oeste, se cruzan Victoria Square y Centenary Square hasta llegar a Brindleyplace; el trayecto dura entre 15 y 20 minutos aproximadamente. Otra opción es el West Midlands Metro: la parada de Brindleyplace, en Broad Street, queda a pocos minutos andando de la entrada, situada en The Water''s Edge, B1 2HL.'
   - q: ¿Cuánto tiempo lleva la visita?
     a: Calcule unas dos horas, o cerca de tres si va con niños pequeños y asiste a varias charlas con alimentación de animales. Entre semana cierra a las 4pm, así que lo ideal es empezar por la mañana.
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a viernes abre de 10am a 4pm; los sábados, de 9:30am a 5pm, y los domingos, de 10am a 4:30pm. Antes de ir, consulte la web oficial por si hubiera cambios de temporada.
+    a: El horario habitual es de 10am a 4pm de lunes a viernes, de 9:30am a 5pm los sábados y de 10am a 4:30pm los domingos. La última entrada es una hora antes del cierre. En algunas fechas festivas se amplía el horario, así que consulte el calendario del acuario para el día de su visita.
   - q: ¿Qué más hay cerca?
     a: A un corto paseo se encuentran la Ikon Gallery, Gas Street Basin, los caminos de sirga del canal y la Biblioteca de Birmingham (Library of Birmingham), además de los restaurantes de Brindleyplace y Broad Street.
 ---
@@ -31,7 +31,7 @@ El gran protagonista es el túnel oceánico, un tubo de acrílico de 360 grados 
 En torno al túnel, las exposiciones van de las aguas poco profundas de las Islas Británicas a los arrecifes tropicales. Estos son los platos fuertes en torno a los que merece la pena organizar la visita:
 
 - **Pingüinos papúa**, en un recinto refrigerado; el mejor momento para verlos es durante la comida
-- **Nutrias de uñas cortas**, que se muestran más activas y ruidosas cuando se les da de comer
+- **Nutrias marinas de Alaska**, que se muestran más activas y ruidosas cuando se les da de comer
 - **Tortugas marinas**, en el gran acuario oceánico
 - **Pozas de marea y zonas táctiles**, donde el personal explica qué tiene usted delante
 - **Acuarios de medusas**, con retroiluminación para que sus campanas resplandezcan sobre el fondo oscuro
@@ -46,7 +46,7 @@ Si prefiere ahorrarse la caminata, el West Midlands Metro es más rápido: su pa
 
 ## Reservas, horarios y turnos en el túnel
 
-Al ser una de las atracciones más visitadas de Birmingham, elegir bien el momento es lo más importante. La mayor tranquilidad se da entre las 10am y las 11am los días laborables; como entre semana abre a las 10am, si llega a la hora de apertura disfrutará precisamente de esa hora de calma. Los fines de semana son otra historia: sábados y domingos, evite la franja de 12pm a 5pm, cuando se alcanza la máxima afluencia.
+Al ser una de las atracciones más visitadas de Birmingham, elegir bien el momento es lo más importante. La mayor tranquilidad se da entre las 10am y las 11am los días laborables; como entre semana abre a las 10am, si llega a la hora de apertura disfrutará precisamente de esa hora de calma. Los fines de semana son otra historia: sábados y domingos, evite la franja que va del mediodía al cierre, cuando se alcanza la máxima afluencia.
 
 Los sábados las puertas se abren antes, a las 9:30am, y si solo puede ir en fin de semana, vale la pena aprovechar esa ventaja. Los domingos abre a las 10am. El horario completo es el siguiente:
 
@@ -54,7 +54,7 @@ Los sábados las puertas se abren antes, a las 9:30am, y si solo puede ir en fin
 - **Sábado:** de 9:30am a 5pm
 - **Domingo:** de 10am a 4:30pm
 
-Conviene reservar por internet con antelación. El acceso se organiza por franjas horarias, y los precios vigentes pueden consultarse en la web oficial de SEA LIFE. En el Reino Unido es habitual pagar con tarjeta o mediante pago sin contacto, y aquí no se esperan propinas. En el túnel rige una norma tácita: haga su foto y apártese para que la siguiente familia pueda acercarse al cristal.
+Conviene reservar por internet con antelación. Los menores de 16 años deben acudir acompañados de alguien de 18 años o más. El acceso se organiza por franjas horarias, y los precios vigentes pueden consultarse en la web oficial de SEA LIFE. En el Reino Unido es habitual pagar con tarjeta o mediante pago sin contacto, y aquí no se esperan propinas. En el túnel rige una norma tácita: haga su foto y apártese para que la siguiente familia pueda acercarse al cristal.
 
 ## Cuánto tiempo dedicarle y a quién le gustará
 

@@ -77,7 +77,7 @@ faq:
   - q: How do I get to Howrah Bridge by public transport?
     a: Take the Kolkata Metro Green Line to Howrah, beside the railway station at the bridge's western foot. From the city side, get off at Mahakaran on the same line and walk 20 to 25 minutes to the eastern end.
   - q: What's the best time to visit to avoid crowds?
-    a: Weekends get busy roughly 9am to 10pm, so aim for early morning right after sunrise or after dark for a calmer, more atmospheric visit.
+    a: Go early in the morning, right after sunrise, for a calmer, more atmospheric visit. After dark the bridge is lit up, but weekend crowds last from about 9am to 10pm.
   - q: Can I take photos on the bridge?
     a: Photography from the bridge deck itself is discouraged and traffic doesn't stop for pedestrians. Better views come from a ferry on the Hooghly or from Millennium Park on the riverbank.
   - q: How long should I plan to spend here?
@@ -86,16 +86,16 @@ faq:
     a: No, the bridge is a free public roadway open 24 hours; any cost you'll pay is for a ferry ride, rickshaw, or taxi to get there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 You feel Howrah Bridge before you see it clearly, the low rumble of trucks, the honking, the shuffle of thousands of feet crossing steel grating that has carried Kolkata's traffic since 1943.
 
-Officially called Rabindra Setu, nobody here calls it that. It's just "Howrah Bridge," the riveted cantilever span that ties Howrah's railway station to the older city across the Hooghly River.
+The bridge is officially called Rabindra Setu, but nobody here calls it that. It's just "Howrah Bridge," the riveted cantilever span that ties Howrah's railway station to the older city across the Hooghly River.
 
 ## Why it's worth your time
 
-No pillars touch the river below, the entire span hangs from two towers, a feat of 1940s engineering that still holds. Around 100,000 vehicles and countless pedestrians cross daily.
+No pillars touch the river below. The entire span hangs from two towers, a feat of 1940s engineering that still holds. Around 100,000 vehicles and countless pedestrians cross daily.
 
 That volume is the point. This isn't a quiet monument; it's a working artery of the city, and watching it move is the experience.
 
@@ -103,7 +103,7 @@ That volume is the point. This isn't a quiet monument; it's a working artery of 
 
 Rivets the size of fists hold together girders painted steel-grey against a sky often hazy with river mist. Below, on the Kolkata bank, the Mullick Ghat flower market spills color and scent onto the steps, marigold, jasmine, rose, stacked in baskets since before dawn.
 
-Ferries chug across the brown water, their horns adding another layer to the noise. Hand-pulled carts, yellow taxis, and trams squeeze past each other on the roadway above.
+Ferries chug across the brown water, their horns adding another layer to the noise. Hand-pulled carts and yellow taxis squeeze past each other on the roadway above.
 
 - Best photo angle: from a ferry or the Millennium Park side, not the bridge itself
 - Bring earplugs if traffic noise bothers you. It's constant
@@ -129,9 +129,9 @@ Winter months (November to February) are more comfortable for lingering than the
 
 Nobody strolls Howrah Bridge like a leisurely riverside walk. It's a crossing, not a park. Locals move with purpose, keep to the pedestrian edge, and don't stop mid-span for photos.
 
-Since this is a very popular, heavily trafficked landmark, the real trick is avoiding the crowd rather than finding a secret angle. Skip the weekend daytime rush and come at first light or after dark instead.
+Since this is a very popular, heavily trafficked landmark, the real trick is avoiding the crowd rather than finding a secret angle. Skip the weekend rush and come at first light instead.
 
-- Take a short ferry ride from Armenian Ghat or Fairlie Place, this gives you the classic postcard view without fighting foot traffic
+- Take a short ferry ride from Armenian Ghat or Fairlie Place for the classic postcard view without fighting foot traffic
 - Pay ferry or rickshaw fares in cash; small notes make transactions quicker
 - Combine your visit with Mullick Ghat flower market, which sits directly under the bridge's Kolkata end and is busiest before 8am
 - Don't stop to photograph from the bridge deck itself. It's technically discouraged and traffic doesn't slow down for you

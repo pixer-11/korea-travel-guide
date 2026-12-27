@@ -1,6 +1,6 @@
 ---
 title: 'ArtScience Museum: Marina Bay Travel Guide (4.4★)'
-description: ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the Bayfront waterfront, and it's open daily 10am–7pm. 4.4★ (18,595 reviews). What visitors say, hours, and tips.
+description: ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the Bayfront waterfront, and it's open daily 9am–6pm. 4.4★ (18,595 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Marina Bay
 category: attraction
@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJnWdQKQQZ2jERScXuKeFHyIE
   name: ArtScience Museum
-  address: '6 Bayfront Ave, Singapore 018974'
+  address: 6 Bayfront Ave, Singapore 018974
   rating: 4.4
   userRatingsTotal: 18595
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9351803658631562569&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9351803658631562569&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2862738
   lng: 103.8592663
   phone: +65 6688 8888
-  openingHours:
-    - 'Monday: 10:00 AM – 7:00 PM'
-    - 'Tuesday: 10:00 AM – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 7:00 PM'
-    - 'Thursday: 10:00 AM – 7:00 PM'
-    - 'Friday: 10:00 AM – 7:00 PM'
-    - 'Saturday: 10:00 AM – 7:00 PM'
-    - 'Sunday: 10:00 AM – 7:00 PM'
   busyness:
     updated: 2026-08-25T00:00:00.000Z
     weekdayQuiet:
@@ -48,28 +39,26 @@ place:
       - 11
     weekendQuiet:
       - 10
-    weekendBusy:
-      - 13
-      - 14
-      - 15
-      - 16
-      - 17
-      - 18
+    weekendBusy: [13, 14, 15, 16, 17]
     venueId: ven_4549794846654b7558635352456a325a51514b5164576e4a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: 9:00 AM – 6:00 PM'
+  hoursSource: https://www.marinabaysands.com/museum/plan-your-visit.html?id=artscience-museum
 tags:
   - marina bay
   - museum
-quickAnswer: >-
-  ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the Bayfront
-  waterfront, and it's open daily 10am–7pm. It's a very popular stop, so aim for
-  the 10am opening or the 10am–12pm weekday window to beat the crowds. Expect to
-  spend two to three hours moving through its rotating design, science and
-  technology exhibitions.
+quickAnswer: ArtScience Museum sits at Marina Bay, beside Marina Bay Sands on the Bayfront waterfront, and it's open daily 9am–6pm. It's a very popular stop, so aim for the 9am opening or the 10am–12pm weekday window to beat the crowds. Expect to spend two to three hours moving through its rotating design, science and technology exhibitions.
 faq:
   - q: How do I get to ArtScience Museum from Clarke Quay?
-    a: It's about a 20-minute walk along the river promenade, or a quick taxi ride. By MRT, take the Circle or Downtown Line to Bayfront Station, which connects directly to the museum through Marina Bay Sands mall.
+    a: It's about a 20-minute walk along the river promenade, or a quick taxi ride. By MRT, take the Circle or Downtown Line to Bayfront Station and leave by Exit D, about seven minutes' walk away through Marina Bay Sands mall and along the Waterfront Promenade.
   - q: What are the opening hours?
-    a: ArtScience Museum is open daily from 10am to 7pm, with no variation across the week. Last admission is usually an hour before closing, but confirm this online for specific exhibitions.
+    a: ArtScience Museum is open daily from 9am to 6pm, with no variation across the week. Last admission is at 5pm.
   - q: When is the quietest time to visit?
     a: Weekdays between 10am and noon are calmest. On weekends, the quiet window is shorter (just 10am to 11am) before crowds build through the afternoon.
   - q: How long should I spend there?
@@ -78,7 +67,7 @@ faq:
     a: Marina Bay Sands, Gardens by the Bay's Supertree Grove, the Helix Bridge, and Merlion Park are all within a 5-15 minute walk along the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-27'
 ---
 ## Why go
 
@@ -90,7 +79,7 @@ Inside, ArtScience Museum mixes digital art, science exhibits and design in a wa
 
 The museum sits at 6 Bayfront Ave, on the Marina Bay waterfront next to Marina Bay Sands. From Clarke Quay, it's roughly a 20-minute walk along the river, past Boat Quay and under the Esplanade bridges, or a five-minute taxi ride.
 
-By train, take the Circle or Downtown Line to Bayfront Station and follow signs through the Marina Bay Sands shopping mall, it links directly to the museum without needing to go outside.
+By train, take the Circle or Downtown Line to Bayfront Station and leave by Exit D, about seven minutes' walk from the museum. The route runs through the Marina Bay Sands mall and ends outside on the Waterfront Promenade.
 
 - Nearest MRT: Bayfront (Circle/Downtown Line)
 - Landmarks nearby: Marina Bay Sands, Gardens by the Bay, Helix Bridge
@@ -100,15 +89,15 @@ By train, take the Circle or Downtown Line to Bayfront Station and follow signs 
 
 The lineup of exhibitions rotates, often pairing a large touring show (think Van Gogh digital experiences, space exploration, or Disney/Pixar-style design retrospectives) with a permanent gallery exploring science and human curiosity.
 
-Future World, a longtime resident digital-art gallery, is usually the most photographed corner, floor-to-ceiling projections of flowers, waterfalls and animals that shift as you move through the room. Kids tend to gravitate here and stay a while.
+Future World, a longtime resident digital-art gallery, is usually the most photographed corner, with floor-to-ceiling projections of flowers, waterfalls and animals that shift as you move through the room. Kids tend to gravitate here and stay a while. For the aerial climbing installation, visitors must be at least 1.20 metres tall and wear covered shoes, with no sandals, flip-flops or high heels allowed.
 
-Give yourself two to three hours to see two exhibitions properly. Tickets are usually sold per exhibition or as a combo, so decide before you queue how many exhibitions you plan to see.
+Give yourself two to three hours to see two exhibitions properly. Tickets are usually sold per exhibition or as a combo, so decide before you queue how many exhibitions you plan to see. A timed-entry ticket is compulsory for teamLab Future World.
 
 ## When to go
 
-Every day here runs the same hours: 10am to 7pm, worth confirming online since ticketed exhibitions sometimes vary.
+The museum opens every day from 9am to 6pm, with last admission at 5pm.
 
-Crowd patterns are consistent and worth planning around. On weekdays, the calmest window is 10am to noon, right after opening. On weekends, you get an even tighter lull, just 10am to 11am, before things fill in fast.
+Crowd patterns are consistent and worth planning around. On weekdays, the calmest window is from 10am to noon, starting an hour after opening. On weekends, you get an even tighter lull, just 10am to 11am, before things fill in fast.
 
 Try to avoid Saturday or Sunday afternoons. From 1pm onward on weekends, the museum gets noticeably busier, with longer waits for popular installations like the digital-art rooms.
 
@@ -127,10 +116,10 @@ Evenings add another layer, since the Marina Bay waterfront runs light and water
 
 Book exhibition tickets online in advance. This is a very popular attraction, and walk-up queues at the counter can eat 20–30 minutes you won't get back, especially for headline touring shows.
 
-Arrive right at 10am if you want the galleries closer to empty. The quiet window closes fast once weekend crowds arrive. Weekday mornings between 10am and noon are your best bet for breathing room around the interactive exhibits.
+Arrive right at the 9am opening if you want the galleries closer to empty. The quiet window closes fast once weekend crowds arrive. Weekday mornings between 10am and noon are your best bet for breathing room around the interactive exhibits.
 
-Payment inside is cashless, cards and mobile pay are standard across Singapore attractions, so don't expect to need cash.
+Payment inside is cashless. Cards and mobile pay are standard across Singapore attractions, so don't expect to need cash.
 
-Don't rush Future World. It's designed to be walked through slowly, ideally without a phone glued to your face for the first pass, the projections respond to movement, so hanging back to watch how a room evolves over a minute or two is worth more than a quick photo lap.
+Don't rush Future World. It's designed to be walked through slowly, ideally without a phone glued to your face for the first pass. The projections respond to movement, so hanging back to watch how a room evolves over a minute or two is worth more than a quick photo lap.
 
 Since it's a major visitor attraction rather than a locals'-favorite spot, treat it like one: go early, book ahead, and save the leisurely wandering for right after opening.
