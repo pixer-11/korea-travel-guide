@@ -21,6 +21,7 @@ import {
   buildCentroids,
   isTarget,
   lookupTargets,
+  pickTargets,
   buildPlaceBlock,
   insertPlaceIntoFrontmatter,
   writePostFile,
@@ -549,6 +550,10 @@ test('lookupTargets skips venues already answered, held guides, events and guide
   assert.deepEqual(names({ slugs: new Set(['c', 'held', 'known']) }), ['c.md']);
   assert.deepEqual(names({ limit: 2 }), ['a.md', 'b.md']);
   assert.deepEqual(names({ limit: 0 }), []);
+  // An attach run obeys the same names (it used to take every id-less guide).
+  assert.deepEqual(pickTargets(posts, { slugs: new Set(['b']) }).map((p) => p.file), ['b.md']);
+  assert.deepEqual(pickTargets(posts, { region: 'seoul', limit: 1 }).map((p) => p.file), ['a.md']);
+  assert.deepEqual(pickTargets(posts, { region: 'Busan' }), []);
 });
 
 test('the lookup mask stays one tier under the full one and asks where a closed venue went', async () => {

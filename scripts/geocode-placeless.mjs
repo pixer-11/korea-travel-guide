@@ -365,12 +365,22 @@ export async function writePostFile(filePath, fm, body, sourceRaw = body) {
   await writeFile(filePath, out, 'utf8');
 }
 
-/** The lookup's list: named slugs first come, first asked; anything answered already is skipped. */
-export function lookupTargets(posts, { slugs = new Set(), seen = {}, limit = Infinity } = {}) {
+const slugOf = (p) => p.file.replace(/\.md$/, '');
+
+/**
+ * Which guides a run touches. Naming slugs narrows an attach run too: without it every
+ * id-less guide is "re-verified", and some hold the owner's own hours and address on purpose.
+ */
+export function pickTargets(posts, { slugs = new Set(), region = null, limit = Infinity } = {}) {
   return posts
-    .filter((p) => isTarget(p.fm) && (!slugs.size || slugs.has(p.file.replace(/\.md$/, ''))))
-    .filter((p) => !seen[p.file.replace(/\.md$/, '')])
+    .filter((p) => isTarget(p.fm) && (!slugs.size || slugs.has(slugOf(p))))
+    .filter((p) => !region || String(p.fm.region || '').toLowerCase() === region.toLowerCase())
     .slice(0, limit);
+}
+
+/** The lookup's list: the same, less what is answered already. */
+export function lookupTargets(posts, { seen = {}, limit = Infinity, ...rest } = {}) {
+  return pickTargets(posts, rest).filter((p) => !seen[slugOf(p)]).slice(0, limit);
 }
 
 async function lookup(allPosts, centroids) {
@@ -378,7 +388,7 @@ async function lookup(allPosts, centroids) {
   try { seen = JSON.parse(await readFile(LOOKUP_FILE, 'utf8')); } catch { /* the first run */ }
   const { spentToday } = await claimSearch('other');
   const room = Math.max(0, SEARCH_DAILY_CAP - spentToday - LEFT_FOR_PUBLISH);
-  const targets = lookupTargets(allPosts, { slugs: SLUGS, seen, limit: Math.min(LIMIT, room) });
+  const targets = lookupTargets(allPosts, { slugs: SLUGS, region: REGION, seen, limit: Math.min(LIMIT, room) });
   let asked = 0;
   const tally = {};
   for (const t of targets) {
@@ -397,7 +407,7 @@ async function lookup(allPosts, centroids) {
     const rows = results.map(({ photos, editorialSummary, ...r }) => ({
       ...r, gate: evaluateGate({ titleMainPart: tmp, region, result: r, centroid: centroids.get(region) || null }).reason,
     }));
-    seen[t.file.replace(/\.md$/, '')] = { at: new Date().toISOString().slice(0, 10), query, results: rows };
+    seen[slugOf(t)] = { at: new Date().toISOString().slice(0, 10), query, results: rows };
     const word = rows[0] ? (rows[0].gate === 'ok' ? 'ok' : rows[0].gate.split(/ [—(]/)[0]) : 'nothing found';
     tally[word] = (tally[word] || 0) + 1;
     console.log(`${word}: ${t.file} ← ${rows[0]?.name ?? '-'} · ${rows[0]?.businessStatus ?? '-'} · ${rows[0]?.rating ?? '-'}`);
@@ -414,9 +424,7 @@ async function main() {
   const centroids = buildCentroids(allPosts);
   if (LOOKUP) return lookup(allPosts, centroids);
 
-  let targets = allPosts.filter((p) => isTarget(p.fm));
-  if (REGION) targets = targets.filter((p) => String(p.fm.region || '').toLowerCase() === REGION.toLowerCase());
-  if (Number.isFinite(LIMIT)) targets = targets.slice(0, LIMIT);
+  const targets = pickTargets(allPosts, { slugs: SLUGS, region: REGION, limit: LIMIT });
 
   if (DRY_RUN) {
     console.log(

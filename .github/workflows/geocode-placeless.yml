@@ -28,7 +28,7 @@ on:
         required: false
         default: ''
       slugs:
-        description: 'With lookup: only these guides, comma-separated'
+        description: 'Only these guides, comma-separated (blank = every guide without a place id)'
         required: false
         default: ''
   # No gh CLI on the dev box, so committing data/geocode-trigger is the manual
