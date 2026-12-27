@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-cure-bali
-srcHash: '2bbb2821e601'
+srcHash: '3506f8961910'
 title: Cure Bali, en Bali
 description: 'Cure Bali, en Bali (Indonesia), es una de las aperturas más comentadas del momento: qué es, dónde está y cómo reservar una visita.'
 quickAnswer: Cure Bali es el primer restaurante que el chef Andrew Walsh abre fuera de Singapur, y acaba de inaugurarse dentro del recién estrenado Regent Bali Canggu. Combina la técnica europea con los sabores asiáticos y es una de las aperturas más comentadas de Canggu, por lo que conviene reservar con antelación en lugar de presentarse sin más. Dado el linaje Michelin que hay detrás, lo mejor es planteárselo como una cena (o un almuerzo) de destino, y no como una parada informal.
@@ -38,7 +38,7 @@ Al tratarse de un restaurante recién inaugurado, conviene no fiarse de descripc
 
 ## El mejor momento para ir
 
-Al ser el restaurante de un resort ligado a una propiedad de lujo recién estrenada, es probable que Cure Bali sirva tanto almuerzos como cenas, siendo la cena el momento más natural para lucir un concepto centrado en el menú degustación. Las noches en Canggu también traen temperaturas más frescas y, según la ubicación del restaurante dentro del resort, puede que valga la pena calcular el horario para disfrutar del atardecer o del ambiente nocturno.
+Al ser el restaurante de un resort ligado a una propiedad de lujo recién estrenada, Cure Bali se posiciona como un destino para cenar, siendo la cena el momento más natural para lucir un concepto centrado en el menú degustación. Las noches en Canggu también traen temperaturas más frescas y, según la ubicación del restaurante dentro del resort, puede que valga la pena calcular el horario para disfrutar del atardecer o del ambiente nocturno.
 
 Al ser una apertura reciente y muy comentada, es de esperar un interés temprano tanto de turistas como del público expatriado que frecuenta la escena gastronómica de Bali; por eso, lo más prudente es reservar mesa con bastante antelación respecto al viaje, en lugar de decidirlo sobre la marcha.
 

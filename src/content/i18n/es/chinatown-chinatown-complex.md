@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chinatown-chinatown-complex
-srcHash: 'ba62b07a1cf6'
+srcHash: '02cec72d9e0f'
 title: 'Chinatown Complex: dónde comer'
 description: En Smith Street, Chinatown Complex es el hawker centre más grande de Singapur, con cientos de puestos en el segundo piso sobre un mercado húmedo.
 quickAnswer: En Smith Street, Chinatown Complex es el hawker centre más grande de Singapur, con cientos de puestos en el segundo piso sobre un mercado húmedo. Para evitar el ajetreo del almuerzo, conviene ir un día de semana por la mañana (antes de las 11am) o a media tarde (2-4pm). Lleva efectivo en billetes pequeños y apunta a nombres célebres como Liao Fan Hawker Chai Tow Kway o el puesto de Hong Kong Soya Sauce Chicken Rice, famoso por sus largas colas. Calcula entre 45 y 90 minutos, y no te sorprendas si tienes que compartir mesa.
@@ -24,7 +24,7 @@ Chinatown Complex no es un food hall pulido: es un mercado húmedo en pleno func
 
 ## Cómo llegar
 
-El complejo está en 335 Smith Street, en pleno corazón de Chinatown. La estación de MRT más cercana es Chinatown Station (línea NE / Downtown Line), Salida A, desde donde son unos 5-8 minutos caminando por Pagoda Street hasta llegar a Smith Street. Outram Park Station (líneas East-West / North-East / Thomson-East Coast) queda un poco más lejos a pie, pero es una alternativa cómoda si vienes desde esa dirección.
+El complejo está en 335 Smith Street, en Chinatown. La estación de MRT más cercana es Chinatown Station (línea NE / Downtown Line), Salida A, desde donde son unos 5-8 minutos caminando por Pagoda Street hasta llegar a Smith Street. Outram Park Station (líneas East-West / North-East / Thomson-East Coast) queda un poco más lejos a pie, pero es una alternativa cómoda si vienes desde esa dirección.
 
 Ya en Smith Street, busca el edificio sencillo y de forma cuadrada del mercado: no tiene pinta de atracción turística, y por eso algunos primerizos pasan de largo sin notarlo.
 
@@ -38,7 +38,7 @@ Más allá de los nombres destacados, busca puestos especializados en un solo pl
 
 Las mañanas de días de semana antes de las 11am son las más tranquilas, ya que el mercado y los puestos abren temprano, antes de que llegue la multitud de oficinistas del almuerzo. El mayor agobio se da en el almuerzo de días laborables (12-1:30pm) y las mañanas tardías de fin de semana, cuando convergen turistas y residentes por igual.
 
-Una visita a media tarde, entre las 2 y las 4pm, es la ventana más fácil si quieres probar los puestos famosos sin colas largas, aunque ten en cuenta que algunos vendedores se agotan o cierran una vez que se acaba el lote del día, especialmente los que aparecen en la guía Michelin.
+Una visita a media tarde suele ser más tranquila si quieres probar los puestos famosos sin colas largas, aunque ten en cuenta que algunos vendedores se agotan o cierran una vez que se acaba el lote del día, especialmente los que aparecen en la guía Michelin.
 
 ## Cómo visitarlo como un local
 
@@ -48,7 +48,7 @@ En los puestos más antiguos se paga sobre todo en efectivo, aunque un número c
 
 No se da propina. Si el salón está lleno, primero asegura una mesa (dejar un paquete de pañuelos sobre el asiento es la forma habitual en que los locales reservan un lugar), luego pide en cada puesto por separado y lleva tú mismo la bandeja, ya que no hay servicio de mesa. Entre el grupo, mejor repartir los platos entre dos o tres puestos en lugar de pedir una comida completa en un solo mostrador: así es como los habituales prueban más por menos.
 
-El error más común de los turistas es unirse a la cola más larga por pura inercia: parte de la mejor comida de aquí viene de puestos con filas modestas, simplemente porque son menos fotografiados en Instagram, y los precios suben más rápido en los nombres famosos. Vale la pena sopesar una espera de 20 minutos frente a probar algo menos conocido cerca.
+El error más común de los turistas es unirse a la cola más larga por pura inercia: parte de la mejor comida de aquí viene de puestos con filas modestas, simplemente porque son menos fotografiados en Instagram, y los precios suelen ser más altos en los nombres famosos. Vale la pena sopesar una espera de 20 minutos frente a probar algo menos conocido cerca.
 
 ## Qué combinar con tu visita
 

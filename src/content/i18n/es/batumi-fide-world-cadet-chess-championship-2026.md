@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: batumi-fide-world-cadet-chess-championship-2026
-srcHash: '9d2746b836d5'
+srcHash: 'f1f5a5194c52'
 title: 'Campeonato Mundial Cadete de Ajedrez FIDE 2026: fechas, entradas y sede (Batumi)'
 description: Batumi (Georgia) fue la sede elegida para el Campeonato Mundial Cadete de Ajedrez FIDE 2026. Las fechas anunciadas eran del 21 al 29 de noviembre de 2026, con categorías sub-8, sub-10 y sub-12.
 quickAnswer: Batumi (Georgia) fue la sede elegida para el Campeonato Mundial Cadete de Ajedrez FIDE 2026, organizado por la FIDE, la federación internacional de ajedrez. Las fechas anunciadas eran del 21 al 29 de noviembre de 2026, con categorías sub-8, sub-10 y sub-12. La información sobre la sala de juego, el acceso del público y las posibles entradas procedía de la FIDE y de los organizadores locales. En los torneos juveniles de este tipo, la entrada a la sala de juego suele estar restringida.
@@ -71,4 +71,4 @@ Este paseo marítimo se extiende durante kilómetros junto a playas de guijarros
 
 Batumi pertenece a la región de Adjaria, cuna del plato más famoso de Georgia: el jachapuri adjaruli, un pan en forma de barca relleno de queso fundido y coronado con un huevo y un buen trozo de mantequilla. Se mezclan el huevo y la mantequilla con el queso y luego se arrancan trozos de la corteza para mojar.
 
-Es una comida contundente, por lo que los entrenadores suelen reservarla para la cena después de una ronda y no para el almuerzo previo. Entre las opciones más ligeras están el pescado del mar Negro a la parrilla y el lobio, un guiso de alubias que se sirve en cazuela de barro. En los restaurantes de Batumi se aceptan tarjetas casi en todas partes, aunque conviene llevar algunos laris georgianos en efectivo para los taxis que no funcionan por aplicación y para los puestos del mercado. A menudo, la cuenta del restaurante ya incluye un cargo por servicio.
+Es una comida contundente, por lo que los entrenadores suelen reservarla para la cena después de una ronda y no para el almuerzo previo. Entre las opciones más ligeras están el pescado del mar Negro a la parrilla y el lobio, un guiso de alubias que se sirve en cazuela de barro. La mayoría de los restaurantes de Batumi aceptan tarjetas, aunque conviene llevar algunos laris georgianos en efectivo para los taxis que no funcionan por aplicación y para los puestos del mercado.

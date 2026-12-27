@@ -1432,6 +1432,12 @@
   "reason": "publish gate: Shows iconic sculpture at museum with city skyline",
   "at": "2026-12-23T07:26:46.874Z"
  },
+ "almaty-arbat-almaty\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Almaty_Arbat%2C_autumn_2022.jpg/3840px-Almaty_Arbat%2C_autumn_2022.jpg": {
+  "slug": "almaty-arbat-almaty",
+  "verdict": "MATCH",
+  "reason": "publish gate: Pedestrian street with historic building, representative of Arbat Almaty",
+  "at": "2026-12-27T07:25:09.831Z"
+ },
  "almaty-ascension-cathedral\u0001https://fastly.4sqi.net/img/general/original/414391822_b-e-JMIfBD80cbrauwgPWr14z-GKGjb4H19OoE3NDyU.jpg": {
   "slug": "almaty-ascension-cathedral",
   "verdict": "MATCH",
@@ -1461,6 +1467,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Exterior storefront with signage, terrace, representative hero shot",
   "at": "2026-12-24T08:21:42.922Z"
+ },
+ "almaty-ile-alatau-national-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Big_Almaty_Lake_%28Bolshaya_Almatinka%29_in_June.jpg/1920px-Big_Almaty_Lake_%28Bolshaya_Almatinka%29_in_June.jpg": {
+  "slug": "almaty-ile-alatau-national-park",
+  "verdict": "MATCH",
+  "reason": "publish gate: Representative mountain valley landscape matching national park",
+  "at": "2026-12-27T07:25:09.765Z"
  },
  "almaty-independence-monument-golden-warrior-monument\u0001https://fastly.4sqi.net/img/general/original/33117483_GFLFMXAi3e0CHvwIs7YbTHGKmPjPwtvRFkER_yCjgEM.jpg": {
   "slug": "almaty-independence-monument-golden-warrior-monument",

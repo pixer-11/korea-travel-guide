@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: cairo-cairo-international-book-fair
-srcHash: '98518eea7a9f'
+srcHash: '3bd6292849c6'
 title: カイロ国際ブックフェアの日程・チケット・会場ガイド（カイロ）
 description: 第58回カイロ国際ブックフェアの会期は2027年1月20日〜2月2日、会場はニューカイロ・フィフス・セトルメントのエジプト国際展示場です。今回のゲスト国（Guest of Honor）はカタール国です。
 quickAnswer: 第58回カイロ国際ブックフェアの会期は2027年1月20日〜2月2日、会場はニューカイロ・フィフス・セトルメント（Fifth Settlement）のエジプト国際展示場（Egypt International Exhibition Center）です。今回のゲスト国はカタール国です。主催はエジプト書籍総局（Egyptian General Book Organization）で、チケットや日ごとのプログラムの情報も同局が発信しています。家族連れが大勢訪れる金曜・土曜に比べると、平日の午前中は比較的落ち着いていることが多いです。

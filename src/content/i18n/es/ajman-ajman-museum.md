@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ajman-ajman-museum
-srcHash: '20ea2e63c6df'
+srcHash: '89a73f7fa6b3'
 title: 'Museo de Ajman: Guía de viaje'
 description: El Museo de Ajman ocupa el restaurado Fuerte de Ajman (Ajman Fort) del siglo XVIII, en la zona de Al Bustan, cerca de la Corniche, y merece 45–60 minutos para ver sus piezas del comercio de perlas, armas tradicionales y las salas reconstruidas de zoco (souq) y majlis.
 quickAnswer: El Museo de Ajman ocupa el restaurado Fuerte de Ajman (Ajman Fort) del siglo XVIII, en la zona de Al Bustan, cerca de la Corniche, y merece 45–60 minutos para ver sus piezas del comercio de perlas, armas tradicionales y las salas reconstruidas de zoco (souq) y majlis. Ve una mañana entre semana para evitar los grupos turísticos y las excursiones escolares, y combínalo después con un paseo por el paseo marítimo de Ajman. Es una parada conocida y sencilla de sumar si estás visitando Dubái o Sharjah, a unos 20–30 minutos en coche desde cualquiera de las dos ciudades.
@@ -46,7 +46,7 @@ El museo tiene suficiente espacio cubierto como para funcionar como un buen resp
 
 ## Cómo visitarlo como un local
 
-El Museo de Ajman es conocido, no un lugar oculto, así que no esperes encontrar el edificio vacío, pero los patrones de afluencia son predecibles y fáciles de sortear. Llega a la apertura o en la última hora antes del cierre para evitar la franja de los autobuses con excursiones, y ten en cuenta que las taquillas de las atracciones municipales de Ajman suelen aceptar tanto efectivo (dirhams de los EAU) como tarjeta, así que cualquiera de las dos opciones funciona.
+El Museo de Ajman es conocido, no un lugar oculto, así que no esperes encontrar el edificio vacío, pero los patrones de afluencia son predecibles y fáciles de sortear. Visitarlo fuera de las horas de mayor afluencia del mediodía permite un recorrido más tranquilo, y ten en cuenta que las taquillas de las atracciones municipales de Ajman suelen aceptar tanto efectivo (dirhams de los EAU) como tarjeta, así que cualquiera de las dos opciones funciona.
 
 Rara vez hay una cola larga, pero si llega un grupo escolar, conviene recorrer las galerías en orden inverso para ir por delante de la multitud en lugar de esperar detrás de ella. Se agradece una vestimenta modesta, ya que es un sitio patrimonial y gestionado por el gobierno, no una atracción puramente turística. El error más común de los visitantes es tratarlo como una parada rápida para fotos y saltarse los carteles explicativos: la señalización en inglés es realmente informativa sobre la economía del comercio de perlas y el papel de Ajman en el comercio regional, y leerla convierte un recorrido de 15 minutos en una hora completa.
 

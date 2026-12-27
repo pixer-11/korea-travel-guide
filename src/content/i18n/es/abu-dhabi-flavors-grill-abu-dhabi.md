@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-flavors-grill-abu-dhabi
-srcHash: '11f20b2a8030'
+srcHash: '6953f4e8d7b5'
 title: 'Flavors Grill: dónde comer en Abu Dabi (4,9★)'
 description: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media (nivel de precio ~3).
 quickAnswer: Flavors Grill Abu Dabi es una parrilla concurrida y muy bien valorada (4,9 estrellas, más de 39.000 reseñas) situada en Mina Street, en la zona de Mina Zayed / Free Zone 2, cerca del puerto, conocida por sus carnes a la parrilla de carbón y sus fuentes de grill mixto a precios de gama media (nivel de precio ~3). Conviene ir un día entre semana, cerca de la hora de apertura o a media tarde, para evitar el ajetreo de la cena; si se llega después de las 20:00, es probable tener que compartir mesa o esperar turno.
@@ -50,9 +50,9 @@ En parrillas como esta, en Mina Zayed, lo habitual es entrar sin reserva más qu
 
 El pago suele aceptarse tanto con tarjeta como en efectivo, como en la mayoría de los restaurantes independientes de la zona; llevar algo de efectivo de reserva es sensato, ya que en los establecimientos más pequeños del distrito portuario no siempre está garantizado que los datáfonos funcionen. Dar propina no es obligatorio en los Emiratos Árabes Unidos, pero redondear la cuenta o dejar un 10% es habitual y se agradece cuando el servicio ha sido atento.
 
-El error más común entre los visitantes es tratar la comida como una parada rápida de 20 minutos; como las fuentes de grill mixto se cocinan al momento y el restaurante suele estar muy concurrido, conviene calcular entre 45 y 60 minutos desde que se pide hasta que se termina de comer.
+El error más común entre los visitantes es tratar la comida como una parada rápida de 20 minutos; como las fuentes de grill mixto se cocinan al momento y el restaurante suele estar muy concurrido, conviene reservar más tiempo del que se dedicaría a un bocado rápido.
 
-Quienes no hablen árabe no tendrán problema: el personal de este entorno gastronómico, acostumbrado a turistas, atiende sin dificultad en inglés, así que pedir por el nombre del plato (grill mixto, shish tawook, kofta) funciona perfectamente sin necesidad de conocer frases en el idioma local.
+Quienes no hablen árabe no tendrán problema: el personal de las parrillas concurridas como esta suele estar acostumbrado a atender a clientes de habla inglesa, así que pedir por el nombre del plato (grill mixto, shish tawook, kofta) funciona perfectamente sin necesidad de conocer frases en el idioma local.
 
 ## Qué visitar cerca
 

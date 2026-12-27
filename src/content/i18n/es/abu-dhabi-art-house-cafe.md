@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-art-house-cafe
-srcHash: '6da6b3636be4'
+srcHash: 'fb116204f728'
 title: 'Art House Cafe: guía de viaje de Abu Dabi'
 description: 'Art House Cafe se encuentra dentro de la Etihad Modern Art Gallery, en el barrio de Al Bateen, en Abu Dabi: un local colorido y lleno de plantas, conocido por sus desayunos disponibles todo el día, sus sándwiches y su café de especialidad.'
 quickAnswer: 'Art House Cafe se encuentra dentro de la Etihad Modern Art Gallery, en el barrio de Al Bateen, en Abu Dabi: un local colorido y lleno de plantas, conocido por sus desayunos disponibles todo el día, sus sándwiches y su café de especialidad. Conviene ir un día laborable por la mañana para disfrutar del ambiente de la galería sin esperas, y calcular entre 45 y 90 minutos para comer y recorrer las obras expuestas. Es un sitio popular y concurrido los fines de semana, así que lo mejor es reservar con antelación o llegar temprano.'
@@ -32,13 +32,13 @@ Como Abu Dabi no tiene red de metro, la forma más sencilla de llegar es en taxi
 
 ## Qué ver y qué comer
 
-El atractivo principal está en su doble identidad: mitad galería de arte, mitad café. La Etihad Modern Art Gallery exhibe arte contemporáneo emiratí y regional, y el café se entrelaza con el espacio expositivo, de modo que tomar algo aquí equivale también a una pequeña visita a una galería. En la carta destacan los platos de desayuno disponibles todo el día (huevos al estilo shakshuka, tostadas de aguacate, tortitas), una buena variedad de sándwiches, zumos naturales y café y té de especialidad, todo con precios moderados que reflejan su vocación de café con ambición, más que la de un simple local de comida rápida para llevar.
+El atractivo principal está en su doble identidad: mitad galería de arte, mitad café. La Etihad Modern Art Gallery exhibe arte contemporáneo emiratí y regional, y el café se entrelaza con el espacio expositivo, de modo que tomar algo aquí equivale también a una pequeña visita a una galería. En la carta destacan los platos de desayuno disponibles todo el día, una buena variedad de sándwiches, zumos naturales y café y té de especialidad, todo con precios moderados que reflejan su vocación de café con ambición, más que la de un simple local de comida rápida para llevar.
 
 Las raciones y la presentación apuntan claramente al gusto instagrameable, pero la comida se sostiene por sí sola como una auténtica opción de brunch, no solo como telón de fondo para fotos. Conviene calcular entre 45 minutos y una hora si solo se va a comer, o hasta 90 minutos si además se quiere recorrer con calma las obras de la galería entre plato y plato.
 
 ## Cuándo ir
 
-Las mañanas entre semana, hacia las 9:00 y las 11:00, suelen ser el momento más tranquilo, antes de que llegue el público del almuerzo y del ajetreo del brunch de fin de semana. Los viernes y sábados son, de forma constante, los días de mayor afluencia, sobre todo a última hora de la mañana y primera de la tarde, por lo que conseguir mesa puede implicar esperar.
+Las mañanas entre semana, hacia las 9:00 y las 11:00, suelen ser el momento más tranquilo, antes de que llegue el público del almuerzo y del ajetreo del brunch de fin de semana. Los viernes y sábados son, de forma constante, los días de mayor afluencia, por lo que conseguir mesa puede implicar esperar.
 
 Los meses más frescos en Abu Dabi, de noviembre a marzo, hacen mucho más agradable cualquier asiento al aire libre o en el patio; en cambio, quien visite la ciudad en verano hará bien en optar por el interior climatizado de la galería y llegar temprano, para evitar el calor del mediodía durante el trayecto desde el coche o el taxi.
 

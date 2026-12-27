@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-clarke-quay-jetty
-srcHash: 'a1ca27fd5a2f'
+srcHash: '20d74cb636a2'
 title: 'Clarke Quay Jetty: Guía de viaje'
 description: Clarke Quay Jetty es el pequeño embarcadero en el río Singapur donde los bumboats de Singapore River Cruise recogen y dejan pasajeros junto a la hilera restaurada de almacenes (godowns) de Clarke Quay.
 quickAnswer: Clarke Quay Jetty es el pequeño embarcadero en el río Singapur donde los bumboats de Singapore River Cruise recogen y dejan pasajeros junto a la hilera restaurada de almacenes (godowns) de Clarke Quay. Se recomienda visitarlo a última hora de la tarde, antes del atardecer, cuando se puede tomar el crucero por el río, ver cómo se despeja la multitud del Read Bridge y disfrutar del encendido de las luces del techo del muelle. Calcula entre 20 y 30 minutos si solo visitas el embarcadero, o hasta una hora si esperas para embarcar en un crucero.
@@ -38,7 +38,7 @@ Camina unos pasos más para ver los paneles históricos a lo largo del paseo que
 
 ## Cuándo ir
 
-La última hora de la tarde (entre las 5 y las 6:30 pm) es el momento ideal: el calor ha bajado, la luz es buena para fotos y puedes presenciar la transición cuando se encienden las luces decorativas del techo del muelle y del puente al caer la noche. La mañana temprano (antes de las 9 am) es el momento más tranquilo si solo quieres tener el embarcadero y el río para ti solo, ya que aún no han llegado ni los bares ni las multitudes de los cruceros.
+La última hora de la tarde (entre las 5 y las 6:30 pm) es el momento ideal: el calor ha bajado, la luz es buena para fotos y puedes presenciar la transición cuando se encienden las luces decorativas del techo del muelle y del puente al caer la noche. Las mañanas suelen ser más tranquilas si solo quieres tener el embarcadero y el río para ti solo, ya que aún no han llegado ni los bares ni las multitudes de los cruceros.
 
 Evita las noches de fin de semana después de las 8 pm si buscas ver el embarcadero con calma; es cuando la vida nocturna del muelle alcanza su punto máximo y el paseo se llena de gente.
 

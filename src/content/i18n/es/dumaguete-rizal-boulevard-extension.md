@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dumaguete-rizal-boulevard-extension
-srcHash: '9547da7866f3'
+srcHash: 'c9dc5e0a957b'
 title: 'Prolongación del bulevar Rizal: guía de viaje de Dumaguete'
 description: La prolongación del bulevar Rizal continúa, con mucha más calma, el paseo marítimo de Dumaguete a orillas de la bahía de la ciudad.
 quickAnswer: La prolongación del bulevar Rizal (Rizal Boulevard Extension) continúa, con mucha más calma, el paseo marítimo de Dumaguete a orillas de la bahía de la ciudad. Como mira al este, sobre el mar, conviene ir al amanecer o en esa hora más fresca que precede al anochecer. Recorrerla a pie lleva entre 30 y 60 minutos. No tiene puertas ni se cobra entrada, y puede enlazarse caminando con el bulevar principal y la zona del puerto.
@@ -54,7 +54,7 @@ No lo plantee como un destino al que se va y se vuelve en triciclo, sino como pa
 - **Siéntese en el malecón, pero vigile el borde.** Las familias lo hacen durante toda la tarde, pero no todos los tramos tienen barandilla y debajo solo hay rocas y agua.
 - **Vístase de acuerdo con el lugar.** Dumaguete es una ciudad conservadora y de arraigada tradición religiosa. El bañador es para la playa, no para el paseo.
 
-Hacia el anochecer, los puestos ambulantes de comida suelen instalarse a lo largo del bulevar. Merece la pena probar las brochetas asadas al momento y las bolas de pescado que se mojan en un tarro de salsa compartido. Basta con señalar, pagar y comer de pie.
+Hacia el anochecer, los puestos ambulantes de comida suelen instalarse a lo largo del bulevar. Basta con señalar, pagar y comer de pie.
 
 ## Qué combinar con la visita
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-cairo-international-book-fair
-srcHash: '98518eea7a9f'
+srcHash: '3bd6292849c6'
 title: 'Feria Internacional del Libro de El Cairo: fechas, entradas y sede (El Cairo)'
 description: Las fechas de la 58.ª Feria Internacional del Libro de El Cairo son del 20 de enero al 2 de febrero de 2027, en el Centro Internacional de Exposiciones de Egipto (Egypt International Exhibition Center), situado en el Quinto Asentamiento (Fifth Settlement) de Nuevo Cairo. El Estado de Catar es el invitado de honor.
 quickAnswer: Las fechas de la 58.ª Feria Internacional del Libro de El Cairo son del 20 de enero al 2 de febrero de 2027. La sede es el Centro Internacional de Exposiciones de Egipto (Egypt International Exhibition Center), en el Quinto Asentamiento (Fifth Settlement) de Nuevo Cairo, y el Estado de Catar es el invitado de honor. La feria corre a cargo de la Organización General Egipcia del Libro (Egyptian General Book Organization), que es quien informa sobre las entradas y el programa diario. Entre semana, las mañanas suelen ser más tranquilas que los viernes y sábados, cuando acuden las familias en masa.
@@ -76,7 +76,7 @@ Algunas costumbres que comparten los habituales:
 
 - **Una bolsa con ruedas o un capazo resistente**, porque los libros árabes de tapa dura pesan y los pabellones son largos
 - **Fotos de las portadas o de los ISBN** de los títulos que se buscan, para enseñarlas en los estands
-- **Unas cuantas frases útiles**: con «fi kitab…?» («¿tiene el libro…?») se llega lejos
+- **Unas cuantas frases útiles**: con «fi kitab…?» («¿hay algún libro…?») se llega lejos
 - **Paciencia en las firmas**, donde se forman colas en torno a los autores más conocidos
 
 Los precios figuran en los propios libros o en carteles del estand. Varían tanto de una editorial a otra que es habitual comparar varios estands antes de comprar.

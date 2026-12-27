@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cancun-out-of-the-blue-festival-noah-kahan
-srcHash: '7fca775927e1'
+srcHash: '7dacb8ce879b'
 title: 诺亚·卡汉“蓝色之外”音乐节（Out of the Blue Festival）：日期、门票与场地（坎昆）
 description: 诺亚·卡汉领衔的“蓝色之外”音乐节是一场在坎昆举办的度假目的地音乐节，日程为2027年1月7日至10日，场地为坎昆月亮宫度假村（Moon Palace Cancun）。
 quickAnswer: 诺亚·卡汉领衔的“蓝色之外”音乐节（Out of the Blue Festival）是一场在坎昆举办的度假目的地音乐节，日程为2027年1月7日至10日，场地为坎昆月亮宫度假村（Moon Palace Cancun）。诺亚·卡汉担任头牌，嘉宾阵容中有海莉·威廉姆斯。购票链接和完整日程由主办方在官网发布。

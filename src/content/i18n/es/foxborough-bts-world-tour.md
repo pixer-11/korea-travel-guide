@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: foxborough-bts-world-tour
-srcHash: '0c55bb9f0374'
+srcHash: 'b745c8a4245d'
 title: 'Gira Mundial de BTS: lo que hay que saber (Foxborough)'
 description: 'Gira Mundial de BTS en Foxborough, Estados Unidos: 5 y 6 de agosto de 2026 en el Gillette Stadium, además de Arlington los días 15 y 16 de agosto. Las fechas y sedes anunciadas.'
 quickAnswer: BTS tenía previsto actuar en el Gillette Stadium de Foxborough, Massachusetts, los días 5 y 6 de agosto de 2026, dos fechas dentro de una gira mundial de 79 conciertos y la primera gira global del grupo desde que sus integrantes completaron el servicio militar. Los canales oficiales de BTS/HYBE y del Gillette Stadium son donde se publican la venta de entradas, los horarios de las actuaciones y los detalles sobre las puertas de acceso. Foxborough en sí cuenta con poca oferta hotelera, por lo que el área de Boston, Norwood, Dedham y Providence suelen ser las bases habituales para una estancia de dos noches en el estadio.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué importa esta parada
 
-La etapa de Foxborough en la gira era relevante por un motivo sencillo: se trataba de la primera gira mundial de BTS desde que sus integrantes completaron el servicio militar obligatorio en Corea del Sur, y el Gillette Stadium era uno de los pocos recintos norteamericanos incluidos en el recorrido. Las fechas de Foxborough (5 y 6 de agosto de 2026) se ubicaban al principio de una gira mundial de 79 conciertos, en la que el grupo también se presentaría en el AT&T Stadium de Arlington, Texas, los días 15 y 16 de agosto.
+La etapa de Foxborough en la gira era relevante por un motivo sencillo: se trataba de la primera gira mundial de BTS desde que sus integrantes completaron el servicio militar obligatorio en Corea del Sur, y el Gillette Stadium era uno de los pocos recintos norteamericanos incluidos en el recorrido. Las fechas de Foxborough (5 y 6 de agosto de 2026) se ubicaban al principio de una gira mundial de 79 conciertos que continuó después por otros grandes estadios de Norteamérica.
 
 Para el ARMY de la Costa Este, este era el concierto de estadio completo más cercano a Nueva Inglaterra, con un alcance que llegaba a Massachusetts, Connecticut, Rhode Island y el sur de New Hampshire.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buriram-buriram-marathon
-srcHash: '58bfe5d2cb5d'
+srcHash: 'e67f07feb202'
 title: 'Maratón de Buriram: fechas, inscripciones y sede (Buriram)'
 description: El Maratón de Buriram es una carrera en ruta de Tailandia con etiqueta Plata (Silver Label). La fecha de la edición de 2027 es el 23 de enero, en el Chang International Circuit.
 quickAnswer: 'El Maratón de Buriram es una carrera en ruta con etiqueta Plata (Silver Label) que se disputa en Buriram (Tailandia). La fecha de la edición de 2027 es el 23 de enero, con el Chang International Circuit como sede. Hay tres distancias: maratón, media maratón y 10 km. Toda la información sobre inscripciones y la prueba figura en burirammarathon.com. La mayoría de los corredores llega desde Bangkok en avión hasta el aeropuerto de Buriram o en tren por la línea del noreste, y se aloja después en la ciudad de Buriram, cerca del circuito.'
@@ -34,8 +34,6 @@ Toda la información oficial está reunida en un único sitio, burirammarathon.c
 - Programa de la carrera y horarios de salida
 - Recorridos del maratón, la media y los 10 km
 - Recogida de dorsales y organización de la feria del corredor
-
-Allí figuran también las cuotas de inscripción y los tiempos de corte de cada distancia.
 
 ## El Chang International Circuit y la ciudad que lo rodea
 

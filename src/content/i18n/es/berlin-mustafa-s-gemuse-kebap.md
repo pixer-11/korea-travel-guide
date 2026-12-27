@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-mustafa-s-gemuse-kebap
-srcHash: '747351d6c1b9'
+srcHash: '2b41de7381a4'
 title: 'Mustafa''s Gemüse Kebap: dónde comer en Berlín (4.2★)'
 description: En Mehringdamm 33, en pleno Kreuzberg (Berlín) y a pocos pasos de la estación de U-Bahn Mehringdamm (U6 y U7), se encuentra Mustafa's Gemüse Kebap, un diminuto quiosco de comida para llevar famoso por sus kebabs de pollo repletos de verduras a la plancha. Con 4.2★ (22,378 reseñas), aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En Mehringdamm 33, en pleno Kreuzberg (Berlín) y a pocos pasos de la estación de U-Bahn Mehringdamm (U6 y U7), se encuentra Mustafa's Gemüse Kebap, un diminuto quiosco de comida para llevar famoso por sus kebabs de pollo repletos de verduras a la plancha. Entre semana, la cola es más corta fuera de las horas punta del almuerzo y la cena; los fines de semana, de 11am a 1pm. Conviene evitar los sábados y domingos de 1pm a 11pm, cuando se forman las colas más largas. Tenga en cuenta, además, que los viernes no abre hasta las 2pm.
@@ -26,7 +26,7 @@ Figura entre los puestos de kebab con más reseñas de Berlín, y las valoracion
 
 ## Qué lleva dentro el pan
 
-El propio nombre revela la esencia del lugar. *Gemüse* significa «verduras», y la descripción del local lo resume en contundentes kebabs de pollo con verduras a la plancha. Precisamente esas verduras calientes lo distinguen del döner habitual, relleno de ensalada cruda y salsa.
+El propio nombre revela la esencia del lugar. *Gemüse* significa «verduras», y las verduras son precisamente la esencia de este sitio. Precisamente esas verduras calientes lo distinguen del döner habitual, relleno de ensalada cruda y salsa.
 
 El kebab consiste en pollo envuelto en pan plano tostado, con abundantes verduras recién hechas. Los ingredientes que le dieron fama son de sobra conocidos, aunque conviene consultar en la pizarra de la ventanilla las opciones del día:
 
@@ -64,6 +64,6 @@ Desde Hermannplatz o Neukölln, la U7 lleva directamente hasta allí. Por Mehrin
 
 ## Una tarde completa en Kreuzberg
 
-Las calles de alrededor dan para pasar varias horas sin esfuerzo. A unos pocos portales, en la misma Mehringdamm, está **Curry 36**, uno de los puestos de currywurst más conocidos de Berlín. Muchos visitantes combinan ambos en una misma ruta de comida callejera; si piensa probar los dos, comparta las raciones.
+Las calles de alrededor dan para pasar varias horas sin esfuerzo. A un corto paseo por la misma Mehringdamm está **Curry 36**, uno de los puestos de currywurst más conocidos de Berlín. Muchos visitantes combinan ambos en una misma ruta de comida callejera; si piensa probar los dos, comparta las raciones.
 
 Caminando hacia el suroeste se llega al **Bergmannkiez**, con sus cafeterías, sus tiendas de segunda mano y el mercado Marheineke Markthalle. Algo más allá se encuentra el **Viktoriapark**, cuya colina alberga el monumento de Kreuzberg y ofrece vistas de la ciudad hacia el norte. Es un buen lugar para sentarse a comer el kebab traído desde el quiosco. En un día caluroso, la subida hasta la cima lleva unos 15 minutos.

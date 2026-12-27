@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-lany-concert
-srcHash: '301d3ddf23d3'
+srcHash: '48335123ffdd'
 title: 'Concierto de LANY: fechas, entradas y recinto (Goyang)'
 description: LANY tenía anunciadas dos noches en KINTEX, el centro de exposiciones de Ilsan, al noroeste de Seúl, los días 3 y 4 de octubre de 2026.
 quickAnswer: Las fechas anunciadas para LANY eran el 3 y el 4 de octubre de 2026, con dos noches en KINTEX, el gran centro de exposiciones de Ilsan, justo al noroeste de Seúl. El recinto está junto a la estación Kintex de la línea GTX-A, y la línea 3 del metro de Seúl llega hasta Daehwa. En los conciertos coreanos es habitual cotejar el nombre que figura en la entrada con un documento de identidad con foto, que en el caso de los visitantes extranjeros es el pasaporte.
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en Ilsan
 
-Las fechas anunciadas de LANY en Goyang eran el 3 y el 4 de octubre de 2026. La banda de pop estadounidense anunció dos conciertos en KINTEX, el Centro Internacional de Exposiciones de Corea (Korea International Exhibition Center). El recinto se encuentra en Ilsanseo-gu, la parte de Goyang que se levantó como ciudad nueva planificada, a cerca de una hora en metro del centro de Seúl.
+LANY tiene previsto actuar en Goyang el 3 y el 4 de octubre de 2026. La banda de pop estadounidense anunció dos conciertos en KINTEX, el Centro Internacional de Exposiciones de Corea (Korea International Exhibition Center). El recinto se encuentra en Ilsanseo-gu, la parte de Goyang que se levantó como ciudad nueva planificada, a cerca de una hora en metro del centro de Seúl.
 
 KINTEX no es un pabellón concebido para conciertos. Se trata de dos enormes edificios feriales, el Exhibition Center 1 y el Exhibition Center 2, cuyos pabellones se convierten en salas de concierto con el escenario en un extremo, una pista plana para el público de pie y varios bloques de asientos. Esa disposición condiciona la velada: la visibilidad depende mucho más de la zona elegida que en un estadio con gradas inclinadas.
 
@@ -58,7 +58,7 @@ Las entradas se vendieron a través de la plataforma oficial que indicaba el anu
 
 En Corea, las entradas de pista suelen llevar un número de acceso. El personal llama a los números por bloques: con un número bajo se queda cerca de la valla, y con uno alto, más atrás. Llegar pronto no adelanta a nadie en el orden. Lo que cuenta es estar presente cuando llaman al bloque correspondiente.
 
-Así suelen organizarse los fans ese día:
+Algunas cuestiones prácticas facilitan la jornada:
 
 - **Merchandising.** En los conciertos de KINTEX, las colas de merchandising suelen abrirse mucho antes que las puertas.
 - **Bolsos.** Las normas sobre bolsos cambian según el concierto, y las taquillas de los alrededores de los grandes recintos se agotan enseguida. Un bolso pequeño en bandolera ahorra complicaciones.

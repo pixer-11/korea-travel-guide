@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chennai-chennai-open-international-grandmaster-chess-tournament
-srcHash: 'e3fb359289d1'
+srcHash: '5136e2ff4262'
 title: 'Torneo Internacional de Ajedrez Gran Maestro Chennai Open: fechas, entradas y sede (Chennai)'
 description: Las fechas de la 17.ª edición del Torneo Internacional de Ajedrez Gran Maestro Chennai Open son del 2 al 9 de enero de 2027, en Chennai (Tamil Nadu). El premio en juego es el Trofeo Sakthi Group Dr. N. Mahalingam.
 quickAnswer: Las fechas de la 17.ª edición del Torneo Internacional de Ajedrez Gran Maestro Chennai Open son del 2 al 9 de enero de 2027, en Chennai (Tamil Nadu). El premio en juego es el Trofeo Sakthi Group Dr. N. Mahalingam. Al tratarse de un abierto válido para el elo FIDE, grandes maestros y aficionados compiten en la misma sala. El público que acude a verlo se encuentra con un silencio absoluto y debe llevar el teléfono apagado.
@@ -52,7 +52,7 @@ En un torneo válido para el elo, el público se rige por las mismas normas de s
 - **Fotos, solo al principio.** Muchos torneos permiten hacer fotos durante los primeros minutos de cada ronda y después piden guardar las cámaras.
 - **Salir sin hacer ruido.** Quien abandona la sala suele esperar a que ninguna partida cercana esté en apuros de tiempo.
 
-En Chennai, la mayoría de las tiendas y cafeterías aceptan pagos por UPI, pero los pequeños vendedores y los mototaxis a menudo solo admiten efectivo, así que conviene que los visitantes lleven algo de efectivo durante el día.
+Por lo general, lo más recomendable es que los visitantes lleven algo de efectivo durante el día, ya que la aceptación de pagos digitales puede variar de un lugar a otro de la ciudad.
 
 ## Cómo llegar y dónde alojarse
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alcaniz-motogp-aragon-grand-prix
-srcHash: '3a845a2262da'
+srcHash: '7e728b94c2bc'
 title: 'Gran Premio de Aragón de MotoGP: guía esencial (Alcañiz)'
 description: El Gran Premio de Aragón de MotoGP tenía como fechas del 28 al 30 de agosto de 2026. La sede era MotorLand Aragón, un circuito construido para la competición a unos 6 km de Alcañiz, en la provincia de Teruel.
 quickAnswer: El Gran Premio de Aragón de MotoGP tenía como fechas del 28 al 30 de agosto de 2026. La sede era MotorLand Aragón, un circuito construido expresamente para la competición a unos 6 km de Alcañiz, en la provincia de Teruel. Cada año las entradas para las tres jornadas se venden por internet, y los horarios de carrera y las categorías de apoyo no suelen cerrarse hasta las últimas semanas. Durante el fin de semana, lo habitual es alojarse en Alcañiz y desplazarse cada día al trazado en coche o en autobús lanzadera, con un trayecto corto.
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-Entre los trazados del calendario de MotoGP, MotorLand Aragón destaca por su exigencia técnica y por lo bien que trata al aficionado. Sus 5,3 km combinan una larga recta trasera con chicanes cerradas en la zona interior, y desde sus tribunas se ve la pista mucho mejor que en otros escenarios más grandes y dispersos del campeonato. Las fechas anunciadas del Gran Premio de Aragón eran del 28 al 30 de agosto de 2026.
+Entre los trazados del calendario de MotoGP, MotorLand Aragón destaca por su exigencia técnica y por lo bien que trata al aficionado. Sus 5,3 km combinan una larga recta trasera con chicanes cerradas en la zona interior, y desde sus tribunas se ve la pista mucho mejor que en otros escenarios más grandes y dispersos del campeonato. El Gran Premio de Aragón está programado del 28 al 30 de agosto de 2026.
 
-El programa ocupaba tres jornadas completas de entrenamientos libres, clasificación y carreras de MotoGP, Moto2 y Moto3, además de las series de apoyo que suelen completar el horario.
+El programa ocupa tres jornadas completas de entrenamientos libres, clasificación y carreras de MotoGP, Moto2 y Moto3, además de las series de apoyo que suelen completar el horario.
 
 La cita ofrecía también la ocasión de conocer el Bajo Aragón, en la provincia de Teruel, un rincón de España que la mayoría de los turistas pasa por alto al preferir Madrid o Barcelona.
 
@@ -40,7 +40,7 @@ Las tribunas principales, como las que dominan las últimas curvas y la recta de
 
 ## Cuándo ir
 
-Las fechas del 28 al 30 de agosto caían en pleno final del verano aragonés, una época muy calurosa en la que las temperaturas diurnas de la zona pueden rondar los 35 °C. Los entrenamientos se disputan el viernes y la clasificación el sábado. Las carreras principales llegan el domingo por la tarde, con MotoGP como plato fuerte.
+Las fechas del 28 al 30 de agosto caen durante el final del verano aragonés, una época muy calurosa en la que las temperaturas diurnas de la zona pueden rondar los 35 °C. Los entrenamientos se disputan el viernes y la clasificación el sábado. Las carreras principales llegan el domingo por la tarde, con MotoGP como plato fuerte.
 
 ## Dónde alojarse y comer
 

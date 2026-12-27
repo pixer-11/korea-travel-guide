@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-guangzhou-international-light-festival
-srcHash: 'a9219de56a7e'
+srcHash: 'd5981c639663'
 title: 'Festival Internacional de la Luz de Guangzhou: fechas, entradas y sede (Guangzhou)'
 description: Las fechas de la edición de 2026 del Festival Internacional de la Luz de Guangzhou son del 4 al 14 de diciembre. Su sede es el Parque de los Juegos Asiáticos de Haixinsha, situado en la isla de Haixinsha, en el distrito de Tianhe.
 quickAnswer: Las fechas de la edición de 2026 del Festival Internacional de la Luz de Guangzhou son del 4 al 14 de diciembre. Su sede es el Parque de los Juegos Asiáticos de Haixinsha (Haixinsha Asian Games Park), en la isla de Haixinsha, distrito de Tianhe. Esta 15.ª edición reúne 11 días de arte lumínico, instalaciones y espectáculos de videomapping en 3D, con la Torre de Cantón iluminada en la orilla de enfrente. En la propia isla se encuentra la estación Haixinsha de la línea APM.
@@ -42,7 +42,7 @@ Muchos visitantes prefieren, sin embargo, llegar a pie desde el norte. Desde la 
 
 ## Cómo moverse entre la multitud en las noches del festival
 
-Los festivales de luz de Guangzhou atraen a muchísimo público. Las noches de fin de semana suelen ser las más concurridas, mientras que entre semana se nota bastante menos gente. Estos son los hábitos de los asistentes habituales:
+Los festivales de luz de Guangzhou atraen a muchísimo público. Las noches de fin de semana suelen ser las más concurridas, mientras que entre semana se nota bastante menos gente. Algunas cosas facilitan la velada:
 
 - **Pago:** los puestos de comida y los vendedores funcionan casi exclusivamente con Alipay y WeChat Pay. Muchos visitantes extranjeros vinculan a una de ellas una tarjeta internacional. La propina no es costumbre.
 - **Metro:** todas las estaciones de metro de Guangzhou cuentan con escáneres de equipaje en la entrada. En las noches de mayor afluencia la APM se llena, así que mucha gente se baja en Torre de Cantón o cerca de la plaza Huacheng y continúa a pie.

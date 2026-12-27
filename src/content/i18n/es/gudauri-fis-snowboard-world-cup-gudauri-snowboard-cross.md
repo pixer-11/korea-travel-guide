@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gudauri-fis-snowboard-world-cup-gudauri-snowboard-cross
-srcHash: '31ee3d2e176c'
+srcHash: '80981a81840c'
 title: 'Copa del Mundo de Snowboard FIS en Gudauri (snowboard cross): fechas, entradas y sede (Gudauri)'
 description: Las fechas de la Copa del Mundo de Snowboard FIS en Gudauri (snowboard cross) son del 29 al 31 de enero de 2027. La sede es la estación de esquí de Gudauri, situada en la Carretera Militar Georgiana, a unos 120 km al norte de Tiflis.
 quickAnswer: Las fechas de la Copa del Mundo de Snowboard FIS en Gudauri (snowboard cross) son del 29 al 31 de enero de 2027. La sede es la estación de esquí de Gudauri, situada en la Carretera Militar Georgiana, a unos 120 km al norte de Tiflis (Tbilisi). El calendario de carreras, las entradas y la información de la prueba los publica la Federación Internacional de Esquí y Snowboard en fis-ski.com.
@@ -59,7 +59,7 @@ En los deportes de nieve, el calendario de carreras depende del tiempo. Cuando e
 
 ## Comida y noches entre jornadas de carreras
 
-La cocina de montaña georgiana es contundente y reconfortante. En las cartas de los restaurantes de Gudauri suelen aparecer estos platos:
+La cocina de montaña georgiana es contundente y reconfortante, y gira en torno a unos pocos platos básicos:
 
 - **Khinkali:** empanadillas plisadas rellenas de carne especiada y caldo. Se sujetan por el nudo, se muerden, se sorbe el caldo y el nudo se deja en el plato.
 - **Khachapuri:** pan relleno de queso. La versión adjariana tiene forma de barca y lleva un huevo y mantequilla en el centro.

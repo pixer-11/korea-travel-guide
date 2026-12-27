@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-bts-world-tour-arirang-in-bangkok
-srcHash: '1fdb2b8b2a9d'
+srcHash: 'e748838aaf76'
 title: 'BTS World Tour ''ARIRANG'' en Bangkok: fechas, entradas y recinto (Bangkok)'
 description: La gira BTS World Tour 'ARIRANG' tenía anunciadas en Bangkok tres noches, el 3, el 5 y el 6 de diciembre de 2026, en el Estadio Nacional Rajamangala, situado en Hua Mak (Bang Kapi).
 quickAnswer: 'Las fechas anunciadas de la gira BTS World Tour ''ARIRANG'' en Bangkok eran tres noches: el 3, el 5 y el 6 de diciembre de 2026. El escenario era el Estadio Nacional Rajamangala (Rajamangala National Stadium), en la zona de Hua Mak, dentro del distrito de Bang Kapi. El espectáculo se concibió para un escenario de 360°, con el público sentado a su alrededor en todo el contorno. En este estadio, salir después de un gran concierto suele llevar más tiempo que llegar.'
@@ -42,7 +42,7 @@ Estas son las opciones habituales, ordenadas más o menos de la más previsible 
 - **Grab o Bolt directamente hasta el estadio.** Para la ida resulta cómodo. A la salida de los grandes conciertos, en cambio, lo normal son las tarifas dinámicas y los atascos en la avenida Ramkhamhaeng (Ramkhamhaeng Road).
 - **Taxi con taxímetro.** Funciona bien para la ida. Al terminar el concierto, muchos conductores se niegan a poner el taxímetro o directamente rechazan la carrera.
 
-El verdadero problema llega al final de la noche. Cuando 50,000 personas abandonan el estadio a la vez, las calles que rodean el complejo se colapsan. Una táctica frecuente consiste en alejarse caminando entre 15 y 20 minutos antes de pedir un vehículo. Los fans suelen dirigirse hacia la Universidad Ramkhamhaeng o hacia los alrededores de la estación de Hua Mak.
+El verdadero problema llega al final de la noche. Cuando un estadio lleno se vacía a la vez, las calles que rodean el complejo se colapsan. Una táctica frecuente consiste en alejarse caminando entre 15 y 20 minutos antes de pedir un vehículo. Los fans suelen dirigirse hacia la Universidad Ramkhamhaeng o hacia los alrededores de la estación de Hua Mak.
 
 ## Entradas sin sustos
 

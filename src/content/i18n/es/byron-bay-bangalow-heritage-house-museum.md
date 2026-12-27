@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: byron-bay-bangalow-heritage-house-museum
-srcHash: 'b7bad8228dfc'
+srcHash: 'd79d518b7ab2'
 title: 'Museo Bangalow Heritage House: guía de viaje de Byron Bay'
 description: En el número 4 de Ashton St, en Bangalow, se encuentra el Bangalow Heritage House Museum, dedicado a la historia del pueblo y su comarca. Bangalow es una localidad del interior situada a unos 15–20 minutos en coche de Byron Bay.
 quickAnswer: 'En el número 4 de Ashton St, en Bangalow, se encuentra el Bangalow Heritage House Museum, dedicado a la historia del pueblo y su comarca. Esta localidad del interior queda a unos 15–20 minutos en coche de Byron Bay. El museo solo abre algunos días a la semana: de miércoles a viernes de 10am a 2pm y los sábados de 10am a 1pm. De domingo a martes permanece cerrado. Calcule una hora de visita y aproveche después para pasear junto a las fachadas con porche de Byron Street.'

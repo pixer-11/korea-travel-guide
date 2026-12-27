@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guanajuato-mirador-hacia-el-pipila
-srcHash: '97bf689aad7c'
+srcHash: 'fe36bed3e1ee'
 title: 'Mirador Hacia El Pipila: guía de viaje de Guanajuato (4.7★)'
 description: 'En la ladera que domina la Zona Centro de Guanajuato se alza el Mirador Hacia El Pipila, donde la gigantesca estatua de piedra del héroe de la Independencia contempla desde lo alto las casas de colores y las cúpulas de la ciudad. 4.7★ (876 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la ladera que domina la Zona Centro de Guanajuato se alza el Mirador Hacia El Pipila, donde la gigantesca estatua de piedra de El Pípila, héroe de la Independencia, contempla desde lo alto las casas de colores y las cúpulas de la ciudad. Los fines de semana, los momentos más tranquilos son de 7am–9am y de 3pm–4pm. Conviene evitar la franja de 9am–1pm, así como las horas de mayor afluencia por la tarde y la noche: de 7pm–8pm y de 10pm–11pm.'
@@ -47,7 +47,7 @@ Para disfrutar de las vistas, tomar fotos y picar algo bastan de treinta a cuare
 
 Algunos detalles facilitan la visita:
 
-- **Lleve billetes de pesos de baja denominación.** Tanto la taquilla del funicular como los puestos de antojitos y recuerdos de la terraza trabajan casi siempre en efectivo.
+- **Lleve billetes de pesos de baja denominación.** El efectivo es la forma más sencilla de pagar cualquier compra pequeña en los alrededores de la terraza.
 - **De noche, use el funicular también para bajar.** Al oscurecer, los callejones resultan empinados y están mal iluminados. Aproveche el funicular mientras funcione o baje acompañado de un grupo.
 - **Fotografíe desde las barandillas laterales.** El punto central, frente a la estatua, es el primero en abarrotarse, y desde los extremos de la terraza la basílica queda igual de bien encuadrada.
 - **Combínelo con la Alhóndiga.** Tras bajar, cruce la ciudad hasta la Alhóndiga de Granaditas. Estará ante el mismo edificio al que El Pípila prendió fuego, hoy convertido en museo regional de historia.

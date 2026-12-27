@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-ethr-al-ain-oasis
-srcHash: '639920bb3487'
+srcHash: '441a76305706'
 title: 'Ethr en el Oasis de Al Ain: Guía de Viaje'
 description: Ethr es una cafetería moderna ubicada dentro del Oasis de Al Ain (Al Ain Oasis), declarado Patrimonio de la Humanidad por la UNESCO, en el Distrito Central, cerca de los senderos peatonales sombreados por palmeras del oasis.
 quickAnswer: Ethr es una cafetería moderna ubicada dentro del Oasis de Al Ain (Al Ain Oasis), declarado Patrimonio de la Humanidad por la UNESCO, en el Distrito Central, cerca de los senderos peatonales sombreados por palmeras del oasis. Ve en las horas más frescas de la mañana (antes de las 10am) para combinar un café de especialidad con un paseo tranquilo por los palmerales irrigados por el sistema falaj, y calcula entre 45 y 90 minutos para el café más una caminata corta. Con una calificación de 4.6 sobre más de 1,200 reseñas, se ha ganado su reputación como una parada genuina y no como un hallazgo oculto, pero aun así se siente tranquilo si eliges bien el horario.
@@ -34,7 +34,7 @@ Si vienes desde la ciudad de Abu Dabi o Dubái, Al Ain está aproximadamente ent
 
 En cuanto a las opciones, espera los clásicos del café de especialidad: espresso, flat white, pour-over, y a menudo una bebida de temporada o con toque árabe elaborada con dátiles locales o cardamomo, un guiño a los palmerales que la rodean. Las porciones y los precios cambian con el tiempo, así que trata cualquier cifra del menú que veas en línea como aproximada y confírmala en el lugar en vez de planear en torno a ella.
 
-Más allá del mostrador, el atractivo es el entorno: muchos locales como este aprovechan las vistas al oasis o un patio enmarcado por troncos de palmera y canales de irrigación, dejándote disfrutar del café mientras observas una ingeniería falaj de 4,000 años que sigue funcionando. Después del café, recorre los senderos señalizados del oasis: serpentean entre árboles de dátiles, mangos e higos, con pequeños carteles que explican el sistema de canales por gravedad del falaj.
+Más allá del mostrador, el atractivo es el entorno: muchos locales como este aprovechan las vistas al oasis o un patio enmarcado por troncos de palmera y canales de irrigación, dejándote disfrutar del café mientras observas una ingeniería falaj histórica que sigue funcionando. Después del café, recorre los senderos señalizados del oasis: serpentean entre árboles de dátiles, mangos e higos, con pequeños carteles que explican el sistema de canales por gravedad del falaj.
 
 El recorrido completo del oasis puede tomar entre 30 minutos y más de una hora, según la ruta que elijas.
 

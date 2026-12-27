@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-garfield-park-conservatory
-srcHash: '9ba33501a426'
+srcHash: '0f794c50dd79'
 title: 'Garfield Park Conservatory: Guía de viaje de Chicago (4.8★)'
 description: 'El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. 4.8★ (10,787 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. Permanece cerrado los lunes y martes, abre de 10am a 8pm los miércoles y de 10am a 5pm de jueves a domingo, y la entrada es gratuita. Los fines de semana entre las 10am y las 5pm son cuando más gente se concentra, así que una visita entre semana o un miércoles por la tarde después de las 4pm es la mejor opción para disfrutar de las salas con tranquilidad.
@@ -59,6 +59,6 @@ Al tratarse de un invernadero en funcionamiento y no de una simple exhibición, 
 
 ## Más allá del cristal
 
-El propio Garfield Park, con sus 74 hectáreas, merece incluirse en la misma visita si se dispone de coche o no importa caminar un poco. La laguna de pesca y los campos deportivos están a pocos minutos de la entrada del invernadero, y sus amplios prados son un buen lugar para relajarse después de la densidad vegetal de los invernaderos.
+El propio Garfield Park merece incluirse en la misma visita si se dispone de coche o no importa caminar un poco. La laguna de pesca y los campos deportivos están a pocos minutos de la entrada del invernadero, y sus amplios prados son un buen lugar para relajarse después de la densidad vegetal de los invernaderos.
 
 El barrio que rodea el invernadero es residencial y tranquilo fuera del horario del parque, así que conviene organizar la visita en torno al propio horario del invernadero en lugar de esperar encontrar cafés o tiendas cercanas para hacer tiempo antes o después.

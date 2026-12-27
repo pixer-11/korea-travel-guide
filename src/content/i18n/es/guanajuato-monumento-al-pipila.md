@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guanajuato-monumento-al-pipila
-srcHash: '52f9f6cc845b'
+srcHash: 'e7e74463c367'
 title: 'Monumento al Pípila: guía de viaje de Guanajuato (4.7★)'
 description: Sobre el Cerro de San Miguel, por encima del centro de Guanajuato, se alza el Monumento al Pípila, el gran mirador panorámico de la ciudad. Se sube en el funicular que parte detrás del Teatro Juárez o a pie, por empinados callejones de piedra, en 15 a 20 minutos. Con 4.7★ (39,146 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Sobre el Cerro de San Miguel, por encima del centro de Guanajuato, se alza el Monumento al Pípila, el gran mirador panorámico de la ciudad. Se llega en el funicular que parte detrás del Teatro Juárez o a pie, tras una empinada subida de 15 a 20 minutos por callejones de piedra. El lugar permanece abierto las 24 horas. Entre semana, la mayor tranquilidad se disfruta de 7am a 10am, y los fines de semana, de 7am a 9am. Conviene evitar los fines de semana de 11am a 11pm, cuando se registra la mayor afluencia.
@@ -46,7 +46,7 @@ El borde está protegido por barandales, y en los alrededores hay puestos de bot
 
 Las mañanas son el momento más tranquilo. La afluencia es mínima entre semana de 7am a 10am, y los fines de semana de 7am a 9am. A esas horas podrá asomarse al barandal sin nadie a sus espaldas, mientras la luz rasante baña las fachadas.
 
-Procure no llegar un fin de semana entre las 11am y las 11pm. Es la franja más concurrida, y la fila del funicular llega a invadir la Plaza Constancia. Si lo que busca es el atardecer, vaya entre semana y llegue a la terraza con al menos media hora de antelación para asegurarse un sitio junto al barandal.
+Procure no llegar un fin de semana hacia el mediodía. Es la franja más concurrida, y la fila del funicular llega a invadir la Plaza Constancia. Si lo que busca es el atardecer, vaya entre semana y llegue a la terraza con al menos media hora de antelación para asegurarse un sitio junto al barandal.
 
 - Lleve efectivo en billetes pequeños para la taquilla del funicular y los puestos.
 - Fotografíe la estatua desde el lado de la terraza: así tendrá la ciudad de fondo.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: al-ain-al-fanar-restaurant-cafe
-srcHash: '23acd7598cd4'
+srcHash: '6b64c640ea70'
 title: 'Al Fanar Restaurant & Cafe: dónde comer en Al Ain'
 description: Al Fanar Restaurant & Cafe, en Souq Al Zafarana (Al Jimi, Al Ain), es un restaurante emiratí/del Golfo de larga trayectoria, conocido por su machboos, harees y carnes cocinadas a fuego lento, respaldado por una inusual calificación de 4.8 estrellas basada en más de 8,000 reseñas.
 quickAnswer: Al Fanar Restaurant & Cafe, en Souq Al Zafarana (Al Jimi, Al Ain), es un restaurante emiratí/del Golfo de larga trayectoria, conocido por su machboos, harees y carnes cocinadas a fuego lento, respaldado por una inusual calificación de 4.8 estrellas basada en más de 8,000 reseñas. Es de precio medio, informal y muy popular entre los locales, así que conviene ir a almorzar en horario tranquilo (alrededor de la 1–1:30 p.m.) o cenar antes de las 8 p.m. para evitar la espera. Calcula entre 45 y 75 minutos para una comida completa sentado a la mesa.
@@ -38,7 +38,7 @@ Las opciones a la parrilla (tikka de pollo, chuletas de cordero, kebabs) son una
 
 ## Cuándo ir
 
-Dada la popularidad del lugar, el horario importa más de lo habitual. El servicio de almuerzo suele alcanzar su punto máximo entre la 1 p.m. y las 3 p.m., especialmente los fines de semana (jueves a sábado en los EAU), así que un almuerzo más temprano, hacia las 12:30–1 p.m., o uno más tardío, cerca de las 3 p.m., implicará menos espera.
+Dada la popularidad del lugar, el horario importa más de lo habitual. El servicio de almuerzo tiene más afluencia los fines de semana (jueves a sábado en los EAU), así que llegar fuera de las horas de mayor concurrencia implicará menos espera.
 
 La cena se llena a partir de las 8 p.m., en particular durante los meses más frescos (de noviembre a marzo), cuando en general aumenta el tránsito peatonal al aire libre y en el zoco en Al Ain. Si tu horario es flexible, un almuerzo entre semana es el momento más tranquilo. Como ocurre con la mayoría de los restaurantes independientes, los horarios pueden variar en días festivos y durante el Ramadán, así que conviene confirmar el horario vigente antes de hacer un viaje especial.
 

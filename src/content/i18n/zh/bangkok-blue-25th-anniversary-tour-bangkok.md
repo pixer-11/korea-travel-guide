@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-blue-25th-anniversary-tour-bangkok
-srcHash: '884c5a59eb4f'
+srcHash: '46ca44878616'
 title: Blue出道25周年巡演曼谷站：日期、门票与场馆（曼谷）
 description: Blue出道25周年巡演曼谷站的演出日期为2027年1月26日（星期二），场馆为UOB Live。这座音乐厅位于素坤逸路（Sukhumvit Road）的Emsphere商场内，邻近BTS澎蓬站（Phrom Phong）。
 quickAnswer: Blue出道25周年巡演曼谷站的演出日期为2027年1月26日（星期二），场馆为UOB Live。这座音乐厅位于素坤逸路（Sukhumvit Road）的Emsphere商场内，邻近BTS澎蓬站（Phrom Phong）。曼谷是这支英国流行组合25周年巡演在东南亚的第二站。与泰国大多数演唱会一样，本场由主办方通过电子票平台售票。
@@ -60,7 +60,7 @@ UOB Live是开着空调的室内场馆，不是体育场，也不是露天草地
 
 ## UOB Live演出之夜
 
-商场里的场馆有自己的节奏。在Emsphere看演唱会的曼谷之夜，一般是这样度过的：
+商场里的场馆有自己的节奏。在Emsphere看演出的夜晚，一般是这样展开的：
 
 - **门票**：泰国主办方通常通过电子票平台售票。歌迷一般用手机出示门票二维码，并会提前截图，因为门厅人多时商场里的信号可能中断。
 - **证件**：在泰国，凭票入场的演出常常要求出示与订票姓名一致的证件，外国游客通常带护照。

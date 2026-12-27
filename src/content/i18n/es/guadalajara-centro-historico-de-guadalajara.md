@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-centro-historico-de-guadalajara
-srcHash: 'c385093dd863'
+srcHash: '6e5005c2aaee'
 title: 'Centro Histórico de Guadalajara: guía de viaje (4.7★)'
 description: El Centro Histórico es el casco antiguo de la Zona Centro de Guadalajara y se recorre cómodamente a pie. Gira en torno a la catedral de las dos torres y a una sucesión de plazas que se extiende hacia el este hasta el Hospicio Cabañas y el Mercado San Juan de Dios. Tiene una valoración de 4.7★ (2,663 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'El Centro Histórico es el casco antiguo de la Zona Centro de Guadalajara y se recorre cómodamente a pie. Su eje es la catedral de las dos torres, de la que parte hacia el este una sucesión de plazas que termina en el Hospicio Cabañas y el Mercado San Juan de Dios. Conviene dedicarle un día entero. Si puede, adelántese a las noches de fin de semana: sábados y domingos, la franja de 6pm–11pm es la de mayor afluencia.'
@@ -31,7 +31,7 @@ Las dos torres de azulejo amarillo sirven de brújula. Coronan la Catedral de Gu
 
 Pasado el teatro empieza la Plaza Tapatía, un paseo peatonal de cerca de medio kilómetro con pavimento de piedra, fuentes y esculturas. Al final se encuentra el Hospicio Cabañas. Se construyó a principios del siglo XIX para albergar un orfanato, y hoy es Patrimonio de la Humanidad de la UNESCO.
 
-En el interior, los murales de José Clemente Orozco cubren la capilla, y en la cúpula central aparece *El hombre de fuego*. Para verlo hay que mirar justo hacia arriba. Orozco también pintó en el Palacio de Gobierno, en la Plaza de Armas, donde un gigantesco Miguel Hidalgo antorcha en alto domina la escalera principal. Calcule unos 45 minutos para Cabañas y 20 para el Palacio.
+En el interior, los murales de José Clemente Orozco cubren la capilla, y en la cúpula central aparece *El hombre de fuego*. Para verlo hay que mirar justo hacia arriba. Orozco también pintó en el Palacio de Gobierno, en la Plaza de Armas, donde un gigantesco Miguel Hidalgo antorcha en alto domina la escalera principal. Tómese el tiempo necesario para contemplar ambos conjuntos de murales sin prisas.
 
 Muy cerca, al sur de Cabañas, está el Mercado San Juan de Dios, también conocido como Mercado Libertad. Sus tres plantas reúnen puestos de frutas, verduras y comida, y más arriba, artículos de piel, electrónica y artesanías.
 

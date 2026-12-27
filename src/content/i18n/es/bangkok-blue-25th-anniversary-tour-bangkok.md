@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-blue-25th-anniversary-tour-bangkok
-srcHash: '884c5a59eb4f'
+srcHash: '46ca44878616'
 title: 'Gira del 25.º aniversario de Blue en Bangkok: fecha, entradas y recinto (Bangkok)'
 description: La fecha de Bangkok de la gira del 25.º aniversario de Blue es el martes 26 de enero de 2027. El recinto es UOB Live, la sala de conciertos del centro comercial Emsphere, en la avenida Sukhumvit y a pocos pasos de la estación Phrom Phong del BTS.
 quickAnswer: La fecha de Bangkok de la gira del 25.º aniversario de Blue es el martes 26 de enero de 2027. El recinto es UOB Live, la sala de conciertos del centro comercial Emsphere, en la avenida Sukhumvit y a pocos pasos de la estación Phrom Phong del BTS. Bangkok es la segunda parada en el Sudeste Asiático de la gira con la que el grupo pop británico celebra sus 25 años. Como ocurre con la mayoría de los conciertos en Tailandia, el promotor se encarga de vender las entradas, que son electrónicas.
@@ -60,7 +60,7 @@ Tras el bis, el BTS sigue siendo la forma más cómoda de volver. La mayoría de
 
 ## La noche del concierto en UOB Live
 
-Un recinto dentro de un centro comercial tiene su propio ritmo. Así suelen desarrollarse las noches de concierto en Emsphere.
+Un recinto dentro de un centro comercial tiene su propio ritmo. Así suele desarrollarse una noche de concierto en Emsphere.
 
 - **Entradas:** los promotores tailandeses suelen vender a través de plataformas de entradas electrónicas. Los asistentes acostumbran a llevar el código QR de la entrada en el móvil y a guardar una captura de pantalla, ya que la cobertura puede fallar en los vestíbulos abarrotados.
 - **Identificación:** en los espectáculos con entrada en Tailandia es frecuente que pidan un documento de identidad que coincida con el nombre de la reserva. Los visitantes extranjeros suelen llevar el pasaporte para ello.

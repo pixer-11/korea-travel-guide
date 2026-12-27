@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cinque-terre-punta-mesco
-srcHash: '33e1eacfad80'
+srcHash: 'f5ff143d1c32'
 title: 'Punta Mesco: guía de viaje de Cinque Terre (4.7★)'
 description: 'En el extremo occidental de Monterosso al Mare, en Cinque Terre, se alza Punta Mesco, un promontorio boscoso desde cuya cima se divisa la costa de los cinco pueblos. 4.7★ (319 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo occidental de Monterosso al Mare, en Cinque Terre, se alza Punta Mesco, un promontorio boscoso desde cuya cima se divisa la costa de los cinco pueblos. Para llegar hay que afrontar una subida empinada de alrededor de una hora por escalones de piedra. El camino parte de la playa de Fegina y sigue el sendero de Monterosso a Levanto. Si quiere disfrutar de las vistas más nítidas y subir con el fresco, vaya por la mañana y con buen tiempo. Lleve también su propia agua, porque en la cima no hay dónde comprar nada.
@@ -18,7 +18,7 @@ faq:
     a: 'No. En el promontorio no hay cafeterías, fuentes ni aseos: solo las ruinas de la ermita de Sant''Antonio y la antigua estación de señales. Lleve agua y comida, y bájese la basura.'
 ---
 
-Desde la playa de Fegina, en Monterosso, mire hacia el oeste. Verá una loma de un verde oscuro que se desploma directamente sobre el mar. A sus pies, tallada en la roca, se alza la estatua de hormigón del Gigante. Esa loma es Punta Mesco. A ella le debe la larga playa de Monterosso su curva característica, y en ella se encuentra el mejor mirador gratuito sobre toda la costa de Cinque Terre.
+Desde la playa de Fegina, en Monterosso, mire hacia el oeste. Verá una loma de un verde oscuro que se desploma directamente sobre el mar. A sus pies, sobre las rocas, se alza la estatua de hormigón del Gigante. Esa loma es Punta Mesco. A ella le debe la larga playa de Monterosso su curva característica, y en ella se encuentra el mejor mirador gratuito sobre toda la costa de Cinque Terre.
 
 La mayoría de los visitantes se limita a fotografiarla desde la arena y nunca llega a subir. Usted sí puede hacerlo.
 

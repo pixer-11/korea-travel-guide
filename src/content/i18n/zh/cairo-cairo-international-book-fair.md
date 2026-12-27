@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairo-cairo-international-book-fair
-srcHash: '98518eea7a9f'
+srcHash: '3bd6292849c6'
 title: 开罗国际书展：日期、门票与场馆（开罗）
 description: 第58届开罗国际书展的日程为2027年1月20日至2月2日，举办地点为新开罗第五区（Fifth Settlement）的埃及国际展览中心，本届主宾国为卡塔尔国。
 quickAnswer: 第58届开罗国际书展的日程为2027年1月20日至2月2日，举办地点为新开罗第五区（Fifth Settlement）的埃及国际展览中心（Egypt International Exhibition Center），本届主宾国为卡塔尔国。书展由埃及图书总局（Egyptian General Book Organization）主办，门票安排和每日活动日程均以该机构发布的信息为准。周五、周六有大批家庭涌入，相比之下，工作日上午通常要清静一些。
@@ -74,7 +74,7 @@ faq:
 
 - **带拉杆包或结实的布袋**：阿拉伯文精装书很重，展厅又很长
 - **拍下想找的书的封面或ISBN**：方便在展位上出示
-- **学几句当地话**：说一句“fi kitab…?”（有……这本书吗？）就很管用
+- **学几句当地话**：说一句“fi kitab…?”（有没有……这本书？）就很管用
 - **签售时多点耐心**：知名作者面前总会排起长队
 
 价格标在书上或展位的标牌上。各家出版社价格差别很大，所以人们常常先比较几个展位再下手。

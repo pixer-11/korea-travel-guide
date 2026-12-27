@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guanajuato-mercado-hidalgo
-srcHash: 'a0afb0e70377'
+srcHash: '7051891844ed'
 title: 'Mercado Hidalgo: guía de viaje de Guanajuato (4.5★)'
 description: Levantado en la década de 1910 con estructura de hierro fundido, el Mercado Hidalgo se alza sobre la Avenida Juárez, en el extremo poniente del centro histórico de Guanajuato. Con 4.5★ (8,165 reseñas), aquí encontrará qué opinan los visitantes, sus horarios y consejos prácticos.
 quickAnswer: En la Avenida Juárez, en el extremo poniente del centro histórico, se encuentra el Mercado Hidalgo, la gran nave de hierro fundido que Guanajuato levantó en la década de 1910. Abre todos los días de 8am a 8pm. Lo ideal es comer primero en las fondas de la planta baja y después subir a la galería superior, donde se venden sombreros de palma, canastas y artesanías.
@@ -41,7 +41,7 @@ Por ser una de las paradas más concurridas de la ciudad, no espere encontrar un
 
 - **Lleve pesos en billetes de baja denominación.** Muchas barras de comida y puestos de artesanías solo aceptan efectivo, y no abundan las terminales para pagar con tarjeta.
 - **Siéntese y pida en la barra.** En las fondas, basta con ocupar un banco y preguntar qué hay de comer ese día. Por lo general, el personal anuncia los platillos en voz alta, y la cuenta se paga al terminar.
-- **Pida una prueba.** En los puestos de quesos y dulces funciona muy bien preguntar: «¿Me da una probadita?».
+- **Pida una prueba.** En los puestos de quesos y dulces es habitual pedir con amabilidad una pequeña muestra.
 - **Regatee con moderación, y solo en la planta alta.** En la galería de artesanías es habitual pedir una pequeña rebaja al llevar varias piezas. Con la comida, en cambio, no se regatea.
 - **Pida permiso antes de fotografiar a un vendedor.** El edificio puede retratarse libremente, pero los locatarios están trabajando.
 

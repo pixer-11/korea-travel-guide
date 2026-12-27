@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guilin-elephant-trunk-hill
-srcHash: '339f1fa9361a'
+srcHash: 'c65ff91e1e6b'
 title: 'Colina de la Trompa de Elefante: Guía de Viaje a Guilin (4,3★)'
 description: 'La Colina de la Trompa de Elefante se encuentra en el centro de Guilin, en el punto donde confluyen el río Li y el río Taohua (Flor de Melocotón), a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. 4,3★ (401 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: En el centro de Guilin, justo donde el río Taohua (Flor de Melocotón) desemboca en el río Li, se levanta la Colina de la Trompa de Elefante, a poca distancia en taxi o bicicleta desde la mayoría de los hoteles céntricos. Se trata de la colina caliza con el arco natural que recuerda a un elefante hundiendo la trompa en el agua, y que mejor se fotografía a primera hora de la mañana o al final de la tarde, cuando la luz incide de lado sobre la roca. Calcule entre 45 minutos y una hora para la visita, menos si prescinde del ascenso hasta la cima.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para ver con claridad el arco con forma de elefante?
     a: Las primeras horas de la mañana o las dos últimas antes del atardecer, cuando la luz oblicua resalta mejor la forma del arco y su sombra. Al mediodía, el sol tiende a aplanar la imagen.
   - q: ¿Hay mucha afluencia de visitantes en la Colina de la Trompa de Elefante?
-    a: Al ser uno de los símbolos más conocidos de Guilin, a media mañana suelen pasar grupos turísticos, aunque la afluencia es menor que en lugares como la Cueva de la Flauta de Caña. Llegando a la apertura o a última hora de la tarde, suele encontrarse una orilla más tranquila.
+    a: Al ser uno de los símbolos más conocidos de Guilin, a media mañana suelen pasar grupos turísticos. Aun así, llegando a la apertura o a última hora de la tarde, suele encontrarse una orilla más tranquila.
   - q: ¿Qué otros lugares cercanos merece la pena combinar con esta visita?
     a: Tanto la Colina Fubo como la Colina Diecai están muy cerca, a orillas del río Li, y se integran con facilidad en una misma ruta de paseo ribereño.
 ---
@@ -47,7 +47,7 @@ La primavera y el otoño ofrecen en Guilin el aire más limpio y menos húmedo, 
 
 ## Cómo encontrar tranquilidad en un lugar emblemático y concurrido
 
-Se trata de uno de los símbolos por excelencia de Guilin, así que los grupos turísticos sí hacen parada aquí, normalmente a media mañana, después del desayuno y antes del almuerzo. Como de momento pasa algo más desapercibida frente a lugares tan visitados como la Cueva de la Flauta de Caña, llegar justo a la apertura o durante la última hora de luz del día todavía permite disfrutar de un tramo de orilla sin gente en la foto.
+Se trata de uno de los símbolos por excelencia de Guilin, así que los grupos turísticos sí hacen parada aquí, normalmente a media mañana, después del desayuno y antes del almuerzo. Aun así, llegar justo a la apertura o durante la última hora de luz del día todavía permite disfrutar de un tramo de orilla sin gente en la foto.
 
 Tanto los habitantes de la zona como los visitantes habituales prefieren la orilla opuesta, alejada de la plaza de entrada principal, como el lugar más tranquilo para simplemente sentarse a contemplar la colina en lugar de fotografiarla. Cerca de la entrada, varios puestos venden bebidas y aperitivos a precios bastante habituales para una zona turística; lo normal es pagar con tarjeta o móvil (WeChat Pay, Alipay), aunque conviene llevar algo de efectivo como respaldo.
 

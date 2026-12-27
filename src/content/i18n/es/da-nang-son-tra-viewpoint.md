@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-son-tra-viewpoint
-srcHash: '57a9c00a9afa'
+srcHash: '78e57f6d668e'
 title: 'Son Tra Viewpoint: guía de viaje de Da Nang (4.9★)'
 description: En el distrito de Son Tra, en Da Nang, Son Tra Viewpoint es una pequeña cafetería de precios moderados que figura con el código plus 4835+97. Con 4.9★ (211 reseñas), aquí encontrará las opiniones de los visitantes, información sobre el horario y consejos prácticos.
 quickAnswer: En el distrito de Son Tra, en Da Nang, se encuentra Son Tra Viewpoint, una pequeña cafetería de precios moderados que figura con el código plus 4835+97. Lo que atrae a la gente es la vista, y de momento pocos visitantes conocen el lugar. En vez de buscarlo por su nombre, pegue el código plus en Grab o en Google Maps. Como no hay horario publicado, confirme que está abierto antes de ponerse en camino.
@@ -48,7 +48,7 @@ Para el recorrido completo, calcule de 3 a 4 horas. En la cafetería basta con q
 
 ## Cómo funciona una parada en una cafetería de Son Tra
 
-Puede pedir antes de sentarse o esperar a que el personal se acerque a la mesa. En las cafeterías pequeñas de Da Nang se hace de las dos maneras, así que fíjese en lo que hacen en la mesa de al lado. Si hace falta, señale la carta. Con «Một cà phê sữa đá» le servirán un café con leche helado.
+Puede pedir antes de sentarse o esperar a que el personal se acerque a la mesa. En las cafeterías pequeñas de Da Nang se hace de las dos maneras, así que fíjese en lo que hacen en la mesa de al lado. Si hace falta, señale la carta. Para empezar, suele bastar con pedir un café con leche helado.
 
 Lleve dongs vietnamitas en billetes pequeños. Hoy en día muchas cafeterías también muestran en la caja un código QR bancario, aunque con frecuencia no admite tarjetas extranjeras. No se espera propina, pero redondear la cuenta está bien visto.
 

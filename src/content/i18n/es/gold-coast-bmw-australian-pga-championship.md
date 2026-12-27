@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-bmw-australian-pga-championship
-srcHash: 'b4a3f229851e'
+srcHash: '6ec442752a53'
 title: 'BMW Australian PGA Championship: fechas, entradas y sede (Gold Coast)'
 description: Torneo de la gira por Australasia del DP World Tour, el BMW Australian PGA Championship tenía como sede Gold Coast (Queensland). Las fechas anunciadas eran del 26 al 30 de noviembre de 2026.
 quickAnswer: 'Las fechas anunciadas del BMW Australian PGA Championship eran del 26 al 30 de noviembre de 2026, con Gold Coast (Queensland) como sede. El torneo formaba parte de las pruebas que el DP World Tour disputa en Australasia, y su organización corre a cargo de la PGA of Australia. Quien asiste como espectador suele enfrentarse a tres cosas: el calor de comienzos del verano, una jornada entera caminando sobre césped y el riguroso silencio que se exige al público en un torneo profesional.'
@@ -22,7 +22,7 @@ faq:
 
 La edición de 2026 estaba programada a lo largo de cinco días de finales de noviembre. El torneo pertenece al DP World Tour, cuya gira por Australasia trae a los campos australianos a jugadores del circuito europeo justo cuando comienza el verano austral.
 
-El campeonato se remonta a 1905, lo que lo sitúa entre los títulos profesionales más antiguos del país. En 2013 lo ganó Adam Scott en Gold Coast, en el RACV Royal Pines Resort de Benowa. Ese mismo campo acogió una larga serie de ediciones durante la década de 2010.
+El campeonato tiene una larga historia, lo que lo sitúa entre los títulos profesionales más antiguos del país. En 2013 lo ganó Adam Scott en Gold Coast, en el RACV Royal Pines Resort de Benowa. Ese mismo campo acogió una larga serie de ediciones durante la década de 2010.
 
 La organización corre a cargo de la PGA of Australia. Para 2026, la sede elegida era Gold Coast, de modo que el torneo seguía en su escenario habitual del sudeste de Queensland.
 

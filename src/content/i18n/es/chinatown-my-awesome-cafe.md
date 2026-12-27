@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chinatown-my-awesome-cafe
-srcHash: '1bfc310b32c1'
+srcHash: '983ce23ae6c3'
 title: 'My Awesome Cafe: guía de viaje por Chinatown'
 description: My Awesome Cafe es un cafetería de jornada completa muy bien valorada en el 202 de Telok Ayer St, en Chinatown, conocida por sus ensaladas y sándwiches artesanales y por una carta de vinos sólida, todo ello servido en una acogedora shophouse de decoración reciclada.
 quickAnswer: My Awesome Cafe es una cafetería de jornada completa muy bien valorada en el 202 de Telok Ayer St, en Chinatown, conocida por sus ensaladas y sándwiches artesanales y por una sólida carta de vinos, todo servido en una acogedora shophouse de decoración reciclada. Es muy popular (4.7 estrellas y casi 8,000 reseñas), así que conviene ir un día entre semana, entre el almuerzo y la cena, o hay que contar con una espera los fines de semana. Conviene reservar entre una hora y hora y media para la visita, y combinarla con un paseo por los templos históricos de Telok Ayer Street y los puestos de comida de Amoy Street.
@@ -22,11 +22,11 @@ faq:
 
 Telok Ayer Street es uno de los tramos mejor conservados de arquitectura shophouse en Chinatown, y My Awesome Cafe ocupa una de estas unidades restauradas. Ladrillo visto, muebles recuperados e iluminación cálida se combinan en un espacio que recuerda más al salón bien decorado de un amigo que a un restaurante formal. La carta apuesta por ensaladas y sándwiches artesanales, junto con una selección rotativa de vinos y licores, lo que explica por qué atrae tanto al público de portátil y café con leche entre semana como a un ambiente más animado de cena y copas los fines de semana.
 
-Con una valoración de 4.7 sobre casi 7,900 reseñas, se trata claramente de uno de los cafés más comentados del barrio, no de un secreto tranquilo entre vecinos. Conviene planear la visita teniendo en cuenta la afluencia, en lugar de esperar evitarla.
+Con una valoración de 4.7 en numerosas reseñas, se trata claramente de uno de los cafés más comentados del barrio, no de un secreto tranquilo entre vecinos. Conviene planear la visita teniendo en cuenta la afluencia, en lugar de esperar evitarla.
 
 ## Cómo llegar
 
-El café se encuentra en el 202 de Telok Ayer St, Singapur 068639, en pleno corazón del distrito de conservación de Telok Ayer, en Chinatown. La estación de MRT más cercana es Telok Ayer (línea Downtown Line), a unos 5 minutos a pie: hay que tomar la salida A y caminar hacia el norte por Telok Ayer Street, dejando el templo Thian Hock Keng a la izquierda. Como alternativa, la estación Tanjong Pagar (línea East-West Line) queda a unos 10 minutos a pie desde el lado opuesto, por Amoy Street.
+El café se encuentra en el 202 de Telok Ayer St, Singapur 068639, dentro del distrito de conservación de Telok Ayer, en Chinatown. La estación de MRT más cercana es Telok Ayer (línea Downtown Line), a unos 5 minutos a pie: hay que tomar la salida A y caminar hacia el norte por Telok Ayer Street, dejando el templo Thian Hock Keng a la izquierda. Como alternativa, la estación Tanjong Pagar (línea East-West Line) queda a unos 10 minutos a pie desde el lado opuesto, por Amoy Street.
 
 Ambos trayectos son llanos, con tramos a la sombra de las fachadas shophouse, y perfectamente caminables con el calor habitual del día. El estacionamiento en la calle a lo largo de Telok Ayer y Amoy es limitado y de pago por horas, por lo que el tren resulta la opción más fiable, sobre todo a la hora del almuerzo, cuando la zona se llena de oficinistas.
 

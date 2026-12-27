@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-shangxiajiu-commercial-pedestrian-street
-srcHash: '268d33c758c6'
+srcHash: '40bf3c11c42a'
 title: 'Calle peatonal comercial de Shangxiajiu: guía de viaje de Guangzhou'
 description: 'En el antiguo distrito de Liwan, en Guangzhou, la calle peatonal de Shangxiajiu reúne edificios porticados de tipo qilou, tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales, todo ello sin coches. 4.3★ (709 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno casco antiguo de Guangzhou, dentro del distrito de Liwan, la calle de Shangxiajiu es una vía comercial cerrada al tráfico. A lo largo de sus soportales qilou se suceden tiendas de ropa, centros comerciales, restaurantes cantoneses y casas de té tradicionales. Para llegar, tome la línea 1 del metro hasta la estación Changshou Lu y camine unos minutos hacia el sur. Conviene reservarle entre dos y tres horas y, a ser posible, combinar la visita con la isla de Shamian o con los callejones de Xiguan que rodean la calle Enning (Enning Road).
@@ -40,11 +40,11 @@ Para apreciar bien una fachada, salga al centro de la calle, porque desde el sop
 
 ## De ruta gastronómica por Dishifu Road
 
-La comida es el mejor motivo para llegar con hambre. En el tramo de Dishifu Road llevan mucho tiempo instaladas algunas de las casas más veteranas y conocidas de Guangzhou. Lianxianglou es famosa por su pasta de semillas de loto y sus pasteles de luna, mientras que Taotaoju es una clásica casa de té de dim sum. Ambas funcionan en Xiguan desde hace generaciones.
+La comida es el mejor motivo para llegar con hambre. En el tramo de Dishifu Road llevan mucho tiempo instaladas algunas de las casas más veteranas y conocidas de Guangzhou. Lianxianglou y Taotaoju son dos casas de larga trayectoria en la zona, cada una con sus propias especialidades. Ambas funcionan en Xiguan desde hace generaciones.
 
 La gran especialidad local son los postres. Busque los establecimientos que sirven los dos pudines de leche cantoneses:
 
-- **Shuang pi nai** (leche de doble piel): una natilla de leche al vapor, sedosa y servida fría. El local que casi todo el mundo recomienda es Nanxin, en Dishifu Road.
+- **Shuang pi nai** (leche de doble piel): una natilla de leche al vapor, sedosa y servida fría. Es un postre que merece la pena buscar a lo largo de Dishifu Road.
 - **Jiang zhuang nai** (cuajada de leche con jengibre): leche caliente que se cuaja con zumo de jengibre fresco y deja un toque picante y reconfortante.
 
 Entre comida y comida, pruebe los tentempiés callejeros de los mostradores del soportal:
@@ -63,7 +63,7 @@ Algunas costumbres le serán útiles:
 - **Elija primero el té.** El pu'er y el de jazmín son las opciones más seguras.
 - **Dé dos golpecitos con los dedos sobre la mesa** cuando alguien le rellene la taza: es una forma discreta de dar las gracias.
 - **Deje la tapa de la tetera entreabierta** o ladéela cuando quiera más agua caliente, y el personal se la rellenará.
-- **Pida unos pocos platos cada vez.** La primera ronda clásica la forman los har gow, los siu mai y los char siu bao.
+- **Pida unos pocos platos cada vez** y vaya añadiendo más sobre la marcha.
 
 ## Compras sin complicaciones
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-macao-museum
-srcHash: '18fdf08f2b67'
+srcHash: '0ca53462e140'
 title: 'Museo de Macao: guía de viaje por la península de Macao (4.3★)'
 description: En el interior de la Fortaleza del Monte (Fortaleza do Monte), justo sobre las Ruinas de San Pablo, se encuentra el Museo de Macao, en la península del mismo nombre. Con 4.3★ (717 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Museo de Macao ocupa el interior de la Fortaleza del Monte (Fortaleza do Monte), en la península de Macao, justo encima de las Ruinas de San Pablo. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Calcule entre 1.5 y 2 horas de visita y reserve un rato para asomarse después a las terrazas de cañones del fuerte y contemplar las vistas.
@@ -52,7 +52,7 @@ Desde la Plaza del Senado (Largo do Senado) se llega a San Pablo en unos diez mi
 
 ## Cómo esquivar a las multitudes de San Pablo
 
-La mayoría de los grupos organizados se detiene en las ruinas, hace sus fotos y vuelve a bajar. El museo, a pocos minutos de subida, recibe solo una pequeña parte de esa afluencia, lo que lo convierte en una de las visitas culturales más tranquilas del centro histórico. Estas son algunas claves para aprovechar esa ventaja:
+La mayoría de los grupos organizados se detiene en las ruinas, hace sus fotos y vuelve a bajar. El museo, a pocos minutos de subida, recibe solo una pequeña parte de esa afluencia, lo que lo convierte en una de las visitas culturales más tranquilas del centro histórico. Estas son algunas claves para aprovechar esa tranquilidad:
 
 - **Vaya por la mañana.** Las puertas abren a las 10am. Si llega a la hora de apertura, normalmente se adelantará a la avalancha del mediodía en las escalinatas de abajo.
 - **Evite los lunes.** El museo cierra todo el día. El resto de la semana, fines de semana incluidos, abre en el mismo horario, de 10am a 6pm.

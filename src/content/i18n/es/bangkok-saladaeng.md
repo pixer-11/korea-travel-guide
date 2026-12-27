@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-saladaeng
-srcHash: '037dd7e89886'
+srcHash: '029cddf592f1'
 title: Saladaeng en Bangkok
 description: Saladaeng es un club social y bar en la azotea, ubicado en el piso 42 de la torre de oficinas Dusit Central Park en Bangkok.
 quickAnswer: Saladaeng es un club social y bar en la azotea, ubicado en el piso 42 de la torre de oficinas Dusit Central Park en Bangkok. Se divide en cuatro zonas temáticas con vistas al perfil urbano y reúne más de 100 piezas de mobiliario Fritz Hansen. Se trata de un lugar recién inaugurado y con fuerte impronta de diseño, ideal para visitar en una noche entre semana, cuando el ambiente es más tranquilo y la luz del atardecer se aprecia mejor antes de que caiga la noche. Conviene reservar con antelación, vestir de manera smart-casual y confirmar los horarios y la política de reservas vigentes antes de subir.
@@ -40,7 +40,7 @@ Desde el piso 42, la vista abarca la extensión verde de Lumpini Park allá abaj
 
 ## Cuándo ir
 
-El atardecer y la hora posterior son el atractivo obvio de cualquier local en altura de Bangkok: el sol se pone durante todo el año entre aproximadamente las 6:00 y las 6:45 p.m., y el aire más fresco y despejado suele darse entre noviembre y febrero, durante la temporada seca. La temporada de lluvias (aproximadamente de junio a octubre) trae una cobertura de nubes dramática que puede dar fotos llamativas, pero también el riesgo real de una vista deslavada, así que conviene tener margen de flexibilidad si visitar al aire libre es importante para uno.
+El atardecer y la hora posterior son el atractivo obvio de cualquier local en altura de Bangkok, y el aire más fresco y despejado suele darse entre noviembre y febrero, durante la temporada seca. La temporada de lluvias (aproximadamente de junio a octubre) trae una cobertura de nubes dramática que puede dar fotos llamativas, pero también el riesgo real de una vista deslavada, así que conviene tener margen de flexibilidad si visitar al aire libre es importante para uno.
 
 Al ser un local recién inaugurado y vinculado a uno de los desarrollos más comentados de Bangkok, se espera una demanda inicial fuerte; las noches de semana son la opción más relajada frente a los viernes y sábados por la noche.
 

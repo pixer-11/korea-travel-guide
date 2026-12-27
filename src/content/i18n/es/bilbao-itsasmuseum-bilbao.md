@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bilbao-itsasmuseum-bilbao
-srcHash: 'eb4ae2bf2164'
+srcHash: '28d27e1b309b'
 title: 'Itsasmuseum: Guía de viaje de Bilbao'
 description: El Itsasmuseum de Bilbao se ubica junto a la Ría de Bilbao, en el antiguo astillero de Euskalduna, a poca distancia a pie del Guggenheim, y recorre la construcción naval y la transformación del puerto en la ciudad ribereña actual.
 quickAnswer: El Itsasmuseum de Bilbao se ubica junto a la Ría de Bilbao, en el antiguo astillero de Euskalduna, a poca distancia a pie del Guggenheim, y recorre la construcción naval y la transformación del puerto en la ciudad ribereña actual. Abre de martes a domingo, de 11:00 a 19:00 (cerrado los lunes), y conviene reservar entre 60 y 90 minutos para la visita. Los fines de semana el museo se mantiene concurrido durante todo el horario de 11:00 a 19:00, así que una visita entre semana, idealmente poco después de la apertura, es la mejor opción para disfrutarlo con más calma.
@@ -46,7 +46,7 @@ Si prefieres no caminar, la línea de tranvía de Bilbao (Euskotran) tiene una p
 
 ## Cuándo ir
 
-El museo abre la mayoría de los días de la semana, aunque conviene confirmar el horario exacto antes de ir, y organizar la visita en consecuencia si el itinerario va justo de tiempo. Los patrones de afluencia muestran que los fines de semana el museo se mantiene concurrido durante todo el horario de apertura, así que si visitas en sábado o domingo, no esperes que haya menos gente más adelante en el día.
+El museo abre la mayoría de los días de la semana, así que conviene organizar la visita en consecuencia si el itinerario va justo de tiempo. Los patrones de afluencia muestran que los fines de semana el museo se mantiene concurrido durante todo el horario de apertura, así que si visitas en sábado o domingo, no esperes que haya menos gente más adelante en el día.
 
 Las mañanas entre semana, poco después de la apertura a las 11:00, son la opción más cómoda si el horario lo permite.
 

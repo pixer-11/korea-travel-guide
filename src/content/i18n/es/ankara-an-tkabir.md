@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ankara-an-tkabir
-srcHash: 'aa0decca5923'
+srcHash: 'c378c45b41b6'
 title: 'Anıtkabir: Guía de viaje de Ankara'
 description: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas.
-quickAnswer: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas. Es un lugar extremadamente concurrido (más de 140.000 reseñas y una calificación cercana al máximo), así que lo ideal es ir un día de semana entre las 9:00 y las 17:00 —la franja más tranquila según la previsión— y evitar las multitudes de fin de semana entre las 11:00 y las 16:00.
+quickAnswer: Anıtkabir, el monumental mausoleo de Ankara dedicado a Mustafa Kemal Atatürk, se encuentra en la colina de Anıttepe, en Çankaya, y merece una visita de dos a tres horas. Es un lugar extremadamente concurrido y muy bien valorado, así que lo ideal es ir un día de semana entre las 9:00 y las 10:00 —la franja más tranquila— y evitar las multitudes de fin de semana entre las 11:00 y las 16:00.
 faq:
   - q: ¿Cómo llego a Anıtkabir sin coche?
     a: Toma la línea Ankaray (A1) hasta la estación Anadolu/Anıtkabir, que en los mapas antiguos figura como Tandoğan, y luego camina unos 15–20 minutos cuesta arriba por el parque. Los taxis desde barrios céntricos como Kızılay o Ulus tardan aproximadamente entre 10 y 15 minutos.
   - q: ¿Hay que pagar entrada?
     a: No, el acceso a Anıtkabir, incluido el museo del recinto, es gratuito, lo cual es una de las razones por las que atrae a multitudes tan grandes durante todo el año.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los datos de afluencia de visitantes muestran que la franja más tranquila es de 9:00 a 17:00, tanto en días de semana como en fines de semana; en la práctica, llegar justo a la hora de apertura es la mejor opción. Evita los fines de semana entre las 11:00 y las 16:00, cuando las multitudes son máximas.
+    a: El momento más tranquilo es justo a la hora de apertura, a las 9:00, tanto en días de semana como en fines de semana, así que llegar a esa hora es la mejor opción. Evita los fines de semana entre las 11:00 y las 16:00, cuando las multitudes son máximas.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Reserva entre dos y tres horas para recorrer el Camino de los Leones, visitar el Salón de Honor y ver con calma el Museo de la Guerra de Independencia, algo que es fácil de subestimar.
   - q: ¿Qué hay cerca si quiero combinar la visita con algo más?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-della-ding-a-night-tour-beijing
-srcHash: 'c2e85f3920e1'
+srcHash: '6fe5750d7b14'
 title: 'Della Ding ''A Night Tour'' en Pekín: fechas, entradas y recinto (Pekín)'
 description: La parada pekinesa de 'A Night Tour', de Della Ding, está programada para el sábado 19 de diciembre de 2026 a las 19:00 en el Estadio Cubierto de la Capital (首都体育馆), en el distrito de Haidian.
 quickAnswer: La parada pekinesa de 'A Night Tour', de Della Ding, está programada para el sábado 19 de diciembre de 2026 a las 19:00 en el Estadio Cubierto de la Capital (首都体育馆), en el distrito de Haidian. Desde la estación Biblioteca Nacional, en las líneas 4 y 9 del metro, se llega al pabellón en un breve paseo. En la China continental, las entradas para los grandes conciertos son nominativas, de modo que el público suele llevar el mismo documento de identidad o pasaporte con el que hizo la compra.
@@ -24,7 +24,7 @@ Este es un concierto pensado para quienes se saben las letras de memoria. Della 
 
 La cantante taiwanesa ha construido su fama a base de grandes baladas mandopop cargadas de desgarro. Temas como 我爱他, 猜不透 y 手掌心 son los que el público de la China continental suele corear a pleno pulmón. Todo el espectáculo gira en torno a su voz: notas sostenidas, crescendos pausados y un pabellón que enmudece antes de cada estribillo.
 
-Ni el repertorio ni los teloneros figuran en el programa público. Lo único fijo es la fecha, la hora de inicio de las 19:00 y el recinto.
+Ni el repertorio ni los teloneros figuran en el programa público. Lo único fijo es la fecha, la hora de inicio y el recinto.
 
 ## El Estadio Cubierto de la Capital, un pabellón con historia olímpica
 
@@ -50,7 +50,7 @@ El control de seguridad recuerda a una versión simplificada del de un aeropuert
 
 En los conciertos de mandopop en grandes pabellones son habituales ciertas costumbres:
 
-- El público suele llegar una hora o más antes de las 19:00 para pasar el control de seguridad y comprar productos oficiales
+- El público suele llegar una hora o más antes del comienzo del espectáculo para pasar el control de seguridad y comprar productos oficiales
 - Los móviles se alzan durante los grandes éxitos, mientras que en las canciones más íntimas reina el silencio y la quietud
 - Se da por hecho que el público cantará, y en los estribillos más conocidos se agradece que lo haga a todo volumen
 - En los puestos se paga casi siempre con el móvil (WeChat Pay o Alipay), y las tarjetas extranjeras asociadas a estas aplicaciones sirven para la mayoría de las compras
@@ -65,4 +65,4 @@ Para comer algo más rápido, la zona de Xizhimen, al sudeste, ofrece centros co
 
 ## Dónde se publica la información
 
-En la China continental, las entradas para conciertos se venden a través de las principales plataformas de venta y de los canales oficiales del promotor, que es donde aparecen las categorías de entradas y los planos de asientos. Los precios dependen de la categoría y de la zona, y es en la ficha de la plataforma donde se publican esas cifras. Los datos fijos de esta parada son la fecha, el 19 de diciembre de 2026; el inicio, a las 19:00, y el recinto, el Estadio Cubierto de la Capital.
+En la China continental, las entradas para conciertos se venden a través de las principales plataformas de venta y de los canales oficiales del promotor, que es donde aparecen las categorías de entradas y los planos de asientos. Los precios dependen de la categoría y de la zona, y es en la ficha de la plataforma donde se publican esas cifras. Los datos fijos de esta parada son la fecha, el 19 de diciembre de 2026; la hora de inicio, y el recinto, el Estadio Cubierto de la Capital.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-tarja-the-spirit-of-christmas
-srcHash: '292b015095e5'
+srcHash: '8e6894a60109'
 title: 'Tarja - The Spirit of Christmas: fecha, entradas y sede (Buenos Aires)'
 description: 'Tarja - The Spirit of Christmas, con Tarja Turunen, exvocalista de Nightwish, tenía fecha en el Teatro Coliseo de Buenos Aires: el martes 1 de diciembre de 2026.'
 quickAnswer: Tarja - The Spirit of Christmas fue el concierto navideño encabezado por la soprano finlandesa Tarja Turunen, exvocalista de Nightwish. La fecha anunciada era el martes 1 de diciembre de 2026, en el Teatro Coliseo de Buenos Aires. El teatro está en la calle Marcelo T. de Alvear, en pleno centro, a pocos minutos a pie del Teatro Colón y de la estación Tribunales–Teatro Colón de la línea D del Subte.
@@ -53,4 +53,4 @@ Aquí, un concierto con el público sentado se rige más por los usos del teatro
 - **Aplausos:** el público argentino acostumbra cantar junto al artista y corear su nombre entre canción y canción. En los conciertos internacionales en Argentina son habituales los cánticos futboleros de «olé, olé».
 - **Teléfonos:** en un teatro con gradas en pendiente, grabar el concierto entero tapa la vista a quienes están detrás. La mayoría se limita a uno o dos fragmentos.
 
-La cena suele llegar después de la función. Los porteños comen tarde, y las parrillas y pizzerías de la avenida Corrientes, a pocas cuadras al sur, atienden hasta mucho después de las 11pm. Muchos asistentes, en lugar de cenar antes, cierran la noche allí con una porción de fugazzeta.
+La cena suele llegar después de la función. Los porteños comen tarde, y las parrillas y pizzerías de la avenida Corrientes, a pocas cuadras al sur, atienden hasta mucho después de las 11pm. Muchos asistentes cierran la noche allí con una porción de fugazzeta.

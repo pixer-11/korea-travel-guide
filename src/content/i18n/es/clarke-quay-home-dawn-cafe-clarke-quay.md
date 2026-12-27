@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-home-dawn-cafe-clarke-quay
-srcHash: '484c066c13cb'
+srcHash: 'ec8449962c13'
 title: 'Home Dawn Cafe @ Clarke Quay: Guía de viaje'
 description: Home Dawn Cafe @ Clarke Quay es un café tranquilo junto al río, ubicado en el nivel superior del Block 3A River Valley Road, justo detrás de la zona principal de Clarke Quay.
 quickAnswer: Home Dawn Cafe @ Clarke Quay es un café tranquilo junto al río, ubicado en el nivel superior del Block 3A River Valley Road, justo detrás de la principal franja de entretenimiento de Clarke Quay. Ve un día laborable por la mañana o a media tarde para conseguir una mesa tranquila con vistas al río, y espera un menú relajado de brunch y café, en lugar del ambiente de zona de clubes por el que Clarke Quay es conocido. Está a un fácil paseo de 5 a 8 minutos desde la estación Clarke Quay MRT (NE5), ideal para combinar con un paseo junto al río Singapur.
@@ -22,7 +22,7 @@ faq:
 
 La reputación de Clarke Quay se construye sobre su vida nocturna: shophouses iluminadas de neón, bares junto al río y el techo cubierto "Cloud Forest" sobre la franja principal. Home Dawn Cafe @ Clarke Quay ofrece un registro completamente distinto: un café más calmado y apto para el día, ubicado en el Block 3A River Valley Road, una calle atrás del flujo turístico principal.
 
-Con una calificación de 4.5 en casi 900 reseñas, se ha ganado un público fiel sin convertirse en una parada habitual del típico recorrido de bares de Clarke Quay, lo que lo convierte en una opción realmente buena si quieres disfrutar del entorno junto al río del barrio sin la multitud de la zona de clubes.
+Se ha ganado un público fiel sin convertirse en una parada habitual del típico recorrido de bares de Clarke Quay, lo que lo convierte en una opción realmente buena si quieres disfrutar del entorno junto al río del barrio sin la multitud de la zona de clubes.
 
 ## Cómo llegar
 

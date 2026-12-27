@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-spartan-world-championship
-srcHash: 'af115fe1c44c'
+srcHash: 'da2375aafe4a'
 title: 'Campeonato Mundial Spartan: fechas, entradas y sede (Abu Dabi)'
 description: Las fechas anunciadas para el Campeonato Mundial Spartan eran del 19 al 22 de noviembre de 2026, en el desierto de Al Wathba, cerca de Abu Dabi (Emiratos Árabes Unidos).
 quickAnswer: Las fechas anunciadas para el Campeonato Mundial Spartan eran del 19 al 22 de noviembre de 2026, en el desierto de Al Wathba, cerca de Abu Dabi (Emiratos Árabes Unidos). La cita reunía a atletas internacionales de resistencia en un circuito de obstáculos trazado sobre terreno desértico, a unos 45 minutos en coche al sureste de la ciudad. Como organizador, Spartan fijaba las modalidades de carrera, las tandas de salida y las inscripciones.
@@ -22,7 +22,7 @@ faq:
 
 Sobre arena blanda, los obstáculos cambian por completo. En los caminos de tierra compacta de la montaña, un circuito Spartan pone a prueba el agarre y los pulmones. En el desierto de Al Wathba, en cambio, también se paga cada paso entre obstáculo y obstáculo: los pies se hunden y resbalan hacia atrás en cada subida.
 
-El Campeonato Mundial Spartan estaba previsto para cuatro días de noviembre de 2026, en las dunas situadas al sureste de Abu Dabi. Se trata de la cita más importante del calendario Spartan, y sus cajones de salida estaban pensados para corredores internacionales que se habían clasificado o preparado para esta prueba durante toda la temporada.
+El Campeonato Mundial Spartan estaba previsto para cuatro días de noviembre de 2026, en el desierto de Al Wathba, cerca de Abu Dabi. Se trata de la cita más importante del calendario Spartan, y sus cajones de salida estaban pensados para corredores internacionales que se habían clasificado o preparado para esta prueba durante toda la temporada.
 
 Todo circuito Spartan incluye una serie de obstáculos habituales que los corredores aprenden a reconocer:
 

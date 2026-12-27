@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bunol-la-tomatina
-srcHash: 'f79f48e0a42f'
+srcHash: 'a448d1cbdbae'
 title: 'La Tomatina de Buñol: lo que conviene saber'
 description: La Tomatina se celebra el último miércoles de agosto, y la edición de 2026 estaba fijada para el 26 de agosto en Buñol, un pequeño municipio situado a unos 40km al oeste de Valencia.
 quickAnswer: La Tomatina se celebra el último miércoles de agosto, y la edición de 2026 estaba fijada para el 26 de agosto en Buñol, un pequeño municipio situado a unos 40km al oeste de Valencia. Para participar hace falta entrada. El número de plazas es limitado y la venta se hace a través de la web oficial, donde casi todos los años se agotan con antelación. La batalla en sí dura aproximadamente una hora, pero los actos previos del pueblo ocupan una semana entera.
@@ -26,7 +26,7 @@ Quien busque un espectáculo cultural refinado no lo encontrará aquí. Su atrac
 
 ## Cuándo se celebra
 
-La edición de 2026 estaba fijada para el 26 de agosto de 2026, el último miércoles de agosto, como manda la tradición. Formaba parte de las Fiestas de Buñol, que duran una semana y se dedican a San Luis Bertrán y a la Virgen de los Desamparados. La batalla de tomates ocupa una única mañana. Suele arrancar hacia media mañana, cuando alguien logra trepar por un poste engrasado (el *palo jabón*) y descolgar el jamón atado en lo alto, que es la señal tradicional de que la batalla puede comenzar.
+La edición de 2026 estaba fijada para el 26 de agosto de 2026, el último miércoles de agosto, como manda la tradición. Formaba parte de las Fiestas de Buñol, que duran una semana y se dedican a San Luis Bertrán y a la Virgen de los Desamparados. La batalla de tomates ocupa una única mañana. Suele arrancar hacia media mañana, cuando alguien logra trepar por un poste engrasado (el *palo jabón*) y hacerse con el jamón colocado en lo alto, que es la señal tradicional de que la batalla puede comenzar.
 
 El programa, los horarios de inicio y la organización procedían de la web oficial de La Tomatina y de la oficina de turismo de Buñol.
 

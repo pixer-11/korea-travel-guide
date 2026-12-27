@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-namaste-haeundae
-srcHash: '0e5468e9225c'
+srcHash: '4400d174089e'
 title: 'Namaste Haeundae: dónde comer en Busan'
 description: Namaste Haeundae es un restaurante indio y nepalí escondido a pocos minutos a pie tierra adentro desde la playa de Haeundae (Haeundae Beach), conocido por sus platos tandoori, curries y naan recién horneado a precios moderados (calificación de 4.8 con más de 3,200 reseñas).
 quickAnswer: Namaste Haeundae es un restaurante indio y nepalí escondido a pocos minutos a pie tierra adentro desde la playa de Haeundae (Haeundae Beach), conocido por sus platos tandoori, curries y naan recién horneado a precios moderados (calificación de 4.8 con más de 3,200 reseñas). Ve a almorzar o a cenar temprano (antes de las 6:30pm) para evitar la espera, y combina la visita con un paseo por la playa de Haeundae o por la cercana carretera costera Dalmaji-gil.
@@ -22,7 +22,7 @@ faq:
 
 El distrito de Haeundae, en Busan, es conocido sobre todo por su amplia playa de arena, sus puestos de mariscos y sus vistas desde hoteles de gran altura, pero escondido en la cuadrícula de calles secundarias detrás de la arena se encuentra Namaste Haeundae, una cocina india y nepalí que se ha ganado un público fiel tanto entre extranjeros como entre comensales coreanos con ganas de algo distinto al kimchi y al pescado a la parrilla.
 
-Con una calificación de 4.8 en más de 3,200 reseñas, es uno de los restaurantes internacionales mejor valorados de forma constante en el barrio: una parada confiable si llevas días comiendo comida coreana y quieres un cambio, o si simplemente se te antoja un buen curry después de una mañana en la playa.
+Con una calificación de 4.8 otorgada por numerosos comensales, es uno de los restaurantes internacionales mejor valorados de forma constante en el barrio: una parada confiable si llevas días comiendo comida coreana y quieres un cambio, o si simplemente se te antoja un buen curry después de una mañana en la playa.
 
 ## Cómo llegar
 
@@ -32,7 +32,7 @@ Si vienes directamente desde la arena, el restaurante está a solo una o dos cua
 
 ## Qué comer
 
-Espera un menú centrado en clásicos tandoori del norte de India y curries de influencia nepalí: el butter chicken, el chicken tikka masala, el saag paneer y varias preparaciones de dal aparecen con frecuencia en las reseñas, junto con naan recién horneado (las versiones de ajo y queso suelen ser las favoritas del público) y carnes a la parrilla tandoori.
+Espera un menú centrado en clásicos tandoori del norte de India y curries de influencia nepalí: una variedad de curries y platos tandoori, así como varias preparaciones de dal, aparecen con frecuencia en las reseñas, junto con naan recién horneado y carnes a la parrilla tandoori.
 
 Los comensales vegetarianos y veganos suelen tenerlo más fácil aquí que en la mayoría de los restaurantes coreanos cercanos, ya que los platos a base de paneer y lentejas son parte central del menú y no un simple añadido. Las porciones suelen estar pensadas para compartir, por lo que una mesa de dos o tres personas que pida un par de curries, una cesta de naan y arroz es lo habitual.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-nancy-ajram-live-in-dubai
-srcHash: '773ffc5c3fc4'
+srcHash: 'a416ca76b42a'
 title: 南茜·阿吉拉姆迪拜演唱会：日期、门票与场馆（迪拜）
 description: 黎巴嫩流行天后南茜·阿吉拉姆的迪拜演唱会日程为2026年10月24日，地点在阿联酋迪拜City Walk的可口可乐竞技场，由她担纲主演。
 quickAnswer: 南茜·阿吉拉姆（Nancy Ajram）迪拜演唱会的日程为2026年10月24日，地点是可口可乐竞技场（Coca-Cola Arena）。按照公布的安排，这位黎巴嫩流行天后将用一整晚演绎她的阿拉伯流行金曲。竞技场位于City Walk街区内的扎阿比勒路（Za'abeel Road）。从迪拜市中心过去，打车或乘迪拜地铁都不远。

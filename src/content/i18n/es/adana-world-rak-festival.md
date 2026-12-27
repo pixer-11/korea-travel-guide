@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adana-world-rak-festival
-srcHash: 'e16af55c2e58'
+srcHash: '77bd24c8fab6'
 title: 'Festival Mundial del Rakı en Adana: fechas, entradas y lugar'
 description: El Festival Mundial del Rakı de Adana tenía como fecha el sábado 12 de diciembre de 2026. Era una fiesta callejera de toda la noche en torno al bazar de Kazancılar, en el casco antiguo.
 quickAnswer: La edición de 2026 del Festival Mundial del Rakı de Adana tenía como fecha el sábado 12 de diciembre de 2026. Era una fiesta callejera de kebab, música y baile que duraba toda la noche en torno al bazar de Kazancılar (Kazancılar Çarşısı), en el casco antiguo. Se celebra cada año la noche del segundo sábado de diciembre. Las calles eran de acceso libre, mientras que los restaurantes y las meyhanes de la zona gestionaban sus propias mesas.
@@ -38,7 +38,7 @@ El bazar se encuentra en Seyhan, el distrito central, en la orilla oeste del rí
 - **Taşköprü**: el puente de piedra de época romana que cruza el Seyhan
 - **Sabancı Merkez Camii**: la gran mezquita de seis minaretes junto al río, que se divisa desde buena parte del centro
 
-Los vuelos aterrizan ahora en el Aeropuerto Internacional de Çukurova, que en 2024 sustituyó al antiguo aeropuerto situado en pleno centro. Queda a un buen trecho en coche al oeste de la ciudad, y el trayecto se cubre en taxi o con traslados. Las noches del festival, las calles del casco antiguo se llenan de gente, así que el taxi o los paseos a pie resultan mucho más sencillos que buscar aparcamiento.
+Los vuelos aterrizan ahora en el Aeropuerto Internacional de Çukurova. Queda a un buen trecho en coche al oeste de la ciudad, y el trayecto se cubre en taxi o con traslados. Las noches del festival, las calles del casco antiguo se llenan de gente, así que el taxi o los paseos a pie resultan mucho más sencillos que buscar aparcamiento.
 
 ## Lo que llega a la mesa
 

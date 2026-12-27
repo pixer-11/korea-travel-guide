@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-pitbull-buenos-aires
-srcHash: '4eba8151a575'
+srcHash: '9b01c8f7798c'
 title: 'Pitbull en Buenos Aires: fecha, entradas y estadio (Buenos Aires)'
 description: Pitbull Buenos Aires es un concierto único en el Movistar Arena de Villa Crespo, en Buenos Aires, con fecha el sábado 13 de febrero de 2027.
 quickAnswer: Pitbull Buenos Aires es un concierto de una sola noche en el Movistar Arena de Villa Crespo, en Buenos Aires, con fecha el sábado 13 de febrero de 2027. El estadio está en Humboldt 450, a pocos minutos a pie de la estación Dorrego de la línea B del Subte. Las entradas se venden a través del vendedor autorizado del recinto, al que enlaza la propia web del Movistar Arena.
@@ -81,4 +81,4 @@ La salida es el verdadero cuello de botella. Cuando se encienden las luces, mile
 
 Los habituales suelen caminar cinco o seis cuadras hacia Corrientes o hacia Palermo antes de pedir un auto. Otros vuelven en colectivo, ya que muchas líneas funcionan toda la noche. El Subte, en cambio, no circula de madrugada, así que cuando el concierto termina tarde suele quedar descartado para el regreso.
 
-Dentro del recinto rigen normas propias sobre bolsos, comida y cámaras, detalladas en la web del estadio. Los asistentes suelen ir ligeros de equipaje, con el teléfono, el documento y una tarjeta de pago en un bolsillo delantero. Un campo abarrotado un sábado por la noche no es lugar para una mochila.
+Dentro del recinto rigen normas propias sobre bolsos, comida y cámaras, detalladas en la web del estadio. Los asistentes suelen ir ligeros de equipaje, con solo el teléfono, el documento y una tarjeta de pago en un bolsillo, ya que un campo abarrotado un sábado por la noche no es lugar para una mochila.

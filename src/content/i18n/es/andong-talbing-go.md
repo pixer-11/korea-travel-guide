@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: andong-talbing-go
-srcHash: '8eaefcebba08'
+srcHash: 'fbf86200f86e'
 title: 'Talbing-Go: dónde comer en Andong'
 description: Talbing-Go es un restaurante informal pegado al Museo de las Máscaras de Hahoe (Hahoe Mask Museum), en el borde de la Aldea Folclórica de Hahoe (Hahoe Folk Village) en Andong, y es el lugar más práctico para comer bien justo después de recorrer las máscaras y las casas de techo de paja.
 quickAnswer: Talbing-Go es un restaurante informal pegado al Museo de las Máscaras de Hahoe, en el borde de la Aldea Folclórica de Hahoe en Andong, y es el lugar más práctico para comer bien justo después de recorrer las máscaras y las casas de techo de paja. Conviene ir por la comida típica de Andong (guisos emparentados con el jjimdak y platos de fideos propios de la zona) a precios moderados, idealmente justo después de que cierre el museo o antes de que lleguen las multitudes a la aldea. Reserve entre 45 y 60 minutos, y combínelo con un paseo por la propia Aldea de Hahoe.
@@ -22,7 +22,7 @@ faq:
 
 La Aldea Folclórica de Hahoe atrae visitantes por sus casas de techo de paja y de tejas declaradas Patrimonio de la UNESCO, por el meandro que forma el río Nakdong y por el Museo de las Máscaras de Hahoe, que conserva las máscaras de madera del talchum (danza de máscaras) que dieron fama a la aldea. Talbing-Go se encuentra justo en el museo, lo que lo convierte en la parada natural para una comida que redondea una visita al museo o un paseo por la aldea sin necesidad de un desvío especial.
 
-Con una calificación de 4.6 sobre 119 reseñas y un nivel de precios moderado, se ha ganado una sólida reputación entre el flujo constante de excursionistas que pasan por este rincón de Pungcheon-myeon.
+Con un nivel de precios moderado, se ha ganado una sólida reputación entre el flujo constante de excursionistas que pasan por este rincón de Pungcheon-myeon.
 
 El propio nombre hace un guiño a la herencia del "tal" (máscara) de la zona, algo apropiado para un restaurante que se levanta a la sombra de la colección del museo de máscaras.
 

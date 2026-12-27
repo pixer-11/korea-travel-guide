@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cappelle-la-grande-cappelle-la-grande-international-open-chess
-srcHash: '3d0325aec564'
+srcHash: 'ef7bd280bbe2'
 title: 'Open Internacional de Ajedrez de Cappelle-la-Grande: fechas, entradas y sede (Cappelle-la-Grande)'
 description: Las fechas del 43.º Open Internacional de Ajedrez de Cappelle-la-Grande son del sábado 27 de febrero al viernes 5 de marzo de 2027. La sede es el Palais des Arts de Cappelle-la-Grande, una pequeña localidad situada justo al sur de Dunkerque.
 quickAnswer: Las fechas del 43.º Open Internacional de Ajedrez de Cappelle-la-Grande son del sábado 27 de febrero al viernes 5 de marzo de 2027. La sede es el Palais des Arts de Cappelle-la-Grande, una pequeña localidad justo al sur de Dunkerque. De las inscripciones, el acceso y el calendario de rondas se encarga el club organizador, L'Échiquier Cappellois. La mayoría de los visitantes llega en tren a la estación de Dunkerque y se aloja en esta ciudad.
@@ -26,7 +26,7 @@ El Open International de Cappelle-la-Grande se disputa desde mediados de los añ
 
 ## La 43.ª edición: fechas y formato
 
-Las fechas son del sábado 27 de febrero al viernes 5 de marzo de 2027. Se trata de la 43.ª edición, organizada como siempre por el club local, L'Échiquier Cappellois. El programa ocupa siete días, de sábado a viernes.
+El torneo se celebra durante una semana a finales del invierno, organizado como siempre por el club local, L'Échiquier Cappellois. El programa ocupa siete días, de sábado a viernes.
 
 El torneo sigue el sistema suizo. Nadie queda eliminado: en cada ronda se emparejan jugadores con puntuaciones similares, de modo que la lucha en las primeras mesas se estrecha a medida que avanza la semana. El organizador publica los horarios de las rondas, los emparejamientos y las condiciones de inscripción, y es ahí donde jugadores y espectadores encuentran el horario exacto de cada día.
 

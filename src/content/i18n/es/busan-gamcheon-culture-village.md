@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-gamcheon-culture-village
-srcHash: 'f001daa35394'
+srcHash: '4849100e1be0'
 title: 'Gamcheon Culture Village: Guía de viaje de Busan'
 description: Gamcheon Culture Village es un barrio en la ladera de una colina con casas de colores pastel, murales y pequeñas galerías en el distrito de Saha-gu de Busan, al que se llega mejor en taxi o autobús desde la estación de Toseong (Línea 1, Salida 6).
 quickAnswer: Gamcheon Culture Village es un barrio en la ladera de una colina con casas de colores pastel, murales y pequeñas galerías en el distrito de Saha-gu de Busan, al que se llega mejor en taxi o autobús desde la estación de Toseong (Línea 1, Salida 6). Calcula entre 2 y 3 horas para recorrer las escalinatas, recoger un mapa con sellos en el centro de información y fotografiar los tejados escalonados con la suave luz de la mañana o del final de la tarde. Es una atracción muy visitada y muy fotogénica, así que conviene ir temprano o entre semana para evitar las horas de mayor afluencia.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Gamcheon Culture Village se ha ganado su calificación de 4.4 estrellas y cerca de 33.000 reseñas por buenas razones: es uno de los rincones más fotogénicos de Busan, un laberinto de casas azules, rosas y amarillas apiladas en la ladera sobre el puerto, entrelazado con escalinatas pintadas, murales y galerías diminutas. El pueblo comenzó como un asentamiento de refugiados en la década de 1950 (muchos residentes eran seguidores de la religión Taegeukdo que huyeron durante la Guerra de Corea), y su identidad actual como "pueblo de arte" se remonta a un proyecto de arte público de 2009 que invitó a estudiantes y artistas a repintar las fachadas e instalar esculturas por todo el laberinto de callejones.
+Gamcheon Culture Village se ha ganado su calificación de 4.4 estrellas por buenas razones: es uno de los rincones más fotogénicos de Busan, un laberinto de casas azules, rosas y amarillas apiladas en la ladera sobre el puerto, entrelazado con escalinatas pintadas, murales y galerías diminutas. El pueblo comenzó como un asentamiento de refugiados en la década de 1950 (muchos residentes eran seguidores de la religión Taegeukdo que huyeron durante la Guerra de Corea), y su identidad actual como "pueblo de arte" se remonta a un proyecto de arte público de 2009 que invitó a estudiantes y artistas a repintar las fachadas e instalar esculturas por todo el laberinto de callejones.
 
 No es una pieza de museo: aquí sigue viviendo gente, lo que da a los murales y a las vistas desde los tejados una textura auténtica y habitada que no se encuentra en una atracción construida especialmente para turistas.
 

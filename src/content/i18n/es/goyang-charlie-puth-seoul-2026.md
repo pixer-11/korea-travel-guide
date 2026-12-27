@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-charlie-puth-seoul-2026
-srcHash: 'fde2528ca830'
+srcHash: '4e1254f473c5'
 title: 'Charlie Puth en Seúl 2026: fechas, entradas y recinto (Goyang)'
 description: El concierto de Charlie Puth en Seúl 2026 se anunció para el 11 de octubre de 2026 en el estadio de Goyang (Goyang Stadium), en la ciudad surcoreana de Goyang, justo al noroeste de Seúl.
 quickAnswer: Charlie Puth tenía previsto actuar en el estadio de Goyang (Goyang Stadium) el 11 de octubre de 2026. Era una de las pocas fechas en estadios de Corea del Sur fuera de Seúl propiamente dicha. Goyang queda justo al noroeste de la capital y desde el centro de Seúl se llega en metro en menos de una hora. Por eso la mayoría de los aficionados se aloja en Seúl y va y vuelve en el día cuando hay un concierto allí. El anuncio público no incluyó la hora de apertura de puertas, el horario de la actuación ni el precio de las entradas.
@@ -60,7 +60,7 @@ El público suele comer antes de ir al estadio en lugar de contar con la oferta 
 
 Todos los conciertos en estadio del área metropolitana de Seúl comparten el mismo problema pasada la medianoche: decenas de miles de personas intentan meterse a la vez en unas pocas líneas de tren y rutas de autobús. Goyang no es una excepción, y este es el momento más complicado de la noche.
 
-En cualquier gran evento en estadios de Gyeongsam o de la zona de Gyeonggi, la gente de la zona recurre a una táctica sencilla: no correr a por el primer tren. Primero dejan que se despeje la aglomeración inicial del andén más cercano al recinto. Aprovechan esos minutos para comprar agua o buscar un aseo. Luego suben a un tren igual de lleno, pero mucho menos caótico que el que sale justo al acabar los bises.
+En cualquier gran evento en estadios de la zona de Gyeonggi, la gente de la zona recurre a una táctica sencilla: no correr a por el primer tren. Primero dejan que se despeje la aglomeración inicial del andén más cercano al recinto. Aprovechan esos minutos para comprar agua o buscar un aseo. Luego suben a un tren igual de lleno, pero mucho menos caótico que el que sale justo al acabar los bises.
 
 Muchos grupos acuerdan un punto de encuentro alejado de la salida principal antes de que empiece el concierto. Con una multitud de este tamaño, la cobertura móvil cerca de las salidas del estadio puede fallar justo cuando más falta hace.
 

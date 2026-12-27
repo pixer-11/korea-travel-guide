@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ha-long-bay-quang-ninh-museum
-srcHash: 'ea100095c7b7'
+srcHash: 'c686d1d377ca'
 title: 'Museo de Quang Ninh: guía de viaje de la bahía de Ha Long (4,5★)'
 description: 'El Museo de Quang Ninh se encuentra en la calle Tran Quoc Nghiem, frente al malecón de Ha Long, y se combina fácilmente con un paseo en barco por la bahía de Ha Long. 4,5★ (12.331 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Quang Ninh se encuentra en la calle Tran Quoc Nghiem, frente al malecón de Ha Long, y se combina fácilmente con un paseo en barco por la bahía de Ha Long. Abre todos los días de 8:00 a 12:00 y de 13:00 a 17:00, y el momento más tranquilo son las mañanas entre semana, de 8:00 a 12:00; los fines de semana hay afluencia constante durante toda la jornada (de 9:00 a 17:00). Conviene reservar entre 1 y 1,5 horas para recorrer la colección, además del tiempo para admirar el propio edificio de cristal negro.
@@ -49,7 +49,7 @@ Los carteles incluyen traducciones al inglés en todo el recorrido, aunque algun
 
 Lo ideal es una mañana entre semana. Los datos de afluencia del museo muestran que el momento más tranquilo se da de 8:00 a 12:00 entre semana, justo al abrir las puertas, antes de que lleguen los grupos organizados.
 
-Los fines de semana la situación cambia por completo: hay un flujo constante de visitantes desde las 9:00 hasta el cierre a las 17:00, sin apenas descanso. Si el fin de semana es la única opción posible, llegar justo a la apertura de las 8:00 sigue siendo mejor que hacerlo a mediodía.
+Los fines de semana la situación cambia por completo: hay un flujo constante de visitantes desde las 9:00 hasta el cierre a las 17:00. Si el fin de semana es la única opción posible, llegar justo a la apertura de las 8:00 sigue siendo mejor que hacerlo a mediodía.
 
 Conviene tener en cuenta el cierre del mediodía: el museo cierra de 12:00 a 13:00 todos los días para el almuerzo, así que no conviene planear la llegada justo al mediodía esperando entrar de inmediato.
 

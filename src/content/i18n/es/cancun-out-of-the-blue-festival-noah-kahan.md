@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cancun-out-of-the-blue-festival-noah-kahan
-srcHash: '7fca775927e1'
+srcHash: '7dacb8ce879b'
 title: 'Out of the Blue Festival (Noah Kahan): fechas, entradas y recinto en Cancún'
 description: Out of the Blue Festival (Noah Kahan) es un festival de música con viaje incluido en Cancún. Las fechas son del 7 al 10 de enero de 2027 y el recinto es el Moon Palace Cancun.
 quickAnswer: Out of the Blue Festival (Noah Kahan) es un festival de música con viaje incluido en Cancún. Las fechas son del 7 al 10 de enero de 2027 y el recinto es el Moon Palace Cancun. Noah Kahan encabeza el cartel y entre los invitados figura Hayley Williams. En su web oficial, el organizador publica los enlaces de venta de entradas y la programación completa.
@@ -20,7 +20,7 @@ faq:
 
 ## Folk pop en un complejo de playa
 
-Imagine las canciones de Noah Kahan, tan ligadas a Vermont, sonando en enero junto al Caribe. Esa es la propuesta de Out of the Blue. Al tratarse de un festival con viaje incluido, la música, el alojamiento y la playa están dentro del mismo complejo. Tras el bis, nadie tiene que coger el coche para volver a casa: basta con caminar hasta la habitación.
+Imagine las canciones de Noah Kahan, tan ligadas a Vermont, sonando en enero junto al Caribe. Esa es la propuesta de Out of the Blue Festival. Al tratarse de un festival con viaje incluido, la música, el alojamiento y la playa están dentro del mismo complejo. Tras el bis, nadie tiene que coger el coche para volver a casa: basta con caminar hasta la habitación.
 
 Kahan se crió en Strafford, Vermont. Con su álbum *Stick Season*, de 2022, se convirtió en uno de los cantautores más destacados del folk pop. Sus letras hablan de pueblos pequeños, de inviernos largos y de la familia. Escucharlas con el rumor del mar de fondo es toda la gracia del festival y buena parte de su encanto.
 

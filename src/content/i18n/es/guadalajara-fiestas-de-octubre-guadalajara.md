@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-fiestas-de-octubre-guadalajara
-srcHash: '6af3a7da027c'
+srcHash: '27314fad04e8'
 title: 'Fiestas de Octubre de Guadalajara: fechas, entradas y sede (Guadalajara)'
 description: Las Fiestas de Octubre de Guadalajara de 2026 estaban previstas del 2 de octubre al 2 de noviembre, con ferias gastronómicas, exposiciones de arte, charreadas y un desfile de Catrinas como gran final.
 quickAnswer: Las fechas anunciadas para las Fiestas de Octubre de Guadalajara eran del 2 de octubre al 2 de noviembre de 2026. El programa abarcaba un mes entero de ferias gastronómicas, exposiciones de arte y charreadas en toda la zona metropolitana de Guadalajara, y el cierre coincidía con el Día de Muertos y el desfile de Catrinas. Por tradición, la feria se ha concentrado en los terrenos del Auditorio Benito Juárez, en Zapopan. Las condiciones de entrada y la venta de boletos corrían a cargo del organizador, el Patronato de las Fiestas de Octubre.
@@ -60,7 +60,7 @@ Aquí el efectivo sigue siendo imprescindible. En los puestos de comida y artesa
 
 Las familias acostumbran llegar a media tarde y quedarse hasta entrada la noche. Al ponerse el sol refresca, y los juegos mecánicos y los escenarios se iluminan. Octubre marca el final de la temporada de lluvias, de modo que una chamarra ligera sirve tanto para algún chubasco como para el fresco de la noche.
 
-En la charreada, el público se pone de pie y aplaude cada lazada limpia, y guarda silencio mientras el jinete se prepara. Cuando un mariachi toca en una mesa, quienes la ocupan pagan por canción, y el número de piezas se acuerda antes de empezar.
+En la charreada, el público se pone de pie y aplaude cada lazada limpia, y guarda silencio mientras el jinete se prepara. Cuando un mariachi toca en una mesa, quienes la ocupan pagan por canción, y el precio se acuerda antes de que empiece cada canción.
 
 Para ver el desfile de Catrinas, la gente aparta su lugar junto a la acera mucho antes de que pase. Muchos se pintan la cara ellos mismos, con base blanca, cuencas de los ojos en negro y flores en las mejillas. Para quien no lleva maquillaje, en la feria suele haber maquillistas que ofrecen ese mismo estilo.
 

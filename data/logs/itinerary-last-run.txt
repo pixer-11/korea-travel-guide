@@ -7,20 +7,20 @@ Tokyo, Japan — 24 qualifying post(s), variants: 3, 5
   = Tokyo 3d — unchanged, skipping
   = Tokyo 5d — unchanged, skipping
 
-Bangkok, Thailand — 24 qualifying post(s), variants: 3, 5
+Bangkok, Thailand — 28 qualifying post(s), variants: 3, 5
   = Bangkok 3d — unchanged, skipping
   = Bangkok 5d — unchanged, skipping
 
-Bali, Indonesia — 13 qualifying post(s), variants: 3
+Bali, Indonesia — 16 qualifying post(s), variants: 3
   = Bali 3d — unchanged, skipping
 
-Barcelona, Spain — 15 qualifying post(s), variants: 3
+Barcelona, Spain — 22 qualifying post(s), variants: 3
   = Barcelona 3d — unchanged, skipping
 
 Beijing, China — 11 qualifying post(s), variants: 3
   = Beijing 3d — unchanged, skipping
 
-Berlin, Germany — 12 qualifying post(s), variants: 3
+Berlin, Germany — 13 qualifying post(s), variants: 3
   = Berlin 3d — unchanged, skipping
 
 Brighton, United Kingdom — 13 qualifying post(s), variants: 3
@@ -38,7 +38,7 @@ Cairo, Egypt — 12 qualifying post(s), variants: 3
 Canberra, Australia — 12 qualifying post(s), variants: 3
   = Canberra 3d — unchanged, skipping
 
-Chicago, United States — 12 qualifying post(s), variants: 3
+Chicago, United States — 13 qualifying post(s), variants: 3
   = Chicago 3d — unchanged, skipping
 
 Christchurch, New Zealand — 12 qualifying post(s), variants: 3
@@ -47,7 +47,7 @@ Christchurch, New Zealand — 12 qualifying post(s), variants: 3
 Da Nang, Vietnam — 12 qualifying post(s), variants: 3
   = Da Nang 3d — unchanged, skipping
 
-Dubai, United Arab Emirates — 12 qualifying post(s), variants: 3
+Dubai, United Arab Emirates — 14 qualifying post(s), variants: 3
   = Dubai 3d — unchanged, skipping
 
 Florence, Italy — 12 qualifying post(s), variants: 3
@@ -56,13 +56,15 @@ Florence, Italy — 12 qualifying post(s), variants: 3
 Hiroshima, Japan — 12 qualifying post(s), variants: 3
   = Hiroshima 3d — unchanged, skipping
 
-Ho Chi Minh City, Vietnam — 22 qualifying post(s), variants: 3
+Ho Chi Minh City, Vietnam — 29 qualifying post(s), variants: 3, 5
   = Ho Chi Minh City 3d — unchanged, skipping
+VALIDATE-FAILED ho-chi-minh-city-5-days.md — the plan itself has 1 issue(s), nothing written and no text ordered:
+  • DAY-TOTAL-TOO-SHORT: ho-chi-minh-city-5-days.md — day 2 totals 178 min (floor 240)
 
 Hobart, Australia — 12 qualifying post(s), variants: 3
   = Hobart 3d — unchanged, skipping
 
-Hong Kong, Hong Kong — 99 qualifying post(s), variants: 3, 5
+Hong Kong, Hong Kong — 103 qualifying post(s), variants: 3, 5
   = Hong Kong 3d — unchanged, skipping
   = Hong Kong 5d — unchanged, skipping
 
@@ -99,6 +101,8 @@ Ulaanbaatar, Mongolia — 14 qualifying post(s), variants: 3
   = Ulaanbaatar 3d — unchanged, skipping
 SKIP new city "Okinawa" — weekly new-city cap (2/7d) reached
 SKIP new city "Toronto" — weekly new-city cap (2/7d) reached
+SKIP new city "Abu Dhabi" — weekly new-city cap (2/7d) reached
+SKIP new city "Almaty" — weekly new-city cap (2/7d) reached
 SKIP new city "Glasgow" — weekly new-city cap (2/7d) reached
 SKIP new city "Kolkata" — weekly new-city cap (2/7d) reached
 SKIP new city "Kyoto" — weekly new-city cap (2/7d) reached
