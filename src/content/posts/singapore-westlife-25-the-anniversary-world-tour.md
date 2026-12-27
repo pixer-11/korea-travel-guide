@@ -1,13 +1,13 @@
 ---
 title: 'Westlife 25: The Anniversary World Tour: Dates, Tickets & Venue (Singapore)'
-description: 'The Singapore dates of Westlife 25: The Anniversary World Tour are January 16 and 17, 2027, and both shows are at the Singapore Indoor Stadium in Kallang.'
+description: 'The Singapore dates for Westlife 25: The Anniversary World Tour are January 16, 17 and 18, 2027, and the venue for tickets and all three nights is Singapore Indoor Stadium in Kallang.'
 country: Singapore
 region: Singapore
 category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-16'
-eventEndDate: '2027-01-17'
-eventVerifiedOn: '2026-12-06'
+eventEndDate: '2027-01-18'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Singapore Indoor Stadium
 eventPerformer:
@@ -17,18 +17,18 @@ eventFactsAsked: true
 tags:
   - singapore
   - event
-quickAnswer: 'The Singapore dates of Westlife 25: The Anniversary World Tour are January 16 and 17, 2027, and both shows are at the Singapore Indoor Stadium in Kallang. The organiser publishes ticket links and seating plans on the tour''s official channels. Stadium MRT on the Circle Line is the station closest to the doors.'
+quickAnswer: 'The Singapore dates for Westlife 25: The Anniversary World Tour are January 16, 17 and 18, 2027, and the venue for tickets and all three nights is Singapore Indoor Stadium in Kallang. The third night was added after the first two. Stadium MRT station on the Circle Line serves the arena, and the organiser publishes ticket links and show times on its official site.'
 faq:
-  - q: 'What are the Singapore dates for Westlife 25: The Anniversary World Tour?'
-    a: The Singapore dates are January 16 and 17, 2027, with both shows at the Singapore Indoor Stadium in Kallang.
-  - q: Which MRT station is closest to the Singapore Indoor Stadium?
-    a: Stadium MRT on the Circle Line (CC6) is a short walk away. Kallang MRT on the East-West Line (EW10) is about 15 minutes on foot and is often less crowded after the show.
-  - q: Where can I find tickets and the seating plan?
-    a: The organiser publishes ticket links, seating plans and entry conditions on the tour's official channels. Prices are listed there too.
-  - q: Where can I eat near the venue?
-    a: Kallang Wave Mall is right next to the stadium and has plenty of casual options. For hawker food, Old Airport Road Food Centre is near Dakota, two Circle Line stops from Stadium.
-  - q: Which songs will Westlife sing?
-    a: The setlist isn't public. As an anniversary tour, it's widely expected to cover the band's career, including ballads like "Flying Without Wings" and "My Love".
+  - q: 'When and where is Westlife 25: The Anniversary World Tour in Singapore?'
+    a: The Singapore dates are January 16, 17 and 18, 2027, and the venue for all three nights is Singapore Indoor Stadium in Kallang, part of the Singapore Sports Hub.
+  - q: How do I get to Singapore Indoor Stadium by MRT?
+    a: Stadium MRT station on the Circle Line is the usual stop, with a signposted walk through the Sports Hub. Kallang station on the East-West Line is the other common option, with a longer walk along the river and quieter platforms after the show.
+  - q: Where are tickets and show times published?
+    a: The organiser publishes the dates, show times and ticket links on its official site. The seat map for each night is on the official ticketing page.
+  - q: What is the weather like in Singapore in January?
+    a: January is in the northeast monsoon season. Evenings are warm, around 30°C (86°F), and heavy showers are common, often in the afternoon. Many concertgoers carry a small umbrella.
+  - q: Where can I eat near the stadium before the concert?
+    a: Kallang Wave Mall, attached to the Sports Hub, has restaurants and a food court. Leisure Park Kallang is across the road. Old Airport Road Food Centre, a well-known hawker centre, is a short taxi ride away.
 aiGenerated: true
 draft: false
 heroImage:
@@ -41,55 +41,58 @@ heroImage:
     'y': 43
     top: 40
     bottom: 46
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
+eventOffers:
+  url: https://www.ticketmaster.sg
 ---
 
-## Two nights of key changes in Kallang
+## Three nights by the Kallang Basin
 
-Picture twelve thousand people on their feet. The four men on stage are doing the move the whole hall was waiting for: they rise from their stools on the big key change. Westlife built a career on that moment, and their 25th anniversary tour exists to celebrate it.
+Singapore gets three nights. The dates are January 16, 17 and 18, 2027, and the venue for all three is Singapore Indoor Stadium in Kallang. The Saturday and Sunday shows sit on a weekend. The Monday night is the third show, added to the original two.
 
-The Irish group's Singapore stop is two shows at the Singapore Indoor Stadium. For a band whose ballads filled Asian radio and karaoke rooms for years, it's a homecoming of sorts. Much of the crowd grew up singing "My Love" and "Flying Without Wings" in KTV booths.
+This stop belongs to the Westlife 25 tour, which marks a quarter century since the Irish group's first single. The organiser publishes the dates, show times and ticket links on its official site.
 
-## The Singapore dates
+## Twenty-five years of key changes
 
-The Singapore dates are January 16 and 17, 2027. The venue for both nights is the Singapore Indoor Stadium. The shows belong to a world tour marking a quarter-century since the band's breakthrough. That's why fans expect a career-spanning set rather than a new-album showcase.
+Westlife formed in Sligo and broke through in 1999 with "Swear It Again". A run of UK number ones followed. Shane Filan, Mark Feehily, Kian Egan and Nicky Byrne make up the current line-up. Brian McFadden left in 2004, and the four reunited in 2018 after a long break.
 
-The running order isn't public, so no song is guaranteed. The best-loved numbers are easy to list, though:
+An anniversary tour invites a catalogue that runs deep. These are the songs people mean when they say Westlife:
 
-- "Swear It Again" and "Flying Without Wings", from the early chart-topping run
-- "Uptown Girl" and "World of Our Own", the uptempo crowd-pleasers
-- "You Raise Me Up", the hymn-like closer many fans associate with the band
+- "Flying Without Wings"
+- "Swear It Again"
+- "My Love"
+- "You Raise Me Up"
+- "Uptown Girl"
+- "World of Our Own"
 
-The organiser publishes ticket links and seating plans on the tour's official channels. Prices sit there too, along with any age or entry conditions.
+The running order is the band's business, so nobody can promise any one song. A ballad act draws a sing-along crowd, though. When the key change lands in the final chorus, expect the room to carry the melody and phone lights to sweep the tiers.
 
-## Inside the Singapore Indoor Stadium
+## Seats, tickets and the seat map
 
-The stadium is easy to spot from the Kallang Basin. It's a broad, pagoda-like roof by the Japanese architect Kenzo Tange, and it has been the city's main indoor concert arena since 1989. Today it is part of The Kallang, formerly the Singapore Sports Hub, beside the domed National Stadium.
+Tickets come through the organiser's official ticketing partner. The seat map for each night and the category names sit on that ticketing page. Singapore Indoor Stadium wraps its tiered seating around a flat arena floor, so the stage normally fills one end of the hall. Seats in the side blocks of the lower tier give a sharper angle but stay close.
 
-Inside, a single bowl of tiered seating wraps around the arena floor. Even the upper rows feel connected to the stage. For concerts the floor usually holds standing or seated sections facing an end stage. The arena seats around 12,000, so it feels intimate next to the stadium shows Westlife play in Ireland and the UK.
+The upper tier is steep. That steepness is good news for sightlines, since the heads in front of you sit well below your eye line. Fans who buy across more than one night usually pick a different side each time.
 
-The hall is fully air-conditioned and can feel cool after the tropical heat outside. Plenty of regulars carry a light layer. January falls in Singapore's northeast monsoon season, and afternoon downpours are common, so a compact umbrella is useful on the walk in.
+## Getting to Singapore Indoor Stadium
 
-## Getting to Kallang
+The stadium is a low building with a sloping, pagoda-style roof, designed by the Japanese architect Kenzo Tange and opened in 1989. It stands on the Kallang Basin waterfront inside the Singapore Sports Hub, beside the much larger National Stadium.
 
-The address is 2 Stadium Walk, and the MRT is the simplest way in.
+Stadium MRT station on the Circle Line is the usual way in, and the walk is signposted through the Sports Hub. Kallang station on the East-West Line is the other common choice, with a longer walk along the river. Taxis and ride-hail cars use pick-up points around the Sports Hub, and the venue's website shows the drop-off spots.
 
-- **Stadium MRT (Circle Line, CC6)** is the closest station. Take Exit A, go straight on to OCBC Square and turn left for the arena.
-- **Kallang MRT (East-West Line, EW10)** is a longer walk of about 15 minutes. It suits anyone coming from the airport, Tanjong Pagar or Bugis on the green line.
-- **Taxis and Grab** drop off along Stadium Road. That stretch gets heavily congested as doors approach.
+January falls in the northeast monsoon. Expect warm evenings of around 30°C (86°F) and heavy showers that often arrive in the afternoon. Concertgoers often carry a small umbrella for the covered walkways and the gaps between them.
 
-Public transport takes contactless bank cards and EZ-Link cards at the gates. Most visitors simply tap the card they already use for shopping.
+## Getting out after the encore
 
-## Eating before the show
+The hardest part of the night is the exit. Thousands of people leave at once, and the platform at Stadium station fills fast. Station staff hold lines at the gates on big nights. Locals who know the routine do one of three things:
 
-Kallang Wave Mall sits right beside the stadium and is where most concertgoers eat. It has casual chain restaurants and quick-service counters. Some shops are shut during a renovation that runs until 2028. The waterfront promenade outside is a pleasant place to wait while the stadium lights come on.
+- Walk the riverside path to Kallang station instead.
+- Wait out the rush over a drink or a late supper.
+- Walk a few streets away before calling a car, rather than queuing at the main pick-up point.
 
-For a proper hawker meal, take the Circle Line two stops from Stadium to Dakota for Old Airport Road Food Centre. Fans with time to spare often go there first for char kway teow or satay. Leisure Park Kallang, a short walk away, adds a few more restaurants.
+Singapore is close to cashless. Contactless bank cards and phone wallets work at the MRT gates, so nobody needs a fare card. Food stalls and bars around the Sports Hub generally take cards too. Tipping is not expected anywhere here. The venue's site lists the bag rules and banned items, and professional cameras are usually on that list.
 
-## Getting home after the last ballad
+## Before and after, around the Sports Hub
 
-Twelve thousand people leave at once, and the crowd behaves accordingly. Stadium MRT fills fast after the encore, and staff often hold queues at street level to stop the platforms overflowing. Many fans walk the extra distance to Kallang or Mountbatten stations, where crowds thin out quicker.
+Kallang Wave Mall is the shopping centre attached to the Sports Hub. Concertgoers fill its restaurants and food court before the doors open. Leisure Park Kallang, across the road, has more casual chains and a cinema.
 
-Ride-hailing pickups near the stadium are slow in the first half-hour, as cars inch along Stadium Road. Regulars usually walk toward Nicoll Highway or Mountbatten Road and book from there. Others stay at Kallang Wave Mall for dessert until the rush clears.
-
-Inside, Singapore audiences tend to film the big choruses and then put their phones down. Sign-waving and full-voice singalongs are part of a Westlife night. Merchandise stands usually take cards and mobile payments. The queues there are shortest during the encore and longest at the interval-free start of the show.
+For a proper hawker dinner, Old Airport Road Food Centre is a short taxi ride away. It is one of the city's best-known hawker centres, with stalls selling char kway teow, satay and rojak under one long roof. Stalls there usually close by late evening, so it suits a pre-show meal better than a post-show one.

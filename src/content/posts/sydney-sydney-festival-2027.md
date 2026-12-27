@@ -39,7 +39,9 @@ faq:
     a: The Cutaway is a large performance space carved into the sandstone beneath Barangaroo Reserve, on the western side of the harbour between Darling Harbour and Walsh Bay. Wynyard is the nearest major train station.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
+eventOffers:
+  url: https://www.sydneyfestival.org.au
 ---
 
 ## Nineteen days of summer

@@ -45,8 +45,10 @@ faq:
     a: The Seaside Boulevard behind SM Mall of Asia faces west over Manila Bay and is a popular sunset spot, with food stalls and the MOA Eye ferris wheel. The mall and SMX Convention Center are a short walk away.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.smtickets.com
 ---
 
 ## Two Nights on the Bay

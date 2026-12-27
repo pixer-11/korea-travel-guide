@@ -1,0 +1,72 @@
+---
+lang: es
+slug: paris-paris-half-marathon
+srcHash: '052e1fb18e0d'
+title: 'Medio Maratón de París: fechas, inscripciones y recorrido (París)'
+description: El Medio Maratón de París (HOKA Semi de París) corresponde al domingo 7 de marzo de 2027. Las inscripciones y toda la información de la prueba se publican en asicsmarathondeparis.com.
+quickAnswer: 'El Medio Maratón de París (HOKA Semi de Paris) tiene como fecha el domingo 7 de marzo de 2027. Las inscripciones y los detalles de la prueba se publican en asicsmarathondeparis.com. La edición de 2027 estrena recorrido: la salida está en el puente Alejandro III (Pont Alexandre III), frente a los Inválidos (Les Invalides), y la meta, en los Campos Elíseos (Champs-Élysées). Entre ambos puntos, el trazado atraviesa 12 distritos de la ciudad.'
+faq:
+  - q: ¿Cuándo es el Medio Maratón de París 2027?
+    a: La fecha es el domingo 7 de marzo de 2027. El nombre oficial de la prueba es HOKA Semi de Paris.
+  - q: ¿Dónde están la salida y la meta?
+    a: La salida está en el puente Alejandro III, frente a los Inválidos, y la meta, en los Campos Elíseos. El recorrido de 2027 es nuevo y atraviesa 12 distritos de París.
+  - q: ¿Cómo se inscriben los corredores?
+    a: La inscripción, el reglamento y los precios se publican en asicsmarathondeparis.com. En las carreras francesas suele exigirse una licencia de club de atletismo o un certificado médico de aptitud para la carrera en competición. El reglamento detalla qué documentos sirven a los corredores extranjeros.
+  - q: ¿Necesitan entrada los espectadores?
+    a: No. Al discurrir por la vía pública, la carrera puede seguirse desde las vallas en cualquier punto del recorrido. Donde más público se concentra es en la salida, sobre el puente Alejandro III, y en la meta de los Campos Elíseos.
+  - q: ¿Qué tiempo hace en París a principios de marzo?
+    a: A comienzos de marzo suele hacer fresco, con temperaturas de entre 5 y 12 °C y frecuentes lloviznas. Quienes pasan el rato de pie junto a una valla suelen llevar varias capas de abrigo y un impermeable.
+---
+
+## Un puente dorado como línea de salida
+
+Pocas carreras pueden presumir de una salida tan suntuosa. El puente Alejandro III (Pont Alexandre III), de un solo arco, se construyó para la Exposición Universal de 1900. Sobre sus cuatro altos pilares se alzan caballos alados dorados, y sus farolas son obras de bronce de la Belle Époque. En el HOKA Semi de Paris de 2027, los cajones de salida ocupan todo el tablero del puente, y los corredores tienen ante sí la cúpula dorada de los Inválidos (Les Invalides).
+
+La fecha es el domingo 7 de marzo de 2027. Se corre la distancia oficial de medio maratón, 21,1 km. Como la meta está en los Campos Elíseos (Champs-Élysées), la mañana lleva a los participantes desde el Sena hasta la avenida más ancha de la ciudad.
+
+## El nuevo recorrido por 12 distritos
+
+Esta edición estrena trazado. Desde el puente Alejandro III hasta los Campos Elíseos, la carrera atraviesa 12 de los 20 distritos de París, lo que supone recorrer buena parte de la ciudad en una sola mañana.
+
+Salida y meta quedan muy próximas entre sí, ambas en el majestuoso sector occidental del centro de París. El organizador publica el mapa completo en asicsmarathondeparis.com. Allí se indica qué calles se cortan y por dónde discurre la carrera entre el puente y la avenida.
+
+Hay algunas características que el corredor encuentra en cualquier recorrido parisino:
+
+- **Adoquines** en las calles más antiguas y en algunos tramos de los propios Campos Elíseos
+- **Tramos junto al Sena**, llanos pero expuestos al viento
+- **Túneles y pasos inferiores** en los muelles, donde la señal GPS se pierde un momento y los parciales del reloj suelen desajustarse
+
+## Inscripciones, dorsales y web oficial
+
+La página oficial de la carrera es asicsmarathondeparis.com. En ella publica el organizador la inscripción, el reglamento y la logística del fin de semana de la prueba, incluidos la recogida de dorsales y el sistema de salida por oleadas. Los precios figuran en esa web, la única fuente realmente fiable.
+
+En las carreras de ruta francesas suele pedirse una licencia de club de atletismo o un certificado médico reciente que acredite la aptitud para correr en competición. Los participantes extranjeros normalmente lo suben durante la inscripción. El reglamento de la web oficial especifica el formato exacto que se exige.
+
+## La carrera vista desde la acera
+
+Los espectadores no necesitan entrada. Al discurrir la prueba por la vía pública, cualquiera puede situarse junto a las vallas. La salida en el puente Alejandro III ofrece la estampa clásica: miles de corredores cruzan el río, y a sus espaldas, en la orilla derecha, quedan el Grand Palais y el Petit Palais.
+
+La meta de los Campos Elíseos es el momento más emotivo. La avenida asciende suavemente hacia el Arco del Triunfo, y en la recta final el público se agolpa en varias filas. Las familias suelen elegir un punto a mitad de recorrido y otro cerca de la meta, y se desplazan de uno a otro en metro.
+
+A principios de marzo, París es una ciudad fresca: lo habitual son entre 5 y 12 °C, con bastantes probabilidades de llovizna. Tras una hora de pie junto a una valla, el frío se nota más de lo que indica el termómetro.
+
+## Ánimos, cruces y café: normas de cortesía el día de la carrera
+
+En París se anima con una sola palabra: **«Allez!»**, seguida del nombre del corredor. Precisamente por eso, muchos participantes llevan su nombre impreso en el dorsal o en la camiseta. Gritárselo a un desconocido que parece flaquear es de lo más normal y se agradece.
+
+Unas cuantas costumbres ayudan a que la mañana transcurra sin contratiempos:
+
+- **Cruzar solo cuando los voluntarios abren un hueco.** Quien se cuela entre los corredores provoca choques y se lleva una buena reprimenda en francés.
+- **Moverse en metro y no en taxi.** Con calles cortadas en 12 distritos, el coche resulta lentísimo. Las estaciones próximas al recorrido se llenan, pero el flujo de gente avanza.
+- **Pagar con tarjeta sin contacto.** Los cafés y panaderías de París la aceptan casi en todas partes, incluso para importes pequeños como un café.
+- **Saludar con un «bonjour» antes de nada.** Entrar en un café y pedir sin saludar al personal se considera descortés, aunque sea una mañana ajetreada de carrera.
+
+En las grandes carreras urbanas, muchos corredores esperan en el cajón con un jersey viejo o una bolsa de basura por encima y se deshacen de ella en la salida. Junto al puente, los espectadores verán montones de prendas abandonadas.
+
+## Alrededor de la salida y la meta
+
+La zona de salida está rodeada de algunos de los edificios más emblemáticos de París. Al fondo del largo césped de la explanada de los Inválidos (Esplanade des Invalides) se levanta el complejo de los Inválidos, cuya cúpula cobija la tumba de Napoleón. Al otro lado del puente se miran frente a frente el Grand Palais y el Petit Palais, que alberga la colección municipal de bellas artes.
+
+Desde la meta se divisa el Arco del Triunfo, que corona la parte alta de los Campos Elíseos y cuenta con un mirador en la azotea. En el otro extremo de la avenida, la plaza de la Concordia (Place de la Concorde) da paso al jardín de las Tullerías y, más allá, al Louvre.
+
+Los corredores suelen dedicar la tarde a una larga comida en el distrito 8 o en el 7. Los hoteles cercanos a los Inválidos y a los Campos Elíseos son la base más práctica, ya que salida y meta quedan a un corto paseo la una de la otra.

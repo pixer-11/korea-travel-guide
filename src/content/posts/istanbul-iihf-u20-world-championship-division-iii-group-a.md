@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-15'
 eventEndDate: '2027-01-21'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: true
 eventOrganizer:
   name: International Ice Hockey Federation (IIHF)

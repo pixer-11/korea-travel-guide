@@ -34,10 +34,11 @@ heroImage:
   focus:
     x: 50
     'y': 55
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Fédération Française de Billard (FFBillard)
   url: https://www.ffbillard.com
+eventVenue: Billard Club de Maromme
 ---
 
 ## Two days, two age groups

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-20'
 eventEndDate: '2027-01-23'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: true
 eventVenue: Hong Kong Coliseum
 eventFactsAsked: true
@@ -40,6 +40,8 @@ eventOrganizer:
   name: Warner Music Hong Kong Limited
   url: https://www.warnermusichk.com
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.urbtix.hk
 ---
 
 ## Not Aaron Kwok: this is Gareth.T's run

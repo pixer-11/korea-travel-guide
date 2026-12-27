@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paris-notre-dame-cathedral-of-paris
-srcHash: 'b0a62b453aac'
+srcHash: '318be5dd7962'
 title: 'Catedral de Notre-Dame de París: guía de viaje'
-description: Notre-Dame reabrió sus puertas al público en diciembre de 2024 tras el incendio de 2019 y su posterior restauración, y vuelve a ser uno de los lugares más visitados de París, así que conviene llegar justo a la apertura (7:50 h entre semana, 8:15 h los fines de semana) o, los jueves, aprovechar el horario ampliado hasta las 22:00 h.
-quickAnswer: Notre-Dame reabrió sus puertas al público en diciembre de 2024 tras el incendio de 2019 y su posterior restauración, y vuelve a ser uno de los lugares más visitados de París, así que conviene llegar justo a la apertura (7:50 h entre semana, 8:15 h los fines de semana) o, los jueves, aprovechar el horario ampliado hasta las 22:00 h. Las mañanas de fin de semana entre las 8:15 h y las 10:00 h son la franja más tranquila; evita el intervalo de 11:00 h a 18:00 h los sábados y domingos, cuando las colas se extienden por todo el atrio. La entrada a la nave es gratuita, y conviene reservar entre 45 minutos y una hora para el interior, además de tiempo para rodear el exterior.
+description: Notre-Dame reabrió sus puertas al público en diciembre de 2024 tras el incendio de 2019 y su posterior restauración, y vuelve a ser uno de los lugares más visitados de París, así que conviene llegar justo a la apertura o, los jueves, aprovechar el horario ampliado hasta las 22:00 h.
+quickAnswer: Notre-Dame reabrió sus puertas al público en diciembre de 2024 tras el incendio de 2019 y su posterior restauración, y vuelve a ser uno de los lugares más visitados de París, así que conviene llegar justo a la apertura o, los jueves, aprovechar el horario ampliado hasta las 22:00 h. Las mañanas de fin de semana justo después de la apertura son la franja más tranquila; evita el intervalo de 11:00 h a 18:00 h los sábados y domingos, cuando las colas se extienden por todo el atrio. La entrada a la nave es gratuita, y conviene reservar entre 45 minutos y una hora para el interior, además de tiempo para rodear el exterior.
 faq:
   - q: ¿Necesito reservar entradas con antelación?
     a: No. La entrada es gratuita y siempre puedes hacer cola sin reserva o reservar gratis una franja horaria por internet con antelación. Las torres se visitan por separado, con entradas con hora asignada que solo se venden por internet. El acceso al tesoro, en el interior de la catedral, es de pago.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Entre semana se mantiene relativamente tranquila durante todo el día, desde la apertura a las 7:50 h hasta el cierre (19:00 h, o 22:00 h los jueves). Los fines de semana la única franja realmente tranquila es de 8:15 h a 10:00 h, justo después de la apertura; a partir de las 11:00 h las colas van creciendo hasta cerca de las 18:00 h.
+    a: 'Entre semana se mantiene relativamente tranquila durante todo el día, desde la apertura a las 7:55 h hasta el cierre (19:00 h, o 22:00 h los jueves). Los fines de semana la única franja realmente tranquila es justo después de la apertura: a partir de las 11:00 h las colas van creciendo hasta cerca de las 18:00 h.'
   - q: ¿Cuánto tiempo debo dedicarle a la visita?
     a: Calcula entre 45 minutos y una hora para el interior, más un rato adicional para rodear la catedral a pie y ver los arbotantes desde los muelles de la orilla izquierda del Sena.
   - q: ¿Cuál es la estación de metro más cercana?
@@ -34,11 +34,13 @@ Varias líneas de autobús (21, 38, 47, 85) también paran cerca. Llegues como l
 
 Por dentro, la escala lo es todo: bóvedas de piedra que se elevan, el coro restaurado y los rosetones que brillan en azul y rojo cuando la luz les da bien, sobre todo por la tarde. La restauración tras el incendio fue célebremente meticulosa: vigas de roble cortadas y talladas con técnicas medievales, y la piedra limpiada hasta recuperar casi su color pálido original, de modo que hasta quienes conocieron la catedral antes de 2019 describen el interior actual como notablemente más luminoso.
 
-En el exterior, levanta la vista para contemplar las gárgolas y quimeras que bordean el tejado, tanto las originales como los monstruos imaginarios que se añadieron durante la restauración del siglo XIX dirigida por Viollet-le-Duc. El jardín situado detrás del ábside, el Square Jean XXIII, permanecerá cerrado mientras duren las obras de la catedral, así que contempla los arbotantes desde el otro lado del río, desde los muelles de la orilla izquierda del Sena o desde el Pont de l'Archevêché. Reserva entre 45 minutos y una hora para la nave y el coro, más si te detienes en el exterior o en la pequeña cripta arqueológica de la plaza frente a la fachada.
+En el exterior, levanta la vista para contemplar las gárgolas y quimeras que bordean el tejado, tanto las originales como los monstruos imaginarios que se añadieron durante la restauración del siglo XIX dirigida por Viollet-le-Duc. El jardín situado detrás del ábside, el Square Jean XXIII, permanecerá cerrado mientras duren las obras de la catedral, así que contempla los arbotantes desde el otro lado del río, desde los muelles de la orilla izquierda del Sena o desde el Pont de l'Archevêché.
+
+Reserva entre 45 minutos y una hora para la nave y el coro, más si te detienes en el exterior o en la pequeña cripta arqueológica de la plaza frente a la fachada.
 
 ## Cuándo ir
 
-Los horarios de apertura varían según el día, y algunas tardes permanece abierta hasta más tarde, una buena opción si quieres ver el interior iluminado por la noche y evitar la aglomeración diurna. Los horarios de fin de semana son algo distintos, así que conviene comprobarlos antes de ir. Los patrones de afluencia aquí son bastante predecibles: entre semana, desde la mañana hasta primera hora de la tarde, se mantiene manejable, pero los sábados y domingos la franja tranquila es breve, apenas las dos primeras horas tras la apertura, antes de que todo se llene sin remedio de 11:00 h a 18:00 h. Si visitarla en fin de semana es tu única opción, llega justo a la apertura.
+Los horarios de apertura varían según el día, y los jueves permanece abierta hasta las 22:00 h, una buena opción si quieres ver el interior iluminado por la noche y evitar la aglomeración diurna. Los patrones de afluencia aquí son bastante predecibles: entre semana, la franja más tranquila es de 8:00 h a 10:00 h y la de mayor afluencia, de 13:00 h a 16:00 h, mientras que los sábados y domingos la franja tranquila es breve, apenas las dos primeras horas tras la apertura, antes de que todo se llene sin remedio de 11:00 h a 18:00 h. Si visitarla en fin de semana es tu única opción, llega justo a la apertura.
 
 ## Cómo visitarla como un local
 

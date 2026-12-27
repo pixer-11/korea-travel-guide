@@ -1,0 +1,101 @@
+---
+title: 'Paris Half Marathon: Dates, Tickets & Venue (Paris)'
+description: The Paris Half Marathon (HOKA Semi de Paris) date is Sunday, March 7, 2027, and race entries and event details are published on asicsmarathondeparis.com.
+country: France
+region: Paris
+category: event
+pubDate: '2026-12-27'
+eventStartDate: '2027-03-07'
+eventEndDate: '2027-03-07'
+eventVerifiedOn: '2026-12-27'
+eventRecurring: true
+eventVenue: 'Start: Pont Alexandre III (facing Les Invalides); Finish: Champs-Élysées'
+eventOffers:
+  url: https://www.asicsmarathondeparis.com
+eventFactsAsked: true
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Semi-marathon_de_Paris_2015_-_1.JPG
+  credit: 'Photo: Benoît Prieur / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Semi-marathon_de_Paris_2015_-_1.JPG
+  focus:
+    x: 32
+    'y': 30
+    top: 26
+    bottom: 34
+gallery:
+  - url: https://upload.wikimedia.org/wikipedia/commons/1/1a/Yebrugal_Melese_-_Paris_Half_Marathon_2014_-_5205.jpg
+    credit: 'Photo: Pierre-Selim Huard / Wikimedia Commons (CC BY 3.0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Yebrugal_Melese_-_Paris_Half_Marathon_2014_-_5205.jpg
+tags:
+  - paris
+  - event
+quickAnswer: The Paris Half Marathon (HOKA Semi de Paris) date is Sunday, March 7, 2027, and race entries and event details are published on asicsmarathondeparis.com. The 2027 edition has a new route that starts on Pont Alexandre III, facing Les Invalides, and finishes on the Champs-Élysées, passing through 12 of the city's arrondissements.
+faq:
+  - q: When is the Paris Half Marathon 2027?
+    a: The date is Sunday, March 7, 2027. The event is officially called the HOKA Semi de Paris.
+  - q: Where are the start and finish?
+    a: The start is on Pont Alexandre III, facing Les Invalides, and the finish is on the Champs-Élysées. The 2027 route is new and passes through 12 arrondissements of Paris.
+  - q: How do runners enter the race?
+    a: Registration, entry rules and prices are published on asicsmarathondeparis.com. French races usually require a running-club licence or a medical certificate of fitness for competitive running, and the entry rules explain which documents foreign runners can use.
+  - q: Do spectators need tickets?
+    a: No. The course runs on public streets, so spectators can watch from the barriers anywhere along the route. The start on Pont Alexandre III and the finish on the Champs-Élysées draw the biggest crowds.
+  - q: What is the weather like in Paris in early March?
+    a: Early March is typically cool, around 5–12°C (41–54°F), often with light rain. Spectators who stand still at a barrier usually bring warm layers and a waterproof.
+aiGenerated: true
+draft: false
+---
+
+## A gilded bridge as the start line
+
+Few races start somewhere this ornate. Pont Alexandre III is the single-arch bridge built for the 1900 Exposition Universelle. Its four tall pillars carry gilded winged horses, and its lamps are wrought in Belle Époque bronze. For the 2027 HOKA Semi de Paris, the start corrals fill this span, with runners facing the golden dome of Les Invalides.
+
+The date is Sunday, March 7, 2027. The distance is the standard half marathon, 21.1km (13.1 miles). The finish sits on the Champs-Élysées, so the morning goes from the Seine to the city's widest avenue.
+
+## The new route through 12 arrondissements
+
+This edition has a new course. It begins on Pont Alexandre III and ends on the Champs-Élysées, passing through 12 of Paris's 20 arrondissements along the way. That is a large slice of the city for a single morning's run.
+
+The start and finish sit close to each other, both in the grand western stretch of central Paris. The organiser publishes the full route map on asicsmarathondeparis.com, and that is the reference for which streets close and where the course runs between the bridge and the avenue.
+
+For runners, a few things are true of any Paris course:
+
+- **Cobbles** appear on older streets and on parts of the Champs-Élysées itself
+- **Riverside stretches** along the Seine are flat but open to wind
+- **Tunnels and underpasses** on the quays briefly cut GPS signal, so watch splits often drift
+
+## Entries, bibs and the official site
+
+The race's official page is asicsmarathondeparis.com. The organiser publishes registration, entry conditions and race-weekend logistics there, including bib collection and the start-wave system. Prices are listed on that site and nowhere else worth trusting.
+
+French road races usually ask for either a running-club licence or a recent medical certificate stating fitness to run in competition. Foreign entrants typically upload this during registration. The exact form required is set out in the entry rules on the official site.
+
+## Watching from the pavement
+
+Spectators do not need a ticket. The course runs on public streets, so anyone can stand at the barriers. The start on Pont Alexandre III gives the classic picture: thousands of runners crossing the river with the Grand Palais and Petit Palais behind them on the Right Bank side.
+
+The Champs-Élysées finish is the emotional end. The avenue climbs gently toward the Arc de Triomphe, and the final stretch is lined with supporters several deep. Families usually pick one point mid-course and a second near the finish, then move between them on the Métro.
+
+Early March in Paris is cool, typically around 5–12°C (41–54°F), with a real chance of drizzle. Standing still for an hour at a barrier feels colder than the number suggests.
+
+## Cheering, crossing and coffee: race-day manners
+
+Parisians cheer with one word: **"Allez!"** followed by a name. Many runners print their first name on their bib or shirt for exactly this reason. Shouting it at a stranger who looks to be fading is completely normal and welcome.
+
+A few habits keep the morning smooth:
+
+- **Cross only where marshals open a gap.** Darting through the field causes collisions and gets you shouted at, in French.
+- **Use the Métro, not taxis.** Road closures across 12 arrondissements make car travel slow; stations near the course get crowded, but they move.
+- **Pay by contactless card.** Paris cafés and bakeries accept it almost everywhere, including small amounts for a coffee.
+- **Say "bonjour" first.** Walking into a café and ordering without greeting the staff reads as rude, even on a busy race morning.
+
+Runners at big-city races often wear an old jumper or bin bag in the corral and drop it at the start. Spectators near the bridge will see piles of them.
+
+## Around the start and finish
+
+The start area sits between some of Paris's best-known buildings. Les Invalides, with Napoleon's tomb beneath its dome, lies at the end of the long lawn of the Esplanade des Invalides. Across the bridge, the Grand Palais and the Petit Palais face each other; the Petit Palais holds the city's fine-arts collection.
+
+From the finish, the Arc de Triomphe crowns the top of the Champs-Élysées, with a viewing platform on its roof. At the other end of the avenue, Place de la Concorde opens onto the Tuileries Garden and, beyond it, the Louvre.
+
+Finishers typically spend the afternoon on a long lunch in the 8th or 7th arrondissement. Hotels near Invalides and the Champs-Élysées are the most convenient bases, since both race-day ends are a short walk apart.

@@ -19786,5 +19786,86 @@
       "getting": "大多数旅行者选择飞抵奇姆肯特国际机场（CIT），该机场与哈萨克斯坦国内主要城市及海外多地相通；也有人乘火车抵达位于市中心的奇姆肯特火车站，这里有开往阿拉木图、突厥斯坦及其他区域枢纽城市的班次。无论从机场还是火车站出发，乘坐出租车或市内公交，都能在不到一小时内抵达市中心。",
       "days": "两到三天的时间，足以悠闲地游览奇姆肯特的历史老城、集市与各色餐馆，还能抽空前往附近的突厥斯坦来一趟短途旅行。"
     }
+  },
+  "Catania": {
+    "en": {
+      "blurb": "Catania is a Sicilian port city built in dark volcanic stone from Mount Etna, whose slopes rise just inland and whose eruptions have shaped the city's history and skyline for centuries. Its historic centre of baroque churches and palaces, rebuilt after a catastrophic 17th century earthquake, is a UNESCO World Heritage Site facing the Ionian Sea.",
+      "getting": "Most travellers fly into Catania-Fontanarossa Airport (CTA), Sicily's busiest airport, located a few kilometres southwest of the city centre. From there, regular buses run into town, often via Catania Centrale, the city's main railway station, which also links Catania by train to other Sicilian cities and the Italian mainland.",
+      "days": "Two to three days is enough to take in the historic centre, its markets and the views of Mount Etna, with extra time useful for day trips into the surrounding countryside or coast."
+    },
+    "ko": {
+      "blurb": "카타니아는 에트나산의 검은 화산암으로 지어진 시칠리아의 항구 도시입니다. 에트나산은 내륙으로 조금만 들어가면 바로 솟아 있으며, 그 화산 폭발은 수세기에 걸쳐 이 도시의 역사와 스카이라인을 만들어 왔습니다. 17세기의 대지진 이후 재건된 바로크 양식의 교회와 궁전이 자리한 구시가지는 이오니아해를 마주한 유네스코 세계문화유산입니다.",
+      "getting": "대부분의 여행자는 시칠리아에서 가장 붐비는 공항인 카타니아 폰타나로사 공항(CTA)을 통해 입국합니다. 이 공항은 시내 중심부에서 남서쪽으로 몇 킬로미터 떨어진 곳에 위치해 있습니다. 공항에서는 정기 버스가 시내로 운행되며, 대개 카타니아의 주요 기차역인 카타니아 첸트랄레를 경유합니다. 이 기차역을 통해 카타니아에서 시칠리아의 다른 도시들과 이탈리아 본토로도 기차로 이동할 수 있습니다.",
+      "days": "구시가지와 시장, 그리고 에트나산의 전망을 둘러보는 데는 2~3일이면 충분합니다. 주변 시골 지역이나 해안으로 당일치기 여행을 다녀오고 싶다면 여유 시간을 더 두는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "カターニアは、シチリア島にある港湾都市で、内陸にそびえるエトナ山から噴き出した黒い火山岩を使って築かれています。エトナ山の噴火は、何世紀にもわたってこの街の歴史と街並みを形作ってきました。17世紀の大地震で壊滅的な被害を受けた後に再建されたバロック様式の教会や宮殿が並ぶ歴史地区は、イオニア海に面したユネスコ世界遺産に登録されています。",
+      "getting": "多くの旅行者は、シチリア島で最も利用者の多いカターニア・フォンタナロッサ空港(CTA)を利用します。空港は市中心部から南西に数キロの場所にあります。そこから市内へは定期的にバスが運行しており、多くの場合、カターニアの中心駅であるカターニア・チェントラーレ駅を経由します。この駅からは鉄道でシチリア島の他の都市やイタリア本土へもアクセスできます。",
+      "days": "歴史地区やマーケット、エトナ山の眺めを楽しむには、2〜3日あれば十分です。さらに時間に余裕があれば、周辺の田園地帯や沿岸部への日帰り旅行もおすすめです。"
+    },
+    "es": {
+      "blurb": "Catania es una ciudad portuaria siciliana construida en piedra volcánica oscura procedente del Etna, cuyas laderas se alzan tierra adentro y cuyas erupciones han marcado la historia y el perfil urbano de la ciudad durante siglos. Su centro histórico, de iglesias y palacios barrocos reconstruidos tras un catastrófico terremoto del siglo XVII, es Patrimonio de la Humanidad por la UNESCO y mira hacia el mar Jónico.",
+      "getting": "La mayoría de los viajeros llega al aeropuerto de Catania-Fontanarossa (CTA), el más transitado de Sicilia, situado a pocos kilómetros al suroeste del centro. Desde allí, autobuses regulares conectan con la ciudad, a menudo pasando por Catania Centrale, la principal estación de ferrocarril, que también enlaza Catania por tren con otras ciudades sicilianas y con la Italia continental.",
+      "days": "Con dos o tres días es suficiente para recorrer el centro histórico, sus mercados y disfrutar de las vistas del Etna, aunque conviene disponer de tiempo adicional para excursiones de un día por los alrededores o la costa."
+    },
+    "zh": {
+      "blurb": "卡塔尼亚是一座西西里港口城市，城内建筑多采用埃特纳火山喷发所形成的深色火山岩建成。埃特纳火山山坡就在城市内陆方向不远处拔地而起，其历次喷发也在数百年间塑造了这座城市的历史与天际线。卡塔尼亚历史中心以巴洛克风格的教堂与宫殿闻名，这些建筑是在17世纪一场毁灭性大地震后重建而成，如今已被列入联合国教科文组织世界遗产名录，面朝爱奥尼亚海。",
+      "getting": "大多数旅行者会选择飞抵卡塔尼亚丰塔纳罗萨机场（CTA），这是西西里岛最繁忙的机场，距离市中心仅几公里，位于其西南方向。从机场出发，有班车可直达市区，途中通常会经过卡塔尼亚中央车站（Catania Centrale），这是该市的主要火车站，由此还可乘火车前往西西里岛其他城市，乃至意大利本土。",
+      "days": "安排两到三天时间，便足以游览卡塔尼亚历史中心，逛一逛当地市场，并远眺埃特纳火山的壮丽景色；如果时间充裕，不妨再多留几天，前往周边乡村或海岸地区进行一日游。"
+    }
+  },
+  "Ivrea": {
+    "en": {
+      "blurb": "Ivrea is a small town on the Dora Baltea river in Piedmont, northwest Italy, where the Alpine foothills meet the plain below the Aosta valley. Its old core of a red-towered castle and cathedral sits alongside the modernist factories and workers' housing that Olivetti built here in the 20th century, a complete model industrial city recognised as a UNESCO World Heritage Site.",
+      "getting": "The nearest airport is Turin (TRN), about 40km (25 miles) away, from where travellers continue by rail or road; Ivrea itself sits on the Turin-Aosta railway line, with direct regional trains running from Turin's main stations in under an hour. Travellers from Milan typically change at Turin, Novara or Chivasso onto a connecting service towards Ivrea.",
+      "days": "About one day covers the old town, castle and cathedral along with a walk through the Olivetti architecture district, though a second day allows a more unhurried look at both."
+    },
+    "ko": {
+      "blurb": "이브레아는 이탈리아 북서부 피에몬테 지방, 도라 발테아 강변에 자리한 작은 도시로, 알프스 산기슭이 아오스타 계곡 아래 평야와 만나는 지점에 위치해 있습니다. 붉은 탑이 솟은 성과 대성당이 있는 구시가지 옆으로는 20세기에 올리베티가 세운 모더니즘 양식의 공장과 노동자 주택 단지가 자리하고 있는데, 이는 완결된 형태의 산업 모델 도시로서 유네스코 세계문화유산으로 등재되어 있습니다.",
+      "getting": "가장 가까운 공항은 약 40km(25마일) 떨어진 토리노 공항(TRN)으로, 이곳에서 기차나 자동차로 이동을 이어가게 됩니다. 이브레아는 토리노-아오스타 철도 노선상에 위치해 있어, 토리노 시내 주요 역에서 출발하는 직행 지역열차로 한 시간이 채 걸리지 않습니다. 밀라노에서 오는 여행객은 보통 토리노, 노바라 또는 키바소에서 환승하여 이브레아행 열차를 이용하게 됩니다.",
+      "days": "구시가지와 성, 대성당을 둘러보고 올리베티 건축 지구를 산책하는 데에는 하루 정도면 충분하지만, 좀 더 여유롭게 둘러보고 싶다면 이틀을 잡는 것이 좋습니다."
+    },
+    "ja": {
+      "blurb": "イヴレーアは、イタリア北西部ピエモンテ州を流れるドーラ・バルテア川沿いの小さな町で、アルプスの裾野がアオスタ渓谷の下に広がる平野と出会う場所に位置しています。赤い塔を持つ城と大聖堂が佇む旧市街のすぐそばには、20世紀にオリベッティ社が築いたモダニズム建築の工場群や労働者住宅が広がっており、これらは完結した「産業都市のモデル」としてユネスコ世界遺産に登録されています。",
+      "getting": "最寄りの空港はトリノ空港(TRN)で、イヴレーアまでは約40km(25マイル)離れており、そこから鉄道や道路で向かうことになります。イヴレーア自体はトリノ〜アオスタ間の鉄道路線上に位置しており、トリノの主要駅から直通の近郊列車で1時間足らずで到着します。ミラノから向かう場合は、通常トリノ、ノヴァーラ、またはキヴァッソで乗り換え、イヴレーア方面への接続列車を利用することになります。",
+      "days": "旧市街、城、大聖堂に加えてオリベッティの建築地区を歩いて巡るには、1日もあれば十分です。ただし、両方をゆったりと楽しみたい場合は、2日目を設けるとよいでしょう。"
+    },
+    "es": {
+      "blurb": "Ivrea es una pequeña localidad a orillas del río Dora Baltea, en el Piamonte, al noroeste de Italia, en el punto donde las estribaciones alpinas se encuentran con la llanura que se extiende bajo el valle de Aosta. Su casco antiguo, con un castillo de torres rojizas y una catedral, convive con las fábricas modernistas y las viviendas obreras que Olivetti construyó aquí en el siglo XX, una ciudad industrial modelo reconocida en su conjunto como Patrimonio de la Humanidad por la UNESCO.",
+      "getting": "El aeropuerto más cercano es el de Turín (TRN), a unos 40 km (25 millas), desde donde se continúa el viaje por tren o por carretera; la propia Ivrea se encuentra en la línea ferroviaria Turín-Aosta, con trenes regionales directos que salen de las estaciones principales de Turín en menos de una hora. Quienes viajan desde Milán suelen hacer trasbordo en Turín, Novara o Chivasso para tomar un servicio de conexión hacia Ivrea.",
+      "days": "Un día basta para recorrer el casco antiguo, el castillo y la catedral, además de pasear por el distrito de arquitectura olivettiana, aunque un segundo día permite disfrutar de ambos con más calma."
+    },
+    "zh": {
+      "blurb": "伊夫雷亚是意大利西北部皮埃蒙特大区一座坐落于多拉巴尔泰亚河（Dora Baltea）畔的小城，地处阿尔卑斯山麓与奥斯塔谷地以下平原的交界处。古城核心区的红塔城堡与主教座堂，与奥利维蒂（Olivetti）公司20世纪在此兴建的现代主义工厂及职工住宅区比邻而立，共同构成了一座完整的工业模范城，并因此被联合国教科文组织列为世界遗产。",
+      "getting": "距离伊夫雷亚最近的机场是都灵机场（TRN），约40公里（25英里）之外，旅客可由此转乘火车或公路前往。伊夫雷亚本身就位于都灵至奥斯塔的铁路线上，从都灵市内各主要车站乘坐区域列车，不到一小时即可抵达。从米兰出发的旅客，通常会在都灵、诺瓦拉（Novara）或基瓦索（Chivasso）换乘前往伊夫雷亚的列车。",
+      "days": "安排一天时间，便可游览老城区、城堡与主教座堂，并漫步于奥利维蒂建筑街区；若能安排两天，则可更从容地细细品味这两处风景。"
+    }
+  },
+  "Viareggio": {
+    "en": {
+      "blurb": "Viareggio is a seaside resort town on the Tuscan coast of Italy, known for its long sandy beach, Art Nouveau architecture along the seafront promenade and a long tradition of shipbuilding and seaside holidaymaking. Facing the Tyrrhenian Sea at the edge of the Apuan Alps, it has been one of Italy's most fashionable coastal towns since the 19th century.",
+      "getting": "The nearest airport is Pisa, about 25km (15 miles) away, from which travellers take a train to Pisa Centrale and change onto a regional service along the coast to Viareggio. The town also sits directly on the main Pisa to La Spezia and Genoa railway line, with its own station a short walk from the centre.",
+      "days": "Most of what the town has to offer, its beach, seafront and historic centre, can be covered comfortably in two to three days."
+    },
+    "ko": {
+      "blurb": "비아레조는 이탈리아 토스카나 해안에 자리한 해변 휴양도시로, 길게 뻗은 모래 해변과 해안 산책로를 따라 늘어선 아르누보 양식의 건축물, 그리고 조선업과 해변 휴양지로서의 오랜 전통으로 유명합니다. 아푸안 알프스 자락에서 티레니아해를 마주하고 있는 이곳은 19세기 이래로 이탈리아에서 가장 세련된 해안 도시 중 하나로 손꼽혀 왔습니다.",
+      "getting": "가장 가까운 공항은 약 25km(15마일) 떨어진 피사 공항입니다. 이곳에서 기차를 타고 피사 첸트랄레(Pisa Centrale)역으로 이동한 뒤, 해안을 따라 운행하는 지역 열차로 환승하면 비아레조까지 갈 수 있습니다. 또한 비아레조는 피사와 라스페치아, 제노바를 잇는 주요 철도 노선상에 위치해 있으며, 시내 중심부에서 도보로 잠깐 거리에 역이 있습니다.",
+      "days": "해변과 해안 산책로, 역사 지구 등 이 도시가 선사하는 주요 볼거리는 이틀에서 사흘 정도면 여유롭게 둘러보실 수 있습니다."
+    },
+    "ja": {
+      "blurb": "ヴィアレッジョは、イタリア・トスカーナ州の海岸沿いにあるリゾートタウンです。長く続く砂浜や、海沿いの遊歩道に並ぶアール・ヌーヴォー様式の建築群で知られているほか、造船業と海辺の保養地としての伝統が古くから根付いています。アプアン・アルプスの麓からティレニア海に面しており、19世紀以来、イタリアでも屈指のおしゃれな海岸リゾートとして親しまれています。",
+      "getting": "最寄りの空港はピサ空港で、ヴィアレッジョから約25km(15マイル)の距離にあります。空港からはまず列車でピサ・チェントラーレ駅まで行き、そこから海岸沿いを走る近郊列車に乗り換えてヴィアレッジョへ向かいます。また、同町はピサとラ・スペツィア、ジェノヴァを結ぶ本線上にも位置しており、駅から中心部までは徒歩ですぐの距離です。",
+      "days": "ビーチや海沿いの遊歩道、歴史地区など、この町の見どころは2〜3日あれば十分にゆったりと巡ることができます。"
+    },
+    "es": {
+      "blurb": "Viareggio es una ciudad balnearia situada en la costa de la Toscana, en Italia, conocida por su extensa playa de arena, su arquitectura modernista a lo largo del paseo marítimo y una larga tradición tanto de construcción naval como de turismo costero. Frente al mar Tirreno y al pie de los Alpes Apuanos, es, desde el siglo XIX, una de las localidades costeras más elegantes de Italia.",
+      "getting": "El aeropuerto más cercano es el de Pisa, a unos 25 km (15 millas) de distancia. Desde allí, los viajeros toman un tren hasta Pisa Centrale y hacen trasbordo a un servicio regional que recorre la costa hasta Viareggio. La ciudad también se encuentra directamente sobre la línea ferroviaria principal que une Pisa con La Spezia y Génova, y cuenta con su propia estación a poca distancia a pie del centro.",
+      "days": "La mayor parte de lo que ofrece la ciudad —su playa, el paseo marítimo y el casco histórico— puede recorrerse cómodamente en dos o tres días."
+    },
+    "zh": {
+      "blurb": "维亚雷焦是意大利托斯卡纳海岸的一座海滨度假小城，以绵长的沙滩、海滨大道两侧的新艺术风格建筑，以及悠久的造船与海滨度假传统而闻名。小城濒临第勒尼安海，坐落在阿普安阿尔卑斯山脉的边缘，自19世纪以来便是意大利最时尚的海滨城镇之一。",
+      "getting": "距离最近的机场是比萨机场，约25公里（15英里）外。旅客通常先乘火车抵达比萨中央车站（Pisa Centrale），再换乘沿海岸行驶的区域列车前往维亚雷焦。小城同时也坐落在比萨至拉斯佩齐亚及热那亚的主干铁路线上，自己的火车站距市中心仅几步之遥。",
+      "days": "这座小城的主要看点——沙滩、海滨大道与历史中心——大约两到三天便可轻松游览完毕。"
+    }
   }
 }

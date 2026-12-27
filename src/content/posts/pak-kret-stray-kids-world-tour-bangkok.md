@@ -41,10 +41,12 @@ faq:
     a: Yes. Don Mueang Airport is a short drive east of Muang Thong Thani, which makes it handy for fans arriving on regional flights.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Live Nation Tero
   url: https://www.livenationtero.co.th/
+eventOffers:
+  url: https://ticketmaster.co.th/activity/detail/27th_straykidsbkk?lang=en-TH
 ---
 
 ## Two nights in Muang Thong Thani

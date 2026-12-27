@@ -38,7 +38,7 @@ faq:
     a: No. The songs are in Russian and much of the crowd sings along, but the music and atmosphere work without the words. Tashkent staff generally speak Uzbek and Russian.
 aiGenerated: true
 draft: false
-eventCheckedOn: '2026-12-01'
+eventCheckedOn: '2026-12-27'
 updatedDate: '2026-12-24'
 ---
 

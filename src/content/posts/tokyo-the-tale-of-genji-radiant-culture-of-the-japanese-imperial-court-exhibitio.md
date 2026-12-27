@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-19'
 eventEndDate: '2027-03-14'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Tokyo National Museum, Heiseikan
 eventOrganizer:

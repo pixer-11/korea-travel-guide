@@ -39,8 +39,10 @@ faq:
     a: January is part of the cool, dry amihan season, so mornings are among the most comfortable of the year. Humidity off the bay still rises quickly after sunrise.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://raceroster.com/events/2027/140706/home-credit-takbo-number-parasalife-2027
 ---
 
 ## Race day on the bay

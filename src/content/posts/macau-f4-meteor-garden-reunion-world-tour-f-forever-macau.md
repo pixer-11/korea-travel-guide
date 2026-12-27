@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-15'
 eventEndDate: '2027-01-17'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Galaxy Arena
 eventOrganizer:

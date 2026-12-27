@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-09'
 eventEndDate: '2027-01-10'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Taipei Dome
 eventPerformer:
@@ -43,6 +43,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://ticketplus.com.tw/activity/c3dc337da337c035c92bb65268f10986
 ---
 
 ## Two nights at Taipei Dome

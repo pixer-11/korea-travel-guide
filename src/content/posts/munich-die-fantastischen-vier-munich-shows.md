@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-17'
 eventEndDate: '2027-01-18'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Olympiahalle München
 eventPerformer:
@@ -46,6 +46,8 @@ eventOrganizer:
   name: Semmel Concerts Entertainment GmbH
   url: https://www.semmel.de
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.eventim.de/event/die-fantastischen-vier-der-letzte-bus-final-tour-26-28-olympiahalle-muenchen-20942469/
 ---
 
 ## Two Nights, One Last Bus

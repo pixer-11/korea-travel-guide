@@ -41,11 +41,13 @@ faq:
     a: The station near the arena gets very busy straight after the encore, and Grab pickups near the venue are slow. Many fans wait 20–30 minutes and then head for the LRT, or walk clear of the drop-off area and then request a car.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Live Nation Malaysia
   url: https://www.livenation.my
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.livenation.my/event/westlife-25-the-anniversary-world-tour-kuala-lumpur-tickets-edp1686551
 ---
 
 ## Two nights in Bukit Jalil

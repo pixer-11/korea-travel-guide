@@ -41,7 +41,9 @@ heroImage:
     bottom: 35
 updatedDate: '2026-12-24'
 eventVenue: AsiaWorld-Arena (Hall 1), AsiaWorld-Expo
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
+eventOffers:
+  url: https://www.cityline.com
 ---
 
 ## Two nights at the edge of the runway

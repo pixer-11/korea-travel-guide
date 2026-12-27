@@ -35,10 +35,12 @@ faq:
     a: You can walk down into Ragusa Ibla to see the Duomo di San Giorgio and the Giardino Ibleo, and eat scaccia ragusana and Ragusano DOP cheese. Modica and Scicli, two more baroque towns, are a short drive away.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: ASD Atletica No al Doping
   url: https://maratonadiragusa.com/
+eventOffers:
+  url: https://maratonadiragusa.com/regolamento-maratona-e-straragusa-2025/
 ---
 
 ## A marathon through a rebuilt city

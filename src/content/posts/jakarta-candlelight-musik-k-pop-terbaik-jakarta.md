@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-15'
 eventEndDate: '2027-01-15'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: true
 eventVenue: Soehanna Hall
 eventOrganizer:
@@ -41,6 +41,8 @@ heroImage:
     'y': 29
     top: 15
     bottom: 42
+eventOffers:
+  url: https://feverup.com/en/jakarta-indonesia/venue/soehanna-hall
 ---
 
 ## A pop concert played by candlelight

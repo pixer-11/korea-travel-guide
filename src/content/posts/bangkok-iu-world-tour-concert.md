@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-16'
 eventEndDate: '2027-01-17'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Rajamangala National Stadium
 eventPerformer:
@@ -41,6 +41,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-28'
+eventOffers:
+  url: https://www.allticket.com/event/2027IUWORLDTOURCONCERTINBANGKOK
 ---
 ## Two nights in Hua Mak
 

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-01'
 eventEndDate: '2027-01-10'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: true
 eventVenue: Ken Rosewall Arena
 eventOrganizer:

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2026-12-29'
 eventEndDate: '2027-01-01'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: true
 eventVenue: Teatro La Fenice
 eventOrganizer:

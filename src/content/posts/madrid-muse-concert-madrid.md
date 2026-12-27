@@ -40,7 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
+eventOffers:
+  url: https://www.livenation.es/en/event/muse-the-wow-signal-europa-tour-madrid-tickets-edp1701919
 ---
 
 ## Two nights on Avenida de Felipe II

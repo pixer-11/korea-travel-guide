@@ -36,10 +36,12 @@ faq:
     a: MONA (Museum of Old and New Art) is in Berriedale, the neighbouring suburb towards Hobart. Salamanca Place, the waterfront and kunanyi / Mount Wellington are all an easy drive away.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Athletics Tasmania
   url: https://www.tasathletics.org.au/
+eventOffers:
+  url: https://raceroster.com/events/2027/130484/2027-cadbury-marathon
 ---
 
 ## A start line at a chocolate factory

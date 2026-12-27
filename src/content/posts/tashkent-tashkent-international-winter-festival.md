@@ -39,7 +39,7 @@ faq:
     a: The Arch of Good and Noble Aspirations and the Mourning Mother monument are both on the square. Amir Timur Square and the pedestrian Sayilgoh Street (Broadway) are a short walk east.
 aiGenerated: true
 draft: false
-eventCheckedOn: '2026-12-01'
+eventCheckedOn: '2026-12-27'
 ---
 
 ## Ice on the parade ground

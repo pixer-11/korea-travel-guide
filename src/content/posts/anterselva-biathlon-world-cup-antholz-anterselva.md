@@ -41,7 +41,9 @@ faq:
     a: The Antholzer See lake just above the arena has a shoreline path. There are cross-country trails between the Antholz villages, and Kronplatz ski area rises above Bruneck/Brunico, which is also the main town for dining and hotels.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
+eventOffers:
+  url: https://www.biathlon-antholz.it/en/world-cup-2027/ticket-information/50-0.html
 ---
 ## Four days at the end of a valley
 

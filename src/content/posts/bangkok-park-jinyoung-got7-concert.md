@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-09'
 eventEndDate: '2027-01-10'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: IMPACT Arena
 eventPerformer:
@@ -39,6 +39,8 @@ faq:
     a: Many out-of-town fans stay in Muang Thong Thani itself, including the Novotel attached to the IMPACT complex. That avoids the long post-show ride back into the city.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://www.allticket.com/event/PARK_JINYOUNG_CODE_NUMBER_IN_BANGKOK
 ---
 
 ## Two nights at IMPACT Arena

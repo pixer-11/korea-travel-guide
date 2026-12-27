@@ -39,7 +39,7 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-01'
 eventVenue: EPG Arena
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 eventOffers:
   url: https://www.koblenz-tennisopen.com/tickets
 ---

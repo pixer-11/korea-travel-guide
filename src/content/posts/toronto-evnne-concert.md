@@ -45,7 +45,9 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
 eventVenue: The Opera House
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
+eventOffers:
+  url: https://www.livenation.com/artist/K8vZ917jYZ0/evnne-events
 ---
 
 ## ONE TAKE comes to Queen East

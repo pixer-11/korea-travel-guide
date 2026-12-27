@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-09'
 eventEndDate: '2027-01-09'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: 华熙生物·润百颜ECM中心 (Bloomage Biotech BIOHYALUX ECM Center)
 eventPerformer:
@@ -41,6 +41,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.damai.cn/
 ---
 ## Saturday, January 9, at seven
 

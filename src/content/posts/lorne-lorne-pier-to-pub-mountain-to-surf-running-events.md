@@ -36,10 +36,12 @@ faq:
     a: It's Lorne's open-water swim from Lorne Pier along the bay to the beach near the Lorne Hotel and surf club. It's one of the largest ocean swims in the world and shares the same summer weekend as the run.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Lorne Surf Life Saving Club
   url: https://lornesurfclub.com.au
+eventOffers:
+  url: https://lornesurfclub.com.au/pier-to-pub-events/mountain-to-surf/mountain-to-surf-home/
 ---
 
 ## A town built around one January weekend

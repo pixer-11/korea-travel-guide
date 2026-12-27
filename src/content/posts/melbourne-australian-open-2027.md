@@ -43,7 +43,7 @@ faq:
     a: The tournament's Extreme Heat Policy can suspend play on the outer courts and close the retractable roofs on the three main show courts. Fans usually bring hats and sunscreen and refill water at the drinking taps around the grounds.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 updatedDate: '2026-12-28'
 ---
 

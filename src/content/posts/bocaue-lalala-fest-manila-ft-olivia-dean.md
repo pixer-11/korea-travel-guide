@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-14'
 eventEndDate: '2027-01-14'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: true
 eventVenue: Philippine Arena
 eventFactsAsked: true
@@ -37,6 +37,8 @@ faq:
     a: The organiser's official ticketing pages carry ticket links, the seat map, door times and entry rules, plus any supporting acts.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://ticketmelon.com/WilbrosLive/LALALA2027
 ---
 
 ## A soul singer in the world's biggest indoor room

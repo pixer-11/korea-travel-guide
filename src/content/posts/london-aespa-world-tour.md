@@ -40,11 +40,13 @@ heroImage:
     'y': 24
     top: 15
     bottom: 32
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.co.uk
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.axs.com/uk/events/1425626/aespa-tickets?skin=theo2
 ---
 
 ## One Saturday under the white canopy

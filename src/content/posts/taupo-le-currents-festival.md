@@ -35,11 +35,13 @@ heroImage:
   focus:
     x: 60
     'y': 45
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Trademark Live
   url: https://www.trademarklive.co.nz/
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.theticketmerchant.co.nz/concerts-tickets/le-currents-tickets
 ---
 
 ## Two days where the lake becomes a river

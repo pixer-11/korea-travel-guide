@@ -35,11 +35,12 @@ faq:
     a: The Nebelhornbahn cable car goes up to alpine viewpoints, and the main entrance to the frozen Breitachklamm gorge is in Tiefenbach. Cross-country ski trails start at the edge of town.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Bayerischer Eissport-Verband e.V.
   url: https://bev-eissport.de
 updatedDate: '2026-12-24'
+eventVenue: Eissportzentrum Oberstdorf
 ---
 
 ## Six days of skating at the end of the line

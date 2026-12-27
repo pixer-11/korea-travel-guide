@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-01'
 eventEndDate: '2027-01-02'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Chengdu Wuliangye Culture and Sports Center Comprehensive Gymnasium (成都五粮液文化体育中心综合体育馆)
 eventPerformer:

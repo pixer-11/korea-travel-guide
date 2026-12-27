@@ -40,8 +40,9 @@ faq:
     a: Marine Drive has long, open views along the seafront promenade. The finish area near Azad Maidan has the biggest crowds and the most noise.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 updatedDate: '2026-12-24'
+eventVenue: Chhatrapati Shivaji Terminus (CSMT)
 ---
 
 ## Race morning on the Queen's Necklace

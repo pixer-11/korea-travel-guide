@@ -35,8 +35,10 @@ faq:
     a: Moroleón and neighbouring Uriangato are well-known clothing and knitwear shopping towns. Yuriria's 16th-century Augustinian convent and lake are close by, and Lake Cuitzeo and colonial Morelia are worth separate trips.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://maratonmoroleon.metaxpro.com/
 ---
 
 ## Race morning in a sweater town

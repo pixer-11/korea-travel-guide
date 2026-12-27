@@ -43,11 +43,13 @@ faq:
     a: Allow time to walk to Palermo Soho's bars and restaurants around Plaza Serrano, and look for Villa Crespo's outlet shops on Calle Aguirre. Parque Centenario and the Argentine Museum of Natural Sciences are to the south.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: DF Entertainment
   url: https://dfentertainment.com/
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://www.movistararena.com.ar
 ---
 ## A trio from Toronto, a roof in Villa Crespo
 

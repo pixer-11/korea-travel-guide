@@ -39,11 +39,13 @@ faq:
     a: Prema is a Sanskrit word for love. The tour takes its name from Fujii Kaze's album of the same title.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: AEG Presents Asia
   url: https://asia.aegpresents.com/
 updatedDate: '2026-12-28'
+eventOffers:
+  url: https://hehn.fujiikaze.com/pwt/en/
 ---
 
 ## One night, one dome, one piano

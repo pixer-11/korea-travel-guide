@@ -39,8 +39,10 @@ faq:
     a: Yes. Watching from the roadside needs no ticket. The wide pavements of the Umm Suqeim residential streets are the usual places to stand.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 updatedDate: '2026-12-28'
+eventOffers:
+  url: https://dubaimarathon.org
 ---
 ## A Gold Label race on a winter Sunday
 

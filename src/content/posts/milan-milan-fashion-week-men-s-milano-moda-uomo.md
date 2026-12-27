@@ -38,8 +38,9 @@ faq:
     a: Pitti Uomo in Florence usually takes place just before the Milan menswear week, and Paris men's shows follow it. In Milan itself, the Duomo, Galleria Vittorio Emanuele II and the Brera district are all within walking distance of the Quadrilatero.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 updatedDate: '2026-12-24'
+eventVenue: Venues across Milan
 ---
 
 ## Five days of Fall/Winter 2027-28

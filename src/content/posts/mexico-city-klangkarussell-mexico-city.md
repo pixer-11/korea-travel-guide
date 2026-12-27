@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-21'
 eventEndDate: '2027-01-21'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Foro Indie Rocks!
 eventPerformer:
@@ -42,6 +42,8 @@ faq:
     a: Avenida Álvaro Obregón, a few minutes' walk away, is lined with taquerías, cafés and mezcal bars. Plaza Río de Janeiro and Plaza Luis Cabrera are quieter nearby options.
 aiGenerated: true
 draft: false
+eventOffers:
+  url: https://dice.fm/venue/foro-indie-rocks-sala-a-mxrqr
 ---
 
 ## One Thursday in Roma Norte

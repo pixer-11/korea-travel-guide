@@ -39,6 +39,7 @@ heroImage:
 eventOrganizer:
   name: Pyeongchang Trout Festival Committee
   url: https://festival700.or.kr
+eventCheckedOn: '2026-12-27'
 ---
 
 ## A month on the frozen Odaecheon

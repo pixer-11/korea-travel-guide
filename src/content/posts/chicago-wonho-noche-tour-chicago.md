@@ -41,10 +41,12 @@ faq:
     a: Fans from out of town usually fly into O'Hare or Midway and ride the CTA 'L' into the city. Many stay in the Loop or River North. After the show, plenty of people walk a few blocks away from the venue and call a rideshare from there, or take the trains; the Red and Blue Lines run all night.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Auris Presents
   url: https://aurispresents.com/listing/wonho-2027-world-tour-noche/
+eventOffers:
+  url: https://www.axs.com/sg/events/1695026/wonho-2027-world-tour-noche-tickets
 ---
 ## A holiday Monday in deep winter
 

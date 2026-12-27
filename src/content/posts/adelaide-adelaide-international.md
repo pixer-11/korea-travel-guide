@@ -39,7 +39,9 @@ faq:
     a: Both. It combines a WTA 500 women's event with an ATP 250 men's event, played at the same venue in the same week.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
+eventOffers:
+  url: https://www.tennis.com.au/adelaide-international
 ---
 
 ## Six days on the riverbank

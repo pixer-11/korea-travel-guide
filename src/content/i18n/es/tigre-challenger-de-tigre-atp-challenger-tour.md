@@ -1,74 +1,72 @@
 ---
 lang: es
 slug: tigre-challenger-de-tigre-atp-challenger-tour
-srcHash: '459c8fbcb591'
+srcHash: '01fd23fb2abe'
 title: 'Challenger de Tigre (ATP Challenger Tour): fechas, entradas y sede (Tigre)'
-description: Las fechas del Challenger de Tigre (ATP Challenger Tour) son del 11 al 17 de enero de 2027. Se juega sobre tierra batida en el Club Náutico Hacoaj (Hacoaj Nautical Club), en Tigre, Argentina.
-quickAnswer: Las fechas de la edición de 2027 del Challenger de Tigre (ATP Challenger Tour) son del 11 al 17 de enero. El torneo se juega sobre tierra batida en el Club Náutico Hacoaj (Hacoaj Nautical Club), en Tigre, Argentina. Pertenece a la categoría Challenger 50, el escalón de entrada al segundo nivel del circuito profesional masculino. Durante el torneo, el ramal Tigre de la línea Mitre estará interrumpido, así que tome el Tren de la Costa hasta la estación Delta para combinar el tenis con una tarde en el delta del Paraná.
+description: Las fechas del Challenger de Tigre (ATP Challenger Tour) son del 11 al 16 de enero de 2027, y su sede es el Club Náutico Hacoaj, en Tigre (Argentina).
+quickAnswer: Las fechas del Challenger de Tigre (ATP Challenger Tour) son del 11 al 16 de enero de 2027, y su sede es el Club Náutico Hacoaj, en Tigre (Argentina). Se trata de un torneo profesional de seis días en esta ciudad ribereña, situada a las puertas del delta del Paraná. Los cuadros, el orden de juego y los resultados en directo de los Challenger aparecen en atptour.com. La mayoría del público llega desde Buenos Aires en el tren de la línea Mitre hasta Tigre.
 faq:
-  - q: ¿Cuándo es el Challenger de Tigre 2027?
-    a: Las fechas son del lunes 11 al domingo 17 de enero de 2027, y la final de individuales corresponde al domingo. En atptour.com se publican los cuadros, los resultados y el orden de juego diario de los torneos Challenger.
-  - q: ¿Dónde se juega el torneo?
-    a: En el Club Náutico Hacoaj, en Tigre. El club está en Luis García 943, en esta localidad a orillas del delta del Paraná.
-  - q: ¿Cómo se llega a Tigre en transporte público?
-    a: Tome la línea Mitre desde Retiro hasta Bartolomé Mitre, cruce el puente peatonal hasta la estación Maipú, en Olivos, y siga en el Tren de la Costa hasta la estación Delta. En ambos trenes se paga con la tarjeta SUBE.
-  - q: ¿Qué nivel de tenis tiene el torneo?
-    a: Es un torneo Challenger 50 sobre tierra batida, la categoría de entrada del ATP Challenger Tour. Entre los participantes suele haber jóvenes promesas, jugadores que vuelven de una lesión y profesionales experimentados que buscan sumar puntos para el ranking.
-  - q: ¿Qué más se puede hacer en Tigre durante el torneo?
-    a: Entre los planes más habituales están el mercado del Puerto de Frutos, el Museo de Arte Tigre, instalado en el antiguo edificio del Tigre Club, y el Paseo Victorica, a orillas del río. Desde la Estación Fluvial salen además lanchas hacia las islas del delta.
+  - q: ¿Cuándo y dónde es el Challenger de Tigre en 2027?
+    a: Las fechas son del 11 al 16 de enero de 2027, y la sede es el Club Náutico Hacoaj, en Tigre, en el delta del Paraná, muy cerca de Buenos Aires.
+  - q: ¿Cómo se llega a Tigre desde Buenos Aires?
+    a: El tren de la línea Mitre va desde la estación de Retiro hasta Tigre, su última parada, junto al río y al centro de la ciudad. Desde allí, taxis y vehículos de aplicaciones llevan hasta el club. También se puede ir en coche por la Panamericana, aunque los fines de semana de verano el tráfico hacia el delta puede ser lento.
+  - q: ¿Dónde se consultan el cuadro y los horarios de los partidos?
+    a: La ATP publica en atptour.com los cuadros de los Challenger, el orden de juego de cada día y los resultados en directo. Por lo general, solo el primer partido de cada pista tiene una hora de inicio fija, y los demás se juegan a continuación.
+  - q: ¿Qué tiempo hace durante el torneo?
+    a: Enero es pleno verano en la provincia de Buenos Aires. Las máximas suelen rondar los 30 °C, con la humedad que llega del río. El público suele llevar sombrero, protector solar y agua, y muchos prefieren las sesiones nocturnas.
+  - q: ¿Qué más se puede hacer en Tigre el mismo día?
+    a: El mercado de Puerto de Frutos, el Museo de Arte Tigre, el paseo ribereño Victorica y las excursiones en barco por las islas del delta se combinan fácilmente con una tarde o una noche de tenis.
 ---
 
-## Tierra batida a las puertas del delta
+En Tigre termina Buenos Aires y empieza el delta del Paraná. Por la ciudad corren aguas de color pardo, y unas lanchas de madera llevan a las islas tanto las provisiones como a los escolares. En enero, esta localidad ribereña acoge además tenis profesional. Hasta aquí llegan en busca de puntos para el ranking jugadores situados justo por debajo de la élite del circuito ATP, y una sola semana puede impulsar una carrera.
 
-Tigre está justo donde termina Buenos Aires y empieza el delta del Paraná. Abundan en la localidad los clubes de remo, las lanchas de madera y las aguas marrones del río. Durante una semana de enero de 2027, uno de esos clubes acoge un torneo de tenis.
+## La semana de un vistazo
 
-Las fechas del Challenger de Tigre son del 11 al 17 de enero de 2027, y se juega sobre polvo de ladrillo. Es la superficie por excelencia de Argentina, aquella sobre la que la mayoría de los jugadores locales aprendieron a deslizarse. Cabe esperar largos peloteos desde el fondo, efectos liftados de bote alto y calcetines teñidos de naranja antes de que acabe el segundo set.
+Las fechas son del 11 al 16 de enero de 2027. Todo el programa se disputa en el Club Náutico Hacoaj de Tigre. Son seis días con el formato habitual de los Challenger:
 
-## Cómo es una semana de Challenger 50
+- **Fase previa** en las primeras jornadas, en la que los jugadores que superan las rondas se reparten las plazas del cuadro principal que siguen libres
+- **Cuadro principal de individuales y dobles** durante la mitad de la semana
+- **Rondas finales** en la última jornada del programa, el 16 de enero
 
-El ATP Challenger Tour ocupa el escalón inmediatamente inferior al circuito principal de la ATP. Challenger 50 es su categoría de entrada y la que menos puntos de ranking reparte. Por eso el cuadro reúne a jóvenes en ascenso, a jugadores que regresan de una lesión y a profesionales veteranos que buscan puntos para escalar posiciones.
+La ATP publica en atptour.com los cuadros de los Challenger, el orden de juego de cada día y los resultados en directo. Muchos partidos se emiten también en Challenger TV, el servicio de la ATP al que los aficionados suelen recurrir para seguir el estado de forma de un jugador.
 
-La semana sigue un ritmo habitual:
+## Por qué merece la pena pasar una tarde en un Challenger
 
-- **Primeros días:** la fase previa y la primera ronda, a menudo con partidos simultáneos en varias canchas
-- **Mitad de semana:** la segunda ronda y los cuartos de final, con menos partidos y más público en cada cancha
-- **Fin de semana:** las semifinales y, el domingo 17 de enero, la final de individuales
+En un Challenger se está muy cerca de la pista. Las gradas son pequeñas y a los jugadores se les oye. Llegan hasta el espectador las indicaciones de los entrenadores desde la grada, el chirrido de las zapatillas y el golpe de la pelota en el cordaje, unos sonidos que en un gran estadio quedan ahogados.
 
-En la web de la ATP, atptour.com, se publican los cuadros, los resultados y el orden de juego diario de los torneos Challenger. Allí también se retransmiten muchos partidos de esta categoría, lo que permite seguir a los jugadores antes o después del torneo.
+La mayoría de los jugadores ocupa un puesto entre el top 100 y el top 300. Hay jóvenes argentinos en pleno ascenso, veteranos que luchan por volver y habituales sudamericanos que cada verano disputan la gira de tierra batida de la región. La arcilla roja es la superficie de referencia del tenis argentino. Con ella llegan los peloteos largos y los deslizamientos, de modo que incluso un partido de primera ronda puede superar con holgura las dos horas.
 
-## El Club Náutico Hacoaj
+## Hacoaj y el río
 
-Los partidos se disputan en el Club Náutico Hacoaj (Hacoaj Nautical Club), una entidad social y deportiva de Tigre. Como indica su nombre, se trata de un club náutico. A lo largo de los canales del delta hay muchos clubes como este, donde el remo y la navegación conviven con otras disciplinas.
+Hacoaj es un club deportivo y de remo de larga trayectoria, situado junto a las vías fluviales de Tigre. Fuera de la semana del torneo funciona como club privado para socios, centrado tanto en los deportes náuticos como en el tenis. Durante el torneo, el público cruza sus puertas en calidad de invitado del evento.
 
-El público de un Challenger es reducido si se compara con el de los grandes torneos del circuito, y precisamente ahí reside su encanto. Los partidos se ven desde muy cerca, tanto que se oyen sin altavoces los pasos de los jugadores sobre el polvo de ladrillo y los cantos del juez de silla. En las primeras rondas, los aficionados suelen ir de una cancha a otra para ver varios partidos.
+La cercanía del río marca la jornada. Enero es pleno verano: las máximas rondan normalmente los 30 °C y desde el delta llega una humedad intensa. Los asiduos llevan sombrero y protector solar, rellenan sus botellas de agua entre partido y partido y buscan la sombra que ofrezcan las gradas. Las sesiones nocturnas suelen resultar más llevaderas que las horas centrales de la tarde.
 
-Enero es pleno verano en Argentina. A mediodía, el sol cae con fuerza sobre las canchas descubiertas, así que los habituales llevan gorra, protector solar y agua, y entre partido y partido buscan cualquier rincón con sombra.
+## Cómo llegar a Tigre
 
-## Cómo llegar a Tigre desde Buenos Aires
+La mayoría de los visitantes viaja en tren. La línea Mitre une la estación de Retiro, en el centro de Buenos Aires, con Tigre, su terminal, y es la forma más sencilla de llegar. El trayecto acaba justo al lado del río y del centro de la ciudad. Entre la estación y el club hay taxis y vehículos de aplicaciones.
 
-Del 4 de enero al 9 de febrero de 2027, el ramal Tigre de la línea Mitre estará interrumpido por obras, así que tome el tren de Retiro a Bartolomé Mitre. Desde Bartolomé Mitre, cruce el puente peatonal hasta la estación Maipú del Tren de la Costa.
+También es posible ir en coche desde la capital por la Panamericana. Los fines de semana de verano, cuando los porteños se escapan a las islas, el tráfico hacia el delta se vuelve denso. Para el trayecto desde la estación, a pie o en vehículo, basta con introducir la dirección del club en cualquier aplicación de mapas.
 
-El Tren de la Costa bordea el río desde la estación Maipú, en Olivos, hasta la estación Delta, junto al parque de atracciones Parque de la Costa. La mayoría de los porteños lo combinan con la línea Mitre.
+## Normas en la grada, al estilo argentino
 
-También es posible ir en taxi o con aplicaciones de transporte. Eso sí, en verano los fines de semana el tráfico de la autopista Panamericana puede ser lento, porque media ciudad sale hacia el delta.
+El público del tenis argentino entiende el juego y se hace oír. También respeta las normas de la pista, y no duda en recordárselas a quien las incumple.
 
-## Junto a la cancha en Tigre: cómo se comporta el público
+- **Muévase solo en los cambios de lado.** Para ocupar el asiento o abandonarlo, espere a que los jugadores cambien de lado; nunca lo haga durante un punto.
+- **Silencie el teléfono** y no use el flash.
+- **Anime entre punto y punto.** Tras un golpe ganador se da por hecho un «¡Vamos!», y el jugador local lo recibe en abundancia.
+- **Pague como se hace en el país.** En los puestos de comida y quioscos de toda Argentina es habitual pagar en efectivo, en pesos, o con códigos QR de Mercado Pago. No en todas partes se aceptan tarjetas.
 
-El aficionado argentino al tenis sabe del deporte y no se calla, pero durante los puntos respeta las normas. Mientras la pelota está en juego, los espectadores permanecen quietos y en silencio, y solo se levantan o vuelven a su asiento en los cambios de lado. Si en la cancha hay un jugador argentino, los gritos de «¡Vamos!» se oyen entre punto y punto, nunca durante el juego.
+Muchos aficionados eligen una pista para la tarde y se quedan durante varios partidos. Lo normal es que el orden de juego indique la hora de inicio únicamente del primer partido de cada pista; los demás se disputan a continuación o con la indicación «no antes de». Por eso, una jornada en el club se vive con flexibilidad, sin un horario cerrado.
 
-Algunos consejos prácticos:
+## Qué hacer en Tigre entre partidos
 
-- **Pagos:** en los cafés y comercios de Tigre se aceptan habitualmente pesos, tarjetas y la aplicación Mercado Pago.
-- **Tarjeta de transporte:** en los trenes se paga con la tarjeta SUBE, que los vecinos recargan en estaciones y quioscos.
-- **Idioma:** conviene saber algo de español; para preguntar por la cancha basta con decir «¿Dónde está la cancha?».
-- **Mate:** en las gradas circulan termos y calabazas de mate. Se trata de un ritual social; nadie lo vende.
+Tigre ya justifica de por sí una excursión de un día. Numerosos visitantes combinan una mañana de paseo con una tarde de tenis.
 
-El orden de juego de cada jornada suele publicarse la tarde anterior. Quienes siguen a un jugador concreto suelen consultarlo en atptour.com en lugar de esperar en el club.
+- **Puerto de Frutos:** mercado ribereño de mimbre, muebles y productos del delta
+- **Museo de Arte Tigre:** antiguo club social de estilo Belle Époque a orillas del río, con una colección de arte argentino
+- **Paseo Victorica:** paseo arbolado junto al río, flanqueado por clubes de remo
+- **Lanchas al delta:** salen de la estación fluvial hacia las islas, con recorridos que van desde vueltas cortas hasta excursiones más largas
+- **Parque de la Costa:** parque de atracciones cercano a la estación
 
-## Más allá de los partidos
-
-Tigre merece que se le dediquen las horas previas o posteriores al juego. El Puerto de Frutos, antiguo puerto frutero, es hoy un mercado ribereño de mimbre, muebles y artesanía. Su momento de mayor animación es el fin de semana, que coincide con las semifinales y la final.
-
-El Museo de Arte Tigre ocupa el señorial edificio del antiguo Tigre Club, un casino de la Belle Époque a orillas del río y uno de los edificios más fotografiados de la localidad. El Paseo Victorica, el paseo ribereño, discurre junto a los clubes de remo y está bordeado de parrillas.
-
-Desde la Estación Fluvial salen lanchas de pasajeros hacia las islas del delta, donde solo se puede llegar por agua a las casas sobre pilotes. Un paseo en barco al caer la tarde, después del último partido, es la manera clásica de cerrar una jornada de tenis.
+Quienes pasan la noche suelen alojarse en el centro de Tigre o en San Isidro, en la costa, para poder volver después de los partidos nocturnos.

@@ -40,10 +40,12 @@ faq:
     a: The palace terrace has wide views across London, and the surrounding park is good for a walk. Muswell Hill Broadway, just west of the palace, has plenty of pubs and restaurants between sessions.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: World Snooker Tour
   url: https://www.wst.tv
+eventOffers:
+  url: https://www.wst.tv/tickets/masters-tickets-2027/
 ---
 
 ## A week on one table

@@ -7,7 +7,7 @@ category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-08'
 eventEndDate: '2027-01-10'
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventRecurring: false
 eventVenue: Taipei Arena
 eventPerformer:
@@ -46,6 +46,8 @@ eventOrganizer:
   name: iMe
   url: https://ime.co/blog/tour/jeonghan-x-joshua-journey-into-dreaming-taipei/
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://weverse.io/seventeen/notice/40396
 ---
 
 ## Three nights on Nanjing East Road

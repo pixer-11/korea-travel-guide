@@ -39,7 +39,9 @@ heroImage:
     x: 50
     'y': 55
 updatedDate: '2026-12-24'
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-27'
+eventOffers:
+  url: https://www.ticket2u.com.my/event/53151/petronas-malaysia-open-2027
 ---
 
 ## Eleven days in January

@@ -39,11 +39,13 @@ faq:
     a: It is cold and windy. Yeongjong Island is open, low ground beside the sea, and night temperatures regularly fall below freezing. The arena itself is fully indoors.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Live Nation Korea Co., Ltd.
   url: https://www.livenation.kr
 updatedDate: '2026-12-24'
+eventOffers:
+  url: https://world.nol.com/ja/content/festas/01a15ce5-3872-708d-b53d-133c45ec0edc
 ---
 
 ## Three nights by the airport
