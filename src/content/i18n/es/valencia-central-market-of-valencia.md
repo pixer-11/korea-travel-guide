@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: valencia-central-market-of-valencia
-srcHash: '867e8efb40a8'
+srcHash: '4db716c3edd2'
 title: 'Mercado Central de Valencia: guía de viaje (4,7★)'
-description: 'El Mercado Central de Valencia se encuentra en Ciutat Vella, en la calle de Palafox, frente a la Lonja de la Seda, y abre de 7:30 a 15:00 de lunes a sábado, cerrado los domingos. 4,7★ (96.922 reseñas): qué opinan los visitantes, horarios y consejos.'
+description: 'El Mercado Central de Valencia se encuentra en Ciutat Vella, en la calle de Palafox, frente a la Lonja de la Seda, y abre de 7:30 a 15:00 de lunes a sábado, cerrado los domingos. 4,7★ (98.281 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Central de Valencia se encuentra en Ciutat Vella, en la calle de Palafox, frente a la Lonja de la Seda, y abre de 7:30 a 15:00 de lunes a sábado, permaneciendo cerrado los domingos. Se trata de una parada muy popular, así que la visita más tranquila es justo a la apertura, antes de que llegue el ajetreo del fin de semana entre las 10:00 y las 15:00. Conviene reservar una hora para recorrer los puestos y comer algo de pie.
 faq:
   - q: ¿Cuál es el horario del Mercado Central de Valencia?

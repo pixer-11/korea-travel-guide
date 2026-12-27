@@ -25,7 +25,7 @@ place:
   name: Tanah Lot
   address: 'Beraban, Kediri, Tabanan Regency, Bali 82121, Indonesia'
   rating: 4.7
-  userRatingsTotal: 103501
+  userRatingsTotal: 103716
   googleMapsUrl: >-
     https://maps.google.com/?cid=14604015191502048617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -52,18 +52,34 @@ quickAnswer: >-
   though the inner temple is reserved for Hindu worshippers.
 faq:
   - q: How do I get to Tanah Lot from Seminyak or Ubud?
-    a: It's about 45-60 minutes by car from Seminyak/Canggu (roughly 20 km) and slightly longer from Ubud. Most visitors go by private driver, rented scooter, or as part of an organized day tour, since there's no direct public bus.
+    a: >-
+      It's about 45-60 minutes by car from Seminyak/Canggu (roughly 20 km) and
+      slightly longer from Ubud. Most visitors go by private driver, rented
+      scooter, or as part of an organized day tour, since there's no direct
+      public bus.
   - q: What is the best time to visit for sunset?
-    a: Arrive by mid-afternoon (2-3pm) to explore before the crowds build, then stay for sunset around 5:30-6:30pm depending on the season. Dry season (April-October) offers more reliable clear skies.
+    a: >-
+      Arrive by mid-afternoon (2-3pm) to explore before the crowds build, then
+      stay for sunset around 5:30-6:30pm depending on the season. Dry season
+      (April-October) offers more reliable clear skies.
   - q: Can visitors go inside the temple?
-    a: No, the inner sanctum is reserved for Hindu worshippers. Visitors can walk around the base of the rock at low tide and explore the surrounding cliffs, shrines, and Pura Batu Bolong nearby.
+    a: >-
+      No, the inner sanctum is reserved for Hindu worshippers. Visitors can walk
+      around the base of the rock at low tide and explore the surrounding
+      cliffs, shrines, and Pura Batu Bolong nearby.
   - q: How much time should I plan for the visit?
-    a: Plan on 1.5 to 2.5 hours to explore the market strip, the main temple and Batu Bolong, or 2.5 to 4.5 hours if you arrive in mid-afternoon and stay for sunset.
+    a: >-
+      Plan on 1.5 to 2.5 hours to explore the market strip, the main temple and
+      Batu Bolong, or 2.5 to 4.5 hours if you arrive in mid-afternoon and stay
+      for sunset.
   - q: What else is nearby worth combining with Tanah Lot?
-    a: Tanah Lot Beach's black sand shoreline is right there, and the Jatiluwih rice terraces (a UNESCO World Heritage site) are about 45 minutes further inland for a fuller day trip.
+    a: >-
+      Tanah Lot Beach's black sand shoreline is right there, and the Jatiluwih
+      rice terraces (a UNESCO World Heritage site) are about 45 minutes further
+      inland for a fuller day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go

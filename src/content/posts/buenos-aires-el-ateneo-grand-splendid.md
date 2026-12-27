@@ -1,6 +1,8 @@
 ---
 title: 'El Ateneo Grand Splendid: Buenos Aires Travel Guide (4.8★)'
-description: El Ateneo Grand Splendid is a 1919 theatre turned bookshop on Avenida Santa Fe. 4.8★ (103,574 reviews). What visitors say, hours, and tips.
+description: >-
+  El Ateneo Grand Splendid is a 1919 theatre turned bookshop on Avenida Santa
+  Fe. 4.8★ (105,317 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Buenos Aires
 category: hidden-gem
@@ -26,7 +28,7 @@ place:
   name: El Ateneo Grand Splendid
   address: 'Av. Sta. Fe 1860, C1123 Cdad. Autónoma de Buenos Aires, Argentina'
   rating: 4.8
-  userRatingsTotal: 103574
+  userRatingsTotal: 105317
   googleMapsUrl: >-
     https://maps.google.com/?cid=9299942354769044672&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -68,21 +70,37 @@ place:
 tags:
   - buenos aires
   - El Ateneo Grand Splendid
-quickAnswer: El Ateneo Grand Splendid is a 1919 theatre turned bookshop at Av. Santa Fe 1860, on the Barrio Norte–Recoleta edge of Buenos Aires, where you browse in the old stalls and boxes under a painted dome. Go between 9am and 10am on a weekday or Saturday morning before noon. Avoid weekend afternoons from 12pm to 8pm, and remember that on Sundays it opens at noon.
+quickAnswer: >-
+  El Ateneo Grand Splendid is a 1919 theatre turned bookshop at Av. Santa Fe
+  1860, on the Barrio Norte–Recoleta edge of Buenos Aires, where you browse in
+  the old stalls and boxes under a painted dome. Go between 9am and 10am on a
+  weekday or Saturday morning before noon. Avoid weekend afternoons from 12pm to
+  8pm, and remember that on Sundays it opens at noon.
 faq:
   - q: When is the quietest time to visit El Ateneo Grand Splendid?
-    a: Weekdays from 9am to 10am, and weekends from 9am to 12pm. Only Saturday gets that morning window, because Sunday opening is noon. Avoid weekends between 12pm and 8pm, the busiest stretch.
+    a: >-
+      Weekdays from 9am to 10am, and weekends from 9am to 12pm. Only Saturday
+      gets that morning window, because Sunday opening is noon. Avoid weekends
+      between 12pm and 8pm, the busiest stretch.
   - q: How do I get there by Subte?
-    a: Take Line D to Callao station and walk a few blocks to Av. Santa Fe 1860, just off the Callao corner on the Barrio Norte–Recoleta edge.
+    a: >-
+      Take Line D to Callao station and walk a few blocks to Av. Santa Fe 1860,
+      just off the Callao corner on the Barrio Norte–Recoleta edge.
   - q: How long should I spend there?
-    a: 45 minutes to an hour is enough to walk the floor and balconies. Add time if you sit at the café on the old stage.
+    a: >-
+      45 minutes to an hour is enough to walk the floor and balconies. Add time
+      if you sit at the café on the old stage.
   - q: Are there books in English?
-    a: Yes, but only a small section. Most of the stock is Spanish-language. Ask staff for 'libros en inglés' and they'll point you to it.
+    a: >-
+      Yes, but only a small section. Most of the stock is Spanish-language. Ask
+      staff for 'libros en inglés' and they'll point you to it.
   - q: What else is nearby?
-    a: Recoleta Cemetery is about a 15-minute walk north. Avenida Santa Fe itself is lined with shops in both directions.
+    a: >-
+      Recoleta Cemetery is about a 15-minute walk north. Avenida Santa Fe itself
+      is lined with shops in both directions.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-27'
 ---
 ## A theatre that kept its bones
 

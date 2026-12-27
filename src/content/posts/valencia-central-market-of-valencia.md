@@ -1,45 +1,54 @@
 ---
-title: "Central Market of Valencia: Travel Guide (4.7★)"
-description: The Central Market of Valencia (Mercado Central) sits in Ciutat Vella on C/ de Palafox, across from the Lonja de la Seda, and it's open 7:30am–3pm Monday through Saturday, closed Sundays. 4.7★ (96,922 reviews). What visitors say, hours, and tips.
-country: "Spain"
-region: "Valencia"
-category: "hidden-gem"
-pubDate: "2026-09-23T07:39:27.699Z"
+title: 'Central Market of Valencia: Travel Guide (4.7★)'
+description: >-
+  The Central Market of Valencia (Mercado Central) sits in Ciutat Vella on C/ de
+  Palafox, across from the Lonja de la Seda, and it's open 7:30am–3pm Monday
+  through Saturday, closed Sundays. 4.7★ (98,281 reviews). What visitors say,
+  hours, and tips.
+country: Spain
+region: Valencia
+category: hidden-gem
+pubDate: '2026-09-23T07:39:27.699Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Mercado_Central%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_116.JPG/3840px-Mercado_Central%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_116.JPG"
-  credit: "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Mercado_Central,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_116.JPG"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Mercado_Central%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_116.JPG/3840px-Mercado_Central%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_116.JPG
+  credit: 'Photo: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Mercado_Central,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_116.JPG
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Mercado_Central%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_117.JPG/3840px-Mercado_Central%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_117.JPG"
-    credit: "Photo: Diego Delso / Wikimedia Commons (CC BY-SA 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Mercado_Central,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_117.JPG"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Mercado_Central%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_117.JPG/3840px-Mercado_Central%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_117.JPG
+    credit: 'Photo: Diego Delso / Wikimedia Commons (CC BY-SA 3.0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Mercado_Central,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_117.JPG
 place:
-  id: "ChIJG-bUp05PYA0RjV0kiVYDQxI"
-  name: "Central Market of Valencia"
-  address: "C/ de Palafox, 13, Ciutat Vella, 46001 València, Valencia, Spain"
+  id: ChIJG-bUp05PYA0RjV0kiVYDQxI
+  name: Central Market of Valencia
+  address: 'C/ de Palafox, 13, Ciutat Vella, 46001 València, Valencia, Spain'
   rating: 4.7
-  userRatingsTotal: 96922
-  googleMapsUrl: "https://maps.google.com/?cid=1315899186325249421&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 98281
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1315899186325249421&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 39.4734632
   lng: -0.3790343
-  phone: "+34 963 82 91 00"
+  phone: +34 963 82 91 00
   openingHours:
-    - "Monday: 7:30 AM – 3:00 PM"
-    - "Tuesday: 7:30 AM – 3:00 PM"
-    - "Wednesday: 7:30 AM – 3:00 PM"
-    - "Thursday: 7:30 AM – 3:00 PM"
-    - "Friday: 7:30 AM – 3:00 PM"
-    - "Saturday: 7:30 AM – 3:00 PM"
-    - "Sunday: Closed"
+    - 'Monday: 7:30 AM – 3:00 PM'
+    - 'Tuesday: 7:30 AM – 3:00 PM'
+    - 'Wednesday: 7:30 AM – 3:00 PM'
+    - 'Thursday: 7:30 AM – 3:00 PM'
+    - 'Friday: 7:30 AM – 3:00 PM'
+    - 'Saturday: 7:30 AM – 3:00 PM'
+    - 'Sunday: Closed'
   busyness:
-    updated: 2026-09-23
+    updated: 2026-09-23T00:00:00.000Z
     weekdayBusy:
       - 10
       - 11
@@ -51,24 +60,44 @@ place:
       - 12
       - 13
       - 14
-    venueId: "ven_497851445956696b30566a523041595035307055622d474a496843"
+    venueId: ven_497851445956696b30566a523041595035307055622d474a496843
 tags:
-  - "valencia"
-  - "local market"
-quickAnswer: "The Central Market of Valencia (Mercado Central) sits in Ciutat Vella on C/ de Palafox, across from the Lonja de la Seda, and it's open 7:30am–3pm Monday through Saturday, closed Sundays. It's a very popular stop, so the calmest visit is right at opening before the 10am–3pm weekend crush sets in. Budget an hour to wander the stalls and grab something to eat standing up."
+  - valencia
+  - local market
+quickAnswer: >-
+  The Central Market of Valencia (Mercado Central) sits in Ciutat Vella on C/ de
+  Palafox, across from the Lonja de la Seda, and it's open 7:30am–3pm Monday
+  through Saturday, closed Sundays. It's a very popular stop, so the calmest
+  visit is right at opening before the 10am–3pm weekend crush sets in. Budget an
+  hour to wander the stalls and grab something to eat standing up.
 faq:
-  - q: "What are the opening hours for the Central Market of Valencia?"
-    a: "It's open 7:30am to 3pm Monday through Saturday. It's closed all day Sunday, so plan any visit around a weekday or Saturday morning."
-  - q: "When is the quietest time to visit?"
-    a: "Right at the 7:30am opening on weekdays is calmest. Weekends get busy between 10am and 3pm, so aim to arrive as close to opening as you can if Saturday is your only option."
-  - q: "How long should I spend at the market?"
-    a: "An hour covers a decent lap of the stalls plus a stand-up bite. Add 20-30 minutes if you want to sit down at Central Bar or linger over the architecture."
-  - q: "Is the market good for a sit-down meal, not just snacking?"
-    a: "Central Bar inside the market, run by chef Ricard Camarena, offers tapas built around what's fresh that day, but seating is limited and it closes when the market does at 3pm."
-  - q: "What's nearby if I want to extend the visit?"
-    a: "The Lonja de la Seda, a Gothic silk exchange and UNESCO site, is directly across the square. The Torres de Serranos and Plaza Redonda are both a short walk away in Ciutat Vella."
+  - q: What are the opening hours for the Central Market of Valencia?
+    a: >-
+      It's open 7:30am to 3pm Monday through Saturday. It's closed all day
+      Sunday, so plan any visit around a weekday or Saturday morning.
+  - q: When is the quietest time to visit?
+    a: >-
+      Right at the 7:30am opening on weekdays is calmest. Weekends get busy
+      between 10am and 3pm, so aim to arrive as close to opening as you can if
+      Saturday is your only option.
+  - q: How long should I spend at the market?
+    a: >-
+      An hour covers a decent lap of the stalls plus a stand-up bite. Add 20-30
+      minutes if you want to sit down at Central Bar or linger over the
+      architecture.
+  - q: 'Is the market good for a sit-down meal, not just snacking?'
+    a: >-
+      Central Bar inside the market, run by chef Ricard Camarena, offers tapas
+      built around what's fresh that day, but seating is limited and it closes
+      when the market does at 3pm.
+  - q: What's nearby if I want to extend the visit?
+    a: >-
+      The Lonja de la Seda, a Gothic silk exchange and UNESCO site, is directly
+      across the square. The Torres de Serranos and Plaza Redonda are both a
+      short walk away in Ciutat Vella.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 Under the dome, light comes through stained glass shaped like oranges and drops in coloured patches onto the tile floor. That's the detail that separates the Central Market of Valencia from a normal food hall: this is a working Modernista building from the early 1900s, not a themed re-creation of one, with wrought iron trusses holding up a ceiling of glass panels and a weathervane shaped like a partridge on top.
 

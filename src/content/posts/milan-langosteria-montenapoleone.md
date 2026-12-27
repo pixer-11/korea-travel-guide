@@ -1,6 +1,8 @@
 ---
 title: 'Langosteria Montenapoleone: Milan Travel Guide'
-description: Langosteria Montenapoleone serves seafood on the fifth floor in Milan’s fashion district, with an Italian counter below and a cocktail bar above.
+description: >-
+  Langosteria Montenapoleone serves seafood on the fifth floor in Milan’s
+  fashion district, with an Italian counter below and a cocktail bar above.
 country: Italy
 region: Milan
 category: trendy
@@ -8,28 +10,43 @@ pubDate: '2026-07-29'
 tags:
   - milan
   - local restaurant
-quickAnswer: Langosteria Montenapoleone is a fifth-floor seafood restaurant at Corso Giacomo Matteotti 9 in Milan’s fashion district. The menu includes charcoal-grilled black grouper and Galician turbot with saffron sauce. For a table in the main restaurant, choose Langosteria Montenapoleone when booking. PEPE on the fourth floor and Ally’s Bar on the sixth are separate venues.
+quickAnswer: >-
+  Langosteria Montenapoleone is a fifth-floor seafood restaurant at Corso
+  Giacomo Matteotti 9 in Milan’s fashion district. The menu includes
+  charcoal-grilled black grouper and Galician turbot with saffron sauce. For a
+  table in the main restaurant, choose Langosteria Montenapoleone when booking.
+  PEPE on the fourth floor and Ally’s Bar on the sixth are separate venues.
 faq:
   - q: Where is the entrance to Langosteria Montenapoleone?
-    a: The address is Corso Giacomo Matteotti 9, in Milan’s Quadrilatero della Moda. The restaurant is on the fifth floor.
+    a: >-
+      The address is Corso Giacomo Matteotti 9, in Milan’s Quadrilatero della
+      Moda. The restaurant is on the fifth floor.
   - q: Which restaurant should I book for seafood?
-    a: Choose Langosteria Montenapoleone. PEPE, one floor below, is a separate Italian restaurant with counter seating.
+    a: >-
+      Choose Langosteria Montenapoleone. PEPE, one floor below, is a separate
+      Italian restaurant with counter seating.
   - q: What fish dishes does the restaurant serve?
-    a: The kitchen grills black grouper over charcoal and serves Galician turbot Milanese style with saffron sauce. Blue lobster and a warm seafood salad are also on the menu.
+    a: >-
+      The kitchen grills black grouper over charcoal and serves Galician turbot
+      Milanese style with saffron sauce. Blue lobster and a warm seafood salad
+      are also on the menu.
   - q: Can I eat outside?
     a: The fifth-floor restaurant has 40 outdoor seats and 120 indoors.
   - q: Where can I have a cocktail with a view?
-    a: Ally’s Bar on the sixth floor has two terraces overlooking the Milan skyline.
+    a: >-
+      Ally’s Bar on the sixth floor has two terraces overlooking the Milan
+      skyline.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
 place:
   id: ChIJ2Ws1BQnHhkcRPrB_gi0QnMQ
   name: Langosteria Montenapoleone
-  address: Corso Giacomo Matteotti, 9, 20121 Milano MI, Italy
+  address: 'Corso Giacomo Matteotti, 9, 20121 Milano MI, Italy'
   rating: 4.5
-  userRatingsTotal: 406
-  googleMapsUrl: https://maps.google.com/?cid=14167216315449716798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 407
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14167216315449716798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.4670105
   lng: 9.1962999

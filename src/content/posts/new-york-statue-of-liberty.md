@@ -29,7 +29,7 @@ place:
   name: Statue of Liberty
   address: 'New York, NY 10004, USA'
   rating: 4.7
-  userRatingsTotal: 112690
+  userRatingsTotal: 113387
   googleMapsUrl: >-
     https://maps.google.com/?cid=4667599994556318251&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -37,31 +37,52 @@ place:
   lng: -74.04450039999999
   phone: +1 212-363-3200
   openingHours:
-    - 'Monday: 9:00 AM – 4:30 PM'
-    - 'Tuesday: 9:00 AM – 4:30 PM'
-    - 'Wednesday: 9:00 AM – 4:30 PM'
-    - 'Thursday: 9:00 AM – 4:30 PM'
-    - 'Friday: 9:00 AM – 4:30 PM'
-    - 'Saturday: 9:00 AM – 4:30 PM'
-    - 'Sunday: 9:00 AM – 4:30 PM'
+    - 'Monday: 8:30 AM – 6:30 PM'
+    - 'Tuesday: 8:30 AM – 6:30 PM'
+    - 'Wednesday: 8:30 AM – 6:30 PM'
+    - 'Thursday: 8:30 AM – 6:30 PM'
+    - 'Friday: 8:30 AM – 6:30 PM'
+    - 'Saturday: 8:30 AM – 6:30 PM'
+    - 'Sunday: 8:30 AM – 6:30 PM'
 tags:
   - new york
   - Statue of Liberty
-quickAnswer: Visit the Statue of Liberty by taking the official Statue City Cruises ferry from Battery Park in Manhattan (or Liberty State Park in New Jersey), which is the only way to legally reach Liberty Island. Book tickets weeks in advance, especially if you want pedestal or crown access, and set aside most of a day to cover both Liberty Island and Ellis Island. Go early morning on a weekday for the shortest lines and best light for photos.
+quickAnswer: >-
+  Visit the Statue of Liberty by taking the official Statue City Cruises ferry
+  from Battery Park in Manhattan (or Liberty State Park in New Jersey), which is
+  the only way to legally reach Liberty Island. Book tickets weeks in advance,
+  especially if you want pedestal or crown access, and set aside most of a day
+  to cover both Liberty Island and Ellis Island. Go early morning on a weekday
+  for the shortest lines and best light for photos.
 faq:
   - q: How do I get to the Statue of Liberty?
-    a: Take the official Statue City Cruises ferry from Battery Park in Manhattan (near South Ferry station, 1 train) or from Liberty State Park in Jersey City. It's the only legal way to land on Liberty Island.
+    a: >-
+      Take the official Statue City Cruises ferry from Battery Park in Manhattan
+      (near South Ferry station, 1 train) or from Liberty State Park in Jersey
+      City. It's the only legal way to land on Liberty Island.
   - q: How long does a visit take?
-    a: Allow about three and a half hours for Liberty Island alone, from the security check to the boat back. Adding Ellis Island on the same ticket makes it five to six hours.
+    a: >-
+      Allow about three and a half hours for Liberty Island alone, from the
+      security check to the boat back. Adding Ellis Island on the same ticket
+      makes it five to six hours.
   - q: Do I need to book crown access in advance?
-    a: Yes, crown tickets are limited, require climbing about 162 steps with no elevator, and typically sell out weeks or months ahead. Book directly through Statue City Cruises or the NPS website as early as possible.
+    a: >-
+      Yes, crown tickets are limited, require climbing about 162 steps with no
+      elevator, and typically sell out weeks or months ahead. Book directly
+      through Statue City Cruises or the NPS website as early as possible.
   - q: What's the best time to visit to avoid crowds?
-    a: Take the first ferry on a weekday morning for the shortest security lines and clearest skyline photos; weekends and midday in peak summer are busiest.
+    a: >-
+      Take the first ferry on a weekday morning for the shortest security lines
+      and clearest skyline photos; weekends and midday in peak summer are
+      busiest.
   - q: Can I visit Ellis Island too?
-    a: Yes, the same ferry ticket includes a stop at Ellis Island, home to the National Museum of Immigration in the restored Great Hall — worth 45 minutes to an hour.
+    a: >-
+      Yes, the same ferry ticket includes a stop at Ellis Island, home to the
+      National Museum of Immigration in the restored Great Hall — worth 45
+      minutes to an hour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## Why go

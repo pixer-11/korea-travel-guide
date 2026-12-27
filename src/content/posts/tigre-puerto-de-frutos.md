@@ -1,41 +1,47 @@
 ---
-title: "Puerto de Frutos: Tigre Travel Guide (4.5★)"
-description: Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the Mitre train. 4.5★ (104,554 reviews). What visitors say, hours, and tips.
-country: "Argentina"
-region: "Tigre"
-category: "attraction"
-pubDate: "2026-10-25T13:01:04.882Z"
+title: 'Puerto de Frutos: Tigre Travel Guide (4.5★)'
+description: >-
+  Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on
+  the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the
+  Mitre train. 4.5★ (104,941 reviews). What visitors say, hours, and tips.
+country: Argentina
+region: Tigre
+category: attraction
+pubDate: '2026-10-25T13:01:04.882Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/b/b2/Puerto_de_frutos%2C_tempranito_-_panoramio.jpg"
-  credit: "Photo: Marcelo Raidan / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Puerto_de_frutos,_tempranito_-_panoramio.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/b/b2/Puerto_de_frutos%2C_tempranito_-_panoramio.jpg
+  credit: 'Photo: Marcelo Raidan / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Puerto_de_frutos,_tempranito_-_panoramio.jpg
+  via: act
   focus:
     x: 55
-    y: 55
+    'y': 55
 gallery: []
 place:
-  id: "ChIJG-NX_IWvvJURGBT8zRbqwdw"
-  name: "Puerto de Frutos"
-  address: "Sarmiento 160, B1648 Tigre, Provincia de Buenos Aires, Argentina"
+  id: ChIJG-NX_IWvvJURGBT8zRbqwdw
+  name: Puerto de Frutos
+  address: 'Sarmiento 160, B1648 Tigre, Provincia de Buenos Aires, Argentina'
   rating: 4.5
-  userRatingsTotal: 104554
-  googleMapsUrl: "https://maps.google.com/?cid=15907252742515332120&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 104941
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15907252742515332120&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -34.420422699999996
   lng: -58.5739775
-  phone: "+54 11 4512-4493"
+  phone: +54 11 4512-4493
   openingHours:
-    - "Monday: 10:00 AM – 6:00 PM"
-    - "Tuesday: 10:00 AM – 6:00 PM"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: 10:00 AM – 6:00 PM"
-    - "Friday: 10:00 AM – 6:00 PM"
-    - "Saturday: 10:00 AM – 8:00 PM"
-    - "Sunday: 10:00 AM – 8:00 PM"
+    - 'Monday: 10:00 AM – 6:00 PM'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: 10:00 AM – 8:00 PM'
+    - 'Sunday: 10:00 AM – 8:00 PM'
   busyness:
-    updated: 2026-10-25
+    updated: 2026-10-25T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 11
@@ -48,24 +54,42 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_7764777162527a3854424752554a767657495f584e2d474a496843"
+    venueId: ven_7764777162527a3854424752554a767657495f584e2d474a496843
 tags:
-  - "tigre"
-  - "Puerto de Frutos"
-quickAnswer: Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the Mitre train. It opens 10am–6pm on weekdays and 10am–8pm on weekends. Come between 10am and 12pm on a weekday, because from 12pm to 8pm on weekends it fills right up.
+  - tigre
+  - Puerto de Frutos
+quickAnswer: >-
+  Puerto de Frutos in Tigre is a large waterfront craft and home-goods market on
+  the Río Luján at Sarmiento 160, about an hour north of Buenos Aires by the
+  Mitre train. It opens 10am–6pm on weekdays and 10am–8pm on weekends. Come
+  between 10am and 12pm on a weekday, because from 12pm to 8pm on weekends it
+  fills right up.
 faq:
   - q: When is the quietest time to visit Puerto de Frutos?
-    a: Weekdays from 10am to 12pm are the quietest. The busiest time is 12pm–8pm on weekends, so avoid that window if you can.
+    a: >-
+      Weekdays from 10am to 12pm are the quietest. The busiest time is 12pm–8pm
+      on weekends, so avoid that window if you can.
   - q: What are the opening hours?
-    a: It opens 10am–6pm Monday to Friday and 10am–8pm on Saturday and Sunday. Check before you go, as individual stalls keep their own hours.
+    a: >-
+      It opens 10am–6pm Monday to Friday and 10am–8pm on Saturday and Sunday.
+      Check before you go, as individual stalls keep their own hours.
   - q: How do I get to Puerto de Frutos from Buenos Aires?
-    a: Take the Mitre line from Retiro to Tigre (about an hour), then walk around 15 minutes to Sarmiento 160. The Tren de la Costa to Delta station is a slower, more scenic alternative.
+    a: >-
+      Take the Mitre line from Retiro to Tigre (about an hour), then walk around
+      15 minutes to Sarmiento 160. The Tren de la Costa to Delta station is a
+      slower, more scenic alternative.
   - q: How long should I spend there?
-    a: Allow 1.5–3 hours for the market. Make it a full day by adding a delta boat ride from the Estación Fluvial or a visit to Museo de Arte Tigre.
+    a: >-
+      Allow 1.5–3 hours for the market. Make it a full day by adding a delta
+      boat ride from the Estación Fluvial or a visit to Museo de Arte Tigre.
   - q: What is the market best known for?
-    a: Wicker and cane furniture and baskets made in the delta, plus wooden goods, mate gourds, leather, home décor and edible souvenirs such as jams and alfajores.
+    a: >-
+      Wicker and cane furniture and baskets made in the delta, plus wooden
+      goods, mate gourds, leather, home décor and edible souvenirs such as jams
+      and alfajores.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A fruit dock turned furniture market

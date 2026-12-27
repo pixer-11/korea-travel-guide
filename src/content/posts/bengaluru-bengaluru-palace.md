@@ -1,6 +1,10 @@
 ---
 title: 'Bengaluru Palace: Travel Guide'
-description: Bengaluru Palace, on Palace Road in the heart of the city, is a Tudor-style royal residence built in 1878 and modeled on England's Windsor Castle, with fortified turrets, wood-carved interiors, and manicured lawns that now host concerts and events.
+description: >-
+  Bengaluru Palace, on Palace Road in the heart of the city, is a Tudor-style
+  royal residence built in 1878 and modeled on England's Windsor Castle, with
+  fortified turrets, wood-carved interiors, and manicured lawns that now host
+  concerts and events.
 country: India
 region: Bengaluru
 category: attraction
@@ -16,7 +20,7 @@ place:
   name: Bengaluru Palace
   address: 'Bengaluru, Karnataka, India'
   rating: 4.1
-  userRatingsTotal: 101309
+  userRatingsTotal: 101725
   googleMapsUrl: >-
     https://maps.google.com/?cid=12824201691588268751&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -34,18 +38,40 @@ place:
 tags:
   - bengaluru
   - top attraction
-quickAnswer: Bengaluru Palace, on Palace Road in the heart of the city, is a Tudor-style royal residence built in 1878 and modeled on England's Windsor Castle, with fortified turrets, wood-carved interiors, and manicured lawns that now host concerts and events. Budget 60–90 minutes for the audio-guided interior tour, plus extra time if you wander the grounds. It's a very popular stop, so aim for the first hour after opening on a weekday to avoid the busloads of tour groups that arrive by mid-morning.
+quickAnswer: >-
+  Bengaluru Palace, on Palace Road in the heart of the city, is a Tudor-style
+  royal residence built in 1878 and modeled on England's Windsor Castle, with
+  fortified turrets, wood-carved interiors, and manicured lawns that now host
+  concerts and events. Budget 60–90 minutes for the audio-guided interior tour,
+  plus extra time if you wander the grounds. It's a very popular stop, so aim
+  for the first hour after opening on a weekday to avoid the busloads of tour
+  groups that arrive by mid-morning.
 faq:
   - q: How long should I spend at Bengaluru Palace?
-    a: Plan on 60–90 minutes for the audio-guided interior tour; add another hour or more if you also want to walk the grounds or use the on-site amusement park.
+    a: >-
+      Plan on 60–90 minutes for the audio-guided interior tour; add another hour
+      or more if you also want to walk the grounds or use the on-site amusement
+      park.
   - q: What's the best time to visit to avoid crowds?
-    a: Go right after opening on a weekday. This is a very popular attraction, and tour groups and weekend crowds build up steadily through the late morning and afternoon.
+    a: >-
+      Go right after opening on a weekday. This is a very popular attraction,
+      and tour groups and weekend crowds build up steadily through the late
+      morning and afternoon.
   - q: How do I get to Bengaluru Palace by public transport?
-    a: Take the Namma Metro Green Line to Mantri Square Sampige Road station, then an auto-rickshaw for the last 4 km or so to the palace on Palace Road.
+    a: >-
+      Take the Namma Metro Green Line to Mantri Square Sampige Road station,
+      then an auto-rickshaw for the last 4 km or so to the palace on Palace
+      Road.
   - q: Is photography allowed inside the palace?
-    a: Yes, typically for an extra camera fee paid at the gate alongside your entry ticket. Carry some cash since fees and policies can change.
+    a: >-
+      Yes, typically for an extra camera fee paid at the gate alongside your
+      entry ticket. Carry some cash since fees and policies can change.
   - q: Are there other things to do on site besides the palace tour?
-    a: Yes, the grounds include an amusement park with rides and activities like go-karting, and the lawns regularly host large outdoor concerts and events, so check ahead in case part of the site is closed for a private function.
+    a: >-
+      Yes, the grounds include an amusement park with rides and activities like
+      go-karting, and the lawns regularly host large outdoor concerts and
+      events, so check ahead in case part of the site is closed for a private
+      function.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'

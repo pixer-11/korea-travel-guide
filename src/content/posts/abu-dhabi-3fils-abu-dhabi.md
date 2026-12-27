@@ -1,33 +1,47 @@
 ---
 title: '3Fils: Abu Dhabi Travel Guide'
-description: 3Fils serves Japanese-influenced Asian food beside Al Bateen Marina in Abu Dhabi. Seating is available on three floors, all on a walk-in basis.
+description: >-
+  3Fils serves Japanese-influenced Asian food beside Al Bateen Marina in Abu
+  Dhabi. Seating is available on three floors, all on a walk-in basis.
 country: United Arab Emirates
 region: Abu Dhabi
 category: trendy
 pubDate: '2026-07-29'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/86635185_ybvBa4MYNQEdSr0xXdsl8B4_Sx_6wjdkQTgw-v0bTdg.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/86635185_ybvBa4MYNQEdSr0xXdsl8B4_Sx_6wjdkQTgw-v0bTdg.jpg
   credit: 'Photo: Foursquare user content (3Fils)'
   license: foursquare
-  source: https://foursquare.com/v/686bed347f38376c9795c0e3
+  source: 'https://foursquare.com/v/686bed347f38376c9795c0e3'
   focus:
     x: 50
-    y: 35
+    'y': 35
 tags:
   - abu dhabi
   - local restaurant
-quickAnswer: 3Fils is an Asian restaurant with a Japanese influence at Al Bateen Marina in Abu Dhabi. It has nearly 200 seats across three floors, including a rooftop terrace. There's no dress code. Just turn up, as the restaurant takes neither reservations nor names for a waiting list.
+quickAnswer: >-
+  3Fils is an Asian restaurant with a Japanese influence at Al Bateen Marina in
+  Abu Dhabi. It has nearly 200 seats across three floors, including a rooftop
+  terrace. There's no dress code. Just turn up, as the restaurant takes neither
+  reservations nor names for a waiting list.
 faq:
   - q: Where exactly is 3Fils in Abu Dhabi?
-    a: It's on the waterfront at Al Bateen Marina, in the Al Bateen district.
+    a: 'It''s on the waterfront at Al Bateen Marina, in the Al Bateen district.'
   - q: Can I reserve a table on the roof?
-    a: No. The whole restaurant operates on a walk-in basis, and there's no waiting list.
+    a: >-
+      No. The whole restaurant operates on a walk-in basis, and there's no
+      waiting list.
   - q: What should I order?
-    a: In October 2026, Condé Nast Traveller Middle East featured the grilled young chicken with black lime and a butter flavoured with ponzu and shiso. The Wagyu sandwich was another option.
+    a: >-
+      In October 2026, Condé Nast Traveller Middle East featured the grilled
+      young chicken with black lime and a butter flavoured with ponzu and shiso.
+      The Wagyu sandwich was another option.
   - q: Is there a dress code?
     a: No. The restaurant explicitly says there's no dress code.
   - q: Where can I park?
-    a: There's public parking at Al Bateen Marina, or you can use the restaurant's valet service.
+    a: >-
+      There's public parking at Al Bateen Marina, or you can use the
+      restaurant's valet service.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
@@ -36,8 +50,9 @@ place:
   name: 3Fils Abu Dhabi
   address: Al Bateen - W35 - Abu Dhabi - United Arab Emirates
   rating: 4.8
-  userRatingsTotal: 2044
-  googleMapsUrl: https://maps.google.com/?cid=15033130383781792597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 2045
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15033130383781792597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.452331299999997
   lng: 54.336073

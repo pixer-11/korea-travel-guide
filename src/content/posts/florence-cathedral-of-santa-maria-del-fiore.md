@@ -1,6 +1,9 @@
 ---
 title: 'Cathedral of Santa Maria del Fiore: Florence Travel Guide'
-description: The Duomo (Cathedral of Santa Maria del Fiore) is Florence's free-to-enter cathedral crowned by Brunelleschi's red-tiled dome; climbing the dome takes a named pass with a time slot booked in advance.
+description: >-
+  The Duomo (Cathedral of Santa Maria del Fiore) is Florence's free-to-enter
+  cathedral crowned by Brunelleschi's red-tiled dome; climbing the dome takes a
+  named pass with a time slot booked in advance.
 country: Italy
 region: Florence
 category: attraction
@@ -24,7 +27,7 @@ place:
   name: Cathedral of Santa Maria del Fiore
   address: 'Piazza del Duomo, 50122 Firenze FI, Italy'
   rating: 4.8
-  userRatingsTotal: 113138
+  userRatingsTotal: 113477
   googleMapsUrl: >-
     https://maps.google.com/?cid=6165783601337790965&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -42,18 +45,43 @@ place:
 tags:
   - florence
   - Florence Cathedral Duomo
-quickAnswer: The Duomo (Cathedral of Santa Maria del Fiore) is Florence's free-to-enter cathedral crowned by Brunelleschi's red-tiled dome; climbing the dome takes a named pass with a time slot booked in advance. Plan 30-45 minutes for the church interior alone, or a half day if you're combining the dome climb, baptistery, and museum. Go right at opening (10:15am) or in the last hour before closing to dodge the worst crowds in Piazza del Duomo.
+quickAnswer: >-
+  The Duomo (Cathedral of Santa Maria del Fiore) is Florence's free-to-enter
+  cathedral crowned by Brunelleschi's red-tiled dome; climbing the dome takes a
+  named pass with a time slot booked in advance. Plan 30-45 minutes for the
+  church interior alone, or a half day if you're combining the dome climb,
+  baptistery, and museum. Go right at opening (10:15am) or in the last hour
+  before closing to dodge the worst crowds in Piazza del Duomo.
 faq:
   - q: Do I need a ticket to enter the cathedral?
-    a: No, the main church nave is free to enter, though you'll pass through a security check and possibly a line. The dome, bell tower, baptistery, crypt and museum all need a pass. The dome always needs a booked time slot, and so does the bell tower if you buy the Giotto Pass. The baptistery, crypt and museum don't.
+    a: >-
+      No, the main church nave is free to enter, though you'll pass through a
+      security check and possibly a line. The dome, bell tower, baptistery,
+      crypt and museum all need a pass. The dome always needs a booked time
+      slot, and so does the bell tower if you buy the Giotto Pass. The
+      baptistery, crypt and museum don't.
   - q: How long does it take to climb the dome?
-    a: Budget 30-45 minutes for the 463-step one-way climb up and down, plus queue time at your assigned entry slot. It's strenuous, narrow, and not recommended for those with heart conditions, claustrophobia, or limited mobility.
+    a: >-
+      Budget 30-45 minutes for the 463-step one-way climb up and down, plus
+      queue time at your assigned entry slot. It's strenuous, narrow, and not
+      recommended for those with heart conditions, claustrophobia, or limited
+      mobility.
   - q: How far in advance should I book dome tickets?
-    a: In peak season (spring through early fall) it's wise to book several weeks ahead online, as timed slots sell out. Off-season, a few days' notice is often enough.
+    a: >-
+      In peak season (spring through early fall) it's wise to book several weeks
+      ahead online, as timed slots sell out. Off-season, a few days' notice is
+      often enough.
   - q: What's the nearest way to get there without a car?
-    a: Walk about 10 minutes from Firenze Santa Maria Novella train station, or take city bus C1 or C2 to Piazza del Duomo. The historic center is pedestrianized, so no parking is possible near the cathedral.
+    a: >-
+      Walk about 10 minutes from Firenze Santa Maria Novella train station, or
+      take city bus C1 or C2 to Piazza del Duomo. The historic center is
+      pedestrianized, so no parking is possible near the cathedral.
   - q: Is the Duomo worth visiting if I skip the dome climb?
-    a: Yes, the free nave visit alone shows Vasari's frescoed dome interior, Ghiberti and Donatello's stained glass, and Renaissance frescoes, and pairs well with a look at Giotto's Campanile and the Baptistery doors just outside.
+    a: >-
+      Yes, the free nave visit alone shows Vasari's frescoed dome interior,
+      Ghiberti and Donatello's stained glass, and Renaissance frescoes, and
+      pairs well with a look at Giotto's Campanile and the Baptistery doors just
+      outside.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'

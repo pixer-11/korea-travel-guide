@@ -26,7 +26,7 @@ place:
   name: Osaka Castle
   address: '1-1 Ōsakajō, Chuo Ward, Osaka, 540-0002, Japan'
   rating: 4.4
-  userRatingsTotal: 101292
+  userRatingsTotal: 105040
   googleMapsUrl: >-
     https://maps.google.com/?cid=1081374622389182017&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -59,18 +59,40 @@ place:
 tags:
   - osaka
   - Osaka Castle
-quickAnswer: Osaka Castle is best visited in the morning (gates open around 9am) to beat crowds and heat, with 2-3 hours enough for the park, the museum inside the main tower, and the moats and stone walls. The closest stations are Osakajokoen (JR Osaka Loop Line) and Tanimachi 4-chome (Chuo/Tanimachi subway lines), both roughly a 15-20 minute walk to the tower. The castle grounds are free, while the museum in the main keep and Nishinomaru Garden charge admission. The museum lets its last visitors in at 5:30pm and closes from 28 December to 1 January.
+quickAnswer: >-
+  Osaka Castle is best visited in the morning (gates open around 9am) to beat
+  crowds and heat, with 2-3 hours enough for the park, the museum inside the
+  main tower, and the moats and stone walls. The closest stations are
+  Osakajokoen (JR Osaka Loop Line) and Tanimachi 4-chome (Chuo/Tanimachi subway
+  lines), both roughly a 15-20 minute walk to the tower. The castle grounds are
+  free, while the museum in the main keep and Nishinomaru Garden charge
+  admission. The museum lets its last visitors in at 5:30pm and closes from 28
+  December to 1 January.
 faq:
   - q: How do I get to Osaka Castle by train?
-    a: Take the JR Osaka Loop Line to Osakajokoen Station (almost 20 minutes on foot to the main keep) or the Osaka Metro Tanimachi/Chuo Lines to Tanimachi 4-chome Station (about 15 minutes).
+    a: >-
+      Take the JR Osaka Loop Line to Osakajokoen Station (almost 20 minutes on
+      foot to the main keep) or the Osaka Metro Tanimachi/Chuo Lines to
+      Tanimachi 4-chome Station (about 15 minutes).
   - q: Is Osaka Castle free to enter?
-    a: The park and grounds are free. The main keep, which houses the museum, and Nishinomaru Garden each charge admission.
+    a: >-
+      The park and grounds are free. The main keep, which houses the museum, and
+      Nishinomaru Garden each charge admission.
   - q: How much time should I plan for a visit?
-    a: About 2-3 hours covers the grounds, moats, and museum inside the tower. Add extra time if visiting Nishinomaru Garden or during cherry blossom season.
+    a: >-
+      About 2-3 hours covers the grounds, moats, and museum inside the tower.
+      Add extra time if visiting Nishinomaru Garden or during cherry blossom
+      season.
   - q: When is the best time to visit?
-    a: Early morning right after opening avoids crowds and heat. Late March to early April brings cherry blossoms and November brings autumn foliage, though both are peak-crowd periods.
+    a: >-
+      Early morning right after opening avoids crowds and heat. Late March to
+      early April brings cherry blossoms and November brings autumn foliage,
+      though both are peak-crowd periods.
   - q: What else is nearby?
-    a: The Osaka Museum of History sits just west of the castle near Tanimachi 4-chome Station, and Osaka Business Park and Morinomiya offer restaurants and shopping within walking distance.
+    a: >-
+      The Osaka Museum of History sits just west of the castle near Tanimachi
+      4-chome Station, and Osaka Business Park and Morinomiya offer restaurants
+      and shopping within walking distance.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'

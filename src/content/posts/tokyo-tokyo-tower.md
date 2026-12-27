@@ -26,7 +26,7 @@ place:
   name: Tokyo Tower
   address: '4-chōme-2-8 Shibakōen, Minato City, Tokyo 105-0011, Japan'
   rating: 4.5
-  userRatingsTotal: 103055
+  userRatingsTotal: 104839
   googleMapsUrl: >-
     https://maps.google.com/?cid=5195627782660688349&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -44,18 +44,41 @@ place:
 tags:
   - tokyo
   - top attraction
-quickAnswer: Tokyo Tower, in Minato City's Shibakoen district, is best visited on a clear late afternoon so you catch sunset melting into the night skyline from the Main Deck (150m) or the pricier Top Deck (250m). Budget 60-90 minutes, allow about 5 minutes to walk from Akabanebashi Station or 6-8 minutes from Onarimon, and buy Top Deck tickets online in advance to skip part of the queue. It's less about efficiency than the Eiffel-Tower-inspired silhouette and the retro, unpretentious charm compared to the newer Tokyo Skytree.
+quickAnswer: >-
+  Tokyo Tower, in Minato City's Shibakoen district, is best visited on a clear
+  late afternoon so you catch sunset melting into the night skyline from the
+  Main Deck (150m) or the pricier Top Deck (250m). Budget 60-90 minutes, allow
+  about 5 minutes to walk from Akabanebashi Station or 6-8 minutes from
+  Onarimon, and buy Top Deck tickets online in advance to skip part of the
+  queue. It's less about efficiency than the Eiffel-Tower-inspired silhouette
+  and the retro, unpretentious charm compared to the newer Tokyo Skytree.
 faq:
   - q: How do I get to Tokyo Tower by train?
-    a: Take the Toei Oedo Line to Akabanebashi Station and walk about 5 minutes, or use Onarimon/Kamiyacho on the Toei Mita/Hibiya lines, roughly 6-8 minutes on foot.
+    a: >-
+      Take the Toei Oedo Line to Akabanebashi Station and walk about 5 minutes,
+      or use Onarimon/Kamiyacho on the Toei Mita/Hibiya lines, roughly 6-8
+      minutes on foot.
   - q: How much time should I plan for a visit?
-    a: Allow 60-90 minutes for the Main Deck or both decks combined; add extra time at golden hour if you want daytime and night photos.
+    a: >-
+      Allow 60-90 minutes for the Main Deck or both decks combined; add extra
+      time at golden hour if you want daytime and night photos.
   - q: Is Tokyo Tower or Tokyo Skytree better to visit?
-    a: Tokyo Tower is more central, older, and cheaper with a retro charm and easy pairing with Zojoji Temple; Skytree is taller and more modern with panoramic views further from the city center. Many visitors pick one based on which fits their itinerary rather than visiting both.
+    a: >-
+      Tokyo Tower is more central, older, and cheaper with a retro charm and
+      easy pairing with Zojoji Temple; Skytree is taller and more modern with
+      panoramic views further from the city center. Many visitors pick one based
+      on which fits their itinerary rather than visiting both.
   - q: What's the best time of day and year to go?
-    a: Late afternoon into evening for the daylight-to-illumination transition, and winter for the best odds of seeing Mount Fuji thanks to clearer, drier air. Last admission is at 10:15pm for the Top Deck and 10:30pm for the Main Deck.
+    a: >-
+      Late afternoon into evening for the daylight-to-illumination transition,
+      and winter for the best odds of seeing Mount Fuji thanks to clearer, drier
+      air. Last admission is at 10:15pm for the Top Deck and 10:30pm for the
+      Main Deck.
   - q: Should I buy tickets in advance?
-    a: Yes, especially for the Top Deck, which uses timed-entry tickets sold online and helps you skip part of the walk-up queue; check the official Tokyo Tower website for current prices and hours.
+    a: >-
+      Yes, especially for the Top Deck, which uses timed-entry tickets sold
+      online and helps you skip part of the walk-up queue; check the official
+      Tokyo Tower website for current prices and hours.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'

@@ -1,42 +1,59 @@
 ---
 title: Kubaba in Paris
-description: Kubaba in Paris serves Mediterranean and Levantine food in a former butcher's shop, with two dining rooms and a tent-inspired cocktail bar above.
+description: >-
+  Kubaba in Paris serves Mediterranean and Levantine food in a former butcher's
+  shop, with two dining rooms and a tent-inspired cocktail bar above.
 country: France
 region: Paris
 category: trendy
 pubDate: '2026-07-23'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/340651150__oE0Mn237pUeFfqfFHv1wfpyS_V30Umzf6F1exglkFw.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/340651150__oE0Mn237pUeFfqfFHv1wfpyS_V30Umzf6F1exglkFw.jpg
   credit: 'Photo: Foursquare user content (Kubaba)'
   license: foursquare
-  source: https://foursquare.com/v/69be7a72b5277d10b8e3574a
+  source: 'https://foursquare.com/v/69be7a72b5277d10b8e3574a'
   focus:
     x: 50
     'y': 50
 tags:
   - paris
   - local restaurant
-quickAnswer: Kubaba is a Mediterranean and Levantine restaurant at 3 Rue Gomboust in the first arrondissement of Paris, near Pyramides and Opéra métro stations. The ground floor has an open kitchen and a long marble counter, while the first-floor dining room is smaller and more intimate. A cocktail bar occupies the top floor. Reserve through the restaurant's website, with tailored menus available for groups of more than ten.
+quickAnswer: >-
+  Kubaba is a Mediterranean and Levantine restaurant at 3 Rue Gomboust in the
+  first arrondissement of Paris, near Pyramides and Opéra métro stations. The
+  ground floor has an open kitchen and a long marble counter, while the
+  first-floor dining room is smaller and more intimate. A cocktail bar occupies
+  the top floor. Reserve through the restaurant's website, with tailored menus
+  available for groups of more than ten.
 faq:
   - q: Where is Kubaba in Paris?
-    a: The entrance is at 3 Rue Gomboust in the first arrondissement. Pyramides and Opéra are nearby métro stations.
+    a: >-
+      The entrance is at 3 Rue Gomboust in the first arrondissement. Pyramides
+      and Opéra are nearby métro stations.
   - q: Which floor should I choose for dinner?
-    a: The ground floor seats up to 100. A marble counter surrounds the open kitchen. The more intimate first-floor room accommodates up to 35.
+    a: >-
+      The ground floor seats up to 100. A marble counter surrounds the open
+      kitchen. The more intimate first-floor room accommodates up to 35.
   - q: Does it serve lunch or brunch?
-    a: Yes. Kubaba serves lunch and dinner every day, with brunch at weekends.
+    a: 'Yes. Kubaba serves lunch and dinner every day, with brunch at weekends.'
   - q: What comes with the malka bread?
-    a: It comes with feta and olive cream, tahini mixed with miso, and zhoug.
+    a: 'It comes with feta and olive cream, tahini mixed with miso, and zhoug.'
   - q: Can I arrange a meal for a large group?
-    a: For groups of more than ten, the restaurant offers a choice of tailored menus. Private events can accommodate up to 150 standing guests or 160 seated diners.
+    a: >-
+      For groups of more than ten, the restaurant offers a choice of tailored
+      menus. Private events can accommodate up to 150 standing guests or 160
+      seated diners.
 aiGenerated: true
 updatedDate: '2026-12-27'
 place:
   id: ChIJfxqlh-pv5kcRsFcUrkBL7BQ
   name: Kubaba
-  address: 3 Rue Gomboust, 75001 Paris, France
+  address: '3 Rue Gomboust, 75001 Paris, France'
   rating: 4.8
-  userRatingsTotal: 1359
-  googleMapsUrl: https://maps.google.com/?cid=1507662716432832432&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 1363
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1507662716432832432&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.867216
   lng: 2.3330034

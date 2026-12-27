@@ -1,43 +1,70 @@
 ---
-title: 'Parada Torres, Mercat de Santa Caterina (Barcelona): What to Order & When to Go'
-description: Parada Torres in Barcelona's Mercat de Santa Caterina serves Catalina's cannelloni and market prawns. Many tables go to diners in order of arrival.
+title: >-
+  Parada Torres, Mercat de Santa Caterina (Barcelona): What to Order & When to
+  Go
+description: >-
+  Parada Torres in Barcelona's Mercat de Santa Caterina serves Catalina's
+  cannelloni and market prawns. Many tables go to diners in order of arrival.
 country: Spain
 region: Barcelona
 category: restaurant
 pubDate: '2026-07-29'
 heroImage:
-  url: https://fastly.4sqi.net/img/general/original/5091439_qWXBvKS1-KO3Bxj8v-X27kZIn7uu-n3IT5NpXX_RxlU.jpg
+  url: >-
+    https://fastly.4sqi.net/img/general/original/5091439_qWXBvKS1-KO3Bxj8v-X27kZIn7uu-n3IT5NpXX_RxlU.jpg
   credit: 'Photo: Foursquare user content (Parada Torres)'
   license: foursquare
-  source: https://foursquare.com/v/6a16c956345c747e9a3dbfa7
+  source: 'https://foursquare.com/v/6a16c956345c747e9a3dbfa7'
   focus:
     x: 50
-    y: 45
+    'y': 45
 tags:
   - barcelona
   - local restaurant
-quickAnswer: Parada Torres is a market bar and restaurant at Mercat de Santa Caterina, Avinguda de Francesc Cambó 16, in Barcelona's Ciutat Vella. You can enter from the street or through the market, about five minutes' walk from Jaume I station. Try Grandmother Catalina's cannelloni or the small market prawns. The restaurant also serves dinner. Some tables can be reserved online, while much of the restaurant seats people in order of arrival.
+quickAnswer: >-
+  Parada Torres is a market bar and restaurant at Mercat de Santa Caterina,
+  Avinguda de Francesc Cambó 16, in Barcelona's Ciutat Vella. You can enter from
+  the street or through the market, about five minutes' walk from Jaume I
+  station. Try Grandmother Catalina's cannelloni or the small market prawns. The
+  restaurant also serves dinner. Some tables can be reserved online, while much
+  of the restaurant seats people in order of arrival.
 faq:
   - q: Where do I enter Parada Torres?
-    a: There's a direct entrance from the street at Mercat de Santa Caterina, Avinguda de Francesc Cambó 16. You can also come in from inside the market.
+    a: >-
+      There's a direct entrance from the street at Mercat de Santa Caterina,
+      Avinguda de Francesc Cambó 16. You can also come in from inside the
+      market.
   - q: Can I book a table?
-    a: Some tables are available to reserve online. Much of the restaurant takes diners in order of arrival, so a full booking calendar needn't rule out a visit.
+    a: >-
+      Some tables are available to reserve online. Much of the restaurant takes
+      diners in order of arrival, so a full booking calendar needn't rule out a
+      visit.
   - q: Is it a place for dinner?
-    a: Yes. The kitchen has a separate evening service. A morning visit would be too early.
+    a: >-
+      Yes. The kitchen has a separate evening service. A morning visit would be
+      too early.
   - q: Is there somewhere to sit for a leisurely meal?
-    a: There are high and low tables as well as a counter. The restaurant also has a terrace.
+    a: >-
+      There are high and low tables as well as a counter. The restaurant also
+      has a terrace.
   - q: What should I order?
-    a: Look for Grandmother Catalina's cannelloni, lightly vinegared anchovies and the small prawns called gambitas de cristal. Guía Repsol also picked out the macaroni with assorted cured-meat trimmings in April 2026.
+    a: >-
+      Look for Grandmother Catalina's cannelloni, lightly vinegared anchovies
+      and the small prawns called gambitas de cristal. Guía Repsol also picked
+      out the macaroni with assorted cured-meat trimmings in April 2026.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
 place:
   id: ChIJNxb70xqjpBIRROR-36JmJSs
   name: Parada Torres
-  address: Mercat de Santa Caterina – Parada Torres, Av. de Francesc Cambó, 16, Ciutat Vella, 08003 Barcelona, Spain
+  address: >-
+    Mercat de Santa Caterina – Parada Torres, Av. de Francesc Cambó, 16, Ciutat
+    Vella, 08003 Barcelona, Spain
   rating: 4.6
-  userRatingsTotal: 1884
-  googleMapsUrl: https://maps.google.com/?cid=3109003967489565764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 1915
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=3109003967489565764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.3865956
   lng: 2.1783382

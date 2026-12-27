@@ -1,6 +1,8 @@
 ---
 title: 'NÔM: Where to Eat in Ho Chi Minh City'
-description: NÔM in Ho Chi Minh City serves 15 Vietnamese courses over about two and a half to three hours. Guests carry a paper passport between stages of the meal.
+description: >-
+  NÔM in Ho Chi Minh City serves 15 Vietnamese courses over about two and a half
+  to three hours. Guests carry a paper passport between stages of the meal.
 country: Vietnam
 region: Ho Chi Minh City
 category: restaurant
@@ -8,18 +10,30 @@ pubDate: '2026-07-29'
 tags:
   - ho chi minh city
   - local restaurant
-quickAnswer: NÔM is a Vietnamese tasting-menu restaurant at 53 Trần Nhật Duật in Tân Định Ward, Ho Chi Minh City. Chef Chris Fong serves 15 courses over about two and a half to three hours, with guests moving from room to room during dinner. Each person must order at least one set menu. The restaurant recommends reserving through TableCheck, and dietary requests need at least 72 hours' notice.
+quickAnswer: >-
+  NÔM is a Vietnamese tasting-menu restaurant at 53 Trần Nhật Duật in Tân Định
+  Ward, Ho Chi Minh City. Chef Chris Fong serves 15 courses over about two and a
+  half to three hours, with guests moving from room to room during dinner. Each
+  person must order at least one set menu. The restaurant recommends reserving
+  through TableCheck, and dietary requests need at least 72 hours' notice.
 faq:
   - q: Where is NÔM in Ho Chi Minh City?
     a: At 53 Trần Nhật Duật in Tân Định Ward.
   - q: How long does dinner take?
-    a: Allow about two and a half to three hours for the 15 courses. In December 2026, Esquire Vietnam described guests carrying a paper passport from one stage of dinner to the next.
+    a: >-
+      Allow about two and a half to three hours for the 15 courses. In December
+      2026, Esquire Vietnam described guests carrying a paper passport from one
+      stage of dinner to the next.
   - q: Can two people share a single tasting menu?
     a: No. Everyone has to order at least one set menu of their own.
   - q: How far ahead should I mention dietary needs or cancel?
-    a: Give at least 72 hours' notice for dietary requests. To qualify for a full refund, cancel more than 72 hours before the original reservation time.
-  - q: Is there a dress code, and can I bring young children?
-    a: There's no formal dress code. NÔM advises against bringing children under ten.
+    a: >-
+      Give at least 72 hours' notice for dietary requests. To qualify for a full
+      refund, cancel more than 72 hours before the original reservation time.
+  - q: 'Is there a dress code, and can I bring young children?'
+    a: >-
+      There's no formal dress code. NÔM advises against bringing children under
+      ten.
 aiGenerated: true
 draft: false
 photoless: true
@@ -27,10 +41,11 @@ updatedDate: '2026-12-27'
 place:
   id: ChIJBXnLukwpdTER55hjwySd-9w
   name: NÔM Cultural Dining
-  address: 53 Đ. Trần Nhật Duật, Tân Định, Hồ Chí Minh 71008, Vietnam
+  address: '53 Đ. Trần Nhật Duật, Tân Định, Hồ Chí Minh 71008, Vietnam'
   rating: 4.9
-  userRatingsTotal: 487
-  googleMapsUrl: https://maps.google.com/?cid=15923493688720988391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 490
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=15923493688720988391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 10.7940484
   lng: 106.68962719999999

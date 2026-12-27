@@ -1,6 +1,10 @@
 ---
-title: 'Miniatur Wunderland: Hamburg Travel Guide (4.8★)'
-description: Miniatur Wunderland is the world's largest model railway, filling several floors of a red-brick warehouse at Kehrwieder 2 in Hamburg's Speicherstadt, a short walk from Baumwall U-Bahn (U3). 4.8★ (115,062 reviews). What visitors say, hours, and tips.
+title: 'Miniatur Wunderland: Hamburg Travel Guide (4.9★)'
+description: >-
+  Miniatur Wunderland is the world's largest model railway, filling several
+  floors of a red-brick warehouse at Kehrwieder 2 in Hamburg's Speicherstadt, a
+  short walk from Baumwall U-Bahn (U3). 4.9★ (116,940 reviews). What visitors
+  say, hours, and tips.
 country: Germany
 region: Hamburg
 category: attraction
@@ -23,8 +27,8 @@ place:
   id: ChIJ4ddwbASPsUcRuhjNLkHPTqc
   name: Miniatur Wunderland
   address: 'Kehrwieder 2/Block D, 20457 Hamburg, Germany'
-  rating: 4.8
-  userRatingsTotal: 115062
+  rating: 4.9
+  userRatingsTotal: 116940
   googleMapsUrl: >-
     https://maps.google.com/?cid=12055801131382413498&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -105,7 +109,7 @@ faq:
       HafenCity.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-02'
+updatedDate: '2026-12-27'
 ---
 ## Thousands of tiny lives under one roof
 

@@ -1,6 +1,6 @@
 ---
 title: 'Notre-Dame Cathedral of Paris: Travel Guide'
-description: Notre-Dame reopened to visitors in December 2024 after the 2019 fire and restoration, and it's once again one of the most-visited sights in Paris, so aim for the doors right at opening (7:50am weekdays, 8:15am weekends) or, on Thursdays, take advantage of the extended 10pm hours.
+description: Notre-Dame reopened to visitors in December 2024 after the 2019 fire and restoration, and it's once again one of the most-visited sights in Paris, so aim for the doors right at opening or, on Thursdays, take advantage of the extended 10pm hours.
 country: France
 region: Paris
 category: attraction
@@ -23,7 +23,7 @@ place:
   name: Notre-Dame Cathedral of Paris
   address: '6 Parvis Notre-Dame - Pl. Jean-Paul II, 75004 Paris, France'
   rating: 4.7
-  userRatingsTotal: 102742
+  userRatingsTotal: 104911
   googleMapsUrl: >-
     https://maps.google.com/?cid=3909157082539624077&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -31,12 +31,12 @@ place:
   lng: 2.3499021
   phone: +33 1 42 34 56 10
   openingHours:
-    - 'Monday: 7:50 AM – 7:00 PM'
-    - 'Tuesday: 7:50 AM – 7:00 PM'
-    - 'Wednesday: 7:50 AM – 7:00 PM'
-    - 'Thursday: 7:50 AM – 10:00 PM'
-    - 'Friday: 7:50 AM – 7:00 PM'
-    - 'Saturday: 8:15 AM – 7:30 PM'
+    - 'Monday: 7:55 AM – 7:00 PM'
+    - 'Tuesday: 7:55 AM – 7:00 PM'
+    - 'Wednesday: 7:55 AM – 7:00 PM'
+    - 'Thursday: 7:55 AM – 10:00 PM'
+    - 'Friday: 7:55 AM – 7:00 PM'
+    - 'Saturday: 8:25 AM – 7:30 PM'
     - 'Sunday: 8:15 AM – 7:30 PM'
   busyness:
     updated: 2026-08-02T00:00:00.000Z
@@ -62,12 +62,12 @@ place:
 tags:
   - paris
   - Notre-Dame Cathedral
-quickAnswer: Notre-Dame reopened to visitors in December 2024 after the 2019 fire and restoration, and it's once again one of the most-visited sights in Paris, so aim for the doors right at opening (7:50am weekdays, 8:15am weekends) or, on Thursdays, take advantage of the extended 10pm hours. Weekend mornings between 8:15am and 10am are the calmest window; avoid 11am–6pm on Saturdays and Sundays when queues stretch across the parvis. Entry to the nave is free, and you'll want 45 minutes to an hour inside plus time to circle the exterior.
+quickAnswer: Notre-Dame reopened to visitors in December 2024 after the 2019 fire and restoration, and it's once again one of the most-visited sights in Paris, so aim for the doors right at opening or, on Thursdays, take advantage of the extended 10pm hours. Weekend mornings right after opening are the calmest window; avoid 11am–6pm on Saturdays and Sundays when queues stretch across the parvis. Entry to the nave is free, and you'll want 45 minutes to an hour inside plus time to circle the exterior.
 faq:
   - q: Do I need to book tickets in advance?
     a: No. Entry is free and you can always join the queue without a booking, or reserve a free time slot online beforehand. The towers are a separate visit with timed tickets sold online only, and the treasury inside the cathedral charges admission.
   - q: What's the quietest time to visit?
-    a: On weekdays it stays relatively calm all day, from opening at 7:50am until closing (7pm, or 10pm on Thursdays). On weekends the only real quiet window is 8:15am–10am, right after opening — after 11am, queues build until around 6pm.
+    a: 'On weekdays it stays relatively calm all day, from opening at 7:55am until closing (7pm, or 10pm on Thursdays). On weekends the only real quiet window is right after opening: after 11am, queues build until around 6pm.'
   - q: How long should I plan for the visit?
     a: Budget 45 minutes to an hour for the interior, plus extra time to walk around the outside and see the flying buttresses from the Left Bank quays.
   - q: What's the closest metro station?
@@ -98,7 +98,7 @@ Outside, look up at the gargoyles and chimeras along the roofline, the originals
 
 ## When to go
 
-Opening hours vary by day, with some evenings staying open later, a good option if you want to see the interior lit for evening and avoid the daytime crush. Weekend hours run a bit differently, so it's worth checking before you go. Crowd patterns are predictable here: weekday mornings through early evening stay manageable, but on Saturdays and Sundays the calm window is narrow, really just the first couple of hours after opening, before things fill in hard from 11am to 6pm. If a weekend visit is your only option, get there right at opening.
+Opening hours vary by day, and on Thursdays the doors stay open until 10pm, a good option if you want to see the interior lit at night and avoid the daytime crush. Crowd patterns are predictable here: on weekdays the quietest stretch is 8am to 10am and the busiest is 1pm to 4pm, while on Saturdays and Sundays the calm window is narrow, really just the first couple of hours after opening, before things fill in hard from 11am to 6pm. If a weekend visit is your only option, get there right at opening.
 
 ## How to visit like a local
 

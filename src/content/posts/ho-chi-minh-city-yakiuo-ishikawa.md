@@ -1,6 +1,9 @@
 ---
 title: 'Yakiuo Ishikawa: Ho Chi Minh City Travel Guide'
-description: Yakiuo Ishikawa in Ho Chi Minh City serves Japanese barbecue with sashimi-grade seafood. The original Thái Văn Lung branch has two private rooms.
+description: >-
+  Yakiuo Ishikawa in Ho Chi Minh City serves Japanese barbecue with
+  sashimi-grade seafood. The original Thái Văn Lung branch has two private
+  rooms.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy
@@ -12,32 +15,49 @@ heroImage:
   source: 'editor-original — Yakiuo Ishikawa Saigon entrance, Thai Van Lung, District 1'
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery: []
 tags:
   - ho chi minh city
   - local restaurant
-quickAnswer: Yakiuo Ishikawa is a Japanese seafood grill at 38 Thái Văn Lung in Ho Chi Minh City's Sài Gòn Ward, about nine minutes on foot from Ba Son station. It takes the Japanese tradition of yakiniku and puts sashimi-grade seafood on the grill in place of meat. The original branch has counter seats, tables and two private rooms. Book through TableCheck under Yakiuo Ishikawa Saigon.
+quickAnswer: >-
+  Yakiuo Ishikawa is a Japanese seafood grill at 38 Thái Văn Lung in Ho Chi Minh
+  City's Sài Gòn Ward, about nine minutes on foot from Ba Son station. It takes
+  the Japanese tradition of yakiniku and puts sashimi-grade seafood on the grill
+  in place of meat. The original branch has counter seats, tables and two
+  private rooms. Book through TableCheck under Yakiuo Ishikawa Saigon.
 faq:
   - q: Where is the original Yakiuo Ishikawa in Ho Chi Minh City?
-    a: It's at 38 Thái Văn Lung in Sài Gòn Ward, about nine minutes' walk from Ba Son station. The other branch is at 79 Xuân Thủy in Thảo Điền.
+    a: >-
+      It's at 38 Thái Văn Lung in Sài Gòn Ward, about nine minutes' walk from Ba
+      Son station. The other branch is at 79 Xuân Thủy in Thảo Điền.
   - q: What goes on the grill?
-    a: The restaurant uses seafood of a quality suitable for sashimi in place of the meat traditionally used for yakiniku.
+    a: >-
+      The restaurant uses seafood of a quality suitable for sashimi in place of
+      the meat traditionally used for yakiniku.
   - q: What's the signature rice bowl?
-    a: In November 2024 the restaurant singled out its Aburi Otoro Don, a bowl of rice topped with seared fatty tuna belly.
+    a: >-
+      In November 2024 the restaurant singled out its Aburi Otoro Don, a bowl of
+      rice topped with seared fatty tuna belly.
   - q: How do I reserve a private room?
-    a: The Thái Văn Lung branch has two private rooms and takes online reservations through TableCheck. For a private room at Thảo Điền, contact the branch by email or phone. The minimum there is four guests.
+    a: >-
+      The Thái Văn Lung branch has two private rooms and takes online
+      reservations through TableCheck. For a private room at Thảo Điền, contact
+      the branch by email or phone. The minimum there is four guests.
   - q: Can I bring young children?
-    a: Yes. The Thái Văn Lung restaurant welcomes preschool children, accommodates pushchairs and is smoke-free.
+    a: >-
+      Yes. The Thái Văn Lung restaurant welcomes preschool children,
+      accommodates pushchairs and is smoke-free.
 aiGenerated: true
 updatedDate: '2026-12-27'
 place:
   id: ChIJm2HwIwAvdTEROBjNeKjzFyU
   name: Yakiuo Ishikawa Saigon
-  address: 38 Thái Văn Lung, Sài Gòn, Hồ Chí Minh 700000, Vietnam
+  address: '38 Thái Văn Lung, Sài Gòn, Hồ Chí Minh 700000, Vietnam'
   rating: 4.9
-  userRatingsTotal: 1113
-  googleMapsUrl: https://maps.google.com/?cid=2672872808774441016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  userRatingsTotal: 1117
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=2672872808774441016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 10.780332999999999
   lng: 106.703633

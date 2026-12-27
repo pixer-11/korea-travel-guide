@@ -29,7 +29,7 @@ place:
   name: Fort Aguada
   address: 'Fort Aguada Rd, Aguada Fort Area, Candolim, Goa 403515, India'
   rating: 4.2
-  userRatingsTotal: 112862
+  userRatingsTotal: 113289
   googleMapsUrl: >-
     https://maps.google.com/?cid=11782391001671891740&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -46,18 +46,40 @@ place:
 tags:
   - goa
   - top attraction
-quickAnswer: Fort Aguada sits on the headland above Sinquerim beach at the mouth of the Mandovi River, about 30–40 minutes by taxi from Dabolim/Goa airport and 15 minutes from Panaji. Go at opening time at 9:30am to avoid the tour-bus crush, and budget 1–1.5 hours to walk the ramparts and lighthouse area. It's a genuinely well-visited landmark, not a secret, so plan around the crowds rather than expecting solitude.
+quickAnswer: >-
+  Fort Aguada sits on the headland above Sinquerim beach at the mouth of the
+  Mandovi River, about 30–40 minutes by taxi from Dabolim/Goa airport and 15
+  minutes from Panaji. Go at opening time at 9:30am to avoid the tour-bus crush,
+  and budget 1–1.5 hours to walk the ramparts and lighthouse area. It's a
+  genuinely well-visited landmark, not a secret, so plan around the crowds
+  rather than expecting solitude.
 faq:
   - q: How do I get to Fort Aguada without a car?
-    a: Take a taxi or app-based cab from anywhere in North Goa. It's about 30–40 minutes from Dabolim airport and 15–20 minutes from Panaji. Renting a scooter is also common if you're staying in Candolim, Calangute, or Sinquerim, all a short ride away.
+    a: >-
+      Take a taxi or app-based cab from anywhere in North Goa. It's about 30–40
+      minutes from Dabolim airport and 15–20 minutes from Panaji. Renting a
+      scooter is also common if you're staying in Candolim, Calangute, or
+      Sinquerim, all a short ride away.
   - q: How much time should I set aside?
-    a: Plan for 60–90 minutes to walk the ramparts and lighthouse area at an unhurried pace, plus extra time if you want to visit the separate Aguad Port & Jail Complex or walk down to Sinquerim beach afterwards.
+    a: >-
+      Plan for 60–90 minutes to walk the ramparts and lighthouse area at an
+      unhurried pace, plus extra time if you want to visit the separate Aguad
+      Port & Jail Complex or walk down to Sinquerim beach afterwards.
   - q: When is it least crowded?
-    a: Right at opening in the morning is your best bet for smaller crowds; late afternoon near sunset looks the most beautiful but is also the busiest window, since it draws the same crowd chasing the same light.
+    a: >-
+      Right at opening in the morning is your best bet for smaller crowds; late
+      afternoon near sunset looks the most beautiful but is also the busiest
+      window, since it draws the same crowd chasing the same light.
   - q: Is there an entry fee?
-    a: Yes, there's a modest ticketed entry fee typical of government-maintained monuments in India. Carry small cash since card payment isn't always reliable at the gate, and check current rates locally as they can change.
+    a: >-
+      Yes, there's a modest ticketed entry fee typical of government-maintained
+      monuments in India. Carry small cash since card payment isn't always
+      reliable at the gate, and check current rates locally as they can change.
   - q: What else is nearby?
-    a: Sinquerim beach sits right below the fort, and the Taj Fort Aguada resort occupies part of the old fort grounds. Candolim and Calangute beaches are a short drive north if you want to extend the day.
+    a: >-
+      Sinquerim beach sits right below the fort, and the Taj Fort Aguada resort
+      occupies part of the old fort grounds. Candolim and Calangute beaches are
+      a short drive north if you want to extend the day.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-27'
