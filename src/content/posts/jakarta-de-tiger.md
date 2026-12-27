@@ -1,61 +1,48 @@
 ---
 title: 'De Tiger: Jakarta Travel Guide'
-description: De Tiger is a hidden bar inside House of Tugu in Kota Tua, Jakarta's old Dutch-colonial quarter, built around the era when Batavia was one of the world's busiest ports.
+description: De Tiger is a speakeasy in Jakarta’s Old Town with cocktails inspired by the spice trade, a collection of antiques and a programme of jazz and DJ sets.
 country: Indonesia
 region: Jakarta
 category: hidden-gem
 pubDate: '2026-10-05'
 tags:
   - jakarta
-  - new & trending
-quickAnswer: De Tiger is a hidden bar inside House of Tugu in Kota Tua, Jakarta's old Dutch-colonial quarter, built around the era when Batavia was one of the world's busiest ports. Pair it with a late-afternoon walk around Fatahillah Square, and confirm opening hours and reservations directly with House of Tugu before you go, as the bar is recently opened.
+  - hidden gem
+quickAnswer: De Tiger is a speakeasy inside House of Tugu Jakarta at 26 Jalan Kali Besar Barat, Roa Malaka, in West Jakarta’s Tambora district. A one-eyed Javanese tiger inspired the bar, and several cocktails evoke the old spice routes. The hotel takes reservations via WhatsApp.
 faq:
   - q: Where exactly is De Tiger?
-    a: It is a hidden bar inside House of Tugu in Kota Tua, Jakarta's old town, within walking distance of Fatahillah Square. Ask House of Tugu how to find the entrance.
-  - q: How do I get to De Tiger by public transport?
-    a: Take the KRL Commuterline to Jakarta Kota Station or TransJakarta Corridor 1 to Kota, then walk into the old town. Grab and Gojek are easiest for getting home at night.
-  - q: Do I need a reservation, and what are the opening hours?
-    a: The bar opened recently. Check with House of Tugu directly about hours and reservations before you go.
-  - q: How long should I plan for?
-    a: An hour or two at the bar. Add a couple of hours beforehand for Fatahillah Square, the Jakarta History Museum and the Wayang Museum.
-  - q: What else is nearby?
-    a: Fatahillah Square, the Jakarta History Museum, the Wayang Museum, Café Batavia and Sunda Kelapa harbour with its pinisi schooners.
+    a: Inside House of Tugu Jakarta at 26 Jalan Kali Besar Barat, Roa Malaka, Tambora, in West Jakarta’s Old Town.
+  - q: How do I reserve a table?
+    a: Contact House of Tugu Jakarta via WhatsApp. The hotel handles both enquiries and reservations.
+  - q: Which cocktails are inspired by the spice routes?
+    a: In August 2026, the selection included Gujarat, Hadrami, Nagasaki and Siam. The bar arranges its drinks in thematic chapters.
+  - q: Is there live music?
+    a: The programme announced in June 2026 included upbeat live jazz as well as contemporary DJ sets.
+  - q: How do I reach the Old Town by train?
+    a: From Jakarta Kota station, take Jalan Lada into the Old Town. The hotel itself is on Jalan Kali Besar Barat.
 aiGenerated: true
 photoless: true
+updatedDate: '2026-12-27'
 ---
 
-## A bar that drinks to Batavia
+Merem, a one-eyed Javanese tiger, is central to the story of De Tiger, the Far East speakeasy at House of Tugu Jakarta in the Old Town. The bar also draws on Batavia’s trading history and the family heritage of House of Tugu. The hotel announced 26 June 2026 as the opening date for the bar, which occupies a building dating from the colonial era.
 
-Kota Tua is where Jakarta began as a port. In 1619 the Dutch East India Company (VOC) made Batavia its Asian headquarters, and for generations ships bound for the spice and trade routes crowded the harbour at Sunda Kelapa, a short way north.
+## A cocktail list in chapters
 
-De Tiger takes that period as its whole premise. It is a hidden bar inside House of Tugu, designed to put you back in the years when this harbour town ranked among the busiest ports on earth. The name is Dutch, "the tiger", and it points straight at that colonial-era setting.
+House of Tugu divides the drinks menu into themed chapters. Its June 2026 introduction to De Tiger opened with the cocktail 100 Karung Kopi.
 
-## Kota Tua around the door
+In August 2026, Indonesia Expat highlighted four cocktails inspired by historic spice trade routes, Gujarat, Hadrami, Nagasaki and Siam.
 
-The bar sits among the old quarter's landmarks, so the drink works best as the last stop of a walk. Within easy walking distance of each other:
+For Christmas 2026, De Tiger served a limited-edition cocktail called Yuletide Rouge. It combined kecombrang-infused gin with tropical vermouth, cranberry and kaffir lime, finished with a rosemary garnish.
 
-- **Fatahillah Square**, the cobbled plaza at the centre of the old town
-- **Jakarta History Museum** (Museum Fatahillah), in the former Batavia town hall
-- **Wayang Museum**, on the square's west side, devoted to Indonesian puppetry
-- **Café Batavia**, the colonial-era café facing the square
-- **Sunda Kelapa harbour**, where traditional pinisi schooners still moor
+## Old Batavia and live jazz
 
-Arriving in daylight lets you see the facades and the square before you head inside. Most museums here close in the afternoon, so do them first and keep the bar for the evening.
+The interior of the colonial-era heritage building combines a collection of antiques with decorative elements inspired by the historic meeting of Eastern and Western cultures. House of Tugu describes the intimate atmosphere as a tribute to the stories and cultural influences of Old Batavia.
 
-## Getting to Kota Tua
+The hotel’s June 2026 programme included upbeat live jazz and contemporary DJ sets.
 
-Rail is the simplest route. **Jakarta Kota Station**, the terminus of the KRL Commuterline from central Jakarta, opens onto the edge of the old town. The station building itself is a 1920s Art Deco landmark.
+## Finding House of Tugu
 
-**TransJakarta Corridor 1** runs along Jalan Thamrin and Jalan Sudirman and ends at Kota. Traffic in north Jakarta can be slow at rush hour, so the train usually beats a car. For the ride home after dark, Grab and Gojek both pick up across Kota Tua; set your pin on the House of Tugu address rather than the square.
+House of Tugu Jakarta takes enquiries and reservations for De Tiger via WhatsApp. The hotel’s dining page lists the bar as open every day, Mondays included.
 
-## Finding De Tiger without fuss
-
-A hidden bar rewards a little planning. De Tiger is recently opened, and hours, reservations and entry rules for new venues in Jakarta change often. Contact House of Tugu or check its official channels before travelling, and ask how to locate the entrance once you arrive.
-
-- **Book or ask first.** Small concept bars fill up, and a reservation spares you a wasted trip across the city.
-- **Dress smart-casual.** Tugu properties lean on period character, and beach shorts look out of place.
-- **Read the bill.** Upscale Jakarta venues commonly add service charge and tax, so check before adding a tip.
-- **Ask about payment.** Cards and QRIS mobile payments are widespread in the city, but confirm at the bar.
-- **Respect the theme.** Staff can usually tell you the Batavia stories behind the place; asking is part of the experience.
-
-Allow an hour or two inside, longer if you pair it with dinner. See the menu at the bar for current prices.
+The hotel is at 26 Jalan Kali Besar Barat in Roa Malaka, in West Jakarta’s Tambora district. If you’re arriving by train, Jalan Lada leads into the Old Town from Jakarta Kota station.

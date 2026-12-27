@@ -1,53 +1,43 @@
 ---
 lang: es
 slug: madrid-osa
-srcHash: '597595881085'
+srcHash: 'ff0634ac3648'
 title: 'OSA: Dónde comer en Madrid'
-description: OSA es el restaurante madrileño que los chefs Jorge Muñoz y Sara Peral abrieron tras años en Mugaritz, y hoy es una de las mesas más difíciles y comentadas de conseguir en la ciudad.
-quickAnswer: OSA es el restaurante madrileño que los chefs Jorge Muñoz y Sara Peral abrieron tras años en Mugaritz, y hoy es una de las mesas más difíciles y comentadas de conseguir en la ciudad. Reserva con toda la antelación que permita el sistema del restaurante y confirma de nuevo tu reserva y el horario vigente directamente con OSA antes de ir, ya que la demanda y los horarios cambian rápido en un restaurante tan solicitado.
+description: OSA sirve dos menús degustación, de 6 a 8 y de 16 a 18 pases, en un chalé de dos plantas de Madrid. Los jueves también se puede elegir el cocido madrileño.
+quickAnswer: OSA es un restaurante de menús degustación en la calle de la Ribera del Manzanares, 123, en la colonia del Manzanares de Madrid. En invierno de 2026 ofrecía un menú de 6 a 8 pases y otro de 16 a 18, además del cocido madrileño los jueves. No hay menú vegetariano ni vegano. Reserve para entre una y seis personas en la web del restaurante o contacte directamente con OSA para otras reservas.
 faq:
-  - q: ¿Con cuánta antelación debo reservar en OSA?
-    a: Lo antes posible, idealmente en el momento en que tengas fechas de viaje a Madrid confirmadas. Es una de las aperturas más comentadas de la ciudad en los últimos tiempos, y las mesas de chefs con trayectoria en Mugaritz suelen reservarse con mucha antelación.
-  - q: ¿Qué tipo de comida sirve OSA?
-    a: Espera una experiencia de autor tipo menú degustación, arraigada en ingredientes españoles pero moldeada por el enfoque más experimental y centrado en la técnica que ambos fundadores desarrollaron en Mugaritz, en lugar de una carta clásica de tapas.
-  - q: ¿Necesito hablar español para reservar o cenar allí?
-    a: No necesariamente; muchos de los restaurantes más solicitados de Madrid gestionan las reservas online y cuentan con personal acostumbrado a atender a comensales internacionales. Aun así, revisa las opciones de idioma de la plataforma de reservas al hacer tu reserva.
-  - q: ¿Debo confirmar el horario antes de ir?
-    a: 'Sí: consulta el sitio web oficial de OSA o su canal de reservas poco antes de tu visita. Los horarios y las ventanas de reserva en restaurantes nuevos y muy demandados pueden cambiar a medida que evoluciona el ritmo de la cocina.'
-  - q: ¿Se puede entrar en OSA sin reserva?
-    a: En la práctica, trátalo como un restaurante solo con reserva. Dada su popularidad, presentarse sin reserva conlleva un riesgo real de que te rechacen, especialmente en las noches de fin de semana.
+  - q: ¿Dónde está exactamente OSA?
+    a: Ocupa un chalé de dos plantas en el número 123 de la calle de la Ribera del Manzanares, en la colonia del Manzanares de Madrid.
+  - q: ¿Cuántos pases tiene el menú degustación?
+    a: En invierno de 2026, el corto tenía de 6 a 8 pases y el completo, de 16 a 18. A ambos se les pueden añadir platos de la carta.
+  - q: ¿Cuándo se puede probar el cocido madrileño?
+    a: En invierno de 2026 se ofrecía exclusivamente los jueves, con sopa, verduras y carnes.
+  - q: ¿Hay menú vegetariano?
+    a: OSA no ofrece menú vegetariano ni vegano.
+  - q: ¿Puedo reservar para una persona o ir con niños?
+    a: Se admiten reservas a partir de un comensal. El restaurante recomienda que los niños tengan al menos 12 años.
 ---
 
-## Por qué OSA importa ahora mismo
+OSA ocupa un chalé de dos plantas en el número 123 de la calle de la Ribera del Manzanares, en la colonia del Manzanares de Madrid. En invierno de 2026 ofrecía dos menús degustación y, los jueves, un menú dedicado al cocido madrileño.
 
-Pregúntale a cualquiera que haya seguido la escena gastronómica de Madrid en los últimos años cuál fue la apertura que realmente cambió la conversación, y OSA sale a relucir enseguida. Jorge Muñoz y Sara Peral se formaron ambos en Mugaritz, el templo vasco de la experimentación culinaria a las afueras de San Sebastián, y cuando montaron su propia cocina en la capital, las expectativas ya eran altas.
+## Cómo elegir entre los dos menús degustación
 
-Lo que vino después no fue un crecimiento tranquilo y gradual: OSA llegó como uno de los auténticos restaurantes de moda de la ciudad, de esos de los que se habla en la barra de otros restaurantes.
+En la versión inglesa de su web, OSA anunciaba de 6 a 8 pases para el menú «Moderate experience» y de 16 a 18 para el «Full experience».
 
-Esa trayectoria importa porque anticipa el espíritu de lo que te vas a encontrar, incluso antes de sentarte a la mesa: una cocina moldeada por una filosofía que empuja los ingredientes y las técnicas españolas hacia territorios inesperados, en lugar de repetir la comodidad de un bar de tapas. Se va a OSA no por un plato rápido y una caña, sino por una comida meditada y de autor.
+OSA permite añadir platos de la carta a cualquiera de sus menús, incluido el del cocido. Todos los comensales de una misma mesa deben elegir de antemano el mismo menú. Si reserva para un grupo, consulte las restricciones alimentarias de sus acompañantes antes de elegir. OSA no dispone de menú vegetariano ni vegano.
 
-## Cómo llegar
+## Los jueves de cocido
 
-OSA se encuentra en pleno Madrid y, como la mayoría de los restaurantes de referencia en el centro de la ciudad, es perfectamente accesible en metro o a pie desde los barrios circundantes, con los taxis y las apps de VTC como alternativa sencilla si vienes de más lejos o prefieres no lidiar con transbordos después de cenar. Como la dirección exacta y la salida de metro más cercana son el tipo de detalle que es fácil equivocar de segunda mano, busca la dirección actual de OSA en Google Maps o en la web del propio restaurante justo antes de salir del hotel: trátalo como el primer paso de la noche, no como algo secundario.
+El menú de los jueves incluía entremeses, sopa, verduras y carnes. Según el horario publicado por OSA, hay servicio de comidas y cenas de miércoles a sábado. Si quiere probar el cocido madrileño, reserve para un jueves.
 
-## Qué esperar en la mesa
+## Reservas individuales y de grupo
 
-No vayas con la idea de un guion fijo y conocido. Los restaurantes con personal formado en Mugaritz suelen construir experiencias tipo menú degustación en las que la propia secuencia de platos forma parte de la narrativa, un despliegue pausado en lugar de una carta impresa de la que se pide directamente. Espera que la cocina se apoye en producto español de temporada tratado con técnicas propias de esa escuela más experimental, que interroga el ingrediente.
+La web de OSA remite a TheFork para las reservas de uno a seis comensales. Para grupos más grandes u otro tipo de reserva, contacte directamente con el restaurante por correo electrónico o teléfono. Cada reserva tiene su propia política de cancelación. La web también ofrece en inglés los menús, las condiciones de reserva y los horarios.
 
-Más allá de eso, resiste la tentación de buscar una carta filtrada en internet y fijar expectativas: los locales de autor como este cambian los platos según la temporada y el mercado, y anclarse a detalles concretos antes incluso de confirmar la fecha de tu mesa es una buena forma de llevarse un chasco cuando los platos que tienes delante ya no coinciden con un menú que ha evolucionado desde entonces.
+OSA recomienda que los niños tengan al menos 12 años. No hay espacio para cochecitos de bebé ni se ofrecen tronas.
 
-## Reservas y horarios
+## Los fundadores y el chef de OSA
 
-Este es el dato práctico más importante sobre OSA: es realmente difícil conseguir mesa. Un restaurante fundado por dos veteranos de Mugaritz que se convirtió de inmediato en una de las aperturas más comentadas de la ciudad no tiene mesas vacías esperando. En el momento en que tengas las fechas de tu viaje a Madrid, ese es el momento de empezar a intentar reservar, no la semana antes.
+Jorge Muñoz y Sara Peral abrieron OSA juntos en 2023. En octubre de 2026, El País informó de que Peral había dejado el proyecto unos meses antes. La Guía Michelin identifica a Muñoz como chef de OSA.
 
-Los sistemas de reserva de restaurantes de moda como este suelen abrir ventanas con semanas o meses de antelación y se llenan en cuestión de días, así que consulta la propia web de OSA o su plataforma de reservas tan pronto como puedas dentro de la planificación de tu viaje, y sé flexible con la noche que consigas si el calendario está muy ajustado.
-
-Antes de cerrar cualquier plan en torno a OSA, confirma directamente con ellos los días y horarios de apertura vigentes: los horarios de un restaurante joven y en plena evolución pueden cambiar a medida que la cocina asienta su ritmo, y nada arruina una noche más rápido que presentarse a un servicio que ha cambiado.
-
-## Cómo visitarlo como un local
-
-Los madrileños que persiguen las mejores aperturas de la ciudad no esperan a que aparezca una mesa por arte de magia: reservan en el instante en que se abren las reservas y tratan esa fecha en el calendario como una cita ineludible. Haz lo mismo: pon una alarma para el momento en que se libere la ventana de reservas de OSA, en lugar de llamar uno o dos días antes.
-
-Cuando llegues, ten en cuenta que los restaurantes de menú degustación en Madrid suelen tener un ritmo pausado y sin prisas; esto no es un sitio para pasar rápido antes de un espectáculo a las 11 de la noche, así que reserva toda la velada en lugar de encajarla entre otros planes. El pago en este tipo de restaurantes es prácticamente siempre con tarjeta, y las convenciones de propina en España hacen que una gran propina adicional no sea obligatoria: redondear la cuenta o dejar una cantidad modesta extra por un servicio realmente excelente es la norma, no el 20% al estilo estadounidense.
-
-El error que más comete el visitante con restaurantes tan demandados como OSA es asumir que una gran reseña implica que se puede entrar sin reserva; aquí, esa suposición probablemente te deje fuera, con el local lleno. Confirma y luego comprométete.
+La Guía Repsol concedió a OSA dos Soles en 2024 y volvió a otorgárselos en 2025.

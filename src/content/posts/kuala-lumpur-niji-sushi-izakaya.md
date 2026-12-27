@@ -1,69 +1,52 @@
 ---
 title: 'NIJI Sushi Izakaya: Where to Eat in Kuala Lumpur'
-description: NIJI Sushi Izakaya is a standalone restaurant on Changkat Bukit Bintang in Kuala Lumpur, billed as Malaysia's first modern sushi izakaya, and it's the one to book if you want air-freighted Japanese fish reworked through a French-trained kitchen.
+description: NIJI Sushi Izakaya in Kuala Lumpur’s Bukit Bintang pairs sushi with Japanese home cooking. Its August 2026 menu included 14 small plates and a tuna trio.
 country: Malaysia
 region: Kuala Lumpur
 category: restaurant
 pubDate: '2026-08-27'
 tags:
   - kuala lumpur
-  - new & trending
-quickAnswer: NIJI Sushi Izakaya is a standalone restaurant on Changkat Bukit Bintang in Kuala Lumpur, billed as Malaysia's first modern sushi izakaya, and it's the one to book if you want air-freighted Japanese fish reworked through a French-trained kitchen. Expect multi-level seating with a terrace rather than a cramped counter, so it suits both a quiet date and a bigger group. Confirm current hours and reserve ahead, since it's a newly opened, fast-trending address.
+  - local restaurant
+quickAnswer: NIJI Sushi Izakaya is a Japanese restaurant at 21 Jalan Mesui in Bukit Bintang, Kuala Lumpur. It combines the relaxed feel of an izakaya with sushi and small dishes for sharing. In August 2026 the menu included 14 home-style small plates and a set of three different cuts of tuna. The Sun’s Ashiqin Ahmad recommends it for a quieter meal in the city centre.
 faq:
-  - q: Where exactly is NIJI Sushi Izakaya located?
-    a: It's a standalone building on Changkat Bukit Bintang in Kuala Lumpur, within walking distance of Bukit Bintang monorail station and Pavilion KL.
-  - q: Do I need a reservation?
-    a: Yes, as a newly opened, trending restaurant with tiered seating and a terrace, tables fill quickly, especially on weekend nights. Book ahead and confirm current hours directly with the restaurant.
-  - q: What kind of food does NIJI serve?
-    a: Modern sushi and izakaya dishes built around air-freighted Japanese fish, with a fusion touch from a chef trained under Joël Robuchon. Expect both raw sushi/sashimi and cooked, French-influenced plates.
-  - q: Is there a set menu or fixed prices?
-    a: The menu varies with what's flown in. Ask staff about the day's fish and expect the mid-to-high prices typical of sushi made with airfreighted fish.
-  - q: What's a good way to spend the rest of the evening nearby?
-    a: Changkat Bukit Bintang is lined with bars for a post-dinner drink, and Pavilion KL plus the Bintang Walk shopping strip are a short walk away.
+  - q: Where exactly is NIJI Sushi Izakaya?
+    a: At 21 Jalan Mesui in Kuala Lumpur’s Bukit Bintang district.
+  - q: What comes in the three-cut tuna set?
+    a: In August 2026 the Maguro set brought together akami, chutoro and otoro, three cuts of tuna with different textures.
+  - q: Can I order a complete sashimi meal?
+    a: The Sun’s reviewer tried sets with thick slices of sashimi, rice, miso soup and side dishes.
+  - q: What can I order besides raw fish?
+    a: The Sun’s reviewer tried prawn and vegetable tempura and rice with salmon and salmon roe. In August 2026 the menu also featured 14 kinds of Japanese home-style small plates.
+  - q: Is it a good place for a quiet meal?
+    a: Ashiqin Ahmad of The Sun recommends it for a quieter meal in central Kuala Lumpur. FirstClasse describes the atmosphere as relaxed.
 aiGenerated: true
 photoless: true
+updatedDate: '2026-12-27'
 ---
 
-## Why NIJI stands out
+NIJI Sushi Izakaya serves premium sushi in the relaxed setting of a Japanese izakaya. Alongside the sushi and sashimi sets, the opening menu featured Japanese home-style cooking. The Sun describes the menu as designed for sharing, with sushi, maki rolls, side dishes and drinks.
 
-Changkat Bukit Bintang has no shortage of bars and grills, but NIJI Sushi Izakaya is doing something different. It calls itself Malaysia's first modern sushi izakaya, pairing air-freighted Japanese fish with a kitchen shaped by classical French technique.
+## Three cuts of tuna on one plate
 
-The chef trained under Joël Robuchon, and it shows in the way dishes are plated: precise, restrained, a little more architectural than the average izakaya plate. It's less a shot-and-skewers bar and more a sushi restaurant that happens to keep izakaya hours and energy.
+In August 2026, FirstClasse described the Maguro set as a way to compare the textures of three cuts of tuna, akami, chutoro and otoro.
 
-## The setting on Changkat
+Ashiqin Ahmad of The Sun reviewed two sashimi sets, one with tuna and the other with salmon. Both came with thick slices of fresh fish, rice, miso soup and side dishes. Ahmad also tried a selection of sushi that included nigiri and inari.
 
-Changkat Bukit Bintang is KL's classic night-out strip, lined with terrace bars and restaurants that spill onto the pavement after dark. NIJI occupies a standalone building here rather than a shoplot unit, which gives it room to spread across multiple levels.
+## Fourteen small plates to share
 
-You move between a ground-floor dining room, upper seating, and an open-air terrace depending on the night and the mood you're after. That terrace is worth asking for if the KL evening humidity has broken and there's a breeze, it turns dinner into people-watching over the street below.
+Obanzai are Japanese home-style dishes served in small portions. In its August 2026 review, FirstClasse reported that NIJI’s opening menu included 14 varieties.
 
-## What to expect at the table
+The chef’s tempura platter combines prawns and vegetables in a light batter. Ahmad found that both stayed crisp without tasting too greasy.
 
-The kitchen's signature move is air-freighting fish rather than relying on local supply, which is the backbone of any serious modern sushi program. Layered onto that is a fusion sensibility. Expect nigiri and sashimi, but also cooked dishes that borrow French plating logic and technique.
+## Salmon and roe with rice
 
-Because the menu leans premium and specifics shift with what's flown in that week, don't go in expecting fixed set prices or a printed menu you can look up in advance. Ask your server what's freshest that day; at a place built around air-freighted fish, the daily catch is the real menu.
+Ahmad particularly liked the iron-pot rice with salmon and ikura, or salmon roe. The appeal for the reviewer was the way the rice took up the richness of the fish, with little bursts of saltiness from the roe.
 
-- Come hungry for both raw and cooked courses. This isn't a sashimi-only counter
-- Expect a fusion, chef-driven approach rather than a strict traditional izakaya format
-- Save room to explore the drinks list; izakaya-style venues in KL usually pair sake and shochu with the food
+Dinner is served from Tuesday to Sunday, and the restaurant closes on Mondays.
 
-## Getting there
+## A quieter meal on Jalan Mesui
 
-NIJI sits on Changkat Bukit Bintang, walkable from the Bukit Bintang monorail station and a short stroll from Pavilion KL and the Bintang Walk shopping strip. Most visitors combine it with an evening out along Changkat rather than a standalone daytime trip.
+FirstClasse likened the atmosphere to a relaxed Japanese izakaya and put the quality of the sushi on a par with an omakase meal. Ahmad recommends NIJI for visitors looking for somewhere quieter to eat in the city centre.
 
-Grab, KL's dominant ride-hailing app, is the easiest way in if you're coming from further out, since parking along Changkat itself is tight on weekend nights. Given it's a newly opened, fast-trending restaurant, hours and table availability can shift, confirm both directly with NIJI or through its booking channel before you go.
-
-## How to visit like a local
-
-Book ahead rather than walking in. New, buzzy openings in this part of KL fill up fast on Friday and Saturday nights, and a venue with tiered seating and a terrace has finite prime spots.
-
-Weeknight dinners, especially earlier in the evening, are your best shot at a quieter table and unhurried service from a kitchen that's clearly built for careful plating rather than speed. If you want the terrace specifically, say so when booking rather than hoping to snag it on arrival.
-
-Payment across KL's mid-range and upscale dining scene is overwhelmingly card and e-wallet friendly, though carrying some cash for smaller tabs or tips never hurts. Tipping isn't obligatory in Malaysia, restaurants typically already add a service charge, so check your bill before adding more.
-
-Dress leans smart-casual for Changkat's dinner crowd; it's not black-tie, but flip-flops and beachwear will feel out of place in a room this considered. Treat the fusion menu as an invitation to ask questions. Staff at a concept this new are generally used to explaining the day's fish and the reasoning behind less familiar dishes.
-
-## Nearby to pair with your visit
-
-Changkat Bukit Bintang rewards lingering, so build a night around NIJI rather than treating it as a quick stop. Pavilion KL and Bintang Walk are minutes away for pre-dinner shopping or a post-dinner walk.
-
-The street itself is dense with bars for a nightcap once the kitchen closes, making it easy to turn one reservation into a full KL evening out.
+NIJI is at 21 Jalan Mesui in Kuala Lumpur’s Bukit Bintang district.

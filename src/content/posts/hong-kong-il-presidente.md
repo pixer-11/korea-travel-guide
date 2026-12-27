@@ -1,25 +1,25 @@
 ---
 title: 'Il Presidente: Hong Kong Travel Guide'
-description: Il Presidente is the buzzy new Italian restaurant and bar from the Trattoria Felino team, tucked into Hong Kong's dining scene with a sunset-toned, 1980s-Italy-inspired room and chef Marcello Scognamiglio's "new classic" regional cooking.
+description: Il Presidente is an Italian restaurant and cocktail bar on Hong Kong’s Duddell Street, with weekday lunches and a signature dish served in an eggshell.
 country: Hong Kong
 region: Hong Kong
 category: trendy
 pubDate: '2026-08-19'
 tags:
   - hong kong
-  - new & trending
-quickAnswer: Il Presidente is the buzzy new Italian restaurant and bar from the Trattoria Felino team, tucked into Hong Kong's dining scene with a sunset-toned, 1980s-Italy-inspired room and chef Marcello Scognamiglio's "new classic" regional cooking. Go for dinner or a late-evening cocktail rather than lunch, and book ahead since it's one of the city's most talked-about openings right now. Confirm current hours and reservation policy directly before you go, as details shift fast on new openings like this.
+  - local restaurant
+quickAnswer: Il Presidente is an Italian restaurant and cocktail bar in Shop M2 on the mezzanine of Baskerville House, 13 Duddell Street, Central, Hong Kong. Take Exit D1 at Central MTR station and climb the granite steps to the orange entrance. The August 2026 menu included potato and truffle foam in an eggshell and porchetta carved at the table. Lunch is served on weekdays, and there’s a separate L-shaped cocktail counter for 10 to 14 guests.
 faq:
-  - q: Do I need a reservation for Il Presidente?
-    a: Yes, as one of Hong Kong's buzziest new Italian openings, tables move fast, especially Thursday to Saturday nights. Book ahead online or by phone rather than walking in.
-  - q: What kind of food does Il Presidente serve?
-    a: Chef Marcello Scognamiglio's 'new classic' take on regional Italian dishes, from the team behind Trattoria Felino. Specific menu items and prices should be confirmed directly since this is a newly opened venue.
-  - q: What's the vibe and dress code?
-    a: Expect a 1980s-Italy-inspired room with a sunset color palette, wood accents, and leather furnishings — think glamorous social-club energy rather than minimalist fine dining. Smart-casual is a safe bet.
-  - q: How should I pay and tip?
-    a: Card and mobile payment (Octopus, Visa, Mastercard, Alipay/WeChat Pay) are standard in Hong Kong dining. Check your bill for an automatic service charge before adding extra tip.
-  - q: What's the best time to go for a quieter experience?
-    a: Early or mid-week dinners are likely calmer than weekend evenings, since new, buzzy openings like this draw the biggest crowds Thursday through Saturday nights.
+  - q: How do I find Il Presidente?
+    a: Leave Central MTR station by Exit D1 and head for the granite steps on Duddell Street. Look for the orange entrance to Shop M2 on the mezzanine of Baskerville House at number 13.
+  - q: Can I go for lunch?
+    a: Yes, lunch is served Monday to Friday. The restaurant also serves dinner.
+  - q: What is the Egg Tartufato?
+    a: It was a signature dish on the August 2026 menu. The kitchen serves a foam made from potato and truffle inside an eggshell.
+  - q: Which meat dishes are worth looking for?
+    a: The August 2026 menu featured a breaded veal chop stuffed with Fontina and smoked ham. The porchetta came with apple purée and was carved at the table.
+  - q: What’s the cocktail bar like?
+    a: The L-shaped counter accommodates 10 to 14 people. In August 2026 the drinks included the Piazza Duomo, made with peach, raspberry vinegar and sparkling wine.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/20963300_O_xUula_Thq_pedqy3_oIIai3haEY-IRbMxIEd2TXBk.jpg
@@ -29,48 +29,29 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
 ---
 
-## Why go
+At the top of the granite steps on Duddell Street, a sunset-orange façade marks the entrance to Il Presidente. Inside are a 70-seat dining room and a much smaller cocktail bar. The founders of Trattoria Felino in Wan Chai opened this Italian restaurant and bar in Central in August 2026.
 
-You walk in expecting another sleek, minimalist Hong Kong dining room, and instead you get amber light bouncing off leather banquettes and warm timber panelling. Il Presidente doesn't do cool detachment. It does warmth, gloss, and a wink at 1980s Italian glamour, the kind of room where the lighting alone makes you sit up straighter.
+## Egg Tartufato, a veal chop and porchetta
 
-This is the new project from the people behind Trattoria Felino, one of the city's dependable Italian names. That pedigree matters. It means Il Presidente isn't a style exercise dressed up as a restaurant. There's a real kitchen discipline behind the mood lighting.
+Executive chef and co-founder Marcello Scognamiglio puts a modern twist on classic Italian cooking. The August 2026 menu included the following dishes.
 
-## The room and the concept
+- **Egg Tartufato:** the restaurant’s signature dish is a velvety foam of potato and truffle served in an eggshell.
+- **Costoletta alla Valdostana:** beneath the breadcrumbs is a veal chop with a filling of Fontina cheese and smoked ham.
+- **Porchetta:** the roast suckling pig comes to the table for carving, with crisp skin and sweet apple purée alongside.
 
-The palette is sunset: burnt orange, rust, and toasted browns running through the banquettes and bar stools. Wooden accents warm up what could otherwise feel like a slick, corporate space.
+## A seat at the cocktail counter
 
-It reads less like a modern Italian restaurant and more like a private members' room from a Roman social club, circa 1985. That's clearly the point. Every surface (leather, brass fixtures, warm wood) pushes the same nostalgic, moneyed-Europe fantasy.
+The bar has an L-shaped counter with room for 10 to 14 guests. In August 2026 Simone Ciambrone ran the cocktail bar. The drinks list included the Piazza Duomo, the bar’s take on an Aperol Spritz, made with peach, raspberry vinegar and sparkling wine.
 
-## What's on the plate
+## A long lunch in Central
 
-Chef Marcello Scognamiglio describes his cooking as a "new classic" take on regional Italian dishes, familiar reference points, reworked rather than reinvented beyond recognition. Expect the kitchen to lean on technique and produce rather than gimmick plating.
+Il Presidente serves lunch Monday to Friday and dinner Monday to Saturday. It closes on Sundays. The restaurant describes its softly lit dining room as a place for long lunches and late nights.
 
-Because this is a recently opened, fast-evolving menu, specific dishes and prices aren't something to lock in from afar. Check the current menu and any seasonal specials directly with the restaurant before you go.
+The orange of the entrance carries through to the room, where rosewood and leather sit alongside velvet and thick carpets.
 
-## Getting there and setting expectations
+## Up the Duddell Street steps
 
-Il Presidente sits within Hong Kong's competitive Italian dining scene, arriving with real buzz as one of the city's most-talked-about new openings. That means demand will likely outpace tables, especially on weekend evenings.
-
-Confirm the address, current opening hours, and reservation policy directly with the restaurant before heading over, details on brand-new venues shift in the first months as service beds in. Treat this as essential, not optional, since walking over on a guess wastes an evening in a city where good tables move fast.
-
-## How to visit like a local
-
-Book ahead. A buzzy new opening from an established restaurant group fills up on word of mouth alone, often before wider reviews even land.
-
-- Reserve online or by phone rather than walking in, especially Thursday through Saturday nights
-- Aim for an early or mid-week dinner if you want a calmer room and more attention from the floor staff
-- Dress with a little polish, the leather-and-brass room rewards smart-casual over shorts and sneakers
-- Order a cocktail at the bar first if your table isn't ready; the bar program is part of the draw here
-- Ask your server about the chef's regional specialties rather than defaulting to the most familiar pasta name on the menu
-
-Payment in Hong Kong's mid-range and upscale dining scene is overwhelmingly card and mobile pay (Octopus, Visa, Mastercard, Alipay/WeChat Pay are all standard), so don't worry about carrying large amounts of cash. A service charge is commonly added automatically at this tier of restaurant. Check your bill before adding extra, since double-tipping is a common visitor mistake.
-
-The bigger local mistake, though, is treating this like a quick pre-theatre dinner. Rooms like this are built for lingering, a cocktail, then dinner, then another round at the bar. Budget your evening accordingly rather than rushing to the next reservation.
-
-## When to go
-
-Dinner is clearly the intended mode here, the sunset palette and leather-and-brass detailing are built for evening light, not lunchtime efficiency. If you can, request a table that lets you take in the full room rather than a corner tucked near the kitchen pass.
-
-Given how new and talked-about this opening is, expect the atmosphere and even minor menu details to keep evolving over its first year. That's part of the appeal of catching a buzzy opening early, but it also means double-checking hours and availability shortly before you visit is genuinely worth the two minutes it takes.
+Take Exit D1 at Central MTR station. Head for the historic granite steps at 13 Duddell Street and look for the orange façade. Il Presidente occupies Shop M2 on the mezzanine of Baskerville House. The restaurant abbreviates the mezzanine as M/F in its address.

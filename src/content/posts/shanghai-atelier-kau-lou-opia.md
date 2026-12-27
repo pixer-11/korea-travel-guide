@@ -1,64 +1,46 @@
 ---
 title: 'Atelier Kau Lou & Opia: Shanghai Travel Guide'
-description: Atelier Kau Lou & Opia is a two-in-one opening in Shanghai that pairs a new Cantonese restaurant, Kau Lou, with an adjoining cocktail bar, Opia, both launched in September 2026 as part of a dense wave of new openings that season.
+description: Atelier Kau Lou & Opia pairs Cantonese roast goose with a sunken cocktail bar in Shanghai. The address is on Fumin Road, but the entrance is on Changle Road.
 country: China
 region: Shanghai
 category: hidden-gem
 pubDate: '2026-09-23'
 tags:
   - shanghai
-  - new & trending
-quickAnswer: Atelier Kau Lou & Opia is a two-in-one opening in Shanghai that pairs a new Cantonese restaurant, Kau Lou, with an adjoining cocktail bar, Opia, both launched in September 2026 as part of a dense wave of new openings that season. There's no long-standing reputation to lean on yet, so the appeal is being early to a concept the city hasn't fully caught up on. Confirm hours and book a table before you go, since a debut this fresh can still be adjusting its schedule.
+  - hidden gem
+quickAnswer: Atelier Kau Lou & Opia is a contemporary Cantonese restaurant and cocktail bar on the ninth floor of 291 Fumin Road in Shanghai's Xuhui district. The house roast is Qingyuan black-brown goose, and the seafood dishes include a whole crab over pasta. Opia occupies a corner of the restaurant, with a large sunken bar. Enter from Changle Road and take the office lifts to the ninth floor.
 faq:
-  - q: Where exactly is Atelier Kau Lou & Opia located in Shanghai?
-    a: The exact address isn't fixed here since it's a brand-new September 2026 opening; check the current listing or reservation platform for the confirmed street address before heading out.
-  - q: Do I need a reservation for Kau Lou and Opia?
-    a: Yes, book ahead if possible. New Shanghai openings from this season are drawing curious crowds fast, and it's worth confirming whether the restaurant and bar are booked separately.
-  - q: What kind of food does Kau Lou serve?
-    a: Kau Lou is a Cantonese restaurant. Specific dishes and menu details haven't been established publicly yet since it just opened, so ask staff directly or check for an updated menu closer to your visit.
-  - q: Can I just go to Opia for drinks without eating at Kau Lou?
-    a: The two share a space and are designed to be visited together, but confirm with the venue whether Opia operates as a standalone bar booking or requires dining at Kau Lou first.
-  - q: Is this a good pick if I'm only in Shanghai for a few days?
-    a: It's a reasonable choice if you want to try one of the city's newest concepts, but pair it with other nearby spots since hours and details are still settling on such a recent opening.
+  - q: Where is the entrance to Atelier Kau Lou & Opia?
+    a: The address is 291 Fumin Road, but the entrance is on Changle Road. Take the office lifts to the ninth floor.
+  - q: What is the house speciality?
+    a: The Cantonese roast goose comes from Qingyuan and is the black-brown variety. A more unusual choice is the whole chargrilled pine leaf crab served over paccheri.
+  - q: Can I order seafood that isn't on the menu?
+    a: Yes. There are extra dishes available on request, most of them featuring premium seafood.
+  - q: Is Opia a separate bar?
+    a: It has its own area within the restaurant, centred on a large square sunken bar. It's only partly separated from the dining room.
+  - q: Are there private rooms or outdoor tables?
+    a: The restaurant has several spacious private dining rooms and two terraces, as well as a large main dining room.
 aiGenerated: true
 photoless: true
+updatedDate: '2026-12-27'
 ---
 
-Most new restaurant launches in Shanghai pick a lane. Atelier Kau Lou & Opia picks two, stitching a Cantonese dining room to a cocktail bar next door and letting you move between them in a single evening.
+Atelier Kau Lou & Opia serves contemporary Cantonese food with a light Western influence in Shanghai's Xuhui district. The roast goose follows Cantonese tradition, while a whole chargrilled crab comes with Italian pasta. Inside the restaurant, Opia has its own space around a large square sunken bar.
 
-## What Kau Lou and Opia actually are
+## Roast goose and crab with paccheri
 
-Kau Lou is the restaurant half, built around Cantonese cooking, a cuisine with its own long grammar of steaming, wok work and barbecued meats that Shanghai diners take seriously. Opia is the bar next to it, sharing the address but built for drinks rather than a full meal. The pairing is the point: eat at Kau Lou, then walk through to Opia for something poured rather than plated, without leaving the building.
+The house speciality among the Cantonese roasts is black-brown goose from Qingyuan. For seafood, the kitchen chargrills a whole pine leaf crab and sets it over paccheri, the large tubes of pasta. Rachel Gouk described the whole chargrilled crab with paccheri in her September 2026 report on Shanghai restaurant openings.
 
-This dual-concept format, one kitchen and one bar under a shared name, has become common in Shanghai's newer openings, and Kau Lou & Opia is one of more than a dozen venues that launched this way in the same September 2026 season. That timing matters if you're trying to get a table: everyone with an interest in what's new is circling the same short list of openings right now.
+Food writer Rachel Gouk's favourite on her visit was a different seafood dish, oysters paired with black termite mushrooms. The kitchen also takes requests for dishes beyond the printed menu. Most of those extra choices are premium seafood.
 
-## Why it stands out from the rest of this season's openings
+## A sunken bar inside the dining room
 
-Cantonese food is not new to Shanghai, but a Cantonese kitchen deliberately built with a dedicated cocktail bar attached is a more specific bet. It's aimed at a diner who wants a full night, not just a meal: dinner first, then a slower drink in a different room with a different mood.
+Opia has a corner of its own, although the divide between the bar and the restaurant is only partial. The centrepiece is a large square bar sunk below the surrounding floor. Matthew Hall, who previously worked at The Upper House Shanghai and Hakkasan, leads the drinks programme.
 
-Because it's brand new, there isn't yet a settled verdict on standout dishes or signature cocktails, and any list you read claiming otherwise this early is guessing. What you can rely on is the format itself and the fact that it's positioned as a two-stop evening rather than a single sitting.
+The restaurant has a large communal dining room, several spacious private dining rooms and two terraces.
 
-## Finding it and getting a table
+## The entrance on Changle Road
 
-Treat this as a debut, not an established address you can turn up to on a whim. Before you go:
+The restaurant and bar are on the ninth floor of A Mansion at 291 Fumin Road (富民路291号9楼). The entrance to the office lifts is on the Changle Road side of the building.
 
-- Search the current listing to confirm the exact address and cross streets, since brand-new openings sometimes shift details in their first weeks.
-- Call or book online rather than walking in, particularly on a Friday or Saturday when new Shanghai openings tend to draw a curious crowd fast.
-- Check whether Kau Lou and Opia take reservations separately or as one booking, since dual-concept venues handle this differently from place to place.
-- Ask, when you book, whether the kitchen and bar keep the same hours or whether Opia runs later than dinner service.
-
-## Reading a brand-new opening honestly
-
-A place that opened this recently hasn't had time to build the kind of track record a hundred-year-old noodle shop has. Reviews will be thin, hours may still be settling, and staff are still learning their own room.
-
-That's not a reason to skip it, especially if the two-in-one format genuinely interests you. It is a reason to verify the practical details, hours, reservation policy, exact address, on the day you plan to go rather than trusting anything written about it now, including this.
-
-## Ordering and moving between the two rooms
-
-If the venue does function as one address with two distinct spaces, the natural rhythm is dinner at Kau Lou first, drinks at Opia after. Ask your server early whether that transition is easy to arrange or whether Opia needs its own separate reservation, especially on a busy night.
-
-Cantonese meals are often ordered to share rather than one dish per person, so if you're new to the cuisine, it's worth asking staff to guide portioning for your table size. For payment, mobile pay via Alipay or WeChat Pay is standard across Shanghai's newer restaurants and bars, though it's worth having a card as backup for a venue this new.
-
-## Where this fits in the neighborhood
-
-Without a confirmed address here, the safest approach is to treat Kau Lou & Opia as part of a broader cluster of September 2026 openings worth exploring together rather than a single isolated stop. If you're making a night of Shanghai's newest venues, pair it with one or two others nearby so the evening doesn't hinge on one reservation. Check current listings for exactly which district it's in before building your route.
+The same group operates Atelier No. 3 downstairs in the building. The group also runs Atelier Izakaya and Atelier Izakaya on the Bund.

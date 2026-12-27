@@ -1,52 +1,39 @@
 ---
 lang: es
 slug: istanbul-araf
-srcHash: 'b435e1fadbae'
+srcHash: 'b960e6c842bf'
 title: 'Araf: dónde comer en Estambul'
-description: En Kozyatağı, en la orilla asiática de Estambul, los chefs Kenan Çetinkaya y Pınar Korgan Çetinkaya cocinan al fuego vivo en Araf, un diminuto restaurante de barra.
-quickAnswer: En Kozyatağı, en la orilla asiática de Estambul, se encuentra Araf, un diminuto restaurante de barra donde los chefs Kenan Çetinkaya y Pınar Korgan Çetinkaya cocinan al fuego vivo. Su cocina turca pura, articulada en torno a las brasas, le valió su primera estrella Michelin en 2026. Como hay pocas plazas, conviene informarse sobre las reservas y el horario vigente antes de cruzar el Bósforo.
+description: Araf, en Estambul, sienta a 12 personas en una barra frente al fuego. Su especialidad es la casquería, y la carta de temporada incluye verduras.
+quickAnswer: Araf es un restaurante de 12 plazas en el barrio de 19 Mayıs de Estambul, con una barra frente a la cocina de fuego abierto. Su especialidad es la casquería y la carta de temporada también incluye platos a base de verduras. Desde la barra se ve cómo preparan su pedido y el equipo explica cada plato. Utilice el enlace de reservas de la web del restaurante o haga su consulta por teléfono.
 faq:
   - q: ¿Dónde está Araf en Estambul?
-    a: Araf se encuentra en Kozyatağı, barrio del distrito de Kadıköy, en la orilla asiática de Estambul. La parada de metro más próxima es Kozyatağı, en la línea M4. Al reservar, confirme la dirección exacta.
-  - q: ¿Cómo se llega a Araf desde la orilla europea?
-    a: Desde Sultanahmet, tome el Marmaray hasta Ayrılık Çeşmesi y haga allí transbordo a la M4 en dirección al aeropuerto Sabiha Gökçen. Desde Karaköy, Eminönü o Beşiktaş, cruce en ferri hasta Kadıköy y suba a la M4 en esa misma estación. Calcule alrededor de una hora de trayecto.
-  - q: ¿Hace falta reservar en Araf?
-    a: Lo más prudente es dar por hecho que sí. Se trata de un diminuto restaurante de barra que obtuvo su primera estrella Michelin en 2026, de modo que las plazas son limitadas. Reserve a través de los canales oficiales del restaurante y compruebe el horario vigente antes de ir.
-  - q: ¿Qué tipo de cocina ofrece Araf?
-    a: Los chefs Kenan Çetinkaya y Pınar Korgan Çetinkaya cocinan al fuego vivo para realzar los sabores turcos más puros. Ese enfoque es el que le ha valido la estrella Michelin. Al reservar, pregunte qué formato de menú ofrecen en ese momento.
-  - q: ¿Qué hay cerca de Araf para antes o después de la cena?
-    a: A poca distancia en taxi hacia el sur se extiende Bağdat Caddesi, la larga avenida comercial de la orilla asiática. Unas pocas paradas de la M4 hacia el oeste le llevarán a las calles de mercado de Kadıköy y a su embarcadero de ferris.
+    a: En el barrio de 19 Mayıs. El nombre completo del restaurante es Araf İstanbul.
+  - q: ¿Cuántas personas caben?
+    a: Hay sitio para 12 comensales en una barra orientada hacia la cocina.
+  - q: ¿Hay dónde elegir si no me gusta la casquería?
+    a: Hay platos cuyo ingrediente principal son las verduras. La carta varía con las estaciones, así que conviene preguntar qué prepararán el día de su visita si prefiere evitar la casquería.
+  - q: ¿Qué se ve desde la barra?
+    a: Puede seguir la preparación de su pedido hasta el emplatado, con el fuego a la vista. El equipo explica cada plato.
+  - q: ¿Cómo se reserva?
+    a: Utilice el enlace de reservas de la web de Araf. También puede consultar por teléfono cualquier duda sobre la reserva.
 ---
 
-## Fuego, una barra y dos chefs
+En Araf puede ver cómo los cocineros preparan el plato que está a punto de probar. La barra queda tan cerca de la cocina que permite seguir el trabajo al fuego hasta el último retoque del emplatado. La casa tiene especial predilección por la casquería, un buen aliciente para probar alguna pieza que rara vez pediría.
 
-El tamaño reducido de Araf es una decisión deliberada. Al tratarse de un restaurante de barra, el comensal come frente a los fogones, casi al alcance de la mano del fuego y de los chefs. Lo dirigen a cuatro manos Kenan Çetinkaya y Pınar Korgan Çetinkaya, cuya propuesta gira en torno a la cocina al fuego vivo y a los sabores turcos más puros.
+## Doce plazas frente al fuego
 
-Esa propuesta le valió a Araf su primera estrella Michelin en 2026. En una barra tan pequeña, la cocina no puede ocultar nada: cada plato se monta a la vista del cliente, junto a la llama que lo ha cocinado. Precisamente ahí reside el interés de comer en este lugar.
+La barra frente a la cocina de fuego abierto hace las veces de mesa del chef. Mientras observa cómo preparan y emplatan su pedido, el equipo le explica cada plato.
 
-## Por qué Kozyatağı y por qué cruzar el agua
+Para reservar una plaza, utilice el enlace de reservas de la web del restaurante. Araf está en el barrio de 19 Mayıs de Estambul. Puede hacer consultas por teléfono.
 
-Kozyatağı, en el distrito de Kadıköy, es una zona residencial y de oficinas de la orilla asiática. La mayoría de los visitantes que se alojan en Sultanahmet o Beyoğlu nunca llegan a pisarla. Una comida con estrella es la excusa perfecta para adentrarse en un Estambul donde la gente vive y trabaja de verdad, lejos de los circuitos turísticos del casco antiguo.
+## La casquería y los platos de verduras
 
-Hacia el sur, a poca distancia en taxi, se extiende Bağdat Caddesi, la larga avenida comercial de la orilla asiática. Hacia el oeste, a unas pocas paradas de metro, aguardan las calles de mercado de Kadıköy, en torno al embarcadero de ferris. Cualquiera de las dos opciones se presta a un buen paseo antes de cenar.
+Los dos cocineros buscan convertir ingredientes poco conocidos en favoritos de sus comensales. Según explican, ese propósito se aprecia especialmente en sus platos de casquería. Trabajan con proveedores de toda Turquía y se permiten bastante libertad a la hora de elaborar los platos, sin ceñirse a una tradición culinaria concreta.
 
-## Cómo llegar a Araf
+Las verduras son también el ingrediente principal de algunos platos. Los cocineros adaptan la carta a cada estación y hacen otros cambios periódicos.
 
-La estación de Kozyatağı pertenece a la **línea M4 de metro**, que une Kadıköy con el aeropuerto Sabiha Gökçen. El itinerario dependerá de dónde se aloje:
+## El matrimonio detrás de la barra
 
-- **Desde Sultanahmet o Sirkeci:** tome el Marmaray, que cruza bajo el Bósforo, hasta Ayrılık Çeşmesi, y haga allí transbordo a la M4 en dirección al aeropuerto Sabiha Gökçen.
-- **Desde Karaköy, Eminönü o Beşiktaş:** cruce en ferri hasta Kadıköy (unos 20 minutos de travesía) y suba a la M4 en la estación de Kadıköy.
-- **En taxi:** en la hora punta de la tarde, los puentes pueden quedar completamente colapsados. El transporte ferroviario suele ser la opción más fiable.
+Los cocineros Kenan Çetinkaya y Pınar Korgan Çetinkaya fundaron Araf juntos. Ambos se graduaron en Gastronomía y Artes Culinarias en la Universidad de Yeditepe y más tarde se casaron.
 
-Desde la orilla europea, cuente con alrededor de una hora de trayecto puerta a puerta. Al reservar, confirme la dirección exacta y consulte en una aplicación de mapas el recorrido a pie desde la estación de Kozyatağı.
-
-## Cómo reservar un sitio en la barra
-
-Conviene planificar con antelación. Un comedor diminuto que acaba de recibir una estrella dispone de pocas plazas, y presentarse sin reserva es una apuesta arriesgada. Algunos consejos prácticos:
-
-- **Reserve con tiempo** a través de los canales oficiales del restaurante y, antes de organizar la velada, compruebe qué días y en qué horario abre.
-- **Indique sus necesidades alimentarias al reservar.** Una cocina de barra que trabaja al fuego planifica el servicio con mucho cuidado, por lo que los cambios de última hora resultan más complicados.
-- **Sea puntual.** En la barra, el servicio suele seguir un ritmo común, y basta con que un grupo llegue tarde para retrasar a todos los demás.
-- **Pago:** la mayoría de los restaurantes de Estambul aceptan tarjeta. En Turquía es costumbre dejar una propina de alrededor del 10 por ciento cuando el servicio ha sido bueno, a menudo en efectivo aunque la cuenta se pague con tarjeta.
-
-Consulte los precios en la web del propio restaurante o pregunte al hacer la reserva. Desde la barra podrá seguir de cerca la elaboración y charlar con los chefs cuando dispongan de un momento: aproveche para preguntarles qué tienen en las brasas.
+Pınar realizó parte de sus prácticas en Arzak, en San Sebastián, España. Kenan trabajó un año en La Petite Maison, en Miami. Cuentan que la idea de abrir Araf juntos surgió en febrero de 2023.

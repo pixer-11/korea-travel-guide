@@ -1,25 +1,25 @@
 ---
 title: 'NISABA: Where to Eat in Delhi'
-description: NISABA is chef Manish Mehrotra's first solo restaurant since leaving Indian Accent, opened January 17, 2026, inside the Sunder Nursery / Humayun's Tomb complex in Delhi.
+description: NISABA serves Indian food at the Humayun's Tomb museum in Delhi. Enter through Gate 1 without a ticket. Dinner guests must be at least ten years old.
 country: India
 region: Delhi
 category: restaurant
 pubDate: '2026-08-05'
 tags:
   - delhi
-  - new & trending
-quickAnswer: NISABA is chef Manish Mehrotra's first solo restaurant since leaving Indian Accent, opened January 17, 2026, inside the Sunder Nursery / Humayun's Tomb complex in Delhi. The concept centers on grain-forward, elevated versions of everyday Indian street food and dhaba dishes. Because it's brand-new and inside a heritage garden complex, book ahead and confirm current hours and reservation policy before heading over.
+  - local restaurant
+quickAnswer: NISABA is an Indian restaurant on the first floor of Humayun's Tomb World Heritage Site Museum in Nizamuddin, New Delhi. Enter through Gate 1 from the parking area without buying an entry ticket. The restaurant favours reservations and takes a deposit, though it accepts walk-ins if there's space. Children must be at least ten to join you for dinner.
 faq:
-  - q: Where exactly is NISABA located?
-    a: Inside the Sunder Nursery park adjacent to Humayun's Tomb, in the Nizamuddin area of Delhi, on Mathura Road.
-  - q: How do I get there by public transport?
-    a: Take the Delhi Metro Violet Line to JLN Stadium station, then a short auto-rickshaw or taxi ride to the Sunder Nursery entrance.
-  - q: Do I need a reservation?
-    a: Given the chef's profile and the restaurant's recent, high-profile opening, booking ahead is strongly recommended rather than walking in.
-  - q: What kind of food does NISABA serve?
-    a: Grain-focused, elevated versions of everyday Indian dishes (inspired by home cooking, street food, and dhaba staples) from chef Manish Mehrotra, previously of Indian Accent.
-  - q: Can I combine a visit with sightseeing?
-    a: Yes, Humayun's Tomb and the Nizamuddin Dargah are both within walking distance, making it easy to pair a meal with a few hours of monument visits.
+  - q: Where is the entrance to NISABA?
+    a: From the parking area, use Gate 1 and head for the first floor of Humayun's Tomb World Heritage Site Museum in Nizamuddin. Restaurant guests don't need an entry ticket.
+  - q: Can I eat there without booking?
+    a: The restaurant gives priority to reservations. It will take walk-ins if space allows.
+  - q: What happens to my deposit if I cancel?
+    a: If you cancel within 24 hours of your confirmed booking time, the restaurant keeps the deposit.
+  - q: Can I bring a child under ten to dinner?
+    a: No. The minimum age for dinner is ten.
+  - q: Is there a tasting menu?
+    a: No. NISABA serves individual dishes from across India. The opening menu included chilli tomato crab ghotala with butter buns.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/4545393_jUSEayQ0EXR3H9FbdIQsPoZyfvNzR628MUkr5k-ge1g.jpg
@@ -29,35 +29,51 @@ heroImage:
   focus:
     x: 45
     y: 35
+updatedDate: '2026-12-27'
+place:
+  id: ChIJFeBdwXjjDDkRDoklpxo61Q8
+  name: Nisaba
+  address: Humayun World Heritage Site Museum, Nizamuddin, National Zoological Park, Sundar Nagar, New Delhi, Delhi 110013, India
+  rating: 4.5
+  userRatingsTotal: 377
+  googleMapsUrl: https://maps.google.com/?cid=1140881966756104462&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 28.594393099999998
+  lng: 77.2441018
+  priceLevel: 4
+  phone: +91 98109 06091
+  openingHours:
+    - 'Monday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM'
+    - 'Tuesday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM'
+    - 'Wednesday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM'
+    - 'Thursday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM'
+    - 'Friday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM'
+    - 'Saturday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM'
+    - 'Sunday: 12:00 – 3:30 PM, 6:45 PM – 12:00 AM'
 ---
-You feel the shift before you even reach the door. The traffic noise of Mathura Road falls away behind you, the air cools under the canopy of Sunder Nursery's old trees, and somewhere past the manicured lawns and Mughal-era tombs, a modern restaurant has quietly slipped into one of Delhi's most unlikely settings. This is NISABA. The first restaurant chef Manish Mehrotra has opened under his own name after two decades of shaping the menu at Indian Accent, one of the most decorated restaurants in the country.
 
-That pedigree alone would draw crowds, but the setting is what makes the visit feel different from anything else on Delhi's dining map right now.
+A plate of dahi puri at NISABA comes in the form of little tarts, with wasabi and tamarind chutney. NISABA opened to the public on 17 January 2026. It is chef Manish Mehrotra's first independent restaurant, launched under Manish Mehrotra Culinary Arts with founding partners Amit Khanna and Binny Bansal.
 
-## Why NISABA matters
+## Gate 1 and the museum entrance
 
-For years, Mehrotra was the name behind Indian Accent's globally-inflected Indian tasting menus, the kind of cooking that put the restaurant on international "best of" lists. NISABA is his own project, run under MMCA, and it takes a deliberately different angle: instead of fine-dining abstraction, the food looks back toward the everyday, home kitchens, small-town bylanes, roadside stalls, and dhabas.
+NISABA is on the first floor of Humayun's Tomb World Heritage Site Museum in Nizamuddin, New Delhi. The restaurant recommends coming through Gate 1 from the parking area, and you don't need to buy an entry ticket to eat there.
 
-The name itself nods to grain, and the menu is built around reworking the humble, grain-based dishes that Indians actually grow up eating, elevated in technique and presentation but rooted in something recognisably familiar.
+The first thing you see as you enter the restaurant is the bar, with seats along the counter. The adjoining lounge has sofas as well as chairs.
 
-## The setting: Sunder Nursery and Humayun's Tomb
+## Reservations, deposits and children
 
-What makes a visit here feel like an occasion rather than just a meal is where it sits. Sunder Nursery is a 90-acre heritage park next to Humayun's Tomb, restored over the past decade into one of Delhi's most walkable green spaces, dotted with Mughal-era tombs, a micro-forest, and a nursery of old and rare tree species. Arriving at NISABA usually means walking in through this landscape first, past domed pavilions, gravel paths, and the kind of quiet you don't expect this close to central Delhi.
+NISABA strongly recommends booking by phone or email. Walk-ins are welcome if space allows. You must pay a deposit to confirm your reservation. If you cancel within 24 hours of your booked dining time, you lose the deposit.
 
-It reframes the meal: you're not just eating inventive Indian food, you're doing it inside a living monument complex that UNESCO recognises as part of the Humayun's Tomb World Heritage Site buffer zone.
+Children of all ages are welcome at lunch. At dinner, children must be at least ten.
 
-## Getting there
+## A menu drawn from across India
 
-NISABA sits within the Sunder Nursery / Humayun's Tomb complex in Nizamuddin, on Mathura Road. The nearest metro connection is JLN Stadium station on the Violet Line, followed by a short auto-rickshaw or cab ride, since the complex itself is a walk-in park rather than a drive-up address. Many visitors combine the trip with sightseeing, Humayun's Tomb and the Nizamuddin Dargah are both close by, so it's easy to fold a meal at NISABA into an afternoon of monument-hopping rather than a standalone dinner outing.
+NISABA draws on everyday cooking from across India and serves individual dishes without a tasting menu. Mehrotra says some dishes are known only in their home neighbourhoods or towns.
 
-## What to expect on the plate
+One of the savoury dishes at the opening was crab ghotala, a mixture of crab with chilli and tomato, served with butter buns. For dessert, the kitchen paired chocolate made with Jaipur saffron pheni with its own pistachio kulfi, a frozen dessert.
 
-Details of the exact menu will shift as the kitchen settles in, but the stated direction is clear: dishes built around grains, reimagined from the food of Indian homes and street corners rather than hotel banquet halls. Expect the kind of Mehrotra touch that made Indian Accent famous (a familiar dish arriving in an unfamiliar form, texture, or plating), but here filtered through the lens of dhaba staples and regional street snacks rather than five-star tasting-menu theatrics.
+NISABA won Opening of the Year in the emerging restaurant category at the 2026 NDTV Food Awards.
 
-Given the pedigree and the setting, portions, pricing and hours are still worth double-checking directly with the restaurant before you go, since a newly opened venue like this can adjust service times and booking policies in its first months.
+## Getting there by metro
 
-## How to visit like a local
-
-Book ahead rather than walking in, a chef of this profile opening his first solo restaurant is exactly the kind of launch that fills up fast with Delhi's food crowd and design-conscious diners, so treat a reservation as essential rather than optional. Aim to arrive with enough daylight left to walk through Sunder Nursery first; the gardens are at their best in the late afternoon light, and seeing the tombs and tree-lined paths before you eat sets up the meal properly.
-
-Dress is generally smart-casual for a restaurant of this caliber, and given the heritage-park setting, comfortable shoes matter more than you'd think. You'll likely be walking cobbled or gravel paths to reach the entrance. Since this is a very recent opening, call or check official channels the same day for hours, closing days, and reservation requirements rather than relying on secondhand information, as schedules at new restaurants tend to shift in the first few months.
+The museum is about 18 minutes on foot from Jawaharlal Nehru Stadium station on the Violet Line. You can also reach it from Sarai Kale Khan–Nizamuddin station on the Pink Line.

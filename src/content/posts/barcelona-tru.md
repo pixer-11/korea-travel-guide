@@ -1,25 +1,25 @@
 ---
 title: 'Trü: Barcelona Travel Guide'
-description: Trü is the new casual restaurant in Barcelona from Artur Martínez, the Michelin-starred chef behind Aürt, and it has opened in the space that used to be Palo Verde.
+description: Trü in Barcelona's Eixample serves small plates to share, with seats facing the open kitchen. Each table is booked for two hours.
 country: Spain
 region: Barcelona
 category: trendy
 pubDate: '2026-10-01'
 tags:
   - barcelona
-  - new & trending
-quickAnswer: Trü is the new casual restaurant in Barcelona from Artur Martínez, the Michelin-starred chef behind Aürt, and it has opened in the space that used to be Palo Verde. It is the informal sister to his fine-dining room and one of the most talked-about openings of 2026. Because it is so new, check its current hours and booking channel before you go, and reserve rather than walking in.
+  - local restaurant
+quickAnswer: Trü is chef Artur Martínez's restaurant at Carrer de Còrsega 232 in Barcelona's Eixample, about four minutes on foot from Provença-Diagonal station. You can sit facing the open kitchen and share dishes such as kohlrabi carpaccio with pistachio romesco. Book on the restaurant's website for a two-hour sitting. If you're running late, let the restaurant know, as it gives away the table after 15 minutes without notice.
 faq:
-  - q: Who is behind Trü in Barcelona?
-    a: Artur Martínez, the Michelin-starred chef of Aürt. Trü is his more casual, informal sister restaurant to that fine-dining room.
-  - q: Where is Trü located?
-    a: It has opened in the former Palo Verde space. Check the restaurant's official site or social channels for the exact address and directions before you go.
-  - q: Do I need a reservation at Trü?
-    a: Booking is strongly advised. It is one of 2026's most talked-about Barcelona openings, so reserve through whichever channel the restaurant lists and confirm the day before.
-  - q: What are Trü's opening hours?
-    a: New restaurants often change their opening hours in the first few months. Confirm them on the restaurant's own channels before you visit.
-  - q: How is Trü different from Aürt?
-    a: Aürt is Martínez's starred fine-dining restaurant at the Hilton Diagonal Mar. Trü is the informal version, a more casual meal from the same chef without the format of a long tasting menu.
+  - q: Where exactly is Trü?
+    a: At Carrer de Còrsega 232 in Barcelona's Eixample district. Provença-Diagonal station is about four minutes away on foot.
+  - q: How does the menu work?
+    a: You pick small plates to share. The choice runs from thinly sliced kohlrabi with pistachio romesco to smoked veal sweetbreads.
+  - q: Can I watch the kitchen at work?
+    a: Yes, there are seats facing the open kitchen. In December 2026, La Vanguardia also described the bread being toasted in front of diners and rubbed with tomato.
+  - q: How long will the restaurant hold my table?
+    a: You have 15 minutes to arrive unless you give advance notice. The two hours at the table count from the time you booked.
+  - q: Are there high chairs or a children's menu?
+    a: Trü provides neither high chairs nor a separate menu for children.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/70817453_bEbetBtyiNyRgQKpJGSSgqrCNW_x8KsJ_iq7pPFXUoE.jpg
@@ -29,58 +29,47 @@ heroImage:
   focus:
     x: 48
     'y': 45
+updatedDate: '2026-12-27'
+place:
+  id: ChIJpQx3VvqjpBIRDpCGg1Oxh1I
+  name: TRÜ
+  address: Carrer de Còrsega, 232, Eixample, 08036 Barcelona, Spain
+  rating: 4.7
+  userRatingsTotal: 229
+  googleMapsUrl: https://maps.google.com/?cid=5946916805213065230&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.392627000000005
+  lng: 2.1543584
+  priceLevel: 3
+  phone: +34 932 37 69 98
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 7:30 – 11:45 PM'
+    - 'Wednesday: 7:30 – 11:45 PM'
+    - 'Thursday: 7:30 – 11:45 PM'
+    - 'Friday: 1:30 – 4:30 PM, 7:30 – 11:45 PM'
+    - 'Saturday: 1:30 – 4:30 PM, 7:30 – 11:45 PM'
+    - 'Sunday: Closed'
 ---
 
-## A starred chef, off the clock
+At Trü, chef Artur Martínez's restaurant, you can sit facing the open kitchen. In December 2026, La Vanguardia described how staff toasted the house bread in front of diners and carefully rubbed it with tomato.
 
-Most Michelin chefs keep their names on one serious room. Artur Martínez now has two in Barcelona, and Trü is the relaxed one. It opened in the former Palo Verde space as a more casual partner to Aürt, his starred restaurant.
+## Small plates to share
 
-That pairing is the reason people are talking about it. If you want to know how a chef with a star cooks when there is no tasting-menu format to follow, Trü is where to find out. In 2026 it has become one of the openings the city's dining crowd keeps bringing up.
+The menu is designed for sharing, so you can order several small plates for the table. The kitchen slices kohlrabi thinly for a carpaccio and serves it with a pistachio version of romesco. The roasted cauliflower comes with garlic almadroc.
 
-## From Aürt to Trü
+For fish, there's a soup made with Mediterranean rockfish or a piece of grilled sea bass served with allipebre sauce. Among the meat dishes are veal sweetbreads, which the kitchen smokes and serves with the juices from roasting.
 
-You need to know Aürt to understand Trü. Aürt is Martínez's fine-dining restaurant in the Hilton Diagonal Mar, up at the seafront end of Avinguda Diagonal. It is the kind of booking people plan weeks ahead for a special occasion, built around a long tasting menu and the full ceremony of a starred dinner.
+## House drinks and a sweet potato dessert
 
-Trü is the other end of the scale. The concept is described as casual and informal. In practice that usually means:
+Trü makes its own modern versions of traditional drinks. One dessert combines sweet potato and dark chocolate with rancio wine.
 
-- a quicker, more flexible meal than a tasting menu
-- a room you can drop into without treating it as an event
-- the same chef's thinking, for diners who don't want a three-hour dinner
+## How the two-hour booking works
 
-The name follows the habit Martínez already had with Aürt: a short word with an umlaut. It reads like a signature, and it tells you the two places are related.
+Use the reservation form on Trü's official website to book a table. Your two hours start at the time you booked, even if you arrive late. If you expect a delay, let the restaurant know in advance. Without notice, Trü holds your table for 15 minutes and then releases it under its cancellation policy.
 
-## The Palo Verde address
+Trü provides neither high chairs nor a children's menu.
 
-Barcelona regulars will know the building as Palo Verde, and that is part of the appeal. When a chef with a star moves into a space the neighbourhood already knows, people come back to see what has changed. The menu, the room and the clientele are all being worked out again.
+## Finding Trü on Còrsega
 
-If you knew the old Palo Verde, the comparison is half the fun of a first visit. Check the restaurant's own channels for the exact address and directions before you set off.
-
-## What "informal" means on the plate
-
-The menu is likely to change considerably during the first few months. New restaurants nearly always cut and rework dishes once real diners arrive.
-
-You can still set your expectations. A casual offshoot from a starred chef usually keeps the technique and drops the formality: fewer courses, more choice, and less waiting between plates. Read the current menu online or at the door. Ask your server which dishes are new, because in a restaurant this young that list changes often.
-
-## Getting a table in Trü's first year
-
-Talk about a new opening tends to fill the bookings before most visitors catch up. Plan around that.
-
-- **Book ahead.** Use whichever booking channel the restaurant lists on its official site or social accounts, and confirm the day before.
-- **Confirm the hours yourself.** New restaurants often change their opening days during their first season.
-- **Try for a seat at the opening hour.** Rooms are usually easiest to get into before the main service fills up.
-- **Pay by card.** Card and contactless payment are standard in Barcelona restaurants, and nobody will expect cash.
-- **Tip lightly.** Service isn't treated the way it is in the US. People round up or leave a small extra for good service, and that is entirely optional.
-
-Speak a little Catalan or Spanish if you can. A *bona nit* or *buenas noches* when you arrive goes down well. Staff will switch to English happily.
-
-## Barcelona's dining clock
-
-The city eats later than most visitors expect, and this matters more than anything else when you book. Lunch is the big meal for many locals. It usually starts around 2pm and can run well into the afternoon.
-
-Dinner begins late. Restaurants that open for evening service at 8pm are often half empty for the first hour, then fill up from about 9pm. If you book early in the evening, you will probably have a quieter room and more of the staff's attention. A later booking puts you in the middle of the evening rush. Choose whichever you prefer, but match it to Trü's actual published hours.
-
-## Who Trü suits
-
-Trü suits travellers who are curious about Martínez's cooking but don't want to give a whole evening to a tasting menu. It also suits people who follow Barcelona's restaurant openings and want to eat somewhere while it is still new.
-
-If you want the full starred experience, book Aürt instead, or do both on different nights to compare them. If you just want a good meal from a serious kitchen in a more relaxed setting, Trü was opened for exactly that.
+Trü is at Carrer de Còrsega 232 in Barcelona's Eixample district. If you're travelling on the Barcelona–Vallès line, get off at Provença-Diagonal station for a walk of about four minutes. On metro lines 3 and 5, the nearest stop listed is Diagonal, about nine minutes away on foot.

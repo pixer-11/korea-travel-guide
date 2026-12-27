@@ -1,70 +1,43 @@
 ---
 lang: es
 slug: phnom-penh-sombok-restaurant
-srcHash: 'a36407c229bb'
+srcHash: '860057a3f030'
 title: 'Sombok Restaurant: dónde comer en Nom Pen'
-description: Sombok Restaurant es un restaurante de alta cocina camboyana abierto hace poco en Nom Pen. Al frente están dos chefs reconocidos que comparten el nombre de Sombok y que proponen una cocina jemer creativa y moderna, con servicio desde primera hora de la mañana hasta bien entrada la noche.
-quickAnswer: Sombok Restaurant es un restaurante de alta cocina camboyana abierto hace poco en Nom Pen. Al frente están dos chefs reconocidos que comparten el nombre de Sombok y que proponen una cocina jemer creativa y moderna, con servicio desde primera hora de la mañana hasta bien entrada la noche. Está vinculado al conocido restaurante Embassy de Siem Reap, así que conviene reservar con antelación. Antes de salir, confirme directamente con el restaurante el horario y la ubicación actuales.
+description: Sombok Restaurant, en Nom Pen, reinterpreta los clásicos jemeres. El menú cerrado cambia cada mes y se puede desayunar sin reserva en Sisowath Quay.
+quickAnswer: Sombok Restaurant sirve cocina jemer contemporánea en el número 1 de la calle 154, junto a Preah Sisowath Quay, en Nom Pen. La chef Kimsan Pol dirige la propuesta creativa del restaurante, cuyo equipo está formado íntegramente por mujeres. El menú cerrado cambia cada mes y en la cena se ha servido, por ejemplo, una sopa de tomate de sabor ácido con pato ahumado. Puede ir a desayunar sin reserva o reservar con antelación para comer o cenar.
 faq:
-  - q: ¿Quién dirige Sombok Restaurant?
-    a: La cocina está en manos de dos reconocidos chefs camboyanos que comparten el nombre de Sombok. El restaurante está vinculado a Embassy, el célebre restaurante jemer de Siem Reap.
-  - q: ¿Hace falta reservar?
-    a: Al tratarse de un restaurante recién abierto y del que se habla mucho, lo prudente es reservar con antelación, sobre todo para cenar o si va en grupo. Confirme la reserva directamente con el restaurante antes de acudir.
-  - q: ¿Cuál es el horario?
-    a: Sombok sirve desde primera hora de la mañana hasta bien entrada la noche. Como el restaurante acaba de abrir, el horario puede variar y conviene consultarlo con el propio local antes de la visita.
-  - q: ¿Cómo se llega?
-    a: En Nom Pen, lo más cómodo es recurrir a Grab o PassApp, que ofrecen tanto coches como tuk-tuks. Pida al restaurante la dirección actual y envíe al conductor la ubicación en el mapa.
-  - q: ¿Qué tipo de cocina ofrece Sombok?
-    a: Una cocina jemer creativa y moderna que reinterpreta los sabores tradicionales de Camboya. Pregunte al personal qué platos se mantienen más fieles a la tradición y cuáles son los más experimentales.
+  - q: ¿Dónde está Sombok Restaurant en Nom Pen?
+    a: En el número 1 de la calle 154, junto a Preah Sisowath Quay.
+  - q: ¿Puedo desayunar sin reservar?
+    a: Sí. Para desayunar puede ir directamente. El restaurante admite reservas anticipadas para la comida y la cena.
+  - q: ¿Se puede pedir algo aparte del menú cerrado?
+    a: También se puede comer a la carta. El menú cerrado cambia cada mes.
+  - q: ¿Qué platos sirven para cenar?
+    a: Entre los ejemplos del menú de cena figuran una sopa ácida de tomate con pato ahumado y un langostino grande salteado con salsa de albahaca sagrada.
+  - q: ¿Quiénes son las Kimsan Twins?
+    a: Son las dos chefs fundadoras, Kimsan Pol y Kimsan Sok. Sombok atribuye a Kimsan Pol la dirección creativa.
 ---
 
-El restaurante lleva el nombre que comparten sus dos chefs. Sombok es una de las aperturas más recientes de la escena gastronómica de Nom Pen. Al frente de la cocina están dos reconocidos chefs camboyanos que se llaman Sombok, y lo que allí se cocina es comida jemer con un toque moderno.
+Sombok Restaurant, en Nom Pen, se especializa en alta cocina jemer contemporánea. Su menú de cena ha incluido una sopa de tomate de sabor ácido con pato ahumado y un langostino grande salteado con salsa de albahaca sagrada.
 
-Sentarse a su mesa supone formar parte de un movimiento más amplio. En la gama más alta del mercado, los cocineros camboyanos llevan tiempo reinterpretando su propia cocina nacional: la preparan según sus propias reglas, en lugar de dejarla en manos de los bufés de hotel.
+## Un menú jemer distinto cada mes
 
-## Por qué importa el vínculo con Embassy
+La chef Kimsan Pol prepara un menú cerrado que cambia cada mes en función de los productos disponibles en Camboya. También puede pedir platos individuales a la carta.
 
-Sombok está vinculado a Embassy, en Siem Reap. Embassy se hizo un nombre como uno de los lugares que demostraron a los visitantes de Angkor que la cocina jemer podía ser refinada, ambiciosa y fiel a la temporada.
+La carta de bebidas incluye cócteles, zumos naturales, batidos y agua mineral. También hay una selección de tés y café.
 
-Ese vínculo ya dice mucho antes de llegar. Cabe esperar una cocina en la que los ingredientes y las técnicas camboyanas son los protagonistas, y no una curiosidad junto a una carta occidental. Quien haya comido en Embassy encontrará aquí a la misma familia, ahora en la capital. Quien no lo conozca puede descubrir ese enfoque en Sombok sin necesidad de viajar hacia el norte.
+## Desayunar sin reserva
 
-## Qué significa aquí «jemer moderno»
+Puede desayunar sin reserva. El restaurante admite reservas anticipadas para la comida y la cena. Cada servicio tiene su propio horario, con una pausa entre el desayuno y la comida y otra entre la comida y la cena.
 
-En un restaurante nuevo, los platos cambian con rapidez.
+## Las dos Kimsan que fundaron el restaurante
 
-La cocina jemer descansa sobre unos cuantos pilares que los chefs modernos suelen reinterpretar:
+Sombok abrió en febrero de 2021. Las chefs fundadoras fueron Kimsan Pol y Kimsan Sok. Ambas comparten el nombre Kimsan y se las conoce como las Kimsan Twins. En su web, el restaurante presenta a Kimsan Pol como responsable de la dirección creativa.
 
-- **Kroeung**: pasta machacada de citronela, galanga, cúrcuma y lima kaffir que sirve de base a muchos curris y salteados
-- **Prahok**: pasta de pescado fermentado que aporta el sabor profundo y sabroso en el que se apoya la cocina del país
-- **Amok de pescado**: el curry de coco al vapor que la mayoría de los visitantes ya conoce
-- **Pescado de agua dulce y hierbas de río**: procedentes del Mekong y del Tonlé Sap
+Sombok significa «nido» en jemer. El nombre expresa el cuidado que el equipo, formado íntegramente por mujeres, quiere dispensar a sus comensales.
 
-Las versiones creativas de estos platos suelen jugar con la textura, la presentación y el tamaño de las raciones, sin alterar el equilibrio entre lo ácido, lo salado y lo herbáceo. Pregunte a quien le atienda qué platos son los más tradicionales y cuáles los más atrevidos. En los restaurantes jemeres dirigidos por chefs, el personal suele explicarlo con gusto.
+## El comedor de Sisowath Quay
 
-## Cuándo ir
+Sombok Restaurant está en el número 1 de la calle 154, junto a Preah Sisowath Quay, en Nom Pen.
 
-Aquí la jornada empieza temprano y termina tarde. Sombok sirve desde primera hora de la mañana hasta bien entrada la noche, algo poco habitual en un restaurante de autor que ofrece una flexibilidad considerable.
-
-El calor de Nom Pen condiciona los hábitos de los vecinos a la hora de comer. En Camboya el desayuno es una comida en toda regla y las primeras horas son las más frescas del día, de modo que una visita matinal tiene todo el sentido. La cena tardía, en cambio, conviene a los viajeros que pasan la tarde en el Palacio Real o en el Museo Nacional y prefieren evitar el sol del mediodía.
-
-El horario podría variar mientras el restaurante se asienta. Confírmelo directamente con el local antes de ir.
-
-## Reservas, pagos y propinas en la capital
-
-Un restaurante nuevo y del que todo el mundo habla suele llenarse. Es mejor reservar que presentarse sin más, sobre todo para cenar o si va en grupo. En los restaurantes de autor de Nom Pen lo habitual es reservar a través de los canales propios del local o de sus perfiles en redes sociales.
-
-A la hora de pagar, en Camboya algunas cosas funcionan de otra manera:
-
-- **Dos monedas.** En el día a día se usan tanto el dólar estadounidense como el riel camboyano, y con frecuencia el cambio se devuelve en una combinación de ambos.
-- **Tarjetas y QR.** Los restaurantes de gama alta suelen aceptar tarjeta, y los pagos locales por QR, como ABA Pay, están por todas partes. Aun así, pregunte antes de darlo por hecho.
-- **Propinas.** No son obligatorias, pero se agradece dejar algo cuando el servicio ha sido bueno, sobre todo si la cuenta no incluye cargo por servicio.
-
-Lo propio de Camboya es pedir varios platos para compartir y poner el arroz en el centro de la mesa. Así, además, podrá probar más de lo que propone la cocina.
-
-## Cómo llegar y qué hacer el resto del día
-
-La mayoría de los visitantes se desplaza por la ciudad con aplicaciones de transporte. Tanto Grab como PassApp funcionan bien en Nom Pen y ofrecen coches y los rickshaws de tres ruedas que los camboyanos llaman remorks o tuk-tuks. La tarifa aparece en la aplicación antes de confirmar el viaje.
-
-Confirme con el restaurante la dirección actual de Sombok y comparta la ubicación en el mapa con el conductor. La numeración de las calles de la ciudad puede resultar confusa, y una ubicación precisa ahorra muchas vueltas.
-
-Antes o después de comer, el paseo fluvial del muelle Sisowath (Sisowath Quay) se anima a medida que baja el calor. El Palacio Real, el Museo Nacional y Wat Phnom son buenos complementos para completar la jornada. Si va por la mañana, acérquese después al Mercado Central (Phsar Thmei) o al Mercado Ruso (Phsar Tuol Tom Poung), donde verá los ingredientes de la cocina jemer amontonados en los puestos.
+El arquitecto camboyano Kimseng Ouk dirigió el diseño del interior. El interior cuenta con una instalación original del escultor Sothea Thang.

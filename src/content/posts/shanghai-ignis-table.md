@@ -1,61 +1,48 @@
 ---
 title: 'Ignis Table: Where to Eat in Shanghai'
-description: Ignis Table is a newly opened chef's table restaurant in Zhonghua Mansion, led by chef Julien Xu (ex-Ultraviolet, ex-Rêver), serving a single tasting menu, on the pricier side for the city, built around premium seafood.
+description: Ignis Table in Shanghai cooks modern Chinese seafood over charcoal, right across the counter from you. Champagne and Burgundy lead the wine list.
 country: China
 region: Shanghai
 category: restaurant
 pubDate: '2026-08-19'
 tags:
   - shanghai
-  - new & trending
-quickAnswer: Ignis Table is a newly opened chef's table restaurant in Zhonghua Mansion, led by chef Julien Xu (ex-Ultraviolet, ex-Rêver), serving a single tasting menu, on the pricier side for the city, built around premium seafood. Seats are limited and it's booking up fast as word spreads, so reserve well ahead and confirm the current hours directly with the restaurant before you go.
+  - local restaurant
+quickAnswer: Ignis Table is a counter restaurant in Huaihai Zhonghua Mansion, 885 Renmin Road, Shanghai. Julien Xu cooks modern Chinese food over charcoal, with an emphasis on seafood, and you sit facing the fire. The food comes as a set menu, with wines mostly from Champagne and Burgundy. Service is charged on top.
 faq:
-  - q: How much does a meal at Ignis Table cost?
-    a: The set menu sits on the pricier side for the city. Confirm the current price, and whether it includes service or drinks, directly with the restaurant when you reserve.
-  - q: Do I need a reservation?
-    a: Yes. It's a chef's table format with limited seating built around a single tasting menu, so walk-ins aren't realistic. Book ahead, especially for weekends.
-  - q: Where exactly is it located?
-    a: Inside Zhonghua Mansion, a multi-restaurant building in central Shanghai. Confirm the specific floor or unit when booking, since details can shift for newly opened venues.
-  - q: Who is the chef and why does that matter?
-    a: Julien Xu, who previously cooked at Ultraviolet and Rêver, two of Shanghai's best-known tasting-menu restaurants — his background signals a serious, technique-driven kitchen.
-  - q: How long should I plan for the meal?
-    a: Budget at least two to two and a half hours for the full set menu, given the course-by-course pacing typical of a chef's table format.
+  - q: Where is Ignis Table in Shanghai?
+    a: It's in Huaihai Zhonghua Mansion (淮海中华大厦) at 885 Renmin Road (人民路885号).
+  - q: Can I see the cooking from my seat?
+    a: Yes. The seats are arranged along a counter facing the live-fire cooking, so you can follow the process up close.
+  - q: What kind of food does Julien Xu cook?
+    a: Modern Chinese food cooked over charcoal, with plenty of seafood. In October 2026 the main course was yellow croaker in lotus leaf and pastry, with Dalian abalone inside.
+  - q: What sort of wine goes with the menu?
+    a: Mostly Champagne and Burgundy, chosen to go with the charcoal cooking.
+  - q: Is service included in the menu price?
+    a: No. When the restaurant opened in July 2026, a 10% service charge was added to the menu price.
 aiGenerated: true
 photoless: true
+updatedDate: '2026-12-27'
 ---
-## Why Ignis Table matters right now
 
-Shanghai's fine-dining scene rarely sits still, and Ignis Table is the name chefs and food writers keep mentioning this season. It's the new project from Julien Xu, a chef whose résumé includes stints at two of the city's most talked-about tasting-menu rooms, Ultraviolet and Rêver. That pedigree matters here. This isn't a chef testing an idea, it's someone who has spent years cooking at the edge of what modern Chinese cuisine can do, now running his own room.
+At Ignis Table the chefs cook over charcoal on the other side of the counter, so you can watch each course being made. Ignis is Latin for fire, and the room takes its colours from it, red for the flames and black for the charcoal.
 
-## What the food actually is
+## A menu that follows the fire
 
-The kitchen works around a single set menu, built on premium seafood treated with a modern Chinese sensibility rather than a European tasting-menu template. Expect the kind of composed, course-by-course pacing that lets one ingredient (a scallop, a piece of fish, a shellfish broth) carry a whole plate. Because it's a fixed format, you're trusting the chef's sequencing rather than picking dishes yourself.
+The set menu runs like a fire, from the first heat to the last warm embers. In October 2026 it opened with a brioche made with dried mustard greens from Dongyang in Zhejiang, served with green crab butter. Sea urchin ice cream, tuna with caviar and tomato followed as cold starters.
 
-That's the appeal of a true chef's table: the room is built around watching the cooking happen, not just eating the result. Expect an open kitchen or counter-style seating where the pass is close enough that you catch the plating in real time, the searing, the sauce being spooned, the last herb placed before the plate moves.
+The main course was yellow croaker wrapped in lotus leaf and pastry, with Dalian abalone hidden inside the fish. You take it apart one layer at a time.
 
-## Where to find it
+Scarlet prawns and toothfish were on the same menu. The rice took its idea from old Shanghai's scallion-oil rice, with five kinds of onion and leek and seasonal mushrooms. Dessert was a deconstructed mango and pomelo sago.
 
-Ignis Table sits inside Zhonghua Mansion, a heritage building that's become something of a vertical food destination in central Shanghai, stacking multiple serious restaurants and bars under one roof. That means you can treat a visit here as an anchor for an evening rather than a single stop. Arrive early, have a drink elsewhere in the building, then come up for the tasting menu.
+## Wine and the service charge
 
-Because it's newly opened, exact floor and entrance details can shift as the building's tenant list settles. Confirm the specific unit or floor when you book, rather than just aiming for the building's main entrance.
+The wine list leans towards Champagne and Burgundy, chosen to go with the charcoal cooking. When the restaurant opened in July 2026, a 10% service charge was added to the menu price.
 
-## Booking and what to expect on the night
+## Julien Xu's road to Renmin Road
 
-At this price point and format, Ignis Table runs on reservations, not walk-ins. A set menu priced per person, in a room built around a chef's table, means limited covers per seating. Book several weeks out if you can, longer for a weekend.
+Xu has cooked for more than 20 years. He trained at Robuchon in Macau, then worked at Ultraviolet when Paul Pairet's Shanghai restaurant was winning its first stars. After that came The PuXuan in Beijing, Anise in Shenzhen and Rêver in Guangzhou. In 2025 The Best Chef Awards gave him its One Knife distinction.
 
-- Confirm current opening days and seating times directly with the restaurant before finalizing plans
-- Ask whether the price includes service or beverage pairings when you reserve
-- Mention dietary restrictions in advance. A single set menu built on seafood is hard to adapt on the spot
-- Allow at least two to two and a half hours for a full tasting-menu seating
+## Finding the restaurant
 
-## How to visit like a local
-
-Shanghai diners treat a reservation at a chef's table like a hard commitment, not a placeholder, cancel with real notice if plans change, since seats are genuinely limited and another table is likely waiting.
-
-Payment is almost always by mobile, WeChat Pay or Alipay, rather than cash, and a service charge is often built into set-menu pricing at this tier, so ask when you book whether tipping further is expected or unnecessary.
-
-Dress a notch above casual; a chef's table experience in a building like Zhonghua Mansion tends to draw a dressed-up crowd. Arrive on time rather than early or late, tasting menus are paced course by course, and a late arrival throws off timing for everyone at the counter.
-
-The mistake newcomers make is booking a table expecting à la carte flexibility. Come ready to eat what's put in front of you, in the order the kitchen intends, and treat the sequence itself as the point of the meal rather than a limitation.
-
-Given how recently Ignis Table opened, details around hours, exact seating structure, and even the set-menu content may evolve in its first months. Treat what you read here as a starting point, and reconfirm specifics (hours, price, location within Zhonghua Mansion) with the restaurant directly before you plan your evening around it.
+Ignis Table is in Huaihai Zhonghua Mansion, at 885 Renmin Road. If you take a taxi, show the driver the address in Chinese, 人民路885号淮海中华大厦.

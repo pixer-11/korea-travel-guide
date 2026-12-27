@@ -1,25 +1,25 @@
 ---
 title: 'ERRE & URRECHU: Where to Eat in Jakarta'
-description: ERRE & URRECHU sits inside Gran Melia Jakarta in Kuningan, South Jakarta, and it's the first Asian outpost of Spanish chef Iñigo Urrechu's live-fire grill concept.
+description: ERRE & URRECHU brings Basque grilling to Gran Meliá Jakarta. Its signature Wagyu steak comes with grilled vegetables.
 country: Indonesia
 region: Jakarta
 category: restaurant
 pubDate: '2026-09-02'
 tags:
   - jakarta
-  - new & trending
-quickAnswer: ERRE & URRECHU sits inside Gran Melia Jakarta in Kuningan, South Jakarta, and it's the first Asian outpost of Spanish chef Iñigo Urrechu's live-fire grill concept. Go for the Basque-style asador cooking and the glasshouse dining room designed by CMV Architects Spain. It's newly opened, so confirm hours and book a table before heading over.
+  - local restaurant
+quickAnswer: ERRE & URRECHU is a Basque restaurant on the lobby floor of Gran Meliá Jakarta, Jalan H.R. Rasuna Said Kav. X-0, Kuningan. The June 2026 anniversary menu included grilled barramundi with gnocchi. A signature main is Spanish-style Wagyu steak. The dress code is casual, and there are two private dining rooms. You can reserve a table by phone.
 faq:
-  - q: Where exactly is ERRE & URRECHU located?
-    a: Inside Gran Melia Jakarta on Jalan HR Rasuna Said in the Kuningan district, South Jakarta.
-  - q: Do I need a reservation?
-    a: Yes, it's advisable. As a newly opened, single-dining-room concept, tables are likely limited, especially for weekend dinner service.
-  - q: What makes this restaurant different from other Spanish spots in Jakarta?
-    a: It's chef Iñigo Urrechu's first Asia branch, built around Basque-style open-fire grilling rather than the tapas-bar format more common in the city, set in a purpose-built glasshouse pavilion.
-  - q: How do I get there without a car?
-    a: There's no MRT station right at the hotel, so a taxi or ride-hail from Sudirman or the Golden Triangle area is the most practical option.
-  - q: Should I confirm hours before going?
-    a: Yes. Since the restaurant just opened, contact the hotel directly to confirm current opening days, dinner seating times, and menu before visiting.
+  - q: Where is ERRE & URRECHU in Jakarta?
+    a: On the lobby floor of Gran Meliá Jakarta, at Jalan H.R. Rasuna Said Kav. X-0 in Kuningan.
+  - q: How do I book a table?
+    a: Book by phone. If you prefer a private room, ask whether either of the two is available.
+  - q: Do I need to dress up?
+    a: No. Gran Meliá specifies a casual dress code for the restaurant.
+  - q: Is there a fish option alongside the steaks?
+    a: In June 2026 the anniversary menu included a fillet of barramundi cooked on the grill and served with gnocchi.
+  - q: What does the name mean?
+    a: Erre means to burn in Basque. Urrechu is the surname of Íñigo Urrechu, the Basque chef behind the restaurant.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/1529286_cCUuFtOS202qHQvy4DPn4-Rit93r1FBvAl_XGzpdzB4.jpg
@@ -29,40 +29,31 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
 ---
 
-## A Basque grill lands in Kuningan
+Erre means “to burn” in Basque. The restaurant takes the other half of its name from Íñigo Urrechu, the Basque chef who leads the ERRE & URRECHU concept. In Jakarta, the kitchen uses the grill for fish and vegetables as well as beef.
 
-ERRE & URRECHU is the first Asia branch of chef Iñigo Urrechu's Spanish restaurant group. It opened inside Gran Melia Jakarta, one of the city's established five-star hotels in the Kuningan business district. The name pairs "Erre," a nod to the rolled Spanish R, with Urrechu's own surname.
+## Barramundi and Spanish-style steak
 
-Urrechu built his reputation in Madrid on live-fire cooking rooted in Basque tradition. That same asador technique, whole cuts and vegetables cooked directly over open flame, anchors the Jakarta menu. It's a rare format in the city, where Spanish restaurants tend toward tapas bars rather than fire-driven grill houses.
+For its first anniversary in June 2026, the Jakarta kitchen put grilled barramundi fillet on the menu with gnocchi.
 
-## The glasshouse dining room
+In its June 2026 coverage, detikFood also highlights a signature main course, the Wagyu MB5 Chuletón Español. This Spanish-style steak comes with grilled vegetables.
 
-The restaurant's centerpiece is a glass-enclosed dining structure designed by CMV Architects Spain. Diners can watch the grill work through the glass, turning the cooking itself into part of the room's theater. This kind of architect-led, single-purpose dining space is unusual for a Jakarta hotel restaurant, most of which favor multi-function ballroom-adjacent layouts.
+The same article names Basque-style cheesecake as one of the house specialities. The cellar stocks wines from Spain and other countries.
 
-- Setting: standalone glasshouse pavilion within the Gran Melia grounds
-- Design firm: CMV Architects Spain
-- Signature technique: open-flame Basque-style grilling
-- Chef: Iñigo Urrechu, leading his brand's Asia debut
+## An olive tree and an open kitchen
 
-The restaurant opened recently. Expect a formal, occasion-driven room rather than a casual walk-in bar.
+CMV Architects designed the interior. An olive tree forms the centrepiece of the spacious, conservatory-style dining room. The restaurant also has ambient lighting, an open kitchen, a European-style bar and two private dining rooms.
 
-## Getting there and what to check first
+Gran Meliá lists the dress code as casual. You can book by phone or WhatsApp and ask about a private room when you reserve.
 
-Gran Melia Jakarta sits on Jalan HR Rasuna Said in Kuningan, close to the Setiabudi and Kuningan office and diplomatic corridor. It's a straightforward taxi or ride-hail trip from Sudirman or the Golden Triangle hotels; there's no MRT station directly at the door, so a car remains the practical route.
+## From Marbella and Barcelona to Jakarta
 
-Given how new the restaurant is, treat published hours, menu items, and prices as unconfirmed until you check directly. Call the hotel or check Gran Melia's own channels before setting out, especially for dinner reservations on weekends when hotel dining rooms in this district fill with business entertaining.
+The Jakarta restaurant opened on 13 June 2025, following the restaurants in Marbella and Barcelona. It was the first ERRE & URRECHU restaurant in Asia. In August 2026, Alejandro García Martín was head chef in Jakarta.
 
-Don't assume walk-in availability. A live-fire concept with a single glasshouse dining room likely runs limited covers per seating, so a booked table beats arriving on spec.
+According to Gran Meliá, ERRE & URRECHU won Best Spanish Restaurant at the Exquisite Awards 2025.
 
-## Ordering and dining etiquette here
+## Finding the restaurant in Gran Meliá
 
-Spanish grill houses of this style typically build a meal around shared cuts meant for the table rather than individual mains. Ask your server how the asador portions are typically split before ordering, since sharing plans shape how much to order.
-
-- Confirm current opening days and dinner seating times directly with the hotel
-- Book ahead, particularly for weekend dinner
-- Expect formal hotel-restaurant dress standards given the Gran Melia setting
-- Ask about the grill's daily cuts, since live-fire menus often shift with what's fresh
-
-Tipping in Jakarta hotel restaurants usually follows the bill's included service charge; additional cash tipping isn't obligatory but is appreciated for standout service. Card payment is standard at this price tier, so cash isn't essential to bring.
+The hotel is at Jalan H.R. Rasuna Said Kav. X-0 in Kuningan. ERRE & URRECHU operates independently on the lobby floor of Gran Meliá Jakarta.

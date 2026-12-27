@@ -1,60 +1,71 @@
 ---
 title: 'NÔM: Where to Eat in Ho Chi Minh City'
-description: NÔM is a Michelin Selected restaurant in Ho Chi Minh City run by Chef Chris Fong, named Opening of the Year in the 2026 Vietnam MICHELIN Guide.
+description: NÔM in Ho Chi Minh City serves 15 Vietnamese courses over about two and a half to three hours. Guests carry a paper passport between stages of the meal.
 country: Vietnam
 region: Ho Chi Minh City
 category: restaurant
 pubDate: '2026-07-29'
 tags:
   - ho chi minh city
-  - new & trending
-quickAnswer: NÔM is a Michelin Selected restaurant in Ho Chi Minh City run by Chef Chris Fong, named Opening of the Year in the 2026 Vietnam MICHELIN Guide. It's a serious reservation-first destination for modern Vietnamese cooking rather than a walk-in street-food stop, so book ahead and confirm current hours before you go.
+  - local restaurant
+quickAnswer: NÔM is a Vietnamese tasting-menu restaurant at 53 Trần Nhật Duật in Tân Định Ward, Ho Chi Minh City. Chef Chris Fong serves 15 courses over about two and a half to three hours, with guests moving from room to room during dinner. Each person must order at least one set menu. The restaurant recommends reserving through TableCheck, and dietary requests need at least 72 hours' notice.
 faq:
-  - q: Do I need a reservation for NÔM?
-    a: Yes, as the 2026 Vietnam MICHELIN Guide's Opening of the Year, tables are in high demand. Book as far ahead as possible and reconfirm close to your visit date.
-  - q: What kind of food does NÔM serve?
-    a: Modern Vietnamese cuisine under Chef Chris Fong. Specific dishes and pricing aren't fixed public knowledge yet, so check the current menu directly with the restaurant.
-  - q: How do I get to NÔM in Ho Chi Minh City?
-    a: Taxi or a ride-hailing app like Grab is the simplest way to reach most central Saigon restaurants, including newly opened ones. Confirm the exact address when you book, since details can shift in a restaurant's first year.
-  - q: Are hours and prices confirmed?
-    a: The restaurant opened very recently, so its hours, seating arrangements and prices may still change. Verify directly with NÔM or your reservation platform before finalizing plans.
-  - q: Is NÔM good for a special occasion?
-    a: Given its Michelin recognition and award-winning debut, it suits an evening you want to build a trip around rather than a casual, spontaneous meal.
+  - q: Where is NÔM in Ho Chi Minh City?
+    a: At 53 Trần Nhật Duật in Tân Định Ward.
+  - q: How long does dinner take?
+    a: Allow about two and a half to three hours for the 15 courses. In December 2026, Esquire Vietnam described guests carrying a paper passport from one stage of dinner to the next.
+  - q: Can two people share a single tasting menu?
+    a: No. Everyone has to order at least one set menu of their own.
+  - q: How far ahead should I mention dietary needs or cancel?
+    a: Give at least 72 hours' notice for dietary requests. To qualify for a full refund, cancel more than 72 hours before the original reservation time.
+  - q: Is there a dress code, and can I bring young children?
+    a: There's no formal dress code. NÔM advises against bringing children under ten.
 aiGenerated: true
 draft: false
 photoless: true
+updatedDate: '2026-12-27'
+place:
+  id: ChIJBXnLukwpdTER55hjwySd-9w
+  name: NÔM Cultural Dining
+  address: 53 Đ. Trần Nhật Duật, Tân Định, Hồ Chí Minh 71008, Vietnam
+  rating: 4.9
+  userRatingsTotal: 487
+  googleMapsUrl: https://maps.google.com/?cid=15923493688720988391&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 10.7940484
+  lng: 106.68962719999999
+  priceLevel: 4
+  phone: +84 375 302 053
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 4:00 – 11:00 PM'
+    - 'Wednesday: 4:00 – 11:00 PM'
+    - 'Thursday: 4:00 – 11:00 PM'
+    - 'Friday: 4:00 – 11:00 PM'
+    - 'Saturday: 4:00 – 11:00 PM'
+    - 'Sunday: 4:00 – 11:00 PM'
 ---
 
-## Why NÔM matters right now
+At NÔM, guests carry a small paper passport from one stage of dinner to the next, as Dan Q. Dao described in Esquire Vietnam in December 2026. Chef Chris Fong reinterprets Vietnamese culinary traditions in a 15-course tasting menu.
 
-Every dining scene has a moment when a single opening reshuffles the conversation, and in Ho Chi Minh City that opening is NÔM. Chef Chris Fong's restaurant didn't just get a nod from the newly-arrived Vietnam MICHELIN Guide, it took home the 2026 Opening of the Year award, the kind of recognition that turns a restaurant into a talking point across the city's food circles almost overnight.
+## Fifteen courses and several stops
 
-Saigon has no shortage of buzzy new rooms, but few arrive with this level of validation attached before the first anniversary candles are even lit.
+Allow roughly two and a half to three hours for dinner. Guests move between rooms in a villa with staircases. NÔM has no formal dress code and recommends comfortable clothing for the walk between rooms.
 
-You feel that momentum before you've tasted anything. Word like this travels fast among a city's serious eaters, the kind who track Michelin Selected lists the way others track football tables, and a fresh Opening of the Year title means tables fill quickly and stay hard to get. If you're building a food-focused trip to Vietnam and want to see where the local scene is heading rather than where it's already been, this is a name worth prioritizing on the list.
+The address is 53 Trần Nhật Duật in Tân Định Ward, Ho Chi Minh City. NÔM advises against bringing children under ten, though families can contact the restaurant to discuss special arrangements.
 
-## What sets it apart
+## Reservations and minimum orders
 
-NÔM's calling card is modern Vietnamese cooking under Chef Chris Fong, the kind of kitchen where a chef's own point of view sits alongside the dishes and techniques the country is known for. That's precisely the profile the Michelin inspectors tend to single out in a young, fast-evolving guide edition: not a museum-piece of tradition, and not a foreign transplant either, but something that reads as distinctly of this city while still surprising people who think they know Vietnamese food well.
+NÔM recommends booking through TableCheck and requires a deposit. Each guest must order at least one set menu. The restaurant publishes its menu in English, Vietnamese and Chinese.
 
-Exact dishes and pricing shift as any new menu settles in, so rather than promise you a specific plate, treat a visit as a chance to see a chef's current thinking rather than a fixed script.
+## The two 72-hour deadlines
 
-The "Opening of the Year" framing also tells you something practical: this is a newer address, still finding its rhythm, which means details like table turnover, seating layout, and even the exact hours can change faster than at an established institution. Treat anything you read online, including this guide, as a starting point, and verify the specifics directly with the restaurant before you plan an evening around it.
+Tell the restaurant about special dietary requirements at least 72 hours before dinner. To receive a full refund of your deposit, cancel more than 72 hours before the original reservation time.
 
-## Getting there and planning around it
+Sort out both at least four days before you go, and neither deadline will catch you out.
 
-Ho Chi Minh City's most talked-about new openings tend to cluster in and around the central districts favored by both residents and visitors, and a restaurant with this profile is easiest to reach by taxi or ride-hailing app (Grab is the standard here) rather than trying to navigate exact bus routes. Because the address, hours, and reservation system for a newly awarded restaurant can shift in its first year (sometimes expanding seating, sometimes tightening booking windows in response to demand) confirm the current location and opening hours through the restaurant's official channels or a trusted reservation platform shortly before you go, rather than relying on older listings.
+## Cơm tấm, bò kho and the SÂM bar
 
-Build in a full evening rather than a quick stop. Restaurants that cook with this level of intention are generally built around a paced, multi-course rhythm, not a fast in-and-out meal, so this suits a dedicated dinner rather than a stop wedged between other plans.
+Dao singled out Fong's playful interpretation of cơm tấm, the Vietnamese broken-rice dish. He also described NÔM's bò kho, a Vietnamese beef stew, as rich and comforting.
 
-## How to visit like a local
-
-In a city where a fresh Michelin accolade can mean a restaurant is booked out weeks in advance, the single biggest mistake visitors make is assuming they can walk in. Reserve as early as you can once your travel dates are set, and reconfirm the booking a day or two ahead, a courtesy that's increasingly expected at in-demand Saigon restaurants, where no-shows can cost a table to someone else on a waiting list.
-
-Dress a notch smarter than typical Saigon streetwear; a room with this kind of recognition tends to draw an evening crowd doing the same. Payment at contemporary fine-dining and Michelin-recognized spots across the city is almost always by card, with service charges sometimes built in, so it's worth asking when you book whether tipping on top is expected or unnecessary.
-
-And if you want the fullest picture of what makes NÔM distinct, go in with curiosity rather than a fixed idea of "authentic" Vietnamese food. This is a kitchen being celebrated precisely for pushing past that expectation.
-
-## Nearby, before or after
-
-Pair a NÔM dinner with a wander through whichever central district it sits in, Ho Chi Minh City's downtown core rewards an unhurried walk past colonial-era architecture, rooftop bars, and late-night café culture. Since exact neighboring streets depend on NÔM's current address, check a map once you've confirmed the reservation so you can plan a pre-dinner coffee or a post-dinner nightcap within easy walking distance.
+His account of the dinner also praised the striking interiors of the villa and SÂM, the restaurant's cocktail bar.

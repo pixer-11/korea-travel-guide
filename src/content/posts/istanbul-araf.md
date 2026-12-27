@@ -1,25 +1,25 @@
 ---
 title: 'Araf: Where to Eat in Istanbul'
-description: Araf is a tiny counter restaurant in Kozyatağı, on Istanbul's Asian side, where chefs Kenan Çetinkaya and Pınar Korgan Çetinkaya cook over open fire.
+description: Araf in Istanbul seats 12 at a counter overlooking an open fire. Offal is a speciality, with vegetable dishes on the seasonal menu too.
 country: Turkey
 region: Istanbul
 category: restaurant
 pubDate: '2026-10-01'
 tags:
   - istanbul
-  - new & trending
-quickAnswer: Araf is a tiny counter restaurant in Kozyatağı, on Istanbul's Asian side, where chefs Kenan Çetinkaya and Pınar Korgan Çetinkaya cook over open fire. It won its first Michelin Star in 2026 for that fire-led, pure Turkish cooking. Seats are few, so check reservations and current hours before you cross the Bosphorus.
+  - local restaurant
+quickAnswer: Araf is a 12-seat restaurant in Istanbul's 19 Mayıs neighbourhood, with a counter facing an open-fire kitchen. The chefs specialise in offal, and the seasonal menu also includes dishes centred on vegetables. You can watch your order being prepared and hear about each dish as it's served. Use the reservation link on the restaurant's website or enquire by phone.
 faq:
   - q: Where is Araf in Istanbul?
-    a: Araf is in Kozyatağı, in the Kadıköy district on Istanbul's Asian side. The nearest metro stop is Kozyatağı on the M4 line. Confirm the exact street address when you book.
-  - q: How do I get to Araf from the European side?
-    a: From Sultanahmet, take the Marmaray to Ayrılık Çeşmesi and change to the M4 towards Sabiha Gökçen Airport. From Karaköy, Eminönü or Beşiktaş, take a ferry to Kadıköy and board the M4 there. Allow about an hour.
-  - q: Do I need a reservation at Araf?
-    a: Plan on yes. It's a tiny counter restaurant that won its first Michelin Star in 2026, so seats are limited. Book through the restaurant's official channels and confirm current hours before you go.
-  - q: What kind of food does Araf serve?
-    a: Open-fire cooking that highlights pure Turkish flavours, from chefs Kenan Çetinkaya and Pınar Korgan Çetinkaya. That approach earned the Michelin Star. Ask when you book what the current menu format is.
-  - q: What is near Araf for before or after dinner?
-    a: Bağdat Caddesi, the Asian side's long shopping avenue, is a short taxi ride south. Kadıköy's market streets and ferry pier are a few M4 stops west.
+    a: It's in the 19 Mayıs neighbourhood. The restaurant goes by Araf İstanbul.
+  - q: How many people can eat there?
+    a: There are places for 12 guests at a counter facing the kitchen.
+  - q: Is there much to eat besides offal?
+    a: The menu includes dishes centred on vegetables. The selection changes with the seasons, so ask about the menu for your visit if you'd prefer to avoid offal.
+  - q: What can I see from the counter?
+    a: You can follow your order from preparation through to plating, with the open fire in view. The team talks you through each dish.
+  - q: How do I reserve a seat?
+    a: Follow the reservation link on Araf's website. You can also enquire about a booking by phone.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/70527721_LFGxDHoKG99PeO3iIdlTYWyMnTxK2jSI9WJGEp2qIVU.jpg
@@ -29,38 +29,25 @@ heroImage:
   focus:
     x: 45
     'y': 45
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
-## Fire, a counter and two chefs
+At Araf, you can watch the chefs put together the very dish you're about to eat. The counter brings you close enough to follow the work around the open fire, right down to the last touches on the plate. Offal is a particular interest of the kitchen, which makes this an intriguing place to try a cut you wouldn't usually order.
 
-Araf is small on purpose. It's a counter restaurant, so you eat facing the cooking, with the fire and the chefs a short reach away. Kenan Çetinkaya and Pınar Korgan Çetinkaya run it together. The focus is open-fire cooking built around pure Turkish flavours.
+## Twelve places facing the fire
 
-That focus earned Araf its first Michelin Star in 2026. A counter this small doesn't let a kitchen hide anything. You see each plate assembled and the flame that cooked it, which is the point of eating here.
+This is a chef's table with a counter facing the open-fire kitchen. As you watch the chefs prepare and plate your order, the team explains each dish.
 
-## Why Kozyatağı, and why cross the water
+For a seat at the counter, follow the reservation link on Araf's own website. The restaurant is in Istanbul's 19 Mayıs neighbourhood. You can contact the team by phone with questions about your visit.
 
-Kozyatağı is a residential and office district in Kadıköy, on the Asian side. Most visitors staying in Sultanahmet or Beyoğlu never get there. A starred meal pulls you into a part of Istanbul where people actually live and work, away from the old city's tour circuit.
+## Offal and the vegetable dishes
 
-Bağdat Caddesi, the long shopping avenue of the Asian shore, is a short taxi ride south. Kadıköy's market streets around the ferry pier are a few metro stops west. Either makes a good walk before dinner.
+The chefs aim to turn unfamiliar ingredients into favourites. They say their offal dishes are a particularly good example of that approach. They draw on suppliers across Türkiye and give themselves considerable freedom in the kitchen, without tying the cooking to any one culinary tradition.
 
-## Getting to Araf
+Vegetables also take the lead in some dishes. The chefs update the menu with the seasons and make other periodic changes.
 
-Kozyatağı station is on the **M4 metro line**, which runs from Kadıköy out to Sabiha Gökçen Airport. Your route depends on where you're staying:
+## The couple behind the counter
 
-- **From Sultanahmet or Sirkeci:** take the Marmaray under the Bosphorus to Ayrılık Çeşmesi, then change to the M4 towards Sabiha Gökçen Airport.
-- **From Karaköy, Eminönü or Beşiktaş:** take a ferry to Kadıköy (about 20 minutes on the water), then board the M4 at Kadıköy station.
-- **By taxi:** the bridges can jam badly at evening rush hour. Rail is usually the more predictable option.
+Chefs Kenan Çetinkaya and Pınar Korgan Çetinkaya founded Araf together. Both graduated from the Department of Gastronomy and Culinary Arts at Yeditepe University and later married.
 
-From the European side, allow about an hour door to door. Confirm the exact address when you book and check the walk from Kozyatağı station on a map app.
-
-## Booking a seat at the counter
-
-Plan ahead. A tiny dining room that has just been starred doesn't have many seats, and walk-ins are a gamble. Some practical points:
-
-- **Reserve early** through the restaurant's official channels, and check its current opening days and hours before you plan the evening around it.
-- **Mention dietary needs when you book.** A counter kitchen cooking over fire plans its service carefully, and last-minute swaps are harder.
-- **Arrive on time.** Counter seating usually runs to a shared rhythm, so one late party holds up everyone else.
-- **Paying:** cards are widely accepted in Istanbul restaurants. Tipping around 10 percent is customary in Turkey for good service, often left in cash even when you pay the bill by card.
-
-Check prices on the restaurant's own site or ask when you reserve. At the counter, you can watch the cooking and talk to the chefs when they have a moment, so take the chance to ask what's on the fire.
+Pınar completed one of her internships at Arzak in San Sebastián, Spain. Kenan worked for a year at La Petite Maison in Miami. The couple say they first had the idea for Araf in February 2023.

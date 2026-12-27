@@ -1,54 +1,44 @@
 ---
 lang: es
 slug: tashkent-shavi-coffee-roasters
-srcHash: '913ea30238d0'
+srcHash: 'a50d40f1da7f'
 title: 'Shavi Coffee Roasters: guía de viaje de Taskent'
-description: Shavi Coffee Roasters en Taskent es la nueva sede de la cadena de café de Tiflis en la calle Bukhara, y desde su apertura ya se ha convertido en uno de los mostradores de café más concurridos de la ciudad.
-quickAnswer: Shavi Coffee Roasters en Taskent es la nueva sede de la cadena de café de Tiflis en la calle Bukhara, y desde su apertura ya se ha convertido en uno de los mostradores de café más concurridos de la ciudad. Todavía no existen datos verificados de afluencia, así que conviene ir un día entre semana a media mañana si se quiere conseguir asiento, y confirmar el horario vigente antes de salir, ya que un local tan reciente aún puede estar ajustando sus horarios. Incluso fuera de las horas punta es de esperar una espera breve, dado lo rápido que ha ganado popularidad.
-faq: []
+description: Shavi Coffee Roasters tiene dos cafeterías en Taskent. La de Buyuk Turon comparte edificio con el tostadero y tiene wifi, enchufes y terraza de verano.
+quickAnswer: Shavi Coffee Roasters nació en Tiflis y tiene dos cafeterías en Taskent, en el 41 de Buyuk Turon Street y el 43 de Shota Rustaveli Street. Elija la de Buyuk Turon si busca el tostadero, una terraza de verano o un enchufe para el portátil. Ambas sirven expresos y café de filtro y venden café en grano. Si le interesa una bolsa concreta, escriba a Shavi antes de ir para que se la guarden.
+faq:
+  - q: ¿En cuál de las dos cafeterías de Shavi Coffee Roasters está el tostadero?
+    a: Comparte edificio con la cafetería del 41 de Buyuk Turon Street. El otro local de Taskent está en el 43 de Shota Rustaveli Street.
+  - q: ¿Puedo trabajar con el portátil?
+    a: La cafetería de Buyuk Turon tiene wifi y enchufes. Shavi invita a los clientes a quedarse a pasar la tarde.
+  - q: ¿Hay mesas al aire libre?
+    a: El local de Buyuk Turon tiene terraza de verano.
+  - q: ¿Qué opciones hay de café de filtro?
+    a: Puede elegir entre café preparado en tandas y un café de origen único que se prepara a mano con una Hario V60. El café que se utiliza para la V60 va cambiando.
+  - q: ¿Puedo reservar una bolsa de café?
+    a: Sí. Escriba a Shavi antes de ir y le guardarán una bolsa. En ambas cafeterías también se venden utensilios para preparar café.
 ---
 
-La calle Bukhara (Bukhara Street), en Taskent, se ha convertido en los últimos dos años en un corredor de cafeterías nuevas y locales de diseño cuidado, y Shavi Coffee Roasters es el nombre más reciente que atrae a la gente desde la acera. Se trata de una filial llegada desde Tiflis, parte de una pequeña cadena tostadora georgiana que ha crecido tan rápido que abrió un local en Washington DC casi al mismo tiempo que aterrizaba aquí.
+Shavi Coffee Roasters nació en Tiflis y tuesta en Taskent el café que sirve en sus dos locales de la ciudad. Shavi significa «negro» en georgiano. Según la web de la empresa, las dos cafeterías de Taskent abren todos los días.
 
-Esa trayectoria ya dice mucho por sí sola: no se trata de una cafetería independiente que está probando el mercado, sino de una marca que ya sabe cómo lograr que un local se sienta lleno de vida.
+## Cuál de las dos cafeterías elegir
 
-## Por qué este local en particular
+La cafetería del número 41 de Buyuk Turon Street comparte edificio con el tostadero de Shavi. Alsu es la responsable del tueste.
 
-Taskent no tiene escasez de bares de espresso que persiguen al mismo público instagrameable de la leche de avena. Lo que distingue a Shavi es su origen en Tiflis, algo que pesa de verdad para cualquiera que haya pasado tiempo en la escena cafetera del Cáucaso durante la última década.
+Shavi invita a los clientes a pasar la tarde en Buyuk Turon. El local tiene wifi y enchufes para el portátil y, en verano, se puede tomar el café en la terraza.
 
-Los tostadores georgianos se han ganado fama por seleccionar el grano con rigor y tostarlo en el propio local en lugar de importarlo ya tostado, y la rápida expansión internacional de Shavi (Taskent y Washington DC casi en paralelo) sugiere que están exportando un modelo que ya funciona, no experimentando sobre el terreno.
+A ciertas horas hay bastante gente. En su guía de mayo de 2026, la escritora de viajes Megan Starr contó que encontró el local de Taskent muy concurrido.
 
-## Cómo encontrarlo en la calle Bukhara
+La otra cafetería está en el número 43 de Shota Rustaveli Street. Las dos comparten la carta básica de cafés y venden tanto café en grano como utensilios para prepararlo en casa.
 
-La calle Bukhara se encuentra en una zona del centro de Taskent que lleva tiempo transformándose, con una sucesión de locales de comida y bebida nuevos que van reemplazando a los comercios antiguos. La ubicación de Shavi encaja perfectamente en ese patrón: una calle fresca y de alta rotación, donde las nuevas aperturas atraen rápido a una primera oleada de clientes curiosos.
+## Café por tandas o a mano con una V60
 
-Al tratarse de una apertura muy reciente, todavía no hay datos públicos definitivos sobre el horario exacto, el aforo o si aceptan reservas. Conviene comprobar el horario de apertura vigente y si se puede entrar sin reserva o es más prudente reservar antes de acercarse, idealmente el mismo día.
+Ambas cafeterías utilizan granos tostados unos días antes para preparar expresos, cafés con leche y café de filtro en tandas. También puede pedir un café de origen único preparado a mano con una Hario V60. El café que utilizan para la V60 va cambiando.
 
-## Qué esperar en el interior
+## Café en grano para llevar a casa
 
-No hay que esperar una cafetería de barrio tranquila con mesas vacías a las tres de la tarde. Desde su apertura, Shavi ha atraído multitudes tan numerosas que ya se habla de ella como una de las aperturas de café más comentadas de Taskent este año.
+A finales de diciembre de 2026 se vendían estos cafés en grano, uno para expreso y otro para filtro.
 
-Esa popularidad tiene dos caras para quien visita el local. Por un lado, ofrece un ambiente genuinamente animado, con una energía que las aperturas nuevas rara vez mantienen más allá del primer mes. Por otro, conviene contar con una cola o una espera para conseguir mesa, sobre todo si se llega en un momento de máxima afluencia obvio, como una tarde de fin de semana.
+- **Para expreso** se ofrecía un café de proceso natural de Araponga, en Brasil.
+- **Para filtro** había un café lavado de Chelbesa, en la zona etíope de Yirgacheffe.
 
-## Cómo conseguir mesa sin esperar demasiado
-
-Hay algunas estrategias prácticas que funcionan en cualquier cafetería recién viralizada, y aquí también sirven.
-
-- Ir entre semana en lugar de un fin de semana si el horario lo permite; las nuevas aperturas atraen a las multitudes más grandes los sábados y domingos.
-- Apuntar a media mañana, después del ajetreo inicial de la apertura pero antes de que llegue el público del almuerzo.
-- Si la cafetería cuenta con algún sistema de reserva o lista de espera a través de una aplicación o Instagram, conviene usarlo en lugar de simplemente presentarse y confiar en la suerte.
-- Tener en mente una cafetería alternativa en la calle Bukhara. Si la cola de Shavi llega hasta la puerta, la calle ofrece otros locales nuevos donde tomar un café mientras se libera una mesa.
-
-## Pedir como se haría en Tiflis
-
-Las cadenas de café georgianas de este tipo suelen apostar por los clásicos a base de espresso hechos con esmero: flat whites, cortados, cafés de filtro de grano de origen único, además de bollería horneada que suele agotarse a primera hora de la tarde. Conviene tratar la carta del mostrador como se haría en cualquier tostador especializado: preguntar qué se ha tostado esa semana en lugar de recurrir por defecto a lo ya conocido.
-
-No conviene dar por hecho que la carta, los precios o los nombres exactos de las bebidas coincidan con los de un Shavi en Tiflis o en otro lugar; un local recién abierto suele ajustar su oferta a los gustos y al suministro locales durante sus primeros meses. Es mejor preguntar directamente al personal en lugar de fiarse de una foto de carta antigua vista en internet.
-
-En las cafeterías más nuevas de Taskent el pago suele hacerse principalmente con tarjeta, pero conviene llevar algo de efectivo local de reserva, ya que un local tan reciente aún puede estar terminando de ajustar su sistema de cobro.
-
-## Cómo integrarlo en una visita más larga
-
-La calle Bukhara premia el paseo pausado más que la parada única. Conviene tomar Shavi como punto de referencia para una hora o dos, y no como un espresso rápido de entrada y salida, ya que la propia calle se ha convertido en uno de los lugares más interesantes del centro de Taskent para ver lo que está construyendo la generación más joven y atenta al diseño de la ciudad.
-
-Si el aforo lo permite, se puede llevar un libro o el portátil de trabajo, pero conviene comprobarlo antes, ya que una cafetería tan recientemente popular puede priorizar la rotación de mesas frente a las estancias largas en las horas punta.
+La selección de café en grano cambia cada semana. Si busca un café concreto, escriba a Shavi antes de ir para que le guarden una bolsa.

@@ -1,94 +1,39 @@
 ---
 lang: es
 slug: london-oudh-1722
-srcHash: '35f6d26f4d82'
+srcHash: '26d49ae7f007'
 title: 'Oudh 1722: dónde comer en Londres'
-description: En el barrio londinense de Borough, Oudh 1722 sirve cocina awadhi, la tradición culinaria de las cortes reales de Lucknow.
-quickAnswer: En el barrio londinense de Borough, Oudh 1722 sirve cocina awadhi, la tradición culinaria de las cortes reales de Lucknow. Abrió sus puertas en mayo de 2026 y es el primer restaurante en Londres de Aktar Islam, cuyo Opheem de Birmingham cuenta con dos estrellas Michelin. Como figura entre las aperturas más comentadas del año, conviene reservar con antelación y consultar el horario vigente en los canales oficiales del restaurante antes de acudir.
+description: Oudh 1722, en el barrio londinense de Borough, sirve la cocina de Awadh de Aktar Islam. Las mesas se reservan con hasta 90 días de antelación.
+quickAnswer: Oudh 1722 es el restaurante de Aktar Islam especializado en cocina de Awadh. Está en el 66 de Union Street, en el barrio londinense de Borough, cerca de la estación de metro del mismo nombre. En mayo de 2026, Hot Dinners probó un biryani de rabo de buey, arroz basmati envejecido y zanahoria dulce. En diciembre de 2026, The Infatuation encontró especialmente difícil conseguir mesa para cenar. Las reservas se abrían con 90 días de antelación y a última hora se liberaban más mesas.
 faq:
-  - q: ¿Dónde se encuentra Oudh 1722 en Londres?
-    a: Está en Borough, dentro del distrito de Southwark, muy cerca del puente de Londres por el lado sur. Las estaciones de metro más próximas son London Bridge (líneas Northern y Jubilee) y Borough (línea Northern). Antes de ir, consulte la dirección exacta en la web del restaurante.
-  - q: ¿Quién es el chef de Oudh 1722?
-    a: Aktar Islam. Su restaurante de Birmingham, Opheem, tiene dos estrellas Michelin, y Oudh 1722, inaugurado en mayo de 2026, es el primero que abre en Londres.
-  - q: ¿Hace falta reservar?
-    a: Sí, conviene hacerlo. Se trata de una de las aperturas londinenses más comentadas de 2026, así que lo mejor es reservar cuanto antes a través del canal oficial del restaurante. Entre semana y en las franjas de menor demanda suele resultar más fácil conseguir mesa. Confirme el horario antes de su visita.
-  - q: ¿Qué es la cocina awadhi?
-    a: Es la cocina cortesana de Awadh, la región del norte de la India que rodea Lucknow y que los nababes gobernaron a partir de 1722. Destaca por la cocción lenta «dum» en ollas selladas, por kebabs delicados como el galouti y por sus aromáticos biryanis. Para saber qué platos sirve realmente el restaurante, consulte su carta actual.
-  - q: ¿Qué se puede hacer en los alrededores?
-    a: En el mismo barrio se encuentran Borough Market y la catedral de Southwark. Sobre la estación de London Bridge se alza The Shard, y desde allí el Thames Path, el sendero del Támesis, sigue hacia el oeste hasta el Shakespeare's Globe y la Tate Modern.
+  - q: ¿Dónde está Oudh 1722 en Londres?
+    a: En el 66 de Union Street, en Borough. La estación de metro más cercana es Borough.
+  - q: ¿Con cuánta antelación puedo reservar?
+    a: En diciembre de 2026, The Infatuation indicó que las reservas se abrían con 90 días de antelación. El restaurante también liberaba mesas a última hora.
+  - q: ¿Qué lleva el biryani de rabo de buey?
+    a: El mutanjan dum biryani que probó Hot Dinners en mayo de 2026 combinaba rabo de buey con arroz basmati envejecido y zanahoria dulce.
+  - q: ¿Quién dirige la cocina?
+    a: Aktar Islam está al frente del restaurante. Cuando Hot Dinners lo visitó en mayo de 2026, el jefe de cocina George Cooke dirigía el día a día de la cocina.
+  - q: ¿Hay un único comedor grande?
+    a: En su reseña de mayo de 2026, Hot Dinners describe un comedor grande abajo y tres salas más pequeñas arriba. El restaurante ocupa tres plantas de un edificio victoriano protegido.
 ---
 
-## Lucknow, al sur del río
+Rabo de buey, zanahoria dulce y arroz basmati envejecido eran los ingredientes del biryani que Hot Dinners probó en Oudh 1722 en mayo de 2026. Es uno de los platos con los que Aktar Islam interpreta la cocina de Awadh propia de Lucknow en su primer restaurante londinense, inaugurado el 1 de mayo de 2026.
 
-Nadie esperaría encontrar una corte real en Borough. A pocos minutos a pie del puente de Londres, por el lado sur, el barrio es un paisaje de arcos ferroviarios, puestos de mercado y viejos almacenes de ladrillo. Desde mayo de 2026, entre esas calles se encuentra también Oudh 1722, un restaurante dedicado a la cocina cortesana de Lucknow, en el norte de la India.
+## Dos oportunidades para reservar mesa por la noche
 
-Su llegada no pasó desapercibida. La prensa gastronómica londinense lo situó entre las aperturas más esperadas del año, y buena parte de ese interés se debe a quién está al frente de los fogones.
+La web del restaurante enlaza con la plataforma de reservas SevenRooms. En su guía de reservas de restaurantes londinenses del 22 de diciembre de 2026, The Infatuation señaló que Oudh 1722 admitía reservas con hasta 90 días de antelación, pero apenas encontró mesas disponibles para cenar.
 
-## El chef que llegó desde Birmingham
+Según la misma guía, el restaurante también liberaba varias mesas a última hora. Si no consiguió mesa al abrirse el plazo, vuelva a consultar SevenRooms poco antes de la fecha elegida.
 
-El nombre que hay que conocer es el de Aktar Islam. Su restaurante de Birmingham, Opheem, tiene dos estrellas Michelin y lleva años demostrando hasta dónde puede llegar la cocina india a ese nivel.
+## El biryani, los kebabs y un martini
 
-Con Oudh 1722 debuta en Londres, y eso basta para explicar la expectación. Cuando un chef con dos estrellas fuera de la capital abre aquí su primer local, quienes siguen de cerca el mundo de la restauración quieren ser de los primeros en probarlo.
+En la carta de mayo de 2026, el arroz con rabo de buey figuraba como mutanjan dum biryani. Los kebabs gilawat se preparaban con carne picada de cordero de raza Herdwick.
 
-Para conocer la carta, acuda a la versión que publique el propio restaurante y no a descripciones de segunda mano.
+Hot Dinners también describió el Kasuri Martini en su reseña de mayo. El cóctel combina alcohol neutro de cereales y vermú seco con kasuri methi (fenogreco), lima encurtida y guindilla de sabor suave.
 
-## Lo que revela el nombre
+## La cocina de Union Street
 
-El nombre es, en sí mismo, una breve lección de historia. «Oudh» es la antigua grafía anglicada de Awadh, la región del norte de la India que acabó teniendo a Lucknow como capital.
+Aktar Islam supervisa el conjunto del restaurante. Cuando Hot Dinners visitó Oudh 1722 en mayo de 2026, el jefe de cocina George Cooke dirigía el trabajo diario de la cocina.
 
-La cifra 1722 remite al inicio del gobierno de los nababes de Awadh, en cuyas cortes esta cocina se ganó su fama. Sus cocinas no destacaban por el picante, sino por el refinamiento: cocciones largas y pacientes, especias aromáticas y carnes guisadas hasta deshacerse.
-
-En solo dos palabras, el restaurante anuncia su tema. Quien se sienta a su mesa participa de un linaje, y el nombre deja claro de cuál se trata.
-
-## Dum, kebabs y fuego lento: la tradición awadhi
-
-La comida awadhi poco tiene que ver con la carta del típico restaurante de curry que la mayoría de los visitantes de Londres conoce desde siempre. Su técnica emblemática es el *dum*: una cocción lenta en una olla sellada con masa para que el vapor y los aromas no escapen.
-
-Entre los platos más representativos de esta tradición figuran los siguientes:
-
-- **Biryani de Lucknow**: se prepara por capas y al estilo dum, con menos especias que sus parientes del sur
-- **Galouti kebab**: unas tortitas de carne picada tan tiernas que, según la célebre historia, se crearon para un nabab sin dientes
-- **Kakori kebab**: un seekh kebab de carne muy finamente picada, originario de una localidad cercana a Lucknow
-- **Nihari**: un guiso de carne cocinado a fuego lento que tradicionalmente se toma por la mañana
-- **Sheermal**: un pan plano ligeramente dulce y teñido de azafrán
-
-Estos platos describen la cocina en general, no una carta confirmada. Un chef de la categoría de Islam interpretará la tradición a su manera, así que, si tiene el corazón puesto en un plato concreto, compruebe antes qué sirve realmente Oudh 1722.
-
-## Cómo llegar a Borough
-
-Pocas zonas del centro de Londres tienen tan buenas comunicaciones como Borough. Dos estaciones de metro dan servicio al barrio:
-
-- **London Bridge** (líneas Northern y Jubilee, además de trenes de National Rail procedentes de Kent, Sussex y Gatwick)
-- **Borough** (línea Northern, ramal de Bank)
-
-Busque la dirección en la web del restaurante o en una aplicación de mapas antes de salir. Desde la City, cruzar a pie el propio puente de Londres suele ser más práctico que hacer transbordo, y de paso se disfruta gratis de la vista del Támesis hacia el Tower Bridge.
-
-Por Borough High Street pasan autobuses sin cesar. Ir en coche, en cambio, no es buena idea: esta orilla del río queda dentro de la zona de la tasa de congestión (Congestion Charge) y apenas hay aparcamiento.
-
-## Cómo conseguir mesa en una apertura reciente
-
-Las aperturas más sonadas de Londres tienen su propio protocolo, y todo empieza por la reserva. Este tipo de restaurantes suele liberar las mesas por internet, a menudo con varias semanas de antelación, así que consulte la web oficial o la página de reservas en cuanto sepa sus fechas.
-
-Algunas costumbres que ayudan:
-
-- **Programe un aviso para las fechas de apertura de reservas** si el restaurante las anuncia. Las mejores franjas de la noche son las primeras en agotarse.
-- **Pruebe con los turnos más tempranos o más tardíos** y con las comidas entre semana, si se ofrecen. Suelen ser más fáciles de conseguir.
-- **Apúntese a la lista de espera, si la hay.** Las cancelaciones son habituales, sobre todo en las mesas grandes.
-- **Respete su reserva o cancélela como es debido.** Muchos restaurantes londinenses piden los datos de la tarjeta y cobran a quien no se presenta.
-
-El pago no tiene complicaciones. Prácticamente todos los restaurantes de Londres aceptan tarjeta y pago sin contacto, y muchos incluyen en la cuenta un cargo por servicio de carácter voluntario. Revise la cuenta antes de dejar propina, porque es posible que ya la haya pagado. Si tiene alguna alergia, indíquelo al reservar: en cocinas de este nivel prefieren saberlo antes de su llegada.
-
-En su primer año, los restaurantes nuevos suelen cambiar de horario con frecuencia. Confirme el horario el mismo día en los canales oficiales y no se fíe de artículos antiguos, incluido este.
-
-## Antes y después de la cena en Borough
-
-El barrio justifica por sí solo llegar con tiempo. Su gran punto de referencia es **Borough Market**, el mercado gastronómico más conocido de Londres, con naves cubiertas bajo las vías del tren, puestos de productos especializados y mucha gente comiendo de pie.
-
-A pocos minutos a pie encontrará además:
-
-- **La catedral de Southwark** (Southwark Cathedral), junto al mercado, con su interior gótico y un camposanto donde sentarse un rato
-- **The Shard**, la aguja de cristal que se eleva sobre la estación de London Bridge
-- **El Thames Path**, el sendero que bordea el Támesis hacia el oeste hasta el Shakespeare's Globe y la Tate Modern
-- **The George Inn**, una antigua posada de diligencias con galerías en Borough High Street, propiedad del National Trust
-
-Para llegar con apetito, nada mejor que pasear junto al río desde la Tate Modern hasta el puente de Londres. El recorrido pasa por el Globe, la réplica del Golden Hinde y la catedral, y termina en Borough con tiempo de sobra para encontrar la puerta del restaurante.
+La dirección es 66 Union Street, en Borough, y la estación de metro más cercana es Borough. El restaurante ocupa tres plantas de un edificio victoriano protegido de grado II. Hot Dinners describió un amplio comedor en la planta inferior y, arriba, una zona de mesas repartida entre tres salas más pequeñas.

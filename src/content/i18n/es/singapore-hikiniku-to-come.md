@@ -1,68 +1,41 @@
 ---
 lang: es
 slug: singapore-hikiniku-to-come
-srcHash: 'c64471b4e4f2'
+srcHash: '5aed5581f6ca'
 title: 'Hikiniku To Come: dónde comer en Singapur'
-description: 'Hikiniku To Come, la cadena tokiota de hamburguesas japonesas a la brasa, abrió en 2026 su primer local de Singapur en VivoCity, en HarbourFront. Su carta tiene un único plato: hamburguesas de ternera 100% japonesa formadas a mano y asadas sobre binchotan.'
-quickAnswer: 'Hikiniku To Come, la cadena tokiota de hamburguesas japonesas a la brasa, abrió en 2026 su primer local de Singapur en VivoCity, en HarbourFront. Su carta se reduce a un solo plato: hamburguesas de ternera 100% japonesa formadas a mano y asadas sobre binchotan. Cuente con hacer cola. Antes de ir, compruebe el horario vigente y si funcionan con reservas o con algún sistema de turnos, y reserve tiempo para la espera.'
+description: Hikiniku To Come, en VivoCity, Singapur, sirve tres hamburguesas de vacuno japonés a la brasa, una a una, con arroz, sopa de miso y huevo crudo.
+quickAnswer: 'Hikiniku To Come es un restaurante de hamburguesas japonesas en VivoCity, en el 1 de HarbourFront Walk, local #01-102, cerca de CHAGEE. El menú incluye tres hamburguesas de 90 g de vacuno japonés, hechas al carbón y servidas una a una. En diciembre de 2026 el restaurante confirmó que no admitía reservas. Cuando abrió, activaba una cola digital al completar el aforo.'
 faq:
-  - q: ¿Dónde está Hikiniku To Come en Singapur?
-    a: Se encuentra dentro de VivoCity, en HarbourFront. Tome el MRT hasta la estación de HarbourFront, en la North East Line o la Circle Line, que comunica directamente con el centro comercial. Consulte el directorio del centro para localizar el local exacto.
-  - q: ¿Qué hay en la carta?
-    a: 'Un único plato: hamburguesas japonesas de ternera 100% japonesa, formadas a mano y asadas sobre carbón binchotan, que se sirven con arroz. En japonés, el nombre significa «carne picada y arroz».'
-  - q: ¿Se puede reservar o hay que hacer cola?
-    a: Desde su apertura, el restaurante acumula largas colas. En una inauguración reciente, el sistema de reservas y de turnos puede cambiar, así que consulte sus redes sociales oficiales antes de ir para saber si admite reservas, gestiona una cola digital o atiende a clientes sin reserva.
-  - q: ¿Cuánto tiempo conviene reservar?
-    a: Calcule una o dos horas, espera incluida. Las colas son frecuentes, de modo que deje margen, sobre todo en el almuerzo de los días laborables y en la cena del fin de semana, cuando los restaurantes de los centros comerciales suelen estar más llenos.
-  - q: ¿Qué hay en los alrededores?
-    a: VivoCity es la puerta de entrada a Sentosa. El Sentosa Express sale de la planta superior del centro comercial y el Sentosa Boardwalk empieza justo al lado. Muy cerca, desde la HarbourFront Tower, parte el teleférico de Mount Faber.
+  - q: ¿Dónde está Hikiniku To Come dentro de VivoCity?
+    a: 'En el nivel 1, local #01-102, cerca de CHAGEE. La dirección es 1 HarbourFront Walk, Singapur.'
+  - q: ¿Se puede reservar mesa?
+    a: En diciembre de 2026 el subgerente confirmó que no admitían reservas. Cuando abrió en mayo de 2026, el restaurante activaba una cola digital al llenarse.
+  - q: ¿Qué cantidad de comida incluye el menú?
+    a: En junio de 2026 cada hamburguesa pesaba 90 g, 270 g entre las tres. El menú de apertura también incluía arroz con posibilidad de repetir, sopa de miso y un huevo crudo japonés.
+  - q: ¿Cómo se comen la segunda y la tercera hamburguesa?
+    a: Cuando abrió el restaurante, recomendaban acompañar la segunda con rábano rallado y ponzu y mojar la tercera en la yema de huevo.
+  - q: ¿Se ve cómo asan la carne?
+    a: Sí. Desde las 28 plazas de la barra que rodean las parrillas se ve cómo asan la carne al carbón. También hay un comedor privado para diez personas.
 ---
 
-## Carne picada y arroz, y nada más
+En Hikiniku To Come le sirven tres hamburguesas japonesas a la brasa, una a una, en la parrilla individual que tiene delante. Shohei Yamamoto fundó esta cadena especializada en hamburguesas japonesas al carbón. Su restaurante de Singapur abrió en VivoCity en mayo de 2026.
 
-El nombre lo resume todo. En japonés, *hikiniku to kome* (挽肉と米) significa «carne picada y arroz», y en eso consiste exactamente la propuesta. El chef Shohei Yamamoto concibió el local original de Tokio en torno a un único plato, y la sucursal de Singapur conserva esa carta de una sola opción.
+## Tres hamburguesas y un único plato principal
 
-Resulta poco habitual en una ciudad donde casi todos los restaurantes de centro comercial le entregan al cliente un grueso menú plastificado. Aquí no se elige plato: se viene a por él, igual que todos los que esperan en la fila.
+Cuando abrió el local de Singapur, había un solo plato principal. Se podían pedir aparte dos acompañamientos, kimchi fresco y ensaladilla de patata con carne picada. En junio de 2026 el menú incluía tres hamburguesas de vacuno japonés. Cada una pesaba 90 g y las tres sumaban 270 g.
 
-## Qué llega a la mesa
+El equipo picaba la carne a diario en el propio restaurante, en una sala refrigerada con un control estricto de la temperatura. Daba forma a cada hamburguesa a mano antes de asarla sobre carbón binchotan. La cocina abierta permite ver el trabajo en la parrilla.
 
-El protagonista es la *hambāgu*, el filete de hamburguesa al estilo japonés. A medio camino entre una hamburguesa sin pan y un pastel de carne casero, es un clásico de la cocina familiar japonesa. Hikiniku To Come lo eleva a algo por lo que merece la pena hacer cola.
+## Cuándo usar el ponzu y la yema
 
-Tres rasgos distinguen esta versión, y todos se desprenden del nombre y del concepto:
+Cuando abrió el restaurante, el menú también incluía sopa de miso, un huevo crudo de Japón y arroz. Se podía repetir de arroz.
 
-- **La carne:** ternera 100% japonesa, sin mezclas rellenadas con pan rallado ni cerdo.
-- **El formado:** cada pieza se moldea a mano en lugar de prensarse a máquina.
-- **El fuego:** se asan sobre binchotan, el denso carbón blanco japonés que arde con un calor intenso y constante y apenas desprende humo.
+El restaurante recomendaba acompañar la segunda hamburguesa con rábano rallado y vinagre ponzu. Reserve la yema del huevo que viene con el menú para mojar en ella la tercera hamburguesa.
 
-Por eso lo veneran las barras de yakitori de todo Japón. El binchotan sella el exterior con rapidez y mantiene jugoso el interior, además de aportar un limpio matiz a brasa que una parrilla de gas, con su simple calor, no consigue. En una pieza tan suelta y grasa como esta, ese sellado es lo que impide que se deshaga.
+## Cómo conseguir sitio en VivoCity
 
-El local de Tokio se ganó a su clientela con esa combinación de ternera, carbón y arroz blanco. No espere guarniciones ni carta de postres. Venga con hambre de un solo plato, preparado con esmero.
+De las 38 plazas del restaurante, 28 están en las barras que rodean las parrillas de carbón. Hay además un comedor privado para diez personas.
 
-## Cómo llegar a VivoCity
+En diciembre de 2026 el subgerente confirmó que el restaurante no admitía reservas. Cuando abrió el local de Singapur en mayo de 2026, el personal activaba una lista de espera digital cada vez que se completaba el aforo.
 
-VivoCity, el mayor centro comercial de Singapur, se asoma al mar en HarbourFront, frente a Sentosa. La forma más cómoda de llegar es el MRT. La estación de HarbourFront da servicio tanto a la North East Line (línea morada) como a la Circle Line (línea naranja) y comunica directamente con la planta sótano del centro comercial, de modo que no hace falta salir a la calle.
-
-Desde el centro, la North East Line llega sin transbordos desde Chinatown, Outram Park y Dhoby Ghaut. Autobuses y taxis paran en la zona principal de llegada del centro comercial, en Telok Blangah Road. Los paneles de información y la web de VivoCity indican el local exacto del restaurante. Conviene consultarlos antes de ir, porque el centro es tan grande que resulta fácil perderse.
-
-## Cómo conseguir mesa sin perder la tarde
-
-Una inauguración así atrae multitudes. Desde su apertura, Hikiniku To Come ha despertado una enorme expectación y largas colas, tanto entre residentes como entre visitantes. Más vale organizarse en función de la espera que confiar en librarse de ella.
-
-- **Infórmese primero del sistema de reservas.** En Singapur, las aperturas más solicitadas suelen gestionar la espera con colas digitales o reservas por franjas horarias, en lugar de una fila sin más. Consulte las redes sociales oficiales de la marca antes de salir.
-- **Evite las horas punta a propósito.** En los centros comerciales de Singapur, la mayor afluencia se concentra en el almuerzo de los días laborables, cuando llegan los oficinistas de la zona, y de nuevo en las cenas del fin de semana. Si llega justo al inicio del servicio o en la calma de media tarde, la cola suele ser más corta.
-- **Venga en grupo reducido.** En los restaurantes concurridos, las parejas y quienes comen solos suelen sentarse antes que las mesas grandes.
-- **Pago y propinas:** en VivoCity se acepta de forma habitual el pago con tarjeta y sin contacto. En Singapur no se espera propina, y la cuenta de los restaurantes a menudo ya incluye un recargo por servicio.
-
-Una vez en la mesa, coma la carne mientras está caliente. Lo que de verdad importa es probarla recién salida de las brasas, y no gana nada si se enfría mientras saca fotos.
-
-## Aproveche la visita a HarbourFront
-
-No hace falta desplazarse hasta aquí solo para almorzar. VivoCity es también la puerta de entrada a Sentosa. El monorraíl Sentosa Express sale de la planta superior del centro comercial y, si prefiere cruzar a pie, el Sentosa Boardwalk arranca justo al lado.
-
-Puede comer primero y cruzar después hacia Resorts World Sentosa o las playas. O tomar la dirección contraria: desde la estación de la HarbourFront Tower, el teleférico sube hasta Mount Faber, con vistas sobre el puerto. En la azotea de VivoCity hay además una terraza al aire libre orientada a la bahía, ideal para bajar un plato de ternera con arroz dando un paseo.
-
-Calcule una o dos horas para la comida, cola incluida. Combinarla con Sentosa permite completar fácilmente una jornada entera.
-
-## Antes de salir
-
-Se trata de una apertura reciente, y detalles como el horario, las reservas o las normas de la cola suelen cambiar durante los primeros meses. Consulte los canales oficiales del restaurante o el directorio de VivoCity el mismo día en que piense ir. Los precios figuran en la carta del restaurante y en sus páginas oficiales.
+El restaurante está en el nivel 1 de VivoCity, en el 1 de HarbourFront Walk. Busque el local #01-102 cerca de CHAGEE.

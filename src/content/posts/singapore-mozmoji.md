@@ -1,25 +1,25 @@
 ---
 title: 'Mozmoji: Singapore Travel Guide'
-description: Mozmoji is a two-storey café on South Bridge Road in Singapore's Chinatown that also works as a gallery and shop for handcrafted ceramics by Chinese artisans.
+description: Mozmoji is a Singapore café where you choose the ceramics for your coffee and cake. The entrance is on Temple Street.
 country: Singapore
 region: Singapore
 category: hidden-gem
 pubDate: '2026-10-01'
 tags:
   - singapore
-  - new & trending
-quickAnswer: Mozmoji is a two-storey café on South Bridge Road in Singapore's Chinatown that also works as a gallery and shop for handcrafted ceramics by Chinese artisans. Go for the pour-overs and desserts, then leave time to browse the pottery. It's new and has picked up a big online following, so check the current hours and whether you need to book before you go.
+  - trendy cafe
+quickAnswer: 'Mozmoji is a speciality coffee café and ceramics shop at 252 South Bridge Road, #02-01, Singapore. The entrance is on Temple Street. You choose the ceramics for your drinks and desserts, and there''s a separate collection for sale. There are 22 seats, including places at the counter, and a MiddleClass reviewer warned of long waits in May 2026.'
 faq:
-  - q: Where is Mozmoji in Singapore?
-    a: Mozmoji is on South Bridge Road in Chinatown. You can walk there from Chinatown MRT (North East and Downtown lines) or Maxwell MRT (Thomson-East Coast Line). Look up the exact street number before you go, because the road is long.
-  - q: What is Mozmoji known for?
-    a: It's known for pour-over coffee, desserts and a quiet two-storey space. It also works as a gallery and shop for handcrafted ceramics by Chinese artisans.
-  - q: Can you buy the ceramics at Mozmoji?
-    a: Yes. The café doubles as a ceramics shop, and the handcrafted pieces on display are for sale.
-  - q: Do I need to book, and what are the opening hours?
-    a: Check Mozmoji's own social media or listing for current hours and seating rules before you go, especially at weekends.
-  - q: What else is nearby?
-    a: Sri Mariamman Temple, Jamae Mosque and Buddha Tooth Relic Temple are all on or near South Bridge Road. Maxwell Food Centre is also a short walk away, at the southern end.
+  - q: Where is the entrance to Mozmoji?
+    a: 'The address is 252 South Bridge Road, #02-01, but the entrance is on Temple Street. The café is upstairs.'
+  - q: Can I buy the cup my coffee comes in?
+    a: No. Owner Olivia Zhang keeps the pieces used in the café out of the shop's retail collection. You can buy handmade ceramics by artists from China.
+  - q: What is the Cotton Cheesecake like?
+    a: In May 2026, MiddleClass reviewer Rachel Bong found it slightly tart and only mildly sweet, with no added sugar. She thought it was quite unlike a conventional cheesecake.
+  - q: Where can I watch the coffee being made?
+    a: The counter seats face the staff preparing coffee and desserts.
+  - q: Is there much of a wait?
+    a: In May 2026, MiddleClass warned that a team of three and limited seating could mean a long wait. The café has 22 seats.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/51058052_L8xhlvMyjG7ODFIMf1mhC9hoB4meFYlTJZ0hXIPUR94.jpg
@@ -29,45 +29,31 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
 ---
 
-## A café that's also a ceramics room
+At Mozmoji, you can choose the cup for your coffee and the ceramic dish for your cake. Owner Olivia Zhang took up pottery in Jingdezhen, and her Singapore café doubles as a shop selling work by ceramic artists from China.
 
-Mozmoji spreads over two floors on South Bridge Road. It runs as a café and a ceramics gallery at the same time. The shelves hold handcrafted pieces by Chinese artisans, and they're for sale, so the room is part coffee stop and part shop.
+## Which ceramics you can take home
 
-The appeal is the quiet. Outside, South Bridge Road carries steady traffic past shophouse fronts and temple gates. Inside, people sit over pour-overs and plated desserts among the pottery. The place is new, but social media has already made it a well-known Chinatown stop.
+Zhang does not sell the cups and dishes used to serve drinks and desserts, even when customers ask to buy them.
 
-## Finding it on South Bridge Road
+The handmade pieces on display in the shop are for sale. Some sit on antique wooden shelves from Hangzhou, and there's another display area upstairs.
 
-South Bridge Road is one of the main roads through Chinatown, so you can walk there from two MRT stations:
+## The Cotton Cheesecake
 
-- **Chinatown MRT** (North East and Downtown lines) is the easier pick if you're coming from the Pagoda Street and Chinatown Street Market end.
-- **Maxwell MRT** (Thomson-East Coast Line) comes up near Maxwell Food Centre, at the southern end of the road.
+Zhang developed the Cotton Cheesecake after tasting a similar dessert in Japan. By December 2026, The Straits Times described it as one of her bestsellers.
 
-The same street has some of Singapore's best-known religious buildings, so the café fits easily into a walk:
+In her May 2026 review for MiddleClass, Rachel Bong described the Cotton Cheesecake served in cheesecloth. It reminded her more of yoghurt than of a conventional cheesecake. She found it slightly tangy and delicately sweet, even though it contained no added sugar.
 
-- **Sri Mariamman Temple**, Singapore's oldest Hindu temple, with a sculpted gopuram over the entrance.
-- **Jamae Mosque**, one of the earliest mosques on the island.
-- **Buddha Tooth Relic Temple**, the large red Tang-style temple by Maxwell.
+In the same review, Bong described the Matcha Strawberry Cake. Each slice contained large, fresh strawberries paired with a creamy layer of matcha cheesecake that tasted slightly bitter.
 
-Look up the exact street number before you set off. The road is long, and a café is easy to miss among the shopfronts.
+## Coffee at the counter
 
-## What to order and what to look at
+In her May 2026 review, Bong described hand-brewed coffee made with beans the café sourced from Hong Kong. She also photographed two other drinks, the Salted Cocoa Latte and the Black Sesame Vienna.
 
-People come for the pour-over coffee and the desserts. Check what's on the counter when you arrive. Seasonal items and drinks may change.
+From a counter seat you can watch the staff prepare coffee and desserts. Mozmoji opened on 12 April 2026 with 22 seats across roughly 121 square metres. Writing during the soft opening in May 2026, Bong warned that limited seating and a team of just three could mean a long wait while the staff settled into their routine.
 
-Plan for about an hour. That's enough time for a drink, a dessert and a slow look at the ceramics on both floors. If you want to buy a piece, give it extra time. Handmade work varies from piece to piece, so pick each one up and check the glaze and the base.
+## The entrance on Temple Street
 
-The ceramics also suit a quieter afternoon around Chinatown. Pair the café with the temples nearby, or with lunch at Maxwell Food Centre if you'd rather have your main meal at a hawker centre.
-
-## Sitting among the pottery
-
-The shop shares the room with the tables, so a few habits help:
-
-- **Handle the pottery gently.** If you're unsure about a fragile piece, ask the staff before you pick it up, and keep bags off the display surfaces.
-- **Keep your voice down.** Many people come for the calm, and two quiet floors carry sound easily.
-- **Ask before a long photo shoot** of the gallery shelves. A quick phone shot of your coffee is normal. A tripod session among the displays is not.
-- **Payment:** Singapore cafés generally take cards and PayNow, and tipping isn't customary. If there's a service charge, it will show on your bill.
-- **Booking:** check Mozmoji's own social media or listing for current hours and seating rules first. New, much-photographed cafés often change their opening times and seating rules in the first few months.
-
-Weekends in Chinatown draw more people than weekdays. If you want the quiet that made this place known, a weekday visit is the safer bet.
+The café is upstairs in unit #02-01 at 252 South Bridge Road. To reach it, use the entrance on Temple Street.

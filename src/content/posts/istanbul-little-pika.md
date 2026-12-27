@@ -1,25 +1,25 @@
 ---
 title: 'Little Pika: Istanbul Travel Guide'
-description: Little Pika is a Japanese tapas bar in Suadiye, on Istanbul's Asian side, built around Spanish-style small-plate dining reimagined with Japanese ingredients.
+description: Little Pika in Istanbul's Suadiye serves Japanese small plates around a bar. Try the grilled skewers and gyoza as the music picks up in the evening.
 country: Turkey
 region: Istanbul
 category: trendy
 pubDate: '2026-09-23'
 tags:
   - istanbul
-  - new & trending
-quickAnswer: Little Pika is a Japanese tapas bar in Suadiye, on Istanbul's Asian side, built around Spanish-style small-plate dining reimagined with Japanese ingredients. It's one of 2026's most talked-about new openings in the city, so book ahead rather than walking in. Go early evening if you want a table without a long wait.
+  - local restaurant
+quickAnswer: Little Pika is a Japanese izakaya-inspired restaurant and bar at 12A Plaj Yolu Sokak in Suadiye, Kadıköy, Istanbul. Small plates are meant for sharing, and OGGUSTO recommends the Chu Toro Tartare, grilled skewers and gyoza. The lighting is soft, but the music picks up as the evening goes on. OGGUSTO recommends booking ahead, especially for an evening visit. You can enquire by phone.
 faq:
-  - q: Where exactly is Little Pika?
-    a: It's in Suadiye, a neighborhood within Kadıköy district on Istanbul's Asian side, known for Bağdat Caddesi and a quieter, residential feel compared to the historic peninsula.
-  - q: Do I need a reservation?
-    a: Given how much buzz it's generated since opening in 2026, booking ahead is strongly recommended, especially for weekend evenings. Check Little Pika's own site or social channels for current reservation details.
-  - q: How do I get there from central Istanbul?
-    a: Take the Marmaray rail line across the Bosphorus, or a ferry to Kadıköy followed by a short ride along the coast to Suadiye. From the European side, treat it as at least a half-day outing.
-  - q: What kind of food should I expect?
-    a: 'Japanese ingredients and techniques served in a Spanish tapas format: small shared plates meant for ordering in rounds across the table, rather than one main course per person.'
-  - q: What else is nearby worth combining with a visit?
-    a: Bağdat Caddesi, Suadiye's long shopping avenue, is right there for a pre-dinner walk, and Kadıköy's ferry terminal and market streets are a short ride away if you're making a full evening of it.
+  - q: Where is Little Pika in Istanbul?
+    a: It's at 12A Plaj Yolu Sokak in Suadiye, in the district of Kadıköy.
+  - q: Which dishes are worth ordering?
+    a: OGGUSTO recommends the Chu Toro Tartare, the grilled skewers and the gyoza. In November 2026, its reviewer Gülce Fidan also praised the crispness of the tempura.
+  - q: Can we share the food?
+    a: Yes. The dishes come in small portions intended for sharing with the people at your table.
+  - q: Is it a quiet place for dinner?
+    a: The lighting is soft, but the music gets livelier as the evening progresses. The later part of the evening is less suited to anyone looking for a subdued setting.
+  - q: Should I book?
+    a: OGGUSTO recommends a reservation especially for an evening visit. You can enquire by phone.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/13457584_jMUplQKTWxxIPJURQIQgY6-Zr5otrdYC7jXJu5gzi_o.jpg
@@ -29,47 +29,29 @@ heroImage:
   focus:
     x: 30
     'y': 70
+updatedDate: '2026-12-27'
 ---
 
-## What Little Pika actually is
+Little Pika puts the bar at the centre of the room and serves food in portions small enough to pass around the table. The inspiration is the Japanese izakaya, and the menu gives you plenty of scope to move between sushi and food cooked over the robata grill in the course of the same meal.
 
-Little Pika takes the Spanish tapas format, small plates, shared tables, a slow procession of dishes, and runs it through a Japanese kitchen. That combination is still rare in Istanbul, where Japanese food usually means sushi counters or ramen shops, not a grazing, share-everything format.
+## A few plates to share
 
-The interior leans calm rather than loud: low, deliberate lighting and a room that seems designed around small details rather than a big statement. It reads more like a considered evening out than a quick bite.
+ALEM describes Little Pika as a modern take on the Japanese izakaya. Local writers have compared the small portions to tapas, a reference to the way diners share the dishes at their own table.
 
-## Why Suadiye, of all places
+OGGUSTO describes the sushi and sashimi as fresh and balanced in flavour. The kitchen also serves dishes cooked on a robata grill, alongside tempura and gyoza.
 
-Suadiye sits on the Asian side of Istanbul, in Kadıköy district, a residential and shopping area known for tree-lined streets and a slower pace than Beyoğlu or Karaköy across the water. It's not the obvious tourist strip.
+Among the dishes OGGUSTO recommends by name is **Chu Toro Tartare**. Its recommendations from the grill cover the full range of **skewers**, and it also singles out the **gyoza**.
 
-That's part of why Little Pika has become a talking point in 2026: a genuinely new concept opening somewhere locals already live and eat, rather than another spot competing for foot traffic on a postcard street. It draws people out to the neighborhood rather than the other way around.
+For diners who like a crisp texture, OGGUSTO's Gülce Fidan highlighted the **tempura** in her November 2026 review. Her description applies to the different varieties of tempura on the menu.
 
-## Getting there
+## The bar sets the pace
 
-Suadiye is reachable by the Marmaray suburban rail line or by ferry to Kadıköy followed by a short taxi or bus ride along the coast road. If you're coming from the historic peninsula (Sultanahmet, Hagia Sophia), budget real crossing time.
+In November 2026, OGGUSTO described a dining room arranged around the bar, with wooden details and soft lighting. The bar served its own signature cocktails.
 
-A ferry from Eminönü or Karaköy to Kadıköy takes roughly twenty minutes, and from there it's a further ride along Bağdat Caddesi toward Suadiye. Coming from the European side generally means treating this as a half-day plan, not a quick detour.
+The two local accounts give different impressions of the atmosphere. ALEM describes a relatively calm setting, while OGGUSTO notes that the music picks up as the evening progresses. If you prefer a quiet dinner, the later part of the evening may be less suitable.
 
-## Booking a table
+## An evening table in Suadiye
 
-Because it's newly opened and generating buzz, walk-in seating is not something to count on, especially on weekend evenings. Call or check whatever reservation channel Little Pika lists (its own site or social accounts) before you set out.
+OGGUSTO recommends reserving a table, particularly if you're planning to go in the evening. The publication lists a telephone contact for enquiries.
 
-Opening hours and days aren't something to guess at either; confirm them the same way, since a new restaurant's schedule can shift in its first months as it settles in.
-
-## Eating the small-plate way
-
-Tapas-style dining rewards ordering as a group. Treat the menu as a set of building blocks rather than one dish per person, and let the table order in rounds so plates arrive staggered rather than all at once.
-
-A few habits that make the format work better here:
-
-- Order two or three plates to start, then reassess rather than ordering everything up front
-- Share cutlery and plates the way you would at a Spanish tapas bar, not a solo sushi counter
-- Ask what just came out of the kitchen if you want the freshest thing on offer
-- Pace drinks alongside food rather than finishing them before plates arrive
-
-Since exact dishes and prices aren't something to lock in before your visit, ask your server what's currently running; a young kitchen like this one often adjusts its lineup as it finds its footing.
-
-## Making an evening of it
-
-Suadiye rewards a slow arrival. Get there with enough daylight left to walk Bağdat Caddesi, the long shopping avenue that runs through the neighborhood, before your reservation.
-
-Little Pika works best as the anchor of an evening rather than a fast stop between sights. Build in time after the meal to walk off a plate of something unexpected, rather than rushing back across the Bosphorus.
+Little Pika is at 12A Plaj Yolu Sokak in Suadiye, part of Istanbul's Kadıköy district.

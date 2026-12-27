@@ -1,6 +1,6 @@
 ---
 title: 'Yakiuo Ishikawa: Ho Chi Minh City Travel Guide'
-description: Yakiuo Ishikawa is a Tokyo-born "yakiniku without the beef" concept in Ho Chi Minh City's District 1, where sashimi-grade seafood (think seared Otoro tuna) is grilled tableside to mimic a classic Wagyu barbecue experience.
+description: Yakiuo Ishikawa in Ho Chi Minh City serves Japanese barbecue with sashimi-grade seafood. The original Thái Văn Lung branch has two private rooms.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy
@@ -16,50 +16,63 @@ heroImage:
 gallery: []
 tags:
   - ho chi minh city
-  - new & trending
-quickAnswer: Yakiuo Ishikawa is a Tokyo-born "yakiniku without the beef" concept in Ho Chi Minh City's District 1, where sashimi-grade seafood (think seared Otoro tuna) is grilled tableside to mimic a classic Wagyu barbecue experience. It won the Vietcetera Flavors Award for "Concept of the Year" and is now expanding with a second outpost in Thao Dien. Book ahead, especially for dinner, and confirm current hours before you go since a new location is opening.
+  - local restaurant
+quickAnswer: Yakiuo Ishikawa is a Japanese seafood grill at 38 Thái Văn Lung in Ho Chi Minh City's Sài Gòn Ward, about nine minutes on foot from Ba Son station. It takes the Japanese tradition of yakiniku and puts sashimi-grade seafood on the grill in place of meat. The original branch has counter seats, tables and two private rooms. Book through TableCheck under Yakiuo Ishikawa Saigon.
 faq:
-  - q: What makes Yakiuo Ishikawa different from regular yakiniku?
-    a: It swaps the usual Wagyu beef for sashimi-grade seafood, most notably seared Otoro tuna, grilled tableside to recreate the smoky, caramelized experience of a classic Japanese barbecue.
-  - q: Where exactly is it located?
-    a: The original restaurant is in District 1, Ho Chi Minh City's central downtown area; a second location is opening in Thao Dien (District 2). Confirm which branch is currently operating before heading over.
-  - q: Do I need a reservation?
-    a: Yes, as an award-winning, buzzed-about concept, booking ahead by phone or via the restaurant's social media is strongly recommended, especially for weekend dinners.
-  - q: What's the best time to visit?
-    a: Dinner is the focus here; weekday evenings or an early seating soon after opening are likely calmer than Friday and Saturday nights.
-  - q: What's nearby if I want to make a night of it?
-    a: The District 1 location is within easy reach of the Saigon riverside, Nguyen Hue walking street, and the district's rooftop bar scene, making it easy to pair dinner with drinks or a stroll afterward.
+  - q: Where is the original Yakiuo Ishikawa in Ho Chi Minh City?
+    a: It's at 38 Thái Văn Lung in Sài Gòn Ward, about nine minutes' walk from Ba Son station. The other branch is at 79 Xuân Thủy in Thảo Điền.
+  - q: What goes on the grill?
+    a: The restaurant uses seafood of a quality suitable for sashimi in place of the meat traditionally used for yakiniku.
+  - q: What's the signature rice bowl?
+    a: In November 2024 the restaurant singled out its Aburi Otoro Don, a bowl of rice topped with seared fatty tuna belly.
+  - q: How do I reserve a private room?
+    a: The Thái Văn Lung branch has two private rooms and takes online reservations through TableCheck. For a private room at Thảo Điền, contact the branch by email or phone. The minimum there is four guests.
+  - q: Can I bring young children?
+    a: Yes. The Thái Văn Lung restaurant welcomes preschool children, accommodates pushchairs and is smoke-free.
 aiGenerated: true
+updatedDate: '2026-12-27'
+place:
+  id: ChIJm2HwIwAvdTEROBjNeKjzFyU
+  name: Yakiuo Ishikawa Saigon
+  address: 38 Thái Văn Lung, Sài Gòn, Hồ Chí Minh 700000, Vietnam
+  rating: 4.9
+  userRatingsTotal: 1113
+  googleMapsUrl: https://maps.google.com/?cid=2672872808774441016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 10.780332999999999
+  lng: 106.703633
+  priceLevel: 4
+  phone: +84 933 828 768
+  openingHours:
+    - 'Monday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM'
+    - 'Tuesday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM'
+    - 'Wednesday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM'
+    - 'Thursday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM'
+    - 'Friday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM'
+    - 'Saturday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM'
+    - 'Sunday: 11:00 AM – 2:00 PM, 6:00 – 10:00 PM'
 ---
 
-## Why this place is turning heads
+Yakiuo Ishikawa serves Japanese yakiniku with sashimi-grade seafood in place of the usual meat. The restaurant combines seafood grilling with omakase, a selection of dishes chosen by the chef.
 
-Ho Chi Minh City's dining scene has no shortage of grills, but Yakiuo Ishikawa flips a genre on its head. Yakiniku, Japanese-style tabletop barbecue, is built around beef, usually Wagyu, sizzling over charcoal or a built-in grill. Here, there's no beef at all. Instead, the kitchen sources sashimi-grade seafood, most notably Otoro (the fatty, prized cut of bluefin tuna belly usually reserved for the sushi counter), and sears it tableside so the fat renders and caramelizes the way marbled beef would.
+## From Tsukiji to Thái Văn Lung
 
-The effect is designed to trick your senses: the smoke, the char marks, the way the surface blisters and glistens under the grill lamps, all cues your brain reads as "steakhouse," except what lands on your plate is fish.
+The Japanese brand draws on three generations of experience at Tsukiji Fish Market. The Saigon restaurant was its first branch outside Japan. The soft opening began on 15 November 2024.
 
-It's the kind of idea that could easily read as gimmicky, but the concept earned real recognition fast: a Vietcetera Flavors Award for "Concept of the Year," a nod that put it on the radar of the city's more adventurous, design-conscious diners rather than just tourists hunting a photo opportunity.
+Yakiuo Ishikawa Saigon won Concept of the Year in the Vietcetera Editor's Pick category of the 2024 Flavors Awards.
 
-## Getting there
+## The tuna belly rice bowl
 
-The original restaurant sits in District 1, the dense central core of Ho Chi Minh City where most short-stay visitors already base themselves, walking distance from the Saigon riverside strip, Nguyen Hue walking street, and the cluster of rooftop bars that define the district's after-dark energy. Grab a taxi or use a ride-hailing app (Grab is the standard here) rather than trying to self-navigate by scooter if you're new to the city's traffic patterns; District 1 addresses can be tucked down alleys or inside unmarked buildings, which is common for HCMC's better restaurants.
+In November 2024, the restaurant introduced the Aburi Otoro Don as one of its signature dishes. The topping is otoro, the fatty part of the tuna belly, seared on the outside and served over rice.
 
-A second location is opening in Thao Dien, the leafy, expat-heavy pocket of District 2 across the Saigon River, known for its boutique cafés, international schools, and a noticeably slower pace than the downtown core. If you're staying near Thao Dien already, that branch will likely be the more convenient option once it's up and running, but confirm which location is currently operating and taking bookings, since opening timelines for new outposts can shift.
+## Counter seats and private rooms
 
-## What to expect at the table
+The original restaurant lists a capacity of up to 60 diners. Guests can sit at the counter, at a dining table or in the sofa area. The restaurant also has two private rooms.
 
-Come hungry for something theatrical. The draw here isn't a sprawling menu. It's watching a single premium ingredient get put through a process usually reserved for red meat. Seared Otoro is the signature move: a cut that's normally served raw and cool gets a hot, smoky finish instead, playing with the contrast between the tuna's natural richness and the caramelized crust from the grill.
+Families can bring children of preschool age as well as older ones. There's room for pushchairs, and the whole restaurant is smoke-free.
 
-Expect the kind of open-concept, interactive dining format yakiniku is known for, grilling happens at or near your table, so there's a live, sensory element to the meal rather than everything arriving pre-plated from a hidden kitchen.
+## Booking the right branch
 
-Treat any list of dishes you see online as provisional until you're seated. Ask your server what's freshest that day, especially if the seafood sourcing rotates.
+For the original restaurant, choose Yakiuo Ishikawa Saigon on TableCheck. The original branch is at 38 Thái Văn Lung in Sài Gòn Ward, formerly part of District 1. Both Ba Son and Opera House stations on Ho Chi Minh City Metro Line 1 are about nine minutes away on foot.
 
-## When to go
-
-Dinner is the natural time slot for a grill-forward concept like this, and given the buzz from its award win, weekday evenings are likely to be calmer than Friday or Saturday night, when destination restaurants in District 1 tend to fill with both locals celebrating and visitors working through their must-try list. If you're flexible, an early seating soon after opening hours begin is usually your best shot at a relaxed pace and full attention from the grill staff.
-
-## How to visit like a local
-
-Book ahead, a concept that's freshly won a "Concept of the Year" award and is actively expanding to a second neighborhood is not one where you want to gamble on a walk-in table, particularly on weekend nights. Reservations in Ho Chi Minh City are typically made by phone or through the restaurant's social media/Instagram DMs rather than third-party apps, so check their current channels before you go.
-
-Dress for a mid-range to upscale night out. District 1's better restaurants skew smart-casual, not shorts-and-flip-flops. Payment is almost universally by card or e-wallet (MoMo, ZaloPay) in this tier of restaurant, though it's still wise to carry some cash as backup. Since this is a newly opened, still-expanding spot, double-check current opening hours and which location (District 1 or Thao Dien) is live before making the trip. Details for a place this new can change quickly.
+The second restaurant, in Thảo Điền, held its opening event on 22 January 2026. It has its own booking page. The restaurant lists its address as 79 Xuân Thủy in An Khánh Ward. For a private room at this branch, you need a party of at least four and should book directly by email or phone.

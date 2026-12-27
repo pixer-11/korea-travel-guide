@@ -1,25 +1,25 @@
 ---
 title: 'Romo: Where to Eat in Barcelona'
-description: Romo is a Roman-style pizzeria in Eixample Esquerra, Barcelona, from the team behind Sartorial Panatieri, known for slow-fermented dough made with organic flours.
+description: Romo in Barcelona's Eixample makes thin, crisp Roman-style pizza with dough fermented for 48 hours. Toppings have included porchetta with crisps and aioli.
 country: Spain
 region: Barcelona
 category: restaurant
 pubDate: '2026-09-09'
 tags:
   - barcelona
-  - new & trending
-quickAnswer: Romo is a Roman-style pizzeria in Eixample Esquerra, Barcelona, from the team behind Sartorial Panatieri, known for slow-fermented dough made with organic flours. It's a newer opening that's already generating a following, so book ahead or expect a wait if you turn up at peak dinner hours. Confirm current hours and reservation policy before heading over, since details at a young, buzzy spot can shift fast.
+  - local restaurant
+quickAnswer: Romo is a Roman-style pizzeria at Carrer de Buenos Aires 28 in Barcelona's Eixample, near Plaça de Francesc Macià. It's about four minutes on foot from Francesc Macià station. Rafa Panatieri and Jorge Sastre opened it in April 2026 with thin, crisp pizzas made from dough fermented for 48 hours. In July 2026, El País described one topped with porchetta, crisps, aioli and mozzarella.
 faq:
-  - q: Where exactly is Romo located?
-    a: It's in Eixample Esquerra, a residential grid-plan neighbourhood west of Passeig de Gracia in Barcelona. Since it's a recent opening, confirm the exact address and nearest metro stop on a map app before you go.
-  - q: Do I need a reservation at Romo?
-    a: It's wise to book ahead, especially for weekend dinners, since the spot has been generating buzz thanks to its connection to Sartorial Panatieri. Check whether they take online or phone bookings before you head over.
-  - q: What makes Romo's pizza different?
-    a: It's Roman-style pizza with slow-fermented dough made from organic flours, giving a crisper, more digestible base than fast-fermented commercial dough. The team behind it also runs an award-winning bakery, so the crust is the main event.
-  - q: What's the best time to avoid a wait?
-    a: Arriving right when dinner service opens tends to beat the later rush that hits trending, word-of-mouth restaurants. Confirm opening hours in advance since they can shift at newer places.
-  - q: What else is nearby if I want to make a night of it?
-    a: Eixample Esquerra is an easy walk from Passeig de Gracia's Gaudi landmarks, Placa Universitat, and the Sant Antoni market, making Romo a solid dinner anchor before or after exploring those areas.
+  - q: What kind of pizza does Romo make?
+    a: Thin, crisp Roman-style pizza. In April 2026, La Vanguardia reported that the dough fermented for 48 hours.
+  - q: Where is the pizzeria?
+    a: At Carrer de Buenos Aires 28, near Plaça de Francesc Macià in the Eixample. Francesc Macià station is about four minutes away on foot.
+  - q: Who opened it?
+    a: Rafa Panatieri and Jorge Sastre, the pair behind Sartoria Panatieri. Romo is the third pizzeria they've opened together.
+  - q: Which pizza comes with crisps?
+    a: In July 2026, El País described a pizza with porchetta, crisps, aioli and mozzarella.
+  - q: Does the tiramisu contain alcohol?
+    a: El País reported in July 2026 that the kitchen made its tiramisu without alcohol.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/11572176_Rp6QFipU158_LrzLEG7d8vmipDInwUDDMvMko3yrWp4.jpg
@@ -29,57 +29,48 @@ heroImage:
   focus:
     x: 45
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ01mm2dujpBIRqIid6jKhHtk
+  name: Romo
+  address: Carrer de Buenos Aires, 28, Eixample, 08036 Barcelona, Spain
+  rating: 4.7
+  userRatingsTotal: 938
+  googleMapsUrl: https://maps.google.com/?cid=15645119395588311208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.391867
+  lng: 2.1465056
+  priceLevel: 2
+  phone: +34 930 38 07 46
+  openingHours:
+    - 'Monday: 1:00 – 3:30 PM, 7:30 – 11:00 PM'
+    - 'Tuesday: 1:00 – 3:30 PM, 7:30 – 11:00 PM'
+    - 'Wednesday: 1:00 – 3:30 PM, 7:30 – 11:00 PM'
+    - 'Thursday: 1:00 – 3:30 PM, 7:30 – 11:00 PM'
+    - 'Friday: 1:00 – 3:30 PM, 7:30 – 11:00 PM'
+    - 'Saturday: 1:00 – 3:30 PM, 7:30 – 11:00 PM'
+    - 'Sunday: 1:00 – 3:30 PM, 7:30 – 11:00 PM'
 ---
 
-Eixample Esquerra isn't the part of Barcelona people think of first for pizza. It's grid-plan blocks, modernist facades, small design studios and neighbourhood bakeries, not the tourist-heavy lanes around the Sagrada Familia. Romo landed here quietly and has been getting louder ever since.
+At Romo, the crunch can come from the topping as well as the base. In July 2026, El País described a pizza topped with porchetta, crisps, aioli and mozzarella. Rafa Panatieri and Jorge Sastre chose a thin, crisp Roman-style base for Romo, the third pizzeria they opened together.
 
-## Who's behind the dough
+## The 48-hour dough
 
-Romo comes from the same team that runs Sartorial Panatieri, a bakery already well regarded in Barcelona for its bread program. That pedigree matters here: this isn't a pizza concept bolted onto a kitchen that's never thought about fermentation.
+The two chefs behind Sartoria Panatieri opened Romo in April 2026. They had been experimenting with Italian flours, and La Vanguardia reported that month that the dough spent 48 hours fermenting. The kitchen also made its own cured meats, according to Ara's April account.
 
-The focus is Roman-style pizza, which means a base that's different from the puffy-rimmed Neapolitan pies most visitors know. Roman dough is typically flatter, crisper at the edge, and built for a longer, slower rise.
+## From marinated pork jowl to smoked cheese
 
-## The dough is the whole point
+- **Amatriciana:** La Vanguardia's Cristina Jolonch tried this one in April 2026. It paired tomato with marinated pork jowl.
+- **Botifarra:** In April, Ara described a pizza with botifarra sausage, escarole and two cheeses, smoked Serrat and mozzarella.
+- **Sobrassada:** Another pizza described by Ara in April combined sobrassada with tomato sauce, red onion and Kalamata olives, plus mató cheese and mozzarella.
+- **Braised ham:** In July, El País described a pizza that paired the ham with biscaina sauce.
 
-Romo makes a point of slow fermentation, using organic flours rather than the fast commercial dough that dominates most casual pizza counters. That process takes time, which is exactly why it tastes different: more digestible crust, a deeper flavour in the base itself, less reliance on toppings to carry the slice.
+## Wine and house tiramisu
 
-If you've had Roman-style "pizza al taglio" cut into rectangles and sold by weight, or the round, thin-based sit-down version, either tradition explains what's happening at Romo. The bakery lineage behind the project suggests they're taking the base as seriously as any topping combination on it.
+Jolonch found the wine list short when she visited in April 2026. In July 2026, El País reported that Romo made its own tiramisu without alcohol.
 
-- Ask what flour blend they're using that week if you're curious; organic and slow-fermented doughs often change slightly with the bakers' sourcing.
-- Expect the crust itself to be the thing worth discussing afterward, not just what's piled on top.
+## The oven at the back of the room
 
-## Finding it in the grid
+Head to Carrer de Buenos Aires 28 in Barcelona's Eixample, close to Plaça de Francesc Macià. It's about four minutes on foot from Francesc Macià station.
 
-Eixample Esquerra sits west of Passeig de Gracia, a neighbourhood of wide, orderly avenues laid out in Ildefons Cerda's 19th-century plan. It's residential, walkable, and mixes local shops with a growing run of newer restaurant openings.
-
-Because Romo is a recent arrival, exact address details and transit directions are best confirmed directly before you go rather than relied on secondhand. Use a map app on the day: Eixample Esquerra is well served by several metro stops on lines running through central Barcelona, and it's an easy walk or short taxi from Passeig de Gracia or Placa Universitat.
-
-## Booking your table
-
-Because Romo is trending and comes with real buzz around its Sartorial Panatieri connection, tables can fill up faster than the neighbourhood's usual pace. Reserve ahead if you can, especially for dinner on a Friday or Saturday.
-
-- Check whether Romo takes bookings online, by phone, or only walk-ins; policies at newer openings often shift in the first months.
-- If you can't get a reservation, arriving right as service starts usually beats the later dinner rush, which is when word-of-mouth spots tend to fill fastest.
-- Confirm current opening hours and days closed before you set out. Don't assume standard Spanish restaurant hours apply without checking.
-
-## Ordering without overthinking it
-
-Since the specific menu isn't something to guess at for a place this new, go in ready to ask questions rather than ready with a fixed order. Roman-style pizzerias typically offer both whole pies and, sometimes, cut-and-weighed slices, so ask which format Romo does before you sit down or queue.
-
-- If a server or counter staff mentions the dough's fermentation time, that's usually worth following up on. It often signals which pizzas best show off the base itself.
-- Pair with what's on offer by the glass rather than assuming a full wine list; smaller, newer neighbourhood spots often keep things focused.
-- Don't fill up on bread first if there's a bakery-style starter. At a place built by bread people, it's tempting, but you'll want room for the pizza itself.
-
-## Eating like it's your local
-
-Eixample Esquerra rewards a slower pace. This is a neighbourhood of people picking up bread on the way home and stopping for a glass of vermouth before dinner, not one built around quick tourist turnover.
-
-Treat Romo the same way: don't expect to be rushed through a meal, and don't rush the kitchen either, given the whole premise is a dough that took its time to get here. Cash and card are both standard across Barcelona restaurants, so either should work, but keep some cash on hand as a backup, since smaller newer spots occasionally have card system hiccups in their first year.
-
-Tipping in Barcelona is modest by international standards. Rounding up or leaving a small amount, rather than a fixed large percentage, is the norm.
-
-## Making it part of a bigger evening
-
-Eixample Esquerra sits within easy reach of Passeig de Gracia's Gaudi buildings, Placa Universitat, and the Sant Antoni market area, so Romo works well as a dinner stop before or after wandering nearby. It's a residential grid rather than a nightlife strip, so plan on it being a dinner destination rather than a place to bar-hop around afterward.
-
-Given the hype already building around it, treat a visit to Romo as something to plan a little rather than stumble into. Check hours, book if you can, and go in curious about the dough rather than fixated on a specific dish you haven't been able to confirm is on the menu.
+White and yellow dominate the dining room. At the back, you can see the flames in the pizza oven. On the lower level, the restaurant group has a production kitchen and storage space serving its other restaurants.

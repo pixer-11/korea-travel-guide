@@ -1,6 +1,6 @@
 ---
 title: 'BOP (Bartenders of Pony): Singapore Travel Guide'
-description: BOP (Bartenders of Pony) is a Korean-style cocktail dining-bar from the team behind Jigger & Pony and bartender Uno Jang, set inside a converted shophouse on Tanjong Pagar's bar-heavy back streets.
+description: BOP (Bartenders of Pony) in Singapore pairs Korean cocktails with fried chicken. Its drinks include beer topped with shaved soju ice.
 country: Singapore
 region: Singapore
 category: trendy
@@ -15,53 +15,43 @@ heroImage:
     y: 45
 tags:
   - singapore
-  - new & trending
-quickAnswer: BOP (Bartenders of Pony) is a Korean-style cocktail dining-bar from the team behind Jigger & Pony and bartender Uno Jang, set inside a converted shophouse on Tanjong Pagar's bar-heavy back streets. It opened January 31, 2026, split across a lively front bar and quieter back lounge rooms built for Korean-style group drinking and eating. It's brand new and getting attention fast, so book ahead and confirm current hours before you go.
+  - cocktail bar
+quickAnswer: BOP (Bartenders of Pony) is a Korean cocktail and dining bar at 76 Tras Street in Singapore's Tanjong Pagar, close to Tanjong Pagar MRT. Its menu has 13 signature cocktails. In February 2026, HungryGoWhere described the BOP Martini, made with the bar's own makgeolli vermouth flavoured with roasted seaweed. The bar runs a daily happy hour from 6pm to 7:30pm. Reserve online through SevenRooms.
 faq:
-  - q: How do I get to BOP?
-    a: It's in Tanjong Pagar, about a 5–10 minute walk from Tanjong Pagar MRT station (East-West Line, Exit A), within the same shophouse-lined streets as the neighbourhood's other well-known cocktail bars.
-  - q: Do I need a reservation?
-    a: Given it's a new, high-profile opening from the Jigger & Pony Group, booking ahead is strongly advised, especially for the quieter back lounge rooms. Confirm the current reservation system directly with BOP before visiting.
-  - q: What kind of place is BOP?
-    a: A Korean-style cocktail dining-bar from Jigger & Pony and bartender Uno Jang, set in a converted shophouse, with a lively front bar for drinks-focused visits and quieter back rooms suited to groups eating and drinking together.
-  - q: When did BOP open and is the menu set?
-    a: It opened January 31, 2026, so treat specific menu items or prices you see elsewhere as provisional and confirm on the night — the concept (Korean-inflected cocktails and shared food) is established, but details are still settling in.
-  - q: What's nearby if I want to make a night of it?
-    a: Duxton Hill and Ann Siang Hill are a few minutes' walk away and packed with other bars and restaurants, making it easy to combine BOP with a broader Tanjong Pagar bar crawl.
+  - q: Where is BOP (Bartenders of Pony)?
+    a: It's on the first floor of a conserved shophouse at 76 Tras Street, close to Tanjong Pagar MRT in Singapore.
+  - q: What is Iced Somaek?
+    a: In February 2026, Wallpaper described it as draught beer topped with ice shaved from frozen soju.
+  - q: Can I eat at the bar?
+    a: Yes. In February 2026, HungryGoWhere highlighted the fried chicken made to chef Jason Oh's recipe, and Wallpaper described a banana milk tiramisu for dessert.
+  - q: When is happy hour?
+    a: It runs every day from 6pm to 7:30pm.
+  - q: How do I book, and is it suitable for a date?
+    a: Reserve online through SevenRooms. BOP welcomes couples on dates as well as groups celebrating an occasion.
 aiGenerated: true
+updatedDate: '2026-12-27'
 ---
-You smell the shophouse before you fully register it, charcoal and something faintly sweet, maybe a glaze or a fermented sauce, drifting out from behind a door that gives almost nothing away from the street. This stretch of Tanjong Pagar has been Singapore's most serious cocktail neighbourhood for over a decade, and BOP slots into it not as a novelty but as a statement: this is what happens when one of the region's most respected bar groups, Jigger & Pony, teams up with Korean bartender Uno Jang to build a room around the specific rhythm of how people drink and eat together in Seoul.
 
-## Why go
+At BOP (Bartenders of Pony) in Singapore, the Iced Somaek pairs draught beer with shaved soju ice. In February 2026, Wallpaper described the ice as a topping for the beer. The bar's cocktail menu draws on Korean ingredients and drinking rituals as well as familiar cocktail recipes.
 
-Most cocktail bars in this city are built for a couple, a first date, a quiet conversation over a well-made Martini. BOP is built for the opposite instinct, the long, loud, shared table where soju glasses get refilled without being asked, where someone orders "one more round" of both drinks and food, and where the night stretches because nobody's in a hurry to close the tab. That social architecture, translated into cocktail form inside a Singapore shophouse, is the whole reason this place is worth crossing town for.
+## A martini with roasted seaweed
 
-## The space
+BOP lists 13 signature cocktails. One is the BOP Martini, which HungryGoWhere described in February 2026 as a savoury take on the classic. The bar makes its own vermouth for the drink using Korean makgeolli and roasted seaweed.
 
-A converted shophouse gives BOP its bones, and the design leans into the building's natural split personality. Up front, expect a high-energy bar zone. The kind of counter where you can watch bottles get poured and hear the shaker going, ideal if you're arriving as a pair or trio and want to be part of the room's noise. Further back, the energy drops: smaller, quieter lounge rooms designed for groups who want to talk, linger, and order round after round without shouting over a speaker.
+The idea for BOP came from Uno Jang, and Jigger & Pony Group developed the bar. Jang received the Altos Bartenders' Bartender Award at The World's 50 Best Bars in 2025.
 
-That contrast (loud shopfront, hushed back rooms) mirrors how a lot of Korean bars and dining rooms are laid out, and it's clearly deliberate here rather than incidental.
+## Jason Oh's fried chicken
 
-## Getting there
+Cocktails come first at BOP. The group's executive chef, David Tang, developed the food menu with chef Jason Oh, who appeared on Netflix's Culinary Class Wars.
 
-BOP sits in Tanjong Pagar, a five-to-ten-minute walk from Tanjong Pagar MRT station (East-West Line, Exit A), in the same general pocket as the neighbourhood's dense cluster of bars along Duxton Hill, Tras Street, and the surrounding shophouse rows. If you're coming from the bar-hopping crowd already working through Jigger & Pony's other outposts or the nearby Duxton Hill strip, it's an easy add to the same night out on foot.
+One of the kitchen's signature dishes is the crispy fried chicken. In February 2026, HungryGoWhere highlighted the dish, which uses Oh's own recipe. For dessert, Wallpaper's reviewer that month described the banana milk tiramisu as thick, fragrant and creamy.
 
-Grab or a taxi will drop you within a short walk of the door if you're coming from further out, since exact street-level entrance details are the kind of thing worth confirming on the day.
+## From the front bar to the red sofas
 
-## What to expect
+BOP opened on 31 January 2026 on the first floor of a conserved shophouse. The front section is the Kki Bar. In the middle, Skylight Green has green floor tiles and ochre accents. The third section is a lounge at the back with deep red sofas.
 
-Because BOP is a recent opening, treat any specific menu detail you read elsewhere as provisional until you're at the bar with a list in hand, but the concept itself is clear: Korean-inflected cocktails and dining designed to be shared, in a format built by people who've spent years refining bar programs at one of Singapore's most decorated groups.
+The bar welcomes couples on dates, friends meeting up on the spur of the moment and groups celebrating together. You can reserve a table online through SevenRooms. Happy hour runs daily from 6pm to 7:30pm.
 
-Expect the kind of technical precision Jigger & Pony is known for applied to Korean flavour references and drinking customs, rather than a generic "Asian fusion" cocktail list. Go in curious rather than with a fixed order in mind.
+## The Tras Street entrance
 
-## How to visit like a local
-
-Book ahead. A new opening from this pedigree, in a neighbourhood already used to queues at its best bars, fills up fast. Don't assume you can walk in on a Friday and get a table in the lounge rooms. If you're after conversation, ask for the back when you reserve; if you want to watch the bar work, ask for a seat up front.
-
-Korean drinking culture runs on shared rounds and shared plates rather than one person ordering solo, so come with at least one other person and be ready to order for the table, not just yourself. That's the whole point of how the room is built. Payment in Singapore's bar scene is overwhelmingly cashless now, so a card or mobile wallet will cover you without issue.
-
-And because this is a genuinely new, buzzed-about opening rather than an established fixture, double-check current opening hours and the reservation policy directly with BOP before you set out, details are still settling in the weeks after launch.
-
-## Nearby
-
-Pair the visit with a walk through Duxton Hill and Ann Siang Hill, both a few minutes away on foot, for more of Tanjong Pagar's shophouse-bar scene, or fold BOP into an evening that starts with dinner in the Tanjong Pagar hawker and restaurant strip before the bars open properly after dark.
+The entrance is at 76 Tras Street in Tanjong Pagar, close to Tanjong Pagar MRT station.

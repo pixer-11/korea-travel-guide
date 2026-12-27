@@ -1,62 +1,41 @@
 ---
 lang: es
 slug: singapore-jiin-omakase
-srcHash: '3b78c6a81291'
+srcHash: '42c70c34e7b2'
 title: 'Jiin Omakase: dónde comer en Singapur'
-description: Jiin Omakase es un restaurante de barra japonesa situado en Shaw Centre, en Orchard Road, inaugurado en mayo de 2026 por el Les Amis Group.
-quickAnswer: Jiin Omakase es un restaurante de barra japonesa situado en Shaw Centre, en Orchard Road, inaugurado en mayo de 2026 por el Les Amis Group. Su propuesta gira en torno a la hospitalidad omotenashi y a un menú que cambia según las microestaciones de Japón, de modo que lo que se sirve en junio no tiene nada que ver con lo que llegará en noviembre. Conviene reservar con antelación a través de los canales habituales del Les Amis Group y confirmar los horarios de servicio antes de ir, ya que una barra tan nueva suele llenarse rápido en cuanto se corre la voz.
+description: Jiin Omakase, en el Shaw Centre de Singapur, sirve pescado y marisco de temporada en una barra de 12 plazas y tres reservados para seis a ocho personas.
+quickAnswer: Jiin Omakase es un restaurante japonés especializado en pescado y marisco de temporada, en el local 01-11 del Shaw Centre, en el 1 de Scotts Road, Singapur. La estación de MRT más cercana es Orchard. Hay 12 plazas en la barra y tres reservados para entre seis y ocho personas cada uno. Sirve comidas y cenas y admite reservas a través de su propia web.
 faq:
   - q: ¿Dónde está exactamente Jiin Omakase?
-    a: Dentro de Shaw Centre, en 1 Scotts Road, justo donde empieza Orchard Road, a poca distancia a pie de la estación Orchard MRT (líneas North-South y Thomson-East Coast).
-  - q: ¿Es necesario reservar?
-    a: Sí. Se trata de un formato omakase de barra única con plazas limitadas por turno, gestionado por el Les Amis Group, así que conviene reservar con antelación a través de su canal habitual en lugar de intentar entrar sin cita previa.
-  - q: ¿Qué tipo de comida sirve Jiin?
-    a: Omakase japonés centrado en marisco y pescado de primera calidad, con un menú que cambia según las microestaciones de Japón en lugar de seguir una carta fija durante todo el año.
-  - q: ¿Cuál es el horario de apertura?
-    a: El restaurante abrió en mayo de 2026 y su horario aún puede cambiar. Conviene confirmar directamente los horarios y turnos vigentes antes de planear la visita.
-  - q: ¿Qué hay cerca si llego antes de la hora?
-    a: Scotts Square y Royal Plaza on Scotts están justo al lado, y ION Orchard queda a pocos minutos caminando por Orchard Road, ideal para pasear un rato antes del turno reservado.
+    a: En el local 01-11 de la primera planta del Shaw Centre, en el 1 de Scotts Road, Singapur. Orchard es la estación de MRT más cercana.
+  - q: ¿Podemos tener un reservado para ocho personas?
+    a: Sí. Cada uno de los tres reservados tiene capacidad para entre seis y ocho comensales. El restaurante suma 32 plazas, 12 de ellas en la barra.
+  - q: ¿Se puede ir a comer al mediodía?
+    a: Sí. Jiin Omakase sirve comidas y cenas.
+  - q: ¿Hay carne además de pescado y marisco?
+    a: Puede haberla. En su reseña de mayo de 2026, Evan Mua, de HungryGoWhere, describió varios platos de pescado y marisco y también wagyu A5 a la parrilla enrollado alrededor de una raíz de bardana.
+  - q: ¿Cómo se reserva?
+    a: Utilice el enlace de reservas de la propia web del restaurante.
 ---
 
-Shaw Centre no es la dirección que uno imaginaría para una barra omakase de nivel serio. Se trata de un edificio de oficinas y locales comerciales de los años setenta, situado en Scotts Road, justo donde arranca Orchard Road, más conocido por el cine y por los compradores que lo atraviesan de camino a Scotts Square. Jiin se instala deliberadamente en esa cotidianidad: es otro proyecto del Les Amis Group, escondido entre el conjunto de salas de alta cocina del grupo en lugar de anunciarse desde la calle.
+Jiin Omakase suele elegir pescado y marisco capturados en el punto álgido de las microestaciones japonesas, los breves periodos en que cada producto está en su mejor momento. El restaurante combina el pescado y el marisco de alta calidad con el omotenashi, la tradición japonesa de hospitalidad. Pertenece a Japanese Collective, la división de cocina japonesa del grupo Les Amis, y abrió en el Shaw Centre el 8 de mayo de 2026.
 
-## Lo que ha construido aquí el Les Amis Group
+## Una plaza en la barra o un reservado para ocho
 
-El Les Amis Group lleva tres décadas dirigiendo algunas de las salas gastronómicas más rigurosas de Singapur, y Jiin se lee como su respuesta a las barras omakase que se han multiplicado por la ciudad en la última década. El nombre juega con la idea de un "segundo yo", y el espacio se organiza alrededor de una única barra donde el chef trabaja directamente frente a los comensales, plato a plato.
+De las 32 plazas del restaurante, 12 están en la barra donde trabaja el jefe de cocina, Sakamoto Mitsutaka. Cada uno de los tres reservados tiene capacidad para entre seis y ocho comensales.
 
-Ese formato solo funciona si la cocina se compromete con el omotenashi, la idea japonesa de una hospitalidad que se anticipa en lugar de pedirse. Aquí se traduce en un menú que no es fijo: cambia según las microestaciones de Japón, esas 72 divisions tradicionales del año que registran los pequeños cambios en pescados, mariscos y productos de temporada con mucha más precisión que las cuatro estaciones a las que suelen ajustarse los menús occidentales.
+Sakamoto trabaja bajo la dirección del chef ejecutivo del grupo, Saito Makoto, y cuenta con Matsuda Koichi como segundo de cocina.
 
-## Por qué el pescado y el marisco son el eje
+## Del cangrejo nadador al wagyu a la parrilla
 
-El marisco y el pescado de primera calidad son la columna vertebral del menú, seleccionados según la microestación que marque el calendario en cada momento. Esto significa que una visita en primavera y otra en otoño se construyen alrededor de pescados realmente distintos, y no de una simple reordenación de la misma docena de ingredientes de base.
+En su reseña publicada el 26 de mayo de 2026, Evan Mua, de HungryGoWhere, describió un aperitivo de cangrejo nadador y un sashimi de cinco especies de pescado de temporada.
 
-Quien haya comido en otras barras japonesas de alta gama en Singapur reconocerá la misma lógica, llevada un paso más allá: menos "qué está bueno hoy" y más "qué pide exactamente esta semana del calendario japonés". Es un formato que premia las visitas repetidas a lo largo del año, más que una reserva puntual y única.
+Mua también describió una oblea salada de monaka cubierta de ankimo, el nombre japonés del hígado de rape. Sobre el hígado llevaba caviar, botan ebi (gamba peonía), uni (erizo de mar) y hotaru ika (calamar luciérnaga).
 
-## Cómo llegar a Shaw Centre
+Como plato a la parrilla, Mua probó wagyu A5 enrollado alrededor de una raíz de bardana, llamada gobo en japonés.
 
-Shaw Centre se encuentra en 1 Scotts Road, justo en el punto donde Scotts Road se une a Orchard Road, cerca de la estación Orchard MRT (líneas North-South y Thomson-East Coast). Desde la mayoría de las salidas es un paseo corto, pasando junto a Shaw House y Scotts Square.
+## Comidas y cenas en el Shaw Centre
 
-- Estación de MRT más cercana: Orchard Station; varias salidas conducen directamente a Orchard Road o Scotts Road
-- Si se llega en coche: hay aparcamiento de pago disponible dentro del propio Shaw Centre
-- Puntos de referencia cercanos: Scotts Square, Royal Plaza on Scotts, e ION Orchard, unos minutos más adelante por Orchard Road
+Jiin Omakase sirve comidas y cenas todos los días. Para reservar mesa, utilice el enlace de la web oficial del restaurante, que lleva a la plataforma de reservas Chope.
 
-Como Jiin abrió apenas en mayo de 2026, la señalización y el número exacto de local dentro de Shaw Centre todavía podrían estar ajustándose. Conviene llamar antes o consultar la página web del Les Amis Group para confirmar el piso exacto antes de ir.
-
-## Cómo reservar un puesto en la barra
-
-Las barras omakase de este tamaño funcionan con un número fijo de asientos por turno, así que presentarse sin reserva casi nunca funciona. Lo recomendable es reservar a través del canal de reservas del Les Amis Group con la mayor antelación posible, sobre todo para las noches de fin de semana.
-
-Al tratarse de un local tan reciente, los horarios de apertura y los turnos de servicio todavía no estaban del todo definidos en el momento de la inauguración. Conviene confirmar el horario vigente y si existe servicio de almuerzo antes de organizar la visita.
-
-## Cómo comportarse en la barra
-
-El servicio omotenashi implica que el chef y el personal marcan el ritmo, no el comensal. Los platos llegan en un orden fijo, pensado en torno a los ingredientes de esa semana concreta, de modo que pedir cambios o platos adicionales puede ir en contra del formato que el chef ha diseñado.
-
-- Llegar puntual: el turno de la barra suele comenzar todos juntos y desarrollarse como un servicio continuo
-- Vestir de manera informal pero cuidada, en línea con las demás salas del Les Amis Group
-- Preguntar sobre el pescado y la microestación que representa: forma parte de esa hospitalidad anticipada, no es una interrupción
-- Dejar cualquier restricción alimentaria para el momento de la reserva, no para la barra misma
-
-## Antes de ir
-
-Conviene tratar como provisional cualquier estructura de menú, precio o número de platos que se lea en internet, incluido este texto, hasta confirmarlo directamente con el restaurante. Un concepto tan reciente todavía encontrará su ritmo durante su primer año, y detalles como el número de asientos, la disponibilidad de almuerzo y los horarios exactos son los que más probablemente cambien.
+El restaurante está en la primera planta del Shaw Centre, en el 1 de Scotts Road, Singapur. Busque el local 01-11. Según el Shaw Centre, la estación de MRT más cercana es Orchard, cuyo código es NS22.

@@ -1,57 +1,45 @@
 ---
 lang: es
 slug: mexico-city-bar-nino
-srcHash: '9ff3a0a9e4d7'
+srcHash: '69ff01340e1d'
 title: 'Bar Nino: guía de viaje de Ciudad de México'
-description: Bar Nino, en la colonia Roma Norte de Ciudad de México, gira en torno a la margarita. Es el proyecto paralelo del equipo de Licorería Limantour, uno de los mejores bares de América Latina.
-quickAnswer: Bar Nino, en la colonia Roma Norte de Ciudad de México, gira en torno a la margarita. Es el proyecto paralelo del equipo de Licorería Limantour, uno de los mejores bares de América Latina. Vale la pena ir por sus margaritas de temporada, que cambian constantemente; entre ellas figura una elaborada con nueve tipos de chile. Como abrió hace poco, conviene confirmar el horario y si hace falta reservar antes de ir.
+description: Bar Nino es un restaurante italiano en una esquina de la Roma Norte, en Ciudad de México, casi todo al aire libre. Empiece con la panzanella.
+quickAnswer: Bar Nino es un restaurante italiano en Sinaloa 252, esquina con la avenida Veracruz, en la Roma Norte de Ciudad de México. La mayoría de los asientos están al aire libre. En mayo de 2025, The Infatuation recomendó empezar con una panzanella y un martini sucio. En octubre de 2026, Eater aconsejó encarecidamente reservar mesa.
 faq:
-  - q: ¿Dónde está Bar Nino?
-    a: Se encuentra en la Roma Norte, en Ciudad de México. Como queda algo escondido, lo mejor es guiarse por la ubicación en el mapa. Las opciones de transporte más cercanas son la Línea 1 del Metrobús sobre la Avenida Insurgentes (paradas Álvaro Obregón o Durango) y la estación Insurgentes de la Línea 1 del Metro. Uber y DiDi también resultan prácticos.
-  - q: ¿Quién está detrás de Bar Nino?
-    a: Es un proyecto paralelo dedicado a la margarita, creado por el equipo de Licorería Limantour, uno de los bares de coctelería mejor clasificados de América Latina, que también está en la Roma Norte.
-  - q: ¿Qué conviene pedir?
-    a: Todo gira en torno a la margarita, y los sabores cambian con las temporadas. La más conocida se prepara con nueve tipos de chile. Pregunte al personal qué tan picante es y, si va a pedir dos, empiece por un sabor más suave.
-  - q: ¿Hace falta reservar? ¿Cuál es el horario?
-    a: Como abrió hace poco, es posible que el horario y la política de reservas todavía estén cambiando. Revise las redes sociales de Bar Nino o de Licorería Limantour el mismo día en que piense ir.
-  - q: ¿Qué más hay cerca?
-    a: La Avenida Álvaro Obregón es una buena opción para cenar antes. Muy cerca está la Plaza Río de Janeiro, con su réplica del David. Y si quiere seguir la noche, la Condesa y el Parque México quedan a un corto paseo hacia el oeste.
+  - q: ¿Bar Nino es un bar o un restaurante?
+    a: Es un restaurante italiano del equipo de Hugo El Wine Bar. En octubre de 2026, Eater destacó el risotto de alcachofas y las albóndigas de ternera, entre otros platos.
+  - q: ¿Cómo lo encuentro?
+    a: Busque la esquina de Sinaloa con la avenida Veracruz, en la Roma Norte. El número es el 252 de Sinaloa.
+  - q: ¿Es probable que me toque una mesa fuera?
+    a: Según la reseña de Eater de octubre de 2026, la mayoría de los asientos están al aire libre.
+  - q: ¿Conviene reservar?
+    a: Sí. Eater recomendó encarecidamente reservar en octubre de 2026.
+  - q: ¿Qué bebida pido con la comida?
+    a: En mayo de 2025, Guillaume Guevara, de The Infatuation, recomendó un martini sucio con la panzanella. En octubre de 2026, Eater se decantó por los vinos por copas.
 ---
 
-## Un solo trago, tomado en serio
+Bar Nino empezó a recibir comensales sin nombre y sin cuenta de Instagram. Es un restaurante italiano en una esquina de la Roma Norte, y en octubre de 2026 Eater recomendaba encarecidamente reservar.
 
-En Bar Nino se hace una sola cosa: margaritas. Y en lugar de ceñirse a una carta fija, la oferta va cambiando con cada temporada.
+## Una mesa al aire libre en Sinaloa
 
-Su origen explica el interés que despierta. Detrás de Nino está el equipo de Licorería Limantour, el bar de coctelería de la Roma Norte que figura con frecuencia en las listas de los mejores de América Latina. Cuando un equipo así emprende un proyecto paralelo, lo habitual es encontrar una carta breve y tragos sometidos a muchas pruebas. Aquí, todo ese esfuerzo se concentra en un único cóctel.
+La dirección es Sinaloa 252, en la Roma Norte de Ciudad de México. Ocupa la esquina de Sinaloa con la avenida Veracruz.
 
-## La margarita de nueve chiles y la carta rotativa
+En octubre de 2026, Eater señaló que la mayoría de los asientos estaban al aire libre y recomendó encarecidamente reservar. Si prefiere comer dentro, conviene indicarlo al hacer la reserva, ya que en el interior hay menos sitio.
 
-La bebida de la que todos hablan lleva nueve tipos de chile. México tiene un vocabulario muy extenso en torno al chile, que abarca desde variedades secas y ahumadas hasta otras frescas y punzantes. Reunir nueve en una sola copa es toda una declaración sobre las capas que puede llegar a tener el picor.
+## El equipo de Hugo El Wine Bar
 
-Todo lo demás va rotando. Lo que se sirve en una temporada puede haber desaparecido en la siguiente, así que la carta que vea en internet debe tomarse solo como una referencia aproximada. Algunas palabras útiles en la barra:
+Según The Infatuation, el equipo de Hugo El Wine Bar abrió Bar Nino. En octubre de 2026, Eater identificó a los socios como la empresaria gastronómica Isabel Castillo y el chef Michael Crespo.
 
-- **Con sal / sin sal**: con el borde de la copa cubierto de sal o sin ella
-- **Escarchado**: la capa que recubre el borde, a veces de sal mezclada con chile
-- **Picante**: conviene preguntar qué tan fuerte es antes de decidirse
-- **Otra, por favor**: la forma de pedir una más
+Eater elogió la elegancia de la cocina italiana y la hospitalidad al estilo neoyorquino.
 
-## Cómo llegar en la Roma Norte
+## Panzanella y martini sucio
 
-Nino queda algo escondido en la Roma Norte, de modo que lo mejor es guiarse por la ubicación en el mapa y no confiar en distinguirlo desde la calle. La colonia se organiza en una cuadrícula de calles arboladas. La mayoría de los visitantes llega caminando desde los alrededores o en Uber o DiDi, dos servicios muy utilizados en la ciudad.
+Para empezar, Guevara recomendó en mayo de 2025 la panzanella, una ensalada de pan. Se fijó sobre todo en los picatostes, a los que la mostaza de Dijon y el vinagre daban un punto ácido. Para acompañar la ensalada recomendó un martini sucio.
 
-En transporte público, la Línea 1 del Metrobús recorre la Avenida Insurgentes, que marca el límite occidental de la colonia, con paradas en Álvaro Obregón y Durango. La estación Insurgentes del Metro (Línea 1) se encuentra a poca distancia a pie hacia el norte.
+En su reseña de octubre de 2026, Eater recomendó explorar la selección de vinos por copas.
 
-Merece la pena organizar toda una velada en torno a la visita. La Avenida Álvaro Obregón, con su amplio paseo peatonal central, es una buena calle para cenar antes. También queda cerca la Plaza Río de Janeiro, donde se alza una réplica del David de Miguel Ángel. Y si le apetece un segundo bar, la Condesa y el Parque México están a un corto paseo hacia el oeste.
+## Risotto, albóndigas y pastel de tres leches
 
-## Cómo dosificar las margaritas en la altura
+Entre los platos que Eater destacó en octubre de 2026 estaban el risotto de alcachofas, que consideró en su punto, y las albóndigas de ternera. El crítico elogió la textura sedosa del puré de patatas que acompañaba a las albóndigas.
 
-Ciudad de México se encuentra a unos 2,240 metros sobre el nivel del mar, y es habitual que los visitantes noten que el alcohol les afecta más que en casa. Tras dos margaritas, sobre todo si una de ellas es de las más cargadas de chile, lo sensato es hacer una pausa y beber agua.
-
-Algunas claves para la velada:
-
-- **Consulte antes de ir.** Nino es nuevo, y durante los primeros meses de un bar el horario y la política de reservas pueden cambiar. Revise sus redes sociales o los canales de Limantour el mismo día.
-- **Pague con tarjeta o en efectivo.** En los bares de la Roma Norte se aceptan tarjetas de forma generalizada. La cuenta no llega hasta que se pide, así que solicítela con un «la cuenta, por favor».
-- **Deje la propina sobre el total.** En México se acostumbra dejar entre un 10 y un 15 por ciento. Si paga con tarjeta, es posible que el mesero le pregunte cuánta propina añadir antes de pasar la terminal.
-- **Vaya de menos a más picante.** Si piensa pedir más de una, empiece por el sabor de temporada más suave. El picor de la margarita de nueve chiles persiste y opaca todo lo que venga después.
-
-Consulte la carta en el bar o en internet antes de pedir.
+Eater recomendó dejar sitio para el pastel de tres leches de postre.

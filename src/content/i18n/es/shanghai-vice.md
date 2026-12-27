@@ -1,51 +1,41 @@
 ---
 lang: es
 slug: shanghai-vice
-srcHash: '85fc5d199157'
+srcHash: 'c1d595ea8924'
 title: VICE en Shanghái
-description: VICE es un nuevo restaurante en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, instalado en una casa de callejón (lane house) restaurada, obra del chef Carlos Sotomayor y Raffe Ibrahamian, de Cantina Agave.
-quickAnswer: VICE es un nuevo restaurante en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, instalado en una casa de callejón (lane house) restaurada, obra del chef Carlos Sotomayor y Raffe Ibrahamian, de Cantina Agave. La cocina combina las raíces peruanas de Sotomayor con influencias asiáticas en una carta de mentalidad global, lo que lo convierte en una de las aperturas de las que más se habla entre quienes recorren la escena gastronómica de la ciudad. Como es un local recién inaugurado y muy comentado, conviene reservar con antelación y confirmar el horario actual antes de ir.
+description: VICE, en Shanghái, sirve platos para compartir en un bistró de unas 20 plazas en la planta baja y martinis en un salón con balcón a la calle en la planta superior.
+quickAnswer: VICE es un bistró con coctelería de dos plantas en el 128 de Yongjia Lu, cerca de Jiashan Lu, en el distrito de Xuhui de Shanghái. Abajo hay unas 20 plazas y una cocina semiabierta que prepara platos para compartir. Arriba, el bar se especializa en martinis y tiene un balcón a la calle. En junio de 2026, City News Service indicó que aceptaban reservas y también clientes sin reserva.
 faq:
-  - q: ¿Dónde está exactamente VICE?
-    a: Está en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, dentro de una casa de callejón (lane house) restaurada; las estaciones de metro más cercanas son Jiaotong University (Líneas 10 y 11) y Changshu Road (Líneas 1 y 7), aunque tomar un taxi suele ser más sencillo dada la dirección en callejón.
-  - q: ¿Quién está detrás de VICE?
-    a: El chef Carlos Sotomayor, que cocina desde una base peruana con influencias asiáticas, en asociación con Raffe Ibrahamian, quien también dirige Cantina Agave en Shanghái.
-  - q: ¿Necesito reservar?
-    a: Se recomienda hacerlo. Al tratarse de un local recién abierto y muy comentado, las mesas —sobre todo por la noche y los fines de semana— pueden agotarse rápidamente.
-  - q: ¿Qué tipo de comida sirve VICE?
-    a: Una carta de influencia global con raíces en la técnica y los sabores peruanos, con toques asiáticos. Conviene consultar la carta y los precios actuales directamente con el restaurante.
-  - q: ¿Qué más hay cerca?
-    a: Yongjia Lu y los callejones circundantes de la Concesión Francesa, cerca de Wulumuqi Lu y Julu Lu, están llenos de cafés independientes, bares y boutiques, por lo que es fácil planear toda una velada alrededor de la cena.
+  - q: ¿Dónde está VICE en Shanghái?
+    a: En una casa restaurada de dos plantas en el 128 de Yongjia Lu, cerca de Jiashan Lu, en el distrito de Xuhui. Se entra directamente desde la calle.
+  - q: ¿Hace falta reservar mesa?
+    a: En junio de 2026, City News Service indicó que aceptaban tanto reservas como clientes sin reserva. En el comedor de abajo caben unas 20 personas.
+  - q: ¿Qué tipo de cocina sirve VICE?
+    a: Son platos para compartir con influencias de Latinoamérica, Europa y Asia. Mosaic combina dados grandes de salmón con una leche de tigre enriquecida con vieiras.
+  - q: ¿Qué diferencia hay entre las dos plantas?
+    a: Abajo están el pequeño bistró y la cocina semiabierta. Arriba hay un amplio salón de cócteles con techos altos y un balcón a la calle.
+  - q: ¿Qué se puede pedir en el bar?
+    a: Hay un Dirty Martini y un Breakfast Martini con mermelada de naranja. En agosto de 2026, SmartShanghai también describió un plato de patatas y bocados de pollo kung pao.
 ---
 
-## Por qué VICE destaca
+El bistró de la planta baja de VICE tiene un pequeño comedor para unas 20 personas y una cocina semiabierta. Arriba hay un amplio salón de cócteles con techos altos y un balcón a la calle.
 
-La escena gastronómica de Shanghái se renueva constantemente, pero VICE ha llegado con un currículum digno de mención: el chef Carlos Sotomayor, cuya cocina se inspira en la tradición peruana, se ha asociado con Raffe Ibrahamian, el operador detrás de Cantina Agave, uno de los destinos consolidados de comida mexicana y agave en la ciudad. Juntos han creado una carta que entrelaza la técnica y el sabor peruanos con una mirada de influencia asiática, una combinación que todavía es poco común en Shanghái, donde la cocina latinoamericana sigue siendo un nicho pequeño frente a la sólida oferta de alta cocina francesa, italiana y cantonesa de la ciudad.
+Raffe Ibrahamian, de Cantina Agave, fundó VICE. El bistró anunció el 1 de junio de 2026 como fecha de apertura en fase de prueba.
 
-La prensa gastronómica local sigue de cerca el resultado como uno de los lanzamientos de concepto más distintivos de la temporada.
+## Los platos de Carlos Sotomayor para compartir
 
-## El entorno: una casa de callejón restaurada en Yongjia Lu
+En junio de 2026, SmartShanghai describió una carta pensada para compartir, con ideas tomadas de las cocinas de Latinoamérica, Europa y Asia. Al frente de los fogones estaba Carlos Sotomayor, que había trabajado en High Yaki.
 
-En lugar de un comedor en una torre de cristal, VICE ocupa una casa de callejón (lane house) patrimonial restaurada en Yongjia Lu, una calle frondosa de la antigua Concesión Francesa conocida por su bóveda de plátanos de sombra y una mezcla constante de boutiques independientes, bares de vinos y restaurantes de autor instalados en edificios shikumen y villas reconvertidas.
+La periodista gastronómica Rachel Gouk destacó Mosaic como uno de los platos emblemáticos de Sotomayor. Consiste en dados grandes de salmón servidos en una leche de tigre con vieiras trituradas.
 
-La elección de una casa de callejón encaja muy bien con la forma en que se presentan las mejores aperturas recientes del barrio: espacios íntimos, de aire residencial, que conservan el ladrillo, la madera o los detalles de las ventanas originales en lugar de eliminarlos para dejar una reforma moderna genérica. Cabe esperar el tipo de distribución típico de estas conversiones —varias salas o plantas más pequeñas en vez de un único gran salón—, lo que suele hacer que las reservas para los horarios más solicitados y los grupos grandes sean más difíciles de conseguir de lo que permitiría un edificio independiente.
+## Martinis en la planta superior
 
-## Cómo llegar
+El bar dedica especial atención a los martinis. Entre los que describió Rachel Gouk figuran un Dirty Martini clásico y un Breakfast Martini preparado con mermelada de naranja. En junio de 2026, SmartShanghai identificó al barman como Nick, procedente de J. Boroski.
 
-Yongjia Lu se encuentra en pleno corazón de la antigua Concesión Francesa, a poca distancia de la red de metro de Shanghái. Las estaciones más cercanas son, por lo general, Jiaotong University Station (Líneas 10 y 11) y Changshu Road Station (Líneas 1 y 7), ambas a una distancia caminable razonable de las calles arboladas del barrio; el taxi y las aplicaciones de transporte son la opción más sencilla si se viene de otra zona de la ciudad, ya que las direcciones en callejones pueden ser complicadas de ubicar a pie.
+En agosto de 2026, SmartShanghai señaló que la carta de madrugada del bar incluía patatas y bocados de pollo kung pao.
 
-Dado que la dirección corresponde a una casa de callejón reconvertida y no a un local con fachada a la calle, conviene ubicar el punto exacto en una aplicación de mapas y confirmar la entrada antes de llegar, ya que los restaurantes instalados en callejones históricos de esta zona de Shanghái a veces están retirados de la vía principal o comparten entrada con edificios residenciales.
+## Cómo llegar a VICE y reservar mesa
 
-## Qué esperar en la mesa
+VICE ocupa una casa histórica restaurada en el 128 de Yongjia Lu (永嘉路128号), en el distrito de Xuhui de Shanghái. El cruce más cercano que indican las guías es el de Yongjia Lu con Jiashan Lu (嘉善路). Se entra en el edificio de dos plantas directamente desde la calle.
 
-Si encuentra una lista de platos en internet, conviene contrastarla con una fuente muy reciente o consultar directamente al restaurante. Lo que sí está establecido es el concepto: una fusión de las raíces culinarias peruanas de Sotomayor —piénsese en las técnicas cítricas, con protagonismo del chile y con un fuerte componente marino asociadas a esa cocina— filtradas a través de ingredientes y una sensibilidad asiáticos, bajo la misma dirección que ha construido una base de seguidores para el enfoque de Cantina Agave hacia la comida latinoamericana en Shanghái.
-
-Quienes vengan con la experiencia de Cantina Agave deben esperar algo relacionado pero distinto: VICE es un concepto propio, no una carta derivada.
-
-## Consejos prácticos antes de ir
-
-- **Reserva con antelación.** Las aperturas nuevas y muy comentadas en la Concesión Francesa se llenan rápido, sobre todo los fines de semana; presentarse sin reserva el mismo día es una apuesta arriesgada.
-- **Confirma el horario directamente.** Al tratarse de una apertura reciente, el horario de VICE podría todavía estar ajustándose; conviene revisar los canales oficiales del restaurante en redes sociales o llamar con antelación en lugar de fiarse de los sitios agregadores.
-- **Combina la visita con un paseo por Yongjia Lu.** La calle y los callejones que la rodean (cerca de Wulumuqi Lu y Julu Lu) están llenos de cafés, bares de vinos y tiendas de diseño, así que conviene reservar tiempo antes o después de la cena para recorrer el barrio en lugar de tratarlo como un destino de una sola parada.
-- **Vestimenta y ritmo.** Los restaurantes instalados en casas de callejón de esta zona suelen tener un estilo smart-casual, y los menús de varios tiempos y de autor en Shanghái suelen extenderse más que una cena rápida habitual: conviene planear unas dos horas con calma.
-- **Pregunta por la distribución de las mesas al reservar.** Dado el formato de casa reconvertida, conviene pedir con antelación una sala o tipo de mesa en particular si se tiene alguna preferencia, ya que la configuración varía de un piso a otro.
+Según la reseña de City News Service de junio de 2026, el bistró aceptaba reservas y también atendía a clientes sin reserva.

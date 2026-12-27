@@ -1,62 +1,43 @@
 ---
 lang: es
 slug: mumbai-flint
-srcHash: 'a8166fba0bf5'
+srcHash: '30fa56aacf4b'
 title: 'Flint: guía de viaje de Bombay'
-description: Flint es el café de fuego y humo, abierto todo el día, de los chefs Rahul Akerkar y Jaydeep Mukherjee, ubicado dentro del complejo del NCPA en Nariman Point, Bombay.
-quickAnswer: Flint es el café de fuego y humo, abierto todo el día, de los chefs Rahul Akerkar y Jaydeep Mukherjee, ubicado dentro del complejo del NCPA en Nariman Point, Bombay. La recomendación es pedir los Flint Eggs Benny sobre pastelitos de cangrejo picantes y acompañarlos con un cóctel Picante elaborado con hojas de ambada. Al tratarse de una apertura reciente y muy solicitada, conviene confirmar el horario y reservar mesa antes de ir, sobre todo si se combina la comida con alguna función del NCPA.
+description: Flint es un café de cocina a la parrilla en la puerta 2 del NCPA de Bombay. Pida antes del mediodía los huevos con cangrejo, o la papaya con burrata.
+quickAnswer: Flint es un café especializado en cocina a la parrilla, en la planta baja de la puerta 2 del NCPA, en NCPA Marg, Nariman Point, Bombay. En junio de 2026, Time Out recomendó los huevos benedictinos con pasteles de cangrejo para el desayuno, que terminaba a mediodía. Para comer más tarde también hay pasta, hamburguesas y marisco. Reserve por teléfono.
 faq:
-  - q: ¿Dónde está exactamente Flint?
-    a: Dentro del complejo del NCPA (Centro Nacional de las Artes Escénicas), en Nariman Point, en el sur de Bombay, cerca de Marine Drive.
-  - q: ¿Cuál es el plato estrella para pedir?
-    a: 'El plato del que todos hablan son los Flint Eggs Benny: huevos escalfados servidos sobre pastelitos de cangrejo picantes en lugar del clásico muffin.'
-  - q: ¿Hace falta reservar?
-    a: Como es un local nuevo y muy solicitado, conviene llamar antes para preguntar si hace falta reservar, sobre todo cerca de las horas de las funciones del NCPA.
-  - q: ¿Se puede combinar la visita con una función del NCPA?
-    a: 'Sí, y esa es una de las mejores razones para ir: Flint se encuentra dentro del mismo complejo que el Tata Theatre y el Jamshed Bhabha Theatre, por lo que funciona muy bien como comida previa o posterior al espectáculo.'
-  - q: ¿Cómo llegar sin auto?
-    a: La estación de tren Churchgate es la más cercana, a un corto trayecto en auto o rickshaw desde las puertas del NCPA; Mumbai Central es la terminal de trenes de larga distancia más próxima.
+  - q: ¿Por qué entrada se llega a Flint?
+    a: Diríjase a la puerta 2 del NCPA, en NCPA Marg, Nariman Point. El café está en la planta baja.
+  - q: ¿Se pueden pedir por la tarde los huevos benedictinos con pasteles de cangrejo?
+    a: Time Out los recomendó para desayunar en junio de 2026 e indicó que el desayuno terminaba a mediodía. Si quiere probarlos, vaya por la mañana.
+  - q: ¿Qué hay aparte de la parrilla?
+    a: También sirven pasta, hamburguesas y marisco, y los fines de semana hay brunch. En abril de 2026, The Free Press Journal recomendó los s’mores de mantequilla de cacahuete y el tiramisú de limón tostado.
+  - q: ¿Cómo puedo reservar mesa?
+    a: Llame directamente a Flint.
+  - q: ¿Cómo llego desde la estación de Churchgate?
+    a: En hora punta, el autobús especial 9 va de la estación de Churchgate al NCPA. Los mototaxis de tres ruedas no pueden prestar servicio en esta zona de Bombay.
 ---
 
-## Por qué Flint se destaca
+En Flint hasta la fruta pasa por la parrilla. En junio de 2026, Time Out describió una ensalada de trozos gruesos de papaya dulce, tostados por fuera, con una burrata que también había pasado por la llama. Los chefs Rahul Akerkar y Jaydeep Mukherjee idearon este café del NCPA de Bombay para Aditya Birla New Age Hospitality.
 
-El olor de Flint llega antes que la carta. Detrás del pase, el carbón se encuentra con el humo, y la cocina abierta no hace ningún esfuerzo por disimularlo.
+## Huevos benedictinos con pasteles picantes de cangrejo
 
-Se trata del regreso a los fogones del chef Rahul Akerkar, esta vez junto a Jaydeep Mukherjee, con un concepto construido enteramente alrededor del fuego. Parrillas, brasas, ahumadores: aquí el método de cocción no es un adorno, es la esencia misma del lugar.
+En su reseña de junio de 2026, Time Out recomendó los huevos benedictinos con pasteles picantes de cangrejo para desayunar e indicó que el desayuno se servía hasta el mediodía.
 
-El entorno también cuenta. Flint se encuentra dentro del complejo del NCPA, el principal centro de artes escénicas de Bombay, en Nariman Point, así que se come a pocos pasos de salas de concierto y teatros, y no en una hilera de restaurantes independiente.
+El café también ofrece brunch los fines de semana y sirve cenas. La carta de cocina continental combina recetas clásicas y platos contemporáneos, con pasta y hamburguesas además de pescado y marisco. Para reservar mesa, llame directamente a Flint.
 
-## Qué pedir
+## Del sándwich Reuben al tiramisú de limón
 
-El plato que todos mencionan primero pertenece a la carta de brunch y se construye sobre sabores intensos y picantes. Es una reinterpretación inteligente de un clásico del brunch, que apuesta a la vez por el gusto de Bombay por el picante y por el marisco.
+En la misma reseña, Time Out describió el Flint Reuben, un sándwich a la parrilla con varias capas de pastrami de sabor ahumado, curado en el propio café. Se sirve con patatas fritas.
 
-En cuanto a las bebidas, conviene buscar los cócteles que experimentan con ingredientes locales poco habituales. Ese detalle basta para entender que no se trata de una carta de café genérica.
+En abril de 2026, Anita Philip Aikara, de The Free Press Journal, recomendó dos postres, el tiramisú de limón tostado y los s’mores de mantequilla de cacahuete.
 
-Más allá de estas especialidades, es de esperar que la cocina siga apoyándose en el humo y el fuego tanto en la comida como en la bebida, así que vale la pena preguntarle al mesero qué salió recién de la parrilla ese día.
+## De dónde viene la acidez del Picante
 
-## Cómo llegar
+Según explicaba Aikara en abril, el toque ácido del cóctel Picante procedía de las hojas de ambada. También mencionó otros tres cócteles de la carta, el Pandan Colada, el Flint Margarita y el Strawberry Negroni.
 
-Al estar dentro del NCPA, Flint queda firmemente ubicado en el sur de Bombay, cerca de Nariman Point y Marine Drive. Es un complemento fácil antes o después de una función en el Tata Theatre o en el Jamshed Bhabha Theatre, ambos dentro del mismo complejo.
+## Cómo llegar a la puerta 2 del NCPA
 
-Para quienes vienen desde los suburbios, la terminal de trenes de larga distancia más cercana es Mumbai Central, aunque la estación Churchgate queda considerablemente más próxima, a un corto trayecto en auto o rickshaw desde las puertas del NCPA. El tráfico por Marine Drive puede ser lento durante la noche, así que conviene calcular tiempo de sobra.
+El café está en la planta baja de la puerta 2, en NCPA Marg, Nariman Point. La empresa anunció el 9 de marzo de 2026 como fecha de apertura de Flint.
 
-## Cuándo ir
-
-Al tratarse de un café pensado para funcionar todo el día, Flint está diseñado para el desayuno, una pausa de café a media mañana y la cena por igual, no solo para un horario específico.
-
-Un local nuevo y de moda como este puede cambiar su horario durante los primeros meses. Conviene verificar el horario actual de Flint y si exige reserva antes de planear la visita, en particular si se busca coordinarla con alguna función del NCPA.
-
-Las noches cercanas al horario de las funciones parecen, razonablemente, el momento de mayor afluencia, dado que comparte el tránsito de público con los teatros vecinos.
-
-## Cómo visitarlo como un local
-
-Conviene pensar en Flint como parte de una noche más amplia en el NCPA, y no como un destino aislado. Los habitantes de Bombay que van a un concierto o una obra suelen reservar tiempo para una comida antes de la función o una copa después, así que conviene organizar el plan alrededor del horario del espectáculo, y no solo del restaurante.
-
-- Reservar con anticipación si es posible: las nuevas aperturas con concepto de fuego en Bombay suelen llenarse rápido en cuanto corre la voz.
-- Preguntarle al bartender por los cócteles elaborados con ingredientes locales poco habituales; es un detalle genuinamente local que vale la pena probar.
-- Vestirse para una salida nocturna y no como para la playa, ya que el público del NCPA suele ser gente que va al teatro.
-- Llevar una tarjeta o una aplicación de pago vinculada a UPI, algo habitual en los cafés más nuevos de Bombay.
-
-El error que suelen cometer quienes visitan Flint por primera vez es tratarlo como una parada rápida. Dada su cocina a fuego abierto y su propuesta de cócteles, el lugar premia una comida más pausada y sin apuros: conviene llegar con tiempo suficiente antes de la función, en lugar de entrar corriendo cinco minutos antes de que suba el telón.
-
-Al ser una apertura reciente, lo mejor es preguntarle directamente al personal sobre los tiempos de espera sin reserva frente a los de reserva, ya que las políticas de los restaurantes de moda en Bombay suelen consolidarse poco a poco durante su primer año.
+El NCPA está cerca de las estaciones de tren de Churchgate y Chhatrapati Shivaji Terminus (CST). El NCPA recomienda tomar un autobús o un taxi desde cualquiera de las dos estaciones. En hora punta, el autobús especial 9 va de la estación de Churchgate al NCPA. Los mototaxis de tres ruedas no pueden prestar servicio en esta parte del sur de Bombay.

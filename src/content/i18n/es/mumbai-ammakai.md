@@ -1,55 +1,41 @@
 ---
 lang: es
 slug: mumbai-ammakai
-srcHash: 'ccaa037ab560'
+srcHash: '8910d8308883'
 title: 'Ammakai: guía de viaje de Bombay'
-description: Ammakai es un nuevo restaurante de cocina casera mangaloreana en Khar/Bandra West, Bombay, obra del equipo detrás de Bastian Hospitality.
-quickAnswer: Ammakai es un nuevo restaurante de cocina casera mangaloreana en Khar/Bandra West, Bombay, obra del equipo detrás de Bastian Hospitality. Combina platos de la costa de Karnataka con cócteles de inspiración regional, en un ambiente pensado para sentirse más como una casa que como un restaurante. Al tratarse de una apertura reciente que ya genera bastante expectación, conviene reservar con antelación; confirme el horario actual y la política de reservas antes de ir.
+description: Ammakai lleva la cocina casera de Mangaluru a New Link Road, en Bombay. La dosa de la casa se comparte y las mesas se reservan por dos horas.
+quickAnswer: Ammakai es un restaurante de cocina casera de Mangaluru en el B/1 de Kamal Building, en New Link Road, Bombay. Los cocineros aprendieron las recetas en casas de las aldeas de Mangaluru y la dosa de la casa está pensada para compartir. Seleccione Bastian Ammakai en la web de Bastian Hospitality para reservar. Es posible que le pidan un depósito. La mesa se reserva por dos horas y no hay ascensor.
 faq:
   - q: ¿Dónde está exactamente Ammakai?
-    a: Se encuentra en Khar, dentro de Bandra West, en los suburbios del oeste de Bombay, cerca de las estaciones de Bandra y Khar Road, ambas en la Western Line.
-  - q: ¿Hace falta reservar?
-    a: Al tratarse de una apertura nueva y muy comentada de Bastian Hospitality, conviene reservar con antelación, sobre todo para cenar los fines de semana. Confirme directamente con el restaurante el proceso de reserva vigente.
-  - q: ¿Qué tipo de comida sirve Ammakai?
-    a: Cocina casera mangaloreana de la costa de Karnataka, acompañada de una carta de cócteles de inspiración regional, muy distinta de la oferta habitual de los restaurantes del norte de la India.
-  - q: ¿Cuál es la mejor forma de llegar?
-    a: Tome la Western Line hasta la estación de Bandra o Khar Road y continúe en autorickshaw o taxi; si viene desde el sur de Bombay, el Bandra-Worli Sea Link es una ruta rápida.
-  - q: ¿Conviene comprobar el horario antes de ir?
-    a: Sí. Al ser una apertura reciente, tanto el horario como los detalles de reserva podrían seguir ajustándose, así que confirme ambos en los canales oficiales del restaurante antes de la visita.
+    a: En el B/1 de Kamal Building, en New Link Road, Bombay. Para reservar, busque el nombre Bastian Ammakai.
+  - q: ¿Qué podemos pedir para compartir?
+    a: En enero de 2026, Outlook Traveller destacó la Ammakai Dosa, de tamaño familiar. The Indian Express también destacó las dosas neer, suaves y tan finas como el papel, para apurar las salsas.
+  - q: ¿Cómo se reserva mesa?
+    a: Seleccione Bastian Ammakai en la página de reservas de Bastian Hospitality. Durante el proceso le indicarán si hace falta un depósito.
+  - q: ¿Cuánto tiempo podemos ocupar la mesa?
+    a: Las reservas tienen un límite de dos horas. Si llega tarde, le guardarán la mesa durante 20 minutos a partir de la hora reservada.
+  - q: ¿Hay ascensor?
+    a: No se puede acceder al restaurante en ascensor.
 ---
 
-Bandra West no anda escasa de restaurantes que persiguen el próximo gran concepto, así que un local construido alrededor de la cocina casera mangaloreana destaca precisamente por no seguir tendencias. Ammakai, del grupo detrás de Bastian Hospitality, se ubica en el rincón de Khar dentro de Bandra West y apuesta por la comida de la costa de Karnataka tal como se cocina realmente en casa, lejos de la versión simplificada que suelen ofrecer los restaurantes indios en el extranjero.
+Bastian Hospitality abrió Ammakai el 19 de diciembre de 2025 en el local que ocupaba el Bastian Bandra original. Para elaborar la carta de cocina casera de Mangaluru, los cocineros del sur de la India visitaron aldeas de la zona y aprendieron las recetas directamente de las familias.
 
-El propio nombre ya apunta a esa idea: un guiño a la cocina asociada a madres y abuelas de la costa mangaloreana, construida sobre coco, kokum, hoja de curry y guindillas rojas secas, en lugar de las salsas mogolas más pesadas que dominan la mayoría de las cartas de Bombay.
+## Dos maneras de pedir dosa
 
-## Qué hace diferente a Ammakai
+La Ammakai Dosa es de tamaño familiar y está pensada para compartir. En enero de 2026, Outlook Traveller la destacó junto con el Mutton Khara Boti y el Coastal Stew.
 
-Bastian Hospitality se ha hecho un nombre con conceptos de mariscos vistosos y de alta energía, así que Ammakai supone un cambio de ritmo deliberado. Aquí la propuesta es más hogareña: comida reconfortante de la costa servida en un espacio pensado para sentirse habitado, no montado para las fotos.
+Entre los platos tradicionales de Mangaluru figuran el curry de pescado y las dosas neer. En diciembre de 2025, Heena Khandelwal contó en The Indian Express que había apurado las salsas con unas dosas neer suaves y finas como el papel.
 
-Junto con la comida, la propuesta de bar también tiene un enfoque regional, con cócteles construidos a partir de ingredientes y matices de sabor propios de esa misma franja costera de la que bebe la cocina. Esa combinación, platos caseros mangaloreanos junto a una carta de bebidas cuidada, resulta lo bastante inusual en Bombay como para justificar el viaje por sí sola.
+## Langostinos, pargo y un cóctel con chile
 
-## Cómo llegar en Khar
+Khandelwal probó los butter green prawns, unos langostinos picantes con mantequilla y aroma a hojas de curry. También describió el sabor del pargo rojo con mango verde como especialmente intenso.
 
-Khar se encuentra justo al sur de Bandra propiamente dicho, uno de los suburbios del oeste que en los últimos años se ha llenado de nuevas aperturas gastronómicas. Se llega fácilmente en taxi o autorickshaw desde la estación de Bandra (Western Line) o desde la estación de Khar Road, ambas a un breve trayecto en tren local desde el sur de Bombay.
+El Amma’s Ghat Road combina tequila blanco, kokum, lima fresca, chile verde y cilantro. El Mysuru Royale Paan Negroni lleva ginebra macerada con paan.
 
-Si viene desde zonas más al sur, el Bandra-Worli Sea Link reduce considerablemente el tiempo de trayecto fuera de las horas punta. Dado lo reciente de la apertura, es posible que la señalización exacta y la visibilidad desde la calle aún se estén asentando, así que conviene confirmar la dirección y la calle transversal directamente con el restaurante antes de salir.
+En la web de Bastian Hospitality puede consultar las tres cartas de Ammakai, una de desayunos, otra de platos disponibles todo el día y otra de cócteles.
 
-## Qué esperar antes de pedir
+## El comedor y las reservas
 
-Como se trata de cocina casera mangaloreana y no de una carta genérica de "comida costera india", espere platos construidos a partir de ingredientes como el coco, el tamarindo y el marisco local, en lugar de los clásicos del norte de la India cargados de mantequilla. Pregunte al camarero qué se acerca más a una comida típica de casa en el día en cuestión, en lugar de irse directamente al plato que suene más familiar en la carta.
+La dirección es B/1, Kamal Building, en New Link Road, Bombay. El mismo local figura tanto bajo el nombre de Khar como bajo el de Bandra West. Unos arcos dividen el comedor en espacios más pequeños. No se puede acceder en ascensor.
 
-- Pregunte por los especiales del día si la cocina rota algo según la temporada
-- Deje que el equipo de bar le sugiera un cóctel si no le resultan familiares los ingredientes regionales
-- Vívalo como una comida tranquila y sin prisas, no como un bocado rápido entre recados
-
-## Reservas y qué esperar al llegar
-
-Al tratarse de una apertura reciente de un grupo de hostelería ya consolidado, es probable que Ammakai despierte bastante interés desde el principio, sobre todo las noches de fin de semana, cuando los restaurantes de Bandra y Khar se llenan rápido. Reserve mesa con antelación si puede, especialmente para la cena.
-
-Por ser una apertura nueva, el horario, los precios exactos y los canales de reserva podrían todavía estar asentándose. Consulte la ficha oficial del restaurante o llame antes de ir, en lugar de dar por hecho que rigen los horarios habituales de cena en Bandra.
-
-## Cómo aprovechar una noche en Khar
-
-Khar y la vecina Bandra invitan a seguir la noche a pie una vez terminada la comida. Es una zona muy caminable, con muchos otros bares y cafés cerca por si quiere prolongar la velada tras la cena.
-
-Como Ammakai todavía se está asentando como apertura nueva, conviene ir con cierta flexibilidad. La carta, el horario e incluso la disponibilidad de mesas pueden cambiar en las primeras semanas o meses mientras la cocina encuentra su ritmo, así que conviene verlo como un lugar para descubrir pronto, más que como algo sobre lo que planear un itinerario rígido.
+Seleccione Bastian Ammakai en el sistema de reservas del grupo. Es posible que le pidan un depósito para confirmar la reserva, en cuyo caso le indicarán las condiciones durante el proceso. El límite de dos horas por mesa se aplica estrictamente. Si se retrasa, le guardarán la mesa durante 20 minutos a partir de la hora reservada.

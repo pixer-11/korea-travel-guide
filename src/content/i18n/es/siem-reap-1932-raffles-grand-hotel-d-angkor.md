@@ -1,39 +1,44 @@
 ---
 lang: es
 slug: siem-reap-1932-raffles-grand-hotel-d-angkor
-srcHash: 'f7bcc37226ca'
+srcHash: '836e920f804e'
 title: '1932 (Raffles Grand Hotel d''Angkor): dónde comer en Siem Reap'
-description: 1932 es el restaurante insignia del Raffles Grand Hotel d'Angkor, a poca distancia a pie del Museo Nacional de Angkor (Angkor National Museum), en pleno centro de Siem Reap, y ahora mismo es el sitio que conviene reservar por sus cuatro nuevos menús de degustación khmer.
-quickAnswer: 1932 es el restaurante insignia del Raffles Grand Hotel d'Angkor, a poca distancia a pie del Museo Nacional de Angkor (Angkor National Museum), en pleno centro de Siem Reap, y ahora mismo es el sitio que conviene reservar por sus cuatro nuevos menús de degustación khmer. Conviene ir a cenar si se busca el formato completo de menú de degustación, y reservar con antelación, ya que el hotel acaba de recibir un reconocimiento reciente y las mesas se llenan más rápido de lo habitual. Antes de ir, conviene confirmar directamente con el hotel los horarios actuales, los turnos de mesa y los precios del menú, porque estos detalles pueden variar.
-faq: []
+description: 1932, en el Raffles de Siem Reap, sirve alta cocina jemer. Cuatro menús degustación, uno vegetariano, y las normas de vestimenta para la cena.
+quickAnswer: 1932 es el restaurante de alta cocina jemer de la planta baja del Heritage Wing del Raffles Grand Hotel d'Angkor, en el 1 de Vithei Charles de Gaulle, Siem Reap. Entre los cuatro menús anunciados en julio de 2026 hay uno vegetariano y otro que combina cocina latinoamericana y jemer. Solo sirve cenas y exige vestimenta «smart elegant». No se admiten zapatos de tipo slip-on ni chanclas. Reserve en el hotel por teléfono o por correo electrónico.
+faq:
+  - q: ¿Dónde queda 1932 (Raffles Grand Hotel d'Angkor) dentro del hotel?
+    a: En la planta baja del Heritage Wing, junto al Conservatory y detrás del Elephant Bar. El hotel está en el 1 de Vithei Charles de Gaulle, en Siem Reap.
+  - q: ¿Hay un menú degustación vegetariano?
+    a: Sí. The King's Apothecary, anunciado en julio de 2026, es vegetariano. Uno de sus platos combina pepino y lima kaffir.
+  - q: ¿Se puede ir a comer al mediodía?
+    a: El servicio habitual de 1932 se limita a la cena.
+  - q: ¿Qué calzado se admite?
+    a: Se prohíben los zapatos de tipo slip-on y las chanclas. El código de vestimenta es «smart elegant». El hotel recomienda a los hombres llevar camisa con cuello y pantalón largo.
+  - q: ¿Cómo se reserva la cena?
+    a: Llame directamente al Raffles o escriba al hotel por correo electrónico.
 ---
 
-1932 debe su nombre al año en que el Grand Hotel d'Angkor abrió sus puertas por primera vez, y hoy ocupa parte de lo que es ahora el Raffles Grand Hotel d'Angkor, un edificio de la época colonial construido para alojar a las primeras oleadas de visitantes de Angkor Wat. El restaurante se encuentra en ese edificio original, en pleno centro de Siem Reap, cerca de los jardines de la Royal Residence y a un breve trayecto en tuk-tuk del Museo Nacional de Angkor (Angkor National Museum). Es el comedor principal del hotel, diferente de sus bares y de las propuestas junto a la piscina.
+Un menú vegetariano en homenaje al rey Jayavarman VII y otro que incorpora la cocina latinoamericana a la jemer figuraban entre las cuatro propuestas que 1932 presentó el 27 de julio de 2026. El restaurante del Raffles Grand Hotel d'Angkor empezó a servir menús degustación jemeres en 2023.
 
-El motivo para tener este nombre en el radar ahora mismo no es solo el edificio, sino la carta. 1932 acaba de estrenar cuatro nuevos menús de degustación khmer inspirados en el patrimonio culinario de Camboya, un proyecto que llega justo cuando el hotel ha recibido un reconocimiento reciente como uno de los establecimientos mejor valorados del país. Esa combinación —una dirección histórica junto con una propuesta de cocina renovada— es lo que está generando tanto interés entre críticos gastronómicos y viajeros que pasan por la ciudad.
+## Los cuatro menús degustación jemeres
 
-## Qué hay realmente en la mesa
+- **The King's Apothecary** se inspira en la época precolonial y rinde homenaje a Jayavarman VII. Es la opción vegetariana. Su plato Garden Bite combina pepino y lima kaffir.
+- **The Reign of King Monivong** incluye Hamok Royal, elaborado con pescado del Tonle Sap, arroz integral ecológico y loto.
+- **The Golden Age** tiene entre sus platos el Bay Damneub Muk Bangkang, que combina langosta, cúrcuma y arroz glutinoso.
+- **New Khmer Expressions** reúne las cocinas latinoamericana y jemer. El menú del chef ejecutivo Memo Hernandez incluye Humidity, un plato de barramundi con agua de coco.
 
-La gran novedad son los cuatro menús de degustación, cada uno construido, al parecer, en torno a un enfoque distinto de la cocina khmer, en lugar de ofrecer una única degustación fija. Conviene consultar la carta vigente en el propio restaurante para conocer los platos, el número de tiempos y los precios.
+## Los cocineros y el nombre del restaurante
 
-- Preguntar al reservar si los menús de degustación están disponibles tanto al mediodía como por la noche, o solo en la cena
-- Preguntar si se ofrecen maridajes con vino o con bebidas sin alcohol para cada menú
-- Confirmar si el menú es fijo para toda la mesa o si admite adaptaciones por restricciones alimentarias
+Dorn Doeurt, natural de Siem Reap, es el segundo jefe ejecutivo de cocina de 1932. Memo Hernandez es el chef ejecutivo.
 
-Al tratarse de un relanzamiento reciente, es más probable que el contenido de la carta cambie de temporada en temporada, algo distinto de lo que ocurriría en un restaurante consolidado y de larga trayectoria.
+El Raffles Grand Hotel d'Angkor abrió en 1932. Su restaurante insignia de alta cocina jemer lleva el nombre de ese año. Abrió el 22 de noviembre de 2019 y sucedió al Restaurant Le Grand.
 
-## Cómo reservar mesa
+## Reservar la cena y elegir el calzado
 
-Conviene reservar con antelación. Un restaurante que acaba de generar tanto interés, dentro de un hotel tan bien valorado, se llena con rapidez, sobre todo en el servicio de cena y especialmente durante los meses frescos de temporada alta, de noviembre a febrero, cuando Siem Reap recibe su mayor número de visitantes.
+1932 abre todos los días y su servicio habitual se limita a la cena. Puede reservar directamente con Raffles por teléfono o por correo electrónico.
 
-- Reservar directamente a través del Raffles Grand Hotel d'Angkor, en lugar de una plataforma externa, para obtener horarios de mesa correctos
-- Reconfirmar la reserva el mismo día, ya que los horarios del restaurante del hotel pueden cambiar por eventos o funciones privadas
-- Preguntar por el código de vestimenta esperado: los comedores de los hoteles de época colonial en el Sudeste Asiático suelen preferir un estilo "smart casual" antes que pantalón corto y chanclas
+El código de vestimenta es «smart elegant». Raffles recomienda a los hombres llevar camisa con cuello, pantalón largo y calzado adecuado. Ningún comensal puede entrar con zapatos de tipo slip-on ni con chanclas.
 
-Conviene consultar la propia web del hotel o llamar con antelación, en lugar de dar por hecho un horario estándar de comidas y cenas.
+## Detrás del Elephant Bar
 
-## Cómo aprovechar al máximo la visita
-
-Conviene vivir 1932 como una velada centrada tanto en el propio espacio como en la comida. El hotel es anterior a la infraestructura turística moderna de Siem Reap, así que vale la pena dedicar diez minutos a pasear con calma por el comedor, los jardines y las columnatas antes o después de la comida.
-
-Por lo general, quienes no se alojan en el hotel también pueden cenar aquí, aunque llegar con un aspecto acorde al vestíbulo de un hotel histórico facilita las cosas. El personal está acostumbrado a explicar el concepto de menú de degustación a quienes lo prueban por primera vez, así que lo mejor es preguntar en lugar de adivinar. Si la visita se combina con un día en Angkor Wat, conviene reservar la cena en lugar de la comida: da tiempo a quitarse el polvo de los templos con una ducha y llegar sin prisas tras una jornada que suele empezar antes del amanecer.
+El hotel está en el 1 de Vithei Charles de Gaulle, en Khum Svay Dangkum, Siem Reap. Una vez dentro, busque el Heritage Wing en la planta baja. El comedor queda junto al Conservatory y detrás del Elephant Bar.

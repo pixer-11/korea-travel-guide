@@ -1,6 +1,6 @@
 ---
 title: Goodbai Cafe in Shanghai
-description: Goodbai Cafe is a design-forward cafe-concept-store in Jing'an District, Shanghai, opened by actor Bai Jing Ting, and it has become a Xiaohongshu (Little Red Book) viral hit for its striking interior and the signature Goodbai Latte.
+description: Goodbai Cafe in Shanghai has a Moroccan-inspired courtyard and a drink named after its address. The clothing and merchandise shops are a short walk away.
 country: China
 region: Shanghai
 category: trendy
@@ -16,47 +16,42 @@ heroImage:
 gallery: []
 tags:
   - shanghai
-  - new & trending
-quickAnswer: Goodbai Cafe is a design-forward cafe-concept-store in Jing'an District, Shanghai, opened by actor Bai Jing Ting, and it has become a Xiaohongshu (Little Red Book) viral hit for its striking interior and the signature Goodbai Latte. Expect queues, a photogenic minimalist space, and a merch/concept-store angle rather than just coffee. Go on a weekday morning if you want a shorter wait, and confirm current hours and whether reservations are needed before heading over.
+  - trendy cafe
+quickAnswer: Goodbai Cafe is a garden courtyard café at 104 Yanqing Road in Shanghai, part of actor Bai Jingting's GOODBAI brand. A fountain inspired by the outline of a dove's wings stands in the courtyard. In January 2026, the district described a drink named after the café's address that combined fruit and vegetable flavours, and another scented with white magnolia. The clothing and merchandise shops are separate premises within walking distance.
 faq:
-  - q: Where exactly is Goodbai Cafe located?
-    a: It's in Jing'an District, Shanghai. Because it's a newly viral spot, confirm the current pinned location on Xiaohongshu, Dianping, or Amap (Gaode Maps) before heading out, as details can shift.
-  - q: Do I need a reservation?
-    a: Given the cafe's popularity on social media, check its official Xiaohongshu or WeChat account for booking and entry requirements shortly before visiting.
-  - q: What's the signature drink?
-    a: The Goodbai Latte is the standout item that's driven much of the cafe's social media buzz. Check the rest of the menu in person or on the cafe's official accounts.
-  - q: What's the best time to avoid crowds?
-    a: Weekday mornings are typically the quietest time at viral Shanghai cafes; weekends and afternoons tend to draw the heaviest Xiaohongshu-driven foot traffic.
-  - q: What else can I do nearby?
-    a: Jing'an Temple, Jing'an Sculpture Park, and the Nanjing Road West shopping strip are all within easy walking distance, making it simple to pair a visit with broader sightseeing in the district.
+  - q: Where exactly is Goodbai Cafe?
+    a: The café is at 104 Yanqing Road in Shanghai. It opened there on 6 June 2024.
+  - q: Is this Bai Jingting's café?
+    a: Yes. It belongs to GOODBAI, the clothing and lifestyle brand the actor founded in 2021.
+  - q: Can I buy clothes in the café?
+    a: The clothing shop has its own premises nearby. GOODEES WORLD, the merchandise shop, is a third stop, and you can walk between all three.
+  - q: What drinks are associated with the café?
+    a: In January 2026, the specialities included Yanqing Road 104, with fruit and vegetable flavours, and 白白玉兰, scented with white magnolia. A third drink, 毛球历险记, featured the brand's Goodees character.
+  - q: What does the courtyard look like?
+    a: The design takes cues from Moroccan gardens and neoclassical architecture. The outline of a dove's wings inspired the shape of the fountain.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
-## Why Goodbai Cafe Stands Out
+Goodbai Cafe takes the name of one of its speciality drinks from its Shanghai address, 104 Yanqing Road (延庆路104号). The drink is called Yanqing Road 104 (延庆路104), and its inspiration comes from everyday life in the surrounding neighbourhood. The café occupies a former home with a garden courtyard.
 
-Celebrity-backed cafes open constantly in Shanghai, but few cross over into genuine viral territory the way Goodbai Cafe has. Opened by Chinese actor Bai Jing Ting, the space functions less like a conventional coffee shop and more like a cafe-concept-store hybrid, part place to drink coffee, part branded retail experience, part backdrop for the kind of styled photography that dominates Xiaohongshu (China's Instagram-meets-Pinterest platform).
+## A garden in an old house
 
-Its rise has been driven almost entirely by social media: a wave of posts showcasing the interior design and the signature Goodbai Latte turned it from a niche fan destination into a must-see stop for style-conscious visitors and domestic tourists alike. For anyone tracking Shanghai's trendy, design-led cafe scene, it's currently one of the names circulating most.
+Goodbai Cafe formally opened on 6 June 2024. From the outset, the idea was to serve coffee and food in a garden courtyard. The design draws on both Moroccan gardens and neoclassical architecture.
 
-## Where to Find It
+The café retains the timber beams of the original residential building. The designers paired the wood with stone that shows its natural grain. In the courtyard, the curves of the fountain follow the outline of a dove's wings.
 
-The cafe sits in Jing'an District, one of Shanghai's most fashion-forward and design-conscious neighborhoods, known for its mix of colonial-era architecture, boutique retail, and a dense concentration of independent cafes. Jing'an has long attracted brands wanting a stylish, walkable setting with strong foot traffic from both locals and visitors, and it's the natural home for a concept like Goodbai. The district is already a magnet for the aesthetic-driven crowd that fuels this kind of social-media-first venue.
+## Three speciality drinks
 
-Because exact street addresses for newly viral spots can shift as pop-ups mature into permanent locations (or vice versa), search the cafe's name directly on Xiaohongshu, Dianping (Chinese Yelp-equivalent), or Amap (Gaode Maps) before setting out, these platforms tend to have the most current pinned location and any temporary closures.
+In January 2026, the district described three of the café's speciality drinks. The Chinese names below are the ones used in that account.
 
-## What to Expect Inside
+- **Yanqing Road 104 (延庆路104)** combines fruit and vegetable flavours. Its name follows the Chinese address order, with the street before the number.
+- **白白玉兰** has the fragrance of white magnolia, a flower closely associated with Shanghai. The Chinese word for white magnolia is 白玉兰.
+- **毛球历险记** features Goodees, a character from the GOODBAI brand. The drink's Chinese name translates as ‘The Adventures of a Furball’.
 
-Reports and social posts consistently point to two draws: the design of the space itself and the signature drink, the Goodbai Latte. The interior has been designed with the kind of restrained, editorial aesthetic that photographs well, the sort of look that spreads fast on visual platforms because every corner is arranged as a potential shot. As a "concept store," expect the retail element to matter as much as the beverage program: branded merchandise, limited-edition items, or design objects tied to Bai Jing Ting's persona are likely part of the draw, extending the visit beyond a quick coffee stop.
+## Three GOODBAI stops on foot
 
-Because this is a celebrity-fronted project, expect a fan-driven crowd alongside the general trendy-cafe audience, and possibly rotating displays or seasonal drink specials tied to promotional moments.
+Actor Bai Jingting founded GOODBAI as a clothing and lifestyle brand in 2021. The café belongs to the brand, but the clothing and merchandise shops occupy separate premises.
 
-## Practical Tips for Visiting
-
-Given its viral status, arrive prepared for a wait, especially on weekends and afternoons when Xiaohongshu-driven foot traffic peaks. A weekday morning visit is generally the safer bet at any Shanghai cafe experiencing this kind of social media moment. Do not assume walk-in service is guaranteed. Some viral Shanghai cafes have introduced timed-entry systems, reservation requirements, or one-drink minimums during peak popularity, so check the cafe's official Xiaohongshu or WeChat account shortly before your visit for current hours, any booking system, and crowd-control policies.
-
-Menu items and prices for a spot this new and fast-evolving should also be confirmed on-site or via its official social account rather than assumed in advance.
-
-## Nearby & Tips
-
-Jing'an rewards lingering: the district holds Jing'an Temple, Jing'an Sculpture Park, and the shopping stretch along Nanjing Road West, all reasonably walkable from most points in the neighborhood, making it easy to combine a Goodbai Cafe stop with a half-day of sightseeing. If photography is your main goal, consider visiting slightly before or after the busiest social-media "golden hours" (typically midday and early evening) to get cleaner shots of the interior. Bring a charged phone. This is a stop built for documenting, and you'll want the battery for it.
+Shanghai's tourism authority lists the three shops together on a walking route. GOODBAI sells clothing, GOODEES WORLD sells the brand's merchandise, and Goodbai Cafe serves coffee and food. All three are within walking distance of one another.

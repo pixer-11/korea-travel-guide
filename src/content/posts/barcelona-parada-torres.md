@@ -1,6 +1,6 @@
 ---
 title: 'Parada Torres, Mercat de Santa Caterina (Barcelona): What to Order & When to Go'
-description: 'Parada Torres inside Barcelona''s Mercat de Santa Caterina: what to order at this market stall, the quietest hours, how to find it, and what else to eat nearby.'
+description: Parada Torres in Barcelona's Mercat de Santa Caterina serves Catalina's cannelloni and market prawns. Many tables go to diners in order of arrival.
 country: Spain
 region: Barcelona
 category: restaurant
@@ -15,55 +15,63 @@ heroImage:
     y: 45
 tags:
   - barcelona
-  - new & trending
-quickAnswer: Parada Torres is the new market-bar from Michelin-starred brothers Sergio and Javier Torres (of Cocina Hermanos Torres), tucked inside Mercat de Santa Caterina in Barcelona's Ciutat Vella. Go for a loose, counter-driven take on Catalan comfort food rather than a tasting-menu experience. Expect a long bar, a small terrace, and views straight onto the market stalls. Confirm current hours and whether they're taking reservations before you go, since a spot this newly opened and this talked-about can change its rhythm fast.
+  - local restaurant
+quickAnswer: Parada Torres is a market bar and restaurant at Mercat de Santa Caterina, Avinguda de Francesc Cambó 16, in Barcelona's Ciutat Vella. You can enter from the street or through the market, about five minutes' walk from Jaume I station. Try Grandmother Catalina's cannelloni or the small market prawns. The restaurant also serves dinner. Some tables can be reserved online, while much of the restaurant seats people in order of arrival.
 faq:
-  - q: How do I get to Parada Torres?
-    a: It's inside Mercat de Santa Caterina in Ciutat Vella. The nearest metro is Jaume I on Line 4, roughly a 5-7 minute walk; it's also an easy stroll from Plaça Catalunya or El Born.
-  - q: Do I need a reservation?
-    a: As a market-bar counter concept, it likely leans toward walk-in and stool seating rather than formal bookings, but since it's newly opened confirm directly whether reservations are accepted before you go.
-  - q: Is this the same as the Michelin-starred Torres restaurant?
-    a: No. Parada Torres is a separate, casual market-bar project by chefs Sergio and Javier Torres, distinct from their three-Michelin-starred Cocina Hermanos Torres — same chefs, much more relaxed format.
-  - q: What's the best time to visit?
-    a: Late morning through lunch, when Mercat de Santa Caterina itself is busiest and liveliest, is the natural window for a market-bar like this.
-  - q: What else can I combine with a visit?
-    a: Santa Maria del Mar, the Picasso Museum, and the streets of El Born and the Gothic Quarter are all within easy walking distance.
+  - q: Where do I enter Parada Torres?
+    a: There's a direct entrance from the street at Mercat de Santa Caterina, Avinguda de Francesc Cambó 16. You can also come in from inside the market.
+  - q: Can I book a table?
+    a: Some tables are available to reserve online. Much of the restaurant takes diners in order of arrival, so a full booking calendar needn't rule out a visit.
+  - q: Is it a place for dinner?
+    a: Yes. The kitchen has a separate evening service. A morning visit would be too early.
+  - q: Is there somewhere to sit for a leisurely meal?
+    a: There are high and low tables as well as a counter. The restaurant also has a terrace.
+  - q: What should I order?
+    a: Look for Grandmother Catalina's cannelloni, lightly vinegared anchovies and the small prawns called gambitas de cristal. Guía Repsol also picked out the macaroni with assorted cured-meat trimmings in April 2026.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
+place:
+  id: ChIJNxb70xqjpBIRROR-36JmJSs
+  name: Parada Torres
+  address: Mercat de Santa Caterina – Parada Torres, Av. de Francesc Cambó, 16, Ciutat Vella, 08003 Barcelona, Spain
+  rating: 4.6
+  userRatingsTotal: 1884
+  googleMapsUrl: https://maps.google.com/?cid=3109003967489565764&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.3865956
+  lng: 2.1783382
+  priceLevel: 2
+  openingHours:
+    - 'Monday: 12:00 PM – 12:00 AM'
+    - 'Tuesday: 12:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 PM – 12:00 AM'
+    - 'Friday: 12:00 PM – 1:00 AM'
+    - 'Saturday: 12:00 PM – 1:00 AM'
+    - 'Sunday: 12:00 PM – 12:00 AM'
 ---
 
-## Why Parada Torres is worth the detour
+You can see the flames of the grill from inside Parada Torres. The open kitchen faces the dining area at this bar and restaurant in Barcelona's Mercat de Santa Caterina. In May 2026, El País put it at 440 square metres, with a terrace and room for 160 diners.
 
-Sergio and Javier Torres built their reputation at Cocina Hermanos Torres, the three-Michelin-starred flagship where the cooking is precise, restrained, and expensive enough to require planning months ahead. Parada Torres is the opposite gesture: the same culinary brains, aimed at a market counter instead of a dining room with white tablecloths. You order standing up or perched on a stool, the kitchen is visible, and the food is built around Catalan comfort rather than tweezer-plated composition.
+## Grandmother Catalina's cannelloni
 
-That contrast, Michelin technique filtered through a market-bar format, is the whole reason this place has people talking.
+Javier and Sergio Torres opened Parada Torres to serve neighbourhood cooking and traditional stews. On the menu the house cannelloni appears as *Canelón de la abuela Catalina*. Two seafood dishes to look for:
+- **Boquerones en vinagre suave:** anchovies with a light touch of vinegar.
+- **Gambitas de cristal de lonja:** small prawns from the fish market.
 
-## Getting there
+In its April 2026 feature, Guía Repsol recommended the macaroni made with trimmings from several kinds of cured meat. The guide also included Parada Torres in its Christmas 2026 Soletes selection.
 
-Parada Torres sits inside Mercat de Santa Caterina, the wavy, rainbow-tiled roofed market in the Ciutat Vella district, just a few minutes' walk from the Gothic Quarter and Via Laietana. The closest metro stop is Jaume I on Line 4, about a five-to-seven-minute walk. If you're coming from Plaça Catalunya or the Barri Gòtic, it's an easy stroll past Santa Maria del Mar and the narrow streets of El Born.
+## A market bar that serves dinner
 
-Because it's inside a working market building, the entrance can be easy to miss if you're expecting a standalone restaurant front. Look for the market's distinctive undulating roof and head in past the produce stalls toward the counter and dining space.
+The opening was announced for 20 May 2026, and El País reported that the restaurant had opened that week. The Torres brothers share ownership with Pantea Group. Alongside the counter, there are both high and low tables for a leisurely meal.
 
-## What to expect once you're inside
+Parada Torres opens for lunch, so a morning trip to the market would be too early for a meal here. The kitchen has a separate dinner service. On Fridays and Saturdays, the restaurant stays open later than it does from Sunday to Thursday.
 
-The setup is built around a broad service counter, a terrace, and a dining area that faces directly onto the market itself, so you're eating with fishmongers, cheese stalls and produce vendors as your backdrop rather than a curated dining room. That market-facing layout is deliberate: it's meant to feel like an extension of Santa Caterina's own daily rhythm, not a restaurant that happens to have a market address.
+## How the tables are allocated
 
-Expect Catalan comfort food rendered with the discipline the Torres brothers are known for. The kind of place where a simple dish gets the same attention to sourcing and technique as something on their tasting menu, just served faster and without the ceremony.
+You can reserve some tables on the restaurant's website. Much of the restaurant seats diners in order of arrival, so you can still try walking in if there are no online bookings available for your party.
 
-Because this is a newly opened concept, treat any specific dish names or prices you hear secondhand as provisional. The menu is still finding its shape, and the smartest move is to ask the counter staff what's good that day rather than walk in with fixed expectations.
+## Two ways into Parada Torres
 
-## When to go
-
-Market hours govern this place more than restaurant hours do, so your visit will naturally cluster around when Mercat de Santa Caterina itself is buzzing. Late morning through lunch is when a market-bar like this tends to come alive, with stallholders and shoppers mixing with the lunch crowd. Given the buzz around a Torres-brothers opening, expect early enthusiasm from both locals curious about the concept and visitors who've read about it, and build in some flexibility on timing rather than assuming you can walk straight to a seat.
-
-## How to visit like a local
-
-Treat it the way regulars treat any good market counter: don't overplan. Locals eating at market bars tend to graze, order a couple of smaller plates, see how the counter is running that day, and add more rather than committing to a full sit-down meal upfront. Payment at Spanish market bars is almost always fine by card now, though it doesn't hurt to have some cash as backup, since individual stalls inside a market can be less consistent about card minimums than a standalone restaurant.
-
-Don't expect table service the way you'd get at the brothers' flagship. This is a counter-and-stool culture, so be ready to order directly and keep your visit relatively brief if it's busy, freeing up space for the next person, which is simply market etiquette in Barcelona. The single biggest mistake to avoid: assuming this operates like a conventional restaurant with fixed table reservations and a printed menu you can plan against in advance.
-
-Because it's newly opened, call or check official channels the same day for hours, whether they're taking bookings, and what's actually being served, details here are still settling and worth confirming rather than assuming.
-
-## Nearby, while you're in the area
-
-Once you've eaten, Santa Caterina puts you within easy walking distance of Santa Maria del Mar, the Picasso Museum, and the tangled streets of El Born and the Gothic Quarter, enough to turn a meal here into a half-day loop through some of Barcelona's oldest neighborhoods.
+The address is Avinguda de Francesc Cambó 16 in Ciutat Vella, about five minutes on foot from Jaume I station. If you're already browsing the market, you can enter the restaurant from inside. For a trip straight to the table, there's also a door directly off the street.

@@ -1,51 +1,43 @@
 ---
 lang: es
 slug: bali-sana-uluwatu
-srcHash: '2ebca606b4c6'
+srcHash: '8377e953a72a'
 title: 'SANA Uluwatu: dónde comer en Bali'
-description: SANA Uluwatu es el restaurante australiano-asiático de servicio todo el día que funciona dentro del nuevo hotel NUJU, en Bingin, Uluwatu, y es una de las aperturas más comentadas de Bali en 2026.
-quickAnswer: SANA Uluwatu es el restaurante australiano-asiático de servicio todo el día que funciona dentro del nuevo hotel NUJU, en Bingin, Uluwatu, y es una de las aperturas más comentadas de Bali en 2026. Vale la pena ir por la teatral entrada junto a la carretera, por su carta que mezcla culturas y por la propuesta de postres; conviene reservar con antelación, ya que las mesas son muy solicitadas. Antes de ir, confirma directamente con NUJU los horarios vigentes y la política de reservas.
+description: SANA Uluwatu sirve cocina australiana contemporánea con toques asiáticos junto a la piscina de Nuju, en Pecatu. Puede reservar sin alojarse allí.
+quickAnswer: SANA Uluwatu es un restaurante de cocina australiana contemporánea con influencias asiáticas que sirve comidas durante todo el día en Nuju Uluwatu, en Jl. Buana Sari, Pecatu, Bali. En el desayuno hay huevos sobre paratha crujiente y al atardecer pinchan los DJ en el bar. Puede reservar en la web del restaurante aunque no se aloje en el complejo.
 faq:
-  - q: ¿Dónde está exactamente SANA Uluwatu?
-    a: Se encuentra dentro del hotel NUJU, en la carretera principal que atraviesa Bingin, Uluwatu, y no directamente sobre el acantilado ni frente a la playa.
-  - q: ¿Necesito reservar?
-    a: Dado su gran éxito como mesa de moda en 2026, se recomienda encarecidamente reservar con antelación a través de NUJU, especialmente en las horas punta de brunch y cena.
-  - q: ¿Qué tipo de comida sirve SANA?
-    a: Una carta australiana-asiática de servicio todo el día, desde el desayuno hasta la cena, en la que los postres destacan de manera especial.
-  - q: ¿Cómo llego desde Canggu o Seminyak?
-    a: Cuenta con más de una hora de trayecto debido al tráfico de Uluwatu; contrata un conductor o usa una app de transporte y reserva tiempo de más.
-  - q: ¿Qué más puedo hacer cerca?
-    a: La playa de Bingin y sus warungs sobre el acantilado están a poca distancia a pie, lo que facilita combinar SANA con una visita a la playa.
+  - q: ¿Puedo comer en SANA Uluwatu sin alojarme en Nuju?
+    a: Sí. El restaurante admite tanto a huéspedes del complejo como a visitantes.
+  - q: ¿Dónde está y cómo se reserva?
+    a: Está en Nuju Uluwatu, en Jl. Buana Sari, Pecatu, en el distrito de Kuta Selatan, en Badung. Puede reservar directamente en la web del restaurante.
+  - q: ¿En qué se diferencian los dos platos de huevos con paratha?
+    a: El Sana Benny lleva huevos rebozados en panko y salsa holandesa con sriracha. Los revueltos llevan miso blanco, un condimento de cebolleta y chalotas crujientes.
+  - q: ¿Hay mesas al aire libre?
+    a: Sí. Además del comedor interior, hay mesas al aire libre y una zona junto a la piscina. Al atardecer pinchan los DJ en el bar.
+  - q: ¿Qué hay de postre?
+    a: La tarta de piña se sirve caliente con helado de vainilla y salsa de caramelo y mantequilla. La panna cotta de coco viene con granizado de sandía y menta, sorbete de frutos rojos y almíbar de hierba limón.
 ---
 
-## Qué es SANA y por qué de repente se habla tanto de él
+En SANA Uluwatu puede empezar el día junto a la piscina con unos huevos sobre paratha crujiente y volver para tomar una copa al atardecer mientras pincha un DJ. El restaurante de Nuju Uluwatu sirve comida durante todo el día y da un toque asiático a la cocina australiana contemporánea, por ejemplo, con el miso que incorpora a los huevos revueltos.
 
-SANA abrió en 2026 como el restaurante insignia de NUJU, un hotel recién inaugurado en Bingin, Uluwatu. Sirve cocina australiana-asiática durante todo el día, desde el desayuno hasta la cena tardía. En pocos meses se convirtió en una de las mesas más comentadas de Bali, sobre todo gracias a su ambientación y a sus postres.
+## Una mesa en Nuju sin alojarse en el complejo
 
-Desde hace años, la escena gastronómica de Uluwatu se concentra en bares y beach clubs situados sobre los acantilados. SANA rompe con esa tendencia al ubicarse junto a la carretera y no frente al mar, con una entrada monumental pensada para ser un destino en sí misma. Esa entrada, sumada al prestigio del hotel que hay detrás, explica buena parte de su atractivo.
+El restaurante admite a visitantes y acepta reservas directamente en su web. Está en Jl. Buana Sari, en Pecatu, distrito de Kuta Selatan, en la regencia de Badung, Bali.
 
-## El entorno: junto a la carretera, no sobre el acantilado
+El estudio inDesign se ocupó tanto del comedor interior como de los espacios al aire libre. Además del bar y las mesas junto a la piscina, hay una pequeña sala independiente dedicada al vino.
 
-No esperes aquí una puesta de sol sobre el océano: SANA se encuentra en la carretera principal de Bingin, no al borde del acantilado. La recompensa está en la llegada: una entrada cuidadosamente diseñada que deja claro, desde el primer momento, que se está entrando a un restaurante de hotel con un respaldo serio, no a un warung informal.
+## Dos desayunos con huevos sobre paratha
 
-- Ubicación: dentro del hotel NUJU, en Bingin, Uluwatu
-- Estilo de servicio: comida todo el día, desde el desayuno hasta la cena
-- Cocina: fusión australiana-asiática
-- Elemento distintivo: la secuencia de entrada y la carta de postres
+El Sana Benny combina huevos rebozados en panko con paratha, un pan plano crujiente. Se sirve con salsa holandesa con sriracha, sésamo, cebolleta y cilantro. Los huevos revueltos llevan miso blanco y se acompañan de paratha, una salsa de cebolleta, cilantro y chalotas crujientes.
 
-## La comida: fusión australiana-asiática, con los postres como protagonistas
+El Sana Mc’Muffin incluye una tortita de patata rallada dentro del bocadillo de beicon, huevo frito, salsa barbacoa y queso americano. El gravlax de salmón se cura con remolacha y se sirve con ricota a las hierbas, chalotas encurtidas, alcaparras crujientes, eneldo y focaccia dorada en la sartén.
 
-La cocina de SANA se apoya en una carta australiana-asiática que combina platos occidentales típicos de brunch con sabores y técnicas asiáticas a lo largo de todo el servicio. Antes de ir, conviene consultar los platos y los precios en las publicaciones de SANA o en la web del hotel NUJU.
+## Caldo dashi en los udon y en la ginebra
 
-Lo que aparece de forma constante en los primeros comentarios son los postres. Si solo vas a hacer una comida aquí, que sea una que termine con un dulce y no con un café rápido: son los postres los que están impulsando las visitas repetidas y las fotos.
+En diciembre de 2026, NOW! Bali señalaba que los platos para compartir cobraban protagonismo a medida que avanzaba el día. También destacaba la panceta de doble cocción con caramelo de tamarindo y cúrcuma y el cóctel Dirty Tora, preparado con ginebra infusionada con dashi y salmuera de dabu-dabu.
 
-## Cómo reservar mesa sin hacer cola
+El dashi también da sabor a la crema que acompaña a la trucha de coral a la plancha, con huevas, puerro tostado y cebollino. En los udon a la carbonara, la crema se combina con beicon ahumado, parmesano, yema de huevo y alga nori.
 
-Por ser un local nuevo y muy comentado, presentarse sin reserva puede implicar esperas, sobre todo en las horas punta de brunch y cena. Conviene tratarlo como cualquier restaurante de hotel de moda en Bali: reservar con antelación a través de NUJU en lugar de aparecer sin avisar.
+## Tarta de piña caliente o panna cotta de coco
 
-- Para conocer la disponibilidad real, reserva a través de la web del hotel NUJU o por contacto directo, no mediante aplicaciones de terceros
-- Confirma los horarios de apertura vigentes antes de salir, ya que el horario de un local nuevo puede cambiar durante su primer año
-- Pregunta por el código de vestimenta y por si los huéspedes del hotel tienen prioridad de asiento frente a quienes llegan sin reserva
-- Al estar en la carretera principal de Bingin, ten en cuenta el tráfico de Uluwatu si vienes desde Seminyak o Canggu, trayectos que pueden superar con facilidad la hora de viaje
-
-El propio Bingin permite llegar caminando a las rompientes de surf y a los warungs sobre el acantilado de la zona, así que se puede combinar una comida en SANA con un paseo hasta la playa de Bingin, antes o después. Como ocurre con cualquier restaurante recién inaugurado, conviene considerar que los horarios exactos, las normas de reserva y los detalles de la carta pueden cambiar, y conviene verificarlos directamente con NUJU el mismo día en que se planee la visita.
+La tarta de piña al estilo americano llega caliente, con helado elaborado con vainilla en vaina, salsa de caramelo y mantequilla y praliné. La panna cotta de coco lleva granizado de sandía y menta, sorbete de frutos rojos y almíbar de hierba limón.

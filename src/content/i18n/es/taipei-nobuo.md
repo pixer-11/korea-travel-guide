@@ -1,54 +1,47 @@
 ---
 lang: es
 slug: taipei-nobuo
-srcHash: '9d2fe0f61fbe'
+srcHash: '46843ef71f80'
 title: 'NOBUO: dónde comer en Taipéi'
-description: NOBUO es un restaurante de alta cocina situado cerca de la calle Qidong (Qidong Street) y de la Base de Literatura de Taiwán (Taiwan Literature Base), en Taipéi.
-quickAnswer: NOBUO es un restaurante de alta cocina situado cerca de la calle Qidong (Qidong Street) y de la Base de Literatura de Taiwán (Taiwan Literature Base), en Taipéi. Recientemente pasó de una a dos estrellas Michelin en la Guía Michelin Taiwán 2026, lo que lo ha convertido en una de las mesas más difíciles de conseguir en el distrito cultural de la ciudad. Conviene organizar la reserva con bastante antelación, y es recomendable confirmar directamente los horarios y los canales de reserva vigentes antes de planear la visita.
+description: NOBUO es el restaurante francés de Nobu Lee en Taipéi. Elija siete pases al mediodía o el menú de diez y vea a Lee cocinar en la cocina abierta.
+quickAnswer: NOBUO es el restaurante francés del chef Nobu Lee, en la planta baja del número 8 de Tai’an Street, en el distrito de Zhongzheng de Taipéi. Ofrece un menú de siete pases al mediodía y otro de diez a elección del chef. Reserve a través de la web del restaurante e indique cualquier restricción alimentaria al hacerlo. Lee pide que se acuda sin perfume para apreciar mejor la comida.
 faq:
-  - q: ¿Dónde está exactamente NOBUO?
-    a: Se encuentra cerca de la calle Qidong (Qidong Street) en Taipéi, muy próximo a la Base de Literatura de Taiwán (Taiwan Literature Base), en un distrito cultural más tranquilo que el núcleo céntrico de la ciudad.
-  - q: ¿Por qué está recibiendo NOBUO tanta atención ahora mismo?
-    a: Porque pasó de una a dos estrellas Michelin en la Guía Michelin Taiwán 2026, uno de los mayores ascensos de esa edición de la guía, lo que lo ha convertido en una reserva muy solicitada.
-  - q: ¿Hace falta reserva?
-    a: Sí. Dado el reciente ascenso a dos estrellas, se espera una demanda alta, así que conviene reservar con la mayor antelación posible en lugar de presentarse sin reserva.
-  - q: ¿Cuál es el horario de NOBUO?
-    a: Antes de ir, conviene confirmar los horarios actuales y las franjas de reserva en la ficha propia de NOBUO o en la página de la Guía Michelin Taiwán.
-  - q: ¿Qué más puedo hacer cerca si no consigo mesa?
-    a: La Base de Literatura de Taiwán está a poca distancia a pie y merece una visita por sí sola, junto con las callejuelas de edificios bajos que rodean la calle Qidong.
+  - q: ¿Dónde está NOBUO en Taipéi?
+    a: En la planta baja del número 8 de Tai’an Street, en Zhongzheng. Tome la salida 2 de la estación de metro Zhongxiao Xinsheng y siga hacia el sur por Jinshan South Road en dirección a Tai’an Street.
+  - q: ¿Hay un menú degustación más corto?
+    a: Sí. El de siete pases se sirve al mediodía. La opción larga es un omakase de diez pases en el que el chef elige los platos.
+  - q: ¿Cómo reservo y comunico una restricción alimentaria?
+    a: Utilice el enlace de reservas de la web del restaurante. NOBUO pide que se indiquen las restricciones alimentarias al reservar.
+  - q: ¿Cuál es el plato más característico de Nobu Lee?
+    a: En noviembre de 2026, la revista taiwanesa Ryori Taiwan destacó la mousse de vieiras como una de las especialidades que Lee llevaba años preparando.
+  - q: ¿Puedo ir a cenar con perfume?
+    a: Lee pide que se evite el perfume antes de la comida porque el aroma puede alterar la percepción de los sabores.
 ---
 
-## Por qué todo el mundo habla de NOBUO
+Nobu Lee creó su restaurante francés en Taipéi a partir de su idea del hogar. En diciembre de 2023, al cubrir la apertura de NOBUO, Vogue Taiwan describió un comedor de apenas 16 plazas desde el que se podía ver a Lee cocinar en la cocina abierta.
 
-De una a dos estrellas en la Guía Michelin Taiwán 2026: un salto muy poco frecuente. Ese ascenso ha convertido a NOBUO en una de las grandes noticias gastronómicas del año en Taipéi, lejos de pasar como una mejora discreta que nadie nota.
+## Siete pases o diez
 
-El resultado es que un restaurante que ya era difícil de reservar se ha transformado ahora en una mesa verdaderamente codiciada. Cabe esperar que la ventana de reserva sea aún más estrecha que hace apenas un año.
+La carta oficial de NOBUO ofrece dos menús al mediodía. El de siete pases es exclusivo del almuerzo. El omakase de diez pases, en el que el chef elige los platos, se sirve tanto al mediodía como por la noche.
 
-## Cómo llegar, cerca de la Base de Literatura de Taiwán
+NOBUO cierra los lunes y martes, y los miércoles solo sirve cenas. El menú de siete pases se puede tomar de jueves a domingo al mediodía.
 
-NOBUO se encuentra cerca de la calle Qidong (Qidong Street), en el mismo rincón de Taipéi donde está la Base de Literatura de Taiwán (Taiwan Literature Base). Se trata de una zona de edificios bajos y calles arboladas, más cercana al ambiente de archivos y antiguas casas de callejón que a las torres de cristal de Xinyi.
+## Dos estrellas Michelin
 
-Vale la pena integrar la visita en una tarde tranquila, en lugar de tratarla como una parada rápida.
+NOBUO pasó de una a dos estrellas Michelin en 2026.
 
-- Combine la visita con un paseo por la propia Base de Literatura de Taiwán, a poca distancia a pie
-- Use la calle Qidong como punto de referencia al trazar la ruta desde la estación de metro (MRT) más cercana
-- Reserve tiempo extra para orientarse si no conoce bien este barrio, ya que es más tranquilo y tiene menos señalización que el centro de Taipéi
+## La mousse de vieiras y un blanco taiwanés
 
-## Reservar antes de planear cualquier otra cosa
+En noviembre de 2026, la revista gastronómica taiwanesa Ryori Taiwan presentó la mousse caliente de vieiras como una de las especialidades que Nobu Lee llevaba años preparando.
 
-Al tratarse de un ascenso a dos estrellas tan reciente, las mesas se agotan rápido. No conviene armar un itinerario alrededor de NOBUO hasta tener la reserva confirmada.
+Según el mismo artículo, Lee colaboró con la bodega taiwanesa Weightstone para elaborar La Perle Shiro, un vino blanco pensado para acompañar la mousse de vieiras.
 
-Los horarios, los turnos de mesa y los canales de reserva de un restaurante de este nivel cambian según la demanda y la temporada. Antes de ir, consulte directamente la ficha actual de NOBUO o la entrada correspondiente en la Guía Michelin Taiwán, en lugar de fiarse de horarios de segunda mano.
+## La reserva y la petición sobre el perfume
 
-Si su agenda es flexible, pregunte por listas de cancelación o por mesas de última hora: las cocinas que suben a dos estrellas suelen abrir, mientras se ajustan a la nueva demanda, una pequeña ventana de plazas adicionales.
+Utilice el enlace de la web de NOBUO para reservar mesa en Inline. La carta del restaurante pide que indique cualquier restricción alimentaria al reservar.
 
-## Comer bien en el distrito cultural
+Según el artículo de Vogue Taiwan sobre la apertura, publicado en diciembre de 2023, Lee pide a los comensales que eviten ponerse perfume antes de la comida porque el aroma puede alterar la percepción de los sabores.
 
-Al ser un restaurante de alta cocina, rigen las normas habituales del menú degustación: llegar puntual, esperar una secuencia fija de platos y reservar toda la velada en lugar de planear algo más justo después.
+## Cómo llegar a Tai’an Street
 
-- Reserve directamente siempre que sea posible, en lugar de recurrir a revendedores externos
-- Consulte las restricciones alimentarias al hacer la reserva, no ya en la mesa
-- Vista de manera razonablemente elegante: este nivel de restaurante en Taipéi tiende a lo formal, no al estilo urbano informal
-- Si no consigue mesa, aproveche la Base de Literatura de Taiwán y las callejuelas de los alrededores como una escapada que vale la pena por sí sola
-
-Dado lo reciente del salto de NOBUO a dos estrellas, es posible que el ritmo y el estilo de servicio todavía se estén asentando. Conviene ir con flexibilidad y considerar cualquier horario publicado como un punto de partida que hay que reconfirmar, no como una garantía.
+El restaurante está en la planta baja del número 8 de Tai’an Street, en el distrito de Zhongzheng de Taipéi. En su guía de septiembre de 2026, Aniko recomendaba tomar la salida 2 de la estación de metro Zhongxiao Xinsheng, caminar hacia el sur por Jinshan South Road y desviarse hacia Tai’an Street.

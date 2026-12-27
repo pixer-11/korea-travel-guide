@@ -1,25 +1,25 @@
 ---
 title: 'Pot au Phở 2.0: Ho Chi Minh City Travel Guide'
-description: Pot au Phở 2.0 is chef Peter Cuong Franklin's new Ho Chi Minh City restaurant, built around his reimagined take on phở using fine-dining technique.
+description: Pot au Phở 2.0 in Ho Chi Minh City's Old Market serves a 12-course menu inspired by phở. You need a reservation for the set menu and for à la carte.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy
 pubDate: '2026-09-23'
 tags:
   - ho chi minh city
-  - new & trending
-quickAnswer: Pot au Phở 2.0 is chef Peter Cuong Franklin's new Ho Chi Minh City restaurant, built around his reimagined take on phở using fine-dining technique. It's the follow-up to the concept that went viral globally as the luxury bowl of phở that made international headlines, and reservations are the key to getting a table right now given the buzz. Confirm current hours and booking availability directly before you go, since a trending new opening like this shifts fast.
+  - local restaurant
+quickAnswer: Pot au Phở 2.0 is a modern Vietnamese restaurant at 91 Tôn Thất Đạm in Ho Chi Minh City's Old Market, about seven minutes on foot from Opera House station. In October 2026, Vietcetera described chef Peter Cường Franklin's 12-course tasting menu devoted to phở. The dining counter seats 14. The tasting menu has sittings at 5:30pm and 8:30pm, while à la carte diners have more choice of starting time. Reservations are required for both.
 faq:
-  - q: What is Pot au Phở 2.0 known for?
-    a: It's chef Peter Cuong Franklin's reimagined take on Vietnamese phở, using fine-dining technique, and is the newer location following the viral fame of his original luxury phở concept that made international headlines.
-  - q: Do I need a reservation?
-    a: Book ahead. As a trending new opening from a well-known chef, tables are in demand; check the restaurant's current booking channel before heading over.
-  - q: Is this a casual meal or a sit-down dinner?
-    a: It's a sit-down restaurant experience closer to a chef's-table dinner than a quick street-food bowl, so budget real time and dress accordingly.
-  - q: How is this different from a regular bowl of phở?
-    a: The kitchen applies classical technique (the name plays on the French "pot au feu") to build the broth and components, reworking a dish normally made fast and cheap into something closer to a tasting menu.
-  - q: Where should I check for hours and menu details?
-    a: Check the restaurant's official page or a current booking platform directly before visiting, since hours, menu format, and availability for a newly opened, trending spot can change quickly.
+  - q: Where is Pot au Phở 2.0?
+    a: At 91 Tôn Thất Đạm in Chợ Cũ, the Old Market, in Sài Gòn Ward, Ho Chi Minh City. Opera House station on Metro Line 1 is about seven minutes away on foot.
+  - q: Do I have to order the tasting menu?
+    a: No. There's an à la carte menu with flexible seating times. The tasting menu starts at 5:30pm or 8:30pm.
+  - q: Can I walk in for an à la carte meal?
+    a: The restaurant requires reservations. The flexibility for à la carte diners applies to the time they sit down.
+  - q: What does a tasting menu devoted to phở include?
+    a: The opening menu included phở with egg and caviar, a one-bite molecular version and black chicken phở. Le Pot Au Phở drew on Paul Bocuse's VGE truffle soup.
+  - q: How big is the dining room?
+    a: There are 14 seats at the dining counter by the open kitchen. The adjoining cocktail bar has four seats of its own.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/18988795_YudjXd6YrdjxlVkgvQzhN3-So5MmP7tlUrFVjw0D6F8.jpg
@@ -29,39 +29,46 @@ heroImage:
   focus:
     x: 55
     'y': 65
+updatedDate: '2026-12-27'
+place:
+  id: ChIJQfXuDQAvdTERRuUR8Xuwujw
+  name: Pot Au Phở 2.0
+  address: 91 Tôn Thất Đạm, Sài Gòn, Hồ Chí Minh, Vietnam
+  rating: 4.7
+  userRatingsTotal: 53
+  googleMapsUrl: https://maps.google.com/?cid=4376004034315806022&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 10.771765
+  lng: 106.70287499999999
+  priceLevel: 4
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 5:00 – 11:30 PM'
+    - 'Thursday: 5:00 – 11:30 PM'
+    - 'Friday: 5:00 – 11:30 PM'
+    - 'Saturday: 5:00 – 9:30 PM'
+    - 'Sunday: 5:00 – 11:30 PM'
 ---
-## What makes this phở different
 
-Peter Cuong Franklin isn't a street-food cook. He trained in fine dining before turning that discipline on Vietnam's most familiar dish.
+Pot au Phở 2.0 opened on 21 December 2025 in Ho Chi Minh City's Old Market. Its first tasting menu included One Bite Molecular Phở, a version of the Vietnamese dish served in a single bite. The restaurant draws on both Vietnamese and French cooking traditions.
 
-The original iteration of his concept made international headlines for a luxury bowl of phở, built with luxury ingredients and slow, technical broth work rather than the usual overnight stockpot. Pot au Phở 2.0 is his newer location, carrying that idea forward rather than repeating it.
+## Tasting menu and à la carte reservations
 
-Expect the same core logic: phở treated as a canvas for technique, not a fixed formula. The kitchen leans on classical French method (the "pot au feu" pun in the name is deliberate) layered onto Vietnamese broth-building.
+You need a reservation whichever menu you choose, and you can make one on the restaurant’s website. The tasting menu has two fixed sittings, at 5:30pm and 8:30pm. À la carte diners can choose a more flexible starting time. The restaurant closes on Mondays and Tuesdays.
 
-## Where it sits in the city
+The dining room has a 14-seat counter and an open kitchen. The adjoining cocktail bar seats four. The restaurant's January 2026 announcement also described wine pairings and cocktails to go with its consommé-style phở.
 
-This is Ho Chi Minh City, so the restaurant exists inside a food scene that runs from plastic-stool street stalls to serious tasting menus within a few blocks of each other. Pot au Phở 2.0 sits firmly at the upscale end of that spectrum.
+## How phở becomes twelve courses
 
-Don't expect a stall setup. This is a sit-down restaurant experience, positioned closer to a chef's-table dinner than a quick bowl-and-go lunch.
+In October 2026, Vietcetera described a 12-course tasting menu devised by chef Peter Cường Franklin. He takes the components of phở apart and applies French techniques to them across the meal. Franklin trained at Le Cordon Bleu and at restaurants including Caprice in Hong Kong and Alinea in Chicago.
 
-## Before you go
+The opening tasting menu also included Caviar Egg Phở, Black Chicken Phở and Pâté Chaud. The latter appeared alongside the different interpretations of phở on the original tasting menu.
 
-The menu and exact hours aren't things to guess at here, and specifics change as new locations bed in.
+## A French soup behind Le Pot Au Phở
 
-- Check the restaurant's official page or a current booking platform for today's hours
-- Reserve ahead: buzzy new openings from a chef with this profile fill fast
-- Ask when you book whether the tasting-style format or an à la carte phở option is running that night
-- Confirm the address before heading out, since "2.0" signals this is a newer, separate location from the original spot
+The restaurant's signature dish, Le Pot Au Phở, takes its inspiration from French chef Paul Bocuse's VGE truffle soup. Vietcetera named Pot au Phở 2.0 Restaurant of the Year at the 2026 Flavors Awards.
 
-Treat this as a planned dinner, not a walk-in stop between sights.
+## Finding the Old Market counter
 
-## Ordering and etiquette here
-
-This isn't a bowl-in-ten-minutes counter. Budget real time at the table, the way you would for a chef-driven tasting menu anywhere else in the world.
-
-- Book ahead rather than arriving on spec; a trending new opening from a known chef draws walk-away crowds
-- Ask your server how the phở is meant to be eaten here: some elevated versions change the components (broth, noodle, garnish) so the usual squeeze-of-lime-and-dig-in habit may not apply
-- Dress a notch above street-food casual; the room sits closer to fine dining than to a phở stall
-- If you loved the original luxury phở concept, ask staff directly how this menu differs before ordering, since 2.0 suggests evolution, not a copy
-
-Come hungry for the story as much as the bowl. Franklin's whole project is a conversation with phở's usual rules, and the value here is watching a familiar dish get taken apart and rebuilt with unfamiliar tools.
+The restaurant is at 91 Tôn Thất Đạm in Chợ Cũ (Old Market), Sài Gòn Ward. From Opera House station on Metro Line 1, allow about seven minutes on foot.

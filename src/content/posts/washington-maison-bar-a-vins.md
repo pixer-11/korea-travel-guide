@@ -1,25 +1,25 @@
 ---
 title: 'Maison Bar à Vins: Washington DC Travel Guide'
-description: Maison Bar à Vins is a European-style wine bar in Adams Morgan, Washington, D.C., set inside a three-story historic brownstone on the neighborhood's residential edge.
+description: Maison Bar à Vins in Adams Morgan pairs a French-led wine list with anything from eel croquettes to a full dinner. The front is for walk-ins.
 country: United States
 region: Washington DC
 category: trendy
 pubDate: '2026-09-23'
 tags:
   - washington
-  - new & trending
-quickAnswer: Maison Bar à Vins is a European-style wine bar in Adams Morgan, Washington, D.C., set inside a three-story historic brownstone on the neighborhood's residential edge. It's the project of chef Matt Conroy and The Popal Group, built around a list of more than 1,000 organic and natural wines, and it landed on the 2026 James Beard Award finalist list for Best New Restaurant. Book ahead if you can; a Beard nod this fresh tends to fill a room fast.
+  - wine bar
+quickAnswer: Maison Bar à Vins is a French-inspired wine bar in Washington DC's Adams Morgan, in the former Habana Village nightclub. The front half is set aside for walk-ins, with a separate dining room at the back. You can stop for a glass and a small plate or sit down to a full dinner. In November 2026, Resy reported that reservations opened 30 days ahead.
 faq:
-  - q: Where exactly is Maison Bar à Vins located?
-    a: It's in Adams Morgan, Washington, D.C., inside a three-story historic brownstone. The neighborhood is walkable and dense with other bars and restaurants, so it's easy to combine with a broader night out.
-  - q: Do I need a reservation?
-    a: The bar isn't formally confirmed as reservation-only, but given its status as a 2026 James Beard Award finalist for Best New Restaurant, booking ahead or checking availability before you go is a smart move.
-  - q: What makes the wine list here different from a typical wine bar?
-    a: It runs over 1,000 bottles, all organic or natural wine, which is an unusually deep single-category list for a neighborhood wine bar. It rewards asking staff for guidance rather than scanning the list yourself.
-  - q: Who is behind Maison Bar à Vins?
-    a: Chef Matt Conroy developed it together with The Popal Group, pairing a chef-driven kitchen with a wine-first concept.
-  - q: Is the food a full menu or more of a wine-pairing snack list?
-    a: Given the chef-driven, wine-first concept, expect food designed to complement the wine list. Check the current menu directly before visiting.
+  - q: Can I go to Maison Bar à Vins without booking?
+    a: Yes. The front half of the space, including the bar, is for walk-ins. For a dining reservation, Resy reported a 30-day booking window in November 2026.
+  - q: Can I have a full dinner there?
+    a: Yes. Alongside small plates, the menu accommodates a substantial meal. In June 2026, chef-partner Matt Conroy recommended the chicken stuffed with brioche and the Basque cheesecake.
+  - q: Do I need to order a bottle?
+    a: No. In January 2026, Madeline Weinfield of The Infatuation particularly liked the selection by the glass.
+  - q: Is all the wine organic?
+    a: Maison emphasises organic and biodynamic producers without promising that every wine meets those criteria. France is the focus, with room for unusual grape varieties and less familiar regions.
+  - q: What can I drink besides wine?
+    a: In January 2026, The Infatuation described a Maison Martini made by shaking gin with melted butter.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/34600809_HaizN0C7jgTfQoEN4RXh2WrV7n3Pn2c9QiZ3A_Gjmt0.jpg
@@ -29,55 +29,27 @@ heroImage:
   focus:
     x: 45
     'y': 55
+updatedDate: '2026-12-27'
 ---
 
-Adams Morgan is known for late-night bars spilling onto 18th Street, not for wine lists a thousand bottles deep. Maison Bar à Vins sits slightly apart from that scene, inside a three-story brownstone that predates the neighborhood's rowdier reputation by a century or more. Walking in feels less like entering a bar crawl stop and more like showing up at a friend's very well-stocked townhouse.
+Maison Bar à Vins is a French-inspired wine bar and restaurant in Adams Morgan. Its menu was designed for both small plates to share over a glass of wine and a full dinner.
 
-## A brownstone built for lingering
+Maison opened on 13 September 2025 at 1834 Columbia Road NW. The three-storey brownstone had housed the Cuban nightclub Habana Village for three decades. The Popal Group, which also runs Lutèce, Pascual, Lapis and Lapop, is behind Maison. Omar Popal is a co-owner.
 
-The building itself does a lot of the storytelling here. Three floors of an old Adams Morgan rowhouse give the space a stacked, room-by-room feel rather than one big open floor plan.
+## The front bar is for walk-ins
 
-Expect narrow staircases, individual rooms with their own character, and the kind of architectural bones you don't get in a purpose-built restaurant. That layout naturally splits the crowd: a table upstairs can feel worlds away from the energy at the ground-floor bar.
+In September 2025, chef-partner Matt Conroy told Resy that the whole front half, from the bar towards the entrance, was reserved for walk-ins. In January 2026, The Infatuation described the 12-seat bar on the first floor and its Art Deco lighting. There's a separate dining room at the back.
 
-## The 1,000-bottle wall
+Walk-ins may have to wait. If you'd prefer to reserve a dining table, Resy reported in November 2026 that bookings open 30 days ahead. The opening plans put the main dining room on the second floor, with the third floor earmarked for private events and tastings.
 
-The defining fact about Maison Bar à Vins is the list: over 1,000 bottles, all organic or natural wine. That's an unusually deep, single-focus collection for a neighborhood better known for cocktail bars and brunch spots.
+## French wines and the choice by the glass
 
-- Come with an open mind rather than a specific bottle in mind; a list this size rewards asking staff for a direction (light and mineral, funky and orange, structured red) rather than scanning for a familiar label.
-- If you already know natural wine, this is a chance to go deeper than most U.S. wine bars allow.
-- If you don't, the sheer scale means there's likely a staffer whose job is partly to talk you through it.
+Chris Ray curates a cellar focused on France. The list favours organic and biodynamic producers and includes wines from lesser-known regions and uncommon grape varieties. Maison makes no claim that every bottle is organic or biodynamic.
 
-## Matt Conroy and The Popal Group behind the room
+In January 2026, Madeline Weinfield of The Infatuation reported a list running to more than 1,000 vintages. She particularly liked the choice of wines by the glass. She also described the Maison Martini. The bar shakes gin with melted butter and serves the cocktail with blue-cheese olives.
 
-Chef Matt Conroy developed the concept with The Popal Group, a partnership that matters if you're trying to place this bar in the wider D.C. dining landscape. It signals a kitchen with real culinary intent behind the pours, not just a bottle shop with seating.
+## Smoked eel croquettes and brioche-stuffed chicken
 
-That pairing of chef-driven food and a wine-first list is part of why the bar reads as more ambitious than a typical neighborhood wine spot.
+Matt Conroy works with Jason Chavenson on a seasonal menu inspired by French cooking. In January 2026, Weinfield singled out the smoked eel croquettes for their exceptionally creamy centres and the thin slice of singed eel on top.
 
-## A James Beard finalist in its first eligible year
-
-Maison Bar à Vins was named a 2026 James Beard Award finalist for Best New Restaurant. That's a national-level nod, not a local best-of list, and it puts the bar in direct company with some of the most talked-about openings in the country that year.
-
-For a wine bar specifically, rather than a full-format restaurant, that recognition is notable. It's also exactly the kind of honor that turns a quiet room into a reservations-only room almost overnight.
-
-## Reading the room across three floors
-
-Because the space is split across multiple stories in a converted historic building, where you end up seated changes the experience more than at a typical single-room bar. Ground-floor seating near the bar will run louder and more social, especially early in the evening.
-
-Upper floors, based on the brownstone's layout, likely offer a quieter, more conversation-friendly pace. If you have a preference, it's worth asking when you book or arrive rather than assuming you'll get to choose once inside.
-
-## Ordering without a menu memorized
-
-Nobody walks into a 1,000-bottle list already knowing what they want, and the room isn't built for that kind of certainty anyway. Treat the staff as your entry point rather than trying to navigate the list solo.
-
-- Say what you usually drink, not just "red" or "white": a grape you like, a wine region, even a style from a bar you've enjoyed elsewhere.
-- Ask if they're pouring anything by the glass that isn't on a printed list; natural wine bars often rotate faster than a menu can keep up with.
-- If you're sharing food, mention that up front so pairings can flex across the table rather than being matched to one dish.
-
-Because this is a chef-driven kitchen paired with a wine-first concept, expect the food to be built to work alongside the pours rather than stand entirely on its own as a separate menu.
-
-## Before you go
-
-This is a recently opened, high-demand spot riding fresh national recognition, which means the practical details are the ones most likely to shift. Confirm current opening hours and whether reservations are required or recommended before heading over, since a fresh James Beard finalist listing tends to tighten availability fast.
-
-Adams Morgan itself is walkable and dense with other bars and restaurants, so it's an easy add-on if you're already spending an evening in the neighborhood. Just don't assume you can walk in and get a table the way you might have before the Beard nomination.
-
+For a substantial dinner, the menu also includes Maine mussels in bouillabaisse. In June 2026, Conroy recommended the brioche-stuffed chicken and the Basque cheesecake to Resy.

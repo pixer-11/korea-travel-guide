@@ -1,25 +1,25 @@
 ---
 title: 'Sora Sky Bar: Phnom Penh Travel Guide'
-description: Sora Sky Bar sits on top of Rosewood Phnom Penh, on the upper floors of the city's tallest tower on Sothearos Boulevard, and it's currently Cambodia's most-talked-about rooftop bar.
+description: Sora Sky Bar at Rosewood Phnom Penh has a projecting 37th-floor terrace and an indoor whisky lounge. Try the Cambodian take on a Negroni Sour.
 country: Cambodia
 region: Phnom Penh
 category: trendy
 pubDate: '2026-08-27'
 tags:
   - phnom penh
-  - new & trending
-quickAnswer: Sora Sky Bar sits on top of Rosewood Phnom Penh, on the upper floors of the city's tallest tower on Sothearos Boulevard, and it's currently Cambodia's most-talked-about rooftop bar. It landed on Asia's 50 Best Bars 2026 list and picked up a Sustainable Bar Award, so expect a polished crowd and a wait for a table without a reservation. Go for sunset over the Tonle Sap and Mekong confluence, and book ahead. This is not a walk-in spot on weekends.
+  - rooftop bar
+quickAnswer: Sora Sky Bar is Rosewood Phnom Penh's rooftop cocktail bar on level 37 of Vattanac Capital Tower, 66 Monivong Boulevard, Wat Phnom, Daun Penh district. The outdoor terrace projects from the tower, and there's a whisky lounge inside. Dress smart casual and leave flip-flops and beachwear behind. Reserve through the hotel's website or contact the hotel by phone.
 faq:
   - q: Where exactly is Sora Sky Bar?
-    a: It's on the upper floors of Rosewood Phnom Penh, on Sothearos Boulevard near the riverfront, in the tallest building in the city.
-  - q: Do I need a reservation?
-    a: It's strongly recommended, especially for sunset and weekends. Given its recent Asia's 50 Best Bars 2026 recognition, book directly with Rosewood Phnom Penh ahead of your visit.
-  - q: What's the best time to go?
-    a: Arrive shortly before sunset to watch the light change over the Tonle Sap and Mekong confluence, then stay into the evening as the city lights come on.
-  - q: How much does it cost?
-    a: Expect rates in line with a Rosewood-branded rooftop bar, and check current pricing with the hotel before you go.
-  - q: What's nearby if I want to make a night of it?
-    a: The hotel sits close to Phnom Penh's riverfront promenade, making it easy to combine a rooftop drink with a walk along the river before or after.
+    a: It's on level 37 of Rosewood Phnom Penh in Vattanac Capital Tower, 66 Monivong Boulevard, in Wat Phnom, Daun Penh district.
+  - q: Is all the seating outdoors?
+    a: No. There's an indoor lounge with a whisky library as well as the outdoor terrace.
+  - q: What should I order?
+    a: Bar manager Nimol Leourng makes a Cambodian version of the Negroni Sour. Whisky drinkers have a dedicated bar with an extensive collection of single malts.
+  - q: Can I bring children?
+    a: The minimum age is normally 18. Children staying at the hotel may visit with an adult until 6pm.
+  - q: Can I wear flip-flops?
+    a: No. The dress code is smart casual, and the bar explicitly excludes flip-flops and beachwear.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/53396075_ku9FgJPaS17IK_AflrRfZfDEB7-DsHPbEBnJ3DY0neo.jpg
@@ -29,46 +29,33 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
 ---
-You feel Sora before you see the skyline. The lift doors open high above Phnom Penh's rooftops, pressure popping in your ears, and you step out into a room that suddenly makes the low-rise capital below look like a scale model. This is the top of Rosewood Phnom Penh, the tallest building in the city, and the bar has become the reference point for what "trendy" means here now.
 
-## Why Sora Sky Bar matters right now
+Sora Sky Bar is the rooftop cocktail bar at Rosewood Phnom Penh. Its outdoor terrace projects from the 37th floor of Vattanac Capital Tower. The indoor part of Sora houses a lounge and a library of whiskies.
 
-This isn't just another hotel rooftop with a view. Sora was named to Asia's 50 Best Bars list, a list that shapes where serious drinkers plan their trips around. It also won a Sustainable Bar Award, which is rarer air, most rooftop bars chase spectacle, not sourcing or waste reduction.
+## The terrace and the indoor whisky lounge
 
-Together those two honors have made Sora the reference point for Cambodia's bar scene. Locals and expats talk about it the way Bangkok drinkers talk about their skybars, as a marker of the city's arrival, not just a nice night out.
+The terrace is a cantilevered deck, supported from the building side so that its outer edge extends beyond the tower's façade.
 
-## What the experience actually feels like
+For a drink indoors, there's a separate lounge with a dedicated whisky bar. In its 2026 account of Sora, the organisation behind Asia's 50 Best Bars described the collection of single malts as the largest in Cambodia.
 
-The draw is elevation paired with craft. You're looking down on the confluence where the Tonle Sap and Mekong rivers meet, the water catching gold and then bruise-purple as the sun drops. Below, the grid of Phnom Penh's streets flickers on, tuk-tuk headlights, temple spires, the low sprawl of a capital that hasn't gone vertical anywhere else.
+## A Cambodian take on the Negroni Sour
 
-Inside that setting, the bar leans into technique. A Sustainable Bar Award means the team is thinking about local ingredients, reduced waste, and thoughtful sourcing rather than just imported syrups and novelty garnishes. Expect a cocktail list that changes with some regularity, built around craft and presentation rather than volume.
+Rosewood Phnom Penh identifies Nimol Leourng as Sora's bar manager. Among his signature cocktails is a Cambodian interpretation of the Negroni Sour.
 
-## Getting there
+Sora first entered the extended Asia's 50 Best Bars list, which covers places 51 to 100, in 2025. It ranked 65th that year and 100th in 2026.
 
-Rosewood Phnom Penh sits on Sothearos Boulevard, close to the riverfront and an easy tuk-tuk or ride-hail trip from most central hotels. Tell your driver "Rosewood Hotel". It's a recognizable landmark and everyone in the trade knows it.
+Sora also received the Ketel One Sustainable Bar Award in 2025.
 
-Because it's a hotel rooftop, you'll pass through the lobby and take a dedicated lift up. Give yourself extra time for security and check-in at busy hours, especially around sunset when demand peaks.
+## Dress and the rule for children
 
-## Planning your visit
+Rosewood Phnom Penh requires smart-casual dress at Sora. The dress code prohibits flip-flops and beachwear throughout the bar, including on the outdoor terrace.
 
-Sora's fame is recent and still climbing, so hours, dress code, and reservation policy can shift. Confirm current opening times and whether you need a booking directly with Rosewood Phnom Penh before you go, ideally the same day.
+The standard minimum age for admission to Sora is 18. The exception is for children staying at Rosewood Phnom Penh, who may visit with an adult until 6pm.
 
-A few practical notes to work with:
+## Finding and booking the bar
 
-- Sunset is the peak moment. Arrive with light still in the sky, not after dark
-- Weekends and evenings following any awards news tend to fill fastest
-- Smart-casual is a safe bet for a hotel rooftop of this caliber
-- Check the menu and prices on arrival or through the hotel
+For online reservations, go to the Sora page on the Rosewood Phnom Penh website and follow the booking link to SevenRooms. You can also contact the hotel by phone.
 
-## How to visit like a local
-
-Book ahead. A bar with this much recent recognition, an Asia's 50 Best nod and a sustainability award in the same cycle, draws both destination drinkers and locals wanting to see what the fuss is about, so walk-ins risk a long wait or a full room.
-
-Aim for a weekday visit if your schedule allows it. Weekend evenings are when the bar draws its heaviest crowd, especially right after sunset when everyone wants the same table by the glass.
-
-Order something from the current seasonal or signature list rather than a standard call drink. That's where the sustainable-sourcing story and the bartenders' craft actually show up. Ask your server what's new; lists at award-recognized bars turn over.
-
-Tip in cash if you want to be certain it reaches your server directly, though card payment is standard at a Rosewood property. Dress a notch smarter than you would for a riverside bar. This is a hotel flagship, not a backpacker rooftop.
-
-Finally, treat the view as the opening act, not the whole show. The reason Sora keeps winning awards is the bar program behind it, so budget time to actually sit with a drink rather than snapping a photo and moving on.
+The address is 66 Monivong Boulevard, in Wat Phnom, Daun Penh district. Look for Vattanac Capital Tower, the building that houses Rosewood Phnom Penh, and head to the 37th floor.

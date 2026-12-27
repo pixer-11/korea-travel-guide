@@ -1,25 +1,25 @@
 ---
 title: 'Motel Mexicola Uluwatu: Where to Eat in Bali'
-description: Motel Mexicola Uluwatu is the new Baja-style Mexican restaurant and bar that landed in Bingin in 2024, part of the Motel Mexicola group that made its name in Seminyak.
+description: Motel Mexicola Uluwatu is a 350-seat Mexican restaurant on Bali's Bukit Peninsula, with a wood-fired grill, handmade tortillas and two bars in a bell tower.
 country: Indonesia
 region: Bali
 category: restaurant
 pubDate: '2026-09-09'
 tags:
   - bali
-  - new & trending
-quickAnswer: Motel Mexicola Uluwatu is the new Baja-style Mexican restaurant and bar that landed in Bingin in 2024, part of the Motel Mexicola group that made its name in Seminyak. It's built around seafood tacos, ceviche and margaritas, with a late-night bar energy that's made it one of the buzziest tables in the Uluwatu area. Book ahead if you can and confirm current hours before you go, since a new opening this talked-about fills up fast.
+  - local restaurant
+quickAnswer: Motel Mexicola Uluwatu is a Mexican restaurant at Jl. Pantai Bingin No. 08 in Pecatu, on the cliffs of Bali's Bukit Peninsula. It seats 350 and has two bars inside a 21-metre bell tower. The kitchen presses tortillas by hand and grills whole snapper. Book online through Motel Mexicola and select Uluwatu.
 faq:
-  - q: Where exactly is Motel Mexicola Uluwatu located?
-    a: It's in Bingin, on the Uluwatu peninsula in southern Bali, the same clifftop area known for its surf break and boutique stays. Confirm the exact address and map pin before heading over, since exact street details can shift for new openings.
-  - q: Do I need a reservation?
-    a: Given it's a buzzy new opening from an already-popular brand, booking ahead is strongly recommended, especially for weekend evenings. Check whether online reservations are open before you go.
-  - q: What kind of food does it serve?
-    a: 'Baja California-style Mexican food: seafood-forward tacos, ceviche, grilled mains, and a cocktail list built around margaritas and mezcal, in the same style as the original Motel Mexicola in Seminyak.'
-  - q: Is it good for a quiet dinner or more of a party?
-    a: 'It''s designed to do both across the evening: calmer earlier for dinner conversation, louder and more bar-focused later at night. Go early if you want the quieter version.'
-  - q: What's nearby if I want to make a night of it?
-    a: Bingin's clifftop bars and sunset spots are a short walk or scooter ride away, and Padang Padang beach is close enough to pair with an afternoon swim or surf before dinner.
+  - q: Where exactly is Motel Mexicola Uluwatu?
+    a: The address is Jl. Pantai Bingin No. 08, Pecatu, Uluwatu, Bali. The restaurant stands on the limestone cliffs of the Bukit Peninsula.
+  - q: How do I reserve a table?
+    a: Use Motel Mexicola's online booking page and choose Uluwatu as the location.
+  - q: What comes with the whole fish?
+    a: Pescado Los Cabos is a whole chargrilled snapper. It comes with red and green salsas, herb salad, pickles, Mexican rice and guajillo tortillas.
+  - q: Are there seafood dishes without batter?
+    a: The classic ceviche is snapper cured in lime with cucumber and avocado. The red aguachile uses lime-cured prawns with mango and guajillo chilli.
+  - q: Is there a bar or space for music?
+    a: There are two bars in the bell tower, a stage for live music and a DJ booth.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/1792583_F_XwD41gJggCtGWR3R5fVLzARY0V_Zt23O-WVNttE9I.jpg
@@ -29,52 +29,45 @@ heroImage:
   focus:
     x: 35
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ09M4LXNF0i0RIAFFu0bVZbE
+  name: Motel Mexicola Uluwatu
+  address: Jl. Pantai Bingin No.8, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia
+  rating: 4.7
+  userRatingsTotal: 374
+  googleMapsUrl: https://maps.google.com/?cid=12782857617127309600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: -8.8148127
+  lng: 115.1129608
+  priceLevel: 4
+  phone: +62 819-5062-026
+  openingHours:
+    - 'Monday: 11:00 AM – 12:00 AM'
+    - 'Tuesday: 11:00 AM – 12:00 AM'
+    - 'Wednesday: 11:00 AM – 12:00 AM'
+    - 'Thursday: 11:00 AM – 12:00 AM'
+    - 'Friday: 11:00 AM – 12:00 AM'
+    - 'Saturday: 11:00 AM – 12:00 AM'
+    - 'Sunday: 11:00 AM – 12:00 AM'
 ---
 
-Bingin has spent the last decade collecting warungs and clifftop cafes, but not much in the way of a proper night out. Motel Mexicola Uluwatu changes that math. It's the second outpost of the Motel Mexicola brand, which built a loyal following in Seminyak on loud colour, mezcal and Baja-inspired seafood, and the Uluwatu branch brings the same formula south to the peninsula's surf-and-cliff belt.
+A 21-metre bell tower with two bars inside rises over the 350 seats at Motel Mexicola Uluwatu. The Mexican restaurant opened in July 2026 on the limestone cliffs of Bali's Bukit Peninsula. Its address is Jl. Pantai Bingin No. 08 in Pecatu. For a table, choose Uluwatu on Motel Mexicola's online booking page.
 
-## What Motel Mexicola Uluwatu actually is
+## Whole grilled snapper and handmade tortillas
 
-This isn't a quiet taco stand. It's a full restaurant and bar operation, styled around Baja California's seafood-and-citrus cooking rather than generic Tex-Mex.
+The kitchen presses tortillas by hand and cooks seafood over an open flame. In October 2026 the asador, a grill three metres long, burnt wood from rambutan and coffee trees. In June 2026, NOW! Bali credited culinary director Manuel Santos and head chef Manuel Bernal with developing the menu.
 
-Expect the brand's usual playbook: ceviches, seafood tacos, char-grilled mains, and a bar program built around margaritas and mezcal, served in a room designed for lingering rather than a quick bite.
+Pescado Los Cabos is a whole chargrilled snapper served with salsa roja and salsa verde. It also comes with herb salad, pickles, Mexican rice and guajillo chilli tortillas. The Baja taco contains beer-battered mahi-mahi, red cabbage and Baja salsa.
 
-Given the original Seminyak location's reputation, the Uluwatu branch leans into that same after-dark energy: music that gets louder as the night goes on, and a bar that keeps pouring well past dinner.
+## Fish and prawns cured in lime
 
-## Why Bingin, of all places
+The classic ceviche pairs snapper with cucumber and avocado. The Aguachile Rojo starts with prawns cured in lime, then adds rings of guajillo chilli, mango, cucumber, avocado and pumpkin seeds.
 
-Bingin has quietly become Uluwatu's most fashionable pocket, packed with boutique clifftop stays and surf breaks below the cliff steps, but historically thin on destination dining. A brand-name opening like this signals where the area's food scene is heading.
+The Tiradito Mixto combines tuna and scallops with apple pressed with lime, sesame and ancho chilli oil. Away from the seafood, the esquites are grilled corn dressed with chipotle mayonnaise, cheese, sour cream and Tajín seasoning.
 
-For visitors already staying in Bingin or nearby Padang Padang and Balangan, it solves a real problem: somewhere to eat a proper dinner without a long drive to Seminyak or Canggu.
+## Margaritas with guava or grilled corn
 
-## Getting a table
+The Picante margarita mixes Ancho Reyes with strawberry and guava. In October 2026, Baligasm described the El Maíz margarita as a combination of grilled corn, mezcal and tequila flavoured with browned butter.
 
-Because this is a new, high-profile opening from an already-popular group, demand is likely to outstrip a new restaurant's early capacity, especially on weekends.
-
-- Book a reservation ahead if the venue offers online booking, rather than walking in and hoping.
-- Aim for an early dinner slot if you want a calmer room before the bar crowd builds later.
-- Confirm current opening hours and reservation policy directly before you go, since new venues often adjust hours in their first months.
-
-## Reading the room like a regular
-
-Motel Mexicola's original Seminyak site built its reputation as much on atmosphere as on food, and the Uluwatu branch is likely to follow suit.
-
-Dress a notch smarter than beach casual. Come hungry and thirsty rather than planning a quick coffee stop, since the format rewards a full sit-down meal and at least one round of margaritas.
-
-If you're after conversation-level noise, go earlier in the evening; if you want the party, arrive later once the bar fills in. Either way, treat it as a destination for the night rather than a stopover between surf sessions.
-
-## Fitting it into an Uluwatu day
-
-Pair it with the area's existing rhythm rather than trying to squeeze it in around a packed itinerary.
-
-- Surf or beach time at Bingin or Padang Padang in the afternoon
-- Sunset at one of the clifftop bars nearby
-- Dinner at Motel Mexicola Uluwatu once the day starts cooling off
-
-This sequencing also means you're not driving Uluwatu's narrow cliff roads in full darkness on unfamiliar routes, which is worth factoring in if you're on a scooter.
-
-## Before you go
-
-Because this is a recent opening, details like exact hours, menu pricing and table availability are still settling and worth double-checking close to your visit. Check the restaurant's own listing or social channels for the latest, especially if you're planning around a specific night like a weekend or a holiday.
-
-Treat any menu or price information you find online as a guide rather than gospel until you've confirmed it's current. New openings in Bali, especially popular ones, tend to adjust hours and offerings in their first year as they settle into the rhythm of the neighbourhood.
+Mexico City architect Carlos Cole of Sensibilidad Applicada designed the space, using more than 65 bespoke tile patterns throughout. The restaurant also has an open taqueria and asador grill, a stage for live music and a DJ booth.

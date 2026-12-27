@@ -1,25 +1,25 @@
 ---
-title: 'A by TUNG: Ho Chi Minh City Travel Guide'
-description: A by TUNG is a recently opened tasting-menu restaurant in Ho Chi Minh City where Chef Hoang Tung serves 20 Northern European-inspired courses in a minimalist, Nordic-style room with a direct view into the kitchen.
+title: 'Ö by Hoang Tung: Ho Chi Minh City Travel Guide'
+description: Ö by Hoang Tung in Ho Chi Minh City serves tasting menus only. Solo diners and pairs can walk in. The kitchen can accommodate only limited dietary requests.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - ho chi minh city
-  - new & trending
-quickAnswer: A by TUNG is a recently opened tasting-menu restaurant in Ho Chi Minh City where Chef Hoang Tung serves 20 Northern European-inspired courses in a minimalist, Nordic-style room with a direct view into the kitchen. Book ahead, plan on a long evening, and check the restaurant's own channels for the address, hours and current menu price before you go.
+  - local restaurant
+quickAnswer: Ö by Hoang Tung is a tasting-menu restaurant at 31-33 Đặng Dung in Tân Định, Ho Chi Minh City. Executive chef Hoàng Tùng builds the menu around ingredients, many sourced in Vietnam. The kitchen cannot cater for seafood allergies or offer vegetarian, vegan, gluten-free or lactose-free menus. Solo diners and pairs are seated in order of arrival. Groups of three or more must reserve online or by phone.
 faq:
-  - q: What kind of food does A by TUNG serve?
-    a: Chef Hoang Tung serves a 20-course tasting menu inspired by Northern European cooking. Everyone eats the set menu, so you don't order à la carte. Check the restaurant's official channels for what is on the current menu.
-  - q: Do I need a reservation at A by TUNG?
-    a: Yes, book ahead. It is a new and much-talked-about tasting-menu restaurant, and these kitchens cook for a set number of guests. Reserve through the official channels, and tell them about any allergies or dietary restrictions when you book.
-  - q: How long does dinner take?
-    a: Twenty courses usually means a few hours at the table. Keep the whole evening free and don't plan anything tight straight after.
-  - q: How do I get to A by TUNG?
-    a: Most visitors take a Grab car or motorbike. Copy the exact address from your booking confirmation into the app, because new restaurants are sometimes pinned in the wrong place on maps. Allow extra time for Saigon's evening traffic.
-  - q: What is the setting like?
-    a: It is a minimal, Nordic-style dining room with seats that look straight into the kitchen. When you book, ask for a seat facing the kitchen so you can watch the courses being prepared.
+  - q: Where is Ö by Hoang Tung?
+    a: At 31-33 Đặng Dung in Tân Định, Ho Chi Minh City, in the area known as District 1.
+  - q: Can I eat here on my own without booking?
+    a: Yes. Solo diners and pairs can be seated in order of arrival. Parties of three or more must reserve online or by phone.
+  - q: Can the kitchen adapt the tasting menu for allergies or a vegetarian diet?
+    a: It cannot accommodate seafood allergies or provide vegetarian, vegan, gluten-free or lactose-free menus.
+  - q: Can children come, and is there a dress rule?
+    a: Guests must be at least 12. Flip-flops are not allowed.
+  - q: Can I bring my own drinks?
+    a: Yes, provided the drink is absent from the restaurant's list. A corkage fee applies.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/6057509__lvEUNPAvNYIxhLAKvlbYTO7-Q55JwxIQYqhL2sgjZQ.jpg
@@ -29,62 +29,51 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
+place:
+  id: ChIJKX8tRwkpdTERV87b3PtSHg4
+  name: Ö by Hoang Tung
+  address: 31-33 Đặng Dung, Tân Định, Hồ Chí Minh 70000, Vietnam
+  rating: 4.8
+  userRatingsTotal: 924
+  googleMapsUrl: https://maps.google.com/?cid=1017341807527972439&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 10.792513999999999
+  lng: 106.6905869
+  priceLevel: 4
+  phone: +84 982 808 533
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 6:00 – 11:30 PM'
+    - 'Wednesday: 6:00 – 11:30 PM'
+    - 'Thursday: 6:00 – 11:30 PM'
+    - 'Friday: 6:00 – 11:30 PM'
+    - 'Saturday: 6:00 – 11:30 PM'
+    - 'Sunday: 6:00 – 11:30 PM'
 ---
 
-## Twenty courses, one sitting
+Ö by Hoang Tung serves tasting menus exclusively. Before booking for a group, check that everyone can eat the menu, as the kitchen cannot accommodate several common dietary restrictions.
 
-Saigon is mostly a street-food city. People eat fast here, on low plastic stools, and the next bowl is always close by.
+## Who can eat the tasting menu
 
-A by TUNG goes the other way. Chef Hoang Tung's restaurant is built around one long tasting menu of 20 courses, and it takes its cues from Northern Europe rather than the Mekong Delta. It is one of the newer names people mention in the city's fine-dining scene, and that newness is part of the draw.
+The kitchen cannot adapt the tasting menu for guests with seafood allergies. It offers neither lactose-free nor gluten-free menus.
 
-You come here for a single sitting that runs the whole evening. Every guest gets the same menu, so you don't order. You watch a chef's sequence arrive one course at a time.
+Vegetarian and vegan menus are also unavailable. There is no à la carte menu from which guests can order individual dishes.
 
-## A pale room facing the pass
+## Hoàng Tùng's Örigin of Taste
 
-The space is minimal and Nordic in feel. Expect clean lines and very little on the walls, nothing that competes with the plates. After the crowded shopfronts and motorbike traffic outside, that restraint registers straight away.
+The regular tasting menu goes by the name Örigin of Taste. Executive chef Hoàng Tùng takes ingredients as the starting point for each dish, and the restaurant sources many of them in Vietnam.
 
-The best seats look straight into the kitchen. Front-row kitchen views are part of the design, so you can follow how each course is built and plated before it reaches you.
+You can bring your own drinks if they are absent from the restaurant's beverage list. The restaurant charges corkage, so check its list before choosing a bottle to bring.
 
-For a solo diner, that view is company. For a couple, it gives you something to talk about between courses. If you have a choice when booking, ask for a seat facing the kitchen.
+## Walk-ins and private dining
 
-## How twenty plates actually pace out
+If you're dining alone or with one other person, the restaurant seats you in order of arrival. Parties of three or more must reserve through the restaurant's website or by phone. The private dining room accommodates up to 12 guests.
 
-Twenty courses sounds like a lot of food. In practice, menus this long are built from small plates, and the count tells you more about rhythm than about portion size.
+For weekend reservations, larger groups and peak dates, the restaurant may ask for a deposit. Your reservation takes effect when you receive a confirmation by text message or email from the restaurant.
 
-"Northern European-inspired" sets the reference points. Nordic cooking is generally known for preserving, curing, smoking and fermenting, for sharp acidity, and for letting a few ingredients carry each plate. What A by TUNG actually serves changes with the chef's menu, so treat that as background rather than a preview.
+## Finding the restaurant on Đặng Dung
 
-What does matter on the night:
+Ö by Hoang Tung occupies the former premises of Å by Tung at 31-33 Đặng Dung in Tân Định, Ho Chi Minh City. The neighbourhood is also listed under District 1. The previous restaurant operated at this address for six years, until August 2026.
 
-- **Arrive hungry, not starving.** A long menu rewards a steady appetite, not one big rush at the start.
-- **Budget the whole evening.** A 20-course meal usually takes a few hours, so don't book a late show or a flight straight after.
-- **Mention allergies and restrictions when you reserve.** Fixed menus are planned in advance, and the kitchen can only adapt what it knows about.
-- **Pace your drinks.** If a pairing is offered, it stretches across the whole menu.
-
-## Getting a seat and settling the bill
-
-Treat this as a booking-only evening. Tasting-menu kitchens prepare for a known number of guests, and a buzzy new opening fills its seats quickly. Walking in on spec is a poor bet.
-
-Reserve through the restaurant's official channels. That is also where you should confirm the address, which nights it serves and the current menu price. A new restaurant's details can still change.
-
-A few habits help in Saigon fine dining:
-
-- **Be on time.** With a set menu, a late arrival can throw off the timing for the whole room.
-- **Look at the bill before tipping.** Tipping is not obligatory in Vietnam. Higher-end restaurants often add a service charge, so check whether one is already included.
-- **Have a card ready.** Upscale places in the city generally take cards, though it is worth confirming when you book.
-- **Dress for a nice dinner.** A minimal Nordic room pushes the evening toward smart-casual, even in the heat.
-
-## Crossing Saigon to the table
-
-Ho Chi Minh City is spread out and the traffic is heavy. Distances that look short on a map can take a while in the evening rush. Leave more time than you think you need.
-
-Most visitors get around by ride-hailing. Grab is the default app in the city, and you can choose a car or a motorbike. In the evening, a car keeps you cooler and keeps your clothes neater for dinner.
-
-Before you set off, copy the exact address from your booking confirmation into the app. Don't rely on a search for the name. Newly opened places are sometimes pinned in the wrong spot on maps.
-
-## Who this dinner is for
-
-This is a planned evening, not a quick meal on the way to somewhere else. It suits travellers who want one memorable dinner on their trip, couples marking an occasion, and anyone curious to see how a Vietnamese chef handles Northern European cooking.
-
-It is less suited to anyone who wants to try Vietnamese classics in one sitting, or to a group with very different tastes. On a set menu, nobody gets to order around the dishes they don't like.
-
-The contrast works best if you pair it with the rest of the city. Spend the day on broken rice, bánh mì and coffee from street stalls. Then let A by TUNG show you a quieter, slower way of eating in Saigon.
+Guests must be at least 12 years old. The restaurant encourages smart casual dress and does not allow flip-flops.

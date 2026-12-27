@@ -1,60 +1,45 @@
 ---
 lang: es
 slug: singapore-mozmoji
-srcHash: '21d6ab9c3c9c'
+srcHash: '1484f10bd72a'
 title: 'Mozmoji: guía de viaje de Singapur'
-description: En South Bridge Road, en pleno barrio chino de Singapur, Mozmoji ocupa dos plantas en las que conviven una cafetería, una galería y una tienda de cerámica artesanal elaborada por artesanos chinos.
-quickAnswer: En South Bridge Road, en pleno barrio chino de Singapur, Mozmoji ocupa dos plantas en las que conviven una cafetería, una galería y una tienda de cerámica artesanal elaborada por artesanos chinos. Merece la pena ir por su café de filtro y sus postres, aunque conviene reservar un rato para recorrer las piezas expuestas. Como abrió hace poco y ya cuenta con muchos seguidores en internet, antes de ir compruebe el horario vigente y si hace falta reservar.
+description: En Mozmoji, una cafetería de Singapur, puede elegir la taza y el plato de cerámica en los que le sirven el café y la tarta. La entrada está en Temple Street.
+quickAnswer: 'Mozmoji es una cafetería de especialidad y tienda de cerámica en el 252 de South Bridge Road, local #02-01, en Singapur. Se entra por Temple Street. Puede elegir la vajilla para las bebidas y los postres, y hay otra colección a la venta. Tiene 22 plazas, incluidas las de la barra, y en mayo de 2026 una redactora de MiddleClass advirtió de posibles esperas largas.'
 faq:
-  - q: ¿Dónde se encuentra Mozmoji en Singapur?
-    a: Mozmoji está en South Bridge Road, en el barrio chino. Se puede llegar a pie desde la estación Chinatown MRT (líneas North East y Downtown) o desde Maxwell MRT (línea Thomson-East Coast). Como la calle es larga, consulte el número exacto antes de ir.
-  - q: ¿Por qué es conocido Mozmoji?
-    a: Destaca por su café de filtro, sus postres y su tranquilo espacio de dos plantas. Además, funciona como galería y tienda de cerámica artesanal elaborada por artesanos chinos.
-  - q: ¿Se puede comprar la cerámica de Mozmoji?
-    a: Sí. La cafetería es también una tienda de cerámica, y las piezas artesanales expuestas están a la venta.
-  - q: ¿Hace falta reservar y cuál es el horario?
-    a: Antes de ir, sobre todo en fin de semana, consulte las redes sociales o la ficha del propio Mozmoji para conocer el horario vigente y las normas para sentarse.
-  - q: ¿Qué más hay cerca?
-    a: El templo de Sri Mariamman, la mezquita Jamae y el templo de la Reliquia del Diente de Buda se encuentran en South Bridge Road o en sus inmediaciones. El Maxwell Food Centre, en el extremo sur de la calle, queda también a un corto paseo.
+  - q: ¿Dónde está la entrada de Mozmoji?
+    a: 'La dirección es 252 South Bridge Road, local #02-01, pero se entra por Temple Street. La cafetería está en la planta de arriba.'
+  - q: ¿Puedo comprar la taza en la que me sirven el café?
+    a: No. La propietaria, Olivia Zhang, reserva la vajilla de la cafetería para el servicio. En la tienda puede comprar cerámica hecha a mano por artistas de China.
+  - q: ¿A qué sabe la Cotton Cheesecake?
+    a: En mayo de 2026, Rachel Bong, de MiddleClass, la encontró ligeramente ácida y apenas dulce, sin azúcar añadido. Le pareció muy distinta de una tarta de queso convencional.
+  - q: ¿Dónde puedo ver cómo preparan el café?
+    a: Desde la barra se ve al personal preparar el café y los postres.
+  - q: ¿Hay que esperar mucho?
+    a: En mayo de 2026, MiddleClass advirtió de que, con tres personas trabajando y pocas plazas, la espera podía alargarse. La cafetería tiene 22 asientos.
 ---
 
-## Una cafetería que es también una sala de cerámica
+En Mozmoji puede elegir la taza de cerámica para el café y el plato de cerámica para la tarta. La propietaria, Olivia Zhang, empezó a aprender cerámica en Jingdezhen y en su cafetería de Singapur también vende piezas de ceramistas de China.
 
-Mozmoji se reparte en dos plantas en South Bridge Road y funciona a la vez como cafetería y como galería de cerámica. En sus estanterías se exponen piezas artesanales de manos de artesanos chinos, todas ellas a la venta, de modo que el local es tanto un lugar para tomar café como una tienda.
+## Qué piezas puede llevarse a casa
 
-Su principal atractivo es la calma. Fuera, el tráfico no cesa en South Bridge Road, entre fachadas de *shophouses* y portadas de templos. Dentro, la clientela se sienta entre la cerámica a disfrutar de un café de filtro o de un postre emplatado. Aunque el local es reciente, las redes sociales ya lo han convertido en una parada conocida del barrio chino.
+Zhang no vende las tazas ni los platos que utiliza para servir las bebidas y los postres, aunque algún cliente se lo pida.
 
-## Cómo llegar a South Bridge Road
+Las obras artesanales expuestas en la tienda sí están a la venta. Algunas descansan sobre antiguas estanterías de madera de Hangzhou y hay otra zona de exposición en el piso superior.
 
-South Bridge Road es una de las vías principales que atraviesan el barrio chino, y se puede llegar a pie desde dos estaciones de metro (MRT):
+## La Cotton Cheesecake
 
-- **Chinatown MRT** (líneas North East y Downtown) es la opción más cómoda si viene desde la zona de Pagoda Street y el mercado callejero de Chinatown (Chinatown Street Market).
-- **Maxwell MRT** (línea Thomson-East Coast) tiene su salida junto al Maxwell Food Centre, en el extremo sur de la calle.
+Zhang creó la Cotton Cheesecake a raíz de un postre parecido que probó en Japón. En diciembre de 2026, The Straits Times la situaba entre las especialidades más vendidas de la casa.
 
-En esta misma calle se alzan algunos de los edificios religiosos más conocidos de Singapur, por lo que resulta fácil incluir la cafetería en un paseo:
+En su reseña de mayo de 2026 para MiddleClass, Rachel Bong describió la Cotton Cheesecake, que le sirvieron envuelta en una gasa de quesería. Le recordó más a un yogur que a una tarta de queso convencional. Apreció un toque ácido y un dulzor muy suave, sin azúcar añadido.
 
-- **Templo de Sri Mariamman** (Sri Mariamman Temple): es el templo hindú más antiguo de Singapur y sobre su entrada se eleva un *gopuram* esculpido.
-- **Mezquita Jamae** (Jamae Mosque): figura entre las primeras mezquitas que se construyeron en la isla.
-- **Templo de la Reliquia del Diente de Buda** (Buddha Tooth Relic Temple): es el gran templo rojo de estilo Tang situado junto a Maxwell.
+En la misma reseña, Bong describió la tarta de matcha y fresas. Cada porción llevaba fresas grandes y frescas y una capa de tarta de queso con matcha, cremosa y ligeramente amarga.
 
-Antes de salir, consulte el número exacto del local. La calle es larga y, entre tantos escaparates, una cafetería pasa fácilmente desapercibida.
+## Café en la barra
 
-## Qué pedir y qué mirar
+En su reseña de mayo de 2026, Bong describió el café preparado a mano con granos procedentes de Hong Kong. También fotografió dos bebidas, el Salted Cocoa Latte y el Black Sesame Vienna.
 
-La gente acude por el café de filtro y los postres. Fíjese en lo que se ofrece en el mostrador al llegar, ya que los productos de temporada y las bebidas pueden variar.
+Desde la barra se ve cómo prepara el personal el café y los postres. Mozmoji abrió el 12 de abril de 2026 con 22 plazas en unos 121 metros cuadrados. Durante la apertura de prueba, en mayo de 2026, Bong advirtió de que la espera podía alargarse porque había pocos asientos y el equipo de tres personas aún se estaba adaptando al trabajo.
 
-Calcule alrededor de una hora, tiempo suficiente para tomar algo, probar un postre y recorrer sin prisa la cerámica de las dos plantas. Si piensa comprar alguna pieza, dedíquele más tiempo: cada obra hecha a mano es distinta, así que conviene tomarlas una a una y revisar el esmalte y la base.
+## La entrada por Temple Street
 
-La cerámica encaja además con una tarde tranquila por el barrio chino. Puede combinar la visita con los templos cercanos o, si prefiere hacer la comida principal en un centro de comida callejera, con un almuerzo en el Maxwell Food Centre.
-
-## Entre piezas de cerámica
-
-La tienda y las mesas comparten el mismo espacio, por lo que conviene tener en cuenta algunas pautas:
-
-- **Trate la cerámica con cuidado.** Si duda ante una pieza frágil, pregunte al personal antes de cogerla y no apoye bolsas sobre las superficies de exposición.
-- **Hable en voz baja.** Muchos clientes vienen buscando tranquilidad, y en dos plantas silenciosas el sonido se propaga con facilidad.
-- **Pida permiso antes de una sesión de fotos larga** en las estanterías de la galería. Hacer una foto rápida del café con el móvil es lo habitual; instalar un trípode entre las vitrinas, no.
-- **Pago:** en las cafeterías de Singapur se suele aceptar tarjeta y PayNow, y no es costumbre dejar propina. Si se aplica un cargo por servicio, figurará en la cuenta.
-- **Reservas:** consulte primero las redes sociales o la ficha del propio Mozmoji para conocer el horario vigente y las normas para sentarse. Las cafeterías nuevas y muy fotografiadas suelen modificar su horario y esas normas durante los primeros meses.
-
-El barrio chino recibe más visitantes los fines de semana que entre semana. Si busca la tranquilidad que dio fama al local, lo más seguro es ir un día laborable.
+La cafetería está en la planta de arriba, en el local #02-01 del 252 de South Bridge Road. Entre por Temple Street.

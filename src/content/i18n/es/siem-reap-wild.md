@@ -1,69 +1,44 @@
 ---
 lang: es
 slug: siem-reap-wild
-srcHash: 'b590e8796f2b'
+srcHash: '7fe704eade52'
 title: 'Wild: guía de viaje de Siem Reap'
-description: En el barrio de Wat Damnak, en la orilla oriental del río Siem Reap, se encuentra Wild, un animado bar conocido por su música en directo y sus cócteles de autor.
-quickAnswer: En el barrio de Wat Damnak, en la orilla oriental del río Siem Reap, se encuentra Wild, un animado bar conocido por su música en directo y sus cócteles de autor. Figura como selección del editor entre los bares de fiesta de la ciudad. Como queda a un corto trayecto en tuk-tuk de Pub Street, combina sin problema con una noche de copas por la zona. Antes de salir, conviene consultar el horario y la política de reservas en los canales oficiales de Wild.
+description: Wild, en Siem Reap, sirve 16 tipos de rollitos de primavera en una casa de madera de estilo jemer, con cócteles propios y un jardín a la luz de las velas.
+quickAnswer: Wild es un restaurante especializado en rollitos de primavera con coctelería propia en Aleah Road, en Wat Damnak, Siem Reap. La degustación camboyana reúne cinco rellenos distintos y la barra ofrece 17 cócteles de creación propia. Por la noche, el jardín se ilumina con velas. Se puede ir sin reserva, pero por la noche suele llenarse, así que conviene reservar por la web del restaurante o por mensaje.
 faq:
-  - q: ¿Dónde está Wild en Siem Reap?
-    a: Se encuentra en el barrio de Wat Damnak, en la orilla oriental del río Siem Reap, lejos del Mercado Viejo y de Pub Street, que están en la orilla occidental. Desde cualquier punto del centro se llega enseguida en tuk-tuk o con un coche de PassApp o Grab.
-  - q: ¿Por qué es conocido Wild?
-    a: Por su música en directo y sus cócteles de autor. Ha sido destacado como selección del editor entre los bares de Pub Street y de fiesta de Siem Reap.
-  - q: ¿Hace falta reservar?
-    a: Antes de ir, consulte los canales oficiales de Wild para saber si hace falta reservar, sobre todo las noches de música en directo o si acude en grupo.
-  - q: ¿Cuál es el horario?
-    a: Los bares nuevos cambian de horario a menudo. Consulte las redes sociales o la web del bar el mismo día de su visita.
-  - q: ¿Qué más hay cerca?
-    a: En el mismo barrio se encuentran la pagoda de Wat Damnak y el Centro de Estudios Jemeres, además de numerosos restaurantes. Pub Street, el Mercado Viejo y el Mercado Nocturno de Angkor quedan a un corto trayecto al otro lado del río.
+  - q: ¿Dónde está exactamente Wild en Siem Reap?
+    a: En una casa tradicional jemer de madera, en Aleah Road, en Wat Damnak.
+  - q: ¿Qué rollitos conviene pedir en la primera visita?
+    a: La degustación camboyana permite probar cinco rellenos, entre ellos mango verde con sal y chile, ensalada de flor de plátano y berenjena con carne.
+  - q: ¿Se puede ir sin reserva?
+    a: Sí, aunque por la noche suele estar completo. El restaurante también aconseja reservar en los periodos festivos de Camboya y de otros países, sobre todo a finales de año.
+  - q: ¿Puedo ir con niños?
+    a: Sí, Wild da expresamente la bienvenida a los niños.
+  - q: ¿Se puede pagar con tarjeta?
+    a: Sí. También aceptan ABA y efectivo en dólares estadounidenses o rieles camboyanos.
 ---
 
-## Al otro lado del río, frente a Pub Street
+En Wild, una ensalada camboyana y un plato de berenjena con carne pueden llegar a la mesa con un aspecto muy parecido. Los dos sirven de relleno para los rollitos de primavera, la especialidad en torno a la que Lorraine y Renaud montaron su restaurante con coctelería. Abrieron el primer Wild en Siem Reap en 2018 y el segundo en Phnom Penh en 2022.
 
-La vida nocturna de Siem Reap gira en torno a un punto concreto. Junto al Mercado Viejo (Old Market) está Pub Street, donde se amontonan los neones, las pizarras de *happy hour* y los altavoces más ruidosos de la ciudad. Casi todos los visitantes acaban allí al menos una noche, recién llegados de una jornada entre templos.
+## Cinco rellenos camboyanos en un plato
 
-Wild, en cambio, queda lejos de esa calle, en el barrio de Wat Damnak, al otro lado del río. Aun así, aparece en las listas de los mejores bares de fiesta de la ciudad y ha sido destacado como selección del editor. Los motivos son sencillos: tiene música en directo y una carta de cócteles con bastante más imaginación que un cubo de dos por uno.
+La cocina cuenta con más de 20 recetas de rollitos. La selección va cambiando, con 16 en carta y uno especial. La degustación camboyana, especialidad de la casa, incluye cinco rollitos de primavera.
 
-Esa combinación da pie a otro tipo de velada. A este bar no se viene a encadenar locales, sino a escuchar a un grupo y a tomar una copa cuyo nombre no se conoce de antemano.
+- **Mango verde:** sazonado con sal y chile.
+- **Flor de plátano:** se prepara en ensalada antes de envolverla.
+- **Amok y chha trob:** dos platos camboyanos que se sirven en rollitos distintos. El chha trob lleva berenjena y carne.
+- **Albahaca sagrada:** se saltea antes de rellenar el rollito.
 
-## El barrio de Wat Damnak
+## Cócteles con ingredientes camboyanos
 
-Wat Damnak es uno de los barrios más conocidos de la orilla oriental. Debe su nombre a la pagoda que se alza en su centro. En ese mismo lugar hubo en su día un palacio real durante el reinado del rey Sisowath. Hoy el recinto del templo acoge el Centro de Estudios Jemeres (Center for Khmer Studies).
+Wild creó sus 17 cócteles de autor con sabores e ingredientes camboyanos. La Khmer Collection incluye Kampot Pirate, Khmer Spritz, Lost on the Silk Road y Mekong Last Light.
 
-Las calles que rodean la pagoda son más tranquilas y frondosas que las del Mercado Viejo. Se han ganado fama de ser la zona de Siem Reap donde abren los restaurantes y bares más ambiciosos. Wild encaja en esa tendencia, y muchos clientes empiezan la noche cenando cerca para luego acercarse a pie.
+Según Wild, la revista Sovrin eligió su local de Siem Reap como mejor coctelería de Camboya en 2018 y 2022.
 
-Si llega antes de que anochezca, merece la pena recorrer sin prisa el recinto de la pagoda. Se trata de un templo en activo, de modo que conviene llevar hombros y rodillas cubiertos.
+## Velas en el jardín y rock and roll camboyano
 
-## Cómo llegar de noche
+El restaurante de Siem Reap ocupa una casa tradicional jemer de madera en Aleah Road, en Wat Damnak. Por la noche, el personal enciende velas por todo el jardín. La lista de reproducción abarca desde los años sesenta hasta hoy y da especial protagonismo al rock and roll camboyano de antaño.
 
-Siem Reap es una ciudad pequeña y ofrece varias alternativas:
+Los niños son bienvenidos y se puede ir sin reserva. Por la noche suele llenarse. Wild recomienda reservar para cenar, para grupos de seis personas o más y durante los periodos festivos de Camboya y de otros países, sobre todo a finales de año.
 
-- **Tuk-tuk:** es la opción habitual. Los conductores esperan a la puerta de la mayoría de los hoteles y en los alrededores de Pub Street. Acuerde la tarifa antes de subir.
-- **Aplicaciones de transporte:** tanto PassApp como Grab funcionan en la ciudad e indican el precio por adelantado, lo que ahorra tener que regatear a altas horas.
-- **A pie:** desde el Mercado Viejo, cruce el río y diríjase hacia el sureste hasta Wat Damnak. El paseo es asumible, pero algunas calles secundarias están mal iluminadas, por lo que es recomendable usar una aplicación de mapas.
-
-Para volver, suele resultar más cómodo pedir un coche por aplicación que intentar parar un tuk-tuk en una calle tranquila.
-
-## Pedir y pagar en la barra
-
-En Camboya circulan dos monedas a la vez. Los precios se expresan en todas partes en dólares estadounidenses, pero el cambio inferior a un dólar suele devolverse en rieles camboyanos. Lleve billetes pequeños de ambas monedas. Algunos bares aceptan tarjeta, aunque es mejor preguntar antes de contar con ello.
-
-La propina no es obligatoria, pero se agradece en los bares frecuentados por turistas. Lo habitual es dejar el cambio en rieles o redondear la cuenta. Consulte la carta o pida al personal la lista de precios vigente.
-
-Con los cócteles de autor, hablar con el barman tiene recompensa. Cuéntele qué suele beber, si lo prefiere dulce o amargo, con ginebra o con ron, y déjese aconsejar. Un saludo con *"sues-dei"* (hola) y un *"aw-kun"* (gracias) se agradecen mucho. Si hay un grupo tocando, baje la voz durante la actuación. Aplaudir entre canción y canción es lo normal.
-
-## Cómo organizar la noche
-
-Wild funciona tanto al principio como al final de la velada:
-
-- **Temprano:** cena en Wat Damnak y, después, cócteles y música en directo mientras el local se va llenando.
-- **Tarde:** una hora de bullicio en Pub Street y una vuelta por el Mercado Nocturno de Angkor (Angkor Night Market) antes de cruzar el río en busca de un ambiente más sosegado.
-- **Junto al río:** los paseos a lo largo del río Siem Reap unen ambas orillas y permiten caminar agradablemente de un sitio a otro.
-
-Vigile la hora si ha reservado el amanecer en Angkor Wat. Las excursiones a los templos suelen salir del hotel antes del alba, y una noche de música en directo casa mal con una recogida a las 4am. Reserve la gran noche de fiesta para una fecha en la que pueda dormir hasta tarde al día siguiente.
-
-## Antes de salir
-
-Wild es un nombre reciente en el panorama de Siem Reap. Los bares de este tipo cambian sus noches temáticas, su programación y su horario con más frecuencia que los clásicos de Pub Street. Consulte las redes sociales oficiales o la web del bar para conocer el horario vigente y la música de esa noche, así como para saber si es posible reservar mesa.
-
-Las noches de música en directo suelen atraer a los grupos más numerosos. Si viene con amigos, lo más seguro para conseguir sitio es enviar un mensaje con antelación.
+Puede reservar en la web de Wild o enviar un mensaje por Facebook Messenger, Telegram o WhatsApp. Se admite el pago con tarjeta y ABA, y en efectivo aceptan tanto dólares estadounidenses como rieles camboyanos.

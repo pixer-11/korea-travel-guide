@@ -1,69 +1,41 @@
 ---
 lang: es
 slug: milan-procaccini
-srcHash: 'de94247241d4'
+srcHash: '51b10e75bc45'
 title: 'Procaccini: dónde comer en Milán'
-description: En Procaccini, un restaurante milanés de reciente apertura y ya con estrella Michelin, el chef Emin Haziri firma una cocina contemporánea y muy personal mientras un pianista toca en directo cada noche.
-quickAnswer: En Procaccini, un restaurante milanés de reciente apertura y ya con estrella Michelin, el chef Emin Haziri firma una cocina contemporánea y muy personal mientras un pianista toca en directo cada noche. Conviene reservar con mucha antelación y confirmar con el propio restaurante la dirección, el horario y las condiciones de la reserva. Más que de una comida rápida, se trata de una cena larga que pide disfrutarse sin prisas.
+description: Procaccini, en Milán, ofrece un menú vegetariano, ocho pases sorpresa en la mesa del chef y una cena a la carta que termina con postre o queso.
+quickAnswer: Procaccini es el restaurante con una estrella Michelin del chef Emin Haziri, en el 33 de Via Giulio Cesare Procaccini, en Milán. En diciembre de 2026 ofrecía un menú degustación vegetariano y una cena a la carta con dos platos salados y postre o queso. La mesa del chef da a la cocina abierta y ofrece un menú sorpresa de ocho pases. El restaurante dispone de una página de reservas en su web.
 faq:
-  - q: ¿Quién es el chef de Procaccini, en Milán?
-    a: La cocina está a cargo del chef Emin Haziri. Su propuesta, contemporánea y personal, le valió al restaurante una estrella Michelin poco después de su apertura.
-  - q: ¿Hace falta reservar en Procaccini?
-    a: Sí, cuente con ello. Al ser un local nuevo y con una estrella Michelin reciente, las mesas de la noche están muy solicitadas. Reserve cuanto antes y confirme los detalles directamente con el restaurante.
-  - q: ¿Hay música en directo en Procaccini?
-    a: Sí. Cada noche toca un pianista en directo, y por eso reservar para cenar es la mejor manera de aprovechar la visita.
-  - q: ¿Cuál es el horario de Procaccini?
-    a: Al reservar, consulte con el restaurante los días y el horario de apertura y confirme también la dirección que figure en la reserva.
-  - q: ¿Hay que dejar propina en Procaccini?
-    a: En Italia la propina no se espera como en Norteamérica. Compruebe si el servicio ya está incluido y tenga en cuenta que en la cuenta aparecerá el coperto (suplemento por cubierto). Dejar algo más por un servicio excelente es opcional.
+  - q: ¿Dónde está Procaccini en Milán?
+    a: En el 33 de Via Giulio Cesare Procaccini. La web oficial del restaurante tiene una página de reservas.
+  - q: ¿Es obligatorio pedir un menú degustación?
+    a: No. En diciembre de 2026, la cena a la carta permitía elegir dos platos salados y terminar con un postre o con quesos.
+  - q: ¿Hay un menú degustación vegetariano?
+    a: Sí. En diciembre de 2026 figuraba Vegetariano junto a los menús Viaggio dello Chef y Contemporaneo.
+  - q: ¿Qué tiene de particular la mesa del chef?
+    a: Se come frente a la cocina abierta y se deja en manos del chef la elección de los ocho pases.
+  - q: ¿Tiene Procaccini una estrella Michelin?
+    a: Consiguió su primera estrella en noviembre de 2025 y la conservó en la Guía Michelin 2027.
 ---
 
-## Una estrella, un chef y un piano
+El chef y copropietario Emin Haziri abrió Procaccini Milano junto con el empresario Paolo Marafioti en junio de 2024. El restaurante obtuvo su primera estrella Michelin en noviembre de 2025 y la conservó en la Guía Michelin 2027. Todas las noches hay música de piano en directo.
 
-En la mayoría de los comedores de Milán, la única banda sonora es el tintineo de los cubiertos. En Procaccini, en cambio, la velada transcurre al son de un piano.
+Una de las especialidades de Haziri es Carbon d’Oro, su interpretación de la carbonara. En diciembre de 2026 también se sirvieron productos del mar de Mazara del Vallo, como la gamba roja con remolacha y limón en salazón.
 
-Se trata de uno de los restaurantes más recientes de la ciudad, y la estrella Michelin le llegó poco después de abrir sus puertas. Al frente de la cocina está el chef Emin Haziri, cuya propuesta es contemporánea y personal: platos que nacen de las ideas de un solo cocinero, no de un repertorio de clásicos regionales. Cada noche hay música en directo, de modo que aquí la cena está pensada para ocupar toda la velada.
+## Elegir entre los menús y la mesa del chef
 
-## Qué significa «cocina personal» en el plato
+En diciembre de 2026, Procaccini ofrecía los menús degustación Viaggio dello Chef y Contemporaneo, además del menú Vegetariano. Podía acompañarlos con un maridaje de vinos por copas.
 
-En los restaurantes milaneses de este nivel, el formato suele importar tanto como la comida. Buena parte de las cocinas con estrella de la ciudad articulan la cena como una sucesión de pases, y algunas ofrecen además platos a la carta. Al reservar en Procaccini, conviene preguntar por el formato del menú.
+Desde la mesa del chef puede observar al equipo en la cocina abierta. El chef elige los ocho pases del menú sorpresa. Según Forbes Italia, el restaurante tiene 75 plazas, incluidas las de la mesa del chef.
 
-Antes de ir, merece la pena plantear al restaurante algunas cuestiones:
+El restaurante está en el 33 de Via Giulio Cesare Procaccini, en Milán. Su web oficial tiene una página de reservas.
 
-- **Formato:** ¿se sirve un menú degustación, una carta o ambas cosas?
-- **Necesidades alimentarias:** las alergias y las peticiones vegetarianas se atienden con mucha más facilidad si se avisan con tiempo.
-- **Vino:** ¿existe la opción de maridaje o hay que pedir por botella o por copa?
-- **Duración:** ¿cuánto suele durar una velada completa?
+## Cena a la carta
 
-Aquí no encontrará ningún plato de los que ya ha visto en cien cartas de trattoria, y precisamente de eso se trata. Cuando un chef define su cocina como personal, el menú evoluciona con él. Tome lo que lea en internet como una simple instantánea.
+En diciembre de 2026, la cena a la carta permitía elegir dos platos salados y terminar con un postre o con quesos. Entre las opciones figuraban el solomillo Rossini y la lubina con escarola y bergamota.
 
-## Cómo conseguir mesa
+## Linguine, rodaballo y Primo Peccato
 
-Nada llena tan rápido un restaurante milanés como una estrella Michelin recién estrenada. Las mesas de la noche son las primeras en agotarse, y los fines de semana se completan antes que los días laborables. Si sus fechas ya están cerradas, reserve antes de emprender el viaje. No cuente con conseguir mesa sin reserva.
+En su reseña de diciembre de 2026, Scatti di Gusto describió también un plato de pasta con la misma gamba roja de Mazara. Los linguine se servían con una salsa elaborada con champán y setas.
 
-Confirme los días y el horario de apertura al hacer la reserva. Compruebe también la dirección que figure en la confirmación. Aunque el nombre del local evoca la Via Procaccini, una larga calle de la ciudad, guíese por la dirección que le facilite el restaurante y no por su nombre.
-
-Por la noche, el metro, los tranvías y las aplicaciones de taxi de Milán llegan sin dificultad a la mayoría de los barrios con buena oferta gastronómica. Cuando tenga la dirección, planifique el trayecto y deje algo de margen. Llegar con prisas y nervios no es el mejor comienzo para una cena que invita a escuchar con calma.
-
-## Cenar al ritmo de la sala
-
-En Milán se cena más tarde de lo que muchos visitantes imaginan. Reservar hacia las ocho o algo después encaja con el ritmo de la ciudad. El piano es un motivo más para preferir un turno de noche a uno temprano y apresurado.
-
-En cuanto a la vestimenta, vista como lo haría en cualquier restaurante con estrella de una capital de la moda: con un estilo cuidado y elegante, aunque no necesariamente formal. Si el restaurante tiene código de vestimenta, se lo indicarán al reservar.
-
-## Pagar y dejar propina a la milanesa
-
-La cuenta en un restaurante de Milán funciona de forma algo distinta que en Londres o Nueva York. Esto es lo que conviene saber antes de que llegue a la mesa.
-
-- **Coperto:** muchos restaurantes italianos cobran un suplemento por comensal en concepto de cubierto. Es algo habitual y aparece en la carta o en la cuenta, así que no se trata de ningún error.
-- **Propina:** no se espera como en Norteamérica. A veces el servicio ya está incluido, de modo que revise la cuenta. Redondear o dejar algo más por un servicio excelente es un detalle amable, nunca una obligación.
-- **Tarjetas:** los restaurantes de categoría de Milán aceptan tarjeta con toda normalidad. Cuando quiera pagar, pida la cuenta (*il conto, per favore*). El personal no la traerá sin que se solicite, porque meter prisa a los comensales se considera una descortesía.
-- **Precios:** al tratarse de una cena con estrella Michelin, cuente con situarse en la franja más alta de la gastronomía de la ciudad. Consulte los precios vigentes en los canales oficiales del restaurante al reservar.
-
-Unas pocas palabras en italiano abren muchas puertas. Un *buonasera* al llegar y un *grazie, era tutto buonissimo* al despedirse siempre se agradecen, incluso en una sala cuyo personal pasa al inglés con total soltura.
-
-## Una velada en torno a la cena
-
-Una cena larga con música en directo funciona mejor como plato fuerte del día que encajada entre una visita y otra. Muchos comensales empiezan con un aperitivo, el ritual milanés del primer tramo de la tarde que consiste en tomar una copa acompañada de pequeños bocados. Lo sirven bares de toda la ciudad durante la hora o las dos horas previas a la cena.
-
-Procure que el resto de la jornada sea tranquilo. Dedique la mañana al Duomo o a la Pinacoteca de Brera, tómese la tarde con calma y llegue con apetito. Los menús tipo degustación suelen alargarse, así que, si la cena termina tarde, tenga a mano en el móvil una aplicación de taxi para la vuelta.
+El rodaballo se servía con salsa beurre blanc al estragón y chutney agridulce. De postre, el pastelero Fabrizio Di Palma combinaba manzana Annurca, kéfir y praliné de avellana en su Primo Peccato.

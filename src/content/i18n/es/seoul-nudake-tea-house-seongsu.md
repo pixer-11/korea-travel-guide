@@ -1,72 +1,41 @@
 ---
 lang: es
 slug: seoul-nudake-tea-house-seongsu
-srcHash: '728a1c23c4ad'
+srcHash: '40ca2809d3ac'
 title: 'NUDAKE Tea House (Seongsu): guía de viaje de Seúl'
-description: NUDAKE Tea House (Seongsu) es la propuesta de té de la conocida marca de postres, que en 2026 se trasladó a un espacio propio en la 5.ª planta de su edificio en Seongsu-dong, Seúl.
-quickAnswer: NUDAKE Tea House (Seongsu) es la propuesta de té de la conocida marca de postres, que en 2026 se trasladó a un espacio propio en la 5.ª planta de su edificio en Seongsu-dong, Seúl. La parada más cercana es la estación de Seongsu, en la línea 2. Antes de ir, conviene consultar el horario y las condiciones de reserva del nuevo local en los canales oficiales de NUDAKE. Al tratarse de un espacio nuevo y muy popular, cuente con encontrar bastante gente.
+description: NUDAKE Tea House en Seongsu combina 12 tés con postres en la quinta planta de HAUS NOWHERE SEOUL. Puede apuntarse a la lista de espera allí o por la aplicación.
+quickAnswer: NUDAKE Tea House (Seongsu) sirve tés aromatizados y postres pensados para acompañarlos en la quinta planta de HAUS NOWHERE SEOUL, en el 433 de Ttukseom-ro, Seongdong-gu. Puede elegir entre 12 tés. Entre los postres hay una tarta de manzana caliente con helado y un surtido de nueve dulces en miniatura. Puede apuntarse a la lista de espera en la aplicación Catch Table o en persona en la quinta planta. Desde la salida 3 de la estación de Seongsu, de la línea 2, se tarda unos 13 minutos a pie.
 faq:
-  - q: ¿Cuál es la estación de metro más cercana a NUDAKE Tea House en Seongsu?
-    a: La estación de Seongsu, en la línea 2. Las salidas 3 y 4 dan a la zona principal de cafeterías. Otra opción es la estación de Seoul Forest, en la línea Suin-Bundang.
-  - q: ¿Hace falta reservar en NUDAKE Tea House?
-    a: En 2026, el salón de té se trasladó a su nuevo espacio de la 5.ª planta, así que, antes de ir, consulte el Instagram oficial de NUDAKE y la aplicación Catch Table para ver si hay reservas o lista de espera.
-  - q: ¿Cuál es el horario?
-    a: Consulte el horario del nuevo espacio en los canales oficiales de NUDAKE el mismo día de su visita.
-  - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para el salón de té basta con una hora, más o menos. Seongsu bien merece medio día, así que puede añadir Seoul Forest, la calle de los zapatos y las tiendas efímeras de Yeonmujang-gil.
-  - q: ¿Se puede pagar con tarjeta? ¿Hay que dejar propina?
-    a: En todo Seongsu se paga habitualmente con tarjeta o con el móvil. En Corea no se acostumbra a dejar propina.
+  - q: ¿Dónde está NUDAKE Tea House (Seongsu)?
+    a: En la quinta planta de HAUS NOWHERE SEOUL, en el 433 de Ttukseom-ro, Seongdong-gu. Calcule unos 13 minutos a pie desde la salida 3 de la estación de Seongsu, de la línea 2.
+  - q: ¿Puedo conseguir mesa sin la aplicación?
+    a: Sí. Puede apuntarse en persona a la lista de espera en la quinta planta. La otra opción es hacerlo a través de la aplicación Catch Table.
+  - q: ¿Qué té tiene sabor a fruta?
+    a: Peach Rosie tiene notas de melocotón, albaricoque y rosa. Si prefiere los cítricos, Blue Monk combina bergamota con coco y hierbabuena.
+  - q: ¿Puedo hacer fotos dentro?
+    a: Puede hacer fotos para uso personal. Están prohibidas las sesiones de fotografía y vídeo con fines comerciales.
+  - q: ¿Cómo se puede pagar?
+    a: NUDAKE acepta tarjetas de crédito y efectivo en wones surcoreanos, además de WeChat Pay, Alipay, Apple Pay y KakaoPay.
 ---
 
-## Un salón de té cinco plantas por encima de Seongsu
+NUDAKE Tea House (Seongsu) se especializa en tés aromatizados y postres pensados para acompañarlos. Según NUDAKE, hay 12 variedades de té que se sirven en teteras de diseño singular. La marca pertenece a IICOMBINED, la empresa responsable de las gafas de Gentle Monster y los perfumes de Tamburins.
 
-Aquí, subir por la escalera o en ascensor ya forma parte de la visita. En 2026, NUDAKE retiró su propuesta de té del nivel de la calle y la llevó a la 5.ª planta, en un traslado que coincidió con una renovación completa de la cafetería. Antes de sentarse, el visitante deja atrás una calle de talleres de ladrillo y tiendas con persianas metálicas.
+## Cómo elegir entre Blue Monk y Peach Rosie
 
-Esa altura es precisamente lo que lo distingue. En Seongsu, la mayoría de las cafeterías se disputan la clientela a pie de calle, con colas en la acera y escaparates de cristal que dan a la calzada. Un salón de té propio en una planta alta parece apartado del barrio que lo mantiene lleno, aunque forme parte de él.
+Blue Monk es un té pu-erh que combina el aroma cítrico de la bergamota con la suavidad del coco y el frescor de la hierbabuena. Peach Rosie es un té blanco en el que predomina el suave dulzor del melocotón, con notas delicadas de albaricoque y rosa.
 
-## Por qué NUDAKE atrae a tanta gente
+De postre, Beauty & Beast combina una tarta caliente de manzana y nueces pecanas con helado de vainilla. La colección Petit Fours de NUDAKE reúne nueve postres en miniatura.
 
-NUDAKE es la marca de repostería vinculada al grupo Gentle Monster. Se hizo famosa por tratar la pastelería como si fuera una instalación artística: sus pasteles oscuros y escultóricos se emplatan con el esmero que casi todo el mundo reserva para las obras de una galería. En el salón de té, esa misma filosofía centrada en el diseño se aplica a un formato más sosegado.
+## La lista de espera de la quinta planta
 
-Antes de ir, revise las últimas publicaciones de la marca. Este tipo de propuestas cambia lo que ofrece según la temporada, y es posible que un salón de té recién reabierto todavía esté ajustando su carta.
+Apúntese a la lista de espera en la aplicación Catch Table o en persona en el salón de té de la quinta planta. NUDAKE también admite reservas por separado para su zona privada a través de Catch Table.
 
-## Cómo llegar a Seongsu-dong
+El salón de té y la tienda de regalos tienen horarios de apertura distintos. La tienda abre una hora antes que el salón, por lo que es posible entrar en el edificio antes de que empiece el servicio de té en mesa.
 
-Lo más sencillo es la línea 2. Bájese en la **estación de Seongsu** (Seongsu Station) y en pocos minutos a pie estará en pleno barrio de cafeterías. Las salidas 3 y 4 dan al lado donde más se concentran las antiguas fábricas reconvertidas y las tiendas insignia.
+Se puede pagar con tarjeta de crédito o en efectivo en wones surcoreanos. También se admiten WeChat Pay y Alipay, además de Apple Pay y KakaoPay.
 
-Otras alternativas:
+## Dentro de HAUS NOWHERE SEOUL
 
-- **Estación de Seoul Forest** (línea Suin-Bundang): resulta práctica si viene desde Wangsimni o desde el extremo oriental de Gangnam.
-- **Estación de Ttukseom** (línea 2): está una parada al oeste y le conviene si quiere empezar el día paseando por el parque Seoul Forest.
-- **Taxi**: enséñele al conductor la dirección en coreano que aparece en Naver Map o KakaoMap, porque las indicaciones de Google Maps no son fiables en Corea.
+El edificio abrió en septiembre de 2025. En un artículo publicado el 8 de septiembre de 2025, Vogue destacó el salón de té de la quinta planta como el espacio más llamativo del edificio. Allí entrevistó al fundador, Hankook Kim. En la decoración original, unas cortinas verdes colgaban del techo de hormigón visto y dirigían la mirada hacia una escultura robótica en el centro de la sala. Puede hacer fotos para uso personal, pero están prohibidas las sesiones de fotografía y vídeo con fines comerciales.
 
-## Reservas, pagos y cómo conseguir mesa
-
-Con un traslado reciente en 2026 y un nombre tan conocido, no faltará gente con ganas de entrar. Lo primero es averiguar si NUDAKE admite reservas para el Tea House o si solo atiende a quienes llegan sin cita. Lo más probable es que esa información se publique en su Instagram oficial. Muchos locales de Seúl gestionan reservas y listas de espera a través de **Catch Table**, así que consulte también esa aplicación.
-
-Así suelen funcionar las cosas en Seúl:
-
-- **Las listas de espera son digitales.** Si hay una tableta en la entrada, introduzca un número de teléfono coreano o apúntese desde la aplicación; después puede dar una vuelta por las tiendas cercanas hasta que le avisen.
-- **Se paga con tarjeta.** En casi todo Seongsu se aceptan tarjetas sin contacto y pagos con el móvil, y nadie espera que pague en efectivo.
-- **No se deja propina.** El importe de la cuenta es lo que se paga.
-- **Hacer fotos es lo habitual.** Los espacios de diseño de Seongsu están pensados para fotografiarse. Aun así, sea breve y no moleste a las mesas vecinas, sobre todo en un salón de té concebido para transmitir calma.
-- **Para pedir.** Basta con señalar la carta y decir «*igeo juseyo*» («esto, por favor»).
-
-Si no tiene reserva, llegar poco después de la apertura suele ser mejor que enfrentarse a la avalancha de la tarde, cuando se llenan las cafeterías más conocidas de Seongsu. Los fines de semana, todo el barrio se abarrota de visitantes que vienen a pasar el día.
-
-## Cómo aprovechar el resto del día en Seongsu
-
-Dedique alrededor de una hora al salón de té y reserve el resto de la jornada para el barrio. Seongsu-dong fue en su día una zona de talleres de calzado y pequeñas fábricas, y muchos de aquellos edificios albergan hoy tiendas conceptuales, galerías y establecimientos efímeros que se renuevan de un mes a otro.
-
-En los alrededores:
-
-- **Seoul Forest**: un gran parque con recintos de ciervos y senderos junto al río, a un corto paseo hacia el oeste.
-- **La calle de los zapatos de Seongsu**: cerca de la estación, todavía conserva algunos de los antiguos talleres de calzado artesanal en activo.
-- **Tiendas efímeras** de Yeonmujang-gil: en esta callejuela las marcas ponen a prueba sus lanzamientos. Como cambian sin cesar, lo mejor es recorrerla sin rumbo fijo.
-- **Parque Ttukseom Hangang**: ideal para terminar el día viendo el atardecer junto al río Han.
-
-## Antes de salir
-
-Que la visita salga bien depende de dos cosas. La primera es el horario del nuevo espacio de la 5.ª planta. La segunda es saber si admite reservas. Compruebe ambas cuestiones el mismo día en los canales oficiales de NUDAKE.
-
-Lleve un teléfono con Naver Map o KakaoMap instalado y llegue con algo de paciencia. Es poco probable que un sábado reine la tranquilidad en el nuevo local de una marca por la que la gente viaja expresamente hasta Seongsu.
+La dirección es el 433 de Ttukseom-ro, en Seongdong-gu, Seúl. Desde la salida 3 de la estación de Seongsu, de la línea 2, calcule unos 13 minutos a pie hasta HAUS NOWHERE SEOUL.

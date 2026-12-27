@@ -1,53 +1,43 @@
 ---
 lang: es
 slug: phnom-penh-iza-rosewood-phnom-penh
-srcHash: '7b451d7dcf23'
+srcHash: '3c25e4db6c49'
 title: 'Iza (Rosewood Phnom Penh): dónde comer'
-description: Iza es el restaurante japonés de alta cocina del Rosewood Phnom Penh, situado en lo más alto de la Vattanac Capital Tower, en el bulevar Monivong.
-quickAnswer: Iza es el restaurante japonés de alta cocina del Rosewood Phnom Penh, situado en lo más alto de la Vattanac Capital Tower, en el bulevar Monivong. Todo gira en torno a un chef con un dominio serio de la técnica japonesa, lo que ha convertido a Iza en una de las mesas de lujo más destacadas de la capital, más que en un sitio de paso informal. Conviene reservar con antelación a través del hotel y confirmar el horario y la disponibilidad de mesa antes de ir, ya que los horarios de los restaurantes de alta cocina de los hoteles Rosewood cambian según la temporada.
+description: 'Iza, en Rosewood Phnom Penh, reúne tres cocinas japonesas: parrilla de carbón, sushi y fideos. El chef también propone menús de siete y diez pases.'
+quickAnswer: Iza es una izakaya japonesa en la planta 37 del Rosewood Phnom Penh, en Vattanac Capital Tower, 66 de Monivong Boulevard, en Wat Phnom, distrito de Daun Penh. Sus tres cocinas se dedican a la parrilla de carbón, al sushi y al sashimi, y a los fideos. Puede pedir a la carta o elegir un omakase de siete o diez platos. Reserve en la web del hotel o por teléfono. El código de vestimenta es «smart casual».
 faq:
-  - q: ¿Cómo reservo una mesa en Iza?
-    a: Lo mejor es contactar directamente con el Rosewood Phnom Penh, por teléfono o a través de la web del hotel, en lugar de usar una aplicación de reservas externa. Los restaurantes de alta cocina de hotel como este suelen tener aforo limitado, así que conviene reservar con antelación, sobre todo para las noches de fin de semana.
-  - q: ¿Dónde está exactamente Iza?
-    a: Se encuentra dentro del Rosewood Phnom Penh, que ocupa los pisos superiores de la Vattanac Capital Tower, en el bulevar Monivong, uno de los edificios más altos y reconocibles de la ciudad.
-  - q: ¿Qué tipo de comida sirve Iza?
-    a: Alta cocina japonesa a cargo de un chef reconocido por su dominio auténtico de la técnica japonesa, lo que lo sitúa como una opción de lujo y no como un local informal de sushi o ramen.
-  - q: ¿Es caro Iza?
-    a: Como restaurante de alta cocina de hotel, se sitúa en el segmento alto de la oferta gastronómica de Phnom Penh. Conviene consultar con el hotel la carta y los precios vigentes al reservar.
-  - q: ¿Cómo llego sin coche?
-    a: Lo más sencillo es ir en tuk-tuk o con una aplicación de transporte. Es mejor decirle al conductor 'Rosewood Phnom Penh' en lugar del nombre propio de la torre, ya que es la referencia que reconocen la mayoría de los conductores y el personal de seguridad del edificio.
+  - q: ¿Dónde está exactamente Iza (Rosewood Phnom Penh)?
+    a: En la planta 37 de Vattanac Capital Tower, en el 66 de Monivong Boulevard, en Wat Phnom, distrito de Daun Penh.
+  - q: ¿Es obligatorio pedir el omakase?
+    a: No. Puede pedir a la carta platos de la parrilla, de la barra de sushi o de la cocina de fideos. El omakase consta de siete o diez platos.
+  - q: ¿Dónde puedo sentarme para ver cómo cocinan?
+    a: Hay asientos en la barra que da a la parrilla de carbón de la cocina abierta. El sushi tiene su propia barra.
+  - q: ¿Cómo se reserva mesa?
+    a: El botón de reservas de la página de Iza en la web de Rosewood le lleva a SevenRooms. También puede reservar por teléfono.
+  - q: ¿Cómo hay que ir vestido?
+    a: El restaurante pide un estilo informal pero arreglado, lo que denomina «smart casual».
 ---
 
-## Qué es Iza en realidad
+El centro de Iza lo ocupa una cocina abierta con un fuego de carbón y una fila de asientos en la barra. Esta izakaya japonesa del Rosewood Phnom Penh tiene tres cocinas. Además de la parrilla, hay una dedicada al sushi y al sashimi y otra a los fideos.
 
-Iza se encuentra dentro del Rosewood Phnom Penh, el hotel que ocupa los pisos superiores de la Vattanac Capital Tower, en el bulevar Monivong. Se trata de un restaurante japonés de alta cocina, no del lounge del lobby del hotel ni de un izakaya informal donde pedir un bol rápido. Lo que atrae aquí es la precisión técnica: el corte del cuchillo, el dashi, esa disciplina plato a plato que distingue a un chef japonés formado de verdad de una carta de fusión que solo toma prestadas palabras japonesas.
+## Tres cocinas para elegir
 
-Esa distinción importa en Phnom Penh, donde la autenticidad de los restaurantes japoneses varía mucho. Iza se ha labrado su nombre precisamente por el dominio técnico de su chef, y por eso se le menciona junto a los mejores restaurantes de lujo de la ciudad, y no junto a las mejores opciones de sushi económico.
+La especialidad de la parrilla es el robata-yaki, la técnica japonesa de asar sobre carbón. El espacio se organiza en torno a un irori, un hogar de carbón japonés. Si le interesa ver trabajar a los cocineros, pida un asiento en la barra frente al fuego.
 
-## Por qué destaca en Phnom Penh
+La barra de sushi está separada de la que da a la parrilla de carbón. Entre las bebidas destaca la selección de sake.
 
-La escena gastronómica de alta cocina de Phnom Penh es pequeña si se compara con la de Bangkok o Singapur, así que un restaurante de hotel con verdadera profundidad culinaria destaca enseguida. La reputación de Iza se apoya menos en el espectáculo y más en el oficio: es el tipo de comida donde la técnica es la protagonista, no las vistas ni la carta de vinos.
+## Siete o diez platos
 
-Estar dentro del Rosewood también condiciona la experiencia. Hay que esperar los estándares de servicio, el diseño de sala y el ritmo propios de un hotel internacional de cinco estrellas, y no los de un restaurante independiente liderado por un chef con sus propias particularidades y horarios.
+Puede pedir a la carta platos de la parrilla, de la barra de sushi y de la cocina de fideos. Con el omakase, el chef elige los platos y usted decide entre un menú de siete pases y otro de diez. Al frente de los fogones de Iza está Teerapat Kaewphirom, natural de Phuket, en Tailandia.
 
-- Ubicación: Rosewood Phnom Penh, Vattanac Capital Tower, bulevar Monivong
-- Cocina: alta cocina japonesa
-- Conocido por: un chef con gran dominio de la técnica japonesa
-- Contexto: uno de los restaurantes de lujo más destacados de la ciudad
+Al mediodía, Iza ofrece varios tipos de bento, la comida japonesa que se sirve en una caja para llevar.
 
-## Cómo reservar mesa en Iza
+## Una barra en la planta 37
 
-Hay que tratarlo como cualquier restaurante de alta cocina de hotel: la reserva es la norma, no un trámite secundario. Los hoteles Rosewood suelen gestionar las reservas de restaurante a través de su conserjería o de la web del hotel, y una sala de estilo degustación japonesa como esta llena primero sus limitadas mesas las noches de fin de semana.
+Bond Design Studio diseñó el restaurante en torno a la parrilla abierta. Iza figuraba entre los restaurantes que Rosewood presentó al anunciar la apertura de su hotel de Phnom Penh el 12 de febrero de 2018.
 
-- Llame o escriba directamente al Rosewood Phnom Penh para reservar
-- Pregunte por el código de vestimenta, ya que la alta cocina del hotel en la torre tiende a un estilo entre smart-casual y formal
-- Confirme antes de ir los días de apertura y los horarios de mesa vigentes, ya que los horarios de los restaurantes de hotel cambian según la temporada y la disponibilidad de personal
-- Si tiene restricciones alimentarias, menciónelas al reservar y no en la mesa, algo habitual en las cartas japonesas de formato degustación
+Para reservar, pulse el botón de la página de Iza en la web del hotel. Se abrirá el calendario de reservas de SevenRooms. También puede reservar por teléfono. El código de vestimenta es informal pero arreglado.
 
-## Cómo llegar a la Vattanac Capital Tower
+## Cómo llegar al Rosewood Phnom Penh
 
-La torre es uno de los edificios más altos de Phnom Penh, difícil de pasar por alto en el bulevar Monivong, cerca de la zona del centro que da al río Bassac. Lo mejor es llegar en tuk-tuk o con una aplicación de transporte, en lugar de intentar buscar aparcamiento por cuenta propia en una torre de oficinas de alta seguridad.
-
-Dé al conductor directamente el nombre del hotel, ya que Rosewood Phnom Penh es la referencia que la mayoría de los conductores y del personal de seguridad reconocerán, más que el nombre propio de la torre. La seguridad de los edificios de oficinas en Camboya puede ser estricta, así que conviene calcular unos minutos extra para pasar el control del lobby y llegar a los ascensores privados del hotel.
-
-Conviene combinar la visita con el otro atractivo de la torre: el bar de la azotea del Rosewood se encuentra justo encima, por lo que algunos visitantes toman antes una copa arriba y luego bajan a cenar a Iza, aunque conviene confirmar con el hotel si ese plan encaja con la hora de su reserva.
+El Rosewood Phnom Penh se encuentra en Vattanac Capital Tower, en el 66 de Monivong Boulevard, en Wat Phnom, distrito de Daun Penh. Iza está en la planta 37. La estación de tren queda al sur del hotel, a una distancia que se puede recorrer a pie.

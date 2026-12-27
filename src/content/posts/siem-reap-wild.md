@@ -1,25 +1,25 @@
 ---
 title: 'Wild: Siem Reap Travel Guide'
-description: Wild is a buzzy bar in Siem Reap's Wat Damnak area, on the east side of the Siem Reap River, known for live music and creative cocktails.
+description: Wild in Siem Reap serves 16 kinds of spring roll and a special in a Khmer wooden house, with original cocktails and a candlelit garden.
 country: Cambodia
 region: Siem Reap
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - siem reap
-  - new & trending
-quickAnswer: Wild is a buzzy bar in Siem Reap's Wat Damnak area, on the east side of the Siem Reap River, known for live music and creative cocktails. It's an editor's pick among the town's party bars and sits a short tuk-tuk ride from Pub Street, so it pairs easily with a night on the strip. Check Wild's own channels for opening hours and booking policies before you head out.
+  - local restaurant
+quickAnswer: Wild is a spring-roll restaurant and cocktail bar on Aleah Road in Wat Damnak, Siem Reap. Its Cambodian tasting set brings together five different fillings, and the bar makes 17 cocktails of its own. In the evening the garden is lit by candles. Walk-ins are welcome, but evenings often fill up, so reserve on the restaurant's website or by message.
 faq:
-  - q: Where is Wild in Siem Reap?
-    a: It's in the Wat Damnak area, on the east side of the Siem Reap River, away from the Old Market and Pub Street on the west bank. A tuk-tuk or a PassApp or Grab ride gets you there quickly from anywhere in the centre.
-  - q: What is Wild known for?
-    a: Live music and creative cocktails. It's been picked out as an editor's pick among Siem Reap's pub street and party bars.
-  - q: Do I need to book?
-    a: Check Wild's official channels to see whether you need to book, especially on live-music nights or if you're coming as a group.
-  - q: What are the opening hours?
-    a: Newer bars often change their opening hours. Check the bar's social media or website on the day you plan to visit.
-  - q: What else is nearby?
-    a: Wat Damnak pagoda and the Center for Khmer Studies are in the same neighbourhood, along with plenty of restaurants. Pub Street, the Old Market and the Angkor Night Market are a short ride across the river.
+  - q: Where exactly is Wild in Siem Reap?
+    a: It's in a traditional Khmer wooden house on Aleah Road in Wat Damnak.
+  - q: Which spring rolls should I order first?
+    a: The Cambodian tasting set gives you five to try, including green mango with chilli and salt, banana blossom salad and aubergine with meat.
+  - q: Can I come without a reservation?
+    a: Yes, though the restaurant often fills up in the evening. It also recommends booking over local and international holidays, especially towards the end of the year.
+  - q: Can I bring children?
+    a: Yes, Wild expressly welcomes children.
+  - q: Can I pay by card?
+    a: Yes. Wild also accepts ABA and cash in US dollars or Cambodian riels.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/4638997_OPRm1i_e8cfLlpj5MkMNzBFEXXR9__cgwcvOhjCMLiE.jpg
@@ -29,54 +29,30 @@ heroImage:
   focus:
     x: 85
     'y': 45
+updatedDate: '2026-12-27'
 ---
 
-## Across the river from Pub Street
+At Wild, a Cambodian salad and a dish of aubergine cooked with meat can arrive at the table in much the same shape. Both are fillings for spring rolls, the dish around which Lorraine and Renaud built their restaurant and cocktail bar. They opened the first Wild in Siem Reap in 2018 and a second in Phnom Penh in 2022.
 
-Siem Reap's nightlife has a centre of gravity. Pub Street, by the Old Market, is where the neon, the happy-hour boards and the loudest speakers in town pile up together. Most visitors fresh from a day at the temples end up there at least once.
+## Five Cambodian fillings on one plate
 
-Wild sits away from that strip, in the Wat Damnak area across the river. It still turns up on lists of the town's best party bars, and it has been singled out as an editor's pick. The reasons are simple: live music and a cocktail list built with more imagination than a two-for-one bucket.
+The kitchen has more than 20 spring-roll recipes to draw on. The selection changes, with 16 on the menu at a time and one extra as a special. The signature Cambodian tasting set includes five spring rolls.
 
-That combination makes it a different kind of evening. You come here for a band and a drink you can't name in advance, not for a pub crawl.
+- **Green mango:** seasoned with salt and chilli.
+- **Banana blossom:** a salad wrapped up as a spring roll.
+- **Amok and chha trob:** two Cambodian dishes used as fillings. Chha trob combines aubergine and meat.
+- **Holy basil:** stir-fried before it goes into the roll.
 
-## The Wat Damnak side of town
+## Cocktails with Cambodian ingredients
 
-Wat Damnak is one of the best-known neighbourhoods on the east bank. It takes its name from the pagoda at its centre. That site once held a royal palace under King Sisowath, and the temple grounds now house the Center for Khmer Studies.
+Wild created all 17 of its signature cocktails using Cambodian flavours and ingredients. The Khmer Collection includes Kampot Pirate, Khmer Spritz, Lost on the Silk Road and Mekong Last Light.
 
-The streets around the pagoda are quieter and leafier than the Old Market. They have earned a reputation as the part of Siem Reap where the more ambitious restaurants and bars open. Wild fits that pattern, and a lot of people start the night with dinner nearby and walk over afterwards.
+According to Wild, Sovrin Magazine named its Siem Reap restaurant Cambodia's best cocktail bar in 2018 and 2022.
 
-If you arrive before dark, the pagoda grounds are worth a slow loop. Dress for a working temple: shoulders and knees covered.
+## Candlelight and Cambodian rock 'n' roll
 
-## Getting there after dark
+The Siem Reap restaurant occupies a traditional Khmer wooden house on Aleah Road in Wat Damnak. In the evening the staff light candles across the garden. The recorded playlist reaches back to the 1960s, with a particular fondness for old Cambodian rock 'n' roll.
 
-Siem Reap is small, so you have options:
+Children and walk-ins are welcome. Evening tables often fill up, so Wild recommends booking ahead for dinner, for groups of six or more and during Cambodian and international holidays, especially at the end of the year.
 
-- **Tuk-tuk:** the default. Drivers wait outside most hotels and around Pub Street. Agree the fare before you climb in.
-- **Ride-hailing apps:** PassApp and Grab both work in town and show the fare up front. That saves a negotiation late at night.
-- **On foot:** from the Old Market, cross the river and head south-east into Wat Damnak. It's a manageable walk, but some side streets are poorly lit, so use a map app.
-
-Going home, a ride from an app is usually easier than flagging a tuk-tuk on a quiet street.
-
-## Ordering and paying at the bar
-
-Cambodia's money works in two currencies at once. US dollars are used everywhere for prices, while change under a dollar often comes back in Khmer riel. Carry small notes in both. Some bars take cards, so ask before you rely on one.
-
-Tipping isn't required, but it is appreciated in bars that serve tourists. Leaving the riel change or rounding up is the usual approach. Check the menu or ask the bar staff for current prices.
-
-With creative cocktails, it pays to talk to the bartender. Say what you usually drink, sweet or bitter, gin or rum, and let them steer you. A greeting of *"sues-dei"* (hello) and *"aw-kun"* (thank you) goes a long way. If a band is playing, keep your conversation down during the set. Clapping between songs is normal.
-
-## Building a night around it
-
-Wild works as either end of the evening:
-
-- **Early:** dinner in Wat Damnak, then cocktails and the band while the room fills.
-- **Late:** an hour of noise on Pub Street and a look round the Angkor Night Market, then cross the river for something less frantic.
-- **Riverside:** the walkways along the Siem Reap River link the two banks, a pleasant stroll between stops.
-
-Watch the clock if you've booked an Angkor Wat sunrise. Temple tours usually leave the hotel before dawn, and a night of live music and a 4am pickup don't mix well. Plan your big night for an evening with a lie-in after it.
-
-## Before you head out
-
-Wild is a newer name on the Siem Reap scene. Bars like this change their nights, line-ups and hours more often than the old Pub Street fixtures. Check the bar's official social media or website for current opening times, the night's music and whether you can book a table.
-
-Live-music nights tend to draw the biggest groups. If you're coming with friends, a message ahead is the safest way to get somewhere to sit.
+Book on Wild's own website or send a message via Facebook Messenger, Telegram or WhatsApp. You can pay by card or ABA, and if you're carrying cash, the restaurant takes both US dollars and Cambodian riels.

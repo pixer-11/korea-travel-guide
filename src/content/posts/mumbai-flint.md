@@ -1,25 +1,25 @@
 ---
 title: 'Flint: Mumbai Travel Guide'
-description: Flint is chef Rahul Akerkar and Jaydeep Mukherjee's fire-and-smoke all-day café tucked inside the NCPA complex in Nariman Point, Mumbai.
+description: Flint is a grill-led café at Mumbai’s NCPA Gate 2. Go before noon for crab-cake eggs Benedict, or try the grilled papaya with burrata.
 country: India
 region: Mumbai
 category: trendy
 pubDate: '2026-08-19'
 tags:
   - mumbai
-  - new & trending
-quickAnswer: Flint is chef Rahul Akerkar and Jaydeep Mukherjee's fire-and-smoke all-day café tucked inside the NCPA complex in Nariman Point, Mumbai. Go for the Flint Eggs Benny on spicy crab cakes and a Picante cocktail made with ambada leaves. It's a newer, buzzy opening, so confirm hours and book a table before heading over, especially if you're pairing the meal with an NCPA show.
+  - trendy cafe
+quickAnswer: Flint is a café specialising in grilled dishes on the ground floor at Gate 2 of the NCPA, on NCPA Marg in Nariman Point, Mumbai. Time Out recommended the crab-cake eggs Benedict in June 2026, when breakfast finished at noon. For a later meal, the menu also covers pasta, burgers and seafood. Book by phone.
 faq:
-  - q: Where exactly is Flint located?
-    a: Inside the NCPA (National Centre for the Performing Arts) complex at Nariman Point, South Mumbai, close to Marine Drive.
-  - q: What's the signature dish to order?
-    a: The Flint Eggs Benny (poached eggs served on spicy crab cakes instead of a muffin) is the dish most people mention.
-  - q: Do I need a reservation?
-    a: The restaurant has recently become popular, so it's worth calling ahead to ask whether you need a reservation, especially around NCPA show times.
-  - q: Can I combine a visit with an NCPA show?
-    a: Yes, that's one of the best reasons to go. Flint sits inside the same complex as the Tata Theatre and Jamshed Bhabha Theatre, so it works well as a pre- or post-show meal.
-  - q: How do I get there without a car?
-    a: Churchgate railway station is the closest, a short auto or cab ride from NCPA's gates; Mumbai Central is the nearest long-distance rail hub.
+  - q: Which entrance should I use for Flint?
+    a: Head for Gate 2 of the NCPA on NCPA Marg in Nariman Point. The café is on the ground floor.
+  - q: Can I get the crab-cake eggs Benedict in the afternoon?
+    a: Time Out recommended it as a breakfast dish in June 2026 and reported that breakfast finished at noon. Plan on a morning visit for that order.
+  - q: What else is there besides grilled dishes?
+    a: The café also serves pasta, burgers and seafood, with brunch at weekends. In April 2026, The Free Press Journal recommended the peanut butter s’mores and charred lemon tiramisu.
+  - q: How can I book a table?
+    a: Call Flint directly.
+  - q: How do I get there from Churchgate station?
+    a: Special bus 9 runs from Churchgate station to the NCPA during rush hours. Auto-rickshaws aren’t allowed to operate in this part of Mumbai.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/20416737_YaUzzrUjbgoLpHsi10G8Lp3x2DUpyeiqXYZAg_QkwOM.jpg
@@ -29,46 +29,29 @@ heroImage:
   focus:
     x: 45
     'y': 45
+updatedDate: '2026-12-27'
 ---
-## Why Flint stands out
 
-You smell Flint before you see the menu. Somewhere behind the pass, char meets smoke, and the open kitchen makes no attempt to hide it.
+At Flint, even the fruit gets a turn on the grill. In June 2026, Time Out described a salad of thick, sweet pieces of papaya charred on the outside and served with burrata that had also been put to the flame. Chefs Rahul Akerkar and Jaydeep Mukherjee developed the café at Mumbai’s NCPA for Aditya Birla New Age Hospitality.
 
-This is chef Rahul Akerkar's return to the stove alongside Jaydeep Mukherjee, and the concept is built entirely around fire. Grills, embers, smokers, the cooking method isn't a garnish here, it's the whole point.
+## Eggs Benedict with spicy crab cakes
 
-The setting matters too. Flint sits inside the NCPA complex, Mumbai's premier performing arts venue on Nariman Point, so you're eating a few steps from concert halls and theatres rather than in a standalone restaurant row.
+In its June 2026 review, Time Out recommended the eggs Benedict with spicy crab cakes for breakfast and reported that breakfast service ended at noon.
 
-## What to order
+The café also serves weekend brunch and carries on into the evening. Its continental menu ranges from familiar dishes to contemporary ones, with pasta and burgers alongside seafood. You can reserve a table by calling Flint directly.
 
-The dish everyone mentions first is a brunch dish built around big, spicy flavors. It's a smart rework of a brunch classic, leaning into Mumbai's love of heat and seafood at once.
+## From the Reuben to lemon tiramisu
 
-On the drinks side, look for cocktails that experiment with unusual local ingredients. That single ingredient tells you this isn't a copy-paste café menu.
+In the same review, Time Out described the Flint Reuben, a grilled sandwich layered with smoky pastrami cured in Flint’s kitchen and served with a side of fries.
 
-Beyond those signature picks, expect the kitchen to keep leaning on smoke and fire across both food and drink, so ask your server what's fresh off the grill that day.
+In April 2026, Anita Philip Aikara of The Free Press Journal recommended two desserts, the charred lemon tiramisu and the peanut butter s’mores.
 
-## Getting there
+## What gives the Picante its tang
 
-Flint's location inside NCPA puts it firmly in South Mumbai, near Nariman Point and Marine Drive. It's an easy add-on before or after a show at the Tata Theatre or Jamshed Bhabha Theatre, both part of the same complex.
+In Aikara’s April account, the sharpness in the Picante cocktail came from tart ambada leaves. She also listed three other cocktails on Flint’s menu, the Pandan Colada, Flint Margarita and Strawberry Negroni.
 
-If you're coming from the suburbs, the nearest long-distance rail hub is Mumbai Central, with Churchgate station considerably closer and a short cab or auto ride from NCPA's gates. Traffic along Marine Drive can be slow in the evenings, so build in extra time.
+## Finding Gate 2 at the NCPA
 
-## When to go
+The café is on the ground floor at Gate 2, on NCPA Marg in Nariman Point. The operator announced 9 March 2026 as Flint’s opening date.
 
-Because Flint is an all-day café concept, it's designed to work for breakfast, a midday coffee break, and dinner service alike, not just one meal slot.
-
-A popular new spot like Flint can change its opening hours in the first few months. Check Flint's current hours and whether it requires reservations before you plan your visit, particularly if you're timing it around an NCPA performance.
-
-Evenings around show times are a reasonable guess for the busiest stretch, given the shared foot traffic with the theatres next door.
-
-## How to visit like a local
-
-Treat Flint as part of a bigger NCPA evening rather than a standalone destination. Locals heading to a concert or play often build in time for a pre-show meal or a post-show drink here, so plan around the performance schedule, not just the restaurant's.
-
-- Book ahead if you can, new fire-concept openings in Mumbai tend to draw crowds quickly once word spreads.
-- Ask your bartender about the cocktails built on unusual local ingredients; it's a distinctly local touch worth trying.
-- Dress for a night out, not beachwear, NCPA's crowd skews theatre-going.
-- Carry a card or UPI-linked payment app, standard practice at Mumbai's newer cafés.
-
-The mistake first-time visitors make is treating Flint like a quick pit stop. Given the open-fire kitchen and cocktail program, it rewards a slower, unhurried sit-down. Arrive with enough time before your show, rather than rushing in five minutes before curtain.
-
-Since it's a recent opening, ask staff directly about walk-in wait times versus reservations; policies at trending Mumbai restaurants often firm up gradually in their first year.
+The NCPA is close to both Churchgate and Chhatrapati Shivaji Terminus (CST) railway stations. The NCPA recommends taking a bus or taxi from either station. During rush hours, special bus 9 runs from Churchgate station to the NCPA. Auto-rickshaws aren’t permitted to operate in this part of South Mumbai.

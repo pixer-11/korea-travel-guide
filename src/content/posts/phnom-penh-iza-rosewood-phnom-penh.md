@@ -1,25 +1,25 @@
 ---
 title: 'Iza (Rosewood Phnom Penh): Where to Eat'
-description: Iza is the Japanese fine-dining restaurant inside Rosewood Phnom Penh, perched high in the Vattanac Capital Tower on Monivong Boulevard.
+description: Iza at Rosewood Phnom Penh has three Japanese kitchens. Choose between the charcoal grill, sushi and noodles, or leave seven or ten courses to the chef.
 country: Cambodia
 region: Phnom Penh
 category: restaurant
 pubDate: '2026-09-09'
 tags:
   - phnom penh
-  - new & trending
-quickAnswer: Iza is the Japanese fine-dining restaurant inside Rosewood Phnom Penh, perched high in the Vattanac Capital Tower on Monivong Boulevard. It's built around a chef with serious command of Japanese technique, and it's become one of the capital's standout upscale tables rather than a casual drop-in spot. Book ahead through the hotel, and confirm current hours and seating before you go since fine-dining schedules at Rosewood properties shift seasonally.
+  - local restaurant
+quickAnswer: Iza is a Japanese izakaya on the 37th floor of Rosewood Phnom Penh in Vattanac Capital Tower, 66 Monivong Boulevard, Wat Phnom, Daun Penh district. Three kitchens turn out charcoal-grilled dishes, sushi and sashimi, and noodles. You can order à la carte or have a seven-course or ten-course omakase. Book through the hotel's website or by phone. The dress code is smart casual.
 faq:
-  - q: How do I book a table at Iza?
-    a: Contact Rosewood Phnom Penh directly, by phone or through the hotel's website, rather than a third-party reservation app. Fine-dining hotel restaurants like this typically hold limited seating, so book ahead of weekend evenings especially.
-  - q: Where exactly is Iza located?
-    a: Inside Rosewood Phnom Penh, which occupies the upper floors of Vattanac Capital Tower on Monivong Boulevard, one of the city's tallest and most recognizable buildings.
-  - q: What kind of food does Iza serve?
-    a: Japanese fine dining built around a chef known for genuine command of Japanese technique, positioning it as an upscale option rather than a casual sushi or ramen spot.
-  - q: Is Iza expensive?
-    a: As a hotel fine-dining restaurant, it sits at the upscale end of Phnom Penh dining. Ask the hotel for the current menu and prices when booking.
-  - q: How do I get there without a car?
-    a: Tuk-tuk or a ride-hailing app is easiest; give the driver 'Rosewood Phnom Penh' rather than the tower's own name, since that's what most drivers and building security recognize.
+  - q: Where exactly is Iza at Rosewood Phnom Penh?
+    a: It's on the 37th floor of Vattanac Capital Tower, 66 Monivong Boulevard, in Wat Phnom, Daun Penh district.
+  - q: Do I have to order omakase?
+    a: No. You can order à la carte from the grill, sushi counter or noodle kitchen. The omakase comes in seven or ten courses.
+  - q: Where can I sit to watch the cooking?
+    a: The open kitchen has seats at a counter around the charcoal grill. There's a separate sushi counter too.
+  - q: How do I reserve a table?
+    a: Use the reservation button on Rosewood's Iza page, which takes you to SevenRooms, or book by phone.
+  - q: What should I wear?
+    a: The restaurant specifies smart casual.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/8638618_ZB3Abytalk1DztcE4X4bOxqg-xNS9TW_n4Hf4dAlIbI.jpg
@@ -29,38 +29,29 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
 ---
 
-## What Iza actually is
+The centrepiece of Iza is an open kitchen with a charcoal fire and a row of seats at the counter. This Japanese izakaya at Rosewood Phnom Penh has three kitchens. Alongside the charcoal grill are a sushi and sashimi kitchen and a kitchen devoted to noodles.
 
-Iza sits inside Rosewood Phnom Penh, the hotel occupying the upper floors of Vattanac Capital Tower on Monivong Boulevard. It's a Japanese fine-dining room, not a hotel lobby lounge or a grab-a-bowl izakaya. The draw is technical precision: knife work, dashi, the kind of course-by-course discipline that separates a trained Japanese chef from a fusion menu wearing Japanese words.
+## Three kitchens to order from
 
-That distinction matters in Phnom Penh, where Japanese restaurants range widely in authenticity. Iza has built its name specifically on the chef's command of technique, which is why it gets mentioned alongside the city's best upscale dining rather than its best cheap sushi.
+The grill specialises in robata-yaki, the Japanese style of cooking over charcoal. The restaurant is laid out around an irori, or charcoal hearth. If watching the cooks at work is part of the appeal, the seats to ask for are at the counter facing the fire.
 
-## Why it stands out in Phnom Penh
+The sushi kitchen has its own counter, separate from the seating by the charcoal grill. The drinks list features a selection of sake.
 
-Phnom Penh's fine-dining scene is small compared to Bangkok or Singapore, so a hotel restaurant with genuine culinary depth stands out fast. Iza's reputation rests less on spectacle and more on craft: the kind of meal where technique is the headline, not the view or the wine list.
+## Seven courses or ten
 
-Being inside Rosewood also shapes the experience. Expect the service standards, room design and pacing of an international five-star hotel rather than a standalone chef-driven restaurant with its own quirks and hours.
+You can order individual dishes à la carte from the robata grill, the sushi counter and the noodle kitchen. With omakase, the chef chooses the dishes and you choose between a seven-course menu and a ten-course menu. Rosewood names Teerapat Kaewphirom, originally from Phuket in Thailand, as Iza's chef de cuisine.
 
-- Location: Rosewood Phnom Penh, Vattanac Capital Tower, Monivong Boulevard
-- Cuisine: Japanese fine dining
-- Known for: a chef with strong command of Japanese technique
-- Context: one of the city's standout upscale restaurants
+At lunchtime, Iza offers a selection of Japanese bento boxes to take away.
 
-## Booking a table at Iza
+## A counter on the 37th floor
 
-Treat this like any hotel fine-dining room: reservations are the norm, not an afterthought. Rosewood hotels typically take restaurant bookings through their concierge or hotel website, and a Japanese tasting-style room like this will fill its limited seats on weekend evenings first.
+Bond Design Studio designed the restaurant around the open grill. Iza was among the restaurants Rosewood introduced when it announced the opening of its Phnom Penh hotel on 12 February 2018.
 
-- Call or email Rosewood Phnom Penh directly to book
-- Ask about dress code, since hotel fine dining in the tower skews smart-casual to formal
-- Confirm current opening days and seating times before you go, as hotel restaurant schedules change with the season and staffing levels
-- If you have dietary restrictions, mention them at booking rather than at the table, standard practice for tasting-format Japanese menus
+To reserve a table online, use the reservation button on Rosewood Phnom Penh's Iza page. It takes you to SevenRooms, the booking service the hotel uses for the restaurant. You can also book directly with the hotel by phone. The dress code is smart casual.
 
-## Getting to Vattanac Capital Tower
+## Finding Rosewood Phnom Penh
 
-The tower is one of Phnom Penh's tallest landmarks, hard to miss on Monivong Boulevard near the Bassac riverfront side of downtown. Arrive by tuk-tuk or ride-hail app rather than trying to self-navigate parking in a high-security office tower.
-
-Give the driver the hotel name directly, since Rosewood Phnom Penh is the address most drivers and security desks will recognize over the tower's own name. Building security in Cambodian office towers can be strict, so allow a few extra minutes to clear the lobby and reach the hotel's dedicated elevators.
-
-Pair a visit with the tower's other draw: Rosewood's rooftop bar sits above it, so some visitors do a pre-dinner drink up top before heading down to Iza, though confirm with the hotel whether that flow works with your reservation time.
+Rosewood Phnom Penh is in Vattanac Capital Tower at 66 Monivong Boulevard, in Wat Phnom, Daun Penh district. The restaurant is on the 37th floor. The railway station lies to the south of the hotel, within walking distance.

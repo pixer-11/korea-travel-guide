@@ -1,25 +1,25 @@
 ---
 title: 'Seta Coffee Library: Bali Travel Guide'
-description: Seta Coffee Library is a book-lined specialty coffee café on Jl. Raya Pengosekan in central Ubud, a short walk or scooter ride from the Monkey Forest and Ubud's main strip.
+description: Seta Coffee Library in Ubud pairs books and art with Indonesian coffee roasted in Sanur. There’s Wi-Fi, soft lighting and a counter of cakes.
 country: Indonesia
 region: Bali
 category: hidden-gem
 pubDate: '2026-09-09'
 tags:
   - bali
-  - new & trending
-quickAnswer: Seta Coffee Library is a book-lined specialty coffee café on Jl. Raya Pengosekan in central Ubud, a short walk or scooter ride from the Monkey Forest and Ubud's main strip. It's the second outpost from the team behind Seta Coffee Studio in Sanur, so expect the same focus on carefully brewed coffee but in a quieter, reading-room setting. Since it's a newer opening, confirm current hours and whether reservations are needed before you head over.
+  - trendy cafe
+quickAnswer: Seta Coffee Library is a reading café on Jalan Raya Pengosekan in Ubud, Bali. The café has books to browse, art on display, comfortable seating and Wi-Fi. Seta roasts its Indonesian coffee in small batches at its Sanur Studio, and the Ubud café serves espresso, kopi susu and coffee brewed by hand.
 faq:
-  - q: Where exactly is Seta Coffee Library located?
-    a: It's on Jl. Raya Pengosekan in central Ubud, Bali, the road that runs south past the Blanco Renaissance Museum toward Pengosekan village.
-  - q: Is this related to Seta Coffee Studio in Sanur?
-    a: Yes, it's run by the same team as Seta Coffee Studio in Sanur, an hour or so south on Bali's coast, bringing the same specialty coffee focus to Ubud.
-  - q: What makes it different from other Ubud cafés?
-    a: It's built around a book-filled, homey library setting rather than the open-air jungle-view look most Pengosekan cafés go for, making it better suited to lingering than quick photo stops.
-  - q: Should I book ahead or check hours before going?
-    a: Yes. It's a recently opened, trending spot, so confirm current opening hours and whether reservations are needed before visiting, since details can shift in a new café's first months.
-  - q: What's nearby if I want to combine a visit?
-    a: The Blanco Renaissance Museum, the Pengosekan art village galleries, and the Ubud Monkey Forest are all within easy reach on or near Jl. Raya Pengosekan.
+  - q: Where is Seta Coffee Library?
+    a: On Jalan Raya Pengosekan in Ubud, in Bali’s Gianyar Regency. The café in Sanur is called Seta Coffee Studio.
+  - q: Can I spend time reading there?
+    a: Yes. Seta designed the Ubud café for reading and lingering, with a collection of books to browse and art on display.
+  - q: Is there Wi-Fi?
+    a: Yes. In November 2026, detikBali also noted the comfortable seating and soft lighting.
+  - q: What coffee can I order?
+    a: In November 2026, the menu included espresso, kopi susu (coffee with milk) and coffee brewed by hand. Seta roasts the beans at its Sanur Studio.
+  - q: What is there to eat with coffee?
+    a: There’s a counter of cakes and other treats. In November 2026, detikBali highlighted canelés, Anzac biscuits and orange cake.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/59922063_I7LPuvVFvnu9WUqUPoCT-ysM6WHTVk1MFCX_r_QTPpc.jpg
@@ -29,42 +29,29 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
 ---
 
-Ubud has no shortage of cafés chasing the same jungle-view, ring-light aesthetic. Seta Coffee Library does something different: it treats coffee as the point, not the backdrop, and stacks the walls with books instead of trailing plants.
+Indonesian architect Jafni Zul Fahmi and Australian coffee specialist Aidan Broderick founded Seta, a café and micro-roastery in Bali. The idea for Seta Coffee Library came to them when they stumbled across a large collection of rare books. At the Ubud café, guests can browse the collection over a cup of Indonesian coffee.
 
-## What the place actually is
+## The Library in Ubud and the Studio in Sanur
 
-Seta Coffee Library sits on Jl. Raya Pengosekan, one of the main roads threading through central Ubud toward Pengosekan village. It's run by the same people behind Seta Coffee Studio in Sanur, an hour or so south on the coast.
+Seta has two cafés in Bali. The Library is on Jalan Raya Pengosekan in Ubud, in Gianyar Regency. Local publications detikBali and NOW! Bali both report that the Ubud café opens every day.
 
-That lineage matters. Sanur's original Seta built a name on specialty coffee done with real technical care rather than novelty drinks for photos. The Ubud branch carries that same focus into a new format: part café, part small library, built around long tables and shelved books rather than a single Instagram-ready corner.
+The original café, Seta Coffee Studio, opened in Sanur in January 2025. According to Seta, the Sanur team develops the recipes and makes the brand’s signature cakes there.
 
-## Why it stands out on a street full of cafés
+## A room for settling in with a book
 
-Pengosekan's stretch of road is dense with warungs, yoga studios, and coffee shops competing for the same tourist foot traffic. Seta separates itself by leaning into a homey, low-key reading-room feel instead of the open-air jungle canopy look most Ubud cafés default to.
+Seta designed the Library as a quiet, home-like place to read and linger. The interior incorporates bamboo and wood. In November 2026, I Gusti Ayu Natasha of detikBali noted the comfortable seating, soft lighting and Wi-Fi, which also make the café suitable for working on a laptop.
 
-If you want a café that functions as a place to actually sit and work through a book or a laptop for a couple of hours, rather than a five-minute photo stop, this is built for that. The book-filled setting is a deliberate contrast to the loud, view-driven cafés nearby.
+In December 2026, NOW! Bali reported that the café displayed artwork alongside its collection of books.
 
-## Finding it in Pengosekan
+## Coffee from the Sanur roaster
 
-Jl. Raya Pengosekan runs south from Ubud's central market area past the Blanco Renaissance Museum and toward the Pengosekan art village, so you're in a part of town already dotted with galleries and small studios.
+Seta uses coffee beans grown in Indonesia and roasts them in small batches. The company says all its roasting takes place at Seta Coffee Studio in Sanur, including the roasting for the Ubud café.
 
-- Coming from central Ubud, head south on Jl. Raya Pengosekan rather than looping onto Monkey Forest Road.
-- It's close enough to the Monkey Forest and central Ubud that walking is realistic if you don't mind Ubud's uneven, motorbike-heavy sidewalks.
-- If you're driving or on a scooter, parking along this road is informal; expect to tuck in wherever there's space rather than a marked lot.
+In her November 2026 report on the Ubud café, Natasha listed espresso, kopi susu (coffee with milk) and coffee brewed by hand.
 
-Because this is a recent opening, double-check the exact address and current opening hours online or by phone before you go. New Ubud cafés sometimes shift hours in their first months as they settle into a rhythm.
+## At the cake counter
 
-## Settling in like a regular
-
-Treat it the way you'd treat a small neighborhood café with a coffee pedigree behind it: order at the counter, find a spot among the shelves, and let the coffee be the reason you stayed rather than the reason you stopped by.
-
-Given the Seta name, expect the menu to lean into pour-over and other specialty preparations rather than heavy syrup-based drinks, though the exact lineup isn't something to guess at here. Ask the staff what they're currently brewing or what's fresh that day rather than defaulting to a familiar order; that's generally how you get the better cup at a coffee-focused spot like this.
-
-As with payment across most of Ubud's newer cafés, carrying some cash alongside a card is the safer habit in case card machines are down or minimums apply.
-
-## Pairing it with the rest of Pengosekan
-
-Because it sits on the Pengosekan stretch rather than deep in central Ubud, it works well as a stop before or after visiting the Blanco Renaissance Museum or wandering the small art galleries the neighborhood is known for.
-
-It also makes a natural quieter alternative to the cafés directly facing the Monkey Forest entrance, if you'd rather sit somewhere calmer after the crowds there. Since it's a newer and still-trending spot, it's worth confirming whether it takes reservations, especially if you're coming with a group or during Ubud's busier midday and evening stretches.
+Alongside its light bites, the Ubud café has a counter of cakes and other sweet treats. In her November 2026 article for detikBali, Natasha named canelés, Anzac biscuits and orange cake among the café’s best-known offerings.

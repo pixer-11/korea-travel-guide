@@ -1,25 +1,25 @@
 ---
 title: 'Elio: Where to Eat in Jakarta'
-description: Elio is the Mediterranean coastal-concept restaurant inside Plaza Senayan in Jakarta that has diners talking about lamb ribs, kofta skewers and mezze platters pulled from Greek, Southern Italian, Spanish-Portuguese and Middle Eastern kitchens.
+description: Elio is a Mediterranean restaurant in Jakarta’s Sentral Senayan II office tower. The menu runs from octopus and hummus to lamb ribs and peri-peri chicken.
 country: Indonesia
 region: Jakarta
 category: restaurant
 pubDate: '2026-09-23'
 tags:
   - jakarta
-  - new & trending
-quickAnswer: Elio is the Mediterranean coastal-concept restaurant inside Plaza Senayan in Jakarta that has diners talking about lamb ribs, kofta skewers and mezze platters pulled from Greek, Southern Italian, Spanish-Portuguese and Middle Eastern kitchens. It's one of the city's most-discussed recent openings, so book ahead and confirm the current hours and reservation policy before you go. Go with a group if you can, since the format leans toward sharing plates rather than single mains.
+  - local restaurant
+quickAnswer: Elio is a Mediterranean restaurant on the ground floor of Sentral Senayan II, an office tower in Jakarta’s Plaza Senayan complex. Arka Group and chef Aldo Volpi opened it together. You can make a meal of small plates or order a main such as lamb ribs. The peri-peri chicken comes as a half or whole bird to share. Senayan MRT station is a short walk away.
 faq:
-  - q: Where exactly is Elio located?
-    a: It's inside Plaza Senayan mall in the Senayan area of South Jakarta, near the Gelora Bung Karno sports complex. Check the mall directory or Elio's own listing for the current floor and unit, since exact locations inside large malls can change.
-  - q: Do I need a reservation?
-    a: Given how talked-about the opening is, booking ahead is strongly recommended rather than walking in. Confirm the reservation, hours and floor location on the day of your visit since mall restaurant details can shift.
-  - q: What should I order first?
-    a: The lamb ribs, kofta skewers and mezze platters are the dishes most consistently mentioned, so start there. The menu is built for sharing across a group rather than one dish per person.
-  - q: Is this a good spot for a large group?
-    a: Yes, the mezze-and-shared-platter format suits groups of four or more well. Mention your group size when booking so the kitchen and seating can be arranged accordingly.
-  - q: How is Elio different from other Mediterranean restaurants in Jakarta?
-    a: Most Mediterranean restaurants in the city stick to one country's cuisine, Italian or Lebanese for instance. Elio spans Greek, Southern Italian, Spanish-Portuguese and Middle Eastern dishes on one menu, which is part of why it's drawing attention.
+  - q: Where exactly is Elio?
+    a: On the ground floor of the Sentral Senayan II office tower in the Plaza Senayan complex. Head for the office building rather than the shopping centre.
+  - q: Can I walk there from the MRT?
+    a: Yes. Sentral Senayan is a short walk from Senayan MRT station.
+  - q: What sort of Mediterranean food does it serve?
+    a: Danang, writing for Nibble, picks out influences from Greece, southern Italy, Spain and Portugal, as well as the Middle East. The menu includes carpaccio alongside falafel and kofta.
+  - q: Does everything come in portions to share?
+    a: There’s a separate choice of main courses, including lamb ribs, kofta skewers and tiger prawns. The peri-peri chicken comes in two sizes for sharing.
+  - q: What comes with the grilled octopus?
+    a: Chickpea purée, roasted paprika and a gremolata made with herbs.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/5077236_jbhu-g5guzXjuKfMXPdNwlEj1TynEBTxDbJYTlU7duU.jpg
@@ -29,48 +29,29 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
 ---
 
-Plaza Senayan is one of Jakarta's older upscale malls, the kind of place with marble floors and a roster of tenants that's shifted over decades, so a restaurant here generating this much conversation is worth noticing. Elio is what's doing it right now. It's built around a coastal Mediterranean idea, but not one country's coast: the menu pulls from Greece, Southern Italy, Spain, Portugal and the Middle East at once, which is a wider net than most "Mediterranean" restaurants in this city usually cast.
+At Elio you can start with falafel and hummus, move on to a plate of lamb ribs and finish with a warm pancake cooked in cast iron. You can also make a meal of several mezze or choose a starter and a main course for yourself.
 
-## What's actually on the table
+## From southern Italy to the Middle East
 
-The dishes people keep mentioning are lamb ribs, kofta skewers and mezze platters, the kind of food built for a table of four or more rather than a solo weeknight dinner. That mezze-first structure means:
+Arka Group opened the restaurant with chef Aldo Volpi. Danang, writing for Nibble, identifies influences from Greece, southern Italy, Spain, Portugal and the Middle East.
 
-- Expect shared starters to arrive first and set the pace of the meal
-- Grilled proteins like the lamb ribs and kofta read as the centerpiece, not a side
-- The format rewards ordering across regions rather than sticking to one cuisine
+The mezze, or small plates, include carpaccio, meatballs, falafel, hummus, burnt aubergine and octopus. Danang lists all six in his account of the menu for Nibble.
 
-If you're used to Jakarta's more singular Mediterranean spots, Italian trattorias or Lebanese grills that stay in their lane, Elio's pitch is that it doesn't pick a lane. Whether that lands as coherent or scattered on any given visit is the kind of thing worth judging for yourself rather than taking a stranger's word for.
+## Octopus, kofta and a choice of chicken sizes
 
-## Finding it inside Plaza Senayan
+According to NOW! Jakarta, the char-grilled octopus comes with chickpea purée, roasted paprika and a herb gremolata.
 
-Plaza Senayan sits in the Senayan area of South Jakarta, near the Gelora Bung Karno sports complex, and is well known enough that any rideshare driver or taxi will know it by name. Because it's a mall restaurant rather than a standalone address, the practical challenge isn't the neighborhood, it's the floor and unit number inside a large multi-level building.
+Among the main courses Danang lists are lamb ribs and kofta skewers. The skewers come with either lamb or beef. He also mentions tiger prawns and peri-peri chicken.
 
-Before you go, look up Elio's current floor location through the mall directory or the restaurant's own listing, since mall tenants shift levels more often than street-level restaurants do. Parking is structured mall parking, which in Jakarta traffic is usually the easier option compared to trying to street-park nearby.
+The peri-peri chicken comes as a half or whole bird for sharing, with peri-peri aioli on the side.
 
-## Why this opening is getting attention
+## A pancake for the table
 
-Jakarta's dining scene has no shortage of new restaurants, but not many get called one of the city's most talked-about openings. Part of what separates Elio is the cross-regional concept itself: coastal Mediterranean cooking spanning four distinct culinary traditions is a genuinely different proposition from the single-country Mediterranean restaurants that dominate the city's fine-dining conversation. That kind of positioning tends to draw both serious diners and the social-media crowd, which is worth knowing going in.
+The cast-iron pancake is a dessert for sharing, served warm with fresh berries. Her World Indonesia recommends it alongside the grilled octopus and peri-peri chicken. The magazine dates Elio’s official opening to July 2026, while NOW! Jakarta lists it among the restaurants that opened in August 2026.
 
-## The kofta and lamb ribs question
+## Finding the right building at Plaza Senayan
 
-If you only remember two dishes going in, make them the kofta skewers and the lamb ribs, since those are the two dishes most consistently mentioned by people describing the place. Kofta, spiced ground meat formed onto skewers and grilled, is a Middle Eastern staple that Elio is using as one of its anchor dishes rather than an afterthought on a mezze list.
-
-Lamb ribs sit on the heavier, slower-cooked end of the menu, the kind of dish that suggests a kitchen willing to commit real time to a single centerpiece rather than turning tables fast.
-
-Order both if your group size allows it, and treat the rest of the mezze platter as the connective tissue between them rather than the main event.
-
-## Booking a table without a wasted trip
-
-Because Elio is trending and sits inside a busy mall, walking in and hoping for a table is a riskier bet here than at a quieter standalone restaurant. Call ahead or use whatever online reservation channel the restaurant currently lists, and reconfirm your reservation, the operating hours and the exact floor location on the day of your visit. Mall restaurant hours can also shift around mall-wide events or holidays in ways that a standalone restaurant's wouldn't, so don't rely on hours you saw online weeks ago.
-
-If you're going as a larger group specifically for the shared-plate format, mention the group size when booking. Restaurants built around sharing platters often seat groups differently than couples or solo diners, and a kitchen expecting a two-top will plate very differently than one expecting six.
-
-## Pacing a meal built for sharing
-
-Treat an Elio meal the way you'd treat a proper mezze dinner anywhere around the Mediterranean: start slow, order in waves, and don't rush the grilled centerpieces out alongside the cold starters. Ask your server how the kitchen prefers the courses paced, since a menu spanning four culinary traditions can be plated all at once or staggered depending on how the kitchen has set up service.
-
-Splitting the lamb ribs and kofta across the table rather than ordering one of each per person keeps the meal feeling like the coastal, communal format it's aiming for, rather than a plated Western-style dinner that happens to have Mediterranean flavors.
-
-Come hungry and come with people willing to share plates rather than guard their own order, since that's clearly the format this kitchen has designed around.
+Plaza Senayan has three office towers. The one you want is Sentral Senayan II, with Elio at ground level. Make for the office tower entrance rather than going into the shopping centre. If you’re coming by MRT, it’s a short walk from Senayan station.

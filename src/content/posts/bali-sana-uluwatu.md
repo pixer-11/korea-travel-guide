@@ -1,25 +1,25 @@
 ---
 title: 'SANA Uluwatu: Where to Eat in Bali'
-description: SANA Uluwatu is the all-day Australian-Asian restaurant inside the new NUJU hotel in Bingin, Uluwatu, and it's one of Bali's most talked-about 2026 openings.
+description: SANA Uluwatu serves modern Australian food with Asian influences by the pool at Nuju in Pecatu. You can book even if you aren't staying there.
 country: Indonesia
 region: Bali
 category: restaurant
 pubDate: '2026-09-02'
 tags:
   - bali
-  - new & trending
-quickAnswer: SANA Uluwatu is the all-day Australian-Asian restaurant inside the new NUJU hotel in Bingin, Uluwatu, and it's one of Bali's most talked-about 2026 openings. Go for the theatrical roadside entrance, cross-cultural menu and dessert program; book ahead since tables are in high demand. Confirm current hours and reservation policy directly with NUJU before you go.
+  - local restaurant
+quickAnswer: SANA Uluwatu is an all-day Australian restaurant with Asian influences at Nuju Uluwatu on Jl. Buana Sari in Pecatu, Bali. Breakfast includes eggs on crisp paratha, and DJs play at the bar around sunset. You can eat here without staying at the resort and reserve a table on the restaurant's own website.
 faq:
-  - q: Where exactly is SANA Uluwatu located?
-    a: It's inside the NUJU hotel on the main road through Bingin, Uluwatu, not directly on the clifftop or beachfront.
-  - q: Do I need a reservation?
-    a: Given its buzz as a 2026 hot table, booking ahead through NUJU directly is strongly advised, especially for peak brunch and dinner times.
-  - q: What kind of food does SANA serve?
-    a: An all-day Australian-Asian menu spanning breakfast to dinner, with desserts a particular highlight.
-  - q: How do I get there from Canggu or Seminyak?
-    a: Expect over an hour's drive due to Uluwatu traffic; hire a driver or use ride-hailing and build in extra time.
-  - q: What else can I do nearby?
-    a: Bingin Beach and its cliffside warungs are a short walk away, making SANA easy to combine with a beach visit.
+  - q: Can I eat at SANA Uluwatu without staying at Nuju?
+    a: Yes. The restaurant welcomes visitors as well as resort guests.
+  - q: Where is the restaurant and how do I book?
+    a: It's at Nuju Uluwatu on Jl. Buana Sari in Pecatu, South Kuta, Badung. You can book directly on the restaurant's website.
+  - q: What's the difference between the two egg dishes on paratha?
+    a: The Sana Benny has eggs coated in panko breadcrumbs and a sriracha hollandaise. The scrambled eggs are made with white miso and come with spring onion relish and crisp shallots.
+  - q: Can I sit outside?
+    a: Yes. There are outdoor tables and a poolside area, as well as an indoor dining room. DJs play at the bar around sunset.
+  - q: What are the desserts like?
+    a: The pineapple pie comes hot with vanilla ice cream and butterscotch. The coconut panna cotta comes with a watermelon and mint ice, berry sherbet and lemongrass syrup.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/45468284_RaahXtHL6CxY7HNxTaRuA28qeUwaR77pzEMBlq6HGzU.jpg
@@ -29,36 +29,49 @@ heroImage:
   focus:
     x: 58
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJsbo0bWZF0i0RKmEDZTQnhqg
+  name: Sana Uluwatu
+  address: Jl. Buana Sari, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361, Indonesia
+  rating: 4.9
+  userRatingsTotal: 178
+  googleMapsUrl: https://maps.google.com/?cid=12143436551237624106&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: -8.813839800000002
+  lng: 115.1168416
+  priceLevel: 4
+  phone: +62 823-2647-7529
+  openingHours:
+    - 'Monday: 7:00 AM – 11:00 PM'
+    - 'Tuesday: 7:00 AM – 11:00 PM'
+    - 'Wednesday: 7:00 AM – 11:00 PM'
+    - 'Thursday: 7:00 AM – 11:00 PM'
+    - 'Friday: 7:00 AM – 11:00 PM'
+    - 'Saturday: 7:00 AM – 11:00 PM'
+    - 'Sunday: 7:00 AM – 11:00 PM'
 ---
 
-## What SANA is and why it's suddenly everywhere
+At SANA Uluwatu you can start the day by the pool with eggs on crisp paratha and come back for a drink while a DJ plays at sunset. The all-day restaurant at Nuju Uluwatu serves modern Australian food with Asian influences, down to the miso in the scrambled eggs.
 
-SANA opened in 2026 as the signature restaurant of NUJU, a brand-new hotel in Bingin, Uluwatu. It serves Australian-Asian food all day, from breakfast through late dinner. Within months it became one of Bali's most-discussed new tables, largely on the strength of its setting and its desserts.
+## A table at Nuju without a room
 
-Uluwatu's dining scene has clustered around clifftop bars and beach clubs for years. SANA breaks that pattern by sitting roadside rather than ocean-front, with a grand entrance built to be a destination in itself. That entrance, plus the hotel pedigree behind it, is a big part of the draw.
+You don't have to stay at the resort to eat here. SANA takes reservations on its own website. The restaurant is on Jl. Buana Sari in Pecatu, South Kuta, in Bali's Badung regency.
 
-## The setting: roadside, not clifftop
+The designers at inDesign worked on both the indoor dining room and the outdoor areas. Alongside the bar and poolside seating, there's a separate, intimate wine lounge.
 
-Don't expect a sunset-over-the-ocean view here; SANA's position is Bingin's main road, not the cliff edge. The payoff is the arrival experience: a designed, statement entrance that signals you're walking into a hotel restaurant with serious backing, not a casual warung.
+## Two ways to have eggs on paratha
 
-- Location: inside NUJU hotel, Bingin, Uluwatu
-- Service style: all-day dining, breakfast to dinner
-- Cuisine: Australian-Asian fusion
-- Standout element: the entrance sequence and dessert menu
+The Sana Benny pairs panko-coated eggs with crisp paratha, a flatbread. It comes with sriracha hollandaise, sesame, spring onion and coriander. The kitchen also serves paratha with scrambled eggs made with white miso, spring onion relish, coriander and crisp shallots.
 
-## The food: Australian-Asian, dessert-led
+The Sana Mc’Muffin packs a hash brown into a breakfast sandwich with bacon, a fried egg, barbecue sauce and American cheese. The salmon gravlax is cured with beetroot and served with herbed ricotta, pickled shallots, crisp capers, dill and pan-fried focaccia.
 
-SANA's kitchen leans on an Australian-Asian menu, blending brunch-friendly Western dishes with Asian flavors and technique across the day's service. Check SANA's own listings or the NUJU hotel site for dishes and prices before you go.
+## Dashi in the udon and the gin
 
-What consistently comes up in early reports is dessert. If you're choosing one meal to have here, make it one that ends with pudding rather than a quick coffee stop; the sweets are what's driving repeat visits and photos.
+In December 2026, NOW! Bali reported that the menu shifted towards sharing plates later in the day. The guide also featured twice-cooked pork belly with tamarind and turmeric caramel and the Dirty Tora cocktail, made with dashi-infused gin and dabu-dabu brine.
 
-## Booking a table without the wait
+Dashi also flavours the cream served with pan-seared coral trout, roe, charred leek and chives. In the carbonara-style udon it goes with smoked bacon, parmesan, egg yolk and nori.
 
-SANA's newness and buzz mean walk-ins can mean a wait, especially at peak brunch and dinner hours. Treat it like any hot new hotel restaurant in Bali: reserve ahead through NUJU rather than showing up cold.
+## Hot pineapple pie or coconut panna cotta
 
-- Book via NUJU hotel's website or direct contact, not third-party apps, for the most accurate availability
-- Confirm current opening hours before setting out, as a new venue's schedule can shift in its first year
-- Ask about dress code and whether hotel guests get seating priority over walk-ins
-- Since it sits on Bingin's main road, factor in Uluwatu traffic if you're coming from Seminyak or Canggu, journeys that can run well over an hour
-
-Bingin itself is walkable to the area's surf breaks and cliffside warungs, so pair a SANA meal with a stroll down to Bingin Beach before or after. As with any newly opened restaurant, treat exact hours, booking rules and menu details as fluid and verify them directly with NUJU on the day you plan to visit.
+The American-style pineapple pie arrives hot, with vanilla bean ice cream, butterscotch sauce and praline. The coconut panna cotta comes with watermelon and mint granita, a berry sherbet and a syrup made with lemongrass.

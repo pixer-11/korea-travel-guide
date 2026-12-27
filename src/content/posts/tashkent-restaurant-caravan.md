@@ -1,25 +1,25 @@
 ---
 title: 'Restaurant Caravan: Where to Eat in Tashkent'
-description: Restaurant Caravan is a multi-story Uzbek restaurant in Tashkent known for serving two distinct styles of plov and for a following that includes local celebrities.
+description: Restaurant Caravan in Tashkent serves Uzbek plov in a gallery of local crafts, with a shaded courtyard, a terrace and indoor dining rooms.
 country: Uzbekistan
 region: Tashkent
 category: restaurant
 pubDate: '2026-09-09'
 tags:
   - tashkent
-  - new & trending
-quickAnswer: Restaurant Caravan is a multi-story Uzbek restaurant in Tashkent known for serving two distinct styles of plov and for a following that includes local celebrities. It's best treated as a proper sit-down meal rather than a quick stop, with both an indoor dining room built around dark wood and a summer terrace for warmer months. Book ahead if you can and confirm current hours before heading over.
+  - local restaurant
+quickAnswer: Restaurant Caravan has specialised in Uzbek cooking since 1999 and doubles as a gallery of Uzbek decorative arts. It's at 22 Abdulla Qahhor Street in Tashkent's Yakkasaray district. You can eat in the shaded courtyard, on the terrace or indoors, and choose from several styles of plov. For the local wedding version, order Bayram osh.
 faq:
-  - q: Where is Restaurant Caravan located?
-    a: It's in Tashkent, Uzbekistan. Confirm the exact address and neighborhood when booking, as multi-location or updated addresses are common for popular restaurants.
-  - q: What is Restaurant Caravan known for?
-    a: It's known for serving two distinct styles of Uzbek plov, its multi-story dining space with a dark-wood, elegant interior, and summer terraces. It also has a reputation as a favorite among local celebrities.
-  - q: Do I need a reservation?
-    a: It's recommended, especially for dinner or weekend visits, given the restaurant's popularity and multi-floor seating. Walk-ins are possible but may mean a wait or being seated away from the terrace.
-  - q: Is the terrace open year-round?
-    a: The summer terraces are seasonal, typically open in warmer months. Check ahead if outdoor seating is the reason for your visit.
-  - q: How should I pay and tip?
-    a: Card payment is standard, but carrying some cash in Uzbekistani som is a good backup. A modest tip for good service is common practice, though not rigidly enforced.
+  - q: Where is Restaurant Caravan?
+    a: It's at 22 Abdulla Qahhor Street in the Yakkasaray district of Tashkent.
+  - q: Can I eat outside?
+    a: Yes. There's a shaded courtyard as well as a terrace, with several dining rooms indoors.
+  - q: Which plov is the Tashkent one?
+    a: Bayram osh is the Tashkent wedding plov. Oshi sofi is the version from Bukhara.
+  - q: What else can I order?
+    a: Caravan's signature lavash comes with cheese and herbs. The restaurant also highlights kurutob, cold mashkhurda soup, manti and shashlik.
+  - q: What is there to see besides the food?
+    a: Handmade ceramics and textiles with suzani embroidery are on display around the restaurant, which doubles as a gallery.
 aiGenerated: true
 draft: false
 photoless: true
@@ -31,40 +31,31 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
 ---
 
-Tashkent has no shortage of plov houses, but Restaurant Caravan built its name on doing two versions of the dish under one roof rather than picking a side. That alone makes it worth a special trip if you're trying to understand why Uzbeks argue about plov the way other countries argue about barbecue.
+Restaurant Caravan serves Uzbek food in a former private house in Tashkent. The restaurant describes its speciality as refined Uzbek cooking, a tradition it dates to 1999.
 
-## What sets Caravan apart
+Restaurateur Timur Musin founded Caravan Group and lists Restaurant Caravan among the group's projects from 1999. In his account of the restaurant, he describes it as both a place to eat and a gallery of Uzbek decorative and applied arts.
 
-The restaurant spans multiple floors, which gives it more room to maneuver than the typical single-hall plov spot. Downstairs and upstairs dining areas mean groups can be seated together even when the place fills up, and the layout separates the quieter tables from the ones near the entrance and kitchen traffic.
+## Wedding plov from Tashkent
 
-The signature draw is the pairing of two plov styles on one menu. Uzbek plov varies significantly by region and household, from the rice-forward Tashkent style to heavier, meat-and-carrot versions from Samarkand or the Fergana Valley, so a restaurant confident enough to serve two versions side by side is making a statement about its kitchen.
+Caravan prepares several regional versions of plov, the Uzbek rice dish. The travel guide Advantour singles out two of them.
 
-## The room itself
+Bayram osh is the wedding plov associated with Tashkent. Oshi sofi is a preparation from Bukhara. If you want to try the local wedding dish, order Bayram osh.
 
-Inside, Caravan leans into what's often described as Eastern elegance: dark wood paneling, carved detailing, and furniture that feels closer to a formal dining room than a canteen. It's a deliberate contrast to the plastic-chair plov stalls that dominate much of the city.
+## Lavash with cheese and herbs
 
-In warmer months, the summer terraces open up as an alternative to the indoor rooms. Outdoor seating in Tashkent restaurants typically runs from late spring through early autumn, weather permitting, so a terrace table is a seasonal option rather than a year-round guarantee.
+Advantour also describes Caravan's signature lavash, a flatbread filled with cheese and herbs. The restaurant itself recommends kurutob, which it prepares according to a traditional recipe.
 
-## A spot with a reputation
+Caravan's summer recommendations include mashkhurda, a soup served cold, as well as manti dumplings and shashlik skewers cooked on the grill.
 
-Restaurant Caravan has built a name locally as a favorite among celebrities, which shapes the overall experience: expect a more polished service style and a dining room that skews toward special occasions rather than a fast weekday lunch. That reputation also means demand can spike unpredictably, especially on weekend evenings.
+## The courtyard and the craft collection
 
-If you're the kind of traveler who likes people-watching alongside the meal, this is one of the more reliable places in the city for it. Just don't expect the casual, in-and-out pace of a street-side chaikhana.
+For an outdoor table, you can choose between the shaded courtyard and the terrace. If you prefer to eat inside, the former house has several dining rooms.
 
-## Booking a table
+The craft collection includes handmade ceramics and textiles decorated with traditional suzani embroidery. Both are on display in the restaurant's interior.
 
-Given the multi-floor layout and its popularity, calling ahead or booking through whatever reservation channel the restaurant currently offers is the safer move, particularly for dinner or weekend visits. Walk-ins are possible but you risk a long wait or a table far from the terrace if the room is already busy.
+## Finding Caravan in Yakkasaray
 
-Because this is a well-regarded, frequently visited restaurant rather than a quiet neighborhood find, treat it as a place where showing up with a plan pays off. Arriving with a group of four or more, in particular, is worth flagging when you book so staff can prepare the right table.
-
-## Ordering the way locals do
-
-Plov here isn't a side dish, it's the reason to come, so build the meal around it. Ask your server to walk you through the two styles on offer if the menu doesn't spell out the difference clearly enough for a first-time visitor.
-
-Uzbek dining culture leans communal: shared plates, tea poured continuously throughout the meal, and dishes arriving in a loose sequence rather than strict courses. Don't rush the table; a proper Uzbek meal, especially one built around plov, is meant to stretch over an hour or more.
-
-Card payment is standard at restaurants of this caliber in Tashkent, but it's sensible to carry some cash in Uzbekistani som as a backup. Tipping isn't as rigidly expected as in some countries, but rounding up or leaving a modest tip for attentive service is common practice at sit-down restaurants in the capital.
-
-Before you go, confirm current opening hours, terrace availability, and whether reservations are required or simply recommended. Details like these shift restaurant to restaurant and season to season in Tashkent, and a quick call or check of the restaurant's own listings will save you a wasted trip.
+The restaurant's address is 22 Abdulla Qahhor Street in Tashkent's Yakkasaray district.

@@ -1,50 +1,45 @@
 ---
 lang: es
 slug: istanbul-sakhalin
-srcHash: 'e16be453cb38'
+srcHash: '1ab64b916b09'
 title: 'Sakhalin: guía de viaje de Estambul'
-description: Sakhalin en Estambul es la segunda sede turca del concepto de mariscos Sakhalin, ubicada dentro del Zorlu Center, en el lado europeo de la ciudad.
-quickAnswer: Sakhalin en Estambul es la segunda sede turca del concepto de mariscos Sakhalin, ubicada dentro del Zorlu Center, en el lado europeo de la ciudad. Funciona bajo el sello White Rabbit Family del chef Vladimir Mukhin, reconocido por su cocina de mariscos con fusión mediterránea-asiática, así que conviene reservar con antelación y confirmar los horarios directamente con el restaurante, ya que al tratarse de una apertura reciente el calendario puede variar. Vale la pena ir por el concepto y el prestigio del chef, no por buscar una comida económica.
+description: Sakhalin, en el Zorlu Center de Estambul, une cocina mediterránea y asiática de pescado y marisco. Las reservas en línea requieren confirmación.
+quickAnswer: Sakhalin es un restaurante de pescados y mariscos en Zorlu Center, en el 2 de Koru Sokak, barrio de Levazım, distrito de Beşiktaş de Estambul. Combina cocina mediterránea y asiática y tiene una barra de pescados y mariscos crudos con acuario y vitrina refrigerada. En noviembre de 2025, OGGUSTO encontró pocas opciones vegetarianas y sin gluten. Solicite mesa en la web del restaurante y espere a que el equipo confirme la reserva.
 faq:
-  - q: ¿Dónde está exactamente Sakhalin Istanbul?
-    a: Dentro del Zorlu Center, en el lado europeo de Estambul, junto a las tiendas de lujo del complejo y su sala de artes escénicas.
-  - q: ¿Quién está detrás de Sakhalin?
-    a: Forma parte de White Rabbit Family, el grupo de restaurantes liderado por el chef con estrella Michelin Vladimir Mukhin; esta es la segunda sede del concepto en Turquía.
-  - q: ¿Necesito reservar?
-    a: Sí, conviene reservar con antelación. Al tratarse de un concepto de mariscos recién inaugurado y de alto perfil dentro de un centro comercial de primer nivel, las mesas se llenan rápido, especialmente por las noches y los fines de semana.
-  - q: ¿Qué tipo de comida sirve Sakhalin?
-    a: Mariscos con fusión mediterránea-asiática, un estilo distinto al de los restaurantes tradicionales de pescado a la parrilla de Estambul.
-  - q: ¿Cómo se llega al Zorlu Center?
-    a: Hay acceso en metro, además de aparcamiento y servicio de valet en el centro comercial; conviene confirmar la estación de metro más cercana y las opciones de transporte vigentes antes de ir, ya que la infraestructura alrededor del complejo puede cambiar.
+  - q: ¿Dónde está Sakhalin en Estambul?
+    a: En Zorlu Center, en el 2 de Koru Sokak, barrio de Levazım, en Beşiktaş.
+  - q: ¿Queda reservada la mesa al enviar el formulario?
+    a: Al enviar el formulario, usted solicita una mesa. El restaurante se pondrá en contacto con usted para confirmar la reserva.
+  - q: ¿Qué plato de marisco se puede compartir entre dos?
+    a: En noviembre de 2025, los espaguetis con bogavante y salsa de tomate se servían para dos. También había linguine de cangrejo con salsa de bisque.
+  - q: ¿Qué incluía el menú degustación?
+    a: En noviembre de 2025, Başak Güsar, de OGGUSTO, probó seis platos salados y dos postres. Destacó la cigala con caviar de esturión y los raviolis de gambas con bisque.
+  - q: ¿Hay platos vegetarianos y sin gluten?
+    a: OGGUSTO indicó en noviembre de 2025 que había pocas opciones de ambos tipos. Si necesita alguna de ellas, pregunte por los platos disponibles al solicitar mesa.
 ---
 
-## Qué es realmente Sakhalin
+En Sakhalin, junto a la vitrina refrigerada de la barra de marisco hay un acuario. La cocina combina técnicas y sabores mediterráneos y asiáticos con ingredientes de procedencia local. En noviembre de 2025, OGGUSTO destacó los colores y las formas orgánicas del mar que inspiran la decoración del comedor.
 
-Sakhalin es un restaurante de mariscos de White Rabbit Family, el grupo creado alrededor del chef con estrella Michelin Vladimir Mukhin. Esta sede de Estambul es la segunda ubicación del concepto en Turquía y se encuentra dentro del Zorlu Center, uno de los principales complejos comerciales y culturales de la ciudad, en el lado europeo. La cocina apuesta por una fusión mediterránea-asiática centrada en el marisco, alejándose de la fórmula clásica de las parrillas de pescado del Bósforo.
+## Cangrejo real y bogavante para dos
 
-Mukhin se dio a conocer en Moscú con White Rabbit, un habitual de las listas de los mejores restaurantes del mundo, por lo que Sakhalin llega con un peso gastronómico real detrás y no como una simple importación genérica.
+En noviembre de 2025, la ensalada Sakhalin reunía cangrejo real, aguacate y huevas de pez volador, con una salsa rouille ligera. Los espaguetis con bogavante y salsa de tomate se servían para dos.
 
-## Por qué importa el Zorlu Center
+Entre los demás platos calientes de aquel mes figuraban los linguine de cangrejo con bisque y el lenguado con salsa de Grand Marnier. De postre se podía elegir entre pavlova, crème brûlée y varios tipos de mochi.
 
-El Zorlu Center no es un centro comercial elegido al azar. Alberga un centro de artes escénicas, tiendas de lujo y un conjunto de aperturas gastronómicas ambiciosas, lo que lo convierte en un lugar pensado para una marca que busca un público internacional y con sensibilidad de diseño. El complejo está en el lado europeo, se puede llegar en metro y funciona como un destino en sí mismo: hay que contar con valet y aparcamiento del centro comercial en lugar de estacionamiento en la calle.
+En noviembre de 2025, OGGUSTO señaló que había pocas opciones vegetarianas y pocas opciones sin gluten. Si necesita alguno de ellos, pregunte por las opciones para el día de su visita al solicitar mesa.
 
-Al estar dentro de un complejo comercial, Sakhalin convive con casas de moda de alta gama y un ambiente interior de diseño marcado, muy distinto a los puestos de pescado de Kumkapı o Karaköy.
+## Ocho pases y los vinos del sumiller
 
-## Reservas y qué esperar
+En su reseña de noviembre de 2025 para OGGUSTO, Başak Güsar describió el menú degustación emblemático de la casa que probó, compuesto por seis platos salados y dos postres. Destacó la cigala con caviar de esturión y los raviolis de gambas con bisque.
 
-Hay que tratarlo como un restaurante de reserva, no como uno al que se llega sin avisar. Un concepto recién inaugurado y firmado por un chef reconocido, dentro de un centro comercial de primer nivel, llena las mesas rápido, sobre todo las noches de fin de semana.
+Güsar también valoró que el sumiller eligiera vinos poco habituales para maridar con el menú degustación.
 
-- Reserve con antelación a través de los canales oficiales del restaurante o del directorio gastronómico del Zorlu Center
-- Confirme el horario de apertura vigente antes de ir, ya que al ser una apertura reciente el horario todavía puede estar ajustándose
-- Al reservar, pregunte por el menú degustación o los platos insignia
-- El código de vestimenta tenderá a lo elegante-informal, en línea con los locales de lujo vecinos del centro comercial
+## El equipo de Sakhalin en Estambul
 
-No dé por sentados los precios: una cocina de fusión con mariscos y sello de un chef vinculado a Michelin, dentro de un complejo de lujo, se ubica en el rango más alto, pero conviene consultar directamente los precios exactos de la carta en lugar de suponerlos.
+El empresario de restauración Boris Zarkov y el chef Vladimir Mukhin colaboraron en la creación de Sakhalin Istanbul. El restaurante de Estambul pertenece a White Rabbit Family y llegó después de los de Moscú, Dubái y Bodrum. Food in Life informó de su apertura el 26 de marzo de 2024.
 
-## Cómo pedir y comportarse en el local
+Mukhin supervisa los menús de todos los restaurantes Sakhalin. Doğukan Kaya fue uno de los cocineros del equipo que abrió el local de Estambul. En noviembre de 2025, OGGUSTO lo presentó como jefe de cocina del restaurante.
 
-Conviene seguir el ritmo de la sala en lugar de aplicar las costumbres de una lokanta informal. El personal de restaurantes de este nivel suele guiar el ritmo entre los platos, así que si no está familiarizado con los formatos de degustación, lo mejor es dejar que ellos marquen el paso. El pago con tarjeta y móvil es lo habitual en todos los restaurantes del Zorlu Center, por lo que llevar efectivo no es necesario aquí.
+## Cómo reservar en Zorlu Center
 
-En la escena gastronómica de alta gama de Estambul, la propina suele ser discrecional, entre un 5% y un 10%, y se añade a la cuenta si el servicio no está ya incluido.
-
-Si se busca el concepto de fusión sin comprometerse con una degustación completa, conviene preguntar al llegar si existe una opción más breve a la carta, ya que los menús de fusión de mariscos de este nivel suelen construirse por defecto en torno a un formato más largo.
+Sakhalin está en Zorlu Center, en el 2 de Koru Sokak, en Levazım, Beşiktaş. Solicite mesa mediante el formulario de la web del restaurante. La reserva queda formalizada cuando el restaurante se pone en contacto con usted para confirmarla.

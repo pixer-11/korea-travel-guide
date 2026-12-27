@@ -1,82 +1,47 @@
 ---
 lang: es
 slug: birmingham-blacklock-birmingham
-srcHash: '3f22e15e1efc'
+srcHash: '622ff0afc9ac'
 title: 'Blacklock: dónde comer en Birmingham'
-description: El grupo londinense de asadores Blacklock acaba de abrir restaurante en Birmingham. Ocupa una vicaría victoriana de Cathedral Square, junto a la catedral de San Felipe (St Philip's Cathedral), en pleno Colmore Business District.
-quickAnswer: Blacklock Birmingham es el nuevo restaurante del grupo londinense de asadores de chuletas. Se ha instalado en una vicaría victoriana de Cathedral Square, junto a la catedral de San Felipe (St Philip's Cathedral), en el Colmore Business District del centro de la ciudad. Llega después de la apertura de Mánchester en 2024 y con fama de buen producto, trato cercano y precios razonables. Como acaba de abrir, conviene consultar el horario en la web oficial de Blacklock y reservar mesa antes de ir.
+description: Blacklock es un restaurante de carnes en una casa parroquial victoriana de Birmingham, con filetes y chuletas para compartir. El domingo, solo asados.
+quickAnswer: Blacklock es un restaurante británico de carnes en el 4 de St Philip's Place, con vistas a Cathedral Square, en Birmingham, a un minuto a pie aproximadamente de la parada de tranvía Bull Street. Hay filetes individuales y chuletas para compartir, pero los domingos solo se sirven asados. Puede reservar por correo electrónico para un máximo de 12 personas a mediodía u ocho por la noche. También admiten clientes sin reserva y tienen lista de espera virtual si se llena el comedor.
 faq:
-  - q: ¿Dónde se encuentra exactamente Blacklock Birmingham?
-    a: Ocupa una vicaría victoriana de Cathedral Square, junto a la catedral de San Felipe (St Philip's Cathedral), en el Colmore Business District de Birmingham, a dos pasos de Colmore Row.
-  - q: ¿Cuál es la estación más cercana a Blacklock Birmingham?
-    a: La estación de tren más próxima es Birmingham Snow Hill, a pocos minutos a pie. Birmingham New Street y Grand Central quedan a unos diez minutos andando, y las paradas de tranvía de St Chads y Bull Street también están cerca.
-  - q: ¿Hace falta reservar en Blacklock Birmingham?
-    a: Sí, sobre todo para las noches de fin de semana y los domingos. Se trata de un local recién abierto de un grupo muy solicitado, así que conviene reservar a través de la web oficial de Blacklock y confirmar allí el horario.
-  - q: ¿Qué tipo de cocina ofrece Blacklock?
-    a: Blacklock es un asador centrado en carne de buena procedencia, en especial chuletas, y en platos pensados para compartir. Consulte la carta de Birmingham en la web oficial, porque los platos pueden variar respecto a los de los locales de Londres y Mánchester.
-  - q: ¿Qué se puede visitar cerca antes o después de comer?
-    a: Merece la pena entrar en la catedral de San Felipe para ver sus vidrieras de Burne-Jones. También puede acercarse a pie a Victoria Square, Chamberlain Square y el Museo y Galería de Arte de Birmingham (Birmingham Museum and Art Gallery), o tomar el tranvía para llegar en un momento al Jewellery Quarter.
+  - q: ¿Dónde está Blacklock en Birmingham?
+    a: En una antigua casa parroquial victoriana situada en el 4 de St Philip's Place, con vistas a Cathedral Square. La parada de tranvía Bull Street queda a un minuto a pie aproximadamente.
+  - q: ¿Puedo comer allí solo?
+    a: Sí. El filete especial de corte grueso se puede pedir para una persona y también hay platos para compartir.
+  - q: ¿Se puede pedir la carta habitual el domingo?
+    a: No. Solo se sirve el menú de asados, con patatas asadas, pudines de Yorkshire y toda la salsa de carne que quiera.
+  - q: ¿Es obligatorio reservar?
+    a: Blacklock recomienda reservar, pero también admite clientes sin reserva. Si al llegar no hay mesa, puede apuntarse a una lista de espera virtual.
+  - q: ¿Cómo se accede sin subir escalones?
+    a: Toque el timbre situado justo debajo de la vitrina de la carta para pedir ayuda.
 ---
 
-Cathedral Square es uno de los pocos rincones del centro de Birmingham donde el bullicio se apaga. Plátanos de sombra y lápidas pueblan el antiguo cementerio parroquial que rodea la catedral de San Felipe (St Philip's Cathedral), y a mediodía los oficinistas almuerzan en sus bancos. En una vicaría victoriana situada en un extremo de la plaza se ha instalado Blacklock, un asador londinense que estrena así en Birmingham una dirección de una solemnidad poco habitual.
+El Blacklock de Birmingham sirve exclusivamente el menú de asados durante todo el domingo. Los demás días ofrece su carta habitual de cortes individuales y fuentes de chuletas para compartir.
 
-## Un asador en la vicaría
+## Un filete individual o chuletas para compartir
 
-Blacklock nació en Londres como asador de chuletas a la inglesa. El grupo se ha hecho un nombre gracias a tres virtudes: un producto elegido con esmero, un servicio del que la clientela no deja de hablar y una relación calidad-precio poco común en un restaurante de carne de la capital. En 2024 abrió en Mánchester con buenos resultados, y ahora le toca el turno a Birmingham.
+Blacklock compra carne de vacuno británico a la familia Warren y la madura en seco en Birmingham. El especial de lomo de corte grueso se puede pedir para una persona o para compartir.
 
-Lo más llamativo es el edificio. La mayoría de los asadores ocupan sótanos o locales de calles comerciales, pero este se aloja en una antigua casa parroquial victoriana con vistas a una catedral barroca de principios del siglo XVIII. Una sola comida basta, pues, para conocer un rincón verdaderamente antiguo de una ciudad más conocida por reinventarse una y otra vez.
+En marzo de 2025, Central BID describió el «All In» como una fuente para compartir con chuletas de vacuno, cerdo y cordero apiladas sobre panes planos tostados al fuego.
 
-## Lo que promete el nombre
+Central BID también explicó cómo se sirve la tarta de queso y chocolate blanco de la abuela, «Granny’s». El personal lleva la fuente a la mesa y sirve la tarta hasta que usted indique que tiene suficiente.
 
-En Blacklock, la chuleta es la protagonista. Tanto el nombre como el estilo del grupo beben de los viejos asadores ingleses, adonde se iba a comer carne hecha sin complicaciones a fuego vivo y a compartirla en la mesa. En Londres debe su fama a sus generosos platos para compartir y a unos asados dominicales que se reservan con semanas de antelación.
+## Un menú dedicado al asado dominical
 
-Consulte la carta de Birmingham en la web oficial antes de ir y no dé por hecho que encontrará todos los platos de Londres. Eso sí, es de esperar que la esencia del asador se mantenga:
+Para el asado del domingo, Blacklock cuelga grandes piezas de carne sobre las brasas y las asa lentamente. Se sirven con patatas asadas y pudines de Yorkshire, y puede pedir tanta salsa de carne como quiera.
 
-- Chuletas y cortes de proveedores identificados y seleccionados con cuidado
-- Platos pensados para compartir en lugar de principales individuales
-- Una propuesta especial para el domingo, si se repite el modelo londinense
+En la barra, Blacklock colabora con Birmingham Brewing Co. y GlassHouse Beer Co. También hay vino de grifo.
 
-Merece la pena detenerse en su fama de buenos precios. En Londres, Blacklock es conocido como un lugar donde una cena a base de carne no deja la sensación de haber pagado de más. Si los precios de Birmingham están a la altura es algo que habrá que comprobar en la carta publicada, no algo que se pueda suponer.
+## Reservas por correo y lista de espera
 
-## Cómo reservar mesa en Cathedral Square
+El restaurante de Birmingham acepta reservas por correo electrónico para un máximo de 12 personas a mediodía y ocho por la noche. Las horas más solicitadas del domingo pueden agotarse con mucha antelación.
 
-Reserve con antelación. En los demás locales del grupo, las mesas de fin de semana suelen agotarse pronto, y una apertura nueva en una ciudad de este tamaño atraerá a mucho público durante los primeros meses. Haga la reserva a través de la web oficial de Blacklock, con bastante tiempo si piensa ir un domingo o un viernes o sábado por la noche.
+Blacklock recomienda reservar, pero también recibe a quienes se presentan sin reserva. Si todas las mesas están ocupadas al llegar, dispone de una lista de espera virtual.
 
-Algunos consejos útiles:
+## Cómo llegar a la antigua casa parroquial
 
-- **Si puede, vaya en grupo.** El formato para compartir es ideal para tres o cuatro personas, y así podrá probar más platos de la carta.
-- **Lo habitual es pagar con tarjeta** en los restaurantes británicos de este tipo, y el pago sin contacto se acepta en todas partes.
-- **Revise la cuenta antes de dejar propina.** Muchos restaurantes británicos añaden un cargo por servicio de carácter voluntario. Si ya figura, no hace falta dejar más propina, y si el servicio no ha estado a la altura, puede pedir que lo retiren.
-- **Entre semana por la noche es buena opción.** Al acabar la jornada laboral, los oficinistas abandonan Colmore Row y la plaza recupera la calma.
+El comedor ocupa una casa parroquial victoriana con vistas a Cathedral Square, en el 4 de St Philip's Place. Blacklock describe el ambiente como informal y relajado.
 
-Antes de salir, confirme la fecha de apertura y el horario. Un restaurante tan reciente puede empezar con una apertura de prueba o abrir menos días al principio.
-
-## Cómo llegar a pie, en tren o en tranvía
-
-Cathedral Square se encuentra en pleno Colmore Business District, a poca distancia a pie de las principales estaciones de la ciudad.
-
-- **Birmingham Snow Hill** es la estación de tren más próxima: desde allí se llega a la catedral en pocos minutos caminando por Colmore Row.
-- **Birmingham New Street y Grand Central** quedan a unos diez minutos a pie, cuesta arriba por las calles comerciales peatonales que rodean New Street y Corporation Street.
-- **Los tranvías del West Midlands Metro** paran cerca, en St Chads y en Bull Street, dos paradas desde las que se llega fácilmente a la plaza.
-
-Si puede evitarlo, no vaya en coche. En el centro de Birmingham cuesta mucho aparcar, y las calles interiores están diseñadas para disuadir a los conductores. Desde las estaciones, siga las indicaciones hacia St Philip's Cathedral y desembocará en la plaza.
-
-## Antes de cenar: el interior de San Felipe
-
-Antes de sentarse a la mesa, entre en la catedral. San Felipe se construyó a principios del siglo XVIII como iglesia parroquial, según un proyecto barroco inglés de Thomas Archer, y en 1905 fue elevada a catedral. Es un templo recogido y luminoso, cuya piedra de color miel contrasta con los edificios de oficinas acristalados que la rodean.
-
-Pero el verdadero motivo para visitarla son sus vidrieras. Cuatro de ellas las diseñó Edward Burne-Jones, natural de Birmingham, y las fabricó Morris & Co. Sus rojos y azules intensos tienen una fuerza poco común en el vidrio religioso, y la más célebre es la del Juicio Final, en el extremo occidental. Consulte el horario de visitas en la web de la propia catedral, ya que los oficios tienen prioridad.
-
-En el exterior, el antiguo cementerio parroquial tiene un apodo popular: Pigeon Park, el «parque de las palomas». Cuenta con senderos, césped y numerosos bancos, y cuando hace buen tiempo resulta un lugar agradable para esperar si ha llegado antes de la hora de su reserva.
-
-## Las calles que rodean la plaza
-
-Después de cenar, hay mucho que ver a pocos pasos. Uno de los lados de la plaza lo recorre Colmore Row, flanqueada por altos edificios comerciales victorianos, muchos de ellos convertidos hoy en bares y restaurantes. A pocos minutos a pie hacia el suroeste se llega a Victoria Square y a Chamberlain Square, donde se alzan el Ayuntamiento de Birmingham (Birmingham Town Hall), la Council House y el edificio del Museo y Galería de Arte de Birmingham (Birmingham Museum and Art Gallery).
-
-El Jewellery Quarter, el antiguo barrio de talleres de joyería de Birmingham, está a un breve trayecto en tranvía o a un paseo algo más largo hacia el noroeste desde Snow Hill. Sus pubs y bares son una buena alternativa para tomar la última copa lejos del distrito de oficinas del centro.
-
-## Para quién es esta mesa
-
-Blacklock es ideal para grupos y ocasiones especiales: una reunión de domingo, un cumpleaños o una cena con amigos dispuestos a compartirlo todo. Sus locales de Londres son conocidos por su ambiente distendido y su trato amable, y su seña de identidad es la generosidad más que la formalidad.
-
-No es el sitio indicado para un almuerzo rápido en solitario en la barra ni para una comida en la que predominen los platos vegetarianos. En cambio, para quien disfrute de la carne bien hecha y quiera descubrir una cara menos conocida del centro de Birmingham, la dirección en la plaza de la catedral bien merece la reserva.
+La parada de tranvía Bull Street queda a un minuto a pie aproximadamente. Desde la estación Birmingham Snow Hill se tarda entre tres y cinco minutos a pie aproximadamente. Si necesita entrar sin subir escalones, toque el timbre que hay justo debajo de la vitrina de la carta.

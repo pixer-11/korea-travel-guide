@@ -1,25 +1,25 @@
 ---
 title: 'Li Lian: Where to Eat in Jakarta'
-description: Li Lian is Park Hyatt Jakarta's first Chinese restaurant, on the hotel's 19th floor in the Thamrin/Menteng area of Central Jakarta, serving contemporary Chinese cuisine and refined dim sum with skyline views.
+description: Li Lian at Park Hyatt Jakarta roasts Peking duck over rambutan wood and carves it at the table. There’s unlimited dim sum at Yum Cha lunch.
 country: Indonesia
 region: Jakarta
 category: restaurant
 pubDate: '2026-08-05'
 tags:
   - jakarta
-  - new & trending
-quickAnswer: Li Lian is Park Hyatt Jakarta's first Chinese restaurant, on the hotel's 19th floor in the Thamrin/Menteng area of Central Jakarta, serving contemporary Chinese cuisine and refined dim sum with skyline views. It's a newer, trending arrival, so book ahead and confirm current hours directly with the hotel before you go. This isn't a walk-in noodle counter, it's a dress-up, reserve-a-table occasion.
+  - local restaurant
+quickAnswer: Li Lian is a Cantonese restaurant inside Park Hyatt Jakarta. Its signature Peking duck spends 50 minutes in a rambutan wood-fired oven before it’s carved at your table. The Yum Cha lunch includes unlimited handmade dim sum, and the open-air Veranda looks out towards Monas. Book online through TableCheck.
 faq:
-  - q: How do I get to Li Lian?
-    a: It's on the 19th floor of Park Hyatt Jakarta on the Thamrin corridor in Central Jakarta, close to Bundaran HI Station on the Jakarta MRT and near Plaza Indonesia; a taxi or Grab/Gojek from most Central Jakarta hotels takes well under 20 minutes outside rush hour.
-  - q: Do I need a reservation?
-    a: Yes, as a trending, recently-opened hotel restaurant with private dining rooms, Li Lian is best booked ahead, particularly for weekend evenings; call or book through Park Hyatt Jakarta directly.
-  - q: What kind of food does Li Lian serve?
-    a: Contemporary Chinese cuisine with a strong dim sum program, served in a refined, plated style rather than trolley-cart dim sum service.
-  - q: What's the best time to visit for the view?
-    a: Aim for a sunset or early-evening seating to watch the Jakarta skyline shift from daylight haze to city lights; weekday evenings are likely quieter than weekends.
-  - q: Should I check anything before I go?
-    a: Yes, since this is a newly opened restaurant, confirm current opening hours, menu details, and reservation policy directly with Park Hyatt Jakarta before visiting.
+  - q: Where is Li Lian?
+    a: It’s inside Park Hyatt Jakarta. The restaurant opened on 19 October 2025.
+  - q: What comes with the Peking duck?
+    a: The duck is carved at the table and comes with warm pancakes, sugar, leek, cucumber, garlic and the chef’s own sauce.
+  - q: Is there an unlimited dim sum lunch?
+    a: Yes. The Yum Cha lunch includes as much handmade dim sum and as many Cantonese specialities as you like.
+  - q: Can I book a private room for 14?
+    a: The Beijing and Shanghai rooms each accommodate up to 14 guests. All the Park Suites private dining rooms have karaoke equipment.
+  - q: How do I book a table?
+    a: Park Hyatt Jakarta takes online reservations for Li Lian through TableCheck.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/5230553_yWt2RCcryiMNpffjm8RXFF8UMtXgfLD_pXR8U3d8VN8.jpg
@@ -29,35 +29,27 @@ heroImage:
   focus:
     x: 45
     'y': 55
+updatedDate: '2026-12-27'
 ---
-You step out of the elevator on the 19th floor and the noise of Jakarta's street level (the honking, the motorbikes, the hawker carts) is already a memory. Li Lian sits inside Park Hyatt Jakarta, and the room announces itself quietly: lacquered surfaces, warm lighting, the kind of hush that comes from thick carpet and good acoustic design.
 
-Through the windows, the city spreads out in a haze of tower blocks and, at dusk, a grid of headlights and neon that makes the whole dining room feel like it's floating above the traffic rather than sitting in it.
+At Li Lian, the wood that fires the duck oven comes from local rambutan trees. The restaurant’s signature Peking duck roasts slowly for 50 minutes, then comes to the table for carving. Park Hyatt Jakarta opened Li Lian on 19 October 2025. The restaurant takes its inspiration from Cantonese home cooking and family traditions passed down through several generations.
 
-## Why Li Lian stands out
+## Peking duck for the table
 
-This is Park Hyatt Jakarta's first Chinese restaurant, and that "first" matters. It signals a hotel putting real weight behind the concept rather than treating it as an afterthought banquet room. The kitchen works in contemporary Chinese cuisine, with a dim sum program that's clearly the showcase: delicate, kitchen-forward versions of the classics rather than trolley-service quantity. The setting is deliberately dual-natured: opulent enough for a celebration, but composed in a way that still feels intimate rather than cavernous.
+The carved duck comes with warm pancakes and a selection of accompaniments. You can wrap the duck in a pancake with leek, cucumber, garlic and the chef’s special sauce. Sugar is also served alongside the duck.
 
-Private dining rooms are part of the design, which tells you this is a place built as much for business lunches and family celebrations as for a casual date night.
+Executive Chinese chef Tan Kwang Aik oversees the Cantonese cooking and seasonal dishes. Dishes are served family-style for sharing.
 
-## Getting there
+## Yum Cha and the dishes to share
 
-Li Lian is inside Park Hyatt Jakarta, in the Thamrin corridor of Central Jakarta, the same general area as Plaza Indonesia and the Bundaran HI (Hotel Indonesia roundabout), one of the city's most recognizable landmarks. If you're using the Jakarta MRT, Bundaran HI Station on the north–south line puts you within easy walking distance of this cluster of hotels and malls; a taxi or ride-hail app (Grab or Gojek) from most Central Jakarta hotels should take well under 20 minutes outside of rush hour.
+Huang Jie Qiang, Li Lian’s dim sum chef, has more than a decade of experience. The Yum Cha lunch includes unlimited handmade dim sum and other Cantonese specialities.
 
-Given the hotel's high-rise setting and the restaurant's 19th-floor position, allow a few extra minutes for lobby check-in and elevator access compared to a street-level restaurant.
+In January 2026, the kitchen was smoking its char siew, or barbecued pork, with jasmine tea. Another pork dish, crispy belly, came to the table on a hot stone. The fried rice combined beetroot with lap cheong, a Chinese sausage.
 
-## What to expect at the table
+## A view of Monas or a room of your own
 
-Go in expecting a dim sum-led menu alongside broader contemporary Chinese cooking: think refined, plated interpretations rather than a rowdy, cart-pushed dim sum hall. The room is styled for lingering: expect a proper multi-course sit-down rather than a quick in-and-out lunch, especially if you book one of the private rooms for a group. Because this is a newer opening still building its reputation, exact dishes, set menus and price points are worth confirming directly with the hotel when you reserve, rather than assuming a fixed menu. Kitchens at this stage often adjust and refine.
+Book online through TableCheck. For a meal in the open air, the Veranda has a view across Jakarta’s skyline to the National Monument, known as Monas.
 
-## When to go
+There are six private dining rooms. The two largest, Beijing and Shanghai, each have space for up to 14 people. All the Park Suites private dining rooms have karaoke equipment.
 
-Skyline dining rewards timing. A sunset arrival lets you watch Jakarta's light shift from hazy gold to a dense field of lights, which is arguably the single best visual argument for eating on the 19th floor rather than at street level. Given its status as a trending, recently-opened spot inside a five-star hotel, weekend evenings are likely to draw both hotel guests and Jakarta diners looking to try the new opening, a weekday evening or an early seating may be calmer if you'd rather have the view without a wait.
-
-## How to visit like a local
-
-Book ahead. In Jakarta, hotel fine-dining restaurants (especially newly opened, buzzed-about ones) fill up on weekend evenings and around celebrations, and Li Lian's private dining rooms suggest it's already positioning itself for group bookings and business entertaining, so calling or booking online rather than walking in is the norm here, not the exception. Smart-casual dress is the safe default for a five-star hotel restaurant in Jakarta; you won't need a jacket, but flip-flops and beach shorts will feel out of place.
-
-Payment is by card as standard at this level of hotel dining. Don't expect a cash-only setup. If you're unsure about dietary notes, portion sizes for shared dim sum, or whether a set menu is running, ask when you reserve rather than guessing; hotel restaurants in Jakarta are generally responsive to that kind of question ahead of your visit.
-
-And because opening hours, seating times and menu details for a newly launched restaurant can shift as the kitchen settles in, treat anything beyond these broad strokes, including exact hours, as something to reconfirm with Park Hyatt Jakarta directly before you set out, especially if you're planning around sunset or booking a private room for a special occasion.
+For a larger celebration, the restaurant has a separate space called the Park Lounge, which can accommodate up to 120 guests.

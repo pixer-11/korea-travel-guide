@@ -1,51 +1,43 @@
 ---
 lang: es
 slug: osaka-bible-club-osaka
-srcHash: '348e9166da6b'
+srcHash: 'ed13dbbaae05'
 title: 'Bible Club: Guía de viaje de Osaka'
-description: Bible Club es un bar de cócteles de estilo retro americano escondido en el distrito de vida nocturna de Shinsaibashi/Namba, en Osaka, que actualmente figura en la lista Asia's 100 Best Bars 2026.
-quickAnswer: 'Bible Club es un bar de cócteles de estilo retro americano escondido en el distrito de vida nocturna de Shinsaibashi/Namba, en Osaka, que actualmente figura en la lista Asia''s 100 Best Bars 2026. Lo ideal es visitarlo un día entre semana, cuando el ritmo en la barra es más pausado y propicio para la conversación: ve por los tragos de destilados poco comunes y por el ambiente, no para una copa rápida de entrada y salida. Reserva con antelación si puedes y confirma el horario actual antes de salir, ya que un bar tan comentado tiende a modificar su política de reservas a medida que crece la demanda.'
+description: Bible Club es una coctelería en un sótano de Osaka con antigüedades de EE. UU. Sirve un Penicillin con dos whiskies y un Negroni Flip con huevo.
+quickAnswer: Bible Club es una coctelería de 38 plazas situada en el primer sótano del 2-1-11 de Shinsaibashisuji, en Chuo-ku, Osaka. Es el local hermano del Bible Club de Portland, Oregón, y gran parte del mobiliario original procedía de Estados Unidos y databa de alrededor de 1910. El Penicillin lleva dos whiskies escoceses y Time Out también encontró cuatro cócteles sin alcohol. Puede llamar al bar para preguntar si hay sitio.
 faq:
-  - q: ¿Cómo llego a Bible Club en Osaka?
-    a: Está en el distrito de entretenimiento de Shinsaibashi/Namba, a poca distancia a pie de la estación de Shinsaibashi (línea Midosuji) o de la estación de Namba (líneas Midosuji, Sennichimae y Nankai). Usa una app de mapas para el último tramo, ya que las calles de los alrededores son muy densas y fáciles de confundir.
-  - q: ¿Necesito reserva?
-    a: Dado que el bar figura en la lista Asia's 100 Best Bars 2026, lo más prudente es reservar con antelación siempre que sea posible, sobre todo los fines de semana. Consulta la política de reservas actual del bar antes de ir.
-  - q: ¿Por qué es conocido Bible Club?
-    a: Por su ambiente retro de estilo americano combinado con una colección de destilados notablemente rara y valiosa, además de su reconocimiento en la lista Asia's 100 Best Bars 2026.
-  - q: ¿A qué hora debería ir?
-    a: Está pensado para una visita nocturna y sin prisas, más que para una copa rápida durante el día. Confirma directamente el horario de apertura actual antes de planear tu noche, ya que aquí no se especifica un horario fijo.
-  - q: ¿Está cerca de otros lugares de interés de Osaka?
-    a: 'Sí: se encuentra en el mismo entorno de Shinsaibashi/Namba que el canal de Dotonbori, el cartel de Glico y la galería comercial de Shinsaibashi-suji, así que combina fácilmente con una noche de turismo y cena por la zona.'
+  - q: ¿Dónde está la entrada de Bible Club?
+    a: Busque la planta B1F, el primer sótano, en el 2-1-11 de Shinsaibashisuji, en Chuo-ku, Osaka.
+  - q: ¿Qué líneas de metro pasan por la estación de Shinsaibashi?
+    a: Las líneas Midosuji y Nagahori Tsurumi-ryokuchi de Osaka Metro.
+  - q: ¿Cuántas plazas tiene el bar?
+    a: Tiene 38 plazas. Puede llamar al bar para consultar la disponibilidad.
+  - q: ¿Qué cócteles recomienda Time Out?
+    a: Entre sus favoritos están el Negroni Flip, que lleva huevo, y el Mr Hendrick’s, con ginebra, pepino, lima y sirope de cardamomo de la casa.
+  - q: ¿Hay cócteles sin alcohol?
+    a: Time Out contó cuatro cócteles sin alcohol en la carta, además de una pequeña selección de cócteles de postre.
 ---
 
-## Por qué ir
+Algunos de los artesanos que acondicionaron el interior del Bible Club de Portland, en Oregón, también trabajaron en el local de Osaka. Cuando abrió el 18 de junio de 2018, casi todo lo que había dentro procedía de Estados Unidos y databa de alrededor de 1910.
 
-Shinsaibashi de noche es un muro de ruido: las melodías de los locales de pachinko, los reclamos de los izakayas, el resplandor de neón de Dotonbori a solo unas calles. Bible Club funciona precisamente porque no intenta competir con nada de eso. Cruzas la puerta y el volumen baja, la luz se vuelve cálida y ambarina, y de repente estás en un lugar que se siente más cercano a un supper club de Nueva York en los años 50 que a cualquier cosa que esperarías encontrar en una callejuela de Namba.
+## Cristal y recortes de prensa bajo Shinsaibashi
 
-Madera oscura, iluminación tenue, el chasquido silencioso del hielo picado a mano: es un ejercicio deliberado de bajar el ritmo, y eso le ha valido a Bible Club un lugar en la lista Asia's 100 Best Bars 2026, el tipo de reconocimiento que lo ha transformado de una curiosidad de barrio en un verdadero bar de destino.
+El bar recrea el ambiente de los antiguos bares clandestinos estadounidenses. En el interior de madera se reparten recortes de periódicos y carteles de época. Hasta las copas de cristal son antiguas. En febrero de 2026, Ryusuke Fujimoto era el jefe de barra.
 
-Lo que lo distingue de las decenas de bares con estilo en esta zona de Osaka es la propia barra trasera: estantes repletos de destilados raros y difíciles de encontrar, del tipo de botellas que los coleccionistas serios de whisky y cócteles vintage reconocerán al instante, y que el resto simplemente tendrá que preguntar. Los bartenders se apoyan en esto: espera que te expliquen el trago mientras lo preparan, en lugar de solo servirlo y seguir con lo suyo.
+## La tónica de la casa y dos formas de usar el jengibre
 
-## Cómo llegar
+El BC G&T combina ginebra Citadelle Réserve, extracto de tónica de la casa y tónica Fever-Tree.
 
-Bible Club se encuentra en la zona de Shinsaibashi/Namba, el denso corazón de entretenimiento y compras de Osaka, en el sur de la ciudad. Es el mismo distrito donde están el canal de Dotonbori, el cartel del hombre corriendo de Glico y la galería comercial cubierta de Shinsaibashi-suji, así que nunca estás a más de un corto paseo de una estación de tren.
+El BC Moscow Mule combina vodka BC Moonshine, lima y ginger ale picante. El Penicillin lleva sirope de jengibre casero, limón y miel. La base es whisky Ardbeg de 10 años y, para terminar, se pulveriza un poco de Laphroaig Lore.
 
-Tanto la estación de Shinsaibashi (línea Midosuji) como la estación de Namba (varias líneas, incluidas Midosuji, Sennichimae y la línea Nankai desde el aeropuerto de Kansai) te dejan a poca distancia a pie del barrio. Como las direcciones exactas en esta cuadrícula de callejuelas estrechas pueden resultar genuinamente confusas incluso para los locales, conviene marcar el punto en una app de mapas antes de salir del hotel, en lugar de intentar orientarse solo por puntos de referencia una vez en medio del bullicio de la galería comercial.
+El BC Old Fashioned se prepara con bourbon Russell’s Reserve de 10 años. El BC Vieux Carré lleva whisky de centeno, Hennessy VSOP, vermut Carpano Antica, Bénédictine y bíter. El Jack Rose combina calvados, granadina de la casa, limón y bíter Peychaud’s.
 
-## Qué esperar dentro
+## Un Negroni con huevo
 
-El propio ambiente ya cuenta gran parte de la historia. Piensa en reservados de cuero, accesorios de latón, esa coreografía pausada del bartender donde un solo trago puede tardar varios minutos en prepararse: este no es un bar para una copa rápida antes de cenar. La colección de destilados raros es la gran protagonista: botellas conseguidas y conservadas de una forma que recompensa tanto a los habituales como a los curiosos que vienen por primera vez.
+Una de las recomendaciones de Time Out es el Negroni Flip. A la ginebra, el Campari y el vermut se suman huevo, almíbar y bíter de naranja. El otro cóctel de ginebra que destaca la revista, el Mr Hendrick’s, combina pepino y lima con sirope de cardamomo elaborado en el bar.
 
-Dada su inclusión en Asia's 100 Best Bars 2026, se puede esperar una carta de cócteles y un nivel de servicio pensados claramente para quienes se toman en serio sus bebidas, sin caer nunca en la pretenciosidad.
+Para la última copa, Time Out recomienda una pequeña selección de cócteles de postre. También contó cuatro opciones sin alcohol.
 
-## Cuándo ir
+## Cómo llegar al sótano
 
-La noche cerrada es el hábitat natural de este bar: la iluminación tenue y la energía discreta y de club tienen mucho más sentido después del anochecer que en horas de luz diurna. Como los menús, los horarios de apertura y las políticas de reserva de un bar tan de moda pueden cambiar rápidamente a medida que crece su popularidad, conviene consultar las publicaciones propias de Bible Club o una plataforma de reservas para conocer el horario del día antes de salir, en lugar de fiarse de lo que se indique aquí.
-
-## Cómo visitarlo como un local
-
-En los bares de cócteles serios de Osaka, el ritmo pausado es precisamente el punto: los locales viven una noche en un bar así como el plan de toda la velada, no como una parada rápida, a menudo saboreando uno o dos tragos bien preparados durante una hora o más, en lugar de ir cambiando de sitio rápidamente. El pago en bares de esta categoría suele aceptarse tanto con tarjeta como en efectivo, aunque es sensato llevar algo de yenes como respaldo, ya que los establecimientos más pequeños de Osaka a veces siguen prefiriendo el efectivo.
-
-Dar propina no es costumbre en ningún lugar de Japón, y este no es la excepción: un agradecimiento sincero al bartender es suficiente. Si el bar acepta reservas, resérvalas con uno o dos días de antelación, especialmente porque su inclusión en Asia's 100 Best Bars probablemente ha aumentado la demanda; presentarse sin avisar una noche de fin de semana es el clásico error de turista.
-
-El otro error habitual es tratarlo como un lugar ruidoso para el previo en grupo antes de salir: este es un bar pensado para la conversación y para prestar atención a lo que hay en tu copa, así que baja el volumen y deja que el bartender te guíe, sobre todo si te intriga alguna de las botellas más raras de la estantería.
+La dirección es 2-1-11 Shinsaibashisuji, en Chuo-ku, Osaka. Busque la indicación B1F, que corresponde al primer sótano. Por la estación de Shinsaibashi pasan las líneas Midosuji y Nagahori Tsurumi-ryokuchi de Osaka Metro.

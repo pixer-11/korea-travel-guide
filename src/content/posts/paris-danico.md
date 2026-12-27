@@ -1,25 +1,25 @@
 ---
 title: 'Danico: Paris Travel Guide'
-description: Danico is a hidden-away cocktail bar in central Paris that was just named the best bar in France at the 2026 French Bar Awards, alongside sister spots The Cambridge Public House and Bar Nouveau.
+description: Danico is a walk-in cocktail bar behind Daroco Bourse in Paris. Its December 2026 menu had drinks inspired by mooncake and made with iced Pu Erh tea.
 country: France
 region: Paris
 category: trendy
 pubDate: '2026-08-19'
 tags:
   - paris
-  - new & trending
-quickAnswer: Danico is a hidden-away cocktail bar in central Paris that was just named the best bar in France at the 2026 French Bar Awards, alongside sister spots The Cambridge Public House and Bar Nouveau. It's a reservation-and-discovery kind of place rather than a walk-in-any-time spot, so confirm current hours and booking policy before you go. Aim for a weeknight and expect a compact room, so arriving early or booking ahead matters.
+  - cocktail bar
+quickAnswer: Danico is a cocktail bar at 6 Rue Vivienne in Paris’s second arrondissement, inside the former Jean Paul Gaultier flagship shop. Go through the Italian restaurant Daroco Bourse to reach the bar. Its December 2026 menu included a cocktail inspired by Chinese mooncakes and another combining baijiu with iced Pu Erh tea. There are no reservations, so just walk in.
 faq:
-  - q: How do I get a table at Danico?
-    a: Check Danico's official booking channel or current online listings before you go. Reservation policy can change, especially since its 2026 award win has driven demand up.
-  - q: Where exactly is Danico located?
-    a: It's in central Paris, close enough to sister bars The Cambridge Public House and Bar Nouveau that many visitors do a short crawl between the three in one evening.
-  - q: What's the best time to visit to avoid crowds?
-    a: Early evening on a weekday, before the late-night crowd arrives, is your best bet for a calmer visit and more attention from the bartenders.
-  - q: Is there a dress code?
-    a: There's no confirmed official policy, but the room's polish and cocktail-bar pedigree make smart-casual the safe choice.
-  - q: Should I visit all three award-winning bars in one night?
-    a: You can, given their proximity, but pacing yourself and giving Danico its own unhurried visit is the better move rather than rushing through a triple crawl.
+  - q: How do I find Danico?
+    a: Go to 6 Rue Vivienne and enter through the Italian restaurant Daroco Bourse. The bar is behind the restaurant. Bourse is the Métro station to look for.
+  - q: Can I reserve a table?
+    a: No. Danico takes walk-ins only, every evening.
+  - q: Which cocktails were on the December 2026 menu?
+    a: Message in a Cake took its inspiration from Chinese mooncakes. Yuan Yang combined baijiu, St-Germain and iced Pu Erh tea.
+  - q: What does the bar look like inside?
+    a: There’s a marble-topped bar, velvet seating and gold detailing. The room has high ceilings and patterned wallpaper.
+  - q: Which awards did Danico win in 2026?
+    a: It came first at the French Bar Awards. In the 50 Best Bars rankings it placed 26th worldwide and 19th in Europe.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/79897552_zPnBp7PcsUfoOBYUD0jaNJcjy7kM6b_P5uvGUAFZPqU.jpg
@@ -29,47 +29,34 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
 ---
-## Why Danico matters right now
 
-You don't stumble onto Danico by accident. It sits behind an unmarked or minimally marked entrance in central Paris, the kind of door you'd walk past twice looking for a house number.
+Danico is a cocktail bar behind the Italian restaurant Daroco Bourse in Paris’s second arrondissement. Bartender Nico de Soto co-founded the bar, which opened in 2016.
 
-That's the point. In 2026 it was named the best bar in all of France at the French Bar Awards, and it shares a stable with two other decorated addresses, The Cambridge Public House and Bar Nouveau. All three have picked up recognition on the World's 50 Best Bars list, which has turned this small cluster into something of a pilgrimage circuit for serious drinkers passing through Paris.
+## Through Daroco Bourse
 
-## What the room feels like
+At 6 Rue Vivienne, enter Daroco Bourse and walk through the restaurant to reach Danico.
 
-Step inside and the noise of the street drops away almost immediately. The lighting is low and warm, tuned for conversation rather than photos, though people take them anyway.
+Condé Nast Traveler’s Sara Lieberman warned in 2018 that the bar could be hard to find on a first visit. Time Out lists Bourse as the Métro station for Danico.
 
-Bars at this level tend to run on precision: bartenders measuring and shaking with the calm, repetitive rhythm of people who've done it thousands of times. Expect a compact space rather than a sprawling lounge, part of the appeal is that it never feels like a crowd of strangers.
+The bar opens every evening and takes walk-ins only.
 
-## What to drink and expect
+## Mooncakes, tea and a decade of cocktails
 
-Don't go in expecting a particular cocktail. What you can expect, given the award pedigree, is a program built around technique, seasonal or house-made ingredients, and a staff that can talk you through the list if you're unsure.
+Danico launched its Xplorer cocktail series in 2023. Each edition explores the ingredients and culinary traditions of a different country. The December 2026 edition focused on China, following the French and tenth-anniversary menus.
 
-- Ask your bartender for a recommendation rather than guessing from the menu
-- Expect a considered, not-cheap price point in line with a top-ranked bar
-- Come with an open mind about spirits you don't usually order
+- **Message in a Cake.** The inspiration for this cocktail was the Chinese mooncake.
+- **Yuan Yang.** The bartenders combined baijiu with St-Germain and cold Pu Erh tea.
 
-## Getting there and booking
+Leche de Tigre, a Peruvian cocktail from an earlier menu, featured a ceviche distillate made in-house. For Danico’s tenth anniversary in 2026, the bar brought together 30 drinks from across its first decade in a retrospective menu.
 
-Danico is in central Paris, in the kind of dense, walkable district where a short stroll connects all three award-winning bars. Because exact hours and reservation policy can shift, especially for a bar riding a fresh wave of international attention, check Danico's own booking channel or current listings before you set out.
+Danico ranked first at the 2026 French Bar Awards, ahead of The Cambridge Public House in second place and Bar Nouveau in third. In the 2026 50 Best Bars rankings, Danico placed 26th worldwide and 19th in Europe.
 
-If reservations are available, take one. Bars that win "best in France" the same year tend to fill fast, and turning up unannounced on a Friday night is a gamble.
+## A trace of Jean Paul Gaultier
 
-## When to go
+The premises once housed Jean Paul Gaultier’s flagship shop. According to 50 Best, the bartenders wear nautical striped shirts in homage to the fashion designer.
 
-Trending, freshly awarded bars get busiest in the weeks and months right after the announcement, and Danico is very much in that window. Early evening on a weekday, before the after-dinner crowd arrives, is generally your best shot at a seat without a long wait.
+The room has high ceilings, patterned wallpaper, velvet seating and gold accents. The bar has a marble top.
 
-Weekends and late nights will skew busier and louder. If you want to actually hear your bartender explain what's in your glass, go early and go on an off-peak night.
-
-## How to visit like a local
-
-Treat Danico the way Parisians treat any in-demand small bar: book ahead if a system exists, and don't expect to just walk in and grab a table on a Saturday. Dress reasonably smart-casual. This isn't a dive, and the room's polish extends to its clientele.
-
-Order by asking, not just reading. The strongest move here is to tell the bartender roughly what spirits or flavors you like and let them build something, rather than pointing at the first name on the list.
-
-Tipping in Paris bars is appreciated but not obligatory the way it is in the US, rounding up or leaving a few euros for excellent service reads as a generous gesture. Payment is almost always by card.
-
-The most common mistake visitors make is treating a trio like Danico, The Cambridge Public House, and Bar Nouveau as a single big night out. Pace yourself. Each is worth its own unhurried visit, and trying to hit all three in one evening tends to mean rushing the best one.
-
-Because this is a fast-moving, newly spotlighted address, opening hours, reservation systems, and even the entrance itself can change. Confirm details directly before you plan your evening around it.
+In her 2018 review for Condé Nast Traveler, Lieberman reported that Danico served focaccia and plates of Italian cheeses.

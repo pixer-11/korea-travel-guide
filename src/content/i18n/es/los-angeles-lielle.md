@@ -1,51 +1,45 @@
 ---
 lang: es
 slug: los-angeles-lielle
-srcHash: 'daa65d28d626'
+srcHash: '086fe96c57f6'
 title: 'Lielle: dónde comer en Los Ángeles'
-description: 'Lielle, en Los Ángeles (Estados Unidos), es uno de los locales del momento: qué es, dónde queda y cómo conseguir mesa.'
-quickAnswer: 'Lielle es el primer restaurante americano del chef Marcus Jernmark: un local pequeño de menú degustación de cuatro tiempos que cambia con las estaciones y que él mismo describe como "bistronomía californiana", una versión más ligera y centrada en el producto de la cocina de menú degustación que hacía como director culinario del Frantzén de Estocolmo. Acaba de abrir y ya figura entre los 10 mejores restaurantes nuevos de Estados Unidos para 2026 según Robb Report, así que conviene reservar con antelación y confirmar el horario antes de ir, ya que ambas cosas pueden cambiar a medida que se estabiliza la demanda.'
+description: Lielle, en Pico-Robertson, sirve un menú de cuatro pases con vinos de California. Las reservas se abren 60 días antes y la mesa para dos dura dos horas.
+quickAnswer: Lielle ofrece un menú de cuatro pases en el antiguo local de Bicyclette, en el 9575 de West Pico Boulevard, en Pico-Robertson, Los Ángeles. El chef y socio Marcus Jernmark trabaja con productores locales y sirve vinos de California. Cada día a las 10:00 se abren las reservas para dentro de 60 días. Necesita una tarjeta de crédito para confirmar la reserva. Comunique cualquier restricción alimentaria antes de acudir.
 faq:
-  - q: ¿Necesito reserva para ir a Lielle?
-    a: 'Sí: hay que considerar la reserva como algo imprescindible. Al ser un restaurante recién abierto que acaba de entrar en la lista de los 10 mejores restaurantes nuevos de Estados Unidos para 2026 de Robb Report, las mesas están muy solicitadas; conviene reservar con la mayor antelación que permita el sistema del restaurante en lugar de intentar entrar sin reserva.'
-  - q: ¿Qué tipo de menú ofrece Lielle?
-    a: 'Un menú degustación compacto de cuatro tiempos que cambia con las estaciones, descrito por el chef Marcus Jernmark como ''bistronomía californiana'': cocina técnicamente refinada servida en un ambiente relajado, en lugar de una carta extensa a la carta.'
-  - q: ¿Quién es el chef detrás de Lielle?
-    a: Marcus Jernmark, quien fue director culinario del Frantzén de Estocolmo, con tres estrellas Michelin. Lielle es su primer restaurante en Estados Unidos.
-  - q: ¿Debo confirmar el horario antes de ir?
-    a: Sí. Al tratarse de un restaurante recién abierto, el horario, los días de servicio y la ventana de reservas todavía pueden estar ajustándose; conviene confirmarlo directamente en la web del restaurante o en su plataforma de reservas antes de planear la visita.
-  - q: ¿Es Lielle una buena opción para una ocasión especial?
-    a: Encaja bien dado el formato de varios tiempos y el interés que despierta actualmente, pero conviene planear una velada completa en lugar de una cena rápida antes de un espectáculo, y mencionar cualquier restricción alimentaria al reservar, ya que el menú lo fija la cocina.
+  - q: ¿Dónde está Lielle en Los Ángeles?
+    a: En el antiguo local de Bicyclette, en el 9575 de West Pico Boulevard, en Pico-Robertson. Arriba está su restaurante hermano, Marée.
+  - q: ¿Cuándo puedo reservar?
+    a: Cada día a las 10:00 se abren las reservas para dentro de 60 días. Necesita una tarjeta de crédito para confirmar la reserva.
+  - q: ¿De cuánto tiempo disponemos para comer?
+    a: La mesa se reserva durante dos horas para una o dos personas.
+  - q: ¿Pueden adaptar el menú a mis restricciones alimentarias?
+    a: Avise al restaurante con antelación. Si lo comunica por primera vez al llegar, es posible que la cocina no pueda atender su petición.
+  - q: ¿Qué tipo de platos incluye el menú de cuatro pases?
+    a: El menú de ejemplo incluye atún rojo con caqui Fuyu, vieira con arroz y trompetas de la muerte, y uapití con jugo de carne al enebro. Los platos pueden variar.
 ---
 
-## Por qué Lielle es el tema del momento
+En Lielle, la comida puede empezar con atún rojo y caqui y continuar con un plato de uapití al enebro. El menú cerrado de cuatro pases se construye a partir de la relación con quienes abastecen al restaurante, desde agricultores y ganaderos de la zona hasta artesanos y bodegueros.
 
-De vez en cuando abre en Los Ángeles un restaurante del que críticos y chefs empiezan a hablar antes de que la mayoría de comensales haya logrado siquiera una mesa. Esta temporada, ese restaurante es Lielle. Se trata del debut en Estados Unidos de Marcus Jernmark, el chef sueco que pasó años como director culinario del Frantzén, el restaurante de Estocolmo que ostenta tres estrellas Michelin y fama de ser una de las cocinas más exigentes técnicamente de toda Europa.
+## Reservar una mesa para dos
 
-Jernmark podría haber abierto una sucursal con esa misma intensidad. En cambio, ha construido algo más relajado y de espíritu californiano: un menú compacto de cuatro tiempos que cambia con las estaciones, filtrado a través de un estilo que él mismo ha bautizado como "bistronomía californiana". La distinción importa. El término bistronomía siempre ha significado técnica culinaria seria servida en un ambiente relajado y sin pretensiones, y esa tensión entre refinamiento y sencillez es justamente lo que está calando entre el público.
+Cada día, Lielle abre las reservas para dentro de 60 días. Tenga a mano una tarjeta de crédito, ya que el restaurante la exige para confirmar la reserva.
 
-Robb Report ya lo incluyó entre los 10 mejores restaurantes nuevos de Estados Unidos para 2026, una señal rápida y contundente para un local tan joven.
+Si viene solo o en pareja, dispone de la mesa durante dos horas. Los grupos más numerosos disponen de más tiempo. Lielle también publica las penalizaciones por cancelar, cambiar de fecha o no presentarse. Las reservas especiales para días festivos tienen condiciones propias.
 
-## Cómo es realmente el formato
+Si tiene alguna restricción alimentaria, comuníquesela a Lielle con antelación. Si avisa al llegar, es posible que la cocina no pueda adaptar el menú.
 
-Al entrar no te entregan una carta interminable de opciones: te sirven cuatro tiempos decididos por la cocina, construidos alrededor del producto que esté en su mejor momento esa semana. Esa es toda la idea: nada de relleno, ni desvíos hacia una carta extensa, solo un arco compacto desde el primer plato hasta el postre, pensado para disfrutarse de una sentada y no para picotear.
+## Del atún rojo al uapití
 
-Como el menú cambia con las estaciones, lo que comas a principios de primavera no será lo mismo que coma un amigo a finales de verano, y eso es parte del atractivo para los habituales, que lo tratan como una reserva recurrente y no como un destino de una sola vez. Dado lo reciente que es el restaurante y lo a menudo que cambia el menú, esta no es una guía que pueda prometer con responsabilidad platos o precios concretos: cualquier descripción que leas en otro sitio hay que tomarla como una instantánea, y es probable que la cocina ya haya seguido adelante para cuando te sientes a la mesa.
+Estos platos figuran en el menú de ejemplo de Lielle. El menú de temporada puede variar.
 
-## Cómo conseguir mesa
+- **Atún rojo:** el atún rojo en kombujime se sirve con caqui Fuyu, rábano y vinagre de capuchina.
+- **Vieira:** la vieira, recolectada por un buceador, se sirve con arroz Luna, nuez, trompetas de la muerte y vino oxidado.
+- **Uapití:** el uapití a la parrilla se sirve con remolacha de textura masticable, lardo, yuzu kosho y jugo de carne al enebro.
 
-Al ser un restaurante recién estrenado y recién señalado a nivel nacional como uno de los "mejores nuevos", la demanda supera a la oferta, tal como ocurre con cualquier apertura en Los Ángeles que aparezca en una gran lista durante su primer año. Hay que tratar la reserva como algo esencial, no opcional, y conviene reservar con la mayor antelación posible que permita el sistema del restaurante, en lugar de confiar en presentarse sin reserva.
+La carta de vinos de Lielle está dedicada a los vinos de California.
 
-Si tienes algo de flexibilidad, llamar o revisar la plataforma de reservas los días entre semana por la tarde —en vez de probar suerte justo antes del servicio de cena— suele dar con alguna cancelación. Como el horario de apertura, los días de servicio y la ventana de reservas todavía se están terminando de definir para un restaurante tan nuevo, conviene confirmar el horario vigente directamente en la web o la plataforma de reservas de Lielle antes de organizar el plan; no conviene fiarse de un horario que se vio mencionado en otro lugar meses atrás.
+## El primer restaurante de Marcus Jernmark en Los Ángeles
 
-## Qué esperar del ambiente
+El chef y socio Marcus Jernmark fue socio y propietario de Aquavit en Nueva York. Para la apertura de Lielle, contrató como jefe de cocina a Matthew Bowden, que había trabajado en Providence. Ambos elaboraron el menú inaugural.
 
-Un formato de cuatro tiempos dirigido por el chef como este suele alargarse por diseño, así que conviene esperar que la cena sea el evento principal de la noche y no algo para encajar antes de un espectáculo. Conviene administrar el ritmo en consecuencia, y si coordinas un grupo, ten en cuenta que un formato de degustación tan ajustado suele implicar que la cocina prefiere que todos en la mesa sigan la misma estructura de platos, así que hay que mencionar cualquier restricción alimentaria al reservar y no ya en la mesa.
-
-## Cómo visitarlo como un local
-
-Los angelinos que persiguen aperturas como esta suelen hacer algunas cosas distintas de los visitantes de fuera. Primero, reservan en cuanto se libera una mesa en vez de esperar a que lleguen las reseñas; para cuando un local aparece en una lista nacional de "mejores restaurantes nuevos", los buenos horarios de fin de semana ya han volado, así que en el corto plazo una reserva de martes o miércoles es la opción más realista.
-
-Segundo, se visten para el ambiente del local y no para una gran ocasión especial: la alta cocina de Los Ángeles tiende hacia lo informal-elegante más que hacia lo formal, incluso en este nivel. Tercero, el pago y las propinas siguen la convención habitual de los restaurantes estadounidenses: la tarjeta es la forma de pago por defecto, y se añade o se espera una propina dentro del rango habitual, como en cualquier menú degustación de servicio completo; conviene preguntar al reservar si el servicio ya está incluido, ya que algunos restaurantes de formato degustación lo incorporan al precio.
-
-El error más común entre quienes llegan por primera vez a un restaurante tan solicitado y recién abierto como este es pensar que pueden decidir a última hora; con el revuelo inicial de Lielle y su reconocimiento en premios, la espontaneidad es justo lo único que el libro de reservas no va a premiar por ahora.
+Lielle abrió con 42 plazas el 12 de febrero de 2026 en el 9575 de West Pico Boulevard, en Pico-Robertson. El local había albergado Bicyclette. Marée, el restaurante hermano de Lielle, está en la planta superior.

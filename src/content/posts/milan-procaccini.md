@@ -1,25 +1,25 @@
 ---
 title: 'Procaccini: Where to Eat in Milan'
-description: Procaccini is a new Michelin-starred restaurant in Milan where chef Emin Haziri cooks contemporary, personal food and a pianist plays live every evening.
+description: Procaccini in Milan has a vegetarian tasting menu, an eight-course surprise menu at the chef’s table and an à la carte dinner. It holds a Michelin star.
 country: Italy
 region: Milan
 category: restaurant
 pubDate: '2026-10-01'
 tags:
   - milan
-  - new & trending
-quickAnswer: Procaccini is a new Michelin-starred restaurant in Milan where chef Emin Haziri cooks contemporary, personal food and a pianist plays live every evening. Book well ahead, confirm the address, hours and reservation policy directly with the restaurant, and plan on a long, unhurried dinner instead of a quick meal.
+  - local restaurant
+quickAnswer: Procaccini is chef Emin Haziri’s Michelin-starred restaurant at 33 Via Giulio Cesare Procaccini in Milan. In December 2026, the choices included a vegetarian tasting menu and an à la carte dinner of two savoury courses followed by dessert or cheese. The chef’s table faces the open kitchen and has an eight-course surprise menu. The restaurant has an online booking page.
 faq:
-  - q: Who is the chef at Procaccini in Milan?
-    a: Chef Emin Haziri leads the kitchen. His cooking is contemporary and personal, and it earned the restaurant a Michelin star soon after it opened.
-  - q: Do I need a reservation at Procaccini?
-    a: Yes, plan on one. It's new and recently Michelin-starred, so evening tables are in demand. Book as early as you can and confirm the details directly with the restaurant.
-  - q: Is there live music at Procaccini?
-    a: Yes. A pianist plays live each evening, which is why a dinner booking makes the most of a visit.
-  - q: What are Procaccini's opening hours?
-    a: When you reserve, ask the restaurant about opening days and hours and confirm the street address on your booking.
-  - q: Should I tip at Procaccini?
-    a: Tipping isn't expected in Italy the way it is in North America. Check whether service is already included, and expect a coperto (cover charge) on the bill. Leaving a little extra for excellent service is optional.
+  - q: Where is Procaccini in Milan?
+    a: At 33 Via Giulio Cesare Procaccini. The restaurant’s website has a booking page.
+  - q: Do I have to order a tasting menu?
+    a: No. In December 2026, the à la carte dinner let you choose two savoury dishes, then finish with dessert or cheese.
+  - q: Is there a vegetarian tasting menu?
+    a: Yes. Vegetariano was among the tasting menus in December 2026, alongside Viaggio dello Chef and Contemporaneo.
+  - q: What is different about the chef’s table?
+    a: You sit facing the open kitchen and leave the choice of eight courses to the chef.
+  - q: Does Procaccini have a Michelin star?
+    a: It earned its first star in November 2025 and retained it in the 2027 Michelin Guide.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/18754292_eNyisV8UTb1r_AGz6aTIc0O3A0WM9bya7JsZw0QZH8E.jpg
@@ -29,54 +29,27 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
 ---
 
-## A star, a chef and a piano
+Chef and co-owner Emin Haziri opened Procaccini Milano with entrepreneur Paolo Marafioti in June 2024. The restaurant earned its first Michelin star in November 2025 and retained it in the 2027 Michelin Guide. There is live piano music every evening.
 
-Most Milan dining rooms run to a soundtrack of cutlery. At Procaccini, the evening comes with a piano.
+One of Haziri’s signature dishes is Carbon d’Oro, his interpretation of carbonara. The December 2026 menus also featured seafood from Mazara del Vallo, including red prawns served with beetroot and salted lemon.
 
-This is one of the city's newest restaurants, and it earned a Michelin star soon after opening. Chef Emin Haziri runs the kitchen, and his cooking is contemporary and personal. That means dishes built around one chef's ideas, not a list of regional classics. Live music plays each evening, so dinner here is meant to last the whole night.
+## Choosing a menu or the chef’s table
 
-## What "personal cuisine" means on the plate
+In December 2026, Procaccini offered Viaggio dello Chef, Contemporaneo and a vegetarian tasting menu called Vegetariano. Diners could also order a wine pairing by the glass with their tasting menu.
 
-At this level in Milan, the format often matters as much as the food. Many starred kitchens in the city build the meal around a sequence of courses, and some also offer à la carte choices. Ask how the meal is served when you book at Procaccini.
+At the chef’s table, you sit facing the open kitchen and can watch the kitchen team at work. The chef chooses all eight courses, and the menu is a surprise. Forbes Italia counted 75 seats at Procaccini, including those at the chef’s table.
 
-A few questions are worth putting to the restaurant ahead of time:
+The restaurant is at 33 Via Giulio Cesare Procaccini in Milan. Its official website has a dedicated booking page.
 
-- **Format:** is it a tasting menu, à la carte, or both?
-- **Dietary needs:** allergies and vegetarian requests are much easier to handle with notice.
-- **Wine:** is there a pairing option, or should you order by the bottle or glass?
-- **Duration:** how long does a full evening usually run?
+## À la carte dinner
 
-Nothing here is a dish you've already seen on a hundred trattoria menus, and that's the point. When a chef calls his cooking personal, the menu changes with him. Treat whatever you read online as a snapshot.
+In December 2026, the à la carte dinner consisted of two savoury courses of your choice, followed by either dessert or cheese. The menu included fillet Rossini and sea bass served with escarole and bergamot.
 
-## Booking the table
+## Linguine, turbot and Primo Peccato
 
-A new Michelin star is the quickest way for a Milan restaurant to fill up. Expect evening tables to go first, and weekends before weekdays. If your dates are fixed, book before you fly. Don't plan on walking in.
+In its December 2026 account of a meal at Procaccini, Scatti di Gusto described how the kitchen used the same Mazara red prawns in a pasta course. The linguine came with a sauce made from Champagne and mushrooms.
 
-Confirm the restaurant's opening days and hours when you reserve. Check the street address on your confirmation too. The name echoes Via Procaccini, a long street in the city, but go by the address the restaurant gives you, not the name.
-
-Milan's metro, trams and taxi apps all reach most dining neighbourhoods easily in the evening. Once you have the address, work out your route and leave some spare time. Arriving flustered is a poor start to a meal built around slow listening.
-
-## Dinner at the pace of the room
-
-Milanese dinners start later than many visitors expect. A booking around eight or later fits the city's rhythm. The piano gives you another reason to pick an evening slot over a rushed early one.
-
-Dress the way you would for any starred room in a fashion capital: smart and put-together, though not necessarily formal. If the restaurant has a dress code, it will tell you when you book.
-
-## Paying and tipping, Milan style
-
-The bill at a Milan restaurant works a little differently from London or New York. Here's what to know before it arrives.
-
-- **Coperto:** many Italian restaurants add a per-person cover charge. It's normal and shown on the menu or the bill. It isn't a mistake.
-- **Tipping:** a tip isn't expected the way it is in North America. Service is sometimes included, so check the bill. Rounding up or leaving a little extra for excellent service is a kind gesture, never an obligation.
-- **Cards:** upscale Milan restaurants routinely take cards. Ask for the bill (*il conto, per favore*) when you're ready. Staff won't bring it unasked, because hurrying a table is considered rude.
-- **Prices:** this is a Michelin-starred dinner, so expect the top end of the city's dining scale. Check current prices on the restaurant's own channels when you book.
-
-A few words of Italian go a long way. *Buonasera* when you arrive and *grazie, era tutto buonissimo* at the end both land well. That's true even in a room where the staff switch easily to English.
-
-## Building an evening around it
-
-A long dinner with live music works best as the main event, not something squeezed between sightseeing stops. Many diners start with an aperitivo, Milan's early-evening ritual of a drink with small snacks. Bars across the city serve it in the hour or two before dinner.
-
-Keep the rest of the day light. Spend the morning at the Duomo or the Pinacoteca di Brera, take a slow afternoon, then arrive hungry. If dinner runs late, which tasting-style meals often do, keep a taxi app on your phone for the ride back.
+The turbot came with a tarragon beurre blanc and a sweet-and-sour chutney. For dessert, pastry chef Fabrizio Di Palma’s Primo Peccato brought together Annurca apple, kefir and hazelnut praline.

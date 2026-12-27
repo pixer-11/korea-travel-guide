@@ -1,72 +1,43 @@
 ---
 lang: es
 slug: ho-chi-minh-city-nham-cafe
-srcHash: 'b4d6ba5ad8e3'
+srcHash: 'e02123848f57'
 title: 'Nhâm Café: guía de viaje de Ciudad Ho Chi Minh'
-description: En Thao Dien, Ciudad Ho Chi Minh, ha abierto Nhâm Café, una cafetería pensada para la fotografía. Sus tres plantas giran en torno a una pared de máquinas de coser, una gran pecera, un fotomatón y una llamativa estantería de libros.
-quickAnswer: En Thao Dien, Ciudad Ho Chi Minh, ha abierto Nhâm Café, una cafetería pensada para la fotografía. Sus tres plantas giran en torno a una pared de máquinas de coser, una gran pecera, un fotomatón y una llamativa estantería de libros. Se anuncia como abierta las 24 horas, aunque al parecer siempre está llena. Antes de cruzar el río, conviene confirmar el horario vigente y si admite reservas. Calcule alrededor de una hora de visita. Desde el Distrito 1 se llega en Grab o en metro.
+description: Nhâm Café ocupa una antigua villa de Ciudad Ho Chi Minh con una pared de libros de dos plantas. Sirve café con naranja y matcha con crema de longán.
+quickAnswer: Nhâm Café ocupa una antigua villa en el 91/1 de Hòa Hưng, en el antiguo distrito 10 de Ciudad Ho Chi Minh, con una pared de libros que llega hasta la planta superior. Está a unos siete minutos a pie de la estación Saigon. En la planta baja hay una gran barra. La carta de Nhâm incluye cafés, tés de frutas y bollería. Según la guía de MIA de diciembre de 2026, los sábados por la noche y los domingos por la mañana hay mucha gente. Es posible que tenga que esperar a que le sirvan la bebida o a que quede sitio para hacerse una foto junto a los libros.
 faq:
-  - q: ¿Cómo se llega a Nhâm Café desde el Distrito 1?
-    a: Puede cruzar el río Saigón hasta Thao Dien en coche o moto de Grab. También puede tomar la línea 1 del metro hasta la estación de Thao Dien o la de An Phu y completar el trayecto con un viaje corto. Compruebe antes la ubicación en el mapa, porque en Thao Dien es fácil confundir los callejones.
-  - q: ¿De verdad abre las 24 horas?
-    a: Se presenta como una cafetería abierta las 24 horas, pero los locales nuevos suelen ajustar sus horarios. Antes de ir, consulte sus redes sociales o una ficha actualizada en un mapa, sobre todo si piensa visitarla de madrugada.
-  - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con una hora aproximadamente hay tiempo de pedir una bebida, recorrer las tres plantas y usar el fotomatón. Si quiere fotografiarse delante de cada fondo, reserve más tiempo.
-  - q: ¿Qué se puede fotografiar?
-    a: Una pared de máquinas de coser, una gran pecera, un fotomatón y una llamativa estantería de libros, repartidos entre tres plantas.
-  - q: ¿Qué más hay cerca en Thao Dien?
-    a: Calles de cafeterías y tiendas como Xuan Thuy y Quoc Huong, la ribera del río Saigón y, más al sur, Thu Thiem, desde donde se ve el Distrito 1 al otro lado del río.
+  - q: ¿Dónde está el Nhâm Café de la pared de libros?
+    a: En el 91/1 de Hòa Hưng, en el antiguo distrito 10 de Ciudad Ho Chi Minh. La estación Saigon queda a unos siete minutos a pie.
+  - q: ¿Cuándo hay más gente?
+    a: En diciembre de 2026, MIA destacó los sábados por la noche y los domingos por la mañana. También advirtió del ruido y de las largas esperas para recibir las bebidas durante el fin de semana.
+  - q: ¿Se pueden hacer fotos delante de los libros?
+    a: Sí. Los libros cubren la pared desde la planta baja hasta la superior. Según MIA, a veces hay que esperar a que quede un hueco libre.
+  - q: ¿Qué puedo tomar si no quiero café?
+    a: Hunufa menciona el matcha con coco y el matcha con crema de longán. En diciembre de 2026, Nhâm también ofrecía té de melocotón con naranja y hierba limón y té con leche y castañas de agua.
+  - q: ¿En qué local imprimen fotos en las bebidas?
+    a: Hunufa describe este servicio en el local de Thảo Điền, donde imprimen una imagen personal directamente sobre la espuma.
 ---
 
-Nadie espera encontrar una pared de máquinas de coser en una cafetería. En Nhâm Café, en Thao Dien, es uno de los cuatro grandes elementos decorativos repartidos entre sus tres plantas. Los otros tres son una gran pecera, un fotomatón y una estantería de libros concebida para salir en las fotos.
+En el Nhâm Café de Hòa Hưng, los libros cubren una pared entera desde la planta baja hasta el piso superior. El local ocupa una antigua villa reformada en lo que fue el distrito 10 de Ciudad Ho Chi Minh. La marca Nhâm nació en febrero de 2024.
 
-Aquí se viene sobre todo a hacer fotos, y el café queda en segundo plano. Si lo tiene presente desde el principio, disfrutará más de la visita.
+## Dentro de la villa
 
-## Tres plantas y cuatro escenarios
+En la planta baja hay un suelo de baldosas rojas, paredes de cemento rugoso y una gran barra donde preparan las bebidas. Una escalera de caracol lleva al piso de arriba. En el jardín hay pequeñas mesas de madera entre los árboles. A mediodía se enciende un sistema de nebulización para refrescar el jardín.
 
-Todas las plantas son amplias, algo que se agradece porque el local se llena. Cada elemento sirve de fondo para las fotos:
+Al pie de la pared de libros hay un sofá para leer o hacerse fotos. En su guía de los locales de Nhâm para MIA, publicada en diciembre de 2026, Tuyết Trịnh advertía de que a veces hay que esperar a que quede sitio para la foto.
 
-- **La pared de máquinas de coser:** hileras de máquinas colocadas como decoración. Es la imagen que buscan la mayoría de los visitantes.
-- **La pecera:** su tamaño permite ocupar todo el encuadre detrás de una mesa.
-- **El fotomatón:** además de las fotos del móvil, ofrece tiras impresas para llevarse de recuerdo.
-- **La estantería:** un mueble alto, dispuesto con toda intención, que por sí solo ya funciona como fondo.
+## El ruido del fin de semana
 
-Antes de sentarse, recorra las tres plantas. Los asientos junto a los mejores fondos son los primeros en ocuparse, y desde la planta baja es imposible saber qué piso le conviene más.
+Trịnh señaló dos momentos de especial afluencia, los sábados por la noche y los domingos por la mañana. Los fines de semana puede haber bastante ruido y las bebidas pueden tardar en llegar.
 
-## Thao Dien, al otro lado del río
+## Café con naranja y crema de longán
 
-Thao Dien, que antes formaba parte del Distrito 2, pertenece hoy a la Ciudad de Thu Duc. Esta zona ribereña y arbolada se extiende al este del río Saigón y es conocida por su comunidad de expatriados. Sus calles, sobre todo Xuan Thuy y Quoc Huong, están llenas de cafeterías, restaurantes y pequeñas tiendas.
+En diciembre de 2026, la carta de cafés de Nhâm incluía café con naranja y un café con leche dalgona. Hunufa también menciona el matcha con coco, el matcha dalgona y el matcha con crema de longán.
 
-Desde el Distrito 1 basta un trayecto corto en coche o moto de Grab para cruzar el río, aunque su duración real depende del tráfico en los puentes. Otra opción es la línea 1 del metro, que une Ben Thanh con Suoi Tien y para en las estaciones de Thao Dien y An Phu, en la autopista de Hanói (Hanoi Highway). Desde cualquiera de las dos, un Grab le deja en pocos minutos en las calles secundarias.
+En la carta de diciembre, la crema de longán acompañaba también al cacao. Entre las bebidas de fruta había tamarindo con hielo, yogur de mango y un té que combinaba melocotón, naranja y hierba limón. El té con leche llevaba castañas de agua y el de lichi, gelatina khúc bạch.
 
-Compruebe la ubicación en una aplicación de mapas antes de salir. En Thao Dien es fácil confundir unos callejones con otros.
+La bollería está expuesta en la barra. En diciembre de 2026 había cruasanes de chocolate y de almendra.
 
-## Cuándo visitar una cafetería que nunca cierra
+## Cómo llegar a la villa de Hòa Hưng
 
-Según se dice, la cafetería abre las 24 horas. Sin embargo, los locales nuevos suelen modificar su horario durante los primeros meses, por lo que conviene consultar sus redes sociales o su ficha en un mapa antes de ir.
-
-Al abrir hasta tan tarde, ofrece posibilidades que pocas cafeterías tienen. Los jóvenes de Saigón suelen salir de cafés los fines de semana por la tarde, de modo que es lógico esperar entonces la mayor afluencia. Una mañana entre semana, o bien a altas horas de la noche si se mantiene el horario de 24 horas, le dará más posibilidades de disfrutar de los fondos sin el codo de un desconocido en el encuadre.
-
-Las fotos de día y de noche no se parecen. Con la luz del atardecer, la pecera y la estantería cambian de aspecto, así que quizá le apetezca volver en el otro extremo del día.
-
-## Pedir, pagar y conseguir mesa
-
-La mayoría de las cafeterías de Saigón siguen unas cuantas costumbres sencillas que también rigen aquí:
-
-- **Pregunte si se pide en la barra o si hay servicio de mesa.** En muchos locales de la ciudad primero se pide y se paga, y después le llevan la bebida.
-- **Pague con código QR si tiene una aplicación bancaria vietnamita.** Los códigos QR para transferencias bancarias están por todas partes en Saigón. Lleve algo de efectivo en dongs vietnamitas por si acaso y pregunte si aceptan tarjeta.
-- **No se espera propina** en las cafeterías. Redondear la cuenta es un detalle amable, pero el personal no cuenta con ello.
-- **Pregunte si hace falta reservar.** Algunas cafeterías nuevas con mucha demanda aceptan reservas por mensaje de Facebook o Zalo, así que no dé por hecho que podrá entrar sin más.
-- **Comparta los fondos.** Haga sus fotos y deje el sitio libre. Con tres plantas llenas de gente, nadie quiere esperar mientras usted repite treinta veces la misma pose.
-
-En las cafeterías vietnamitas, una vez hecho el pedido, se da por supuesto que uno se quedará un buen rato. Pasar una hora con una sola bebida es lo normal; acaparar un rincón fotográfico durante ese tiempo, no.
-
-## Una tarde en Thao Dien
-
-Nhâm Café encaja mejor como una parada más dentro de una tarde tranquila al este del río. Thao Dien se presta a pasear, aunque las aceras son irregulares y las motos circulan sin cesar.
-
-- Recorra Xuan Thuy y Quoc Huong para descubrir tiendas y otras cafeterías.
-- Acérquese al río Saigón para contemplar a sus anchas el perfil urbano del Distrito 1.
-- Siga hacia el sur hasta Thu Thiem, donde los nuevos desarrollos ribereños miran al antiguo centro de la ciudad.
-
-Una hora en la cafetería y un paseo sin rumbo fijo ocupan casi toda la tarde. Es una escapada sencilla de medio día lejos del bullicio que rodea el mercado de Ben Thanh.
+La dirección es 91/1 Hòa Hưng, a unos siete minutos a pie de la estación Saigon. MIA sitúa los otros dos locales en el 195/10/2 de Điện Biên Phủ, en el antiguo distrito de Bình Thạnh, y en el 40 de Đường Số 66, en Thảo Điền. Según Hunufa, en el local de Thảo Điền pueden imprimir una foto directamente sobre la espuma de una bebida.

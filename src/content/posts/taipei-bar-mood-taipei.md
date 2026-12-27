@@ -1,25 +1,25 @@
 ---
 title: 'Bar Mood Taipei: Travel Guide'
-description: Bar Mood Taipei (吧沐) is a cocktail bar in Taipei that was named among Asia's 50 Best Bars in 2026, known for drinks built on Taiwanese ingredients such as butter-washed gin and chrysanthemum whisky.
+description: Bar Mood Taipei serves cocktails and food between two MRT stations. Its signature gin fizz comes with seaweed and pork floss. Minors cannot enter.
 country: Taiwan
 region: Taipei
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - taipei
-  - new & trending
-quickAnswer: Bar Mood Taipei (吧沐) is a cocktail bar in Taipei that was named among Asia's 50 Best Bars in 2026, known for drinks built on Taiwanese ingredients such as butter-washed gin and chrysanthemum whisky. Book ahead, and confirm the current address, hours and reservation policy on the bar's official channels before you go.
+  - cocktail bar
+quickAnswer: Bar Mood Taipei is Nick Wu's cocktail bar and bistro between Zhongxiao Fuxing and Zhongxiao Dunhua MRT stations. Tatler recommends his Ramos Gin Fizz with seaweed and pork floss. Minors cannot enter, and there's a two-hour limit if another booking follows yours. Reserve through inline or call for groups of six or more.
 faq:
-  - q: Do I need a reservation at Bar Mood Taipei?
-    a: Book ahead. Since it was named among Asia's 50 Best Bars in 2026, seats are in higher demand. Use the bar's official booking link or social account, and confirm the current reservation policy there.
-  - q: What is Bar Mood known for?
-    a: Creative cocktails made with Taiwanese ingredients. Butter-washed gin (a fat-washing technique) and chrysanthemum-infused whisky are two of its best-known infusions.
-  - q: What are the opening hours?
-    a: Check the bar's official channels before you go, because hours at newly ranked bars often change.
-  - q: Should I tip at Bar Mood?
-    a: Tipping isn't customary in Taiwan, and many Taipei cocktail bars add a service charge to the bill. Check the bill before you leave anything extra.
-  - q: How do I get home late at night?
-    a: The Taipei MRT stops running around midnight, so check the last train for your line. After that, taxis are easy to flag down or book by app.
+  - q: Which MRT station should I use for Bar Mood Taipei?
+    a: The bar is between Zhongxiao Fuxing and Zhongxiao Dunhua stations.
+  - q: What is Nick Wu's signature cocktail?
+    a: Tatler singles out his Ramos Gin Fizz, which has seaweed and pork floss added to it.
+  - q: Can I eat at the bar?
+    a: Yes. Wu conceived it as a bistro, and The 50 Discovery highlights smoked squid and crispy pork belly.
+  - q: Can minors come in if they don't drink?
+    a: No. The bar doesn't admit minors, even if they intend to order only food or non-alcoholic drinks.
+  - q: How long can I keep my table?
+    a: You have two hours if another reservation follows yours. If nobody has booked the table afterwards, there's no fixed time limit. The bar holds a reservation for ten minutes.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/8969969_LReIhRkiYmC8_4Bvz2jlajOEHx9ieEd1CHgyfvLrymY.jpg
@@ -29,39 +29,33 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
 ---
 
-## Why this bar made the 2026 list
+Bartender Nick Wu founded Bar Mood Taipei with a bistro in mind, somewhere guests could order a meal alongside their cocktails. The bar opened in September 2017.
 
-Bar Mood has a clear idea behind it. It takes the spirits a global cocktail bar uses and runs them through Taiwanese flavours, so a gin or whisky you already know comes back tasting of somewhere else. That approach earned it a place among Asia's 50 Best Bars in 2026.
+## A gin fizz with pork floss
 
-Two infusions come up again and again when people describe the bar:
+Tatler picks out Wu's take on the Ramos Gin Fizz as a signature drink. His additions are seaweed and pork floss, a detail worth knowing if you don't eat pork.
 
-- **Butter-washed gin.** This is fat-washing. Melted butter is stirred into the spirit, chilled until it sets, then lifted off. The flavour and a rounder texture stay behind, and the fat doesn't.
-- **Chrysanthemum whisky.** Chrysanthemum is a familiar Taiwanese tea flower. Its floral, faintly bitter note is pushed into a brown spirit.
+For something to eat alongside a cocktail, The 50 Discovery singles out smoked squid and crispy pork belly.
 
-## What to expect at the counter
+## What goes into the cocktails
 
-Expect a drinks list built around ideas, not the classics. Each drink is tied to an ingredient, and the bartenders can explain why it's there. Ask what a drink is built on before you order. On a list like this, the name rarely tells you what's in the glass.
+In June 2024, Sophie Steiner reported in Sophie Serves Up that at least 60% of the ingredients on the menu came from local sources. In the Cucumber, the team shook cucumber juice with Don Julio tequila, Taiwanese basil and a syrup made with lemongrass. The Bitter Melon brought together Tanqueray gin, a tea syrup, mint liqueur and fresh lime.
 
-Treat secondhand information about the menu and prices with caution. The bar's own social channels are the most reliable place to see the current list. The prices are listed there too, or on the menu once you're seated. Coming here after a list like Asia's 50 Best is a cocktail-led evening, so don't plan it as a quick beer stop.
+The Flora Series paired two floral cocktails. One combined whisky with locally grown sweet osmanthus, and the other combined gin with elderflower.
 
-## Booking, paying and the bill
+In 2026, the bar placed 82nd on the extended Asia's 50 Best Bars list.
 
-Bars on regional best-of lists in Taipei fill up quickly once the ranking is announced. Treat booking as standard practice, not a backup plan.
+## A garden on the counter
 
-- **Reserve ahead** through the bar's official booking link or social account. Have a fallback night in mind.
-- **Confirm the address and hours** on those same channels. New or newly famous bars often change both.
-- **Tipping isn't a custom in Taiwan.** Many Taipei cocktail bars add a service charge to the bill, so read it before you add anything.
-- **Cards** are widely accepted in Taipei's cocktail bars. Still, check when you book if you only carry one payment method.
-- **The legal drinking age** in Taiwan is 18. Carry ID.
+Wu's parents made the furniture. The flat counter brings guests closer to the bartenders, who pick garnishes from a little garden on the bar itself.
 
-Ordering in English is normal at Taipei's serious cocktail bars. If you can say "吧沐" (Bā Mù) to a taxi driver, give them the written address too.
+## Reservations and the two-hour limit
 
-## Getting there and getting home
+Bar Mood Taipei is between Zhongxiao Fuxing and Zhongxiao Dunhua MRT stations. Minors aren't admitted, even if they won't be drinking.
 
-Plan the ride home before the first drink. The Taipei Metro (MRT) stops running around midnight. If the bar is close to a station, check the time of the last train for your line on the Taipei Metro app or the station boards.
+Book online through inline. For six or more people, call the bar. Staff allocate seats on the day and hold reservations for ten minutes.
 
-After that, taxis are easy to find. You can flag the yellow cabs on the street or book one through an app. One rule catches visitors out: eating and drinking are banned in the paid areas of MRT stations and on trains. That includes a takeaway coffee for the morning after. The fines are enforced.
-
-Allow about two hours for two or three drinks and a conversation with the bartender. That's how long a menu like this takes to explore properly.
+The two-hour limit applies when another booking follows yours. If there's no reservation after you, you can stay longer without a fixed cut-off.

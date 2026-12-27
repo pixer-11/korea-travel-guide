@@ -1,25 +1,25 @@
 ---
 title: 'Lei: New York Travel Guide'
-description: Lei is a Chinese home-cooking wine bar in Manhattan's Chinatown that picked up a James Beard award and a spot on Bon Appétit's best new restaurants of 2026, so tables are getting harder to land.
+description: Lei is a 28-seat Chinatown wine bar serving Chinese family dishes. How to book on Resy and where to get out of a taxi on pedestrianised Doyers Street.
 country: United States
 region: New York
 category: hidden-gem
 pubDate: '2026-09-16'
 tags:
   - new york
-  - new & trending
-quickAnswer: Lei is a Chinese home-cooking wine bar in Manhattan's Chinatown that picked up a James Beard award and a spot on Bon Appétit's best new restaurants of 2026, so tables are getting harder to land. It's small, still under most tourists' radar compared to the big Chinatown institutions, and best approached with a reservation or a plan to wait at the bar. Go for the wine list paired with dishes that read like a Chinese grandmother's kitchen rather than a takeout menu.
+  - wine bar
+quickAnswer: Lei is a 28-seat wine bar on Doyers Street in Manhattan's Chinatown, New York. Its Chinese cooking draws on the dishes Annie Shi and her late sister Lei grew up eating in Queens. Reservations open on Resy at 9am Eastern time 14 days ahead, and walk-ins are welcome every night. For a taxi, use the corner of Doyers and Bowery.
 faq:
-  - q: Where exactly is Lei located?
-    a: It's in Manhattan's Chinatown, south of Canal Street, in the same dense restaurant district as the neighborhood's dim sum halls and markets. Confirm the exact address when booking, since a spot this newly popular is worth double-checking before you set out.
-  - q: Do I need a reservation?
-    a: Given the recent James Beard win and Bon Appétit recognition, yes, book ahead if you can. If reservations are full, call to ask about walk-in or bar seating and expect a wait on weekends.
-  - q: What kind of food does Lei serve?
-    a: Chinese home-style cooking paired with a dedicated wine list, a combination rare in Chinatown, where most restaurants don't run a serious wine program alongside home-cooked dishes.
-  - q: How much does dinner cost?
-    a: Ask the restaurant directly about the dinner menu and prices before visiting rather than relying on secondhand estimates.
-  - q: What's nearby if I arrive early or need to wait?
-    a: Chinatown's core streets, Mott, Mulberry and Grand, are within walking distance and packed with bakeries, tea shops and markets worth a wander before your table's ready.
+  - q: Where is Lei in New York?
+    a: On Doyers Street in Manhattan's Chinatown. The street is pedestrianised, so have your taxi drop you at the corner of Doyers and Bowery.
+  - q: When do reservations open?
+    a: At 9am Eastern time, 14 days before your visit, on Resy. Lei also welcomes walk-ins every night.
+  - q: How do I book for eight people?
+    a: For eight or more people, use the event form on Lei's website.
+  - q: Which dish has a family connection?
+    a: In September 2026, Bon Appétit highlighted a sticky sweet-and-sour beef short rib inspired by Annie Shi's father.
+  - q: Which James Beard award did Lei win?
+    a: The James Beard Foundation named Lei Best New Restaurant on 15 June 2026. Bon Appétit followed with a place in its own annual selection in September.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/18132497_amhFsfiAaf_tjvRemKB0Oj0HaxXzTv0Nqa0EfOoQ5cc.jpg
@@ -29,46 +29,29 @@ heroImage:
   focus:
     x: 55
     'y': 55
+updatedDate: '2026-12-27'
 ---
 
-Chinatown has hundreds of restaurants that have been doing the same thing for forty years, which is exactly why Lei stands out. It's a wine bar built around Chinese home cooking, the kind of food that rarely gets a proper wine pairing anywhere in New York, let alone a James Beard nod for doing it.
+Lei is a 28-seat wine bar at 15–17 Doyers Street in Manhattan's Chinatown. It opened on 6 June 2025. The street outside is a pedestrian-only lane that curves through Chinatown.
 
-## What makes Lei different
+On 15 June 2026, the James Beard Foundation named Lei Best New Restaurant. In September, Bon Appétit included the bar in its 2026 list of the best restaurant newcomers, more than a year after Lei opened.
 
-Most Chinatown kitchens are built for volume: steam tables, laminated menus, fast turnover. Lei is doing something else entirely, treating home-style Chinese dishes with the same seriousness a Manhattan sommelier gives a tasting menu.
+## Booking on Resy and visiting without a reservation
 
-That combination, unpretentious food and a real wine program, is rare enough that Bon Appétit named it among its best new restaurants of 2026. The James Beard recognition followed, and the two together have turned a small neighborhood spot into a name people travel for.
+Lei releases a limited number of reservations on Resy at 9am Eastern time exactly 14 days before the date of your visit. For example, if you want a table on the 20th of the month, look on the 6th. The time to use is New York's, which matters if you're booking before travelling from abroad.
 
-## Finding it in Chinatown
+For groups of eight or more, fill in the event form on Lei's website instead of booking through Resy. The bar also welcomes walk-ins every night.
 
-Lei sits within Manhattan's Chinatown, a dense grid of narrow streets south of Canal that also holds fish markets, dim sum halls and bakeries selling egg tarts by the tray. It doesn't try to compete with the big, flashing-sign banquet restaurants nearby.
+## The short rib inspired by Annie Shi's father
 
-Expect a smaller room, low-key from the street, easy to walk past if you're not looking for it. That's part of the appeal: it reads like a neighborhood wine bar until the food arrives and reminds you why it's winning awards.
+Chef Patty Lee draws on the Chinese dishes that Annie Shi and her late sister Lei grew up eating in Queens. Bon Appétit described that connection in its September 2026 account of the wine bar.
 
-## What to expect at the table
+One of the dishes the magazine highlighted was the sweet-and-sour beef short rib, inspired by Annie Shi's father. The magazine described the beef as rich, with a sticky sweet-and-sour coating.
 
-The kitchen leans into dishes that feel cooked rather than plated for effect: home-style Chinese cooking, the sort you'd get at a family table rather than a restaurant. The wine list is built to go with that food specifically, not bent to fit it as an afterthought.
+## A glass by the window
 
-Check the current menu and price range directly with the restaurant before you go, since a kitchen this newly celebrated tends to adjust both as it settles in.
+Lei changes its wine selection, mixing bottles from established producers with wines from emerging winemakers. In September 2026, Bon Appétit singled out a candlelit seat by the window overlooking the bend in the pedestrian lane.
 
-## Booking a table without the frustration
+## Where to meet a taxi
 
-Word travels fast after a James Beard win, and Lei's small footprint means demand can outstrip seats quickly. A few practical moves:
-
-- Reserve online or by phone as early as the restaurant allows; don't assume walk-in seating will work on a weekend.
-- If a reservation isn't available, ask whether they hold any bar or walk-in seats and what time they open the room.
-- Weeknight early seatings are generally your best shot at getting in without a long wait, simply because weekend dinner service at a newly-hyped spot fills first.
-- Confirm current opening hours directly before you go; a restaurant riding this kind of press attention sometimes shifts its schedule.
-
-## Ordering like you're eating at someone's table
-
-Treat the menu the way you'd treat a home-cooked spread: ask your server what's meant to be shared and what pairs with which glass, rather than defaulting to a familiar Chinese-American order. The wine list here is doing real work, not just filling a page, so let staff steer you toward a pairing for whatever home-style dish you're eyeing.
-
-Payment and tipping follow standard New York restaurant norms: card is fine everywhere, and a tip in the 18 to 20 percent range is expected on top of the bill. If the space is as small as its Chinatown setting suggests, be mindful of turnover during peak hours and don't linger over the table if a line is forming behind you.
-
-## Making it part of a Chinatown visit
-
-Lei rewards pairing with a slower walk through the neighborhood rather than a rushed dinner-and-out. Arrive early enough to wander Mott, Mulberry or Grand Street beforehand, since Chinatown's markets and bakeries are part of the same food culture Lei is drawing from.
-
-Because it's newly celebrated rather than long-established, treat every detail beyond the concept as provisional. Call ahead, confirm hours, and book what you can before you commit an evening to it.
-
+Doyers Street is closed to cars. For the journey in, give your driver the junction of Doyers and Bowery and walk the last stretch to the bar. Lei recommends the same corner for picking up a taxi when you leave.

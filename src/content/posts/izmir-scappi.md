@@ -1,25 +1,25 @@
 ---
 title: 'Scappi: Where to Eat in Izmir'
-description: Scappi is the new Italian restaurant on the ninth floor of the Swissotel Büyük Efes in Izmir, and the thing to know before booking is that it's less about a set menu and more about the bay view at golden hour.
+description: Scappi serves Italian food on a ninth-floor terrace overlooking Izmir’s Kordon. The menu includes fresh pasta, with live jazz on selected evenings.
 country: Turkey
 region: Izmir
 category: restaurant
 pubDate: '2026-09-02'
 tags:
   - izmir
-  - new & trending
-quickAnswer: Scappi is the new Italian restaurant on the ninth floor of the Swissotel Büyük Efes in Izmir, and the thing to know before booking is that it's less about a set menu and more about the bay view at golden hour. It's already one of the city's most talked-about sunset dinner reservations, so call ahead rather than walking in. Confirm current hours and table availability directly with the hotel, since both are still settling into a routine for a venue this new.
+  - local restaurant
+quickAnswer: Scappi is an Italian restaurant on the ninth floor of Swissôtel Büyük Efes at 1 Gaziosmanpaşa Bulvarı, Alsancak, in Izmir’s Konak district. Its private terrace overlooks Kordon, and the kitchen serves fresh pasta, risotto and several kinds of pizza. DJs play on Friday and Saturday evenings. Enquire about a table by phone.
 faq:
-  - q: Where exactly is Scappi located in Izmir?
-    a: It's on the ninth floor of the Swissotel Büyük Efes, a landmark hotel overlooking the Gulf of Izmir near the city's central waterfront.
-  - q: Do I need a reservation?
-    a: Yes, book directly through the Swissotel Büyük Efes ahead of time, especially for sunset seating, since it's a newly opened and increasingly popular spot with limited window tables.
-  - q: What's the best time to visit for the view?
-    a: Sunset is the prime window, when the light falls over the bay and the waterfront below lights up; request a window-facing table when booking.
-  - q: Why is the restaurant named Scappi?
-    a: It's named after Bartolomeo Scappi, a sixteenth-century Italian chef who cooked for the Pope and wrote an influential Renaissance cookbook, signaling the restaurant's ambitions toward classic Italian technique.
-  - q: What should I check before going?
-    a: Since Scappi only recently opened, confirm current opening hours, menu, and pricing directly with the Swissotel Büyük Efes before planning your visit, as these details may still be settling.
+  - q: Where exactly is Scappi?
+    a: On the ninth floor of Swissôtel Büyük Efes at 1 Gaziosmanpaşa Bulvarı in Alsancak, Konak. Çankaya metro station is about 10 to 12 minutes away on foot.
+  - q: What can I see from the terrace?
+    a: The restaurant has its own terrace overlooking Kordon, nine floors up.
+  - q: What kind of Italian food does it serve?
+    a: The kitchen specialises in traditional Italian cooking, with fresh pasta and risotto among the choices. There are several varieties of pizza too.
+  - q: Is there music with dinner?
+    a: DJs play on Friday and Saturday evenings. There’s also live jazz on selected nights.
+  - q: Can I bring a young child?
+    a: The hotel advises that the restaurant is unsuitable for children under five.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/41600728_bBo2Gd2NzsSEvYZXkDP6ch0UY3wTPmEMPPum79h7GoQ.jpg
@@ -29,54 +29,27 @@ heroImage:
   focus:
     x: 45
     'y': 70
+updatedDate: '2026-12-27'
 ---
-Nine floors above Izmir's waterfront, inside the Swissotel Büyük Efes, a dining room named after a sixteenth-century Italian chef has become the reservation everyone in the city is suddenly trying to make.
 
-Bartolomeo Scappi cooked for popes in Renaissance Rome and wrote one of the first great printed cookbooks, the kind of figure whose name a hotel restaurant borrows when it wants to signal ambition rather than novelty. That's the joke and the pitch of Scappi: old-world Italian cooking, delivered from a room with a very modern, very Aegean view.
+Scappi’s private terrace overlooks Kordon from the ninth floor of Swissôtel Büyük Efes in Izmir. The Italian restaurant opens daily, and drinks are available before dinner service begins.
 
-## The room and the view
+## An evening on the terrace
 
-Scappi sits on the ninth floor of the Büyük Efes, one of Izmir's landmark hotels overlooking the Gulf of Izmir. The floor-to-ceiling outlook over the bay is the restaurant's defining feature, and it's what people are posting about as word spreads.
+DJs play on Friday and Saturday evenings. Scappi also hosts live jazz on selected evenings.
 
-Sunset is the obvious hour to angle for. As the light drops over the water and the city's waterfront promenade lights up below, the dining room is doing exactly what its ninth-floor position was built for. Ask for a window-facing table when you book, since not every seat gets the same angle on the gulf.
+The bar goes on serving drinks for two and a half hours after dinner ends, well past midnight. The hotel’s own web pages disagree by an hour on when dinner starts, so check with Scappi by phone if you plan to eat as soon as the kitchen opens.
 
-## Why the name matters
+The hotel advises that regular dinner service at Scappi is unsuitable for children under five.
 
-Naming an Italian restaurant after Bartolomeo Scappi is a deliberate flex. He cooked for cardinals and popes in Renaissance Rome and authored Opera, a landmark Renaissance cookbook that documented Italian court cooking in unusual technical detail for its time.
+## Fresh pasta, local wines and imports
 
-A hotel restaurant that reaches back to him is telling you it wants to be judged on technique and history, not just on having "Italian" in the description. Whether the kitchen fully lives up to that reference is worth judging for yourself, but the ambition is the point of the branding.
+Scappi draws on the culinary legacy of Bartolomeo Scappi. The kitchen takes a traditional Italian approach and prepares its dishes each day with fresh ingredients chosen for the season.
 
-## A newcomer on Izmir's dining map
+The hotel lists fresh pasta, risotto and several varieties of pizza among Scappi’s Italian dishes. The drinks list includes wines from local producers, imported wines and Scappi’s signature cocktails.
 
-Scappi is genuinely new, and that shapes how you should approach a visit. It hasn't had years to settle into a fixed identity, so expect a menu and service style still being refined, and expect enthusiasm from early visitors to run ahead of long-term consensus.
+The hotel reports that Scappi earned a place among the Michelin Guide’s recommended restaurants in the 2025, 2026 and 2027 editions. Its recognition in the Turkish edition of Gault & Millau goes back a little further, covering the four editions from 2024 to 2027.
 
-That freshness is also the appeal. It's quickly become one of the more talked-about sunset dining spots in Izmir, the kind of place locals and hotel guests alike are recommending to each other right now rather than a fixture that's always been on the list.
+## Walking from Çankaya metro station
 
-Because details like hours, seating, and menu pricing are still likely to shift as the restaurant beds in, treat anything you read online, including here, as a starting point. Confirm directly with the Swissotel Büyük Efes before you plan an evening around it.
-
-## Booking a table without the guesswork
-
-Given the buzz and the limited number of window tables on a single ninth floor, reservations matter here more than they would at a larger, longer-established restaurant.
-
-- Book through the Swissotel Büyük Efes directly, either by phone or via the hotel's own channels, rather than assuming a walk-in table will be available.
-- Ask specifically for sunset timing when you call, since that's the window everyone wants and it will book out first.
-- Request a table by the windows rather than deeper in the room; the view is the reason to choose Scappi over another hotel restaurant.
-- Reconfirm your reservation the day before, standard practice for a newly opened venue still finding its rhythm.
-
-## Dressing for a hotel rooftop dinner
-
-Scappi's setting inside a five-star international hotel brand suggests smart-casual is the safer read, leaning slightly dressier for a sunset dinner than you would for a casual harborside meal elsewhere in Izmir. Layer for the evening: ninth-floor dining rooms with large glass frontage can run cool once the sun is down and the air conditioning compensates for the daytime heat.
-
-Payment at a hotel restaurant of this caliber will follow standard international hotel practice, with major cards accepted alongside cash, and a service charge sometimes already folded into the bill. Ask when the check arrives if you're unsure whether tipping further is expected.
-
-## Getting to the Büyük Efes
-
-The Swissotel Büyük Efes sits centrally in Izmir, within easy reach of the city's Konak waterfront district and the broader Alsancak area, both worth combining with a Scappi dinner if you're spending an evening downtown. A taxi from most central Izmir neighborhoods should be short, and the hotel's central position makes it a reasonable pre- or post-dinner base if you're also exploring the seafront.
-
-Because Scappi occupies the hotel's upper floor rather than a street-level entrance, plan to check in with the hotel's front desk or lobby staff on arrival, who can direct you to the elevator bank for the ninth floor.
-
-## Making an evening of it
-
-Pair a Scappi reservation with a walk along Izmir's Kordon waterfront promenade beforehand, watching the same bay you'll later see from above catch the last light. The contrast of street-level harbor bustle followed by the elevated, quieter vantage point from the ninth floor is part of what makes the visit feel like an occasion rather than just a meal.
-
-Given how recently Scappi opened, the smartest move is treating your visit as a discovery rather than a sure thing: book ahead, confirm hours the day before, and go in curious about how a Renaissance chef's name translates into a plate on Izmir's Aegean coast.
+Swissôtel Büyük Efes is at 1 Gaziosmanpaşa Bulvarı in Alsancak, in Izmir’s Konak district. Çankaya metro station is about 10 to 12 minutes away on foot.

@@ -1,25 +1,25 @@
 ---
 title: 'Bartola: Mexico City Travel Guide'
-description: Bartola is an Italian-influenced restaurant-bar in Roma Norte, Mexico City, known for chicken parm, rigatoni cacio e pepe and a loud, crowded room built for people-watching.
+description: Bartola in Mexico City's Roma Norte serves Italian-inspired food in a loud dining room. The chicken parm gets its finishing touch at the table.
 country: Mexico
 region: Mexico City
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - mexico city
-  - new & trending
-quickAnswer: Bartola is an Italian-influenced restaurant-bar in Roma Norte, Mexico City, known for chicken parm, rigatoni cacio e pepe and a loud, crowded room built for people-watching. Book or check availability before you go, confirm current hours on its official channels, and come for a night out rather than a quiet dinner.
+  - local restaurant
+quickAnswer: Bartola is chef Armando Acosta's Italian-inspired restaurant at Tabasco 189 in Mexico City's Roma Norte. The chicken parm comes with diabola sauce, pesto and mozzarella, with the final touches added at the table. The Infatuation found the dining room loud and crowded in February 2026. Reserve a table rather than counting on walking in.
 faq:
   - q: Where is Bartola in Mexico City?
-    a: Bartola is in Roma Norte. The closest Metro is Insurgentes station (Line 1), and the Metrobús Line 1 stops run along Avenida Insurgentes. Check the restaurant's own listing for the exact street address.
-  - q: What should I order at Bartola?
-    a: The dishes it is known for are the chicken parm and the rigatoni cacio e pepe. Check the printed menu on the night for everything else.
-  - q: Do I need a reservation?
-    a: Plan on it. Bartola is a trending spot, so confirm reservation options and current hours on its official channels before you go. If you're walking in, arrive early in the evening.
-  - q: Is Bartola good for a quiet dinner?
-    a: No. The broken-cement room is loud and energetic, and it's known for people-watching. It works best for groups and a night out.
-  - q: What else is nearby?
-    a: Avenida Álvaro Obregón and Plaza Río de Janeiro are both in Roma Norte. Parque México in neighbouring Condesa is a short walk or ride away.
+    a: It's at Tabasco 189 in Roma Norte, in the borough of Cuauhtémoc.
+  - q: What's the chicken parm like?
+    a: Eater recommends it for its combination of diabola sauce, pesto and mozzarella. In February 2026, The Infatuation described the melted-cheese finish at the table.
+  - q: What else should I order?
+    a: Eater highlights the generous Caesar salad, rigatoni cacio e pepe and ravioli with short rib.
+  - q: Is it a good place for a quiet conversation?
+    a: The Infatuation's Guillaume Guevara found the room loud and crowded in February 2026. It's a better fit if you enjoy watching the other diners.
+  - q: Can I go without a reservation?
+    a: The Infatuation cautioned against relying on a walk-in in February 2026. A reservation is the safer choice.
 aiGenerated: true
 draft: false
 heroImage:
@@ -30,46 +30,27 @@ heroImage:
   focus:
     x: 45
     'y': 65
+updatedDate: '2026-12-27'
 ---
 
-## Broken cement and red sauce
+At Bartola, diners can watch the chefs at work in the open kitchen. In March 2026, Metro Noticias singled out the kitchen as part of the restaurant's appeal. The chicken parm gets its finishing touch in the dining room, right at your table.
 
-Bartola is a dinner that comes with a crowd. The room is finished in broken, raw-looking cement, a deliberately unfinished surface that throws noise back at you. Expect volume. Conversation happens leaning in, and that is the point of the place.
+## The chicken parm at the table
 
-The kitchen leans Italian, by way of Mexico City. Two dishes carry its reputation:
+Chef Armando Acosta heads this Italian-inspired restaurant in Mexico City's Roma Norte. Eater recommends the chicken parm, topped with diabola sauce, pesto and mozzarella. In his February 2026 review for The Infatuation, Guillaume Guevara singled out the stretch of melted cheese as the dish was finished at the table.
 
-- **Chicken parm**, the breaded, sauced and cheese-topped cutlet.
-- **Rigatoni cacio e pepe**, ridged tubes in the Roman pecorino-and-black-pepper sauce.
+## Two pastas and a sizeable salad
 
-Order one of those first. Anything else on the menu changes, so read what is printed on the night.
+Eater also recommends the Caesar salad, singling it out for its particularly generous portion. For pasta, the reviewer recommends rigatoni cacio e pepe, with cheese and pepper, and ravioli filled with short rib.
 
-## Who you'll be sitting next to
+In March 2026, Metro Noticias praised the wine selection and highlighted the cocktails put together to accompany the food.
 
-People-watching here is half the draw. Bartola fills with a mix of expats and Mexico City locals, and the bar side keeps the room moving between tables. Dress follows Roma Norte norms: put-together, never formal.
+## White tablecloths and a loud room
 
-This is not the spot for a quiet anniversary or a business conversation. Pick it for a group dinner, a first night in the city, or drinks that turn into pasta. If you want calm, Roma Norte has plenty of quieter rooms a few blocks away.
+There's a sharp contrast between the bare, chipped cement walls and the white cloths on the tables. Eater also recommends the restaurant to people who like eating at the bar.
 
-## Finding it in Roma Norte
+In February 2026, Guevara described a loud, crowded dining room and recommended Bartola for people-watching. He also suggested dressing for the social scene.
 
-Roma Norte is the leafy, early-20th-century grid west of Avenida Cuauhtémoc and east of Avenida Insurgentes. Its streets are lined with Porfirian-era mansions turned into restaurants, galleries and bars. Avenida Álvaro Obregón, with its tree-shaded central walkway, runs through the middle.
+## A table on Tabasco
 
-Getting there:
-
-- **Metro:** Insurgentes station (Line 1, pink) sits at the neighbourhood's northwest corner.
-- **Metrobús:** Line 1 runs down Avenida Insurgentes, with stops along Roma's western edge.
-- **Ride-hail:** Uber and DiDi are the default way back at night for most visitors.
-
-Check Bartola's own listing for the exact address before setting off. Pair the evening with a walk past Plaza Río de Janeiro and its replica of Michelangelo's David, or cross into Condesa for Parque México beforehand.
-
-## Getting a table without a scene
-
-Treat Bartola as a place you plan for. It is recently opened and trending, so tables go fast and hours may still shift. Confirm opening times and booking options on its official website or social accounts before you go. Do not rely on an old listing.
-
-How the evening works in practice:
-
-- **Book ahead** where reservations are offered. Arriving early in the evening, before the dinner rush builds, gives a walk-in better odds.
-- **Paying:** cards are widely accepted in Roma Norte restaurants. Staff usually bring a handheld terminal to the table.
-- **Tipping:** the *propina* is customary in Mexico City, typically 10 to 15 percent. The terminal often asks you to choose the tip before you pay. Check the bill first in case service is already included.
-- **Asking for the bill:** say "la cuenta, por favor." Mexican waiters rarely bring it until you ask.
-
-Dinner in Mexico City runs late, and a table booked for early evening will feel empty next to the same room a few hours later. Choose your slot by the atmosphere you want.
+Bartola is at Tabasco 189 in Roma Norte, in the borough of Cuauhtémoc. The Infatuation's February 2026 review warned that getting a table without a reservation could be difficult, so book before you go.

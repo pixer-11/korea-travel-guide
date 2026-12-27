@@ -1,55 +1,41 @@
 ---
 lang: es
 slug: jakarta-de-tiger
-srcHash: 'a346b89755a7'
+srcHash: '4aada9e58252'
 title: 'De Tiger: guía de viaje de Yakarta'
-description: En el interior de House of Tugu, en Kota Tua, el antiguo barrio colonial neerlandés de Yakarta, se esconde De Tiger, un bar inspirado en la época en que Batavia figuraba entre los puertos con más tráfico del mundo.
-quickAnswer: En el interior de House of Tugu, en Kota Tua, el antiguo barrio colonial neerlandés de Yakarta, se esconde De Tiger, un bar inspirado en la época en que Batavia figuraba entre los puertos con más tráfico del mundo. Lo ideal es combinarlo con un paseo a última hora de la tarde por la plaza Fatahillah. Como el bar abrió hace poco, conviene confirmar directamente con House of Tugu el horario y la necesidad de reservar antes de ir.
+description: De Tiger es un speakeasy del casco antiguo de Yakarta, con cócteles inspirados en el comercio de especias, antigüedades, jazz en directo y DJ.
+quickAnswer: De Tiger es un bar de estilo clandestino dentro del House of Tugu Jakarta, en el número 26 de Jalan Kali Besar Barat, en Roa Malaka, distrito de Tambora, en Yakarta Occidental. El local se inspira en un tigre de Java tuerto y varios de sus cócteles evocan las antiguas rutas de las especias. El hotel acepta reservas por WhatsApp.
 faq:
-  - q: ¿Dónde se encuentra exactamente De Tiger?
-    a: Se trata de un bar escondido en el interior de House of Tugu, en Kota Tua, el casco antiguo de Yakarta, a poca distancia a pie de la plaza Fatahillah. Pregunte en House of Tugu cómo encontrar la entrada.
-  - q: ¿Cómo se llega a De Tiger en transporte público?
-    a: Tome la KRL Commuterline hasta la estación de Jakarta Kota o el corredor 1 de TransJakarta hasta Kota y, desde allí, adéntrese a pie en el casco antiguo. Para regresar de noche, lo más cómodo es recurrir a Grab o Gojek.
-  - q: ¿Hace falta reservar? ¿Cuál es el horario?
-    a: El bar abrió hace poco. Antes de ir, consulte directamente con House of Tugu el horario y las reservas.
-  - q: ¿Cuánto tiempo conviene dedicarle?
-    a: En el bar, una o dos horas. Añada un par de horas previas para recorrer la plaza Fatahillah, el Museo de Historia de Yakarta y el Museo Wayang.
-  - q: ¿Qué más hay cerca?
-    a: La plaza Fatahillah, el Museo de Historia de Yakarta, el Museo Wayang, el Café Batavia y el puerto de Sunda Kelapa, con sus goletas pinisi.
+  - q: ¿Dónde está exactamente De Tiger?
+    a: Dentro del House of Tugu Jakarta, en el 26 de Jalan Kali Besar Barat, en Roa Malaka, distrito de Tambora, en el casco antiguo de Yakarta Occidental.
+  - q: ¿Cómo se reserva mesa?
+    a: Póngase en contacto con el House of Tugu Jakarta por WhatsApp. El hotel atiende consultas y reservas por esa vía.
+  - q: ¿Qué cócteles se inspiran en las rutas de las especias?
+    a: En agosto de 2026 figuraban Gujarat, Hadrami, Nagasaki y Siam. La carta de bebidas se divide en capítulos temáticos.
+  - q: ¿Hay música en directo?
+    a: La programación anunciada en junio de 2026 incluía jazz en directo de ritmo alegre y sesiones de música contemporánea a cargo de DJ.
+  - q: ¿Cómo llego en tren al casco antiguo?
+    a: Desde la estación de Jakarta Kota se entra en el casco antiguo por Jalan Lada. El hotel está en Jalan Kali Besar Barat.
 ---
 
-## Un brindis por Batavia
+Merem, un tigre de Java tuerto, protagoniza la historia de De Tiger, el bar de estilo clandestino inspirado en el Lejano Oriente del House of Tugu Jakarta, en el casco antiguo. El local también se inspira en la historia comercial de Batavia y en el legado familiar del House of Tugu. El hotel anunció el 26 de junio de 2026 como fecha de apertura del local, que ocupa un edificio de la época colonial.
 
-Yakarta nació como puerto en Kota Tua. En 1619, la Compañía Neerlandesa de las Indias Orientales (VOC) estableció en Batavia su sede asiática y, durante generaciones, el puerto de Sunda Kelapa, situado algo más al norte, se llenó de barcos que partían hacia las rutas comerciales y de las especias.
+## Una carta de cócteles por capítulos
 
-Toda la propuesta de De Tiger gira en torno a aquella época. Escondido en el interior de House of Tugu, este bar se concibió para transportar al visitante a los años en que esta ciudad portuaria se contaba entre los puertos con más actividad del planeta. Su nombre, que en neerlandés significa «el tigre», remite directamente a ese pasado colonial.
+La carta de bebidas se divide en capítulos temáticos. En junio de 2026, el House of Tugu abrió la presentación del bar con el cóctel 100 Karung Kopi.
 
-## Kota Tua a dos pasos
+En agosto de 2026, la revista Indonesia Expat destacó cuatro cócteles inspirados en las antiguas rutas del comercio de especias, Gujarat, Hadrami, Nagasaki y Siam.
 
-Como el bar se encuentra entre los monumentos del casco antiguo, la copa sabe mejor al final de un paseo. Todos estos lugares quedan a poca distancia a pie unos de otros:
+Para la Navidad de 2026, el bar ofreció una edición limitada del cóctel Yuletide Rouge. Combinaba ginebra aromatizada con kecombrang, vermú tropical, arándano rojo y lima kafir, con romero como adorno.
 
-- **Plaza Fatahillah** (Fatahillah Square), la explanada empedrada que ocupa el corazón del casco antiguo
-- **Museo de Historia de Yakarta** (Museum Fatahillah), instalado en el antiguo ayuntamiento de Batavia
-- **Museo Wayang** (Wayang Museum), dedicado a los títeres indonesios, en el lado oeste de la plaza
-- **Café Batavia**, el café de época colonial que da a la plaza
-- **Puerto de Sunda Kelapa**, donde aún amarran las tradicionales goletas pinisi
+## La antigua Batavia y el jazz en directo
 
-Si llega con luz de día, podrá contemplar las fachadas y la plaza antes de entrar. La mayoría de los museos de la zona cierran por la tarde, así que es preferible visitarlos primero y reservar el bar para la noche.
+El interior del edificio colonial combina una colección de antigüedades con elementos decorativos inspirados en el encuentro histórico entre las culturas de Oriente y Occidente. Según el House of Tugu, el ambiente íntimo del bar se inspira en los relatos y las influencias culturales de la antigua Batavia.
 
-## Cómo llegar a Kota Tua
+La programación que anunció el hotel en junio de 2026 incluía jazz animado en directo y sesiones de DJ de estilo contemporáneo.
 
-La opción más sencilla es el tren. La línea KRL Commuterline, que sale del centro de Yakarta, termina en la **estación de Jakarta Kota**, cuya salida desemboca en el límite del casco antiguo. El propio edificio de la estación, de estilo art déco y construido en la década de 1920, es todo un emblema.
+## Cómo llegar al House of Tugu
 
-El **corredor 1 de TransJakarta** recorre Jalan Thamrin y Jalan Sudirman hasta su final en Kota. En hora punta el tráfico del norte de Yakarta puede ser lento, por lo que el tren suele resultar más rápido que el coche. Para volver una vez caída la noche, tanto Grab como Gojek recogen pasajeros en todo Kota Tua; eso sí, sitúe el punto de recogida en la dirección de House of Tugu y no en la plaza.
+El House of Tugu Jakarta atiende las consultas y reservas de De Tiger por WhatsApp. Según la web del hotel, el bar abre todos los días, también los lunes.
 
-## Cómo dar con De Tiger sin complicaciones
-
-En un bar escondido, un poco de planificación siempre compensa. De Tiger abrió hace poco, y en Yakarta los locales nuevos cambian a menudo de horario, de política de reservas y de normas de acceso. Antes de desplazarse, póngase en contacto con House of Tugu o consulte sus canales oficiales, y pregunte cómo localizar la entrada una vez allí.
-
-- **Reserve o pregunte antes.** Los bares de concepto pequeños se llenan, y reservar le evitará cruzar la ciudad en balde.
-- **Vista de manera arreglada pero informal.** Los establecimientos de Tugu apuestan por el carácter de época, y unos pantalones de playa desentonan.
-- **Revise la cuenta.** En los locales de categoría de Yakarta es habitual que se añadan un cargo por servicio e impuestos, de modo que compruébelo antes de dejar propina.
-- **Pregunte por las formas de pago.** En la ciudad están muy extendidos los pagos con tarjeta y con el sistema móvil QRIS, pero confírmelo en el bar.
-- **Disfrute de la temática.** El personal suele conocer las historias de Batavia que inspiran el local, y preguntar por ellas forma parte de la experiencia.
-
-Calcule una o dos horas dentro, o más si además cena. Consulte la carta en el propio bar para conocer los precios vigentes.
+El hotel está en el 26 de Jalan Kali Besar Barat, en Roa Malaka, distrito de Tambora, en Yakarta Occidental. Si llega en tren, puede entrar en el casco antiguo desde la estación de Jakarta Kota por Jalan Lada.

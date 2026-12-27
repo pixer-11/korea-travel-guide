@@ -1,54 +1,47 @@
 ---
 lang: es
 slug: taipei-bar-mood-taipei
-srcHash: '652cbf80e74c'
+srcHash: '44c6479505ce'
 title: 'Bar Mood Taipei (吧沐): guía de viaje'
-description: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo.
-quickAnswer: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo. Conviene reservar con antelación. Antes de ir, compruebe en los canales oficiales del bar la dirección, el horario y la política de reservas vigentes.
+description: Bar Mood Taipei (吧沐) sirve comida y cócteles entre dos estaciones de metro. Su gin fizz lleva algas y carne de cerdo deshilachada. No entran menores.
+quickAnswer: Bar Mood Taipei (吧沐) es la coctelería y bistró de Nick Wu, entre las estaciones de metro Zhongxiao Fuxing y Zhongxiao Dunhua. Tatler recomienda su Ramos Gin Fizz con algas y hebras de cerdo. No admite menores y limita la estancia a dos horas si hay otra reserva después. Reserve en inline o por teléfono si son seis personas o más.
 faq:
-  - q: ¿Hace falta reservar en Bar Mood Taipei?
-    a: Sí, conviene reservar con antelación. La demanda de mesas ha aumentado desde que el bar entró en 2026 en la lista Asia's 50 Best Bars. Reserve mediante el enlace oficial del bar o a través de sus redes sociales, y consulte allí la política de reservas vigente.
-  - q: ¿Por qué es conocido Bar Mood?
-    a: 'Por sus cócteles creativos a base de ingredientes taiwaneses. Entre sus infusiones más célebres destacan dos: la ginebra lavada con mantequilla, que se elabora con la técnica del «fat-washing», y el whisky infusionado con crisantemo.'
-  - q: ¿Cuál es el horario?
-    a: Consulte los canales oficiales del bar antes de ir, porque los bares que acaban de entrar en una clasificación suelen cambiar de horario con frecuencia.
-  - q: ¿Hay que dejar propina en Bar Mood?
-    a: En Taiwán no se acostumbra a dejar propina, y muchas coctelerías de Taipéi incluyen un cargo por servicio en la cuenta. Revise la cuenta antes de dejar nada más.
-  - q: ¿Cómo se vuelve a casa a altas horas de la noche?
-    a: 'El metro de Taipéi deja de funcionar hacia la medianoche, así que consulte a qué hora pasa el último tren de su línea. Más tarde, lo más práctico es el taxi: resulta fácil parar uno en la calle o pedirlo por aplicación.'
+  - q: ¿En qué estación de metro me bajo para ir a Bar Mood Taipei (吧沐)?
+    a: El bar está entre las estaciones de Zhongxiao Fuxing y Zhongxiao Dunhua.
+  - q: ¿Cuál es el cóctel más representativo de Nick Wu?
+    a: Tatler destaca su versión del Ramos Gin Fizz, a la que añade algas y hebras de carne de cerdo.
+  - q: ¿Se puede comer en el bar?
+    a: Sí. Wu lo concibió como un bistró. The 50 Discovery destaca el calamar ahumado y la panceta crujiente.
+  - q: ¿Pueden entrar menores si no beben alcohol?
+    a: No. El bar no admite menores, aunque solo vayan a pedir comida o bebidas sin alcohol.
+  - q: ¿Cuánto tiempo puedo ocupar la mesa?
+    a: Dos horas si hay otra reserva después de la suya. Si no la hay, no se fija un límite de tiempo. El bar guarda la mesa durante diez minutos desde la hora reservada.
 ---
 
-## Por qué este bar entró en la lista de 2026
+El barman Nick Wu fundó Bar Mood Taipei (吧沐) con la idea de crear un bistró donde se pudiera disfrutar de una comida junto con un cóctel. El bar abrió en septiembre de 2017.
 
-Detrás de Bar Mood hay una idea muy clara. El bar trabaja con los mismos destilados que cualquier coctelería internacional, pero los pasa por el filtro de los sabores taiwaneses, de modo que una ginebra o un whisky de sobra conocidos acaban sabiendo a otro lugar. Gracias a ese planteamiento, en 2026 se ganó un puesto en la lista Asia's 50 Best Bars.
+## Un gin fizz con hebras de cerdo
 
-Quienes describen el bar mencionan una y otra vez dos infusiones:
+Tatler señala la versión del Ramos Gin Fizz de Wu como una de sus creaciones más características. Lleva algas y carne de cerdo deshilachada muy fina, un detalle que conviene conocer si no come cerdo.
 
-- **Ginebra lavada con mantequilla.** Se trata de la técnica conocida como «fat-washing»: se incorpora mantequilla fundida al destilado, se enfría la mezcla hasta que la grasa se solidifica y, por último, se retira. La grasa desaparece, pero el sabor permanece, junto con una textura más redonda.
-- **Whisky de crisantemo.** En Taiwán, el crisantemo es una flor muy habitual en el té. Su nota floral y ligeramente amarga se traslada aquí a un destilado oscuro.
+Para acompañar la copa, The 50 Discovery destaca el calamar ahumado y la panceta crujiente.
 
-## Qué esperar en la barra
+## Los ingredientes de los cócteles
 
-La carta no gira en torno a los clásicos, sino en torno a ideas. Cada cóctel está vinculado a un ingrediente concreto, y los bartenders saben explicar por qué está ahí. Antes de pedir, pregunte en qué se basa cada bebida: en una carta como esta, el nombre rara vez revela lo que hay en la copa.
+En junio de 2024, Sophie Steiner contó en Sophie Serves Up que al menos el 60 % de los ingredientes de la carta eran de origen local. Para el Cucumber se agitaba zumo de pepino con tequila Don Julio, albahaca taiwanesa y sirope de hierba limón. El Bitter Melon combinaba ginebra Tanqueray, sirope de té, licor de menta y lima fresca.
 
-Tome con cautela la información de segunda mano sobre la carta y los precios. Las redes sociales del propio bar son la fuente más fiable para consultar la carta vigente. También se publican allí los precios, que además figuran en la carta una vez sentado. Visitar un bar después de que aparezca en una lista como Asia's 50 Best supone dedicar la velada a los cócteles; no lo plantee como una parada rápida para tomar una cerveza.
+La serie Flora Series reunía dos cócteles florales. Uno combinaba whisky con flores de osmanto de la zona y el otro, ginebra con flores de saúco.
 
-## Reservas, pago y cuenta
+En 2026, el bar ocupó el puesto 82 de la clasificación ampliada de Asia's 50 Best Bars.
 
-En Taipéi, los bares que figuran en las clasificaciones regionales de los mejores del continente se llenan enseguida en cuanto se anuncia el ranking. Reservar debe ser lo habitual, no un plan de emergencia.
+## Un jardín en la barra
 
-- **Reserve con antelación** mediante el enlace oficial del bar o a través de sus redes sociales. Tenga pensada otra noche por si acaso.
-- **Confirme la dirección y el horario** en esos mismos canales. Los bares nuevos o que acaban de hacerse famosos suelen cambiar ambos con frecuencia.
-- **En Taiwán no es costumbre dejar propina.** Muchas coctelerías de Taipéi incluyen un cargo por servicio en la cuenta, así que léala antes de añadir nada.
-- **Las tarjetas** se aceptan en la mayoría de las coctelerías de Taipéi. Aun así, si solo lleva un medio de pago, compruébelo al reservar.
-- **La edad legal para beber alcohol** en Taiwán es de 18 años. Lleve consigo un documento de identidad.
+Los padres de Wu fabricaron los muebles. La barra plana acorta la distancia entre los clientes y los cocteleros, que recogen en un pequeño jardín sobre la propia barra los adornos para las copas.
 
-En las coctelerías de nivel de Taipéi es normal pedir en inglés. Aunque sepa pronunciar «吧沐» (Bā Mù) ante un taxista, enséñele también la dirección por escrito.
+## Reservas y límite de dos horas
 
-## Cómo llegar y cómo volver
+El bar queda entre las estaciones de metro Zhongxiao Fuxing y Zhongxiao Dunhua. Los menores no pueden entrar, aunque no vayan a beber alcohol.
 
-Organice la vuelta antes de pedir la primera copa. El metro de Taipéi (MRT) deja de funcionar hacia la medianoche. Si el bar queda cerca de una estación, consulte la hora del último tren de su línea en la aplicación del metro de Taipéi o en los paneles de la estación.
+Reserve por internet en inline. Para grupos de seis personas o más, llame al bar. El personal asigna los asientos ese mismo día y mantiene la reserva durante diez minutos a partir de la hora acordada.
 
-Pasada esa hora, encontrar taxi no cuesta nada: los taxis amarillos pueden pararse en la calle o reservarse por aplicación. Hay una norma que pilla desprevenidos a muchos visitantes: en las zonas de pago de las estaciones y dentro de los trenes está prohibido comer y beber, incluso un café para llevar a la mañana siguiente. Las multas se aplican de verdad.
-
-Reserve unas dos horas para tomar dos o tres cócteles y charlar con el bartender. Es el tiempo que requiere explorar a fondo una carta como esta.
+El límite de dos horas se aplica cuando hay otra reserva después de la suya. Si nadie ha reservado la mesa a continuación, puede quedarse sin un límite de tiempo establecido.

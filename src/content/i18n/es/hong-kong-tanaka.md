@@ -1,70 +1,43 @@
 ---
 lang: es
 slug: hong-kong-tanaka
-srcHash: '44a3d8f1361b'
+srcHash: '8e8c4a5e998e'
 title: 'TANAKA: dónde comer en Hong Kong'
-description: TANAKA es una barra omakase de wagyu con solo ocho asientos en Wellington Street, en Central (Hong Kong), dirigida por el chef Satoru, formado en Tokio, y construida enteramente en torno a la excepcional carne Matsusaka de vacas negras japonesas vírgenes.
-quickAnswer: TANAKA es una barra omakase de wagyu con solo ocho asientos en Wellington Street, en Central (Hong Kong), dirigida por el chef Satoru, formado en Tokio, y construida enteramente en torno a la excepcional carne Matsusaka de vacas negras japonesas vírgenes. Al ser una sala tan diminuta, las plazas escasean, así que conviene reservar con mucha antelación y confirmar directamente con el restaurante los horarios y precios vigentes antes de ir. Hay que esperar una degustación pausada y secuencial centrada en la carne, no una carta al uso.
+description: TANAKA, en Hong Kong, sirve un omakase de wagyu de 12 pases en torno a una res entera. Es imprescindible reservar y puede hacerlo a través de Inline.
+quickAnswer: TANAKA es un restaurante japonés de Hong Kong especializado en omakase de vacuno que abrió en junio de 2026. En noviembre de 2026, su menú de 12 pases giraba en torno a la carne de Matsusaka e incluía también wagyu de Tajima de raza pura. Hay asientos en la barra y sofás alrededor de la cocina central. Es imprescindible reservar y puede hacerlo en Inline buscando 田中 TANAKA Hong Kong.
 faq:
-  - q: ¿Dónde está exactamente TANAKA?
-    a: Está en Wellington Street, en Central, en la isla de Hong Kong, a poca distancia a pie de la estación de metro Central MTR Station, servida por las líneas Island y Tsuen Wan.
-  - q: ¿Necesito reservar mesa?
-    a: Sí. Con solo ocho asientos, TANAKA funciona casi por completo mediante reservas anticipadas y no admite prácticamente clientes sin reserva, así que conviene reservar cuanto antes y confirmar la reserva cerca de la fecha.
-  - q: ¿Qué tipo de menú ofrece TANAKA?
-    a: Es un omakase de wagyu construido en torno a la carne Matsusaka de vacas negras japonesas vírgenes, servido como una secuencia de degustación guiada por el chef y no como una carta a la carta.
-  - q: ¿Cuánto cuesta una comida?
-    a: Los precios pueden cambiar, por lo que conviene consultar las tarifas vigentes directamente con el restaurante o en una plataforma de reservas antes de ir.
-  - q: ¿Cuánto tiempo debo prever para la cena?
-    a: Las barras omakase de este tamaño suelen desarrollarse en una secuencia pausada de varios platos, así que conviene reservar tiempo para una comida sosegada y no para un bocado rápido.
+  - q: ¿Cómo se reserva en TANAKA en Hong Kong?
+    a: Busque 田中 TANAKA Hong Kong en Inline. El restaurante solo admite clientes con reserva.
+  - q: ¿Cuántos platos tiene el menú?
+    a: En noviembre de 2026, Harper’s Bazaar Hong Kong describió un omakase de 12 pases en torno a una res entera. El chef elige los platos.
+  - q: ¿Toda la carne es de Matsusaka?
+    a: La carne de Matsusaka es la protagonista. En noviembre de 2026 también figuraba en el menú wagyu de Tajima de raza pura.
+  - q: ¿Toda la carne se sirve en filetes?
+    a: No. En noviembre de 2026 se describían rollos de alga nori, tataki, tempura y shabu-shabu, además de solomillo marcado.
+  - q: ¿Solo hay asientos en la barra?
+    a: Hay tanto asientos en la barra como sofás alrededor de la zona central de cocina.
 ---
 
-Wellington Street, en Central, es una calle de contrastes: el humo de los dai pai dong se mezcla con el de bares de vinos de fachada acristalada, y un puesto de fideos centenario convive a pocas puertas de un exclusivo club privado. TANAKA se esconde casi en el anonimato dentro de esa mezcla, y sus ocho asientos lo convierten en uno de los comedores serios más pequeños del distrito.
+En TANAKA, en Hong Kong, el chef Satoru Tanaka compra reses enteras y utiliza distintos cortes de un mismo animal en un omakase de wagyu de 12 pases. El menú empieza con platos de temporada y continúa con sushi de vacuno, platos a la parrilla, arroz y bistec.
 
-## Qué hace diferente a TANAKA
+## La carne del omakase
 
-No se trata de un restaurante japonés genérico que también sirva carne. TANAKA gira en torno a un único ingrediente: la carne Matsusaka de vacas negras japonesas vírgenes, una denominación muy valorada en Japón por su veteado y considerada aún más escasa que el wagyu de grado estándar.
+La sucursal de Hong Kong abrió en junio de 2026 y poco después pasó a funcionar exclusivamente con reserva. Puede reservar en Inline, donde el restaurante figura como 田中 TANAKA Hong Kong.
 
-El chef Satoru se formó en Tokio antes de traer ese enfoque tan singular a Hong Kong. El formato es omakase, lo que significa que uno no elige el plato, sino que recibe la secuencia que el chef ha decidido, corte a corte y tiempo a tiempo.
+Según una entrevista publicada en noviembre de 2026 por Harper’s Bazaar Hong Kong, el equipo de cocina seleccionaba a diario carne de Matsusaka. El menú incluía carne Tokusan Matsusaka y wagyu de Tajima de raza pura.
 
-## La barra de ocho asientos
+La carne Tokusan Matsusaka procedía de hembras criadas durante más de 50 meses que nunca habían parido.
 
-Ocho asientos son la totalidad del restaurante. No hay sala de espera adicional, no hay barra donde hacer tiempo y, casi con toda seguridad, no hay disponibilidad para quien llegue sin reserva una noche cualquiera.
+## De los rollos de nori al shabu-shabu frío
 
-Esa escala tan reducida es precisamente la razón de ser del local. Una barra tan pequeña permite al chef trabajar cada corte justo delante del comensal, ajustando el sellado y el grosor asiento por asiento en lugar de servir platos en serie para una sala llena.
+La entrevista de noviembre describía rollos de wagyu envueltos en alga nori y tataki de wagyu, con la superficie de la carne apenas marcada. También se servían tempura de wagyu, shabu-shabu y solomillo marcado.
 
-- Reserve con antelación, idealmente con días y no solo horas de margen
-- Espere una secuencia omakase fija o casi fija, no una carta a la carta
-- Llegue puntual: una sala de este tamaño funciona con un ritmo ajustado y secuencial
+Según Esquire Hong Kong, en junio de 2026 la carta inaugural incluía shabu-shabu frío de lomo de vacuno, carne de Matsusaka marcada y fideos finos somen con salsa de hígado de abalón. También había bistec de Matsusaka.
 
-## Cómo entender un omakase de Matsusaka
+## Los inicios del chef en Nagoya
 
-Si nunca ha probado la carne Matsusaka, conviene saber qué la distingue antes de sentarse a la mesa. La denominación exige que se trate de vacas vírgenes, criadas bajo regímenes de alimentación estrictos en la prefectura japonesa de Mie, un proceso que, según los productores, da como resultado un veteado excepcionalmente fino y uniforme.
+Satoru Tanaka, conocido como Boss, es especialista en carnes de tercera generación. Su familia lleva más de 80 años en el sector del vacuno en Japón. A los diez años empezó a formarse en el corte de carne. Empezó a cocinar profesionalmente en Nagoya y allí abrió su primer restaurante a los 25 años.
 
-En una barra omakase como la de TANAKA, ese veteado suele lucirse a través de varios cortes y métodos de cocción distintos en una misma sesión: a veces sellado, a veces apenas rozado por el calor, de modo que se pueda apreciar cómo se comporta la grasa de un corte a otro. Conviene ir con la expectativa de una degustación de contrastes, no de un único filete estelar.
+## Una cocina en el centro de la sala
 
-## Cómo llegar en Wellington Street
-
-Wellington Street atraviesa el corazón de Central, una de las calles comerciales más antiguas de la isla de Hong Kong y hoy una franja densa de restaurantes y bares. La parada de metro (MTR) más cercana es Central Station, servida por las líneas Island y Tsuen Wan, con varias salidas que desembocan directamente en la trama de calles de Central.
-
-Desde la mayoría de las salidas de Central es una caminata corta y cuesta arriba. Como el restaurante es pequeño y fácil de pasar por alto entre las fachadas más grandes y luminosas de la calle, conviene llevar la dirección exacta localizada en un mapa en lugar de buscarla a simple vista.
-
-## Cómo reservar mesa en una sala de ocho asientos
-
-Con solo ocho asientos, TANAKA funciona más como una reserva privada que como un restaurante al que se entra sin más. Las reservas son imprescindibles y, dado lo rápido que suelen llenarse las pequeñas barras omakase de Central en cuanto corre la voz, lo más prudente es reservar con mucha antelación en lugar de esperar a que se acerque la fecha del viaje.
-
-Conviene confirmar directamente con el restaurante los horarios, los turnos de mesa y los precios vigentes antes de cerrar los planes, ya que en locales pequeños y recién abiertos los detalles cambian más rápido de lo que las guías publicadas pueden reflejar. Si alguna plataforma de reservas muestra disponibilidad, conviene tomar esos horarios como punto de partida que hay que verificar, no como una garantía.
-
-## Normas de comportamiento en una barra guiada por el chef
-
-Las barras omakase funcionan según el ritmo que marca el chef, no el comensal, y eso es especialmente cierto en una sala tan pequeña. Algunos hábitos ayudan a que la experiencia funcione mejor para todos los presentes en la barra:
-
-- Coma cada plato en cuanto se lo sirvan, sin dejar que las piezas se enfríen, ya que la temperatura y el sellado de la carne están calculados con precisión
-- Evite los perfumes o colonias intensos, ya que pueden interferir con los aromas delicados en una barra tan próxima
-- Formule las preguntas sobre el corte o la preparación entre plato y plato, no a media degustación; los chefs de barras como esta suelen estar encantados de explicar lo que se está comiendo
-- Siga el ritmo que marque el chef con las salsas o condimentos que ofrezca, ya que a menudo se eligen para acompañar una pieza de carne concreta
-
-## Qué hacer cerca de Wellington Street después de cenar
-
-La densidad de Central permite prolongar la noche sin necesidad de alejarse. La calle y sus alrededores inmediatos reúnen una mezcla de Hong Kong antiguo, cha chaan tengs, el bullicio propio de los mercados húmedos cercanos, y bares y restaurantes más recientes que se han instalado en la zona durante la última década.
-
-Como TANAKA propone una comida concentrada y de ritmo ajustado, y no una cena larga y prolongada, combina bien con una segunda parada más pausada cerca de allí: un bar para tomar algo o un paseo hasta los puestos del mercado de Graham Street, todavía activos con vendedores de productos frescos en las manzanas de alrededor. Dado el formato omakase y el tamaño reducido de la sala, esta es una cena en torno a la cual conviene organizar toda la velada, en lugar de encajarla entre otros planes.
+El diseñador Yasumichi Morita se inspiró en la arquitectura de los santuarios y templos japoneses. Dispuso la zona de preparación en el centro, como un escenario, con asientos en la barra del chef y sofás a su alrededor. Foodie, Esquire y Harper’s Bazaar cifraron en ocho las plazas del restaurante de Hong Kong.

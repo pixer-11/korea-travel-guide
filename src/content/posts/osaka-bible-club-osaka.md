@@ -1,25 +1,25 @@
 ---
 title: 'Bible Club: Osaka Travel Guide'
-description: Bible Club is a retro American-style cocktail bar tucked into the Shinsaibashi/Namba nightlife district of Osaka, currently riding a spot on the 2026 Asia's 100 Best Bars list.
+description: Bible Club is an Osaka basement cocktail bar furnished with American antiques. The Penicillin uses two whiskies, and the Negroni Flip contains egg.
 country: Japan
 region: Osaka
 category: trendy
 pubDate: '2026-08-05'
 tags:
   - osaka
-  - new & trending
-quickAnswer: Bible Club is a retro American-style cocktail bar tucked into the Shinsaibashi/Namba nightlife district of Osaka, currently riding a spot on the 2026 Asia's 100 Best Bars list. It's best visited on a weeknight for a slower, more conversational pace at the bar counter. Go for the rare-spirits pours and the atmosphere, not a quick in-and-out drink. Book ahead if you can, and confirm current hours before you set out, since a bar this buzzed-about tends to shift its reservation policy as demand grows.
+  - cocktail bar
+quickAnswer: Bible Club is a 38-seat cocktail bar on the basement floor at 2-1-11 Shinsaibashisuji, Chuo-ku, Osaka. It's the sister bar of Bible Club in Portland, Oregon, and most of its original furnishings were American antiques dating from around 1910. The Penicillin combines two Scotch whiskies, and Time Out also found four alcohol-free cocktails. For seating enquiries, contact the bar by phone.
 faq:
-  - q: How do I get to Bible Club in Osaka?
-    a: It's in the Shinsaibashi/Namba entertainment district, walkable from Shinsaibashi Station (Midosuji Line) or Namba Station (Midosuji, Sennichimae, and Nankai lines). Use a map app for the final stretch, as the surrounding lanes are dense and easy to mix up.
-  - q: Do I need a reservation?
-    a: Given the bar's spot on the 2026 Asia's 100 Best Bars list, booking ahead where possible is a safe bet, especially on weekends. Check the bar's current booking policy before you go.
-  - q: What's Bible Club known for?
-    a: A retro American-style bar atmosphere paired with a notably rare and precious spirits collection, plus recognition on the 2026 Asia's 100 Best Bars list.
-  - q: What time should I go?
-    a: It's built for a late-evening, unhurried visit rather than a quick daytime drink. Confirm the current opening hours directly before planning your night, as they aren't fixed here.
-  - q: Is it within walking distance of other Osaka sights?
-    a: Yes, it's in the same Shinsaibashi/Namba pocket as Dotonbori canal, the Glico sign, and the Shinsaibashi-suji shopping arcade, so it pairs easily with an evening of sightseeing and dinner nearby.
+  - q: Where is the entrance to Bible Club?
+    a: Look for the basement level, B1F, at 2-1-11 Shinsaibashisuji in Osaka's Chuo-ku.
+  - q: Which metro lines serve Shinsaibashi Station?
+    a: The Osaka Metro Midosuji and Nagahori Tsurumi-ryokuchi lines both stop there.
+  - q: How many seats are there?
+    a: The bar has 38 seats. You can contact it by phone about seating.
+  - q: Which cocktails does Time Out recommend?
+    a: Its picks include the Negroni Flip, which contains egg, and Mr Hendrick’s, a gin drink made with cucumber, lime and house-made cardamom syrup.
+  - q: Can I get a cocktail without alcohol?
+    a: Time Out counted four alcohol-free cocktails on the menu, alongside a small selection of dessert cocktails.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/18716772_H42om-DrVwC_bydgD3YnrZsdo1i0oDUBktMSH7Zn3Zg.jpg
@@ -29,35 +29,29 @@ heroImage:
   focus:
     x: 50
     'y': 60
+updatedDate: '2026-12-27'
 ---
 
-## Why go
+Some of the craftspeople who built Bible Club in Portland, Oregon, came to work on its sister bar in Osaka. When the Osaka bar opened on 18 June 2018, most of its furnishings and equipment were American antiques dating from around 1910.
 
-Shinsaibashi at night is a wall of noise, pachinko jingles, izakaya touts, the neon wash of Dotonbori just a few blocks over. Bible Club works precisely because it doesn't try to compete with any of that. Push through the door and the volume drops, the light turns warm and amber, and you're suddenly somewhere that feels closer to a supper club in 1950s New York than anything you'd expect to find down a Namba side street.
+## Crystal and newspaper cuttings below Shinsaibashi
 
-Dark wood, low lighting, the quiet clink of ice being cracked by hand. It's a deliberate exercise in slowing down, and it's landed Bible Club a place on the 2026 Asia's 100 Best Bars list, the kind of recognition that's turned it from a neighborhood curiosity into a genuine destination bar.
+The setting is an American-style speakeasy. Old newspaper cuttings and posters cover the wooden interior, and the collection of antiques extends to the crystal glassware. Ryusuke Fujimoto was head bartender in February 2026.
 
-What sets it apart from the dozens of other stylish bars in this part of Osaka is the back bar itself: shelves stacked with rare and hard-to-find spirits, the sort of bottles that serious whisky and vintage-cocktail collectors will recognize on sight and everyone else will simply have to ask about. The bartenders lean into this. Expect them to talk you through a pour rather than just set it down and move on.
+## The house tonic and two takes on ginger
 
-## Getting there
+The BC G&T combines Citadelle Réserve gin with the bar’s own tonic extract and Fever-Tree tonic water.
 
-Bible Club sits in the Shinsaibashi/Namba area, Osaka's dense entertainment and shopping core on the south side of the city. This is the same district anchoring the Dotonbori canal, the Glico running-man sign, and the covered Shinsaibashi-suji shopping arcade, so you're never more than a short walk from a train station. Shinsaibashi Station (Midosuji Line) and Namba Station (multiple lines, including Midosuji, Sennichimae, and the Nankai line from Kansai Airport) both put you within easy walking distance of the neighborhood.
+The BC Moscow Mule combines BC Moonshine vodka, lime and spicy ginger ale. For the Penicillin, the bartenders use their own ginger syrup with lemon and honey. Ardbeg Ten is the base whisky, with a fine spray of Laphroaig Lore to finish.
 
-Because exact street addresses in this grid of narrow lanes can be genuinely confusing even for locals, it's worth pulling up the pin in a map app before you leave your hotel rather than trying to navigate purely by landmarks once you're in the thick of the arcade crowds.
+The BC Old Fashioned uses a ten-year-old bourbon from Russell’s Reserve. The BC Vieux Carré combines rye whiskey, Hennessy VSOP, Carpano Antica vermouth, Bénédictine and bitters. The Jack Rose pairs Calvados with the bar’s grenadine, lemon and Peychaud’s bitters.
 
-## What to expect inside
+## A Negroni with egg
 
-The room itself does a lot of the storytelling. Think leather booths, brass fixtures, the kind of unhurried bartender choreography where a single drink might take a few minutes to build. This is not a bar for a fast one before dinner. The rare-spirits collection is the headline act: bottles sourced and held onto in a way that rewards regulars and curious first-timers alike.
+Time Out's picks include the Negroni Flip. Along with the gin, Campari and vermouth, it contains egg, sugar syrup and orange bitters. The magazine's other gin recommendation, Mr Hendrick’s, pairs cucumber and lime with cardamom syrup made at the bar.
 
-Given its inclusion on Asia's 100 Best Bars for 2026, expect a cocktail list and service standard aimed squarely at people who take their drinks seriously, without tipping into stuffiness.
+For a last drink, Time Out singles out a small selection of dessert cocktails. It also counted four alcohol-free options.
 
-## When to go
+## Finding the basement
 
-Late evening is this bar's natural habitat, the low lighting and hushed, clubby energy make far more sense after dark than in daylight hours. Because menus, opening hours, and reservation policies for a currently-trending bar like this can shift quickly as its profile rises, check Bible Club's own listings or a booking platform for today's hours before you head out, rather than relying on anything printed here.
-
-## How to visit like a local
-
-In Osaka's serious cocktail bars, the unhurried rhythm is the point, locals treat a night at a bar like this as an evening's plan, not a stopover, often nursing one or two expertly made drinks over an hour or more rather than moving quickly from place to place. Payment at bars in this category is typically by card as well as cash, though it's sensible to carry some yen as backup, since smaller Osaka establishments can still occasionally be cash-preferred.
-
-Tipping isn't customary anywhere in Japan, including here. A sincere thank-you to the bartender covers it. If the bar takes reservations, book a day or two ahead, especially since its Asia's 100 Best Bars listing means demand has likely picked up; walking in cold on a weekend night is the classic tourist misstep. The other common mistake is treating it like a loud group pre-game spot. This is a bar built for conversation and attention to what's in your glass, so dial down the volume and let the bartender guide you, especially if you're curious about the rarer bottles on the shelf.
-
+The address is 2-1-11 Shinsaibashisuji in Chuo-ku, Osaka. Look for B1F, one floor below ground. Shinsaibashi Station is served by the Midosuji and Nagahori Tsurumi-ryokuchi lines of Osaka Metro.

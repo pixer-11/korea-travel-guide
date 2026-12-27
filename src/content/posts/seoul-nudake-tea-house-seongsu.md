@@ -1,25 +1,25 @@
 ---
 title: 'NUDAKE Tea House (Seongsu): Seoul Travel Guide'
-description: NUDAKE Tea House (Seongsu) is the dessert brand's tea concept, which moved in 2026 to a dedicated space on the 5th floor of its building in Seoul's Seongsu-dong.
+description: NUDAKE Tea House in Seongsu pairs 12 teas with desserts on the fifth floor of HAUS NOWHERE SEOUL. Join the waiting list by app or in person.
 country: South Korea
 region: Seoul
 category: trendy
 pubDate: '2026-10-01'
 tags:
   - seoul
-  - new & trending
-quickAnswer: NUDAKE Tea House (Seongsu) is the dessert brand's tea concept, which moved in 2026 to a dedicated space on the 5th floor of its building in Seoul's Seongsu-dong. The nearest stop is Seongsu Station on Line 2. Check NUDAKE's official channels for the new space's opening hours and booking rules before you go, and expect a crowd because it's new and popular.
+  - tea house
+quickAnswer: NUDAKE Tea House (Seongsu) serves scented teas and matching desserts on the fifth floor of HAUS NOWHERE SEOUL, 433 Ttukseom-ro, Seongdong-gu. There are 12 teas to choose from, with desserts ranging from a warm apple tart with gelato to nine miniature sweets. Join the waiting list through the Catch Table app or register in person on the fifth floor. It's about 13 minutes' walk from Exit 3 of Seongsu Station on Line 2.
 faq:
-  - q: What is the nearest subway station to NUDAKE Tea House in Seongsu?
-    a: Seongsu Station on Line 2. Exits 3 and 4 face the main café district. Seoul Forest Station on the Suin-Bundang Line is another option.
-  - q: Do I need a reservation for NUDAKE Tea House?
-    a: The tea house moved to its new 5th-floor space in 2026, so check NUDAKE's official Instagram and the Catch Table app for bookings or a waitlist before you go.
-  - q: What are the opening hours?
-    a: Check the new space's opening hours on NUDAKE's official channels on the day you plan to visit.
-  - q: How long should I spend there?
-    a: About an hour at the tea house is enough. Seongsu is worth half a day, so add Seoul Forest, the shoe street and the pop-up stores along Yeonmujang-gil.
-  - q: Can I pay by card, and should I tip?
-    a: Cards and mobile payments are standard across Seongsu. Tipping isn't customary in Korea.
+  - q: Where is NUDAKE Tea House (Seongsu)?
+    a: It's on the fifth floor of HAUS NOWHERE SEOUL at 433 Ttukseom-ro, Seongdong-gu. From Exit 3 of Seongsu Station on Line 2, allow about 13 minutes on foot.
+  - q: Can I get a table without the app?
+    a: Yes. You can put your name on the waiting list in person on the fifth floor. The other option is to join through the Catch Table app.
+  - q: Which tea has a fruity flavour?
+    a: Peach Rosie has notes of peach, apricot and rose. For a citrus flavour, Blue Monk combines bergamot with coconut and spearmint.
+  - q: Can I take photos inside?
+    a: You can take photographs for private use. Commercial photography and video shoots aren't allowed.
+  - q: How can I pay?
+    a: NUDAKE accepts credit cards and cash in Korean won, as well as WeChat Pay, Alipay, Apple Pay and KakaoPay.
 aiGenerated: true
 photoless: true
 heroImage:
@@ -30,57 +30,27 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
 ---
 
-## A tea room five floors above Seongsu
+NUDAKE Tea House (Seongsu) specialises in scented teas and desserts designed to accompany them. NUDAKE describes a selection of 12 teas served in distinctive teapots. The brand belongs to IICOMBINED, the company behind the eyewear brand Gentle Monster and the fragrance brand Tamburins.
 
-The stairs or the lift are part of the trip here. NUDAKE has moved its tea concept off the street and up to the 5th floor, a relocation that came in 2026 alongside a full revamp of the café space. You leave a street of brick workshops and shuttered metal shops behind before you sit down.
+## Choosing between Blue Monk and Peach Rosie
 
-That height is the point of difference. Most of Seongsu's cafés compete at street level, with queues on the pavement and glass shopfronts facing the road. A dedicated tea house on an upper floor feels set apart from the neighbourhood that keeps it busy, even though it belongs to it.
+Blue Monk is a pu'er tea that combines the citrus aroma of bergamot with mellow coconut and refreshing spearmint. Peach Rosie is a white tea with the soft sweetness of peach and more delicate notes of apricot and rose.
 
-## Why NUDAKE draws a line
+For dessert, Beauty & Beast pairs a warm pecan and apple tart with cold vanilla gelato. NUDAKE's Petit Fours collection brings together nine miniature desserts.
 
-NUDAKE is the dessert label linked to the Gentle Monster group. It made its name treating pastry like an art installation: dark, sculptural cakes plated with the attention most people give to gallery pieces. The tea house applies that design-first thinking to a calmer format.
+## Joining the fifth-floor waiting list
 
-Look at what the brand has posted most recently before you go. Concepts like this change their offerings with the seasons, and a tea house that has just reopened may still be fine-tuning what it serves.
+Join the waiting list through the Catch Table app or in person at the tea house on the fifth floor. NUDAKE also takes separate reservations for its private area through Catch Table.
 
-## Getting to Seongsu-dong
+The tea lounge and the gift shop have different opening hours. The gift shop opens an hour before the lounge, so the building may already be open when seated tea service has yet to begin.
 
-Line 2 is the easy route. Get off at **Seongsu Station** and you're in the café district within a few minutes' walk. Exits 3 and 4 put you on the side where the converted factories and flagship stores are packed most tightly.
+For payment, you can use a credit card or cash in Korean won. The tea house also accepts WeChat Pay and Alipay, as well as Apple Pay and KakaoPay.
 
-Other options:
+## Inside HAUS NOWHERE SEOUL
 
-- **Seoul Forest Station** (Suin-Bundang Line) works if you're coming from Wangsimni or Gangnam's eastern edge.
-- **Ttukseom Station** (Line 2) is one stop west, handy if you start the day with a walk in Seoul Forest park.
-- **Taxi**: show the driver the Korean address from Naver Map or KakaoMap. Google Maps directions are unreliable in Korea.
+The building opened in September 2025. In an article published on 8 September 2025, Vogue singled out the fifth-floor tea house as the highlight of the building. The writer interviewed founder Hankook Kim there. In the original interior, green drapes hung from the exposed concrete ceiling and drew the eye towards a robotic sculpture in the centre of the room. You can take personal photographs inside, but commercial photo and video shoots are prohibited.
 
-## Booking, paying and getting a seat
-
-A 2026 relocation and a famous name mean people will want in. Your first job is to find out whether NUDAKE is taking reservations for the Tea House or seating walk-ins only. Its official Instagram is the most likely place for that news. Seoul venues often run bookings and waitlists through **Catch Table**, so check the app as well.
-
-How it usually works in Seoul:
-
-- **Waitlists are digital.** If there's a tablet at the door, put in your Korean phone number or join through the app, then go and browse nearby until you're called.
-- **Cards are standard.** Contactless cards and mobile pay work almost everywhere in Seongsu. Nobody expects cash.
-- **No tipping.** The price on the bill is the full amount.
-- **Photos are expected.** Design-led spaces in Seongsu are made to be photographed. Keep it quick and don't block other tables, especially in a tea room meant to feel calm.
-- **Ordering.** Saying "*igeo juseyo*" (this one, please) while pointing at the menu will get you through.
-
-If you have no booking, arriving soon after the doors open usually beats the afternoon rush that fills Seongsu's well-known cafés. Weekends are when the whole neighbourhood gets crowded with day-trippers.
-
-## Planning the rest of your Seongsu day
-
-Give the tea house about an hour, then let the neighbourhood fill the rest of the day. Seongsu-dong was a district of shoe workshops and small factories. Many of those buildings now hold concept stores, galleries and pop-ups that change from month to month.
-
-Close by:
-
-- **Seoul Forest**, a big park with deer enclosures and riverside paths, a short walk west.
-- **Seongsu shoe street**, near the station, where some of the old handmade-shoe workshops still trade.
-- **Pop-up stores** along Yeonmujang-gil, the lane where brands test launches. They change constantly, so walk it with no plan.
-- **Ttukseom Hangang Park**, for a sunset by the Han River when you're done.
-
-## Before you set out
-
-Two things decide whether your visit goes smoothly. The first is the opening hours of the new 5th-floor space. The second is whether it takes bookings. Check both on NUDAKE's official channels on the day.
-
-Bring a phone with Naver Map or KakaoMap installed. Arrive with some patience as well. A brand that people travel to Seongsu for, in a new room, is unlikely to be quiet on a Saturday.
+The address is 433 Ttukseom-ro in Seoul's Seongdong-gu. Take Exit 3 at Seongsu Station on Line 2 and allow about 13 minutes to walk to HAUS NOWHERE SEOUL.

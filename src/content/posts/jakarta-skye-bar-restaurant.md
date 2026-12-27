@@ -1,25 +1,25 @@
 ---
 title: 'SKYE Bar & Restaurant: Jakarta Travel Guide'
-description: SKYE Bar & Restaurant is a rooftop bar and restaurant in Jakarta's Golden Triangle business district (near Sudirman/Thamrin), best known for viral sunset and night skyline views.
+description: SKYE Bar & Restaurant overlooks Jakarta from level 56 of Menara BCA. Choose the grill or the lounge, where guests must be at least 17.
 country: Indonesia
 region: Jakarta
 category: trendy
 pubDate: '2026-08-27'
 tags:
   - jakarta
-  - new & trending
-quickAnswer: SKYE Bar & Restaurant is a rooftop bar and restaurant in Jakarta's Golden Triangle business district (near Sudirman/Thamrin), best known for viral sunset and night skyline views. It's a short ride from Bundaran HI or Dukuh Atas MRT stations, and reservations are strongly advised for weekend evenings. Go 30–45 minutes before sunset for the best light and to beat the crowds at the railing.
+  - rooftop bar
+quickAnswer: SKYE Bar & Restaurant is a rooftop restaurant and lounge on level 56 of Menara BCA, Jalan M.H. Thamrin No. 1, Menteng, Central Jakarta. SKYE Dining serves contemporary Western grills, while SKYE Lounge admits guests aged 17 and over. Dress smart casual or smarter, and allow for a two-hour limit at your table. For reservations, contact SKYE on WhatsApp.
 faq:
-  - q: Where exactly is SKYE Bar & Restaurant located?
-    a: It's on a high floor of a tower in Jakarta's central business district (Golden Triangle area), close to Sudirman and Thamrin. Confirm the exact building with the venue or your ride-hailing app before heading out.
-  - q: Do I need a reservation?
-    a: Yes, especially for weekend evenings and sunset time slots. It's a high-demand, trending rooftop and view-side tables fill fast.
-  - q: How do I get there from central Jakarta?
-    a: Take the MRT to Bundaran HI or Dukuh Atas, then a short Gojek or Grab ride to the tower. Driving yourself means budgeting extra time for CBD traffic.
-  - q: What's the best time to visit?
-    a: Arrive 30–45 minutes before sunset to catch the shift from daytime haze to the lit-up night skyline. Weeknights are calmer than Friday and Saturday nights.
-  - q: Is there a dress code or minimum spend?
-    a: Smart-casual is a safe bet, and prices run on the higher side for Jakarta given the cocktail-and-skyline concept. Hours, dress policy, and any minimum spend can change, so check SKYE's official channels before you go.
+  - q: Where exactly is SKYE Bar & Restaurant?
+    a: On level 56 of Menara BCA, also called BCA Tower, at Jalan M.H. Thamrin No. 1 in Menteng, Central Jakarta.
+  - q: Can someone under 17 go to the lounge?
+    a: No. SKYE Lounge has a minimum age of 17.
+  - q: What should I wear?
+    a: The minimum dress standard is smart casual. Flip-flops and worn-out trainers are expressly prohibited.
+  - q: How do I book, and what if I’m late?
+    a: Contact SKYE on WhatsApp. The venue holds your reservation for 15 minutes if you’re delayed.
+  - q: How long can I keep the table?
+    a: Up to two hours from the time you sit down. After that, staff may move you to another table.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/541552950_dlLYfgTSRnR5Qh1dkCJ-nothpVDU4oBB_zV9rnMvDR4.jpg
@@ -29,50 +29,33 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
 ---
 
-## Why SKYE Stands Out
+SKYE Bar & Restaurant is a rooftop restaurant and lounge from Ismaya Group Lifestyle. From the 56th floor of Menara BCA, its connected indoor and outdoor spaces overlook the Jakarta skyline.
 
-SKYE Bar & Restaurant sits high above Jakarta's business core, and the draw is immediate: the city unrolls beneath you in a grid of headlights and glass towers. This is the kind of rooftop that turns up on every visitor's phone before they even land, thanks to a run of viral photos showing Jakarta's skyline lit up at dusk. You don't come for a quiet meal, you come for the view, then the food and drinks follow.
+## SKYE Dining or SKYE Lounge
 
-The venue occupies a high floor of one of the towers in Jakarta's central business district, in the area often called Golden Triangle, near Sudirman and Thamrin. That location matters: it puts SKYE within reach of the MRT Jakarta line, with Bundaran HI or Dukuh Atas stations the closest stops, followed by a short taxi or ride-hail hop to the tower entrance.
+SKYE Dining serves contemporary Western grill dishes. The restaurant encourages guests to take their time over dinner.
 
-## What You'll Actually Experience
+SKYE Lounge focuses on cocktails, music and sunset views. Everyone entering the lounge must be at least 17, including guests who come with their families.
 
-Riding the elevator up, your ears pop slightly and conversation quiets, everyone's saving their reaction for the doors opening. Step out and the room is open-air on at least one side, glass railings the only thing between you and the drop.
+## Dress and the two-hour table limit
 
-By early evening the haze softens into a warm glow over the skyscrapers, and by full dark the whole basin of Jakarta is dotted with light. Expect a lounge-and-restaurant hybrid: a bar pouring cocktails, a dining menu, and plenty of standing room angled toward the view for people who've come just to look and sip.
+Smart casual is the minimum standard of dress. SKYE prohibits flip-flops and worn-out trainers.
 
-## Getting There Without the Hassle
+For reservations and enquiries, message SKYE on WhatsApp. If you’re running late, SKYE will hold your booking for 15 minutes.
 
-Jakarta traffic is the real obstacle here, not the venue itself.
+Once you sit down, your table is reserved for a maximum of two hours. Staff may then move you to another table. Booking ahead doesn’t guarantee a spot by the railing or a particular view.
 
-- Take the MRT to Bundaran HI or Dukuh Atas, then a short Gojek or Grab ride to the building.
-- If driving, add extra time for CBD congestion, especially during evening rush hour.
-- Confirm the exact tower and floor with the venue or a ride-hailing app before you leave, Jakarta's business district has several lookalike towers.
-- Dress code tends to lean smart-casual for a rooftop lounge of this caliber; collared shirts and closed shoes are a safe bet for men.
+## Two approaches to cocktails
 
-## When to Go
+In June 2026, Exquisite Taste described a series of drinks called Fruit Roulette. Each cocktail took a single ingredient as its starting point. Given Lemon, for instance, put citrus at the centre of the drink.
 
-Sunset is the obvious answer, and for good reason. The transition from daylight haze to the city's after-dark glitter happens fast near the equator, so arriving 30–45 minutes before sunset lets you watch the whole shift.
+In the dining room, the Taste of Places cocktails were developed to complement the food. Exquisite Taste describes Coriander Spin as a cocktail with pronounced herbal notes.
 
-Weeknights tend to be calmer than Friday and Saturday nights, when the after-work and date-night crowd fills the bar. Because SKYE has become such a magnet for photos, expect a wait for prime railing spots after dark on weekends.
+## The rooftop after the renovation
 
-## Booking, Cost, and What to Confirm
+SKYE first opened in 2012. In December 2025, Ismaya Group announced its return after a year of renovations. The renovation left SKYE with two bars and private rooms in addition to the main dining and lounge areas.
 
-As a trending, high-demand rooftop, SKYE is not the place to show up unannounced on a weekend. Reservations are strongly recommended, especially for tables along the view side.
-
-Pricing sits at the upper end for Jakarta (this is a cocktail-and-skyline venue, not a casual warung), so budget accordingly. Because hours, entry policy, and minimum spend can shift, always check SKYE's official channels or call ahead before you visit, particularly around holidays or private events.
-
-## How to Visit Like a Local
-
-Frequent visitors treat SKYE as a pre-dinner or after-dinner stop rather than a full evening. Arrive for the sunset light, snap your photos, have a drink, then move on to dinner elsewhere in the CBD if you want a lower bill.
-
-Payment is overwhelmingly by card or QRIS mobile pay in Jakarta's upscale venues, so don't worry about carrying heavy cash. Tipping isn't obligatory, a service charge is typically already added to the bill, but rounding up is appreciated.
-
-- Book a table in advance for weekend evenings.
-- Arrive slightly before sunset to claim a railing-side spot.
-- Keep photos quick and courteous, everyone's fighting for the same skyline frame.
-- Pair the visit with a walk around the nearby Bundaran HI traffic circle, Jakarta's own landmark roundabout, before or after.
-
-The mistake most first-timers make is showing up right at sunset with no reservation, then getting stuck waiting while the view-side tables fill. Reserve ahead, and you'll actually get to enjoy it instead of watching from the bar.
+Menara BCA is also known as BCA Tower. Its address is Jalan M.H. Thamrin No. 1, Menteng, Central Jakarta.

@@ -1,6 +1,6 @@
 ---
 title: VICE in Shanghai
-description: VICE is a new restaurant on Yongjia Lu in Shanghai's former French Concession, set inside a restored heritage lane house, from chef Carlos Sotomayor and Raffe Ibrahamian of Cantina Agave.
+description: VICE in Shanghai serves sharing plates in a downstairs bistro seating about 20 and martinis in an upstairs lounge with a street-facing balcony.
 country: China
 region: Shanghai
 category: restaurant
@@ -16,52 +16,42 @@ heroImage:
 gallery: []
 tags:
   - shanghai
-  - new & trending
-quickAnswer: VICE is a new restaurant on Yongjia Lu in Shanghai's former French Concession, set inside a restored heritage lane house, from chef Carlos Sotomayor and Raffe Ibrahamian of Cantina Agave. The kitchen blends Sotomayor's Peruvian roots with Asian influences into a globally-minded menu, making it one of the more talked-about openings for anyone touring the city's dining scene. Because it's newly opened and generating buzz, book ahead and confirm current hours before heading over.
+  - cocktail bar
+quickAnswer: VICE is a two-storey bistro and cocktail lounge at 128 Yongjia Lu, near Jiashan Lu in Shanghai's Xuhui district. The downstairs dining room seats about 20 and has a semi-open kitchen serving dishes to share. Upstairs, the bar specialises in martinis and has a balcony overlooking the street. In June 2026, City News Service reported that the restaurant took reservations and welcomed walk-ins.
 faq:
-  - q: Where exactly is VICE located?
-    a: It's on Yongjia Lu in Shanghai's former French Concession, inside a restored heritage lane house. Closest metro stations are Jiaotong University (Lines 10 and 11) and Changshu Road (Lines 1 and 7), though a taxi is often easier given the lane-house address.
-  - q: Who is behind VICE?
-    a: Chef Carlos Sotomayor, cooking from a Peruvian base with Asian influences, in partnership with Raffe Ibrahamian, who also runs Cantina Agave in Shanghai.
-  - q: Do I need a reservation?
-    a: It's recommended. As a recently opened, buzzed-about spot, tables (especially in the evening and on weekends) can book up quickly.
+  - q: Where is VICE in Shanghai?
+    a: It's in a restored two-storey house at 128 Yongjia Lu, near Jiashan Lu in Xuhui district. The entrance is on the street.
+  - q: Do I need to book a table?
+    a: City News Service reported in June 2026 that both reservations and walk-ins were accepted. The downstairs dining room seats about 20.
   - q: What kind of food does VICE serve?
-    a: A globally-influenced menu rooted in Peruvian technique and flavor with Asian touches. Ask the restaurant directly about the current menu and prices.
-  - q: What else is nearby?
-    a: Yongjia Lu and the surrounding French Concession lanes near Wulumuqi Lu and Julu Lu are packed with independent cafés, bars, and boutiques, making it easy to build a full evening around the meal.
+    a: The dishes are designed for sharing and draw on Latin American, European and Asian cooking. Mosaic pairs large cubes of salmon with a scallop-enriched leche de tigre sauce.
+  - q: What's the difference between the two floors?
+    a: The small bistro and semi-open kitchen are downstairs. Upstairs there's a spacious cocktail lounge with high ceilings and a balcony facing the street.
+  - q: What can I order at the bar?
+    a: The martinis include a Dirty Martini and a Breakfast Martini with orange marmalade. In August 2026, SmartShanghai also described potatoes and bite-sized kung pao chicken.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
-## Why VICE Stands Out
+The downstairs bistro at VICE seats about 20 people in a small dining room with a semi-open kitchen. Upstairs is a spacious cocktail lounge with high ceilings and a balcony facing the street.
 
-Shanghai's restaurant scene turns over constantly, but VICE has arrived with a pedigree worth noting: chef Carlos Sotomayor, whose cooking draws on Peruvian tradition, has teamed up with Raffe Ibrahamian, the operator behind Cantina Agave, one of the city's established agave-and-Mexican-food destinations. Together they've built a menu that threads Peruvian technique and flavor through an Asian-influenced lens, a combination that's still rare in Shanghai, where Latin American cooking remains a small niche compared to the city's deep bench of French, Italian, and Cantonese fine dining.
+Raffe Ibrahamian of Cantina Agave founded VICE. The bistro announced 1 June 2026 as the date for its soft opening.
 
-The result is being watched closely by the city's food press as one of the more distinctive concept launches of the season.
+## Sharing plates from Carlos Sotomayor
 
-## The Setting: A Restored Lane House on Yongjia Lu
+In June 2026, SmartShanghai described a menu built for sharing, with ideas drawn from Latin America, Europe and Asia. Chef Carlos Sotomayor, previously at High Yaki, was behind the cooking.
 
-Rather than a glass-tower dining room, VICE occupies a restored heritage lane house on Yongjia Lu, a leafy street in the former French Concession known for its plane-tree canopy and a steady mix of independent boutiques, wine bars, and chef-driven restaurants tucked into converted shikumen and villa buildings. The choice of a lane house is very much in step with how the neighborhood's best newer openings present themselves: intimate, residential-feeling spaces that preserve original brick, timber, or window details rather than stripping them for a generic modern fit-out.
+Food writer Rachel Gouk singled out Mosaic as one of Sotomayor's signature dishes. It consists of large cubes of salmon served in leche de tigre, a sauce blended with scallops.
 
-Expect the kind of layout typical of these conversions, multiple smaller rooms or floors rather than one big hall, which tends to make reservations for prime slots and larger groups tighter than a standalone building would allow.
+## Martinis on the upper floor
 
-## Getting There
+The bar gives particular attention to martinis. The choices described by Rachel Gouk run from a classic Dirty Martini to a Breakfast Martini made with orange marmalade. In June 2026, SmartShanghai identified the bartender as Nick, formerly of J. Boroski.
 
-Yongjia Lu sits in the heart of the former French Concession, within easy reach of Shanghai's metro network. The closest stations are generally Jiaotong University Station (Lines 10 and 11) and Changshu Road Station (Lines 1 and 7), both a manageable walk into the tree-lined streets of the neighborhood; taxis and ride-hailing apps are the simplest option if you're coming from elsewhere in the city, since lane addresses can be fiddly to pinpoint on foot.
+In August 2026, SmartShanghai reported that the bar's late-night menu included potatoes and bite-sized pieces of kung pao chicken.
 
-Given the address is inside a converted lane house rather than a street-facing storefront, it's worth pulling up the exact pin in a map app and confirming the entrance before you arrive, as heritage-lane restaurants in this part of Shanghai are sometimes set back from the main road or shared with residential entrances.
+## Finding VICE and booking a table
 
-## What to Expect at the Table
+VICE occupies a restored heritage lane house at 128 Yongjia Lu (永嘉路128号) in Shanghai's Xuhui district. The nearest published intersection is Yongjia Lu and Jiashan Lu (嘉善路). The entrance to the two-storey building is directly on the street.
 
-If you come across a list of dishes online, check it against a recent source or ask the restaurant directly. What is established is the concept: a fusion of Sotomayor's Peruvian cooking roots (think the kind of citrus-forward, chile-driven, seafood-savvy techniques associated with that cuisine) filtered through Asian ingredients and sensibility, under the same ownership hand that's built a following for Cantina Agave's approach to Latin American food in Shanghai.
-
-Diners coming from Cantina Agave should expect a related but distinct experience: VICE is its own concept, not a spinoff menu.
-
-## Practical Tips Before You Go
-
-- **Reserve ahead.** New, buzzed-about openings in the French Concession fill up fast, especially on weekends; a same-day walk-in is a gamble.
-- **Confirm hours directly.** As a recent opening, VICE's schedule may still be settling. Check the restaurant's official social channels or call ahead rather than relying on aggregator sites.
-- **Pair the visit with a Yongjia Lu wander.** The street and its surrounding lanes (near Wulumuqi Lu and Julu Lu) are dense with cafés, wine bars, and design shops, so budget time before or after dinner to walk the neighborhood rather than treating it as a single-stop destination.
-- **Dress and pacing.** Lane-house restaurants in this area tend to lean smart-casual, and multi-course, chef-driven menus in Shanghai often run longer than a typical quick dinner. Plan for a leisurely two hours or so.
-- **Ask about seating layout when booking.** Given the converted-house format, request a specific room or table type in advance if you have a preference, since configurations vary floor to floor.
+In its June 2026 review, City News Service reported that VICE accepted both advance reservations and walk-ins for the bistro.

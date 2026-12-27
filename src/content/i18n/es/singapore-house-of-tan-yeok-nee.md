@@ -1,61 +1,45 @@
 ---
 lang: es
 slug: singapore-house-of-tan-yeok-nee
-srcHash: '3fa924e0d3ef'
+srcHash: 'ee830ec53b8f'
 title: 'House of Tan Yeok Nee: guía de viaje de Singapur'
-description: House of Tan Yeok Nee es una mansión teochew del siglo XIX restaurada en Penang Road, en Singapur, que hoy alberga Bar Kap, Jing Studio y otras propuestas gastronómicas dentro de sus patios originales.
-quickAnswer: House of Tan Yeok Nee es una mansión teochew del siglo XIX restaurada en Penang Road, en Singapur, que hoy alberga Bar Kap, Jing Studio y otras propuestas gastronómicas dentro de sus patios originales. Lo mejor es visitarla al principio de la tarde-noche entre semana, antes de que llegue el público que sale del trabajo y ocupa los asientos del bar. Conviene reservar con antelación cuando sea posible y confirmar los horarios vigentes, ya que cada local dentro del edificio funciona con su propio horario.
+description: House of Tan Yeok Nee es la última de las cuatro grandes mansiones de Singapur. Visite la galería sin reserva, tome un té chino o coma en la planta alta.
+quickAnswer: House of Tan Yeok Nee es un monumento nacional de Singapur al que se llega desde las salidas B o C del metro de Dhoby Ghaut. Es la única de las cuatro grandes mansiones que se conserva y alberga una galería histórica que se puede visitar sin reserva, un salón de té chino y un restaurante franco-japonés en la planta superior. Bar Kap acepta reservas de dos horas por TableCheck para personas de 18 años o más. La casa no es accesible en silla de ruedas ni con dispositivos de movilidad personal.
 faq:
-  - q: ¿Dónde queda exactamente House of Tan Yeok Nee?
-    a: En Penang Road, en Singapur, cerca de las estaciones de MRT Somerset y Dhoby Ghaut, a poca distancia a pie de Orchard Road y de Plaza Singapura.
-  - q: ¿Hace falta reserva para Bar Kap o Jing Studio?
-    a: Se recomienda reservar con antelación, ya que la distribución original de las habitaciones de la mansión limita la capacidad de asientos más de lo que lo haría un bar construido para ese fin. Conviene revisar directamente el canal de reservas propio de cada local.
-  - q: ¿Qué es el edificio en sí, desde el punto de vista histórico?
-    a: Es una mansión teochew de patio de la década de 1880, restaurada, construida para el comerciante Tan Yeok Nee, y una de las pocas casas de comerciantes independientes de esa época que sobreviven en Singapur.
-  - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Con que alcance para observar con calma la arquitectura y tomar algo o comer, basta con una hora o dos aproximadamente; más tiempo si se combina con un paseo por el cercano Fort Canning Park o por el Museo Nacional.
-  - q: ¿Son fiables los horarios de apertura que aparecen en internet?
-    a: Como los locales del interior acaban de abrir y funcionan de forma independiente, conviene confirmar los horarios vigentes y cualquier requisito de reserva directamente en las páginas propias de Bar Kap o Jing Studio antes de ir.
+  - q: ¿Puedo visitar House of Tan Yeok Nee sin reservar una comida?
+    a: Sí. Se puede entrar en la galería histórica sin reserva previa.
+  - q: ¿Qué salida del metro debo tomar?
+    a: La estación más cercana es Dhoby Ghaut. Tome la salida B o C.
+  - q: ¿Dónde se puede tomar el té o comer?
+    a: Jing Studio es un salón de té chino que ofrece tés e infusiones. Loca Niru sirve cocina franco-japonesa en la planta superior.
+  - q: ¿Qué normas tiene Bar Kap?
+    a: La edad mínima es de 18 años y las reservas por TableCheck son de dos horas. Se prohíben las camisetas de tirantes, la ropa deportiva y el calzado abierto, incluidas las chanclas, las Birkenstock y los Crocs.
+  - q: ¿Se puede recorrer la casa en silla de ruedas?
+    a: No. La casa no es accesible en silla de ruedas ni con dispositivos de movilidad personal.
 ---
 
-Basta caminar por Penang Road, dejando atrás las torres de cristal del extremo sur de Orchard, para toparse con un muro de granito gris que parece sacado de otro siglo. Y en realidad lo es: se trata de una de las últimas mansiones teochew de patio independientes que quedan en Singapur, construida en la década de 1880 para un adinerado comerciante, y en los últimos años ha sido transformada con cuidado en un lugar donde hoy se puede entrar, copa en mano.
+House of Tan Yeok Nee es un monumento nacional y la única de las cuatro grandes mansiones de Singapur que se conserva. La galería histórica, Heritage Gallery, abre todos los días y se puede visitar sin reserva previa ni necesidad de consumir en los locales de la casa.
 
-## Para qué se construyó originalmente la casa
+## Los dos patios de un comerciante de origen teochew
 
-Tan Yeok Nee hizo fortuna con el comercio de gambir y pimienta, así como con la mano de obra china contratada, y mandó construir esta mansión al estilo del sur de China: con crestas de tejado en forma de cola de golondrina, columnas de granito traídas por barco desde China y patios internos pensados para que la luz y el aire circularan por el edificio sin necesidad de ventanas hacia la calle.
+Se cree que la casa se construyó entre 1882 y 1885. Tan Yeok Nee fue un empresario de origen teochew que hizo importantes inversiones en gambir y pimienta. Su casa, de arquitectura tradicional teochew, tiene dos patios, numerosas habitaciones y una planta superior.
 
-Es un ejemplar poco común que ha sobrevivido en una ciudad que perdió la mayoría de sus grandes casas de comerciantes a manos de la reurbanización urbana.
+La Fundación de la Familia Karim adquirió la mansión en 2022. Tras rehabilitarla, la abrió al público en noviembre de 2025.
 
-Desde entonces, el edificio ha tenido varias vidas: escuela de un convento, centro de formación, oficinas de la antigua compañía ferroviaria. Lo que se ve hoy es el resultado de una restauración que conservó la estructura original —el granito, las vigas de madera talladas— al tiempo que incorporó cocinas y bares modernos dentro de ese mismo armazón.
+## Té chino y un restaurante en la planta superior
 
-## Bar Kap y Jing Studio
+Jing Studio, el salón de té chino de la mansión, abre todos los días y cierra antes que la galería histórica. En junio de 2026, Eatbook describió cómo un maestro del té orientaba a los clientes en la elección de tés de un solo origen, mezclas e infusiones de hierbas.
 
-La etapa actual de la mansión reparte el edificio entre varios locales independientes, entre los que destacan Bar Kap y Jing Studio. Bar Kap ocupa parte de la planta baja y del patio con una propuesta de cócteles y platos para compartir que juega con las raíces teochew del lugar sin convertirlo en una pieza de museo. Jing Studio funciona en paralelo, como una propuesta distinta, en su propia zona de la casa.
+Gaia Lifestyle Group gestiona Loca Niru, el restaurante franco-japonés de la planta superior. Tanto el restaurante como la galería histórica y Bar Kap tienen aire acondicionado.
 
-Como cada operador funciona de manera independiente, los horarios, las cartas y las políticas de reserva varían entre uno y otro, y pueden cambiar con el tiempo. Antes de ir, conviene revisar los canales propios de cada local en lugar de asumir que un mismo horario aplica a todo el edificio.
+## La historia de la casa en una copa
 
-## Cómo llegar, en Penang Road
+Bar Kap se inspira en distintas épocas de la historia de la mansión para crear sus cócteles de autor. Algunos se dejan madurar en recipientes tradicionales de arcilla.
 
-La casa se encuentra justo en Penang Road, a poca distancia a pie de las estaciones de MRT Somerset y Dhoby Ghaut, ambas a pocos minutos según la salida que se tome. Está algo escondida entre edificios comerciales más nuevos, así que conviene buscar la fachada de granito, ligeramente retirada de la calle, más que un cartel a nivel de calle.
+En junio de 2026, The Business Times describió el Pepper Peddler, un highball con pimienta larga, baijiu chino, ginebra y makgeolli coreano. El TCM Drawer No 3, sin alcohol, mezclaba bebida de soja con jengibre y melón honeydew.
 
-Desde la propia Orchard Road, llegar caminando toma unos diez minutos pasando por Plaza Singapura, lo que convierte la visita en un complemento fácil de una tarde de compras en esa zona, más que en una salida aparte.
+Bar Kap acepta reservas de dos horas a través de TableCheck. La edad mínima para entrar es de 18 años. Se prohíben las camisetas de tirantes, la ropa deportiva y el calzado abierto, incluidas las chanclas, las Birkenstock y los Crocs.
 
-## Cómo interpretar el edificio durante la visita
+## Cómo llegar a la mansión
 
-Vale la pena tomarse un momento para observar la arquitectura antes de ir directo a una mesa. Los patios internos son la pista más clara de cómo funcionaba originalmente la casa, canalizando la luz y la lluvia hacia el centro del edificio en lugar de depender de ventanas hacia la calle.
-
-- Observar las crestas del tejado, con las curvas en forma de cola de golondrina típicas de las grandes casas teochew
-- Fijarse en las columnas y dinteles de granito, muchos con tallas originales
-- Notar cómo las instalaciones del bar y la cafetería se acomodan dentro de las antiguas divisiones de las habitaciones, en lugar de haberlas derribado
-
-## Cómo moverse allí como un habitual
-
-Aquí las reservas importan más que en un bar cualquiera, ya que la capacidad está limitada por el tamaño original de las habitaciones del edificio patrimonial, y no por cuántas mesas quiera poner el operador. Reservar con antelación, sobre todo para las noches de fin de semana, evita quedarse sin sitio en la puerta.
-
-Dentro se paga con la combinación habitual en Singapur de tarjeta y billetera móvil, y rara vez hace falta efectivo. El código de vestimenta se inclina hacia lo smart-casual, no hacia ropa de playa, acorde con un local que en parte vive de su ambientación.
-
-Al tratarse de una operación recién inaugurada y todavía en rodaje dentro de un edificio protegido por su valor patrimonial, los horarios de apertura y los sistemas de reserva son justo el tipo de detalle que suele cambiar durante el primer año. Conviene confirmar directamente en los canales propios de Bar Kap o Jing Studio antes de presentarse, sobre todo en días feriados, cuando los sitios patrimoniales a veces manejan horarios ajustados.
-
-## Cómo integrarlo en un paseo más largo
-
-Conviene combinar la visita con el resto de la zona de Selegie y Dhoby Ghaut, que todavía conserva un puñado de shophouses de antes de la guerra que merecen un paseo tranquilo. El Museo Nacional de Singapur (National Museum of Singapore) y el Fort Canning Park quedan ambos a poca distancia a pie, lo que convierte este lugar en un punto intermedio natural entre una tarde de museos y una salida nocturna en Orchard Road.
+La estación de metro más cercana es Dhoby Ghaut. Tome la salida B o C. Según Bar Kap, se tarda unos siete minutos a pie desde Dhoby Ghaut por Istana Park o unos nueve desde la salida B de Somerset por Penang Road. Los escalones y los umbrales elevados impiden recorrer la mansión en silla de ruedas o con dispositivos de movilidad personal.

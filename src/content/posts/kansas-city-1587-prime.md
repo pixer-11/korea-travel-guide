@@ -1,25 +1,25 @@
 ---
 title: '1587 Prime: Kansas City Travel Guide'
-description: 1587 Prime is a Kansas City steakhouse backed by Chiefs stars Patrick Mahomes and Travis Kelce, and it is built around prime beef, Japanese A5 Wagyu, live music and a martini cart.
+description: Kansas City's 1587 Prime serves American and Japanese Wagyu with tableside flambé. Reservations open 21 days ahead, and under-16s can dine only early.
 country: United States
 region: Kansas City
 category: trendy
 pubDate: '2026-10-01'
 tags:
   - kansas city
-  - new & trending
-quickAnswer: 1587 Prime is a Kansas City steakhouse backed by Chiefs stars Patrick Mahomes and Travis Kelce, and it is built around prime beef, Japanese A5 Wagyu, live music and a martini cart. It's a recent opening and draws a lot of interest, so book ahead and check current hours and the dress code before you go.
+  - local restaurant
+quickAnswer: 1587 Prime is a steakhouse at 1500 Baltimore Avenue in Kansas City, co-owned by Patrick Mahomes and Travis Kelce. The menu includes American Wagyu and Japanese A5 Wagyu, with the option of a tableside flambé. Families with children under 16 can dine before 7pm. The restaurant strongly recommends booking and releases tables daily at 10am, 21 days ahead.
 faq:
-  - q: Who owns 1587 Prime in Kansas City?
-    a: It's backed by Kansas City Chiefs players Patrick Mahomes and Travis Kelce. The name combines their jersey numbers, 15 and 87.
-  - q: What is 1587 Prime known for?
-    a: Prime beef, Japanese A5 Wagyu, live music and a martini cart that mixes drinks at your table, all served in a room themed on Kansas City sports fandom.
-  - q: Do I need a reservation?
-    a: Yes, plan on booking. It's a recent, high-profile opening, and home-game weekends in Kansas City are likely to be busiest. Confirm hours and availability directly before you go.
-  - q: How long should I allow for dinner?
-    a: Allow two to three hours. With a cocktail cart, live music and steak courses, it's meant to be the whole evening rather than a quick meal.
-  - q: What's nearby for after dinner?
-    a: The Power & Light District downtown has bars and late-night venues, and the Crossroads Arts District is a short ride away for cocktail bars and galleries.
+  - q: When can I book 1587 Prime?
+    a: Reservations open every day at 10am for the date 21 days ahead. The restaurant strongly recommends reserving a table.
+  - q: Can I bring children to dinner?
+    a: Families with children under 16 are welcome to dine before 7pm.
+  - q: Can I wear a Kansas City team shirt?
+    a: Kansas City sports clothing is welcome on game days and Red Fridays. For other dinners, the restaurant asks for business casual or dressy evening clothes.
+  - q: What goes into the tableside flambé?
+    a: The steakhouse uses a bunch of herbs, butter made with bone marrow and brandy.
+  - q: Which streetcar stop should I use?
+    a: Loews identifies the stop at 16th Street and Main Street as the nearest one. The restaurant's address is 1500 Baltimore Avenue.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/6295745_Fgurh_SbVwsZAypbNgr4NwMTNC9MTNDf7p3q0f6GgOw.jpg
@@ -29,41 +29,29 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
 ---
 
-## Two jersey numbers on the door
+The football connection at 1587 Prime extends all the way to the condiments. Patrick Mahomes and Travis Kelce are co-owners, with Noble 33 as the hospitality partner. The restaurant offers a selection of house-made ketchups for tasting, endorsed by Mahomes. The décor includes subtle references to American football.
 
-Start with the name. Fifteen is Patrick Mahomes's number and 87 is Travis Kelce's, so 1587 tells you whose restaurant this is. The two Kansas City Chiefs players are the celebrity backers, and the room leans into that pairing openly.
+## Wagyu and a tableside flame
 
-This is a steakhouse in a city that takes both beef and football seriously, and it treats dinner as part of the game-day mood. If you came to Kansas City for barbecue, this is the other half of the city's meat story: white tablecloth rather than butcher paper.
+The choice of beef includes American Wagyu and Japanese A5 Wagyu. The signature tableside flambé uses a bouquet of herbs, bone marrow butter and brandy.
 
-## What lands on the table
+The house martini served from the cart combines roasted fennel and fino sherry with Belvedere vodka, Bombay Sapphire gin and Italicus.
 
-The menu is built on two kinds of beef. Prime beef is the American top grade, and it covers the classic steakhouse cuts. Japanese A5 Wagyu is the highest grade in Japan's grading system. It is so heavily marbled that it is usually served in small portions and eaten slowly.
+## The bar and live music stage
 
-What sets the room apart from a standard chophouse:
+The steakhouse occupies two levels of the Loews Kansas City Hotel and seats 238. A 20-seat bar and a live music stage occupy the centre of the ground floor. In March 2026, Design KC reported that executive chef Ryan Arnold led a team of 14 in the open kitchen upstairs.
 
-- **The martini cart.** Drinks are mixed at your table, not sent out from a hidden bar.
-- **Live music.** It's part of the evening, so expect a soundtrack rather than a hushed dining room.
-- **Sports-fan energy.** The concept channels Kansas City's football culture, which makes the room louder than old-school steakhouses.
+## Booking with children or dressing for a game
 
-Check the official website or reservation listing for current cuts and pricing. Expect a high-end bill. A5 Wagyu is among the most expensive beef in the world wherever it's served.
+The restaurant strongly recommends a reservation. Reservations open on SevenRooms every day at 10am, 21 days in advance. If anyone in your party is under 16, choose a meal before 7pm.
 
-## Booking a table on a Chiefs weekend
+For dinner, the usual request is business casual or dressy evening clothes. Kansas City sports clothing is welcome on game days and on Red Fridays. At brunch, the restaurant asks for smart casual dress.
 
-Book ahead and don't count on walking in. The players' names alone pull in fans from across the region. Every Chiefs home game also fills downtown with visitors, so it makes sense that home-game weekends would be the hardest nights to get a table. If you have a choice, a weeknight is the easier booking.
+## Baltimore Avenue and the streetcar
 
-Before you go:
+Use 1500 Baltimore Avenue as your destination. The restaurant warns of closures on the nearby I-670 and on downtown streets through September 2028. If you're driving, leave extra time to get through the area and find parking.
 
-- **Confirm hours and reservations directly.** Newer restaurants often change their schedules in the first months.
-- **Ask about the dress code.** A celebrity steakhouse with a cocktail cart tends to expect smart clothes, not stadium gear.
-- **Mention the Wagyu when booking** if it's the reason you're coming. Specialty cuts can be limited.
-- **Tip on the full bill.** Standard US practice at a sit-down restaurant is around 18 to 20 percent. Cards are the norm.
-
-Don't expect to see Mahomes or Kelce at the next table. They're the backers, not the hosts. Go for the beef, the cart and the music, and treat a sighting as a bonus.
-
-## Building the evening around it
-
-A steakhouse dinner with live music and martinis usually takes two to three hours, so plan it as the whole night. Downtown Kansas City puts plenty within reach if you want to keep going. The Power & Light District has bars and late-night venues, and the Crossroads Arts District has galleries and cocktail bars a short ride south.
-
-If football brought you to town, GEHA Field at Arrowhead Stadium is east of downtown in the Truman Sports Complex. Game days there start with hours of tailgating in the parking lots. Dinner at 1587 Prime the night before, or the night after a win, fits the theme the restaurant is built on.
+For the KC Streetcar, Loews puts the nearest stop at the junction of 16th Street and Main Street.

@@ -1,25 +1,25 @@
 ---
 title: 'Sombok Restaurant: Where to Eat in Phnom Penh'
-description: Sombok Restaurant in Phnom Penh is a recently opened Cambodian gastronomy restaurant where two acclaimed chefs who share the name Sombok cook creative, modern Khmer food, with service running from early morning until late at night.
+description: Sombok Restaurant in Phnom Penh serves modern Khmer cooking. The set menu changes monthly, and you can walk in for breakfast on Sisowath Quay.
 country: Cambodia
 region: Phnom Penh
 category: restaurant
 pubDate: '2026-10-01'
 tags:
   - phnom penh
-  - new & trending
-quickAnswer: Sombok Restaurant in Phnom Penh is a recently opened Cambodian gastronomy restaurant where two acclaimed chefs who share the name Sombok cook creative, modern Khmer food, with service running from early morning until late at night. It's connected to the well-known Embassy restaurant in Siem Reap, so book ahead, and check the current hours and location directly with the restaurant before you set out.
+  - local restaurant
+quickAnswer: Sombok Restaurant serves modern Khmer cooking at No. 1, Street 154, on Preah Sisowath Quay in Phnom Penh. Chef Kimsan Pol leads the creative side of the restaurant, whose team is entirely female. The set menu changes monthly, with smoked duck and sour tomato soup among the dinner dishes it has featured. You can walk in for breakfast or reserve ahead for lunch or dinner.
 faq:
-  - q: Who runs Sombok Restaurant?
-    a: Two acclaimed Cambodian chefs who share the name Sombok run the kitchen. The restaurant is affiliated with Embassy, the well-known Khmer restaurant in Siem Reap.
-  - q: Do I need a reservation?
-    a: It's a recently opened, much-discussed restaurant, so booking ahead is wise, especially for dinner or groups. Confirm reservations directly with the restaurant before you go.
-  - q: What are the opening hours?
-    a: Sombok serves from early morning to late night. Hours may change while the restaurant is new, so check with the restaurant before visiting.
-  - q: How do I get there?
-    a: Grab and PassApp are the easiest options in Phnom Penh, for both cars and tuk-tuks. Get the current address from the restaurant and send your driver a map pin.
-  - q: What kind of food does Sombok serve?
-    a: Creative, modern Khmer cuisine that reworks traditional Cambodian flavours. Ask staff which dishes stay closest to tradition and which experiment most.
+  - q: Where is Sombok Restaurant in Phnom Penh?
+    a: The address is No. 1, Street 154, on Preah Sisowath Quay.
+  - q: Can I have breakfast without a reservation?
+    a: Yes. Sombok welcomes breakfast guests without a booking. It takes advance reservations for lunch and dinner.
+  - q: Is there a choice beyond the set menu?
+    a: You can order à la carte. The set menu changes every month.
+  - q: What sort of dishes are on the dinner menu?
+    a: Examples include a sour tomato soup with smoked duck and a stir-fried king prawn with holy basil sauce.
+  - q: Who are the Kimsan Twins?
+    a: They're the two founding chefs, Kimsan Pol and Kimsan Sok. Sombok identifies Kimsan Pol as its creative lead.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/16132548_in-eAoipMrOKRFmGoSweRul-0MUGKTxEFkkQmeaoPOE.jpg
@@ -29,55 +29,29 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
 ---
 
-Two chefs share one name, and the restaurant carries it. Sombok is one of the newer openings in Phnom Penh's food scene. The kitchen is run by two acclaimed Cambodian chefs who are both called Sombok, and it cooks Khmer food with a modern hand.
+Sombok Restaurant in Phnom Penh specialises in modern Khmer fine dining. Its dinner set menu has featured a sour tomato soup with smoked duck and a stir-fried king prawn served with holy basil sauce.
 
-Your table there connects you to a wider movement. Cambodian chefs have been reworking their own national cuisine at the top end of the market, cooking it on their terms rather than leaving it to hotel buffets.
+## A different Khmer menu each month
 
-## Why the Embassy link matters
+Chef Kimsan Pol designs the set menu, which changes every month to reflect the ingredients available in Cambodia. Sombok also serves an à la carte menu of individual dishes.
 
-Sombok is affiliated with Embassy in Siem Reap. Embassy made its name as one of the places that showed visitors to Angkor that Khmer cooking could be refined, seasonal and ambitious.
+The drinks menu includes cocktails, fresh fruit juices, smoothies and mineral water. Sombok also serves a selection of teas and coffee.
 
-That link tells you a lot before you arrive. Expect a kitchen that treats Cambodian ingredients and techniques as the main event, not as a curiosity next to a Western menu. If you have eaten at Embassy, this is the same family in the capital. If you haven't, Sombok lets you try that approach without the drive north.
+## Breakfast without a booking
 
-## What "modern Khmer" means here
+You can come to Sombok for breakfast without a reservation. The restaurant accepts advance bookings for both lunch and dinner. Breakfast, lunch and dinner each have their own service period. There is a break between breakfast and lunch and another between lunch and dinner.
 
-Dishes at a new restaurant change quickly.
+## The two Kimsans behind Sombok
 
-Khmer cooking is built on a few pillars that modern chefs tend to rework:
+Sombok opened in February 2021. The two founding chefs were Kimsan Pol and Kimsan Sok. They share the name Kimsan and are known together as the Kimsan Twins. On its website, Sombok identifies Kimsan Pol as the creative lead behind the restaurant.
 
-- **Kroeung**, a pounded paste of lemongrass, galangal, turmeric and kaffir lime that underpins many curries and stir-fries
-- **Prahok**, fermented fish paste, the deep savoury backbone of the country's cooking
-- **Fish amok**, the steamed coconut curry most visitors already know
-- **Freshwater fish and river herbs**, drawn from the Mekong and Tonlé Sap
+Sombok is the Khmer word for a nest. The restaurant chose it to express the care it wants guests to receive from its all-woman team.
 
-Creative takes on these usually play with texture, presentation and portion size while keeping the sour, salty and herbal balance intact. Ask your server which dishes lean most traditional and which push furthest. Staff at chef-led Khmer restaurants are generally glad to explain.
+## Inside the restaurant on Sisowath Quay
 
-## Picking your hour
+Sombok Restaurant is at No. 1, Street 154, on Preah Sisowath Quay in Phnom Penh.
 
-The day here starts early and runs late. Sombok serves from early morning to late night, which is unusual for a chef-driven restaurant and gives you real flexibility.
-
-Phnom Penh's heat shapes how locals eat. Breakfast is a serious meal in Cambodia, and early mornings are the coolest part of the day, so a morning visit makes sense. A late dinner suits travellers who spend the afternoon at the Royal Palace or the National Museum and want to avoid the midday sun.
-
-Opening hours may shift while the restaurant settles in. Confirm them with the restaurant directly before you go.
-
-## Booking, paying and tipping in the capital
-
-A new, talked-about restaurant tends to fill up. Reserve rather than walking in, especially for dinner or for a group. Booking through the restaurant's own channels or social media pages is the norm for chef-led places in Phnom Penh.
-
-On paying, a few things work differently in Cambodia:
-
-- **Two currencies.** US dollars and Cambodian riel are both in everyday use, and change often comes back as a mix.
-- **Cards and QR.** Higher-end restaurants usually take cards, and local QR payments such as ABA Pay are everywhere. Ask before you assume.
-- **Tipping.** It isn't obligatory, but leaving something for good service is appreciated, particularly where no service charge appears on the bill.
-
-Ordering a few dishes to share, with rice in the middle of the table, matches how Cambodians eat. It also lets you taste more of what the kitchen is doing.
-
-## Getting there and planning the rest of your day
-
-Most visitors cross the city by ride-hailing app. Grab and PassApp both work well in Phnom Penh, offering cars and the three-wheeled rickshaws locals call remorks or tuk-tuks. Fares show up in the app before you book.
-
-Confirm Sombok's current address with the restaurant and share a map pin with your driver. Street numbering in the city can be confusing, and a pin saves a lot of circling.
-
-Before or after your meal, the riverfront along Sisowath Quay gets busy as the heat fades. The Royal Palace, the National Museum and Wat Phnom all make easy pairings for a day out. If you're eating in the morning, go on afterwards to the Central Market (Phsar Thmei) or the Russian Market (Phsar Tuol Tom Poung) to see the raw ingredients of Khmer cooking piled high on market stalls.
+Cambodian architect Kimseng Ouk directed the interior design. The interior features an original installation by Cambodian sculptor Sothea Thang.

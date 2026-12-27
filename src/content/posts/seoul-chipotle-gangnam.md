@@ -1,57 +1,46 @@
 ---
 title: 'Chipotle Gangnam: Seoul Travel Guide'
-description: Chipotle Gangnam is the chain's first restaurant in Asia, opened in early September 2026 in Seoul's Gangnam district.
+description: Chipotle Gangnam, the chain's first Asian restaurant, is by Gangnam Station Exit 10 in Seoul. Choose a burrito, bowl or tacos, then pick the fillings.
 country: South Korea
 region: Seoul
 category: trendy
 pubDate: '2026-09-23'
 tags:
   - seoul
-  - new & trending
-quickAnswer: Chipotle Gangnam is the chain's first restaurant in Asia, opened in early September 2026 in Seoul's Gangnam district. It's a joint-venture pilot location that's drawn viral attention on Korean social media, with waits reported up to three hours, so go early or expect to queue. Check current hours and any reservation options before heading over.
+  - local restaurant
+quickAnswer: Chipotle Gangnam opened on 2 September 2026 as Chipotle Mexican Grill's first restaurant in Asia. It's at 423 Gangnam-daero in Seoul's Seocho-gu, a few steps from Gangnam Station Exit 10. You choose a meal, pick a protein and work your way along the ingredients counter. The restaurant opened with 96 seats.
 faq:
-  - q: Where exactly is Chipotle Gangnam located?
-    a: It's in Seoul's Gangnam district, within walking distance of Gangnam Station (Line 2). Check the exact address on Naver Map or Chipotle Korea's channels before heading over.
-  - q: How long is the wait?
-    a: Some diners have reported waits of up to three hours since the early September 2026 opening, driven by its status as Chipotle's first Asian location. Expect long lines especially on weekends and around typical lunch and dinner hours.
-  - q: When is the best time to avoid the crowds?
-    a: Try weekday mid-afternoon, outside the 12-1pm lunch and 6-8pm dinner windows common in Gangnam's dining scene. No official quiet-hours data has been published yet, so this is a reasonable guess based on general dining patterns, not a guarantee.
-  - q: Is this the only Chipotle in Korea?
-    a: Yes, as of its opening this is the first and only Chipotle in South Korea and in Asia overall. It's a joint-venture pilot, so more locations may follow depending on how it performs.
-  - q: How do I get there by subway?
-    a: Gangnam Station on Line 2 is the nearest major stop and one of Seoul's busiest transfer points. From there it's a walk into the surrounding commercial blocks; confirm the exact route once the address is listed online.
+  - q: Which exit should I take for Chipotle Gangnam?
+    a: Take Exit 10 at Gangnam Station. The restaurant is a few steps away at 423 Gangnam-daero in Seocho-gu.
+  - q: Is this the branch inside Shinsegae?
+    a: No. The Gangnam-daero restaurant opened first, on 2 September 2026. The Shinsegae Gangnam branch opened on 28 October 2026 in Sweet Park on the first basement level of the department store.
+  - q: How do I order?
+    a: Choose the type of meal first, then the protein. Move along the counter to choose the rest of the ingredients.
+  - q: What can I order besides a burrito?
+    a: The September 2026 Seoul menu also offered bowls, tacos, quesadillas and salads. You could choose the ingredients for each.
+  - q: Which fillings were popular in Seoul?
+    a: Early sales figures published in October 2026 showed a particularly strong following for beef barbacoa and pork carnitas. More than 60% of customers chose guacamole.
 aiGenerated: true
 photoless: true
+updatedDate: '2026-12-27'
 ---
 
-## Why this branch matters
+A few steps from Exit 10 of Gangnam Station is the restaurant where Chipotle Mexican Grill made its Asian debut on 2 September 2026. Despite the Gangnam name, Chipotle Gangnam is in Seoul's Seocho-gu, across the district boundary from Gangnam-gu.
 
-This is Chipotle's first restaurant anywhere in Asia, not just Korea. It landed in Gangnam, Seoul's district of flagship retail, entertainment agencies and expense-account dining, in early September 2026. That location choice is deliberate: Gangnam is where Korean brands test whether an import has staying power before it expands nationally.
+## Ordering along the counter
 
-The opening is a joint-venture pilot, meaning a Korean partner is running the store under license rather than Chipotle operating it directly. If it performs, expect more locations to follow; if it doesn't, this could stay a one-off. Either way, right now it's the only place in the country to try it.
+When Chipotle Gangnam opened in September 2026, its menu offered five choices, all of which you could customise. Start with a burrito, bowl, tacos, quesadilla or salad, then choose a protein.
 
-## What's driving the lines
+As you move along the counter, choose the other ingredients for your order. In its coverage of the opening, the Korea JoongAng Daily reported that the counter offered around 50 ingredients.
 
-Korean social media has turned this into an event, not just a lunch option. Diners have posted wait times of up to three hours, which for a fast-casual chain is extraordinary and says more about novelty than capacity.
+Chipotle said in September 2026 that the team prepared ingredients in the restaurant throughout the day, chopping, seasoning and grilling them on site. The guacamole was made there each day by mashing fresh avocados.
 
-Part of the pull is simple unfamiliarity: burrito-bowl, build-your-own American fast-casual has no real analogue in mainstream Seoul dining. Part of it is the "first in Asia" bragging rights, which travel and food accounts have leaned into hard.
+## What Seoul customers put in their orders
 
-Expect the crowd to be heavily local and young, drawn by the same curiosity that fuels queues outside newly landed foreign brands in Seoul, from Shake Shack's early days to whatever opens next.
+Digital Chosun published the operator's early sales figures for the Gangnam restaurant on 30 October 2026. Beef barbacoa and pork carnitas accounted for roughly five times the share of sales they did in the US market. More than 60% of customers chose guacamole.
 
-## Finding it and timing your visit
+## Two branches with Gangnam in the name
 
-It sits within Gangnam's dense commercial core, walkable from Gangnam Station on Line 2, one of the busiest transfer points in the subway system. Look up the exact address and current store hours on Naver Map or Chipotle Korea's own channels before you go.
+The original restaurant at 423 Gangnam-daero opened with 96 seats. Chipotle partnered with Sangmidang Holdings, formerly SPC Group, to launch the business in South Korea. The two companies operate the Korean business through their joint venture, S&C Restaurants Holdings.
 
-Given the reported three-hour waits, plan around it rather than against it:
-
-- Aim for an off-peak window: weekday mid-afternoon, well clear of lunch (12-1pm) and dinner (6-8pm) rushes typical of Gangnam eateries.
-- Have a backup plan. Gangnam has no shortage of alternatives within a five-minute walk if the line looks unmanageable.
-- Don't assume walk-in seating will be fast just because it's fast food; the queue is the whole experience right now, not a side effect.
-
-## Ordering and queue etiquette here
-
-Korean queue culture is orderly and unspoken: line forms, nobody cuts, phones come out to record the wait itself as content. Expect staff or a sign to manage the line rather than a host seating you.
-
-Payment at Korean fast-casual chains is almost always card or mobile pay (Naver Pay, Kakao Pay, Samsung Pay); cash is rarely the default anymore, though it's worth carrying some as backup.
-
-Since this is a new format for Seoul, don't assume the ordering flow matches a US Chipotle exactly. Watch what the person ahead of you does, or ask staff to walk you through the build-your-own line if it's your first time. Check the in-store board or Chipotle Korea's official page for dishes and prices, and don't assume the menu is identical to the US version.
+Chipotle's second South Korean restaurant opened on 28 October 2026 at Shinsegae Gangnam. It's in Sweet Park, the department store's dessert hall on the first basement level.

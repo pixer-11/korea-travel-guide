@@ -1,25 +1,25 @@
 ---
 title: 'EMIRHAN: Where to Eat in Samarkand'
-description: EMIRHAN is a rooftop Uzbek restaurant in Samarkand known for panoramic views over the city's historic mosques and madrasas by day and an illuminated skyline at night.
+description: EMIRHAN in Samarkand has a rooftop overlooking the Registan madrasas, two indoor dining floors and a menu centred on Uzbek and Russian cooking.
 country: Uzbekistan
 region: Samarkand
 category: restaurant
 pubDate: '2026-08-27'
 tags:
   - samarkand
-  - new & trending
-quickAnswer: EMIRHAN is a rooftop Uzbek restaurant in Samarkand known for panoramic views over the city's historic mosques and madrasas by day and an illuminated skyline at night. It sits close to Samarkand's old city, making it easy to combine with sightseeing near the Registan. Aim for a late-afternoon or sunset table, and confirm current hours and reservations directly before you visit, since details for this trending spot can change.
+  - local restaurant
+quickAnswer: EMIRHAN is an Uzbek and Russian restaurant at 1/18 Mahmudjanov Street in Samarkand, roughly 200 metres from Registan Square in a straight line. Its open-air rooftop overlooks the madrasas, and there are two floors of indoor dining. Travel writer Eva Phan recommends reserving a rooftop table in advance, especially in peak tourist season.
 faq:
-  - q: Where is EMIRHAN located in Samarkand?
-    a: It's near Samarkand's historic core, within easy reach of the Registan and surrounding monuments, making it simple to pair with a day of sightseeing.
-  - q: What's the best time to visit for the view?
-    a: Late afternoon through sunset is ideal, letting you see the domes in warm daylight and then watch the skyline light up after dark.
-  - q: Do I need a reservation?
-    a: As a trending rooftop restaurant, tables can fill quickly, especially around sunset, so it's worth booking ahead or confirming availability the same day.
-  - q: What kind of food does EMIRHAN serve?
-    a: It focuses on Uzbek cuisine, though exact dishes and prices aren't fixed here since menus at newer restaurants can shift. Ask staff for current recommendations.
-  - q: How do I get there?
-    a: Most visitors arrive on foot or by short taxi from the Registan area; confirm the exact address with your hotel or a taxi app beforehand.
+  - q: How close is EMIRHAN to Registan Square?
+    a: The restaurant is roughly 200 metres from the square in a straight line. Its rooftop looks out over the madrasas.
+  - q: Do I need to reserve a rooftop table?
+    a: Eva Darling's Eva Phan recommends booking ahead for the rooftop. She reports that the restaurant can fill up in peak tourist season.
+  - q: Can I eat indoors?
+    a: Yes. There are two floors of indoor dining in addition to the open-air terrace.
+  - q: Which dishes are worth ordering?
+    a: Eva Phan recommends baqlajon urama gazak, salty aubergine rolls, and binzhak, crisp rolls filled with cheese.
+  - q: Can I pay by card?
+    a: Yes. The restaurant accepts bank cards and also provides free Wi-Fi.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/536616927_elGr_mXwpysa9FljhAqxqQdmrFUaGgBjLsJ9UhIBLW0.jpg
@@ -29,53 +29,32 @@ heroImage:
   focus:
     x: 50
     'y': 40
+updatedDate: '2026-12-27'
 ---
 
-## Why EMIRHAN Stands Out
+EMIRHAN's open-air rooftop terrace overlooks the madrasas of Registan Square in Samarkand. The restaurant also has two floors of indoor dining. Musicians perform in the evenings.
 
-Samarkand has no shortage of restaurants serving plov and shashlik to tour groups. What sets EMIRHAN apart is altitude. It's a rooftop restaurant, and in a city built low and wide around Timurid-era monuments, that height changes everything.
+## Where to find EMIRHAN
 
-From the terrace, you look out over a skyline dominated by turquoise domes and brick minarets rather than glass towers. By day, sunlight bounces off the tilework of Samarkand's mosques and madrasas, softened by the dusty gold haze that settles over the Registan area most afternoons. At night, the same domes are lit from below, glowing against the dark, while the restaurant's own lights and the murmur of nearby tables give the space a completely different mood.
+The restaurant is at 1/18 Mahmudjanov Street, northwest of Registan Square and roughly 200 metres away in a straight line. From the madrasas you can walk over in a few minutes. If you come by taxi, the address in Russian is Махмуджанова 1/18.
 
-## The Setting
+## Reserving a rooftop table
 
-EMIRHAN leans into Uzbek cuisine, served in a setting built around the view as much as the food. Expect an open-air or partially covered terrace layout, arranged so most seats face outward toward the old city rather than inward toward a kitchen or bar.
+The rooftop is a favourite place to watch the sunset, and its tables go quickly in peak season. Travel writer Eva Phan recommends reserving one in advance. She made her own booking in person.
 
-This is the kind of place suited to a slow dinner rather than a quick bite. You come here to linger, watch the light change, and let a meal stretch over an hour or two while the skyline does the work.
+## Two kinds of rolls to look for
 
-Because it's a newer, buzzed-about spot, exact seating configurations and menu specifics can shift. Treat descriptions as a guide to the experience, not a fixed menu.
+Uzbek and Russian cooking account for much of the menu, with a lighter influence from Italy and Eastern Europe. In her Eva Darling guide, Phan recommends two kinds of rolls.
 
-## What to Expect on the Plate
+- **Baqlajon urama gazak** are aubergine rolls with a distinctly salty flavour.
+- **Binzhak** are crisp rolls filled with cheese.
 
-Uzbek cuisine built around a rooftop dining concept typically means classic dishes presented with a bit more polish than at a roadside chaikhana. Think plov, grilled meats, fresh bread, and regional salads, plated for an audience that's paying partly for atmosphere.
+For something more filling, the menu has Samarkand plov, chuchvara dumplings and shurpa soup. Desserts include baklava and Napoleon cake, and there’s wine and draught beer.
 
-Don't assume specific prices or dish names, since menus at trending restaurants change as they settle into a rhythm. Ask your server what's fresh that day and lean on their recommendations rather than arriving with a fixed order in mind.
+## Vegetarian and vegan dining
 
-## Getting There
+Phan includes EMIRHAN in her selection of Samarkand restaurants for vegetarian and vegan diners. Of the two rolls she recommends, the binzhak contain cheese. If you follow a vegan diet, ask about the ingredients in the aubergine rolls before ordering.
 
-EMIRHAN's draw is its proximity to Samarkand's historic core, with views oriented toward the mosques and madrasas that define the city's skyline. Most visitors will reach it on foot or by short taxi ride from the Registan area, where the bulk of Samarkand's sightseeing is concentrated.
+## Payment and Wi-Fi
 
-Because rooftop restaurants with a view like this tend to sit close to the monuments they overlook, plan your visit around a day of sightseeing nearby. Confirm the exact address and best route with your hotel or a local taxi app before setting out, since street numbering in the old city can be inconsistent.
-
-## When to Go
-
-Timing matters more here than at a typical restaurant, because the view is half the reason to visit.
-
-- **Late afternoon:** catch the domes lit by warm, low sun before dusk.
-- **Just after sunset:** watch the transition as monument lighting switches on across the skyline.
-- **Full evening:** settle in for dinner once the city is fully illuminated.
-
-Confirm current opening hours and whether reservations are required before you go, as scheduling details for newer restaurants can change quickly.
-
-## How to Visit Like a Local
-
-Uzbek dining culture favors shared plates and unhurried meals, and a rooftop spot like EMIRHAN rewards that same pace. Arrive with time to spare rather than treating it as a quick stop between monuments.
-
-- **Book ahead if possible.** Trending rooftop restaurants with skyline views fill up fast, especially around sunset.
-- **Ask for a table by the edge.** The view is the point, so request outward-facing seating when you arrive.
-- **Pay attention to timing.** Aim to be seated before sunset if you want to see the transition from daylight to illuminated domes.
-- **Confirm payment methods.** Card acceptance varies at newer venues in Uzbekistan, so carry some cash as a backup.
-- **Dress for the terrace.** Evenings can turn cool, even after a warm Samarkand afternoon, so bring a light layer.
-
-The most common mistake visitors make is treating this as just another dinner reservation. Build your evening around the view, not just the meal, and you'll get the full experience EMIRHAN is known for.
-
+The restaurant accepts bank cards, and Wi-Fi is free for guests.

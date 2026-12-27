@@ -1,25 +1,25 @@
 ---
 title: 'El Campero: Where to Eat in Madrid'
-description: El Campero, the Barbate tuna specialist's Madrid outpost, has landed in a 19th-century palace in the Salamanca district.
+description: El Campero in Madrid specialises in wild almadraba bluefin tuna. Book the dining room or terrace, or try the outdoor bar without a reservation.
 country: Spain
 region: Madrid
 category: restaurant
 pubDate: '2026-08-27'
 tags:
   - madrid
-  - new & trending
-quickAnswer: El Campero, the Barbate tuna specialist's Madrid outpost, has landed in a 19th-century palace in the Salamanca district. Chef Julio Vázquez runs almost the entire bluefin tuna animal here, from cold sashimi cuts to grilled loin and slow-stewed preparations. Book ahead, as this is one of the city's most talked-about openings and tables are tight — always confirm current hours and reservation policy before you go.
+  - local restaurant
+quickAnswer: El Campero specialises in wild bluefin tuna caught by the almadraba method. The restaurant occupies a restored nineteenth-century mansion at Calle de María de Molina 25 in Madrid's Salamanca district. You can book à la carte lunch or dinner online in the restaurant or on the terrace. La Voz del Sur also reported that the outdoor bar with high tables takes walk-ins.
 faq:
-  - q: Where exactly is El Campero located in Madrid?
-    a: It's in the Salamanca district, housed in a 19th-century palace — an upscale, walkable neighborhood near Retiro Park.
-  - q: Do I need a reservation?
-    a: Yes, strongly recommended. As a buzzy new opening from a renowned Barbate tuna specialist, tables fill quickly, especially on weekend evenings.
-  - q: What should I order?
-    a: The draw is the range of bluefin tuna preparations, from raw sashimi-style cuts to grilled and stewed versions. Ask staff about tasting formats to sample several cuts in one visit.
-  - q: What are the opening hours and prices?
-    a: The Madrid location opened recently, so check El Campero's official channels or call ahead for current hours and prices.
-  - q: What's nearby if I want to combine this with sightseeing?
-    a: Salamanca is close to Retiro Park and Madrid's main shopping streets, making it easy to pair a meal here with an afternoon of walking and browsing.
+  - q: Where is El Campero in Madrid?
+    a: It's at Calle de María de Molina 25 in the Salamanca district, in a restored nineteenth-century mansion.
+  - q: What tuna dish should I look for?
+    a: In March 2026, El País described one of the house classics, almadraba tuna cooked in tomato sauce and served with a fried egg yolk.
+  - q: Can I go without a booking?
+    a: La Voz del Sur reported that the outdoor bar, which has high tables, accepts walk-ins. The dining room and terrace take reservations.
+  - q: What sort of meal can I reserve?
+    a: The Madrid restaurant takes online bookings for à la carte lunch and dinner, both indoors and on the terrace.
+  - q: How do I book for more than ten people?
+    a: Parties of 11 or more need to write to the restaurant by email. The address is on its website.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/31673230_AHXnvr38pIUYSAjq7bUD5LkWwdrdyX3IvIL_5tjtlAo.jpg
@@ -29,48 +29,31 @@ heroImage:
   focus:
     x: 50
     'y': 80
+updatedDate: '2026-12-27'
 ---
 
-## Why El Campero matters
+One of El Campero's classic stews is *atún de almadraba en tomate con yema frita*. In March 2026, El País described how the restaurant serves the wild bluefin tuna cooked in tomato sauce with a fried egg yolk.
 
-Barbate, on Spain's Atlantic-facing Cádiz coast, is the historic capital of *almadraba* tuna fishing, a trap method used since Phoenician times to catch bluefin tuna at their prime. El Campero built its reputation there, and its arrival in Madrid is a genuine event for anyone who takes Spanish seafood seriously.
+## Wild bluefin from the almadraba
 
-The Madrid outpost occupies a 19th-century palace in Salamanca, one of the capital's grandest, most manicured districts. High ceilings, ornate stonework and a sense of occasion set the stage before a single plate arrives.
+El Campero describes its speciality as *atún rojo salvaje de almadraba*. The Spanish *atún rojo salvaje* means wild bluefin tuna, while *almadraba* refers to the method used to catch it. In the name of the stew, *en tomate* means in tomato sauce and *yema frita* means fried egg yolk.
 
-## What makes the tuna special
+Julio Vázquez directs the cooking in Madrid. He's been head chef at El Campero since 2017, well before the Madrid restaurant opened on 9 March 2026. The original business was in Barbate, where Pepe Melero sold the restaurant to Grupo Azotea in 2025.
 
-Chef Julio Vázquez treats bluefin tuna the way a French chef might treat a whole pig, nose to tail, or in this case, fin to fin. Expect nearly every cut the animal offers, prepared in wildly different registers.
+## Four spaces in a nineteenth-century mansion
 
-- **Sashimi-style cuts** showing off the marbling of *ventresca* (belly) and leaner loin
-- **Grilled preparations**, letting char and smoke meet the fish's natural fat
-- **Stewed or braised cuts**, closer to a rustic Andalusian kitchen than a sushi counter
+The Madrid address is Calle de María de Molina 25 in Salamanca. The building is a nineteenth-century mansion restored to house the restaurant. El País described dining rooms spread over three floors in March 2026.
 
-The point isn't novelty for its own sake. It's a demonstration of how differently each part of the tuna behaves under heat, salt and time, something few restaurants outside Barbate itself attempt with this level of range.
+El Campero lists four areas on the property. Alongside the main restaurant and the terrace are La Casa del Pescador, Spanish for the fisherman's house, and a private apartment.
 
-## The setting in Salamanca
+It’s a large restaurant, with room for 200 diners by its own count.
 
-Salamanca is Madrid's upscale shopping-and-dining quarter, all wide sidewalks, boutique storefronts and quiet side streets a short walk from Retiro Park. It's a fitting home for a restaurant this ambitious, and the palace setting adds a layer of formality you don't often get with seafood-focused menus.
+## Booking the dining room or terrace
 
-Walking in, you notice the contrast: the building's old-world bones (thick walls, tall windows, a hush that comes with high ceilings) against a kitchen turning out precise, modern plates of raw and cooked fish. It doesn't feel like a beach-town tapas bar transplanted north. It feels like Barbate's technique dressed for the capital.
+El Campero opens every day of the week. Its Madrid reservation page takes online bookings for à la carte lunch and dinner in the main dining room and on the terrace.
 
-## Planning your visit
+Groups of more than ten people book by email instead.
 
-Because this is a recent, high-profile opening, details like exact hours, reservation windows and pricing are still settling and best confirmed directly before you go. Given the buzz around the Madrid debut, walk-ins on weekend evenings are a gamble.
+## The outdoor bar without a booking
 
-A few practical notes:
-
-- Book ahead, ideally several days out, especially for dinner
-- Confirm current opening hours and reservation policy the same day you plan to visit
-- Ask about tasting-style options if you want to sample multiple tuna cuts rather than committing to one dish
-
-Treat any dish names or prices you see elsewhere as provisional until you check the restaurant's own channels.
-
-## How to visit like a local
-
-Madrileños dining in Salamanca tend to eat later than visitors expect. A 9pm reservation is normal, not late. If you want a calmer room with more attention from the kitchen, aim for an early sitting rather than the peak evening rush.
-
-Reservations in Spain are typically made by phone or through the restaurant's own booking system rather than walk-up seating, especially for a newly opened, high-demand spot like this. Card payment is standard everywhere in Madrid; tipping isn't obligatory, but rounding up or leaving small change for good service is the norm.
-
-Dress a notch smarter than casual, Salamanca's dining culture skews polished, and a palace setting invites it. The mistake first-time visitors make is treating a trending opening like a casual walk-in option: for a restaurant this newly buzzed-about, call ahead or book online well before you arrive, and reconfirm your table the day of, since early-stage operating hours can still shift.
-
-If Spanish isn't your first language, mentioning you'd like to understand the tuna cuts (*cortes de atún*) as they're described will usually get you a more detailed rundown from the staff, a kitchen this specialized expects and welcomes the curiosity.
+According to La Voz del Sur, the outdoor bar has high tables and accepts walk-ins.

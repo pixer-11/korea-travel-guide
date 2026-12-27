@@ -1,15 +1,25 @@
 ---
 title: '1932 (Raffles Grand Hotel d''Angkor): Where to Eat in Siem Reap'
-description: 1932 (Raffles Grand Hotel d'Angkor) is the signature restaurant inside the Raffles Grand Hotel d'Angkor, a short walk from Angkor National Museum in central Siem Reap, and it's currently the one to book for its four new Khmer tasting menus.
+description: 1932 at Raffles in Siem Reap serves Khmer fine dining. Compare four tasting menus, including a vegetarian one, and check the dinner dress code.
 country: Cambodia
 region: Siem Reap
 category: restaurant
 pubDate: '2026-09-16'
 tags:
   - siem reap
-  - new & trending
-quickAnswer: 1932 (Raffles Grand Hotel d'Angkor) is the signature restaurant inside the Raffles Grand Hotel d'Angkor, a short walk from Angkor National Museum in central Siem Reap, and it's currently the one to book for its four new Khmer tasting menus. Go for dinner if you want the full tasting-menu format, and reserve ahead since the hotel has just landed fresh recognition and tables are filling faster than usual. Confirm current hours, seating times and menu pricing directly with the hotel before you go, as these details shift.
-faq: []
+  - local restaurant
+quickAnswer: 1932 is the Khmer fine-dining restaurant on the ground floor of the Heritage Wing at Raffles Grand Hotel d'Angkor, 1 Vithei Charles de Gaulle, Siem Reap. The four tasting menus announced in July 2026 included a vegetarian menu and one combining Latin American and Khmer cooking. The restaurant serves dinner and requires smart elegant dress, with no slip-ons or flip-flops. Reserve with the hotel by phone or email.
+faq:
+  - q: Where is 1932 (Raffles Grand Hotel d'Angkor) inside the hotel?
+    a: It's on the ground floor of the Heritage Wing, beside the Conservatory and behind the Elephant Bar. The hotel is at 1 Vithei Charles de Gaulle, Siem Reap.
+  - q: Is there a vegetarian tasting menu?
+    a: Yes. The King's Apothecary, announced in July 2026, is vegetarian. One of its dishes pairs cucumber with kaffir lime.
+  - q: Can I go for lunch?
+    a: The regular service at 1932 is dinner only.
+  - q: What does the dress code mean for shoes?
+    a: Slip-ons and flip-flops are prohibited. The dress code is smart elegant, and the hotel encourages men to wear a collared shirt and trousers.
+  - q: How do I book dinner?
+    a: Call Raffles directly or write to the hotel by email.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/42918260_PV0NqTlf3uQParuRBxyAom1u_0KsrdqCfMYSziXmrEw.jpg
@@ -19,34 +29,30 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
 ---
 
-Named for the year the Grand Hotel d'Angkor first opened its doors, 1932 sits inside what is now the Raffles Grand Hotel d'Angkor, a colonial-era property built to house the earliest wave of Angkor Wat visitors. The restaurant occupies part of that original building, in central Siem Reap near the Royal Residence gardens and a short tuk-tuk ride from the Angkor National Museum. It's the hotel's flagship dining room, distinct from its bars and poolside outlets.
+A vegetarian menu honouring King Jayavarman VII and a menu bringing Latin American cooking into the Khmer kitchen were two of the four choices 1932 announced on 27 July 2026. The restaurant at Raffles Grand Hotel d'Angkor first introduced Khmer tasting menus in 2023.
 
-The reason to know the name right now is the menu, not just the building. 1932 has just introduced four new Khmer tasting menus built around Cambodia's culinary heritage, a project that arrives alongside the hotel's recent recognition as one of the top-ranked properties in the country. That combination, a historic address plus a newly reworked kitchen program, is what's generating the current buzz among visiting food writers and travelers.
+## The four Khmer tasting menus
 
-## What's actually on the table
+- **The King's Apothecary** looks to the period before colonial rule and honours Jayavarman VII. It's the vegetarian choice. Its Garden Bite brings cucumber and kaffir lime together.
+- **The Reign of King Monivong** includes Hamok Royal, made with fish from Tonle Sap, organic brown rice and lotus.
+- **The Golden Age** features Bay Damneub Muk Bangkang, a lobster dish with turmeric and sticky rice.
+- **New Khmer Expressions** brings together Latin American and Khmer cooking. Executive chef Memo Hernandez's menu includes a dish called Humidity, which pairs barramundi with coconut water.
 
-The headline offering is the set of four tasting menus, each apparently structured around a different angle on Khmer cuisine rather than one fixed degustation. Check the restaurant's current menu for the dishes, number of courses and prices.
+## The chefs and the name on the door
 
-- Ask on booking whether the tasting menus run at both lunch and dinner, or dinner only
-- Ask whether wine or non-alcoholic pairings are offered alongside each menu
-- Confirm whether a set menu is fixed for the table or can flex for dietary restrictions
+Dorn Doeurt, who comes from Siem Reap, is the executive sous chef at 1932. Memo Hernandez is the executive chef.
 
-Because this is a recent relaunch, menu content is more likely to shift season to season than at an established, long-running restaurant.
+Raffles Grand Hotel d'Angkor opened in 1932. The hotel named its signature Khmer fine-dining restaurant after that year. The restaurant opened on 22 November 2019 as the successor to Restaurant Le Grand.
 
-## Booking a table
+## Dinner reservations and footwear
 
-Reserve ahead. A newly-buzzed restaurant inside a top-ranked hotel fills quickly, especially for dinner service and especially in the cooler, high-season months of November through February when Siem Reap sees its heaviest visitor numbers.
+1932 opens every day, for dinner only. You can reserve a table directly with Raffles by phone or email.
 
-- Book directly through the Raffles Grand Hotel d'Angkor rather than a third-party site, to get accurate seating times
-- Reconfirm the reservation the same day, since hotel restaurant hours can shift with events or private functions
-- Ask about dress expectations; colonial-era hotel dining rooms in Southeast Asia often prefer smart casual over shorts and flip-flops
+The dress code is smart elegant. Raffles encourages men to wear a collared shirt and trousers with suitable shoes. Slip-ons and flip-flops are prohibited for all diners.
 
-Check the hotel's own site or call ahead rather than assume a standard lunch-and-dinner schedule.
+## Behind the Elephant Bar
 
-## Making the most of a visit here
-
-Treat 1932 as an evening built around the room as much as the food. The hotel itself predates modern Siem Reap's tourist infrastructure, so the dining room, gardens and colonnades are worth ten minutes of unhurried walking before or after your meal.
-
-Non-guests can typically dine here, but arriving looking like you belong in a heritage hotel lobby smooths the way. Staff are used to explaining the tasting-menu concept to first-timers, so ask questions rather than guess. If you're combining it with an Angkor Wat day, book dinner rather than lunch. It gives you time to shower off the temple dust and arrive unrushed after a day that typically starts before sunrise.
+The hotel is at 1 Vithei Charles de Gaulle in Khum Svay Dangkum, Siem Reap. Once inside, stay on the ground floor and look for the Heritage Wing. The dining room is next to the Conservatory, behind the Elephant Bar.
