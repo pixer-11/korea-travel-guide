@@ -1,5 +1,31 @@
 {
   "validate-content": {},
-  "audit-translations": {},
+  "audit-translations": {
+    "TRUNCATED-DESCRIPTION posts/ja/florence-boboli-gardens.md": {
+      "since": "2026-12-27",
+      "last": "2026-12-27",
+      "seen": 1
+    },
+    "TRUNCATED-DESCRIPTION posts/ko/florence-boboli-gardens.md": {
+      "since": "2026-12-27",
+      "last": "2026-12-27",
+      "seen": 1
+    },
+    "TRUNCATED-DESCRIPTION posts/ko/london-kensington-gardens.md": {
+      "since": "2026-12-27",
+      "last": "2026-12-27",
+      "seen": 1
+    },
+    "TRUNCATED-DESCRIPTION posts/zh/florence-boboli-gardens.md": {
+      "since": "2026-12-27",
+      "last": "2026-12-27",
+      "seen": 1
+    },
+    "TRUNCATED-DESCRIPTION posts/zh/london-kensington-gardens.md": {
+      "since": "2026-12-27",
+      "last": "2026-12-27",
+      "seen": 1
+    }
+  },
   "audit-hours-claims": {}
 }
