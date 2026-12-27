@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-tekapo-dark-sky-project
-srcHash: 'aded81898346'
+srcHash: '2dee37f7022c'
 title: 'Dark Sky Project: guía de viaje de Lake Tekapo (4.5★)'
 description: 'En el 1 Motuariki Lane, a orillas del lago, en el pueblo de Lake Tekapo, se encuentra Dark Sky Project, punto de partida de visitas guiadas para observar las estrellas con telescopio dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie. 4.5★ (2,483 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 1 Motuariki Lane, a orillas del lago, en el pueblo de Lake Tekapo, se encuentra Dark Sky Project, punto de partida de visitas guiadas para observar las estrellas con telescopio dentro de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie (Aoraki Mackenzie International Dark Sky Reserve). Conviene reservar con antelación la visita nocturna y consultar antes la fase lunar y la previsión de nubosidad. En cuanto al edificio, los momentos más tranquilos suelen ser de 9am a 10am entre semana y de 8pm a 11pm cualquier noche; los fines de semana, entre las 10am y las 5pm, es cuando más gente suele haber.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Dark Sky Project?
     a: Entre semana, la franja de 9am a 10am suele ser la más tranquila, y cualquier día hay menos gente de 8pm a 11pm. Es mejor evitar los fines de semana entre las 10am y las 5pm, que suelen ser las horas de mayor afluencia.
   - q: ¿Hay que reservar con antelación las visitas de observación de estrellas?
-    a: Sí. Las plazas de las visitas nocturnas son limitadas y se agotan en invierno y durante las vacaciones escolares, por lo que conviene reservar por internet con tiempo. Las sesiones dependen del tiempo, y si las nubes obligan a cancelarlas, el operador se pone en contacto con usted.
+    a: Puede reservar el mismo día si quedan plazas. Las plazas de las visitas nocturnas son limitadas y se agotan en invierno y durante las vacaciones escolares, por lo que lo mejor es reservar por internet con antelación. Las sesiones dependen del tiempo, y si las nubes obligan a cancelarlas, el operador se pone en contacto con usted.
   - q: ¿Cuál es la mejor época del año para observar las estrellas en Lake Tekapo?
     a: En invierno (junio–agosto), las noches son largas y oscuras, y el núcleo de la Vía Láctea se alza muy por encima del horizonte. El verano es más templado, pero oscurece tarde. Sea cual sea la estación, lo ideal es elegir noches próximas a la luna nueva para distinguir los objetos más tenues.
   - q: ¿Cómo se llega a Dark Sky Project?
@@ -18,7 +18,7 @@ faq:
     a: La iglesia del Buen Pastor (Church of the Good Shepherd) queda a un corto paseo por la orilla. Tanto el sendero a la cima del monte John (Mt John Summit Track) como las piscinas termales de Tekapo Springs están al pie del monte John, a las afueras del pueblo.
 ---
 
-En una noche despejada, basta con alzar la vista desde el lago Tekapo para ver una Vía Láctea tan brillante que su silueta se distingue con total nitidez. Dark Sky Project existe precisamente por ese cielo. Su sede se levanta junto al lago, en Motuariki Lane, en pleno centro de este pequeño pueblo. Desde allí, sus guías organizan sesiones con telescopio y visitas tanto en el propio edificio como en el monte John, la cumbre situada al otro lado del agua donde la Universidad de Canterbury tiene su observatorio.
+En una noche despejada, basta con alzar la vista desde el lago Tekapo para ver la silueta de la Vía Láctea. Dark Sky Project existe precisamente por ese cielo. Su sede se levanta junto al lago, en Motuariki Lane, en pleno centro de este pequeño pueblo. Desde allí, sus guías organizan sesiones con telescopio y visitas tanto en el propio edificio como en el monte John, la cumbre situada al otro lado del agua donde la Universidad de Canterbury tiene su observatorio.
 
 Toda la cuenca de Mackenzie forma parte de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie (Aoraki Mackenzie International Dark Sky Reserve). Eso se traduce en un alumbrado controlado, un aire fino y seco y una bruma casi inexistente. Aunque el gran atractivo son las estrellas, el edificio también ofrece mucho que hacer durante el día.
 
@@ -54,9 +54,9 @@ Las nubes pueden cubrir la cuenca en poco tiempo. Si el cielo es su prioridad, r
 
 Las visitas nocturnas deben tratarse como un vuelo: no basta con presentarse sin más. Reserve por internet con antelación, sobre todo en invierno y durante las vacaciones escolares de Nueva Zelanda, cuando las plazas se agotan. El pago se realiza con tarjeta en el momento de la reserva. En Nueva Zelanda no se acostumbra a dejar propina, de modo que basta con dar las gracias al guía.
 
-Las visitas dependen del tiempo. Si las nubes obligan a cancelar una sesión, el operador se pondrá en contacto con usted para cambiar la fecha o devolverle el importe; por eso, la tarde de la visita conviene tener el teléfono encendido y revisar el correo electrónico. Los precios vigentes figuran en la página oficial de reservas.
+Las visitas dependen del tiempo. La decisión definitiva en función del tiempo suele tomarse poco antes de la salida. Si las nubes obligan a cancelar una sesión, el operador se pondrá en contacto con usted para cambiar la fecha o devolverle el importe. Aunque no reciba ningún aviso, llegue a la sede al menos 20 minutos antes de la salida para registrarse. Los precios vigentes figuran en la página oficial de reservas.
 
-Durante las visitas a la cima hay que respetar las normas de iluminación: solo se permite luz roja, las pantallas de los móviles deben ir atenuadas o guardadas y no se pueden tomar fotos con flash cerca de los telescopios. La vista necesita unos 20 minutos para adaptarse por completo, y basta una linterna de luz blanca para echar a perder la visión nocturna de todo el grupo.
+En las visitas de observación de estrellas no se permiten prendas ni calzado que brillen en la oscuridad o lleven luces intermitentes o fijas. Durante las visitas a la cima hay que respetar las normas de iluminación: solo se permite luz roja, las pantallas de los móviles deben ir atenuadas o guardadas y no se pueden tomar fotos con flash cerca de los telescopios. La vista necesita unos 20 minutos para adaptarse por completo, y basta una linterna de luz blanca para echar a perder la visión nocturna de todo el grupo.
 
 ## Cómo llegar a Motuariki Lane
 

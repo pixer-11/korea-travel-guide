@@ -1,25 +1,25 @@
 ---
 title: Kapitan's Club in Kuala Lumpur
-description: Kapitan's Club is a recently opened Straits/Peranakan-inspired restaurant inside the Yap Ah Shak House heritage building in Chow Kit, Kuala Lumpur — a foodie hub known for pairing old shophouse architecture with contemporary dining concepts.
+description: Kapitan's Club in Kuala Lumpur serves Southeast Asian food with a focus on Straits cooking. Its signature curry pairs chicken with coconut cream.
 country: Malaysia
 region: Kuala Lumpur
 category: restaurant
 pubDate: '2026-07-24'
 tags:
   - kuala lumpur
-  - new & trending
-quickAnswer: Kapitan's Club is a recently opened Straits/Peranakan-inspired restaurant inside the Yap Ah Shak House heritage building in Chow Kit, Kuala Lumpur — a foodie hub known for pairing old shophouse architecture with contemporary dining concepts. Go for an elegant sit-down dinner rather than a quick bite, and book ahead since it's a newly buzzed-about opening. Confirm current hours, reservation policy, and menu directly with the restaurant before visiting, as these details can shift in a venue's first months.
+  - local restaurant
+quickAnswer: Kapitan's Club is a Southeast Asian restaurant on Level 3 of Yap Ah Shak House, 17 Jalan Yap Ah Shak, in Kuala Lumpur's Chow Kit district. It specialises in Straits cooking. In May 2026, the menu included a chicken Curry Kapitan and a Thai-style omelette made with eight eggs, large enough to share.
 faq:
-  - q: How do I get to Kapitan's Club in Kuala Lumpur?
-    a: Take the KL Monorail to Medan Tuanku or the LRT Kelana Jaya Line to Dang Wangi. Yap Ah Shak House, on Jalan Yap Ah Shak, is five to ten minutes' walk from either. It's also a quick taxi or e-hailing ride from KL Sentral, KLCC, or Bukit Bintang.
-  - q: Do I need a reservation?
-    a: As a newly opened, trending restaurant, booking ahead is strongly recommended, especially for evening slots. Check the restaurant's official contact channels for current reservation policy.
-  - q: What kind of food does Kapitan's Club serve?
-    a: It focuses on Straits/Peranakan-influenced Southeast Asian cooking — a mix of Chinese, Malay, and Nyonya culinary traditions — presented in an elevated, restaurant-style format rather than casual hawker style.
-  - q: How long should I plan to stay?
-    a: Since it's positioned as an elegant sit-down dining space rather than a fast bite, plan for a leisurely one-to-two-hour dinner.
-  - q: What else is nearby worth combining with a visit?
-    a: Chow Kit's historic wet market and the surrounding Jalan Raja Bot food and retail strip are within walking distance, making the area worth exploring before or after your meal.
+  - q: Where exactly is Kapitan's Club?
+    a: On Level 3 of Yap Ah Shak House at 17 Jalan Yap Ah Shak, Chow Kit, Kuala Lumpur.
+  - q: What goes into the Curry Kapitan?
+    a: In May 2026, the kitchen simmered free-range chicken and russet potatoes in coconut cream with a curry paste it made itself.
+  - q: Is there a dish big enough to share?
+    a: The Thai-inspired omelette featured in Eat Drink KL in May 2026 took eight kampung eggs. The reviewer described a soft middle with a crisp rim.
+  - q: What was on the dessert menu?
+    a: In May 2026, the restaurant served its version of kek gula hangus, a caramel cake, topped with ice cream.
+  - q: Is there somewhere for a drink in the same building?
+    a: In June 2026, Yap Ah Shak House also housed Terrasse, a rooftop champagne bar, and Kiku, a café with vinyl records and jazz.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/3958119_j85trDl1sIR79_6CkAUvQ70QQSAG-7qmSPUt5581diM.jpg
@@ -29,37 +29,49 @@ heroImage:
   focus:
     x: 40
     'y': 55
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
+place:
+  id: ChIJze0aZPxJzDERmnSjraJL8wE
+  name: Kapitan’s Club
+  address: Level 3, Yap Ah Shak House, 17, Jalan Yap Ah Shak, Chow Kit, 50300 Wilayah Persekutuan, Federal Territory of Kuala Lumpur, Malaysia
+  rating: 4.4
+  userRatingsTotal: 12
+  googleMapsUrl: https://maps.google.com/?cid=140539175448573082&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 3.1579185
+  lng: 101.7005337
+  priceLevel: 2
+  phone: +60 18-268 0656
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 12:00 – 10:00 PM'
+    - 'Wednesday: 12:00 – 10:00 PM'
+    - 'Thursday: 12:00 – 10:00 PM'
+    - 'Friday: 12:00 – 10:00 PM'
+    - 'Saturday: 12:00 – 10:00 PM'
+    - 'Sunday: 12:00 – 10:00 PM'
 ---
 
-## Why Kapitan's Club stands out
+Kapitan's Club in Kuala Lumpur's Chow Kit district specialises in Southeast Asian food, particularly Straits cooking. Its signature dish is Curry Kapitan, a chicken curry. The May 2026 menu also featured an exceptionally large Thai-inspired omelette.
 
-Kapitan's Club is one of the newer names generating buzz in Kuala Lumpur's dining scene, and it earns attention for a specific reason: it treats Straits cooking (the hybrid Peranakan, Chinese, Malay, and colonial-era food culture of the old trading ports of the Malacca Strait) with a level of design and presentation usually reserved for fine dining. Rather than the casual kopitiam setting these dishes are traditionally served in, Kapitan's Club wraps them in a sophisticated, elegant room.
+## Curry Kapitan and an eight-egg omelette
 
-The name itself nods to the historic "Kapitan" title given to appointed community leaders in colonial-era Malaya, hinting at the heritage storytelling behind the concept.
+For its signature Curry Kapitan, the kitchen made its own curry paste. According to Eat Drink KL's May 2026 account, the cooks simmered free-range chicken in coconut cream with the paste, adding russet potatoes to the pot.
 
-## Where it is: Yap Ah Shak House, Chow Kit
+The Thai-inspired omelette was made with eight kampung eggs, enough to share. Eat Drink KL described it as fluffy, with a soft centre and crisp edges.
 
-The restaurant occupies space within Yap Ah Shak House, a heritage building in Chow Kit that has become a foodie hub in its own right. Chow Kit is one of Kuala Lumpur's oldest and most character-rich neighborhoods, historically known for its sprawling wet market and now increasingly known for adaptive-reuse dining and retail projects inside pre-war shophouses. Yap Ah Shak House takes its name from a 19th-century Kapitan China figure connected to the area's development, which makes the building itself a fitting home for a restaurant leaning into that same era's food culture.
+The kitchen also served honeycomb beef tripe red-braised with radish. Eat Drink KL described the tripe as springy and the braising sauce as sweet.
 
-Expect exposed heritage architecture (think tall ceilings, shophouse bones, and restored detailing) reworked into a contemporary dining shell.
+## Caramel cake with ice cream
 
-## Getting there
+In May 2026, the kitchen served a contemporary version of kek gula hangus, a caramel cake topped with ice cream.
 
-Two stations are within five to ten minutes' walk of Jalan Yap Ah Shak: Medan Tuanku on the KL Monorail and Dang Wangi on the LRT Kelana Jaya Line. Chow Kit itself is a monorail stop further north, beside the market and the Jalan Raja Bot / Jalan Tuanku Abdul Rahman corridor where much of the neighborhood's food and retail energy is concentrated. From KL Sentral or KLCC, it's a straightforward one-line LRT ride to Dang Wangi, or a quick taxi/e-hailing trip if you're coming from the Bukit Bintang or KLCC hotel belt.
+## Finding the dining room in Yap Ah Shak House
 
-Given Chow Kit's mix of old shopfronts and narrow lanes, allow a few extra minutes to locate the exact entrance to Yap Ah Shak House, heritage buildings in this district aren't always signposted the way malls are.
+The restaurant is on Level 3 of Yap Ah Shak House at 17 Jalan Yap Ah Shak. Dang Wangi LRT station on the Kelana Jaya line is about three minutes away on foot. From Medan Tuanku station on the KL Monorail, the walk takes about four minutes. The building also has three floors of offices and an events salon on the fourth floor.
 
-## What to expect at the table
+The architectural details draw on older buildings, although Yap Ah Shak House itself was built from scratch. Tatler describes the dining room as elegant, with familiar regional dishes on the tables.
 
-Because this is a new opening built around Straits/Peranakan cooking, expect the kind of dishes associated with that tradition (rich, spice-layered curries, sour-and-savory assam-style preparations, and dishes that blend Chinese technique with Malay and Nyonya seasoning) reimagined through a refined, plated-restaurant lens rather than served family-style off big communal platters. As with any newly opened restaurant, the specific menu, price points, and even service style may still be settling in during its first months, so treat any online menu as a preview rather than gospel. It's worth checking the restaurant's own channels or calling ahead for the current lineup before you go.
+## Jazz at Kiku and champagne on the roof
 
-## When to go
-
-Dinner is the natural fit for the "sophisticated, elegant space" this restaurant is built around. The room is designed for a sit-down, unhurried meal rather than a grab-and-go lunch. If you're combining the visit with sightseeing, pair it with a daytime wander through Chow Kit market (busiest and most photogenic in the morning) followed by an evening reservation at Kapitan's Club once the neighborhood's energy shifts to its dinner crowd.
-
-## How to visit like a local
-
-Book ahead. As a newly opened, buzzed-about restaurant in a foodie-hub building, tables can fill quickly on weekend evenings, and walking in without a reservation is a gamble. Dress a notch smarter than you would for a typical Chow Kit hawker stop. The "elegant space" framing suggests this isn't a flip-flops-and-shorts kind of room. Payment at restaurants of this caliber in KL is almost always cashless-friendly (card and e-wallet accepted alongside cash), though tipping isn't obligatory in Malaysia. A service charge is often already built into the bill, so check before adding extra.
-
-If you want to order like someone familiar with the cuisine, ask staff to point you toward the kitchen's signature Peranakan or Nyonya-style dishes rather than defaulting to the most generically "safe" items on the menu. The whole point of the concept is the specificity of Straits cooking. The most common visitor mistake here would be treating it as a quick pre- or post-market snack stop; go in expecting a proper meal and unhurried service, and confirm opening hours and reservation details the same day you plan to visit, since both can still be in flux at a recently launched venue.
+In June 2026, the same building housed Kiku, a café where the music revolves around vinyl records and jazz. The rooftop was home to Terrasse, a champagne bar.

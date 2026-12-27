@@ -1,25 +1,25 @@
 ---
 title: 'Dialogue 26: Siem Reap Travel Guide'
-description: Dialogue 26 sits on Street 26 in Wat Bo Village, Siem Reap, the strip Time Out recently tagged as one of Asia's coolest neighbourhoods.
+description: Dialogue 26 in Siem Reap serves speciality coffee and brunch by day and turns into a softly lit bar at night, with a games room and a rooftop bar.
 country: Cambodia
 region: Siem Reap
 category: trendy
 pubDate: '2026-09-09'
 tags:
   - siem reap
-  - new & trending
-quickAnswer: Dialogue 26 sits on Street 26 in Wat Bo Village, Siem Reap, the strip Time Out recently tagged as one of Asia's coolest neighbourhoods. By day it runs as a café and brunch room; after dark the same address flips into a speakeasy-style cocktail bar. Confirm current hours and whether reservations are needed before you go, since a spot this new can shift its schedule fast.
+  - local restaurant
+quickAnswer: Dialogue 26 is a speciality café and bar at 26 Wat Bo Road, on the corner of Street 26 in Siem Reap's Wat Bo Village. By day there's brunch and a space to work. In the evening the lights go down for drinks and fusion cooking, with a separate Sky Bar on the roof.
 faq:
-  - q: Where exactly is Dialogue 26 in Siem Reap?
-    a: It's on Street 26 in Wat Bo Village, on the east bank of the Siem Reap River, a short tuk-tuk ride from Pub Street and the Old Market.
-  - q: Is Dialogue 26 a café or a bar?
-    a: Both, at different times. It runs as a café and brunch spot during the day and switches to a speakeasy-style cocktail bar in the evening.
-  - q: Do I need a reservation?
-    a: Speakeasy-style bars often limit seating, so it's worth checking the bar's current hours and booking policy before heading over, especially in the evening.
-  - q: What's the best time to visit?
-    a: Go by day for a slow brunch and coffee, or in the evening for the cocktail-bar version. Since it's a newer opening, confirm the day's operating hours before you set out.
-  - q: What else is nearby on Street 26?
-    a: The street is filling with independent cafés and small eateries as part of Wat Bo Village's rise as an alternative to Pub Street, so it's worth treating it as a short walk-and-graze rather than a single stop.
+  - q: Where is Dialogue 26 in Siem Reap?
+    a: At 26 Wat Bo Road, on the corner of Street 26 in Wat Bo Village.
+  - q: Can I go for breakfast?
+    a: Area Cambodia described breakfast service in September 2023, and SilverKris featured the café as a brunch spot in July 2024.
+  - q: Is there somewhere to work?
+    a: There's a dedicated coworking space. Area Cambodia also described an air-conditioned interior in September 2023.
+  - q: What changes in the evening?
+    a: The café takes on the feel of a dimly lit speakeasy. SilverKris also mentions fusion dishes in its July 2024 account.
+  - q: Is the bar on the roof?
+    a: There's a separate rooftop Sky Bar as well as the café that turns into a bar at night. The premises also include a games room.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/571217209_wGid35x6nS8LLDLSwwh-IwPdU6GABCzgZ_D4EWXOf1U.jpg
@@ -29,52 +29,48 @@ heroImage:
   focus:
     x: 50
     'y': 35
+updatedDate: '2026-12-27'
+place:
+  id: ChIJyXm79D4XEDERgY2X_CzpqlU
+  name: Dialogue 26
+  address: 26 Wat Bo Road, corner of Street 26, Wat Bo Village, Siem Reap, Cambodia
+  rating: 4.7
+  userRatingsTotal: 691
+  googleMapsUrl: https://maps.google.com/?cid=6173002618690309505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 13.353895099999999
+  lng: 103.85867209999999
+  addressSource: https://www.silverkris.com/inspiration/food-drink/coffee-tea/7-of-the-best-new-cafes-in-siem-reap/
+  priceLevel: 1
+  phone: +855 81 725 518
+  openingHours:
+    - 'Monday: 6:30 AM – 12:00 AM'
+    - 'Tuesday: 6:30 AM – 12:00 AM'
+    - 'Wednesday: 6:30 AM – 12:00 AM'
+    - 'Thursday: 6:30 AM – 12:00 AM'
+    - 'Friday: 6:30 AM – 12:00 AM'
+    - 'Saturday: 6:30 AM – 12:00 AM'
+    - 'Sunday: 6:30 AM – 12:00 AM'
 ---
 
-Street 26 is not the road most Siem Reap itineraries mention first. That's changing. Wat Bo Village, a former quiet residential pocket east of the river, has spent the last couple of years filling in with small-format cafés and concept bars, and Dialogue 26 is one of the addresses locals now point to when they explain why.
+By day, Dialogue 26 serves speciality coffee and brunch. After dark, the café becomes a softly lit speakeasy. For a drink with a view over Siem Reap, head to the rooftop Sky Bar.
 
-## What Dialogue 26 actually is
+## Coffee, breakfast and a place to work
 
-It's a dual-identity venue rather than a single restaurant. Mornings and afternoons, it runs as a café and brunch spot, the kind of place suited to working through an iced coffee and something off a brunch menu at a slow pace.
+Five coffee enthusiasts originally developed Dialogue. In its July 2024 feature, SilverKris describes the role of Taiwanese engineer Li-Chin Tu in the group. Tu processed the coffee beans that went into the roaster each day.
 
-Once the sun drops, the room resets. The same space becomes a speakeasy-style cocktail bar, with the low light and hidden-door theatrics that label implies. Two visits, two different rooms, one address.
+Area Cambodia's September 2023 profile of Dialogue 26 mentions breakfast as well as speciality coffee. SilverKris lists the café as a brunch spot in its July 2024 guide to Siem Reap cafés.
 
-## Why Wat Bo Village is the story
+The café doubles as a coworking space. Area Cambodia describes an air-conditioned interior and notes that the café had added vintage wooden partitions by September 2023.
 
-For years, Pub Street and the Old Market grid absorbed almost all of Siem Reap's evening energy. Wat Bo has been quietly building an alternative.
+## The evening bar and the roof
 
-Street 26 in particular has filled with independent cafés and small eateries over a short stretch of time, enough that outlets covering Asia's food scene have started naming the neighbourhood outright as a rival to the old tourist core. Dialogue 26 is part of that build-out, not a lone outpost.
+SilverKris mentions fusion dishes and cocktails in the softly lit café at night. The Sky Bar on the roof is a separate place for a drink in the same building. In May 2026 Cambodia Lifestyle listed Dialogue 26 Bar among the places in Cambodia that stock Klahan, a craft gin.
 
-That matters for how you plan your evening. Rather than treating this as a single stop, treat Street 26 as a short crawl: a coffee or brunch somewhere by day, a wander past new shopfronts in the late afternoon, cocktails somewhere with a door policy after dark.
+There's a games room too, distinct from the space for people who come to work during the day.
 
-## Getting there and what to expect on arrival
+## The corner in Wat Bo Village
 
-Wat Bo Village sits on the east bank of the Siem Reap River, an easy tuk-tuk ride from Pub Street or the Old Market, generally short enough that drivers won't need much more than the street name and neighbourhood to place it.
+Dialogue 26 stands at 26 Wat Bo Road, on the corner where it meets Street 26 in Siem Reap's Wat Bo Village.
 
-Because this is a newly trending address rather than an established institution, don't assume walk-in ease at night. Speakeasy-format bars often work on limited seating or a soft reservation system precisely to protect the atmosphere they're selling.
-
-- Call ahead or check their social channels for the night's hours before heading over
-- Ask your tuk-tuk driver for "Street 26, Wat Bo" rather than the venue name alone, since new openings take time to register with local drivers
-- If arriving for brunch, note that café hours and bar hours are separate windows, not one continuous open
-
-## Reading the room: café by day, bar by night
-
-The split identity is worth understanding before you arrive, because showing up expecting one mode and finding the other is the easiest way to be disappointed.
-
-Daytime Dialogue 26 is built for lingering: laptops, conversation, the unhurried pace typical of Southeast Asian café culture where nobody rushes your table. Night mode trades that for the choreography of a cocktail bar built around a concept, the sort of place where the entrance itself and the first pour are part of the pitch.
-
-If you only have one window in your schedule, pick based on mood rather than convenience. Brunch suits a slow first half of the day before temple visits; the bar suits an evening when Pub Street's volume feels like too much.
-
-## Ordering and etiquette on Street 26
-
-Cambodia runs increasingly cashless in tourist-facing venues, and a concept bar in a trending neighbourhood is a safe bet to accept cards, but carry small riel or dollar notes as backup since new openings can have inconsistent card readers.
-
-Tipping isn't compulsory but rounding up or leaving a small note is standard practice at Siem Reap's café and bar scene, appreciated rather than expected.
-
-Because exact menus and prices for a recently opened venue change quickly, don't lock in specific dish or drink expectations in advance. Ask staff what's currently on when you sit down, and treat the visit as exploratory rather than scripted, which suits the neighbourhood's whole appeal anyway.
-
-## Building it into a Siem Reap day
-
-Pair Street 26 with a broader Wat Bo wander rather than a single dedicated trip. Walk the side streets near the pagoda that gives the village its name, note which shopfronts are new, and let Dialogue 26 be one stop among several rather than the whole excursion.
-
-Given how fast this pocket of the city is filling in, the specific lineup of cafés and bars on the street a year from now may look different from today. That's part of the appeal of visiting while it's still forming.
+In October 2022 Time Out ranked Wat Bo Village third on its annual list of the world's coolest neighbourhoods. No other neighbourhood in Asia placed higher that year.

@@ -1,25 +1,25 @@
 ---
 title: 'Metro Hassakan: Phnom Penh Travel Guide'
-description: Metro Hassakan is a Riverside restaurant-bar in Phnom Penh. By day it serves Asian fusion tapas, and at night it turns into a cocktail bar known for its drinks, wine selection and skyline views.
+description: Metro Hassakan in Phnom Penh serves Asian fusion small plates and cocktails with river views from the dining room and patio. Book online for up to 20.
 country: Cambodia
 region: Phnom Penh
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - phnom penh
-  - new & trending
-quickAnswer: Metro Hassakan is a Riverside restaurant-bar in Phnom Penh. By day it serves Asian fusion tapas, and at night it turns into a cocktail bar known for its drinks, wine selection and skyline views. Come for shared plates in the late afternoon and stay on for drinks. Check opening hours and booking policies before you go.
+  - local restaurant
+quickAnswer: Metro Hassakan serves Asian fusion small plates and cocktails at number 271, on the corner of Street 148 and Sisowath Quay in Phnom Penh. You can see the river through the full-height windows or from the patio that wraps around the restaurant. Choose Metro Hassakan on the group’s online reservation form, which accepts parties of up to 20.
 faq:
-  - q: Where is Metro Hassakan in Phnom Penh?
-    a: It's in the Riverside area on Sisowath Quay, along the Tonle Sap. The Royal Palace, the National Museum and Wat Ounalom are all within walking distance.
-  - q: Is Metro Hassakan a restaurant or a bar?
-    a: Both. In the day it serves Asian fusion tapas, and at night it runs as a cocktail bar known for its cocktails, wine selection and skyline views.
-  - q: Do I need a reservation?
-    a: Before an evening visit, ask the venue whether you need a reservation, especially on weekends or with a group, and check the current opening hours too.
-  - q: How do I get there?
-    a: Book a tuk-tuk or car on PassApp or Grab so the fare is set before you leave. If you're staying on Riverside, walk along the Sisowath Quay promenade.
-  - q: What should I wear?
-    a: Smart casual. The evening crowd is stylish, so trade beachwear and flip-flops for something you'd wear to dinner.
+  - q: Where exactly is Metro Hassakan?
+    a: At number 271 on the corner of Street 148 and Sisowath Quay, on Phnom Penh’s riverfront.
+  - q: Do I need to sit outside for a river view?
+    a: No. The dining room has floor-to-ceiling windows facing the river, and the patio wraps around the restaurant.
+  - q: What food and drinks does it serve?
+    a: Asian fusion dishes come in small portions. There are cocktails and a broad selection of wines, and you can have drinks indoors or out.
+  - q: How do I book for a group?
+    a: Select Metro Hassakan on the restaurant group’s online form. The party-size options go up to 20 people.
+  - q: Can I mention a birthday when I book?
+    a: Yes. The booking form has separate options for a birthday and a wedding anniversary.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/23615182_3zSh9bUGPvasgvZxgZjsaWiyxwtnokOBRuA5TN65yM4.jpg
@@ -29,60 +29,47 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
+place:
+  id: ChIJm_sQ10hRCTERWw4WR2mi2Vs
+  name: Metro Hassakan
+  address: House 271, Corner street 148, Preah Sisowath Quay Phnom Penh, Phnom Penh 12204, Cambodia
+  rating: 4.4
+  userRatingsTotal: 552
+  googleMapsUrl: https://maps.google.com/?cid=6618499700445548123&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 11.5699192
+  lng: 104.92994589999999
+  priceLevel: 2
+  phone: +855 92 776 551
+  openingHours:
+    - 'Monday: 11:00 AM – 11:30 PM'
+    - 'Tuesday: 11:00 AM – 11:30 PM'
+    - 'Wednesday: 11:00 AM – 11:30 PM'
+    - 'Thursday: 11:00 AM – 11:30 PM'
+    - 'Friday: 11:00 AM – 11:30 PM'
+    - 'Saturday: 11:30 AM – 11:30 PM'
+    - 'Sunday: Closed'
 ---
 
-Sisowath Quay is Phnom Penh's long riverfront promenade. Traffic runs along one side and the Tonle Sap moves slowly on the other. Metro Hassakan is on this stretch, and it works as two places under one name. In daylight it's a restaurant built around Asian fusion tapas. After dark it becomes a cocktail bar for people who dressed up a little.
+Metro Hassakan overlooks the river from the corner of Street 148 and Sisowath Quay, at number 271 on Phnom Penh’s riverfront. Floor-to-ceiling windows give diners an unobstructed view of the river. The outdoor patio wraps around the restaurant.
 
-## One room, two moods
+## Small plates and cocktails by the river
 
-**The format shapes your visit.** Daytime and evening at Metro Hassakan suit different plans, so pick your hour before you pick your outfit.
+Metro Hassakan serves Asian fusion small plates. If you’re sharing, order several dishes for the table. The drinks list includes cocktails and a wide selection of wines.
 
-Daytime is the tapas service. Small Asian fusion plates arrive to share, and the table fills up as you keep ordering. This is the better slot if eating is the point. Come with two or three people so you can try more of the menu.
+You can have a drink in the dining room or out on the patio. The restaurant describes the atmosphere as casual and counts Cambodian families among its guests.
 
-Night is when the reputation kicks in. The cocktail list and wine selection are the main draw, and the skyline views do the rest. The crowd is a mix of stylish locals and visitors, which says something about its pull in a city with plenty of riverfront bars.
+## Booking the right Metro
 
-## Eating the tapas way
+Metropolitan Restaurants uses one online reservation form for its two Phnom Penh restaurants, Metro Hassakan and Metro Azura. For the restaurant on Sisowath Quay, select Metro Hassakan in the restaurant field.
 
-**Order in rounds.** That's how small-plates dining works best. Start with a few dishes, see what lands, then add more instead of ordering everything at once.
+The party-size menu lets you select up to 20 people. Under the occasion, choose “Birthday” or “Wedding Anniversary” if you’re celebrating, or “Just Dining” for a regular meal.
 
-A few practical points for the table:
+You can contact Metro Hassakan directly by phone.
 
-- **Share by default.** Plates are meant for the middle of the table, not one per person.
-- **Ask what's new.** This is a trending spot, and fusion menus at places like this tend to change. Staff can point you to what's current.
-- **Pair as you go.** With a wine list this strong, ask for a glass that suits the next round rather than committing to a bottle early.
+## The corner of Street 148 and Sisowath Quay
 
-The menu at the restaurant is the only reliable source for dishes and prices.
+The street number is 271. The restaurant occupies the corner where Street 148 meets Sisowath Quay, with the windows and outdoor seating looking onto the river. The Royal Palace is about 600 metres to the south.
 
-## When the bar takes over
-
-**Evening is a different room.** Once the restaurant turns into a cocktail bar, people talk over glasses rather than plates, and the views become part of the evening.
-
-Order a cocktail first, since that's what the bar is best known for. Then move to the wine selection if you're staying a while. Phnom Penh's skyline has filled in fast over the past decade. Watching it light up from the river side is one of the clearest ways to see how much the city has changed.
-
-## Finding it on Riverside
-
-**Riverside is easy to reach.** It's also one of the most walkable parts of the city. Metro Hassakan is on Sisowath Quay, the road that follows the Tonle Sap through the historic centre.
-
-- **Tuk-tuk or rickshaw by app:** PassApp and Grab both work in Phnom Penh. Using an app fixes the fare before you set off, which saves haggling.
-- **On foot:** from most Riverside guesthouses and hotels, the promenade itself is the simplest route.
-
-The neighbourhood fills out an evening well. The Royal Palace and the National Museum of Cambodia are a short walk south. Wat Ounalom, the seat of Cambodian Buddhism's head monk, is nearby on the quay. Further north along the river is the Phsar Reatrey night market.
-
-## Booking, paying and dressing for Metro Hassakan
-
-**Plan ahead for evenings.** Bars this popular on Riverside can fill up on weekend nights. If you want a particular table or a bigger group, contact the venue first. Check opening hours before you set out.
-
-How a night here usually works:
-
-- **Currency:** Cambodia runs on two currencies. US dollars are used everywhere, and small change often comes back in Cambodian riel. Keep a few riel notes for tuk-tuk drivers afterwards.
-- **Cards:** Card payment is common at upscale venues like this, but ask before you assume, especially for small bills.
-- **Tipping:** Tips aren't required in Cambodia, but people appreciate them. Leaving the riel change or rounding up is normal.
-- **Dress:** Smart casual fits the crowd. Swap beach-town flip-flops and singlets for something you'd wear to dinner.
-
-At the end of the night, ask staff to help you book a ride on PassApp or Grab. It's easier than flagging a tuk-tuk on the busy quay.
-
-## Building a Riverside evening around it
-
-**Timing does most of the work.** One easy plan is to visit the Royal Palace or National Museum in the afternoon. Walk the promenade as the light drops, then sit down at Metro Hassakan for tapas. Stay for cocktails once the bar takes over.
-
-Give it at least two hours if you're doing both services, and more if the wine list holds you. If you only have one free evening on Riverside, this is a good way to see the city's newer side next to its oldest landmarks.
+Metro Hassakan was formerly called Cafe Metro. According to TAO Riverside Residence, the restaurant has been a place to eat and drink on Phnom Penh’s riverfront since 2006.

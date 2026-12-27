@@ -1,64 +1,41 @@
 ---
 lang: es
 slug: milan-la-latteria
-srcHash: 'a29633c8e2bf'
+srcHash: '38f6fc2b8cba'
 title: 'La Latteria: guía de viaje de Milán'
-description: La Latteria es una diminuta trattoria de pasta de Milán que no admite reservas.
-quickAnswer: 'La Latteria es una diminuta trattoria de pasta de Milán que no admite reservas. Sus dueños de siempre, Maria y Arturo, se vieron obligados a cerrarla en 2023, y en 2025 Vittoria Loro Piana la salvó del cierre definitivo. No tiene página web, ni redes sociales, ni teléfono para reservar: se presenta usted allí, espera su turno y se acomoda como puede en alguna de sus contadas mesas. Si quiere tener alguna posibilidad de sentarse sin esperar demasiado, vaya temprano y entre semana.'
+description: La Latteria, en el barrio milanés de Brera, sirve espaguetis con limón y guindilla verde junto al antiguo mostrador de lechería. Unas 30 plazas, sin reservas.
+quickAnswer: La Latteria es un pequeño restaurante de cocina milanesa en el 24 de Via San Marco, en Brera, a unos seis minutos a pie de la estación de Moscova. En enero de 2026 servía espaguetis con limón y guindilla verde fresca y huevos poco cuajados con huevas curadas. No admite reservas y es habitual tener que hacer cola.
 faq:
-  - q: ¿Hace falta reservar en La Latteria?
-    a: No, La Latteria no admite reservas. Hay que presentarse y esperar a que quede una mesa libre, así que tendrá más posibilidades si llega temprano para el almuerzo o justo a la hora en que empiezan las cenas.
-  - q: ¿Dónde se encuentra exactamente La Latteria?
-    a: Está en Milán, en un entorno de barrio residencial. Como no tiene página web oficial ni redes sociales, confirme la dirección actual con su hotel o con algún contacto local antes de ir.
-  - q: ¿Qué conviene pedir?
-    a: La pasta con jalapeño y ralladura de limón destaca y merece la pena probarla. Por lo demás, no espere una carta extensa, sino una oferta breve que depende de la cocina. Pregunte qué es lo mejor de ese día.
-  - q: ¿Es La Latteria el mismo restaurante que cerró en 2023?
-    a: Sí. Es el mismo local, con los mismos dueños de siempre, Maria y Arturo, que vuelven a llevarlo desde que Vittoria Loro Piana intervino para reabrirlo en 2025.
-  - q: ¿Cuánto tiempo debo reservarme para la visita?
-    a: 'Dado lo pequeño del comedor y que no se admiten reservas, cuente con esperar antes de sentarse y, después, con una comida bastante ágil: en un espacio tan reducido las mesas rotan rápido.'
+  - q: ¿Dónde está exactamente La Latteria?
+    a: En el 24 de Via San Marco, en el barrio milanés de Brera. La estación de Moscova queda a unos seis minutos a pie.
+  - q: ¿Se puede reservar mesa?
+    a: No. En enero de 2026, The Infatuation indicó que no admitían reservas y, en abril, Country Life advirtió de las colas.
+  - q: ¿Qué llevan los espaguetis al limón?
+    a: En enero de 2026 los preparaban con limón, guindilla verde fresca y piel de limón marinada.
+  - q: ¿Qué puedo pedir aparte de pasta?
+    a: En enero de 2026 había huevos poco cuajados al horno con mantequilla y huevas curadas, sopa toscana de garbanzos y pastel de carne con puré.
+  - q: ¿Cuándo volvió a abrir el restaurante?
+    a: El 5 de noviembre de 2024. Vittoria Loro Piana compró el negocio y los anteriores propietarios, Maria y Arturo Maggi, volvieron para ayudar al equipo.
 ---
 
-## Por qué La Latteria es importante
+La Latteria conserva el antiguo mostrador de lechería. El pequeño restaurante de Via San Marco conservó los azulejos blancos y azules y los muebles de estilo milanés antiguo cuando volvió a abrir el 5 de noviembre de 2024. En enero de 2026, Vogue Italia calculaba que en el comedor cabían unas 30 personas.
 
-Cuando este restaurante cerró, Milán lo lloró de verdad. La Latteria no es ninguna novedad. Ocupa una antigua lechería no mucho más grande que una caja de zapatos (de ahí su nombre, que significa literalmente «la lechería»). Durante décadas, Maria y Arturo dieron de comer en ella a la gente de las mismas calles, hasta que en 2023 bajaron la persiana y el barrio entero se lamentó.
+## La cola de Via San Marco
 
-Lo que convierte su historia en algo digno de conocer antes de ir es el rescate. Vittoria Loro Piana, miembro de la célebre dinastía milanesa de la moda, decidió intervenir y la reabrió en 2025. Maria y Arturo siguen al frente de la cocina y de la barra. El alma del local no ha cambiado en absoluto; sencillamente, no ha desaparecido.
+El restaurante está en el 24 de Via San Marco, en Brera. A pie se tarda unos seis minutos desde Moscova, en la línea 2 del metro, y unos siete desde Turati, en la línea 3.
 
-## Qué encontrará al llegar
+Planee la visita entre semana. En enero de 2026, Vogue Italia y The Infatuation indicaron que La Latteria cerraba los fines de semana y no admitía reservas. En abril, Country Life aconsejó prever tiempo para hacer cola.
 
-El comedor es tan pequeño que enseguida se dará cuenta de lo pocas que son las mesas. Cuente con estar codo con codo con los demás comensales y con un encanto hecho de piezas desparejadas, no de refinamiento. La carta gira en torno a una pasta sencilla y segura de sí misma.
+## Espaguetis al limón y huevos con huevas curadas
 
-Hay un plato que conviene conocer por su nombre: la pasta con jalapeño y ralladura de limón. Esta combinación picante y fresca se ha convertido casi en la seña de identidad de la casa. Por lo demás, no espere una larga carta impresa. Aquí se cocina lo que se sabe cocinar bien, sin perseguir modas.
+La carta cambia a diario. Una de las especialidades son los espaguetis con limón y guindilla verde fresca. En enero de 2026, Vogue Italia señaló que también llevan piel de limón marinada. Ese mismo mes, The Infatuation describió otra especialidad de la casa, los huevos al horno con mantequilla, poco cuajados y con botarga por encima.
 
-Tampoco encontrará una cuenta en redes sociales donde ver fotos de antemano ni un sistema de reservas en línea. Esa ausencia forma parte de la personalidad del lugar; no es ningún descuido.
+- **Verduras de temporada:** puntarelle aliñadas con anchoas o calabacines con mostaza y aceite de oliva.
+- **Sopa y arroz:** sopa toscana de garbanzos o arroz integral con coliflor, piñones y pasas.
+- **Carne:** pastel de carne al estilo de Artusi con puré.
 
-## Cómo llegar
+## Los Maggi y el cambio de propietarios
 
-La Latteria se encuentra en Milán, en una de esas calles tranquilas de aire residencial que la convirtieron en una institución del barrio mucho antes de que diera que hablar en toda la ciudad. Como no cuenta con página web oficial ni canal de reservas, lo más sensato es pedir la dirección actual y las calles que la cruzan al conserje de su hotel o a algún conocido que viva en Milán antes de ponerse en camino.
+La Latteria se fundó en los años sesenta. Maria y Arturo Maggi asumieron la dirección en 1965 y se jubilaron casi seis décadas después. El restaurante cerró en diciembre de 2023.
 
-Datos como la manzana exacta o la parada de tranvía más cercana pueden cambiar mientras el restaurante se asienta tras su reapertura.
-
-Más que como el destino único de una excursión, plantéese la visita como una parada dentro de un día de paseo por el centro de Milán.
-
-## Cuándo ir
-
-Al no admitir reservas, elegir bien el momento lo es todo. Un restaurante tan comentado, sin reservas y con un comedor tan reducido se llena enseguida, sobre todo en el horario habitual de cena italiano, a partir de las 8pm.
-
-Si quiere esperar lo menos posible, procure llegar a la hora de un almuerzo temprano o justo al comienzo del servicio de cenas. Para quien se presenta sin más, los fines de semana son más arriesgados que los días laborables, por la sencilla razón de que tanto los milaneses como los visitantes conocen ya la historia de su regreso.
-
-Antes de ir, compruebe qué días y en qué horario abre. Un restaurante que ha reabierto hace tan poco quizá todavía esté ajustando su calendario.
-
-## Cómo visitarlo como un milanés
-
-Aquí el método consiste, literalmente, en presentarse sin aviso y esperar. Llamar antes no sirve para saltarse la cola. Llegue con hambre y sin prisas, y considere la espera como parte de la experiencia y no como una molestia.
-
-Algunas costumbres prácticas le serán de ayuda:
-
-- Vaya fuera de las horas punta: a un almuerzo temprano o justo cuando empiezan las cenas.
-- Lleve algo de efectivo por si acaso. Las pequeñas trattorias familiares de Milán a veces aceptan pocas formas de pago con tarjeta, aunque conviene confirmarlo en el propio local.
-- No cuente con una carta en inglés ni con largas explicaciones. Pida algo sencillo, fíese de la cocina y pregunte a quien le atienda qué es lo mejor de ese día.
-- Una vez sentado, disfrute sin prisas, pero sin entretenerse demasiado. En un comedor de este tamaño las mesas rotan rápido, y quedarse varias horas de sobremesa no forma parte del ritmo local.
-
-El mayor error de los visitantes es dar por hecho que pueden reservar solo porque el sitio es famoso. Aquí la fama no cambia nada: todo el mundo hace cola igual. A los milaneses eso les parece justo, y es parte de lo que hace que La Latteria parezca la misma de siempre a pesar de todo lo que ha vivido.
-
-Vaya preparado para la cercanía, no para el espectáculo: un puñado de mesas, una cocina que casi puede tocarse con la mano y una comida que explica a la perfección por qué Milán se negó a que este lugar siguiera cerrado.
+Vittoria Loro Piana compró el negocio y pidió al matrimonio que volviera para ayudar al equipo durante el traspaso. El mostrador de la lechería se conservó junto con el mobiliario.

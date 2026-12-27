@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: paju-dora-observatory
-srcHash: 'd269bf3c5b1b'
+srcHash: '4bd66fddd759'
 title: 'Observatorio de Dora: guía de viaje de Paju (4.5★)'
 description: 'En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. 4.5★ (4,594 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. Solo se llega en una visita de seguridad organizada a la DMZ desde Imjingak, y es imprescindible llevar el pasaporte. Abre de martes a domingo de 9am a 5pm y cierra los lunes. La franja más tranquila suele ser la de 9am a 10am; los fines de semana, entre las 11am y las 4pm, hay más afluencia.
+quickAnswer: En lo alto de una colina de Paju, dentro de la Zona de Control Civil, el Observatorio de Dora permite asomarse a Corea del Norte por encima de la DMZ. Solo se llega en una visita organizada a la DMZ desde Imjingak o Seúl, y es imprescindible llevar un documento de identidad en vigor. Abre de martes a domingo de 10am a 5pm y cierra los lunes. Las visitas a primera hora entre semana suelen ser más tranquilas. La mayor afluencia se registra los fines de semana de 11am a 4pm.
 faq:
   - q: ¿Se puede visitar el Observatorio de Dora sin ir en una excursión?
-    a: No. Al encontrarse dentro de la Zona de Control Civil, más allá del control del Puente de la Unificación, solo se accede con una visita de seguridad a la DMZ debidamente registrada. Estas visitas salen de Imjingak, en Paju, aunque también hay excursiones de un día desde Seúl. No olvide el pasaporte, ya que se revisa en el control.
+    a: No. Al encontrarse dentro de la Zona de Control Civil, más allá del control del Puente de la Unificación, solo se accede con una visita de seguridad a la DMZ debidamente registrada. Estas visitas salen de Imjingak, en Paju, aunque también hay excursiones de un día desde Seúl. Los visitantes extranjeros deben llevar el pasaporte, la tarjeta de registro de extranjero o una identificación militar estadounidense para presentarlos en el control.
   - q: ¿Cuál es el momento más tranquilo para visitar el Observatorio de Dora?
-    a: Tanto entre semana como en fin de semana, la franja de 9am a 10am suele ser la más tranquila. Conviene evitar los fines de semana de 11am a 4pm, cuando el mirador registra la mayor afluencia. Cierra los lunes.
+    a: De martes a viernes, las visitas a primera hora son las que le permiten disponer de más espacio junto a la barandilla. Conviene evitar los fines de semana de 11am a 4pm, cuando el mirador registra la mayor afluencia. El observatorio abre de martes a domingo de 10am a 5pm y cierra los lunes. Tampoco hay visitas los festivos que caen entre semana, el día del Año Nuevo lunar ni el día de Chuseok. En Imjingak, compre o recoja su entrada para la visita entre las 9am y las 2:30pm.
   - q: ¿De verdad se ve Corea del Norte desde el Observatorio de Dora?
     a: Sí. Con los prismáticos de pago se distinguen Kijong-dong y su enorme mástil, el Complejo Industrial de Kaesong, hoy cerrado, y, en los días despejados, la ciudad de Kaesong. Como la bruma puede reducir mucho la visibilidad, lo ideal es una mañana clara.
   - q: ¿Se pueden hacer fotos en el Observatorio de Dora?
-    a: El ejército controla la fotografía y las normas han ido cambiando con los años. Atienda ese día a las indicaciones de los soldados y del guía, y dé por hecho que no se permitirán primeros planos de posiciones militares.
+    a: No. Está prohibido hacer fotos y grabar vídeos durante todo el recorrido de la visita por la paz en la DMZ.
   - q: ¿Qué más hay en los alrededores?
     a: La mayoría de las excursiones combinan el observatorio con el Tercer Túnel de Infiltración, la estación de Dorasan e Imjingak con el parque Peace Nuri. Calcule aproximadamente media jornada si parte de Imjingak, o el día entero si sale desde Seúl.
 ---
@@ -24,7 +24,7 @@ La escena transmite calma: arrozales, colinas bajas, alguna que otra carretera y
 
 ## Qué se ve desde el mirador
 
-Empiece por la plataforma orientada al frente. La reseña editorial lo describe como un puesto de observación en lo alto de una colina con prismáticos de pago, y es hacia ellos adonde todo el mundo se dirige primero. Están instalados en fila a lo largo de la barandilla, apuntando al norte.
+Empiece por la plataforma orientada al frente. Todo el mundo se dirige primero a los prismáticos de pago. Están instalados en fila a lo largo de la barandilla, apuntando al norte.
 
 A través de las lentes, intente localizar lo siguiente:
 
@@ -50,13 +50,13 @@ Hay dos formas habituales de llegar:
 - **Desde Imjingak, en Paju**: los autobuses de las visitas de seguridad a la DMZ salen de la zona de Imjingak y del parque Peace Nuri. La estación de tren más cercana es Imjingang, a unos 10 minutos a pie. Desde Munsan, donde termina la línea Gyeongui–Jungang procedente de Seúl, solo circulan unos pocos trenes lanzadera al día hasta Imjingang, así que conviene consultar los horarios antes de salir.
 - **Desde Seúl**: las excursiones de un día recogen a los viajeros en la ciudad e incluyen en el paquete los trámites del control.
 
-Lleve el **pasaporte**. Los soldados lo revisan en el control y, sin él, no podrá pasar. Siempre que sea posible, reserve con antelación, porque las plazas son limitadas.
+Lleve un **documento de identidad en vigor**. Los visitantes extranjeros pueden presentar en el control el pasaporte, la tarjeta de registro de extranjero o una identificación militar estadounidense. Siempre que sea posible, reserve con antelación, porque las plazas son limitadas. En Imjingak, compre o recoja su entrada para la visita entre las 9am y las 2:30pm, ya que la venta puede terminar antes si se agotan las plazas.
 
 ## Cuándo subir a la colina
 
-El horario marca los límites de cualquier excursión. El observatorio abre de martes a domingo de 9:00am a 5:00pm y **cierra los lunes**. Como los enclaves fronterizos modifican su horario según la temporada y en algunos días festivos, consulte con su operador el horario vigente ese mes.
+El horario marca los límites de cualquier excursión. El observatorio abre de martes a domingo de 10:00am a 5:00pm y **cierra los lunes**. Tampoco hay visitas los festivos que caen entre semana, el día del Año Nuevo lunar ni el día de Chuseok, aunque normalmente sí las hay los demás días de ambos periodos festivos.
 
-Las previsiones de afluencia facilitan la elección. La franja más tranquila suele ser la de **9am a 10am**, tanto entre semana como en fin de semana. Conviene evitar los fines de semana de **11am a 4pm**, cuando coinciden los autocares y la fila de prismáticos se llena. Una excursión temprana en día laborable le garantiza más espacio junto a la barandilla.
+Las previsiones de afluencia facilitan la elección. Procure reservar una visita entre semana lo más cerca posible de la **apertura a las 10am**. Conviene evitar los fines de semana de **11am a 4pm**, cuando coinciden los autocares y la fila de prismáticos se llena. Una excursión temprana en día laborable le garantiza más espacio junto a la barandilla.
 
 Además, el acceso puede suspenderse con poca antelación si aumenta la tensión en la frontera o por otros motivos de seguridad. Confírmelo la víspera.
 
@@ -64,9 +64,9 @@ Además, el acceso puede suspenderse con poca antelación si aumenta la tensión
 
 En esta colina rigen normas militares, y deben cumplirse al pie de la letra.
 
-- **Fotografía**: es el ejército quien decide dónde y qué se puede fotografiar, y las normas han variado con los años. Siga ese día las indicaciones de los soldados y del guía, y dé por hecho que no se permitirán tomas con zoom de posiciones militares.
+- Está prohibido **hacer fotos y grabar vídeos** durante todo el recorrido de la visita por la paz en la DMZ.
 - **No se separe del grupo**: las excursiones siguen un horario muy ajustado y los autobuses no esperan.
-- **No señale ni haga gestos** hacia el Norte, y evite las payasadas para las fotos junto a la barandilla.
+- **No señale ni haga gestos** hacia el Norte y evite las payasadas junto a la barandilla.
 - **Vista con decoro**: en algunas visitas a la DMZ, la ropa rota o demasiado informal puede valerle una llamada de atención.
 - **Lleve monedas coreanas** en el bolsillo para los prismáticos de pago. Así se ahorrará la cola de la máquina de cambio cuando haya mucha gente.
 
@@ -80,8 +80,8 @@ Pocos acuden solo por el observatorio. La mayoría de las visitas de seguridad l
 - **La estación de Dorasan**, última parada de la línea en dirección norte. Sus carteles indican el camino a Pionyang y los andenes están casi siempre vacíos.
 - **Imjingak y el parque Peace Nuri**, de nuevo al otro lado del río. Las cintas atadas a las vallas, el Puente de la Libertad y las amplias praderas marcan el punto donde empiezan y terminan casi todas las excursiones.
 
-Calcule media jornada para el recorrido completo desde Imjingak y el día entero si sale de Seúl. En el propio observatorio, la parada guiada suele dar tiempo suficiente para usar los prismáticos, escuchar las explicaciones y hacer algunas fotos.
+Calcule media jornada para el recorrido completo desde Imjingak y el día entero si sale de Seúl. En el propio observatorio, la parada guiada suele dar tiempo suficiente para usar los prismáticos y escuchar las explicaciones.
 
 ## Antes de subir al autobús
 
-Viaje ligero de equipaje y, más que la lluvia, consulte en el pronóstico si habrá bruma. Una chaqueta ligera resulta útil en la cima, expuesta a un viento más fuerte que el del valle. Recuerde lo esencial: pasaporte, una excursión reservada para cualquier día que no sea lunes y, si es posible, un horario temprano. Corea del Norte es la misma para todos, pero se ve mucho mejor desde la primera fila de prismáticos.
+Viaje ligero de equipaje y, más que la lluvia, consulte en el pronóstico si habrá bruma. Una chaqueta ligera resulta útil en la cima, expuesta a un viento más fuerte que el del valle. Recuerde llevar un documento de identidad en vigor y reservar la excursión para un día en que se realice, a primera hora si es posible. Corea del Norte es la misma para todos, pero se ve mucho mejor desde la primera fila de prismáticos.

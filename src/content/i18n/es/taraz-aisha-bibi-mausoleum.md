@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taraz-aisha-bibi-mausoleum
-srcHash: 'd987856b41c8'
+srcHash: '82c2f04bf776'
 title: 'Mausoleo de Aisha Bibi: guía de viaje de Taraz (4.7★)'
 description: El mausoleo de Aisha Bibi se encuentra en la aldea homónima, a unos 18 km al oeste del centro de Taraz, y la forma más cómoda de llegar es en taxi. Con 4.7★ (1,300 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: A unos 18 km al oeste del centro de Taraz, en la aldea de Aisha Bibi, se alza este mausoleo, al que se llega con mayor comodidad en taxi. Se trata de una pequeña tumba medieval de época karajánida cuyos muros están revestidos por completo de placas de terracota tallada. Abre todos los días de 9am–6pm, y basta una hora para recorrerlo junto con el vecino mausoleo de Babaji Khatun.
+quickAnswer: A unos 18 km al oeste del centro de Taraz, en la aldea de Aisha Bibi, se alza este mausoleo, al que se llega con mayor comodidad en taxi. Se trata de una pequeña tumba medieval de época karajánida cuyos muros exteriores están revestidos de placas de terracota tallada. Abre todos los días de 9am–6pm, y basta una hora para recorrerlo junto con el vecino mausoleo de Babaji Khatun.
 faq:
   - q: ¿Cómo se llega al mausoleo de Aisha Bibi desde Taraz?
     a: Se encuentra en la aldea de Aisha Bibi, a unos 18 km al oeste del centro de Taraz, en la carretera que va hacia Shymkent. Lo más sencillo es tomar un taxi o pedir un coche por aplicación. Como en la aldea escasean los vehículos, conviene acordar con el conductor el viaje de vuelta o un tiempo de espera.
@@ -18,7 +18,7 @@ faq:
     a: En el mismo recinto se encuentra el mausoleo de Babaji Khatun. Ya de regreso en Taraz, pueden visitarse los mausoleos de Karakhan y de Dauitbek, el antiguo asentamiento de Taraz y el Museo Regional de Zhambyl.
 ---
 
-## Muros de arcilla tallada
+## Muros revestidos de arcilla tallada
 
 Las tumbas de semejante antigüedad suelen ser de ladrillo liso, pero esta es la excepción. Toda la superficie exterior de Aisha Bibi está revestida de placas de terracota tallada, encajadas con tal precisión que los muros parecen bordados más que construidos. De cerca se distinguen decenas de motivos geométricos y florales diferentes, y cada pieza fue cortada a mano.
 

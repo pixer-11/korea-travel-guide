@@ -1,25 +1,25 @@
 ---
 title: 'Moonrock Cafe: Tainan Travel Guide'
-description: Moonrock Cafe is a chic, dimly lit cocktail bar in Tainan, Taiwan.
+description: Moonrock is a cocktail bar in a converted house about six minutes on foot from Tainan station, with drinks based on classic recipes and local artists' work.
 country: Taiwan
 region: Tainan
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - tainan
-  - new & trending
-quickAnswer: 'Moonrock Cafe is a chic, dimly lit cocktail bar in Tainan, Taiwan. Despite the name, it is not a coffee stop: it made Asia''s 50 Best Bars 2026 and is known for a flame whisky with bacon flavour served alongside dishes like foie gras ravioli. Check its current hours and book ahead before you go, because recognition like that fills seats quickly.'
+  - local restaurant
+quickAnswer: Moonrock is a cocktail bar at No. 13, Alley 42, Lane 22, Chenggong Road, in Tainan's North District. It's about six minutes on foot from Tainan Railway Station. The bar pairs independent music with cocktails that take inspiration from local artists and friends. Book a table through Moonrock's dedicated inline page.
 faq:
-  - q: Is Moonrock Cafe in Tainan a coffee shop?
-    a: No. Despite the name, it is a chic, dimly lit cocktail bar, recognised in Asia's 50 Best Bars 2026.
-  - q: Do I need a reservation?
-    a: Book if you can, especially on weekends. Taiwanese cocktail bars usually take bookings through their official Instagram or Facebook pages, so message ahead and confirm hours at the same time.
-  - q: What should I order at Moonrock Cafe?
-    a: Its best-known drink is the flame whisky with bacon flavour. On the food side, the foie gras ravioli is a signature. Ask staff what is currently on the menu, as cocktail lists change.
-  - q: How do I get there from Tainan's high-speed rail station?
-    a: HSR Tainan Station is in Guiren, outside the centre. Take the Shalun Line to Tainan Railway Station (about 25 minutes), then a taxi or Uber to the address listed on the bar's official pages.
-  - q: Should I tip at bars in Tainan?
-    a: Tipping is not customary in Taiwan. Upscale bars often add a service charge to the bill, so check the receipt instead of leaving extra.
+  - q: Is Moonrock a coffee shop or a bar?
+    a: The venue calls itself Moonrock and specialises in cocktails. It's in a converted house with independent music and a collection of carefully chosen objects.
+  - q: How do I find the entrance from Tainan Railway Station?
+    a: Allow about six minutes on foot. Look for Lane 22 off Chenggong Road, then Alley 42 within the lane. The bar is at No. 13.
+  - q: Which cocktails have unusual flavours?
+    a: In May 2026, ELLE described the smoky Sichuan pepper notes of Skillability and the gentle wasabi heat of Undercurrent. The 50 Discovery also describes a tequila drink called Monday Blue Cheese.
+  - q: Is there anything to eat with the drinks?
+    a: The 50 Discovery mentions Italian cured meats and French snails in garlic butter.
+  - q: How do I reserve a table?
+    a: Moonrock takes online bookings through its own page on inline.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/4492675_xvbOR9SJ96iIN4yK7OxK31uBR-VmH-nlsiSHoqm1gY0.jpg
@@ -29,37 +29,51 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ0RYVUJ13bjQRHTxc4fv1wBs
+  name: Moonrock
+  address: No. 13號, Alley 42, Lane 22, Chenggong Rd, Gongyuan Village, North District, Tainan City, Taiwan 704
+  rating: 4.6
+  userRatingsTotal: 1193
+  googleMapsUrl: https://maps.google.com/?cid=1999868696719014941&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 22.998893
+  lng: 120.2100379
+  priceLevel: 3
+  phone: +886 6 222 9528
+  openingHours:
+    - 'Monday: 8:00 PM – 2:00 AM'
+    - 'Tuesday: 8:00 PM – 2:00 AM'
+    - 'Wednesday: 8:00 PM – 2:00 AM'
+    - 'Thursday: 8:00 PM – 2:00 AM'
+    - 'Friday: 8:00 PM – 2:00 AM'
+    - 'Saturday: 8:00 PM – 2:00 AM'
+    - 'Sunday: 8:00 PM – 2:00 AM'
 ---
 
-## A bar hiding behind a café name
+At Moonrock, you can sip a cocktail with a hint of wasabi in a converted house in Tainan's North District. The 50 Discovery compares the interior to a Taiwanese tea house, with dark wood panelling, neutral walls and plenty of greenery.
 
-Ignore the word "cafe." Moonrock Cafe is a cocktail bar, and it was named in Asia's 50 Best Bars 2026. Most of Tainan's fame comes from breakfast beef soup and old temples. This place belongs to the city's night.
+## Cocktails inspired by friends and artists
 
-Inside, the lighting is low and the look is polished rather than rustic. Plan on sitting down for a proper round of drinks. This is not somewhere you drop into for a quick beer.
+Bartender Yi-Che Liao, known as A Liao, founded Moonrock in 2020 after working at TCRC and Bar Home. Some cocktails are based on classic recipes. Others are original creations inspired by local artists and friends.
 
-## What to order
+- **Gui Coffee (鬼咖啡)** was a house classic in ELLE's May 2026 guide to Tainan bars.
+- **Skillability (本事)** brings the aroma of smoke together with Sichuan pepper.
+- **Undercurrent (伏流)** has a delicate kick of wasabi.
 
-The drinks are inventive, and the kitchen gets as much attention as the bar. The two things people talk about most:
+The 50 Discovery describes a fourth cocktail, Monday Blue Cheese. It combines tequila with blue cheese, Chardonnay, tomato and basil.
 
-- **Flame whisky with bacon flavour**: the bar's best-known drink. Order it if you want the reason this place made the list.
-- **Foie gras ravioli**: a rich, plated dish, which tells you food here is more than bar snacks.
+## Food to go with the cocktails
 
-The menu changes, so ask the bartender what is current instead of arriving with a fixed list. Explain what you usually drink (smoky, citrus, low-alcohol) and let them steer you.
+The 50 Discovery mentions Italian cured meats and French snails cooked in garlic butter. In a separate account, local reviewer Jumpman described wontons filled with duck liver and served in chicken broth.
 
-## Booking, paying and the etiquette
+## Music, lighting and the bar's collection
 
-Taiwan's cocktail bars usually take reservations through their official Instagram or Facebook pages. Message ahead, especially on Friday and Saturday nights. Since the 2026 recognition, Moonrock Cafe draws drinkers who came to Tainan just for it.
+Moonrock combines independent music with a collection of carefully chosen objects. In its account of the 2026 rankings, The 50 highlights the way the bar uses music and lighting as part of its approach to cocktails.
 
-- **Tipping**: not customary in Taiwan. Upscale bars often add a service charge to the bill, so check before you add anything.
-- **Payment**: cards are common at bars like this but not guaranteed. Carry some cash as a backup.
-- **Smoking**: Taiwan bans smoking in indoor public venues, bars included. Smokers step outside.
-- **Language**: staff at serious cocktail bars usually handle English menus and orders. A "xièxie" (thank you) is still appreciated.
-- **Drinking age**: 18 in Taiwan. Bring ID if you look young.
+Moonrock came 42nd in Asia's 50 Best Bars in 2025. In 2026 it placed 67th on the extended list of bars ranked 51 to 100.
 
-## Fitting it into a Tainan evening
+## Two turns off Chenggong Road
 
-Eat street food first and save the bar for later. Tainan's snack culture is best before 9pm: try danzai noodles, milkfish soup and coffin bread. After that, a plate of foie gras ravioli works as a late supper rather than a full dinner.
-
-Get the address from the bar's own social pages. A map search for "Moonrock Cafe" can mix it up with daytime cafés. If you arrive by high-speed rail, you will land at HSR Tainan Station in Guiren, well outside the centre. The Shalun Line connects it to Tainan Railway Station in about 25 minutes.
-
-Scooters run Tainan, but Taiwan's drink-driving laws are strict and enforced. Take a taxi or Uber home, as both operate across the city. Check the bar's opening hours on its official pages before setting out.
+From Tainan Railway Station it's about six minutes on foot to the bar in North District. Turn off Chenggong Road into Lane 22, then follow Alley 42 to No. 13. The entrance is on the alley. For a table, use the bar's own reservation page on inline.

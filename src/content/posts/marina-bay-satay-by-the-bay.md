@@ -22,8 +22,7 @@ place:
   rating: 4
   userRatingsTotal: 6663
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1744317702721498302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1744317702721498302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: CLOSED_PERMANENTLY
   lat: 1.2821346
   lng: 103.86887279999999
@@ -60,6 +59,8 @@ faq:
 aiGenerated: true
 updatedDate: '2026-12-16'
 draft: true
+heldReason: closed
+heldFinal: 'Closed for good (Google: CLOSED_PERMANENTLY). Never publish.'
 ---
 
 ## Why go

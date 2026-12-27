@@ -76,6 +76,7 @@ faq:
     a: "Allow 1–1.5 hours for the climb from the station, time at the summit and the walk back down."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A hill you can see from the platform
@@ -91,7 +92,7 @@ The park is in Kasuga, Nishi Ward, and it's listed as open 24 hours. Short dayli
 Leave the station by its west side, the Shinkansen side, and you're already in Kasuga at the foot of the hill. From there, residential lanes turn into a road that rises steeply and keeps winding all the way up.
 
 - **On foot:** allow roughly 20–30 minutes up from the station, depending on your pace and the heat.
-- **By car or taxi:** the road to the top is narrow and twisting, so drive slowly and don't count on much space to park.
+- **By car or taxi:** the road to the top is narrow and twisting, so drive slowly and don't count on much space to park. The summit car park has restricted hours, so don't count on parking there at night.
 - **Footwear:** the gradient matters far more than the distance. Wear shoes with grip, especially after rain.
 
 There are no flat stretches where you can recover, so carry water in summer. Kumamoto's humid months make this short climb feel longer than it looks.

@@ -30,6 +30,7 @@ import { fetchPlaceReviewSignals } from './lib/places.mjs';
 import { clampBusynessInRaw } from './lib/busyness-clamp.mjs';
 import { officeHoursReason } from './lib/public-place-hours.mjs';
 import { noteArrived } from './lib/hours-recheck.mjs';
+import { holdAsClosed } from './lib/closed-hold.mjs';
 
 const DIR = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const ITINERARIES_DIR = fileURLToPath(new URL('../src/content/itineraries/', import.meta.url));
@@ -241,10 +242,10 @@ async function main() {
     if (raw.businessStatus && raw.businessStatus !== 'OPERATIONAL' && !isAlwaysVisitable(id)) {
       closed++;
       console.log(`  🚫 ${f}: ${raw.businessStatus} — quarantined (draft), not backfilled`);
-      if (APPLY && !/^draft:\s*true/m.test(t)) {
-        // 공용 편집기: 본문 코드예제의 `draft:` 를 대신 고치지 않고, 키가 없어도
-        // 프론트매터 맨 앞에 밀어 넣는 자리 다툼 없이 그냥 추가한다.
-        try { await writeFile(p, editFrontmatter(t, { draft: true }), 'utf8'); }
+      if (APPLY) {
+        // 사유와 상태를 함께 적는다(lib/closed-hold.mjs). 이미 초안이어도 적는다 —
+        // 사진을 기다리던 초안에 옛 OPERATIONAL 이 남으면 사진 순찰이 닫힌 곳을 올린다.
+        try { await writeFile(p, holdAsClosed(t, raw.businessStatus), 'utf8'); }
         catch (err) { console.log(`  ⚠️ ${f}: draft 플래그를 안전하게 못 세움 — ${err.message}`); }
       }
       continue;

@@ -21,27 +21,19 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/5e369fc1c4da680008e92654"
 place:
-  id: "ChIJi-dCtGJ7gzgRhXw4cWcuzWE"
-  name: "AUYL"
-  address: "улица Керей-Жанибек хандар 586, Almaty 050020, Kazakhstan"
+  id: ChIJi-dCtGJ7gzgRhXw4cWcuzWE
+  name: AUYL
+  address: улица Керей-Жанибек хандар 586, Almaty 050020, Kazakhstan
   rating: 4.7
   userRatingsTotal: 674
   priceLevel: 3
-  googleMapsUrl: "https://maps.google.com/?cid=7047340013720730757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=7047340013720730757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.162309
   lng: 77.05982700000001
-  phone: "+7 705 586 7711"
-  openingHours:
-    - "Monday: 12:00 PM – 12:00 AM"
-    - "Tuesday: 12:00 PM – 12:00 AM"
-    - "Wednesday: 12:00 PM – 12:00 AM"
-    - "Thursday: 12:00 PM – 12:00 AM"
-    - "Friday: 12:00 PM – 12:00 AM"
-    - "Saturday: 11:00 AM – 12:00 AM"
-    - "Sunday: 11:00 AM – 11:00 PM"
+  phone: +7 705 586 7711
   busyness:
-    updated: 2026-12-23
+    updated: 2026-12-23T00:00:00.000Z
     weekdayQuiet:
       - 21
       - 22
@@ -57,7 +49,16 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_45577a756357633477586852677a67374a477443642d694a496843"
+    venueId: ven_45577a756357633477586852677a67374a477443642d694a496843
+  openingHours:
+    - 'Monday: 12:00 PM – 12:00 AM'
+    - 'Tuesday: 12:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 PM – 12:00 AM'
+    - 'Friday: 12:00 PM – 1:00 AM'
+    - 'Saturday: 12:00 PM – 1:00 AM'
+    - 'Sunday: 12:00 PM – 12:00 AM'
+  hoursSource: https://auylrestaurant.com/
 tags:
   - "almaty"
   - "local restaurant"
@@ -66,7 +67,7 @@ faq:
   - q: When is the quietest time to visit AUYL?
     a: It's usually calmest from 9pm to 11pm, on weekdays and weekends. On Saturdays and Sundays, avoid 12pm to 8pm, the busiest stretch.
   - q: What are AUYL's opening hours?
-    a: It opens 12pm to midnight Monday to Friday, 11am to midnight on Saturday, and 11am to 11pm on Sunday. Check before you go, since hours can change.
+    a: It opens from noon to midnight Sunday to Thursday and from noon to 1am on Friday and Saturday.
   - q: How do I get to AUYL?
     a: Book a Yandex Go taxi and paste the Cyrillic address, улица Керей-Жанибек хандар 586, Almaty 050020. Check the pin lands on number 586.
   - q: Do I need a reservation?
@@ -75,6 +76,7 @@ faq:
     a: Check the bill for a service charge (обслуживание) first. If one is included, no extra tip is expected. If not, around ten percent is customary in Almaty.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A village name on a city street
@@ -93,15 +95,14 @@ Kazakh hospitality runs on generosity. Dishes tend to be meant for sharing, and 
 
 ## Hours and the timing that works
 
-The schedule currently looks like this:
+AUYL opens at noon every day.
 
-- **Monday to Friday:** 12pm to midnight
-- **Saturday:** 11am to midnight
-- **Sunday:** 11am to 11pm, an hour earlier than the rest of the week
+- **Sunday to Thursday:** noon to midnight
+- **Friday and Saturday:** noon to 1am
 
 The crowd forecast is unusually clear. It's quietest from 9pm to 11pm, on weekdays and weekends alike. Arriving around 9pm gets you the calmer room and still leaves time for a long meal before the kitchen winds down.
 
-Weekends are a different story. From 12pm to 8pm on Saturdays and Sundays it is at its busiest, and that is when you're most likely to wait or end up squeezed. On a Sunday, remember the 11pm close: get there by 9pm so you aren't rushed out.
+Weekends are a different story. From 12pm to 8pm on Saturdays and Sundays it is at its busiest, and that is when you're most likely to wait or end up squeezed. On a Sunday, get there by 9pm so you have plenty of time before the midnight close.
 
 ## Ordering, paying and booking in Almaty
 
@@ -123,4 +124,4 @@ Street numbers on long Almaty streets can run far apart. Check that the pin land
 
 Because AUYL is at its best late, use the daylight for something else. Almaty's big outdoor sights, such as Kok-Tobe hill or the Medeu valley road toward Shymbulak, take up an afternoon. You can be back in the city and showered before a 9pm table.
 
-On a weekend that order matters even more. Spend the busy 12pm–8pm stretch at the mountains or the Green Bazaar, then sit down once the lunch and early-dinner crowds have gone. You'll have the quieter room, an easier conversation with your server, and no queue at the door.
+On a weekend that order matters even more. Spend the busy 12pm–8pm stretch in the mountains or at the Green Bazaar, then sit down once the lunch and early-dinner crowds have gone. You'll have the quieter room, an easier conversation with your server, and no queue at the door.

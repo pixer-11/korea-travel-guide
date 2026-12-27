@@ -1,25 +1,25 @@
 ---
 title: 'Billie Jean: Busan Travel Guide'
-description: Billie Jean is a newly opened nightlife spot in Busan's Seomyeon district that runs as a stylish cocktail bar earlier in the evening and turns into a late-night club, and locals are already calling it one of the city's hottest clubs.
+description: Billie Jean in Busan's Seomyeon starts the evening as a lounge bar and turns into a nightclub after 10pm. The DJs play hip-hop, K-pop and Latin music.
 country: South Korea
 region: Busan
 category: trendy
 pubDate: '2026-10-04'
 tags:
   - busan
-  - new & trending
-quickAnswer: Billie Jean is a newly opened nightlife spot in Busan's Seomyeon district that runs as a stylish cocktail bar earlier in the evening and turns into a late-night club, and locals are already calling it one of the city's hottest clubs. Get there via Seomyeon Station (Busan Metro Lines 1 and 2). It is new and its schedule may still change, so confirm opening hours and reservation policy before you go.
+  - cocktail bar
+quickAnswer: Billie Jean is a lounge bar and nightclub in Seomyeon, Busan, in unit 203 on the second floor of the Judies Taehwa New Building, 61 Seojeon-ro 10beon-gil. After 10pm it becomes a nightclub, drawing local Koreans, foreign residents and travellers. The DJs play everything from hip-hop to Latin pop. For its 2025 Halloween party, the club offered booth reservations.
 faq:
-  - q: Where is Billie Jean in Busan?
-    a: It is in Seomyeon, Busan's main nightlife district in Busanjin-gu. The nearest station is Seomyeon Station, the transfer point for Busan Metro Lines 1 and 2. Search the name in Naver Map or KakaoMap for walking directions to the door.
-  - q: Is Billie Jean a bar or a club?
-    a: It's both. It runs as a stylish cocktail bar earlier in the evening, then turns into a late-night club. Ask the staff when the switch happens on the night you go.
-  - q: What are the opening hours and do I need a reservation?
-    a: The venue opened recently, so its hours may still change. Check its social media or message the venue directly to confirm hours and the reservation policy before you go.
-  - q: What should I bring to get in?
-    a: Bring your passport, because Korean clubs check ID and won't always accept foreign licences. Dress smart-casual and leave sportswear and flip-flops at the hotel.
-  - q: How do I get back to my hotel after the club?
-    a: The Busan Metro stops around midnight, so most people take a taxi home. Hail one on the main roads near Seomyeon Station or book one through the Kakao T app.
+  - q: Where exactly is Billie Jean in Seomyeon?
+    a: It's in unit 203 on the second floor of the Judies Taehwa New Building (쥬디스태화 신관), 61 Seojeon-ro 10beon-gil. Seomyeon station is on Busan Metro Lines 1 and 2.
+  - q: Can I go for a drink before the club gets going?
+    a: Yes. Billie Jean runs as a lounge bar and pub until 10pm, then switches to a nightclub. The bar serves cocktails, whisky and highballs.
+  - q: What sort of music do the DJs play?
+    a: The regular mix includes hip-hop, pop, K-pop and Latin music. The 2025 Halloween programme also listed electronic dance music.
+  - q: Can I reserve a booth?
+    a: The 2025 Halloween party announcement offered booth reservations for that event.
+  - q: How old do I have to be to buy alcohol?
+    a: In South Korea you can buy alcohol from 1 January of the year you turn 19, even if your birthday is in December. You may be asked for proof of age, so bring your passport.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/38788404_CpNiT26YfMV05tyR_Do6yeJ7dKrKpPLCVV9qYencl-M.jpg
@@ -29,48 +29,37 @@ heroImage:
   focus:
     x: 45
     'y': 30
+updatedDate: '2026-12-27'
+place:
+  id: ChIJw_qJHnDraDURcC2ma-wIoMA
+  name: Billie Jean Seomyeon
+  address: 2F, Unit 203, 61 Seojeon-ro 10beon-gil, Busanjin District, Busan, South Korea
+  rating: 4.8
+  userRatingsTotal: 473
+  googleMapsUrl: https://maps.google.com/?cid=13880103863067225456
+  businessStatus: OPERATIONAL
+  lat: 35.155262
+  lng: 129.060141
 ---
 
-## Two venues in one night
+Billie Jean in Seomyeon operates as a lounge bar and pub until 10pm, serving drinks such as highballs. After 10pm the same 330-square-metre space becomes a nightclub. The club says its guests include local Koreans, foreign residents and travellers.
 
-Billie Jean works in shifts. Earlier in the evening it is a stylish cocktail bar, a place to sit and talk with a drink. Later the music goes up and the same room becomes a late-night club.
+## From K-pop to Latin pop
 
-That split is the main reason to go. You can start with conversation and stay for the dancing without moving across Seomyeon at midnight. The place opened recently, and local word already puts it among Busan's hottest clubs. A reputation like that tends to bring bigger crowds as the weeks go on.
+Hip-hop and pop share the DJ programme with K-pop and Latin music. At the social gatherings held here, DJs also play Latin pop and hits from around the world. Behind the bar, the bartenders make cocktails and highballs and serve whisky.
 
-## Seomyeon after dark
+## Booths and fancy dress at Halloween
 
-Seomyeon is Busan's main downtown nightlife district. It sits in Busanjin-gu, between the old port area and the northern suburbs. The streets around Seomyeon Station fill with Korean barbecue restaurants, pojangmacha-style drinking tents, karaoke rooms and multi-storey bars, often stacked several to a building.
+For Halloween 2025, Billie Jean advertised a costume contest with prizes for the best outfits. The advertised DJ sets included hip-hop, pop, Latin pop and electronic dance music. The announcement also listed special Halloween cocktails and offered guests the option of reserving a booth for the party.
 
-This matters for planning. You will never be far from dinner or a second stop. Seomyeon Food Alley and Bujeon Market are both close for an early meal. The Jeonpo café street, a short walk away, is good for a late coffee before the bar fills up.
+Guests at the Christmas party from 24 to 26 December 2026 were asked to wear red. The programme included Christmas music, special DJ sets and a parade of champagne bottles. The bar served Christmas cocktails.
 
-## Finding the door
+## Buying alcohol in South Korea
 
-Seomyeon Station is the transfer point for Busan Metro Line 1 (orange) and Line 2 (green). That makes it one of the easiest stations in the city to reach from Haeundae, Nampo-dong or Busan Station. The underground shopping arcade has many numbered exits, so choose your exit before you surface.
+In South Korea you can buy alcohol from 1 January of the year you turn 19, even if your birthday falls at the end of December. Venues that exclude minors must check guests' ages and can ask for proof of age. If you're visiting from abroad, take your passport with you.
 
-Search "Billie Jean" in Naver Map or KakaoMap, which are far more accurate in Korea than Google Maps for walking directions. It is also worth trying the Korean spelling, 빌리진. Many Seomyeon bars sit on upper floors or in basements, so look up at the building signage as well as along the street.
+## Finding the Seomyeon branch
 
-## Reading the evening
+Searching for Billie Jean by name alone can take you to another venue at 22 Dalmaji-gil in Haeundae. For the Seomyeon branch, enter 61 Seojeon-ro 10beon-gil, Busanjin-gu.
 
-How your night goes depends mostly on when you arrive. These are the two modes the venue is known for:
-
-- **Earlier:** cocktail bar. Good for a date, a small group, or a drink after dinner while you can still hear each other.
-- **Late:** club. Louder and more crowded, the version of Billie Jean the local buzz is about.
-
-For exact opening hours and the time of the switch, ask the staff when you arrive or check the venue's social media on the day. New places often adjust their schedules in the first few months.
-
-## Getting in at a Seomyeon club
-
-Korean clubs run on a few rules that catch visitors out. Expect these here as well:
-
-- **Bring your passport.** Doors check ID, and a foreign driver's licence is not always accepted. Korea's legal drinking age is 19, calculated by birth year rather than birthday.
-- **Dress up a notch.** Seomyeon clubs often turn away sportswear and flip-flops. Smart-casual is the safe choice.
-- **Confirm reservations ahead.** A table policy or entry rules can change once a place gets busy. Message the venue through its social channels before you go.
-- **Don't tip.** Tipping isn't customary in Korea. Cards are accepted almost everywhere, and many places also take Korean mobile payments.
-
-Any entry charge and the drink prices should be listed at the door or on the menu. Check them there, not in an older online post.
-
-## Getting home
-
-Busan Metro stops running around midnight, which is well before most club nights end. Look up the last train from Seomyeon for your line before you head in. Otherwise plan for a taxi.
-
-Taxis wait along the main roads around Seomyeon Station late at night. The Kakao T app lets you book one with a pinned pickup point, which helps when the street is busy at closing time. If your hotel is in Haeundae, the ride crosses the city. Keep your hotel's address saved in Korean to show the driver.
+Look for the Judies Taehwa New Building (쥬디스태화 신관) and go up to the second floor, unit 203. Seomyeon station serves both Line 1 and Line 2 of the Busan Metro.

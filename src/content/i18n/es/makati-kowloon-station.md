@@ -1,55 +1,41 @@
 ---
 lang: es
 slug: makati-kowloon-station
-srcHash: '2688fd3b3385'
+srcHash: '8a7da87514d7'
 title: 'Kowloon Station: dónde comer en Makati'
-description: Kowloon Station es el nuevo concepto de dimsum y asados de la familia detrás de Hai Shin Lou, uno de los restaurantes cantoneses más establecidos de Makati, y ya es una de las aperturas más comentadas del barrio en 2026.
-quickAnswer: Kowloon Station es el nuevo concepto de dimsum y asados de la familia detrás de Hai Shin Lou, uno de los restaurantes cantoneses más establecidos de Makati, y ya es una de las aperturas más comentadas del barrio en 2026. Ve por cestas de bambú con dimsum y carnes asadas brillantes, pero llama antes o consulta su canal de reservas, ya que los horarios exactos y la política de reservas pueden cambiar mientras el restaurante nuevo se estabiliza. Espera cola si llegas en hora punta de almuerzo o cena sin reserva.
+description: Kowloon Station sirve asados cantoneses, dim sum y fideos caseros en la gasolinera Petron de EDSA, en Makati. Se reserva mesa o comida para llevar por teléfono.
+quickAnswer: Kowloon Station es un restaurante cantonés informal en la gasolinera Petron de la esquina de EDSA con Antonio S. Arnaiz Avenue, en Makati, a unos tres minutos a pie de la estación de Ayala. Lo lleva la familia de Hai Shin Lou y en la cocina elaboran tanto los fideos como las láminas de masa para los wontons. En junio de 2026 se podía llamar para reservar mesa o encargar comida para recoger.
 faq:
-  - q: ¿Kowloon Station está relacionado con Hai Shin Lou?
-    a: Sí, es un nuevo concepto abierto por la siguiente generación de la familia detrás de Hai Shin Lou, uno de los restaurantes cantoneses establecidos de Makati, centrado específicamente en dimsum y carnes asadas.
-  - q: ¿Necesito reserva?
-    a: Dado el revuelo por su apertura en 2026, se recomienda encarecidamente reservar con antelación, especialmente para cenas de fin de semana y horas punta de almuerzo entre semana. Confirma el proceso de reservas actual del restaurante antes de ir, ya que esto puede cambiar en los primeros meses de un restaurante nuevo.
-  - q: ¿Qué debería pedir?
-    a: Ve por una combinación de ambas especialidades — unas cuantas cestas de dimsum y al menos una fuente de carne asada para compartir — ya que el menú está pensado para combinar ambos platos en lugar de elegir uno.
-  - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
-    a: Un almuerzo temprano entre semana o una cena en día laborable probablemente sean más tranquilos que las noches de viernes o sábado o la hora punta del mediodía, aunque conviene comprobar los tiempos de espera actuales, ya que el restaurante todavía es nuevo y está encontrando su ritmo.
-  - q: ¿Dónde está ubicado respecto a otros lugares para comer en Makati?
-    a: Está en Makati, el principal distrito de negocios y restaurantes de Filipinas, en la misma zona general que Hai Shin Lou — conveniente para combinar con otras opciones gastronómicas de Makati si vas a pasar una noche en la zona.
+  - q: ¿Dónde está exactamente Kowloon Station en Makati?
+    a: En la gasolinera Petron de la esquina de EDSA con Antonio S. Arnaiz Avenue. La estación de Ayala queda a unos tres minutos a pie.
+  - q: ¿Se puede reservar mesa?
+    a: Sí. En junio de 2026, PhilSTAR Life publicó un contacto telefónico para las reservas.
+  - q: ¿Se puede encargar comida para llevar con antelación?
+    a: Sí, en junio de 2026 se aceptaban encargos para recoger en el mismo teléfono de las reservas.
+  - q: ¿Qué wontons merece la pena probar?
+    a: En junio de 2026, Pepper Teehankee, de PhilSTAR Life, recomendó la sopa de fideos con wontons. Su plato favorito fue el Lucky Dumpling, un wonton frito relleno de gambas.
+  - q: ¿Qué carnes había en la carta?
+    a: En junio de 2026 había char siu, panceta asada y pollo a la soja. Cocineros de Hong Kong se encargaban de los asados y del dim sum.
 ---
 
-## Por qué vale la pena la visita
+En Kowloon Station elaboran sus propios fideos y las láminas de masa para los wontons. La carta combina fideos hechos a mano, dim sum de Hong Kong recién preparado y asados cantoneses. Este restaurante cantonés informal de Makati es un proyecto de los hermanos Amanda, Sandro y Xavi Tengco, la siguiente generación de la familia de Hai Shin Lou.
 
-A Makati no le faltan restaurantes cantoneses, pero Kowloon Station (Kowloon Station) llegó con un pedigrí que hizo que la gente se fijara de inmediato. Es el proyecto de la nueva generación de la familia que dirige Hai Shin Lou (Hai Shin Lou), un nombre que los comensales de Manila de toda la vida ya asocian con una cocina cantonesa consistente y bien sazonada, sin atajos de fusión.
+## Wontons en caldo o fritos con gambas
 
-Cuando los hijos de una cocina consolidada abren su propio local, suele significar que han absorbido la técnica y ahora la están puliendo: una piel de pato asado que cruje en lugar de masticarse, una masa de har gow tan fina que se ve el camarón a través de ella, un glaseado de barbacoa que no es solo dulce.
+En junio de 2026, Pepper Teehankee, de PhilSTAR Life, recomendó la sopa de fideos con wontons. La sopa lleva fideos caseros y wontons envueltos en masa elaborada en el restaurante.
 
-Esa es la promesa aquí, y por eso el restaurante se convirtió en una reserva muy comentada a las pocas semanas de abrir.
+Si prefiere los wontons fritos, busque en la carta el Lucky Dumpling. Aunque el nombre esté en singular, Teehankee describió una ración de varios wontons fritos rellenos de gambas.
 
-## Qué esperar en la mesa
+## Los asados cantoneses y el dim sum
 
-La especialidad es doble: servicio de dimsum y carnes enteras asadas, los dos pilares que definen una buena casa de asados cantonesa. Piensa en carritos de vapor o cestas hechas al momento junto a un mostrador de asados que saca piezas brillantes lacadas con salsa de soja, pensadas para trincharse en la mesa. Es el tipo de menú diseñado para grupos — pides de ambas categorías y dejas que los platos se acumulen en el centro de la mesa, lo que lo convierte en una opción natural para un almuerzo familiar o una reunión de fin de semana más que para una comida tranquila en solitario.
+La cocina tiene cuatro puestos dedicados al dim sum, las empanadillas, los platos al wok y los asados. En junio de 2026, Tatler señaló que los cocineros responsables de los asados y del dim sum eran de Hong Kong.
 
-Como el restaurante todavía es nuevo, lo mejor es confirmar los nombres exactos de los platos y los precios el mismo día; un menú tan reciente todavía puede ajustarse en sus primeros meses.
+La carta de aquel mes incluía char siu, panceta asada y pollo a la soja.
 
-## Dónde encontrarlo
+## Cómo encontrar el restaurante en Petron
 
-Kowloon Station se encuentra en Makati, el principal distrito de negocios y gastronomía de Filipinas, una zona repleta de torres de oficinas, centros comerciales y una concentración de los mejores restaurantes de la ciudad. Dado su vínculo familiar con Hai Shin Lou (un referente de la escena gastronómica china de Makati desde hace años), es una apuesta segura que el nuevo local esté dirigido al mismo público: profesionales que buscan un almuerzo como es debido, familias extendidas celebrando un cumpleaños o una cena de reunión, y comensales que ya conocen el estilo de Hai Shin Lou y sienten curiosidad por comparar.
+Busque la gasolinera Petron en el cruce de EDSA con Antonio S. Arnaiz Avenue, en Makati. Desde Ayala, en la línea 3 del MRT de Manila, se tarda unos tres minutos a pie. Desde Magallanes, en la misma línea, el recorrido dura unos 16 minutos.
 
-Si ya conoces la ubicación de Hai Shin Lou, es fácil tratar Kowloon Station como una visita complementaria cercana en lugar de un desvío.
+La decoración se inspira en las estaciones de tren de Hong Kong. Philippine Primer describió esta ambientación ferroviaria en su reseña de junio de 2026.
 
-## Cuándo ir
-
-Los restaurantes nuevos y muy comentados de Makati suelen registrar su mayor afluencia en dos momentos: la hora punta del almuerzo laboral, cuando los oficinistas cercanos entran en tropel para comer algo rápido pero decente, y las cenas de fin de semana, cuando las familias vienen a compartir fuentes de asados. Si quieres una primera visita más tranquila para evaluar el ambiente y el ritmo del servicio, un almuerzo temprano entre semana o una cena en día laborable suele ser una apuesta más segura que un viernes o sábado por la noche, aunque conviene confirmarlo según lo concurrido que esté el restaurante en ese momento. Los ritmos de una apertura nueva pueden cambiar rápido durante el primer año.
-
-## Cómo visitarlo como un local
-
-Reserva con antelación si el restaurante ofrece esa opción. Las casas de asados cantonesas en Makati se llenan rápido en cuanto corre la voz, y una apertura nueva con tanto revuelo no es la excepción. Si solo se admite sin reserva, llega justo a la apertura del servicio de almuerzo o cena en lugar de a media jornada, cuando las mesas rotan más despacio.
-
-Pide dimsum y platos asados juntos en lugar de uno u otro; así es como está pensado el formato, y permite que la cocina muestre su rango en una sola sentada. En restaurantes de Makati de este nivel es habitual aceptar tanto efectivo como tarjeta, así que no des por hecho que solo se paga en efectivo. Ven con ganas de compartir (las porciones en las casas de asados están pensadas para la mesa, no para el individuo) y no dudes en preguntarle al mesero cuál es el asado más fresco del día, ya que las carnes asadas suelen prepararse por tandas y el momento importa.
-
-El error más grande que cometen los recién llegados en un lugar así es tratarlo como una comida rápida en solitario; premia a un grupo, con apetito y algo de paciencia si hay cola.
-
-## Antes de ir
-
-Como Kowloon Station es una apertura reciente, trata cada detalle operativo (horarios, días de cierre, proceso de reservas, oferta exacta) como algo que hay que verificar directamente antes de tu visita, en lugar de darlo por fijo. Los restaurantes tan nuevos suelen ajustar horarios o sistemas de reserva en sus primeros meses mientras encuentran su rumbo, así que una consulta rápida el mismo día, en lugar de fiarte de listados antiguos, te ahorrará un viaje en vano.
+Philippine Primer destacó que el restaurante se prestaba tanto a una comida rápida como a comer en grupo. También se podía pedir comida para llevar. En junio de 2026, PhilSTAR Life indicó que se podía llamar al mismo número para reservar mesa o encargar comida para recoger.

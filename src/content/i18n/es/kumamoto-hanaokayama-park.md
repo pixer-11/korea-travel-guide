@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kumamoto-hanaokayama-park
-srcHash: '34283b4e5e18'
+srcHash: '8dafd7298a1f'
 title: 'Parque Hanaokayama: guía de viaje de Kumamoto (4.2★)'
 description: 'Justo detrás de la estación de Kumamoto, en el barrio de Kasuga (distrito de Nishi), se alza la colina del Parque Hanaokayama. Una empinada subida desde el lado oeste de la estación conduce hasta una estupa budista blanca con amplias vistas de la ciudad hacia el este. 4.2★ (431 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parque Hanaokayama ocupa la colina que se levanta justo detrás de la estación de Kumamoto, en el barrio de Kasuga (distrito de Nishi). Desde el lado oeste de la estación, una empinada subida lleva hasta una estupa budista blanca con amplias vistas de la ciudad hacia el este. Entre semana, la franja más tranquila es de 7am–8am. Los fines de semana conviene evitar las horas de mayor afluencia, que suelen ser de 9am–11am, 1pm–2pm, 3pm–7pm y 8pm–9pm.
@@ -31,7 +31,7 @@ El parque se encuentra en el barrio de Kasuga, en el distrito de Nishi, y figura
 Si sale de la estación por el lado oeste, el del Shinkansen, ya estará en Kasuga, al pie de la colina. Desde allí, las callejuelas residenciales desembocan en una carretera empinada que serpentea hasta la cima.
 
 - **A pie:** calcule entre 20–30 minutos de subida desde la estación, según su ritmo y el calor que haga.
-- **En coche o taxi:** la carretera hasta la cumbre es estrecha y llena de curvas. Conduzca despacio y no espere encontrar mucho sitio para aparcar.
+- **En coche o taxi:** la carretera hasta la cumbre es estrecha y llena de curvas. Conduzca despacio y no espere encontrar mucho sitio para aparcar. El aparcamiento de la cumbre tiene un horario limitado, así que no cuente con poder aparcar allí de noche.
 - **Calzado:** lo que cuenta es la pendiente, mucho más que la distancia. Lleve zapatos con buen agarre, sobre todo si ha llovido.
 
 Como no hay tramos llanos para recuperar el aliento, en verano conviene llevar agua. Con la humedad de los meses cálidos de Kumamoto, esta breve subida se hace más larga de lo que parece.

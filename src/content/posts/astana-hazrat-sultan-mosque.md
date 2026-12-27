@@ -21,24 +21,25 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4fe87c72e4b005c24ee1b3e6"
 place:
-  id: "ChIJvZlQCfCDRUIRnBZBfwUT4CE"
-  name: "Hazrat Sultan Mosque"
-  address: "Tauelsizdik Ave 48, Astana 020000, Kazakhstan"
+  id: ChIJvZlQCfCDRUIRnBZBfwUT4CE
+  name: Hazrat Sultan Mosque
+  address: Tauelsizdik Ave 48, Astana 020000, Kazakhstan
   rating: 4.9
   userRatingsTotal: 9645
-  googleMapsUrl: "https://maps.google.com/?cid=2440971912365545116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2440971912365545116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.1253053
   lng: 71.4720447
-  phone: "+7 7172 28 00 18"
+  phone: +7 7172 28 00 18
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: 6:00 AM – 8:00 PM'
+    - 'Tuesday: 6:00 AM – 8:00 PM'
+    - 'Wednesday: 6:00 AM – 8:00 PM'
+    - 'Thursday: 6:00 AM – 8:00 PM'
+    - 'Friday: 6:00 AM – 8:00 PM'
+    - 'Saturday: 6:00 AM – 8:00 PM'
+    - 'Sunday: 6:00 AM – 8:00 PM'
+  hoursSource: https://visitastana.kz/en/about-city/what-to-see/mechet-khazret-sultan/
 tags:
   - "astana"
   - "Hazrat Sultan Mosque"
@@ -51,11 +52,12 @@ faq:
   - q: How long should I spend there?
     a: About 45 minutes to an hour for the prayer hall and exterior. Add the Palace of Peace and Reconciliation, Independence Square and the National Museum for a half-day.
   - q: What are the opening hours?
-    a: Google lists it as open 24 hours every day, but visitors should come in daylight between the five daily prayers. Avoid Friday around midday, when the congregational prayer fills the hall.
+    a: The mosque is open to visitors from 6am to 8pm every day, but it's best to come in daylight between the five daily prayers. Avoid Friday around midday, when the congregational prayer fills the hall.
   - q: What is nearby?
     a: The Palace of Peace and Reconciliation pyramid, Independence Square with the Kazakh Eli monument, the National Museum of Kazakhstan and the Shabyt Palace of Arts are all a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A white dome on the left-bank skyline's other side
@@ -80,7 +82,7 @@ This is a working mosque, one of the largest in Central Asia, and visitors are w
 - **Avoid Friday midday.** Jumu'ah, the congregational prayer, brings the biggest crowd of the week, and it is the wrong moment to sightsee.
 - **Ask before photographing people.** The architecture is fair game; worshippers are not.
 
-Google lists the mosque as open 24 hours. Treat that as the building's status, not an invitation at 3am. Daylight hours between prayers suit visitors best.
+The mosque is open to visitors from 6am to 8pm every day. Daylight hours between prayers suit visitors best.
 
 ## Getting to Tauelsizdik Avenue
 

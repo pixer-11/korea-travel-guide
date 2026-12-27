@@ -1,6 +1,6 @@
 ---
 title: 'Régalade: Los Angeles Travel Guide'
-description: Régalade is a new Parisian-style bistro in Beverly Grove from the team behind nearby Italian favorite Oste, serving unfussy, classic French cooking for both lunch and dinner.
+description: Régalade is a French bistro in Beverly Grove, Los Angeles, with Wagyu steak frites, a long bar and a small patio. The dining room gets noisy when full.
 country: United States
 region: Los Angeles
 category: trendy
@@ -12,53 +12,65 @@ heroImage:
   source: https://foursquare.com/v/69437e859f3d3a0fe017c72d
 tags:
   - los angeles
-  - new & trending
-quickAnswer: Régalade is a new Parisian-style bistro in Beverly Grove from the team behind nearby Italian favorite Oste, serving unfussy, classic French cooking for both lunch and dinner. It's already drawing a buzzy West Hollywood-adjacent crowd, so book ahead and confirm current hours before you go. Details are still settling as it finds its rhythm.
+  - local restaurant
+quickAnswer: Régalade is a French bistro at 8136 West Third Street in Beverly Grove, Los Angeles. Its Wagyu steak frites comes with a choice of three sauces, and there's a small patio outside. In February 2026, The Infatuation's Brant Cox recommended it for a meal without a reservation. The Larchmont Chronicle's reviewer found the dining room noisy when full.
 faq:
-  - q: Do I need a reservation at Régalade?
-    a: It's a newly opened, buzzy restaurant, so reservations are strongly recommended, especially for weekend dinner. Book directly through the restaurant a few days ahead if possible.
-  - q: What kind of food does Régalade serve?
-    a: Classic Parisian bistro fare — think roast chicken, steak-frites, and onion soup — served without pretension, from the team behind the nearby Italian restaurant Oste.
-  - q: Is Régalade open for lunch or just dinner?
-    a: Both. It operates for lunch and dinner, making it flexible for a midday stop or an evening meal. Confirm exact hours before visiting since they can shift for a new opening.
-  - q: How do I get to Régalade in Beverly Grove?
-    a: Most visitors drive or take a rideshare, since the neighborhood isn't directly served by a subway station. Metro buses run along nearby Beverly Boulevard and La Cienega if you prefer transit.
-  - q: What's nearby if I want to make a day of it?
-    a: Régalade is close to the Grove and Original Farmers Market, plus the shops and design showrooms along Beverly Boulevard, making it easy to combine with an afternoon of browsing before or after your meal.
+  - q: Where is Régalade in Los Angeles?
+    a: It's at 8136 West Third Street in Beverly Grove, near Oste, the pizzeria opened by the same restaurateurs.
+  - q: Can I walk in without a reservation?
+    a: In February 2026, Brant Cox of The Infatuation found it a good place to drop into without booking.
+  - q: What comes with the steak frites?
+    a: The kitchen grills a Wagyu flat iron steak and serves it with fries. Choose béarnaise, bordelaise or pepper sauce.
+  - q: Is there outdoor seating?
+    a: Yes, there's a small patio. Inside, a long bar runs through much of the dining room.
+  - q: Is it quiet enough for conversation?
+    a: In June 2026, Helene Seifer of the Larchmont Chronicle found that the restaurant became noisy once it filled up.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
+place:
+  id: ChIJwUycEAC5woAR_XfBzVFg2WI
+  name: Régalade
+  address: 8136 W 3rd St, Los Angeles, CA 90048, USA
+  rating: 4.7
+  userRatingsTotal: 122
+  googleMapsUrl: https://maps.google.com/?cid=7122830190123775997&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 34.072097299999996
+  lng: -118.36721879999999
+  phone: +1 323-272-4943
+  openingHours:
+    - 'Monday: 5:00 – 9:30 PM'
+    - 'Tuesday: 5:00 – 9:30 PM'
+    - 'Wednesday: 5:00 – 10:00 PM'
+    - 'Thursday: 5:00 – 10:00 PM'
+    - 'Friday: 12:00 – 10:00 PM'
+    - 'Saturday: 12:00 – 10:00 PM'
+    - 'Sunday: 12:00 – 9:30 PM'
 ---
 
-## Why go
+Régalade serves traditional Parisian cooking in the Beverly Grove neighbourhood of Los Angeles. For its steak frites, the kitchen uses a Wagyu flat iron steak. The French bistro opened in Beverly Grove on 10 December 2025, with James LaLonde in the kitchen.
 
-Régalade isn't trying to reinvent French cooking. That's the point. In a Los Angeles dining scene where every other opening seems to chase a gimmick, this Beverly Grove bistro leans hard into the pleasures of a well-run neighborhood spot: bread that's actually good, a wine list you can navigate without a sommelier's help, and a menu built on the dishes that made bistro cooking beloved in the first place.
+## Steak frites and the sauce to go with it
 
-It comes from the team behind Oste, the Italian restaurant a few blocks away, and you can feel that same instinct for hospitality without stiffness carried over into the French format.
+The kitchen grills the steak and serves it with fries and your choice of béarnaise, bordelaise or pepper sauce. The menu also lists a warm baguette served with butter from Isigny.
 
-## The neighborhood
+In March 2026, the Los Angeles Times also featured trout in a chive beurre blanc. The opening wine list ran to 60 bottles, and the restaurant had a raw bar.
 
-Beverly Grove sits in that dense, walkable pocket of LA between West Hollywood and the Fairfax District, threaded by Third Street and Beverly Boulevard. It's a part of town built for grazing, vintage shops, design showrooms, and a steady rotation of restaurants that locals actually use rather than just photograph. Régalade fits neatly into that fabric: the kind of place you might duck into after browsing furniture stores on Beverly, or before catching a show at one of the nearby theaters on La Cienega.
+## Prawns with pastis and lamb sausage with harissa
 
-Parking in this stretch of the city runs the usual LA gauntlet of metered curb spots and small lots, so budget a few extra minutes if you're driving, and don't be surprised if valet is your easiest option on a busy night.
+The bistro's lunch menu lists Gambas Provençale, a dish of pan-seared blue prawns with garlic, pastis, preserved lemon and Espelette pepper.
 
-## What to expect at the table
+The chicken liver mousse comes with country bread and shallot jam. The merguez is a spicy lamb sausage, served with harissa and Dijon mustard alongside a cucumber salad.
 
-Classic bistro cooking, without the theatrics. Expect the vocabulary of a traditional Parisian menu (the steak-frites, the roast chicken, the onion soup, the kind of dishes that reward technique over novelty) executed by people who clearly enjoy the genre rather than treating it as a museum piece. Because the exact menu shifts with season and market, and because a restaurant this new is still calibrating, don't go in expecting a fixed lineup of dishes; go in expecting the register: rich, buttery, unpretentious French food meant to be eaten slowly and paired with wine.
+## The long bar and the little patio
 
-It's open for both lunch and dinner, which makes it a flexible stop whether you're building a midday break into a shopping afternoon or anchoring an evening out.
+A bar stretches along much of the dining room. The dining room has leather banquettes and bentwood chairs. Large portraits of French cultural figures hang on the walls, including one of Serge Gainsbourg.
 
-## When to go
+In June 2026, Helene Seifer of the Larchmont Chronicle found the dining room noisy when full. There's a small patio if you'd prefer to sit outside.
 
-Because Régalade is a newly opened, trending restaurant, demand is front-loaded, the first months after a buzzy LA opening tend to be the hardest to get a table, especially on weekend evenings. If flexibility allows, a weekday lunch is typically the calmer, more relaxed way to experience a bistro like this, giving you a better shot at walk-in seating and a more leisurely pace from the kitchen. Dinner is where the room comes alive, but that also means it's when reservations matter most.
+## Dropping in on West Third Street
 
-## Getting there
+The entrance is at 8136 West Third Street. On the D Line, Wilshire/La Cienega station is about 17 minutes away on foot and Wilshire/Fairfax about 19 minutes. In February 2026, The Infatuation's Brant Cox singled out Régalade as a good place to visit without a reservation.
 
-Beverly Grove doesn't have a subway station directly on top of it, so most visitors arrive by car or rideshare; if you're using public transit, the Metro's bus lines along Beverly Boulevard and La Cienega are your best bet, though a rideshare from the Fairfax District or West Hollywood is far more practical for most travelers. The restaurant sits within easy striking distance of the Grove and Farmers Market, so it's easy to fold into a larger day of shopping and eating in the area.
-
-## How to visit like a local
-
-Book ahead, for a trending new opening like this, walking in and hoping for a table on a weekend night is a gamble, so reserve online or by phone a few days out if you can, especially for dinner. If you want a quieter, more conversational meal, aim for an early weekday lunch rather than peak Friday or Saturday dinner service.
-
-Dress is Beverly Grove casual-chic: you won't need a jacket, but athletic wear will feel out of place. Payment is straightforward, cards and contactless are standard across LA restaurants, and tipping 18-20% is the local norm. The biggest mistake visitors make at a spot like this is treating it like a quick bite between errands; a proper bistro meal here rewards lingering over a glass of wine rather than rushing the courses.
-
-And because opening hours and reservation policies are still settling in for a restaurant this new, always check Régalade's current hours and book directly before you head over.
+Co-owner Jocelyn Bulow was born and raised in France. He and Alessandro Iacobelli also opened Oste, the neighbouring pizzeria.

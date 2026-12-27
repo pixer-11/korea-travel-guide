@@ -64,7 +64,7 @@ tags:
 quickAnswer: Kaimai Mamaku Lookout is a free roadside viewpoint at 3159 State Highway 29 in Lower Kaimai, on the Bay of Plenty side of the range that separates Matamata from Tauranga. It works as a 10–20 minute stop on the drive over the Kaimai, and it's listed as open 24 hours. Weekends are typically busy from 10am–9pm, so a weekday stop, or a weekend one before 10am, usually gives you more room at the rail.
 faq:
   - q: Where exactly is Kaimai Mamaku Lookout?
-    a: It's at 3159 State Highway 29, Lower Kaimai, on the Bay of Plenty side of the Kaimai Range, the road that links Matamata and the Waikato with Tauranga. You need a car to get there.
+    a: It's at 3159 State Highway 29, Lower Kaimai, on the Bay of Plenty side of the Kaimai Range. The highway links Matamata and the Waikato with Tauranga. You need a car to get there.
   - q: When is the quietest time to visit?
     a: Weekends are typically busiest from 10am to 9pm. A weekday stop, or a weekend one before 10am, usually means fewer cars in the pull-off.
   - q: Is it open all the time?
@@ -75,17 +75,18 @@ faq:
     a: On the Matamata side, Hobbiton Movie Set and Wairere Falls. Heading toward Tauranga, McLaren Falls Park is just off SH29, and Mount Maunganui is on the coast beyond.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 State Highway 29 doesn't ease you over the Kaimai Range. It climbs, bends and drops through native forest, with logging and freight trucks grinding up the grade in low gear. Kaimai Mamaku Lookout is where you can pull off that road for a few minutes and look at what you've just driven through.
 
-The lookout is at 3159 State Highway 29 in Lower Kaimai, on the eastern, Bay of Plenty side of the range. Matamata and the Waikato farmland are behind you over the ridge. It's a quick stop, and it's still easy to miss if you drive this road only to get somewhere else.
+The lookout is at 3159 State Highway 29 in Lower Kaimai, on the eastern, Bay of Plenty side of the range. As you look west, the Waikato farmland stretches out in front of you. It's a quick stop, and it's still easy to miss if you drive this road only to get somewhere else.
 
 ## What you're looking at
 
 **You're standing on the edge of a conservation park.** The ridge belongs to the Kaimai Mamaku Conservation Park, a long spine of forested hills managed by the Department of Conservation. The slopes below the road are dense native bush, and from up here the canopy looks like one dark-green surface.
 
-On a clear day the view opens east, past the bush, over the lower farmland of the Western Bay of Plenty toward the coast. The Kaimai is also known for low cloud. Mist can sit on the ridge while the lowlands below are in full sun, so you may see the whole sweep or only the nearest gully, depending on the hour.
+On a clear day the view opens west, past the bush, over the farmland of the Waikato plains. The Kaimai is also known for low cloud. Mist can sit on the ridge while the lowlands below are in full sun, so you may see the whole sweep or only the nearest gully, depending on the hour.
 
 ## Getting there from Matamata or Tauranga
 
@@ -106,7 +107,7 @@ Locals who cross the range often never stop here at all. That's part of why the 
 
 ## When to stop
 
-**Light and cloud matter more than the clock here.** The place is listed as open 24 hours, since it's a roadside pull-off and not a gated site. Early morning often brings mist lying in the valleys below, which looks good until it lifts. Late afternoon puts the sun behind you as you face east.
+**Light and cloud matter more than the clock here.** The place is listed as open 24 hours, since it's a roadside pull-off and not a gated site. Early morning often brings mist lying in the valleys below, which looks good until it lifts. Late afternoon puts the sun in front of you as you face west.
 
 Weekends are the time to avoid if you want the rail to yourself. On Saturdays and Sundays it's typically busiest from 10am to 9pm, when weekend traffic between the Waikato and the Bay of Plenty is at its heaviest. Stopping on a weekday, or on a weekend before 10am, usually means fewer cars sharing the space.
 
@@ -120,7 +121,7 @@ After dark the view is mostly lights in the distance. Pulling in and out on an u
 - **Bay of Plenty side:** McLaren Falls Park, with its lake and tall trees, is just off SH29 on the way down toward Tauranga.
 - **Coast:** Keep going east and you reach Tauranga and Mount Maunganui.
 
-A practical loop: Hobbiton in the morning, over the Kaimai with a stop here, then McLaren Falls Park or the coast in the afternoon.
+A practical day trip: Hobbiton in the morning, over the Kaimai with a stop here, then McLaren Falls Park or the coast in the afternoon.
 
 ## What to bring
 

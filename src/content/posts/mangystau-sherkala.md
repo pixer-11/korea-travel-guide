@@ -1,6 +1,6 @@
 ---
 title: "Sherkala: Mangystau Travel Guide"
-description: "Sherkala is a lone chalk mountain in Mangystau, western Kazakhstan, standing on open steppe near the village of Shetpe, roughly 150 km northeast of Aktau."
+description: Sherkala is a lone chalk mountain in Mangystau, western Kazakhstan, standing on open steppe near the village of Shetpe, roughly 180 km northeast of Aktau.
 country: "Kazakhstan"
 region: "Mangystau"
 category: "attraction"
@@ -26,20 +26,21 @@ place:
 tags:
   - "mangystau"
   - "Mount Sherkala"
-quickAnswer: "Sherkala is a lone chalk mountain in Mangystau, western Kazakhstan, standing on open steppe near the village of Shetpe, roughly 150 km northeast of Aktau. Come in spring or autumn and time your arrival for late afternoon, when low sun warms the white rock. Plan a full day out of Aktau by 4x4 with a driver, and add nearby Torysh (the Valley of Balls) to the same trip."
+quickAnswer: Sherkala is a lone chalk mountain in Mangystau, western Kazakhstan, standing on open steppe near the village of Shetpe, roughly 180 km northeast of Aktau. Come in spring or autumn and time your arrival for late afternoon, when low sun warms the white rock. Plan a full day out of Aktau by 4x4 with a driver, and add nearby Torysh (the Valley of Balls) to the same trip.
 faq:
-  - q: "How do I get to Sherkala from Aktau?"
-    a: "Drive northeast about 150 km to Shetpe, mostly on paved road. From there, follow dirt tracks across the steppe to the mountain. There's no public transport, so hire a driver or tour in Aktau, or self-drive in a 4x4 with offline maps downloaded."
-  - q: "What is the best time to visit Sherkala?"
-    a: "April–May and September–October have the most comfortable temperatures. Summer is extremely hot with no shade, and winter is windy. Aim to be there in the late afternoon, when low sun brings out the colours in the chalk layers."
-  - q: "Can you climb Sherkala?"
-    a: "There are no marked trails and the chalk crumbles easily, so many visitors only walk around the base. If you scramble up, go slowly, avoid overhangs and don't go alone."
-  - q: "How long should I spend at Sherkala?"
-    a: "One to two hours on site is enough to walk around the base and see the Kyzylkala ruins. With the drive from Aktau, plan a full day, ideally combined with Torysh and Airakty near Shetpe."
-  - q: "Are there facilities at Sherkala?"
-    a: "No. There are no shops, toilets or shade at the mountain. Bring water, food and sun protection from Aktau or Shetpe, and carry all your rubbish out."
+  - q: How do I get to Sherkala from Aktau?
+    a: Drive northeast to Shetpe, mostly on paved road. From there, follow dirt tracks across the steppe for about 18 km to the mountain, roughly 180 km from Aktau in all. There's no public transport, so hire a driver or tour in Aktau, or self-drive in a 4x4 with offline maps downloaded.
+  - q: What is the best time to visit Sherkala?
+    a: April–May and September–October have the most comfortable temperatures. Summer is extremely hot with no shade, and winter is windy. Aim to be there in the late afternoon, when low sun brings out the colours in the chalk layers.
+  - q: Can you climb Sherkala?
+    a: There are no marked trails and the chalk crumbles easily, so many visitors only walk around the base. If you scramble up, go slowly, avoid overhangs and don't go alone.
+  - q: How long should I spend at Sherkala?
+    a: One to two hours on site is enough to walk around the base and see the ruins of the small fortified settlement. Allow a separate stop for nearby Kyzylkala. With the drive from Aktau, plan a full day, ideally combined with Torysh and Airakty near Shetpe.
+  - q: Are there facilities at Sherkala?
+    a: No. There are no shops, toilets or shade at the mountain. Bring water, food and sun protection from Aktau or Shetpe, and carry all your rubbish out.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## One mountain, nothing around it
@@ -50,9 +51,9 @@ Its shape changes as you move. From one side it looks like a giant yurt, round a
 
 Up close, the walls are banded white, cream and pale grey. They are soft enough to be grooved and pocked by wind. At the foot, the flat ground runs right up to the cliff with no fence or path between them.
 
-## The town beneath the lion
+## The settlement beneath the lion
 
-There are low ridges in the steppe at the mountain's base. They are what's left of Kyzylkala, a medieval settlement on one of the caravan routes that crossed Mangystau as part of the wider Silk Road network.
+There are low ridges in the steppe at the mountain's base. They are what's left of a small fortified settlement on the north side of the mountain. Kyzylkala, a medieval town on one of the caravan routes that crossed Mangystau as part of the wider Silk Road network, is a separate site nearby.
 
 Don't expect standing walls. You'll find the outline of earthen ramparts and some uneven mounds. If you look down while walking, you'll see scattered pottery fragments in the dirt. With the mountain behind it, the site explains itself: a sheltered, visible landmark was exactly where a caravan wanted to stop.
 
@@ -60,12 +61,12 @@ Don't expect standing walls. You'll find the outline of earthen ramparts and som
 
 No public transport reaches Sherkala. Most visitors leave from Aktau with a hired driver or on a day tour. You can also self-drive if you're comfortable off tarmac.
 
-- **Route:** head northeast from Aktau to Shetpe, roughly 150 km, mostly on paved road.
-- **Last stretch:** from Shetpe it's dirt and gravel tracks across the steppe. A 4x4 makes this far easier, especially after rain.
+- **Route via Shetpe** is roughly 180 km from Aktau to Sherkala, mostly on paved road.
+- **The last 18 km** from Shetpe follow dirt and gravel tracks across the steppe. A 4x4 makes this far easier, especially after rain.
 - **Navigation:** download offline maps before leaving Aktau. Mobile signal is patchy once you leave the main road.
 - **Supplies:** there are no shops, cafés or toilets at the mountain. Stock up with water and food in Aktau or Shetpe.
 
-Allow one to two hours on site. That's enough to walk the base, look over Kyzylkala and wait for the light to change.
+Allow one to two hours on site. That's enough to walk the base, look over the settlement ruins and wait for the light to change.
 
 ## Choosing your season and hour
 
@@ -81,7 +82,7 @@ Few people come here, so there are no rangers, signs or marked trails. How you b
 
 - **Circle the base before climbing.** The mountain's two profiles only make sense when you walk or drive around it.
 - **Treat the slopes as fragile.** Chalk crumbles underfoot and breaks off in your hand. Many visitors stay at the bottom. If you do scramble up, go slowly, keep off overhangs and don't go alone.
-- **Leave the shards.** Pottery at Kyzylkala belongs to an archaeological site. Photograph it and put it back where it was.
+- **Leave the shards.** Pottery at the foot of Sherkala belongs to an archaeological site. Photograph it and put it back where it was.
 - **Keep vehicles on existing tracks.** Tyre ruts on desert crust last for years.
 - **Carry your rubbish out.** Nobody collects it here.
 - **Pay in tenge.** Arrange tours and drivers in Aktau, where cards work. Bring cash for village shops in Shetpe.

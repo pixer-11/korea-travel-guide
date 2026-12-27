@@ -1,6 +1,6 @@
 ---
 title: "Teluk Cempedak Beach: Kuantan Travel Guide (4.6★)"
-description: Teluk Cempedak Beach is Kuantan's closest stretch of sand, a short drive or Grab ride east of the town centre, with a jungle boardwalk wrapping the headland at its northern end. 4.6★ (2,137 reviews). What visitors say, hours, and tips.
+description: Teluk Cempedak Beach is Kuantan's closest stretch of sand, a short drive or Grab ride east of the town centre. The boardwalk round its northern headland is closed for repairs. 4.6★ (2,137 reviews). What visitors say, hours, and tips.
 country: "Malaysia"
 region: "Kuantan"
 category: "attraction"
@@ -29,20 +29,21 @@ place:
 tags:
   - "kuantan"
   - "night view"
-quickAnswer: "Teluk Cempedak Beach is Kuantan's closest stretch of sand, a short drive or Grab ride east of the town centre, with a jungle boardwalk wrapping the headland at its northern end. The best time to visit is early morning, when the beach faces the sunrise over the South China Sea, and the calmer months between the northeast monsoons (roughly April to October) are best for swimming."
+quickAnswer: Teluk Cempedak Beach is Kuantan's closest stretch of sand, a short drive or Grab ride east of the town centre. The boardwalk round its northern headland is closed for repairs. The best time to visit is early morning, when the beach faces the sunrise over the South China Sea, and the calmer months between the northeast monsoons (roughly April to October) are best for swimming.
 faq:
-  - q: "How do I get to Teluk Cempedak Beach from Kuantan town?"
-    a: "It is roughly 5 km east of the town centre, about 10–15 minutes by car. Grab is the easiest option. If you drive, there is parking behind the beachfront, but it fills up on weekend evenings."
-  - q: "What is the best time of year to visit Teluk Cempedak?"
-    a: "Roughly April to October, between the northeast monsoons. From about November to March the east coast gets heavy rain and rough seas, and swimming can be dangerous."
-  - q: "How long should I spend there?"
-    a: "A half day is enough. Allow about an hour for the boardwalk around the headland, plus time to swim and to eat at the restaurants behind the beach."
-  - q: "Is it safe to swim at Teluk Cempedak?"
-    a: "In calm-season conditions many people do. Always check the warning flags and signboards first, because rip currents and seasonal jellyfish both occur on this coast. Avoid swimming during the monsoon months."
-  - q: "Are there monkeys on the boardwalk?"
-    a: "Yes. Long-tailed macaques are common along the headland trail, and monitor lizards live there too. Keep food and loose items out of sight, and don't feed the monkeys."
+  - q: How do I get to Teluk Cempedak Beach from Kuantan town?
+    a: It is roughly 5 km east of the town centre, about 10–15 minutes by car. Grab is the easiest option. If you drive, there is parking behind the beachfront, but it fills up on weekend evenings.
+  - q: What is the best time of year to visit Teluk Cempedak?
+    a: Roughly April to October, between the northeast monsoons. From about November to March the east coast gets heavy rain and rough seas, and swimming can be dangerous.
+  - q: How long should I spend there?
+    a: A half day is enough. Allow time to swim and to eat at the restaurants behind the beach. The boardwalk around the headland is closed for repairs, and no reopening date has been announced.
+  - q: Is it safe to swim at Teluk Cempedak?
+    a: In calm-season conditions many people do. Always check the warning flags and signboards first, because rip currents and seasonal jellyfish both occur on this coast. Avoid swimming during the monsoon months.
+  - q: Are there monkeys at the beach?
+    a: Yes. Long-tailed macaques are common near the headland, and monitor lizards live there too. Keep food and loose items out of sight, and don't feed the monkeys.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Sand, sea and a forested headland
@@ -53,9 +54,9 @@ Because it faces east, the sun comes up over open water. Early risers get the be
 
 ## The boardwalk around the point
 
-The main reason to stay longer than a swim is the wooden boardwalk. It begins at the rocky end of the beach and threads through coastal forest along the headland. Along the way you get rock pools, small coves and views back across the bay.
+The 450-metre wooden boardwalk to Teluk Tongkang, called Jambatan Merah, has been closed because its structure is damaged. It begins at the rocky end of the beach and threads through coastal forest along the headland. The route takes in rock pools, small coves and views back across the bay.
 
-Expect to share the walk with wildlife. Long-tailed macaques work the railings and treat any plastic bag as a lunch delivery, and monitor lizards sometimes cross the path or rest in the undergrowth. Walking it slowly, with stops at the lookouts, takes about an hour. Allow longer if you plan to climb down to the rocks.
+The headland is full of wildlife. Long-tailed macaques work the railings and treat any plastic bag as a lunch delivery, and monitor lizards sometimes cross the path or rest in the undergrowth. Repairs are expected to finish at the end of 2027, but no reopening date has been announced. Leave the walk out of your plans until the council confirms it has reopened.
 
 ## Getting there from central Kuantan
 
@@ -79,7 +80,7 @@ Pahang is more conservative than Kuala Lumpur or Penang. Swimwear is normal on t
 
 A few habits make the visit smoother:
 
-- **Do not feed the monkeys.** It makes them bolder with the next visitor. Keep food and sunglasses zipped away on the boardwalk.
+- **Do not feed the monkeys.** It makes them bolder with the next visitor. Keep food and sunglasses zipped away around the monkeys.
 - **Pay small vendors with cash or QR.** Drink and snack stalls near the beach often take DuitNow QR, but small notes still work everywhere.
 - **Expect families at weekends.** Local families come out in force in the late afternoon and on public holidays. Weekday mornings are the easy option.
 - **Friday midday is quieter for food.** Many Muslim-run stalls pause around Friday prayers, so eat earlier or later.
@@ -89,6 +90,6 @@ Tipping is not expected at local stalls. At sit-down restaurants a service charg
 
 ## Making a day of it
 
-Teluk Cempedak works well as a half day. A good plan is to arrive for sunrise, walk the boardwalk before the heat builds, swim if the sea allows, then retreat to the shade for a cold drink. If you come back near dusk, the restaurants behind the beach fill with people watching the sky fade over the water.
+Teluk Cempedak works well as a half day. A good plan is to arrive for sunrise, walk along the beach before the heat builds, swim if the sea allows, then retreat to the shade for a cold drink. If you come back near dusk, the restaurants behind the beach fill with people watching the sky fade over the water.
 
 Back in town, the Kuantan riverfront and the Sultan Ahmad Shah State Mosque are easy to pair with a beach morning. If you have a car, Cherating sits about 45 km north along the coast. It is the place to go for a longer, quieter beach than Kuantan's busy town bay.

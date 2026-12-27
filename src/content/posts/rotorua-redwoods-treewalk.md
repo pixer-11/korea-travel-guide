@@ -21,26 +21,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/5a278e8f4c954c52c185a9f0"
 place:
-  id: "ChIJRTtx5-udbm0RE3nN2R3v1V0"
-  name: "Redwoods Treewalk"
-  address: "1 Tītokorangi Drive, Whakarewarewa, Rotorua 3010, New Zealand"
+  id: ChIJRTtx5-udbm0RE3nN2R3v1V0
+  name: Redwoods Treewalk
+  address: 1 Tītokorangi Drive, Whakarewarewa, Rotorua 3010, New Zealand
   rating: 4.6
   userRatingsTotal: 14666
-  googleMapsUrl: "https://maps.google.com/?cid=6761573327053879571&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6761573327053879571&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -38.1566379
   lng: 176.2730047
-  phone: "+64 27 536 1010"
-  openingHours:
-    - "Monday: 9:00 AM – 11:00 PM"
-    - "Tuesday: 9:00 AM – 11:00 PM"
-    - "Wednesday: 9:00 AM – 11:00 PM"
-    - "Thursday: 9:00 AM – 11:00 PM"
-    - "Friday: 9:00 AM – 11:00 PM"
-    - "Saturday: 9:00 AM – 11:30 PM"
-    - "Sunday: 9:00 AM – 11:00 PM"
+  phone: +64 27 536 1010
   busyness:
-    updated: 2026-12-20
+    updated: 2026-12-20T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 21
@@ -61,16 +53,17 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_305631763352324e6e334552306d6264752d35787454524a496843"
+    venueId: ven_305631763352324e6e334552306d6264752d35787454524a496843
+  hoursOmitted: Closing time depends on the last nighttime slot, which varies by date.
 tags:
   - "rotorua"
   - "night view"
-quickAnswer: Redwoods Treewalk in Whakarewarewa, Rotorua, is a raised walkway of 28 suspension bridges strung between California redwoods more than 120 years old, a few minutes' drive from the city centre. It runs from 9am to 11pm (11:30pm on Saturdays), with lanterns lighting the route after dark. It's usually quietest on weekdays from 9am–10am or 9pm–11pm; on weekends, avoid 10am–8pm and go from 8pm instead.
+quickAnswer: Redwoods Treewalk in Whakarewarewa, Rotorua, is a raised walkway of 28 suspension bridges strung between California redwoods more than 120 years old, a few minutes' drive from the city centre. It runs from 9am to the last nighttime slot, with lanterns lighting the route after dark. It's usually quietest on weekdays from 9am to 10am. On weekends, avoid 10am to 8pm and look for an evening slot after 8pm.
 faq:
   - q: When is the quietest time to visit Redwoods Treewalk?
-    a: On weekdays it's usually calmest from 9am–10am and from 9pm–11pm. On weekends, go from 8pm onwards and avoid 10am–8pm, the busiest stretch.
+    a: On weekdays it's usually calmest from 9am to 10am. On weekends, look for a slot after 8pm and avoid the busiest stretch from 10am to 8pm.
   - q: Is it better during the day or at night?
-    a: They're different experiences. By day you see the trees and the forest floor in detail. At night, lanterns light the redwoods and the route. It stays open until 11pm, or 11:30pm on Saturdays.
+    a: They're different experiences. By day you see the trees and the forest floor in detail. At night, lanterns light the redwoods and the route. Nightlights begins within 15 minutes of sunset, and the walk stays open until the last nighttime slot.
   - q: How long does the walk take?
     a: Most people cross all 28 bridges in about 30–45 minutes. Allow longer if you also want to walk the free ground-level tracks in Whakarewarewa Forest.
   - q: How do I get there from central Rotorua?
@@ -79,6 +72,7 @@ faq:
     a: Te Puia and Whakarewarewa Living Māori Village are a short drive away. Tikitapu (Blue Lake) is out along Tarawera Road, and the forest's mountain bike trails start right beside the Treewalk.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Up among the redwoods
@@ -91,17 +85,17 @@ There are 28 bridges. Each one flexes a little under your weight, and the deckin
 
 This is really two different walks. In daylight you're looking at bark texture, moss and the light coming through the canopy. After dark, lanterns hang from the trunks and give the forest a warm glow, and the bridges become the brightest things in the trees.
 
-The gates open at 9am every day and close at 11pm, or 11:30pm on Saturdays. Those hours can change, so check the official site before a late visit. A night walk fits easily after dinner in town.
+The gates open at 9am every day and the walk runs until the last nighttime slot. Check the available slots on the official website for the date of your visit. A night walk fits easily after dinner in town.
 
 ## Beating the crowds on the bridges
 
 This is one of Rotorua's busiest paid attractions. Timing changes the experience more than anything else you can control.
 
-- **Weekdays:** quietest from 9am–10am and from 9pm–11pm.
+- **Weekdays:** quietest from 9am to 10am or in available slots after 9pm.
 - **Weekends:** don't arrive between 10am and 8pm. That's when queues build at the entrance and the bridges get crowded.
-- **Weekend alternative:** go from 8pm onwards, when the lanterns are lit and the crowds have gone.
+- **Weekend alternative:** look for a slot after 8pm to miss the busiest stretch. Nightlights begins within 15 minutes of sunset, so the lanterns may still be unlit at 8pm in summer.
 
-The route runs one way. On a narrow bridge, the person in front sets your pace. Let faster groups pass at the platforms rather than mid-span, and keep a firm grip on phones and cameras over the gaps. Tickets can be bought at the entrance or online. Booking ahead for a set time slot is the easier choice on weekends and in school holidays. The official site lists current prices and any combined day-and-night options.
+The route runs one way. On a narrow bridge, the person in front sets your pace. Let faster groups pass at the platforms rather than mid-span, and keep a firm grip on phones and cameras over the gaps. Tickets can be bought at the entrance or online. Daytime tickets have no set date or time. For Nightlights, booking ahead for a set date and time is the easier choice on weekends and in school holidays. The official site lists current prices and any combined day-and-night options.
 
 ## Getting there and what's nearby
 

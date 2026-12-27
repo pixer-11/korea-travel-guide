@@ -17,34 +17,35 @@ heroImage:
     y: 50
 gallery: []
 place:
-  id: "ChIJp89WWyVHQ0IRKo0NrnLBxyc"
-  name: "Dolce City Cafe"
-  address: "Buqar-Jyrau Ave 66, Karaganda 100000, Kazakhstan"
+  id: ChIJp89WWyVHQ0IRKo0NrnLBxyc
+  name: Dolce City Cafe
+  address: Buqar-Jyrau Ave 66, Karaganda 100000, Kazakhstan
   rating: 4.6
   userRatingsTotal: 768
   priceLevel: 2
-  googleMapsUrl: "https://maps.google.com/?cid=2866472386135166250&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2866472386135166250&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 49.8008575
   lng: 73.0896759
-  phone: "+7 7212 97 22 22"
+  phone: +7 7212 97 22 22
   openingHours:
-    - "Monday: 12:00 PM – 2:00 AM"
-    - "Tuesday: 12:00 PM – 2:00 AM"
-    - "Wednesday: 12:00 PM – 2:00 AM"
-    - "Thursday: 12:00 PM – 2:00 AM"
-    - "Friday: 12:00 PM – 2:00 AM"
-    - "Saturday: 12:00 PM – 2:00 AM"
-    - "Sunday: 12:00 PM – 2:00 AM"
+    - 'Monday: 12:00 PM – 1:00 AM'
+    - 'Tuesday: 12:00 PM – 1:00 AM'
+    - 'Wednesday: 12:00 PM – 1:00 AM'
+    - 'Thursday: 12:00 PM – 1:00 AM'
+    - 'Friday: 12:00 PM – 1:00 AM'
+    - 'Saturday: 12:00 PM – 2:00 AM'
+    - 'Sunday: 12:00 PM – 2:00 AM'
+  hoursSource: https://dolcecafe.kz/
 tags:
   - "karaganda"
   - "trendy cafe"
-quickAnswer: Dolce City Cafe is a mid-range cafe at Buqar-Jyrau Ave 66, on Karaganda's main avenue through the city centre. It opens every day from 12:00 PM until 2:00 AM, so it works for a late lunch or a late night. Reviews are consistently strong, and it gets far less attention from visitors than its long hours would suggest.
+quickAnswer: Dolce City Cafe is a mid-range cafe at Buqar-Jyrau Ave 66, on Karaganda's main avenue through the city centre. It opens every day at noon and closes at 1am on weekdays and 2am at weekends, so it works for a late lunch or a late night. Reviews are consistently strong, and it gets far less attention from visitors than its long hours would suggest.
 faq:
   - q: Where exactly is Dolce City Cafe in Karaganda?
     a: It is at Buqar-Jyrau Ave 66 (Бухар-Жырау 66), on the main avenue through central Karaganda. Taxi drivers and Yandex Go recognise the address.
   - q: What are Dolce City Cafe's opening hours?
-    a: It opens every day from 12:00 PM to 2:00 AM. Hours can change, so check its map listing before a late visit.
+    a: It opens every day at noon and closes at 1am on weekdays and 2am at weekends.
   - q: Is it expensive?
     a: 'No. It is mid-range for Karaganda: pricier than a canteen, cheaper than a hotel restaurant. Current prices are on the menu at the venue.'
   - q: Do I need to speak Russian?
@@ -53,13 +54,14 @@ faq:
     a: Cards are widely accepted and locals often pay by Kaspi QR. Check the bill for a service charge before you tip, and carry some tenge as a backup.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A late-night address on Bukhar-Zhyrau
 
 Your evening in Karaganda probably runs along Bukhar-Zhyrau Avenue. It is the city's main north–south spine, a wide Soviet-planned boulevard named after Bukhar Zhyrau Kalkamanuly, the 18th-century Kazakh poet and adviser to Ablai Khan. Dolce City Cafe sits at number 66, among the shopfronts and apartment blocks that line it.
 
-The hours are the useful part. The doors open at noon and stay open until 2:00 AM, seven days a week. In a city where much of the centre goes quiet after dinner, that makes it an easy place to aim for after a concert, a long train arrival or a walk along the avenue.
+The hours are the useful part. The doors open at noon and stay open until 1am on weekdays and 2am at weekends. In a city where much of the centre goes quiet after dinner, that makes it an easy place to aim for after a concert, a long train journey or a walk along the avenue.
 
 ## What you're walking into
 

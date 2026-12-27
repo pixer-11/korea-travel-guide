@@ -4158,11 +4158,11 @@
   "at": "2026-08-15T06:38:46.003Z"
  },
  "es/los-angeles-regalade": {
-  "hash": "e4ed840bfab5",
+  "hash": "8cdb1ad8deb3",
   "score": 1,
   "registerBreak": false,
-  "worst": "esa misma vocación de hospitalidad sin rigidez se nota trasladada ahora al formato francés",
-  "at": "2026-08-15T08:45:46.314Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/los-angeles-santa-monica-pier": {
   "hash": "2ebd68aec37c",
@@ -4382,11 +4382,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "es/makati-kowloon-station": {
-  "hash": "09cd06b8cae2",
+  "hash": "a1449117f104",
   "score": 1,
   "registerBreak": false,
-  "worst": "Cuando los hijos de una cocina consolidada abren su propio local, suele significar que han absorb",
-  "at": "2026-08-15T03:27:44.350Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/malacca-a-famosa": {
   "hash": "0fb1c8b4d930",
@@ -4585,11 +4585,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/milan-sandi": {
-  "hash": "06c019be16a0",
+  "hash": "9184767b86f7",
   "score": 1,
   "registerBreak": false,
-  "worst": "conviene tratar cualquier suposición sobre el horario como poco fiable: llamar, consultar la web",
-  "at": "2026-08-15T06:38:54.733Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/milan-tyler-the-creator-concert": {
   "hash": "754bd84369e1",
@@ -11417,11 +11417,11 @@
   "at": "2026-08-15T02:58:31.050Z"
  },
  "ja/los-angeles-regalade": {
-  "hash": "1dc4a373ffc4",
+  "hash": "04bfffe56c0a",
   "score": 1,
   "registerBreak": false,
-  "worst": "この一帯の駐車事情は、メーター制の路上駐車や小さな駐車場を巡るロサンゼルスらしい試練が待っています。",
-  "at": "2026-08-15T06:27:35.653Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/los-angeles-santa-monica-pier": {
   "hash": "c43c0c8424b3",
@@ -11627,11 +11627,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "ja/makati-kowloon-station": {
-  "hash": "9791c9355ee7",
+  "hash": "9022d514436e",
   "score": 1,
   "registerBreak": false,
-  "worst": "噛み切るのではなく砕けるように仕上げたローストダックの皮、透けるほど薄く仕上げたエビ蒸し餃子の皮、甘さだけでないバーベキューダレなど",
-  "at": "2026-08-15T06:27:56.036Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/malacca-a-famosa": {
   "hash": "345f8646f8dd",
@@ -11823,11 +11823,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/milan-sandi": {
-  "hash": "4a9dd551e186",
+  "hash": "0bf4b9684d18",
   "score": 1,
   "registerBreak": false,
-  "worst": "空間の比率や、おそらくかつてのショーウィンドウから差し込んでいたであろう光の入り方などです。",
-  "at": "2026-08-15T06:28:19.957Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/milan-yapa": {
   "hash": "364ff90bc373",
@@ -18599,11 +18599,11 @@
   "at": "2026-08-15T08:34:29.342Z"
  },
  "ko/los-angeles-regalade": {
-  "hash": "f4b1d14cbc69",
+  "hash": "4c126c581ffe",
   "score": 1,
   "registerBreak": false,
-  "worst": "전통적인 파리 메뉴판의 어휘 — 스테이크 프리트(steak-frites), 로스트 치킨, 어니언 수프 등 참신함보다 기술을 우선하는 요리들 — 를...",
-  "at": "2026-08-15T02:24:52.431Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/los-angeles-santa-monica-pier": {
   "hash": "0d9af32c17ff",
@@ -18809,11 +18809,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "ko/makati-kowloon-station": {
-  "hash": "34bb210c9015",
+  "hash": "b930af8e8318",
   "score": 1,
   "registerBreak": false,
-  "worst": "이미 자리 잡은 주방의 자녀들이 자신만의 가게를 연다는 것은 보통 기술을 제대로 익힌 뒤 이를 더욱 갈고닦았다는 의미입니다.",
-  "at": "2026-08-15T10:32:49.922Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/malacca-a-famosa": {
   "hash": "f9a20a5c9e48",
@@ -19012,11 +19012,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/milan-sandi": {
-  "hash": "1e6d53f8481d",
+  "hash": "332c8cfeb8e0",
   "score": 1,
   "registerBreak": false,
-  "worst": "산디는 2026년 동계 올림픽을 앞두고 전 세계의 이목이 쏠릴 준비를 하고 있는 밀라노 다이닝 신에 정확히 맞춰 등장했습니다.",
-  "at": "2026-08-15T10:32:52.277Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/milan-yapa": {
   "hash": "9330c57cacd1",
@@ -25452,11 +25452,11 @@
   "at": "2026-08-15T06:57:07.433Z"
  },
  "zh/los-angeles-regalade": {
-  "hash": "399f31ec1670",
+  "hash": "526e4fd67cf2",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于具体菜单会随季节和食材供应而调整，加上这是一家刚开业不久、仍在磨合中的新餐厅，不要指望能吃到固定不变的菜品阵容",
-  "at": "2026-08-15T04:01:57.916Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/los-angeles-santa-monica-pier": {
   "hash": "0ee310a6598a",
@@ -25655,11 +25655,11 @@
   "at": "2026-08-15T04:03:31.377Z"
  },
  "zh/makati-kowloon-station": {
-  "hash": "d227e1a850a8",
+  "hash": "74bcfb248397",
   "score": 1,
   "registerBreak": false,
-  "worst": "当一家老字号厨房的下一代自立门户时,通常意味着他们已经吃透了技艺,如今正在精益求精",
-  "at": "2026-08-15T04:03:06.691Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/malacca-a-famosa": {
   "hash": "ed09c99974ee",
@@ -32095,11 +32095,11 @@
   "at": "2026-10-26T17:55:16.777Z"
  },
  "ko/busan-billie-jean": {
-  "hash": "b76280ba2c95",
+  "hash": "601fbcfa4a7d",
   "score": 1,
   "registerBreak": false,
-  "worst": "이런 평판이 붙은 곳은 시간이 지날수록 손님이 점점 더 몰리기 마련입니다.",
-  "at": "2026-10-12T01:46:55.340Z"
+  "worst": "",
+  "at": "2026-12-27T10:03:11.267Z"
  },
  "ko/canggu-aged-and-butchered": {
   "hash": "304c3eab8878",
@@ -43491,18 +43491,18 @@
   "at": "2026-12-12T23:21:29.821Z"
  },
  "es/downtown-dubai-sky-views-observatory": {
-  "hash": "7c129317d985",
+  "hash": "d009770db7bf",
   "score": 1,
   "registerBreak": false,
-  "worst": "Aunque se encuentra a menos altura que en At the Top, la torre aparece en sus fotos.",
-  "at": "2026-12-13T07:43:13.461Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/kennedy-town-new-praya-kennedy-town": {
-  "hash": "7731e1d0a96d",
+  "hash": "d49b3af711fe",
   "score": 1,
   "registerBreak": false,
-  "worst": "así de lleno... Pise con cuidado sobre los tablones.",
-  "at": "2026-12-13T07:43:14.498Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/lombok-malimbu-hill": {
   "hash": "b0a424d470e2",
@@ -43512,18 +43512,18 @@
   "at": "2026-12-13T07:43:18.071Z"
  },
  "ja/downtown-dubai-sky-views-observatory": {
-  "hash": "a7503c32804a",
-  "score": 0,
-  "registerBreak": false,
-  "worst": "",
-  "at": "2026-12-13T07:43:18.565Z"
- },
- "ja/kennedy-town-new-praya-kennedy-town": {
-  "hash": "0ba44a4ab51f",
+  "hash": "6fe76a73a61b",
   "score": 1,
   "registerBreak": false,
-  "worst": "摩天楼が見えないことこそが、この場所の魅力です。",
-  "at": "2026-12-13T07:43:19.217Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/kennedy-town-new-praya-kennedy-town": {
+  "hash": "294d34412453",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/lombok-malimbu-hill": {
   "hash": "27a9963d0214",
@@ -43533,18 +43533,18 @@
   "at": "2026-12-13T07:43:20.205Z"
  },
  "ko/downtown-dubai-sky-views-observatory": {
-  "hash": "056d04f13d07",
+  "hash": "3c3007bf5285",
   "score": 1,
   "registerBreak": false,
-  "worst": "얻는 것과 잃는 것이 분명하며, 바로 그 점이 이곳의 매력입니다.",
-  "at": "2026-12-13T07:43:26.992Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/kennedy-town-new-praya-kennedy-town": {
-  "hash": "af4cccfeb9c1",
+  "hash": "36209eb2d5c6",
   "score": 1,
   "registerBreak": false,
-  "worst": "판자 위에서는 발밑을 조심하세요.",
-  "at": "2026-12-13T07:43:27.771Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/lombok-malimbu-hill": {
   "hash": "cd047ae35a69",
@@ -43554,18 +43554,18 @@
   "at": "2026-12-13T07:43:28.279Z"
  },
  "zh/downtown-dubai-sky-views-observatory": {
-  "hash": "9e2bba085c53",
+  "hash": "b31bc0070251",
   "score": 1,
   "registerBreak": false,
-  "worst": "这里的取舍和卖点都在于此：论高度，它比不上登峰观景台（At the Top），但哈利法塔本身能完整入镜。",
-  "at": "2026-12-13T07:43:29.057Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/kennedy-town-new-praya-kennedy-town": {
-  "hash": "30f7e6b0d19b",
+  "hash": "c9f2e13e3b33",
   "score": 1,
   "registerBreak": false,
-  "worst": "香港大多数海港景观都是隔海遥望九龙，而在这里，你面朝西方，望向青洲和往来船只的航道",
-  "at": "2026-12-13T07:43:30.036Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/lombok-malimbu-hill": {
   "hash": "ee8200788c6f",
@@ -43988,67 +43988,67 @@
   "at": "2026-12-16T07:31:09.054Z"
  },
  "es/lake-tekapo-dark-sky-project": {
-  "hash": "3f93953dced4",
+  "hash": "d56411fac35f",
   "score": 1,
-  "registerBreak": false,
-  "worst": "Las visitas nocturnas deben tratarse como un vuelo: no basta con presentarse sin más.",
-  "at": "2026-12-16T07:31:10.845Z"
- },
- "es/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "hash": "0bc3d347f2b2",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "la iglesia abre de 7:30am a 12pm, cierra hasta las 3pm y vuelve a abrir hasta las 6pm",
-  "at": "2026-12-16T07:31:15.927Z"
- },
- "ja/lake-tekapo-dark-sky-project": {
-  "hash": "9ad45e33d999",
-  "score": 1,
-  "registerBreak": false,
-  "worst": "湖の対岸にそびえるマウント・ジョンの山頂で、カンタベリー大学の天文台が置かれています。",
-  "at": "2026-12-16T07:31:22.493Z"
- },
- "ja/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "hash": "d17a819742a8",
-  "score": 0,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-16T07:31:23.908Z"
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
+  "hash": "0dec514897a6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/lake-tekapo-dark-sky-project": {
+  "hash": "dac99be617cf",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
+  "hash": "59abf6feb1a4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/lake-tekapo-dark-sky-project": {
-  "hash": "26df892c1e9d",
+  "hash": "320716b5e487",
   "score": 1,
   "registerBreak": false,
-  "worst": "흰색 손전등 하나만 켜져도 모두의 야간 시력이 처음으로 돌아갑니다.",
-  "at": "2026-12-16T07:31:24.850Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "hash": "64577471a000",
+  "hash": "6814a750072a",
   "score": 1,
   "registerBreak": false,
-  "worst": "문을 연 뒤 처음 90분을 빼면 오전과 오후 운영 시간 전체가 혼잡한 셈입니다.",
-  "at": "2026-12-16T07:31:32.650Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/lake-tekapo-dark-sky-project": {
-  "hash": "61fc1095aff7",
+  "hash": "bad7fecdcc4f",
   "score": 1,
   "registerBreak": false,
-  "worst": "夜间团要像订机票一样对待，别指望到场再买。",
-  "at": "2026-12-16T07:31:38.737Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "hash": "881d43be16b1",
+  "hash": "b5f4209e5d59",
   "score": 1,
   "registerBreak": false,
-  "worst": "画师采用凸起的贴金工艺，哪怕只有一点光线照进来，也能闪闪发亮。",
-  "at": "2026-12-16T07:31:39.669Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/kuantan-teluk-cempedak-beach": {
-  "hash": "5c67defac0c4",
+  "hash": "65ef9c18f22d",
   "score": 1,
   "registerBreak": false,
-  "worst": "toma cualquier bolsa de plástico por un almuerzo a domicilio",
-  "at": "2026-12-17T07:35:35.786Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/marina-bay-spectra-a-light-water-show": {
   "hash": "0b1d4e9a201e",
@@ -44058,11 +44058,11 @@
   "at": "2026-12-17T07:35:36.887Z"
  },
  "ja/kuantan-teluk-cempedak-beach": {
-  "hash": "b5550b75e3a0",
-  "score": 0,
+  "hash": "a16f5b773b17",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-17T07:35:37.760Z"
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/marina-bay-spectra-a-light-water-show": {
   "hash": "e6197841d877",
@@ -44072,11 +44072,11 @@
   "at": "2026-12-17T07:35:44.818Z"
  },
  "ko/kuantan-teluk-cempedak-beach": {
-  "hash": "6fdcc800a9f9",
-  "score": 0,
+  "hash": "f8ff13510eb2",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-17T07:35:45.453Z"
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/marina-bay-spectra-a-light-water-show": {
   "hash": "36ff98f03168",
@@ -44086,11 +44086,11 @@
   "at": "2026-12-17T07:35:51.535Z"
  },
  "zh/kuantan-teluk-cempedak-beach": {
-  "hash": "7d804c3ed871",
+  "hash": "f9a8f3f423e5",
   "score": 1,
   "registerBreak": false,
-  "worst": "走上马路去吃饭时，大多数人会套一件T恤或围上纱笼，把身体遮一遮才是尊重当地的做法。",
-  "at": "2026-12-17T07:35:55.041Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/marina-bay-spectra-a-light-water-show": {
   "hash": "1ada0d60972a",
@@ -44317,11 +44317,11 @@
   "at": "2026-12-20T07:41:28.172Z"
  },
  "es/daegu-ayang-railroad": {
-  "hash": "2d889d76e74a",
+  "hash": "4c1152a8fb3d",
   "score": 1,
   "registerBreak": false,
-  "worst": "Procure no ir un fin de semana entre 3pm y 11pm.",
-  "at": "2026-12-21T07:34:30.964Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/naoshima-naoshima-pavilion": {
   "hash": "8c2dc00494b1",
@@ -44331,11 +44331,11 @@
   "at": "2026-12-21T07:34:35.667Z"
  },
  "ja/daegu-ayang-railroad": {
-  "hash": "06111446dc63",
+  "hash": "6c72c10a2c5a",
   "score": 1,
   "registerBreak": false,
-  "worst": "この時間は低い朝日が川面を照らし、観光客よりも川沿いをジョギングする人のほうが多いくらいです。",
-  "at": "2026-12-21T07:34:36.655Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/naoshima-naoshima-pavilion": {
   "hash": "70be72cfb06a",
@@ -44345,11 +44345,11 @@
   "at": "2026-12-21T07:34:37.559Z"
  },
  "ko/daegu-ayang-railroad": {
-  "hash": "d3f258160acb",
+  "hash": "573679c18f4e",
   "score": 1,
   "registerBreak": false,
-  "worst": "어디까지나 다리를 건너는 산책이니 박물관 같은 볼거리를 기대하지는 마시기 바랍니다.",
-  "at": "2026-12-21T07:34:38.530Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/naoshima-naoshima-pavilion": {
   "hash": "e5d25325cf56",
@@ -44359,11 +44359,11 @@
   "at": "2026-12-21T07:34:45.537Z"
  },
  "zh/daegu-ayang-railroad": {
-  "hash": "155c06bb6300",
+  "hash": "57d072b14b51",
   "score": 1,
   "registerBreak": false,
-  "worst": "据谷歌地图目前显示，这座桥24小时开放。",
-  "at": "2026-12-21T07:34:46.329Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/naoshima-naoshima-pavilion": {
   "hash": "03977f50ca1e",
@@ -44541,11 +44541,11 @@
   "at": "2026-12-22T08:25:25.268Z"
  },
  "es/altyn-emel-aktau-mountains": {
-  "hash": "5b8c17c77458",
+  "hash": "a3784172311c",
   "score": 1,
   "registerBreak": false,
-  "worst": "Lleve tenges en efectivo** para las pequeñas compras en el pueblo. Por estos",
-  "at": "2026-12-22T08:19:21.277Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/almaty-kok-tobe-hill": {
   "hash": "b36720bcf803",
@@ -44562,11 +44562,11 @@
   "at": "2026-12-22T08:19:23.042Z"
  },
  "ja/altyn-emel-aktau-mountains": {
-  "hash": "33c66417b085",
+  "hash": "6be58a8e7b8f",
   "score": 1,
   "registerBreak": false,
-  "worst": "夏の丘は、まるで反射式のオーブンのようです。",
-  "at": "2026-12-22T08:19:27.795Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/almaty-kok-tobe-hill": {
   "hash": "b4ef1970c625",
@@ -44583,11 +44583,11 @@
   "at": "2026-12-22T08:19:29.321Z"
  },
  "ko/altyn-emel-aktau-mountains": {
-  "hash": "c11988419d05",
+  "hash": "c9b4a8945575",
   "score": 1,
   "registerBreak": false,
-  "worst": "갑상선가젤(제이란): 대개 멀리서 옅은 색 엉덩이가 언뜻 스치는 정도로만 보입니다",
-  "at": "2026-12-22T08:19:30.345Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/almaty-kok-tobe-hill": {
   "hash": "e014c365e56e",
@@ -44604,11 +44604,11 @@
   "at": "2026-12-22T08:25:37.418Z"
  },
  "zh/altyn-emel-aktau-mountains": {
-  "hash": "0759e1d33a27",
+  "hash": "cbd0fac3a312",
   "score": 1,
   "registerBreak": false,
-  "worst": "阿克套山的清静，源于路途遥远，而不是默默无闻。",
-  "at": "2026-12-22T08:19:43.121Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/almaty-almaty-museum-of-arts": {
   "hash": "b540ebf8daaa",
@@ -44618,11 +44618,11 @@
   "at": "2026-12-23T07:34:07.235Z"
  },
  "es/paju-dora-observatory": {
-  "hash": "063dea88783a",
+  "hash": "26ad20cc3156",
   "score": 1,
   "registerBreak": false,
-  "worst": "Lo que justifica la visita es esa apariencia serena, sabiendo lo que en realidad se tiene delante.",
-  "at": "2026-12-23T07:34:11.863Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/almaty-almaty-museum-of-arts": {
   "hash": "ef6975cabc1d",
@@ -44632,11 +44632,11 @@
   "at": "2026-12-23T07:34:12.880Z"
  },
  "ja/paju-dora-observatory": {
-  "hash": "ad95d98a454a",
+  "hash": "016693ace02e",
   "score": 1,
   "registerBreak": false,
-  "worst": "その場所が何であるかを知りながら、驚くほど穏やかでありふれた景色を眺めること。それこそがここを訪れる理由です。",
-  "at": "2026-12-23T07:34:19.313Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/almaty-almaty-museum-of-arts": {
   "hash": "3de0f7a455a4",
@@ -44646,11 +44646,11 @@
   "at": "2026-12-23T07:34:20.391Z"
  },
  "ko/paju-dora-observatory": {
-  "hash": "4dda47f01e67",
+  "hash": "234c63b3472b",
   "score": 1,
   "registerBreak": false,
-  "worst": "편집부 요약에서는 이곳을 유료 망원경이 설치된 언덕 위 전망 시설로 소개하는데, 실제로 누구나...",
-  "at": "2026-12-23T07:34:25.464Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/almaty-almaty-museum-of-arts": {
   "hash": "c536e63f84ca",
@@ -44660,11 +44660,11 @@
   "at": "2026-12-23T07:34:32.160Z"
  },
  "zh/paju-dora-observatory": {
-  "hash": "afa55ce32e5e",
+  "hash": "145cbfe0f08e",
   "score": 1,
   "registerBreak": false,
-  "worst": "轻装出行，查天气预报时关注雾霾而不是下雨。",
-  "at": "2026-12-23T07:34:33.087Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/singapore-bts-arirang-world-tour": {
   "hash": "4ce7b699f47c",
@@ -44688,11 +44688,11 @@
   "at": "2026-12-23T08:29:36.167Z"
  },
  "es/almaty-auyl": {
-  "hash": "18d3f99557d6",
+  "hash": "e4dc6d332e43",
   "score": 1,
   "registerBreak": false,
-  "worst": "Pegue la dirección en cirílico, улица Керей-Жанибек хандар 586, para que la aplicación localic",
-  "at": "2026-12-23T08:29:37.126Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/almaty-ascension-cathedral": {
   "hash": "bfeaa9212839",
@@ -44702,11 +44702,11 @@
   "at": "2026-12-23T08:29:40.470Z"
  },
  "ja/almaty-auyl": {
-  "hash": "4004feef7e74",
+  "hash": "68ca1e3f3a51",
   "score": 1,
   "registerBreak": false,
-  "worst": "そんな名前を街なかのレストランが掲げているのですから、メニューを見る前から、もてなしの心をうたっているといえるでしょう。",
-  "at": "2026-12-23T08:29:41.376Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/almaty-ascension-cathedral": {
   "hash": "e385e9bc9f99",
@@ -44716,11 +44716,11 @@
   "at": "2026-12-23T08:29:45.833Z"
  },
  "ko/almaty-auyl": {
-  "hash": "b4dbadc2b557",
+  "hash": "fffea92fdbb0",
   "score": 1,
   "registerBreak": false,
-  "worst": "혼잡 시간대 예측은 이례적일 만큼 뚜렷합니다.",
-  "at": "2026-12-23T08:29:50.211Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/almaty-central-state-museum-of-the-republic-of-kazakhstan": {
   "hash": "1dcaf68d919d",
@@ -44737,11 +44737,11 @@
   "at": "2026-12-23T08:29:59.230Z"
  },
  "zh/almaty-auyl": {
-  "hash": "bc69a2af7265",
+  "hash": "3aae509b4132",
   "score": 1,
   "registerBreak": false,
-  "worst": "还没等你看到菜单，就已经先许下了热情待客的承诺。",
-  "at": "2026-12-23T08:30:04.593Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/almaty-central-state-museum-of-the-republic-of-kazakhstan": {
   "hash": "8d6e66eb7d10",
@@ -47894,11 +47894,11 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/altyn-emel-tamgaly-tas-petroglyphs": {
-  "hash": "b3cfd4dc92a6",
-  "score": 0,
+  "hash": "68b443cd17e0",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:17:35.302Z"
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "es/karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse": {
   "hash": "3dcb0e4d83ce",
@@ -47908,18 +47908,18 @@
   "at": "2026-12-27T08:17:36.097Z"
  },
  "es/mangystau-otpan-tau": {
-  "hash": "1f85bb891d50",
+  "hash": "389498259527",
   "score": 1,
   "registerBreak": false,
-  "worst": "Las sombras de las nubes, deslizándose por la estepa, dan la verdadera medida de su inmensidad.",
-  "at": "2026-12-27T08:17:37.108Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/altyn-emel-tamgaly-tas-petroglyphs": {
-  "hash": "25aa8b0e5e00",
+  "hash": "6ac153b27f4d",
   "score": 1,
   "registerBreak": false,
-  "worst": "数千年にわたり、人々がこの同じ川辺で足を止め、岩に痕跡を残してきたことになります。",
-  "at": "2026-12-27T08:17:38.006Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse": {
   "hash": "36b4a4ebaac0",
@@ -47929,18 +47929,18 @@
   "at": "2026-12-27T08:17:38.985Z"
  },
  "ja/mangystau-otpan-tau": {
-  "hash": "f959f69040c1",
+  "hash": "646e75be38d4",
   "score": 1,
   "registerBreak": false,
-  "worst": "博物館の開館時間は、信頼できる公開情報がありません。",
-  "at": "2026-12-27T08:17:44.395Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/altyn-emel-tamgaly-tas-petroglyphs": {
-  "hash": "e4721c7eaf87",
+  "hash": "929e0c73efd7",
   "score": 1,
   "registerBreak": false,
-  "worst": "일리강 기슭까지 가는 법",
-  "at": "2026-12-27T08:17:45.104Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse": {
   "hash": "fae0c3fb6553",
@@ -47950,18 +47950,18 @@
   "at": "2026-12-27T08:17:53.715Z"
  },
  "ko/mangystau-otpan-tau": {
-  "hash": "32cedb3b01fc",
+  "hash": "5ee246ff39d0",
   "score": 1,
   "registerBreak": false,
-  "worst": "오트판 타우(Otpan Tau)가 솟은 곳은 대부분 평탄한 땅입니다... 눈에 걸리는 것이 거의 없습니다.",
-  "at": "2026-12-27T08:17:57.933Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/altyn-emel-tamgaly-tas-petroglyphs": {
-  "hash": "52b5f108d151",
+  "hash": "6c37213cd7e2",
   "score": 1,
   "registerBreak": false,
-  "worst": "进入无信号区之前，先把地址代码3X6W+GFG输入地图应用。",
-  "at": "2026-12-27T08:17:59.052Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/karaganda-statue-of-viktor-tsoy-zvezda-po-imeni-solntse": {
   "hash": "71842204613a",
@@ -47971,11 +47971,11 @@
   "at": "2026-12-27T08:17:59.762Z"
  },
  "zh/mangystau-otpan-tau": {
-  "hash": "557ab06efa48",
+  "hash": "67888dab9314",
   "score": 1,
   "registerBreak": false,
-  "worst": "离开主路后，曼格斯套各地的手机信号时有时无。",
-  "at": "2026-12-27T08:19:09.916Z"
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/almaty-ile-alatau-national-park": {
   "hash": "7f6d65f7fa98",
@@ -51357,5 +51357,817 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:11:23.568Z"
+ },
+ "ko/kuala-lumpur-kapitan-s-club": {
+  "hash": "0714b9562f95",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/kuala-lumpur-kapitan-s-club": {
+  "hash": "808521f2a484",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/kuala-lumpur-kapitan-s-club": {
+  "hash": "cf92b03a83ac",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/kuala-lumpur-kapitan-s-club": {
+  "hash": "fdbd137b8a05",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/kuala-lumpur-tangga": {
+  "hash": "029280175a8a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/kuala-lumpur-tangga": {
+  "hash": "fbdd4f7b4bf5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/kuala-lumpur-tangga": {
+  "hash": "9e76179bad91",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/kuala-lumpur-tangga": {
+  "hash": "d00b88001f49",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/milan-la-latteria": {
+  "hash": "80a92f06c71a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/milan-la-latteria": {
+  "hash": "4189474ac20f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/milan-la-latteria": {
+  "hash": "2639a56d0870",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/milan-la-latteria": {
+  "hash": "fb4969fe3b49",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/milan-sandi": {
+  "hash": "4c3e3059bae8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/phnom-penh-metro-hassakan": {
+  "hash": "1546c6a302ee",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/phnom-penh-metro-hassakan": {
+  "hash": "3985921131ae",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/phnom-penh-metro-hassakan": {
+  "hash": "4ba37db690ba",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/phnom-penh-metro-hassakan": {
+  "hash": "9a4d1ba33b01",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/samarkand-sirius-restaurant": {
+  "hash": "d2a0c2ca0135",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/samarkand-sirius-restaurant": {
+  "hash": "ca1a5275c552",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/samarkand-sirius-restaurant": {
+  "hash": "582152788f08",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/samarkand-sirius-restaurant": {
+  "hash": "f2813258f632",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/tainan-moonrock-cafe": {
+  "hash": "0dfe362cfefc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/tainan-moonrock-cafe": {
+  "hash": "2231cd1e53e8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/tainan-moonrock-cafe": {
+  "hash": "cf702e7404dc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/tainan-moonrock-cafe": {
+  "hash": "f0ec1bc945db",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/tashkent-jumanji-restaurant": {
+  "hash": "c9491ff55eae",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/tashkent-jumanji-restaurant": {
+  "hash": "ba1c4fe605ca",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/tashkent-jumanji-restaurant": {
+  "hash": "c6f9a813257e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/tashkent-jumanji-restaurant": {
+  "hash": "f24a293a59ae",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/phnom-penh-mara-steak-wok-wine": {
+  "hash": "d567e94529ee",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/phnom-penh-mara-steak-wok-wine": {
+  "hash": "f99af33723f9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/phnom-penh-mara-steak-wok-wine": {
+  "hash": "d241ee74689c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/phnom-penh-mara-steak-wok-wine": {
+  "hash": "7dfcf1adaef3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/siem-reap-dialogue-26-street-26-dining-strip": {
+  "hash": "833a2c4f997d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/siem-reap-dialogue-26-street-26-dining-strip": {
+  "hash": "a81d9fa08449",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/siem-reap-dialogue-26-street-26-dining-strip": {
+  "hash": "0271c111f805",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/siem-reap-dialogue-26-street-26-dining-strip": {
+  "hash": "3454e1d69c2e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/tashkent-bon": {
+  "hash": "1c805a0d13c2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/tashkent-bon": {
+  "hash": "8730f009c3ad",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/tashkent-bon": {
+  "hash": "c924782710f7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/tashkent-bon": {
+  "hash": "d35ca640bb5c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/lyon-ayla": {
+  "hash": "153a79128f1e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/lyon-ayla": {
+  "hash": "8f481f923205",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/lyon-ayla": {
+  "hash": "1299d09be868",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/lyon-ayla": {
+  "hash": "4f73280d1066",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/jakarta-esa": {
+  "hash": "3a1791372dd8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/jakarta-esa": {
+  "hash": "450d54526337",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/jakarta-esa": {
+  "hash": "6dd7bb41e506",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/jakarta-esa": {
+  "hash": "0e3bebf292cf",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/altyn-emel-the-singing-dune": {
+  "hash": "aaa640644932",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/altyn-emel-the-singing-dune": {
+  "hash": "d781160ac732",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/altyn-emel-the-singing-dune": {
+  "hash": "f838d9a642c9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/altyn-emel-the-singing-dune": {
+  "hash": "a0181128f7b3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/saty-kaindy": {
+  "hash": "869612e781dc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/saty-kaindy": {
+  "hash": "a3e501277000",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/saty-kaindy": {
+  "hash": "4f5c01c2d352",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/saty-kaindy": {
+  "hash": "6f0bed996728",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/mangystau-sherkala": {
+  "hash": "9ab7b8b8d018",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/mangystau-sherkala": {
+  "hash": "cbb486b3cb6c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/mangystau-sherkala": {
+  "hash": "f8d67da964bc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/mangystau-sherkala": {
+  "hash": "0d4f69588cef",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/rotorua-redwoods-treewalk": {
+  "hash": "297f6e9bffed",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/rotorua-redwoods-treewalk": {
+  "hash": "7188bf0daade",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/rotorua-redwoods-treewalk": {
+  "hash": "13dd2fd88225",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/rotorua-redwoods-treewalk": {
+  "hash": "ca9f5553934c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/matamata-kaimai-mamaku-lookout": {
+  "hash": "6dc47f82d755",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/matamata-kaimai-mamaku-lookout": {
+  "hash": "39538156345e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/matamata-kaimai-mamaku-lookout": {
+  "hash": "19df93d5294d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/matamata-kaimai-mamaku-lookout": {
+  "hash": "2a8cf664db26",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/taraz-aisha-bibi-mausoleum": {
+  "hash": "a1b57ca8b7a7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/taraz-aisha-bibi-mausoleum": {
+  "hash": "1893b67c8863",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/taraz-aisha-bibi-mausoleum": {
+  "hash": "01f7a429352f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/taraz-aisha-bibi-mausoleum": {
+  "hash": "126cff3b3262",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/pavlodar-mashkhur-zhusup-mosque": {
+  "hash": "b1a3dab32f9e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/pavlodar-mashkhur-zhusup-mosque": {
+  "hash": "3fd28fc6e25e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/pavlodar-mashkhur-zhusup-mosque": {
+  "hash": "2c52b6ac15cb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/pavlodar-mashkhur-zhusup-mosque": {
+  "hash": "39505ad95d21",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/astana-hazrat-sultan-mosque": {
+  "hash": "85d55ca35100",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/astana-hazrat-sultan-mosque": {
+  "hash": "2deed86b1c5f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/astana-hazrat-sultan-mosque": {
+  "hash": "9a98f053ccc4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/astana-hazrat-sultan-mosque": {
+  "hash": "6906f873297a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/semey-abai-museum": {
+  "hash": "c406ecd5eda2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/semey-abai-museum": {
+  "hash": "bb9d05267027",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/semey-abai-museum": {
+  "hash": "62cd9841d740",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/semey-abai-museum": {
+  "hash": "e2ab44023f3c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/suwon-flying-suwon": {
+  "hash": "b0a8d21e727a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/suwon-flying-suwon": {
+  "hash": "25770a7d8189",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/suwon-flying-suwon": {
+  "hash": "db3f239f1fb3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/suwon-flying-suwon": {
+  "hash": "0f4013b6109d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/kumamoto-hanaokayama-park": {
+  "hash": "0cb8c3be293e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/kumamoto-hanaokayama-park": {
+  "hash": "c5d2e88a41c8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/kumamoto-hanaokayama-park": {
+  "hash": "dc1abf89de0a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/kumamoto-hanaokayama-park": {
+  "hash": "b01df65d6780",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/sentosa-southernmost-point-of-continental-asia": {
+  "hash": "abf6212cc9e1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/sentosa-southernmost-point-of-continental-asia": {
+  "hash": "4ac937bba238",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/sentosa-southernmost-point-of-continental-asia": {
+  "hash": "4ada87f4f44a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/sentosa-southernmost-point-of-continental-asia": {
+  "hash": "15f6a7c7ec50",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/karaganda-karagandy-zoo": {
+  "hash": "71883d6cf3e5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/karaganda-karagandy-zoo": {
+  "hash": "78fbe2dfcaab",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/karaganda-karagandy-zoo": {
+  "hash": "8fa3e8f0affd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/karaganda-karagandy-zoo": {
+  "hash": "487d271f09d2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/karaganda-dolce-city-cafe": {
+  "hash": "57996b876696",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/karaganda-dolce-city-cafe": {
+  "hash": "1ffefa653fd7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/karaganda-dolce-city-cafe": {
+  "hash": "95b8d964f0be",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/karaganda-dolce-city-cafe": {
+  "hash": "236e24667139",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/burabay-nature-museum": {
+  "hash": "2d83236a7d12",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/burabay-nature-museum": {
+  "hash": "10896ed73922",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/burabay-nature-museum": {
+  "hash": "77db8f3d67fd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/burabay-nature-museum": {
+  "hash": "68fe472bba1e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ko/astana-astana-opera": {
+  "hash": "2be4134e0136",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/astana-astana-opera": {
+  "hash": "4539b0e31e89",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "es/astana-astana-opera": {
+  "hash": "910cc08cdef0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "zh/astana-astana-opera": {
+  "hash": "484fec2c315d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T09:57:11.674Z"
+ },
+ "ja/busan-billie-jean": {
+  "hash": "724757dfcec8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:03:11.267Z"
+ },
+ "es/busan-billie-jean": {
+  "hash": "882c57d4fb96",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:03:11.267Z"
+ },
+ "zh/busan-billie-jean": {
+  "hash": "3de2d5bc693c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T10:03:11.267Z"
  }
 }

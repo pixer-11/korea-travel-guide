@@ -641,6 +641,10 @@ export function regionRedirects() {
     const dk = draftBySlug.get(kept);
     for (const p of ['', '/ko', '/ja', '/es', '/zh']) {
       if (dk) {
+        // The gone twin still has its own held file, so the worker table already
+        // sends it to the hub like every other held post (2026-12-27, the first
+        // time the guide that stayed closed after its twin had been merged away).
+        if (draftBySlug.has(gone)) continue;
         const reg = canon(dk.region);
         // The kept twin is in quarantine, so this destination is temporary too —
         // 302 for the same reason as the drafts loop (see its note).

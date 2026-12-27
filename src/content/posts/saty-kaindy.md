@@ -45,6 +45,7 @@ faq:
     a: "Kaindy is inside a national park, and you pay entry at the checkpoint on the approach, where the current fee is posted. There are no shops or cafés at the lake, so bring water, food and a warm layer from Saty."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A forest standing in a lake
@@ -63,7 +64,7 @@ The water's milky turquoise comes from fine limestone sediment suspended in it. 
 
 ## Getting from Saty up the gorge
 
-Saty is the base. It's a small village in Raiymbek District, a long day's drive east of Almaty, usually four to five hours depending on road works and stops. Most visitors combine it with the Kolsai Lakes and Charyn Canyon on a two- or three-day loop. Kaindy sits inside the Kolsai Köl-Saty national park area.
+Saty is the base. It's a small village in Kegen District, a long day's drive east of Almaty, usually four to five hours depending on road works and stops. Most visitors combine it with the Kolsai Lakes and Charyn Canyon on a two- or three-day loop. Kaindy sits inside the Kolsai Köl-Saty national park area.
 
 From Saty a dirt track heads south up the Kaindy valley. The early section crosses streams and open meadow, then the surface gets rocky and rutted. Ordinary cars can manage part of it in dry weather; the upper stretch is really for high-clearance 4x4s. After rain it turns to mud.
 
@@ -85,7 +86,7 @@ Mobile signal fades quickly up the gorge, so download maps before you leave the 
 
 Summer and early autumn are the practical season. From June to September the track is usually dry enough, the forest is green and the water is at its clearest blue. September adds yellow birch leaves against the dark spruce, which many photographers think is the best combination.
 
-Spring snowmelt brings muddy roads and higher, cloudier water. In winter the lake freezes solid and the trunks stand up out of the ice. Specialist operators run ice-diving trips under it, but reaching the lake then depends on snow and needs a local guide.
+Spring snowmelt brings muddy roads and higher, cloudier water. In winter the lake freezes over and the trunks stand up out of the ice. Specialist operators run ice-diving trips under it, but reaching the lake then depends on snow and needs a local guide.
 
 Time of day matters too. Morning light reaches the water before the afternoon clouds that often build over the range in summer. Calm air early on also gives you the reflections. Since Kaindy still sees relatively few visitors, an early start often means sharing the shore with only a handful of people.
 

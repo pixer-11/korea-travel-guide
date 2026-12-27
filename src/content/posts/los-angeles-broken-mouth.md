@@ -29,6 +29,9 @@ heroImage:
   focus:
     x: 50
     'y': 60
+draft: true
+heldReason: closed
+heldFinal: The restaurant's own site says it is temporarily closed while it moves to Koreatown (read 2026-12-27). Release only with the new address.
 ---
 
 ## Why Broken Mouth is worth the detour

@@ -63,15 +63,16 @@ faq:
   - q: When is the quietest time to visit Sky Views Observatory?
     a: On weekdays it is usually calmest between 10am and 11am. On weekends the quiet window runs from 10am to 2pm. Try not to go on weekends between 4pm and 8pm, the busiest period.
   - q: How do I get to Sky Views Observatory?
-    a: Take the Dubai Metro Red Line to Burj Khalifa/Dubai Mall Station and walk through Dubai Mall to the Address Sky View towers on its northern edge. Enter through the hotel complex, not the Burj Khalifa ticket hall.
+    a: Take the Dubai Metro Red Line to Burj Khalifa/Dubai Mall Station and follow the covered link towards Dubai Mall, which leads to the entrance on Level 1. From the street, use the entrance on Level 0 of Tower 1, near the residential entrance.
   - q: What are the opening hours?
     a: It opens 10:00am–8:00pm every day. Hours can change by season and on holidays, so check the official site before you go.
   - q: Is the Edge Walk included in general entry?
-    a: No. The Edge Walk is booked separately and has its own age, height and health rules. You'll find them, with current prices, on the official site.
+    a: No. The Edge Walk is booked separately and starts at 10:30am. It has its own age, height and health rules, which you'll find with current prices on the official site.
   - q: How long should I spend there?
     a: Allow 45 minutes to an hour for the deck and glass slide, plus extra time if you book the Edge Walk. It fits easily alongside Dubai Mall and the Dubai Fountain in half a day.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 Most observation decks in Downtown Dubai put you on top of the Burj Khalifa. Sky Views turns you around to look at it. From high up on the Address Sky View towers, the world's tallest building fills the window in front of you. The Dubai Fountain lake and the low roofs of the Old Town sit at its foot.
@@ -92,7 +93,7 @@ Inside, floor-to-ceiling glass wraps the deck. Glass panels set into the floor l
 
 ## The slide and the Edge Walk
 
-This is what separates Sky Views from its neighbours. A fully glass tube slide drops you from one level of the observatory to the one below. It runs along the outside of the building, so you see the street far beneath you as you go down.
+This is what separates Sky Views from its neighbours. A fully glass tube slide drops you from one level of the observatory to the one below. It runs along the outside of the building, so you see the street far beneath you as you go down. You need to be between 120 cm and 200 cm tall, each ticket is good for one slide, and at busy times the wait can reach 30 minutes.
 
 The Edge Walk is the bigger commitment. Wearing a harness clipped to an overhead rail, you walk around a ledge on the outside of the tower with no glass between you and the drop.
 
@@ -112,11 +113,11 @@ Morning light falls on the Burj Khalifa's eastern face, which helps photos. Late
 
 ## Getting to Address Sky View
 
-Take the Dubai Metro Red Line to Burj Khalifa/Dubai Mall Station. From there the covered, air-conditioned walkway leads into Dubai Mall. The Address Sky View towers stand on the mall's northern edge, off Sheikh Mohammed bin Rashid Boulevard.
+Take the Dubai Metro Red Line to Burj Khalifa/Dubai Mall Station. From there follow the covered, air-conditioned link towards Dubai Mall. It leads to the observatory entrance on Level 1.
 
-Entry is through the hotel complex rather than the mall's own Burj Khalifa ticket hall. That mix-up is easy to make, so follow the hotel's signs for the observatory.
+Arriving at street level, look for Level 0 of Address Sky View Tower 1. The door is near the tower's residential entrance. Don't confuse it with the Burj Khalifa ticket hall inside Dubai Mall.
 
-Taxis and ride-hail cars can drop you at the hotel forecourt. Arriving by car, Dubai Mall's large car parks are the usual fallback.
+Taxis and ride-hail cars can drop you at the hotel forecourt. If you're arriving by car, Dubai Mall's large car parks are the usual fallback.
 
 ## Getting through the door smoothly
 
@@ -124,9 +125,9 @@ Buy your ticket online in advance. Sky Views uses timed entry, and on busy weeke
 
 Expect a security check of your bags at the entrance. Cards and phone payments are accepted throughout Downtown, and tipping isn't expected for a self-guided visit.
 
-On the slide, staff send people down one at a time and ask you to hold loose items. Keep phones in a zipped pocket unless they tell you otherwise. For the Edge Walk, wear closed shoes. Your belongings go into lockers before you're harnessed.
+Staff send people down the slide one at a time. Your phone, any sharp jewellery and other belongings go into a pouch first. For the Edge Walk, wear closed shoes. Your belongings go into lockers before you're harnessed.
 
-Dress the way you would for a Dubai hotel lobby: shoulders and knees covered is the comfortable default, and nobody on the deck will look twice.
+Dress the way you would for a Dubai hotel lobby: shoulders and knees covered is the comfortable default, and nobody on the deck will look twice. If you want to use the slide, come in trousers and flat shoes, because skirts, dresses and high heels aren't allowed on it.
 
 ## How long to give it
 

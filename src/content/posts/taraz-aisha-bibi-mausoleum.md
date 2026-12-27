@@ -41,7 +41,7 @@ place:
 tags:
   - "taraz"
   - "Aisha Bibi Mausoleum"
-quickAnswer: Aisha Bibi Mausoleum sits in Aisha Bibi village, about 18 km west of central Taraz, and is easiest to reach by taxi. It is a small medieval Karakhanid tomb with walls made entirely of carved terracotta tiles. It opens 9am–6pm every day, and an hour is enough to see it with the neighbouring Babaji Khatun Mausoleum.
+quickAnswer: Aisha Bibi Mausoleum sits in Aisha Bibi village, about 18 km west of central Taraz, and is easiest to reach by taxi. It is a small medieval Karakhanid tomb with outer walls clad in carved terracotta tiles. It opens 9am–6pm every day, and an hour is enough to see it with the neighbouring Babaji Khatun Mausoleum.
 faq:
   - q: How do I get to Aisha Bibi Mausoleum from Taraz?
     a: It is in Aisha Bibi village, about 18 km west of central Taraz on the road toward Shymkent. A taxi or ride-hailing car is easiest. Agree a return trip or a waiting time with the driver, because cars can be scarce in the village.
@@ -55,9 +55,10 @@ faq:
     a: Babaji Khatun Mausoleum stands on the same grounds. Back in Taraz you can visit the Karakhan and Dauitbek mausoleums, the ancient Taraz settlement and the Zhambyl Regional Museum.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
-## Walls made of carved clay
+## Walls clad in carved clay
 
 Most tombs this old are plain brick. This one isn't. Every outer surface of Aisha Bibi is covered in carved terracotta tiles, fitted together so closely that the walls look stitched rather than built. Up close you can pick out dozens of separate geometric and floral motifs, each tile cut by hand.
 

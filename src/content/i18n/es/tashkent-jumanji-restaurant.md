@@ -1,60 +1,41 @@
 ---
 lang: es
 slug: tashkent-jumanji-restaurant
-srcHash: '953c797fb2a8'
+srcHash: 'ae48094b9f3c'
 title: 'Restaurante Jumanji: dónde comer en Taskent'
-description: El restaurante Jumanji de Taskent es un local de cocina fusión ambientado en la selva.
-quickAnswer: El restaurante Jumanji de Taskent es un local de cocina fusión ambientado en la selva. Destaca por su interiorismo de bambú, por la espesa vegetación que rodea las mesas y por el pescado Jumanji, el plato insignia en torno al cual gira su carta de inspiración oriental y europea. Encaja mejor con una cena sin prisas que con un almuerzo rápido. Como es un nombre reciente y de moda en la ciudad, conviene llamar antes para confirmar el horario y reservar mesa. El comedor no es un espacio sereno y minimalista, sino un ambiente envolvente repleto de plantas.
+description: El Restaurante Jumanji de Taskent tiene un comedor principal con chimenea y música clásica en directo, otro con techo de cristal y un repertorio de casi 200 platos.
+quickAnswer: El Restaurante Jumanji sirve cocina de fusión en el número 62/2 de la calle Yusuf Khos Hojib, en el distrito de Yakkasaray de Taskent. En el comedor principal hay chimenea y música clásica en directo por la noche, y en el segundo crecen árboles bajo un techo de cristal. Los domingos no se sirve el almuerzo. Llame al restaurante para consultar si hay mesa o un reservado para ocho o 16 personas.
 faq:
-  - q: ¿Por qué es conocido el restaurante Jumanji de Taskent?
-    a: Por una ambientación selvática llevada hasta el último detalle, con mobiliario de bambú y abundante vegetación alrededor de las mesas. También es famoso por su plato insignia, el pescado Jumanji, que forma parte de una carta en la que se mezclan la cocina oriental y la europea.
-  - q: ¿Hace falta reservar en el restaurante Jumanji?
-    a: Se recomienda reservar con antelación, ya que es un local reciente y de moda en Taskent. Conviene especialmente si va en grupo o si quiere una de las mesas con mejores vistas a la vegetación.
-  - q: ¿Qué tipo de cocina ofrece el restaurante Jumanji?
-    a: Su carta de fusión combina la cocina oriental y la europea. El plato más destacado es el pescado Jumanji, y lo ideal es pedir el resto en función de él.
-  - q: ¿Qué conviene confirmar antes de visitar el restaurante Jumanji?
-    a: Conviene confirmar el horario vigente, si hay mesas disponibles y si ese día hay pescado Jumanji en la carta, porque en un restaurante de fusión de reciente apertura estos detalles pueden cambiar.
-  - q: ¿Es el restaurante Jumanji una buena opción para comer rápido?
-    a: No mucho. Tanto el ambiente selvático y envolvente como la carta de fusión, pensada para compartir, se prestan más a una cena relajada que a un almuerzo rápido entre recados.
+  - q: ¿Dónde está el Restaurante Jumanji de Taskent?
+    a: La dirección que facilita el restaurante es el número 62/2 de la calle Yusuf Khos Hojib, en el distrito de Yakkasaray.
+  - q: ¿En qué comedor están las plantas?
+    a: En el segundo, bajo un amplio techo de cristal. Hay más de 15 especies de plantas, incluidos árboles. La chimenea está en el comedor principal.
+  - q: ¿Cuándo hay música clásica en directo?
+    a: Por la noche hay música clásica en directo en el comedor principal.
+  - q: ¿Puedo ir a almorzar el domingo?
+    a: No. Los domingos el servicio comienza por la tarde, para la cena.
+  - q: ¿Hay reservados para grupos?
+    a: Hay uno para 16 personas y otro de estilo inglés para ocho. Puede consultar la disponibilidad por teléfono.
 ---
 
-En Taskent abundan los restaurantes temáticos, pero pocos se toman su concepto tan en serio como Jumanji. Nada más entrar se comprueba que la selva no se reduce a un mural pintado para las fotos. El mobiliario de bambú enmarca la sala y la vegetación crece tan cerca de las mesas que, al mirar a través del comedor, la vista se topa con hojas en lugar de espacio abierto.
+El Restaurante Jumanji lleva más de 20 años en Taskent. Según el restaurante, su decoración combina un estilo natural con elementos orientales y rústicos. El comedor principal tiene una chimenea central y en el segundo crecen árboles bajo un techo panorámico de cristal.
 
-## Cómo es, en realidad, la ambientación selvática
+## La chimenea o el techo de cristal
 
-Aquí el bambú no es un simple adorno. Con él se construyen los muebles y los tabiques de la sala, y eso hace que el espacio se perciba de forma muy distinta a la de un comedor habitual de Taskent. Gracias también a la vegetación que las rodea, las mesas resultan más recogidas e íntimas que en un restaurante diáfano convencional. Si quiere disfrutar del efecto completo, pida una mesa junto a los grupos de plantas más frondosos y evite las que dan a una pared desnuda.
+Por la noche, Jumanji ofrece música clásica en directo en el comedor principal. Si desea escuchar a los músicos, solicite una mesa en ese comedor al ponerse en contacto con el restaurante.
 
-## La cocina: Oriente y Europa en la misma carta
+La vegetación se concentra en el segundo comedor. Bajo su techo panorámico de cristal crecen más de 15 tipos de plantas, incluidos árboles.
 
-En la cocina de Jumanji no se elige entre la tradición centroasiática, la oriental en sentido amplio y la europea, sino que las tres se combinan a lo largo de toda la carta. El plato que destacan tanto los vecinos de la ciudad como los visitantes es el pescado Jumanji. Es la especialidad de la casa y merece la pena pedir el resto en función de él.
+## Reservados para ocho o 16 personas
 
-Por lo demás, la carta está pensada para compartir platos de distintas cocinas y no sigue el formato de menú cerrado. Aun así, conviene confirmar ese mismo día la oferta exacta y los precios, porque en esta ciudad las cartas de fusión suelen cambiar según el producto fresco disponible.
+El reservado pequeño tiene capacidad para ocho personas y una decoración de estilo inglés clásico. Hay otra sala para 16, donde un grupo más numeroso puede celebrar una ocasión especial en privado.
 
-## Qué lo distingue de otros locales de Taskent
+Para consultar si hay mesa o un reservado, llame a Jumanji. La dirección que figura en la página de contacto del restaurante es el número 62/2 de la calle Yusuf Khos Hojib, en el distrito de Yakkasaray de Taskent. En ruso, la calle y el número aparecen como «ул. Юсуфа Хос Хожиба, 62/2».
 
-La oferta gastronómica de Taskent se reparte sobre todo entre las casas tradicionales de plov uzbeko y las cadenas internacionales sin personalidad. Por eso, un restaurante temático bien resuelto y con cocina de fusión supone un auténtico cambio de aires. Es un sitio idóneo para una cena de celebración o para una noche en la que la propia sala forme parte de la experiencia y no sea un mero decorado.
+## Cocina de fusión y platos chinos
 
-Ahora bien, si busca una comida rápida y sencilla entre reunión y reunión, un comedor tan tematizado y lleno de vegetación no es la opción adecuada.
+Según Jumanji, sus cocineros preparan casi 200 platos distintos. Su cocina de fusión combina tradiciones culinarias del Mediterráneo, Indochina, Europa del Este y Asia Central.
 
-## Cómo reservar mesa sin llevarse sorpresas
+La cocina china ocupa un lugar destacado en la carta. Los cocineros preparan varios platos clásicos y populares de China con recetas que ellos mismos han adaptado. La guía de viajes Advantour destaca también el sushi y los rollos de sushi, además de las carnes y los pescados al horno.
 
-Jumanji es un nombre reciente que está ganando popularidad, así que las mesas pueden agotarse antes de lo que sugiere el horario publicado.
-
-- Llame o escriba con antelación para confirmar el horario vigente antes de salir de casa.
-- Si viene en grupo, pregunte expresamente por las reservas, ya que las mesas con vistas a la selva son pocas.
-- Confirme si ese día hay pescado Jumanji, porque en las cocinas de fusión los platos insignia a veces dependen del suministro.
-- Consulte la carta y los precios actuales directamente con el restaurante, en lugar de fiarse de listados de terceros.
-
-Hasta que el propio restaurante los confirme, tome los horarios y precios que encuentre en internet como una referencia orientativa y no como algo seguro.
-
-## Cómo sacar el máximo partido a la visita
-
-Llegue con tiempo suficiente para contemplar la sala con calma. No es un restaurante para despachar a toda prisa entre recado y recado. El ambiente de bambú y vegetación se disfruta más sin prisas, y la carta de fusión luce mejor si pide varios platos para compartir en vez de uno solo para llevar. Si el pescado Jumanji es el motivo de su visita, menciónelo al reservar o al llegar. Así el personal y la cocina sabrán que deben reservárselo en caso de que esa noche haya pocas raciones.
-
-En cuanto a la vestimenta y al pago, rigen las mismas costumbres que en la mayoría de los restaurantes de gama media y alta de Taskent. La ropa informal arreglada es una apuesta segura. Además, conviene llevar algo de efectivo aunque se acepten tarjetas, porque en los locales nuevos esa posibilidad puede variar de una noche a otra. En Uzbekistán la propina no es estrictamente obligatoria, pero en los restaurantes de esta categoría es habitual redondear la cuenta o dejar una cantidad modesta si el servicio ha sido bueno.
-
-## Cómo encajarlo en su visita a Taskent
-
-Jumanji es un destino para cenar con tranquilidad y no un sitio para tomar algo rápido. Por eso combina bien con una tarde planteada sin prisas, como un paseo por el centro de Taskent, o con una salida nocturna en la que el restaurante sea el plato fuerte y no una simple parada. Deje un margen de tiempo antes de la hora de la reserva por si cuesta un poco dar con la dirección.
-
-A diferencia de los locales veteranos y consolidados, los restaurantes nuevos de Taskent no siempre se distinguen a simple vista desde la calle.
+Advantour recomienda Jumanji para almuerzos de trabajo y celebraciones familiares. El restaurante sirve almuerzos de lunes a sábado. Los domingos solo abre para la cena.

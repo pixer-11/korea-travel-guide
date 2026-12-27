@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: burabay-nature-museum
-srcHash: '0a830f372146'
+srcHash: '39a4794e2771'
 title: 'Museo de la Naturaleza de Burabay: guía de viaje (4.4★)'
 description: A orillas del lago Burabay, en la región de Akmola, el Museo de la Naturaleza del pueblo de Burabay reúne la fauna y los paisajes del parque nacional, y conviene dedicarle una hora antes de salir hacia los lagos. Con 4.4★ (2,892 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A orillas del lago Burabay, en la región de Akmola, el Museo de la Naturaleza del pueblo de Burabay está dedicado a la fauna y los paisajes del parque nacional. Lo ideal es dedicarle una hora antes de salir hacia los lagos. Tanto entre semana como en fin de semana, la franja más tranquila va de las 9:00 a las 11:00. Los sábados y domingos, procure no ir entre las 12:00 y las 18:00.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo lleva la visita?
     a: Entre 45 minutos y una hora, aproximadamente. Así le queda el resto del día libre para el lago Burabay, Okzhetpes o el monte Kokshe.
   - q: ¿Cómo se llega desde Astaná?
-    a: El museo está a unos 250 km al norte, a unas tres horas en coche. También puede tomar el tren hasta la estación de Burabay, cerca de Shchuchinsk, y desde allí un taxi hasta el pueblo de Burabay, a unos 25 minutos.
+    a: El museo está a unos 250 km al norte, a unas tres horas en coche. También puede tomar el tren hasta la estación de Kurort-Borovoye, cerca de Shchuchinsk, y desde allí un taxi hasta el pueblo de Burabay, a unos 25 minutos.
   - q: ¿Las exposiciones están en inglés?
     a: Los rótulos están sobre todo en kazajo y ruso. Una aplicación de traducción con función de cámara facilita mucho la lectura de los paneles sobre los hábitats.
 ---
@@ -36,9 +36,9 @@ Madrugar tiene doble recompensa. Tendrá los dioramas para usted solo y, a media
 
 ## Cómo llegar al pueblo de Burabay
 
-Burabay se encuentra a unos 250 km al norte de Astaná, a unas tres horas por la autopista A1. Los trenes que salen de Astaná paran en la estación de Burabay, cerca de Shchuchinsk. Desde allí, un taxi recorre en unos 25 minutos los algo más de 20 kilómetros que faltan hasta el pueblo.
+Burabay se encuentra a unos 250 km al norte de Astaná, a unas tres horas por la autopista A1. Los trenes que salen de Astaná paran en la estación de Kurort-Borovoye, cerca de Shchuchinsk. Al reservar, busque el nombre Курорт-Боровое. Desde allí, un taxi recorre en unos 25 minutos los algo más de 20 kilómetros que faltan hasta el pueblo.
 
-El museo está en Burabay 38, en pleno centro del pueblo, así que pasará por delante mientras pasea. Estos lugares combinan bien con la visita:
+El museo está en el número 38 de la calle Kenesary, en pleno centro del pueblo, así que pasará por delante mientras pasea. Estos lugares combinan bien con la visita:
 
 - **La orilla del lago Burabay,** junto al mismo pueblo, con vistas a Zhumbaktas.
 - **Okzhetpes y la Bahía Azul,** a pocos kilómetros al oeste por la carretera del lago.

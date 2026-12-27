@@ -1,5 +1,5 @@
 ---
-title: "Flying: Suwon Travel Guide (4.2★)"
+title: 'Flying Suwon: Travel Guide (4.2★)'
 description: Flying Suwon is the tethered helium balloon in Jidong, Paldal-gu, Suwon, rising beside the eastern walls of Hwaseong Fortress near Yeonmudae and Changnyongmun gate. 4.2★ (1,195 reviews). What visitors say, hours, and tips.
 country: "South Korea"
 region: "Suwon"
@@ -56,12 +56,12 @@ place:
 tags:
   - "suwon"
   - "night view"
-quickAnswer: Flying Suwon is the tethered helium balloon in Jidong, Paldal-gu, Suwon, rising beside the eastern walls of Hwaseong Fortress near Yeonmudae and Changnyongmun gate. It runs 1pm–10pm on weekdays and 11am–10pm on weekends. The calmest slot is 9pm–10pm on weekdays, and on weekends it's best to go before 2pm.
+quickAnswer: Flying Suwon is the tethered helium balloon in Jidong, Paldal-gu, Suwon, rising beside the eastern walls of Hwaseong Fortress near Yeonmudae and Changnyongmun gate. It runs 1pm–10pm on weekdays and 11am–10pm on weekends. On weekdays arrive well before 9pm for an evening flight, and on weekends it's best to go before 2pm.
 faq:
   - q: When is the quietest time to visit Flying Suwon?
-    a: On weekdays it's usually calmest from 9pm to 10pm, the last hour before closing. Weekends are busiest from 2pm to 10pm, so on Saturday or Sunday go between the 11am opening and 2pm.
+    a: For a weekday evening flight, arrive well before 9pm, as ticket sales can end early. Weekends are busiest from 2pm to 10pm, so on Saturday or Sunday go between the 11am opening and 2pm.
   - q: What are Flying Suwon's opening hours?
-    a: It runs 1pm–10pm Monday to Friday and 11am–10pm on Saturday and Sunday. Hours change with the season, and flights stop in strong wind or bad weather, so check the official channels on the day.
+    a: It runs from 1pm to 10pm Monday to Friday and from 11am to 10pm on weekends and public holidays. The last flight is scheduled for 9:30pm, but allow for a 9pm finish on weekdays and earlier ticket sales cut-offs if the queue is long. Hours change with the season, and flights stop in strong wind or bad weather, so check the official channels on the day.
   - q: How do I get to Flying Suwon from Seoul?
     a: Take Seoul Subway Line 1 or the Suin-Bundang Line, or a mainline train, to Suwon Station. From there, catch a bus toward Paldalmun and the fortress, then walk or take a taxi east to the launch site near Changnyongmun and Yeonmudae in Jidong.
   - q: How long should I allow?
@@ -70,9 +70,10 @@ faq:
     a: Yeonmudae, with its traditional archery, is right next to the launch site. Changnyongmun gate and Dongbukgongsimdon watchtower are a few minutes' walk away. Hwaseong Haenggung palace and the Haenggung-dong café streets are a short ride west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
-## A balloon tied to an 18th-century wall
+## A balloon beside an 18th-century wall
 
 Hwaseong Fortress looks different from the air. On the ground you follow its stone ramparts in sections, one gate at a time. From the gondola of Flying Suwon you see the whole loop, the walls curling over Paldalsan hill and around the old city.
 
@@ -94,15 +95,15 @@ The gondola is an open ring with railings, so you're looking out in every direct
 
 ## Timing your flight
 
-The schedule is what you plan around. It opens from 1pm to 10pm Monday to Friday, and from 11am to 10pm on Saturday and Sunday. Like most outdoor attractions it changes hours with the season, so check the current times before you set out.
+The schedule is what you plan around. It opens from 1pm to 10pm Monday to Friday, and from 11am to 10pm on weekends and public holidays. The last flight is scheduled for 9:30pm, but allow for a 9pm finish on weekdays and earlier ticket sales cut-offs if the queue is long. Like most outdoor attractions it changes hours with the season, so check the current times before you set out.
 
-On weekdays it's quietest from 9pm to 10pm, which also happens to be when the fortress is lit. Avoid weekends from 2pm onward: that's when the crowds usually build and stay until closing. If a weekend is your only option, go in the morning window, between the 11am opening and 2pm.
+On weekdays arrive well before 9pm if you want to see the fortress lit up from the balloon. Avoid weekends from 2pm onward: that's when the crowds usually build and stay until closing. If a weekend is your only option, go between the 11am opening and 2pm.
 
 ## Getting yourself to Jidong
 
 Most visitors arrive at Suwon Station, which is on Seoul Subway Line 1 and the Suin-Bundang Line, and also has KTX and other mainline trains. Buses from the station run toward Paldalmun and the fortress area. From there it's a walk or a short taxi ride east to the launch site near Changnyongmun.
 
-You can also walk the wall. Start at Paldalmun or Hwaseomun, follow the ramparts toward the east gate, then come down to the balloon. Allow about 2–3 hours for the full circuit if you stop at the gates. The Hwaseong Eocha, a dragon-headed tourist tram, runs between Paldalsan and Yeonmudae and saves your legs on one stretch.
+You can also walk the wall. Start at Paldalmun or Hwaseomun, follow the ramparts toward the east gate, then come down to the balloon. Allow about 2–3 hours for the full circuit if you stop at the gates. The Hwaseong Eocha, a tourist tram modelled on Emperor Sunjong's car and a Joseon royal sedan chair, runs a loop from Yeonmudae and saves your legs on one stretch. You can get off at Hwahongmun or Hwaseomun, but you can't board again.
 
 ## Riding it the way regulars do
 
@@ -119,6 +120,6 @@ Not many foreign visitors know about it yet, and that shows. On a weekday evenin
 
 ## Making an evening of it
 
-Go late on a weekday. Walk the eastern walls in late afternoon, then go up in the balloon after 9pm when the floodlights are on and the queue has thinned out. Afterwards you can head into the streets around Haenggung-dong, where cafés and restaurants fill the old houses near the palace.
+Go on a weekday evening. Walk the eastern walls in late afternoon, then head to the balloon well before 9pm for a flight after dark. Afterwards you can head into the streets around Haenggung-dong, where cafés and restaurants fill the old houses near the palace.
 
 Leave about an hour for the balloon itself, including the wait and the short walk from the gate. Add whatever time you want on the wall. The best part of the experience is seeing the fortress from above after you've walked along it.

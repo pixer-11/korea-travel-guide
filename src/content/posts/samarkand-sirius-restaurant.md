@@ -1,25 +1,25 @@
 ---
 title: 'Sirius Restaurant: Samarkand Travel Guide'
-description: Sirius Restaurant is a rooftop dining spot in Samarkand that has built a fast, strong reputation since opening, mainly on English-speaking service and terrace atmosphere.
+description: Sirius Restaurant overlooks Samarkand from the roof of East Star Hotel. Visitors can come for lunch and choose between Uzbek and international dishes.
 country: Uzbekistan
 region: Samarkand
 category: trendy
 pubDate: '2026-09-23'
 tags:
   - samarkand
-  - new & trending
-quickAnswer: Sirius Restaurant is a rooftop dining spot in Samarkand that has built a fast, strong reputation since opening, mainly on English-speaking service and terrace atmosphere. There's no fixed "best time" data published yet, so book ahead and ask for a terrace table at sunset. Confirm current hours and reservation policy directly with the restaurant before you go, since a new venue's schedule can still shift.
+  - local restaurant
+quickAnswer: Sirius Restaurant is on the roof of East Star Hotel at 34 Mironshokh Mirzo Street in Samarkand. It seats up to 80 people and looks out over the city. Breakfast is a buffet for hotel guests, but visitors staying elsewhere can come for lunch. For table enquiries, contact the hotel on WhatsApp.
 faq:
   - q: Where is Sirius Restaurant in Samarkand?
-    a: It's a rooftop restaurant in Samarkand. Confirm the exact address and neighbourhood when you book.
-  - q: Do I need a reservation at Sirius?
-    a: It's wise to book ahead, especially for the rooftop terrace, given the restaurant's fast-growing popularity since opening.
-  - q: Is the staff able to help English-speaking visitors?
-    a: Yes, attentive English-speaking service is one of the restaurant's main draws, which is a real advantage in Samarkand.
-  - q: What's the best time of day to visit the rooftop terrace?
-    a: Aim for sunset or evening, when Samarkand's daytime heat has eased and the terrace setting is at its most comfortable.
-  - q: Is the terrace open year-round?
-    a: If you're planning your visit around the terrace, ask the restaurant directly whether it's open during the colder months.
+    a: It's on the roof of East Star Hotel at 34 Mironshokh Mirzo Street.
+  - q: Can I eat there if I'm staying at another hotel?
+    a: Yes, the restaurant welcomes visitors for lunch. The breakfast buffet is for guests staying at East Star Hotel.
+  - q: What can I see from the rooftop?
+    a: The restaurant looks out over Samarkand.
+  - q: Does the restaurant serve traditional Uzbek food?
+    a: Yes. The kitchen serves traditional Uzbek dishes alongside international ones, and the staff can help you choose.
+  - q: How do I enquire about a table?
+    a: Use the WhatsApp contact on the restaurant section of East Star Hotel's website. The restaurant accommodates up to 80 people.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/561854270_S1OnPb9I6jhY3cLD4YO84lAjj5lIMZuZkcYDD8JySOo.jpg
@@ -29,35 +29,48 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJD5aGvS0ZTT8Ro5dqYqYY8CI
+  name: Sirius Restaurant
+  address: Mironshokh Mirzo Str., 140100, Samarqand, Samarqand viloyati, Uzbekistan
+  rating: 4.5
+  userRatingsTotal: 328
+  googleMapsUrl: https://maps.google.com/?cid=2517539294594897827&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 39.6565051
+  lng: 66.9547165
+  phone: +998 90 192 70 00
+  openingHours:
+    - 'Monday: 12:00 PM – 3:00 AM'
+    - 'Tuesday: 12:00 PM – 3:00 AM'
+    - 'Wednesday: 12:00 PM – 3:00 AM'
+    - 'Thursday: 12:00 PM – 3:00 AM'
+    - 'Friday: 12:00 PM – 3:00 AM'
+    - 'Saturday: 12:00 PM – 3:00 AM'
+    - 'Sunday: 12:00 PM – 3:00 AM'
 ---
 
-## What Sirius is, and why it's suddenly on lists
+You can have lunch overlooking Samarkand without spending the night at East Star Hotel. Its rooftop dining room, Sirius Restaurant, serves traditional Uzbek food alongside dishes from further afield.
 
-Sirius is a newer restaurant in Samarkand built around a rooftop terrace, not a ground-floor dining room. It opened recently and has already collected a run of positive reviews, which is unusual speed for a city where most recommended restaurants have been running for a decade or more.
+## Breakfast for guests and lunch for the public
 
-The draw here isn't a gimmick dish or a famous chef name. It's the combination of a terrace setting and staff who speak English fluently and attentively, which matters in Samarkand, where language can otherwise be a real barrier for visitors.
+East Star Hotel serves a buffet breakfast at Sirius for guests staying at the hotel. From lunchtime onwards, the restaurant is open to everyone, including Samarkand residents and visitors staying at other hotels.
 
-## The rooftop, and what to actually expect up there
+According to East Star Hotel, Sirius can accommodate up to 80 people in total. If you're organising a group lunch, tell the hotel how many people are coming and ask whether the restaurant can accommodate your party together.
 
-A rooftop terrace in Samarkand means elevation above the street noise and, depending on position, sightlines toward the city's low-rise skyline and its scattering of turquoise domes. Book a terrace table specifically if that's what you're after; ground-floor or indoor seating may also exist and won't give you the same view.
+## Uzbek dishes and an international menu
 
-Go at golden hour or after dark for the terrace to make sense. Samarkand's daytime heat for much of the year makes an open-air rooftop far more pleasant once the sun drops.
+The kitchen draws on two broad repertoires. You can order a traditional Uzbek meal, while someone at the same table can choose from the international side of the menu. The hotel also offers help choosing individual dishes.
 
-Do not assume year-round outdoor seating: check with the restaurant whether the terrace operates in winter before you plan an evening around it.
+To look through the menu before a visit, go to the Russian-language version of East Star Hotel's website. The restaurant section has a separate link to the Sirius menu.
 
-## Booking, hours, and other things to nail down first
+## Pastries and the bar list
 
-Because Sirius is a recent opening, treat any hours or contact details you find online as provisional.
+The hotel's own pastry chef makes the pastries served at Sirius. You can order freshly brewed coffee or tea to go with them. The hotel lists several varieties of both.
 
-- Call or message ahead to confirm today's opening hours, not just a listing you found weeks ago.
-- Ask specifically for a reservation on the terrace if that's the experience you want; a fast-growing reputation means tables can fill.
-- Confirm whether they take walk-ins or require booking, especially on weekend evenings.
-- If you have dietary restrictions, mention them when booking rather than on arrival, since English-speaking staff make this easier here than at many local spots.
+Sirius also has an extensive bar list. If you'd like a drink to accompany your meal, the staff can help you choose from the list.
 
-Keep an open mind about the cost and ask on the night or check any menu posted at the door.
+## Finding East Star Hotel
 
-## Getting the service right, Sirius-style
-
-The service is the headline, so use it. Staff fluency in English means you can ask real questions: what's fresh that day, what pairs with what, whether the terrace is open.
-
-Tip in cash if you're pleased with the service; this is standard practice across restaurants in Uzbekistan regardless of whether a card machine is present. Arriving with a reservation already confirmed, rather than relying on a same-day walk-in, is the single biggest favour you can do yourself at a restaurant whose popularity is still climbing. If plans change, cancel rather than no-show; a small, newly popular kitchen feels a missed table more than an established one does.
+The address to use for the rooftop is 34 Mironshokh Mirzo Street, Samarkand. Look for the hotel name, East Star Hotel, at that address. For enquiries about a table, the hotel gives a WhatsApp contact in the restaurant section of its website.

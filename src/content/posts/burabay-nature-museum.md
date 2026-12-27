@@ -67,11 +67,12 @@ faq:
   - q: How long does a visit take?
     a: Around 45 minutes to an hour. That leaves the rest of the day free for Lake Burabay, Okzhetpes or Mount Kokshe.
   - q: How do I get there from Astana?
-    a: It's about 250 km north, roughly three hours by car. You can also take the train to Burabay station near Shchuchinsk, then a taxi for about 25 minutes into Burabay village.
+    a: It's about 250 km north, roughly three hours by car. You can also take the train to Kurort-Borovoye station near Shchuchinsk, then a taxi for about 25 minutes into Burabay village.
   - q: Are the exhibits in English?
     a: The labels are mainly in Kazakh and Russian. A phone translation app with a camera mode makes the habitat panels much easier to follow.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## What's inside the museum
@@ -92,9 +93,9 @@ An early start pays off twice. You get the dioramas to yourself, and you're back
 
 ## Getting to Burabay village
 
-Burabay sits about 250 km north of Astana, roughly three hours by road along the A1 highway. Trains from Astana stop at Burabay station near Shchuchinsk. From there a taxi covers the last 20-odd kilometres into the village in about 25 minutes.
+Burabay sits about 250 km north of Astana, roughly three hours by road along the A1 highway. Trains from Astana stop at Kurort-Borovoye station near Shchuchinsk. Look for Курорт-Боровое when booking. From there a taxi covers the last 20-odd kilometres into the village in about 25 minutes.
 
-The museum's address is Burabay 38, in the village centre, so you'll pass it while you're walking around. Places that pair well with it:
+The museum's address is 38 Kenesary Street, in the village centre, so you'll pass it while you're walking around. Places that pair well with it:
 
 - **Lake Burabay shoreline,** right beside the village, with views of Zhumbaktas.
 - **Okzhetpes and Blue Bay,** a few kilometres west along the lake road.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-hazrat-sultan-mosque
-srcHash: 'd705fbfe4017'
+srcHash: 'f6818d15e08a'
 title: 'Mezquita Hazrat Sultan: guía de viaje de Astaná (4.9★)'
 description: En Tauelsizdik Ave 48, en la orilla derecha de Astaná, se alza la mezquita Hazrat Sultan, a pocos minutos a pie de la plaza de la Independencia y del Palacio de la Paz y la Reconciliación. 4.9★ (9,645 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En Tauelsizdik Ave 48, en la orilla derecha de Astaná, se alza la mezquita Hazrat Sultan, a pocos minutos a pie de la plaza de la Independencia y del Palacio de la Paz y la Reconciliación. Para recorrer el interior bastan entre 45 minutos y una hora. Conviene vestir con recato y descalzarse en la puerta. Lo ideal es acudir entre dos rezos y evitar el mediodía del viernes, cuando la oración comunitaria llena la sala.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 45 minutos y una hora para ver la sala de oración y el exterior. Si se suman el Palacio de la Paz y la Reconciliación, la plaza de la Independencia y el Museo Nacional, la visita ocupa media jornada.
   - q: ¿Cuál es el horario?
-    a: Según Google, permanece abierta las 24 horas todos los días, aunque lo recomendable es ir de día y entre las cinco oraciones diarias. Es mejor evitar el viernes hacia el mediodía, cuando la oración comunitaria llena la sala.
+    a: La mezquita está abierta a los visitantes todos los días de 6am a 8pm, aunque lo ideal es acudir de día, en uno de los intervalos entre las cinco oraciones diarias. Es mejor evitar el viernes hacia el mediodía, cuando la oración comunitaria llena la sala.
   - q: ¿Qué hay en los alrededores?
     a: A pocos minutos a pie se encuentran la pirámide del Palacio de la Paz y la Reconciliación, la plaza de la Independencia con el monumento Kazakh Eli, el Museo Nacional de Kazajistán y el Palacio de las Artes Shabyt.
 ---
@@ -40,7 +40,7 @@ Esta mezquita, una de las mayores de Asia Central, sigue en pleno funcionamiento
 - **Evitar el mediodía del viernes.** La Jumu'ah, la oración comunitaria, reúne a la mayor concurrencia de la semana y no es momento para hacer turismo.
 - **Pedir permiso antes de fotografiar a las personas.** La arquitectura puede fotografiarse libremente; a los fieles, no.
 
-Google indica que la mezquita abre las 24 horas. Debe entenderse como una descripción del edificio, no como una invitación a presentarse a las 3 de la madrugada. Las horas de luz entre oraciones son las más adecuadas para los visitantes.
+La mezquita está abierta a los visitantes todos los días de 6am a 8pm. Las horas de luz entre oraciones son las más adecuadas para los visitantes.
 
 ## Cómo llegar a la avenida Tauelsizdik
 

@@ -29,6 +29,9 @@ heroImage:
   focus:
     x: 40
     'y': 55
+draft: true
+heldReason: closed
+heldFinal: 'Closed for good: Corner lists it as closed forever (updated 2026-07-31), Resy shows no tables and Google Maps no longer finds it (2026-12-27).'
 ---
 
 ## A Oaxacan kitchen moves to the capital

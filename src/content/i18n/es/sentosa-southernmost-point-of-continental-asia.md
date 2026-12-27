@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sentosa-southernmost-point-of-continental-asia
-srcHash: 'aa7b891cb836'
+srcHash: 'b0445ca3312c'
 title: 'Punto más meridional de Asia continental: guía de viaje de Sentosa'
 description: 'En un diminuto islote frente a la playa de Palawan, en Sentosa (Singapur), se encuentra el punto más meridional de Asia continental: se llega por un puente colgante de cuerdas y lo coronan dos miradores de madera. 4.4★ (1,663 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En un diminuto islote frente a la playa de Palawan (Palawan Beach), en Sentosa (Singapur), se encuentra el punto más meridional de Asia continental. Se accede por un puente colgante de cuerdas y en lo alto se alzan dos miradores de madera. Para adelantarse a las multitudes, conviene ir entre semana de 9am a 12pm, o el fin de semana de 9am a 10am. Abre de 9am a 6:30pm, y la visita al islote lleva unos 30–45 minutos.
+quickAnswer: En un diminuto islote frente a la playa de Palawan (Palawan Beach), en Sentosa (Singapur), se encuentra el punto más meridional de Asia continental. Se accede por un puente colgante de cuerdas y en lo alto se alzan dos miradores de madera. Para adelantarse a las multitudes, conviene ir entre semana de 9am a 12pm, o el fin de semana de 9am a 10am. Abre de 9am a 6:30pm, salvo el primer domingo de cada mes, cuando cierra a las 4:30pm. La visita al islote lleva unos 30–45 minutos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el punto más meridional de Asia continental?
-    a: Entre semana, la franja más tranquila suele ser de 9am a 12pm. Los fines de semana, lo ideal es llegar entre las 9am y las 10am. Evite los fines de semana de 12pm a 6pm, cuando se forman colas en el puente y en las escaleras de los miradores.
+    a: Entre semana, la franja más tranquila suele ser de 9am a 12pm. Los fines de semana, lo ideal es llegar entre las 9am y las 10am. Evite las tardes del fin de semana de 12pm a 6pm, o de 12pm hasta el cierre el primer domingo de cada mes, cuando se forman colas en el puente y en las escaleras de los miradores.
   - q: ¿Cómo se llega desde el centro de Singapur?
     a: Tome el MRT hasta HarbourFront (North East Line o Circle Line) y suba al centro comercial VivoCity. Desde allí, el Sentosa Express le llevará hasta Beach Station; luego basta con caminar hacia el este hasta la playa de Palawan, en cuya arena arranca el puente colgante.
   - q: ¿Es de verdad el punto más meridional de Asia?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con unos 30–45 minutos hay tiempo de cruzar el puente, subir a los dos miradores y hacer fotos. Para completar media jornada, puede combinarse con las playas de Palawan, Siloso o Tanjong.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días de 9am a 6:30pm. Como los horarios en Sentosa pueden variar, consulte la web oficial de Sentosa antes de ir.
+    a: Abre de 9am a 6:30pm, salvo el primer domingo de cada mes, cuando cierra a las 4:30pm. Como los horarios en Sentosa pueden variar, consulte la web oficial de Sentosa antes de ir.
 ---
 
 ## Un puente que se mueve bajo los pies
@@ -34,7 +34,7 @@ Lo que nadie discute son las vistas. Ante usted se extiende el estrecho de Singa
 
 ## Subida a los dos miradores
 
-La descripción editorial califica las torres de «clásicas», y lo cierto es que tienen un aire de otra época. A cada una se sube por una escalera de madera. Arriba, las plataformas son reducidas, así que en una tarde concurrida habrá que esperar turno para asomarse a la barandilla.
+Las dos torres de madera tienen un aire de otra época. A cada una se sube por una escalera de madera. Arriba, las plataformas son reducidas, así que en una tarde concurrida habrá que esperar turno para asomarse a la barandilla.
 
 Desde lo alto se contempla:
 
@@ -59,11 +59,11 @@ La norma es sencilla: el puente es estrecho y todo el mundo quiere la misma foto
 
 - **Entre semana:** la franja más tranquila suele ir de 9am a 12pm, cuando a menudo se puede tener una plataforma del mirador para uno solo.
 - **Fines de semana:** solo la primera hora, de 9am a 10am, garantiza cierta calma.
-- **Evite las tardes del fin de semana:** de 12pm a 6pm pueden formarse colas en ambos extremos del puente y en las escaleras de los miradores.
+- **Evite las tardes del fin de semana.** De 12pm a 6pm, o de 12pm hasta el cierre el primer domingo de cada mes, pueden formarse colas en ambos extremos del puente y en las escaleras de los miradores.
 
 Por lo general, la gente circula por un lado del puente para que otros puedan pasar en sentido contrario. Si hay fila detrás, no se detenga en seco a mitad de camino para hacerse un selfi: espere a llegar al islote y dispare desde allí hacia la playa.
 
-El islote abre todos los días de 9am a 6:30pm. Los horarios en Sentosa pueden cambiar, así que, si piensa ir a última hora, consulte antes la web oficial.
+El islote abre de 9am a 6:30pm, salvo el primer domingo de cada mes, cuando cierra a las 4:30pm para la sesión de Sunset Yoga. Los horarios en Sentosa pueden cambiar, así que, si piensa ir a última hora, consulte antes la web oficial.
 
 ## Una mañana por la costa sur de Sentosa
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: altyn-emel-aktau-mountains
-srcHash: '28814ecc06d2'
+srcHash: '4f7af90195e8'
 title: 'Montañas de Aktau: guía de viaje de Altyn-Emel'
-description: En lo más profundo del Parque Nacional de Altyn-Emel, en la región kazaja de Almaty, se alzan las montañas de Aktau.
-quickAnswer: 'En lo más profundo del Parque Nacional de Altyn-Emel, en la región kazaja de Almaty, se alzan las montañas de Aktau: un laberinto de colinas de arcilla desnuda con franjas blancas, rojas, ocres y anaranjadas. Conviene ir en primavera o a comienzos del otoño. Antes de nada, compre el permiso del parque en la oficina del pueblo de Basshi. Llegue en un vehículo de gran altura libre al suelo y resérvese un día completo.'
+description: En lo más profundo del Parque Nacional de Altyn-Emel, en la región kazaja de Zhetysu, se alzan las montañas de Aktau.
+quickAnswer: 'En lo más profundo del Parque Nacional de Altyn-Emel, en la región kazaja de Zhetysu, se alzan las montañas de Aktau: un laberinto de colinas de arcilla desnuda con franjas blancas, rojas, ocres y anaranjadas. Conviene ir en primavera o a comienzos del otoño. Antes de nada, compre el permiso del parque en la oficina del pueblo de Basshi. Llegue en un vehículo de gran altura libre al suelo y resérvese un día completo.'
 faq:
   - q: ¿Hace falta un permiso para visitar las montañas de Aktau?
-    a: Sí. Aktau se encuentra dentro del Parque Nacional de Altyn-Emel, y el permiso se obtiene en la oficina del parque, en el pueblo de Basshi. Las tarifas vigentes figuran en la propia oficina y en los canales oficiales del parque.
+    a: Sí. Aktau se encuentra dentro del Parque Nacional de Altyn-Emel y necesita un permiso de acceso al parque. La oficina de Basshi abre todos los días de 8:00 a 17:30, con una pausa para comer de 13:00 a 14:30. Los residentes en Kazajistán también pueden tramitar el permiso a través de Kaspi.
   - q: ¿Se puede visitar Aktau en una excursión de un día desde Almaty?
     a: En teoría, sí, aunque supone una jornada larguísima por caminos en mal estado. La mayoría de los visitantes pasa una noche en una casa de huéspedes de Basshi y reparte entre dos días la visita a Aktau, la Duna Cantante y Katutau.
   - q: ¿Es necesario un 4x4 para llegar a las montañas de Aktau?
@@ -50,18 +50,18 @@ Para localizar el lugar en Google Maps, busque **X6QJ+P6Q**. La cobertura telef�
 
 ## Permisos, conductores y la rutina de Basshi
 
-Antes de ir necesita un permiso. Lo expide la oficina del parque de Altyn-Emel, y se abona una tarifa por persona más otra por vehículo. Las tarifas vigentes figuran en la oficina y en los canales oficiales del parque. Es posible que los guardas revisen la documentación en los accesos.
+Antes de ir necesita un permiso. La oficina del parque de Altyn-Emel expide permisos todos los días de 8:00 a 17:30, con una pausa de 13:00 a 14:30. Los residentes en Kazajistán también pueden tramitar el permiso a través de Kaspi. Es posible que los guardas revisen la documentación en los accesos.
 
 Algunos consejos para que la jornada transcurra sin contratiempos:
 
-- **Tramite el permiso la tarde anterior**, para poder salir de Basshi con las primeras luces.
+- **Tramite el permiso el día anterior** para poder entrar en el parque a partir de las 8:00. Los visitantes que pasen solo el día deben salir antes de que anochezca.
 - **Pregunte en la oficina por las normas vigentes** en cada zona, ya que las relativas a rutas y acompañantes pueden cambiar.
 - **Reserve alojamiento en Basshi.** Visitar Aktau, la Duna Cantante y Katutau en una sola excursión desde Almaty resulta agotador; dos días es un plan mucho más realista.
 - **Lleve tenges en efectivo** para las pequeñas compras en el pueblo. Por estos parajes no conviene contar con los datáfonos.
 
 Las casas de huéspedes de Basshi suelen ofrecer cena casera y desayuno. Como apenas hay otros sitios donde comer, pregunte al hacer la reserva.
 
-## Caminar por las crestas
+## Caminar por el fondo de los valles
 
 Una vez allí, Aktau se disfruta sobre todo a pie. Los conductores suelen detenerse en un mirador y después le dejan explorar los barrancos por su cuenta. Con dos o tres horas podrá recorrerlo sin prisas, aunque si hace fotografías querrá quedarse más.
 

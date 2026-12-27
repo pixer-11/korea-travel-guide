@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: mangystau-otpan-tau
-srcHash: '24bf2432d3b1'
+srcHash: '93712f027565'
 title: 'Otpan Tau: guía de viaje de Mangystau'
-description: En lo alto de una colina próxima a la aldea de Shayyr, en Mangystau (Kazajistán), se alza Otpan Tau, un complejo conmemorativo con un pequeño museo.
-quickAnswer: En lo alto de una colina próxima a la aldea de Shayyr, en Mangystau (Kazajistán), se alza Otpan Tau, un complejo conmemorativo con un pequeño museo. Reúne monumentos, estatuas y miradores que dominan la estepa abierta. Conviene ir en primavera o en otoño y llegar en coche desde Aktau, ya sea con conductor o en una excursión organizada. Para la visita basta con una hora, aproximadamente.
+description: Otpan Tau, cerca de la aldea de Shayyr, en Mangystau (Kazajistán), cuenta con un memorial en lo alto de una colina y un pequeño museo más abajo.
+quickAnswer: Otpan Tau, cerca de la aldea de Shayyr, en Mangystau (Kazajistán), cuenta con un memorial en lo alto de una colina y un pequeño museo más abajo. Reúne monumentos, estatuas y miradores que dominan la estepa abierta. Conviene ir en primavera o en otoño y llegar en coche desde Aktau, ya sea con conductor o en una excursión organizada. Para la visita basta con una hora, aproximadamente.
 faq:
   - q: ¿Dónde se encuentra exactamente Otpan Tau?
     a: Este complejo conmemorativo ocupa la cima de una colina cercana a la aldea de Shayyr, en la región de Mangystau, al oeste de Kazajistán. Para llegar, introduzca en Google Maps el código plus 5VQQ+3PV.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor época del año para visitarlo?
     a: De abril a principios de junio y de septiembre a octubre. En verano se superan a menudo los 40 °C y apenas hay sombra, mientras que el invierno trae vientos fuertes y gélidos.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con una hora, aproximadamente, hay tiempo de sobra para ver el museo, recorrer los monumentos y las estatuas y contemplar el paisaje desde los miradores.
+    a: Reserve aproximadamente una hora para ver el museo, pasear entre los monumentos y las estatuas y contemplar el paisaje desde los miradores. Tenga en cuenta los 362 escalones que hay que subir desde el museo hasta el mausoleo de Aday Ata.
   - q: ¿Qué otros lugares pueden combinarse con la visita?
     a: Los itinerarios por Mangystau suelen incluirlo junto a Sherkala, el valle de Torysh con sus esferas de piedra, los acantilados de Bozzhyra y la mezquita subterránea de Beket-Ata. Pida a su conductor que organice el orden de las paradas según las distancias.
 ---
@@ -24,9 +24,9 @@ En un territorio casi del todo llano, Otpan Tau se eleva sobre la estepa de Mang
 
 Según la tradición kazaja, en el siglo XVIII se encendían hogueras en esta cumbre para reunir a los clanes dispersos frente a los invasores. El complejo conmemorativo que hoy corona la colina rinde homenaje a esa historia. Un camino de tierra sube desde la llanura hasta los monumentos, las estatuas y los miradores, levantados en el punto más alto en muchos kilómetros a la redonda.
 
-## Qué hay en la cima
+## Qué hay en la colina
 
-Arriba se encuentran un museo y un memorial al aire libre. Esto es lo que le espera:
+El museo se encuentra en el edificio Aksaray, de techo abovedado, en la ladera, por debajo del memorial al aire libre. Desde allí, 362 escalones llevan hasta el mausoleo de Aday Ata, en la cima. Esto es lo que le espera:
 
 - **El monumento central**, gracias al cual la silueta de la colina se distingue desde muy lejos
 - **Varias estatuas** repartidas por la cumbre, dedicadas a la defensa de la región y a sus *batyr* (héroes guerreros)

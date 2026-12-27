@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: downtown-dubai-sky-views-observatory
-srcHash: '33095efd0b47'
+srcHash: '1813df8d3190'
 title: 'Mirador Sky Views: guía de viaje de Downtown Dubai (4.5★)'
 description: En lo alto de las torres Address Sky View de Downtown Dubai, a pocos pasos del Dubai Mall y de la estación de metro Burj Khalifa/Dubai Mall (línea Roja), se encuentra el mirador Sky Views. Con 4.5★ (3,951 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador Sky Views ocupa la parte más alta de las torres Address Sky View, en Downtown Dubai, a poca distancia a pie del Dubai Mall y de la estación de metro Burj Khalifa/Dubai Mall, en la línea Roja. Los momentos más tranquilos son de 10am a 11am entre semana y de 10am a 2pm los fines de semana. Conviene evitar los fines de semana entre las 4pm y las 8pm, cuando hay más afluencia.
@@ -9,11 +9,11 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador Sky Views?
     a: Entre semana suele haber menos gente de 10am a 11am, y los fines de semana la franja tranquila va de 10am a 2pm. Procure no ir los fines de semana entre las 4pm y las 8pm, que es cuando más se llena.
   - q: ¿Cómo se llega al mirador Sky Views?
-    a: Tome la línea Roja del metro de Dubái hasta la estación Burj Khalifa/Dubai Mall y atraviese a pie el Dubai Mall hasta llegar a las torres Address Sky View, situadas en su extremo norte. Se accede por el complejo hotelero, no por la taquilla del Burj Khalifa.
+    a: Tome la línea Roja del metro de Dubái hasta la estación Burj Khalifa/Dubai Mall y siga la pasarela cubierta en dirección al Dubai Mall, que le llevará a la entrada del nivel 1. Si llega desde la calle, utilice la entrada del nivel 0 de la torre 1, cerca del acceso a las viviendas.
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días de 10:00am a 8:00pm. Como el horario puede variar según la temporada y en días festivos, consulte la web oficial antes de ir.
   - q: ¿La entrada general incluye el Edge Walk?
-    a: No. El Edge Walk se reserva aparte y tiene sus propios requisitos de edad, altura y salud. Los encontrará en la web oficial junto con los precios vigentes.
+    a: No. El Edge Walk se reserva aparte y comienza a las 10:30am. Tiene sus propios requisitos de edad, altura y salud, que encontrará en la web oficial junto con los precios vigentes.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 45 minutos y una hora para la plataforma y el tobogán de cristal, y algo más si reserva el Edge Walk. En medio día se combina sin problema con el Dubai Mall y la Fuente de Dubái.
 ---
@@ -36,7 +36,7 @@ En el interior, la plataforma está rodeada de cristaleras que van del suelo al 
 
 ## El tobogán y el Edge Walk
 
-Esto es lo que distingue a Sky Views de sus vecinos. Un tobogán en forma de tubo, íntegramente de cristal, le lleva de un nivel del mirador al inmediatamente inferior. Como discurre por el exterior del edificio, durante el descenso verá la calle muy por debajo de usted.
+Esto es lo que distingue a Sky Views de sus vecinos. Un tobogán en forma de tubo, íntegramente de cristal, le lleva de un nivel del mirador al inmediatamente inferior. Como discurre por el exterior del edificio, durante el descenso verá la calle muy por debajo de usted. Para utilizarlo debe medir entre 120 cm y 200 cm. Cada entrada da derecho a un solo descenso y, en momentos de gran afluencia, la espera puede llegar a los 30 minutos.
 
 El Edge Walk exige bastante más valor. Sujeto con un arnés enganchado a un raíl situado sobre la cabeza, recorrerá una cornisa por el exterior de la torre sin ningún cristal que le separe del vacío.
 
@@ -56,9 +56,9 @@ Por la mañana, la luz ilumina la cara este del Burj Khalifa, algo que favorece 
 
 ## Cómo llegar a Address Sky View
 
-Tome la línea Roja del metro de Dubái hasta la estación Burj Khalifa/Dubai Mall. Desde allí, una pasarela cubierta y climatizada conduce hasta el Dubai Mall. Las torres Address Sky View se levantan en el extremo norte del centro comercial, junto a Sheikh Mohammed bin Rashid Boulevard.
+Tome la línea Roja del metro de Dubái hasta la estación Burj Khalifa/Dubai Mall. Desde allí, siga la pasarela cubierta y climatizada en dirección al Dubai Mall. Le llevará a la entrada del mirador en el nivel 1.
 
-Se entra por el complejo hotelero y no por la taquilla del Burj Khalifa que hay dentro del centro comercial. Es fácil confundirse, así que siga la señalización del hotel hacia el mirador.
+Si llega desde la calle, busque el nivel 0 de la torre 1 de Address Sky View. La puerta está cerca del acceso a las viviendas de la torre. No la confunda con la taquilla del Burj Khalifa que hay dentro del Dubai Mall.
 
 Los taxis y los vehículos de VTC pueden dejarle en la explanada de entrada del hotel. Si llega en coche, lo habitual es recurrir a los grandes aparcamientos del Dubai Mall.
 
@@ -68,9 +68,9 @@ Compre la entrada por internet con antelación. Sky Views funciona con franjas h
 
 En la entrada le revisarán el bolso o la mochila. En todo Downtown se aceptan tarjetas y pagos con el móvil, y en una visita por libre no se espera propina.
 
-En el tobogán, el personal hace bajar a los visitantes de uno en uno y pide sujetar los objetos sueltos. Salvo que le indiquen lo contrario, guarde el móvil en un bolsillo con cremallera. Para el Edge Walk hay que llevar calzado cerrado, y sus pertenencias se quedan en taquillas antes de ponerle el arnés.
+El personal hace bajar a los visitantes por el tobogán de uno en uno. Antes de deslizarse, guarde en una bolsa pequeña el móvil, las joyas con puntas afiladas y el resto de sus pertenencias. Para el Edge Walk hay que llevar calzado cerrado, y sus pertenencias se quedan en taquillas antes de ponerle el arnés.
 
-Vístase como lo haría para el vestíbulo de un hotel de Dubái: con hombros y rodillas cubiertos irá cómodo y nadie se fijará en usted en la plataforma.
+Vístase como lo haría para el vestíbulo de un hotel de Dubái: con hombros y rodillas cubiertos irá cómodo y nadie se fijará en usted en la plataforma. Si quiere utilizar el tobogán, venga con pantalones y calzado plano, ya que no se permiten las faldas, los vestidos ni los tacones altos.
 
 ## Cuánto tiempo dedicarle
 

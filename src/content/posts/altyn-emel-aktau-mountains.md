@@ -1,6 +1,6 @@
 ---
 title: "Aktau mountains: Altyn-Emel Travel Guide"
-description: "The Aktau mountains sit deep inside Altyn-Emel National Park in Kazakhstan's Almaty Region."
+description: The Aktau mountains sit deep inside Altyn-Emel National Park in Zhetysu Region, Kazakhstan.
 country: "Kazakhstan"
 region: "Altyn-Emel"
 category: "hidden-gem"
@@ -28,20 +28,21 @@ place:
 tags:
   - "altyn-emel"
   - "Aktau Mountains"
-quickAnswer: "The Aktau mountains sit deep inside Altyn-Emel National Park in Kazakhstan's Almaty Region. They're a maze of bare clay hills striped white, red, ochre and orange. Go in spring or early autumn, buy your park permit at the office in Basshi village first, and come in a high-clearance vehicle with a full day to spare."
+quickAnswer: The Aktau mountains sit deep inside Altyn-Emel National Park in Zhetysu Region, Kazakhstan. They're a maze of bare clay hills striped white, red, ochre and orange. Go in spring or early autumn, buy your park permit at the office in Basshi village first, and come in a high-clearance vehicle with a full day to spare.
 faq:
-  - q: "Do I need a permit to visit the Aktau mountains?"
-    a: "Yes. Aktau is inside Altyn-Emel National Park, and you need a permit from the park office in Basshi village. The current fees are posted at the office and on the park's official channels."
-  - q: "Can I visit Aktau as a day trip from Almaty?"
-    a: "Technically yes, but it's a very long day on rough roads. Most visitors stay a night in a Basshi guesthouse and spread Aktau, the Singing Dune and Katutau across two days."
-  - q: "Do I need a 4x4 to reach the Aktau mountains?"
-    a: "A high-clearance vehicle is strongly advised. The track from Basshi is long and unpaved, so most travellers hire a driver with a 4x4 or join an organised tour from Almaty."
-  - q: "When is the best time of year to see Aktau?"
-    a: "Spring and early autumn. Summer brings intense heat with no shade at all, and winter can be very cold with muddy or snowy tracks. Early morning and late afternoon light shows the colours at their strongest."
-  - q: "What else can I see nearby in Altyn-Emel?"
-    a: "Pair Aktau with the Singing Dune, a sand dune that hums when the sand slides, and the dark volcanic Katutau mountains. On the drives between them, keep watch for kulans and goitered gazelles."
+  - q: Do I need a permit to visit the Aktau mountains?
+    a: Yes. Aktau is inside Altyn-Emel National Park, and you need a park permit. The Basshi office opens daily from 8am to 5:30pm, with a lunch break from 1pm to 2:30pm. Kazakhstan residents can also arrange permits through Kaspi.
+  - q: Can I visit Aktau as a day trip from Almaty?
+    a: Technically yes, but it's a very long day on rough roads. Most visitors stay a night in a Basshi guesthouse and spread Aktau, the Singing Dune and Katutau across two days.
+  - q: Do I need a 4x4 to reach the Aktau mountains?
+    a: A high-clearance vehicle is strongly advised. The track from Basshi is long and unpaved, so most travellers hire a driver with a 4x4 or join an organised tour from Almaty.
+  - q: When is the best time of year to see Aktau?
+    a: Spring and early autumn. Summer brings intense heat with no shade at all, and winter can be very cold with muddy or snowy tracks. Early morning and late afternoon light shows the colours at their strongest.
+  - q: What else can I see nearby in Altyn-Emel?
+    a: Pair Aktau with the Singing Dune, a sand dune that hums when the sand slides, and the dark volcanic Katutau mountains. On the drives between them, keep watch for kulans and goitered gazelles.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 The road gives up long before the hills do. Past the last fence post, the track turns to gravel and then to packed earth. Ahead, the horizon fills with ridges that look painted: chalk-white bands over rust-red, mustard over pale grey. No trees and no buildings stand between you and them. This is Aktau, Kazakh for "white mountain", and it still sees far fewer visitors than its colours suggest.
@@ -76,18 +77,18 @@ Look the location up as **X6QJ+P6Q** in Google Maps. Phone signal is patchy, so 
 
 ## Permits, drivers and the Basshi routine
 
-You need a permit before you go. It's issued at the Altyn-Emel park office, and you pay a per-person fee plus a vehicle fee. The current rates are posted at the office and on the park's official channels. Rangers may check your paperwork at the gates.
+You need a permit before you go. The Altyn-Emel park office issues permits daily from 8am to 5:30pm, with a break from 1pm to 2:30pm. Kazakhstan residents can also arrange permits through Kaspi. Rangers may check your paperwork at the gates.
 
 A few things make the day go smoothly:
 
-- **Sort the permit the evening before** so you can leave Basshi at first light.
+- **Sort the permit the day before** so you can enter the park from 8am. Day visitors must leave before dark.
 - **Ask the office about current rules** for each zone. Rules on routes and escorts can change.
 - **Book a guesthouse in Basshi.** Doing Aktau, the Singing Dune and Katutau in one day trip from Almaty is punishing. Two days is far more realistic.
 - **Carry cash in tenge** for small village purchases. Card machines are not something to rely on out here.
 
 Basshi guesthouses usually serve a home-cooked dinner and breakfast. Ask when you book, since there are few other places to eat.
 
-## Walking the ridges
+## Walking the valley floors
 
 Once you're there, the best of Aktau is on foot. Drivers usually stop at a viewpoint, then let you wander into the gullies. Two or three hours here feels unhurried. You'll want longer if you photograph.
 

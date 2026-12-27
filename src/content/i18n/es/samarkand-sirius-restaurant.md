@@ -1,50 +1,43 @@
 ---
 lang: es
 slug: samarkand-sirius-restaurant
-srcHash: '6b471edff699'
+srcHash: '7b84c7a10548'
 title: 'Restaurante Sirius: guía de viaje de Samarcanda'
-description: El restaurante Sirius ocupa una azotea de Samarcanda y, desde su apertura, se ha forjado con rapidez una sólida reputación gracias sobre todo a su personal que habla inglés y al ambiente de su terraza.
-quickAnswer: El restaurante Sirius ocupa una azotea de Samarcanda y, desde su apertura, se ha forjado con rapidez una sólida reputación gracias sobre todo a su personal que habla inglés y al ambiente de su terraza. Todavía no hay datos publicados sobre cuál es el mejor momento para ir, así que conviene reservar con antelación y pedir mesa en la terraza para la puesta de sol. Al tratarse de un local nuevo, sus horarios aún pueden cambiar; antes de ir, confirme directamente con el restaurante el horario vigente y su política de reservas.
+description: El Restaurante Sirius ocupa la azotea del East Star Hotel de Samarcanda. Se puede almorzar con vistas a la ciudad y elegir entre cocina uzbeka e internacional.
+quickAnswer: El Restaurante Sirius está en la azotea del East Star Hotel, en el número 34 de la calle Mironshokh Mirzo de Samarcanda. Tiene capacidad para 80 personas y vistas a la ciudad. El desayuno bufé se sirve a los huéspedes, pero a partir del almuerzo también pueden comer allí quienes se alojan en otro establecimiento. Para consultar la disponibilidad de mesas, escriba al hotel por WhatsApp.
 faq:
-  - q: ¿Dónde está el restaurante Sirius en Samarcanda?
-    a: Es un restaurante de azotea situado en Samarcanda. Confirme la dirección exacta y el barrio al hacer la reserva.
-  - q: ¿Hace falta reservar en Sirius?
-    a: Conviene reservar con antelación, sobre todo si desea sentarse en la terraza de la azotea, ya que la popularidad del restaurante no ha dejado de crecer desde su apertura.
-  - q: ¿Puede el personal atender a visitantes que hablan inglés?
-    a: Sí. Su atento servicio en inglés es uno de los principales atractivos del restaurante, lo que supone una auténtica ventaja en Samarcanda.
-  - q: ¿Cuál es el mejor momento del día para ir a la terraza de la azotea?
-    a: Lo ideal es ir al atardecer o por la noche. A esas horas ya ha remitido el calor diurno de Samarcanda y la terraza resulta mucho más agradable.
-  - q: ¿Está abierta la terraza todo el año?
-    a: Antes de organizar la visita en torno a ella, pregunte directamente al restaurante si la azotea funciona durante los meses más fríos.
+  - q: ¿Dónde está el Restaurante Sirius de Samarcanda?
+    a: En la azotea del East Star Hotel, en el número 34 de la calle Mironshokh Mirzo.
+  - q: ¿Puedo comer allí si me alojo en otro hotel?
+    a: Sí, a partir del almuerzo. El desayuno bufé está destinado a los huéspedes del East Star Hotel.
+  - q: ¿Qué se ve desde la azotea?
+    a: Desde el restaurante se contempla la ciudad de Samarcanda.
+  - q: ¿Sirven cocina tradicional uzbeka?
+    a: Sí, junto con platos internacionales. El personal puede ayudarle a elegir.
+  - q: ¿Cómo puedo consultar si hay mesa?
+    a: Utilice el WhatsApp que figura en la sección de restaurantes de la web del East Star Hotel. El local tiene capacidad para un máximo de 80 personas.
 ---
 
-## Qué es Sirius y por qué de pronto aparece en todas las listas
+Puede almorzar con vistas a Samarcanda sin pasar la noche en el East Star Hotel. En la azotea, el Restaurante Sirius sirve cocina tradicional uzbeka y platos de otros países.
 
-Sirius es un restaurante reciente de Samarcanda cuyo eje no es un comedor a pie de calle, sino una terraza en la azotea. Pese a haber abierto hace poco, ya acumula una buena serie de reseñas positivas. Se trata de una rapidez poco habitual en una ciudad donde la mayoría de los restaurantes recomendados llevan funcionando una década o más.
+## Quién puede comer en la azotea
 
-Su atractivo no reside en un plato llamativo ni en la firma de un chef célebre. Lo que lo distingue es la suma de dos cosas: el marco de la terraza y un personal atento que se expresa en inglés con soltura. En Samarcanda esto tiene su importancia, ya que el idioma puede suponer un verdadero obstáculo para el visitante.
+El East Star Hotel sirve un desayuno bufé a sus huéspedes en el Sirius. A partir del almuerzo, el restaurante abre al público, tanto a los vecinos de Samarcanda como a quienes se alojan en otros hoteles.
 
-## La azotea y lo que realmente cabe esperar allí arriba
+Según el hotel, el Sirius tiene capacidad para un máximo de 80 personas en total. Si organiza un almuerzo en grupo, indique al hotel cuántos comensales serán y pregunte si pueden sentarse juntos.
 
-Cenar en una azotea de Samarcanda significa alejarse del ruido de la calle y, según la ubicación de la mesa, disfrutar de vistas al perfil bajo de la ciudad, salpicado de cúpulas turquesa. Si eso es lo que busca, reserve expresamente una mesa en la terraza: es posible que también haya mesas en la planta baja o en el interior, y desde ellas no se disfruta de la misma panorámica.
+## Cocina uzbeka y platos internacionales
 
-La terraza cobra todo su sentido a la hora dorada o ya de noche. Durante buena parte del año, el calor diurno de Samarcanda hace que una azotea al aire libre resulte mucho más agradable una vez que se pone el sol.
+En una misma mesa, un comensal puede optar por una comida tradicional uzbeka y otro elegir entre los platos internacionales. El personal del hotel también le puede orientar a la hora de escoger un plato concreto.
 
-No dé por hecho que se puede comer al aire libre todo el año. Antes de organizar una velada en torno a la terraza, pregunte al restaurante si funciona en invierno.
+Para consultar la carta antes de ir, entre en la versión en ruso de la web del East Star Hotel. En la sección de restaurantes encontrará un enlace aparte a la carta del Sirius.
 
-## Reservas, horarios y otros detalles que conviene dejar atados
+## La repostería del hotel y las bebidas
 
-Como Sirius ha abierto hace poco, cualquier horario o dato de contacto que encuentre en internet debe considerarse provisional.
+El pastelero del hotel elabora las piezas de repostería que se sirven en el Sirius. Para acompañarlas puede pedir café o té recién hecho. Según el hotel, hay varias variedades de cada uno.
 
-- Llame o escriba con antelación para confirmar el horario del mismo día, en lugar de fiarse de una ficha que consultó hace semanas.
-- Si lo que busca es la experiencia de la terraza, pida expresamente reservar allí; con una fama que crece tan deprisa, las mesas pueden agotarse.
-- Confirme si aceptan clientes sin reserva o si es obligatorio reservar, sobre todo para las noches de fin de semana.
-- Si sigue alguna restricción alimentaria, indíquela al hacer la reserva y no al llegar. Aquí resulta más sencillo que en muchos locales de la zona, puesto que el personal habla inglés.
+El Sirius también cuenta con una amplia carta de bebidas. El personal puede ayudarle a elegir una para acompañar la comida.
 
-No llegue con una idea cerrada de lo que va a gastar. Pregunte esa misma noche o consulte la carta que tengan expuesta en la puerta.
+## Cómo encontrar el East Star Hotel
 
-## Cómo sacar partido al servicio de Sirius
-
-El servicio es el gran protagonista, así que aprovéchelo. Gracias al dominio del inglés del personal, podrá plantear preguntas de verdad: qué productos frescos hay ese día, qué combina bien con cada plato o si la terraza está abierta.
-
-Si el servicio le ha dejado satisfecho, deje propina en efectivo. Es la costumbre en los restaurantes de Uzbekistán, haya o no datáfono. En un local cuya popularidad sigue en aumento, el mayor favor que puede hacerse es llegar con la reserva ya confirmada en vez de presentarse ese mismo día sin ella. Si cambian sus planes, cancele en lugar de no acudir: una cocina pequeña y recién convertida en un éxito acusa una mesa vacía más que un restaurante consolidado.
+La dirección es el número 34 de la calle Mironshokh Mirzo, en Samarcanda. Busque allí el nombre del hotel, East Star Hotel. Para consultar si hay mesa, dispone de un contacto de WhatsApp en la sección de restaurantes de la web del hotel.

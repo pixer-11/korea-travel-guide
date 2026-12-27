@@ -1,52 +1,45 @@
 ---
 lang: es
 slug: tainan-moonrock-cafe
-srcHash: '3140ea33c0c6'
+srcHash: '63aaacb8d6ce'
 title: 'Moonrock Cafe: guía de viaje de Tainan'
-description: Moonrock Cafe es una elegante coctelería de luz tenue situada en Tainan (Taiwán).
-quickAnswer: Moonrock Cafe es una elegante coctelería de luz tenue situada en Tainan (Taiwán). Aunque el nombre invite a pensar lo contrario, aquí no se viene a tomar café. El local figura en la lista Asia's 50 Best Bars 2026 y es famoso por su whisky flambeado con sabor a beicon, que se acompaña de platos como los raviolis de foie gras. Un reconocimiento así llena las mesas enseguida, de modo que conviene consultar el horario vigente y reservar antes de ir.
+description: Moonrock es una coctelería en una vivienda reformada, a unos seis minutos a pie de la estación de Tainan, con cócteles inspirados en clásicos y en artistas locales.
+quickAnswer: Moonrock es una coctelería situada en el número 13 del callejón 42, dentro del pasaje 22 de Chenggong Road, en el distrito Norte de Tainan. Desde la estación de tren de Tainan se tarda unos seis minutos a pie. Suena música independiente y hay cócteles inspirados en artistas locales y amigos del equipo. Reserve mesa en la página de Moonrock en inline.
 faq:
-  - q: ¿Es Moonrock Cafe, en Tainan, una cafetería?
-    a: No. Pese a su nombre, se trata de una elegante coctelería de luz tenue que ha sido incluida en la lista Asia's 50 Best Bars 2026.
-  - q: ¿Hace falta reservar?
-    a: Es recomendable reservar, sobre todo durante el fin de semana. En Taiwán, las coctelerías suelen gestionar las reservas desde sus páginas oficiales de Instagram o Facebook. Escríbales con antelación y aproveche para confirmar el horario.
-  - q: ¿Qué se puede pedir en Moonrock Cafe?
-    a: La bebida más conocida de la casa es el whisky flambeado con sabor a beicon. Entre los platos, los raviolis de foie gras son la especialidad. Las cartas de cócteles van cambiando, así que pregunte al personal qué se sirve en ese momento.
-  - q: ¿Cómo se llega desde la estación del tren de alta velocidad de Tainan?
-    a: La estación del tren de alta velocidad (HSR Tainan Station) está en Guiren, fuera del centro. Tome la línea Shalun hasta la estación de ferrocarril de Tainan, un trayecto de unos 25 minutos, y desde allí vaya en taxi o en Uber hasta la dirección que figura en las páginas oficiales del bar.
-  - q: ¿Hay que dejar propina en los bares de Tainan?
-    a: En Taiwán la propina no es costumbre. Los bares de categoría suelen incluir un cargo por servicio en la cuenta, así que, en lugar de dejar algo más, revise el tique.
+  - q: ¿Moonrock es una cafetería o un bar?
+    a: El establecimiento se llama Moonrock y está especializado en cócteles. Ocupa una antigua vivienda donde suena música independiente y se exponen objetos escogidos por el equipo.
+  - q: ¿Cómo encuentro la entrada desde la estación de tren de Tainan?
+    a: El trayecto a pie dura unos seis minutos. Entre en el pasaje 22 de Chenggong Road y busque el callejón 42 dentro del pasaje. El bar está en el número 13.
+  - q: ¿Qué cócteles tienen sabores poco habituales?
+    a: En mayo de 2026, ELLE destacó la combinación de pimienta de Sichuan y aromas ahumados en Skillability y el ligero toque picante del wasabi en Undercurrent. The 50 Discovery también describe un cóctel de tequila llamado Monday Blue Cheese.
+  - q: ¿Hay algo para picar con la bebida?
+    a: The 50 Discovery menciona la charcutería italiana y los caracoles al estilo francés con mantequilla de ajo.
+  - q: ¿Cómo se reserva mesa?
+    a: Moonrock acepta reservas por internet a través de su página en inline.
 ---
 
-## Un bar con nombre de cafetería
+En Moonrock puede probar un cóctel con un ligero toque de wasabi en una antigua vivienda del distrito Norte de Tainan. The 50 Discovery compara el interior con una casa de té taiwanesa por sus paneles de madera oscura, sus paredes de tonos neutros y su abundante vegetación.
 
-No se deje engañar por la palabra «cafe»: Moonrock Cafe es una coctelería, y figura en la lista Asia's 50 Best Bars 2026. Tainan debe buena parte de su fama a la sopa de ternera del desayuno y a sus templos antiguos, pero este local pertenece a la noche de la ciudad.
+## Cócteles inspirados en amigos y artistas
 
-El interior es de luz tenue y tiene un aire cuidado, nada rústico. No es un sitio para entrar a tomar una cerveza rápida, así que cuente con sentarse y dedicarle una buena ronda de copas.
+El coctelero Yi-Che Liao, conocido como A Liao, fundó Moonrock en 2020 después de trabajar en TCRC y Bar Home. Algunos cócteles se basan en recetas clásicas. Otros son creaciones originales inspiradas en artistas locales y amigos.
 
-## Qué pedir
+- **Gui Coffee (鬼咖啡)** figura como un clásico de la casa en la guía de bares de Tainan que ELLE publicó en mayo de 2026.
+- **Skillability (本事)** combina el aroma ahumado con la pimienta de Sichuan.
+- **Undercurrent (伏流)** tiene un delicado toque picante de wasabi.
 
-Los cócteles son creativos, y la cocina recibe tanta atención como la barra. Estas son las dos propuestas de las que más se habla:
+The 50 Discovery describe un cuarto cóctel, el Monday Blue Cheese. Combina tequila con queso azul, chardonnay, tomate y albahaca.
 
-- **Whisky flambeado con sabor a beicon**: es la bebida más conocida de la casa. Pídala si quiere descubrir por qué el bar entró en la lista.
-- **Raviolis de foie gras**: un plato contundente y bien emplatado, prueba de que aquí la comida va mucho más allá del simple picoteo.
+## Qué comer con los cócteles
 
-La carta va cambiando. En vez de llegar con una lista cerrada, pregunte al bartender qué se sirve en ese momento. Cuéntele qué suele beber (algo ahumado, cítrico o con poco alcohol) y déjese orientar.
+The 50 Discovery menciona la charcutería italiana y los caracoles al estilo francés preparados con mantequilla de ajo. Por su parte, el crítico local Jumpman describió unos wontons rellenos de hígado de pato servidos en caldo de pollo.
 
-## Reservas, pago y normas de cortesía
+## Música, iluminación y objetos de la colección
 
-En Taiwán, las coctelerías suelen gestionar las reservas desde sus páginas oficiales de Instagram o Facebook. Escriba con antelación, sobre todo si piensa ir un viernes o un sábado por la noche. Desde el reconocimiento de 2026, Moonrock Cafe atrae a aficionados que viajan a Tainan expresamente para conocerlo.
+En Moonrock suena música independiente y se exponen objetos cuidadosamente seleccionados. En su artículo sobre la clasificación de 2026, The 50 destaca cómo el bar incorpora la música y la iluminación a la presentación de sus cócteles.
 
-- **Propina**: en Taiwán no es costumbre. Los bares de categoría suelen incluir un cargo por servicio en la cuenta, de modo que conviene comprobarlo antes de añadir nada.
-- **Pago**: en bares de este tipo es habitual aceptar tarjeta, aunque no está garantizado. Lleve algo de efectivo por si acaso.
-- **Tabaco**: la ley taiwanesa prohíbe fumar en los espacios públicos cerrados, bares incluidos. Quien quiera fumar debe salir a la calle.
-- **Idioma**: en las coctelerías de nivel, el personal suele desenvolverse en inglés tanto con la carta como con los pedidos. Aun así, un «xièxie» («gracias») siempre se agradece.
-- **Edad mínima para beber**: en Taiwán es de 18 años. Si aparenta menos edad, lleve su documento de identidad.
+Moonrock ocupó el puesto 42 de Asia’s 50 Best Bars en 2025. En 2026 quedó en el puesto 67 de la lista ampliada, que abarca las posiciones 51 a 100.
 
-## Cómo encajarlo en una noche en Tainan
+## Dos desvíos desde Chenggong Road
 
-Lo ideal es cenar primero comida callejera y dejar el bar para más tarde. La cultura del tentempié de Tainan se disfruta mejor antes de las 9pm: pruebe los fideos danzai, la sopa de sabalote y el «pan ataúd». Después, un plato de raviolis de foie gras sirve como resopón más que como cena completa.
-
-Consulte la dirección en las redes sociales del propio bar, ya que al buscar «Moonrock Cafe» en un mapa pueden aparecer cafeterías diurnas con nombres parecidos. Si llega en tren de alta velocidad, se bajará en la estación de Tainan de esa línea (HSR Tainan Station), situada en Guiren, bastante lejos del centro. Desde allí, la línea Shalun le llevará en unos 25 minutos a la estación de ferrocarril de Tainan.
-
-En Tainan la moto es la reina, pero la legislación taiwanesa sobre alcohol al volante es estricta y se aplica con rigor. Para volver, tome un taxi o un Uber: ambos funcionan en toda la ciudad. Antes de salir, compruebe el horario del bar en sus páginas oficiales.
+Desde la estación de tren de Tainan hay unos seis minutos a pie hasta el bar, en el distrito Norte. Desde Chenggong Road, entre en el pasaje 22 y siga por el callejón 42 hasta el número 13. La entrada da al callejón. Para reservar mesa, utilice la página del bar en inline.

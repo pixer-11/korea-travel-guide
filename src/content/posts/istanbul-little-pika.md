@@ -30,6 +30,9 @@ heroImage:
     x: 30
     'y': 70
 updatedDate: '2026-12-27'
+draft: true
+heldReason: closed
+heldFinal: Google marks it CLOSED_PERMANENTLY and Müdavim files it under closed venues (2026-11-03). A newspaper column of 2026-11-27 still described it, so release only if the bar itself confirms it is trading.
 ---
 
 Little Pika puts the bar at the centre of the room and serves food in portions small enough to pass around the table. The inspiration is the Japanese izakaya, and the menu gives you plenty of scope to move between sushi and food cooked over the robata grill in the course of the same meal.

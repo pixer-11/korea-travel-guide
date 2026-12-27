@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: monza-parrocchia-di-s-giovanni-battista-duomo-di-monza
-srcHash: 'cffc19335a99'
+srcHash: '783e561b8d87'
 title: 'Parrocchia di S. Giovanni Battista Duomo di Monza: guía de viaje'
 description: 'Catedral de Monza, situada en la Piazza Duomo del casco antiguo y a 15 minutos a pie de la estación, la Parrocchia di S. Giovanni Battista Duomo di Monza custodia la Corona Férrea de Lombardía. Valoración de 4.7★ (6,385 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Parrocchia di S. Giovanni Battista Duomo di Monza es la catedral de Monza. Se alza en la Piazza Duomo, en pleno casco antiguo, a 15 minutos a pie de la estación, y en ella se conserva la Corona Férrea de Lombardía. Abre de 7:30am a 12pm y de 3pm a 6pm, con cierre a mediodía. Los fines de semana, las horas de mayor afluencia van de 9am a 12pm y de 3pm a 6pm; por eso, si va en sábado o domingo, lo más tranquilo es llegar a la apertura de las 7:30am.
+quickAnswer: La Parrocchia di S. Giovanni Battista Duomo di Monza es la catedral de Monza. Se alza en la Piazza Duomo, en pleno casco antiguo, a 15 minutos a pie de la estación, y en ella se conserva la Corona Férrea de Lombardía. Abre de 7:30am a 12pm y de 3pm a 6pm, con cierre a mediodía. Los fines de semana, las horas de mayor afluencia van de 9am a 12pm y de 3pm a 6pm. Por eso, si va en sábado o domingo y solo quiere visitar la iglesia, el momento más tranquilo es a las 7:30am, cuando abre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la catedral de Monza?
     a: Los fines de semana suele haber más gente de 9am a 12pm y de 3pm a 6pm. Si va en sábado o domingo, preséntese a las 7:30am, cuando abre la iglesia y aún no ha empezado la afluencia. Por lo general, entre semana la visita resulta más cómoda.
   - q: ¿Se puede ver la Corona Férrea de Lombardía?
-    a: Sí. Se guarda en el altar de la capilla de Teodolinda, que normalmente se visita con las visitas guiadas organizadas junto con el museo de la catedral. La reserva se hace en la web oficial del museo, donde figuran los horarios y las entradas vigentes.
+    a: Sí. Se guarda en el altar de la capilla de Teodolinda, que normalmente se visita con las visitas guiadas organizadas junto con el museo de la catedral. Debe reservar con antelación en la web oficial del museo. Los lunes no se pueden visitar la capilla ni la corona. Las visitas son de martes a sábado de 9am a 1pm y de 2pm a 6pm, y los domingos de 2pm a 6pm, siempre que los oficios religiosos lo permitan.
   - q: ¿Abre la catedral a la hora de comer?
     a: No. Abre de 7:30am a 12pm y de 3pm a 6pm, y entre ambas franjas permanece cerrada. En días festivos y fiestas religiosas el horario puede variar, así que conviene comprobarlo antes de ir.
   - q: ¿Cómo se llega al Duomo desde Milán?
     a: Desde Milano Centrale o Porta Garibaldi salen trenes regionales y de cercanías hacia Monza; el trayecto dura unos 15 minutos. Después basta con caminar hacia el norte por la Via Italia hasta la Piazza Duomo, un paseo de unos 15 minutos.
   - q: ¿Cuánto tiempo hay que dedicarle y qué hay cerca?
-    a: Para la iglesia bastan entre 30 y 45 minutos; si añade la capilla de Teodolinda y el tesoro, calcule alrededor de 1.5 horas. El Arengario queda a pocos pasos, y más al norte se encuentran la Villa Reale y el Parco di Monza.
+    a: Calcule entre 30 y 45 minutos para la iglesia y al menos una hora y media más para la capilla de Teodolinda y el tesoro. El Arengario queda a pocos pasos, y más al norte se encuentran la Villa Reale y el Parco di Monza.
 ---
 
 ## Mármol a franjas en la Piazza Duomo
@@ -32,7 +32,7 @@ Esta capilla es el principal motivo de la visita para la mayoría. Situada a la 
 
 En el altar de la capilla se custodia la Corona Férrea de Lombardía, un aro de oro con piedras preciosas. Según la tradición, su lámina interior de hierro se forjó con uno de los clavos de la Crucifixión. Con ella se coronaron los reyes medievales de Italia, y Napoleón la utilizó en Milán en 1805.
 
-No es posible acercarse a la corona por cuenta propia. La capilla y la corona se visitan normalmente con las visitas guiadas que se organizan junto con el museo de la catedral. Consulte en la web oficial del museo los turnos disponibles y la forma de reservar.
+No es posible acercarse a la corona por cuenta propia. La capilla y la corona se visitan normalmente con las visitas guiadas que se organizan junto con el museo de la catedral. Debe reservar con antelación en la web oficial del museo. Los lunes no se pueden visitar la capilla ni la corona. Las visitas son de martes a sábado de 9am a 1pm y de 2pm a 6pm, y los domingos de 2pm a 6pm, siempre que los oficios religiosos lo permitan.
 
 ## El tesoro junto a la nave
 
@@ -78,7 +78,7 @@ Tras la catedral, no hace falta ir muy lejos. A pocos pasos se encuentra el Aren
 
 Siguiendo hacia el norte se llega a la Villa Reale, una residencia real neoclásica que se abre al Parco di Monza, uno de los mayores parques amurallados de Europa. Dentro del parque se halla el Autódromo Nacional (Autodromo Nazionale), sede del Gran Premio de Italia, de modo que los fines de semana de carreras la ciudad se llena.
 
-Un buen recorrido de media jornada podría ser este:
+Un buen plan para pasar el día podría ser este:
 
 - Tren desde Milán.
 - Visita al Duomo a primera hora, nada más abrir.

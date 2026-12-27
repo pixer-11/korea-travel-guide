@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: suwon-flying-suwon
-srcHash: '163df2f039cf'
-title: 'Flying: guía de viaje de Suwon (4.2★)'
+srcHash: '8134774706bd'
+title: 'Flying Suwon: guía de viaje (4.2★)'
 description: Junto a las murallas orientales de la fortaleza de Hwaseong, cerca de Yeonmudae y de la puerta Changnyongmun, se eleva Flying Suwon, el globo cautivo de helio de Jidong, en el distrito de Paldal-gu (Suwon). Con una valoración de 4.2★ (1,195 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Flying Suwon es un globo cautivo de helio situado en Jidong, en el distrito de Paldal-gu (Suwon). Se eleva junto a las murallas orientales de la fortaleza de Hwaseong, cerca de Yeonmudae y de la puerta Changnyongmun. Funciona de 1pm a 10pm entre semana y de 11am a 10pm los fines de semana. Entre semana, la franja más tranquila va de 9pm a 10pm; los sábados y domingos conviene ir antes de las 2pm.
+quickAnswer: Flying Suwon es un globo cautivo de helio situado en Jidong, en el distrito de Paldal-gu (Suwon). Se eleva junto a las murallas orientales de la fortaleza de Hwaseong, cerca de Yeonmudae y de la puerta Changnyongmun. Funciona de 1pm a 10pm entre semana y de 11am a 10pm los fines de semana. Si quiere volar al anochecer entre semana, llegue con bastante antelación a las 9pm. Los fines de semana conviene ir antes de las 2pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Flying Suwon?
-    a: Entre semana suele haber menos gente de 9pm a 10pm, es decir, en la última hora antes del cierre. Los fines de semana, la mayor afluencia se concentra de 2pm a 10pm, así que el sábado o el domingo lo mejor es ir entre la apertura, a las 11am, y las 2pm.
+    a: Si quiere volar al anochecer entre semana, llegue con bastante antelación a las 9pm, ya que la venta de entradas puede terminar antes de lo previsto. Los fines de semana, la mayor afluencia se concentra de 2pm a 10pm, así que el sábado o el domingo lo mejor es ir entre la apertura, a las 11am, y las 2pm.
   - q: ¿Cuál es el horario de Flying Suwon?
-    a: Abre de lunes a viernes de 1pm a 10pm, y los sábados y domingos de 11am a 10pm. El horario varía según la temporada y los vuelos se suspenden si hay viento fuerte o mal tiempo, por lo que conviene consultar los canales oficiales el mismo día de la visita.
+    a: Abre de lunes a viernes de 1pm a 10pm y los fines de semana y festivos de 11am a 10pm. El último vuelo está previsto para las 9:30pm, pero tenga en cuenta que entre semana los vuelos pueden terminar a las 9pm y que, si la cola es larga, la venta de entradas puede cerrarse antes. El horario varía según la temporada y los vuelos se suspenden si hay viento fuerte o mal tiempo, por lo que conviene consultar los canales oficiales el mismo día de la visita.
   - q: ¿Cómo se llega a Flying Suwon desde Seúl?
     a: Hasta la estación de Suwon se puede llegar con la línea 1 del metro de Seúl, con la línea Suin-Bundang o en tren de largo recorrido. Desde allí hay autobuses en dirección a Paldalmun y a la fortaleza. Después, basta con caminar o tomar un taxi hacia el este hasta el punto de despegue, que se encuentra en Jidong, cerca de Changnyongmun y Yeonmudae.
   - q: ¿Cuánto tiempo conviene reservar?
@@ -18,7 +18,7 @@ faq:
     a: Yeonmudae, donde se practica el tiro con arco tradicional, está justo al lado del punto de despegue. A pocos minutos a pie quedan la puerta Changnyongmun y la atalaya de Dongbukgongsimdon. Algo más al oeste, a un corto trayecto, se encuentran el palacio de Hwaseong Haenggung y las calles de cafeterías de Haenggung-dong.
 ---
 
-## Un globo amarrado a una muralla del siglo XVIII
+## Un globo junto a una muralla del siglo XVIII
 
 Vista desde el aire, la fortaleza de Hwaseong cambia por completo. A pie, sus murallas de piedra se recorren por tramos, de puerta en puerta. Desde la barquilla de Flying Suwon, en cambio, se abarca el circuito entero: las murallas serpentean sobre la colina de Paldalsan y rodean la antigua ciudad.
 
@@ -40,15 +40,15 @@ La barquilla es un anillo abierto rodeado de barandillas, de modo que la vista s
 
 ## Cuándo subir
 
-Todo gira en torno al horario. Abre de lunes a viernes de 1pm a 10pm, y los sábados y domingos de 11am a 10pm. Como sucede con casi todas las atracciones al aire libre, varía según la temporada, así que conviene confirmar el horario vigente antes de salir.
+Todo gira en torno al horario. Abre de lunes a viernes de 1pm a 10pm y los fines de semana y festivos de 11am a 10pm. El último vuelo está previsto para las 9:30pm, pero tenga en cuenta que entre semana los vuelos pueden terminar a las 9pm y que, si la cola es larga, la venta de entradas puede cerrarse antes. Como sucede con casi todas las atracciones al aire libre, varía según la temporada, así que conviene confirmar el horario vigente antes de salir.
 
-Entre semana, la franja más tranquila va de 9pm a 10pm, que coincide además con la iluminación de la fortaleza. Los fines de semana es mejor evitar la tarde a partir de las 2pm, cuando suele llegar el grueso del público, que no se marcha hasta el cierre. Si solo puede ir en sábado o domingo, aproveche la mañana, entre la apertura a las 11am y las 2pm.
+Si quiere ver la fortaleza iluminada desde el globo entre semana, llegue con bastante antelación a las 9pm. Los fines de semana es mejor evitar la tarde a partir de las 2pm, cuando suele llegar el grueso del público, que no se marcha hasta el cierre. Si solo puede ir en sábado o domingo, vaya entre la apertura a las 11am y las 2pm.
 
 ## Cómo llegar a Jidong
 
 La mayoría de los visitantes llega a la estación de Suwon, por la que pasan la línea 1 del metro de Seúl y la línea Suin-Bundang, además del KTX y otros trenes de largo recorrido. Desde la estación salen autobuses hacia Paldalmun y la zona de la fortaleza. Allí, un paseo a pie o un breve trayecto en taxi hacia el este le dejará en el punto de despegue, junto a Changnyongmun.
 
-Otra opción es llegar recorriendo la muralla. Puede empezar en Paldalmun o en Hwaseomun y seguir el adarve en dirección a la puerta este antes de bajar hasta el globo. Si se detiene en las puertas, la vuelta completa le llevará unas 2–3 horas. Entre Paldalsan y Yeonmudae circula el Hwaseong Eocha, un tren turístico con cabeza de dragón que ahorra caminar uno de los tramos.
+Otra opción es llegar recorriendo la muralla. Puede empezar en Paldalmun o en Hwaseomun y seguir el adarve en dirección a la puerta este antes de bajar hasta el globo. Si se detiene en las puertas, la vuelta completa le llevará unas 2–3 horas. El Hwaseong Eocha, un tren turístico inspirado en el automóvil del emperador Sunjong y en una silla de manos de la familia real de Joseon, recorre un circuito con salida en Yeonmudae y le ahorra caminar uno de los tramos. Puede bajarse en Hwahongmun o en Hwaseomun, pero no podrá volver a subir.
 
 ## Consejos de quienes repiten
 
@@ -65,6 +65,6 @@ Todavía son pocos los visitantes extranjeros que lo conocen, y se nota: una tar
 
 ## Un plan de tarde completo
 
-Lo ideal es ir tarde y entre semana. Recorra las murallas orientales a última hora de la tarde y suba en el globo pasadas las 9pm, cuando los focos ya están encendidos y la cola se ha reducido. Después puede adentrarse en las calles de Haenggung-dong, cuyas casas antiguas, cerca del palacio, albergan hoy cafeterías y restaurantes.
+Lo ideal es ir al atardecer entre semana. Recorra las murallas orientales a última hora de la tarde y diríjase después al globo con bastante antelación a las 9pm para volar una vez que haya oscurecido. Después puede adentrarse en las calles de Haenggung-dong, cuyas casas antiguas, cerca del palacio, albergan hoy cafeterías y restaurantes.
 
 Para el globo en sí, reserve aproximadamente una hora, contando la espera y el breve paseo desde la puerta, y añada el tiempo que quiera dedicar a la muralla. Lo mejor de la experiencia es contemplar desde lo alto la fortaleza que antes se ha recorrido a pie.

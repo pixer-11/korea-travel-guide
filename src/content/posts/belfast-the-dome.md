@@ -25,7 +25,7 @@ place:
   rating: 4
   userRatingsTotal: 124
   googleMapsUrl: https://maps.google.com/?cid=649983951381677255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
-  businessStatus: OPERATIONAL
+  businessStatus: CLOSED_TEMPORARILY
   lat: 54.5983306
   lng: -5.9251697
   openingHours:
@@ -53,6 +53,7 @@ faq:
     a: Lanyon Place station is about a ten-minute walk away. Several Glider and city bus routes also stop on the streets around the city centre near Victoria Square.
 aiGenerated: true
 draft: true
+heldReason: closed
 ---
 
 ## A glass lid over the shopping centre

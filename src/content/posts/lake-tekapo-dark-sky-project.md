@@ -64,22 +64,22 @@ tags:
   - "night view"
 quickAnswer: "Dark Sky Project sits on the lakefront in Lake Tekapo township at 1 Motuariki Lane, and it's the base for guided stargazing tours and telescope viewing inside the Aoraki Mackenzie International Dark Sky Reserve. Book a night tour ahead and check the moon phase and cloud forecast first. For the building itself, it's usually calmest 9am–10am on weekdays and 8pm–11pm any night, while weekends from 10am to 5pm are typically the busiest."
 faq:
-  - q: "When is the quietest time to visit Dark Sky Project?"
-    a: "Weekdays are usually quietest between 9am and 10am, and every day of the week is calmer from 8pm to 11pm. Avoid weekends between 10am and 5pm, which are typically the busiest hours."
-  - q: "Do I need to book stargazing tours in advance?"
-    a: "Yes. Night tours have limited spaces and fill up in winter and during school holidays, so book online ahead. Sessions depend on the weather, and the operator contacts you if cloud cancels your tour."
-  - q: "What is the best time of year for stargazing at Lake Tekapo?"
-    a: "Winter (June–August) brings long, dark nights with the Milky Way's core high overhead. Summer is warmer, but darkness comes late. In any season, aim for nights close to the new moon for the faintest objects."
-  - q: "How do I get to Dark Sky Project?"
-    a: "It's at 1 Motuariki Lane on the Lake Tekapo lakefront, about three hours' drive from Christchurch on State Highway 8. It's walkable from most accommodation in the township, and summit tours leave from the building."
-  - q: "What else is nearby?"
-    a: "The Church of the Good Shepherd is a short walk along the shore. The Mt John Summit Track and Tekapo Springs hot pools are both at the foot of Mt John, just outside town."
+  - q: When is the quietest time to visit Dark Sky Project?
+    a: Weekdays are usually quietest between 9am and 10am, and every day of the week is calmer from 8pm to 11pm. Avoid weekends between 10am and 5pm, which are typically the busiest hours.
+  - q: Do I need to book stargazing tours in advance?
+    a: You can book on the day if spaces remain. Night tours have limited spaces and fill up in winter and during school holidays, so it's best to book online ahead. Sessions depend on the weather, and the operator contacts you if cloud cancels your tour.
+  - q: What is the best time of year for stargazing at Lake Tekapo?
+    a: Winter (June–August) brings long, dark nights with the Milky Way's core high overhead. Summer is warmer, but darkness comes late. In any season, aim for nights close to the new moon for the faintest objects.
+  - q: How do I get to Dark Sky Project?
+    a: It's at 1 Motuariki Lane on the Lake Tekapo lakefront, about three hours' drive from Christchurch on State Highway 8. It's walkable from most accommodation in the township, and summit tours leave from the building.
+  - q: What else is nearby?
+    a: The Church of the Good Shepherd is a short walk along the shore. The Mt John Summit Track and Tekapo Springs hot pools are both at the foot of Mt John, just outside town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
-Look up from Lake Tekapo on a clear night and the Milky Way is bright enough to read by its outline. Dark Sky Project exists for that sky. It's a lakefront building on Motuariki Lane, in the middle of the small township. Its guides run telescope sessions and tours here and up on Mt John, the summit across the water where the University of Canterbury runs its observatory.
+Look up from Lake Tekapo on a clear night and you can see the outline of the Milky Way. Dark Sky Project exists for that sky. It's a lakefront building on Motuariki Lane, in the middle of the small township. Its guides run telescope sessions and tours here and up on Mt John, the summit across the water where the University of Canterbury runs its observatory.
 
 The whole Mackenzie Basin sits inside the Aoraki Mackenzie International Dark Sky Reserve. That means lighting controls, thin dry air and very little haze. You come for the stars, but the building has plenty to do in daylight too.
 
@@ -115,9 +115,9 @@ Cloud over the basin can roll in quickly. Give yourself two nights in Tekapo if 
 
 Treat the night tours like a flight, not a walk-in. Reserve online in advance, especially in winter and over New Zealand school holidays when spaces fill. Payment is by card at booking. Tipping isn't expected in New Zealand, so a thank-you to your guide is plenty.
 
-Tours depend on the weather. If cloud cancels a session, the operator gets in touch about rebooking or refunds, so keep your phone on and your email open on the afternoon of your tour. Current prices are listed on the official booking page.
+Tours depend on the weather. The final weather decision usually comes close to departure. If cloud cancels a session, the operator gets in touch about rebooking or refunds. Even if you hear nothing, arrive at the base at least 20 minutes before departure to check in. Current prices are listed on the official booking page.
 
-On a summit tour, follow the light rules. Red light only, phone screens dimmed or away, and no flash photography near the telescopes. Your eyes need around 20 minutes to adjust fully, and one white torch resets everyone's night vision.
+Glowing, flashing or light-up clothing and shoes aren't allowed on stargazing tours. On a summit tour, follow the light rules. Red light only, phone screens dimmed or away, and no flash photography near the telescopes. Your eyes need around 20 minutes to adjust fully, and one white torch resets everyone's night vision.
 
 ## Getting to Motuariki Lane
 

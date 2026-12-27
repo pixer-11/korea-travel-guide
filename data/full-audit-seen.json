@@ -750,9 +750,9 @@
   }
  },
  "lyon-ayla": {
-  "bodyHash": "b067600a5a18",
+  "bodyHash": "52fa1ef48947",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:55:16.816Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "madrid-el-campero": {
@@ -3881,9 +3881,9 @@
   "result": null
  },
  "siem-reap-dialogue-26-street-26-dining-strip": {
-  "bodyHash": "832833094eab",
+  "bodyHash": "3286439a39f3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:54:52.137Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "istanbul-boris-brejcha-reflections-tour": {
@@ -4872,9 +4872,9 @@
   "result": null
  },
  "jakarta-esa": {
-  "bodyHash": "84853a7fb276",
+  "bodyHash": "0e5cb2c66089",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:18.392Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "kuala-lumpur-bobby-s-burgers": {
@@ -9763,9 +9763,9 @@
   "result": null
  },
  "kuala-lumpur-tangga": {
-  "bodyHash": "2298ec867c82",
+  "bodyHash": "eb4fbf803211",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:13.174Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "london-oudh-1722": {
@@ -10008,9 +10008,9 @@
   }
  },
  "tashkent-bon": {
-  "bodyHash": "5ddf7962717d",
+  "bodyHash": "1bd4f38377b2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:44:29.132Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "sydney-watermans": {
@@ -14003,9 +14003,9 @@
   "result": null
  },
  "phnom-penh-metro-hassakan": {
-  "bodyHash": "9d071514540f",
+  "bodyHash": "83dff0d428c4",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:34.534Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "mexico-city-cobarde": {
@@ -14015,20 +14015,10 @@
   "result": null
  },
  "phnom-penh-mara-steak-wok-wine": {
-  "bodyHash": "7ac22ce8ace5",
+  "bodyHash": "8de311fa3d26",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:34.980Z",
-  "result": {
-   "slug": "phnom-penh-mara-steak-wok-wine",
-   "category": "trendy",
-   "region": "Phnom Penh",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "The item people keep mentioning is the **Pacific oysters**."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "siem-reap-wild": {
   "bodyHash": "4af0da812dfa",
@@ -14541,9 +14531,9 @@
   }
  },
  "busan-billie-jean": {
-  "bodyHash": "9036f9c1302a",
+  "bodyHash": "8c063c8bf014",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:44.387Z",
+  "at": "2026-12-27T10:03:11.267Z",
   "result": null
  },
  "hong-kong-canton-library": {
@@ -17362,20 +17352,10 @@
   "result": null
  },
  "milan-la-latteria": {
-  "bodyHash": "16f76a14bfc0",
+  "bodyHash": "9720ea0d840f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:56:04.259Z",
-  "result": {
-   "slug": "milan-la-latteria",
-   "category": "hidden-gem",
-   "region": "Milan",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "pasta with jalapeño and lemon zest"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "gyeongju-yangdong-folk-village": {
   "bodyHash": "0e31063651a0",
@@ -32388,24 +32368,10 @@
   "result": null
  },
  "tainan-moonrock-cafe": {
-  "bodyHash": "ab3635e42717",
+  "bodyHash": "675362c418ff",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:50.475Z",
-  "result": {
-   "slug": "tainan-moonrock-cafe",
-   "category": "trendy",
-   "region": "Tainan",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "Flame whisky with bacon flavour"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Foie gras ravioli"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "phnom-penh-sombok-restaurant": {
   "bodyHash": "56259716101b",
@@ -32420,26 +32386,16 @@
   "result": null
  },
  "samarkand-sirius-restaurant": {
-  "bodyHash": "4bce98abcebb",
+  "bodyHash": "08cb8758332a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.002Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "tashkent-jumanji-restaurant": {
-  "bodyHash": "cc2c2c764d22",
+  "bodyHash": "fe4abf2f8211",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-05T18:39:53.002Z",
-  "result": {
-   "slug": "tashkent-jumanji-restaurant",
-   "category": "restaurant",
-   "region": "Tashkent",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "the Jumanji fish, the restaurant's signature plate"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "tashkent-sette-restaurant-and-bar": {
   "bodyHash": "d9ce3cad2352",
@@ -35625,9 +35581,9 @@
   "result": null
  },
  "los-angeles-regalade": {
-  "bodyHash": "1c8aee2dd0cf",
+  "bodyHash": "64e8955049d8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "makati-city-john-legend-an-evening-of-songs-stories": {
@@ -35643,9 +35599,9 @@
   "result": null
  },
  "makati-kowloon-station": {
-  "bodyHash": "907ed1eeb971",
+  "bodyHash": "2953c26a9da7",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "milan-langosteria-montenapoleone": {
@@ -35655,20 +35611,10 @@
   "result": null
  },
  "milan-sandi": {
-  "bodyHash": "8f3286e3856b",
+  "bodyHash": "4bf80d1d56aa",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
-  "result": {
-   "slug": "milan-sandi",
-   "category": "trendy",
-   "region": "Milan",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "Dress reasonably well without overthinking it (smart-casual is the norm for a design-led spot like this, not black-tie."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "misano-adriatico-motogp-grand-prix-of-san-marino-and-the-rimini-riviera": {
   "bodyHash": "dd07f5be0f50",
@@ -36851,20 +36797,10 @@
   }
  },
  "sentosa-southernmost-point-of-continental-asia": {
-  "bodyHash": "7074d02ff965",
+  "bodyHash": "1ad4c27f0969",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:32.631Z",
-  "result": {
-   "slug": "sentosa-southernmost-point-of-continental-asia",
-   "category": "attraction",
-   "region": "Sentosa",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The editorial description calls the towers \"classical\""
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "salta-salta-mirador": {
   "bodyHash": "7ab9966d6bf6",
@@ -36879,42 +36815,22 @@
   "result": null
  },
  "kuantan-teluk-cempedak-beach": {
-  "bodyHash": "74e1a09e0b65",
+  "bodyHash": "505c4f6db407",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:38:00.077Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "lake-tekapo-dark-sky-project": {
-  "bodyHash": "44d8fe81c717",
+  "bodyHash": "a88bee8743a6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:32.631Z",
-  "result": {
-   "slug": "lake-tekapo-dark-sky-project",
-   "category": "attraction",
-   "region": "Lake Tekapo",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Payment is by card at booking."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "bodyHash": "44c45a4afd7b",
+  "bodyHash": "4496cb89e1ee",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:38:00.078Z",
-  "result": {
-   "slug": "monza-parrocchia-di-s-giovanni-battista-duomo-di-monza",
-   "category": "attraction",
-   "region": "Monza",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "come at 7:30am, when weekend crowds have usually not built yet"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "abu-dhabi-idex-navdex-2027": {
   "bodyHash": "60b1e8ae1af8",
@@ -37579,31 +37495,21 @@
   "result": null
  },
  "matamata-kaimai-mamaku-lookout": {
-  "bodyHash": "eae18f02524e",
+  "bodyHash": "e67e05897598",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:38:38.087Z",
-  "result": {
-   "slug": "matamata-kaimai-mamaku-lookout",
-   "category": "attraction",
-   "region": "Matamata",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Weekends are the time to avoid if you want the rail to yourself."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "kennedy-town-new-praya-kennedy-town": {
-  "bodyHash": "ec7c72d27191",
+  "bodyHash": "6c929bd3e6a3",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:38:38.087Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "downtown-dubai-sky-views-observatory": {
-  "bodyHash": "009a1554da03",
+  "bodyHash": "69567639cfbe",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:38:38.087Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "lombok-malimbu-hill": {
@@ -39433,20 +39339,10 @@
   }
  },
  "kuala-lumpur-kapitan-s-club": {
-  "bodyHash": "9803e1a2bbf3",
+  "bodyHash": "caa02dd865a6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-19T18:40:30.555Z",
-  "result": {
-   "slug": "kuala-lumpur-kapitan-s-club",
-   "category": "restaurant",
-   "region": "Kuala Lumpur",
-   "prose": [
-    {
-     "type": "broken-markdown",
-     "quote": "this isn't a flip-flops-and-shorts kind of room. Payment at restaurants of this caliber in KL is almost always cashless-friendly (card and e-wallet accepted alongside cash), though tipping isn't obligatory in Malaysia) a service charge is often already built into the bill"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "paris-2026-tour-de-france-final-stages-paris-finish": {
   "bodyHash": "1ad6d72365cd",
@@ -40756,9 +40652,9 @@
   "result": null
  },
  "karaganda-dolce-city-cafe": {
-  "bodyHash": "8b3fcd904747",
+  "bodyHash": "9f0a0d8b5d12",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.078Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "charyn-laffa": {
@@ -40862,15 +40758,15 @@
   }
  },
  "astana-astana-opera": {
-  "bodyHash": "08fc40afda04",
+  "bodyHash": "34bec6991941",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.079Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "astana-hazrat-sultan-mosque": {
-  "bodyHash": "1acc7844c7f5",
+  "bodyHash": "d348b41a04c6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.079Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "pavlodar-historical-and-regional-studies-museum-of-pavlodar-province": {
@@ -40902,31 +40798,21 @@
   "result": null
  },
  "saty-kaindy": {
-  "bodyHash": "e2e389e0166f",
+  "bodyHash": "f0b8bacb16bd",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.079Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "almaty-auyl": {
-  "bodyHash": "6630ccc6b91b",
+  "bodyHash": "784ac2647ad5",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.079Z",
-  "result": {
-   "slug": "almaty-auyl",
-   "category": "restaurant",
-   "region": "Almaty",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "The schedule currently looks like this:\n\n- **Monday to Friday:** 12pm to midnight"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "mangystau-sherkala": {
-  "bodyHash": "d2a13b665767",
+  "bodyHash": "2b8b9f21fc7f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.079Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "pavlodar-alpenhof": {
@@ -41004,9 +40890,9 @@
   }
  },
  "altyn-emel-the-singing-dune": {
-  "bodyHash": "da785be2ccb4",
+  "bodyHash": "1cb97be969da",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.083Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "almaty-almaty-museum-of-arts": {
@@ -41030,20 +40916,10 @@
   }
  },
  "paju-dora-observatory": {
-  "bodyHash": "d44bd451cf90",
+  "bodyHash": "4c91f5a9bd8f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:07.085Z",
-  "result": {
-   "slug": "paju-dora-observatory",
-   "category": "attraction",
-   "region": "Paju",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "Keep Korean coins** in your pocket for the pay binoculars. That saves a queue at the change machine"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "almaty-isu-four-continents-figure-skating-championships-2027": {
   "bodyHash": "4b3a62e29cfc",
@@ -41646,15 +41522,15 @@
   }
  },
  "altyn-emel-aktau-mountains": {
-  "bodyHash": "87361b97e233",
+  "bodyHash": "03ab0a35fc49",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.027Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "taraz-aisha-bibi-mausoleum": {
-  "bodyHash": "b7c22a3b7c4f",
+  "bodyHash": "9308e08edd3a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.027Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "almaty-shymbulak": {
@@ -41756,36 +41632,22 @@
   }
  },
  "semey-abai-museum": {
-  "bodyHash": "3204b4ba6909",
+  "bodyHash": "581f17b1c578",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.028Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "pavlodar-mashkhur-zhusup-mosque": {
-  "bodyHash": "1ad1882138f9",
+  "bodyHash": "0ee5ae5766f6",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.028Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "burabay-nature-museum": {
-  "bodyHash": "570574e0e92e",
+  "bodyHash": "ad99cc2880e2",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.028Z",
-  "result": {
-   "slug": "burabay-nature-museum",
-   "category": "attraction",
-   "region": "Burabay",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "day-trippers from Astana pack the halls"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "Get through it before 9am and you'll reach the museum just as the doors open."
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "charyn-charyn-canyon": {
   "bodyHash": "ab5bd006582c",
@@ -41794,9 +41656,9 @@
   "result": null
  },
  "karaganda-karagandy-zoo": {
-  "bodyHash": "48ab13823656",
+  "bodyHash": "48c4895d58af",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.028Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "seoul-eungbongsan-palgakjeong-pavilion": {
@@ -41806,9 +41668,9 @@
   "result": null
  },
  "suwon-flying-suwon": {
-  "bodyHash": "f17dd5c28d11",
+  "bodyHash": "e5216e6bbd15",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.028Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "naoshima-naoshima-pavilion": {
@@ -41818,42 +41680,22 @@
   "result": null
  },
  "daegu-ayang-railroad": {
-  "bodyHash": "c8269a537c71",
+  "bodyHash": "9dc76e677014",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.028Z",
-  "result": {
-   "slug": "daegu-ayang-railroad",
-   "category": "attraction",
-   "region": "Daegu",
-   "prose": [
-    {
-     "type": "foreign-fragment",
-     "quote": "show the driver 아양기찻길 (Ayang Gichatgil)"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "kumamoto-hanaokayama-park": {
-  "bodyHash": "633e8d3a149c",
+  "bodyHash": "e1742263bf66",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.028Z",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  },
  "rotorua-redwoods-treewalk": {
-  "bodyHash": "0c82c908afd2",
+  "bodyHash": "f6c03b53cc6c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-26T18:38:23.028Z",
-  "result": {
-   "slug": "rotorua-redwoods-treewalk",
-   "category": "attraction",
-   "region": "Rotorua",
-   "prose": [
-    {
-     "type": "other-glaring",
-     "quote": "don't arrive between 10am and 8pm"
-    }
-   ]
-  }
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
  },
  "abu-dhabi-world-future-energy-summit-2027": {
   "bodyHash": "129e5ea43426",
@@ -42563,6 +42405,18 @@
   "bodyHash": "644f2b293b02",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T09:08:19.226Z",
+  "result": null
+ },
+ "altyn-emel-tamgaly-tas-petroglyphs": {
+  "bodyHash": "c0b44d9eba1c",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T09:57:11.674Z",
+  "result": null
+ },
+ "mangystau-otpan-tau": {
+  "bodyHash": "3f302e2ba406",
+  "rules": "editor-v1-2026-08-17",
+  "at": "2026-12-27T09:57:11.674Z",
   "result": null
  }
 }

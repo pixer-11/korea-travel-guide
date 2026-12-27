@@ -21,14 +21,11 @@ gallery: []
 place:
   id: ChIJV5TcMYJltC0R_ptIvG0PLp0
   name: La Moringa Labuan Bajo
-  address: >-
-    FVRP+JJV, Jl. Trans Flores, Labuan Bajo, Kec. Komodo, Kabupaten Manggarai
-    Barat, Nusa Tenggara Tim., Indonesia
+  address: FVRP+JJV, Jl. Trans Flores, Labuan Bajo, Kec. Komodo, Kabupaten Manggarai Barat, Nusa Tenggara Tim., Indonesia
   rating: 4.8
   userRatingsTotal: 2355
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11326007076868103166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11326007076868103166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: CLOSED_TEMPORARILY
   lat: -8.508143
   lng: 119.88641849999999
@@ -103,6 +100,7 @@ faq:
 aiGenerated: true
 updatedDate: '2026-12-13'
 draft: true
+heldReason: closed
 ---
 ## Why go
 

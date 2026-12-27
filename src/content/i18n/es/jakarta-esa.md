@@ -1,52 +1,45 @@
 ---
 lang: es
 slug: jakarta-esa
-srcHash: '18d2796e377d'
+srcHash: '3eb8784da730'
 title: 'Esa: dónde comer en Yakarta'
-description: Esa es un restaurante de menú degustación en Yakarta que gira en torno a la "Nueva Cocina de Yakarta", una propuesta que reinterpreta los platos tradicionales betawi con la mirada de la alta cocina europea.
-quickAnswer: 'Esa es un restaurante de menú degustación en Yakarta que gira en torno a la "Nueva Cocina de Yakarta", una propuesta que reinterpreta los platos tradicionales betawi con la mirada de la alta cocina europea. Fundado por los chefs Aditya Muskita, Jessica Eveline y Kevindra Soemantri, figura entre los 20 Mejores Restaurantes de Indonesia 2026 de Tatler. Conviene reservar con antelación: las plazas para el menú degustación son limitadas, y tanto el horario como el precio del menú actual deben confirmarse directamente con el restaurante antes de ir.'
+description: Esa, en el sur de Yakarta, sirve un menú degustación inspirado en las vivencias de sus habitantes. Avise de sus restricciones alimentarias 72 horas antes.
+quickAnswer: Esa es un restaurante de cocina contemporánea en el local A3 del lote 7 de SCBD Park, en Kebayoran Baru, en el sur de Yakarta. El menú degustación del chef y propietario Aditya Muskita se inspira en los distintos orígenes y experiencias de infancia de quienes viven en Yakarta. El primer turno empieza a las 17:30 y se reserva en la web del restaurante. Comunique cualquier restricción alimentaria con al menos 72 horas de antelación.
 faq:
-  - q: ¿Qué tipo de comida sirve Esa?
-    a: 'Un menú degustación construido en torno a la "Nueva Cocina de Yakarta": la herencia culinaria betawi (la comunidad originaria de Yakarta) reinterpretada con la técnica y la presentación propias de la alta cocina europea.'
-  - q: ¿Hace falta reserva?
-    a: Sí. Es un restaurante de menú degustación que fue incluido recientemente entre los 20 Mejores Restaurantes de Indonesia 2026 de Tatler, así que conviene reservar con antelación en lugar de presentarse sin avisar.
-  - q: ¿Cuánto cuesta la cena?
-    a: El menú degustación cambia según la temporada, por lo que conviene preguntar por el precio vigente al hacer la reserva.
-  - q: ¿Cuánto dura una comida en Esa?
-    a: Hay que esperar una secuencia de varios tiempos, al estilo de una muestra de arte, más que una cena rápida; conviene calcular unas dos horas.
-  - q: ¿Esa puede adaptarse a restricciones alimentarias?
-    a: Conviene avisar al restaurante en el momento de reservar, ya que el menú degustación sigue una secuencia fija que resulta más fácil de ajustar con antelación que en la propia mesa.
+  - q: ¿Dónde está exactamente Esa en Yakarta?
+    a: En el local A3 del lote 7 de SCBD Park, en el distrito financiero de Sudirman, en Kebayoran Baru, en el sur de Yakarta.
+  - q: ¿Cómo se reserva mesa?
+    a: Siga el enlace a Chope en la página de reservas de Esa. Para grupos de ocho personas o más, contacte con el restaurante por WhatsApp o correo electrónico.
+  - q: ¿Con cuánta antelación debo comunicar mis restricciones alimentarias?
+    a: Al menos 72 horas antes de la comida. El menú incluye tanto marisco como carne de cerdo.
+  - q: ¿Qué pasa con la señal si cancelo?
+    a: Si cancela en las 24 horas previas a la cena o no se presenta, pierde la señal íntegra de cada comensal. Si cancela antes, puede cambiar la reserva para una fecha dentro de los 30 días siguientes.
+  - q: ¿A qué hora empieza el menú degustación?
+    a: El primer turno empieza a las 17:30.
 ---
 
-## Qué es Esa en realidad
+El chef y propietario Aditya Muskita fundó Esa junto con la directora del restaurante, Jessica Eveline, y el escritor gastronómico Kevindra Soemantri. El restaurante llama a su propuesta «New Jakarta Cuisine». El menú degustación se inspira en los orígenes de los fundadores y en las distintas experiencias de infancia de quienes viven en Yakarta.
 
-Esa no es un restaurante betawi que se reinventa para el turista. Es la propuesta de tres chefs de Yakarta, Aditya Muskita, Jessica Eveline y Kevindra Soemantri, que han construido un menú degustación tomando la propia historia gastronómica de la ciudad como materia prima.
+## Vieiras, saté de cerdo y Es Doger
 
-En la cocina llaman a su estilo "Nueva Cocina de Yakarta". Esto significa que los platos tradicionales betawi, la cocina de la comunidad originaria de Yakarta, se reinterpretan con técnica y emplatado europeos.
+Esa sirve cenas de martes a domingo. Los platos del menú degustación publicado en su web pueden variar según la disponibilidad de los ingredientes.
 
-La sala funciona como una degustación al estilo de una galería de arte. Los platos se presentan más como piezas de una secuencia artística que como un plato apilado de arroz y acompañamientos, y toda la comida está pensada para leerse como un único relato, no como un menú de platos independientes.
+- **Besan 1.0:** La cocina convierte el curry betawi en una espuma que acompaña a las vieiras.
+- **Saté:** Papada de cerdo con salsa tare de coco.
+- **Es Doger:** Este postre combina pudin de arroz negro, longán y hielo de yaca.
 
-## Por qué está en el radar ahora mismo
+## Restricciones alimentarias y señal de reserva
 
-Esa fue incluido entre los 20 Mejores Restaurantes de Indonesia 2026 de Tatler, una lista que suele disparar las reservas en poco tiempo. Que un concepto de raíz betawi reciba ese tipo de reconocimiento es poco habitual: la mayor parte de la alta cocina de Yakarta se inclina hacia lo francés, lo japonés o lo panasiático.
+Comunique sus restricciones alimentarias al menos 72 horas antes de la cena. Si son graves o complejas, consulte con el restaurante antes de reservar. El menú publicado incluye carne de cerdo y marisco.
 
-Los tres chefs fundadores no son desconocidos que experimentan en silencio. Su trayectoria explica en buena parte por qué la etiqueta "Nueva Cocina de Yakarta" se toma en serio y no se ve como un simple eslogan de marketing.
+Para reservar, siga el enlace a Chope en la web de Esa. Para grupos de ocho personas o más, contacte con el restaurante por WhatsApp o correo electrónico.
 
-Para quien visita la ciudad, esto se traduce en una razón clara para reservar: la oportunidad de probar sabores betawi reconstruidos por profesionales formados en la alta cocina, no la versión informal de un warung con los mismos ingredientes.
+Si cancela en las 24 horas previas a la cena o no se presenta, pierde la señal íntegra de cada comensal. Si cancela antes, puede cambiar la reserva para una fecha dentro de los 30 días siguientes.
 
-## Cómo reservar mesa
+## El equipo fundador
 
-Hay que tratar a Esa como a cualquier restaurante de menú degustación reconocido con premios: conviene reservar con antelación en lugar de presentarse sin avisar.
+Según Manual Jakarta, Jessica Eveline y Kevindra Soemantri dirigían la sala cuando abrió Esa. Eveline trabajó durante 11 años como directora general de las operaciones de Potato Head en Yakarta. Tatler incluyó a Esa en su selección de los 20 mejores restaurantes de Indonesia de 2026.
 
-- Reserve en línea o por teléfono antes de viajar; las plazas del menú degustación se agotan más rápido en cuanto se publica una lista de "los mejores".
-- Confirme directamente con el restaurante los días de apertura y los horarios de las sesiones. Tanto los días como los horarios pueden cambiar.
-- Pregunte por el precio vigente del menú degustación y por el número de tiempos al hacer la reserva. El precio varía según el menú de temporada.
-- Indique cualquier restricción alimentaria en el momento de reservar, no en la mesa. El menú degustación sigue una secuencia fija y es más difícil de modificar sobre la marcha.
+## Cómo localizar el A3 de SCBD Park
 
-## Cómo se desarrolla la comida
-
-Hay que ir con la idea de una secuencia fija, no de una noche a la carta. Al ser una degustación al estilo de una galería de arte, es la cocina la que marca el ritmo, así que conviene calcular un par de horas en lugar de una cena rápida.
-
-Como el concepto se apoya en la herencia betawi, vale la pena preguntar al camarero a qué hace referencia cada plato. Parte del valor de la experiencia está en la historia detrás de cada plato, no solo en su presentación.
-
-Conviene vestirse y prepararse para el ritmo propio de la alta cocina: un servicio más pausado, opciones de vino o maridaje que probablemente se ofrezcan, y una cuenta acorde con un formato de degustación guiado por el chef, no con una comida informal. Antes de la visita, es recomendable confirmar directamente con Esa los detalles finales, el horario y la política de reservas, ya que los restaurantes que entran en temporada de premios suelen ajustar ambas cosas con rapidez.
+El restaurante ocupa el local A3 del lote 7 de SCBD Park, en el distrito financiero de Sudirman, en Kebayoran Baru, en el sur de Yakarta. El comedor recuerda a una galería y deja la cocina a la vista. El estudio de arquitectura Gunawan x Gunawan, de Surabaya, diseñó el interior en tonos de madera clara.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daegu-ayang-railroad
-srcHash: '6647def1be30'
+srcHash: '2ed653161c83'
 title: 'Vía férrea de Ayang: guía de viaje de Daegu (4.1★)'
 description: 'Antiguo puente ferroviario sobre el río Geumho, en Jijeo-dong (Dong-gu, Daegu), convertido hoy en paseo peatonal. 4.1★ (1,285 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La vía férrea de Ayang es un antiguo puente de ferrocarril que cruza el río Geumho en Jijeo-dong, en el distrito de Dong-gu (Daegu), y que hoy funciona como paseo peatonal. Tanto entre semana como el fin de semana, la franja más tranquila va de 7am a 9am. Conviene evitar los fines de semana de 3pm a 11pm, cuando se concentra más gente. Calcule entre 30–60 minutos de visita, y algo más si quiere recorrer la ribera.
@@ -18,11 +18,11 @@ faq:
     a: Río abajo, a orillas del mismo cauce, se encuentran Dongchon Resort y el parque de atracciones de Dongchon (Dongchon Amusement Park). Más al este, también dentro de Dong-gu, están los templos del monte Palgongsan.
 ---
 
-## Acero, traviesas y el Geumho a sus pies
+## Acero, granito y el Geumho a sus pies
 
 A simple vista, el viejo puente sigue teniendo aspecto de vía de tren. Su largo tablero salva el río Geumho apoyado en los pilares de la antigua línea, y al cruzarlo se pisa el mismo trazado que antaño recorrían los trenes hacia el este de Daegu. Cuando la línea se desvió, el puente dejó de usarse para el ferrocarril, pero en lugar de derribarlo, la ciudad lo transformó en un paseo. Los vecinos lo llaman Ayang Gichatgil, es decir, «camino del tren de Ayang».
 
-A mitad del recorrido se alza una construcción, y en algunos tramos del tablero se puede mirar hacia el agua. Aun así, lo que de verdad atrae a la gente son las vistas: el río despejado a ambos lados, las torres de viviendas que bordean las orillas y, al fondo, las suaves colinas de Dong-gu. No espere un museo: se trata, sencillamente, de cruzar un puente a pie.
+A mitad del recorrido se alza una construcción, y un pavimento de granito cubre la antigua pasarela transparente y las vías del tren. Aun así, lo que de verdad atrae a la gente son las vistas: el río despejado a ambos lados, las torres de viviendas que bordean las orillas y, al fondo, las suaves colinas de Dong-gu. No espere un museo: se trata, sencillamente, de cruzar un puente a pie.
 
 ## Cómo llegar a la orilla de Jijeo-dong
 
@@ -41,7 +41,7 @@ En Daegu todo el mundo conoce este puente, y suele llenarse. Tanto entre semana 
 Procure no ir un fin de semana entre 3pm y 11pm. Es el momento de mayor afluencia, cuando parejas y familias pasean por el tablero ya de noche. Si solo dispone de una tarde, mejor que sea un día laborable.
 
 - Camine por un lado del paseo. Además de mirador, es una vía de paso, así que no obstaculice el tránsito mientras hace fotos.
-- Si compra algo en la cafetería del puente, pague con tarjeta o con alguno de los sistemas de pago móvil coreanos. Ambos son habituales en Daegu, y nadie espera propina.
+- En agosto de 2024, el centro de exposiciones Go To New K2 pasó a ocupar la antigua cafetería del puente.
 - No arroje nada por encima de las barandillas: el río y sus orillas forman un corredor verde protegido.
 - En invierno, lleve chaqueta. El viento del Geumho barre el tablero, que está totalmente al descubierto.
 

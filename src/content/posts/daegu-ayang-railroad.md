@@ -80,13 +80,14 @@ faq:
     a: Dongchon Resort and Dongchon Amusement Park are downstream on the same river. Palgongsan's temples are further east in Dong-gu.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
-## Steel, sleepers and the Geumho below
+## Steel, granite and the Geumho below
 
 The old bridge is still recognisably a railway. Its long deck crosses the Geumho River on the old line's piers, and you walk the route trains once ran on into eastern Daegu. The line was moved and the bridge closed to rail traffic. Rather than demolish it, the city made it a walkway. Locals call it Ayang Gichatgil, which means "Ayang train road".
 
-There is a structure partway across, and parts of the deck let you look down toward the water. The real draw is the view. You get open river in both directions, apartment towers along the banks and the low hills of Dong-gu behind them. This is a walk across a bridge, so don't come expecting a museum.
+There is a structure partway across, and granite paving covers the old transparent walkway and railway tracks. The real draw is the view. You get open river in both directions, apartment towers along the banks and the low hills of Dong-gu behind them. This is a walk across a bridge, so don't come expecting a museum.
 
 ## Reaching the Jijeo-dong bank
 
@@ -105,7 +106,7 @@ This bridge is well known in Daegu, and it fills up. The quietest window is 7am�
 Try not to arrive on a weekend between 3pm and 11pm. That's when the bridge is busiest, with couples and families walking the deck after dark. If an evening is the only slot you have, go on a weekday.
 
 - Keep to one side of the walkway. It's a through-route as well as a viewpoint, so don't block it while you take photos.
-- Pay for any café purchases on the bridge by card or Korean mobile pay. Both are standard in Daegu, and nobody expects a tip.
+- The Go To New K2 exhibition centre took over the former bridge café in August 2024.
 - Don't throw anything over the railings. The river and its banks are a protected green corridor.
 - Wear a jacket in winter. The open deck catches the wind off the Geumho.
 

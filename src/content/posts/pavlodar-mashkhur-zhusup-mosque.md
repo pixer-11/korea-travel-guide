@@ -46,6 +46,7 @@ faq:
     a: "The Annunciation Cathedral, the Irtysh embankment and the Potanin Regional Museum are all in central Pavlodar. Bayanaul National Park makes a day trip to the southwest."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 A blue dome rises over a city of wide Soviet avenues and low apartment blocks, with white minarets on either side. In Pavlodar, a steppe city on the Irtysh River in northeastern Kazakhstan, nothing else on the skyline looks like it. That contrast is the reason to come.
@@ -58,9 +59,9 @@ Start outside, from across the street. The mosque was built in the early years o
 
 The design borrows from Kazakh tradition as much as from wider Islamic architecture. The dome is often compared to a warrior's helmet or the *shanyrak*, the crown of a yurt. Local guides like to tell you that the minarets' height echoes the 63 years of the Prophet Muhammad's life. You'll hear that story more than once.
 
-Walk the full perimeter before going in. The building looks different from each side, and the plaza gives you room to step back far enough to fit both minarets in one frame.
+Walk the full perimeter before going in. The building looks different from each side, and the plaza gives you room to step back far enough to fit all four minarets in one frame.
 
-## The man on the name: Mashkhur Zhusup Kopeyev
+## The man behind the name: Mashkhur Zhusup Kopeyev
 
 The mosque honours Mashkhur Zhusup Kopeyev (1858–1931), and he is the key to why it sits in Pavlodar. He came from the Bayanaul area of this region, the forested granite hills a few hours southwest of the city.
 
@@ -70,7 +71,7 @@ Naming the city's central mosque after him ties faith to Kazakh scholarship, not
 
 ## Inside the prayer hall
 
-Shoes come off at the entrance. Shelves or racks are provided, and you continue in socks onto carpet. Men and women use separate spaces, as in most mosques in Kazakhstan. Women's prayer areas are often on an upper gallery.
+Shoes come off at the entrance. Shelves or racks are provided, and you continue in socks onto carpet. Men and women use separate spaces, as in most mosques in Kazakhstan. The women's prayer room is on the ground floor, and stairs in the four wings lead up to the main prayer hall for men.
 
 The main hall is wide, carpeted and lit by chandeliers hung under the dome. Look up: the interior of the dome is where most of the decoration is concentrated. Look toward the qibla wall too, where the mihrab marks the direction of Mecca.
 
@@ -102,7 +103,7 @@ From most central hotels you can walk. The mosque sits close enough to the Irtys
 
 ## Rounding out a day in Pavlodar
 
-The mosque is one stop on a compact walking circuit of the centre:
+The mosque pairs well with a walk around the centre, and there's a trip further afield if you have a spare day:
 
 - **Annunciation Cathedral:** Pavlodar's main Orthodox cathedral, with gold domes. Seeing it after the mosque shows how the city's Kazakh and Russian communities share the centre.
 - **Irtysh embankment:** the riverside promenade where the city walks in the evenings, with long views across the water.

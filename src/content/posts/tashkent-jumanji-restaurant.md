@@ -1,25 +1,25 @@
 ---
 title: 'Jumanji Restaurant: Where to Eat in Tashkent'
-description: Jumanji Restaurant in Tashkent is a jungle-themed fusion spot known for its bamboo interiors, dense greenery views, and the Jumanji fish, a signature dish that anchors its Oriental-European menu.
+description: Jumanji Restaurant in Tashkent has a main dining room with a fireplace and live classical music, a second under a glass roof, and nearly 200 dishes.
 country: Uzbekistan
 region: Tashkent
 category: restaurant
 pubDate: '2026-09-23'
 tags:
   - tashkent
-  - new & trending
-quickAnswer: Jumanji Restaurant in Tashkent is a jungle-themed fusion spot known for its bamboo interiors, dense greenery views, and the Jumanji fish, a signature dish that anchors its Oriental-European menu. It works best for a leisurely dinner rather than a quick lunch, and since it's a newer, trending name in the city, calling ahead to confirm hours and a table is the smart move. Expect a plant-heavy, immersive dining room rather than a quiet minimalist one.
+  - local restaurant
+quickAnswer: Jumanji Restaurant serves fusion cooking at 62/2 Yusuf Khos Hojib Street in Tashkent's Yakkasaray district. The main room has a fireplace and live classical music in the evening, while the second has trees under a glass roof. Sunday lunch is unavailable. Phone the restaurant to enquire about a table or a private room for eight or 16.
 faq:
-  - q: What is Jumanji Restaurant in Tashkent known for?
-    a: Its fully committed jungle theme, with bamboo furnishings and dense greenery views, plus its signature dish, the Jumanji fish, served as part of a menu that blends Oriental and European cuisines.
-  - q: Do I need a reservation at Jumanji Restaurant?
-    a: It's a trending, newer spot in Tashkent, so booking ahead is recommended, especially for groups or if you want a table with the best greenery views.
-  - q: What kind of food does Jumanji Restaurant serve?
-    a: A fusion menu that combines Oriental and European cooking, with the Jumanji fish as the standout dish to build your order around.
-  - q: What should I confirm before visiting Jumanji Restaurant?
-    a: Current opening hours, table availability, and whether the Jumanji fish is on the menu that day, since these can shift at a newer fusion restaurant.
-  - q: Is Jumanji Restaurant good for a quick meal?
-    a: Not really. The immersive jungle setting and sharing-style fusion menu suit a relaxed dinner more than a fast lunch between errands.
+  - q: Where is Jumanji Restaurant in Tashkent?
+    a: The restaurant gives its address as 62/2 Yusuf Khos Hojib Street, in the Yakkasaray district.
+  - q: Which dining room has the plants?
+    a: The second room has a panoramic glass roof and more than 15 kinds of plants, including trees. The fireplace is in the main room.
+  - q: When can I hear live classical music?
+    a: You can hear live classical music in the main dining room in the evening.
+  - q: Can I go for Sunday lunch?
+    a: No. Sunday service begins in the evening.
+  - q: Can I get a private room for a group?
+    a: There's a private room for 16 and a separate English-style room for eight. Contact the restaurant by phone to enquire.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/67407767_N5yAckd1oYzEdSAVEvAXp8jNNoZ53XEMrWtpmobGgjw.jpg
@@ -29,39 +29,47 @@ heroImage:
   focus:
     x: 55
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJSUzBVuSKrjgR4zSZoIPOkCQ
+  name: Jumanji
+  address: Yusuf Hos Hojib ko'chasi 62, Тоshkent, Toshkent, Uzbekistan
+  rating: 4.4
+  userRatingsTotal: 795
+  googleMapsUrl: https://maps.google.com/?cid=2634832846742172899&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.2957003
+  lng: 69.2551665
+  priceLevel: 3
+  phone: +998 71 255 42 00
+  openingHours:
+    - 'Monday: 12:00 – 11:00 PM'
+    - 'Tuesday: 12:00 – 11:00 PM'
+    - 'Wednesday: 12:00 – 11:00 PM'
+    - 'Thursday: 12:00 – 11:00 PM'
+    - 'Friday: 12:00 – 11:00 PM'
+    - 'Saturday: 12:00 – 11:00 PM'
+    - 'Sunday: 5:00 – 11:00 PM'
 ---
 
-Tashkent has no shortage of restaurants chasing a theme, but few commit to one as fully as Jumanji does. Walk in and the jungle motif isn't a wall mural tacked on for photos: bamboo furnishings frame the room, and greenery presses in close enough that sightlines through the dining space are broken up by leaves rather than open air.
+Jumanji Restaurant has been serving Tashkent for more than 20 years. It describes its interior as a mix of natural materials and Eastern and country-style design. The main dining room has a central fireplace, while the second has a panoramic glass roof and trees.
 
-## What the jungle theme actually looks like
+## The fireplace or the glass roof
 
-The bamboo isn't decorative trim here, it's structural to the room's furniture and partitions, which changes how the space feels compared to a typical Tashkent dining room. Combined with the greenery views, tables feel more enclosed and private than in a standard open-plan restaurant. If you want the full effect, ask for seating near the denser plant clusters rather than a spot along a bare wall.
+Jumanji schedules live classical music in the main dining room in the evening. If you're coming to hear the musicians, ask for a table in that room when you contact the restaurant.
 
-## The food: Oriental meets European
+The planting is concentrated in the second dining room. More than 15 kinds of plants, including trees, grow beneath its panoramic glass roof.
 
-Jumanji's kitchen doesn't pick a lane between Central Asian, broader Oriental, and European cooking; it blends them across the menu. The dish locals and visitors alike single out is the Jumanji fish, the restaurant's signature plate and the one worth building your order around. Beyond that, expect a menu built for sharing across cuisines rather than a fixed set-course format, though the exact lineup and prices are best confirmed on the day, since fusion menus here tend to shift with what's fresh.
+## Private rooms for eight or 16
 
-## Why it stands out from other Tashkent spots
+The smaller private room seats eight and has a traditional English interior. A separate room accommodates 16, giving a larger party a space of its own for a celebration.
 
-Tashkent's restaurant scene leans heavily on either traditional Uzbek plov houses or generic international chains, so a fully-realized theme restaurant with a fusion kitchen is a genuine change of pace. It's the kind of place suited to a celebration dinner or a night when you want the room itself to be part of the experience, not just a backdrop. That said, a heavily themed, greenery-dense dining room isn't the choice for a fast, no-frills meal between meetings.
+You can enquire about tables and private rooms by phone. For directions, use the address on Jumanji's contact page, 62/2 Yusuf Khos Hojib Street in Tashkent's Yakkasaray district. The restaurant's Russian-language listing gives the street and building number as «ул. Юсуфа Хос Хожиба, 62/2».
 
-## Booking a table without a surprise at the door
+## Fusion cooking and Chinese dishes
 
-Because Jumanji is a newer name that's been picking up attention, tables can fill faster than the restaurant's public hours suggest.
+Jumanji says its chefs prepare nearly 200 different dishes. Its fusion cooking draws on the culinary traditions of the Mediterranean, Indochina, Eastern Europe and Central Asia.
 
-- Call or message ahead to confirm current opening hours before you leave for the night
-- Ask specifically about reservations if you're coming as a group, since jungle-view tables are limited
-- Confirm whether the Jumanji fish is available that day, as signature dishes at fusion kitchens sometimes rotate with supply
-- Check the current menu and pricing directly with the restaurant rather than relying on secondhand listings
+The restaurant gives Chinese cooking particular prominence on its menu. For a selection of classic and popular Chinese dishes, the chefs use their own adaptations of the recipes. Advantour also draws attention to the sushi and rolls, along with meat and fish baked in the oven.
 
-Treat any hours or prices you find online as a starting point, not a guarantee, until the restaurant itself confirms them.
-
-## Getting the most out of your visit
-
-Arrive with enough time to actually take in the room. This isn't a restaurant you rush through between errands; the bamboo-and-greenery setup rewards slowing down, and the fusion menu is easier to enjoy if you're ordering a few dishes to share rather than one plate to go. If the Jumanji fish is the reason you're coming, say so when you book or arrive, so the kitchen and staff know to prioritize it if portions are limited that night.
-
-Dress code and payment norms line up with most mid-to-upper-tier Tashkent restaurants: smart casual is a safe bet, and it's worth carrying some cash even if card payment is accepted, since acceptance can vary night to night at newer venues. Tipping isn't strictly mandatory in Uzbekistan, but rounding up or leaving a modest tip for good table service is common practice at restaurants in this bracket.
-
-## Planning around the rest of Tashkent
-
-Because Jumanji is a themed dinner destination rather than a quick-bite stop, it pairs well with an evening that's already built around slower plans, a walk through central Tashkent, or a night out where the restaurant itself is the main event rather than a pit stop. Build in extra time before your reservation in case the address needs a bit of hunting; newer restaurants in Tashkent aren't always immediately obvious from the street the way older, established spots are.
+Advantour recommends Jumanji for business lunches and family celebrations. The restaurant serves lunch from Monday to Saturday. On Sundays it opens only in the evening.

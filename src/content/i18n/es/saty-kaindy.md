@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: saty-kaindy
-srcHash: '41425c2b8ede'
+srcHash: 'bf2db8f85404'
 title: 'Kaindy: guía de viaje desde Saty (4.8★)'
 description: Sobre Saty (Kazajistán) se esconde Kaindy, un lago de montaña frío y turquesa. De sus aguas emergen los troncos claros de un bosque de píceas que quedó sumergido tras el terremoto de 1911. Con una valoración de 4.8★ (618 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Por encima de Saty, en Kazajistán, se encuentra Kaindy, un lago de montaña de aguas frías y turquesas. De ellas surgen en vertical los troncos pálidos de un bosque de píceas que quedó anegado tras el terremoto de 1911. Desde Saty se sube en 4x4 o a caballo por una pista accidentada que remonta el desfiladero, y el último tramo hasta la orilla se baja a pie. Conviene ir entre junio y septiembre, salir de Saty temprano y reservar media jornada.
@@ -34,7 +34,7 @@ El tono turquesa lechoso del agua se debe al fino sedimento calizo que lleva en 
 
 ## De Saty al desfiladero
 
-El punto de partida es Saty, una pequeña aldea del distrito de Raiymbek. Desde Almaty, al oeste, hay una larga jornada de carretera, normalmente de cuatro a cinco horas según las obras y las paradas. La mayoría de los viajeros la incluye en un circuito de dos o tres días que abarca también los lagos de Kolsai y el cañón de Charyn. Kaindy pertenece al área del parque nacional Kolsai Köl-Saty.
+El punto de partida es Saty, una pequeña aldea del distrito de Kegen. Desde Almaty, al oeste, hay una larga jornada de carretera, normalmente de cuatro a cinco horas según las obras y las paradas. La mayoría de los viajeros la incluye en un circuito de dos o tres días que abarca también los lagos de Kolsai y el cañón de Charyn. Kaindy pertenece al área del parque nacional Kolsai Köl-Saty.
 
 Desde Saty, una pista de tierra sube hacia el sur por el valle de Kaindy. En el primer tramo se vadean arroyos y se atraviesan praderas abiertas; después, el firme se vuelve pedregoso y está lleno de roderas. Con tiempo seco, un turismo normal puede recorrer parte del camino, pero el tramo superior es en realidad terreno para todoterrenos 4x4 de gran altura libre al suelo. Cuando llueve, la pista se convierte en un barrizal.
 
@@ -56,7 +56,7 @@ La cobertura móvil desaparece enseguida a medida que se sube por el desfiladero
 
 La temporada más práctica abarca el verano y el principio del otoño. Entre junio y septiembre la pista suele estar lo bastante seca, el bosque está verde y el agua alcanza su azul más limpio. En septiembre, el amarillo de los abedules contrasta con el verde oscuro de las píceas, una combinación que muchos fotógrafos consideran la mejor.
 
-En primavera, el deshielo deja los caminos embarrados y el agua más alta y turbia. En invierno, el lago se congela por completo y los troncos asoman entre el hielo. Algunas agencias especializadas organizan entonces inmersiones bajo la capa helada, pero llegar al lago depende de la nieve y exige un guía local.
+En primavera, el deshielo deja los caminos embarrados y el agua más alta y turbia. En invierno, la superficie del lago se congela y los troncos asoman entre el hielo. Algunas agencias especializadas organizan entonces inmersiones bajo la capa helada, pero llegar al lago depende de la nieve y exige un guía local.
 
 También importa la hora. La luz de la mañana llega al agua antes de que se formen las nubes que, en verano, suelen acumularse sobre la cordillera por la tarde. Además, la calma de primera hora favorece los reflejos. Como Kaindy todavía recibe relativamente pocos visitantes, madrugar suele significar compartir la orilla con solo unas cuantas personas.
 

@@ -1,25 +1,25 @@
 ---
 title: 'Esa: Where to Eat in Jakarta'
-description: Esa is a degustation restaurant in Jakarta built around "New Jakarta Cuisine," a menu that reworks Betawi staples through a European fine-dining lens.
+description: Esa in South Jakarta serves a tasting menu inspired by the upbringings of Jakarta residents. Give the kitchen 72 hours' notice of dietary requirements.
 country: Indonesia
 region: Jakarta
 category: restaurant
 pubDate: '2026-09-16'
 tags:
   - jakarta
-  - new & trending
-quickAnswer: 'Esa is a degustation restaurant in Jakarta built around "New Jakarta Cuisine," a menu that reworks Betawi staples through a European fine-dining lens. Founded by chefs Aditya Muskita, Jessica Eveline and Kevindra Soemantri, it was named among Tatler''s 20 Best Restaurants in Indonesia 2026. Book ahead: tasting-menu seatings are limited and the exact hours and price of the current menu should be confirmed directly with the restaurant before you go.'
+  - local restaurant
+quickAnswer: Esa is a contemporary restaurant in South Jakarta at SCBD Park, Lot 7, Unit A3, in Kebayoran Baru. Chef-owner Aditya Muskita’s tasting menu draws on the diverse backgrounds and childhood experiences of Jakarta residents. The first seating is at 5:30pm, and the restaurant takes reservations through its website. Give at least 72 hours’ notice of any dietary requirements.
 faq:
-  - q: What kind of food does Esa serve?
-    a: 'A degustation menu built around "New Jakarta Cuisine": Betawi (Jakarta''s indigenous) culinary heritage reworked with European fine-dining technique and presentation.'
-  - q: Do I need a reservation?
-    a: Yes. It's a tasting-menu restaurant recently named among Tatler's 20 Best Restaurants in Indonesia 2026, so book ahead rather than walking in.
-  - q: How much does dinner cost?
-    a: The tasting menu changes with the seasons, so ask for the current price when you reserve.
-  - q: How long does a meal at Esa take?
-    a: Expect a multi-course, gallery-style sequence rather than a quick dinner; budget roughly two hours.
-  - q: Can Esa accommodate dietary restrictions?
-    a: Contact the restaurant when booking, since tasting menus are set sequences that are easier to adjust in advance than at the table.
+  - q: Where exactly is Esa in Jakarta?
+    a: It’s in Unit A3 on Lot 7 of SCBD Park, in the Sudirman Central Business District of Kebayoran Baru, South Jakarta.
+  - q: How do I book a table?
+    a: Follow the Chope link on Esa’s reservation page. For eight or more guests, contact the restaurant by WhatsApp or email.
+  - q: How much notice do I need to give for dietary requirements?
+    a: At least 72 hours before your meal. The menu includes both shellfish and pork.
+  - q: What happens to my deposit if I cancel?
+    a: You lose the full deposit for each guest if you cancel within 24 hours of dinner or fail to turn up. If you cancel earlier, you can reschedule within 30 days.
+  - q: What time does the tasting menu start?
+    a: The first seating is at 5:30pm.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/572639565_vgBDPsgGfiWgojq6KmnZ2UQKjA8M736mKj7grFAMS0s.jpg
@@ -29,37 +29,31 @@ heroImage:
   focus:
     x: 35
     'y': 60
+updatedDate: '2026-12-27'
 ---
 
-## What Esa actually is
+Chef-owner Aditya Muskita founded Esa with restaurant director Jessica Eveline and food writer Kevindra Soemantri. The restaurant calls its cooking ‘New Jakarta Cuisine’. Its tasting menu draws on the founders’ own backgrounds and the varied childhood experiences of people who live in Jakarta.
 
-Esa isn't a Betawi restaurant reinterpreting itself for tourists; it's three Jakarta chefs, Aditya Muskita, Jessica Eveline and Kevindra Soemantri, building a tasting menu that treats the city's own food history as raw material.
+## Scallops, pork sate and Es Doger
 
-The kitchen calls its style "New Jakarta Cuisine." That means Betawi staples, the cooking of Jakarta's indigenous community, reworked with European technique and plating.
+Esa serves dinner from Tuesday to Sunday. The dishes on its published tasting menu may change depending on ingredient availability.
 
-The room runs as a gallery-style degustation. Courses are presented more like sequential art pieces than a stacked plate of rice and sides, and the whole meal is designed to be read as a single narrative rather than a menu of separate dishes.
+- **Besan 1.0:** The kitchen turns Betawi curry into a foam to serve with scallops.
+- **Sate:** Pork jowl is served with coconut tare.
+- **Es Doger:** This dessert combines black rice pudding, longan and jackfruit ice.
 
-## Why it's on the radar right now
+## Dietary requirements and the deposit
 
-Esa was named among Tatler's 20 Best Restaurants in Indonesia 2026, a list that tends to move reservation books fast. That kind of recognition for a Betawi-rooted concept is unusual; most Jakarta fine dining leans French, Japanese or pan-Asian.
+Tell Esa about any dietary requirements at least 72 hours before dinner. If your restrictions are severe or complex, discuss them with the restaurant before booking. The published menu includes both pork and shellfish.
 
-The three founding chefs aren't unknowns experimenting quietly. Their pedigree is part of why the "New Jakarta Cuisine" label is being taken seriously rather than treated as a marketing line.
+Esa’s website links to Chope for reservations. Groups of eight or more should contact the restaurant by WhatsApp or email.
 
-For a visitor, that translates into a straightforward reason to book: this is a chance to eat Betawi flavors reconstructed by people who trained in fine dining, not a casual warung take on the same ingredients.
+If you cancel within 24 hours of dinner or fail to turn up, Esa keeps the full deposit for each person. With more notice, you can reschedule within 30 days.
 
-## Booking a table
+## The founding team
 
-Treat Esa like any award-listed tasting-menu restaurant: reserve ahead rather than walking in.
+According to Manual Jakarta, Jessica Eveline and Kevindra Soemantri ran the dining room when Esa opened. Eveline spent 11 years as general manager of Potato Head’s Jakarta operations. Tatler named Esa one of its 20 Best Restaurants in Indonesia for 2026.
 
-- Book online or by phone before you travel; degustation seats sell out faster once a "best of" list drops.
-- Confirm current opening days and seating times directly with the restaurant. Both can change.
-- Ask about the tasting menu's current price and course count when you book. Degustation pricing shifts with the seasonal menu.
-- Flag dietary restrictions at reservation, not at the table. Tasting menus are sequenced and harder to modify on the spot.
+## The dining room at SCBD Park
 
-## Ordering and pacing the meal
-
-Come in expecting a set sequence, not an à la carte night. Gallery-style degustation means the kitchen controls pacing, so budget a couple of hours rather than a quick dinner.
-
-Because the concept leans on Betawi heritage, ask your server what each course references. Part of the value here is the story behind a dish, not just its plating.
-
-Dress and pace yourself for a fine-dining rhythm: slower service, wine or pairing options likely offered, and a check that reflects a chef-driven tasting format rather than a casual meal. Confirm final details, hours and reservation policy with Esa directly before your visit, since award-season restaurants often adjust both quickly.
+Esa occupies Unit A3 on Lot 7 of SCBD Park, in the Sudirman Central Business District of Kebayoran Baru, South Jakarta. Inside, the dining room has the feel of a gallery, with the kitchen open to view. Surabaya architecture practice Gunawan x Gunawan designed the interior in pale wood tones.

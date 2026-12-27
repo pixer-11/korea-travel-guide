@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pavlodar-mashkhur-zhusup-mosque
-srcHash: '1630338940bc'
+srcHash: 'f1c3164fe722'
 title: 'Mezquita Mashkhur Zhusup: guía de viaje de Pavlodar (4.9★)'
 description: La mezquita Mashkhur Zhusup es la principal de Pavlodar y el monumento más conocido de la ciudad. Se encuentra en Makhmet Qayyrbayev St 107, en pleno centro, a poca distancia a pie o en coche del malecón del Irtish. Tiene una valoración de 4.9★ (1,923 reseñas). Aquí encontrará las opiniones de los visitantes, información sobre horarios y consejos prácticos.
 quickAnswer: La mezquita Mashkhur Zhusup es la principal de Pavlodar y el monumento más conocido de la ciudad. Está en Makhmet Qayyrbayev St 107, en pleno centro, a poca distancia a pie o en coche del malecón del Irtish. Por lo general se admiten visitantes fuera de las horas de oración. Conviene vestir con recato, las mujeres deben llevar pañuelo para la cabeza y, si quiere recorrerla con calma, es mejor evitar la oración del mediodía del viernes. Calcule entre 45 minutos y una hora para la visita y consulte los horarios en el lugar antes de ir.
@@ -28,7 +28,7 @@ Empiece por fuera, desde la acera de enfrente. La mezquita se levantó en los pr
 
 El diseño se inspira tanto en la tradición kazaja como en la arquitectura islámica en general. Es frecuente comparar la cúpula con el casco de un guerrero o con el *shanyrak*, la corona que remata la yurta. A los guías locales les gusta contar que la altura de los minaretes evoca los 63 años que vivió el profeta Mahoma, y es una historia que oirá más de una vez.
 
-Antes de entrar, dé la vuelta completa al edificio. Su aspecto cambia según el lado desde el que se mire. Además, la explanada permite alejarse lo suficiente como para encuadrar los dos minaretes en una misma foto.
+Antes de entrar, dé la vuelta completa al edificio. Su aspecto cambia según el lado desde el que se mire. Además, la explanada permite alejarse lo suficiente como para encuadrar los cuatro minaretes en una misma foto.
 
 ## El hombre detrás del nombre: Mashkhur Zhusup Kopeyev
 
@@ -40,7 +40,7 @@ Que la mezquita central de la ciudad lleve su nombre vincula la fe con el saber 
 
 ## La sala de oración
 
-Hay que descalzarse en la entrada, donde hay estantes o zapateros para dejar el calzado, y continuar en calcetines sobre la alfombra. Como en la mayoría de las mezquitas de Kazajistán, hombres y mujeres ocupan espacios separados, y la zona de oración femenina suele estar en una galería superior.
+Hay que descalzarse en la entrada, donde hay estantes o zapateros para dejar el calzado, y continuar en calcetines sobre la alfombra. Como en la mayoría de las mezquitas de Kazajistán, hombres y mujeres ocupan espacios separados. La sala de oración de las mujeres está en la planta baja y las escaleras de las cuatro alas conducen a la planta superior, donde se encuentra la sala principal de oración para los hombres.
 
 La sala principal es amplia y está alfombrada. La iluminan lámparas de araña suspendidas bajo la cúpula. No olvide alzar la vista, porque la mayor parte de la decoración se concentra en el interior de la cúpula. Fíjese también en el muro de la quibla, donde el mihrab señala la dirección de La Meca.
 
@@ -72,7 +72,7 @@ Desde la mayoría de los hoteles céntricos se puede ir a pie. La mezquita está
 
 ## Para completar el día en Pavlodar
 
-La mezquita forma parte de un recorrido a pie por el centro, en el que todo queda cerca:
+La visita a la mezquita se combina muy bien con un paseo por el centro y, si dispone de un día libre, también puede hacer una excursión algo más lejos:
 
 - **Catedral de la Anunciación:** es la principal catedral ortodoxa de Pavlodar y tiene cúpulas doradas. Verla después de la mezquita permite comprobar cómo comparten el centro las comunidades kazaja y rusa de la ciudad.
 - **Malecón del Irtish:** en este paseo junto al río sale a pasear la ciudad por las tardes. Desde él se disfruta de amplias vistas sobre el agua.

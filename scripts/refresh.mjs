@@ -46,6 +46,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import matter from 'gray-matter';
 import { belowFloor, FLOOR, HOLD_REASON } from './lib/rating-floor.mjs';
+import { CLOSED_HOLD } from './lib/closed-hold.mjs';
 import { parseSlugTargets, isTargeted } from './lib/refresh-targets.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -181,6 +182,7 @@ async function main() {
 
     if (fresh.businessStatus && fresh.businessStatus !== 'OPERATIONAL' && !parsed.data.draft && !isAlwaysVisitable(place.id)) {
       parsed.data.draft = true; // auto-unpublish closed venues
+      parsed.data.heldReason = CLOSED_HOLD; // and say why, or nothing brings it back (lib/closed-hold.mjs)
       changed = true;
       unpublished++;
       console.log(`  🚫  unpublished (${fresh.businessStatus}): ${file}`);

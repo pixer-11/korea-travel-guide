@@ -1,6 +1,6 @@
 ---
 title: "Karagandy Zoo: Karaganda Travel Guide (4.1★)"
-description: Karagandy Zoo in Karaganda, central Kazakhstan, is open 10am to 7pm every day, and the times can shift with the season. 4.1★ (3,156 reviews). What visitors say, hours, and tips.
+description: Karagandy Zoo in Karaganda, central Kazakhstan, usually opens from 9am to 6pm and closes on Mondays. 4.1★ (3,156 reviews). What visitors say, hours, and tips.
 country: "Kazakhstan"
 region: "Karaganda"
 category: "attraction"
@@ -21,44 +21,36 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/500b9253e4b07352bc90f198"
 place:
-  id: "ChIJmZY3O8dAQ0IRHcJA3FE7QIU"
-  name: "Karagandy Zoo"
-  address: "Q3P5+F7X, Karaganda 100000, Kazakhstan"
+  id: ChIJmZY3O8dAQ0IRHcJA3FE7QIU
+  name: Karagandy Zoo
+  address: Q3P5+F7X, Karaganda 100000, Kazakhstan
   rating: 4.1
   userRatingsTotal: 3156
-  googleMapsUrl: "https://maps.google.com/?cid=9601739628327518749&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9601739628327518749&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 49.7862593
   lng: 73.0583334
-  phone: "+7 7212 44 17 42"
-  openingHours:
-    - "Monday: 10:00 AM – 7:00 PM"
-    - "Tuesday: 10:00 AM – 7:00 PM"
-    - "Wednesday: 10:00 AM – 7:00 PM"
-    - "Thursday: 10:00 AM – 7:00 PM"
-    - "Friday: 10:00 AM – 7:00 PM"
-    - "Saturday: 10:00 AM – 7:00 PM"
-    - "Sunday: 10:00 AM – 7:00 PM"
+  phone: +7 7212 44 17 42
   busyness:
-    updated: 2026-12-22
-    weekdayQuiet:
-      - 18
+    updated: 2026-12-22T00:00:00.000Z
+    weekdayQuiet: []
     weekendBusy:
       - 13
       - 14
       - 15
       - 16
       - 17
-    venueId: "ven_55495137454633414a6348524930514164384f33595a6d4a496843"
+    venueId: ven_55495137454633414a6348524930514164384f33595a6d4a496843
+  hoursOmitted: Published timetables disagree about Tuesdays, and hours shift between summer and winter.
 tags:
   - "karaganda"
   - "top attraction"
-quickAnswer: Karagandy Zoo in Karaganda, central Kazakhstan, is open 10am to 7pm every day, and the times can shift with the season. On weekdays it is calmest in the last hour, 6pm–7pm. On weekends, try not to arrive between 1pm and 6pm, when family crowds usually peak.
+quickAnswer: Karagandy Zoo in Karaganda, central Kazakhstan, usually opens from 9am to 6pm and closes on Mondays. For a late weekday visit, buy your ticket before 5pm. On weekends, try not to arrive between 1pm and 6pm, when family crowds usually peak.
 faq:
   - q: When is the quietest time to visit Karagandy Zoo?
-    a: On weekdays it is usually calmest from 6pm to 7pm, which is the last hour before closing. On weekends, avoid 1pm–6pm, when it is typically busiest, and go close to the 10am opening instead.
+    a: For a late weekday visit, buy your ticket before 5pm. On weekends, avoid 1pm–6pm, when it is typically busiest, and go close to the 9am opening instead.
   - q: What are the opening hours?
-    a: It opens 10am to 7pm every day. Zoo hours often change with the season, so check the official channels or 2GIS before you go.
+    a: It usually opens from 9am to 6pm, with the ticket office closing at 5pm. The zoo is closed on Mondays, and you should confirm Tuesday opening before you travel.
   - q: How do I get there?
     a: Enter the plus code Q3P5+F7X into Google Maps or 2GIS. Yandex Go taxis are the easiest option for visitors, and 2GIS lists the city bus routes that stop nearby.
   - q: How long should I plan for?
@@ -67,7 +59,7 @@ faq:
     a: Kaspi QR payments are the norm in Kazakhstan, and foreign cards are not accepted everywhere, so carry some tenge. The current ticket price is posted at the gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A zoo for a steppe city
@@ -90,11 +82,11 @@ If you ask for directions, say *zoopark* (Russian: зоопарк). Everyone wil
 
 ## Timing around the crowds
 
-The zoo opens 10am to 7pm, Monday to Sunday. Zoo hours often change between summer and winter, so check the zoo's official channels or the 2GIS listing before you travel.
+The zoo usually opens from 9am to 6pm, with the ticket office closing at 5pm. It is closed on Mondays, and you should confirm Tuesday opening before you travel.
 
-On weekdays the quietest window is usually 6pm–7pm. That is also the final hour, so you get emptier paths with less time to use them. Arrive around 5pm, see the far end first, and save the entrance area for last.
+For a late weekday visit, allow enough time for the full walking loop before the zoo closes at 6pm. Arrive by 4pm, see the far end first, and save the entrance area for last.
 
-Weekends are different. Try not to arrive between 1pm and 6pm, when families usually fill the paths and the ticket line. A weekend morning close to 10am is the better choice.
+Weekends are different. Try not to arrive between 1pm and 6pm, when families usually fill the paths and the ticket line. A weekend morning close to the 9am opening is the better choice.
 
 ## Paying, behaving and fitting in
 

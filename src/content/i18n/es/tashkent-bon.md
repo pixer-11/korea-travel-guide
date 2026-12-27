@@ -1,56 +1,43 @@
 ---
 lang: es
 slug: tashkent-bon
-srcHash: '8770d1cd3886'
+srcHash: '9639462cff96'
 title: 'Bon!: guía de viaje de Taskent'
-description: En la calle Furqat de Taskent, Bon! es un bar-restaurante de moda que atrae al público joven de la ciudad con su sala de ladrillo visto, sus cócteles de autor y una carta que combina la cocina europea con la de Asia Central.
-quickAnswer: En la calle Furqat de Taskent, Bon! es un bar-restaurante de moda que atrae al público joven de la ciudad con su sala de ladrillo visto, sus cócteles de autor y una carta que combina la cocina europea con la de Asia Central. Como abrió hace poco, conviene consultar el horario vigente y averiguar si hace falta reservar antes de ir. Lo más práctico es llegar en un taxi de Yandex Go con la dirección exacta de la calle Furqat.
+description: Bon! es una cadena de cafeterías de estilo francés. El local de la calle Fidokor, en Taskent, queda a unos siete minutos a pie de la estación de Oybek.
+quickAnswer: Bon! es una cadena de cafeterías de estilo francés con un local en el 40 de la calle Fidokor de Taskent, a unos siete minutos a pie de la estación de Oybek. Su especialidad es el café y entre sus dulces más populares figuran los cruasanes y los macarons. La versión de noviembre de 2026 de la aplicación de Bon! permite pedir desde la mesa y pagar con el móvil.
 faq:
-  - q: ¿Dónde se encuentra Bon! en Taskent?
-    a: Está en la calle Furqat. Introduzca la dirección completa en Yandex Go o en una aplicación de mapas, porque en Taskent hay varios locales con nombres parecidos.
-  - q: ¿Qué se come y se bebe en Bon!?
-    a: Su carta combina la cocina europea con la de Asia Central, aunque el principal reclamo son los cócteles de autor. Los platos y precios vigentes figuran en la carta que se entrega en la mesa.
-  - q: ¿Hace falta reservar en Bon!?
-    a: Al tratarse de un local de moda recién inaugurado, conviene confirmar el horario y preguntar por mesa antes de ir, sobre todo si va en grupo o un fin de semana por la noche. En Taskent, Instagram y Telegram suelen ser los canales más actualizados.
-  - q: ¿Cómo se paga en Bon! y cómo funciona la propina?
-    a: Los locales del centro de Taskent suelen aceptar tarjeta, y muchos clientes locales pagan con aplicaciones como Click o Payme. Antes de dejar propina, compruebe si la cuenta ya incluye un cargo por servicio.
-  - q: ¿Qué otras visitas se pueden combinar con Bon!?
-    a: Es una buena parada nocturna tras pasar el día en el bazar de Chorsu o en la plaza de Amir Timur, a un breve trayecto en Yandex Go.
+  - q: ¿Dónde hay un Bon! en Taskent?
+    a: El local del 40 de la calle Fidokor está a unos siete minutos a pie de la estación de Oybek.
+  - q: ¿Qué puedo pedir para acompañar el café?
+    a: En una entrevista con Spot en 2021, el entonces responsable de la cadena destacó la popularidad de los cruasanes y los macarons.
+  - q: ¿Hay desayunos salados?
+    a: En su guía de desayunos de marzo de 2022, Afisha incluía dos platos de Bon!, las tortitas rellenas de jamón de vacuno y el brioche con beicon de vacuno.
+  - q: ¿Hay desayunos vegetarianos?
+    a: La guía de Afisha de marzo de 2022 recogía opciones vegetarianas en los desayunos de Bon!
+  - q: ¿Puedo pedir desde la mesa?
+    a: La versión de noviembre de 2026 de la aplicación de Bon! permite hacer el pedido desde la mesa y pagar en la propia aplicación.
 ---
 
-## Ladrillo, cristal y el Taskent más joven
+Bon! empezó en 2009 como una pequeña cafetería de estilo francés en la calle Chéjov de Taskent. La influencia francesa se aprecia tanto en la decoración de los locales como en la repostería que acompaña al café. Bon! tiene una panadería y una fábrica de productos de pastelería propias que abastecen a todas sus cafeterías.
 
-Bon! figura entre los locales más recientes de Taskent. Más que por un plato célebre, atrae por su estética, sus copas y su ambiente.
+## Café y repostería
 
-Las paredes del interior son de ladrillo desnudo. Esa estética lo acerca a los bares de aire industrial que proliferan por la capital uzbeka y lo aleja de los dorados salones de banquetes donde muchas familias de Taskent celebran sus fiestas. El público es mayoritariamente joven: estudiantes, gente del mundo creativo y quienes quedan con amigos al salir del trabajo. Es una sala pensada para alargar la copa sin prisa.
+En una entrevista con Spot en agosto de 2021, Behzod Ashurov, entonces responsable de Bon!, explicó que la cadena era un negocio familiar y que su principal producto era el café. Sus proveedores lo tostaban en Italia antes de enviarlo a Uzbekistán.
 
-## Qué hay en la carta
+Entre los productos de pastelería, Ashurov destacó la popularidad de los cruasanes y los macarons. Bon! también ha elaborado sus propios helados, que Afisha presentó en abril de 2018.
 
-Lo útil es saber, antes de sentarse, que la carta combina la cocina europea con la de Asia Central. El resultado es una oferta de bar a medio camino entre un bistró y una casa de plov.
+## Un desayuno salado con brioche
 
-En los restaurantes recién abiertos, la carta cambia a menudo. Estas pautas le ayudarán a interpretarla:
+En su guía de desayunos de Taskent de marzo de 2022, Afisha recogía dos platos salados de Bon!, las tortitas rellenas de jamón de vacuno y el brioche con beicon de vacuno. La guía también mencionaba un latte de leche de coco y opciones vegetarianas para desayunar.
 
-- **Vertiente centroasiática:** fíjese en los ingredientes uzbekos de siempre, como el cordero, el pan plano, las hierbas y los lácteos, reinterpretados de formas nuevas.
-- **Vertiente europea:** platos de estilo bistró que acompañan bien la bebida.
-- **Cócteles:** son el gran punto fuerte de la casa. Pregunte en la barra cuáles llevan ingredientes locales.
+## Cómo pedir desde la mesa
 
-Los precios figuran en la carta de la mesa. Es mejor consultarlos allí que fiarse de cifras publicadas en internet.
+La carta digital se abre con un saludo en uzbeko, ruso e inglés. Con la versión de noviembre de 2026 de la aplicación de Bon! puede pedir desde la mesa y pagar en la propia aplicación.
 
-## Cómo llegar a la calle Furqat
+En 2021, Ashurov explicó a Spot que Bon! contaba con repartidores propios y también recurría a servicios externos de reparto.
 
-Bon! está en la calle Furqat. La mayoría de los visitantes llega con **Yandex Go**, la aplicación de transporte con conductor que utiliza casi todo el mundo en Taskent. Introduzca la dirección completa y no solo el nombre del local: en Taskent hay varios sitios con nombres parecidos y los conductores se guían por la ubicación marcada en el mapa.
+## Locales de Bon! en Taskent
 
-Si prefiere el metro, localice primero la estación más cercana en una aplicación de mapas. El último tramo exige una breve caminata o un trayecto corto en taxi. Por la noche, desde la mayoría de los hoteles céntricos suele ser más rápido el taxi que hacer transbordo de línea. Muchos visitantes reservan Bon! como última parada tras pasar el día en el bazar de Chorsu o en la plaza de Amir Timur.
+Hay otros dos locales en el 21 de la calle Chimkent y el 19 de la calle Glinka. La cafetería de la calle Fidokor también queda a unos siete minutos a pie de la estación de Mingurik, en la línea Yunusobod. La estación de Oybek pertenece a la línea Oʻzbekiston.
 
-## Pedir, pagar y reservar en Bon!
-
-Un bar nuevo con clientela joven se llena enseguida los fines de semana por la noche. Antes de ir, consulte sus redes sociales o su canal de mensajería para conocer el horario vigente y preguntar por mesa. En Taskent eso suele significar Instagram o Telegram, cuyas páginas a menudo están más actualizadas que las fichas de los mapas.
-
-Así suele transcurrir la velada:
-
-- **Idioma:** en Taskent, las cartas y el personal suelen funcionar en ruso y en uzbeko, y con frecuencia también en inglés en los locales orientados a un público joven. Dar las gracias con un «rahmat» (en uzbeko) o un «spasibo» (en ruso) siempre se agradece.
-- **Pago:** los locales del centro de Taskent suelen aceptar tarjeta, y muchos clientes locales pagan con aplicaciones como Click o Payme. Aun así, es prudente llevar algo de sum uzbeko por si falla el datáfono.
-- **Propina:** muchos restaurantes de Taskent añaden un cargo por servicio a la cuenta. Compruébelo antes de dejar algo más.
-- **Ritmo:** nadie le meterá prisa. Aquí es habitual pedir un cóctel y encargar la comida más tarde.
-
-En cuanto a la vestimenta, basta con la de cualquier bar urbano: arreglado pero informal, sin formalidades. Si viaja en grupo, reservar con antelación es más importante que llegar temprano.
+La pequeña cafetería de la calle Chéjov dio origen a una cadena que en diciembre de 2024 contaba con 25 locales en Uzbekistán. En enero de 2025, Bon! anunció la apertura de su cafetería número 26.

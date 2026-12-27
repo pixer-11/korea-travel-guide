@@ -53,10 +53,10 @@ place:
 tags:
   - "sentosa"
   - "night view"
-quickAnswer: The Southernmost Point of Continental Asia sits on a tiny islet off Palawan Beach on Sentosa, Singapore, reached by a rope suspension bridge and topped by two wooden viewing towers. Go on a weekday between 9am and 12pm, or on a weekend between 9am and 10am, before the crowds arrive. It is open 9am–6:30pm, and you need about 30–45 minutes on the islet itself.
+quickAnswer: The Southernmost Point of Continental Asia sits on a tiny islet off Palawan Beach on Sentosa, Singapore, reached by a rope suspension bridge and topped by two wooden viewing towers. Go on a weekday between 9am and 12pm, or on a weekend between 9am and 10am, before the crowds arrive. It is open from 9am to 6:30pm, except on the first Sunday of each month when it closes at 4:30pm. You need about 30–45 minutes on the islet itself.
 faq:
   - q: When is the quietest time to visit the Southernmost Point of Continental Asia?
-    a: On weekdays it's usually calmest between 9am and 12pm. On weekends, aim for 9am–10am. Avoid weekends from 12pm to 6pm, when queues build on the bridge and tower stairs.
+    a: On weekdays it's usually calmest between 9am and 12pm. On weekends, aim for 9am–10am. Avoid weekend afternoons from 12pm to 6pm, or until closing on the first Sunday of each month, when queues build on the bridge and tower stairs.
   - q: How do I get there from central Singapore?
     a: Take the MRT to HarbourFront (North East Line or Circle Line) and go up into VivoCity. Ride the Sentosa Express to Beach Station, then walk east to Palawan Beach. The suspension bridge starts from the sand there.
   - q: Is it really the southernmost point of Asia?
@@ -64,10 +64,10 @@ faq:
   - q: How long should I spend there?
     a: About 30–45 minutes covers crossing the bridge, climbing both towers and taking photos. Combine it with Palawan, Siloso or Tanjong Beach for a half-day.
   - q: What are the opening hours?
-    a: It is open 9am–6:30pm every day. Hours on Sentosa can change, so check Sentosa's official website before you go.
+    a: It is open from 9am to 6:30pm, except on the first Sunday of each month when it closes at 4:30pm. Hours on Sentosa can change, so check Sentosa's official website before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A bridge that moves under your feet
@@ -86,7 +86,7 @@ What nobody disputes is the view. You are looking straight out over the Singapor
 
 ## Up the two towers
 
-The editorial description calls the towers "classical", and they do have a period look. Each is reached by a set of wooden stairs. The platforms at the top are compact, so expect to take turns at the railing on a busy afternoon.
+The two wooden towers have a period look. Each is reached by a set of wooden stairs. The platforms at the top are compact, so expect to take turns at the railing on a busy afternoon.
 
 From up there, you'll see:
 
@@ -111,11 +111,11 @@ The rule here is simple: the bridge is narrow, and everyone wants the same photo
 
 - **Weekdays:** it's usually calmest from 9am to 12pm, when you can often have a tower platform to yourself.
 - **Weekends:** only the first hour, 9am to 10am, is reliably quiet.
-- **Avoid weekend afternoons:** from 12pm to 6pm, queues can build at both ends of the bridge and on the tower stairs.
+- **Avoid weekend afternoons.** From 12pm to 6pm, or until closing on the first Sunday of each month, queues can build at both ends of the bridge and on the tower stairs.
 
 People generally keep to one side of the bridge so others can pass the opposite way. Don't stop dead in the middle for a selfie when there's a line behind you. Step off at the islet end, then shoot back towards the beach.
 
-The islet is open from 9am to 6:30pm every day. Hours on Sentosa can change, so check the official site before planning a late visit.
+The islet is open from 9am to 6:30pm, except on the first Sunday of each month when it closes at 4:30pm for Sunset Yoga. Hours on Sentosa can change, so check the official site before planning a late visit.
 
 ## Making a morning of Sentosa's south shore
 

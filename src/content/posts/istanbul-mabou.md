@@ -29,6 +29,9 @@ heroImage:
   focus:
     x: 50
     'y': 50
+draft: true
+heldReason: closed
+heldFinal: 'The Pera restaurant has closed: Google marks it CLOSED_PERMANENTLY and Müdavim files it under closed venues (2026-04-05).'
 ---
 
 Five tables. That number shapes everything about an evening at Mabou, and it is the main thing to plan around. A room this size seats only a handful of parties a night. Everyone eats from one tasting menu set by the chef, not from a long list of choices.

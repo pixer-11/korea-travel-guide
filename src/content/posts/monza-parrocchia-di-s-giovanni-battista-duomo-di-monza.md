@@ -52,20 +52,21 @@ place:
 tags:
   - "monza"
   - "night view"
-quickAnswer: The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. It opens 7:30am–12pm and 3pm–6pm, with a midday closure. Weekends are busiest from 9am–12pm and 3pm–6pm, so on a Saturday or Sunday the 7:30am opening is the calmer time to go.
+quickAnswer: The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. It opens 7:30am–12pm and 3pm–6pm, with a midday closure. Weekends are busiest from 9am to 12pm and 3pm to 6pm, so on a Saturday or Sunday the 7:30am opening is the calmer time to visit the church alone.
 faq:
   - q: When is the quietest time to visit Monza Cathedral?
     a: Weekends are typically busiest from 9am–12pm and 3pm–6pm. On a Saturday or Sunday, arrive when the church opens at 7:30am, before those busy hours begin. Weekdays are generally the easier choice.
   - q: Can I see the Iron Crown of Lombardy?
-    a: Yes. It's kept in the altar of Theodelinda's Chapel, and the chapel is normally seen on guided visits run with the cathedral museum. Book through the museum's official site, where current times and tickets are listed.
+    a: Yes. It's kept in the altar of Theodelinda's Chapel, and the chapel is normally seen on guided visits run with the cathedral museum. You must book in advance through the museum's official site. The chapel and crown are closed on Mondays, with visits from 9am to 1pm and 2pm to 6pm Tuesday to Saturday and from 2pm to 6pm on Sundays, subject to church services.
   - q: Is the cathedral open at lunchtime?
     a: No. It opens 7:30am–12pm and 3pm–6pm and closes in between. Hours can change on holidays and feast days, so check before you go.
   - q: How do I get to the Duomo from Milan?
     a: Take a regional or suburban train from Milano Centrale or Porta Garibaldi to Monza; the ride takes about 15 minutes. Then walk north along Via Italia to Piazza Duomo, which takes around 15 minutes.
   - q: How long should I spend there, and what's nearby?
-    a: Allow 30–45 minutes for the church, or about 1.5 hours if you add Theodelinda's Chapel and the treasury. The Arengario is a short walk away, and the Villa Reale and Parco di Monza are further north.
+    a: Allow 30–45 minutes for the church, plus at least an hour and a half for Theodelinda's Chapel and the treasury. The Arengario is a short walk away, and the Villa Reale and Parco di Monza are further north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Striped Marble on Piazza Duomo
@@ -82,7 +83,7 @@ This chapel is why most visitors come. It sits to the left of the high altar and
 
 The Iron Crown of Lombardy is kept in the chapel's altar. It is a gold and jewelled circlet, and tradition says its inner iron band was hammered from a nail of the Crucifixion. Medieval kings of Italy were crowned with it. Napoleon used it in Milan in 1805.
 
-You can't wander up to the crown alone. The chapel and crown are normally seen on guided visits run with the cathedral museum. Check the museum's official site for the current slots and booking.
+You can't wander up to the crown alone. The chapel and crown are normally seen on guided visits run with the cathedral museum. You must book in advance through the museum's official site. The chapel and crown are closed on Mondays, with visits from 9am to 1pm and 2pm to 6pm Tuesday to Saturday and from 2pm to 6pm on Sundays, subject to church services.
 
 ## The Treasury Beside the Nave
 
@@ -128,7 +129,7 @@ You don't need to go far after the cathedral. The Arengario, Monza's medieval to
 
 Keep heading north and you'll reach the Villa Reale. This neoclassical royal residence opens onto the Parco di Monza, one of Europe's largest walled parks. The Autodromo Nazionale, home of the Italian Grand Prix, is inside the park, so race weekends fill the town.
 
-A good half-day loop goes like this:
+A good day out goes like this:
 
 - Train from Milan.
 - Duomo at its morning opening.

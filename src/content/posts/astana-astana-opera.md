@@ -21,26 +21,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/50d700a9e4b0cc2e83670665"
 place:
-  id: "ChIJ1bEghpmGRUIR4m_Boh67xl0"
-  name: "Astana Opera"
-  address: "Dinmukhamed Qonayev St 1, Astana 010000, Kazakhstan"
+  id: ChIJ1bEghpmGRUIR4m_Boh67xl0
+  name: Astana Opera
+  address: Dinmukhamed Qonayev St 1, Astana 010000, Kazakhstan
   rating: 4.8
   userRatingsTotal: 3195
-  googleMapsUrl: "https://maps.google.com/?cid=6757294031170007010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6757294031170007010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.134901400000004
   lng: 71.4105806
-  phone: "+7 7172 70 96 00"
-  openingHours:
-    - "Monday: 10:00 AM – 7:00 PM"
-    - "Tuesday: 10:00 AM – 7:00 PM"
-    - "Wednesday: 10:00 AM – 7:00 PM"
-    - "Thursday: 10:00 AM – 7:00 PM"
-    - "Friday: 10:00 AM – 7:00 PM"
-    - "Saturday: 10:00 AM – 7:00 PM"
-    - "Sunday: 10:00 AM – 7:00 PM"
+  phone: +7 7172 70 96 00
   busyness:
-    updated: 2026-12-24
+    updated: 2026-12-24T00:00:00.000Z
     weekdayBusy:
       - 11
       - 12
@@ -56,16 +48,17 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_306c783736686f425f6d3452495552476d7068674562314a496843"
+    venueId: ven_306c783736686f425f6d3452495552476d7068674562314a496843
+  hoursOmitted: Google shows the box office hours, not when the theatre opens to visitors.
 tags:
   - "astana"
   - "Astana Opera"
-quickAnswer: Astana Opera stands at Dinmukhamed Qonayev St 1 on the Left Bank of Astana, and the best way to experience it is with an evening performance ticket booked ahead on the theatre's official site. Its building is listed as open 10am–7pm. Skip weekend afternoons between 2pm and 7pm, which are forecast as the busiest time.
+quickAnswer: Astana Opera stands at Dinmukhamed Qonayev St 1 on the Left Bank of Astana, and the best way to experience it is with an evening performance ticket booked ahead on the theatre's official site. The box office opens at 10am and works until 7pm on weekdays and 6pm at weekends, with ticket sales ending an hour earlier. Weekend afternoons are the busiest time to drop by.
 faq:
   - q: When is the quietest time to visit Astana Opera?
-    a: 'There''s no forecast quiet window, but the busiest time is clear: weekend afternoons from 2pm to 7pm. Go on a weekday or outside those hours for a calmer daytime visit.'
-  - q: What are the opening hours?
-    a: The building is listed as open 10am–7pm, and that can shift through the season. Evening performances run past this time, so your ticket shows the start time.
+    a: Weekend afternoons from 2pm are the busiest. Go to the box office on a weekday for a shorter wait.
+  - q: When is the box office open?
+    a: From 10am to 7pm on weekdays and from 10am to 6pm at weekends. The counters stop selling an hour before that. Your ticket shows the start time of the performance.
   - q: How do I get tickets?
     a: Buy through the official Astana Opera website, which lists current prices and the season calendar. Book early for popular ballets.
   - q: Is there a dress code?
@@ -74,6 +67,7 @@ faq:
     a: Bayterek Tower and Khan Shatyr are short taxi rides away on the Left Bank, so you can see both before an evening show.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Columns on the Steppe
@@ -88,7 +82,7 @@ The repertoire covers the European canon of Verdi, Puccini and Tchaikovsky balle
 
 - **Opera and ballet:** full-scale productions in the main hall
 - **Chamber concerts:** in the smaller hall
-- **Building tours:** guided walks through the foyers and auditorium on non-performance hours; check the official site for languages and times
+- **Building tours:** guided walks through the foyers and auditorium outside performance hours. Check the official site for languages and times.
 
 The season mostly runs through the colder months. Summer often brings tours or a lighter schedule, so check the calendar before you plan a trip around a show.
 
@@ -97,13 +91,13 @@ The season mostly runs through the colder months. Summer often brings tours or a
 Astana Opera runs on post-Soviet theatre etiquette, and following it makes the night smoother.
 
 - **Book online:** the official Astana Opera website sells seats and shows prices. Popular ballets sell out, so buy before you fly.
-- **Cloakroom first:** coats go to the garderob, including your winter parka. Nobody carries outerwear into the hall. Collecting it afterwards is a queue, so leave a few minutes early or accept the wait.
+- **Cloakroom first:** coats go to the garderob, including your winter parka. Nobody carries outerwear into the hall. There's a queue to collect it afterwards, so leave a few minutes early or accept the wait.
 - **Dress up a notch:** locals treat a performance as an occasion. Smart casual is the floor. Jeans and trainers stand out.
 - **Bells:** three bells call the audience in. At the third, doors close, and latecomers may have to wait for the interval.
 - **Phones:** photographing the foyer is normal. Photography and filming during the performance are not allowed.
 - **Language:** staff speak Russian and Kazakh. Have your e-ticket ready on your phone.
 
-The building's listed hours are 10am–7pm, and they may shift through the season. These cover the box office and tours. Evening performances run later, so check your ticket for the start time. If you're visiting the building by day, avoid weekend afternoons from 2pm to 7pm, which are forecast as the busiest window.
+The box office is open from 10am to 7pm on weekdays and from 10am to 6pm at weekends. The counters close an hour before the end, so arrive before 6pm on weekdays or 5pm at weekends. For a look at the halls by day, check the official site for tours. Weekend afternoons are the busiest time to drop by.
 
 ## Getting There and Around
 

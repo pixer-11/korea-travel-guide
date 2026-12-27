@@ -1,25 +1,25 @@
 ---
 title: 'Bon!: Tashkent Travel Guide'
-description: Bon! is a trendy bar-restaurant on Furqat Street in Tashkent, popular with the city's younger crowd for its exposed-brick room, craft cocktails and a menu that mixes European and Central Asian cooking.
+description: Bon! is a French-style café chain known for coffee and pastries. Its Fidokor Street branch in Tashkent is about seven minutes on foot from Oybek station.
 country: Uzbekistan
 region: Tashkent
 category: trendy
 pubDate: '2026-10-01'
 tags:
   - tashkent
-  - new & trending
-quickAnswer: Bon! is a trendy bar-restaurant on Furqat Street in Tashkent, popular with the city's younger crowd for its exposed-brick room, craft cocktails and a menu that mixes European and Central Asian cooking. It's a recent opening, so check the current hours and whether you need to book before you go. Get there by Yandex Go taxi using the exact Furqat Street address.
+  - local restaurant
+quickAnswer: Bon! is a French-style café chain with a branch at 40 Fidokor Street in Tashkent, about seven minutes on foot from Oybek station. Coffee is the speciality, with croissants and macarons among the chain's popular pastries. The November 2026 version of the Bon! app lets you order from your table and pay on your phone.
 faq:
-  - q: Where is Bon! in Tashkent?
-    a: It's on Furqat Street. Put the full street address into Yandex Go or a map app, since several Tashkent places have similar names.
-  - q: What kind of food and drink does Bon! serve?
-    a: A menu that mixes European and Central Asian cooking, plus craft cocktails, which are the main draw. The menu at the table has the current dishes and prices.
-  - q: Do I need a reservation at Bon!?
-    a: It's a newly opened, trending spot, so confirm hours and ask about a table before you go, especially for weekend evenings or groups. Instagram or Telegram are usually the most up-to-date channels in Tashkent.
-  - q: How do I pay and tip at Bon!?
-    a: Central Tashkent venues usually take cards, and locals often pay with apps like Click or Payme. Check the bill for a service charge before you tip.
-  - q: What can I combine with a visit to Bon!?
-    a: It works well as an evening stop after a day at Chorsu Bazaar or Amir Timur Square, with a short Yandex Go ride between them.
+  - q: Where can I find Bon! in Tashkent?
+    a: The branch at 40 Fidokor Street is about seven minutes' walk from Oybek station.
+  - q: What goes well with the coffee?
+    a: In a 2021 interview with Spot, the head of the chain named croissants and macarons among its popular pastries.
+  - q: Does Bon! serve savoury breakfasts?
+    a: At Bon!, Afisha's March 2022 breakfast guide listed pancakes filled with beef ham and brioche with beef bacon.
+  - q: Are there vegetarian breakfasts?
+    a: Afisha's March 2022 guide listed vegetarian breakfast options at Bon!
+  - q: Can I order from my table?
+    a: The November 2026 version of the Bon! app supports ordering from a café table and paying in the app.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/56026411_FS3jqrCtXEnlO-4gONBG9KFYKWkcE998EuS35WGpcPk.jpg
@@ -29,41 +29,49 @@ heroImage:
   focus:
     x: 45
     'y': 45
+updatedDate: '2026-12-27'
+place:
+  id: ChIJR23fxsSKrjgR0C0GoessWg4
+  name: Bon!
+  address: ул. Фидокор 40, 100015, Тоshkent, Toshkent, Uzbekistan
+  rating: 4.7
+  userRatingsTotal: 1621
+  googleMapsUrl: https://maps.google.com/?cid=1034188454965423568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.295003799999996
+  lng: 69.2715065
+  priceLevel: 2
+  phone: +998 99 444 18 03
+  openingHours:
+    - 'Monday: 7:30 AM – 10:30 PM'
+    - 'Tuesday: 7:30 AM – 10:30 PM'
+    - 'Wednesday: 7:30 AM – 10:30 PM'
+    - 'Thursday: 7:30 AM – 10:30 PM'
+    - 'Friday: 7:30 AM – 10:30 PM'
+    - 'Saturday: 7:30 AM – 10:30 PM'
+    - 'Sunday: 7:30 AM – 10:30 PM'
 ---
 
-## Brick, glass and a younger Tashkent
+Bon! began with a small French-style coffee shop on Chekhov Street in Tashkent in 2009. The French influence extends from the way the cafés are furnished to the pastries that go with the coffee. Bon! runs its own bakery and confectionery factory, which supply all its cafés.
 
-Bon! is one of Tashkent's newer rooms. Its draw is the look, the drinks and the crowd, more than any single famous dish.
+## Coffee and pastries
 
-Inside, the walls are bare brick. That puts it with the warehouse-style bars spreading through the Uzbek capital, and away from the gilded banquet halls where many Tashkent families celebrate. The crowd is mostly young: students, creative types and people meeting friends after work. Expect a room made for lingering over a drink.
+In an August 2021 interview with Spot, Behzod Ashurov, then head of Bon!, described the chain as a family business and said coffee was its main product. He explained that suppliers in Italy roasted the coffee before sending it to Uzbekistan.
 
-## What's on the table
+The two pastries Ashurov picked out as particularly popular were croissants and macarons. Bon! has made its own ice cream too, which Afisha featured in April 2018.
 
-The menu mixes European and Central Asian cooking. That's the useful thing to know before you sit down. You get a bar menu that sits halfway between a bistro and a plov house.
+## A savoury breakfast with brioche
 
-New restaurants often change their menus. Read the menu like this:
+Afisha's March 2022 guide to breakfast in Tashkent lists two savoury dishes at Bon!, pancakes filled with beef ham and brioche served with beef bacon. The guide also lists a coconut milk latte and mentions vegetarian breakfast options at the chain.
 
-- **Central Asian side:** look for the familiar Uzbek ingredients, like lamb, flatbread, herbs and dairy, used in new ways.
-- **European side:** bistro-style plates that go with the drinks.
-- **Cocktails:** this is the house's main strength. Ask the bar which drinks use local ingredients.
+## Ordering at the table
 
-Prices are on the menu at the table. Check them there rather than trusting a figure online.
+The digital menu opens with a welcome in Uzbek, Russian and English. The November 2026 version of the Bon! app lets you order from your table and pay in the app.
 
-## Finding Furqat Street
+For delivery, Ashurov told Spot in 2021 that Bon! employed its own couriers and also used outside delivery services.
 
-Bon! is on Furqat Street. Most visitors get there by **Yandex Go**, the ride-hailing app nearly everyone in Tashkent uses. Put in the full street address instead of just the name. Tashkent has several places with similar names, and drivers go by the pin.
+## Bon! branches in Tashkent
 
-If you're coming by metro, find the nearest station on a map app first. Expect a short walk or a short taxi ride for the last stretch. In the evening a taxi from most central hotels is usually quicker than changing metro lines. Many visitors make Bon! the last stop after a day at Chorsu Bazaar or Amir Timur Square.
+Other Tashkent branches are at 21 Chimkent Street and 19 Glinka Street. For the Fidokor Street café, Mingurik station on the Yunusobod Line is also about seven minutes away on foot. Oybek is on the Oʻzbekiston Line.
 
-## Ordering, paying and booking at Bon!
-
-A new bar with a young crowd fills up fast on weekend evenings. Before you go, check its social media or messaging channel for current hours and to ask about a table. In Tashkent that usually means Instagram or Telegram, and those pages often have more up-to-date information than the map listings.
-
-How the evening usually works:
-
-- **Language:** menus and staff in Tashkent usually work in Russian and Uzbek, and often English at places aimed at young people. "Rahmat" (Uzbek) or "spasibo" (Russian) for thanks goes down well.
-- **Paying:** central Tashkent venues usually take cards. Local customers often pay with apps like Click or Payme. It's still smart to carry some Uzbek som in case the card machine fails.
-- **Tipping:** many Tashkent restaurants add a service charge to the bill. Check for it before you leave anything extra.
-- **Pace:** nobody hurries you. Ordering one cocktail and then food later is normal here.
-
-Dress like you would for a city bar: smart-casual, not formal. If you're travelling in a group, booking ahead matters more than turning up early.
+The café on Chekhov Street grew into a chain of 25 branches across Uzbekistan by December 2024. In January 2025 Bon! announced the opening of its 26th café.
