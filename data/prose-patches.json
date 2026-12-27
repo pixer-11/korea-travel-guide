@@ -5633,14 +5633,12 @@
    },
    {
     "from": "e3fb359289d1",
-    "to": "58dc675d0364",
+    "to": "5136e2ff4262",
     "at": "2026-12-26T18:42:43.531Z",
     "removed": [
-     "## Eight days, one trophy",
      "Most Chennai shops and cafés accept UPI payments, but small vendors and autos are often cash-only, so visitors should carry some cash for the day."
     ],
     "added": [
-     "# Eight days, one trophy",
      "Visitors are usually best off carrying some cash for the day, since acceptance of digital payments can vary from place to place in the city."
     ]
    }

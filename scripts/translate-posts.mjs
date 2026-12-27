@@ -39,6 +39,7 @@ import { localizeEnglishDates } from './lib/localize-dates.mjs';
 import { localizeClock } from './lib/localize-clock.mjs';
 import { metricUnits } from './lib/metric-units.mjs';
 import { plainHours } from './lib/plain-hours.mjs';
+import { keepHeadingLevels } from './lib/body-normalize.mjs';
 import { reflow } from '../src/lib/paragraphs.mjs';
 import { koMangledSyllables } from './lib/ko-syllables.mjs';
 // The nightly audit and this write gate judge wrong-language output by the
@@ -780,6 +781,8 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
   // languages are written (lib/dash-prose).
   Object.assign(out, dashFields(out, langCode));
   out.body = dashBody(out.body, langCode);
+  // Each section keeps the level the English has; a lone "#" is a second <h1>.
+  out.body = keepHeadingLevels(out.body, data.body);
   // 31 December under the name of the lunar eve (lib/new-years-eve).
   Object.assign(out, solarEveFields(out, langCode, [data.title, data.description, data.quickAnswer, JSON.stringify(data.faq ?? []), data.body].join('\n')));
   const fm = {

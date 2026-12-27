@@ -1037,6 +1037,11 @@ async function main() {
       const fmEnd = raw.indexOf('\n---', 3);
       const body = fmEnd === -1 ? raw : raw.slice(fmEnd + 4);
       if (/(^|[^\\])~/.test(body)) issues.push(`TILDE unescaped in ${rel}${e.name} body — renders as strikethrough (escape as \\~)`);
+      // The page template prints the title as the one <h1>. A single "#" in a body
+      // is a second one, and until 2026-12-27 only the finished-page audit saw it,
+      // after the page was live (Chennai chess guide, weekly prose repair).
+      const h1 = /^#[ \t]+(\S.*)$/m.exec(body);
+      if (h1) issues.push(`BODY-H1 in ${rel}${e.name}: "# ${h1[1].trim().slice(0, 60)}" gives the page a second <h1> — a section starts with "##"`);
       // The writer's own transition line — "Now I have enough information to
       // write the guide." — shipped as the first paragraph of ten essentials
       // pages in five languages (2026-08-01): a web-search run interleaves

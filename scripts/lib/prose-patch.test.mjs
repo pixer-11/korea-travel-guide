@@ -140,6 +140,8 @@ test('cleanRepairOutput strips the echoed prompt separator and refuses new fence
   assert.deepEqual(cleanRepairOutput('---\n## Why go\n\nText here.\n\n---\n\nMore.', body), { out: '## Why go\n\nText here.\n\n---\n\nMore.' });
   // A fence the article already had is kept.
   assert.deepEqual(cleanRepairOutput(body, body), { out: body });
+  // The 2026-12-26 shape: "##" came back as "#", a second <h1> on the page.
+  assert.deepEqual(cleanRepairOutput('# Why go\n\nNew text.\n\n---\n\nMore.', body), { out: '## Why go\n\nNew text.\n\n---\n\nMore.' });
   // A new one anywhere else is refused.
   assert.ok('reason' in cleanRepairOutput('## Why go\n---\nText here.\n\n---\n\nMore.', body));
 });

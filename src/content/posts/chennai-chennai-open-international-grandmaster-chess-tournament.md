@@ -37,7 +37,7 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
 ---
-# Eight days, one trophy
+## Eight days, one trophy
 
 The only sound in the room is clocks being pressed. The 17th Chennai Open International Grandmaster Chess Tournament runs from January 2 to 9, 2027. Players compete for the Sakthi Group Dr. N. Mahalingam Trophy.
 

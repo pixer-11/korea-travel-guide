@@ -316,6 +316,7 @@ export function koIssueLine(raw) {
     [/^FILLER "A Visitor'?s Guide" in title/, () => '제목에 상투 문구가 되살아남'],
     [/^IMAGE TRACKING-QUERY/, () => '대표사진 주소에 추적 꼬리표(utm)가 붙어 광고차단기에 사진이 가려짐'],
     [/^LLM-NOTE leaked/, () => '본문 첫 줄이 AI가 혼잣말한 메모임'],
+    [/^BODY-H1 in/, () => '본문 소제목 하나가 큰 제목으로 되어 있어 한 페이지에 큰 제목이 둘임'],
   ];
   for (const [re, render] of PHRASES) {
     const mm = line.match(re);

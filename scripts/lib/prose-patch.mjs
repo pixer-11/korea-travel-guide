@@ -21,6 +21,7 @@
 // A patch can therefore only save money, never ship a worse page.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { keepHeadingLevels } from './body-normalize.mjs';
 
 export const PATCHES_FILE = new URL('../../data/prose-patches.json', import.meta.url);
 const KEEP_DAYS = 45;
@@ -279,5 +280,5 @@ export function cleanRepairOutput(out, body) {
   const fences = (s) => (String(s).match(/^-{3,}[ \t]*$/gm) || []).length;
   let text = String(out ?? '').replace(/^\s*-{3,}[ \t]*\r?\n/, '');
   if (fences(text) > fences(body)) return { reason: 'the rewrite added a bare "---" line the article never had' };
-  return { out: text };
+  return { out: keepHeadingLevels(text, body) };
 }
