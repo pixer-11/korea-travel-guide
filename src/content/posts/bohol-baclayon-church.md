@@ -1,6 +1,6 @@
 ---
 title: 'Baclayon Church: Bohol Travel Guide (4.4★)'
-description: Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone churches in the Philippines, built by Jesuits from coral blocks in the 1590s-1727 period. 4.4★ (2,801 reviews). What visitors say, hours, and tips.
+description: Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone churches in the Philippines, built by Jesuits from coral blocks and finished in 1727. 4.4★ (2,801 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Bohol
 category: attraction
@@ -19,32 +19,24 @@ gallery: []
 place:
   id: ChIJw_CRaj9OqjMRSbQIIGXN6uI
   name: Baclayon Church
-  address: 'Baclayon, Bohol, Philippines'
+  address: Baclayon, Bohol, Philippines
   rating: 4.4
   userRatingsTotal: 2801
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16351107231334839369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16351107231334839369&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 9.6228578
   lng: 123.91245119999999
   phone: +63 38 540 9176
-  openingHours:
-    - 'Monday: 8:30 – 11:30 AM, 1:30 – 4:30 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 8:30 – 11:30 AM, 1:30 – 4:30 PM'
-    - 'Thursday: 8:30 – 11:30 AM, 1:30 – 4:30 PM'
-    - 'Friday: 8:30 – 11:30 AM, 1:30 – 4:30 PM'
-    - 'Saturday: 8:30 – 11:30 AM, 1:30 – 4:30 PM'
-    - 'Sunday: Closed'
+  hoursOmitted: the listing shows the museum's hours, not the church's
 tags:
   - bohol
   - historic site
-quickAnswer: Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone churches in the Philippines, built by Jesuits from coral blocks in the 1590s-1727 period. Visit Wednesday to Saturday morning (8:30–11:30am) or afternoon (1:30–4:30pm). It's shut Sundays and Tuesdays, so plan around that. Pair it with the Baclayon Church Museum next door for a fuller sense of the relics and vestments inside.
+quickAnswer: Baclayon Church, about 8km east of Tagbilaran, is one of the oldest stone churches in the Philippines, built by Jesuits from coral blocks and finished in 1727. It is an active parish with several masses on Sunday. The Baclayon Church Museum next door, with its relics and vestments, opens 8:30–11:30am and 1:30–4:30pm and shuts on Tuesday and Sunday.
 faq:
   - q: How do I get to Baclayon Church from Tagbilaran?
     a: It's about 8km east of Tagbilaran City, roughly 15-20 minutes by tricycle, habal-habal, or private car along the coastal road. Most Bohol countryside tours include it as a stop.
   - q: What are the opening hours?
-    a: Wednesday through Saturday and Monday, it's open 8:30–11:30am and 1:30–4:30pm. It's closed all day Tuesday and Sunday, so avoid planning a visit those days.
+    a: The hours you'll usually see, 8:30–11:30am and 1:30–4:30pm, are those of the museum, which closes on Tuesday and Sunday. The church is an active parish and also opens for mass, with several on Sunday.
   - q: Is there an entrance fee?
     a: The church itself is generally free to enter, but the adjoining museum with religious relics usually charges a small separate admission. Bring cash in pesos.
   - q: How much time should I set aside?
@@ -53,14 +45,14 @@ faq:
     a: The Blood Compact Shrine, Panglao Island's beaches, and the Loboc River cruise are all a short drive away, making Baclayon Church an easy add-on to a fuller Bohol countryside itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2026-12-27'
 ---
 
 ## Why Baclayon Church matters
 
 You're looking at one of the oldest stone churches in the country, and it shows. The façade is built from massive blocks of coral stone, quarried and hauled by hand centuries ago, their surfaces pitted and honeycombed in a way no modern material replicates.
 
-Jesuit missionaries began construction here in the 1590s, with the present structure largely dating to the early 1700s. Walk up and run your eyes along the buttresses, thick, tapering, built to survive earthquakes that have leveled newer buildings around them.
+Jesuit missionaries arrived in Baclayon in 1596, and the coral-stone church you see was finished in 1727. Walk up and run your eyes along the buttresses, thick, tapering, built to survive earthquakes that have leveled newer buildings around them.
 
 ## Getting there
 
@@ -85,9 +77,9 @@ Budget 20-30 minutes for the museum if it's open when you visit, hours can shift
 
 ## When to go
 
-The church keeps a tight, split schedule: 8:30–11:30am and 1:30–4:30pm, Wednesday through Saturday, plus Monday. It's closed both Tuesday and Sunday, which surprises visitors expecting a Sunday Mass crowd. Check ahead so you don't arrive to locked doors.
+The split hours you'll usually see, 8:30–11:30am and 1:30–4:30pm, belong to the museum, which closes on Tuesday and Sunday. The church is a working parish and holds several masses on Sunday. If you want to see the museum too, come on one of the other five days.
 
-Mornings bring softer light through the windows and cooler air, which makes the coral stone interior more comfortable to linger in. Aim to arrive shortly after the 8:30am opening if you want the nave to yourself before day-tour groups start rolling through.
+Mornings bring softer light through the windows and cooler air, which makes the coral stone interior more comfortable to linger in. Aim to arrive around 8:30am, when the museum opens, if you want the nave to yourself before day-tour groups start rolling through.
 
 ## How to visit like a local
 

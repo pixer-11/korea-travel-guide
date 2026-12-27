@@ -1,25 +1,25 @@
 ---
 title: 'Iris & Wild Iris: Bangkok Travel Guide'
-description: Iris & Wild Iris is a Riviera-inspired rooftop bar and restaurant on the 29th and 30th floors of So/ Bangkok, on North Sathorn Road facing Lumphini Park.
+description: Iris & Wild Iris at SO/ Bangkok serves Italian dishes to share across a two-floor rooftop, with city views, cocktails and nightly DJs.
 country: Thailand
 region: Bangkok
 category: trendy
 pubDate: '2026-10-01'
 tags:
   - bangkok
-  - new & trending
-quickAnswer: Iris & Wild Iris is a Riviera-inspired rooftop bar and restaurant on the 29th and 30th floors of So/ Bangkok, on North Sathorn Road facing Lumphini Park. Book ahead and aim to arrive before sunset so you see the park in daylight and the city lights after. Hours and reservation policy are new and may change, so confirm both directly before you go.
+  - rooftop bar
+quickAnswer: Iris & Wild Iris is an Italian rooftop restaurant and bar on floors 29 and 30 of SO/ Bangkok at 2 North Sathorn Road, Si Lom, Bang Rak. The kitchen serves dishes to share, including grilled prawns and mussels in white wine, while Wild Iris has DJs every night. The hotel puts the walk from Lumphini MRT Station at about three minutes. Reserve through the hotel's restaurant booking links or contact the hotel directly.
 faq:
-  - q: Where exactly is Iris & Wild Iris in Bangkok?
-    a: It's on the 29th and 30th floors of the So/ Bangkok hotel on North Sathorn Road, at the Rama IV junction, looking straight over Lumphini Park.
-  - q: What is the nearest train station?
-    a: Lumphini station on the MRT Blue Line is the closest, a short walk away. Silom (MRT) and Sala Daeng (BTS Silom Line) are also walkable along the edge of the park.
-  - q: What is the best time to go?
-    a: Book for just before sunset, which in Bangkok falls around six to half past six all year. You'll see Lumphini Park in daylight and then the city lights coming on. November to February has the most reliable weather.
-  - q: Do I need a reservation, and is there a dress code?
-    a: It's one of 2026's buzziest openings, so booking is strongly advised, especially for a view table at sunset. Bangkok hotel rooftops commonly require smart casual dress, so check both the booking and dress policies with the venue before you go.
-  - q: How long should I plan to spend?
-    a: Allow about two hours for dinner, or around an hour for drinks around sunset. Add time before or after for a walk in Lumphini Park or a second stop in Silom.
+  - q: Where is Iris & Wild Iris in Bangkok?
+    a: On the 29th and 30th floors of SO/ Bangkok, at 2 North Sathorn Road in Si Lom, Bang Rak. The hotel estimates about three minutes on foot from Lumphini MRT Station.
+  - q: What can we order to share?
+    a: The Italian menu includes grilled prawns, mussels cooked in white wine, oven-baked Diavoletta and grilled steak.
+  - q: Does Wild Iris have a DJ every night?
+    a: Yes. The programme includes house, techno and electro, and the bar serves signature cocktails.
+  - q: When can I try the pasta finished in a cheese wheel?
+    a: It's part of Nonna's Brunch. The kitchen finishes the cacio e pepe in a wheel of Parmigiano.
+  - q: How do I reserve a table?
+    a: Use the restaurant booking links on SO/ Bangkok's website or contact the hotel directly.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/503264127_Y3cACDK_h8aM9HsC6h2hVEaAk4KVGlMnBf_9LatbMOI.jpg
@@ -29,65 +29,51 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-27'
+place:
+  id: ChIJUQdenN2Z4jARpfZYbRwuB7I
+  name: Iris & Wild Iris
+  address: 2 N Sathon Rd, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand
+  rating: 4.8
+  userRatingsTotal: 179
+  googleMapsUrl: https://maps.google.com/?cid=12828272763216656037&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 13.7261236
+  lng: 100.5433589
+  priceLevel: 3
+  phone: +66 2 624 0000
+  openingHours:
+    - 'Monday: 5:00 PM – 12:00 AM'
+    - 'Tuesday: 5:00 PM – 12:00 AM'
+    - 'Wednesday: 5:00 PM – 12:00 AM'
+    - 'Thursday: 5:00 PM – 12:00 AM'
+    - 'Friday: 5:00 PM – 1:00 AM'
+    - 'Saturday: 5:00 PM – 1:00 AM'
+    - 'Sunday: 5:00 PM – 12:00 AM'
 ---
-## Thirty Floors Above the Park
 
-Lumphini Park looks like a dark green carpet from up here. Iris & Wild Iris sits at the top of So/ Bangkok, across the 29th and 30th floors. The hotel stands at the corner where Rama IV Road meets North Sathorn Road, so the park lies directly below you, unblocked.
+At Iris & Wild Iris, a table of Italian dishes to share comes with a panoramic view of Bangkok. The rooftop occupies the 29th and 30th floors of SO/ Bangkok. If you stay for a cocktail after dinner, Wild Iris has a DJ every night.
 
-That view is the whole reason it's on this corner. Most Bangkok rooftops look out over more towers. This one looks over the biggest stretch of open green in central Bangkok, with the Silom and Sathorn skylines rising around its edges.
+## Italian dishes for the middle of the table
 
-It opened in 2026 and was quickly counted among the buzziest new high-rise openings of the year. The concept borrows from the Riviera, the stretch of Mediterranean coastline in southern France and Italy. You're in tropical Bangkok, with the slow, sunlit holiday mood of that coast.
+Chef Enrico Pantorno takes inspiration from the Italian Riviera. The dishes are designed for sharing, so you can mix oven-baked and grilled options.
 
-## Reading the Riviera Brief
+For a seafood spread, pair the grilled prawns with mussels cooked in white wine. If you'd like to mix seafood and meat, add a steak from the grill.
 
-"Riviera-inspired" is the official line, and it's a useful clue to what you're booking. It means a relaxed, coastal, European-leaning take on the rooftop. It is not a Thai street-food terrace or a thumping club deck.
+At Nonna's Brunch, the kitchen finishes the cacio e pepe in a wheel of Parmigiano.
 
-Check the venue's own channels for the menu, drinks list and prices before you go. What you can count on is the format:
+If you're planning a visit around the brunch, check which Saturday it falls on before you book. One listing describes it as a weekly affair, while the detailed schedule specifies the first Saturday of the month. It's worth confirming your date with SO/ Bangkok if you're coming especially for the pasta.
 
-- **Two floors, two names.** It's a restaurant and a bar spread over the 29th and 30th floors. You can come for a full dinner or for a drink with the view.
-- **A hotel setting.** You go up through So/ Bangkok, an established design hotel. Expect hotel-level service and hotel-style billing.
-- **A new venue.** Recently opened places adjust hours, menus and booking rules in their first months. What you read online last month may already be out of date.
+## Spritzes and DJ sets at Wild Iris
 
-## The Lumphini Hour
+The drinks menu includes spritzes, aperitivo cocktails and a selection of wines. Wild Iris also has a list of signature cocktails.
 
-Time your visit around dusk. Bangkok sits close to the equator, so the sun sets at roughly the same time all year, between six and half past six. That means a single booking can show you two views.
+Wild Iris hosts DJs every night, with sets featuring house, techno and electro.
 
-Arrive while it's still light. The park below gives you its lake, its tree canopy and its jogging paths, with the towers of Silom stacked along the southern side. As the light fades, the green turns black and the roads around it light up in lines of headlights.
+For a drink with a view, the 29th floor looks out over Lumpini Park. You can start with an aperitivo in the golden light before sunset. Among the names to look for on the music programme is Bangkok-based DJ Xinhh, who has an opening set at Wild Iris.
 
-Rama IV Road traces the park's southern edge and Wireless Road its eastern side. From 30 floors up you can follow the evening traffic around the whole rectangle. Go after dark and you get only the second half of that show.
+## Getting to the rooftop and booking
 
-## Getting Up There
+SO/ Bangkok is at 2 North Sathorn Road in Si Lom, in the Bang Rak district. The hotel estimates a walk of about three minutes from Lumphini MRT Station or about 15 minutes from Sala Daeng BTS Station.
 
-So/ Bangkok is easy to reach by rail, which matters in a city where evening traffic on Rama IV can stall a taxi for a long time.
-
-- **MRT Blue Line to Lumphini station.** This is the closest stop, at the Rama IV and Sathorn junction, just a short walk from the hotel.
-- **MRT Blue Line to Silom station, or BTS Silom Line to Sala Daeng.** These sit at the park's southwest corner. From there it's a walk along the park edge on Rama IV.
-- **Taxi or ride-hailing.** Ask for "So Sofitel" or "So Bangkok, North Sathorn". Drivers know the hotel better than the rooftop's name.
-
-Once you're inside, staff in the lobby will point you to the lifts for the upper floors. Leave a few minutes for this. Hotel lift lobbies get crowded around the start of dinner.
-
-## Booking, Billing and the Door
-
-Getting a good table here comes down to a few habits that are standard at Bangkok's hotel rooftops.
-
-- **Reserve, and ask for the view.** For a buzzy new opening, walk-ins at sunset are a gamble. When you book, ask for a seat facing Lumphini Park. Ask too whether the bar and the restaurant take separate reservations.
-- **Dress for a hotel rooftop.** Bangkok rooftops commonly enforce smart casual, and men in vests, sports shorts or flip-flops often get turned away. Confirm the policy when you book rather than learning it at the lift.
-- **Read the "++".** Thai hotel menus usually add a 10% service charge and 7% VAT on top of the listed prices. The final bill is higher than the menu suggests.
-- **Tipping is optional.** Since the service charge is already on the bill, nobody expects an extra tip. Leaving small change for good service is a kind gesture, not a requirement.
-- **Cards are fine.** Hotel venues in Bangkok take international credit cards as a matter of course.
-
-## When the Weather Turns
-
-Bangkok's rainy season runs roughly from May to October. It often brings heavy afternoon or evening storms that clear within an hour. Rooftops across the city close or move their outdoor sections during lightning, so plan for that.
-
-If you're booking in those months, ask what happens to your table in a storm and whether there's indoor seating. From November to February the air is drier and a little cooler. Those months are the easiest for a long evening at this height.
-
-## Before and After
-
-The building sits on one of the most useful corners of central Bangkok, so it's easy to build an evening around it.
-
-- **Lumphini Park itself.** Walk it before you go up. In the late afternoon you'll find joggers, outdoor exercise groups and the park's famous water monitor lizards around the lake. Then see the same paths from 30 floors up.
-- **Silom.** It's just across Rama IV Road and has a dense mix of restaurants and bars for a second stop. The Patpong night market is a short walk into the neighbourhood.
-- **Sathorn.** Head down North Sathorn Road and you'll find more hotel bars and dining in the office towers. It works if you'd rather keep the evening polished.
-
-Give the rooftop itself at least two hours if you're eating, or about an hour for drinks timed to the sunset. Before you go, check the venue's current hours and booking rules directly. For a place this new, both can still change.
+For a table, follow the restaurant booking links on the hotel's own website or get in touch with SO/ Bangkok directly.

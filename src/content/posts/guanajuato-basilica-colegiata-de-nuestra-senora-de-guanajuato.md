@@ -20,33 +20,26 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Colegiata_de_Nuestra_Se%C3%B1ora_de_Guanajuato,_Guanajuato..jpg"
 place:
-  id: "ChIJXVbq3wd0K4QRZwXhyWHM6Yg"
-  name: "Basílica Colegiata de Nuestra Señora de Guanajuato"
-  address: "C. Ponciano Aguilar 7, Zona Centro, 36000 Guanajuato, Gto., Mexico"
+  id: ChIJXVbq3wd0K4QRZwXhyWHM6Yg
+  name: Basílica Colegiata de Nuestra Señora de Guanajuato
+  address: C. Ponciano Aguilar 7, Zona Centro, 36000 Guanajuato, Gto., Mexico
   rating: 4.8
   userRatingsTotal: 2155
-  googleMapsUrl: "https://maps.google.com/?cid=9865641179102643559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9865641179102643559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 21.0164901
   lng: -101.25334370000002
-  phone: "+52 473 732 0314"
-  openingHours:
-    - "Monday: 9:30 AM – 4:00 PM"
-    - "Tuesday: 9:30 AM – 4:00 PM"
-    - "Wednesday: 9:30 AM – 4:00 PM"
-    - "Thursday: 9:30 AM – 4:00 PM"
-    - "Friday: 9:30 AM – 4:00 PM"
-    - "Saturday: 9:30 AM – 12:30 PM"
-    - "Sunday: Closed"
+  phone: +52 473 732 0314
+  hoursOmitted: the listing shows weekday office hours; the church itself is open daily
 tags:
   - "guanajuato"
   - "historic site"
-quickAnswer: The Basílica Colegiata de Nuestra Señora de Guanajuato stands on Plaza de la Paz in the Zona Centro of Guanajuato city, at C. Ponciano Aguilar 7, and is easy to reach on foot from Jardín de la Unión. It opens 9:30am–4pm Monday to Friday and 9:30am–12:30pm on Saturday, and Google shows Sunday as closed. Allow 20–40 minutes inside, and come for the wooden Virgin on the main altar, a statue believed to date from the 8th century.
+quickAnswer: The Basílica Colegiata de Nuestra Señora de Guanajuato stands on Plaza de la Paz in the Zona Centro of Guanajuato city, at C. Ponciano Aguilar 7, and is easy to reach on foot from Jardín de la Unión. It's open every day, Sunday included, from about 7am to 8pm. Allow 20–40 minutes inside, and come for the wooden Virgin on the main altar, a statue believed to date from the 8th century.
 faq:
   - q: Where exactly is the Basílica Colegiata de Nuestra Señora de Guanajuato?
     a: It is at C. Ponciano Aguilar 7, on the north side of Plaza de la Paz in Guanajuato's Zona Centro. That's a few minutes' walk west of Jardín de la Unión and Teatro Juárez along Avenida Juárez.
   - q: What are the opening hours?
-    a: Google lists 9:30am–4pm Monday to Friday and 9:30am–12:30pm on Saturday, with Sunday shown as closed. Mass times and feast days can change this, so check locally before you go.
+    a: The church is open every day from about 7am to 8pm, Sunday included. Mass times and feast days can change this, so check locally before you go.
   - q: How long should I spend inside?
     a: Allow about 20–40 minutes. That covers walking the nave, seeing the 8th-century Virgin on the high altar up close and looking at the side altars. Stay longer if a service is on.
   - q: Is there a dress code?
@@ -55,7 +48,7 @@ faq:
     a: Teatro Juárez, Jardín de la Unión, the steps of the Universidad de Guanajuato, the Templo de la Compañía de Jesús and the Callejón del Beso are all a short walk from Plaza de la Paz.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
 ## A yellow front on Plaza de la Paz
@@ -92,9 +85,9 @@ Leave the car behind. Most of central Guanajuato's traffic runs through undergro
 
 The street address is C. Ponciano Aguilar 7. If a map app tries to send you into a tunnel, give it "Plaza de la Paz" as the destination.
 
-## Timing around a short weekday window
+## Quiet mornings and August processions
 
-The posted hours are short, so plan around them. The doors open at 9:30am. They close at 4pm Monday to Friday and at 12:30pm on Saturday. Google lists Sunday as closed, which is unusual for a parish church. Don't plan a Sunday visit without checking first.
+The basilica is open every day, from about 7am to 8pm. On Sundays people come for mass, so pick another day if you want to walk around and look.
 
 Mass times and feast days can change what is open and when, so check with the basilica or the local tourist office before you build a day around it. A weekday morning gives you the most room. You won't be up against a closing time, and you can carry on to the museums nearby, which keep their own hours.
 

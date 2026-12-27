@@ -1,60 +1,39 @@
 ---
 lang: es
 slug: hong-kong-ankoma
-srcHash: '18b65ab8f13f'
+srcHash: '012249a719cc'
 title: 'Ankôma: dónde comer en Hong Kong'
-description: Ankôma es un restaurante de menú degustación en Hong Kong dirigido por Frankie Wong, ganador del Premio Michelin al Joven Chef 2025, que ahora ofrece un nuevo menú de 10 tiempos donde la técnica francesa se cruza con ingredientes japoneses y la memoria cantonesa.
-quickAnswer: 'Ankôma es un restaurante de menú degustación en Hong Kong dirigido por Frankie Wong, ganador del Premio Michelin al Joven Chef 2025, que ahora ofrece un nuevo menú de 10 tiempos donde la técnica francesa se cruza con ingredientes japoneses y la memoria cantonesa. El plato estrella es una bola de pescado al curry reinventada con mero en lugar del habitual pescado procesado, y hay además un nuevo programa de postres a cargo de la chef pastelera Tina Lam. Conviene reservar con antelación: un chef recién galardonado por Michelin y un menú recién lanzado son la combinación perfecta para agotar mesas rápido, y Ankôma aún no tiene un historial largo de disponibilidad que consultar.'
+description: Ankôma se trasladó a Causeway Bay, en Hong Kong, con 28 plazas y un menú de diez pases que reinterpretaba las bolas de pescado al curry.
+quickAnswer: Ankôma es un restaurante de cocina francojaponesa con menú degustación en la planta 16 de Cubus, en el 1 de Hoi Ping Road, Causeway Bay, Hong Kong. La estación de Causeway Bay queda a unos cinco minutos a pie. Al trasladarse desde Tsim Sha Tsui estrenó un comedor de 28 plazas con reservado y un menú de diez pases que incluía una bola de pescado al curry con mero y sepia. Puede reservar mediante el enlace del perfil oficial de Ankôma o llamar al +852 2981 1688 para hacer consultas.
 faq:
-  - q: ¿Dónde está ubicado Ankôma?
-    a: Está en Hong Kong; conviene confirmar el barrio exacto y la dirección al reservar, ya que se trata de un concepto recién inaugurado y los detalles todavía se están definiendo.
-  - q: ¿Es necesario reservar?
-    a: Sí. Con el chef Frankie Wong recién ganador del Premio Michelin al Joven Chef 2025 y el menú degustación recién estrenado, es probable que las mesas se agoten con bastante antelación.
-  - q: ¿Qué diferencia a este menú de otros menús degustación de la ciudad?
-    a: Combina la técnica francesa con ingredientes japoneses y toques cantoneses, sobre todo en una reinterpretación de la clásica bola de pescado al curry elaborada con mero, además de un nuevo programa de postres a cargo de la chef pastelera Tina Lam.
-  - q: ¿Cuánto dura la comida?
-    a: Un menú degustación de 10 tiempos con un cierre dedicado a la pastelería suele durar entre dos y tres horas; conviene planear la velada teniendo esto en cuenta.
-  - q: ¿Están confirmados los precios y los horarios?
-    a: No hay precios ni horarios específicos confirmados aquí, ya que el menú acaba de lanzarse; conviene consultar directamente con Ankôma antes de la visita para confirmar la información vigente.
+  - q: ¿Dónde está Ankôma en Hong Kong?
+    a: En la planta 16 de Cubus, en el 1 de Hoi Ping Road, Causeway Bay, a unos cinco minutos a pie de la estación de Causeway Bay. Antes estaba en Tsim Sha Tsui.
+  - q: ¿Cómo puedo contactar con el restaurante para reservar?
+    a: Llame al +852 2981 1688 para consultar la disponibilidad.
+  - q: ¿Cuántos pases tiene el menú?
+    a: Ankôma abrió el comedor de Causeway Bay con un menú degustación de diez pases. Los platos que se describen aquí pertenecen a ese menú de apertura.
+  - q: ¿La bola de pescado al curry lleva otros productos del mar?
+    a: Sí. El relleno mezcla recortes de mero con sepia y una de las salsas lleva almejas.
+  - q: ¿Hay un comedor privado?
+    a: Sí. El restaurante de Causeway Bay tiene 28 plazas en total y dispone de un reservado.
 ---
 
-Frankie Wong ya casi no necesita presentación. Se llevó el Premio Michelin al Joven Chef 2025 y, en lugar de quedarse ahí, acaba de estrenar un menú degustación de 10 tiempos completamente nuevo en Ankôma. Ese es el contexto que conviene tener claro antes de reservar: no se trata de un restaurante que vive de las rentas de un formato antiguo, sino de uno que se está reinventando activamente.
+La versión de la bola de pescado al curry de Ankôma empieza con los recortes que quedan al preparar un mero. En la cocina los mezclan con sepia hasta conseguir un relleno elástico y lo envuelven en un filete de pescado. Fue uno de los diez pases del menú con el que el restaurante celebró su traslado de Tsim Sha Tsui a Causeway Bay.
 
-## Lo que realmente hay en el plato
+## Dos salsas para la bola de pescado al curry
 
-Toda la propuesta de la cocina es un diálogo entre la técnica francesa y los ingredientes japoneses, con Hong Kong colándose por la puerta de atrás. El ejemplo más claro es una bola de pescado al curry elaborada con mero, en vez del pescado procesado y barato que se encuentra en cualquier puesto de la calle.
+El pescado se acompaña de dos salsas bien distintas. Una es la que se usaría para un salteado en un dai pai dong, uno de los puestos de comida de Hong Kong. La otra es una salsa francesa de curry con almejas. Ankôma presentó esta versión de la bola de pescado al curry en septiembre, al trasladarse del local de Tsim Sha Tsui, donde solo había asientos en la barra, a un comedor más amplio en Causeway Bay.
 
-Es un plato con el que cualquier local creció, comiéndolo de un vasito de papel, y aquí aparece reensamblado con un pescado de alta cocina y, evidentemente, mucho más tiempo de elaboración. Ese parece ser el registro de todo el menú: formas familiares con una sustancia mejorada.
+El menú de diez pases combinaba técnicas francesas y japonesas con la fermentación y la maduración en seco.
 
-La pastelería también es ahora una historia aparte. Tina Lam dirige aquí un nuevo programa de postres, algo que importa más de lo que parece: en un menú degustación de 10 tiempos, los últimos dos o tres platos suelen ser los que deciden si la comida se recuerda como una sucesión de buenos platos o como un recorrido completo y coherente.
+## Un ala rellena y un aro de merengue
 
-## Por qué vale la pena seguirle el rastro
+Otro plato reunía tres cortes de pollo de la variedad sanhuang, conocida como pollo de los tres amarillos. El ala se deshuesaba y se rellenaba con setas e hígado de pollo.
 
-A Hong Kong no le faltan menús degustación que persiguen la fusión franco-japonesa; a estas alturas es casi un estilo de la casa en toda la ciudad. Lo que distingue a Ankôma justo ahora es la combinación de buen momento y prestigio.
+Tina Lam se incorporó a Ankôma como la primera chef dedicada exclusivamente a la repostería. Su postre reunía en un aro crujiente de merengue una panna cotta de coco, gelatina de hojicha y sorbete de lichi y salvia. Estos platos pertenecían al menú de apertura de septiembre. En diciembre, Ankôma también ofreció un menú festivo, por lo que los platos pueden variar cuando visite el restaurante.
 
-Un chef recién salido de un premio Michelin, que estrena un menú reconstruido justo cuando incorpora a una nueva chef pastelera, es una alineación muy concreta y de vida corta. Restaurantes así suelen volverse interesantes de otra manera un año o dos después, una vez que el menú se ha asentado y las críticas se han puesto al día.
+## Cómo encontrar el comedor en Cubus
 
-## Reservar y qué confirmar primero
+La dirección es 1 Hoi Ping Road, Causeway Bay, Hong Kong. Desde la estación de Causeway Bay se tarda unos cinco minutos a pie hasta Cubus. Suba a la planta 16 del edificio.
 
-Ankôma es tan reciente, y el premio de Wong tan actual, que los detalles operativos cambian con rapidez. Conviene tratar como provisional cualquier información sobre horarios, turnos de mesa o precios hasta comprobarla directamente con el restaurante.
-
-Antes de ir:
-
-- Confirma los horarios de apertura vigentes y si se sirve almuerzo, no solo cena.
-- Reserva con antelación. Un chef recién premiado con un menú degustación recién lanzado es exactamente la combinación que llena un comedor pequeño con semanas de anticipación.
-- Pregunta al reservar si el formato de 10 tiempos es la única opción o si existe un menú más corto.
-- Consulta de antemano si hay alguna política para adaptaciones dietéticas; los menús degustación construidos alrededor de una proteína concreta, como el mero, pueden ser más difíciles de ajustar sobre la marcha.
-
-## Cómo leer el menú como un habitual
-
-Los menús degustación construidos según la lógica propia de un chef premian cierta contención por parte del comensal. En lugar de intentar adivinar los platos solo por el nombre, conviene preguntar al camarero qué ha cambiado más recientemente, ya que Wong parece tratar este menú como un documento vivo y no como una carta fija.
-
-Si el plato de la bola de pescado al curry te interesa especialmente, menciona que es la razón por la que reservaste. Las cocinas suelen hablar con más apertura sobre un plato insignia cuando saben que fue justamente lo que atrajo al comensal, y es posible obtener así más contexto sobre el origen del mero o la base de la salsa del que ofrece el propio texto del menú.
-
-El ritmo también importa. Una estructura de 10 tiempos con un programa de pastelería dedicado al final suele alargarse por diseño; conviene ir con la expectativa de una sesión propiamente de dos a tres horas, no de una cena rápida, y planificar en consecuencia lo que venga después de esa noche.
-
-## Cómo sacarle más partido a una primera visita
-
-Conviene ir con ganas de contraste, no de comida reconfortante. Todo el sentido de injertar la memoria de la comida callejera cantonesa sobre un emplatado francés está en la fricción entre ambos mundos, y esa fricción se disfruta más si no se espera un menú degustación convencional.
-
-Como se trata de un formato recién lanzado, vale la pena preguntar si se permite fotografiar los platos o si se entregan descripciones en la mesa; algunos restaurantes de menú degustación más nuevos solo imprimen la lista de platos al final de la comida, para mantener intacta la sorpresa. Es un detalle pequeño, pero conviene saberlo antes de encontrarse a mitad de un plato preguntándose qué es exactamente lo que se acaba de comer.
+En el local de Tsim Sha Tsui solo había plazas en la barra. El de Causeway Bay tiene 28 en total y cuenta con un comedor privado. Para consultar la disponibilidad de mesas, llame al +852 2981 1688.

@@ -118,7 +118,7 @@ This is one of the most visited single spots in Singapore, and it never closes, 
 
 If you want the statue without twenty strangers in your frame, go early, right as the sky is lightening but before breakfast tour buses unload. Early morning light also does something the statue can't manage at noon: it turns the water spout gold and softens the glare off the Marina Bay Sands glass.
 
-## The 9pm water-and-light rhythm
+## Watching Spectra from across the bay
 
 Come back after dark and the park changes character entirely. The Merlion is lit at night, and the Marina Bay Sands light and laser show, Spectra, runs from the opposite shore, visible clearly from the park's railing without paying for a rooftop bar seat.
 

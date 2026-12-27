@@ -97,7 +97,7 @@ Getting here is easy. The viewpoint is in town, on the rise above the harbour an
 
 Once at the top, you can see everything worth seeing from the paved viewing area within a few minutes. Plan on 30 minutes to an hour, or longer if you're waiting for the sun to set.
 
-## The 7am hill and the 5pm hill
+## Morning light on the bay, sunset crowds
 
 The place feels different depending on the hour. Google lists it as open 24 hours, so timing is up to you. Since it's an outdoor public space, it's still worth checking locally before a very late or very early visit.
 

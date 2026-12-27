@@ -111,7 +111,7 @@ The Chambers is in Cairns City, the compact grid of streets behind the Esplanade
 
 Cairns is hot and humid for much of the year, and the wet season runs roughly December to March. On those months the short walk counts, and a terrace table in the morning is more comfortable than one at midday.
 
-## After the 2pm close
+## On foot to the gallery and lagoon
 
 The kitchen shuts at 2pm, which leaves the whole afternoon free. These are all within walking distance:
 

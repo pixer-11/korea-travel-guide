@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-king-kong-hill
-srcHash: '81f4c8c04606'
+srcHash: 'b4ca4b1f13c7'
 title: 'King Kong Hill: guía de viaje del monte Bromo (4.7★)'
 description: 'Sobre Cemoro Lawang, la aldea asomada al borde de la caldera de Tengger en el monte Bromo, se alza King Kong Hill, un mirador al aire libre para ver el amanecer al que se llega a pie desde el pueblo, aún de noche, o en jeep. 4.7★ (3,989 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Sobre Cemoro Lawang, la aldea asomada al borde de la caldera de Tengger en el monte Bromo, se alza King Kong Hill, un mirador al aire libre para ver el amanecer al que se llega a pie desde el pueblo, aún de noche, o en jeep. Los fines de semana, la mayor afluencia se concentra entre las 7am y las 8am, justo después de que salga el sol. Si prefiere contemplar el mar de arena con más calma, vaya entre semana de 1pm a 3pm, o bien los fines de semana a cualquier hora a partir de las 12pm.
@@ -44,7 +44,7 @@ Se camina a la luz de la linterna frontal. El sendero es de tierra y en los mese
 
 ¿Prefiere no caminar? Las excursiones en jeep incluyen el mirador en su recorrido del amanecer, y los mototaxis del pueblo le dejarán cerca de la cumbre.
 
-## La vista sin las aglomeraciones de las 7am
+## Tardes tranquilas con vistas al mar de arena
 
 Aquí el momento elegido importa más que en casi cualquier otro punto del borde. Según la previsión de afluencia habitual de BestTime, el pico de los fines de semana se produce de **7am a 8am**. Es la hora que sigue al amanecer, cuando los grupos de los jeeps ya han hecho sus fotos y todo el mundo se pone en marcha a la vez.
 

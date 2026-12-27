@@ -135,7 +135,7 @@ There's a lakeside café inside the park, a straightforward spot for a coffee, a
 
 Don't expect a formal restaurant experience; this is a park café serving casual food to people mid-walk, not a sit-down meal. Bring a picnic if you want more control over food, since the lawns near the lake are wide open and shaded well enough for an afternoon spread.
 
-## The horse-racing quirk
+## A racecourse within the historic park
 
 Few first-time visitors expect it, but part of Parc Borély's grounds includes a hippodrome, the Marseille-Borély racecourse, laid out within the historic park boundaries. It's a leftover from the 19th-century expansion of the estate, when horse racing was folded into the leisure grounds alongside the gardens.
 

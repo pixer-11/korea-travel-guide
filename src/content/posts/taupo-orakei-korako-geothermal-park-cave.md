@@ -100,7 +100,7 @@ At the bottom lies a small, clear green pool. Its traditional name, Waiwhakaata,
 
 Allow about an hour to an hour and a half for the full loop with the cave. Add time for the café before or after.
 
-## Beating the 11am rush
+## An early ferry for quieter boardwalks
 
 Timing changes this place more than most. It's calmest between 8am and 10am, both on weekdays and at weekends. Arrive then and you'll often get the cave steps and the Golden Fleece viewpoints mostly to yourself.
 

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: mount-bromo-bromo-tengger-semeru-national-park
-srcHash: 'c076245edb88'
+srcHash: 'e6b022c80d17'
 title: '브로모 텡거 스메루 국립공원: 브로모산 여행 가이드'
 description: 브로모 텡거 스메루 국립공원(Bromo Tengger Semeru National Park)은 동자바(East Java)에 위치한 고원 화산 지대로, 광활한 회색 "모래 바다(Sea of Sand)" 위 전망대에서 연기가 피어오르는 브로모산(Mount Bromo)의 분화구 너머로 해돋이를 감상할 수 있는 곳입니다. 4.8★ (47,374개 리뷰). 방문객들의 후기, 운영 시간, 그리고 팁을 확인하세요.
 quickAnswer: 브로모 텡거 스메루 국립공원(Bromo Tengger Semeru National Park)은 동자바(East Java)에 위치한 고원 화산 지대로, 광활한 회색 "모래 바다(Sea of Sand)" 위 전망대에서 연기가 피어오르는 브로모산(Mount Bromo)의 분화구 너머로 해돋이를 감상할 수 있는 곳입니다. 대부분의 방문객은 새벽이 되기 전 체모로 라왕(Cemoro Lawang)이나 말랑(Malang)에서 지프 투어에 참여합니다. 온라인 입장권이 필요하며, 휴장일에는 일출을 보러 들어갈 수 없습니다. 가장 맑은 풍경을 보려면 건기인 4월부터 10월 사이에 방문하세요.
@@ -18,7 +18,7 @@ faq:
     a: 네, 이곳은 인도네시아에서 가장 많이 찾는 자연 명소 중 하나이며, 특히 프난자칸(Penanjakan) 전망대가 붐빕니다. 킹콩 힐(King Kong Hill)이나 세루니 포인트(Seruni Point)를 이용하면 비슷한 일출 풍경을 지프 혼잡 없이 즐길 수 있습니다.
 ---
 
-## 브로모가 사람들을 새벽 3시에 깨우는 이유
+## 브로모의 광활한 칼데라 위로 떠오르는 해
 
 무언가를 보기도 전에 추위부터 느껴집니다. 해발 2,700미터의 프난자칸(Penanjakan)이나 킹콩 힐(King Kong Hill)에서는 빌려 입은 재킷 사이로 파고드는 찬 공기 속에서 어둠을 견디며 기다려야 합니다.
 

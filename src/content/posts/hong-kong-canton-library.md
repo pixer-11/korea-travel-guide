@@ -1,25 +1,25 @@
 ---
 title: 'Canton Library: Where to Eat in Hong Kong'
-description: Canton Library is a modern-heritage Cantonese restaurant on the 29th floor of One Peking in Tsim Sha Tsui, Hong Kong, built around Lingnan flavours rather than the usual banquet-hall format.
+description: Canton Library serves southern Chinese cooking above Victoria Harbour in Hong Kong. Every table has a view, and bookings open 60 days ahead.
 country: Hong Kong
 region: Hong Kong
 category: restaurant
 pubDate: '2026-10-04'
 tags:
   - hong kong
-  - new & trending
-quickAnswer: Canton Library is a modern-heritage Cantonese restaurant on the 29th floor of One Peking in Tsim Sha Tsui, Hong Kong, built around Lingnan flavours rather than the usual banquet-hall format. It opened recently and is in demand, so book ahead and confirm current hours directly with the restaurant before you go.
+  - local restaurant
+quickAnswer: Canton Library is a southern Chinese restaurant on the 29th floor of One Peking, on Peking Road in Tsim Sha Tsui, Kowloon. The dining room looks out over Victoria Harbour, and the restaurant says every table has a view. The menu includes handmade dim sum, Chinese roasts and tea-based cocktails. Book on the restaurant's website or call 2982 0628 up to 60 days ahead.
 faq:
-  - q: Where exactly is Canton Library?
-    a: It is on the 29th floor of One Peking, the curved glass tower at 1 Peking Road in Tsim Sha Tsui, Kowloon. Take the lifts from the ground-floor lobby.
-  - q: What is the nearest MTR station?
-    a: Tsim Sha Tsui Station on the Tsuen Wan Line is a few minutes' walk away, and East Tsim Sha Tsui Station on the Tuen Ma Line is about as close. You can also take the Star Ferry from Central to the Tsim Sha Tsui pier and walk up Peking Road.
-  - q: Do I need a reservation?
-    a: Yes, book ahead, especially for weekend evenings. It opened recently and is popular, so reserve through the restaurant's official channels and confirm the current opening hours at the same time. Ask about a window table when you book.
-  - q: What kind of food does Canton Library serve?
-    a: Cantonese cooking with a focus on Lingnan flavours, the culinary tradition of Guangdong and Hong Kong, served in a modern setting instead of a traditional banquet hall. Check the restaurant's own channels for the current menu, since it is still new.
-  - q: What can I do nearby before or after dinner?
-    a: Walk down Peking Road to the harbourfront for the Clock Tower, the Hong Kong Cultural Centre and Avenue of Stars. Harbour City along Canton Road is close by if it rains.
+  - q: Do I need a window table at Canton Library?
+    a: The restaurant says every table has a view of Victoria Harbour. You can ask for a window seat if you particularly want to sit beside the glass.
+  - q: Can I choose individual dishes?
+    a: Yes. You can order à la carte or choose a set menu.
+  - q: How far ahead can I book?
+    a: Tables become available 60 days ahead. Use the booking link on the restaurant's website or call 2982 0628.
+  - q: What should I wear?
+    a: The restaurant asks for smart casual dress. Leave sportswear, beachwear and flip-flops at home.
+  - q: Which MTR exit should I take?
+    a: Take Exit L5 at Tsim Sha Tsui for the One Peking lobby. Allow about four minutes on foot from the station.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/335106644_jV8ie7tfjcu9ab9Dx-ZwahISFeJ4UClntjBtNNYmAMw.jpg
@@ -29,67 +29,49 @@ heroImage:
   focus:
     x: 50
     'y': 60
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
+place:
+  id: ChIJaz91WgQBBDQR5nI577v4cj4
+  name: The Canton Library
+  address: 29/F, One Peking, Peking Rd, Tsim Sha Tsui, Kowloon, Hong Kong
+  rating: 4.9
+  userRatingsTotal: 247
+  googleMapsUrl: https://maps.google.com/?cid=4499932463752639206&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 22.2960514
+  lng: 114.1699584
+  priceLevel: 4
+  phone: +852 2982 0628
+  openingHours:
+    - 'Monday: 5:30 PM – 12:00 AM'
+    - 'Tuesday: 5:30 PM – 12:00 AM'
+    - 'Wednesday: 5:30 PM – 12:00 AM'
+    - 'Thursday: 5:30 PM – 12:00 AM'
+    - 'Friday: 5:30 PM – 12:00 AM'
+    - 'Saturday: 12:00 – 3:00 PM, 5:30 PM – 12:00 AM'
+    - 'Sunday: 12:00 – 3:00 PM, 5:30 PM – 12:00 AM'
 ---
 
-## Twenty-nine floors above Peking Road
+The view over Victoria Harbour is part of the appeal of Canton Library even if you sit well back from the windows. The restaurant says you can see the harbour from every table in the main dining room. In September 2026, The Loop reported that Aqua Restaurant Group had opened the restaurant, known in Chinese as 粵嶺館.
 
-Your evening starts in a lift. One Peking is the curved glass tower at 1 Peking Road, at the harbour end of Tsim Sha Tsui. The street below is all luxury storefronts and tour groups heading for Harbour City.
+## Southern Chinese cooking on the 29th floor
 
-Canton Library sits on the 29th floor. Up there the noise of Kowloon drops away, and the dining room feels removed from the crush at street level. That height is part of the point. You come here for Cantonese cooking with some distance from the dim sum trolley and the banquet hall.
+Executive chef Junno Li heads the kitchen, with Leung Kwok-wa in charge of dim sum. The restaurant takes its inspiration from southern China, and the regular menu gives you a choice of handmade dim sum, the kitchen's own selection of roasts and dishes cooked in the wok.
 
-## What "modern-heritage" means on the plate
+You can order à la carte or choose a set menu. The restaurant also caters for private celebrations and offers multicourse dinners.
 
-The restaurant describes its focus as Lingnan cuisine. Lingnan is the old name for the region south of the Nanling Mountains, covering Guangdong and Hong Kong. It is the home of Cantonese cooking in its widest sense.
+## Dumplings with a surprise inside
 
-That tradition values a few things above all:
+The opening menu, described in a September 2026 report, included several unusual takes on familiar dishes. One dumpling had wonton noodles inside it. Another was a soup dumpling filled with Buddha Jumps Over the Wall. The selection also included pan-fried Dama Zhan buns.
 
-- Freshness, especially in seafood and vegetables
-- *Wok hei*, the smoky "breath of the wok" from very high heat
-- Long-simmered soups and careful roasting
-- Restraint with seasoning, so the main ingredient leads
+Two of the opening dishes outside the dim sum selection were a Chiu Chow preparation of sea cucumber, served cold in a seasoned master stock, and a Spanish red prawn paired with steamed egg white.
 
-Canton Library takes that heritage and serves it in a modern setting. It is not built around round tables and twelve-course wedding menus. Expect a format closer to a contemporary restaurant, where you choose what to eat rather than working through a set banquet. The menu changes and is still settling in, so check the restaurant's own channels for current dishes.
+## Tea in the cocktail glass
 
-## Getting to One Peking
+Tea turns up at the bar too. The cocktail list includes an Oolong Old Fashioned, an Osmanthus Fizz and two drinks called Chrysanthemum and Lap Sang.
 
-The walk is short and easy to find:
+## Booking and finding the lobby
 
-- **MTR:** Tsim Sha Tsui Station (Tsuen Wan Line) is a few minutes away on foot. East Tsim Sha Tsui Station (Tuen Ma Line) is a similar distance.
-- **Star Ferry:** Ride across from Central and you land at Tsim Sha Tsui pier, a short stroll from Peking Road. At night this is the best way to arrive.
-- **Taxi:** Say "One Peking, Peking Road, Tsim Sha Tsui". Most drivers know the tower by name.
+Reservations open 60 days ahead. Book through SevenRooms using the link on the restaurant's website or call 2982 0628. For a group meal, private dining or the whole restaurant to yourselves, contact the events team. The dress code is smart casual, so avoid sportswear, beachwear and flip-flops.
 
-Enter through the ground-floor lobby and take the lifts to 29. The lobby staff can point you to the right bank of lifts if you are unsure.
-
-## Booking, paying and ordering
-
-Treat a reservation as essential. A new restaurant on a high floor of a famous tower draws curious diners quickly. Walk-ins on a Friday or Saturday night are a gamble. Book through the restaurant's official channels and confirm opening hours at the same time, since a recent opening may still adjust its schedule.
-
-When you book, ask about window seating. One Peking faces Victoria Harbour, and a table with a view is worth requesting early.
-
-Paying works the Hong Kong way:
-
-- Most sit-down restaurants of this level add a service charge to the bill, so check the total before tipping anything extra.
-- Credit cards are standard; ask on arrival if you plan to use a specific one.
-- Leaving loose change on top is a small courtesy, not an expectation.
-
-Cantonese meals are shared. Dishes go in the middle and everyone takes from them, so order as a table rather than one plate each. Tea arrives early. If your pot runs dry, leave the lid propped open or set on its side, and staff will refill it. When someone pours tea for you, tap two fingers on the table as a quiet thank-you.
-
-## Before and after dinner
-
-Tsim Sha Tsui gives you a full evening around the meal. The harbourfront promenade sits right at the bottom of Peking Road. From there you can reach these spots on foot:
-
-- **The Clock Tower**, the red-brick and granite remnant of the old Kowloon-Canton Railway terminus
-- **Hong Kong Cultural Centre**, with its sloping, windowless tiled walls
-- **Avenue of Stars**, the waterfront walkway facing Hong Kong Island's skyline
-- **Harbour City**, the giant mall along Canton Road, for a wet-weather alternative
-
-The skyline's nightly light show, *A Symphony of Lights*, ended for good on 18 November 2026. The towers across the harbour still light up after dark, so save a few minutes for the railing before or after dinner.
-
-## Who will get the most out of it
-
-Canton Library suits people who already know Cantonese food and want to see it treated with care in a modern room. It also works for first-time visitors who want one polished Cantonese dinner instead of a noisy dim sum hall.
-
-Allow around two hours for a relaxed dinner, longer if you add the waterfront walk. Dress smart-casual. It is a tower-top dining room, not a cha chaan teng.
-
-If you are after cheap noodles or a quick bowl of wonton, head elsewhere in Kowloon. This is a place to sit down, share a table of dishes and take your time.
+The address is One Peking on Peking Road in Tsim Sha Tsui, Kowloon. It's about four minutes on foot from Tsim Sha Tsui MTR station. Exit L5 takes you into the building's lobby, where you can head up to the 29th floor.

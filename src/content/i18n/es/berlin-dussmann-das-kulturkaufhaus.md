@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-dussmann-das-kulturkaufhaus
-srcHash: 'aa44e3a0c7f9'
+srcHash: 'c901a0a767bd'
 title: 'Dussmann das KulturKaufhaus: guía de viaje de Berlín (4.8★)'
 description: En el número 90 de Friedrichstraße, en el distrito berlinés de Mitte y a pocos pasos de la estación S+U Friedrichstraße, Dussmann das KulturKaufhaus reparte libros, música y cine en varias plantas. Con 4.8★ (22,930 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: Dussmann das KulturKaufhaus es una gran tienda de libros, música y cine repartida en varias plantas. Se encuentra en Friedrichstraße 90, en el distrito berlinés de Mitte, a pocos pasos de la estación S+U Friedrichstraße. Abre de lunes a viernes hasta medianoche, y la hora más tranquila para visitarla es entre las 9 a. m. y las 10 a. m. de los días laborables. Conviene evitar los fines de semana entre las 11 a. m. y las 9 p. m., cuando suele registrar la mayor afluencia.
@@ -30,7 +30,7 @@ Hay un detalle que la distingue de cualquier otra gran librería. En una de las 
 
 Obsérvelo primero desde abajo y vuelva a mirarlo desde cada planta mientras sube por las escaleras mecánicas. A medida que se asciende, la textura de las plantas va cambiando. Es la única vista del edificio que hace que la gente se detenga a sacar fotos, así que concédale un minuto antes de perderse entre las estanterías.
 
-## Medianoche en Friedrichstraße
+## Entre libros en Friedrichstraße después del espectáculo
 
 El horario es la gran peculiaridad de este edificio. Abre de lunes a viernes de 9 a. m. a medianoche, y los sábados de 9 a. m. a 11:30 p. m. El domingo la jornada es más corta, de 1 p. m. a 8 p. m., algo nada desdeñable en un país donde la mayoría de los comercios permanecen cerrados todo el domingo.
 

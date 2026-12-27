@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cancun-mumma-rooftop-bar
-srcHash: 'bece505d4b9d'
+srcHash: 'a70586a76cda'
 title: MUMMA Rooftop Bar：坎昆旅行指南（4.6★）
 description: MUMMA Rooftop Bar位于坎昆市中心（El Centro）Avenida Carlos Nader街上Nomads Hotel, Hostel & Rooftop Pool的三楼，是一家价位中等的屋顶酒吧兼烧烤餐厅，离酒店区相当远。评分4.6★（1,250条评价），本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: MUMMA Rooftop Bar是一家价位中等的屋顶酒吧兼烧烤餐厅，开在坎昆市中心（El Centro）Avenida Carlos Nader街上Nomads Hotel, Hostel & Rooftop Pool的三楼，离酒店区相当远。周末上午11点至下午5点最清静，晚上8点至11点人最多。周日至周三营业到凌晨2点，周四至周六营业到凌晨3点。
@@ -32,7 +32,7 @@ faq:
 - **从机场出发**：乘ADO大巴到图卢姆大道上的市中心ADO汽车站，再打车一小段就到酒店。
 - **夜间前往**：打车最方便。坎昆的出租车一般不打表，上车前务必先谈好价钱。
 
-## 周末上午11点至下午5点：最清静的时段
+## 在天台悠闲吃午餐
 
 这里每天上午11点开门。所以MUMMA不仅是夜生活去处，白天同样可以来坐坐，这个特点值得在安排行程时好好利用。
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-ueno-park
-srcHash: 'fe29eb62021b'
+srcHash: 'b2ac6f5ac078'
 title: 'Parque de Ueno: guía de viaje de Tokio (4,4★)'
 description: 'El parque de Ueno, en el distrito de Taito (Tokio), abre todos los días de 5:00 a 23:00 y reúne en un solo espacio verde la mayor concentración de museos de la ciudad, un zoológico y un estanque con alquiler de barcas. 4,4★ (35.708 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El parque de Ueno, en el distrito de Taito (Tokio), abre todos los días de 5:00 a 23:00 y reúne en un solo espacio verde la mayor concentración de museos de la ciudad, un zoológico y un estanque con alquiler de barcas. Las horas más tranquilas son las primeras de la mañana, hasta eso de las 7:00, tanto entre semana como en fin de semana; la afluencia de fin de semana se concentra entre las 10:00 y las 18:00, sobre todo bajo los cerezos a finales de marzo y principios de abril. Calcule medio día si combina el parque con la visita a un solo museo, y un día completo si además quiere ver el zoológico. El zoológico de Ueno ya no tiene pandas gigantes: los dos últimos salieron hacia China el 27 de enero de 2026.'
@@ -66,7 +66,7 @@ Conviene ir por la mañana. En diciembre de 2026, los gorilas dejan de verse a l
 
 Para ver de cerca la pagoda de cinco pisos del antiguo templo Kan'ei-ji ya no hace falta la entrada del zoológico. Desde el 7 de octubre de 2026 se accede por el camino que lleva al santuario Ueno Toshogu, los mismos días y a las mismas horas en que abre el zoológico.
 
-## Cómo evitar la avalancha de fin de semana entre las 10:00 y las 18:00
+## Primero el zoo y después los museos
 
 El patrón de afluencia del parque es bastante constante: los fines de semana se mantienen relativamente tranquilos desde las 7 de la mañana, hasta que la afluencia alcanza su máximo entre las 10:00 y las 18:00, cuando los senderos, las explanadas de los museos y el embarcadero del estanque están todos al límite de su capacidad. Los días laborables siguen un patrón similar, aunque con un pico más suave.
 

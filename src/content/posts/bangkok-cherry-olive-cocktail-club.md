@@ -1,25 +1,25 @@
 ---
 title: 'Cherry Olive Cocktail Club: Bangkok Travel Guide'
-description: Cherry Olive Cocktail Club is a new cocktail bar on Convent Road in Bangkok's Silom district, a short walk from BTS Sala Daeng and MRT Si Lom.
+description: Cherry Olive Cocktail Club in Bangkok divides its 20 cocktails between modern creations and classics, with seats at a long bar and on a mezzanine.
 country: Thailand
 region: Bangkok
 category: trendy
 pubDate: '2026-10-04'
 tags:
   - bangkok
-  - new & trending
-quickAnswer: Cherry Olive Cocktail Club is a new cocktail bar on Convent Road in Bangkok's Silom district, a short walk from BTS Sala Daeng and MRT Si Lom. It's split into two concepts, Cherry and Olive, under one retro, rose-gold marble design, and it won Best New Bar at the 2026 B.A.D. Awards. Check the bar's official channels for opening hours and booking policy before you go.
+  - cocktail bar
+quickAnswer: Cherry Olive Cocktail Club is a bar at 10 Convent Road, Si Lom, Bang Rak, Bangkok, about three minutes on foot from Sala Daeng BTS Station. Its 20 cocktails share one menu called YOURS, with modern drinks under Cherry and classics under Olive. For a seat, choose between the long bar downstairs and a smaller mezzanine with sofas and bar seating.
 faq:
-  - q: Where is Cherry Olive Cocktail Club in Bangkok?
-    a: On Convent Road in the Silom district, the street linking Silom Road and Sathorn Road. The nearest stations are BTS Sala Daeng (Silom Line) and MRT Si Lom (Blue Line).
-  - q: Do I need a reservation?
-    a: It's safest to book. The bar is new and won Best New Bar at the 2026 B.A.D. Awards, so demand is high. Check its official social channels for the current booking method and hours.
+  - q: Where is Cherry Olive Cocktail Club?
+    a: At 10 Convent Road in Si Lom, Bang Rak, Bangkok. Sala Daeng BTS Station is about three minutes away on foot.
   - q: What's the difference between Cherry and Olive?
-    a: They are two separate concepts under one roof, sharing a retro, rose-gold marble design. You can try both in one evening.
-  - q: Is there a dress code?
-    a: Smart-casual is the safe choice for a polished Silom cocktail bar. Leave beachwear and flip-flops at the hotel, and bring ID, since Thailand's drinking age is 20.
-  - q: What else is nearby?
-    a: Lumphini Park is across Rama IV Road, Patpong's night market is a short walk up Silom Road, and Sala Daeng has plenty more bars for later in the night.
+    a: They're two sections of the same 20-cocktail menu. Cherry is for modern creations and Olive for drinks in a classic style.
+  - q: Which cocktail comes with an ice lolly?
+    a: Good Old Days, on the Cherry side. The idea behind it is to bring back memories of childhood.
+  - q: What should I try if I like whisky?
+    a: Look for Nostalgic on the Olive side. It pairs whisky with flavours inspired by breakfast cereal.
+  - q: Is there somewhere to sit away from the main counter?
+    a: Yes. A staircase leads to a smaller mezzanine with sofas as well as seats at the bar.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/1497197_uvPX0VAtQuyJPBPJBXLHi6G7TZDX2pF8cqPPCtRifZM.jpg
@@ -29,40 +29,49 @@ heroImage:
   focus:
     x: 45
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJXYrKuqqf4jARXVzllGywpCU
+  name: Cherry Olive Cocktail Club
+  address: 10 Convent Rd, Si Lom, Khet Bang Rak, Krung Thep Maha Nakhon 10500, Thailand
+  rating: 4.8
+  userRatingsTotal: 115
+  googleMapsUrl: https://maps.google.com/?cid=2712486855984897117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 13.7271606
+  lng: 100.53331639999999
+  priceLevel: 3
+  phone: +66 92 663 9462
+  openingHours:
+    - 'Monday: 6:00 PM – 1:00 AM'
+    - 'Tuesday: 6:00 PM – 1:00 AM'
+    - 'Wednesday: 6:00 PM – 1:00 AM'
+    - 'Thursday: 6:00 PM – 1:00 AM'
+    - 'Friday: 6:00 PM – 1:00 AM'
+    - 'Saturday: 6:00 PM – 1:00 AM'
+    - 'Sunday: 6:00 PM – 1:00 AM'
 ---
 
-## Two bars, one marble shell
+Two drinks at Cherry Olive Cocktail Club take the same idea, a taste of childhood, in different directions. One arrives with an ice lolly. The other combines whisky with flavours reminiscent of breakfast cereal.
 
-The name tells you how it's built. Cherry Olive Cocktail Club is two concepts, Cherry and Olive, under one roof. Each half takes its name from a classic cocktail garnish, and the room is finished in retro rose-gold and marble, so it reads more like a polished lounge than a dive.
+## Cherry and Olive on one menu
 
-The bar comes from Supawit "Palm" Muttarattana. It opened recently and was named Best New Bar at the 2026 B.A.D. Awards. A win like that brings attention quickly, so expect a busy room rather than a quiet one.
+The bar calls its signature menu YOURS. Its 20 cocktails are split between modern creations under Cherry and classics under Olive.
 
-## Finding Convent Road
+The names come from two popular cocktail garnishes. Think of the cherry and the olive as a way to find your bearings on the list. If you and a friend have different tastes, you can each pick a side without having to settle on the same style of cocktail.
 
-Convent Road is a short, leafy street linking Silom Road and Sathorn Road. It takes its name from the Catholic institutions that have lined it for over a century. Saint Joseph Convent school and the Anglican Christ Church both sit along it.
+Good Old Days is the Cherry drink with the ice lolly. For another taste of childhood, try Nostalgic under Olive. It combines whisky with cereal flavours.
 
-Transit options:
-- **BTS Sala Daeng** (Silom Line): the closest Skytrain stop, at the Silom Road end.
-- **MRT Si Lom** (Blue Line): connected to Sala Daeng by a walkway, and handy if you're coming from Sukhumvit or Hua Lamphong.
-- **Taxi or Grab**: Sathorn Road traffic backs up badly in the evening, so taking the train and walking is usually faster.
+## The bartenders behind the list
 
-From either station you reach Convent Road's mouth on Silom on foot. Lumphini Park is just across Rama IV Road if you want a walk before dark.
+Supawit ‘Palm’ Muttarattana, who co-founded Dry Wave Cocktail Studio, leads the project. His fellow founders at Cherry Olive are Chanond Purananda and Chanchai Rodbamrung.
 
-## Booking, paying and the house rules
+Head bartender Thanat ‘Kem’ Suttirak won the Thai edition of Diageo World Class in 2024. Cherry Olive itself took the Best New Bar prize at the 2026 B.A.D. Awards, announced on 6 October.
 
-You can't count on walking in, so book ahead. The bar is new and award-winning, which makes it unwise to assume a walk-in table on a Friday. Confirm current hours and reservations through its official social media before heading out. New bars often change both in their first year.
+## A long counter and a smaller mezzanine
 
-How Bangkok cocktail bars generally work:
-- **Prices are often "++"**: a service charge and VAT are added on top of menu prices, so the total on the bill will be higher than the listed figure. Check the menu's small print.
-- **Tipping**: because service is usually already on the bill, extra tipping is optional. Leaving the small change is a common courtesy.
-- **Cards**: upscale bars in Silom typically take cards, but carry some baht as a backup.
-- **ID**: the legal drinking age in Thailand is 20, so bring your passport or a photo copy if you look young.
-- **Dress**: smart-casual suits the marble-and-rose-gold room. Beachwear and flip-flops look out of place.
+Downstairs, the main feature is a long bar lined with leather-upholstered stools. If you'd prefer a sofa, take the stairs to the smaller mezzanine. There are bar seats up there too, so you can sit at a counter on either level.
 
-Check the calendar before you plan a night out. Thailand bans alcohol sales on major Buddhist holidays such as Makha Bucha, Visakha Bucha and Asanha Bucha, and on election days. Bars either close or serve only soft drinks.
+The club is at 10 Convent Road in Si Lom, in Bangkok's Bang Rak district. From Sala Daeng BTS Station, it's about three minutes on foot.
 
-## Building a night around it
-
-Silom makes a bar crawl easy. Have dinner along Silom or Sathorn first. Then walk over and work through both halves: start in one concept, move to the other, and compare how each uses the same retro design.
-
-Afterwards, the Sala Daeng area has plenty more late-night bars, and Patpong's night market is a few minutes' walk up Silom Road. The BTS and MRT stop running around midnight, so if you stay late, plan on a metered taxi or a ride-hail app to get home.
+If you're travelling on the MRT Blue Line, get off at Si Lom Station and allow about eight minutes for the walk.

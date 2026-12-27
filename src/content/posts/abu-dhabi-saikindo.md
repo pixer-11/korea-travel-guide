@@ -1,74 +1,69 @@
 ---
 title: 'Saikindō: Abu Dhabi Travel Guide'
-description: Saikindō is a new Japanese-inspired listening bar inside the Four Seasons Hotel Abu Dhabi on Al Maryah Island, pairing a vinyl-bar sound system and music-themed cocktails with an intimate robata dining room.
+description: Saikindō is a vinyl listening bar at Four Seasons Abu Dhabi. The lounge is walk-in only, while the concealed Robata Room accepts bookings.
 country: United Arab Emirates
 region: Abu Dhabi
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - abu dhabi
-  - new & trending
-quickAnswer: Saikindō is a new Japanese-inspired listening bar inside the Four Seasons Hotel Abu Dhabi on Al Maryah Island, pairing a vinyl-bar sound system and music-themed cocktails with an intimate robata dining room. Go for a late dinner or after-dinner drinks, and confirm opening hours and reserve before you travel, since it has only just opened.
+  - listening bar
+quickAnswer: Saikindō is a hi-fi listening bar inside Four Seasons Hotel Abu Dhabi on Abu Dhabi Global Market Street, Al Maryah Island. The lounge pairs vinyl records with cocktails and seats guests in order of arrival. Only the concealed Robata Room, which serves yakitori, takes reservations. Families dining there should check the age cut-off at 7:30pm.
 faq:
-  - q: Where exactly is Saikindō?
-    a: It is inside the Four Seasons Hotel Abu Dhabi on Al Maryah Island, the financial district next to The Galleria Al Maryah Island mall. Take a taxi, Careem or Uber to the hotel and ask the lobby staff to direct you.
-  - q: Do I need a reservation?
-    a: Booking is strongly advised, especially for the intimate robata dining room. Saikindō has only just opened, so confirm current hours and reservation policy with the Four Seasons Abu Dhabi before you go.
-  - q: What is a listening bar?
-    a: It is a bar built around a high-quality sound system and vinyl records, a format that grew up in Japan. The music is the focus, so expect conversation at a low volume rather than a club atmosphere.
-  - q: Is there a dress code or age limit?
-    a: Smart casual is the safe choice for a five-star hotel bar in Abu Dhabi. The legal drinking age is 21, so bring your passport or Emirates ID.
-  - q: How long should I plan to spend?
-    a: Allow two to three hours for dinner at the robata followed by drinks in the bar. For just a cocktail and some records, about an hour is enough.
+  - q: Can I book a table at Saikindō?
+    a: Only in the Robata Room. The bar and listening lounge seat people in order of arrival.
+  - q: Can children eat in the Robata Room?
+    a: Children aged six and over can dine with their families until 7:30pm. After that, diners must be at least 16.
+  - q: Is it quiet enough for conversation?
+    a: Don't count on a quiet evening. There are dedicated DJ nights on Fridays and Saturdays, and beverage director Marco Corallo leads the Thursday sessions.
+  - q: What can I drink besides a classic whisky highball?
+    a: The highballs also feature flavours such as genmaicha, olive, watermelon and shiso.
+  - q: What food is there besides yakitori?
+    a: Options include a Kobe sirloin cutlet sandwich with fresh wasabi and a sukiyaki-style sirloin skewer with egg yolk sauce and seared spring onion.
 aiGenerated: true
 photoless: true
+updatedDate: '2026-12-27'
+place:
+  id: ChIJM1W-nhBnXj4RjatWp8DYAEU
+  name: Saikindō
+  address: Abu Dhabi Global Market - Second St - Al Maryah Island - MI1 - Abu Dhabi - United Arab Emirates
+  rating: 4.4
+  userRatingsTotal: 91
+  googleMapsUrl: https://maps.google.com/?cid=4972212310569823117&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 24.5027875
+  lng: 54.3877745
+  phone: +971 2 333 2222
+  openingHours:
+    - 'Monday: 5:00 PM – 1:00 AM'
+    - 'Tuesday: 5:00 PM – 1:00 AM'
+    - 'Wednesday: 5:00 PM – 1:00 AM'
+    - 'Thursday: 5:00 PM – 2:00 AM'
+    - 'Friday: 5:00 PM – 2:00 AM'
+    - 'Saturday: 5:00 PM – 2:00 AM'
+    - 'Sunday: 5:00 PM – 1:00 AM'
 ---
-## A record bar on the business island
 
-Abu Dhabi's newest late-night room is all about sound. Saikindō sits inside the Four Seasons Hotel Abu Dhabi, on Al Maryah Island, the financial district across a short channel from the main island. By day this is a place of glass towers and lanyards. After dark, Saikindō turns part of the hotel into a listening bar.
+A collection of vinyl records and an analogue sound system occupy centre stage at Saikindō. Tucked inside the listening bar is a second room where you can watch skewers being prepared. Which room you want determines how you get a seat.
 
-The idea comes from Japan. There, small bars and jazz cafés built their reputation on high-end speakers and record collections, where the music came first and the room was tuned around it. Saikindō takes that approach and adds two more things: cocktails built around musical themes, and a robata dining space for a proper dinner.
+## The lounge or the Robata Room
 
-## What the listening-bar format means for your night
+The bar and lounge work on a first-come, first-served basis. If you're coming for cocktails and records, go straight there. Reservations are exclusively for the Robata Room, the concealed dining space serving yakitori, or Japanese grilled chicken skewers.
 
-A listening bar is not a club. The sound system is the centrepiece, and vinyl sets the pace of the evening. Expect a room designed for hearing records clearly rather than shouting over them.
+Children aged six and over can eat with their families in the Robata Room until 7:30pm. After that, the minimum age is 16. Plan the meal around that cut-off if anyone in your party is between six and 15.
 
-That shapes how the evening goes. People come to talk at a low volume, sip something considered and let a record play out. If you want a dance floor, this is the wrong address. If you want a drink where the music actually gets heard, it is the right one.
+## Vinyl, DJs and highballs
 
-The cocktail list leans into the music theme. Ask the bartender to walk you through the menu. In a bar like this, that conversation is part of the point.
+There's a Japanese highball programme every day in the early evening. Besides the classic whisky highball, the bar serves versions flavoured with genmaicha (green tea with roasted rice), olive, watermelon or shiso.
 
-## Dinner at the robata
+Beverage director Marco Corallo leads the Thursday sessions. Fridays and Saturdays have dedicated DJ nights, so a listening bar here doesn't necessarily mean a quiet place to talk. Four Seasons lists Saikindō as the 2026 Best Bar Design Award winner at The World's 50 Best Bars.
 
-The second half of Saikindō is a small robata dining room. Robata is the Japanese style of grilling over charcoal, traditionally with the cooks working in front of guests. It suits a long evening: small plates arrive as they come off the grill, and you order a few at a time.
+## Skewers and a Kobe beef sandwich
 
-The setting is described as intimate, so think of a compact room rather than a hotel ballroom restaurant. That makes booking more important, especially for dinner. A sensible plan is to eat at the robata first, then move to the bar for records and a final drink.
+Chef Slamet Wahyudi prepares skewers and other dishes in view of diners. The sukiyaki-style sirloin skewer comes with an egg yolk sauce and spring onion seared with a torch.
 
-## Getting to Al Maryah Island
+For a different take on sirloin, there's a Kobe beef cutlet sandwich. The kitchen pairs the beef with a sharp katsu sauce, then adds fresh wasabi and a dusting of gold powder.
 
-Abu Dhabi has no metro, so you will arrive by car. The usual options are:
+## Finding the bar
 
-- **Taxi:** the official cream-coloured Abu Dhabi taxis are easy to find, and hotel staff can call one for the ride home.
-- **Ride-hailing:** Careem and Uber both operate in the city; enter "Four Seasons Hotel Abu Dhabi at Al Maryah Island".
-- **Driving:** the hotel has valet at the entrance.
-
-The hotel stands next to The Galleria Al Maryah Island mall and the waterfront promenade. That makes an early-evening walk along the water, or dinner beforehand at the Galleria, an easy warm-up. Ask the hotel lobby team to point you to Saikindō once you arrive.
-
-## Booking, dress and paying at Saikindō
-
-Treat this as a reserved evening, not a walk-in. Saikindō is newly opened, and hours and booking policies at new venues often shift in the first months. Check the Four Seasons Abu Dhabi website or call the hotel before you go, and book the robata if you want dinner.
-
-A few practical points for a hotel bar in Abu Dhabi:
-
-- **Age:** the legal drinking age in Abu Dhabi is 21. Carry your passport or Emirates ID, because staff can ask.
-- **Dress:** smart casual is the norm at five-star hotel bars here. Collared shirts and closed shoes are the safe call; beachwear is not.
-- **Paying:** cards and contactless payment are accepted almost everywhere in the city's hotels.
-- **Tipping:** many UAE hotel bills already include a service charge. Read the bill first, and add a little extra only if service stood out.
-- **Volume:** in a listening bar, keep phone calls outside and conversation low while the record plays.
-
-Do not drive after drinking. The UAE has a zero-tolerance limit for drink-driving, and penalties are severe. Order a taxi or Careem instead.
-
-## Who it suits
-
-Saikindō is aimed at people who care about the details of an evening. Music lovers will want to see how the room is tuned. Couples will appreciate a small dining space and a bar where you can hear each other. Business travellers staying on Al Maryah Island get a destination without leaving the building.
-
-Come later in the evening, when the island quiets down and the bar is doing what it was built to do. Allow two to three hours for dinner and drinks. If you are only stopping in, a single drink is enough to get a feel for the room.
+Head for Four Seasons Hotel Abu Dhabi on Abu Dhabi Global Market Street, on Al Maryah Island. Saikindō is inside the hotel.

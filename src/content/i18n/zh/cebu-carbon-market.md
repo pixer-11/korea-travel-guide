@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cebu-carbon-market
-srcHash: '50e5468c8c73'
+srcHash: '3df2d5287b4d'
 title: 卡尔邦市场（Carbon Market）：宿务旅行指南（4.2★）
 description: 卡尔邦市场（Carbon Market）是宿务市历史最悠久、规模最大的露天市场，坐落于市中心的布里奥内斯街（M. C. Briones Street），距离哥伦街（Colon Street）和圣婴大教堂（Basilica del Santo Niño）不远，步行即达。4.2★（7,582条点评）。游客怎么说、营业时间和实用建议，一次看懂。
 quickAnswer: 卡尔邦市场（Carbon Market）是宿务市历史最悠久、规模最大的露天市场，位于市中心的布里奥内斯街（M. C. Briones Street），从哥伦街（Colon Street）和圣婴大教堂（Basilica del Santo Niño）步行即可到达。建议上午前往，出发前务必先确认当天的营业时间：周五10:30就会关门，周六则是下午3:30打烊。周末下午3点到7点人潮最为拥挤，最好避开这个时间段。
@@ -18,7 +18,7 @@ faq:
     a: 几乎不接受。建议携带小面额的比索纸币和硬币，并主动问一句“Pila?”（多少钱？），因为大多数商品都不标价。
 ---
 
-## 从午夜就开始摆摊
+## 高山蔬菜与冰鲜海产
 
 卡尔邦市场（Carbon Market）遵循的是农户的作息时间。大多数日子从午夜就开始营业，这时来自宿务高地的货车还在卸货。摊位沿着有顶棚的通道排开，一直延伸到布里奥内斯街（M. C. Briones Street）两旁的人行道上。这里能买到：
 

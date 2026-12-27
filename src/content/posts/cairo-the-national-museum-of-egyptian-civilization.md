@@ -104,7 +104,7 @@ Most visitors simply book an Uber or Careem straight to the museum. Both apps wo
 
 If you're staying near the pyramids in Giza, the trip is longer, and Cairo traffic is hard to predict. Leave a generous margin if you plan to catch the quiet morning window.
 
-## Beating the 1pm crowd
+## The mummies before the coaches arrive
 
 The NMEC is very popular, so timing matters more than almost anything else. BestTime's forecast of typical foot traffic points to the same answer every day: go first thing.
 

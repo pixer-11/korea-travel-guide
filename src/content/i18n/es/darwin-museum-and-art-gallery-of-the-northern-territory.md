@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: darwin-museum-and-art-gallery-of-the-northern-territory
-srcHash: 'cd7562d94b07'
+srcHash: 'bbbf5142f466'
 title: 'Museo y Galería de Arte del Territorio del Norte: guía de viaje de Darwin'
 description: En el 19 Conacher St de The Gardens, en Darwin, se encuentra el Museo y Galería de Arte del Territorio del Norte, junto al puerto y entre el centro de la ciudad y Fannie Bay. Tiene una valoración de 4.6★ (4035 reseñas). Aquí encontrará lo que opinan los visitantes, además de horarios y consejos.
 quickAnswer: En el 19 Conacher St de The Gardens, en Darwin, se encuentra el Museo y Galería de Arte del Territorio del Norte, junto al puerto y entre el centro de la ciudad y Fannie Bay. Abre todos los días de 10am a 4pm. Entre semana, la franja más tranquila va de 3pm a 4pm. Los fines de semana, en cambio, la mayor afluencia se da de 10am a 2pm. Lo ideal es dedicarle entre dos y tres horas una tarde entre semana.
@@ -39,7 +39,7 @@ El museo está a unos cuatro kilómetros al norte del centro de Darwin, siguiend
 
 Hay autobuses urbanos que salen de la ciudad en dirección a Fannie Bay. Las líneas y los horarios cambian, así que consulte el horario vigente de la red de autobuses de Darwin antes de contar con ellos. Desde el paseo marítimo, el trayecto en taxi o en coche con conductor es corto y sencillo.
 
-## Cómo organizar la visita antes del cierre de las 4pm
+## Primero el arte indígena y después el ciclón Tracy
 
 El museo abre de 10am a 4pm los siete días de la semana. Como la jornada es corta, conviene planificarse. Lo adecuado son entre dos y tres horas. Es tiempo suficiente para ver sin prisas el arte indígena, Ciclón Tracy y Sweetheart, y para recorrer la sala marítima.
 

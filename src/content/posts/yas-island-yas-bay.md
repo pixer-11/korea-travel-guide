@@ -92,7 +92,7 @@ Most of Abu Dhabi's leisure is indoors and air-conditioned. Yas Bay works the ot
 
 The waterfront is open 24 hours, every day. Each restaurant and bar sets its own hours, though, so the promenade being open doesn't mean the kitchens are.
 
-## The 7am waterfront
+## A waterfront walk before the heat
 
 Early morning is when you get Yas Bay to yourself. On weekdays it's quietest between 7am and 10am. At weekends the calm lasts longer, from 7am to 12pm.
 

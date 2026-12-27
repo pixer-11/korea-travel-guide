@@ -90,7 +90,7 @@ Look for the hotel, not a bar sign. The full address is Av Carlos Nader 27, Supe
 - **From the airport:** ADO buses run to the downtown ADO terminal on Avenida Tulum, a short taxi ride from the hotel.
 - **At night:** taxis are the simple option. Agree the fare before you get in, since Cancún taxis are generally unmetered.
 
-## The 11am-to-5pm weekend window
+## A leisurely rooftop lunch
 
 The doors open at 11am every day. That makes MUMMA a daytime rooftop as much as a nightspot, which is the quirk worth planning around.
 

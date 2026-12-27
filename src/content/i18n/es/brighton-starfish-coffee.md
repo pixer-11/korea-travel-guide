@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-starfish-coffee
-srcHash: '5e168ea974c2'
+srcHash: '9a9da2075b00'
 title: 'Starfish & Coffee: dónde comer en Brighton (4.8★)'
 description: Starfish & Coffee es un local de brunch de precio medio y muy bien valorado. Se encuentra en el 32 de Egremont Place, en el barrio de Kemptown (Brighton), a pocos minutos a pie de Queen's Park y del Pabellón Real (Royal Pavilion).
 quickAnswer: Starfish & Coffee es un local de brunch de precio medio y muy bien valorado. Se encuentra en el 32 de Egremont Place, en el barrio de Kemptown (Brighton), a pocos minutos a pie de Queen's Park y del Pabellón Real (Royal Pavilion). Abre de lunes a viernes de 8:30am–3pm y los fines de semana de 9am–3pm, así que conviene reservarlo para el desayuno o para un almuerzo temprano. Si quiere sentarse sin esperar, lo más fácil es ir entre semana a primera hora, nada más abrir.
@@ -26,7 +26,7 @@ El nombre coincide con el de la canción que Prince incluyó en 1987 en *Sign o'
 
 Es, además, uno de los locales de brunch mejor valorados de Brighton: acumula bastante más de mil reseñas y sus notas son altas de forma constante. Los precios son moderados. Sale más caro que un bocadillo de beicon para llevar, pero más barato que una cena en un restaurante de The Lanes.
 
-## Las 3pm, sin margen
+## Desayuno antes de bajar al mar
 
 Todo el plan gira en torno al horario, así que conviene consultarlo antes de organizar nada más.
 

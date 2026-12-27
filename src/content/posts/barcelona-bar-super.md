@@ -1,15 +1,25 @@
 ---
 title: 'Bar Super: Barcelona Travel Guide'
-description: Bar Super is a natural-wine bar in Barcelona's El Born neighbourhood, tucked right by the Santa Caterina market, pairing low-intervention wines with Italian-Catalan small plates.
+description: Bar Super is a Barcelona restaurant overlooking Santa Caterina Market, with seasonal dishes and small-production wines in a trattoria-style room.
 country: Spain
 region: Barcelona
 category: hidden-gem
 pubDate: '2026-09-16'
 tags:
   - barcelona
-  - new & trending
-quickAnswer: Bar Super is a natural-wine bar in Barcelona's El Born neighbourhood, tucked right by the Santa Caterina market, pairing low-intervention wines with Italian-Catalan small plates. It's small, recently opened, and already pulling a loyal local crowd, so go early or book ahead rather than turning up at peak dinner hours. Best treated as a pre-dinner stop or a late, unhurried one, not a place to rush.
-faq: []
+  - hidden gem
+quickAnswer: Bar Super is a market restaurant at Plaça de Santa Caterina 3 in Barcelona's El Born, about three minutes on foot from Jaume I station. It overlooks Santa Caterina Market, where the kitchen buys many of its seasonal ingredients each day. The wine selection comes from small producers. You can reserve online. For parties of three or more, the cancellation policy applies to changes made less than four hours before the reservation.
+faq:
+  - q: Where is Bar Super?
+    a: At Plaça de Santa Caterina 3 in El Born, overlooking Santa Caterina Market. Jaume I station is about three minutes away on foot.
+  - q: Is it a restaurant or a wine bar?
+    a: It's a restaurant built around seasonal market produce, with a selection of wines from small producers. The dining room takes its inspiration from Italian trattorias of the 1960s and 1970s.
+  - q: What dishes give a sense of the cooking?
+    a: Isabelle Kliger of The Infatuation describes cecina made from cured horsemeat and veal sweetbreads served with a chicken and citrus jus.
+  - q: What sort of wine should I look for?
+    a: The house selects small-production wines. Kliger particularly mentions the cloudy orange wines, which she found distinctly funky.
+  - q: What happens if I need to change my reservation?
+    a: For parties of three or more, the cancellation policy covers no-shows and cancellations or changes made less than four hours before the booking. Make any changes at least four hours ahead.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/566395797_Wipy2z8mYJd8ikuleU6UDb6Wh53MbyyXhzpsIktNe-M.jpg
@@ -19,47 +29,49 @@ heroImage:
   focus:
     x: 45
     'y': 65
+updatedDate: '2026-12-27'
+place:
+  id: ChIJue8nDACjpBIRca9_URDJBms
+  name: Bar Super
+  address: Plaça de Santa Caterina, 3, Ciutat Vella, 08003 Barcelona, Spain
+  rating: 4.2
+  userRatingsTotal: 244
+  googleMapsUrl: https://maps.google.com/?cid=7712072483842535281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 41.3855922
+  lng: 2.1785064
+  priceLevel: 2
+  phone: +34 930 25 67 26
+  openingHours:
+    - 'Monday: 7:30 PM – 12:00 AM'
+    - 'Tuesday: 7:30 PM – 12:00 AM'
+    - 'Wednesday: 7:30 PM – 12:00 AM'
+    - 'Thursday: 7:30 PM – 12:00 AM'
+    - 'Friday: 1:15 PM – 12:00 AM'
+    - 'Saturday: 1:15 PM – 12:00 AM'
+    - 'Sunday: 1:45 PM – 12:00 AM'
 ---
 
-El Born has no shortage of wine bars, but Bar Super earns its name by doing one thing with real focus: natural wine, poured by people who clearly taste everything before it goes on the list. It sits close enough to the Santa Caterina market that the kitchen leans on what the stalls are selling that week, which shows up on the plate rather than on some laminated menu.
+From the dining room at Bar Super, you can look straight across at Santa Caterina Market. The kitchen buys many of its fresh seasonal ingredients there each day.
 
-The location matters. Santa Caterina, with its wavy tiled roof by architects Enric Miralles and Benedetta Tagliabue, anchors this stretch of El Born and pulls a mix of market shoppers, market workers on break, and locals who've made the short walk from the Gothic Quarter or the Born's own tangle of medieval lanes. Bar Super sits in that current, close enough to duck into after browsing the market stalls, far enough from Passeig del Born to avoid the tourist-menu crowd.
+Bar Super calls its cooking “cuina de mercat”, the Catalan phrase for market cooking.
 
-## What's actually on the table
+## A Barcelona take on an Italian trattoria
 
-The kitchen works Italian-Catalan, which in practice means market vegetables treated simply, cured meats and cheeses that need no dressing up, and pasta or small plates built to match a glass rather than fill a table. Expect the menu to shift with what the market had that morning rather than staying fixed season to season.
+The team behind Bar Brutal opened Bar Super in March 2025. The idea for the room came from the Italian trattorias of the 1960s and 1970s, with a little Barcelona worked into the design. They wanted a place for an unhurried meal built around fresh produce.
 
-- Low-intervention, natural wines by the glass and bottle, with staff who'll talk you through what's pouring
-- Italian-Catalan small plates meant for sharing, not individual mains
-- A menu that leans on Santa Caterina's produce and changes often
+As Isabelle Kliger puts it in The Infatuation, at Bar Super the restaurant comes first and the wine goes with the meal. If it's a wine bar you're after, go to Bar Brutal. Bar Super joined Barcelona's Slow Food guide for 2026.
 
-Don't go in expecting a printed wine list you can study in advance online. Part of the appeal here is asking what's open and letting the person behind the bar steer you.
+## Horsemeat cecina and veal sweetbreads
 
-## Finding it near the market
+Bar Super's cecina is made from cured horsemeat. The veal sweetbreads come in a jus made with chicken and citrus. Kliger describes them as tender and slightly springy.
 
-Bar Super sits in El Born, within easy walking distance of Santa Caterina market itself. The closest metro stops are Jaume I (Line 4) and Urquinaona (Lines 1 and 4), both a short walk through the Born's narrow streets. If you're coming from the Gothic Quarter or the beach end of Barceloneta, it's an easy add-on to a wander rather than a destination you need to plan a whole evening around.
+The house chooses wines made in small quantities. If you like orange wine, Kliger singles out the cloudy ones for their pronounced, slightly wild character.
 
-Because it's a newer opening riding a wave of local word-of-mouth, treat any hours or contact details you find online as provisional. Confirm the day's opening hours and whether they're taking reservations before you set out, especially if you're coming from across town.
+## Reserving a table on the square
 
-## Ordering and settling the bill
+You can book through the restaurant's website. For parties of three or more, make any changes at least four hours before your reservation. The cancellation policy covers later changes and cancellations as well as no-shows.
 
-This isn't a place with table service and a laminated wine list dropped in front of you. At bars like this in Barcelona, you typically order at the bar or flag down staff for recommendations, then run a tab that gets settled at the end.
+The address is Plaça de Santa Caterina 3 in El Born. From Jaume I station, it's about three minutes on foot to the square.
 
-- Ask what's being poured that day rather than requesting a specific bottle by name
-- Small plates are for sharing: order two or three and let the table graze
-- Card payment is standard in Barcelona bars now, but carrying some cash is still a good habit
-- Tipping isn't expected the way it is in the US; rounding up or leaving small change is plenty
-
-Because the space is small and the crowd is genuinely local, arriving right at opening or going for a late-evening glass rather than mid-dinner rush usually gets you a spot without a wait.
-
-## Why it stands out from other Born wine bars
-
-El Born has plenty of wine bars trading on exposed brick and a vague "natural wine" label without much behind it. What separates Bar Super is the pairing: a kitchen that treats Italian and Catalan market cooking as one continuous idea, next to a wine list that isn't just trendy orange wine for its own sake.
-
-The market proximity does real work here too. A lot of Barcelona's wine bars import their identity from somewhere else; this one is anchored to Santa Caterina's produce, which gives the food a reason to change and a reason to taste fresh.
-
-## Making it part of a Born evening
-
-Pair a stop here with an actual walk through Santa Caterina market if you haven't seen the roof and stalls yet, then let Bar Super be the wind-down rather than the main event. The surrounding streets, Carrer de la Princesa, the Picasso Museum's stretch of Carrer Montcada, are all close enough to fold into the same evening without much backtracking.
-
-Keep the visit loose. Part of what makes a spot like this work is not overplanning it: show up hungry-ish, thirsty, and ready to order whatever the person pouring tells you to.
+Jaume I is on metro line 4. If you're travelling on line 1, you can get off at Urquinaona and walk to the restaurant in about nine minutes without changing trains. Line 4 also stops there.

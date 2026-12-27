@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-new-world-wanaka
-srcHash: 'ee9980ccae58'
+srcHash: '2a05a3ddd490'
 title: 'New World Wānaka: guía de viaje de Wanaka (4.1★)'
 description: En pleno centro de Wanaka, a pocos pasos del paseo del lago Wānaka, New World Wānaka es el gran supermercado completo de 20 Dunmore Street. Con 4.1★ (2,049 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En el número 20 de Dunmore Street, en pleno centro de Wanaka y a un corto paseo cuesta arriba desde la orilla del lago Wānaka, se encuentra New World Wānaka, el gran supermercado completo del pueblo. Abre de 7am a 10pm, y todos los días hay menos gente entre las 7am y las 10am y de nuevo entre las 8pm y las 10pm. Los fines de semana conviene no ir entre las 11am y las 6pm, que es cuando más se llena.
@@ -34,7 +34,7 @@ Dunmore Street atraviesa el reducido centro de Wanaka hasta desembocar en Ardmor
 
 Tanto si llega en coche desde Queenstown por la Cardrona Valley Road como si viene del norte por el paso de Haast, el trayecto termina justo en el centro. Muchos visitantes paran aquí nada más llegar, antes incluso de registrarse en su alojamiento, y esa costumbre explica en parte que la tienda se llene por la tarde.
 
-## La franja de las 7am antes de subir a Roys Peak
+## Provisiones para subir a Roys Peak
 
 La tienda abre todos los días a las 7am. En Wanaka es habitual madrugar: el Roys Peak Track es una ascensión larga y empinada que ocupa la jornada entera, la carretera hacia el Parque Nacional del Monte Aspiring y el sendero del glaciar Rob Roy es larga y sin asfaltar, y en invierno los aparcamientos de las estaciones de esquí de Treble Cone y Cardrona se llenan temprano.
 

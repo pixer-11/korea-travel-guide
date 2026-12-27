@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-the-great-pyramid-of-giza
-srcHash: 'b4c8089b386e'
+srcHash: 'fc4d4f89930b'
 title: 'Gran Pirámide de Guiza: guía de viaje (4.7★)'
 description: 'La Gran Pirámide de Guiza se alza sobre la meseta de Guiza, en Al Haram, junto a la aldea de Nazlet El-Semman, en el límite occidental de El Cairo. Conviene llegar justo a la apertura de las 7am o después de las 3pm. 4.7★ (31,809 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Gran Pirámide de Guiza se encuentra en la meseta de Guiza, en Al Haram, junto a la aldea de Nazlet El-Semman, en el límite occidental de El Cairo. Lo ideal es llegar justo cuando abren, a las 7am, o bien después de las 3pm. Suelen ser las horas más tranquilas, mientras que las mañanas del fin de semana, de 9am a 1pm, concentran la mayor afluencia. La última entrada es a las 4pm. Para recorrer la pirámide, la Esfinge y el resto de la meseta hacen falta entre 2 y 4 horas. La entrada principal está ahora en el centro de visitantes de la autopista de Fayum (Fayoum Highway).
@@ -49,11 +49,11 @@ Hay dos accesos. Desde abril de 2025, el principal es el centro de visitantes de
 
 Los coches particulares y los autocares no pueden entrar en la meseta. Unos autobuses eléctricos gratuitos enlazan el centro de visitantes, el mirador panorámico, las pirámides y una parada cercana a la Esfinge. La entrada solo vale para un acceso: si sale a comer, no podrá volver a entrar con ella.
 
-## La apertura de las 7am
+## Menos cola por la mañana y sombras por la tarde
 
 El recinto abre todos los días a las 7am y la última entrada es a las 4pm. Durante el Ramadán abre a las 8am y la última entrada es a las 3:30pm.
 
-Lo más tranquilo suele ser de 7am a 8am y a partir de las 3pm, tanto entre semana como en fin de semana. Si elige la tarde, cruce la puerta antes de las 4pm. Procure no llegar entre las 9am y la 1pm durante el fin de semana, cuando los autocares de los circuitos llenan los aparcamientos y se alarga la cola para entrar en la pirámide. Madrugar también permite evitar el calor, algo importante durante casi todo el año en una meseta desértica y abierta donde apenas hay sombra.
+Lo más tranquilo suele ser de 7am a 8am y a partir de las 3pm, tanto entre semana como en fin de semana. Si elige la tarde, cruce la puerta antes de la hora de la última entrada. Procure no llegar entre las 9am y la 1pm durante el fin de semana, cuando los autocares de los circuitos llenan los aparcamientos y se alarga la cola para entrar en la pirámide. Madrugar también permite evitar el calor, algo importante durante casi todo el año en una meseta desértica y abierta donde apenas hay sombra.
 
 A última hora de la tarde, el sol más bajo proyecta sombras sobre las hiladas de piedra y ofrece la mejor luz para las fotografías.
 

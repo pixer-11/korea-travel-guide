@@ -106,7 +106,7 @@ That temple is built from huge blocks of pink granite, fitted without mortar, ov
 
 The terrace gets crowded quickly, and most people take the same head-on photo. Walk to the edge of the enclosure and you can line the Sphinx up against Khafre's pyramid behind it. That is the angle that shows how the whole complex was planned as one.
 
-## Beating the 10am wave
+## Morning sun on the pyramids and Sphinx
 
 Arriving early matters more here than almost anywhere in Cairo. The site opens at 7am every day, and last entry is at 4pm, summer and winter alike. During Ramadan it opens at 8am and last entry is at 3:30pm.
 

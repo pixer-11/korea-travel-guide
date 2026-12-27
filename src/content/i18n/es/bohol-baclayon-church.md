@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bohol-baclayon-church
-srcHash: 'b4282a7252b7'
+srcHash: '851d9b5e4bc7'
 title: 'Iglesia de Baclayon: Guía de viaje de Bohol (4.4★)'
-description: 'A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las más antiguas construidas en piedra de todo Filipinas, levantada por los jesuitas con bloques de coral entre 1590 y 1727. 4.4★ (2.801 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las más antiguas construidas en piedra de todo Filipinas, levantada por los jesuitas con bloques de coral entre 1590 y 1727. Conviene visitarla de miércoles a sábado, por la mañana (8:30–11:30h) o por la tarde (1:30–4:30h), ya que permanece cerrada los domingos y los martes; conviene organizar la visita teniendo esto en cuenta. Para hacerse una idea más completa de las reliquias y las vestimentas que alberga, vale la pena combinarla con el Museo de la Iglesia de Baclayon, justo al lado.
+description: 'A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las iglesias de piedra más antiguas de Filipinas. Los jesuitas la levantaron con bloques de coral y la terminaron en 1727. 4.4★ (2.801 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las iglesias de piedra más antiguas de Filipinas. Los jesuitas la levantaron con bloques de coral y la terminaron en 1727. Es una parroquia activa donde se celebran varias misas los domingos. El Museo de la Iglesia de Baclayon, justo al lado, alberga reliquias y vestimentas, abre por la mañana (8:30–11:30h) y por la tarde (1:30–4:30h) y cierra los martes y los domingos.
 faq:
   - q: ¿Cómo se llega a la iglesia de Baclayon desde Tagbilaran?
     a: Se encuentra a unos 8 km al este de la ciudad de Tagbilaran, a un trayecto de 15 a 20 minutos aproximadamente en triciclo, habal-habal o auto particular por la carretera costera. La mayoría de los tours por el interior de Bohol la incluyen como parada.
   - q: ¿Cuáles son los horarios de apertura?
-    a: De miércoles a sábado, además del lunes, el horario es de 8:30 a 11:30h y de 1:30 a 4:30h. Permanece cerrada todo el día los martes y los domingos, así que conviene evitar planificar la visita esos días.
+    a: El horario anunciado, de 8:30 a 11:30h de la mañana y de 1:30 a 4:30h de la tarde, corresponde al museo, que cierra los martes y los domingos. La iglesia es una parroquia activa y también abre para las misas, de las que se celebran varias los domingos.
   - q: ¿Hay que pagar entrada?
     a: El acceso a la iglesia en sí suele ser gratuito, pero el museo contiguo, que alberga reliquias religiosas, normalmente cobra una pequeña tarifa aparte; conviene llevar efectivo en pesos.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -22,7 +22,7 @@ faq:
 
 Se trata de una de las iglesias de piedra más antiguas del país, y se nota a simple vista. La fachada está construida con enormes bloques de piedra coralina, extraídos y transportados a mano hace siglos, cuya superficie porosa y alveolada ningún material moderno logra reproducir.
 
-Los misioneros jesuitas iniciaron su construcción en la década de 1590, aunque la estructura actual data en gran parte de comienzos del siglo XVIII. Al acercarse, vale la pena recorrer con la vista los contrafuertes: gruesos, afilados hacia arriba y construidos para resistir terremotos que han derribado edificaciones mucho más recientes a su alrededor.
+Los misioneros jesuitas llegaron a Baclayon en 1596 y la iglesia de piedra coralina que hoy puede ver se terminó en 1727. Al acercarse, vale la pena recorrer con la vista los contrafuertes: gruesos, afilados hacia arriba y construidos para resistir terremotos que han derribado edificaciones mucho más recientes a su alrededor.
 
 ## Cómo llegar
 
@@ -47,9 +47,9 @@ Conviene reservar entre 20 y 30 minutos para el museo, si está abierto durante 
 
 ## Cuándo ir
 
-La iglesia mantiene un horario reducido y dividido en dos franjas: de 8:30 a 11:30h y de 1:30 a 4:30h, de miércoles a sábado, además del lunes. Permanece cerrada tanto los martes como los domingos, algo que sorprende a quienes esperan encontrar el bullicio propio de una misa dominical; conviene verificar el horario con antelación para no llegar y encontrar las puertas cerradas.
+El horario partido que verá anunciado, de 8:30 a 11:30h de la mañana y de 1:30 a 4:30h de la tarde, corresponde al museo, que cierra los martes y los domingos. La iglesia es una parroquia activa y los domingos se celebran varias misas. Si también quiere visitar el museo, venga uno de los otros cinco días de la semana.
 
-Por la mañana entra una luz más suave por las ventanas y el ambiente es más fresco, lo que hace más agradable detenerse un rato en el interior de piedra coralina. Para tener la nave prácticamente para uno mismo, conviene llegar poco después de la apertura, a las 8:30h, antes de que empiecen a llegar los grupos de las excursiones diarias.
+Por la mañana entra una luz más suave por las ventanas y el ambiente es más fresco, lo que hace más agradable detenerse un rato en el interior de piedra coralina. Para tener la nave prácticamente para uno mismo, conviene llegar hacia las 8:30h, cuando abre el museo, antes de que empiecen a llegar los grupos de las excursiones diarias.
 
 ## Cómo visitarla como un local
 

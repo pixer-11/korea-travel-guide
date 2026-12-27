@@ -1,25 +1,25 @@
 ---
 title: 'Alcalde: Where to Eat in Guadalajara'
-description: Alcalde is one of the newest Michelin-starred restaurants in Guadalajara.
+description: Alcalde in Guadalajara serves its tasting menu at set times only. Look for the green prawn aguachile and the rice pudding with cinnamon ice cream.
 country: Mexico
 region: Guadalajara
 category: restaurant
 pubDate: '2026-10-05'
 tags:
   - guadalajara
-  - new & trending
-quickAnswer: Alcalde is one of the newest Michelin-starred restaurants in Guadalajara. It won its star in 2026, when the guide expanded into Jalisco, and its cooking is built on regional Mexican ingredients. Book ahead, and check current hours and reservation details with the restaurant directly before you plan an evening around it.
+  - local restaurant
+quickAnswer: Alcalde is a restaurant at Avenida México 2903 in Guadalajara's Vallarta Norte neighbourhood, open since 2013. If you're going for the tasting menu, choose a time within one of its two service windows, which are shorter than the restaurant's hours. In December 2026, El Financiero highlighted green prawn aguachile and rice pudding served with cinnamon ice cream.
 faq:
-  - q: Do I need a reservation at Alcalde?
-    a: Yes, plan on it. It's a newly Michelin-starred restaurant, so tables are in demand. Book through the restaurant's official channels and confirm the date, party size and any deposit policy.
-  - q: What kind of food does Alcalde serve?
-    a: Fine dining built on regional Mexican ingredients, which is what Michelin recognised when it gave the restaurant a star in 2026. Ask the restaurant for the current menu and format before you go.
-  - q: How do I get to Alcalde?
-    a: Ride-hailing apps such as Uber and DiDi, or a licensed taxi, are the easiest options. Confirm the exact address when you book. From Guadalajara International Airport, allow 30 to 45 minutes, depending on traffic.
-  - q: Should I tip at Alcalde?
-    a: Tipping 10 to 15 percent is customary in Mexico. Check the bill first, in case a service charge has already been added.
-  - q: What can I do nearby before or after dinner?
-    a: Colonia Americana and Avenida Chapultepec are full of cocktail and mezcal bars. For a day trip, the town of Tequila and its agave fields are a little over an hour away by road.
+  - q: Where is Alcalde in Guadalajara?
+    a: The address is Avenida México 2903, Vallarta Norte, 44690 Guadalajara, Jalisco.
+  - q: Can I have the tasting menu at any time during service?
+    a: No. There are two separate windows for the tasting menu, one in the afternoon and another in the evening. Both are shorter than the restaurant's overall service hours.
+  - q: Which seafood dish should I look for?
+    a: El Financiero singled out the green prawn aguachile in December 2026.
+  - q: What has the restaurant served for dessert?
+    a: In December 2026, El Financiero highlighted arroz con leche, a rice pudding served with cinnamon ice cream.
+  - q: How long has Alcalde been open?
+    a: It opened in 2013. It received the One To Watch award in 2016 and entered Latin America's 50 Best Restaurants at number 36 in 2017.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/84323006_Utd2pYldUPWW08-XS4Q6HDVgq_e1EM5znGESUQqWe8Q.jpg
@@ -29,43 +29,45 @@ heroImage:
   focus:
     x: 50
     'y': 70
+updatedDate: '2026-12-27'
+place:
+  id: ChIJSxhI0W6uKIQRLbizqZhTQuQ
+  name: Alcalde
+  address: Av. México 2903, Vallarta Nte., 44690 Guadalajara, Jal., Mexico
+  rating: 4.6
+  userRatingsTotal: 1788
+  googleMapsUrl: https://maps.google.com/?cid=16447800704257734701&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 20.6793273
+  lng: -103.3897964
+  priceLevel: 4
+  phone: +52 33 3615 7400
+  openingHours:
+    - 'Monday: 1:30 – 11:00 PM'
+    - 'Tuesday: 1:30 – 11:00 PM'
+    - 'Wednesday: 1:30 – 11:00 PM'
+    - 'Thursday: 1:30 – 11:00 PM'
+    - 'Friday: 1:30 – 11:00 PM'
+    - 'Saturday: 1:30 – 11:00 PM'
+    - 'Sunday: Closed'
 ---
 
-## A star for Jalisco
+At Alcalde, the cinnamon comes in the ice cream served alongside the rice pudding. That dessert and a green prawn aguachile were among the dishes El Financiero highlighted in December 2026. Alcalde serves lunch as well as dinner, but the tasting menu is available for only part of each service. The Guadalajara restaurant opened in 2013, and its cooking follows the seasons.
 
-Alcalde is a Michelin-starred restaurant in Guadalajara. The star came in 2026, the year the guide expanded into Jalisco, and it put the city on the fine-dining map alongside Mexico City and Oaxaca.
+## Two windows for the tasting menu
 
-The kitchen works from regional Mexican ingredients. That means the cooking points at Jalisco's own produce and traditions, not imported luxury. For a visitor, Alcalde gives a sit-down answer to a question Guadalajara usually answers at street level: what does this state's food taste like when a kitchen slows down and refines it?
+Alcalde sets aside two parts of the day for its tasting menu. There's an afternoon window and a separate evening one, with a break between them. The restaurant itself serves food over a longer stretch of the day.
 
-## What to expect at the table
+For a late lunch, check when the afternoon tasting menu ends. If you plan to eat between the afternoon and evening sittings, the restaurant may be open even though the tasting menu is unavailable. Consult the restaurant's published tasting-menu schedule before choosing your arrival time.
 
-Treat it as a planned evening, not a walk-in meal. A Michelin star means demand, and a newly awarded one usually means more demand than before.
+## Green aguachile and cinnamon ice cream
 
-Before you book, check these with the restaurant:
+The seafood dish to look for is aguachile verde de camarón. That's the Spanish name for the green prawn aguachile featured in El Financiero's account of 2 December 2026.
 
-- Whether it serves à la carte, a tasting menu, or both
-- Current opening days and service times
-- How dietary restrictions are handled, and how much notice they need
-- Whether there is a dress expectation
+For dessert, the name to remember is arroz con leche. The rice pudding comes with a separate serving of cinnamon ice cream. Alcalde cooks with the seasons, so both may have changed by the time you visit.
 
-The context helps you read the menu. Jalisco is the home of tequila and the blue agave country around it. It also gave the country birria and the torta ahogada. Expect a kitchen in this state to talk about its sources.
+## Alcalde on Avenida México
 
-## Booking, paying and tipping
+The restaurant opened in 2013. By 2016 it had received the One To Watch award, and in 2017 it entered Latin America's 50 Best Restaurants at number 36, the highest debut on that year's list. The chef-owner is Francisco Ruano, and 50 Best's profile from that year also names his partners in the restaurant, Luis Mora and Eduardo Cabrera.
 
-Reserve first. The surest route is the restaurant's own website or social channels. Confirm the date, the party size and any deposit policy in writing.
-
-Some habits for fine dining in Guadalajara:
-
-- **Language:** staff at restaurants at this level usually handle English. A few words of Spanish ("una reservación para dos", "la cuenta, por favor") still go down well.
-- **Paying:** cards are standard at upscale restaurants in Mexico. Carry a little cash in pesos for tips, valets or drivers anyway.
-- **Tipping:** 10 to 15 percent is customary in Mexico, and more for exceptional service. Check the bill, because some places add a service charge.
-- **The bill:** it won't arrive until you ask. Waiters consider it rude to rush a table.
-- **Pacing:** dinner in Mexico runs late, and a long, unhurried meal is normal.
-
-## Getting there and making a night of it
-
-Use Uber, DiDi or a licensed taxi rather than driving. Parking in central Guadalajara is tight, and a ride lets you drink tequila with dinner. From Guadalajara International Airport (GDL), the trip into the city usually takes 30 to 45 minutes, depending on traffic.
-
-Confirm the exact street address when you book. Then build the rest of the evening around it. Colonia Americana and Avenida Chapultepec, west of the historic centre, are packed with mezcal and cocktail bars for a drink before or after dinner.
-
-Coming for a weekend? Pair Alcalde with a daytime trip to the town of Tequila, a little over an hour away by road. You'll see the agave fields there, then taste what the region does with them when you're back in the city.
+The full address is Avenida México 2903, Vallarta Norte, 44690 Guadalajara, Jalisco.

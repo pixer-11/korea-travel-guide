@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-alte-pinakothek
-srcHash: 'ca2b5bc89747'
+srcHash: '6337fc92e549'
 title: 'Alte Pinakothek: guía de viaje de Múnich (4.7★)'
 description: 'En plena Barer Straße, dentro del barrio de museos de Maxvorstadt, la Alte Pinakothek reúne a los grandes maestros de la pintura en Múnich: unas 900 obras expuestas, de Durero a Rubens. 4.7★ (13,526 reseñas). Opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En plena Barer Straße, dentro del barrio de museos de Maxvorstadt, la Alte Pinakothek es la pinacoteca muniquesa de los grandes maestros, con unas 900 obras expuestas que van de Durero a Rubens. Cierra los lunes, mientras que martes y miércoles abre hasta las 8pm. Los fines de semana hay mucha gente durante toda la jornada, de 10am a 6pm. Conviene, por tanto, elegir un día laborable y, a ser posible, aprovechar una de esas dos tardes de cierre tardío.
@@ -44,7 +44,7 @@ Si la sala central de la planta superior es tan grande, es porque un solo cuadro
 
 Dedique a esta sala más tiempo del que crea necesario. Primero, retírese hasta la pared del fondo para abarcar la composición completa. Después, acérquese a los cuerpos que se precipitan en el borde inferior, imposibles de distinguir desde lejos. En los gabinetes contiguos se exponen bocetos al óleo y retratos de Rubens de menor formato, entre ellos algunos de su esposa, Helena Fourment.
 
-## La apertura prolongada de martes y miércoles
+## Una tarde tranquila entre pinturas
 
 El horario tiene una particularidad muy práctica: martes y miércoles las puertas no se cierran hasta las 8pm. De jueves a domingo el cierre es a las 6pm, y los lunes el museo no abre.
 

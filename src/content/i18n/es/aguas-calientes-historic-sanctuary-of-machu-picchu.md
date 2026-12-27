@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aguas-calientes-historic-sanctuary-of-machu-picchu
-srcHash: 'a3b6c66c9bf2'
+srcHash: '99ebc0ce6a48'
 title: 'Santuario Histórico de Machu Picchu: guía de viaje desde Aguas Calientes'
 description: Sobre una cresta que domina Aguas Calientes, el pueblo peruano donde termina el tren procedente de Cusco y Ollantaytambo, se alza el Santuario Histórico de Machu Picchu. Con 4.8★ (85,572 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber antes de ir.
 quickAnswer: El Santuario Histórico de Machu Picchu se alza sobre una cresta que domina Aguas Calientes, el pueblo peruano donde termina el tren procedente de Cusco y Ollantaytambo. Desde el pueblo se sube en el autobús lanzadera por la carretera Hiram Bingham o a pie por la escalinata. Se puede entrar de 6:30am a 3:45pm. La franja más tranquila es de 7am a 8am, sea cual sea el día de la semana, así que conviene reservar una entrada a primera hora y evitar los fines de semana de 12pm a 3pm.
@@ -48,7 +48,7 @@ Cada entrada asigna un circuito fijo de sentido único, de modo que en una sola 
 
 El verdadero atractivo es la cantería. Vistos de cerca, los mejores muros están labrados con tal precisión que los bloques encajan sin argamasa.
 
-## La franja de las 7am
+## La niebla matinal antes de los trenes
 
 La afluencia de público en Machu Picchu depende del sistema de entradas con horario, y nuestros datos de visitantes no dejan lugar a dudas. La hora más tranquila es de 7am a 8am, tanto entre semana como en fin de semana: justo después de que se abran las puertas, a las 6:30am, y antes de que los trenes de la mañana traigan a los excursionistas de un día.
 

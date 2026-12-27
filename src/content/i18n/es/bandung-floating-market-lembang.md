@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bandung-floating-market-lembang
-srcHash: 'd0774173d1ac'
+srcHash: '5a63ab6866ff'
 title: 'Floating Market Lembang: guía de viaje de Bandung (4.5★)'
 description: 'El Floating Market Lembang está en Jl. Grand Hotel, en Lembang, justo al norte de la ciudad de Bandung, y se organiza alrededor de un pequeño lago donde los vendedores ofrecen comida desde botes de madera en lugar de puestos. 4.5★ (56.610 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Floating Market Lembang está en Jl. Grand Hotel, en Lembang, justo al norte de la ciudad de Bandung, y se organiza alrededor de un pequeño lago donde los vendedores ofrecen comida desde botes de madera en lugar de puestos. Es un lugar muy popular, así que las mañanas de días de semana, justo a la apertura, son tu mejor opción para evitar filas largas. Calcula entre dos y tres horas para comer, recorrer los jardines de alrededor y el parque de conejos, y caminar por los senderos junto al lago.
@@ -52,7 +52,7 @@ Hay una zona de jardín ideal para fotos, un pequeño espacio con conejos y otro
 
 El sendero junto al lago, por sí solo, merece recorrerse con calma. Es la forma más sencilla de ver a los botes trabajando sobre el agua sin tener que competir por espacio en un muelle en particular.
 
-## Días de semana frente a fin de semana, y los horarios que cambian
+## Los días más tranquilos del mercado flotante
 
 El horario de apertura aquí realmente cambia según el día, y conviene verificar cuál corresponde a tu visita.
 

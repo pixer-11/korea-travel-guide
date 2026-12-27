@@ -97,7 +97,7 @@ One thing sets it apart from every other big bookshop. A tall vertical garden by
 
 Stand at the bottom, then ride the escalators up and look again from each level. The plants change texture as you climb. It's the one view in the building people stop to photograph, so give it a minute before heading into the stacks.
 
-## Midnight on Friedrichstraße
+## Browsing for books after a show
 
 The hours are this building's signature quirk. It opens 9am to midnight Monday to Friday, and 9am to 11:30pm on Saturday. Sunday is shorter, 1pm to 8pm, which matters in a country where most shops stay shut all Sunday.
 

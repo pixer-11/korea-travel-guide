@@ -94,7 +94,7 @@ You walk by headtorch. The trail is earthy and gets dusty in the dry months. In 
 
 Prefer not to walk? Jeep tours bundle the viewpoint into a sunrise loop, and motorbike taxis from the village will drop you near the top.
 
-## Getting the view without the 7am crush
+## Quieter afternoons above the sand sea
 
 Timing matters more here than almost anywhere on the rim. BestTime's forecast of typical foot traffic puts the weekend peak at **7am–8am**. That is the hour after sunrise, when the jeep crowds have taken their photos and everyone starts moving at once.
 

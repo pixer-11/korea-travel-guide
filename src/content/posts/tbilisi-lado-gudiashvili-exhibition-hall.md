@@ -79,7 +79,7 @@ A few practical pointers:
 - **By taxi or Bolt:** give the full address, 11 Lado Gudiashvili St, since the square and the street share the name.
 - **Footing:** the old-town paving is uneven and sloped, which matters more after rain.
 
-## Timing your visit around a closed Monday
+## A gallery visit after breakfast in Sololaki
 
 Monday is the day that catches people out. The hall is closed on Mondays and open Tuesday to Sunday from 11am to 7pm. Gallery hours in Tbilisi can shift around holidays and between exhibitions, so confirm before you make a special trip.
 

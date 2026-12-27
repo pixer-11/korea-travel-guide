@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-plaza-de-la-constitucion-san-sebastian
-srcHash: '27ef481fe14e'
+srcHash: '0b7585c40919'
 title: 'Plaza de la Constitución: guía de viaje de San Sebastián (4.5★)'
 description: 'En plena Parte Vieja de San Sebastián, a pocos pasos al norte de la Alameda del Boulevard, se encuentra la Plaza de la Constitución, su plaza mayor porticada. 4.5★ (147 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En plena Parte Vieja de San Sebastián, a pocos pasos al norte de la Alameda del Boulevard, se encuentra la Plaza de la Constitución, su plaza mayor porticada. Merece la visita por los balcones numerados que conserva de cuando se celebraban corridas de toros, y es un buen punto de partida para ir de pintxos. Si viaja en torno al 20 de enero, tenga en cuenta que la Tamborrada arranca aquí a medianoche.
@@ -30,9 +30,9 @@ Preside la plaza una fachada con reloj, la del antiguo ayuntamiento. Con el tiem
 
 Toda la planta baja está porticada, algo muy práctico con el clima de la costa vasca: puede rodear la plaza entera a cubierto, y bajo muchos de los arcos se abren directamente bares de pintxos.
 
-## Tambores a medianoche
+## La izada de la bandera y la Tamborrada
 
-Esta es la plaza de las grandes ceremonias donostiarras. A medianoche del 19 de enero se iza aquí la bandera de la ciudad para dar comienzo a la Tamborrada, con la que se celebra la festividad de San Sebastián el 20 de enero. Durante las 24 horas siguientes, las compañías de tambores y barriles interpretan una y otra vez por toda la ciudad la marcha de Raimundo Sarriegui. A medianoche del día 20, la bandera vuelve a arriarse en esta misma plaza.
+Esta es la plaza de las grandes ceremonias donostiarras. A medianoche, cuando el 19 de enero da paso al día 20, se iza aquí la bandera de la ciudad para dar comienzo a la Tamborrada, con la que se celebra la festividad de San Sebastián. Durante las 24 horas siguientes, las compañías de tambores y barriles interpretan una y otra vez por toda la ciudad la marcha de Raimundo Sarriegui. A la medianoche siguiente, la bandera vuelve a arriarse en esta misma plaza.
 
 Si coincide con esas fechas, llegue a la plaza bastante antes de la medianoche. Fuera de las fiestas, es un rincón más tranquilo que el paseo marítimo, y todos estos lugares quedan a un corto paseo:
 

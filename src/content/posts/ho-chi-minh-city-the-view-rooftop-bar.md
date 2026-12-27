@@ -108,7 +108,7 @@ Most visitors arrive one of these ways:
 - **By Grab**, the ride-hailing app most people use in the city. At night, ask to be dropped at a corner street rather than on Bùi Viện itself, because the street fills with people and traffic slows to a crawl.
 - **From Bến Thành Market**, an easy walk of roughly 15 minutes southwest past 23/9 Park.
 
-## The 4pm turn
+## District 1 rooftops before the evening crowds
 
 The opening hours are unusual for a rooftop bar. It's open 7am to 2am every day of the week. That gives the place two moods, and the change comes in the late afternoon.
 

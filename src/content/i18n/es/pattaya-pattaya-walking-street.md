@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pattaya-pattaya-walking-street
-srcHash: '56c8c5c6b034'
+srcHash: '5dce43355214'
 title: 'Walking Street de Pattaya: guía de viaje (4.3★)'
 description: 'En el sur de Pattaya, entre el arco de Beach Road y el muelle de Bali Hai, la Walking Street es una calle peatonal de ocio nocturno cerrada al tráfico todas las noches de 7pm a 3am. Tiene una valoración de 4.3★ (53,612 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el sur de Pattaya, la Walking Street es una calle peatonal dedicada al ocio nocturno que se cierra al tráfico todas las noches de 7pm a 3am, desde el arco de Beach Road hasta el muelle de Bali Hai. Cualquier día de la semana, la franja más tranquila va de 7pm a 8pm. Los fines de semana conviene evitar el tramo de 9pm a 11pm, cuando se concentra la mayor cantidad de gente.
@@ -26,7 +26,7 @@ Es el barrio rojo más conocido de Pattaya. No tiene nada de secreto ni de rinc�
 
 Conviene saberlo antes de ir. Son muchas las parejas y los grupos de amigos que la recorren una vez por simple curiosidad. Pero su negocio principal son los bares de gogós, y aquí nadie finge lo contrario.
 
-## El cambio de las 7pm
+## Una calle peatonal al caer la tarde
 
 La calle se transforma cada tarde. De día es una vía corriente, con furgonetas de reparto y persianas bajadas. De 7pm a 3am, los siete días de la semana, se cierra a los vehículos, y es entonces cuando se convierte en la Walking Street.
 

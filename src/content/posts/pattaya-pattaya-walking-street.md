@@ -104,7 +104,7 @@ Walking Street is Pattaya's best-known red-light district. It is not a secret an
 
 Know that before you arrive. Plenty of couples and groups of friends walk it once simply to see it. But the go-go bars are its main trade, and nobody here pretends otherwise.
 
-## The 7pm switch-over
+## When pedestrians take over the road
 
 The street changes every evening. During the day this is an ordinary road with delivery vans and closed shutters. From 7pm to 3am, seven nights a week, it's closed to vehicles, and that's when it becomes Walking Street.
 

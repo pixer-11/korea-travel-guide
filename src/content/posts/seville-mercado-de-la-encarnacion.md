@@ -90,7 +90,7 @@ What to look for:
 
 One warning: the bitter oranges on Seville's street trees are for marmalade, not eating. If you want sweet oranges, buy them at a fruit stall.
 
-## An 8am to 3pm Market
+## Fish counters are fullest in the morning
 
 The hours are the thing to plan around. The Mercado de la Encarnación opens at 8am and closes at 3pm, Monday to Saturday. It's closed all day Sunday, so a weekend visit means Saturday morning.
 

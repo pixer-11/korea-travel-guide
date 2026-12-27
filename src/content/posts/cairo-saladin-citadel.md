@@ -132,7 +132,7 @@ If you are already exploring Islamic Cairo, ride up and walk down afterward. Fro
 
 The site opens 8am–5pm every day of the week. Hours at Egyptian monuments shift with the season and on some holidays, so check this month's times on the official Ministry of Tourism and Antiquities site.
 
-## Shoes, scarves and the 8am gate
+## Mosque etiquette and official tickets
 
 **Timing.** The quietest hours are typically 8am–9am and 4pm–5pm, on weekdays and weekends alike. Weekends between 10am and 3pm are when coach groups and school trips fill the mosque courtyards, so don't show up then. Egypt's weekend falls on Friday and Saturday. On Fridays, the working mosques may close to sightseers around midday prayer.
 

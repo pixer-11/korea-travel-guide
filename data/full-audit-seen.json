@@ -500,7 +500,7 @@
   }
  },
  "singapore-merlion-park": {
-  "bodyHash": "03ba1a939ce9",
+  "bodyHash": "1bd2d0c4f5c7",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:58:54.177Z",
   "result": {
@@ -2480,7 +2480,7 @@
   }
  },
  "bohol-baclayon-church": {
-  "bodyHash": "f2811db84bb7",
+  "bodyHash": "47c26c637276",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:01.253Z",
   "result": null
@@ -2628,9 +2628,9 @@
   "result": null
  },
  "chicago-gingie": {
-  "bodyHash": "3bf371abcbe9",
+  "bodyHash": "971f33f3e252",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:59:04.490Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "hong-kong-il-presidente": {
@@ -3943,9 +3943,9 @@
   "result": null
  },
  "dubai-suteki": {
-  "bodyHash": "a33910499ebd",
+  "bodyHash": "ed1c24f5595d",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-12T20:54:45.494Z",
+  "at": "2026-12-27T01:42:37.221Z",
   "result": null
  },
  "bangkok-808-festival-2026": {
@@ -4356,7 +4356,7 @@
   "result": null
  },
  "marseille-parc-borely": {
-  "bodyHash": "4560c3ae4aed",
+  "bodyHash": "11e33cd5cbaf",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:57:58.975Z",
   "result": null
@@ -4977,9 +4977,9 @@
   }
  },
  "barcelona-bar-super": {
-  "bodyHash": "f6828f14f499",
+  "bodyHash": "601fffb06487",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:13.479Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "bologna-basilica-di-san-petronio": {
@@ -5023,19 +5023,10 @@
   }
  },
  "hong-kong-ankoma": {
-  "bodyHash": "a503beb1daa1",
+  "bodyHash": "5ea25b1f0429",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:15.103Z",
-  "result": {
-   "category": "restaurant",
-   "region": "Hong Kong",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "go in expecting a proper two-to-three-hour sitting"
-    }
-   ]
-  }
+  "at": "2026-12-27T01:36:22.855Z",
+  "result": null
  },
  "hong-kong-hong-kong-wine-dine-festival": {
   "bodyHash": "ddeb027ba937",
@@ -5917,19 +5908,10 @@
   }
  },
  "hong-kong-fello": {
-  "bodyHash": "7dccbbb7b9e8",
+  "bodyHash": "c88c54837884",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-19T20:58:53.904Z",
-  "result": {
-   "category": "trendy",
-   "region": "Hong Kong",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "currently ranked No. 36 on Asia's 50 Best Bars for 2026"
-    }
-   ]
-  }
+  "at": "2026-12-27T01:36:22.855Z",
+  "result": null
  },
  "beijing-national-museum-of-china": {
   "bodyHash": "74514606854c",
@@ -6482,7 +6464,7 @@
   "result": null
  },
  "stanley-stanley-main-street": {
-  "bodyHash": "89a5c945299a",
+  "bodyHash": "c3eaeca7d0c7",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:30:27.870Z",
   "result": null
@@ -6642,13 +6624,13 @@
   "result": null
  },
  "cebu-carbon-market": {
-  "bodyHash": "389ee3eeb4dd",
+  "bodyHash": "7ce51fd24423",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:23.522Z",
   "result": null
  },
  "seville-mercado-de-la-encarnacion": {
-  "bodyHash": "94436fb21d1d",
+  "bodyHash": "ea03885b61a9",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:30:35.835Z",
   "result": null
@@ -6706,7 +6688,7 @@
   "result": null
  },
  "sai-kung-sai-kung-seafood-street": {
-  "bodyHash": "1e8b9b04414a",
+  "bodyHash": "3e942b33f0ea",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:30:37.872Z",
   "result": null
@@ -6880,15 +6862,15 @@
   "result": null
  },
  "bangkok-etcha": {
-  "bodyHash": "109c799757fe",
+  "bodyHash": "12baac8201fd",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:45:24.620Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "barcelona-chambacu": {
-  "bodyHash": "61dfd1811f35",
+  "bodyHash": "76e8cd95337f",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-09-26T21:30:45.595Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "dubai-well-b-festival-2026": {
@@ -7190,7 +7172,7 @@
   "result": null
  },
  "ayutthaya-chao-phrom-market": {
-  "bodyHash": "48eb66075dd7",
+  "bodyHash": "2b701cd56660",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:04.392Z",
   "result": null
@@ -7214,7 +7196,7 @@
   "result": null
  },
  "bandung-floating-market-lembang": {
-  "bodyHash": "66a9cd06b3b3",
+  "bodyHash": "3db58186e630",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:05.299Z",
   "result": null
@@ -9670,7 +9652,7 @@
   "result": null
  },
  "san-sebastian-plaza-de-la-constitucion-san-sebastian": {
-  "bodyHash": "137cfd78e3ec",
+  "bodyHash": "1f6307fbead0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:43:45.177Z",
   "result": null
@@ -9682,7 +9664,7 @@
   "result": null
  },
  "belfast-black-sheep-coffee": {
-  "bodyHash": "713ec979daab",
+  "bodyHash": "7add5357bcbc",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:21.468Z",
   "result": null
@@ -9902,15 +9884,15 @@
   }
  },
  "bangkok-iris-wild-iris": {
-  "bodyHash": "93f4d7551696",
+  "bodyHash": "216a13ffb002",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-31T21:51:29.730Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "bangkok-namsu-namsu-shan-izakaya": {
-  "bodyHash": "ba07ad2fd724",
+  "bodyHash": "d9a1a4a92d47",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-17T20:55:49.331Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "barcelona-osteria-condal": {
@@ -9966,9 +9948,9 @@
   "result": null
  },
  "edinburgh-barry-fish": {
-  "bodyHash": "f1e2f1b31be4",
+  "bodyHash": "cae95b3a713a",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-03T21:43:53.438Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "florence-florence-marathon": {
@@ -10555,7 +10537,7 @@
   "result": null
  },
  "darwin-museum-and-art-gallery-of-the-northern-territory": {
-  "bodyHash": "abd7acf8a3d6",
+  "bodyHash": "00e0a3666b7b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:26.157Z",
   "result": null
@@ -10969,7 +10951,7 @@
   "result": null
  },
  "cairns-the-chambers": {
-  "bodyHash": "00cd3afe1f8f",
+  "bodyHash": "b3de22fb617b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:44:57.819Z",
   "result": null
@@ -11177,7 +11159,7 @@
   "result": null
  },
  "perth-elizabeth-quay": {
-  "bodyHash": "075c7babc55c",
+  "bodyHash": "560573a2f1f8",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:28.900Z",
   "result": {
@@ -11539,7 +11521,7 @@
   "result": null
  },
  "pattaya-pattaya-walking-street": {
-  "bodyHash": "9e5989c28f9a",
+  "bodyHash": "64486e3a7f51",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:17.035Z",
   "result": {
@@ -11767,7 +11749,7 @@
   "result": null
  },
  "hiroshima-machiya-street": {
-  "bodyHash": "ed954fd050b8",
+  "bodyHash": "af5f49d5518a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:20.004Z",
   "result": null
@@ -11829,7 +11811,7 @@
   }
  },
  "mui-ne-phan-thiet-market": {
-  "bodyHash": "24f7533b473c",
+  "bodyHash": "3b393a14a4e6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:21.492Z",
   "result": null
@@ -12419,7 +12401,7 @@
   "result": null
  },
  "barra-mandarin-s-house": {
-  "bodyHash": "0c701794fbac",
+  "bodyHash": "ae12389be58f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:08.533Z",
   "result": null
@@ -12495,7 +12477,7 @@
   }
  },
  "macau-red-market": {
-  "bodyHash": "ca2acccbc21f",
+  "bodyHash": "1b431f72afa4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:58:54.239Z",
   "result": null
@@ -13508,7 +13490,7 @@
   "result": null
  },
  "taipa-village-casa-de-nostalgia": {
-  "bodyHash": "8e8038821185",
+  "bodyHash": "e252aeaede5e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:15.421Z",
   "result": null
@@ -13964,7 +13946,7 @@
   }
  },
  "cozumel-margaritaville-cozumel": {
-  "bodyHash": "2e32bcbc17aa",
+  "bodyHash": "70d55eb9b12a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:21.916Z",
   "result": null
@@ -14206,15 +14188,15 @@
   }
  },
  "abu-dhabi-saikindo": {
-  "bodyHash": "f9911baaf4d5",
+  "bodyHash": "c3757b703db0",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:09:55.614Z",
+  "at": "2026-12-27T01:42:37.221Z",
   "result": null
  },
  "berlin-fukagawa": {
-  "bodyHash": "9e4b9222e477",
+  "bodyHash": "2144618cad83",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:26.109Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "bengaluru-guns-n-roses-india-tour": {
@@ -14242,15 +14224,15 @@
   "result": null
  },
  "berlin-pamela": {
-  "bodyHash": "94121ba6f990",
+  "bodyHash": "98f048b54b79",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:27.536Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "dubai-gymkhana-dubai": {
-  "bodyHash": "c452af66f3bd",
+  "bodyHash": "b14266c51ab8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:27.776Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "berlin-jazzfest-berlin": {
@@ -14272,24 +14254,10 @@
   "result": null
  },
  "guadalajara-alcalde": {
-  "bodyHash": "9ac7713292c7",
+  "bodyHash": "6cea9745111b",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:28.940Z",
-  "result": {
-   "slug": "guadalajara-alcalde",
-   "category": "restaurant",
-   "region": "Guadalajara",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "from Guadalajara International Airport (GDL), the trip into the city usually takes 30 to 45 minutes, depending on traffic"
-    },
-    {
-     "type": "invented-specifics",
-     "quote": "a little over an hour away by road"
-    }
-   ]
-  }
+  "at": "2026-12-27T01:36:22.855Z",
+  "result": null
  },
  "frankfurt-am-main-frankfurter-buchmesse": {
   "bodyHash": "822b14a7a9fe",
@@ -14824,7 +14792,7 @@
   "result": null
  },
  "munich-alte-pinakothek": {
-  "bodyHash": "43c4f311dd9c",
+  "bodyHash": "8699402eb818",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:40.636Z",
   "result": null
@@ -14842,7 +14810,7 @@
   "result": null
  },
  "san-miguel-de-allende-charco-del-ingenio": {
-  "bodyHash": "78492cfac449",
+  "bodyHash": "c9a7698b71bc",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:40.808Z",
   "result": null
@@ -14866,7 +14834,7 @@
   "result": null
  },
  "playa-del-carmen-rio-secreto": {
-  "bodyHash": "b1914f0609ab",
+  "bodyHash": "052e62296259",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:41.514Z",
   "result": null
@@ -15050,9 +15018,9 @@
   "result": null
  },
  "bangkok-cherry-olive-cocktail-club": {
-  "bodyHash": "5aa1caf7c8a4",
+  "bodyHash": "44b21d2fcd12",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:43.998Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "bangkok-jason-mraz-bangkok-2026": {
@@ -15078,9 +15046,9 @@
   "result": null
  },
  "hong-kong-canton-library": {
-  "bodyHash": "fd86b12147a6",
+  "bodyHash": "3638c1961b84",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-10T21:59:44.582Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "lyon-lello": {
@@ -16043,7 +16011,7 @@
   "result": null
  },
  "ulaanbaatar-lanzhou-beef-noodles-halal-restaurant": {
-  "bodyHash": "6106faa3af13",
+  "bodyHash": "2fd9b834a540",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:01.618Z",
   "result": {
@@ -16427,7 +16395,7 @@
   "result": null
  },
  "york-heavenly-desserts-york": {
-  "bodyHash": "d1e951fac29e",
+  "bodyHash": "6ae090a3cb1f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:08.303Z",
   "result": null
@@ -17775,7 +17743,7 @@
   "result": null
  },
  "san-miguel-de-allende-parroquia-de-san-miguel-arcangel": {
-  "bodyHash": "90f60cc5c0e2",
+  "bodyHash": "c652cfbf8a58",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:34.374Z",
   "result": {
@@ -18293,7 +18261,7 @@
   "result": null
  },
  "taupo-orakei-korako-geothermal-park-cave": {
-  "bodyHash": "0f59dad3f0fd",
+  "bodyHash": "b2d8ec086182",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:00.393Z",
   "result": null
@@ -18519,7 +18487,7 @@
   "result": null
  },
  "quebec-city-l-antiquaire-buffet": {
-  "bodyHash": "0b7169c22153",
+  "bodyHash": "dd63b747f4d1",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:16:47.360Z",
   "result": null
@@ -18607,7 +18575,7 @@
   "result": null
  },
  "lake-tekapo-lake-tekapo": {
-  "bodyHash": "62ec1902386c",
+  "bodyHash": "bfae1e6e92b4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:05.830Z",
   "result": null
@@ -18665,7 +18633,7 @@
   "result": null
  },
  "aguas-calientes-historic-sanctuary-of-machu-picchu": {
-  "bodyHash": "56b358e6e5fb",
+  "bodyHash": "666a2e153141",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:06.841Z",
   "result": null
@@ -18895,7 +18863,7 @@
   }
  },
  "montreal-montreal-museum-of-fine-arts": {
-  "bodyHash": "55f7a946caf8",
+  "bodyHash": "2161ce8e2625",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:10.149Z",
   "result": {
@@ -19061,7 +19029,7 @@
   }
  },
  "montreal-notre-dame-basilica-of-montreal": {
-  "bodyHash": "6ca337a12526",
+  "bodyHash": "2b22eb6e3986",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:12.364Z",
   "result": {
@@ -20386,7 +20354,7 @@
   "result": null
  },
  "mtskheta-svetitskhoveli-cathedral": {
-  "bodyHash": "07b7881768ea",
+  "bodyHash": "574e25abeaf0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:36.041Z",
   "result": null
@@ -21481,20 +21449,10 @@
   }
  },
  "hong-kong-falco": {
-  "bodyHash": "1d6970e296d8",
+  "bodyHash": "f97881ebd1b8",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-10-24T21:10:05.615Z",
-  "result": {
-   "slug": "hong-kong-falco",
-   "category": "trendy",
-   "region": "Hong Kong",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "harissa-crusted lamb chops"
-    }
-   ]
-  }
+  "at": "2026-12-27T01:36:22.855Z",
+  "result": null
  },
  "mar-del-plata-catedral-mar-del-plata": {
   "bodyHash": "75f029305596",
@@ -22718,7 +22676,7 @@
   "result": null
  },
  "nazca-plaza-de-armas-de-nasca": {
-  "bodyHash": "408a35522dbb",
+  "bodyHash": "e74d521a0034",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:50:55.295Z",
   "result": {
@@ -23248,7 +23206,7 @@
   "result": null
  },
  "wanaka-new-world-wanaka": {
-  "bodyHash": "ea3dfc8e2b64",
+  "bodyHash": "080d8df8fdff",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:51:05.312Z",
   "result": null
@@ -26414,7 +26372,7 @@
   }
  },
  "verona-piazza-delle-erbe": {
-  "bodyHash": "bd921990b831",
+  "bodyHash": "066762297508",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:16:39.351Z",
   "result": null
@@ -26516,7 +26474,7 @@
   "result": null
  },
  "new-york-times-square-ball": {
-  "bodyHash": "c9e4d581cd1a",
+  "bodyHash": "63173eda61b9",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:16:41.045Z",
   "result": null
@@ -26612,7 +26570,7 @@
   }
  },
  "tokyo-yoyogi-park": {
-  "bodyHash": "b3406c9d38d6",
+  "bodyHash": "5d075fd4daeb",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:38:23.227Z",
   "result": null
@@ -27364,7 +27322,7 @@
   "result": null
  },
  "cairo-saladin-citadel": {
-  "bodyHash": "b8c45a6ea50c",
+  "bodyHash": "c978a6eb0c9c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-28T18:40:05.616Z",
   "result": null
@@ -27504,7 +27462,7 @@
   "result": null
  },
  "cairo-the-national-museum-of-egyptian-civilization": {
-  "bodyHash": "d7e2d49220d1",
+  "bodyHash": "f259d7cfc309",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:39:00.637Z",
   "result": {
@@ -27616,7 +27574,7 @@
   }
  },
  "luxor-karnak": {
-  "bodyHash": "aa095f9ec82c",
+  "bodyHash": "57018f9ebe0e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:39:00.638Z",
   "result": {
@@ -28222,7 +28180,7 @@
   "result": null
  },
  "berlin-dussmann-das-kulturkaufhaus": {
-  "bodyHash": "5af1a0df2afe",
+  "bodyHash": "3bd4d3c8ec67",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:39:29.954Z",
   "result": null
@@ -28484,9 +28442,9 @@
   }
  },
  "abu-dhabi-isabel-mayfair": {
-  "bodyHash": "d2c0d56c1263",
+  "bodyHash": "fb85c49da06c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "glasgow-gallery-of-modern-art": {
@@ -29168,7 +29126,7 @@
   "result": null
  },
  "berlin-viktoria-park": {
-  "bodyHash": "656f5ef572b7",
+  "bodyHash": "c7e4098701e3",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-21T18:39:06.777Z",
   "result": null
@@ -30097,7 +30055,7 @@
   "result": null
  },
  "bremen-schnoor-bremen": {
-  "bodyHash": "b847b6904b5c",
+  "bodyHash": "8076b1f1d122",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-12T18:39:28.933Z",
   "result": null
@@ -31551,9 +31509,9 @@
   "result": null
  },
  "ho-chi-minh-city-la-scene": {
-  "bodyHash": "c218c4dd2713",
+  "bodyHash": "27a7d9e8480c",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-11-28T18:41:36.079Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "ho-chi-minh-city-u-know-project-26-scene-1-tvxq-s-u-know-yunho-solo-tour": {
@@ -32267,7 +32225,7 @@
   }
  },
  "kolkata-roastery-coffee-house-kolkata": {
-  "bodyHash": "b68e66141f94",
+  "bodyHash": "f6181c1f95fd",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:40:26.127Z",
   "result": null
@@ -32309,7 +32267,7 @@
   "result": null
  },
  "labuan-bajo-puncak-waringin": {
-  "bodyHash": "06c781b6361b",
+  "bodyHash": "10de9d497531",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:37:29.420Z",
   "result": null
@@ -34904,7 +34862,7 @@
   "result": null
  },
  "cancun-mumma-rooftop-bar": {
-  "bodyHash": "a64fbe671aec",
+  "bodyHash": "01f92868fbdd",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:39:39.821Z",
   "result": {
@@ -34942,7 +34900,7 @@
   }
  },
  "cairo-the-jungle-cafe": {
-  "bodyHash": "4bbfbd0c97dc",
+  "bodyHash": "a4ccc85194f7",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-12T18:38:23.958Z",
   "result": null
@@ -34976,7 +34934,7 @@
   "result": null
  },
  "new-taipei-xiangshan-firework-lookout": {
-  "bodyHash": "c4cd5b823682",
+  "bodyHash": "a491cb4dfc55",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:39:39.821Z",
   "result": {
@@ -35576,7 +35534,7 @@
   "result": null
  },
  "cairo-duchess": {
-  "bodyHash": "b8c90ce4fa27",
+  "bodyHash": "cc58e464b3a6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:40:22.017Z",
   "result": null
@@ -35658,7 +35616,7 @@
   }
  },
  "tbilisi-lado-gudiashvili-exhibition-hall": {
-  "bodyHash": "34c27e27eccf",
+  "bodyHash": "452b11870a3b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:40:22.017Z",
   "result": {
@@ -36752,9 +36710,9 @@
   }
  },
  "abu-dhabi-3fils-abu-dhabi": {
-  "bodyHash": "fd6200a9b791",
+  "bodyHash": "68f169673796",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
+  "at": "2026-12-27T01:36:22.855Z",
   "result": null
  },
  "abu-dhabi-the-corrs-live-in-concert": {
@@ -36820,20 +36778,10 @@
   "result": null
  },
  "fukuoka-fuglen-coffee-keyakidori": {
-  "bodyHash": "83cea423f116",
+  "bodyHash": "1efc6b0d0ba0",
   "rules": "editor-v1-2026-08-17",
-  "at": "2026-12-12T18:40:35.179Z",
-  "result": {
-   "slug": "fukuoka-fuglen-coffee-keyakidori",
-   "category": "hidden-gem",
-   "region": "Fukuoka",
-   "prose": [
-    {
-     "type": "invented-specifics",
-     "quote": "this Fukuoka branch only opened in May 2026"
-    }
-   ]
-  }
+  "at": "2026-12-27T01:36:22.855Z",
+  "result": null
  },
  "goyang-bigbang-2026-2027-world-tour-xx-cosmos-goyang-opening-shows": {
   "bodyHash": "bcc8f89a1049",
@@ -38931,7 +38879,7 @@
   }
  },
  "ho-chi-minh-city-the-view-rooftop-bar": {
-  "bodyHash": "4f8dc4c1b1bc",
+  "bodyHash": "98c9e14bfb0e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-19T18:38:38.086Z",
   "result": null
@@ -38961,7 +38909,7 @@
   }
  },
  "sheung-wan-lugard-road-lookout": {
-  "bodyHash": "67febd803350",
+  "bodyHash": "780449d50cb2",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-19T18:38:38.087Z",
   "result": {
@@ -42188,7 +42136,7 @@
   }
  },
  "yas-island-yas-bay": {
-  "bodyHash": "49675f982a55",
+  "bodyHash": "b432468bd1ad",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:38:07.078Z",
   "result": {
@@ -42248,7 +42196,7 @@
   "result": null
  },
  "charyn-laffa": {
-  "bodyHash": "efcb5affbe30",
+  "bodyHash": "5a60fe3bd6ee",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:38:07.078Z",
   "result": null

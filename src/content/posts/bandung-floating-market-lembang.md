@@ -123,7 +123,7 @@ There's a garden area good for photos, a small area with rabbits and other anima
 
 The lakeside path itself is worth doing at a slow pace regardless. It's the simplest way to see the boats working the water without fighting a crowd at any single dock.
 
-## Weekday versus weekend, and the hours that change
+## Quieter days at the floating market
 
 The opening hours here genuinely shift depending on the day, and it's worth checking which one you're visiting on.
 

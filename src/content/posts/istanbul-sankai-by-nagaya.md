@@ -31,6 +31,9 @@ faq:
   - q: What else is worth doing nearby?
     a: The Bebek waterfront park and tea gardens are worth a stroll before or after your meal, and Rumeli Hisarı fortress is a short trip further north along the Bosphorus.
 aiGenerated: true
+draft: true
+heldReason: closed
+heldFinal: 'the restaurant shut with its Bebek hotel: OGGUSTO marked it closed on 18 December 2026 and the hotel group says the building reopens under a new name in the first half of 2027. Look again then, and rewrite before it returns. Decided 2026-12-27.'
 ---
 
 ## Why Sankai stands out

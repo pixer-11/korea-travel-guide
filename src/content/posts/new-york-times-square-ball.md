@@ -70,7 +70,7 @@ The tradition goes back to New Year's Eve 1907, when the first ball, made of iro
 
 Since 2009 the ball has stayed at the top of the tower all year. It glows over the square every night, not just one.
 
-## How midnight plays out
+## The ball drop and confetti shower
 
 The drop takes place at midnight on December 31. The ball rises up the pole at 6pm, and at 11:59pm it begins its 60-second descent. The crowd counts down the last ten seconds out loud. When the ball reaches the bottom, the numerals of the new year light up above it.
 

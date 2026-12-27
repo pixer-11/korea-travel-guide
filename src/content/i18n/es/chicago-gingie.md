@@ -1,65 +1,45 @@
 ---
 lang: es
 slug: chicago-gingie
-srcHash: '84e0c7c940b2'
+srcHash: '5786fc5bb239'
 title: 'Gingie: guía de viaje de Chicago'
-description: Gingie es el nuevo restaurante del momento en River North, obra del chef Brian Lockwood y respaldado por Kevin Boehm y Rob Katz, restauradores ganadores del premio James Beard.
-quickAnswer: Gingie es el nuevo restaurante del momento en River North, obra del chef Brian Lockwood y respaldado por Kevin Boehm y Rob Katz, restauradores ganadores del premio James Beard. Se trata del primer local en solitario de Lockwood, así que hay que contar con una sala llena y esperas si no se reserva con antelación. Conviene confirmar el horario y la disponibilidad para reservar antes de ir, ya que los detalles todavía están cambiando tras la apertura.
+description: Gingie sirve en Chicago platos para compartir de influencia japonesa, como los temakis de tempura de gambas. Se reserva con hasta 30 días de antelación.
+quickAnswer: Gingie es el restaurante del chef Brian Lockwood y Boka Restaurant Group en el 707 de North Wells Street, en River North, Chicago. Los platos a la carta están pensados para compartir y, en diciembre de 2026, The Infatuation destacó los temakis de tempura de gambas y el pollo con pimienta sansho. El comedor tiene 152 plazas y la barra solo ocho. Reserve a través de OpenTable, que cada medianoche abre las reservas para los 30 días siguientes.
 faq:
   - q: ¿Dónde está exactamente Gingie?
-    a: Se encuentra en River North, el concurrido distrito de restaurantes y vida nocturna de Chicago situado justo al norte del Loop, a poca distancia a pie de la parada Grand de la línea roja de la CTA.
-  - q: ¿Hace falta reservar?
-    a: Dado el revuelo que ha generado este debut del chef Brian Lockwood junto con los restauradores Kevin Boehm y Rob Katz, se recomienda encarecidamente reservar con antelación, especialmente para las cenas de fin de semana.
-  - q: ¿Por qué es conocido Gingie?
-    a: Es el primer restaurante en solitario del chef Brian Lockwood, respaldado por los restauradores Kevin Boehm y Rob Katz, ganadores del premio James Beard. Solo ese aval ha bastado para convertirlo en una de las aperturas más comentadas de River North.
-  - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
-    a: Por lo general, una cena entre semana resulta más tranquila que las noches de viernes o sábado, cuando los nuevos locales de moda en River North suelen llenarse más rápido.
-  - q: ¿Cómo se llega a Gingie sin coche?
-    a: Se puede tomar la línea roja de la CTA hasta Grand Avenue o las líneas marrón/púrpura hasta Chicago; ambas paradas están a poca distancia a pie del núcleo de restaurantes de River North. El transporte privado tipo Uber o Lyft también es una opción habitual en la zona.
+    a: En el 707 de North Wells Street, en River North, Chicago. La estación Chicago de las líneas Marrón y Morada queda a unos tres minutos a pie.
+  - q: ¿Cuándo se abren las reservas?
+    a: OpenTable abre las reservas cada medianoche para los 30 días siguientes.
+  - q: ¿Qué conviene pedir para dos?
+    a: Los platos de la carta están pensados para compartir. En diciembre de 2026, The Infatuation destacó los temakis de tempura de gambas y el pollo con sansho. El helado Gingie Sundae es para dos.
+  - q: ¿Qué lleva el Gingie Martini?
+    a: En agosto de 2026, OpenTable lo describió como un martini de ginebra y vermú con salmuera de zanahoria y chalota.
+  - q: ¿Hay comedor privado?
+    a: Sí. The Overlook está en la planta superior y permite ver desde arriba la cocina y la barra.
 ---
 
-## Por qué merece la pena visitar Gingie
+En Gingie, los platos de la carta están pensados para compartir, incluido el Gingie Sundae para dos. El chef Brian Lockwood y Boka Restaurant Group ofrecen cocina estadounidense contemporánea con influencias japonesas.
 
-El ambiente se siente incluso antes de sentarse a la mesa. Gingie es el debut de Brian Lockwood como chef al frente de su propio restaurante, y en River North no se habla de otra cosa desde que abrió sus puertas.
+## Temakis y pollo con sansho
 
-No se trata solo del proyecto de un chef: detrás está el respaldo de Kevin Boehm y Rob Katz, el dúo ganador del premio James Beard responsable de algunos de los locales más comentados de Chicago. Ese aval eleva las expectativas, y el barrio lo ha notado.
+Lockwood incorpora ingredientes y técnicas de la cocina japonesa. En diciembre de 2026, The Infatuation destacó los temakis rellenos de tempura de gambas y el pollo espolvoreado con pimienta sansho. Si va a compartir, puede empezar por esos dos platos.
 
-## Dónde encontrarlo
+El Gingie Sundae es un postre para dos con cremoso de café, salsa de chocolate caliente, tofe y avellana.
 
-Gingie se encuentra en River North, la densa cuadrícula de restaurantes, galerías y vida nocturna situada justo al norte del Loop. Este es el epicentro gastronómico de Chicago, un barrio donde las nuevas aperturas compiten con fuerza por la atención y donde un debut respaldado por restauradores de peso no pasa desapercibido durante mucho tiempo.
+El cóctel de la casa también tiene un punto salado. En agosto de 2026, OpenTable describió el Gingie Martini como una mezcla de ginebra y vermú aderezada con la salmuera de zanahorias y chalotas.
 
-Los alrededores de Gingie suelen mantenerse animados hasta bien entrada la noche. Los puestos de aparcacoches, las colas en la acera y el flujo constante de taxis y vehículos de transporte privado forman parte del ritmo habitual de River North, sobre todo las noches de fin de semana.
+## Un comedor de 152 plazas y una barra de ocho
 
-## Qué lo hace destacar
+En su artículo de agosto de 2026, OpenTable describe un comedor con mármol de color burdeos y cortinas de terciopelo rojo. Lo iluminan lámparas de araña y lo rematan molduras talladas. El comedor tiene 152 plazas. Desde los ocho asientos de la barra se ve la cocina abierta.
 
-La historia de fondo es la de Brian Lockwood al frente de su propia cocina por primera vez, con el respaldo de Boehm y Katz, que le da margen para desarrollar una propuesta con identidad propia en lugar de una carta reducida de apertura. Esa combinación —un chef con algo que demostrar e inversores conocidos por su nivel de exigencia— explica por qué Gingie se ha convertido en un nombre habitual cuando se pregunta qué hay de nuevo en Chicago.
+Para una comida privada, la planta superior ofrece otra perspectiva. El restaurante llama The Overlook a este espacio desde el que se ven la cocina y la barra a vista de pájaro.
 
-Al tratarse de un local recién inaugurado y en pleno auge, los detalles sobre la carta, el horario y la política de reservas todavía se están definiendo. No conviene dar por buena la información que se encuentre en otras fuentes.
+## El primer restaurante de Brian Lockwood
 
-- Conviene confirmar el horario actual justo antes de acercarse
-- Es recomendable reservar con antelación siempre que sea posible, sobre todo para la cena
-- Hay que llamar con antelación o consultar sus canales oficiales para conocer la política de acceso sin reserva
+Antes de incorporarse a Boka como chef y socio, Lockwood trabajó como asesor gastronómico de la serie de televisión The Bear. Gingie, en River North, es su primer restaurante, abierto en colaboración con el grupo. En diciembre de 2026, Time Out situó a Gingie en el cuarto puesto entre los diez mejores restaurantes inaugurados ese año en Estados Unidos.
 
-## Cómo llegar
+## Las reservas de medianoche
 
-Se puede llegar fácilmente a River North desde la mayor parte del centro de Chicago a pie, en vehículo de transporte privado o mediante la CTA. Tanto la parada de Grand Avenue de la línea roja como la parada de Chicago de las líneas marrón/púrpura dejan al visitante a poca distancia a pie de la zona de restaurantes del barrio.
+Según la guía de OpenTable de agosto de 2026, cada día se abren las reservas para los 30 días siguientes. La misma guía anunció que Gingie reabriría el 29 de agosto tras el incendio de la cocina en marzo.
 
-Si se viene desde otra parte de la ciudad, conviene reservar tiempo extra para aparcar. El estacionamiento en la calle en River North es muy disputado, por lo que muchos visitantes optan directamente por un aparcamiento cercano o por el servicio de aparcacoches en lugar de dar vueltas buscando sitio.
-
-## Cuándo ir
-
-Las aperturas nuevas y de moda en esta zona de Chicago suelen atraer a su público más numeroso los viernes y sábados por la noche. Para disfrutar de un ambiente más tranquilo —con más posibilidades de conversar y menos espera en la recepción—, lo más recomendable suele ser cenar entre semana.
-
-Como Gingie todavía es un local muy reciente, los días exactos de apertura y los horarios de temporada aún no están del todo consolidados en los listados públicos. Conviene tomar cualquier horario que se encuentre en internet como una referencia inicial, no como una garantía, y reconfirmarlo el mismo día si es posible.
-
-## Cómo visitarlo como un local
-
-Los habitantes de Chicago que frecuentan River North conocen bien la dinámica ante una apertura tan esperada: reservar con tiempo o resignarse a cenar tarde.
-
-- Conviene reservar en línea en cuanto se abra la ventana de reservas, en lugar de llamar y confiar en conseguir mesa esa misma noche
-- Si no se consigue reserva, vale la pena preguntar por sitio en la barra o en la zona de mostrador, ya que muchas cocinas de River North reservan algunos puestos para quienes llegan sin reserva
-- Conviene vestirse acorde al barrio: River North tiene un estilo cuidado pero no formal, así que la ropa informal elegante funciona en la mayoría de las mesas
-- Se recomienda dejar propina dentro del rango habitual en Estados Unidos para restaurantes con servicio completo, y lo normal es pagar con tarjeta o mediante pago sin contacto
-- El error más común entre los visitantes es presentarse sin reserva un viernes o sábado y esperar que los sienten enseguida; conviene contar con una espera o acudir a principios de semana
-
-Al tratarse del proyecto de debut de un chef respaldado por figuras tan reconocidas, es probable que Gingie siga siendo un local muy demandado durante un tiempo. Llegar con reserva, expectativas realistas sobre los tiempos de espera y el horario confirmado el mismo día es la diferencia entre entrar sin contratiempos y quedarse en la acera preguntándose por qué la puerta está cerrada.
+La dirección es 707 North Wells Street. Desde la estación Chicago de las líneas Marrón y Morada, en el cruce de Franklin y Chicago, hay unos tres minutos a pie. También puede utilizar la estación Chicago de la línea Roja, en el cruce de State y Chicago.

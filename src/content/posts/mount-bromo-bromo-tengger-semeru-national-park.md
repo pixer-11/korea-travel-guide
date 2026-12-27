@@ -51,7 +51,7 @@ draft: false
 updatedDate: '2026-12-25'
 ---
 
-## Why Bromo pulls people out of bed at 3am
+## Sunrise over Bromo's vast caldera
 
 You feel the cold before you see anything. At Penanjakan or King Kong Hill, the air at 2,700 metres bites through a borrowed jacket while you wait in the dark.
 

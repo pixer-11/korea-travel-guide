@@ -101,7 +101,7 @@ Your ticket assigns you a fixed, one-way circuit, so you won't see everything on
 
 The stonework is the real draw. Up close, the best walls are cut so precisely that the blocks fit without mortar.
 
-## The 7am window
+## Morning mist before the trains arrive
 
 Machu Picchu's crowd pattern follows the timed-entry system, and our foot-traffic data is clear about it. The calmest hour is 7am–8am, on weekdays and weekends alike. That is just after gates open at 6:30am and before the morning trains have delivered their day-trippers.
 

@@ -163,7 +163,7 @@ Go in the morning. As of December 2026, you can see the gorillas until 3:45pm, a
 
 You no longer need a zoo ticket to see the five-storied pagoda of the old Kan'ei-ji temple up close. Since 7 October 2026 the path around it is entered from the approach to Ueno Toshogu shrine, on the days and at the hours the zoo is open.
 
-## Beating the 10am–6pm weekend crush
+## The zoo first, then the museums
 
 The park's own foot traffic pattern is consistent: weekends stay comparatively calm from 7am until crowds build toward the 10am to 6pm window, when paths, the museum forecourts, and the pond boathouse all reach peak density. Weekdays follow a similar shape but with a gentler peak.
 

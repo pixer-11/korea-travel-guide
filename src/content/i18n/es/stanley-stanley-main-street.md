@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stanley-stanley-main-street
-srcHash: 'b862bccc324a'
+srcHash: '950be4d46973'
 title: 'Stanley Main Street: Guía de viaje (4.2★)'
 description: 'Stanley Main Street es la franja de restaurantes junto al mar en Stanley, al sur de la isla de Hong Kong, donde restaurantes y bares dan directamente a la bahía de Stanley. 4.2★ (538 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Stanley Main Street es la franja de restaurantes junto al mar en Stanley, al sur de la isla de Hong Kong, donde restaurantes y bares dan directamente a la bahía de Stanley. Figura como abierta de 11:00 a 22:00 todos los días. Los fines de semana la afluencia llega a su punto máximo entre la 1pm y las 8pm, así que conviene ir entre las 9pm y las 10pm si se busca una mesa tranquila junto al agua.
@@ -55,13 +55,13 @@ Los precios son de rango medio-alto para Hong Kong, en buena medida porque lo qu
 
 Este es un lugar pensado para un almuerzo largo o una copa al atardecer, más que para un bocado rápido. Quien busque algo más económico y rápido encontrará más opciones informales en los callejones de Stanley Market y en las calles que suben hacia la terminal de autobuses.
 
-## La franja tranquila de las 9pm los fines de semana
+## Un postre cuando se van los excursionistas
 
 Los fines de semana, la calle tiene un ritmo bien marcado. Entre la 1pm y las 8pm es cuando más gente hay, con visitantes de un día moviéndose entre el mercado, la playa y las mesas junto al mar. Conviene evitar llegar a media tarde un sábado esperando encontrar mesa frente al mar, pues es justo cuando más se puede tener que esperar.
 
 La hora más tranquila del fin de semana es entre las 9pm y las 10pm. Para entonces, los grupos turísticos y las familias ya han tomado en su mayoría el autobús de regreso a la ciudad. El agua se oscurece, se encienden las luces del paseo y de Murray House, y las mesas se despejan.
 
-Conviene, eso sí, estar pendiente del reloj: la calle figura como abierta hasta las 10pm, de modo que llegar a las 9pm deja aproximadamente una hora. Es mejor planear una copa o un postre que una cena completa, y conviene revisar los horarios del último autobús de vuelta a Central antes de acomodarse.
+Conviene, eso sí, estar pendiente del reloj: cada restaurante fija su propia hora de cierre, así que piense en tomar una copa o un postre más que en una cena completa y consulte los horarios del último autobús de vuelta a Central antes de acomodarse.
 
 ## Consejos para conseguir mesa junto al agua
 

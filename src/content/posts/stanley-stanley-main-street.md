@@ -67,6 +67,7 @@ faq:
     a: "Murray House and the Blake Pier pavilion sit at the western end. Stanley Market, Tin Hau Temple, Stanley Main Beach and Stanley Military Cemetery are all within walking distance."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## A street with the sea on one side
@@ -106,13 +107,13 @@ Prices sit on the mid-range to pricier side for Hong Kong, largely because you'r
 
 Expect this to be a place for a long lunch or a drink at sunset rather than a quick snack. If you want something cheaper and faster, the lanes of Stanley Market and the streets up towards the bus terminus have more casual options.
 
-## The 9pm window on weekends
+## Dessert after the day trippers leave
 
 On weekends the street has a clear rhythm. From 1pm to 8pm it's at its busiest, with day-trippers moving between the market, the beach and the waterfront tables. Try not to turn up mid-afternoon on a Saturday expecting a seaside seat; that's when you're most likely to wait.
 
 The quietest weekend hour is 9pm to 10pm. By then the tour groups and families have mostly taken the bus back to town. The water goes dark, the lights along the promenade and Murray House come on, and the tables thin out.
 
-Keep an eye on the clock, though. The street is listed as open until 10pm, so a 9pm arrival gives you roughly an hour. Plan for a drink or dessert rather than a full dinner, and check the last bus times back to Central before you settle in.
+Keep an eye on the clock, though. Each restaurant sets its own closing time, so plan for a drink or dessert rather than a full dinner, and check the last bus times back to Central before you settle in.
 
 ## Taking a table by the water
 

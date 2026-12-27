@@ -86,7 +86,7 @@ The museum is about four kilometres north of the Darwin CBD along the coast. Dri
 
 Public buses run from the city towards Fannie Bay. Routes and timetables change, so check the Darwin bus network's current schedule before relying on one. A taxi or rideshare from the waterfront is short and simple.
 
-## Timing your visit around the 4pm close
+## Indigenous art first, Cyclone Tracy later
 
 The doors open at 10am and close at 4pm, seven days a week. The day is short, so plan around it. Two to three hours is about right. That covers the Indigenous art, Cyclone Tracy, Sweetheart and a walk through the maritime gallery without rushing.
 

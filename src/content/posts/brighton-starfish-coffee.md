@@ -91,7 +91,7 @@ The name shares its title with Prince's 1987 song from *Sign o' the Times*. Whet
 
 It's also one of the better-reviewed brunch spots in Brighton, with well over a thousand reviews and consistently high marks. Prices are mid-range. It costs more than a takeaway bacon roll and less than a sit-down dinner in the Lanes.
 
-## The 3pm hard stop
+## Breakfast before a walk to the sea
 
 The hours here shape the whole visit, so read them before you plan anything else.
 

@@ -101,7 +101,7 @@ Red Market sits on Macau's northern peninsula, between the historic centre and t
 
 Macau's Light Rapid Transit doesn't serve this part of the peninsula, so plan on buses, taxis or your own feet.
 
-## The 7am window, and the 11am wall
+## Fresh produce and uncrowded morning aisles
 
 Timing decides what kind of visit you get. The market opens at 6:00 AM every day of the week. It is calmest between 7am and 9am, on weekdays and weekends alike.
 

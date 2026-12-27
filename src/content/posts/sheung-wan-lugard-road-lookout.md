@@ -95,7 +95,7 @@ That's the "plank road" people talk about. It feels narrow and exposed, but it's
 
 From the Peak Tower, the lookout is roughly 15–20 minutes at an easy pace. You'll know you've arrived when people stop walking and start lining up along the rail.
 
-## Dusk, darkness and the 9pm crowd
+## Lit towers against a twilight sky
 
 Timing changes this view more than anything else. In daylight you see the harbour traffic, the green slopes of Kowloon's hills and the shape of the city. After dark you get the famous wall of lit towers.
 

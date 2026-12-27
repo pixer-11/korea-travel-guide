@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-heavenly-desserts-york
-srcHash: 'b1a33ea92454'
+srcHash: '2214a3c06280'
 title: 'Heavenly Desserts: guía de viaje de York (4.7★)'
 description: 'En pleno centro de York, en el 19-21 de Blake St y a pocos pasos de la catedral (York Minster) y de St Helen''s Square, Heavenly Desserts es un elegante café de postres con gofres creativos, fondue de chocolate y copas de helado. 4.7★ (2,781 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En pleno centro de York, en el 19-21 de Blake St y a pocos pasos de la catedral (York Minster) y de St Helen''s Square, Heavenly Desserts es un elegante café de postres con gofres creativos, fondue de chocolate y copas de helado. Los momentos más tranquilos son entre semana de 10am a 11am y, los fines de semana, de 9pm a 11pm. Conviene evitar las franjas de mayor afluencia: los fines de semana de 10am a 2pm y de 5pm a 9pm.'
@@ -44,7 +44,7 @@ La fondue es el plato para compartir. Consiste en un recipiente de chocolate fun
 
 Plantéelo como el postre completo y no como un capricho tras una cena copiosa. Si acaba de tomar tres platos en algún restaurante de Petergate, lo más realista es compartir uno solo.
 
-## La franja de las 9pm durante el fin de semana
+## Un postre después de la función en el Theatre Royal
 
 Aquí está la peculiaridad horaria del local. Casi todas las cafeterías diurnas de York cierran a primera hora de la tarde, mientras que Heavenly Desserts abre hasta las 11pm de domingo a viernes y hasta las 11:30pm los sábados. Es, por tanto, uno de los pocos sitios cerca de la catedral donde sentarse a tomar un postre a última hora de la noche.
 

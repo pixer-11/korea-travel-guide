@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-rise
-srcHash: 'bd722bbb79f8'
+srcHash: 'fd58d3d1040a'
 title: 'Rise.: guía de viaje de York (4.7★)'
 description: En el 44 de Fossgate, en pleno centro de York, se encuentra Rise., un restaurante de brunch a pocos pasos de los Shambles y del Merchant Adventurers' Hall. Con 4.7★ y 1,044 reseñas, aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el 44 de Fossgate, en pleno centro de York, se encuentra Rise., un restaurante de brunch a pocos pasos de los Shambles y del Merchant Adventurers' Hall. Abre a las 8am entre semana y a las 9am los fines de semana, y cierra todos los días a las 5pm. Las mesas más tranquilas se consiguen entre las 4pm y las 5pm. Conviene evitar las mañanas de fin de semana, de 9am a 3pm, que es cuando más gente hay.
@@ -41,7 +41,7 @@ Al ser tan compacto el centro de York, llegar resulta sencillo. Casi todo el rec
 
 Fossgate es una calle estrecha de sentido único. Por la mañana, tenga cuidado con las furgonetas de reparto.
 
-## La franja de las 4pm
+## Un almuerzo tardío o un café sin prisas
 
 Esto es lo más útil que debe saber sobre Rise.: su hora más tranquila es la última. De 4pm a 5pm, tanto entre semana como en fin de semana, el local está en su momento de mayor calma. En la mayoría de los locales de brunch la afluencia baja a media mañana, pero en este ocurre justo antes del cierre.
 

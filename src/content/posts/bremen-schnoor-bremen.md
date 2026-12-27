@@ -99,7 +99,7 @@ What you'll find along the way:
 
 Look up as well as along. The best details are in the carved door frames, hanging shop signs and window boxes at first-floor height.
 
-## The 7am Schnoor
+## Schnoor by morning light and lamplight
 
 Schnoor's timing quirk is that it belongs to two different crowds. On weekdays it's calmest between 7am and 8am. At weekends the quiet window shifts to early morning and again late in the evening. At those hours you'll mostly share the cobbles with residents taking out bins or walking dogs, and the narrow passages are clear enough to photograph end to end.
 

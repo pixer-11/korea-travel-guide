@@ -94,7 +94,7 @@ Things worth carrying:
 - Mosquito repellent, especially from late spring through autumn.
 - A light rain layer, since the hills catch showers the city misses.
 
-## Day, dusk or midnight
+## Watching Taipei 101 light up
 
 The lookout is open day and night. It's an outdoor hillside, though, so trail conditions, typhoon closures and special-event arrangements can change that. Check before a late-night trip.
 

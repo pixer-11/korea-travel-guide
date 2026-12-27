@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: san-miguel-de-allende-parroquia-de-san-miguel-arcangel
-srcHash: '63d748c4ea04'
+srcHash: '3068c9b08449'
 title: 'Parroquia de San Miguel Arcángel: guía de viaje de San Miguel de Allende'
 description: En el lado sur del Jardín Allende, en la Zona Centro de San Miguel de Allende, se alza la Parroquia de San Miguel Arcángel. Con 4.8★ (25,724 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En el lado sur del Jardín Allende, en plena Zona Centro de San Miguel de Allende, se alza la Parroquia de San Miguel Arcángel. Es la iglesia neogótica de color rosa que aparece en todas las postales de la ciudad. Puede visitarse por dentro de lunes a sábado de 9am a 2pm, y los lunes, martes, miércoles y viernes vuelve a abrir de 4pm a 7pm. Según la información disponible, el domingo permanece cerrada. La franja con más afluencia, y por tanto la que conviene evitar, es la del sábado entre las 10am y las 2pm.
+quickAnswer: En el lado sur del Jardín Allende, en plena Zona Centro de San Miguel de Allende, se alza la Parroquia de San Miguel Arcángel. Es la iglesia neogótica de color rosa que aparece en todas las postales de la ciudad. La iglesia abre todos los días de 7am a 2pm y de 4pm a 9pm. Los domingos se celebran misas a lo largo del día. La franja con más afluencia, y por tanto la que conviene evitar, es la del sábado entre las 10am y las 2pm.
 faq:
   - q: ¿Cuál es el horario de la Parroquia de San Miguel Arcángel?
-    a: De lunes a sábado abre de 9am a 2pm. Los lunes, martes, miércoles y viernes reabre por la tarde, de 4pm a 7pm. Los jueves y sábados solo abre por la mañana, y el domingo figura como cerrada.
+    a: Todos los días de 7am a 2pm y de 4pm a 9pm. De lunes a sábado hay misa a las 7am, a las 12pm y a las 8pm, y los domingos se celebran nueve misas, así que aproveche los intervalos entre ellas para visitar el interior.
   - q: ¿Cuándo hay más gente?
-    a: Los sábados entre las 10am y las 2pm. Si va en sábado, llegue a las 9am; otra opción es acudir una tarde entre semana, cuando reabre a las 4pm.
+    a: Los sábados entre las 10am y las 2pm. Si va en sábado, llegue temprano; otra opción es acudir una tarde entre semana, cuando reabre a las 4pm.
   - q: ¿Hay que vestir de alguna manera concreta?
     a: Se trata de una parroquia en pleno uso. Lleve los hombros cubiertos, evite los pantalones muy cortos, quítese el sombrero al entrar y no use flash. Durante las celebraciones no se debe tomar ninguna fotografía.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -48,15 +48,15 @@ Para el interior bastan entre veinte y treinta minutos. Sume otra media hora par
 
 ## Cómo organizarse con el horario partido
 
-Los horarios suelen confundir a los visitantes. Las puertas se abren a las 9am todos los días salvo el domingo, que figura como cerrado. A mediodía se cierra de 2pm a 4pm, y no todos los días hay apertura por la tarde.
+La iglesia abre todos los días, incluido el domingo. Por la tarde cierra durante dos horas y parte del tiempo restante se dedica a las misas.
 
-- **Lunes, martes, miércoles y viernes:** de 9am a 2pm y de 4pm a 7pm
-- **Jueves y sábado:** solo de 9am a 2pm
-- **Domingo:** cerrado
+- **Horario de apertura:** de 7am a 2pm y de 4pm a 9pm, todos los días
+- **Misas de lunes a sábado:** a las 7am, a las 12pm y a las 8pm
+- **Misas del domingo:** nueve, la primera a las 7am y la última a las 8pm
 
-El sábado exige más precaución. Entre las 10am y las 2pm tanto la iglesia como la plaza se llenan, y tendrá que compartir la nave con grupos organizados y cortejos nupciales. Si solo dispone del sábado, preséntese a las 9am en punto.
+El sábado exige más precaución. Entre las 10am y las 2pm tanto la iglesia como la plaza se llenan, y tendrá que compartir la nave con grupos organizados y cortejos nupciales. Si solo dispone del sábado, llegue antes de las 10am.
 
-Entre semana, la reapertura de las 4pm es una apuesta segura. Con la luz de la tarde, la cantera adquiere un tono más cálido, y al salir a las 7pm la plaza empieza justo a animarse.
+Entre semana, la reapertura de las 4pm es una apuesta segura. Con la luz de la tarde, la cantera adquiere un tono más cálido, y puede salir al anochecer, justo cuando la plaza empieza a animarse.
 
 ## Visitar una iglesia en pleno uso
 
@@ -86,4 +86,4 @@ Desde la central de autobuses, un breve trayecto en taxi lo deja en el Jardín. 
 
 Aunque la iglesia cierre sus puertas, la plaza sigue viva. En la misma esquina del Jardín se encuentra la Casa de Allende, donde nació el héroe de la Independencia Ignacio Allende y que hoy alberga un museo de historia. Pegado a la Parroquia está el Templo de San Rafael.
 
-Al anochecer se ilumina la fachada. Los mariachis se reúnen en el Jardín a la espera de que alguien los contrate, y los vendedores ambulantes ofrecen antojitos desde sus carritos. Muchas de las terrazas de las cuadras vecinas miran hacia las agujas, así que una copa al atardecer le regalará la vista que buscan casi todos los visitantes. Eso sí, si también quiere conocer el interior, vuelva a la puerta a las 4pm del día siguiente.
+Al anochecer se ilumina la fachada. Los mariachis se reúnen en el Jardín a la espera de que alguien los contrate, y los vendedores ambulantes ofrecen antojitos desde sus carritos. Muchas de las terrazas de las cuadras vecinas miran hacia las agujas, así que una copa al atardecer le regalará la vista que buscan casi todos los visitantes. Si también quiere conocer el interior, la iglesia vuelve a abrir a las 7am del día siguiente.

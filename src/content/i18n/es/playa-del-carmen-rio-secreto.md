@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: playa-del-carmen-rio-secreto
-srcHash: '8bd6d9c86cc2'
+srcHash: '944aae7eb32c'
 title: 'Río Secreto, Playa del Carmen: guía de viaje (4.7★)'
 description: Río Secreto es un recorrido guiado por un río subterráneo que se encuentra muy cerca de Playa del Carmen, en el Km 283.5 de la carretera federal en dirección a Tulum. Con 4.7★ (8,566 reseñas), aquí encontrará lo que opinan los visitantes, el horario y varios consejos.
 quickAnswer: Muy cerca de Playa del Carmen, en el Km 283.5 de la carretera federal en dirección a Tulum, se encuentra Río Secreto, donde se recorre con guía un río subterráneo. A la luz de la lámpara del casco, el visitante camina, vadea y flota en una cueva llena de estalactitas y estalagmitas. Abre todos los días de 9am a 2pm, así que conviene reservar con antelación un turno por la mañana y llegar sin protector solar.
@@ -58,15 +58,15 @@ Dentro de la cueva, el agua está más fría que la del Caribe. El traje de neop
 
 Entre el registro, el cambio de ropa y el trayecto en coche, calcule en total aproximadamente medio día. No hace falta ser un gran nadador, aunque sí moverse con seguridad sobre un terreno mojado y resbaladizo.
 
-## Reservar un turno antes de las 2pm
+## Reserva con antelación una visita por la mañana
 
-El horario es corto: de 9am a 2pm, todos los días de la semana y sin día de cierre. Las salidas de los recorridos se concentran en esa franja, de modo que aquí no sirve un plan de tarde. Presentarse a la 1:45 con la esperanza de unirse a un grupo es un error que sale caro.
+El horario es corto: de 9am a 2pm, todos los días de la semana y sin día de cierre. Ese es el horario de salida de los recorridos, así que no se puede dejar la visita para última hora de la tarde. Presentarse a la 1:45 con la esperanza de unirse a un grupo es un error que sale caro.
 
 Así funciona en la práctica:
 
 - **Reserve en línea con antelación.** Los grupos son reducidos y van con guía, por lo que los turnos se agotan, sobre todo en la temporada alta de invierno.
 - **Elija una salida temprana.** Llegar cerca de la apertura de las 9am suele permitir adelantarse al tráfico de cruceristas y excursionistas que bajan por la carretera 307.
-- **Pague con tarjeta al reservar.** Consulte los paquetes vigentes en el sitio web oficial, ya que aquí no se indican precios.
+- **Pague con tarjeta al reservar.** Consulte los paquetes vigentes en el sitio web oficial.
 - **Deje propina al guía.** En México es costumbre dar propina en efectivo a los guías turísticos, preferiblemente en pesos.
 - **Llegue con tiempo para el registro.** Hace falta un rato para cambiarse, enjuagarse y ajustarse el equipo antes de que salga el grupo.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-saladin-citadel
-srcHash: 'd1fe1a9803a9'
+srcHash: '461809e6b813'
 title: 'Ciudadela de Saladino: guía de viaje de El Cairo (4.6★)'
 description: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Su horario es de 8am–5pm. Con 4.6★ y 37,076 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Su horario es de 8am–5pm. Lo más tranquilo suele ser la franja de 8am–9am y la de 4pm–5pm. Conviene evitar los fines de semana entre las 10am y las 3pm. Para recorrer la Mezquita de Muhammad Ali, las mezquitas más antiguas y las murallas occidentales, calcule unas 2–3 horas.
@@ -59,7 +59,7 @@ Si ya está recorriendo El Cairo islámico, lo ideal es subir en coche y bajar d
 
 El recinto abre de 8am–5pm todos los días de la semana. Los horarios de los monumentos egipcios cambian según la temporada y en algunos días festivos, por lo que conviene consultar los de este mes en la web oficial del Ministerio de Turismo y Antigüedades.
 
-## Zapatos, pañuelos y la apertura de las 8am
+## Normas de visita en las mezquitas y entradas oficiales
 
 **Horarios.** Tanto entre semana como en fin de semana, las horas más tranquilas suelen ser de 8am–9am y de 4pm–5pm. Evite presentarse los fines de semana entre las 10am y las 3pm, cuando los grupos de autocar y las excursiones escolares abarrotan los patios de las mezquitas. En Egipto el fin de semana cae en viernes y sábado. Los viernes, las mezquitas en activo pueden cerrar a los turistas en torno a la oración del mediodía.
 

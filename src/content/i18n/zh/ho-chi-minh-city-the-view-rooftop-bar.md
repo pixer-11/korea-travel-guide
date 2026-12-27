@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: ho-chi-minh-city-the-view-rooftop-bar
-srcHash: '34aee110f6f6'
+srcHash: 'bb62857cc32b'
 title: The View Rooftop Bar：胡志明市旅行指南（4.6★）
 description: The View Rooftop Bar位于胡志明市滨城坊（第一郡）裴援街（Bùi Viện）195号的德旺酒店（Duc Vuong Hotel）9楼，楼下就是背包客街。评分4.6★（5,213条评价），这里汇总了游客评价、营业时间和实用贴士。
 quickAnswer: The View Rooftop Bar位于胡志明市滨城坊（第一郡）裴援街（Bùi Viện）195号的德旺酒店（Duc Vuong Hotel）9楼，楼下就是背包客街。每天早上7点至下午4点通常最清静。想抢到栏杆边的座位，就别在周末晚上7点至11点之间来。
@@ -34,7 +34,7 @@ faq:
 - **叫Grab**：这是当地人最常用的打车软件。晚上别让司机开进裴援街，最好在附近路口下车，因为街上挤满了人，车只能一点点往前挪。
 - **从滨城市场（Bến Thành）出发**：往西南方向经过9月23日公园，走路大约15分钟，非常轻松。
 
-## 下午4点的转换
+## 入夜前静看第一郡的屋顶
 
 作为天台酒吧，这里的营业时间颇为少见：每周七天，从早上7点一直开到凌晨2点。于是这里有了两种截然不同的氛围，转折点就在傍晚前后。
 

@@ -97,7 +97,7 @@ Turn slowly and the plan reveals itself:
 
 The scale is deliberate. Putrajaya was planned from scratch in the 1990s as Malaysia's administrative capital, and this plaza is where the plan makes its loudest statement.
 
-## The 7am window
+## First light on the pink mosque
 
 Timing matters more than anything else here. The quietest stretch is usually 7am–9am, on weekdays and weekends alike. Sunrise in Malaysia falls around 7am through most of the year. Arriving then gives you low sun on the mosque's pink stone and a flag ring with nobody in your frame.
 

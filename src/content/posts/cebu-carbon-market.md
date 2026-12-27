@@ -67,7 +67,7 @@ faq:
 aiGenerated: true
 draft: false
 ---
-## Stalls from midnight
+## Highland vegetables and seafood on ice
 
 Carbon Market runs on farmers' hours. Most days it opens at midnight, while trucks from the Cebu highlands are still unloading. The stalls run along covered aisles and spill onto the pavement around M. C. Briones Street. You'll find:
 

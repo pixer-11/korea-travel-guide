@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: giza-giza-necropolis
-srcHash: 'a5fbeef6dba9'
+srcHash: '809e2b4ae66c'
 title: 'Necrópolis de Guiza: guía de viaje (4.6★)'
 description: La Necrópolis de Guiza ocupa la meseta desértica que domina Al Haram, el barrio de Guiza situado al final de la calle de las Pirámides, a unos 15–20 km al suroeste del centro de El Cairo. Con 4.6★ (112,984 reseñas), recogemos las opiniones de los visitantes, el horario y varios consejos prácticos.
 quickAnswer: 'La Necrópolis de Guiza ocupa la meseta desértica que domina Al Haram, el barrio de Guiza situado al final de la calle de las Pirámides, a unos 15–20 km al suroeste del centro de El Cairo. Abre todos los días a las 7am y la última entrada es a las 4pm. Las primeras horas son las más tranquilas: hasta las 9am, más o menos, entre semana y hasta las 10am los fines de semana. El sábado y el domingo conviene no llegar entre las 10am y las 2pm, cuando se concentra el mayor número de visitantes. La entrada principal ya no es la antigua puerta junto al Mena House, sino el centro de visitantes de la autopista de Fayum (Fayoum Highway).'
@@ -52,7 +52,7 @@ Este templo está levantado con enormes bloques de granito rosa, ensamblados sin
 
 La terraza se llena enseguida y casi todo el mundo hace la misma foto de frente. Si camina hasta el borde del recinto, podrá encuadrar la Esfinge con la pirámide de Kefrén al fondo. Desde ese ángulo se comprende que todo el conjunto se concibió como una unidad.
 
-## Cómo adelantarse a la avalancha de las 10am
+## El sol de la mañana sobre las pirámides y la Esfinge
 
 En pocos lugares de El Cairo importa tanto madrugar como aquí. El recinto abre a las 7am todos los días y la última entrada es a las 4pm, tanto en verano como en invierno. Durante el Ramadán abre a las 8am y la última entrada es a las 3:30pm.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yas-island-yas-bay
-srcHash: 'ca6fc1cf92b1'
+srcHash: '9aa1bce91864'
 title: 'Yas Bay: guía de viaje de Isla Yas (4.7★)'
 description: En Isla Yas, Abu Dabi, el paseo marítimo de Yas Bay reúne terrazas de restaurantes y el Etihad Arena junto al agua, y permanece abierto a cualquier hora. 4.7★ (5,013 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En Isla Yas, Abu Dabi, el paseo marítimo de Yas Bay reúne terrazas de restaurantes y el Etihad Arena junto al agua, y permanece abierto a cualquier hora. Las horas más tranquilas van de 7am a 10am entre semana y de 7am a 12pm el fin de semana. Conviene evitar las tardes y noches del fin de semana, de 4pm a 11pm, que es cuando hay más gente.
@@ -26,7 +26,7 @@ Casi todo el ocio de Abu Dabi transcurre en interiores climatizados, pero Yas Ba
 
 El paseo marítimo abre las 24 horas, todos los días. Sin embargo, cada restaurante y cada bar fija su propio horario: que el paseo esté abierto no significa que las cocinas lo estén.
 
-## El paseo a las 7am
+## Un paseo junto al agua antes del calor
 
 A primera hora de la mañana, Yas Bay es prácticamente suyo. Entre semana, la mayor tranquilidad se da entre las 7am y las 10am. El fin de semana la calma se prolonga más, de 7am a 12pm.
 

@@ -94,7 +94,7 @@ It's a working square, so don't expect a museum. Through the day you'll see resi
 
 The plaza is consistently well rated, and the reviews mostly praise it for exactly this: an easy, well-kept place to sit down in a town that otherwise feels like desert and highway. Allow 20–40 minutes if you just want to walk the paths, sit for a while and photograph the square. Stay longer if you're people-watching in the evening.
 
-## The 7am window
+## An empty plaza before your flight
 
 This is the one time of day you get the square almost to yourself. Our foot-traffic data shows the plaza is quietest between **7am and 8am**, on weekdays and weekends alike. That works well with how Nazca runs, because Nazca Lines overflights are usually booked for the morning.
 

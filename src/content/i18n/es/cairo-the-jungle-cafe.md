@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-the-jungle-cafe
-srcHash: '62a1dd89e96c'
+srcHash: 'c7a9125d7710'
 title: 'The Jungle café: guía de viaje de El Cairo (4.4★)'
 description: En el número 7 de la calle Emad El-Deen, en el distrito de Azbakeya, en pleno centro de El Cairo y a pocos pasos de la estación de metro Orabi (Línea 1), se encuentra The Jungle café, una cafetería de precios económicos. Con una valoración de 4.4★ (942 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el número 7 de la calle Emad El-Deen, en el distrito de Azbakeya, en el centro de El Cairo, se encuentra The Jungle café, una cafetería de precios económicos a pocos pasos de la estación de metro Orabi (Línea 1). Abre todos los días de 9am a medianoche, salvo los viernes, cuando no abre hasta el mediodía. Las horas más tranquilas suelen ser de 9am a 1pm. Si busca una mesa sin bullicio, evite las noches del fin de semana entre las 8pm y las 11pm.
@@ -36,7 +36,7 @@ Lo más recomendable es ir en metro. El tráfico de El Cairo es imprevisible, y 
 
 Los taxistas y los conductores de aplicaciones de transporte conocen la calle Emad El-Din por su nombre. Si les indica «Emad El-Din, Orabi» junto con el número del edificio, normalmente le dejarán en el tramo correcto. Como la numeración de las calles del centro puede ser irregular, tenga a mano la ubicación en el mapa al acercarse.
 
-## Los viernes, desde el mediodía
+## Un café después del rezo del viernes
 
 El horario semanal tiene una particularidad. De sábado a jueves, el café abre a las 9am y cierra a medianoche, mientras que el viernes no abre hasta las 12pm.
 

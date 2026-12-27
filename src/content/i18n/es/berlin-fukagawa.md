@@ -1,57 +1,39 @@
 ---
 lang: es
 slug: berlin-fukagawa
-srcHash: 'ec9ae7de860f'
+srcHash: '43f7c5e0016c'
 title: 'Fukagawa: dónde comer en Berlín'
-description: En pleno barrio berlinés de Kreuzberg acaba de abrir Fukagawa, un restaurante japonés de menú degustación. Lo lleva el mismo equipo que está detrás de algunas de las casas de ramen más populares de la ciudad.
-quickAnswer: 'En pleno barrio berlinés de Kreuzberg acaba de abrir Fukagawa, un restaurante japonés de menú degustación. Lo lleva el mismo equipo que está detrás de algunas de las casas de ramen más populares de la ciudad. No espere un cuenco de fideos rápido: aquí se sirve una cena refinada de varios pases con influencia francesa. Antes de ir, compruebe el horario vigente y reserve con antelación.'
+description: Fukagawa combina ingredientes japoneses y técnicas francesas en Kreuzberg, Berlín. Puede compartir platos de la carta o dejar que elija el chef.
+quickAnswer: Fukagawa es una brasserie japonesa en Fichtestraße 31, en el barrio berlinés de Kreuzberg. En diciembre de 2026, The Berliner explicó que se podía pedir a la carta para compartir o dejar la elección en manos del chef. La cocina combina ingredientes japoneses y técnicas francesas, con platos que iban del hamachi madurado al wagyu asado sobre carbón binchotan.
 faq:
-  - q: ¿Qué tipo de cocina ofrece Fukagawa en Berlín?
-    a: Un menú degustación japonés de varios pases con influencias francesas. Aunque lo firma el equipo de algunas de las casas de ramen más populares de Berlín, no es una barra de ramen, sino un restaurante más refinado con servicio en mesa. Consulte la carta vigente en los canales del propio restaurante.
-  - q: ¿Hace falta reservar en Fukagawa?
-    a: Cuente con reservar con antelación. Se trata de un restaurante de degustación nuevo y muy comentado, y las cocinas de menú cerrado se preparan para un número fijo de comensales. Indique cualquier restricción alimentaria al hacer la reserva.
-  - q: ¿Dónde está Fukagawa y cómo se llega?
-    a: Se encuentra en Kreuzberg. El principal nudo de U-Bahn del barrio es Kottbusser Tor (U1, U3, U8), y la U1 también para en Görlitzer Bahnhof y Schlesisches Tor. Compruebe la dirección exacta antes de ir para localizar la parada más cercana.
-  - q: ¿Cuánto tiempo conviene reservar para la cena?
-    a: Un menú degustación dura más que una comida a la carta, así que cuente con dedicarle toda la noche y no programe nada justo después.
-  - q: ¿Cuál es el horario de Fukagawa?
-    a: Los restaurantes recién abiertos suelen ajustar sus horarios. Consulte la web oficial de Fukagawa o su página de reservas antes de la visita.
+  - q: ¿Dónde está Fukagawa en Berlín?
+    a: La dirección completa es Fichtestraße 31, 10967 Berlín, en Kreuzberg. Ocupa el antiguo local de Tante Fichte.
+  - q: ¿Es obligatorio pedir un menú degustación?
+    a: No. En diciembre de 2026, The Berliner explicó que se podía pedir a la carta para compartir o dejar que eligiera el chef.
+  - q: ¿Qué tipo de cocina hace la brasserie?
+    a: Combina ingredientes japoneses con técnicas francesas. El caldo dashi y el condimento tare aportan sabores propios del ramen.
+  - q: ¿Qué pescados y mariscos han servido?
+    a: En diciembre de 2026, The Berliner mencionó el hamachi madurado y las ostras a la parrilla. También destacó la tempura.
+  - q: ¿Tiene relación con el Fukagawa de los años noventa?
+    a: Sí. Miki Nozawa, padre del restaurador Leonardo Donati, regentó en Berlín un restaurante japonés con el mismo nombre en los años noventa.
 ---
 
-## De la barra de ramen al menú degustación
+En Fukagawa puede organizar la comida en torno a unas cuantas raciones para compartir o dejar toda la elección en manos del chef. Esta brasserie de Kreuzberg abrió en enero de 2026 en torno a un menú cerrado de ocho o nueve pases, y la posibilidad de pedir platos sueltos llegó después. La cocina aplica técnicas francesas a ingredientes japoneses.
 
-Para el equipo que firma algunas de las barras de ramen más queridas de Berlín, Fukagawa es un proyecto más pausado y formal. Lo han abierto en Kreuzberg y, en lugar de cuencos de fideos, ofrecen un menú degustación japonés de varios pases con una clara influencia francesa.
+## Compartir platos o dejar que elija el chef
 
-Esa mezcla explica el revuelo que ha causado entre los comensales berlineses. Quien conozca su ramen ya sabe con qué rigor trabajan el caldo. En este caso, esa cocina se reparte a lo largo de una secuencia estructurada de pases en la que la técnica francesa convive con los sabores japoneses.
+El 24 de diciembre de 2026, The Berliner describió las dos formas de pedir en Fukagawa Brasserie. Los platos de la carta están pensados para compartir, de modo que cada comensal puede elegir lo que más le apetezca y probar también lo que pidan los demás.
 
-El nombre remite a Fukagawa, un antiguo barrio ribereño del distrito tokiota de Kōtō, conocido por su cultura gastronómica popular de la época Edo. Conviene entenderlo como una pista sobre la filiación de la cocina, no como la promesa de un plato concreto.
+Si tiene un plato concreto en mente, compruebe primero que esté en la carta. Si prefiere ver qué combinación propone la cocina, deje que elija el chef.
 
-## Qué supone aquí un menú degustación
+## Del caldo dashi a las brasas
 
-No llegue pensando en pedir de la carta plato a plato: lo que le espera es una progresión fija. Así funciona el formato de degustación de varios pases, y eso cambia la manera de organizar la velada:
+Leonardo Donati, el restaurador que está detrás de Fukagawa, tiene también dos locales de ramen en Berlín, y The Berliner reconoció esa experiencia en la cocina. Destacó el caldo dashi y el condimento tare, que aportan buena parte del sabor umami a los platos. Cuando el restaurante abrió, en enero de 2026, se preparaban cuatro caldos cada día, desde uno claro de pollo hasta un tonkotsu de hueso de cerdo y otro de verduras.
 
-- **Tiempo:** las cenas de varios pases se alargan, así que resérvese la noche entera.
-- **Restricciones alimentarias:** comuníquelas al reservar y no al sentarse, ya que los menús cerrados se preparan con antelación.
-- **Apetito:** aunque los pases son pequeños, al final suman. Mejor prescindir del döner previo a la cena.
-- **Bebidas:** pregunte si ofrecen maridaje en lugar de darlo por hecho.
+En diciembre de 2026, la misma publicación mencionó el hamachi madurado y la tempura. Las ostras se hacían a la parrilla y la carne de wagyu se asaba sobre carbón binchotan.
 
-Como el restaurante acaba de abrir, es probable que cambien tanto la carta como los precios. Para saber qué se sirve en este momento, consulte la web o la página de reservas de Fukagawa.
+## Dos restaurantes llamados Fukagawa en Berlín
 
-## Reservas y costumbres berlinesas en la mesa
+La brasserie está en Fichtestraße 31, 10967 Berlín, en Kreuzberg. En enero de 2026, la revista Falstaff informó de la apertura de Fukagawa en el antiguo local de Tante Fichte.
 
-Reserve con antelación. Un restaurante de degustación recién abierto y del que todo el mundo habla no admite clientes sin reserva, y las cocinas que trabajan con menú cerrado planifican de antemano el número de cubiertos. Sea puntual: un retraso puede demorar un pase para toda la sala.
-
-- **Pago:** muchos restaurantes de Berlín siguen prefiriendo el efectivo, y alguno no acepta otra cosa. Pregunte por el pago con tarjeta al hacer la reserva.
-- **Propina:** en restaurantes de este nivel lo habitual es dejar en torno a un diez por ciento de la cuenta. No deje monedas sobre la mesa; indique al camarero el importe total que desea pagar cuando le traiga el datáfono o recoja el efectivo (por ejemplo, «Machen Sie fünfzig», es decir, «cóbreme cincuenta»).
-- **La cuenta:** el personal no la trae si no se la pide. Solicítela con un «die Rechnung, bitte».
-- **Cancelaciones:** si cambian sus planes, cancele como es debido. Las cocinas pequeñas de menú cerrado sufren mucho cuando un cliente no se presenta, y muchas piden los datos de la tarjeta para cubrirse.
-
-Consulte el horario en los canales oficiales del restaurante antes de salir.
-
-## Cómo llegar a Kreuzberg y aprovechar la noche
-
-Kreuzberg tiene buena conexión de U-Bahn. Su principal nudo de transbordo es Kottbusser Tor (U1, U3, U8), y la U1, que circula en viaducto, para también en Görlitzer Bahnhof y Schlesisches Tor. Antes de salir, compruebe la dirección exacta de Fukagawa para saber cuál es la parada más cercana.
-
-Antes de cenar, merece la pena pasear junto al Landwehrkanal por Paul-Lincke-Ufer y Maybachufer, con bares a lo largo de la orilla. Algunos días entre semana se instala en Maybachufer el mercado turco (Türkischer Markt). Después de la cena, Oranienstraße reúne la mayor concentración de bares nocturnos del barrio, y Wiener Straße bordea el parque Görlitzer Park.
-
-Haga de Fukagawa el eje de la noche y organice lo demás a su alrededor: tras un menú degustación largo no queda sitio para una segunda cena.
+El nombre tiene una historia bastante más larga en Berlín. En los años noventa, Miki Nozawa, padre de Donati, regentaba uno de los primeros restaurantes japoneses de la ciudad. También se llamaba Fukagawa.

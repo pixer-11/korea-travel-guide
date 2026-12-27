@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-viktoria-park
-srcHash: '9fb6789380dc'
+srcHash: '14b998594ea8'
 title: 'Viktoria Park: guía de viaje de Berlín (4.5★)'
 description: En el barrio berlinés de Kreuzberg, el Viktoria Park cubre las laderas de la colina homónima. En la cima se alza el Monumento Nacional de hierro fundido que Schinkel dedicó a las guerras napoleónicas, y una cascada artificial desciende por la pendiente. Con 4.5★ (13,043 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el barrio berlinés de Kreuzberg, el Viktoria Park ocupa las laderas que rodean la cima de la colina del mismo nombre. Allí se alza el Monumento Nacional de hierro fundido que Schinkel dedicó a las guerras napoleónicas, y una cascada artificial desciende por la pendiente. Las horas más tranquilas son de 7am–8am entre semana y de 7am–9am los fines de semana. Conviene no llegar entre las 12pm y las 9pm de un sábado o domingo, cuando la cima registra su mayor afluencia. Calcule entre 1–2 horas de visita, o algo más si quiere terminar paseando por el Bergmannkiez, al pie de la colina.
@@ -46,7 +46,7 @@ Solo funciona en los meses cálidos y en invierno se apaga. Fuera de temporada e
 
 Lo mejor es contemplarla desde abajo. Empiece en el estanque de Kreuzbergstraße y suba por el sendero escalonado que bordea la cascada, así tendrá el agua al lado durante todo el ascenso hasta la cumbre. En la ladera sur hay además un pequeño viñedo, algo poco habitual en un parque berlinés.
 
-## La franja de las 7 de la mañana
+## Mañanas tranquilas en la terraza de la cima
 
 El Viktoria Park es una de las zonas verdes más concurridas de Kreuzberg. Aunque Google indica que abre las 24 horas, la hora que elija cambia mucho la experiencia.
 

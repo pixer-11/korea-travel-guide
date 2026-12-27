@@ -103,7 +103,7 @@ The tower sits at the very bottom of Kowloon, where Salisbury Road meets the wat
 
 Arriving by Star Ferry is the best way in. The tower comes into view from the deck as the boat crosses, and you step off almost underneath it.
 
-## The 7am rule for weekends
+## Photographing the clock tower in morning light
 
 Timing matters more here than at most monuments. The plaza is a free, open space beside a ferry pier and one of the city's main harbour viewpoints, so it fills up fast.
 

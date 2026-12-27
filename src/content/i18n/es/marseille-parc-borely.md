@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marseille-parc-borely
-srcHash: '39b7872f21ab'
+srcHash: '8c9771099842'
 title: 'Parc Borély: guía de viaje de Marsella (4,5★)'
 description: 'El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. 4,5★ (14.300 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parc Borély se encuentra al sur del centro de Marsella, en el distrito 8, entre las playas del Prado y el río Huveaune, y su entrada es gratuita todos los días de 6:30 a 21:00. Merece la pena visitarlo por su château del siglo XVIII, su jardín francés clásico con rosaledas y fuentes, y su lago, donde se pueden alquilar botes de remo. Los fines de semana se llena mucho, así que si quiere tener los caminos para usted solo, lo mejor es ir entre las 7:00 y las 9:00.
@@ -58,7 +58,7 @@ Dentro del parque hay una cafetería junto al lago, un lugar sencillo donde toma
 
 No hay que esperar un restaurante formal: es una cafetería de parque pensada para quienes están de paso, no para una comida sentada. Quien prefiera controlar mejor su comida puede llevar un pícnic, ya que los céspedes cercanos al lago son amplios y tienen sombra suficiente para pasar la tarde.
 
-## La curiosidad de las carreras de caballos
+## Un hipódromo dentro del parque histórico
 
 Pocos visitantes primerizos lo esperan, pero parte del recinto del Parc Borély incluye un hipódromo, el hipódromo de Marsella-Borély, trazado dentro de los límites históricos del parque. Es un vestigio de la ampliación de la finca en el siglo XIX, cuando las carreras de caballos se incorporaron a los terrenos de ocio junto con los jardines.
 

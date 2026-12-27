@@ -95,7 +95,7 @@ New Cairo is a long way from the Nile. Head east past the Ring Road and the old 
 
 It is listed as a breakfast restaurant and priced in the mid-range. Its reviews are consistently strong, and it has built up well over a thousand of them. It is known in New Cairo without being overrun. For a visitor staying out east, or one passing through on the way to the airport, it is a quieter alternative to the big mall food courts.
 
-## The 7:30am advantage
+## Early breakfasts and late dinners
 
 The hours are the most useful thing to know. Duchess opens at 7:30am and keeps going until 11:30pm, seven days a week. That is early for Cairo, a city that tends to start late and eat later. Plenty of New Cairo cafés don't open until mid-morning.
 

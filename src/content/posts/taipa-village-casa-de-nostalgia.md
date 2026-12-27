@@ -85,7 +85,7 @@ Taipa Village is on the north side of Cotai, and it's easy to reach without a ta
 
 The address is Avenida da Praia, plus code 5H36+M3J. Put that code into a map app and it will drop the pin on the promenade itself.
 
-## Timing your visit around the closed Monday
+## Quiet mornings and summer lotus blooms
 
 The house is shut every Monday. People who fly in for a long weekend get caught by this more than anything else.
 

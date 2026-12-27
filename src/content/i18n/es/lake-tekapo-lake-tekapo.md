@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-tekapo-lake-tekapo
-srcHash: 'f047834f84c5'
+srcHash: '872f2a7aa9cc'
 title: 'Lago Tekapo: guía de viaje (4.8★)'
 description: Junto al pueblo de Tekapo, en la cuenca de Mackenzie (Nueva Zelanda), se extiende el lago Tekapo, alimentado por glaciares y a unas tres horas en coche de Christchurch por la State Highway 8. Con una valoración de 4.8★ (350 reseñas), recogemos aquí las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'El lago Tekapo, de origen glaciar, se encuentra junto al pueblo del mismo nombre, en la cuenca de Mackenzie (Nueva Zelanda), a unas tres horas en coche de Christchurch por la State Highway 8. Por la mañana el agua luce su turquesa más nítido, y es también el mejor momento para visitar la iglesia de piedra del Buen Pastor (Church of the Good Shepherd). Conviene, además, pasar allí la noche: el lago forma parte de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie, y el verdadero espectáculo son las estrellas.'
@@ -40,11 +40,11 @@ Sobre un saliente rocoso, justo al este del puente del desagüe del lago, se alz
 
 Como ambos monumentos están muy cerca de la carretera principal, casi todos los autocares hacen aquí su primera parada. Basta con alejarse unos cientos de metros por la orilla, en cualquier dirección, para disfrutar de la playa de grava con mucha más tranquilidad. El horario de apertura del interior de la iglesia varía, así que conviene consultarlo en el lugar antes de organizar la visita.
 
-## La Reserva de Cielo Oscuro: Tekapo de madrugada
+## Observación de estrellas en la Reserva de Cielo Oscuro de Tekapo
 
 En 2012, la cuenca de Mackenzie recibió la designación de Reserva Internacional de Cielo Oscuro Aoraki Mackenzie. Gracias a la escasa contaminación lumínica, la altitud y la sequedad del aire, aquí se disfruta de uno de los cielos nocturnos más limpios del hemisferio sur. Para preservar la oscuridad, el alumbrado público del pueblo está apantallado a propósito.
 
-En las noches sin luna, la Vía Láctea cruza el cielo de un extremo a otro. Pueden observarse la Cruz del Sur y las Nubes de Magallanes, dos pequeñas galaxias que solo son visibles desde el hemisferio sur. En la colina que domina el pueblo se encuentra el Observatorio del Monte John (Mount John Observatory), perteneciente a la Universidad de Canterbury.
+En las noches sin luna, la Vía Láctea cruza el cielo de un extremo a otro. Pueden observarse la Cruz del Sur y las Nubes de Magallanes, dos pequeñas galaxias que nunca se ven desde la mayor parte del hemisferio norte. En la colina que domina el pueblo se encuentra el Observatorio del Monte John (Mount John Observatory), perteneciente a la Universidad de Canterbury.
 
 - **Mejores noches:** las cercanas a la luna nueva, con previsión de cielo despejado.
 - **Qué llevar:** una prenda de abrigo, incluso en verano. La cuenca es elevada y está en el interior, por lo que de noche la temperatura baja enseguida.

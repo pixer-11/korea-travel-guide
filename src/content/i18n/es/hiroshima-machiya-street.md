@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-machiya-street
-srcHash: '1fd62b1893c0'
+srcHash: '5446a6fe5631'
 title: 'Calle Machiya: Guía de Viaje de Hiroshima'
 description: La calle Machiya es un tranquilo callejón de antiguas casas de madera en el distrito de Saiwaicho, en Miyajima (Hatsukaichi, Hiroshima), a solo una manzana tierra adentro de la concurrida galería comercial de Omotesando.
 quickAnswer: La calle Machiya es un tranquilo callejón de antiguas casas de madera en el distrito de Saiwaicho, en Miyajima (Hatsukaichi, Hiroshima), a solo una manzana tierra adentro de la concurrida galería comercial de Omotesando. Se trata de una vía pública, abierta a cualquier hora, y recorrerla lleva entre 20 y 40 minutos. Los fines de semana conviene evitar la franja de 10:00 a 17:00, cuando llegan los visitantes de un día, y acudir entre las 18:00 y las 20:00, el momento más tranquilo.
@@ -45,7 +45,7 @@ La calle Machiya se encuentra en la isla de Itsukushima, conocida por todos como
 
 Miyajima cobra una tasa de entrada a los visitantes, que suele incluirse en el billete del ferri. La compañía naviera y el sitio oficial de la ciudad de Hatsukaichi publican el importe vigente. Desde el embarcadero de Miyajima, hay que caminar en dirección al santuario y luego girar una manzana tierra adentro desde Omotesando para llegar a Machiya-dori.
 
-## La calle a las seis de la tarde
+## Luces al anochecer y ciervos en los portales
 
 Este callejón tiene una particularidad en cuanto a horarios. Los fines de semana, el momento de mayor afluencia va de 10:00 a 17:00, cuando las multitudes del ferri se desbordan desde la galería comercial. Entre las 18:00 y las 20:00, en cambio, se vive el momento más tranquilo de todo el fin de semana.
 

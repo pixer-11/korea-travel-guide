@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-lanzhou-beef-noodles-halal-restaurant
-srcHash: '23ef445a94bf'
+srcHash: '25379b792b72'
 title: 'Lanzhou Beef Noodles (Halal restaurant): dónde comer en Ulán Bator'
 description: A los pies del Puente de la Paz (Peace Bridge), en el distrito de Khan-Uul (HUD 1st khoroo), Lanzhou Beef Noodles (Halal restaurant) sirve fideos halal a precios moderados. Queda a unos 20 minutos a pie al sur de la Plaza Sükhbaatar por la avenida Chinggis.
 quickAnswer: A los pies del Puente de la Paz (Peace Bridge), en el distrito de Khan-Uul (HUD 1st khoroo), Lanzhou Beef Noodles (Halal restaurant) sirve fideos halal a precios moderados. Se llega en unos 20 minutos a pie desde la Plaza Sükhbaatar, bajando hacia el sur por la avenida Chinggis. Abre de lunes a sábado de 9am–11pm y cierra los domingos. En una ciudad donde el invierno no da tregua, es una buena opción tanto para un desayuno caliente como para una cena tardía.
@@ -71,7 +71,7 @@ En Ulán Bator se paga con tarjeta de forma generalizada, y los vecinos suelen r
 
 Al tratarse de una cocina halal, no entre con comida de fuera, y menos aún si contiene cerdo. Tampoco cuente con acompañar los fideos de una cerveza: si le apetece beber algo, pregunte qué tienen en lugar de darlo por hecho. Sorber los fideos es lo normal. En los mostradores de Lanzhou, el aceite de guindilla y el vinagre son los complementos de rigor; si no los ve, pídalos.
 
-## Un tazón a las 9am y el inconveniente del domingo
+## Sopa de fideos caliente para desayunar
 
 Lo más práctico de este local es su horario. Abre a las 9am y cierra a las 11pm, de lunes a sábado. Esto permite tomar un caldo caliente en el desayuno, cuando buena parte de los restaurantes de la ciudad aún no han abierto.
 

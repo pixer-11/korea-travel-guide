@@ -129,7 +129,7 @@ Most visitors take a taxi from the centro, which is short and simple. Ask for "e
 
 Give yourself two to three hours if you want both the plateau and the canyon. An hour covers the main cactus areas and the viewpoints at a brisk pace.
 
-## Weekends, mornings and the 11am wave
+## Cross the plateau before the heat
 
 On weekdays, the crowd question barely exists. Foot traffic stays quiet across the whole 9am to 5pm opening window, so you can come whenever suits you.
 

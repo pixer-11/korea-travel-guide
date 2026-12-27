@@ -76,7 +76,7 @@ Ann Street is one end of Belfast's oldest walking shortcuts. The Entries are nar
 
 Pottinger's Entry is the one to find. It's a covered passage with the Morning Star pub partway along it, and it brings you out on High Street within a minute or two. Joy's Entry runs parallel to it. Take your cup through one of them and you get a slice of pre-Victorian Belfast before the city centre's chain-store frontages start again.
 
-## The 7am weekend window
+## Coffee before the shoppers arrive
 
 The weekend opening hour is this branch's real advantage. Doors open at 7am on Saturday and Sunday, and the quietest stretch runs **7am to 9am**. That's when you get a free seat and a barista with time to talk you through the beans.
 

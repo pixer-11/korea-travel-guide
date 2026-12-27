@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wanaka-new-world-wanaka
-srcHash: 'ee9980ccae58'
+srcHash: '2a05a3ddd490'
 title: New World Wānaka：瓦纳卡旅行指南（4.1★）
 description: New World Wānaka是瓦纳卡市中心的大型综合超市，位于20 Dunmore Street，从瓦纳卡湖畔步行上坡几分钟即到。评分4.1★（2,049条评价），这里汇总了游客评价、营业时间和实用建议。
 quickAnswer: New World Wānaka是瓦纳卡市中心的大型综合超市，位于20 Dunmore Street，从瓦纳卡湖畔往坡上走几分钟就到。营业时间为早上7点至晚上10点。每天最清静的时段是早上7点到10点，以及晚上8点到10点。周末上午11点到下午6点是客流高峰，尽量别在这个时候去。
@@ -34,7 +34,7 @@ Dunmore Street贯穿瓦纳卡小巧的市中心，与湖滨道路Ardmore Street�
 
 无论是从皇后镇（Queenstown）翻越卡德罗纳谷路（Cardrona Valley Road）开车过来，还是从北面的哈斯特山口（Haast Pass）南下，终点都正好是市中心。不少游客习惯一进镇先来这里采购，再去办入住。下午店里人多，这也是原因之一。
 
-## 攀登罗伊峰之前的早上7点
+## 备好攀登罗伊峰的午餐
 
 超市每天早上7点开门。在瓦纳卡，早起出发是常事。罗伊峰步道（Roys Peak Track）又长又陡，爬完要一整天。通往阿斯帕林山国家公园（Mount Aspiring National Park）和罗布罗伊冰川（Rob Roy Glacier）步道的路程很长，而且是未铺装的砂石路。冬天的时候，三锥山（Treble Cone）和卡德罗纳（Cardrona）滑雪场的停车场一早就会停满。
 

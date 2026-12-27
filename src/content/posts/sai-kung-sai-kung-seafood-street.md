@@ -150,7 +150,7 @@ All of them end at or near the Sai Kung bus terminus. From there, head toward th
 
 An Octopus card is the simplest way to pay on buses and minibuses. On weekend evenings, the queue for the ride back can be longer than the ride out, so leave extra time.
 
-## The 7am harbour
+## Morning seafood straight from the boats
 
 The street never closes, but the restaurants do. It is quietest between 7am and 8am, on weekdays and weekends alike. That's the window for a walk rather than a meal.
 

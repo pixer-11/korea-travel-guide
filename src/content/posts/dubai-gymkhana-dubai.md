@@ -1,25 +1,25 @@
 ---
 title: 'Gymkhana: Dubai Travel Guide'
-description: Gymkhana Dubai is a newly opened Indian restaurant that has quickly become one of the city's hardest dinner reservations to get.
+description: Gymkhana in Dubai pairs North Indian cooking with dishes exclusive to its Gate Village branch, from jackfruit ghee roast to black cod.
 country: United Arab Emirates
 region: Dubai
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - dubai
-  - new & trending
-quickAnswer: Gymkhana Dubai is a newly opened Indian restaurant that has quickly become one of the city's hardest dinner reservations to get. It's known for jewellery-box interiors and service modelled on an exclusive members' club. Book well ahead and confirm current hours and the exact location on the official website before you go.
+  - local restaurant
+quickAnswer: Gymkhana is a North Indian restaurant in Building 7 of Gate Village at Dubai International Financial Centre (DIFC). It's about eight minutes on foot from Emirates Towers station on the Red Line. The menu combines London favourites with Dubai specials such as jackfruit ghee roast and Wagyu beef with bone marrow. To reserve, call 04 575 4974, the number published by The National in September 2026.
 faq:
-  - q: Do I need a reservation for Gymkhana Dubai?
-    a: Yes, in practice. It's one of Dubai's most in-demand dinner bookings, so reserve through the official website or booking platform well in advance, especially for weekends.
-  - q: What kind of food does Gymkhana Dubai serve?
-    a: Indian food in a formal, sit-down setting. The concept follows the colonial-era Indian gymkhana clubs, as at the original Gymkhana in London's Mayfair. Check the current Dubai menu on the official channels, because it's new and may change.
-  - q: Is there a dress code?
-    a: Plan on smart dress. This is an upscale room with club-style service. Check the restaurant's site for any posted dress code before you go.
-  - q: How long should I set aside for dinner?
-    a: A full evening. It's a multi-course table-service meal, and the room is part of the experience, so don't squeeze it in before other plans.
-  - q: What are the opening hours?
-    a: Confirm them directly before visiting. Newly opened restaurants often adjust their hours, so check the official website or booking page on the day you go.
+  - q: Where exactly is Gymkhana in Dubai?
+    a: It's in Building 7 of Gate Village at Dubai International Financial Centre, usually abbreviated to DIFC.
+  - q: Which metro station should I use?
+    a: Take the Red Line to Emirates Towers. From there it's about eight minutes on foot.
+  - q: How do I book a table?
+    a: Call 04 575 4974. The National published this reservation number in September 2026.
+  - q: What's on the Dubai menu that I won't get in London?
+    a: Dubai dishes include jackfruit roasted in ghee, black cod with peanut chutney and Wagyu beef sukka with bone marrow.
+  - q: How many people fit in the private room?
+    a: The private dining and events space accommodates up to 14 people seated or 30 standing.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/47857651_qjw67IT30HkbespDYmJbR-LIlVUFJcZBZ3QMi1iylV8.jpg
@@ -29,37 +29,51 @@ heroImage:
   focus:
     x: 50
     'y': 60
+updatedDate: '2026-12-27'
+place:
+  id: ChIJdRP15pBDXz4Riactm6HYFwk
+  name: Gymkhana Dubai
+  address: Gate Village Building - 07 - Zaa'beel Second - DIFC - Dubai - United Arab Emirates
+  rating: 4.6
+  userRatingsTotal: 227
+  googleMapsUrl: https://maps.google.com/?cid=655230459410491273&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 25.213551
+  lng: 55.2832893
+  priceLevel: 4
+  phone: +971 4 575 4974
+  openingHours:
+    - 'Monday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM'
+    - 'Tuesday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM'
+    - 'Wednesday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM'
+    - 'Thursday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM'
+    - 'Friday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM'
+    - 'Saturday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM'
+    - 'Sunday: 12:00 – 2:30 PM, 6:00 PM – 1:00 AM'
 ---
 
-## A club you don't need to join
+Jackfruit roasted in ghee and Wagyu beef sukka served with bone marrow are two reasons to look beyond the London favourites at Gymkhana in Dubai. The restaurant in Gate Village is the first UAE opening from London's JKS Restaurants, and part of the menu is exclusive to Dubai.
 
-The name is a statement of intent. In colonial India, a gymkhana was a private sporting and social club: polo, cricket and long dinners in panelled rooms, with entry decided by the membership committee. Gymkhana Dubai brings that idea into a restaurant. The difference is that a reservation gets you through the door.
+## What to order from the Dubai menu
 
-The concept comes from London. The original Gymkhana in Mayfair, run by JKS Restaurants, built its reputation on that same members'-club look and has collected Michelin stars along the way. Dubai is a newer branch. It arrived with plenty of attention and has kept it.
+North Indian cooking forms the backbone of the menu, with dishes drawing on southern and western India too. Executive chef Rahul Rana leads the kitchen under the direction of Chet Sharma, the group's global culinary director.
 
-## The room and the service
+Choose a Dubai speciality by its main ingredient.
 
-Expect a room that feels closer to a jewellery case than a dining hall. The interiors are rich, layered and dense with colour and detail, designed to be looked at as much as eaten in. This is a dinner for dressing up, not a quick curry before the cinema.
+- **Jackfruit:** jackfruit roasted in ghee.
+- **Seafood:** there's Makhmali king crab with malai pyaaz, or Imli black cod served with a peanut chutney.
+- **Beef:** the Wagyu sukka comes with bone marrow.
 
-The service is the other half of the draw. Staff run the room the way an old club steward would: attentive, formal and confident with the menu. The format is a sit-down, table-service evening, so plan for a long meal rather than a single course.
+Two other dishes to look for are the Malvani sea bream and the nihari made with goat shank.
 
-The Dubai menu is new. Read the current menu on the restaurant's official channels before booking, especially if you have dietary needs.
+## Downstairs at the Peacock Bar
 
-## Getting a table at Gymkhana
+In July 2026, DIFC announced plans for seating up to 137 diners on two levels, plus a terrace. The lower floor features the Peacock Bar, mirrored ceilings and chandeliers.
 
-The reservation is the hard part. Gymkhana Dubai is one of the buzziest dinner bookings in the city, so walking in on a weekend evening is a gamble you will probably lose.
+For a group meal, there's a separate private dining and events space. It accommodates up to 14 guests seated or 30 standing.
 
-- **Book early.** Use the restaurant's official website or booking platform and treat weekend dates as scarce.
-- **Be flexible.** Earlier sittings and weeknights are where a busy restaurant usually has space, because the after-work and weekend rush lands elsewhere.
-- **Reconfirm.** Hours at newly opened restaurants change in the first months. Check the listed times and address on the day.
-- **Dress the part.** Dubai's upscale dining rooms lean smart. Choose collared shirts and closed shoes over beachwear, and check for a posted dress code.
-- **Read the bill.** Many Dubai restaurants add a service charge. Check whether it's already included before you leave anything extra. Cards are standard at this level.
-- **Mention occasions when booking.** Club-style service handles birthdays and anniversaries better with advance notice than with a surprise at the table.
+## Getting to Building 7
 
-## Fitting it into a Dubai evening
+The address is Building 7, Gate Village, Dubai International Financial Centre (DIFC). For reservations, The National gave the number 04 575 4974 in September 2026.
 
-Think of Gymkhana as the main event, not a stop between plans. Leave a full evening for it, and arrange your taxi or ride-hailing pickup before dessert; Dubai's restaurant districts get congested late at night.
-
-Time it with the season. From November to March, Dubai evenings are mild enough for a walk before or after dinner. In summer you'll want to go door to door in air conditioning.
-
-If you've eaten at the London original, come with an open mind. The club concept carries over, but a new kitchen in a new city settles into its own rhythm, and that is part of what people are queuing for.
+By metro, take the Red Line to Emirates Towers, the station DIFC recommends for Gate Village. Allow about eight minutes on foot from the station to the restaurant.

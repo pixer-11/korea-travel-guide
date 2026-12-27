@@ -1,25 +1,25 @@
 ---
 title: 'Pamela: Berlin Travel Guide'
-description: Pamela is a new Italian restaurant near Gendarmenmarkt in Berlin's Mitte district, run by the Big Squadra group and built around aperitivo, pasta and a loud, dressed-up dinner crowd.
+description: Pamela is an Italian trattoria on Berlin's Gendarmenmarkt with Neapolitan pizza, homemade truffle pasta and tables for walk-ins every day.
 country: Germany
 region: Berlin
 category: trendy
 pubDate: '2026-10-05'
 tags:
   - berlin
-  - new & trending
-quickAnswer: Pamela is a new Italian restaurant near Gendarmenmarkt in Berlin's Mitte district, run by the Big Squadra group and built around aperitivo, pasta and a loud, dressed-up dinner crowd. Book ahead, since it has become one of central Berlin's sought-after tables. Confirm current hours and reservations on its official channels before you go.
+  - local restaurant
+quickAnswer: Pamela is an Italian trattoria and pizzeria at Charlottenstraße 59 on Berlin's Gendarmenmarkt, about two minutes' walk from Stadtmitte station. The kitchen makes Neapolitan pizza with long-fermented dough and homemade mafaldine with fresh truffle. The main dining room is upstairs, with a cocktail bar below and a terrace on the square. You can book on the restaurant's website or try for one of the tables it sets aside for walk-ins every day.
 faq:
-  - q: Where is Pamela in Berlin?
-    a: Pamela is in Mitte, near Gendarmenmarkt, the square with the Konzerthaus and the French and German Cathedrals. The nearest U-Bahn stations are Stadtmitte (U2, U6), Hausvogteiplatz (U2) and Unter den Linden (U5, U6).
-  - q: Do I need a reservation at Pamela?
-    a: Yes, booking is strongly advised. It has become a sought-after table in central Berlin. Reserve through the restaurant's official website or booking link, and confirm opening days there before you go.
-  - q: What is Pamela known for?
-    a: It is known for aperitivo, pasta and a lively, glamorous 'big-night' dinner atmosphere. It comes from the Big Squadra restaurant group. Check the current menu on the restaurant's own channels, since dishes change.
-  - q: How should I tip at Pamela?
-    a: Follow Berlin custom. When you pay, tell the server the total you want to pay including the tip, which is usually around 10 percent for good service. When paying cash, 'Stimmt so' means keep the change.
-  - q: What is nearby to combine with dinner?
-    a: The Konzerthaus Berlin sits on Gendarmenmarkt itself, so a concert before dinner works well. Friedrichstraße, Unter den Linden and Museum Island are all within walking distance.
+  - q: Where exactly is Pamela?
+    a: It's at Charlottenstraße 59, right on Gendarmenmarkt. Stadtmitte station, on the U2 and U6, is about two minutes away on foot.
+  - q: Can I get a table without a reservation?
+    a: Yes. The restaurant sets aside some tables for walk-ins every day. You can also book through its own website.
+  - q: What goes into the truffle pasta?
+    a: The kitchen makes its own mafaldine and serves them with mascarpone, a truffle sauce and fresh truffle.
+  - q: What kind of pizza does it serve?
+    a: Neapolitan pizza made with dough that's left to ferment for a long time.
+  - q: Can I eat outside?
+    a: Yes. There's a terrace on Gendarmenmarkt, and the restaurant serves lunch there.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/3710308_M9nZrFVDaR65SJsQ88mPkFtdijvvFTHHoVQr261g6jo.jpg
@@ -29,51 +29,46 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ5Z9HNchRqEcRSIZNbAzDC8Y
+  name: Pamela
+  address: Charlottenstraße 59, 10117 Berlin, Germany
+  rating: 4.8
+  userRatingsTotal: 2835
+  googleMapsUrl: https://maps.google.com/?cid=14270714302377592392&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 52.512518299999996
+  lng: 13.3907796
+  priceLevel: 3
+  openingHours:
+    - 'Monday: 12:00 – 3:00 PM, 5:00 – 11:00 PM'
+    - 'Tuesday: 12:00 – 3:00 PM, 5:00 – 11:00 PM'
+    - 'Wednesday: 12:00 – 3:00 PM, 5:00 – 11:00 PM'
+    - 'Thursday: 12:00 – 3:00 PM, 5:00 – 11:00 PM'
+    - 'Friday: 12:00 – 11:30 PM'
+    - 'Saturday: 12:00 – 11:30 PM'
+    - 'Sunday: 12:00 – 4:30 PM, 5:30 – 11:00 PM'
 ---
 
-## A big night off Gendarmenmarkt
+A four-metre chandelier made of Murano glass hangs over the bar at Pamela. Upstairs, the mirrors are on the ceiling. The inspiration for this Italian trattoria and pizzeria on Berlin's Gendarmenmarkt comes from the glamour of Milan in the 1980s, while the pizza takes its cue from Naples.
 
-Pamela trades on glamour. It is a recently opened Italian restaurant from Big Squadra, a Berlin restaurant group. It sits near Gendarmenmarkt, the square in Mitte with the Konzerthaus between the French and German Cathedrals.
+## Truffle pasta or Neapolitan pizza
 
-That address matters. Mitte's southern grid of embassies, offices and hotels empties after office hours. Pamela gives that quiet a reason to stay out: a dinner that feels like an occasion rather than a refuel.
+The restaurant describes itself as both a trattoria and a pizzeria. The kitchen makes fresh pasta in-house and gives its Neapolitan pizza dough a long fermentation. If you're deciding between the two, the pasta to look for is the mafaldine al tartufo.
 
-## What the evening is built around
+The kitchen serves its homemade mafaldine with mascarpone and two forms of truffle, a truffle sauce and fresh truffle. The menu also features Mediterranean antipasti. Another of Pamela's signature dishes is carpaccio di manzo, thinly sliced beef.
 
-Two things drive it: aperitivo and pasta. Aperitivo is the Italian pre-dinner ritual, a drink before the meal that sets the pace of the night. At Pamela that drinks hour is part of the draw, not a waiting-room formality.
+In June 2026, Falstaff named Chiara, from Benevento in southern Italy, as the chef in charge for the opening. Pamela belongs to Big Mamma, the restaurant group that operates in Germany under the name Big Squadra.
 
-Pasta anchors the dinner itself. The menu changes and nobody here has seen today's, so check it on the restaurant's own channels rather than going on second-hand dish lists. What the place is known for is the mood:
+## A table on Gendarmenmarkt
 
-- a lively "big-night" dining room rather than a hushed one
-- tables that fill with groups celebrating something
-- a dress-up crowd typical of central Berlin's newer openings
+The address is Charlottenstraße 59, 10117 Berlin. From Stadtmitte station on the U2 or U6, it's about two minutes on foot. The restaurant is directly on the square, so if you'd like to eat outside, there's a terrace for lunch.
 
-If you want a quiet, lingering conversation, this is the wrong booking. If you want noise and a sense of event, it is the right one.
+You can reserve a table through Pamela's website. If you're already on the square and haven't booked, it's worth asking at the door. The restaurant keeps a share of its tables for walk-ins every day.
 
-## Reaching Gendarmenmarkt
+## The bar downstairs and the dining room above
 
-The U-Bahn gets you closest. Three stations sit within a short walk of the square:
+The ground-floor bar is where you'll find the chandelier and a wall lined with vinyl records. The cocktail selection includes classics such as an Aperol Spritz and a vodka martini.
 
-- **Stadtmitte** (U2, U6), on the southwest side
-- **Hausvogteiplatz** (U2), to the southeast
-- **Unter den Linden** (U5, U6), a few minutes north along Friedrichstraße
-
-From Museum Island or the Brandenburg Gate the walk takes roughly 15 to 20 minutes. Taxis and ride-hail cars can pull up on the streets around the square. That is useful late at night, when the U-Bahn runs less often.
-
-To make an evening of it, check the Konzerthaus programme and book Pamela for after a performance. Or walk Friedrichstraße's shopping blocks before an aperitivo slot.
-
-## Booking, paying and tipping at Pamela
-
-Treat this as a reservation restaurant. It has become a bookable hotspot, and turning up unannounced on a weekend evening is a gamble. Book through the restaurant's official website or reservation link, and confirm the opening days there. Hours at new restaurants tend to shift in the first months.
-
-Berliners eat dinner later than many visitors expect, usually around 8pm. An earlier booking can get you a table more easily, and the aperitivo hour suits that slot well.
-
-How Berlin settles the bill:
-
-- **Ask for the bill**: "Die Rechnung, bitte." Servers rarely bring it unasked.
-- **Tip as you pay**: say the total you want to pay including the tip, rather than leaving coins on the table. Around 10 percent is normal for good service.
-- **"Stimmt so"** means "keep the change" when paying cash.
-- **Splitting**: Germans often ask "zusammen oder getrennt?" (together or separate). Groups can pay separately without awkwardness.
-
-Card payment is now common in Berlin, but some restaurants still prefer cash. Check how Pamela takes payment when you book.
-
-Dress up a little. A big-night room is half the point, and Mitte's evening crowd at newer openings leans smart rather than sportswear.
+Go up one floor for the main dining room. The room has vintage portraits, plush seating and a mirrored ceiling. For private events, Pamela advertises space for up to 170 guests at a seated banquet.

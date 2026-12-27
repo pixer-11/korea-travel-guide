@@ -1,25 +1,25 @@
 ---
 title: 'Isabel Mayfair: Abu Dhabi Travel Guide'
-description: Isabel Mayfair Abu Dhabi is the London restaurant's first international outpost, located at The Galleria on Al Maryah Island, which opened in April 2026.
+description: Isabel Mayfair in Abu Dhabi serves seasonal Mediterranean food at The Galleria. Dress rules apply, and one dessert takes half an hour.
 country: United Arab Emirates
 region: Abu Dhabi
 category: trendy
 pubDate: '2026-08-27'
 tags:
   - abu dhabi
-  - new & trending
-quickAnswer: Isabel Mayfair Abu Dhabi is the London restaurant's first international outpost, located at The Galleria on Al Maryah Island, which opened in April 2026. It's known for plush velvet interiors and Mediterranean fine dining, and it draws a dressy, occasion-driven crowd, so book ahead and confirm hours directly before visiting. Thursday and Friday nights are busiest; an early weeknight visit is your best bet for a calmer table.
+  - local restaurant
+quickAnswer: Isabel Mayfair is a Mediterranean restaurant and bar on Level 2 of the Luxury Collection at The Galleria on Al Maryah Island, Abu Dhabi. It serves lunch and dinner, with a separate Sunday Social. Choose the service you want when arranging a table and check the dress code, as the restaurant can refuse entry. Drivers should use parking section D.
 faq:
-  - q: Where exactly is Isabel Mayfair in Abu Dhabi?
-    a: It's inside The Galleria mall on Al Maryah Island, Abu Dhabi's financial and luxury retail district, near hotels like Rosewood Abu Dhabi and Four Seasons Al Maryah Island.
-  - q: Do I need a reservation?
-    a: Yes, as a newly opened, high-profile restaurant it fills quickly, especially Thursday and Friday evenings. Book ahead online or by phone and reconfirm the day of your visit.
-  - q: What kind of food does it serve?
-    a: Mediterranean fine dining in the style of the original London restaurant, with an emphasis on seafood and shared plates.
-  - q: What should I wear?
-    a: Smart, polished attire is expected — think collared shirts and dresses rather than casual beachwear, in keeping with the restaurant's upscale, velvet-lined interior.
-  - q: How do I get to Al Maryah Island?
-    a: Taxi or ride-hailing apps are the easiest option from central Abu Dhabi hotels; if driving, The Galleria offers valet and multi-level parking.
+  - q: Where is Isabel Mayfair inside The Galleria?
+    a: It's on Level 2 in the Luxury Collection area. If you're driving, head for section D of the car park.
+  - q: Can I go during the day?
+    a: Yes. There's lunch from Monday to Saturday and a separate Sunday Social on Sundays.
+  - q: Does the dress code matter?
+    a: Yes. The restaurant reserves the right to turn guests away if their clothes don't meet its dress code.
+  - q: What fish dishes might I find?
+    a: In October 2026, Condé Nast Traveller Middle East featured roast hammour with fennel, garlic sauce and makrut lime. The restaurant changes its menus with the seasons.
+  - q: How long should I allow for dessert?
+    a: In October 2026, Condé Nast Traveller Middle East reported that the large pistachio madeleine for sharing took about 30 minutes to prepare. Ask about preparation time when ordering if you have a fixed departure time.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/1296389_TTk0I3yd9XSqlrrgKBA_18bIzI-hKfHCmOo-44HylGo.jpg
@@ -29,47 +29,48 @@ heroImage:
   focus:
     x: 55
     'y': 65
+updatedDate: '2026-12-27'
+place:
+  id: ChIJJw1OrDhnXj4RfVz3PUlM1b0
+  name: Isabel Mayfair Abu Dhabi
+  address: The Galleria - 107 Hamouda Bin Ali Al Dhaheri St - Al Maryah Island - MI10 - Abu Dhabi - United Arab Emirates
+  rating: 4.7
+  userRatingsTotal: 180
+  googleMapsUrl: https://maps.google.com/?cid=13678923320663694461&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 24.5020948
+  lng: 54.3882371
+  phone: +971 2 562 0045
+  openingHours:
+    - 'Monday: 12:00 PM – 12:00 AM'
+    - 'Tuesday: 12:00 PM – 12:00 AM'
+    - 'Wednesday: 12:00 PM – 12:00 AM'
+    - 'Thursday: 12:00 PM – 12:00 AM'
+    - 'Friday: 12:00 PM – 2:00 AM'
+    - 'Saturday: 12:00 PM – 2:00 AM'
+    - 'Sunday: 12:00 – 11:00 PM'
 ---
-## Why Isabel Mayfair Matters Here
 
-Abu Dhabi's dining scene has spent the last few years importing global names, but this one arrives with real pedigree. Isabel Mayfair, the glamorous London original, has opened its first international outpost in Abu Dhabi.
+Isabel Mayfair serves lunch six days a week and offers a separate Sunday Social. The restaurant at The Galleria in Abu Dhabi is the first branch of London's Isabel Mayfair outside the UK.
 
-That timing matters. It signals the capital's push to sit alongside Dubai as a genuine fine-dining destination, not just a stopover. For visitors, it means a taste of Mayfair's velvet-and-marble energy without the flight to London.
+## Lunch or Sunday Social
 
-## What The Space Feels Like
+Lunch runs from Monday to Saturday. For Sunday lunch, choose Sunday Social. Dinner is another option, so you needn't fit a visit into the middle of the day.
 
-Picture the kind of room where every surface seems to catch the light. The London original is known for plush velvet banquettes, warm brass fixtures, and a dining room built for lingering over a bottle rather than rushing a meal.
+Wear smart, elegant clothing. The restaurant excludes shorts, ripped jeans, baseball caps, sportswear and casual trainers, and can refuse entry if you don't follow the dress code.
 
-Expect the Abu Dhabi outpost to carry that same DNA. Think low lighting, upholstered booths, and a hum of conversation rather than clattering trays. It's a room designed for slow evenings, not quick lunches on the run.
+## Caviar toast and roast hammour
 
-## The Food and What It's Known For
+The cooking is Mediterranean and changes with the seasons. The menus on the restaurant's own website are examples, so use them to get a feel for the kitchen rather than to settle on every course in advance.
 
-Isabel Mayfair built its reputation on Mediterranean fine dining, the kind of menu built around seafood, olive oil, citrus, and shared plates meant for a table of four or more. The London flagship has long attracted a see-and-be-seen crowd who come as much for the room as the food.
+In October 2026, Condé Nast Traveller Middle East described French toast with caviar and a filling of chive cream. For a main course, there was beef Wellington with finely chopped mushrooms and a veal jus. The fish alternative was roast hammour served with fennel, a garlic sauce and makrut lime.
 
-Because this is a newly opened branch, exact dishes and prices aren't yet locked in publicly. Treat any menu details you find online as provisional and confirm directly with the restaurant before you go, especially if you're planning a special occasion around it.
+Allow about half an hour for the large pistachio madeleine for sharing, according to the magazine. If you have somewhere to be afterwards, ask about the wait while you're choosing your main course.
 
-## Getting There: Al Maryah Island
+## Behind the menu and the bar
 
-The Galleria sits on Al Maryah Island, Abu Dhabi's financial and luxury retail district, just across the water from the older downtown core. It's known for high-end shopping and a cluster of five-star hotels, so Isabel Mayfair fits neatly into that landscape.
+In December 2026, Esquire Middle East identified French chef Vincent Visinet as part of the Abu Dhabi team. He also worked at the original restaurant in London's Mayfair. At the bar, the choice extends from cocktails and wines to rare spirits.
 
-- Taxi or ride-hailing app is the simplest route from most hotels. The island is a short crossing from central Abu Dhabi.
-- If you're driving, The Galleria has valet and multi-level parking; arrive with time to spare on weekend evenings.
-- Nearby landmarks include Rosewood Abu Dhabi and Four Seasons Al Maryah Island, useful reference points for taxi drivers.
+## Finding the Luxury Collection
 
-## When to Visit
-
-Fine-dining rooms like this tend to fill fastest on Thursday and Friday evenings, the start of the Gulf weekend. If you want a quieter, more relaxed pace, an early weeknight dinner is your best bet.
-
-Because the restaurant only recently opened, opening hours and reservation policies may still be settling. Call ahead or check the official Isabel Mayfair channels the same day you plan to visit, rather than relying on hours listed elsewhere online.
-
-## How to Visit Like a Local
-
-Reservations at a launch-year restaurant like this move fast, especially among Abu Dhabi's expat and business crowd who track new openings closely. Book online or by phone several days ahead if you can, and reconfirm the morning of your visit.
-
-Dress leans smart and polished here. This is a room where people dress for the evening, not a beach-casual spot. Collared shirts and dresses rather than shorts and sandals will feel right.
-
-Payment across upscale Abu Dhabi restaurants is almost always card or contactless; tipping isn't obligatory since a service charge is often added, but rounding up or adding a further 5–10% for excellent service is appreciated. If you're unsure whether a service charge is included, just ask before you settle up.
-
-Locals and residents treat a spot like this as an occasion restaurant (a birthday, an anniversary, a client dinner) rather than a casual weeknight stop. Come with that mindset: linger over courses, order to share, and let the evening stretch rather than rushing through a set menu.
-
-The most common mistake visitors make with any brand-new opening is assuming online details are locked in. Menus, hours, and even the exact reservation system may shift in the months after launch, so always verify directly with the restaurant on the day you plan to go.
+Inside The Galleria on Al Maryah Island, make for the Luxury Collection and go to Level 2. If you're coming by car, the shopping centre directs you to section D of the car park.

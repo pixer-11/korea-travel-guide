@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-dussmann-das-kulturkaufhaus
-srcHash: 'aa44e3a0c7f9'
+srcHash: 'c901a0a767bd'
 title: 杜斯曼文化百货（Dussmann das KulturKaufhaus）：柏林旅行指南（4.8★）
 description: 杜斯曼文化百货（Dussmann das KulturKaufhaus）位于柏林米特区弗里德里希大街90号（Friedrichstraße 90），共有好几层，专卖图书、音乐和影视，从弗里德里希大街站（S+U Friedrichstraße）步行几分钟即到。评分4.8★（22,930条评价），本文汇总游客评价、营业时间和实用贴士。
 quickAnswer: 杜斯曼文化百货（Dussmann das KulturKaufhaus）坐落在柏林米特区弗里德里希大街90号（Friedrichstraße 90），共有好几层，专卖图书、音乐和影视，从弗里德里希大街站（S+U Friedrichstraße）步行几分钟即到。周一至周五营业到午夜，工作日上午9点到10点人最少。周末上午11点到晚上9点通常是高峰，最好避开。
@@ -30,7 +30,7 @@ faq:
 
 不妨先站在底层仰望，再乘扶梯往上走，每到一层都回头看一眼，越往上，植物的层次和质感越不一样。整栋楼里，大家会停下来拍照的也就是这一处了，钻进书堆之前，值得花一分钟好好看看。
 
-## 弗里德里希大街上的午夜书店
+## 散场后逛弗里德里希大街的书店
 
 营业时间是这栋楼最与众不同的地方。周一至周五上午9点营业到午夜，周六上午9点到晚上11:30。周日营业时间较短，从下午1点到晚上8点。在德国，大多数商店周日全天不开门，所以周日能开就已经很难得了。
 

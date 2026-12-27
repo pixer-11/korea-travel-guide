@@ -1,25 +1,25 @@
 ---
 title: 'Fuglen Coffee Keyakidori: Fukuoka Travel Guide'
-description: Fuglen Coffee's second Fukuoka outpost sits on a quiet backstreet near Keyakidori Avenue, in the leafy Chuo Ward district known for its boutiques and tree-lined promenade.
+description: Fuglen Coffee Keyakidori in Fukuoka serves single-origin coffee and cocktails among vintage Norwegian furnishings, with 15 seats on the terrace.
 country: Japan
 region: Fukuoka
 category: hidden-gem
 pubDate: '2026-07-29'
 tags:
   - fukuoka
-  - new & trending
-quickAnswer: Fuglen Coffee's second Fukuoka outpost sits on a quiet backstreet near Keyakidori Avenue, in the leafy Chuo Ward district known for its boutiques and tree-lined promenade. It runs as a neighborhood specialty coffee café by day and shifts into a cocktail bar after dark — a format Fuglen pioneered in Oslo and Tokyo. Since it only opened in May 2026, confirm current hours, seating, and whether reservations are needed before you go.
+  - trendy cafe
+quickAnswer: Fuglen Coffee Keyakidori is a café and cocktail bar at 3-10-38 Akasaka, Chuo-ku, Fukuoka, about 12 minutes on foot from Akasaka Station. Its coffees have a distinctly fruity acidity, and you can choose from five to ten hand-brewed coffees. There are 28 seats among the Norwegian furnishings inside and another 15 on the terrace.
 faq:
-  - q: Where exactly is this Fuglen location?
-    a: It's in a quiet residential area just off Keyakidori Avenue in Chuo Ward, Fukuoka, near the Tenjin/Yakuin area — a short walk from the main tree-lined boulevard rather than directly on it.
-  - q: Is this the same Fuglen as in Tokyo and Oslo?
-    a: Yes, it's part of the same Oslo-founded specialty coffee brand that also operates in Tokyo, known for its day-café-to-night-bar format and mid-century Scandinavian interiors.
-  - q: What are the opening hours?
-    a: Because this branch only opened in May 2026, hours aren't reliably documented yet. Check Fuglen's official website or social channels shortly before you visit.
-  - q: Do I need a reservation?
-    a: For a small specialty café that turns into a bar at night, it's worth calling ahead to ask whether you need a reservation for an evening visit.
-  - q: What else is nearby?
-    a: Keyakidori Avenue itself, with its boutiques and cafés under a canopy of zelkova trees, is the main draw within walking distance, along with the broader Tenjin and Yakuin districts.
+  - q: Where is Fuglen Coffee Keyakidori?
+    a: At 3-10-38 Akasaka, Chuo-ku, Fukuoka, just off Keyaki Dori. It's about 12 minutes on foot from Akasaka Station and a short walk from Ohori Park.
+  - q: What does the coffee taste like?
+    a: Expect fruit flavours and noticeable acidity. Fuglen keeps beans from different origins and producers separate, so you can taste the differences between them.
+  - q: What can I eat with my coffee?
+    a: One option is toast topped with brown cheese.
+  - q: Can I go for a drink other than coffee?
+    a: Yes. The cocktail menu in June 2026 included a Fuglen Gimlet and an Irish Coffee. There's also wine, sake, plum wine and craft beer.
+  - q: Is there outdoor seating?
+    a: The terrace seats 15. There are another 28 seats indoors, surrounded by original Norwegian mid-century design pieces.
 aiGenerated: true
 draft: false
 heroImage:
@@ -30,33 +30,44 @@ heroImage:
   focus:
     x: 55
     'y': 65
+updatedDate: '2026-12-27'
+place:
+  id: ChIJrR81NnGTQTURmPGYEp8eBdY
+  name: Fuglen Keyaki Dori
+  address: 3-chōme-10-38 Akasaka, Chuo Ward, Fukuoka, 810-0042, Japan
+  rating: 4.4
+  userRatingsTotal: 83
+  googleMapsUrl: https://maps.google.com/?cid=15421766167560778136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 33.5832292
+  lng: 130.3878454
+  priceLevel: 2
+  openingHours:
+    - 'Monday: 7:00 AM – 10:00 PM'
+    - 'Tuesday: 7:00 AM – 10:00 PM'
+    - 'Wednesday: 7:00 AM – 12:00 AM'
+    - 'Thursday: 7:00 AM – 12:00 AM'
+    - 'Friday: 7:00 AM – 12:00 AM'
+    - 'Saturday: 7:00 AM – 12:00 AM'
+    - 'Sunday: 7:00 AM – 10:00 PM'
 ---
-## Why go
 
-Fuglen is one of those rare cafés that manages to feel both foreign and completely at home wherever it lands. Born in Oslo in the 1960s as a furniture-and-coffee shop, the brand became a cult name among specialty coffee drinkers for its Nordic-leaning roasts and mid-century interiors, then took its day-café/night-bar concept to Tokyo, where it became a fixture of the city's coffee scene.
+At Fuglen Coffee Keyakidori, you can sit among original pieces of Norwegian mid-century design with a hand-brewed coffee or a house gimlet. The Fukuoka flagship brings together two sides of Fuglen's history. When the team expanded the original coffee shop to display vintage Norwegian furniture, it was also developing an evening bar concept.
 
-Fukuoka now has a second Fuglen location, tucked into a residential pocket near Keyakidori Avenue, and if the Tokyo branches are any indication, this is a spot built for lingering, not just a quick caffeine stop.
+## Choosing a hand-brewed coffee
 
-## Getting there
+Fuglen's coffee has fruity notes and pronounced acidity. Fuglen brews beans from different origins separately. That leaves room for the characteristics of an individual producer's coffee to come through, even when you're comparing beans from the same part of the world.
 
-Keyakidori Avenue, in Chuo Ward, is one of Fukuoka's most recognizable streetscapes, a wide, zelkova-tree-lined boulevard dotted with fashion boutiques, design shops, and low-key restaurants, running roughly between Tenjin and Yakuin. The new Fuglen sits just off this main strip, in the quieter residential streets that branch away from the avenue's retail bustle. That location alone tells you what to expect: this isn't a high-traffic tourist café built for crowds, but a corner shop meant to blend into daily neighborhood life.
+There are five to ten hand-brewed coffees to choose from. If you're interested in what a particular grower's beans taste like, look at the producer as well as the place of origin when you choose. For something to eat alongside your cup, the café serves toast topped with brown cheese.
 
-Tenjin and Yakuin are both well connected by Fukuoka's subway network, and either makes a sensible walking approach into the Keyakidori area. Expect a walk of several minutes off the avenue itself once you turn onto the residential backstreets.
+## From the Fuglen Gimlet to plum wine
 
-## What to expect
+The cocktail selection in June 2026 included the Fuglen Gimlet and Irish Coffee. If you can't decide between coffee and a cocktail, try the Irish Coffee.
 
-By day, picture the Fuglen formula that's worked in Oslo and Tokyo: a small, design-conscious room, pour-over and espresso-based coffee, and a pace that encourages you to sit rather than grab-and-go. Mid-century Scandinavian furniture typically anchors these spaces, a stool at the counter, a shelf of coffee bags, the quiet hiss of an espresso machine rather than blaring music.
+You can also have a glass of wine or try the Japanese drinks on offer, which include sake and plum wine. Craft beer is another option for anyone skipping cocktails.
 
-As the light changes and evening comes on, the room reportedly turns over into bar service, a signature Fuglen move that transforms the same counter and stools into a cocktail setting. Because this Fukuoka branch is a recent addition, treat any specific drink names, prices, or exact opening and closing times as unconfirmed. Check Fuglen's official channels or a recent visitor report before you commit to a plan around it.
+## The terrace off Keyaki Dori
 
-## The neighborhood around it
+The 28 indoor seats put you among the Norwegian furnishings. The terrace has 15 of the café's 43 seats.
 
-Part of the appeal here is the setting, not just the cup. Keyakidori's tree canopy gives the avenue a different rhythm than the department-store intensity of nearby Tenjin. It's a stroll-and-browse kind of street, good for pairing a coffee stop with window shopping at small boutiques or a wander toward Yakuin's quieter residential lanes. Because the café itself sits off the main avenue, arriving on foot from Keyakidori gives you a natural buffer: you get the atmosphere of the boulevard, then peel off into a calmer side street where the café's neighborhood-café identity makes more sense.
-
-## How to visit like a local
-
-Treat this as a slow-morning or early-evening stop rather than a box to tick. Specialty cafés in this mold tend to be busiest in the late morning as neighborhood regulars filter through before lunch, and to quiet down again in the mid-afternoon lull, arriving outside that window, or right at the day-to-night changeover, is a reasonable strategy if you'd rather have the counter to yourself.
-
-Cash and card are both standard at Fukuoka cafés and bars, though a newly opened spot may lean toward card or mobile payment. Bring both options to be safe. If the day-to-bar switch is in effect, be mindful that ordering etiquette usually shifts too: a quick coffee order at 2pm is a different rhythm than settling in for a cocktail at 9pm, so read the room, or ask staff, before you sit down expecting either mode.
-
-The most common mistake visitors make with new openings like this is assuming information found online is already accurate, since the café is brand new as of May 2026, call ahead or check its social accounts for that day's hours rather than relying on secondhand listings. If it's busy, Keyakidori Avenue itself has enough café and boutique density that a short walk gives you a backup plan while you wait.
+Fuglen opened its first Fukuoka shop near Hakata Station in 2022. For the flagship, head to 3-10-38 Akasaka in Chuo-ku, about 12 minutes on foot from Akasaka Station. Turn off the zelkova-lined stretch of Keyaki Dori to reach the café. Ohori Park is a short walk away.

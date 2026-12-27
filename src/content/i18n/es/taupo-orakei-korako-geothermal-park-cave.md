@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-orakei-korako-geothermal-park-cave
-srcHash: '1fdbf217a8b4'
+srcHash: 'b8b075c29ca9'
 title: 'Parque Geotérmico y Cueva de Orakei Korako: guía de viaje de Taupō'
 description: 'A orillas del lago Ohakuri y a una media hora en coche al norte de Taupō se encuentra el Parque Geotérmico y Cueva de Orakei Korako. 4.7★ (2,258 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del lago Ohakuri, a una media hora en coche al norte de Taupō, se encuentra el Parque Geotérmico y Cueva de Orakei Korako. Se llega tras una breve travesía en barco. Después, un circuito de pasarelas recorre terrazas de sílice, géiseres, pozas de barro y la cueva de Ruatapu. Abre todos los días de 8am–4pm. Si busca tranquilidad, llegue entre las 8am y las 10am; los fines de semana, evite la franja de 11am–3pm.
@@ -47,7 +47,7 @@ En el fondo descansa una pequeña poza de agua verde y cristalina. Su nombre tra
 
 Para completar el circuito con la cueva, calcule entre una hora y hora y media, más el tiempo que quiera pasar en la cafetería antes o después.
 
-## Cómo evitar la avalancha de las 11am
+## En el primer ferry para recorrer las pasarelas con calma
 
 Aquí la hora de llegada influye más que en casi ningún otro lugar. Tanto entre semana como los fines de semana, el momento más tranquilo es entre las 8am y las 10am. A esa hora es habitual tener casi para uno solo los escalones de la cueva y los miradores del Gran Vellocino de Oro.
 

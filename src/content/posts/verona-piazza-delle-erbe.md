@@ -105,7 +105,7 @@ The local legend says it will fall on the first person who walks under it having
 
 Right beside the arch, the Torre dei Lamberti rises 84 metres over the square. You can climb it or take the lift, and the top looks straight down onto the umbrellas. Its hours shift through the year, so check the official site before you plan around it.
 
-## The 7am square
+## Morning stalls beneath the frescoes
 
 The square never closes, but its mood changes a lot through the day. Between 7am and 9am, weekdays and weekends alike, it is at its quietest. The stalls are going up and the cafés are setting out chairs. You can photograph the frescoes without anyone in your way.
 

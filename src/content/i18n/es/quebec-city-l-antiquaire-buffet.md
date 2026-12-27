@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-l-antiquaire-buffet
-srcHash: '57b326405375'
+srcHash: 'c6cbf2e791ea'
 title: 'L''Antiquaire Buffet: dónde comer en la ciudad de Quebec (4.5★)'
 description: En el 95 Rue Saint-Paul, en la Ciudad Baja de Quebec y junto al Puerto Viejo, L'Antiquaire Buffet es un veterano restaurante de comida casera que sirve platos abundantes de cocina canadiense clásica y desayunos a cualquier hora. Con 4.5★ (3,909 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 95 Rue Saint-Paul, en la Ciudad Baja (Basse-Ville) de Quebec y a un paso del Puerto Viejo, L'Antiquaire Buffet lleva muchos años sirviendo platos abundantes de cocina canadiense clásica y desayunos durante toda la jornada. Abre todos los días de 6am–9pm. La forma más sencilla de conseguir mesa sin esperar es ir a desayunar temprano, antes de que el casco antiguo se llene de gente.
@@ -18,7 +18,7 @@ faq:
     a: Puede recorrer las tiendas de antigüedades de la Rue Saint-Paul, visitar el Musée de la civilisation o acercarse a Place Royale y al Quartier Petit-Champlain. Desde allí, el Funicular del Viejo Quebec sube hasta la Terraza Dufferin y el Château Frontenac.
 ---
 
-## Huevos a las 8pm en la Rue Saint-Paul
+## Desayunos canadienses durante todo el día
 
 En este local el desayuno no termina a mediodía. L'Antiquaire Buffet lo sirve desde que abre hasta que cierra, de modo que resulta tan cómodo para quien acaba de bajar de un tren madrugador como para quien lleva toda la tarde recorriendo el casco antiguo y le apetece cenar unas tortitas.
 
@@ -58,7 +58,7 @@ Por eso, un cartel que diga «déjeuner toute la journée» anuncia desayunos du
 
 La propina sigue la costumbre canadiense: con servicio de mesa, lo habitual es dejar entre un 15–20% del importe antes de impuestos. En la mayoría de los restaurantes le llevarán el datáfono a la mesa, y este le pedirá que elija un porcentaje de propina antes de acercar la tarjeta, así que conviene tener decidida la cifra de antemano. Para pedir la cuenta, diga «L'addition, s'il vous plaît»; los camareros no suelen traerla hasta que se la piden.
 
-## Cómo conseguir mesa aprovechando la apertura de las 6am
+## Mesa antes de que lleguen los cruceristas
 
 Abre a las 6am y cierra a las 9pm, los siete días de la semana, un horario de apertura insólitamente temprano para el Puerto Viejo. Como puede cambiar, compruébelo antes de madrugar.
 

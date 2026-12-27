@@ -72,7 +72,7 @@ faq:
     a: Uber or Careem to the visitor centre on the Fayoum Highway is easiest, because that's the main entrance now. Alternatively, take Metro Line 2 to Giza station and a taxi from there. You can also go in by the gate beside the Sphinx in Nazlet El-Semman.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2026-12-27'
 ---
 
 ## Stone at the scale of a hillside
@@ -106,11 +106,11 @@ There are two ways in. Since April 2025 the main one has been the visitor centre
 
 Private cars and tour buses stay outside the plateau. Free electric shuttles link the visitor centre, the panorama point, the pyramids and a stop near the Sphinx. Your ticket is good for a single entry, so you can't step out for lunch and come back in.
 
-## Timing the 7am gate
+## Shorter morning queues and afternoon shadows
 
 The site opens at 7am every day, and last entry is at 4pm. During Ramadan it opens at 8am and last entry is at 3:30pm.
 
-The calmest stretches are usually 7am–8am and after 3pm, on weekdays and weekends alike. If you choose the afternoon, be through the gate by 4pm. Try not to arrive between 9am and 1pm on weekends. That is when tour coaches fill the car parks and the queue for the interior lengthens. An early start also beats the heat, which on an open desert plateau with almost no shade matters for most of the year.
+The calmest stretches are usually 7am–8am and after 3pm, on weekdays and weekends alike. If you choose the afternoon, be through the gate before last entry. Try not to arrive between 9am and 1pm on weekends. That is when tour coaches fill the car parks and the queue for the interior lengthens. An early start also beats the heat, which on an open desert plateau with almost no shade matters for most of the year.
 
 Late afternoon brings a lower sun that throws shadows across the stone courses. It is the better light for photos.
 

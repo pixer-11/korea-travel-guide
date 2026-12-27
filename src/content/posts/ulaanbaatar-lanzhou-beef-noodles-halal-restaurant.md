@@ -111,7 +111,7 @@ Card payment is common in Ulaanbaatar, and locals often pay through bank apps or
 
 Because the kitchen is halal, don't bring outside food, especially anything with pork. Don't expect beer with your noodles either; if you want a drink, ask what they serve rather than assuming. Slurping is normal. Chilli oil and vinegar are the usual extras at a Lanzhou counter, so ask if you don't see them.
 
-## A 9am bowl, and the Sunday problem
+## Hot noodle soup for breakfast
 
 The opening hours are the useful quirk here. The restaurant opens at 9am and closes at 11pm, Monday through Saturday. That means hot broth for breakfast, a time when much of the city's dining scene is still shut.
 

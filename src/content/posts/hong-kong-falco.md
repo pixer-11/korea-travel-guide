@@ -1,25 +1,25 @@
 ---
 title: 'Falco: Hong Kong Travel Guide'
-description: Falco is a coffee-by-day, cocktail-by-night bar tucked on Wa Lane in Sheung Wan, Hong Kong, and it's worth seeking out for the harissa-crusted lamb chops and the watermelon-cherry tomato gin and tonic.
+description: Falco is an 18-seat café and bar in Sheung Wan, Hong Kong. Come for a plate of your own by day or share Middle Eastern dishes in the evening.
 country: Hong Kong
 region: Hong Kong
 category: trendy
 pubDate: '2026-09-02'
 tags:
   - hong kong
-  - new & trending
-quickAnswer: Falco is a coffee-by-day, cocktail-by-night bar tucked on Wa Lane in Sheung Wan, Hong Kong, and it's worth seeking out for the harissa-crusted lamb chops and the watermelon-cherry tomato gin and tonic. It's a small, trending spot rather than a sprawling venue, so go early evening on a weeknight if you want a seat without a wait. Confirm current hours and whether they take reservations before you head over, since a young, buzzy address like this can shift its schedule.
+  - local restaurant
+quickAnswer: Falco is a daytime café and evening bar on the ground floor of 5 Wa Lane in Sheung Wan, Hong Kong Island. The cooking draws on Middle Eastern and Mediterranean traditions. By day, dishes come in individual portions. In the evening, the kitchen recommends two or three dishes per person to share. There are only 18 seats and they do fill up. Use the booking link on Falco's website, or contact the café directly for five or more people.
 faq:
-  - q: Where exactly is Falco located?
-    a: It's on Wa Lane in Sheung Wan, a narrow pedestrian lane connecting Upper Station Street and Tai Ping Shan Street, a short walk from Sheung Wan MTR station.
-  - q: What should I order?
-    a: The harissa-crusted lamb chops and the watermelon-cherry tomato gin and tonic are the two dishes/drinks already getting attention; use them as your starting point and ask staff what's new.
-  - q: Is it a café or a bar?
-    a: 'Both: it runs as a coffee spot during the day and switches to a cocktail bar in the evening, so decide which experience you want before you go.'
-  - q: Do I need a reservation?
-    a: Given it's a small, trending venue on a narrow lane, it's worth asking ahead about reservations, especially for evening lamb-chop-and-cocktail visits.
-  - q: What's nearby if I want to make a day of it?
-    a: Man Mo Temple, the antique shops of Upper Lascar Row, and the dried seafood streets off Des Voeux Road West are all within an easy walk, making Sheung Wan a natural half-day base.
+  - q: Is Falco better for lunch or an evening meal?
+    a: Go at lunchtime if you want coffee and a dish to yourself. In the evening you can put together a meal of several plates to share.
+  - q: Does it serve brunch?
+    a: Yes, at weekends and on public holidays. On weekdays the café serves lunch.
+  - q: How much food should two people order in the evening?
+    a: Start with four to six plates between you. That's the kitchen's suggestion of two or three per person.
+  - q: Can I book for a group?
+    a: For five or more, contact Falco directly. Smaller parties can use the booking link on its website.
+  - q: Is service included in the bill?
+    a: Falco adds a 10% service charge to every bill.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/84453337_RHb209ZkglNOMmYJDaR5aS0sRHuIEmFKFJb64VfU8P8.jpg
@@ -29,38 +29,52 @@ heroImage:
   focus:
     x: 65
     'y': 55
+updatedDate: '2026-12-27'
+place:
+  id: ChIJ4YKTBdkBBDQRZ9M5pW6d1fA
+  name: Falco
+  address: G/F, 5 Wa Ln, Sheung Wan, Hong Kong Island, Hong Kong
+  rating: 4.7
+  userRatingsTotal: 61
+  googleMapsUrl: https://maps.google.com/?cid=17353949837686068071&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 22.285676
+  lng: 114.1485804
+  priceLevel: 3
+  phone: +852 5291 2232
+  openingHours:
+    - 'Monday: 11:30 AM – 10:00 PM'
+    - 'Tuesday: 11:30 AM – 10:00 PM'
+    - 'Wednesday: 11:30 AM – 10:00 PM'
+    - 'Thursday: 11:30 AM – 10:00 PM'
+    - 'Friday: 11:30 AM – 11:00 PM'
+    - 'Saturday: 9:00 AM – 11:00 PM'
+    - 'Sunday: 9:00 AM – 9:00 PM'
 ---
 
-Wa Lane is barely wider than a delivery scooter, one of those short pedestrian cuts between Upper Station Street and the temple-and-antique sprawl of Sheung Wan. Falco sits along it doing double duty: espresso machine humming in daylight hours, shaker rattling once the sun drops. That split identity is the whole point, and it's rare enough in this part of town to make the place worth a detour.
+At Falco the size of your order depends on when you come. During the day you can settle in with a coffee and a plate of your own. For the evening menu, the kitchen suggests ordering two or three dishes per person to share.
 
-## What makes Falco worth the walk
+## Eighteen seats on Wa Lane
 
-By day this is a coffee stop, the kind of counter where you grab something quick before continuing on to Man Mo Temple or the dried seafood shops on Des Voeux Road West. By night the room reorients around drinking and eating, and the kitchen's harissa-crusted lamb chops are the dish locals already mention first. Pair them with the watermelon-cherry tomato gin and tonic, a drink built to read as playful rather than fussy, sweet fruit against the botanicals rather than the usual cucumber-and-tonic default.
+Falco warns that its 18 seats fill up. If you know when you want to eat, you can book through Inline using the link on Falco's website. For a table of five or more, get in touch with Falco directly.
 
-The menu beyond those two anchors isn't something to guess at here; treat them as the reliable entry point and let the rest of the list surprise you on arrival.
+Falco serves lunch on weekdays and brunch on Saturdays, Sundays and public holidays. Either way, the café's individual plates make it easy to order for one.
 
-## Finding Wa Lane
+## Putting together an evening meal
 
-Sheung Wan MTR sits a short walk away, and most people arrive on foot from either the station or a stroll down from Hollywood Road. Wa Lane itself connects Upper Station Street to Tai Ping Shan Street, so if you're coming from the antique shops or the string of small galleries nearby, you'll likely stumble on it rather than hunt for it.
+The flavours come from the Middle East and the Mediterranean. For two people, the kitchen's suggested portions work out at four to six dishes to share. The evening menu includes marinated lamb shoulder and grilled chicken thigh.
 
-- Nearest MTR: Sheung Wan station, then a walk uphill through the Upper Station Street area
-- Landmarks nearby: Man Mo Temple, Tai Ping Shan Street's small-batch cafés and shops, the dried seafood streets off Des Voeux Road West
-- Best paired with: an afternoon wandering Sheung Wan's antique and incense-shop clusters before the evening switch to cocktails
+- **Lamb & Eggplant:** the kitchen marinates the shoulder for 24 hours and serves it with cumin and yoghurt.
+- **Chicken Baba:** grilled chicken thigh comes with baba ganoush, an aubergine dip, and toum, a garlic sauce.
 
-## Coffee hours versus cocktail hours
+Several of the accompaniments are made here. The kitchen prepares its own labneh, a thick strained yoghurt, as well as the pickles and salsas.
 
-The day-to-night pivot means you should think about *when* you're going before you go. An afternoon coffee visit will feel completely different from a dinner-and-drinks one, both in pace and in who else is in the room. Since exact hours and the cutover point between the two menus aren't something to assume, call ahead or check current listings before you commit to a specific time.
+## A gin fizz with cherry tomatoes
 
-If you're set on the lamb chops or a table for two on a weekend evening, it's worth asking whether they hold reservations. A spot this newly popular on a lane this narrow can fill its handful of tables fast.
+The bar makes its own syrups too. The Watermelon & Cherry Tomato Gin Fizz combines watermelon and cherry tomatoes. Falco adds a 10% service charge to every bill, including when you come for the café menu.
 
-## Ordering like you've been here before
+## The walk from Sheung Wan
 
-Falco's format rewards a bit of local instinct. Order at the counter if you're just after coffee and moving on; settle in properly if you're staying for the cocktail-and-dinner side of the day. Card payment is the safe assumption in Hong Kong's current bar and café scene, though carrying a little cash never hurts on a lane this small.
+Look for a pedestrian lane between Hollywood Road and Tai Ping Shan. Falco is on the ground floor at number 5 Wa Lane, on Hong Kong Island.
 
-Don't expect a sprawling seating area. Wa Lane venues tend to be compact, spilling a few tables toward the alley itself when weather allows, so arriving with a flexible plan beats insisting on a specific spot at a specific hour.
-
-## Making a night of Sheung Wan
-
-Treat Falco as one stop on a Sheung Wan crawl rather than a single destination. The neighborhood's strength is its density: incense-makers and dried seafood stalls by day, small bars and wine spots opening their shutters by early evening along Tai Ping Shan Street and the lanes branching off it. Falco's coffee-to-cocktail hinge fits that same rhythm, letting you use the same address twice in one day for two completely different reasons.
-
-Because this is a recently opened, still-trending spot, details like hours, reservation policy, and menu specifics are worth double-checking on the day. Sheung Wan rewards a bit of wandering anyway, so build in slack either side of your visit.
+From Sheung Wan MTR station, take Exit A2 and walk via Hillier Street and Queen's Road Central. Allow about five minutes on foot for that route.

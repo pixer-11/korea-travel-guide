@@ -130,7 +130,7 @@ It runs in the warmer months and is switched off in winter. Outside the main sea
 
 The best way to see it is from the bottom. Start at the pool on Kreuzbergstraße and climb the stepped path beside the falls. You'll stay close to the water all the way up to the summit. On the southern slope there's also a small vineyard, which is unusual to find inside a Berlin park.
 
-## The 7am window
+## Quiet mornings on the summit terrace
 
 Viktoria Park is one of the most-visited green spaces in Kreuzberg. Google lists it as open 24 hours, but the hours you choose make a big difference.
 

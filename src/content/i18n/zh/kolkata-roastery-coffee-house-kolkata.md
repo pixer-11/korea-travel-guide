@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kolkata-roastery-coffee-house-kolkata
-srcHash: 'bee029f2711b'
+srcHash: '366772170dff'
 title: 加尔各答美食去处：Roastery coffee house !（4.5★）
 description: Roastery coffee house ! 是加尔各答南部戈尔帕克—加里亚哈特（Golpark–Gariahat）一带人气很旺的中档咖啡馆，开在印度斯坦公园70B号的南印度俱乐部里。评分4.5★（9,800条评价），这里汇总了食客评价、营业时间和到访建议。
 quickAnswer: Roastery coffee house ! 是加尔各答南部戈尔帕克—加里亚哈特（Golpark–Gariahat）一带人气很旺的中档咖啡馆，位于印度斯坦公园（Hindustan Park）70B号的南印度俱乐部（South India Club）内。每天营业时间为早上8点至晚上11点。想找张安静的桌子，工作日请在早上8点至下午2点之间去，周末则在早上8点至11点之间；周末下午3点至晚上10点通常最拥挤，最好避开。
@@ -44,7 +44,7 @@ faq:
 
 从湖区过来？拉宾德拉湖离得很近，正好可以和晨间散步安排在一起：先绕湖走一圈，再过去喝咖啡。
 
-## 早上8点的黄金时段
+## 悠闲早餐与购物人潮散去后的咖啡
 
 在这里，时间安排比在大多数咖啡馆都更要紧。每周七天都是早上8点开门、晚上11点打烊，而清早正是最安静的时候。
 

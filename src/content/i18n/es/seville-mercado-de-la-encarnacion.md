@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-mercado-de-la-encarnacion
-srcHash: 'f4e5da8af4d0'
+srcHash: 'e54d66f3b21e'
 title: 'Mercado de la Encarnación: guía de viaje de Sevilla (4,3★)'
 description: 'El Mercado de la Encarnación es el mercado de abastos cubierto de frutas, verduras, carne y pescado que ocupa la planta baja bajo el Metropol Parasol (Las Setas), en el Casco Antiguo de Sevilla. 4,3★ (2.689 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado de la Encarnación es el mercado de abastos cubierto de frutas, verduras, carne y pescado que ocupa la planta baja bajo el Metropol Parasol (Las Setas), en el Casco Antiguo de Sevilla. Abre de lunes a sábado de 8:00 a 15:00 y cierra los domingos, así que conviene ir por la mañana, cuando los puestos de pescado están mejor surtidos. Después, se puede bajar a las ruinas romanas del Antiquarium o subir al mirador sobre las Setas.
@@ -52,7 +52,7 @@ Qué buscar:
 
 Una advertencia: las naranjas amargas de los árboles de las calles de Sevilla son para hacer mermelada, no para comer. Si se buscan naranjas dulces, hay que comprarlas en un puesto de fruta.
 
-## Un mercado de 8:00 a 15:00
+## Más variedad en las pescaderías por la mañana
 
 El horario es lo primero que hay que tener en cuenta. El Mercado de la Encarnación abre a las 8:00 y cierra a las 15:00, de lunes a sábado. Permanece cerrado todo el domingo, así que una visita en fin de semana solo es posible el sábado por la mañana.
 

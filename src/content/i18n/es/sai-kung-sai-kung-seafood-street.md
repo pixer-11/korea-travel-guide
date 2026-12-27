@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sai-kung-sai-kung-seafood-street
-srcHash: '66b984d7bdf2'
+srcHash: 'f2d22c8703ea'
 title: 'Sai Kung Seafood Street: guía de viaje (4,0★)'
 description: 'Sai Kung Seafood Street recorre Market St en el pueblo de Sai Kung, en los Nuevos Territorios: usted elige marisco vivo directamente de los tanques que hay en la calle y el restaurante se lo cocina. 4,0★ (2.456 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Sai Kung Seafood Street recorre Market St en el pueblo de Sai Kung, en los Nuevos Territorios: usted elige marisco vivo directamente de los tanques que hay en la calle y el restaurante se lo cocina. La calle en sí permanece abierta las 24 horas y el momento de mayor tranquilidad es entre las 7 y las 8 de la mañana, todos los días. Conviene evitar los fines de semana entre las 11:00 y las 23:00, cuando hay más ambiente, y comprobar el horario propio de cada restaurante antes de ir.'
@@ -56,7 +56,7 @@ Todas estas líneas terminan en la terminal de autobuses de Sai Kung o cerca de 
 
 La tarjeta Octopus es la forma más sencilla de pagar en autobuses y minibuses. Las noches de fin de semana, la cola para el trayecto de vuelta puede ser más larga que la de ida, así que conviene calcular tiempo de sobra.
 
-## El puerto a las 7 de la mañana
+## Marisco recién llegado en las barcas de pesca
 
 La calle nunca cierra, pero los restaurantes sí. El momento de mayor tranquilidad es entre las 7 y las 8 de la mañana, tanto entre semana como en fin de semana. Esa es la franja para pasear, no para comer.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-taipei-xiangshan-firework-lookout
-srcHash: 'ffa1d9aedb05'
+srcHash: '70da734634dc'
 title: 'Mirador de fuegos artificiales de Xiangshan: guía de viaje de Taipéi (4.7★)'
 description: En la colina de Xiangshan (montaña del Elefante), en el distrito de Xinyi de Taipéi, este mirador al aire libre se asoma directamente al Taipei 101. Tiene una valoración de 4.7★ (262 reseñas). Le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: En la colina de Xiangshan, conocida como montaña del Elefante, en el distrito de Xinyi de Taipéi, se encuentra el mirador de fuegos artificiales de Xiangshan (Xiangshan Firework Lookout). Este mirador al aire libre tiene el Taipei 101 justo enfrente. Para llegar, tome la Línea Roja hasta la estación Xiangshan y suba después por el sendero. Los fines de semana, el mirador suele estar más tranquilo de 11am a 5pm y más concurrido de 8am a 9am.
@@ -40,7 +40,7 @@ Conviene llevar:
 - Repelente de mosquitos, sobre todo entre finales de la primavera y el otoño.
 - Un chubasquero ligero, ya que en las colinas caen chaparrones que no llegan a la ciudad.
 
-## De día, al atardecer o a medianoche
+## El encendido de las luces del Taipei 101
 
 El mirador está abierto día y noche. Al tratarse de una ladera al aire libre, sin embargo, el estado del sendero, los cierres por tifón o los dispositivos de los grandes eventos pueden alterar el acceso. Infórmese antes de subir a altas horas de la noche.
 

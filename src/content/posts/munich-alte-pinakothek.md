@@ -113,7 +113,7 @@ The central hall on the upper floor is big because one painting needed it. Klenz
 
 Give this hall more time than you think you need. Step back to the far wall to see the whole composition. Then walk up close to the bodies tumbling at the bottom edge, which you cannot read from a distance. The neighbouring cabinet rooms hold smaller Rubens oil sketches and portraits, including pictures of his wife Helena Fourment.
 
-## The Tuesday and Wednesday late opening
+## Unhurried evenings in the galleries
 
 The schedule has one useful oddity. On Tuesdays and Wednesdays the doors stay open until 8pm. Thursday to Sunday they close at 6pm, and on Mondays the building is closed altogether.
 

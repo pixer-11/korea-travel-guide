@@ -1,60 +1,41 @@
 ---
 lang: es
 slug: edinburgh-barry-fish
-srcHash: '7b980ae270b7'
+srcHash: '494a99a3a8e5'
 title: 'Barry Fish: dónde comer en Edimburgo'
-description: En plena orilla de Leith, el antiguo barrio portuario de Edimburgo, a unos 3,2 km al noreste de Princes Street, se encuentra Barry Fish, un elegante restaurante de pescado y marisco.
-quickAnswer: En plena orilla de Leith, el antiguo barrio portuario de Edimburgo, a unos 3,2 km al noreste de Princes Street, se encuentra Barry Fish, un elegante restaurante de pescado y marisco. Para llegar cuanto antes, lo mejor es tomar el tranvía y bajarse en la parada The Shore. Como ha abierto hace poco, conviene consultar el horario y reservar directamente con el restaurante antes de ir.
+description: Barry Fish es un restaurante de pescado y marisco de 34 plazas junto al Water of Leith, en Edimburgo. Los grupos de tres o más tienen media hora extra para cenar.
+quickAnswer: Barry Fish sirve pescado y marisco escoceses en el 62 de Shore, en el barrio de Leith de Edimburgo, a unos cuatro minutos a pie de la parada The Shore. El restaurante y el bar suman 34 plazas, con vistas a la cocina abierta y al Water of Leith. Para cenar se reservan dos horas para una o dos personas y dos horas y media a partir de tres. Puede reservar en la web del restaurante o acudir sin reserva si hay sitio.
 faq:
   - q: ¿Dónde está Barry Fish en Edimburgo?
-    a: Se encuentra en plena orilla de Leith, el barrio portuario de Edimburgo, a unos 3,2 km al noreste del centro. La parada de tranvía más cercana es The Shore, en la línea de Newhaven.
-  - q: ¿Hace falta reservar en Barry Fish?
-    a: Se recomienda encarecidamente, sobre todo los fines de semana. El local ha abierto hace poco en una zona gastronómica muy concurrida, así que lo mejor es reservar mesa y confirmar el horario directamente con el restaurante.
-  - q: ¿Cómo se llega a Leith desde Princes Street?
-    a: Tome el tranvía en dirección a Newhaven y bájese en The Shore. También puede bajar a pie por Leith Walk en menos de una hora o tomar un taxi desde la estación de Waverley (Waverley Station), que queda a poca distancia.
-  - q: ¿Se incluye un cargo por servicio en la cuenta?
-    a: Muchos restaurantes de Edimburgo añaden un cargo por servicio de carácter voluntario. Revise la cuenta antes de dejar propina. Si no figura ningún cargo, lo habitual es dejar alrededor del 10 por ciento cuando el servicio ha sido bueno.
-  - q: ¿Qué hay cerca de Barry Fish?
-    a: Los pubs junto al río de The Shore quedan a unos pasos. El Royal Yacht Britannia, amarrado en Ocean Terminal, está a una sola parada de tranvía, y The Kitchin, en Commercial Quay, se encuentra muy cerca.
+    a: La entrada está en el 62 de Shore, en Leith, Edimburgo, EH6 6RA. La parada The Shore queda a unos cuatro minutos a pie.
+  - q: ¿Hace falta reservar?
+    a: Puede entrar sin reserva si hay sitio. Como solo hay 34 plazas entre el restaurante y el bar, reserve en la web del local si quiere asegurarse una mesa.
+  - q: ¿De cuánto tiempo dispongo para cenar?
+    a: Para una o dos personas se reservan dos horas. Los grupos de tres o más personas disponen de dos horas y media para cenar.
+  - q: ¿Hay platos para quien no coma pescado?
+    a: Sí, hay una pequeña selección de platos sin pescado. La especialidad de la casa es el pescado y el marisco escoceses.
+  - q: ¿Qué se ve desde el comedor?
+    a: Se ve el Water of Leith y también al equipo de cocina trabajando junto al pase, por donde salen los platos.
 ---
 
-## Un comedor marinero en el puerto de Leith
+En Barry Fish puede contemplar el Water of Leith o fijarse en los platos que van llegando al pase de la cocina. Entre el restaurante y el bar suman 34 plazas, y la carta gira en torno al pescado y el marisco escoceses.
 
-Cuando Edimburgo sale a comer, va a Leith. El antiguo puerto se asienta en la desembocadura del Water of Leith, justo donde el río se une al estuario del Forth (Firth of Forth). En sus almacenes y muelles de piedra se suceden hoy los restaurantes, y cada dos meses, más o menos, abre uno nuevo.
+## Pescado y marisco de Escocia
 
-Barry Fish es de los últimos en llegar. Se trata de un elegante restaurante de pescado y marisco situado en plena orilla, más pensado para una cena como es debido que para picar algo de paso. El emplazamiento no podría ser más apropiado: en este tramo de costa se desembarca y se come pescado desde hace siglos.
+Barry Fish es un restaurante independiente de Leith especializado en pescado y marisco escoceses. El chef Barry Bryson lo abrió a principios de 2025 como su primer restaurante de pescado.
 
-Antes de ir, consulte los platos del momento en sus propios canales: durante los primeros meses, una cocina recién inaugurada suele cambiar la oferta con frecuencia.
+También hay una pequeña selección de platos sin pescado. Si tiene alergia al marisco, consulte directamente con el restaurante, ya que no se ha confirmado que pueda atender esa necesidad.
 
-## Cómo llegar a The Shore
+## Cuánto tiempo tiene para cenar
 
-Desde que el tranvía se prolongó hasta Newhaven, ir del centro a Leith resulta muy sencillo.
+El tiempo asignado a cada mesa para la cena depende del número de comensales. Si reserva para dos, dispone de dos horas, las mismas que si va a cenar solo.
 
-- **Tranvía:** suba a la línea de Newhaven en Princes Street o en York Place y bájese en The Shore. Desde la parada, el agua queda a un breve paseo cuesta abajo.
-- **A pie:** desde el extremo este del centro, Leith Walk desciende a lo largo de unos 3,2 km. Es una calle recta y animada, flanqueada de cafeterías y tiendas de comestibles.
-- **Por la ribera:** el Water of Leith Walkway acompaña al río hasta el mismo puerto. Si dispone de una tarde libre, es un camino más lento y más verde.
-- **Taxi:** el trayecto desde la estación de Waverley (Waverley Station) es corto, y a altas horas de la noche es la opción más cómoda.
+Los grupos de tres o más personas disponen de dos horas y media. Al hacer planes para después de cenar, tenga en cuenta que una reserva para tres le da media hora más que una para dos.
 
-## Reservas, pago y propinas en Leith
+Para reservar por internet, entre en la sección de reservas de la web de Barry Fish y siga el enlace a resOS. También puede acudir sin reserva si hay sitio para todo el grupo. El comedor y el bar suman 34 plazas.
 
-Reserve con antelación y confirme. Un restaurante nuevo y con buenas críticas en Leith puede llenar todas sus mesas el fin de semana. Además, mientras un local se asienta, los días de apertura suelen variar, de modo que conviene consultar el horario vigente y reservar directamente con el restaurante.
+## La cocina abierta y el Water of Leith
 
-En un restaurante británico de esta categoría, la cuenta suele funcionar así:
+La entrada está en el 62 de Shore, en Leith, Edimburgo, EH6 6RA. The Shore y Port of Leith son dos paradas del tranvía de Edimburgo. Desde The Shore se tarda unos cuatro minutos a pie hasta el restaurante y desde Port of Leith, unos siete minutos.
 
-- **Tarjeta y pago sin contacto** son lo habitual. Rara vez se necesita efectivo.
-- **Cargo por servicio:** muchos restaurantes de Edimburgo incluyen en la cuenta un cargo voluntario, a menudo de entre el 10 y el 12.5 por ciento. Compruébelo antes de dejar una propina adicional.
-- **¿Sin cargo por servicio?** Lo normal es dejar alrededor del 10 por ciento si el servicio ha sido bueno.
-- **Vestimenta:** el estilo arreglado pero informal nunca falla. Conviene llevar una prenda impermeable, ya que el viento sopla directamente desde el Forth.
-
-Si tiene alergia al marisco, comuníquelo al hacer la reserva y no al sentarse a la mesa. Con aviso previo, una cocina especializada en productos del mar puede organizarse mucho mejor.
-
-## Antes y después: una noche completa en Leith
-
-Merece la pena dedicarle la velada entera. The Shore está repleto de pubs y bares de vinos instalados en antiguos edificios de piedra, así que tomar algo junto al río antes de cenar no tiene ninguna complicación.
-
-- **Royal Yacht Britannia:** el antiguo yate real está amarrado en Ocean Terminal, una parada de tranvía más allá. Se disfruta más a la luz del día, antes de una cena temprana.
-- **The Kitchin:** el restaurante de Tom Kitchin en Commercial Quay queda muy cerca y demuestra hasta qué punto Leith se toma en serio la gastronomía.
-- **Paseo junto al agua:** después de cenar, recorra la orilla del río entre los barcos amarrados hasta la antigua aduana (Customs House).
-- **Leith Walk:** si a la vuelta en tranvía aún no le apetece retirarse, sus bares y locales nocturnos son una buena alternativa.
-
-Calcule unas dos horas de sobremesa, más el tiempo del tranvía. Si se aloja en el centro, una noche en Leith encaja sin problema después de un día recorriendo la Ciudad Vieja (Old Town).
+La cocina está abierta al comedor y permite ver al equipo en plena faena. Queda a la vista el pase, el punto por donde salen los platos terminados hacia las mesas. Desde el comedor también se ve el Water of Leith.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: brighton-starfish-coffee
-srcHash: '5e168ea974c2'
+srcHash: '9a9da2075b00'
 title: Starfish & Coffee：布莱顿觅食好去处（4.8★）
 description: Starfish & Coffee是一家口碑出色、价位适中的早午餐馆，位于布莱顿肯普敦（Kemptown）的32 Egremont Place，步行不远就能到女王公园和英皇阁。
 quickAnswer: Starfish & Coffee是一家口碑出色、价位适中的早午餐馆，坐落在布莱顿肯普敦（Kemptown）的32 Egremont Place，离女王公园和英皇阁都只有几步路。店里周一至周五早上8:30–下午3:00营业，周末上午9点–下午3点营业，最好把它安排成早餐或早一点的午餐。想进门就有座，工作日早上刚开门时去最有把握。
@@ -26,7 +26,7 @@ Egremont Place并不临海。这是肯普敦（Kemptown）的一条住宅街，�
 
 在布莱顿的早午餐店里，它的口碑也算数一数二，评价远超一千条，分数始终居高不下。价位适中：比外带的培根卷贵，又比在巷弄区（The Lanes）坐下来吃顿晚餐便宜。
 
-## 下午3点准时打烊
+## 吃完早餐散步去海边
 
 营业时间决定了整趟行程怎么安排，所以动身之前务必先看清楚：
 

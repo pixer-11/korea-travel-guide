@@ -101,7 +101,7 @@ The fondue is the one to share. It's a pot of melted chocolate for dipping, and 
 
 Treat it as the whole sweet course rather than a nibble after a big dinner. If you've just had three courses at a restaurant on Petergate, sharing one plate is the more realistic plan.
 
-## The 9pm sitting on weekends
+## Pudding after the Theatre Royal
 
 This is the place's odd timing. Most of York's daytime cafés have shut by early evening, but Heavenly Desserts stays open until 11pm Sunday to Friday and until 11:30pm on Saturday. That makes it one of the few places near the Minster where you can sit down for pudding late at night.
 

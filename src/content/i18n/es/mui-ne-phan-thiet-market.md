@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mui-ne-phan-thiet-market
-srcHash: '3aeb6e9a8068'
+srcHash: '597ed0e6cd9d'
 title: 'Mercado de Phan Thiết: Guía de viaje de Mui Ne (4,3★)'
 description: 'El mercado de Phan Thiết es el principal mercado techado de la calle Lý Thường Kiệt, en el centro de Phan Thiết, a unos 20 km al oeste de la franja de playa de Mui Ne, y abre todos los días de 5:30 a 18:00. 4,3★ (4.245 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado de Phan Thiết es el principal mercado techado de la calle Lý Thường Kiệt, en el centro de Phan Thiết, a unos 20 km al oeste de la franja de playa de Mui Ne, y abre todos los días de 5:30 a 18:00. Vale la pena ir por el nước mắm (salsa de pescado), el marisco seco, la pitahaya y un desayuno económico. Conviene evitar las mañanas de fin de semana entre las 8:00 y las 12:00, que son las horas de mayor afluencia.
@@ -34,7 +34,7 @@ El mercado está a unos 20 km al oeste de la franja de playa de Mui Ne, y el tra
 
 De camino se pasa junto a las torres cham de Po Shanu, situadas en la colina que domina la carretera. Son una parada fácil de sumar al mismo trayecto.
 
-## Cómo organizar la visita en torno a la apertura de las 5:30
+## La pesca del día se vende temprano
 
 Las puertas abren a las 5:30 todos los días de la semana y cierran a las 18:00, con el mismo horario los domingos. Como en la mayoría de los mercados vietnamitas, las secciones de alimentos frescos concentran la mayor parte de su actividad temprano en la mañana. Los barcos pesqueros desembarcan la pesca al amanecer, y lo mejor se vende antes de que arrecie el calor.
 

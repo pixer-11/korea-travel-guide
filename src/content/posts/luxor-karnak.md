@@ -95,7 +95,7 @@ Further on, Thutmose III's Festival Hall has the "botanical garden" room. Its wa
 
 To the south is the rectangular Sacred Lake, where priests purified themselves. Beside it sits a large granite scarab on a pedestal, dedicated by Amenhotep III. You will see visitors walking circles around it. Local tradition says seven laps bring luck, and some say the luck is in love.
 
-## Beating the 9am coaches
+## Quiet mornings, site guardians and licensed guides
 
 Timing matters more here than at almost any other site in Luxor. It's calmest from 7am to 8am on weekdays and weekends alike. The gates open at 6am, so arriving at opening gives you a quiet first hour in the Hypostyle Hall.
 

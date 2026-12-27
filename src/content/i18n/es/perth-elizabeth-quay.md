@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: perth-elizabeth-quay
-srcHash: '803e9dd8cc08'
+srcHash: '939a52b873e3'
 title: 'Elizabeth Quay: guía de viaje de Perth (4.6★)'
 description: 'A orillas del río Swan, en el extremo sur del centro de Perth (CBD), se extiende el paseo ribereño de Elizabeth Quay, al que se llega desde la estación de tren Elizabeth Quay, desde el embarcadero de ferris de Transperth o con un breve paseo por Barrack Street o William Street. 4.6★ (22,169 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río Swan, en el extremo sur del centro de Perth (CBD), se extiende el paseo ribereño de Elizabeth Quay, al que se llega desde la estación de tren Elizabeth Quay, desde el embarcadero de ferris de Transperth o con un breve paseo por Barrack Street o William Street. Los fines de semana, la mayor afluencia se concentra entre las 11am y las 11pm. Si desea disfrutar a solas del puente, de la isla y de la escultura Spanda, acuda un sábado o un domingo entre las 7am y las 9am.
@@ -35,7 +35,7 @@ Con paradas para contemplar el entorno, una vuelta completa lleva entre 30 y 45 
 
 El suelo es llano y está pavimentado, y el puente cuenta con rampas suaves. Tanto los cochecitos de bebé como las sillas de ruedas pueden completar todo el recorrido.
 
-## El muelle a las 7am de un fin de semana
+## Aguas tranquilas bajo la luz de la mañana
 
 La afluencia sigue aquí un patrón muy marcado. Los fines de semana, el momento de mayor concurrencia se prolonga desde las 11am hasta las 11pm: doce horas seguidas sin una verdadera pausa. Las familias llegan a la hora de comer, el parque acuático atrae a los niños durante toda la tarde y los restaurantes mantienen el bullicio hasta bien entrada la noche.
 

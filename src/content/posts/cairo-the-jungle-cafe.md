@@ -97,7 +97,7 @@ Take the metro. Cairo's traffic is unpredictable, and the subway is often the qu
 
 Taxi and ride-hail drivers know Emad El-Din Street by name. Giving them "Emad El-Din, Orabi" plus the building number usually gets you to the right stretch. Street numbering in downtown can be patchy, so keep the map pin open as you get close.
 
-## Friday starts at noon
+## Coffee after Friday prayers
 
 The weekly schedule has one quirk. The café opens at 9am Saturday through Thursday and stays open until midnight. On Friday it opens at 12pm instead.
 

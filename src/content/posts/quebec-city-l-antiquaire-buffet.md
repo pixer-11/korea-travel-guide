@@ -63,7 +63,7 @@ draft: false
 updatedDate: '2026-11-06'
 ---
 
-## Eggs at 8pm on Rue Saint-Paul
+## Canadian breakfasts served all day
 
 Breakfast here doesn't stop at noon. L'Antiquaire Buffet serves it from opening until close, which is why it suits someone off an early train as well as someone who has walked the Old Town all afternoon and wants pancakes for dinner.
 
@@ -103,7 +103,7 @@ So "déjeuner toute la journée" on a sign means breakfast all day, which is exa
 
 Tipping follows the Canadian norm: around 15–20% on the pre-tax bill is standard for table service. Most restaurants bring a card terminal to your table. It will ask you to choose a tip percentage before you tap, so have a number in mind before it arrives. Ask for the bill with "L'addition, s'il vous plaît". Servers don't usually bring it until you do.
 
-## Timing your table around the 6am opening
+## A table before the cruise crowds
 
 The doors open at 6am and close at 9pm, seven days a week. That's an unusually early start for the Old Port. Hours can change, so check the listing before an early run.
 

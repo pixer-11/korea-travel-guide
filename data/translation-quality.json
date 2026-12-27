@@ -21,11 +21,11 @@
   "at": "2026-09-16T07:57:33.065Z"
  },
  "es/abu-dhabi-3fils-abu-dhabi": {
-  "hash": "1e75b4e4e7d3",
+  "hash": "0f5de64bbc8c",
   "score": 1,
   "registerBreak": false,
-  "worst": "El formato premia pedir con amplitud: platos pequeños e intensos en sabor, diseñados para ir llegando",
-  "at": "2026-08-15T03:13:19.914Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/abu-dhabi-art-house-cafe": {
   "hash": "d3fe4535e6f1",
@@ -819,11 +819,11 @@
   "at": "2026-10-12T00:18:46.246Z"
  },
  "es/barcelona-bar-super": {
-  "hash": "e5e68f203915",
+  "hash": "3a8e60879903",
   "score": 1,
   "registerBreak": false,
-  "worst": "El Born tiene de sobra bares de vino que juegan la carta del ladrillo visto y una etiqueta vaga",
-  "at": "2026-09-18T08:05:04.923Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/barcelona-basilica-of-the-sagrada-familia": {
   "hash": "f08e86a30711",
@@ -2331,11 +2331,11 @@
   "at": "2026-08-15T03:19:49.147Z"
  },
  "es/fukuoka-fuglen-coffee-keyakidori": {
-  "hash": "2848fa55f3b4",
+  "hash": "92cb3f95c7f7",
   "score": 1,
   "registerBreak": false,
-  "worst": "Llegar fuera de esa franja, o justo en el momento en que el local pasa de cafetería",
-  "at": "2026-08-15T11:58:56.375Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/fukuoka-manly": {
   "hash": "bf7b379d4c93",
@@ -2800,11 +2800,11 @@
   "at": "2026-08-15T03:21:43.178Z"
  },
  "es/ho-chi-minh-city-la-scene": {
-  "hash": "71e3ed4c8413",
+  "hash": "5eccac120e2c",
   "score": 1,
   "registerBreak": false,
-  "worst": "una verdadera sensibilidad de listening bar, donde el sistema de sonido se trata con la",
-  "at": "2026-08-15T06:36:38.718Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/ho-chi-minh-city-nom": {
   "hash": "a83489879201",
@@ -7455,11 +7455,11 @@
   "at": "2026-09-16T07:57:51.616Z"
  },
  "ja/abu-dhabi-3fils-abu-dhabi": {
-  "hash": "728da46ad86c",
+  "hash": "93e8201404d5",
   "score": 1,
   "registerBreak": false,
-  "worst": "そんな3Filsがアル・マルヤ島のアブダビ・エディション内にアブダビ進出を果たしたことは、単なるホテルレストランの新規開店にとどまらず...",
-  "at": "2026-08-15T06:22:21.288Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ja/abu-dhabi-art-house-cafe": {
   "hash": "13f4c767b5e9",
@@ -9667,11 +9667,11 @@
   "at": "2026-08-15T02:50:55.488Z"
  },
  "ja/fukuoka-fuglen-coffee-keyakidori": {
-  "hash": "b977580562cc",
+  "hash": "7494179a4832",
   "score": 1,
   "registerBreak": false,
-  "worst": "この立地からも分かる通り、ここは観光客で賑わうことを想定した高回転型のカフェではなく、日々の近所の暮らしに溶け込む",
-  "at": "2026-08-15T02:51:26.179Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ja/fukuoka-manly": {
   "hash": "f16ff895079c",
@@ -10101,11 +10101,11 @@
   "at": "2026-08-15T02:52:40.823Z"
  },
  "ja/ho-chi-minh-city-la-scene": {
-  "hash": "7b56c8af5080",
+  "hash": "e73037c766ab",
   "score": 1,
   "registerBreak": false,
-  "worst": "ここでの一日の移り変わりを想像してみてください。午前中は窓から差し込む光の中、エスプレッソマシンがシュッと音を立て…",
-  "at": "2026-08-15T08:40:12.554Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ja/ho-chi-minh-city-nom": {
   "hash": "7d1e1619b4a3",
@@ -14546,11 +14546,11 @@
   "at": "2026-12-21T07:34:50.579Z"
  },
  "ko/abu-dhabi-3fils-abu-dhabi": {
-  "hash": "c728423b8bac",
+  "hash": "f557bd6b18a9",
   "score": 1,
   "registerBreak": false,
-  "worst": "알 마리야 아일랜드(Al Maryah Island)의 더 아부다비 에디션(The Abu Dhabi Edition) 안에 들어선 아부다비 진출은...",
-  "at": "2026-09-14T08:02:32.188Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/abu-dhabi-abu-dhabi-dates-market": {
   "hash": "8e31ad022b80",
@@ -17087,11 +17087,11 @@
   "at": "2026-09-28T17:14:41.645Z"
  },
  "ko/fukuoka-fuglen-coffee-keyakidori": {
-  "hash": "7c980d7a926e",
+  "hash": "119c4b49ec83",
   "score": 1,
   "registerBreak": false,
-  "worst": "낮에서 바로 전환된 이후라면 주문 방식에 대한 암묵적인 규칙도 달라지는 경우가 많습니다.",
-  "at": "2026-09-28T17:14:50.106Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/fukuoka-manly": {
   "hash": "ae148e05c60c",
@@ -22456,11 +22456,11 @@
   "at": "2026-08-15T03:43:26.444Z"
  },
  "zh/barcelona-bar-super": {
-  "hash": "0337d4168ebd",
+  "hash": "f2b60fe2fcec",
   "score": 1,
   "registerBreak": false,
-  "worst": "El Born区不缺靠裸砖墙和模糊的\"自然酒\"标签撑场面、却没什么实质内容的酒吧。",
-  "at": "2026-09-18T08:06:10.244Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "zh/barcelona-basilica-of-the-sagrada-familia": {
   "hash": "25d8438b2150",
@@ -24192,11 +24192,11 @@
   "at": "2026-08-15T06:51:48.190Z"
  },
  "zh/ho-chi-minh-city-la-scene": {
-  "hash": "d7a752faa64a",
+  "hash": "3e6c06a90102",
   "score": 1,
   "registerBreak": false,
-  "worst": "这不是那种为了装饰摆一台唱机的酒吧，而是由一个花了多年时间四处淘唱片的人亲手打造的空间",
-  "at": "2026-08-15T03:53:29.406Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "zh/ho-chi-minh-city-tonkin-specialty-coffee": {
   "hash": "e43816013707",
@@ -29120,11 +29120,11 @@
   "at": "2026-09-28T07:58:50.171Z"
  },
  "ko/bangkok-etcha": {
-  "hash": "55b12d585f05",
+  "hash": "126aaa0af3e9",
   "score": 1,
   "registerBreak": false,
-  "worst": "이런 인정은 보통 단 한 시즌 잘한다고 오는 것이 아니라 오랜 세월의 꾸준함 끝에 찾아오는 경우가 많습니다.",
-  "at": "2026-09-28T07:58:51.128Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/barcelona-romo": {
   "hash": "b85011e97c8c",
@@ -29134,11 +29134,11 @@
   "at": "2026-09-28T07:58:52.906Z"
  },
  "ko/barcelona-bar-super": {
-  "hash": "29afab389189",
+  "hash": "1c8cac3c29ef",
   "score": 1,
   "registerBreak": false,
-  "worst": "바 수퍼는 바로 그 흐름 속에 자리하고 있어서, 시장 좌판을 둘러본 뒤 슬쩍 들어가기에 딱 좋은 거리에 있으면서도",
-  "at": "2026-09-28T07:58:55.859Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/beijing-liulichang": {
   "hash": "167ff27b96a2",
@@ -29680,11 +29680,11 @@
   "at": "2026-09-28T17:14:16.965Z"
  },
  "ko/chicago-gingie": {
-  "hash": "3a5f1e95c5f0",
+  "hash": "90d982976b21",
   "score": 1,
   "registerBreak": false,
-  "worst": "실력을 증명하려는 셰프와 완성도 높은 운영으로 이름난 투자자가 만났습니다.",
-  "at": "2026-10-12T01:47:27.655Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/fergana-al-farg-oniy-haykali": {
   "hash": "c7c4c7b203af",
@@ -30149,18 +30149,18 @@
   "at": "2026-10-01T17:01:18.462Z"
  },
  "es/bangkok-iris-wild-iris": {
-  "hash": "d919cb899807",
+  "hash": "0ca63dcb7e63",
   "score": 1,
   "registerBreak": false,
-  "worst": "Quien llega ya de noche solo ve la segunda mitad del espectáculo.",
-  "at": "2026-10-02T07:59:20.947Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/bangkok-namsu-namsu-shan-izakaya": {
-  "hash": "84772ffeb468",
+  "hash": "ebb83de8937b",
   "score": 1,
   "registerBreak": false,
-  "worst": "Namsu se instaló hace poco en el local situado encima, cerca de Thong Lor",
-  "at": "2026-10-02T07:59:22.270Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/barcelona-osteria-condal": {
   "hash": "fc61683daafe",
@@ -30170,18 +30170,18 @@
   "at": "2026-10-02T07:59:30.200Z"
  },
  "ja/bangkok-iris-wild-iris": {
-  "hash": "604bfdce878c",
+  "hash": "7816945c2413",
   "score": 1,
   "registerBreak": false,
-  "worst": "バンコクのルーフトップの多くは、見えるものといえば周りの高層ビルばかりです。",
-  "at": "2026-10-02T07:59:31.555Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ja/bangkok-namsu-namsu-shan-izakaya": {
-  "hash": "6c7c18673857",
+  "hash": "aa50148c4827",
   "score": 1,
   "registerBreak": false,
-  "worst": "確かなのは、この店のコンセプトです。アジアの一方の端の酒肴を、もう一方の端のお酒と合わせています。",
-  "at": "2026-10-02T07:59:32.905Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ja/barcelona-osteria-condal": {
   "hash": "f9c29ea0bf58",
@@ -30191,18 +30191,18 @@
   "at": "2026-10-02T07:59:34.390Z"
  },
  "ko/bangkok-iris-wild-iris": {
-  "hash": "6cf4c663de32",
+  "hash": "f0819ec3a519",
   "score": 1,
   "registerBreak": false,
-  "worst": "콘셉트는 프랑스 남부와 이탈리아에 걸친 지중해 해안 지대인 리비에라에서 빌려 왔습니다.",
-  "at": "2026-10-26T08:17:33.706Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/bangkok-namsu-namsu-shan-izakaya": {
-  "hash": "5d01c469c9ba",
+  "hash": "e6c8fa0dec42",
   "score": 1,
   "registerBreak": false,
-  "worst": "두 주방 모두 미얀마를 바라보고 있기 때문입니다.",
-  "at": "2026-10-12T00:20:31.966Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/barcelona-osteria-condal": {
   "hash": "e365748640b7",
@@ -30212,11 +30212,11 @@
   "at": "2026-11-09T08:15:23.738Z"
  },
  "zh/bangkok-namsu-namsu-shan-izakaya": {
-  "hash": "6c8198d9c061",
+  "hash": "ab35575b6da4",
   "score": 1,
   "registerBreak": false,
-  "worst": "我们没有拿到Namsu的菜单，所以不必事先认定要吃哪道菜，当晚看菜单点就好。",
-  "at": "2026-10-02T08:00:04.413Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "zh/barcelona-osteria-condal": {
   "hash": "6f823bd4eaf5",
@@ -30541,11 +30541,11 @@
   "at": "2026-10-05T07:59:44.271Z"
  },
  "ko/barcelona-chambacu": {
-  "hash": "8088819589cb",
+  "hash": "d447b048860d",
   "score": 1,
   "registerBreak": false,
-  "worst": "공간이 이렇게 나뉘어 있다는 점은 방문 계획을 세울 때 중요합니다.",
-  "at": "2026-10-05T16:36:21.212Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/barcelona-la-oreja-de-van-gogh-with-amaia-montero": {
   "hash": "0bebc91d8a19",
@@ -30891,88 +30891,88 @@
   "at": "2026-10-05T16:36:54.599Z"
  },
  "es/abu-dhabi-saikindo": {
-  "hash": "265712d7299d",
+  "hash": "d7ad00c71683",
   "score": 1,
   "registerBreak": false,
-  "worst": "El espacio se describe como íntimo. Conviene imaginar, por tanto, una sala reducida...",
-  "at": "2026-10-06T07:55:14.218Z"
+  "worst": "",
+  "at": "2026-12-27T01:42:37.221Z"
  },
  "es/bangkok-cherry-olive-cocktail-club": {
-  "hash": "98473cf17537",
+  "hash": "b6baa6bd0c6c",
   "score": 1,
   "registerBreak": false,
-  "worst": "Pese a su reciente apertura, el local ya recibió el premio al Mejor Bar Nuevo",
-  "at": "2026-10-06T07:55:15.425Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/berlin-fukagawa": {
-  "hash": "a009811b9857",
+  "hash": "3e7389964061",
   "score": 1,
   "registerBreak": false,
-  "worst": "Así funciona el formato de degustación de varios pases, y eso cambia la manera de organizar la velada",
-  "at": "2026-10-06T07:55:16.624Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ja/abu-dhabi-saikindo": {
-  "hash": "98c7a2aece73",
+  "hash": "774858346e6d",
   "score": 1,
   "registerBreak": false,
-  "worst": "こぢんまりとした空間とされているので、ホテルの宴会場のような大きなレストランではなく、コンパクトな部屋を想像してください。",
-  "at": "2026-10-06T07:55:17.839Z"
+  "worst": "",
+  "at": "2026-12-27T01:42:37.221Z"
  },
  "ja/bangkok-cherry-olive-cocktail-club": {
-  "hash": "b6b7381009a1",
+  "hash": "fdc6420e0d2d",
   "score": 1,
   "registerBreak": false,
-  "worst": "こうした受賞があるとたちまち注目が集まるので、静かな店内よりも混み合った様子を想定しておきましょう。",
-  "at": "2026-10-06T07:55:22.518Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ja/berlin-fukagawa": {
-  "hash": "4be3571ea8d2",
+  "hash": "0a3f2a848d48",
   "score": 1,
   "registerBreak": false,
-  "worst": "名前はこの店の料理がどこに根ざしているかを示すものと考えてください。",
-  "at": "2026-10-06T07:55:27.304Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/abu-dhabi-saikindo": {
-  "hash": "5e6357b825d6",
+  "hash": "56857bd25b78",
   "score": 1,
   "registerBreak": false,
-  "worst": "사이킨도는 새로 문을 연 곳이고, 신규 업장은 첫 몇 달 동안 영업시간과 예약 방침이 자주 바뀝니다.",
-  "at": "2026-10-19T08:59:29.210Z"
+  "worst": "",
+  "at": "2026-12-27T01:42:37.221Z"
  },
  "ko/bangkok-cherry-olive-cocktail-club": {
-  "hash": "2c15bad389d7",
+  "hash": "70532729ee11",
   "score": 1,
   "registerBreak": false,
-  "worst": "문을 연 지 얼마 되지 않았는데도 2026 B.A.D. 어워즈에서 최우수 신규 바로 선정되었습니다.",
-  "at": "2026-10-06T07:55:33.560Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/berlin-fukagawa": {
-  "hash": "53f67834bc67",
+  "hash": "6f04181ca65c",
   "score": 1,
   "registerBreak": false,
-  "worst": "식사 전에 되너 케밥은 참으시는 편이 좋습니다.",
-  "at": "2026-10-06T07:55:34.736Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "zh/abu-dhabi-saikindo": {
-  "hash": "2092b7ebe0f1",
+  "hash": "65d17640952c",
   "score": 1,
   "registerBreak": false,
-  "worst": "据介绍，这间餐厅的环境相当私密，所以别指望是酒店宴会厅那种规模的大餐厅，而是一间紧凑的小屋。",
-  "at": "2026-10-06T07:55:36.023Z"
+  "worst": "",
+  "at": "2026-12-27T01:42:37.221Z"
  },
  "zh/bangkok-cherry-olive-cocktail-club": {
-  "hash": "4183bcc14a57",
+  "hash": "126b910e6e37",
   "score": 1,
   "registerBreak": false,
-  "worst": "从两个车站都能步行到康文特路在是隆路一侧的路口。",
-  "at": "2026-10-06T07:55:45.917Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "zh/berlin-fukagawa": {
-  "hash": "539c3854ca59",
+  "hash": "b08dc4c0a823",
   "score": 1,
   "registerBreak": false,
-  "worst": "不妨把店名看作一种表态，说明这里的料理心之所向，而不是对某道特定菜品的承诺。",
-  "at": "2026-10-06T07:55:47.053Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/barra-lilau-square": {
   "hash": "9652d2f5f0a9",
@@ -31913,11 +31913,11 @@
   "at": "2026-11-09T18:04:14.109Z"
  },
  "ko/berlin-pamela": {
-  "hash": "9c6c0c843142",
+  "hash": "3c4c463beced",
   "score": 1,
   "registerBreak": false,
-  "worst": "가장 가까이 데려다주는 교통수단은 지하철(U반)입니다.",
-  "at": "2026-10-12T00:20:46.120Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/berlin-markthalle-neun": {
   "hash": "45e8c5f57a2d",
@@ -32438,11 +32438,11 @@
   "at": "2026-10-12T02:43:44.819Z"
  },
  "ko/dubai-gymkhana-dubai": {
-  "hash": "207341d6cd74",
+  "hash": "7b606d3ce081",
   "score": 1,
   "registerBreak": false,
-  "worst": "자리에 앉아 테이블 서비스를 받으며 저녁 시간을 보내는 방식이므로, 요리 한 접시로 끝나는 식사가 아니라 길게",
-  "at": "2026-10-12T02:43:47.922Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/dusseldorf-hofgarten": {
   "hash": "5ae3e7230f66",
@@ -32480,11 +32480,11 @@
   "at": "2026-10-12T02:43:54.541Z"
  },
  "ko/edinburgh-barry-fish": {
-  "hash": "992ae16e511c",
+  "hash": "6b88f43373d2",
   "score": 1,
   "registerBreak": false,
-  "worst": "레스토랑 측에서 확인할 수 있는 메뉴를 받지 못했기 때문에 이 글에는 메뉴를 싣지 않았습니다.",
-  "at": "2026-10-12T02:43:54.590Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/edinburgh-the-piper-s-rest": {
   "hash": "5ac5c04c5354",
@@ -32809,11 +32809,11 @@
   "at": "2026-10-12T04:17:41.659Z"
  },
  "ko/dubai-suteki": {
-  "hash": "3acb11b09a34",
+  "hash": "03047217b7fa",
   "score": 1,
   "registerBreak": false,
-  "worst": "이 그룹은 두바이에서 메뉴를 넓게 펼치기보다 한 가지 아이디어를 끝까지 밀어붙이는 콘셉트형 레스토랑 바람을 이끌어 온 외식 기업들과 같은 계열에 속합니다.",
-  "at": "2026-10-12T04:17:43.032Z"
+  "worst": "",
+  "at": "2026-12-27T01:42:37.221Z"
  },
  "ko/goa-naval-aviation-museum": {
   "hash": "a974d731a162",
@@ -32928,11 +32928,11 @@
   "at": "2026-10-12T04:18:05.502Z"
  },
  "ko/guadalajara-alcalde": {
-  "hash": "f4e517260725",
+  "hash": "f38984f18ac2",
   "score": 1,
   "registerBreak": false,
-  "worst": "현재 메뉴나 운영 방식에 관한 정보는 받지 못했기 때문에 요리를 소개하지는 않겠습니다.",
-  "at": "2026-10-12T04:18:05.914Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/guadalajara-regional-museum-of-guadalajara": {
   "hash": "3d64f2c9b8a6",
@@ -33642,18 +33642,18 @@
   "at": "2026-10-12T08:08:06.740Z"
  },
  "ko/hong-kong-fello": {
-  "hash": "e1524c02bf29",
+  "hash": "beba898882b6",
   "score": 1,
   "registerBreak": false,
-  "worst": "아시아 50대 바 2026년 리스트에서 현재 36위를 차지하고 있는 미어스의 바텐더, 셸리 타이가 만든 곳이기 때문입니다.",
-  "at": "2026-10-12T08:08:10.508Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/hong-kong-canton-library": {
-  "hash": "1e9be085a0a8",
+  "hash": "31b861d54377",
   "score": 1,
   "registerBreak": false,
-  "worst": "신용카드는 일반적으로 쓸 수 있습니다. 특정 카드를 쓰실 계획이라면 도착했을 때 미리 물어보세요.",
-  "at": "2026-10-12T08:08:10.694Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/hong-kong-jason-mraz-live-in-hong-kong": {
   "hash": "bf87e267bc01",
@@ -33712,11 +33712,11 @@
   "at": "2026-10-12T09:17:28.276Z"
  },
  "ko/ho-chi-minh-city-la-scene": {
-  "hash": "7d94391ea9eb",
+  "hash": "c39cae9ae18c",
   "score": 1,
   "registerBreak": false,
-  "worst": "오전 늦게는 창으로 햇살이 들고 에스프레소 머신이 쉭쉭 소리를 내며, 몇몇 손님은 노트북을 펼쳐 둡니다.",
-  "at": "2026-10-12T09:17:28.422Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/hoi-an-nhan-s-kitchen": {
   "hash": "7acf153fb39a",
@@ -34111,11 +34111,11 @@
   "at": "2026-10-12T11:42:51.495Z"
  },
  "ko/hong-kong-ankoma": {
-  "hash": "ce8f339ecda1",
+  "hash": "ccadc4a10ed6",
   "score": 1,
   "registerBreak": false,
-  "worst": "광둥 길거리 음식의 추억을 프렌치 플레이팅에 접목하는 핵심은 두 세계가 부딪히며 생기는 긴장감에 있습니다.",
-  "at": "2026-10-12T11:42:51.726Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/incheon-one-universe-festival-2026": {
   "hash": "f17739886c5a",
@@ -35070,7 +35070,7 @@
   "at": "2026-10-14T13:08:20.547Z"
  },
  "zh/ulaanbaatar-lanzhou-beef-noodles-halal-restaurant": {
-  "hash": "56754cfd181b",
+  "hash": "9f78f57c4843",
   "score": 1,
   "registerBreak": false,
   "worst": "这门手艺出自回族，也就是中国讲汉语的穆斯林群体，所以无论走到哪里，兰州拉面馆几乎都是清真的。",
@@ -38661,11 +38661,11 @@
   "at": "2026-11-23T19:36:51.507Z"
  },
  "ko/abu-dhabi-isabel-mayfair": {
-  "hash": "0e0538453468",
+  "hash": "2f50ccda6fa0",
   "score": 1,
   "registerBreak": false,
-  "worst": "모든 표면이 은은하게 빛을 머금은 듯한 공간을 떠올려 보시기 바랍니다.",
-  "at": "2026-12-06T07:56:06.561Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ko/abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi": {
   "hash": "e765ac86b100",
@@ -40761,11 +40761,11 @@
   "at": "2026-11-22T07:49:57.609Z"
  },
  "es/abu-dhabi-isabel-mayfair": {
-  "hash": "97a998be9d20",
+  "hash": "9157b9a51d7d",
   "score": 1,
   "registerBreak": false,
-  "worst": "The Galleria se encuentra en la isla de Al Maryah, el distrito financiero...",
-  "at": "2026-12-06T07:58:14.812Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "ja/abu-dhabi-diljit-dosanjh-new-year-s-eve-concert": {
   "hash": "1cc5a192a1ad",
@@ -40775,11 +40775,11 @@
   "at": "2026-11-22T07:50:10.338Z"
  },
  "ja/abu-dhabi-isabel-mayfair": {
-  "hash": "0f8e5fb0f94c",
+  "hash": "d59869cdbe7d",
   "score": 1,
   "registerBreak": false,
-  "worst": "そのなかでも、このお店は格の違う経歴を持っています。",
-  "at": "2026-12-06T07:55:48.320Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "zh/abu-dhabi-2026-world-triathlon-multisport-championships-abu-dhabi": {
   "hash": "983ab431f916",
@@ -40796,11 +40796,11 @@
   "at": "2026-11-22T07:50:38.946Z"
  },
  "zh/abu-dhabi-isabel-mayfair": {
-  "hash": "d2584c920dd7",
+  "hash": "589d21e4e7bc",
   "score": 1,
   "registerBreak": false,
-  "worst": "这座首都城市正努力与迪拜比肩，要成为名副其实的高级餐饮目的地，而不只是旅途中的一站。",
-  "at": "2026-12-06T07:56:09.235Z"
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  },
  "es/assago-korn-milan-assago-2026": {
   "hash": "699fab4d01f8",
@@ -45155,5 +45155,292 @@
   "registerBreak": false,
   "worst": "复古博物馆却给了人另一个停车的理由。",
   "at": "2026-12-26T08:08:23.627Z"
+ },
+ "zh/fukuoka-fuglen-coffee-keyakidori": {
+  "hash": "02f8f1e8eee0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/barcelona-chambacu": {
+  "hash": "412889e7a7f2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/barcelona-chambacu": {
+  "hash": "65beda6c6d64",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/barcelona-chambacu": {
+  "hash": "1b7ac4ec68cf",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/bangkok-iris-wild-iris": {
+  "hash": "a146c8add5e6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/barcelona-bar-super": {
+  "hash": "f907754111e4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/abu-dhabi-3fils-abu-dhabi": {
+  "hash": "cc77d34d1643",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/dubai-gymkhana-dubai": {
+  "hash": "a7460a5561e3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/dubai-gymkhana-dubai": {
+  "hash": "5a61c28a2ab1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/dubai-gymkhana-dubai": {
+  "hash": "5d406a0a7281",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/berlin-pamela": {
+  "hash": "4e690a3bc55e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/berlin-pamela": {
+  "hash": "933f80416e1b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/berlin-pamela": {
+  "hash": "1fbb9eeaa5d4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/hong-kong-ankoma": {
+  "hash": "afc5fcd1009d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/hong-kong-ankoma": {
+  "hash": "3e663398335a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/hong-kong-ankoma": {
+  "hash": "ab47191a3cd3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/guadalajara-alcalde": {
+  "hash": "922980f134c0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/guadalajara-alcalde": {
+  "hash": "7b0b81acf894",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/guadalajara-alcalde": {
+  "hash": "ff045115d12e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/dubai-suteki": {
+  "hash": "e3977a8f16ab",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:42:37.221Z"
+ },
+ "es/dubai-suteki": {
+  "hash": "b4cddff0ad09",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:42:37.221Z"
+ },
+ "zh/dubai-suteki": {
+  "hash": "097a6bf36c23",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:42:37.221Z"
+ },
+ "ja/edinburgh-barry-fish": {
+  "hash": "db6b6a32b84d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/edinburgh-barry-fish": {
+  "hash": "d0c4f798cba9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/edinburgh-barry-fish": {
+  "hash": "fd1f446db968",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/bangkok-etcha": {
+  "hash": "0c217d143788",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/bangkok-etcha": {
+  "hash": "05e529bdd542",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/bangkok-etcha": {
+  "hash": "000bcab54e2a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/hong-kong-canton-library": {
+  "hash": "fe9a0dca0b1c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/hong-kong-canton-library": {
+  "hash": "ed895e348c57",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/hong-kong-canton-library": {
+  "hash": "060236908f61",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ko/hong-kong-falco": {
+  "hash": "f55208f80fb8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/hong-kong-falco": {
+  "hash": "a8e301f2fad4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/hong-kong-falco": {
+  "hash": "4682961f8145",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/hong-kong-falco": {
+  "hash": "2e545e24b95d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/hong-kong-fello": {
+  "hash": "b6fa8b1d8542",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/hong-kong-fello": {
+  "hash": "acad83649dfa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/hong-kong-fello": {
+  "hash": "8f81ad5de0d1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "ja/chicago-gingie": {
+  "hash": "8fae94a8718b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "es/chicago-gingie": {
+  "hash": "91a08b337980",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
+ },
+ "zh/chicago-gingie": {
+  "hash": "5304b2acc65a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T01:36:22.855Z"
  }
 }

@@ -1,63 +1,43 @@
 ---
 lang: es
 slug: abu-dhabi-isabel-mayfair
-srcHash: 'f2ab13e8cc01'
+srcHash: '2a73009491e8'
 title: 'Isabel Mayfair: guía de viaje de Abu Dabi'
-description: Isabel Mayfair Abu Dabi es la primera sede internacional del restaurante londinense.
-quickAnswer: Isabel Mayfair Abu Dabi es la primera sede internacional del restaurante londinense. Abrió en abril de 2026 en The Galleria, en la isla de Al Maryah (Al Maryah Island). Destaca por sus mullidos interiores de terciopelo y por su alta cocina mediterránea. Su clientela suele acudir bien vestida y con motivo de alguna celebración, así que conviene reservar con antelación y confirmar el horario directamente con el restaurante antes de ir. Los jueves y viernes por la noche son los días de mayor afluencia. Si busca una mesa más tranquila, lo más recomendable es ir temprano entre semana.
+description: Isabel Mayfair sirve cocina mediterránea de temporada en The Galleria, Abu Dabi. Se exige un código de vestimenta y uno de los postres tarda media hora en prepararse.
+quickAnswer: Isabel Mayfair es un restaurante y bar mediterráneo situado en la planta 2 de Luxury Collection, en The Galleria, en la isla de Al Maryah de Abu Dabi. Sirve comidas y cenas, y los domingos ofrece el Sunday Social. Al solicitar mesa, elija el servicio que le interese y consulte el código de vestimenta, ya que pueden denegarle la entrada. Si va en coche, aparque en la sección D.
 faq:
-  - q: ¿Dónde se encuentra exactamente Isabel Mayfair en Abu Dabi?
-    a: Está dentro del centro comercial The Galleria, en la isla de Al Maryah (Al Maryah Island). Este es el distrito financiero y de comercio de lujo de Abu Dabi, y en sus inmediaciones se encuentran hoteles como el Rosewood Abu Dhabi y el Four Seasons Al Maryah Island.
-  - q: ¿Es necesario reservar?
-    a: Sí. Es un restaurante de gran prestigio y de reciente apertura, así que se llena enseguida, sobre todo los jueves y viernes por la noche. Reserve con antelación por internet o por teléfono y vuelva a confirmar el mismo día de su visita.
-  - q: ¿Qué tipo de cocina ofrece?
-    a: Alta cocina mediterránea al estilo del restaurante original de Londres, con protagonismo del pescado y el marisco y de los platos para compartir.
-  - q: ¿Cómo conviene vestir?
-    a: Se espera un atuendo elegante y cuidado, acorde con el interior refinado y forrado de terciopelo del local. Una camisa con cuello o un vestido son mucho más apropiados que la ropa informal de playa.
-  - q: ¿Cómo se llega a la isla de Al Maryah?
-    a: Desde los hoteles del centro de Abu Dabi, lo más cómodo es tomar un taxi o pedir un coche por aplicación. Si va en coche, The Galleria cuenta con servicio de aparcacoches y un aparcamiento de varias plantas.
+  - q: ¿Dónde está Isabel Mayfair dentro de The Galleria?
+    a: En la planta 2 de la zona Luxury Collection. Si va en coche, diríjase a la sección D del aparcamiento.
+  - q: ¿Puedo ir a mediodía?
+    a: Sí. De lunes a sábado hay servicio de comida y los domingos se celebra el Sunday Social.
+  - q: ¿Es obligatorio respetar el código de vestimenta?
+    a: Sí. El restaurante se reserva el derecho de denegar la entrada a quien no lo cumpla.
+  - q: ¿Qué pescado puedo encontrar en la carta?
+    a: En octubre de 2026, la edición de Oriente Medio de Condé Nast Traveller destacó el hammour asado con hinojo, salsa de ajo y lima makrut. La carta cambia con las estaciones.
+  - q: ¿Cuánto tiempo conviene dejar para el postre?
+    a: Según la edición de Oriente Medio de Condé Nast Traveller, la magdalena grande de pistacho para compartir tarda unos 30 minutos en prepararse. Si tiene que salir a una hora determinada, pregunte cuánto tarda al pedirlo.
 ---
 
-## Por qué Isabel Mayfair es importante en Abu Dabi
+En Isabel Mayfair hay dos formas de comer a mediodía. Seis días a la semana se ofrece el servicio habitual de comida y el domingo tiene su propio programa. El local de The Galleria, en Abu Dabi, es el primero que el restaurante londinense abre fuera del Reino Unido.
 
-En los últimos años, Abu Dabi ha ido sumando a su oferta gastronómica nombres de prestigio internacional, pero pocos llegan con un pedigrí tan sólido como este. Isabel Mayfair, el glamuroso restaurante de Londres, ha elegido Abu Dabi para abrir su primera sede fuera del Reino Unido.
+## Comida o Sunday Social
 
-El momento no es casual. Refleja la ambición de la capital de ponerse a la altura de Dubái como verdadero destino de alta cocina y dejar de ser una simple escala. Para el viajero, supone disfrutar del ambiente de terciopelo y mármol propio de Mayfair sin necesidad de volar a Londres.
+El servicio habitual de comida se ofrece de lunes a sábado. Si quiere mesa para el domingo, busque la opción Sunday Social. También sirven cenas, así que puede dejar la visita para la noche si tiene el día ocupado.
 
-## Cómo es el espacio
+Vista de manera elegante y cuidada. No se admiten pantalones cortos, vaqueros rotos, gorras de béisbol, ropa deportiva ni zapatillas de estilo informal. El restaurante puede denegarle la entrada si incumple estas normas.
 
-Imagine una sala en la que cada superficie parece atrapar la luz. El local londinense es conocido por sus mullidos bancos de terciopelo y sus cálidos detalles de latón. Su comedor invita más a alargar la sobremesa con una buena botella que a comer con prisas.
+## Tostada con caviar y hammour asado
 
-Lo previsible es que la sede de Abu Dabi conserve ese mismo ADN: luz tenue, reservados tapizados y un murmullo de conversaciones en lugar del estrépito de las bandejas. Es un espacio pensado para veladas pausadas, no para almuerzos rápidos.
+La cocina es mediterránea y sigue el ritmo de las estaciones. Las cartas que publica el restaurante en su web son orientativas. Sirven para hacerse una idea de la cocina sin tener que decidir de antemano cada plato.
 
-## La cocina y su seña de identidad
+En octubre de 2026, la edición de Oriente Medio de Condé Nast Traveller describió una tostada francesa con caviar y relleno de crema de cebollino. Como plato principal había ternera Wellington con duxelles de setas y jugo de ternera. La alternativa de pescado era un hammour asado con hinojo, salsa de ajo y lima makrut.
 
-Isabel Mayfair se forjó su reputación con la alta cocina mediterránea. Su carta gira en torno al pescado y el marisco, el aceite de oliva y los cítricos, con platos para compartir pensados para mesas de cuatro o más comensales. Desde hace tiempo, el local insignia de Londres atrae a un público que va a ver y a dejarse ver, y que acude tanto por el ambiente como por la comida.
+Reserve algo de tiempo para el postre. Según la revista, la magdalena grande de pistacho para compartir tarda una media hora en prepararse. Si tiene otro compromiso después, pregunte cuánto tardarán en preparar el postre mientras elige el plato principal.
 
-Como la sucursal acaba de abrir, todavía no se han hecho públicos los platos ni los precios definitivos. Considere provisional cualquier detalle de la carta que encuentre en internet y confírmelo directamente con el restaurante antes de ir, sobre todo si piensa celebrar allí una ocasión especial.
+## La cocina y la barra
 
-## Cómo llegar: la isla de Al Maryah
+En diciembre de 2026, Esquire Middle East presentó al chef francés Vincent Visinet como integrante del equipo de Abu Dabi. También trabajó en el restaurante original del barrio londinense de Mayfair. En la barra puede elegir entre cócteles, vinos y destilados poco habituales.
 
-The Galleria se encuentra en la isla de Al Maryah, el distrito financiero y de comercio de lujo de Abu Dabi. Solo un brazo de mar la separa del antiguo centro de la ciudad. La zona es famosa por sus tiendas de alta gama y por concentrar varios hoteles de cinco estrellas, un entorno en el que Isabel Mayfair encaja a la perfección.
+## Cómo llegar a Luxury Collection
 
-- Desde la mayoría de los hoteles, lo más sencillo es tomar un taxi o pedir un coche por aplicación. El trayecto desde el centro de Abu Dabi hasta la isla es corto.
-- Si va en coche, The Galleria dispone de servicio de aparcacoches y de un aparcamiento de varias plantas. Las noches de fin de semana conviene llegar con tiempo.
-- Entre los puntos de referencia cercanos figuran el Rosewood Abu Dhabi y el Four Seasons Al Maryah Island, muy útiles para indicar el destino a los taxistas.
-
-## Cuándo ir
-
-Los jueves y viernes por la noche, coincidiendo con el inicio del fin de semana en el Golfo, los restaurantes de este nivel suelen ser los primeros en llenarse. Si prefiere un ambiente más tranquilo y relajado, lo mejor es cenar temprano entre semana.
-
-Al tratarse de una apertura reciente, es posible que los horarios y las condiciones de reserva aún no estén del todo definidos. No se fíe de los horarios que aparezcan en otras páginas: llame con antelación o consulte los canales oficiales de Isabel Mayfair el mismo día de su visita.
-
-## Cómo disfrutarlo como un residente
-
-En un restaurante que vive su primer año, las reservas vuelan. Los expatriados y el público de negocios de Abu Dabi siguen muy de cerca cada nueva apertura. Si puede, reserve por internet o por teléfono con varios días de antelación y vuelva a confirmar la mañana de su visita.
-
-Aquí se impone un estilo elegante y cuidado. No es un local informal de playa, sino un lugar donde la gente se arregla para salir por la noche. Una camisa con cuello o un vestido resultarán mucho más adecuados que los pantalones cortos y las sandalias.
-
-En los restaurantes de categoría de Abu Dabi se paga casi siempre con tarjeta o sin contacto. La propina no es obligatoria, ya que a menudo se incluye un recargo por servicio, aunque se agradece redondear o dejar entre un 5 y un 10 % más si la atención ha sido excelente. Si no tiene claro si el servicio está incluido, pregúntelo antes de pagar.
-
-Los residentes reservan este tipo de locales para ocasiones señaladas, como un cumpleaños, un aniversario o una cena con clientes, y no para una salida cualquiera entre semana. Acuda con esa misma actitud: tómese su tiempo entre plato y plato, pida para compartir y deje que la velada se alargue en lugar de despachar un menú cerrado a toda prisa.
-
-Ante cualquier apertura reciente, el error más habitual de los visitantes es dar por definitiva la información que circula por internet. La carta, los horarios e incluso el sistema de reservas pueden cambiar durante los meses posteriores a la inauguración. Por eso, compruébelo siempre directamente con el restaurante el mismo día en que tenga previsto ir.
+Una vez dentro de The Galleria, en la isla de Al Maryah, diríjase a la zona Luxury Collection y suba a la planta 2. Si llega en coche, el centro comercial indica la sección D del aparcamiento.

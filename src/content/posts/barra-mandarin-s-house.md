@@ -105,7 +105,7 @@ Then look for what does not belong in a "pure" Guangdong house. Mixed in with th
 
 The layout follows the Chinese rule of a series of courtyards and halls. The finishes show a port city where Portuguese, Indian and Chinese builders shared tools and ideas. The house fell into disrepair over the twentieth century before undergoing government restoration and reopening to the public.
 
-## Wednesdays and the 6pm cut-off
+## The house before A-Ma Temple
 
 The schedule is simple, but one detail catches people out. The house is open 10am to 6pm on Monday, Tuesday, and Thursday through Sunday. **Wednesday it is closed.** If you are building a Barra day, move it to any other day.
 

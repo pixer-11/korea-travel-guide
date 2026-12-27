@@ -117,7 +117,7 @@ Tuk-tuks and songthaews from anywhere on the island will know it by name; it's o
 - By tuk-tuk: a short, cheap hop from any point on the island
 - By ferry: Chao Phrom pier is the nearest crossing point from Ban Mai side
 
-## The 3am start, and why it matters to you
+## From wholesale trade to afternoon browsing
 
 Officially the market opens at 3am and runs to 6pm, Tuesday through Sunday, closed Monday. Almost nobody is browsing at 3am; that hour is for wholesale trade, restaurant buyers and vendors restocking. What it means for a visitor is that by the time you arrive, even at 7am, the market is already in full swing rather than just waking up.
 

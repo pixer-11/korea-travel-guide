@@ -91,7 +91,7 @@ Dunmore Street runs through Wanaka's compact town centre and meets Ardmore Stree
 
 If you're driving in from Queenstown over the Cardrona Valley Road, or from Haast Pass in the north, you finish right in the centre. Many visitors stop here on the way in, before they check in. That habit is one reason the store gets busy in the afternoon.
 
-## The 7am window before Roys Peak
+## Packing lunch for Roys Peak
 
 The doors open at 7am every day. Early starts are normal in Wanaka. The Roys Peak Track is a long, steep, full-day climb. The road to Mount Aspiring National Park and the Rob Roy Glacier track is long and unsealed. The ski fields at Treble Cone and Cardrona fill their car parks early in winter.
 

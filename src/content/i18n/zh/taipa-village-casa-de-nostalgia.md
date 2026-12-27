@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taipa-village-casa-de-nostalgia
-srcHash: 'b21a82960d61'
+srcHash: '731cfa91ade4'
 title: 风貌馆：氹仔旧城区旅游指南
 description: 澳门氹仔旧城区的海边马路上，有一排薄荷绿的殖民时期老房子，风貌馆（Casa de Nostalgia）就是其中一座小型住宅式博物馆。
 quickAnswer: 澳门氹仔旧城区的海边马路（Avenida da Praia）上，有一排薄荷绿的殖民时期老房子，风貌馆（Casa de Nostalgia）就是其中一座小型住宅式博物馆。开放时间为周二至周日上午10点至晚上7点，逢周一闭馆。参观这座房子需要20至40分钟，看完可以顺路走走龙环葡韵的其他几座住宅、嘉模圣母堂，再去官也街（Rua do Cunha）尝尝小吃。
@@ -50,7 +50,7 @@ faq:
 
 地址为海边马路，plus code是5H36+M3J。把这个代码输入地图应用，定位会直接落在海滨长廊上。
 
-## 避开周一闭馆，安排好时间
+## 清静的早晨与夏日荷花
 
 这里每逢周一闭馆。趁长周末飞来澳门的游客，最容易在这一点上扑空。
 

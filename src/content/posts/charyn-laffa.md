@@ -72,12 +72,12 @@ faq:
     a: Chundzha is known for its thermal hot springs, and Charyn Canyon is to the west. The village is also a common stop on routes towards Kolsai Lakes and back to Almaty.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 
-## Midnight Kitchen on the Canyon Road
+## Supper on the way back from Charyn
 
-Chundzha is the last real village on most Charyn itineraries. It is the administrative centre of the Uyghur District in Almaty Region, and Laffa sits on its grid of low houses and wide streets. The plus code GFP7+QF9 drops you on the right spot in any maps app.
+Chundzha is the last real village on most Charyn itineraries. It is the administrative centre of the Uyghur District in Almaty Region, and Laffa sits on its grid of low houses and wide streets. In Google Maps, the plus code GFP7+QF9 together with the village name takes you to the right spot.
 
 What sets it apart out here is the clock. It opens at 10am and keeps serving until midnight, seven days a week. In a region where roadside kitchens shut early, that matters to anyone returning from the canyon after dark.
 

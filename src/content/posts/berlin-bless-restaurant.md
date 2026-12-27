@@ -122,7 +122,7 @@ The square has a past worth knowing before you sit down. From the mid-1800s unti
 
 Look at the U-Bahn exit when you arrive. A memorial stands there: a set of mirrored steps engraved with the names of the fashion houses that once operated here. The steps are easy to miss in the dark, so take a moment to find them before you head in to eat. They take a minute to read, and they give the square a weight that most restaurant streets don't have.
 
-## The 3pm lull and the weekend crush
+## Late lunches and quieter tables
 
 The crowd data here is clear. On weekdays, BLESS is quietest between **3pm and 5pm**. The kitchen opens at 11:30am Monday to Friday, so a late lunch in that window is the easiest table you'll get all week.
 

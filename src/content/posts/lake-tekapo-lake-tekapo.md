@@ -53,6 +53,7 @@ faq:
     a: "Half a day covers the lakefront, the Church of the Good Shepherd and the sheepdog statue. Add the two-to-three-hour Mount John walk and an overnight stay for the night sky, and a full day plus one night is ideal."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-27'
 ---
 
 ## Milk-blue water, brown hills
@@ -77,11 +78,11 @@ The Church of the Good Shepherd stands on a rocky point just east of the outlet 
 
 Both sit close to the main road. That makes them the first place most coaches stop. Walk the shoreline a few hundred metres either way and you'll usually have the gravel beach far more to yourself. Opening hours for the church interior vary, so check locally before planning around them.
 
-## The Dark Sky Reserve: Tekapo after midnight
+## Stargazing in Tekapo's dark sky reserve
 
 The Mackenzie Basin was designated the Aoraki Mackenzie International Dark Sky Reserve in 2012. Low light pollution, high altitude and dry air make it one of the clearest night skies in the Southern Hemisphere. Street lighting in the township is deliberately shielded to keep the dark sky intact.
 
-On a moonless night the Milky Way stretches across the whole sky. You'll see the Magellanic Clouds, two small galaxies visible only from the south, and the Southern Cross. University of Canterbury's Mount John Observatory sits on the hill above town.
+On a moonless night the Milky Way stretches across the whole sky. You'll see the Magellanic Clouds, two small galaxies that most of the Northern Hemisphere never gets to see, and the Southern Cross. University of Canterbury's Mount John Observatory sits on the hill above town.
 
 - **Best nights:** around the new moon, with clear forecasts.
 - **Bring:** a warm layer even in summer. The basin is high and inland, and nights drop cold quickly.

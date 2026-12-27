@@ -127,7 +127,7 @@ A full lap takes around 30 to 45 minutes if you stop to look. Here is the order 
 
 The ground is flat and paved, and the bridge has gentle ramps. Prams and wheelchairs manage the whole loop.
 
-## The 7am quay on a weekend
+## Still water and morning light
 
 The quay's timing quirk is stark. On weekends it is busiest from 11am all the way to 11pm, a twelve-hour stretch with no real lull. Families arrive for lunch, the water park draws children through the afternoon, and the restaurants carry the crowd deep into the evening.
 

@@ -103,7 +103,7 @@ Things to look for on the northern side:
 
 For a walk, a picnic and a sit by the fountain, give it one to two hours. Pair it with Meiji Jingu next door and you can easily fill half a day.
 
-## Sundays, festivals and the busy hours
+## Festivals, performers and quieter western lawns
 
 This is a very popular park, not a quiet find. Try not to arrive on a weekend between 9am and 8pm if you want empty grass; that is when it usually fills. During the cherry blossom weeks, weekend lawns get covered in picnic sheets early in the day.
 

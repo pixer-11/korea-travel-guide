@@ -1,6 +1,6 @@
 ---
 title: 'La Scène: Ho Chi Minh City Travel Guide'
-description: La Scène is an all-day café that turns into a vinyl listening room by night, co-run by a well-known Saigon record collector. It's one of the names locals keep name-dropping in Ho Chi Minh City's fast-moving café and bar scene right now.
+description: La Scène in Ho Chi Minh City has a French bistro downstairs and a vinyl listening room upstairs.
 country: Vietnam
 region: Ho Chi Minh City
 category: trendy
@@ -16,51 +16,61 @@ heroImage:
 gallery: []
 tags:
   - ho chi minh city
-  - new & trending
-quickAnswer: La Scène is an all-day café that turns into a vinyl listening room by night, co-run by a well-known Saigon record collector. It's one of the names locals keep name-dropping in Ho Chi Minh City's fast-moving café and bar scene right now. Go for a slow coffee in the afternoon to claim a good seat, then come back after dark when the needle drops and the room fills in. Confirm current hours and whether you need to book before you go, since details at trending spots like this shift fast.
+  - local restaurant
+quickAnswer: La Scène is a French bistro and listening bar at 27 Trần Quang Long in Ho Chi Minh City, about 10 minutes on foot from Van Thanh Park station. The ground floor suits a meal and conversation. The upstairs lounge encourages quiet listening and also takes private bookings. Check its availability if you want to listen to records there. Tables can be booked online.
 faq:
-  - q: What exactly is La Scène?
-    a: It's an all-day café in Ho Chi Minh City that transitions into a vinyl listening bar in the evenings, co-run by a well-known Saigon record collector — part of the city's growing wave of listening-bar concepts.
-  - q: Do I need a reservation?
-    a: Because it's a recently opened, buzzed-about spot, seating can fill up, especially in the evening. Check current booking policy and hours directly before you go, as these can change quickly at trending venues.
-  - q: When's the best time to visit?
-    a: Go in the early-to-mid afternoon for a quieter café atmosphere, or come back after dark once the room shifts into full listening-bar mode with the sound system and vinyl selections taking center stage.
-  - q: How do I get there and pay?
-    a: Confirm the exact address before heading out and plan a taxi or Grab ride rather than assuming it's walkable from central areas. Cards and e-wallet apps like MoMo are widely accepted in the café scene, but it's wise to carry some Vietnamese dong as backup.
-  - q: Is it good for a first-time visitor to Ho Chi Minh City?
-    a: Yes, if you want a taste of the city's current café-and-bar creativity rather than just the traditional street-side coffee experience — it pairs well with an evening that also includes District 1's bar-hopping circuit.
+  - q: Where is La Scène?
+    a: It's at 27 Trần Quang Long in Ho Chi Minh City, about 10 minutes' walk from Van Thanh Park station.
+  - q: Which floor should I choose if I want to talk?
+    a: The ground-floor bistro is the better fit. There's a DJ station by the bar, while guests upstairs are encouraged to keep conversation to a minimum.
+  - q: What can I eat here?
+    a: Garrett MacLean of District 0 mentions smoked ham croquettes, duck leg confit and crêpe Suzette. For a late Sunday breakfast, he recommends a croque madame with a double espresso.
+  - q: Can I bring my own records?
+    a: La Scène has held evenings for exactly that. Its Vinyl & Wine Flight in June 2026 invited guests to bring a record they love, with a glass of wine for those who had signed up in advance.
+  - q: Can I book the listening room for a private gathering?
+    a: Yes. The first-floor listening lounge accommodates private bookings.
 aiGenerated: true
+updatedDate: '2026-12-27'
+place:
+  id: ChIJX94rhvEpdTERi0re-O9gi3k
+  name: La Scène Saigon
+  address: 27 Trần Quang Long, Thạnh Mỹ Tây, Hồ Chí Minh, Vietnam
+  rating: 4.9
+  userRatingsTotal: 226
+  googleMapsUrl: https://maps.google.com/?cid=8758200484140829323&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 10.791896
+  lng: 106.7114742
+  priceLevel: 3
+  phone: +84 369 349 294
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 5:00 PM – 12:00 AM'
+    - 'Wednesday: 5:00 PM – 12:00 AM'
+    - 'Thursday: 5:00 PM – 12:00 AM'
+    - 'Friday: 5:00 PM – 2:00 AM'
+    - 'Saturday: 11:30 AM – 2:00 AM'
+    - 'Sunday: 11:30 AM – 12:00 AM'
 ---
 
-## Why La Scène is worth your evening
+La Scène has a French bistro with a DJ station beside the bar and a separate room for listening to records. The two spaces occupy separate floors at 27 Trần Quang Long in Ho Chi Minh City, about 10 minutes on foot from Van Thanh Park station.
 
-Ho Chi Minh City's drinking-and-listening scene has been shifting hard toward rooms built around sound rather than just a good pour, and La Scène sits right at the center of that shift. It's a hybrid space (café by day, vinyl listening bar by night) co-helmed by a record digger whose name carries weight among the city's collectors and DJs.
+## A bistro downstairs, a listening room upstairs
 
-That pedigree matters: this isn't a bar that bought a turntable for decoration. It's a room built by someone who has spent years hunting pressings, and the programming reflects it. Ask around Saigon's small but tight-knit crate-digging circle and La Scène's name comes up fast, which tells you this is a place locals are genuinely excited about, not just a tourist-facing gimmick.
+For a meal with friends and a conversation over wine, choose the ground floor. There's a DJ station beside the bar.
 
-## What the space feels like
+Upstairs, the focus is on listening. Guests are encouraged to keep talking to a minimum and give the music their attention. The lounge also hosts private gatherings, so check its availability if you're going for the sound system.
 
-Picture the arc of a single day here: mid-morning light through the windows, the espresso machine hissing, a few laptops open, someone flipping through a record sleeve at the counter almost as a form of browsing a menu. As the afternoon wears on, the energy shifts, fewer laptops, more conversation. By the time the sun's down, the lighting drops low, the café tables clear a bit, and the room reorganizes itself around the speakers.
+## The people behind the records
 
-The vinyl setup is the anchor of the whole experience: a real listening-bar sensibility, where the sound system is treated with the same seriousness as the drinks list, and the selections lean into the kind of deep, well-loved records that only come from someone who has actually dug for them for years.
+Co-owner Toni has spent years collecting vinyl and working as a DJ, including a long residency at The Observatory. He runs La Scène with his partner and fellow owner, Vi Nguyen.
 
-## Where it fits in the city
+Accuphase M-100 monoblock amplifiers power the upstairs JBL 4343 studio monitors.
 
-La Scène belongs to Ho Chi Minh City's newer wave of concept spaces, the ones that blur café, bar, and listening room into a single format rather than sticking to one lane. That trend has taken hold across districts like District 1 and District 3 in recent years, as Saigon's hospitality scene has matured well past straightforward coffee shops and beer corners into rooms with a stronger point of view.
+Guests have had a hand in the playlist too. The Vinyl & Wine Flight in June 2026 asked people to bring along a record they love.
 
-If you're already circuit-hopping between specialty coffee spots by day and cocktail bars by night, La Scène is the kind of place that closes that gap. You can start there in the afternoon and just stay through the transition into evening rather than moving on.
+## From ham croquettes to crêpe Suzette
 
-## Getting there and what to plan for
+French chef Thierry Faburel set up the kitchen and devised the opening menu. Writing for District 0, Garrett MacLean describes smoked ham croquettes, duck leg confit and crêpe Suzette. The wine selection covers France and other countries, with a sizeable choice of natural wines. The bar also mixes cocktails.
 
-Because this is a recently opened, fast-trending spot, treat the practical details as fluid. Confirm the current address, opening hours, and whether reservations are advised before you set out, trending cafés and bars in Ho Chi Minh City often adjust hours in their first months, and a vinyl night can also mean limited seating once a session or a guest selector is announced.
-
-If you're coming from the backpacker-dense Bui Vien area or the central Nguyen Hue walking street, budget a short taxi or Grab ride rather than assuming it's walkable, and check a map service on the day for the fastest route given Saigon's traffic patterns.
-
-## How to visit like a local
-
-Locals treat La Scène less like a quick coffee stop and more like a room you settle into, so don't rush your visit. If you want the café side without a crowd, aim for the earlier part of the afternoon before the after-work crowd arrives; if you want the listening-bar atmosphere, come once the lights are down and the selector's in the room, which is a later, more deliberate visit rather than a drop-in.
-
-Payment across Ho Chi Minh City's café and bar scene increasingly skips cash in favor of cards or e-wallet apps like MoMo, though it's smart to carry some dong as backup since not every venue accepts every method. Tipping isn't obligatory in Vietnam, but rounding up or leaving small change is appreciated and increasingly common at trendier spots. The etiquette that matters most here is the same as any real listening bar worldwide: keep conversation at a level that doesn't compete with the speakers, and don't request songs. The whole point of a room like this is trusting the selector's crate.
-
-The mistake visitors most often make is treating it purely as a photo-op café and leaving before the room shifts into its nighttime identity, the real character of La Scène shows up after dark, once the vinyl takes over.
-
+For a late Sunday breakfast, MacLean recommends a croque madame, the toasted ham and cheese sandwich topped with an egg, and a double espresso.

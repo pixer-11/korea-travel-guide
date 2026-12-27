@@ -113,7 +113,7 @@ The address is 110 Rue Notre-Dame Ouest. The basilica fills the south side of Pl
 
 Old Montreal's streets are narrow and parking is tight, so drivers usually do better at a garage near the Old Port and walking up.
 
-## Beating the 12pm crowd
+## Clear morning views of the altar
 
 Timing matters here more than at most churches. The basilica is calmest between 9am and 10am, on weekdays and on Saturdays alike. In that hour, you can stand in the centre aisle and photograph the altar without a row of heads in the frame.
 

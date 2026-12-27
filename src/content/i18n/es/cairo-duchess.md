@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-duchess
-srcHash: '0e29e41e3341'
+srcHash: '2809b23efdf3'
 title: 'Duchess: dónde comer en El Cairo (4.8★)'
 description: En el Nuevo Cairo, en el extremo oriental de la ciudad, Duchess es un restaurante de desayunos de precio medio situado en North Teseen (North 90th Street). Abre todos los días de 7:30am a 11:30pm. Con 4.8★ y 1,362 reseñas, aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En el Nuevo Cairo, en el extremo oriental de la ciudad, Duchess es un restaurante de desayunos de precio medio situado en North Teseen (North 90th Street). Abre todos los días de 7:30am a 11:30pm. Los momentos más tranquilos suelen ser de 8am a 10am entre semana y de 8am a 12pm los fines de semana. Conviene evitar los fines de semana entre las 12pm y las 10pm, cuando se llenan las mesas.
@@ -24,7 +24,7 @@ El Nuevo Cairo queda muy lejos del Nilo. Al dejar atrás la carretera de circunv
 
 Figura como restaurante de desayunos, con precios de gama media. Ha acumulado bastante más de mil reseñas y casi todas son muy favorables. Goza de buena fama en el Nuevo Cairo sin estar abarrotado. Si se aloja en la zona este o pasa por allí camino del aeropuerto, ofrece una alternativa más tranquila que las grandes zonas de restauración de los centros comerciales.
 
-## La ventaja de abrir a las 7:30am
+## Desayunos tempranos y cenas tardías
 
 Lo más útil que conviene saber es el horario. Duchess abre a las 7:30am y no cierra hasta las 11:30pm, los siete días de la semana. Para El Cairo es temprano, porque en esta ciudad el día suele empezar tarde y las comidas se hacen aún más tarde. Muchos cafés del Nuevo Cairo no abren hasta media mañana.
 

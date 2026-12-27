@@ -71,7 +71,7 @@ faq:
       buses stop on the Boulevard, about two minutes away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2026-12-27'
 ---
 
 ## Numbers above the windows
@@ -86,9 +86,9 @@ The facade at the head of the square has a clock and is the former town hall. Th
 
 The ground floor is all arcade. That makes the square useful in Basque coastal weather: you can walk its whole perimeter under cover, and many of the arches lead straight into pintxo bars.
 
-## Drums at midnight
+## The Tamborrada begins in the square
 
-This is San Sebastian's ceremonial square. At midnight on 19 January, the city flag is raised here to open the Tamborrada for the feast of San Sebastián on 20 January. Drum and barrel companies then play the march by Raimundo Sarriegui on and off through the city for 24 hours. The flag comes down here again at midnight on the 20th.
+This is San Sebastian's ceremonial square. At midnight, as 19 January turns into the 20th, the city flag is raised here to open the Tamborrada for the feast of San Sebastián. Drum and barrel companies then play the march by Raimundo Sarriegui on and off through the city for 24 hours. The flag comes down here again the following midnight.
 
 If you visit at that time of year, get to the square well before midnight. Outside the festival it's a quieter stop than the beachfront, and a short walk from all of these:
 

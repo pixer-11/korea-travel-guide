@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: verona-piazza-delle-erbe
-srcHash: '48c78795d354'
+srcHash: '2fd0fc687992'
 title: 'Piazza delle Erbe: guía de viaje de Verona (4.7★)'
 description: La plaza más antigua de Verona es Piazza delle Erbe, un alargado espacio de mercado del centro histórico levantado sobre el antiguo foro romano. Con 4.7★ (21,207 reseñas), recogemos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: La plaza más antigua de Verona es Piazza delle Erbe, un alargado espacio de mercado del centro histórico levantado sobre el antiguo foro romano. Se puede recorrer a cualquier hora, y todos los días de la semana el momento más tranquilo va de las 7am a las 9am. Los fines de semana conviene evitar la franja de 11am–11pm, cuando la afluencia aumenta y se prolonga hasta tarde.
@@ -44,7 +44,7 @@ Según la leyenda local, caerá sobre la primera persona que pase por debajo sin
 
 Junto al arco, la Torre dei Lamberti se eleva 84 metros sobre la plaza. Puede subirse a pie o en ascensor, y desde arriba se contemplan las sombrillas a vista de pájaro. Como su horario varía a lo largo del año, conviene consultar la web oficial antes de incluirla en los planes.
 
-## La plaza a las 7am
+## Los puestos de la mañana bajo los frescos
 
 Aunque la plaza no cierra nunca, su ambiente cambia mucho según la hora. La calma es máxima entre las 7am y las 9am, tanto entre semana como en fin de semana. A esas horas se montan los puestos y los cafés sacan las sillas, de modo que es posible fotografiar los frescos sin que nadie se cruce en el encuadre.
 

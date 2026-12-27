@@ -29,6 +29,9 @@ heroImage:
   focus:
     x: 55
     'y': 45
+draft: true
+heldReason: closed
+heldFinal: Midnight Blue Elephant and The Honeycombers both list it as temporarily closed in December 2026 and the map listing calls it closed. The text also names the wrong road (it is Jl. Pantai Batu Bolong 99), so it needs rewriting before it returns. Decided 2026-12-27.
 ---
 Jl. Pantai Pererenan has turned into one of the busiest restaurant strips near Canggu, and Cocomo sits right in the middle of that energy. You'll know you've found it before you read the sign: a flamingo statue several times taller than a person stands out front, pink against the palm trees and motorbike traffic.
 

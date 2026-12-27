@@ -111,7 +111,7 @@ Ballygunge station, on the suburban lines out of Sealdah, is the other rail opti
 
 Coming from the lakes? Rabindra Sarobar is close enough to pair with a morning walk. Do your loop around the water first, then head over for coffee.
 
-## The 8am window
+## Slow breakfasts and coffee after shopping
 
 Timing matters more here than at most cafés. The doors open at 8am and stay open until 11pm, seven days a week. The early hours are the calm ones.
 

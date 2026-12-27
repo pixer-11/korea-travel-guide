@@ -1,55 +1,43 @@
 ---
 lang: es
 slug: bangkok-cherry-olive-cocktail-club
-srcHash: '95a7c05fa13d'
+srcHash: 'f14a450ac2f3'
 title: 'Cherry Olive Cocktail Club: guía de viaje de Bangkok'
-description: En Convent Road, en pleno distrito de Silom (Bangkok), abrió hace poco Cherry Olive Cocktail Club, una coctelería a pocos pasos de las estaciones BTS Sala Daeng y MRT Si Lom.
-quickAnswer: Cherry Olive Cocktail Club es una coctelería de reciente apertura situada en Convent Road, en el distrito de Silom de Bangkok, a pocos minutos a pie de las estaciones BTS Sala Daeng y MRT Si Lom. Bajo un mismo diseño retro de mármol y oro rosa conviven dos propuestas distintas, Cherry y Olive. En los B.A.D. Awards de 2026 se llevó el premio al Mejor Bar Nuevo. Antes de ir, conviene consultar el horario y la política de reservas en los canales oficiales del local.
+description: Cherry Olive Cocktail Club, en Bangkok, reparte sus 20 cócteles entre creaciones modernas y clásicos. Puede sentarse en la larga barra o en el entresuelo.
+quickAnswer: Cherry Olive Cocktail Club es una coctelería en el 10 de Convent Road, en Si Lom, distrito de Bang Rak, Bangkok, a unos tres minutos a pie de la estación de BTS de Sala Daeng. Su carta, YOURS, reúne 20 cócteles entre las creaciones modernas de Cherry y los clásicos de Olive. Puede sentarse en la larga barra de la planta baja o en el entresuelo, más pequeño y con sofás y asientos de barra.
 faq:
-  - q: ¿Dónde se encuentra Cherry Olive Cocktail Club en Bangkok?
-    a: En Convent Road, en el distrito de Silom, la calle que une la calle Silom con la calle Sathorn. Las estaciones más próximas son BTS Sala Daeng (línea Silom) y MRT Si Lom (línea Azul).
-  - q: ¿Hace falta reservar?
-    a: Es lo más seguro. Al tratarse de un bar nuevo que, además, ganó el premio al Mejor Bar Nuevo en los B.A.D. Awards de 2026, la demanda es alta. Consulte en sus redes sociales oficiales el sistema de reservas y el horario vigentes.
-  - q: ¿Qué diferencia hay entre Cherry y Olive?
-    a: Son dos propuestas independientes que comparten techo y un mismo diseño retro de mármol y oro rosa. Es posible probar ambas en una sola velada.
-  - q: ¿Hay algún código de vestimenta?
-    a: Para una coctelería elegante de Silom, lo más acertado es el estilo elegante informal. Deje la ropa de playa y las chanclas en el hotel y lleve un documento de identidad, ya que en Tailandia la edad mínima para beber es de 20 años.
-  - q: ¿Qué más hay por la zona?
-    a: Al otro lado de la avenida Rama IV se encuentra el parque Lumphini; el mercado nocturno de Patpong queda a un corto paseo subiendo por la calle Silom, y en Sala Daeng abundan los bares para alargar la noche.
+  - q: ¿Dónde está Cherry Olive Cocktail Club?
+    a: En el 10 de Convent Road, en Si Lom, distrito de Bang Rak, Bangkok. La estación de BTS de Sala Daeng queda a unos tres minutos a pie.
+  - q: ¿En qué se diferencian Cherry y Olive?
+    a: Son las dos secciones de una misma carta de 20 cócteles. Cherry reúne las creaciones modernas y Olive los cócteles de corte clásico.
+  - q: ¿Qué cóctel viene con un polo de hielo?
+    a: El Good Old Days, en la sección Cherry. Se inspira en los recuerdos de la infancia.
+  - q: ¿Qué pido si me gusta el whisky?
+    a: Busque el Nostalgic en la sección Olive. Combina el whisky con sabores inspirados en los cereales del desayuno.
+  - q: ¿Hay sitio para sentarse lejos de la barra principal?
+    a: Sí. Una escalera lleva a un entresuelo más pequeño con sofás y asientos de barra.
 ---
 
-## Dos bares bajo una misma piel de mármol
+Dos cócteles de Cherry Olive Cocktail Club parten de la misma idea, recuperar un sabor de la infancia, y llegan a resultados muy distintos. Uno viene con un polo de hielo. El otro evoca el desayuno de la infancia con whisky y notas de cereales.
 
-Su nombre ya revela cómo está concebido. Bajo un mismo techo, Cherry Olive Cocktail Club reúne dos propuestas, Cherry y Olive, y cada una debe su nombre a una guarnición clásica de la coctelería. La sala luce acabados retro en oro rosa y mármol, de modo que recuerda más a un salón refinado que a un bar de barrio.
+## Cherry y Olive en una sola carta
 
-Detrás del proyecto está Supawit «Palm» Muttarattana. Pese a su reciente apertura, el local ya recibió el premio al Mejor Bar Nuevo en los B.A.D. Awards de 2026. Un galardón así atrae al público enseguida, así que lo normal es encontrarse la sala llena y no un ambiente tranquilo.
+La carta de cócteles de autor se llama YOURS. Sus 20 propuestas se reparten entre Cherry, la sección de las creaciones modernas, y Olive, dedicada a los cócteles de corte más clásico.
 
-## Cómo llegar a Convent Road
+Los nombres vienen de dos adornos habituales en la coctelería, la cereza y la aceituna. Le servirán de guía al recorrer la carta. Si usted y su acompañante tienen gustos distintos, cada uno puede elegir de una sección sin tener que ponerse de acuerdo sobre el estilo de cóctel.
 
-Convent Road es una calle corta y arbolada que une la calle Silom (Silom Road) con la calle Sathorn (Sathorn Road). Su nombre procede de las instituciones católicas que se alzan a lo largo de ella desde hace más de un siglo. En ella se encuentran el colegio Saint Joseph Convent y la iglesia anglicana Christ Church.
+El Good Old Days es el cóctel de Cherry que viene con un polo. Si lo que le atrae es recuperar un sabor familiar de la infancia, busque el Nostalgic en Olive. Combina whisky con notas de cereales.
 
-Opciones de transporte:
-- **BTS Sala Daeng** (línea Silom): es la parada del tren elevado más cercana y queda en el extremo de la calle Silom.
-- **MRT Si Lom** (línea Azul): una pasarela la comunica con Sala Daeng y resulta práctica si se viene desde Sukhumvit o Hua Lamphong.
-- **Taxi o Grab**: al anochecer el tráfico de la calle Sathorn se colapsa, por lo que suele ser más rápido ir en tren y terminar el trayecto a pie.
+## Quién está detrás de la barra
 
-Desde cualquiera de las dos estaciones se llega andando hasta el cruce de Convent Road con Silom. Si le apetece pasear antes de que oscurezca, el parque Lumphini está justo al otro lado de la avenida Rama IV.
+Al frente del proyecto está Supawit «Palm» Muttarattana, cofundador de Dry Wave Cocktail Studio. Sus socios fundadores en Cherry Olive son Chanond Purananda y Chanchai Rodbamrung.
 
-## Reservas, pagos y normas de la casa
+El jefe de barra, Thanat «Kem» Suttirak, ganó la edición tailandesa de Diageo World Class en 2024. El 6 de octubre de 2026 se anunció que Cherry Olive había ganado el premio a la mejor apertura de coctelería en los B.A.D. Awards de 2026.
 
-No es prudente confiar en encontrar sitio sin reserva, así que lo mejor es reservar con antelación. Tratándose de un bar nuevo y premiado, dar por hecho que habrá mesa libre un viernes sería un error. Antes de salir, confirme el horario vigente y el sistema de reservas en sus redes sociales oficiales. Los bares nuevos suelen modificar tanto el horario como el sistema de reservas durante su primer año.
+## Una barra larga y un pequeño entresuelo
 
-Así funcionan, por lo general, las coctelerías de Bangkok:
-- **Los precios suelen llevar «++»**: a la cifra de la carta se suman un recargo por servicio y el IVA, de modo que la cuenta final superará el precio indicado. Conviene leer la letra pequeña de la carta.
-- **Propinas**: como el servicio normalmente ya está incluido, dejar algo más es opcional. Lo habitual, por cortesía, es dejar el cambio suelto.
-- **Tarjetas**: los bares de categoría de Silom suelen aceptarlas, aunque es aconsejable llevar algunos bats en efectivo por si acaso.
-- **Documentación**: en Tailandia la edad legal para beber es de 20 años, así que lleve el pasaporte o una fotocopia si aparenta ser joven.
-- **Vestimenta**: el estilo elegante informal encaja con una sala de mármol y oro rosa. La ropa de playa y las chanclas desentonan.
+En la planta baja destaca una barra alargada con taburetes tapizados en cuero. Si prefiere un sofá, suba por la escalera al pequeño entresuelo. Arriba también hay asientos de barra, así que puede sentarse en la barra en cualquiera de las dos plantas.
 
-Antes de organizar la noche, eche un vistazo al calendario. En Tailandia está prohibida la venta de alcohol durante las grandes festividades budistas, como Makha Bucha, Visakha Bucha y Asanha Bucha, así como en las jornadas electorales. Esos días los bares cierran o sirven únicamente refrescos.
+El local está en el 10 de Convent Road, en Si Lom, dentro del distrito de Bang Rak de Bangkok. Desde la estación de BTS de Sala Daeng se tarda unos tres minutos a pie.
 
-## Una noche en torno al bar
-
-Silom se presta a ir de bar en bar. Lo ideal es cenar primero en la zona de Silom o Sathorn y después acercarse a pie para recorrer las dos mitades del local: empiece por una de las propuestas, pase luego a la otra y compare cómo interpreta cada una el mismo diseño retro.
-
-Para seguir la noche, los alrededores de Sala Daeng ofrecen numerosos bares que cierran tarde, y el mercado nocturno de Patpong queda a pocos minutos a pie subiendo por la calle Silom. Tanto el BTS como el MRT dejan de funcionar hacia la medianoche, de modo que, si piensa quedarse hasta tarde, prevea volver en un taxi con taxímetro o mediante una aplicación de transporte.
+Si viaja en la línea azul del MRT, baje en la estación de Si Lom y cuente con unos ocho minutos a pie.

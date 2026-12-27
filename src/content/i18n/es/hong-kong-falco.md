@@ -1,57 +1,46 @@
 ---
 lang: es
 slug: hong-kong-falco
-srcHash: '5a0147519a9f'
+srcHash: '89942d0bba1b'
 title: 'Falco: guía de viaje de Hong Kong'
-description: Escondido en Wa Lane, en el barrio de Sheung Wan (Hong Kong), Falco sirve café durante el día y cócteles por la noche.
-quickAnswer: Escondido en Wa Lane, en el barrio de Sheung Wan (Hong Kong), Falco sirve café durante el día y cócteles por la noche. Merece la pena buscarlo por sus chuletas de cordero con costra de harissa y por su gin-tonic de sandía y tomate cherry. No es un local grande, sino un sitio pequeño que está de moda, así que, si quiere sentarse sin esperar, le conviene ir entre semana y a primera hora de la tarde-noche. Antes de ir, compruebe el horario vigente y si admiten reservas, porque un local tan joven y concurrido puede cambiar sus horarios.
+description: Falco es un café y bar de 18 plazas en Sheung Wan, Hong Kong. De día sirve platos individuales y por la noche ofrece platos de Oriente Próximo para compartir.
+quickAnswer: Falco funciona como café de día y como bar por la noche en los bajos del número 5 de Wa Lane, en Sheung Wan, isla de Hong Kong. La cocina combina sabores de Oriente Próximo y del Mediterráneo. De día se sirven platos individuales y por la noche se recomienda pedir dos o tres por persona para compartir. Solo hay 18 plazas y se llenan. Reserve mediante el enlace de la web de Falco o contacte directamente con el local si son cinco o más.
 faq:
-  - q: ¿Dónde se encuentra exactamente Falco?
-    a: Está en Wa Lane, en Sheung Wan. Se trata de un estrecho pasaje peatonal que une Upper Station Street y Tai Ping Shan Street, a pocos minutos a pie de la estación de Sheung Wan del MTR.
-  - q: ¿Qué conviene pedir?
-    a: Lo que más atención está recibiendo son las chuletas de cordero con costra de harissa y el gin-tonic de sandía y tomate cherry. Empiece por ellos y pregunte al personal por las novedades.
-  - q: ¿Es una cafetería o un bar?
-    a: Las dos cosas. Durante el día funciona como cafetería y por la noche se convierte en coctelería, así que decida qué experiencia busca antes de ir.
-  - q: ¿Hace falta reservar?
-    a: Al ser un local pequeño, de moda y situado en un pasaje estrecho, conviene preguntar con antelación por las reservas, sobre todo si va por la noche a por las chuletas de cordero y los cócteles.
-  - q: ¿Qué hay cerca para aprovechar el día?
-    a: A poca distancia a pie se encuentran el templo Man Mo, los anticuarios de Upper Lascar Row y las calles de marisco seco que salen de Des Voeux Road West. Por eso Sheung Wan es la base ideal para pasar media jornada.
+  - q: ¿Es mejor ir a Falco a comer o a cenar?
+    a: Si le apetece tomar un café y disfrutar de un plato para usted solo, vaya a comer. Por la noche puede pedir varios platos para compartir.
+  - q: ¿Sirven brunch?
+    a: Sí, los fines de semana y los festivos. Entre semana sirven almuerzos.
+  - q: ¿Cuántos platos conviene pedir para cenar entre dos?
+    a: Empiece con cuatro a seis platos para compartir. La cocina recomienda dos o tres platos por persona.
+  - q: ¿Puedo reservar para un grupo?
+    a: Si son cinco o más, contacte directamente con Falco. Para grupos más pequeños puede usar el enlace de su web.
+  - q: ¿Se cobra el servicio?
+    a: Falco añade un 10 % en concepto de servicio a todas las cuentas.
 ---
 
-Wa Lane es un pasaje peatonal corto que apenas deja pasar una moto de reparto. Une Upper Station Street con el entramado de templos y anticuarios de Sheung Wan. En él se encuentra Falco, un local con dos caras: de día suena la cafetera y, en cuanto se pone el sol, empieza a sonar la coctelera. Esa doble identidad es su razón de ser y resulta tan poco habitual en esta zona de la ciudad que justifica el desvío.
+En Falco, la cantidad de comida que conviene pedir depende del momento de la visita. De día puede sentarse con un café y un plato para usted solo. Si va a probar la carta de la noche, la cocina aconseja calcular dos o tres platos por comensal.
 
-## Por qué merece la pena acercarse a Falco
+## Dieciocho plazas en Wa Lane
 
-Durante el día funciona como cafetería, con una barra donde tomar algo rápido antes de seguir hacia el templo Man Mo o hacia las tiendas de marisco seco de Des Voeux Road West. Por la noche, en cambio, el local se vuelca en la bebida y la comida. El plato que los vecinos ya citan antes que ningún otro son las chuletas de cordero con costra de harissa.
+Falco advierte de que sus 18 plazas se llenan. Si ya sabe cuándo quiere ir, puede reservar en Inline mediante el enlace de la web del café. Para mesas de cinco o más personas, contacte directamente con Falco.
 
-Acompáñelas con el gin-tonic de sandía y tomate cherry, una bebida pensada para resultar divertida y nada rebuscada: en lugar del clásico pepino con tónica, la fruta dulce contrasta con los botánicos.
+La oferta diurna varía según el día. Entre semana hay almuerzo y los sábados, domingos y festivos se sirve brunch. En ambos casos, los platos individuales facilitan la elección si va solo.
 
-No tiene sentido hacer conjeturas sobre el resto de la carta. Tome estos dos clásicos como apuesta segura para empezar y deje que lo demás le sorprenda cuando llegue.
+## Cómo componer una cena para compartir
 
-## Cómo llegar a Wa Lane
+Los sabores proceden de Oriente Próximo y del Mediterráneo. Para dos personas, la cantidad que sugiere la cocina equivale a entre cuatro y seis platos para compartir. Entre las carnes puede elegir entre paletilla de cordero marinada y muslo de pollo a la parrilla.
 
-La estación de Sheung Wan del MTR queda a poca distancia a pie. La mayoría de los visitantes llegan caminando, ya sea desde la estación o bajando tranquilamente desde Hollywood Road. Como Wa Lane une Upper Station Street con Tai Ping Shan Street, lo más probable es que dé con el pasaje sin buscarlo si viene de los anticuarios o de las pequeñas galerías de los alrededores.
+- **Cordero con berenjena**. La cocina deja la paletilla en adobo durante 24 horas y la sirve con comino y yogur.
+- **Chicken Baba**. El muslo de pollo a la parrilla viene con baba ganush, una crema de berenjena, y toum, una salsa de ajo.
 
-- MTR más cercano: estación de Sheung Wan; desde allí, un paseo cuesta arriba por la zona de Upper Station Street
-- Puntos de referencia cercanos: el templo Man Mo, los cafés y las tiendas artesanales de Tai Ping Shan Street y las calles de marisco seco que salen de Des Voeux Road West
-- Combina bien con: una tarde de paseo por las tiendas de antigüedades y de incienso de Sheung Wan antes de pasarse a los cócteles por la noche
+Varios de los acompañamientos se elaboran en el local. La cocina prepara el labneh, un yogur espeso y escurrido, además de los encurtidos y las salsas.
 
-## Horario de café y horario de cócteles
+## Un gin fizz con tomates cherry
 
-Como el local cambia de registro entre el día y la noche, conviene decidir *cuándo* ir antes de salir. Un café por la tarde no tiene nada que ver con una cena acompañada de copas, ni por el ritmo ni por el público. El horario exacto y el momento en que se pasa de una carta a otra no deben darse por sentados, así que llame antes o consulte la información actualizada antes de fijar una hora concreta.
+En la barra también elaboran sus propios siropes. La carta incluye el Watermelon & Cherry Tomato Gin Fizz, con sandía y tomates cherry. Falco añade un 10 % por el servicio a todas las cuentas, incluidas las de la cafetería.
 
-Si no quiere renunciar a las chuletas de cordero o busca una mesa para dos un fin de semana por la noche, pregunte si aceptan reservas. Un local que se ha puesto de moda hace tan poco, en un pasaje tan estrecho, puede llenar en un momento sus escasas mesas.
+## El paseo desde Sheung Wan
 
-## Cómo pedir como un habitual
+Busque una calle peatonal entre Hollywood Road y Tai Ping Shan. Falco ocupa los bajos del número 5 de Wa Lane, en la isla de Hong Kong.
 
-El funcionamiento de Falco premia un poco de instinto local. Si solo quiere un café para seguir su camino, pida en la barra. Si piensa quedarse a cenar y tomar cócteles, acomódese sin prisas. En los bares y cafeterías actuales de Hong Kong lo normal es poder pagar con tarjeta, aunque nunca está de más llevar algo de efectivo en un pasaje tan pequeño.
-
-No espere una zona de asientos amplia. Los locales de Wa Lane suelen ser reducidos y, cuando el tiempo acompaña, sacan algunas mesas al propio callejón. Por eso es mejor llegar con un plan flexible que empeñarse en un sitio concreto a una hora determinada.
-
-## Una noche completa en Sheung Wan
-
-Más que un destino en sí mismo, Falco es una parada dentro de un recorrido por Sheung Wan. La gran virtud del barrio es su densidad. De día abundan los fabricantes de incienso y los puestos de marisco seco. Al caer la tarde, los pequeños bares y las vinotecas suben la persiana a lo largo de Tai Ping Shan Street y de los pasajes que salen de ella.
-
-El paso del café a los cócteles en Falco sigue ese mismo ritmo, de modo que puede volver a la misma dirección dos veces en un día por motivos completamente distintos.
-
-Al tratarse de un local de apertura reciente que sigue de moda, conviene confirmar ese mismo día detalles como el horario, la política de reservas o la carta. De todos modos, Sheung Wan es un barrio para recorrer sin prisas, así que deje margen antes y después de su visita.
+Desde la estación de metro de Sheung Wan, tome la salida A2 y siga por Hillier Street y Queen’s Road Central. El recorrido a pie dura unos cinco minutos.

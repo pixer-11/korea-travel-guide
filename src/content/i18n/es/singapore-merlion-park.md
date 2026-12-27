@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-merlion-park
-srcHash: 'ff28fc7397eb'
+srcHash: 'eb58e040e753'
 title: 'Merlion Park: Guía de viaje de Singapur (4.6★)'
 description: 'Merlion Park se encuentra justo en el frente de agua de Marina Bay, en Singapur, abierto las 24 horas. La franja más tranquila para ver la estatua del Merlion, de 70 toneladas, sin aglomeraciones es de 7:00 a 9:00 entre semana o de 7:00 a 8:00 los fines de semana. 4.6★ (77.484 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Merlion Park se encuentra justo en el frente de agua de Marina Bay, en Singapur, abierto las 24 horas. La franja más tranquila para ver la estatua del Merlion, de 70 toneladas, sin aglomeraciones es de 7:00 a 9:00 entre semana o de 7:00 a 8:00 los fines de semana. Las tardes y noches de fin de semana (de 11:00 a 23:00) son el tramo más concurrido, así que si quieres espacio despejado para las fotos, ven al amanecer. Ver la estatua y el perfil urbano toma entre 20 y 30 minutos, más tiempo si te quedas para el espectáculo de luces nocturno.
@@ -34,7 +34,7 @@ Este es uno de los puntos individuales más visitados de Singapur, y como nunca 
 
 Si quieres la estatua sin veinte desconocidos en el encuadre, ve temprano, justo cuando el cielo empieza a clarear pero antes de que descarguen los autobuses turísticos del desayuno. La luz de la mañana temprana, además, logra algo que la estatua no consigue al mediodía: tiñe de dorado el chorro de agua y suaviza el reflejo del cristal de Marina Bay Sands.
 
-## El ritmo de agua y luz de las 21:00
+## Spectra desde la otra orilla de la bahía
 
 Regresa después del anochecer y el parque cambia por completo de carácter. El Merlion se ilumina de noche, y el espectáculo de luces y láser de Marina Bay Sands, llamado Spectra, se proyecta desde la otra orilla, visible con claridad desde la baranda del parque sin necesidad de pagar un asiento en un bar de azotea.
 

@@ -94,7 +94,7 @@ York's compact centre makes this easy. Most of the walk is through pedestrian-fr
 
 Fossgate is one-way and narrow. Keep an eye out for delivery vans in the morning.
 
-## The 4pm window
+## A quiet late lunch or coffee
 
 Here is the most useful thing to know about Rise. Its quietest hour is the last one. Between 4pm and 5pm, on weekdays and at weekends alike, it is at its calmest. Most brunch places quieten down in mid-morning; this one quietens before closing.
 

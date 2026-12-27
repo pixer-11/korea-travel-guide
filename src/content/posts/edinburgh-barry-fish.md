@@ -1,25 +1,25 @@
 ---
 title: 'Barry Fish: Where to Eat in Edinburgh'
-description: Barry Fish is an upmarket seafood restaurant right on the shore in Leith, Edinburgh's old port district, about two miles north-east of Princes Street.
+description: Barry Fish is a 34-seat seafood restaurant on the Water of Leith in Edinburgh. Dinner bookings give parties of three or more an extra half-hour.
 country: United Kingdom
 region: Edinburgh
 category: restaurant
 pubDate: '2026-10-01'
 tags:
   - edinburgh
-  - new & trending
-quickAnswer: Barry Fish is an upmarket seafood restaurant right on the shore in Leith, Edinburgh's old port district, about two miles north-east of Princes Street. The quickest way there is the tram to The Shore stop. It's a recent opening, so check hours and book directly with the restaurant before you go.
+  - local restaurant
+quickAnswer: Barry Fish serves Scottish fish and shellfish at 62 Shore in Leith, Edinburgh, about four minutes on foot from The Shore stop. The restaurant and bar seat 34, with views of the open kitchen and the Water of Leith. Dinner bookings last two hours for one or two people and two and a half hours for larger parties. Book on the restaurant's website or walk in if there's space.
 faq:
   - q: Where is Barry Fish in Edinburgh?
-    a: It's right on the shore in Leith, Edinburgh's port district, about two miles north-east of the city centre. The nearest tram stop is The Shore on the Newhaven line.
-  - q: Do I need to book Barry Fish?
-    a: Booking is strongly advised, especially at weekends. It's a recent opening in a popular food area, so make your reservation and confirm the opening hours directly with the restaurant.
-  - q: How do I get to Leith from Princes Street?
-    a: Take the tram towards Newhaven and get off at The Shore. You can also walk down Leith Walk in under an hour, or take a short taxi ride from Waverley Station.
-  - q: Is a service charge added to the bill?
-    a: Many Edinburgh restaurants add a discretionary service charge. Check your bill before you tip. If no charge has been added, around 10 percent for good service is normal.
-  - q: What else is near Barry Fish?
-    a: The Shore's riverside pubs are steps away. The Royal Yacht Britannia at Ocean Terminal is one tram stop further on, and The Kitchin on Commercial Quay is close by.
+    a: The entrance is at 62 Shore, Leith, Edinburgh EH6 6RA. The Shore stop is about four minutes away on foot.
+  - q: Do I need a reservation?
+    a: You can walk in if there's room. The restaurant and bar have 34 seats between them, so book on the restaurant's website if you want to secure a table.
+  - q: How long do I get at the table for dinner?
+    a: One or two diners have two hours. Groups of three or more have two and a half hours.
+  - q: Is there anything for someone who doesn't eat fish?
+    a: Yes, there's a small choice of dishes without fish. The main focus is Scottish fish and shellfish.
+  - q: What can I see from the dining room?
+    a: You can look out over the Water of Leith and see the kitchen at work by the pass, where the dishes come out.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/60824293_HVIQoT0My-rZbUDZSbm8QgKi5JtM5ob3tMMuevZzrIU.jpg
@@ -29,45 +29,47 @@ heroImage:
   focus:
     x: 45
     'y': 45
+updatedDate: '2026-12-27'
+place:
+  id: ChIJwXv9w4y5h0gRAS4ie742tv8
+  name: Barry Fish
+  address: 62 Shore, Leith, Edinburgh EH6 6RA, UK
+  rating: 4.9
+  userRatingsTotal: 1140
+  googleMapsUrl: https://maps.google.com/?cid=18425975117170486785&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 55.975091199999994
+  lng: -3.1711373999999997
+  priceLevel: 3
+  phone: +44 131 625 0000
+  openingHours:
+    - 'Monday: Closed'
+    - 'Tuesday: 5:00 – 10:00 PM'
+    - 'Wednesday: 5:00 – 10:00 PM'
+    - 'Thursday: 5:00 – 10:00 PM'
+    - 'Friday: 12:00 – 2:00 PM, 5:00 – 10:00 PM'
+    - 'Saturday: 12:00 – 2:00 PM, 5:00 – 10:00 PM'
+    - 'Sunday: Closed'
 ---
 
-## A seafood room on Leith's waterfront
+At Barry Fish, you can look out over the Water of Leith or turn your attention to the kitchen as the dishes come up to the pass. The restaurant and bar have 34 seats between them, and the menu is built on Scottish fish and shellfish.
 
-Leith is where Edinburgh comes to eat. The old port sits at the mouth of the Water of Leith, where the river meets the Firth of Forth. Its stone warehouses and quays now hold a run of restaurants, with new ones opening every other month or so.
+## Scottish fish and shellfish
 
-Barry Fish is one of the newer arrivals. It's a smart seafood restaurant right on the shore, so it suits a proper dinner more than a quick bite on the way somewhere else. It's in the right place for it: seafood has been landed and eaten along this stretch of water for centuries.
+Barry Fish is an independent restaurant in Leith specialising in Scottish fish and shellfish. Chef Barry Bryson opened it in early 2025 as his first fish restaurant.
 
-Look at the current dishes on its own channels before you go, since a new kitchen tends to change things often in its first months.
+The restaurant also offers a small selection of dishes without fish. It doesn't say whether it can accommodate a shellfish allergy, so check with the restaurant directly if that's a concern.
 
-## Getting to The Shore
+## How long you have for dinner
 
-Since the tram line was extended to Newhaven, Leith has been easy to reach from the city centre.
+The length of a dinner reservation depends on how many people are eating. A table for two comes with a two-hour slot, the same allowance you get if you're dining alone.
 
-- **Tram:** take the Newhaven line from Princes Street or York Place and get off at The Shore. From there it's a short walk down to the water.
-- **On foot:** Leith Walk runs about two miles downhill from the east end of the city centre. It's a straight, busy street lined with cafés and grocers.
-- **Riverside route:** the Water of Leith Walkway follows the river all the way to the port. It's a slower, greener way in if you have an afternoon.
-- **Taxi:** a short ride from Waverley Station, and the easiest option late at night.
+For groups of three or more, the restaurant allows two and a half hours. If you're planning something after dinner, bear in mind that a booking for three gives you half an hour longer than a booking for two.
 
-## Booking, paying and tipping in Leith
+To book online, go to the reservation page on Barry Fish's website and follow the link to resOS. The restaurant also welcomes walk-ins if there's room for your party. The 34 seats are shared between the dining room and the bar.
 
-Book ahead and confirm. A new, well-reviewed restaurant in Leith can fill its tables at weekends. Opening days also tend to shift while a place settles in, so check the current hours and make your booking directly with the restaurant.
+## The kitchen and the Water of Leith
 
-How the bill usually works in a UK restaurant at this level:
+The entrance is at 62 Shore, Leith, Edinburgh EH6 6RA. The Shore and Port of Leith are both stops on the Edinburgh tram line. From The Shore, the walk to the restaurant takes about four minutes. From Port of Leith, allow about seven minutes on foot.
 
-- **Card and contactless** are standard. You rarely need cash.
-- **Service charge:** many Edinburgh restaurants add a discretionary charge, often around 10 to 12.5 percent, to the bill. Check before you tip again on top of it.
-- **No service charge?** Leaving roughly 10 percent for good service is the norm.
-- **Dress:** smart-casual is safe. A waterproof layer is sensible because the wind comes straight off the Forth.
-
-Tell the restaurant about any shellfish allergy when you book, not when you sit down. A seafood kitchen can plan around you much better with notice.
-
-## Before and after: making a night of Leith
-
-Make an evening of it. The Shore is lined with pubs and wine bars in old stone buildings, so a drink by the river before dinner is easy to arrange.
-
-- **Royal Yacht Britannia:** the former royal yacht is moored at Ocean Terminal, one tram stop further on. It's best seen in daylight before an early dinner.
-- **The Kitchin:** Tom Kitchin's restaurant on Commercial Quay is close by, a sign of how seriously Leith takes its food.
-- **The waterfront walk:** after dinner, walk along the river past the moored boats and the old Customs House.
-- **Leith Walk:** on the tram back into town, its bars and late-night spots are an option if you're not ready to stop.
-
-Plan for about two hours at the table, plus time for the tram. If you're staying in the city centre, an evening in Leith fits easily around a day in the Old Town.
+Inside, the open layout gives you a view into a working kitchen. You can see the pass, the point where finished plates leave the kitchen for the dining room. From the dining room, you can also look out over the Water of Leith.

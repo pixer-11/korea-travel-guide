@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-christchurch-tram
-srcHash: '783fa3c6df8b'
+srcHash: 'bc3f510280ea'
 title: 'Tranvía de Christchurch: guía de viaje (4.6★)'
 description: El tranvía histórico de Christchurch (Christchurch Tram) recorre en circuito el centro de la ciudad con comentarios en directo. Se puede subir en paradas como la de 109 Worcester Street y bajar y volver a subir libremente entre lugares emblemáticos como Cathedral Square, New Regent Street o el Arts Centre. Con una valoración de 4.6★ (2,318 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'El tranvía histórico de Christchurch (Christchurch Tram) recorre en circuito el centro de la ciudad con comentarios en directo. Se puede subir en paradas como la de 109 Worcester Street y bajar y volver a subir libremente entre lugares emblemáticos como Cathedral Square, New Regent Street o el Arts Centre. Circula todos los días: hasta las 8pm de diciembre a febrero, hasta las 6:30pm en primavera y otoño y solo hasta las 5pm de mayo a septiembre. Fuera del invierno, la hora más tranquila es de 5pm a 6pm. Si quiere asegurarse un asiento junto a la ventanilla, evite los fines de semana de 10am a 5pm, cuando hay más gente.'
@@ -42,13 +42,13 @@ El mejor momento del trayecto llega en New Regent Street. Esta breve calle peato
 
 Como los raíles discurren justo por el centro, el tranvía se desliza entre las mesas de las cafeterías y los escaparates casi rozándolos. Los peatones se apartan mientras suena la campana. La mayoría de la gente fotografía la calle desde dentro del vagón; es mejor bajarse en la parada cercana y sacar la foto desde la acera. Después, puede sentarse a tomar un café y esperar a que el siguiente tranvía entre en el encuadre.
 
-## Aprovechar la calma de 5pm–6pm
+## Paseos en tranvía al atardecer según la temporada
 
 Pocas cosas influyen tanto en la experiencia como la hora elegida. Según la previsión, la franja más tranquila es la de 5pm–6pm, igual entre semana que en fin de semana. A esa hora resulta más fácil encontrar asiento y la luz del atardecer baña Worcester Boulevard.
 
 Procure no subir los fines de semana entre las 10am y las 5pm. Es el periodo de mayor afluencia: los vagones se llenan y quizá acabe de pie en la parte trasera, lejos de los comentarios. Si la tarde no le viene bien, las mañanas de los días laborables son una alternativa razonable.
 
-Hay, eso sí, un inconveniente: la temporada. El tranvía circula hasta las 8pm de diciembre a febrero y hasta las 6:30pm en marzo, abril, octubre y noviembre, pero de mayo a septiembre termina a las 5pm y esa hora tranquila no existe. En cualquier época, el último tranvía sale de la parada 1 una hora antes del cierre, así que en primavera u otoño llegue con tiempo a la parada si quiere subir hacia las 5pm.
+Hay, eso sí, un inconveniente: la temporada. El tranvía circula hasta las 8pm de diciembre a febrero y hasta las 6:30pm en marzo, abril, octubre y noviembre, pero de mayo a septiembre termina a las 5pm y esa hora tranquila no existe. En cualquier época, el último tranvía sale de la parada 1 una hora antes del cierre, así que, si quiere subir a las 5pm en alguno de esos meses intermedios, llegue con tiempo a la parada.
 
 ## Subir y bajar sin complicaciones
 

@@ -95,7 +95,7 @@ Inside, keep your voice low and do not stand between worshippers and the icons t
 
 During a service, move to the back or the sides and put your camera away. Photography rules can tighten while a liturgy is on, so ask or watch what others are doing. Kissing icons and crossing yourself are for believers. Nobody expects it of visitors, but do not block the people who are doing it.
 
-## Saturday closes early
+## Morning prayers before the tour groups
 
 Check the day before you go. The cathedral opens at 8am Tuesday to Sunday and at 9am on Monday. It closes at 7pm every day except Saturday, when the doors shut at 4:45pm.
 

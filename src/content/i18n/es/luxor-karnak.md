@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-karnak
-srcHash: 'b0cba82c7c92'
+srcHash: '13abd25b3e17'
 title: 'Karnak: guía de viaje de Luxor (4.8★)'
 description: En la orilla oriental de Luxor, a unos 3 km al norte del templo de Luxor, se alza Karnak, un inmenso complejo de más de 200 construcciones agrupadas en torno al templo de Amón-Ra y su gran sala hipóstila. Con una valoración de 4.8★ (31,442 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: En la orilla oriental de Luxor, a unos 3 km al norte del templo de Luxor, se encuentra Karnak, un inmenso complejo de templos en el que más de 200 construcciones se agrupan en torno al templo de Amón-Ra y su gran sala hipóstila. Abre de 6am a 5pm, y la franja más tranquila suele ser de 7am a 8am. Reserve entre 3 y 4 horas para la visita y procure entrar antes de que lleguen los autocares del fin de semana, que suelen concentrarse entre las 9am y la 1pm.
@@ -42,7 +42,7 @@ Algo más adelante, en la sala de festivales de Tutmosis III, se encuentra la es
 
 Al sur se extiende el lago sagrado, de forma rectangular, donde se purificaban los sacerdotes. A su lado, sobre un pedestal, descansa un gran escarabeo de granito dedicado por Amenhotep III. Verá a muchos visitantes dando vueltas a su alrededor: según la tradición local, siete vueltas traen suerte, y hay quien dice que suerte en el amor.
 
-## Cómo adelantarse a los autocares de las 9am
+## Mañanas tranquilas, vigilantes y guías acreditados
 
 En pocos lugares de Luxor importa tanto elegir bien la hora. Tanto entre semana como en fin de semana, la franja más tranquila va de 7am a 8am. Como las puertas abren a las 6am, si llega a la apertura disfrutará de una primera hora sosegada en la sala hipóstila.
 

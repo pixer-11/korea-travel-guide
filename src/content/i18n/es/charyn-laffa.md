@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: charyn-laffa
-srcHash: '9a600fed4131'
+srcHash: 'fdeb45ca5984'
 title: 'Laffa: guía de viaje de Charyn (4.1★)'
 description: En Chundzha, el pueblo situado al este del cañón de Charyn, se encuentra Laffa, un café de precio medio que ahora abre todos los días de 10 de la mañana a medianoche. Tiene una valoración de 4.1★ con 450 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En Chundzha, el pueblo situado al este del cañón de Charyn, se encuentra Laffa, un café de precio medio que abre toda la semana de 10 de la mañana a medianoche. Conviene evitar los fines de semana entre la 1 y las 3 de la tarde, que es cuando suele haber más gente. Los momentos más tranquilos suelen ser las mañanas del fin de semana, de 10 a 12, y la última hora de la noche entre semana, de 10 a 11.
@@ -18,9 +18,9 @@ faq:
     a: Chundzha es conocido por sus aguas termales, y el cañón de Charyn queda al oeste. Además, el pueblo es una parada habitual en las rutas hacia los lagos Kolsái y en el regreso a Almaty.
 ---
 
-## Cocina abierta hasta medianoche en la carretera del cañón
+## Una cena tardía de regreso del cañón
 
-En la mayoría de las rutas por Charyn, Chundzha es el último pueblo propiamente dicho. Es la capital administrativa del distrito Uigur, en la provincia de Almaty. Laffa se encuentra en su trazado de calles anchas y casas bajas. Si introduce el código plus GFP7+QF9 en cualquier aplicación de mapas, llegará exactamente al lugar.
+En la mayoría de las rutas por Charyn, Chundzha es el último pueblo propiamente dicho. Es la capital administrativa del distrito Uigur, en la provincia de Almaty. Laffa se encuentra en su trazado de calles anchas y casas bajas. Si introduce el código plus GFP7+QF9 junto con el nombre del pueblo en Google Maps, llegará al lugar exacto.
 
 Lo que distingue a este local en una zona tan apartada es su horario. Abre a las 10 de la mañana y sirve comidas hasta medianoche los siete días de la semana. Como los establecimientos de carretera de la región cierran temprano, esto resulta muy útil para quien vuelve del cañón ya de noche.
 

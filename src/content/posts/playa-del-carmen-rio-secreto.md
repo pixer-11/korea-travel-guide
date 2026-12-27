@@ -75,7 +75,7 @@ faq:
       and prices are on the official website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-04'
+updatedDate: '2026-12-27'
 ---
 
 ## A river under the scrub
@@ -118,15 +118,15 @@ Water in the cave runs cooler than the Caribbean outside. The wetsuit handles mo
 
 Plan on roughly half a day in total once you count check-in, changing and the drive. You do not need to be a strong swimmer, but you need to be steady on wet, slippery ground.
 
-## Booking a slot before 2pm
+## Book a morning tour in advance
 
-The site keeps short hours: 9am to 2pm, every day of the week, with no closing day. That window covers tour departures, so an afternoon plan does not work here. Turning up at 1:45 hoping to join a group is the costly mistake.
+The site keeps short hours: 9am to 2pm, every day of the week, with no closing day. Those are departure times, so a plan for late afternoon does not work here. Turning up at 1:45 hoping to join a group is the costly mistake.
 
 How it actually runs:
 
 - **Book ahead online.** Groups are small and guided, so slots fill, especially in the winter high season.
 - **Pick an early departure.** Arriving near the 9am opening usually beats the cruise and day-trip traffic coming down Highway 307.
-- **Pay by card when you book.** Check the official site for current packages; prices are not posted here.
+- **Pay by card when you book.** Check the official site for current packages.
 - **Tip your guide.** In Mexico it is customary to tip tour guides in cash, pesos preferred.
 - **Arrive early for check-in.** You need time to change, rinse and get fitted before the group sets off.
 

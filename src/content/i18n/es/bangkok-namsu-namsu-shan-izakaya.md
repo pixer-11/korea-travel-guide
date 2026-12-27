@@ -1,69 +1,45 @@
 ---
 lang: es
 slug: bangkok-namsu-namsu-shan-izakaya
-srcHash: 'e51175dacaf1'
+srcHash: '18c25020b03d'
 title: 'Namsu (Namsu Shan Izakaya): guía de viaje de Bangkok'
-description: Namsu (Namsu Shan Izakaya) es un izakaya de cocina shan con espíritu japonés, dirigido por la chef Honey Rae Zenang.
-quickAnswer: Namsu (Namsu Shan Izakaya) es un izakaya de cocina shan con espíritu japonés, dirigido por la chef Honey Rae Zenang. Hace poco se trasladó a la planta superior del Rangoon Tea House, cerca de Thong Lor, en Bangkok. Lo ideal es ir por la noche y probar los sabores del Triángulo de Oro con alguno de los sakes de su carta, una de las más amplias de la ciudad. Como el traslado es reciente, conviene confirmar el horario y reservar antes de salir.
+description: Namsu une la cocina shan y la de una izakaya japonesa en Bangkok, desde salsas de chile de temporada hasta una olla de costillas de cerdo, con salón de sake.
+quickAnswer: Namsu (Namsu Shan Izakaya) es un restaurante de cocina shan y japonesa situado encima de Rangoon Tea House, en la segunda planta del 6 de Soi Sangchai, junto a Sukhumvit 38, en Bangkok. La estación de BTS de Thong Lo queda a unos cuatro minutos a pie. Pida varios platos pequeños para compartir, deje sitio para la olla caliente de costillas de cerdo al estilo de Yunnan y eche un vistazo a la amplia carta de sake. Puede reservar mesa por internet en Chope.
 faq:
-  - q: ¿Dónde se encuentra ahora Namsu Shan Izakaya?
-    a: Hace poco se trasladó a la planta superior del Rangoon Tea House, cerca de Thong Lor, en Bangkok. Es posible que algunos mapas todavía indiquen la ubicación anterior, así que compruebe la dirección actual en los canales oficiales de Namsu antes de ir.
-  - q: ¿Cómo se llega en transporte público?
-    a: Tome la línea Sukhumvit del BTS hasta la estación de Thong Lo o hasta la de Ekkamai, una parada más al este. Desde cualquiera de las dos, la forma más sencilla de llegar a la dirección exacta es pedir un coche por Grab o subirse a un mototaxi.
-  - q: ¿Hace falta reservar?
-    a: Lo más prudente es reservar con antelación. Se trata de un izakaya con chef al frente y una carta de sakes muy codiciada, y además acaba de mudarse, por lo que es probable que las mesas de la noche tengan mucha demanda. Aproveche la reserva para confirmar el horario de apertura.
-  - q: ¿Qué tipo de cocina ofrece Namsu?
-    a: Cocina shan de la región del Triángulo de Oro presentada al estilo de un izakaya japonés, es decir, en platillos para compartir que se piden por tandas mientras se bebe. La cocina está a cargo de la chef Honey Rae Zenang. Consulte la carta vigente el mismo día.
-  - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Con unas dos horas basta para pedir varias tandas de platillos y tomar algo de sake. Si antes quiere tomar un té en el Rangoon Tea House de la planta baja, calcule algo más de tiempo.
+  - q: ¿Dónde está exactamente Namsu (Namsu Shan Izakaya)?
+    a: En la segunda planta del 6 de Soi Sangchai, encima de Rangoon Tea House, en el lado de Thong Lo que da a Sukhumvit 38. Desde la estación de BTS de Thong Lo se tarda unos cuatro minutos a pie.
+  - q: ¿Qué significa aquí «izakaya shan»?
+    a: La chef Honey Rae Zenang combina la cocina tradicional shan de su familia con la cocina de taberna japonesa que aprendió en Tokio. En la carta conviven las salsas de chile con las brochetas de pollo y el pescado soasado.
+  - q: ¿Qué conviene pedir para compartir?
+    a: Empiece por las tres salsas namprik de temporada, que vienen con verduras y crujientes de tofu. También puede compartir la olla caliente de costillas de cerdo al estilo de Yunnan.
+  - q: ¿Hay algo de beber aparte de sake?
+    a: Sí. Hay highballs, cerveza y vino, además de un salón dedicado al sake.
+  - q: ¿Se puede reservar mesa?
+    a: Sí, Chope admite reservas por internet para el restaurante de Soi Sangchai.
 ---
 
-## Encima de la casa de té
+En Namsu (Namsu Shan Izakaya), una fuente con tres salsas de chile de temporada puede compartir mesa con unas brochetas de pollo japonesas. La cocinera Honey Rae Zenang se inspira en sus raíces shan y en su formación en Tokio para llevar la cocina del estado Shan a una taberna japonesa.
 
-Las indicaciones lo llevarán hasta el Rangoon Tea House, pero lo que usted busca está en el piso de arriba. Namsu se instaló hace poco en el local situado encima, cerca de Thong Lor, de modo que para empezar la velada solo tendrá que subir un tramo de escaleras desde el té y los aperitivos birmanos de la planta baja.
+## Salsas shan y parrilla japonesa
 
-Ambos locales casan bien, porque las dos cocinas miran hacia Myanmar. En concreto, Namsu se inspira en el estado Shan, la región montañosa del Triángulo de Oro donde confluyen Myanmar, Tailandia y Laos, y sirve esa comida como lo haría un izakaya de Tokio.
+La carta incluye pequeñas raciones para compartir. Entre las brochetas de pollo yakitori y las demás especialidades de la parrilla, puede ir componiendo la comida plato a plato. Para probar las dos vertientes de la cocina, empiece por las salsas y elija uno de los pescados soasados.
 
-## El estado Shan en una taberna tokiota
+- **Namprik de temporada:** Tres salsas de chile acompañadas de verduras y crujientes de tofu para mojar.
+- **Pescado soasado:** Puede elegir entre salmón con mentaiko, unas huevas de bacalao condimentadas, y shimesaba, caballa curada y ligeramente tostada por fuera.
+- **Olla caliente al estilo de Yunnan:** Se prepara con costillas de cerdo.
 
-En un izakaya, la bebida es lo principal y la comida va detrás. Los platillos llegan de pocos en pocos, se comparten en la mesa y se sigue pidiendo a medida que avanza la noche. La chef Honey Rae Zenang aplica esta fórmula a los sabores shan.
+Si le apetece el pescado ligeramente soasado, busque la palabra «aburi» en la carta. Los dos platos figuran como Aburi Salmon Mentaiko y Aburi Shimesaba.
 
-Por lo general, la cocina shan se apoya en unos cuantos pilares: los fideos de arroz, los condimentos a base de tomate, la soja fermentada, las hierbas frescas y un toque ácido. Se parece mucho a la cocina del norte de Tailandia y a la de Yunnan, aunque no es ninguna de las dos. Elija entre los platos de la carta de esa noche en lugar de llegar con un plato concreto en mente.
+También sirven la nata que se forma en la superficie de la leche, frita y acompañada de miso con miel.
 
-Con lo que sí puede contar es con la idea que lo sustenta: comida de taberna de un extremo de Asia y bebidas del otro, pensadas para disfrutarse sin prisa a lo largo de varias tandas.
+## Un salón dedicado al sake
 
-## Cómo orientarse en la carta de sakes
+BK Magazine considera que la carta de sake es una de las más amplias de Bangkok. El restaurante cuenta con un salón dedicado al sake. Si prefiere acompañar las brochetas con otra bebida, hay highballs, cerveza y vino.
 
-El gran reclamo de Namsu es su carta de sakes, una de las más extensas de Bangkok. Una lista tan larga requiere tiempo, así que lo mejor es dejarse aconsejar por el personal.
+## Encima de Rangoon Tea House
 
-Al pedir, conviene tener en cuenta algunos consejos:
-- **Cuente qué suele beber.** Si le gustan los vinos blancos secos o las cervezas refrescantes, dígalo. Así llegará antes a una buena botella que leyendo todas las etiquetas.
-- **Pregunte por la temperatura.** Algunos sakes ganan servidos fríos y otros, templados. Una buena carta incluye ambos.
-- **Empiece por copas.** Si se sirve por copas, pruebe dos o tres estilos antes de decidirse por una botella.
-- **Tenga en cuenta el picante.** Los sabores shan, picantes y ácidos, piden un sake distinto al de los platos más delicados, así que mencione lo que ha pedido.
+En febrero de 2026, Namsu ya se había trasladado de Baan Trok Tua Ngork a un local más pequeño encima de Rangoon Tea House. Además del salón de sake, dispone de una zona para comer al aire libre. Puede reservar mesa por internet en Chope.
 
-## Cómo dar con las escaleras en Thong Lor
+Desde la estación de BTS de Thong Lo, diríjase hacia el lado de Sukhumvit 38. El paseo dura unos cuatro minutos. Busque el número 6 de Soi Sangchai, en Khlong Toei, y suba a la segunda planta.
 
-Thong Lor es el Soi 55 de Sukhumvit, una de las principales calles de restaurantes y ocio nocturno de Bangkok, repleta de locales japoneses, coctelerías y cocinas que cierran tarde. La estación más cercana es la de Thong Lo, en la línea Sukhumvit del BTS. Según el extremo de la zona al que se dirija, también le puede quedar cerca Ekkamai, una parada más al este.
-
-Como Namsu acaba de mudarse, puede que las chinchetas de los mapas y algunos listados antiguos sigan indicando el local anterior. Busque el Rangoon Tea House y compruebe la dirección en los canales oficiales de Namsu antes de salir.
-
-El soi de Thong Lor es largo y las noches de Bangkok son húmedas. Si la dirección resulta estar en alguna de las bocacalles más alejadas, un coche de Grab o un mototaxi desde el BTS le ahorrarán un paseo sudoroso.
-
-## Reservar, pedir y pagar en el piso de arriba
-
-Un izakaya con una carta de sakes seria y una chef de renombre es de esos locales que llenan las mesas por la noche, y el reciente traslado no hace sino aumentar el interés. En lugar de presentarse sin más, escriba o reserve con antelación y aproveche ese mismo mensaje para confirmar el horario actual. Los locales nuevos suelen modificar su horario durante los primeros meses.
-
-Una vez sentado:
-- **Pida por tandas.** Empiece con una bebida y dos o tres platillos y vaya añadiendo más. Así es como funciona un izakaya, y además evita que la mesa se llene de platos que se enfrían.
-- **Compártalo todo.** Los platillos se colocan en el centro de la mesa y lo normal es repartirlos, no pedir un plato principal por persona.
-- **Revise la cuenta.** Muchos restaurantes de Bangkok con servicio de mesa añaden un recargo por servicio y el IVA. Compruébelo antes de dejar propina. En Tailandia no se espera, aunque redondear la cuenta como agradecimiento por un buen consejo sobre el sake siempre se agradece.
-- **Pregunte si aceptan tarjeta.** La mayoría de los locales de gama media y alta de Thong Lor admiten tarjeta y pagos con código QR tailandés. Si es importante para usted, confírmelo al reservar.
-
-## Antes y después
-
-El Rangoon Tea House está justo en la planta baja, lo que ofrece un comienzo de lo más sencillo: llegue temprano, tómese allí un té birmano y suba cuando su mesa esté lista. Consulte antes el horario de la casa de té, ya que puede no coincidir con el de Namsu.
-
-Después, en Thong Lor y en el vecino Ekkamai no faltan bares para tomar la última copa, muchos de ellos a un corto trayecto. Si aún le apetece algo japonés, el soi está lleno de opciones: la oferta gastronómica japonesa de Sukhumvit se extiende desde aquí hacia el oeste, en dirección a Phrom Phong.
-
-Para Namsu en sí, dese tiempo de sobra. Es tiempo suficiente para pedir varias tandas de platillos y explorar con calma la carta de sakes.
+También puede encontrar el nombre de la calle escrito como «Sanchai». Ambas grafías corresponden a la misma dirección. Si compara las indicaciones con su reserva, en Chope figura «Soi Sangchai».

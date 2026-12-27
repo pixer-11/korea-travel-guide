@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: labuan-bajo-puncak-waringin
-srcHash: 'f752b19bacb5'
+srcHash: 'fa004d3cf926'
 title: 'Puncak Waringin: guía de viaje de Labuan Bajo (4.6★)'
 description: Sobre el puerto de Labuan Bajo se alza Puncak Waringin, un mirador en lo alto de una colina desde el que se contemplan, hacia el oeste, los barcos fondeados y las islas que conducen al Parque Nacional de Komodo. Con una valoración de 4.6★ (1,452 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Sobre el puerto de Labuan Bajo se alza Puncak Waringin, un mirador en lo alto de una colina desde el que se contemplan, hacia el oeste, los barcos fondeados y las islas que conducen al Parque Nacional de Komodo. Aunque el gran atractivo es la puesta de sol, las tardes y noches de fin de semana, entre las 5pm y las 11pm, son el momento de mayor afluencia. Si busca espacio y la luz limpia de la mañana, vaya un fin de semana entre las 7am y las 12pm.
@@ -35,7 +35,7 @@ Llegar no tiene complicación. El mirador está dentro de la ciudad, en la eleva
 
 Una vez arriba, en pocos minutos habrá visto desde la zona pavimentada todo lo que merece la pena. Calcule entre 30 minutos y una hora, o más si piensa esperar a que se ponga el sol.
 
-## La colina de las 7am y la de las 5pm
+## Luz matinal en la bahía y multitudes al atardecer
 
 El ambiente cambia mucho según la hora. Según Google, el mirador está abierto las 24 horas, así que usted decide cuándo ir. Aun así, al tratarse de un espacio público al aire libre, conviene informarse in situ antes de subir muy tarde o muy temprano.
 

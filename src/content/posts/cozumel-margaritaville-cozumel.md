@@ -98,7 +98,7 @@ Google puts it in its lowest price band. For a branded venue right beside a crui
 
 If you want cochinita pibil or a marquesita, go to San Miguel's streets in the evening. This place is for an easy, predictable meal between the gangway and the beach.
 
-## Friday's extra two hours
+## Cruise ship days and a sunset drink
 
 The opening hours follow the ship schedule. Margaritaville opens at 9am every day, about when the first passengers come ashore. Six days a week it closes at 6pm, around when the all-aboard calls start.
 

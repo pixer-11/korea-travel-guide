@@ -102,7 +102,7 @@ If you have another hour, cross back underground to the international collection
 
 Three hours covers the highlights at a steady walk. A full day is realistic if a major exhibition is on.
 
-## Wednesday after dark
+## A quiet evening before office workers arrive
 
 The museum's late night is its timing quirk. It's open 10am–5pm Tuesday to Sunday and closed Mondays. On Wednesdays it stays open until 9pm.
 

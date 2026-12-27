@@ -26,25 +26,22 @@ gallery:
 place:
   id: ChIJe3LiqbBRK4QRovZrXZsp_38
   name: Parroquia de San Miguel Arcángel
-  address: >-
-    Principal S/N, Zona Centro, Centro, 37700 San Miguel de Allende, Gto.,
-    Mexico
+  address: Principal S/N, Zona Centro, Centro, 37700 San Miguel de Allende, Gto., Mexico
   rating: 4.8
   userRatingsTotal: 25724
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9223136309142091426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9223136309142091426&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 20.9135824
   lng: -100.7437914
   phone: +52 415 152 0544
   openingHours:
-    - 'Monday: 9:00 AM – 2:00 PM, 4:00 – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 2:00 PM, 4:00 – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 2:00 PM, 4:00 – 7:00 PM'
-    - 'Thursday: 9:00 AM – 2:00 PM'
-    - 'Friday: 9:00 AM – 2:00 PM, 4:00 – 7:00 PM'
-    - 'Saturday: 9:00 AM – 2:00 PM'
-    - 'Sunday: Closed'
+    - 'Monday: 7:00 AM – 2:00 PM, 4:00 – 9:00 PM'
+    - 'Tuesday: 7:00 AM – 2:00 PM, 4:00 – 9:00 PM'
+    - 'Wednesday: 7:00 AM – 2:00 PM, 4:00 – 9:00 PM'
+    - 'Thursday: 7:00 AM – 2:00 PM, 4:00 – 9:00 PM'
+    - 'Friday: 7:00 AM – 2:00 PM, 4:00 – 9:00 PM'
+    - 'Saturday: 7:00 AM – 2:00 PM, 4:00 – 9:00 PM'
+    - 'Sunday: 7:00 AM – 2:00 PM, 4:00 – 9:00 PM'
   busyness:
     updated: 2026-10-06T00:00:00.000Z
     weekdayBusy:
@@ -59,43 +56,25 @@ place:
       - 12
       - 13
     venueId: ven_38335f70735a58725a766f5251344b52426271694c33654a496843
+  hoursSource: https://www.sanmiguelarcangelsma.org/
 tags:
   - san miguel de allende
   - historic site
-quickAnswer: >-
-  The Parroquia de San Miguel Arcángel stands on the south side of the Jardín
-  Allende in Zona Centro, San Miguel de Allende. It's the pink neo-Gothic church
-  you see on every postcard of the town. You can go inside 9am to 2pm Monday to
-  Saturday, and again 4pm to 7pm on Monday, Tuesday, Wednesday and Friday; it is
-  listed as closed on Sunday, and Saturday between 10am and 2pm is the busiest
-  stretch to avoid.
+quickAnswer: The Parroquia de San Miguel Arcángel stands on the south side of the Jardín Allende in Zona Centro, San Miguel de Allende. It's the pink neo-Gothic church you see on every postcard of the town. The church is open every day, 7am to 2pm and again 4pm to 9pm, with masses through the day on Sunday. Saturday between 10am and 2pm is the busiest stretch to avoid.
 faq:
   - q: What are the opening hours of the Parroquia de San Miguel Arcángel?
-    a: >-
-      9am to 2pm Monday to Saturday. On Monday, Tuesday, Wednesday and Friday it
-      reopens from 4pm to 7pm. Thursday and Saturday are mornings only, and
-      Sunday is listed as closed.
+    a: Every day from 7am to 2pm, and again from 4pm to 9pm. Mass is at 7am, 12pm and 8pm from Monday to Saturday, and there are nine masses on Sunday, so time a look around for the gaps between them.
   - q: When is the busiest time to visit?
-    a: >-
-      Saturday between 10am and 2pm. Arrive at 9am on Saturday, or go on a
-      weekday afternoon when it reopens at 4pm.
+    a: Saturday between 10am and 2pm. Come early on Saturday, or go on a weekday afternoon when it reopens at 4pm.
   - q: Is there a dress code?
-    a: >-
-      It's a working parish church. Cover your shoulders, avoid very short
-      shorts, take your hat off inside and don't use flash. Don't take photos at
-      all during services.
+    a: It's a working parish church. Cover your shoulders, avoid very short shorts, take your hat off inside and don't use flash. Don't take photos at all during services.
   - q: How long should I spend there?
-    a: >-
-      About 20 to 30 minutes inside. Allow another half hour to look at the
-      facade from the Jardín Allende and walk around the square.
+    a: About 20 to 30 minutes inside. Allow another half hour to look at the facade from the Jardín Allende and walk around the square.
   - q: What is nearby?
-    a: >-
-      The Jardín Allende is directly in front. The Casa de Allende history
-      museum is on the corner of the square, and the Templo de San Rafael is
-      right next to the church.
+    a: The Jardín Allende is directly in front. The Casa de Allende history museum is on the corner of the square, and the Templo de San Rafael is right next to the church.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-27'
 ---
 
 ## Pink stone over the Jardín
@@ -128,15 +107,15 @@ Twenty to thirty minutes inside is plenty. Add another half hour for the facade 
 
 ## Working around the split schedule
 
-The opening hours trip people up. Doors open at 9am every day except Sunday, which is listed as closed. The midday break runs 2pm to 4pm, and the afternoon session doesn't happen every day.
+The church is open every day, Sunday included. The doors close for two hours in the afternoon, and masses take up part of the rest.
 
-- **Monday, Tuesday, Wednesday, Friday:** 9am to 2pm, then 4pm to 7pm
-- **Thursday and Saturday:** 9am to 2pm only
-- **Sunday:** closed
+- **Open:** 7am to 2pm, then 4pm to 9pm, every day
+- **Masses, Monday to Saturday:** 7am, 12pm and 8pm
+- **Masses on Sunday:** nine, the first at 7am and the last at 8pm
 
-Saturday is the day to be careful. Between 10am and 2pm the church and the square fill up, and you'll be sharing the nave with tour groups and wedding parties. If Saturday is your only day, get there right at 9am.
+Saturday is the day to be careful. Between 10am and 2pm the church and the square fill up, and you'll be sharing the nave with tour groups and wedding parties. If Saturday is your only day, get there before 10am.
 
-On a weekday, the 4pm reopening is a good bet. The afternoon light turns the cantera stone warmer, and you can step outside at 7pm just as the square comes alive.
+On a weekday, the 4pm reopening is a good bet. The afternoon light turns the cantera stone warmer, and you can step outside in the evening just as the square comes alive.
 
 ## Stepping inside a working church
 
@@ -166,4 +145,4 @@ From the bus station, a short taxi ride gets you to the Jardín. Once you're in 
 
 The church shuts, but the square around it doesn't. Right on the corner of the Jardín is the Casa de Allende, birthplace of independence hero Ignacio Allende and now a history museum. The Templo de San Rafael sits right next to the Parroquia.
 
-In the evening, the facade is floodlit. Mariachi bands gather in the Jardín for hire, and street vendors sell snacks from carts. Many rooftop terraces on the surrounding blocks face the spires, so a drink at sunset gives you the view most people come for. Just be back at the door by 4pm the next day if you want the inside too.
+In the evening, the facade is floodlit. Mariachi bands gather in the Jardín for hire, and street vendors sell snacks from carts. Many rooftop terraces on the surrounding blocks face the spires, so a drink at sunset gives you the view most people come for. The church is open again from 7am the next day if you want the inside too.

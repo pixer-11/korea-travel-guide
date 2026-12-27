@@ -1,66 +1,41 @@
 ---
 lang: es
 slug: berlin-pamela
-srcHash: '21d5c3cc5bd4'
+srcHash: '329112f52d79'
 title: 'Pamela: guía de viaje de Berlín'
-description: Muy cerca del Gendarmenmarkt, en el distrito berlinés de Mitte, el grupo Big Squadra ha abierto Pamela, un restaurante italiano que gira en torno al aperitivo, la pasta y una clientela bulliciosa que se arregla para salir a cenar.
-quickAnswer: Muy cerca del Gendarmenmarkt, en el distrito berlinés de Mitte, el grupo Big Squadra ha abierto Pamela, un restaurante italiano que gira en torno al aperitivo, la pasta y una clientela bulliciosa que se arregla para salir a cenar. Conviene reservar con antelación, porque se ha convertido en una de las mesas más codiciadas del centro de Berlín. Antes de ir, consulte el horario vigente y las reservas en sus canales oficiales.
+description: Pamela es una trattoria en la plaza berlinesa de Gendarmenmarkt con pizza napolitana y pasta casera con trufa. Cada día guarda mesas para quienes van sin reserva.
+quickAnswer: Pamela es una trattoria y pizzería italiana en Charlottenstraße 59, en la plaza de Gendarmenmarkt de Berlín, a unos dos minutos a pie de la estación de Stadtmitte. Sirve pizza napolitana de fermentación larga y mafaldine caseras con trufa fresca. El comedor principal está arriba, el bar de cócteles en la planta baja y la terraza da a la plaza. Puede reservar en la web del restaurante o intentar conseguir una de las mesas que deja libres a diario para quienes van sin reserva.
 faq:
-  - q: ¿Dónde se encuentra Pamela en Berlín?
-    a: Pamela está en Mitte, cerca del Gendarmenmarkt, la plaza donde se encuentran el Konzerthaus y las catedrales Francesa y Alemana. Las estaciones de U-Bahn más próximas son Stadtmitte (U2, U6), Hausvogteiplatz (U2) y Unter den Linden (U5, U6).
-  - q: ¿Hace falta reservar en Pamela?
-    a: Sí, es muy recomendable, porque se ha convertido en una de las mesas más codiciadas del centro de Berlín. Haga la reserva en la web oficial del restaurante o mediante su enlace de reservas y, antes de ir, compruebe allí mismo qué días abre.
-  - q: ¿Por qué es conocido Pamela?
-    a: Su fama se debe al aperitivo, a la pasta y a un ambiente de cena animado y glamuroso, de «gran noche». Pertenece al grupo de restauración Big Squadra. Como los platos cambian, consulte la carta vigente en los canales del propio restaurante.
-  - q: ¿Cómo se deja propina en Pamela?
-    a: 'Siga la costumbre berlinesa: al pagar, indique al camarero el importe total que desea abonar con la propina incluida, que suele rondar el 10 por ciento si el servicio ha sido bueno. Si paga en efectivo, «Stimmt so» significa «quédese con el cambio».'
-  - q: ¿Qué hay cerca para combinar con la cena?
-    a: El Konzerthaus Berlin está en el propio Gendarmenmarkt, así que asistir a un concierto antes de cenar es un plan excelente. La Friedrichstraße, Unter den Linden y la Isla de los Museos quedan a poca distancia a pie.
+  - q: ¿Dónde está exactamente Pamela?
+    a: En Charlottenstraße 59, en la misma plaza de Gendarmenmarkt. La estación de Stadtmitte, de las líneas U2 y U6, queda a unos dos minutos a pie.
+  - q: ¿Puedo ir sin reserva?
+    a: Sí. El restaurante guarda algunas mesas cada día para quienes se presentan sin reserva. También puede reservar en su web.
+  - q: ¿Qué lleva la pasta con trufa?
+    a: Las mafaldine son de elaboración propia y se sirven con mascarpone, salsa de trufa y trufa fresca.
+  - q: ¿Qué tipo de pizza sirven?
+    a: Pizza napolitana con una masa que se deja fermentar durante mucho tiempo.
+  - q: ¿Se puede comer al aire libre?
+    a: Sí. Hay una terraza en Gendarmenmarkt donde se sirve el almuerzo.
 ---
 
-## Una gran noche junto al Gendarmenmarkt
+Sobre el bar de Pamela cuelga una lámpara de araña de cuatro metros hecha de cristal de Murano. En la planta superior, el techo está cubierto de espejos. La decoración de esta trattoria y pizzería de la plaza berlinesa de Gendarmenmarkt se inspira en el glamour del Milán de los años ochenta. La pizza, en cambio, viene de la tradición napolitana.
 
-El glamur es la principal baza de Pamela. Este restaurante italiano, abierto hace poco, pertenece a Big Squadra, un grupo de restauración berlinés. Se encuentra cerca del Gendarmenmarkt, la plaza de Mitte donde el Konzerthaus se alza entre la Catedral Francesa y la Catedral Alemana.
+## Pasta con trufa o pizza napolitana
 
-La ubicación no es un detalle menor. Terminada la jornada laboral, la cuadrícula de embajadas, oficinas y hoteles del sur de Mitte se queda vacía. Pamela ofrece un motivo para no retirarse temprano en medio de esa calma: aquí la cena se vive como una ocasión especial y no como un simple trámite para reponer fuerzas.
+El restaurante se presenta como trattoria y pizzería. La cocina elabora su propia pasta fresca y deja fermentar largo tiempo la masa de la pizza napolitana. Si se inclina por la pasta, busque las mafaldine al tartufo.
 
-## En torno a qué gira la velada
+El plato lleva trufa de dos formas distintas. Las mafaldine caseras llevan salsa de trufa y mascarpone, y se terminan con trufa fresca. La carta también ofrece entrantes mediterráneos. Otra especialidad de Pamela es el carpaccio di manzo, elaborado con finas láminas de carne de vacuno.
 
-Todo se apoya en dos pilares: el aperitivo y la pasta. El aperitivo es el ritual italiano previo a la cena, esa copa que se toma antes de comer y que marca el ritmo de la noche. En Pamela, ese rato de bebidas es uno de sus grandes atractivos y no una mera antesala para hacer tiempo.
+En junio de 2026, la revista gastronómica Falstaff presentó a Chiara, de Benevento, en el sur de Italia, como responsable de la cocina para la apertura. Pamela pertenece a Big Mamma, grupo de restauración que opera en Alemania con la marca Big Squadra.
 
-La pasta, por su parte, es el eje de la cena. Como la carta cambia y aquí no hemos visto la del día, le recomendamos consultarla en los canales del propio restaurante en lugar de fiarse de listas de platos de segunda mano. Lo que de verdad da fama al local es su ambiente:
+## Una mesa en Gendarmenmarkt
 
-- un comedor animado, de «gran noche», lejos del silencio solemne
-- mesas ocupadas por grupos que celebran algo
-- un público arreglado, como suele verse en las aperturas más recientes del centro de Berlín
+La dirección es Charlottenstraße 59, 10117 Berlín. Desde la estación de Stadtmitte, de las líneas U2 y U6, se tarda unos dos minutos a pie. El restaurante está en la propia plaza y dispone de terraza para almorzar al aire libre.
 
-Si busca una conversación tranquila y sin prisas, no es el lugar indicado. Si lo que quiere es bullicio y sensación de acontecimiento, ha acertado.
+Puede reservar en la web de Pamela. Si ya está en la plaza y no ha reservado, merece la pena preguntar en la puerta. A diario se apartan algunas mesas para quienes van sin reserva.
 
-## Cómo llegar al Gendarmenmarkt
+## El bar de abajo y el comedor de arriba
 
-La forma más cómoda de llegar es el U-Bahn. A pocos pasos de la plaza hay tres estaciones:
+En el bar de la planta baja, además de la lámpara de araña, hay toda una pared cubierta de discos de vinilo. Entre los cócteles clásicos se pueden pedir un Aperol Spritz o un martini de vodka.
 
-- **Stadtmitte** (U2, U6), en el lado suroeste
-- **Hausvogteiplatz** (U2), al sureste
-- **Unter den Linden** (U5, U6), a unos minutos al norte por la Friedrichstraße
-
-Desde la Isla de los Museos o la Puerta de Brandeburgo, el paseo a pie dura entre 15 y 20 minutos aproximadamente. Los taxis y los vehículos de plataformas de transporte pueden detenerse en las calles que rodean la plaza, algo muy práctico a altas horas de la noche, cuando el U-Bahn pasa con menos frecuencia.
-
-Para redondear la velada, consulte la programación del Konzerthaus y reserve en Pamela para después de la función. Otra opción es recorrer las manzanas comerciales de la Friedrichstraße antes de la hora del aperitivo.
-
-## Reservas, pago y propinas en Pamela
-
-Lo más sensato es considerarlo un restaurante al que solo se va con reserva. Se ha convertido en un local de moda y presentarse sin avisar un fin de semana por la noche es arriesgado. Reserve a través de la web oficial del restaurante o de su enlace de reservas y compruebe allí qué días abre, ya que los horarios de los restaurantes nuevos suelen variar durante los primeros meses.
-
-Los berlineses cenan más tarde de lo que muchos visitantes imaginan, normalmente hacia las 8 de la noche. Reservar a una hora más temprana facilita conseguir mesa, y ese horario encaja muy bien con el aperitivo.
-
-Así se paga la cuenta en Berlín:
-
-- **Pedir la cuenta**: «Die Rechnung, bitte». Rara vez la traen sin que se solicite.
-- **Dejar propina al pagar**: en vez de dejar monedas sobre la mesa, indique al camarero el importe total que desea abonar con la propina incluida. Si el servicio ha sido bueno, lo habitual es alrededor de un 10 por ciento.
-- **«Stimmt so»** significa «quédese con el cambio» cuando se paga en efectivo.
-- **Pagar por separado**: es frecuente que en Alemania pregunten «zusammen oder getrennt?» (¿junto o por separado?). Los grupos pueden pagar cada uno lo suyo sin ningún apuro.
-
-Aunque el pago con tarjeta ya está muy extendido en Berlín, algunos restaurantes siguen prefiriendo el efectivo. Al reservar, pregunte qué formas de pago acepta Pamela.
-
-Vístase con algo de esmero. Un comedor de gran noche es la mitad del encanto, y el público que llena por la noche los locales recién abiertos de Mitte tiende más a la elegancia que a la ropa deportiva.
+El comedor principal está en la primera planta. De las paredes cuelgan retratos antiguos y bajo el techo de espejos hay asientos acolchados. Para eventos privados, Pamela anuncia una capacidad de hasta 170 comensales en banquetes con servicio en mesa.

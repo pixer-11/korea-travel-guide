@@ -98,7 +98,7 @@ The market is about 20 km west of the Mui Ne beach strip, and the drive takes ro
 
 On the way in you pass the Po Shanu Cham towers on the hill above the road. They make an easy stop on the same trip.
 
-## Timing around the 5:30am start
+## The morning catch sells quickly
 
 The gates open at 5:30am every day of the week and close at 6pm, with the same hours on Sundays. Like most Vietnamese markets, the fresh-food sections do most of their trade early. Fishing boats land their catch at dawn, and the best of it is sold before the heat builds.
 

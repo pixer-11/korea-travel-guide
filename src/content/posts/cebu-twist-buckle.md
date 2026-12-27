@@ -30,7 +30,19 @@ faq:
   - q: When's the best time to avoid the queue?
     a: Aim for a weekday visit if possible, since Cebu's SM malls see their heaviest traffic on weekends and evenings. Arriving outside those peak windows gives you a better shot at a short wait.
 aiGenerated: true
-draft: false
+draft: true
+heldReason: rating
+heldFinal: rated 3.8, below the 4.0 this site promises, and the text needs rewriting before it returns. Decided 2026-12-27.
+place:
+  id: ChIJoZ7oewCZqTMRj1016QHrmPc
+  name: Twist & Buckle
+  address: 165 A. S. Fortuna St, Mandaue, 6014 Cebu, Philippines
+  rating: 3.8
+  userRatingsTotal: 19
+  googleMapsUrl: https://maps.google.com/?cid=17841268317268303247&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
+  lat: 10.3184854
+  lng: 123.9051896
 ---
 
 You find it by following the queue. That's usually how a brand-new SM Supermalls tenant announces itself in Cebu: not with signage you can see from across the atrium, but with a line of people holding up their phones to film a churro being piped fresh into oil.

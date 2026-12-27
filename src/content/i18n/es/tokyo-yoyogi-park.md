@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-yoyogi-park
-srcHash: '2c1dd9d00418'
+srcHash: 'e8ba84fb0a07'
 title: 'Parque Yoyogi: guía de viaje de Tokio (4.4★)'
 description: El parque Yoyogi se encuentra en Shibuya (Tokio), junto al santuario Meiji Jingu y a pocos minutos a pie de la estación de Harajuku, en la línea JR Yamanote. Con una valoración de 4.4★ (27,903 reseñas), aquí encontrará qué opinan los visitantes, su horario y consejos prácticos.
 quickAnswer: En pleno Shibuya, junto al santuario Meiji Jingu, se extiende el parque Yoyogi, a pocos minutos a pie de la estación de Harajuku (línea JR Yamanote). Según Google, abre las 24 horas. La mayor afluencia se concentra los fines de semana entre las 9am y las 8pm; si busca espacio para tumbarse a sus anchas, es preferible ir un día laborable.
@@ -49,7 +49,7 @@ Qué no debe perderse en la zona norte:
 
 Para pasear, hacer un pícnic y sentarse un rato junto a la fuente, calcule entre una y dos horas. Si además visita el vecino Meiji Jingu, llenará sin esfuerzo media jornada.
 
-## Domingos, festivales y horas punta
+## Festivales, artistas callejeros y tranquilidad al oeste
 
 No se trata de un rincón tranquilo por descubrir, sino de un parque muy concurrido. Si quiere encontrar el césped despejado, procure no llegar en fin de semana entre las 9am y las 8pm, que es cuando suele llenarse. Durante las semanas de floración de los cerezos, las praderas amanecen los fines de semana cubiertas de mantas de pícnic desde primera hora.
 

@@ -67,7 +67,7 @@ faq:
     a: The loop passes Cathedral Square, Worcester Boulevard, the Arts Centre, Canterbury Museum, the Botanic Gardens, New Regent Street and the rebuilt retail area around Cashel Street and Riverside Market. You can also walk along the Avon River from several stops.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-27'
 ---
 ## Wood, brass and a driver with a microphone
 
@@ -93,13 +93,13 @@ The tram's best moment is New Regent Street. This short pedestrian street was bu
 
 The rails run straight down the middle, so the tram slides between café tables and shopfronts with not much room to spare. Pedestrians step aside and the bell rings. Most people photograph the street from inside the tram, so get off at the nearby stop and take your shot from the pavement. Then sit down for a coffee and wait for the next tram to come through the frame.
 
-## Catching the 5pm–6pm lull
+## Evening tram rides and seasonal changes
 
 Timing changes this ride more than almost anything else. The forecast quiet window is 5pm–6pm, on weekdays and weekends alike. Seats are easier to get then, and late light falls along Worcester Boulevard.
 
 Try to avoid boarding between 10am and 5pm on weekends. That's the busiest stretch, when carriages fill and you can end up standing at the back, away from the narration. Weekday mornings are a reasonable alternative if evenings don't suit.
 
-There's one catch: the season. The tram runs until 8pm from December to February and until 6:30pm in March, April, October and November, but from May to September it stops at 5pm and this quiet hour doesn't exist. All year, the last tram leaves stop 1 an hour before closing, so for a 5pm ride in spring or autumn be at the stop in good time.
+There's one catch: the season. The tram runs until 8pm from December to February and until 6:30pm in March, April, October and November, but from May to September it stops at 5pm and this quiet hour doesn't exist. All year, the last tram leaves stop 1 an hour before closing, so for a 5pm ride in one of those in-between months be at the stop in good time.
 
 ## Hopping on and off without fuss
 

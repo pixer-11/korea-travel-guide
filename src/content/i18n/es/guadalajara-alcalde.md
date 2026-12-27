@@ -1,58 +1,39 @@
 ---
 lang: es
 slug: guadalajara-alcalde
-srcHash: '706b5f0b5d9c'
+srcHash: '567b3f6b31df'
 title: 'Alcalde: dónde comer en Guadalajara'
-description: Alcalde figura entre los restaurantes de Guadalajara que han obtenido más recientemente una estrella Michelin.
-quickAnswer: Alcalde figura entre los restaurantes de Guadalajara que han obtenido más recientemente una estrella Michelin. La consiguió en 2026, año en que la guía llegó a Jalisco, y su cocina se basa en ingredientes regionales mexicanos. Conviene reservar con antelación y, antes de organizar una velada en torno a él, consultar directamente con el restaurante el horario vigente y las condiciones de reserva.
+description: Alcalde, en Guadalajara, sirve su menú degustación solo a ciertas horas. Destacan el aguachile verde de camarón y el arroz con leche con helado de canela.
+quickAnswer: Alcalde abrió en 2013 y está en el 2903 de la avenida México, en la colonia Vallarta Norte de Guadalajara. Si quiere el menú degustación, elija una de sus dos franjas de servicio, más cortas que el horario del restaurante. En diciembre de 2026, El Financiero destacó el aguachile verde de camarón y el arroz con leche acompañado de helado de canela.
 faq:
-  - q: ¿Hace falta reservar en Alcalde?
-    a: Sí, cuente con ello. Al tratarse de un restaurante con una estrella Michelin recién otorgada, sus mesas están muy solicitadas. Reserve por los canales oficiales del restaurante y confirme la fecha, el número de comensales y la política de depósito, si la hubiera.
-  - q: ¿Qué tipo de cocina ofrece Alcalde?
-    a: Alta cocina basada en ingredientes regionales mexicanos, precisamente lo que Michelin reconoció al concederle una estrella en 2026. Antes de ir, pregunte al restaurante por la carta y el formato vigentes.
-  - q: ¿Cómo se llega a Alcalde?
-    a: Lo más sencillo es pedir un coche por aplicaciones como Uber o DiDi, o bien tomar un taxi autorizado. Confirme la dirección exacta al hacer la reserva. Desde el Aeropuerto Internacional de Guadalajara, calcule entre 30 y 45 minutos según el tráfico.
-  - q: ¿Hay que dejar propina en Alcalde?
-    a: En México se acostumbra dejar entre un 10 y un 15 por ciento. Revise antes la cuenta, por si ya incluye un cargo por servicio.
-  - q: ¿Qué se puede hacer por la zona antes o después de la cena?
-    a: La colonia Americana y la avenida Chapultepec están repletas de bares de coctelería y mezcalerías. Si dispone de un día completo, el pueblo de Tequila y sus campos de agave quedan a algo más de una hora por carretera.
+  - q: ¿Dónde está Alcalde en Guadalajara?
+    a: En la avenida México 2903, colonia Vallarta Norte, 44690 Guadalajara, Jalisco.
+  - q: ¿Se puede pedir el menú degustación a cualquier hora del servicio?
+    a: No. Se ofrece en dos franjas separadas, una por la tarde y otra por la noche. El horario del restaurante es más amplio.
+  - q: ¿Qué plato de marisco conviene buscar en la carta?
+    a: El Financiero destacó el aguachile verde de camarón en diciembre de 2026.
+  - q: ¿Qué postres han servido?
+    a: En diciembre de 2026, El Financiero destacó el arroz con leche que se sirve con helado de canela.
+  - q: ¿Cuándo abrió Alcalde?
+    a: Abrió en 2013. Recibió el premio One To Watch en 2016 y entró en la lista de los 50 mejores restaurantes de Latinoamérica en el puesto 36 en 2017.
 ---
 
-## Una estrella para Jalisco
+En Alcalde, la canela llega en el helado que acompaña al arroz con leche. Ese postre y un aguachile verde de camarón figuraban entre los platos que destacó El Financiero en diciembre de 2026. Alcalde sirve comidas y cenas, pero el menú degustación solo está disponible durante parte de cada servicio. El restaurante abrió en Guadalajara en 2013 y su cocina sigue el ritmo de las estaciones.
 
-Alcalde es un restaurante de Guadalajara distinguido con una estrella Michelin. La recibió en 2026, el mismo año en que la guía llegó a Jalisco, y con ella la ciudad se sumó a Ciudad de México y Oaxaca en el mapa de la alta cocina.
+## Dos franjas para el menú degustación
 
-Su cocina parte de ingredientes regionales mexicanos. Mira, por tanto, a los productos y las tradiciones propios de Jalisco antes que a los lujos importados. Guadalajara suele responder a pie de calle a una pregunta que Alcalde plantea en torno a una mesa: ¿a qué sabe la comida de este estado cuando una cocina se toma su tiempo para refinarla?
+Alcalde reserva dos momentos del día para servir el menú degustación. Hay una franja por la tarde y otra por la noche, con una pausa entre ambas. El servicio del restaurante abarca un periodo más amplio.
 
-## Qué esperar en la mesa
+La diferencia importa si quiere comer tarde o sentarse a la mesa entre los dos servicios. Puede llegar cuando el restaurante está abierto y encontrarse fuera del horario del menú degustación. Antes de decidir a qué hora ir, consulte el horario específico del menú degustación.
 
-No es un sitio para presentarse sin más, sino para una velada planeada. Una estrella Michelin atrae a muchos comensales, y cuando es reciente la demanda suele crecer aún más.
+## Aguachile verde y helado de canela
 
-Antes de reservar, consulte con el restaurante lo siguiente:
+Entre los platos de marisco, el nombre que conviene recordar es aguachile verde de camarón. El Financiero lo destacó en un artículo publicado el 2 de diciembre de 2026.
 
-- Si ofrece servicio a la carta, menú degustación o ambas opciones
-- Qué días abre y en qué horarios sirve
-- Cómo atiende las restricciones alimentarias y con cuánta antelación hay que avisar
-- Si se espera algún código de vestimenta
+Para el postre, busque el arroz con leche. Lo acompañan con una porción de helado de canela. La cocina de Alcalde sigue las estaciones, así que puede que ambos hayan cambiado cuando vaya.
 
-Conocer el contexto ayuda a entender la carta. Jalisco es la cuna del tequila y de la región del agave azul que lo rodea, y también ha dado al país la birria y la torta ahogada. Es de esperar que una cocina de este estado hable del origen de sus productos.
+## Alcalde en la avenida México
 
-## Reservas, pago y propinas
+El restaurante abrió en 2013. En 2016 recibió el premio One To Watch y en 2017 entró en la lista de los 50 mejores restaurantes de Latinoamérica en el puesto 36, el más alto entre los debutantes de aquella edición. El chef y propietario es Francisco Ruano, y el artículo que 50 Best publicó aquel año menciona también a sus socios, Luis Mora y Eduardo Cabrera.
 
-Lo primero es reservar. La vía más segura son el sitio web o las redes sociales del propio restaurante. Pida que le confirmen por escrito la fecha, el número de comensales y la política de depósito, si la hubiera.
-
-Algunas costumbres de la alta cocina en Guadalajara:
-
-- **Idioma:** en los restaurantes de este nivel, el personal suele manejarse en inglés. Aun así, unas palabras en español («una reservación para dos», «la cuenta, por favor») siempre se agradecen.
-- **Pago:** en los restaurantes de categoría de México lo habitual es pagar con tarjeta. De todos modos, lleve algo de efectivo en pesos para propinas, aparcacoches o conductores.
-- **Propinas:** en México se acostumbra dejar entre un 10 y un 15 por ciento, y algo más si el servicio ha sido excepcional. Revise la cuenta, porque algunos establecimientos añaden un cargo por servicio.
-- **La cuenta:** no se la traerán hasta que la pida, ya que los meseros consideran descortés apresurar a los comensales.
-- **El ritmo:** en México se cena tarde, y lo normal es una comida larga y sin prisas.
-
-## Cómo llegar y cómo alargar la noche
-
-En lugar de conducir, recurra a Uber, a DiDi o a un taxi autorizado. Aparcar en el centro de Guadalajara es complicado y, si no conduce, podrá acompañar la cena con tequila. Desde el Aeropuerto Internacional de Guadalajara (GDL), el trayecto hasta la ciudad suele durar entre 30 y 45 minutos según el tráfico.
-
-Confirme la dirección exacta al reservar y organice el resto de la noche a partir de ella. Al oeste del centro histórico, la colonia Americana y la avenida Chapultepec concentran mezcalerías y bares de coctelería donde tomar una copa antes o después de cenar.
-
-¿Viene a pasar el fin de semana? Combine la cena en Alcalde con una excursión diurna al pueblo de Tequila, a algo más de una hora por carretera. Allí verá los campos de agave y, de regreso en la ciudad, podrá probar lo que la región hace con ellos.
+La dirección completa es avenida México 2903, colonia Vallarta Norte, 44690 Guadalajara, Jalisco.

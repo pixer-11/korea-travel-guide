@@ -97,7 +97,7 @@ Machiya Street is on the island of Itsukushima, known to everyone as Miyajima. Y
 
 Miyajima charges a visitor fee, usually collected with your ferry ticket. The ferry company and the official Hatsukaichi city site post the current amount. From Miyajima pier, walk toward the shrine, then turn one block inland from Omotesando to reach Machiya-dori.
 
-## The 6pm street
+## Evening light and deer in doorways
 
 This lane has a timing quirk. On weekends it's busiest from 10am to 5pm, when the ferry crowds spill over from the arcade. From 6pm to 8pm it's the calmest it gets all weekend.
 

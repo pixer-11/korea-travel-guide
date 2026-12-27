@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-bromo-tengger-semeru-national-park
-srcHash: 'c076245edb88'
+srcHash: 'e6b022c80d17'
 title: 'Parque Nacional Bromo Tengger Semeru: Guía de viaje al Monte Bromo'
 description: 'El Parque Nacional Bromo Tengger Semeru es un paisaje volcánico de altura en Java Oriental donde se contempla el amanecer sobre el cráter humeante del Monte Bromo desde un mirador sobre un vasto "Mar de Arena" gris. 4.8★ (47,374 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Bromo Tengger Semeru es un paisaje volcánico de altura en Java Oriental donde se contempla el amanecer sobre el cráter humeante del Monte Bromo desde un mirador sobre un vasto "Mar de Arena" gris. La mayoría de los visitantes se une a un tour en jeep desde Cemoro Lawang o Malang antes del amanecer; la entrada se reserva por internet y las visitas al amanecer están sujetas a los cierres del parque. Ve en la temporada seca, de abril a octubre, para las vistas más despejadas.
@@ -18,7 +18,7 @@ faq:
     a: Sí, este es uno de los lugares naturales más visitados de Indonesia, especialmente en el mirador de Penanjakan. Prueba King Kong Hill o Seruni Point para disfrutar de una vista del amanecer similar con menos jeeps compitiendo por el espacio.
 ---
 
-## Por qué Bromo hace que la gente se levante a las 3am
+## El amanecer sobre la inmensa caldera del Bromo
 
 Sientes el frío antes de ver nada. En Penanjakan o King Kong Hill, el aire a 2.700 metros cala a través de una chaqueta prestada mientras esperas en la oscuridad.
 
