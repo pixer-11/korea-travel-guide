@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okinawa-depot-island
-srcHash: 'cc7509be0166'
+srcHash: '2bb99904609e'
 title: 'Depot Island: guía de viaje de Okinawa (4.3★)'
 description: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel a unos 45–60 minutos al norte de Naha en autobús por la Ruta 58. Con 4.3★ (6,830 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel. Se llega en unos 45–60 minutos en autobús desde Naha, en dirección norte por la Ruta 58. Las tiendas abren de 10am a 9pm. Lo ideal es llegar a media tarde, recorrer las tiendas con calma y quedarse después en el paseo de madera para ver la puesta de sol sobre el mar de China Oriental.
@@ -22,7 +22,7 @@ faq:
 
 A primera vista, Depot Island parece un pueblo de playa coloreado con rotuladores fluorescentes. Sus edificios, de dos y tres plantas, se apilan en tonos menta, coral, mostaza y azul cielo. Escaleras exteriores y estrechas pasarelas los comunican entre sí, y todo el conjunto se asoma directamente al malecón de Mihama, en Chatan.
 
-Ocupa el extremo occidental de American Village, el distrito comercial que se levantó cerca de las bases estadounidenses, en la costa oeste del centro de la isla. Según la reseña editorial, se trata de un complejo frente al mar con decenas de tiendas, restaurantes y bares, además de un hotel y una programación frecuente de eventos. La descripción es acertada. Es un lugar muy concurrido que recibe valoraciones altas de forma constante, y los fines de semana eso se nota.
+Ocupa el extremo occidental de American Village, el distrito comercial que se levantó cerca de las bases estadounidenses, en la costa oeste del centro de la isla. Es un complejo frente al mar con decenas de tiendas, restaurantes y bares, además de un hotel, y se celebran eventos con frecuencia. Es un lugar muy concurrido que recibe valoraciones altas de forma constante, y los fines de semana eso se nota.
 
 ## Cómo llegar a Mihama desde Naha
 

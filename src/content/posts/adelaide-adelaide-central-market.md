@@ -68,7 +68,7 @@ Adelaide has been shopping here since 1869. The market fills the block behind Go
 
 It is one of the most-reviewed places in South Australia and consistently well rated. Don't expect a quiet secret. Saturday mornings are packed with Adelaide households doing the weekly shop, and visitors grazing their way along the aisles.
 
-The pleasure is in the variety. The editorial summary puts it plainly: organic fruit, premium meats and a gourmet streak. Plan to eat as you go.
+The pleasure is in the variety. Organic fruit and premium meats sit next to gourmet stalls. Plan to eat as you go.
 
 ## Reading the trading week
 

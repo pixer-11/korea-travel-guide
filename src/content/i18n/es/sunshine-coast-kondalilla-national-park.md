@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-kondalilla-national-park
-srcHash: '17c02a468157'
+srcHash: '98ec220888d5'
 title: 'Parque Nacional Kondalilla: guía de viaje por la Sunshine Coast (4.7★)'
 description: En el interior de la Sunshine Coast, a pocos minutos de Montville, el Parque Nacional Kondalilla protege un bosque lluvioso en Flaxton. Con 4.7★ (1,747 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El Parque Nacional Kondalilla (Kondalilla National Park) protege un bosque lluvioso en Flaxton, en el interior de la Sunshine Coast y a pocos minutos de Montville. Sus senderos llevan hasta las cataratas Kondalilla y a una poza y unas piscinas naturales del arroyo Skene (Skene Creek). Los fines de semana hay mucha gente de 8am a 8pm, así que, si puede, vaya entre semana. Para completar el circuito de las cataratas, cuente con dos o tres horas.
@@ -40,7 +40,7 @@ Por el parque pasa además la Sunshine Coast Hinterland Great Walk, cuyas baliza
 
 ## Piscinas naturales sobre una caída de 90 metros
 
-Lo curioso de Kondalilla es que el baño se hace arriba. Justo antes de despeñarse unos 90 metros hacia el valle, el arroyo Skene se remansa en pozas poco profundas excavadas en la arenisca. La descripción oficial menciona tanto una poza de baño como una piscina natural más baja. Las tardes de calor, ahí es donde acaba la mayoría de los visitantes.
+Lo curioso de Kondalilla es que el baño se hace arriba. Justo antes de despeñarse unos 90 metros hacia el valle, el arroyo Skene se remansa en pozas poco profundas excavadas en la arenisca. Las tardes de calor, ahí es donde acaba la mayoría de los visitantes.
 
 El peligro está en el propio lugar. Cerca del borde, la roca es lisa y suele estar mojada y resbaladiza por las algas. Ha habido personas gravemente heridas, e incluso fallecidas, por saltarse las vallas y los carteles. Báñese solo en las zonas señalizadas y no se acerque nunca al borde caminando por el agua. Tenga a los niños siempre al alcance de la mano.
 

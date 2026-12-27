@@ -102,7 +102,7 @@ Fans of Studio Ghibli also call it one of the inspirations for the bathhouse in 
 
 ## Choosing your bath and your floor
 
-The editorial summary covers the basics: public baths, tea and snacks, and private rooms. Inside, the building is split into two baths and several levels of rest space:
+You'll find public baths, tea and snacks, and private rooms. Inside, the building is split into two baths and several levels of rest space:
 
 - **Kami-no-Yu (Bath of the Gods):** the larger ground-floor bath, with granite walls and a stone tank in the middle.
 - **Tama-no-Yu (Bath of the Spirits):** a smaller, quieter bath that you reach on the more expensive courses.

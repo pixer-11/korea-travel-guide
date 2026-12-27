@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: frankfurt-palmengarten-frankfurt
-srcHash: 'a6ffa5797d46'
+srcHash: 'dcd22962dabd'
 title: 'Palmengarten: guía de viaje de Fráncfort (4.7★)'
 description: En plena Siesmayerstraße, en el barrio de Westend, el Palmengarten de Fráncfort es un jardín botánico del siglo XIX situado a pocos pasos de la estación de U-Bahn Westend (U6, U7). Con una valoración de 4.7★ (23,847 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: En plena Siesmayerstraße, en el barrio de Westend, el Palmengarten de Fráncfort es un jardín botánico del siglo XIX situado a pocos pasos de la estación de U-Bahn Westend (U6, U7). Entre semana reina la tranquilidad durante todo el horario de apertura, de 9am a 7pm. El fin de semana conviene llegar a las 9am y evitar la franja de 12pm a 6pm, que es la de mayor afluencia.
+quickAnswer: En plena Siesmayerstraße, en el barrio de Westend, el Palmengarten de Fráncfort es un jardín botánico del siglo XIX situado a pocos pasos de la estación de U-Bahn Westend (U6, U7). Las taquillas abren a las 9am y cierran a las 7pm de marzo a octubre y a las 4pm de noviembre a febrero. Entre semana reina la tranquilidad durante todo el día. El fin de semana, llegue a las 9am, antes de que empiece a llenarse el jardín al mediodía.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Palmengarten?
-    a: Entre semana hay poca gente durante todo el horario de apertura, de 9am a 7pm. El fin de semana, la calma se concentra entre las 9am y las 10am. La franja de 12pm a 6pm es la más concurrida y conviene evitarla.
+    a: Entre semana hay poca gente durante todo el día. El fin de semana, las horas más tranquilas son de 9am a 10am, y la mayor afluencia se registra desde el mediodía y durante toda la tarde.
   - q: ¿Cuál es la estación de U-Bahn más cercana?
     a: La más próxima a la entrada principal, en Siesmayerstraße 63, es Westend (U6, U7). Bockenheimer Warte (U4, U6, U7) también queda a un corto paseo.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre dos y tres horas para recorrer la Casa de las Palmeras (Palmenhaus), el Tropicarium y dar una vuelta por los jardines exteriores.
   - q: ¿Merece la pena visitarlo en invierno?
-    a: Sí, siempre que lo que le interese sean los invernaderos. Tanto la Casa de las Palmeras, que está climatizada, como el Tropicarium abren todo el año, a diario de 9am a 7pm. En invierno, en cambio, la mayoría de los parterres exteriores están en reposo.
+    a: Sí, siempre que lo que le interese sean los invernaderos. La Casa de las Palmeras y el Tropicarium, ambos climatizados, siguen abiertos en invierno, aunque con un horario más corto. De noviembre a febrero, las taquillas cierran a las 4pm y los invernaderos una hora después. La mayoría de los parterres exteriores están en reposo.
   - q: ¿Qué hay en los alrededores?
     a: Justo al norte se extiende el Grüneburgpark. Hacia el sur, a poca distancia a pie, se encuentran el Museo de Historia Natural Senckenberg y la zona de Bockenheim de la Universidad Goethe.
 ---
@@ -37,11 +37,11 @@ Desde la estación central (Hauptbahnhof), la línea U4 llega a Bockenheimer War
 
 ## Cuándo ir
 
-El jardín abre todos los días de la semana, sin día de cierre, de 9am a 7pm. Lo más fácil es ir entre semana: hay poca gente durante todo el horario, de modo que incluso a última hora de la tarde encontrará los caminos despejados.
+Las taquillas abren todos los días a las 9am. Cierran a las 7pm de marzo a octubre y a las 4pm de noviembre a febrero, y los invernaderos cierran una hora después. El jardín solo cierra el 24 y el 31 de diciembre. Lo más fácil es ir entre semana, ya que hay poca gente durante todo el día y hasta por la tarde encontrará los caminos despejados.
 
-El fin de semana la situación cambia. Las horas más tranquilas son de 9am a 10am. Evite llegar entre las 12pm y las 6pm, cuando familias y excursionistas llenan los invernaderos y en los estrechos pasillos del Tropicarium se forman atascos.
+El fin de semana la situación cambia. Las horas más tranquilas son de 9am a 10am. A partir del mediodía, las familias y los excursionistas llenan los invernaderos y se forman atascos en los estrechos pasillos del Tropicarium.
 
-Para ver los invernaderos principales y dar una vuelta por el exterior, reserve entre dos y tres horas. A finales de primavera florecen los parterres y la rosaleda. En invierno, el gran atractivo son los invernaderos climatizados, ya que las zonas exteriores lucen desnudas.
+Para ver los invernaderos principales y dar una vuelta por el exterior, reserve entre dos y tres horas. A finales de primavera florecen los parterres y la rosaleda. En invierno, el gran atractivo son los invernaderos climatizados, ya que las zonas exteriores lucen desnudas. Durante el espectáculo de luces Winterlichter, en diciembre y a principios de enero, la venta de entradas diurnas termina a primera hora de la tarde y para la visita nocturna se necesita una entrada aparte.
 
 ## El Palmengarten sobre el terreno
 
@@ -51,4 +51,4 @@ Este jardín es uno de los favoritos de las familias de Fráncfort, así que má
 - **Consulte precios y actividades en internet.** Las tarifas vigentes figuran en la web oficial del Palmengarten y en la taquilla. En la web también aparecen las exposiciones de temporada de orquídeas y flores, que atraen a más público los días en que se celebran.
 - **No se salga de los caminos.** Los parterres son plantaciones científicas etiquetadas, no praderas para hacer pícnic. El personal pide a los visitantes que no pisen los parterres y le llamará la atención si pisa fuera del sendero.
 - **Vístase por capas.** En los invernaderos tropicales hace calor y mucha humedad, así que tendrá que quitarse la chaqueta al entrar y volver a ponérsela al salir.
-- **Salga por la puerta del otro extremo.** Si abandona el recinto por el lado norte, entrará directamente en el Grüneburgpark. Es una buena forma de rematar la visita sin tener que volver por la entrada principal.
+- **Quédese después del cierre de las taquillas.** Los tornos permiten salir por la noche, así que puede seguir disfrutando de los jardines exteriores una vez que cierren los invernaderos. Todos los visitantes deben haber salido a las 11pm. Las noches con eventos como Winterlichter tienen sus propias normas.

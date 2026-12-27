@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hamburg-miniatur-wunderland
-srcHash: '61a520f564da'
+srcHash: 'eaf7830db066'
 title: 'Miniatur Wunderland: guía de viaje de Hamburgo (4.8★)'
 description: En la Speicherstadt de Hamburgo, a pocos pasos de la estación de metro Baumwall (U3), un almacén de ladrillo rojo situado en Kehrwieder 2 alberga en varias plantas Miniatur Wunderland, la maqueta ferroviaria más grande del mundo. Con una valoración de 4.8★ (115,062 reseñas), recogemos la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: La maqueta ferroviaria más grande del mundo, Miniatur Wunderland, ocupa varias plantas de un almacén de ladrillo rojo en Kehrwieder 2, en plena Speicherstadt de Hamburgo y a pocos pasos de la estación de metro Baumwall (U3). Conviene comprar por internet una entrada con hora asignada y reservar entre tres y cuatro horas para la visita. Es mejor no acudir el fin de semana desde media mañana hasta primera hora de la noche. Los momentos más tranquilos son el sábado a primera hora, desde la apertura de las 8am, y la última hora del viernes, de 6pm a 7pm.
@@ -22,7 +22,7 @@ faq:
 
 Desde la primera barandilla, las dimensiones impresionan. Los trenes en miniatura serpentean por puertos alpinos, fiordos escandinavos, Venecia, Mónaco y un Hamburgo a escala. Todas las maquetas están a la altura de la cintura, protegidas por un cristal bajo, de modo que niños y adultos las contemplan desde arriba con la misma perspectiva.
 
-Los hermanos gemelos Frederik y Gerrit Braun inauguraron el museo en 2001, y desde entonces no ha dejado de crecer. Se siguen incorporando nuevas secciones, por lo que la reseña editorial acierta al describirlo como un espacio «en constante expansión». Cada pocos minutos, la iluminación de las salas pasa del día a la noche. Al oscurecer se encienden miles de ventanas diminutas, farolas y faros de coches.
+Los hermanos gemelos Frederik y Gerrit Braun inauguraron el museo en 2001, y desde entonces no ha dejado de crecer. Se siguen incorporando nuevas secciones. Cada pocos minutos, la iluminación de las salas pasa del día a la noche. Al oscurecer se encienden miles de ventanas diminutas, farolas y faros de coches.
 
 No se pierda lo siguiente:
 

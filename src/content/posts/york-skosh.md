@@ -72,7 +72,7 @@ Skosh is consistently well rated, among the strongest-reviewed restaurants in th
 
 Small plates arrive as they're ready rather than in courses. Everyone at the table picks from each one. The menu is creative and moves with the seasons, so a dish from someone else's review may well be gone. Read the card on the night instead of arriving with a fixed order in mind.
 
-On the drinks side, the Google summary singles out two things:
+On the drinks side, two things stand out:
 
 - **Seasonal cocktails**, which change through the year alongside the food
 - **A robust wine list**, worth asking about if you want something to match several plates at once

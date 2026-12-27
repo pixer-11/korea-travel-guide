@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ushuaia-museo-del-fin-del-mundo
-srcHash: 'b7152b66cb90'
+srcHash: 'd78324518585'
 title: 'Museo del Fin del Mundo: guía de viaje de Ushuaia (4.3★)'
 description: 'Frente al muelle turístico, en la costanera de Ushuaia (Av. Maipú 173), el Museo del Fin del Mundo reúne en poco espacio historia e historia natural. Valoración de 4.3★ (4,247 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Frente al muelle turístico, en plena costanera de Ushuaia, se encuentra el Museo del Fin del Mundo (Av. Maipú 173), un museo pequeño de historia e historia natural. Sus salas están dedicadas a los pueblos yámana y selk'nam, a los naufragios, a la caza de ballenas y a las aves marinas del canal Beagle. Abre de lunes a viernes de 10am–7pm y los sábados de 1pm–7pm, mientras que los domingos permanece cerrado. Como la mayor afluencia se concentra los fines de semana de 4pm–6pm, lo más recomendable es visitarlo entre semana o el sábado a primera hora de la tarde.
@@ -26,7 +26,7 @@ Gracias a esa ubicación, es el museo de la ciudad más fácil de incluir en cua
 
 ## Qué guardan sus salas
 
-Se trata de un museo pequeño, y eso juega a su favor. La descripción editorial lo resume bien: historia local e historia natural, con exposiciones dedicadas a la navegación, la caza de ballenas y las aves marinas. En lugar de una gran sala de exposiciones, el visitante recorre una sucesión de salas modestas. La mayoría termina en una hora, o en noventa minutos si se detiene a leer todos los paneles.
+Se trata de un museo pequeño, y eso juega a su favor. Abarca la historia local y la historia natural, con exposiciones dedicadas a la navegación, la caza de ballenas y las aves marinas. En lugar de una gran sala de exposiciones, el visitante recorre una sucesión de salas modestas. La mayoría termina en una hora, o en noventa minutos si se detiene a leer todos los paneles.
 
 Estos son los ejes del recorrido:
 

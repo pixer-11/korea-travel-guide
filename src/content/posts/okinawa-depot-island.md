@@ -60,7 +60,7 @@ updatedDate: '2026-11-15'
 
 Depot Island looks like a beach town that someone painted with highlighters. Mint, coral, mustard and sky-blue buildings stack up in two and three storeys. Outside stairways and narrow walkways link them, and they sit right against the seawall at Mihama in Chatan.
 
-It is the westernmost slice of American Village, the shopping district built near the US bases on the island's central west coast. The editorial summary calls it a waterfront complex with dozens of shops, restaurants, bars and a hotel, plus frequent events. That is accurate. It is a well-visited, consistently well-rated spot, and on weekends it feels like it.
+It is the westernmost slice of American Village, the shopping district built near the US bases on the island's central west coast. It's a waterfront complex with dozens of shops, restaurants, bars and a hotel, plus frequent events. It is a well-visited, consistently well-rated spot, and on weekends it feels like it.
 
 ## Getting to Mihama from Naha
 

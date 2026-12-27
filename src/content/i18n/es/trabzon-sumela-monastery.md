@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: trabzon-sumela-monastery
-srcHash: '038a82a4ad66'
+srcHash: '886109c133e4'
 title: 'Monasterio de Sümela: Guía de viaje de Trabzon (4,2★)'
 description: 'El monasterio de Sümela se aferra a un acantilado escarpado en el Parque Nacional del Valle de Altındere, a unos 45 minutos en coche al sur de Trabzon. 4,2★ (24.206 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El monasterio de Sümela se aferra a un acantilado escarpado en el Parque Nacional del Valle de Altındere, a unos 45 minutos en coche al sur de Trabzon. Abre todos los días de 8:00 a 18:30; conviene ir justo al abrir, ya que las multitudes de fin de semana aumentan rápido entre las 10:00 y las 17:00. Reserva entre 1,5 y 2 horas, además del tiempo para el shuttle y la subida a pie.
+quickAnswer: El monasterio de Sümela se aferra a un acantilado escarpado en el Parque Nacional del Valle de Altındere, a unos 45 minutos en coche al sur de Trabzon. Abre todos los días a las 8:00 y cierra a las 19:00 en verano y a las 17:00 en invierno. La taquilla cierra media hora antes. Los fines de semana, ve justo a la hora de apertura, ya que a partir de las 10:00 se llena enseguida. Reserva entre 1,5 y 2 horas, además del tiempo para el shuttle y la subida a pie.
 faq:
   - q: ¿Cómo llego al monasterio de Sümela desde Trabzon?
     a: Hay unos 45 km / 45 minutos en coche o taxi desde la ciudad de Trabzon hasta el Parque Nacional del Valle de Altındere. En temporada circulan dolmuş (minibuses) desde el otogar de Trabzon hasta Maçka, con conexión hacia el parque, pero un taxi o un tour organizado es mucho más fiable.
   - q: ¿Cuál es el horario de apertura?
-    a: Sümela abre todos los días de 8:00 a 18:30, sin variación durante la semana. Conviene confirmar el horario antes de visitar en invierno, cuando el clima puede afectar el acceso al valle.
+    a: Sümela abre todos los días a las 8:00. Cierra a las 19:00 en verano, alrededor de las 18:00 a principios de otoño y a las 17:00 desde mediados de octubre hasta mediados de abril. La taquilla cierra 30 minutos antes. En invierno, comprueba las condiciones antes de salir, ya que el tiempo puede afectar al acceso al valle.
   - q: ¿Cuándo hay menos gente?
-    a: 'Los días de semana se mantienen tranquilos durante todo el día. Los fines de semana, ve entre las 8:00 y las 9:00: las multitudes aumentan rápido después de esa hora y alcanzan su punto máximo entre las 10:00 y las 17:00.'
+    a: Los días de semana se mantienen tranquilos durante todo el día. Los fines de semana, ve entre las 8:00 y las 9:00. Después de esa hora, el número de visitantes aumenta rápidamente y la mayor afluencia se registra desde las 10:00 hasta bien entrada la tarde.
   - q: ¿Cuánto tiempo debo reservar?
     a: Planea entre 1,5 y 2 horas dentro del monasterio en sí, además del tiempo de traslado, el trayecto en shuttle y un camino de ascenso, así que, en la práctica, es media jornada desde Trabzon.
   - q: ¿Hay entrada de pago?
@@ -42,9 +42,9 @@ Calcula entre 1,5 y 2 horas una vez que pases la puerta, más si te gusta detene
 
 ## Cuándo ir
 
-El monasterio mantiene el mismo horario toda la semana, de 8:00 a 18:30. Los días de semana se mantienen relativamente tranquilos durante todo el día, por lo que cualquier hora de visita entre semana es una buena opción.
+El monasterio abre todos los días de la semana a las 8:00. La hora de cierre varía según la temporada. En verano cierra a las 19:00, a principios de otoño alrededor de las 18:00 y desde mediados de octubre hasta mediados de abril a las 17:00. La taquilla cierra media hora antes. Entre semana hay relativa tranquilidad durante todo el día, así que cualquier hora es una buena opción.
 
-Los fines de semana son otra historia. Si vienes un sábado o domingo, llega entre las 8:00 y las 9:00: esa es la ventana tranquila antes de que lleguen los grupos turísticos. Las multitudes aumentan de forma constante y alcanzan su punto máximo entre las 10:00 y las 17:00, con shuttles abarrotados y filas lentas en las escaleras del interior.
+Los fines de semana son otra historia. Si vienes un sábado o domingo, llega entre las 8:00 y las 9:00: esa es la ventana tranquila antes de que lleguen los grupos turísticos. El número de visitantes aumenta de forma constante y la mayor afluencia se registra desde las 10:00 hasta bien entrada la tarde, con los shuttles abarrotados y filas que avanzan lentamente en las escaleras del interior.
 
 De primavera a otoño es la temporada más práctica; las fuertes nevadas pueden cerrar la parte alta del valle en invierno, así que conviene confirmar las condiciones antes de hacer el viaje si visitas fuera del verano.
 

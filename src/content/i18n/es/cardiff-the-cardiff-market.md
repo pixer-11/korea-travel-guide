@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-the-cardiff-market
-srcHash: '9b72436b25f5'
+srcHash: '53db85433d03'
 title: 'Mercado de Cardiff (Cardiff Market): guía de viaje (4.5★)'
 description: En pleno centro de Cardiff, entre St Mary Street y Trinity Street y a unos cinco minutos a pie del castillo, se encuentra el mercado cubierto victoriano de la ciudad. Con una valoración de 4.5★ (6,678 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: 'Entre St Mary Street y Trinity Street, en pleno centro de Cardiff y a unos cinco minutos a pie del castillo, se alza el mercado cubierto victoriano de la ciudad (Cardiff Market). Abre de lunes a sábado, de 8am a 5pm, y cierra los domingos. Calcule entre 45 minutos y una hora de visita y vaya con hambre: los puestos de comida son el principal reclamo.'
@@ -28,7 +28,7 @@ No espere un rincón tranquilo. Se trata de uno de los lugares con más reseñas
 
 ## Qué ofrecen sus pasillos
 
-Su gracia está precisamente en la mezcla. La comida convive con la ferretería, y ambas comparten planta con puestos de artículos de segunda mano. La descripción editorial no exagera cuando habla de una gran variedad de comerciantes y puestos de comida repartidos en dos niveles.
+Su gracia está precisamente en la mezcla. La comida convive con la ferretería, y ambas comparten planta con puestos de artículos de segunda mano. Los comerciantes y los puestos de comida se reparten entre las dos plantas.
 
 En una visita cualquiera, esto es lo que cabe esperar:
 

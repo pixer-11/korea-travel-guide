@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: belfast-peace-wall-belfast
-srcHash: 'e16e48886948'
+srcHash: 'aad454491793'
 title: 'Muro de la Paz: guía de viaje de Belfast (4.5★)'
 description: 'El Muro de la Paz de Belfast recorre Cupar Way, en el oeste de la ciudad, entre Shankill Road y Falls Road, y su horario indicado es de 7am a 7pm todos los días. 4.5★ (4,007 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Muro de la Paz (Peace Wall) de Belfast se extiende a lo largo de Cupar Way, en el oeste de la ciudad, entre Shankill Road y Falls Road. Su horario indicado es de 7am a 7pm todos los días. Entre semana, la zona está más tranquila de 7am a 9am y de 6pm a 7pm, y más concurrida de 12pm a 1pm. El fin de semana, en cambio, conviene evitar la franja de 11am a 5pm, cuando los recorridos en taxi llegan uno detrás de otro. Calcule entre 30 y 45 minutos de visita y, si desea dejar un mensaje, lleve su propio rotulador.
@@ -34,7 +34,7 @@ Varias de las puertas que forman parte de esta red de separación aún se cierra
 
 ## Lleve un rotulador: firmar el muro
 
-La reseña editorial lo describe como «un depósito de arte y mensajes», y cualquiera puede contribuir a él. Escribir en el muro es lo que se espera del visitante y, para muchos, el motivo principal del viaje.
+Puede dejar su propio mensaje. Escribir en el muro es lo que se espera del visitante y, para muchos, el motivo principal del viaje.
 
 - **Lleve su propio rotulador.** Sobre el acero pintado, lo mejor es un rotulador permanente de punta gruesa. No cuente con poder comprarlo en los alrededores.
 - **Busque un hueco libre.** La parte baja suele estar saturada, así que conviene recorrer los tramos menos concurridos.

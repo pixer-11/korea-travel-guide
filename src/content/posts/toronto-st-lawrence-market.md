@@ -62,7 +62,7 @@ Order the peameal bacon sandwich first. It is Toronto's signature sandwich: thic
 
 The building is a long red-brick hall at the corner of Front and Jarvis. Its centre section dates to the 1840s, when it was Toronto's city hall. The old council chamber upstairs now holds the Market Gallery, the City of Toronto's small exhibition space on the city's past.
 
-Inside, the floor is laid out as rows of permanent stalls under a high roof. The editorial summary counts more than 100 vendors, mostly bakers, butchers, fishmongers, cheese counters and specialty grocers. It is one of the most-reviewed food markets in Canada and consistently well rated, so expect company.
+Inside, the floor is laid out as rows of permanent stalls under a high roof. There are more than 100 vendors, mostly bakers, butchers, fishmongers, cheese counters and specialty grocers. It is one of the most-reviewed food markets in Canada and consistently well rated, so expect company.
 
 ## Two floors, two moods
 

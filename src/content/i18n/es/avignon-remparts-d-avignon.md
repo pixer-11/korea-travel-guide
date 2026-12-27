@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: avignon-remparts-d-avignon
-srcHash: '7a42d9d7a1c2'
+srcHash: '2538a43a5698'
 title: 'Murallas de Aviñón (Remparts d''Avignon): guía de viaje (4.5★)'
 description: Las murallas de Aviñón, levantadas en piedra en el siglo XIV, rodean el casco antiguo de la ciudad. Tienen una valoración de 4.5★ (526 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Las murallas de Aviñón (Remparts d'Avignon) son el cerco de piedra del siglo XIV que rodea el casco antiguo. Se extienden a lo largo de unos 4.3 km y en su recorrido se abren puertas como la Porte de la République, situada justo frente a la estación de Avignon-Centre. Desde la calle pueden contemplarse a cualquier hora. El acceso figura de lunes a sábado, de 9am a 6pm, y los domingos permanece cerrado. El mejor tramo para recorrer a pie es el que va del Pont Saint-Bénézet al Rocher des Doms, sobre el Ródano.
@@ -43,7 +43,7 @@ Algunas puertas se ensancharon o se abrieron en siglos posteriores para dar paso
 
 La mayor parte del recorrido no puede transitarse por lo alto. El tramo que todos buscan es el corto sector próximo al Pont Saint-Bénézet, el medio puente de la canción infantil *Sur le pont d'Avignon*. Allí la muralla asciende hacia el Rocher des Doms, el promontorio rocoso que se alza junto al Palacio de los Papas.
 
-Desde arriba se disfruta de la vista que promete la reseña editorial. A sus pies se extiende el ancho cauce del Ródano, y los cuatro arcos que se conservan del puente se interrumpen en mitad del río. En la otra orilla se divisan la isla de la Barthelasse (Île de la Barthelasse) y la torre de Felipe el Hermoso (tour Philippe le Bel), en Villeneuve-lès-Avignon. Las escaleras son estrechas e irregulares, así que reserve entre 20 y 30 minutos para este tramo.
+La vista que se disfruta desde aquí arriba es la razón para subir. A sus pies se extiende el ancho cauce del Ródano, y los cuatro arcos que se conservan del puente se interrumpen en mitad del río. En la otra orilla se divisan la isla de la Barthelasse (Île de la Barthelasse) y la torre de Felipe el Hermoso (tour Philippe le Bel), en Villeneuve-lès-Avignon. Las escaleras son estrechas e irregulares, así que reserve entre 20 y 30 minutos para este tramo.
 
 ## Cómo llegar a la muralla
 

@@ -93,7 +93,7 @@ The Sunshine Coast Hinterland Great Walk also passes through the park. Day walke
 
 ## The rock pools above a 90-metre drop
 
-Kondalilla is unusual because the swimming happens at the top. Skene Creek pools in shallow sandstone basins just upstream of where it plunges roughly 90 metres into the valley. The editorial description mentions both a swimming hole and a lower rock pool. On a warm afternoon these are where most visitors end up.
+Kondalilla is unusual because the swimming happens at the top. Skene Creek pools in shallow sandstone basins just upstream of where it plunges roughly 90 metres into the valley. On a warm afternoon these are where most visitors end up.
 
 The setting is the danger. The rock near the lip is smooth, often wet and slippery with algae. People have been seriously injured and killed after going beyond the fences and signs. Swim only in the marked pool areas and never wade toward the edge. Keep children within arm's reach.
 

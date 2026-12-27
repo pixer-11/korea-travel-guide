@@ -1,6 +1,6 @@
 ---
 title: 'Tlos Ruins: Fethiye Travel Guide (4.6★)'
-description: Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye, near Saklıkent Gorge, open daily 8:30am–7:30pm. 4.6★ (5,026 reviews). What visitors say, hours, and tips.
+description: Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye, near Saklıkent Gorge, open daily from 8:30am. 4.6★ (5,026 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Fethiye
 category: attraction
@@ -19,36 +19,24 @@ gallery: []
 place:
   id: ChIJv6N-xYNNwBQRJwP5Obd_7Ag
   name: Tlos Ruins
-  address: 'Yakaköy, Saklıkent Yolu, 48850 Fethiye/Muğla, Türkiye'
+  address: Yakaköy, Saklıkent Yolu, 48850 Fethiye/Muğla, Türkiye
   rating: 4.6
   userRatingsTotal: 5026
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=643029271735501607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=643029271735501607&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.5542339
   lng: 29.420206000000004
   phone: +90 252 614 11 50
-  openingHours:
-    - 'Monday: 8:30 AM – 7:30 PM'
-    - 'Tuesday: 8:30 AM – 7:30 PM'
-    - 'Wednesday: 8:30 AM – 7:30 PM'
-    - 'Thursday: 8:30 AM – 7:30 PM'
-    - 'Friday: 8:30 AM – 7:30 PM'
-    - 'Saturday: 8:30 AM – 7:30 PM'
-    - 'Sunday: 8:30 AM – 7:30 PM'
+  hoursOmitted: 'closing time changes with the season: 7:30 PM in summer, 5:30 PM in winter'
 tags:
   - fethiye
   - museum
-quickAnswer: >-
-  Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye,
-  near Saklıkent Gorge, open daily 8:30am–7:30pm. Budget 1.5–2 hours to see the
-  rock-face tombs, Roman theatre, and acropolis with views over the Xanthos
-  Valley. Go early morning or after 5pm to avoid the heat and tour-bus crowds.
+quickAnswer: Tlos is a sprawling Lycian hilltop city about 45 minutes inland from Fethiye, near Saklıkent Gorge. It opens at 8:30am every day and closes at 7:30pm in summer but 5:30pm in winter. Budget 1.5–2 hours to see the rock-face tombs, Roman theatre, and acropolis with views over the Xanthos Valley. In summer, go early in the morning or after 5pm to avoid the heat and the tour buses.
 faq:
   - q: How long should I spend at Tlos Ruins?
     a: Plan for 1.5 to 2 hours to walk from the entrance up to the acropolis and back down, more if you linger at the theatre or take photos at the rock tombs.
   - q: What are the opening hours?
-    a: Tlos is open daily from 8:30am to 7:30pm year-round. Arriving in the first couple of hours after opening or the last two before closing avoids both heat and crowds.
+    a: Tlos opens at 8:30am every day. It closes at 7:30pm in summer and at 5:30pm in winter. Arriving in the first couple of hours after opening or the last two before closing avoids both heat and crowds.
   - q: How do I get to Tlos from Fethiye without a car?
     a: A dolmuş (local minibus) toward Kınık or Seydikemer gets you close, but connections are infrequent. A rental car, taxi, or an organized day tour combining Tlos with Saklıkent Gorge is more reliable.
   - q: Can I visit Tlos and Saklıkent Gorge in one day?
@@ -57,7 +45,7 @@ faq:
     a: Shade is limited, especially near the acropolis, and there's no shop past the entrance kiosk, so bring water, a hat, and sun protection.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-27'
 ---
 
 You spot Tlos long before you reach it. The rock tombs cut into the cliff face above Yakaköy village look like doorways for giants, carved into limestone that glows orange in low light. This is one of the oldest and largest cities in ancient Lycia, and it still feels vast once you're inside.
@@ -101,11 +89,11 @@ Tlos draws steady numbers of visitors, especially as a stop on inland day tours 
 - **Bring cash for the entrance fee.** Small ticket booths at rural Turkish heritage sites don't always have reliable card machines.
 - **Wear real walking shoes.** The path to the acropolis is uneven, loose gravel in places, and there's minimal shade.
 - **Carry more water than you think you need.** There's no shop once you're past the entrance kiosk.
-- **Don't skip the stadium and bath ruins near the entrance**, many visitors head straight up to the tombs and fortress and miss these lower-level structures entirely.
+- **Don't skip the stadium and bath ruins near the entrance.** Many visitors head straight up to the tombs and fortress and miss these lower-level structures entirely.
 - **Combine it with Saklıkent Gorge** in the same trip; locals treat the two as a natural half-day loop rather than separate excursions.
 
 ## Nearby, if you have more time
 
-Beyond Saklıkent, the ancient sites of Xanthos and Letoon lie within a similar radius and form part of the same UNESCO-listed Lycian heritage area. If you're building an inland day from Fethiye, Tlos works well as a first or last stop bookending the gorge.
+Beyond Saklıkent, the ancient sites of Xanthos and Letoon lie within a similar radius and share a UNESCO World Heritage listing. If you're building an inland day from Fethiye, Tlos works well as a first or last stop bookending the gorge.
 
 Pack sturdy shoes, sun protection, and a full water bottle, and treat the visit as a proper hike through history rather than a quick photo stop.

@@ -81,7 +81,7 @@ Sir Horace Jones designed the present structure in 1881. He is the same architec
 
 The market sits on the centre of Roman London. Beneath your feet lay the forum and basilica of Londinium, the largest Roman building north of the Alps. The name comes later, from a lead-roofed mansion on the site in the 14th century. That hall became a trading place for poultry, game and cheese.
 
-Victorian traders sold meat and fowl from these same arcades. Today the editorial description is more modest: clothing and accessory shops, plus restaurants and bars. It is one of the most-reviewed sights in the Square Mile, and it is consistently well rated. Expect company. This is a well-trodden stop, not a secret.
+Victorian traders sold meat and fowl from these same arcades. Today the line-up is more modest: clothing and accessory shops, plus restaurants and bars. It is one of the most-reviewed sights in the Square Mile, and it is consistently well rated. Expect company. This is a well-trodden stop, not a secret.
 
 Film fans know it as Diagon Alley. The market stood in for the wizarding street in *Harry Potter and the Philosopher's Stone*. A blue door in Bull's Head Passage, just off the market, played the entrance to the Leaky Cauldron.
 

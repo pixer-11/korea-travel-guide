@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-vandusen-botanical-garden
-srcHash: 'b224102577d3'
+srcHash: '96ae05defccc'
 title: 'Jardín Botánico VanDusen: guía de viaje de Vancouver (4.7★)'
 description: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Queda a unos 15–20 minutos a pie de la estación Oakridge–41st Avenue de la Canada Line, y el autobús de Oak Street para justo al lado. Tiene una valoración de 4.7★ (13,989 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Jardín Botánico VanDusen se encuentra en 5251 Oak St, en el barrio de Shaughnessy (Vancouver). Se llega en unos 15–20 minutos a pie desde la estación Oakridge–41st Avenue de la Canada Line, aunque el autobús de Oak Street para justo al lado. Abre todos los días de 10am a 2pm. Lo más tranquilo suele ser ir entre semana de 10am a 11am. Conviene evitar los fines de semana entre las 11am y las 2pm, cuando se registra la mayor afluencia.
@@ -22,7 +22,7 @@ faq:
 
 Estos terrenos no siempre fueron un jardín. Antes formaban parte del campo de golf de Shaughnessy. Los vecinos se movilizaron para impedir que se urbanizaran, y en 1975 abrió sus puertas el jardín. Su pasado todavía se aprecia en el propio paisaje. Hay amplias praderas onduladas, y algunos estanques ocupan quizá el lugar de los antiguos obstáculos de agua. Además, los senderos tienen espacio para serpentear en lugar de avanzar en línea recta.
 
-Hoy ocupa unas 22 hectáreas en la esquina de Oak Street con West 37th Avenue. Las plantaciones se agrupan por regiones y temas, de modo que en un solo recorrido y en pocos minutos se pasa de los rododendros del Himalaya a un bosquecillo de especies autóctonas del Pacífico Noroeste. El resumen de Google refleja bien esta variedad: vegetación siempre cambiante, flores e instalaciones artísticas, además de un restaurante de alta cocina y una cafetería informal.
+Hoy ocupa unas 22 hectáreas en la esquina de Oak Street con West 37th Avenue. Las plantaciones se agrupan por regiones y temas, de modo que en un solo recorrido y en pocos minutos se pasa de los rododendros del Himalaya a un bosquecillo de especies autóctonas del Pacífico Noroeste. Las flores y las instalaciones artísticas cambian a lo largo del año, y se puede comer en el propio jardín.
 
 ## Cómo aprovechar un horario de cuatro horas
 

@@ -60,7 +60,7 @@ The figure isn't painted or carved. The Nazca people, who flourished here roughl
 
 ## Why so few people pin this spot
 
-Google's listing puts the Spider on the PE-1S and calls it open 24 hours. That's true only in the sense that open desert has no gate. Walking on the geoglyphs is prohibited, and from the roadside the figure is invisible: the drawings only make sense from above.
+The Spider lies off the PE-1S highway, in open desert with no gate. Walking on the geoglyphs is prohibited, and from the roadside the figure is invisible: the drawings only make sense from above.
 
 So the pin collects few reviews, even though the Spider sits on the standard flight circuit. Almost everyone who sees it is in a plane seat, not standing on this stretch of highway. For a figure this well known, it's a quiet entry in Nazca's listings.
 

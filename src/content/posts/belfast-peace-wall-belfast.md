@@ -117,7 +117,7 @@ Several of the gates in the interface network are still closed at night. That's 
 
 ## Bring a marker: signing the wall
 
-What the editorial summary calls "a repository for art & messages" is something you can add to. Writing on the wall is expected, and it's the reason many people come.
+You can add a message of your own. Writing on the wall is expected, and it's the reason many people come.
 
 - **Bring your own pen.** A thick permanent marker works best on the painted steel. Don't count on buying one nearby.
 - **Find clear space.** Low down is usually packed, so look along the less crowded stretches.

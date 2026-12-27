@@ -76,7 +76,7 @@ The building fell into poor repair in the late 20th century. It was rescued by t
 
 ## Ceilidh nights under the steeple
 
-The editorial description puts ceilidhs alongside concerts, weddings and receptions, and that sets this place apart from a museum church. A ceilidh is a Scottish social dance night. A live band plays and a caller shouts out the steps for reels and jigs like the Gay Gordons or Strip the Willow, so beginners can keep up.
+Ceilidhs are held here alongside concerts, weddings and receptions, and that sets this place apart from a museum church. A ceilidh is a Scottish social dance night. A live band plays and a caller shouts out the steps for reels and jigs like the Gay Gordons or Strip the Willow, so beginners can keep up.
 
 A few things to know if you go:
 

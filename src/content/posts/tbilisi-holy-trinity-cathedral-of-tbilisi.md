@@ -78,7 +78,7 @@ Allow 20–30 minutes for the walk, and expect it to be steep. Taxis and ride-ha
 
 ## Inside the walls
 
-The complex is bigger than a single church. The editorial summary describes it as a full religious compound: the cathedral, a free-standing bell tower, a monastery and a seminary. All of it sits inside walled grounds laid out with gardens, paths and fountains.
+The complex is bigger than a single church. It's a full religious compound, with the cathedral, a free-standing bell tower, a monastery and a seminary. All of it sits inside walled grounds laid out with gardens, paths and fountains.
 
 You climb a broad flight of steps to reach the cathedral. The exterior is pale stone with the carved detail typical of Georgian church facades, and the central dome sits on a tall drum. Inside, the main space is open and very high. Icons and candle stands fill it, and nothing like rows of pews breaks up the floor.
 

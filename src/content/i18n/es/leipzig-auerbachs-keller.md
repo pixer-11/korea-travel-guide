@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leipzig-auerbachs-keller
-srcHash: '36d678818579'
+srcHash: '5bff56e3e671'
 title: 'Auerbachs Keller: dónde comer en Leipzig (4.4★)'
 description: 'Bajo el pasaje Mädler-Passage, en la Grimmaische Straße y a pocos pasos del Markt, se encuentra Auerbachs Keller, restaurante sajón en una bodega del centro de Leipzig. 4.4★ (10,164 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Leipzig, a pocos pasos del Markt, Auerbachs Keller ocupa una bodega bajo el pasaje Mädler-Passage, en la Grimmaische Straße, y sirve cocina sajona. Su mayor fama le viene de ser la taberna que Goethe incluyó en el Fausto. Si busca una mesa tranquila, lo ideal es ir entre semana de 9pm a 11pm. Conviene evitar los fines de semana entre las 12pm y las 8pm, y no olvide que los martes y los miércoles no abre hasta las 5pm.
@@ -34,7 +34,7 @@ La leyenda impregna todo el edificio. En las salas históricas cuelgan antiguos 
 
 ## Las salas subterráneas
 
-Más que una única sala, la bodega reúne varias estancias de épocas distintas. La principal y más amplia, el Großer Keller, tiene techos abovedados y abundante madera labrada. A ella se refiere la descripción editorial cuando habla de una «bodega tradicional ornamentada». Allí acaban sentados casi todos los clientes sin reserva y los grupos grandes.
+Más que una única sala, la bodega reúne varias estancias de épocas distintas. La principal y más amplia, el Großer Keller, tiene techos abovedados y abundante madera labrada. Allí acaban sentados casi todos los clientes sin reserva y los grupos grandes.
 
 Las salas históricas, más antiguas, son de menor tamaño, y muchos comensales se acercan a verlas al terminar de comer. Sus nombres ya revelan su temática:
 

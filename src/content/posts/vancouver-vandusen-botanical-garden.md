@@ -69,7 +69,7 @@ draft: false
 
 VanDusen was not always a garden. The land was once part of the Shaughnessy Golf Course. Residents campaigned to keep it from becoming housing, and the garden opened in 1975. That history shows in the ground itself: long, rolling lawns, ponds where water hazards might have been, and room for paths to wander instead of marching in straight lines.
 
-Today it covers roughly 55 acres at the corner of Oak Street and West 37th Avenue. The plantings are arranged by region and theme, so a single loop can take you from Himalayan rhododendrons to a stand of Pacific Northwest natives in a few minutes. Google's summary sums up the mix: ever-changing greenery, flowers and art installations, plus fine dining and a casual café.
+Today it covers roughly 55 acres at the corner of Oak Street and West 37th Avenue. The plantings are arranged by region and theme, so a single loop can take you from Himalayan rhododendrons to a stand of Pacific Northwest natives in a few minutes. Flowers and art installations change through the year, and you can eat on site.
 
 ## Working with a four-hour window
 

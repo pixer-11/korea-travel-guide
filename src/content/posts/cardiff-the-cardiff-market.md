@@ -70,7 +70,7 @@ This is no quiet backwater. It is one of the most-reviewed places in the city ce
 
 ## What Fills the Aisles
 
-The mix is the point. Food sits next to hardware, and both share a floor with stalls selling secondhand goods. The editorial description is accurate: an array of merchants and food stalls spread over two levels.
+The mix is the point. Food sits next to hardware, and both share a floor with stalls selling secondhand goods. Merchants and food stalls are spread over both levels.
 
 What you can expect to find on a typical visit:
 

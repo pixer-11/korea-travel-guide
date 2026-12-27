@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: gyeongju-yangdong-folk-village
-srcHash: 'bf4edc2edd98'
+srcHash: 'd147563348e7'
 title: 'Aldea Folclórica de Yangdong: Guía de Viaje de Gyeongju (4.1★)'
-description: 'La Aldea Folclórica de Yangdong es una aldea de clanes de 500 años de antigüedad, aún habitada, situada a unos 16 km al noreste de Gyeongju, abierta todos los días de 9am a 5pm. 4.1★ (3.314 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'La Aldea Folclórica de Yangdong es una aldea de clanes de 500 años de antigüedad, aún habitada, situada a unos 16 km al noreste de Gyeongju, abierta todos los días de 9am a 5pm. Calcula entre 2 y 3 horas para recorrer los senderos de la cresta entre las casas de campo con techo de paja y las mansiones yangban de tejas. Si puedes, ve un día de semana por la mañana: los autobuses turísticos suelen llegar a partir de primera hora de la tarde.'
+description: 'La Aldea Folclórica de Yangdong es una aldea de clanes de 500 años de antigüedad, aún habitada, situada a unos 16 km al noreste de Gyeongju, abierta todos los días a partir de las 9am. 4.1★ (3.314 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'La Aldea Folclórica de Yangdong es una aldea de clanes de 500 años de antigüedad, aún habitada, situada a unos 16 km al noreste de Gyeongju. Abre todos los días a las 9am y las entradas se venden hasta las 6pm de abril a septiembre y hasta las 5pm de octubre a marzo. Calcula entre 2 y 3 horas para recorrer los senderos de la cresta entre las casas de campo con techo de paja y las mansiones yangban de tejas. Si puedes, ve un día de semana por la mañana: los autobuses turísticos suelen llegar a partir de primera hora de la tarde.'
 faq:
   - q: ¿Cómo llego a la Aldea Folclórica de Yangdong sin coche?
     a: Toma un autobús local desde la terminal de autobuses interurbanos de Gyeongju (revisa los horarios el día anterior, ya que el servicio es poco frecuente) o un taxi, que tarda unos 25-30 minutos desde el centro de Gyeongju.
   - q: ¿Cuánto tiempo debería pasar en Yangdong?
     a: Calcula entre 2 y 3 horas para recorrer los senderos principales de la cresta y ver las casas clave como Gwangajeong y Hyangdan. Añade tiempo extra si lo combinas con el cercano Oksan Seowon.
   - q: ¿Cuál es el horario de apertura?
-    a: La aldea está abierta todos los días de 9am a 5pm, durante todo el año. Intenta llegar a media mañana para evitar las multitudes más densas de autobuses turísticos por la tarde.
+    a: La aldea abre a las 9am todos los días del año. Las entradas se venden hasta las 6pm de abril a septiembre y hasta las 5pm de octubre a marzo. La aldea cierra una hora después de que termine la venta de entradas. Intenta llegar a media mañana para evitar las multitudes más densas de autobuses turísticos por la tarde.
   - q: ¿Es gratuita la entrada a la Aldea Folclórica de Yangdong?
     a: No, hay una pequeña tarifa de entrada en la puerta. Lleva efectivo, ya que el pago con tarjeta no siempre es fiable en la taquilla rural.
   - q: ¿Se puede entrar en las casas?
@@ -36,7 +36,7 @@ Algunos visitantes lo combinan con Oksan Seowon, una academia confuciana a poca 
 
 ## Lo que realmente verás
 
-La aldea sube por una loma baja con forma del carácter chino para "montaña" o "colina", según la ladera desde la que se mire. Esa disposición coloca en lo alto los grandes hanok de tejas pertenecientes a familias yangban (aristocráticas), mientras que las casas de techo de paja de sirvientes y arrendatarios se encuentran más abajo.
+La aldea se extiende por varias crestas y los valles que las separan, con una disposición que suele compararse con la forma del carácter chino 勿. Esa disposición coloca en lo alto los grandes hanok de tejas pertenecientes a familias yangban (aristocráticas), mientras que las casas de techo de paja de sirvientes y arrendatarios se encuentran más abajo.
 
 Estructuras clave que buscar:
 
@@ -49,7 +49,7 @@ Los caminos son de tierra y gravilla sin pavimentar, con pendientes en algunos t
 
 ## Cuándo ir
 
-La aldea mantiene un horario diurno regular; conviene revisar los horarios de apertura vigentes antes de salir. La primavera (abril-mayo) y el otoño (octubre-noviembre) son las estaciones más agradables, con temperaturas suaves y buena luz para los techos de paja y los arrozales de abajo.
+La aldea abre todos los días a las 9am. Las últimas entradas se venden a las 6pm de abril a septiembre y a las 5pm de octubre a marzo, y la aldea cierra una hora después. La primavera (abril-mayo) y el otoño (octubre-noviembre) son las estaciones más agradables, con temperaturas suaves y buena luz para los techos de paja y los arrozales de abajo.
 
 El verano trae calor y humedad con poca sombra en los senderos abiertos de la cresta. El invierno es tranquilo y austero —paja y caquis desnudos contra colinas grises—, aunque algunos interiores y caminos resultan menos agradables con el frío.
 

@@ -111,7 +111,7 @@ updatedDate: '2026-10-02'
 
 The scale hits you at the first railing. Model trains thread through Alpine passes, Scandinavian fjords, Venice, Monaco and a miniature Hamburg. Each layout sits at waist height behind low glass, so children and adults look down on it from the same angle.
 
-Twin brothers Frederik and Gerrit Braun opened it in 2001, and it is still growing. New sections keep being added, and the editorial summary fairly calls it "constantly expanding". The room lights cycle from day to night every few minutes. When it goes dark, thousands of tiny windows, streetlamps and car headlights switch on.
+Twin brothers Frederik and Gerrit Braun opened it in 2001, and it is still growing. New sections keep being added. The room lights cycle from day to night every few minutes. When it goes dark, thousands of tiny windows, streetlamps and car headlights switch on.
 
 Look for these:
 

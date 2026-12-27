@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-st-andrew-s-in-the-square
-srcHash: 'c9fbea819613'
+srcHash: '5061e2ecec10'
 title: 'St Andrew''s in the Square: guía de viaje de Glasgow (4.6★)'
 description: 'A pocos minutos a pie de Glasgow Cross, en la Merchant City, se alza St Andrew''s in the Square, una iglesia restaurada del siglo XVIII. 4.6★ (266 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos minutos a pie de Glasgow Cross, en plena Merchant City, se encuentra St Andrew's in the Square, una iglesia del siglo XVIII ya restaurada. Hoy funciona como centro cultural y acoge conciertos, ceilidhs y bodas. Abre de lunes a viernes de 10am–4pm y cierra los fines de semana. Lo más sensato, por tanto, es visitar el interior un día laborable durante el día y, si quiere oír la sala en acción, reservar entrada para alguno de sus eventos.
@@ -38,7 +38,7 @@ A finales del siglo XX el edificio se encontraba en mal estado. Lo salvó el Gla
 
 ## Noches de ceilidh bajo el campanario
 
-En la descripción editorial del lugar, los ceilidhs aparecen junto a los conciertos, las bodas y las recepciones, y eso es precisamente lo que distingue a este espacio de una iglesia convertida en museo. El ceilidh es una velada escocesa de baile social. Mientras una banda toca en directo, un animador va anunciando en voz alta los pasos de reels y jigs como el Gay Gordons o el Strip the Willow, para que los principiantes puedan seguir el ritmo.
+Aquí se celebran ceilidhs, además de conciertos, bodas y recepciones, y eso es precisamente lo que distingue a este espacio de una iglesia convertida en museo. El ceilidh es una velada escocesa de baile social. Mientras una banda toca en directo, un animador va anunciando en voz alta los pasos de reels y jigs como el Gay Gordons o el Strip the Willow, para que los principiantes puedan seguir el ritmo.
 
 Si decide asistir, tenga en cuenta lo siguiente:
 

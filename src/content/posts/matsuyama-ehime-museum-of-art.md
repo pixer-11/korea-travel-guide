@@ -61,7 +61,7 @@ draft: false
 
 The castle comes first here. Matsuyama Castle rises on its wooded hill right above, and the Ehime Museum of Art sits on the flat ground of Horinouchi Park below it. That ground was once the outer precinct of the castle, and the old stone-walled moats still run around it.
 
-This is Ehime Prefecture's main art museum, and it is well known in the city. The editorial summary calls it a place for Japanese and international art. It is also a working centre, with lectures and hands-on workshops in printmaking, woodworking and weaving.
+This is Ehime Prefecture's main art museum, and it is well known in the city. It shows both Japanese and international art. It is also a working centre, with lectures and hands-on workshops in printmaking, woodworking and weaving.
 
 ## What's on the walls, and in the studios
 

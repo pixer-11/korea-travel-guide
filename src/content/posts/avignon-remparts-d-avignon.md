@@ -82,7 +82,7 @@ Several gates were widened or added in later centuries for traffic. You'll notic
 
 You can't walk along the top of most of the circuit. The stretch everyone wants is the short section near the Pont Saint-Bénézet, the half-bridge from the nursery song *Sur le pont d'Avignon*. There the wall climbs towards the Rocher des Doms, the rocky outcrop beside the Palais des Papes.
 
-From up here you get the view the editorial summary promises. The Rhône spreads wide below you and the bridge's four surviving arches stop mid-river. Across the water sit the Île de la Barthelasse and the Philippe le Bel tower at Villeneuve-lès-Avignon. The stairs are narrow and uneven, so give yourself 20 to 30 minutes on this section.
+The view from up here is what you climb for. The Rhône spreads wide below you and the bridge's four surviving arches stop mid-river. Across the water sit the Île de la Barthelasse and the Philippe le Bel tower at Villeneuve-lès-Avignon. The stairs are narrow and uneven, so give yourself 20 to 30 minutes on this section.
 
 ## Getting to the walls
 

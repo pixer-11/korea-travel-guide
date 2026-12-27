@@ -72,7 +72,7 @@ It once stood on the old Market Place. In the 1970s it was raised up to make roo
 
 Inside you'll find low ceilings and heavy beams, with floors that tilt and creak the way old timber floors do. The rooms are small and spread over several levels, so climb the stairs before you decide the place is full.
 
-The editorial summary covers it: real ales and a menu of hearty pub grub. Expect British pub classics rather than anything elaborate. Prices are mid-range for the city centre. In fine weather, everyone heads for the tables out in Shambles Square, in the shadow of the cathedral.
+The bar pours real ales, and the menu is hearty pub grub. Expect British pub classics rather than anything elaborate. Prices are mid-range for the city centre. In fine weather, everyone heads for the tables out in Shambles Square, in the shadow of the cathedral.
 
 ## Ordering at the bar on Shambles Square
 

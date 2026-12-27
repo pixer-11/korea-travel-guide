@@ -79,7 +79,7 @@ That position makes it the easiest museum in town to fit in. You can step off a 
 
 ## What the Rooms Hold
 
-The museum is small, and that's a good thing. The editorial description covers it well: local history and natural history, with exhibits on sailing, whaling and seabirds. You move through a run of modest rooms rather than a big gallery hall. Most visitors finish in about an hour, or ninety minutes if they read every panel.
+The museum is small, and that's a good thing. It covers local history and natural history, with exhibits on sailing, whaling and seabirds. You move through a run of modest rooms rather than a big gallery hall. Most visitors finish in about an hour, or ninety minutes if they read every panel.
 
 Expect these threads:
 

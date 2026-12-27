@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matsuyama-ehime-museum-of-art
-srcHash: 'c4ed3ba0d8c8'
+srcHash: '20635e1760ca'
 title: 'Museo de Arte de Ehime: guía de viaje de Matsuyama (4.1★)'
 description: En pleno centro de Matsuyama, dentro del parque Horinouchi y al pie de la colina del castillo, se encuentra el Museo de Arte de Ehime, a pocos pasos de la parada de tranvía Minami-Horibata. Con 4.1★ (1,896 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: Al pie de la colina que corona el castillo de Matsuyama, en el parque Horinouchi (Horinouchi Park) del centro de la ciudad, se alza el Museo de Arte de Ehime (Ehime Museum of Art). La parada de tranvía Minami-Horibata queda a pocos minutos a pie. Su horario es de 9:40am–6pm. Por lo general cierra los lunes; ahora bien, el primer lunes de cada mes y los lunes festivos abre, y cierra en su lugar al día siguiente. Del 29 de diciembre al 3 de enero permanece cerrado. Calcule entre una y dos horas de visita. Después puede subir a pie hasta el castillo o tomar el tranvía hacia Dogo Onsen.
@@ -22,7 +22,7 @@ faq:
 
 Aquí el protagonismo es del castillo. Justo encima, sobre su colina arbolada, se yergue el castillo de Matsuyama, y en el terreno llano del parque Horinouchi, a sus pies, se asienta el Museo de Arte de Ehime. Ese terreno formó en su día el recinto exterior de la fortaleza, y todavía lo rodean los antiguos fosos con muros de piedra.
 
-Se trata del principal museo de arte de la prefectura de Ehime y goza de gran notoriedad en la ciudad. Según la reseña editorial, es un espacio dedicado al arte japonés e internacional. Además, funciona como un centro muy activo que organiza conferencias y talleres prácticos de grabado, carpintería y tejido.
+Se trata del principal museo de arte de la prefectura de Ehime y goza de gran notoriedad en la ciudad. Expone obras de arte tanto japonés como internacional. Además, funciona como un centro muy activo que organiza conferencias y talleres prácticos de grabado, carpintería y tejido.
 
 ## Qué cuelga de sus paredes y qué ocurre en sus talleres
 

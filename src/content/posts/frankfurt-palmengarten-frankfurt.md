@@ -24,28 +24,18 @@ gallery:
 place:
   id: ChIJxfLE2UUJvUcR5WlJbp2M1D0
   name: Palmengarten Frankfurt
-  address: 'Palmengarten der Stadt, Siesmayerstraße 63, 60323 Frankfurt am Main, Germany'
+  address: Palmengarten der Stadt, Siesmayerstraße 63, 60323 Frankfurt am Main, Germany
   rating: 4.7
   userRatingsTotal: 23847
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4455340539164322277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4455340539164322277&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 50.1232149
   lng: 8.6578301
   phone: +49 69 21233939
-  openingHours:
-    - 'Monday: 9:00 AM – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
   busyness:
     updated: 2026-10-02T00:00:00.000Z
     weekdayQuiet:
       - 9
-      - 18
     weekendQuiet:
       - 9
     weekendBusy:
@@ -53,43 +43,26 @@ place:
       - 13
       - 14
       - 15
-      - 16
-      - 17
     venueId: ven_3044314d3270624a6c5735526355764a555532454c66784a496843
+  hoursOmitted: ticket desks close at 7 PM March to October and 4 PM November to February
 tags:
   - frankfurt
   - hidden gem
-quickAnswer: >-
-  Palmengarten Frankfurt is a 19th-century botanical garden on Siesmayerstraße
-  in the Westend, a short walk from Westend U-Bahn station (U6, U7). On weekdays
-  it stays calm the whole time it's open, 9am to 7pm. On weekends, arrive at 9am
-  and skip 12pm to 6pm, when it's busiest.
+quickAnswer: Palmengarten Frankfurt is a 19th-century botanical garden on Siesmayerstraße in the Westend, a short walk from Westend U-Bahn station (U6, U7). The ticket desks open at 9am and close at 7pm from March to October, but at 4pm from November to February. Weekdays are calm all day. On weekends, come at 9am, before the busy stretch that starts at noon.
 faq:
   - q: When is the quietest time to visit the Palmengarten?
-    a: >-
-      On weekdays it stays quiet the whole time it's open, from 9am to 7pm. On
-      weekends it's calmest from 9am to 10am. Avoid 12pm to 6pm, the busiest
-      stretch.
+    a: On weekdays it stays quiet all day. On weekends it's calmest from 9am to 10am, and busiest from noon through the afternoon.
   - q: Which U-Bahn station is closest?
-    a: >-
-      Westend (U6, U7) is closest to the main entrance at Siesmayerstraße 63.
-      Bockenheimer Warte (U4, U6, U7) is also a short walk away.
+    a: Westend (U6, U7) is closest to the main entrance at Siesmayerstraße 63. Bockenheimer Warte (U4, U6, U7) is also a short walk away.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours to see the Palmenhaus, the Tropicarium and one
-      loop of the outdoor gardens.
+    a: Allow two to three hours to see the Palmenhaus, the Tropicarium and one loop of the outdoor gardens.
   - q: Is it worth visiting in winter?
-    a: >-
-      Yes, as long as you're coming for the glasshouses. The heated Palmenhaus
-      and Tropicarium are open year-round, from 9am to 7pm every day. The
-      outdoor beds are mostly dormant in winter.
+    a: 'Yes, as long as you''re coming for the glasshouses. The heated Palmenhaus and Tropicarium stay open in winter, but the day is shorter: from November to February the ticket desks close at 4pm and the glasshouses an hour later. The outdoor beds are mostly dormant.'
   - q: What is nearby?
-    a: >-
-      Grüneburgpark is directly to the north. The Senckenberg Natural History
-      Museum and Goethe University's Bockenheim area are a short walk south.
+    a: Grüneburgpark is directly to the north. The Senckenberg Natural History Museum and Goethe University's Bockenheim area are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-02'
+updatedDate: '2026-12-27'
 ---
 ## Glass, palms and a Duke's old collection
 
@@ -110,11 +83,11 @@ From the Hauptbahnhof, the U4 to Bockenheimer Warte takes only a few minutes. Gr
 
 ## Timing your visit
 
-The garden opens 9am to 7pm every day of the week, with no closing day. Weekdays are the easy choice: it stays quiet the whole time it's open, so you can come in the late afternoon and still have room on the paths.
+The ticket desks open at 9am every day. They close at 7pm from March to October and at 4pm from November to February, and the glasshouses shut an hour after that. The garden is closed only on 24 and 31 December. Weekdays are the easy choice: it stays quiet all day, so even in the afternoon you have room on the paths.
 
-Weekends work differently. It's calmest between 9am and 10am. Avoid arriving between 12pm and 6pm, when families and day-trippers fill the glasshouses and the narrow Tropicarium walkways back up.
+Weekends work differently. It's calmest between 9am and 10am. From noon on, families and day-trippers fill the glasshouses and the narrow Tropicarium walkways back up.
 
-Allow two to three hours to see the main houses and walk one outdoor loop. Late spring brings flowering beds and the rose garden. In winter the heated houses are the main draw and the outdoor sections are bare.
+Allow two to three hours to see the main houses and walk one outdoor loop. Late spring brings flowering beds and the rose garden. In winter the heated houses are the main draw and the outdoor sections are bare. During the Winterlichter light show in December and early January, day tickets stop early in the afternoon and the evening needs its own ticket.
 
 ## How the Palmengarten works on the ground
 
@@ -124,4 +97,4 @@ This garden is popular with Frankfurt families, so plan around the crowds rather
 - **Check prices and events online.** Current admission is listed on the official Palmengarten website and at the ticket desk. The site also lists the seasonal orchid and flower shows, which bring in more visitors on the days they run.
 - **Stay on the paths.** The beds are labelled scientific plantings, not picnic lawns. Staff ask visitors to keep off the beds, and will let you know if you step off the path.
 - **Dress in layers.** The tropical houses are hot and humid. You'll want to take a jacket off inside and put it back on outside.
-- **Leave by the far gate.** Exit on the northern side and you can walk straight into Grüneburgpark. It's a good way to end the visit without heading back through the main entrance.
+- **Stay on after the desks close.** The turnstiles let you out in the evening, so you can linger in the outdoor gardens once the glasshouses have shut. Everyone has to be out by 11pm. Event evenings such as Winterlichter have their own rules.

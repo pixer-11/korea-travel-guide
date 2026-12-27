@@ -79,7 +79,7 @@ King Levan himself is buried here. The church was both the palace chapel and a d
 
 ## Up through the tower museum
 
-The tower next to the church is the other half of the visit. Google's summary calls it the bell tower, and it doubles as the royal tower of the old citadel. Its floors now hold a modest museum.
+The tower next to the church is the other half of the visit. It is the bell tower, and it doubles as the royal tower of the old citadel. Its floors now hold a modest museum.
 
 What you will find inside:
 

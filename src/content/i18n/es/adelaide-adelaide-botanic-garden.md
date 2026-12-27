@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: adelaide-adelaide-botanic-garden
-srcHash: 'cd7656d0ee36'
+srcHash: 'fab8f60b0678'
 title: 'Jardín Botánico de Adelaida: guía de viaje (4.7★)'
 description: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico, a pocos minutos a pie o en tranvía de Rundle Mall. Con 4.7★ (10,832 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico (Adelaide Botanic Garden), al que se llega desde Rundle Mall con un breve trayecto en tranvía o dando un paseo. Conviene reservarle entre dos y tres horas para conocer la Casa de las Palmeras, el Conservatorio del Bicentenario, el pino de Wollemi y el Museo de Botánica Económica. Como el horario de apertura de las puertas varía según la estación, le recomendamos consultar la web oficial antes de ir.
+quickAnswer: En el extremo oriental del centro de Adelaida, sobre North Terrace, se encuentra el Jardín Botánico (Adelaide Botanic Garden), al que se llega desde Rundle Mall con un breve trayecto en tranvía o dando un paseo. Conviene reservarle entre dos y tres horas para conocer la Casa de las Palmeras, el Conservatorio del Bicentenario, el pino de Wollemi y el Museo de Botánica Económica. Abre todos los días del año, a las 7:15 entre semana y a las 9:00 los fines de semana. Cierra a las 18:30 de octubre a marzo y a las 17:30 de abril a septiembre.
 faq:
   - q: ¿Cómo se llega al Jardín Botánico de Adelaida?
     a: La entrada principal está en el extremo oriental de North Terrace, cerca de Botanic Road. Puede tomar el tranvía urbano que recorre North Terrace y bajarse en la parada Botanic Garden, subir al autobús gratuito City Connector o caminar unos 20 minutos desde la estación de ferrocarril de Adelaida.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: En dos o tres horas se pueden ver la Casa de las Palmeras, el Conservatorio del Bicentenario, el Pabellón del Nenúfar y el Museo de Botánica Económica. Si además quiere visitar el Zoo de Adelaida o el vecino Centro Nacional del Vino, añada otra media jornada.
   - q: ¿Cuál es el horario de apertura?
-    a: Varía según la estación y las horas de luz, por lo que le recomendamos consultar la web oficial de los Jardines Botánicos de Australia Meridional el mismo día de la visita.
+    a: Las puertas se abren todos los días del año, a las 7:15 entre semana y a las 9:00 los fines de semana y festivos. Se cierran a las 18:30 de octubre a marzo y a las 17:30 de abril a septiembre.
   - q: ¿Qué no hay que perderse?
     a: La selva tropical cubierta del Conservatorio del Bicentenario, la Casa de las Palmeras de 1877, el pino de Wollemi y el Museo Santos de Botánica Económica, el último museo de su clase que queda en el mundo.
   - q: ¿Se puede llevar comida para hacer un pícnic?
@@ -48,15 +48,15 @@ Algunos consejos para la visita:
 - En las tardes calurosas de verano apenas hay dónde resguardarse del sol, así que es mejor ir por la mañana o cuando el calor remita.
 - El equipo del jardín organiza visitas guiadas que salen del Pabellón Schomburgk (Schomburgk Pavilion), en el lado de Hackney Road. Los horarios se publican en internet.
 
-Las horas de apertura y cierre dependen de la luz natural y cambian a lo largo del año. En lugar de dar por hecho que las puertas permanecen abiertas hasta el anochecer, compruébelas el mismo día de la visita.
+En verano, las puertas se cierran antes de que anochezca. El cierre es a las 18:30 de octubre a marzo y a las 17:30 de abril a septiembre. Las puertas se abren a las 7:15 entre semana y a las 9:00 los fines de semana y festivos.
 
 ## Qué hay justo al lado
 
 Con el jardín empieza el cinturón de parques de Adelaida, de modo que puede seguir caminando hasta la siguiente parada:
 
-- **El Zoo de Adelaida (Adelaide Zoo)**: se llega por Plane Tree Drive, en el borde norte, y fue el hogar de los pandas gigantes hasta 2024
+- **El Zoo de Adelaida (Adelaide Zoo)**: se llega por Plane Tree Drive, en el borde norte, y es el hogar de los pandas gigantes Xing Qiu y Yi Lan
 - **El Centro Nacional del Vino de Australia (National Wine Centre of Australia)**: se sitúa en la esquina oriental, sobre Hackney Road, y ofrece catas de vinos de las regiones de Australia Meridional
 - **La Galería de Arte de Australia Meridional (Art Gallery of South Australia)** y el **Museo de Australia Meridional (South Australian Museum)**: se encuentran a pocos minutos hacia el oeste por North Terrace
 - **Botanic Park**: esta gran pradera abierta al norte acoge cada mes de marzo el festival WOMADelaide
 
-Si piensa combinar el jardín con el zoo o con la galería, reserve media jornada completa y empiece por los invernaderos.
+Si piensa combinar el jardín con la galería, reserve media jornada completa y empiece por los invernaderos. Para el zoo hace falta otra media jornada.

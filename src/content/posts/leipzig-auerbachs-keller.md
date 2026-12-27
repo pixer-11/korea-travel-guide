@@ -128,7 +128,7 @@ The legend shows up all over the building. Old paintings of the barrel ride hang
 
 ## The Rooms Below
 
-The cellar is several rooms of different ages, not one hall. The big main room, the Großer Keller, has vaulted ceilings and a lot of decorated woodwork. That room is what the editorial description means by an "ornate traditional cellar". Most walk-in guests and larger groups end up here.
+The cellar is several rooms of different ages, not one hall. The big main room, the Großer Keller, has vaulted ceilings and a lot of decorated woodwork. Most walk-in guests and larger groups end up here.
 
 The older historic rooms are smaller. Many people walk to them after the meal just to look. Their names tell you what they are about:
 

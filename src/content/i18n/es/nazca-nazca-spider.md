@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nazca-nazca-spider
-srcHash: '3ffec41fc3f4'
+srcHash: 'c7815409106b'
 title: 'La Araña de Nazca: guía de viaje'
 description: La Araña es uno de los geoglifos de las Líneas de Nazca y se encuentra en pleno desierto, junto a la Carretera Panamericana (PE-1S), a las afueras de la ciudad de Nazca, en Perú. No se puede llegar a ella a pie.
 quickAnswer: La Araña es uno de los geoglifos de las Líneas de Nazca y se encuentra en pleno desierto, junto a la Carretera Panamericana (PE-1S), a las afueras de la ciudad de Nazca, en Perú. No se puede llegar a ella a pie. Para contemplarla hay que subir a una de las avionetas turísticas que despegan del aeródromo de Nazca, a ser posible en un vuelo matutino, cuando el aire está más tranquilo.
@@ -26,7 +26,7 @@ La figura no está pintada ni tallada. Los nazcas, cuya cultura floreció en est
 
 ## Por qué tan poca gente marca este lugar
 
-En Google, la Araña figura sobre la PE-1S y aparece como abierta las 24 horas. Eso solo es cierto en el sentido de que el desierto no tiene puertas. Está prohibido caminar sobre los geoglifos y, desde la carretera, la figura resulta invisible, porque los dibujos solo cobran sentido vistos desde lo alto.
+La Araña se encuentra a un lado de la carretera PE-1S, en pleno desierto, sin puerta de acceso. Está prohibido caminar sobre los geoglifos y, desde la carretera, la figura resulta invisible, porque los dibujos solo cobran sentido vistos desde lo alto.
 
 Por eso el punto apenas acumula reseñas, aunque la Araña forma parte del circuito aéreo habitual. Casi todos los que la ven lo hacen sentados en una avioneta y no de pie en este tramo de la carretera. Para una figura tan célebre, su ficha pasa bastante desapercibida entre los lugares de interés de Nazca.
 

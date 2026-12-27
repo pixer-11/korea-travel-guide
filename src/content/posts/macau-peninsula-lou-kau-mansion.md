@@ -108,7 +108,7 @@ From the square, follow the signs uphill towards the Cathedral (Sé). The mansio
 
 ## Moving Through the House Quietly
 
-The house works as a self-guided walk. Expect a doorway, a front hall and then the courtyards one after another. The editorial description calls it open to the public for tours, so ask at the entrance if a guided visit is running that day. Check the official Macao Cultural Affairs Bureau site or the entrance board for current entry details.
+The house works as a self-guided walk. Expect a doorway, a front hall and then the courtyards one after another. Ask at the entrance if a guided visit is running that day. Check the official Macao Cultural Affairs Bureau site or the entrance board for current entry details.
 
 A few habits that make the visit go smoothly:
 

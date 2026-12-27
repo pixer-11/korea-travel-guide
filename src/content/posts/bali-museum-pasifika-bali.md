@@ -69,7 +69,7 @@ faq:
   - q: How long should I plan to spend there?
     a: Most visitors need 1.5 to 2 hours to walk through all 11 pavilions at a comfortable pace.
   - q: Is it good for kids?
-    a: Yes, the editorial description flags it as kid-friendly, with varied art forms, open courtyards, and enough space for children to move between pavilions without feeling cooped up.
+    a: Yes. The art is varied, and the open courtyards give children enough space to move between pavilions without feeling cooped up.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-26'

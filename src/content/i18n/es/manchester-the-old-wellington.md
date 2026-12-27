@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manchester-the-old-wellington
-srcHash: 'f66b23923ea6'
+srcHash: '59ba54a64d38'
 title: 'The Old Wellington: guía de viaje de Mánchester (4.6★)'
 description: En pleno centro de Mánchester, junto a la catedral y a pocos minutos a pie de la estación Victoria, el Old Wellington es un pub Tudor con entramado de madera situado en Shambles Square. Tiene una valoración de 4.6★ (5,260 reseñas). Aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
 quickAnswer: El Old Wellington es un pub Tudor de entramado de madera que se alza en Shambles Square, en pleno centro de Mánchester. Queda junto a la catedral y a un corto paseo de la estación Victoria. Merece la visita por su cerveza de barril tradicional y su contundente comida de pub, servidas en el edificio con estructura de madera más antiguo de la ciudad. Abre todos los días a las 10am, y si llega temprano se adelantará a la multitud que acude al salir del trabajo.
@@ -28,7 +28,7 @@ Originalmente se encontraba en la antigua plaza del mercado (Market Place). En l
 
 En el interior le esperan techos bajos y gruesas vigas. Los suelos se inclinan y crujen, como corresponde a una tarima de madera antigua. Las salas son pequeñas y se reparten en varios niveles, así que suba las escaleras antes de dar por hecho que no hay sitio.
 
-La reseña editorial lo resume bien: cervezas de barril tradicionales y una carta de comida de pub contundente. Encontrará clásicos de la cocina de pub británica, sin grandes complicaciones. Para el centro de la ciudad, los precios son moderados. Cuando hace buen tiempo, todo el mundo busca las mesas de la terraza de Shambles Square, a la sombra de la catedral.
+En la barra se sirven cervezas de barril tradicionales y la carta ofrece platos contundentes de cocina de pub. Encontrará clásicos de la cocina de pub británica, sin grandes complicaciones. Para el centro de la ciudad, los precios son moderados. Cuando hace buen tiempo, todo el mundo busca las mesas de la terraza de Shambles Square, a la sombra de la catedral.
 
 ## Cómo pedir en la barra de Shambles Square
 

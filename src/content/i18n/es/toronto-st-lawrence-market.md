@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-st-lawrence-market
-srcHash: '10ec9ad73bc8'
+srcHash: '627829c989fe'
 title: 'St. Lawrence Market: guía de viaje de Toronto (4.6★)'
 description: El St. Lawrence Market, gran mercado gastronómico histórico de Toronto, se encuentra en Front Street East esquina con Jarvis Street, en el barrio de Old Town/St. Lawrence. Tiene una valoración de 4.6★ (44,194 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: En Front Street East esquina con Jarvis Street, dentro del barrio de Old Town/St. Lawrence, se alza el St. Lawrence Market, el gran mercado gastronómico histórico de Toronto. Sus dos plantas reúnen a más de 100 comerciantes. Cierra los lunes. De martes a viernes abre de 9am a 7pm, los sábados de 7am a 5pm y los domingos de 10am a 5pm. Si busca productos del campo, vaya un sábado por la mañana; si prefiere las antigüedades, el domingo.
@@ -24,7 +24,7 @@ Lo primero que conviene pedir es el sándwich de peameal bacon, el emblema culin
 
 El edificio, una larga nave de ladrillo rojo, ocupa la esquina de Front y Jarvis. Su cuerpo central se remonta a la década de 1840, época en que albergaba el ayuntamiento de Toronto. En la planta superior, la antigua sala del consejo acoge hoy la Market Gallery, un pequeño espacio expositivo del Ayuntamiento de Toronto dedicado a la historia de la ciudad.
 
-Bajo una cubierta muy alta, el interior se organiza en hileras de puestos fijos. Según el resumen editorial, hay más de 100 comerciantes, en su mayoría panaderos, carniceros, pescaderos, queseros y tiendas de alimentación especializada. Figura entre los mercados gastronómicos con más reseñas de Canadá y su valoración se mantiene siempre alta, así que no espere estar solo.
+Bajo una cubierta muy alta, el interior se organiza en hileras de puestos fijos. Hay más de 100 comerciantes, en su mayoría panaderos, carniceros, pescaderos, queseros y vendedores de productos de alimentación especializada. Figura entre los mercados gastronómicos con más reseñas de Canadá y su valoración se mantiene siempre alta, así que no espere estar solo.
 
 ## Dos plantas, dos ambientes
 

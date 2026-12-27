@@ -76,6 +76,13 @@ const posts = loadRegionPosts(DIR, scope, { prose: true });
 const KNOWN_SPLIT_SITES = new Map([
   ['koh-phi-phi-hat-noppharat-thara-mu-ko-phi-phi-national-park.md',
    'one national park over two places; Google files it at the mainland HQ in Krabi, the guide is about the Phi Phi islands'],
+  // 2026-12-27: 세 글을 읽고 확인했다. 구역은 맞다. 같은 구역의 다른 글이 한 곳에 몰려 있거나 한두 편뿐이라 멀어 보인다.
+  ['cappadocia-kaymakli-underground-city.md',
+   'Cappadocia is a wide region; Kaymaklı lies about 20 km south of Göreme, where most of our Cappadocia guides sit'],
+  ['coloane-village-bairro-iao-hon-municipal-market.md',
+   'Iao Hon is in the north of the Macau Peninsula, away from the old centre; only the slug still says Coloane'],
+  ['terelj-aryapala-temple-meditation-center.md',
+   'the temple stands inside Gorkhi-Terelj National Park, whose postal address is a district of Ulaanbaatar'],
 ]);
 
 const allHits = findRegionOutliers(posts).filter((h) => {
