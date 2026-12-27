@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: washington-dc-u-s-national-arboretum
-srcHash: '8969f3a580e2'
+srcHash: '5502e3a6f577'
 title: 'Arboreto Nacional de EE. UU.: Guía de viaje de Washington DC'
 description: El Arboreto Nacional de EE. UU.
-quickAnswer: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de DC, es un jardín de investigación gratuito de 180 hectáreas conocido sobre todo por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum), de primer nivel mundial. Reserva al menos dos o tres horas, idealmente una mañana entre semana, y ve en coche o en bicicleta, ya que no se puede llegar caminando desde ninguna estación de Metro. Con una calificación de 4.7 sobre más de 6,000 reseñas, es realmente uno de los mejores planes gratuitos en Washington DC; eso sí, no esperes tenerlo para ti solo.
+quickAnswer: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de DC, es un jardín de investigación gratuito de 180 hectáreas conocido sobre todo por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum), de primer nivel mundial. Reserva al menos dos o tres horas, idealmente una mañana entre semana, y ve en coche o en bicicleta, ya que las estaciones de Metro más cercanas quedan a 20-25 minutos a pie. Con una calificación de 4.7 sobre más de 6,000 reseñas, es realmente uno de los mejores planes gratuitos en Washington DC; eso sí, no esperes tenerlo para ti solo.
 faq:
   - q: ¿Es gratuito el Arboreto Nacional de EE. UU.?
-    a: Sí, la entrada es completamente gratuita, aunque el Arboreto acepta donativos, y es buena idea confirmar el horario actual en línea antes de visitarlo, ya que cierra más temprano que la mayoría de los parques de la ciudad y permanece totalmente cerrado el día de Navidad.
+    a: Sí, la entrada es completamente gratuita, aunque el Arboreto acepta donativos. El recinto abre normalmente todos los días de 8:00 a 17:00, excepto el día de Navidad, y en determinadas fechas de verano amplía su horario hasta las 20:00.
   - q: ¿Cómo llego sin coche?
-    a: Las estaciones de Metro más cercanas, Stadium-Armory y Minnesota Ave (ambas de las líneas Blue/Orange/Silver), quedan cada una a unos 20-25 minutos a pie, así que la mayoría de los visitantes va en coche, en bicicleta o en un servicio de transporte privado directamente hasta el estacionamiento gratuito en el sitio, cerca de la entrada de R Street NE.
+    a: Las estaciones de Metro más cercanas, Stadium-Armory (líneas Blue/Orange/Silver) y Minnesota Ave (líneas Orange/Silver), quedan cada una a unos 20-25 minutos a pie, así que la mayoría de los visitantes va en coche, en bicicleta o en un servicio de transporte privado. Hay estacionamiento gratuito dentro del recinto, cerca de la entrada de R Street NE.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula al menos dos o tres horas para ver las Columnas del Capitolio (Capitol Columns), el Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum) y una o dos colecciones más; un recorrido completo de las 180 hectáreas del terreno puede ocupar fácilmente medio día.
   - q: ¿Cuál es la mejor época para visitarlo, y cuándo hay menos gente?
@@ -34,7 +34,7 @@ Primero, la parte menos buena y la más honesta: no hay acceso directo en Metro.
 
 Empieza por el Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum), hogar de un pino blanco japonés que ha estado en entrenamiento continuo desde 1625; sobrevivió al bombardeo de Hiroshima en un vivero situado a poco más de tres kilómetros del epicentro y más tarde fue donado a Estados Unidos con motivo del Bicentenario. Los árboles se exhiben bajo pabellones al aire libre, cada uno fruto de décadas o siglos de trabajo, con raíces que se aferran a la misma maceta poco profunda durante generaciones.
 
-Desde allí, recorre el jardín de nudos bordeado de boj del National Herb Garden, y luego sube hacia Mount Hamilton para disfrutar de la mejor vista del perfil urbano de Washington que ofrece el Arboreto. Si visitas en abril, las Azalea Collections a lo largo de Azalea Road tiñen laderas enteras de rosa y magenta; es, sin duda, la semana más concurrida y más bonita del año en el Arboreto.
+Desde allí, recorre el jardín de nudos bordeado de boj del National Herb Garden, y luego sube hacia Mount Hamilton para disfrutar de la mejor vista del perfil urbano de Washington que ofrece el Arboreto. Si visitas en abril, las Azalea Collections a lo largo de Azalea Road tiñen laderas enteras de rosa y magenta. El momento de máxima floración de las azaleas es el más concurrido y más bonito del año en el Arboreto.
 
 El otoño trae su propia recompensa: hacia finales de octubre y en noviembre, las Asian Collections y el National Grove of State Trees se tiñen de rojo intenso y cobre.
 
@@ -50,6 +50,6 @@ La primavera (azaleas) y el otoño (follaje) son las dos estaciones que vale la 
 
 Piénsalo como un circuito combinado de coche y caminata, no como un simple paseo: consigue un mapa en papel en el Administration Building o consulta el mapa colocado en la entrada, y luego desplázate en coche entre las Capitol Columns, el museo de bonsái y Mount Hamilton, estacionando en cada punto para recorrer a pie los senderos cortos que los rodean.
 
-La entrada es gratuita y no hay fila de tickets ni sistema de reservas, así que no necesitas reservar nada con antelación: simplemente preséntate. Al tratarse de una instalación federal en funcionamiento, cierra más temprano que la mayoría de los parques (confirma el horario actual antes de ir, ya que cambia según la temporada) y permanece completamente cerrado el día de Navidad.
+La entrada es gratuita y no hay fila de tickets ni sistema de reservas, así que no necesitas reservar nada con antelación: simplemente preséntate. El recinto abre normalmente todos los días de 8:00 a 17:00 y permanece completamente cerrado el día de Navidad. En determinadas fechas de verano amplía su horario hasta las 20:00, así que consulta la web oficial antes de planear una visita al atardecer.
 
 El error más común entre los visitantes es subestimar las distancias entre las distintas colecciones e intentar verlo todo a pie en una sola tarde; mejor elige dos o tres puntos destacados en lugar de pretender abarcar las 180 hectáreas completas. Los fotógrafos prefieren las Capitol Columns a la hora dorada, ya avanzada la tarde, cuando la luz baja incide de lleno sobre la piedra y la mayoría de los visitantes ya se ha ido a casa.

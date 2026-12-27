@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: wellington-wellington-cable-car
-srcHash: 'b18563116380'
+srcHash: '518580dcf0ee'
 title: 'Funicular de Wellington (Wellington Cable Car): guía de viaje (4.6★)'
 description: El funicular de Wellington sale de Cable Car Lane, junto al 280 de Lambton Quay, en el centro de la ciudad, y sube hasta Kelburn en unos cinco minutos. Con 4.6★ (7,586 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: El funicular de Wellington (Wellington Cable Car) parte de Cable Car Lane, un callejón junto al 280 de Lambton Quay, en el centro de Wellington, y en unos cinco minutos llega a Kelburn. Arriba le esperan el mirador sobre el puerto, el Museo del Funicular (Cable Car Museum) y la entrada del Jardín Botánico de Wellington. Entre semana, las horas más tranquilas van de 8am–9am y de 7pm hasta el cierre. El fin de semana conviene subir antes de las 11am o después de las 5pm para evitar la hora punta de 11am–5pm.
+quickAnswer: El funicular de Wellington (Wellington Cable Car) parte de Cable Car Lane, un callejón junto al 280 de Lambton Quay, en el centro de Wellington, y en unos cinco minutos llega a Kelburn. Arriba le esperan el mirador sobre el puerto, el Museo del Funicular (Cable Car Museum) y la entrada del Jardín Botánico de Wellington. Entre semana, salvo los festivos, las horas más tranquilas van de 8am a 9am y desde las 7pm hasta el cierre. El fin de semana conviene subir antes de las 11am o después de las 5pm para evitar la hora punta de 11am–5pm.
 faq:
   - q: ¿Dónde se toma el funicular de Wellington?
     a: La estación inferior se encuentra en Cable Car Lane, junto al 280 de Lambton Quay, en el centro de Wellington. Como se trata de un callejón estrecho encajado entre escaparates, lo mejor es buscar en Lambton Quay los carteles del funicular. El trayecto termina en Kelburn, donde están el mirador, el Museo del Funicular y el Jardín Botánico.
   - q: ¿Cuál es el momento más tranquilo para subir?
-    a: Entre semana hay menos gente de 8am–9am y de 7pm hasta el cierre, que es a las 8pm de lunes a jueves y a las 9pm los viernes. Los fines de semana, lo ideal es ir entre las 9am–11am o a partir de las 5pm. Conviene evitar la franja de 11am–5pm del fin de semana, cuando se forman colas.
+    a: Entre semana, salvo los festivos, hay menos gente de 8am a 9am y desde las 7pm hasta el cierre, que es a las 8pm de lunes a jueves y a las 9pm los viernes. Los festivos, el funicular suele funcionar de 8:30am a 7pm, excepto el día de Navidad, que permanece cerrado. Los fines de semana, lo ideal es ir entre las 9am–11am o a partir de las 5pm. Conviene evitar la franja de 11am–5pm del fin de semana, cuando se forman colas.
   - q: ¿Cuánto dura el trayecto?
     a: El viaje en sí dura unos cinco minutos. Para el trayecto y el mirador bastan 45 minutos; si además visita el Museo del Funicular y baja a pie por el Jardín Botánico, calcule entre dos y tres horas.
   - q: ¿Conviene comprar billete de ida y vuelta o solo de ida?
@@ -35,7 +35,7 @@ A lo largo del trayecto hay varias paradas, y verá a los vecinos subir y bajar 
 - **Salamanca**, la parada del campus de Kelburn de la Universidad Victoria
 - **Kelburn**, la estación terminal, con el mirador y el museo
 
-La vía atraviesa túneles cortos y cruza varios puentes. Los asientos están escalonados según la pendiente; si quiere ver cómo la ciudad se despliega a su espalda durante la subida, siéntese mirando hacia abajo. Al bajar, mire hacia delante.
+La vía atraviesa túneles cortos y cruza varios puentes. Los asientos están escalonados según la pendiente. Si quiere ver cómo la ciudad se despliega ante usted durante la subida, siéntese mirando cuesta abajo. Al bajar, mire hacia delante.
 
 ## Lo que ofrece Kelburn
 
@@ -67,8 +67,8 @@ A paso tranquilo, el paseo dura entre 30–45 minutos y termina cerca del Parlam
 
 El funicular tiene muchísimo éxito entre los visitantes y, los fines de semana de buen tiempo, la fila de la estación inferior puede llegar a ocupar buena parte de Cable Car Lane. La solución está en elegir bien la hora:
 
-- **Entre semana:** las franjas más tranquilas son de 8am–9am y de 7pm–9pm. De lunes a jueves el servicio termina a las 8pm, por lo que la franja de la tarde se reduce en la práctica a 7pm–8pm. Los viernes funciona hasta las 9pm.
-- **Fines de semana:** hay menos gente de 9am–11am y de 5pm–9pm. Conviene evitar la franja de 11am–5pm, cuando se forman las colas. Los domingos el servicio termina a las 7pm, así que la franja de la tarde queda en 5pm–7pm.
+- **Entre semana:** salvo los festivos, las franjas más tranquilas son de 8am a 9am y, por la tarde, de 7pm a 8pm de lunes a jueves o de 7pm a 9pm los viernes.
+- **Fines de semana:** hay menos gente de 9am a 11am y desde las 5pm hasta el cierre, normalmente a las 9pm los sábados y a las 7pm los domingos. Conviene evitar la franja de 11am a 5pm, cuando se forman las colas.
 
 Compre el billete en la estación de Lambton Quay antes de ponerse en la fila de embarque. Las tarifas vigentes y las formas de pago figuran en la web oficial del funicular de Wellington; los usuarios habituales validan con una tarjeta de transporte. Si piensa bajar a pie, pida un billete sencillo.
 
@@ -76,7 +76,7 @@ Una vez a bordo, siéntese o agárrese a la barra, ya que el vagón arranca y fr
 
 ## Cuándo subir según la hora del día
 
-El horario es de 7:30am–8pm de lunes a jueves, de 7:30am–9pm el viernes, de 8:30am–9pm el sábado y de 8:30am–7pm el domingo. El horario puede variar, por lo que conviene confirmarlo en la web oficial antes de subir a última hora.
+El horario es de 7:30am a 8pm de lunes a jueves, de 7:30am a 9pm los viernes, de 8:30am a 9pm los sábados y de 8:30am a 7pm los domingos y festivos. El funicular cierra el día de Navidad. El horario puede variar, por lo que conviene confirmarlo en la web oficial antes de subir a última hora.
 
 Si sube temprano un día laborable, verá desde lo alto cómo despierta la ciudad antes de la avalancha de oficinistas de las 9am. En las tranquilas franjas de la tarde, en cambio, podrá contemplar desde el mirador cómo se encienden las luces del centro. Lo oscuro que esté al llegar dependerá de la estación del año.
 

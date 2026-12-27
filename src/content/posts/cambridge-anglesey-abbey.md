@@ -27,30 +27,19 @@ gallery:
 place:
   id: ChIJJ8ZORVVu2EcRM-UyHYKMMf4
   name: Anglesey Abbey
-  address: 'Quy Rd, Lode, Cambridge CB25 9EJ, UK'
+  address: Quy Rd, Lode, Cambridge CB25 9EJ, UK
   rating: 4.7
   userRatingsTotal: 8169
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=18316575649956029747&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=18316575649956029747&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 52.2365077
   lng: 0.24401029999999999
   phone: +44 1223 810080
-  openingHours:
-    - 'Monday: 9:30 AM – 5:00 PM'
-    - 'Tuesday: 9:30 AM – 5:00 PM'
-    - 'Wednesday: 9:30 AM – 5:00 PM'
-    - 'Thursday: 9:30 AM – 5:00 PM'
-    - 'Friday: 9:30 AM – 5:00 PM'
-    - 'Saturday: 9:30 AM – 5:00 PM'
-    - 'Sunday: 9:30 AM – 5:00 PM'
   busyness:
     updated: 2026-10-29T00:00:00.000Z
     weekdayQuiet:
       - 10
-      - 16
-    weekendQuiet:
-      - 16
+    weekendQuiet: []
     weekendBusy:
       - 11
       - 12
@@ -58,18 +47,14 @@ place:
       - 14
       - 15
     venueId: ven_34664d4d4b594879552d4d52634532755656524f5a384a4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - cambridge
   - historic site
-quickAnswer: >-
-  Anglesey Abbey sits in the village of Lode, about six miles northeast of
-  Cambridge on the B1102, and combines a furnished Jacobean-style house, a
-  working watermill and 98 acres of sculpted gardens. On weekdays it's quietest
-  between 10am and 11am and from 4pm to 5pm. On weekends, avoid 11am–4pm and
-  come for the last hour, 4pm–5pm.
+quickAnswer: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a working watermill and 98 acres of sculpted gardens. On weekdays the gardens are quietest between 10am and 11am. On weekends, come before 11am to avoid the busiest stretch.
 faq:
   - q: When is the quietest time to visit Anglesey Abbey?
-    a: On weekdays it's quietest from 10am to 11am and from 4pm to 5pm. On weekends the only quiet window is 4pm–5pm. Avoid weekends between 11am and 4pm, which is the busiest stretch.
+    a: On weekdays the gardens are quietest from 10am to 11am. On weekends, try to arrive before 11am. Avoid weekends between 11am and 4pm, which is the busiest stretch.
   - q: How do I get to Anglesey Abbey from Cambridge?
     a: It's about six miles northeast of the city in Lode, off the B1102 via Quy. The drive takes roughly 20 minutes and there's an on-site car park at CB25 9EJ. Buses run from central Cambridge, but check the current timetable first.
   - q: How long should I spend there?
@@ -77,10 +62,10 @@ faq:
   - q: What is the best season to visit?
     a: Winter is the most famous season, for the Winter Garden's birch grove and February's snowdrops. Spring brings the Hyacinth Garden and late summer the Dahlia Garden. February weekends are the most crowded, so book ahead.
   - q: Are the house and gardens open the same hours?
-    a: Not always. The grounds open 9:30am–5pm, but the house and mill often keep shorter or seasonal hours. Check the National Trust website for the current month's times.
+    a: Not always. The gardens open at 9:30am and close at 4pm in winter, later in summer. The house opens later in the day and closes earlier. Last entry is an hour before closing for the gardens and half an hour before closing for the house. Check the National Trust website for your date and for the mill's hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-28'
 ---
 
 ## A priory turned collector's house
@@ -106,9 +91,9 @@ On the northern edge stands Lode Mill, a restored watermill on the River Lode. W
 
 ## Timing the crowds
 
-This is a very popular property, so when you arrive shapes the visit. On weekdays the grounds are calmest from 10am to 11am and again from 4pm to 5pm. On Saturdays and Sundays, try not to arrive between 11am and 4pm, the busiest stretch, when the car park, café and paths fill up.
+This is a very popular property, so when you arrive shapes the visit. On weekdays the grounds are calmest from 10am to 11am. On Saturdays and Sundays, try not to arrive between 11am and 4pm, the busiest stretch, when the car park, café and paths fill up.
 
-The only quiet weekend window is 4pm–5pm, which suits a short garden walk more than a full visit. The site opens 9:30am–5pm every day of the week. Opening times change through the year, and the house and mill often keep shorter hours than the grounds, so check the National Trust website for this month's times. Give yourself three to four hours to see the house, the mill and a full lap of the gardens.
+For a weekend garden walk, try to arrive before 11am. In winter the gardens close at 4pm, with last entry at 3pm. Opening times change through the year, and the house and mill often keep shorter hours than the grounds, so check the National Trust website for this month's times. Give yourself three to four hours to see the house, the mill and a full lap of the gardens.
 
 ## Getting in, the National Trust way
 

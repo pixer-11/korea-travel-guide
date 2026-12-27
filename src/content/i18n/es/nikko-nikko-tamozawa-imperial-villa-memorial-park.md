@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: nikko-nikko-tamozawa-imperial-villa-memorial-park
-srcHash: '5e88ca67882c'
+srcHash: 'b1218cf9f128'
 title: 'Parque Conmemorativo de la Villa Imperial Tamozawa de Nikko: Guía de viaje'
-description: 'El Parque Conmemorativo de la Villa Imperial Tamozawa de Nikko se encuentra en la localidad de Nikko, a poca distancia a pie del santuario Tosho-gu, y abre todos los días excepto los martes de 9:00 a 17:00. 4.4★ (2.460 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque Conmemorativo de la Villa Imperial Tamozawa de Nikko se encuentra en la localidad de Nikko, a poca distancia a pie del santuario Tosho-gu, y abre todos los días excepto los martes de 9:00 a 17:00. La mejor opción es visitarlo en horario laborable por la mañana, ya que los fines de semana entre las 10:00 y las 16:00 sus corredores de madera reciben la mayor afluencia de visitantes. Conviene reservar entre 60 y 90 minutos para recorrer la villa de 106 habitaciones y su jardín paisajístico.
+description: 'El Parque Conmemorativo de la Villa Imperial Tamozawa de Nikko se encuentra en la localidad de Nikko, a poca distancia a pie del santuario Tosho-gu, y abre a las 9:00. Normalmente cierra los martes. 4.4★ (2.460 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Parque Conmemorativo de la Villa Imperial Tamozawa de Nikko se encuentra en la localidad de Nikko, a poca distancia a pie del santuario Tosho-gu, y abre a las 9:00. Normalmente cierra los martes. De abril a octubre cierra a las 17:00 y de noviembre a marzo a las 16:30, con última entrada a las 16:00 y a las 15:45, respectivamente. Lo mejor es visitarlo por la mañana en un día laborable en que esté abierto, ya que los fines de semana entre las 10:00 y las 16:00 sus corredores de madera reciben la mayor afluencia de visitantes. Conviene reservar entre 60 y 90 minutos para recorrer la villa de 106 habitaciones y su jardín paisajístico.
 faq:
   - q: ¿Cómo se llega a la Villa Imperial Tamozawa desde la estación de Nikko?
     a: Se tarda unos 15-20 minutos a pie tanto desde la estación de Nikko como desde la de Tobu-Nikko, siguiendo la misma carretera que sube hacia el puente Shinkyo y el santuario Tosho-gu, y continuando un poco más por la calle Honcho.
   - q: ¿Qué día cierra?
-    a: Los martes. El resto de los días abre de 9:00 a 17:00, así que conviene organizar la visita teniendo esto en cuenta si el martes es el único día libre que se tiene en Nikko.
+    a: Normalmente los martes, o al día siguiente si el martes es festivo. Abre todos los días del 2 al 5 de enero, del 10 de abril al 9 de mayo, del 13 al 16 de agosto y del 15 de octubre al 14 de noviembre. Cierra del 29 de diciembre al 1 de enero, ambos inclusive. De abril a octubre abre de 9:00 a 17:00, con última entrada a las 16:00. De noviembre a marzo abre de 9:00 a 16:30, con última entrada a las 15:45.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes emplea entre 60 y 90 minutos en recorrer tanto el interior de la villa, de 106 habitaciones, como el circuito del jardín de paseo.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: Las mañanas de días laborables son las más tranquilas. Los fines de semana la mayor afluencia se concentra entre las 10:00 y las 16:00, en buena parte por los grupos organizados que llegan tras visitar el Tosho-gu, así que una visita temprana entre semana es la mejor opción.
+    a: Las mañanas de los días laborables en que abre el parque son las más tranquilas. Los fines de semana la mayor afluencia se concentra entre las 10:00 y las 16:00, en buena parte por los grupos organizados que llegan tras visitar el Tosho-gu, así que una visita temprana entre semana es la mejor opción.
   - q: ¿Merece la pena visitarla junto con el Tosho-gu?
     a: 'Sí, están lo bastante cerca como para combinarlas en una misma salida. Tamozawa ofrece un ritmo muy distinto: un palacio de madera tranquilo y un jardín, en lugar del recargado y concurrido complejo del santuario.'
 ---
@@ -40,13 +40,14 @@ Hay bancos repartidos junto a la orilla del agua; es uno de los pocos rincones d
 
 ## Cómo organizar la visita según el horario
 
-El parque cierra los martes, así que conviene no planear la visita para ese día. El resto de los días funciona de 9:00 a 17:00.
+El parque suele cerrar los martes, o al día siguiente si el martes es festivo. Abre todos los días del 2 al 5 de enero, del 10 de abril al 9 de mayo, del 13 al 16 de agosto y del 15 de octubre al 14 de noviembre.
 
-- Abierto: de miércoles a lunes, de 9:00 a 17:00
-- Cerrado: los martes
+- De abril a octubre: de 9:00 a 17:00
+- De noviembre a marzo: de 9:00 a 16:30
+- Cerrado del 29 de diciembre al 1 de enero
 - Duración habitual de la visita: 60-90 minutos entre la villa y el jardín
 
-La última entrada suele ser antes de la hora de cierre, ya que el personal necesita tiempo para acompañar a la salida a los últimos visitantes, así que conviene no llegar a las 16:45 esperando poder verlo todo con calma.
+La última entrada es a las 16:00 de abril a octubre y a las 15:45 de noviembre a marzo, así que conviene no llegar a las 16:45 esperando poder verlo todo con calma.
 
 ## Cómo evitar las aglomeraciones del fin de semana
 

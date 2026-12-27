@@ -1,6 +1,6 @@
 ---
 title: "Cairns Botanic Gardens: Travel Guide (4.7★)"
-description: Cairns Botanic Gardens is in the suburb of Edge Hill, about 4km north of the Cairns city centre at 78-96 Collins Ave, and it's open daily from 7:30am to 5:30pm. 4.7★ (5,513 reviews). What visitors say, hours, and tips.
+description: Cairns Botanic Gardens is in the suburb of Edge Hill, about 4km north of the Cairns city centre at 78-96 Collins Ave, and its main section, Flecker Garden, is open daily from 7:30am to 5:30pm. 4.7★ (5,513 reviews). What visitors say, hours, and tips.
 country: "Australia"
 region: "Cairns"
 category: "attraction"
@@ -51,20 +51,21 @@ place:
 tags:
   - "cairns"
   - "park"
-quickAnswer: "Cairns Botanic Gardens is in the suburb of Edge Hill, about 4km north of the Cairns city centre at 78-96 Collins Ave, and it's open daily from 7:30am to 5:30pm. Give it two to three hours to cover Flecker Garden, the boardwalk to Centenary Lakes and possibly the Red Arrow track. Weekends are busiest between 8am and 2pm, so go on a weekend afternoon or a weekday."
+quickAnswer: Cairns Botanic Gardens is in the suburb of Edge Hill, about 4km north of the Cairns city centre at 78-96 Collins Ave, and its main section, Flecker Garden, is open daily from 7:30am to 5:30pm. Give it two to three hours to cover Flecker Garden, the boardwalk to Centenary Lakes and possibly the Red Arrow track. Weekends are busiest between 8am and 2pm, so go on a weekend afternoon or a weekday.
 faq:
-  - q: "When is the quietest time to visit Cairns Botanic Gardens?"
-    a: "The only peak in the forecast is on weekends, from 8am to 2pm, so avoid that window. On a Saturday or Sunday, arrive after 2pm and you'll still have more than three hours before the 5:30pm close. Weekday visits avoid the weekend crowds altogether."
-  - q: "What are the opening hours?"
-    a: "It's open 7:30am to 5:30pm every day of the week, with the same hours on weekends."
-  - q: "How long should I spend there?"
-    a: "Allow about an hour for Flecker Garden and another for the boardwalk to Centenary Lakes. Add 45 to 60 minutes for the Red Arrow track on Mount Whitfield, and extra time if you're also visiting the Tanks Arts Centre."
-  - q: "How do I get there from central Cairns?"
-    a: "The gardens are at 78-96 Collins Ave in Edge Hill, roughly ten minutes' drive north of the city centre. Sunbus services run to Edge Hill, so check the current timetable. There's also parking near Collins Avenue, but it fills up on busy weekend mornings."
-  - q: "Are there guided tours?"
-    a: "Yes. The gardens offer guided walks and audio tours. Ask at the mirrored visitor centre for current walk times, because the schedule changes."
+  - q: When is the quietest time to visit Cairns Botanic Gardens?
+    a: The only peak in the forecast is on weekends, from 8am to 2pm, so avoid that window. On a Saturday or Sunday, arrive around 2pm and you'll still have more than three hours before the 5:30pm close. Weekday visits avoid the weekend crowds altogether.
+  - q: What are the opening hours?
+    a: Flecker Garden and its conservatory are open from 7:30am to 5:30pm every day of the week, weather permitting. The other garden areas are open around the clock.
+  - q: How long should I spend there?
+    a: Allow about an hour for Flecker Garden and another for the boardwalk to Centenary Lakes. Add 45 to 60 minutes for the Red Arrow track on Mount Whitfield, and extra time if you're also visiting the Tanks Arts Centre.
+  - q: How do I get there from central Cairns?
+    a: The gardens are at 78-96 Collins Ave in Edge Hill, roughly ten minutes' drive north of the city centre. Sunbus services run to Edge Hill, so check the current timetable. There's also parking near Collins Avenue, but it fills up on busy weekend mornings.
+  - q: Are there guided tours?
+    a: Yes. The gardens offer guided walks and audio tours. Ask at the mirrored visitor centre for current walk times, because the schedule changes.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 ## Rainforest at the end of a suburban street
 
@@ -105,7 +106,7 @@ Sunbus local buses run between the city centre and Edge Hill, so check the curre
 
 ## Beating the weekend morning crush
 
-Timing makes a bigger difference here than anything else. Weekends are busiest from 8am to 2pm, when parking and the main paths around Flecker Garden fill with families and walking groups. If you can only come on a Saturday or Sunday, arrive after 2pm. That still leaves more than three hours before the 5:30pm close, and the light under the canopy softens later in the day.
+Timing makes a bigger difference here than anything else. Weekends are busiest from 8am to 2pm, when parking and the main paths around Flecker Garden fill with families and walking groups. If you can only come on a Saturday or Sunday, arrive soon after 2pm. That still leaves more than three hours before the 5:30pm close, and the light under the canopy softens later in the day.
 
 How to fit in on the paths:
 

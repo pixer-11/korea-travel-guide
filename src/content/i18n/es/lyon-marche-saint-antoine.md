@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: lyon-marche-saint-antoine
-srcHash: '7052e93455bc'
+srcHash: 'f51a40fc7217'
 title: 'Marché Saint-Antoine: guía de viaje de Lyon (4,6★)'
 description: 'El Marché Saint-Antoine es el mercado al aire libre que se extiende junto al río a lo largo del Quai des Célestins, en la Presqu''île de Lyon: un mercado de abastos de verdad, no una atracción turística. 4,6★ (335 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Marché Saint-Antoine es el mercado al aire libre que discurre junto al río por el Quai des Célestins, en la Presqu''île de Lyon: un mercado de abastos de verdad, no una atracción turística. Conviene ir temprano el domingo por la mañana, cuando hay más puestos y la luz sobre el Saona es mejor, y evitar por completo el lunes, el miércoles y el viernes, días en que el mercado cierra. Lleve una bolsa de tela y algo de calderilla, y calcule entre 45 minutos y una hora para recorrerlo antes del desayuno o de un picnic.'
+quickAnswer: 'El Marché Saint-Antoine es el mercado al aire libre que discurre junto al río por el Quai des Célestins, en la Presqu''île de Lyon: un mercado de abastos de verdad, no una atracción turística. Conviene ir temprano el domingo por la mañana, cuando hay más puestos y la luz sobre el Saona es mejor, y evitar el lunes, el único día de la semana en que cierra el mercado. Lleve una bolsa de tela y algo de calderilla, y calcule entre 45 minutos y una hora para recorrerlo antes del desayuno o de un picnic.'
 faq:
   - q: ¿Qué días abre el Marché Saint-Antoine?
-    a: Solo las mañanas de martes, jueves, sábado y domingo. Permanece cerrado los lunes, miércoles y viernes.
+    a: Todas las mañanas de martes a domingo. Permanece cerrado los lunes.
   - q: ¿Cuál es el horario exacto?
-    a: Martes y jueves de 6:00 a 13:00, sábado de 6:00 a 13:30 y domingo de 6:00 a 14:00, la jornada más larga de la semana.
+    a: De martes a jueves de 6:00 a 13:00, viernes y sábado de 6:00 a 13:30 y domingo de 6:00 a 14:00, la jornada más larga de la semana. También abre los festivos, con horarios especiales en Navidad y Año Nuevo.
   - q: ¿Cómo se llega en metro?
     a: La parada más cercana es Vieux Lyon, en la línea D, a unos 10 minutos a pie cruzando el Saona; otra opción es tomar la línea A o D hasta Bellecour y bajar caminando hasta el Quai des Célestins.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -22,7 +22,7 @@ faq:
 
 Se baja por las escaleras de piedra desde la Place Bellecour, o se pasea junto al Saona desde el lado de Vieux Lyon, y de repente el muelle se abre en una larga cinta de toldos a rayas, cajas de berenjenas brillantes y el murmullo constante de los vendedores anunciando precios en un francés rápido y cortante. El Marché Saint-Antoine no está pensado para los visitantes: no hay marca, ni versión de tienda de recuerdos de sí mismo. Es, sencillamente, el lugar donde buena parte del distrito 2 hace la compra de verdad.
 
-Y ahí radica precisamente su atractivo. Con una valoración de 4,6 estrellas basada en 329 reseñas (un número modesto pero constante), este es un mercado del que dependen los vecinos, no un nombre que aparezca en todas las listas de imprescindibles de Lyon. Eso significa transacciones reales, regateos por la última cesta de fresas y ninguno de los artificios de gestión de colas propios de un mercado pensado para autobuses turísticos.
+Y ahí radica precisamente su atractivo. Con una valoración de 4,6 estrellas basada en más de 300 reseñas, este es un mercado del que dependen los vecinos, no un nombre que aparezca en todas las listas de imprescindibles de Lyon. Eso significa transacciones reales, regateos por la última cesta de fresas y ninguno de los artificios de gestión de colas propios de un mercado pensado para autobuses turísticos.
 
 ## Qué encontrará
 
@@ -38,7 +38,7 @@ Si ya se está explorando los pasajes cubiertos de la Presqu'île o las tiendas 
 
 ## Cuándo ir
 
-No es un mercado diario, así que el momento importa. Abre solo las mañanas de martes, jueves, sábado y domingo, y cierra los lunes, miércoles y viernes. El horario se extiende durante la mañana y varía algo según el día; la sesión del domingo suele ser la más larga, y también suele ser la más animada y la que ofrece mayor variedad de puestos.
+El mercado abre todas las mañanas de martes a domingo y cierra los lunes, pero no todos los días son iguales. De martes a jueves es más pequeño, con unos 40 puestos. De viernes a domingo hay más de cien, y el domingo, cuando cierra más tarde, suele ser el día más animado.
 
 Conviene llegar temprano, idealmente antes de las 9:00, para tener la primera elección de los productos y espacio para moverse entre los puestos sin ir detrás de los carritos de la compra. Hacia el final de la mañana del sábado y del domingo los pasillos se llenan de vecinos haciendo la compra semanal, y la fruta de mejor aspecto y el pescado más fresco suelen haber volado ya.
 

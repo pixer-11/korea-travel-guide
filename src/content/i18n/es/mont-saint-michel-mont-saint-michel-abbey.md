@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: mont-saint-michel-mont-saint-michel-abbey
-srcHash: '12b617f258fc'
+srcHash: '4aa02ef72ed3'
 title: 'Abadía del Mont-Saint-Michel: guía de viaje del Mont Saint-Michel'
-description: 'La abadía del Mont-Saint-Michel abre todos los días de 9:00 a 18:00 y, con más de 15.000 reseñas, es uno de los lugares más visitados de Francia: no es un rincón secreto, sino una parada imprescindible que conviene organizar con cuidado.'
-quickAnswer: 'La abadía del Mont-Saint-Michel abre todos los días de 9:00 a 18:00 y, con más de 15.000 reseñas, es uno de los lugares más visitados de Francia: no es un rincón secreto, sino una parada imprescindible que conviene organizar con cuidado. Conviene llegar justo a las 9:00 o después de las 16:00 para evitar la avalancha de fin de semana entre las 11:00 y las 17:00, y hay que reservar entre dos y tres horas para la subida, el claustro y las criptas. Use calzado adecuado: los adoquines de la Grande Rue y las escaleras de la abadía son empinados, irregulares y no perdonan un mal paso.'
+description: 'La abadía del Mont-Saint-Michel tiene un horario que varía según la temporada y, con bastante más de 15.000 reseñas, es uno de los lugares más visitados de Francia: no es un rincón secreto, sino una parada imprescindible para la que conviene elegir bien la hora de visita.'
+quickAnswer: 'La abadía del Mont-Saint-Michel tiene un horario que varía según la temporada y, con bastante más de 15.000 reseñas, es uno de los lugares más visitados de Francia: no es un rincón secreto, sino una parada imprescindible para la que conviene elegir bien la hora de visita. La abadía abre de 9:30 a 18:00 de septiembre a abril y de 9:00 a 19:00 de mayo a agosto, con último acceso una hora antes del cierre. Llegue justo a la apertura para evitar la avalancha de fin de semana entre las 11:00 y las 17:00, y reserve entre dos y tres horas para la subida, el claustro y las criptas. Use calzado adecuado: los adoquines de la Grande Rue y las escaleras de la abadía son empinados, irregulares y no perdonan un mal paso.'
 faq:
   - q: ¿Cuál es el horario de la abadía del Mont-Saint-Michel?
-    a: La abadía abre todos los días de 9:00 a 18:00, sin variaciones a lo largo de la semana. Aun así, conviene confirmarlo antes de ir, ya que puede haber cambios estacionales o por festivos.
+    a: La abadía abre todos los días de 9:30 a 18:00 de septiembre a abril y de 9:00 a 19:00 de mayo a agosto. Cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. El último acceso es una hora antes del cierre para los visitantes individuales y 90 minutos antes para los grupos con reserva.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: Tanto entre semana como los fines de semana, los momentos más tranquilos son justo a la apertura, a las 9:00, o en la última hora o dos antes del cierre a las 18:00. Los fines de semana conviene evitar la franja de 11:00 a 17:00, cuando se concentra la mayor afluencia.
+    a: Tanto entre semana como los fines de semana, el momento más tranquilo es justo a la hora de apertura. De mayo a agosto, la hora previa al último acceso también es una buena opción. Los fines de semana conviene evitar la franja de 11:00 a 17:00, cuando se concentra la mayor afluencia.
   - q: ¿Cuánto tiempo hay que dedicar a la abadía?
     a: Calcule entre dos y tres horas para ver bien la iglesia, el claustro y las criptas, y sume tiempo extra si además quiere recorrer las calles del pueblo, más abajo.
   - q: ¿Cómo se llega al Mont Saint-Michel sin coche?
@@ -47,9 +47,9 @@ Calcule entre dos y tres horas para recorrer bien la abadía, más si se detiene
 
 ## Cuándo ir
 
-La abadía mantiene un horario estable toda la semana, de 9:00 a 18:00, así que no hay ningún día con una ventana más corta que exija planificar de otra forma. Esa regularidad hace que el verdadero factor a tener en cuenta sea la afluencia de gente, no el acceso.
+La abadía abre todos los días de 9:30 a 18:00 de septiembre a abril y de 9:00 a 19:00 de mayo a agosto. Cierra el 1 de enero, el 1 de mayo y el 25 de diciembre. El último acceso para los visitantes individuales es a las 17:00 de septiembre a abril y a las 18:00 de mayo a agosto.
 
-Los fines de semana, la mayor afluencia se concentra entre las 11:00 y las 17:00: esa es la franja que conviene evitar si se puede. Tanto entre semana como en fin de semana, los momentos más tranquilos son justo a la apertura o en las últimas dos horas antes del cierre.
+Los fines de semana, la mayor afluencia se concentra entre las 11:00 y las 17:00: esa es la franja que conviene evitar si se puede. Tanto entre semana como en fin de semana, los momentos más tranquilos son justo a la apertura o, de mayo a agosto, durante la hora previa al último acceso.
 
 Llegar antes de las 9:00 también significa aire más fresco y una luz más suave para las fotos, antes de que los grupos de autocares tomen la Grande Rue. Conviene además consultar los horarios de las mareas antes de ir: las famosas mareas de la bahía pueden inundar el acceso por la calzada y cambiar radicalmente las vistas.
 
@@ -57,7 +57,7 @@ Llegar antes de las 9:00 también significa aire más fresco y una luz más suav
 
 Este es un lugar de peregrinación y turismo muy concurrido, no un descubrimiento tranquilo, así que la estrategia inteligente es adelantarse al patrón habitual de visitas en lugar de esperar encontrar soledad.
 
-- **Elija bien el horario.** Apunte a la apertura de las 9:00 o llegue después de las 16:00; ambos momentos quedan fuera del pico de fin de semana entre las 11:00 y las 17:00.
+- **Elija bien el horario.** Para evitar el pico de afluencia de los fines de semana, de 11:00 a 17:00, procure llegar a la hora de apertura o, de mayo a agosto, entre las 17:00 y las 18:00.
 - **Reserve con antelación cuando pueda.** Las entradas con horario fijo o las visitas guiadas, cuando están disponibles, reducen el tiempo de espera en la entrada.
 - **Pague con tarjeta.** La mayoría de las taquillas y tiendas aceptan tarjeta; aun así, conviene llevar algo de efectivo para los puestos más pequeños del pueblo.
 - **Use calzado adecuado.** Las escaleras dentro de la abadía y los adoquines del exterior son empinados y resbaladizos cuando están mojados; ir en sandalias es un error del que se arrepentirá antes de la segunda escalera.

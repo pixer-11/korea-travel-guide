@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: chengdu-chengdu-research-base-of-giant-panda-breeding
-srcHash: 'd85fcc3002f1'
+srcHash: '6c51b3f5abe3'
 title: 'Base de Investigación de Cría del Panda Gigante de Chengdu: Guía de viaje'
-description: Llega justo a la apertura (7:30am) para ver a los pandas en su momento más activo, antes de que se retiren del calor y de las multitudes.
-quickAnswer: Llega justo a la apertura (7:30am) para ver a los pandas en su momento más activo, antes de que se retiren del calor y de las multitudes. Reserva entre 2.5 y 4 horas para recorrer los recintos principales de pandas, la Casa de Cría Sun Shine Nursery House (crías de panda) y los senderos de los pandas rojos. La base se encuentra en 1375 Xiong Mao Da Dao, en el distrito de Chenghua, a unos 40–60 minutos en taxi o combinando metro y autobús desde el centro de Chengdu.
+description: Llega justo a la apertura para ver a los pandas en su momento más activo, antes de que se refugien del calor y de las multitudes.
+quickAnswer: Llega justo a la apertura para ver a los pandas en su momento más activo, antes de que se refugien del calor y de las multitudes. El horario de entrada es de 7:30am a 5pm de marzo a octubre y de 8am a 4:30pm de noviembre a febrero. Reserva entre 2.5 y 4 horas para recorrer los recintos principales de pandas, la Casa de Cría Sun Shine Nursery House (crías de panda) y los senderos de los pandas rojos. La base se encuentra en 1375 Xiong Mao Da Dao, en el distrito de Chenghua, a unos 40–60 minutos en taxi o combinando metro y autobús desde el centro de Chengdu.
 faq:
   - q: ¿Cómo llego a la Base de Pandas de Chengdu sin un tour?
     a: Toma la Línea 3 del metro hasta la estación Panda Avenue Station, y luego un taxi corto o un shuttle hasta la entrada, o simplemente reserva un Didi (aplicación de transporte tipo Uber) directamente desde tu hotel; suele ser la opción más fácil y económica según los estándares internacionales.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Planea al menos 2.5–3 horas para ver los jardines principales de pandas y el vivero, o hasta medio día si también quieres explorar el Jardín del Panda Rojo y el museo del panda sin prisas.
   - q: ¿Cuál es el mejor momento del día para ver a los pandas activos?
-    a: Ve justo a la apertura, entre las 7:30 y las 8:30am. Los pandas están más activos durante las horas frescas de la mañana y tienden a descansar por la tarde, especialmente en los meses más cálidos.
+    a: Ve justo a la apertura, a las 7:30am de marzo a octubre o a las 8am de noviembre a febrero. Al mediodía termina el turno de entrada de la mañana y comienza el de la tarde. El último acceso es a las 5pm de marzo a octubre y a las 4:30pm de noviembre a febrero. El personal empieza a desalojar el parque a las 6pm y a las 5:30pm, respectivamente. Los pandas están más activos durante las horas frescas de la mañana y tienden a descansar por la tarde, especialmente en los meses más cálidos.
   - q: ¿Vale la pena visitar la base de pandas si ya he visto pandas en un zoológico?
     a: 'Sí: la escala (más de 100 pandas), los recintos naturalizados, las ventanas de observación del vivero para las crías y el museo de conservación en el sitio ofrecen una experiencia mucho más profunda que una exhibición típica de zoológico.'
   - q: ¿Qué más hay cerca que pueda combinar con la visita?
@@ -42,9 +42,9 @@ La base es grande y en su mayoría al aire libre, con bastante caminata entre la
 
 ## Cuándo ir
 
-La mañana temprano es innegociable si quieres ver a los pandas haciendo algo más que dormir: llega a la apertura o justo después para adelantarte tanto al calor como a las multitudes de autobuses turísticos que van aumentando a media mañana. La primavera (marzo–mayo) y el otoño (septiembre–noviembre) traen un clima más templado y, en general, pandas más activos que durante el húmedo verano de Chengdu.
+Si quieres ver a los pandas haciendo algo más que dormir, es imprescindible ir a primera hora de la mañana. Llega a la apertura o justo después para adelantarte tanto al calor como a los grupos de turistas que van llegando en autobús en número creciente a media mañana. La base abre a las 7:30am de marzo a octubre y a las 8am de noviembre a febrero. La primavera (marzo–mayo) y el otoño (septiembre–noviembre) traen un clima más templado y, en general, pandas más activos que durante el húmedo verano de Chengdu.
 
-Los días entre semana son notablemente más tranquilos que los fines de semana y los días festivos nacionales chinos, cuando el número de turistas nacionales se dispara; evita visitar durante la Semana Dorada (Golden Week, principios de octubre) o el Año Nuevo Chino si es posible.
+Los días entre semana son notablemente más tranquilos que los fines de semana y los días festivos nacionales chinos, cuando el número de turistas nacionales se dispara. Algunos recintos cierran los lunes, salvo los festivos. Evita visitar durante la Semana Dorada (Golden Week, principios de octubre) o el Año Nuevo Chino si es posible.
 
 ## Cerca de allí y consejos
 

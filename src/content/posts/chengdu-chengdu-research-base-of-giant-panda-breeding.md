@@ -1,8 +1,6 @@
 ---
 title: 'Chengdu Research Base of Giant Panda Breeding: Travel Guide'
-description: >-
-  Arrive right at opening (7:30am) to see pandas at their most active, before
-  they retreat from the heat and crowds.
+description: Arrive right at opening to see pandas at their most active, before they retreat from the heat and crowds.
 country: China
 region: Chengdu
 category: attraction
@@ -26,48 +24,33 @@ gallery:
 place:
   id: ChIJ8VuaD-DQ7zYRd5EYh3BjzdM
   name: Chengdu Research Base of Giant Panda Breeding
-  address: >-
-    1375 Xiong Mao Da Dao, Cheng Hua Qu, Cheng Du Shi, Si Chuan Sheng, China,
-    610016
+  address: 1375 Xiong Mao Da Dao, Cheng Hua Qu, Cheng Du Shi, Si Chuan Sheng, China, 610016
   rating: 4.6
   userRatingsTotal: 3497
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15261964047182500215&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15261964047182500215&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 30.732969
   lng: 104.14581
   phone: +86 28 8351 0033
-  openingHours:
-    - 'Monday: 7:30 AM – 5:00 PM'
-    - 'Tuesday: 7:30 AM – 5:00 PM'
-    - 'Wednesday: 7:30 AM – 5:00 PM'
-    - 'Thursday: 7:30 AM – 5:00 PM'
-    - 'Friday: 7:30 AM – 5:00 PM'
-    - 'Saturday: 7:30 AM – 5:00 PM'
-    - 'Sunday: 7:30 AM – 5:00 PM'
+  hoursOmitted: Admission and park clearance times change with the season, see the guide
 tags:
   - chengdu
   - Giant Panda Breeding Base
-quickAnswer: >-
-  Arrive right at opening (7:30am) to see pandas at their most active, before
-  they retreat from the heat and crowds. Plan for 2.5–4 hours to cover the main
-  panda enclosures, the Sun Shine Nursery House (baby pandas), and the red panda
-  trails. The base sits at 1375 Xiong Mao Da Dao in Chenghua District, about a
-  40–60 minute taxi or metro-plus-bus ride from central Chengdu.
+quickAnswer: Arrive right at opening to see pandas at their most active, before they retreat from the heat and crowds. Admission runs from 7:30am to 5pm from March to October and from 8am to 4:30pm from November to February. Plan for 2.5–4 hours to cover the main panda enclosures, the Sun Shine Nursery House (baby pandas), and the red panda trails. The base sits at 1375 Xiong Mao Da Dao in Chenghua District, about a 40–60 minute taxi or metro-plus-bus ride from central Chengdu.
 faq:
   - q: How do I get to the Chengdu Panda Base without a tour?
     a: Take Metro Line 3 to Panda Avenue Station, then a short taxi or shuttle to the gate, or simply book a Didi (ride-hailing app) directly from your hotel. It's usually the easiest option and inexpensive by international standards.
   - q: How much time should I budget for the visit?
     a: Plan for at least 2.5–3 hours to see the main panda gardens and nursery, or up to half a day if you also want to explore the Red Panda Garden and the panda museum without rushing.
   - q: What's the best time of day to see pandas active?
-    a: Go right at opening, around 7:30–8:30am. Pandas are most active in the cooler morning hours and tend to rest through the afternoon, especially in warmer months.
+    a: Go right at opening, at 7:30am from March to October or 8am from November to February. Morning admission ends at noon, when afternoon admission begins, with last entry at 5pm from March to October and 4:30pm from November to February. Staff start clearing the park at 6pm and 5:30pm respectively. Pandas are most active in the cooler morning hours and tend to rest through the afternoon, especially in warmer months.
   - q: Is the panda base worth visiting if I've already seen pandas at a zoo?
     a: Yes, the scale (100+ pandas), the naturalistic enclosures, the nursery viewing windows for cubs, and the on-site conservation museum offer a much deeper experience than a typical zoo exhibit.
   - q: What else is nearby I can combine with the visit?
     a: The base is in Chenghua District on Chengdu's north side; many visitors pair it with a return trip into central Chengdu to visit Wenshu Monastery or Jinli Ancient Street later the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -84,13 +67,13 @@ Public bus routes 87, 198, and the dedicated panda-base tourist bus lines also r
 
 ## What to see
 
-Head straight to the Giant Panda Garden and the Sub-adult Panda Garden first, pandas are most active in the cool morning hours and tend to nap through the afternoon heat, especially in summer. The Sun Shine Nursery House is the highlight for most visitors, housing the youngest cubs, sometimes just weeks old, in glass-fronted nurseries. Don't rush past the Moon Ring Nursery and the Museum of Giant Pandas, which covers panda biology, evolution, and the base's breeding and conservation research in more depth than most visitors expect.
+Head straight to the Giant Panda Garden and the Sub-adult Panda Garden first. Pandas are most active in the cool morning hours and tend to nap through the afternoon heat, especially in summer. The Sun Shine Nursery House is the highlight for most visitors, housing the youngest cubs, sometimes just weeks old, in glass-fronted nurseries. Don't rush past the Moon Ring Nursery and the Museum of Giant Pandas, which covers panda biology, evolution, and the base's breeding and conservation research in more depth than most visitors expect.
 
 The Red Panda Garden, a separate and often less crowded loop, lets you get close to these fox-like, tree-climbing cousins of the giant panda. They're smaller, faster, and arguably more entertaining to watch. The base is large and mostly outdoors with a lot of walking between areas, so wear comfortable shoes and pace yourself; a golf-cart shuttle service circulates for those who want to skip sections.
 
 ## When to go
 
-Early morning is non-negotiable if you want to see pandas doing more than sleeping. Arrive at or just after opening to beat both the heat and the tour-bus crowds that build steadily through mid-morning. Spring (March–May), and autumn (September–November) bring milder weather and generally more active pandas than the humid Chengdu summer. Weekdays are noticeably quieter than weekends and Chinese public holidays, when domestic tourist numbers spike sharply. Avoid visiting during Golden Week (early October) or Chinese New Year if possible.
+Early morning is non-negotiable if you want to see pandas doing more than sleeping. Arrive at or just after opening to beat both the heat and the tour-bus crowds that build steadily through mid-morning. The base opens at 7:30am from March to October and 8am from November to February. Spring (March–May) and autumn (September–November) bring milder weather and generally more active pandas than the humid Chengdu summer. Weekdays are noticeably quieter than weekends and Chinese public holidays, when domestic tourist numbers spike sharply. Some enclosures close on Mondays, except on public holidays. Avoid visiting during Golden Week (early October) or Chinese New Year if possible.
 
 ## Nearby & tips
 

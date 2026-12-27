@@ -20,23 +20,14 @@ gallery: []
 place:
   id: ChIJO_wtXNqVuEwRBoNhbzRrcZg
   name: The Citadelle of Québec
-  address: '1 Côte de la Citadelle, Québec, QC G1R 3R2, Canada'
+  address: 1 Côte de la Citadelle, Québec, QC G1R 3R2, Canada
   rating: 4.6
   userRatingsTotal: 9802
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10984678839084483334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10984678839084483334&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 46.8077997
   lng: -71.2068986
   phone: +1 418-694-2800
-  openingHours:
-    - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 10:00 AM – 5:00 PM'
-    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
     updated: 2026-10-25T00:00:00.000Z
     weekdayQuiet:
@@ -50,38 +41,25 @@ place:
       - 15
       - 16
     venueId: ven_675a6372527a62684e6f425277457556714e5874775f4f4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - quebec city
   - hidden gem
-quickAnswer: The Citadelle of Québec is the star-shaped, still-active military fort on Cap Diamant, the highest point of Old Québec in Quebec City, and you see its interior on a guided tour. It opens 10am–5pm. It's calmest between 4pm and 5pm on weekdays, and on weekends between 10am and 1pm or 3pm and 5pm.
+quickAnswer: The Citadelle of Québec is the star-shaped, still-active military fort on Cap Diamant, the highest point of Old Québec in Quebec City, and you see its interior on a guided tour. From September to late May it opens from 10am to 5:30pm, except on Christmas Day and New Year's Day. It's calmest between 4pm and 5pm on weekdays, and on weekends between 10am and 1pm or 3pm and 5pm.
 faq:
   - q: When is the quietest time to visit the Citadelle of Québec?
-    a: >-
-      On weekdays it's calmest between 4pm and 5pm. On weekends the quiet
-      windows are 10am–1pm and 3pm–5pm. If you go late on a weekday, check when
-      the last guided tour leaves.
+    a: On weekdays it's calmest between 4pm and 5pm. On weekends the quiet windows are 10am–1pm and 3pm–5pm. If you go late on a weekday, check when the last guided tour leaves.
   - q: How do I get to the Citadelle from Old Québec?
-    a: >-
-      Walk through Porte Saint-Louis and head up Côte de la Citadelle to the
-      entrance at 1 Côte de la Citadelle. You can also climb the Promenade des
-      Gouverneurs stairs from Dufferin Terrace, beside Château Frontenac.
+    a: Walk through Porte Saint-Louis and head up Côte de la Citadelle to the entrance at 1 Côte de la Citadelle. You can also climb the Promenade des Gouverneurs stairs from Dufferin Terrace, beside Château Frontenac.
   - q: Can I explore the Citadelle on my own?
-    a: >-
-      Only partly. It's an active military base, so you see the interior on a
-      guided tour, in French or English. The Royal 22e Régiment Museum on site
-      adds more detail. Allow about 1.5 to 2 hours.
+    a: Only partly. It's an active military base, so you can only enter the fort on a guided tour, in French or English. You can visit the Royal 22e Régiment Museum on your own. Allow about 1.5 to 2 hours.
   - q: When is the Changing of the Guard?
-    a: >-
-      It runs in summer only, and the dates and start time are set each year.
-      Check the official Citadelle website for the current schedule before you
-      go.
+    a: It runs in summer only, and the dates and start time are set each year. Check the official Citadelle website for the current schedule before you go.
   - q: What's near the Citadelle?
-    a: >-
-      The Plains of Abraham are right next door. Dufferin Terrace, Château
-      Frontenac and the Parliament Building are all a short walk away.
+    a: The Plains of Abraham are right next door. Dufferin Terrace, Château Frontenac and the Parliament Building are all a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-07'
+updatedDate: '2026-12-28'
 ---
 
 ## A fort that still has a garrison
@@ -113,7 +91,7 @@ The ceremony runs in summer only, and its season and start time are set each yea
 
 The Citadelle is one of Quebec City's most-visited sights, and tour groups climb the hill all day in summer. Our crowd data shows where the gaps are. On weekdays the quietest window is 4pm–5pm. On weekends it's calmest from 10am to 1pm and again from 3pm to 5pm.
 
-The catch on a weekday is that 4pm is close to closing. Check the time of the last guided tour before you head up late. The site opens 10am–5pm, but hours change with the seasons and around holidays. The official site lists this month's schedule.
+The catch on a weekday is that 4pm is close to closing. Check the time of the last guided tour before you head up late. From September to late May the site opens from 10am to 5:30pm, except on Christmas Day and New Year's Day. Check the official website for summer hours.
 
 ## Getting past the gate: tours and etiquette
 

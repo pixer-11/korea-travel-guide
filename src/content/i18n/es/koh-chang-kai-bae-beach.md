@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: koh-chang-kai-bae-beach
-srcHash: '9c7db1d8656c'
+srcHash: '3f0caf05fd84'
 title: 'Playa Kai Bae: Guía de Viaje de Koh Chang (4.5★)'
 description: 'La playa Kai Bae se extiende en la costa oeste de Koh Chang, una larga curva de arena clara dividida en tres tramos diferenciados por afloramientos rocosos. 4.5★ (1.432 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La playa Kai Bae se extiende en la costa oeste de Koh Chang, una larga curva de arena clara dividida en tres tramos diferenciados por afloramientos rocosos. Es más tranquila y residencial que Klong Prao o White Sand Beach, cuenta con aguas poco profundas ideales para nadar y una hilera de puestos de mariscos frente al mar. La mejor luz y menos gente se encuentran al amanecer o a última hora de la tarde; el horario oficial es de 5:00 a 18:00 todos los días.
+quickAnswer: La playa Kai Bae se extiende en la costa oeste de Koh Chang, una larga curva de arena clara dividida en tres tramos diferenciados por afloramientos rocosos. Es más tranquila y residencial que Klong Prao o White Sand Beach, cuenta con aguas poco profundas ideales para nadar y una hilera de puestos de mariscos frente al mar. Al amanecer o a última hora de la tarde es cuando hay mejor luz y menos gente. Como es una playa pública, no hace falta ajustar la visita a ningún horario de apertura.
 faq:
   - q: ¿Cuál es el horario de la playa Kai Bae?
-    a: Abre todos los días de 5:00 a 18:00. No hay acceso nocturno, así que conviene planear las visitas al atardecer para terminar antes de las 18:00.
+    a: Es una playa pública sin puerta de acceso ni horario de apertura. Los restaurantes de mariscos de la propia playa siguen abiertos al caer la noche, así que resulta fácil venir a ver la puesta de sol.
   - q: ¿Cómo se llega a la playa Kai Bae desde el muelle del ferry?
-    a: Desde el muelle de Ao Sapparot, el trayecto dura entre 15 y 20 minutos en songthaew (taxi compartido tipo pickup) por la carretera costera. También se puede alquilar una moto para tener más flexibilidad.
+    a: Desde el muelle de Ao Sapparot, el trayecto dura unos 30 minutos en songthaew (taxi compartido tipo pickup) por la carretera costera. También se puede alquilar una moto para tener más flexibilidad.
   - q: ¿Cuál es el mejor momento para visitar Kai Bae sin aglomeraciones?
-    a: Tanto la mañana temprano, justo después de la apertura a las 5am, como la última hora de la tarde después de las 4pm, resultan mucho más tranquilas que el mediodía, sobre todo en temporada alta (noviembre a marzo).
+    a: A primera hora de la mañana y a última hora de la tarde, después de las 4pm, hay mucha más tranquilidad que al mediodía, sobre todo en temporada alta (de noviembre a marzo).
   - q: ¿Es buena la playa Kai Bae para nadar?
     a: 'Sí: la cala del norte, cerca del grupo de resorts, tiene un fondo marino suave y de pendiente gradual, con aguas calmas durante casi todo el año.'
   - q: ¿Qué más hay cerca de la playa Kai Bae?
@@ -22,11 +22,11 @@ faq:
 
 Kai Bae no se impone como las playas más grandes de Koh Chang. En realidad son tres calas unidas por promontorios rocosos, así que en lugar de un solo tramo uniforme de arena, se encuentran rincones distintos: algunos llenos de tumbonas y otros casi vacíos durante la marea baja.
 
-El tramo central es el más animado, con una hilera de parrillas de mariscos al aire libre y bares de playa a sus espaldas. Basta caminar diez minutos en cualquier dirección para que la multitud disminuya rápidamente. En el extremo sur, donde las rocas se adentran hacia Klong Prao, aparecen pozas de marea y algunas barcas longtail meciéndose amarradas.
+El tramo central es el más animado, con una hilera de parrillas de mariscos al aire libre y bares de playa a sus espaldas. Basta caminar diez minutos en cualquier dirección para que la multitud disminuya rápidamente. En el extremo sur, donde las rocas se adentran en el mar en dirección a Lonely Beach, hay pozas de marea y algunas barcas longtail que se mecen en sus amarres.
 
 ## Cómo llegar
 
-Kai Bae se ubica aproximadamente a mitad de la costa oeste de Koh Chang, a unos 15–20 minutos en songthaew (taxi compartido tipo pickup) desde el muelle de Ao Sapparot, donde atracan los ferries provenientes del continente.
+Kai Bae se ubica aproximadamente a mitad de la costa oeste de Koh Chang, a unos 30 minutos en songthaew (taxi compartido tipo pickup) desde el muelle de Ao Sapparot, donde atracan los ferries provenientes del continente.
 
 La mayoría de los visitantes llega de una de estas tres formas:
 - En songthaew desde el muelle o desde White Sand Beach (conviene negociar la tarifa antes de subir)
@@ -45,7 +45,7 @@ Durante la marea baja vale la pena recorrer las plataformas rocosas expuestas ha
 
 ## Cuándo ir
 
-La playa abre de 5am a 6pm todos los días, y ambos extremos de ese horario merecen la pena. Por la mañana temprano hay luz suave, la orilla está casi vacía y el aire aún es fresco antes de que llegue el calor del día.
+Aquí merece la pena venir tanto a primera hora de la mañana como a última hora de la tarde. Por la mañana temprano hay luz suave, la orilla está casi vacía y el aire aún es fresco antes de que llegue el calor del día.
 
 Por la tarde, aproximadamente entre las 4 y las 6pm, la arena se enfría y los puestos de mariscos empiezan a prepararse para la cena; es un buen momento para un paseo al atardecer antes de que se vaya la luz.
 

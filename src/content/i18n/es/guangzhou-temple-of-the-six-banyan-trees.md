@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: guangzhou-temple-of-the-six-banyan-trees
-srcHash: 'ee13a43438de'
+srcHash: 'ee402929572d'
 title: 'Templo de los Seis Árboles de Banyán: Guía de viaje de Guangzhou'
 description: 'El Templo de los Seis Árboles de Banyán es un templo budista en activo en el centro de Guangzhou, célebre por su Pagoda de las Flores (Hua Ta), una torre de nueve pisos con forma floral. 4.6★ (875 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Templo de los Seis Árboles de Banyán es un templo budista en activo en el centro de Guangzhou, célebre por su Pagoda de las Flores (Hua Ta), una torre de nueve pisos con forma floral. Abre todos los días de 8:00 a 17:00 y, como recibe muchos menos visitantes extranjeros que el Salón Ancestral del Clan Chen o el Templo Guangxiao, normalmente se pueden recorrer sus patios sin aglomeraciones. Para una visita tranquila y contemplativa, lo mejor es llegar un día laborable por la mañana.
+quickAnswer: El Templo de los Seis Árboles de Banyán es un templo budista en activo en el centro de Guangzhou, célebre por su Pagoda de las Flores (Hua Ta), una torre de nueve pisos con forma floral. Abre todos los días de 8:00 a 16:30 y, como recibe muchos menos visitantes extranjeros que el Salón Ancestral del Clan Chen o el Templo Guangxiao, normalmente se pueden recorrer sus patios sin aglomeraciones. Para una visita tranquila y contemplativa, lo mejor es llegar un día laborable por la mañana.
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar el Templo de los Seis Árboles de Banyán?
     a: Entre 45 minutos y una hora bastan para ver los salones y el exterior de la pagoda sin prisas; conviene añadir algo más de tiempo si el interior de la pagoda está abierto para subir.
   - q: ¿Cuál es el horario de apertura?
-    a: El templo abre todos los días de 8:00 a 17:00, sin día de cierre semanal.
+    a: El templo abre todos los días de 8:00 a 16:30, sin día de cierre semanal.
   - q: ¿Cómo se llega en metro?
     a: Hay que tomar la Línea 1 hasta la estación Ximenkou y caminar unos 10 minutos hacia el este por Liurong Lu hasta el muro exterior blanco del templo.
   - q: ¿Es un lugar poco conocido o un sitio turístico abarrotado?
@@ -26,7 +26,7 @@ Su elemento central es la Pagoda de las Flores, una torre octogonal de nueve pis
 
 ## Cómo llegar
 
-El templo se encuentra en el número 87 de Liu Rong Lu, en el distrito de Yuexiu, el casco histórico de Guangzhou. La estación de metro más cercana es Ximenkou, en la Línea 1, a unos 10 minutos caminando hacia el este.
+El templo se encuentra en el número 87 de Liu Rong Lu, en el distrito de Yuexiu, el casco histórico de Guangzhou. La estación de metro más cercana es Ximenkou, en la Línea 1, a unos 10 minutos a pie al oeste del templo.
 
 Desde allí, hay que seguir por Liurong Lu y estar atento al muro exterior blanco del templo y a la aguja de la pagoda, que asoma por encima de los tejados. Es una parada fácil de sumar a una mañana que también incluya el Templo Guangxiao y el Salón Ancestral del Clan Chen, ambos a un corto trayecto en taxi.
 
@@ -40,7 +40,7 @@ Aquellos árboles ya no existen, pero el nombre perduró. Al recorrer los salone
 
 ## Cuándo ir
 
-El templo mantiene un horario constante todos los días, de 8:00 a 17:00, sin día de cierre semanal. Al tratarse de un lugar poco conocido en comparación con los grandes emblemas turísticos de Guangzhou, es difícil encontrar aglomeraciones incluso en fin de semana.
+El templo mantiene un horario constante todos los días, de 8:00 a 16:30, sin día de cierre semanal. Al tratarse de un lugar poco conocido en comparación con los grandes emblemas turísticos de Guangzhou, es difícil encontrar aglomeraciones incluso en fin de semana.
 
 La mañana temprano sigue siendo el mejor momento: la luz entra en un ángulo precioso entre los árboles del patio y con frecuencia se tienen salones enteros para uno mismo. Conviene evitar los primeros días del Año Nuevo Chino y otras fechas importantes del calendario budista, cuando acuden más fieles locales para las ceremonias.
 

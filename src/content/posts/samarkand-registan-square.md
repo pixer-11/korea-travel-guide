@@ -1,6 +1,6 @@
 ---
 title: 'Registan Square: Samarkand Travel Guide (4.8★)'
-description: Registan Square is open daily 8am–8pm, and the three tiled madrasas glow best in the early morning or an hour before closing. 4.8★ (17,654 reviews). What visitors say, hours, and tips.
+description: Registan Square opens daily, and the three tiled madrasas glow best in the early morning or late afternoon. 4.8★ (17,654 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Samarkand
 category: attraction
@@ -21,23 +21,14 @@ gallery:
 place:
   id: ChIJN5PlwrcYTT8Rr5LMngOOLFM
   name: Registan Square
-  address: '140101, Samarkand, Samarqand Region, Uzbekistan'
+  address: 140101, Samarkand, Samarqand Region, Uzbekistan
   rating: 4.8
   userRatingsTotal: 17654
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5993321350323540655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5993321350323540655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 39.6546466
   lng: 66.9757669
   phone: +998 66 235 70 52
-  openingHours:
-    - 'Monday: 8:00 AM – 8:00 PM'
-    - 'Tuesday: 8:00 AM – 8:00 PM'
-    - 'Wednesday: 8:00 AM – 8:00 PM'
-    - 'Thursday: 8:00 AM – 8:00 PM'
-    - 'Friday: 8:00 AM – 8:00 PM'
-    - 'Saturday: 8:00 AM – 8:00 PM'
-    - 'Sunday: 8:00 AM – 8:00 PM'
   busyness:
     updated: 2026-08-13T00:00:00.000Z
     weekdayQuiet:
@@ -58,13 +49,14 @@ place:
       - 18
       - 19
     venueId: ven_4d464c4f4f676e4d4c357252385454596372776c50354e4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - samarkand
   - top attraction
-quickAnswer: Registan Square is open daily 8am–8pm, and the three tiled madrasas glow best in the early morning or an hour before closing. Go on a weekday between 8am and 11am (or by 10am on weekends) to beat the crowds. Afternoons from 1pm on weekends get packed with tour groups. Budget 1.5–2 hours to walk all three courtyards.
+quickAnswer: Registan Square opens daily, and the three tiled madrasas glow best in the early morning or late afternoon. Opening hours are 7am to midnight from 20 February to 20 November and 8am to 8pm from 20 November to 20 February. Go on a weekday between 8am and 11am or by 10am on weekends to beat the crowds. Afternoons from 1pm on weekends get packed with tour groups. Budget 1.5–2 hours to walk all three courtyards.
 faq:
   - q: What are Registan Square's opening hours?
-    a: It's open daily from 8:00 AM to 8:00 PM, with no listed weekly closure, but it's worth confirming locally before you go, especially around public holidays.
+    a: It's open daily from 7am to midnight from 20 February to 20 November and from 8am to 8pm from 20 November to 20 February.
   - q: When is the quietest time to visit?
     a: Weekdays between 8am and 11am are calmest. On weekends, aim to arrive before 10am — from 1pm onward weekend crowds build steadily until closing.
   - q: How long should I spend at Registan?
@@ -75,7 +67,7 @@ faq:
     a: Gur-e-Amir mausoleum, Shah-i-Zinda necropolis, and Siab Bazaar are all within a short taxi ride or walk, making for a full day of sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-13'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -94,13 +86,13 @@ Inside Tilya-Kori, the left-hand madrasa, the mosque interior is layered floor t
 
 Registan sits right in central Samarkand, an easy walk or short taxi ride from most hotels in the old town. Landmarks like Bibi-Khanym Mosque and the Siab Bazaar are a 10–15 minute walk north.
 
-Taxis and ride-hailing apps are cheap and simple here, just confirm the fare or that the meter's running before you set off. The square is fully pedestrianized, so you'll be dropped a short walk from the entrance gates.
+Taxis and ride-hailing apps are cheap and simple here. Just confirm the fare or check that the meter's running before you set off. The square is fully pedestrianized, so you'll be dropped a short walk from the entrance gates.
 
 ## When to go
 
-The square is open daily from 8am to 8pm. Foot-traffic data shows it's calmest on weekdays between 8am and 11am, and on weekends before 10am.
+The square is open daily from 7am to midnight from 20 February to 20 November and from 8am to 8pm from 20 November to 20 February. Foot-traffic data shows it's calmest on weekdays between 8am and 11am, and on weekends before 10am.
 
-Avoid rolling up on a weekend afternoon, crowds build steadily from 1pm through closing as tour buses cycle through. Late afternoon light, an hour or two before the 8pm close, is another good window if mornings don't suit your schedule, though it's busier than the opening hours.
+Avoid rolling up on a weekend afternoon, as crowds build steadily from 1pm until closing as tour buses cycle through. Late afternoon light is another good window if mornings don't suit your schedule, though it's busier than the opening hours.
 
 ## How to visit like a local
 
@@ -112,7 +104,7 @@ Registan is one of Uzbekistan's most visited sites, so this isn't a quiet secret
 - **Guides**: licensed guides wait near the entrance; agreeing a price upfront avoids awkward haggling later.
 - **Common mistake**: rushing through in 20 minutes for a photo and missing the side courtyards, where the crowds thin out fast and the detail on the tilework is best seen close up.
 
-Give yourself a proper 1.5 to 2 hours. Rushing is the single biggest regret visitors mention, the closer you look, the more the mosaic patterns reveal, and that only happens if you slow down.
+Give yourself a proper 1.5 to 2 hours. Rushing is the single biggest regret visitors mention. The closer you look, the more the mosaic patterns reveal, and that only happens if you slow down.
 
 ## Nearby, while you're there
 
@@ -122,4 +114,4 @@ Samarkand rewards a full day around the old town. Combine Registan with:
 - **Shah-i-Zinda**, a necropolis of tiled corridors and tombs, especially striking in soft morning light.
 - **Siab Bazaar**, for fresh bread, dried fruit and a genuinely local counterpoint to the monuments.
 
-Wear comfortable shoes for the stone paving, and bring water in summer, Samarkand afternoons run hot and there's little shade crossing the open square.
+Wear comfortable shoes for the stone paving and bring water in summer. Samarkand afternoons run hot and there's little shade crossing the open square.

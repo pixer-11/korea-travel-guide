@@ -1,6 +1,6 @@
 ---
 title: 'Gyeonggijeon Shrine: Jeonju Travel Guide (4.3★)'
-description: Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open daily 9am–6pm, and holds the portrait hall built in 1410 to honor Joseon Dynasty founder King Taejo. 4.3★ (2,062 reviews). What visitors say, hours, and tips.
+description: Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open daily at 9am, and holds the portrait hall built in 1410 to honor Joseon Dynasty founder King Taejo. 4.3★ (2,062 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Jeonju
 category: hidden-gem
@@ -20,29 +20,19 @@ gallery:
 place:
   id: ChIJ5WryHGAjcDURMUsEZ8rflR8
   name: Gyeonggijeon Shrine
-  address: '44 Taejo-ro, Wansan-gu, Jeonju, Jeonbuk State, South Korea'
+  address: 44 Taejo-ro, Wansan-gu, Jeonju, Jeonbuk State, South Korea
   rating: 4.3
   userRatingsTotal: 2062
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2275971247110376241&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2275971247110376241&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 35.8153492
   lng: 127.14979380000001
   phone: +82 63-287-1330
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
     updated: 2026-08-09T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
-      - 17
     weekendBusy:
       - 11
       - 12
@@ -50,43 +40,26 @@ place:
       - 14
       - 15
       - 16
-      - 17
     venueId: ven_38526c6672385a4573554d525544636a414748797257354a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - jeonju
   - old quarter
-quickAnswer: >-
-  Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open
-  daily 9am–6pm, and holds the portrait hall built in 1410 to honor Joseon
-  Dynasty founder King Taejo. Weekdays are noticeably calmer than weekends, when
-  crowds build steadily from 11am onward. Give it 45 minutes to an hour, and
-  pair it with a walk through the surrounding hanok streets in hanbok rental.
+quickAnswer: Gyeonggijeon Shrine sits right in the heart of Jeonju Hanok Village, open daily at 9am, and holds the portrait hall built in 1410 to honor Joseon Dynasty founder King Taejo. It closes at 6pm from November to February, 7pm from March to May and September to October, and 8pm from June to August. Last admission is an hour before closing. Weekdays are noticeably calmer than weekends, when crowds build steadily from 11am onward. Give it 45 minutes to an hour, and pair it with a walk through the surrounding hanok streets in hanbok rental.
 faq:
   - q: How much time should I plan for Gyeonggijeon Shrine?
-    a: >-
-      About 45 minutes to an hour is enough to see the main hall, portrait
-      exhibit, and side courtyards without rushing.
+    a: About 45 minutes to an hour is enough to see the main hall, portrait exhibit, and side courtyards without rushing.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 9am and 6pm stay calm throughout the day. Weekends get
-      busy from 11am onward, so arrive right at opening if you're going on a
-      Saturday or Sunday.
+    a: Weekdays are calm from opening at 9am, so mornings are a good choice in any season. Weekends get busy from 11am onward, so arrive right at opening if you're going on a Saturday or Sunday.
   - q: How do I get to Gyeonggijeon Shrine?
-    a: >-
-      It's a five-minute walk from the main entrance of Jeonju Hanok Village,
-      near Pungnammun Gate. From Jeonju Station, a taxi takes roughly 15
-      minutes.
+    a: It's a five-minute walk from the main entrance of Jeonju Hanok Village, near Pungnammun Gate. From Jeonju Station, a taxi takes roughly 15 minutes.
   - q: Is Gyeonggijeon Shrine open every day?
-    a: >-
-      Yes, it's open daily from 9:00 AM to 6:00 PM with no weekday closures,
-      though it's worth confirming hours before a special-holiday visit.
+    a: Yes, it opens daily at 9am and closes at 7pm from March to May and September to October, 8pm from June to August and 6pm from November to February. Last admission is one hour before closing.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      Jeondong Catholic Church and the hanok village's food and craft streets
-      are both within walking distance, making it easy to build a half-day loop.
+    a: Jeondong Catholic Church and the hanok village's food and craft streets are both within walking distance, making it easy to build a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Gyeonggijeon matters
@@ -109,13 +82,13 @@ Don't rush the grounds themselves:
 
 ## Getting there
 
-Gyeonggijeon sits at 44 Taejo-ro in Wansan-gu, right at the edge of Jeonju Hanok Village. Most visitors walk in from the village's main pedestrian streets. It's a five-minute stroll from the Jeonju Hanok Village entrance near Pungnammun Gate.
+Gyeonggijeon sits at 44 Taejo-ro in Wansan-gu, inside Jeonju Hanok Village. Most visitors walk in from the village's main pedestrian streets. It's a five-minute stroll from the Jeonju Hanok Village entrance near Pungnammun Gate.
 
 If you're coming from Jeonju Station, a taxi ride takes about 15 minutes. City buses also run toward the hanok village area, though walking from most downtown guesthouses is just as fast.
 
 ## When to go
 
-The shrine is open every day, 9am to 6pm, with no weekday variation. Foot-traffic data shows weekdays stay calm right through those hours, a rare case where there's no single bad hour to avoid.
+The shrine opens every day at 9am and closes at 7pm from March to May and September to October, 8pm from June to August and 6pm from November to February. Last admission is one hour before closing. Weekdays stay calm throughout the day, a rare case where there's no single bad hour to avoid.
 
 Weekends are different. Crowds build steadily from 11am onward and stay heavy the rest of the day. If you're visiting on a Saturday or Sunday, aim to arrive right at 9am, before the tour groups and hanbok-clad crowds arrive for photos.
 
@@ -131,7 +104,7 @@ Gyeonggijeon is well-known and draws heavy weekend traffic, so timing matters mo
 - **Avoid weekend afternoons**, especially after 11am, when tour groups and hanbok rental crowds peak
 - **Combine it** with nearby Jeondong Catholic Church and the Hanok Village's food streets, both a short walk away
 
-The biggest mistake visitors make is treating Gyeonggijeon as a five-minute photo stop before rushing back to the food stalls. The shrine rewards a slower pace, sit on the wooden platforms, read the exhibit placards, and notice how the roofline changes from building to building depending on its rank in the royal hierarchy.
+The biggest mistake visitors make is treating Gyeonggijeon as a five-minute photo stop before rushing back to the food stalls. The shrine rewards a slower pace. Sit on the wooden platforms, read the exhibit placards, and notice how the roofline changes from building to building depending on its rank in the royal hierarchy.
 
-Bring small bills for entry, wear shoes you can slip off if any hall requires it, and check official hours before visiting since holiday schedules occasionally shift the routine.
+Bring small bills for entry, wear shoes you can slip off if any hall requires it, and get through the gate at least an hour before closing.
 

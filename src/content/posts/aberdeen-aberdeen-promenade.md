@@ -15,23 +15,23 @@ gallery: []
 place:
   id: ChIJv81dAgMABDQRIMc9D2xaK3s
   name: Aberdeen Promenade
-  address: 'Aberdeen Praya Rd, Aberdeen, Hong Kong Island, Hong Kong'
+  address: Aberdeen Praya Rd, Aberdeen, Hong Kong Island, Hong Kong
   rating: 4
   userRatingsTotal: 2770
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8875286910822369056&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8875286910822369056&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.247002
   lng: 114.1551459
   phone: +852 2555 0103
   openingHours:
-    - 'Monday: 7:00 AM – 11:00 PM'
-    - 'Tuesday: 7:00 AM – 11:00 PM'
-    - 'Wednesday: 7:00 AM – 11:00 PM'
-    - 'Thursday: 7:00 AM – 11:00 PM'
-    - 'Friday: 7:00 AM – 11:00 PM'
-    - 'Saturday: 7:00 AM – 11:00 PM'
-    - 'Sunday: 7:00 AM – 11:00 PM'
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
+  hoursSource: https://www.lcsd.gov.hk/clpss/en/webApp/Facility/Details.do?did=11&fcid=&ftid=165
 tags:
   - aberdeen
   - hidden gem
@@ -49,7 +49,7 @@ faq:
     a: Yes, sampans ferry passengers across the harbour to Ap Lei Chau for a small cash fare, a good way to see the fishing boats up close.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ Look out for:
 
 Aberdeen sits on the south side of Hong Kong Island, a world away from the Central skyline in feel if not in distance.
 
-- **Bus:** Routes from Central (Exchange Square) and Causeway Bay run directly to Aberdeen, journey is roughly 20–30 minutes depending on traffic.
+- **Bus:** Routes from Central (Exchange Square) and Causeway Bay run directly to Aberdeen. The journey takes roughly 20–30 minutes depending on traffic.
 - **Taxi:** Straightforward from Central or Ocean Park, usually 15–20 minutes.
 - **On foot:** If you're coming from Ocean Park, it's a manageable downhill walk of about 15–20 minutes.
 

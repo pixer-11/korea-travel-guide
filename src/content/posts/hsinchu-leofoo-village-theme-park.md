@@ -24,58 +24,33 @@ gallery:
 place:
   id: ChIJV-Ai7AQ8aDQRU-Dpi0F7gUE
   name: Leofoo Village Theme Park
-  address: '仁安里拱子溝 60 號, Guanxi Township, Hsinchu County, Taiwan 306'
+  address: 仁安里拱子溝 60 號, Guanxi Township, Hsinchu County, Taiwan 306
   rating: 4.6
   userRatingsTotal: 58697
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4720189405911441491&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4720189405911441491&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.8252617
   lng: 121.1806044
   phone: +886 3 547 5665
-  openingHours:
-    - 'Monday: 9:30 AM – 5:00 PM'
-    - 'Tuesday: 9:30 AM – 5:00 PM'
-    - 'Wednesday: 9:30 AM – 5:00 PM'
-    - 'Thursday: 9:30 AM – 5:00 PM'
-    - 'Friday: 9:30 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 7:30 PM'
-    - 'Sunday: 9:00 AM – 7:30 PM'
+  hoursOmitted: Hours vary by date and season, see the guide
 tags:
   - hsinchu
   - park
-quickAnswer: >-
-  Leofoo Village Theme Park in Guanxi Township, Hsinchu County, is Taiwan's
-  largest theme park, split into six themed zones from Arabia to the Wild West,
-  with an African Safari drive-through as its signature feature. Weekdays run
-  9:30am–5pm; Saturdays and Sundays stretch to 9am–7:30pm, so a weekend visit
-  buys nearly three extra hours. It's very popular, so arrive at opening and
-  tackle headline rides first.
+quickAnswer: Leofoo Village Theme Park in Guanxi Township, Hsinchu County, is Taiwan's largest theme park, split into six themed zones from Arabia to the Wild West, with an African Safari drive-through as its signature feature. Standard hours are from 9am to 5pm, with possible extensions in summer, at Lunar New Year and on special holidays. It's very popular, so arrive at opening and tackle headline rides first.
 faq:
   - q: How do I get to Leofoo Village Theme Park from Hsinchu?
-    a: >-
-      Take a shuttle bus from Hsinchu HSR Station, or drive via National Highway
-      3; there's no direct rail line to the park, and on-site parking is
-      available for those driving.
+    a: Take a shuttle bus from Hsinchu HSR Station, or drive via National Highway 3; there's no direct rail line to the park, and on-site parking is available for those driving.
   - q: What are the opening hours?
-    a: >-
-      Monday to Friday it's 9:30am–5pm; Saturday and Sunday hours extend to
-      9am–7:30pm, giving weekend visitors nearly three extra hours.
+    a: Standard hours are from 9am to 5pm all year, with possible extensions in summer, at Lunar New Year and on special holidays. Check the official calendar for your date. On days that run until 6pm, only the Wild West area stays open after 5pm.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget six to eight hours to see the African Safari, ride two or three
-      headline attractions, and catch one animal show.
+    a: Budget six to eight hours to see the African Safari, ride two or three headline attractions, and catch one animal show.
   - q: Is it worth visiting on a weekday versus weekend?
-    a: >-
-      Weekdays close earlier (5pm) but have thinner crowds; weekends run until
-      7:30pm but draw much bigger lines, especially on the marquee coasters.
+    a: Weekdays have thinner crowds, while weekends draw much bigger lines, especially on the marquee coasters.
   - q: What's the park's standout feature?
-    a: >-
-      The African Safari, a drive-through wildlife zone with lions, giraffes and
-      zebras, viewed by tram or car depending on the day.
+    a: The African Safari, a drive-through wildlife zone with lions, giraffes and zebras, viewed by tram or car depending on the day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-28'
 ---
 
 ## What's actually inside
@@ -88,9 +63,9 @@ The park consistently pulls one of the highest review counts of any Taiwan attra
 
 ## Hours that actually change your plan
 
-Monday through Friday, gates run 9:30am to 5pm, a tight window if you want rides and the safari and a show. Saturday and Sunday hours extend to 9am–7:30pm, nearly three extra hours and an earlier start.
+Standard hours are from 9am to 5pm, a tight window if you want rides and the safari and a show. Hours may extend in summer, at Lunar New Year and on special holidays, though on days that run until 6pm only the Wild West area stays open after 5pm.
 
-If your schedule allows any day of the week, pick a weekend for the longer hours despite the bigger crowds, or a weekday if you'd rather trade an hour or two of park time for thinner lines. Confirm hours on the official site before booking transport, since seasonal schedules do shift.
+If your schedule allows any day of the week, pick a weekday for thinner lines. Confirm hours on the official site before booking transport, since seasonal schedules do shift.
 
 ## Beating the queues at a very popular park
 
@@ -101,7 +76,7 @@ Practical moves:
 - Arrive at the gate before opening time and head straight to the Wild West coaster zone first; it fills quickest.
 - Save the African Safari drive-through for late morning, after the initial rush has spread across the park.
 - Watch for animal show times posted at the entrance and plan ride queues around them rather than the reverse.
-- Weekday visitors get a shorter window (5pm close) but noticeably shorter lines than weekend crowds.
+- Weekday visitors get noticeably shorter lines than weekend crowds.
 
 Locals don't treat this as their personal spot the way they might a night market, so there's no insider back door: everyone queues the same way, tourist or not.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: new-orleans-longue-vue-house-and-gardens
-srcHash: '79784f3f9cbd'
+srcHash: '404ef9546498'
 title: 'Longue Vue House and Gardens: Guía de viaje de Nueva Orleans'
 description: 'Longue Vue House and Gardens es una finca de los años 40 de 3,2 hectáreas cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. 4.7★ (847 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Longue Vue House and Gardens es una finca de los años 40 de 3,2 hectáreas cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. Es tranquila y poco visitada en comparación con las grandes atracciones de la ciudad: ve justo a la apertura (de 8 a 9 a.m. entre semana) para encontrar los senderos más vacíos. Calcula entre 90 minutos y dos horas para la casa y los jardines.'
+quickAnswer: Longue Vue House and Gardens es una finca de los años 40 de 3,2 hectáreas cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. Es tranquila y poco visitada en comparación con las grandes atracciones de la ciudad. Ve cuando abren los jardines, entre las 8 y las 9 a.m. entre semana, para encontrar los senderos lo más despejados posible. Calcula entre 90 minutos y dos horas para la casa y los jardines.
 faq:
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: 'Calcula entre 90 minutos y dos horas: unos 45-60 minutos para el recorrido guiado por la casa y otros 45-60 minutos para recorrer a tu propio ritmo las 3,2 hectáreas de jardines.'
   - q: ¿Cuál es el momento más tranquilo para visitar?
-    a: Entre semana, de 8 a 9 a.m. es la hora más calmada de toda la semana. Los fines de semana, llega entre las 8 y las 10 a.m., antes de que aumente la afluencia entre las 9 a.m. y las 4 p.m.
+    a: Entre semana, de 8 a 9 a.m. es la hora más calmada de toda la semana. Los fines de semana, llega entre las 8 y las 9 a.m., antes de que empiece a llegar más gente.
   - q: ¿Necesito coche para llegar?
     a: 'Es más sencillo con coche, servicio de transporte privado (rideshare) o taxi: no hay parada de transporte público directa, pero hay estacionamiento gratuito en el propio recinto, en 7 Bamboo Rd.'
   - q: ¿Puedo visitar solo los jardines sin el recorrido por la casa?
-    a: Sí, los jardines están abiertos para pasear sin guía, mientras que el interior generalmente se ve mediante un recorrido guiado por un docente; consulta el horario de los recorridos del día al llegar.
+    a: Sí, puedes pasear por los jardines por tu cuenta todos los días de 8 a.m. a 5 p.m., pero solo puedes entrar en la casa con un recorrido guiado. El primer recorrido por la casa empieza a las 10 a.m. y el último, a las 4 p.m. El último recorrido combinado por la casa y los jardines empieza a las 2:30 p.m.
   - q: ¿Qué hay cerca si quiero combinar visitas?
     a: City Park, el New Orleans Museum of Art y el Botanical Garden están a solo minutos de distancia, lo que hace que Longue Vue sea un complemento fácil para un día en City Park.
 ---
@@ -28,7 +28,7 @@ El verdadero atractivo para muchos visitantes está afuera. 3,2 hectáreas de ja
 
 ## Qué ver
 
-En el interior, los recorridos guiados por docentes te llevan por las habitaciones principales; no puedes simplemente deambular sin acompañamiento por la mayor parte de la casa. Afuera, eres libre de recorrer a tu propio ritmo.
+En el interior, los guías te llevan por las habitaciones principales. Solo puedes entrar en la casa con un recorrido guiado. Afuera, eres libre de recorrer a tu propio ritmo.
 
 No te pierdas:
 
@@ -47,9 +47,9 @@ El transporte público no llega directamente hasta la puerta, así que un coche,
 
 ## Cuándo ir
 
-Longue Vue abre todos los días; verifica el horario vigente antes de ir. La primavera es la temporada alta de los jardines (las azaleas y el olivo dulce perfuman los senderos), pero la estructura de los jardines se sostiene en cualquier época del año.
+Los jardines abren todos los días de 8 a.m. a 5 p.m. Los recorridos por la casa empiezan a las 10 a.m., 11:30 a.m., 1 p.m., 2:30 p.m. y 4 p.m. En todos esos horarios, salvo el último, también hay recorridos combinados por la casa y los jardines. La primavera es la temporada alta de los jardines (las azaleas y el olivo dulce perfuman los senderos), pero la estructura de los jardines se sostiene en cualquier época del año.
 
-Los patrones de afluencia aquí son más suaves que en casi cualquier otro sitio turístico de Nueva Orleans. Entre semana, de 8 a 9 a.m. es el tramo más tranquilo de toda la semana. Los fines de semana, las mañanas de 8 a 10 a.m. son tu mejor opción antes de que aumente la actividad; la afluencia de fin de semana crece de forma constante desde las 9 a.m. y se mantiene alta hasta las 4 p.m.
+Los patrones de afluencia aquí son más suaves que en casi cualquier otro sitio turístico de Nueva Orleans. Entre semana, de 8 a 9 a.m. es el tramo más tranquilo de toda la semana. Los fines de semana, llega entre las 8 y las 9 a.m., ya que la afluencia aumenta de forma constante desde las 9 a.m. y se mantiene alta hasta las 4 p.m.
 
 ## Cómo visitar como un local
 

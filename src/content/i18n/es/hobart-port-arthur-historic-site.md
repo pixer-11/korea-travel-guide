@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hobart-port-arthur-historic-site
-srcHash: '88c6491ce959'
+srcHash: 'b2ffa68fbf7c'
 title: 'Sitio Histórico de Port Arthur: guía de viaje desde Hobart (4.6★)'
 description: Antiguo presidio en la península de Tasmania (Tasman Peninsula), el Sitio Histórico de Port Arthur queda a unos 90 minutos en coche al sureste de Hobart por la Arthur Highway. Con una valoración de 4.6★ (11,611 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En la península de Tasmania (Tasman Peninsula), a unos 90 minutos en coche al sureste de Hobart por la Arthur Highway, se conserva el antiguo presidio que hoy es el Sitio Histórico de Port Arthur. Conviene reservarle el día entero. Abre todos los días de 9am a 5pm, y quien llega hacia las 9am tiene tiempo de sobra para hacer el crucero por la bahía, recorrer las ruinas principales y visitar la Isla de los Muertos (Isle of the Dead) antes del cierre.
+quickAnswer: En la península de Tasmania (Tasman Peninsula), a unos 90 minutos en coche al sureste de Hobart por la Arthur Highway, se conserva el antiguo presidio que hoy es el Sitio Histórico de Port Arthur. Conviene reservarle el día entero. Abre todos los días de 9am a 5pm, excepto el día de Navidad, y quien llega hacia las 9am tiene tiempo para hacer el crucero por la bahía, recorrer las ruinas principales y visitar la Isla de los Muertos (Isle of the Dead) antes del cierre.
 faq:
   - q: ¿A qué distancia de Hobart se encuentra el Sitio Histórico de Port Arthur?
     a: Se tarda unos 90 minutos en coche desde Hobart, en dirección sureste. Hay que cruzar el puente Tasman (Tasman Bridge) y tomar la Arthur Highway (A9), que pasa por Sorell y luego desciende por la península de Tasmania. Si usted no conduce, lo más habitual es apuntarse a una excursión de un día en autocar desde Hobart.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de la semana, de 9am a 5pm. Una vez cerrado, se organizan visitas nocturnas de fantasmas que se reservan aparte. Las fechas pueden consultarse en la web oficial.
+    a: Abre todos los días de 9am a 5pm, excepto el día de Navidad. Las visitas nocturnas de fantasmas se organizan de miércoles a domingo después del cierre y se reservan aparte. Consulte los horarios en la web oficial.
   - q: ¿Cuánto tiempo hay que dedicar a Port Arthur?
     a: Lo ideal es pasar allí el día entero. Entre el paseo introductorio, el crucero por la bahía, la Penitenciaría, la Prisión Separada, la iglesia y las casas restauradas se van fácilmente cinco o seis horas. Y eso sin contar la visita a la Isla de los Muertos o a Point Puer, ni las paradas que haga por la carretera.
   - q: ¿Cómo se pueden evitar las aglomeraciones?
@@ -55,7 +55,7 @@ Buenas paradas por el camino:
 
 ## Tómese el día con calma
 
-El recinto abre todos los días de la semana, de 9am a 5pm. Si sale de Hobart con tiempo suficiente para estar allí justo a la apertura, a las 9am, se adelantará a las multitudes de los autocares. Estos suelen llegar a media mañana, así que madrugar le permitirá, por lo general, ver la Prisión Separada antes que los grupos.
+El recinto abre todos los días de 9am a 5pm, excepto el día de Navidad. Si sale de Hobart con tiempo suficiente para estar allí justo a la apertura, a las 9am, se adelantará a las multitudes de los autocares. Estos suelen llegar a media mañana, así que madrugar le permitirá, por lo general, ver la Prisión Separada antes que los grupos.
 
 El recinto es amplio y las laderas están cubiertas de hierba. Algunos senderos que suben a la iglesia y a las casas son empinados. En Tasmania el tiempo puede cambiar de repente, incluso en verano, por lo que conviene llevar una prenda impermeable. Tras el cierre diurno se organizan visitas nocturnas de fantasmas. Se reservan aparte, así que consulte las fechas y los precios vigentes en la web oficial de Port Arthur.
 

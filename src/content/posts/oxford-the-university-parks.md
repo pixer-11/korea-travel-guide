@@ -21,23 +21,16 @@ place:
   lat: 51.761762499999996
   lng: -1.2534982
   phone: +44 1865 282040
-  openingHours:
-    - 'Monday: 7:45 AM – 5:00 PM'
-    - 'Tuesday: 7:45 AM – 5:00 PM'
-    - 'Wednesday: 7:45 AM – 5:00 PM'
-    - 'Thursday: 7:45 AM – 5:00 PM'
-    - 'Friday: 7:45 AM – 5:00 PM'
-    - 'Saturday: 7:45 AM – 5:00 PM'
-    - 'Sunday: 7:45 AM – 5:00 PM'
+  hoursOmitted: Closing times change with daylight throughout the year, see the guide
 tags:
   - oxford
   - park
-quickAnswer: The University Parks in Oxford is a 70-acre stretch of riverside parkland on South Parks Road, a short walk north-east of the city centre and right behind the Museum of Natural History. Give it an hour or two for a loop down to the River Cherwell, a look at the cricket ground and the landscaped beds. The gates lock at dusk and closing times change through the year, so check the notice at the entrance before you set off.
+quickAnswer: The University Parks in Oxford is a 70-acre stretch of riverside parkland on South Parks Road, a short walk north-east of the city centre and right behind the Museum of Natural History. Give it an hour or two for a loop down to the River Cherwell, a look at the cricket ground and the landscaped beds. The Parks open at 7:45am daily except on Christmas Eve. Closing times change with daylight, so check the notice at the entrance before you set off.
 faq:
   - q: How do I get to The University Parks from central Oxford?
     a: Walk north up Parks Road from Broad Street, past the Science Area, to the gate between the Museum of Natural History and Keble College. It takes about fifteen minutes from Carfax. Parking nearby is very limited, so if you're driving, use a Park & Ride site.
   - q: What time do The University Parks close?
-    a: The Parks lock at dusk, so closing time changes through the year. Each entrance has a noticeboard with the current time. Check it when you arrive so you aren't locked in.
+    a: The Parks and Mesopotamia open at 7:45am daily except on Christmas Eve, when both are closed. The gates lock at closing time, which changes with daylight through the year. Each entrance has a noticeboard with the current time. Check it when you arrive so you aren't locked in.
   - q: How long should I spend there?
     a: A relaxed walk around the perimeter, including the Cherwell riverbank and the Rainbow Bridge, takes about an hour. Allow up to two hours if you add the Mesopotamia walk or stop to watch the cricket.
   - q: Can I watch cricket at The University Parks?
@@ -54,6 +47,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-28'
 ---
 
 ## Where the Science Area gives way to grass
@@ -75,7 +69,7 @@ The path you want is the riverside one. Along the way you'll find:
 
 A relaxed circuit takes about an hour. Add Mesopotamia and you can stretch it to two.
 
-## Cricket, croquet and the planted borders
+## Cricket and the planted borders
 
 Sport fills the middle of the park. The cricket ground in the centre is home to Oxford University Cricket Club, and the club has hosted county sides here since the late 1800s. On match days you can watch from the grass by the pavilion, with no stands and no gate in the way.
 
@@ -85,8 +79,8 @@ Elsewhere the ground is split into pitches and open lawn, used for informal game
 
 The Parks run on posted rules, and the regulars follow them. These are the habits that matter:
 
-- **Check the closing time at the gate.** The Parks lock at dusk, so the time moves through the year. It's printed on the noticeboard at each entrance. Don't count on a gate being open after dark.
-- **Read the rules on dogs and bikes.** They're posted at the entrances too, and wardens do enforce them. Wheel a bike through rather than ride it unless a sign says otherwise.
+- **Check the closing time at the gate.** The Parks and Mesopotamia open at 7:45am daily except on Christmas Eve, when both are closed. The gates lock at closing time, which changes with daylight through the year. It's printed on the noticeboard at each entrance. Don't count on a gate being open after dark.
+- **Read the rules on dogs and bikes.** They're posted at the entrances too, and wardens do enforce them. Wheel a bike through rather than ride it unless a sign says otherwise. The cycle track between South Lodge and Marston End closes on 25 December and 1 January.
 - **Keep off a pitch during a game.** Cricket balls travel, and players expect walkers to go around the boundary.
 - **Take your litter with you.** Bins are near the gates, not dotted across every lawn.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: frankfurt-main-tower
-srcHash: 'c0acbe93b5fc'
+srcHash: 'b601aa2855dd'
 title: 'MAIN TOWER: guía de viaje de Fráncfort (4.6★)'
 description: 'Con sus 200 metros, el MAIN TOWER se alza en la Neue Mainzer Straße, en pleno distrito financiero de Fráncfort, y es el único rascacielos de la ciudad con un mirador público al aire libre en la azotea. Valoración de 4.6★ (7,571 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En la Neue Mainzer Straße, en pleno distrito financiero de Fráncfort, se levanta el MAIN TOWER: un rascacielos de 200 metros y el único de la ciudad cuya azotea acoge un mirador público al aire libre. Entre semana, la franca más tranquila va de 7pm a 10pm, y los viernes y sábados el horario se alarga hasta las 11pm. Si sube tarde, verá el perfil urbano iluminado con muy poca gente alrededor.'
+quickAnswer: 'En la Neue Mainzer Straße, en pleno distrito financiero de Fráncfort, se levanta el MAIN TOWER: un rascacielos de 200 metros y el único de la ciudad cuya azotea acoge un mirador público al aire libre. Abre a las 10am. En verano cierra a las 9pm, salvo los viernes y sábados, que cierra a las 11pm, y en invierno cierra dos horas antes. Si desea disfrutar de una visita tranquila y terminarla viendo cómo se encienden las luces de la ciudad, pruebe a subir un viernes de verano a partir de las 7pm.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Main Tower?
-    a: Entre semana, la mayor calma se da de 7pm a 10pm. De lunes a jueves la torre cierra a las 9pm, de modo que la franja tranquila va de 7pm hasta el cierre; el viernes, en cambio, permanece abierta hasta las 11pm. Según los datos de afluencia, los fines de semana la tranquilidad se mantiene durante todo el día, de 10am a 11pm, sin ninguna hora punta destacada.
+    a: En verano, entre semana, la mayor calma se da a partir de las 7pm, y los viernes puede quedarse hasta las 11pm. En invierno, el mirador cierra a las 7pm de lunes a jueves, por lo que el viernes es el único día entre semana en que se puede disfrutar de una velada tranquila. Los fines de semana reina la tranquilidad durante todo el horario de apertura, sin ninguna hora punta destacada.
   - q: ¿Cómo se llega al Main Tower en transporte público?
     a: Puede tomar el S-Bahn hasta Taunusanlage o el U-Bahn (U1–U5, U8) hasta Willy-Brandt-Platz. Desde cualquiera de las dos estaciones, hasta Neue Mainzer Str. 52–58 hay un paseo corto. Desde el aeropuerto de Fráncfort, el S-Bahn llega directamente a Taunusanlage.
   - q: ¿Cuál es el horario de apertura?
-    a: De domingo a jueves abre de 10am a 9pm; los viernes y sábados, de 10am a 11pm. El último acceso se permite antes de la hora de cierre. Con tormenta o viento fuerte, el mirador puede cerrarse con poca antelación, así que conviene consultar la web oficial los días de mal tiempo.
+    a: En verano, el mirador abre de 10am a 9pm de domingo a jueves y los festivos, y de 10am a 11pm los viernes y sábados. En invierno cierra dos horas antes, a las 7pm y a las 9pm, respectivamente. El horario se ajusta coincidiendo con el cambio de hora. El último ascensor de subida sale 45 minutos antes del cierre. Con tormenta o viento fuerte, el mirador puede cerrarse con poca antelación, así que conviene consultar la web oficial los días de mal tiempo.
   - q: ¿Hay control de seguridad? ¿Qué conviene no llevar?
     a: Sí. A pie de calle hay un control similar al de los aeropuertos, con escáner de equipaje y arco detector. Deje las maletas grandes en el hotel o en las taquillas de la estación, y no lleve navajas ni objetos parecidos.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
@@ -26,7 +26,7 @@ El edificio, situado en Neue Mainzer Str. 52–58, se terminó en 1999 y alberga
 
 ## Cómo llegar a la Neue Mainzer Straße
 
-La torre se encuentra en el borde occidental del centro (Innenstadt), donde las antiguas murallas dieron paso al parque Taunusanlage. Hay dos estaciones a pocos minutos a pie:
+La torre se encuentra en el borde occidental del centro (Innenstadt), donde las antiguas murallas dieron paso al parque Taunusanlage. Se puede llegar a pie desde tres estaciones:
 
 - **Taunusanlage** (S-Bahn, en el túnel central por el que pasan la mayoría de las líneas S): atraviese el parque en dirección sureste.
 - **Willy-Brandt-Platz** (U-Bahn U1–U5 y U8): suba hacia el norte por la Neue Mainzer Straße.
@@ -61,13 +61,13 @@ Cuando empeora el tiempo, el mirador cierra. Por seguridad, las tormentas, el hi
 
 ## La hora de la visita: mejor tarde que temprano
 
-El horario se presta a una visita al atardecer. La torre abre todos los días a las 10am; de domingo a jueves cierra a las 9pm, y los viernes y sábados, a las 11pm.
+El horario se presta a una visita al atardecer. La torre abre todos los días a las 10am. En verano cierra a las 9pm de domingo a jueves y a las 11pm los viernes y sábados. En invierno cierra dos horas antes, a las 7pm y a las 9pm, respectivamente.
 
-Los datos de afluencia apuntan en la misma dirección. Entre semana, la franja más tranquila es la de 7pm–10pm, que de lunes a jueves se reduce al intervalo entre las 7pm y el cierre de las 9pm. El viernes, en cambio, se disfruta de tres horas completas de calma mientras se van encendiendo las luces del distrito financiero.
+Los datos de afluencia apuntan en la misma dirección. En verano, de lunes a jueves, las 7pm son una buena hora para llegar con tranquilidad, dos horas antes del cierre. Los viernes de verano, la franja tranquila va de 7pm a 10pm, mientras se van encendiendo a su alrededor las luces del distrito financiero. En invierno, el viernes es el único día entre semana en que el mirador sigue abierto después de las 7pm.
 
-Los fines de semana la tranquilidad se extiende a todo el día, de 10am–11pm, sin ninguna hora punta destacada. El sábado es la jornada más relajada para subir cuando mejor le convenga. El domingo, no olvide que el cierre se adelanta a las 9pm.
+Los fines de semana la tranquilidad se mantiene durante todo el horario de apertura, sin ninguna hora punta destacada. El sábado es la jornada más relajada para subir cuando mejor le convenga. El domingo, no olvide que el cierre se adelanta a las 9pm en verano y a las 7pm en invierno.
 
-El último acceso se permite antes de la hora oficial de cierre, y el tiempo puede acortar la velada. No deje la visita para los últimos minutos.
+El último ascensor de subida sale 45 minutos antes del cierre, y el tiempo puede acortar la velada. No deje la visita para los últimos minutos.
 
 ## Subir sin esperas
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kobe-kobe-nunobiki-herb-gardens-ropeway
-srcHash: '4297d7f7d801'
+srcHash: 'c8f77fcd772d'
 title: 'Jardines de Hierbas Nunobiki de Kobe y su teleférico: guía de viaje (4,5★)'
 description: 'Los Jardines de Hierbas Nunobiki de Kobe, junto con su teleférico, se asientan en las laderas del monte Rokko, sobre la estación de Shin-Kobe, a la que se llega en una cabina que sube en unos diez minutos. 4,5★ (7.566 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Los Jardines de Hierbas Nunobiki de Kobe y su teleférico se asientan en las laderas del monte Rokko, sobre la estación de Shin-Kobe, a la que se llega en una cabina que sube en unos diez minutos. Los fines de semana la afluencia aumenta entre las 10:00 y las 16:00; si vas un sábado o domingo, conviene apuntar a la franja de 17:00 a 20:00, cuando los jardines permanecen abiertos hasta más tarde y hay menos gente en el teleférico. Calcula entre dos y tres horas para la visita, incluyendo la subida y la bajada.
+quickAnswer: Los Jardines de Hierbas Nunobiki de Kobe y su teleférico se asientan en las laderas del monte Rokko, sobre la estación de Shin-Kobe, a la que se llega en una cabina que sube en unos diez minutos. Los fines de semana la afluencia aumenta entre las 10:00 y las 16:00. Desde finales de diciembre hasta mediados de marzo, los jardines abren todos los días de 10:00 a 17:00. En 2027, tanto los jardines como el teleférico cerrarán por inspección del 22 de enero al 19 de febrero. Calcula entre dos y tres horas para la visita, incluyendo la subida y la bajada.
 faq:
   - q: ¿Cómo se llega a los Jardines de Hierbas Nunobiki de Kobe y su teleférico?
     a: Desde la estación de Shin-Kobe (Shinkansen y metro) se camina unos minutos hasta la estación base del teleférico. Desde allí, la cabina sube hasta los jardines en unos diez minutos.
   - q: ¿Cuál es el momento más tranquilo para visitarlo en fin de semana?
-    a: La franja de 17:00 a 20:00 es la más tranquila los sábados y domingos, días en que los jardines permanecen abiertos hasta las 20:15. Conviene evitar el tramo de 10:00 a 16:00, que es el más concurrido.
+    a: Los fines de semana, la franja de 10:00 a 16:00 es la más concurrida. Cuando hay apertura nocturna, la franja de 17:00 a 20:00 es la más tranquila, aunque normalmente a partir de las 17:00 solo está abierta la zona del mirador de la cima. Desde finales de diciembre hasta mediados de marzo no hay apertura nocturna, así que en esas fechas procura llegar a las 10:00, justo cuando abren los jardines.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre dos y tres horas son suficientes para el trayecto en teleférico, un paseo por las principales zonas del jardín y un café o una comida en la parte alta.
   - q: ¿Se puede subir caminando en lugar de tomar el teleférico?
@@ -36,11 +36,11 @@ Cerca de la parte alta hay un restaurante que sirve platos elaborados con hierba
 
 ## Horarios y mejor momento para ir
 
-Los días laborables los jardines cierran a las 16:45, así que conviene subir en teleférico a más tardar a primera hora de la tarde para disponer de tiempo real en el recinto. Los fines de semana, tanto sábados como domingos, todo el complejo permanece abierto hasta las 20:15, con jardines iluminados por la noche en los meses más cálidos.
+Desde finales de diciembre hasta mediados de marzo, los jardines abren todos los días de 10:00 a 17:00, con último acceso a las 16:30. El teleférico empieza a funcionar a las 9:30, con la última subida a las 16:45 y la última bajada a las 17:15. Para tener tiempo de disfrutar del recinto, procura subir a más tardar a primera hora de la tarde. El resto del año, el horario entre semana es similar y los fines de semana suele haber apertura nocturna, con la última subida a las 20:15. En 2027, tanto los jardines como el teleférico cerrarán del 22 de enero al 19 de febrero para la inspección de los equipos.
 
-La afluencia de fin de semana alcanza su punto máximo entre las 10:00 y las 16:00, justo cuando llegan los grupos turísticos y las familias. Si el horario lo permite, una visita en sábado o domingo por la tarde entre las 17:00 y las 20:00 resulta notablemente más tranquila, además de aprovechar el horario ampliado casi en solitario.
+La afluencia de fin de semana alcanza su punto máximo entre las 10:00 y las 16:00, justo cuando llegan los grupos turísticos y las familias. Los fines de semana con apertura nocturna se nota que hay menos gente de 17:00 a 20:00. Normalmente, a partir de las 17:00 solo está abierta la zona del mirador de la cima, aunque durante la apertura nocturna de verano y Navidad se puede acceder a más zonas.
 
-Si las tardes no son una opción, las mañanas de días laborables justo después de la apertura, a las 9:30, son una alternativa razonable, aunque conviene tener en cuenta que el lugar es muy popular y raramente está vacío.
+Si no puedes ir por la tarde, una buena alternativa es llegar un día laborable por la mañana, justo después de que abran los jardines a las 10:00, ya que el lugar es muy popular y rara vez está vacío.
 
 ## Recorrer el lugar como un habitual
 
@@ -50,4 +50,4 @@ Si se tiene movilidad reducida o poco tiempo, es mejor subir y bajar en telefér
 
 Aunque no se recorra el sendero, conviene llevar calzado adecuado, ya que los caminos del jardín son de grava y presentan tramos en pendiente, sin pavimento liso. También es recomendable llevar una prenda de abrigo incluso en verano, porque en la montaña la temperatura es unos grados más baja que en el centro de Kobe.
 
-Antes de la visita conviene consultar los horarios oficiales del teleférico y de los jardines, ya que pueden producirse cierres estacionales o días de mantenimiento fuera del calendario habitual.
+Los jardines y el teleférico suelen cerrar otros cuatro días en agosto o septiembre, así que consulta las fechas en la web oficial antes de ir.

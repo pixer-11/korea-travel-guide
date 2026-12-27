@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hualien-hualien-cultural-and-creative-industries-park
-srcHash: 'df8d4e0759d9'
+srcHash: '1b7d58781fb8'
 title: 'Parque de las Industrias Culturales y Creativas de Hualien: Guía de viaje'
 description: 'El Parque de las Industrias Culturales y Creativas de Hualien reúne antiguos almacenes de una destilería de la era japonesa, de principios del siglo XX, hoy convertidos en galerías de ladrillo rojo, tiendas de artesanía y cafés de aire industrial en pleno centro de la ciudad de Hualien. 4.1★ (12.964 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque de las Industrias Culturales y Creativas de Hualien reúne antiguos almacenes de una destilería de la era japonesa, de principios del siglo XX, hoy convertidos en galerías de ladrillo rojo, tiendas de artesanía y cafés de aire industrial en pleno centro de la ciudad de Hualien. Abre de martes a domingo, de 10:00 a 18:00 (cerrado los lunes), y la entrada es gratuita. Los fines de semana, entre las 11:00 y las 18:00, es cuando más gente hay, así que conviene ir un día laborable por la mañana si es posible.
+quickAnswer: El Parque de las Industrias Culturales y Creativas de Hualien reúne antiguos almacenes de una destilería de la era japonesa, de principios del siglo XX, hoy convertidos en galerías de ladrillo rojo, tiendas de artesanía y cafés de aire industrial en pleno centro de la ciudad de Hualien. Las zonas al aire libre están abiertas las 24 horas y se pueden recorrer gratis. Los espacios interiores cierran los lunes y el resto de la semana tienen sus propios horarios. El centro de atención al visitante abre de martes a domingo, de 10:00 a 18:00. Los fines de semana, entre las 11:00 y las 18:00, es cuando más gente hay, así que, si es posible, conviene ir por la mañana de martes a viernes.
 faq:
   - q: ¿Hay que pagar entrada?
     a: No, recorrer el parque es gratuito. Algunas tiendas, galerías o cafés dentro del recinto pueden cobrar por productos, comida o exposiciones especiales.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque abre de martes a domingo, de 10:00 a 18:00, y cierra todos los lunes. Conviene confirmar el horario antes de ir, ya que algunas tiendas dentro del parque pueden tener horarios ligeramente distintos.
+    a: Las zonas al aire libre están abiertas las 24 horas, incluidos los lunes. El centro de atención al visitante abre de martes a domingo, de 10:00 a 18:00. Los espacios interiores cierran los lunes y el resto de la semana los horarios varían según la tienda y el evento.
   - q: ¿Cuándo hay menos gente?
-    a: Las mañanas entre semana suelen ser las más tranquilas. Los fines de semana, conviene llegar justo a las 10:00, cuando abre; el tramo de mayor afluencia es de 11:00 a 18:00, cuando los patios y las tiendas se llenan de excursionistas de un día.
+    a: Si se quiere entrar en los edificios, las mañanas de martes a viernes suelen ser las más tranquilas. Los fines de semana, conviene llegar a las 10:00, cuando abre el centro de atención al visitante. El tramo de mayor afluencia es de 11:00 a 18:00, cuando los patios y las tiendas se llenan de excursionistas de un día.
   - q: ¿Cómo se llega desde la estación de tren de Hualien?
     a: A pie son unos 15-20 minutos, o unos pocos minutos en taxi o en YouBike de alquiler. El parque está en el centro de la ciudad de Hualien, en la calle Zhonghua (Zhonghua Road).
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -43,7 +43,7 @@ Ninguno de estos puntos requiere mucho tiempo por separado, pero el parque premi
 
 ## Cuándo ir
 
-El parque cierra los lunes, así que conviene no planear la visita ese día. El resto de la semana abre de 10:00 a 18:00.
+Las zonas al aire libre están abiertas las 24 horas, incluidos los lunes. Los espacios interiores cierran los lunes y el resto de la semana siguen los horarios de cada tienda y evento. El centro de atención al visitante abre de martes a domingo, de 10:00 a 18:00.
 
 Los fines de semana hay más ambiente, con la mayor afluencia entre las 11:00 y las 18:00, justo las horas en que llegan la mayoría de los excursionistas después del desayuno. Si la visita es un sábado o un domingo, llegar temprano, justo a las 10:00, da margen para disfrutar de una primera hora más tranquila antes de que aumente la gente.
 
@@ -53,7 +53,7 @@ Las mañanas entre semana suelen ser, en general, el momento más cómodo para r
 
 Este es ya un punto conocido dentro del circuito turístico de Hualien, no un rincón por descubrir, así que no hay que esperar tenerlo para uno solo: la clave está en el momento elegido, no en mantenerlo en secreto.
 
-- **Llegar justo a la apertura (10:00) un día laborable**, si el horario lo permite; es, con diferencia, el momento más tranquilo
+- **Llegar a las 10:00 de martes a viernes**, si el horario lo permite, cuando abre el centro de atención al visitante y el parque está más tranquilo
 - **Evitar las tardes de sábado y domingo**, cuando la avalancha de 11:00 a 18:00 satura los patios y los pasillos de las tiendas
 - **Pagar con tarjeta o pago móvil** en la mayoría de tiendas y cafés: el comercio en Taiwán se ha volcado hacia el pago sin contacto, aunque algunos vendedores pequeños todavía prefieren efectivo
 - **Curiosear sin presión**: el personal de las tiendas suele dejar mirar con total libertad, sin esperar que se compre solo por haber entrado

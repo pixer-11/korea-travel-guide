@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: auckland-cornwall-park
-srcHash: '12b01bec09cd'
+srcHash: 'b313f808efe8'
 title: 'Cornwall Park: guía de viaje de Auckland (4.8★)'
 description: 'En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. 4.8★ (11,491 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. Entre semana, las horas más tranquilas van de 7am a 9am y de 6pm a 8pm. Los fines de semana, la calma se limita a la franja de 7am a 8am y a la de 6pm a 8pm. Conviene evitar los sábados y domingos entre las 8am y las 5pm, cuando hay más gente.
+quickAnswer: En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. El parque abre todos los días a las 7am y cierra a las 6pm en invierno y a las 9pm en verano. Las horas más tranquilas son de 7am a 9am entre semana y de 7am a 8am los fines de semana. En verano, también hay tranquilidad de 6pm a 8pm todos los días de la semana. Conviene evitar los sábados y domingos entre las 8am y las 5pm, cuando hay más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cornwall Park?
-    a: Entre semana, las horas más tranquilas van de 7am a 9am y de 6pm a 8pm. Los fines de semana, la calma se concentra de 7am a 8am y de 6pm a 8pm. Conviene evitar los sábados y domingos entre las 8am y las 5pm, que es cuando hay más gente.
+    a: Las horas más tranquilas son de 7am a 9am entre semana y de 7am a 8am los fines de semana. En verano, también hay tranquilidad de 6pm a 8pm tanto entre semana como los fines de semana. Conviene evitar los sábados y domingos entre las 8am y las 5pm, que es cuando hay más gente.
   - q: ¿Cómo se llega a Cornwall Park en transporte público?
     a: Tome la South City Line hasta la estación de Greenlane (Greenlane Station) y camine unos 15 minutos por Green Lane West hasta el parque. Los autobuses de Manukau Road paran cerca del lado oeste.
   - q: ¿Cuánto tiempo hay que dedicar a Cornwall Park?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Sigue habiendo un árbol en One Tree Hill?
     a: El solitario pino de Monterrey sufrió un ataque y se retiró en 2000. En 2016 se plantaron árboles autóctonos en la cumbre, donde siguen en pie el obelisco y la tumba de Sir John Logan Campbell.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque abre todos los días de la semana de 7am a 8pm. Como el horario cambia a lo largo del año, consulte la web oficial de Cornwall Park antes de una visita muy temprana o a última hora.
+    a: El parque abre todos los días de 7am a 6pm en invierno y de 7am a 9pm en verano. Salga antes del cierre, ya que fuera del horario de apertura las puertas se cierran con llave.
 ---
 
 ## Ovejas, una cumbre y la ciudad alrededor
@@ -54,11 +54,11 @@ No hay que olvidar que los animales son ganado y no un zoológico de contacto. Q
 
 ## Cómo evitar las aglomeraciones en One Tree Hill
 
-Aquí la hora de llegada importa mucho. Entre semana, los momentos más tranquilos van de 7am a 9am y, de nuevo, de 6pm a 8pm. Los fines de semana el parque suele llenarse más temprano, por lo que merece especialmente la pena intentar llegar a primera hora de la mañana.
+Aquí la hora de llegada importa mucho. Entre semana, las horas más tranquilas son de 7am a 9am y, en verano, también de 6pm a 8pm. Los fines de semana el parque suele llenarse más temprano, por lo que merece especialmente la pena intentar llegar a primera hora de la mañana.
 
 Si le es posible, evite visitar el parque un sábado o un domingo entre las 8am y las 5pm. A esas horas se llenan los aparcamientos, la cumbre se abarrota y crece la cola del café. Si madruga un día laborable, tendrá el cono casi para usted solo, con la única compañía de algunos corredores y las ovejas.
 
-El parque abre todos los días de 7am a 8pm. Como el horario cambia a lo largo del año, antes de planear un paseo vespertino consulte en la web oficial de Cornwall Park el horario del mes.
+El parque abre todos los días de 7am a 6pm en invierno y de 7am a 9pm en verano. Salga antes del cierre, ya que fuera del horario de apertura las puertas se cierran con llave.
 
 ## Cómo llegar a Epsom
 

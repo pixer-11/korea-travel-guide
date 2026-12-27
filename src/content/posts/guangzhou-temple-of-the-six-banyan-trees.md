@@ -19,52 +19,41 @@ gallery: []
 place:
   id: ChIJz6jigOn4AjQRbidWVUtCz-Y
   name: Temple of the Six Banyan Trees
-  address: '87 Liu Rong Lu, Yue Xiu Qu, Guang Zhou Shi, Guang Dong Sheng, China, 510000'
+  address: 87 Liu Rong Lu, Yue Xiu Qu, Guang Zhou Shi, Guang Dong Sheng, China, 510000
   rating: 4.6
   userRatingsTotal: 875
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16631584840224221038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16631584840224221038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 23.1282239
   lng: 113.2601109
   phone: +86 20 8335 7754
   openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+    - 'Monday: 8:00 AM – 4:30 PM'
+    - 'Tuesday: 8:00 AM – 4:30 PM'
+    - 'Wednesday: 8:00 AM – 4:30 PM'
+    - 'Thursday: 8:00 AM – 4:30 PM'
+    - 'Friday: 8:00 AM – 4:30 PM'
+    - 'Saturday: 8:00 AM – 4:30 PM'
+    - 'Sunday: 8:00 AM – 4:30 PM'
+  hoursSource: https://www.yuexiu.gov.cn/zjyx/yxjd/zjwh/content/post_8665056.html
 tags:
   - guangzhou
   - historic site
-quickAnswer: The Temple of the Six Banyan Trees is a working Buddhist temple in central Guangzhou, famous for its nine-story, flower-shaped Flower Pagoda (Hua Ta). It's open daily 8am–5pm, and since it sees far fewer foreign visitors than Chen Clan Ancestral Hall or Guangxiao Temple, you can usually wander the courtyards without crowds. Arrive on a weekday morning for the quietest, most contemplative visit.
+quickAnswer: The Temple of the Six Banyan Trees is a working Buddhist temple in central Guangzhou, famous for its nine-story, flower-shaped Flower Pagoda (Hua Ta). It's open daily from 8am to 4:30pm, and since it sees far fewer foreign visitors than Chen Clan Ancestral Hall or Guangxiao Temple, you can usually wander the courtyards without crowds. Arrive on a weekday morning for the quietest, most contemplative visit.
 faq:
   - q: How much time should I budget for the Temple of the Six Banyan Trees?
-    a: >-
-      45 minutes to an hour is enough to see the halls and pagoda exterior
-      without rushing; add extra time if the pagoda interior is open for
-      climbing.
+    a: 45 minutes to an hour is enough to see the halls and pagoda exterior without rushing; add extra time if the pagoda interior is open for climbing.
   - q: What are the opening hours?
-    a: >-
-      The temple is open daily from 8:00 AM to 5:00 PM, with no weekly closing
-      day.
+    a: The temple is open daily from 8am to 4:30pm, with no weekly closing day.
   - q: How do I get there by metro?
-    a: >-
-      Take Line 1 to Ximenkou Station, then walk about 10 minutes east along
-      Liurong Lu to the temple's white outer wall.
+    a: Take Line 1 to Ximenkou Station, then walk about 10 minutes east along Liurong Lu to the temple's white outer wall.
   - q: Is this a hidden gem or crowded tourist spot?
-    a: >-
-      It's considered under-the-radar compared to sights like Chen Clan
-      Ancestral Hall, so it's usually much quieter, even on weekends.
+    a: It's considered under-the-radar compared to sights like Chen Clan Ancestral Hall, so it's usually much quieter, even on weekends.
   - q: What's nearby to combine with this visit?
-    a: >-
-      Guangxiao Temple is a 10-15 minute walk away, and the Chen Clan Ancestral
-      Hall is a short taxi ride further west.
+    a: Guangxiao Temple is a 10-15 minute walk away, and the Chen Clan Ancestral Hall is a short taxi ride further west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-04'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -75,7 +64,7 @@ The centerpiece is the Flower Pagoda, a nine-story octagonal tower that actually
 
 ## Getting there
 
-The temple sits at 87 Liu Rong Lu in Yuexiu District, Guangzhou's old core. The nearest metro stop is Ximenkou Station on Line 1, about a 10-minute walk east.
+The temple sits at 87 Liu Rong Lu in Yuexiu District, Guangzhou's old core. The nearest metro stop is Ximenkou Station on Line 1, about a 10-minute walk west of the temple.
 
 From there, follow Liurong Lu and watch for the temple's white outer wall and the pagoda's spire poking above the rooftops. It's an easy add-on to a morning that also takes in Guangxiao Temple and the Chen Clan Ancestral Hall, both within a short taxi ride.
 
@@ -89,18 +78,18 @@ The trees themselves are gone now, but the name stuck. Wander the side halls and
 
 ## When to go
 
-The temple keeps consistent hours daily, 8am to 5pm, with no weekly closing day. Because it's classified as under-the-radar compared to Guangzhou's bigger-name sights, you're unlikely to fight crowds even on weekends.
+The temple keeps consistent hours daily, 8am to 4:30pm, with no weekly closing day. Because it's classified as under-the-radar compared to Guangzhou's bigger-name sights, you're unlikely to fight crowds even on weekends.
 
-Early morning is still your best bet, the light angles nicely through the courtyard trees, and you'll often have entire halls to yourself. Avoid the first few days of Chinese New Year and other major Buddhist festival dates, when local worshippers turn out in bigger numbers for ceremonies.
+Early morning is still your best bet. The light angles nicely through the courtyard trees, and you'll often have entire halls to yourself. Avoid the first few days of Chinese New Year and other major Buddhist festival dates, when local worshippers turn out in bigger numbers for ceremonies.
 
 ## How to visit like a local
 
-Bring small cash or have a mobile payment app ready, ticket booths and incense stalls near temples in China often don't take foreign cards.
+Bring small notes or have a mobile payment app ready, as ticket booths and incense stalls near temples in China often don't take foreign cards.
 
-- **Buy incense outside if you want to offer some**, vendors near the entrance sell bundles, and the etiquette is three sticks, lit, held with both hands, bowed toward the main hall.
+- **Buy incense outside if you want to offer some**. Vendors near the entrance sell bundles. Light three sticks, hold them with both hands and bow toward the main hall.
 - **Keep your voice low** and phone on silent inside the halls; this is an active place of worship, not a photo backdrop.
-- **Dress modestly**, shoulders and knees covered is appreciated, though not strictly enforced.
-- **Don't rush the pagoda**, its interior climb (when open) is steep and narrow, so go slowly and let others pass on staircases.
+- **Dress modestly**. Keeping your shoulders and knees covered is appreciated, though not strictly enforced.
+- **Don't rush the pagoda**. The climb inside is steep and narrow when open, so go slowly and let others pass on the stairs.
 
 The mistake most first-time visitors make is treating this as a five-minute photo stop en route to bigger sights. Give it 45 minutes to an hour instead, and you'll notice details (carved roof beams, weathered stone tablets, the murmur of chanting from a side hall) that a quick walk-through misses entirely. Because it isn't overrun with tour groups, it rewards a slower pace better than almost any other historic site in central Guangzhou.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kumamoto-kato-shrine
-srcHash: '8f44d0dd1131'
+srcHash: '8997b9f16bea'
 title: 'Santuario Katō: Guía de viaje de Kumamoto (4.3★)'
 description: 'Dentro de los antiguos terrenos del castillo, en pleno centro de Kumamoto, el Santuario Katō está dedicado al daimyō Katō Kiyomasa y ofrece una de las mejores vistas frontales de la torre reconstruida del Castillo de Kumamoto. 4.3★ (3.377 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Dentro de los antiguos terrenos del castillo, en pleno centro de Kumamoto, el Santuario Katō está dedicado al daimyō Katō Kiyomasa y ofrece una de las mejores vistas frontales de la torre reconstruida del Castillo de Kumamoto. Abre todos los días de 8:00 a 17:00. Conviene ir justo a la apertura o entre semana para evitar la multitud del fin de semana, que empieza a aumentar a partir de las 10:00.
+quickAnswer: Dentro de los antiguos terrenos del castillo, en pleno centro de Kumamoto, el Santuario Katō está dedicado al daimyō Katō Kiyomasa y ofrece una de las mejores vistas frontales de la torre reconstruida del Castillo de Kumamoto. El recinto nunca cierra y la oficina y el puesto de amuletos suelen abrir de 8:00 a 17:00. Conviene ir a las 8:00 o entre semana para evitar las aglomeraciones del fin de semana, que empiezan a las 10:00.
 faq:
   - q: ¿Cuál es el horario del Santuario Katō?
-    a: Abre todos los días de 8:00 a 17:00, sin día de cierre semanal.
+    a: El recinto está siempre abierto y el salón de oración suele abrir de 6:00 a 18:00, con horarios que varían según la temporada. La oficina del santuario y el puesto de amuletos suelen abrir de 8:00 a 17:00, aunque el horario puede cambiar según la temporada o por ceremonias religiosas.
   - q: ¿Cuál es el mejor momento para visitarlo sin aglomeraciones?
-    a: Entre semana, tanto por la mañana como por la tarde (de 8:00 a 17:00), el ambiente se mantiene tranquilo. Los fines de semana, la franja de 8:00 a 9:00, justo después de la apertura, es el momento más tranquilo antes de que empiece a llegar más gente a partir de las 10:00.
+    a: Entre semana, el ambiente se mantiene tranquilo de 8:00 a 17:00. Los fines de semana, la hora más tranquila es de 8:00 a 9:00, antes de que empiece a llegar más gente a partir de las 10:00.
   - q: ¿Cómo se llega al Santuario Katō?
     a: Se puede tomar el tranvía municipal de Kumamoto (Kumamoto City Tram) hasta la parada Kumamotojōmae/Shiyakusho-mae y caminar unos 10 minutos cuesta arriba hasta los terrenos del castillo, o bien tomar un taxi desde la estación JR Kumamoto, con un trayecto de unos 15 minutos.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -56,7 +56,7 @@ Como el santuario se encuentra dentro del complejo del castillo, para acceder a 
 
 ## Cuándo ir
 
-El horario del santuario es estable: abre todos los días de 8:00 a 17:00, sin cierres entre semana.
+El recinto del santuario está siempre abierto y el salón de oración suele abrir de 6:00 a 18:00, con horarios que varían según la temporada. La oficina y el puesto de amuletos suelen abrir de 8:00 a 17:00, aunque el horario puede cambiar según la temporada o por ceremonias religiosas.
 
 Para encontrarlo casi vacío, conviene llegar justo a las 8:00 un fin de semana, esa es la franja tranquila antes de que lleguen los turistas de un día. Entre semana, tanto por la mañana como por la tarde, el ambiente se mantiene tranquilo durante todo el horario de 8:00 a 17:00.
 
@@ -71,7 +71,7 @@ Conviene tratarlo como una parada breve y respetuosa, no como un simple desvío 
 - Antes de cruzar el torii, hay que hacer una leve reverencia y caminar por un costado del sendero central, ya que este está tradicionalmente reservado para la deidad
 - En el salón principal, si se decide orar, la etiqueta habitual es: una pequeña ofrenda, una reverencia, dos palmadas y una reverencia más
 - Para comprar omamori y goshuin conviene llevar efectivo —cuestan unos cientos de yenes cada uno— y billetes pequeños
-- Para evitar la avalancha del fin de semana entre las 10:00 y las 17:00, lo mejor es llegar justo a la apertura; los propios locales que van por asuntos del santuario también prefieren la mañana temprano, antes de que lleguen las multitudes del castillo
+- Para evitar la avalancha del fin de semana entre las 10:00 y las 17:00, lo mejor es llegar a las 8:00. Los vecinos que acuden por asuntos del santuario también prefieren ir a primera hora de la mañana, antes de que lleguen las multitudes del castillo
 - No hay que pasar de largo solo por la foto del castillo: el error típico del turista es tratar este lugar como un simple mirador y perderse el santuario en sí, cuando unos minutos extra frente al honden son, en realidad, el verdadero motivo de la visita
 
 Conviene combinar la visita con el parque del castillo y la zona comercial y gastronómica de Josaien, cuesta abajo, donde después se puede disfrutar de un plato de karashi renkon o de ramen, especialidades locales de Kumamoto.

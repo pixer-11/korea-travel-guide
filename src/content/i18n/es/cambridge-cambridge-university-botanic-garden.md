@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cambridge-cambridge-university-botanic-garden
-srcHash: '577dea8443d8'
+srcHash: 'fb1d4ce6f980'
 title: 'Jardín Botánico de la Universidad de Cambridge: guía de viaje (4.7★)'
 description: En Brookside, al sur de Cambridge, el Jardín Botánico de la Universidad se extiende por 16 hectáreas. Con una valoración de 4.7★ (7,745 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden) ocupa 16 hectáreas en Brookside, al sur de la ciudad. Desde la estación de tren de Cambridge se llega a pie en unos 10–15 minutos. En su interior hay invernaderos, un lago y una cafetería. Su horario es de 10am–5pm. Los días laborables, entre las 10am y las 11am, se disfruta de la mayor tranquilidad, mientras que conviene evitar las tardes del fin de semana, de 11am a 5pm.
+quickAnswer: El Jardín Botánico de la Universidad de Cambridge (Cambridge University Botanic Garden) ocupa 16 hectáreas en Brookside, al sur de la ciudad. Desde la estación de tren de Cambridge se llega a pie en unos 10–15 minutos. En su interior hay invernaderos, un lago y una cafetería. Abre a las 10am y cierra a las 3:30pm de noviembre a enero, a las 5pm en febrero, marzo y octubre, y a las 6pm de abril a septiembre. Los días laborables, entre las 10am y las 11am, se disfruta de la mayor tranquilidad, mientras que los fines de semana conviene evitar la franja que va desde las 11am hasta el cierre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico de la Universidad de Cambridge?
-    a: La mayor tranquilidad se da los días laborables entre las 10am y las 11am. Conviene evitar los fines de semana entre las 11am y las 5pm, que es cuando más gente hay.
+    a: La mayor tranquilidad se da los días laborables entre las 10am y las 11am. Los fines de semana conviene evitar la franja que va desde las 11am hasta el cierre, que es cuando más gente hay.
   - q: ¿Cómo se llega desde la estación de tren de Cambridge?
     a: A pie, subiendo por Station Road y Hills Road. Se tarda unos 10–15 minutos en llegar a la puerta de Hills Road. La dirección principal es 1 Brookside, CB2 1JE.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10am–5pm. Como el horario varía según la estación y en algunos festivos, consulte la web oficial antes de ir.
+    a: El jardín abre todos los días a las 10am y cierra a las 3:30pm de noviembre a enero, a las 5pm en febrero, marzo y octubre, y a las 6pm de abril a septiembre. El último acceso de pago es 30 minutos antes del cierre. El jardín cierra por Navidad, así que consulte las fechas en la web oficial antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 2–3 horas para ver los invernaderos, los parterres sistemáticos (Systematic Beds) y el lago. Una vuelta rápida por los paseos principales lleva alrededor de una hora.
   - q: ¿Merece la pena visitarlo en invierno?
@@ -56,11 +56,11 @@ El jardín cuenta con varias entradas. Aunque la dirección es 1 Brookside, tamb
 
 Circular en coche por el centro de Cambridge es lento y el aparcamiento escasea. Resultan más prácticos los autobuses del Park & Ride o la bicicleta. La ciudad es llana, aunque los aparcabicis próximos a las puertas se llenan los fines de semana soleados.
 
-Abre de 10am–5pm todos los días de la semana. Como los jardines botánicos modifican su horario según la estación y cierran algunos festivos, consulte en la web oficial el horario del mes. Allí y en las taquillas figuran también las tarifas de entrada.
+El jardín abre todos los días a las 10am y cierra a las 3:30pm de noviembre a enero, a las 5pm en febrero, marzo y octubre, y a las 6pm de abril a septiembre. El último acceso de pago es 30 minutos antes del cierre. Consulte en la web oficial las fechas de cierre por Navidad. Allí y en las taquillas figuran también las tarifas de entrada.
 
 ## Cómo esquivar a las multitudes del fin de semana
 
-Aquí, elegir bien el momento lo cambia todo. La mayor calma se da los días laborables entre las 10am y las 11am: si llega a la hora de apertura, tendrá los parterres sistemáticos y los invernaderos prácticamente para usted. Procure no venir en fin de semana entre las 11am y las 5pm. A esas horas las familias ocupan el césped, la cola de la cafetería se alarga y los pasillos de los invernaderos se colapsan.
+Aquí, elegir bien el momento lo cambia todo. La mayor calma se da los días laborables entre las 10am y las 11am: si llega a la hora de apertura, tendrá los parterres sistemáticos y los invernaderos prácticamente para usted. Procure no venir en fin de semana desde las 11am hasta el cierre. A esas horas las familias ocupan el césped, la cola de la cafetería se alarga y los pasillos de los invernaderos se colapsan.
 
 Algunas costumbres útiles en cualquier visita:
 

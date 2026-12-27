@@ -22,32 +22,24 @@ gallery: []
 place:
   id: ChIJDSFq2I3PRUAR0y9cxP2LBRo
   name: Gremi's Archangels' Complex
-  address: '2M26+V32, Tianeti-Akhmeta-Kvareli-Ninigori, Georgia'
+  address: 2M26+V32, Tianeti-Akhmeta-Kvareli-Ninigori, Georgia
   rating: 4.8
   userRatingsTotal: 1511
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1875058741907042259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1875058741907042259&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 42.002141699999996
   lng: 45.66015
   phone: +995 599 13 25 32
-  openingHours:
-    - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 10:00 AM – 5:00 PM'
-    - 'Sunday: 10:00 AM – 5:00 PM'
+  hoursOmitted: The museum closes on Mondays and official pages differ on its hours, see the guide
 tags:
   - kvareli
   - Gremi Citadel
-quickAnswer: Gremi's Archangels' Complex sits on a hill beside the Telavi–Kvareli road in Kvareli municipality, Kakheti. It is the brick Church of the Archangels and a royal tower, all that stands of a 16th-century royal capital, with a small museum inside the tower. It opens 10am–5pm daily; plan on 1–1.5 hours and confirm hours before a winter or holiday visit.
+quickAnswer: Gremi's Archangels' Complex sits on a hill beside the Telavi–Kvareli road in Kvareli municipality, Kakheti. It is the brick Church of the Archangels and a royal tower, all that stands of a 16th-century royal capital, with a small museum inside the tower. The tower museum opens Tuesday to Sunday and closes on Mondays. Plan on 1–1.5 hours and confirm opening times before you go.
 faq:
   - q: Where exactly is Gremi and how do I get there?
     a: It stands right on the Telavi–Kvareli road in Kvareli municipality, Kakheti (plus code 2M26+V32). Most visitors take a taxi from Telavi or Kvareli. Minibuses between the two towns pass the site and will stop if you ask the driver for Gremi.
   - q: What are the opening hours?
-    a: It opens 10am–5pm every day. Hours at Georgian heritage sites can shift with the season and around religious holidays, so confirm before you go, especially late in the day.
+    a: The tower museum opens Tuesday to Sunday and closes on Mondays. Confirm the exact hours before you go, especially if you're arriving early or late in the day.
   - q: How long should I spend at Gremi?
     a: Plan on 1–1.5 hours. That covers the climb, the Church of the Archangels and its 1577 frescoes, the tower museum, and the views from the walls.
   - q: Is there a dress code?
@@ -56,7 +48,7 @@ faq:
     a: Nekresi Monastery is nearby. Kvareli has the Ilia Chavchavadze house museum, tunnel wineries and Lake Kvareli. Telavi has the Batonis Tsikhe fortress. Do Gremi early, before any wine tastings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-19'
+updatedDate: '2026-12-28'
 ---
 
 A single hill rises from the flat floor of the Alazani Valley, and the whole of a royal city now fits on it. A curtain wall runs around the top. Behind it are a domed brick church and a squat, multi-storey tower. Below, along the road, cars pull into a small lay-by. Grapevines run off toward the Greater Caucasus on the far side of the valley.
@@ -117,9 +109,9 @@ From the roadside, a path and steps climb to the gate in the citadel wall. The c
 
 ## Timing the climb and the valley view
 
-The complex opens 10am–5pm every day. Like most Georgian heritage sites, the hours can shift with the season and around religious holidays, so check before planning a late-afternoon arrival.
+The tower museum opens Tuesday to Sunday and closes on Mondays. Confirm the exact hours before planning an early or late-afternoon arrival.
 
-Since 5pm is the current cut-off, a morning or early-afternoon visit gives you unhurried time in both the church and the tower. Arriving soon after 10am also usually puts you ahead of the day-trip vans running the Telavi circuit.
+A late-morning or early-afternoon visit from Tuesday to Sunday gives you unhurried time in both the church and the tower.
 
 On clear days the walls give a long view across the Alazani Valley to the Caucasus ridge. Spring brings green fields and snow on the peaks. Autumn is the *rtveli* grape harvest, when the vineyards below are busy and the region is at its most lively.
 

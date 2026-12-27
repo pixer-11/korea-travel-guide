@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJtRFG0ROBcUgRRCWgSqjiiA0
   name: Bath Abbey
-  address: 'Bath BA1 1LT, UK'
+  address: Bath BA1 1LT, UK
   rating: 4.6
   userRatingsTotal: 7498
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=975278531760104772&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=975278531760104772&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.3814809
   lng: -2.3587346
   phone: +44 1225 422462
-  openingHours:
-    - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 10:00 AM – 6:00 PM'
-    - 'Sunday: 1:00 – 3:30 PM'
   busyness:
     updated: 2026-10-29T00:00:00.000Z
     weekdayQuiet:
@@ -54,24 +45,33 @@ place:
       - 16
       - 17
     venueId: ven_304169696a71536757435252675563424f5230474652744a496843
+  openingHours:
+    - 'Monday: 10:00 AM – 5:30 PM'
+    - 'Tuesday: 10:00 AM – 5:30 PM'
+    - 'Wednesday: 10:00 AM – 5:30 PM'
+    - 'Thursday: 10:00 AM – 5:30 PM'
+    - 'Friday: 10:00 AM – 5:30 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 1:00 PM – 3:30 PM'
+  hoursSource: https://www.visitbath.co.uk/things-to-do/bath-abbey-p24001
 tags:
   - bath
   - historic site
-quickAnswer: Bath Abbey stands in Abbey Churchyard in central Bath, beside the Roman Baths. It is a late medieval church with stone fan vaulting, a Victorian Gothic interior by Sir George Gilbert Scott, and tower tours up to the roof. It is calmest between 10am and 11am. Avoid weekend afternoons from 1pm–6pm, and remember Sunday visiting is limited to 1–3:30pm.
+quickAnswer: Bath Abbey stands in Abbey Churchyard in central Bath, beside the Roman Baths. It is a late medieval church with stone fan vaulting, a Victorian Gothic interior by Sir George Gilbert Scott, and tower tours up to the roof. It is calmest between 10am and 11am Monday to Saturday. Avoid weekend afternoons if you can, and remember Sunday visiting is normally limited to 1pm to 3:30pm.
 faq:
   - q: When is the quietest time to visit Bath Abbey?
-    a: Between 10am and 11am, on weekdays and on weekends. Avoid weekend afternoons from 1pm to 6pm, which are the busiest hours. On Sunday the abbey opens only from 1pm to 3:30pm, so Saturday is the only weekend day with a quiet morning.
+    a: Between 10am and 11am Monday to Saturday. Avoid weekend afternoons, which are the busiest hours. On Sunday the abbey normally opens only from 1pm to 3:30pm, so Saturday is the only weekend day with a quiet morning. Last entry is 30 minutes before closing.
   - q: How do I get to Bath Abbey from the train station?
-    a: Bath Spa station is about a ten-minute walk north through the pedestrian centre. The abbey is in Abbey Churchyard, next to the Roman Baths and the Pump Room.
+    a: From Bath Spa station, walk north through the pedestrian centre for about ten minutes to reach the abbey. The abbey is in Abbey Churchyard, next to the Roman Baths and the Pump Room.
   - q: Do I need to book the tower tour?
-    a: Yes, booking ahead is wise. Tours are guided with limited places and often sell out on weekends. The climb is on narrow spiral stairs with no lift. Book, and check the current price, on the abbey's official website.
+    a: Yes, booking ahead is wise. Guided tours run Monday to Saturday, subject to availability, and often sell out on Saturdays. The climb is on narrow spiral stairs with no lift. Book, and check the current price, on the abbey's official website.
   - q: How long should I spend at Bath Abbey?
     a: Allow 45 minutes to an hour for the interior, the fan vaulting and the memorials. Add the length of the tower tour if you've booked one.
   - q: What is near Bath Abbey?
     a: The Roman Baths and the Pump Room share the same square. Pulteney Bridge, Parade Gardens and the River Avon are a few minutes' walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-28'
 ---
 
 ## Angels on the west front
@@ -92,7 +92,7 @@ The walls and floor are covered in memorials. Hundreds of tablets and ledger sto
 
 ## The tower climb
 
-The tower tour is the part people book ahead for. It is guided and climbs the spiral stairs in stages, so it is built for a steady pace rather than a sprint. Along the way you'll see:
+The tower tour is the part people book ahead for. Tours run Monday to Saturday, subject to availability. It is guided and climbs the spiral stairs in stages, so it is built for a steady pace rather than a sprint. Along the way you'll see:
 
 - the bell chamber, home to the ringing bells
 - a view from behind the clock face, looking out over Abbey Churchyard
@@ -103,9 +103,9 @@ The steps are narrow and steep, and there's no lift. Places are limited, and tou
 
 ## Timing your visit
 
-Bath Abbey is one of the busiest sights in a very busy city, and the crowd pattern is clear. It is calmest between 10am and 11am, on weekdays and on Saturdays alike. Try not to arrive on a weekend between 1pm and 6pm; that's when the nave fills and the churchyard turns into a queue.
+Bath Abbey is one of the busiest sights in a very busy city, and the crowd pattern is clear. It is calmest between 10am and 11am, on weekdays and on Saturdays alike. Try not to arrive on a weekend afternoon, when the nave fills and the churchyard turns into a queue.
 
-Visiting runs 10am–5pm Monday to Friday and 10am–6pm on Saturday. On Sunday it is only 1–3:30pm, so the quiet morning slot doesn't exist that day.
+Visiting normally runs from 10am to 5:30pm Monday to Friday and from 10am to 6pm on Saturday. On Sunday it is only from 1pm to 3:30pm, so the quiet morning slot doesn't exist that day. Last entry is 30 minutes before closing.
 
 This is a working church. Hours shift through the year and around services, festivals and events, so check the official site for this month's times before you set out. Allow 45 minutes to an hour for the interior. Add the tower tour on top if you've booked one.
 
@@ -113,7 +113,7 @@ This is a working church. Hours shift through the year and around services, fest
 
 Services come first, and the building is run with that in mind. A few habits make the visit smoother:
 
-- **Book the tower online** rather than hoping for a spot on the day, especially on weekends.
+- **Book the tower online** rather than hoping for a spot on the day, especially on Saturdays.
 - **Keep your voice low** during prayers. Short prayers are sometimes said during visiting hours, and the room goes quiet for them.
 - **Worship is free to attend.** Coming for a service such as Choral Evensong is a different way to hear the building, though you won't be wandering the nave as a sightseer at that time.
 - **Walk over the floor.** The Footprint project re-laid the old ledger stones and added underfloor heating fed by warm water from the nearby hot springs, so the stone underfoot is part of the visit.
@@ -124,4 +124,4 @@ Photography for personal use is generally welcome. Put the phone away if a servi
 
 The abbey sits right at the centre of the city's sights. The Roman Baths entrance and the Pump Room share the same paved square, and buskers often play in front of the west front. Pulteney Bridge and the River Avon are a few minutes' walk east, with Parade Gardens just below.
 
-Bath Spa railway station is roughly a ten-minute walk south through the pedestrian streets, so you don't need a car. Parking in the centre is tight, and the park-and-ride sites on the edge of the city are the easier option. A sensible morning: the abbey at 10am, the tower straight after, then the Roman Baths before the afternoon crowds arrive.
+Bath Spa railway station is roughly a ten-minute walk south through the pedestrian streets, so you don't need a car. Parking in the centre is tight, and the park-and-ride sites on the edge of the city are the easier option. From Monday to Saturday, a sensible plan is the abbey at 10am, the tower straight after if available, then the Roman Baths before the afternoon crowds arrive.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: okinawa-depot-island
-srcHash: '2bb99904609e'
+srcHash: 'b32968a99234'
 title: 'Depot Island: guía de viaje de Okinawa (4.3★)'
 description: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel a unos 45–60 minutos al norte de Naha en autobús por la Ruta 58. Con 4.3★ (6,830 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel. Se llega en unos 45–60 minutos en autobús desde Naha, en dirección norte por la Ruta 58. Las tiendas abren de 10am a 9pm. Lo ideal es llegar a media tarde, recorrer las tiendas con calma y quedarse después en el paseo de madera para ver la puesta de sol sobre el mar de China Oriental.
+quickAnswer: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel. Se llega en unos 45–60 minutos en autobús desde Naha, en dirección norte por la Ruta 58. Cada tienda fija su propio horario y lo habitual es que cierre hacia las 9pm, así que lo ideal es llegar a media tarde, recorrer las tiendas con calma y quedarse después en el paseo de madera para ver la puesta de sol sobre el mar de China Oriental.
 faq:
   - q: ¿Cómo se llega a Depot Island desde Naha?
     a: En la terminal de autobuses de Naha (Naha Bus Terminal), tome un autobús que vaya hacia el norte por la Ruta 58 y bájese en la parada de Kuwae o en la de Gunbyoin-mae. Desde allí, camine hacia el oeste en dirección a la noria. En coche se tarda entre 30 y 45 minutos aproximadamente si se evita la hora punta, y puede aparcar en los estacionamientos de American Village.
   - q: ¿Cuál es el horario de Depot Island?
-    a: Las tiendas abren todos los días de la semana de 10am a 9pm. Los restaurantes y bares tienen su propio horario, que puede variar, así que conviene consultar la web oficial de American Village antes de ir.
+    a: Los horarios y los días de cierre varían según la tienda, aunque la mayoría cierra hacia las 9pm. La tienda Depot Island abre todos los días de 10am a 9pm y Garage House, de 11am a 9:45pm. Los restaurantes y bares tienen su propio horario, que puede variar, así que conviene consultar la web oficial de American Village antes de ir.
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: Desde el final de la tarde hasta la puesta de sol. Como el complejo mira al oeste, hacia el mar de China Oriental, lo mejor es llegar unas dos horas antes del atardecer para ir de compras y después buscar sitio en el malecón o en alguna terraza.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -51,13 +51,13 @@ Reserve entre dos y tres horas para las compras y una comida. Si además quiere 
 
 El gran atractivo del complejo es precisamente su orientación al oeste. Delante de los edificios, a lo largo del malecón, discurre un paseo de madera. Al caer la tarde se llena de gente que, bebida en mano, se sienta en el borde para ver cómo el sol se hunde en el mar de China Oriental.
 
-Siguiendo la misma orilla hacia el norte, a poca distancia a pie, está Sunset Beach, una pequeña playa artificial. Cuando oscurece, las fachadas de colores se iluminan y los bares de las terrazas superiores se llenan. Las tiendas cierran a las 9pm, pero cada bar y restaurante tiene su propio horario.
+Siguiendo la misma orilla hacia el norte, a poca distancia a pie, está Sunset Beach, una pequeña playa artificial. Cuando oscurece, las fachadas de colores se iluminan y los bares de las terrazas superiores se llenan. Las tiendas suelen cerrar hacia las 9pm, aunque algunas permanecen abiertas hasta más tarde y cada bar y restaurante tiene su propio horario.
 
 ## Cómo evitar las aglomeraciones en American Village
 
 Por la noche, pocos lugares del centro de Okinawa reciben tanta gente como este, así que conviene organizarse. Estos son los trucos de quienes lo frecuentan:
 
-- **Los fines de semana, llegue temprano.** Las puertas abren a las 10am; si llega poco después, normalmente se adelantará a quienes vienen desde Naha por la tarde y a los grupos de cruceros y excursiones.
+- **Los fines de semana, llegue temprano.** La tienda Depot Island abre a las 10am, aunque otras tiendas abren más tarde. Si llega poco después de las 10am, normalmente se adelantará a quienes vienen desde Naha por la tarde y a los grupos de cruceros y excursiones.
 - **Asegúrese pronto un sitio para el atardecer.** Las mesas de terraza con vistas al mar son las primeras en ocuparse. Llegue al menos 45 minutos antes de la puesta de sol o, si no, siéntese en el malecón.
 - **Pregunte por las compras libres de impuestos.** Las tiendas más grandes suelen ofrecer esta opción a los visitantes extranjeros. Lleve el pasaporte y pregunte en caja antes de pagar.
 - **Pague como prefiera cada tienda.** En muchos sitios aceptan tarjetas bancarias y tarjetas IC, pero los puestos pequeños pueden pedir efectivo. En Japón no se espera propina, ni siquiera en los bares de estilo americano.

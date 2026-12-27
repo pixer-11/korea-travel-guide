@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: wanaka-wanaka-lavender-farm
-srcHash: 'ec769dbc8384'
+srcHash: '22ca7605063a'
 title: 'Wānaka Lavender Farm: guía de viaje de Wanaka (4.6★)'
 description: 'En el 36 de Morris Road, a las afueras rurales de Wanaka (Nueva Zelanda), se encuentra Wānaka Lavender Farm, una granja de lavanda en plena actividad con jardines paisajísticos, alpacas, cafetería y una tienda de aceite de lavanda, miel y jabones. Valoración de 4.6★ (3,012 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el 36 de Morris Road, a las afueras rurales de Wanaka (Nueva Zelanda), se encuentra Wānaka Lavender Farm. Esta granja de lavanda sigue en plena producción y cuenta con jardines paisajísticos, alpacas, una cafetería y una tienda donde se venden aceite de lavanda, miel y jabones. Abre todos los días de 9am–5pm. Entre semana, las horas más tranquilas van de 10am–11am y de 4pm–5pm; conviene evitar los fines de semana entre las 12pm y las 3pm.
+quickAnswer: En el 36 de Morris Road, a las afueras rurales de Wanaka (Nueva Zelanda), se encuentra Wānaka Lavender Farm. Esta granja de lavanda sigue en plena producción y cuenta con jardines paisajísticos, alpacas, una cafetería y una tienda donde se venden aceite de lavanda, miel y jabones. Abre todos los días excepto el día de Navidad, de 9am a 5pm de septiembre a mayo y de 10am a 5pm de junio a agosto. Entre semana, las horas más tranquilas van de 10am–11am y de 4pm–5pm; conviene evitar los fines de semana entre las 12pm y las 3pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Wānaka Lavender Farm?
     a: Entre semana, las horas de menor afluencia son de 10am–11am y de 4pm–5pm. Los fines de semana, los momentos más tranquilos van de 10am–12pm y de 4pm–5pm. Procure no llegar entre las 12pm y las 3pm del fin de semana, que es cuando más gente hay.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre una hora y una hora y media para recorrer las hileras y los jardines, ver las alpacas y pasar por la cafetería y la tienda. Las familias que se entretienen con los animales suelen quedarse más tiempo.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9am–5pm. El horario puede variar a lo largo del año, así que consulte la web oficial para el mes de su visita.
+    a: Abre todos los días de 9am a 5pm de septiembre a mayo y de 10am a 5pm de junio a agosto. La granja cierra el 25 de diciembre de cada año.
 ---
 
 ## Hileras moradas en Morris Road
@@ -65,7 +65,7 @@ Pagar no supone ningún problema: en toda Nueva Zelanda se aceptan habitualmente
 
 ## Cómo esquivar las aglomeraciones
 
-La granja abre de 9am–5pm todos los días de la semana. Como es habitual en jardines y granjas, el horario puede variar a lo largo del año, por lo que conviene consultar la web oficial para el mes de su viaje.
+La granja abre todos los días de 9am a 5pm de septiembre a mayo y de 10am a 5pm de junio a agosto. Cierra el día de Navidad.
 
 Los datos de afluencia de la granja muestran una pauta muy clara:
 

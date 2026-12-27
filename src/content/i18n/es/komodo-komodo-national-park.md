@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: komodo-komodo-national-park
-srcHash: '7e042c0ff2bd'
+srcHash: 'abe31f98d4c7'
 title: 'Parque Nacional de Komodo: Guía de Viaje (4.6★)'
 description: 'El Parque Nacional de Komodo, en Nusa Tenggara Oriental, se disfruta mejor con una excursión en barco de varios días desde Labuan Bajo que recorra las islas de Komodo y Rinca para hacer trekking de dragones, además de la Isla Padar y Pink Beach para hacer esnórquel. 4.6★ (7.189 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional de Komodo, en Nusa Tenggara Oriental, se disfruta mejor con una excursión en barco de varios días desde Labuan Bajo que recorra las islas de Komodo y Rinca para hacer trekking de dragones, además de la Isla Padar y Pink Beach para hacer esnórquel. Calcula un mínimo de 2-3 días, reserva una caminata guiada por un ranger autorizado (obligatorio) y sal temprano por la mañana para evitar tanto el calor como las multitudes. Los fines de semana son los más concurridos, entre las 9am y las 7pm, así que si tu itinerario permite flexibilidad, apunta a la calma de una tarde de entre semana, alrededor de las 3-4pm.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Necesito un guía para ver los dragones de Komodo?
     a: 'Sí: los rangers autorizados del parque son obligatorios para todas las caminatas de observación de dragones, tanto en la isla de Komodo como en Rinca, por razones de seguridad y conservación.'
   - q: ¿Cuál es la mejor forma de llegar al parque?
-    a: Vuela a Labuan Bajo, en Flores, desde Bali o Yakarta, y luego súmate a un tour en barco o un liveaboard que salga del puerto del pueblo.
+    a: Vuela a Labuan Bajo, en Flores, desde Bali o Yakarta, y luego súmate a un tour en barco o un liveaboard que salga del puerto del pueblo. Reserva con antelación, porque el parque admite un máximo de 1,000 visitantes al día.
   - q: ¿Es mejor la Isla Rinca o la Isla Komodo para ver dragones?
     a: Rinca está más cerca de Labuan Bajo y por lo general tiene menos gente, mientras que la Isla Komodo tiene una población de dragones más grande; muchos viajes de varios días visitan ambas.
 ---
@@ -28,7 +28,7 @@ El parque abarca más de 1.700 kilómetros cuadrados de tierra y mar, así que n
 
 Todo comienza en Labuan Bajo, el pueblo de acceso en la isla de Flores, al que se llega con vuelos directos desde Bali o Yakarta. Desde el puerto, los barcos parten hacia las islas principales del parque —Komodo, Rinca y Padar—, normalmente como excursiones de un día o en liveaboards de varios días.
 
-Rinca está más cerca y suele tener menos gente que la propia Isla Komodo, aunque ambas tienen dragones. La mayoría de los visitantes reserva a través de una agencia de tours en lugar de organizar los barcos por su cuenta, ya que los permisos del parque y los guías rangers son obligatorios por ley.
+Rinca está más cerca y suele tener menos gente que la propia Isla Komodo, aunque ambas tienen dragones. La mayoría de los visitantes reserva a través de una agencia de tours en lugar de organizar los barcos por su cuenta, ya que los permisos del parque y los guías rangers son obligatorios por ley. Desde el 1 de abril de 2026, el parque admite un máximo de 1,000 visitantes al día, así que reserva con bastante antelación y comprueba que tu agencia haya obtenido los permisos.
 
 Una excursión de un día que cubra dos o tres islas suele durar entre 8 y 12 horas de ida y vuelta en barco. Si quieres sumar buceo o el famoso mirador de Padar, un liveaboard de 2-3 días tiene mucho más sentido que intentar hacerlo todo con prisas.
 

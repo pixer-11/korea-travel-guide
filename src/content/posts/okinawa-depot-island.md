@@ -19,32 +19,24 @@ gallery: []
 place:
   id: ChIJD_845w8T5TQR3PMr42X4pt4
   name: Depot Island
-  address: '9-1 Mihama, Chatan, Nakagami District, Okinawa 904-0115, Japan'
+  address: 9-1 Mihama, Chatan, Nakagami District, Okinawa 904-0115, Japan
   rating: 4.3
   userRatingsTotal: 6830
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16043783839040664540&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16043783839040664540&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 26.3157908
   lng: 127.7547146
   phone: +81 98-926-3322
-  openingHours:
-    - 'Monday: 10:00 AM – 9:00 PM'
-    - 'Tuesday: 10:00 AM – 9:00 PM'
-    - 'Wednesday: 10:00 AM – 9:00 PM'
-    - 'Thursday: 10:00 AM – 9:00 PM'
-    - 'Friday: 10:00 AM – 9:00 PM'
-    - 'Saturday: 10:00 AM – 9:00 PM'
-    - 'Sunday: 10:00 AM – 9:00 PM'
+  hoursOmitted: Opening hours and closing days vary by business, see the guide
 tags:
   - okinawa
   - night view
-quickAnswer: Depot Island is the pastel-painted shopping and dining block on the seawall of Mihama American Village in Chatan, Okinawa, about 45–60 minutes north of Naha by bus along Route 58. Its shops open 10am–9pm, and the best plan is to arrive mid-afternoon, browse, then stay for sunset over the East China Sea from the boardwalk.
+quickAnswer: Depot Island is the pastel-painted shopping and dining block on the seawall of Mihama American Village in Chatan, Okinawa, about 45–60 minutes north of Naha by bus along Route 58. Its shops set their own hours and typically close around 9pm, so the best plan is to arrive mid-afternoon, browse, then stay for sunset over the East China Sea from the boardwalk.
 faq:
   - q: How do I get to Depot Island from Naha?
     a: Take a bus heading north along Route 58 from Naha Bus Terminal and get off at Kuwae or Gunbyoin-mae, then walk west toward the ferris wheel. Driving takes roughly 30–45 minutes outside rush hour, and you can park in the American Village lots.
   - q: What are Depot Island's opening hours?
-    a: Shops open 10am–9pm every day of the week. Individual restaurants and bars set their own hours, and the schedule can change, so check the official American Village site before you go.
+    a: Opening hours and closing days vary by shop, with most closing around 9pm. The Depot Island shop opens daily from 10am to 9pm and Garage House from 11am to 9:45pm. Individual restaurants and bars set their own hours, and the schedule can change, so check the official American Village site before you go.
   - q: When is the best time to visit?
     a: Late afternoon through sunset. The complex faces west over the East China Sea, so arrive about two hours before sunset to shop, then take a seat on the seawall or a terrace.
   - q: How long should I spend there?
@@ -53,7 +45,7 @@ faq:
     a: The rest of Mihama American Village, the ferris wheel and Sunset Beach are all a short walk away. Araha Beach is further south along the coastal path.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-15'
+updatedDate: '2026-12-28'
 ---
 
 ## Pastel walls on the seawall
@@ -87,15 +79,15 @@ Give yourself two to three hours for shopping and a meal. Add another hour if yo
 
 ## Sunset on the seawall
 
-The complex faces west, which is the whole point. A wooden boardwalk runs along the seawall in front of the buildings. In the late afternoon people line it up, sitting on the edge with drinks while the sun drops into the East China Sea.
+The complex faces west, which is the whole point. A wooden boardwalk runs along the seawall in front of the buildings. In the late afternoon people line the seawall, sitting on the edge with drinks while the sun drops into the East China Sea.
 
-Sunset Beach, a small man-made beach, is a short walk north along the same shoreline. After dark the painted façades are lit and the bars on the upper decks fill up. Shops close at 9pm, though individual bars and restaurants keep their own hours.
+Sunset Beach, a small man-made beach, is a short walk north along the same shoreline. After dark the painted façades are lit and the bars on the upper decks fill up. Shops typically close around 9pm, though some stay open later and individual bars and restaurants keep their own hours.
 
 ## Beating the crowd at American Village
 
 This is one of the busiest evening spots in central Okinawa, so plan around the crowd. Here is how regulars tend to handle it.
 
-- **Come early on weekends.** Doors open at 10am, and arriving soon after usually beats the afternoon arrivals from Naha and the cruise and tour groups.
+- **Come early on weekends.** The Depot Island shop opens at 10am, though other shops open later, and arriving soon after 10am usually beats the afternoon arrivals from Naha and the cruise and tour groups.
 - **Claim a sunset seat early.** Terrace tables with sea views go first. Walk in at least 45 minutes before sunset, or sit on the seawall instead.
 - **Ask about tax-free shopping.** Larger shops often offer it to foreign visitors. Carry your passport and ask at the counter before you pay.
 - **Pay how the shop prefers.** Cards and IC cards work in many places, but small stalls may want cash. Tipping is not expected in Japan, even at the American-style bars.

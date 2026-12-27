@@ -25,40 +25,33 @@ gallery:
 place:
   id: ChIJc81J0H-4t4kRi9BdLXOOfwk
   name: U.S. National Arboretum
-  address: '3501 New York Ave NE, Washington, DC 20002, USA'
+  address: 3501 New York Ave NE, Washington, DC 20002, USA
   rating: 4.7
   userRatingsTotal: 6388
   priceLevel: 0
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=684422293717110923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=684422293717110923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 38.91213
   lng: -76.9657782
   phone: +1 202 245-4523
   openingHours:
-    - 'Monday: 8:00 AM – 8:00 PM'
-    - 'Tuesday: 8:00 AM – 8:00 PM'
-    - 'Wednesday: 8:00 AM – 8:00 PM'
-    - 'Thursday: 8:00 AM – 8:00 PM'
-    - 'Friday: 8:00 AM – 8:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursSource: https://washington.org/visit-dc/guide-us-national-arboretum
 tags:
   - washington dc
   - hidden gem
-quickAnswer: >-
-  The U.S. National Arboretum, at 3501 New York Ave NE in Northeast DC, is a
-  free 446-acre research garden best known for its 22 salvaged Corinthian
-  columns and its world-class National Bonsai & Penjing Museum. Set aside at
-  least two to three hours, ideally on a weekday morning, and bring a car or
-  bike since it's not walkable from a Metro station. Rated 4.7 from over 6,000
-  reviews, it's genuinely one of the best free things to do in Washington DC —
-  just don't expect to have it to yourself.
+quickAnswer: The U.S. National Arboretum, at 3501 New York Ave NE in Northeast DC, is a free 446-acre research garden best known for its 22 salvaged Corinthian columns and its world-class National Bonsai & Penjing Museum. Set aside at least two to three hours, ideally on a weekday morning, and bring a car or bike, since the nearest Metro stations are a 20-25 minute walk away. Rated 4.7 from over 6,000 reviews, it's genuinely one of the best free things to do in Washington DC — just don't expect to have it to yourself.
 faq:
   - q: Is the U.S. National Arboretum free?
-    a: Yes, admission is completely free, though the Arboretum accepts donations and it's a good idea to confirm current hours online before visiting, since it closes earlier than most city parks and shuts entirely on Christmas Day.
+    a: Yes, admission is completely free, though the Arboretum accepts donations. The grounds normally open daily from 8am to 5pm except on Christmas Day, with extended hours until 8pm on selected summer dates.
   - q: How do I get there without a car?
-    a: The nearest Metro stations, Stadium-Armory and Minnesota Ave (both Blue/Orange/Silver lines), are each about a 20-25 minute walk away, so most visitors drive, bike, or take a rideshare directly to the free on-site parking near the R Street NE entrance.
+    a: The nearest Metro stations, Stadium-Armory (Blue/Orange/Silver) and Minnesota Ave (Orange/Silver), are each about a 20-25 minute walk away, so most visitors drive, bike, or take a rideshare. There is free on-site parking near the R Street NE entrance.
   - q: How long should I plan to spend there?
     a: Budget at least two to three hours to see the Capitol Columns, the National Bonsai & Penjing Museum, and one or two other collections; a full loop of the 446-acre grounds can easily fill half a day.
   - q: When is the best time to visit, and when is it least crowded?
@@ -67,7 +60,7 @@ faq:
     a: The 22 Corinthian columns from the original U.S. Capitol, standing alone in a meadow off Ellipse Road, are the Arboretum's signature sight, best photographed in late-afternoon golden light.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -86,11 +79,11 @@ The property is big enough that the Azalea Collections, the National Grove of St
 
 ## What to see
 
-Start at the National Bonsai & Penjing Museum, home to a Japanese white pine that has been in continuous training since 1625, it survived the Hiroshima bombing in a nursery two miles from ground zero and was later gifted to the U.S. for the Bicentennial. The trees sit under open-air pavilions, each one decades or centuries in the making, roots gripping the same shallow pot for generations.
+Start at the National Bonsai & Penjing Museum, home to a Japanese white pine that has been in continuous training since 1625. It survived the Hiroshima bombing in a nursery two miles from ground zero and was later given to the U.S. for the Bicentennial. The trees sit under open-air pavilions, each one decades or centuries in the making, roots gripping the same shallow pot for generations.
 
-From there, wander the National Herb Garden's boxwood-edged knot garden, then climb toward Mount Hamilton for the Arboretum's best skyline view over Washington. If you're visiting in April, the Azalea Collections along Azalea Road turn entire hillsides pink and magenta. It's the single busiest, most beautiful week of the Arboretum's year. Fall brings its own reward: the Asian Collections and the National Grove of State Trees turn deep red and copper by late October and November.
+From there, wander the National Herb Garden's boxwood-edged knot garden, then climb toward Mount Hamilton for the Arboretum's best skyline view over Washington. If you're visiting in April, the Azalea Collections along Azalea Road turn entire hillsides pink and magenta. The peak of the azalea bloom is the busiest and most beautiful time of the Arboretum's year. Fall brings its own reward: the Asian Collections and the National Grove of State Trees turn deep red and copper by late October and November.
 
-Pack a picnic. There are scattered tables and open lawns throughout, but no real food service inside, so bring your own water and snacks, this trips up a lot of first-time visitors.
+Pack a picnic. There are scattered tables and open lawns throughout, but no real food service inside, so bring your own water and snacks. This trips up a lot of first-time visitors.
 
 ## When to go
 
@@ -100,7 +93,7 @@ This is a very popular stop on DC itineraries, and it shows: weekend afternoons,
 
 Treat it as a driving-and-walking loop rather than a single stroll. Get a paper map at the Administration Building or check the posted map at the entrance, then drive between the Capitol Columns, the bonsai museum, and Mount Hamilton, parking at each and walking the short trails around them. Entry is free and there's no ticket line or booking system, so there's nothing to reserve in advance. Just show up.
 
-Because it's a working federal facility, it closes earlier than most parks (confirm current hours before you go, as they shift seasonally) and closes entirely on Christmas Day. The single biggest mistake visitors make is underestimating the distances between collections and trying to see everything on foot in an afternoon; pick two or three highlights rather than attempting the whole 446 acres.
+The grounds normally open daily from 8am to 5pm and close entirely on Christmas Day. Some summer dates have extended hours until 8pm, so check the official website before planning an evening visit. The single biggest mistake visitors make is underestimating the distances between collections and trying to see everything on foot in an afternoon; pick two or three highlights rather than attempting the whole 446 acres.
 
 Photographers favor the Capitol Columns at golden hour, late in the afternoon, when the low light rakes across the stone and the crowds have mostly headed home.
 

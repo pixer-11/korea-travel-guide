@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: venice-giardini-papadopoli
-srcHash: 'e7aa565f1a16'
+srcHash: '1af566edfa4a'
 title: 'Giardini Papadopoli: guía de viaje de Venecia (4,4★)'
-description: 'Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, abierto todos los días de 7:00 a 20:30. 4,4★ (3.534 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, abierto todos los días de 7:00 a 20:30. Con sus senderos de grava, sus plátanos centenarios y un área de juegos vallada para niños, es el último rincón verde de verdad que ven la mayoría de los visitantes antes de arrastrar las maletas por el puente Calatrava o subir a un vaporetto. Conviene reservar entre 20 y 30 minutos, más si se está esperando un tren o dejando que los niños se muevan un poco antes de un viaje largo.
+description: 'Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, que abre todos los días a las 7:00 en verano y a las 8:00 en invierno. 4,4★ (3.534 reseñas): qué opinan los visitantes, horarios y consejos.'
+quickAnswer: Los Giardini Papadopoli son un jardín público en Santa Croce, junto a Piazzale Roma y la estación de autobuses, que abre todos los días a las 7:00 en verano y a las 8:00 en invierno. Cierra a las 20:30 de abril a septiembre y a las 18:30 de octubre a marzo. Con sus senderos de grava, sus plátanos de gran porte y un área de juegos vallada para niños, es el último rincón verde de verdad por el que pasa la mayoría de los visitantes antes de arrastrar las maletas por el puente Calatrava o subir con ellas a un vaporetto. Conviene reservar entre 20 y 30 minutos, más si se está esperando un tren o dejando que los niños se muevan un poco antes de un viaje largo.
 faq:
   - q: ¿Dónde están exactamente los Giardini Papadopoli?
     a: En el distrito de Santa Croce, en Venecia, justo al lado de la terminal de autobuses de Piazzale Roma y del canal Rio Novo, a unos 5 minutos a pie de la estación de tren de Santa Lucia.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 7:00 a 20:30. Las puertas permanecen cerradas fuera de este horario, así que no conviene planear una visita muy temprana o muy tardía.
+    a: Abre todos los días de 7:00 a 20:30 de abril a septiembre y de 8:00 a 18:30 de octubre a marzo. Las puertas permanecen cerradas fuera de este horario, así que no conviene planear una visita antes de la hora de apertura ni a altas horas de la noche.
   - q: ¿Merece la pena visitarlo por sí solo?
     a: No como atracción independiente. Es más útil como parada a la sombra o como lugar donde dejar jugar a los niños mientras se llega o se sale de la ciudad por Piazzale Roma.
   - q: ¿Hay algo pensado para los niños?
@@ -36,7 +36,7 @@ Si se acaba de llegar en autocar o coche y se necesitan diez minutos antes de ar
 
 ## Distribución y qué hacer con 20 minutos
 
-Abierto todos los días de 7:00 a 20:30, el jardín es lo bastante pequeño como para no necesitar un plan, pero conviene conocer algunos detalles antes de ir.
+El jardín es lo bastante pequeño como para no necesitar un plan, pero conviene conocer algunos detalles antes de ir.
 
 - Un área de juegos vallada con columpios y estructuras para trepar, habitualmente concurrida por niños del barrio a la salida del colegio
 - Senderos de grava con sombra casi constante gracias a los árboles maduros, algo muy útil en el calor del verano veneciano, cuando los campi de piedra no ofrecen ninguna sombra
@@ -57,7 +57,7 @@ Si se está de paso con equipaje, conviene caminar por los senderos más cercano
 
 Los Giardini Papadopoli funcionan mejor como una pausa que como un destino en sí. Conviene combinarlos con el paseo hacia San Polo, ya que se encuentran en la ruta natural que va desde Piazzale Roma hacia el este, hacia las calles del barrio.
 
-Un recorrido razonable de medio día: llegar a Piazzale Roma, atravesar el jardín, entrar en Santa Croce en dirección al Fondaco dei Turchi o a San Giacomo dell'Orio, y luego volver cruzando el puente de Calatrava hasta la estación de Santa Lucia si se va a tomar un tren.
+Un recorrido razonable de medio día: llegar a Piazzale Roma, atravesar el jardín, seguir por Santa Croce en dirección al Fondaco dei Turchi o a San Giacomo dell'Orio, y luego volver cruzando el puente de Calatrava hasta la estación de Santa Lucia si se va a tomar un tren.
 
 ## Notas prácticas para el equipaje y los niños
 
@@ -66,4 +66,4 @@ Si queda tiempo antes de un tren en Santa Lucia o un autobús temprano en Piazza
 - Conviene llevar agua propia, ya que no hay un quiosco fiable dentro del jardín
 - El área de juegos no tiene cobertura de sombra, así que en verano las visitas con niños al mediodía resultan más cómodas si se aprovechan los senderos arbolados cercanos
 - No hay aseos públicos dentro del jardín; los más cercanos están en Piazzale Roma o en la estación de Santa Lucia
-- Conviene confirmar el horario de 7:00 a 20:30 antes de planear una visita muy temprana o muy tardía, ya que las puertas se cierran fuera de ese margen
+- Si se planea una visita muy temprana o muy tardía, conviene tener en cuenta que de octubre a marzo el horario es más corto, ya que las puertas se cierran fuera del horario de apertura

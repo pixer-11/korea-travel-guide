@@ -20,41 +20,35 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Prometheus_Cave_Natural_Monument._Foto_18.jpg"
 place:
-  id: "ChIJIVtN1i1iXEARYaJp2UZ_JHI"
-  name: "Prometheus Cave Natural Monument"
-  address: "9JG2+P6R, Kumistavi, Georgia"
+  id: ChIJIVtN1i1iXEARYaJp2UZ_JHI
+  name: Prometheus Cave Natural Monument
+  address: 9JG2+P6R, Kumistavi, Georgia
   rating: 4.6
   userRatingsTotal: 13898
-  googleMapsUrl: "https://maps.google.com/?cid=8224838761757385313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=8224838761757385313&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 42.3768725
   lng: 42.6005189
-  phone: "+995 577 10 14 17"
-  openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +995 577 10 14 17
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "tskaltubo"
   - "Prometheus Cave"
-quickAnswer: Prometheus Cave Natural Monument sits beside Kumistavi village, a short drive from Tskaltubo and about 20 km northwest of Kutaisi. You can only go in on a guided walk, which takes about an hour on lit paths and stairs past stalactites, stalagmites and big halls under coloured LEDs. It opens 10am–5pm. Hours change with the season, so check the official site, and aim for the first tours of the day to get ahead of the coach groups.
+quickAnswer: Prometheus Cave Natural Monument sits beside Kumistavi village, a short drive from Tskaltubo and about 20 km northwest of Kutaisi. You can only go in on a guided walk, which takes about an hour on lit paths and stairs past stalactites, stalagmites and big halls under coloured LEDs. It opens at 10am and closes at 6pm in spring and summer and 5pm in autumn and winter. Aim for the first tours of the day to get ahead of the coach groups.
 faq:
   - q: How do I get to Prometheus Cave from Kutaisi?
     a: A taxi or Bolt from Kutaisi takes about half an hour. If you're on a budget, take a marshrutka from Kutaisi to Tskaltubo, then a short taxi to the cave near Kumistavi village. Some minibuses run closer, so ask at the Kutaisi bus station.
   - q: How long does the Prometheus Cave tour take?
     a: Plan on about an hour underground. The guided walk covers more than a kilometre of lit paths and stairs. Add time for buying tickets, the transfer back to the entrance, and the boat ride if it's running.
   - q: What are the opening hours?
-    a: The cave is open 10am–5pm. Protected areas in Georgia change their hours with the season, so check the official Agency of Protected Areas website before you go. Arriving at opening is the best way to get ahead of the tour groups.
+    a: The cave is open from 10am to 6pm in spring and summer and from 10am to 5pm in autumn and winter. If you plan to visit on a Monday, confirm that the cave is open before you travel. Arriving at opening is the best way to get ahead of the tour groups.
   - q: Is there a boat ride inside the cave?
     a: There's an optional boat ride on the underground river at the end of the route. It depends on water levels and the season, and it's sold separately, so ask at the ticket desk when you arrive.
   - q: What should I wear?
     a: Bring a light jacket, because the cave stays at around 14°C all year. Wear shoes with good grip, since the paths and stairs can be wet. You'll want the extra layer most in summer, when it's hot outside.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Under Kumistavi
@@ -111,7 +105,7 @@ This is one of the most visited natural sites in western Georgia. You'll be shar
 - **Bring a layer and grippy shoes.** It's cool and damp underground even in July, when Imereti outside can be very hot.
 - **Carry some lari.** Use it for taxis, marshrutkas and the roadside stalls. Arrange your ride back before you go down.
 
-The current hours are 10am–5pm, but as with most protected areas in Georgia they shift through the year. Check the official site before you plan around a late afternoon visit.
+The cave opens at 10am and closes at 6pm in spring and summer and 5pm in autumn and winter. Confirm opening before planning a Monday visit.
 
 ## Pairing it with Sataplia and Kutaisi
 

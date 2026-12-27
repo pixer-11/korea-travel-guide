@@ -24,31 +24,17 @@ gallery:
 place:
   id: ChIJOalD_5DbwoARcH4Yl2C8xjE
   name: Los Angeles County Arboretum & Botanic Garden
-  address: '301 N Baldwin Ave, Arcadia, CA 91007, USA'
+  address: 301 N Baldwin Ave, Arcadia, CA 91007, USA
   rating: 4.8
   userRatingsTotal: 5710
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3586761276285025904&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3586761276285025904&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.1439246
   lng: -118.0516226
   phone: +1 626-821-3222
-  openingHours:
-    - 'Monday: 9:00 AM – 7:00 PM'
-    - 'Tuesday: 9:00 AM – 7:00 PM'
-    - 'Wednesday: 9:00 AM – 7:00 PM'
-    - 'Thursday: 9:00 AM – 7:00 PM'
-    - 'Friday: 9:00 AM – 7:00 PM'
-    - 'Saturday: 9:00 AM – 7:00 PM'
-    - 'Sunday: 9:00 AM – 7:00 PM'
   busyness:
     updated: 2026-08-09T00:00:00.000Z
-    weekdayQuiet:
-      - 16
-      - 17
-      - 18
-    weekendQuiet:
-      - 18
+    weekdayQuiet: [16]
     weekendBusy:
       - 10
       - 11
@@ -58,36 +44,40 @@ place:
       - 15
       - 16
     venueId: ven_456a783843326c5934486352416f776244355f446c614f4a496843
+  openingHours:
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://arboretum.org/visit/hours-and-admission
 tags:
   - los angeles
   - park
-quickAnswer: >-
-  The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks
-  roaming free, a historic Queen Anne cottage, and a lagoon that doubled as the
-  "Fantasy Island" lagoon. It's open daily 9am–7pm; weekends get packed
-  10am–5pm, so aim for a weekday, or arrive after 4pm for the quietest light.
-  Budget two to three hours to walk the grounds properly.
+quickAnswer: The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks roaming free, a historic Queen Anne cottage, and a lagoon that doubled as the "Fantasy Island" lagoon. It's open daily from 9am to 5pm except on Christmas Day, with last admission at 4:30pm. Weekends get packed from 10am to 5pm, so arrive at 9am on weekends or at 4pm on a weekday for a short, quieter visit. Budget two to three hours to walk the grounds properly.
 faq:
   - q: How do I get to the Arboretum without a car?
     a: Take Metro's L Line (Gold) to Arcadia Station — it's about a 10-minute walk to the entrance from there.
   - q: How long should I plan to spend inside?
     a: Two to three hours is realistic if you want to see the Queen Anne Cottage, the lagoon, the tropical greenhouse, and the bird sanctuary without rushing.
   - q: When is it least crowded?
-    a: Weekdays between 4pm and 7pm are quietest. On weekends, the calmest window is 6pm to 7pm, right before closing. Try to avoid 10am to 5pm on Saturdays and Sundays, when it's busiest.
+    a: For a quieter visit, arrive at 4pm on a weekday. On weekends, arrive at 9am before the crowds build. Last admission is at 4:30pm and the garden closes at 5pm. Try to avoid 10am to 5pm on Saturdays and Sundays, when it's busiest.
   - q: What are the peacocks like — can I feed them?
     a: They roam freely across the grounds and are a highlight for most visitors, but they're wild animals. Don't feed or chase them.
   - q: Is there anything nearby worth combining with a visit?
     a: Santa Anita Park racetrack is right next door, and downtown Arcadia's restaurants are a short drive away for a meal after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
 You come here for the strange collision of worlds packed into 127 acres. One minute you're under a canopy of towering Moreton Bay fig trees, roots buckling the pathway like something out of a jungle epic. The next, a peacock struts across the lawn in front of a white Queen Anne cottage, tail dragging through the grass like it owns the place. It does, more or less.
 
-This is one of the most-reviewed gardens in Southern California, and the reason is obvious once you're inside: it's not just plants behind labels, it's a working landscape you can actually wander into.
+This is one of the most-reviewed gardens in Southern California, and the reason is obvious once you're inside. Beyond the labelled plants, there's a working landscape you can actually wander into.
 
 ## Getting there
 
@@ -112,20 +102,20 @@ Bring good shoes. Paths are mostly flat but stretch out further than they look o
 
 ## When to go
 
-Crowds build steadily on weekends, peaking between 10am and 5pm. That's the window to avoid if you want breathing room around the lagoon or cottage. Weekday afternoons, especially 4pm to 7pm, are noticeably calmer. On weekends, the last hour before closing, 6pm to 7pm, is your quietest option.
+Crowds build steadily on weekends, peaking between 10am and 5pm. That's the window to avoid if you want breathing room around the lagoon or cottage. Weekday afternoons, especially from 4pm, are noticeably calmer. On weekends, arrive at 9am before the crowds build.
 
 Spring brings blooming jacarandas and camellias, while fall light through the oaks is softer and better for photos. Midsummer afternoons run hot with little breeze, so morning visits work better if you're set on a weekend trip.
 
-The garden is open daily from 9am to 7pm year-round, though it's worth double-checking hours around major holidays before you go.
+The garden is open daily from 9am to 5pm except on Christmas Day, with last admission at 4:30pm.
 
 ## How to visit like a local
 
-Because this is a heavily visited garden rather than a quiet secret, the smart move is timing, not stealth. Go on a weekday afternoon after 4pm if your schedule allows, the crowds thin dramatically and the peacocks tend to wander into more open, photogenic spots once the foot traffic drops.
+Because this is a heavily visited garden rather than a quiet secret, the smart move is timing, not stealth. Go at 4pm on a weekday if an hour is enough for your visit. The crowds thin dramatically and the peacocks tend to wander into more open, photogenic spots once the foot traffic drops.
 
 - Entry is ticketed at the gate; card payment is standard, though it's worth carrying a little cash as backup.
-- There's no need to book ahead for general admission, lines move quickly outside of holiday weekends.
+- There's no need to book ahead for general admission. Queues move quickly outside holiday weekends.
 - Peacocks are wild and protected here; don't chase or feed them, no matter how photogenic they get.
-- Skip the midday weekend crush, 10am to 5pm on Saturdays and Sundays is when tour groups and families cluster hardest around the cottage and lagoon.
+- Skip the weekend crush between 10am and 5pm on Saturdays and Sundays, when tour groups and families cluster around the cottage and lagoon.
 - Pack water and a hat. Shade is inconsistent, and the walk between sections adds up faster than expected.
 
 The mistake most first-timers make is treating this as a quick 45-minute stop. The grounds reward a slower pace. Budget two to three hours if you want to actually see the tropical greenhouse, the bird sanctuary, and the historic buildings without rushing between them.

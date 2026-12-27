@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lyon-jardin-des-curiosites
-srcHash: '44a37505ed5e'
+srcHash: '0fb1de8d1b05'
 title: 'Jardin des Curiosités: guía de viaje de Lyon (4,7★)'
 description: 'El Jardin des Curiosités es un pequeño jardín en lo alto del barrio de Fourvière, en Lyon (8 Pl. de l''Abbé Larue, 69005), con vistas amplias sobre el Saona y los tejados de la ciudad. 4,7★ (2.166 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardin des Curiosités es un pequeño jardín en lo alto del barrio de Fourvière, en Lyon (8 Pl. de l'Abbé Larue, 69005), con vistas amplias sobre el Saona y los tejados de la ciudad. Abre todos los días de 8:00 a 22:00, y el momento más tranquilo para visitarlo es de 8:00 a 12:00, cualquier día de la semana; las tardes de fin de semana, a partir de la 13:00, se llena bastante. Lleva un picnic, siéntate en el césped escalonado y aprovecha para bajar después a pasear por Vieux Lyon.
+quickAnswer: El Jardin des Curiosités es un pequeño jardín en lo alto del barrio de Fourvière, en Lyon (8 Pl. de l'Abbé Larue, 69005), con vistas amplias sobre el Saona y los tejados de la ciudad. Abre todos los días a las 8:00 y cierra a las 22:00 de mayo a septiembre y a las 19:00 el resto del año. El momento más tranquilo para visitarlo es de 8:00 a 12:00, cualquier día de la semana. Los fines de semana se llena bastante a partir de las 13:00. Lleva un picnic, siéntate en el césped escalonado y aprovecha para bajar después a pasear por Vieux Lyon.
 faq:
   - q: ¿Cómo se llega al Jardin des Curiosités?
     a: Puedes subir andando desde la estación de metro Vieux Lyon (línea D) atravesando el casco antiguo, un trayecto cuesta arriba de unos 15-20 minutos, o tomar el funicular de Fourvière desde la estación Vieux Lyon y bajar luego a pie por las traboules.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
-    a: Según los datos de afluencia, el tramo de 8:00 a 12:00 es el más tranquilo, tanto entre semana como el fin de semana. Las tardes de fin de semana, de 13:00 a 20:00, son las horas de más gente, así que conviene evitarlas si buscas tranquilidad.
+    a: El tramo de 8:00 a 12:00 es el más tranquilo, tanto entre semana como el fin de semana. Las tardes de fin de semana, a partir de las 13:00, son las más concurridas, así que conviene evitarlas si quieres tener más espacio.
   - q: ¿Hay que pagar entrada?
-    a: No, es un jardín público y gratuito, abierto todos los días de 8:00 a 22:00.
+    a: No, es un jardín público y gratuito. Abre todos los días a las 8:00 y cierra a las 22:00 de mayo a septiembre y a las 19:00 de octubre a abril.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes se quedan entre 20 y 40 minutos, más si llevan un picnic. Como no hay cafeterías ni ningún servicio en el lugar, conviene llevar comida y agua de antemano.
   - q: ¿Qué hay cerca?
@@ -28,7 +28,7 @@ No se trata de un gran parque formal, sino de un jardín modesto y escalonado, e
 
 El jardín está en el 8 Place de l'Abbé Larue, en la ladera que separa Vieux Lyon de la basílica de Fourvière. La mayoría de los visitantes sube andando desde la estación de metro Vieux Lyon (línea D), atravesando las calles estrechas del casco antiguo.
 
-Otra opción es tomar el funicular de Fourvière desde la estación Vieux Lyon hasta la basílica y luego bajar poco a poco por las traboules y las calles escalonadas. Cualquiera de las dos rutas lleva entre 15 y 20 minutos a pie e implica una buena subida, así que conviene calzar zapatos cómodos para caminar.
+Otra opción es tomar el funicular de Fourvière desde la estación Vieux Lyon hasta la basílica y luego bajar poco a poco por las traboules y las calles escalonadas. La subida a pie desde Vieux Lyon lleva entre 15 y 20 minutos y es bastante empinada, así que lleva zapatos cómodos para caminar.
 
 ## Qué encontrarás
 
@@ -43,9 +43,9 @@ Dentro no hay cafetería ni ningún servicio, así que este es claramente un lug
 
 ## Cuándo ir
 
-El jardín abre a las 8:00 y cierra a las 22:00 todos los días de la semana, lo que da bastante margen para organizarse. La luz de primera hora de la mañana y la de última hora de la tarde son las que mejor favorecen la vista, cuando incide de forma rasante sobre los tejados.
+El jardín abre a las 8:00 todos los días de la semana. Cierra a las 22:00 de mayo a septiembre y a las 19:00 de octubre a abril. La luz de primera hora de la mañana y la de última hora de la tarde son las que mejor favorecen la vista, cuando incide de forma rasante sobre los tejados.
 
-Los datos habituales de afluencia muestran que el tramo más tranquilo va de 8:00 a 12:00, tanto entre semana como el fin de semana. Las tardes de fin de semana, sobre todo de 13:00 a 20:00, son el momento de más gente: es cuando vecinos y visitantes por igual acuden a hacer picnic y a ver el atardecer.
+El tramo más tranquilo va de 8:00 a 12:00, tanto entre semana como el fin de semana. Las tardes de fin de semana, sobre todo a partir de las 13:00, son las más concurridas: es cuando vecinos y visitantes por igual acuden a hacer picnic y a ver el atardecer.
 
 Si prefieres tener el jardín más para ti, lo mejor es ir un día laborable por la mañana. Y si tienes pensado ir en fin de semana, procura llegar antes del mediodía.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: annecy-musee-chateau-d-annecy
-srcHash: '8aa2f5fa0727'
+srcHash: 'a31831d003ba'
 title: 'Musée-Château d''Annecy: guía de viaje (4,1★)'
 description: 'El Musée-Château d''Annecy corona la colina que domina el casco antiguo, a solo 10 minutos a pie de los canales de Annecy, y alberga arte regional, escultura y exposiciones temporales de arte contemporáneo dentro de un castillo medieval auténticamente restaurado. 4,1★ (5.939 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Musée-Château d'Annecy corona la colina que domina el casco antiguo, a solo 10 minutos a pie de los canales de Annecy, y alberga arte regional, escultura y exposiciones temporales de arte contemporáneo dentro de un castillo medieval auténticamente restaurado. Abre todos los días excepto los martes, de 10:30 a 18:00. Lo mejor es ir entre la 13:00 y las 14:00 cualquier día para evitar las aglomeraciones, sobre todo los fines de semana, cuando los tramos de 11:00 a 13:00 y de 14:00 a 18:00 se llenan de gente.
+quickAnswer: El Musée-Château d'Annecy corona la colina que domina el casco antiguo, a solo 10 minutos a pie de los canales de Annecy, y alberga arte regional, escultura y exposiciones temporales de arte contemporáneo dentro de un castillo medieval auténticamente restaurado. Cierra los martes y, de octubre a mayo, también a la hora de comer, de 12:30 a 14:00. Para evitar las aglomeraciones, llegue a la hora de apertura, ya que a partir de las 11:00 empieza a llenarse, sobre todo los fines de semana.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 10:30 a 18:00 todos los días excepto los martes, cuando el museo permanece completamente cerrado.
+    a: De junio a septiembre abre de 10:30 a 18:00. De octubre a mayo abre de 10:00 a 12:30 y de 14:00 a 17:30. Cierra los martes, la mayoría de los festivos y el lunes siguiente a cada domingo de entrada gratuita, que es el primer domingo de cada mes de octubre a mayo.
   - q: ¿Cuál es el momento más tranquilo para la visita?
-    a: Entre la 13:00 y las 14:00, tanto entre semana como los fines de semana. Las mañanas y tardes del fin de semana, de 11:00 a 18:00, son las horas de mayor afluencia.
+    a: Justo a la hora de apertura, antes de que empiece a llegar más gente a partir de las 11:00. De junio a septiembre también hay poca gente de 13:00 a 14:00, pero el resto del año el museo está cerrado a esa hora.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule 1,5 horas para una visita rápida, o entre 2,5 y 3 horas si quiere ver bien las exposiciones temporales y recorrer las murallas.
   - q: ¿Cómo se llega desde la estación de tren?
@@ -42,22 +42,22 @@ Si prefiere no subir a pie, los autobuses locales paran cerca del casco antiguo,
 
 ## Cuándo ir
 
-El museo abre todos los días excepto los martes, de 10:30 a 18:00. Los martes permanece completamente cerrado, así que conviene no planear la visita ese día.
+De junio a septiembre, el museo abre de 10:30 a 18:00. De octubre a mayo abre de 10:00 a 12:30 y vuelve a abrir de 14:00 a 17:30, así que evite subir la colina a la hora de comer. Cierra los martes y la mayoría de los festivos. De octubre a mayo, la entrada es gratuita el primer domingo de cada mes y el museo cierra al día siguiente.
 
-Los fines de semana concentran la mayor afluencia, con mucho movimiento desde las 11:00 hasta el cierre, a las 18:00. Si busca disfrutar las salas con más tranquilidad, el tramo tranquilo, tanto entre semana como el fin de semana, es de 13:00 a 14:00: conviene comer antes y subir después.
+Los fines de semana concentran la mayor afluencia, con mucho movimiento desde las 11:00 hasta el cierre. Si quiere disfrutar de las salas con más tranquilidad, venga a la hora de apertura o, de junio a septiembre, de 13:00 a 14:00, cuando la mayoría de la gente está comiendo.
 
-Madrugar también funciona bien aquí: llegar cerca de la apertura, a las 10:30, entre semana suele permitir adelantarse a los grupos turísticos que se acumulan a media mañana.
+Madrugar también funciona bien aquí. Llegar entre semana cerca de la hora de apertura suele permitir adelantarse a los grupos turísticos que se acumulan a última hora de la mañana.
 
 ## Cómo visitarlo como un local
 
 Se trata de uno de los lugares más visitados de Annecy, así que conviene tratarlo como un museo concurrido y no como un rincón tranquilo por descubrir. Un poco de planificación ayuda mucho.
 
-- **Elija bien la hora**: de 13:00 a 14:00 es, de forma constante, la hora más tranquila, tanto entre semana como el fin de semana.
-- **Evite las horas punta**: si puede, no llegue en sábado o domingo entre las 11:00 y las 18:00, cuando se llenan tanto el patio como la cola para las entradas.
+- **Elija bien la hora**: a la hora de apertura hay poca gente todo el año y, de junio a septiembre, también durante la hora que sigue a las 13:00.
+- **Evite las horas punta**: si puede, no llegue en sábado o domingo después de las 11:00, cuando se llenan tanto el patio como la cola para las entradas.
 - **Pague con tarjeta**: los museos franceses han pasado casi por completo al pago con tarjeta y sin contacto, aunque sigue siendo prudente llevar algo de efectivo como respaldo.
 - **Reserve con antelación en verano**: en julio y agosto, comprar la entrada con hora asignada por internet evita esperas en la puerta.
 - **No tenga prisa en las murallas**: el patio y el paseo por las murallas son espacios de aire libre que la mayoría de los turistas recorre a toda velocidad; conviene detenerse aquí para disfrutar de las mejores vistas del lago que ofrece el edificio.
-- **Tenga presente el cierre de los martes**: es el error más habitual entre los visitantes, que se presentan precisamente el único día en que el castillo está cerrado.
+- **Tenga presentes los cierres**: el castillo cierra todo el día los martes y, de octubre a mayo, también a la hora de comer.
 
 El nombre oficial en francés, Musée-Château d'Annecy, es el que aparece en la señalización y en las entradas, algo útil si se pregunta por indicaciones en la ciudad, ya que los locales simplemente lo llaman "le château".
 

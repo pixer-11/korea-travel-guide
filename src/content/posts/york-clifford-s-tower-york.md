@@ -20,26 +20,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Tour_Clifford_York_41.jpg"
 place:
-  id: "ChIJY92yTKkxeUgRYUrMrJZrHBk"
-  name: "Clifford's Tower, York"
-  address: "Tower St, York YO1 9SA, UK"
+  id: ChIJY92yTKkxeUgRYUrMrJZrHBk
+  name: Clifford's Tower, York
+  address: Tower St, York YO1 9SA, UK
   rating: 4.3
   userRatingsTotal: 6178
-  googleMapsUrl: "https://maps.google.com/?cid=1809439445184432737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1809439445184432737&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 53.955819999999996
   lng: -1.07994
-  phone: "+44 370 333 1181"
-  openingHours:
-    - "Monday: 10:00 AM – 5:00 PM"
-    - "Tuesday: 10:00 AM – 5:00 PM"
-    - "Wednesday: 10:00 AM – 5:00 PM"
-    - "Thursday: 10:00 AM – 5:00 PM"
-    - "Friday: 10:00 AM – 5:00 PM"
-    - "Saturday: 10:00 AM – 5:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +44 370 333 1181
   busyness:
-    updated: 2026-10-03
+    updated: 2026-10-03T00:00:00.000Z
     weekdayQuiet:
       - 10
     weekendBusy:
@@ -47,25 +39,26 @@ place:
       - 13
       - 14
       - 15
-      - 16
-    venueId: "ven_6b4248725a4a724d72555952675565786b4b54793239594a496843"
+    venueId: ven_6b4248725a4a724d72555952675565786b4b54793239594a496843
+  hoursOmitted: Closes an hour earlier in winter, see the guide
 tags:
   - "york"
   - "historic site"
-quickAnswer: "Clifford's Tower is the 13th-century stone keep on a grassy mound by Tower Street, York, a few minutes' walk from the Shambles and Jorvik. It's open daily 10am to 5pm and is calmest on weekdays from 10am to 11am. Avoid weekend afternoons between 12pm and 5pm, which are the busiest. Allow around an hour to climb the mound, walk inside the keep and take in the roof-deck views over the city."
+quickAnswer: Clifford's Tower is the 13th-century stone keep on a grassy mound by Tower Street, York, a few minutes' walk from the Shambles and Jorvik. It opens daily at 10am, closes at 5pm (4pm in winter) and is calmest on weekdays from 10am to 11am. Avoid weekend afternoons between 12pm and 5pm, which are the busiest. Allow around an hour to climb the mound, walk inside the keep and take in the roof-deck views over the city.
 faq:
-  - q: "When is the quietest time to visit Clifford's Tower?"
-    a: "On weekdays it's calmest from 10am to 11am, just after opening. The busiest time is weekend afternoons from 12pm to 5pm, so avoid that if you can."
-  - q: "What are the opening hours?"
-    a: "It's open every day of the week from 10am to 5pm, with no weekly closing day. Check English Heritage's website before going for holiday changes."
-  - q: "How long should I spend there?"
-    a: "Most visitors need 45 minutes to an hour for the climb, the interior walkways and the roof deck. Add a couple of hours if you're also visiting York Castle Museum next door."
-  - q: "Do I need to book in advance?"
-    a: "Booking online through English Heritage is a good idea, especially for weekends and school holidays. Current ticket prices are on the English Heritage website, and members get in without paying."
-  - q: "Is it hard to get up to the tower?"
-    a: "Yes, a little. You reach it by a steep flight of outdoor steps up the mound. Take it slowly, and check English Heritage's accessibility information beforehand if steps are difficult for you."
+  - q: When is the quietest time to visit Clifford's Tower?
+    a: On weekdays it's calmest from 10am to 11am, just after opening. The busiest time is weekend afternoons from 12pm to 5pm, so avoid that if you can.
+  - q: What are the opening hours?
+    a: It opens every day of the week at 10am and closes at 5pm, or 4pm from late October to March. Check English Heritage's website before going for holiday changes.
+  - q: How long should I spend there?
+    a: Most visitors need 45 minutes to an hour for the climb, the interior walkways and the roof deck. Add a couple of hours if you're also visiting York Castle Museum next door.
+  - q: Do I need to book in advance?
+    a: Booking online through English Heritage is a good idea, especially for weekends and school holidays. Current ticket prices are on the English Heritage website, and members get in without paying.
+  - q: Is it hard to get up to the tower?
+    a: Yes, a little. You reach it by a steep flight of outdoor steps up the mound. Take it slowly, and check English Heritage's accessibility information beforehand if steps are difficult for you.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A keep on a hill of earth
@@ -94,7 +87,7 @@ Most people spend 45 minutes to an hour here. Add time if you are pairing it wit
 
 ## Timing the climb
 
-Every day of the week brings the same hours: 10am to 5pm, with no closing day. On weekdays the quietest stretch is 10am to 11am, right after opening. The roof deck is narrow, so it is worth catching this window.
+The tower opens at 10am every day and closes at 5pm, or 4pm from late October to March. On weekdays the quietest stretch is 10am to 11am, right after opening. The roof deck is narrow, so it is worth catching this window.
 
 Try not to come on a weekend between 12pm and 5pm. That is when the tower is at its busiest, and you end up queuing at both ends of the stairs. On a weekend, aim for the 10am opening instead of the afternoon.
 

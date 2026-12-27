@@ -25,28 +25,18 @@ gallery:
 place:
   id: ChIJIWN_rNLbzRIR9jhnI7xfMMQ
   name: Cascade du Château
-  address: 'All. Professeur Benoît, 06300 Nice, France'
+  address: All. Professeur Benoît, 06300 Nice, France
   rating: 4.7
   userRatingsTotal: 2477
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14136904491968444662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14136904491968444662&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.6957518
   lng: 7.2794872999999995
-  openingHours:
-    - 'Monday: 8:30 AM – 8:00 PM'
-    - 'Tuesday: 8:30 AM – 8:00 PM'
-    - 'Wednesday: 8:30 AM – 8:00 PM'
-    - 'Thursday: 8:30 AM – 8:00 PM'
-    - 'Friday: 8:30 AM – 8:00 PM'
-    - 'Saturday: 8:30 AM – 8:00 PM'
-    - 'Sunday: 8:30 AM – 8:00 PM'
   busyness:
     updated: 2026-07-31T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
-      - 19
     weekdayBusy:
       - 14
       - 15
@@ -54,7 +44,6 @@ place:
     weekendQuiet:
       - 9
       - 10
-      - 19
     weekendBusy:
       - 12
       - 13
@@ -62,49 +51,27 @@ place:
       - 15
       - 16
     venueId: ven_514d4d667837496e686a395249527a624c4e725f4e57494a496843
+  hoursOmitted: Closing time changes with the season, see the guide
 tags:
   - nice
   - hidden gem
-quickAnswer: >-
-  The Cascade du Château is the waterfall you spot from the Promenade des
-  Anglais, tumbling down the cliff face of Colline du Château, Nice's old castle
-  hill park. It's open daily 8:30am–8pm and free to visit; aim for early morning
-  or after 5pm, since the 12pm–5pm window (especially weekends) draws the
-  heaviest crowds. Budget 20-30 minutes at the falls, plus an hour or two if you
-  climb further into the park for the panoramic viewpoints over the Baie des
-  Anges.
+quickAnswer: The Cascade du Château is the waterfall you spot from the Promenade des Anglais, tumbling down the cliff face of Colline du Château, Nice's old castle hill park. It's free and open daily from 8:30am, until 8pm from April to September and 6pm in winter. Aim for early morning, or after 5pm in the warmer months, since the 12pm–5pm window (especially weekends) draws the heaviest crowds. Budget 20-30 minutes at the falls, plus an hour or two if you climb further into the park for the panoramic viewpoints over the Baie des Anges.
 faq:
   - q: How do I get to the Cascade du Château?
-    a: >-
-      Walk to the eastern end of the Promenade des Anglais or the Old Town's Rue
-      Rossetti and take either the free public lift near Tour Bellanda or the
-      stone stairs up Castle Hill. It's about a 10-15 minute climb on foot, or
-      under a minute by lift.
+    a: Walk to the eastern end of the Promenade des Anglais or the Old Town's Rue Rossetti and take either the free public lift near Tour Bellanda or the stone stairs up Castle Hill. It's about a 10-15 minute climb on foot, or under a minute by lift.
   - q: Is the Cascade du Château free to visit?
-    a: >-
-      Yes, the waterfall and the surrounding Parc de la Colline du Château are
-      free public park space with no entry fee.
+    a: Yes, the waterfall and the surrounding Parc de la Colline du Château are free public park space with no entry fee.
   - q: What are the opening hours?
-    a: >-
-      The park and waterfall are open daily from 8:30am to 8pm, with no
-      variation across the week.
+    a: The park and waterfall open daily at 8:30am. They close at 8pm from April to September and at 6pm in winter. In October, plan to be out by 6pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning right at 8:30am opening or after 5pm are calmest. Try to
-      avoid 12pm–5pm on weekends, when day-trippers and tour groups peak.
+    a: Early morning, right at the 8:30am opening, is calmest, and from April to September so is the time after 5pm. Try to avoid 12pm–5pm on weekends, when day-trippers and tour groups peak.
   - q: How much time should I plan for?
-    a: >-
-      20-30 minutes at the waterfall itself, but budget an hour or two if you
-      want to explore the full plateau, viewpoint, cemetery, and walk back down
-      through the Old Town.
+    a: 20-30 minutes at the waterfall itself, but budget an hour or two if you want to explore the full plateau, viewpoint, cemetery, and walk back down through the Old Town.
   - q: What else is nearby?
-    a: >-
-      The Old Town (Vieux Nice), Cours Saleya market, and Nice's port are all
-      within a short walk of the base of Castle Hill, making the cascade easy to
-      combine with a wider half-day loop.
+    a: The Old Town (Vieux Nice), Cours Saleya market, and Nice's port are all within a short walk of the base of Castle Hill, making the cascade easy to combine with a wider half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-26'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
@@ -114,13 +81,13 @@ Water sheets over dark stone into a shallow pool, and the roar of it drowns out 
 
 ## Getting there
 
-The falls sit inside Parc de la Colline du Château (also called Castle Hill), the wooded promontory separating the Old Town from the port. There's no castle up here anymore, it was demolished in 1706, just the park, the ruins, and this waterfall built into the hillside on Allée Professeur Benoît. Two ways up: the free lift (an elevator built into the cliff, accessed near the Tour Bellanda at the eastern end of Quai des États-Unis), or a set of stone stairs that wind up through switchbacks from Rue Rossetti or from the eastern end of the Promenade des Anglais.
+The falls sit inside Parc de la Colline du Château (also called Castle Hill), the wooded promontory separating the Old Town from the port. The castle was demolished in 1706. All that remains up here is the park, the ruins and this waterfall built into the hillside on Allée Professeur Benoît. Two ways up: the free lift (an elevator built into the cliff, accessed near the Tour Bellanda at the eastern end of Quai des États-Unis), or a set of stone stairs that wind up through switchbacks from Rue Rossetti or from the eastern end of the Promenade des Anglais.
 
 The climb takes about 10-15 minutes on foot and gains you the view as you go; the lift takes under a minute but sometimes has a short queue in high season. Either way, once you're at the top, signs point you toward the waterfall along shaded paths. It's a short, mostly flat walk from the main plateau.
 
 ## What you'll find at the top
 
-The waterfall itself is modest in scale but genuinely photogenic, framed by rock and greenery with a little stone bridge nearby that's become an unofficial photo spot. It's not a swimming hole, resist the urge, the pool is shallow and the setting is more ornamental garden than wild nature. What makes the visit worth the climb is everything around it: the plateau above the falls opens onto the best free viewpoint in Nice, with the red-tiled roofs of the Old Town on one side, the curve of the Baie des Anges and the Promenade des Anglais on the other, and the harbor with its yachts on the third.
+The waterfall itself is modest in scale but genuinely photogenic, framed by rock and greenery with a little stone bridge nearby that's become an unofficial photo spot. It's not a swimming hole, so resist the urge. The pool is shallow and the setting is more ornamental garden than wild nature. What makes the visit worth the climb is everything around it: the plateau above the falls opens onto the best free viewpoint in Nice, with the red-tiled roofs of the Old Town on one side, the curve of the Baie des Anges and the Promenade des Anglais on the other, and the harbor with its yachts on the third.
 
 There's a playground, a small cemetery (Cimetière du Château, worth a quiet wander for its elaborate 19th-century tombs), and a café with tables under the trees if you want to sit with that view rather than just snap it and move on.
 
@@ -132,6 +99,6 @@ An early visit also means cooler air for the climb and softer light for photos o
 
 ## How to visit like a local
 
-This is a well-known stop on Nice's must-see list, not a hidden corner, so the smart move is timing rather than secrecy. Go right at opening, or swing by in the two hours before closing. You'll share the viewpoint with joggers and dog-walkers instead of tour groups. Wear proper shoes if you're taking the stairs; they're uneven stone in places and can be slick after rain.
+This is a well-known stop on Nice's must-see list, not a hidden corner, so the smart move is timing rather than secrecy. Go right at opening, or swing by in the last hour before closing. You'll share the viewpoint with joggers and dog-walkers instead of tour groups. Wear proper shoes if you're taking the stairs; they're uneven stone in places and can be slick after rain.
 
 There's nothing to pay and nothing to book. This is a public park, so you simply walk in, and the free lift means there's no reason to skip the hill even if the stairs put you off. Bring water in summer, as shade thins out near the top plateau. Locals treat this less as a single sight and more as a loop: up one route, along the plateau to the viewpoint and waterfall, down the other route, finishing at Cours Saleya or the port for a coffee. Build that into your plan rather than treating the cascade as a quick there-and-back errand.

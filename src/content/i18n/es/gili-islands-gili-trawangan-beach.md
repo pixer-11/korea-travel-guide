@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: gili-islands-gili-trawangan-beach
-srcHash: '7d1a50001a67'
+srcHash: 'e723a330c658'
 title: 'Playa de Gili Trawangan: Guía de viaje de las islas Gili (4.6★)'
-description: La franja principal de playa de Gili Trawangan (Gili Trawangan) es mejor al amanecer (agua en calma, vacía y cristalina) o justo al atardecer sobre el volcán de Lombok. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. 4.6★ (234 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: La franja principal de playa de Gili Trawangan es mejor al amanecer (agua en calma, vacía y cristalina) o justo al atardecer sobre el volcán de Lombok. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. En la isla no circulan vehículos (ni coches ni motos), así que hay que planear ir caminando, en bicicleta o en un carro tirado por caballos (cidomo) para llegar a los tramos más tranquilos al norte y al este del puerto.
+description: La franja principal de playa de Gili Trawangan se disfruta más al amanecer (con la playa desierta y el agua en calma, lisa como un espejo) o justo al atardecer, cuando el sol se pone en dirección a Bali y al monte Agung. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. 4.6★ (234 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: La franja principal de playa de Gili Trawangan se disfruta más al amanecer (con la playa desierta y el agua en calma, lisa como un espejo) o justo al atardecer, cuando el sol se pone en dirección a Bali y al monte Agung. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. En la isla no circulan vehículos (ni coches ni motos), así que hay que planear ir caminando, en bicicleta o en un carro tirado por caballos (cidomo) para llegar a los tramos más tranquilos al norte y al este del puerto.
 faq:
   - q: ¿Cómo llego a la playa de Gili Trawangan?
     a: 'Solo en barco: los barcos rápidos desde Bali (Padang Bai o Serangan) tardan entre 1.5 y 2 horas, o los barcos públicos desde el puerto de Bangsal, cerca de Pemenang en Lombok, tardan menos de una hora. En la isla no hay coches ni motos, así que hay que planear ir a pie, en bicicleta o en un carro cidomo desde el puerto.'
   - q: ¿A qué hora abre la playa de Gili Trawangan?
-    a: La mayoría de las zonas frente a la playa funcionan aproximadamente de 6:30 a. m. a 9 o 10 p. m. todos los días, y los sábados cierran un poco antes, alrededor de las 8 p. m. Conviene confirmar los horarios específicos de cada lugar, ya que algunos bares de playa los ajustan según la temporada.
+    a: La playa no tiene puerta de acceso ni horario de apertura. Los bares y restaurantes de la playa fijan sus propios horarios y muchos siguen abiertos al caer la noche.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: A primera hora de la mañana, justo cuando abre a las 6:30 a. m., antes de que lleguen los barcos de excursión de un día. El mediodía (de 12 p. m. a 3 p. m.) y los meses de julio y agosto son los momentos de mayor afluencia que conviene evitar si quieres tener espacio en la arena.
+    a: A primera hora de la mañana, antes de que lleguen los barcos de excursión de un día. El mediodía (de 12 p. m. a 3 p. m.) y los meses de julio y agosto son los momentos de mayor afluencia que conviene evitar si quieres tener espacio en la arena.
   - q: ¿Cuánto tiempo debería pasar en la playa?
     a: Medio día alcanza para nadar y ver el atardecer; un día completo permite además hacer esnórquel y recorrer la isla en bicicleta, lo que toma entre 2 y 3 horas a ritmo tranquilo.
   - q: ¿Puedo combinarla con las otras islas Gili?
@@ -22,15 +22,15 @@ Sientes la diferencia en cuanto bajas del barco: nada de motores, nada de bocina
 
 ## Por qué esta playa, y no cualquier Gili
 
-Gili Trawangan es la más grande y animada de las tres islas Gili, situada frente a la costa noroeste de Lombok. Su franja de playa del lado oeste mira directamente hacia la puesta de sol sobre la silueta del monte Rinjani, en Lombok, razón por la que la mayoría de la gente planea pasar aquí una tarde.
+Gili Trawangan es la más grande y animada de las tres islas Gili, situada frente a la costa noroeste de Lombok. Desde el lado oeste de la isla se ve Bali al otro lado del mar y, en las tardes despejadas, el sol se pone cerca de la silueta del monte Agung. Es la razón por la que la mayoría de la gente planea pasar aquí una tarde. El sol sale por el otro lado de la isla, sobre Lombok y el monte Rinjani.
 
-La arena es clara y fina, y las aguas poco profundas forman un turquesa transparente que desciende suavemente hasta un borde de arrecife ideal para bucear con esnórquel. Los pequeños operadores a lo largo de esta franja reciben constantemente buenas valoraciones de los visitantes por el acceso a la playa y las vistas del atardecer.
+La arena es clara y fina, y las aguas poco profundas forman un turquesa transparente que desciende suavemente hasta un borde de arrecife ideal para bucear con esnórquel.
 
 ## Cómo llegar
 
 No hay aeropuerto en Trawangan: se llega en barco desde Bali (Padang Bai o Serangan) o desde el puerto de Bangsal, en Lombok, cerca de Pemenang.
 
-Los barcos rápidos desde Bali tardan entre 1.5 y 2 horas; los barcos públicos desde Bangsal son más baratos pero más lentos, normalmente menos de una hora. Una vez que desembarcas en el puerto, todo en la isla se hace a pie, en bicicleta o en cidomo: no hay otra opción.
+Los barcos rápidos desde Bali tardan entre 1.5 y 2 horas aproximadamente, mientras que los barcos públicos desde Bangsal son más baratos y tardan menos de una hora. Una vez que desembarcas en el puerto, todo en la isla se hace a pie, en bicicleta o en cidomo: no hay otra opción.
 
 Calcula entre 10 y 20 minutos caminando desde el puerto para llegar al tramo principal de playa cerca de Jl. Pantai Gili Trawangan.
 
@@ -48,7 +48,7 @@ Por las noches, aparecen pufs y mesas bajas sobre la arena, y en algunos lugares
 
 ## Cuándo ir
 
-La isla permanece activa hasta bien entrada la noche, aunque los horarios varían un poco según el día. La mayoría de los lugares frente a la playa en este tramo abren entre las 6:30 a. m. y las 9 o 10 p. m., y los sábados cierran un poco antes, alrededor de las 8 p. m.
+La playa nunca cierra y los bares y restaurantes que la bordean siguen abiertos al caer la noche.
 
 La temporada seca (de abril a octubre) trae los mares más calmados y la mejor visibilidad para bucear con esnórquel. Julio y agosto son los meses de mayor afluencia de barcos; si quieres la playa casi vacía, apunta a meses intermedios como mayo, junio o septiembre.
 

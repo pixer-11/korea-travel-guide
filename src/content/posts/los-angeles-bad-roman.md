@@ -27,24 +27,16 @@ gallery:
 place:
   id: ChIJxZ7z6Y27woARW2zeBgk1QKk
   name: Bad Roman
-  address: '267 N Canon Dr, Beverly Hills, CA 90210, USA'
+  address: 267 N Canon Dr, Beverly Hills, CA 90210, USA
   rating: 4.3
   userRatingsTotal: 115
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12195806103805520987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12195806103805520987&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.0688463
   lng: -118.3995601
   phone: +1 310-861-4040
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 11:30 AM – 3:00 PM, 4:30 – 10:00 PM'
-    - 'Wednesday: 11:30 AM – 3:00 PM, 5:00 – 10:00 PM'
-    - 'Thursday: 11:30 AM – 3:00 PM, 4:30 – 10:00 PM'
-    - 'Friday: 11:30 AM – 3:00 PM, 4:30 – 11:00 PM'
-    - 'Saturday: 11:30 AM – 3:00 PM, 4:30 – 11:00 PM'
-    - 'Sunday: Closed'
   priceLevel: 4
+  hoursOmitted: Lunch or brunch and dinner have separate hours, see the guide
 tags:
   - los angeles
   - new & trending
@@ -61,23 +53,23 @@ faq:
   - q: Where exactly is Bad Roman located?
     a: It's in Beverly Hills, Los Angeles, part of the dense restaurant corridor that draws both locals and visitors staying nearby on Rodeo Drive and Beverly Boulevard. Check the exact street address on the restaurant's official listing or reservation platform before you go, since trending restaurants occasionally adjust entrances or nearby parking arrangements.
   - q: Do I need a reservation?
-    a: Yes, as a buzzy, recently opened concept from a well-known hospitality group, walk-in availability is unpredictable, especially on weekend evenings. Book through the restaurant's website or a reservation app a few days ahead, and reconfirm the day of your visit.
+    a: Booking ahead is recommended, as walk-in availability is unpredictable at this popular new restaurant, especially on weekend evenings. Book through the restaurant's website or a reservation app a few days ahead, and reconfirm the day of your visit.
   - q: What kind of food does Bad Roman serve?
     a: It's positioned as a maximalist Italian concept, leaning into bold, playful takes on Italian classics rather than a traditional trattoria menu. Exact dishes and prices change, so check the current online menu rather than relying on secondhand descriptions.
   - q: What makes the design stand out?
     a: The dining room is built around a giant neon-orange snake motif and deliberately maximalist, over-the-top interiors, making it as much a visual experience and photo opportunity as a meal. It fits squarely into LA's current wave of theatrical, Instagram-ready restaurant design.
   - q: How long should I plan to stay, and when's the best time to go?
-    a: Plan for a full dinner experience of roughly 90 minutes to two hours given the multi-course, social nature of the space. Weeknight early seatings tend to be calmer, while Thursday through Saturday evenings bring the fullest, highest-energy crowd.
+    a: Plan for a full dinner experience of roughly 90 minutes to two hours given the multi-course, social nature of the space. Weeknight early seatings tend to be calmer, while Thursday through Saturday evenings bring the fullest, highest-energy crowd. Weekday lunch and weekend brunch run from 11:30am to 3pm. Dinner runs from 4:30pm to 10pm Sunday to Thursday and from 4:30pm to 11pm on Friday and Saturday.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Bad Roman Stands Out
 
 Los Angeles has no shortage of Italian restaurants, but Bad Roman was built to be different from the moment you walk in. It's the latest concept from Quality Branded Hospitality, the group behind two of the city's most talked-about restaurants of recent years, Don Angie and Zou Zou's. That pedigree matters: both predecessor restaurants built reputations on bold, design-forward rooms paired with confident, crowd-pleasing cooking, and Bad Roman applies that same playbook to Italian food on a bigger, more theatrical scale.
 
-The signature element is impossible to miss, a giant neon-orange snake motif that winds through the space, anchoring interiors designed to be maximalist almost to the point of sensory overload. Think saturated color, oversized decorative flourishes, and a room engineered as much for spectacle and social media as for quiet conversation. This is dining as entertainment, in the tradition of LA's current wave of "experience-first" restaurants where the design is a headline feature, not a backdrop.
+The signature element is impossible to miss, a giant neon-orange snake motif that winds through the space, anchoring interiors designed to be maximalist almost to the point of sensory overload. Think saturated color, oversized decorative flourishes, and a room designed for spectacle and social media. This is dining as entertainment, in the tradition of LA's current wave of "experience-first" restaurants where the design is a headline feature, not a backdrop.
 
 ## Where It Is and Getting There
 
@@ -87,7 +79,7 @@ Most visitors will arrive by car or rideshare, as is typical throughout Los Ange
 
 ## What to Expect When You Visit
 
-Because Bad Roman is a maximalist Italian concept rather than a traditional neighborhood trattoria, expect the menu and overall approach to lean into bold, playful reinterpretations of Italian staples rather than austere, old-world simplicity. Exact dishes, portion sizes, and pricing aren't something to rely on secondhand, menus at newly opened, trend-driven restaurants evolve quickly in the first months, so check the current online menu before your visit rather than planning around outdated details.
+Because Bad Roman is a maximalist Italian concept rather than a traditional neighborhood trattoria, expect the menu and overall approach to lean into bold, playful reinterpretations of Italian staples rather than austere, old-world simplicity. Don't rely on second-hand descriptions of dishes, portion sizes or pricing. Menus at newly opened restaurants evolve quickly in the first few months, so check the current online menu before your visit.
 
 What you can plan around is the atmosphere: this is a restaurant designed for groups, celebrations, and nights out where the room itself is part of the entertainment. If you're picking Bad Roman for a special occasion, a birthday, or simply to experience one of LA's most photographed new interiors, you're choosing correctly. If you want a quiet, low-key dinner, this isn't the room for it.
 
@@ -95,7 +87,7 @@ What you can plan around is the atmosphere: this is a restaurant designed for gr
 
 Given its status as a recently opened, heavily trending spot from a proven hospitality group, demand has been high, and reservations are the safer route rather than a walk-in gamble. Book through the restaurant's official website or a major reservation platform, and try to secure your table several days in advance for weekend evenings. Weeknights, particularly earlier seatings, tend to offer a more relaxed pace if the scene-heavy energy of a Friday or Saturday night isn't what you're after.
 
-As with any newly opened restaurant riding a wave of buzz, hours, reservation policies, and even menu offerings can shift in the months after opening. Always confirm current hours and availability directly through Bad Roman's official channels before finalizing your plans.
+As with any newly opened restaurant riding a wave of buzz, hours, reservation policies, and even menu offerings can shift in the months after opening. Weekday lunch and weekend brunch run from 11:30am to 3pm. Dinner runs from 4:30pm to 10pm Sunday to Thursday and from 4:30pm to 11pm on Friday and Saturday.
 
 ## Nearby & Practical Tips
 

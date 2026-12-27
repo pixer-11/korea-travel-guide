@@ -20,33 +20,26 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/50434f6ae4b065de8fceab50"
 place:
-  id: "ChIJIfilMqnBl0cRZzqVEFNZ0v0"
-  name: "Schlossgarten Heidelberg"
-  address: "Schloß-Wolfsbrunnenweg 18, 69117 Heidelberg, Germany"
+  id: ChIJIfilMqnBl0cRZzqVEFNZ0v0
+  name: Schlossgarten Heidelberg
+  address: Schloß-Wolfsbrunnenweg 18, 69117 Heidelberg, Germany
   rating: 4.7
   userRatingsTotal: 1477
-  googleMapsUrl: "https://maps.google.com/?cid=18289779250000378471&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=18289779250000378471&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 49.4108319
   lng: 8.7178957
-  phone: "+49 6221 658880"
-  openingHours:
-    - "Monday: 8:00 AM – 6:00 PM"
-    - "Tuesday: 8:00 AM – 6:00 PM"
-    - "Wednesday: 8:00 AM – 6:00 PM"
-    - "Thursday: 8:00 AM – 6:00 PM"
-    - "Friday: 8:00 AM – 6:00 PM"
-    - "Saturday: 8:00 AM – 6:00 PM"
-    - "Sunday: 8:00 AM – 6:00 PM"
+  phone: +49 6221 658880
+  hoursOmitted: The garden opens during daylight hours, which vary with the season
 tags:
   - "heidelberg"
   - "park"
-quickAnswer: The Schlossgarten Heidelberg is the terraced garden on the hillside around Heidelberg Castle, above the Altstadt. You reach it by the Bergbahn funicular from Kornmarkt or by a steep 15-minute walk up the Burgweg. Plan an hour or two for the Scheffel Terrace view over the Neckar. It opens 8am–6pm, but times change with the season, so check the official site before you go.
+quickAnswer: The Schlossgarten Heidelberg is the terraced garden on the hillside around Heidelberg Castle, above the Altstadt. You reach it by the Bergbahn funicular from Kornmarkt or by a steep 15-minute walk up the Burgweg. Plan an hour or two for the Scheffel Terrace view over the Neckar. The garden is open during daylight hours throughout the year.
 faq:
   - q: How do I get to the Schlossgarten Heidelberg?
     a: Take the Bergbahn funicular from Kornmarkt station in the Altstadt to the Schloss stop, or walk up the steep, cobbled Burgweg from Kornmarkt in about 15 minutes.
   - q: What are the opening hours?
-    a: It opens 8am–6pm every day. Garden hours shift with the seasons, so check the official Schloss Heidelberg site for this month's times.
+    a: The garden is open during daylight hours every day. That gives you longer to explore in summer than in winter.
   - q: How long should I spend there?
     a: Give the garden about an hour. Allow two to three hours if you add the castle courtyard and the Great Vat.
   - q: Where is the best view?
@@ -55,6 +48,7 @@ faq:
     a: Heidelberg Castle itself, Kornmarkt and the Hauptstraße at the bottom of the hill, and the Philosophenweg across the Old Bridge for the reverse view.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 Start with the stone. The terraces under your feet are carved straight into the slope of the Königstuhl, held up by retaining walls of the same red sandstone as the castle ruins behind you. In front of you the hillside drops away: rooftops, the Old Bridge, the Neckar curving west toward the Rhine plain. This is the Schlossgarten, and it was meant to be much more than it is.
@@ -97,7 +91,7 @@ Ticket rules for the castle courtyard and funicular change, and so do the rules 
 
 ## Timing the climb
 
-The garden opens 8am–6pm every day of the week. Treat that as this season's schedule, not a permanent one. Hours here follow the seasons, so look up this month's times before planning an evening visit.
+The garden is open during daylight hours every day of the week. Check when the sun sets before planning an evening visit.
 
 Most people come up for a few hours at most. Give the garden itself an hour, or two if you are pairing it with the courtyard and the Great Vat (Großes Fass) in the cellar. Spring blossom and autumn colour on the slopes make those the most rewarding seasons. Summer brings the longest daylight.
 

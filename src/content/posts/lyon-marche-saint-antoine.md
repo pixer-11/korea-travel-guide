@@ -21,31 +21,31 @@ gallery:
 place:
   id: ChIJ4zMtKkfr9EcRpo-U-vR03ZY
   name: Marché Saint-Antoine
-  address: '11 Quai des Célestins, 69002 Lyon, France'
+  address: 11 Quai des Célestins, 69002 Lyon, France
   rating: 4.6
   userRatingsTotal: 335
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10870973671067127718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10870973671067127718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.7603759
   lng: 4.8307370999999995
   openingHours:
     - 'Monday: Closed'
-    - 'Tuesday: 6:00 AM – 1:00 PM'
-    - 'Wednesday: Closed'
-    - 'Thursday: 6:00 AM – 1:00 PM'
-    - 'Friday: Closed'
-    - 'Saturday: 6:00 AM – 1:30 PM'
-    - 'Sunday: 6:00 AM – 2:00 PM'
+    - 'Tuesday: 6:00 AM – 1:00 PM'
+    - 'Wednesday: 6:00 AM – 1:00 PM'
+    - 'Thursday: 6:00 AM – 1:00 PM'
+    - 'Friday: 6:00 AM – 1:30 PM'
+    - 'Saturday: 6:00 AM – 1:30 PM'
+    - 'Sunday: 6:00 AM – 2:00 PM'
+  hoursSource: https://www.lyon.fr/lieu/marches-alimentaires/marche-alimentaire-saint-antoine-celestins
 tags:
   - lyon
   - local market
-quickAnswer: Marché Saint-Antoine is the open-air riverside market that runs along the Quai des Célestins in Lyon's Presqu'île, a working food market rather than a tourist attraction. Go early on Sunday morning for the widest stalls and the best light on the Saône, and skip Monday, Wednesday and Friday entirely, as it's closed those days. Bring a canvas bag and small change, and plan on 45 minutes to an hour browsing before breakfast or a picnic.
+quickAnswer: Marché Saint-Antoine is the open-air riverside market that runs along the Quai des Célestins in Lyon's Presqu'île, a working food market rather than a tourist attraction. Go early on Sunday morning for the widest choice of produce and the best light on the Saône, and skip Monday, the one day of the week it's closed. Bring a canvas bag and small change, and plan on 45 minutes to an hour browsing before breakfast or a picnic.
 faq:
   - q: What days is Marché Saint-Antoine open?
-    a: Tuesday, Thursday, Saturday and Sunday mornings only. It's closed Monday, Wednesday and Friday.
+    a: Every morning from Tuesday to Sunday. It's closed on Mondays.
   - q: What are the exact hours?
-    a: Tuesday and Thursday 6:00 AM–1:00 PM, Saturday 6:00 AM–1:30 PM, and Sunday 6:00 AM–2:00 PM, the longest session of the week.
+    a: Tuesday to Thursday from 6am to 1pm, Friday and Saturday from 6am to 1:30pm, and Sunday from 6am to 2pm, the longest session of the week. It also trades on public holidays, with special hours at Christmas and New Year.
   - q: How do I get there by metro?
     a: The closest stop is Vieux Lyon on Line D, about a 10-minute walk across the Saône; alternatively take Line A or D to Bellecour and walk down to the Quai des Célestins.
   - q: How long should I spend there?
@@ -54,13 +54,13 @@ faq:
     a: Carry some cash and small change. Several smaller producer stalls are cash-preferred, especially at opening, though larger stalls often take cards.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
-You come down the stone steps from Place Bellecour or wander along the Saône from the Vieux Lyon side, and suddenly the quai opens up into a long ribbon of striped awnings, crates of glossy aubergines, and the low murmur of vendors calling out prices in fast, clipped French. Marché Saint-Antoine isn't dressed up for visitors (there's no branding, no gift-shop version of itself) it's simply where a good chunk of the 2nd arrondissement does its actual grocery shopping.
+You come down the stone steps from Place Bellecour or wander along the Saône from the Vieux Lyon side, and suddenly the quai opens up into a long ribbon of striped awnings, crates of glossy aubergines, and the low murmur of vendors calling out prices in fast, clipped French. Marché Saint-Antoine isn't dressed up for visitors (there's no branding, no gift-shop version of itself). It's simply where a good chunk of the 2nd arrondissement does its actual grocery shopping.
 
-That's exactly the appeal. With a 4.6-star rating built from a modest but consistent 329 reviews, this is a market locals rely on rather than a name that shows up on every Lyon must-see list, which means you get real transactions, real haggling over the last punnet of strawberries, and none of the queue-management theatre you'd find at a market built for tour buses.
+That's exactly the appeal. With a 4.6-star rating from more than 300 reviews, this is a market locals rely on rather than a name that shows up on every Lyon must-see list, which means you get real transactions, real haggling over the last punnet of strawberries, and none of the queue-management theatre you'd find at a market built for tour buses.
 
 ## What you'll find
 
@@ -76,14 +76,14 @@ If you're already exploring the Presqu'île's covered passages or the antique sh
 
 ## When to go
 
-This is not a daily market, so timing matters. It runs Tuesday, Thursday, Saturday, and Sunday mornings only, closed Monday, Wednesday, and Friday. Hours run through the morning and vary somewhat by day, with Sunday's session tending to run latest, which also tends to be the liveliest session with the fullest range of stalls.
+The market runs every morning from Tuesday to Sunday and closes on Mondays, but the days are not equal. Tuesday to Thursday is the smaller version, with around 40 stalls. From Friday to Sunday there are more than a hundred, and Sunday, which runs latest, tends to be the liveliest.
 
 Arrive early, ideally before 9am, if you want first pick of the produce and room to move between stalls without shuffling behind shopping trolleys. By late morning on Saturday and Sunday the aisles fill with locals doing their weekly shop, and the best-looking fruit and the freshest fish have often already gone.
 
 ## How to visit like a local
 
-Bring your own bag, a folded tote or basket marks you as someone who shops here regularly rather than someone snapping photos, and most stallholders won't have spare bags to hand out. Carry small change and coins; some of the smaller producer stalls run card-light or cash-preferred, especially early in the morning before they've built up change from the day's trade.
+Bring your own bag. A folded tote or basket marks you as someone who shops here regularly rather than someone snapping photos, and most stallholders won't have spare bags to hand out. Carry small change and coins; some of the smaller producer stalls run card-light or cash-preferred, especially early in the morning before they've built up change from the day's trade.
 
-There's no ticket, no entrance, no booking, you simply walk the length of the quai and stop where something catches your eye. Basic market French goes a long way: "un peu de ça, s'il vous plaît" while pointing works fine, and vendors appreciate not being rushed even if you're only buying a single peach. The mistake visitors make is treating it as a sightseeing stop and drifting through empty-handed; buy something, even just a bag of cherries or a pastry, and you'll get a warmer, faster interaction than if you're just browsing.
+There's no ticket, no entrance and no booking. You simply walk the length of the quai and stop where something catches your eye. Basic market French goes a long way: "un peu de ça, s'il vous plaît" while pointing works fine, and vendors appreciate not being rushed even if you're only buying a single peach. The mistake visitors make is treating it as a sightseeing stop and drifting through empty-handed; buy something, even just a bag of cherries or a pastry, and you'll get a warmer, faster interaction than if you're just browsing.
 
-Since this stretch of Lyon sees far fewer tourists than the Vieux Lyon lanes across the river, you can take your time here without feeling like you're in anyone's way, just be mindful that regulars are on a schedule and the narrow aisles aren't built for lingering groups.
+Since this stretch of Lyon sees far fewer tourists than the Vieux Lyon lanes across the river, you can take your time here without feeling like you're in anyone's way. Just be mindful that regulars are on a schedule and the narrow aisles aren't built for lingering groups.

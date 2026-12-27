@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seoul-bukchon-hanok-village
-srcHash: '8d656ab75d8c'
+srcHash: '3e6bdefde686'
 title: 'Aldea Hanok de Bukchon (Bukchon Hanok Village): guía de viaje de Seúl (4,4★)'
-description: 'La Aldea Hanok de Bukchon (Bukchon Hanok Village) es un barrio en la colina con casas hanok de madera centenarias entre los palacios Gyeongbokgung y Changdeokgung: se recorre a pie por sus vistas de tejados de tejas, no por una atracción concreta con entrada. 4,4★ (24.955 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'La Aldea Hanok de Bukchon (Bukchon Hanok Village) es un barrio en la colina con casas hanok de madera centenarias entre los palacios Gyeongbokgung y Changdeokgung: se recorre a pie por sus vistas de tejados de tejas, no por una atracción concreta con entrada. Ve justo al abrir, entre las 10 y las 11 de la mañana, cuando los callejones están más tranquilos; hacia el mediodía de los fines de semana, los puntos fotográficos más populares se convierten en un lento desfile de grupos turísticos. Reserva entre 1,5 y 2 horas, lleva zapatos planos por las cuestas empinadas y habla en voz baja: en estas casas todavía vive gente.'
+description: 'La Aldea Hanok de Bukchon (Bukchon Hanok Village) es un barrio de casas tradicionales hanok de madera situado en una ladera entre los palacios Gyeongbokgung y Changdeokgung: se recorre a pie por sus vistas de tejados de tejas, no por una atracción concreta con entrada. 4,4★ (24.955 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'La Aldea Hanok de Bukchon (Bukchon Hanok Village) es un barrio de casas tradicionales hanok de madera situado en una ladera entre los palacios Gyeongbokgung y Changdeokgung: se recorre a pie por sus vistas de tejados de tejas, no por una atracción concreta con entrada. Ve entre las 10 y las 11 de la mañana, cuando los callejones están más tranquilos. Hacia el mediodía de los fines de semana, los puntos fotográficos más populares se convierten en un lento desfile de grupos turísticos. Los callejones con mayor concentración de viviendas, alrededor de Bukchon-ro 11-gil, forman una Zona Roja a la que los visitantes solo pueden acceder de 10 de la mañana a 5 de la tarde. Reserva entre 1,5 y 2 horas, lleva zapatos planos por las cuestas empinadas y habla en voz baja: en estas casas todavía vive gente.'
 faq:
   - q: ¿Cómo llego a la Aldea Hanok de Bukchon en metro?
     a: Toma la Línea 3 hasta la estación de Anguk (Salida 2) o hasta la estación de Gyeongbokgung (Salida 5), y luego camina unos 10-15 minutos cuesta arriba hasta la aldea.
   - q: ¿Hay que pagar entrada?
     a: No, caminar por las calles de Bukchon es gratis; solo pagas si entras a alguna atracción específica de pago, como los programas del centro cultural, una tienda de alquiler de hanbok o una casa de té.
   - q: ¿Cuál es el mejor momento para ir sin aglomeraciones?
-    a: Tanto en días de semana como en fines de semana, el momento más tranquilo es entre las 10 y las 11 de la mañana, justo al abrir. Intenta evitar los fines de semana entre el mediodía y las 5 de la tarde, cuando los principales miradores se llenan de gente.
+    a: Tanto entre semana como los fines de semana, el momento más tranquilo es entre las 10 y las 11 de la mañana, justo cuando se abre a los visitantes la Zona Roja residencial. Intenta evitar los fines de semana entre el mediodía y las 5 de la tarde, cuando los principales miradores se llenan de gente.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes pasan entre 1,5 y 2 horas recorriendo las calles principales, incluida Bukchon-ro 11-gil y el Centro Cultural Tradicional de Bukchon. Añade más tiempo si vas a alquilar un hanbok o a combinar la visita con un palacio cercano.
   - q: ¿Qué hay cerca que pueda combinar con esta visita?
@@ -42,7 +42,7 @@ Desde cualquiera de las dos salidas hay unos 10-15 minutos de caminata cuesta ar
 
 ## Cuándo ir
 
-Bukchon en sí no tiene rejas ni horario fijo de apertura, ya que es un barrio residencial habitado, y no es un lugar para quedarse hasta después del anochecer: no hay un plan de iluminación pensado para turistas, y al llegar la noche las calles residenciales quedan simplemente oscuras y silenciosas. El tráfico peatonal habitual confirma lo que uno imaginaría: la hora más tranquila, tanto en días de semana como en fines de semana, es entre las 10 y las 11 de la mañana, justo al abrir.
+Bukchon no tiene puertas de acceso ni un horario de apertura común a toda la aldea, pero es un barrio donde vive gente. Los visitantes solo pueden acceder a la Zona Roja, que abarca los callejones alrededor de Bukchon-ro 11-gil, de 10 de la mañana a 5 de la tarde. No hay un plan de iluminación pensado para turistas, y al llegar la noche las calles residenciales quedan simplemente oscuras y silenciosas. La hora más tranquila, tanto entre semana como los fines de semana, es de 10 a 11 de la mañana, justo cuando la Zona Roja se abre a los visitantes.
 
 Evita llegar entre el mediodía y las 5 de la tarde en fin de semana, cuando los callejones estrechos —especialmente Bukchon-ro 11-gil— se llenan de grupos turísticos y la cola para la foto en el mirador principal puede quedarse completamente parada.
 
@@ -50,7 +50,7 @@ La primavera (con los cerezos en flor) y el otoño (con el follaje contra los te
 
 ## Cómo visitarlo como un local
 
-Ve justo al abrir. La franja de 10 a 11 de la mañana no solo está más tranquila para ti, también lo está para los residentes, que han pedido repetidamente a los visitantes que mantengan el silencio antes de las 10am y después del atardecer, ya que esta sigue siendo la puerta de entrada de la casa de alguien. Habla en voz baja en los callejones residenciales; las sesiones de fotos en grupo y en voz alta justo frente a una puerta son la principal fuente de quejas vecinales.
+Ve a las 10 de la mañana. La franja de 10 a 11 de la mañana no solo está más tranquila para ti, también lo está para los residentes, que han pedido repetidamente a los visitantes que mantengan el silencio antes de las 10am y después del atardecer, ya que esta sigue siendo la puerta de entrada de la casa de alguien. Habla en voz baja en los callejones residenciales; las sesiones de fotos en grupo y en voz alta justo frente a una puerta son la principal fuente de quejas vecinales.
 
 Olvídate de la idea de "paradas imprescindibles" y en su lugar elige dos o tres callejones conectados entre sí y recórrelos despacio: Bukchon premia más el paseo sin rumbo que el ir marcando casillas.
 

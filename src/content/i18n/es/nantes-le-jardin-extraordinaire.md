@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nantes-le-jardin-extraordinaire
-srcHash: '2c89345adbb9'
+srcHash: 'c72f199eb6a9'
 title: 'Le Jardin Extraordinaire: guía de viaje de Nantes (4,4★)'
 description: 'Le Jardin Extraordinaire se encuentra en el barrio de Malakoff, en Nantes, construido dentro de una antigua cantera con paredes de roca, palmeras, bananeros y una cascada artificial. 4,4★ (4.908 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Le Jardin Extraordinaire se encuentra en el barrio de Malakoff, en Nantes, construido dentro de una antigua cantera con paredes de roca, palmeras, bananeros y una cascada artificial. Abre todos los días de 8:30 a 20:00 y la entrada es gratuita. Conviene ir un día laborable entre las 9:00 y las 10:00 para tener casi para uno solo la cascada y los senderos de la cantera; los sábados y domingos por la tarde, entre las 13:00 y las 19:00, es cuando más gente se concentra.
+quickAnswer: Le Jardin Extraordinaire se encuentra en el barrio de Malakoff, en Nantes, construido dentro de una antigua cantera con paredes de roca, palmeras, bananeros y una cascada artificial. La entrada es gratuita y el jardín abre todos los días a las 8:30. De noviembre a mediados de marzo cierra entre las 17:15 y las 18:00, y el resto del año, a las 21:30 o a las 22:00. Conviene ir un día laborable entre las 9:00 y las 10:00 para disfrutar de la cascada y los senderos de la cantera casi en solitario. La mayor afluencia se registra los sábados y domingos por la tarde, a partir de las 13:00.
 faq:
   - q: ¿Cuánto cuesta visitar Le Jardin Extraordinaire?
     a: La entrada es gratuita. No hay taquilla ni es necesario reservar.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 8:30 a 20:00, sin variaciones según el día de la semana.
+    a: El jardín abre todos los días a las 8:30. De noviembre a mediados de marzo cierra entre las 17:15 y las 18:00, y de mediados de marzo a octubre, a las 21:30 o a las 22:00. Conviene consultar en la web oficial la hora de cierre para la fecha de la visita.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas de días laborables, entre las 9:00 y las 10:00, registran la menor afluencia de visitantes. Los sábados y domingos de 13:00 a 19:00 son los momentos de mayor afluencia, así que conviene evitar esa franja si es posible.
+    a: Las mañanas de días laborables, entre las 9:00 y las 10:00, registran la menor afluencia de visitantes. Los sábados y domingos por la tarde, a partir de las 13:00, es cuando hay más gente, así que conviene evitar esa franja si es posible.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de los visitantes dedica entre 45 minutos y una hora a recorrer todo el circuito de los senderos superiores e inferiores; un vistazo rápido a la cascada requiere menos tiempo.
   - q: ¿Cómo se llega hasta allí?
@@ -36,9 +36,9 @@ La red de tranvía de Nantes llega hasta esta parte de la ciudad; conviene compr
 
 ## Cuándo ir
 
-El jardín abre a las 8:30 y cierra a las 20:00 todos los días de la semana, por lo que no hace falta preocuparse por aglomeraciones antes de la apertura. Las mañanas de días laborables, entre las 9:00 y las 10:00, son el momento más tranquilo, ideal para disfrutar de la cascada sin gente alrededor.
+El jardín abre todos los días a las 8:30 y cierra entre las 17:15 y las 18:00 de noviembre a mediados de marzo, y a las 21:30 o a las 22:00 de mediados de marzo a octubre. Las mañanas de días laborables, entre las 9:00 y las 10:00, son el momento más tranquilo, ideal para disfrutar de la cascada sin gente alrededor.
 
-Los fines de semana la situación se invierte: los sábados y domingos por la tarde, de 13:00 a 19:00, son el momento de mayor afluencia, cuando familias y grupos ocupan los senderos inferiores. Si solo se dispone de un fin de semana en Nantes, una visita temprana antes del mediodía sigue siendo mejor opción que acudir a media tarde.
+La mayor afluencia se registra los sábados y domingos por la tarde, a partir de las 13:00, cuando las familias y los grupos llenan los senderos inferiores. Si solo se dispone de un fin de semana en Nantes, una visita temprana antes del mediodía sigue siendo mejor opción que acudir a media tarde.
 
 La primavera y el inicio del verano muestran a los bananeros y las palmeras en su máximo esplendor, aunque la posición resguardada de la cantera hace que el lugar conserve interés visual incluso en los meses más fríos, cuando buena parte del verdor de la ciudad ya se ha marchitado.
 
@@ -53,7 +53,7 @@ Hay bancos repartidos por los senderos superiores con vistas hacia el fondo de l
 Se trata de una parada muy conocida dentro del circuito de parques de Nantes, no de un secreto, por lo que aquí las recomendaciones sobre las horas de mayor afluencia cobran más importancia de lo habitual.
 
 - Llegar un día laborable entre las 9:00 y las 10:00 para disfrutar de la experiencia más tranquila
-- Evitar el intervalo de 13:00 a 19:00 los sábados y domingos si se prefiere evitar las multitudes
+- Evitar las tardes de los sábados y domingos a partir de las 13:00 si no gustan las multitudes
 - Usar calzado con buen agarre, ya que los senderos cercanos a la cascada permanecen húmedos
 - Llevar agua en los meses más calurosos, dado que la cantera retiene el calor
 - Combinar la visita con un paseo por las calles residenciales de Malakoff, ya que apenas hay actividad comercial en los alrededores inmediatos del jardín

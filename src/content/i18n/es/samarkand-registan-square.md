@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: samarkand-registan-square
-srcHash: '8eef8c63bf69'
+srcHash: '8845ccd10767'
 title: 'Plaza Registán: guía de viaje de Samarcanda (4,8★)'
-description: 'La Plaza Registán abre todos los días de 8:00 a 20:00, y las tres madrasas de mosaicos lucen mejor a primera hora de la mañana o una hora antes del cierre. 4,8★ (17.654 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Plaza Registán abre todos los días de 8:00 a 20:00, y las tres madrasas de mosaicos lucen mejor a primera hora de la mañana o una hora antes del cierre. Conviene ir un día entre semana, de 8:00 a 11:00 (o antes de las 10:00 los fines de semana), para evitar las aglomeraciones, ya que las tardes de fin de semana a partir de la 13:00 se llenan de grupos turísticos. Calcula entre 1,5 y 2 horas para recorrer los tres patios.
+description: 'La Plaza Registán abre todos los días, y las tres madrasas de mosaicos lucen mejor a primera hora de la mañana o a última hora de la tarde. 4,8★ (17.654 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Plaza Registán abre todos los días, y las tres madrasas de mosaicos lucen mejor a primera hora de la mañana o a última hora de la tarde. El horario es de 7:00 a medianoche del 20 de febrero al 20 de noviembre y de 8:00 a 20:00 del 20 de noviembre al 20 de febrero. Para evitar las aglomeraciones, conviene ir entre semana de 8:00 a 11:00 o llegar como muy tarde a las 10:00 los fines de semana, ya que las tardes de fin de semana a partir de las 13:00 se llenan de grupos turísticos. Calcula entre 1,5 y 2 horas para recorrer los tres patios.
 faq:
   - q: ¿Cuál es el horario de la Plaza Registán?
-    a: Abre todos los días de 8:00 a 20:00 y no consta ningún día de cierre semanal, aunque conviene confirmarlo in situ antes de ir, especialmente en fechas cercanas a festivos.
+    a: Abre todos los días de 7:00 a medianoche del 20 de febrero al 20 de noviembre y de 8:00 a 20:00 del 20 de noviembre al 20 de febrero.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Entre semana, de 8:00 a 11:00, es cuando hay más calma. Los fines de semana, conviene llegar antes de las 10:00, ya que a partir de la 13:00 la afluencia aumenta de forma constante hasta el cierre.
   - q: ¿Cuánto tiempo hay que dedicarle al Registán?
@@ -38,9 +38,9 @@ Los taxis y las aplicaciones de transporte son baratos y sencillos aquí; solo h
 
 ## Cuándo ir
 
-La plaza abre todos los días de 8:00 a 20:00. Los datos de afluencia muestran que los momentos de mayor calma son entre semana, de 8:00 a 11:00, y los fines de semana antes de las 10:00.
+La plaza abre todos los días de 7:00 a medianoche del 20 de febrero al 20 de noviembre y de 8:00 a 20:00 del 20 de noviembre al 20 de febrero. Los datos de afluencia muestran que los momentos de mayor calma son entre semana, de 8:00 a 11:00, y los fines de semana antes de las 10:00.
 
-Conviene evitar llegar un sábado o domingo por la tarde, ya que las multitudes aumentan de forma constante desde la 13:00 hasta el cierre, a medida que se suceden los autobuses turísticos. Si las mañanas no encajan con tu agenda, la última hora de la tarde, una o dos horas antes del cierre a las 20:00, es otra buena franja gracias a la luz, aunque hay más gente que a primera hora.
+Conviene evitar llegar un sábado o domingo por la tarde, ya que las multitudes aumentan de forma constante desde la 13:00 hasta el cierre, a medida que se suceden los autobuses turísticos. Si las mañanas no encajan con tu agenda, la última hora de la tarde también es una buena opción por la luz, aunque hay más gente que a la hora de apertura.
 
 ## Cómo visitarlo como un local
 

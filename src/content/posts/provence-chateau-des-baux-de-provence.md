@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJj5yaF2nhtRIRWi7hirpayzQ
   name: Château des Baux-de-Provence
-  address: 'Rue du Trencat, 13520 Les Baux-de-Provence, France'
+  address: Rue du Trencat, 13520 Les Baux-de-Provence, France
   rating: 4.6
   userRatingsTotal: 17237
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3804234067484946010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3804234067484946010&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.742448499999995
   lng: 4.7943839
   phone: +33 4 90 54 34 39
-  openingHours:
-    - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: 10:00 AM – 5:00 PM'
-    - 'Sunday: 10:00 AM – 5:00 PM'
   busyness:
     updated: 2026-11-04T00:00:00.000Z
     weekdayQuiet:
@@ -55,18 +46,14 @@ place:
       - 15
       - 16
     venueId: ven_517a79617072696837695752495274686e32466179356a4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - provence
   - old quarter
-quickAnswer: >-
-  Château des Baux-de-Provence is the ruined medieval fortress at the top of the
-  hilltop village of Les Baux-de-Provence, in the Alpilles hills between Arles
-  and Saint-Rémy-de-Provence. It is calmest between 10am and 11am every day, and
-  busiest on weekends from 12pm to 5pm. Plan on about 1.5–2 hours, and check the
-  official site for this month's hours, because they change with the season.
+quickAnswer: Château des Baux-de-Provence is the ruined medieval fortress at the top of the hilltop village of Les Baux-de-Provence, in the Alpilles hills between Arles and Saint-Rémy-de-Provence. It is calmest in the first hour after opening and busiest on weekends from 12pm to 5pm. The castle opens from 10am to 5pm from November to February, 9:30am to 6pm in March and October, 9am to 7pm from April to June and in September, and 9am to 7:30pm in July and August. Plan on about 1.5–2 hours and arrive at least an hour before closing.
 faq:
   - q: When is the quietest time to visit the Château des Baux-de-Provence?
-    a: It is typically quietest from 10am to 11am, on both weekdays and weekends. Try not to arrive between 12pm and 5pm on weekends, which is the busiest stretch.
+    a: It is typically quietest in the first hour after opening, on both weekdays and weekends. Try not to arrive between 12pm and 5pm on weekends, which is the busiest stretch.
   - q: How long should I spend at the castle?
     a: Allow about 1.5–2 hours to see the keep, towers, chapel and siege engines. Add time if you want to watch a summer demonstration or visit the nearby Carrières des Lumières.
   - q: How do I get to Les Baux-de-Provence?
@@ -74,10 +61,10 @@ faq:
   - q: Are the siege engines demonstrated every day?
     a: The replica trebuchet and other engines are on display on the plateau. The live demonstrations and costumed events take place in summer, so check the official programme for dates and times.
   - q: What are the opening hours?
-    a: The castle opens 10am–5pm daily. Hours change through the year, so check the official site for the current month before you go.
+    a: The castle opens daily from 10am to 5pm from November to February and from 9:30am to 6pm in March and October. It opens from 9am to 7pm from April to June and in September, and from 9am to 7:30pm in July and August. Last admission is one hour before closing, and the castle closes on 25 December.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-28'
 ---
 
 ## A fortress cut from the rock
@@ -105,7 +92,7 @@ In summer the castle puts on costumed events and live demonstrations. The trebuc
 
 ## Timing your climb
 
-The castle opens 10am–5pm daily. These hours change through the year, so check the official site before you go. The hour after opening is your best chance of an uncrowded keep: it's typically quietest from 10am to 11am, on weekdays and weekends alike.
+The castle opens daily from 10am to 5pm from November to February and from 9:30am to 6pm in March and October. It opens from 9am to 7pm from April to June and in September, and from 9am to 7:30pm in July and August. Last admission is one hour before closing, and the castle closes on 25 December. The hour after opening is your best chance of an uncrowded keep, on weekdays and weekends alike.
 
 Try not to arrive after midday on a weekend. From 12pm to 5pm the narrow lanes up to the entrance fill, and the stairs on the keep become a queue. Allow 1.5–2 hours inside, longer if you stay for a demonstration.
 
@@ -127,4 +114,4 @@ The nearest base towns are Saint-Rémy-de-Provence and Arles. Public transport i
 
 Just below the village is the Carrières des Lumières, a former limestone quarry. It now shows immersive art projections on its tall cut walls. Pairing it with the castle makes a natural half-day, and the cool quarry is a good escape from midday sun.
 
-Back in the village, the Place Saint-Vincent and its church sit on the way down. They are a quiet place to stop before the climb back to the car. From there, Saint-Rémy, with its Roman ruins at Glanum, is a short drive across the Alpilles.
+Back in the village, the Place Saint-Vincent and its church sit on the way down. They are a quiet place to stop before the walk back down to the car. From there, Saint-Rémy, with its Roman ruins at Glanum, is a short drive across the Alpilles.

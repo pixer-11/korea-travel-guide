@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-ilsan-lake-park
-srcHash: '18909417ce60'
+srcHash: 'e52c3f243aad'
 title: 'Parque del Lago de Ilsan: guía de viaje por Goyang'
 description: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es el mayor parque con lago artificial de Corea: cuenta con una senda circular de 8,5 km, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua.'
 quickAnswer: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es el mayor parque con lago artificial de Corea: cuenta con una senda circular de 8,5 km, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua. Conviene ir temprano por la mañana entre semana para evitar a los corredores y las multitudes de los festivales, y reservar medio día para recorrer el lago, disfrutar de las exhibiciones florales y, después, acercarse a las calles comerciales cercanas de Lafesta o Western Dom.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
     a: Conviene reservar al menos 2 horas para completar el sendero perimetral de 8,5 km a paso normal, o medio día si se quiere disfrutar con calma del jardín de esculturas, el zoológico y el paseo de madera entre los juncos.
   - q: ¿Cuál es el mejor momento para visitarlo sin multitudes?
-    a: Las mañanas entre semana, justo a la hora de apertura (10:00), son las más tranquilas. Los fines de semana y las épocas de festivales, especialmente las ferias florales de primavera y otoño, atraen multitudes mucho más numerosas a los senderos principales.
+    a: El parque está abierto las 24 horas del día durante todo el año, y las mañanas entre semana son las más tranquilas. Los fines de semana y las épocas de festivales, especialmente las ferias florales de primavera y otoño, atraen multitudes mucho más numerosas a los senderos principales.
   - q: ¿Hay que pagar entrada?
     a: No, el acceso al parque es gratuito; solo se paga si se alquila una bicicleta, un bote de pedales, o se visita alguna de las pequeñas atracciones, como el zoológico.
   - q: ¿Qué hay cerca para extender la visita?
@@ -48,7 +48,7 @@ El invierno es marcadamente silencioso, con el lago a veces parcialmente congela
 
 ## Cómo visitarlo como un local
 
-Este parque es una auténtica institución local, no un hallazgo poco conocido, así que conviene planear la visita en función de las multitudes en lugar de esperar soledad. Lo mejor es llegar justo a la apertura en un día entre semana, cuando los senderos están ocupados sobre todo por corredores y residentes mayores haciendo sus vueltas matutinas; por la tarde, y especialmente los fines de semana, el circuito se llena de ciclistas, grupos familiares y mantas de picnic.
+Este parque es una auténtica institución local, no un hallazgo poco conocido, así que conviene planear la visita en función de las multitudes en lugar de esperar soledad. El parque está abierto las 24 horas del día. Si quieres compartir los senderos casi exclusivamente con corredores y vecinos mayores que dan su paseo matutino, llega temprano una mañana entre semana. Por la tarde, y especialmente los fines de semana, el circuito se llena de ciclistas, grupos familiares y mantas de picnic.
 
 Los senderos son lo suficientemente anchos como para no necesitar ninguna reserva previa: basta con entrar por cualquiera de las puertas principales.
 

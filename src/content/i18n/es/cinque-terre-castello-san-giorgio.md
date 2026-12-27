@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cinque-terre-castello-san-giorgio
-srcHash: '5645f05de21f'
+srcHash: 'f71d28f59867'
 title: 'Castello San Giorgio: guía de viaje de Cinque Terre (4,4★)'
 description: 'El Castello San Giorgio se alza sobre La Spezia, fuera de los cinco pueblos de Cinque Terre, por lo que resulta fácil añadirlo como excursión de un día gracias a la línea de tren que conecta ambos destinos. 4,4★ (3.397 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Castello San Giorgio se alza sobre La Spezia, fuera de los cinco pueblos de Cinque Terre, por lo que resulta fácil añadirlo como excursión de un día gracias a la línea de tren que conecta ambos destinos. Abre todos los días de 10:00 a 17:00, y la recompensa es una vista de 360 grados sobre el puerto de La Spezia y el Golfo de los Poetas. Conviene reservar entre 45 minutos y una hora para la visita, más si hay alguna exposición temporal en curso.
+quickAnswer: El Castello San Giorgio se alza sobre La Spezia, fuera de los cinco pueblos de Cinque Terre, por lo que resulta fácil añadirlo como excursión de un día gracias a la línea de tren que conecta ambos destinos. En invierno suele abrir todos los días de 9:30 a 12:30 y de 14:00 a 17:00, y la recompensa es una vista de 360 grados sobre el puerto de La Spezia y el Golfo de los Poetas. Conviene reservar entre 45 minutos y una hora para la visita, más si hay alguna exposición temporal en curso.
 faq:
   - q: ¿Está el Castello San Giorgio dentro de los pueblos de Cinque Terre?
     a: No. Se encuentra en La Spezia, el nudo ferroviario principal justo al sur de los cinco pueblos, así que la mayoría de los visitantes lo ven como un complemento al inicio o al final de la visita a Cinque Terre, más que como una parada dentro del recorrido de pueblo en pueblo.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10:00 a 17:00, sin día de descanso indicado. Conviene confirmarlo localmente en torno a los festivos, ya que los museos municipales a veces ajustan sus horarios.
+    a: En invierno el castillo suele abrir todos los días de 9:30 a 12:30 y de 14:00 a 17:00. Para conocer el horario de verano, conviene consultar la web oficial. Conviene confirmarlo localmente en torno a los festivos, ya que los museos municipales a veces ajustan sus horarios.
   - q: ¿Cómo se llega desde la estación de tren?
     a: Se puede subir caminando desde La Spezia Centrale atravesando el casco antiguo, un trayecto de unos 20 minutos cuesta arriba, o tomar un taxi para un trayecto corto. No hay autobús directo hasta la entrada.
   - q: ¿Cuánto tiempo hay que planear para la visita?
@@ -28,7 +28,7 @@ En su interior, el museo arqueológico conserva las estatuas-estela de la Lunigi
 
 Desde la estación de La Spezia Centrale, se puede subir caminando por el casco antiguo en una caminata empinada de unos 20 minutos, o tomar un taxi si se prefiere reservar las piernas para los senderos de Cinque Terre. No existe un autobús directo que deje justo en la puerta. Dirección para el mapa: Via XXVII Marzo, 36, 19121 La Spezia SP.
 
-Abre todos los días de 10:00 a 17:00, sin día de cierre indicado, aunque conviene confirmarlo antes de subir, ya que los museos italianos a veces modifican su horario en torno a los festivos. Conviene calcular unos 45 minutos para recorrer las salas y las murallas, más tiempo si alguna exposición temporal ocupa una de las salas.
+En invierno el castillo suele abrir todos los días de 9:30 a 12:30 y de 14:00 a 17:00, aunque conviene confirmarlo antes de subir, ya que los museos italianos a veces modifican su horario en torno a los festivos. Conviene calcular unos 45 minutos para recorrer las salas y las murallas, más tiempo si alguna exposición temporal ocupa una de las salas.
 
 ## La vista es el verdadero atractivo
 

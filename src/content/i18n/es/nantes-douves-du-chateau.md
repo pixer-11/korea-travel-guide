@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: nantes-douves-du-chateau
-srcHash: 'c63f9193a1ef'
+srcHash: '5da1cfcc3c35'
 title: 'Douves du Château: guía de viaje de Nantes (4,5★)'
-description: 'Las Douves du Château son el foso de césped que rodea el Château des Ducs de Bretagne, en el centro de Nantes, abierto a diario de 8:30 a 19:00 h y de acceso gratuito. 4,5★ (374 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Las Douves du Château son el foso de césped que rodea el Château des Ducs de Bretagne, en el centro de Nantes, abierto a diario de 8:30 a 19:00 h y de acceso gratuito. Es una forma poco conocida de ver las murallas del castillo sin pagar la entrada al museo del interior, y resulta más tranquila a primera hora de la mañana, antes de que se llene el patio. Calcule entre 20 y 30 minutos para recorrerlo, o más si se queda un rato tumbado en el césped.
+description: 'Las Douves du Château son el foso de césped que rodea el Château des Ducs de Bretagne, en el centro de Nantes, y se pueden recorrer gratis todos los días de 8:00 a 19:00 h, o hasta las 20:00 h en julio y agosto. 4,5★ (374 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Las Douves du Château son el foso de césped que rodea el Château des Ducs de Bretagne, en el centro de Nantes, y se pueden recorrer gratis todos los días de 8:00 a 19:00 h, o hasta las 20:00 h en julio y agosto. Es una forma poco conocida de ver las murallas del castillo sin pagar la entrada al museo del interior, y resulta más tranquila a primera hora de la mañana, antes de que se llene el patio. Calcule entre 20 y 30 minutos para recorrerlo, o más si se queda un rato tumbado en el césped.
 faq:
   - q: ¿Es gratis visitar las Douves du Château?
     a: Sí. El foso en sí es un espacio público abierto sin coste de entrada; solo el museo del interior del castillo y las torres requieren entrada.
   - q: ¿Cuál es el horario de apertura?
-    a: Las Douves du Château abren a diario de 8:30 a 19:00 h, el mismo horario que los terrenos del castillo.
+    a: Las Douves du Château abren a diario de 8:00 a 19:00 h de septiembre a junio y de 8:00 a 20:00 h en julio y agosto. El recinto cierra el 1 de enero, el 1 de mayo, el 1 de noviembre y el 25 de diciembre.
   - q: ¿Cómo se llega a las Douves du Château?
     a: La entrada está en 4 Place Marc Elder, en el centro de Nantes, a poca distancia a pie de Place du Commerce y bien conectada con el tranvía hasta el centro de la ciudad.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Recorrer por completo los senderos del foso lleva unos 20-30 minutos; conviene reservar más tiempo si se piensa descansar en el césped o combinarlo con la visita al patio del castillo.
   - q: ¿Cuál es el mejor momento para evitar aglomeraciones?
-    a: Las mañanas entre semana, poco después de la apertura a las 8:30 h, son las más tranquilas; las tardes de fin de semana concentran más visitantes en el patio y los senderos principales.
+    a: Las mañanas entre semana, poco después de la apertura a las 8:00 h, son las más tranquilas. Las tardes de fin de semana son las que concentran más visitantes en el patio y los senderos principales.
 ---
 
 Al doblar la esquina desde Place Marc Elder, el suelo se hunde de repente: una amplia zanja de césped rodea las murallas de granito del castillo, hundida bajo el nivel de la calle, como si la ciudad se hubiera olvidado de que estaba ahí. Se trata de las Douves du Château, el antiguo foso seco del Château des Ducs de Bretagne, uno de esos rincones de Nantes que rara vez aparecen en las fotos habituales del castillo.
@@ -41,11 +41,11 @@ Es habitual ver patos o gaviotas picoteando el césped, así como estudiantes de
 
 La dirección es 4 Place Marc Elder, justo al borde del castillo, en pleno centro de Nantes. Se llega en pocos minutos a pie desde Place du Commerce y el barrio de Bouffay, y la zona está bien conectada con la red de tranvía hacia el centro.
 
-El foso sigue el mismo horario que los terrenos del castillo: abierto a diario de 8:30 a 19:00 h. Al ser un espacio exterior y gratuito, se puede entrar en cualquier momento dentro de ese horario sin necesidad de entrada.
+El jardín del foso tiene su propio horario y abre a diario de 8:00 a 19:00 h de septiembre a junio y de 8:00 a 20:00 h en julio y agosto. El recinto cierra el 1 de enero, el 1 de mayo, el 1 de noviembre y el 25 de diciembre. Al ser un espacio exterior y gratuito, se puede entrar en cualquier momento dentro de ese horario sin necesidad de entrada.
 
 ## Cuándo ir
 
-La mañana temprano es el mejor momento, antes de que lleguen los grupos turísticos y mientras la luz aún incide rasante sobre la piedra. La última hora de la tarde también funciona bien, sobre todo en la hora o dos previas al cierre a las 19:00 h, cuando disminuyen las multitudes y las murallas adquieren un tono más cálido.
+La mañana temprano es el mejor momento, antes de que lleguen los grupos turísticos y mientras la luz aún incide rasante sobre la piedra. El final de la tarde también es un buen momento, sobre todo una o dos horas antes del cierre, cuando disminuye la afluencia y las murallas adquieren un tono más cálido.
 
 Las mañanas entre semana suelen ser notablemente más tranquilas que las tardes de fin de semana, cuando los prados se llenan de familias y los senderos se congestionan cerca de la entrada principal. Si prefiere disfrutar del foso casi en soledad, lo mejor es ir un día laborable antes del mediodía.
 

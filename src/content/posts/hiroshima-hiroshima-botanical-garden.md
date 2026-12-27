@@ -54,43 +54,28 @@ place:
 tags:
   - hiroshima
   - park
-quickAnswer: >-
-  Hiroshima Botanical Garden in Saeki Ward is a large public garden built around
-  a tropical greenhouse, seasonal flower fields and an orchid collection. It's
-  open 9:00 AM–4:30 PM daily except Friday, when it's closed. Weekends fill up
-  between 10am and 4pm, so an early morning or a weekday visit gives you the
-  paths without the crowds.
+quickAnswer: Hiroshima Botanical Garden in Saeki Ward is a large public garden built around a tropical greenhouse, seasonal flower fields and an orchid collection. It's open from 9am to 4:30pm, with last admission at 4pm. It usually closes on Fridays and from 29 December to 3 January inclusive. Weekends fill up between 10am and 4pm, so an early morning or a weekday visit gives you the paths without the crowds.
 faq:
   - q: What are the opening hours for Hiroshima Botanical Garden?
-    a: >-
-      9:00 AM to 4:30 PM every day except Friday, when the garden is closed
-      entirely.
+    a: The garden opens from 9am to 4:30pm, with last admission at 4pm. It normally closes on Fridays unless they fall on a public holiday or 6 August. It also closes from 29 December to 3 January inclusive.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Weekends from 10am to 4pm are busiest. Arrive right at 9:00 AM opening, or
-      visit on a weekday (Monday–Thursday), for a quieter walk.
+    a: Weekends from 10am to 4pm are busiest. Arrive right at 9:00 AM opening, or visit on a weekday (Monday–Thursday), for a quieter walk.
   - q: How long should I plan for a visit?
-    a: >-
-      Around two hours covers the greenhouse and main flower beds; allow three
-      if you want to explore the full grounds and take photos.
+    a: Around two hours covers the greenhouse and main flower beds; allow three if you want to explore the full grounds and take photos.
   - q: Is the greenhouse worth visiting outside of flower season?
-    a: >-
-      Yes. The tropical greenhouse and orchid exhibit run year-round and stay
-      worthwhile even when outdoor seasonal flowers aren't blooming.
+    a: Yes. The tropical greenhouse and orchid exhibit run year-round and stay worthwhile even when outdoor seasonal flowers aren't blooming.
   - q: Where is the garden located?
-    a: >-
-      In Saeki Ward on the western side of Hiroshima, near Hatsukaichi; check
-      current bus/rail connections from central Hiroshima before heading out.
+    a: In Saeki Ward on the western side of Hiroshima, near Hatsukaichi; check current bus/rail connections from central Hiroshima before heading out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-28'
 ---
 
 ## Getting there and getting in
 
 Hiroshima Botanical Garden sits in Saeki Ward, on the western edge of the city near Hatsukaichi. It's a sprawling site, big enough to need a real map at the entrance rather than guesswork.
 
-Check the day before you go: it's closed every Friday, unlike most Hiroshima attractions that close midweek. Every other day it runs 9:00 AM to 4:30 PM, gate to gate. Budget at least two hours if you want to see the greenhouse and the outdoor beds properly; three if you're photographing.
+Check the day before you go, as the garden normally closes on Fridays unless they fall on a public holiday or 6 August. It also closes from 29 December to 3 January inclusive. Opening hours are from 9am to 4:30pm, with last admission at 4pm. Budget at least two hours if you want to see the greenhouse and the outdoor beds properly; three if you're photographing.
 
 ## What's actually inside
 
@@ -104,7 +89,7 @@ With a rating of 4.2 from well over 1,800 reviews, it's one of the more consiste
 
 Weekends between 10am and 4pm are the busiest stretch, particularly when a flower is in peak bloom. If you're visiting Saturday or Sunday, arrive at or near the 9:00 AM opening to walk the main paths before tour groups and families arrive.
 
-Weekdays (Monday through Thursday) are the more reliable quiet option, since the garden is large enough to absorb a moderate crowd but tour buses tend to concentrate on weekends. Remember Friday closure rules that day out entirely.
+Weekdays (Monday through Thursday) are the more reliable quiet option, since the garden is large enough to absorb a moderate crowd but tour buses tend to concentrate on weekends. Some extra Fridays open during peak excursion seasons, so check the official website if you're planning a Friday visit.
 
 ## Walking the garden like it's meant to be seen
 

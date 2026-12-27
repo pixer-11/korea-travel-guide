@@ -47,13 +47,14 @@ faq:
   - q: How long should I spend at Alice Springs Desert Park?
     a: Plan 3–4 hours. That covers the walking loop through the Desert Rivers, Sand Country and Woodland habitats, the Nocturnal House and at least one presentation.
   - q: What time does Alice Springs Desert Park open?
-    a: It's open 7:30am to 6pm every day. Hours can change with the season and on holidays, so check the official website before you go.
+    a: It's open from 7:30am to 6pm every day except Christmas Day. Last entry is at 4:30pm.
   - q: What is the best time of day to visit?
     a: Early morning. Birds are more active in the cool hours and the loop is mostly unshaded, so arriving near opening avoids the worst of the heat, especially from late spring to early autumn.
   - q: What can I see nearby after the Desert Park?
     a: Keep driving west on Larapinta Drive into the West MacDonnell Ranges (Tjoritja), where Simpsons Gap and Standley Chasm are both on the same route.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Red ground, ranges behind
@@ -80,7 +81,7 @@ The other big draw is the free-flying birds of prey presentation at the Nature T
 
 ## Beating the heat on Larapinta Drive
 
-Most of the walk is in the open. The park opens at 7:30am and closes at 6pm, every day of the week. Opening hours can shift through the year and over holidays, so check the official site for this month's times.
+Most of the walk is in the open. The park opens at 7:30am and closes at 6pm every day except Christmas Day. Last entry is at 4:30pm.
 
 - **Go early:** birds are most active in the cool morning, and from late spring to early autumn the afternoon sun is punishing.
 - **Bring water and a hat:** the loop takes a couple of hours on foot with little shade between shelters.

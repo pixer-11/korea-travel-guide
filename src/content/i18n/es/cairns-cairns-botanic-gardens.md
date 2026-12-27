@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cairns-cairns-botanic-gardens
-srcHash: 'c430e5e984d9'
+srcHash: 'c904040112d0'
 title: 'Jardín Botánico de Cairns: guía de viaje (4.7★)'
-description: 'El Jardín Botánico de Cairns se encuentra en 78-96 Collins Ave, en el barrio de Edge Hill, a unos 4km al norte del centro de Cairns, y abre todos los días de 7:30am a 5:30pm. 4.7★ (5,513 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Botánico de Cairns se encuentra en 78-96 Collins Ave, en el barrio de Edge Hill, a unos 4km al norte del centro de Cairns, y abre todos los días de 7:30am a 5:30pm. Conviene reservar entre dos y tres horas para recorrer el Flecker Garden, la pasarela hasta los Centenary Lakes y, si se anima, el sendero Red Arrow. Los fines de semana, la mayor afluencia se concentra entre las 8am y las 2pm, así que lo mejor es ir un sábado o domingo por la tarde, o bien entre semana.
+description: 'El Jardín Botánico de Cairns se encuentra en 78-96 Collins Ave, en el barrio de Edge Hill, a unos 4km al norte del centro de Cairns. Su zona principal, el Flecker Garden, abre todos los días de 7:30am a 5:30pm. 4.7★ (5,513 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Botánico de Cairns se encuentra en 78-96 Collins Ave, en el barrio de Edge Hill, a unos 4km al norte del centro de Cairns. Su zona principal, el Flecker Garden, abre todos los días de 7:30am a 5:30pm. Conviene reservar entre dos y tres horas para recorrer el Flecker Garden, la pasarela hasta los Centenary Lakes y, si se anima, el sendero Red Arrow. Los fines de semana, la mayor afluencia se concentra entre las 8am y las 2pm, así que lo mejor es ir un sábado o domingo por la tarde, o bien entre semana.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico de Cairns?
-    a: 'El único pico de visitantes previsto se da los fines de semana entre las 8am y las 2pm, de modo que conviene evitar esa franja. Si va en sábado o domingo, llegue después de las 2pm: aun así dispondrá de más de tres horas antes del cierre, a las 5:30pm. Entre semana, en cambio, se libra por completo de las aglomeraciones.'
+    a: El único pico de visitantes previsto se da los fines de semana entre las 8am y las 2pm, de modo que conviene evitar esa franja. Si va en sábado o domingo, llegue alrededor de las 2pm y aún dispondrá de más de tres horas antes del cierre, a las 5:30pm. Entre semana, en cambio, se libra por completo de las aglomeraciones.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de la semana de 7:30am a 5:30pm, y el horario de los fines de semana es el mismo.
+    a: El Flecker Garden y su invernadero abren todos los días de 7:30am a 5:30pm, siempre que el tiempo lo permita. Las demás zonas del jardín están abiertas las 24 horas.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule aproximadamente una hora para el Flecker Garden y otra para la pasarela que lleva a los Centenary Lakes. El sendero Red Arrow, en el monte Whitfield, requiere entre 45 y 60 minutos más, y habrá que añadir algo de tiempo si también piensa visitar el Tanks Arts Centre.
   - q: ¿Cómo se llega desde el centro de Cairns?
@@ -57,7 +57,7 @@ Los autobuses urbanos de Sunbus unen el centro con Edge Hill; consulte el horari
 
 ## Cómo esquivar el gentío de las mañanas de fin de semana
 
-Aquí, elegir bien el momento es lo que más cuenta. Los fines de semana, la mayor afluencia se da de 8am a 2pm, cuando el aparcamiento y los senderos principales del Flecker Garden se llenan de familias y grupos de senderistas. Si solo puede ir en sábado o domingo, llegue después de las 2pm. Aún le quedarán más de tres horas hasta el cierre de las 5:30pm, y a última hora la luz bajo el dosel se vuelve más suave.
+Aquí, elegir bien el momento es lo que más cuenta. Los fines de semana, la mayor afluencia se da de 8am a 2pm, cuando el aparcamiento y los senderos principales del Flecker Garden se llenan de familias y grupos de senderistas. Si solo puede ir en sábado o domingo, llegue poco después de las 2pm. Aún le quedarán más de tres horas hasta el cierre de las 5:30pm, y a última hora la luz bajo el dosel se vuelve más suave.
 
 Normas de convivencia en los senderos:
 

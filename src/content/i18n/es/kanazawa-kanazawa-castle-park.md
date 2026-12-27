@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kanazawa-kanazawa-castle-park
-srcHash: '8989ef97a36d'
+srcHash: 'dd180ac5f49c'
 title: 'Parque del Castillo de Kanazawa: Guía de Viaje (4.3★)'
-description: 'El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días de 7:00 a 18:00. 4.3★ (12.183 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días de 7:00 a 18:00. Se trata de un castillo reconstruido del siglo XVI muy visitado, así que conviene llegar a la hora de apertura o después de las 16:00 para evitar la aglomeración de los fines de semana entre las 11:00 y las 16:00. Calcule entre 60 y 90 minutos para recorrer los terrenos y las torretas, y más tiempo si visita el interior.
+description: 'El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. 4.3★ (12.183 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. El horario habitual es de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero. Se trata de un castillo reconstruido del siglo XVI muy visitado, así que conviene llegar a la hora de apertura o, en los meses de horario ampliado, después de las 16:00 para evitar las aglomeraciones de los fines de semana entre las 11:00 y las 16:00. Calcule entre 60 y 90 minutos para recorrer los terrenos y las torretas, y más tiempo si visita el interior.
 faq:
   - q: ¿Cómo se llega al Parque del Castillo de Kanazawa?
     a: Se puede llegar caminando poco desde la Estación de Kanazawa o tomando el autobús circular Kanazawa Loop Bus; hay que bajarse en la parada Kenrokuen-shita/Kanazawa Castle y cruzar el puente para entrar al parque.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 7:00 a 18:00, sin variaciones registradas según el día de la semana.
+    a: El parque abre todos los días de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero.
   - q: ¿Cuándo hay menos aglomeración?
-    a: El flujo de visitantes es reducido de 7:00 a 9:00 y de 17:00 a 18:00; la recomendación principal es evitar el horario de 11:00 a 16:00 los fines de semana, cuando la afluencia alcanza su punto máximo.
+    a: Del 1 de marzo al 15 de octubre hay poca gente de 7:00 a 9:00 y de 17:00 a 18:00. Del 16 de octubre a finales de febrero, conviene ir de 8:00 a 9:00. Evite la franja de 11:00 a 16:00 los fines de semana, cuando la afluencia alcanza su punto máximo.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Entre 60 y 90 minutos bastan para recorrer los terrenos y el exterior de las torretas; sume entre 20 y 30 minutos más si visita el interior de la Hishi Yagura y la Gojukken Nagaya.
   - q: ¿Vale la pena combinarlo con el Jardín Kenrokuen?
@@ -37,9 +37,9 @@ El parque se conecta directamente con el Jardín Kenrokuen mediante un puente, p
 
 ## Cuándo ir
 
-El parque mantiene el mismo horario, de 7:00 a 18:00, todos los días de la semana, sin reducción estacional registrada.
+El parque abre todos los días de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero.
 
-Los datos de afluencia no muestran ninguna franja tranquila diferenciada, ni entre semana ni el fin de semana: el tránsito de visitantes se mantiene constante durante toda la jornada. Llegar justo a las 7:00 o después de las 16:00 permite disfrutar de bastante más tranquilidad, especialmente para fotografiar la puerta Ishikawa-mon.
+Los datos de afluencia no muestran ninguna franja tranquila diferenciada, ni entre semana ni el fin de semana: el tránsito de visitantes se mantiene constante durante toda la jornada. Llegar justo a la hora de apertura o, durante el período de horario ampliado, después de las 16:00 permite disfrutar de bastante más tranquilidad, especialmente para fotografiar la puerta Ishikawa-mon.
 
 ## Cómo visitarlo como un local
 
@@ -47,7 +47,7 @@ Este es un lugar muy visitado, no un rincón tranquilo por descubrir, así que c
 
 - Compre las entradas para la visita interior en el propio recinto; suele haber entradas combinadas con el Jardín Kenrokuen, contiguo al parque, que evitan tener que volver a comprarlas por separado.
 - No es necesario reservar en línea con antelación para una visita habitual.
-- Lleve calcetines que no le importe mostrar, ya que en algunas partes del interior de las torretas es obligatorio quitarse el calzado.
+- Lleve zapatos fáciles de quitar, ya que en algunas partes del interior de las torretas es obligatorio descalzarse.
 - Evite las prisas por conseguir la audioguía en la entrada; si hay fila a la hora de apertura, recójala a mitad de la visita.
 - Los habitantes de la zona y quienes repiten la visita lo consideran más un paseo por el parque que una parada de museo; la mayoría dedica menos de 90 minutos, salvo que combine el castillo con Kenrokuen.
 

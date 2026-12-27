@@ -1,6 +1,6 @@
 ---
 title: 'Tokugawaen Garden: Nagoya Travel Guide (4.3★)'
-description: Tokugawaen Garden in Higashi Ward, Nagoya, is a landscaped Edo-period style garden built around a large pond, stone bridges and tea houses, open every day except Monday from 9:30 AM to 5:30 PM. 4.3★ (6,994 reviews). What visitors say, hours, and tips.
+description: Tokugawaen Garden in Higashi Ward, Nagoya, is a landscaped Edo-period style garden built around a large pond, stone bridges and tea houses, usually open Tuesday to Sunday from 9:30am to 5:30pm. 4.3★ (6,994 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nagoya
 category: attraction
@@ -62,42 +62,21 @@ place:
 tags:
   - nagoya
   - park
-quickAnswer: >-
-  Tokugawaen Garden in Higashi Ward, Nagoya, is a landscaped Edo-period style
-  garden built around a large pond, stone bridges and tea houses, open every day
-  except Monday from 9:30 AM to 5:30 PM. It's a popular spot, so weekends
-  between 10am and 5pm draw the biggest crowds; arrive at opening for a calmer
-  walk. Budget an hour to ninety minutes, and pair it with the neighbouring
-  Tokugawa Art Museum for a full morning.
+quickAnswer: Tokugawaen Garden in Higashi Ward, Nagoya, is a landscaped Edo-period style garden built around a large pond, stone bridges and tea houses, usually open Tuesday to Sunday from 9:30am to 5:30pm. It's a popular spot, so weekends between 10am and 5pm draw the biggest crowds; arrive at opening for a calmer walk. Budget an hour to ninety minutes, and pair it with the neighbouring Tokugawa Art Museum for a full morning.
 faq:
   - q: What are Tokugawaen Garden's opening hours?
-    a: >-
-      It's open Tuesday through Sunday, 9:30 AM to 5:30 PM, and closed all day
-      Monday. Always confirm before visiting, as seasonal events can shift the
-      schedule.
+    a: It's open from 9:30am to 5:30pm, with last admission at 5pm. It closes on Mondays, except when Monday is a national holiday, in which case it opens on Monday and closes on Tuesday instead. It also closes from 29 December to 1 January inclusive. Always confirm before visiting, as seasonal events can shift the schedule.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Try not to visit on Saturday or Sunday between 10am and 5pm, when the
-      garden gets busiest. Arriving right at the 9:30 AM opening on a weekday
-      gives you the calmest walk.
+    a: Try not to visit on Saturday or Sunday between 10am and 5pm, when the garden gets busiest. Arriving right at the 9:30 AM opening on a weekday gives you the calmest walk.
   - q: How long should I spend at Tokugawaen Garden?
-    a: >-
-      Plan for about an hour to ninety minutes to walk the full loop around the
-      pond. If you're pairing it with the neighbouring Tokugawa Art Museum,
-      allow closer to two and a half to three hours total.
+    a: Plan for about an hour to ninety minutes to walk the full loop around the pond. If you're pairing it with the neighbouring Tokugawa Art Museum, allow closer to two and a half to three hours total.
   - q: What's nearby worth combining with a visit?
-    a: >-
-      The Tokugawa Art Museum sits right next to the garden and holds Owari
-      Tokugawa family heirlooms, including lacquerware and samurai armor. A
-      combined garden-and-museum ticket is often available at the entrance.
+    a: The Tokugawa Art Museum sits right next to the garden and holds Owari Tokugawa family heirlooms, including lacquerware and samurai armor. A combined garden-and-museum ticket is often available at the entrance.
   - q: Is Tokugawaen Garden good for cherry blossoms or autumn leaves?
-    a: >-
-      Yes, spring brings cherry blossoms along the paths, and autumn turns the
-      maples around the central pond into deep reds and oranges, drawing the
-      heaviest local interest of the year.
+    a: Yes, spring brings cherry blossoms along the paths, and autumn turns the maples around the central pond into deep reds and oranges, drawing the heaviest local interest of the year.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-28'
 ---
 Tokugawaen Garden sits in Higashi Ward, a short walk from Nagoya's busier tourist circuits, and it still surprises people with how complete a world it creates in a relatively compact space. You enter through a gate that gives no real hint of what's coming, and within a few steps the traffic noise falls away behind clipped hedges and pine.
 
@@ -133,7 +112,7 @@ Tokugawaen is genuinely popular, not a quiet backstreet find, so the smartest mo
 
 - Arrive right at the 9:30 AM opening; the paths are far less congested before tour groups and weekend crowds build.
 - Avoid Saturday and Sunday between 10am and 5pm if you can; that's the garden's busiest stretch.
-- Remember the garden is closed on Mondays, so plan around that if your itinerary is tight.
+- Remember the garden closes on Mondays, except when Monday is a national holiday and it closes on Tuesday instead. It also closes from 29 December to 1 January inclusive.
 - Pay at the entrance gate; card acceptance can be inconsistent at smaller ticket counters in Japan, so carry some cash as backup.
 - Stick to the marked stone paths and keep noise down near the tea houses; these are still functioning ceremonial spaces, not just photo backdrops.
 
@@ -143,4 +122,4 @@ The most common visitor mistake is treating Tokugawaen as a quick ten-minute pho
 
 Wear shoes comfortable for gravel paths and occasional uneven stone, since the walking surface changes across bridges and near the tea houses. There's little shade in some open stretches, so a hat is useful in summer and layers help in the cooler months when wind crosses the pond.
 
-Photography is generally welcome throughout the grounds, though be considerate around other visitors at the narrower bridge crossings, which can bottleneck when the garden is at its busiest. Check the official opening hours before visiting, since seasonal events or maintenance can occasionally shift the schedule outside the standard Tuesday to Sunday, 9:30 AM to 5:30 PM window.
+Photography is generally welcome throughout the grounds, though be considerate around other visitors at the narrower bridge crossings, which can bottleneck when the garden is at its busiest. The garden normally opens from 9:30am to 5:30pm, with last admission at 5pm. Check the official opening hours before visiting, since seasonal events or maintenance can occasionally shift the schedule.

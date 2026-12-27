@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: malaga-jardin-botanico-historico-la-concepcion
-srcHash: 'd4114a3f957a'
+srcHash: '96caad310d72'
 title: 'Jardín Botánico-Histórico La Concepción: Guía de viaje de Málaga'
 description: La Concepción es un jardín tropical de 23 hectáreas en el extremo norte de Málaga, que bien merece una visita de medio día por sus centenarios ficus, sus túneles de bambú y sus miradores con azulejos mudéjares.
-quickAnswer: 'La Concepción es un jardín tropical de 23 hectáreas en el extremo norte de Málaga, que bien merece una visita de medio día por sus centenarios ficus, sus túneles de bambú y sus miradores con azulejos mudéjares. Es muy popular, así que no esperes encontrar un rincón escondido: las horas más tranquilas entre semana van de 19:00 a 20:30 (comprueba los horarios de cierre estacionales antes de planificar en torno a esto), mientras que los fines de semana se mantiene concurrido de 12:00 a 20:00. Ve una mañana entre semana, lleva calzado cerrado para los caminos en pendiente y calcula entre dos y tres horas.'
+quickAnswer: La Concepción es un jardín tropical de 23 hectáreas en el extremo norte de Málaga, que bien merece una visita de medio día por sus centenarios ficus, sus túneles de bambú y sus miradores con azulejos mudéjares. Es muy popular, así que no esperes encontrar un rincón escondido. El jardín abre de 9:30 a 20:30 de abril a septiembre y de 9:30 a 17:30 de octubre a marzo, y suele cerrar los lunes. De abril a septiembre, las horas más tranquilas son de 19:00 a 20:30 de martes a viernes, mientras que los fines de semana se mantiene concurrido de 12:00 a 20:00. Ve por la mañana, de martes a viernes, lleva calzado cerrado para los caminos en pendiente y calcula entre dos y tres horas.
 faq:
   - q: ¿Cómo llego a La Concepción desde el centro de Málaga?
     a: Está a unos 4 km al norte del casco antiguo, en el barrio de Ciudad Jardín. El taxi o el VTC son lo más rápido; también hay autobuses locales de la EMT que van hacia la zona, y cuenta con aparcamiento propio si vas en coche.
   - q: ¿Cuánto tiempo debería planear para la visita?
     a: Calcula entre dos y tres horas para recorrer cómodamente todo el circuito, incluyendo el Jardín Histórico, el palmeral, el corredor de bambú y el mirador.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, la franja más tranquila es de 19:00 a 20:30, aunque conviene confirmar el horario de cierre actual, ya que el jardín no siempre permanece abierto hasta esa hora. Los fines de semana suele haber bastante afluencia durante todo el día, de 12:00 a 20:00, así que si vas entonces, llega a la apertura.
+    a: De abril a septiembre, la franja más tranquila es de 19:00 a 20:30 de martes a viernes. El jardín abre de 9:30 a 20:30 de abril a septiembre y de 9:30 a 17:30 de octubre a marzo. Cierra los lunes, salvo que sean festivos. Los fines de semana hay bastante afluencia a partir de las 12:00, así que si vas entonces, llega a la apertura.
   - q: ¿Es La Concepción un lugar poco conocido?
     a: 'No: es un jardín muy conocido y muy visitado, con gran reputación tanto entre los locales como entre los turistas. Merece la pena visitarlo por su tamaño y antigüedad, pero no esperes encontrarlo vacío.'
   - q: ¿Cuál es la mejor época para ir?
@@ -39,7 +39,7 @@ Los bancos y los cenadores con sombra aparecen con frecuencia, por lo que es un 
 
 ## Cuándo ir
 
-El calor del verano malagueño (de junio a septiembre) hace que los caminos bajos se vuelvan húmedos y que los miradores abiertos resulten agobiantes ya a primera hora de la tarde, así que las mañanas de primavera y otoño son la franja más agradable. En cuanto a la afluencia de visitantes, entre semana suele estar sistemáticamente más tranquilo que los fines de semana, y si tienes flexibilidad de horario, apuntar a primera hora de la mañana o más avanzada la tarde suele ser más tranquilo, aunque tendrás que confirmar los horarios de apertura y cierre vigentes antes de planificar en torno a ellos, ya que pueden variar según la temporada.
+El calor del verano malagueño (de junio a septiembre) hace que los caminos bajos se vuelvan húmedos y que los miradores abiertos resulten agobiantes ya a primera hora de la tarde, así que las mañanas de primavera y otoño son la franja más agradable. De martes a viernes hay menos gente que los fines de semana y, si tienes flexibilidad de horario, suele haber más tranquilidad a la hora de apertura o bien entrada la tarde. El jardín abre de 9:30 a 20:30 de abril a septiembre y de 9:30 a 17:30 de octubre a marzo. Cierra los lunes, salvo que sean festivos, y también el 25 de diciembre y el 1 de enero. El 24 y el 31 de diciembre cierra a las 15:00.
 
 Los fines de semana suelen atraer más afluencia durante todo el día, así que si tienes decidido ir en sábado o domingo, llega justo a la apertura.
 
@@ -49,4 +49,4 @@ Los habitantes de Málaga y los visitantes recurrentes suelen tratar La Concepci
 
 Las entradas se venden en la propia entrada y en línea; comprarlas por adelantado por internet merece la pena los fines de semana, cuando la cola para las entradas puede acumularse, aunque pagar con tarjeta o móvil en la puerta es lo habitual si no lo has hecho antes. Aquí no existe la costumbre de dar propina —es un jardín municipal, no un restaurante—, pero sí conviene llevar agua, ya que, por muy sombreado que esté, la humedad se va acumulando a lo largo de un paseo de dos horas.
 
-El error que cometen la mayoría de los primerizos es tratarlo como una parada de una hora entre otros lugares; el jardín es lo bastante grande como para que ir con prisas signifique perderse por completo el túnel de bambú o el Jardín Histórico. Como recibe un flujo muy constante de visitantes durante todo el año, no esperes encontrar soledad: la manera de "ganarle" a la multitud aquí no es encontrar un rincón tranquilo, sino elegir una hora tranquila, y una mañana entre semana o el final de la tarde son tu mejor opción.
+El error que cometen la mayoría de los primerizos es tratarlo como una parada de una hora entre otros lugares; el jardín es lo bastante grande como para que ir con prisas signifique perderse por completo el túnel de bambú o el Jardín Histórico. Como recibe un flujo constante de visitantes durante todo el año, no esperes tener el jardín para ti solo. La manera de "ganarle" a la multitud aquí no es encontrar un rincón tranquilo, sino elegir una hora tranquila. Tu mejor opción es ir por la mañana de martes a viernes o, de abril a septiembre, a última hora de la tarde esos mismos días.

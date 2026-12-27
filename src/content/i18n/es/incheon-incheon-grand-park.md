@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: incheon-incheon-grand-park
-srcHash: '62f77862c565'
+srcHash: '286abee361eb'
 title: 'Incheon Grand Park: Guía de viaje (4,5★)'
 description: 'Incheon Grand Park es un gran parque urbano y montañoso en Namdong-gu que combina un zoológico gratuito, un jardín botánico, estanques y amplios prados; vale la pena dedicarle entre dos y cuatro horas. 4,5★ (6.787 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Incheon Grand Park es un gran parque urbano y montañoso en Namdong-gu que combina un zoológico gratuito, un jardín botánico, estanques y amplios prados; vale la pena dedicarle entre dos y cuatro horas. Abre todos los días de 6am a 10pm y se llena los fines de semana entre las 9am y las 7pm, así que lo ideal es ir un día de semana por la mañana o un fin de semana después de las 9pm para disfrutar de un paseo más tranquilo.
+quickAnswer: Incheon Grand Park es un gran parque urbano y montañoso en Namdong-gu que combina un zoológico gratuito, un jardín botánico, estanques y amplios prados; vale la pena dedicarle entre dos y cuatro horas. Abre todos los días de 5am a 11pm en verano y de 5am a 10pm en invierno. Se llena los fines de semana entre las 9am y las 7pm, así que para disfrutar de un paseo lo más tranquilo posible, lo ideal es ir un día de semana por la mañana o un fin de semana después de las 9pm.
 faq:
   - q: ¿Cuánto cuesta entrar a Incheon Grand Park y a su zoológico?
     a: El parque en sí es gratuito, y el zoológico que alberga también lo es, algo inusual para un zoológico de este tamaño. Conviene confirmar los detalles actuales antes de visitarlo, ya que las políticas pueden cambiar.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo llego a Incheon Grand Park sin coche?
     a: Toma la Línea 2 del metro de Incheon (Incheon Subway Line 2) hasta la estación Incheon Grand Park (Incheon Grand Park Station), cuya salida queda cerca de la entrada principal. Los taxis también son asequibles desde los barrios cercanos de Incheon.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: Con dos horas alcanza para un buen recorrido por el zoológico y el jardín botánico. Media jornada te permite añadir los senderos de la ladera y una vuelta completa alrededor del lago.
+    a: Con dos horas alcanza para un buen recorrido por el zoológico y el jardín botánico. El zoológico, el jardín botánico y el Pabellón del Medio Ambiente del Futuro cierran los lunes. Media jornada te permite añadir los senderos de la ladera y una vuelta completa alrededor del lago.
   - q: ¿Vale la pena visitarlo fuera de la primavera y el otoño?
     a: Sí, aunque los brotes de primavera y el follaje otoñal son los puntos más vistosos. El verano es caluroso y con poca sombra, así que las mañanas son mejores en julio y agosto.
 ---
@@ -49,7 +49,7 @@ Calcula dos horas para un recorrido rápido por el zoológico y los jardines, o 
 
 ## Cuándo ir
 
-El parque abre todos los días de 6am a 10pm, así que hay flexibilidad tanto para quienes se levantan temprano como para quienes prefieren pasear de noche. Los brotes de primavera y el follaje otoñal son los dos momentos culminantes del año; planifica tu visita según cuál de ellos te interese más.
+El parque abre todos los días de 5am a 11pm en verano y de 5am a 10pm en invierno, así que tienes flexibilidad tanto si madrugas como si prefieres pasear de noche. El zoológico, el jardín botánico y el Pabellón del Medio Ambiente del Futuro cierran los lunes. Los brotes de primavera y el follaje otoñal son los dos momentos culminantes del año; planifica tu visita según cuál de ellos te interese más.
 
 Los fines de semana, entre las 9am y las 7pm, son el tramo de mayor afluencia, con familias y grupos llenando los senderos principales y los prados de pícnic. Si prefieres encontrar el lugar casi vacío, ve un día de semana en cualquier momento a partir de las 7am, o un fin de semana por la noche después de las 9pm, cuando la multitud ya se ha dispersado.
 
@@ -59,7 +59,7 @@ Las tardes de verano se calientan bastante y hay poca sombra en los prados abier
 
 Este es un parque genuinamente popular, no un hallazgo secreto, así que elegir bien el momento de la visita importa más que buscar una entrada oculta.
 
-- Ve un día de semana por la mañana para vivir la experiencia más tranquila: los senderos del zoológico y los caminos del jardín se sienten casi privados antes de que llegue la multitud del fin de semana
+- Ve por la mañana, de martes a viernes, para disfrutar del zoológico y el jardín botánico con la mayor tranquilidad. Antes de que llegue la multitud del fin de semana, tendrás los senderos casi para ti
 - Si solo puedes ir en fin de semana, llega justo después de las 9pm para disfrutar de un paseo nocturno más calmado y fresco, aunque conviene revisar los horarios de cierre propios del zoológico y del jardín, ya que pueden cerrar antes que las puertas del parque
 - Lleva tu propia agua y snacks; hay opciones de comida dentro, pero resulta más económico llevar un pícnic, como hace la mayoría de las familias
 - En los puestos de comida dentro del parque se puede pagar tanto en efectivo como con tarjeta, pero no cuentes con una oferta gastronómica amplia: esto es una visita a un parque, no una salida a restaurantes

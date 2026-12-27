@@ -1,6 +1,6 @@
 ---
 title: 'Kyoto Botanical Gardens: Travel Guide (4.4★)'
-description: Kyoto Botanical Gardens sits in Shimogamo, Sakyo Ward, a short walk from the Kamo River, and it's open daily from 9am to 5pm year-round. 4.4★ (7,722 reviews). What visitors say, hours, and tips.
+description: Kyoto Botanical Gardens sits in Shimogamo, Sakyo Ward, a short walk from the Kamo River, and usually opens from 9am to 5pm. 4.4★ (7,722 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kyoto
 category: attraction
@@ -46,40 +46,21 @@ place:
 tags:
   - kyoto
   - park
-quickAnswer: >-
-  Kyoto Botanical Gardens sits in Shimogamo, Sakyo Ward, a short walk from the
-  Kamo River, and it's open daily from 9am to 5pm year-round. It draws big
-  crowds for spring cherry blossoms and autumn foliage, so this is a
-  well-visited spot rather than a quiet local secret. Plan on two to three
-  hours, more if the conservatory and rose garden are both in season.
+quickAnswer: Kyoto Botanical Gardens sits in Shimogamo, Sakyo Ward, a short walk from the Kamo River, and usually opens from 9am to 5pm. It draws big crowds for spring cherry blossoms and autumn foliage, so this is a well-visited spot rather than a quiet local secret. Plan on two to three hours, more if the conservatory and rose garden are both in season.
 faq:
   - q: How do I get to Kyoto Botanical Gardens?
-    a: >-
-      Take the Karasuma subway line to Kitayama Station (main north entrance,
-      exit 3) or Kitaoji Station, one stop south, for a second entrance. Both
-      are a short walk from the ticket gates.
+    a: Take the Karasuma subway line to Kitayama Station (main north entrance, exit 3) or Kitaoji Station, one stop south, for a second entrance. Both are a short walk from the ticket gates.
   - q: What are the opening hours?
-    a: >-
-      The gardens are open daily, including weekends, from 9:00 AM to 5:00 PM
-      year-round, with no shortened or closed days listed.
+    a: The gardens are open daily from 9am to 5pm, with last admission at 4pm. They close from 28 December to 4 January inclusive.
   - q: Is the greenhouse included in general admission?
-    a: >-
-      No. The conservatory (greenhouse) requires a separate ticket bought at its
-      own entrance about a five-minute walk from the main gate; check current
-      combined pricing at the gate.
+    a: No. The conservatory requires a separate ticket bought at its own entrance about a five-minute walk from the main gate. It opens from 10am to 4pm, with last admission at 3:30pm.
   - q: When is the best time to visit for cherry blossoms or autumn colour?
-    a: >-
-      Late March to early April for the cherry grove, mid-to-late November for
-      the maples around the pond garden. Both are the garden's busiest periods,
-      so weekday mornings right at opening are calmer than weekend afternoons.
+    a: Late March to early April for the cherry grove, mid-to-late November for the maples around the pond garden. Both are the garden's busiest periods, so weekday mornings right at opening are calmer than weekend afternoons.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget two to three hours for a full loop of the 24-hectare grounds, more
-      if you're adding the conservatory or planning a picnic on the central
-      lawn.
+    a: Budget two to three hours for a full loop of the 24-hectare grounds, more if you're adding the conservatory or planning a picnic on the central lawn.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-28'
 ---
 Most first-time visitors expect a small municipal park and instead find themselves walking for twenty minutes without reaching the far fence. Kyoto Botanical Gardens covers over 24 hectares in the Shimogamo area of Sakyo Ward, making it one of the largest botanical gardens in Japan, and the scale changes how you should plan the visit.
 
@@ -109,13 +90,13 @@ Both windows are also the garden's busiest, since it's a very popular stop on Ky
 
 ## The conservatory ticket nobody mentions
 
-General admission gets you the outdoor gardens, but the large greenhouse near the centre of the grounds requires a separate, additional ticket bought at its own entrance. It's easy to walk right past it if you don't know to look. Inside, the layout runs from desert cacti through to a humid tropical house with orchids and palms, a useful stop on a rainy day since it's fully indoor.
+General admission gets you the outdoor gardens, but the large greenhouse near the centre of the grounds requires a separate, additional ticket bought at its own entrance. It's easy to walk right past it if you don't know to look. Inside, the layout runs from desert cacti through to a humid tropical house with orchids and palms, a useful stop on a rainy day since it's entirely indoors.
 
-Buy the conservatory ticket when you arrive rather than deciding later; the entrance is a five-minute walk from the main gate and it saves backtracking. Confirm current combined-ticket pricing at the gate, since garden and conservatory fees are usually sold separately.
+If you arrive at 9am, explore the outdoor gardens first, then head to the conservatory when it opens at 10am to buy your ticket. Confirm current combined-ticket pricing at the gate, since garden and conservatory fees are usually sold separately.
 
 ## Walking the grounds without wasting your visit
 
-Nine to five, every day of the week, is the fixed schedule here, with no early or late days to plan around. Arriving close to opening matters more in April and November than any other time; by mid-morning on a clear weekend the central paths near the cherry grove and pond fill in.
+The gardens open daily from 9am to 5pm, with last admission at 4pm. They close from 28 December to 4 January inclusive. Arriving close to opening matters more in April and November than any other time; by mid-morning on a clear weekend the central paths near the cherry grove and pond fill in.
 
 Bring cash as a backup for the conservatory ticket window and any small kiosk purchases, since not every point of sale takes cards. Benches are scattered generously through the lawn areas, so a packed lunch eaten garden-side is a normal, unhurried way to spend the middle of the visit rather than rushing to a restaurant nearby.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: adelaide-adelaide-himeji-garden
-srcHash: 'c646e6061281'
+srcHash: '592cee161d00'
 title: 'Jardín Himeji de Adelaida: guía de viaje (4.7★)'
 description: 'En la esquina de South Terrace con Glen Osmond Road, en el límite sur del centro de Adelaida, se encuentra el Jardín Himeji, un pequeño jardín japonés tradicional. 4.7★ (3,487 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la esquina de South Terrace con Glen Osmond Road, en el límite sur del centro de Adelaida, se encuentra el Jardín Himeji (Adelaide Himeji Garden), un pequeño jardín japonés tradicional. Abre todos los días de 8am a 5:30pm. Lo ideal es ir entre las 8am y las 10am entre semana, o de 8am a 9am los fines de semana, ya que los sábados y domingos se llena de 10am a 5pm.
+quickAnswer: En la esquina de South Terrace con Glen Osmond Road, en el límite sur del centro de Adelaida, se encuentra el Jardín Himeji (Adelaide Himeji Garden), un pequeño jardín japonés tradicional. Abre todos los días a las 8am y cierra a las 5:30pm o, durante el horario de verano, entre las 7:30pm y las 8:30pm. Lo ideal es ir entre las 8am y las 10am entre semana, o de 8am a 9am los fines de semana, ya que los sábados y domingos se llena de 10am a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Himeji de Adelaida?
     a: Entre semana, de 8am a 10am. Los fines de semana, solo hay calma de 8am a 9am. Conviene evitar la franja de 10am a 5pm del sábado y el domingo, que es la de mayor afluencia.
   - q: ¿Cuál es el horario?
-    a: Abre a las 8am y cierra a las 5:30pm los siete días de la semana.
+    a: Abre a las 8am los siete días de la semana. Durante el horario de verano, cierra a las 7:30pm en octubre y marzo, a las 8pm en noviembre y febrero y a las 8:30pm en diciembre y enero. Fuera del horario de verano, cierra a las 5:30pm.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 30 y 45 minutos para recorrer los senderos y detenerse en los miradores. Como el jardín es pequeño, resulta fácil combinar la visita con los Veale Gardens o con un café en Hutt Street.
   - q: ¿Cómo se llega al jardín?
@@ -44,7 +44,7 @@ Aquí el momento de la visita importa más que en los jardines grandes. Con un e
 
 Entre semana, la mayor tranquilidad se da de 8am a 10am. Los fines de semana, solo la primera hora, de 8am a 9am, garantiza cierta calma. Procure no llegar entre las 10am y las 5pm un sábado o un domingo: es la franja más concurrida y se forman esperas ante las piedras pasaderas mientras otros cruzan.
 
-Las puertas abren a las 8am y cierran a las 5:30pm todos los días de la semana. Si no puede ir por la mañana, la última hora de la tarde de un día laborable es una buena alternativa. Eso sí, llegue con margen suficiente antes del cierre, porque este jardín no se presta a las prisas.
+Las puertas abren a las 8am todos los días de la semana y cierran a las 5:30pm o, durante el horario de verano, de octubre a principios de abril, entre las 7:30pm y las 8:30pm. Si no puede ir por la mañana, la última hora de la tarde de un día laborable es una buena alternativa. Eso sí, llegue con margen suficiente antes del cierre, porque este jardín no se presta a las prisas.
 
 ## Recorrer el jardín tal como fue concebido
 

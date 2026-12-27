@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: york-clifford-s-tower-york
-srcHash: '0ace8ffcff9a'
+srcHash: '0b3fdf14b1c2'
 title: 'Clifford''s Tower: guía de viaje de York (4.3★)'
 description: Sobre un montículo de hierba junto a Tower Street, en York, se alza Clifford's Tower, torre del homenaje de piedra del siglo XIII situada a pocos minutos a pie de The Shambles y del Jorvik. Con una valoración de 4.3★ (6,178 reseñas), aquí encontrará qué opinan los visitantes, el horario y consejos útiles.
-quickAnswer: Clifford's Tower es una torre del homenaje de piedra del siglo XIII que corona un montículo de hierba junto a Tower Street, en York, a pocos minutos a pie de The Shambles y del Jorvik. Abre todos los días de 10am a 5pm, y los momentos más tranquilos son los días laborables entre las 10am y las 11am. Conviene evitar las tardes de fin de semana, de 12pm a 5pm, que es cuando más gente acude. Calcule alrededor de una hora para subir el montículo, recorrer el interior de la torre y contemplar la ciudad desde la terraza de la azotea.
+quickAnswer: Clifford's Tower es una torre del homenaje de piedra del siglo XIII que corona un montículo de hierba junto a Tower Street, en York, a pocos minutos a pie de The Shambles y del Jorvik. Abre todos los días a las 10am y cierra a las 5pm (a las 4pm en invierno). El momento más tranquilo es entre semana, de 10am a 11am. Conviene evitar las tardes de fin de semana, de 12pm a 5pm, que es cuando más gente acude. Calcule alrededor de una hora para subir el montículo, recorrer el interior de la torre y contemplar la ciudad desde la terraza de la azotea.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Clifford's Tower?
     a: Entre semana, la mejor franja es de 10am a 11am, justo después de la apertura. Las tardes de fin de semana, de 12pm a 5pm, concentran la mayor afluencia, así que es preferible evitarlas si puede.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de la semana de 10am a 5pm, sin día de cierre semanal. En días festivos el horario puede cambiar, por lo que conviene consultar la web de English Heritage antes de ir.
+    a: Abre todos los días de la semana a las 10am y cierra a las 5pm, o a las 4pm desde finales de octubre hasta marzo. En días festivos el horario puede cambiar, por lo que conviene consultar la web de English Heritage antes de ir.
   - q: ¿Cuánto tiempo debo dedicarle?
     a: A la mayoría de los visitantes les bastan entre 45 minutos y una hora para la subida, las pasarelas interiores y la azotea. Si también piensa visitar el York Castle Museum, que está al lado, añada un par de horas.
   - q: ¿Es necesario reservar con antelación?
@@ -44,7 +44,7 @@ La mayoría de la gente pasa aquí entre 45 minutos y una hora. Si piensa combin
 
 ## Cuándo subir
 
-El horario es el mismo todos los días de la semana, de 10am a 5pm, sin día de cierre. Entre semana, la franja más tranquila va de 10am a 11am, recién abierta la torre. Como la terraza de la azotea es estrecha, vale la pena aprovechar ese momento.
+La torre abre todos los días a las 10am y cierra a las 5pm, o a las 4pm desde finales de octubre hasta marzo. Entre semana, la franja más tranquila va de 10am a 11am, recién abierta la torre. Como la terraza de la azotea es estrecha, vale la pena aprovechar ese momento.
 
 Procure no acudir en fin de semana entre las 12pm y las 5pm. Es entonces cuando la torre registra mayor afluencia y se forman colas tanto al principio como al final de la escalera. Si va en fin de semana, es mejor llegar a la apertura de las 10am que dejarlo para la tarde.
 

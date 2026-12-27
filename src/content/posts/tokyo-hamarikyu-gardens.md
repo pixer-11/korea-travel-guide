@@ -1,6 +1,6 @@
 ---
 title: 'Hamarikyu Gardens: Tokyo Travel Guide (4.5★)'
-description: Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden on Tokyo Bay, open daily 9am to 5pm. 4.5★ (13,180 reviews). What visitors say, hours, and tips.
+description: Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden on Tokyo Bay, open 9am to 5pm. 4.5★ (13,180 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Tokyo
 category: attraction
@@ -59,37 +59,21 @@ place:
 tags:
   - tokyo
   - park
-quickAnswer: >-
-  Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden
-  on Tokyo Bay, open daily 9am to 5pm. Weekdays are quiet throughout; on
-  weekends go between 9am and 11am, since 12pm–4pm draws the biggest crowds.
-  Budget 60–90 minutes, more if you stop at the teahouse.
+quickAnswer: Hamarikyu Gardens in Chuo City, Tokyo, is a 17th-century shogunal villa garden on Tokyo Bay, open 9am to 5pm. Weekdays are quiet throughout, with last admission at 4:30pm. On weekends go between 9am and 11am, since 12pm–4pm draws the biggest crowds. Budget 60–90 minutes, more if you stop at the teahouse.
 faq:
   - q: How do I get to Hamarikyu Gardens?
-    a: >-
-      Walk about 10 minutes from Shiodome or Shimbashi stations (Yurikamome,
-      Ginza, or Toei Asakusa lines), or take the Sumida River water bus from
-      Asakusa, which docks inside the garden.
+    a: Walk about 10 minutes from Shiodome or Shimbashi stations (Yurikamome, Ginza, or Toei Asakusa lines), or take the Sumida River water bus from Asakusa, which docks inside the garden.
   - q: What is the quietest time to visit?
-    a: >-
-      Weekdays are calm any time during the 9am–5pm opening hours. On weekends,
-      arrive between 9am and 11am; 12pm–4pm is the busiest stretch.
+    a: Weekdays are calm throughout opening hours, from 9am to 5pm, with last admission at 4:30pm. The gardens close from 29 December to 1 January inclusive. On weekends, arrive between 9am and 11am; 12pm–4pm is the busiest stretch.
   - q: How long should I plan to spend there?
-    a: >-
-      Roughly 60–90 minutes for a full loop of the garden, longer if you stop at
-      the Nakajima teahouse for matcha.
+    a: Roughly 60–90 minutes for a full loop of the garden, longer if you stop at the Nakajima teahouse for matcha.
   - q: Is there an entrance fee?
-    a: >-
-      Yes, a small entry fee applies since it's managed as a formal garden
-      rather than a free city park; check the current price before you go, as it
-      can change.
+    a: Yes, a small entry fee applies since it's managed as a formal garden rather than a free city park; check the current price before you go, as it can change.
   - q: What's nearby to combine with the visit?
-    a: >-
-      Tsukiji Outer Market is a short walk north, and the water bus connects
-      onward to Asakusa for a half-day itinerary.
+    a: Tsukiji Outer Market is a short walk north, and the water bus connects onward to Asakusa for a half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-28'
 ---
 ## What you're actually looking at
 
@@ -97,13 +81,13 @@ Hamarikyu was a Tokugawa-era duck hunting ground and shogunal retreat, laid out 
 
 ## Getting there and getting in
 
-The garden sits at 1-1 Hamarikyūteien, Chuo City, reachable on foot from Shiodome or Shimbashi stations (Yurikamome, Ginza, or Toei Asakusa lines), about a 10-minute walk. Water bus piers at Asakusa run boats down the Sumida River directly to a dock inside the garden, a scenic approach if you're combining it with Asakusa sightseeing. It's open every day, 9am to 5pm, with no weekly closure listed.
+The garden sits at 1-1 Hamarikyūteien, Chuo City, reachable on foot from Shiodome or Shimbashi stations (Yurikamome, Ginza, or Toei Asakusa lines), about a 10-minute walk. Water bus piers at Asakusa run boats down the Sumida River directly to a dock inside the garden, a scenic approach if you're combining it with Asakusa sightseeing. It's open from 9am to 5pm, with last admission at 4:30pm. It closes from 29 December to 1 January inclusive.
 
-Entry is a modest, separate fee from most Tokyo parks since it's run as a formal garden, not a free municipal space; confirm the current price at the gate.
+There's a small entry fee because it's run as a formal garden. Check the current price at the gate.
 
 ## When to go
 
-This is a very popular stop, not a quiet backwater, so timing matters more than at lesser-known gardens. On weekdays it stays manageable across the full 9am–5pm span. On weekends, arrive between 9am and 11am; by noon through 4pm the paths around the teahouse and main pond fill with tour groups and photographers. Cherry blossom season (late March–early April) and the peony beds in spring bring the heaviest weekend traffic, so an early arrival matters even more then.
+This is a very popular stop, not a quiet backwater, so timing matters more than at lesser-known gardens. On weekdays it stays manageable throughout opening hours, but you need to enter by 4:30pm. On weekends, arrive between 9am and 11am; by noon through 4pm the paths around the teahouse and main pond fill with tour groups and photographers. Cherry blossom season (late March–early April) and the peony beds in spring bring the heaviest weekend traffic, so an early arrival matters even more then.
 
 ## Tea at the pond and other local moves
 

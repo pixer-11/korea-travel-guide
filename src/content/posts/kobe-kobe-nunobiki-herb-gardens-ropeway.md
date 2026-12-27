@@ -27,29 +27,17 @@ gallery:
 place:
   id: ChIJWapiVtGOAGARVY9nvX-kXII
   name: Kobe Nunobiki Herb Gardens & Ropeway
-  address: '1-chōme-4-3 Kitanochō, Chuo Ward, Kobe, Hyogo 650-0002, Japan'
+  address: 1-chōme-4-3 Kitanochō, Chuo Ward, Kobe, Hyogo 650-0002, Japan
   rating: 4.5
   userRatingsTotal: 7566
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9393563791333494613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9393563791333494613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.70442750000001
   lng: 135.1938755
   phone: +81 78-271-1160
-  openingHours:
-    - 'Monday: 9:30 AM – 4:45 PM'
-    - 'Tuesday: 9:30 AM – 4:45 PM'
-    - 'Wednesday: 9:30 AM – 4:45 PM'
-    - 'Thursday: 9:30 AM – 4:45 PM'
-    - 'Friday: 9:30 AM – 4:45 PM'
-    - 'Saturday: 9:30 AM – 8:15 PM'
-    - 'Sunday: 9:30 AM – 8:15 PM'
   busyness:
     updated: 2026-09-15T00:00:00.000Z
-    weekendQuiet:
-      - 17
-      - 18
-      - 19
+    weekendQuiet: []
     weekendBusy:
       - 10
       - 11
@@ -58,41 +46,25 @@ place:
       - 14
       - 15
     venueId: ven_4949586b2d58766e395956524147414f477456697061574a496843
+  hoursOmitted: Garden and ropeway hours vary by season and date, see the guide
 tags:
   - kobe
   - park
-quickAnswer: >-
-  Kobe Nunobiki Herb Gardens & Ropeway sits on the slopes of Mt. Rokko above
-  Shin-Kobe Station, reached by a ropeway gondola that climbs in about ten
-  minutes. Weekend crowds thicken 10am–4pm; if you're going Saturday or Sunday,
-  aim for 5pm–8pm when the gardens stay open late and gondolas thin out. Budget
-  two to three hours including the ride up and down.
+quickAnswer: Kobe Nunobiki Herb Gardens & Ropeway sits on the slopes of Mt. Rokko above Shin-Kobe Station, reached by a ropeway gondola that climbs in about ten minutes. Weekend crowds thicken from 10am to 4pm. From the end of December to mid-March the gardens open from 10am to 5pm every day, and in 2027 both the gardens and the ropeway close for inspection from 22 January to 19 February. Budget two to three hours including the ride up and down.
 faq:
   - q: How do I get to Kobe Nunobiki Herb Gardens & Ropeway?
-    a: >-
-      Walk from Shin-Kobe Station (Shinkansen and subway) to the ropeway base
-      station, a few minutes on foot. The gondola then climbs to the gardens in
-      about ten minutes.
+    a: Walk from Shin-Kobe Station (Shinkansen and subway) to the ropeway base station, a few minutes on foot. The gondola then climbs to the gardens in about ten minutes.
   - q: What's the quietest time to visit on weekends?
-    a: >-
-      5pm-8pm is the calmest window on Saturdays and Sundays, when the gardens
-      stay open until 8:15pm. Avoid 10am-4pm, the busiest stretch.
+    a: On weekends the busiest stretch is 10am to 4pm. When there is evening opening, 5pm to 8pm is the calmest, though normally only the summit observation area is open after 5pm. There is no evening opening from the end of December to mid-March, so be there when the gardens open at 10am.
   - q: How long should I plan for a visit?
-    a: >-
-      Two to three hours covers the ropeway ride, a walk through the main garden
-      areas, and a coffee or meal at the top.
+    a: Two to three hours covers the ropeway ride, a walk through the main garden areas, and a coffee or meal at the top.
   - q: Can I walk instead of taking the ropeway?
-    a: >-
-      Yes, a trail past Nunobiki Falls climbs to the gardens in 30-40 minutes.
-      Many visitors walk up and ride the ropeway back down, or vice versa.
+    a: Yes, a trail past Nunobiki Falls climbs to the gardens in 30-40 minutes. Many visitors walk up and ride the ropeway back down, or vice versa.
   - q: What's nearby if I have extra time?
-    a: >-
-      Shin-Kobe Station and the Kitano foreign residences district (Kitanochō)
-      are both within easy walking or short transit distance for a combined
-      half-day.
+    a: Shin-Kobe Station and the Kitano foreign residences district (Kitanochō) are both within easy walking or short transit distance for a combined half-day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-28'
 ---
 
 ## Getting up the mountain
@@ -107,24 +79,24 @@ Glass-walled cabins give clear views back over Kobe's harbor and the Akashi Kaik
 
 Twelve themed garden areas terrace down the hillside, connected by paths and a second, shorter ropeway shuttle between upper and lower sections. Expect lavender fields, a rose garden, a glasshouse of tropical herbs, and a Mediterranean-style area with olive trees.
 
-Spring (April-May) brings roses and tulips; summer runs lavender and Mediterranean blooms; autumn shifts to salvia and cosmos. Winter is thinner but the glasshouse stays planted year-round.
+Spring (April to May) brings roses and tulips, summer brings lavender and Mediterranean blooms, and autumn brings salvia and cosmos. Winter is thinner but the glasshouse stays planted year-round.
 
 A restaurant near the top serves herb-infused dishes and there's a café with garden views. The gift shop sells herb oils, dried lavender, and Kobe-branded herb teas, useful if you want a souvenir that isn't a keychain.
 
 ## Hours and when to go
 
-Weekdays the gardens close at 4:45pm, so plan your ropeway ride up by early afternoon at the latest to have real time on-site. Weekends and Sundays the whole complex stays open until 8:15pm, with illuminated evening gardens in warmer months.
+From the end of December to mid-March the gardens open from 10am to 5pm every day, with last admission at 4:30pm. The ropeway starts at 9:30am, with the last ride up at 4:45pm and the last ride down at 5:15pm. Plan your ride up by early afternoon at the latest to have real time on-site. The rest of the year, weekday hours are similar and weekends usually have evening opening, with the last ride up at 8:15pm. In 2027 both the gardens and the ropeway close for equipment inspection from 22 January to 19 February.
 
-Weekend crowds peak 10am-4pm, exactly when tour groups and families arrive. If your schedule allows a Saturday or Sunday evening visit, 5pm-8pm is measurably quieter and you get the extended hours to yourself.
+Weekend crowds peak 10am-4pm, exactly when tour groups and families arrive. On weekends with evening opening, 5pm to 8pm is noticeably quieter. Normally only the summit observation area is open after 5pm, with more areas accessible during summer and Christmas opening.
 
-Weekday mornings right after the 9:30am opening are a reasonable alternative if evenings don't work, since the site is very popular and rarely empty.
+Weekday mornings right after the gardens open at 10am are a reasonable alternative if evenings don't work, since the site is very popular and rarely empty.
 
 ## Riding and walking like a regular
 
-Buy the ropeway ticket at the base station counter or from the machines; cash and IC cards (Suica, ICOCA) both work at most kiosks in the area. There's no need to reserve gondola seats, just queue and board the next car.
+Buy the ropeway ticket at the base station counter or from the machines; cash and IC cards (Suica, ICOCA) both work at most kiosks in the area. There's no need to reserve gondola seats. Just queue and board the next car.
 
 If you're mobility-limited or short on time, ride up and down rather than walking the falls trail, which has stairs and uneven stone steps. Families with strollers should also default to the gondola both ways.
 
 Wear real shoes even if you skip the trail: garden paths are gravel and sloped in sections, not paved flat. Bring a layer even in summer, since the mountainside runs a few degrees cooler than downtown Kobe.
 
-Check the official ropeway and garden hours before visiting, since seasonal closures and maintenance days do occur outside the standard schedule.
+The gardens and ropeway normally close for another four days in August or September, so check the official website for dates before visiting.

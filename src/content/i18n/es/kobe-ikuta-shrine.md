@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kobe-ikuta-shrine
-srcHash: 'af0f4d4c0d5a'
+srcHash: '6d0014c599ca'
 title: 'Santuario Ikuta: Guía de viaje de Kobe (4,3★)'
 description: 'El santuario Ikuta se encuentra en 1-chōme-2-1 Shimoyamatedōri, en el distrito de Chuo, a cinco minutos a pie al norte de la estación de Sannomiya, el principal núcleo del centro de Kobe. 4,3★ (12.896 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El santuario Ikuta se encuentra en 1-chōme-2-1 Shimoyamatedōri, en el distrito de Chuo, a cinco minutos a pie al norte de la estación de Sannomiya, el principal núcleo del centro de Kobe. Abre todos los días de 7:00 a 16:30 y, al ser uno de los santuarios más visitados de la ciudad, el momento más tranquilo es entre las 7:00 y las 9:00; los fines de semana, entre las 9:00 y las 16:00, se llena rápidamente. Conviene reservar entre 30 y 45 minutos, más si se quiere pasar por el café del propio santuario o recorrer el bosque que hay detrás del edificio principal.
+quickAnswer: El santuario Ikuta se encuentra en 1-chōme-2-1 Shimoyamatedōri, en el distrito de Chuo, a cinco minutos a pie al norte de la estación de Sannomiya, el principal núcleo del centro de Kobe. Las puertas se abren todos los días a las 7:00 y se cierran hacia las 17:00, o hacia las 18:00 en verano. Es uno de los santuarios más visitados de la ciudad, así que la franja más tranquila es de 7:00 a 9:00 y los fines de semana se llena rápidamente entre las 9:00 y las 16:00. Conviene reservar entre 30 y 45 minutos, más si se quiere pasar por el café del propio santuario o recorrer el bosque que hay detrás del edificio principal.
 faq:
   - q: ¿Cómo se llega al santuario Ikuta?
     a: Está a unos 5 minutos a pie al norte de la estación de Sannomiya (donde convergen las líneas JR, Hankyu, Hanshin y el metro), atravesando la galería comercial Ikuta-shinmichi. También se puede llegar caminando unos 10 minutos desde la zona de Motomachi, en Kobe.
   - q: ¿Cuál es el horario de apertura?
-    a: El santuario Ikuta abre todos los días de 7:00 a 16:30, sin variaciones según el día de la semana. Conviene comprobar si hay horarios especiales ampliados en torno a Año Nuevo, ya que muchos santuarios de todo Japón suelen ajustar sus horarios en esas fechas.
+    a: Las puertas del santuario Ikuta se abren todos los días a las 7:00 y se cierran hacia las 17:00, o hacia las 18:00 en verano. Conviene comprobar si hay horarios especiales ampliados en torno a Año Nuevo, ya que muchos santuarios de todo Japón suelen ajustar sus horarios en esas fechas.
   - q: ¿Cuándo hay menos gente?
-    a: Tanto en días laborables como en fines de semana, el momento más tranquilo es entre las 7:00 y las 9:00, justo después de la apertura. Las tardes de fin de semana, sobre todo entre las 9:00 y las 16:00, se llenan bastante, así que conviene llegar temprano si se quiere disfrutar del recinto sin aglomeraciones.
+    a: Tanto en días laborables como en fines de semana, el momento más tranquilo es entre las 7:00 y las 9:00, justo después de la apertura. Los fines de semana hay mucha gente entre las 9:00 y las 16:00, así que conviene llegar temprano si se quiere disfrutar del recinto a solas.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Una visita rápida al edificio principal lleva unos 10 minutos, pero conviene reservar entre 30 y 45 minutos para recorrer también el pequeño bosque de detrás, ver los santuarios menores y pasar por el café del recinto.
   - q: ¿Hay que pagar entrada?
@@ -41,7 +41,7 @@ Ninguna de estas paradas lleva mucho tiempo por sí sola, pero en conjunto convi
 
 ## Cómo organizarse para evitar las multitudes
 
-El santuario Ikuta está realmente concurrido; no es, ni de lejos, un rincón tranquilo escondido, y los datos de afluencia lo confirman. Los fines de semana, el flujo de visitantes crece de forma constante desde las 9:00 y se mantiene alto hasta las 16:00, casi hasta el cierre.
+El santuario Ikuta está realmente concurrido; no es, ni de lejos, un rincón tranquilo escondido, y los datos de afluencia lo confirman. Los fines de semana, el flujo de visitantes crece de forma constante desde las 9:00 y se mantiene alto hasta las 16:00.
 
 Tanto en días laborables como en fines de semana, el momento de mayor calma es entre las 7:00 y las 9:00, justo después de la apertura. Si se busca disfrutar de la explanada sin grupos turísticos ni aglomeraciones de gente haciendo fotos, esa franja horaria temprana es la mejor opción.
 

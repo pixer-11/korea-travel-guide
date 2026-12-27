@@ -40,12 +40,12 @@ place:
 tags:
   - hobart
   - historic site
-quickAnswer: 'Port Arthur Historic Site is a former convict settlement on the Tasman Peninsula, about a 90-minute drive southeast of Hobart along the Arthur Highway. Plan a full day: the site is open 9am to 5pm daily, and arriving close to 9am gives you time for the harbour cruise, the main ruins and the Isle of the Dead before closing.'
+quickAnswer: Port Arthur Historic Site is a former convict settlement on the Tasman Peninsula, about a 90-minute drive southeast of Hobart along the Arthur Highway. Plan a full day. The site is open from 9am to 5pm daily except Christmas Day, and arriving close to 9am gives you time for the harbour cruise, the main ruins and the Isle of the Dead before closing.
 faq:
   - q: How far is Port Arthur Historic Site from Hobart?
     a: It is about a 90-minute drive southeast of Hobart. You cross the Tasman Bridge and take the Arthur Highway (A9) through Sorell and down the Tasman Peninsula. Coach day tours from Hobart are the main option if you are not driving.
   - q: What are the opening hours?
-    a: The site is open 9am to 5pm every day of the week. Evening ghost tours run after closing and are booked separately, so check the official website for dates.
+    a: The site is open from 9am to 5pm every day except Christmas Day. Evening ghost tours run Wednesday to Sunday after closing and are booked separately, so check the official website for times.
   - q: How long should I spend at Port Arthur?
     a: Plan on a full day. The introductory walk and harbour cruise, the Penitentiary, the Separate Prison, the church and the restored houses easily take five to six hours. That doesn't include an Isle of the Dead or Point Puer tour, or stops on the drive.
   - q: How do I avoid the crowds?
@@ -54,7 +54,7 @@ faq:
     a: On the way you can stop at Eaglehawk Neck, the Tessellated Pavement, Tasman Arch and Devils Kitchen in Tasman National Park. Remarkable Cave is a short drive south of the site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2026-12-28'
 ---
 Four storeys of sandstone with no roof, windows open to the sky, stand at the edge of Mason Cove. This is the Penitentiary. It started life as a flour mill and granary and was turned into convict cells in the 1850s. Bushfires gutted it in the late 1890s. It sits in the middle of the grounds, and you will walk past it again and again.
 
@@ -93,7 +93,7 @@ Good stops on the way down:
 
 ## Pacing the day, not racing it
 
-The gates are open from 9am to 5pm, every day of the week. Leaving Hobart early enough to arrive right at opening, 9am, gets you there before the coach crowds. Coach tours tend to arrive mid-morning, so arriving early usually means you see the Separate Prison before the groups do.
+The gates are open from 9am to 5pm every day except Christmas Day. Leaving Hobart early enough to arrive right at opening, 9am, gets you there before the coach crowds. Coach tours tend to arrive mid-morning, so arriving early usually means you see the Separate Prison before the groups do.
 
 The grounds are large and the slopes are grassy, with some steep paths up to the church and the houses. Tasmanian weather can turn quickly, even in summer, so pack a waterproof layer. Evening ghost tours run after the day site closes. They are booked separately, so check the official Port Arthur website for dates and current prices.
 

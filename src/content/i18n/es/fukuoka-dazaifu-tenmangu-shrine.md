@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fukuoka-dazaifu-tenmangu-shrine
-srcHash: '811917fd4483'
+srcHash: 'b3764aaea063'
 title: 'Santuario Dazaifu Tenmangu: Guía de viaje de Fukuoka'
 description: Dazaifu Tenmangu, a unos 30 minutos en tren desde el centro de Fukuoka, es uno de los santuarios más importantes de Japón para estudiantes y académicos, construido sobre la tumba del cortesano del siglo IX Sugawara no Michizane, exiliado a esta ciudad.
 quickAnswer: Dazaifu Tenmangu, a unos 30 minutos en tren desde el centro de Fukuoka, es uno de los santuarios más importantes de Japón para estudiantes y académicos, construido sobre la tumba del cortesano del siglo IX Sugawara no Michizane, exiliado a esta ciudad. Ven a ver el Honden bermellón, los puentes arqueados sobre el estanque Shinji-ike y, si coincides con la temporada, los ciruelos en flor en febrero. Calcula entre 1,5 y 2 horas, más si añades el Museo Nacional de Kyushu, justo al lado.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ver los ciruelos en flor?
     a: De finales de febrero a principios de marzo es la temporada alta de floración de los ciruelos, con el legendario árbol Tobi-ume normalmente entre los primeros en florecer. Los cerezos suelen florecer después, a finales de marzo o principios de abril.
   - q: ¿Hay tarifa de entrada?
-    a: El acceso al recinto del santuario suele ser gratuito, aunque el museo adyacente (dedicado a los tesoros del santuario) y el Museo Nacional de Kyushu cobran entradas por separado. Las tarifas y los horarios pueden cambiar, así que consulta las fuentes oficiales antes de tu visita.
+    a: El acceso al recinto del santuario suele ser gratuito, aunque el museo adyacente (dedicado a los tesoros del santuario) y el Museo Nacional de Kyushu cobran entradas por separado. Las puertas abren a las 6:00 desde el equinoccio de primavera hasta el de otoño y a las 6:30 el resto del año. Cierran a las 18:30 de diciembre a marzo, a las 19:00 en abril, mayo y de septiembre a noviembre, y a las 19:30 de junio a agosto. En torno a Año Nuevo se amplía el horario, así que consulta la web oficial si vas en esas fechas.
   - q: ¿Qué debería comer cerca del santuario?
     a: Prueba el umegae-mochi, un pastel de mochi a la plancha relleno de pasta de judía roja que se vende a lo largo de la calle de acceso y se considera la especialidad local. La calle también cuenta con un notable Starbucks diseñado por Kengo Kuma, que merece una parada rápida.
 ---
@@ -42,7 +42,7 @@ Más allá del salón principal, el complejo del santuario incluye alrededor de 
 
 De finales de febrero a principios de marzo es la temporada alta, cuando los ciruelos (en particular un árbol legendario llamado *Tobi-ume*, que según la leyenda voló desde Kioto para seguir a Michizane) florecen por todo el recinto. Los cerezos suelen florecer después, a finales de marzo o principios de abril. A principios de enero se registran multitudes enormes por las visitas de *hatsumode* de Año Nuevo, y cada julio el santuario celebra un festival de linternas (los eventos relacionados con el Tenjin Matsuri varían según el año).
 
-Para una visita más tranquila, procura ir un día laborable por la mañana, poco después de la apertura, antes de que lleguen los grupos turísticos y las excursiones escolares. Los horarios y los eventos de iluminación estacional cambian cada año, así que confirma el horario vigente del santuario antes de planificar una visita nocturna específica.
+Para una visita más tranquila, procura ir un día laborable por la mañana, poco después de la apertura, antes de que lleguen los grupos turísticos y las excursiones escolares. La hora de cierre de las puertas varía entre las 18:30 en invierno y las 19:30 en verano, y los eventos de iluminación estacional cambian cada año, así que consulta la web oficial del santuario antes de planificar una visita al anochecer en una fecha concreta.
 
 ## Alrededores y consejos prácticos
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tokyo-hamarikyu-gardens
-srcHash: '6ce456fcd241'
+srcHash: 'a0b7e348c93f'
 title: 'Jardines Hamarikyu: guía de viaje de Tokio (4,5★)'
-description: 'Los Jardines Hamarikyu, en el distrito de Chuo (Tokio), son un jardín señorial del siglo XVII a orillas de la bahía de Tokio, abierto todos los días de 9:00 a 17:00. 4,5★ (13.180 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Los Jardines Hamarikyu, en el distrito de Chuo (Tokio), son un jardín señorial del siglo XVII a orillas de la bahía de Tokio, abierto todos los días de 9:00 a 17:00. Entre semana hay tranquilidad a cualquier hora; los fines de semana conviene ir entre las 9:00 y las 11:00, ya que de 12:00 a 16:00 se concentra la mayor afluencia. Calcule entre 60 y 90 minutos, más si se detiene en la casa de té.
+description: 'Los Jardines Hamarikyu, en el distrito de Chuo (Tokio), son los jardines de una villa del sogún del siglo XVII a orillas de la bahía de Tokio y abren de 9:00 a 17:00. 4,5★ (13.180 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Los Jardines Hamarikyu, en el distrito de Chuo (Tokio), son los jardines de una villa del sogún del siglo XVII a orillas de la bahía de Tokio y abren de 9:00 a 17:00. Entre semana hay tranquilidad a cualquier hora y la última entrada es a las 16:30. Los fines de semana conviene ir entre las 9:00 y las 11:00, ya que de 12:00 a 16:00 se concentra la mayor afluencia. Calcule entre 60 y 90 minutos, más si se detiene en la casa de té.
 faq:
   - q: ¿Cómo se llega a los Jardines Hamarikyu?
     a: Caminando unos 10 minutos desde las estaciones de Shiodome o Shimbashi (líneas Yurikamome, Ginza o Toei Asakusa), o en el autobús acuático del río Sumida desde Asakusa, que atraca dentro del propio jardín.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana hay calma en cualquier momento dentro del horario de apertura, de 9:00 a 17:00. Los fines de semana, conviene llegar entre las 9:00 y las 11:00, ya que el tramo de 12:00 a 16:00 es el más concurrido.
+    a: Entre semana hay calma durante todo el horario de apertura, de 9:00 a 17:00, con última entrada a las 16:30. Los jardines cierran del 29 de diciembre al 1 de enero, ambos inclusive. Los fines de semana, conviene llegar entre las 9:00 y las 11:00, ya que el tramo de 12:00 a 16:00 es el más concurrido.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Alrededor de 60 a 90 minutos para completar todo el recorrido del jardín, más si se hace una parada en la casa de té Nakajima para tomar matcha.
   - q: ¿Hay que pagar entrada?
@@ -26,13 +26,13 @@ Cerca de la entrada principal hay parterres de peonías, y junto a la puerta Ote
 
 ## Cómo llegar y cómo entrar
 
-El jardín se encuentra en 1-1 Hamarikyūteien, distrito de Chuo, a unos 10 minutos a pie de las estaciones de Shiodome o Shimbashi (líneas Yurikamome, Ginza o Toei Asakusa). Desde los embarcaderos de Asakusa también zarpan autobuses acuáticos que descienden por el río Sumida hasta un muelle dentro del propio jardín, una manera muy pintoresca de llegar si se combina la visita con un recorrido por Asakusa. Abre todos los días de 9:00 a 17:00, sin día de cierre semanal indicado.
+El jardín se encuentra en 1-1 Hamarikyūteien, distrito de Chuo, a unos 10 minutos a pie de las estaciones de Shiodome o Shimbashi (líneas Yurikamome, Ginza o Toei Asakusa). Desde los embarcaderos de Asakusa también zarpan autobuses acuáticos que descienden por el río Sumida hasta un muelle dentro del propio jardín, una manera muy pintoresca de llegar si se combina la visita con un recorrido por Asakusa. Abre de 9:00 a 17:00, con última entrada a las 16:30. Cierra del 29 de diciembre al 1 de enero, ambos inclusive.
 
 Como se gestiona como jardín formal y no como un espacio municipal gratuito, la entrada tiene un costo modesto, distinto del de la mayoría de los parques de Tokio; conviene confirmar el precio vigente en la puerta.
 
 ## Cuándo ir
 
-Este es un destino muy popular, no un rincón tranquilo y poco conocido, así que elegir bien el horario importa más aquí que en jardines menos concurridos. Entre semana se mantiene manejable durante todo el horario de 9:00 a 17:00. Los fines de semana conviene llegar entre las 9:00 y las 11:00, porque de mediodía a las 16:00 los caminos alrededor de la casa de té y el estanque principal se llenan de grupos turísticos y fotógrafos.
+Este es un destino muy popular, no un rincón tranquilo y poco conocido, así que elegir bien el horario importa más aquí que en jardines menos concurridos. Entre semana se puede recorrer el jardín sin grandes aglomeraciones durante todo el horario de apertura, pero hay que entrar a más tardar a las 16:30. Los fines de semana conviene llegar entre las 9:00 y las 11:00, porque de mediodía a las 16:00 los caminos alrededor de la casa de té y el estanque principal se llenan de grupos turísticos y fotógrafos.
 
 La temporada de los cerezos en flor (de finales de marzo a principios de abril) y la floración de las peonías en primavera traen la mayor afluencia de fin de semana, por lo que llegar temprano resulta aún más importante en esas fechas.
 

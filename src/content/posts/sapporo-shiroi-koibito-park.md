@@ -26,11 +26,10 @@ gallery:
 place:
   id: ChIJU8vHZBIoC18RkQEK1Lg8HsI
   name: Shiroi Koibito Park
-  address: '2-chōme-11-36 Miyanosawa 2 Jō, Nishi Ward, Sapporo, Hokkaido 063-0052, Japan'
+  address: 2-chōme-11-36 Miyanosawa 2 Jō, Nishi Ward, Sapporo, Hokkaido 063-0052, Japan
   rating: 4.2
   userRatingsTotal: 25471
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13987684257188413841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13987684257188413841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.088875099999996
   lng: 141.2717042
@@ -38,23 +37,14 @@ place:
     updated: '2026-07-23'
     weekdayQuiet:
       - 10
-      - 17
-    weekendQuiet:
-      - 17
+    weekendQuiet: []
     weekendBusy:
       - 13
       - 14
       - 15
     venueId: ven_49734838674c314b45516b523831436f49425a487638554a496843
   phone: +81 11-666-1481
-  openingHours:
-    - 'Monday: 10:00 AM – 6:00 PM'
-    - 'Tuesday: 10:00 AM – 6:00 PM'
-    - 'Wednesday: 10:00 AM – 6:00 PM'
-    - 'Thursday: 10:00 AM – 6:00 PM'
-    - 'Friday: 10:00 AM – 6:00 PM'
-    - 'Saturday: 10:00 AM – 6:00 PM'
-    - 'Sunday: 10:00 AM – 6:00 PM'
+  hoursOmitted: Winter illumination hours differ from the usual schedule, see the guide
 tags:
   - sapporo
   - hidden gem
@@ -73,12 +63,12 @@ faq:
   - q: Is there an admission fee?
     a: Yes, the museum and factory tour require paid admission (the garden and shop areas are generally free to enter), but check Ishiya's official website for current prices before you go, as they change periodically.
   - q: What's the best time of year to visit?
-    a: Winter gives the mock-Tudor buildings a snowy, festive look that suits Sapporo's character, while June–July is best for the rose garden in full bloom.
+    a: Winter gives the mock-Tudor buildings a snowy, festive look that suits Sapporo's character, while June–July is best for the rose garden in full bloom. While the winter illuminations are on, until the end of March, the park stays open until 7pm.
   - q: Can I buy Shiroi Koibito cookies cheaper here than at the airport?
     a: Often yes. The on-site shop sells factory-fresh tins and park-exclusive flavors, sometimes at a modest discount versus airport or department store pricing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -89,7 +79,7 @@ It's a hidden gem precisely because most travelers only encounter the cookie in 
 
 ## Getting there
 
-The park sits at 2-chōme-11-36 Miyanosawa 2 Jō, Nishi Ward, about 20–25 minutes by subway from central Sapporo. Take the Tozai Line westbound to Miyanosawa Station (the line's western terminus), then either walk roughly 15–20 minutes north or catch a local bus toward Shiroi Koibito Park, signage in English makes the route easy to follow once you exit the station.
+The park sits at 2-chōme-11-36 Miyanosawa 2 Jō, Nishi Ward, about 20–25 minutes by subway from central Sapporo. Take the Tozai Line westbound to Miyanosawa Station (the line's western terminus), then either walk roughly 15–20 minutes north or catch a local bus toward Shiroi Koibito Park. Signs in English make the route easy to follow once you exit the station.
 
 Drivers can use the on-site parking lot, though spaces fill up on weekends and during summer school holidays. There is no direct JR rail access, so the subway-plus-walk combination is the most reliable route for first-timers.
 
@@ -97,14 +87,14 @@ Drivers can use the on-site parking lot, though spaces fill up on weekends and d
 
 The self-guided tour winds through several themed rooms: a factory-viewing corridor where you can watch Shiroi Koibito cookies actually being wrapped and packed on the production line, a "Chocolate Academy" hall tracing cacao's journey from Mesoamerica to Europe, and rooms of European antiques Ishiya's founder collected, ornate cocoa pots, tin toys, and mechanical music boxes. Kids gravitate toward the miniature garden train that loops around the property and the hands-on cookie-decorating workshop, where visitors can pipe chocolate onto their own biscuit to take home (reservations recommended, as slots are limited).
 
-Photographers should budget time outside for the mock-Tudor clock tower and the surrounding rose garden, which is especially photogenic in June and July. Plan on 90 minutes to two hours to cover the museum, workshop, and gift shop without rushing, families with young children often stretch this to three hours given the train ride and outdoor grounds.
+Photographers should budget time outside for the mock-Tudor clock tower and the surrounding rose garden, which is especially photogenic in June and July. Plan on 90 minutes to two hours to cover the museum, workshop and gift shop without rushing. Families with young children often stretch this to three hours given the train ride and outdoor grounds.
 
 The attached café serves baked cheesecake and soft-serve made with the same white chocolate as the signature cookie, and it's worth eating there rather than saving your appetite, since the treats are made fresh on-site rather than shipped in. The gift shop sells factory-fresh Shiroi Koibito tins, often at a modest discount versus airport or department-store pricing, along with park-exclusive flavors and seasonal packaging not sold elsewhere.
 
 ## When to go and how long to stay
 
-Weekday mornings shortly after opening are the quietest time, avoiding the tour-bus groups that tend to arrive midday. Winter (December–February) gives the mock-European architecture a snow-dusted, almost Christmas-card look that suits Sapporo's snowy identity, while the rose garden makes early summer the better outdoor season. Either way, this is a half-day stop, not a full-day destination, most visitors fold it into a broader western Sapporo itinerary.
+Weekday mornings shortly after opening are the quietest time, avoiding the tour-bus groups that tend to arrive midday. Winter (December–February) gives the mock-European architecture a snow-dusted, almost Christmas-card look that suits Sapporo's snowy identity, while the rose garden makes early summer the better outdoor season. Either way, this is a half-day stop. Most visitors fold it into a broader western Sapporo itinerary.
 
 ## Nearby & tips
 
-Because Miyanosawa is the Tozai Line's terminus, it's easy to combine the park with a lazy subway ride back through Sapporo's residential neighborhoods rather than backtracking the same way. Bring an appetite for the café before you shop, since post-tour lines at the register can get long when a bus tour is unloading. Photography is generally allowed in the exhibit halls but restricted on the working factory floor itself, so check posted signs as you move through. Confirm current opening hours and admission fees on Ishiya's official site before visiting, as these are adjusted seasonally.
+Miyanosawa is the Tozai Line's terminus, so every train from there takes you back toward the city centre. Bring an appetite for the café before you shop, since post-tour lines at the register can get long when a bus tour is unloading. Photography is generally allowed in the exhibit halls but restricted on the working factory floor itself, so check posted signs as you move through. The park opens at 10am. The paid area closes at 5:30pm, with last admission at 4:30pm, while the grounds stay open until 7pm during the winter illuminations, which run until the end of March. Check Ishiya's official site for holiday hours and admission fees.

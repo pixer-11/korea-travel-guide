@@ -1,6 +1,6 @@
 ---
 title: 'Jardin Royal: Toulouse Travel Guide (4.6★)'
-description: Jardin Royal is Toulouse's oldest public garden, tucked at the corner of Rue Ozenne and Allées Jules Guesde near the Grand Rond, open daily 8am to 9pm with free entry. 4.6★ (2,121 reviews). What visitors say, hours, and tips.
+description: Jardin Royal is Toulouse's oldest public garden, tucked at the corner of Rue Ozenne and Allées Jules Guesde near the Grand Rond, open daily from 8am with free entry. 4.6★ (2,121 reviews). What visitors say, hours, and tips.
 country: France
 region: Toulouse
 category: attraction
@@ -26,58 +26,41 @@ gallery:
 place:
   id: ChIJAQAAAJy8rhIRlzoDvP914m8
   name: Jardin Royal
-  address: 'Angle Rue Ozenne et Allées Jules Guesde, 31000 Toulouse, France'
+  address: Angle Rue Ozenne et Allées Jules Guesde, 31000 Toulouse, France
   rating: 4.6
   userRatingsTotal: 2121
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8062136024178047639&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8062136024178047639&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.595534400000005
   lng: 1.4500174
   phone: +33 5 62 27 48 48
-  openingHours:
-    - 'Monday: 8:00 AM – 9:00 PM'
-    - 'Tuesday: 8:00 AM – 9:00 PM'
-    - 'Wednesday: 8:00 AM – 9:00 PM'
-    - 'Thursday: 8:00 AM – 9:00 PM'
-    - 'Friday: 8:00 AM – 9:00 PM'
-    - 'Saturday: 8:00 AM – 9:00 PM'
-    - 'Sunday: 8:00 AM – 9:00 PM'
   busyness:
     updated: 2026-09-12T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
-      - 20
     weekdayBusy:
       - 17
     weekendQuiet:
       - 8
       - 9
       - 10
-      - 20
     weekendBusy:
       - 14
       - 15
       - 16
       - 17
-      - 18
     venueId: ven_386d3431395076446f7a6c5249687238794a41414151414a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - toulouse
   - park
-quickAnswer: >-
-  Jardin Royal is Toulouse's oldest public garden, tucked at the corner of Rue
-  Ozenne and Allées Jules Guesde near the Grand Rond, open daily 8am to 9pm with
-  free entry. Weekday mornings and weekends before 2pm are the calmest times to
-  see the pond, exotic trees and the Saint-Exupéry statue; avoid 2pm-7pm on
-  weekends when it fills up. It's a 20-30 minute stop, easily paired with a walk
-  through the adjoining Grand Rond and Jardin des Plantes.
+quickAnswer: Jardin Royal is Toulouse's oldest public garden, tucked at the corner of Rue Ozenne and Allées Jules Guesde near the Grand Rond, open daily from 8am with free entry. It closes at 6pm from November to February, 8pm in spring and autumn, and 9pm from June to August. Weekday mornings and weekends before 2pm are the calmest times to see the pond, exotic trees and the Saint-Exupéry statue; weekend afternoons fill up. It's a 20-30 minute stop, easily paired with a walk through the adjoining Grand Rond and Jardin des Plantes.
 faq:
   - q: Is there an entry fee for Jardin Royal?
-    a: No, entry is free and the garden is open daily from 8am to 9pm.
+    a: No, entry is free and the garden opens daily at 8am. It closes at 6pm from November to February, 8pm from March to May and September to October, and 9pm from June to August.
   - q: When is the quietest time to visit?
-    a: Weekdays are calm in the morning and evening (9am-11am and 8pm-9pm). On weekends, arrive before 2pm to beat the busiest stretch, which runs from 2pm to 7pm.
+    a: Weekdays are calm from 9am to 11am and, from June to August, from 8pm to 9pm. On weekends, arrive before 2pm, because the afternoon is the busiest stretch.
   - q: How long should I plan to spend there?
     a: 20-30 minutes for Jardin Royal alone, or 30-40 minutes if you extend the walk into the adjoining Grand Rond and Jardin des Plantes.
   - q: How do I get to Jardin Royal by metro?
@@ -86,7 +69,7 @@ faq:
     a: No café on site; pick up a picnic beforehand from a bakery or market stall along Rue Ozenne or Allées Jules Guesde and eat by the pond.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 Jardin Royal sits at the point where Rue Ozenne meets Allées Jules Guesde, on the southeastern edge of central Toulouse, and it's the oldest of the three connected gardens that spread out from here toward the Grand Rond. Laid out in the 1750s, it predates the more famous roundabout garden next door by over a century, and it still carries the formal bones of that era: symmetrical paths, mature trees planted for their rarity rather than their shade, and a central pond that anchors the whole layout.
 
@@ -106,9 +89,9 @@ If you only have time for one, Jardin Royal is the quietest and most formally la
 
 ## When to go
 
-The garden is open every day from 8am to 9pm, with no entry fee. On weekdays it stays relatively calm throughout the day, so there isn't a sharp rush hour to dodge. Weekends are a different pattern: mornings from 8am through midday are the easiest time to get the paths to yourself, but from 2pm to 7pm the garden fills up with families and picnickers, especially when the weather is good.
+The garden opens every day at 8am, with no entry fee. It closes at 6pm from November to February, 8pm from March to May and September to October, and 9pm from June to August. On weekdays it stays relatively calm throughout the day, so there isn't a sharp rush hour to dodge. Weekends are a different pattern: mornings from 8am through midday are the easiest time to get the paths to yourself, but from 2pm the garden fills up with families and picnickers, especially when the weather is good.
 
-If you're visiting on a Saturday or Sunday, aim to arrive before lunch. Coming after the weekend crowds have thinned out in the early evening, closer to 8pm before closing, is another workable window if mornings don't suit your schedule.
+If you're visiting on a Saturday or Sunday, aim to arrive before lunch. From June to August, coming after the weekend crowds have thinned out in the early evening, closer to 8pm, is another workable window if mornings don't suit your schedule.
 
 ## Picnicking and pond-watching
 
@@ -126,4 +109,4 @@ Because Jardin Royal opens directly onto the Grand Rond, there isn't a single ob
 
 This is a well-visited, well-reviewed park rather than a hidden corner of the city, so weekend afternoons mean shared space with joggers, cyclists on the outer paths, and families with strollers. Keep to the sides of the main paths if you're walking slowly or stopping to look at the trees, since cyclists do use the same routes.
 
-Dogs are a common sight on leashes, and locals treat the garden as a genuine daily-use space rather than just a sightseeing stop, so quiet consideration of shared benches and pond-side spots goes a long way, especially during the busier 2pm-7pm weekend window.
+Dogs are a common sight on leads, and locals use the garden every day, so be considerate when sharing benches and spots by the pond, especially on busy weekend afternoons.

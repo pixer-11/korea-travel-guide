@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: las-vegas-old-las-vegas-mormon-fort-state-historic-park
-srcHash: '9af81f17c79f'
+srcHash: '681eaf729226'
 title: 'Old Las Vegas Mormon Fort State Historic Park: guía de viaje'
 description: 'El Old Las Vegas Mormon Fort State Historic Park, en 500 E Washington Ave, justo al norte del centro, es la estructura no nativa más antigua de Nevada: un fragmento de muro de adobe de 1855 conservado dentro de un pequeño centro de visitantes y museo al aire libre. 4,6★ (850 reseñas). Qué dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Old Las Vegas Mormon Fort State Historic Park, en 500 E Washington Ave, justo al norte del centro, es la estructura no nativa más antigua de Nevada: un fragmento de muro de adobe de 1855 conservado dentro de un pequeño centro de visitantes y museo al aire libre. Calcula entre 45 minutos y una hora, ve un día de semana por la mañana antes de que apriete el calor del desierto, y combínalo con un paseo por el cercano Springs Preserve o por Fremont Street en el centro. Es un complemento sencillo y de bajo perfil para un viaje a Las Vegas, no un destino para pasar el día entero.'
+quickAnswer: 'El Old Las Vegas Mormon Fort State Historic Park, en 500 E Washington Ave, justo al norte del centro, es la estructura no nativa más antigua de Nevada: un fragmento de muro de adobe de 1855 conservado dentro de un pequeño centro de visitantes y museo al aire libre. Calcula entre 45 minutos y una hora, ve una mañana de martes a viernes antes de que apriete el calor del desierto y combina la visita con un paseo por el cercano Springs Preserve o por Fremont Street en el centro. Es un complemento sencillo y de bajo perfil para un viaje a Las Vegas, no un destino para pasar el día entero.'
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar el Old Las Vegas Mormon Fort?
     a: Entre 45 minutos y una hora es suficiente para ver las exposiciones del centro de visitantes y recorrer el pequeño patio exterior y el muro de adobe.
   - q: ¿Cómo llego desde el Strip de Las Vegas?
     a: Está a unos 10 minutos en coche o en servicio de transporte privado desde el Strip. Desde el centro o Fremont Street se llega fácilmente caminando entre 15 y 20 minutos, o con un breve trayecto en autobús por Las Vegas Boulevard.
   - q: ¿Cuál es el mejor momento del día y del año para visitarlo?
-    a: Las mañanas de los días de semana son las más tranquilas y agradables. Conviene visitarlo de octubre a abril, cuando las temperaturas son suaves, o llegar justo a la apertura en verano para evitar el calor de la tarde, que entre mayo y septiembre supera con regularidad los 38 °C (100 °F).
+    a: Las mañanas de martes a viernes son las más tranquilas y agradables. El parque abre de martes a sábado de 8am a 4:30pm, con última entrada a las 4pm, y cierra los domingos y lunes. Conviene visitarlo de octubre a abril, cuando las temperaturas son suaves, o llegar justo a la apertura en verano para evitar el calor de la tarde, que entre mayo y septiembre supera con regularidad los 38 °C (100 °F).
   - q: ¿Merece la pena visitarlo si no soy aficionado a la historia?
     a: 'Sí, aunque sea una visita breve: este es el lugar donde nació la propia Las Vegas, gracias al manantial artesiano que antes brotaba aquí, y las exposiciones explican esa historia con claridad en un espacio pequeño y fácil de asimilar incluso para el visitante ocasional.'
   - q: ¿Qué más hay cerca?
@@ -42,9 +42,9 @@ Como queda justo al norte del distrito de Fremont East, combina bien con un itin
 
 ## Cuándo ir
 
-Al tratarse de un lugar en gran parte al aire libre y con poca sombra, el momento del día importa más que en un museo cerrado. Lo ideal es acudir un día de semana por la mañana, especialmente entre octubre y abril, cuando las temperaturas en Las Vegas son suaves. Las mañanas de verano también funcionan, pero conviene llegar justo a la apertura, antes de que el patio se caliente, ya que entre mayo y septiembre las tardes suelen superar con facilidad los 38 °C (100 °F).
+Al tratarse de un lugar en gran parte al aire libre y con poca sombra, el momento del día importa más que en un museo cerrado. Lo ideal es acudir una mañana de martes a viernes, especialmente entre octubre y abril, cuando las temperaturas en Las Vegas son suaves. Las mañanas de verano también son una buena opción, pero conviene llegar justo a la apertura, antes de que el patio se caliente, ya que entre mayo y septiembre las temperaturas por la tarde suelen superar los 38 °C (100 °F).
 
-Al ser un parque histórico estatal y no una atracción del Strip, nunca alcanza las aglomeraciones de un casino o del Neon Museum, así que es poco probable que haya que hacer cola ante las exposiciones, sea cual sea la hora de la visita. Conviene confirmar el horario y el precio de entrada actuales en la web de los Nevada State Parks antes de ir, ya que pueden variar según la temporada.
+Al ser un parque histórico estatal y no una atracción del Strip, nunca alcanza las aglomeraciones de un casino o del Neon Museum, así que es poco probable que haya que hacer cola ante las exposiciones, sea cual sea la hora de la visita. El parque abre de martes a sábado de 8am a 4:30pm, con última entrada a las 4pm, y cierra los domingos y lunes.
 
 ## Cómo visitarlo como un local
 

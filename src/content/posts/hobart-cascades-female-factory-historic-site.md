@@ -1,6 +1,6 @@
 ---
 title: 'Cascades Female Factory Historic Site: Hobart Travel Guide'
-description: The Cascades Female Factory Historic Site in South Hobart is a World Heritage–listed former convict women's workhouse at 16 Degraves St, open daily 9:30am to 4:30pm. 4.4★ (1,666 reviews). What visitors say, hours, and tips.
+description: The Cascades Female Factory Historic Site in South Hobart is a World Heritage–listed former convict women's workhouse at 16 Degraves St, open 9:30am to 4:30pm. 4.4★ (1,666 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: hidden-gem
@@ -40,12 +40,12 @@ place:
 tags:
   - hobart
   - old quarter
-quickAnswer: The Cascades Female Factory Historic Site in South Hobart is a World Heritage–listed former convict women's workhouse at 16 Degraves St, open daily 9:30am to 4:30pm. Allow one to two hours for the walled yards, the exhibits and a dramatised tour, and walk out along the Hobart Rivulet track from the city centre.
+quickAnswer: The Cascades Female Factory Historic Site in South Hobart is a World Heritage–listed former convict women's workhouse at 16 Degraves St, open 9:30am to 4:30pm. Allow one to two hours for the walled yards, the exhibits and a dramatised tour, and walk out along the Hobart Rivulet track from the city centre.
 faq:
   - q: How do I get to the Cascades Female Factory from Hobart CBD?
     a: Walk the Hobart Rivulet track upstream from the city. It takes roughly 30 to 40 minutes on a gentle incline and ends near Degraves Street in South Hobart. Metro Tasmania buses also run along Macquarie Street towards South Hobart and the Cascade Brewery area.
   - q: What are the opening hours?
-    a: The site opens 9:30am to 4:30pm every day of the week. Arrive with enough time to see the yards before closing, especially if you have booked a tour.
+    a: The site opens from 9:30am to 4:30pm every day except Christmas Day. Arrive with enough time to see the yards before closing, especially if you have booked a tour.
   - q: How long should I spend there?
     a: An hour covers the yards and exhibits at your own pace. Allow up to two hours if you join a guided or dramatised tour.
   - q: Do I need to book a tour?
@@ -54,6 +54,7 @@ faq:
     a: The Cascade Brewery is a short walk up the road. Salamanca Place and Battery Point are back towards the city. Port Arthur, the related convict site on the Tasman Peninsula, makes a full-day trip from Hobart.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## High walls under the mountain
@@ -91,7 +92,7 @@ Metro Tasmania buses run from the city along Macquarie Street towards South Hoba
 
 Book the tours ahead. Times are set and groups are capped, so turning up and hoping can mean a long wait or a missed slot. Booking runs through the Port Arthur Historic Site Management Authority, which operates the site. Ticket prices are posted on its official website and at reception, and card payment is the norm in Tasmania.
 
-Go early in the day if you can. You get more time in the yards before the 4:30pm close, and a first tour leaves room to wander afterwards. Hours are the same every day of the week, 9:30am to 4:30pm.
+Go early in the day if you can. You get more time in the yards before the 4:30pm close, and a first tour leaves room to wander afterwards. The site opens from 9:30am to 4:30pm every day except Christmas Day.
 
 Treat it as a memorial as much as a museum. Many visitors are Tasmanians tracing a convict ancestor, and you may see someone standing over a name. Keep voices low and step around them. If you think you have a convict woman in your own family tree, ask at reception: researchers here know where the records live.
 

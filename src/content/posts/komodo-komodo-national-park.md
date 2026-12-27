@@ -68,12 +68,12 @@ faq:
   - q: Do I need a guide to see the Komodo dragons?
     a: Yes, licensed park rangers are mandatory for all dragon-viewing treks on both Komodo and Rinca islands, both for safety and conservation reasons.
   - q: What's the best way to get to the park?
-    a: Fly into Labuan Bajo on Flores from Bali or Jakarta, then join a boat tour or liveaboard departing from the town's harbor.
+    a: Fly into Labuan Bajo on Flores from Bali or Jakarta, then join a boat tour or liveaboard departing from the town's harbor. Book ahead, because the park admits at most 1,000 visitors a day.
   - q: Is Rinca or Komodo Island better for seeing dragons?
     a: Rinca is closer to Labuan Bajo and generally less crowded, while Komodo Island has a larger dragon population — many multi-day trips visit both.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -86,7 +86,7 @@ The park spans over 1,700 square kilometers of land and sea, so this isn't a qui
 
 Everyone starts in Labuan Bajo, the gateway town on Flores, reachable by direct flights from Bali or Jakarta. From the harbor, boats head out to the park's main islands (Komodo, Rinca, and Padar) usually as day trips or multi-day liveaboards.
 
-Rinca is closer and often less crowded than Komodo Island itself, though both host dragons. Most visitors book through a tour operator rather than arranging boats independently, since park permits and ranger guides are required by law.
+Rinca is closer and often less crowded than Komodo Island itself, though both host dragons. Most visitors book through a tour operator rather than arranging boats independently, since park permits and ranger guides are required by law. Since 1 April 2026 the park has let in no more than 1,000 visitors a day, so book well ahead and check that your operator has secured the permits.
 
 A day trip covering two or three islands typically runs 8-12 hours round trip by boat. If you want to add diving or Padar's famous viewpoint, a 2-3 day liveaboard makes far more sense than rushing it.
 
@@ -96,7 +96,7 @@ The dragons are the headline, but they're not the whole story. Rangers walk you 
 
 Beyond the dragons:
 
-- **Padar Island**, the three-bay viewpoint hike, roughly 20-30 minutes uphill, is the most photographed spot in the park
+- **Padar Island** has the park's most photographed spot, a three-bay viewpoint reached by a 20–30 minute uphill walk
 - **Pink Beach**, sand tinted rose-red from crushed red coral, with easy snorkeling right off shore
 - **Manta Point**, seasonal manta ray sightings, best arranged as an add-on dive stop
 - **Rinca Island**, a quieter dragon-viewing alternative to Komodo Island itself
@@ -105,7 +105,7 @@ Snorkeling and diving here rank among the best in Indonesia. Expect reef sharks,
 
 ## When to go
 
-The dry season, roughly April through December, is the reliable window, trails are passable and seas are calmer for boat crossings. January through March brings heavier rain and rougher water, which can cancel or delay boat departures.
+The dry season, roughly April through December, is the reliable window. Trails are passable and seas are calmer for boat crossings. January through March brings heavier rain and rougher water, which can cancel or delay boat departures.
 
 Weekends are the busiest stretch, especially from 9am to 7pm, when boat traffic into the park peaks. If your schedule allows a weekday visit, the calmest window tends to fall around 3pm-4pm, well after the morning tour rush has moved on.
 
@@ -117,10 +117,10 @@ This is a very-popular park, so the smart move is timing, not avoidance. Book yo
 
 A few practical habits that make the visit smoother:
 
-- Pay park entrance and guide fees in Indonesian rupiah, cash is still king on the boats and at ranger stations
+- Pay park entrance and guide fees in Indonesian rupiah. Cash is still king on the boats and at ranger stations
 - Tip your boat crew and ranger guide directly; it's expected and appreciated, though not obligatory
-- Wear closed shoes on Rinca and Komodo treks, flip-flops aren't allowed on dragon trails
+- Wear closed shoes on Rinca and Komodo treks because flip-flops aren't allowed on dragon trails
 - Keep at least 5 meters from any dragon at all times; rangers carry forked sticks for a reason
-- Skip the souvenir stalls' opening prices, light bargaining is normal and expected
+- Don't take the first offer at souvenir stalls. Light bargaining is normal and expected
 
 The mistake most first-timers make is booking only a single rushed day trip. Padar's viewpoint, Pink Beach, and a proper dragon trek genuinely need two days to enjoy without sprinting between boats.

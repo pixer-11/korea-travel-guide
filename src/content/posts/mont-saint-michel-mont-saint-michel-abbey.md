@@ -1,6 +1,6 @@
 ---
 title: 'Mont-Saint-Michel Abbey: Mont Saint-Michel Travel Guide'
-description: Mont-Saint-Michel Abbey is open daily 9am–6pm, and with well over 15,000 reviews it's one of the most-visited sights in France, so this is not a hidden gem, but a bucket-list stop worth timing carefully.
+description: Mont-Saint-Michel Abbey has seasonal hours, and with well over 15,000 reviews it's one of the most-visited sights in France, so this is not a hidden gem, but a bucket-list stop worth timing carefully.
 country: France
 region: Mont Saint-Michel
 category: hidden-gem
@@ -25,35 +25,24 @@ gallery:
 place:
   id: ChIJHdzEgyGpDkgR4cESJdSzFjU
   name: Mont-Saint-Michel Abbey
-  address: 'L''Abbaye, 50170 Le Mont-Saint-Michel, France'
+  address: L'Abbaye, 50170 Le Mont-Saint-Michel, France
   rating: 4.7
   userRatingsTotal: 16389
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3825442657234239969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3825442657234239969&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 48.6359569
   lng: -1.5117405
   phone: +33 2 33 89 80 00
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
     updated: 2026-08-18T00:00:00.000Z
     weekdayQuiet:
       - 9
-      - 17
     weekdayBusy:
       - 12
       - 13
       - 14
     weekendQuiet:
       - 9
-      - 17
     weekendBusy:
       - 11
       - 12
@@ -62,15 +51,16 @@ place:
       - 15
       - 16
     venueId: ven_556a467a53644a5345633452676b4470477967457a64484a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - mont saint-michel
   - hidden gem
-quickAnswer: 'Mont-Saint-Michel Abbey is open daily 9am–6pm, and with well over 15,000 reviews it''s one of the most-visited sights in France, so this is not a hidden gem, but a bucket-list stop worth timing carefully. Arrive right at 9am or after 4pm to dodge the 11am–5pm weekend crush, and budget two to three hours for the climb, cloister, and crypts. Wear real shoes: the cobbled Grande Rue and abbey stairs are steep, uneven, and unforgiving.'
+quickAnswer: 'Mont-Saint-Michel Abbey has seasonal hours, and with well over 15,000 reviews it''s one of the most-visited sights in France, so this is not a hidden gem, but a bucket-list stop worth timing carefully. The abbey opens from 9:30am to 6pm from September to April and from 9am to 7pm from May to August, with last admission an hour before closing. Arrive right at opening to dodge the 11am–5pm weekend crush, and budget two to three hours for the climb, cloister, and crypts. Wear real shoes: the cobbled Grande Rue and abbey stairs are steep, uneven, and unforgiving.'
 faq:
   - q: What are the Mont-Saint-Michel Abbey opening hours?
-    a: The abbey is open daily from 9am to 6pm, with no variation across the week. Confirm before you go in case of seasonal or holiday changes.
+    a: The abbey opens daily from 9:30am to 6pm from September to April and from 9am to 7pm from May to August. It closes on 1 January, 1 May and 25 December. Last admission is one hour before closing for individual visitors and 90 minutes before closing for groups with reservations.
   - q: When is the quietest time to visit?
-    a: Both weekdays and weekends are calmest right around opening at 9am or in the final hour or two before the 6pm close. On weekends, try to avoid 11am–5pm, when crowds peak.
+    a: Opening time is quietest on both weekdays and weekends. From May to August, the hour before last admission is also a good option. On weekends, try to avoid 11am–5pm, when crowds peak.
   - q: How long should I spend at the abbey?
     a: Plan on two to three hours to see the church, cloister, and crypts properly, plus extra time if you want to explore the village streets below.
   - q: How do I get to Mont Saint-Michel without a car?
@@ -79,7 +69,7 @@ faq:
     a: Yes, it's genuinely one of France's most significant sights, but go early or late in the day and book tickets ahead where possible to avoid the worst of the queues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -111,9 +101,9 @@ Plan for two to three hours to do the abbey properly, more if you linger in the 
 
 ## When to go
 
-The abbey keeps consistent hours all week, 9am to 6pm, so there's no day with a shorter window to plan around. That predictability makes timing purely about crowds, not access.
+The abbey opens daily from 9:30am to 6pm from September to April and from 9am to 7pm from May to August. It closes on 1 January, 1 May and 25 December. Last admission for individual visitors is at 5pm from September to April and 6pm from May to August.
 
-Weekends get busiest between 11am and 5pm. That's the stretch to avoid if you can. Both weekday and weekend visits are calmest right at opening or in the final couple of hours before closing.
+Weekends get busiest between 11am and 5pm. That's the stretch to avoid if you can. Both weekday and weekend visits are calmest right at opening or, from May to August, in the hour before last admission.
 
 Arriving by 9am also means cooler air and softer light for photos, before coach groups fill the Grande Rue. Check tide times before you go, too: the bay's famous tides can flood the causeway approach and dramatically change the view.
 
@@ -121,11 +111,11 @@ Arriving by 9am also means cooler air and softer light for photos, before coach 
 
 This is a heavily visited pilgrimage and tourist site, not a quiet find, so the smart move is beating the pattern rather than expecting solitude.
 
-- **Time it early or late.** Aim for the 9am opening or arrive after 4pm; both sit outside the 11am–5pm weekend peak.
+- **Time it early or late.** Aim for opening time or, from May to August, arrive between 5pm and 6pm to avoid the 11am–5pm weekend peak.
 - **Book ahead where you can.** Timed tickets or guided tours, when available, cut down time spent queuing at the entrance.
 - **Pay by card.** Most ticket counters and shops accept cards; carrying some cash covers smaller stalls in the village.
-- **Wear proper shoes.** The stairs inside the abbey and the cobblestones outside are steep and slick when wet, sandals are a mistake you'll regret by the second staircase.
+- **Wear proper shoes.** The stairs inside the abbey and the cobblestones outside are steep and slick when wet, so sandals are a mistake you'll regret by the second staircase.
 - **Skip the mid-Grande-Rue cafés.** Prices climb and quality drops the closer you get to the entrance; better food is usually a short walk into the village side streets or back on the mainland.
 - **Respect it as a working site of worship.** Parts of the abbey still hold religious significance. Keep voices down in the church and crypts.
 
-The single biggest mistake tourists make here is treating the Mont as a quick photo stop. Rushing the climb means missing the crypts and cloister. The parts that explain why this place has drawn visitors, and pilgrims, for over a thousand years.
+The single biggest mistake tourists make here is treating the Mont as a quick photo stop. Rushing the climb means missing the crypts and cloister. These are the parts that explain why this place has drawn visitors and pilgrims for over a thousand years.

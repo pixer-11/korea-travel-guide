@@ -20,26 +20,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/54890d60498e251fd2f6aa03"
 place:
-  id: "ChIJvfb5MchO1akRdsieOg01VH8"
-  name: "Wānaka Lavender Farm"
-  address: "36 Morris Road, Wanaka, Wānaka 9382, New Zealand"
+  id: ChIJvfb5MchO1akRdsieOg01VH8
+  name: Wānaka Lavender Farm
+  address: 36 Morris Road, Wanaka, Wānaka 9382, New Zealand
   rating: 4.6
   userRatingsTotal: 3012
-  googleMapsUrl: "https://maps.google.com/?cid=9175016671794874486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9175016671794874486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -44.703827
   lng: 169.187222
-  phone: "+64 3 443 6359"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +64 3 443 6359
   busyness:
-    updated: 2026-10-21
+    updated: 2026-10-21T00:00:00.000Z
     weekdayQuiet:
       - 10
       - 16
@@ -51,11 +43,12 @@ place:
       - 12
       - 13
       - 14
-    venueId: "ven_3848563130674f65697364526b61314f68634d356266764a496843"
+    venueId: ven_3848563130674f65697364526b61314f68634d356266764a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "wanaka"
   - "park"
-quickAnswer: Wānaka Lavender Farm is a working lavender farm at 36 Morris Road on the rural edge of Wanaka, New Zealand, with landscaped gardens, alpacas, a café and a shop selling lavender oil, honey and soaps. It is open 9am–5pm every day. It's calmest from 10am–11am and 4pm–5pm on weekdays, so try to avoid weekends between 12pm and 3pm.
+quickAnswer: Wānaka Lavender Farm is a working lavender farm at 36 Morris Road on the rural edge of Wanaka, New Zealand, with landscaped gardens, alpacas, a café and a shop selling lavender oil, honey and soaps. It opens daily from 9am to 5pm from September to May and from 10am to 5pm from June to August, except on Christmas Day. It's calmest from 10am–11am and 4pm–5pm on weekdays, so try to avoid weekends between 12pm and 3pm.
 faq:
   - q: When is the quietest time to visit Wānaka Lavender Farm?
     a: On weekdays it's calmest from 10am–11am and from 4pm–5pm. On weekends the quiet windows are 10am–12pm and 4pm–5pm. Try not to arrive between 12pm and 3pm on weekends, which is the busiest stretch.
@@ -66,9 +59,10 @@ faq:
   - q: How long should I spend there?
     a: Allow an hour to an hour and a half for the rows, gardens, alpacas, café and shop. Families who spend time with the animals often stay longer.
   - q: What are the opening hours?
-    a: It's open 9am–5pm every day. Hours can change through the year, so check the official website for the month you're visiting.
+    a: It's open daily from 9am to 5pm from September to May and from 10am to 5pm from June to August. The farm closes on 25 December each year.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Purple rows on Morris Road
@@ -118,7 +112,7 @@ Paying is easy. Cards and contactless are standard across New Zealand, and tippi
 
 ## Timing your visit around the crowds
 
-The farm is open 9am–5pm every day of the week. Gardens and farms often adjust their hours through the year, so check the official site for the month you're travelling.
+The farm is open daily from 9am to 5pm from September to May and from 10am to 5pm from June to August. It closes on Christmas Day.
 
 Foot-traffic data for the farm shows a clear pattern:
 

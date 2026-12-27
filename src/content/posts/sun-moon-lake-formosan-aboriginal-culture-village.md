@@ -25,11 +25,10 @@ gallery:
 place:
   id: ChIJB8caq4_WaDQRxkTmSZXEj1c
   name: Formosan Aboriginal Culture Village
-  address: '555, Taiwan, Nantou County, Yuchi Township, Dalin Village, 金天巷45號'
+  address: 555, Taiwan, Nantou County, Yuchi Township, Dalin Village, 金天巷45號
   rating: 4.4
   userRatingsTotal: 32860
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6309477748438353094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6309477748438353094&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 23.865327999999998
   lng: 120.94818699999999
@@ -46,7 +45,6 @@ place:
     updated: 2026-08-19T00:00:00.000Z
     weekdayQuiet:
       - 10
-      - 16
     weekendBusy:
       - 11
       - 12
@@ -58,7 +56,7 @@ place:
 tags:
   - sun moon lake
   - museum
-quickAnswer: Formosan Aboriginal Culture Village is a hillside theme park on Sun Moon Lake's southern shore combining a cable-car ride, indigenous dance performances, and rides. Give it 4-6 hours, take the Sun Moon Lake Ropeway up from the lakeside entrance unless you're arriving at opening, and check the performance schedule at the gate. Weekdays run calmest; weekends after 11am get busy, so arrive at opening.
+quickAnswer: Formosan Aboriginal Culture Village is a hillside theme park on Sun Moon Lake's southern shore combining a cable-car ride, indigenous dance performances, and rides. Give it 4-6 hours, take the Sun Moon Lake Ropeway up from the lakeside entrance unless you're arriving at opening or the ropeway is closed for maintenance, and check the performance schedule at the gate. Weekdays run calmest; weekends after 11am get busy, so arrive at opening.
 faq:
   - q: How do I get to Formosan Aboriginal Culture Village?
     a: Take the Sun Moon Lake Ropeway from the lakeside station near Ita Thao village. It's a scenic 10-minute cable car ride directly into the park. The ropeway normally runs from 10:30am to 4pm on weekdays and from 10am to 4:30pm on weekends and holidays. You can also drive or take a shuttle bus to the road entrance. Use this entrance on the first Wednesday of each month, when the ropeway normally closes for maintenance.
@@ -67,12 +65,12 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 10am and 4pm are consistently calmer. Weekends get busy after 11am and stay crowded until closing, so arrive right at the 9:30am opening, through the road entrance, if that's your only option.
   - q: What are the opening hours?
-    a: 9:30am–5pm Monday through Friday, and 9:30am–5:30pm on Saturday and Sunday. The ticket office normally stops selling at 3pm, and last admission is at 4pm. Confirm current hours on the official site before visiting, as schedules can shift seasonally.
+    a: 9:30am–5pm Monday through Friday, and 9:30am–5:30pm on Saturday and Sunday. The ticket office normally stops selling at 3pm, and last admission is at 4pm. On Lunar New Year's Eve, ticket sales stop at 2:30pm and the park closes at 3pm. Confirm current hours on the official site before visiting, as schedules can shift seasonally.
   - q: What shouldn't I miss inside the park?
     a: The live indigenous dance performances and the nine replica tribal dwellings along the walking trail are the highlights. Check the show schedule at the entrance so you don't miss a start time.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -85,7 +83,7 @@ It's a strange, layered place, part amusement park, part living museum of Taiwan
 
 Most visitors arrive by the Sun Moon Lake Ropeway, a 1.87km cable car that links the park's lakeside entrance near Ita Thao village to the hilltop culture area. The ride alone takes about 10 minutes each way and gives you a bird's-eye pass over the lake's turquoise water and forested hills.
 
-There's also a road entrance if you're driving or arrive by shuttle bus from Shuili or Ita Thao. Either way, budget the ropeway crossing as part of your visit, not just transport. It's one of the best views of Sun Moon Lake you'll get without hiking.
+There's also a road entrance if you're driving or arrive by shuttle bus from Shuili or Ita Thao. When the ropeway is running, allow time for the crossing as part of the visit itself. It's one of the best views of Sun Moon Lake you'll get without hiking.
 
 ## What to see and do
 
@@ -102,9 +100,9 @@ Plan on four to six hours to see performances, walk the village trail, and ride 
 
 ## When to go
 
-The park keeps steady hours: 9:30am to 5pm on weekdays, stretching to 5:30pm on Saturday and Sunday. The ticket office normally stops selling at 3pm, and last admission is at 4pm. Confirm hours on the official site before you go, since seasonal schedules do shift.
+The park normally opens from 9:30am to 5pm on weekdays, stretching to 5:30pm on Saturday and Sunday. The ticket office normally stops selling at 3pm, and last admission is at 4pm. On Lunar New Year's Eve, ticket sales stop at 2:30pm and the park closes at 3pm. Confirm hours on the official site before you go, since seasonal schedules do shift.
 
-Crowd data shows weekdays between 10am and 4pm stay noticeably calmer than weekends. If you can visit Tuesday through Friday, do it. You'll walk straight onto the ropeway instead of queuing, except on the first Wednesday of the month, when it normally closes for maintenance.
+Crowd data shows weekdays between 10am and 4pm stay noticeably calmer than weekends. If you can visit Tuesday through Friday, do it. You'll walk straight onto the ropeway instead of queuing. It normally starts at 10:30am on weekdays and closes for maintenance on the first Wednesday of the month, so use the road entrance that day.
 
 Weekends get busy fast after 11am and stay that way until closing. If a weekend visit is your only option, arrive right at the 9:30am opening to get an hour or two ahead of the crowds. Use the road entrance, since the ropeway only starts at 10am at weekends.
 
@@ -112,7 +110,7 @@ Weekends get busy fast after 11am and stay that way until closing. If a weekend 
 
 This is one of the most-visited attractions in the Sun Moon Lake region, so treat crowd-avoidance as your main strategy rather than hoping for a quiet corner. It draws heavy domestic and international tourist traffic. Don't expect a hidden-away spot.
 
-- Buy your ticket combo (park entry plus ropeway) at the lakeside ropeway station rather than waiting until you're inside
+- If you're arriving by ropeway, buy your combined park and ropeway ticket at the lakeside station
 - Head straight to the first indigenous performance of the day before the amphitheater fills. Showtimes are posted at the entrance and space fills quickly once tour buses arrive
 - Payment is by card or Taiwan's EasyCard/iPass transit cards at most kiosks, though carrying some cash helps at smaller food stalls
 - Wear proper shoes rather than sandals, as the hillside paths between zones involve a fair bit of climbing

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: nice-cascade-du-chateau
-srcHash: '1d794f71af19'
+srcHash: '3954ba316de2'
 title: 'Cascade du Château: Guía de viaje de Niza'
 description: La Cascade du Château es la cascada que se ve desde la Promenade des Anglais, cayendo por la ladera de la Colline du Château, la antigua colina del castillo de Niza.
-quickAnswer: La Cascade du Château es la cascada que se ve desde la Promenade des Anglais, cayendo por la ladera de la Colline du Château, la antigua colina del castillo de Niza. Abre todos los días de 8:30 a 20:00 y la entrada es gratuita; conviene ir a primera hora de la mañana o después de las 17:00, ya que la franja de 12:00 a 17:00 (especialmente los fines de semana) es la que atrae más gente. Calcula unos 20-30 minutos en la cascada, más una hora o dos si subes más adentro del parque para llegar a los miradores panorámicos sobre la Baie des Anges.
+quickAnswer: La Cascade du Château es la cascada que se ve desde la Promenade des Anglais, cayendo por la ladera de la Colline du Château, la antigua colina del castillo de Niza. La entrada es gratuita y abre todos los días a las 8:30. Cierra a las 20:00 de abril a septiembre y a las 18:00 en invierno. Conviene ir a primera hora de la mañana o, en los meses más cálidos, después de las 17:00, ya que la franja de 12:00 a 17:00 (especialmente los fines de semana) es la que atrae más gente. Calcula unos 20-30 minutos en la cascada, más una hora o dos si subes más adentro del parque para llegar a los miradores panorámicos sobre la Baie des Anges.
 faq:
   - q: ¿Cómo se llega a la Cascade du Château?
     a: Camina hasta el extremo este de la Promenade des Anglais o hasta la Rue Rossetti, en el Casco Antiguo, y toma el ascensor público gratuito cerca de la Tour Bellanda o las escaleras de piedra que suben por Castle Hill. Es una subida de unos 10-15 minutos a pie, o menos de un minuto en ascensor.
   - q: ¿Es gratis visitar la Cascade du Château?
     a: Sí, la cascada y el Parc de la Colline du Château que la rodea son un espacio público gratuito, sin ninguna tarifa de entrada.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque y la cascada abren todos los días de 8:30 a 20:00, sin variación a lo largo de la semana.
+    a: El parque y la cascada abren todos los días a las 8:30. Cierran a las 20:00 de abril a septiembre y a las 18:00 en invierno. En octubre, organiza la visita para salir antes de las 18:00.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
-    a: A primera hora de la mañana, justo a las 8:30 cuando abre, o después de las 17:00 son los momentos más tranquilos. Intenta evitar la franja de 12:00 a 17:00 los fines de semana, cuando el número de excursionistas de un día y grupos turísticos es mayor.
+    a: El momento más tranquilo es a primera hora de la mañana, justo cuando abre a las 8:30. De abril a septiembre también se está igual de tranquilo después de las 17:00. Intenta evitar la franja de 12:00 a 17:00 los fines de semana, cuando el número de excursionistas de un día y grupos turísticos es mayor.
   - q: ¿Cuánto tiempo debería planear?
     a: De 20 a 30 minutos en la cascada propiamente dicha, pero calcula una hora o dos si quieres explorar toda la explanada, el mirador, el cementerio y bajar caminando por el Casco Antiguo.
   - q: ¿Qué más hay cerca?
@@ -50,7 +50,7 @@ Visitar temprano también significa aire más fresco para la subida y una luz m�
 
 ## Cómo visitarla como un local
 
-Esta es una parada muy conocida en la lista de imprescindibles de Niza, no un rincón escondido, así que la estrategia inteligente es elegir bien el horario, no buscar el secretismo. Ve justo a la apertura, o pasa en las dos horas antes del cierre: compartirás el mirador con corredores y paseadores de perros en lugar de grupos turísticos. Usa calzado adecuado si vas por las escaleras; en algunos tramos la piedra es irregular y puede resultar resbaladiza después de la lluvia.
+Esta es una parada muy conocida en la lista de imprescindibles de Niza, no un rincón escondido, así que la estrategia inteligente es elegir bien el horario, no buscar el secretismo. Ve justo a la apertura o pasa durante la última hora antes del cierre: compartirás el mirador con corredores y paseadores de perros en lugar de grupos turísticos. Usa calzado adecuado si vas por las escaleras; en algunos tramos la piedra es irregular y puede resultar resbaladiza después de la lluvia.
 
 No hay nada que pagar ni que reservar —es un parque público, así que simplemente entras—, y el ascensor gratuito hace que no haya motivo para saltarte la colina aunque las escaleras te desanimen. Lleva agua en verano, ya que la sombra escasea cerca de la explanada superior. Los locales no tratan esto como un punto único, sino más bien como un recorrido circular: subir por una ruta, recorrer la explanada hasta el mirador y la cascada, bajar por la otra ruta, y terminar en Cours Saleya o en el puerto con un café.
 

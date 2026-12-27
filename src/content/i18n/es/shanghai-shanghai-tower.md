@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: shanghai-shanghai-tower
-srcHash: '3c5d1af6ae86'
+srcHash: '4d672c76284d'
 title: 'Shanghai Tower: Guía de viaje (4.6★)'
-description: El mirador de la Shanghai Tower (piso 118-119) abre a diario de 8:30 a 21:30 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. 4.6★ (3,383 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: El mirador de la Shanghai Tower (piso 118-119) abre a diario de 8:30 a 21:30 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. Reserva entradas con horario fijo en línea con antelación, toma la línea 2 del metro hasta la estación Lujiazui, y calcula unas dos horas en total, incluyendo el control de seguridad y el trayecto en el ascensor de dos pisos.
+description: El mirador de la Shanghai Tower (pisos 118-119) abre a diario de 8:30 a 22:00 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. 4.6★ (3,383 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: El mirador de la Shanghai Tower (pisos 118-119) abre a diario de 8:30 a 22:00 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. Reserva entradas con horario fijo en línea con antelación, toma la línea 2 del metro hasta la estación Lujiazui, y calcula unas dos horas en total, incluyendo el control de seguridad y el trayecto en el ascensor de dos pisos.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: El mirador de la Shanghai Tower abre a diario de 8:30 a 21:30, sin variación durante la semana.
+    a: El mirador de la Shanghai Tower abre a diario de 8:30 a 22:00, con último acceso a las 21:00.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Tanto entre semana como en fin de semana, el momento más tranquilo es entre las 8:30 y las 9:30, justo después de la apertura. Llega en ese horario para evitar las colas en los ascensores y en el mirador.
   - q: ¿Cómo llego en metro?
@@ -22,7 +22,7 @@ faq:
 
 Con 632 metros de altura, la Shanghai Tower es el edificio más alto de China y la segunda estructura habitable más alta del planeta, y esa escala se siente desde el momento en que te plantas en su base e intentas encontrar la cima con el cuello estirado hacia atrás. La fachada de vidrio, que se retuerce en nueve zonas cilíndricas apiladas y rotadas a medida que asciende, fue diseñada específicamente para reducir la carga del viento en una torre megaalta, y desde la calle no parece tanto un muro de cristal como un sacacorchos de luz a cámara lenta.
 
-En su interior, el edificio alberga dos miradores, restaurantes, un hotel boutique que ocupa los pisos superiores y un atrio acondicionado que los promotores describen como el "más alto del mundo" en su tipo. Al otro lado del agua se despliega el horizonte más antiguo de Lujiazui —las esferas rosadas de la Oriental Pearl Tower, el Shanghai World Financial Center con forma de abrebotellas—, así que la vista no trata solo de altura, sino de contemplar en un solo encuadre toda la ambición vertical de Shanghái.
+En su interior, el edificio alberga dos miradores, restaurantes, un hotel boutique que ocupa los pisos superiores y un atrio acondicionado que los promotores describen como el "más alto del mundo" en su tipo. Muy cerca se alzan las torres más antiguas de Lujiazui —la Oriental Pearl Tower con sus esferas rosadas y el Shanghai World Financial Center con forma de abrebotellas—, así que el atractivo de las vistas va más allá de la altura. En un solo encuadre puedes contemplar toda la ambición vertical de Shanghái.
 
 ## Cómo llegar
 
@@ -38,7 +38,7 @@ En un día despejado se distingue el frente ribereño de la época colonial del 
 
 ## Cuándo ir
 
-La torre abre a diario, así que no hay ningún truco de madrugada o de última hora para ganar tiempo extra; conviene comprobar el horario vigente antes de ir. Si quieres tener el mirador casi para ti solo, llega justo a la apertura, cuando las multitudes suelen ser más reducidas. Evita presentarte entre las 19:00 y las 21:00 los fines de semana, cuando el mirador se llena más rápido porque los visitantes buscan el horizonte nocturno iluminado; una vista realmente buena, pero que compartirás con mucha gente.
+La torre abre a diario, así que no hay ningún truco de madrugada o de última hora para ganar tiempo extra. El último acceso es a las 21:00, una hora antes del cierre. Si quieres tener el mirador casi para ti solo, llega justo a la apertura, cuando las multitudes suelen ser más reducidas. Evita presentarte entre las 19:00 y las 21:00 los fines de semana, cuando el mirador se llena más rápido porque los visitantes buscan el horizonte nocturno iluminado; una vista realmente buena, pero que compartirás con mucha gente.
 
 Una visita a última hora de la tarde, calculada para ver la transición de la luz del día a las luces nocturnas de la ciudad, es un punto intermedio razonable si no puedes ir en el primer horario.
 

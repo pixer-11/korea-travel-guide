@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kobe-kobe-port-tower
-srcHash: '9c1d1876d897'
+srcHash: '0c2b9754cd5c'
 title: 'Kobe Port Tower: Guía de viaje (4.2★)'
 description: 'Kobe Port Tower es el emblemático edificio rojo con forma de reloj de arena en Naka Pier, dentro del Meriken Park de Kobe, abierto todos los días de 9:00 a 23:00 con un mirador a unos 90-100 m de altura. 4.2★ (12,343 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Kobe Port Tower es el emblemático edificio rojo con forma de reloj de arena en Naka Pier, dentro del Meriken Park de Kobe, abierto todos los días de 9:00 a 23:00 con un mirador a unos 90-100 m de altura. Es más concurrida entre las 11:00 y las 20:00 los fines de semana, así que lo ideal es visitarla por la mañana justo tras la apertura o después del anochecer para ver el perfil urbano iluminado. Dedícale entre 45 y 60 minutos, y luego camina por el paseo marítimo hasta el Kobe Maritime Museum, justo al lado.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: Kobe Port Tower abre todos los días de 9:00 a 23:00, sin días de cierre indicados; conviene comprobar las fuentes oficiales antes de una visita especial por si hay cierres por mantenimiento.
+    a: Kobe Port Tower abre todos los días de 9:00 a 23:00, con última entrada a las 22:30. Si la visita es para una ocasión especial, conviene consultar antes la web oficial por si hay trabajos de mantenimiento o eventos privados.
   - q: ¿Cuál es el momento con menos gente para visitarla?
     a: Las mañanas, tanto en días laborables como en fin de semana, justo después de la apertura a las 9:00, son las más tranquilas. Los fines de semana se llena entre las 11:00 y las 20:00, así que conviene evitar esa franja si no te gustan las aglomeraciones.
   - q: ¿Cómo llego en tren?
@@ -26,7 +26,7 @@ De cerca, la estructura parece casi imposiblemente esbelta para su altura. El en
 
 La torre se encuentra en el Meriken Park, a poca distancia a pie del distrito frente al mar de Kobe.
 
-- Estación más cercana: línea JR Kobe hasta la estación de Motomachi, y luego unos 15 minutos caminando hacia el sur, en dirección al puerto
+- En JR: toma la línea Kobe hasta la estación de Motomachi y luego camina unos 15 minutos hacia el sur, en dirección al puerto
 - Alternativa: línea Kaigan del metro municipal de Kobe hasta la estación de Minato-motomachi, más cerca, a unos 5-8 minutos a pie
 - Busca el techo blanco con forma de vela del Kobe Maritime Museum: la torre está justo a su lado
 
@@ -42,7 +42,7 @@ La torre luce mejor en dos ambientes muy distintos. De día, el tráfico portuar
 
 ## Cuándo ir
 
-La torre funciona de 9:00 a 23:00 todos los días de la semana, así que no hay un cierre temprano que deba condicionar la planificación.
+La torre abre de 9:00 a 23:00 todos los días de la semana, con última entrada a las 22:30.
 
 Los datos de afluencia muestran que los fines de semana la mayor concurrencia se da entre las 11:00 y las 20:00, justamente el tramo que conviene evitar si se busca algo de espacio junto a las barandillas. Tanto en días laborables como en fin de semana, las mañanas justo a la apertura son notablemente más tranquilas.
 

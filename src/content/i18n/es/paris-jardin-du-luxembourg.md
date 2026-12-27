@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: paris-jardin-du-luxembourg
-srcHash: 'c038f5f28815'
+srcHash: '65e1094c5d13'
 title: 'Jardin du Luxembourg: guía de viaje de París (4,7★)'
-description: 'El Jardín de Luxemburgo se encuentra en el distrito 6 de París, entre Saint-Germain-des-Prés y el Barrio Latino, y abre a diario de 7:30 a 21:30 en verano. 4,7★ (131.025 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Jardín de Luxemburgo se encuentra en el distrito 6 de París, entre Saint-Germain-des-Prés y el Barrio Latino, y abre a diario de 7:30 a 21:30 en verano, según la época del año. Es uno de los jardines más visitados de la ciudad, así que conviene ir a primera hora de la mañana si se quiere disfrutar a solas de los caminos de grava y del estanque octogonal. Para un simple paseo basta con una hora; para reservar una silla verde y quedarse un buen rato, mejor calcular medio día.
+description: 'El Jardín de Luxemburgo se encuentra en el distrito 6 de París, entre Saint-Germain-des-Prés y el Barrio Latino, y abre a diario entre las 7:30 y las 8:15, según la época del año. 4,7★ (131.025 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Jardín de Luxemburgo se encuentra en el distrito 6 de París, entre Saint-Germain-des-Prés y el Barrio Latino, y abre a diario entre las 7:30 y las 8:15, según la época del año. En diciembre cierra a las 16:30 y en la segunda quincena de junio puede permanecer abierto hasta las 21:30. Es uno de los jardines más visitados de la ciudad, así que conviene ir a primera hora de la mañana si se quiere disfrutar a solas de los caminos de grava y del estanque octogonal. Para un simple paseo basta con una hora; para reservar una silla verde y quedarse un buen rato, mejor calcular medio día.
 faq:
   - q: ¿Cómo se llega al Jardin du Luxembourg?
     a: La parada más cercana es la estación de Luxembourg, en la línea RER B, justo en la entrada de la Rue de Médicis. Varias estaciones de metro, entre ellas Saint-Sulpice (línea 4) y Odéon (líneas 4 y 10), quedan a 5-10 minutos a pie.
   - q: ¿Es gratuita la entrada al Jardin du Luxembourg?
     a: Sí, el jardín en sí es gratuito y está abierto al público todos los días. Algunas atracciones concretas dentro del recinto, como alquilar un barquito de juguete para el estanque o entrar al teatro de marionetas, tienen un pequeño coste aparte.
   - q: ¿A qué hora abre y cierra el jardín?
-    a: 'Abre todos los días a las 7:30. La hora de cierre varía según la temporada: entre las 21:15 y las 21:30 los días laborables de verano, y algo antes, hacia las 21:15, los lunes, viernes y fines de semana.'
+    a: El jardín abre todos los días a las 7:30 de marzo a septiembre, entre las 7:45 y las 8:00 en octubre y febrero, a las 8:00 en noviembre y a las 8:15 en diciembre y enero. La hora de cierre cambia aproximadamente cada dos semanas, desde las 16:30 en diciembre hasta las 21:30 en la segunda quincena de junio, así que conviene consultar en la web oficial el horario correspondiente a la fecha de la visita.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Conviene ir justo a la apertura, sobre las 7:30, antes de que lleguen los grupos turísticos y el público de fin de semana. Se trata de un jardín muy popular, así que las tardes, sobre todo los fines de semana soleados, se llenan rápidamente.
+    a: Conviene ir justo a la apertura, entre las 7:30 y las 8:15 según la época del año, antes de que lleguen los grupos turísticos y el público de fin de semana. Se trata de un jardín muy popular, así que las tardes, sobre todo los fines de semana soleados, se llenan rápidamente.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Un recorrido a pie que pase por las principales estatuas, el Grand Bassin y la Fuente de Médici lleva aproximadamente una hora. Si se lleva un libro o se ocupa una silla verde, es fácil pasar allí medio día.
 ---
@@ -30,7 +30,7 @@ El jardín tiene varias entradas con verja, y la que se elija condiciona la prim
 - La **Rue de Vaugirard**, en el lado norte, bordea el propio Palacio.
 - Las entradas del **Boulevard Saint-Michel** son las más cómodas si se llega caminando desde la Sorbona o el Panteón.
 
-Todas las verjas abren y cierran con el mismo horario que el jardín, aproximadamente de 7:30 a entre las 21:15 y las 21:30 según la temporada, y a la hora de cierre los guardias recorren el recinto haciendo sonar silbatos, así que conviene no apurar el tiempo.
+Todas las verjas siguen el mismo horario que el jardín, que abre entre las 7:30 y las 8:15 y cierra entre las 16:30 y las 21:30, según la fecha. A la hora de cierre los guardias recorren el recinto haciendo sonar silbatos, así que conviene no apurar el tiempo.
 
 ## Qué hay realmente dentro
 
@@ -52,7 +52,7 @@ El sello distintivo del parque son sus sillas metálicas verdes, repartidas sin 
 
 Como el Jardin du Luxembourg recibe una gran afluencia de visitantes durante todo el año, en particular las tardes de fin de semana y cualquier día soleado, aquí el momento de la visita importa más que en otros parques parisinos más tranquilos.
 
-Si se llega a la apertura, o casi, a las 7:30, apenas se comparten los caminos con corredores y con vecinos que practican taichí cerca del huerto. Hacia el mediodía, sobre todo los sábados y domingos, las alamedas principales y las sillas en torno al estanque se llenan rápidamente. Si solo se puede visitar por la tarde, los caminos del lado norte, cerca de la Rue de Vaugirard, suelen estar menos concurridos que la zona del Bassin.
+Si se llega a la hora de apertura o poco después, se comparten los caminos casi exclusivamente con corredores y con vecinos que practican taichí cerca del huerto. Hacia el mediodía, sobre todo los sábados y domingos, las alamedas principales y las sillas en torno al estanque se llenan rápidamente. Si solo se puede visitar por la tarde, los caminos del lado norte, cerca de la Rue de Vaugirard, suelen estar menos concurridos que la zona del Bassin.
 
 ## Comer y descansar sin salir del jardín
 

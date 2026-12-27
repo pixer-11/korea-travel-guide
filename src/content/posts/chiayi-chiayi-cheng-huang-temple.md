@@ -1,6 +1,6 @@
 ---
 title: 'Chiayi Cheng Huang Temple: Travel Guide (4.7★)'
-description: Chiayi Cheng Huang Temple, a nationally recognized historic shrine on Wufeng North Road in Chiayi City's East District, is open daily from 7am to 9pm and free to enter. 4.7★ (2,959 reviews). What visitors say, hours, and tips.
+description: Chiayi Cheng Huang Temple, a nationally recognized historic shrine on Wufeng North Road in Chiayi City's East District, is open daily from 6am to 10pm and free to enter. 4.7★ (2,959 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: attraction
@@ -24,23 +24,14 @@ heroImage:
 place:
   id: ChIJ1RbduzaUbjQR5Oqsq4Msa0Q
   name: Chiayi Cheng Huang Temple
-  address: 'No. 168號, Wufeng N Rd, Minzu Village, East District, Chiayi City, Taiwan 600'
+  address: No. 168號, Wufeng N Rd, Minzu Village, East District, Chiayi City, Taiwan 600
   rating: 4.7
   userRatingsTotal: 2959
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4930083161119714020&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4930083161119714020&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 23.4783248
   lng: 120.45357189999999
   phone: +886 5 222 4116
-  openingHours:
-    - 'Monday: 7:00 AM – 9:00 PM'
-    - 'Tuesday: 7:00 AM – 9:00 PM'
-    - 'Wednesday: 7:00 AM – 9:00 PM'
-    - 'Thursday: 7:00 AM – 9:00 PM'
-    - 'Friday: 7:00 AM – 9:00 PM'
-    - 'Saturday: 7:00 AM – 9:00 PM'
-    - 'Sunday: 7:00 AM – 9:00 PM'
   busyness:
     updated: 2026-09-03T00:00:00.000Z
     weekdayQuiet:
@@ -59,38 +50,33 @@ place:
       - 15
       - 16
     venueId: ven_513061734d347173714f3552516a6255617a75646252314a496843
+  openingHours:
+    - 'Monday: 6:00 AM – 10:00 PM'
+    - 'Tuesday: 6:00 AM – 10:00 PM'
+    - 'Wednesday: 6:00 AM – 10:00 PM'
+    - 'Thursday: 6:00 AM – 10:00 PM'
+    - 'Friday: 6:00 AM – 10:00 PM'
+    - 'Saturday: 6:00 AM – 10:00 PM'
+    - 'Sunday: 6:00 AM – 10:00 PM'
+  hoursSource: https://media.taiwan.net.tw/en-us/portal/travel/details/attraction_376600000a_000053
 tags:
   - chiayi
   - historic site
-quickAnswer: >-
-  Chiayi Cheng Huang Temple, a nationally recognized historic shrine on Wufeng
-  North Road in Chiayi City's East District, is open daily from 7am to 9pm and
-  free to enter. It's calmest on weekday mornings between 7am and 9am; weekends
-  stay busy from 9am to 5pm. Give it 30-45 minutes, longer if you want to study
-  the carvings.
+quickAnswer: Chiayi Cheng Huang Temple, a nationally recognized historic shrine on Wufeng North Road in Chiayi City's East District, is open daily from 6am to 10pm and free to enter. It's calmest on weekday mornings between 7am and 9am; weekends stay busy from 9am to 5pm. Give it 30-45 minutes, longer if you want to study the carvings.
 faq:
   - q: What are the opening hours for Chiayi Cheng Huang Temple?
-    a: 'It''s open every day from 7am to 9pm, with no weekly closing day.'
+    a: It's open every day from 6am to 10pm, with no weekly closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 7am and 9am are calmest. Weekends stay busy from
-      about 9am to 5pm, so aim outside that window if you want fewer crowds.
+    a: Weekday mornings between 7am and 9am are calmest. Weekends stay busy from about 9am to 5pm, so aim outside that window if you want fewer crowds.
   - q: Is there an entrance fee?
-    a: >-
-      No, entry is free, though donations for incense are customary if you plan
-      to make an offering.
+    a: No, entry is free, though donations for incense are customary if you plan to make an offering.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 30-45 minutes; allow closer to an hour if you want to
-      study the roof carvings and ceiling in detail.
+    a: Most visitors spend 30-45 minutes; allow closer to an hour if you want to study the roof carvings and ceiling in detail.
   - q: How do I get to the temple from Chiayi Train Station?
-    a: >-
-      It's about a 15-20 minute walk from the station, or a short taxi ride, and
-      can easily be combined with the Chiayi Confucius Temple and Hinoki Village
-      nearby.
+    a: It's about a 15-20 minute walk from the station, or a short taxi ride, and can easily be combined with the Chiayi Confucius Temple and Hinoki Village nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-28'
 ---
 Cheng Huang Temple sits mid-block on Wufeng North Road, its blackened incense-smoked beams and layered rooflines making it easy to spot even among Chiayi's dense shophouse streets. This is a City God temple, one of Taiwan's most architecturally important, and the soot-darkened wood alone tells you how long incense has been burning here.
 
@@ -115,7 +101,7 @@ A quick walk-through can cover the main halls in a fairly short visit, but if yo
 
 ## When to go
 
-The temple is open every day of the week from 7am to 9pm, so there's no day to route around. Weekday mornings between 7am and 9am are the quietest stretch, with far fewer worshippers and tour groups underfoot.
+The temple is open every day of the week from 6am to 10pm, so there's no day to route around. Weekday mornings between 7am and 9am are the quietest stretch, with far fewer worshippers and tour groups underfoot.
 
 Weekends are a different story: crowds build steadily from around 9am and stay heavy until roughly 5pm, so if you're aiming for photos of the altar or ceiling without people in frame, an early weekend visit or any weekday morning works best. Evenings after the dinner hour tend to thin out again, letting the smoke-hazed lighting do more of the atmospheric work.
 

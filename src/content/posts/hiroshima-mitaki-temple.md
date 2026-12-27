@@ -20,11 +20,10 @@ gallery:
 place:
   id: ChIJyyk7L4mYWjURZnuahBFJY_M
   name: Mitaki Temple
-  address: '411 Mitakiyama, Nishi Ward, Hiroshima, 733-0805, Japan'
+  address: 411 Mitakiyama, Nishi Ward, Hiroshima, 733-0805, Japan
   rating: 4.6
   userRatingsTotal: 1325
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17537941713498831718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17537941713498831718&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.4201433
   lng: 132.43840889999998
@@ -45,32 +44,25 @@ place:
       - 15
     venueId: ven_4d5f594a46426861756e5a52556a57596d344c376b79794a496843
   phone: +81 82-237-0811
-  openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - hiroshima
   - historic site
-quickAnswer: Mitaki Temple (Mitaki-ji) is a wooded, waterfall-fed Shingon Buddhist temple tucked into a ravine above Mitaki Station, about 10 minutes by JR train from Hiroshima Station — a quiet counterpoint to the Peace Memorial Park. Budget 45–75 minutes to walk the mossy stone paths past three waterfalls, a three-story pagoda, and hundreds of weathered Jizo statues. It's open 8am–5pm and stays calm on most weekdays, but it can fill up between 9am and 4pm on Saturdays and Sundays, so an early or late visit is your best bet.
+quickAnswer: Mitaki Temple (Mitaki-ji) is a wooded, waterfall-fed Shingon Buddhist temple tucked into a ravine above Mitaki Station, about 10 minutes by JR train from Hiroshima Station — a quiet counterpoint to the Peace Memorial Park. Budget 45–75 minutes to walk the mossy stone paths past three waterfalls, a three-story pagoda, and hundreds of weathered Jizo statues. It's open from 8am to 5:30pm from February to November and from 8am to 5pm in December and January. It stays calm on most weekdays, but it can fill up between 9am and 4pm on Saturdays and Sundays, so an early or late visit is your best bet.
 faq:
   - q: How do I get to Mitaki Temple from Hiroshima Station?
     a: Take the JR Kabe Line to Mitaki Station (about 10 minutes), then walk uphill roughly 15-20 minutes following signage to the temple entrance.
   - q: How long should I plan to spend there?
     a: Most visitors spend 45 minutes to just over an hour walking the main paths; add extra time to reach the upper waterfalls, which see fewer visitors.
   - q: When is the quietest time to visit?
-    a: On weekdays it stays calm all day, most of all right at 8am and after 4pm. On Saturday and Sunday come at 8am, because 9am to 4pm is the busiest stretch.
+    a: The temple opens from 8am to 5:30pm from February to November and from 8am to 5pm in December and January. On weekdays it stays calm all day, most of all right at 8am and after 4pm. On Saturday and Sunday come at 8am, because 9am to 4pm is the busiest stretch.
   - q: Is there an entrance fee?
     a: There's no formal ticket booth; a small donation at the entrance box is customary, so it's worth carrying some cash.
   - q: What's the best time of year to visit?
     a: Mid-November to early December for fall foliage around the pagoda and waterfalls; spring offers fresh greenery and light cherry blossoms near the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Mitaki Temple is worth the detour

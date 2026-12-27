@@ -20,34 +20,23 @@ gallery:
 place:
   id: ChIJ83lq-MBgDDURc64bn4fHZe8
   name: Hallim Park
-  address: '300 Hallim-ro, Hallim-eup, Cheju, Jeju-do, South Korea'
+  address: 300 Hallim-ro, Hallim-eup, Cheju, Jeju-do, South Korea
   rating: 4.4
   userRatingsTotal: 6252
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17250413333016456819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17250413333016456819&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 33.3895279
   lng: 126.23928839999998
   phone: +82 64-796-0001
-  openingHours:
-    - 'Monday: 9:00 AM – 6:30 PM'
-    - 'Tuesday: 9:00 AM – 6:30 PM'
-    - 'Wednesday: 9:00 AM – 6:30 PM'
-    - 'Thursday: 9:00 AM – 6:30 PM'
-    - 'Friday: 9:00 AM – 6:30 PM'
-    - 'Saturday: 9:00 AM – 6:30 PM'
-    - 'Sunday: 9:00 AM – 6:30 PM'
   busyness:
     updated: 2026-08-09T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
-      - 17
     weekdayBusy:
       - 14
     weekendQuiet:
       - 9
-      - 17
     weekendBusy:
       - 12
       - 13
@@ -55,24 +44,25 @@ place:
       - 15
       - 16
     venueId: ven_38655a4866346e623436635255444467424d2d716c33384a496843
+  hoursOmitted: Ticket sales end at different times by season, see the guide
 tags:
   - jeju
   - park
-quickAnswer: Hallim Park on Jeju's west coast packs two lava caves, subtropical gardens, a small zoo and a folk village into one walkable site. Plan on 2 to 3 hours. It's open daily 9am–6:30pm, and the calmest visit is a weekday morning, since weekend crowds build steadily from noon to 5pm. Buy tickets at the gate and wear shoes you don't mind scuffing on cave rock.
+quickAnswer: Hallim Park on Jeju's west coast packs two lava caves, subtropical gardens, a small zoo and a folk village into one walkable site. Plan on 2 to 3 hours. Tickets go on sale daily at 9am, with sales ending at 4:30pm from November to February, 5:30pm from March to May and in September and October, and 6pm from June to August. The calmest visit is a weekday morning, since weekend crowds build steadily from noon to 5pm. Buy tickets at the gate and wear shoes you don't mind scuffing on cave rock.
 faq:
   - q: How long should I spend at Hallim Park?
     a: Plan for 2 to 3 hours to comfortably cover both lava caves, the gardens, folk village and zoo without rushing.
   - q: What are the opening hours?
-    a: Hallim Park is open daily from 9:00 AM to 6:30 PM, with no listed closed days — always confirm on the day if you're visiting a public holiday.
+    a: Hallim Park opens daily at 9am throughout the year. Ticket sales end at 4:30pm from November to February, 5:30pm from March to May and in September and October, and 6pm from June to August.
   - q: When is the quietest time to visit?
-    a: Weekdays stay calm 9am–11am and 5pm–6pm. On weekends, try to arrive right at 9am, since crowds build steadily from noon to 5pm.
+    a: Weekdays stay calm from 9am to 11am, and from June to August you can also arrive at 5pm for a quieter visit. On weekends, try to arrive right at 9am, since crowds build steadily from noon to 5pm.
   - q: How do I get to Hallim Park without a car?
     a: Intercity buses from Jeju City's bus terminal stop near the entrance, but service is infrequent. A rental car or taxi is the more reliable option for most visitors.
   - q: What's nearby if I want to make a half-day of it?
     a: Hyeopjae and Geumneung beaches are about five minutes away by car, making an easy pairing for a coastal half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2026-12-28'
 ---
 
 ## Why Hallim Park is worth the drive
@@ -99,9 +89,9 @@ Hallim Park sits at 300 Hallim-ro, Hallim-eup, on Jeju's northwest coast, about 
 
 ## When to go
 
-The park runs 9am to 6:30pm every day of the week, with no listed closures. Give yourself 2 to 3 hours to cover the caves, gardens and village without feeling rushed.
+The park opens daily at 9am throughout the year. Ticket sales end at 4:30pm from November to February, 5:30pm from March to May and in September and October, and 6pm from June to August. Give yourself 2 to 3 hours to cover the caves, gardens and village without feeling rushed.
 
-Weekday mornings and late afternoons both stay comparatively calm, since the quiet windows run 9am–11am and 5pm–6pm. Weekends are a different story, traffic through the park builds steadily from noon and stays heavy until around 5pm.
+Weekday mornings stay comparatively calm from 9am to 11am, and from June to August a 5pm arrival also works for a quieter visit. Weekends are a different story. Traffic through the park builds steadily from noon and stays heavy until around 5pm.
 
 If you're set on a weekend visit, arrive right at 9am to walk the caves before the tour groups catch up.
 
@@ -109,11 +99,11 @@ If you're set on a weekend visit, arrive right at 9am to walk the caves before t
 
 Hallim Park is genuinely popular. This isn't an under-the-radar stop, and tour buses know it well. Plan around the crowd rather than hoping to dodge it entirely.
 
-- **Best timing:** go on a weekday, any time between opening and closing. If weekend is your only option, be at the gate by 9am.
+- **Best timing:** go on a weekday between 9am and 11am. If the weekend is your only option, be at the gate by 9am.
 - **Avoid:** weekend midday through late afternoon, when the caves and garden paths bottleneck with groups.
 - **Tickets:** bought on-site at the entrance booth; card and cash are both accepted, so don't worry about carrying exact change.
 - **Cave prep:** the tubes are uneven and slightly damp underfoot. Flat, closed-toe shoes matter more here than anywhere else in the park.
-- **Pace:** most visitors walk the loop caves-first, then gardens, then folk village, going against that flow can mean quieter photos even at busier times.
+- **Pace:** most visitors start with the caves, then visit the gardens and the folk village. Going against that flow can mean quieter photos even at busier times.
 - **Common mistake:** treating this as a quick 45-minute stop. Between the two caves alone you'll want closer to an hour, so budget the full 2–3 hours rather than squeezing it between other stops.
 
 ## Nearby to combine

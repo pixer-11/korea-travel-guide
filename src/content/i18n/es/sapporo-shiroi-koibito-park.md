@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-shiroi-koibito-park
-srcHash: 'e5eb2a6da7c3'
+srcHash: '06b3c23f9021'
 title: 'Shiroi Koibito Park: Guía de viaje de Sapporo'
 description: Shiroi Koibito Park es un peculiar museo y fábrica temática de chocolate a cargo del confitero Ishiya, ubicado en Nishi Ward, en el extremo occidental de Sapporo.
 quickAnswer: Shiroi Koibito Park es un peculiar museo y fábrica temática de chocolate a cargo del confitero Ishiya, ubicado en Nishi Ward, en el extremo occidental de Sapporo. Toma la línea de metro Tozai hasta la estación Miyanosawa (Miyanosawa Station), y luego un breve trayecto en autobús o una caminata de 15 minutos; calcula entre 1,5 y 2 horas para recorrer las exhibiciones, ver cómo se elaboran las galletas y comprar en la panadería del lugar. Es mejor combinarlo con un itinerario de medio día por el oeste de Sapporo que visitarlo como una excursión aparte.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: Sí, el museo y el recorrido por la fábrica requieren entrada paga (las zonas del jardín y la tienda por lo general son de acceso gratuito), pero conviene revisar el sitio oficial de Ishiya para conocer los precios vigentes antes de ir, ya que cambian periódicamente.
   - q: ¿Cuál es la mejor época del año para visitarlo?
-    a: El invierno le da a los edificios de estilo Tudor un aspecto nevado y festivo que va muy bien con la identidad de Sapporo, mientras que junio y julio son ideales para ver el jardín de rosas en plena floración.
+    a: El invierno les da a los edificios de estilo Tudor un aspecto nevado y festivo que va muy bien con la identidad de Sapporo, mientras que junio y julio son ideales para ver el jardín de rosas en plena floración. Durante la temporada de iluminación invernal, que se prolonga hasta finales de marzo, el parque permanece abierto hasta las 19:00.
   - q: ¿Puedo comprar las galletas Shiroi Koibito más baratas aquí que en el aeropuerto?
     a: 'Muchas veces sí: la tienda del lugar vende latas recién salidas de fábrica y sabores exclusivos del parque, a veces con un descuento modesto respecto a los precios del aeropuerto o de los grandes almacenes.'
 ---
@@ -48,6 +48,6 @@ En cualquier caso, se trata de una parada de medio día, no de un destino para t
 
 ## Alrededores y consejos
 
-Como Miyanosawa es la terminal de la línea Tozai, es fácil combinar la visita al parque con un tranquilo trayecto en metro de regreso a través de los barrios residenciales de Sapporo, en lugar de volver por el mismo camino. Conviene llegar con hambre al café antes de ir de compras, ya que las filas en la caja después del recorrido pueden alargarse cuando llega un tour en autobús.
+Miyanosawa es la terminal de la línea Tozai, así que cualquier tren que tomes allí te llevará de regreso en dirección al centro de Sapporo. Conviene llegar con hambre al café antes de ir de compras, ya que las filas en la caja después del recorrido pueden alargarse cuando llega un tour en autobús.
 
-En general, se permite tomar fotografías en las salas de exhibición, pero está restringido en la zona activa de la fábrica, así que revisa los carteles indicativos a medida que avanzas. Confirma los horarios de apertura y las tarifas de entrada vigentes en el sitio oficial de Ishiya antes de visitar, ya que se ajustan según la temporada.
+En general, se permite tomar fotografías en las salas de exhibición, pero está restringido en la zona activa de la fábrica, así que revisa los carteles indicativos a medida que avanzas. El parque abre a las 10:00. La zona de pago cierra a las 17:30, con último acceso a las 16:30, mientras que el recinto permanece abierto hasta las 19:00 durante la temporada de iluminación invernal, que se prolonga hasta finales de marzo. Consulta los horarios de los días festivos y las tarifas de entrada en el sitio oficial de Ishiya.

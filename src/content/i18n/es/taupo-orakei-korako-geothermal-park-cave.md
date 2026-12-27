@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taupo-orakei-korako-geothermal-park-cave
-srcHash: 'b8b075c29ca9'
+srcHash: '1f248f9fa073'
 title: 'Parque Geotérmico y Cueva de Orakei Korako: guía de viaje de Taupō'
 description: 'A orillas del lago Ohakuri y a una media hora en coche al norte de Taupō se encuentra el Parque Geotérmico y Cueva de Orakei Korako. 4.7★ (2,258 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A orillas del lago Ohakuri, a una media hora en coche al norte de Taupō, se encuentra el Parque Geotérmico y Cueva de Orakei Korako. Se llega tras una breve travesía en barco. Después, un circuito de pasarelas recorre terrazas de sílice, géiseres, pozas de barro y la cueva de Ruatapu. Abre todos los días de 8am–4pm. Si busca tranquilidad, llegue entre las 8am y las 10am; los fines de semana, evite la franja de 11am–3pm.
+quickAnswer: A orillas del lago Ohakuri, a una media hora en coche al norte de Taupō, se encuentra el Parque Geotérmico y Cueva de Orakei Korako. Se llega tras una breve travesía en barco. Después, un circuito de pasarelas recorre terrazas de sílice, géiseres, pozas de barro y la cueva de Ruatapu. Abre a las 8am todos los días excepto el día de Navidad. El último ferri de ida sale a las 4pm y el último de vuelta, a las 5pm. Si busca tranquilidad, llegue entre las 8am y las 10am; los fines de semana, evite la franja de 11am–3pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Orakei Korako?
     a: Entre las 8am y las 10am, tanto entre semana como los fines de semana. Los fines de semana conviene evitar la franja de 11am–3pm, cuando el ferri y la pasarela registran más afluencia.
   - q: ¿Cómo se llega a Orakei Korako desde Taupō?
     a: Hay que tomar la State Highway 1 hacia el norte y seguir las indicaciones hasta el 494 de Orākei Kōrako Road. El trayecto dura entre 30 y 40 minutos. Como no llega el transporte público, se necesita coche o contratar una excursión.
   - q: ¿Hay que reservar el barco para cruzar el lago?
-    a: No es necesario reservarlo aparte. La travesía en ferri está incluida en la entrada del parque, que se compra en el centro de visitantes, en la orilla de la cafetería. Consulte en la web oficial la hora del último barco.
+    a: No es necesario reservarlo aparte. La travesía en ferri está incluida en la entrada del parque, que se compra en el centro de visitantes, en la orilla de la cafetería. El último barco hacia la zona geotérmica sale a las 4pm y el último de vuelta, a las 5pm.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Calcule entre 1 y 1.5 horas para el circuito de pasarelas, de unos 2.5 km, y la cueva de Ruatapu. Si quiere parar en la cafetería junto al río, añada algo más de tiempo.
   - q: ¿El recorrido es apto para todo el mundo?
@@ -53,7 +53,7 @@ Aquí la hora de llegada influye más que en casi ningún otro lugar. Tanto entr
 
 Los fines de semana, procure no llegar entre las 11am y las 3pm. En esa franja el ferri se llena y por la estrecha pasarela se avanza lentamente en fila india, detrás de grupos que se detienen a hacer fotos.
 
-El parque abre de 8am–4pm los siete días de la semana. Los horarios pueden variar a lo largo del año y el último barco sale antes del cierre. Si piensa llegar tarde, consulte en la web oficial los horarios del mes y la hora de la última travesía.
+El parque abre a las 8am todos los días excepto el día de Navidad. El último barco hacia la zona geotérmica de la otra orilla sale a las 4pm y el último de vuelta, a las 5pm.
 
 ## Normas de la pasarela en la otra orilla
 

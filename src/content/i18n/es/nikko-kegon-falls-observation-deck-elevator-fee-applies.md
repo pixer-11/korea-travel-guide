@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nikko-kegon-falls-observation-deck-elevator-fee-applies
-srcHash: 'a840d9e107ed'
+srcHash: '3e214413ae06'
 title: 'Mirador de la cascada Kegon (ascensor de pago): guía de viaje de Nikko'
 description: Junto al lago Chuzenji, en Chūgūshi (Nikko), un ascensor de pago desciende a través de la roca hasta el mirador de la cascada Kegon (Kegon Falls Observation Deck), situado frente a la base de un salto de 97 metros. Con una valoración de 4.5★ (1,087 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En Nikko, a orillas del lago Chuzenji y dentro de la zona de Chūgūshi, se encuentra el mirador de la cascada Kegon, cuyo ascensor es de pago. El ascensor atraviesa la roca hasta una plataforma situada frente a la base de la cascada, de 97 metros de altura. Entre semana suele haber menos gente de 8am a 10am y de 4pm a 5pm, y los fines de semana, de 8am a 9am y de 4pm a 5pm. Conviene evitar los fines de semana entre las 11am y las 4pm.
+quickAnswer: En Nikko, a orillas del lago Chuzenji y dentro de la zona de Chūgūshi, se encuentra el mirador de la cascada Kegon, cuyo ascensor es de pago. El ascensor atraviesa la roca hasta una plataforma situada frente a la base de la cascada, de 97 metros de altura. El ascensor funciona de 8am a 5pm de marzo a noviembre y de 9am a 4:30pm de diciembre a febrero. Para disfrutar de una visita más tranquila, procure llegar a la hora de apertura o a las 4pm. Conviene evitar los fines de semana entre las 11am y las 4pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador de la cascada Kegon?
-    a: Entre semana, las franjas más tranquilas suelen ser de 8am a 10am y de 4pm a 5pm. Los fines de semana es mejor ir de 8am a 9am o de 4pm a 5pm. La mayor afluencia suele concentrarse los fines de semana entre las 11am y las 4pm.
+    a: Entre semana, las franjas más tranquilas suelen ser desde la apertura hasta las 10am y desde las 4pm hasta el cierre. Los fines de semana, procure llegar a la hora de apertura (a las 8am de marzo a noviembre o a las 9am de diciembre a febrero) o a las 4pm. La mayor afluencia suele concentrarse los fines de semana entre las 11am y las 4pm.
   - q: ¿Cómo se llega a la cascada Kegon desde la estación de Nikko?
     a: En la estación JR Nikko o en la de Tobu-Nikko, tome el autobús de Tobu con destino a Chuzenji Onsen o Yumoto Onsen y bájese en la parada de Chuzenji Onsen. El trayecto por la carretera de Irohazaka dura unos 45 minutos. Desde la parada hasta el mirador hay cinco minutos a pie.
   - q: ¿Se puede ver la cascada sin pagar el ascensor?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a la cascada Kegon?
     a: Para el ascensor y la plataforma inferior basta con 30 a 45 minutos. Conviene reservar más tiempo en otoño, cuando las colas son más largas, o si después quiere caminar hasta el lago Chuzenji y el santuario Futarasan Chūgūshi.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 8am a 5pm, aunque el horario varía según la estación, sobre todo en invierno. Antes de ir, consulte en la web oficial de turismo de Nikko el horario del mes en curso.
+    a: El ascensor funciona todos los días de 8am a 5pm de marzo a noviembre y de 9am a 4:30pm de diciembre a febrero. El mal tiempo puede interrumpir el servicio sin previo aviso.
 ---
 
 ## Un lago que se precipita por un acantilado
@@ -48,11 +48,11 @@ El autobús sube por la Irohazaka, una carretera de montaña de sentido único c
 
 Como el ascensor es pequeño, los días de mucha afluencia hay que hacer cola. Elegir bien la hora es casi todo lo que hace falta.
 
-- **Entre semana:** hay menos gente de 8am a 10am y de 4pm a 5pm.
-- **Fines de semana:** hay menos gente de 8am a 9am y de 4pm a 5pm.
+- **Entre semana:** hay menos gente desde la apertura hasta las 10am y desde las 4pm hasta el cierre.
+- **Fines de semana:** hay menos gente a la hora de apertura y desde las 4pm hasta el cierre.
 - **Mejor evitar:** los fines de semana de 11am a 4pm, que es cuando suelen llegar los grupos organizados y los excursionistas procedentes de Tokio.
 
-El mirador abre de 8am a 5pm. Dado que el horario cambia a lo largo del año, especialmente en invierno, consulte en la web oficial de turismo de Nikko el horario del mes antes de planear una visita a última hora. Si va en la franja de las 4pm, tenga en cuenta que el último ascensor podría bajar antes de las 5pm.
+El ascensor funciona todos los días de 8am a 5pm de marzo a noviembre y de 9am a 4:30pm de diciembre a febrero. El mal tiempo puede interrumpir el servicio sin previo aviso. Si llega a las 4pm en invierno, solo dispondrá de media hora antes del cierre.
 
 ## La entrada y el descenso
 

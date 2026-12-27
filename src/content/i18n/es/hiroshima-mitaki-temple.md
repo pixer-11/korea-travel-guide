@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hiroshima-mitaki-temple
-srcHash: '05b38b5340b7'
+srcHash: '26d61f20c3a0'
 title: 'Templo Mitaki: Guía de viaje de Hiroshima (4,6★)'
 description: 'El templo Mitaki (Mitaki-ji) es un templo budista Shingon rodeado de bosque y alimentado por cascadas, escondido en un barranco sobre la estación de Mitaki, a unos 10 minutos en tren JR desde la estación de Hiroshima: un contrapunto tranquilo al Parque Memorial de la Paz. 4,6★ (1.325 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El templo Mitaki (Mitaki-ji) es un templo budista Shingon rodeado de bosque y alimentado por cascadas, escondido en un barranco sobre la estación de Mitaki, a unos 10 minutos en tren JR desde la estación de Hiroshima: un contrapunto tranquilo al Parque Memorial de la Paz. Conviene reservar entre 45 y 75 minutos para recorrer los senderos de piedra cubiertos de musgo, que pasan junto a tres cascadas, una pagoda de tres pisos y cientos de estatuas de Jizo desgastadas por el tiempo. El templo abre de 8:00 a 17:00 y suele estar tranquilo entre semana, aunque puede llenarse entre las 9:00 y las 16:00 los sábados y domingos, así que lo mejor es visitarlo a primera hora o al final de la tarde.'
+quickAnswer: 'El templo Mitaki (Mitaki-ji) es un templo budista Shingon rodeado de bosque y alimentado por cascadas, escondido en un barranco sobre la estación de Mitaki, a unos 10 minutos en tren JR desde la estación de Hiroshima: un contrapunto tranquilo al Parque Memorial de la Paz. Conviene reservar entre 45 y 75 minutos para recorrer los senderos de piedra cubiertos de musgo, que pasan junto a tres cascadas, una pagoda de tres pisos y cientos de estatuas de Jizo desgastadas por el tiempo. El templo abre de 8:00 a 17:30 de febrero a noviembre y de 8:00 a 17:00 en diciembre y enero. Suele estar tranquilo entre semana, aunque puede llenarse entre las 9:00 y las 16:00 los sábados y domingos, así que lo mejor es visitarlo a primera hora o al final de la tarde.'
 faq:
   - q: ¿Cómo se llega al templo Mitaki desde la estación de Hiroshima?
     a: Se toma la línea JR Kabe hasta la estación de Mitaki (unos 10 minutos) y luego se camina cuesta arriba entre 15 y 20 minutos siguiendo las señales hasta la entrada del templo.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: La mayoría de los visitantes pasa entre 45 minutos y poco más de una hora recorriendo los senderos principales; conviene añadir tiempo extra para llegar hasta las cascadas superiores, que reciben menos visitantes.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, el templo está tranquilo todo el día, sobre todo a las 8:00 en punto y después de las 16:00. Los sábados y domingos conviene llegar a las 8:00, ya que la franja de mayor afluencia va de las 9:00 a las 16:00.
+    a: El templo abre de 8:00 a 17:30 de febrero a noviembre y de 8:00 a 17:00 en diciembre y enero. Entre semana, el templo está tranquilo todo el día, sobre todo a las 8:00 en punto y después de las 16:00. Los sábados y domingos conviene llegar a las 8:00, ya que la franja de mayor afluencia va de las 9:00 a las 16:00.
   - q: ¿Hay que pagar entrada?
     a: No existe una taquilla formal; es costumbre dejar una pequeña donación en la caja de la entrada, así que conviene llevar algo de efectivo.
   - q: ¿Cuál es la mejor época del año para visitarlo?

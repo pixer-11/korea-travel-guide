@@ -23,23 +23,14 @@ gallery:
 place:
   id: ChIJweCflOOOAGARSAhXB35rPCY
   name: Ikuta Shrine
-  address: '1-chōme-2-1 Shimoyamatedōri, Chuo Ward, Kobe, Hyogo 650-0011, Japan'
+  address: 1-chōme-2-1 Shimoyamatedōri, Chuo Ward, Kobe, Hyogo 650-0011, Japan
   rating: 4.3
   userRatingsTotal: 12896
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2755195261077096520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2755195261077096520&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.6947159
   lng: 135.1907243
   phone: +81 78-321-3851
-  openingHours:
-    - 'Monday: 7:00 AM – 4:30 PM'
-    - 'Tuesday: 7:00 AM – 4:30 PM'
-    - 'Wednesday: 7:00 AM – 4:30 PM'
-    - 'Thursday: 7:00 AM – 4:30 PM'
-    - 'Friday: 7:00 AM – 4:30 PM'
-    - 'Saturday: 7:00 AM – 4:30 PM'
-    - 'Sunday: 7:00 AM – 4:30 PM'
   busyness:
     updated: 2026-09-14T00:00:00.000Z
     weekdayQuiet:
@@ -57,49 +48,30 @@ place:
       - 14
       - 15
     venueId: ven_5943507235334258684153524147414f4f4f6c664365774a496843
+  hoursOmitted: Closing time changes with the season, see the guide
 tags:
   - kobe
   - historic site
-quickAnswer: >-
-  Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, a five-minute
-  walk north of Sannomiya Station, Kobe's main downtown hub. It's open daily
-  7am–4:30pm and, being one of the most visited shrines in the city, is calmest
-  between 7am and 9am; from 9am to 4pm on weekends it fills up fast. Budget
-  30–45 minutes, longer if you want to sit at the shrine's own café or browse
-  the forested grounds behind the main hall.
+quickAnswer: Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, a five-minute walk north of Sannomiya Station, Kobe's main downtown hub. The gates open daily at 7am and close around 5pm, or around 6pm in summer. Being one of the most visited shrines in the city, it's calmest between 7am and 9am and fills up fast from 9am to 4pm on weekends. Budget 30–45 minutes, longer if you want to sit at the shrine's own café or browse the forested grounds behind the main hall.
 faq:
   - q: How do I get to Ikuta Shrine?
-    a: >-
-      It's about a 5-minute walk north from Sannomiya Station (JR, Hankyu,
-      Hanshin, and subway lines all converge there) through the Ikuta-shinmichi
-      arcade. It's also roughly a 10-minute walk from Kobe's Motomachi area.
+    a: It's about a 5-minute walk north from Sannomiya Station (JR, Hankyu, Hanshin, and subway lines all converge there) through the Ikuta-shinmichi arcade. It's also roughly a 10-minute walk from Kobe's Motomachi area.
   - q: What are the opening hours?
-    a: >-
-      Ikuta Shrine is open daily from 7:00 AM to 4:30 PM, with no variation
-      across the week. Check for special extended hours around New Year, when
-      shrines nationwide often adjust schedules.
+    a: Ikuta Shrine's gates open daily at 7am and close around 5pm, or around 6pm in summer. Check for special extended hours around New Year, when shrines nationwide often adjust schedules.
   - q: When is it least crowded?
-    a: >-
-      Both weekdays and weekends are quietest between 7am and 9am, right after
-      opening. Weekend afternoons, especially 9am to 4pm, get busy, so arrive
-      early if you want the grounds to yourself.
+    a: Both weekdays and weekends are quietest between 7am and 9am, right after opening. Weekends get busy from 9am to 4pm, so arrive early if you want the grounds to yourself.
   - q: How long should I plan to spend there?
-    a: >-
-      A quick visit to the main hall takes about 10 minutes, but budget 30–45
-      minutes to also walk the small forest loop behind the hall, browse the
-      sub-shrines, and stop by the on-site café.
+    a: A quick visit to the main hall takes about 10 minutes, but budget 30–45 minutes to also walk the small forest loop behind the hall, browse the sub-shrines, and stop by the on-site café.
   - q: Is there an entry fee?
-    a: >-
-      No, entry to the shrine grounds is free. Small optional costs apply if you
-      buy an omikuji fortune slip or an ema plaque.
+    a: No, entry to the shrine grounds is free. Small optional costs apply if you buy an omikuji fortune slip or an ema plaque.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-28'
 ---
 
 Most visitors reach Ikuta Shrine by walking straight up the covered arcade from Sannomiya, and the transition is abrupt: neon and department stores give way, within a couple of blocks, to a vermilion torii gate and a gravel forecourt. That contrast is the whole point of the place. This is claimed to be one of Japan's oldest shrines, with roots traced to the early 3rd century, sitting only a few minutes' walk from Kobe's busiest train station.
 
-The shrine is dedicated to Wakahirume-no-Mikoto, a Shinto deity associated with weaving and, more broadly, with Kobe's own identity; the city's name is sometimes linked to "kanbe," meaning people who served this shrine. The current buildings are reconstructions, since the original structures were destroyed in WWII air raids and again damaged in the 1995 Great Hanshin earthquake, but the layout still follows the traditional approach: torii, temizuya (water basin) for purification, then the main hall.
+The shrine is dedicated to Wakahirume-no-Mikoto, a Shinto deity associated with weaving and, more broadly, with Kobe's own identity; the city's name is sometimes linked to "kanbe," meaning people who served this shrine. The original structures were destroyed in WWII air raids, and the rebuilt shrine suffered damage in the 1995 Great Hanshin earthquake. The layout still follows the traditional approach: torii, temizuya (water basin) for purification, then the main hall.
 
 ## The approach from Sannomiya
 
@@ -120,7 +92,7 @@ None of this takes long individually, but together it turns a five-minute photo 
 
 ## Timing it to avoid the crowds
 
-Ikuta Shrine is genuinely busy, not a quiet backstreet find, and the crowd data bears that out. On weekends, traffic builds steadily from 9am and stays heavy right through to 4pm, close to closing time.
+Ikuta Shrine is genuinely busy, not a quiet backstreet find, and the crowd data bears that out. On weekends, traffic builds steadily from 9am and stays heavy right through to 4pm.
 
 Both weekdays and weekends are calmest between 7am and 9am, right after opening. If you want the forecourt without a crowd of tour groups and photo-takers, that early window is your best shot.
 

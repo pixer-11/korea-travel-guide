@@ -26,75 +26,44 @@ gallery:
 place:
   id: ChIJGbzFhngd1akREfa6vQkkB70
   name: Kiwi Park Queenstown
-  address: '51 Brecon Street, Queenstown 9300, New Zealand'
+  address: 51 Brecon Street, Queenstown 9300, New Zealand
   rating: 4.5
   userRatingsTotal: 2125
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13620895222261806609&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13620895222261806609&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -45.0283619
   lng: 168.65657109999998
   phone: +64 3 442 8059
-  openingHours:
-    - 'Monday: 9:30 AM – 6:30 PM'
-    - 'Tuesday: 9:30 AM – 6:30 PM'
-    - 'Wednesday: 9:30 AM – 6:30 PM'
-    - 'Thursday: 9:30 AM – 6:30 PM'
-    - 'Friday: 9:30 AM – 6:30 PM'
-    - 'Saturday: 9:30 AM – 6:30 PM'
-    - 'Sunday: 9:30 AM – 6:30 PM'
   busyness:
     updated: 2026-10-24T00:00:00.000Z
-    weekdayQuiet:
-      - 17
+    weekdayQuiet: []
     weekendQuiet:
       - 10
-      - 17
     weekendBusy:
       - 11
       - 12
       - 13
       - 14
     venueId: ven_3037426b6b517636616645526b613164676e68467a62474a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - queenstown
   - park
-quickAnswer: >-
-  Kiwi Park Queenstown sits at 51 Brecon Street, a short uphill walk from
-  Queenstown's town centre and next to the Skyline Gondola base. It is a
-  wildlife centre for endangered native species, where you can see a live kiwi
-  in a darkened nocturnal house. Go 5pm–6pm on weekdays or 10am–11am on weekends
-  for the quietest visit, and avoid weekends between 11am and 3pm.
+quickAnswer: Kiwi Park Queenstown sits at 51 Brecon Street, a short uphill walk from Queenstown's town centre and next to the Skyline Gondola base. It is a wildlife centre for endangered native species, where you can see a live kiwi in a darkened nocturnal house. Go at 5pm on weekdays from October to April or between 10am and 11am on weekends year-round for the quietest visit, and avoid weekends between 11am and 3pm. The park opens at 9:30am and closes at 6:30pm from October to April or 5pm from May to September.
 faq:
   - q: Where is Kiwi Park Queenstown and how do I get there?
-    a: >-
-      It's at 51 Brecon Street, next to the Skyline Gondola base station. From
-      the town centre and lakefront it's a short but steep walk up Brecon
-      Street. Walking is usually easier than looking for parking near the
-      gondola.
+    a: It's at 51 Brecon Street, next to the Skyline Gondola base station. From the town centre and lakefront it's a short but steep walk up Brecon Street. Walking is usually easier than looking for parking near the gondola.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays it's quietest from 5pm to 6pm. On weekends the calm windows
-      are 10am–11am and 5pm–6pm. Avoid weekends between 11am and 3pm, which is
-      the busiest stretch.
+    a: From October to April, aim to arrive at 5pm for a quiet weekday or weekend visit. On weekends the calm morning window is 10am to 11am year-round. From October to April the park opens from 9:30am to 6:30pm, with last entry at 5:45pm. From May to September it opens from 9:30am to 5pm, with last entry at 4:15pm. It's closed on Christmas Day. Avoid weekends between 11am and 3pm, which is the busiest stretch.
   - q: Will I actually see a kiwi?
-    a: >-
-      Kiwi are kept in a darkened nocturnal house so they're active during your
-      visit. Stand still at the glass for a minute or two while your eyes
-      adjust. Visitors who rush through are the ones most likely to miss them.
+    a: Kiwi are kept in a darkened nocturnal house so they're active during your visit. Stand still at the glass for a minute or two while your eyes adjust. Visitors who rush through are the ones most likely to miss them.
   - q: How long should I spend there?
-    a: >-
-      Allow one to two hours. That gives you time for the outdoor enclosures, a
-      patient stop in the nocturnal house and one keeper talk. Check the day's
-      talk schedule when you arrive.
+    a: Allow one to two hours. That gives you time for the outdoor enclosures, a patient stop in the nocturnal house and one keeper talk. Check the day's talk schedule when you arrive.
   - q: What else is nearby?
-    a: >-
-      The Skyline Gondola and the start of the Tiki Trail are right beside it.
-      Lake Wakatipu's waterfront and Queenstown Gardens are a downhill walk
-      away.
+    a: The Skyline Gondola and the start of the Tiki Trail are right beside it. Lake Wakatipu's waterfront and Queenstown Gardens are a downhill walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-07'
+updatedDate: '2026-12-28'
 ---
 
 Most visitors to Queenstown leave New Zealand without ever seeing its national bird alive. The kiwi is nocturnal, shy and endangered, so the wild ones are almost never seen. Kiwi Park Queenstown is where that changes: a wildlife centre on Brecon Street with more than 20 native bird and reptile species, run around conservation work with endangered animals.
@@ -107,7 +76,7 @@ You'll find it at the top of a short, steep street. Brecon Street climbs from th
 
 From the lakefront and Shotover Street it is a walk of a few minutes, uphill all the way. Parking around the gondola base fills quickly in peak season. Walking from the centre is almost always the easier option.
 
-Because the two sit side by side, plenty of people pair them:
+Plenty of people combine a visit to Kiwi Park with one of these nearby attractions:
 
 - **Skyline Gondola** for the view over Lake Wakatipu and The Remarkables
 - **Tiki Trail**, the walking track up to the gondola top station, which starts nearby
@@ -131,11 +100,11 @@ The daily programme usually includes keeper talks and feeding sessions. Times va
 
 ## Quiet hours on Brecon Street
 
-Our crowd data is clear on when to come. On weekdays it's calmest between 5pm and 6pm. On weekends the quietest windows are 10am–11am and again 5pm–6pm.
+Our crowd data is clear on when to come. From October to April, arrive at 5pm for the calmest stretch on weekdays. On weekends it's quietest between 10am and 11am year-round and again around 5pm from October to April.
 
 Try not to arrive on a weekend between 11am and 3pm. That's the peak, and it's also when the dark nocturnal house is most crowded, which is the worst place in the park to share with a crowd.
 
-It opens 9:30am–6:30pm every day of the week. Wildlife parks change their hours with the seasons and some holidays, though, so check the official site for this month's times. If you're aiming for the 5pm–6pm window, confirm last entry so you still have time to go round properly.
+From October to April it opens from 9:30am to 6:30pm, with last entry at 5:45pm. From May to September it opens from 9:30am to 5pm, with last entry at 4:15pm. It's open every day except Christmas Day.
 
 ## Manners in the dark
 
@@ -156,6 +125,6 @@ It works especially well with children, and as a calm counterweight to Queenstow
 
 ## Fitting it into a Queenstown day
 
-The simplest plan uses the late weekday window. Ride the Skyline Gondola or walk the Tiki Trail in the afternoon, then drop down to Kiwi Park around 5pm, when it's at its quietest. Afterwards, walk downhill into town for dinner by the lake.
+From October to April, the simplest plan uses the late weekday window. Ride the Skyline Gondola or walk the Tiki Trail in the afternoon, then drop down to Kiwi Park around 5pm, when it's at its quietest. Afterwards, walk downhill into town for dinner by the lake.
 
 On weekends, flip it. Be at the gate for the 10am–11am lull, see the kiwi before the midday surge, then take the gondola while the park fills up behind you.

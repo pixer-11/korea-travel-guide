@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kvareli-gremi-s-archangels-complex
-srcHash: '51743af60290'
+srcHash: 'af1b0772ff8f'
 title: 'Complejo de los Arcángeles de Gremi: guía de viaje de Kvareli (4.8★)'
 description: En lo alto de una colina junto a la carretera Telavi–Kvareli, en el municipio de Kvareli (Kajetia), se alza el Complejo de los Arcángeles de Gremi. Con 4.8★ y 1,510 reseñas, le contamos qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: En lo alto de una colina junto a la carretera Telavi–Kvareli, en el municipio de Kvareli (Kajetia), se alza el Complejo de los Arcángeles de Gremi. De la que fuera capital real en el siglo XVI solo se conservan la iglesia de ladrillo de los Arcángeles y una torre real, que alberga un pequeño museo. Abre a diario de 10am–5pm. Calcule entre 1 y 1,5 horas de visita y, si va en invierno o en un día festivo, compruebe antes el horario.
+quickAnswer: En lo alto de una colina junto a la carretera Telavi–Kvareli, en el municipio de Kvareli (Kajetia), se alza el Complejo de los Arcángeles de Gremi. De la que fuera capital real en el siglo XVI solo se conservan la iglesia de ladrillo de los Arcángeles y una torre real, que alberga un pequeño museo. El museo de la torre abre de martes a domingo y cierra los lunes. Calcule entre 1 y 1,5 horas de visita y confirme el horario antes de ir.
 faq:
   - q: ¿Dónde se encuentra exactamente Gremi y cómo se llega?
     a: El complejo está a pie de la carretera Telavi–Kvareli, en el municipio de Kvareli, en Kajetia (código plus 2M26+V32). La mayoría de los visitantes llega en taxi desde Telavi o desde Kvareli. También pasan por allí los microbuses que unen ambas localidades; basta con pedirle al conductor que pare en Gremi.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 10am–5pm. En los monumentos georgianos el horario puede variar según la temporada y en torno a las festividades religiosas, de modo que conviene confirmarlo antes de ir, sobre todo si piensa llegar a última hora.
+    a: El museo de la torre abre de martes a domingo y cierra los lunes. Confirme el horario exacto antes de ir, sobre todo si piensa llegar a primera o a última hora del día.
   - q: ¿Cuánto tiempo se necesita para visitar Gremi?
     a: Calcule entre 1 y 1,5 horas. Es tiempo suficiente para subir la colina, recorrer la iglesia de los Arcángeles con sus frescos de 1577, visitar el museo de la torre y contemplar el paisaje desde las murallas.
   - q: ¿Hay que respetar alguna norma de vestimenta?
@@ -76,9 +76,9 @@ Desde la carretera, un sendero con escalones sube hasta la puerta de la muralla 
 
 ## Cuándo subir y disfrutar de las vistas del valle
 
-El complejo abre todos los días de 10am–5pm. Como ocurre en la mayoría de los monumentos georgianos, el horario puede cambiar según la temporada y en torno a las festividades religiosas, por lo que conviene comprobarlo si piensa llegar a última hora de la tarde.
+El museo de la torre abre de martes a domingo y cierra los lunes. Confirme el horario exacto antes de planear una visita a primera hora o a última hora de la tarde.
 
-Dado que ahora cierra a las 5pm, ir por la mañana o a primera hora de la tarde le permitirá recorrer sin prisas la iglesia y la torre. Además, si llega poco después de las 10am, lo normal es que se adelante a las furgonetas de excursiones que hacen el circuito de Telavi.
+Si va de martes a domingo, a última hora de la mañana o a primera hora de la tarde, podrá recorrer sin prisas tanto la iglesia como la torre.
 
 En los días despejados, desde las murallas se domina el valle de Alazani hasta la cordillera del Cáucaso. En primavera, los campos verdean y las cumbres siguen nevadas. El otoño trae el *rtveli*, la vendimia, cuando los viñedos de abajo bullen de actividad y la región vive su momento más animado.
 

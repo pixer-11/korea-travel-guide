@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lyon-lyon-botanical-garden
-srcHash: '7689c6d61b25'
+srcHash: '1f09e03e374c'
 title: 'Jardín Botánico de Lyon: Guía de Viaje (4.7★)'
-description: Dentro del Parque de la Tête d'Or, en el distrito 6 de Lyon, el Jardín Botánico es de entrada gratuita y abre de 9:00 a 18:00 todos los días (9:00 a 17:00 los domingos). Con 4.7★ (4,886 reseñas), aquí tienes lo que dicen los visitantes, los horarios y algunos consejos.
-quickAnswer: Dentro del Parque de la Tête d'Or, en el distrito 6 de Lyon, el Jardín Botánico es de entrada gratuita y abre de 9:00 a 18:00 todos los días (9:00 a 17:00 los domingos). Para encontrar los invernaderos casi vacíos, conviene ir un día de semana entre las 9:00 y las 10:00, ya que los fines de semana el lugar se llena a partir de la 1 de la tarde. Para recorrer bien tanto los invernaderos como los parterres al aire libre, hay que reservar entre 90 minutos y dos horas.
+description: Dentro del Parque de la Tête d'Or, en el distrito 6 de Lyon, el Jardín Botánico es de entrada gratuita y abre todos los días a las 9:30. Con 4.7★ (4,886 reseñas), aquí tienes lo que dicen los visitantes, los horarios y algunos consejos.
+quickAnswer: Dentro del Parque de la Tête d'Or, en el distrito 6 de Lyon, el Jardín Botánico es de entrada gratuita y abre todos los días a las 9:30. El jardín cierra a las 18:00 del 15 de abril al 14 de octubre y a las 17:00 del 15 de octubre al 14 de abril. Para encontrar los invernaderos casi vacíos, conviene ir entre semana de 9:30 a 10:00. Los fines de semana hay mucha gente a partir de la 1 de la tarde. Para recorrer bien tanto los invernaderos como los parterres al aire libre, hay que reservar entre 90 minutos y dos horas.
 faq:
   - q: ¿Es gratuita la entrada al Jardín Botánico de Lyon?
     a: Sí, tanto el jardín botánico como el Parque de la Tête d'Or que lo rodea son de acceso gratuito, sin necesidad de entrada.
   - q: ¿Cuál es el horario de apertura?
-    a: De 9:00 a 18:00 de lunes a sábado, y de 9:00 a 17:00 los domingos. Ten en cuenta el horario más corto de los domingos al planear tu visita.
+    a: Del 15 de abril al 14 de octubre, el jardín abre todos los días de 9:30 a 18:00 y los invernaderos cierran a las 17:30, o a las 17:00 los domingos y festivos. Del 15 de octubre al 14 de abril, el jardín abre todos los días de 9:30 a 17:00 y los invernaderos cierran a las 16:30. El último acceso es 15 minutos antes del cierre.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
-    a: Las mañanas entre semana, de 9:00 a 10:00, son constantemente las más tranquilas, con los invernaderos casi vacíos. Evita las tardes de fin de semana, de 1:00 p.m. a 6:00 p.m., cuando el parque se llena.
+    a: Entre semana, la franja de 9:30 a 10:00 es siempre la más tranquila, con los invernaderos casi vacíos. Evita las tardes de fin de semana, de 1:00 p.m. a 6:00 p.m., cuando el parque se llena.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Calcula entre 90 minutos y dos horas para ver los invernaderos y los parterres exteriores sin prisa, más si vas a combinarlo con un paseo por el resto del parque.
   - q: ¿Cómo se llega en transporte público?
@@ -45,11 +45,11 @@ El tranvía T1 tiene una parada cerca de las puertas principales del parque, y v
 
 ## Cuándo ir
 
-El horario es de 9:00 a 18:00 de lunes a sábado, y de 9:00 a 17:00 los domingos; conviene planear la última hora de visita en consecuencia, sobre todo los domingos, cuando la puerta cierra una hora antes.
+El jardín abre todos los días a las 9:30 y cierra a las 18:00 del 15 de abril al 14 de octubre y a las 17:00 del 15 de octubre al 14 de abril. En verano, los invernaderos cierran a las 17:30, o a las 17:00 los domingos y festivos, y en invierno a las 16:30. El último acceso es 15 minutos antes del cierre.
 
-Los patrones de afluencia aquí son bastante predecibles. Las mañanas entre semana, entre las 9:00 y las 10:00, son sistemáticamente el momento más tranquilo, con los invernaderos casi vacíos y la luz todavía suave.
+Los patrones de afluencia aquí son bastante predecibles. Entre semana, el momento más tranquilo es siempre de 9:30 a 10:00, con los invernaderos casi vacíos y la luz todavía suave.
 
-Los fines de semana, la hora más concurrida va de la 1 a las 6 de la tarde, cuando las familias llenan el parque para pasar la tarde. Si tu plan es ir un sábado o domingo, lo mejor es llegar justo a la apertura: todo el día suele ser más tranquilo que una tarde entre semana, aunque conviene evitar en cualquier caso el repunte de la 1 de la tarde.
+Los fines de semana, la hora más concurrida va de la 1 a las 6 de la tarde, cuando las familias llenan el parque para pasar la tarde. Si tienes decidido ir un sábado o domingo, llega justo cuando abra para evitar la aglomeración de la 1 de la tarde.
 
 La primavera y el inicio del verano traen los parterres exteriores en plena floración, pero los invernaderos merecen una visita en cualquier época del año: son una de las pocas partes de este recorrido inmunes a los cielos grises del invierno en Lyon.
 
@@ -59,7 +59,7 @@ La entrada tanto al parque como al jardín botánico es gratuita, así que no ha
 
 Los invernaderos a veces cierran un rato para un descanso de mediodía, o algunos edificios reducen ligeramente su horario, así que no esperes encontrar todos los cristales abiertos apenas se abre la puerta del parque; conviene revisar la señalización en la entrada en lugar de darlo por hecho.
 
-Esta es una atracción muy conocida de Lyon, no un secreto tranquilo, así que la estrategia inteligente es elegir bien el momento más que buscar evitarla del todo. Ve un día de semana entre las 9:00 y las 10:00 si quieres tener los invernaderos casi para ti solo.
+Esta es una atracción muy conocida de Lyon, no un secreto tranquilo, así que la estrategia inteligente es elegir bien el momento más que buscar evitarla del todo. Ve entre semana de 9:30 a 10:00 si quieres tener los invernaderos para ti solo.
 
 Si vas a combinar la visita con el resto del parque, trae las bicicletas de la familia o una manta para pícnic: los locales tratan la Tête d'Or como un espacio verde para pasar el día entero, y el jardín botánico es solo una parada más dentro de él, junto al lago y el zoológico gratuito cercano.
 

@@ -20,23 +20,14 @@ heroImage:
 place:
   id: ChIJBeoOtEP2cg0RAui-vP66EyM
   name: Jardín Botánico - Histórico La Concepción
-  address: 'Cam. del Jardin Botanico, 3, Cdad. Jardín, 29014 Málaga, Spain'
+  address: Cam. del Jardin Botanico, 3, Cdad. Jardín, 29014 Málaga, Spain
   rating: 4.6
   userRatingsTotal: 15090
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2527569419136067586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2527569419136067586&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.7601029
   lng: -4.4262669
   phone: +34 951 92 61 80
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 9:30 AM – 8:30 PM'
-    - 'Wednesday: 9:30 AM – 8:30 PM'
-    - 'Thursday: 9:30 AM – 8:30 PM'
-    - 'Friday: 9:30 AM – 8:30 PM'
-    - 'Saturday: 9:30 AM – 8:30 PM'
-    - 'Sunday: 9:30 AM – 8:30 PM'
   busyness:
     updated: 2026-07-29T00:00:00.000Z
     weekdayBusy:
@@ -48,28 +39,26 @@ place:
       - 14
       - 15
       - 16
-      - 17
-      - 18
-      - 19
     venueId: ven_4d7945363650762d69754152306763325045744f6f65424a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - malaga
   - hidden gem
-quickAnswer: La Concepción is a 23-hectare tropical garden on the northern edge of Málaga, easily worth a half-day visit for its century-old ficus trees, bamboo tunnels, and Mudéjar-tiled viewpoints. It's very popular, so don't expect a hidden retreat. The calmest hours on weekdays run from 7pm to 8:30pm (check seasonal closing times before planning around this), while weekends stay busy from noon to 8pm. Go on a weekday morning, wear closed shoes for the sloping paths, and budget two to three hours.
+quickAnswer: La Concepción is a 23-hectare tropical garden on the northern edge of Málaga, easily worth a half-day visit for its century-old ficus trees, bamboo tunnels, and Mudéjar-tiled viewpoints. It's very popular, so don't expect a hidden retreat. The garden opens from 9:30am to 8:30pm from April to September and from 9:30am to 5:30pm from October to March, usually closing on Mondays. From April to September, the calmest hours are from 7pm to 8:30pm Tuesday to Friday, while weekends stay busy from noon to 8pm. Go on a Tuesday to Friday morning, wear closed shoes for the sloping paths, and budget two to three hours.
 faq:
   - q: How do I get to La Concepción from central Málaga?
     a: It's about 4km north of the old town in the Ciudad Jardín district. Taxi or rideshare is quickest; local EMT buses also run toward the area, and there's an on-site car park if you're driving.
   - q: How long should I plan to spend there?
     a: Budget two to three hours to walk the full loop comfortably, including the Historic Garden, palm grove, bamboo corridor, and the mirador viewpoint.
   - q: When is the quietest time to visit?
-    a: On weekdays, the calmest window is 7pm–8:30pm, though you should confirm current closing hours since the garden doesn't always stay open that late. Weekends are consistently busy from noon to 8pm, so arrive at opening if you're visiting then.
+    a: From April to September, the calmest window is from 7pm to 8:30pm Tuesday to Friday. The garden opens from 9:30am to 8:30pm from April to September and from 9:30am to 5:30pm from October to March. It closes on Mondays unless Monday is a public holiday. Weekends are busy from noon, so arrive at opening if you're visiting then.
   - q: Is La Concepción a hidden gem?
     a: No, it's a well-known, heavily visited garden with a strong reputation among both locals and tourists. It's worth visiting for its scale and age, but don't expect it to be empty.
   - q: What's the best season to go?
     a: Spring and autumn mornings are most comfortable, since Málaga's summer humidity and heat can make the lower, shaded paths sticky and the open miradors uncomfortable by early afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2026-12-28'
 ---
 You arrive expecting a garden and instead get a small jungle. La Concepción sits in a bend of the Guadalmedina river valley, just north of central Málaga, and the change in air as you step through the gate is immediate, cooler, damper, thick with the green smell of leaf litter and running water. Founded in 1855 by a local aristocratic couple obsessed with exotic botany, it's one of the oldest subtropical gardens in Europe, and the age shows in the scale of things: ficus trees with root systems like cathedral buttresses, a bamboo corridor that swallows the light overhead, and palms brought back from five continents by ships that took months to arrive.
 
@@ -91,7 +80,7 @@ Give yourself at least two hours, ideally closer to three. The paths are laid ou
 
 ## When to go
 
-Málaga's midsummer heat (June through September) turns the lower paths humid and the open miradors brutal by early afternoon, so spring and autumn mornings are the more comfortable window. In terms of crowd patterns, weekdays are consistently calmer than weekends, and if you're flexible on timing, aiming for the early morning or later in the afternoon tends to be quieter, though you'll need to confirm current opening and closing hours before planning around it, since hours can shift seasonally.
+Málaga's midsummer heat (June through September) turns the lower paths humid and the open miradors brutal by early afternoon, so spring and autumn mornings are the more comfortable window. Tuesday to Friday is consistently calmer than weekends, and if you're flexible on timing, aiming for opening time or later in the afternoon tends to be quieter. The garden opens from 9:30am to 8:30pm from April to September and from 9:30am to 5:30pm from October to March. It closes on Mondays unless Monday is a public holiday, and on 25 December and 1 January. On 24 and 31 December it shuts at 3pm.
 
 Weekends tend to draw larger crowds throughout the day, so if you're set on visiting Saturday or Sunday, arrive right at opening instead.
 
@@ -101,4 +90,4 @@ Locals and repeat visitors tend to treat La Concepción as a slow morning outing
 
 There's no tipping culture here (it's a municipal garden, not a restaurant), but do bring water, since shaded as it is, the humidity adds up over a two-hour walk. The mistake most first-timers make is treating it as a one-hour stop between other sights; the garden is large enough that rushing it means missing the bamboo tunnel or the Historic Garden entirely.
 
-Because it draws a very steady stream of visitors year-round, don't expect solitude, the way to "beat" the crowd here isn't finding a quiet corner but choosing a quiet hour, and a weekday morning or early evening is your best bet.
+Because it draws a very steady stream of visitors year-round, don't expect solitude. The way to "beat" the crowd here isn't finding a quiet corner but choosing a quiet hour, and your best bet is a morning from Tuesday to Friday or an early evening on those days from April to September.

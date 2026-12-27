@@ -1,6 +1,6 @@
 ---
 title: 'Royal Tasmanian Botanical Gardens: Hobart Travel Guide'
-description: The Royal Tasmanian Botanical Gardens sits on the Queens Domain in Hobart, on Lower Domain Road about 2 km from the CBD. It is open 8am to 5pm every day. 4.7★ (7,810 reviews). What visitors say, hours, and tips.
+description: The Royal Tasmanian Botanical Gardens sits on the Queens Domain in Hobart, on Lower Domain Road about 2 km from the CBD. It opens daily at 8am. 4.7★ (7,810 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Hobart
 category: attraction
@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJj5gZwRJ1bqoR845FwL9SXDY
   name: Royal Tasmanian Botanical Gardens
-  address: 'Lower Domain Rd, Hobart TAS 7000, Australia'
+  address: Lower Domain Rd, Hobart TAS 7000, Australia
   rating: 4.7
   userRatingsTotal: 7810
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3917096759423504115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3917096759423504115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -42.865674999999996
   lng: 147.3310645
   phone: +61 3 6166 0451
-  openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
   busyness:
     updated: 2026-10-03T00:00:00.000Z
     weekdayQuiet:
@@ -57,42 +48,25 @@ place:
       - 14
       - 15
     venueId: ven_59445853394c7746353438526f7162314a52775a67356a4a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - hobart
   - park
-quickAnswer: >-
-  The Royal Tasmanian Botanical Gardens sits on the Queens Domain in Hobart, on
-  Lower Domain Road about 2 km from the CBD. It is open 8am to 5pm every day.
-  Weekdays are calm all day, while weekends are quietest from 8am to 10am and
-  busiest from 11am to 4pm.
+quickAnswer: The Royal Tasmanian Botanical Gardens sits on the Queens Domain in Hobart, on Lower Domain Road about 2 km from the CBD. It opens daily at 8am. It closes at 5pm from April to September and 6:30pm from October to March. Weekdays are calm all day, while weekends are quietest from 8am to 10am and busiest from 11am to 4pm.
 faq:
   - q: When is the quietest time to visit the Royal Tasmanian Botanical Gardens?
-    a: >-
-      Weekdays are quiet all day, from 8am to 5pm. On weekends, go between 8am
-      and 10am, and avoid 11am to 4pm, which is the busiest stretch.
+    a: Weekdays are quiet all day, from 8am until closing. On weekends, go between 8am and 10am, and avoid 11am to 4pm, which is the busiest stretch.
   - q: What are the opening hours?
-    a: >-
-      The gardens are open from 8am to 5pm every day of the week. Plan to start
-      heading out around 4:30pm.
+    a: The gardens are open daily from 8am to 5pm from April to September and from 8am to 6:30pm from October to March. Plan to start heading out about half an hour before closing.
   - q: How do I get there from the Hobart waterfront?
-    a: >-
-      It's about a 25 to 30 minute walk via the Cenotaph and the Queens Domain
-      paths, partly uphill. You can also take a short taxi or rideshare, or
-      drive to the car park on Lower Domain Road. Check the Metro Tasmania
-      journey planner for current bus routes.
+    a: It's about a 25 to 30 minute walk via the Cenotaph and the Queens Domain paths, partly uphill. You can also take a short taxi or rideshare, or drive to the car park on Lower Domain Road. Check the Metro Tasmania journey planner for current bus routes.
   - q: How long should I spend there?
-    a: >-
-      Allow one and a half to three hours. That covers the Japanese Garden, the
-      Conservatory, the Tasmanian Community Food Garden and the convict-built
-      Arthur Wall, with time for the café.
+    a: Allow one and a half to three hours. That covers the Japanese Garden, the Conservatory, the Tasmanian Community Food Garden and the convict-built Arthur Wall, with time for the café.
   - q: Is there parking?
-    a: >-
-      Yes, there is a car park beside the main entrance on Lower Domain Road. It
-      fills on weekend afternoons, so arrive before 11am on Saturdays and
-      Sundays or visit on a weekday.
+    a: Yes, there is a car park beside the main entrance on Lower Domain Road. It fills on weekend afternoons, so arrive before 11am on Saturdays and Sundays or visit on a weekday.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-03'
+updatedDate: '2026-12-28'
 ---
 ## A garden older than most of Hobart
 
@@ -120,7 +94,7 @@ There is a car park beside the main entrance on Lower Domain Road. On busy weeke
 
 ## Timing your visit
 
-The gates open at 8am and close at 5pm every day of the week. Last entry isn't the same as closing time, so aim to be heading back towards the gate by about 4:30pm.
+The gates open daily at 8am and close at 5pm from April to September and 6:30pm from October to March. Aim to be heading back towards the gate about half an hour before closing.
 
 Weekdays tend to be quieter overall, which makes any weekday the easy choice. On weekends, the calmest window is 8am to 10am. Try not to arrive between 11am and 4pm on a Saturday or Sunday. That is when the lawns fill, the café queue grows and parking gets tight.
 

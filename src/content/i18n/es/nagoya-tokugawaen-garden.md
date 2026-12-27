@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nagoya-tokugawaen-garden
-srcHash: '6471e3c67604'
+srcHash: '5710c05110b6'
 title: 'Jardín Tokugawaen: Guía de viaje de Nagoya (4,3★)'
-description: 'El jardín Tokugawaen, en el distrito de Higashi (Higashi Ward), Nagoya, es un jardín paisajístico de estilo Edo construido alrededor de un gran estanque, puentes de piedra y casas de té, abierto todos los días excepto los lunes de 9:30 a 17:30. 4,3★ (6.994 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El jardín Tokugawaen, en el distrito de Higashi (Higashi Ward), Nagoya, es un jardín paisajístico de estilo Edo construido alrededor de un gran estanque, puentes de piedra y casas de té, abierto todos los días excepto los lunes de 9:30 a 17:30. Es un lugar muy popular, así que los fines de semana entre las 10:00 y las 17:00 son cuando más gente se concentra; conviene llegar a la apertura para disfrutar de un paseo más tranquilo. Calcule entre una hora y noventa minutos de visita, y combínelo con el vecino Museo de Arte Tokugawa para completar una mañana entera.
+description: 'El jardín Tokugawaen, en el distrito de Higashi (Higashi Ward), Nagoya, es un jardín paisajístico de estilo Edo construido alrededor de un gran estanque, puentes de piedra y casas de té, que suele abrir de martes a domingo de 9:30 a 17:30. 4,3★ (6.994 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El jardín Tokugawaen, en el distrito de Higashi (Higashi Ward), Nagoya, es un jardín paisajístico de estilo Edo construido alrededor de un gran estanque, puentes de piedra y casas de té, que suele abrir de martes a domingo de 9:30 a 17:30. Es un lugar muy popular, así que los fines de semana entre las 10:00 y las 17:00 son cuando más gente se concentra; conviene llegar a la apertura para disfrutar de un paseo más tranquilo. Calcule entre una hora y noventa minutos de visita, y combínelo con el vecino Museo de Arte Tokugawa para completar una mañana entera.
 faq:
   - q: ¿Cuál es el horario de apertura del jardín Tokugawaen?
-    a: Abre de martes a domingo, de 9:30 a 17:30, y permanece cerrado todo el día los lunes. Conviene confirmar siempre el horario antes de la visita, ya que los eventos de temporada pueden modificarlo.
+    a: Abre de 9:30 a 17:30, con último acceso a las 17:00. Cierra los lunes, salvo cuando el lunes es festivo nacional, en cuyo caso abre ese día y cierra el martes en su lugar. También cierra del 29 de diciembre al 1 de enero, ambos inclusive. Conviene confirmar siempre el horario antes de la visita, ya que los eventos de temporada pueden modificarlo.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Conviene evitar el sábado y el domingo entre las 10:00 y las 17:00, cuando el jardín registra mayor afluencia. Llegar justo a la apertura, a las 9:30, en un día entre semana, garantiza el paseo más tranquilo.
   - q: ¿Cuánto tiempo conviene dedicar a la visita del jardín Tokugawaen?
@@ -52,7 +52,7 @@ Tokugawaen es un lugar genuinamente popular, no un rincón escondido y tranquilo
 
 - Llegue justo a la apertura, a las 9:30, ya que los caminos están mucho menos concurridos antes de que lleguen los grupos turísticos y las multitudes del fin de semana.
 - Evite, si es posible, el sábado y el domingo entre las 10:00 y las 17:00, el tramo de mayor afluencia en el jardín.
-- Tenga en cuenta que el jardín cierra los lunes, así que planifique el itinerario en función de eso si dispone de poco tiempo.
+- Tenga en cuenta que el jardín cierra los lunes, salvo cuando el lunes es festivo nacional y el cierre se traslada al martes. También cierra del 29 de diciembre al 1 de enero, ambos inclusive.
 - Pague en la puerta de entrada: la aceptación de tarjetas puede ser irregular en las taquillas más pequeñas de Japón, así que conviene llevar algo de efectivo como respaldo.
 - Manténgase en los senderos de piedra señalizados y baje el volumen de voz cerca de las casas de té; siguen siendo espacios ceremoniales en funcionamiento, no simples escenarios para fotos.
 
@@ -62,4 +62,4 @@ El error más frecuente entre los visitantes es tratar Tokugawaen como una parad
 
 Conviene calzar zapatos cómodos para caminos de grava y algún tramo de piedra irregular, ya que la superficie de paseo cambia al cruzar los puentes y cerca de las casas de té. Hay poca sombra en algunos tramos abiertos, así que un sombrero resulta útil en verano, y llevar varias capas de ropa ayuda en los meses más fríos, cuando el viento cruza el estanque.
 
-En general, se permite fotografiar en todo el recinto, aunque conviene ser considerado con el resto de visitantes en los cruces de puentes más estrechos, que pueden generar cuellos de botella cuando el jardín está más concurrido. Conviene comprobar el horario oficial antes de la visita, ya que eventos de temporada o labores de mantenimiento pueden, en ocasiones, alterar el horario habitual de martes a domingo, de 9:30 a 17:30.
+En general, se permite fotografiar en todo el recinto, aunque conviene ser considerado con el resto de visitantes en los cruces de puentes más estrechos, que pueden generar cuellos de botella cuando el jardín está más concurrido. El jardín suele abrir de 9:30 a 17:30, con último acceso a las 17:00. Compruebe el horario oficial antes de la visita, ya que los eventos de temporada o las labores de mantenimiento pueden modificarlo en ocasiones.

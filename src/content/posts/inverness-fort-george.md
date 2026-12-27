@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJyxombVUFdkgR2I2uEbFVdeM
   name: Fort George
-  address: 'Near, Ardersier, Inverness IV2 7TD, UK'
+  address: Near, Ardersier, Inverness IV2 7TD, UK
   rating: 4.6
   userRatingsTotal: 4709
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16390100637879012824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16390100637879012824&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 57.58410730000001
   lng: -4.0687334
   phone: +44 1667 460232
-  openingHours:
-    - 'Monday: 10:00 AM – 4:00 PM'
-    - 'Tuesday: 10:00 AM – 4:00 PM'
-    - 'Wednesday: 10:00 AM – 4:00 PM'
-    - 'Thursday: 10:00 AM – 4:00 PM'
-    - 'Friday: 10:00 AM – 4:00 PM'
-    - 'Saturday: 10:00 AM – 4:00 PM'
-    - 'Sunday: 10:00 AM – 4:00 PM'
   busyness:
     updated: 2026-10-01T00:00:00.000Z
     weekdayBusy:
@@ -49,48 +40,26 @@ place:
       - 10
       - 11
       - 14
-      - 15
     venueId: ven_4d6564564662457532493252676b64465556626d6f78794a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - inverness
   - museum
-quickAnswer: >-
-  Fort George is an 18th-century artillery fortress on a spit of land in the
-  Moray Firth near Ardersier, about 11 miles northeast of Inverness, and it is
-  still a working army barracks with the Highlanders' Museum inside. It opens
-  10am to 4pm daily. Weekends stay quiet across that whole 10am–4pm window, so
-  give it at least two to three hours and start early enough to walk the full
-  rampart circuit.
+quickAnswer: Fort George is an 18th-century artillery fortress on a spit of land in the Moray Firth near Ardersier, about 11 miles northeast of Inverness, and it is still a working army barracks with the Highlanders' Museum inside. It opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. The Highlanders' Museum is closed and no reopening date has been announced. Weekends stay quiet from 10am to 4pm, so give it at least two to three hours and start early enough to walk the full rampart circuit.
 faq:
   - q: When is the quietest time to visit Fort George?
-    a: >-
-      Weekends stay quiet throughout the 10am–4pm opening day, so there is no
-      rush window to avoid. Arriving near 10am still gives you the most time
-      before the 4pm close.
+    a: Weekends stay quiet from 10am to 4pm, so there is no rush window to avoid. The fort opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. Last entry is an hour before closing.
   - q: How do I get to Fort George from Inverness?
-    a: >-
-      Drive the A96 toward Nairn, then take the B9006 through Ardersier to the
-      fort, about 11 miles in total. There is parking on site. Buses go from
-      Inverness to Ardersier, but you will need to walk the last stretch, so
-      check timetables before you go.
+    a: Drive the A96 toward Nairn, then take the B9006 through Ardersier to the fort, about 11 miles in total. There is parking on site. Buses go from Inverness to Ardersier, but you will need to walk the last stretch, so check timetables before you go.
   - q: How long should I spend at Fort George?
-    a: >-
-      Allow two to three hours for the rampart walk, barrack rooms and Grand
-      Magazine. Add an hour if you also want to do the Highlanders' Museum
-      properly.
+    a: Allow two to three hours for the rampart walk, barrack rooms and Grand Magazine. The Highlanders' Museum is closed and no reopening date has been announced.
   - q: Can you see dolphins from Fort George?
-    a: >-
-      Often, yes. Bottlenose dolphins use the channel between the fort and
-      Chanonry Point, and the ramparts give you a high viewpoint. Your chances
-      are best around a rising tide.
+    a: Often, yes. Bottlenose dolphins use the channel between the fort and Chanonry Point, and the ramparts give you a high viewpoint. Your chances are best around a rising tide.
   - q: Is Fort George still used by the army?
-    a: >-
-      Yes. It is a working army barracks, so some areas are off limits to
-      visitors. Follow the signs and ask before photographing military
-      personnel.
+    a: Yes. It is a working army barracks, so some areas are off limits to visitors. Follow the signs and ask before photographing military personnel.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2026-12-28'
 ---
 
 ## A fortress built to end a rebellion
@@ -121,20 +90,20 @@ There is also the garrison chapel, plain inside, still used by the military comm
 
 ## The Highlanders' Museum
 
-The Highlanders' Museum sits within the fort and tells the story of the Highland regiments, including the Queen's Own Highlanders, the Seaforths and the Camerons. Expect medals, uniforms, regimental silver and personal letters spanning more than two centuries of campaigns. It is one of the largest regimental collections in Scotland outside Edinburgh.
+The Highlanders' Museum sits within the fort and tells the story of the Highland regiments, including the Queen's Own Highlanders, the Seaforths and the Camerons. Its collection includes medals, uniforms, regimental silver and personal letters spanning more than two centuries of campaigns. It is one of the largest regimental collections in Scotland outside Edinburgh.
 
-Allow an hour here on its own if military history interests you. It runs separately from the main fort, so check its opening days before you plan around it.
+The museum runs separately from the main fort. It is closed and no reopening date has been announced.
 
 ## Walking the ramparts properly
 
-Most visitors head straight for the buildings by the entrance. Turn the other way and do the rampart loop first, while you still have energy. Then work back through the barrack rooms and museum.
+Most visitors head straight for the buildings by the entrance. Turn the other way and do the rampart loop first, while you still have energy. Then work back through the barrack rooms and Grand Magazine.
 
 - **Dolphins:** watch the channel toward Chanonry Point. Sightings are best around a rising tide, so check tide times before you go.
-- **Timing:** the fort opens 10am to 4pm every day. On weekends visitor numbers stay low across that whole 10am–4pm window, so you won't have to dodge crowds. Arriving close to 10am still gives you time to see everything without rushing.
+- **Timing:** the fort opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. Last entry is an hour before closing. Check the official website for festive opening hours and closures. On weekends visitor numbers stay low from 10am to 4pm, so you won't have to dodge crowds. Arriving close to 10am still gives you time to see everything without rushing.
 - **Paying:** card is accepted at the ticket desk. Fort George is run by Historic Environment Scotland, and current prices are on its website. Its membership and Explorer Pass are accepted here.
 - **Military rules:** obey the signs on restricted areas, and don't photograph soldiers or base operations without asking.
 
-The most expensive mistake is turning up mid-afternoon. With a 4pm close, a 2:30pm arrival leaves you rushing the walls and skipping the museum.
+The most expensive mistake in winter is turning up mid-afternoon. With a 4pm close, a 2:30pm arrival leaves you rushing the walls and the barrack rooms.
 
 ## Getting there and pairing it up
 

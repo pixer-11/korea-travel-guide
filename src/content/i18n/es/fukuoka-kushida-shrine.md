@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fukuoka-kushida-shrine
-srcHash: '2915c2696fba'
+srcHash: 'fa95c243efa5'
 title: 'Santuario Kushida: Guía de viaje de Fukuoka (4,3★)'
 description: 'El santuario Kushida se encuentra en el distrito de Hakata, en Fukuoka, escondido en el antiguo barrio comercial, a poca distancia a pie de Canal City. 4,3★ (14.352 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El santuario Kushida se encuentra en el distrito de Hakata, en Fukuoka, escondido en el antiguo barrio comercial, a poca distancia a pie de Canal City. Abre todos los días de 9:00 a 17:00, y el momento más tranquilo para visitarlo es entre las 9:00 y las 10:00, tanto entre semana como los fines de semana; las tardes de fin de semana, entre las 11:00 y las 16:00, se llenan de gente. Calcule entre 20 y 30 minutos, más si la imponente carroza Yamakasa está expuesta.
+quickAnswer: El santuario Kushida se encuentra en el distrito de Hakata, en Fukuoka, escondido en el antiguo barrio comercial, a poca distancia a pie de Canal City. El recinto del santuario abre todos los días de 4:00 a 22:00, y el momento más tranquilo para visitarlo es entre las 9:00 y las 10:00, tanto entre semana como los fines de semana. Los fines de semana, el recinto se llena de gente entre las 11:00 y las 16:00. Calcule entre 20 y 30 minutos, más si la imponente carroza Yamakasa está expuesta.
 faq:
   - q: ¿Cómo se llega al santuario Kushida desde la estación de Hakata?
     a: Se llega caminando en unos 15 minutos, o bien tomando una parada en la línea Kūkō del metro de Fukuoka hasta la estación Nakasu-Kawabata y caminando 5 minutos desde la salida 5.
@@ -46,7 +46,7 @@ No hay estacionamiento específico para visitantes, así que lo más sencillo, s
 
 ## Cuándo ir
 
-El santuario abre todos los días de 9:00 a 17:00, y no hace falta apurarse: entre 20 y 30 minutos bastan para recorrer el recinto con calma. La afluencia es menor entre las 9:00 y las 10:00, tanto entre semana como los fines de semana, y ese es el mejor momento para tomar fotos sin gente de por medio.
+El recinto del santuario abre todos los días de 4:00 a 22:00 y la oficina del santuario abre de 9:00 a 17:00. No hace falta apurarse, pues entre 20 y 30 minutos bastan para recorrer el recinto con calma. La afluencia es menor entre las 9:00 y las 10:00, tanto entre semana como los fines de semana, y ese es el mejor momento para tomar fotos sin gente de por medio.
 
 Las tardes de fin de semana, en especial entre las 11:00 y las 16:00, atraen al mayor número de visitantes, así que conviene evitar ese horario si es posible. A principios de julio la experiencia es completamente distinta, cuando el festival Yamakasa inunda las calles cercanas: presenciarlo es emocionante, pero no es una visita tranquila.
 
@@ -54,7 +54,7 @@ Las tardes de fin de semana, en especial entre las 11:00 y las 16:00, atraen al 
 
 El santuario Kushida es realmente popular, no un hallazgo escondido en un callejón tranquilo, así que elegir bien el horario importa más que buscar una entrada "secreta".
 
-- Llegue justo a la apertura, a las 9:00, o poco después: es el momento de calma antes de que lleguen los grupos turísticos y los compradores de Kawabata.
+- Llegue a las 9:00 o poco después: es el momento de calma antes de que lleguen los grupos turísticos y los compradores de Kawabata.
 - Haga una reverencia frente al torii antes de atravesarlo, y otra frente al salón principal antes de hacer sonar la campana y aplaudir para rezar; es la etiqueta sintoísta estándar, no un gesto para la foto.
 - Para comprar el omikuji o el omamori en los pequeños mostradores del santuario, lo más práctico es llevar efectivo, ya que muchos no aceptan tarjeta.
 - Combine la visita con la cercana calle comercial cubierta Kawabata, una de las arcadas más antiguas de Hakata, en lugar de tratar el santuario como una parada aislada.

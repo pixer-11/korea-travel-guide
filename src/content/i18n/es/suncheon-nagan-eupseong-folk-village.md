@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suncheon-nagan-eupseong-folk-village
-srcHash: '25ab5d150d07'
+srcHash: '9ce99d4295c5'
 title: 'Aldea Folclórica de Nagan Eupseong: Guía de viaje de Suncheon'
 description: La Aldea Folclórica de Nagan Eupseong es un pueblo amurallado de la dinastía Joseon en Nagan-myeon, a unos 30 minutos al suroeste del centro de Suncheon, donde todavía viven unas 100 familias.
 quickAnswer: La Aldea Folclórica de Nagan Eupseong (Nagan Eupseong Folk Village) es un pueblo amurallado de la dinastía Joseon en Nagan-myeon, a unos 30 minutos al suroeste del centro de Suncheon, donde todavía viven unas 100 familias dentro de una fortaleza de piedra del siglo XV, entre casas de techo de paja. Reserva entre 1,5 y 2 horas para recorrer las murallas y callejuelas de la fortaleza, más tiempo si asistes a una actuación folclórica o pruebas alguna actividad artesanal. Se visita mejor en las horas más frescas de la mañana o al final de la tarde, y combina bien con una visita a la Reserva de Humedales de la Bahía de Suncheon (Suncheon Bay Wetland Reserve) el mismo día.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay tarifa de entrada?
     a: Normalmente hay una tarifa de entrada modesta para acceder al pueblo amurallado, aunque el precio exacto cambia con el tiempo; confirma las tarifas actuales in situ o a través de los recursos turísticos oficiales de Suncheon antes de tu visita.
   - q: ¿Cuál es la mejor época del año para visitarlo?
-    a: La primavera y el otoño ofrecen el clima más suave y la mejor luz para fotografías; el verano es húmedo y está más concurrido por visitantes nacionales, mientras que el invierno es más tranquilo pero más frío, con menos demostraciones artesanales activas.
+    a: La primavera y el otoño ofrecen el clima más suave y la mejor luz para hacer fotos. El verano es húmedo y hay más visitantes nacionales, mientras que el invierno es más tranquilo pero más frío, con menos demostraciones de artesanía. El pueblo abre todos los días de 9:00 a 17:30 de noviembre a enero, de 9:00 a 18:00 de febrero a abril y en octubre, y de 8:30 a 18:30 de mayo a septiembre.
   - q: ¿Qué más puedo combinar con esta excursión en Suncheon?
     a: La Reserva de Humedales de la Bahía de Suncheon (Suncheon Bay Wetland Reserve) y el Jardín Nacional de la Bahía de Suncheon (Suncheon Bay National Garden) están ambos a unos 30–40 minutos en coche y forman un itinerario natural de un día completo junto con la aldea folclórica.
 ---
@@ -42,7 +42,7 @@ Los puestos de comida y pequeños restaurantes dentro o cerca del pueblo sirven 
 
 La primavera (abril–mayo) y el otoño (septiembre–noviembre) traen el clima más suave y la luz más fotogénica sobre los techos de paja, especialmente a primera hora de la mañana, antes de que lleguen los grupos turísticos. El verano es húmedo y puede estar concurrido de turistas nacionales durante las vacaciones escolares, mientras que el invierno es más tranquilo pero más frío, con menos demostraciones artesanales en marcha.
 
-Las visitas en día de semana generalmente implican menos aglomeraciones y mejores oportunidades de ver a los residentes en sus tareas cotidianas, en lugar de posando para fotos.
+Entre semana suele haber menos aglomeraciones y es más fácil ver a los residentes realizando sus tareas cotidianas en vez de posar para las fotos. El pueblo cierra a las 17:30 de noviembre a enero, a las 18:00 de febrero a abril y en octubre, y a las 18:30 de mayo a septiembre.
 
 ## Alrededores y consejos
 

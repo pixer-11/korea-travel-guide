@@ -16,32 +16,25 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJa2XkrYfaQkARYBISc4qXOR4"
-  name: "Akhaltsikhe (Rabati) Castle"
-  address: "Rabati Fortress, Akhaltsikhe 0800, Georgia"
+  id: ChIJa2XkrYfaQkARYBISc4qXOR4
+  name: Akhaltsikhe (Rabati) Castle
+  address: Rabati Fortress, Akhaltsikhe 0800, Georgia
   rating: 4.7
   userRatingsTotal: 8232
-  googleMapsUrl: "https://maps.google.com/?cid=2177938515702190688&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2177938515702190688&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 41.6429854
   lng: 42.978055
-  openingHours:
-    - "Monday: 9:00 AM – 8:00 PM"
-    - "Tuesday: 9:00 AM – 8:00 PM"
-    - "Wednesday: 9:00 AM – 8:00 PM"
-    - "Thursday: 9:00 AM – 8:00 PM"
-    - "Friday: 9:00 AM – 8:00 PM"
-    - "Saturday: 9:00 AM – 8:00 PM"
-    - "Sunday: 9:00 AM – 8:00 PM"
+  hoursOmitted: Hours change through the year, see the guide
 tags:
   - "akhaltsikhe"
   - "top attraction"
-quickAnswer: Akhaltsikhe (Rabati) Castle sits on a hill above the Potskhovi River in Akhaltsikhe, southern Georgia, and you need 2–3 hours to cover the walls, the gilded-dome mosque and the history museum inside. It opens 9am–8pm every day, but hours shift through the year, so check the official site before you go. Arriving near opening usually puts you ahead of the day-trip groups heading on to Vardzia.
+quickAnswer: Akhaltsikhe (Rabati) Castle sits on a hill above the Potskhovi River in Akhaltsikhe, southern Georgia, and you need 2–3 hours to cover the walls, the gilded-dome mosque and the history museum inside. It opens at 9am and closes at 6pm from October, later in summer, so check the official site before you go. Arriving near opening usually puts you ahead of the day-trip groups heading on to Vardzia.
 faq:
   - q: How long should I spend at Rabati Castle?
     a: Plan 2–3 hours if you want the ramparts, the mosque, the palace courtyards and the history museum. A quick walk through the lower grounds takes under an hour.
   - q: What are the opening hours?
-    a: It's open 9am–8pm every day. Hours change through the year, so check the official site before you go.
+    a: It opens every day at 9am. From October it closes at 6pm, and in summer it stays open later. Hours change through the year, so check the official site before you go.
   - q: How do I get to Akhaltsikhe from Tbilisi?
     a: Take a marshrutka from Didube bus station. The trip is about three hours. From Akhaltsikhe bus station, the castle is a short taxi ride or a walk uphill.
   - q: Is the castle original or rebuilt?
@@ -50,9 +43,10 @@ faq:
     a: Yes. Vardzia is about an hour and a half south. Visit Rabati in the morning and go on to the cave monastery in the afternoon, or stay overnight in Akhaltsikhe and see the castle floodlit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
-## Seven centuries on one hilltop
+## Centuries of history on one hilltop
 
 Rabati is a walled town in miniature. Its sand-coloured stone walls climb the slope in tiers, and from them you look down on Akhaltsikhe's rooftops and the Potskhovi valley. Inside, a Georgian church, an Ottoman mosque, a minaret, a madrasa and a palace share the same courtyards.
 
@@ -73,7 +67,7 @@ Some visitors love how complete it looks, and others find it too polished. Know 
 
 This is one of the most visited sights in southern Georgia, so plan around the tour traffic.
 
-- **Timing:** it opens at 9am. Most organised tours fit Rabati in alongside Vardzia and Borjomi, so arriving at opening, or going in the late afternoon, usually beats the main wave.
+- **Timing:** it opens at 9am and, from October, closes at 6pm. Most organised tours fit Rabati in alongside Vardzia and Borjomi, so arriving at opening usually beats the main wave.
 - **Tickets:** the lower grounds are open to wander. The citadel and museum need a ticket, sold at the inner gate, where the current price is posted.
 - **Footwear:** the stairs on the ramparts are steep and uneven in places. Some sections have no railings.
 - **Dress:** the church and mosque are religious buildings. Cover your shoulders and knees, and women should carry a scarf for the church.

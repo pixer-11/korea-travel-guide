@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lyon-temple-du-change
-srcHash: '7f188adf2a55'
+srcHash: '048daca2cff1'
 title: 'Temple du Change: Guía de viaje de Lyon (4,7★)'
-description: 'Temple du Change es una antigua bolsa de comercio del siglo XVIII convertida en iglesia protestante, en pleno corazón del Vieux Lyon, que abre solo los sábados por la tarde (15:00–18:00) y los domingos por la mañana (10:00–12:30). 4,7★ (436 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Temple du Change es una antigua bolsa de comercio del siglo XVIII convertida en iglesia protestante, en pleno corazón del Vieux Lyon, que abre solo los sábados por la tarde (15:00–18:00) y los domingos por la mañana (10:00–12:30). Su fachada neoclásica y su interior luminoso con galerías merecen el pequeño desvío, y como pocos visitantes acierten con el horario, a menudo tendrás el lugar casi para ti solo. Calcula entre 15 y 20 minutos, y combínalo con un paseo por la Place du Change y las callejuelas renacentistas de los alrededores.
+description: 'Temple du Change es una antigua bolsa de comercio del siglo XVIII convertida en iglesia protestante, en pleno corazón del Vieux Lyon, que solo abre a las visitas los sábados por la tarde (15:00–18:00). 4,7★ (436 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Temple du Change es una antigua bolsa de comercio del siglo XVIII convertida en iglesia protestante, en pleno corazón del Vieux Lyon, que solo abre a las visitas los sábados por la tarde (15:00–18:00). Su fachada neoclásica y su interior luminoso con galerías merecen el pequeño desvío, y como pocos visitantes aciertan con el horario, a menudo tendrás el lugar casi para ti solo. Calcula entre 15 y 20 minutos, y combínalo con un paseo por la Place du Change y las callejuelas renacentistas de los alrededores.
 faq:
   - q: ¿Cuál es el horario de apertura de Temple du Change?
-    a: Abre solo el sábado de 15:00 a 18:00 y el domingo de 10:00 a 12:30. Está cerrado de lunes a viernes, así que organiza tu visita en torno al fin de semana.
+    a: Puedes visitarlo los sábados de 15:00 a 18:00. Los domingos por la mañana se reservan para el culto y no se admiten visitas turísticas. El resto de la semana está cerrado, así que organiza tu visita para el sábado.
   - q: ¿Hay que pagar entrada?
     a: Normalmente no hay tarifa de entrada, ya que funciona como una iglesia protestante activa, aunque es bienvenido un pequeño donativo si hay una caja disponible.
   - q: ¿Cómo se llega a Temple du Change?
@@ -26,7 +26,7 @@ Construido en la década de 1740 como la bolsa de la seda de Lyon, el edificio t
 
 ## Cómo llegar
 
-Te encontrarás en el barrio antiguo de la Presqu'île, en la Place du Change, a pocos pasos del río Saona (Saône).
+Estás en el Vieux Lyon, en la Place du Change, a pocos pasos del río Saona (Saône).
 
 La estación de metro más cercana es Vieux Lyon, en la Línea D, a unos cinco minutos a pie a través de las traboules cubiertas y las estrechas calles del barrio renacentista. Si ya estás explorando la Rue Saint-Jean o la Rue du Boeuf, pasarás a una o dos manzanas sin ni siquiera buscarlo.
 
@@ -42,9 +42,7 @@ Dedícale entre 15 y 20 minutos. Es un espacio pequeño, pero singular, y merece
 
 Este es el detalle que suele confundir a la gente: Temple du Change tiene un horario realmente limitado.
 
-Solo abre:
-- **Sábado**, 15:00–18:00
-- **Domingo**, 10:00–12:30
+Solo abre a las visitas los **sábados, de 15:00 a 18:00**. Los domingos por la mañana se reservan para el culto y no se admiten visitas turísticas.
 
 Cerrado el resto de la semana. Como la ventana de apertura es tan estrecha, comprueba el horario antes de planear tu día alrededor de la visita: un viaje en vano se evita fácilmente con cinco minutos de planificación.
 
@@ -52,10 +50,10 @@ Cerrado el resto de la semana. Como la ventana de apertura es tan estrecha, comp
 
 Los habitantes de Lyon lo consideran una curiosidad arquitectónica tranquila más que una parada imprescindible, y ese es exactamente el enfoque correcto.
 
-- **Momento ideal:** Ve temprano dentro de la franja del sábado (poco después de las 15:00) o justo a la apertura del domingo; ambos horarios son cortos, así que llegar tarde puede significar ir con prisas.
-- **Entrada:** Por lo general no hay taquilla ni tarifa de entrada; funciona como un lugar de culto activo, así que habla en voz baja y guarda el móvil, especialmente si hay un servicio en curso el domingo por la mañana.
+- **Momento ideal:** Ve el sábado poco después de las 15:00, en cuanto abra. El horario de visitas es breve, así que si llegas tarde quizá tengas que ir con prisas.
+- **Entrada:** Por lo general no hay taquilla ni se cobra entrada. Es un lugar de culto activo, así que habla en voz baja y guarda el móvil.
 - **Pago:** Aun así, lleva algo de cambio: muchas iglesias pequeñas de Lyon tienen una caja de donativos cerca de la puerta, y es costumbre dejar una moneda o dos si puedes.
-- **Etiqueta:** Viste de forma modesta, como lo harías para cualquier iglesia en funcionamiento, y evita visitarla en mitad de un servicio a menos que planees sentarte en silencio al fondo.
+- **Etiqueta:** Viste con discreción, como harías al visitar cualquier iglesia en activo, y deja las mañanas de los domingos para los fieles.
 - **El error que hay que evitar:** Suponer que tiene un horario regular tipo museo. La mayoría de los visitantes que se lo pierden lo hacen porque se presentan un día de semana.
 
 Como todavía está fuera del radar de la mayoría de los turistas, normalmente puedes tomarte tu tiempo aquí sin tener que hacerte sitio entre la multitud, algo poco habitual en esta zona tan visitada del Vieux Lyon.

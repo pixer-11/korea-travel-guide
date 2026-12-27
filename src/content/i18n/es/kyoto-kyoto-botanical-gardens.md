@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kyoto-kyoto-botanical-gardens
-srcHash: '85087d6eb5e8'
+srcHash: '4f38b84dfb4c'
 title: 'Jardín Botánico de Kioto: Guía de viaje (4,4★)'
-description: 'El Jardín Botánico de Kioto se encuentra en Shimogamo, en el distrito de Sakyo, a poca distancia a pie del río Kamo, y abre todos los días del año de 9:00 a 17:00. 4,4★ (7.722 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Botánico de Kioto se encuentra en Shimogamo, en el distrito de Sakyo, a poca distancia a pie del río Kamo, y abre todos los días del año de 9:00 a 17:00. Atrae a multitudes considerables durante los cerezos en flor de primavera y el follaje otoñal, por lo que se trata de un lugar muy visitado y no de un secreto local tranquilo. Conviene reservar entre dos y tres horas, más si el invernadero y la rosaleda coinciden en temporada.
+description: 'El Jardín Botánico de Kioto se encuentra en Shimogamo, en el distrito de Sakyo, a poca distancia a pie del río Kamo, y suele abrir de 9:00 a 17:00. 4,4★ (7.722 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Botánico de Kioto se encuentra en Shimogamo, en el distrito de Sakyo, a poca distancia a pie del río Kamo, y suele abrir de 9:00 a 17:00. Atrae a multitudes considerables durante los cerezos en flor de primavera y el follaje otoñal, por lo que se trata de un lugar muy visitado y no de un secreto local tranquilo. Conviene reservar entre dos y tres horas, más si el invernadero y la rosaleda coinciden en temporada.
 faq:
   - q: ¿Cómo se llega al Jardín Botánico de Kioto?
     a: Tome la línea de metro Karasuma hasta la estación de Kitayama (entrada principal norte, salida 3) o hasta la estación de Kitaoji, una parada al sur, para acceder por una segunda entrada. Ambas quedan a poca distancia a pie de las taquillas.
   - q: ¿Cuál es el horario de apertura?
-    a: El jardín abre todos los días, incluidos los fines de semana, de 9:00 a 17:00 durante todo el año, sin días de cierre ni horarios reducidos.
+    a: El jardín abre todos los días de 9:00 a 17:00, con último acceso a las 16:00. Cierra del 28 de diciembre al 4 de enero, ambos inclusive.
   - q: ¿El invernadero está incluido en la entrada general?
-    a: No. El invernadero (conservatorio) requiere una entrada aparte que se compra en su propio acceso, a unos cinco minutos a pie de la puerta principal; conviene confirmar en la taquilla el precio combinado vigente.
+    a: No. El invernadero requiere una entrada aparte que se compra en su propio acceso, a unos cinco minutos a pie de la puerta principal. Abre de 10:00 a 16:00, con último acceso a las 15:30.
   - q: ¿Cuál es la mejor época para ver los cerezos en flor o el follaje otoñal?
     a: De finales de marzo a principios de abril para la arboleda de cerezos, y de mediados a finales de noviembre para los arces alrededor del jardín del estanque. Ambos son los periodos de mayor afluencia, así que las mañanas entre semana justo a la apertura resultan más tranquilas que las tardes de fin de semana.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -48,11 +48,11 @@ Ambos periodos son también los de mayor afluencia, ya que se trata de una parad
 
 La entrada general da acceso a los jardines al aire libre, pero el gran invernadero situado cerca del centro del recinto requiere una entrada adicional, que se compra en su propio acceso. Es fácil pasar de largo sin darse cuenta si no se sabe que existe. En su interior, el recorrido va desde los cactus del desierto hasta una sala tropical húmeda con orquídeas y palmeras, una parada útil en un día de lluvia por tratarse de un espacio totalmente cubierto.
 
-Conviene comprar la entrada del invernadero nada más llegar, en vez de decidirlo más tarde: el acceso queda a cinco minutos a pie de la puerta principal, y así se evita tener que volver sobre los propios pasos. También conviene confirmar en la taquilla el precio combinado vigente, ya que las tarifas del jardín y del invernadero suelen venderse por separado.
+Si llegas a las 9:00, recorre primero los jardines al aire libre y luego dirígete al invernadero a las 10:00, cuando abre, para comprar la entrada. También conviene confirmar en la taquilla el precio combinado vigente, ya que las tarifas del jardín y del invernadero suelen venderse por separado.
 
 ## Cómo recorrer el recinto sin desperdiciar la visita
 
-De 9:00 a 17:00, todos los días de la semana: ese es el horario fijo del jardín, sin días de cierre ni horarios reducidos que deban tenerse en cuenta. Llegar cerca de la apertura importa más en abril y en noviembre que en cualquier otra época; hacia media mañana, en un fin de semana despejado, los senderos centrales cercanos a la arboleda de cerezos y al jardín del estanque se llenan de gente.
+El jardín abre todos los días de 9:00 a 17:00, con último acceso a las 16:00. Cierra del 28 de diciembre al 4 de enero, ambos inclusive. Llegar cerca de la apertura importa más en abril y en noviembre que en cualquier otra época; hacia media mañana, en un fin de semana despejado, los senderos centrales cercanos a la arboleda de cerezos y al jardín del estanque se llenan de gente.
 
 Conviene llevar efectivo como respaldo para la taquilla del invernadero y para pequeñas compras en los quioscos, ya que no todos los puntos de venta aceptan tarjeta. Los bancos se reparten generosamente por las zonas de césped, así que comer algo preparado de antemano junto al jardín es una manera habitual y tranquila de pasar la parte central de la visita, sin necesidad de apresurarse hacia algún restaurante cercano.
 

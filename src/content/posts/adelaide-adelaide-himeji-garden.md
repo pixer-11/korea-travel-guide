@@ -15,26 +15,18 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJI0IWX8POsGoRZkwTur16aRg"
-  name: "Adelaide Himeji Garden"
-  address: "Cnr South Terrace &, Glen Osmond Rd, Adelaide SA 5000, Australia"
+  id: ChIJI0IWX8POsGoRZkwTur16aRg
+  name: Adelaide Himeji Garden
+  address: Cnr South Terrace &, Glen Osmond Rd, Adelaide SA 5000, Australia
   rating: 4.7
   userRatingsTotal: 3487
-  googleMapsUrl: "https://maps.google.com/?cid=1759072084754123878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1759072084754123878&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -34.9355647
   lng: 138.6098218
-  phone: "+61 8 8203 7203"
-  openingHours:
-    - "Monday: 8:00 AM – 5:30 PM"
-    - "Tuesday: 8:00 AM – 5:30 PM"
-    - "Wednesday: 8:00 AM – 5:30 PM"
-    - "Thursday: 8:00 AM – 5:30 PM"
-    - "Friday: 8:00 AM – 5:30 PM"
-    - "Saturday: 8:00 AM – 5:30 PM"
-    - "Sunday: 8:00 AM – 5:30 PM"
+  phone: +61 8 8203 7203
   busyness:
-    updated: 2026-09-28
+    updated: 2026-09-28T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 9
@@ -48,24 +40,26 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_6752613631727554776b5a526f47734f503858574930494a496843"
+    venueId: ven_6752613631727554776b5a526f47734f503858574930494a496843
+  hoursOmitted: Closes later during daylight saving, see the guide
 tags:
   - "adelaide"
   - "hidden gem"
-quickAnswer: "Adelaide Himeji Garden is a small traditional Japanese garden on the corner of South Terrace and Glen Osmond Road, on the southern edge of Adelaide's city centre. It is open daily from 8am to 5:30pm. Come between 8am and 10am on weekdays, or 8am to 9am at weekends, because from 10am to 5pm on weekends it fills up."
+quickAnswer: Adelaide Himeji Garden is a small traditional Japanese garden on the corner of South Terrace and Glen Osmond Road, on the southern edge of Adelaide's city centre. It opens daily at 8am and closes at 5:30pm, or between 7:30pm and 8:30pm during daylight saving. Come between 8am and 10am on weekdays, or 8am to 9am at weekends, because from 10am to 5pm on weekends it fills up.
 faq:
-  - q: "When is the quietest time to visit Adelaide Himeji Garden?"
-    a: "On weekdays, between 8am and 10am. At weekends only 8am to 9am is quiet. Avoid 10am to 5pm on weekends, which is the busiest period."
-  - q: "What are the opening hours?"
-    a: "It opens at 8am and closes at 5:30pm, seven days a week."
-  - q: "How long should I spend there?"
-    a: "Allow 30 to 45 minutes to walk the paths and stop at the viewpoints. The garden is compact, so it's easy to pair with Veale Gardens or a café on Hutt Street."
-  - q: "How do I get to the garden?"
-    a: "It's on the corner of South Terrace and Glen Osmond Road, on the south-eastern edge of the city centre. You can walk from the southern end of Hutt Street, walk about 20 minutes from Victoria Square, or take a bus along Glen Osmond Road."
-  - q: "What is there to see inside?"
-    a: "There's an ornamental gate, a lake-and-mountain garden, a raked-gravel dry garden, stone lanterns and a teahouse. The garden reflects Adelaide's sister-city tie with Himeji in Japan."
+  - q: When is the quietest time to visit Adelaide Himeji Garden?
+    a: On weekdays, between 8am and 10am. At weekends only 8am to 9am is quiet. Avoid 10am to 5pm on weekends, which is the busiest period.
+  - q: What are the opening hours?
+    a: It opens at 8am, seven days a week. During daylight saving it closes at 7:30pm in October and March, 8pm in November and February, and 8:30pm in December and January. Outside daylight saving it closes at 5:30pm.
+  - q: How long should I spend there?
+    a: Allow 30 to 45 minutes to walk the paths and stop at the viewpoints. The garden is compact, so it's easy to pair with Veale Gardens or a café on Hutt Street.
+  - q: How do I get to the garden?
+    a: It's on the corner of South Terrace and Glen Osmond Road, on the south-eastern edge of the city centre. You can walk from the southern end of Hutt Street, walk about 20 minutes from Victoria Square, or take a bus along Glen Osmond Road.
+  - q: What is there to see inside?
+    a: There's an ornamental gate, a lake-and-mountain garden, a raked-gravel dry garden, stone lanterns and a teahouse. The garden reflects Adelaide's sister-city tie with Himeji in Japan.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A walled pocket of Japan on South Terrace
@@ -94,7 +88,7 @@ Timing matters more here than at bigger gardens. The space is small and the path
 
 On weekdays it's calmest between 8am and 10am. At weekends only the first hour, 8am to 9am, is reliably quiet. Try not to arrive between 10am and 5pm on a Saturday or Sunday. That stretch is the busiest, and people wait at the stepping stones for others to cross.
 
-The gates open at 8am and close at 5:30pm every day of the week. Late afternoon on a weekday works if you can't make the morning. Leave yourself enough time before closing, because this isn't a garden to rush.
+The gates open at 8am every day of the week and close at 5:30pm, or between 7:30pm and 8:30pm during daylight saving, from October to early April. Late afternoon on a weekday works if you can't make the morning. Leave yourself enough time before closing, because this isn't a garden to rush.
 
 ## Walking the garden the way it was designed
 

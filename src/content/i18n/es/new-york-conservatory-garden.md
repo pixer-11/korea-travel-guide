@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-york-conservatory-garden
-srcHash: '44cb42f3ec4e'
+srcHash: 'f6344a27f285'
 title: 'Conservatory Garden: Guía de viaje de Nueva York (4.8★)'
-description: 'Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 2,4 hectáreas dividido en secciones italiana, francesa e inglesa, abierto de 8am a 8pm. 4.8★ (2,964 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 2,4 hectáreas dividido en secciones italiana, francesa e inglesa, abierto de 8am a 8pm. Es uno de los rincones más tranquilos del parque. Según las previsiones de afluencia, las horas más tranquilas son de 2pm a 4pm entre semana y de 1pm a 3pm los fines de semana, así que conviene visitarlo a primera hora de la tarde en lugar de una mañana de fin de semana en verano. Basta con 45 minutos a una hora, más si uno se queda un rato junto a las fuentes.
+description: 'Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 6 acres (unas 2,4 hectáreas) dividido en secciones italiana, francesa e inglesa, abierto desde las 8am. 4.8★ (2,964 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 6 acres (unas 2,4 hectáreas) dividido en secciones italiana, francesa e inglesa, abierto desde las 8am. Cierra a las 5pm de noviembre a febrero, a las 6pm en marzo y octubre, a las 7pm en abril y septiembre, a las 8pm del 1 de mayo al 14 de agosto y a las 7:30pm del 15 al 31 de agosto. Es uno de los rincones más tranquilos del parque. Según las previsiones de afluencia, las horas más tranquilas son de 2pm a 4pm entre semana y de 1pm a 3pm los fines de semana, así que conviene visitarlo a primera hora de la tarde en lugar de una mañana de fin de semana en verano. Basta con 45 minutos a una hora, más si uno se queda un rato junto a las fuentes.
 faq:
   - q: ¿Cómo se llega al Conservatory Garden?
     a: Se entra a Central Park por la 5th Avenue con la calle 105, a través de la Vanderbilt Gate. En metro, se puede tomar la línea 6 hasta la calle 103 (y caminar hacia el norte) o las líneas 2/3 hasta Central Park North–110th Street.
   - q: ¿Se paga entrada?
-    a: 'No, el acceso es gratuito: el jardín está abierto al público todos los días de 8am a 8pm, igual que el resto de Central Park.'
+    a: No, el acceso es gratuito. El jardín abre todos los días a las 8am y tiene un horario más corto que el resto de Central Park. Cierra a las 5pm de noviembre a febrero, a las 6pm en marzo y octubre, a las 7pm en abril y septiembre, a las 8pm del 1 de mayo al 14 de agosto y a las 7:30pm del 15 al 31 de agosto.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
     a: Entre semana, el momento más tranquilo va de 2pm a 4pm, y los fines de semana, de 1pm a 3pm. Si se busca tranquilidad, conviene evitar las mañanas de los sábados y domingos.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -28,7 +28,7 @@ Es el único jardín formal dentro de Central Park, construido en 1937 sobre el 
 
 El jardín se encuentra en el 1233 de la 5th Avenue, en el borde oriental del parque a la altura de la calle 105, en East Harlem, en el límite norte del Upper East Side. La entrada más directa es la Vanderbilt Gate, una verja de hierro forjado rescatada de una mansión Vanderbilt demolida en la calle 58. Hay que buscar su ornamentación dorada, orientada hacia la 5th Avenue.
 
-En metro, se puede tomar la línea 6 hasta la calle 103 y caminar tres manzanas hacia el norte y una hacia el oeste, o bien las líneas 2/3 hasta Central Park North–110th Street y cruzar el parque hacia el sur. El autobús más cercano es el M1 o el M3, que suben por la 5th Avenue.
+En metro, se puede tomar la línea 6 hasta la calle 103 y caminar hacia el norte hasta la calle 105 y luego hacia el oeste hasta la 5th Avenue, o bien tomar las líneas 2/3 hasta Central Park North–110th Street y cruzar el parque hacia el sur. El autobús más cercano es el M1 o el M3, que suben por la 5th Avenue.
 
 ## Qué ver
 
@@ -40,7 +40,7 @@ Hacia el otoño, los crisantemos toman el Jardín Francés, y hasta en invierno 
 
 ## Cuándo ir
 
-El jardín abre todos los días de 8am a 8pm, y vale la pena planear la visita según la afluencia de gente. Los fines de semana hay más gente, cuando las fuentes y los parterres en flor atraen a fotógrafos, paseadores de perros y familias de picnic; así que para sentir el lugar más parecido a una tarde entre semana cualquiera, conviene ir entre la 1pm y las 3pm.
+El jardín abre todos los días a las 8am, y vale la pena planear la visita según la afluencia de gente. Cierra a las 5pm de noviembre a febrero, a las 6pm en marzo y octubre, a las 7pm en abril y septiembre, a las 8pm del 1 de mayo al 14 de agosto y a las 7:30pm del 15 al 31 de agosto. Los fines de semana hay más gente, cuando las fuentes y los parterres en flor atraen a fotógrafos, paseadores de perros y familias de picnic; así que para sentir el lugar más parecido a una tarde entre semana cualquiera, conviene ir entre la 1pm y las 3pm.
 
 Entre semana, el momento de menor afluencia va de 2pm a 4pm, cuando ya hace rato que se han ido quienes salen a correr por la mañana. Las mañanas y el mediodía entre semana suelen tener más movimiento en comparación.
 

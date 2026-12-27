@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nantes-chateau-des-ducs-de-bretagne
-srcHash: '7ba4d1df21f5'
+srcHash: '8a11b127398a'
 title: 'Castillo de los Duques de Bretaña: guía de viaje de Nantes (4,5★)'
-description: 'El Castillo de los Duques de Bretaña se encuentra en pleno centro de Nantes, en 4 Pl. Marc Elder, abierto todos los días de 10:00 a 19:00. 4,5★ (25.001 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: El Castillo de los Duques de Bretaña se encuentra en pleno centro de Nantes, en 4 Pl. Marc Elder, abierto todos los días de 10:00 a 19:00. El patio y las murallas son gratuitos y se pueden recorrer en cualquier momento, pero si vas a pagar la entrada al museo de historia que hay dentro, conviene ir un día entre semana o después de las 18:00 los fines de semana para evitar las aglomeraciones. Calcula entre 1,5 y 2 horas para el museo, o menos si solo vas a ver las murallas y el foso.
+description: 'El Castillo de los Duques de Bretaña se encuentra en pleno centro de Nantes, en 4 Pl. Marc Elder, y su horario varía según la temporada. 4,5★ (25.001 reseñas): lo que opinan los visitantes, horarios y consejos.'
+quickAnswer: El Castillo de los Duques de Bretaña se encuentra en pleno centro de Nantes, en 4 Pl. Marc Elder, y su horario varía según la temporada. Puedes recorrer gratis el patio y las murallas de 8:30 a 20:00, con último acceso a las 19:45. El museo de historia abre de martes a domingo de 10:00 a 18:00 de septiembre a junio, y todos los días de 10:00 a 19:00 en julio y agosto. Ve de martes a viernes para evitar las aglomeraciones. Calcula entre 1,5 y 2 horas para el museo, o menos si solo vas a ver las murallas y el foso.
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar el castillo?
     a: Calcula entre 1,5 y 2 horas si vas a visitar el museo de historia que hay dentro. Si solo vas a recorrer el patio y las murallas de acceso gratuito, con 30-40 minutos es suficiente.
   - q: ¿Es gratis la visita?
     a: El patio, el paseo por el foso y las murallas tienen entrada gratuita. Solo se paga entrada para el Museo de Historia de Nantes y las exposiciones temporales que pueda haber.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Entre semana la afluencia es tranquila durante todo el horario de apertura, de 10:00 a 19:00. Los fines de semana conviene evitar la franja de 11:00 a 18:00, que es la más concurrida, y visitar en cambio la última hora antes del cierre, de 18:00 a 19:00.
+    a: El museo está más tranquilo entre semana. De septiembre a junio abre de martes a domingo de 10:00 a 18:00, y en julio y agosto, todos los días de 10:00 a 19:00. El último acceso es 30 minutos antes del cierre. Los fines de semana, llega a las 10:00 para evitar la franja más concurrida, de 11:00 a 18:00.
   - q: ¿Cómo se llega en transporte público?
     a: Toma el tranvía de la línea 1 hasta la parada Duchesse Anne, situada justo al lado del foso del castillo. También se puede llegar caminando desde la estación de Nantes en unos 10 minutos.
   - q: ¿Qué hay cerca para completar la visita durante el día?
@@ -28,7 +28,7 @@ El castillo se encuentra en 4 Pl. Marc Elder, en pleno centro histórico de Nant
 
 ## Qué ver y qué hacer
 
-El foso seco y las murallas están abiertos a todo el mundo sin necesidad de entrada, y se puede recorrer gratis un buen tramo de las murallas. En el interior, el Museo de Historia de Nantes ocupa los antiguos edificios ducales y narra la historia de la ciudad, desde su etapa como puerto atlántico del comercio de esclavos hasta el declive industrial y su posterior reinvención.
+El foso seco y las murallas están abiertos a todo el mundo sin necesidad de entrada, y se puede recorrer gratis un buen tramo de las murallas. El patio y las murallas abren todos los días de 8:30 a 20:00, con último acceso 15 minutos antes del cierre. El jardín del foso abre todos los días de 8:00 a 19:00 de septiembre a junio y de 8:00 a 20:00 en julio y agosto. En el interior, el Museo de Historia de Nantes ocupa los antiguos edificios ducales y narra la historia de la ciudad, desde su etapa como puerto atlántico del comercio de esclavos hasta el declive industrial y su posterior reinvención.
 
 No te pierdas:
 - Las maquetas que muestran cómo creció el puerto y la ciudad a lo largo de los siglos
@@ -40,16 +40,16 @@ Si quieres visitar el museo con calma, resérvate entre 1,5 y 2 horas. Si solo v
 
 ## Cuándo ir
 
-El castillo abre todos los días de 10:00 a 19:00, sin cierre al mediodía que haya que tener en cuenta. Esto es útil porque ofrece una franja completa de nueve horas, en lugar de un margen estrecho.
+El interior del castillo, el museo y las exposiciones abren de martes a domingo de 10:00 a 18:00 de septiembre a junio, y todos los días de 10:00 a 19:00 en julio y agosto. El último acceso al museo es 30 minutos antes del cierre. El 24 y el 31 de diciembre, el interior del castillo cierra a las 16:00 y el patio y las murallas a las 17:00. Todo el recinto cierra el 1 de enero, el 1 de mayo, el 1 de noviembre y el 25 de diciembre.
 
-Los fines de semana la afluencia crece rápido: la mayor concentración de visitantes se da entre las 11:00 y las 18:00, tanto el sábado como el domingo. Si solo puedes ir en fin de semana, procura hacerlo en la última hora antes del cierre, de 18:00 a 19:00, cuando la afluencia baja notablemente. Entre semana, en cambio, el aforo se mantiene manejable durante todo el horario de 10:00 a 19:00, por lo que no hace falta calcular tanto el momento exacto.
+Los fines de semana la afluencia crece rápido: la mayor concentración de visitantes se da entre las 11:00 y las 18:00, tanto el sábado como el domingo. Si en julio o agosto solo puedes ir en fin de semana, llega a las 10:00 para hacer una visita completa al museo. Si te basta con una visita más breve, procura llegar a las 18:00, cuando la afluencia baja notablemente, y entra en el museo a más tardar a las 18:30. Los días entre semana en que abre el museo, la afluencia es moderada durante toda la jornada, por lo que no hace falta calcular tanto el momento exacto.
 
 ## Cómo visitarlo como un local
 
 Este es uno de los lugares más visitados de Nantes, así que el truco no está en encontrar una entrada secreta, sino en elegir bien el momento y saber qué es gratuito.
 
 - Recorre el patio y las murallas sin necesidad de entrada; solo se paga para acceder al museo y a las exposiciones temporales.
-- Evita la franja concurrida de los fines de semana, de 11:00 a 18:00, si quieres tener las salas del museo para ti solo: ve entre semana o aprovecha la última hora antes del cierre a las 19:00 durante el fin de semana.
+- Evita la franja concurrida de los fines de semana, de 11:00 a 18:00, si quieres tener las salas del museo para ti solo: ve de martes a viernes o, si vas en fin de semana, llega a la hora de apertura.
 - En temporada alta, compra las entradas en las máquinas del propio recinto o por internet con antelación para evitar la cola en la puerta.
 - El pago se hace con tarjeta o efectivo en la taquilla, sin ninguna costumbre local especial que deba tenerse en cuenta.
 - Los propios habitantes de Nantes suelen usar el patio como atajo y punto de encuentro más que como una parada turística, así que no sorprende que a veces parezca más una plaza pública que un monumento silencioso.

@@ -21,20 +21,9 @@ place:
   lat: 50.112539999999996
   lng: 8.672139999999999
   phone: +49 69 913201
-  openingHours:
-    - 'Monday: 10:00 AM – 9:00 PM'
-    - 'Tuesday: 10:00 AM – 9:00 PM'
-    - 'Wednesday: 10:00 AM – 9:00 PM'
-    - 'Thursday: 10:00 AM – 9:00 PM'
-    - 'Friday: 10:00 AM – 11:00 PM'
-    - 'Saturday: 10:00 AM – 11:00 PM'
-    - 'Sunday: 10:00 AM – 9:00 PM'
   busyness:
     updated: 2026-10-02T00:00:00.000Z
-    weekdayQuiet:
-      - 19
-      - 20
-      - 21
+    weekdayQuiet: []
     weekdayBusy:
       - 11
       - 12
@@ -51,29 +40,26 @@ place:
       - 16
       - 17
       - 18
-      - 19
-      - 20
-      - 21
-      - 22
     venueId: ven_3835683237437479347865526355765063494b737530584a496843
+  hoursOmitted: Hours change with the clocks, see the guide
 tags:
   - frankfurt
   - top attraction
-quickAnswer: MAIN TOWER is the 200-metre skyscraper on Neue Mainzer Straße in Frankfurt's banking district, and the only high-rise in the city with a public open-air observation deck on its roof. It is calmest on weekday evenings from 7pm to 10pm, and Friday and Saturday hours run to 11pm, so a late visit gets you the lit skyline with the fewest people.
+quickAnswer: MAIN TOWER is the 200-metre skyscraper on Neue Mainzer Straße in Frankfurt's banking district, and the only high-rise in the city with a public open-air observation deck on its roof. It opens at 10am. In summer it closes at 9pm, or 11pm on Friday and Saturday, and in winter two hours earlier. For a quiet visit that ends with the city lights coming on, try a Friday evening in summer from 7pm.
 faq:
   - q: When is the quietest time to visit Main Tower?
-    a: On weekdays it is calmest from 7pm to 10pm. Monday to Thursday the tower closes at 9pm, so that means 7pm until closing; on Friday it stays open until 11pm. On weekends the crowd data shows a quiet window across the whole day, 10am to 11pm, with no specific peak flagged.
+    a: In summer it's calmest from 7pm on weekdays, and on Fridays you have until 11pm. In winter the platform closes at 7pm from Monday to Thursday, so Friday is the only quiet weekday evening. Weekends are quiet throughout opening hours, with no specific peak.
   - q: How do I get to Main Tower by public transport?
     a: Take the S-Bahn to Taunusanlage, or the U-Bahn (U1–U5, U8) to Willy-Brandt-Platz. Either way it is a short walk to Neue Mainzer Str. 52–58. From Frankfurt Airport, the S-Bahn reaches Taunusanlage directly.
   - q: What are the opening hours?
-    a: 10am to 9pm Sunday to Thursday, and 10am to 11pm on Friday and Saturday. Last entry is earlier than closing. The open-air deck can shut at short notice in storms or high wind, so check the official site on bad-weather days.
+    a: In summer the platform opens from 10am to 9pm Sunday to Thursday and on public holidays, and from 10am to 11pm on Friday and Saturday. In winter it closes two hours earlier, at 7pm and 9pm. The switch comes when the clocks change. The last lift up leaves 45 minutes before closing. The open-air deck can shut at short notice in storms or high wind, so check the official site on bad-weather days.
   - q: Is there a security check, and what should I leave behind?
     a: Yes. It is an airport-style check at street level with a bag scanner and a walk-through detector. Leave large luggage at your hotel or in station lockers, and leave pocket knives and similar items behind.
   - q: How long should I plan for the visit?
     a: Allow about an hour, including security, the lift and a full lap of the platform. Add time if you stop in the lobby to see Bill Viola's video installation and Stephan Huber's mosaic.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-02'
+updatedDate: '2026-12-28'
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/494865232_nPXcwFDvoZaIOdLP2v2usoaFby-oVCySZivFEU8Ztos.jpg
   credit: 'Photo: Foursquare user content (Main Tower)'
@@ -91,7 +77,7 @@ The building at Neue Mainzer Str. 52–58 was finished in 1999. It is the headqu
 
 ## Getting to Neue Mainzer Straße
 
-You will find the tower on the western edge of the Innenstadt, where the old ramparts became the Taunusanlage park. Two stations put you within a few minutes' walk:
+You will find the tower on the western edge of the Innenstadt, where the old ramparts became the Taunusanlage park. Three stations are within walking distance:
 
 - **Taunusanlage** (S-Bahn, the central tunnel served by most S-lines): walk south-east through the park.
 - **Willy-Brandt-Platz** (U-Bahn U1–U5 and U8): walk north along Neue Mainzer Straße.
@@ -126,13 +112,13 @@ The deck closes when the weather turns. Thunderstorms, ice or strong wind shut t
 
 ## Timing the evening: why late beats early
 
-The opening hours suit a sunset visit. Every day the tower opens at 10am. It closes at 9pm Sunday to Thursday and runs to 11pm on Friday and Saturday.
+The opening hours suit a sunset visit. Every day the tower opens at 10am. In summer it closes at 9pm Sunday to Thursday and runs to 11pm on Friday and Saturday. In winter it closes two hours earlier, at 7pm and 9pm.
 
-The crowd forecast points the same way. On weekdays the calmest stretch is 7pm–10pm. From Monday to Thursday that means 7pm until the 9pm close. On Friday the quiet window runs a full three hours, with the lights of the financial district coming on around you.
+The crowd forecast points the same way. In summer, 7pm is a quiet time to arrive from Monday to Thursday, two hours before closing. On summer Fridays the quiet window runs from 7pm to 10pm, with the lights of the financial district coming on around you. In winter, Friday is the only weekday the platform is still open after 7pm.
 
-Weekends show a quiet window across the whole day, 10am–11pm, with no single rush hour flagged. Saturday is the most relaxed day to drift up whenever suits you. On Sunday, remember the earlier 9pm close.
+Weekends are quiet throughout opening hours, with no single rush hour. Saturday is the most relaxed day to drift up whenever suits you. On Sunday, remember the earlier close at 9pm in summer and 7pm in winter.
 
-Last admission comes before the listed closing time, and weather can cut an evening short. Don't time your visit for the final minutes.
+The last lift up leaves 45 minutes before closing, and weather can cut an evening short. Don't time your visit for the final minutes.
 
 ## Getting up without the wait
 

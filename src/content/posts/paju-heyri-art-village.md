@@ -23,23 +23,23 @@ gallery:
 place:
   id: ChIJcTadCoqLfDURjHexFkzDstI
   name: Paju Heyri Art Village
-  address: '82-105 Heyrimaeul-gil, Tanhyeon-myeon, Paju-si, Gyeonggi-do, South Korea'
+  address: 82-105 Heyrimaeul-gil, Tanhyeon-myeon, Paju-si, Gyeonggi-do, South Korea
   rating: 4
   userRatingsTotal: 8134
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15182412025385023372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15182412025385023372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.788841399999995
   lng: 126.69872199999999
   phone: +82 31-946-8551
   openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 8:00 AM – 6:00 PM'
-    - 'Wednesday: 8:00 AM – 6:00 PM'
-    - 'Thursday: 8:00 AM – 6:00 PM'
-    - 'Friday: 8:00 AM – 6:00 PM'
-    - 'Saturday: 8:00 AM – 6:00 PM'
-    - 'Sunday: 8:00 AM – 6:00 PM'
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
+  hoursSource: https://www.heyri.net/guide/?bmode=view&idx=10777171&q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&t=board
 tags:
   - paju
   - Heyri Art Village
@@ -66,7 +66,7 @@ faq:
 aiGenerated: true
 draft: false
 country: South Korea
-updatedDate: '2026-10-17'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -77,9 +77,9 @@ It's less about any single blockbuster attraction and more about wandering: unex
 
 ## Getting there
 
-Heyri sits in Tanhyeon-myeon, Paju, roughly 30–35 km northwest of Seoul, along the same corridor that leads toward Imjingak and the DMZ border area. There is no subway station directly in the village, so most visitors combine two legs:
+Heyri sits in Tanhyeon-myeon, Paju, roughly 30–35 km northwest of Seoul, along the same corridor that leads toward Imjingak and the DMZ border area. There is no subway station directly in the village, but there are a few ways to get there:
 
-- **Bus + subway combo:** Take Seoul Subway Line 3 to Daegok Station, then transfer to a local bus (historically the 021, 058, or similar routes serving Tanhyeon/Heyri (verify current route numbers on Naver or Kakao Map, as they change)) travel time from Daegok is about 20–30 minutes depending on traffic.
+- **Bus + subway combo:** Take Seoul Subway Line 3 to Daegok Station, then transfer to a local bus toward Tanhyeon/Heyri. Routes have included the 021 and 058, but check current numbers on Naver or Kakao Map. The journey from Daegok takes about 20–30 minutes depending on traffic.
 - **Direct bus from Seoul:** Intercity or express buses run from Hapjeong or Sinchon areas toward Paju's Tanhyeon/Heyri stop; check current schedules since routes are periodically adjusted.
 - **Car or taxi:** Driving takes about 40–50 minutes from central Seoul via the Jayuro (Freedom Road), and Heyri has ample parking, which makes a rental car or taxi the least fussy option for families.
 
@@ -89,16 +89,16 @@ Many visitors also book a half-day tour that bundles Heyri with Imjingak or the 
 
 Budget at least 3–4 hours to walk the village properly; it's larger and hillier than photos suggest. Highlights to look for as you wander:
 
-- **Small themed museums**, Heyri is known for niche collections: rooms devoted to book art, photography, illustration, and Korean modern art. Names and hours change, so treat this as a "discover as you go" experience rather than following a fixed checklist.
+- **Small themed museums**. Heyri is known for niche collections, with rooms devoted to book art, photography, illustration and Korean modern art. Names and hours change, so treat this as a "discover as you go" experience rather than following a fixed checklist.
 - **Architecture itself**. Many buildings were designed by notable Korean architects as personal statements, so even skipping the paid exhibits, the walk past corrugated steel facades, exposed concrete, and cantilevered rooflines is worthwhile.
-- **Bookshops and design stores**, Independent bookshops and craft/design boutiques are scattered throughout, reflecting the founders' literary roots.
-- **Cafés with a view**, Several multi-story cafés built into the hillside offer rooftop or window seating overlooking the village rooftops and surrounding countryside, a good rest stop midway through a walk.
-- **Outdoor sculpture and open lawns**, Public art installations sit between buildings, and open green spaces make it comfortable for kids to run around between stops.
+- **Bookshops and design stores**. Independent bookshops and craft and design boutiques are scattered throughout, reflecting the founders' literary roots.
+- **Cafés with a view**. Several multi-story cafés built into the hillside offer rooftop or window seating overlooking the village and surrounding countryside. They make a good rest stop midway through a walk.
+- **Outdoor sculpture and open lawns**. Public art installations sit between buildings, and open green spaces give children room to run around between stops.
 
 ## When to go
 
-Spring (April–May) and autumn (late September–November) are the most comfortable seasons, with mild temperatures for walking outdoors between buildings. Weekday mornings are noticeably quieter than weekends, when Seoul day-trippers and school groups arrive in larger numbers. Winter visits are workable but several outdoor spaces feel bare, and some smaller independent galleries reduce hours or close for the season, confirm before making a special trip in January or February.
+Spring (April–May) and autumn (late September–November) are the most comfortable seasons, with mild temperatures for walking outdoors between buildings. Weekday mornings are noticeably quieter than weekends, when Seoul day-trippers and school groups arrive in larger numbers. The village is open 24 hours a day, including Mondays, but many museums, galleries and businesses close on Mondays. Winter visits are workable, but several outdoor spaces feel bare and some smaller independent galleries reduce their hours or close for the season. Check before making a special trip in January or February.
 
 ## Nearby & tips
 
-Heyri is close enough to **Paju Book City**, a separate planned district of publishing houses and bookshops, to combine both in one day. It's also on the way to **Imjingak Park** and the broader DMZ tour circuit, so many itineraries pair a relaxed Heyri morning with a DMZ-area afternoon. Wear shoes suited to hills and uneven paving, since the village has real elevation changes between clusters of buildings, and note that not every museum accepts cash-only or card-only, carrying both remains sensible for smaller vendors.
+Heyri is close enough to **Paju Book City**, a separate planned district of publishing houses and bookshops, to combine both in one day. It's also on the way to **Imjingak Park** and the broader DMZ tour circuit, so many itineraries pair a relaxed Heyri morning with a DMZ-area afternoon. Wear shoes suited to hills and uneven paving, since the village has real elevation changes between clusters of buildings. Payment options vary between museums, so carry both cash and a card for smaller vendors too.

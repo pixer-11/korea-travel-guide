@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: san-diego-mormon-battalion-historic-site
-srcHash: '60fe206b6010'
+srcHash: 'fb80166422b1'
 title: 'Sitio Histórico del Batallón Mormón: Guía de Viaje de San Diego'
 description: 'El Sitio Histórico del Batallón Mormón se encuentra en Juan St, en el barrio de Old Town de San Diego, justo en la zona peatonal del distrito histórico, y la entrada es gratuita. 4.9★ (2,926 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Sitio Histórico del Batallón Mormón se encuentra en Juan St, en el barrio de Old Town de San Diego, justo en la zona peatonal del distrito histórico, y la entrada es gratuita. Abre todos los días excepto los martes y domingos por la mañana, y el momento más tranquilo para visitarlo es entre las 10:00 y las 11:00 los sábados, antes de que llegue la avalancha de familias. Conviene reservar alrededor de una hora, ya que la visita se desarrolla como un recorrido guiado, escena por escena, y no como un museo de ritmo libre.
+quickAnswer: El Sitio Histórico del Batallón Mormón se encuentra en Juan St, en el barrio de Old Town de San Diego, justo en la zona peatonal del distrito histórico, y la entrada es gratuita. Abre todos los días excepto los domingos por la mañana, y el momento más tranquilo para visitarlo es entre las 10:00 y las 11:00 los sábados, antes de que llegue la avalancha de familias. Conviene reservar alrededor de una hora, ya que la visita se desarrolla como un recorrido guiado, escena por escena, y no como un museo de ritmo libre.
 faq:
   - q: ¿Cuánto cuesta visitar el Sitio Histórico del Batallón Mormón?
     a: La entrada es gratuita. El sitio funciona con donativos y no hay taquilla.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: La mayoría de los recorridos guiados duran entre 45 minutos y una hora, según cuántas preguntas se hagan durante el trayecto.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los sábados, el tramo de 10:00 a 11:00 es el más tranquilo; la afluencia aumenta de forma constante a partir de las 11:00 y se mantiene alta hasta el cierre, a las 19:00.
+    a: Los sábados, el tramo de 10:00 a 11:00 es el más tranquilo. La afluencia aumenta de forma constante a partir de las 11:00 y se mantiene alta hasta el cierre, a las 17:00.
   - q: ¿Cuáles son los horarios de apertura?
-    a: De lunes a sábado, excepto martes, abre de 10:00 a 19:00. Los martes y domingos no abre hasta la 1:00 de la tarde, y cierra también a las 19:00.
+    a: Abre de lunes a sábado de 10:00 a 17:00 y los domingos de 13:00 a 17:00. El último recorrido completo comienza a las 16:15. Cierra el Día de Acción de Gracias y el día de Navidad, y el Domingo de Pascua abre más tarde de lo habitual.
   - q: ¿Es fácil combinarlo con otros atractivos de Old Town?
     a: Sí, se encuentra justo en el borde del Old Town San Diego State Historic Park, a poca distancia a pie de las tiendas, los edificios de adobe y los restaurantes del parque.
   - q: ¿Cómo llego sin auto?
@@ -39,16 +39,16 @@ La dirección es 2510 Juan St, en el barrio de Old Town de San Diego, lo bastant
 
 ## Horarios que conviene conocer antes de ir
 
-El horario tiene una particularidad que suele confundir a quien no lo revisa con antelación: la mayoría de los días el sitio abre de 10:00 a 19:00, pero los martes y domingos no abre hasta la 1:00 de la tarde.
+El horario tiene una particularidad que suele confundir a quien no lo revisa con antelación. La mayoría de los días el sitio abre a las 10:00, pero los domingos abre a las 13:00.
 
-- Lunes, miércoles a sábado: 10:00 a 19:00
-- Martes y domingo: 13:00 a 19:00
+- Lunes a sábado: 10:00 a 17:00
+- Domingo: 13:00 a 17:00
 
-Si organiza una mañana en Old Town y llega aquí un martes, se encontrará con las puertas todavía cerradas a las 11:00. Para esos dos días, conviene reservar la visita para la tarde.
+Si organiza una mañana en Old Town y llega aquí un domingo, se encontrará con las puertas todavía cerradas a las 11:00. Ese día, reserve la visita para la tarde y llegue a más tardar a las 16:15, cuando comienza el último recorrido completo.
 
 ## Cómo evitar las aglomeraciones del fin de semana
 
-Los fines de semana, la afluencia es alta desde las 11:00 hasta el cierre a las 19:00, en buena medida por las familias que incluyen el sitio en un día completo de actividades en Old Town. El tramo más tranquilo es de 10:00 a 11:00 los sábados, antes de que se acumule esa ola de visitantes.
+Los sábados a partir de las 11:00 y los domingos desde la apertura, la afluencia se mantiene alta hasta el cierre a las 17:00, en buena medida por las familias que incluyen el sitio en un día completo de actividades en Old Town. El tramo más tranquilo es de 10:00 a 11:00 los sábados, antes de que se acumule esa ola de visitantes.
 
 Si su agenda permite ir entre semana, por lo general encontrará grupos más pequeños y más tiempo a solas con el guía, ya que los recorridos suelen compartirse con quien haya entrado justo antes.
 

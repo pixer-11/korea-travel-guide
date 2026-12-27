@@ -1,10 +1,10 @@
 {
  "es/aberdeen-aberdeen-promenade": {
-  "hash": "bac33cc3224e",
+  "hash": "c61f2130d225",
   "score": 1,
   "registerBreak": false,
-  "worst": "Es un trayecto sencillo desde Central o desde Ocean Park, normalmente de 15 a 20 minutos.",
-  "at": "2026-08-15T03:13:18.725Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/aberdeen-ocean-park": {
   "hash": "5b99c79acf35",
@@ -357,11 +357,11 @@
   "at": "2026-08-15T06:32:59.791Z"
  },
  "es/annecy-musee-chateau-d-annecy": {
-  "hash": "20dea1c708e3",
+  "hash": "8a64ddf25ac2",
   "score": 1,
   "registerBreak": false,
-  "worst": "Las salas van saltando de una época a otra de un modo que lo mantiene a uno alerta, en el buen",
-  "at": "2026-10-12T00:18:43.403Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/annecy-parc-animalier-de-la-grande-jeanne": {
   "hash": "7a97d323c006",
@@ -889,11 +889,11 @@
   "at": "2026-08-15T03:15:39.264Z"
  },
  "es/barcelona-mirador-torre-glories": {
-  "hash": "bc967cc43fc7",
+  "hash": "3c251dfef5b8",
   "score": 1,
   "registerBreak": false,
-  "worst": "El trayecto es llano y carece de encanto, pero resulta sencillo combinar ambas visitas.",
-  "at": "2026-11-28T08:00:43.048Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/barcelona-museu-nacional-d-art-de-catalunya": {
   "hash": "02ddbe93277f",
@@ -1225,11 +1225,11 @@
   "at": "2026-08-15T06:34:28.110Z"
  },
  "es/bordeaux-jardin-public": {
-  "hash": "10420419c7b7",
+  "hash": "9a44dc9fbe3d",
   "score": 1,
   "registerBreak": false,
-  "worst": "Las mañanas entre semana y las primeras horas de la tarde después de las 18:00 son notablem",
-  "at": "2026-09-18T08:05:13.240Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/bordeaux-miroir-d-eau": {
   "hash": "d2ad5681d6b2",
@@ -1652,11 +1652,11 @@
   "at": "2026-08-15T10:38:29.658Z"
  },
  "es/chengdu-chengdu-research-base-of-giant-panda-breeding": {
-  "hash": "010745cf49ce",
+  "hash": "19b6519a0591",
   "score": 1,
   "registerBreak": false,
-  "worst": "Fundada en 1987 con solo seis pandas rescatados, la base se ha convertido en un extenso campus...",
-  "at": "2026-08-15T03:17:13.738Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/chengdu-gudashengci-temple": {
   "hash": "911dae6d7579",
@@ -2324,11 +2324,11 @@
   "at": "2026-08-15T06:35:51.616Z"
  },
  "es/fukuoka-dazaifu-tenmangu-shrine": {
-  "hash": "f7f1722a30dc",
+  "hash": "a37ab96b94a7",
   "score": 1,
   "registerBreak": false,
-  "worst": "Debido a ese legado, el santuario atrae un flujo constante de estudiantes y padres que rezan",
-  "at": "2026-08-15T03:19:49.147Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/fukuoka-fuglen-coffee-keyakidori": {
   "hash": "92cb3f95c7f7",
@@ -2464,11 +2464,11 @@
   "at": "2026-08-15T03:20:32.411Z"
  },
  "es/gili-islands-gili-trawangan-beach": {
-  "hash": "e42d8561b1ac",
+  "hash": "2ee09b1bc8f7",
   "score": 1,
   "registerBreak": false,
-  "worst": "Los pequeños operadores a lo largo de esta franja reciben constantemente buenas valoraciones",
-  "at": "2026-08-15T03:20:36.966Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/goa-fort-aguada": {
   "hash": "298a510713aa",
@@ -2499,11 +2499,11 @@
   "at": "2026-08-25T08:27:12.478Z"
  },
  "es/goyang-ilsan-lake-park": {
-  "hash": "7cdde5ee2523",
+  "hash": "aef1f5864bf2",
   "score": 1,
   "registerBreak": false,
-  "worst": "El pequeño zoológico ... resulta modesto para estándares internacionales, pero es popular...",
-  "at": "2026-08-15T06:36:13.889Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/granada-alhambra": {
   "hash": "06a04dd0d588",
@@ -2772,11 +2772,11 @@
   "at": "2026-08-15T03:21:34.558Z"
  },
  "es/hiroshima-mitaki-temple": {
-  "hash": "e549fc1e93cc",
+  "hash": "0ec54da60b33",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/hiroshima-peace-memorial-park-hiroshima": {
   "hash": "cb3e5e135af3",
@@ -2968,11 +2968,11 @@
   "at": "2026-08-15T03:22:13.997Z"
  },
  "es/hualien-hualien-cultural-and-creative-industries-park": {
-  "hash": "8efe1af47279",
+  "hash": "3da2b061496e",
   "score": 1,
   "registerBreak": false,
-  "worst": "el comercio en Taiwán se ha volcado hacia el pago sin contacto, aunque algunos vendedores...",
-  "at": "2026-08-16T11:03:57.606Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/hualien-hualien-railway-culture-park": {
   "hash": "1a644a80b646",
@@ -3073,11 +3073,11 @@
   "at": "2026-08-15T06:36:49.777Z"
  },
  "es/incheon-incheon-grand-park": {
-  "hash": "062cb5765e47",
+  "hash": "85182d896cd5",
   "score": 1,
   "registerBreak": false,
-  "worst": "La primavera y el otoño son las estaciones en las que las plantas luce mejor.",
-  "at": "2026-08-15T03:22:33.161Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/incheon-incheon-pentaport-rock-festival-2026": {
   "hash": "e6e41d5a8b4e",
@@ -3304,11 +3304,11 @@
   "at": "2026-09-28T15:59:37.641Z"
  },
  "es/jeju-hallim-park": {
-  "hash": "7f97edf79a69",
+  "hash": "70e560ed67ec",
   "score": 1,
   "registerBreak": false,
-  "worst": "una capa mineral poco común en un tubo de lava.",
-  "at": "2026-08-15T06:37:31.170Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/jeju-hyeopjae-beach": {
   "hash": "2985a809e00e",
@@ -3346,11 +3346,11 @@
   "at": "2026-08-15T08:45:19.582Z"
  },
  "es/jeonju-gyeonggijeon-shrine": {
-  "hash": "49e15f43db28",
+  "hash": "7ae8c1c0d516",
   "score": 1,
   "registerBreak": false,
-  "worst": "un caso poco común en el que no hay una sola hora mala que evitar",
-  "at": "2026-08-15T03:23:59.784Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/jeonju-hanok-village": {
   "hash": "fd49e19027e3",
@@ -3591,11 +3591,11 @@
   "at": "2026-08-15T03:25:06.396Z"
  },
  "es/kenting-kenting-national-park": {
-  "hash": "818d791aa02d",
+  "hash": "77efe79357c9",
   "score": 1,
   "registerBreak": false,
-  "worst": "y un silencio casi total veinte minutos carretera arriba.",
-  "at": "2026-08-15T03:25:08.328Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/khiva-itchan-kala": {
   "hash": "e34fb0b13bf4",
@@ -3619,11 +3619,11 @@
   "at": "2026-08-16T11:04:00.069Z"
  },
  "es/kobe-kobe-port-tower": {
-  "hash": "7b07560ca304",
+  "hash": "03147b42355c",
   "score": 1,
   "registerBreak": false,
-  "worst": "así que no hay un cierre temprano que deba condicionar la planificación",
-  "at": "2026-08-15T03:25:14.970Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/kochi-fort-kochi-beach": {
   "hash": "ecf7d7fe8f4d",
@@ -3640,11 +3640,11 @@
   "at": "2026-08-15T03:25:13.350Z"
  },
  "es/koh-chang-kai-bae-beach": {
-  "hash": "4fffaf6b25cf",
+  "hash": "538a92b8a150",
   "score": 1,
   "registerBreak": false,
-  "worst": "La playa abre de 5am a 6pm todos los días, y ambos extremos de ese horario merecen la pena.",
-  "at": "2026-08-15T10:39:20.821Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/koh-phi-phi-monkey-bay": {
   "hash": "7676fe07e64f",
@@ -3717,18 +3717,18 @@
   "at": "2026-12-27T09:00:58.104Z"
  },
  "es/komodo-komodo-national-park": {
-  "hash": "9e3b65e83aaa",
+  "hash": "e96086391cac",
   "score": 1,
   "registerBreak": false,
-  "worst": "Vienes por los dragones, pero te quedas por el paisaje: playas con tintes rosados...",
-  "at": "2026-08-15T03:25:40.745Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/komodo-pink-beach": {
-  "hash": "430ac6c346e9",
+  "hash": "059df15650f4",
   "score": 1,
   "registerBreak": false,
-  "worst": "Oficialmente el sitio está abierto de 4:00 a 22:00 todos los días, aunque en la práctica...",
-  "at": "2026-08-15T08:45:34.509Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/konya-konya-tropical-butterfly-garden": {
   "hash": "9bfb25deea14",
@@ -3850,11 +3850,11 @@
   "at": "2026-08-15T03:25:54.504Z"
  },
  "es/kumamoto-kato-shrine": {
-  "hash": "a054b20c2bbb",
+  "hash": "f00eb4dae9cb",
   "score": 1,
   "registerBreak": false,
-  "worst": "Ambas temporadas atraen más visitantes, así que",
-  "at": "2026-08-15T10:39:17.660Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/kyoto-arashiyama-bamboo-forest": {
   "hash": "c527ecdbf9a0",
@@ -3976,11 +3976,11 @@
   "at": "2026-08-15T06:38:31.675Z"
  },
  "es/las-vegas-old-las-vegas-mormon-fort-state-historic-park": {
-  "hash": "2fe554a73fa8",
+  "hash": "579c36bd409d",
   "score": 1,
   "registerBreak": false,
-  "worst": "Confirma los horarios de apertura y la admisión vigentes en el sitio web de Nevada State Parks",
-  "at": "2026-08-15T03:26:13.524Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/las-vegas-peppermill-restaurant-and-fireside-lounge": {
   "hash": "664ab28cdf87",
@@ -4074,11 +4074,11 @@
   "at": "2026-08-15T03:26:53.642Z"
  },
  "es/los-angeles-bad-roman": {
-  "hash": "53eeeea963c3",
+  "hash": "9c846bfcc3d3",
   "score": 1,
   "registerBreak": false,
-  "worst": "donde el diseño es el gran protagonista y no un simple telón de fondo.",
-  "at": "2026-08-15T03:26:42.796Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/los-angeles-crossroads-kitchen": {
   "hash": "0a8cf7a495d5",
@@ -4137,11 +4137,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "es/los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "hash": "91d994c0d76d",
+  "hash": "8a30df39d924",
   "score": 1,
   "registerBreak": false,
-  "worst": "El Arboreto se encuentra en 301 N Baldwin Ave, en Arcadia, justo al pie de las Montañas San",
-  "at": "2026-08-15T03:26:56.013Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/los-angeles-los-angeles-county-museum-of-art": {
   "hash": "79a3675b45ed",
@@ -4228,11 +4228,11 @@
   "at": "2026-08-15T03:27:14.648Z"
  },
  "es/lyon-jardin-des-curiosites": {
-  "hash": "a0f38cfa19ce",
+  "hash": "abfa23b608f6",
   "score": 1,
   "registerBreak": false,
-  "worst": "No hay entrada que pagar ni nada que comprar en el lugar, así que no hace falta preocuparse",
-  "at": "2026-08-15T06:38:38.097Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/lyon-les-grands-buffets-lyonnais": {
   "hash": "3ac25dbc8ece",
@@ -4256,18 +4256,18 @@
   "at": "2026-08-15T03:27:24.610Z"
  },
  "es/lyon-lyon-botanical-garden": {
-  "hash": "83b81357d863",
+  "hash": "18be23fc604c",
   "score": 1,
   "registerBreak": false,
-  "worst": "Ve un día de semana entre las 9:00 y las 10:00 si quieres tener los invernaderos casi para",
-  "at": "2026-08-15T06:38:39.999Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/lyon-marche-saint-antoine": {
-  "hash": "b942afbeae02",
+  "hash": "93190d705cbb",
   "score": 1,
   "registerBreak": false,
-  "worst": "Lleva tu propia bolsa: una bolsa de tela plegada o una cesta te identifica como alguien que comp",
-  "at": "2026-08-15T06:38:41.777Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/lyon-museum-of-fine-arts-of-lyon": {
   "hash": "f5577c7a690c",
@@ -4291,11 +4291,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/lyon-temple-du-change": {
-  "hash": "7f4065a32a3b",
+  "hash": "9438085d7185",
   "score": 1,
   "registerBreak": false,
-  "worst": "Un viaje en vano se evita fácilmente con cinco minutos de planificación.",
-  "at": "2026-08-15T03:27:42.291Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/lyon-vieux-lyon": {
   "hash": "cc5616da0c5c",
@@ -4410,11 +4410,11 @@
   "at": "2026-08-15T03:27:45.985Z"
  },
  "es/malaga-jardin-botanico-historico-la-concepcion": {
-  "hash": "bb61ba6a1f2a",
+  "hash": "16f6d9d545e2",
   "score": 1,
   "registerBreak": false,
-  "worst": "un matrimonio local de la aristocracia obsesionado con la botánica exótica",
-  "at": "2026-08-15T03:27:47.878Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/malang-arema-blue-village": {
   "hash": "664a14dbac25",
@@ -4816,11 +4816,11 @@
   "at": "2026-08-15T03:29:38.682Z"
  },
  "es/nara-yoshikien-garden": {
-  "hash": "b70e6c2954a5",
+  "hash": "8c21ae3026cd",
   "score": 1,
   "registerBreak": false,
-  "worst": "Yoshikien es más rústico, más tranquilo y, desde hace algunos años, gratuito para los visitantes",
-  "at": "2026-08-15T03:29:35.434Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/nashville-country-music-hall-of-fame-and-museum": {
   "hash": "761feaa5955c",
@@ -4900,11 +4900,11 @@
   "at": "2026-08-15T06:39:41.245Z"
  },
  "es/new-orleans-longue-vue-house-and-gardens": {
-  "hash": "40119f97d382",
+  "hash": "88e9b47d81f4",
   "score": 1,
   "registerBreak": false,
-  "worst": "Es menos una \"casa museo histórica\" y más una cápsula del tiempo habitada",
-  "at": "2026-08-15T06:39:47.663Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/new-orleans-mardi-gras-world": {
   "hash": "0f83217be40e",
@@ -5047,11 +5047,11 @@
   "at": "2026-08-15T03:30:33.055Z"
  },
  "es/new-york-conservatory-garden": {
-  "hash": "709cb41cbc8b",
+  "hash": "a349adeff56c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/new-york-ocean-prime": {
   "hash": "5394bbf5570c",
@@ -5138,11 +5138,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/nice-cascade-du-chateau": {
-  "hash": "d7cc78b78da5",
+  "hash": "d3dbeb3820f8",
   "score": 1,
   "registerBreak": false,
-  "worst": "resiste la tentación, la piscina es poco profunda y el entorno se parece más a un jardín ornamental",
-  "at": "2026-08-15T03:31:07.068Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/nice-finish-various-french-stages-tour-de-france-femmes-avec-zwift": {
   "hash": "ec08ba6e9bde",
@@ -5236,11 +5236,11 @@
   "at": "2026-08-15T03:31:24.832Z"
  },
  "es/okinawa-southeast-botanical-gardens": {
-  "hash": "65f4448b9d0e",
+  "hash": "a9331513c0f9",
   "score": 1,
   "registerBreak": false,
-  "worst": "con una exposición real al sol del mediodía en las zonas abiertas del jardín",
-  "at": "2026-08-15T03:31:24.327Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/okinawa-zhyvago-coffee-works-okinawa": {
   "hash": "eea135f5eb3e",
@@ -5313,11 +5313,11 @@
   "at": "2026-08-15T06:40:59.669Z"
  },
  "es/paju-heyri-art-village": {
-  "hash": "9502a62dcdb1",
+  "hash": "96b600441f99",
   "score": 1,
   "registerBreak": false,
-  "worst": "conviene vivirlo como una experiencia de \"descubrir sobre la marcha\" más que seguir una lista fija",
-  "at": "2026-08-15T03:31:38.602Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/paju-the-third-tunnel": {
   "hash": "bfd1ad6a2255",
@@ -5803,11 +5803,11 @@
   "at": "2026-08-15T03:33:24.804Z"
  },
  "es/rome-roman-forum": {
-  "hash": "c08d89d00df5",
+  "hash": "a9e628b96d6e",
   "score": 1,
   "registerBreak": false,
-  "worst": "la jugada inteligente no es tratar de evitar del todo las multitudes, sino organizarse en torno a ellas",
-  "at": "2026-08-15T03:33:24.485Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/rome-saint-peter-s-basilica": {
   "hash": "1fc2b4e9bb0a",
@@ -5866,11 +5866,11 @@
   "at": "2026-08-15T03:33:47.977Z"
  },
  "es/samarkand-registan-square": {
-  "hash": "92ea568990d4",
+  "hash": "8eb3e8cdb932",
   "score": 1,
   "registerBreak": false,
-  "worst": "En el interior de Tilya-Kori, la madrasa de la izquierda, el interior de la mezquita está recubierto",
-  "at": "2026-08-15T06:41:31.831Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/san-diego-balboa-park": {
   "hash": "c95bc94238f1",
@@ -6027,11 +6027,11 @@
   "at": "2026-08-15T03:34:22.789Z"
  },
  "es/sapporo-shiroi-koibito-park": {
-  "hash": "b65b590108e6",
+  "hash": "4ec5a01bbdb4",
   "score": 1,
   "registerBreak": false,
-  "worst": "En cualquier caso, se trata de una parada de medio d",
-  "at": "2026-08-15T03:34:23.714Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/seattle-biang-biang-noodles": {
   "hash": "28e084a40db6",
@@ -6139,11 +6139,11 @@
   "at": "2026-08-15T10:40:09.369Z"
  },
  "es/seoul-bukchon-hanok-village": {
-  "hash": "27c8fbff0a17",
+  "hash": "1985c2105755",
   "score": 1,
   "registerBreak": false,
-  "worst": "Sales de la cuadrícula moderna del distrito de Jongno (Jongno District) y de repente las calles...",
-  "at": "2026-08-15T03:34:45.628Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/seoul-bukchon-yukgyeong-photo-spot": {
   "hash": "992d2fb2a134",
@@ -6349,11 +6349,11 @@
   "at": "2026-08-15T09:11:24.820Z"
  },
  "es/shanghai-shanghai-tower": {
-  "hash": "45addb77a6ce",
+  "hash": "95e630a111d7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/shanghai-the-bund": {
   "hash": "73535a95a96c",
@@ -6370,11 +6370,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "es/shanghai-yu-garden": {
-  "hash": "77027ea1184e",
+  "hash": "7cfacdb7d33a",
   "score": 1,
   "registerBreak": false,
-  "worst": "Llega lo más cerca posible de la apertura, a",
-  "at": "2026-08-15T03:35:55.619Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/sharjah-al-noor-island": {
   "hash": "22d4171018f7",
@@ -6657,11 +6657,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/suncheon-nagan-eupseong-folk-village": {
-  "hash": "a60dba831102",
+  "hash": "75a43fe5b14e",
   "score": 1,
   "registerBreak": false,
-  "worst": "su valoración (4,3 sobre más de 6.500 reseñas) refleja el aprecio constante de los visitantes",
-  "at": "2026-08-15T03:36:49.563Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/suncheon-suncheon-bay": {
   "hash": "1f2841476dd3",
@@ -6671,11 +6671,11 @@
   "at": "2026-08-15T03:36:52.690Z"
  },
  "es/suncheon-suncheon-bay-national-garden": {
-  "hash": "31f549b6e2da",
+  "hash": "547a363bbcf8",
   "score": 1,
   "registerBreak": false,
-  "worst": "Suena a que podría resultar kitsch.",
-  "at": "2026-08-15T03:36:50.514Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/surabaya-black-owl-surabaya": {
   "hash": "930a6f6d9ba7",
@@ -6783,11 +6783,11 @@
   "at": "2026-08-15T03:37:23.121Z"
  },
  "es/taichung-rainbow-village": {
-  "hash": "232bf28d0eb3",
+  "hash": "3b4856d7de0d",
   "score": 1,
   "registerBreak": false,
-  "worst": "a principios de la década de 2010, este era uno de los cientos de \"pueblos de dependientes",
-  "at": "2026-08-15T03:37:23.657Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/tainan-anping-old-street": {
   "hash": "b7fe1eb0b0b5",
@@ -7287,11 +7287,11 @@
   "at": "2026-08-15T08:48:03.626Z"
  },
  "es/washington-dc-u-s-national-arboretum": {
-  "hash": "964453486d70",
+  "hash": "52e417869585",
   "score": 1,
   "registerBreak": false,
-  "worst": "en parte estación seria de investigación botánica, en parte capricho arquitectónico inesperado, en pa",
-  "at": "2026-08-15T03:39:47.210Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/washington-dc-unconventional-diner": {
   "hash": "67c0f1fdbbba",
@@ -7434,11 +7434,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/aberdeen-aberdeen-promenade": {
-  "hash": "238d9d1e0c49",
+  "hash": "c69fd21d15b9",
   "score": 1,
   "registerBreak": false,
-  "worst": "アバディーン(Aberdeen)は、パンフレットに載っているような絵葉書的な香港とは違います——もっと素朴で、ある意味それ以上の魅力があります。",
-  "at": "2026-08-15T02:43:22.075Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/aberdeen-ocean-park": {
   "hash": "a402b3c40275",
@@ -7735,11 +7735,11 @@
   "at": "2026-08-15T02:44:32.427Z"
  },
  "ja/annecy-musee-chateau-d-annecy": {
-  "hash": "8a426a853687",
+  "hash": "851368ff6b52",
   "score": 1,
   "registerBreak": false,
-  "worst": "これは単なる移動ではなく、体験の一部と言っていいでしょう。",
-  "at": "2026-10-12T00:18:49.795Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/annecy-parc-animalier-de-la-grande-jeanne": {
   "hash": "6f5b3b987e77",
@@ -8260,11 +8260,11 @@
   "at": "2026-08-15T02:46:23.934Z"
  },
  "ja/barcelona-mirador-torre-glories": {
-  "hash": "f28e923c3d37",
-  "score": 0,
+  "hash": "e07e9ec79e60",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-11-28T08:00:49.353Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/barcelona-museu-d-art-contemporani-de-barcelona": {
   "hash": "2cb41e98879e",
@@ -8575,11 +8575,11 @@
   "at": "2026-08-15T02:47:21.829Z"
  },
  "ja/bordeaux-jardin-public": {
-  "hash": "2430c2062ea2",
+  "hash": "bf65dae370ec",
   "score": 1,
   "registerBreak": false,
-  "worst": "子ども向けの遊び場やカルーセルは公園の縁のあたりに位置し、湖畔とは違って家族連れを引き寄せています。",
-  "at": "2026-09-18T08:05:35.400Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/bordeaux-miroir-d-eau": {
   "hash": "b5a876f52ed7",
@@ -8995,11 +8995,11 @@
   "at": "2026-08-15T10:35:57.594Z"
  },
  "ja/chengdu-chengdu-research-base-of-giant-panda-breeding": {
-  "hash": "b3aa57467f46",
+  "hash": "bf575dce81c9",
   "score": 1,
   "registerBreak": false,
-  "worst": "駅は基地の入り口に直結していないためです。市バス87路、198路、および専用のパンダ基地観光バス路線も市内各所から運行",
-  "at": "2026-08-15T02:48:36.763Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/chengdu-gudashengci-temple": {
   "hash": "b24bda542e8a",
@@ -9660,11 +9660,11 @@
   "at": "2026-08-15T02:50:54.780Z"
  },
  "ja/fukuoka-dazaifu-tenmangu-shrine": {
-  "hash": "468c823ca087",
+  "hash": "655ce1fd3a89",
   "score": 1,
   "registerBreak": false,
-  "worst": "牛の頭を触ると知恵が授かると広く信じられており、この神社が学生の巡礼地として果たす役割とも重なるディテールです。",
-  "at": "2026-08-15T02:50:55.488Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/fukuoka-fuglen-coffee-keyakidori": {
   "hash": "7494179a4832",
@@ -9793,11 +9793,11 @@
   "at": "2026-08-15T02:51:28.051Z"
  },
  "ja/gili-islands-gili-trawangan-beach": {
-  "hash": "d0d5ca5bfb9a",
+  "hash": "5d9c6d1c05e4",
   "score": 1,
   "registerBreak": false,
-  "worst": "そのたった一つの事実が、このビーチの雰囲気すべてを形づくっています。",
-  "at": "2026-08-15T02:51:31.038Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/goa-fort-aguada": {
   "hash": "80f3b934cbcf",
@@ -9821,11 +9821,11 @@
   "at": "2026-08-15T10:35:59.415Z"
  },
  "ja/goyang-ilsan-lake-park": {
-  "hash": "10ca44fcfadc",
+  "hash": "82d5b2d55a02",
   "score": 1,
   "registerBreak": false,
-  "worst": "西側の葦原の木道は最も静かな区間で、葦のざわめきと水鳥だけの世界が広がり、夏の夜に噴水の水流が光と録音音楽に合わせて動き",
-  "at": "2026-08-15T02:51:34.707Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/granada-generalife": {
   "hash": "659e11c6992a",
@@ -10073,11 +10073,11 @@
   "at": "2026-08-15T02:52:32.623Z"
  },
  "ja/hiroshima-mitaki-temple": {
-  "hash": "bfd5c5a92d78",
+  "hash": "f2193dfb63e5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/hiroshima-peace-memorial-park-hiroshima": {
   "hash": "2ca3916dffcc",
@@ -10269,11 +10269,11 @@
   "at": "2026-08-15T02:53:28.096Z"
  },
  "ja/hualien-hualien-cultural-and-creative-industries-park": {
-  "hash": "33865bce64e2",
+  "hash": "e8501fd5d394",
   "score": 1,
   "registerBreak": false,
-  "worst": "そここそが、この園の真価が発揮される瞬間です。",
-  "at": "2026-08-16T11:02:55.807Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/hualien-hualien-railway-culture-park": {
   "hash": "66d388dab8e1",
@@ -10374,11 +10374,11 @@
   "at": "2026-08-15T02:54:08.334Z"
  },
  "ja/incheon-incheon-grand-park": {
-  "hash": "c4b35dd62a26",
+  "hash": "24814ae34008",
   "score": 1,
   "registerBreak": false,
-  "worst": "週末であれば人出がほぼ落ち着く午後9時以降の夕方がおすすめです",
-  "at": "2026-08-15T02:54:13.991Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/incheon-incheon-pentaport-rock-festival-2026": {
   "hash": "595cfe246318",
@@ -10591,11 +10591,11 @@
   "at": "2026-08-15T02:55:17.073Z"
  },
  "ja/jeju-hallim-park": {
-  "hash": "d2a190b21aef",
+  "hash": "bebcf74c2498",
   "score": 1,
   "registerBreak": false,
-  "worst": "翰林公園は文字通りの人気スポットであり、いわゆる穴場ではありません。",
-  "at": "2026-08-15T06:26:37.165Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/jeju-hyeopjae-beach": {
   "hash": "c3a1e0a71deb",
@@ -10633,11 +10633,11 @@
   "at": "2026-08-15T02:55:35.014Z"
  },
  "ja/jeonju-gyeonggijeon-shrine": {
-  "hash": "b55d6192050b",
+  "hash": "4b51dbef8142",
   "score": 1,
   "registerBreak": false,
-  "worst": "その先にあるのが、たった一つのものを祀るために1410年に建てられた一角、朝鮮王朝の始祖・太祖の御真です。",
-  "at": "2026-08-15T08:40:40.042Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/jeonju-hanok-village": {
   "hash": "42dc8c9ba5ae",
@@ -10878,11 +10878,11 @@
   "at": "2026-08-15T02:56:26.808Z"
  },
  "ja/kenting-kenting-national-park": {
-  "hash": "86cb2d07042d",
+  "hash": "8f50b24253f2",
   "score": 1,
   "registerBreak": false,
-  "worst": "これらはいずれも広い国家公園の境界内にありますが、それぞれ独立した見どころで専用の駐車場もあるため、移動時間も考慮しておきましょう。",
-  "at": "2026-08-15T02:56:24.440Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/khiva-itchan-kala": {
   "hash": "40475c243a25",
@@ -10906,11 +10906,11 @@
   "at": "2026-08-16T11:03:03.202Z"
  },
  "ja/kobe-kobe-port-tower": {
-  "hash": "ca1671756a5d",
+  "hash": "6c73fa09f266",
   "score": 1,
   "registerBreak": false,
-  "worst": "多くの人がこの街を思い浮かべるときに真っ先に思い出すシルエットです。",
-  "at": "2026-08-15T02:56:32.135Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/kochi-fort-kochi-beach": {
   "hash": "5504c7226366",
@@ -10927,11 +10927,11 @@
   "at": "2026-08-15T02:56:29.405Z"
  },
  "ja/koh-chang-kai-bae-beach": {
-  "hash": "ce1055bc6f3b",
+  "hash": "51598ff760e0",
   "score": 1,
   "registerBreak": false,
-  "worst": "その日の獲れたてを指差して注文するのはごく普通のことです",
-  "at": "2026-08-15T10:36:15.687Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/koh-phi-phi-monkey-bay": {
   "hash": "a0bbb6eebf08",
@@ -11004,18 +11004,18 @@
   "at": "2026-12-27T09:00:58.104Z"
  },
  "ja/komodo-komodo-national-park": {
-  "hash": "af1e6d407dec",
+  "hash": "d1a2cee1fac0",
   "score": 1,
   "registerBreak": false,
-  "worst": "必須である(例外なし)レンジャー同行のトレッキングは、その日の最初の回で予約しましょう。",
-  "at": "2026-08-15T02:56:39.408Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/komodo-pink-beach": {
-  "hash": "d92439889ef4",
+  "hash": "83bae5b884b0",
   "score": 1,
   "registerBreak": false,
-  "worst": "このビーチで計測された混雑パターンは参考になります。週末の午前8時から午後1時にかけては…実際にかなり混雑します。",
-  "at": "2026-08-15T02:56:35.228Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/konya-konya-tropical-butterfly-garden": {
   "hash": "ea13b7f1764e",
@@ -11137,11 +11137,11 @@
   "at": "2026-08-15T02:57:15.659Z"
  },
  "ja/kumamoto-kato-shrine": {
-  "hash": "46005883321e",
+  "hash": "f234ea160d74",
   "score": 1,
   "registerBreak": false,
-  "worst": "神社は熊本城の敷地内にあるため、一部の連絡ルートを利用するには別途、熊本城の入場券が必要になる場合があります。",
-  "at": "2026-08-15T10:36:17.552Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/kumamoto-kumamoto-castle": {
   "hash": "ef5671ed5106",
@@ -11263,11 +11263,11 @@
   "at": "2026-08-15T02:57:42.697Z"
  },
  "ja/las-vegas-old-las-vegas-mormon-fort-state-historic-park": {
-  "hash": "e8c7629f18b9",
+  "hash": "f34505baf558",
   "score": 1,
   "registerBreak": false,
-  "worst": "彼らを引き寄せたのは、ユタとカリフォルニア南部の間で唯一と言えるほど頼りになる水源となっていた、天然の自噴泉でした。",
-  "at": "2026-08-15T02:57:43.854Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/las-vegas-peppermill-restaurant-and-fireside-lounge": {
   "hash": "6e4998fe3e97",
@@ -11347,11 +11347,11 @@
   "at": "2026-08-15T02:58:05.286Z"
  },
  "ja/los-angeles-bad-roman": {
-  "hash": "7e58580ced75",
+  "hash": "478d1043e830",
   "score": 1,
   "registerBreak": false,
-  "worst": "この経歴は伊達ではありません。",
-  "at": "2026-08-15T08:40:49.924Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/los-angeles-crossroads-kitchen": {
   "hash": "63890ecba118",
@@ -11396,11 +11396,11 @@
   "at": "2026-08-15T02:58:21.035Z"
  },
  "ja/los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "hash": "56a6d6c9b0be",
+  "hash": "392c667a1c28",
   "score": 1,
   "registerBreak": false,
-  "worst": "実際、ここは半ば孔雀たちの庭と言ってもいいでしょう。",
-  "at": "2026-08-15T06:27:32.934Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/los-angeles-los-angeles-county-museum-of-art": {
   "hash": "01abcc132f4a",
@@ -11487,11 +11487,11 @@
   "at": "2026-08-15T06:27:37.841Z"
  },
  "ja/lyon-jardin-des-curiosites": {
-  "hash": "aec1bd3f207c",
+  "hash": "9bd4c371f1b7",
   "score": 1,
   "registerBreak": false,
-  "worst": "実測された人流データによると、平日・週末を問わず最も静かな時間帯は午前8時から正午までです。",
-  "at": "2026-08-15T02:58:45.752Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/lyon-les-grands-buffets-lyonnais": {
   "hash": "1ca11a73ed12",
@@ -11515,18 +11515,18 @@
   "at": "2026-08-15T02:58:56.184Z"
  },
  "ja/lyon-lyon-botanical-garden": {
-  "hash": "1b69afd7750e",
+  "hash": "2fefb08c7917",
   "score": 1,
   "registerBreak": false,
-  "worst": "1857年以来、テット・ドール公園の一角では、フランスを代表する植物コレクションの一つが静かに築かれてきました",
-  "at": "2026-08-15T02:58:56.202Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/lyon-marche-saint-antoine": {
-  "hash": "44429764683c",
+  "hash": "1719a588e89e",
   "score": 1,
   "registerBreak": false,
-  "worst": "329件という決して多すぎない、しかし安定したレビュー数で4.6の評価を得ているこの市場は、リヨンの「必見」リストに載る...",
-  "at": "2026-08-15T02:59:14.210Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/lyon-museum-of-fine-arts-of-lyon": {
   "hash": "33791ae0a5bc",
@@ -11550,11 +11550,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/lyon-temple-du-change": {
-  "hash": "04dcef65227c",
+  "hash": "14e0d9063c23",
   "score": 1,
   "registerBreak": false,
-  "worst": "それは、もともと教会として建てられたものではないからです。",
-  "at": "2026-08-15T02:59:00.386Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/lyon-vieux-lyon": {
   "hash": "8883fb4e7323",
@@ -11655,11 +11655,11 @@
   "at": "2026-08-15T02:59:55.968Z"
  },
  "ja/malaga-jardin-botanico-historico-la-concepcion": {
-  "hash": "56ead5c919e3",
+  "hash": "4bc8fee5335c",
   "score": 1,
   "registerBreak": false,
-  "worst": "それは、この庭園が人々を吸収できるほど広大だからです。",
-  "at": "2026-08-15T02:59:57.543Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/malang-arema-blue-village": {
   "hash": "077844d7415f",
@@ -11970,11 +11970,11 @@
   "at": "2026-08-15T06:28:43.606Z"
  },
  "ja/nantes-chateau-des-ducs-de-bretagne": {
-  "hash": "ffe74b71e96e",
+  "hash": "7652d2b56bdd",
   "score": 1,
   "registerBreak": false,
-  "worst": "これは9時間という長い時間帯をまるまる使えるということなので、訪問の計画を立てやすいポイントです。",
-  "at": "2026-08-15T10:36:59.004Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/naples-archaeological-park-of-pompeii": {
   "hash": "fb9120fb164a",
@@ -12047,11 +12047,11 @@
   "at": "2026-08-15T06:28:35.463Z"
  },
  "ja/nara-yoshikien-garden": {
-  "hash": "c4911406f442",
+  "hash": "d4328083d9c2",
   "score": 1,
   "registerBreak": false,
-  "worst": "庭園は毎日、標準的な日中の時間帯に開園しており、最終入園は通常16時30分頃です—到着時に確認する価値があります。",
-  "at": "2026-08-15T03:01:55.483Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/nashville-country-music-hall-of-fame-and-museum": {
   "hash": "ab973731c575",
@@ -12117,11 +12117,11 @@
   "at": "2026-08-15T03:02:03.589Z"
  },
  "ja/new-orleans-longue-vue-house-and-gardens": {
-  "hash": "de26f8e1e4c5",
+  "hash": "eb7cc92fdab4",
   "score": 1,
   "registerBreak": false,
-  "worst": "夏はオークの木陰は本当に涼しいものの、開けた芝生エリアは午前中でもすぐに暑くなるので、帽子を持参しましょう。",
-  "at": "2026-08-15T03:02:06.267Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/new-orleans-mardi-gras-world": {
   "hash": "1b23471669a8",
@@ -12250,11 +12250,11 @@
   "at": "2026-08-15T03:02:22.671Z"
  },
  "ja/new-york-conservatory-garden": {
-  "hash": "3080937d962d",
+  "hash": "144679128a05",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/new-york-ocean-prime": {
   "hash": "6c1c7e6c9a5e",
@@ -12341,11 +12341,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/nice-cascade-du-chateau": {
-  "hash": "b41ee27132d1",
+  "hash": "5a47b94c2151",
   "score": 1,
   "registerBreak": false,
-  "worst": "この登りが価値あるものになるのは、周囲すべてのおかげです。",
-  "at": "2026-08-15T03:02:59.837Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/nice-parc-ph-nix": {
   "hash": "d2ac250fe179",
@@ -12432,11 +12432,11 @@
   "at": "2026-08-15T03:03:13.385Z"
  },
  "ja/okinawa-southeast-botanical-gardens": {
-  "hash": "72b0a45652ce",
+  "hash": "6efe85eed222",
   "score": 1,
   "registerBreak": false,
-  "worst": "内陸に位置しているため、近くの町まで食事に出かけるのは現実的ではないので、これは助かるポイントです。",
-  "at": "2026-08-15T03:03:10.135Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/okinawa-zhyvago-coffee-works-okinawa": {
   "hash": "0031ca15ef3a",
@@ -12509,11 +12509,11 @@
   "at": "2026-08-15T03:03:20.192Z"
  },
  "ja/paju-heyri-art-village": {
-  "hash": "0bc626c053d7",
+  "hash": "0400985d5868",
   "score": 1,
   "registerBreak": false,
-  "worst": "多くの訪問者は2つの交通手段を組み合わせます。",
-  "at": "2026-08-15T03:03:20.760Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/paju-the-third-tunnel": {
   "hash": "7dd4554c5ce3",
@@ -12985,11 +12985,11 @@
   "at": "2026-08-15T03:05:13.154Z"
  },
  "ja/rome-roman-forum": {
-  "hash": "7eb435fbf591",
+  "hash": "f3f025e058d8",
   "score": 1,
   "registerBreak": false,
-  "worst": "むしろ、一つの文明全体の骸骨を、層を重ねながら歩き抜けるような体験です。",
-  "at": "2026-08-15T03:05:16.590Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/rome-saint-peter-s-basilica": {
   "hash": "55410898f06b",
@@ -13048,11 +13048,11 @@
   "at": "2026-08-15T06:30:05.337Z"
  },
  "ja/samarkand-registan-square": {
-  "hash": "76880d35d20a",
+  "hash": "93e6008f0c77",
   "score": 1,
   "registerBreak": false,
-  "worst": "人流データによると、平日の午前8時から11時、週末は午前10時までが最も空いている時間帯です。",
-  "at": "2026-08-15T03:05:41.201Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/san-diego-balboa-park": {
   "hash": "a326b152b5f3",
@@ -13209,11 +13209,11 @@
   "at": "2026-08-15T03:06:06.685Z"
  },
  "ja/sapporo-shiroi-koibito-park": {
-  "hash": "0b4d800f89cb",
+  "hash": "7d0a6bbac6ba",
   "score": 1,
   "registerBreak": false,
-  "worst": "お腹を空かせておいて、ぜひ味わってみる価値があります。",
-  "at": "2026-08-15T03:06:06.779Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/seattle-biang-biang-noodles": {
   "hash": "5ee6dc67c8f9",
@@ -13321,11 +13321,11 @@
   "at": "2026-08-15T11:58:12.787Z"
  },
  "ja/seoul-bukchon-hanok-village": {
-  "hash": "2485907a15e0",
+  "hash": "5924e1246e0b",
   "score": 1,
   "registerBreak": false,
-  "worst": "実測された人出のデータもこの予想を裏付けています:平日・週末を問わず、開場直後の午前10時〜11時が最も静かな時間帯です。",
-  "at": "2026-08-15T03:06:33.941Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/seoul-bukchon-yukgyeong-photo-spot": {
   "hash": "f7af019e1c86",
@@ -13517,11 +13517,11 @@
   "at": "2026-08-15T03:07:56.144Z"
  },
  "ja/shanghai-shanghai-tower": {
-  "hash": "6c549ecde1f9",
+  "hash": "ec7cd7d2c255",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/shanghai-the-bund": {
   "hash": "6e7d8722be43",
@@ -13538,11 +13538,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "ja/shanghai-yu-garden": {
-  "hash": "34f23a1122f7",
+  "hash": "0d8f3354513f",
   "score": 1,
   "registerBreak": false,
-  "worst": "5エーカーと聞くと小さく感じますが、実際その通りで、この様式の庭園の要点はまさに、一度にすべてを見せないことにあります。",
-  "at": "2026-08-15T03:08:17.193Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/sharjah-al-noor-island": {
   "hash": "a059e17b4fa5",
@@ -13797,11 +13797,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/suncheon-nagan-eupseong-folk-village": {
-  "hash": "61bbed0f4428",
+  "hash": "20cffe88815d",
   "score": 1,
   "registerBreak": false,
-  "worst": "城壁の内側では今も約100世帯が農業や庭仕事、家事を営んでおり、目にする茅葺き屋根の家々、石畳の路地、菜園はすべて演出ではなく、実際の生活の場です。",
-  "at": "2026-08-15T03:09:33.133Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/suncheon-suncheon-bay": {
   "hash": "a3193da66fb5",
@@ -13811,11 +13811,11 @@
   "at": "2026-08-15T03:09:35.702Z"
  },
  "ja/suncheon-suncheon-bay-national-garden": {
-  "hash": "fc09bae3546b",
+  "hash": "556f9c82ed05",
   "score": 1,
   "registerBreak": false,
-  "worst": "湖の上に建つ印象的な白いドーム構造のドリームブリッジは、花壇中心の他のエリアとは一線を画す、数少ない本格的にフォトジェニックな建築的見どころです。",
-  "at": "2026-08-15T06:31:23.087Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/surabaya-black-owl-surabaya": {
   "hash": "50f5d32313df",
@@ -13923,11 +13923,11 @@
   "at": "2026-08-15T06:31:25.515Z"
  },
  "ja/taichung-rainbow-village": {
-  "hash": "fd4308027b57",
+  "hash": "7a190171f7bb",
   "score": 1,
   "registerBreak": false,
-  "worst": "彼は自分自身を動物や兵士たちと一緒に描くことが多かったためです。",
-  "at": "2026-08-15T03:10:07.305Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/tainan-anping-old-street": {
   "hash": "10d44e255caf",
@@ -14392,11 +14392,11 @@
   "at": "2026-08-15T06:32:30.700Z"
  },
  "ja/washington-dc-u-s-national-arboretum": {
-  "hash": "36efdd14a3e2",
+  "hash": "ef95d35f4687",
   "score": 1,
   "registerBreak": false,
-  "worst": "その効果は意図的に不思議なもので――かつて廃墟だったことのない“廃墟”が、ワシントンDCの庭園の真ん中にぽつんと置かれているのです。",
-  "at": "2026-08-15T03:12:30.321Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/washington-dc-unconventional-diner": {
   "hash": "982a108b1cb2",
@@ -14525,11 +14525,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/aberdeen-aberdeen-promenade": {
-  "hash": "dd62beeee898",
+  "hash": "e2a962515c8c",
   "score": 1,
   "registerBreak": false,
-  "worst": "애버딘 바로 앞에는 MTR 역이 없는데, 바로 이런 점 때문에 지하철망과 가까운 다른 해안 지역들보다 덜 붐비는 편입니다.",
-  "at": "2026-11-23T07:44:01.000Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/aberdeen-ocean-park": {
   "hash": "fd935947dc9a",
@@ -14952,11 +14952,11 @@
   "at": "2026-12-21T07:34:54.035Z"
  },
  "ko/annecy-musee-chateau-d-annecy": {
-  "hash": "a4fa245ea6e5",
+  "hash": "6edc8674fdd8",
   "score": 1,
   "registerBreak": false,
-  "worst": "건물 자체가 이미 절반의 전시라고 할 수 있습니다.",
-  "at": "2026-11-30T07:52:07.954Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/annecy-parc-animalier-de-la-grande-jeanne": {
   "hash": "4970f5fe1b80",
@@ -15491,11 +15491,11 @@
   "at": "2026-11-30T20:39:02.725Z"
  },
  "ko/barcelona-mirador-torre-glories": {
-  "hash": "d2a81f737c74",
+  "hash": "5d23f649f0ee",
   "score": 1,
   "registerBreak": false,
-  "worst": "유리 엘리베이터 안을 LED 무늬가 감싸고 있어, 위로 올라갈수록 무늬가 시시각각 바뀝니다.",
-  "at": "2026-11-28T08:00:55.986Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/barcelona-museu-d-art-contemporani-de-barcelona": {
   "hash": "3a7f3b3b3981",
@@ -15806,11 +15806,11 @@
   "at": "2026-12-21T07:35:25.657Z"
  },
  "ko/bordeaux-jardin-public": {
-  "hash": "48b16f97b5df",
+  "hash": "32b94f2f46a8",
   "score": 1,
   "registerBreak": false,
-  "worst": "이 지역의 야생 동식물과 박제 컬렉션, 아키텐 지역 생태계를 다루고 있어, 이미 공원에 와 있다면 비 오는 날 들르기 좋은 곳입니다.",
-  "at": "2026-09-21T03:37:24.040Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/bordeaux-miroir-d-eau": {
   "hash": "100c1f9703cc",
@@ -16366,11 +16366,11 @@
   "at": "2026-09-21T08:02:13.523Z"
  },
  "ko/chengdu-chengdu-research-base-of-giant-panda-breeding": {
-  "hash": "0e0f92c4604b",
+  "hash": "8743a643e09d",
   "score": 1,
   "registerBreak": false,
-  "worst": "1987년 구조된 판다 단 여섯 마리로 시작한 이 기지는 오늘날 100마리가 넘는 대왕판다와, 방문객들이 못지않게...",
-  "at": "2026-09-21T08:02:13.304Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/chengdu-gudashengci-temple": {
   "hash": "cb94c832b7c3",
@@ -16520,11 +16520,11 @@
   "at": "2026-09-21T08:02:37.924Z"
  },
  "ko/chiayi-chiayi-cheng-huang-temple": {
-  "hash": "d3a68ae2656d",
+  "hash": "e85037a39e71",
   "score": 1,
   "registerBreak": false,
-  "worst": "방문객들 사이에서 꾸준히 높은 평가를 받고 있다는 사실은 이곳이 대만 전통 사찰 조각 기법을 가장 온전하게 간직한 곳",
-  "at": "2026-09-21T08:02:46.208Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/chiayi-chiayi-park": {
   "hash": "bac856f646e0",
@@ -16611,11 +16611,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/chicago-garfield-park-conservatory": {
-  "hash": "b6d8b5851d7f",
+  "hash": "e66aaaa4e10a",
   "score": 1,
   "registerBreak": false,
-  "worst": "벗어 들 수 있는 겉옷을 겹쳐 입는 것이 좋습니다.",
-  "at": "2026-11-16T17:29:22.246Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/chicago-illinois-lollapalooza-2026": {
   "hash": "691060728e62",
@@ -16695,11 +16695,11 @@
   "at": "2026-09-21T14:26:55.875Z"
  },
  "ko/cinque-terre-castello-san-giorgio": {
-  "hash": "ed2df01daa87",
+  "hash": "8099d92aaebb",
   "score": 1,
   "registerBreak": false,
-  "worst": "산 조르조 성은 친퀘 테레를 찾는 여행객 대부분이 어차피 거쳐 가는 교통 요지, 라 스페치아 위쪽 언덕에",
-  "at": "2026-09-21T14:27:01.319Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/cinque-terre-parco-naturale-regionale-di-porto-venere": {
   "hash": "158ba881328e",
@@ -17080,11 +17080,11 @@
   "at": "2026-09-28T17:14:37.874Z"
  },
  "ko/fukuoka-dazaifu-tenmangu-shrine": {
-  "hash": "fe8d91998999",
+  "hash": "5f28035b4153",
   "score": 1,
   "registerBreak": false,
-  "worst": "소의 머리를 만지면 지혜가 좋아진다는 속설이 있는데, 이는 학생들의 순례지로서 이 신사가 갖는 위상과도 잘 맞아떨어집니다.",
-  "at": "2026-09-28T17:14:41.645Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/fukuoka-fuglen-coffee-keyakidori": {
   "hash": "119c4b49ec83",
@@ -17185,11 +17185,11 @@
   "at": "2026-10-12T03:40:53.708Z"
  },
  "ko/gili-islands-gili-trawangan-beach": {
-  "hash": "9a510dbcb633",
+  "hash": "33b9fcd62da1",
   "score": 1,
   "registerBreak": false,
-  "worst": "길리 트라왕안은 모터 달린 교통수단이 전혀 없이 운영되며, 바로 이 사실 하나가 이 해변의 분위기 전체를 만들어냅니다.",
-  "at": "2026-10-12T03:40:56.308Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/goa-fort-aguada": {
   "hash": "05454e3dae45",
@@ -17206,11 +17206,11 @@
   "at": "2026-10-12T03:41:06.453Z"
  },
  "ko/goyang-ilsan-lake-park": {
-  "hash": "0003579c6ca8",
+  "hash": "79b568732251",
   "score": 1,
   "registerBreak": false,
-  "worst": "산책로를 조깅객과 아침 운동을 하는 어르신들에게 거의 양보받다시피 하고 싶다면 평일 개장 시간에 맞춰 가세요.",
-  "at": "2026-10-12T04:17:50.646Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/granada-alhambra": {
   "hash": "f839af5298ab",
@@ -17416,11 +17416,11 @@
   "at": "2026-10-12T07:12:13.458Z"
  },
  "ko/hiroshima-mitaki-temple": {
-  "hash": "cc5e57cecfe7",
+  "hash": "e6076bdc5794",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/hiroshima-peace-memorial-park-hiroshima": {
   "hash": "41bcaa152f99",
@@ -17535,11 +17535,11 @@
   "at": "2026-10-12T09:17:57.239Z"
  },
  "ko/hualien-hualien-cultural-and-creative-industries-park": {
-  "hash": "5c004e15f69f",
+  "hash": "34448c2e4423",
   "score": 1,
   "registerBreak": false,
-  "worst": "그러니 나 혼자만의 공간이 되기를 기대하기보다는, 비결은 비밀스러운 정보가 아니라 방문 타이밍에 있다는 점을 기억해두는 것이 좋습니다.",
-  "at": "2026-10-12T09:17:54.259Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/hualien-hualien-railway-culture-park": {
   "hash": "2c9ec4d1c04e",
@@ -17633,11 +17633,11 @@
   "at": "2026-10-12T10:43:19.941Z"
  },
  "ko/incheon-incheon-grand-park": {
-  "hash": "9754a2c11752",
+  "hash": "a38b73d8d292",
   "score": 1,
   "registerBreak": false,
-  "worst": "동물원은 공원에서 가장 큰 볼거리이며 무료로 운영된다는 점이 이만한 규모의 시설치고는 드문 일이다.",
-  "at": "2026-10-12T10:43:21.118Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/incheon-songdo-central-park": {
   "hash": "b396832329c0",
@@ -17808,11 +17808,11 @@
   "at": "2026-10-12T11:43:32.386Z"
  },
  "ko/jeju-hallim-park": {
-  "hash": "3d3accf44a0b",
+  "hash": "f132ed49c264",
   "score": 1,
   "registerBreak": false,
-  "worst": "두 동굴만 둘러봐도 거의 1시간 가까이 걸리니, 다른 일정 사이에 끼워 넣기보다는 온전히 2~3시간을 잡아두세요.",
-  "at": "2026-10-12T11:43:36.996Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/jeju-hyeopjae-beach": {
   "hash": "828a3338b6f8",
@@ -17850,11 +17850,11 @@
   "at": "2026-10-12T12:40:16.806Z"
  },
  "ko/jeonju-gyeonggijeon-shrine": {
-  "hash": "b62c2799cf5f",
+  "hash": "4255d69cd41a",
   "score": 1,
   "registerBreak": false,
-  "worst": "그 목적은 한 번도 변하지 않았습니다 — 왕실 조상의 초상을 봉안하고 예를 올리는 자리라는 점입니다.",
-  "at": "2026-10-12T12:40:20.149Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/jeonju-hanok-village": {
   "hash": "fcf69d4abf58",
@@ -18060,11 +18060,11 @@
   "at": "2026-10-12T16:52:14.017Z"
  },
  "ko/kenting-kenting-national-park": {
-  "hash": "68bb8773bc8e",
+  "hash": "f71fdbef6f67",
   "score": 1,
   "registerBreak": false,
-  "worst": "대부분의 방문객은 가오슝(Kaohsiung)을 거쳐 컨딩에 도착하며, 자동차나 버스로 약 2시간 남쪽으로 이동한다.",
-  "at": "2026-10-12T16:52:12.952Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/kep-angkor-national-museum": {
   "hash": "110f7a5091e6",
@@ -18095,11 +18095,11 @@
   "at": "2026-08-16T11:01:41.182Z"
  },
  "ko/kobe-kobe-port-tower": {
-  "hash": "274672be243a",
+  "hash": "12bb7c10ec5c",
   "score": 1,
   "registerBreak": false,
-  "worst": "이 타워는 서로 다른 두 가지 빛 아래에서 최고의 모습을 보여줍니다.",
-  "at": "2026-08-15T08:32:47.778Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/kochi-fort-kochi-beach": {
   "hash": "0de44594628c",
@@ -18116,11 +18116,11 @@
   "at": "2026-08-15T09:03:37.467Z"
  },
  "ko/koh-chang-kai-bae-beach": {
-  "hash": "879ab52d01b2",
+  "hash": "181f8f94fba9",
   "score": 1,
   "registerBreak": false,
-  "worst": "비치 바의 활기찬 소음에서 거의 나 혼자만 있는 듯한 고요함으로 바뀌는 식입니다.",
-  "at": "2026-08-15T10:31:51.325Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/koh-phi-phi-monkey-bay": {
   "hash": "4bab81e0eaf1",
@@ -18193,18 +18193,18 @@
   "at": "2026-12-27T09:00:58.104Z"
  },
  "ko/komodo-komodo-national-park": {
-  "hash": "ffb0dd53371d",
+  "hash": "02a285f6265c",
   "score": 1,
   "registerBreak": false,
-  "worst": "드래곤을 보러 왔다가, 결국은 풍경 때문에 더 머물게 됩니다.",
-  "at": "2026-08-15T06:12:10.245Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/komodo-pink-beach": {
-  "hash": "6c2ce64506bd",
+  "hash": "591d9989d154",
   "score": 1,
   "registerBreak": false,
-  "worst": "이곳의 혼잡도 패턴 데이터는 유용한 참고가 됩니다: 주말에는 오전 8시부터 오후 1시 사이에",
-  "at": "2026-08-15T06:12:12.037Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/konya-mevlana-museum": {
   "hash": "cb3363f3a60a",
@@ -18312,11 +18312,11 @@
   "at": "2026-08-15T06:13:12.591Z"
  },
  "ko/kumamoto-kato-shrine": {
-  "hash": "e02a557f7a71",
+  "hash": "a10ca0f065d3",
   "score": 1,
   "registerBreak": false,
-  "worst": "아래쪽 성 공원에서 찍는 엽서 같은 사진보다 훨씬 더 극적이고 밀도 있는 각도인데도, 이곳까지 걸어 올라오는 사람은 의외로",
-  "at": "2026-08-16T11:01:57.064Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/kyoto-arashiyama-bamboo-forest": {
   "hash": "0d53e9db28f7",
@@ -18431,11 +18431,11 @@
   "at": "2026-08-15T06:13:41.644Z"
  },
  "ko/las-vegas-old-las-vegas-mormon-fort-state-historic-park": {
-  "hash": "c2d93d65027e",
+  "hash": "78abe83c60df",
   "score": 1,
   "registerBreak": false,
-  "worst": "복원된 벽 앞에 서면, 슬롯머신이 단 한 대도 없던 시절 이 도시의 역사가 시작된 바로 그 초석을 마주하게 되는 셈입니다.",
-  "at": "2026-08-15T08:33:47.740Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/las-vegas-peppermill-restaurant-and-fireside-lounge": {
   "hash": "219665e9c082",
@@ -18522,11 +18522,11 @@
   "at": "2026-08-15T06:14:04.499Z"
  },
  "ko/los-angeles-bad-roman": {
-  "hash": "778784206b93",
+  "hash": "40db4517cf77",
   "score": 1,
   "registerBreak": false,
-  "worst": "정확한 메뉴 구성, 양, 가격은 전해 들은 정보에 의존할 것이 아니다.",
-  "at": "2026-08-15T06:14:03.203Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/los-angeles-crossroads-kitchen": {
   "hash": "093b48fd7eeb",
@@ -18578,11 +18578,11 @@
   "at": "2026-08-15T06:14:25.264Z"
  },
  "ko/los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "hash": "4d283129e0d2",
+  "hash": "cefd8276596e",
   "score": 1,
   "registerBreak": false,
-  "worst": "그늘이 일정하지 않고, 구역 사이를 이동하는 거리가 생각보다 훨씨 더 늘어납니다.",
-  "at": "2026-08-15T08:34:10.504Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/los-angeles-los-angeles-county-museum-of-art": {
   "hash": "de3864a22a4b",
@@ -18669,11 +18669,11 @@
   "at": "2026-08-15T02:25:04.411Z"
  },
  "ko/lyon-jardin-des-curiosites": {
-  "hash": "46f19b6196fa",
+  "hash": "f100a89aa0aa",
   "score": 1,
   "registerBreak": false,
-  "worst": "일몰 무렵은 낮은 햇빛이 강물과... 물들이는, 이곳을 방문하기에 정말 좋은 시간 중 하나입니다.",
-  "at": "2026-08-15T02:25:08.888Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/lyon-les-grands-buffets-lyonnais": {
   "hash": "2819f51e78ce",
@@ -18697,18 +18697,18 @@
   "at": "2026-08-15T02:25:15.753Z"
  },
  "ko/lyon-lyon-botanical-garden": {
-  "hash": "a6e10f3d21ab",
+  "hash": "884d52849e7f",
   "score": 1,
   "registerBreak": false,
-  "worst": "이런 의도적인 대비 덕분에 전체 공간을 20분 만에 여러 기후를 여행하는 듯한 경험으로 만들어줍니다.",
-  "at": "2026-08-15T02:25:13.689Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/lyon-marche-saint-antoine": {
-  "hash": "20520e93dcec",
+  "hash": "c32bba7af31b",
   "score": 1,
   "registerBreak": false,
-  "worst": "소박하지만 꾸준한 329건의 리뷰로 쌓인 4.6점의 평점을 보면, 이곳은 리옹의 필수 방문지 목록에",
-  "at": "2026-08-15T02:25:12.462Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/lyon-museum-of-fine-arts-of-lyon": {
   "hash": "761cec9156af",
@@ -18732,11 +18732,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/lyon-temple-du-change": {
-  "hash": "8d2b58cc3921",
+  "hash": "ab5683235113",
   "score": 1,
   "registerBreak": false,
-  "worst": "이곳을 놓치는 방문객 대부분은 평일에 찾아왔기 때문입니다.",
-  "at": "2026-08-15T02:25:23.044Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/lyon-vieux-lyon": {
   "hash": "0a90e19c4c00",
@@ -18837,11 +18837,11 @@
   "at": "2026-08-15T10:32:47.209Z"
  },
  "ko/malaga-jardin-botanico-historico-la-concepcion": {
-  "hash": "029970a0a818",
+  "hash": "cf9528ae301e",
   "score": 1,
   "registerBreak": false,
-  "worst": "이곳은 식당이 아니라 시립 정원이라 팁 문화는 없지만, 그늘이 있다 해도 두 시간 정도 걷다 보면 습도가 누적되므로",
-  "at": "2026-08-15T02:26:02.241Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/malang-arema-blue-village": {
   "hash": "0fa57046df18",
@@ -19166,11 +19166,11 @@
   "at": "2026-09-21T14:25:22.001Z"
  },
  "ko/nantes-chateau-des-ducs-de-bretagne": {
-  "hash": "bdf63b9218be",
+  "hash": "573cc22c29d3",
   "score": 1,
   "registerBreak": false,
-  "worst": "루아르강 근처 모퉁이를 돌면 갑자기 해자가 나타나고, 옅은 색 석회암과 짙은 편암으로 쌓아 올린 성벽이 이어지다가...",
-  "at": "2026-08-15T10:33:05.563Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/nantou-2026-sun-moon-lake-music-fireworks-festival": {
   "hash": "f80da693a280",
@@ -19250,11 +19250,11 @@
   "at": "2026-08-15T02:28:28.959Z"
  },
  "ko/nara-yoshikien-garden": {
-  "hash": "e4d8e1fc5126",
+  "hash": "53ad900f5434",
   "score": 1,
   "registerBreak": false,
-  "worst": "부지 전체의 시각적 중심은 다실입니다.",
-  "at": "2026-08-15T08:35:25.003Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/nashville-country-music-hall-of-fame-and-museum": {
   "hash": "2c4ed3503c33",
@@ -19334,11 +19334,11 @@
   "at": "2026-08-15T02:28:32.881Z"
  },
  "ko/new-orleans-longue-vue-house-and-gardens": {
-  "hash": "d12c2d531f3e",
+  "hash": "7ae61dc434a1",
   "score": 1,
   "registerBreak": false,
-  "worst": "많은 방문객에게 진짜 매력은 실외에 있습니다.",
-  "at": "2026-08-15T02:28:46.098Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/new-orleans-mardi-gras-world": {
   "hash": "f5e940a99884",
@@ -19467,11 +19467,11 @@
   "at": "2026-08-15T02:29:22.592Z"
  },
  "ko/new-york-conservatory-garden": {
-  "hash": "837a697715aa",
+  "hash": "10a816bbe9f4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/new-york-ocean-prime": {
   "hash": "2481dd05644a",
@@ -19558,11 +19558,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/nice-cascade-du-chateau": {
-  "hash": "82f2f0cbafc3",
+  "hash": "1055894a4380",
   "score": 1,
   "registerBreak": false,
-  "worst": "무엇인지 알아차리기도 전에 먼저 눈에 들어옵니다.",
-  "at": "2026-08-15T02:29:36.439Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/nice-finish-various-french-stages-tour-de-france-femmes-avec-zwift": {
   "hash": "7a3652408816",
@@ -19656,11 +19656,11 @@
   "at": "2026-08-15T02:30:13.209Z"
  },
  "ko/okinawa-southeast-botanical-gardens": {
-  "hash": "95c498f22080",
+  "hash": "7b6ab55a685b",
   "score": 1,
   "registerBreak": false,
-  "worst": "낮과는 전혀 다른 분위기를 낮 시간 방문객의 극히 일부만 있는 상태에서 즐길 수 있습니다.",
-  "at": "2026-08-15T02:30:27.388Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/okinawa-zhyvago-coffee-works-okinawa": {
   "hash": "e13a2aae96c0",
@@ -19733,11 +19733,11 @@
   "at": "2026-08-15T02:30:44.857Z"
  },
  "ko/paju-heyri-art-village": {
-  "hash": "7d4bd6c8371d",
+  "hash": "7766290d9016",
   "score": 1,
   "registerBreak": false,
-  "worst": "1990년대 말에서 2000년대 초에 걸쳐, 자동차 통행을 최소화하고 저층 건물 위주로 갤러리와 작업실...",
-  "at": "2026-08-15T02:30:47.231Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/paju-the-third-tunnel": {
   "hash": "3893f4d3ddf8",
@@ -20195,11 +20195,11 @@
   "at": "2026-08-15T06:17:52.275Z"
  },
  "ko/rome-roman-forum": {
-  "hash": "7bfd8c635074",
+  "hash": "2ae482814451",
   "score": 1,
   "registerBreak": false,
-  "worst": "안내판은 갖춰져 있지만 역사적 맥락에 대한 설명은 부족한 편이라, 가이드 투어나 오디오 가이드를 이용하거나",
-  "at": "2026-08-15T06:17:54.225Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/rome-saint-peter-s-basilica": {
   "hash": "2dbab4eabfe6",
@@ -20258,11 +20258,11 @@
   "at": "2026-08-15T06:18:11.362Z"
  },
  "ko/samarkand-registan-square": {
-  "hash": "17da6b466761",
+  "hash": "84ee1dee981e",
   "score": 1,
   "registerBreak": false,
-  "worst": "자세히 볼수록 모자이크 문양이 더 많은 것을 보여주는데, 그건 오직 천천히 둘러볼 때만 가능한 일입니다.",
-  "at": "2026-08-15T02:33:35.962Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/san-diego-balboa-park": {
   "hash": "7971c9577042",
@@ -20412,11 +20412,11 @@
   "at": "2026-08-15T02:34:24.505Z"
  },
  "ko/sapporo-shiroi-koibito-park": {
-  "hash": "75c87dae4f24",
+  "hash": "b4374a35bca9",
   "score": 1,
   "registerBreak": false,
-  "worst": "식욕을 아껴두었다가 이곳에서 맛보는 것이 좋습니다.",
-  "at": "2026-08-15T02:34:27.114Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/seattle-biang-biang-noodles": {
   "hash": "62482b494726",
@@ -20524,11 +20524,11 @@
   "at": "2026-08-15T10:34:19.350Z"
  },
  "ko/seoul-bukchon-hanok-village": {
-  "hash": "5976bc0538f2",
+  "hash": "28e9d4ea8639",
   "score": 1,
   "registerBreak": false,
-  "worst": "북촌은 체크리스트를 확인하듯 다니기보다 느긋하게 거니는 사람에게 더 큰 보답을 주는 곳입니다.",
-  "at": "2026-08-15T02:34:57.215Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/seoul-bukchon-yukgyeong-photo-spot": {
   "hash": "97d006b6543d",
@@ -20720,11 +20720,11 @@
   "at": "2026-08-15T02:36:33.380Z"
  },
  "ko/shanghai-shanghai-tower": {
-  "hash": "b489a15fbb63",
+  "hash": "b4c1a1fe9bbb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/shanghai-the-bund": {
   "hash": "68ed06437689",
@@ -20979,11 +20979,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/suncheon-nagan-eupseong-folk-village": {
-  "hash": "90cb64643d46",
+  "hash": "b8a0703442a0",
   "score": 1,
   "registerBreak": false,
-  "worst": "6,500개 이상의 리뷰에서 4.3점의 평점을 받고 있는 것도 이러한 진정성을 알아보는 방문객들이 꾸준히 늘고",
-  "at": "2026-08-15T02:38:12.894Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/suncheon-suncheon-bay": {
   "hash": "07c47861010c",
@@ -20993,11 +20993,11 @@
   "at": "2026-08-15T02:38:18.792Z"
  },
  "ko/suncheon-suncheon-bay-national-garden": {
-  "hash": "b76e85ca2613",
+  "hash": "a872622bd885",
   "score": 1,
   "registerBreak": false,
-  "worst": "주말에는 오전 11시부터 오후 6시 사이에 특히 붐비므로, 인파를 피하고 싶다면 이 시간대는 적극적으로 피해야 한다.",
-  "at": "2026-08-15T06:20:25.906Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/surabaya-black-owl-surabaya": {
   "hash": "36b9be28bb18",
@@ -21098,11 +21098,11 @@
   "at": "2026-08-15T02:38:55.785Z"
  },
  "ko/taichung-rainbow-village": {
-  "hash": "4b8e19a6fc85",
+  "hash": "644c9caa9b56",
   "score": 1,
   "registerBreak": false,
-  "worst": "방문객들이 가장 흔히 하는 실수는 공항과 시내 사이에 짜인 5분짜리 드라이브 스루 사진 촬영지쯔음으로 여기는 것이다",
-  "at": "2026-08-15T02:39:19.654Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/tainan-shennong-street": {
   "hash": "a4bb8ba05bb3",
@@ -21588,11 +21588,11 @@
   "at": "2026-08-15T06:21:51.884Z"
  },
  "ko/washington-dc-u-s-national-arboretum": {
-  "hash": "c17e2e3b474f",
+  "hash": "1d24f023845e",
   "score": 1,
   "registerBreak": false,
-  "worst": "방문객들이 가장 흔히 하는 실수는 컬렉션 간 거리를 과소평가하고 한나절 만에 도보로 모든 것을 다 보려고 하는 것이다",
-  "at": "2026-08-15T06:22:05.834Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/washington-dc-unconventional-diner": {
   "hash": "8a90f8c2883e",
@@ -21735,11 +21735,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/aberdeen-aberdeen-promenade": {
-  "hash": "824d8cec8974",
+  "hash": "de1c50f1538a",
   "score": 1,
   "registerBreak": false,
-  "worst": "礁俗礼仪:清晨在渔船附近请保持安静,人们在工作,并非在为游客摆姿势拍照。",
-  "at": "2026-08-15T03:40:32.933Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/aberdeen-ocean-park": {
   "hash": "26715cce2e6b",
@@ -22043,11 +22043,11 @@
   "at": "2026-08-15T03:41:56.687Z"
  },
  "zh/annecy-musee-chateau-d-annecy": {
-  "hash": "56ccdd0f8c81",
+  "hash": "16d691c0f4fc",
   "score": 1,
   "registerBreak": false,
-  "worst": "展厅在不同时代之间穿梭，会让人产生一种奇妙的、令人愉悦的错位感。",
-  "at": "2026-10-12T00:19:05.551Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/annecy-pont-des-amours": {
   "hash": "545235725801",
@@ -22519,11 +22519,11 @@
   "at": "2026-08-15T03:44:22.656Z"
  },
  "zh/barcelona-mirador-torre-glories": {
-  "hash": "5093efba5dad",
+  "hash": "5f2e21cddca7",
   "score": 1,
   "registerBreak": false,
-  "worst": "很多初次到访的游客会把这里当成圣家堂和海滩之间顺路一游的小站，这是最常见的误区。",
-  "at": "2026-11-28T08:00:58.850Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/barcelona-museu-d-art-contemporani-de-barcelona": {
   "hash": "6e2a21c7c1ad",
@@ -22799,11 +22799,11 @@
   "at": "2026-08-15T03:45:31.603Z"
  },
  "zh/bordeaux-jardin-public": {
-  "hash": "2ddf261bc4c4",
+  "hash": "6cc1c4f058b4",
   "score": 1,
   "registerBreak": false,
-  "worst": "波尔多在1746年按照法式规整园林的样式建起这座公园，到19世纪50年代又将其改造为英式自然风景园",
-  "at": "2026-09-19T07:57:32.376Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/bordeaux-miroir-d-eau": {
   "hash": "df3e28f37ad1",
@@ -23184,11 +23184,11 @@
   "at": "2026-08-15T10:42:46.946Z"
  },
  "zh/chengdu-chengdu-research-base-of-giant-panda-breeding": {
-  "hash": "a6fe0c11dd8c",
+  "hash": "ae07fffc5f79",
   "score": 1,
   "registerBreak": false,
-  "worst": "凭借在数千条评价中获得的4.6分评分，这里一直被公认为成都必去的体验之一，而且它是一家名副其实的科研与保护机构，而非旅游噱头。",
-  "at": "2026-08-15T03:46:48.303Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/chengdu-people-s-park": {
   "hash": "976dc445d467",
@@ -23310,11 +23310,11 @@
   "at": "2026-08-15T03:47:26.178Z"
  },
  "zh/chiayi-chiayi-cheng-huang-temple": {
-  "hash": "84c91ebf5f46",
+  "hash": "7d3276178639",
   "score": 1,
   "registerBreak": false,
-  "worst": "这份\"治理者\"的身份也塑造了整座建筑的格局：多重的祖先厅堂、如公堂一般的主祭坛",
-  "at": "2026-09-10T07:58:32.100Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/chiayi-chiayi-park": {
   "hash": "5b1ee1dcb83d",
@@ -23765,11 +23765,11 @@
   "at": "2026-08-15T12:02:24.016Z"
  },
  "zh/fukuoka-dazaifu-tenmangu-shrine": {
-  "hash": "bd3bc0266cf9",
+  "hash": "aaaa095707de",
   "score": 1,
   "registerBreak": false,
-  "worst": "凭借超过43,000条评价、4.5分的高评分,它显然当之无愧地成为福冈地区名副其实的亮点,而不仅仅是纸面上的“隐藏宝地”。",
-  "at": "2026-08-15T03:50:20.137Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/fukuoka-manly": {
   "hash": "d1a3943ffd90",
@@ -23884,11 +23884,11 @@
   "at": "2026-08-15T03:51:11.312Z"
  },
  "zh/gili-islands-gili-trawangan-beach": {
-  "hash": "7b2420e9c2f2",
+  "hash": "8353c6fc8233",
   "score": 1,
   "registerBreak": false,
-  "worst": "沿着这片海滩带经营的小型商家，在游客评价中一直对海滩可达性和日落景观给出很高的评分。",
-  "at": "2026-08-15T03:51:30.741Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/gili-islands-gili-trawangan-sunset-beach": {
   "hash": "c0e55ec956ad",
@@ -23919,11 +23919,11 @@
   "at": "2026-08-16T11:22:19.141Z"
  },
  "zh/goyang-ilsan-lake-park": {
-  "hash": "7cfe6735f7cb",
+  "hash": "7183165fdea7",
   "score": 1,
   "registerBreak": false,
-  "worst": "若从首尔市中心出发，门到门大约需要45分钟到1小时。",
-  "at": "2026-08-16T11:05:31.768Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/granada-alhambra": {
   "hash": "f142190d1eab",
@@ -24164,11 +24164,11 @@
   "at": "2026-08-15T06:51:51.306Z"
  },
  "zh/hiroshima-mitaki-temple": {
-  "hash": "e3bf4924a1a3",
+  "hash": "48d87bebd462",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/hiroshima-peace-memorial-park-hiroshima": {
   "hash": "4b72b56cb6b4",
@@ -24346,11 +24346,11 @@
   "at": "2026-08-15T03:54:49.998Z"
  },
  "zh/hualien-hualien-cultural-and-creative-industries-park": {
-  "hash": "8dd90a6d5e66",
+  "hash": "22bd6000106d",
   "score": 1,
   "registerBreak": false,
-  "worst": "来这里,建筑本身的魅力不亚于建筑里的内容。",
-  "at": "2026-08-16T11:05:50.652Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/hualien-hualien-railway-culture-park": {
   "hash": "13f3e66e6410",
@@ -24465,11 +24465,11 @@
   "at": "2026-09-21T14:25:05.505Z"
  },
  "zh/incheon-incheon-grand-park": {
-  "hash": "65ac8dda0957",
+  "hash": "6ddf21cafd1a",
   "score": 1,
   "registerBreak": false,
-  "worst": "仁川大公园站——站名已经说明了一切，出站后离正门很近",
-  "at": "2026-08-15T10:46:58.290Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/incheon-incheon-pentaport-rock-festival-2026": {
   "hash": "d8f0badf9f5c",
@@ -24640,11 +24640,11 @@
   "at": "2026-08-15T03:57:07.391Z"
  },
  "zh/jeju-hallim-park": {
-  "hash": "86f24f4bc4c0",
+  "hash": "8193cdab62f5",
   "score": 1,
   "registerBreak": false,
-  "worst": "工作日无论上午还是下午都相对清静,因为整个上午9点到下午6点的时段人都不多。",
-  "at": "2026-08-15T03:57:51.231Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/jeju-jeju-national-museum": {
   "hash": "56651b0420b9",
@@ -24675,11 +24675,11 @@
   "at": "2026-08-15T03:57:44.254Z"
  },
  "zh/jeonju-gyeonggijeon-shrine": {
-  "hash": "4f56d36ce817",
+  "hash": "d0fc9f3bdbeb",
   "score": 1,
   "registerBreak": false,
-  "worst": "游客最常犯的错误，就是把庆基殿当成匆匆拍照5分钟便返回小吃摊的地方。",
-  "at": "2026-08-15T03:58:11.336Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/jeonju-hanok-village": {
   "hash": "8be3f25873c0",
@@ -24920,11 +24920,11 @@
   "at": "2026-08-15T12:05:23.983Z"
  },
  "zh/kenting-kenting-national-park": {
-  "hash": "a7e82d6efa6a",
+  "hash": "7f0e1f59aee5",
   "score": 1,
   "registerBreak": false,
-  "worst": "一侧是被阳光晒得发白的珊瑚礁悬崖直落入碧蓝海水中，另一侧则是长满草原与被风吹弯的树林的石灰岩高原。",
-  "at": "2026-08-15T03:59:16.988Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/khiva-itchan-kala": {
   "hash": "3d95d493eb1f",
@@ -24948,11 +24948,11 @@
   "at": "2026-08-16T11:06:14.104Z"
  },
  "zh/kobe-kobe-port-tower": {
-  "hash": "bb6b820db49b",
+  "hash": "7305ac01192c",
   "score": 1,
   "registerBreak": false,
-  "worst": "游客常犯的错误是把这里当作走马观花的拍照点，匆匆搭电梯上下——如果行程太赶，很容易错过咖啡厅楼层和玻璃地板这些细节",
-  "at": "2026-08-15T03:59:18.869Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/kochi-fort-kochi-beach": {
   "hash": "e0e8b3f20d16",
@@ -24976,11 +24976,11 @@
   "at": "2026-09-14T07:59:30.123Z"
  },
  "zh/koh-chang-kai-bae-beach": {
-  "hash": "c8d1168d5581",
+  "hash": "3ac3fc820f52",
   "score": 1,
   "registerBreak": false,
-  "worst": "游客最常犯的错误，就是把白艾湾当成一整片单一海滩，只待在最热闹的中段不肯挪步。",
-  "at": "2026-08-15T10:48:07.469Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/koh-phi-phi-monkey-bay": {
   "hash": "fe3e71be46d5",
@@ -25046,18 +25046,18 @@
   "at": "2026-12-27T09:00:58.104Z"
  },
  "zh/komodo-komodo-national-park": {
-  "hash": "cb1071bdc273",
+  "hash": "4d3115c52393",
   "score": 1,
   "registerBreak": false,
-  "worst": "你为科莫多龙而来，但会因风景而留下：泛着粉色的沙滩、绿松石色的海湾...",
-  "at": "2026-08-15T12:05:45.209Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/komodo-pink-beach": {
-  "hash": "743423efc025",
+  "hash": "a65105669c23",
   "score": 1,
   "registerBreak": false,
-  "worst": "这里记录的人流规律很有参考价值:周末上午8点至下午1点之间确实非常繁忙",
-  "at": "2026-08-15T04:00:02.096Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/konya-konya-tropical-butterfly-garden": {
   "hash": "942543c53188",
@@ -25179,11 +25179,11 @@
   "at": "2026-08-15T04:00:34.172Z"
  },
  "zh/kumamoto-kato-shrine": {
-  "hash": "2d1ca43d4877",
+  "hash": "55f811f64e97",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于神社位于城池建筑群之内,通往部分连接路线可能需要单独购买城堡门票,不宜想当然地认为全程免费",
-  "at": "2026-08-15T10:48:31.838Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/kyoto-arashiyama-bamboo-forest": {
   "hash": "71a8180bcd36",
@@ -25291,11 +25291,11 @@
   "at": "2026-08-15T04:00:48.126Z"
  },
  "zh/las-vegas-old-las-vegas-mormon-fort-state-historic-park": {
-  "hash": "1fdbfba32f58",
+  "hash": "37d881901e94",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于这是一座州立历史公园，而非拉斯维加斯大道上的热门景点，所以它从不会像赌场或霓虹博物馆那样人山人海",
-  "at": "2026-08-15T04:00:49.153Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/las-vegas-peppermill-restaurant-and-fireside-lounge": {
   "hash": "e930e61553cc",
@@ -25368,11 +25368,11 @@
   "at": "2026-08-15T04:01:27.294Z"
  },
  "zh/los-angeles-bad-roman": {
-  "hash": "d61c2121aa61",
+  "hash": "25abfe31b84c",
   "score": 1,
   "registerBreak": false,
-  "worst": "这份背景相当有分量：这两家前作都凭借大胆的设计感空间，搭配自信、讨喜的料理手法而声名鹊起",
-  "at": "2026-08-15T09:19:56.602Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/los-angeles-crossroads-kitchen": {
   "hash": "9d87ace30dc7",
@@ -25431,11 +25431,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "zh/los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "hash": "df62be840962",
+  "hash": "7bb07212436c",
   "score": 1,
   "registerBreak": false,
-  "worst": "这是南加州评价最多的花园之一，一走进园内你就会明白原因",
-  "at": "2026-08-15T04:01:58.270Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/los-angeles-los-angeles-county-museum-of-art": {
   "hash": "985a18b4a751",
@@ -25522,11 +25522,11 @@
   "at": "2026-08-15T04:02:11.763Z"
  },
  "zh/lyon-jardin-des-curiosites": {
-  "hash": "aa5f5d9b9b05",
+  "hash": "3235a70c0ee8",
   "score": 1,
   "registerBreak": false,
-  "worst": "花园每天8:00开放,22:00关闭,全周无休,给了游客不少时间上的灵活性。",
-  "at": "2026-08-15T04:02:13.017Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/lyon-les-grands-buffets-lyonnais": {
   "hash": "1f78e73bcb32",
@@ -25550,18 +25550,18 @@
   "at": "2026-08-15T12:06:15.216Z"
  },
  "zh/lyon-lyon-botanical-garden": {
-  "hash": "a5a17d5fe316",
+  "hash": "ffdf77b01cf1",
   "score": 1,
   "registerBreak": false,
-  "worst": "维多利亚时代的铁架玻璃温室建筑本身，其建筑本身就值得细细品味",
-  "at": "2026-08-15T04:02:23.578Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/lyon-marche-saint-antoine": {
-  "hash": "4ca833a2bed2",
+  "hash": "c591ea0d6d2f",
   "score": 1,
   "registerBreak": false,
-  "worst": "凭借329条评价积累出的4.6星评分——数量不算庞大，但相当稳定——这是一个本地人真正依赖的市场",
-  "at": "2026-08-15T10:49:41.915Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/lyon-museum-of-fine-arts-of-lyon": {
   "hash": "da7c6204bda0",
@@ -25585,11 +25585,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/lyon-temple-du-change": {
-  "hash": "d9575db802be",
+  "hash": "ca567d758714",
   "score": 1,
   "registerBreak": false,
-  "worst": "标志着新教信仰在这座长期由天主教教堂主导的城市中的存在。",
-  "at": "2026-08-15T04:02:31.442Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/lyon-vieux-lyon": {
   "hash": "403dd7a726ba",
@@ -25683,11 +25683,11 @@
   "at": "2026-08-15T04:03:14.481Z"
  },
  "zh/malaga-jardin-botanico-historico-la-concepcion": {
-  "hash": "e4ab72b2784a",
+  "hash": "eea965530dad",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于全年都有稳定的游客量，不要指望能独享清静——想要\"避开\"人群，关键不在于找一个僻静角落，而在于选对一个清静的时段",
-  "at": "2026-08-15T04:03:14.027Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/malang-arema-blue-village": {
   "hash": "c80ce1cf0a7b",
@@ -26019,11 +26019,11 @@
   "at": "2026-09-16T07:57:28.936Z"
  },
  "zh/nantes-chateau-des-ducs-de-bretagne": {
-  "hash": "1d9699fa75cb",
+  "hash": "1db9aa4dc970",
   "score": 1,
   "registerBreak": false,
-  "worst": "这也意味着你有整整九个小时的时间窗口可以自由支配，而不是一段狭窄的时间段。",
-  "at": "2026-09-16T07:57:30.760Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/naples-archaeological-park-of-pompeii": {
   "hash": "353f5e1c4cd7",
@@ -26096,11 +26096,11 @@
   "at": "2026-08-15T04:05:39.925Z"
  },
  "zh/nara-yoshikien-garden": {
-  "hash": "697ec4cf5512",
+  "hash": "ac1fa1b2b409",
   "score": 1,
   "registerBreak": false,
-  "worst": "隔壁的依水园(Isuien)历史更悠久、修剪也更为精致,借景远方的若草山(Mount Wakakusa)山峦。",
-  "at": "2026-08-15T04:05:52.780Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/nashville-country-music-hall-of-fame-and-museum": {
   "hash": "e22fea9bba2d",
@@ -26187,11 +26187,11 @@
   "at": "2026-08-15T04:06:12.904Z"
  },
  "zh/new-orleans-longue-vue-house-and-gardens": {
-  "hash": "ba7fb9414499",
+  "hash": "c3a1072d23e0",
   "score": 1,
   "registerBreak": false,
-  "worst": "周末的话,早上8点到10点是最佳时间窗口,之后人流会逐渐增多;周末的人流从上午9点开始持续攀升",
-  "at": "2026-08-15T07:00:18.272Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/new-orleans-mardi-gras-world": {
   "hash": "f9213769996a",
@@ -26313,11 +26313,11 @@
   "at": "2026-08-15T09:22:15.286Z"
  },
  "zh/new-york-conservatory-garden": {
-  "hash": "7f0dd938eb09",
+  "hash": "30e3b6aee49e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/new-york-ocean-prime": {
   "hash": "70838adfecb6",
@@ -26404,11 +26404,11 @@
   "at": "2026-08-15T04:07:38.457Z"
  },
  "zh/nice-cascade-du-chateau": {
-  "hash": "9cd2182598c4",
+  "hash": "e66e0d75dc13",
   "score": 1,
   "registerBreak": false,
-  "worst": "你会先看到它,再明白它是什么:一条淡白色的水带,从老城区上方的绿色悬崖上倾泻而下",
-  "at": "2026-08-15T04:08:08.742Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/nice-finish-various-french-stages-tour-de-france-femmes-avec-zwift": {
   "hash": "d7e431dbb797",
@@ -26502,11 +26502,11 @@
   "at": "2026-08-15T04:08:32.495Z"
  },
  "zh/okinawa-southeast-botanical-gardens": {
-  "hash": "4e3eb2ef6018",
+  "hash": "a71f5ee6a760",
   "score": 1,
   "registerBreak": false,
-  "worst": "这是冲绳为数不多、没车确实很难到达的景点之一：沒有直达的单轨电车服务（Yui Rail並未延伸到这么靠北的地方）",
-  "at": "2026-08-15T04:08:34.555Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/okinawa-zhyvago-coffee-works-okinawa": {
   "hash": "ec0f5b8a5d60",
@@ -27006,11 +27006,11 @@
   "at": "2026-08-15T04:11:24.996Z"
  },
  "zh/rome-roman-forum": {
-  "hash": "a97fcab712ab",
+  "hash": "922369b022bf",
   "score": 1,
   "registerBreak": false,
-  "worst": "人流数据显示，无论工作日还是周末，上午9点到10点都是最安静的时段，此时旅行团尚未大批涌入。",
-  "at": "2026-08-15T04:11:14.445Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/rome-saint-peter-s-basilica": {
   "hash": "22601e4d080d",
@@ -27069,11 +27069,11 @@
   "at": "2026-08-15T04:11:56.756Z"
  },
  "zh/samarkand-registan-square": {
-  "hash": "48efb415f938",
+  "hash": "08bdd00a3bec",
   "score": 1,
   "registerBreak": false,
-  "worst": "这就是列吉斯坦广场，撒马尔罕古城的市政中心，也是丝绸之路上被拍摄次数最多的景点之一。",
-  "at": "2026-08-15T04:11:29.940Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/san-diego-balboa-park": {
   "hash": "bf4d7ee1697e",
@@ -27209,11 +27209,11 @@
   "at": "2026-08-15T04:12:08.357Z"
  },
  "zh/sapporo-shiroi-koibito-park": {
-  "hash": "571036cef94e",
+  "hash": "c9234871fcea",
   "score": 1,
   "registerBreak": false,
-  "worst": "该公司围绕其工厂建造了这座主题公园，游客可以在这里观看实际的生产线运作，通过一系列别具趣味的古董铁盒",
-  "at": "2026-08-15T04:12:10.755Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/seattle-biang-biang-noodles": {
   "hash": "3a9b3df6086f",
@@ -27307,11 +27307,11 @@
   "at": "2026-08-15T12:09:18.114Z"
  },
  "zh/seoul-bukchon-hanok-village": {
-  "hash": "140343c5d59e",
+  "hash": "d463ac31339a",
   "score": 1,
   "registerBreak": false,
-  "worst": "这种氛围是明洞或弘大永远不会有的。",
-  "at": "2026-08-15T04:12:38.103Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/seoul-bukchon-yukgyeong-photo-spot": {
   "hash": "f3136bc32316",
@@ -27524,11 +27524,11 @@
   "at": "2026-08-15T04:13:43.980Z"
  },
  "zh/shanghai-shanghai-tower": {
-  "hash": "ae80f4b6ae1c",
+  "hash": "e7700e1f6e5b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/shanghai-the-bund": {
   "hash": "d28901189b5c",
@@ -27545,11 +27545,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "zh/shanghai-yu-garden": {
-  "hash": "988b73187ffc",
+  "hash": "4690623c2f52",
   "score": 1,
   "registerBreak": false,
-  "worst": "早在上海还没有摩天大楼天际线之前,就已经有了这座园林。",
-  "at": "2026-08-15T04:13:59.797Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/sharjah-al-noor-island": {
   "hash": "4e7cc278be37",
@@ -27776,11 +27776,11 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/suncheon-nagan-eupseong-folk-village": {
-  "hash": "176b77fc89e0",
+  "hash": "a45b0a2cb24b",
   "score": 1,
   "registerBreak": false,
-  "worst": "从其中一座修复的城门进入，登上城墙——城墙绕村约1.4公里，可俯瞰茅草屋顶和周边稻田的高处景致。",
-  "at": "2026-08-15T04:15:18.435Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/suncheon-suncheon-bay": {
   "hash": "0e73f1791422",
@@ -27790,11 +27790,11 @@
   "at": "2026-08-15T04:15:20.623Z"
  },
  "zh/suncheon-suncheon-bay-national-garden": {
-  "hash": "5f96e38e26c9",
+  "hash": "3affeeade62f",
   "score": 1,
   "registerBreak": false,
-  "worst": "还没完全看懂这里的布局之前，你就已经感受到它的规模了。",
-  "at": "2026-08-15T04:15:33.946Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/surabaya-black-owl-surabaya": {
   "hash": "25b30c32dfd2",
@@ -27902,11 +27902,11 @@
   "at": "2026-08-15T04:16:11.241Z"
  },
  "zh/taichung-rainbow-village": {
-  "hash": "b9abc3431e9d",
+  "hash": "d4e4425a442f",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于场地紧凑，如果和旅行团同时抵达，你会发现自己在两米宽的巷子里被人挤得动弹不得。",
-  "at": "2026-08-15T04:16:13.237Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/tainan-anping-old-street": {
   "hash": "5dbb05cfae4d",
@@ -28371,11 +28371,11 @@
   "at": "2026-08-15T07:07:34.777Z"
  },
  "zh/washington-dc-u-s-national-arboretum": {
-  "hash": "2ca613090bb7",
+  "hash": "3969698bebee",
   "score": 1,
   "registerBreak": false,
-  "worst": "由于这里是一处正常运作的联邦机构，关闭时间比大多数公园都早（出发前请确认最新开放时间，因为时间会随季节调整），并且圣诞节当天完全休园。",
-  "at": "2026-08-15T04:19:17.395Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/washington-dc-unconventional-diner": {
   "hash": "f5c4282a3657",
@@ -29498,11 +29498,11 @@
   "at": "2026-09-28T17:13:27.409Z"
  },
  "es/adelaide-adelaide-himeji-garden": {
-  "hash": "7d5215697f6c",
+  "hash": "17b5c301861c",
   "score": 1,
   "registerBreak": false,
-  "worst": "Desde Victoria Square, el trayecto a pie hacia el sur",
-  "at": "2026-09-28T17:13:28.942Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/alice-springs-alice-springs-telegraph-station-historical-reserve": {
   "hash": "83e702b397e4",
@@ -29519,11 +29519,11 @@
   "at": "2026-09-28T17:13:35.414Z"
  },
  "ja/adelaide-adelaide-himeji-garden": {
-  "hash": "df5b261a1fbf",
-  "score": 0,
+  "hash": "7d1ff7fefd62",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-09-28T17:13:41.536Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/alice-springs-alice-springs-telegraph-station-historical-reserve": {
   "hash": "233236c08c4b",
@@ -29540,11 +29540,11 @@
   "at": "2026-10-05T16:36:16.352Z"
  },
  "ko/adelaide-adelaide-himeji-garden": {
-  "hash": "f8ade2ebfaaa",
-  "score": 0,
+  "hash": "910b440820a1",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-09-28T17:13:49.137Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/alice-springs-alice-springs-telegraph-station-historical-reserve": {
   "hash": "3be56d5852f3",
@@ -29561,11 +29561,11 @@
   "at": "2026-09-28T17:13:55.818Z"
  },
  "zh/adelaide-adelaide-himeji-garden": {
-  "hash": "2905ac215242",
+  "hash": "b12114cd31e1",
   "score": 1,
   "registerBreak": false,
-  "worst": "以下几点习惯值得遵守",
-  "at": "2026-09-28T17:13:58.338Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/alice-springs-alice-springs-telegraph-station-historical-reserve": {
   "hash": "1e3cdcdd4797",
@@ -29624,11 +29624,11 @@
   "at": "2026-10-12T00:21:19.101Z"
  },
  "ko/canberra-cockington-green-gardens": {
-  "hash": "96c87c0456ed",
+  "hash": "93059f26e099",
   "score": 1,
   "registerBreak": false,
-  "worst": "오후 4시 45분에 도착했는데 문이 닫혀 있다면 먼 길을 헛걸음한 셈이 됩니다.",
-  "at": "2026-11-23T19:43:20.408Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/darwin-darwin-military-museum": {
   "hash": "a0f9a4777ee2",
@@ -29743,11 +29743,11 @@
   "at": "2026-09-28T17:14:42.432Z"
  },
  "ko/fukuoka-kushida-shrine": {
-  "hash": "cad97e665c99",
+  "hash": "416540c063fa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/gangneung-gangneung-jungang-market": {
   "hash": "0be2b8434b40",
@@ -29834,11 +29834,11 @@
   "at": "2026-09-29T14:25:54.112Z"
  },
  "es/canberra-cockington-green-gardens": {
-  "hash": "5cb3a69df9a2",
+  "hash": "c87b48fab651",
   "score": 1,
   "registerBreak": false,
-  "worst": "Procure no llegar entre las 10am y las 4pm un sábado o un domingo.",
-  "at": "2026-09-29T14:25:56.555Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/cairns-cairns-aquarium": {
   "hash": "c912174efe8e",
@@ -29855,11 +29855,11 @@
   "at": "2026-09-29T14:26:02.066Z"
  },
  "ja/canberra-cockington-green-gardens": {
-  "hash": "8a9bc2f69396",
+  "hash": "4b5d93dfd3ee",
   "score": 1,
   "registerBreak": false,
-  "worst": "通路は散策しやすく設計されているので、道から外れないようにしましょう。",
-  "at": "2026-09-29T14:26:08.686Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/cairns-cairns-aquarium": {
   "hash": "bff9ce619de1",
@@ -30002,11 +30002,11 @@
   "at": "2026-09-30T16:26:38.159Z"
  },
  "ja/bath-the-roman-baths": {
-  "hash": "3a40e9d8e16d",
+  "hash": "08dfa98dff58",
   "score": 1,
   "registerBreak": false,
-  "worst": "スリス・ミネルウァ神殿：残されていた彫刻入りの破風をもとに復元されたもので、ゴルゴンの頭部も見られます",
-  "at": "2026-09-30T16:26:44.374Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/adelaide-south-australian-museum": {
   "hash": "81e6252e4ed6",
@@ -30016,11 +30016,11 @@
   "at": "2026-09-30T16:26:51.988Z"
  },
  "ko/bath-the-roman-baths": {
-  "hash": "182a31fd40d6",
+  "hash": "6eed60f5acf1",
   "score": 1,
   "registerBreak": false,
-  "worst": "시내 중심가가 아담한 데다 차를 몰고 들어오면 길이 막히니, 파크 앤드 라이드나 기차를 이용하는 편이 낫습니다.",
-  "at": "2026-10-26T08:17:37.577Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/adelaide-south-australian-museum": {
   "hash": "d2eed20027e3",
@@ -30030,11 +30030,11 @@
   "at": "2026-09-30T16:27:03.358Z"
  },
  "zh/bath-the-roman-baths": {
-  "hash": "b3f2684583dc",
+  "hash": "2c1970381d76",
   "score": 1,
   "registerBreak": false,
-  "worst": "游客先在露台上俯瞰整个水池，再沿参观路线往下走，踏上与水面齐平的罗马时代原始地面。",
-  "at": "2026-09-30T16:27:05.586Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/adelaide-botanic-park": {
   "hash": "9c7b94c31b07",
@@ -30807,11 +30807,11 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "ko/cairns-cairns-botanic-gardens": {
-  "hash": "4093be87b3e6",
-  "score": 0,
+  "hash": "7b8b29068a1d",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-11-16T17:28:37.569Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/cairns-cairns-museum": {
   "hash": "9587762bd6d5",
@@ -32578,11 +32578,11 @@
   "at": "2026-10-12T03:40:26.322Z"
  },
  "ko/frankfurt-main-tower": {
-  "hash": "c7b641920b28",
+  "hash": "f996eadf4a65",
   "score": 1,
   "registerBreak": false,
-  "worst": "초고층 빌딩은 대개 가장 좋은 층을 유리벽 안에 둡니다.",
-  "at": "2026-10-12T03:40:27.253Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/frankfurt-kaffeehaus-goldene-waage": {
   "hash": "e908683095d7",
@@ -32697,11 +32697,11 @@
   "at": "2026-10-12T03:40:45.768Z"
  },
  "ko/fukuoka-ohori-park-japanese-garden": {
-  "hash": "eb7b10f3d30c",
+  "hash": "4a3982466f9a",
   "score": 1,
   "registerBreak": false,
-  "worst": "면적이 1.2에이커 남짓한 작은 정원이지만, 한눈에 전체가 들어오지 않도록 설계되어...",
-  "at": "2026-10-12T03:40:46.107Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/genoa-porta-soprana": {
   "hash": "73ac73d93c16",
@@ -32963,11 +32963,11 @@
   "at": "2026-10-12T04:18:12.806Z"
  },
  "ko/guangzhou-temple-of-the-six-banyan-trees": {
-  "hash": "e85a88c17f16",
+  "hash": "157acfb8a345",
   "score": 1,
   "registerBreak": false,
-  "worst": "겉으로는 팔각형의 9층 탑이지만, 중간층(메자닌)까지 세어보면 실제 내부 층수는 17층에 달합니다.",
-  "at": "2026-10-12T04:18:12.890Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/guangzhou-guangzhou-tv-tower": {
   "hash": "34758fbe1da8",
@@ -33327,11 +33327,11 @@
   "at": "2026-10-12T07:12:08.103Z"
  },
  "ko/hiroshima-hiroshima-botanical-garden": {
-  "hash": "5ade796ea629",
+  "hash": "37a9addb58ba",
   "score": 1,
   "registerBreak": false,
-  "worst": "공원 규모가 워낙 커서 적당한 인파는 무리 없이 소화하는데, 관광버스는 주로 주말에 몰리기 때문입니다.",
-  "at": "2026-10-12T07:12:11.141Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/heidelberg-kulturbrauerei-heidelberg": {
   "hash": "203f054ae4ec",
@@ -33551,25 +33551,25 @@
   "at": "2026-10-12T08:07:47.956Z"
  },
  "ko/hobart-cascades-female-factory-historic-site": {
-  "hash": "2db4fb3233a6",
+  "hash": "853266a0f1fe",
   "score": 1,
-  "registerBreak": false,
-  "worst": "많은 사람이 이곳을 찾는 이유가 바로 이 투어입니다.",
-  "at": "2026-10-12T08:07:49.866Z"
- },
- "ko/hobart-royal-tasmanian-botanical-gardens": {
-  "hash": "46f94fd705f4",
-  "score": 0,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-10-12T08:07:50.882Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
- "ko/hobart-port-arthur-historic-site": {
-  "hash": "ccd3d73fc84c",
+ "ko/hobart-royal-tasmanian-botanical-gardens": {
+  "hash": "0f9947c77e56",
   "score": 1,
   "registerBreak": false,
-  "worst": "포트아서는... 그 인기만 보고 짐작하는 것보다 더 세심한 배려가 필요한 곳입니다.",
-  "at": "2026-10-12T08:07:51.457Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/hobart-port-arthur-historic-site": {
+  "hash": "499ea5c36e98",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/hobart-fish-frenzy": {
   "hash": "0378ffabcb12",
@@ -33817,11 +33817,11 @@
   "at": "2026-10-12T09:17:49.657Z"
  },
  "ko/hsinchu-leofoo-village-theme-park": {
-  "hash": "2a757509970c",
+  "hash": "21bec3e33178",
   "score": 1,
   "registerBreak": false,
-  "worst": "이곳은 야시장처럼 현지인들이 자신만의 아지트로 여기는 곳이 아니어서, 특별한 뒷길이나 요령 같은 것은 없습니다.",
-  "at": "2026-10-12T09:17:51.468Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/honolulu-aloha-festivals": {
   "hash": "1a22241c88dd",
@@ -33880,11 +33880,11 @@
   "at": "2026-10-12T09:17:55.846Z"
  },
  "ko/hualien-farglory-ocean-park": {
-  "hash": "2d6bd208649c",
+  "hash": "f6f813463350",
   "score": 1,
   "registerBreak": false,
-  "worst": "관건은 방문 시각이 아니라 어떤 요일을 고르느냐입니다.",
-  "at": "2026-10-12T09:17:58.287Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/hyderabad-charminar-market": {
   "hash": "85ffe7f9e444",
@@ -34167,11 +34167,11 @@
   "at": "2026-10-12T11:42:59.903Z"
  },
  "ko/inverness-fort-george": {
-  "hash": "9f6229e95bc4",
+  "hash": "fb58e4f83e7f",
   "score": 1,
   "registerBreak": false,
-  "worst": "두 곳 사이의 해협은 영국에서 육지에서 큰돌고래를 보기 가장 좋은 곳 중 하나로 꼽힙니다.",
-  "at": "2026-10-12T11:43:03.137Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/istanbul-yoko-ono-insound-and-instructure": {
   "hash": "67cf5d299bd8",
@@ -34580,11 +34580,11 @@
   "at": "2026-12-27T09:08:19.226Z"
  },
  "ko/kanazawa-kanazawa-castle-park": {
-  "hash": "76205a731add",
+  "hash": "b7e64011370d",
   "score": 1,
   "registerBreak": false,
-  "worst": "다만 오전 7시 개장 직후나 오후 4시 이후에 도착하면 확실히 여유롭게 둘러볼 수 있으며",
-  "at": "2026-10-12T16:51:52.751Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/kanchanaburi-hellfire-pass-interpretive-centre": {
   "hash": "ae7cb46c049d",
@@ -35287,11 +35287,11 @@
   "at": "2026-10-17T07:49:27.413Z"
  },
  "es/alice-springs-alice-springs-desert-park": {
-  "hash": "826e8d80b983",
+  "hash": "3e9373a04d9b",
   "score": 1,
   "registerBreak": false,
-  "worst": "Los precios de",
-  "at": "2026-10-17T07:49:28.271Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/cardiff-roath-park": {
   "hash": "cbc740f26cac",
@@ -35301,11 +35301,11 @@
   "at": "2026-10-17T07:49:32.536Z"
  },
  "ja/alice-springs-alice-springs-desert-park": {
-  "hash": "a10ef3b76d27",
+  "hash": "80ccb64088ef",
   "score": 1,
   "registerBreak": false,
-  "worst": "最初に目に飛び込んでくるのは山並みで、園内のどこにいてもその姿が見えています。",
-  "at": "2026-10-17T07:49:33.515Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/cardiff-roath-park": {
   "hash": "b2d78b92749b",
@@ -35315,11 +35315,11 @@
   "at": "2026-10-17T07:49:39.702Z"
  },
  "ko/alice-springs-alice-springs-desert-park": {
-  "hash": "2392884848b0",
-  "score": 0,
+  "hash": "bcef14591533",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-10-17T07:49:40.641Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/cardiff-roath-park": {
   "hash": "2c9215433d94",
@@ -35329,11 +35329,11 @@
   "at": "2026-10-17T07:49:44.774Z"
  },
  "zh/alice-springs-alice-springs-desert-park": {
-  "hash": "d2e82e500a87",
+  "hash": "1a577ba75e2d",
   "score": 1,
   "registerBreak": false,
-  "worst": "与其说这是一座动物园，不如说是一本可以边走边读的野外图鉴。",
-  "at": "2026-10-17T07:49:45.755Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/cardiff-roath-park": {
   "hash": "dd3a5f4c859f",
@@ -35623,11 +35623,11 @@
   "at": "2026-11-02T08:11:40.594Z"
  },
  "ko/akhaltsikhe-akhaltsikhe-rabati-castle": {
-  "hash": "b0d8ed18b6b6",
+  "hash": "79b4fb3168da",
   "score": 1,
   "registerBreak": false,
-  "worst": "이곳은 조지아 남부에서 손꼽히게 많은 사람이 찾는 명소이므로, 투어 단체를 피해 일정을 짜는 것이 좋습니다.",
-  "at": "2026-10-19T16:03:12.253Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/berlin-k-pop-forever-tribute-show": {
   "hash": "bbd661368cbd",
@@ -35679,11 +35679,11 @@
   "at": "2026-11-16T17:28:58.548Z"
  },
  "ko/cardiff-shree-swaminarayan-temple-cardiff": {
-  "hash": "42b0f3b85ee0",
+  "hash": "5c5eca1f7462",
   "score": 1,
   "registerBreak": false,
-  "worst": "이렇게 눈에 잘 띄지 않는다는 점이 방문객에게는 오히려 장점입니다.",
-  "at": "2026-10-19T16:03:33.975Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/chennai-wta-chennai-open": {
   "hash": "eac3f2da0ed5",
@@ -35966,11 +35966,11 @@
   "at": "2026-10-21T07:53:59.506Z"
  },
  "es/auckland-cornwall-park": {
-  "hash": "cd0c41f8a73b",
+  "hash": "6f5d6353909b",
   "score": 1,
   "registerBreak": false,
-  "worst": "Actualmente el parque abre todos los días de 7am a 8pm.",
-  "at": "2026-10-21T07:54:00.565Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/auckland-auckland-art-gallery": {
   "hash": "3048f5df163b",
@@ -35987,11 +35987,11 @@
   "at": "2026-10-21T07:54:06.402Z"
  },
  "ja/auckland-cornwall-park": {
-  "hash": "937b34b8ea3b",
+  "hash": "8607c258cbc5",
   "score": 1,
   "registerBreak": false,
-  "worst": "散策中の人もサイクリストも家族連れも最後にはここへ集まるので、混雑する日の午後はカウンターに行列ができると考えておきましょう。",
-  "at": "2026-10-21T07:54:07.924Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/auckland-auckland-art-gallery": {
   "hash": "a237793f9375",
@@ -36008,11 +36008,11 @@
   "at": "2026-10-21T07:54:19.245Z"
  },
  "ko/auckland-cornwall-park": {
-  "hash": "661089f2dffd",
+  "hash": "d97466f67b85",
   "score": 1,
   "registerBreak": false,
-  "worst": "대부분은 공원을 한 바퀴 도는 코스로 둘러봅니다. 꼭 들러 볼 곳은 다음과 같습니다.",
-  "at": "2026-12-21T07:34:57.568Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/auckland-auckland-art-gallery": {
   "hash": "acf660a144f5",
@@ -36029,11 +36029,11 @@
   "at": "2026-10-21T07:54:27.729Z"
  },
  "zh/auckland-cornwall-park": {
-  "hash": "fd7be9b2c90e",
+  "hash": "0bc90dd9a780",
   "score": 1,
   "registerBreak": false,
-  "worst": "来访者通常会遵守以下几条习惯",
-  "at": "2026-10-21T07:54:33.889Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/calgary-prince-s-island-park": {
   "hash": "5c3bbc4b92ec",
@@ -37093,11 +37093,11 @@
   "at": "2026-10-27T07:59:34.390Z"
  },
  "es/buenos-aires-jardin-botanico-carlos-thays": {
-  "hash": "b143a6b0bff3",
+  "hash": "8028b203a12e",
   "score": 1,
   "registerBreak": false,
-  "worst": "El jardín encaja muy bien dentro de un paseo más largo por Palermo",
-  "at": "2026-10-27T08:00:51.613Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/buenos-aires-plaza-de-mayo": {
   "hash": "33eadc81e312",
@@ -37114,11 +37114,11 @@
   "at": "2026-10-27T07:59:44.822Z"
  },
  "ja/buenos-aires-jardin-botanico-carlos-thays": {
-  "hash": "d3163699d5f0",
+  "hash": "451a4369429f",
   "score": 1,
   "registerBreak": false,
-  "worst": "広さは7ヘクタールなので、午前中があればのんびり見て回れます。",
-  "at": "2026-10-27T07:59:48.827Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/buenos-aires-plaza-de-mayo": {
   "hash": "11e7e9f34d1b",
@@ -37135,11 +37135,11 @@
   "at": "2026-10-27T08:00:00.577Z"
  },
  "ko/buenos-aires-jardin-botanico-carlos-thays": {
-  "hash": "c8211c1fcc31",
+  "hash": "b73562d4c0e9",
   "score": 1,
   "registerBreak": false,
-  "worst": "인물들이 빼곡하고 극적인 에르네스토 비온디의 *사투르날리아* 주조본도 그중 하나입니다.",
-  "at": "2026-12-07T08:15:40.652Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/buenos-aires-plaza-de-mayo": {
   "hash": "7e77f19fbedc",
@@ -37156,11 +37156,11 @@
   "at": "2026-10-27T08:00:10.440Z"
  },
  "zh/buenos-aires-jardin-botanico-carlos-thays": {
-  "hash": "fca1d1810f8c",
+  "hash": "b04dde1699bf",
   "score": 1,
   "registerBreak": false,
-  "worst": "这里也是全城评价数量最多的绿地之一，所以别指望能独享清净。",
-  "at": "2026-10-27T08:00:16.663Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/buenos-aires-plaza-de-mayo": {
   "hash": "cce1807425a1",
@@ -37401,11 +37401,11 @@
   "at": "2026-10-29T08:05:29.910Z"
  },
  "es/bath-bath-abbey": {
-  "hash": "272a01af151a",
+  "hash": "84fd580169f3",
   "score": 1,
   "registerBreak": false,
-  "worst": "la franja más tranquila va de 10am a 11am",
-  "at": "2026-10-29T08:05:36.759Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/auckland-howick-historical-village": {
   "hash": "7aacc9855248",
@@ -37415,11 +37415,11 @@
   "at": "2026-10-29T08:05:40.352Z"
  },
  "ja/bath-bath-abbey": {
-  "hash": "bf6172853891",
+  "hash": "264cfae5e0d4",
   "score": 1,
   "registerBreak": false,
-  "worst": "もともとの聖歌隊席のヴォールトを設計したのは、ロバート・ヴァーチューとウィリアム・ヴァーチューです。",
-  "at": "2026-10-29T08:05:45.837Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/bath-royal-victoria-park": {
   "hash": "13c1abeb89ba",
@@ -37436,11 +37436,11 @@
   "at": "2026-11-09T08:15:05.013Z"
  },
  "ko/bath-bath-abbey": {
-  "hash": "028360ca4bc5",
+  "hash": "fd249eb2ce89",
   "score": 1,
   "registerBreak": false,
-  "worst": "올라가는 천사가 있는가 하면 내려오는 천사도 있습니다.",
-  "at": "2026-11-02T08:11:27.115Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/auckland-howick-historical-village": {
   "hash": "d96b393c21da",
@@ -37450,11 +37450,11 @@
   "at": "2026-10-29T08:06:06.093Z"
  },
  "zh/bath-bath-abbey": {
-  "hash": "535c2dd2b4e6",
+  "hash": "a0e6029e3556",
   "score": 1,
   "registerBreak": false,
-  "worst": "数百块铭牌和墓石上，记录着乔治王时代那些来巴斯泡温泉、最终长眠于此的人。",
-  "at": "2026-10-29T08:06:08.310Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/bath-royal-victoria-park": {
   "hash": "7203f01f6990",
@@ -37499,11 +37499,11 @@
   "at": "2026-10-30T08:17:35.644Z"
  },
  "es/cambridge-cambridge-university-botanic-garden": {
-  "hash": "ad9f6c264d11",
+  "hash": "695b238523b1",
   "score": 1,
   "registerBreak": false,
-  "worst": "Eso sí, las tardes concurridas de fin de semana sus estrechos pasillos obligan a avanzar casi a paso",
-  "at": "2026-10-30T08:16:37.282Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/cambridge-cambridge-market-square": {
   "hash": "cf70ba3d2a4a",
@@ -37513,11 +37513,11 @@
   "at": "2026-10-30T08:16:39.466Z"
  },
  "ja/cambridge-cambridge-university-botanic-garden": {
-  "hash": "4fcf51642cc6",
-  "score": 0,
+  "hash": "3aba162c3498",
+  "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-10-30T08:16:40.540Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/cambridge-cambridge-market-square": {
   "hash": "709591d1a740",
@@ -37527,11 +37527,11 @@
   "at": "2026-11-02T17:40:20.517Z"
  },
  "ko/cambridge-cambridge-university-botanic-garden": {
-  "hash": "befb36798e9b",
+  "hash": "6aec360f13a4",
   "score": 1,
   "registerBreak": false,
-  "worst": "온실은 여러 동이 길게 한 줄로 이어져 있어서, 한 기후대에서 다음 기후대로 곧장 걸어 들어가게 됩니다.",
-  "at": "2026-11-23T19:43:24.906Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/cambridge-cambridge-market-square": {
   "hash": "605538e9d1da",
@@ -37541,11 +37541,11 @@
   "at": "2026-10-30T08:17:01.698Z"
  },
  "zh/cambridge-cambridge-university-botanic-garden": {
-  "hash": "2ba53d6f1efc",
+  "hash": "dc5e47497993",
   "score": 1,
   "registerBreak": false,
-  "worst": "系统分类花圃（Systematic Beds）是剑桥植物园独一无二的部分。这里有一大片岛状花床，植物按科归类，排列顺序与植物学家的分类次序一致。",
-  "at": "2026-10-30T08:17:03.146Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/bangkok-jason-mraz-bangkok-2026": {
   "hash": "e7d237bd1544",
@@ -37989,11 +37989,11 @@
   "at": "2026-11-02T17:40:19.233Z"
  },
  "ko/cambridge-anglesey-abbey": {
-  "hash": "7f15bf6ae5cc",
+  "hash": "1d3eb69327f7",
   "score": 1,
   "registerBreak": false,
-  "worst": "정원 잔디밭과 조각상 가로수길은 늘 말끔하게 관리되고 있어 직원들이 주의를 줍니다.",
-  "at": "2026-11-02T17:40:20.374Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/calgary-113th-grey-cup": {
   "hash": "a25c88c022f5",
@@ -38129,11 +38129,11 @@
   "at": "2026-11-03T08:13:42.385Z"
  },
  "ko/cannes-marche-forville": {
-  "hash": "09ab66244534",
+  "hash": "14a99eeb940a",
   "score": 1,
   "registerBreak": false,
-  "worst": "관광객 대부분이 아침을 먹기도 전에 칸 주민들은 이곳에서 저녁 장을 봅니다.",
-  "at": "2026-11-03T08:13:47.462Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/can-tho-ho-chi-minh-monument": {
   "hash": "68acb9b19c41",
@@ -38143,11 +38143,11 @@
   "at": "2026-11-03T08:13:48.379Z"
  },
  "zh/cannes-marche-forville": {
-  "hash": "d2674acea0e7",
+  "hash": "4f322736e0d5",
   "score": 1,
   "registerBreak": false,
-  "worst": "这里是戛纳评价数量最多的地方之一，口碑也一直很好，所以别指望能独享清静。",
-  "at": "2026-11-03T08:13:56.094Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/kuala-lumpur-the-rose-concert": {
   "hash": "bac45b6c0a70",
@@ -44891,25 +44891,25 @@
   "at": "2026-12-24T08:37:51.450Z"
  },
  "es/seville-alamillo-park": {
-  "hash": "994adc21b9ca",
+  "hash": "eaa1ffdd1de4",
   "score": 1,
   "registerBreak": false,
-  "worst": "Quienes lleguen en coche encontrarán aparcamiento informal en los bordes del parque, más que en un",
-  "at": "2026-12-25T07:35:32.466Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/seville-alamillo-park": {
-  "hash": "39462411b9b4",
+  "hash": "34b80d5361d4",
   "score": 1,
   "registerBreak": false,
-  "worst": "想像しているよりも多くの時間を見ておいてください。",
-  "at": "2026-12-25T07:36:04.193Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/seville-alamillo-park": {
-  "hash": "eb6a9e3362b7",
+  "hash": "5bc58d07a4ba",
   "score": 1,
   "registerBreak": false,
-  "worst": "수백 에이커에 달하는 부지에 자전거 도로와 흙길이 그물처럼 얽혀 있습니다.",
-  "at": "2026-12-25T07:36:13.495Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/new-orleans-napoleon-house": {
   "hash": "3a203b20e066",
@@ -44919,11 +44919,11 @@
   "at": "2026-12-25T07:36:16.656Z"
  },
  "zh/seville-alamillo-park": {
-  "hash": "547146727cb3",
+  "hash": "48b1884935d0",
   "score": 1,
   "registerBreak": false,
-  "worst": "占地数百英亩，纵横交错着自行车道和土路小径",
-  "at": "2026-12-25T07:36:17.598Z"
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/astana-military-historical-museum": {
   "hash": "300ff04a0ac1",
@@ -48328,25 +48328,25 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/fukuoka-kushida-shrine": {
-  "hash": "783632a8cff0",
+  "hash": "93edd1b72fbd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/fukuoka-kushida-shrine": {
-  "hash": "b9c97666e7d8",
+  "hash": "b90c4091cfa6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/fukuoka-kushida-shrine": {
-  "hash": "08a3518ebdca",
+  "hash": "041742654c9e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/giza-the-grand-egyptian-museum": {
   "hash": "864bb3cfccc7",
@@ -49777,32 +49777,32 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/sun-moon-lake-formosan-aboriginal-culture-village": {
-  "hash": "5c323e9e066b",
+  "hash": "3808371fea81",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/sun-moon-lake-formosan-aboriginal-culture-village": {
-  "hash": "c6110a24d628",
+  "hash": "a0048f2c3e42",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "es/sun-moon-lake-formosan-aboriginal-culture-village": {
-  "hash": "74f92956d55b",
+  "hash": "4632493dad26",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/sun-moon-lake-formosan-aboriginal-culture-village": {
-  "hash": "0afc46644951",
+  "hash": "fac2bc53366c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
-  "at": "2026-12-27T08:59:22.967Z"
+  "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/taichung-taichung-lecheng-temple": {
   "hash": "9ef352339f5e",
@@ -53436,5 +53436,1461 @@
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T16:08:23.667Z"
+ },
+ "ja/akhaltsikhe-akhaltsikhe-rabati-castle": {
+  "hash": "5dc807f7d14a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/akhaltsikhe-akhaltsikhe-rabati-castle": {
+  "hash": "027e4f79cef1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/akhaltsikhe-akhaltsikhe-rabati-castle": {
+  "hash": "d5fa11ed66f2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/bath-the-roman-baths": {
+  "hash": "51e988a945ef",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/cairns-cairns-botanic-gardens": {
+  "hash": "d91401807b35",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/cairns-cairns-botanic-gardens": {
+  "hash": "95d82b9c3918",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/cairns-cairns-botanic-gardens": {
+  "hash": "072a27a4638c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/cambridge-anglesey-abbey": {
+  "hash": "05bb0c2bfea1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/cambridge-anglesey-abbey": {
+  "hash": "2da3b47cbaf1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/cambridge-anglesey-abbey": {
+  "hash": "63ed476e069d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/canberra-cockington-green-gardens": {
+  "hash": "43f9ecab5ba2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/cannes-marche-forville": {
+  "hash": "69dd541b9bf1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/cannes-marche-forville": {
+  "hash": "572405e8467e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/cardiff-shree-swaminarayan-temple-cardiff": {
+  "hash": "4cdf5f5b813a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/cardiff-shree-swaminarayan-temple-cardiff": {
+  "hash": "2b00c7bf6dbe",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/cardiff-shree-swaminarayan-temple-cardiff": {
+  "hash": "5c29f39bc731",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/chiayi-chiayi-cheng-huang-temple": {
+  "hash": "be742d4bc07c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/chiayi-chiayi-cheng-huang-temple": {
+  "hash": "8fa9467bc0da",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/chicago-garfield-park-conservatory": {
+  "hash": "d99590def668",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/chicago-garfield-park-conservatory": {
+  "hash": "e158e9f06805",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/chicago-garfield-park-conservatory": {
+  "hash": "64c7991b1abc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/cinque-terre-castello-san-giorgio": {
+  "hash": "f88d8da2a415",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/cinque-terre-castello-san-giorgio": {
+  "hash": "0af33cea721d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/cinque-terre-castello-san-giorgio": {
+  "hash": "31be766380ef",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/frankfurt-main-tower": {
+  "hash": "0046ac7759f7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/frankfurt-main-tower": {
+  "hash": "5dd1866e2b32",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/frankfurt-main-tower": {
+  "hash": "3c1ce0b0e28e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/fukuoka-ohori-park-japanese-garden": {
+  "hash": "81daad40ed3d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/fukuoka-ohori-park-japanese-garden": {
+  "hash": "b4170f6bc3d7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/fukuoka-ohori-park-japanese-garden": {
+  "hash": "454adc0de56b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/guangzhou-temple-of-the-six-banyan-trees": {
+  "hash": "ea63a00f33c6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/guangzhou-temple-of-the-six-banyan-trees": {
+  "hash": "f97a71e2ee2d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/guangzhou-temple-of-the-six-banyan-trees": {
+  "hash": "1462d9dc9b4d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/heidelberg-schlossgarten-heidelberg": {
+  "hash": "a0ff2d460eb6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/heidelberg-schlossgarten-heidelberg": {
+  "hash": "3f91bd47e8bd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/heidelberg-schlossgarten-heidelberg": {
+  "hash": "1b63c63a1062",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/heidelberg-schlossgarten-heidelberg": {
+  "hash": "ec99350a90eb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/hiroshima-hiroshima-botanical-garden": {
+  "hash": "12fdbf69deee",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/hiroshima-hiroshima-botanical-garden": {
+  "hash": "416648d13bd0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/hiroshima-hiroshima-botanical-garden": {
+  "hash": "6155adee2501",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/hobart-cascades-female-factory-historic-site": {
+  "hash": "9ce33e2efd2a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/hobart-cascades-female-factory-historic-site": {
+  "hash": "c5561f9edf24",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/hobart-cascades-female-factory-historic-site": {
+  "hash": "9777d0bf388d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/hobart-port-arthur-historic-site": {
+  "hash": "673887a4e8a3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/hobart-port-arthur-historic-site": {
+  "hash": "0d1e19794c95",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/hobart-port-arthur-historic-site": {
+  "hash": "4d34200021fa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/hobart-royal-tasmanian-botanical-gardens": {
+  "hash": "d8c49d32865d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/hobart-royal-tasmanian-botanical-gardens": {
+  "hash": "71479220ec7a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/hobart-royal-tasmanian-botanical-gardens": {
+  "hash": "ae205bee988d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/hsinchu-leofoo-village-theme-park": {
+  "hash": "9be7b7d47bb0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/hsinchu-leofoo-village-theme-park": {
+  "hash": "054aa7475efb",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/hsinchu-leofoo-village-theme-park": {
+  "hash": "19376eed7993",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/hualien-farglory-ocean-park": {
+  "hash": "9cd456154e7e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/hualien-farglory-ocean-park": {
+  "hash": "21d33143d8af",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/hualien-farglory-ocean-park": {
+  "hash": "31dcf3e053b3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/inverness-fort-george": {
+  "hash": "ddbf8c691a49",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/inverness-fort-george": {
+  "hash": "0bcb7803afb3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/inverness-fort-george": {
+  "hash": "5702ea66f872",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/kanazawa-kanazawa-castle-park": {
+  "hash": "d3850245a2d6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/kanazawa-kanazawa-castle-park": {
+  "hash": "be795d5e7fb8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/kanazawa-kanazawa-castle-park": {
+  "hash": "fc5bb178adcc",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/kobe-ikuta-shrine": {
+  "hash": "9ee47cd9668d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/kobe-ikuta-shrine": {
+  "hash": "d19d6bec62b8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/kobe-ikuta-shrine": {
+  "hash": "8b8af6079ae8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/kobe-ikuta-shrine": {
+  "hash": "d553150cfbc4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/kobe-kobe-nunobiki-herb-gardens-ropeway": {
+  "hash": "4fe5187672a2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/kobe-kobe-nunobiki-herb-gardens-ropeway": {
+  "hash": "489f454211c9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/kobe-kobe-nunobiki-herb-gardens-ropeway": {
+  "hash": "861e7f56ceab",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/kobe-kobe-nunobiki-herb-gardens-ropeway": {
+  "hash": "86c171b4a7b2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/kvareli-gremi-s-archangels-complex": {
+  "hash": "0ff665d21ae4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/kvareli-gremi-s-archangels-complex": {
+  "hash": "57c4a01024f0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/kvareli-gremi-s-archangels-complex": {
+  "hash": "d432ca722e48",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/kvareli-gremi-s-archangels-complex": {
+  "hash": "b42a8c8245e8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/kyoto-kyoto-botanical-gardens": {
+  "hash": "8f42cfb6d464",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/kyoto-kyoto-botanical-gardens": {
+  "hash": "f8378b36115c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/kyoto-kyoto-botanical-gardens": {
+  "hash": "9d8199008e2c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/kyoto-kyoto-botanical-gardens": {
+  "hash": "f9e991b937b2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/mont-saint-michel-mont-saint-michel-abbey": {
+  "hash": "1a561a392338",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/mont-saint-michel-mont-saint-michel-abbey": {
+  "hash": "a52958e78f13",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/mont-saint-michel-mont-saint-michel-abbey": {
+  "hash": "54726d5b508e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/mont-saint-michel-mont-saint-michel-abbey": {
+  "hash": "0281a628768a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/monza-giardini-della-villa-reale": {
+  "hash": "6371737c00a3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/monza-giardini-della-villa-reale": {
+  "hash": "b5bb1c217f78",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/monza-giardini-della-villa-reale": {
+  "hash": "aff48c3ec461",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/monza-giardini-della-villa-reale": {
+  "hash": "c46fa4b5a01d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/nagoya-tokugawaen-garden": {
+  "hash": "fc98f3e8a952",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/nagoya-tokugawaen-garden": {
+  "hash": "417c833793b2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/nagoya-tokugawaen-garden": {
+  "hash": "d706de244ea9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/nagoya-tokugawaen-garden": {
+  "hash": "eaab6267d51f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/nantes-chateau-des-ducs-de-bretagne": {
+  "hash": "5a245c8ce75d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/nantes-douves-du-chateau": {
+  "hash": "a40e6ada49f0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/nantes-douves-du-chateau": {
+  "hash": "c28205025851",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/nantes-douves-du-chateau": {
+  "hash": "6861f4b4121e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/nantes-douves-du-chateau": {
+  "hash": "e51a7188371f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/nantes-le-jardin-extraordinaire": {
+  "hash": "f69f962e6b33",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/nantes-le-jardin-extraordinaire": {
+  "hash": "d3351aaa82d3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/nantes-le-jardin-extraordinaire": {
+  "hash": "2494a6a7fa70",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/nantes-le-jardin-extraordinaire": {
+  "hash": "d21728f92dcd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/nikko-kegon-falls-observation-deck-elevator-fee-applies": {
+  "hash": "a82c43911d28",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/nikko-kegon-falls-observation-deck-elevator-fee-applies": {
+  "hash": "0b93b8dcd223",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/nikko-kegon-falls-observation-deck-elevator-fee-applies": {
+  "hash": "f6aab37230c2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/nikko-kegon-falls-observation-deck-elevator-fee-applies": {
+  "hash": "cd712a2e474e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/nikko-nikko-tamozawa-imperial-villa-memorial-park": {
+  "hash": "3f89ca667c2c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/nikko-nikko-tamozawa-imperial-villa-memorial-park": {
+  "hash": "7f0b43dfaa70",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/nikko-nikko-tamozawa-imperial-villa-memorial-park": {
+  "hash": "a043835537f6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/nikko-nikko-tamozawa-imperial-villa-memorial-park": {
+  "hash": "4d1384aa6848",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/okinawa-depot-island": {
+  "hash": "ace628efabad",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/okinawa-depot-island": {
+  "hash": "d946eda84982",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/okinawa-depot-island": {
+  "hash": "39cf61f80a8b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/okinawa-depot-island": {
+  "hash": "86e9c2290000",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/okinawa-ocean-expo-park": {
+  "hash": "77ce01038bf7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/okinawa-ocean-expo-park": {
+  "hash": "b80efffd7dba",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/okinawa-ocean-expo-park": {
+  "hash": "1f42b485c14a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/okinawa-ocean-expo-park": {
+  "hash": "621b9341d54f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/oxford-oxford-botanic-garden": {
+  "hash": "16f47a489f62",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/oxford-oxford-botanic-garden": {
+  "hash": "07e0ed7e49a6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/oxford-oxford-botanic-garden": {
+  "hash": "0b252f9ff1d1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/oxford-oxford-botanic-garden": {
+  "hash": "a4325607837a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/oxford-the-university-parks": {
+  "hash": "46109f8b9403",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/oxford-the-university-parks": {
+  "hash": "54b5ac8bc638",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/oxford-the-university-parks": {
+  "hash": "ff1ef1787c44",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/oxford-the-university-parks": {
+  "hash": "055908087979",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/paju-heyri-art-village": {
+  "hash": "10bd8837ad21",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/palermo-giardino-garibaldi": {
+  "hash": "bb9ba4a00ac7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/palermo-giardino-garibaldi": {
+  "hash": "136865e16b4a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/palermo-giardino-garibaldi": {
+  "hash": "c8c5e49f8780",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/palermo-giardino-garibaldi": {
+  "hash": "71a2131a0cd0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/paris-jardin-du-luxembourg": {
+  "hash": "b38e2a392e3f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/paris-jardin-du-luxembourg": {
+  "hash": "a3cccad849fa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/paris-jardin-du-luxembourg": {
+  "hash": "4630729fc738",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/paris-jardin-du-luxembourg": {
+  "hash": "cfcc2d9c58af",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/portland-crystal-springs-rhododendron-garden": {
+  "hash": "f8b49fb6043f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/portland-crystal-springs-rhododendron-garden": {
+  "hash": "99ad8c5305e9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/portland-crystal-springs-rhododendron-garden": {
+  "hash": "4f4a945bcbd6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/portland-crystal-springs-rhododendron-garden": {
+  "hash": "d205d21790bf",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/provence-chateau-des-baux-de-provence": {
+  "hash": "cf2764312625",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/provence-chateau-des-baux-de-provence": {
+  "hash": "874bf1e1b031",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/provence-chateau-des-baux-de-provence": {
+  "hash": "f304a2fac10d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/provence-chateau-des-baux-de-provence": {
+  "hash": "a7405485c2c3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/quebec-city-the-citadelle-of-quebec": {
+  "hash": "ce9631e7aff7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/quebec-city-the-citadelle-of-quebec": {
+  "hash": "b2dbb364ff02",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/quebec-city-the-citadelle-of-quebec": {
+  "hash": "0a1c32fde515",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/quebec-city-the-citadelle-of-quebec": {
+  "hash": "c191f8475f51",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/queenstown-kiwi-park-queenstown": {
+  "hash": "7aa123622c6d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/queenstown-kiwi-park-queenstown": {
+  "hash": "b77326552453",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/queenstown-kiwi-park-queenstown": {
+  "hash": "2b4f8add18fd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/queenstown-kiwi-park-queenstown": {
+  "hash": "1f2bc45218c6",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/san-diego-mormon-battalion-historic-site": {
+  "hash": "72931cdd2d2c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/san-diego-mormon-battalion-historic-site": {
+  "hash": "df616b46a751",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/san-diego-mormon-battalion-historic-site": {
+  "hash": "ce89b4b371e2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/san-diego-mormon-battalion-historic-site": {
+  "hash": "b4673e7ecb98",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/seattle-washington-park-arboretum": {
+  "hash": "38976291d7de",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/seattle-washington-park-arboretum": {
+  "hash": "70fddb5f586b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/seattle-washington-park-arboretum": {
+  "hash": "f36b9527dae3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/seattle-washington-park-arboretum": {
+  "hash": "03d54f478b7e",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/shanghai-yu-garden": {
+  "hash": "34c31e32c6aa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/sokcho-sokcho-lighthouse": {
+  "hash": "d7332873fd11",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/sokcho-sokcho-lighthouse": {
+  "hash": "8b2e2267f855",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/sokcho-sokcho-lighthouse": {
+  "hash": "5025aa567657",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/sokcho-sokcho-lighthouse": {
+  "hash": "3f86f095d64d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/tainan-tainan-confucius-temple": {
+  "hash": "c0bf1ce93028",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/tainan-tainan-confucius-temple": {
+  "hash": "f64be67d9923",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/tainan-tainan-confucius-temple": {
+  "hash": "e16aa40e6bf4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/tainan-tainan-confucius-temple": {
+  "hash": "fc118af10e53",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/takamatsu-takamatsu-castle-park": {
+  "hash": "823be64d96da",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/takamatsu-takamatsu-castle-park": {
+  "hash": "a8ccce00a2e1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/takamatsu-takamatsu-castle-park": {
+  "hash": "c8680f8ee6d4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/takamatsu-takamatsu-castle-park": {
+  "hash": "e2db7a93a1d2",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/taupo-orakei-korako-geothermal-park-cave": {
+  "hash": "0eee9f19d337",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/taupo-orakei-korako-geothermal-park-cave": {
+  "hash": "e4997d83e712",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/taupo-orakei-korako-geothermal-park-cave": {
+  "hash": "e4cf35ec1397",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/taupo-orakei-korako-geothermal-park-cave": {
+  "hash": "697d21a83dc4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/tokyo-hamarikyu-gardens": {
+  "hash": "80bf55917b5d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/tokyo-hamarikyu-gardens": {
+  "hash": "a6ed1dc17d0f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/tokyo-hamarikyu-gardens": {
+  "hash": "9e358af022a3",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/tokyo-hamarikyu-gardens": {
+  "hash": "67969b5bba98",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/toulouse-jardin-royal": {
+  "hash": "754a82f44258",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/toulouse-jardin-royal": {
+  "hash": "1983aa39addd",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/toulouse-jardin-royal": {
+  "hash": "26859ade525c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/toulouse-jardin-royal": {
+  "hash": "9a51792f3390",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/tskaltubo-prometheus-cave-natural-monument": {
+  "hash": "6300afb4ef77",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/tskaltubo-prometheus-cave-natural-monument": {
+  "hash": "f3ccb17cf562",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/tskaltubo-prometheus-cave-natural-monument": {
+  "hash": "aedd4c84f4ea",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/tskaltubo-prometheus-cave-natural-monument": {
+  "hash": "83b3d3649217",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/venice-giardini-papadopoli": {
+  "hash": "e07985c758c7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/venice-giardini-papadopoli": {
+  "hash": "bc4fc762f0a4",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/venice-giardini-papadopoli": {
+  "hash": "545c07620cf5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/venice-giardini-papadopoli": {
+  "hash": "cbf427b0c3a1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/wanaka-wanaka-lavender-farm": {
+  "hash": "72663fcc6274",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/wanaka-wanaka-lavender-farm": {
+  "hash": "42e943a099be",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/wanaka-wanaka-lavender-farm": {
+  "hash": "6c55ff219a5c",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/wanaka-wanaka-lavender-farm": {
+  "hash": "f86c7d979275",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/wellington-wellington-cable-car": {
+  "hash": "05ddf3cb1114",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/wellington-wellington-cable-car": {
+  "hash": "ca9279d3d7d0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/wellington-wellington-cable-car": {
+  "hash": "daa4ea9e4d5d",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/wellington-wellington-cable-car": {
+  "hash": "de37ea64bc2f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/yilan-fushan-botanical-garden": {
+  "hash": "cfc823d67fd8",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/yilan-fushan-botanical-garden": {
+  "hash": "8287cc397f0f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/yilan-fushan-botanical-garden": {
+  "hash": "c56ee7afabc9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/yilan-fushan-botanical-garden": {
+  "hash": "362cf5af4a23",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/york-clifford-s-tower-york": {
+  "hash": "df6d520a13aa",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/york-clifford-s-tower-york": {
+  "hash": "71ea6d092949",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/york-clifford-s-tower-york": {
+  "hash": "7069bdae8348",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/york-clifford-s-tower-york": {
+  "hash": "f1654a42613a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ko/york-york-city-walls": {
+  "hash": "7adae8dcf47f",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "ja/york-york-city-walls": {
+  "hash": "34d46f58dac5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "es/york-york-city-walls": {
+  "hash": "849a71f3f982",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
+ },
+ "zh/york-york-city-walls": {
+  "hash": "a2ead406cd47",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "",
+  "at": "2026-12-27T17:00:47.783Z"
  }
 }

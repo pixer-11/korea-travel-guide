@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: queenstown-kiwi-park-queenstown
-srcHash: 'dddb1dcfb955'
+srcHash: '3e757a43e76e'
 title: 'Kiwi Park: guía de viaje de Queenstown (4.5★)'
 description: En el número 51 de Brecon Street, a un breve paseo cuesta arriba desde el centro de Queenstown y junto a la base del Skyline Gondola, se encuentra Kiwi Park Queenstown. Tiene una valoración de 4.5★ (2,125 reseñas). Aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: Kiwi Park Queenstown está en el número 51 de Brecon Street, junto a la base del Skyline Gondola y a un breve paseo cuesta arriba desde el centro de Queenstown. Este centro de fauna se dedica a especies autóctonas en peligro de extinción, y en su casa nocturna, sumida en la penumbra, es posible ver un kiwi vivo. Si busca tranquilidad, vaya entre semana de 5pm a 6pm o el fin de semana de 10am a 11am. Los sábados y domingos conviene evitar la franja de 11am a 3pm.
+quickAnswer: Kiwi Park Queenstown está en el número 51 de Brecon Street, junto a la base del Skyline Gondola y a un breve paseo cuesta arriba desde el centro de Queenstown. Este centro de fauna se dedica a especies autóctonas en peligro de extinción, y en su casa nocturna, sumida en la penumbra, es posible ver un kiwi vivo. Si busca la máxima tranquilidad, vaya entre semana a las 5pm de octubre a abril, o el fin de semana de 10am a 11am en cualquier época del año. Los sábados y domingos conviene evitar la franja de 11am a 3pm. El parque abre a las 9:30am y cierra a las 6:30pm de octubre a abril o a las 5pm de mayo a septiembre.
 faq:
   - q: ¿Dónde está Kiwi Park Queenstown y cómo se llega?
     a: Se encuentra en el número 51 de Brecon Street, al lado de la estación base del Skyline Gondola. Desde el centro y el paseo del lago hay que subir Brecon Street, un trayecto corto pero empinado. Suele resultar más cómodo ir a pie que buscar aparcamiento cerca del teleférico.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: 'Entre semana, la franja de menor afluencia va de 5pm a 6pm. Los fines de semana hay dos momentos tranquilos: de 10am a 11am y de 5pm a 6pm. Evite los sábados y domingos entre 11am y 3pm, ya que es cuando más gente acude.'
+    a: De octubre a abril, procure llegar a las 5pm para disfrutar de una visita tranquila, tanto entre semana como el fin de semana. Los fines de semana, la franja tranquila de la mañana es de 10am a 11am durante todo el año. De octubre a abril, el parque abre de 9:30am a 6:30pm, con último acceso a las 5:45pm. De mayo a septiembre abre de 9:30am a 5pm, con último acceso a las 4:15pm. Cierra el día de Navidad. Evite los sábados y domingos entre 11am y 3pm, ya que es cuando más gente acude.
   - q: ¿De verdad podré ver un kiwi?
     a: Los kiwis viven en una casa nocturna a oscuras, de modo que están activos durante la visita. Quédese quieto junto al cristal uno o dos minutos para que la vista se acostumbre a la penumbra. Quienes pasan con prisa son precisamente los que más probabilidades tienen de no verlos.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -28,7 +28,7 @@ El parque se encuentra en lo alto de una calle corta y empinada. Brecon Street a
 
 Desde el paseo del lago y Shotover Street se llega en pocos minutos a pie, aunque el camino es cuesta arriba de principio a fin. En temporada alta, el aparcamiento junto a la base del teleférico se llena enseguida, así que casi siempre resulta más sencillo subir andando desde el centro.
 
-Como ambos están uno junto al otro, mucha gente combina la visita con otros planes:
+Mucha gente combina la visita a Kiwi Park con una de estas atracciones cercanas:
 
 - **Skyline Gondola**, para contemplar las vistas sobre el lago Wakatipu y The Remarkables
 - **Tiki Trail**, el sendero que sube hasta la estación superior del teleférico y que empieza muy cerca
@@ -52,11 +52,11 @@ El programa diario suele incluir charlas de los cuidadores y sesiones de aliment
 
 ## Las horas tranquilas en Brecon Street
 
-Nuestros datos de afluencia no dejan lugar a dudas sobre cuándo ir. Entre semana, el momento más tranquilo es de 5pm a 6pm. Los fines de semana, las franjas con menos público son de 10am a 11am y, de nuevo, de 5pm a 6pm.
+Nuestros datos de afluencia no dejan lugar a dudas sobre cuándo ir. De octubre a abril, llegue a las 5pm para disfrutar del momento más tranquilo entre semana. Los fines de semana, la menor afluencia se registra de 10am a 11am durante todo el año y, de octubre a abril, también hacia las 5pm.
 
 Procure no llegar un sábado o un domingo entre 11am y 3pm. Es la hora punta y también el momento en que la oscura casa nocturna está más concurrida, y ese es el peor lugar del parque para compartir con una multitud.
 
-Abre de 9:30am a 6:30pm todos los días de la semana. Aun así, los parques de fauna ajustan su horario según la estación y algunos festivos, por lo que es recomendable consultar en la web oficial el horario de este mes. Si piensa ir en la franja de 5pm a 6pm, compruebe a qué hora es el último acceso para poder hacer el recorrido con calma.
+De octubre a abril abre de 9:30am a 6:30pm, con último acceso a las 5:45pm. De mayo a septiembre abre de 9:30am a 5pm, con último acceso a las 4:15pm. Abre todos los días excepto el día de Navidad.
 
 ## Buenos modales en la oscuridad
 
@@ -77,6 +77,6 @@ Es un plan especialmente acertado con niños y supone un tranquilo contrapunto a
 
 ## Cómo encajarlo en un día en Queenstown
 
-El plan más sencillo aprovecha la franja de última hora entre semana. Por la tarde, suba en el Skyline Gondola o recorra a pie el Tiki Trail, y baje después a Kiwi Park hacia las 5pm, cuando hay menos gente. Al terminar, descienda paseando hasta el centro para cenar junto al lago.
+De octubre a abril, el plan más sencillo aprovecha la franja de última hora entre semana. Por la tarde, suba en el Skyline Gondola o recorra a pie el Tiki Trail, y baje después a Kiwi Park hacia las 5pm, cuando hay menos gente. Al terminar, descienda paseando hasta el centro para cenar junto al lago.
 
 Los fines de semana conviene hacerlo al revés. Preséntese en la entrada para aprovechar la calma de 10am a 11am, vea a los kiwis antes de la avalancha del mediodía y suba luego en el teleférico mientras el parque se va llenando a sus espaldas.

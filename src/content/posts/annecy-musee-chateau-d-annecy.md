@@ -21,78 +21,53 @@ gallery:
 place:
   id: ChIJ5bRNx_uPi0cRTpk8wBmOJH0
   name: Musée-Château d'Annecy
-  address: 'Pl. du Château, 74000 Annecy, France'
+  address: Pl. du Château, 74000 Annecy, France
   rating: 4.1
   userRatingsTotal: 5939
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9017488595153099086&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9017488595153099086&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.897677099999996
   lng: 6.1260826999999995
   phone: +33 4 85 46 76 70
-  openingHours:
-    - 'Monday: 10:30 AM – 6:00 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 10:30 AM – 6:00 PM'
-    - 'Thursday: 10:30 AM – 6:00 PM'
-    - 'Friday: 10:30 AM – 6:00 PM'
-    - 'Saturday: 10:30 AM – 6:00 PM'
-    - 'Sunday: 10:30 AM – 6:00 PM'
   busyness:
     updated: 2026-08-11T00:00:00.000Z
-    weekdayQuiet:
-      - 13
+    weekdayQuiet: []
     weekdayBusy:
       - 14
       - 15
       - 16
-    weekendQuiet:
-      - 13
+    weekendQuiet: []
     weekendBusy:
       - 11
       - 12
       - 14
       - 15
       - 16
-      - 17
     venueId: ven_30484a4f6d4277386b70545263306950755f784e5262354a496843
+  hoursOmitted: Shorter hours with a lunch break from October to May, see the guide
 tags:
   - annecy
   - top attraction
-quickAnswer: >-
-  The Musée-Château d'Annecy sits on the hill above the old town, an easy
-  10-minute walk from Annecy's canals, and holds regional art, sculpture, and
-  rotating contemporary exhibitions inside a genuinely restored medieval castle.
-  It's open daily except Tuesday, 10:30am–6pm. Aim for 1–2pm on any day to dodge
-  the crowds, especially on weekends when 11am–1pm and 2pm–6pm get busy.
+quickAnswer: The Musée-Château d'Annecy sits on the hill above the old town, an easy 10-minute walk from Annecy's canals, and holds regional art, sculpture, and rotating contemporary exhibitions inside a genuinely restored medieval castle. It's closed on Tuesdays, and from October to May it also shuts for lunch from 12:30pm to 2pm. Arrive at opening to dodge the crowds, which build from 11am, especially at weekends.
 faq:
   - q: What are the opening hours?
-    a: '10:30am–6pm every day except Tuesday, when the museum is fully closed.'
+    a: From June to September it opens from 10:30am to 6pm. From October to May it opens from 10am to 12:30pm and from 2pm to 5:30pm. It's closed on Tuesdays, on most public holidays, and on the Monday after a free Sunday, which is the first Sunday of the month from October to May.
   - q: When is the quietest time to visit?
-    a: >-
-      Between 1pm and 2pm, on both weekdays and weekends. Weekend mornings and
-      afternoons from 11am to 6pm are the busiest.
+    a: Right at opening, before the crowds build from 11am. From June to September, 1pm to 2pm is quiet too, but the rest of the year the museum is closed at that hour.
   - q: How long should I spend there?
-    a: >-
-      Budget 1.5 hours for a quick visit, or 2.5–3 hours if you want to see the
-      temporary exhibitions and ramparts properly.
+    a: Budget 1.5 hours for a quick visit, or 2.5–3 hours if you want to see the temporary exhibitions and ramparts properly.
   - q: How do I get there from the train station?
-    a: >-
-      It's about a 15–20 minute walk uphill through Annecy's old town; there's
-      no dedicated on-site parking, so use a public car park in the old town if
-      driving.
+    a: It's about a 15–20 minute walk uphill through Annecy's old town; there's no dedicated on-site parking, so use a public car park in the old town if driving.
   - q: What's nearby afterwards?
-    a: >-
-      The old town's canals and the Palais de l'Isle are a short, mostly
-      downhill walk away, along with plenty of cafés for a post-visit break.
+    a: The old town's canals and the Palais de l'Isle are a short, mostly downhill walk away, along with plenty of cafés for a post-visit break.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
 
-You climb a short, steep street from the old town and the château appears above the rooftops, all pale stone and round towers. It doesn't look like a museum from outside, it looks like what it is, a fortress that watched over Annecy for the Counts of Geneva since the 12th century.
+You climb a short, steep street from the old town and the château appears above the rooftops, all pale stone and round towers. It doesn't look like a museum from outside. It looks like what it is, a fortress that watched over Annecy for the Counts of Geneva from the 12th century onwards.
 
 Inside, that history is still legible. Thick walls, deep window recesses, uneven stone floors. The building itself is half the exhibit, even before you reach the collections of regional painting, sculpture, and archaeology.
 
@@ -114,22 +89,22 @@ If you'd rather not walk uphill, local buses stop near the old town and it's a s
 
 ## When to go
 
-The museum is open every day except Tuesday, from 10:30am to 6pm. On Tuesdays it's fully closed, so don't build a visit around that day.
+The museum opens from 10:30am to 6pm from June to September. From October to May it opens from 10am to 12:30pm and again from 2pm to 5:30pm, so don't climb the hill at lunchtime. It's closed on Tuesdays and on most public holidays. Entry is free on the first Sunday of the month from October to May, and the museum closes the day after.
 
-Weekends draw the heaviest crowds, with foot traffic staying high from 11am right through to closing at 6pm. If you want the galleries closer to yourself, the quiet window on both weekdays and weekends is 1pm–2pm. Plan lunch first, then walk up.
+Weekends draw the heaviest crowds, with foot traffic staying high from 11am right through to closing. If you want the galleries closer to yourself, come at opening time or, from June to September, between 1pm and 2pm, when most people are at lunch.
 
-Early risers do well here too: arriving close to the 10:30am opening on a weekday tends to beat the tour groups that build through the late morning.
+Early risers do well here too: arriving close to opening time on a weekday tends to beat the tour groups that build through the late morning.
 
 ## How to visit like a local
 
 This is one of Annecy's most-visited sights, so treat it like a busy museum rather than a quiet find. A little planning goes a long way.
 
-- **Time it right**: 1pm–2pm is consistently the calmest hour, on weekdays and weekends alike.
-- **Avoid the peak**: skip arriving on a Saturday or Sunday between 11am and 6pm if you can help it. That's when the courtyard and ticket line both fill up.
+- **Time it right**: opening time is calm all year, and from June to September so is the hour after 1pm.
+- **Avoid the peak**: skip arriving on a Saturday or Sunday after 11am if you can help it. That's when the courtyard and ticket line both fill up.
 - **Pay by card**: French museums have moved almost entirely to card and contactless payment, though it's still sensible to carry some cash as backup.
 - **Book ahead in summer**: during July and August, buying a timed ticket online avoids a wait at the door.
-- **Don't rush the ramparts**: the courtyard and rampart walk are free-feeling bonus spaces most tourists blitz through, slow down here for the best lake views in the building.
-- **Mind the Tuesday closure**: it's the single most common mistake visitors make, turning up on the one day the castle is shut.
+- **Don't rush the ramparts**: most tourists blitz through the courtyard and rampart walk. Slow down here for the best lake views.
+- **Mind the closures**: the castle is shut all day on Tuesdays, and at lunchtime from October to May.
 
 The museum's official French name, Musée-Château d'Annecy, is what you'll see on signage and tickets, useful to know if you're asking for directions in town, since locals simply call it "le château."
 

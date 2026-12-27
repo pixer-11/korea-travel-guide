@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bath-bath-abbey
-srcHash: 'd650316e9e5f'
+srcHash: '8f21c5168c07'
 title: 'Abadía de Bath: guía de viaje (4.6★)'
 description: Junto a las termas romanas, en pleno centro de Bath, se alza la abadía, en Abbey Churchyard. Con 4.6★ (7,498 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: En pleno centro de Bath, en la plaza de Abbey Churchyard y junto a las termas romanas (Roman Baths), se levanta la abadía. Esta iglesia de finales de la Edad Media conserva bóvedas de abanico en piedra y un interior neogótico victoriano obra de sir George Gilbert Scott. Además, ofrece visitas guiadas a la torre que llegan hasta el tejado. La franja más tranquila va de 10am a 11am. Conviene evitar las tardes de fin de semana, de 1pm a 6pm, y tener presente que los domingos solo se puede visitar de 1 a 3:30pm.
+quickAnswer: En pleno centro de Bath, en la plaza de Abbey Churchyard y junto a las termas romanas (Roman Baths), se levanta la abadía. Esta iglesia de finales de la Edad Media conserva bóvedas de abanico en piedra y un interior neogótico victoriano obra de sir George Gilbert Scott. Además, ofrece visitas guiadas a la torre que llegan hasta el tejado. La franja más tranquila va de 10am a 11am de lunes a sábado. Si puede, evite las tardes de fin de semana y tenga presente que los domingos normalmente solo se puede visitar de 1pm a 3:30pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la abadía de Bath?
-    a: La franja de 10am a 11am, tanto entre semana como en fin de semana. Las horas de mayor afluencia son las de las tardes de fin de semana, de 1pm a 6pm, así que conviene evitarlas. Como los domingos solo abre de 1pm a 3:30pm, el sábado es el único día del fin de semana con una mañana tranquila.
+    a: De 10am a 11am, de lunes a sábado. Conviene evitar las tardes de fin de semana, que son las horas de mayor afluencia. Como los domingos la abadía normalmente solo abre de 1pm a 3:30pm, el sábado es el único día del fin de semana con una mañana tranquila. El último acceso es 30 minutos antes del cierre.
   - q: ¿Cómo se llega a la abadía de Bath desde la estación de tren?
     a: Desde la estación de Bath Spa hay unos diez minutos a pie hacia el norte, cruzando el centro peatonal. La abadía se encuentra en Abbey Churchyard, junto a las termas romanas y el Pump Room.
   - q: ¿Hay que reservar la visita a la torre?
-    a: Sí, es aconsejable reservar con antelación. Las visitas son guiadas, las plazas son limitadas y en fin de semana suelen agotarse. La subida se hace por una estrecha escalera de caracol y no hay ascensor. Tanto la reserva como el precio vigente pueden consultarse en la web oficial de la abadía.
+    a: Sí, es aconsejable reservar con antelación. Las visitas guiadas se realizan de lunes a sábado, según disponibilidad, y los sábados suelen agotarse las plazas. La subida se hace por una estrecha escalera de caracol y no hay ascensor. Tanto la reserva como el precio vigente pueden consultarse en la web oficial de la abadía.
   - q: ¿Cuánto tiempo hay que dedicar a la abadía de Bath?
     a: Calcule entre 45 minutos y una hora para recorrer el interior y ver las bóvedas de abanico y los monumentos funerarios. Si ha reservado la visita a la torre, añada su duración.
   - q: ¿Qué hay cerca de la abadía de Bath?
@@ -36,7 +36,7 @@ Muros y suelo están cubiertos de monumentos funerarios. Cientos de lápidas y l
 
 ## La subida a la torre
 
-La visita a la torre es lo que la gente reserva con antelación. Un guía acompaña al grupo por la escalera de caracol, que se sube por etapas, así que está pensada para avanzar a ritmo tranquilo y no a la carrera. Durante el recorrido verá:
+La visita a la torre es lo que la gente reserva con antelación. Las visitas se realizan de lunes a sábado, según disponibilidad. Un guía acompaña al grupo por la escalera de caracol, que se sube por etapas, así que está pensada para avanzar a ritmo tranquilo y no a la carrera. Durante el recorrido verá:
 
 - la cámara de campanas, donde se encuentran las campanas que se tocan
 - la plaza de Abbey Churchyard, contemplada desde detrás de la esfera del reloj
@@ -47,9 +47,9 @@ Los peldaños son estrechos y empinados, y no hay ascensor. Las plazas son limit
 
 ## Cuándo ir
 
-La abadía es uno de los monumentos más concurridos de una ciudad ya de por sí muy visitada, y la afluencia sigue una pauta clara. Entre semana y también los sábados, la franja más tranquila va de 10am a 11am. Procure no llegar en fin de semana entre 1pm y 6pm: a esas horas la nave se llena y en la plaza se forman colas.
+La abadía es uno de los monumentos más concurridos de una ciudad ya de por sí muy visitada, y la afluencia sigue una pauta clara. Entre semana y también los sábados, la franja más tranquila va de 10am a 11am. Procure no llegar una tarde de fin de semana, cuando la nave se llena y en el atrio de la iglesia se forman colas.
 
-Se puede visitar de lunes a viernes de 10am a 5pm y los sábados de 10am a 6pm. Los domingos el horario se reduce a la franja de 1 a 3:30pm, de modo que ese día no existe la tranquilidad de primera hora de la mañana.
+Normalmente se puede visitar de lunes a viernes de 10am a 5:30pm y los sábados de 10am a 6pm. Los domingos el horario se reduce a la franja de 1pm a 3:30pm, de modo que ese día no existe la tranquilidad de primera hora de la mañana. El último acceso es 30 minutos antes del cierre.
 
 Se trata de una iglesia en activo. Los horarios varían a lo largo del año y en función de los oficios, las festividades y los actos programados, así que antes de salir compruebe en la web oficial los de este mes. Para el interior, calcule entre 45 minutos y una hora. Si ha reservado la visita a la torre, súmele su duración.
 
@@ -57,7 +57,7 @@ Se trata de una iglesia en activo. Los horarios varían a lo largo del año y en
 
 Los oficios religiosos tienen prioridad y el templo se gestiona en consecuencia. Algunas costumbres le facilitarán la visita:
 
-- **Reserve la torre por internet** en lugar de confiar en conseguir plaza el mismo día, sobre todo en fin de semana.
+- **Reserve la torre por internet** en lugar de confiar en conseguir plaza el mismo día, sobre todo los sábados.
 - **Hable en voz baja** durante las oraciones. En horario de visita a veces se rezan oraciones breves, y durante ellas se hace el silencio.
 - **La asistencia al culto es gratuita.** Acudir a un oficio, como las vísperas cantadas (Choral Evensong), es otra manera de escuchar el edificio, aunque en ese momento no podrá recorrer la nave como turista.
 - **Fíjese en el suelo que pisa.** Con el proyecto Footprint se volvieron a colocar las antiguas losas sepulcrales y se instaló una calefacción radiante alimentada con agua caliente de los manantiales termales cercanos, así que la piedra bajo sus pies forma parte de la visita.
@@ -68,4 +68,4 @@ Por lo general, se permite hacer fotografías para uso personal. Si comienza un 
 
 La abadía ocupa el corazón mismo de la zona monumental. En la misma plaza adoquinada se encuentran la entrada a las termas romanas y el Pump Room, y frente a la fachada oeste suelen tocar músicos callejeros. A pocos minutos a pie hacia el este quedan el puente Pulteney (Pulteney Bridge) y el río Avon, con los jardines de Parade Gardens justo debajo.
 
-La estación de tren de Bath Spa está a unos diez minutos a pie hacia el sur por calles peatonales, así que no necesita coche. En el centro cuesta encontrar aparcamiento; resulta más cómodo dejar el vehículo en los aparcamientos disuasorios de las afueras y llegar en autobús. Una propuesta sensata para la mañana: la abadía a las 10am, la torre justo después y, antes de que lleguen las multitudes de la tarde, las termas romanas.
+La estación de tren de Bath Spa está a unos diez minutos a pie hacia el sur por calles peatonales, así que no necesita coche. En el centro cuesta encontrar aparcamiento; resulta más cómodo dejar el vehículo en los aparcamientos disuasorios de las afueras y llegar en autobús. De lunes a sábado, un buen plan es visitar la abadía a las 10am, subir a la torre justo después si hay plazas y recorrer las termas romanas antes de que lleguen las multitudes de la tarde.

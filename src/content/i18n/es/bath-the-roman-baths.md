@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bath-the-roman-baths
-srcHash: '53dc4fc755bb'
+srcHash: '3876f214876b'
 title: 'Termas romanas (Roman Baths): guía de viaje de Bath (4.6★)'
-description: En pleno centro de Bath, las termas romanas ocupan Abbey Churchyard, junto a la abadía y a pocos minutos a pie de la estación de Bath Spa. Abren todos los días de 9am a 6pm. Tienen una valoración de 4.6★ (40,841 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En pleno centro de Bath, las termas romanas (Roman Baths) ocupan Abbey Churchyard, junto a la abadía de Bath (Bath Abbey) y a pocos minutos a pie de la estación de Bath Spa. Abren todos los días de 9am a 6pm. Entre semana hay tranquilidad durante toda la jornada, de 9am a 6pm. En fin de semana, en cambio, solo se está a gusto de 9am a 10am, por lo que conviene evitar la franja de 11am a 5pm los sábados y domingos. Lo recomendable es comprar por internet una entrada con hora asignada y reservar unas dos horas para la visita.
+description: En pleno centro de Bath, las termas romanas ocupan Abbey Churchyard, junto a la abadía y a pocos minutos a pie de la estación de Bath Spa. Suelen abrir de 9am a 6pm. Tienen una valoración de 4.6★ (40,841 reseñas); aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: En pleno centro de Bath, las termas romanas (Roman Baths) ocupan Abbey Churchyard, junto a la abadía de Bath (Bath Abbey) y a pocos minutos a pie de la estación de Bath Spa. Suelen abrir de 9am a 6pm. Entre semana el ambiente es tranquilo desde las 9am hasta el último acceso, a las 5pm. En fin de semana, en cambio, solo hay tranquilidad de 9am a 10am, por lo que conviene evitar la franja de 11am a 5pm los sábados y domingos. Lo recomendable es comprar por internet una entrada con hora asignada y reservar unas dos horas para la visita.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar las termas romanas?
-    a: Entre semana hay tranquilidad durante toda la jornada, de 9am a 6pm. En fin de semana solo se está a gusto de 9am a 10am. Los sábados y domingos conviene evitar la franja de 11am a 5pm, que es cuando más gente hay.
+    a: Entre semana el ambiente es tranquilo desde las 9am hasta el último acceso, a las 5pm. Las termas suelen cerrar a las 6pm y permanecen cerradas el día de Navidad y el Boxing Day. En fin de semana solo se está a gusto de 9am a 10am. Los sábados y domingos conviene evitar la franja de 11am a 5pm, que es cuando más gente hay.
   - q: ¿Cuánto tiempo hay que dedicar a las termas romanas?
     a: Con la audioguía incluida, unas dos horas. Si quiere escuchar todos los comentarios, cuente con más tiempo.
   - q: ¿Cómo se llega a las termas romanas desde la estación de Bath Spa?
@@ -38,9 +38,9 @@ La entrada incluye una audioguía, que cuenta además con una versión específi
 
 ## Cómo esquivar las aglomeraciones
 
-Pocos lugares de Inglaterra reciben tantas visitas como este, y en fin de semana se nota. De lunes a viernes, el ambiente es relativamente tranquilo durante todo el horario de apertura, de 9am a 6pm. Los sábados y domingos, en cambio, la calma se limita a la franja de 9am a 10am.
+Pocos lugares de Inglaterra reciben tantas visitas como este, y en fin de semana se nota. De lunes a viernes, el ambiente es relativamente tranquilo desde las 9am hasta el último acceso, a las 5pm. Los sábados y domingos, en cambio, la calma se limita a la franja de 9am a 10am.
 
-Procure no llegar entre las 11am y las 5pm en sábado o domingo. A esas horas la terraza se llena y por las estrechas galerías que rodean el templo apenas se avanza. El recinto abre de 9am a 6pm todos los días de la semana. El último acceso se permite antes del cierre, así que consulte en la web oficial la hora límite vigente.
+Procure no llegar entre las 11am y las 5pm en sábado o domingo. A esas horas la terraza se llena y por las estrechas galerías que rodean el templo apenas se avanza. El recinto suele abrir todos los días de 9am a 6pm, con último acceso a las 5pm. Permanece cerrado el día de Navidad y el Boxing Day.
 
 Con la audioguía y a buen ritmo, dos horas bastan para completar el recorrido. Si piensa escuchar todas las pistas, calcule más tiempo.
 

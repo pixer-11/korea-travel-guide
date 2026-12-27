@@ -24,23 +24,14 @@ gallery:
 place:
   id: ChIJr3AaK9yq3oAR5gWZgzH17Uw
   name: Mormon Battalion Historic Site
-  address: '2510 Juan St, San Diego, CA 92110, USA'
+  address: 2510 Juan St, San Diego, CA 92110, USA
   rating: 4.9
   userRatingsTotal: 2926
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5543356309372995046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5543356309372995046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 32.7542165
   lng: -117.19408129999998
   phone: +1 619-298-3317
-  openingHours:
-    - 'Monday: 10:00 AM – 7:00 PM'
-    - 'Tuesday: 1:00 – 7:00 PM'
-    - 'Wednesday: 10:00 AM – 7:00 PM'
-    - 'Thursday: 10:00 AM – 7:00 PM'
-    - 'Friday: 10:00 AM – 7:00 PM'
-    - 'Saturday: 10:00 AM – 7:00 PM'
-    - 'Sunday: 1:00 – 7:00 PM'
   busyness:
     updated: 2026-09-09T00:00:00.000Z
     weekdayBusy:
@@ -51,8 +42,6 @@ place:
       - 16
     weekendQuiet:
       - 10
-      - 11
-      - 12
     weekendBusy:
       - 11
       - 12
@@ -60,47 +49,36 @@ place:
       - 14
       - 15
       - 16
-      - 17
-      - 18
     venueId: ven_77553731487a675a57673552416f337179394b614133724a496843
+  openingHours:
+    - 'Monday: 10:00 AM – 5:00 PM'
+    - 'Tuesday: 10:00 AM – 5:00 PM'
+    - 'Wednesday: 10:00 AM – 5:00 PM'
+    - 'Thursday: 10:00 AM – 5:00 PM'
+    - 'Friday: 10:00 AM – 5:00 PM'
+    - 'Saturday: 10:00 AM – 5:00 PM'
+    - 'Sunday: 1:00 PM – 5:00 PM'
+  hoursSource: https://www.churchofjesuschrist.org/learn/locations/mormon-battalion-historic-site-at-san-diego?lang=eng
 tags:
   - san diego
   - historic site
-quickAnswer: >-
-  The Mormon Battalion Historic Site sits on Juan St in San Diego's Old Town,
-  right along the walkable historic park district, and admission is free. It's
-  open daily except Tuesday and Sunday mornings, and the calmest window is 10am
-  to 11am on Saturday, before the rush of family groups. Budget about an hour,
-  since the visit runs as a guided, scene-by-scene walkthrough rather than a
-  self-paced museum.
+quickAnswer: The Mormon Battalion Historic Site sits on Juan St in San Diego's Old Town, right along the walkable historic park district, and admission is free. It's open daily except Sunday mornings, and the calmest window is 10am to 11am on Saturday, before the rush of family groups. Budget about an hour, since the visit runs as a guided, scene-by-scene walkthrough rather than a self-paced museum.
 faq:
   - q: How much does it cost to visit the Mormon Battalion Historic Site?
-    a: >-
-      Admission is free. The site operates on donations and there's no ticket
-      counter.
+    a: Admission is free. The site operates on donations and there's no ticket counter.
   - q: How long should I plan for the visit?
-    a: >-
-      Most guided walkthroughs run 45 minutes to an hour, depending on how many
-      questions you ask along the way.
+    a: Most guided walkthroughs run 45 minutes to an hour, depending on how many questions you ask along the way.
   - q: When is the quietest time to visit?
-    a: >-
-      On Saturdays, 10am to 11am is calmest; things pick up steadily from 11am
-      and stay busy until closing at 7pm.
+    a: On Saturdays, 10am to 11am is calmest. Things pick up steadily from 11am and stay busy until closing at 5pm.
   - q: What are the opening hours?
-    a: >-
-      Monday, Wednesday through Saturday it's open 10am to 7pm. Tuesday and
-      Sunday it doesn't open until 1pm, also closing at 7pm.
+    a: Monday to Saturday it's open from 10am to 5pm, and on Sundays from 1pm to 5pm. The last full tour starts at 4:15pm. It's closed on Thanksgiving and Christmas Day, and opens later than usual on Easter Sunday.
   - q: Is it easy to combine with other Old Town sights?
-    a: >-
-      Yes, it sits right at the edge of Old Town San Diego State Historic Park,
-      an easy walk to the park's shops, adobe buildings, and restaurants.
+    a: Yes, it sits right at the edge of Old Town San Diego State Historic Park, an easy walk to the park's shops, adobe buildings, and restaurants.
   - q: How do I get there without a car?
-    a: >-
-      The Old Town Transit Center is a short walk away, served by the trolley's
-      Blue and Green Lines as well as Amtrak and Coaster rail.
+    a: The Old Town Transit Center is a short walk away, served by the trolley's Blue and Green Lines as well as Amtrak and Coaster rail.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-14'
+updatedDate: '2026-12-28'
 ---
 
 You won't find turnstiles or ticket lines here. You'll find a young missionary guide waiting at the door to walk you, personally, through a story most visitors to Old Town have never heard: the longest infantry march in US military history, made by a battalion of Mormon volunteers from Iowa to San Diego in 1846-47 during the Mexican-American War.
@@ -122,16 +100,16 @@ The address is 2510 Juan St, in San Diego's Old Town, close enough to Old Town S
 
 ## Hours worth knowing before you go
 
-The schedule has a quirk that trips people up if they don't check first: most days run 10am to 7pm, but Tuesday and Sunday don't open until 1pm.
+The schedule has a quirk that trips people up if they don't check first. Most days start at 10am, but on Sundays the doors open at 1pm.
 
-- Monday, Wednesday–Saturday: 10:00 AM – 7:00 PM
-- Tuesday and Sunday: 1:00 – 7:00 PM
+- Monday to Saturday: 10am to 5pm
+- Sunday: 1pm to 5pm
 
-If you're building a morning around Old Town and land here on a Tuesday, you'll find the doors still locked at 11am. Plan those two days for the afternoon instead.
+If you're building a morning around Old Town and land here on a Sunday, you'll find the doors still locked at 11am. Plan that day for the afternoon instead, and arrive by 4:15pm, when the last full tour starts.
 
 ## Beating the weekend crowd
 
-Weekends here run busy from 11am straight through to closing at 7pm, largely families working the site into a full day in Old Town. The quieter stretch is 10am to 11am on Saturday, before that wave builds. If a weekday works for your schedule, you'll generally find smaller groups and more one-on-one time with your guide, since tours here are often shared with whoever else has just walked in.
+Weekends here run busy from 11am on Saturdays and from opening on Sundays straight through to closing at 5pm, largely families working the site into a full day in Old Town. The quieter stretch is 10am to 11am on Saturday, before that wave builds. If a weekday works for your schedule, you'll generally find smaller groups and more one-on-one time with your guide, since tours here are often shared with whoever else has just walked in.
 
 ## The march itself, in the rooms
 

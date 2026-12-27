@@ -26,23 +26,14 @@ gallery:
 place:
   id: ChIJZae-LYvrBUgRsMxX5eUBz50
   name: Le Jardin Extraordinaire
-  address: '1 Rue Joseph Cholet, 44100 Nantes, France'
+  address: 1 Rue Joseph Cholet, 44100 Nantes, France
   rating: 4.4
   userRatingsTotal: 4908
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11371309671040666800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11371309671040666800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 47.2002722
   lng: -1.5808065000000002
   phone: +33 2 40 41 90 00
-  openingHours:
-    - 'Monday: 8:30 AM – 8:00 PM'
-    - 'Tuesday: 8:30 AM – 8:00 PM'
-    - 'Wednesday: 8:30 AM – 8:00 PM'
-    - 'Thursday: 8:30 AM – 8:00 PM'
-    - 'Friday: 8:30 AM – 8:00 PM'
-    - 'Saturday: 8:30 AM – 8:00 PM'
-    - 'Sunday: 8:30 AM – 8:00 PM'
   busyness:
     updated: 2026-09-14T00:00:00.000Z
     weekdayQuiet:
@@ -52,42 +43,26 @@ place:
       - 14
       - 15
       - 16
-      - 17
-      - 18
     venueId: ven_30357a4255653558784d73526755427276594c2d65615a4a496843
+  hoursOmitted: Closing times change with the season and date, see the guide
 tags:
   - nantes
   - park
-quickAnswer: >-
-  Le Jardin Extraordinaire sits in the Malakoff district of Nantes, built into a
-  disused quarry with cliff walls, palms, banana trees and a man-made waterfall.
-  It's open daily from 8:30am to 8pm and free to enter. Go on a weekday between
-  9am and 10am to have the cascade and quarry paths largely to yourself;
-  Saturday and Sunday afternoons between 1pm and 7pm draw the biggest crowds.
+quickAnswer: Le Jardin Extraordinaire sits in the Malakoff district of Nantes, built into a disused quarry with cliff walls, palms, banana trees and a man-made waterfall. It's free to enter and opens daily at 8:30am. It closes between 5:15pm and 6pm from November to mid-March, and at 9:30pm or 10pm the rest of the year. Go on a weekday between 9am and 10am to have the cascade and quarry paths largely to yourself. Saturday and Sunday afternoons from 1pm draw the biggest crowds.
 faq:
   - q: How much does it cost to visit Le Jardin Extraordinaire?
     a: Entry is free. There's no ticket booth or booking required.
   - q: What are the opening hours?
-    a: >-
-      It's open every day from 8:30am to 8pm, with no variation by day of the
-      week.
+    a: The garden opens daily at 8:30am. It closes between 5:15pm and 6pm from November to mid-March, and at 9:30pm or 10pm from mid-March to October. Check the official website for the closing time on your visit date.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekday mornings between 9am and 10am see the fewest visitors. Saturday
-      and Sunday from 1pm to 7pm are the busiest, so avoid that window if you
-      can.
+    a: Weekday mornings between 9am and 10am see the fewest visitors. Saturday and Sunday afternoons from 1pm are the busiest, so avoid that window if you can.
   - q: How long should I plan for a visit?
-    a: >-
-      Most people spend 45 minutes to an hour walking the full loop of upper and
-      lower paths; a quick look at the cascade alone takes less.
+    a: Most people spend 45 minutes to an hour walking the full loop of upper and lower paths; a quick look at the cascade alone takes less.
   - q: How do I get there?
-    a: >-
-      The garden is at 1 Rue Joseph Cholet in the Malakoff district, south of
-      central Nantes near the Loire. Check current tram routes and stops before
-      your trip, or reach it by bike along the riverside paths.
+    a: The garden is at 1 Rue Joseph Cholet in the Malakoff district, south of central Nantes near the Loire. Check current tram routes and stops before your trip, or reach it by bike along the riverside paths.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2026-12-28'
 ---
 
 Nantes has plenty of formal gardens, but this one is built inside a hole in the ground. Le Jardin Extraordinaire occupies a former quarry in the Malakoff neighbourhood, and the granite walls that were cut away for building stone now form a natural amphitheatre around the plants.
@@ -108,9 +83,9 @@ Nantes' tram network reaches this part of the city; check current stops before y
 
 ## When to go
 
-The garden opens at 8:30am and closes at 8pm every day of the week, so there's no early rush before opening to worry about. Weekday mornings between 9am and 10am are the quietest stretch, worth targeting if you want the cascade without a crowd around it.
+The garden opens daily at 8:30am and closes between 5:15pm and 6pm from November to mid-March, and at 9:30pm or 10pm from mid-March to October. Weekday mornings between 9am and 10am are the quietest stretch, worth targeting if you want the cascade without a crowd around it.
 
-Weekends flip that: Saturday and Sunday afternoons from 1pm to 7pm are the busiest window, when families and groups fill the lower paths. If you're only in Nantes on a weekend, an early visit before lunch still beats showing up mid-afternoon.
+Saturday and Sunday afternoons from 1pm are the busiest window, when families and groups fill the lower paths. If you're only in Nantes on a weekend, an early visit before lunch still beats showing up mid-afternoon.
 
 Spring and early summer show the banana trees and palms at their fullest, though the quarry's sheltered position means it holds visual interest even in cooler months when much of the city's greenery has died back.
 
@@ -125,7 +100,7 @@ Benches are scattered along the upper paths with views down into the bowl, bette
 This is a well-known stop on the Nantes park circuit, not a secret, so the crowd advice matters more than usual here.
 
 - Arrive on a weekday between 9am and 10am for the quietest experience
-- Avoid Saturday and Sunday from 1pm to 7pm if you dislike crowds
+- Avoid Saturday and Sunday afternoons from 1pm if you dislike crowds
 - Wear shoes with grip; the paths near the cascade stay damp
 - Bring water in warmer months, since the quarry traps heat
 - Combine it with a walk through Malakoff's residential streets, since there's little commercial activity immediately around the garden itself

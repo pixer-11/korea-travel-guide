@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: jeju-hallim-park
-srcHash: '38d1133465dc'
+srcHash: '5af126c09d87'
 title: 'Hallim Park: Guía de viaje de Jeju (4,4★)'
 description: 'En la costa oeste de Jeju, Hallim Park reúne dos cuevas de lava, jardines subtropicales, un pequeño zoológico y una aldea folclórica en un solo recorrido a pie: calcula entre 2 y 3 horas. 4,4★ (6.252 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En la costa oeste de Jeju, Hallim Park reúne dos cuevas de lava, jardines subtropicales, un pequeño zoológico y una aldea folclórica en un solo recorrido a pie: calcula entre 2 y 3 horas. Abre todos los días de 9:00 a 18:30, y el momento más tranquilo para visitarlo es una mañana entre semana, ya que los fines de semana la afluencia aumenta de forma constante entre el mediodía y las 17:00. Compra la entrada en la puerta y usa calzado que no te importe rozar con la roca de las cuevas.'
+quickAnswer: 'En la costa oeste de Jeju, Hallim Park reúne dos cuevas de lava, jardines subtropicales, un pequeño zoológico y una aldea folclórica en un solo recorrido a pie: calcula entre 2 y 3 horas. La venta de entradas comienza todos los días a las 9:00 y termina a las 16:30 de noviembre a febrero, a las 17:30 de marzo a mayo y en septiembre y octubre, y a las 18:00 de junio a agosto. El momento más tranquilo para visitarlo es una mañana entre semana, ya que los fines de semana la afluencia aumenta de forma constante entre el mediodía y las 17:00. Compra la entrada en la puerta y usa calzado que no te importe rozar con la roca de las cuevas.'
 faq:
   - q: ¿Cuánto tiempo debería dedicarle a Hallim Park?
     a: Calcula entre 2 y 3 horas para recorrer con calma las dos cuevas de lava, los jardines, la aldea folclórica y el zoológico sin sentir que vas con prisa.
   - q: ¿Cuál es el horario de apertura?
-    a: Hallim Park abre todos los días de 9:00 a 18:30, sin días de cierre indicados; aun así, conviene confirmar el horario ese mismo día si tu visita coincide con un feriado.
+    a: Hallim Park abre todos los días del año a las 9:00. La venta de entradas termina a las 16:30 de noviembre a febrero, a las 17:30 de marzo a mayo y en septiembre y octubre, y a las 18:00 de junio a agosto.
   - q: ¿Cuál es el momento de menor afluencia para visitarlo?
-    a: Entre semana la tranquilidad se mantiene de 9:00 a 11:00 y de 17:00 a 18:00. Los fines de semana, conviene llegar justo a las 9:00, ya que la afluencia aumenta de forma constante entre el mediodía y las 17:00.
+    a: Entre semana hay poca gente de 9:00 a 11:00, y de junio a agosto también puedes llegar a las 17:00 para disfrutar de una visita más tranquila. Los fines de semana, conviene llegar justo a las 9:00, ya que la afluencia aumenta de forma constante entre el mediodía y las 17:00.
   - q: ¿Cómo se llega a Hallim Park sin auto?
     a: Hay autobuses interurbanos que salen de la terminal de Jeju City y paran cerca de la entrada, aunque el servicio es poco frecuente; para la mayoría de los visitantes, alquilar un auto o tomar un taxi resulta más confiable.
   - q: ¿Qué hay cerca para armar una excursión de medio día?
@@ -42,9 +42,9 @@ Hallim Park se ubica en 300 Hallim-ro, Hallim-eup, en la costa noroeste de Jeju,
 
 ## Cuándo ir
 
-El parque funciona todos los días de 9:00 a 18:30, sin cierres indicados. Conviene reservar entre 2 y 3 horas para recorrer las cuevas, los jardines y la aldea sin sentir apuro.
+El parque abre todos los días del año a las 9:00. La venta de entradas termina a las 16:30 de noviembre a febrero, a las 17:30 de marzo a mayo y en septiembre y octubre, y a las 18:00 de junio a agosto. Conviene reservar entre 2 y 3 horas para recorrer las cuevas, los jardines y la aldea sin sentir apuro.
 
-Tanto las mañanas como el final de la tarde de los días de semana se mantienen relativamente tranquilos, ya que las franjas de calma van de 9:00 a 11:00 y de 17:00 a 18:00. Los fines de semana la historia cambia: el flujo de visitantes dentro del parque aumenta de forma constante desde el mediodía y se mantiene alto hasta cerca de las 17:00.
+Las mañanas entre semana son relativamente tranquilas de 9:00 a 11:00, y de junio a agosto llegar a las 17:00 también es una buena opción para disfrutar de una visita más tranquila. Los fines de semana la historia cambia: el flujo de visitantes dentro del parque aumenta de forma constante desde el mediodía y se mantiene alto hasta cerca de las 17:00.
 
 Si la visita solo puede ser en fin de semana, conviene llegar justo a las 9:00 para recorrer las cuevas antes de que lleguen los grupos turísticos.
 
@@ -52,7 +52,7 @@ Si la visita solo puede ser en fin de semana, conviene llegar justo a las 9:00 p
 
 Hallim Park es realmente popular; no es un destino poco conocido, y los autobuses turísticos lo tienen bien identificado. Conviene organizar la visita en función de la afluencia, en lugar de esperar evitarla del todo.
 
-- **Mejor momento:** ir un día de semana, en cualquier horario entre la apertura y el cierre. Si el fin de semana es la única opción, hay que estar en la puerta a las 9:00.
+- **Mejor momento:** ir un día de semana entre las 9:00 y las 11:00. Si el fin de semana es la única opción, hay que estar en la puerta a las 9:00.
 - **Evitar:** el mediodía y la tarde de los fines de semana, cuando los senderos de las cuevas y los jardines se congestionan con grupos.
 - **Entradas:** se compran en el sitio, en la boletería de la entrada; se acepta tanto tarjeta como efectivo, así que no hace falta preocuparse por llevar el cambio exacto.
 - **Preparación para las cuevas:** los tubos tienen suelo irregular y algo húmedo. Un calzado plano y cerrado importa aquí más que en cualquier otro punto del parque.

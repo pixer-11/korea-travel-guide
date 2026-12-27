@@ -1,6 +1,6 @@
 ---
 title: 'Temple du Change: Lyon Travel Guide (4.7★)'
-description: Temple du Change is a former 18th-century stock exchange turned Protestant church in the heart of Vieux Lyon, open only Saturday afternoons (3–6pm) and Sunday mornings (10am–12:30pm). 4.7★ (436 reviews). What visitors say, hours, and tips.
+description: Temple du Change is a former 18th-century stock exchange turned Protestant church in the heart of Vieux Lyon, open to visitors only on Saturday afternoons (3–6pm). 4.7★ (436 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: attraction
@@ -15,11 +15,10 @@ gallery: []
 place:
   id: ChIJpxGFcwDr9EcRYvA07YBNLQI
   name: Temple du Change
-  address: 'Pl. du Change, 69005 Lyon, France'
+  address: Pl. du Change, 69005 Lyon, France
   rating: 4.7
   userRatingsTotal: 436
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=156866778158657634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=156866778158657634&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.7644556
   lng: 4.82794
@@ -30,15 +29,16 @@ place:
     - 'Wednesday: Closed'
     - 'Thursday: Closed'
     - 'Friday: Closed'
-    - 'Saturday: 3:00 – 6:00 PM'
-    - 'Sunday: 10:00 AM – 12:30 PM'
+    - 'Saturday: 3:00 – 6:00 PM'
+    - 'Sunday: Closed'
+  hoursSource: https://lyon-ouest-change.epudf.org/actualites/vie-de-l-eglise/ouverture-du-temple/
 tags:
   - lyon
   - historic site
-quickAnswer: Temple du Change is a former 18th-century stock exchange turned Protestant church in the heart of Vieux Lyon, open only Saturday afternoons (3–6pm) and Sunday mornings (10am–12:30pm). Its neoclassical facade and galleried, light-filled interior reward the short detour, and because so few visitors time it right, you'll often have the place nearly to yourself. Budget 15–20 minutes, and pair it with a wander through Place du Change and the surrounding Renaissance lanes.
+quickAnswer: Temple du Change is a former 18th-century stock exchange turned Protestant church in the heart of Vieux Lyon, open to visitors only on Saturday afternoons (3–6pm). Its neoclassical facade and galleried, light-filled interior reward the short detour, and because so few visitors time it right, you'll often have the place nearly to yourself. Budget 15–20 minutes, and pair it with a wander through Place du Change and the surrounding Renaissance lanes.
 faq:
   - q: What are the opening hours for Temple du Change?
-    a: It's open only Saturday 3:00–6:00 PM and Sunday 10:00 AM–12:30 PM. It's closed Monday through Friday, so plan your visit around the weekend.
+    a: Visitors are welcome on Saturdays from 3pm to 6pm. Sunday mornings are for worship rather than sightseeing, and it's closed the rest of the week, so plan your visit around Saturday.
   - q: Is there an entry fee?
     a: There's typically no admission charge since it functions as an active Protestant church, though a small donation is welcome if a box is out.
   - q: How do I get to Temple du Change?
@@ -49,7 +49,7 @@ faq:
     a: No, it stays under the radar even with its narrow opening hours, so you'll usually have a peaceful visit compared to nearby Vieux Lyon landmarks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -60,7 +60,7 @@ Constructed in the 1740s as Lyon's silk-trading exchange, the building has a sev
 
 ## Getting there
 
-You're in the Presqu'île's old quarter, on Place du Change, a few steps from the Saône.
+You're in Vieux Lyon, on Place du Change, a few steps from the Saône.
 
 The nearest metro is Vieux Lyon station on Line D, about a five-minute walk through the covered traboules and narrow lanes of the Renaissance district. If you're already exploring Rue Saint-Jean or Rue du Boeuf, you'll pass within a block or two without trying.
 
@@ -76,9 +76,7 @@ Give it 15 to 20 minutes. It's a small space, but an unusual one, and worth read
 
 This is the detail that trips people up: Temple du Change keeps genuinely limited hours.
 
-It's open only:
-- **Saturday**, 3:00–6:00 PM
-- **Sunday**, 10:00–12:30 PM
+It's open to visitors only on **Saturdays, from 3pm to 6pm**. Sunday mornings are for worship rather than sightseeing.
 
 Closed the rest of the week. Because the opening window is so narrow, check the schedule before you build your day around it. A wasted trip here is easy to avoid with five minutes of planning.
 
@@ -86,10 +84,10 @@ Closed the rest of the week. Because the opening window is so narrow, check the 
 
 Locals treat this as a quiet architectural curiosity rather than a must-see stop, and that's exactly the right approach.
 
-- **Timing:** Go early in the Saturday window (soon after 3pm) or right at Sunday opening. Both slots are short, so arriving late can mean rushing.
-- **Entry:** There's typically no ticket booth or fee to worry about; it functions as an active place of worship, so keep voices low and phones away, especially if a service is in progress on Sunday morning.
-- **Payment:** Bring small change anyway, many small churches in Lyon keep a donation box near the door, and it's customary to leave a coin or two if you can.
-- **Etiquette:** Dress modestly, as you would for any working church, and avoid visiting mid-service unless you plan to sit quietly at the back.
+- **Timing:** Go early in the Saturday window, soon after 3pm. It is short, so arriving late can mean rushing.
+- **Entry:** There's typically no ticket booth or fee to worry about. It's an active place of worship, so keep voices low and phones away.
+- **Payment:** Bring small change anyway. Many small churches in Lyon keep a donation box near the door, and it's customary to leave a coin or two if you can.
+- **Etiquette:** Dress modestly, as you would for any working church, and leave Sunday mornings to worshippers.
 - **The mistake to avoid:** Assuming it keeps regular museum-style hours. Most visitors who miss it do so because they show up on a weekday.
 
 Because it's still under most tourists' radar, you can usually take your time here without jostling for space, a rarity in this densely visited part of Vieux Lyon.

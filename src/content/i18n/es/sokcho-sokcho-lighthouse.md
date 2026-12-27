@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sokcho-sokcho-lighthouse
-srcHash: '95207facb4cb'
+srcHash: '045e6ff2eecf'
 title: 'Faro de Sokcho: guía de viaje (4.3★)'
 description: En lo alto de una empinada escalera, sobre una colina rocosa del barrio de Yeongnang-dong, se alza el faro de Sokcho. Con 4.3★ (871 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Al final de una empinada escalera, sobre una colina rocosa del barrio de Yeongnang-dong, se levanta el faro de Sokcho (Sokcho Lighthouse). Desde arriba se domina a un lado el mar del Este y al otro, el macizo de Seoraksan. Abre todos los días de 9am a 6pm y es mucho más tranquilo que las playas de la ciudad. Calcule alrededor de una hora y combine la visita con el pabellón de Yeonggeumjeong, situado al pie de la colina.
+quickAnswer: Al final de una empinada escalera, sobre una colina rocosa del barrio de Yeongnang-dong, se levanta el faro de Sokcho (Sokcho Lighthouse). Desde arriba se domina a un lado el mar del Este y al otro, el macizo de Seoraksan. El mirador abre todos los días de 9am a 5pm y la zona exterior, de 9am a 6pm. Es un lugar más tranquilo que las playas de la ciudad, así que calcule alrededor de una hora y combine la visita con el pabellón de Yeonggeumjeong, situado al pie de la colina.
 faq:
   - q: ¿Cuál es el horario del faro de Sokcho?
-    a: Abre todos los días, de lunes a domingo, de 9am a 6pm, sin jornadas reducidas indicadas. Conviene llegar arriba bastante antes de las 6pm para disponer de tiempo y bajar la escalera con seguridad.
+    a: El mirador abre todos los días de 9am a 5pm y la zona exterior, de 9am a 6pm. Conviene llegar arriba bastante antes de las 5pm para tener tiempo de visitar el mirador y bajar la escalera con seguridad.
   - q: ¿Se puede ver el amanecer desde el faro de Sokcho?
     a: Desde la cima no, porque el recinto no abre hasta las 9am. Lo recomendable es contemplar el amanecer desde el pabellón de Yeonggeumjeong, sobre las rocas al pie de la colina, y subir al faro en cuanto abra.
   - q: ¿Es muy dura la subida?
@@ -39,11 +39,11 @@ Esto es lo que se ve desde arriba:
 
 ## Amanecer abajo, panorámica a partir de las nueve
 
-El faro mantiene un horario estricto que condiciona cualquier plan. Abre de 9am a 6pm todos los días de la semana, sin jornadas reducidas indicadas. Por eso, el célebre amanecer del mar del Este no puede contemplarse desde la cima.
+El faro mantiene un horario estricto que condiciona cualquier plan. El mirador abre todos los días de la semana de 9am a 5pm y la zona exterior, de 9am a 6pm. Por eso, el célebre amanecer del mar del Este no puede contemplarse desde la cima.
 
 La solución está al pie de la colina. El pabellón de Yeonggeumjeong se asienta sobre las rocas de la orilla y de él parte una pasarela sobre el mar; es uno de los puntos más conocidos de Sokcho para ver salir el sol. Disfrute allí del amanecer, desayune cerca del puerto y suba la escalera en cuanto abran la puerta a las 9am.
 
-Al final del día, procure llegar arriba bastante antes de las 6pm. A última hora de la tarde, la luz cae desde el oeste sobre el mar mientras Seoraksan, a su espalda, se convierte en una silueta. Reserve tiempo suficiente para bajar la escalera con calma.
+Al final del día, si quiere visitar el mirador, procure llegar arriba bastante antes de las 5pm. A última hora de la tarde, la luz cae desde el oeste sobre el mar mientras Seoraksan, a su espalda, se convierte en una silueta. Reserve tiempo suficiente para bajar la escalera con calma.
 
 ## Cómo llegar a Yeongnang-dong
 

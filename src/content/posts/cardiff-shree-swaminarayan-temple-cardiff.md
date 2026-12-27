@@ -20,31 +20,24 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4d8b9ee5761e224b7e76c029"
 place:
-  id: "ChIJgWK3jqwcbkgRaEEphffBhHo"
-  name: "Shree Swaminarayan Temple Cardiff"
-  address: "4 Merches Pl, Cardiff CF11 6RD, UK"
+  id: ChIJgWK3jqwcbkgRaEEphffBhHo
+  name: Shree Swaminarayan Temple Cardiff
+  address: 4 Merches Pl, Cardiff CF11 6RD, UK
   rating: 4.7
   userRatingsTotal: 233
-  googleMapsUrl: "https://maps.google.com/?cid=8828394438388171112&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=8828394438388171112&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 51.474014999999994
   lng: -3.18626
-  phone: "+44 29 2037 1128"
-  openingHours:
-    - "Monday: 6:30 – 9:00 AM, 4:00 – 7:00 PM"
-    - "Tuesday: 6:30 – 9:00 AM, 4:00 – 7:00 PM"
-    - "Wednesday: 6:30 – 9:00 AM, 4:00 – 7:00 PM"
-    - "Thursday: 6:30 – 9:00 AM, 4:00 – 7:00 PM"
-    - "Friday: 6:30 – 9:00 AM, 4:00 – 7:00 PM"
-    - "Saturday: 6:30 – 9:00 AM, 4:00 – 6:45 PM"
-    - "Sunday: 6:30 – 9:00 AM, 4:00 – 6:45 PM"
+  phone: +44 29 2037 1128
+  hoursOmitted: The temple opens twice a day, see the guide for both sessions
 tags:
   - "cardiff"
   - "historic site"
-quickAnswer: 'Shree Swaminarayan Temple in Cardiff sits at 4 Merches Place in the Grangetown and Riverside area, a short walk south of Cardiff Central station. It opens in two windows: 6:30–9:00am every morning, then 4:00–7:00pm on weekdays and 4:00–6:45pm at weekends. Arrive inside one of those slots, take your shoes off at the door and plan on 30–45 minutes.'
+quickAnswer: Shree Swaminarayan Temple in Cardiff sits at 4 Merches Place in the Grangetown and Riverside area, a short walk south of Cardiff Central station. It opens from 6:30am to 9:30am every morning, then from 4pm to 7pm on weekdays and from 4pm to 6:45pm at weekends. Arrive inside one of those slots, take your shoes off at the door and plan on 30–45 minutes.
 faq:
   - q: What are the opening hours of Shree Swaminarayan Temple Cardiff?
-    a: It opens 6:30–9:00am every day, then 4:00–7:00pm Monday to Friday and 4:00–6:45pm on Saturday and Sunday. It is closed between 9am and 4pm. Hours can change around festivals, so check the temple's notices before you go.
+    a: It opens from 6:30am to 9:30am every day, then from 4pm to 7pm Monday to Friday and from 4pm to 6:45pm on Saturday and Sunday. It is closed between 9:30am and 4pm. Hours can change around festivals, so check the temple's notices before you go.
   - q: How do I get to the temple from Cardiff Central?
     a: It's about a 10–15 minute walk south-west of Cardiff Central, towards Penarth Road and Clare Road. Search for 4 Merches Place, CF11 6RD. Grangetown station and buses along Penarth Road are other options.
   - q: What should I wear and how should I behave?
@@ -55,6 +48,7 @@ faq:
     a: The River Taff and the Taff Trail are a few streets away, the Principality Stadium is just across the river, and Grange Gardens is in Grangetown. Cardiff Castle and Bute Park are a longer walk north along the river.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A mandir on a Cardiff side street
@@ -69,11 +63,11 @@ The thing to plan around is the schedule. The temple doesn't stay open all day. 
 
 The hours are:
 
-- **Every morning:** 6:30–9:00am
+- **Every morning:** 6:30am to 9:30am
 - **Monday to Friday evenings:** 4:00–7:00pm
 - **Saturday and Sunday evenings:** 4:00–6:45pm, a quarter-hour earlier
 
-Between 9am and 4pm the doors are shut, so a lunchtime visit will leave you standing outside. Temple hours often move around festivals and special events, so check the temple's own notices before you make a trip just for it.
+Between 9:30am and 4pm the doors are shut, so a lunchtime visit will leave you standing outside. Temple hours often move around festivals and special events, so check the temple's own notices before you make a trip just for it.
 
 ## What the morning and evening bring
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: okinawa-southeast-botanical-gardens
-srcHash: 'f5c39e434450'
+srcHash: '774a1cfcafc4'
 title: 'Jardines Botánicos del Sudeste: Guía de viaje de Okinawa'
 description: Los Jardines Botánicos del Sudeste (東南植物楽園) en Okinawa City son un extenso jardín tropical con lagos, invernaderos de orquídeas y encuentros con animales, ideales para visitar en una escapada de medio día combinada con un coche de alquiler, ya que se encuentran en el interior, alejados de las rutas de autobús costeras.
-quickAnswer: Los Jardines Botánicos del Sudeste (東南植物楽園) en Okinawa City son un extenso jardín tropical con lagos, invernaderos de orquídeas y encuentros con animales, ideales para visitar en una escapada de medio día combinada con un coche de alquiler, ya que se encuentran en el interior, alejados de las rutas de autobús costeras. Ve por la mañana para evitar el calor del mediodía y comprueba si la temporada de iluminación nocturna está en marcha si quieres disfrutar de una versión muy distinta de los mismos jardines, iluminados con farolillos.
+quickAnswer: Los Jardines Botánicos del Sudeste (東南植物楽園) en Okinawa City son un extenso jardín tropical con lagos, invernaderos de orquídeas y encuentros con animales, ideales para visitar en una escapada de medio día combinada con un coche de alquiler, ya que se encuentran en el interior, alejados de las rutas de autobús costeras. Ve por la mañana para evitar el calor del mediodía. El horario diurno es de 9:30 a 17:00, aunque puede variar con los eventos de verano. Durante la temporada de iluminación nocturna, de finales de octubre a finales de mayo, los jardines permanecen abiertos hasta las 22:00, con última entrada a las 21:30.
 faq:
   - q: ¿Cómo llego a los Jardines Botánicos del Sudeste sin coche?
     a: 'Es complicado: el monorraíl Yui Rail no llega tan lejos, y los autobuses desde Naha requieren transbordos. Un coche de alquiler (unos 30–40 minutos desde Naha por la autopista de Okinawa) o un traslado de hotel/tour es la opción más fiable.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Por qué más es conocido el jardín, además de por las plantas?
     a: Además de la flora subtropical e importada, cuenta con pequeñas zonas de encuentro con animales (las especies varían, e históricamente han incluido flamencos y capibaras) y talleres estacionales ocasionales, además de un evento de iluminación con farolillos en los meses más fríos.
   - q: ¿Cuál es la mejor época del año para visitarlo?
-    a: La primavera y el otoño tardío ofrecen las temperaturas más agradables y buenas floraciones; las visitas en verano se recomiendan a primera hora de la mañana para evitar el calor y la humedad. Comprueba aparte si el evento de iluminación invernal está en marcha.
+    a: La primavera y el otoño tardío ofrecen las temperaturas más agradables y buenas floraciones; las visitas en verano se recomiendan a primera hora de la mañana para evitar el calor y la humedad. Durante la temporada de iluminación nocturna, de finales de octubre a finales de mayo, también puedes ir por la tarde o por la noche, desde las 17:00 hasta la última entrada a las 21:30.
   - q: ¿Hay comida disponible en el propio recinto?
     a: Sí, hay un restaurante/cafetería en el sitio, algo conveniente dado que la ubicación en el interior hace poco práctico desviarse a comer a un pueblo cercano.
 ---
@@ -38,13 +38,13 @@ Reserva al menos dos o tres horas, más si piensas comer en el recinto o entrete
 
 Las zonas de encuentro con animales están pensadas claramente para niños y visitantes ocasionales, más que para puristas de la vida silvestre, así que ajusta tus expectativas en consecuencia.
 
-El jardín también organiza un evento de iluminación nocturna en ciertas temporadas (tradicionalmente de otoño a invierno), que transforma los mismos senderos en un paseo nocturno iluminado, una experiencia notablemente distinta de la visita diurna y que vale la pena comprobar antes de ir si viajas fuera del calor máximo del verano.
+El jardín también tiene una temporada de iluminación nocturna, de finales de octubre a finales de mayo, que transforma los mismos senderos en un paseo entre luces, una experiencia muy distinta de la visita diurna.
 
 Hay una zona de restaurante/cafetería en el propio recinto para hacer una pausa a la hora de comer, algo útil dado que la ubicación en el interior hace poco práctico desviarse hasta un pueblo cercano para comer.
 
 ## Cuándo ir
 
-Los veranos de Okinawa (junio–septiembre) son calurosos y húmedos, con una exposición real al sol del mediodía en las zonas abiertas del jardín, así que una visita a primera hora de la mañana resulta mucho más cómoda. La primavera (marzo–abril) y el otoño tardío traen temperaturas más suaves y buenas floraciones. Si el evento de iluminación está activo, una visita por la tarde-noche en los meses más frescos ofrece un ambiente completamente distinto con una fracción de la afluencia diurna.
+Los veranos de Okinawa (junio–septiembre) son calurosos y húmedos, con una exposición real al sol del mediodía en las zonas abiertas del jardín, así que una visita a primera hora de la mañana resulta mucho más cómoda. La primavera (marzo–abril) y el otoño tardío traen temperaturas más suaves y buenas floraciones. El horario diurno es de 9:30 a 17:00, aunque puede variar con los eventos de verano. Durante la temporada de iluminación nocturna, los jardines permanecen abiertos hasta las 22:00, con última entrada a las 21:30. En los meses más frescos, una visita al anochecer ofrece un ambiente completamente distinto y mucha menos gente que durante el día.
 
 ## Cerca de allí y consejos
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: quebec-city-the-citadelle-of-quebec
-srcHash: '76683bf03f92'
+srcHash: 'b61feeee0a5b'
 title: 'La Ciudadela de Quebec: guía de viaje de la ciudad de Quebec (4.6★)'
 description: En lo alto del Cap Diamant, el punto más elevado del Viejo Quebec (Vieux-Québec), se alza la Ciudadela de Quebec, un fuerte militar en forma de estrella que sigue en activo y cuyo interior se recorre con visita guiada. Con 4.6★ (9,802 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: En lo alto del Cap Diamant, el punto más elevado del Viejo Quebec, se alza la Ciudadela de Quebec, un fuerte militar en forma de estrella que sigue en activo y cuyo interior solo se recorre con visita guiada. Abre de 10am–5pm. Entre semana, la franja más tranquila va de 4pm a 5pm; los fines de semana, de 10am a 1pm o de 3pm a 5pm.
+quickAnswer: En lo alto del Cap Diamant, el punto más elevado del Viejo Quebec, se alza la Ciudadela de Quebec, un fuerte militar en forma de estrella que sigue en activo y cuyo interior solo se recorre con visita guiada. De septiembre a finales de mayo abre de 10am a 5:30pm, excepto el día de Navidad y el de Año Nuevo. Entre semana, la franja más tranquila va de 4pm a 5pm; los fines de semana, de 10am a 1pm o de 3pm a 5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Ciudadela de Quebec?
     a: Entre semana hay menos gente de 4pm a 5pm. Los fines de semana, las franjas más tranquilas son de 10am–1pm y de 3pm–5pm. Si piensa ir a última hora un día laborable, compruebe antes a qué hora sale la última visita guiada.
   - q: ¿Cómo se llega a la Ciudadela desde el Viejo Quebec?
     a: Cruce la Porte Saint-Louis y suba por la Côte de la Citadelle hasta la entrada, situada en 1 Côte de la Citadelle. Otra opción es subir por las escaleras de la Promenade des Gouverneurs desde la terraza Dufferin, junto al Château Frontenac.
   - q: ¿Se puede recorrer la Ciudadela por libre?
-    a: Solo en parte. Al tratarse de una base militar en activo, el interior únicamente se visita con guía, en francés o en inglés. El Museo del Royal 22e Régiment, dentro del recinto, completa la información. Calcule entre 1,5 y 2 horas.
+    a: Solo en parte. Al tratarse de una base militar en activo, solo se puede entrar en el fuerte con una visita guiada en francés o en inglés. Puede visitar el Museo del Royal 22e Régiment por libre. Calcule entre 1,5 y 2 horas.
   - q: ¿Cuándo es el cambio de guardia?
     a: Se celebra solo en verano y las fechas y la hora de inicio se fijan cada año. Antes de ir, consulte el calendario vigente en la web oficial de la Ciudadela.
   - q: ¿Qué hay cerca de la Ciudadela?
@@ -47,7 +47,7 @@ Solo tiene lugar en verano, y tanto la temporada como la hora de inicio se fijan
 
 La Ciudadela figura entre los lugares más visitados de la ciudad de Quebec y en verano los grupos organizados suben la colina sin descanso. Nuestros datos de afluencia revelan cuándo hay respiro. Entre semana, la franja más tranquila va de 4pm–5pm. Los fines de semana hay menos gente de 10am a 1pm y, de nuevo, de 3pm a 5pm.
 
-El inconveniente de ir a las 4pm un día laborable es que falta poco para el cierre, así que conviene comprobar a qué hora sale la última visita guiada antes de subir tan tarde. El horario es de 10am–5pm, pero varía según la temporada y en torno a los días festivos. La web oficial publica el calendario de cada mes.
+El inconveniente de ir a las 4pm un día laborable es que falta poco para el cierre, así que conviene comprobar a qué hora sale la última visita guiada antes de subir tan tarde. De septiembre a finales de mayo, el recinto abre de 10am a 5:30pm, excepto el día de Navidad y el de Año Nuevo. Consulte el horario de verano en la web oficial.
 
 ## Al otro lado de la puerta: visitas y normas de conducta
 

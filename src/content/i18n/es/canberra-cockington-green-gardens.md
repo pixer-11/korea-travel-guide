@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: canberra-cockington-green-gardens
-srcHash: 'e287f632226e'
+srcHash: '1cae823ebc2b'
 title: 'Cockington Green Gardens: guía de viaje de Canberra (4.4★)'
 description: En el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek al norte de Canberra, Cockington Green Gardens reúne desde hace décadas un pueblo en miniatura y un parque ajardinado. Con 4.4★ en 4,222 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek al norte de Canberra, se encuentra Cockington Green Gardens, un veterano pueblo en miniatura rodeado de un parque ajardinado. Para recorrer las maquetas y los jardines y hacer una parada en la cafetería conviene reservar entre una hora y media y dos horas. Si busca tranquilidad, elija un día laborable, cuando el parque está apacible de 9:30am a 5pm. Evite en cambio los fines de semana entre las 10am y las 4pm, que es cuando se concentra más gente.
+quickAnswer: En el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek al norte de Canberra, se encuentra Cockington Green Gardens, un veterano pueblo en miniatura rodeado de un parque ajardinado. Para recorrer las maquetas y los jardines y hacer una parada en la cafetería conviene reservar entre una hora y media y dos horas. Para disfrutar de la mayor tranquilidad, vaya una mañana entre semana a partir de las 9:30am. Evite los fines de semana entre las 10am y las 4pm, que es cuando se concentra más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cockington Green Gardens?
-    a: Entre semana hay poca gente durante todo el día, de 9:30am a 5pm. Los fines de semana, la franja más tranquila va de 4:30pm a 5pm, y conviene evitar el tramo de 10am a 4pm, que es el de mayor afluencia. Si piensa ir a última hora un fin de semana, consulte antes en la web oficial la hora de cierre.
+    a: Entre semana hay poca gente durante todo el día, pero si quiere disponer de dos horas completas antes de que cierren los jardines a las 5pm, llegue a más tardar a las 3pm. Los fines de semana, llegue entre las 9:30am y las 10am para evitar la franja de mayor afluencia, de 10am a 4pm.
   - q: ¿Cómo se llega a Cockington Green Gardens?
     a: Se encuentra en el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek de Canberra. Desde Civic hay unos 20 minutos en coche hacia el norte por la Barton Highway o por Gungahlin Drive. Hay autobuses que dan servicio a la zona de Gungahlin, pero conviene consultar las rutas vigentes en el planificador de viajes de Transport Canberra.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué más hay cerca?
     a: En el mismo distrito se encuentran el National Dinosaur Museum, el Canberra Reptile Zoo y Gold Creek Village, así que es fácil combinarlos en una excursión de media jornada.
   - q: ¿Cuál es el horario de apertura?
-    a: Los horarios pueden cambiar según la estación y las vacaciones escolares. Consulte la web oficial de Cockington Green Gardens antes de ir.
+    a: Los jardines abren todos los días de 9:30am a 5pm, con último acceso a las 4:15pm. Cierran el 25 y el 26 de diciembre y también pueden cerrar en caso de condiciones meteorológicas extremas.
 ---
 
 ## Un pueblo que se contempla desde arriba
@@ -62,9 +62,9 @@ Algunas costumbres merecen la pena:
 
 Los datos de afluencia son muy fáciles de aprovechar. De lunes a viernes el parque está tranquilo todo el día, así que cualquier visita entre semana le garantiza espacio junto a las vallas y fotos despejadas.
 
-Los fines de semana la situación cambia. Procure visitarlo antes de las 10am o después de las 4pm un sábado o un domingo. Es la franja de mayor afluencia: las familias abarrotan los senderos, se forma cola en el tren y la gente se agolpa ante las maquetas más fotografiadas.
+Los fines de semana la situación cambia. Si va un sábado o un domingo, procure llegar entre las 9:30am y las 10am. La franja de mayor afluencia va de 10am a 4pm, cuando las familias abarrotan los senderos, se forma cola en el tren y la gente se agolpa ante las maquetas más fotografiadas.
 
-En fin de semana, el momento tranquilo suele llegar más avanzada la tarde, cerca de la hora de cierre. Consulte en la web oficial la hora de cierre de ese día antes de contar con una visita a última hora. Sería una pena conducir hasta allí y encontrarse la puerta cerrada a las 4:45pm.
+Los fines de semana, los senderos suelen despejarse a medida que se acerca la hora de cierre. El último acceso es a las 4:15pm todos los días, aunque quienes ya estén dentro pueden quedarse hasta las 5pm. Sería una pena conducir hasta allí y encontrarse la puerta cerrada a las 4:45pm.
 
 ## Cómo recorrer los jardines
 
@@ -82,4 +82,4 @@ Una vez completado el recorrido, la cafetería del recinto es el lugar natural p
 
 Si la cafetería está llena, en la vecina Gold Creek Village hay otros sitios para comer a los que se llega a pie. Combinar ambos resulta muy acertado: miniaturas por la mañana y, después, almuerzo y un paseo por el distrito.
 
-Antes de cualquier visita, consulte los horarios en la web oficial. Pueden variar según la estación y las vacaciones escolares, y es el único detalle que merece la pena confirmar antes de poner rumbo al norte.
+Los jardines abren todos los días de 9:30am a 5pm, excepto el 25 y el 26 de diciembre. También pueden cerrar en caso de condiciones meteorológicas extremas, así que, en esas circunstancias, consulte la web oficial antes de salir.

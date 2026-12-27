@@ -17,23 +17,14 @@ heroImage:
 place:
   id: ChIJD3vd1Jh8ezURbh0AuKzX0Ig
   name: Incheon Grand Park
-  address: '236 Munemi-ro, Namdong-gu, Incheon, South Korea'
+  address: 236 Munemi-ro, Namdong-gu, Incheon, South Korea
   rating: 4.5
   userRatingsTotal: 6787
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9858616721135377774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9858616721135377774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.459244
   lng: 126.75221970000001
   phone: +82 32-465-1525
-  openingHours:
-    - 'Monday: 6:00 AM – 10:00 PM'
-    - 'Tuesday: 6:00 AM – 10:00 PM'
-    - 'Wednesday: 6:00 AM – 10:00 PM'
-    - 'Thursday: 6:00 AM – 10:00 PM'
-    - 'Friday: 6:00 AM – 10:00 PM'
-    - 'Saturday: 6:00 AM – 10:00 PM'
-    - 'Sunday: 6:00 AM – 10:00 PM'
   busyness:
     updated: 2026-08-10T00:00:00.000Z
     weekdayQuiet:
@@ -56,14 +47,11 @@ place:
       - 17
       - 18
     venueId: ven_674930587a4b754130686252557a6538684a31647633444a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - incheon
   - park
-quickAnswer: >-
-  Incheon Grand Park is a big, hilly city park in Namdong-gu combining a free
-  zoo, a botanical garden, ponds and wide lawns — worth two to four hours. It's
-  open daily 6am–10pm and gets busy on weekends between 9am and 7pm, so aim for
-  a weekday morning or a weekend evening after 9pm for the calmest walk.
+quickAnswer: Incheon Grand Park is a big, hilly city park in Namdong-gu combining a free zoo, a botanical garden, ponds and wide lawns — worth two to four hours. It's open daily from 5am to 11pm in summer and from 5am to 10pm in winter. It gets busy on weekends between 9am and 7pm, so aim for a weekday morning or a weekend evening after 9pm for the calmest walk.
 faq:
   - q: How much does it cost to enter Incheon Grand Park and its zoo?
     a: The park itself is free, and the on-site zoo is also free to enter, which is unusual for a zoo of this size. Confirm current details before visiting since policies can change.
@@ -72,11 +60,11 @@ faq:
   - q: How do I get to Incheon Grand Park without a car?
     a: Take Incheon Subway Line 2 to Incheon Grand Park Station, which exits close to the main entrance. Taxis are also affordable from nearby Incheon neighborhoods.
   - q: How long should I plan to spend there?
-    a: Two hours covers a solid loop of the zoo and botanical garden. Half a day lets you add the hillside hiking trails and a full walk around the lake.
+    a: Two hours covers a solid loop of the zoo and botanical garden. The zoo, botanical garden and Future Environment Hall close on Mondays. Half a day lets you add the hillside hiking trails and a full walk around the lake.
   - q: Is it worth visiting outside spring and autumn?
     a: Yes, though spring blossoms and autumn foliage are the visual highlights. Summer is hot with limited shade, so mornings are best in July and August.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -87,7 +75,7 @@ It's not one attraction but several stitched together: a zoo, a botanical garden
 
 ## Getting there
 
-The park sits at 236 Munemi-ro in Namdong-gu, on the southeastern edge of Incheon. It's most easily reached via Incheon Grand Park Station on Incheon Subway Line 2, the station name gives it away, and it lets out close to the main entrance.
+The park sits at 236 Munemi-ro in Namdong-gu, on the southeastern edge of Incheon. It's most easily reached via Incheon Grand Park Station on Incheon Subway Line 2, which lets you out close to the main entrance.
 
 From central Incheon or Seoul, factor in a transfer if you're coming from further out on Line 1 or connecting from AREX. Taxis from nearby neighborhoods are cheap and simple if you're carrying kids or gear.
 
@@ -110,7 +98,7 @@ Give yourself two hours for a quick loop through the zoo and gardens, or half a 
 
 ## When to go
 
-The park is open every day from 6am to 10pm, so there's flexibility whether you're an early riser or a night walker. Spring blossoms and autumn foliage are the two seasonal high points. Plan around either if color is the point of your visit.
+The park is open every day from 5am to 11pm in summer and from 5am to 10pm in winter, so there's flexibility whether you're an early riser or a night walker. The zoo, botanical garden and Future Environment Hall close on Mondays. Spring blossoms and autumn foliage are the two seasonal high points. Plan around either if color is the point of your visit.
 
 Weekends between 9am and 7pm are the busiest stretch, with families and groups filling the main paths and picnic lawns. If you want the place closer to empty, aim for a weekday any time from 7am onward, or a weekend evening after 9pm when the crowds have mostly cleared out.
 
@@ -120,11 +108,11 @@ Summer afternoons get hot with little shade on the open lawns, so mornings are m
 
 This is a genuinely popular park, not a hidden find, so timing your visit matters more than finding a secret entrance.
 
-- Go on a weekday morning for the quietest experience, the zoo paths and garden walkways feel almost private before the weekend crowds arrive
+- Go on a Tuesday to Friday morning for the quietest experience at the zoo and botanical garden, when the paths feel almost private before the weekend crowds arrive
 - If you can only manage a weekend, arrive right after 9pm for a calmer, cooler evening stroll, though check the zoo and garden's own closing times since parts may shut earlier than the park gates
 - Bring your own water and snacks; there are food options inside, but it's cheaper to pack a picnic like most families do
 - Cash and card both work at any on-site vendors, but don't count on extensive food service. This is a park visit, not a restaurant outing
-- The biggest mistake visitors make is trying to "do" the whole park in one pass, pick the zoo, the garden, or the hiking trails as your focus rather than rushing all three
+- The biggest mistake visitors make is trying to "do" the whole park in one pass. Pick the zoo, the garden or the hiking trails as your focus rather than rushing all three
 - Wear proper shoes if you plan to touch the hillside trails; the lawns and main paths are stroller-friendly, but the wooded sections climb quickly
 
 ## Nearby

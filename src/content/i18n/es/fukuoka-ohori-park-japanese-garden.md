@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-ohori-park-japanese-garden
-srcHash: '8af8bbe4dffd'
+srcHash: 'de15601eaffc'
 title: 'Jardín Japonés de Ohori Park: Guía de viaje de Fukuoka (4,5★)'
-description: 'El Jardín Japonés de Ohori Park es un pequeño jardín amurallado de 0,5 hectáreas ubicado dentro del extenso Ohori Park de Fukuoka, en el distrito de Chuo, abierto de martes a domingo de 9:00 a 18:00 (cerrado los lunes). 4,5★ (1.353 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Japonés de Ohori Park es un pequeño jardín amurallado de 0,5 hectáreas ubicado dentro del extenso Ohori Park de Fukuoka, en el distrito de Chuo, abierto de martes a domingo de 9:00 a 18:00 (cerrado los lunes). Los fines de semana se llena entre las 10:00 y las 17:00, así que si visitas temprano por la mañana o a última hora de la tarde disfrutarás de un paseo mucho más tranquilo por los estanques y la casa de té. La entrada es económica y conviene reservar entre 30 y 45 minutos para el recorrido, más si te detienes a tomar matcha en la casa de té.
+description: 'El Jardín Japonés de Ohori Park es un pequeño jardín amurallado de 1,2 acres ubicado dentro del extenso Ohori Park de Fukuoka, en el distrito de Chuo. Abre de 9:00 a 18:00 de mayo a septiembre y hasta las 17:00 el resto del año. Por lo general, cierra los lunes. 4,5★ (1.353 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Japonés de Ohori Park es un pequeño jardín amurallado de 1,2 acres ubicado dentro del extenso Ohori Park de Fukuoka, en el distrito de Chuo. Abre de 9:00 a 18:00 de mayo a septiembre y hasta las 17:00 el resto del año. Por lo general, cierra los lunes. Los fines de semana se llena entre las 10:00 y las 17:00, así que si llegas a las 9:00 o, de mayo a septiembre, poco después de las 17:00, disfrutarás de un paseo mucho más tranquilo por los estanques y la casa de té. La entrada es económica y conviene reservar entre 30 y 45 minutos para el recorrido, más si te detienes a tomar matcha en la casa de té.
 faq:
   - q: ¿Cuál es el horario del Jardín Japonés de Ohori Park?
-    a: De martes a domingo, de 9:00 a 18:00. Permanece cerrado todos los lunes.
+    a: De mayo a septiembre, el jardín abre de 9:00 a 18:00 y la última entrada es a las 17:45. De octubre a abril, abre de 9:00 a 17:00 y la última entrada es a las 16:45. Cierra los lunes, o los martes si el lunes es festivo, y del 29 de diciembre al 3 de enero.
   - q: ¿Cuál es el mejor momento para visitarlo sin aglomeraciones?
     a: Las mañanas entre semana, poco después de la apertura a las 9:00, suelen ser las más tranquilas. Conviene evitar los fines de semana entre las 10:00 y las 17:00, cuando la afluencia de visitantes alcanza su punto máximo.
   - q: ¿Cómo se llega al jardín?
@@ -46,9 +46,9 @@ Si vienes desde el centro de Fukuoka o desde Tenjin, resulta fácil sumar esta v
 
 ## Cuándo ir
 
-El jardín permanece cerrado los lunes y abre de 9:00 a 18:00 el resto de la semana. Los fines de semana hay más afluencia entre las 10:00 y las 17:00, especialmente cuando los arces o las azaleas están en su mejor momento.
+El jardín abre de 9:00 a 18:00 de mayo a septiembre y de 9:00 a 17:00 de octubre a abril. La última entrada es 15 minutos antes del cierre. Cierra los lunes, o los martes si el lunes es festivo, y del 29 de diciembre al 3 de enero. Los fines de semana hay más afluencia entre las 10:00 y las 17:00, especialmente cuando los arces o las azaleas están en su mejor momento.
 
-Conviene llegar justo a las 9:00, a la apertura, o bien después de las 17:00 en los meses más cálidos, cuando todavía hay buena luz. Si el horario lo permite, las mañanas entre semana antes de las 10:00 son, de forma constante, el momento más tranquilo.
+Llega justo a las 9:00, a la apertura, o bien entre las 17:00 y las 17:45 de mayo a septiembre, cuando todavía hay buena luz. Si tu horario lo permite, la franja de 9:00 a 10:00 entre semana es siempre la más tranquila.
 
 ## Cómo visitarlo como un local
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: takamatsu-takamatsu-castle-park
-srcHash: '5adf1274a53a'
+srcHash: '8a3783996246'
 title: 'Parque del Castillo de Takamatsu: guía de viaje (4.0★)'
 description: 'Junto a la estación Kotoden Takamatsu-Chikko, en pleno centro de Takamatsu y a unos cinco minutos a pie de la estación JR de Takamatsu, se encuentra el Parque del Castillo de Takamatsu. 4.0★ (4,130 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Parque del Castillo de Takamatsu está en el centro de la ciudad, pegado a la estación Kotoden Takamatsu-Chikko y a unos cinco minutos a pie de la estación JR de Takamatsu. En él se conservan las murallas de piedra, las torretas y el foso de agua de mar de un castillo terminado en 1590. Abre todos los días a las 7 a. m., y las horas más tranquilas van de las 7 a. m. a las 9 a. m. Conviene evitar las tardes de fin de semana, porque hay mucha gente desde las 10 a. m. hasta el cierre.
+quickAnswer: El Parque del Castillo de Takamatsu está en el centro de la ciudad, pegado a la estación Kotoden Takamatsu-Chikko y a unos cinco minutos a pie de la estación JR de Takamatsu. En él se conservan las murallas de piedra, las torretas y el foso de agua de mar de un castillo terminado en 1590. La puerta oeste abre entre las 5:30 a. m. y las 7 a. m. según el mes, y la puerta este abre a las 7 a. m. de abril a septiembre y a las 8:30 a. m. de octubre a marzo. El parque cierra del 29 al 31 de diciembre. Las horas más tranquilas van de las 7 a. m. a las 9 a. m., así que, si quiere empezar temprano, entre por la puerta oeste. Conviene evitar las tardes de fin de semana, porque hay mucha gente desde las 10 a. m. hasta el cierre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque del Castillo de Takamatsu?
-    a: Tanto entre semana como en fin de semana, la franja más tranquila va de las 7 a. m. a las 9 a. m. Los fines de semana hay mucha afluencia desde las 10 a. m. hasta el cierre, así que, si quiere recorrer los senderos casi en solitario, llegue a la hora de apertura.
+    a: Tanto entre semana como en fin de semana, la franja más tranquila va de las 7 a. m. a las 9 a. m., así que, si llega a las 7 a. m., entre por la puerta oeste. Los fines de semana hay mucha afluencia desde las 10 a. m. hasta el cierre, así que, si quiere recorrer los senderos casi en solitario, llegue a la hora de apertura.
   - q: ¿Cómo se llega al Parque del Castillo de Takamatsu?
     a: La estación Kotoden Takamatsu-Chikko queda justo al lado de las murallas del parque. Tanto la estación JR de Takamatsu como la terminal de ferris de Sunport se encuentran a un corto paseo.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días de 7 a. m. a 5 p. m. El último acceso es anterior a la hora de cierre.
+    a: Depende de la puerta y del mes. La puerta oeste abre a las 5:30 a. m. de abril a septiembre, a las 6 a. m. en octubre, a las 6:30 a. m. en noviembre y marzo y a las 7 a. m. de diciembre a febrero. Cierra a las 5 p. m. de noviembre a enero, a las 5:30 p. m. en octubre y febrero, a las 6 p. m. en marzo, a las 6:30 p. m. en abril, mayo y septiembre y a las 7 p. m. de junio a agosto. La puerta este abre de 7 a. m. a 6 p. m. de abril a septiembre y de 8:30 a. m. a 5 p. m. de octubre a marzo. El parque cierra del 29 al 31 de diciembre de cada año. El último acceso es anterior a la hora de cierre.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: En aproximadamente una hora se puede rodear el foso y ver el Tenshudai, la base del antiguo torreón, además de las torretas. Si piensa entrar en Hiunkaku o dar de comer a los pargos, calcule algo más.
   - q: ¿Qué hay cerca?
@@ -56,11 +56,11 @@ Quienes desembarquen de un ferri procedente de Naoshima, Shodoshima u otras isla
 
 ## Una visita a primera hora
 
-Lo que distingue a este lugar es su temprana apertura: abre a las 7 a. m. todos los días, antes que muchos parques urbanos. Tanto entre semana como en fin de semana, las horas más tranquilas van de las 7 a. m. a las 9 a. m. A esa hora, los senderos que rodean el Tenshudai están casi vacíos y se puede pasear junto al foso sin ir esquivando grupos.
+Lo que distingue a este lugar es su temprana apertura. La puerta oeste abre entre las 5:30 a. m. y las 7 a. m. según el mes, antes que muchos parques urbanos. La puerta este abre a las 7 a. m. de abril a septiembre y a las 8:30 a. m. de octubre a marzo. El parque cierra del 29 al 31 de diciembre de cada año. Tanto entre semana como en fin de semana, las horas más tranquilas van de las 7 a. m. a las 9 a. m. A esa hora, los senderos que rodean el Tenshudai están casi vacíos y se puede pasear junto al foso sin ir esquivando grupos.
 
 Los fines de semana, en cambio, son otra historia. Desde las 10 a. m. hasta el cierre, el parque no se vacía: las familias se agolpan en los puntos donde se alimenta a los peces y los grupos organizados recorren las murallas. Procure no reservar el mediodía de un fin de semana para un paseo sin prisas. Si no tiene otra opción, vaya a la hora de apertura y habrá terminado antes de que llegue la multitud.
 
-La hora de cierre, a las 5 p. m. todos los días, pilla desprevenido a más de uno. La luz de última hora de la tarde sobre las torretas resulta tentadora, pero el último acceso es anterior al cierre, así que no lo deje para las 4:45.
+La hora de cierre varía según el mes y la puerta, entre las 5 p. m. y las 7 p. m. en la puerta oeste y entre las 5 p. m. y las 6 p. m. en la este. La luz de última hora de la tarde sobre las torretas resulta tentadora, pero el último acceso es anterior al cierre, así que no lo deje para las 4:45 p. m. los días en que la puerta que vaya a utilizar cierre a las 5 p. m.
 
 ## Pagar, alimentar a los peces y moverse como un habitual
 

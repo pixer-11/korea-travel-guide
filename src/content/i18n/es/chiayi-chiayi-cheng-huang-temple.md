@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: chiayi-chiayi-cheng-huang-temple
-srcHash: '8057e72843d3'
+srcHash: 'cc9e387b269c'
 title: 'Templo Cheng Huang de Chiayi: guía de viaje (4,7★)'
-description: 'El Templo Cheng Huang de Chiayi, santuario histórico reconocido a nivel nacional en Wufeng North Road, en el distrito East de la ciudad de Chiayi, abre todos los días de 7:00 a 21:00 y la entrada es gratuita. 4,7★ (2.959 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Templo Cheng Huang de Chiayi es un santuario histórico reconocido a nivel nacional, ubicado en Wufeng North Road, en el distrito East de la ciudad de Chiayi. Abre todos los días de 7:00 a 21:00 y la entrada es gratuita. El momento más tranquilo para visitarlo son las mañanas entre semana, de 7:00 a 9:00, mientras que los fines de semana se mantiene concurrido de 9:00 a 17:00. Conviene reservar entre 30 y 45 minutos, más si se quiere apreciar con calma las tallas.
+description: 'El Templo Cheng Huang de Chiayi, santuario histórico reconocido a nivel nacional en Wufeng North Road, en el distrito East de la ciudad de Chiayi, abre todos los días de 6:00 a 22:00 y la entrada es gratuita. 4,7★ (2.959 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Templo Cheng Huang de Chiayi es un santuario histórico reconocido a nivel nacional, ubicado en Wufeng North Road, en el distrito East de la ciudad de Chiayi. Abre todos los días de 6:00 a 22:00 y la entrada es gratuita. El momento más tranquilo para visitarlo son las mañanas entre semana, de 7:00 a 9:00, mientras que los fines de semana se mantiene concurrido de 9:00 a 17:00. Conviene reservar entre 30 y 45 minutos, más si se quiere apreciar con calma las tallas.
 faq:
   - q: ¿Cuál es el horario del Templo Cheng Huang de Chiayi?
-    a: Abre todos los días de 7:00 a 21:00, sin día de cierre semanal.
+    a: Abre todos los días de 6:00 a 22:00, sin día de cierre semanal.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas entre semana, de 7:00 a 9:00, son las más tranquilas. Los fines de semana se mantiene concurrido de aproximadamente 9:00 a 17:00, así que conviene visitar fuera de ese horario si se busca menos gente.
   - q: ¿Hay que pagar entrada?
@@ -41,7 +41,7 @@ Un recorrido rápido permite ver los salones principales en una visita bastante 
 
 ## Cuándo ir
 
-El templo abre todos los días de la semana, de 7:00 a 21:00, así que no hay un día que evitar por cierre. Las mañanas entre semana, de 7:00 a 9:00, son el momento más tranquilo, con muchos menos fieles y grupos turísticos circulando.
+El templo abre todos los días de la semana, de 6:00 a 22:00, así que no hay que preocuparse por ningún día de cierre. Las mañanas entre semana, de 7:00 a 9:00, son el momento más tranquilo, con muchos menos fieles y grupos turísticos circulando.
 
 Los fines de semana son otra historia: la afluencia crece de forma constante a partir de las 9:00 y se mantiene alta hasta aproximadamente las 17:00. Por eso, si busca fotografiar el altar o el cielorraso sin gente en el encuadre, lo mejor es una visita temprana en fin de semana o cualquier mañana entre semana. Al caer la tarde, después de la hora de la cena, la afluencia vuelve a bajar, y la iluminación teñida por el humo del incienso aporta aún más atmósfera.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: los-angeles-los-angeles-county-arboretum-botanic-garden
-srcHash: '1e9a19a80e67'
+srcHash: 'c1004bac9d31'
 title: 'Arboreto y Jardín Botánico del Condado de Los Ángeles: Guía de viaje'
 description: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". 4.8★ (5,710 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". Abre todos los días de 9am a 7pm; los fines de semana se llena entre las 10am y las 5pm, así que conviene ir un día de semana o llegar después de las 4pm para disfrutar de la luz con más calma. Reserva entre dos y tres horas para recorrer los terrenos con tranquilidad.
+quickAnswer: El Arboreto del Condado de LA en Arcadia (Arcadia) es un jardín botánico de 51 hectáreas con pavos reales que campan a sus anchas, una histórica cabaña estilo Reina Ana y una laguna que sirvió como escenario de "Fantasy Island". Abre todos los días de 9am a 5pm, excepto el día de Navidad, con último acceso a las 4:30pm. Los fines de semana se llena entre las 10am y las 5pm, así que, para una visita breve y más tranquila, llega a las 9am si vas en fin de semana o a las 4pm si vas entre semana. Reserva entre dos y tres horas para recorrer los terrenos con tranquilidad.
 faq:
   - q: ¿Cómo llego al Arboreto sin auto?
     a: Toma la Línea L (Dorada) del Metro hasta la estación Arcadia (Arcadia Station); desde ahí es una caminata de unos 10 minutos hasta la entrada.
   - q: ¿Cuánto tiempo debería planear pasar dentro?
     a: Dos a tres horas es realista si quieres ver la cabaña Reina Ana (Queen Anne Cottage), la laguna, el invernadero tropical y el santuario de aves sin apurarte.
   - q: ¿Cuándo hay menos gente?
-    a: Los días de semana entre las 4pm y las 7pm son los momentos más tranquilos. Los fines de semana, la ventana más calmada es de 6pm a 7pm, justo antes del cierre. Trata de evitar el horario de 10am a 5pm los sábados y domingos, cuando hay más movimiento.
+    a: Para una visita más tranquila, llega a las 4pm un día de semana. Los fines de semana, llega a las 9am, antes de que empiece a llenarse. El último acceso es a las 4:30pm y el jardín cierra a las 5pm. Trata de evitar el horario de 10am a 5pm los sábados y domingos, cuando hay más movimiento.
   - q: ¿Cómo son los pavos reales? ¿Puedo alimentarlos?
     a: 'Se mueven libremente por todo el terreno y son uno de los atractivos principales para la mayoría de los visitantes, pero son animales salvajes: no los alimentes ni los persigas.'
   - q: ¿Hay algo cerca que valga la pena combinar con la visita?
@@ -47,15 +47,15 @@ Lleva buen calzado. Los senderos son en su mayoría planos, pero se extienden m�
 
 ## Cuándo ir
 
-La afluencia aumenta de forma constante los fines de semana, con su punto máximo entre las 10am y las 5pm; esa es la franja que conviene evitar si buscas espacio para respirar cerca de la laguna o la cabaña. Las tardes de días de semana, especialmente de 4pm a 7pm, son notablemente más tranquilas. Los fines de semana, la última hora antes del cierre, de 6pm a 7pm, es la opción menos concurrida.
+La afluencia aumenta de forma constante los fines de semana, con su punto máximo entre las 10am y las 5pm; esa es la franja que conviene evitar si buscas espacio para respirar cerca de la laguna o la cabaña. Las tardes entre semana, especialmente a partir de las 4pm, son mucho más tranquilas. Los fines de semana, llega a las 9am, antes de que empiece a llenarse.
 
 La primavera trae la floración de jacarandas y camelias, mientras que la luz otoñal entre los robles es más suave y mejor para fotografías. Las tardes de pleno verano son calurosas con poco viento, así que las visitas matutinas funcionan mejor si tu plan es ir un fin de semana.
 
-El jardín abre todos los días de 9am a 7pm durante todo el año, aunque conviene confirmar los horarios cerca de festivos importantes antes de ir.
+El jardín abre todos los días de 9am a 5pm, excepto el día de Navidad, con último acceso a las 4:30pm.
 
 ## Cómo visitarlo como un local
 
-Como se trata de un jardín muy visitado y no de un secreto tranquilo, la estrategia inteligente es el momento elegido, no la discreción. Ve un día de semana por la tarde, después de las 4pm, si tu horario lo permite: las multitudes se reducen notablemente y los pavos reales tienden a moverse hacia lugares más abiertos y fotogénicos cuando disminuye el tráfico de visitantes.
+Como se trata de un jardín muy visitado y no de un secreto tranquilo, la estrategia inteligente es el momento elegido, no la discreción. Ve un día de semana a las 4pm si te basta con una hora para la visita. A esa hora hay mucha menos gente y, cuando disminuye el paso de visitantes, los pavos reales suelen pasearse por lugares más abiertos y fotogénicos.
 
 - La entrada se paga en la puerta; el pago con tarjeta es lo habitual, aunque conviene llevar algo de efectivo como respaldo.
 - No es necesario reservar con anticipación para la entrada general; las filas avanzan rápido fuera de los fines de semana festivos.

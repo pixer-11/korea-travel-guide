@@ -20,42 +20,34 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Food_in_March%C3%A9_Forville.jpg"
 place:
-  id: "ChIJhzuV_4uBzhIRYfOrwv9hRMM"
-  name: "Marché Forville"
-  address: "Rue du Marché Forville, 06400 Cannes, France"
+  id: ChIJhzuV_4uBzhIRYfOrwv9hRMM
+  name: Marché Forville
+  address: Rue du Marché Forville, 06400 Cannes, France
   rating: 4.4
   userRatingsTotal: 8391
-  googleMapsUrl: "https://maps.google.com/?cid=14070478886922875745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14070478886922875745&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.5521635
   lng: 7.0123368
-  openingHours:
-    - "Monday: 8:00 AM – 4:00 PM"
-    - "Tuesday: 8:00 AM – 12:30 PM"
-    - "Wednesday: 8:00 AM – 12:30 PM"
-    - "Thursday: 8:00 AM – 12:30 PM"
-    - "Friday: 8:00 AM – 12:30 PM"
-    - "Saturday: 8:00 AM – 1:30 PM"
-    - "Sunday: 8:00 AM – 1:30 PM"
   busyness:
-    updated: 2026-11-03
+    updated: 2026-11-03T00:00:00.000Z
     weekdayQuiet:
       - 8
-      - 13
     weekendBusy:
       - 10
       - 11
       - 12
-    venueId: "ven_4d4d5268397677724f66595249687a4275345f56757a684a496843"
+    venueId: ven_4d4d5268397677724f66595249687a4275345f56757a684a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "cannes"
   - "old quarter"
-quickAnswer: Marché Forville is Cannes' main covered food market, at the foot of Le Suquet a few minutes' walk from the Vieux Port, selling local produce, flowers, seafood and cheese. It opens at 8am daily and closes at 12:30pm Tuesday to Friday, 1:30pm at weekends and 4pm on Mondays. Weekdays it's quietest 8am–9am, so try not to arrive between 10am and 1pm at the weekend.
+quickAnswer: Marché Forville is Cannes' main covered food market, at the foot of Le Suquet a few minutes' walk from the Vieux Port, selling local produce, flowers, seafood and cheese. From 15 June to 15 September it opens daily from 8am to 1:30pm. The rest of the year it closes on Mondays and opens from 8am to 12:30pm Tuesday to Friday and from 8am to 1:30pm at weekends. Tuesday to Friday it's quietest from 8am to 9am, so try not to arrive between 10am and 1pm at the weekend.
 faq:
   - q: When is the quietest time to visit Marché Forville?
-    a: On weekdays it's quietest from 8am to 9am. On Mondays, the only day it's open in the afternoon, 1pm–2pm is also calm. At weekends, avoid 10am–1pm, when it's busiest.
+    a: Tuesday to Friday it's quietest from 8am to 9am. On Mondays the food stalls only trade from 15 June to 15 September. At weekends, avoid 10am–1pm, when it's busiest.
   - q: What are Marché Forville's opening hours?
-    a: It opens at 8am every day. It closes at 12:30pm Tuesday to Friday, 1:30pm on Saturday and Sunday, and 4pm on Monday. Hours can change, so check before you go.
+    a: From 15 June to 15 September the produce market opens daily from 8am to 1:30pm. From 16 September to 14 June it closes on Mondays and opens from 8am to 12:30pm Tuesday to Friday and from 8am to 1:30pm on Saturday and Sunday.
   - q: How do I get to Marché Forville from Cannes train station?
     a: Walk west through the town centre for roughly 10–15 minutes. The market is on Rue du Marché Forville, at the foot of Le Suquet, just above the Vieux Port.
   - q: How long should I spend there?
@@ -64,6 +56,7 @@ faq:
     a: Mostly local fruit, vegetables and flowers. You'll also find seafood, cheese, olives and herbs, which work well for a picnic by the harbour.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## Under the roof on Rue du Marché Forville
@@ -74,13 +67,13 @@ The produce and flowers are the main event. Around them you'll find fishmongers 
 
 ## Timing the morning
 
-Plan around lunch, because that's when the market packs up. At the moment it runs:
+Plan around lunch, because that's when the market packs up. From 15 June to 15 September the produce market opens daily from 8am to 1:30pm. The rest of the year it runs:
 
-- **Monday:** 8am–4pm
+- **Monday:** closed
 - **Tuesday–Friday:** 8am–12:30pm
 - **Saturday–Sunday:** 8am–1:30pm
 
-On weekdays it's calmest from 8am to 9am. Monday is the only day it stays open into the afternoon, and 1pm–2pm on a Monday is also quiet. Try not to arrive between 10am and 1pm at the weekend. That's when the aisles fill and the queues at the popular stalls stretch out.
+Tuesday to Friday it's calmest from 8am to 9am. From 15 June to 15 September you can also come on a Monday morning. Try not to arrive between 10am and 1pm at the weekend. That's when the aisles fill and the queues at the popular stalls stretch out.
 
 Sixty to ninety minutes is enough to walk every row, buy picnic supplies and get a coffee nearby. If you come late you'll find the stalls half empty and the best fish already sold, especially Tuesday to Friday.
 

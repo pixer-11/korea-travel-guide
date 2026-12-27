@@ -1,6 +1,6 @@
 ---
 title: 'The Roman Baths: Bath Travel Guide (4.6★)'
-description: The Roman Baths sit on Abbey Churchyard in central Bath, beside Bath Abbey and a short walk from Bath Spa station, and open daily 9am to 6pm. 4.6★ (40,841 reviews). What visitors say, hours, and tips.
+description: The Roman Baths sit on Abbey Churchyard in central Bath, beside Bath Abbey and a short walk from Bath Spa station, and usually open 9am to 6pm. 4.6★ (40,841 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Bath
 category: attraction
@@ -20,11 +20,10 @@ gallery: []
 place:
   id: ChIJtTDV3hOBcUgRTSLxFGi-Rg4
   name: The Roman Baths
-  address: 'Abbey Churchyard, Bath BA1 1LZ, UK'
+  address: Abbey Churchyard, Bath BA1 1LZ, UK
   rating: 4.6
   userRatingsTotal: 40841
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1028718919137960525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1028718919137960525&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.381071999999996
   lng: -2.359619
@@ -42,7 +41,6 @@ place:
     weekdayQuiet:
       - 9
       - 10
-      - 17
     weekendQuiet:
       - 9
     weekendBusy:
@@ -56,38 +54,21 @@ place:
 tags:
   - bath
   - top attraction
-quickAnswer: >-
-  The Roman Baths sit on Abbey Churchyard in central Bath, beside Bath Abbey and
-  a short walk from Bath Spa station, and open daily 9am to 6pm. Weekdays are
-  calm from 9am to 6pm, while weekends are only quiet from 9am to 10am, so avoid
-  11am to 5pm on Saturday and Sunday. Book a timed ticket online and allow about
-  two hours.
+quickAnswer: The Roman Baths sit on Abbey Churchyard in central Bath, beside Bath Abbey and a short walk from Bath Spa station, and usually open 9am to 6pm. Weekdays are calm from 9am until last admission at 5pm, while weekends are only quiet from 9am to 10am, so avoid 11am to 5pm on Saturday and Sunday. Book a timed ticket online and allow about two hours.
 faq:
   - q: When is the quietest time to visit the Roman Baths?
-    a: >-
-      Weekdays are calm through the whole day, 9am to 6pm. On weekends only 9am
-      to 10am is quiet; avoid 11am to 5pm on Saturday and Sunday, which is the
-      busiest stretch.
+    a: Weekdays are calm from 9am until last admission at 5pm. The baths normally close at 6pm and are closed on Christmas Day and Boxing Day. On weekends only 9am to 10am is quiet; avoid 11am to 5pm on Saturday and Sunday, which is the busiest stretch.
   - q: How long should I spend at the Roman Baths?
-    a: >-
-      Around two hours with the included audio guide. Allow longer if you listen
-      to every commentary track.
+    a: Around two hours with the included audio guide. Allow longer if you listen to every commentary track.
   - q: How do I get to the Roman Baths from Bath Spa station?
-    a: >-
-      Walk north for about ten minutes via Manvers Street and Stall Street to
-      Abbey Churchyard. The entrance faces Bath Abbey.
+    a: Walk north for about ten minutes via Manvers Street and Stall Street to Abbey Churchyard. The entrance faces Bath Abbey.
   - q: Can you swim in the Roman Baths?
-    a: >-
-      No. The water is untreated and must not be touched. You can taste treated
-      spa water at the end, or bathe at Thermae Bath Spa nearby, which draws on
-      the same thermal water.
+    a: No. The water is untreated and must not be touched. You can taste treated spa water at the end, or bathe at Thermae Bath Spa nearby, which draws on the same thermal water.
   - q: Do I need to book tickets in advance?
-    a: >-
-      Booking a timed slot online is strongly advised, especially on weekends.
-      Current prices and slots are on the official Roman Baths website.
+    a: Booking a timed slot online is strongly advised, especially on weekends. Current prices and slots are on the official Roman Baths website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-30'
+updatedDate: '2026-12-28'
 ---
 
 ## Steam over green water
@@ -110,9 +91,9 @@ An audio guide is included, with a separate children's track. At the end you can
 
 ## Timing your visit around the crowds
 
-This is one of the most visited sites in England, and weekends show it. On weekdays it stays comparatively calm across the full opening hours, 9am to 6pm. On weekends only 9am to 10am is quiet.
+This is one of the most visited sites in England, and weekends show it. On weekdays it stays comparatively calm from 9am until last admission at 5pm. On weekends only 9am to 10am is quiet.
 
-Try not to arrive between 11am and 5pm on a Saturday or Sunday. That is when the terrace fills and the narrow galleries around the temple slow to a shuffle. The site opens 9am to 6pm every day of the week. Last entry comes before closing, so check the official website for the current cut-off.
+Try not to arrive between 11am and 5pm on a Saturday or Sunday. That is when the terrace fills and the narrow galleries around the temple slow to a shuffle. The site normally opens daily from 9am to 6pm, with last admission at 5pm. It's closed on Christmas Day and Boxing Day.
 
 Two hours covers the route at a steady pace with the audio guide. Budget more if you listen to every track.
 

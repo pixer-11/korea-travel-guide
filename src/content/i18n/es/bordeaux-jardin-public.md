@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: bordeaux-jardin-public
-srcHash: '34f2ebc9650c'
+srcHash: '52a9708d6406'
 title: 'Jardin public: Guía de viaje de Burdeos (4,6★)'
-description: 'El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el extremo norte del barrio de Chartrons, abierto todos los días de 7:00 a 20:00. 4,6★ (14.726 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el extremo norte del barrio de Chartrons, abierto todos los días de 7:00 a 20:00. Se trata de un lugar muy visitado, así que las mañanas resultan más tranquilas que las tardes de fin de semana. Merece la pena acercarse por el lago, los senderos del arboreto y el museo de historia natural que alberga, y conviene reservar una hora o dos para la visita.
+description: 'El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el extremo norte del barrio de Chartrons, abierto todos los días desde las 7:00. 4,6★ (14.726 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardin public es el gran parque de estilo inglés de Burdeos, situado en el extremo norte del barrio de Chartrons, abierto todos los días desde las 7:00. En invierno cierra a las 18:00 y en verano llega a estar abierto hasta las 21:00. Se trata de un lugar muy visitado, así que las mañanas resultan más tranquilas que las tardes de fin de semana. Merece la pena acercarse por el lago, los senderos del arboreto y el museo de historia natural que alberga, y conviene reservar una hora o dos para la visita.
 faq:
   - q: ¿Cuál es el horario de apertura del Jardin public?
-    a: Abre todos los días de 7:00 a 20:00, sin variaciones según el día de la semana.
+    a: Abre todos los días a las 7:00. Cierra a las 18:00 de noviembre a mediados de febrero, a las 19:00 desde mediados de febrero hasta marzo y en octubre, a las 20:00 en abril, mayo y septiembre, y a las 21:00 de junio a agosto.
   - q: ¿Hay que pagar entrada?
     a: No, el parque es gratuito y de acceso libre, con varias entradas repartidas por su perímetro.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
-    a: Conviene ir justo a la apertura, sobre las 7:00, o después de las 18:00 entre semana. Las tardes de fin de semana son cuando más gente se concentra.
+    a: Conviene ir justo a la apertura, sobre las 7:00, o, fuera del invierno, después de las 18:00 entre semana. Las tardes de fin de semana son cuando más gente se concentra.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Con una hora se puede recorrer el lago y el arboreto; si además se visita el museo de historia natural, conviene sumar entre 45 minutos y una hora más.
   - q: ¿Qué hay cerca para comer o ver otros lugares de interés?
@@ -42,6 +42,6 @@ El Jardin public es uno de los espacios verdes más visitados de Burdeos, por lo
 
 Los vecinos lo usan a esa hora como circuito para correr o pasear al perro antes de ir a trabajar, más que como lugar de descanso. Las bicicletas y los patinetes son habituales en los caminos principales de grava, así que quien busque tranquilidad en lugar de tránsito constante hará bien en mantenerse en los céspedes exteriores.
 
-Las mañanas entre semana y las primeras horas de la tarde después de las 18:00 son notablemente más tranquilas que el tramo que va del mediodía a la tarde durante el fin de semana. No hay taquilla ni verja, así que basta con entrar y salir por cualquiera de las diversas entradas que el parque tiene desde la calle.
+Las mañanas entre semana son notablemente más tranquilas que el periodo que va del mediodía a última hora de la tarde los fines de semana. Lo mismo ocurre entre semana después de las 18:00, salvo en invierno, cuando el parque cierra a las 18:00. No hay taquilla ni verja, así que basta con entrar y salir por cualquiera de las diversas entradas que el parque tiene desde la calle.
 
 Conviene llevar una baguette y queso para comer sobre el césped, ya que el parque en sí no cuenta con puestos de comida propios. Las calles cercanas de Chartrons ofrecen panaderías y bares de vinos para quienes prefieran comer antes o después de la visita.

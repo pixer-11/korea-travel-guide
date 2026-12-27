@@ -1,6 +1,6 @@
 ---
 title: 'Jardin public: Bordeaux Travel Guide (4.6★)'
-description: Jardin public is Bordeaux's grand English-style park at the northern edge of the Chartrons district, open daily 7am–8pm. 4.6★ (14,726 reviews). What visitors say, hours, and tips.
+description: Jardin public is Bordeaux's grand English-style park at the northern edge of the Chartrons district, open daily from 7am. 4.6★ (14,726 reviews). What visitors say, hours, and tips.
 country: France
 region: Bordeaux
 category: attraction
@@ -25,52 +25,32 @@ gallery:
 place:
   id: ChIJ8e10Wd8nVQ0RrFcYO9RxtnQ
   name: Jardin public
-  address: 'Rue du Jardin public, 33000 Bordeaux, France'
+  address: Rue du Jardin public, 33000 Bordeaux, France
   rating: 4.6
   userRatingsTotal: 14726
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8410034510499436460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8410034510499436460&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 44.849536
   lng: -0.5800812
-  openingHours:
-    - 'Monday: 7:00 AM – 8:00 PM'
-    - 'Tuesday: 7:00 AM – 8:00 PM'
-    - 'Wednesday: 7:00 AM – 8:00 PM'
-    - 'Thursday: 7:00 AM – 8:00 PM'
-    - 'Friday: 7:00 AM – 8:00 PM'
-    - 'Saturday: 7:00 AM – 8:00 PM'
-    - 'Sunday: 7:00 AM – 8:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - bordeaux
   - park
-quickAnswer: >-
-  Jardin public is Bordeaux's grand English-style park at the northern edge of
-  the Chartrons district, open daily 7am–8pm. It's a well-visited spot, so
-  mornings are calmer than weekend afternoons. Come for the lake, the arboretum
-  paths, and the natural history museum on site, and plan on an hour or two.
+quickAnswer: Jardin public is Bordeaux's grand English-style park at the northern edge of the Chartrons district, open daily from 7am. It closes at 6pm in winter and as late as 9pm in summer. It's a well-visited spot, so mornings are calmer than weekend afternoons. Come for the lake, the arboretum paths, and the natural history museum on site, and plan on an hour or two.
 faq:
   - q: What are the opening hours for Jardin public?
-    a: 'It''s open daily, 7:00 AM to 8:00 PM, with no variation by day of the week.'
+    a: It opens daily at 7am. It closes at 6pm from November to mid-February, 7pm from mid-February to March and in October, 8pm in April, May and September, and 9pm from June to August.
   - q: Is there an entrance fee?
-    a: >-
-      No, the park is free and open, with several street entrances around its
-      perimeter.
+    a: No, the park is free and open, with several street entrances around its perimeter.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go right at opening, around 7am, or after 6pm on weekdays. Weekend
-      afternoons draw the biggest crowds.
+    a: Go right at opening, around 7am, or after 6pm on weekdays outside winter. Weekend afternoons draw the biggest crowds.
   - q: How long should I plan to spend there?
-    a: >-
-      An hour covers the lake and arboretum walk; add 45 minutes to an hour if
-      you visit the natural history museum too.
+    a: An hour covers the lake and arboretum walk; add 45 minutes to an hour if you visit the natural history museum too.
   - q: What's nearby if I want food or other sights?
-    a: >-
-      The park borders the Chartrons district, known for antique shops, bakeries
-      and wine bars, an easy walk from any of the park's entrances.
+    a: The park borders the Chartrons district, known for antique shops, bakeries and wine bars, an easy walk from any of the park's entrances.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2026-12-28'
 ---
 
 Bordeaux laid out this park in 1746 as a formal French garden, then remade it in the 1850s in the English landscape style that survives today: curving gravel paths, a lake with a small island, and lawns instead of parterres. That history is why it feels less like a square and more like a countryside estate dropped into the city.
@@ -97,6 +77,6 @@ Jardin public is one of Bordeaux's most-visited green spaces, so it never feels 
 
 Locals treat it as a running and dog-walking loop before work, not a lounging spot at that hour. Bikes and scooters are common on the main gravel paths, so keep to the outer lawns if you want stillness rather than through-traffic.
 
-Weekday mornings and early evenings after 6pm are noticeably calmer than the midday-to-late-afternoon weekend stretch. There's no ticket or gate, so you can simply walk in and out any of the park's several street entrances.
+Weekday mornings are noticeably calmer than the midday-to-late-afternoon weekend stretch, and so are weekday evenings after 6pm, except in winter, when the park closes at 6pm. There's no ticket or gate, so you can simply walk in and out any of the park's several street entrances.
 
 Pack a baguette and cheese for the grass rather than expecting food stalls inside, since the park itself has no dedicated dining. Nearby Chartrons streets have bakeries and wine bars if you'd rather eat before or after.

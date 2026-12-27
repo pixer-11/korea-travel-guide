@@ -30,14 +30,6 @@ place:
   lat: 34.350315699999996
   lng: 134.0516188
   phone: +81 87-851-1521
-  openingHours:
-    - "Monday: 7:00 AM – 5:00 PM"
-    - "Tuesday: 7:00 AM – 5:00 PM"
-    - "Wednesday: 7:00 AM – 5:00 PM"
-    - "Thursday: 7:00 AM – 5:00 PM"
-    - "Friday: 7:00 AM – 5:00 PM"
-    - "Saturday: 7:00 AM – 5:00 PM"
-    - "Sunday: 7:00 AM – 5:00 PM"
   busyness:
     updated: 2026-10-10T00:00:00.000Z
     weekdayQuiet:
@@ -55,23 +47,25 @@ place:
       - 15
       - 16
     venueId: ven_34424f766c525158376c4e52557a5572665943566d334b4a496843
+  hoursOmitted: Hours vary by month and gate, see the guide
 tags:
   - takamatsu
   - old quarter
-quickAnswer: Takamatsu Castle Park sits beside Kotoden Takamatsu-Chikko Station in central Takamatsu, about a five-minute walk from JR Takamatsu Station. It holds the stone walls, turrets and seawater moat of a castle completed in 1590. Gates open at 7am every day, and it's quietest from 7am to 9am. Avoid weekend afternoons, which stay busy from 10am until closing.
+quickAnswer: Takamatsu Castle Park sits beside Kotoden Takamatsu-Chikko Station in central Takamatsu, about a five-minute walk from JR Takamatsu Station. It holds the stone walls, turrets and seawater moat of a castle completed in 1590. The west gate opens between 5:30am and 7am depending on the month, and the east gate at 7am from April to September or 8:30am from October to March. The park closes from 29 to 31 December. It's quietest from 7am to 9am, so use the west gate for an early start. Avoid weekend afternoons, which stay busy from 10am until closing.
 faq:
   - q: When is the quietest time to visit Takamatsu Castle Park?
-    a: It's quietest from 7am to 9am on both weekdays and weekends. On weekends it stays busy from 10am until closing, so arrive at opening if you want the paths to yourself.
+    a: It's quietest from 7am to 9am on both weekdays and weekends, so use the west gate if you're arriving at 7am. On weekends it stays busy from 10am until closing, so arrive at opening if you want the paths to yourself.
   - q: How do I get to Takamatsu Castle Park?
     a: Kotoden Takamatsu-Chikko Station is right next to the park walls. JR Takamatsu Station and the Sunport ferry terminal are each a short walk away.
   - q: What are the opening hours?
-    a: The gates open at 7am and close at 5pm every day. Last entry comes before closing.
+    a: It depends on the gate and the month. The west gate opens at 5:30am from April to September, 6am in October, 6:30am in November and March, and 7am from December to February. It closes at 5pm from November to January, 5:30pm in October and February, 6pm in March, 6:30pm in April, May and September, and 7pm from June to August. The east gate opens from 7am to 6pm from April to September and from 8:30am to 5pm from October to March. The park closes from 29 to 31 December each year. Last entry comes before closing.
   - q: How long should I spend there?
     a: About an hour covers a loop of the moat, the Tenshudai keep base and the turrets. Allow longer if you go inside Hiunkaku or feed the sea bream.
   - q: What's nearby?
     a: Ritsurin Garden is a short train ride away, the Sanuki udon shops in the city's covered arcades are close by, and ferries to Naoshima and Shodoshima leave from the nearby port.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 Takamatsu Castle sits right on the water. The moat is filled from the Seto Inland Sea, so it rises and falls with the tide, and sea bream swim in it. The Kotoden trains rattle past one edge of the walls, and the ferry terminal for Naoshima is a short walk from the other. Few castle sites in Japan sit this close to a working city.
@@ -112,11 +106,11 @@ If you arrive by ferry from Naoshima, Shodoshima or the other islands, the Sunpo
 
 ## Timing an early visit
 
-The early opening hour is what sets this place apart. The gates open at 7am every day, earlier than many city parks. It's quietest between 7am and 9am on both weekdays and weekends. At that hour the paths around the Tenshudai are mostly empty, and you can walk the moat edge without weaving around groups.
+The early opening hour is what sets this place apart. The west gate opens between 5:30am and 7am depending on the month, earlier than many city parks. The east gate opens at 7am from April to September and at 8:30am from October to March. The park closes from 29 to 31 December each year. It's quietest between 7am and 9am on both weekdays and weekends. At that hour the paths around the Tenshudai are mostly empty, and you can walk the moat edge without weaving around groups.
 
 Weekends are a different story. From 10am right through to closing, the park stays busy, with families at the fish-feeding spots and tour groups on the ramparts. Try not to plan a slow weekend wander for the middle of the day. If a weekend is your only option, go at opening and you'll be done before the crowds build.
 
-Closing time, at 5pm every day, catches people out. Late-afternoon light on the turrets looks tempting, but last entry comes before closing, so don't leave it until 4:45.
+Closing times vary by month and gate, from 5pm to 7pm at the west gate and from 5pm to 6pm at the east gate. Late-afternoon light on the turrets looks tempting, but last entry comes before closing, so don't leave it until 4:45pm on days when your gate closes at 5pm.
 
 ## Paying, feeding and moving like the regulars
 
@@ -126,12 +120,12 @@ Most locals treat the castle park as a place to walk through, not a place to see
 - **Feed the fish only with the food sold inside.** Bread and snacks foul the seawater moat, and staff do notice.
 - **Take your shoes off** if you go inside Hiunkaku. Expect slippers or bare floors in the tatami rooms, and keep voices down in the rooms.
 - **Stay on the marked paths on the ramparts.** The old stone edges have no railings in places.
-- **Keep your rubbish with you.** Like most Japanese parks, there are few bins, so carry it out to the station.
+- **Keep your rubbish with you.** Like most Japanese parks, this one has few bins, so carry your rubbish out to the station.
 
 Signs at the main points have English, but the turret names are often written only in Japanese. It helps to know that *yagura* means turret and *tenshu* means keep.
 
 ## Pairing it with the rest of Takamatsu
 
-The castle fits neatly into a day in the city. Ritsurin Garden, one of Japan's most celebrated stroll gardens, is a short Kotoden or JR ride away near Ritsurin-koen Station. It also built up under the same Matsudaira lords, which makes it a natural second stop.
+The castle fits neatly into a day in the city. Ritsurin Garden, one of Japan's most celebrated stroll gardens, is a short Kotoden or JR ride away near Ritsurin-koen Station. It was also developed under the same Matsudaira lords, which makes it a natural second stop.
 
 The shopping arcades running south from the station area are Takamatsu's covered high streets. They're the easiest place to find a bowl of Sanuki udon, the thick, chewy noodle Kagawa is famous for. For the island ferries, the port is close enough that you can walk from the castle walls to your boat.

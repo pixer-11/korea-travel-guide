@@ -53,10 +53,10 @@ place:
 tags:
   - canberra
   - hidden gem
-quickAnswer: Cockington Green Gardens is a long-running miniature village and landscaped park at 11 Gold Creek Rd in Nicholls, Canberra's northern Gold Creek precinct. Allow one and a half to two hours to see the model buildings, the gardens and the cafe. For the calmest visit, go on a weekday, when it stays quiet from 9:30am to 5pm, and skip weekends between 10am and 4pm, when the crowds are at their peak.
+quickAnswer: Cockington Green Gardens is a long-running miniature village and landscaped park at 11 Gold Creek Rd in Nicholls, Canberra's northern Gold Creek precinct. Allow one and a half to two hours to see the model buildings, the gardens and the cafe. For the calmest visit, go on a weekday morning from 9:30am, and skip weekends between 10am and 4pm, when the crowds are at their peak.
 faq:
   - q: When is the quietest time to visit Cockington Green Gardens?
-    a: Weekdays are quiet all day, from 9:30am to 5pm. On weekends the quietest window is 4:30pm to 5pm, and 10am to 4pm is the busiest stretch to avoid. Check the official website for closing times before planning a late weekend visit.
+    a: Weekdays are quiet all day, but arrive by 3pm if you want the full two hours before the gardens close at 5pm. On weekends, arrive between 9:30am and 10am to avoid the busiest stretch from 10am to 4pm.
   - q: How do I get to Cockington Green Gardens?
     a: It's at 11 Gold Creek Rd, Nicholls, in Canberra's Gold Creek precinct, about 20 minutes' drive north of Civic via the Barton Highway or Gungahlin Drive. Buses serve the Gungahlin area, but check the Transport Canberra journey planner for current routes.
   - q: How long should I spend there?
@@ -64,9 +64,10 @@ faq:
   - q: What else is nearby?
     a: The National Dinosaur Museum, Canberra Reptile Zoo and Gold Creek Village are all in the same precinct, so you can easily combine them into a half-day outing.
   - q: What are the opening hours?
-    a: Opening hours can change with the seasons and school holidays. Check the official Cockington Green Gardens website before you go.
+    a: The gardens open daily from 9:30am to 5pm, with last admission at 4:15pm. They close on 25 and 26 December and may also close in extreme weather.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 ## A village you look down on
 
@@ -112,9 +113,9 @@ A few habits pay off here:
 
 The crowd data here is easy to act on. On weekdays the park is quiet all day, so any weekday visit gets you room at the fences and clear photos.
 
-Weekends are different. Try to visit before 10am or after 4pm on a Saturday or Sunday. That's the busy window, with families packing the paths, a queue at the train and people crowding the most photographed models.
+Weekends are different. Try to arrive between 9:30am and 10am on a Saturday or Sunday. The busy stretch runs from 10am to 4pm, with families packing the paths, a queue at the train and people crowding the most photographed models.
 
-On a weekend, the quiet window tends to be later in the afternoon, closer to closing time. Check the official website for the day's closing time before you rely on a late visit. Arriving at 4:45pm to find the gate shut would waste the drive.
+On a weekend, the paths tend to quieten down closer to closing time. Last admission is at 4:15pm every day, though visitors already inside can stay until 5pm. Arriving at 4:45pm to find the gate shut would waste the drive.
 
 ## Moving through the gardens
 
@@ -132,4 +133,4 @@ The on-site cafe is the natural place to stop once you've done the loop. It's a 
 
 If the cafe is busy, Gold Creek Village next door has other places to eat within walking distance. Combining the two works well: miniatures in the morning, then lunch and a look around the precinct.
 
-Check opening times on the official website before any visit. The park's hours can shift with the seasons and school holidays, and that's the one detail worth confirming before you set off north.
+The gardens open daily from 9:30am to 5pm except on 25 and 26 December. Extreme weather can also close the gardens, so check the official website before setting off in those conditions.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buenos-aires-jardin-botanico-carlos-thays
-srcHash: '29a1d2195ae7'
+srcHash: 'c40fc83717c7'
 title: 'Jardín Botánico Carlos Thays: guía de viaje de Buenos Aires'
 description: 'El Jardín Botánico Carlos Thays está en Av. Santa Fe 3957, en Palermo (Buenos Aires), a pasos de la estación Plaza Italia de la línea D del Subte. Los fines de semana, la franja más tranquila va de 10am a 11am y la de mayor afluencia, de 2pm a 6pm. 4.6★ (67,059 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Botánico Carlos Thays está en Av. Santa Fe 3957, en Palermo (Buenos Aires), a pasos de la estación Plaza Italia de la línea D del Subte. Los fines de semana, la franja más tranquila va de 10am a 11am y la de mayor afluencia, de 2pm a 6pm. Cierra los lunes. Abre a las 8am de martes a viernes y a las 9:30am los sábados y domingos.
+quickAnswer: El Jardín Botánico Carlos Thays está en Av. Santa Fe 3957, en Palermo (Buenos Aires), a pasos de la estación Plaza Italia de la línea D del Subte. Los fines de semana, la franja más tranquila va de 10am a 11am y la de mayor afluencia, de 2pm a 6pm. Cierra los lunes. Abre a las 8am de martes a viernes y a las 9:30am los fines de semana y feriados. Cierra a las 7pm del 22 de septiembre al 21 de marzo y a las 6pm del 22 de marzo al 21 de septiembre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico Carlos Thays?
     a: Los fines de semana, la franja más tranquila va de 10am a 11am. Evite los sábados y domingos de 2pm a 6pm, cuando hay más gente.
   - q: ¿El jardín botánico abre los lunes?
-    a: No, los lunes está cerrado. Abre de 8am a 6pm de martes a viernes y de 9:30am a 6pm los fines de semana. Como el horario puede variar según la temporada y en los feriados, consulte antes el sitio oficial de la Ciudad.
+    a: No, los lunes está cerrado. Abre a las 8am de martes a viernes y a las 9:30am los fines de semana y feriados. Cierra a las 7pm del 22 de septiembre al 21 de marzo y a las 6pm del 22 de marzo al 21 de septiembre, con último ingreso media hora antes del cierre. También permanece cerrado el 1 de enero, el 1 de mayo, el 21 de septiembre, el Día del Empleado Municipal y el 25 de diciembre.
   - q: ¿Cómo se llega en Subte?
     a: Tome la línea D hasta Plaza Italia. La entrada principal está en Av. Santa Fe 3957, a una breve caminata de las bocas de la estación sobre Santa Fe.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -48,9 +48,9 @@ El jardín encaja muy bien dentro de un paseo más largo por Palermo:
 
 ## Horarios y momentos de mayor afluencia
 
-Los lunes el jardín permanece cerrado, así que no deje la visita para el último día de un fin de semana largo que termine en lunes. Abre de 8am a 6pm de martes a viernes, y de 9:30am a 6pm los sábados y domingos.
+Los lunes el jardín permanece cerrado, así que no deje la visita para el último día de un fin de semana largo que termine en lunes. Abre a las 8am de martes a viernes y a las 9:30am los fines de semana y feriados. Del 22 de septiembre al 21 de marzo cierra a las 7pm, con último ingreso a las 6:30pm. Del 22 de marzo al 21 de septiembre cierra a las 6pm, con último ingreso a las 5:30pm.
 
-Como ocurre en la mayoría de los parques y jardines, el horario puede variar según la época del año y en los días feriados. Antes de ir, consulte el calendario del mes en el sitio oficial de la Ciudad de Buenos Aires.
+El jardín también permanece cerrado el 1 de enero, el 1 de mayo, el 21 de septiembre, el Día del Empleado Municipal y el 25 de diciembre. También puede cerrar por vientos fuertes, lluvia o llovizna persistente.
 
 Los fines de semana, lo ideal es llegar entre las 10am y las 11am, la franja más tranquila. Procure no aparecer entre las 2pm y las 6pm del sábado o el domingo: a esas horas las familias y los cochecitos ocupan los senderos principales y el invernadero se llena. Las mañanas de los días laborables también suelen ser más tranquilas, ya que la afluencia de visitantes sigue el ritmo laboral de la ciudad y no el clima.
 

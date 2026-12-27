@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kenting-kenting-national-park
-srcHash: '462d1c4f3737'
+srcHash: 'eefef64503a5'
 title: 'Parque Nacional de Kenting: Guía de viaje (4.5★)'
 description: 'El Parque Nacional de Kenting se extiende por la punta sur de Taiwán, combinando costa de arrecifes de coral, bosque tropical y altiplanos herbosos: planea un día completo con tu propia scooter o coche para recorrer los puntos destacados. 4.5★ (22,074 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Parque Nacional de Kenting se extiende por la punta sur de Taiwán, combinando costa de arrecifes de coral, bosque tropical y altiplanos herbosos: planea un día completo con tu propia scooter o coche para recorrer los puntos destacados. El centro de visitantes y algunos sitios de interés abren de 9am a 5pm y cierran los lunes, así que organiza tu ruta en torno a eso. Ve un día de semana por la mañana para evitar los autobuses turísticos y las multitudes en la playa que aumentan hacia el mediodía.'
+quickAnswer: 'El Parque Nacional de Kenting se extiende por la punta sur de Taiwán, combinando costa de arrecifes de coral, bosque tropical y altiplanos herbosos: planea un día completo con tu propia scooter o coche para recorrer los puntos destacados. El centro de visitantes abre de 9am a 5pm y cierra los lunes, mientras que el Parque de Eluanbi abre más temprano, a las 6:30am en verano y a las 7am en invierno. Organiza tu ruta teniendo en cuenta estos horarios. Ve un día de semana por la mañana para evitar los autobuses turísticos y las multitudes en la playa que aumentan hacia el mediodía.'
 faq:
   - q: ¿Cómo llego al Parque Nacional de Kenting sin coche?
     a: 'Toma el autobús Kenting Express directamente desde la estación de trenes de alta velocidad (High Speed Rail) de Kaohsiung o desde el aeropuerto: llega directo al pueblo de Kenting en unas dos horas. Dentro del parque, una scooter de alquiler es mucho más práctica que los autobuses locales.'
   - q: ¿Cuánto tiempo debo reservar para una visita?
     a: Un día completo te permite cubrir tres o cuatro sitios principales, digamos Eluanbi, el Parque Natural de Sheding y una playa, sin apurarte. Intentar verlo todo en un solo día significa pasar mucho tiempo desplazándote entre paradas.
   - q: ¿Cuándo hay menos gente en el Parque Nacional de Kenting?
-    a: Las mañanas de días de semana, justo a la apertura de las 9am, son consistentemente las más tranquilas. Evita los fines de semana y los días festivos taiwaneses, cuando la carretera costera y las playas principales se llenan de grupos turísticos a media mañana.
+    a: Las mañanas entre semana son siempre las más tranquilas. Evita los fines de semana y los días festivos taiwaneses, cuando la carretera costera y las playas principales se llenan de grupos turísticos a media mañana.
   - q: ¿Hay un solo boleto para todo el parque nacional?
     a: 'No: atracciones como el Parque Eluanbi, el Parque Longpan y el Área Recreativa Forestal cobran cada una su propia entrada de bajo costo, generalmente pagadera en efectivo en el sitio.'
   - q: ¿Qué hay cerca si quiero extender el viaje?
@@ -52,7 +52,7 @@ Ninguna de las dos playas está vacía en un fin de semana soleado. Si quieres a
 
 ## Cuándo ir
 
-Las instalaciones para visitantes del parque funcionan de 9am a 5pm, de martes a domingo, y cierran los lunes; verifica esto antes de planear una visita temprano por la mañana o un lunes a cualquier sitio con personal o sala de exposiciones.
+El centro de visitantes del parque abre de 9am a 5pm, de martes a domingo, y cierra los lunes. El Parque de Eluanbi tiene un horario más amplio, de 6:30am a 6:30pm en verano y de 7am a 5:30pm en invierno.
 
 En cuanto al clima, la primavera y el otoño traen las temperaturas más agradables para caminar; el verano es caluroso y húmedo, pero también es la temporada alta de playa, con riesgo de tifones de julio a septiembre. El invierno trae el fuerte "viento de Kenting" que recorre los pastizales, algo que en realidad prefieren los parapentistas.
 
@@ -60,7 +60,7 @@ Como esta es una de las atracciones naturales más visitadas de Taiwán, espera 
 
 ## Cómo visitarlo como un local
 
-Llega a Eluanbi o Sheding justo después de la apertura a las 9am; los grupos turísticos suelen llegar a la carretera costera hacia las 10:30am y no se dispersan hasta última hora de la tarde. Los fines de semana y los días festivos nacionales taiwaneses son notablemente peores que los días de semana; si tu viaje es flexible, cámbialo a un martes o miércoles.
+Llega a Eluanbi o Sheding a primera hora de la mañana, porque los grupos turísticos suelen llegar a la carretera costera hacia las 10:30am y no se dispersan hasta última hora de la tarde. Los fines de semana y los días festivos nacionales taiwaneses son notablemente peores que los días de semana; si tu viaje es flexible, cámbialo a un martes o miércoles.
 
 Paga el estacionamiento y las entradas en cada sitio en efectivo; los billetes pequeños de NT son lo más práctico, ya que algunos estacionamientos y puestos de comida no aceptan tarjetas. No existe un único "boleto de parque nacional"; cada área de atracción (Eluanbi, Longpan, el Área Recreativa Forestal) cobra su propia entrada de bajo costo por separado.
 

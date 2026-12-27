@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paju-heyri-art-village
-srcHash: '52e2ae3e9ac0'
+srcHash: '32fbd7b3b769'
 title: Heyri Art Village en Paju
 description: Heyri Art Village es un distrito cultural construido desde cero en Paju, a unos 40–50 minutos al norte del centro de Seúl, repleto de pequeños museos, galerías y librerías.
 quickAnswer: Heyri Art Village es un distrito cultural construido desde cero en Paju, a unos 40–50 minutos al norte del centro de Seúl, repleto de pequeños museos, galerías, librerías y edificios de autor pensados para recorrerse a pie en unas 3–4 horas. Combina bien con una visita a la cercana Paju Book City o a la zona de Imjingak/DMZ, ya que las tres se encuentran a lo largo de la misma carretera al norte de Seúl. Ve una mañana entre semana si quieres encontrar los callejones tranquilos, y comprueba qué galerías están abiertas antes de ir, ya que algunos espacios más pequeños rotan sus exposiciones o cierran los lunes.
@@ -28,7 +28,7 @@ Es un escape favorito de medio día para viajeros con sensibilidad por el diseñ
 
 ## Cómo llegar
 
-Heyri se encuentra en Tanhyeon-myeon, Paju, a unos 30–35 km al noroeste de Seúl, sobre el mismo corredor que lleva hacia Imjingak y la zona fronteriza de la DMZ. No hay ninguna estación de metro directamente en el pueblo, así que la mayoría de los visitantes combina dos tramos:
+Heyri se encuentra en Tanhyeon-myeon, Paju, a unos 30–35 km al noroeste de Seúl, sobre el mismo corredor que lleva hacia Imjingak y la zona fronteriza de la DMZ. No hay ninguna estación de metro en el pueblo, pero tienes varias opciones para llegar:
 
 - **Combinación de autobús y metro:** toma la Línea 3 del metro de Seúl hasta la estación de Daegok (Daegok Station) y luego haz transbordo a un autobús local (las rutas 021, 058 u otras similares que sirven Tanhyeon/Heyri); el trayecto desde Daegok dura unos 20–30 minutos según el tráfico.
 - **Autobús directo desde Seúl:** hay autobuses interurbanos o exprés que salen desde las zonas de Hapjeong o Sinchon hacia la parada de Tanhyeon/Heyri en Paju; comprueba los horarios vigentes, ya que las rutas se ajustan periódicamente.
@@ -48,7 +48,7 @@ Reserva al menos 3–4 horas para recorrer bien el pueblo; es más grande y mont
 
 ## Cuándo ir
 
-La primavera (abril–mayo) y el otoño (finales de septiembre–noviembre) son las estaciones más agradables, con temperaturas templadas para caminar al aire libre entre los edificios. Las mañanas entre semana son notablemente más tranquilas que los fines de semana, cuando llegan en mayor número excursionistas de Seúl y grupos escolares. Las visitas en invierno son viables, pero varios espacios exteriores se ven desnudos, y algunas galerías independientes más pequeñas reducen su horario o cierran por temporada; confírmalo antes de hacer un viaje especial en enero o febrero.
+La primavera (abril–mayo) y el otoño (finales de septiembre–noviembre) son las estaciones más agradables, con temperaturas templadas para caminar al aire libre entre los edificios. Las mañanas entre semana son notablemente más tranquilas que los fines de semana, cuando llegan en mayor número excursionistas de Seúl y grupos escolares. El pueblo está abierto las 24 horas del día, incluidos los lunes, pero muchos museos, galerías y comercios cierran los lunes. Las visitas en invierno son viables, pero varios espacios exteriores se ven desnudos, y algunas galerías independientes más pequeñas reducen su horario o cierran por temporada; confírmalo antes de hacer un viaje especial en enero o febrero.
 
 ## Cerca de aquí y consejos
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: portland-crystal-springs-rhododendron-garden
-srcHash: '9e9483690859'
+srcHash: '0f3f75a8b2f5'
 title: 'Jardín de Rododendros Crystal Springs: Guía de Viaje de Portland'
 description: 'El Jardín de Rododendros Crystal Springs se encuentra en el barrio Eastmoreland de Portland, en 5801 SE 28th Ave, y su época de mayor floración va de mediados de abril a mayo. 4.8★ (2,625 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín de Rododendros Crystal Springs se encuentra en el barrio Eastmoreland de Portland, en 5801 SE 28th Ave, y su época de mayor floración va de mediados de abril a mayo. Las mañanas de entre semana, entre las 10am y las 11am, son el momento más tranquilo, mientras que los fines de semana de 11am a 4pm atraen a la mayor cantidad de visitantes. Conviene reservar entre 45 minutos y una hora para completar el recorrido alrededor de los estanques.
+quickAnswer: El Jardín de Rododendros Crystal Springs se encuentra en el barrio Eastmoreland de Portland, en 5801 SE 28th Ave, y su época de mayor floración va de mediados de abril a mayo. El momento más tranquilo es de 10am a 11am los lunes, martes, jueves y viernes, mientras que la mayor afluencia se registra los fines de semana de 11am a 4pm. En otoño e invierno, el jardín cierra a las 4pm y permanece cerrado los miércoles. Conviene reservar entre 45 minutos y una hora para completar el recorrido alrededor de los estanques.
 faq:
   - q: ¿Dónde está exactamente el Jardín de Rododendros Crystal Springs?
     a: En 5801 SE 28th Ave, Portland, OR 97202, en el barrio Eastmoreland, junto al Eastmoreland Golf Course.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: Suele aplicarse una pequeña tarifa de jueves a lunes durante la temporada alta, mientras que los martes y miércoles suele ser gratis. Conviene verificar los precios vigentes antes de la visita, ya que pueden cambiar.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, de 10am a 11am, justo a la apertura, es la franja más tranquila. Los fines de semana, de 11am a 4pm, son los más concurridos, especialmente durante el pico de floración.
+    a: La primera hora tras la apertura a las 10am los lunes, martes, jueves y viernes es la más tranquila. En otoño e invierno, el jardín cierra los miércoles. Los fines de semana, de 11am a 4pm, son los más concurridos, especialmente durante el pico de floración.
   - q: ¿Cuánto tiempo debería planear quedarme?
     a: Entre 45 minutos y una hora alcanza para completar el recorrido alrededor de los estanques a un ritmo tranquilo.
 ---
@@ -26,9 +26,9 @@ El jardín nació en la década de 1950 como un proyecto del capítulo de Portla
 
 ## Cuándo ir
 
-La temporada de floración va de mediados de abril a mayo, con el color en su punto máximo generalmente durante las dos primeras semanas de mayo, según el clima de cada año. El horario es de 10am a 4:45pm la mayoría de los días, aunque los miércoles se reduce a 1pm–4:45pm, así que conviene evitar una visita en la mañana de ese día.
+La temporada de floración va de mediados de abril a mayo, con el color en su punto máximo generalmente durante las dos primeras semanas de mayo, según el clima de cada año. En otoño e invierno, el jardín abre de 10am a 4pm los lunes, martes, jueves y viernes, y de 9am a 4pm los fines de semana. Cierra los miércoles y la última entrada es a las 3:15pm. También cierra el Día de Acción de Gracias, Nochebuena, Navidad y Año Nuevo. Conviene consultar los horarios de primavera y verano en la web oficial.
 
-Entre semana, la afluencia de público baja entre las 10am y las 11am, justo a la apertura. Los fines de semana se llenan de 11am a 4pm, sobre todo durante el pico de floración, así que llegar temprano un sábado o domingo es mejor que enfrentar la multitud del mediodía. Fuera de la temporada de floración, el jardín está mucho más tranquilo a cualquier hora.
+Los días de entre semana en que abre el jardín, la afluencia de público baja entre las 10am y las 11am, justo a la apertura. Los fines de semana se llenan de 11am a 4pm, sobre todo durante el pico de floración, así que llegar temprano un sábado o domingo es mejor que enfrentar la multitud del mediodía. Fuera de la temporada de floración, el jardín está mucho más tranquilo a cualquier hora.
 
 ## Cómo llegar y cómo entrar
 

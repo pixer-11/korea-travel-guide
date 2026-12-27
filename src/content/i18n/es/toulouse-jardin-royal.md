@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: toulouse-jardin-royal
-srcHash: '0fa641be2f75'
+srcHash: 'f43ed4890316'
 title: 'Jardin Royal: guía de viaje de Toulouse (4,6★)'
-description: 'El Jardin Royal es el jardín público más antiguo de Toulouse, situado en la esquina de Rue Ozenne y Allées Jules Guesde, cerca del Grand Rond. Abre todos los días de 8:00 a 21:00 y la entrada es gratuita. 4,6★ (2.121 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Jardin Royal es el jardín público más antiguo de Toulouse, situado en la esquina de Rue Ozenne y Allées Jules Guesde, cerca del Grand Rond. Abre todos los días de 8:00 a 21:00 y la entrada es gratuita. Las mañanas entre semana y los fines de semana antes de las 14:00 son los momentos más tranquilos para contemplar el estanque, los árboles exóticos y la estatua de Saint-Exupéry; conviene evitar la franja de 14:00 a 19:00 los fines de semana, cuando se llena de gente. La visita dura entre 20 y 30 minutos y se combina fácilmente con un paseo por el Grand Rond y el Jardin des Plantes, que están justo al lado.
+description: 'El Jardin Royal es el jardín público más antiguo de Toulouse, situado en la esquina de Rue Ozenne y Allées Jules Guesde, cerca del Grand Rond. Abre todos los días a las 8:00 y la entrada es gratuita. 4,6★ (2.121 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Jardin Royal es el jardín público más antiguo de Toulouse, situado en la esquina de Rue Ozenne y Allées Jules Guesde, cerca del Grand Rond. Abre todos los días a las 8:00 y la entrada es gratuita. Cierra a las 18:00 de noviembre a febrero, a las 20:00 en primavera y otoño y a las 21:00 de junio a agosto. Las mañanas entre semana y los fines de semana antes de las 14:00 son los momentos más tranquilos para contemplar el estanque, los árboles exóticos y la estatua de Saint-Exupéry. Las tardes de fin de semana se llena de gente. La visita dura entre 20 y 30 minutos y se combina fácilmente con un paseo por el Grand Rond y el Jardin des Plantes, que están justo al lado.
 faq:
   - q: ¿Hay que pagar entrada para visitar el Jardin Royal?
-    a: No, la entrada es gratuita y el jardín abre todos los días de 8:00 a 21:00.
+    a: No, la entrada es gratuita y el jardín abre todos los días a las 8:00. Cierra a las 18:00 de noviembre a febrero, a las 20:00 de marzo a mayo y de septiembre a octubre, y a las 21:00 de junio a agosto.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana el jardín se mantiene tranquilo por la mañana y a última hora de la tarde (9:00-11:00 y 20:00-21:00). Los fines de semana conviene llegar antes de las 14:00 para evitar la franja de mayor afluencia, que va de 14:00 a 19:00.
+    a: Entre semana el jardín se mantiene tranquilo de 9:00 a 11:00 y, de junio a agosto, también de 20:00 a 21:00. Los fines de semana conviene llegar antes de las 14:00, ya que la tarde es la franja de mayor afluencia.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre 20 y 30 minutos si solo se visita el Jardin Royal, o entre 30 y 40 minutos si se amplía el paseo hasta el Grand Rond y el Jardin des Plantes, que están conectados.
   - q: ¿Cómo se llega al Jardin Royal en metro?
@@ -36,9 +36,9 @@ Si solo se dispone de tiempo para uno de ellos, el Jardin Royal es el más tranq
 
 ## Cuándo ir
 
-El jardín abre todos los días de 8:00 a 21:00 y la entrada es gratuita. Entre semana se mantiene bastante tranquilo durante todo el día, así que no hay una hora punta marcada que evitar. Los fines de semana el patrón cambia: las mañanas, de 8:00 al mediodía, son el momento más propicio para tener los caminos casi para uno mismo, pero entre las 14:00 y las 19:00 el jardín se llena de familias y de gente de picnic, sobre todo cuando hace buen tiempo.
+El jardín abre todos los días a las 8:00 y la entrada es gratuita. Cierra a las 18:00 de noviembre a febrero, a las 20:00 de marzo a mayo y de septiembre a octubre, y a las 21:00 de junio a agosto. Entre semana se mantiene bastante tranquilo durante todo el día, así que no hay una hora punta marcada que evitar. Los fines de semana el patrón cambia: las mañanas, de 8:00 al mediodía, son el momento más propicio para tener los caminos casi para uno mismo, pero a partir de las 14:00 el jardín se llena de familias y de gente de picnic, sobre todo cuando hace buen tiempo.
 
-Si la visita coincide con sábado o domingo, conviene llegar antes de la hora de comer. Otra opción viable, si las mañanas no encajan con el resto del itinerario, es acercarse a última hora de la tarde, una vez que el gentío del fin de semana ha ido disminuyendo, hacia las 20:00, poco antes del cierre.
+Si la visita coincide con sábado o domingo, conviene llegar antes de la hora de comer. De junio a agosto, si las mañanas no encajan con el resto del itinerario, otra opción viable es acercarse hacia las 20:00, cuando ya ha disminuido la afluencia del fin de semana al caer la tarde.
 
 ## Picnic y observación del estanque
 
@@ -56,4 +56,4 @@ Como el Jardin Royal se abre directamente hacia el Grand Rond, no existe una "pu
 
 Este es un parque muy visitado y muy bien valorado, no un rincón escondido de la ciudad, así que las tardes de fin de semana implican compartir el espacio con corredores, ciclistas en los caminos exteriores y familias con cochecitos. Conviene mantenerse a los lados de los caminos principales si se camina despacio o si uno se detiene a mirar los árboles, ya que los ciclistas también circulan por esas mismas rutas.
 
-Es habitual ver perros con correa, y los vecinos tratan el jardín como un espacio de uso cotidiano y no solo como un punto de interés turístico, por lo que conviene mostrar consideración al compartir bancos y rincones junto al estanque, especialmente durante la franja de mayor afluencia, de 14:00 a 19:00 los fines de semana.
+Es habitual ver perros con correa y los vecinos usan el jardín a diario, así que conviene ser considerado al compartir los bancos y los rincones junto al estanque, sobre todo las tardes de fin de semana, cuando hay más gente.

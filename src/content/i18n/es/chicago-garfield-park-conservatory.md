@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: chicago-garfield-park-conservatory
-srcHash: '0f794c50dd79'
+srcHash: 'c6676fe01cf6'
 title: 'Garfield Park Conservatory: Guía de viaje de Chicago (4.8★)'
 description: 'El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. 4.8★ (10,787 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. Permanece cerrado los lunes y martes, abre de 10am a 8pm los miércoles y de 10am a 5pm de jueves a domingo, y la entrada es gratuita. Los fines de semana entre las 10am y las 5pm son cuando más gente se concentra, así que una visita entre semana o un miércoles por la tarde después de las 4pm es la mejor opción para disfrutar de las salas con tranquilidad.
+quickAnswer: El Garfield Park Conservatory se encuentra en el West Side de Chicago, en el 300 N Central Park Ave, dentro del extenso Garfield Park de 74 hectáreas. Permanece cerrado los martes y abre de 10am a 8pm los miércoles y de 10am a 5pm de jueves a lunes. Los fines de semana entre las 10am y las 5pm son cuando más gente se concentra, así que una visita entre semana o un miércoles por la tarde después de las 4pm es la mejor opción para disfrutar de las salas con tranquilidad.
 faq:
   - q: ¿La entrada al Garfield Park Conservatory es gratuita?
     a: Sí, la entrada es gratuita y se sostiene con donaciones. Hay una caja de donación sugerida cerca de la entrada, pero no se requiere ningún boleto.
   - q: ¿Cuál es el horario de apertura?
-    a: Permanece cerrado los lunes y martes. Los miércoles abre hasta más tarde, de 10am a 8pm. De jueves a domingo funciona de 10am a 5pm.
+    a: Permanece cerrado los martes. Los miércoles abre hasta más tarde, de 10am a 8pm. De jueves a lunes funciona de 10am a 5pm.
   - q: ¿Cuál es el mejor momento para visitarlo sin aglomeraciones?
-    a: Las mañanas entre semana justo a la apertura, o los miércoles por la tarde después de las 4pm, cuando el horario extendido reduce la afluencia. Conviene evitar los fines de semana entre las 10am y las 5pm, la franja de mayor concurrencia.
+    a: Las mañanas entre semana, excepto los martes, justo a la apertura, o los miércoles por la tarde después de las 4pm, cuando el horario extendido reduce la afluencia. Conviene evitar los fines de semana entre las 10am y las 5pm, la franja de mayor concurrencia.
   - q: ¿Cómo llegar sin conducir?
     a: Se puede tomar la Línea Verde (Green Line) de la CTA hasta la parada Conservatory–Central Park Drive, a poca distancia a pie de la entrada principal.
   - q: ¿Cuánto tiempo conviene planificar para la visita?
@@ -41,7 +41,7 @@ Conviene reservar entre 60 y 90 minutos para recorrer todas las salas sin prisas
 
 Se trata de una de las atracciones gratuitas más visitadas del West Side de Chicago, por lo que los fines de semana se llenan rápido. Los datos de afluencia muestran que el sábado y el domingo, entre las 10am y las 5pm, son el tramo de mayor concurrencia, y el vestíbulo de entrada junto con la Fern Room son los primeros espacios en notar la presión.
 
-El miércoles es el único día en que el invernadero permanece abierto hasta las 8pm. Llegar después de las 4pm un miércoles permite disfrutar de la luz dorada del atardecer atravesando el techo de cristal, con solo una fracción de los visitantes habituales del día. Las mañanas entre semana, justo a las 10am, antes de que lleguen los grupos escolares y los cochecitos, son la otra franja fiable para encontrar tranquilidad.
+El miércoles es el único día en que el invernadero permanece abierto hasta las 8pm. Llegar después de las 4pm un miércoles permite disfrutar de la luz dorada del atardecer atravesando el techo de cristal, con solo una fracción de los visitantes habituales del día. La otra opción segura para disfrutar de la tranquilidad es ir una mañana entre semana, excepto los martes, justo a las 10am, antes de que lleguen los grupos escolares y las familias con cochecitos.
 
 ## Cómo llegar sin coche
 

@@ -17,20 +17,21 @@ place:
   lng: 128.599974
   phone: +82 33-633-3406
   openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=105487
 tags:
   - sokcho
   - old quarter
-quickAnswer: Sokcho Lighthouse stands on a rocky hill in Yeongnang-dong, Sokcho, at the top of a steep staircase. From there you look out over the East Sea on one side and Seoraksan on the other. It opens daily from 9am to 6pm and is a quieter stop than the city's beaches, so plan about an hour and pair it with Yeonggeumjeong pavilion at the foot of the hill.
+quickAnswer: Sokcho Lighthouse stands on a rocky hill in Yeongnang-dong, Sokcho, at the top of a steep staircase. From there you look out over the East Sea on one side and Seoraksan on the other. The observatory opens daily from 9am to 5pm and the outdoor area from 9am to 6pm. It's a quieter stop than the city's beaches, so plan about an hour and pair it with Yeonggeumjeong pavilion at the foot of the hill.
 faq:
   - q: What are the opening hours of Sokcho Lighthouse?
-    a: It opens every day, Monday to Sunday, from 9am to 6pm, with no shorter days listed. Get to the top well before 6pm so you have time to take the stairs down safely.
+    a: The observatory opens every day from 9am to 5pm and the outdoor area from 9am to 6pm. Get to the top well before 5pm so you have time to visit the observatory and take the stairs down safely.
   - q: Can I watch the sunrise from Sokcho Lighthouse?
     a: Not from the top, because the site doesn't open until 9am. Watch the sunrise from Yeonggeumjeong pavilion on the rocks at the foot of the hill, then climb the lighthouse once it opens.
   - q: How hard is the climb?
@@ -50,6 +51,7 @@ heroImage:
   focus:
     x: 68
     'y': 30
+updatedDate: '2026-12-28'
 ---
 
 ## Up the Rock, One Step at a Time
@@ -73,11 +75,11 @@ What you'll see up there:
 
 ## Sunrise Below, Panorama After Nine
 
-The lighthouse keeps strict hours, and they shape your plan. It's open from 9am to 6pm every day of the week, with no shorter days listed. So the famous East Sea sunrise can't be watched from the top.
+The lighthouse keeps strict hours, and they shape your plan. The observatory opens from 9am to 5pm every day of the week and the outdoor area from 9am to 6pm. So the famous East Sea sunrise can't be watched from the top.
 
 The fix is right at the foot of the hill. The pavilion at Yeonggeumjeong sits on the shore rocks, and its footbridge goes out over the sea. It's one of Sokcho's best-known sunrise spots. Watch the sun come up from there, get breakfast near the port, then climb the stairs once the gate opens at 9am.
 
-At the other end of the day, aim to be up top well before 6pm. Late afternoon light falls from the west across the sea, while Seoraksan behind you turns into a silhouette. Leave enough time to come back down the stairs at a careful pace.
+At the other end of the day, aim to be up top well before 5pm if you want to visit the observatory. Late afternoon light falls from the west across the sea, while Seoraksan behind you turns into a silhouette. Leave enough time to come back down the stairs at a careful pace.
 
 ## Finding Yeongnang-dong
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hualien-farglory-ocean-park
-srcHash: 'df25a17f484c'
+srcHash: '5d54e1202b76'
 title: 'Farglory Ocean Park: guía de viaje de Hualien (4,4★)'
 description: 'Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico construido alrededor de un muelle de estilo británico del siglo XIX. 4,4★ (28.483 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, todo ello construido alrededor de un muelle que imita los del Reino Unido del siglo XIX. Abre todos los días de 9:30 a 17:00, así que conviene planificar una jornada completa en lugar de una visita corta. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
+quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, todo ello construido alrededor de un muelle que imita los del Reino Unido del siglo XIX. El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana, así que conviene reservar un día entero en lugar de medio día. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
 faq:
   - q: ¿Cómo se llega a Farglory Ocean Park desde la ciudad de Hualien?
     a: Son unos 20 minutos en coche hacia el norte por la carretera costera hasta el municipio de Shoufeng. No hay ninguna estación de tren cerca, así que la mayoría de los visitantes utiliza un coche de alquiler, un escúter o una lanzadera o autobús turístico reservado con antelación.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque abre todos los días de 9:30 a 17:00, sin variaciones según el día de la semana. Conviene confirmarlo en los canales oficiales antes de ir, por si hubiera ajustes en fechas festivas.
+    a: El horario habitual es de 9:30 a 17:00 todos los días, pero en verano varía entre semana y los fines de semana, así que conviene consultar el calendario oficial para la fecha de la visita. La venta de entradas y el acceso al parque terminan dos horas antes del cierre, a las 15:00 los días de horario habitual.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los días de semana son más tranquilos que los fines de semana, y la franja de 10:00 a 17:00 es el tramo con menos gente. Ese mismo horario en fin de semana es el momento más concurrido de toda la semana, así que conviene evitar el sábado y el domingo si es posible.
+    a: Entre semana hay menos gente que los fines de semana, así que conviene llegar a las 10:00 un día laborable con horario habitual. Los fines de semana la mayor afluencia se concentra de 10:00 a 17:00, por lo que conviene evitar el sábado y el domingo si es posible.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Conviene planificar el día completo, unas 5 o 6 horas, para recorrer con calma el teleférico, los pabellones del acuario y los espectáculos de animales.
   - q: ¿Cuál es la atracción o el espectáculo más destacado?
@@ -25,11 +25,11 @@ Farglory Ocean Park se encuentra en la carretera costera entre la ciudad de Hual
 El parque está en la aldea de Yanliao, en el municipio de Shoufeng, a unos 20 minutos en coche al norte del centro de la ciudad de Hualien. La mayoría de los visitantes llega en coche de alquiler, en escúter o en un transporte reservado con antelación (lanzadera o autobús turístico), ya que no hay ninguna estación de tren a poca distancia.
 
 - Dirección: 福德189號, municipio de Shoufeng, condado de Hualien
-- Abre todos los días a las 9:30 y cierra a las 17:00, sin excepción
+- El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana
 - Reserva el día completo: el teleférico, los pabellones del acuario y los espectáculos ocupan fácilmente entre 5 y 6 horas
 - Hay aparcamiento en el propio recinto para quienes llegan en vehículo propio
 
-Como todo el parque funciona con un horario continuo y sin días de apertura o cierre especiales, no existe un truco para encontrar horarios más cortos. La clave está en qué día se elige, no en a qué hora se llega.
+Antes de ir, conviene consultar el calendario oficial para la fecha de la visita. La clave está en elegir bien el día y no llegar demasiado tarde, ya que la venta de entradas y el acceso al parque terminan dos horas antes del cierre.
 
 ## El ascenso en teleférico
 
@@ -45,13 +45,13 @@ Es el recorrido habitual de cualquier acuario: tanques de arrecife, piscinas tá
 
 ## Cómo evitar las aglomeraciones del fin de semana
 
-Este es un parque muy popular, no un secreto local tranquilo, y el patrón de afluencia lo refleja con claridad. Los fines de semana son sistemáticamente los más concurridos, con la mayor densidad de visitantes en la franja central de 10:00 a 17:00, es decir, prácticamente todo el horario de apertura.
+Este es un parque muy popular, no un secreto local tranquilo, y el patrón de afluencia lo refleja con claridad. Los fines de semana son siempre los más concurridos y la mayor afluencia se concentra de 10:00 a 17:00, lo que abarca prácticamente toda la jornada en los días de horario habitual.
 
-Los días de semana son la opción más tranquila, y esa misma franja de 10:00 a 17:00 resulta la más calmada para estar dentro del recinto. Si el horario lo permite, cambiar la visita del sábado o el domingo a un día de semana es, sin duda, la mejor forma de evitar las multitudes en este parque.
+Entre semana hay menos gente y las 10:00 son una buena hora para llegar. Si el horario lo permite, cambiar la visita del sábado o el domingo a un día de semana es, sin duda, la mejor forma de evitar las multitudes en este parque.
 
-- Franja más tranquila: días de semana, de 10:00 a 17:00
-- Evitar: los fines de semana, cuando ese mismo horario se convierte en el momento más concurrido de la semana
-- Conviene llegar cerca de la apertura, a las 9:30, en día de semana, si se quiere subir al teleférico y coger el primer turno de espectáculo con la menor espera posible
+- Para una visita más tranquila, conviene llegar a las 10:00 un día laborable con horario habitual
+- Evitar los fines de semana, cuando la franja de 10:00 a 17:00 es la más concurrida de toda la semana
+- Conviene llegar cerca de la hora de apertura entre semana si se quiere subir al teleférico y ver la primera función con la menor espera posible
 
 ## Comer y descansar entre zonas
 
@@ -72,6 +72,6 @@ Al tratarse de un parque consolidado y muy valorado, y no de un rincón poco con
 
 ## Cómo organizar el resto del día
 
-La ubicación costera de Farglory Ocean Park hace que combine bien con una ruta más amplia por la carretera costera del este de Hualien, sobre todo si ya se va conduciendo hacia el norte, camino del aeropuerto, o hacia el sur, de vuelta a la ciudad de Hualien. Dado el horario de 9:30 a 17:00, la mayoría de los visitantes lo trata como una excursión de día completo por sí sola, en lugar de una parada más dentro de un itinerario con varias paradas, simplemente porque el teleférico, el acuario y el horario de espectáculos ocupan juntos casi todas las horas disponibles.
+La ubicación costera de Farglory Ocean Park hace que combine bien con una ruta más amplia por la carretera costera del este de Hualien, sobre todo si ya se va conduciendo hacia el norte, camino del aeropuerto, o hacia el sur, de vuelta a la ciudad de Hualien. Dado el horario habitual de 9:30 a 17:00, la mayoría de los visitantes dedica un día entero al parque en lugar de incluirlo como una parada más del itinerario, ya que entre el teleférico, el acuario y los espectáculos se ocupan casi todas las horas disponibles.
 
-Si se está alojado en la ciudad de Hualien, hay que contar con unos 20 minutos de trayecto en cada dirección, además del tiempo dedicado al parque, y conviene confirmar los horarios y precios de entrada vigentes en los canales oficiales del parque antes de ir, ya que los parques temáticos de Taiwán suelen hacer ajustes estacionales en torno a los días festivos.
+Para quien se aloje en la ciudad de Hualien, hay que sumar unos 20 minutos en coche por trayecto al tiempo dedicado al parque. Conviene consultar el calendario oficial del parque antes de ir, ya que en verano el horario varía entre semana y los fines de semana.

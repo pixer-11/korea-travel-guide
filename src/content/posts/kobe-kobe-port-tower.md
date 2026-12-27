@@ -69,7 +69,7 @@ quickAnswer: >-
   walk the harbor promenade to the Kobe Maritime Museum next door.
 faq:
   - q: What are the opening hours?
-    a: Kobe Port Tower is open daily from 9:00 AM to 11:00 PM, with no closing days listed. Check official sources before a special-occasion visit in case of maintenance closures.
+    a: Kobe Port Tower is open daily from 9am to 11pm, with last admission at 10:30pm. Check the official website before a special-occasion visit in case of maintenance or private events.
   - q: When is the quietest time to visit?
     a: Weekday or weekend mornings right after the 9am opening are calmest. Weekends get busy from 11am to 8pm, so avoid that window if you dislike crowds.
   - q: How do I get there by train?
@@ -80,7 +80,7 @@ faq:
     a: The Kobe Maritime Museum sits right beside the tower, and Harborland's restaurants and shops are a 10–15 minute walk west along the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2026-12-28'
 ---
 
 You spot it before you reach the water, a lattice of red steel pinched in the middle like an hourglass, rising 108 meters over Kobe's harbor. Kobe Port Tower has anchored Meriken Park since 1963, and it's still the silhouette most people picture when they think of this city.
@@ -91,9 +91,9 @@ Up close, the structure looks almost impossibly slender for its height. The stee
 
 The tower sits in Meriken Park, a short walk from Kobe's waterfront district.
 
-- Nearest station: JR Kobe Line to Motomachi Station, then about a 15-minute walk south toward the harbor
+- By JR: take the Kobe Line to Motomachi Station, then walk south toward the harbor for about 15 minutes
 - Alternative: Kobe Municipal Subway Kaigan Line to Minato-motomachi Station, closer at roughly 5–8 minutes on foot
-- Look for the Kobe Maritime Museum's white sail-like roof, the tower stands right beside it
+- Look for the Kobe Maritime Museum's white sail-like roof. The tower stands right beside it
 
 Taxis from Sannomiya, Kobe's main hub, take about 10 minutes depending on traffic.
 
@@ -101,13 +101,13 @@ Taxis from Sannomiya, Kobe's main hub, take about 10 minutes depending on traffi
 
 An elevator carries you up to the observation floors, where floor-to-ceiling glass wraps the whole circumference. On a clear day you can pick out the Akashi Kaikyo Bridge to the west and the mountains that hem in Kobe behind the city grid.
 
-A glass floor panel lets you look straight down through the tower's frame, plenty of visitors hesitate before stepping on it. There's also a small café level partway up, useful for resting your legs before or after the main deck.
+A glass floor panel lets you look straight down through the tower's frame. Plenty of visitors hesitate before stepping on it. There's also a small café level partway up, useful for resting your legs before or after the main deck.
 
 The tower is at its best in two very different lights. By day the harbor traffic, cranes, and ferries give the view texture and movement. After sunset the city turns into a grid of light, and the tower itself becomes part of the postcard when you look back at it from the pier below.
 
 ## When to go
 
-The tower runs 9am to 11pm every day of the week, so there's no early cutoff to plan around.
+The tower opens from 9am to 11pm every day of the week, with last admission at 10:30pm.
 
 Crowd data shows weekends get busiest between 11am and 8pm, exactly the stretch to avoid if you want breathing room at the railings. Both weekday and weekend mornings right at opening stay noticeably calmer.
 

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: yilan-fushan-botanical-garden
-srcHash: '5fae5fed22bf'
+srcHash: 'c24c6fb81654'
 title: 'Jardín Botánico de Fushan: Guía de Viaje de Yilan (4.7★)'
-description: 'El Jardín Botánico de Fushan es una reserva de acceso exclusivo mediante reserva previa, situada en las montañas del municipio de Yuanshan, abierta de 9:00 a 15:00 todos los días excepto los martes. 4.7★ (4.508 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Botánico de Fushan es una reserva de acceso exclusivo mediante reserva previa, ubicada en las montañas del municipio de Yuanshan, abierta de 9:00 a 15:00 todos los días excepto los martes. Es obligatorio solicitar el permiso de entrada en línea con antelación, ya que no se aceptan visitantes sin reserva, y el número de plazas diarias es limitado, por lo que los fines de semana se agotan rápido, sobre todo entre las 9:00 y las 13:00. Conviene reservar toda una mañana para la visita, calzar zapado cerrado para los senderos húmedos y llevar el comprobante del permiso junto con un documento de identidad.
+description: 'El Jardín Botánico de Fushan es una reserva natural situada en lo más profundo de las montañas del municipio de Yuanshan, a la que solo se puede acceder con reserva previa. Cierra los martes, durante todo el mes de marzo y algunos días festivos. 4.7★ (4.508 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Botánico de Fushan es una reserva natural situada en lo más profundo de las montañas del municipio de Yuanshan, a la que solo se puede acceder con reserva previa. Abre de abril a febrero, excepto los martes y algunos días festivos. Es obligatorio solicitar el permiso de entrada en línea con antelación, ya que no se aceptan visitantes sin reserva, y el número de plazas diarias es limitado, por lo que los fines de semana se agotan rápido, sobre todo entre las 9:00 y las 13:00. Conviene reservar toda una mañana para la visita, calzar zapado cerrado para los senderos húmedos y llevar el comprobante del permiso junto con un documento de identidad.
 faq:
   - q: ¿Es necesario reservar para visitar el Jardín Botánico de Fushan?
     a: Sí. El acceso es solo mediante permiso en línea, con un límite diario de visitantes. No existe venta de entradas en la puerta ni para el mismo día, así que hay que reservar antes de viajar.
   - q: ¿Cómo se llega al Jardín Botánico de Fushan sin coche?
     a: No hay ninguna línea de autobús público hasta la entrada. La mayoría de los visitantes conduce o contrata un taxi o traslado privado desde la ciudad de Yilan o desde Luodong, un trayecto de entre 40 y 60 minutos por carretera de montaña.
   - q: ¿Cuál es el horario de apertura?
-    a: El jardín abre de 9:00 a 15:00 todos los días excepto los martes, día en que permanece cerrado. El horario es el mismo los fines de semana, pero conviene llegar temprano porque las mañanas se llenan de gente.
+    a: Se puede entrar de 9:00 a 15:00 y hay que salir a más tardar a las 16:00. El jardín cierra todos los martes, todo el mes de marzo, durante las celebraciones del Año Nuevo lunar y en las festividades de Qingming, del Barco del Dragón y del Medio Otoño. El horario es el mismo los fines de semana, pero conviene llegar temprano porque las mañanas se llenan de gente.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los días entre semana son notablemente más tranquilos que los fines de semana. Si solo se puede ir un fin de semana, conviene evitar el tramo de 9:00 a 13:00, que es siempre el más concurrido.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -28,7 +28,7 @@ La reserva protege una de las mayores extensiones de bosque de hoja ancha de baj
 
 El jardín gira en torno al lago Fushan, una extensión de agua quieta y de color té, rodeada de bosque que se refleja en su superficie las mañanas sin viento. Varias pasarelas de madera recorren distintas colecciones plantadas —un jardín de helechos, un jardín de musgos, un estanque de plantas acuáticas—, cada una identificada con el nombre de las especies en chino y en latín.
 
-Los avistamientos de fauna son frecuentes, no una rareza. Los macacos de Formosa se mueven entre las ramas, y quien guarde silencio puede llegar a ver una civeta de palmeras enmascarada o incluso un jabalí salvaje hurgando cerca de la maleza del sendero. Los tejones-hurón de Formosa que habitan la zona son más esquivos, pero a veces se dejan ver al atardecer.
+Los avistamientos de fauna son frecuentes, no una rareza. Los macacos de Formosa se mueven entre las ramas, y quien guarde silencio puede llegar a ver una civeta de palmeras enmascarada o incluso un jabalí salvaje hurgando cerca de la maleza del sendero. Los tejones-hurón de Formosa que habitan la zona son más esquivos y difíciles de ver.
 
 Conviene llevar prismáticos si se tienen a mano: la lista de aves del lugar incluye a la urraca azul de Taiwán y varias especies de barbudos que cantan sin cesar aunque permanecen ocultos entre el follaje.
 
@@ -42,7 +42,7 @@ No existe la opción de entrada sin reserva el mismo día, así que no conviene 
 
 ## Cuándo ir
 
-El jardín abre de 9:00 a 15:00 todos los días excepto los martes, cuando permanece cerrado por completo. Los fines de semana son los más difíciles de reservar y los de mayor afluencia, y el tramo de 9:00 a 13:00 concentra el mayor volumen de visitantes.
+La entrada se permite de 9:00 a 15:00 y todos los visitantes deben haber salido a las 16:00. El jardín cierra los martes y durante todo el mes de marzo, época de reproducción de los animales, así como durante las celebraciones del Año Nuevo lunar y en las festividades de Qingming, del Barco del Dragón y del Medio Otoño. Los fines de semana son los más difíciles de reservar y los de mayor afluencia, y el tramo de 9:00 a 13:00 concentra el mayor volumen de visitantes.
 
 Si el horario lo permite, conviene elegir un día entre semana: los permisos son más fáciles de conseguir y las pasarelas están mucho menos concurridas. La primavera y el otoño ofrecen las temperaturas más agradables para caminar; en las tardes de verano el tiempo puede volverse lluvioso de repente, por lo que conviene dejar un margen de tiempo.
 

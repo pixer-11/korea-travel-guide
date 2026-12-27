@@ -55,20 +55,21 @@ place:
 tags:
   - "taupo"
   - "hidden gem"
-quickAnswer: Orakei Korako Geothermal Park & Cave sits on Lake Ohakuri, roughly half an hour's drive north of Taupō. You reach it by a short boat crossing, then walk a boardwalk loop past silica terraces, geysers, mud pools and Ruatapu Cave. It opens 8am–4pm daily. Arrive between 8am and 10am for the quietest walk, and avoid 11am–3pm at weekends.
+quickAnswer: Orakei Korako Geothermal Park & Cave sits on Lake Ohakuri, roughly half an hour's drive north of Taupō. You reach it by a short boat crossing, then walk a boardwalk loop past silica terraces, geysers, mud pools and Ruatapu Cave. It opens at 8am every day except Christmas Day. The last ferry across leaves at 4pm and the final return is at 5pm. Arrive between 8am and 10am for the quietest walk, and avoid 11am–3pm at weekends.
 faq:
-  - q: "When is the quietest time to visit Orakei Korako?"
-    a: "Between 8am and 10am, on weekdays and at weekends. Avoid 11am–3pm on weekends, when the ferry and boardwalk are at their busiest."
-  - q: "How do you get to Orakei Korako from Taupō?"
-    a: "Drive north on State Highway 1, then follow the signs to 494 Orākei Kōrako Road. It takes about 30 to 40 minutes. Public transport doesn't go there, so you need a car or a tour."
-  - q: "Do I need to book the boat across the lake?"
-    a: "No separate booking is needed. The ferry crossing comes with your park ticket, which you buy at the visitor centre on the café side of the lake. Check the official site for the time of the last boat."
-  - q: "How long should I spend there?"
-    a: "Allow about 1 to 1.5 hours for the roughly 2.5 km boardwalk loop and Ruatapu Cave. Add time if you want to stop at the riverside café."
-  - q: "Is the walk suitable for everyone?"
-    a: "The loop has climbs and steps, and the cave stairs can be slippery, so wear closed shoes. Everyone must stay on the boardwalk, because the ground beside it can hide boiling water."
+  - q: When is the quietest time to visit Orakei Korako?
+    a: Between 8am and 10am, on weekdays and at weekends. Avoid 11am–3pm on weekends, when the ferry and boardwalk are at their busiest.
+  - q: How do you get to Orakei Korako from Taupō?
+    a: Drive north on State Highway 1, then follow the signs to 494 Orākei Kōrako Road. It takes about 30 to 40 minutes. Public transport doesn't go there, so you need a car or a tour.
+  - q: Do I need to book the boat across the lake?
+    a: No separate booking is needed. The ferry crossing comes with your park ticket, which you buy at the visitor centre on the café side of the lake. The last boat to the thermal area leaves at 4pm and the final return is at 5pm.
+  - q: How long should I spend there?
+    a: Allow about 1 to 1.5 hours for the roughly 2.5 km boardwalk loop and Ruatapu Cave. Add time if you want to stop at the riverside café.
+  - q: Is the walk suitable for everyone?
+    a: The loop has climbs and steps, and the cave stairs can be slippery, so wear closed shoes. Everyone must stay on the boardwalk, because the ground beside it can hide boiling water.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-28'
 ---
 
 ## A geothermal valley you reach by boat
@@ -106,7 +107,7 @@ Timing changes this place more than most. It's calmest between 8am and 10am, bot
 
 Try not to arrive between 11am and 3pm on a weekend. That's when the ferry fills, and the narrow boardwalk becomes a slow single file behind groups stopping for photos.
 
-The park opens 8am–4pm, seven days a week. Hours can shift through the year, and the last boat across leaves before closing. Check the official site for this month's times and the final crossing if you're coming late.
+The park opens at 8am every day except Christmas Day. The last boat across to the thermal area leaves at 4pm and the final return is at 5pm.
 
 ## Boardwalk rules on the far shore
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: provence-chateau-des-baux-de-provence
-srcHash: 'eee19d0a1185'
+srcHash: '2f7e542f0690'
 title: 'Château des Baux-de-Provence: guía de viaje (4.6★)'
 description: En lo alto del pueblo encaramado de Les Baux-de-Provence, en los montes Alpilles, entre Arlés y Saint-Rémy-de-Provence, se alzan las ruinas de la fortaleza medieval del Château des Baux-de-Provence. Con una valoración de 4.6★ (17,237 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Las ruinas de la fortaleza medieval del Château des Baux-de-Provence coronan el pueblo de Les Baux-de-Provence, en los montes Alpilles, entre Arlés y Saint-Rémy-de-Provence. Todos los días, la franja más tranquila va de 10am a 11am; la de mayor afluencia, los fines de semana de 12pm a 5pm. Calcule entre 1.5–2 horas de visita y consulte en la web oficial el horario de este mes, ya que varía según la temporada.
+quickAnswer: Las ruinas de la fortaleza medieval del Château des Baux-de-Provence coronan el pueblo de Les Baux-de-Provence, en los montes Alpilles, entre Arlés y Saint-Rémy-de-Provence. La primera hora tras la apertura es la más tranquila, y la mayor afluencia se da los fines de semana de 12pm a 5pm. El castillo abre de 10am a 5pm de noviembre a febrero, de 9:30am a 6pm en marzo y octubre, de 9am a 7pm de abril a junio y en septiembre, y de 9am a 7:30pm en julio y agosto. Calcule unas 1.5–2 horas de visita y llegue al menos una hora antes del cierre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Château des Baux-de-Provence?
-    a: Por lo general, hay menos gente de 10am a 11am, tanto entre semana como en fin de semana. Los fines de semana conviene evitar llegar entre las 12pm y las 5pm, que es cuando más se llena.
+    a: Por lo general, hay menos gente durante la primera hora tras la apertura, tanto entre semana como en fin de semana. Los fines de semana conviene evitar llegar entre las 12pm y las 5pm, que es cuando más se llena.
   - q: ¿Cuánto tiempo hace falta para ver el castillo?
     a: Para recorrer la torre del homenaje, las torres, la capilla y las máquinas de asedio, cuente con unas 1.5–2 horas. Necesitará más si quiere asistir a una demostración de verano o visitar las cercanas Carrières des Lumières.
   - q: ¿Cómo se llega a Les Baux-de-Provence?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se hacen demostraciones de las máquinas de asedio todos los días?
     a: La réplica del trabuquete y las demás máquinas se exhiben en la meseta. Las demostraciones en directo y los espectáculos con figurantes vestidos de época se celebran en verano, así que le recomendamos consultar fechas y horarios en el programa oficial.
   - q: ¿Cuál es el horario de apertura?
-    a: El castillo abre todos los días de 10am a 5pm. Como el horario cambia a lo largo del año, consulte en la web oficial el del mes en curso antes de ir.
+    a: El castillo abre todos los días de 10am a 5pm de noviembre a febrero y de 9:30am a 6pm en marzo y octubre. De abril a junio y en septiembre abre de 9am a 7pm, y en julio y agosto, de 9am a 7:30pm. El último acceso es una hora antes del cierre y el castillo cierra el 25 de diciembre.
 ---
 
 ## Una fortaleza tallada en la roca
@@ -43,7 +43,7 @@ En verano, el castillo organiza espectáculos con figurantes vestidos de época 
 
 ## Cuándo subir
 
-El castillo abre todos los días de 10am a 5pm. Este horario varía a lo largo del año, por lo que conviene consultar la web oficial antes de ir. La hora que sigue a la apertura es la mejor ocasión para encontrar la torre del homenaje sin aglomeraciones: suele haber menos gente de 10am a 11am, tanto entre semana como en fin de semana.
+El castillo abre todos los días de 10am a 5pm de noviembre a febrero y de 9:30am a 6pm en marzo y octubre. De abril a junio y en septiembre abre de 9am a 7pm, y en julio y agosto, de 9am a 7:30pm. El último acceso es una hora antes del cierre y el castillo cierra el 25 de diciembre. La primera hora tras la apertura es la mejor ocasión para encontrar la torre del homenaje sin aglomeraciones, tanto entre semana como en fin de semana.
 
 Los fines de semana, procure no llegar después del mediodía. De 12pm a 5pm, las estrechas callejuelas que suben hasta la entrada se llenan de gente y en las escaleras de la torre se forman colas. Dentro, calcule entre 1.5–2 horas, o algo más si se queda a ver una demostración.
 

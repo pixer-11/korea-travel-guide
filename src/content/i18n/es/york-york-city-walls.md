@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: york-york-city-walls
-srcHash: '9862bd1e0cea'
+srcHash: '0825bd315882'
 title: 'Murallas de York: guía de viaje (4.7★)'
-description: Las murallas de York rodean el centro de la ciudad y pueden recorrerse a diario de 8am a 8pm sin necesidad de entrada. Con una valoración de 4.7★ (2,715 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Las murallas de York (York City Walls) rodean el centro de la ciudad y pueden recorrerse todos los días de 8am a 8pm, sin entrada. Entre semana se mantienen tranquilas durante todo el horario. Los fines de semana conviene evitar la franja de 11am a 6pm, cuando el estrecho paseo registra más afluencia. Si tiene que elegir un tramo, quédese con el que une Bootham Bar y Monk Bar, desde el que se contempla la catedral de York (York Minster).
+description: Las murallas de York rodean el centro de la ciudad y pueden recorrerse desde las 8am hasta el anochecer sin necesidad de entrada. Con una valoración de 4.7★ (2,715 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: Las murallas de York (York City Walls) rodean el centro de la ciudad y pueden recorrerse desde las 8am hasta el anochecer, sin necesidad de entrada. Entre semana están tranquilas a cualquier hora. Los fines de semana conviene evitar la franja de 11am a 6pm, cuando el estrecho paseo registra más afluencia. Si tiene que elegir un tramo, quédese con el que une Bootham Bar y Monk Bar, desde el que se contempla la catedral de York (York Minster).
 faq:
   - q: ¿Cuál es el momento más tranquilo para recorrer las murallas de York?
-    a: Entre semana hay poca gente durante todo el horario de apertura, de 8am a 8pm. Los fines de semana, la franja de mayor afluencia va de 11am a 6pm, así que es mejor evitarla; empezar a las 8am es la opción más tranquila.
+    a: Entre semana hay poca gente durante todo el día. Los fines de semana, la franja de mayor afluencia va de 11am a 6pm, así que es mejor evitarla; empezar a las 8am es la opción más tranquila.
   - q: ¿Cuánto se tarda en completar todo el circuito?
     a: El recorrido completo mide unos 3,2 km y en algunos puntos hay que bajar a la calle para enlazar un tramo con el siguiente. A paso tranquilo, calcule unas dos horas. El tramo entre Bootham Bar y Monk Bar se recorre, por sí solo, en bastante menos de una hora.
   - q: ¿Desde qué parte de las murallas se ve mejor la catedral de York?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se accede a las murallas desde la estación de tren de York?
     a: La estación se encuentra justo fuera del sector suroeste de las murallas. Junto a Station Road hay unas escaleras de acceso, de modo que en pocos minutos estará sobre el paseo.
   - q: ¿Son las murallas adecuadas para niños pequeños o personas con movilidad reducida?
-    a: En cada puerta se sube por escaleras empinadas e irregulares, y la mayor parte del circuito carece de acceso sin escalones. En algunos puntos del lado interior no hay barandilla, por lo que conviene llevar a los niños pequeños cerca y siempre por el lado del muro.
+    a: En cada puerta se sube por escaleras empinadas e irregulares, y la mayor parte del circuito carece de acceso sin escalones. En algunos puntos del lado interior no hay barandilla, por lo que conviene llevar a los niños pequeños cerca y siempre por el lado del muro. No se permiten sillas de paseo ni cochecitos de bebé en las murallas.
 ---
 
 ## Un paseo a la altura de los tejados
@@ -43,17 +43,18 @@ Más amplio y tranquilo es el sector suroeste, en torno a Micklegate. Pasa por e
 
 ## Cuándo ir
 
-Las murallas abren a diario de 8am a 8pm. Según nuestros datos de afluencia, entre semana hay poca gente durante todo ese horario, así que cualquier momento es bueno. Los fines de semana la situación cambia: procure no subir entre las 11am y las 6pm los sábados y domingos, porque en los tramos donde solo cabe una persona se forman colas lentas.
+Las puertas suelen abrir a las 8am todos los días excepto el día de Navidad y cierran al anochecer. El ayuntamiento empieza a cerrar las puertas con llave a las 3:30pm de noviembre a enero, a las 4:30pm en febrero, a las 5:30pm en marzo, a las 7:30pm en abril, a las 8pm en mayo y agosto, a las 9pm en junio y julio, a las 6pm o 7pm en septiembre y a las 5pm en octubre. Tarda alrededor de una hora en completar la ronda. Entre semana hay poca gente, así que cualquier momento es bueno. Los fines de semana la situación cambia: procure no subir entre las 11am y las 6pm los sábados y domingos, porque en los tramos donde solo cabe una persona se forman colas lentas.
 
-Si empieza a las 8am un fin de semana, tendrá el tramo de la catedral casi para usted solo. En invierno oscurece mucho antes de las 8pm y el paseo no tiene iluminación, así que conviene haber bajado antes del anochecer. Cuando hay hielo o nieve, el ayuntamiento cierra las murallas, ya que los peldaños desgastados se vuelven resbaladizos.
+Si empieza a las 8am un fin de semana, tendrá el tramo de la catedral casi para usted solo. El ayuntamiento también cierra las murallas cuando soplan vientos muy fuertes o cuando hay hielo o nieve y los peldaños desgastados se vuelven resbaladizos.
 
 ## Cómo compartir un paseo estrecho
 
 Las murallas son muy conocidas y, en los días de más afluencia, recorrerlas supone compartir un camino muy angosto. Unas cuantas costumbres facilitan la visita a todos.
 
 - **Deténgase en las puertas y las torres.** Allí el paseo se ensancha, por lo que son el mejor lugar para hacer fotos, en lugar de pararse en mitad de un tramo estrecho.
-- **Lleve a los niños por el lado interior.** Los más pequeños deben caminar pegados al muro, lejos del desnivel sin protección.
+- **Lleve a los niños por el lado del muro.** Los más pequeños deben caminar junto al parapeto, lejos del desnivel sin protección.
 - **Elija bien por dónde subir.** Las escaleras de cada puerta son empinadas e irregulares, y la mayor parte del circuito carece de acceso sin escalones. Si le cuesta subir escaleras, desde la explanada de hierba bajo Bootham Bar también se disfruta de buenas vistas de la catedral.
+- **Deje en casa el cochecito y al perro.** No se permite subir con sillas de paseo ni cochecitos de bebé, ni tampoco con perros, salvo los de asistencia.
 - **Baje a comer.** En las murallas no hay aseos ni puestos de comida. Las puertas desembocan directamente en las calles de la ciudad, de modo que bajar en Monk Bar o en Micklegate para tomar algo en una cafetería es cuestión de segundos.
 
 No hay que pagar ni mostrar ninguna entrada: basta con subir las escaleras de cualquier puerta y echar a andar.

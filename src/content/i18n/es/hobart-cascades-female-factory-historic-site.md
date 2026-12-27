@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hobart-cascades-female-factory-historic-site
-srcHash: '85057b23c644'
+srcHash: 'afcf8743e6e8'
 title: 'Cascades Female Factory Historic Site: guía de viaje de Hobart'
-description: 'En South Hobart, en el 16 Degraves St, se alza la Cascades Female Factory, antiguo correccional de mujeres convictas declarado Patrimonio de la Humanidad y abierto a diario de 9:30am a 4:30pm. Valoración de 4.4★ (1,666 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el 16 Degraves St de South Hobart se conserva la Cascades Female Factory, antiguo correccional de mujeres convictas declarado Patrimonio de la Humanidad, que abre todos los días de 9:30am a 4:30pm. Para recorrer los patios amurallados, ver las exposiciones y asistir a una visita teatralizada conviene reservar entre una y dos horas. Desde el centro de la ciudad se llega a pie por el sendero del Hobart Rivulet.
+description: 'En South Hobart, en el 16 Degraves St, se alza la Cascades Female Factory, antiguo correccional de mujeres convictas declarado Patrimonio de la Humanidad y abierto de 9:30am a 4:30pm. Valoración de 4.4★ (1,666 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el 16 Degraves St de South Hobart se conserva la Cascades Female Factory, antiguo correccional de mujeres convictas declarado Patrimonio de la Humanidad, que abre de 9:30am a 4:30pm. Para recorrer los patios amurallados, ver las exposiciones y asistir a una visita teatralizada conviene reservar entre una y dos horas. Desde el centro de la ciudad se llega a pie por el sendero del Hobart Rivulet.
 faq:
   - q: ¿Cómo se llega a la Cascades Female Factory desde el centro de Hobart?
     a: A pie, remontando el sendero del Hobart Rivulet desde la ciudad. El trayecto, por una suave pendiente, dura unos 30 a 40 minutos y termina cerca de Degraves Street, en South Hobart. También hay autobuses de Metro Tasmania que recorren Macquarie Street en dirección a South Hobart y a la zona de la Cascade Brewery.
   - q: ¿Cuál es el horario de apertura?
-    a: El recinto abre todos los días de la semana de 9:30am a 4:30pm. Llegue con tiempo suficiente para ver los patios antes del cierre, sobre todo si ha reservado una visita guiada.
+    a: El recinto abre de 9:30am a 4:30pm todos los días excepto el día de Navidad. Llegue con tiempo suficiente para ver los patios antes del cierre, sobre todo si ha reservado una visita guiada.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Una hora basta para recorrer los patios y las exposiciones a su ritmo. Si se apunta a una visita guiada o teatralizada, cuente con hasta dos horas.
   - q: ¿Hay que reservar la visita guiada?
@@ -53,7 +53,7 @@ Los autobuses de Metro Tasmania salen del centro por Macquarie Street en direcci
 
 Reserve las visitas con antelación. Tienen horarios fijos y grupos limitados, así que presentarse sin reserva puede suponer una larga espera o quedarse sin plaza. Las reservas las gestiona la Port Arthur Historic Site Management Authority, entidad que administra el recinto. Los precios de las entradas figuran en su web oficial y en la recepción; en Tasmania lo habitual es pagar con tarjeta.
 
-Si es posible, acuda temprano. Así dispondrá de más tiempo en los patios antes del cierre de las 4:30pm, y tras una primera visita guiada aún le quedará margen para pasear. El horario es el mismo todos los días de la semana: de 9:30am a 4:30pm.
+Si es posible, acuda temprano. Así dispondrá de más tiempo en los patios antes del cierre de las 4:30pm, y tras una primera visita guiada aún le quedará margen para pasear. El recinto abre de 9:30am a 4:30pm todos los días excepto el día de Navidad.
 
 Conviene tratar este lugar tanto como un memorial como un museo. Muchos visitantes son tasmanos que buscan el rastro de un antepasado convicto, y es posible encontrarse a alguien inmóvil ante un nombre. Hable en voz baja y rodéelo con discreción. Si sospecha que en su propio árbol genealógico figura una convicta, pregunte en recepción: los investigadores del recinto saben dónde se guardan los archivos.
 

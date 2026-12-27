@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nara-yoshikien-garden
-srcHash: '758ce0426ab4'
+srcHash: '3ec8d1a26d51'
 title: 'Jardín Yoshikien: Guía de viaje de Nara (4.6★)'
-description: 'El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto todos los días de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. 4.6★ (1.330 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto todos los días de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. Los visitantes extranjeros actualmente entran gratis. Los fines de semana, el momento más tranquilo es entre las 16:00 y las 17:00, y el más concurrido de mediodía a las 15:00, así que lo ideal es ir a última hora de la tarde.
+description: 'El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. 4.6★ (1.330 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. Los visitantes extranjeros actualmente entran gratis. Los fines de semana, la mayor tranquilidad se disfruta a partir de las 16:00 y la mayor afluencia se da de mediodía a las 15:00, así que procura llegar a las 16:00, antes de la última entrada a las 16:30.
 faq:
   - q: ¿La entrada al jardín Yoshikien es gratuita?
     a: 'Sí, para los visitantes internacionales: los turistas extranjeros actualmente obtienen entrada gratuita presentando identificación, mientras que los visitantes nacionales japoneses pagan una pequeña tarifa de entrada en la puerta. Las políticas pueden cambiar, así que conviene confirmarlo al llegar.'
   - q: ¿Cómo se llega al jardín Yoshikien desde la estación de Nara?
     a: Es una caminata de unos 20-25 minutos desde la estación JR Nara o la estación Kintetsu Nara, atravesando Nara Park y pasando por los prados de los ciervos en dirección a Todai-ji, con el jardín situado justo después del jardín Isuien.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los fines de semana, entre las 16:00 y las 17:00 es cuando hay más calma, justo antes del cierre. Conviene evitar el mediodía de los fines de semana, especialmente de 12:00 a 15:00, cuando está más concurrido con excursionistas de un día.
+    a: Los fines de semana, procura llegar a las 16:00 para disfrutar del momento más tranquilo del día. La última entrada es a las 16:30 y el jardín cierra a las 17:00. Conviene evitar el mediodía de los fines de semana, especialmente de 12:00 a 15:00, cuando está más concurrido con excursionistas de un día.
   - q: ¿Cuánto tiempo debería dedicar a Yoshikien?
     a: Calcule entre 30 y 45 minutos para recorrer los tres jardines y sentarse en la terraza de la casa de té; añada más tiempo si lo combina con el vecino Isuien.
   - q: ¿Cuál es la mejor temporada para ver Yoshikien?
@@ -55,13 +55,13 @@ La primavera trae verdor fresco y, ocasionalmente, flores de ciruelo o cerezo en
 
 ## Cuándo ir
 
-El jardín abre todos los días en el horario diurno habitual, con la última entrada normalmente alrededor de las 16:30, algo que conviene confirmar al llegar. Los fines de semana, la mayor afluencia se da entre el mediodía y las 15:00, justo cuando los excursionistas de Osaka y Kioto pasan por Nara Park.
+El jardín abre de 9:00 a 17:00 y la última entrada es a las 16:30. Cierra todos los años del 24 al 28 de febrero. Los fines de semana, la mayor afluencia se da entre el mediodía y las 15:00, justo cuando los excursionistas de Osaka y Kioto pasan por Nara Park.
 
-Si lo visitas en fin de semana, la franja tranquila es de 16:00 a 17:00, justo antes del cierre, cuando la luz se vuelve dorada y las multitudes se han reducido a casi nada. Las mañanas entre semana, poco después de la apertura, también son una apuesta segura, antes de que los grupos turísticos terminen de desayunar y se dirijan hacia aquí.
+Si lo visitas en fin de semana, procura llegar a las 16:00, cuando la luz se vuelve dorada y ya casi no queda gente. Las mañanas entre semana, poco después de la apertura, también son una apuesta segura, antes de que los grupos turísticos terminen de desayunar y se dirijan hacia aquí.
 
 ## Cómo visitarlo como un local
 
-Los locales tratan Yoshikien como una parada de descompresión después de la intensidad de Todai-ji y las multitudes de ciervos, no como un destino estrella; visítalo con ese mismo espíritu. Ve a última hora de la tarde, especialmente cerca del cierre, para disfrutar de los senderos más vacíos y la luz más suave.
+Los locales tratan Yoshikien como una parada de descompresión después de la intensidad de Todai-ji y las multitudes de ciervos, no como un destino estrella; visítalo con ese mismo espíritu. Ve a las 16:00 para disfrutar de los senderos más despejados y la luz más suave.
 
 Lleva tu pasaporte o identificación. Como visitante internacional, normalmente obtienes entrada gratuita, a diferencia de los visitantes nacionales, que pagan una pequeña tarifa de entrada; el personal de la puerta te lo preguntará.
 

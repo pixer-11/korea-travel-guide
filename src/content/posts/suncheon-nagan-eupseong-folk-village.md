@@ -22,11 +22,10 @@ gallery:
 place:
   id: ChIJI5PLIS3-bTURUimpUBjPQto
   name: Nagan Eupseong Folk Village
-  address: '6-4 Pyeongchon-ri, Nagan-myeon, Suncheon, Jeollanam-do, South Korea'
+  address: 6-4 Pyeongchon-ri, Nagan-myeon, Suncheon, Jeollanam-do, South Korea
   rating: 4.3
   userRatingsTotal: 6573
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15727360552070621522&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15727360552070621522&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 34.907295399999995
   lng: 127.3411258
@@ -35,7 +34,6 @@ place:
     weekdayQuiet:
       - 9
       - 10
-      - 17
     weekendBusy:
       - 10
       - 11
@@ -46,14 +44,7 @@ place:
       - 16
     venueId: ven_6f7451506a4255706d6955525554622d3353494c5035494a496843
   phone: +82 61-749-8831
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - suncheon
   - Naganeupseong
@@ -73,13 +64,13 @@ faq:
   - q: Is there an entrance fee?
     a: There is typically a modest admission fee to enter the walled village, though exact pricing changes over time. Confirm current rates locally or via Suncheon's official tourism resources before visiting.
   - q: What's the best time of year to visit?
-    a: Spring and autumn offer the mildest weather and best light for photos; summer is humid and busier with domestic visitors, while winter is quiet but colder with fewer active craft demonstrations.
+    a: Spring and autumn offer the mildest weather and best light for photos; summer is humid and busier with domestic visitors, while winter is quiet but colder with fewer active craft demonstrations. The village opens daily from 9am to 5:30pm from November to January, 9am to 6pm from February to April and in October, and 8:30am to 6:30pm from May to September.
   - q: What else can I combine with this trip in Suncheon?
     a: Suncheon Bay Wetland Reserve and Suncheon Bay National Garden are both about 30–40 minutes away by car and make for a natural full-day itinerary alongside the folk village.
 aiGenerated: true
 draft: false
 country: South Korea
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-28'
 ---
 
 ## Why go
@@ -92,11 +83,11 @@ It's a low-key, unhurried counterpart to more famous sites like Hahoe or Yangdon
 
 Nagan Eupseong sits at 6-4 Pyeongchon-ri, Nagan-myeon, in Suncheon, Jeollanam-do, roughly 30 minutes by car or intercity bus from downtown Suncheon and Suncheon Station (KTX and regular trains connect here from Seoul, Yeosu, and Gwangju). From Suncheon's intercity bus terminal, regional buses run to Nagan-myeon several times a day; ask staff for the bus heading toward "Nagan Eupseong" or "Nagan-myeon," as schedules are limited compared to city routes, so check current times before heading out.
 
-Driving is the most flexible option, there's a parking area near the entrance, and a taxi from Suncheon Station takes about 25–30 minutes. If you're combining this with Suncheon Bay National Garden or the Suncheonman Bay Wetland Reserve, renting a car for the day makes logistics far easier, since both sites are spread across the city's outskirts.
+Driving is the most flexible option. There's a parking area near the entrance, and a taxi from Suncheon Station takes about 25–30 minutes. If you're combining this with Suncheon Bay National Garden or the Suncheonman Bay Wetland Reserve, renting a car for the day makes logistics far easier, since both sites are spread across the city's outskirts.
 
 ## What to see and do
 
-Enter through one of the restored gates and climb onto the fortress wall, it circles the village for roughly 1.4 km and offers elevated views over the thatched roofs and surrounding rice paddies. Inside, wander the packed-earth lanes past private homes (many still occupied, so be respectful of doorways and yards), the old government office building, a village well, and preserved trees said to be centuries old.
+Enter through one of the restored gates and climb onto the fortress wall. It circles the village for roughly 1.4 km and offers elevated views over the thatched roofs and surrounding rice paddies. Inside, wander the packed-earth lanes past private homes (many still occupied, so be respectful of doorways and yards), the old government office building, a village well, and preserved trees said to be centuries old.
 
 Look for the small workshops where locals demonstrate traditional crafts like straw weaving, pottery, or natural dyeing. These are usually seasonal, so availability varies. Traditional performances, including pansori or folk music, are sometimes staged in an open courtyard area, particularly on weekends and around Korean holidays. Food stalls and small restaurants within or near the village serve regional Jeollanam-do fare. Expect dishes built around local rice, wild greens (namul), and makgeolli rice wine.
 
@@ -104,7 +95,7 @@ Give yourself at least 90 minutes to see the fortress wall and main lanes, and u
 
 ## When to go
 
-Spring (April–May) and autumn (September–November) bring the mildest weather and the most photogenic light on the thatched roofs, especially early morning before tour groups arrive. Summer is humid and can be crowded with domestic tourists during school holidays, while winter is quieter but colder, with fewer craft demonstrations running. Weekday visits generally mean thinner crowds and a better chance to see residents going about ordinary chores rather than posing for photos.
+Spring (April–May) and autumn (September–November) bring the mildest weather and the most photogenic light on the thatched roofs, especially early morning before tour groups arrive. Summer is humid and can be crowded with domestic tourists during school holidays, while winter is quieter but colder, with fewer craft demonstrations running. Weekday visits generally mean thinner crowds and a better chance to see residents going about ordinary chores rather than posing for photos. The village closes at 5:30pm from November to January, 6pm from February to April and in October, and 6:30pm from May to September.
 
 ## Nearby & tips
 

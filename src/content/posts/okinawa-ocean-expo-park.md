@@ -1,6 +1,6 @@
 ---
 title: 'Ocean Expo Park: Okinawa Travel Guide (4.5★)'
-description: Ocean Expo Park in Motobu, northern Okinawa, is open daily from 8:00 AM to 6:00 PM and is best tackled first thing at opening or after 4pm when tour buses thin out. 4.5★ (19,231 reviews). What visitors say, hours, and tips.
+description: Ocean Expo Park in Motobu, northern Okinawa, is open daily from 8am to 6pm. Arrive at opening for a half-day visit or after 4pm for a shorter look when tour buses thin out. 4.5★ (19,231 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Okinawa
 category: attraction
@@ -45,36 +45,21 @@ place:
 tags:
   - okinawa
   - park
-quickAnswer: Ocean Expo Park in Motobu, northern Okinawa, is open daily from 8:00 AM to 6:00 PM and is best tackled first thing at opening or after 4pm when tour buses thin out. Give yourself at least half a day (the Churaumi Aquarium alone deserves two to three hours) and expect crowds, since this is one of Okinawa's most-visited sites. Admission to the park itself is free; only the aquarium and a few sub-attractions charge entry.
+quickAnswer: Ocean Expo Park in Motobu, northern Okinawa, is open daily from 8am to 6pm. Arrive at opening for a half-day visit or after 4pm for a shorter look when tour buses thin out. Give yourself at least half a day (the Churaumi Aquarium alone deserves two to three hours) and expect crowds, since this is one of Okinawa's most-visited sites. Admission to the park itself is free; only the aquarium and a few sub-attractions charge entry.
 faq:
   - q: How much time should I budget for Ocean Expo Park?
-    a: >-
-      Plan for at least half a day. The Churaumi Aquarium alone takes 2-3 hours,
-      and the gardens, beach, and traditional village add another 2 hours if you
-      want to see them all.
+    a: Plan for at least half a day. The Churaumi Aquarium alone takes 2-3 hours, and the gardens, beach, and traditional village add another 2 hours if you want to see them all.
   - q: Is entry to Ocean Expo Park free?
-    a: >-
-      Yes, the park grounds, Emerald Beach, and Okinawa Traditional Village are
-      free. Only the Churaumi Aquarium and a couple of smaller facilities like
-      the Tropical Dream Center charge separate admission.
+    a: Yes, the park grounds, Emerald Beach, and Okinawa Traditional Village are free. Only the Churaumi Aquarium and a couple of smaller facilities like the Tropical Dream Center charge separate admission.
   - q: What's the best time to visit to avoid crowds?
-    a: >-
-      Arrive right at opening (8:00 AM) or after 4:00 PM, when tour bus groups
-      have thinned out. Avoid Japanese school holiday periods, especially late
-      July through August and Golden Week in early May.
+    a: Arrive when the grounds open at 8am, or after 4pm for a shorter visit once tour bus groups have thinned out. Through 31 March 2027, parts of the park close on Wednesdays or the next weekday if Wednesday is a holiday. Avoid Japanese school holiday periods, especially late July through August and Golden Week in early May.
   - q: How do I get to Ocean Expo Park from Naha?
-    a: >-
-      It's about 90 minutes by car via the expressway, or roughly two hours by
-      highway bus from Naha Bus Terminal. There's no train service on this part
-      of Okinawa, so a rental car is the most flexible option.
+    a: It's about 90 minutes by car via the expressway, or roughly two hours by highway bus from Naha Bus Terminal. There's no train service on this part of Okinawa, so a rental car is the most flexible option.
   - q: Can I swim at Ocean Expo Park?
-    a: >-
-      Yes, Emerald Beach inside the park offers calm, shallow swimming and is
-      open seasonally, typically through the warmer months. It's far less
-      crowded than the aquarium queues.
+    a: Yes, Emerald Beach inside the park offers calm, shallow swimming and is open seasonally, typically through the warmer months. It's far less crowded than the aquarium queues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-15'
+updatedDate: '2026-12-28'
 ---
 ## Why Ocean Expo Park anchors a trip to northern Okinawa
 
@@ -84,7 +69,7 @@ The whale sharks are the headline. But the real pleasure is how the whole place 
 
 ## Getting there
 
-Ocean Expo Park sits in Motobu, Kunigami District, about 90 minutes north of Naha by car or expressway bus. Most visitors rent a car. There's no train service on Okinawa's main island, and this stretch of coast is built for driving.
+Ocean Expo Park sits in Motobu, Kunigami District, about 90 minutes north of Naha by car. Most visitors rent a car. There's no train service on Okinawa's main island, and this stretch of coast is built for driving.
 
 Highway buses run from Naha Bus Terminal and take roughly two hours depending on traffic. If you're staying near Nago or the Churaura resorts, it's a much shorter hop.
 
@@ -95,7 +80,7 @@ Parking is plentiful and free, spread across several numbered lots. Lot targets:
 
 ## What to see beyond the aquarium
 
-The Churaumi Aquarium is the reason most people book the trip, its Kuroshio Tank, a wall of glass holding whale sharks and manta rays, is genuinely one of the largest single aquarium tanks in the world. Budget two to three hours here alone.
+The Churaumi Aquarium is the reason most people book the trip. Its Kuroshio Tank, a wall of glass holding whale sharks and manta rays, is one of the largest single aquarium tanks in the world. Budget two to three hours here alone. The aquarium normally opens from 8:30am to 6:30pm, with last admission at 5:30pm.
 
 Outside, the park keeps giving:
 
@@ -108,7 +93,7 @@ Walking between sections takes time (this is a genuine park, not a single buildi
 
 ## When to go
 
-The park is open daily, 8:00 AM to 6:00 PM, year-round. Peak crowding hits during Japanese school holidays, late July through August, and around Golden Week in early May.
+The park grounds open daily from 8am to 6pm. Through 31 March 2027, parts of the park close on Wednesdays or the next weekday if Wednesday is a holiday. The aquarium, dolphin lagoon, sea turtle pavilion and manatee pavilion stay open on those days. The botanical garden, Marine Culture Museum and Okinawa Folk Village close on those days but normally open from 8:30am to 5:30pm, with last admission at 5pm. Peak crowding hits during Japanese school holidays, late July through August, and around Golden Week in early May.
 
 Summer brings the best beach weather but also heat that makes midday walking between sections uncomfortable. Spring (March–April) and autumn (October–November) offer milder temperatures and thinner crowds.
 
@@ -116,11 +101,11 @@ Whichever season, aim for the first hour after opening. Tour groups tend to arri
 
 ## How to visit like a local
 
-Because this is one of Okinawa's most-visited attractions, the smart move isn't finding a quiet version of it. It's timing your visit to dodge the peak. Arrive right at 8am or after 4pm, when tour buses have cleared out and the aquarium's Kuroshio Tank room briefly empties.
+Because this is one of Okinawa's most-visited attractions, the smart move isn't finding a quiet version of it. It's timing your visit to dodge the peak. Arrive at the park at 8am for the aquarium's 8:30am opening, or visit after 4pm but before last admission at 5:30pm, when tour buses have cleared out and the aquarium's Kuroshio Tank room briefly empties.
 
 Buy your aquarium ticket online in advance where possible; it saves a queue at the counter and lets you walk straight to the turnstile. Most food stalls and the aquarium ticket counters accept credit cards and Japan's IC transit cards (Suica, ICOCA), though carrying some cash is still wise for smaller vendors.
 
-Don't rush straight to the whale sharks and leave. The mistake most first-timers make is treating this as an aquarium visit with a park attached, when it's really the reverse. The aquarium is one stop inside a much larger grounds.
+Don't rush straight to the whale sharks and leave. The mistake most first-timers make is treating this as an aquarium visit with a park attached, when it's really the reverse. The aquarium is one stop inside a much larger park.
 
 Pack a swimsuit if you're visiting in warmer months; Emerald Beach is free and uncrowded compared to the aquarium queues. Sunscreen and a hat matter more than most visitors expect. There's a lot of open, shadeless walking between the gardens and the museum village.
 

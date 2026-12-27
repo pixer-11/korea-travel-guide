@@ -1,6 +1,6 @@
 ---
 title: 'Nikko Tamozawa Imperial Villa Memorial Park: Travel Guide'
-description: Nikko Tamozawa Imperial Villa Memorial Park sits in the town of Nikko, a short walk from Tosho-gu shrine, and is open every day except Tuesday from 9am to 5pm. 4.4★ (2,460 reviews). What visitors say, hours, and tips.
+description: Nikko Tamozawa Imperial Villa Memorial Park sits in the town of Nikko, a short walk from Tosho-gu shrine, and opens at 9am, usually closing on Tuesdays. 4.4★ (2,460 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nikko
 category: attraction
@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJCzJYqt2mH2ARUD_73pkGbCM
   name: Nikko Tamozawa Imperial Villa Memorial Park
-  address: '8-27 Honchō, Nikko, Tochigi 321-1434, Japan'
+  address: 8-27 Honchō, Nikko, Tochigi 321-1434, Japan
   rating: 4.4
   userRatingsTotal: 2460
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2552422346752999248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2552422346752999248&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.7525307
   lng: 139.59114209999998
   phone: +81 288-53-6767
-  openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: Closed'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: 9:00 AM – 5:00 PM'
-    - 'Sunday: 9:00 AM – 5:00 PM'
   busyness:
     updated: 2026-09-14T00:00:00.000Z
     weekdayBusy:
@@ -57,42 +48,25 @@ place:
       - 14
       - 15
     venueId: ven_4d4362476b7033375f4455524132486d327471594a7a434a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - nikko
   - park
-quickAnswer: >-
-  Nikko Tamozawa Imperial Villa Memorial Park sits in the town of Nikko, a short
-  walk from Tosho-gu shrine, and is open every day except Tuesday from 9am to
-  5pm. It's best visited on a weekday morning, since weekends between 10am and
-  4pm draw the heaviest crowds through its wooden corridors. Budget 60-90
-  minutes to walk the 106-room villa and its landscaped garden.
+quickAnswer: Nikko Tamozawa Imperial Villa Memorial Park sits in the town of Nikko, a short walk from Tosho-gu shrine, and opens at 9am, usually closing on Tuesdays. It closes at 5pm from April to October and 4:30pm from November to March, with last admission at 4pm and 3:45pm respectively. It's best visited on a weekday morning when the park is open, since weekends between 10am and 4pm draw the heaviest crowds through its wooden corridors. Budget 60-90 minutes to walk the 106-room villa and its landscaped garden.
 faq:
   - q: How do I get to Tamozawa Imperial Villa from Nikko Station?
-    a: >-
-      It's about a 15-20 minute walk from both Nikko and Tobu-Nikko stations,
-      following the same road that leads up to Shinkyo Bridge and Tosho-gu, then
-      continuing slightly further along Honcho.
+    a: It's about a 15-20 minute walk from both Nikko and Tobu-Nikko stations, following the same road that leads up to Shinkyo Bridge and Tosho-gu, then continuing slightly further along Honcho.
   - q: What day is it closed?
-    a: >-
-      Tuesdays. Every other day it's open 9am to 5pm, so plan around that if
-      Tuesday is your only free day in Nikko.
+    a: Usually Tuesdays, or the following day if Tuesday is a public holiday. It's open every day from 2 to 5 January, 10 April to 9 May, 13 to 16 August and 15 October to 14 November. It closes from 29 December to 1 January inclusive. From April to October it's open from 9am to 5pm, with last admission at 4pm. From November to March it's open from 9am to 4:30pm, with last admission at 3:45pm.
   - q: How long should I spend there?
-    a: >-
-      Most people spend 60-90 minutes covering both the 106-room villa interior
-      and a loop through the strolling garden.
+    a: Most people spend 60-90 minutes covering both the 106-room villa interior and a loop through the strolling garden.
   - q: When is the best time to avoid crowds?
-    a: >-
-      Weekday mornings are quietest. Weekends get busiest between 10am and 4pm,
-      largely tour groups arriving after visiting Tosho-gu, so an early weekday
-      visit is your best bet.
+    a: Weekday mornings when the park is open are quietest. Weekends get busiest between 10am and 4pm, largely tour groups arriving after visiting Tosho-gu, so an early weekday visit is your best bet.
   - q: Is it worth visiting alongside Tosho-gu?
-    a: >-
-      Yes, they're close enough to combine in one outing. Tamozawa offers a very
-      different pace, a quiet wooden palace and garden rather than the ornate,
-      crowded shrine complex.
+    a: Yes, they're close enough to combine in one outing. Tamozawa offers a very different pace, a quiet wooden palace and garden rather than the ornate, crowded shrine complex.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-27'
+updatedDate: '2026-12-28'
 ---
 
 Most visitors to Nikko funnel straight from the station to Tosho-gu and never notice the turnoff toward this old imperial retreat. That's a mistake, because Tamozawa is one of the largest wooden palace buildings left in Japan, and walking through it feels nothing like queuing at a shrine.
@@ -117,13 +91,14 @@ Benches are scattered along the water's edge; it's one of the few spots in centr
 
 ## Planning around the opening hours
 
-The park is closed on Tuesdays, so don't build a Tuesday itinerary around it. Every other day it runs 9am to 5pm.
+The park usually closes on Tuesdays, or the following day if Tuesday is a public holiday. It opens every day from 2 to 5 January, 10 April to 9 May, 13 to 16 August and 15 October to 14 November.
 
-- Open: Wednesday–Monday, 9am–5pm
-- Closed: Tuesdays
+- April to October: 9am to 5pm
+- November to March: 9am to 4:30pm
+- Closed from 29 December to 1 January
 - Typical visit length: 60–90 minutes for the villa and garden combined
 
-Last entry is usually earlier than closing time since staff need to walk the last visitors out, so don't arrive at 4:45pm expecting a full look.
+Last entry is at 4pm from April to October and 3:45pm from November to March, so don't arrive at 4:45pm expecting a full look.
 
 ## Avoiding the weekend crush
 

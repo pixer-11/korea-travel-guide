@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: shanghai-yu-garden
-srcHash: '742153d6055d'
+srcHash: '399d6eac42ab'
 title: 'Jardín Yu: Guía de viaje de Shanghái (4.5★)'
-description: 'El Jardín Yu es un jardín de 2 hectáreas de la dinastía Ming (construido en 1577) en la Ciudad Vieja de Shanghái, repleto de rocallas, estanques con carpas koi, puentes en zigzag y pabellones tallados, abierto de martes a domingo, de 9:00 a 16:30 (cerrado los lunes). 4.5★ (5,796 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Yu es un jardín de 2 hectáreas de la dinastía Ming (construido en 1577) en la Ciudad Vieja de Shanghái, repleto de rocallas, estanques con carpas koi, puentes en zigzag y pabellones tallados, abierto de martes a domingo, de 9:00 a 16:30 (cerrado los lunes). Llega justo a las 9am, ya que es uno de los sitios más visitados de Shanghái y los senderos entre las rocallas son tan estrechos que una tarde concurrida cambia toda la experiencia. Reserva entre 60 y 90 minutos para el jardín en sí, además de tiempo extra para perderte en el bazar que lo rodea.
+description: 'El Jardín Yu es un jardín de 2 hectáreas de la dinastía Ming (construido en 1577) en la Ciudad Vieja de Shanghái, repleto de rocallas, estanques con carpas koi, puentes en zigzag y pabellones tallados. Abre de 9:00 a 16:30 y cierra los lunes, excepto los festivos. 4.5★ (5,796 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Yu es un jardín de 2 hectáreas de la dinastía Ming (construido en 1577) en la Ciudad Vieja de Shanghái, repleto de rocallas, estanques con carpas koi, puentes en zigzag y pabellones tallados. Abre de 9:00 a 16:30 y cierra los lunes, excepto los festivos. Llega justo a las 9am, ya que es uno de los sitios más visitados de Shanghái y los senderos entre las rocallas son tan estrechos que una tarde concurrida cambia toda la experiencia. Reserva entre 60 y 90 minutos para el jardín en sí, además de tiempo extra para perderte en el bazar que lo rodea.
 faq:
   - q: ¿Cuánto tiempo debo destinar al Jardín Yu?
     a: Calcula entre 60 y 90 minutos dentro del jardín en sí. Si también quieres explorar el bazar Yuyuan (Yuyuan Bazaar) que lo rodea, con sus tiendas y puestos de comida, suma otra 1–2 horas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo llego al Jardín Yu en metro?
     a: Toma la Línea 10 del metro hasta la estación Yuyuan Garden (Yuyuan Garden Station); el jardín y el bazar están a poca distancia a pie de las salidas. También se puede llegar caminando desde el Bund en 10–15 minutos hacia el oeste.
   - q: ¿El Jardín Yu abre todos los días?
-    a: No, permanece cerrado los lunes. Abre de martes a domingo, de 9:00 AM a 4:30 PM.
+    a: No, cierra los lunes, salvo que sea festivo. Abre de martes a domingo, de 9:00 AM a 4:30 PM, con último acceso a las 4:00 PM.
   - q: ¿El jardín y el bazar Yuyuan son lo mismo?
     a: No. El Jardín Yu es el jardín de la dinastía Ming propiamente dicho, con entrada pagada; el bazar Yuyuan (Yuyuan Bazaar) es el laberinto de tiendas, casas de té y puestos de comida que lo rodean, de entrada libre. Muchos visitantes solo se dan cuenta de la diferencia una vez que llegan.
 ---
@@ -40,7 +40,7 @@ Muchos visitantes no se dan cuenta de que el jardín y el bazar que lo rodea son
 
 ## Cuándo ir
 
-El jardín abre de martes a domingo, en el horario diurno habitual, y permanece cerrado todo el lunes; tenlo en cuenta si el lunes es tu único día libre en Shanghái. Dentro del horario de apertura, la luz es mejor durante la primera hora tras la apertura, cuando el sol bajo atraviesa las rocallas y la multitud aún no se ha acumulado.
+El jardín abre de martes a domingo, de 9:00 AM a 4:30 PM, y cierra los lunes, salvo que sea festivo. El último acceso es a las 4:00 PM. Tenlo en cuenta si el lunes es tu único día libre en Shanghái. Dentro del horario de apertura, la luz es mejor durante la primera hora tras la apertura, cuando el sol bajo atraviesa las rocallas y la multitud aún no se ha acumulado.
 
 La primavera (por las magnolias y las glicinias) y el otoño son las estaciones más agradables en cuanto al clima; el verano en Shanghái es tan caluroso y húmedo que los corredores en sombra se convierten en un refugio genuinamente útil, y no solo en un elemento decorativo.
 

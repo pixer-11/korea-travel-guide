@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: rome-roman-forum
-srcHash: 'da93f0401352'
+srcHash: '4b92cfe9f01e'
 title: 'Foro Romano: Guía de viaje de Roma (4,8★)'
-description: 'Entra al Foro Romano justo a las 9:00 (por la entrada de Via della Salaria Vecchia, cerca del Arco de Tito, o combinado con la entrada del Coliseo/Palatino) para adelantarte a los grupos turísticos: entre las 9:00 y las 10:00 es el momento más tranquilo todos los días, mientras que entre las 11:00 y las 14:00 los fines de semana es cuando hay más aglomeraciones. 4,8★ (148.577 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Entra al Foro Romano justo a las 9:00 (por la entrada de Via della Salaria Vecchia, cerca del Arco de Tito, o combinado con la entrada del Coliseo/Palatino) para adelantarte a los grupos turísticos: entre las 9:00 y las 10:00 es el momento más tranquilo todos los días, mientras que entre las 11:00 y las 14:00 los fines de semana es cuando hay más aglomeraciones. Calcula entre dos y tres horas para recorrer la Vía Sacra, el Templo de Saturno y subir a la Colina del Palatino, y ten en cuenta que el sitio cierra a las 16:30 todos los días, así que planea una visita por la mañana o a primera hora de la tarde.'
+description: 'Entra al Foro Romano a las 9:00 por la entrada cercana al Arco de Tito o por la de Largo della Salara Vecchia para adelantarte a los grupos turísticos. La hora más tranquila todos los días es de 9:00 a 10:00, y los fines de semana la afluencia alcanza su punto máximo entre las 11:00 y las 14:00. 4,8★ (148.577 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Entra al Foro Romano a las 9:00 por la entrada cercana al Arco de Tito o por la de Largo della Salara Vecchia para adelantarte a los grupos turísticos. La hora más tranquila todos los días es de 9:00 a 10:00, y los fines de semana la afluencia alcanza su punto máximo entre las 11:00 y las 14:00. Calcula entre dos y tres horas para recorrer la Vía Sacra, visitar el Templo de Saturno y subir a la Colina del Palatino. En invierno, el sitio abre a las 9:00 y cierra a las 16:30, así que en esa época planea la visita por la mañana o a primera hora de la tarde. En verano permanece abierto hasta las 19:15.
 faq:
   - q: ¿Cuál es el horario de apertura del Foro Romano?
-    a: Abre todos los días de 9:00 a 16:30 durante todo el año, y la última entrada suele ser bastante antes del cierre; no hay horario nocturno, así que planea una visita por la mañana o a primera hora de la tarde.
+    a: El Foro abre todos los días a las 9:00. Cierra a las 16:30 desde finales de octubre hasta febrero, a las 17:30 en marzo, a las 19:15 desde finales de marzo hasta septiembre y a las 18:30 en octubre. La última entrada es una hora antes del cierre. Normalmente cierra el 25 de diciembre y el 1 de enero.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los datos de afluencia muestran que entre las 9:00 y las 10:00 es el momento más tranquilo tanto en días de semana como en fines de semana. Trata de evitar el tramo de 11:00 a 14:00 los sábados y domingos, cuando hay más gente.
   - q: ¿Cómo se llega al Foro Romano?
-    a: Toma la Línea B del metro hasta la estación Colosseo y camina unos dos minutos hasta la entrada cerca del Arco de Tito. Otra entrada alternativa está en Via della Salaria Vecchia, debajo de la Piazza del Campidoglio.
+    a: Toma la Línea B del metro hasta la estación Colosseo y camina unos dos minutos hasta la entrada cerca del Arco de Tito. Hay otra entrada en Largo della Salara Vecchia, junto a Via dei Fori Imperiali.
   - q: ¿Cuánto tiempo debo planear para la visita?
-    a: Calcula entre dos y tres horas solo para el Foro, más si lo combinas con la Colina del Palatino, que comparte la misma entrada y el mismo billete.
+    a: Calcula al menos dos horas para el Foro, o cerca de tres si también visitas la Colina del Palatino, que comparte con el Foro el billete y la zona de acceso.
   - q: ¿La entrada está combinada con la del Coliseo?
     a: Sí, un único billete suele incluir el Foro Romano, la Colina del Palatino y el Coliseo, con una entrada a cada uno dentro de un período de validez determinado. Cómpralo en línea con antelación para evitar las colas.
 ---
@@ -32,11 +32,11 @@ Más adelante, las enormes bóvedas artesonadas de la Basílica de Majencio te d
 
 ## Cómo llegar
 
-La parada de metro más cercana es Colosseo, en la Línea B, a dos minutos a pie de la entrada principal cerca del Arco de Tito. Si vienes desde el lado de los Museos Capitolinos, también puedes acceder por Via della Salaria Vecchia, debajo de la Piazza del Campidoglio. Un único billete combinado incluye el Foro Romano, la Colina del Palatino y el Coliseo, válido para una entrada a cada uno dentro de un período determinado (normalmente 24 horas); comprarlo en línea con antelación te evita la cola que se forma en la entrada del Coliseo, ya que las entradas del Foro están mucho menos congestionadas.
+La parada de metro más cercana es Colosseo, en la Línea B, a dos minutos a pie de la entrada principal cerca del Arco de Tito. Si vienes desde el lado de los Museos Capitolinos, usa la entrada de Largo della Salara Vecchia, junto a Via dei Fori Imperiali. Un único billete combinado incluye el Foro Romano, la Colina del Palatino y el Coliseo, válido para una entrada a cada uno dentro de un período determinado (normalmente 24 horas); comprarlo en línea con antelación te evita la cola que se forma en la entrada del Coliseo, ya que las entradas del Foro están mucho menos congestionadas.
 
 ## Cuándo ir
 
-El Foro mantiene un horario de apertura fijo todos los días de la semana, así que no hay ningún resquicio de madrugada o de noche: organiza tu visita dentro de ese horario y ten en cuenta que la última entrada suele ser considerablemente anterior al cierre. La afluencia habitual muestra que entre las 9:00 y las 10:00 es la hora más tranquila tanto en días de semana como en fines de semana, antes de que empiecen a llegar en masa los grupos turísticos.
+El Foro abre todos los días de la semana a las 9:00 y la hora de cierre varía entre las 16:30 en invierno y las 19:15 en verano, así que no hay forma de entrar de madrugada ni a última hora de la noche. La última entrada es una hora antes del cierre. La afluencia habitual muestra que entre las 9:00 y las 10:00 es la hora más tranquila tanto en días de semana como en fines de semana, antes de que empiecen a llegar en masa los grupos turísticos.
 
 Si visitas el sitio en sábado o domingo, trata de evitar el tramo de 11:00 a 14:00, cuando los caminos alrededor del Arco de Tito y la Curia se congestionan de verdad. Las tardes de primavera y otoño son agradables en cuanto a temperatura, pero conviene tener en cuenta el sol de pleno verano, con casi nada de sombra en todo el valle abierto: una franja horaria temprana importa aún más de junio a septiembre.
 

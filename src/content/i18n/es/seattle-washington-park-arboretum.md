@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: seattle-washington-park-arboretum
-srcHash: 'fa2b85e5f332'
+srcHash: 'c0c783bf55ec'
 title: 'Washington Park Arboretum: Guía de viaje de Seattle (4.8★)'
-description: 'El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días de 8:00 a 20:00 y su acceso es gratuito durante ese horario. 4.8★ (8,374 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días de 8:00 a 20:00 y se puede recorrer gratis en cualquier momento dentro de ese horario. Los fines de semana se llena entre las 11:00 y las 18:00, así que si prefiere senderos más tranquilos, llegue justo a las 8:00. El Jardín Japonés, dentro del arboreto, cobra entrada aparte y tiene su propio horario, así que conviene confirmarlo antes de ir.
+description: 'El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días al amanecer y se puede recorrer a pie gratis durante el horario de apertura. 4.8★ (8,374 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Washington Park Arboretum, en la zona de Madison Valley/Montlake de Seattle, abre todos los días al amanecer y se puede recorrer a pie gratis durante el horario de apertura. Los fines de semana se llena entre las 11:00 y las 18:00, así que si prefiere senderos más tranquilos, llegue justo a las 8:00. El Jardín Japonés, dentro del arboreto, cobra entrada aparte y tiene su propio horario, así que conviene confirmarlo antes de ir.
 faq:
   - q: ¿Cuál es el horario del Washington Park Arboretum?
-    a: Abre todos los días de 8:00 a 20:00, durante todo el año. El Jardín Japonés que hay dentro tiene su propio horario y su propia entrada, así que conviene consultarlos por separado.
+    a: El recinto abre todos los días al amanecer. Por precaución, termine el paseo al anochecer o a las 20:00, lo que ocurra primero. El Jardín Japonés que hay dentro tiene su propio horario y su propia entrada, así que conviene consultarlos por separado.
   - q: ¿Cuándo es el mejor momento para evitar las multitudes?
-    a: Las mañanas de entre semana son tranquilas durante toda la franja de 8:00 a 20:00. Los fines de semana, conviene llegar justo a las 8:00, ya que la afluencia aumenta de forma constante entre las 11:00 y las 18:00.
+    a: Las mañanas de entre semana son siempre tranquilas. Los fines de semana, conviene llegar justo a las 8:00, ya que la afluencia aumenta de forma constante entre las 11:00 y las 18:00.
   - q: ¿Hay que pagar entrada?
     a: El recinto principal del arboreto es gratuito y de acceso público. Solo el Jardín Japonés de Seattle, que funciona por separado, cobra entrada, normalmente una tarifa modesta; conviene confirmar el precio actual antes de ir.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -41,17 +41,17 @@ Foster Island, en el extremo norte del arboreto, se conecta mediante un sendero 
 
 En la parte sur del arboreto se encuentra el Jardín Japonés de Seattle (Seattle Japanese Garden), un paisaje autónomo de 1,4 hectáreas con una casa de té, un estanque de kois y zonas de grava rastrillada. Es la única parte del recinto que no es de acceso libre y gratuito.
 
-Tiene su propia entrada, su propio horario independiente y normalmente cobra una tarifa de admisión modesta. Conviene consultar el horario y el precio vigentes antes de la visita, ya que funcionan de manera independiente al horario general del arboreto (de 8:00 a 20:00) y en ocasiones cierra por eventos privados o mantenimiento invernal.
+Tiene su propia entrada, su propio horario independiente y normalmente cobra una tarifa de admisión modesta. Consulte el horario del Jardín Japonés antes de la visita, ya que tiene su propio horario y en ocasiones cierra por eventos privados o por labores de mantenimiento en invierno.
 
 ## Cómo evitar la afluencia del fin de semana
 
 Se trata de una de las atracciones al aire libre más visitadas de Seattle, y los fines de semana no tarda en llenarse, especialmente cerca de Azalea Way y del aparcamiento del Centro de Visitantes.
 
-Si desea tener los senderos para usted solo, llegue justo a la apertura. Las mañanas entre semana se mantienen tranquilas y estables durante toda la franja de 8:00 a 20:00, sin el repunte propio del fin de semana.
+Si desea tener los senderos para usted solo, llegue justo al amanecer, cuando abre el recinto. Las mañanas entre semana son siempre tranquilas, sin el aumento de visitantes propio del fin de semana.
 
 El aparcamiento a lo largo de Arboretum Drive East se llena rápido en cuanto llega el público de media mañana, sobre todo durante el pico de floración de abril y mayo. Llegar antes de las 9:00 el fin de semana, o a cualquier hora entre semana, resuelve por sí solo la mayor parte del problema de aparcamiento.
 
-## Cómo llegar sin coche
+## Cómo llegar y dónde aparcar
 
 El arboreto se encuentra entre dos barrios de Seattle, Montlake y Madison Park, ninguno de ellos servido directamente por el tren ligero (light rail). La opción más fiable son las líneas de autobús de Metro que circulan por Madison Street o a través de Montlake, ambas a poca distancia a pie de las entradas del parque.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Shanghai Tower: Travel Guide (4.6★)'
-description: Shanghai Tower's observation deck (floor 118-119) is open daily 8:30am–9:30pm in Lujiazui, Pudong. The quietest window is 8:30am–9:30am on any day, while weekend evenings from 7pm to 9pm draw the thickest crowds for the night skyline. 4.6★ (3,383 reviews). What visitors say, hours, and tips.
+description: Shanghai Tower's observation deck (floors 118–119) is open daily from 8:30am to 10pm in Lujiazui, Pudong. The quietest window is 8:30am–9:30am on any day, while weekend evenings from 7pm to 9pm draw the thickest crowds for the night skyline. 4.6★ (3,383 reviews). What visitors say, hours, and tips.
 country: China
 region: Shanghai
 category: attraction
@@ -15,25 +15,14 @@ gallery: []
 place:
   id: ChIJcT52JmpwsjURKKp8uyIQKjU
   name: Shanghai Tower
-  address: >-
-    501 Yin Cheng Zhong Lu, Lujiazui, Pu Dong Xin Qu, Shang Hai Shi, China,
-    200120
+  address: 501 Yin Cheng Zhong Lu, Lujiazui, Pu Dong Xin Qu, Shang Hai Shi, China, 200120
   rating: 4.6
   userRatingsTotal: 3383
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3830892174392470056&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3830892174392470056&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 31.233518000000004
   lng: 121.505618
   phone: +86 21 6199 9766
-  openingHours:
-    - 'Monday: 8:30 AM – 9:30 PM'
-    - 'Tuesday: 8:30 AM – 9:30 PM'
-    - 'Wednesday: 8:30 AM – 9:30 PM'
-    - 'Thursday: 8:30 AM – 9:30 PM'
-    - 'Friday: 8:30 AM – 9:30 PM'
-    - 'Saturday: 8:30 AM – 9:30 PM'
-    - 'Sunday: 8:30 AM – 9:30 PM'
   busyness:
     updated: 2026-08-04T00:00:00.000Z
     weekdayBusy:
@@ -44,13 +33,22 @@ place:
       - 19
       - 20
     venueId: ven_556a4b5149797538704b4b52556a7377706d4a323554634a496843
+  openingHours:
+    - 'Monday: 8:30 AM – 10:00 PM'
+    - 'Tuesday: 8:30 AM – 10:00 PM'
+    - 'Wednesday: 8:30 AM – 10:00 PM'
+    - 'Thursday: 8:30 AM – 10:00 PM'
+    - 'Friday: 8:30 AM – 10:00 PM'
+    - 'Saturday: 8:30 AM – 10:00 PM'
+    - 'Sunday: 8:30 AM – 10:00 PM'
+  hoursSource: https://english.shanghai.gov.cn/en-ScenicSpots/20240507/f3ce9cade30f4ff2a0bad6293626a232.html
 tags:
   - shanghai
   - top attraction
-quickAnswer: Shanghai Tower's observation deck (floor 118-119) is open daily 8:30am–9:30pm in Lujiazui, Pudong. The quietest window is 8:30am–9:30am on any day, while weekend evenings from 7pm to 9pm draw the thickest crowds for the night skyline. Book timed-entry tickets online in advance, take metro Line 2 to Lujiazui Station, and budget about two hours including security and the double-decker elevator ride.
+quickAnswer: Shanghai Tower's observation deck (floors 118–119) is open daily from 8:30am to 10pm in Lujiazui, Pudong. The quietest window is 8:30am–9:30am on any day, while weekend evenings from 7pm to 9pm draw the thickest crowds for the night skyline. Book timed-entry tickets online in advance, take metro Line 2 to Lujiazui Station, and budget about two hours including security and the double-decker elevator ride.
 faq:
   - q: What are the opening hours?
-    a: Shanghai Tower's observation deck is open daily from 8:30am to 9:30pm, with no variation across the week.
+    a: Shanghai Tower's observation deck is open daily from 8:30am to 10pm, with last entry at 9pm.
   - q: When is the quietest time to visit?
     a: Both weekdays and weekends are calmest between 8:30am and 9:30am, right after opening. Arrive then to avoid lines at the elevators and deck.
   - q: How do I get there by metro?
@@ -61,13 +59,13 @@ faq:
     a: The Oriental Pearl Tower and Shanghai World Financial Center are both within walking distance in Lujiazui, and a river ferry connects across to the Bund on the Puxi side.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-20'
+updatedDate: '2026-12-28'
 ---
 ## Why go
 
 At 632 metres, Shanghai Tower is the tallest building in China and the second-tallest habitable structure on Earth, and you feel that scale the moment you stand at its base and try to find the top with your neck craned all the way back. The twisting glass facade, nine cylindrical zones stacked and rotated as it rises, was engineered specifically to cut wind loads on a megatall tower, and from the street it reads less like a wall of glass than a slow-motion corkscrew of light.
 
-Inside, the building holds two observation decks, restaurants, a boutique hotel occupying the upper floors, and a fitted-out atrium that developers call the "world's highest" of its kind. Across the water sits the older Lujiazui skyline (the Oriental Pearl Tower's pink spheres, the bottle-opener-shaped Shanghai World Financial Center), so the view isn't just about height, it's about watching Shanghai's entire skyward ambition laid out in one frame.
+Inside, the building holds two observation decks, restaurants, a boutique hotel occupying the upper floors, and a fitted-out atrium that developers call the "world's highest" of its kind. Close by stand the older Lujiazui towers (the Oriental Pearl Tower's pink spheres, the bottle-opener-shaped Shanghai World Financial Center), so the view isn't just about height. You see Shanghai's entire skyward ambition laid out in one frame.
 
 ## Getting there
 
@@ -81,7 +79,7 @@ On a clear day you can pick out the Bund's colonial-era waterfront directly acro
 
 ## When to go
 
-The tower is open daily, so there's no early-morning or late-night workaround to squeeze in extra time. Check current hours before you go. If you want the deck close to yourself, arrive right at opening, when the crowds are typically thinner. Avoid showing up between 7pm and 9pm on weekends, when the deck fills up fastest as visitors chase the lit-up night skyline, a genuinely good view, but one you'll be sharing with a crowd.
+The tower is open daily, so there's no early-morning or late-night workaround to squeeze in extra time. Last entry is at 9pm, an hour before closing. If you want the deck almost to yourself, arrive right at opening, when the crowds are typically thinner. Avoid showing up between 7pm and 9pm on weekends, when the deck fills up fastest as visitors chase the lit-up night skyline, a genuinely good view, but one you'll be sharing with a crowd.
 
 A late-afternoon visit timed to watch the transition from daylight to the city's evening lights is a reasonable middle ground if you can't make the early slot.
 

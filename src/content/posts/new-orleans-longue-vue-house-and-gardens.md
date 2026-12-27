@@ -49,21 +49,21 @@ place:
 tags:
   - new orleans
   - historic site
-quickAnswer: Longue Vue House and Gardens is an 8-acre 1940s estate near City Park, mixing a decorative-arts mansion with fountains, ponds and formal gardens. It's quiet and under-visited compared to the city's big-name sights. Go right at opening (8-9am on weekdays) for the emptiest paths. Budget 90 minutes to two hours for house plus gardens.
+quickAnswer: Longue Vue House and Gardens is an 8-acre 1940s estate near City Park, mixing a decorative-arts mansion with fountains, ponds and formal gardens. It's quiet and under-visited compared to the city's big-name sights. Go when the gardens open, between 8am and 9am on weekdays, for the emptiest paths. Budget 90 minutes to two hours for house plus gardens.
 faq:
   - q: How long should I plan for a visit?
     a: 'Budget 90 minutes to two hours: about 45-60 minutes for a guided house tour and another 45-60 minutes to walk the 8 acres of gardens at your own pace.'
   - q: When is the quietest time to visit?
-    a: Weekdays from 8am to 9am are the calmest hour of the week. On weekends, arrive between 8am and 10am before the 9am-to-4pm rush builds.
+    a: Weekdays from 8am to 9am are the calmest hour of the week. On weekends, arrive between 8am and 9am before the crowds start to build.
   - q: Do I need a car to get there?
     a: It's easiest with a car, rideshare, or taxi. There's no direct public transit stop, but free on-site parking is available at 7 Bamboo Rd.
   - q: Can I just visit the gardens without the house tour?
-    a: Yes, the gardens are open for self-guided walking, while the interior is typically seen via docent-led tour. Check the day's tour timing when you arrive.
+    a: Yes, the gardens are open for self-guided walks daily from 8am to 5pm, but you can only enter the house on a guided tour. The first house tour starts at 10am and the last at 4pm, with the last combined house and garden tour at 2:30pm.
   - q: What's nearby if I want to combine visits?
     a: City Park, the New Orleans Museum of Art, and the Botanical Garden are all just minutes away, making Longue Vue an easy add-on to a City Park day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-28'
 ---
 You turn off a residential street near City Park and the city noise just stops. Live oaks lean over the drive, clipped hedges line up in tidy rows, and there's no line, no ticket-scanning crowd, just a gravel path and the sound of a fountain somewhere ahead.
 
@@ -75,7 +75,7 @@ The real draw for many visitors is outside. Eight acres of Ellen Biddle Shipman-
 
 ## What to see
 
-Inside, docent-led tours walk you through the main rooms. You can't just wander unaccompanied through most of the house. Outside, you're free to roam at your own pace.
+Inside, docent-led tours walk you through the main rooms. You can only enter the house on a guided tour. Outside, you're free to roam at your own pace.
 
 Don't skip:
 
@@ -88,22 +88,22 @@ Bring a hat in summer. There's real shade under the oaks, but the open lawn area
 
 ## Getting there
 
-Longue Vue sits at 7 Bamboo Rd, tucked just off Metairie Road near the Metairie/City Park line. It's a short drive from downtown New Orleans, figure 15 to 20 minutes depending on traffic, and there's free on-site parking, which isn't a given at more central attractions.
+Longue Vue sits at 7 Bamboo Rd, tucked just off Metairie Road near the Metairie/City Park line. It's a short drive from downtown New Orleans. Allow 15 to 20 minutes depending on traffic. There's free on-site parking, which isn't a given at more central attractions.
 
 Public transit doesn't run directly to the door, so a car, rideshare, or taxi is the practical option. If you're combining it with a City Park visit (the New Orleans Museum of Art and Botanical Garden are both close by), it's an easy add-on to that trip.
 
 ## When to go
 
-Longue Vue is open daily; check the current posted hours before you go. Spring is peak garden season, azaleas and sweet olive perfume the paths, but the structure of the gardens holds up in every season.
+The gardens open daily from 8am to 5pm. House tours start at 10am, 11:30am, 1pm, 2:30pm and 4pm, with combined house and garden tours at all but the last of these times. Spring is peak garden season, when azaleas and sweet olive perfume the paths, but the structure of the gardens holds up in every season.
 
-Crowd patterns here are gentler than almost anywhere else in New Orleans tourism. Weekdays between 8am and 9am are the quietest stretch of the whole week. On weekends, mornings from 8am to 10am are your best bet before things pick up; weekend crowds build steadily from 9am and stay busier straight through to 4pm.
+Crowd patterns here are gentler than almost anywhere else in New Orleans tourism. Weekdays between 8am and 9am are the quietest stretch of the whole week. On weekends, arrive between 8am and 9am, as crowds build steadily from 9am and stay busier until 4pm.
 
 ## How to visit like a local
 
 Longue Vue is still under the radar compared to the Garden District mansions and French Quarter sights, and that's exactly its appeal. You can actually hear the fountains.
 
 - Arrive at opening. On weekdays, 8-9am is the quietest hour of the entire week; weekend mornings before 10am are your next-best window.
-- Check the day's tour schedule when you arrive, house visits run on guided timings, so it helps to plan the garden portion around whichever slot you get.
+- Check the day's tour schedule when you arrive. House visits run as timed guided tours, so plan your garden walk around whichever slot you get.
 - Wear real shoes. Gravel paths and grass mean sandals aren't ideal.
 - Pay by card at the ticket desk. This isn't a cash-only, informal operation.
 - The mistake most visitors make is treating this as a quick photo stop. Give the gardens their own hour separate from the house tour; rushing through misses the point of a Shipman-designed landscape, which rewards slow, deliberate walking.
